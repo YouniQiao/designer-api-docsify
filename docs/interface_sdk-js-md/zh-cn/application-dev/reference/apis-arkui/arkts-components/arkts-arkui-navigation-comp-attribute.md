@@ -730,6 +730,29 @@ recoverable(recoverable: Optional<boolean>)
 | --- | --- | --- | --- |
 | recoverable | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;boolean&gt; | 是 | Navigation是否可恢复，默认为不可恢复。<br>true：路由栈可恢复；false：路由栈不可恢复。<br>传入参数非法时，按false处理。 |
 
+## recoverable
+
+```TypeScript
+recoverable(recoverable: Optional<boolean>, navDestinationRecoverable?: boolean)
+```
+
+配置Navigation是否可恢复。若配置为可恢复，当应用进程异常退出并重新冷启动时，可自动创建该Navigation，并恢复至异常退出时的路由栈。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-NavigationAttribute-recoverable(recoverable: Optional<boolean>, navDestinationRecoverable?: boolean): NavigationAttribute--><!--Device-NavigationAttribute-recoverable(recoverable: Optional<boolean>, navDestinationRecoverable?: boolean): NavigationAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| recoverable | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;boolean&gt; | 是 | Navigation是否可恢复，默认为不可恢复。<br>true：路由栈可恢复；false：路由栈不可恢复；undefined：路由栈不可恢复。 |
+| navDestinationRecoverable | boolean | 否 | NavDestination的[recoverable](arkts-arkui-navdestination-comp-attribute.md#recoverable)属性的默认值。默认不指定NavDestination的[recoverable](arkts-arkui-navdestination-comp-attribute.md#recoverable)属性的默认值。<br>true：NavDestination的[recoverable](arkts-arkui-navdestination-comp-attribute.md#recoverable)属性的默认值为true。<br>false：NavDestination的[recoverable](arkts-arkui-navdestination-comp-attribute.md#recoverable)属性的默认值为false。<br>undefined：不指定NavDestination的[recoverable](arkts-arkui-navdestination-comp-attribute.md#recoverable)属性的默认值。 |
+
 ## splitPlaceholder
 
 ```TypeScript

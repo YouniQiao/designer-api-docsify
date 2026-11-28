@@ -1230,6 +1230,8 @@
     <!--Del-->
     - [minimizeAllWithExclusion(system api)](arkts-arkui-window-minimizeallwithexclusion-f-sys.md)<!--DelEnd-->
     <!--Del-->
+    - [moveById(system api)](arkts-arkui-window-movebyid-f-sys.md)<!--DelEnd-->
+    <!--Del-->
     - [moveMainWindowToTargetDisplay(system api)](arkts-arkui-window-movemainwindowtotargetdisplay-f-sys.md)<!--DelEnd-->
     <!--Del-->
     - [notifyScreenshotEvent(system api)](arkts-arkui-window-notifyscreenshotevent-f-sys.md)<!--DelEnd-->
@@ -1239,6 +1241,8 @@
     <!--Del-->
     - [on(system api)](arkts-arkui-window-on-f-sys.md)<!--DelEnd-->
     - [onApplicationFocusStateChange](arkts-arkui-window-onapplicationfocusstatechange-f.md)
+    <!--Del-->
+    - [resizeById(system api)](arkts-arkui-window-resizebyid-f-sys.md)<!--DelEnd-->
     <!--Del-->
     - [setGestureNavigationEnabled(system api)](arkts-arkui-window-setgesturenavigationenabled-f-sys.md)<!--DelEnd-->
     <!--Del-->

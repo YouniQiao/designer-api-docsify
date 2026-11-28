@@ -40,6 +40,22 @@ CLOUD_DISABLED = 3
 
 **系统能力：** SystemCapability.DistributedDataManager.RelationalStore.Core
 
+## DEVICE_TEMPERATURE_TOO_HIGH
+
+```TypeScript
+DEVICE_TEMPERATURE_TOO_HIGH = 10
+```
+
+DEVICE_TEMPERATURE_TOO_HIGH: 设备温度已超过执行资产操作的安全阈值。尝试资产操作时返回此错误码。当器件处于高温状态时，高温状态可能会危害数据完整性或设备安全。开发人员应在设备温度后重新操作恢复到正常范围
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-ProgressCode-DEVICE_TEMPERATURE_TOO_HIGH = 10--><!--Device-ProgressCode-DEVICE_TEMPERATURE_TOO_HIGH = 10-End-->
+
+**系统能力：** SystemCapability.DistributedDataManager.RelationalStore.Core
+
 ## LOCKED_BY_OTHERS
 
 ```TypeScript
@@ -67,6 +83,22 @@ NETWORK_ERROR = 2
 **起始版本：** 10
 
 <!--Device-ProgressCode-NETWORK_ERROR = 2--><!--Device-ProgressCode-NETWORK_ERROR = 2-End-->
+
+**系统能力：** SystemCapability.DistributedDataManager.RelationalStore.Core
+
+## NO_LOCAL_SPACE_FOR_ASSET
+
+```TypeScript
+NO_LOCAL_SPACE_FOR_ASSET = 9
+```
+
+NO_LOCAL_SPACE_FOR_ASSET: 本地存储空间不写入完成请求的资产操作。下载或写入资产时，返回此错误码。尝试，但本次可用存储空间不足。开发人员应检查可用存储空间和空闲在重新该操作之前，请先占用空间。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-ProgressCode-NO_LOCAL_SPACE_FOR_ASSET = 9--><!--Device-ProgressCode-NO_LOCAL_SPACE_FOR_ASSET = 9-End-->
 
 **系统能力：** SystemCapability.DistributedDataManager.RelationalStore.Core
 

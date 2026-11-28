@@ -1217,6 +1217,8 @@
     <!--Del-->
     - [minimizeAllWithExclusion（系统接口）](arkts-arkui-window-minimizeallwithexclusion-f-sys.md)<!--DelEnd-->
     <!--Del-->
+    - [moveById（系统接口）](arkts-arkui-window-movebyid-f-sys.md)<!--DelEnd-->
+    <!--Del-->
     - [moveMainWindowToTargetDisplay（系统接口）](arkts-arkui-window-movemainwindowtotargetdisplay-f-sys.md)<!--DelEnd-->
     <!--Del-->
     - [notifyScreenshotEvent（系统接口）](arkts-arkui-window-notifyscreenshotevent-f-sys.md)<!--DelEnd-->
@@ -1226,6 +1228,8 @@
     <!--Del-->
     - [on（系统接口）](arkts-arkui-window-on-f-sys.md)<!--DelEnd-->
     - [onApplicationFocusStateChange](arkts-arkui-window-onapplicationfocusstatechange-f.md)
+    <!--Del-->
+    - [resizeById（系统接口）](arkts-arkui-window-resizebyid-f-sys.md)<!--DelEnd-->
     <!--Del-->
     - [setGestureNavigationEnabled（系统接口）](arkts-arkui-window-setgesturenavigationenabled-f-sys.md)<!--DelEnd-->
     <!--Del-->

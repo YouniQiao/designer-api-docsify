@@ -735,6 +735,29 @@ Sets whether the **Navigation** component is recoverable. If set to recoverable,
 | --- | --- | --- | --- |
 | recoverable | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;boolean&gt; | Yes | Whether the **Navigation** component is recoverable. By default, it is not recoverable. <br>**true**: yes <br>**false**: no <br>If the input parameter is invalid, the value **false** is used. |
 
+## recoverable
+
+```TypeScript
+recoverable(recoverable: Optional<boolean>, navDestinationRecoverable?: boolean)
+```
+
+Indicates whether the navigation can be restored. If this parameter is set to Recoverable, the navigation is automatically created and restored to the routing stack when the application process exits abnormally and then restarts in cold mode.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-NavigationAttribute-recoverable(recoverable: Optional<boolean>, navDestinationRecoverable?: boolean): NavigationAttribute--><!--Device-NavigationAttribute-recoverable(recoverable: Optional<boolean>, navDestinationRecoverable?: boolean): NavigationAttribute-End-->
+
+**System capability:** SystemCapability.ArkUI.ArkUI.Full
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| recoverable | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;boolean&gt; | Yes | Indicates whether the navigation can be restored. By default, the navigation cannot be restored. <br>true: The route stack can be restored. false: The route stack cannot be restored. undefined: The route stack cannot be restored. |
+| navDestinationRecoverable | boolean | No | Default value for the [recoverable](arkts-arkui-navdestination-comp-attribute.md#recoverable) attribute of NavDestination. Default does not specify the default value for the [recoverable](arkts-arkui-navdestination-comp-attribute.md#recoverable) property of NavDestination. <br>true: The default value of the [recoverable](arkts-arkui-navdestination-comp-attribute.md#recoverable) attribute of NavDestination is true. <br>false: The default value of the [recoverable](arkts-arkui-navdestination-comp-attribute.md#recoverable) attribute of NavDestination is false. <br>undefined: The default value of the [recoverable](arkts-arkui-navdestination-comp-attribute.md#recoverable) attribute of NavDestination is not specified. |
+
 ## splitPlaceholder
 
 ```TypeScript

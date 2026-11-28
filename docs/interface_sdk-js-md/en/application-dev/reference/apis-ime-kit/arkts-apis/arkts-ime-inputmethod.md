@@ -34,6 +34,8 @@ import { inputMethod } from '@kit.IMEKit';
 | [getSystemInputMethodConfigAbility](arkts-ime-inputmethod-getsysteminputmethodconfigability-f.md#getsysteminputmethodconfigability-1) | Obtains the information about the system input method configuration ability. |
 | [injectText](arkts-ime-inputmethod-injecttext-f.md#injecttext-1) | Injects text into the currently focused edit box of the foreground application. This API uses a promise to return the result. |
 | [injectTextSync](arkts-ime-inputmethod-injecttextsync-f.md#injecttextsync-1) | Inject text into the current focus edit box of the foreground application. <br> <br> |
+| [injectTextWithWindowId](arkts-ime-inputmethod-injecttextwithwindowid-f.md#injecttextwithwindowid-1) | Inject text into the current focus edit box of the foreground application to which the specified window belongs. use Promise asynchronous callbacks. <br> <br> |
+| [injectTextWithWindowIdSync](arkts-ime-inputmethod-injecttextwithwindowidsync-f.md#injecttextwithwindowidsync-1) | Inject text into the current focus edit box of the foreground application to which the specified window belongs. <br> <br> |
 | [offAttachmentDidFail](arkts-ime-inputmethod-offattachmentdidfail-f.md#offattachmentdidfail-1) | Unsubscribes from attachment failure events. This API uses an asynchronous callback to return the result. |
 | [onAttachmentDidFail](arkts-ime-inputmethod-onattachmentdidfail-f.md#onattachmentdidfail-1) | Subscribes to attachment failure events. This API uses an asynchronous callback to return the result. |
 | [setSimpleKeyboardEnabled](arkts-ime-inputmethod-setsimplekeyboardenabled-f.md#setsimplekeyboardenabled-1) | Enables or disables the simple keyboard. |

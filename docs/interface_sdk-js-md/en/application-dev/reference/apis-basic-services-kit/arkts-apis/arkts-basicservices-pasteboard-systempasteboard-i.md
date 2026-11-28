@@ -138,7 +138,7 @@ try {
 detectPatterns(patterns: Array<Pattern>): Promise<Array<Pattern>>
 ```
 
-Detects [patterns](../../../reference/apis-basic-services-kit/js-apis-pasteboard.md#pattern13) on the local pasteboard. This API uses a promise to return the result. The local pasteboard data refers to the pasteboard data on the current device, excluding the pasteboard data transferred across devices. This API can be used to check whether the pasteboard contains specific types of data (such as URLs, email addresses, and phone numbers) before pasting, so that the app can perform corresponding processing or provide intelligent prompts.
+Detects [patterns](arkts-basicservices-pasteboard-pattern-e.md) on the local pasteboard. This API uses a promise to return the result. The local pasteboard data refers to the pasteboard data on the current device, excluding the pasteboard data transferred across devices. This API can be used to check whether the pasteboard contains specific types of data (such as URLs, email addresses, and phone numbers) before pasting, so that the app can perform corresponding processing or provide intelligent prompts.
 
 **Since:** 13
 
@@ -931,6 +931,10 @@ offRemoteUpdate(callback?: UpdateCallback): void
 
 Unsubscribes from the content change events of the pasteboard on a remote device.
 
+- This API is used to unsubscribe from the event subscribed to by **onRemoteUpdate()**  
+- This API can be called only after an event has been subscribed to.  
+- If the **callback** parameter is not specified, remote listening will be disabled for all callbacks registered by the current application.
+
 **Since:** 22
 
 <!--Device-SystemPasteboard-offRemoteUpdate(callback?: UpdateCallback): void--><!--Device-SystemPasteboard-offRemoteUpdate(callback?: UpdateCallback): void-End-->
@@ -941,7 +945,7 @@ Unsubscribes from the content change events of the pasteboard on a remote device
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [UpdateCallback](arkts-basicservices-pasteboard-updatecallback-t.md) | No | allback to be invoked when the pasteboard content on the remote device changes. If this parameter is not specified, remote listening will be disabled for all callbacks registered by the current application. |
+| callback | [UpdateCallback](arkts-basicservices-pasteboard-updatecallback-t.md) | No | Callback to be invoked when the pasteboard content on the remote device changes. If this parameter is not specified, remote listening will be disabled for all callbacks registered by the current application. |
 
 **Examples**
 
@@ -1007,7 +1011,8 @@ onRemoteUpdate(callback: UpdateCallback): void
 
 Subscribes to the content change events of the pasteboard on a remote device. This callback is triggered when the pasteboard content on the remote device changes.
 
-- Call [offRemoteUpdate](../../../reference/apis-basic-services-kit/js-apis-pasteboard.md#offremoteupdatecallback-updatecallback22) to unsubscribe from the content change event of the pasteboard when it is no longer needed.  
+- Call [offRemoteUpdate](#offremoteupdate)  
+to unsubscribe from the content change event of the pasteboard when it is no longer needed.  
 - If the event is not unsubscribed from, the callback function will continuously listen for remote changes, which  
 may cause memory leaks.  
 - You are advised to unsubscribe from the event when the component or page is destroyed.

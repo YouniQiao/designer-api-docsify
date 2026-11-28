@@ -1,4 +1,4 @@
-# @ohos.multimedia.videoProcessingEngine(提供图像画质处理能力。)
+# @ohos.multimedia.videoProcessingEngine(视频处理引擎)
 
 提供图像内容处理能力，包括图像缩放。@namespace videoProcessingEngine
 

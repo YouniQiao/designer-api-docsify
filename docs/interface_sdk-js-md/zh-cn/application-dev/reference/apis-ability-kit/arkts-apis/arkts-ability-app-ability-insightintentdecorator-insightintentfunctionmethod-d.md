@@ -10,6 +10,8 @@ export declare const InsightIntentFunctionMethod: ((intentInfo: FunctionIntentDe
 > 
 > 静态方法所在的类需要通过export导出。
 > 函数的参数名称、参数类型需要与意图定义的参数名称、参数类型保持一致。
+> 当**cancellable**设置为**true**时，函数可在最后一个参数额外声明InsightIntentExecutionContext类型以感知取消状态，
+> 该尾参不纳入意图参数schema，由框架在每次执行时自动注入。
 
 **起始版本：** 20
 

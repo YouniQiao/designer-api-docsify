@@ -589,6 +589,8 @@
   <!--Del-->
   - [InteractionUI(system api)](arkts-ability-insightintent-interactionui-i-sys.md)<!--DelEnd-->
   - [QueryEntityParam](arkts-ability-insightintent-queryentityparam-i.md)
+  - [CancelListenerCallback](arkts-ability-insightintent-cancellistenercallback-t.md)
+  - [CancelReason](arkts-ability-insightintent-cancelreason-e.md)
   - [ExecuteMode](arkts-ability-insightintent-executemode-e.md)
   <!--Del-->
   - [ExecuteMode(system api)](arkts-ability-insightintent-executemode-e-sys.md)<!--DelEnd-->
@@ -632,6 +634,8 @@
   <!--Del-->
   - [queryEntityInfo(system api)](arkts-ability-insightintentdriver-queryentityinfo-f-sys.md)<!--DelEnd-->
   <!--Del-->
+  - [CancellationSignal(system api)](arkts-ability-insightintentdriver-cancellationsignal-c-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [EntityInfo(system api)](arkts-ability-insightintentdriver-entityinfo-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [EntryIntentInfo(system api)](arkts-ability-insightintentdriver-entryintentinfo-i-sys.md)<!--DelEnd-->
@@ -670,6 +674,8 @@
 - [@ohos.app.ability.InsightIntentEntryExecutor(Base Class for @InsightIntentEntry Intent Execution)](arkts-ability-app-ability-insightintententryexecutor.md)
   - [InsightIntentEntryExecutor](arkts-ability-app-ability-insightintententryexecutor-insightintententryexecutor-c.md)
 - [@ohos.app.ability.InsightIntentExecutor(Base Class for Intent Execution)](arkts-ability-app-ability-insightintentexecutor.md)
+  - [InsightIntentCancellationSignal](arkts-ability-app-ability-insightintentexecutor-insightintentcancellationsignal-c.md)
+  - [InsightIntentExecutionContext](arkts-ability-app-ability-insightintentexecutor-insightintentexecutioncontext-c.md)
   - [InsightIntentExecutor](arkts-ability-app-ability-insightintentexecutor-insightintentexecutor-c.md)
 - [@ohos.app.ability.insightIntentProvider(Intent Provider Management)](arkts-ability-app-ability-insightintentprovider.md)
   - [offWillInsightIntentExecute](arkts-ability-insightintentprovider-offwillinsightintentexecute-f.md)
@@ -945,6 +951,8 @@
   <!--Del-->
   - [BusinessType(system api)](arkts-ability-businessabilityrouter-businesstype-e-sys.md)<!--DelEnd-->
 - [@ohos.app.cli.cliManager(CLI Tool Management)](arkts-ability-app-cli-climanager.md)
+  <!--Del-->
+  - [cancelSession(system api)](arkts-ability-climanager-cancelsession-f-sys.md)<!--DelEnd-->
   - [clearSession](arkts-ability-climanager-clearsession-f.md)
   - [execCmd](arkts-ability-climanager-execcmd-f.md)
   <!--Del-->
@@ -966,6 +974,8 @@
   <!--Del-->
   - [ExecOptions(system api)](arkts-ability-climanager-execoptions-i-sys.md)<!--DelEnd-->
   - [ExecResult](arkts-ability-climanager-execresult-i.md)
+  <!--Del-->
+  - [CancellationSignal(system api)](arkts-ability-climanager-cancellationsignal-e-sys.md)<!--DelEnd-->
   - [SessionStatus](arkts-ability-climanager-sessionstatus-e.md)
 - [@ohos.app.function.functionManager(Function Manager)](arkts-ability-app-function-functionmanager.md)
   <!--Del-->
@@ -2051,7 +2061,11 @@
     - [OnEventFn](arkts-ability-oneventfn-t.md)
   - [ToolInfo(CLI Tool Information)](arkts-ability-toolinfo.md)
     - [SubCommandInfo](arkts-ability-toolinfo-subcommandinfo-i.md)
+    <!--Del-->
+    - [SubCommandInfo(system api)](arkts-ability-toolinfo-subcommandinfo-i-sys.md)<!--DelEnd-->
     - [ToolInfo](arkts-ability-toolinfo-i.md)
+    <!--Del-->
+    - [ToolInfo(system api)](arkts-ability-toolinfo-i-sys.md)<!--DelEnd-->
     - [ToolSummary](arkts-ability-toolinfo-toolsummary-i.md)
   - [UIAbilityContext(UIAbility Context)](arkts-ability-uiabilitycontext.md)
     - [UIAbilityContext](arkts-ability-uiabilitycontext-c.md)

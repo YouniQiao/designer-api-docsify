@@ -44,6 +44,8 @@ import { inputMethod } from '@kit.IMEKit';
 | [getSystemInputMethodConfigAbility](arkts-ime-inputmethod-getsysteminputmethodconfigability-f.md#getsysteminputmethodconfigability-1) | 获取系统输入法设置界面Ability信息。 |
 | [injectText](arkts-ime-inputmethod-injecttext-f.md#injecttext-1) | 将文本注入到前台应用程序的当前焦点编辑框中。该接口使用promise返回的结果。<br> <br>  > **注意** <br> <br> > 此接口仅在PC设备上支持。 |
 | [injectTextSync](arkts-ime-inputmethod-injecttextsync-f.md#injecttextsync-1) | 将文本注入到前台应用程序的当前焦点编辑框中。<br> <br>  > **注意** <br> <br> > 此接口仅在PC设备上支持。 |
+| [injectTextWithWindowId](arkts-ime-inputmethod-injecttextwithwindowid-f.md#injecttextwithwindowid-1) | 将文本注入到指定窗口所属应用程序的当前焦点编辑框中。使用promise异步回调。<br> <br>  > **注意** <br> > <br> > 此接口仅在PC设备上支持。<br> > <br> > 当目标窗口所在应用进程存在多个窗口时，若目标窗口为焦点窗口且该应用已与输入法绑定，仍可成功注入。 |
+| [injectTextWithWindowIdSync](arkts-ime-inputmethod-injecttextwithwindowidsync-f.md#injecttextwithwindowidsync-1) | 将文本注入到指定窗口所属应用程序的当前焦点编辑框中。<br> <br>  > **注意** <br> > <br> > 此接口仅在PC设备上支持。<br> > <br> 当目标窗口所在应用进程存在多个窗口时，若目标窗口为焦点窗口且该应用已与输入法绑定，仍可成功注入。 |
 | [offAttachmentDidFail](arkts-ime-inputmethod-offattachmentdidfail-f.md#offattachmentdidfail-1) | 取消订阅绑定失败事件。使用callback异步回调。 |
 | [onAttachmentDidFail](arkts-ime-inputmethod-onattachmentdidfail-f.md#onattachmentdidfail-1) | 订阅绑定失败事件。使用callback异步回调。 |
 | [setSimpleKeyboardEnabled](arkts-ime-inputmethod-setsimplekeyboardenabled-f.md#setsimplekeyboardenabled-1) | 编辑框应用设置简单键盘标志。 |

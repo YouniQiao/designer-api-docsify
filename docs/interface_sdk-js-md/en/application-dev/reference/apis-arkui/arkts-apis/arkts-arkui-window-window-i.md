@@ -7175,7 +7175,7 @@ Restores the main window of the current window to the foreground. If the main wi
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| wantParameters | Record&lt;string, Object&gt; | No | Want parameters. Custom want parameter delivered when restoring the main window. Want parameters are used for UIAbility onNewWant. |
+| wantParameters | Record&lt;string, Object&gt; | No | Custom parameters passed to the main window when the window is started. The main window will receive the parameters when the onNewWant callback is triggered. The default value is null, indicating that no custom parameters are passed to the main window. |
 
 **Return value:**
 

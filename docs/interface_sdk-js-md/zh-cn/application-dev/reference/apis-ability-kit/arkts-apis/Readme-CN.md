@@ -589,6 +589,8 @@
   <!--Del-->
   - [InteractionUI（系统接口）](arkts-ability-insightintent-interactionui-i-sys.md)<!--DelEnd-->
   - [QueryEntityParam](arkts-ability-insightintent-queryentityparam-i.md)
+  - [CancelListenerCallback](arkts-ability-insightintent-cancellistenercallback-t.md)
+  - [CancelReason](arkts-ability-insightintent-cancelreason-e.md)
   - [ExecuteMode](arkts-ability-insightintent-executemode-e.md)
   <!--Del-->
   - [ExecuteMode（系统接口）](arkts-ability-insightintent-executemode-e-sys.md)<!--DelEnd-->
@@ -632,6 +634,8 @@
   <!--Del-->
   - [queryEntityInfo（系统接口）](arkts-ability-insightintentdriver-queryentityinfo-f-sys.md)<!--DelEnd-->
   <!--Del-->
+  - [CancellationSignal（系统接口）](arkts-ability-insightintentdriver-cancellationsignal-c-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [EntityInfo（系统接口）](arkts-ability-insightintentdriver-entityinfo-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [EntryIntentInfo（系统接口）](arkts-ability-insightintentdriver-entryintentinfo-i-sys.md)<!--DelEnd-->
@@ -670,6 +674,8 @@
 - [@ohos.app.ability.InsightIntentEntryExecutor（@InsightIntentEntry的意图执行基类）](arkts-ability-app-ability-insightintententryexecutor.md)
   - [InsightIntentEntryExecutor](arkts-ability-app-ability-insightintententryexecutor-insightintententryexecutor-c.md)
 - [@ohos.app.ability.InsightIntentExecutor（意图执行基类）](arkts-ability-app-ability-insightintentexecutor.md)
+  - [InsightIntentCancellationSignal](arkts-ability-app-ability-insightintentexecutor-insightintentcancellationsignal-c.md)
+  - [InsightIntentExecutionContext](arkts-ability-app-ability-insightintentexecutor-insightintentexecutioncontext-c.md)
   - [InsightIntentExecutor](arkts-ability-app-ability-insightintentexecutor-insightintentexecutor-c.md)
 - [@ohos.app.ability.insightIntentProvider（意图提供方管理能力）](arkts-ability-app-ability-insightintentprovider.md)
   - [offWillInsightIntentExecute](arkts-ability-insightintentprovider-offwillinsightintentexecute-f.md)
@@ -919,6 +925,8 @@
   <!--Del-->
   - [BusinessType（系统接口）](arkts-ability-businessabilityrouter-businesstype-e-sys.md)<!--DelEnd-->
 - [@ohos.app.cli.cliManager（CLI工具管理）](arkts-ability-app-cli-climanager.md)
+  <!--Del-->
+  - [cancelSession（系统接口）](arkts-ability-climanager-cancelsession-f-sys.md)<!--DelEnd-->
   - [clearSession](arkts-ability-climanager-clearsession-f.md)
   - [execCmd](arkts-ability-climanager-execcmd-f.md)
   <!--Del-->
@@ -940,6 +948,8 @@
   <!--Del-->
   - [ExecOptions（系统接口）](arkts-ability-climanager-execoptions-i-sys.md)<!--DelEnd-->
   - [ExecResult](arkts-ability-climanager-execresult-i.md)
+  <!--Del-->
+  - [CancellationSignal（系统接口）](arkts-ability-climanager-cancellationsignal-e-sys.md)<!--DelEnd-->
   - [SessionStatus](arkts-ability-climanager-sessionstatus-e.md)
 - [@ohos.app.function.functionManager（Function管理）](arkts-ability-app-function-functionmanager.md)
   <!--Del-->
@@ -2000,7 +2010,11 @@
     - [OnEventFn](arkts-ability-oneventfn-t.md)
   - [ToolInfo（CLI工具信息）](arkts-ability-toolinfo.md)
     - [SubCommandInfo](arkts-ability-toolinfo-subcommandinfo-i.md)
+    <!--Del-->
+    - [SubCommandInfo（系统接口）](arkts-ability-toolinfo-subcommandinfo-i-sys.md)<!--DelEnd-->
     - [ToolInfo](arkts-ability-toolinfo-i.md)
+    <!--Del-->
+    - [ToolInfo（系统接口）](arkts-ability-toolinfo-i-sys.md)<!--DelEnd-->
     - [ToolSummary](arkts-ability-toolinfo-toolsummary-i.md)
   - [UIAbilityContext（UIAbility上下文）](arkts-ability-uiabilitycontext.md)
     - [UIAbilityContext](arkts-ability-uiabilitycontext-c.md)

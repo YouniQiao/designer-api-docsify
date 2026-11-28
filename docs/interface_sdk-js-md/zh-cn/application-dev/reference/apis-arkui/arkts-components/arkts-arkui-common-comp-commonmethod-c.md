@@ -2960,8 +2960,6 @@ clipShape(shape: Optional<CircleShape | EllipseShape | PathShape | RectShape | A
 
 **原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
 
-**卡片能力：** 从API版本26.1.0开始，该接口支持在ArkTS卡片中使用。
-
 <!--Device-CommonMethod-clipShape(shape: Optional<CircleShape | EllipseShape | PathShape | RectShape | AnimatableRectShape>): T--><!--Device-CommonMethod-clipShape(shape: Optional<CircleShape | EllipseShape | PathShape | RectShape | AnimatableRectShape>): T-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
