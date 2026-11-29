@@ -120,6 +120,14 @@ Navigation(pathInfos: NavPathStack, homeDestination: HomePathInfo)
 | [ScrollEffectOptions](arkts-arkui-navigation-comp-scrolleffectoptions-i.md) | 定义标题栏的滑动模糊效果选项。 |
 | [ToolbarItem](arkts-arkui-navigation-comp-toolbaritem-i.md) | 工具栏可配置参数。 |
 
+<!--Del-->
+### 接口（系统接口）
+
+| 名称 | 说明 |
+| --- | --- |
+| [NavigationBackButtonOptions](arkts-arkui-navigation-comp-navigationbackbuttonoptions-i-sys.md) | 定义返回按钮图标的选项。 |
+<!--DelEnd-->
+
 ### 类型
 
 | 名称 | 说明 |

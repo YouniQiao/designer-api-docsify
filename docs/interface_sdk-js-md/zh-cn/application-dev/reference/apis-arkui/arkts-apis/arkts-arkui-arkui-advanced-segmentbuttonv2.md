@@ -38,6 +38,16 @@ import { SegmentButtonV2ItemOptions, OnSelectedIndexChange, OnSelectedIndexesCha
 | [MultiCapsuleSegmentButtonV2](arkts-arkui-arkui-advanced-segmentbuttonv2-multicapsulesegmentbuttonv2-s.md) | 创建多选胶囊型分段按钮。 |
 | [TabSegmentButtonV2](arkts-arkui-arkui-advanced-segmentbuttonv2-tabsegmentbuttonv2-s.md) | 创建页签型分段按钮。 |
 
+<!--Del-->
+### 结构体（系统接口）
+
+| 名称 | 说明 |
+| --- | --- |
+| [CapsuleSegmentButtonV2](arkts-arkui-arkui-advanced-segmentbuttonv2-capsulesegmentbuttonv2-s-sys.md) | 创建单选胶囊型分段按钮。 |
+| [MultiCapsuleSegmentButtonV2](arkts-arkui-arkui-advanced-segmentbuttonv2-multicapsulesegmentbuttonv2-s-sys.md) | 创建多选胶囊型分段按钮。 |
+| [TabSegmentButtonV2](arkts-arkui-arkui-advanced-segmentbuttonv2-tabsegmentbuttonv2-s-sys.md) | 创建页签型分段按钮。 |
+<!--DelEnd-->
+
 ### 接口
 
 | 名称 | 说明 |

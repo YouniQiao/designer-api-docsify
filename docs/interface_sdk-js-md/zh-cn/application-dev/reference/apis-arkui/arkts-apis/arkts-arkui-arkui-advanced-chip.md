@@ -42,6 +42,14 @@ import { Chip, ChipOptions, ChipSize, IconCommonOptions, LabelMarginOptions, Lab
 | [PrefixIconOptions](arkts-arkui-arkui-advanced-chip-prefixiconoptions-i.md) | PrefixIconOptions定义前缀图标的属性。 |
 | [SuffixIconOptions](arkts-arkui-arkui-advanced-chip-suffixiconoptions-i.md) | SuffixIconOptions定义后缀图标的属性。 |
 
+<!--Del-->
+### 接口（系统接口）
+
+| 名称 | 说明 |
+| --- | --- |
+| [ChipOptions](arkts-arkui-arkui-advanced-chip-chipoptions-i-sys.md) | ChipOptions定义Chip的样式及具体样式参数。 |
+<!--DelEnd-->
+
 ### 枚举
 
 | 名称 | 说明 |

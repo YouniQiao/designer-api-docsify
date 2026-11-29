@@ -45,6 +45,8 @@
   - [Chip](arkts-arkui-arkui-advanced-chip-chip-f.md)
   - [AccessibilityOptions](arkts-arkui-arkui-advanced-chip-accessibilityoptions-i.md)
   - [ChipOptions](arkts-arkui-arkui-advanced-chip-chipoptions-i.md)
+  <!--Del-->
+  - [ChipOptions(system api)](arkts-arkui-arkui-advanced-chip-chipoptions-i-sys.md)<!--DelEnd-->
   - [ChipSuffixSymbolGlyphOptions](arkts-arkui-arkui-advanced-chip-chipsuffixsymbolglyphoptions-i.md)
   - [ChipSymbolGlyphOptions](arkts-arkui-arkui-advanced-chip-chipsymbolglyphoptions-i.md)
   - [CloseOptions](arkts-arkui-arkui-advanced-chip-closeoptions-i.md)
@@ -58,6 +60,8 @@
   - [ChipSize](arkts-arkui-arkui-advanced-chip-chipsize-e.md)
 - [@ohos.arkui.advanced.ChipGroup](arkts-arkui-arkui-advanced-chipgroup.md)
   - [ChipGroup](arkts-arkui-arkui-advanced-chipgroup-chipgroup-s.md)
+  <!--Del-->
+  - [ChipGroup(system api)](arkts-arkui-arkui-advanced-chipgroup-chipgroup-s-sys.md)<!--DelEnd-->
   - [IconGroupSuffix](arkts-arkui-arkui-advanced-chipgroup-icongroupsuffix-s.md)
   - [ChipGroupItemOptions](arkts-arkui-arkui-advanced-chipgroup-chipgroupitemoptions-i.md)
   - [ChipGroupPaddingOptions](arkts-arkui-arkui-advanced-chipgroup-chipgrouppaddingoptions-i.md)
@@ -72,6 +76,8 @@
   - [ChipGroupV2Item](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2item-c.md)
   - [ChipGroupV2Items](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2items-c.md)
   - [ChipGroupV2ItemStyle](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2itemstyle-c.md)
+  <!--Del-->
+  - [ChipGroupV2ItemStyle(system api)](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2itemstyle-c-sys.md)<!--DelEnd-->
   - [ChipGroupV2Padding](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2padding-c.md)
   - [ChipGroupV2Space](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2space-c.md)
   - [ChipGroupV2](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2-s.md)
@@ -79,6 +85,8 @@
   - [ChipGroupV2IconItemConfig](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2iconitemconfig-i.md)
   - [ChipGroupV2ItemConfig](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2itemconfig-i.md)
   - [ChipGroupV2ItemStyleConfig](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2itemstyleconfig-i.md)
+  <!--Del-->
+  - [ChipGroupV2ItemStyleConfig(system api)](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2itemstyleconfig-i-sys.md)<!--DelEnd-->
   - [ChipGroupV2PaddingConfig](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2paddingconfig-i.md)
   - [ChipGroupV2SpaceConfig](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2spaceconfig-i.md)
   - [ChipGroupV2SymbolItemConfig](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2symbolitemconfig-i.md)
@@ -89,6 +97,8 @@
   - [ChipV2ImageIcon](arkts-arkui-arkui-advanced-chipv2-chipv2imageicon-c.md)
   - [ChipV2Label](arkts-arkui-arkui-advanced-chipv2-chipv2label-c.md)
   - [ChipV2Options](arkts-arkui-arkui-advanced-chipv2-chipv2options-c.md)
+  <!--Del-->
+  - [ChipV2Options(system api)](arkts-arkui-arkui-advanced-chipv2-chipv2options-c-sys.md)<!--DelEnd-->
   - [ChipV2PrefixImageIcon](arkts-arkui-arkui-advanced-chipv2-chipv2prefiximageicon-c.md)
   - [ChipV2PrefixSymbolIcon](arkts-arkui-arkui-advanced-chipv2-chipv2prefixsymbolicon-c.md)
   - [ChipV2SuffixImageIcon](arkts-arkui-arkui-advanced-chipv2-chipv2suffiximageicon-c.md)
@@ -107,6 +117,8 @@
   - [ChipV2SuffixSymbolIconConfig](arkts-arkui-arkui-advanced-chipv2-chipv2suffixsymboliconconfig-i.md)
   - [ChipV2SymbolIconConfig](arkts-arkui-arkui-advanced-chipv2-chipv2symboliconconfig-i.md)
   - [IChipV2OptionsConfig](arkts-arkui-arkui-advanced-chipv2-ichipv2optionsconfig-i.md)
+  <!--Del-->
+  - [IChipV2OptionsConfig(system api)](arkts-arkui-arkui-advanced-chipv2-ichipv2optionsconfig-i-sys.md)<!--DelEnd-->
   - [ChipV2AccessibilitySelectedType](arkts-arkui-arkui-advanced-chipv2-chipv2accessibilityselectedtype-e.md)
   - [ChipV2Size](arkts-arkui-arkui-advanced-chipv2-chipv2size-e.md)
 - [@ohos.arkui.advanced.ComposeListItem](arkts-arkui-arkui-advanced-composelistitem.md)
@@ -297,10 +309,14 @@
   - [SegmentButtonItemOptions](arkts-arkui-arkui-advanced-segmentbutton-segmentbuttonitemoptions-c.md)
   - [SegmentButtonItemOptionsArray](arkts-arkui-arkui-advanced-segmentbutton-segmentbuttonitemoptionsarray-c.md)
   - [SegmentButtonOptions](arkts-arkui-arkui-advanced-segmentbutton-segmentbuttonoptions-c.md)
+  <!--Del-->
+  - [SegmentButtonOptions(system api)](arkts-arkui-arkui-advanced-segmentbutton-segmentbuttonoptions-c-sys.md)<!--DelEnd-->
   - [SegmentButton](arkts-arkui-arkui-advanced-segmentbutton-segmentbutton-s.md)
   - [CapsuleSegmentButtonConstructionOptions](arkts-arkui-arkui-advanced-segmentbutton-capsulesegmentbuttonconstructionoptions-i.md)
   - [CapsuleSegmentButtonOptions](arkts-arkui-arkui-advanced-segmentbutton-capsulesegmentbuttonoptions-i.md)
   - [CommonSegmentButtonOptions](arkts-arkui-arkui-advanced-segmentbutton-commonsegmentbuttonoptions-i.md)
+  <!--Del-->
+  - [CommonSegmentButtonOptions(system api)](arkts-arkui-arkui-advanced-segmentbutton-commonsegmentbuttonoptions-i-sys.md)<!--DelEnd-->
   - [SegmentButtonIconItem](arkts-arkui-arkui-advanced-segmentbutton-segmentbuttoniconitem-i.md)
   - [SegmentButtonIconTextItem](arkts-arkui-arkui-advanced-segmentbutton-segmentbuttonicontextitem-i.md)
   - [SegmentButtonItemOptionsConstructorOptions](arkts-arkui-arkui-advanced-segmentbutton-segmentbuttonitemoptionsconstructoroptions-i.md)
@@ -317,8 +333,14 @@
   - [SegmentButtonV2Item](arkts-arkui-arkui-advanced-segmentbuttonv2-segmentbuttonv2item-c.md)
   - [SegmentButtonV2Items](arkts-arkui-arkui-advanced-segmentbuttonv2-segmentbuttonv2items-c.md)
   - [CapsuleSegmentButtonV2](arkts-arkui-arkui-advanced-segmentbuttonv2-capsulesegmentbuttonv2-s.md)
+  <!--Del-->
+  - [CapsuleSegmentButtonV2(system api)](arkts-arkui-arkui-advanced-segmentbuttonv2-capsulesegmentbuttonv2-s-sys.md)<!--DelEnd-->
   - [MultiCapsuleSegmentButtonV2](arkts-arkui-arkui-advanced-segmentbuttonv2-multicapsulesegmentbuttonv2-s.md)
+  <!--Del-->
+  - [MultiCapsuleSegmentButtonV2(system api)](arkts-arkui-arkui-advanced-segmentbuttonv2-multicapsulesegmentbuttonv2-s-sys.md)<!--DelEnd-->
   - [TabSegmentButtonV2](arkts-arkui-arkui-advanced-segmentbuttonv2-tabsegmentbuttonv2-s.md)
+  <!--Del-->
+  - [TabSegmentButtonV2(system api)](arkts-arkui-arkui-advanced-segmentbuttonv2-tabsegmentbuttonv2-s-sys.md)<!--DelEnd-->
   - [SegmentButtonV2ItemOptions](arkts-arkui-arkui-advanced-segmentbuttonv2-segmentbuttonv2itemoptions-i.md)
   - [OnSelectedIndexChange](arkts-arkui-onselectedindexchange-t.md)
   - [OnSelectedIndexesChange](arkts-arkui-onselectedindexeschange-t.md)

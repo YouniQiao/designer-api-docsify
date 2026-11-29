@@ -969,12 +969,16 @@
   - [MoreButtonOptions](arkts-arkui-navigation-comp-morebuttonoptions-i.md)
   - [NavContentInfo](arkts-arkui-navigation-comp-navcontentinfo-i.md)
   - [NavigationAnimatedTransition](arkts-arkui-navigation-comp-navigationanimatedtransition-i.md)
+  <!--Del-->
+  - [NavigationBackButtonOptions（系统接口）](arkts-arkui-navigation-comp-navigationbackbuttonoptions-i-sys.md)<!--DelEnd-->
   - [NavigationCommonTitle](arkts-arkui-navigation-comp-navigationcommontitle-i.md)
   - [NavigationConfiguration](arkts-arkui-navigation-comp-navigationconfiguration-i.md)
   - [NavigationCustomTitle](arkts-arkui-navigation-comp-navigationcustomtitle-i.md)
   - [NavigationDividerStyle](arkts-arkui-navigation-comp-navigationdividerstyle-i.md)
   - [NavigationInterception](arkts-arkui-navigation-comp-navigationinterception-i.md)
   - [NavigationMenuItem](arkts-arkui-navigation-comp-navigationmenuitem-i.md)
+  <!--Del-->
+  - [NavigationMenuItem（系统接口）](arkts-arkui-navigation-comp-navigationmenuitem-i-sys.md)<!--DelEnd-->
   - [NavigationMenuOptions](arkts-arkui-navigation-comp-navigationmenuoptions-i.md)
   - [NavigationOptions](arkts-arkui-navigation-comp-navigationoptions-i.md)
   - [NavigationTitleOptions](arkts-arkui-navigation-comp-navigationtitleoptions-i.md)

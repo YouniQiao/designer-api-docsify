@@ -43,6 +43,14 @@ import { ChipGroupV2ItemConfig, ChipGroupV2Item, ChipGroupV2Items, ChipGroupV2It
 | [ChipGroupV2Padding](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2padding-c.md) | Defines the top and bottom padding of **ChipGroupV2**, which is used to control its overall height. |
 | [ChipGroupV2Space](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2space-c.md) | Defines the left and right padding of **ChipGroupV2** and the spacing between **ChipV2** components. |
 
+<!--Del-->
+### Classes(System API)
+
+| Name | Description |
+| --- | --- |
+| [ChipGroupV2ItemStyle](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2itemstyle-c-sys.md) | Defines the common attribute class of **ChipV2**. |
+<!--DelEnd-->
+
 ### Structs
 
 | Name | Description |
@@ -60,6 +68,14 @@ import { ChipGroupV2ItemConfig, ChipGroupV2Item, ChipGroupV2Items, ChipGroupV2It
 | [ChipGroupV2PaddingConfig](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2paddingconfig-i.md) | Defines the top and bottom padding configuration of **ChipGroupV2**, which is used to control its overall height. |
 | [ChipGroupV2SpaceConfig](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2spaceconfig-i.md) | Defines the left and right padding of **ChipGroupV2** and the spacing configuration between **ChipV2** components. |
 | [ChipGroupV2SymbolItemConfig](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2symbolitemconfig-i.md) | Defines the configuration type of the suffix symbol icon. |
+
+<!--Del-->
+### Interfaces(System API)
+
+| Name | Description |
+| --- | --- |
+| [ChipGroupV2ItemStyleConfig](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2itemstyleconfig-i-sys.md) | Defines the common attribute configuration of **ChipV2**. |
+<!--DelEnd-->
 
 ## Examples
 

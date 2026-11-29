@@ -47,6 +47,14 @@ import { Chip, ChipOptions, ChipSize, IconCommonOptions, LabelMarginOptions, Lab
 | [PrefixIconOptions](arkts-arkui-arkui-advanced-chip-prefixiconoptions-i.md) | Defines the prefix icon options. |
 | [SuffixIconOptions](arkts-arkui-arkui-advanced-chip-suffixiconoptions-i.md) | Defines the suffix icon options. |
 
+<!--Del-->
+### Interfaces(System API)
+
+| Name | Description |
+| --- | --- |
+| [ChipOptions](arkts-arkui-arkui-advanced-chip-chipoptions-i-sys.md) | Defines the style and specific style parameters of the **Chip** component. |
+<!--DelEnd-->
+
 ### Enums
 
 | Name | Description |

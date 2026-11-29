@@ -41,6 +41,14 @@ import { ChipV2Size, ChipV2AccessibilitySelectedType, ChipV2ImageIconConfig, Chi
 | [ChipV2SuffixSymbolIcon](arkts-arkui-arkui-advanced-chipv2-chipv2suffixsymbolicon-c.md) | ChipV2SuffixSymbolIcon定义后缀Symbol图标类。 |
 | [ChipV2SymbolIcon](arkts-arkui-arkui-advanced-chipv2-chipv2symbolicon-c.md) | ChipV2SymbolIcon定义Symbol图标类。 |
 
+<!--Del-->
+### 类（系统接口）
+
+| 名称 | 说明 |
+| --- | --- |
+| [ChipV2Options](arkts-arkui-arkui-advanced-chipv2-chipv2options-c-sys.md) | ChipV2Options定义ChipV2的样式及具体样式参数。 |
+<!--DelEnd-->
+
 ### 结构体
 
 | 名称 | 说明 |
@@ -63,6 +71,14 @@ import { ChipV2Size, ChipV2AccessibilitySelectedType, ChipV2ImageIconConfig, Chi
 | [ChipV2SuffixSymbolIconConfig](arkts-arkui-arkui-advanced-chipv2-chipv2suffixsymboliconconfig-i.md) | ChipV2SuffixSymbolIconConfig定义后缀Symbol图标的属性配置。 |
 | [ChipV2SymbolIconConfig](arkts-arkui-arkui-advanced-chipv2-chipv2symboliconconfig-i.md) | ChipV2SymbolIconConfig定义Symbol图标的属性配置。 |
 | [IChipV2OptionsConfig](arkts-arkui-arkui-advanced-chipv2-ichipv2optionsconfig-i.md) | IChipV2OptionsConfig定义ChipV2选项的配置接口。 |
+
+<!--Del-->
+### 接口（系统接口）
+
+| 名称 | 说明 |
+| --- | --- |
+| [IChipV2OptionsConfig](arkts-arkui-arkui-advanced-chipv2-ichipv2optionsconfig-i-sys.md) | IChipV2OptionsConfig定义ChipV2选项的配置接口。 |
+<!--DelEnd-->
 
 ### 枚举
 

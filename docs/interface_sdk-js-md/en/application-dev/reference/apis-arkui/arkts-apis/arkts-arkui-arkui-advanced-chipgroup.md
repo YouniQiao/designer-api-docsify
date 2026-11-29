@@ -33,6 +33,14 @@ import { IconOptions, LabelOptions as ChipItemLabelOptions, ChipGroupItemOptions
 | [ChipGroup](arkts-arkui-arkui-advanced-chipgroup-chipgroup-s.md) | Creates a **ChipGroup** component. |
 | [IconGroupSuffix](arkts-arkui-arkui-advanced-chipgroup-icongroupsuffix-s.md) | Defines the suffix area icon of a ChipGroup. It is used in the configurable suffix property, which displays custom content at the far right of the ChipGroup component. |
 
+<!--Del-->
+### Structs(System API)
+
+| Name | Description |
+| --- | --- |
+| [ChipGroup](arkts-arkui-arkui-advanced-chipgroup-chipgroup-s-sys.md) | Creates a **ChipGroup** component. |
+<!--DelEnd-->
+
 ### Interfaces
 
 | Name | Description |

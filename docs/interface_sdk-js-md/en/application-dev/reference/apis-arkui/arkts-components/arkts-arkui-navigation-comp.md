@@ -125,6 +125,14 @@ Binds a routing stack to the **Navigation** component and specifies a **NavDesti
 | [ScrollEffectOptions](arkts-arkui-navigation-comp-scrolleffectoptions-i.md) | Provides the scroll blur effect options of the title bar. |
 | [ToolbarItem](arkts-arkui-navigation-comp-toolbaritem-i.md) | Provides customizable parameters of the toolbar. |
 
+<!--Del-->
+### Interfaces(System API)
+
+| Name | Description |
+| --- | --- |
+| [NavigationBackButtonOptions](arkts-arkui-navigation-comp-navigationbackbuttonoptions-i-sys.md) | Defines the options for the back button icon. |
+<!--DelEnd-->
+
 ### Types
 
 | Name | Description |

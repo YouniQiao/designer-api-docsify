@@ -28,6 +28,14 @@ import { IconOptions, LabelOptions as ChipItemLabelOptions, ChipGroupItemOptions
 | [ChipGroup](arkts-arkui-arkui-advanced-chipgroup-chipgroup-s.md) | 创建ChipGroup组件。 |
 | [IconGroupSuffix](arkts-arkui-arkui-advanced-chipgroup-icongroupsuffix-s.md) | 用于定义ChipGroup的后缀区域图标属性，在ChipGroup组件最右侧显示自定义内容的可配置suffix属性中使用。 |
 
+<!--Del-->
+### 结构体（系统接口）
+
+| 名称 | 说明 |
+| --- | --- |
+| [ChipGroup](arkts-arkui-arkui-advanced-chipgroup-chipgroup-s-sys.md) | 创建ChipGroup组件。 |
+<!--DelEnd-->
+
 ### 接口
 
 | 名称 | 说明 |

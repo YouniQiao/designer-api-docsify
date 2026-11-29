@@ -42,6 +42,16 @@ import { SegmentButtonV2ItemOptions, OnSelectedIndexChange, OnSelectedIndexesCha
 | [MultiCapsuleSegmentButtonV2](arkts-arkui-arkui-advanced-segmentbuttonv2-multicapsulesegmentbuttonv2-s.md) | Creates a multi-selection capsule segmented button. |
 | [TabSegmentButtonV2](arkts-arkui-arkui-advanced-segmentbuttonv2-tabsegmentbuttonv2-s.md) | Creates a tab segmented button. |
 
+<!--Del-->
+### Structs(System API)
+
+| Name | Description |
+| --- | --- |
+| [CapsuleSegmentButtonV2](arkts-arkui-arkui-advanced-segmentbuttonv2-capsulesegmentbuttonv2-s-sys.md) | Creates a single-selection capsule segmented button. |
+| [MultiCapsuleSegmentButtonV2](arkts-arkui-arkui-advanced-segmentbuttonv2-multicapsulesegmentbuttonv2-s-sys.md) | Creates a multi-selection capsule segmented button. |
+| [TabSegmentButtonV2](arkts-arkui-arkui-advanced-segmentbuttonv2-tabsegmentbuttonv2-s-sys.md) | Creates a tab segmented button. |
+<!--DelEnd-->
+
 ### Interfaces
 
 | Name | Description |

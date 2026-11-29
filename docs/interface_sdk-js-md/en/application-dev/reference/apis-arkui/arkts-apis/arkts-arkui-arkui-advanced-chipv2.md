@@ -49,6 +49,14 @@ import { ChipV2Size, ChipV2AccessibilitySelectedType, ChipV2ImageIconConfig, Chi
 | [ChipV2SuffixSymbolIcon](arkts-arkui-arkui-advanced-chipv2-chipv2suffixsymbolicon-c.md) | Defines the suffix symbol icon class. |
 | [ChipV2SymbolIcon](arkts-arkui-arkui-advanced-chipv2-chipv2symbolicon-c.md) | Defines the symbol icon class. |
 
+<!--Del-->
+### Classes(System API)
+
+| Name | Description |
+| --- | --- |
+| [ChipV2Options](arkts-arkui-arkui-advanced-chipv2-chipv2options-c-sys.md) | Defines the style and specific style parameters of the **ChipV2** component. |
+<!--DelEnd-->
+
 ### Structs
 
 | Name | Description |
@@ -71,6 +79,14 @@ import { ChipV2Size, ChipV2AccessibilitySelectedType, ChipV2ImageIconConfig, Chi
 | [ChipV2SuffixSymbolIconConfig](arkts-arkui-arkui-advanced-chipv2-chipv2suffixsymboliconconfig-i.md) | Defines the attribute configuration of the suffix symbol icon. |
 | [ChipV2SymbolIconConfig](arkts-arkui-arkui-advanced-chipv2-chipv2symboliconconfig-i.md) | Defines the attribute configuration of the symbol icon. |
 | [IChipV2OptionsConfig](arkts-arkui-arkui-advanced-chipv2-ichipv2optionsconfig-i.md) | Defines the configuration API of **ChipV2** options. |
+
+<!--Del-->
+### Interfaces(System API)
+
+| Name | Description |
+| --- | --- |
+| [IChipV2OptionsConfig](arkts-arkui-arkui-advanced-chipv2-ichipv2optionsconfig-i-sys.md) | Defines the configuration API of **ChipV2** options. |
+<!--DelEnd-->
 
 ### Enums
 
