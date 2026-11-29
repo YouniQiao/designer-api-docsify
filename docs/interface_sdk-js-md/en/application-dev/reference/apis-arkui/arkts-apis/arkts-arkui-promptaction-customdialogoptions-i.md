@@ -142,6 +142,26 @@ Custom content of the dialog box. <br>**NOTE:** <br>The builder needs to be assi
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
+## colorFilterEffect
+
+```TypeScript
+colorFilterEffect?: ColorFilter
+```
+
+Adds a color filter effect to the dialog content. The color filter transforms pixels through a 4x5 color matrix, which can be used to implement visual effects such as eye-care mode and color temperature adjustment. The value is a [ColorFilter] object.
+
+**Type:** [ColorFilter](arkts-arkui-colorfilter-c.md)
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
+
+<!--Device-CustomDialogOptions-colorFilterEffect?: ColorFilter--><!--Device-CustomDialogOptions-colorFilterEffect?: ColorFilter-End-->
+
+**System capability:** SystemCapability.ArkUI.ArkUI.Full
+
 ## cornerRadius
 
 ```TypeScript
