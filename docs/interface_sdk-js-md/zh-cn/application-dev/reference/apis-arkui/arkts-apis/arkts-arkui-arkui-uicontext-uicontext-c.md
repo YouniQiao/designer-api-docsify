@@ -2362,7 +2362,7 @@ getNavigationInfoByUniqueId(id: number): observer.NavigationInfo | undefined
 
 | 类型 | 说明 |
 | --- | --- |
-| [observer.NavigationInfo](../../apis-arkui/arkts-apis/arkts-arkui-arkui-observer.md) &#124; undefined | 返回节点对应的Navigation信息。 |
+| [observer.NavigationInfo](arkts-arkui-uiobserver-navigationinfo-i.md) &#124; undefined | 返回节点对应的Navigation信息。 |
 
 **示例**
 
@@ -5058,10 +5058,6 @@ showTextPickerDialog(style: TextPickerDialogOptions | TextPickerDialogOptionsExt
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | style | [TextPickerDialogOptions](../arkts-components/arkts-arkui-textpicker-comp-textpickerdialogoptions-i.md) &#124; [TextPickerDialogOptionsExt](../arkts-components/arkts-arkui-textpicker-comp-textpickerdialogoptionsext-i.md) | 是 | 配置文本滑动选择器弹窗的参数。 |
-
-**示例**
-
-参见 [showTextPickerDialog](#showtextpickerdialog)
 
 ## showTimePickerDialog
 

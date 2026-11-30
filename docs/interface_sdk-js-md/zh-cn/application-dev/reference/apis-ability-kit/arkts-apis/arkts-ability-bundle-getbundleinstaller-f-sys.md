@@ -34,34 +34,6 @@ function getBundleInstaller(callback: AsyncCallback<BundleInstaller>): void
 | --- | --- | --- | --- |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[BundleInstaller](arkts-ability-bundleinstaller-depr-i-sys.md)&gt; | 是 | 回调函数，返回安装接口对象。 |
 
-<!--Del-->
-**示例**
-
-```TypeScript
-import bundle from '@ohos.bundle';
-import { BusinessError } from '@ohos.base';
-
-bundle.getBundleInstaller().then((data) => {
-  console.info('getBundleInstaller successfully.');
-}).catch((error: BusinessError) => {
-  console.error('getBundleInstaller failed.');
-});
-```
-
-```TypeScript
-import bundle from '@ohos.bundle';
-
-bundle.getBundleInstaller((err, data) => {
-  if (err.code == 0) {
-    console.error('getBundleInstaller successfully.');
-  } else {
-    console.info('getBundleInstaller failed.');
-  }
-});
-```
-
-<!--DelEnd-->
-
 
 ## getBundleInstaller
 
@@ -90,10 +62,3 @@ function getBundleInstaller(): Promise<BundleInstaller>
 | 类型 | 说明 |
 | --- | --- |
 | Promise&lt;[BundleInstaller](arkts-ability-bundleinstaller-depr-i-sys.md)&gt; | Promise对象，返回安装接口对象。 |
-
-<!--Del-->
-**示例**
-
-参见 [getBundleInstaller](#getbundleinstaller)
-
-<!--DelEnd-->

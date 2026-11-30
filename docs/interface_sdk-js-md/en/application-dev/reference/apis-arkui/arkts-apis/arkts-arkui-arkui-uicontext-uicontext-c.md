@@ -2385,7 +2385,7 @@ Get navigation information of the frameNode with uniqueId.
 
 | Type | Description |
 | --- | --- |
-| [observer.NavigationInfo](../../apis-arkui/arkts-apis/arkts-arkui-arkui-observer.md) &#124; undefined | The navigation information of the frameNode with the target uniqueId, or undefined if the frameNode is not existed or does not have navigation information. |
+| [observer.NavigationInfo](arkts-arkui-uiobserver-navigationinfo-i.md) &#124; undefined | The navigation information of the frameNode with the target uniqueId, or undefined if the frameNode is not existed or does not have navigation information. |
 
 **Examples**
 
@@ -5156,10 +5156,6 @@ textPickerDialog display.
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | style | [TextPickerDialogOptions](../arkts-components/arkts-arkui-textpicker-comp-textpickerdialogoptions-i.md) &#124; [TextPickerDialogOptionsExt](../arkts-components/arkts-arkui-textpicker-comp-textpickerdialogoptionsext-i.md) | Yes | Dialog style. |
-
-**Examples**
-
-See [showTextPickerDialog](#showtextpickerdialog)
 
 ## showTimePickerDialog
 

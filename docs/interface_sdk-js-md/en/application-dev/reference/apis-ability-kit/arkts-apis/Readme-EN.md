@@ -1598,73 +1598,73 @@
 - [permissions(Defines all permissions.)](arkts-ability-permissions.md)
   - [Permissions](arkts-ability-permissions-t.md)
 - [@ohos.ability.dataUriUtils(DataUriUtils Module)](arkts-ability-ability-datauriutils.md)
-  - [attachId](arkts-ability-datauriutils-attachid-depr-f.md)
-  - [deleteId](arkts-ability-datauriutils-deleteid-depr-f.md)
-  - [getId](arkts-ability-datauriutils-getid-depr-f.md)
-  - [updateId](arkts-ability-datauriutils-updateid-depr-f.md)
+  - [attachId](arkts-ability-datauriutils-depr-attachid-f.md)
+  - [deleteId](arkts-ability-datauriutils-depr-deleteid-f.md)
+  - [getId](arkts-ability-datauriutils-depr-getid-f.md)
+  - [updateId](arkts-ability-datauriutils-depr-updateid-f.md)
 - [@ohos.ability.wantConstant(wantConstant)](arkts-ability-ability-wantconstant.md)
-  - [Action](arkts-ability-wantconstant-action-depr-e.md)
-  - [Entity](arkts-ability-wantconstant-entity-depr-e.md)
-  - [Flags](arkts-ability-wantconstant-flags-depr-e.md)
+  - [Action](arkts-ability-wantconstant-depr-action-e.md)
+  - [Entity](arkts-ability-wantconstant-depr-entity-e.md)
+  - [Flags](arkts-ability-wantconstant-depr-flags-e.md)
   <!--Del-->
-  - [Flags(system api)](arkts-ability-wantconstant-flags-depr-e-sys.md)<!--DelEnd-->
+  - [Flags(system api)](arkts-ability-wantconstant-depr-flags-e-sys.md)<!--DelEnd-->
 - [@ohos.app.ability.ActionExtensionAbility(ExtensionAbility for Custom Actions)](arkts-ability-app-ability-actionextensionability.md)
   - [ActionExtensionAbility](arkts-ability-app-ability-actionextensionability-actionextensionability-c.md)
 <!--Del-->
 - [@ohos.application.abilityManager](arkts-ability-application-abilitymanager.md)<!--DelEnd-->
   <!--Del-->
-  - [getAbilityRunningInfos(system api)](arkts-ability-abilitymanager-getabilityrunninginfos-depr-f-sys.md)<!--DelEnd-->
+  - [getAbilityRunningInfos(system api)](arkts-ability-abilitymanager-depr-getabilityrunninginfos-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [updateConfiguration(system api)](arkts-ability-abilitymanager-updateconfiguration-depr-f-sys.md)<!--DelEnd-->
+  - [updateConfiguration(system api)](arkts-ability-abilitymanager-depr-updateconfiguration-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [AbilityState(system api)](arkts-ability-abilitymanager-abilitystate-depr-e-sys.md)<!--DelEnd-->
+  - [AbilityState(system api)](arkts-ability-abilitymanager-depr-abilitystate-e-sys.md)<!--DelEnd-->
 - [@ohos.application.appManager(appManager)](arkts-ability-application-appmanager.md)
   <!--Del-->
-  - [clearUpApplicationData(system api)](arkts-ability-appmanager-clearupapplicationdata-depr-f-sys.md)<!--DelEnd-->
-  - [getAppMemorySize](arkts-ability-appmanager-getappmemorysize-depr-f.md)
+  - [clearUpApplicationData(system api)](arkts-ability-appmanager-depr-clearupapplicationdata-f-sys.md)<!--DelEnd-->
+  - [getAppMemorySize](arkts-ability-appmanager-depr-getappmemorysize-f.md)
   <!--Del-->
-  - [getForegroundApplications(system api)](arkts-ability-appmanager-getforegroundapplications-depr-f-sys.md)<!--DelEnd-->
+  - [getForegroundApplications(system api)](arkts-ability-appmanager-depr-getforegroundapplications-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [getProcessRunningInformation(system api)](arkts-ability-appmanager-getprocessrunninginformation-depr-f-sys.md)<!--DelEnd-->
-  - [getProcessRunningInfos](arkts-ability-appmanager-getprocessrunninginfos-depr-f.md)
-  - [isRamConstrainedDevice](arkts-ability-appmanager-isramconstraineddevice-depr-f.md)
-  - [isRunningInStabilityTest](arkts-ability-appmanager-isrunninginstabilitytest-depr-f.md)
+  - [getProcessRunningInformation(system api)](arkts-ability-appmanager-depr-getprocessrunninginformation-f-sys.md)<!--DelEnd-->
+  - [getProcessRunningInfos](arkts-ability-appmanager-depr-getprocessrunninginfos-f.md)
+  - [isRamConstrainedDevice](arkts-ability-appmanager-depr-isramconstraineddevice-f.md)
+  - [isRunningInStabilityTest](arkts-ability-appmanager-depr-isrunninginstabilitytest-f.md)
   <!--Del-->
-  - [killProcessesByBundleName(system api)](arkts-ability-appmanager-killprocessesbybundlename-depr-f-sys.md)<!--DelEnd-->
+  - [killProcessesByBundleName(system api)](arkts-ability-appmanager-depr-killprocessesbybundlename-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [killProcessWithAccount(system api)](arkts-ability-appmanager-killprocesswithaccount-depr-f-sys.md)<!--DelEnd-->
+  - [killProcessWithAccount(system api)](arkts-ability-appmanager-depr-killprocesswithaccount-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [registerApplicationStateObserver(system api)](arkts-ability-appmanager-registerapplicationstateobserver-depr-f-sys.md)<!--DelEnd-->
+  - [registerApplicationStateObserver(system api)](arkts-ability-appmanager-depr-registerapplicationstateobserver-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [unregisterApplicationStateObserver(system api)](arkts-ability-appmanager-unregisterapplicationstateobserver-depr-f-sys.md)<!--DelEnd-->
+  - [unregisterApplicationStateObserver(system api)](arkts-ability-appmanager-depr-unregisterapplicationstateobserver-f-sys.md)<!--DelEnd-->
 - [@ohos.application.Configuration(Configuration)](arkts-ability-application-configuration.md)
-  - [Configuration](arkts-ability-application-configuration-configuration-depr-i.md)
+  - [Configuration](arkts-ability-configuration-depr-configuration-i.md)
 - [@ohos.application.ConfigurationConstant(ConfigurationConstant)](arkts-ability-application-configurationconstant.md)
-  - [ColorMode](arkts-ability-configurationconstant-colormode-depr-e.md)
+  - [ColorMode](arkts-ability-configurationconstant-depr-colormode-e.md)
 <!--Del-->
 - [@ohos.application.missionManager](arkts-ability-application-missionmanager.md)<!--DelEnd-->
   <!--Del-->
-  - [clearAllMissions(system api)](arkts-ability-missionmanager-clearallmissions-depr-f-sys.md)<!--DelEnd-->
+  - [clearAllMissions(system api)](arkts-ability-missionmanager-depr-clearallmissions-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [clearMission(system api)](arkts-ability-missionmanager-clearmission-depr-f-sys.md)<!--DelEnd-->
+  - [clearMission(system api)](arkts-ability-missionmanager-depr-clearmission-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [getMissionInfo(system api)](arkts-ability-missionmanager-getmissioninfo-depr-f-sys.md)<!--DelEnd-->
+  - [getMissionInfo(system api)](arkts-ability-missionmanager-depr-getmissioninfo-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [getMissionInfos(system api)](arkts-ability-missionmanager-getmissioninfos-depr-f-sys.md)<!--DelEnd-->
+  - [getMissionInfos(system api)](arkts-ability-missionmanager-depr-getmissioninfos-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [getMissionSnapShot(system api)](arkts-ability-missionmanager-getmissionsnapshot-depr-f-sys.md)<!--DelEnd-->
+  - [getMissionSnapShot(system api)](arkts-ability-missionmanager-depr-getmissionsnapshot-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [lockMission(system api)](arkts-ability-missionmanager-lockmission-depr-f-sys.md)<!--DelEnd-->
+  - [lockMission(system api)](arkts-ability-missionmanager-depr-lockmission-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [moveMissionToFront(system api)](arkts-ability-missionmanager-movemissiontofront-depr-f-sys.md)<!--DelEnd-->
+  - [moveMissionToFront(system api)](arkts-ability-missionmanager-depr-movemissiontofront-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [registerMissionListener(system api)](arkts-ability-missionmanager-registermissionlistener-depr-f-sys.md)<!--DelEnd-->
+  - [registerMissionListener(system api)](arkts-ability-missionmanager-depr-registermissionlistener-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [unlockMission(system api)](arkts-ability-missionmanager-unlockmission-depr-f-sys.md)<!--DelEnd-->
+  - [unlockMission(system api)](arkts-ability-missionmanager-depr-unlockmission-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [unregisterMissionListener(system api)](arkts-ability-missionmanager-unregistermissionlistener-depr-f-sys.md)<!--DelEnd-->
+  - [unregisterMissionListener(system api)](arkts-ability-missionmanager-depr-unregistermissionlistener-f-sys.md)<!--DelEnd-->
 - [@ohos.application.Want(Want)](arkts-ability-application-want.md)
-  - [Want](arkts-ability-application-want-want-depr-c.md)
+  - [Want](arkts-ability-want-depr-want-c.md)
 - [@ohos.bundle(Bundle Module)](arkts-ability-bundle.md)
   <!--Del-->
   - [cleanBundleCacheFiles(system api)](arkts-ability-bundle-cleanbundlecachefiles-f-sys.md)<!--DelEnd-->
@@ -1748,19 +1748,19 @@
   <!--Del-->
   - [getRemoteAbilityInfos(system api)](arkts-ability-distributedbundle-getremoteabilityinfos-f-sys.md)<!--DelEnd-->
 - [@ohos.wantAgent(WantAgent Module)](arkts-ability-wantagent.md)
-  - [wantAgent](arkts-ability-wantagent-depr-n.md)
-    - [cancel](arkts-ability-wantagent-cancel-depr-f.md)
-    - [equal](arkts-ability-wantagent-equal-depr-f.md)
-    - [getBundleName](arkts-ability-wantagent-getbundlename-depr-f.md)
-    - [getUid](arkts-ability-wantagent-getuid-depr-f.md)
+  - [wantAgent](arkts-ability-wantagent-depr-wantagent-n.md)
+    - [cancel](arkts-ability-wantagent-depr-cancel-f.md)
+    - [equal](arkts-ability-wantagent-depr-equal-f.md)
+    - [getBundleName](arkts-ability-wantagent-depr-getbundlename-f.md)
+    - [getUid](arkts-ability-wantagent-depr-getuid-f.md)
     <!--Del-->
-    - [getWant(system api)](arkts-ability-wantagent-getwant-depr-f-sys.md)<!--DelEnd-->
-    - [getWantAgent](arkts-ability-wantagent-getwantagent-depr-f.md)
-    - [trigger](arkts-ability-wantagent-trigger-depr-f.md)
-    - [CompleteData](arkts-ability-wantagent-completedata-depr-i.md)
-    - [OperationType](arkts-ability-wantagent-operationtype-depr-e.md)
-    - [WantAgentFlags](arkts-ability-wantagent-wantagentflags-depr-e.md)
-  - [WantAgent](arkts-ability-wantagent-depr-t.md)
+    - [getWant(system api)](arkts-ability-wantagent-depr-getwant-f-sys.md)<!--DelEnd-->
+    - [getWantAgent](arkts-ability-wantagent-depr-getwantagent-f.md)
+    - [trigger](arkts-ability-wantagent-depr-trigger-f.md)
+    - [CompleteData](arkts-ability-wantagent-depr-completedata-i.md)
+    - [OperationType](arkts-ability-wantagent-depr-operationtype-e.md)
+    - [WantAgentFlags](arkts-ability-wantagent-depr-wantagentflags-e.md)
+  - [WantAgent](arkts-ability-wantagent-depr-wantagent-t.md)
 - [@system.package(Bundle Management)](arkts-ability-system-package.md)
   - [Package](arkts-ability-system-package-package-c.md)
   - [CheckPackageHasInstalledOptions](arkts-ability-system-package-checkpackagehasinstalledoptions-i.md)

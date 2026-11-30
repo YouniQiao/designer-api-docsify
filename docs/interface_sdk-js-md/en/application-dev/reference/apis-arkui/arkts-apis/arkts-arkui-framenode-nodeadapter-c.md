@@ -422,7 +422,7 @@ Reloads a specified number of items starting from a specific index.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| start | number | Yes | Starting index of the items to reload. <br>Value range: 0, +∞). |
+| start | number | Yes | Starting index of the items to reload. <br>Value range: [0, +∞). |
 | count | number | Yes | Number of the items to reload. <br>Value range: [0, +∞). |
 
 ## removeItem
@@ -487,7 +487,3 @@ Get the total number of node count.
 <!--Device-NodeAdapter-get totalNodeCount(): number--><!--Device-NodeAdapter-get totalNodeCount(): number-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
-
-**Examples**
-
-See the example for [NodeAdapter Usage Example.

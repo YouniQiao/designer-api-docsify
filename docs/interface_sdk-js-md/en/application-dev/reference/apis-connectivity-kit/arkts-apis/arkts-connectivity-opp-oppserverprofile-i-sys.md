@@ -116,24 +116,6 @@ Obtains the information about the file that is being transferred.
 | 2900099 | Failed to obtain the current transmission information. |
 | 2903004 | Current Transfer Information is empty. |
 
-<!--Del-->
-**Examples**
-
-```TypeScript
-import { BusinessError } from '@kit.BasicServicesKit';
-import { fileIo } from '@kit.CoreFileKit';
-import { opp } from '@kit.ConnectivityKit';
-// Create fileHolders.
-try {
-    let oppProfile = opp.createOppServerProfile();
-    let data = oppProfile.getCurrentTransferInformation();
-} catch (err) {
-      console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
-}
-```
-
-<!--DelEnd-->
-
 ## off('transferStateChange')
 
 ```TypeScript

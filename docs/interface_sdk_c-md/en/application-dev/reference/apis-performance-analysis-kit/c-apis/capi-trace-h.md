@@ -2,7 +2,7 @@
 
 ## Overview
 
-Defines APIs of the **HiTraceMeter** and **HiTraceChain** modules for performance tracing and distributed tracing. The vertical bar (\|) is used as the separator in user-mode trace format. Therefore, the string parameters passed by the HiTraceMeter APIs must exclude this character to avoid trace parsing exceptions. The maximum length of a user-mode trace is 512 characters. Excess characters will be truncated.
+Defines APIs of the **HiTraceMeter** and **HiTraceChain** modules for performance tracing and distributed tracing. The vertical bar (\\|) is used as the separator in user-mode trace format. Therefore, the string parameters passed by the HiTraceMeter APIs must exclude this character to avoid trace parsing exceptions. The maximum length of a user-mode trace is 512 characters. Excess characters will be truncated.
 
 **Library**: libhitrace_ndk.z.so
 

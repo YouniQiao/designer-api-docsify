@@ -91,10 +91,3 @@ function suspend(isImmediate?: boolean, mode?: InvokeMode): void | Promise<void>
 | [4900701](../errorcode-power.md#4900701-设备灭屏失败) | Failed to suspend the device. Possible causes:         1. Not allowed to turn off the screen during the exam. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. This API cannot work in car devices. |
-
-<!--Del-->
-**示例**
-
-参见 [suspend](#suspend)
-
-<!--DelEnd-->

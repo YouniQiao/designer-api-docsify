@@ -374,16 +374,6 @@ public ref<T>(propName: string): AbstractProperty<T> | undefined
 | --- | --- |
 | [AbstractProperty](arkts-arkui-abstractproperty-i.md)&lt;T&gt; &#124; undefined | 返回LocalStorage中propName对应属性的引用，如果LocalStorage中不存在对应的propName，则返回undefined。 |
 
-**示例**
-
-```TypeScript
-let initialData: Record<string, number> = { 'PropA': 47 };
-let storage: LocalStorage = new LocalStorage(initialData);
-let refToPropA1: AbstractProperty<number> | undefined = storage.ref('PropA');
-let refToPropA2: AbstractProperty<number> | undefined = storage.ref('PropA'); // refToPropA2.get() == 47
-refToPropA1?.set(48); // refToPropA1.get() == refToPropA2.get() == 48
-```
-
 ## set
 
 ```TypeScript
@@ -539,15 +529,6 @@ public setAndRef<T>(propName: string, defaultValue: T): AbstractProperty<T>
 | 类型 | 说明 |
 | --- | --- |
 | [AbstractProperty](arkts-arkui-abstractproperty-i.md)&lt;T&gt; | AbstractProperty<T>的实例，为LocalStorage中propName对应属性的引用。 |
-
-**示例**
-
-```TypeScript
-let initialData: Record<string, number> = { 'PropA': 47 };
-let storage: LocalStorage = new LocalStorage(initialData);
-let ref1: AbstractProperty<number> = storage.setAndRef('PropB', 49); // 用默认值49创建PropB
-let ref2: AbstractProperty<number> = storage.setAndRef('PropA', 50); // PropA已存在，值为47
-```
 
 ## setOrCreate
 

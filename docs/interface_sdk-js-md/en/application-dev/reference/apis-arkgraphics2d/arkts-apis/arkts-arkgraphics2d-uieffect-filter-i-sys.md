@@ -789,59 +789,6 @@ Adds a dispersion effect controlled by a displacement map to the component conte
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 
-<!--Del-->
-**Examples**
-
-```TypeScript
-import {image} from '@kit.ImageKit';
-import {common2D, uiEffect} from '@kit.ArkGraphics2D';
-import {common} from '@kit.AbilityKit';
-
-@Entry
-@Component
-struct MaskDispersion {
-  @State pixelMap: PixelMap | null = null;
-  @State src: common2D.Rect = { left: 0, top: 0, right: 1.0, bottom: 1.0 };
-  @State dst: common2D.Rect = { left: 0, top: 0, right: 1.0, bottom: 1.0 };
-  @State fillColor: uiEffect.Color = { red: 0, green: 0, blue: 0, alpha: 0 };
-
-  onPageShow(): void {
-    let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
-    context.resourceManager.getMediaByName('mask_alpha').then(val => {
-      let buffer = val.buffer.slice(0, val.buffer.byteLength);
-      let imageSource = image.createImageSource(buffer);
-      imageSource.createPixelMap().then(pixelMap => {
-        this.pixelMap = pixelMap;
-      })
-    })
-  }
-  
-  build() {
-    if (this.pixelMap) {
-      Stack() {
-        Image($rawfile('test.png'))
-        Row()  
-          .width('100%')
-          .height('100%')
-          // Add a dispersion effect controlled by a displacement map to the component content.
-          .backgroundFilter(uiEffect.createFilter().maskDispersion(
-            uiEffect.Mask.createPixelMapMask(this.pixelMap!, this.src, this.dst, this.fillColor),
-            1.0,
-            [0.5, -0.5],
-            [0.0, 0.0],
-            [-0.5, 0.5]))
-      }
-    } else {
-      Stack() {
-        Image($rawfile('test.png'))
-      }
-    }
-  }
-}
-```
-
-<!--DelEnd-->
-
 ## maskTransition
 
 ```TypeScript
@@ -1003,32 +950,6 @@ Adds a radius linear gradient blur effect to the component content.
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-
-<!--Del-->
-**Examples**
-
-```TypeScript
-import { uiEffect } from '@kit.ArkGraphics2D';
-
-@Entry
-@Component
-struct RadiusGradientBlurExample {
-  @State blurRadiusExample: number = 64;
-  @State linearGradientBlurOptionsExample: LinearGradientBlurOptions =
-    {fractionStops: [[0.0, 0.0], [1.0, 1.0]], direction: GradientDirection.Bottom};
-
-  build() {
-    Column() {
-      Image($rawfile('test.png'))
-        // Add a radius-based linear gradient blur effect to the component content.
-        .compositingFilter(uiEffect.createFilter().radiusGradientBlur(this.blurRadiusExample,
-          this.linearGradientBlurOptionsExample))
-    }
-  }
-}
-```
-
-<!--DelEnd-->
 
 ## spinBlur
 

@@ -201,28 +201,3 @@ moduleName?: string
 <!--Device-AbilityMonitor-moduleName?: string--><!--Device-AbilityMonitor-moduleName?: string-End-->
 
 **系统能力：** SystemCapability.Ability.AbilityRuntime.Core
-
-**示例**
-
-```TypeScript
-import { abilityDelegatorRegistry } from '@kit.TestKit';
-import { UIAbility } from '@kit.AbilityKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-
-function onAbilityCreateCallback(data: UIAbility) {
-  console.info(`onAbilityCreateCallback, data: ${JSON.stringify(data)}`);
-}
-
-let monitor: abilityDelegatorRegistry.AbilityMonitor = {
-  abilityName: 'abilityname',
-  moduleName: 'moduleName',
-  onAbilityCreate: onAbilityCreateCallback
-}
-
-let abilityDelegator: abilityDelegatorRegistry.AbilityDelegator = abilityDelegatorRegistry.getAbilityDelegator();
-abilityDelegator.addAbilityMonitor(monitor, (error: BusinessError) => {
-  if (error) {
-    console.error(`Failed to add ability monitor. Code: ${error.code}, message: ${error.message}`);
-  }
-});
-```

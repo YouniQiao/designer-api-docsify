@@ -44,32 +44,6 @@ PixelMapDrawableDescriptor的构造函数。
 | --- | --- | --- | --- |
 | src | [image.PixelMap](../../apis-image-kit/arkts-apis/arkts-image-image-pixelmap-i.md) | 否 | PixelMap类型参数，存储 PixelMap 图片数据。 |
 
-**示例**
-
-通过ResourceStr创建PixelMapDrawableDescriptor，示例代码如下。
-
-```TypeScript
-// xxx.ets
-import { DrawableDescriptor, PixelMapDrawableDescriptor } from '@kit.ArkUI';
-
-@Entry
-@Component
-struct PixelMapDrawableDescriptorExample {
-  // 使用Resource创建PixelMapDrawableDescriptor
-  // $r('app.media.icon')需要替换为开发者所需的图像资源文件。
-  @State drawable: DrawableDescriptor = new PixelMapDrawableDescriptor($r('app.media.icon'))
-
-  build() {
-    Column() {
-      Image(this.drawable)
-        .width(100)
-        .height(100)
-        .margin({ bottom: 20 })
-    }
-  }
-}
-```
-
 ## constructor
 
 ```TypeScript

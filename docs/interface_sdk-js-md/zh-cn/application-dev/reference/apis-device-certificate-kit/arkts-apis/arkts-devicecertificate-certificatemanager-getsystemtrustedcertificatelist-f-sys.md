@@ -109,10 +109,3 @@ function getSystemTrustedCertificateList(certAlg: CertAlgorithm): Promise<CMResu
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [17500001](../errorcode-certManager.md#17500001-内部错误) | Internal error. Possible causes: <br>1. IPC communication failed; <br>2. Memory operation error; <br>3. File operation error. Please try again. |
 | [17500011](../errorcode-certManager.md#17500011-入参校验失败) | The input parameters validation failed. For example, the parameter format is incorrect or the value range is invalid. |
-
-<!--Del-->
-**示例**
-
-参见 [getSystemTrustedCertificateList](#getsystemtrustedcertificatelist)
-
-<!--DelEnd-->

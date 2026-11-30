@@ -489,39 +489,6 @@ static deleteLocalAssetsPermanentlyWithUri(context: Context, assetUris: Array<st
 | 13900020 | Invalid argument |
 | 14000011 | Internal system error. It is recommended to retry and check the logs. <br>Possible causes: <br>1. Database corrupted; <br>2. The file system is abnormal; <br>3. The IPC request timed out. |
 
-<!--Del-->
-**示例**
-
-```TypeScript
-import { dataSharePredicates } from '@kit.ArkData';
-
-async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper, context: Context) {
-    console.info('deleteLocalAssetsPermanentlyWithUriDemo');
-    let predicates: dataSharePredicates.DataSharePredicates = new dataSharePredicates.DataSharePredicates();
-    let fetchOptions: photoAccessHelper.FetchOptions = {
-    fetchColumns: [],
-    predicates: predicates
-    };
-    try {
-        let  photoUris: Array<string> = [];
-        let fetchResult: photoAccessHelper.FetchResult<photoAccessHelper.PhotoAsset> = await phAccessHelper.getAssets(fetchOptions);
-        let assets: Array<photoAccessHelper.PhotoAsset> = await fetchResult.getAllObjects();
-        for (const asset of assets) {
-            if (!asset?.uri) {
-                continue; 
-            }
-            let uri:string = asset.uri.trim();
-            photoUris.push(uri);
-        }
-        await photoAccessHelper.MediaAssetChangeRequest.deleteLocalAssetsPermanentlyWithUri(context, photoUris);
-    } catch (err) {
-    console.error(`deleteLocalAssetsPermanentlyWithUriDemo failed with error: ${err.code}, ${err.message}`);
-}
-}
-```
-
-<!--DelEnd-->
-
 ## deleteLocalAssetsWithUri
 
 ```TypeScript

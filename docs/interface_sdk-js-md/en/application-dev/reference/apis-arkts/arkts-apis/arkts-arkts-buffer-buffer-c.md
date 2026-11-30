@@ -262,16 +262,6 @@ Fills this **Buffer** object at the specified position. By default, data is fill
 | --- | --- |
 | [10200001](../errorcode-utils.md#10200001-value-out-of-range) | The value of "[offset/end]" is out of range. It must be &gt;= 0 and &lt;= [right range]. Received value is: [offset/end] |
 
-**Examples**
-
-```TypeScript
-import { buffer } from '@kit.ArkTS';
-
-let b = buffer.allocUninitializedFromPool(50).fill('h');
-console.info(b.toString());
-// Output: hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh
-```
-
 ## includes
 
 ```TypeScript
@@ -302,18 +292,6 @@ Checks whether this **Buffer** object contains the specified value.
 | --- | --- |
 | boolean | Check result. The value **true** is returned if the object contains the specified value; otherwise, **false** is returned. |
 
-**Examples**
-
-```TypeScript
-import { buffer } from '@kit.ArkTS';
-
-let buf = buffer.from('this is a buffer');
-console.info(buf.includes('this').toString());
-// Output: true
-console.info(buf.includes('be').toString());
-// Output: false
-```
-
 ## indexOf
 
 ```TypeScript
@@ -343,18 +321,6 @@ Obtains the index of the first occurrence of the specified value in this **Buffe
 | Type | Description |
 | --- | --- |
 | number | Index obtained. |
-
-**Examples**
-
-```TypeScript
-import { buffer } from '@kit.ArkTS';
-
-let buf = buffer.from('this is a buffer');
-console.info(buf.indexOf('this').toString());
-// Output: 0
-console.info(buf.indexOf('is').toString());
-// Output: 2
-```
 
 ## keys
 
@@ -427,18 +393,6 @@ Obtains the index of the last occurrence of the specified value in this **Buffer
 | Type | Description |
 | --- | --- |
 | number | Index obtained. |
-
-**Examples**
-
-```TypeScript
-import { buffer } from '@kit.ArkTS';
-
-let buf = buffer.from('this buffer is a buffer');
-console.info(buf.lastIndexOf('this').toString());
-// Output: 0
-console.info(buf.lastIndexOf('buffer').toString());
-// Output: 17
-```
 
 ## readBigInt64BE
 
@@ -1954,7 +1908,7 @@ console.info("result = " + result);
 writeBigUInt64BE(value: bigint, offset?: number): number
 ```
 
-Writes a 64-bit, big-endian, signed big integer to this **Buffer** object at the specified offset.
+Writes a 64-bit, big-endian, unsigned big integer to this **Buffer** object at the specified offset.
 
 **Since:** 9
 

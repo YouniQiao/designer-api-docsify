@@ -341,10 +341,6 @@ createPhotoOutput(profile: Profile, surfaceId: string): PhotoOutput
 | --- | --- |
 | [7400101](../errorcode-camera.md#7400101-无效入参) | Parameter missing or parameter type incorrect. |
 
-**示例**
-
-参见 [createPhotoOutput](#createphotooutput)
-
 ## createPreviewOutput
 
 ```TypeScript

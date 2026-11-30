@@ -580,50 +580,6 @@ This method should be called for every BLE peripheral device that has requested 
 | 2900099 | Operation failed. |
 | 2901004 | The connection is congested. |
 
-**Examples**
-
-```TypeScript
-import { AsyncCallback, BusinessError } from '@kit.BasicServicesKit';
-let arrayBufferC = new ArrayBuffer(8);
-let notifyCharacter: ble.NotifyCharacteristic = {
-    serviceUuid: '00001810-0000-1000-8000-00805F9B34FB',
-    characteristicUuid: '00001820-0000-1000-8000-00805F9B34FB',
-    characteristicValue: arrayBufferC,
-    confirm: true
-};
-try {
-    let gattServer: ble.GattServer = ble.createGattServer();
-    gattServer.notifyCharacteristicChanged('XX:XX:XX:XX:XX:XX', notifyCharacter, (err: BusinessError) => {
-        if (err) {
-            console.error('notifyCharacteristicChanged callback failed');
-        } else {
-            console.info('notifyCharacteristicChanged callback successful');
-        }
-    });
-} catch (err) {
-    console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
-}
-```
-
-```TypeScript
-import { AsyncCallback, BusinessError } from '@kit.BasicServicesKit';
-let arrayBufferC = new ArrayBuffer(8);
-let notifyCharacter: ble.NotifyCharacteristic = {
-    serviceUuid: '00001810-0000-1000-8000-00805F9B34FB',
-    characteristicUuid: '00001820-0000-1000-8000-00805F9B34FB',
-    characteristicValue: arrayBufferC,
-    confirm: true
-};
-try {
-    let gattServer: ble.GattServer = ble.createGattServer();
-    gattServer.notifyCharacteristicChanged('XX:XX:XX:XX:XX:XX', notifyCharacter).then(() => {
-        console.info('notifyCharacteristicChanged promise successful');
-    });
-} catch (err) {
-    console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
-}
-```
-
 ## off('characteristicRead')
 
 ```TypeScript

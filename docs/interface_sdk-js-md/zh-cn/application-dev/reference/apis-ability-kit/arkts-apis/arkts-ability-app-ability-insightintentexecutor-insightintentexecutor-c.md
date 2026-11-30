@@ -159,10 +159,6 @@ executionContext为系统在实现方进程重建的按次执行上下文。仅�
 | --- | --- |
 | [insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md) &#124; Promise&lt;[insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md)&gt; | Intent execution result or a Promise object containing the intent execution result, representing the data returned to the system entry point from this intent execution. |
 
-**示例**
-
-参见 [onExecuteInServiceExtensionAbility](#onexecuteinserviceextensionability)
-
 ## onExecuteInUIAbilityBackgroundMode
 
 ```TypeScript
@@ -291,10 +287,6 @@ executionContext为系统在实现方进程重建的按次执行上下文。仅�
 | 类型 | 说明 |
 | --- | --- |
 | [insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md) &#124; Promise&lt;[insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md)&gt; | Intent execution result or a Promise object containing the intent execution result, representing the data returned to the system entry point from this intent execution. |
-
-**示例**
-
-参见 [onExecuteInUIAbilityBackgroundMode](#onexecuteinuiabilitybackgroundmode)
 
 ## onExecuteInUIAbilityForegroundMode
 
@@ -454,10 +446,6 @@ executionContext为系统在实现方进程重建的按次执行上下文。仅�
 | 类型 | 说明 |
 | --- | --- |
 | [insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md) &#124; Promise&lt;[insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md)&gt; | Intent execution result or a Promise object containing the intent execution result, representing the data returned to the system entry point from this intent execution. |
-
-**示例**
-
-参见 [onExecuteInUIAbilityForegroundMode](#onexecuteinuiabilityforegroundmode)
 
 ## onExecuteInUIExtensionAbility
 

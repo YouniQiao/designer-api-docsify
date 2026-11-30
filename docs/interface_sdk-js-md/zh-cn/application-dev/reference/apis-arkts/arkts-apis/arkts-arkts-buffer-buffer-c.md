@@ -262,16 +262,6 @@ fill(
 | --- | --- |
 | [10200001](../errorcode-utils.md#10200001-参数范围越界错误) | The value of "[offset/end]" is out of range. It must be &gt;= 0 and &lt;= [right range]. Received value is: [offset/end] |
 
-**示例**
-
-```TypeScript
-import { buffer } from '@kit.ArkTS';
-
-let b = buffer.allocUninitializedFromPool(50).fill('h');
-console.info(b.toString());
-// 输出结果：hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh
-```
-
 ## includes
 
 ```TypeScript
@@ -302,18 +292,6 @@ includes(value: string | number | Buffer | Uint8Array, byteOffset?: number, enco
 | --- | --- |
 | boolean | 存在为true，否则为false。 |
 
-**示例**
-
-```TypeScript
-import { buffer } from '@kit.ArkTS';
-
-let buf = buffer.from('this is a buffer');
-console.info(buf.includes('this').toString());
-// 输出结果：true
-console.info(buf.includes('be').toString());
-// 输出结果：false
-```
-
 ## indexOf
 
 ```TypeScript
@@ -343,18 +321,6 @@ indexOf(value: string | number | Buffer | Uint8Array, byteOffset?: number, encod
 | 类型 | 说明 |
 | --- | --- |
 | number | 第一次出现位置。 |
-
-**示例**
-
-```TypeScript
-import { buffer } from '@kit.ArkTS';
-
-let buf = buffer.from('this is a buffer');
-console.info(buf.indexOf('this').toString());
-// 输出结果：0
-console.info(buf.indexOf('is').toString());
-// 输出结果：2
-```
 
 ## keys
 
@@ -427,18 +393,6 @@ lastIndexOf(value: string | number | Buffer | Uint8Array, byteOffset?: number, e
 | 类型 | 说明 |
 | --- | --- |
 | number | 最后一次出现`value`值的索引。 |
-
-**示例**
-
-```TypeScript
-import { buffer } from '@kit.ArkTS';
-
-let buf = buffer.from('this buffer is a buffer');
-console.info(buf.lastIndexOf('this').toString());
-// 输出结果：0
-console.info(buf.lastIndexOf('buffer').toString());
-// 输出结果：17
-```
 
 ## readBigInt64BE
 

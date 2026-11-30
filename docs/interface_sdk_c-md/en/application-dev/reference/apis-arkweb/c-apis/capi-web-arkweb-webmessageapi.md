@@ -92,7 +92,6 @@ Sets the message type. @param webMessage Pointer to the message struct. @param t
 
 | Parameter | Description |
 | -- | -- |
-| [ArkWeb_WebMessagePtr](capi-web-arkweb-webmessage8h.md) webMessage | Pointer to the message struct. @param type Message type. |
 | [ArkWeb_WebMessagePtr](capi-web-arkweb-webmessage8h.md) webMessage | Pointer to the message struct. |
 |  [ArkWeb_WebMessageType](capi-arkweb-type-h.md#arkweb_webmessagetype) type | Message type. |
 

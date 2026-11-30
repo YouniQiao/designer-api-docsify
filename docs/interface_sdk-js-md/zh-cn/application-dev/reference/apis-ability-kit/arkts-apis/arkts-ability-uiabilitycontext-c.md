@@ -2356,10 +2356,6 @@ showAbility(params: ShowParams): Promise<void>
 | [16000050](../errorcode-ability.md#16000050-内部错误) | Internal error. Possible causes: 1. Connect to system service failed; 2.System service failed to communicate with dependency module. |
 | [16000067](../errorcode-ability.md#16000067-ability启动参数校验失败) | The StartOptions check failed. |
 
-**示例**
-
-参见 [showAbility](#showability)
-
 ## startAbility
 
 ```TypeScript

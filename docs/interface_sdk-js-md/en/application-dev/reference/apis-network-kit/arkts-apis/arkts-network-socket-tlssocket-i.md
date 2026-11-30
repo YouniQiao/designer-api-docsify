@@ -668,37 +668,6 @@ Obtains the local digital certificate after a **TLSSocket** connection is establ
 | [2303504](../errorcode-net-socket.md#2303504-x509-failed-to-look-up-the-x509-certificate) | An error occurred when verifying the X.509 certificate. |
 | [2300002](../errorcode-net-socket.md#2300002-system-internal-error) | System internal error. |
 
-**Examples**
-
-```TypeScript
-import { socket } from '@kit.NetworkKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-
-let tls: socket.TLSSocket = socket.constructTLSSocketInstance();
-tls.getCertificate((err: BusinessError, data: socket.X509CertRawData) => {
-  if (err) {
-    console.error("getCertificate callback error = " + err);
-  } else {
-    console.info("getCertificate callback = " + data);
-  }
-});
-```
-
-```TypeScript
-import { socket } from '@kit.NetworkKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-import { util } from '@kit.ArkTS';
-
-let tls: socket.TLSSocket = socket.constructTLSSocketInstance();
-tls.getCertificate().then((data: socket.X509CertRawData) => {
-  const decoder = util.TextDecoder.create();
-  const str = decoder.decodeToString(data.data);
-  console.info("getCertificate: " + str);
-}).catch((err: BusinessError) => {
-  console.error("failed" + err);
-});
-```
-
 ## getCertificate
 
 ```TypeScript
@@ -726,37 +695,6 @@ Obtains the local digital certificate after a **TLSSocket** connection is establ
 | [2303501](../errorcode-net-socket.md#2303501-null-ssl) | SSL is null. |
 | [2303504](../errorcode-net-socket.md#2303504-x509-failed-to-look-up-the-x509-certificate) | An error occurred when verifying the X.509 certificate. |
 | [2300002](../errorcode-net-socket.md#2300002-system-internal-error) | System internal error. |
-
-**Examples**
-
-```TypeScript
-import { socket } from '@kit.NetworkKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-
-let tls: socket.TLSSocket = socket.constructTLSSocketInstance();
-tls.getCertificate((err: BusinessError, data: socket.X509CertRawData) => {
-  if (err) {
-    console.error("getCertificate callback error = " + err);
-  } else {
-    console.info("getCertificate callback = " + data);
-  }
-});
-```
-
-```TypeScript
-import { socket } from '@kit.NetworkKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-import { util } from '@kit.ArkTS';
-
-let tls: socket.TLSSocket = socket.constructTLSSocketInstance();
-tls.getCertificate().then((data: socket.X509CertRawData) => {
-  const decoder = util.TextDecoder.create();
-  const str = decoder.decodeToString(data.data);
-  console.info("getCertificate: " + str);
-}).catch((err: BusinessError) => {
-  console.error("failed" + err);
-});
-```
 
 ## getCipherSuite
 
@@ -1089,40 +1027,6 @@ Obtains the digital certificate of the server after a **TLSSocket** connection i
 | [2303501](../errorcode-net-socket.md#2303501-null-ssl) | SSL is null. |
 | [2300002](../errorcode-net-socket.md#2300002-system-internal-error) | System internal error. |
 
-**Examples**
-
-```TypeScript
-import { socket } from '@kit.NetworkKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-import { util } from '@kit.ArkTS';
-
-let tls: socket.TLSSocket = socket.constructTLSSocketInstance();
-tls.getRemoteCertificate((err: BusinessError, data: socket.X509CertRawData) => {
-  if (err) {
-    console.error("getRemoteCertificate callback error = " + err);
-  } else {
-    const decoder = util.TextDecoder.create();
-    const str = decoder.decodeToString(data.data);
-    console.info("getRemoteCertificate callback = " + str);
-  }
-});
-```
-
-```TypeScript
-import { socket } from '@kit.NetworkKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-import { util } from '@kit.ArkTS';
-
-let tls: socket.TLSSocket = socket.constructTLSSocketInstance();
-tls.getRemoteCertificate().then((data: socket.X509CertRawData) => {
-  const decoder = util.TextDecoder.create();
-  const str = decoder.decodeToString(data.data);
-  console.info("getRemoteCertificate:" + str);
-}).catch((err: BusinessError) => {
-  console.error("failed" + err);
-});
-```
-
 ## getRemoteCertificate
 
 ```TypeScript
@@ -1149,40 +1053,6 @@ Obtains the digital certificate of the server after a **TLSSocket** connection i
 | --- | --- |
 | [2303501](../errorcode-net-socket.md#2303501-null-ssl) | SSL is null. |
 | [2300002](../errorcode-net-socket.md#2300002-system-internal-error) | System internal error. |
-
-**Examples**
-
-```TypeScript
-import { socket } from '@kit.NetworkKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-import { util } from '@kit.ArkTS';
-
-let tls: socket.TLSSocket = socket.constructTLSSocketInstance();
-tls.getRemoteCertificate((err: BusinessError, data: socket.X509CertRawData) => {
-  if (err) {
-    console.error("getRemoteCertificate callback error = " + err);
-  } else {
-    const decoder = util.TextDecoder.create();
-    const str = decoder.decodeToString(data.data);
-    console.info("getRemoteCertificate callback = " + str);
-  }
-});
-```
-
-```TypeScript
-import { socket } from '@kit.NetworkKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-import { util } from '@kit.ArkTS';
-
-let tls: socket.TLSSocket = socket.constructTLSSocketInstance();
-tls.getRemoteCertificate().then((data: socket.X509CertRawData) => {
-  const decoder = util.TextDecoder.create();
-  const str = decoder.decodeToString(data.data);
-  console.info("getRemoteCertificate:" + str);
-}).catch((err: BusinessError) => {
-  console.error("failed" + err);
-});
-```
 
 ## getSignatureAlgorithms
 

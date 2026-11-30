@@ -158,10 +158,6 @@ executionContext is a per-execution context rebuilt by the system in the impleme
 | --- | --- |
 | [insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md) &#124; Promise&lt;[insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md)&gt; | Intent execution result or a Promise object containing the intent execution result, representing the data returned to the system entry point from this intent execution. |
 
-**Examples**
-
-See [onExecuteInServiceExtensionAbility](#onexecuteinserviceextensionability)
-
 ## onExecuteInUIAbilityBackgroundMode
 
 ```TypeScript
@@ -291,10 +287,6 @@ executionContext is a per-execution context rebuilt by the system in the impleme
 | Type | Description |
 | --- | --- |
 | [insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md) &#124; Promise&lt;[insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md)&gt; | Intent execution result or a Promise object containing the intent execution result, representing the data returned to the system entry point from this intent execution. |
-
-**Examples**
-
-See [onExecuteInUIAbilityBackgroundMode](#onexecuteinuiabilitybackgroundmode)
 
 ## onExecuteInUIAbilityForegroundMode
 
@@ -457,10 +449,6 @@ executionContext is a per-execution context rebuilt by the system in the impleme
 | Type | Description |
 | --- | --- |
 | [insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md) &#124; Promise&lt;[insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md)&gt; | Intent execution result or a Promise object containing the intent execution result, representing the data returned to the system entry point from this intent execution. |
-
-**Examples**
-
-See [onExecuteInUIAbilityForegroundMode](#onexecuteinuiabilityforegroundmode)
 
 ## onExecuteInUIExtensionAbility
 

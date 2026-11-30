@@ -12,7 +12,7 @@ declare class CanvasRenderingContext2D extends CanvasRenderer
 > 
 > * When you call drawing APIs in this module, the commands are stored in the associated **Canvas**component's command queue. These commands are only executed when the current frame enters the rendering phase and the associated **Canvas** component is visible. Therefore, when the **Canvas**component is invisible (for example, off-screen or hidden), avoid frequent drawing calls to prevent command queue buildup and excessive memory usage. For best practices, see [Controlling Canvas Rendering Based on Component Visibility](../../../ui/arkts-drawing-customization-on-canvas.md#controlling-canvas-rendering-based-on-component-visibility).
 > 
-> * The following path-related APIs apply only to paths created within **CanvasRenderingContext2D**and do not affect paths defined in [OffscreenCanvasRenderingContext2D](arkts-arkui-canvas-comp-offscreencanvasrenderingcontext2d-c.md)or [Path2D](arkts-arkui-canvas-comp-path2d-c.md):[beginPath](#beginpath), [moveTo](#moveto), [lineTo](#lineto), [closePath](#closepath),[bezierCurveTo](#beziercurveto), [quadraticCurveTo](#quadraticcurveto), [arc](#arc),[arcTo](#arcto), [ellipse](#ellipse), [rect](#rect), and [roundRect](#roundrect20).
+> * The following path-related APIs apply only to paths created within **CanvasRenderingContext2D**and do not affect paths defined in [OffscreenCanvasRenderingContext2D](arkts-arkui-canvas-comp-offscreencanvasrenderingcontext2d-c.md)or [Path2D](arkts-arkui-canvas-comp-path2d-c.md):[beginPath](arkts-arkui-canvas-comp-canvasrenderer-c.md#beginpath), [moveTo](#moveto), [lineTo](#lineto), [closePath](arkts-arkui-canvas-comp-canvaspath-c.md#closepath),[bezierCurveTo](arkts-arkui-canvas-comp-canvaspath-c.md#beziercurveto), [quadraticCurveTo](arkts-arkui-canvas-comp-canvaspath-c.md#quadraticcurveto), [arc](arkts-arkui-canvas-comp-canvaspath-c.md#arc),[arcTo](#arcto), [ellipse](#ellipse), [rect](#rect), and [roundRect](#roundrect20).
 > 
 > * When the width or height of the **Canvas** component exceeds 8000 px and CPU rendering is used, significant performance degradation may occur. In this case, it is recommended to use custom render nodes (RenderNode).
 > 
@@ -57,6 +57,33 @@ Constructs a canvas object, which supports configuration of parameters for the *
 | --- | --- | --- | --- |
 | settings | [RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md) | No | Settings of the **CanvasRenderingContext2D** object. This parameter is passed when advanced configurations such as anti-aliasing need to be enabled. If not passed, the default configuration (anti-aliasing disabled) is used. For details, see [RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md). <br>If abnormal values **undefined** and **null** are passed in, the default value of [RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md) is used. |
 
+## constructor
+
+```TypeScript
+constructor(settings?: RenderingContextSettings, unit?: LengthMetricsUnit)
+```
+
+Creates a **CanvasRenderingContext2D** object, allowing for initial configuration of rendering parameters and unit mode.
+
+**Since:** 12
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 12.
+
+**Widget capability:** This API can be used in ArkTS widgets since API version 12.
+
+<!--Device-CanvasRenderingContext2D-constructor(settings?: RenderingContextSettings, unit?: LengthMetricsUnit)--><!--Device-CanvasRenderingContext2D-constructor(settings?: RenderingContextSettings, unit?: LengthMetricsUnit)-End-->
+
+**System capability:** SystemCapability.ArkUI.ArkUI.Full
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| settings | [RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md) | No | Settings of the **CanvasRenderingContext2D** object. Pass this parameter when advanced configurations such as anti-aliasing need to be enabled. If not passed, the default configuration (anti-aliasing disabled) is used. For details, see [RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md). <br>If abnormal values **undefined** and **null** are passed in, the default value of [RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md) is used. |
+| unit | LengthMetricsUnit | No | Unit mode of the **CanvasRenderingContext2D** object. The configuration cannot be changed after being set. **DEFAULT**: default vp unit, suitable for most scenarios. **PX**: pixel unit, suitable for scenarios requiring precise pixel control. <br>If abnormal values **undefined**, **NaN**, and **Infinity** are passed in, the default value is used. <br>Default value: **DEFAULT** |
+
 **Examples**
 
 The following example shows how to specify the unit mode during the creation of a CanvasRenderingContext2D object. The default unit mode is LengthMetricsUnit.DEFAULT, which corresponds to the default unit vp. Once set, this unit mode cannot be changed dynamically. For details, see LengthMetricsUnit.
@@ -98,37 +125,6 @@ struct LengthMetricsUnitDemo {
   }
 }
 ```
-
-## constructor
-
-```TypeScript
-constructor(settings?: RenderingContextSettings, unit?: LengthMetricsUnit)
-```
-
-Creates a **CanvasRenderingContext2D** object, allowing for initial configuration of rendering parameters and unit mode.
-
-**Since:** 12
-
-**Model restriction:** This API can be used only in the stage model.
-
-**Atomic service API:** This API can be used in atomic services since API version 12.
-
-**Widget capability:** This API can be used in ArkTS widgets since API version 12.
-
-<!--Device-CanvasRenderingContext2D-constructor(settings?: RenderingContextSettings, unit?: LengthMetricsUnit)--><!--Device-CanvasRenderingContext2D-constructor(settings?: RenderingContextSettings, unit?: LengthMetricsUnit)-End-->
-
-**System capability:** SystemCapability.ArkUI.ArkUI.Full
-
-**Parameters:**
-
-| Name | Type | Mandatory | Description |
-| --- | --- | --- | --- |
-| settings | [RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md) | No | Settings of the **CanvasRenderingContext2D** object. Pass this parameter when advanced configurations such as anti-aliasing need to be enabled. If not passed, the default configuration (anti-aliasing disabled) is used. For details, see [RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md). <br>If abnormal values **undefined** and **null** are passed in, the default value of [RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md) is used. |
-| unit | LengthMetricsUnit | No | Unit mode of the **CanvasRenderingContext2D** object. The configuration cannot be changed after being set. **DEFAULT**: default vp unit, suitable for most scenarios. **PX**: pixel unit, suitable for scenarios requiring precise pixel control. <br>If abnormal values **undefined**, **NaN**, and **Infinity** are passed in, the default value is used. <br>Default value: **DEFAULT** |
-
-**Examples**
-
-See [constructor](#constructor)
 
 ## getContext2DFromDrawingContext
 

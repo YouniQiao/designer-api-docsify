@@ -405,31 +405,6 @@ Obtains the time zone transition rules. For details about the time zone transiti
 | --- | --- |
 | [ZoneRules](arkts-localization-i18n-zonerules-c.md) | Time zone transition rule, including the transition time and the offset before and after the transition. |
 
-**Examples**
-
-```TypeScript
-import { i18n } from '@kit.LocalizationKit';
-
-let tzId: string = 'America/Tijuana';
-let timeZone: i18n.TimeZone = i18n.getTimeZone(tzId);
-let zoneRules: i18n.ZoneRules = timeZone.getZoneRules();
-let date = new Date(2025, 4, 13);
-let zoneOffsetTransition: i18n.ZoneOffsetTransition =
-    zoneRules.nextTransition(date.getTime()); // Obtain the nextTransition object for time zone transition after May 13, 2025.
-zoneOffsetTransition.getMilliseconds(); // Timestamp of the transition point: 1762074000000
-zoneOffsetTransition.getOffsetAfter(); // Post-transition offset: -28800000
-zoneOffsetTransition.getOffsetBefore(); // Pre-transition offset: -25200000
-// Format the timestamp of the transition point.
-let dateTimeFormat: Intl.DateTimeFormat = new Intl.DateTimeFormat('en-US', {
-  timeZone: tzId,
-  dateStyle: 'long',
-  timeStyle: 'long',
-  hour12: false
-});
-let dateFormat: string =
-  dateTimeFormat.format(new Date(zoneOffsetTransition.getMilliseconds())); // November 2, 2025, 1:00:00 PST
-```
-
 ## isDaylightSavingTime
 
 ```TypeScript
@@ -459,13 +434,6 @@ Check if the given date use daylight saving time. The calculation will be based 
 | Type | Description |
 | --- | --- |
 | boolean | true if the date use daylight saving time, and false otherwise. |
-
-**Examples**
-
-```TypeScript
-let timezone: i18n.TimeZone = i18n.getTimeZone('Asia/Shanghai');
-let isDST = timezone.isDaylightSavingTime(new Date(2026, 3, 15));
-```
 
 ## setAppDefaultTimeZoneById
 

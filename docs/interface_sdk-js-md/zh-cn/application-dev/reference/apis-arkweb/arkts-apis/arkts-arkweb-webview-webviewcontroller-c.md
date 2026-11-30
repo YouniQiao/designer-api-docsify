@@ -2845,6 +2845,44 @@ export default class EntryAbility extends UIAbility {
 }
 ```
 
+## getDeviceGuardPolicy
+
+```TypeScript
+getDeviceGuardPolicy(hardwareType: WebHardwareType, origin?: string, incognito?: boolean): WebDeviceGuardPolicy
+```
+
+查询指定硬件类型、指定网站的当前设备访问防护策略。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-WebviewController-getDeviceGuardPolicy(hardwareType: WebHardwareType, origin?: string, incognito?: boolean): WebDeviceGuardPolicy--><!--Device-WebviewController-getDeviceGuardPolicy(hardwareType: WebHardwareType, origin?: string, incognito?: boolean): WebDeviceGuardPolicy-End-->
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| hardwareType | [WebHardwareType](arkts-arkweb-webview-webhardwaretype-e.md) | 是 | 硬件设备类型。 |
+| origin | string | 否 | 网站。须符合 RFC 6454。<br>最大长度为512。<br>未指定时查询全局策略；非法或超长时抛出 17100011。 |
+| incognito | boolean | 否 | 是否处于无痕模式。<br>默认值：false。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| [WebDeviceGuardPolicy](arkts-arkweb-webview-webdeviceguardpolicy-e.md) | 当前防护策略。网站级可取 ASK/BLOCK/DEFAULT；全局只返回 ASK/BLOCK。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
+| [17100001](../errorcode-webview.md#17100001-webviewcontroller没有和具体的web组件关联) | Init error. The WebviewController must be associated with a Web component. |
+| [17100011](../errorcode-webview.md#17100011-输入参数origin错误) | Invalid origin. |
+
 ## getErrorPageEnabled
 
 ```TypeScript
@@ -4562,253 +4600,6 @@ injectOfflineResources(resourceMaps: Array<OfflineResourceMap>): void
 | [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. 3. Parameter verification failed. |
 | [17100001](../errorcode-webview.md#17100001-webviewcontroller没有和具体的web组件关联) | Init error. The WebviewController must be associated with a Web component. |
 | [17100002](../errorcode-webview.md#17100002-url格式错误) | URL error. The webpage corresponding to the URL is invalid, or the URL length exceeds 2*1024*1024.<br>**适用版本：** 22+ |
-
-**示例**
-
-接口推荐配合动态组件使用，使用离线的Web组件用于将资源注入到内核的内存缓存中，并在适当的时机加载业务用Web组件使用这些资源。下方是代码示例：
-
-首先，在EntryAbility中将[UIContext](../apis-arkui/arkts-apis-uicontext-uicontext.md)存到[localStorage](../../../ui/state-management/arkts-localstorage.md)中。
-
-```TypeScript
-// EntryAbility.ets
-import { UIAbility } from '@kit.AbilityKit';
-import { window } from '@kit.ArkUI';
-
-const localStorage: LocalStorage = new LocalStorage('uiContext');
-
-export default class EntryAbility extends UIAbility {
-  storage: LocalStorage = localStorage;
-
-  onWindowStageCreate(windowStage: window.WindowStage) {
-    windowStage.loadContent('pages/Index', this.storage, (err, data) => {
-      if (err.code) {
-        return;
-      }
-
-      this.storage.setOrCreate<UIContext>("uiContext", windowStage.getMainWindowSync().getUIContext());
-    });
-  }
-}
-```
-
-编写动态组件所需基础代码。
-
-```TypeScript
-// DynamicComponent.ets
-import { NodeController, BuilderNode, FrameNode, UIContext } from '@kit.ArkUI';
-
-export interface BuilderData {
-  url: string;
-  controller: WebviewController;
-  context: UIContext;
-}
-
-let storage : LocalStorage | undefined = undefined;
-
-export class NodeControllerImpl extends NodeController {
-  private rootNode: BuilderNode<BuilderData[]> | null = null;
-  private wrappedBuilder: WrappedBuilder<BuilderData[]> | null = null;
-
-  constructor(wrappedBuilder: WrappedBuilder<BuilderData[]>, context: UIContext) {
-    storage = context.getSharedLocalStorage();
-    super();
-    this.wrappedBuilder = wrappedBuilder;
-  }
-
-  makeNode(): FrameNode | null {
-    if (this.rootNode != null) {
-      return this.rootNode.getFrameNode();
-    }
-    return null;
-  }
-
-  initWeb(url: string, controller: WebviewController) {
-    if(this.rootNode != null) {
-      return;
-    }
-
-    const uiContext: UIContext = storage!.get<UIContext>("uiContext") as UIContext;
-    if (!uiContext) {
-      return;
-    }
-    this.rootNode = new BuilderNode(uiContext);
-    this.rootNode.build(this.wrappedBuilder, { url: url, controller: controller });
-  }
-}
-
-export const createNode = (wrappedBuilder: WrappedBuilder<BuilderData[]>, data: BuilderData) => {
-  const baseNode = new NodeControllerImpl(wrappedBuilder, data.context);
-  baseNode.initWeb(data.url, data.controller);
-  return baseNode;
-}
-```
-
-编写用于注入资源的组件代码，本例中的本地资源内容通过文件读取接口读取rawfile目录下的本地文件。
-
-```TypeScript
-// InjectWebview.ets
-import { webview } from '@kit.ArkWeb';
-import { resourceConfigs } from "./Resource";
-import { BuilderData } from "./DynamicComponent";
-
-@Builder
-function WebBuilder(data: BuilderData) {
-  Web({ src: data.url, controller: data.controller })
-    .onControllerAttached(async () => {
-      try {
-        data.controller.injectOfflineResources(await getData (data.context));
-      } catch (err) {
-        console.error("error: " + err.code + " " + err.message);
-      }
-    })
-    .fileAccess(true)
-}
-
-export const injectWebview = wrapBuilder<BuilderData[]>(WebBuilder);
-
-export async function getData(context: UIContext) {
-  const resourceMapArr: Array<webview.OfflineResourceMap> = [];
-
-  // 读取配置，从rawfile目录中读取文件内容
-  for (let config of resourceConfigs) {
-    let buf: Uint8Array = new Uint8Array(0);
-    if (config.localPath) {
-      buf = await readRawFile(config.localPath, context);
-    }
-
-    resourceMapArr.push({
-      urlList: config.urlList,
-      resource: buf,
-      responseHeaders: config.responseHeaders,
-      type: config.type,
-    })
-  }
-
-  return resourceMapArr;
-}
-
-export async function readRawFile(url: string, context: UIContext) {
-  try {
-    return await context.getHostContext()!.resourceManager.getRawFileContent(url);
-  } catch (err) {
-    return new Uint8Array(0);
-  }
-}
-```
-
-编写业务用组件代码。
-
-```TypeScript
-// BusinessWebview.ets
-import { BuilderData } from "./DynamicComponent";
-
-@Builder
-function WebBuilder(data: BuilderData) {
-  // 此处组件可根据业务需要自行扩展
-  Web({ src: data.url, controller: data.controller })
-    .cacheMode(CacheMode.Default)
-}
-
-export const businessWebview = wrapBuilder<BuilderData[]>(WebBuilder);
-```
-
-编写资源配置信息。
-
-```TypeScript
-// Resource.ets
-import { webview } from '@kit.ArkWeb';
-
-export interface ResourceConfig {
-  urlList: Array<string>,
-  type: webview.OfflineResourceType,
-  responseHeaders: Array<Header>,
-  localPath: string, // 本地资源存放在rawfile目录下的路径
-}
-
-export const resourceConfigs: Array<ResourceConfig> = [
-  {
-    localPath: "example.png",
-    urlList: [
-      "https://www.example.com/",
-      "https://www.example.com/path1/example.png",
-      "https://www.example.com/path2/example.png",
-    ],
-    type: webview.OfflineResourceType.IMAGE,
-    responseHeaders: [
-      { headerKey: "Cache-Control", headerValue: "max-age=1000" },
-      { headerKey: "Content-Type", headerValue: "image/png" },
-    ]
-  },
-  {
-    localPath: "example.js",
-    urlList: [ // 仅提供一个URL，这个URL既作为资源的源，也作为资源的网络请求地址
-      "https://www.example.com/example.js",
-    ],
-    type: webview.OfflineResourceType.CLASSIC_JS,
-    responseHeaders: [
-      // 以<script crossorigin="anonymous" />方式使用，提供额外的响应头
-      { headerKey: "Cross-Origin", headerValue:"anonymous" }
-    ]
-  },
-];
-```
-
-在页面中使用。
-
-```TypeScript
-// Index.ets
-import { webview } from '@kit.ArkWeb';
-import { NodeController } from '@kit.ArkUI';
-import { createNode } from "./DynamicComponent"
-import { injectWebview } from "./InjectWebview"
-import { businessWebview } from "./BusinessWebview"
-
-@Entry
-@Component
-struct Index {
-  @State injectNode: NodeController | undefined = undefined;
-  injectController: webview.WebviewController = new webview.WebviewController();
-
-  @State businessNode: NodeController | undefined = undefined;
-  businessController: webview.WebviewController = new webview.WebviewController();
-
-  aboutToAppear(): void {
-    // 初始化用于注入本地资源的Web组件, 提供一个空的html页面作为URL即可
-    this.injectNode = createNode(injectWebview,
-        { url: "https://www.example.com/empty.html", controller: this.injectController, context: this.getUIContext()});
-  }
-
-  build() {
-    Column() {
-      // 在适当的时机加载业务用Web组件，本例以Button点击触发为例
-      Button("加载页面")
-        .onClick(() => {
-          this.businessNode = createNode(businessWebview, {
-            url: "https://www.example.com/business.html",
-            controller: this.businessController,
-            context: this.getUIContext()
-          });
-        })
-      // 用于业务的Web组件
-      NodeContainer(this.businessNode);
-    }
-  }
-}
-```
-
-加载的HTML网页示例。
-
-```TypeScript
-<!DOCTYPE html>
-<html lang="en">
-<head></head>
-<body>
-  <img src="https://www.example.com/path1/request.png" />
-  <img src="https://www.example.com/path2/request.png" />
-  <script src="https://www.example.com/example.js" crossorigin="anonymous"></script>
-</body>
-</html>
-```
 
 ## isActiveWebEngineEvergreen
 
@@ -8158,6 +7949,101 @@ struct WebComponent {
 </html>
 ```
 
+## revokeDevicePermissions
+
+```TypeScript
+revokeDevicePermissions(hardwareType: WebHardwareType, incognito?: boolean): void
+```
+
+撤销指定硬件类型下所有网站、所有设备的权限。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-WebviewController-revokeDevicePermissions(hardwareType: WebHardwareType, incognito?: boolean): void--><!--Device-WebviewController-revokeDevicePermissions(hardwareType: WebHardwareType, incognito?: boolean): void-End-->
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| hardwareType | [WebHardwareType](arkts-arkweb-webview-webhardwaretype-e.md) | 是 | 硬件设备类型。 |
+| incognito | boolean | 否 | 是否处于无痕模式。默认值：false。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
+| [17100001](../errorcode-webview.md#17100001-webviewcontroller没有和具体的web组件关联) | Init error. The WebviewController must be associated with a Web component. |
+
+## revokeDevicePermissions
+
+```TypeScript
+revokeDevicePermissions(hardwareType: WebHardwareType, origin: string, incognito?: boolean): void
+```
+
+撤销指定硬件类型下指定网站的所有设备权限。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-WebviewController-revokeDevicePermissions(hardwareType: WebHardwareType, origin: string, incognito?: boolean): void--><!--Device-WebviewController-revokeDevicePermissions(hardwareType: WebHardwareType, origin: string, incognito?: boolean): void-End-->
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| hardwareType | [WebHardwareType](arkts-arkweb-webview-webhardwaretype-e.md) | 是 | 硬件设备类型。 |
+| origin | string | 是 | 网站。须符合 RFC 6454，最大长度为512。<br>非法或超长时抛出 17100011。 |
+| incognito | boolean | 否 | 是否处于无痕模式。默认值：false。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
+| [17100001](../errorcode-webview.md#17100001-webviewcontroller没有和具体的web组件关联) | Init error. The WebviewController must be associated with a Web component. |
+| [17100011](../errorcode-webview.md#17100011-输入参数origin错误) | Invalid origin. |
+
+## revokeDevicePermissions
+
+```TypeScript
+revokeDevicePermissions(hardwareType: WebHardwareType, origin: string, device: WebDeviceIdentifier, incognito?: boolean): void
+```
+
+撤销指定硬件类型下指定网站中指定设备的权限。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-WebviewController-revokeDevicePermissions(hardwareType: WebHardwareType, origin: string, device: WebDeviceIdentifier, incognito?: boolean): void--><!--Device-WebviewController-revokeDevicePermissions(hardwareType: WebHardwareType, origin: string, device: WebDeviceIdentifier, incognito?: boolean): void-End-->
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| hardwareType | [WebHardwareType](arkts-arkweb-webview-webhardwaretype-e.md) | 是 | 硬件设备类型。 |
+| origin | string | 是 | 网站。须符合 RFC 6454，最大长度为512。<br>非法或超长时抛出 17100011。 |
+| device | [WebDeviceIdentifier](arkts-arkweb-webview-webdeviceidentifier-i.md) | 是 | 设备标识。 |
+| incognito | boolean | 否 | 是否处于无痕模式。默认值：false。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
+| [17100001](../errorcode-webview.md#17100001-webviewcontroller没有和具体的web组件关联) | Init error. The WebviewController must be associated with a Web component. |
+| [17100011](../errorcode-webview.md#17100011-输入参数origin错误) | Invalid origin. |
+
 ## runJavaScript
 
 ```TypeScript
@@ -9942,6 +9828,67 @@ struct WebComponent {
   }
 }
 ```
+
+## setDeviceGuardPolicy
+
+```TypeScript
+setDeviceGuardPolicy(hardwareType: WebHardwareType, policy: WebDeviceGuardPolicy, origin?: string, incognito?: boolean): void
+```
+
+设置指定硬件类型的设备访问防护策略。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-WebviewController-setDeviceGuardPolicy(hardwareType: WebHardwareType, policy: WebDeviceGuardPolicy, origin?: string, incognito?: boolean): void--><!--Device-WebviewController-setDeviceGuardPolicy(hardwareType: WebHardwareType, policy: WebDeviceGuardPolicy, origin?: string, incognito?: boolean): void-End-->
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| hardwareType | [WebHardwareType](arkts-arkweb-webview-webhardwaretype-e.md) | 是 | 硬件设备类型。 |
+| policy | [WebDeviceGuardPolicy](arkts-arkweb-webview-webdeviceguardpolicy-e.md) | 是 | 防护策略。指定 origin 时可取 ASK/BLOCK/DEFAULT。<br>未指定 origin（设置全局策略）时只能取 ASK/BLOCK，取 DEFAULT 时按 ASK 处理。 |
+| origin | string | 否 | 网站。须符合 RFC 6454。<br>最大长度为512。<br>未指定时设置全局策略；非法或超长时抛出 17100011。 |
+| incognito | boolean | 否 | 是否处于无痕模式。<br>默认值：false。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
+| [17100001](../errorcode-webview.md#17100001-webviewcontroller没有和具体的web组件关联) | Init error. The WebviewController must be associated with a Web component. |
+| [17100011](../errorcode-webview.md#17100011-输入参数origin错误) | Invalid origin. |
+
+## setDevicePermissionDelegate
+
+```TypeScript
+setDevicePermissionDelegate(delegate: WebDevicePermissionDelegate): void
+```
+
+为当前Web组件设置WebDevicePermissionDelegate。重复调用会替换之前注册的 delegate。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-WebviewController-setDevicePermissionDelegate(delegate: WebDevicePermissionDelegate): void--><!--Device-WebviewController-setDevicePermissionDelegate(delegate: WebDevicePermissionDelegate): void-End-->
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| delegate | [WebDevicePermissionDelegate](arkts-arkweb-webview-webdevicepermissiondelegate-c.md) | 是 | 用于接收设备权限事件。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [17100001](../errorcode-webview.md#17100001-webviewcontroller没有和具体的web组件关联) | Init error. <br>The WebviewController must be associated with a Web component. |
 
 ## setDownloadDelegate
 

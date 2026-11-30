@@ -1872,10 +1872,6 @@ setFont(font: string, enableAnimation: boolean): void
 | font | string | 是 | 设置字体类型，字体可以通过UIContext.registerFont方法进行注册使用。 |
 | enableAnimation | boolean | 是 | 设置字体类型时是否使用动画，true表示使用动画，false表示不使用动画。 |
 
-**示例**
-
-参见 [setFont](#setfont)
-
 ## setFontSizeScale
 
 ```TypeScript

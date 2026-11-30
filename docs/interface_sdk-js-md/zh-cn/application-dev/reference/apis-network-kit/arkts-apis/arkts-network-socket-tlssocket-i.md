@@ -666,37 +666,6 @@ getCertificate(callback: AsyncCallback<X509CertRawData>): void
 | [2303504](../errorcode-net-socket.md#2303504-查找x509时出错) | An error occurred when verifying the X.509 certificate. |
 | [2300002](../errorcode-net-socket.md#2300002-系统内部错误) | System internal error. |
 
-**示例**
-
-```TypeScript
-import { socket } from '@kit.NetworkKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-
-let tls: socket.TLSSocket = socket.constructTLSSocketInstance();
-tls.getCertificate((err: BusinessError, data: socket.X509CertRawData) => {
-  if (err) {
-    console.error("getCertificate callback error = " + err);
-  } else {
-    console.info("getCertificate callback = " + data);
-  }
-});
-```
-
-```TypeScript
-import { socket } from '@kit.NetworkKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-import { util } from '@kit.ArkTS';
-
-let tls: socket.TLSSocket = socket.constructTLSSocketInstance();
-tls.getCertificate().then((data: socket.X509CertRawData) => {
-  const decoder = util.TextDecoder.create();
-  const str = decoder.decodeToString(data.data);
-  console.info("getCertificate: " + str);
-}).catch((err: BusinessError) => {
-  console.error("failed" + err);
-});
-```
-
 ## getCertificate
 
 ```TypeScript
@@ -724,37 +693,6 @@ getCertificate(): Promise<X509CertRawData>
 | [2303501](../errorcode-net-socket.md#2303501-ssl为空) | SSL is null. |
 | [2303504](../errorcode-net-socket.md#2303504-查找x509时出错) | An error occurred when verifying the X.509 certificate. |
 | [2300002](../errorcode-net-socket.md#2300002-系统内部错误) | System internal error. |
-
-**示例**
-
-```TypeScript
-import { socket } from '@kit.NetworkKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-
-let tls: socket.TLSSocket = socket.constructTLSSocketInstance();
-tls.getCertificate((err: BusinessError, data: socket.X509CertRawData) => {
-  if (err) {
-    console.error("getCertificate callback error = " + err);
-  } else {
-    console.info("getCertificate callback = " + data);
-  }
-});
-```
-
-```TypeScript
-import { socket } from '@kit.NetworkKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-import { util } from '@kit.ArkTS';
-
-let tls: socket.TLSSocket = socket.constructTLSSocketInstance();
-tls.getCertificate().then((data: socket.X509CertRawData) => {
-  const decoder = util.TextDecoder.create();
-  const str = decoder.decodeToString(data.data);
-  console.info("getCertificate: " + str);
-}).catch((err: BusinessError) => {
-  console.error("failed" + err);
-});
-```
 
 ## getCipherSuite
 
@@ -1087,40 +1025,6 @@ getRemoteCertificate(callback: AsyncCallback<X509CertRawData>): void
 | [2303501](../errorcode-net-socket.md#2303501-ssl为空) | SSL is null. |
 | [2300002](../errorcode-net-socket.md#2300002-系统内部错误) | System internal error. |
 
-**示例**
-
-```TypeScript
-import { socket } from '@kit.NetworkKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-import { util } from '@kit.ArkTS';
-
-let tls: socket.TLSSocket = socket.constructTLSSocketInstance();
-tls.getRemoteCertificate((err: BusinessError, data: socket.X509CertRawData) => {
-  if (err) {
-    console.error("getRemoteCertificate callback error = " + err);
-  } else {
-    const decoder = util.TextDecoder.create();
-    const str = decoder.decodeToString(data.data);
-    console.info("getRemoteCertificate callback = " + str);
-  }
-});
-```
-
-```TypeScript
-import { socket } from '@kit.NetworkKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-import { util } from '@kit.ArkTS';
-
-let tls: socket.TLSSocket = socket.constructTLSSocketInstance();
-tls.getRemoteCertificate().then((data: socket.X509CertRawData) => {
-  const decoder = util.TextDecoder.create();
-  const str = decoder.decodeToString(data.data);
-  console.info("getRemoteCertificate:" + str);
-}).catch((err: BusinessError) => {
-  console.error("failed" + err);
-});
-```
-
 ## getRemoteCertificate
 
 ```TypeScript
@@ -1147,40 +1051,6 @@ getRemoteCertificate(): Promise<X509CertRawData>
 | --- | --- |
 | [2303501](../errorcode-net-socket.md#2303501-ssl为空) | SSL is null. |
 | [2300002](../errorcode-net-socket.md#2300002-系统内部错误) | System internal error. |
-
-**示例**
-
-```TypeScript
-import { socket } from '@kit.NetworkKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-import { util } from '@kit.ArkTS';
-
-let tls: socket.TLSSocket = socket.constructTLSSocketInstance();
-tls.getRemoteCertificate((err: BusinessError, data: socket.X509CertRawData) => {
-  if (err) {
-    console.error("getRemoteCertificate callback error = " + err);
-  } else {
-    const decoder = util.TextDecoder.create();
-    const str = decoder.decodeToString(data.data);
-    console.info("getRemoteCertificate callback = " + str);
-  }
-});
-```
-
-```TypeScript
-import { socket } from '@kit.NetworkKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-import { util } from '@kit.ArkTS';
-
-let tls: socket.TLSSocket = socket.constructTLSSocketInstance();
-tls.getRemoteCertificate().then((data: socket.X509CertRawData) => {
-  const decoder = util.TextDecoder.create();
-  const str = decoder.decodeToString(data.data);
-  console.info("getRemoteCertificate:" + str);
-}).catch((err: BusinessError) => {
-  console.error("failed" + err);
-});
-```
 
 ## getSignatureAlgorithms
 

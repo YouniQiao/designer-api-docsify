@@ -1685,10 +1685,6 @@ Sets the icon and label for this UIAbility. The icon and label can be displayed 
 | [16000011](../errorcode-ability.md#16000011-context-does-not-exist) | The context does not exist. |
 | [16000050](../errorcode-ability.md#16000050-internal-error) | Window operations encountered failures. |
 
-**Examples**
-
-See [setAbilityInstanceInfo](#setabilityinstanceinfo)
-
 ## setColorMode
 
 ```TypeScript
@@ -2316,10 +2312,6 @@ Shows this UIAbility. This API uses a promise to return the result. It can be ca
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 | [16000050](../errorcode-ability.md#16000050-internal-error) | Internal error. Possible causes: 1. Connect to system service failed; 2.System service failed to communicate with dependency module. |
 | [16000067](../errorcode-ability.md#16000067-ability-startup-parameter-verification-failure) | The StartOptions check failed. |
-
-**Examples**
-
-See [showAbility](#showability)
 
 ## startAbility
 

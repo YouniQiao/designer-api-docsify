@@ -820,7 +820,8 @@ Obtains the motion path string stored in the motion path configuration item of t
 | -- | -- |
 | [const ArkUI_MotionPathOptions](capi-arkui-nativemodule-arkui-motionpathoptions.md)* options | Pointer to [ArkUI_MotionPathOptions](capi-arkui-nativemodule-arkui-motionpathoptions.md). |
 | char* svgPathBuffer | Pointer to the buffer for storing the motion path string. The pointer cannot be null. The buffer size must be sufficient to accommodate the path string. |
-| const int32_t bufferSize | Size of the buffer specified by the **svgPathBuffer** parameter. The value must be greater than 0. If 0 or a negative number is passed, ARKUI_ERROR_CODE_PARAM_INVALID is returned. @param writeLength Pointer to the length of the string (including the terminator) actually written to the buffer if ARKUI_ERROR_CODE_NO_ERROR is returned. When ARKUI_ERROR_CODE_PARAM_INVALID is returned due to an input parameter error, **writeLength** is not assigned. If the error is due to a copy exception, **writeLength** indicates the minimum buffer size required to hold the target string. When ARKUI_ERROR_CODE_BUFFER_SIZE_ERROR is returned, it indicates the minimum buffer size required to hold the target string. |
+| const int32_t bufferSize | Size of the buffer specified by the **svgPathBuffer** parameter. The value must be greater than 0. If 0 or a negative number is passed, ARKUI_ERROR_CODE_PARAM_INVALID is returned. |
+| int32_t* writeLength | Pointer to the length of the string (including the terminator) actually written to the buffer if ARKUI_ERROR_CODE_NO_ERROR is returned. When ARKUI_ERROR_CODE_PARAM_INVALID is returned due to an input parameter error, **writeLength** is not assigned. If the error is due to a copy exception, **writeLength** indicates the minimum buffer size required to hold the target string. When ARKUI_ERROR_CODE_BUFFER_SIZE_ERROR is returned, it indicates the minimum buffer size required to hold the target string. |
 
 **Returns**:
 

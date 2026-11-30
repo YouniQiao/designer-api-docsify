@@ -1,6 +1,6 @@
 <div class="tree-section">
   <details>
-    <summary class="tree-section-label">ArkTS API <span class="tree-count">(109)</span></summary>
+    <summary class="tree-section-label">ArkTS API <span class="tree-count">(123)</span></summary>
     <ul class="tree-l1">
 <li class="has-children"><details>
 <summary>@ohos.web.netErrorList(Web Net Error List) <a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-web-neterrorlist.md" class="tree-nav" onclick="event.stopPropagation()" title="Open page">↗</a></summary>
@@ -51,6 +51,7 @@
 <li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-useragentmetadata-c.md">UserAgentMetadata</a></li>
 <li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webcookiemanager-c.md">WebCookieManager</a></li>
 <li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webdatabase-c.md">WebDataBase</a></li>
+<li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webdevicepermissiondelegate-c.md">WebDevicePermissionDelegate</a></li>
 <li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webdownloaddelegate-c.md">WebDownloadDelegate</a></li>
 <li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webdownloaditem-c.md">WebDownloadItem</a></li>
 <li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webdownloadmanager-c.md">WebDownloadManager</a></li>
@@ -84,6 +85,16 @@
 <li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-snapshotinfo-i.md">SnapshotInfo</a></li>
 <li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-snapshotresult-i.md">SnapshotResult</a></li>
 <li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webcustomscheme-i.md">WebCustomScheme</a></li>
+<li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webdeviceguardconfig-i.md">WebDeviceGuardConfig</a></li>
+<li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webdeviceidentifier-i.md">WebDeviceIdentifier</a></li>
+<li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webdevicelistupdateevent-i.md">WebDeviceListUpdateEvent</a></li>
+<li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webdevicepermissionconfig-i.md">WebDevicePermissionConfig</a></li>
+<li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webdevicepermissionitem-i.md">WebDevicePermissionItem</a></li>
+<li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webdevicepermissionquery-i.md">WebDevicePermissionQuery</a></li>
+<li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webdevicepermissionrequest-i.md">WebDevicePermissionRequest</a></li>
+<li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webdevicepermissionrequestinfo-i.md">WebDevicePermissionRequestInfo</a></li>
+<li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webdevicepermissionrevokeevent-i.md">WebDevicePermissionRevokeEvent</a></li>
+<li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webdevicesiteguardpolicy-i.md">WebDeviceSiteGuardPolicy</a></li>
 <li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webheader-i.md">WebHeader</a></li>
 <li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webhttpcookie-i.md">WebHttpCookie</a></li>
 <li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webmessageport-i.md">WebMessagePort</a></li>
@@ -121,8 +132,11 @@
 <li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-useragentformfactor-e.md">UserAgentFormFactor</a></li>
 <li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webblanklesserrorcode-e.md">WebBlanklessErrorCode</a></li>
 <li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webdestroymode-e.md">WebDestroyMode</a></li>
+<li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webdeviceguardpolicy-e.md">WebDeviceGuardPolicy</a></li>
+<li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webdevicelistupdateaction-e.md">WebDeviceListUpdateAction</a></li>
 <li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webdownloaderrorcode-e.md">WebDownloadErrorCode</a></li>
 <li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webdownloadstate-e.md">WebDownloadState</a></li>
+<li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webhardwaretype-e.md">WebHardwareType</a></li>
 <li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webhittesttype-e.md">WebHitTestType</a></li>
 <li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webhttpcookiesamesitepolicy-e.md">WebHttpCookieSameSitePolicy</a></li>
 <li><a href="#/interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-webview-webmessagetype-e.md">WebMessageType</a></li>

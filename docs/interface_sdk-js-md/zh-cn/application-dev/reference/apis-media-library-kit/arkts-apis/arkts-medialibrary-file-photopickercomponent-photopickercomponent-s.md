@@ -291,24 +291,6 @@ onPickerControllerReady?: () => void
 
 **系统能力：** SystemCapability.FileManagement.PhotoAccessHelper.Core
 
-## onPickerRecovery
-
-```TypeScript
-onPickerRecovery?: PickerRecoveryCallback
-```
-
-当照片拾取器恢复之前的网格状态时的回调。
-
-**起始版本：** 26.1.0
-
-**模型约束：** 此接口仅可在Stage模型下使用。
-
-**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
-
-<!--Device-PhotoPickerComponent-onPickerRecovery?: PickerRecoveryCallback--><!--Device-PhotoPickerComponent-onPickerRecovery?: PickerRecoveryCallback-End-->
-
-**系统能力：** SystemCapability.FileManagement.PhotoAccessHelper.Core
-
 ## onPickerStateChanged
 
 ```TypeScript

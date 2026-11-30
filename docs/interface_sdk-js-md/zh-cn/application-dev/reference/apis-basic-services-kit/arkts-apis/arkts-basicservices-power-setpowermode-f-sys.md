@@ -155,28 +155,3 @@ function setPowerMode(mode: DevicePowerMode, subMode?: DevicePowerSubMode): Prom
 | [203](../../errorcode-universal.md#203-企业管理策略禁止使用此系统功能) | This function is prohibited by enterprise management policies. |
 | [4900101](../errorcode-power.md#4900101-连接服务失败) | Failed to connect to the service. |
 | [4900301](../errorcode-power.md#4900301-电源模式设置失败) | Failed to set the power mode. Possible causes: <br>1. The power mode switching constraint is not met; <br>2. The power mode does not support the sub-mode, or the sub-mode does not match the power mode. |
-
-<!--Del-->
-**示例**
-
-```TypeScript
-power.setPowerMode(power.DevicePowerMode.MODE_PERFORMANCE, (err: BusinessError) => {
-    if (err) {
-        console.error(`Failed to set power mode. Code: ${err.code}, message: ${err.message}`);
-        return;
-    }
-    console.info('set power mode to MODE_PERFORMANCE');
-});
-```
-
-```TypeScript
-power.setPowerMode(power.DevicePowerMode.MODE_PERFORMANCE)
-.then(() => {
-    console.info('set power mode to MODE_PERFORMANCE');
-})
-.catch((err: BusinessError) => {
-    console.error(`Failed to set power mode. Code: ${err.code}, message: ${err.message}`);
-});
-```
-
-<!--DelEnd-->

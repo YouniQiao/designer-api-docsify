@@ -4,7 +4,8 @@ The **QRCode** component is used to display a single QR code. It supports custom
 
 > **NOTE:** 
 > 
-> - The pixel count of the **QRCode** component is related to its content. If the component size is too small, the content may not be displayed. In this case, adjust the component size appropriately. &gt;
+> - The pixel count of the **QRCode** component is related to its content. If the component size is too small, the content may not be displayed. In this case, adjust the component size appropriately.
+> 
 
 ## Child Components
 

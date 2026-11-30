@@ -203,10 +203,6 @@ You should register the **MANAGED_EVENT_ACCOUNT_SWITCHED** event through the [ad
 | fromAccountId | number | Yes | ID of the account that was switched from. |
 | toAccountId | number | Yes | ID of the account that was switched to. |
 
-**Examples**
-
-See [onAccountSwitched](#onaccountswitched)
-
 ## onAdminDisabled
 
 ```TypeScript

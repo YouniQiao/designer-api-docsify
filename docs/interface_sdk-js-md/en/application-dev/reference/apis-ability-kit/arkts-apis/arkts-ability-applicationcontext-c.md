@@ -1893,10 +1893,6 @@ Sets the font for this application. This API can be called only on the main thre
 | font | string | Yes | Font, which can be registered by calling UIContext.registerFont. |
 | enableAnimation | boolean | Yes | Whether using animation during this setting, using animation if true or not using animation if false. |
 
-**Examples**
-
-See [setFont](#setfont)
-
 ## setFontSizeScale
 
 ```TypeScript

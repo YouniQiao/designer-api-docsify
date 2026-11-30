@@ -2,7 +2,7 @@
 
 ## Overview
 
-Defines the Neural Network Runtime APIs. The AI inference framework uses the Native APIs provided by Neural Network Runtime to construct models.  Note: Currently, the APIs of Neural Network Runtime do not support multi-thread calling. <br> include "neural_network_runtime/neural_network_runtime.h"
+Defines the Neural Network Runtime APIs. The AI inference framework uses the Native APIs provided by Neural Network Runtime to construct models. Note: Currently, the APIs of Neural Network Runtime do not support multi-thread calling. <br> include "neural_network_runtime/neural_network_runtime.h"
 
 **Library**: libneural_network_runtime.so
 

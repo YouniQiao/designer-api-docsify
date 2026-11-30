@@ -75,69 +75,6 @@ build(builder: WrappedBuilder<Args>, arg?: Object): void
 | builder | [WrappedBuilder](../arkts-components/arkts-arkui-common-comp-wrappedbuilder-c.md)&lt;Args&gt; | 是 | 创建对应节点树的时候所需的无状态UI方法[@Builder](../../../ui/state-management/arkts-builder.md)。 |
 | arg | Object | 否 | builder的入参。当前仅支持一个入参，且入参对象类型与@Builder定义的入参类型保持一致。<br>默认值：undefined |
 
-**示例**
-
-```TypeScript
-import { BuilderNode, NodeContent } from '@kit.ArkUI';
-
-// 定义传递参数的接口
-interface ParamsInterface {
-  text: string;
-  func: Function;
-}
-
-@Builder
-function buildTextWithFunc(func: Function) {
-  Text(func())
-    .fontSize(50)
-    .fontWeight(FontWeight.Bold)
-    .margin({ bottom: 36 })
-}
-
-@Builder
-function buildText(params: ParamsInterface) {
-  Column() {
-    Text(params.text)
-      .fontSize(50)
-      .fontWeight(FontWeight.Bold)
-      .margin({ bottom: 36 })
-    buildTextWithFunc(params.func)
-  }
-}
-
-
-@Entry
-@Component
-struct Index {
-  @State message: string = 'HELLO';
-  private content: NodeContent = new NodeContent();
-
-  build() {
-    Row() {
-      Column() {
-        Button('addBuilderNode')
-          .onClick(() => {
-            let buildNode = new BuilderNode<[ParamsInterface]>(this.getUIContext());
-            // 创建节点树
-            buildNode.build(wrapBuilder<[ParamsInterface]>(buildText), {
-              text: this.message, func: () => {
-                return 'FUNCTION';
-              }
-            }, { nestingBuilderSupported: true });
-            this.content.addFrameNode(buildNode.getFrameNode());
-            buildNode.dispose();
-          })
-        ContentSlot(this.content)
-      }
-      .id('column')
-      .width('100%')
-      .height('100%')
-    }
-    .height('100%')
-  }
-}
-```
-
 ## build
 
 ```TypeScript

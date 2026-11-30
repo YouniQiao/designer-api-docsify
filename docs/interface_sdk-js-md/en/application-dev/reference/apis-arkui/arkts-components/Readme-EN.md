@@ -983,6 +983,8 @@
   - [NavigationMenuOptions](arkts-arkui-navigation-comp-navigationmenuoptions-i.md)
   - [NavigationOptions](arkts-arkui-navigation-comp-navigationoptions-i.md)
   - [NavigationTitleOptions](arkts-arkui-navigation-comp-navigationtitleoptions-i.md)
+  <!--Del-->
+  - [NavigationTitleOptions(system api)](arkts-arkui-navigation-comp-navigationtitleoptions-i-sys.md)<!--DelEnd-->
   - [NavigationToolbarOptions](arkts-arkui-navigation-comp-navigationtoolbaroptions-i.md)
   - [NavigationTransitionProxy](arkts-arkui-navigation-comp-navigationtransitionproxy-i.md)
   - [PopInfo](arkts-arkui-navigation-comp-popinfo-i.md)
@@ -1402,6 +1404,8 @@
   - [BarGridColumnOptions](arkts-arkui-tabs-comp-bargridcolumnoptions-i.md)
   - [DividerStyle](arkts-arkui-tabs-comp-dividerstyle-i.md)
   - [FloatingTabBarStyle](arkts-arkui-tabs-comp-floatingtabbarstyle-i.md)
+  <!--Del-->
+  - [FloatingTabBarStyle(system api)](arkts-arkui-tabs-comp-floatingtabbarstyle-i-sys.md)<!--DelEnd-->
   - [FloatingTabBarWidth](arkts-arkui-tabs-comp-floatingtabbarwidth-i.md)
   - [ScrollableBarModeOptions](arkts-arkui-tabs-comp-scrollablebarmodeoptions-i.md)
   - [TabContentAnimatedTransition](arkts-arkui-tabs-comp-tabcontentanimatedtransition-i.md)

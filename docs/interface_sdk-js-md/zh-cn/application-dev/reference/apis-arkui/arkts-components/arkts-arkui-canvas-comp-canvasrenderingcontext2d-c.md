@@ -50,6 +50,33 @@ constructor(settings?: RenderingContextSettings)
 | --- | --- | --- | --- |
 | settings | [RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md) | 否 | 用来配置CanvasRenderingContext2D对象的参数，见[RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md)。<br>异常值undefined和null按[RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md)的默认值处理。 |
 
+## constructor
+
+```TypeScript
+constructor(settings?: RenderingContextSettings, unit?: LengthMetricsUnit)
+```
+
+构造Canvas画布对象，支持配置CanvasRenderingContext2D对象的参数和单位模式。
+
+**起始版本：** 12
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
+
+**卡片能力：** 从API版本12开始，该接口支持在ArkTS卡片中使用。
+
+<!--Device-CanvasRenderingContext2D-constructor(settings?: RenderingContextSettings, unit?: LengthMetricsUnit)--><!--Device-CanvasRenderingContext2D-constructor(settings?: RenderingContextSettings, unit?: LengthMetricsUnit)-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| settings | [RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md) | 否 | 用来配置CanvasRenderingContext2D对象的参数，见[RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md)。<br>异常值undefined和null按[RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md)的默认值处理。 |
+| unit | LengthMetricsUnit | 否 | 用来配置CanvasRenderingContext2D对象的单位模式，配置后无法更改。<br>异常值undefined、NaN和Infinity按默认值处理。<br>默认值：DEFAULT。 |
+
 **示例**
 
 以下示例展示了配置CanvasRenderingContext2D对象的单位模式，默认单位模式为LengthMetricsUnit.DEFAULT，对应默认单位vp，配置后无法动态更改。详细说明见LengthMetricsUnit。
@@ -91,37 +118,6 @@ struct LengthMetricsUnitDemo {
   }
 }
 ```
-
-## constructor
-
-```TypeScript
-constructor(settings?: RenderingContextSettings, unit?: LengthMetricsUnit)
-```
-
-构造Canvas画布对象，支持配置CanvasRenderingContext2D对象的参数和单位模式。
-
-**起始版本：** 12
-
-**模型约束：** 此接口仅可在Stage模型下使用。
-
-**原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
-
-**卡片能力：** 从API版本12开始，该接口支持在ArkTS卡片中使用。
-
-<!--Device-CanvasRenderingContext2D-constructor(settings?: RenderingContextSettings, unit?: LengthMetricsUnit)--><!--Device-CanvasRenderingContext2D-constructor(settings?: RenderingContextSettings, unit?: LengthMetricsUnit)-End-->
-
-**系统能力：** SystemCapability.ArkUI.ArkUI.Full
-
-**参数：**
-
-| 参数名 | 类型 | 必填 | 说明 |
-| --- | --- | --- | --- |
-| settings | [RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md) | 否 | 用来配置CanvasRenderingContext2D对象的参数，见[RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md)。<br>异常值undefined和null按[RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md)的默认值处理。 |
-| unit | LengthMetricsUnit | 否 | 用来配置CanvasRenderingContext2D对象的单位模式，配置后无法更改。<br>异常值undefined、NaN和Infinity按默认值处理。<br>默认值：DEFAULT。 |
-
-**示例**
-
-参见 [constructor](#constructor)
 
 ## getContext2DFromDrawingContext
 

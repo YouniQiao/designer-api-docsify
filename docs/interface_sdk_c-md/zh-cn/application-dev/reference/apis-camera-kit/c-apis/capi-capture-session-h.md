@@ -1425,7 +1425,7 @@ Camera_ErrorCode OH_CaptureSession_GetColorTintRange(const Camera_CaptureSession
 | -- | -- |
 | [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)* session | Camera_CaptureSession实例。 |
 | int32_t *minColorTint | 指向最小色调值的指针。 |
-| int32_t *maxColorTint | 指向最大色调值的指针。 @return <br>CAMERA_OK：方法调用成功。 <br>CAMERA_INVALID_ARGUMENT：参数丢失或参数类型不正确。 <br>CAMERA_SESSION_NOT_CONFIG：当调用该方法时，捕获会话未配置。 |
+| int32_t *maxColorTint | 指向最大色调值的指针。 |
 
 **返回值：**
 
@@ -1454,7 +1454,7 @@ Camera_ErrorCode OH_CaptureSession_GetColorTint(const Camera_CaptureSession* ses
 | 参数项 | 描述 |
 | -- | -- |
 | [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)* session | Camera_CaptureSession实例。 |
-| int32_t *colorTint | 指向色调值的指针。 @return <br>CAMERA_OK：方法调用成功。 <br>CAMERA_INVALID_ARGUMENT：参数丢失或参数类型不正确。 <br>CAMERA_SESSION_NOT_CONFIG：当调用该方法时，捕获会话未配置。 |
+| int32_t *colorTint | 指向色调值的指针。 |
 
 **返回值：**
 
@@ -1483,7 +1483,7 @@ Camera_ErrorCode OH_CaptureSession_SetColorTint(Camera_CaptureSession* session, 
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)* session | Camera_CaptureSession实例。 |
-| int32_t colorTint | 色调调节值。 @return <br>CAMERA_OK：方法调用成功。 <br>CAMERA_INVALID_ARGUMENT：参数丢失或参数类型不正确。 <br>CAMERA_SESSION_NOT_CONFIG：当调用该方法时，捕获会话未配置。 |
+| int32_t colorTint | 色调调节值。 |
 
 **返回值：**
 
@@ -3231,7 +3231,7 @@ Camera_ErrorCode OH_CaptureSession_IsMacroSupported(Camera_CaptureSession* sessi
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)* session | Camera_CaptureSession实例。 |
-| bool* isSupported | 是否支持微距能力的结果。返回true表示支持微距能力，返回false表示不支持。 @return <br>CAMERA_OK = 0：方法调用成功。 <br>CAMERA_INVALID_ARGUMENT：参数丢失或参数类型不正确。 <br>CAMERA_SESSION_NOT_CONFIG：捕获会话未配置。 |
+| bool* isSupported | 是否支持微距能力的结果。返回true表示支持微距能力，返回false表示不支持。 |
 
 **返回值：**
 
@@ -3260,7 +3260,7 @@ Camera_ErrorCode OH_CaptureSession_EnableMacro(Camera_CaptureSession* session, b
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)* session | Camera_CaptureSession实例。 |
-| bool enabled | 是否启用微距能力的标志。返回true表示启用微距能力，返回false表示不启用。 @return <br>CAMERA_OK = 0：方法调用成功。 <br>CAMERA_INVALID_ARGUMENT：参数丢失或参数类型不正确。 <br>CAMERA_SESSION_NOT_CONFIG：捕获会话未配置。 <br>CAMERA_OPERATION_NOT_ALLOWED：不允许操作。 |
+| bool enabled | 是否启用微距能力的标志。返回true表示启用微距能力，返回false表示不启用。 |
 
 **返回值：**
 

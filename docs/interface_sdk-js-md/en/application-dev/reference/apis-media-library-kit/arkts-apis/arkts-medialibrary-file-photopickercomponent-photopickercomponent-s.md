@@ -295,24 +295,6 @@ Callback when pickerController is ready. Set data to picker component by pickerC
 
 **System capability:** SystemCapability.FileManagement.PhotoAccessHelper.Core
 
-## onPickerRecovery
-
-```TypeScript
-onPickerRecovery?: PickerRecoveryCallback
-```
-
-Callback when the photo picker restores the previously grid state.
-
-**Since:** 26.1.0
-
-**Model restriction:** This API can be used only in the stage model.
-
-**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
-
-<!--Device-PhotoPickerComponent-onPickerRecovery?: PickerRecoveryCallback--><!--Device-PhotoPickerComponent-onPickerRecovery?: PickerRecoveryCallback-End-->
-
-**System capability:** SystemCapability.FileManagement.PhotoAccessHelper.Core
-
 ## onPickerStateChanged
 
 ```TypeScript

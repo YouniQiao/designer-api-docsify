@@ -414,7 +414,7 @@ reloadItem(start: number, count: number): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| start | number | 是 | 重新加载的节点开始索引值。<br>取值范围：0, +∞) |
+| start | number | 是 | 重新加载的节点开始索引值。<br>取值范围：[0, +∞) |
 | count | number | 是 | 重新加载数据节点的数量。<br>取值范围：[0, +∞) |
 
 ## removeItem
@@ -479,7 +479,3 @@ get totalNodeCount(): number
 <!--Device-NodeAdapter-get totalNodeCount(): number--><!--Device-NodeAdapter-get totalNodeCount(): number-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
-
-**示例**
-
-请参考[NodeAdapter使用示例。

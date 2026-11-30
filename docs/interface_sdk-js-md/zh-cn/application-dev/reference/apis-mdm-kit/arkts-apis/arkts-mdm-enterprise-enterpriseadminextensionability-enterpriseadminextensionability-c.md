@@ -202,10 +202,6 @@ onAccountSwitched(fromAccountId: number, toAccountId: number): void
 | fromAccountId | number | 是 | 切换前的用户ID，即切出的账号ID。 |
 | toAccountId | number | 是 | 切换后的用户ID，即切入的账号ID。 |
 
-**示例**
-
-参见 [onAccountSwitched](#onaccountswitched)
-
 ## onAdminDisabled
 
 ```TypeScript

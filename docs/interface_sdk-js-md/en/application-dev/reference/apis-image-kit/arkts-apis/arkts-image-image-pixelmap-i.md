@@ -4085,10 +4085,6 @@ Source rows must be tightly packed without row padding. The minimum required buf
 | [7600206](../errorcode-image.md#7600206-invalid-parameter) | Invalid parameter. Possible causes: 1. The source buffer is too small. 2. sourcePixelFormat is not supported. |
 | [7600302](../errorcode-image.md#7600302-memory-copy-failure) | Failed to copy or convert the pixel data. |
 
-**Examples**
-
-See [writeAllPixelsFromBuffer](#writeallpixelsfrombuffer)
-
 ## writeAllPixelsFromBufferSync
 
 ```TypeScript
@@ -4188,10 +4184,6 @@ Source rows must be tightly packed without row padding. The minimum required buf
 | [7600203](../errorcode-image.md#7600203-unsupported-conversion) | Unsupported conversion. Possible cause: Conversion between the source pixel format and the PixelMap pixel format is not supported. |
 | [7600206](../errorcode-image.md#7600206-invalid-parameter) | Invalid parameter. Possible causes: 1. The source buffer is too small. 2. sourcePixelFormat is not supported. |
 | [7600302](../errorcode-image.md#7600302-memory-copy-failure) | Failed to copy or convert the pixel data. |
-
-**Examples**
-
-See [writeAllPixelsFromBufferSync](#writeallpixelsfrombuffersync)
 
 ## writeBufferToPixels
 
@@ -4641,10 +4633,6 @@ The value of PositionArea.stride must be greater than or equal to PositionArea.r
 | [7600206](../errorcode-image.md#7600206-invalid-parameter) | Invalid parameter. Possible causes: 1. PositionArea.pixels is too small. 2. PositionArea.region is out of range.         3. PositionArea.offset or PositionArea.stride is invalid. 4. sourcePixelFormat is not supported. |
 | [7600302](../errorcode-image.md#7600302-memory-copy-failure) | Failed to copy or convert the pixel data. |
 
-**Examples**
-
-See [writePixelsFromArea](#writepixelsfromarea)
-
 ## writePixelsFromAreaSync
 
 ```TypeScript
@@ -4782,10 +4770,6 @@ The value of PositionArea.stride must be greater than or equal to PositionArea.r
 | [7600203](../errorcode-image.md#7600203-unsupported-conversion) | Unsupported conversion. Possible cause: Conversion between the source pixel format and the PixelMap pixel format is not supported. |
 | [7600206](../errorcode-image.md#7600206-invalid-parameter) | Invalid parameter. Possible causes: 1. PositionArea.pixels is too small. 2. PositionArea.region is out of range.         3. PositionArea.offset or PositionArea.stride is invalid. 4. sourcePixelFormat is not supported. |
 | [7600302](../errorcode-image.md#7600302-memory-copy-failure) | Failed to copy or convert the pixel data. |
-
-**Examples**
-
-See [writePixelsFromAreaSync](#writepixelsfromareasync)
 
 ## writePixelsSync
 

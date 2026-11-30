@@ -4381,10 +4381,6 @@ writeAllPixelsFromBuffer(src: ArrayBuffer, sourcePixelFormat: PixelMapFormat): P
 | [7600206](../errorcode-image.md#7600206-无效参数) | Invalid parameter. Possible causes: 1. The source buffer is too small. 2. sourcePixelFormat is not supported. |
 | [7600302](../errorcode-image.md#7600302-内存拷贝失败) | Failed to copy or convert the pixel data. |
 
-**示例**
-
-参见 [writeAllPixelsFromBuffer](#writeallpixelsfrombuffer)
-
 ## writeAllPixelsFromBufferSync
 
 ```TypeScript
@@ -4498,10 +4494,6 @@ writeAllPixelsFromBufferSync(src: ArrayBuffer, sourcePixelFormat: PixelMapFormat
 | [7600203](../errorcode-image.md#7600203-不支持的转换) | Unsupported conversion. Possible cause: Conversion between the source pixel format and the PixelMap pixel format is not supported. |
 | [7600206](../errorcode-image.md#7600206-无效参数) | Invalid parameter. Possible causes: 1. The source buffer is too small. 2. sourcePixelFormat is not supported. |
 | [7600302](../errorcode-image.md#7600302-内存拷贝失败) | Failed to copy or convert the pixel data. |
-
-**示例**
-
-参见 [writeAllPixelsFromBufferSync](#writeallpixelsfrombuffersync)
 
 ## writeBufferToPixels
 
@@ -5033,10 +5025,6 @@ writePixelsFromArea(area: PositionArea, sourcePixelFormat: PixelMapFormat): Prom
 | [7600206](../errorcode-image.md#7600206-无效参数) | Invalid parameter. Possible causes: 1. PositionArea.pixels is too small. 2. PositionArea.region is out of range.         3. PositionArea.offset or PositionArea.stride is invalid. 4. sourcePixelFormat is not supported. |
 | [7600302](../errorcode-image.md#7600302-内存拷贝失败) | Failed to copy or convert the pixel data. |
 
-**示例**
-
-参见 [writePixelsFromArea](#writepixelsfromarea)
-
 ## writePixelsFromAreaSync
 
 ```TypeScript
@@ -5212,10 +5200,6 @@ writePixelsFromAreaSync(area: PositionArea, sourcePixelFormat: PixelMapFormat): 
 | [7600203](../errorcode-image.md#7600203-不支持的转换) | Unsupported conversion. Possible cause: Conversion between the source pixel format and the PixelMap pixel format is not supported. |
 | [7600206](../errorcode-image.md#7600206-无效参数) | Invalid parameter. Possible causes: 1. PositionArea.pixels is too small. 2. PositionArea.region is out of range.         3. PositionArea.offset or PositionArea.stride is invalid. 4. sourcePixelFormat is not supported. |
 | [7600302](../errorcode-image.md#7600302-内存拷贝失败) | Failed to copy or convert the pixel data. |
-
-**示例**
-
-参见 [writePixelsFromAreaSync](#writepixelsfromareasync)
 
 ## writePixelsSync
 

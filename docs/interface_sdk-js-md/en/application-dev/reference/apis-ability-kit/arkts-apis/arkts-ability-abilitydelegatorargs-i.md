@@ -87,13 +87,3 @@ Names of the test case executors.
 <!--Device-AbilityDelegatorArgs-testRunnerClassName: string--><!--Device-AbilityDelegatorArgs-testRunnerClassName: string-End-->
 
 **System capability:** SystemCapability.Ability.AbilityRuntime.Core
-
-**Examples**
-
-```TypeScript
-// Import the test registration module.
-import { abilityDelegatorRegistry } from '@kit.TestKit';
-
-// Obtain the AbilityDelegatorArgs object through AbilityDelegatorRegistry.
-let args: abilityDelegatorRegistry.AbilityDelegatorArgs = abilityDelegatorRegistry.getArguments();
-```

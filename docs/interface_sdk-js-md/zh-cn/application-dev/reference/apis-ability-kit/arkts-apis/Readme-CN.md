@@ -1553,69 +1553,69 @@
   <!--Del-->
   - [PermissionUsedType（系统接口）](arkts-ability-privacymanager-permissionusedtype-e-sys.md)<!--DelEnd-->
 - [@ohos.ability.dataUriUtils（DataUriUtils模块）](arkts-ability-ability-datauriutils.md)
-  - [attachId](arkts-ability-datauriutils-attachid-depr-f.md)
-  - [deleteId](arkts-ability-datauriutils-deleteid-depr-f.md)
-  - [getId](arkts-ability-datauriutils-getid-depr-f.md)
-  - [updateId](arkts-ability-datauriutils-updateid-depr-f.md)
+  - [attachId](arkts-ability-datauriutils-depr-attachid-f.md)
+  - [deleteId](arkts-ability-datauriutils-depr-deleteid-f.md)
+  - [getId](arkts-ability-datauriutils-depr-getid-f.md)
+  - [updateId](arkts-ability-datauriutils-depr-updateid-f.md)
 - [@ohos.ability.wantConstant（wantConstant）](arkts-ability-ability-wantconstant.md)
-  - [Action](arkts-ability-wantconstant-action-depr-e.md)
-  - [Entity](arkts-ability-wantconstant-entity-depr-e.md)
-  - [Flags](arkts-ability-wantconstant-flags-depr-e.md)
+  - [Action](arkts-ability-wantconstant-depr-action-e.md)
+  - [Entity](arkts-ability-wantconstant-depr-entity-e.md)
+  - [Flags](arkts-ability-wantconstant-depr-flags-e.md)
   <!--Del-->
-  - [Flags（系统接口）](arkts-ability-wantconstant-flags-depr-e-sys.md)<!--DelEnd-->
+  - [Flags（系统接口）](arkts-ability-wantconstant-depr-flags-e-sys.md)<!--DelEnd-->
 <!--Del-->
 - [@ohos.application.abilityManager](arkts-ability-application-abilitymanager.md)<!--DelEnd-->
   <!--Del-->
-  - [getAbilityRunningInfos（系统接口）](arkts-ability-abilitymanager-getabilityrunninginfos-depr-f-sys.md)<!--DelEnd-->
+  - [getAbilityRunningInfos（系统接口）](arkts-ability-abilitymanager-depr-getabilityrunninginfos-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [updateConfiguration（系统接口）](arkts-ability-abilitymanager-updateconfiguration-depr-f-sys.md)<!--DelEnd-->
+  - [updateConfiguration（系统接口）](arkts-ability-abilitymanager-depr-updateconfiguration-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [AbilityState（系统接口）](arkts-ability-abilitymanager-abilitystate-depr-e-sys.md)<!--DelEnd-->
+  - [AbilityState（系统接口）](arkts-ability-abilitymanager-depr-abilitystate-e-sys.md)<!--DelEnd-->
 - [@ohos.application.appManager（appManager）](arkts-ability-application-appmanager.md)
   <!--Del-->
-  - [clearUpApplicationData（系统接口）](arkts-ability-appmanager-clearupapplicationdata-depr-f-sys.md)<!--DelEnd-->
-  - [getAppMemorySize](arkts-ability-appmanager-getappmemorysize-depr-f.md)
+  - [clearUpApplicationData（系统接口）](arkts-ability-appmanager-depr-clearupapplicationdata-f-sys.md)<!--DelEnd-->
+  - [getAppMemorySize](arkts-ability-appmanager-depr-getappmemorysize-f.md)
   <!--Del-->
-  - [getForegroundApplications（系统接口）](arkts-ability-appmanager-getforegroundapplications-depr-f-sys.md)<!--DelEnd-->
-  - [getProcessRunningInfos](arkts-ability-appmanager-getprocessrunninginfos-depr-f.md)
-  - [isRamConstrainedDevice](arkts-ability-appmanager-isramconstraineddevice-depr-f.md)
-  - [isRunningInStabilityTest](arkts-ability-appmanager-isrunninginstabilitytest-depr-f.md)
+  - [getForegroundApplications（系统接口）](arkts-ability-appmanager-depr-getforegroundapplications-f-sys.md)<!--DelEnd-->
+  - [getProcessRunningInfos](arkts-ability-appmanager-depr-getprocessrunninginfos-f.md)
+  - [isRamConstrainedDevice](arkts-ability-appmanager-depr-isramconstraineddevice-f.md)
+  - [isRunningInStabilityTest](arkts-ability-appmanager-depr-isrunninginstabilitytest-f.md)
   <!--Del-->
-  - [killProcessesByBundleName（系统接口）](arkts-ability-appmanager-killprocessesbybundlename-depr-f-sys.md)<!--DelEnd-->
+  - [killProcessesByBundleName（系统接口）](arkts-ability-appmanager-depr-killprocessesbybundlename-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [killProcessWithAccount（系统接口）](arkts-ability-appmanager-killprocesswithaccount-depr-f-sys.md)<!--DelEnd-->
+  - [killProcessWithAccount（系统接口）](arkts-ability-appmanager-depr-killprocesswithaccount-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [registerApplicationStateObserver（系统接口）](arkts-ability-appmanager-registerapplicationstateobserver-depr-f-sys.md)<!--DelEnd-->
+  - [registerApplicationStateObserver（系统接口）](arkts-ability-appmanager-depr-registerapplicationstateobserver-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [unregisterApplicationStateObserver（系统接口）](arkts-ability-appmanager-unregisterapplicationstateobserver-depr-f-sys.md)<!--DelEnd-->
+  - [unregisterApplicationStateObserver（系统接口）](arkts-ability-appmanager-depr-unregisterapplicationstateobserver-f-sys.md)<!--DelEnd-->
 - [@ohos.application.Configuration（Configuration）](arkts-ability-application-configuration.md)
-  - [Configuration](arkts-ability-application-configuration-configuration-depr-i.md)
+  - [Configuration](arkts-ability-configuration-depr-configuration-i.md)
 - [@ohos.application.ConfigurationConstant（ConfigurationConstant）](arkts-ability-application-configurationconstant.md)
-  - [ColorMode](arkts-ability-configurationconstant-colormode-depr-e.md)
+  - [ColorMode](arkts-ability-configurationconstant-depr-colormode-e.md)
 <!--Del-->
 - [@ohos.application.missionManager](arkts-ability-application-missionmanager.md)<!--DelEnd-->
   <!--Del-->
-  - [clearAllMissions（系统接口）](arkts-ability-missionmanager-clearallmissions-depr-f-sys.md)<!--DelEnd-->
+  - [clearAllMissions（系统接口）](arkts-ability-missionmanager-depr-clearallmissions-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [clearMission（系统接口）](arkts-ability-missionmanager-clearmission-depr-f-sys.md)<!--DelEnd-->
+  - [clearMission（系统接口）](arkts-ability-missionmanager-depr-clearmission-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [getMissionInfo（系统接口）](arkts-ability-missionmanager-getmissioninfo-depr-f-sys.md)<!--DelEnd-->
+  - [getMissionInfo（系统接口）](arkts-ability-missionmanager-depr-getmissioninfo-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [getMissionInfos（系统接口）](arkts-ability-missionmanager-getmissioninfos-depr-f-sys.md)<!--DelEnd-->
+  - [getMissionInfos（系统接口）](arkts-ability-missionmanager-depr-getmissioninfos-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [getMissionSnapShot（系统接口）](arkts-ability-missionmanager-getmissionsnapshot-depr-f-sys.md)<!--DelEnd-->
+  - [getMissionSnapShot（系统接口）](arkts-ability-missionmanager-depr-getmissionsnapshot-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [lockMission（系统接口）](arkts-ability-missionmanager-lockmission-depr-f-sys.md)<!--DelEnd-->
+  - [lockMission（系统接口）](arkts-ability-missionmanager-depr-lockmission-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [moveMissionToFront（系统接口）](arkts-ability-missionmanager-movemissiontofront-depr-f-sys.md)<!--DelEnd-->
+  - [moveMissionToFront（系统接口）](arkts-ability-missionmanager-depr-movemissiontofront-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [registerMissionListener（系统接口）](arkts-ability-missionmanager-registermissionlistener-depr-f-sys.md)<!--DelEnd-->
+  - [registerMissionListener（系统接口）](arkts-ability-missionmanager-depr-registermissionlistener-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [unlockMission（系统接口）](arkts-ability-missionmanager-unlockmission-depr-f-sys.md)<!--DelEnd-->
+  - [unlockMission（系统接口）](arkts-ability-missionmanager-depr-unlockmission-f-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [unregisterMissionListener（系统接口）](arkts-ability-missionmanager-unregistermissionlistener-depr-f-sys.md)<!--DelEnd-->
+  - [unregisterMissionListener（系统接口）](arkts-ability-missionmanager-depr-unregistermissionlistener-f-sys.md)<!--DelEnd-->
 - [@ohos.application.Want（Want）](arkts-ability-application-want.md)
-  - [Want](arkts-ability-application-want-want-depr-c.md)
+  - [Want](arkts-ability-want-depr-want-c.md)
 - [@ohos.bundle（Bundle模块）](arkts-ability-bundle.md)
   <!--Del-->
   - [cleanBundleCacheFiles（系统接口）](arkts-ability-bundle-cleanbundlecachefiles-f-sys.md)<!--DelEnd-->
@@ -1699,19 +1699,19 @@
   <!--Del-->
   - [getRemoteAbilityInfos（系统接口）](arkts-ability-distributedbundle-getremoteabilityinfos-f-sys.md)<!--DelEnd-->
 - [@ohos.wantAgent（WantAgent模块）](arkts-ability-wantagent.md)
-  - [wantAgent](arkts-ability-wantagent-depr-n.md)
-    - [cancel](arkts-ability-wantagent-cancel-depr-f.md)
-    - [equal](arkts-ability-wantagent-equal-depr-f.md)
-    - [getBundleName](arkts-ability-wantagent-getbundlename-depr-f.md)
-    - [getUid](arkts-ability-wantagent-getuid-depr-f.md)
+  - [wantAgent](arkts-ability-wantagent-depr-wantagent-n.md)
+    - [cancel](arkts-ability-wantagent-depr-cancel-f.md)
+    - [equal](arkts-ability-wantagent-depr-equal-f.md)
+    - [getBundleName](arkts-ability-wantagent-depr-getbundlename-f.md)
+    - [getUid](arkts-ability-wantagent-depr-getuid-f.md)
     <!--Del-->
-    - [getWant（系统接口）](arkts-ability-wantagent-getwant-depr-f-sys.md)<!--DelEnd-->
-    - [getWantAgent](arkts-ability-wantagent-getwantagent-depr-f.md)
-    - [trigger](arkts-ability-wantagent-trigger-depr-f.md)
-    - [CompleteData](arkts-ability-wantagent-completedata-depr-i.md)
-    - [OperationType](arkts-ability-wantagent-operationtype-depr-e.md)
-    - [WantAgentFlags](arkts-ability-wantagent-wantagentflags-depr-e.md)
-  - [WantAgent](arkts-ability-wantagent-depr-t.md)
+    - [getWant（系统接口）](arkts-ability-wantagent-depr-getwant-f-sys.md)<!--DelEnd-->
+    - [getWantAgent](arkts-ability-wantagent-depr-getwantagent-f.md)
+    - [trigger](arkts-ability-wantagent-depr-trigger-f.md)
+    - [CompleteData](arkts-ability-wantagent-depr-completedata-i.md)
+    - [OperationType](arkts-ability-wantagent-depr-operationtype-e.md)
+    - [WantAgentFlags](arkts-ability-wantagent-depr-wantagentflags-e.md)
+  - [WantAgent](arkts-ability-wantagent-depr-wantagent-t.md)
 - [@system.package（应用管理）](arkts-ability-system-package.md)
   - [Package](arkts-ability-system-package-package-c.md)
   - [CheckPackageHasInstalledOptions](arkts-ability-system-package-checkpackagehasinstalledoptions-i.md)

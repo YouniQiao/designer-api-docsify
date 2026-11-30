@@ -2,7 +2,7 @@
 
 ## Overview
 
-Provides  APIs for developers to apply for shared memory.
+Provides APIs for developers to apply for shared memory.
 
 **Library**: NA
 

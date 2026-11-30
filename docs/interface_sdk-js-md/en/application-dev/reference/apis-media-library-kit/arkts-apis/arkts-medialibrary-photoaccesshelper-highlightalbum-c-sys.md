@@ -401,36 +401,3 @@ The subtitle must meet the following requirements:
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
 | 14000011 | Internal system error. It is recommended to retry and check the logs. <br>Possible causes: <br>1. Database corrupted; <br>2. The file system is abnormal; <br>3. The IPC request timed out. |
-
-<!--Del-->
-**Examples**
-
-```TypeScript
-import { dataSharePredicates } from '@kit.ArkData';
-
-async function example(context: Context) {
-  try {
-    console.info('setSubTitle');
-    let helper: photoAccessHelper.PhotoAccessHelper = photoAccessHelper.getPhotoAccessHelper(context);
-    let albumFetchOption: photoAccessHelper.FetchOptions = {
-      fetchColumns: [],
-      predicates: new dataSharePredicates.DataSharePredicates()
-    };
-    let albumFetchResult: photoAccessHelper.FetchResult<photoAccessHelper.Album> =
-      await helper.getAlbums(photoAccessHelper.AlbumType.SMART, photoAccessHelper.AlbumSubtype.HIGHLIGHT, albumFetchOption);
-    if (albumFetchResult.getCount() === 0) {
-      console.error('No album');
-      return;
-    }
-    let highlightAlbum: photoAccessHelper.Album = await albumFetchResult.getFirstObject();
-    albumFetchResult.close();
-    let changeHighlightAlbumRequest: photoAccessHelper.HighlightAlbum = new photoAccessHelper.HighlightAlbum(highlightAlbum);
-    changeHighlightAlbumRequest.setSubTitle("testName");
-    console.info('setSubTitle success');
-  } catch (err) {
-    console.error(`setSubTitle with error: ${err}`);
-  }
-}
-```
-
-<!--DelEnd-->

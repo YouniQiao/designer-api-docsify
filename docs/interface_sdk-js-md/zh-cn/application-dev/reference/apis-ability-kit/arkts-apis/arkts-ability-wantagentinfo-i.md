@@ -20,7 +20,7 @@ actionFlags?: Array<abilityWantAgent.WantAgentFlags>
 
 动作执行属性。不设置时无执行属性。
 
-**类型：** Array&lt;[abilityWantAgent.WantAgentFlags](../../apis-ability-kit/arkts-apis/arkts-ability-app-ability-wantagent.md)&gt;
+**类型：** Array&lt;[abilityWantAgent.WantAgentFlags](arkts-ability-wantagent-wantagentflags-e.md)&gt;
 
 **起始版本：** 11
 
@@ -38,7 +38,7 @@ actionType?: abilityWantAgent.OperationType
 
 动作类型。
 
-**类型：** [abilityWantAgent.OperationType](../../apis-ability-kit/arkts-apis/arkts-ability-app-ability-wantagent.md)
+**类型：** [abilityWantAgent.OperationType](arkts-ability-wantagent-operationtype-e.md)
 
 **起始版本：** 11
 
@@ -130,7 +130,7 @@ operationType?: wantAgent.OperationType
 
 从API version 7 开始支持，从API version 11 开始废弃，建议使用actionType<sup>11+</sup>替代。
 
-**类型：** [wantAgent.OperationType](arkts-ability-wantagent-operationtype-depr-e.md)
+**类型：** [wantAgent.OperationType](arkts-ability-wantagent-depr-operationtype-e.md)
 
 **起始版本：** 7
 
@@ -154,7 +154,7 @@ wantAgentFlags?: Array<wantAgent.WantAgentFlags>
 
 从API version 7 开始支持，从API version 11 开始废弃，建议使用actionFlags<sup>11+</sup>替代。
 
-**类型：** Array&lt;[wantAgent.WantAgentFlags](arkts-ability-wantagent-wantagentflags-depr-e.md)&gt;
+**类型：** Array&lt;[wantAgent.WantAgentFlags](arkts-ability-wantagent-depr-wantagentflags-e.md)&gt;
 
 **起始版本：** 7
 
