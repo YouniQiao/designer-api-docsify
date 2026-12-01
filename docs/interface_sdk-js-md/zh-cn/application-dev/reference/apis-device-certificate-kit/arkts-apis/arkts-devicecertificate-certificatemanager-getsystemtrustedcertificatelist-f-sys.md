@@ -99,7 +99,7 @@ function getSystemTrustedCertificateList(certAlg: CertAlgorithm): Promise<CMResu
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;CMResult](arkts-devicecertificate-certificatemanager-cmresult-i.md)&gt; | 用于返回操作结果的Promise，参考**certList** [CMResult。 |
+| Promise&lt;[CMResult](arkts-devicecertificate-certificatemanager-cmresult-i.md)&gt; | 用于返回操作结果的Promise，参考**certList** CMResult。 |
 
 **错误码：**
 

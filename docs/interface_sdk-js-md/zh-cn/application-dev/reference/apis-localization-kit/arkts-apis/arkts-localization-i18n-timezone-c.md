@@ -353,21 +353,15 @@ static getTimezonesByLocation(longitude: number, latitude: number): Array<TimeZo
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| longitude | number | 是 | 经度，范围[-180, 179.9)，东经取正值，西经取负值。 |
-| latitude | number | 是 | 纬度，范围[-90, 89.9)，北纬取正值，南纬取负值。 |
-
-**返回值：**
-
-| 类型 | 说明 |
-| --- | --- |
-| Array&lt;[TimeZone](arkts-localization-i18n-timezone-c.md)&gt; | 时区对象数组，数组中对象对应的时区为该地理位置推荐的时区。 |
+| longitude | number | 是 | 经度，范围[-180, 179.9)，东经取正值，西经取负值。 @param { double } latitude - 纬度，范围[-90, 89.9)，北纬取正值，南纬取负值。 @returns { Array<TimeZone> } 时区对象数组，数组中对象对应的时区为该地理位置推荐的时区。 @throws { BusinessError } 401 - Parameter error. Possible causes: 1.Mandatory parameters are left unspecified; 2.Incorrect parameter types. @throws { BusinessError } 890001 - Invalid parameter. Possible causes: Parameter verification failed. @syscap SystemCapability.Global.I18n @atomicservice<br>**适用版本：** 12 |
+| latitude | number | 是 |  |
 
 **错误码：**
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1.Mandatory parameters are left unspecified; 2.Incorrect parameter types. |
-| [890001](../errorcode-i18n.md#890001-参数校验错误) | Invalid parameter. Possible causes: Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) |  |
+| [890001](../errorcode-i18n.md#890001-参数校验错误) |  |
 
 **示例**
 

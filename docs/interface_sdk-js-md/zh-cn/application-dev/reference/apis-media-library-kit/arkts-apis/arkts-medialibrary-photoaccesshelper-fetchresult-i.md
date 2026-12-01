@@ -794,7 +794,7 @@ getObjectsByIndexSet(indexSet: number[]): Promise<T[]>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [23800151](../errorcode-medialibrary.md#23800151-场景参数校验不通过) | Invalid parameter. Possible causes: <br>1.The index is out of range, must be within [0, count); <br>2.The FetchResType is not supported, must be a valid FetchResType enum value. |
+| [23800151](../errorcode-medialibrary.md#23800151-场景参数校验不通过) | Invalid parameter. Possible causes: <br>1.The index is out of range, must be within [0, count); <br>2.The FetchResType is not supported, must be a valid FetchResType enum value. @syscap SystemCapability.FileManagement.PhotoAccessHelper.Core @stagemodelonly @atomicservice @since 23 dynamic&static |
 
 **示例**
 

@@ -84,7 +84,7 @@ Obtains the two-finger pinch zoom ratio from the axis event.
 
 | Type | Description |
 | --- | --- |
-| number | Two-finger pinch zoom ratio. <br> Note: This ratio is calculated as the current distance between two fingers during a touchpad pinch event divided by the initial distance when the fingers first made contact. If the current axis event does not contain the pinch axis, the default value **0** is used. <br>Default value: **0**. <br>Value range: [0, +∞). <br> |
+| number | Two-finger pinch zoom ratio. <br> Note: This ratio is calculated as the current distance between two fingers during a touchpad pinch event divided by the initial distance when the fingers first made contact. If the current axis event does not contain the pinch axis, the default value **0** is used. <br>Default value: **0**. <br>Value range: [0, +∞). <br> @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @atomicservice @since 21 dynamic |
 
 ## getVerticalAxisValue
 

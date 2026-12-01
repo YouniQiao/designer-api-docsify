@@ -124,18 +124,18 @@ setShadow(radius: number, color: string, offsetX: number, offsetY: number): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| radius | number | 是 | 窗口边缘阴影的模糊半径，单位px，取值范围[0.0, +∞)，0.0时关闭窗口边缘阴影。 |
-| color | string | 是 | 窗口边缘阴影的颜色，十六进制RGB或ARGB格式，不区分大小写，例如`#000000`或`#FF000000`。 |
-| offsetX | number | 是 | 窗口边缘阴影X轴的偏移量，单位px。正值向右偏移，负值向左偏移。 |
-| offsetY | number | 是 | 窗口边缘阴影Y轴的偏移量，单位px。正值向下偏移，负值向上偏移。 |
+| radius | number | 是 | 窗口边缘阴影的模糊半径，单位px，取值范围[0.0, +∞)，0.0时关闭窗口边缘阴影。 @param { string } color - 窗口边缘阴影的颜色，十六进制RGB或ARGB格式，不区分大小写，例如`#000000`或`#FF000000`。 @param { double } offsetX - 窗口边缘阴影X轴的偏移量，单位px。正值向右偏移，负值向左偏移。 @param { double } offsetY - 窗口边缘阴影Y轴的偏移量，单位px。正值向下偏移，负值向上偏移。 @throws { BusinessError } 202 - Permission verification failed. A non-system application calls a system API. @throws { BusinessError } 12800013 - window manager service error. @throws { BusinessError } 12800017 - invalid panel type or panel flag. Possible causes: Panel's flag is FLG_FIXED. @syscap SystemCapability.MiscServices.InputMethodFramework @systemapi @since 22 dynamic @since 23 static |
+| color | string | 是 |  |
+| offsetX | number | 是 |  |
+| offsetY | number | 是 |  |
 
 **错误码：**
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [12800013](../errorcode-inputmethod-framework.md#12800013-窗口管理服务错误) | window manager service error. |
-| [12800017](../errorcode-inputmethod-framework.md#12800017-无效的面板类型或面板状态) | invalid panel type or panel flag. Possible causes: Panel's flag is FLG_FIXED. |
+| [202](../../errorcode-universal.md#202-非系统应用调用系统-api) |  |
+| [12800013](../errorcode-inputmethod-framework.md#12800013-窗口管理服务错误) |  |
+| [12800017](../errorcode-inputmethod-framework.md#12800017-无效的面板类型或面板状态) |  |
 
 <!--Del-->
 **示例**

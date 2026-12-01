@@ -409,22 +409,6 @@ Whether to display the stopwatch. Not supported currently.
 
 **System capability:** SystemCapability.Notification.Notification
 
-## isUnremovable
-
-```TypeScript
-isUnremovable?: boolean
-```
-
-Not supported currently.
-
-**Type:** boolean
-
-**Since:** 7
-
-<!--Device-NotificationRequest-isUnremovable?: boolean--><!--Device-NotificationRequest-isUnremovable?: boolean-End-->
-
-**System capability:** SystemCapability.Notification.Notification
-
 ## label
 
 ```TypeScript
@@ -680,6 +664,24 @@ Behavior intent of an application, which is triggered when a notification is cli
 **Since:** 7
 
 <!--Device-NotificationRequest-wantAgent?: WantAgent--><!--Device-NotificationRequest-wantAgent?: WantAgent-End-->
+
+**System capability:** SystemCapability.Notification.Notification
+
+## isUnremovable
+
+```TypeScript
+isUnremovable?: boolean
+```
+
+Not supported currently.
+
+**Type:** boolean
+
+**Since:** 7
+
+**Deprecated since:** 26.1.0
+
+<!--Device-NotificationRequest-isUnremovable?: boolean--><!--Device-NotificationRequest-isUnremovable?: boolean-End-->
 
 **System capability:** SystemCapability.Notification.Notification
 

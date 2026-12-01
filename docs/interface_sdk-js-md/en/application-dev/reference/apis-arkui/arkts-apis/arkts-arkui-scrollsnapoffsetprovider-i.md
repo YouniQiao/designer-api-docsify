@@ -45,13 +45,7 @@ Callback used to calculate the scrolling distance of the inertia phase. It is ca
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | velocity | number | Yes | The speed at which inertial scrolling begins, which is positive when scrolling towards the end of the content. The reverse layout and RTL direction are handled by the component. <br>Unit: vp/s |
-| decayOffset | number | Yes | Rolls the predicted coasting distance by default inertia. <br>Unit: vp <br>Value range: [0, +∞) |
-
-**Return value:**
-
-| Type | Description |
-| --- | --- |
-| number | Rolling distance in the inertia phase, which cannot be NaN or Infinity and can exceed decayOffset. When a negative number, NaN, or Infinity is returned, or an exception is thrown by a callback, the stage rolls by the default inertial glide distance and then enters the limit animation phase normally. <br>Unit: vp<br>Value range: [0, +∞) |
+| decayOffset | number | Yes | Rolls the predicted coasting distance by default inertia. <br>Unit: vp <br>Value range: [0, +∞) @returns { number } Rolling distance in the inertia phase, which cannot be NaN or Infinity and can exceed decayOffset. When a negative number, NaN, or Infinity is returned, or an exception is thrown by a callback, the stage rolls by the default inertial glide distance and then enters the limit animation phase normally. <br>Unit: vp<br>Value range: [0, +∞) @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 26.1.0 dynamic |
 
 ## calculateSnapOffset
 

@@ -158,14 +158,8 @@ Adds the halftone, outline, and shadow effects to the effect chain and returns t
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | halftoneParam | [HalftoneParam](arkts-arkgraphics2d-effectkit-halftoneparam-i-sys.md) | Yes | Halftone configuration parameters. |
-| outlineWidth | number | No | Optional. Outline width, in px. The subject extends outward with a white edge of the width specified by outlineWidth, which is automatically truncated beyond the image range. Value range: [0, +∞). Values outside the value range are clamped to the boundary value. Default value: 0.0. |
-| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-effectkit-shadowoptions-i-sys.md) | No | Optional. Shadow configuration parameters. When not specified, the default shadow configuration is used. |
-
-**Return value:**
-
-| Type | Description |
-| --- | --- |
-| [Filter](arkts-arkgraphics2d-effectkit-filter-i.md) | Returns the Filter instance with the added effects, for further adding effects or obtaining the processed image. |
+| outlineWidth | number | No | Optional. Outline width, in px. The subject extends outward with a white edge of the width specified by outlineWidth, which is automatically truncated beyond the image range. Value range: [0, +∞). Values outside the value range are clamped to the boundary value. Default value: 0.0. @param { ShadowOptions } [shadowOptions] - Optional. Shadow configuration parameters. When not specified, the default shadow configuration is used. @returns { Filter } Returns the Filter instance with the added effects, for further adding effects or obtaining the processed image. @syscap SystemCapability.Multimedia.Image.Core @systemapi @stagemodelonly @since 26.1.0 dynamic&static |
+| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-effectkit-shadowoptions-i-sys.md) | No |  |
 
 ## outline
 
@@ -197,11 +191,5 @@ Adds the outline and shadow effects to the effect chain and returns the head nod
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| outlineWidth | number | Yes | Outline width, in px. The subject extends outward with a white edge of the width specified by outlineWidth, which is automatically truncated beyond the image range. Value range: [0, +∞). Values outside the value range are clamped to the boundary value. |
-| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-effectkit-shadowoptions-i-sys.md) | No | Optional. Shadow configuration parameters. When not specified, the default shadow configuration is used. |
-
-**Return value:**
-
-| Type | Description |
-| --- | --- |
-| [Filter](arkts-arkgraphics2d-effectkit-filter-i.md) | Returns the Filter instance with the added effects, for further adding effects or obtaining the processed image. |
+| outlineWidth | number | Yes | Outline width, in px. The subject extends outward with a white edge of the width specified by outlineWidth, which is automatically truncated beyond the image range. Value range: [0, +∞). Values outside the value range are clamped to the boundary value. @param { ShadowOptions } [shadowOptions] - Optional. Shadow configuration parameters. When not specified, the default shadow configuration is used. @returns { Filter } Returns the Filter instance with the added effects, for further adding effects or obtaining the processed image. @syscap SystemCapability.Multimedia.Image.Core @systemapi @stagemodelonly @since 26.1.0 dynamic&static |
+| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-effectkit-shadowoptions-i-sys.md) | No |  |

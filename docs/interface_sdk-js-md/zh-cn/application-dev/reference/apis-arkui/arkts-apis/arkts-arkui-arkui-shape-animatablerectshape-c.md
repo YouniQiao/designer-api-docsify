@@ -68,13 +68,7 @@ radius(radius: number | string | Array<number | string>): AnimatableRectShape
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| radius | number &#124; string &#124; Array&lt;number &#124; string&gt; | 是 | 矩形形状的圆角半径。仅接受数组的前四个元素，分别为矩形左上、右上、左下、右下的圆角半径。<br>若类型为number，有效值范围为[0, +∞)，若类型为string，该值必须符合[Length](arkts-arkui-length-t.md)类型规范。<br>单位：vp。<br>取值为异常值时按照0vp处理。 |
-
-**返回值：**
-
-| 类型 | 说明 |
-| --- | --- |
-| [AnimatableRectShape](arkts-arkui-arkui-shape-animatablerectshape-c.md) | AnimatableRectShape对象，可用于链式调用。 |
+| radius | number &#124; string &#124; Array&lt;number &#124; string&gt; | 是 | 矩形形状的圆角半径。仅接受数组的前四个元素，分别为矩形左上、右上、左下、右下的圆角半径。<br>若类型为number，有效值范围为[0, +∞)，若类型为string，该值必须符合[Length](arkts-arkui-length-t.md)类型规范。<br>单位：vp。<br>取值为异常值时按照0vp处理。 @returns { AnimatableRectShape } AnimatableRectShape对象，可用于链式调用。 @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 26.1.0 dynamic |
 
 ## radiusHeight
 
@@ -98,13 +92,7 @@ radiusHeight(rHeight: number | string): AnimatableRectShape
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| rHeight | number &#124; string | 是 | 矩形形状圆角半径的高度。 <br> 若类型为number，有效值范围为[0, +∞)，若类型为string，该值必须符合[Length](arkts-arkui-length-t.md)类型规范。<br>单位：vp<br>取值为异常值时按照0vp处理。 |
-
-**返回值：**
-
-| 类型 | 说明 |
-| --- | --- |
-| [AnimatableRectShape](arkts-arkui-arkui-shape-animatablerectshape-c.md) | AnimatableRectShape对象，可用于链式调用。 |
+| rHeight | number &#124; string | 是 | 矩形形状圆角半径的高度。 <br> 若类型为number，有效值范围为[0, +∞)，若类型为string，该值必须符合[Length](arkts-arkui-length-t.md)类型规范。<br>单位：vp<br>取值为异常值时按照0vp处理。 @returns { AnimatableRectShape } AnimatableRectShape对象，可用于链式调用。 @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 26.1.0 dynamic |
 
 ## radiusWidth
 
@@ -128,10 +116,4 @@ radiusWidth(rWidth: number | string): AnimatableRectShape
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| rWidth | number &#124; string | 是 | 矩形形状圆角半径的宽度。<br> 若类型为number，有效值范围为[0, +∞)，若类型为string，该值必须符合[Length](arkts-arkui-length-t.md)类型规范。<br>单位：vp<br>取值为异常值时按照0vp处理。 |
-
-**返回值：**
-
-| 类型 | 说明 |
-| --- | --- |
-| [AnimatableRectShape](arkts-arkui-arkui-shape-animatablerectshape-c.md) | AnimatableRectShape对象，可用于链式调用。 |
+| rWidth | number &#124; string | 是 | 矩形形状圆角半径的宽度。<br> 若类型为number，有效值范围为[0, +∞)，若类型为string，该值必须符合[Length](arkts-arkui-length-t.md)类型规范。<br>单位：vp<br>取值为异常值时按照0vp处理。 @returns { AnimatableRectShape } AnimatableRectShape对象，可用于链式调用。 @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 26.1.0 dynamic |

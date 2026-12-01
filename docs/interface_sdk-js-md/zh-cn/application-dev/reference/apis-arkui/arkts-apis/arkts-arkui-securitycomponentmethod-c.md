@@ -1035,13 +1035,7 @@ maxLines(line: number | Resource): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| line | number &#124; [Resource](arkts-arkui-resource-t.md) | 是 | 文本的最大行数。<br>number类型入参的取值范围： [1, +∞)。从API version 20开始，支持Resource类型。Resource类型仅支持'integer'，取值范围为[1, +∞)。**说明：** <br>设置的值小于1时，按默认值1000000处理。<br>**适用版本：** 20 |
-
-**返回值：**
-
-| 类型 | 说明 |
-| --- | --- |
-| T | 安全控件的属性。 |
+| line | number &#124; [Resource](arkts-arkui-resource-t.md) | 是 | 文本的最大行数。<br>number类型入参的取值范围： [1, +∞)。从API version 20开始，支持Resource类型。Resource类型仅支持'integer'，取值范围为[1, +∞)。**说明：** <br>设置的值小于1时，按默认值1000000处理。<br>**适用版本：** 18 - 19 |
 
 ## minFontScale
 

@@ -407,22 +407,6 @@ isStopwatch?: boolean
 
 **系统能力：** SystemCapability.Notification.Notification
 
-## isUnremovable
-
-```TypeScript
-isUnremovable?: boolean
-```
-
-预留能力，暂未支持。
-
-**类型：** boolean
-
-**起始版本：** 7
-
-<!--Device-NotificationRequest-isUnremovable?: boolean--><!--Device-NotificationRequest-isUnremovable?: boolean-End-->
-
-**系统能力：** SystemCapability.Notification.Notification
-
 ## label
 
 ```TypeScript
@@ -675,6 +659,24 @@ wantAgent?: WantAgent
 **起始版本：** 7
 
 <!--Device-NotificationRequest-wantAgent?: WantAgent--><!--Device-NotificationRequest-wantAgent?: WantAgent-End-->
+
+**系统能力：** SystemCapability.Notification.Notification
+
+## isUnremovable
+
+```TypeScript
+isUnremovable?: boolean
+```
+
+预留能力，暂未支持。
+
+**类型：** boolean
+
+**起始版本：** 7
+
+**废弃版本：** 26.1.0
+
+<!--Device-NotificationRequest-isUnremovable?: boolean--><!--Device-NotificationRequest-isUnremovable?: boolean-End-->
 
 **系统能力：** SystemCapability.Notification.Notification
 

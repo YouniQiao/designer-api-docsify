@@ -405,7 +405,7 @@ Sets the color of the portion of the track between the minimum value and the thu
 selectedColor(selectedColor: ResourceColor | LinearGradient)
 ```
 
-Sets the color of the portion of the track between the minimum value and the thumb, representing the selected portion. Compared to [selectedColor](#selectedcolor-1), this API supports the **LinearGradient** type.
+Sets the color of the portion of the track between the minimum value and the thumb, representing the selected portion. Compared to [selectedColor](#selectedcolor), this API supports the **LinearGradient** type.
 
 **Since:** 18
 
@@ -607,7 +607,7 @@ Sets the step size (diameter). If the value is 0, the step size is not displayed
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | Yes | Step size (diameter). <br>Default value: **'4vp'**<br>Value range: [0, [trackThickness](#trackthickness)), in vp |
+| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | Yes | Step size (diameter). <br>Default value: **'4vp'**<br>Value range: [0, [trackThickness](#trackthickness)), in vp @returns { SliderAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice<br>**Since:** 11 |
 
 ## suffix
 

@@ -64,7 +64,7 @@ For curves not controlled by animationDuration, see the [Interpolation calculati
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | number | Yes | Animation duration for page switching of **Tabs**.<br>Default value:<br>Since API version 10, when this attribute is not set or is set to null, the default value is 0, that is, no animation is applied to page switching of **Tabs**. When it is set to a value less than 0 or undefined, the default value is 300.<br>Since API version 11, when this attribute is not set or is set to an abnormal value, and tab bar is set to the BottomTabBarStyle style, the default value is 0. When tab bar is set to another style, the default value is 300.<br>Unit: ms<br>Value range: [0, +∞) |
+| value | number | Yes | Animation duration for page switching of **Tabs**.<br>Default value:<br>Since API version 10, when this attribute is not set or is set to null, the default value is 0, that is, no animation is applied to page switching of **Tabs**. When it is set to a value less than 0 or undefined, the default value is 300.<br>Since API version 11, when this attribute is not set or is set to an abnormal value, and tab bar is set to the BottomTabBarStyle style, the default value is 0. When tab bar is set to another style, the default value is 300.<br>Unit: ms<br>Value range: [0, +∞) @returns { TabsAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**Since:** 10 |
 
 ## animationMode
 
@@ -230,7 +230,7 @@ Sets the floating style of the tab bar.
 > **NOTE:** 
 > 
 > The floating style allows the tab bar to be displayed in a floating manner at the bottom of the **Tabs**. This
-> API takes effect only when [barOverlap](#baroverlap-1) is **true**,
+> API takes effect only when [barOverlap](#baroverlap) is **true**,
 > [vertical](#vertical) is **false**, and [barPosition](#barposition) is
 > **BarPosition.End**.
 
@@ -533,8 +533,8 @@ Sets the maximum number of cached child components and the cache mode. If this a
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| count | number | Yes | Maximum number of cached child components.<br>Value range: [0, +∞). If the value is set to a number less than 0, the child components are not subject to cache management. When the number of cached child components exceeds this value, the child components that are no longer needed are automatically released. |
-| mode | [TabsCacheMode](arkts-arkui-tabs-comp-tabscachemode-e.md) | Yes | Cache mode of the child components.<br>Default value: **TabsCacheMode.CACHE_BOTH_SIDE** |
+| count | number | Yes | Maximum number of cached child components.<br>Value range: [0, +∞). If the value is set to a number less than 0, the child components are not subject to cache management. When the number of cached child components exceeds this value, the child components that are no longer needed are automatically released. @param { TabsCacheMode } mode - Cache mode of the child components.<br>Default value: **TabsCacheMode.CACHE_BOTH_SIDE** @returns { TabsAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 19 dynamic |
+| mode | [TabsCacheMode](arkts-arkui-tabs-comp-tabscachemode-e.md) | Yes |  |
 
 ## customContentTransition
 
@@ -995,6 +995,30 @@ is called, triggering the switching animation.
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | event | Callback&lt;number&gt; | Yes | Index of the currently selected element. |
+
+## onShouldBuiltInRecognizerParallelWith
+
+```TypeScript
+onShouldBuiltInRecognizerParallelWith(callback: Optional<ShouldBuiltInRecognizerParallelWithCallback>)
+```
+
+Provides a callback to set the parallel relationship between the built-in gesture of the **Tabs** component and gestures of other components in the response chain.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
+
+<!--Device-TabsAttribute-onShouldBuiltInRecognizerParallelWith(callback: Optional<ShouldBuiltInRecognizerParallelWithCallback>): TabsAttribute--><!--Device-TabsAttribute-onShouldBuiltInRecognizerParallelWith(callback: Optional<ShouldBuiltInRecognizerParallelWithCallback>): TabsAttribute-End-->
+
+**System capability:** SystemCapability.ArkUI.ArkUI.Full
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| callback | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ShouldBuiltInRecognizerParallelWithCallback](arkts-arkui-common-comp-shouldbuiltinrecognizerparallelwithcallback-t.md)&gt; | Yes | A callback instance used when a component is doing touch test. |
 
 ## onTabBarClick
 

@@ -64,7 +64,7 @@ animationCurve不设置时，由于滑动TabContent翻页动画曲线interpolati
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number | 是 | Tabs翻页的动画时长。<br>默认值：<br>API version 10及以前，不设置该属性或设置为null时，默认值为0，即Tabs翻页无动画。设置为小于0或undefined时，默认值为300。<br>API version 11及以后，不设置该属性或设置为异常值，且设置TabBar为BottomTabBarStyle样式时，默认值为0。设置TabBar为其他样式时，默认值为300。<br>单位：ms<br>取值范围：[0, +∞) |
+| value | number | 是 | Tabs翻页的动画时长。<br>默认值：<br>API version 10及以前，不设置该属性或设置为null时，默认值为0，即Tabs翻页无动画。设置为小于0或undefined时，默认值为300。<br>API version 11及以后，不设置该属性或设置为异常值，且设置TabBar为BottomTabBarStyle样式时，默认值为0。设置TabBar为其他样式时，默认值为300。<br>单位：ms<br>取值范围：[0, +∞) @returns { TabsAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**适用版本：** 10 |
 
 ## animationMode
 
@@ -502,8 +502,8 @@ cachedMaxCount(count: number, mode: TabsCacheMode)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| count | number | 是 | 子组件的最大缓存个数。<br>取值范围：[0, +∞)。设置为小于0的值时，子组件不受缓存管理。超出缓存个数时自动释放不再需要的子组件。 |
-| mode | [TabsCacheMode](arkts-arkui-tabs-comp-tabscachemode-e.md) | 是 | 子组件的缓存模式。<br>默认值：TabsCacheMode.CACHE_BOTH_SIDE |
+| count | number | 是 | 子组件的最大缓存个数。<br>取值范围：[0, +∞)。设置为小于0的值时，子组件不受缓存管理。超出缓存个数时自动释放不再需要的子组件。 @param { TabsCacheMode } mode - 子组件的缓存模式。<br>默认值：TabsCacheMode.CACHE_BOTH_SIDE @returns { TabsAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 19 dynamic |
+| mode | [TabsCacheMode](arkts-arkui-tabs-comp-tabscachemode-e.md) | 是 |  |
 
 ## customContentTransition
 
@@ -883,6 +883,30 @@ onSelected(event: Callback<number>)
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | event | Callback&lt;number&gt; | 是 | 当前选中元素的索引。 |
+
+## onShouldBuiltInRecognizerParallelWith
+
+```TypeScript
+onShouldBuiltInRecognizerParallelWith(callback: Optional<ShouldBuiltInRecognizerParallelWithCallback>)
+```
+
+提供一个回调来设置**Tabs**组件的内置手势与响应链中其他组件的手势。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-TabsAttribute-onShouldBuiltInRecognizerParallelWith(callback: Optional<ShouldBuiltInRecognizerParallelWithCallback>): TabsAttribute--><!--Device-TabsAttribute-onShouldBuiltInRecognizerParallelWith(callback: Optional<ShouldBuiltInRecognizerParallelWithCallback>): TabsAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| callback | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ShouldBuiltInRecognizerParallelWithCallback](arkts-arkui-common-comp-shouldbuiltinrecognizerparallelwithcallback-t.md)&gt; | 是 | 使用了一个回调实例当组件进行触摸测试时。 |
 
 ## onTabBarClick
 

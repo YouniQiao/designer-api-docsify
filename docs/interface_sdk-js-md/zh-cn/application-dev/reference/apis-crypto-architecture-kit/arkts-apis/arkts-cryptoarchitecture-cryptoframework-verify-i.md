@@ -364,7 +364,7 @@ setVerifySpec(itemType: SignSpecItem, itemValue: number): void
 
 设置验签参数。常用的验签参数直接通过[createVerify](arkts-cryptoarchitecture-cryptoframework-createverify-f.md) 来指定，剩余参数通过本接口指定。
 
-<br>支持RSA算法和SM2算法，从API version 11开始，支持SM2算法设置验签参数。
+<br>支持RSA算法和SM2算法，从API版本11开始，支持SM2算法设置验签参数。
 
 <br>验签的参数应当与签名的参数保持一致。
 

@@ -42,7 +42,7 @@ defaultCreator: StorageDefaultCreator<T>
 defaultSubCreator?: StorageDefaultCreator<S>
 ```
 
-集合嵌套**\
+集合嵌套**\@Type**成员的构造器，恢复时用于重建嵌套对象。
 
 **起始版本：** 26.1.0
 

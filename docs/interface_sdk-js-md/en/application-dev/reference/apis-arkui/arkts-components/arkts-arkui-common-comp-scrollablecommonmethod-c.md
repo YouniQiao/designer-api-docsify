@@ -134,13 +134,7 @@ If the combined value of contentStartOffset and contentEndOffset exceeds the scr
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| offset | number &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) | Yes | Offset of the end of the content area.<br>Default value: **0**<br>Unit: vp <br>Value range: [0, +∞)<br>If an invalid value such as a negative number or a non-numeric Resource is set, the default value is used. |
-
-**Return value:**
-
-| Type | Description |
-| --- | --- |
-| T | Current scrollable component. |
+| offset | number &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) | Yes | Offset of the end of the content area.<br>Default value: **0**<br>Unit: vp <br>Value range: [0, +∞)<br>If an invalid value such as a negative number or a non-numeric Resource is set, the default value is used. @returns { T } Current scrollable component. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 22 dynamic |
 
 ## contentStartOffset
 
@@ -1048,13 +1042,7 @@ Sets the width of the scrollbar. Percentage values are not supported. After the 
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | number &#124; string | Yes | Width of the scrollbar.<br>Default value: **4**<br>Unit: vp <br>Value range: [0, +∞). If the value is less than 0, the default value is used, and on a children's smartwatch, the default value 5 vp is restored. If the value is 0, the scrollbar is not displayed. |
-
-**Return value:**
-
-| Type | Description |
-| --- | --- |
-| T | Current scrollable component. |
+| value | number &#124; string | Yes | Width of the scrollbar.<br>Default value: **4**<br>Unit: vp <br>Value range: [0, +∞). If the value is less than 0, the default value is used, and on a children's smartwatch, the default value 5 vp is restored. If the value is 0, the scrollbar is not displayed. @returns { T } Current scrollable component. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 11 dynamic |
 
 ## scrollBarWidth
 
@@ -1080,13 +1068,7 @@ If this API is not used, the scrollbar width is 4 vp.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | number &#124; string &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) | Yes | Scrollbar width. <br>Unit: vp <br>The value range is [0, +∞). If this parameter is set to a value less than 0, **4vp** is used, and **5vp** is used for children's smartwatches. The value **0** means not to show the scrollbar. |
-
-**Return value:**
-
-| Type | Description |
-| --- | --- |
-| T | Current scrollable component. |
+| value | number &#124; string &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) | Yes | Scrollbar width. <br>Unit: vp <br>The value range is [0, +∞). If this parameter is set to a value less than 0, **4vp** is used, and **5vp** is used for children's smartwatches. The value **0** means not to show the scrollbar. @returns { T } Current scrollable component. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 26.0.0 dynamic |
 
 ## onScroll
 

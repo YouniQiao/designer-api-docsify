@@ -701,7 +701,7 @@ Sets the maximum font scale of the text.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| scale | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;number &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md)&gt; | Yes | Maximum font scale of the text. The value of the undefined type is supported. <br>Value range: [1, +∞) <br>**Note:** <br>If the value is less than 1, it is processed as 1. If the value is set to undefined, the original value is retained, and abnormal values do not take effect by default. <br>After the maxFontScale attribute is set, the content of the search component is scaled up to 2 times at most. <br>Before using this attribute, configure the [configuration.json](../../../quick-start/app-configuration-file.md#tags-in-the-configuration-file) file and the [app.json5](../../../quick-start/app-configuration-file.md) file in the project. For details, see [Example 19: Setting the Minimum and Maximum Font Scale Factors](../../../reference/apis-arkui/arkui-ts/ts-basic-components-search.md#example-19-setting-the-minimum-and-maximum-font-scale-factors). |
+| scale | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;number &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md)&gt; | Yes | Maximum font scale of the text. The value of the undefined type is supported. <br>Value range: [1, +∞) <br>**Note:** <br>If the value is less than 1, it is processed as 1. If the value is set to undefined, the original value is retained, and abnormal values do not take effect by default. <br>After the maxFontScale attribute is set, the content of the search component is scaled up to 2 times at most. <br>Before using this attribute, configure the [configuration.json](../../../quick-start/app-configuration-file.md#tags-in-the-configuration-file) file and the [app.json5](../../../quick-start/app-configuration-file.md) file in the project. For details, see [Example 19: Setting the Minimum and Maximum Font Scale Factors](../../../reference/apis-arkui/arkui-ts/ts-basic-components-search.md#example-19-setting-the-minimum-and-maximum-font-scale-factors). @returns { SearchAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform<br>**Since:** 20 |
 
 ## maxFontSize
 
@@ -755,7 +755,7 @@ Sets the maximum number of characters that can be entered in the text. By defaul
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | number | Yes | Maximum number of characters that can be entered in the text. Value range: [0, +∞). If the value is less than 0, the default value is used, and no limit is set. |
+| value | number | Yes | Maximum number of characters that can be entered in the text. Value range: [0, +∞). If the value is less than 0, the default value is used, and no limit is set. @returns { SearchAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform<br>**Since:** 20 |
 
 ## minFontScale
 

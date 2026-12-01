@@ -40,7 +40,7 @@ cachedCount(count: Optional<number>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| count | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;number&gt; | 是 | ArcListItem的预加载数量。<br>默认值：根据屏幕内显示的节点个数设置，最大值为16。<br>取值范围：[0, +∞) <br>设置为负数时，按1处理。 |
+| count | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;number&gt; | 是 | ArcListItem的预加载数量。<br>默认值：根据屏幕内显示的节点个数设置，最大值为16。<br>取值范围：[0, +∞) <br>设置为负数时，按1处理。 @returns { ArcListAttribute } @syscap SystemCapability.ArkUI.ArkUI.Circle @crossplatform @atomicservice @since 18 dynamic |
 
 ## chainAnimation
 

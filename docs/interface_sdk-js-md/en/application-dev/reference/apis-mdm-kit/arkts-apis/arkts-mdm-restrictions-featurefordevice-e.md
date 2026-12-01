@@ -689,6 +689,22 @@ RS-232 serial port control policy. If this capability is disabled, data cannot b
 
 **System capability:** SystemCapability.Customization.EnterpriseDeviceManager
 
+## SAFE_MODE
+
+```TypeScript
+SAFE_MODE = 63
+```
+
+Safe mode.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-FeatureForDevice-SAFE_MODE = 63--><!--Device-FeatureForDevice-SAFE_MODE = 63-End-->
+
+**System capability:** SystemCapability.Customization.EnterpriseDeviceManager
+
 ## SAMBA_CLIENT
 
 ```TypeScript

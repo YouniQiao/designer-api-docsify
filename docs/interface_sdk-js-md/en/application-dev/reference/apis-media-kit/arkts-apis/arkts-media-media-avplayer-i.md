@@ -577,7 +577,7 @@ Obtains the selected track by the specified media type. This API can be called o
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| trackType | MediaType](arkts-media-media-mediatype-e.md) | Yes | specified media Type, see [MediaType. |
+| trackType | [MediaType](arkts-media-media-mediatype-e.md) | Yes | specified media Type, see MediaType. |
 
 **Return value:**
 
@@ -3977,8 +3977,8 @@ Sets the playback range and seeks to the start position of the range based on th
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| startTimeMs | number | Yes | Start position of the range, in ms. The value range is [0, duration). If **-1** is passed in, the system starts playing from position 0. |
-| endTimeMs | number | Yes | End position of the range, in ms. The value range is (startTimeMs, duration]. If **-1** is passed in, the system plays the content until it reaches the final part of the asset. |
+| startTimeMs | number | Yes | Start position of the range, in ms. The value range is [0, duration). If **-1** is passed in, the system starts playing from position 0. @param { int } endTimeMs - End position of the range, in ms. The value range is (startTimeMs, duration]. If **-1** is passed in, the system plays the content until it reaches the final part of the asset. |
+| endTimeMs | number | Yes |  |
 | mode | [SeekMode](arkts-media-media-seekmode-e.md) | No | Seek mode, which can be **SeekMode.SEEK_PREV_SYNC** or **SeekMode.SEEK_CLOSEST**.<br>The default value is **SeekMode.SEEK_PREV_SYNC**. |
 
 **Return value:**

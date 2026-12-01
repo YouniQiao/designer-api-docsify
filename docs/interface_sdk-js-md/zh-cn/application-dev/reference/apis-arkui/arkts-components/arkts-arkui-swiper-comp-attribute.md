@@ -104,7 +104,7 @@ cachedCount(value: number)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number | 是 | 预加载子组件个数。<br>默认值：1<br>取值范围：[0, +∞)，设置小于0的值时，按照默认值处理。 |
+| value | number | 是 | 预加载子组件个数。<br>默认值：1<br>取值范围：[0, +∞)，设置小于0的值时，按照默认值处理。 @returns { SwiperAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**适用版本：** 10 |
 
 ## cachedCount
 
@@ -134,8 +134,8 @@ cachedCount(count: number, isShown: boolean)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| count | number | 是 | 预加载子组件个数。<br>默认值：1<br>取值范围：[0, +∞)，设置小于0的值时，按照默认值处理。 |
-| isShown | boolean | 是 | 预加载范围内的节点是否进行绘制，不下渲染树。<br>true：预加载范围内的节点进行绘制；false：预加载范围内的节点不进行绘制。<br>传入非法值时，按false处理。 |
+| count | number | 是 | 预加载子组件个数。<br>默认值：1<br>取值范围：[0, +∞)，设置小于0的值时，按照默认值处理。 @param { boolean } isShown - 预加载范围内的节点是否进行绘制，不下渲染树。<br>true：预加载范围内的节点进行绘制；false：预加载范围内的节点不进行绘制。<br>传入非法值时，按false处理。 @returns { SwiperAttribute } the attribute of the swiper. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @form @atomicservice @since 15 dynamic |
+| isShown | boolean | 是 |  |
 
 ## cachedCount
 
@@ -147,7 +147,7 @@ cachedCount(count: number, options: CachedCountOptions)
 
 > **说明：** 
 
-> - 当options的independent设置为true时，预加载子组件个数按count个数计算，与[displayCount](#displaycount-2)的分组swipeByGroup计算解耦。例如cachedCount的count为1时，会将当前显示子节点的前一个和后一个子组件预加载。
+> - 当options的independent设置为true时，预加载子组件个数按count个数计算，与[displayCount](#displaycount-1)的分组swipeByGroup计算解耦。例如cachedCount的count为1时，会将当前显示子节点的前一个和后一个子组件预加载。
 > 
 > - 当displayCount的swipeByGroup参数设为true，且options的independent为false（默认值）时，预加载子组件个数以组为基本单位。例如cachedCount的count为1，displayCount的value为2，displayCount的swipeByGroup为true时，会将当前显示组的前一组和后一组的各两个子组件预加载。
 > 
@@ -169,8 +169,8 @@ cachedCount(count: number, options: CachedCountOptions)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| count | number | 是 | 预加载子组件个数。<br>。<br>取值范围：[0, +∞)。 |
-| options | [CachedCountOptions](arkts-arkui-swiper-comp-cachedcountoptions-i.md) | 是 | 预加载子组件的配置选项。对象属性包括：isShown（预加载范围内的节点是否进行绘制）和independent（是否按实际子组件个数计算）。 |
+| count | number | 是 | 预加载子组件个数。<br>。<br>取值范围：[0, +∞)。 @param { CachedCountOptions } options - 预加载子组件的配置选项。对象属性包括：isShown（预加载范围内的节点是否进行绘制）和independent（是否按实际子组件个数计算）。 @returns { SwiperAttribute } the attribute of the swiper. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @form @atomicservice @since 24 dynamic |
+| options | [CachedCountOptions](arkts-arkui-swiper-comp-cachedcountoptions-i.md) | 是 |  |
 
 ## curve
 
@@ -356,7 +356,7 @@ displayCount(value: number | string | SwiperAutoFill | ItemFillPolicy, swipeByGr
 
 使用ItemFillPolicy类型时，子元素主轴宽度会基于Swiper主轴宽度适应。将根据Swiper组件宽度对应断点类型确定显示个数。例如，设置断点类型为ItemFillPolicy.BREAKPOINT_DEFAULT时，在组件宽度相当于sm及更小断点区间时显示1列，相当于md断点区间时显示2列，相当于lg及更大断点区间时显示3列。
 
-参数说明参考[displayCount](#displaycount-1)。
+参数说明参考[displayCount](#displaycount)。
 
 **起始版本：** 22
 
@@ -383,7 +383,7 @@ displayCount(value: number | string | SwiperAutoFill | ItemFillPolicy, swipeByGr
 displayMode(value: SwiperDisplayMode)
 ```
 
-设置主轴方向上元素排列的模式，优先以[displayCount](#displaycount-1)设置的个数显示，displayCount未设置时本属性生效。
+设置主轴方向上元素排列的模式，优先以[displayCount](#displaycount)设置的个数显示，displayCount未设置时本属性生效。
 
 **起始版本：** 7
 
@@ -425,7 +425,7 @@ curve默认曲线为[interpolatingSpring](../arkts-apis/arkts-arkui-curves-inter
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number | 是 | 子组件切换的动画时长。<br>默认值：400<br>单位：毫秒<br>取值范围：[0, +∞)，设置小于0的值时，按照默认值处理。 |
+| value | number | 是 | 子组件切换的动画时长。<br>默认值：400<br>单位：毫秒<br>取值范围：[0, +∞)，设置小于0的值时，按照默认值处理。 @returns { SwiperAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**适用版本：** 10 |
 
 ## effectMode
 
@@ -577,7 +577,7 @@ interval(value: number)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number | 是 | 自动播放时播放的时间间隔。当该值小于[duration](#duration)属性值时，翻页完成后会立即开始下一次轮播。<br>默认值：3000<br>单位：毫秒<br>取值范围：[0, +∞)，设置小于0的值时，按照默认值处理。 |
+| value | number | 是 | 自动播放时播放的时间间隔。当该值小于[duration](#duration)属性值时，翻页完成后会立即开始下一次轮播。<br>默认值：3000<br>单位：毫秒<br>取值范围：[0, +∞)，设置小于0的值时，按照默认值处理。 @returns { SwiperAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**适用版本：** 10 |
 
 ## itemSpace
 
@@ -603,7 +603,7 @@ itemSpace(value: number | string)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number &#124; string | 是 | 子组件与子组件之间间隙。<br>默认值：0<br>取值范围：[0, +∞)，当设置数值小于0或超出Swiper组件宽度范围时，按照默认值处理。 |
+| value | number &#124; string | 是 | 子组件与子组件之间间隙。<br>默认值：0<br>取值范围：[0, +∞)，当设置数值小于0或超出Swiper组件宽度范围时，按照默认值处理。 @returns { SwiperAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**适用版本：** 10 |
 
 ## loop
 
@@ -637,7 +637,7 @@ maintainVisibleContentPosition(enabled: boolean)
 
 设置显示区域上方或前方插入或删除数据时是否保持可见内容位置不变。适用于使用单一[LazyForEach](../../../ui/rendering-control/arkts-rendering-control-lazyforeach.md)作为Swiper子节点的情况，通过LazyForEach的[onDataAdd](arkts-arkui-lazyforeach-comp-datachangelistener-i.md#ondataadd)、[onDataDelete](arkts-arkui-lazyforeach-comp-datachangelistener-i.md#ondatadelete)等接口修改数据源。其他场景下，显示区域上方或前方插入或删除数据，可见内容位置会变化。
 
-在[displayCount](#displaycount-1)属性的swipeByGroup参数设置为true，即按组翻页生效时，一次在显示区域上方或前方插入或删除数据，且插入或删除的是一组节点数量倍数的数据量时，才能保持可见内容位置不变，否则可见内容位置可能会随每组数据重新分组改变。
+在[displayCount](#displaycount)属性的swipeByGroup参数设置为true，即按组翻页生效时，一次在显示区域上方或前方插入或删除数据，且插入或删除的是一组节点数量倍数的数据量时，才能保持可见内容位置不变，否则可见内容位置可能会随每组数据重新分组改变。
 
 **起始版本：** 20
 
@@ -1071,13 +1071,13 @@ indicatorStyle(value?: IndicatorStyle)
 > **说明：** 
 
 > 从API version 8开始支持，从API version 10开始废弃，建议使用
-> [indicator](#indicator-1)替代。
+> [indicator](#indicator)替代。
 
 **起始版本：** 8
 
 **废弃版本：** 10
 
-**替代接口：** [indicator](#indicator-1)(value: DotIndicator | DigitIndicator | boolean)
+**替代接口：** [indicator](#indicator)(value: DotIndicator | DigitIndicator | boolean)
 
 <!--Device-SwiperAttribute-indicatorStyle(value?: IndicatorStyle): SwiperAttribute--><!--Device-SwiperAttribute-indicatorStyle(value?: IndicatorStyle): SwiperAttribute-End-->
 

@@ -628,7 +628,7 @@ export default {
 getCipherSpec(itemType: CipherSpecItem): string | Uint8Array
 ```
 
-获取加解密参数。当前只支持RSA算法和SM2算法，从API version 11开始，支持SM2算法获取加解密参数。
+获取加解密参数。当前只支持RSA算法和SM2算法，从API版本11开始，支持SM2算法获取加解密参数。
 
 **起始版本：** 10
 

@@ -1516,7 +1516,7 @@ getComponentUtils(): ComponentUtils
 
 **示例**
 
-完整示例请参考[示例1（获取ComponentUtils对象）](arkts-arkui-arkui-componentutils.md#示例1获取componentutils对象)。
+完整示例请参考示例1（获取ComponentUtils对象）。
 
 ## getContextMenuController
 
@@ -2033,7 +2033,7 @@ getId(): number
 
 | 类型 | 说明 |
 | --- | --- |
-| number | 后端实例的唯一标识。取值范围为[-1, +∞)。 |
+| number | 后端实例的唯一标识。取值范围为[-1, +∞)。 @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 22 dynamic |
 
 **示例**
 

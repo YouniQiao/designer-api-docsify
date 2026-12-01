@@ -45,13 +45,7 @@ calculateApproachOffset(velocity: number, decayOffset: number): number
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | velocity | number | 是 | 惯性滚动开始时的速度，朝内容末端滚动时为正。反向布局和RTL方向由组件统一处理。<br>单位：vp/s |
-| decayOffset | number | 是 | 按默认惯性滚动预测的滑行距离。<br>单位：vp <br>取值范围：[0, +∞) |
-
-**返回值：**
-
-| 类型 | 说明 |
-| --- | --- |
-| number | 惯性阶段的滚动距离，不能为NaN或Infinity，可以超过decayOffset。返回负数、NaN或Infinity，或回调抛出异常时，该阶段按默认的惯性滑行距离滚动，随后正常进入限位动画阶段。<br>单位：vp <br>取值范围：[0, +∞) |
+| decayOffset | number | 是 | 按默认惯性滚动预测的滑行距离。<br>单位：vp <br>取值范围：[0, +∞) @returns { number } 惯性阶段的滚动距离，不能为NaN或Infinity，可以超过decayOffset。返回负数、NaN或Infinity，或回调抛出异常时，该阶段按默认的惯性滑行距离滚动，随后正常进入限位动画阶段。<br>单位：vp <br>取值范围：[0, +∞) @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 26.1.0 dynamic |
 
 ## calculateSnapOffset
 

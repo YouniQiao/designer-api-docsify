@@ -650,7 +650,7 @@ Sets the maximum length of the component content.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| maxLength | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;number&gt; | Yes | Maximum input length of the content. When the total length of the content (including text, images, symbols, and builders) reaches this value, no more content can be added. <br>Default value: Infinity, which means unlimited input. <br>**NOTE:** <br>Value range: [0, +∞). If this attribute is not set or is set to undefined or a negative number, the default value Infinity is used. If it is set to 0, no content can be entered. If it is set to a decimal, the integer part is used. |
+| maxLength | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;number&gt; | Yes | Maximum input length of the content. When the total length of the content (including text, images, symbols, and builders) reaches this value, no more content can be added. <br>Default value: Infinity, which means unlimited input. <br>**NOTE:** <br>Value range: [0, +∞). If this attribute is not set or is set to undefined or a negative number, the default value Infinity is used. If it is set to 0, no content can be entered. If it is set to a decimal, the integer part is used. @returns { RichEditorAttribute } returns the instance of the RichEditorAttribute. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 18 dynamic |
 
 ## maxLines
 

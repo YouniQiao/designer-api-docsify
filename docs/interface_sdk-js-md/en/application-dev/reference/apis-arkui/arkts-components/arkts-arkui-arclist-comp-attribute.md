@@ -40,7 +40,7 @@ Sets the number of arc list items to be preloaded (cached). In a lazy loading sc
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| count | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;number&gt; | Yes | Number of **ArcListItem** items to preload. <br>Default value: set based on the number of nodes displayed on the screen, with a maximum of 16. <br>Value range: [0, +∞) <br>If this parameter is set to a negative number, **1** is used. |
+| count | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;number&gt; | Yes | Number of **ArcListItem** items to preload. <br>Default value: set based on the number of nodes displayed on the screen, with a maximum of 16. <br>Value range: [0, +∞) <br>If this parameter is set to a negative number, **1** is used. @returns { ArcListAttribute } @syscap SystemCapability.ArkUI.ArkUI.Circle @crossplatform @atomicservice @since 18 dynamic |
 
 ## chainAnimation
 

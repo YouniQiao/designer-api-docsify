@@ -1037,13 +1037,7 @@ Sets the maximum number of lines for text. By default, text wraps automatically.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| line | number &#124; [Resource](arkts-arkui-resource-t.md) | Yes | Maximum number of lines for the text. <br>The number type accepts values in [1, +∞). The Resource type is supported since API version 20. The parameter of the Resource type supports only integers in the range [1, +∞). <br>**NOTE:** <br>A value less than 1 is handled as the default value **1000000**.<br>**Since:** 20 |
-
-**Return value:**
-
-| Type | Description |
-| --- | --- |
-| T | Attribute of the security component. |
+| line | number &#124; [Resource](arkts-arkui-resource-t.md) | Yes | Maximum number of lines for the text. <br>The number type accepts values in [1, +∞). The Resource type is supported since API version 20. The parameter of the Resource type supports only integers in the range [1, +∞). <br>**NOTE:** <br>A value less than 1 is handled as the default value **1000000**.<br>**Since:** 18 - 19 |
 
 ## minFontScale
 

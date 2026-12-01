@@ -67,8 +67,8 @@ import { mechanicManager } from '@kit.MechanicKit';
 
 | 名称 | 说明 |
 | --- | --- |
-| [AttachStateChangeInfo](arkts-mechanic-mechanicmanager-attachstatechangeinfo-i.md) | 设备吸附状态回调信息@typedef AttachStateChangeInfo |
-| [MechInfo](arkts-mechanic-mechanicmanager-mechinfo-i.md) | 机械设备信息@typedef MechInfo |
+| [AttachStateChangeInfo](arkts-mechanic-mechanicmanager-attachstatechangeinfo-i.md) | 设备吸附状态回调信息 @typedef AttachStateChangeInfo |
+| [MechInfo](arkts-mechanic-mechanicmanager-mechinfo-i.md) | 机械设备信息 @typedef MechInfo |
 | [TrackingEventInfo](arkts-mechanic-mechanicmanager-trackingeventinfo-i.md) | 跟踪事件信息 |
 
 <!--Del-->
@@ -82,11 +82,11 @@ import { mechanicManager } from '@kit.MechanicKit';
 | [EulerAngles](arkts-mechanic-mechanicmanager-eulerangles-i-sys.md) | 相对于初始位置的绝对欧拉角 |
 | [MechEvent](arkts-mechanic-mechanicmanager-mechevent-i-sys.md) | 具身设备事件定义 |
 | [MoveParams](arkts-mechanic-mechanicmanager-moveparams-i-sys.md) | 设备移动参数 |
-| [RotationAngles](arkts-mechanic-mechanicmanager-rotationangles-i-sys.md) | 相对当前位置的旋转角度@typedef RotationAngles |
-| [RotationAxesStateChangeInfo](arkts-mechanic-mechanicmanager-rotationaxesstatechangeinfo-i-sys.md) | 旋转轴状态变更信息@typedef RotationAxesStateChangeInfo |
+| [RotationAngles](arkts-mechanic-mechanicmanager-rotationangles-i-sys.md) | 相对当前位置的旋转角度 @typedef RotationAngles |
+| [RotationAxesStateChangeInfo](arkts-mechanic-mechanicmanager-rotationaxesstatechangeinfo-i-sys.md) | 旋转轴状态变更信息 @typedef RotationAxesStateChangeInfo |
 | [RotationAxesStatus](arkts-mechanic-mechanicmanager-rotationaxesstatus-i-sys.md) | 旋转轴状态 |
-| [RotationLimits](arkts-mechanic-mechanicmanager-rotationlimits-i-sys.md) | 相对于参考点的旋转角度限制@typedef RotationLimits |
-| [RotationSpeed](arkts-mechanic-mechanicmanager-rotationspeed-i-sys.md) | 转速，负值表示顺时针旋转。正值表示逆时针旋转。@typedef RotationSpeed |
+| [RotationLimits](arkts-mechanic-mechanicmanager-rotationlimits-i-sys.md) | 相对于参考点的旋转角度限制 @typedef RotationLimits |
+| [RotationSpeed](arkts-mechanic-mechanicmanager-rotationspeed-i-sys.md) | 转速，负值表示顺时针旋转。正值表示逆时针旋转。 @typedef RotationSpeed |
 | [SearchParams](arkts-mechanic-mechanicmanager-searchparams-i-sys.md) | 指定搜索的方向 |
 | [SearchResult](arkts-mechanic-mechanicmanager-searchresult-i-sys.md) | 显示搜索命令的执行结果 |
 | [SpeedParams](arkts-mechanic-mechanicmanager-speedparams-i-sys.md) | 速度控制参数 |

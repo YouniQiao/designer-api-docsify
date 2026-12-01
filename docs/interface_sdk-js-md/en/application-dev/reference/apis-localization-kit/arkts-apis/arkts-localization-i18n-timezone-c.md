@@ -353,21 +353,15 @@ Creates an array of **TimeZone** objects corresponding to the specified location
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| longitude | number | Yes | Longitude. The value range is [-180, 179.9). A positive value is used for east longitude and a negative value is used for west longitude. |
-| latitude | number | Yes | Latitude. The value range is [-90, 89.9). A positive value is used for north latitude and a negative value is used for south latitude. |
-
-**Return value:**
-
-| Type | Description |
-| --- | --- |
-| Array&lt;[TimeZone](arkts-localization-i18n-timezone-c.md)&gt; | **TimeZone** objects corresponding to the specified location. |
+| longitude | number | Yes | Longitude. The value range is [-180, 179.9). A positive value is used for east longitude and a negative value is used for west longitude. @param { double } latitude - Latitude. The value range is [-90, 89.9). A positive value is used for north latitude and a negative value is used for south latitude. @returns { Array<TimeZone> } **TimeZone** objects corresponding to the specified location. @throws { BusinessError } 401 - Parameter error. Possible causes: 1.Mandatory parameters are left unspecified; 2.Incorrect parameter types. @throws { BusinessError } 890001 - Invalid parameter. Possible causes: Parameter verification failed. @syscap SystemCapability.Global.I18n @atomicservice<br>**Since:** 12 |
+| latitude | number | Yes |  |
 
 **Error codes:**
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1.Mandatory parameters are left unspecified; 2.Incorrect parameter types. |
-| [890001](../errorcode-i18n.md#890001-parameter-error) | Invalid parameter. Possible causes: Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) |  |
+| [890001](../errorcode-i18n.md#890001-parameter-error) |  |
 
 **Examples**
 

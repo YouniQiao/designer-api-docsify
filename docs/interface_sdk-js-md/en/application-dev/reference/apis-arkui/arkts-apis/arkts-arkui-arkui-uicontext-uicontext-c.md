@@ -1538,7 +1538,7 @@ get object ComponentUtils.
 
 **Examples**
 
-For the complete example, see [Example 1: Obtaining the ComponentUtils Object](arkts-arkui-arkui-componentutils.md#example-1-obtaining-the-componentutils-object).
+For the complete example, see Example 1: Obtaining the ComponentUtils Object.
 
 ## getContextMenuController
 
@@ -2053,7 +2053,7 @@ Obtains the unique ID of a UI instance object. In multi-instance scenarios, you 
 
 | Type | Description |
 | --- | --- |
-| number | Unique ID of the backend instance. The value range is [-1, +∞). |
+| number | Unique ID of the backend instance. The value range is [-1, +∞). @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 22 dynamic |
 
 **Examples**
 

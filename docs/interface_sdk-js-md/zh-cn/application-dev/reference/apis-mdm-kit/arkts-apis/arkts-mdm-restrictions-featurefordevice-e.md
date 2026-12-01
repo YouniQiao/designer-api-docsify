@@ -670,6 +670,22 @@ RS-232串口管控策略。禁用后，无法通过RS-232串口传输数据。�
 
 **系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
 
+## SAFE_MODE
+
+```TypeScript
+SAFE_MODE = 63
+```
+
+安全模式。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-FeatureForDevice-SAFE_MODE = 63--><!--Device-FeatureForDevice-SAFE_MODE = 63-End-->
+
+**系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
+
 ## SAMBA_CLIENT
 
 ```TypeScript

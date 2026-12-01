@@ -101,7 +101,7 @@ Sets the number of child components to be preloaded. Based on the current page, 
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | number | Yes | Number of child components to be preloaded (cached). <br>Default value: **1** <br>Value range: [0, +∞). If a value less than 0 is set, the default value is used. |
+| value | number | Yes | Number of child components to be preloaded (cached). <br>Default value: **1** <br>Value range: [0, +∞). If a value less than 0 is set, the default value is used. @returns { SwiperAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**Since:** 10 |
 
 ## cachedCount
 
@@ -133,8 +133,8 @@ Sets the number of child components to be cached.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| count | number | Yes | Number of child components to be preloaded (cached). <br>Default value: **1** <br>Value range: [0, +∞). If a value less than 0 is set, the default value is used. |
-| isShown | boolean | Yes | Whether the cached nodes within the range are rendered without being added to the render tree. <br>**true**: yes; **false**: no <br>If an invalid value is passed, the value **false** is used. |
+| count | number | Yes | Number of child components to be preloaded (cached). <br>Default value: **1** <br>Value range: [0, +∞). If a value less than 0 is set, the default value is used. @param { boolean } isShown - Whether the cached nodes within the range are rendered without being added to the render tree. <br>**true**: yes; **false**: no <br>If an invalid value is passed, the value **false** is used. @returns { SwiperAttribute } the attribute of the swiper. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @form @atomicservice @since 15 dynamic |
+| isShown | boolean | Yes |  |
 
 ## cachedCount
 
@@ -146,7 +146,7 @@ Sets the number of child components to be preloaded and configuration options.
 
 > **NOTE:** 
 > 
-> - When **independent** in options is set to **true**, the number of preloaded child components is calculated based on the value of **count**, which is decoupled from the **swipeByGroup** calculation of [displayCount](#displaycount-2).For example, if the value of **count** in **cachedCount** is **1**, the previous and next child components of the current child node are preloaded.
+> - When **independent** in options is set to **true**, the number of preloaded child components is calculated based on the value of **count**, which is decoupled from the **swipeByGroup** calculation of [displayCount](#displaycount-1).For example, if the value of **count** in **cachedCount** is **1**, the previous and next child components of the current child node are preloaded.
 > 
 > - If **swipeByGroup** of **displayCount** is set to **true** and **independent** of **options** is set to
 > **false** (default value), the number of child components to be preloaded is calculated by group. For example, if
@@ -172,8 +172,8 @@ Sets the number of child components to be preloaded and configuration options.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| count | number | Yes | Number of child components to preload.<br>Default value: **1**<br>Value range: [0, +∞). If a value less than 0 is set, 1 is used. |
-| options | [CachedCountOptions](arkts-arkui-swiper-comp-cachedcountoptions-i.md) | Yes | Configuration options for preloading child components. The object properties include **isShown** (whether to draw nodes within the preload range) and **independent** (whether to calculate based on the actual number of child components). |
+| count | number | Yes | Number of child components to preload.<br>Default value: **1**<br>Value range: [0, +∞). If a value less than 0 is set, 1 is used. @param { CachedCountOptions } options - Configuration options for preloading child components. The object properties include **isShown** (whether to draw nodes within the preload range) and **independent** (whether to calculate based on the actual number of child components). @returns { SwiperAttribute } the attribute of the swiper. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @form @atomicservice @since 24 dynamic |
+| options | [CachedCountOptions](arkts-arkui-swiper-comp-cachedcountoptions-i.md) | Yes |  |
 
 ## curve
 
@@ -355,7 +355,7 @@ Sets the number of elements to display per page.
 
 **ItemFillPolicy** type: Child elements' main-axis width adapts to the **Swiper** component's main-axis width. The number of displayed elements is determined based on the breakpoint type corresponding to the **Swiper** component's width. For example, if the breakpoint type is set to **ItemFillPolicy.BREAKPOINT_DEFAULT**, one column is displayed when the component width falls within the sm or smaller breakpoint range, two columns are displayed for the md breakpoint range, and three columns are displayed for the lg or a larger breakpoint range.
 
-For details about the parameter, see [displayCount](#displaycount-1).
+For details about the parameter, see [displayCount](#displaycount).
 
 **Since:** 22
 
@@ -382,7 +382,7 @@ For details about the parameter, see [displayCount](#displaycount-1).
 displayMode(value: SwiperDisplayMode)
 ```
 
-Sets the mode in which elements are displayed along the main axis. This API takes effect only when [displayCount](#displaycount-1) is not set.
+Sets the mode in which elements are displayed along the main axis. This API takes effect only when [displayCount](#displaycount) is not set.
 
 **Since:** 7
 
@@ -424,7 +424,7 @@ The default curve for the animation is [interpolatingSpring](../arkts-apis/arkts
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | number | Yes | Animation duration for switching between child components.<br>Default value: **400** <br>Unit: ms<br>Value range: [0, +∞). If a value less than 0 is set, the default value is used. |
+| value | number | Yes | Animation duration for switching between child components.<br>Default value: **400** <br>Unit: ms<br>Value range: [0, +∞). If a value less than 0 is set, the default value is used. @returns { SwiperAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**Since:** 10 |
 
 ## effectMode
 
@@ -578,7 +578,7 @@ Sets the interval for automatic playback.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | number | Yes | Time interval for auto play. When this value is less than the [duration](#duration) attribute value, the next auto play starts immediately after the page turn is complete.<br>Default value: **3000**<br>Unit: ms<br>Value range: [0, +∞). If a value less than 0 is set, the default value is used. |
+| value | number | Yes | Time interval for auto play. When this value is less than the [duration](#duration) attribute value, the next auto play starts immediately after the page turn is complete.<br>Default value: **3000**<br>Unit: ms<br>Value range: [0, +∞). If a value less than 0 is set, the default value is used. @returns { SwiperAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**Since:** 10 |
 
 ## itemSpace
 
@@ -604,7 +604,7 @@ If the type is number, the default unit is vp. If the type is string, the pixel 
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | number &#124; string | Yes | Space between child components. <br>Default value: **0** <br>Value range: [0, +∞). Values less than 0 or exceeding the **Swiper** component width are treated as the default value. |
+| value | number &#124; string | Yes | Space between child components. <br>Default value: **0** <br>Value range: [0, +∞). Values less than 0 or exceeding the **Swiper** component width are treated as the default value. @returns { SwiperAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**Since:** 10 |
 
 ## loop
 
@@ -646,7 +646,7 @@ maintainVisibleContentPosition(enabled: boolean)
 
 Sets whether to maintain the visible content position when data is inserted or deleted above or ahead of the viewport. This applies to **Swiper** components using a single [LazyForEach](../../../ui/rendering-control/arkts-rendering-control-lazyforeach.md) as the child node, where the data source is modified using **LazyForEach** API such as [onDataAdd](arkts-arkui-lazyforeach-comp-datachangelistener-i.md#ondataadd) or [onDataDelete](arkts-arkui-lazyforeach-comp-datachangelistener-i.md#ondatadelete). In other scenarios, the position of the visible content changes when data is inserted or deleted above or before the display area.
 
-When **swipeByGroup** in [displayCount](#displaycount-1) is set to **true**, the visible content position remains unchanged only if the amount of data inserted or deleted above or before the display area is a multiple of the group size. Otherwise, the visible content position may change during group recalculation.
+When **swipeByGroup** in [displayCount](#displaycount) is set to **true**, the visible content position remains unchanged only if the amount of data inserted or deleted above or before the display area is a multiple of the group size. Otherwise, the visible content position may change during group recalculation.
 
 **Since:** 20
 
@@ -1092,14 +1092,14 @@ Sets the style of the navigation indicator.
 > **NOTE:** 
 > 
 > Supported from API version 8 and deprecated since API version 10. You are advised to use
-> [indicator(value: DotIndicator | DigitIndicator | boolean)](#indicator-1)
+> [indicator(value: DotIndicator | DigitIndicator | boolean)](#indicator)
 > instead.
 
 **Since:** 8
 
 **Deprecated since:** 10
 
-**Substitutes:** [indicator](#indicator-1)(value: DotIndicator | DigitIndicator | boolean)
+**Substitutes:** [indicator](#indicator)(value: DotIndicator | DigitIndicator | boolean)
 
 <!--Device-SwiperAttribute-indicatorStyle(value?: IndicatorStyle): SwiperAttribute--><!--Device-SwiperAttribute-indicatorStyle(value?: IndicatorStyle): SwiperAttribute-End-->
 

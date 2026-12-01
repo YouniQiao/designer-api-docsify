@@ -168,14 +168,8 @@ halftone(halftoneParam: HalftoneParam, outlineWidth?: number, shadowOptions?: Sh
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | halftoneParam | [HalftoneParam](arkts-arkgraphics2d-effectkit-halftoneparam-i-sys.md) | 是 | 网点的配置参数。 |
-| outlineWidth | number | 否 | 可选参数，描边宽度，单位为px。主体向外扩展出宽度为outlineWidth的白色边缘，超过作用的图像范围时自动截断。取值范围为[0, +∞)，超出取值范围时按边界值截断。默认值为0.0。 |
-| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-effectkit-shadowoptions-i-sys.md) | 否 | 可选参数，阴影的配置参数，不传时使用默认阴影配置。 |
-
-**返回值：**
-
-| 类型 | 说明 |
-| --- | --- |
-| [Filter](arkts-arkgraphics2d-effectkit-filter-i.md) | 返回已添加效果的Filter实例，用于继续添加效果或获取处理后的图像。 |
+| outlineWidth | number | 否 | 可选参数，描边宽度，单位为px。主体向外扩展出宽度为outlineWidth的白色边缘，超过作用的图像范围时自动截断。取值范围为[0, +∞)，超出取值范围时按边界值截断。默认值为0.0。 @param { ShadowOptions } [shadowOptions] - 可选参数，阴影的配置参数，不传时使用默认阴影配置。 @returns { Filter } 返回已添加效果的Filter实例，用于继续添加效果或获取处理后的图像。 @syscap SystemCapability.Multimedia.Image.Core @systemapi @stagemodelonly @since 26.1.0 dynamic&static |
+| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-effectkit-shadowoptions-i-sys.md) | 否 |  |
 
 ## outline
 
@@ -205,11 +199,5 @@ outline(outlineWidth: number, shadowOptions?: ShadowOptions): Filter
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| outlineWidth | number | 是 | 描边宽度，单位为px。主体向外扩展出宽度为outlineWidth的白色边缘，超过作用的图像范围时自动截断。取值范围为[0, +∞)，超出取值范围时按边界值截断。 |
-| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-effectkit-shadowoptions-i-sys.md) | 否 | 可选参数，阴影的配置参数，不传时使用默认阴影配置。 |
-
-**返回值：**
-
-| 类型 | 说明 |
-| --- | --- |
-| [Filter](arkts-arkgraphics2d-effectkit-filter-i.md) | 返回已添加效果的Filter实例，用于继续添加效果或获取处理后的图像。 |
+| outlineWidth | number | 是 | 描边宽度，单位为px。主体向外扩展出宽度为outlineWidth的白色边缘，超过作用的图像范围时自动截断。取值范围为[0, +∞)，超出取值范围时按边界值截断。 @param { ShadowOptions } [shadowOptions] - 可选参数，阴影的配置参数，不传时使用默认阴影配置。 @returns { Filter } 返回已添加效果的Filter实例，用于继续添加效果或获取处理后的图像。 @syscap SystemCapability.Multimedia.Image.Core @systemapi @stagemodelonly @since 26.1.0 dynamic&static |
+| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-effectkit-shadowoptions-i-sys.md) | 否 |  |

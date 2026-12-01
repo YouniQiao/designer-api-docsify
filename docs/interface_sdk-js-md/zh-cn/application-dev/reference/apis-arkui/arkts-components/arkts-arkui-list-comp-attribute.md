@@ -94,7 +94,7 @@ List下嵌套使用LazyForEach，并且LazyForEach下嵌套使用ListItemGroup�
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number | 是 | ListItem/ListItemGroup的预加载数量。<br>默认值：根据屏幕内显示的节点个数设置，最大值为16。<br>取值范围：[0, +∞)，设置为小于0的值时，按1处理。 |
+| value | number | 是 | ListItem/ListItemGroup的预加载数量。<br>默认值：根据屏幕内显示的节点个数设置，最大值为16。<br>取值范围：[0, +∞)，设置为小于0的值时，按1处理。 @returns { ListAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @FaAndStageModel @crossplatform<br>**适用版本：** 10 |
 
 ## cachedCount
 
@@ -127,8 +127,8 @@ List设置cachedCount后，显示区域外上下各会预加载并布局cachedCo
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| count | number | 是 | 列表的预加载行数。<br>默认值：根据屏幕内显示的节点个数设置，最大值为16。 <br>取值范围：[0, +∞)，设置为小于0的值时，按1处理。 |
-| show | boolean | 是 | 被预加载的ListItem/ListItemGroup是否需要显示。设置为true时显示预加载的ListItem/ListItemGroup，设置为false时不显示预加载的ListItem/ListItemGroup。 <br> 默认值：false |
+| count | number | 是 | 列表的预加载行数。<br>默认值：根据屏幕内显示的节点个数设置，最大值为16。 <br>取值范围：[0, +∞)，设置为小于0的值时，按1处理。 @param { boolean } show - 被预加载的ListItem/ListItemGroup是否需要显示。设置为true时显示预加载的ListItem/ListItemGroup，设置为false时不显示预加载的ListItem/ListItemGroup。 <br> 默认值：false @returns { ListAttribute } the attribute of the list. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @form @atomicservice @since 14 dynamic |
+| show | boolean | 是 |  |
 
 ## cachedCount
 
@@ -168,8 +168,8 @@ cachedCount(count: number | CacheCountInfo, show: boolean)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| count | number &#124; [CacheCountInfo](../arkts-apis/arkts-arkui-cachecountinfo-i.md) | 是 | 当参数类型为number时，表示列表的预加载行数。 <br>取值范围：[0, +∞)，设置为小于0的值时，按1处理。<br>当参数类型为CacheCountInfo时，表示预加载的最大最小范围。 |
-| show | boolean | 是 | 被预加载的ListItem/ListItemGroup是否需要显示。<br>true：显示预加载的ListItem/ListItemGroup。<br>false：不显示预加载的ListItem/ListItemGroup。 |
+| count | number &#124; [CacheCountInfo](../arkts-apis/arkts-arkui-cachecountinfo-i.md) | 是 | 当参数类型为number时，表示列表的预加载行数。 <br>取值范围：[0, +∞)，设置为小于0的值时，按1处理。<br>当参数类型为CacheCountInfo时，表示预加载的最大最小范围。 @param { boolean } show - 被预加载的ListItem/ListItemGroup是否需要显示。<br>true：显示预加载的ListItem/ListItemGroup。<br>false：不显示预加载的ListItem/ListItemGroup。 @returns { ListAttribute } the attribute of the list. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @form @atomicservice @since 22 dynamic |
+| show | boolean | 是 |  |
 
 ## chainAnimation
 
@@ -265,7 +265,7 @@ contentStartOffset + contentEndOffset超过List内容区长度后contentStartOff
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number | 是 | 内容区末尾偏移量。<br>默认值：0<br>单位：vp <br>**说明：** <br>设置为负数时，按默认值处理。<br>取值范围：[0, +∞) |
+| value | number | 是 | 内容区末尾偏移量。<br>默认值：0<br>单位：vp <br>**说明：** <br>设置为负数时，按默认值处理。<br>取值范围：[0, +∞) @returns { ListAttribute } the attribute of the list. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice<br>**适用版本：** 12 |
 
 ## contentEndOffset
 
@@ -273,7 +273,7 @@ contentStartOffset + contentEndOffset超过List内容区长度后contentStartOff
 contentEndOffset(offset: number | Resource)
 ```
 
-设置内容区末尾偏移量。列表滚动到末尾位置时，列表内容与列表显示区域边界保留指定距离。与[contentEndOffset<sup>11+</sup>](#contentendoffset-1)相比，参数名改为offset，并开始支持Resource类型。
+设置内容区末尾偏移量。列表滚动到末尾位置时，列表内容与列表显示区域边界保留指定距离。与[contentEndOffset<sup>11+</sup>](#contentendoffset)相比，参数名改为offset，并开始支持Resource类型。
 
 contentStartOffset + contentEndOffset超过List内容区长度后contentStartOffset和contentEndOffset会置0。
 
@@ -291,7 +291,7 @@ contentStartOffset + contentEndOffset超过List内容区长度后contentStartOff
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| offset | number &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) | 是 | 内容区末尾偏移量。<br>默认值：0<br>参数类型为number时单位为vp。 <br>设置异常值如负数、非数字Resource时，按默认值处理。<br>参数类型为number时取值范围：[0, +∞) |
+| offset | number &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) | 是 | 内容区末尾偏移量。<br>默认值：0<br>参数类型为number时单位为vp。 <br>设置异常值如负数、非数字Resource时，按默认值处理。<br>参数类型为number时取值范围：[0, +∞) @returns { ListAttribute } the attribute of the list. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 22 dynamic |
 
 ## contentStartOffset
 
@@ -317,7 +317,7 @@ contentStartOffset + contentEndOffset超过List内容区长度后contentStartOff
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number | 是 | 内容区域起始偏移量。<br>默认值：0<br>单位：vp <br>**说明：** <br>设置为负数时，按默认值处理。<br>取值范围：[0, +∞) |
+| value | number | 是 | 内容区域起始偏移量。<br>默认值：0<br>单位：vp <br>**说明：** <br>设置为负数时，按默认值处理。<br>取值范围：[0, +∞) @returns { ListAttribute } the attribute of the list. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice<br>**适用版本：** 12 |
 
 ## contentStartOffset
 
@@ -325,7 +325,7 @@ contentStartOffset + contentEndOffset超过List内容区长度后contentStartOff
 contentStartOffset(offset: number | Resource)
 ```
 
-设置内容区域起始偏移量。列表滚动到起始位置时，列表内容与列表显示区域边界保留指定距离。与[contentStartOffset<sup>11+</sup>](#contentstartoffset-1)相比，参数名改为offset，并开始支持Resource类型。
+设置内容区域起始偏移量。列表滚动到起始位置时，列表内容与列表显示区域边界保留指定距离。与[contentStartOffset<sup>11+</sup>](#contentstartoffset)相比，参数名改为offset，并开始支持Resource类型。
 
 contentStartOffset + contentEndOffset超过List内容区长度后contentStartOffset和contentEndOffset会置0。
 
@@ -343,7 +343,7 @@ contentStartOffset + contentEndOffset超过List内容区长度后contentStartOff
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| offset | number &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) | 是 | 内容区域起始偏移量。<br>默认值：0<br>参数类型为number时单位为vp。 <br>设置异常值如负数、非数字Resource时，按默认值处理。<br>参数类型为number时取值范围：[0, +∞) |
+| offset | number &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) | 是 | 内容区域起始偏移量。<br>默认值：0<br>参数类型为number时单位为vp。 <br>设置异常值如负数、非数字Resource时，按默认值处理。<br>参数类型为number时取值范围：[0, +∞) @returns { ListAttribute } the attribute of the list. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 22 dynamic |
 
 ## divider
 
@@ -563,8 +563,8 @@ lanes(value: number | LengthConstrain, gutter?: Dimension)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number &#124; [LengthConstrain](../arkts-apis/arkts-arkui-lengthconstrain-t.md) | 是 | List组件的布局列数或行数。<br>默认值：1 <br>取值范围：[1, +∞)，传入小于1的值时按默认值处理。 |
-| gutter | [Dimension](../arkts-apis/arkts-arkui-dimension-t.md) | 否 | 列间距或行间距。<br>默认值：0<br>参数类型为number时单位为vp。<br>取值范围：[0, +∞)，传入负值时按默认值处理。<br>**说明：** <br>gutter为列间距或行间距，当列数或行数大于1时生效。<br><br>**适用版本：** 10 |
+| value | number &#124; [LengthConstrain](../arkts-apis/arkts-arkui-lengthconstrain-t.md) | 是 | List组件的布局列数或行数。<br>默认值：1 <br>取值范围：[1, +∞)，传入小于1的值时按默认值处理。 @param { Dimension } gutter - 列间距或行间距。<br>默认值：0<br>参数类型为number时单位为vp。<br>取值范围：[0, +∞)，传入负值时按默认值处理。<br>**说明：** <br>gutter为列间距或行间距，当列数或行数大于1时生效。<br><br>**适用版本：** 10 |
+| gutter | [Dimension](../arkts-apis/arkts-arkui-dimension-t.md) | 否 |  |
 
 ## lanes
 
@@ -590,8 +590,8 @@ lanes(value: number | LengthConstrain | ItemFillPolicy, gutter?: Dimension)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number &#124; [LengthConstrain](../arkts-apis/arkts-arkui-lengthconstrain-t.md) &#124; [ItemFillPolicy](../arkts-apis/arkts-arkui-itemfillpolicy-i.md) | 是 | 当前List组件交叉轴方向的布局数量。List垂直滚动时表示列数，水平滚动时表示行数。<br>设置为number类型时，根据number类型的数值确定列数或行数，number类型取值范围：[1, +∞)，传入小于1的值时按默认值处理。<br>设置为LengthConstrain类型时，垂直滚动时根据列宽的最大值和最小值确定列数，水平滚动时根据行高的最大值和最小值确定行数。<br>设置为ItemFillPolicy类型时，根据List组件宽度对应[断点类型](../../../ui/arkts-layout-development-grid-layout.md#栅格容器断点)确定列数，该类型只在List滚动方向为垂直方向时才生效。 |
-| gutter | [Dimension](../arkts-apis/arkts-arkui-dimension-t.md) | 否 | List垂直滚动时表示列间距，水平滚动时表示行间距。<br>默认值：0<br>参数类型为number时单位为vp。<br>取值范围：[0, +∞)，传入负值时按默认值处理。<br>**说明：** <br>当列数或行数大于1时生效。 |
+| value | number &#124; [LengthConstrain](../arkts-apis/arkts-arkui-lengthconstrain-t.md) &#124; [ItemFillPolicy](../arkts-apis/arkts-arkui-itemfillpolicy-i.md) | 是 | 当前List组件交叉轴方向的布局数量。List垂直滚动时表示列数，水平滚动时表示行数。<br>设置为number类型时，根据number类型的数值确定列数或行数，number类型取值范围：[1, +∞)，传入小于1的值时按默认值处理。<br>设置为LengthConstrain类型时，垂直滚动时根据列宽的最大值和最小值确定列数，水平滚动时根据行高的最大值和最小值确定行数。<br>设置为ItemFillPolicy类型时，根据List组件宽度对应[断点类型](../../../ui/arkts-layout-development-grid-layout.md#栅格容器断点)确定列数，该类型只在List滚动方向为垂直方向时才生效。 @param { Dimension } [gutter] - List垂直滚动时表示列间距，水平滚动时表示行间距。<br>默认值：0<br>参数类型为number时单位为vp。<br>取值范围：[0, +∞)，传入负值时按默认值处理。<br>**说明：** <br>当列数或行数大于1时生效。 @returns { ListAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @form @atomicservice @since 22 dynamic |
+| gutter | [Dimension](../arkts-apis/arkts-arkui-dimension-t.md) | 否 |  |
 
 ## listDirection
 

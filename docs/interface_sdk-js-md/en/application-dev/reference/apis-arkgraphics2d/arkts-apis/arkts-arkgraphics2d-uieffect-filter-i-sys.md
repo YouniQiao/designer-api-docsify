@@ -340,21 +340,15 @@ Provides a Mask-based and directional light lighting effect for the component co
 | --- | --- | --- | --- |
 | direction | [common2D.Point3d](arkts-arkgraphics2d-common2d-point3d-i.md) | Yes | The direction of the incident light, represented by three-dimensional coordinates indicating the direction of the light rays. |
 | color | Color | Yes | The light color. |
-| intensity | number | Yes | The light intensity. The value range is [0, +∞). A larger value indicates a brighter light source. |
-| mask | [Mask](arkts-arkgraphics2d-uieffect-mask-c-sys.md) | No | The displacement map, used to describe the three-dimensional details of the two-dimensional image surface. A Mask instance can be created through Mask creation methods (such as createRippleMask, createRadialGradientMask, etc.). Pass this parameter when you need to enhance local details and lighting reflection effects (such as relief, bump textures). Implemented through normal maps or height maps; if a height map is input, it needs to be used with the factor parameter. If not set, the default is empty, resulting in a global flat lighting effect without details. |
-| factor | number | No | The sampling scale coefficient. Pass this parameter when using a height map as the mask and needing to control the height scaling. If not set, the mask is sampled directly as a normal map; if a value is set, the mask is sampled as a height map, and the actual height value is the product of the mask sampling value and the factor. |
-
-**Return value:**
-
-| Type | Description |
-| --- | --- |
-| [Filter](arkts-arkgraphics2d-uieffect-filter-i.md) | Returns the Filter with the lighting effect controlled by the displacement map attached. |
+| intensity | number | Yes | The light intensity. The value range is [0, +∞). A larger value indicates a brighter light source. @param { Mask } [mask] - The displacement map, used to describe the three-dimensional details of the two-dimensional image surface. A Mask instance can be created through Mask creation methods (such as createRippleMask, createRadialGradientMask, etc.). Pass this parameter when you need to enhance local details and lighting reflection effects (such as relief, bump textures). Implemented through normal maps or height maps; if a height map is input, it needs to be used with the factor parameter. If not set, the default is empty, resulting in a global flat lighting effect without details. @param { double } [factor] - The sampling scale coefficient. Pass this parameter when using a height map as the mask and needing to control the height scaling. If not set, the mask is sampled directly as a normal map; if a value is set, the mask is sampled as a height map, and the actual height value is the product of the mask sampling value and the factor. @returns { Filter } - Returns the Filter with the lighting effect controlled by the displacement map attached. @throws { BusinessError } 202 - Permission verification failed. A non-system application calls a system API. @syscap SystemCapability.Graphics.Drawing @systemapi @since 20 dynamic @since 23 static |
+| mask | [Mask](arkts-arkgraphics2d-uieffect-mask-c-sys.md) | No |  |
+| factor | number | No |  |
 
 **Error codes:**
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) |  |
 
 <!--Del-->
 **Examples**
@@ -524,21 +518,15 @@ Detects edges of the component content and adds an edge highlight effect. This e
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | alpha | number | Yes | Specifies the stroke highlight transparency. A larger value makes the stroke more obvious. The value range is [0, 1]. Setting it to 0 results in no stroke; values less than 0 are treated as 0; values greater than 1 are treated as 1. |
-| color | Color | No | Specifies the stroke highlight color. The RGB components range from [0, +∞). Pass this parameter when you need to customize the stroke highlight color (such as emphasizing a specific color effect). If not set, the original color of the component content is used by default. When the color parameter is set, the alpha in Color does not take effect; only RGB is used. |
-| mask | [Mask](arkts-arkgraphics2d-uieffect-mask-c-sys.md) | No | Specifies the stroke highlight intensity mask. A Mask instance can be created through Mask creation methods (such as createRippleMask, createRadialGradientMask, etc.). Pass this parameter when you need to control the area of the stroke highlight effect (such as local highlight instead of global highlight). If not set, the entire component content has the stroke highlight effect by default. |
-| bloom | boolean | No | Specifies whether the stroke has a bloom effect. Set to true when you need to enhance the visual effect; set to false when you need a simple stroke effect. The default value is true (with bloom effect). For images smaller than 16x16, there is only a stroke effect by default, no bloom effect, and this parameter has no effect. |
-
-**Return value:**
-
-| Type | Description |
-| --- | --- |
-| [Filter](arkts-arkgraphics2d-uieffect-filter-i.md) | Returns the Filter with the edge highlight effect attached. |
+| color | Color | No | Specifies the stroke highlight color. The RGB components range from [0, +∞). Pass this parameter when you need to customize the stroke highlight color (such as emphasizing a specific color effect). If not set, the original color of the component content is used by default. When the color parameter is set, the alpha in Color does not take effect; only RGB is used. @param { Mask } [mask] - Specifies the stroke highlight intensity mask. A Mask instance can be created through Mask creation methods (such as createRippleMask, createRadialGradientMask, etc.). Pass this parameter when you need to control the area of the stroke highlight effect (such as local highlight instead of global highlight). If not set, the entire component content has the stroke highlight effect by default. @param { boolean } [bloom] - Specifies whether the stroke has a bloom effect. Set to true when you need to enhance the visual effect; set to false when you need a simple stroke effect. The default value is true (with bloom effect). For images smaller than 16x16, there is only a stroke effect by default, no bloom effect, and this parameter has no effect. @returns { Filter } - Returns the Filter with the edge highlight effect attached. @throws { BusinessError } 202 - Permission verification failed. A non-system application calls a system API. @syscap SystemCapability.Graphics.Drawing @systemapi @since 20 dynamic @since 23 static |
+| mask | [Mask](arkts-arkgraphics2d-uieffect-mask-c-sys.md) | No |  |
+| bloom | boolean | No |  |
 
 **Error codes:**
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) |  |
 
 <!--Del-->
 **Examples**
@@ -640,15 +628,9 @@ Applies a soft halo bloom effect to the image, creating a gentle glow around bri
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| tintColor | Color | Yes | Specifies the color tint applied to the halo bloom. The value is unrestricted, with a recommended range of [0, 1). The alpha channel has no effect. Values below 0 or greater than or equal to 1 have no meaningful effect. When all red, green, and blue are set to 0, no tint is applied and the halo bloom retains its original color. |
-| bloomFactor | number | Yes | Controls the brightness of the halo bloom. The value is unrestricted, with a recommended range of [0, 10]. When set to 0, the halo bloom produces no visible effect. |
-| glowExposure | number | Yes | Controls how far the halo bloom spreads. The value is unrestricted, with a recommended range of [0, 10]. When set to 0, the halo bloom produces no visible effect. |
-
-**Return value:**
-
-| Type | Description |
-| --- | --- |
-| [Filter](arkts-arkgraphics2d-uieffect-filter-i.md) | Returns the Filter with the halo bloom effect attached. |
+| tintColor | Color | Yes | Specifies the color tint applied to the halo bloom. The value is unrestricted, with a recommended range of [0, 1). The alpha channel has no effect. Values below 0 or greater than or equal to 1 have no meaningful effect. When all red, green, and blue are set to 0, no tint is applied and the halo bloom retains its original color. @param { double } bloomFactor - Controls the brightness of the halo bloom. The value is unrestricted, with a recommended range of [0, 10]. When set to 0, the halo bloom produces no visible effect. @param { double } glowExposure - Controls how far the halo bloom spreads. The value is unrestricted, with a recommended range of [0, 10]. When set to 0, the halo bloom produces no visible effect. @returns { Filter } - Returns the Filter with the halo bloom effect attached. @syscap SystemCapability.Graphics.Drawing @systemapi @stagemodelonly @since 26.0.1 dynamic&static |
+| bloomFactor | number | Yes |  |
+| glowExposure | number | Yes |  |
 
 ## heatDistortion
 

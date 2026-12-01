@@ -42,7 +42,7 @@ Constructor for obtaining the default value. It is used when the variable is con
 defaultSubCreator?: StorageDefaultCreator<S>
 ```
 
-Constructor for the nested **\
+Constructor for the nested **\@Type** members of a collection. It is used to rebuild nested objects during restoration.
 
 **Since:** 26.1.0
 

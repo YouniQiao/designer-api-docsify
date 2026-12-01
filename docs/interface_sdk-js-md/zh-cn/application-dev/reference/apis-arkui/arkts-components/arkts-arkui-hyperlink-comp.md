@@ -38,31 +38,3 @@ Hyperlink(address: string | Resource, content?: string | Resource)
 | content | string &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) | 否 | Hyperlink组件显示的文本。<br>默认值：''。若不传该参数且组件内无子组件时，默认显示address参数值。<br>**说明：** <br>组件内有子组件时，不显示超链接文本。 |
 
 ## 汇总
-
-## 示例
-
-该示例展示了超链接图片和文本跳转的效果。
-
-```TypeScript
-@Entry
-@Component
-struct HyperlinkExample {
-  build() {
-    Column() {
-      Column() {
-        Hyperlink('https://example.com/') {
-          // $r('app.media.bg')需要替换为开发者所需的图像资源文件。
-          Image($r('app.media.bg'))
-            .width(200)
-            .height(100)
-        }
-      }
-
-      Column() {
-        Hyperlink('https://example.com/', 'Go to the developer website')
-        .color(Color.Blue)
-      }
-    }.width('100%').height('100%').justifyContent(FlexAlign.Center)
-  }
-}
-```

@@ -1116,4 +1116,4 @@ size(): number
 
 | 类型 | 说明 |
 | --- | --- |
-| number | Stack size. <br>Value range: [0, +∞) |
+| number | Stack size. <br>Value range: [0, +∞) @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice<br>**适用版本：** 11 |

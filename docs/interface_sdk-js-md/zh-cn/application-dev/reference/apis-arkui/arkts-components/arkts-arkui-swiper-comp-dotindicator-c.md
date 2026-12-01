@@ -350,10 +350,4 @@ space(space: LengthMetrics): DotIndicator
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| space | LengthMetrics | 是 | 设置圆点导航点间距，不支持设置百分比。<br>默认值：PC/2in1设备上为10，其他设备为8。<br>单位：vp<br>取值范围：[0, +∞) |
-
-**返回值：**
-
-| 类型 | 说明 |
-| --- | --- |
-| [DotIndicator](arkts-arkui-swiper-comp-dotindicator-c.md) | 返回当前圆点指示器，用于支持链式调用配置其他导航点属性。 |
+| space | LengthMetrics | 是 | 设置圆点导航点间距，不支持设置百分比。<br>默认值：PC/2in1设备上为10，其他设备为8。<br>单位：vp<br>取值范围：[0, +∞) @returns { DotIndicator } 返回当前圆点指示器，用于支持链式调用配置其他导航点属性。 @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @form @atomicservice @since 19 dynamic |

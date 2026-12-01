@@ -880,14 +880,14 @@ subArrayList(fromIndex: number, toIndex: number): ArrayList<T>
 
 | 类型 | 说明 |
 | --- | --- |
-| [ArrayList](arkts-arkts-util-arraylist-arraylist-c.md)&lt;T&gt; | 返回包含[fromIndex, toIndex)范围内元素的ArrayList子列表实例。 |
+| [ArrayList](arkts-arkts-util-arraylist-arraylist-c.md)&lt;T&gt; | 返回包含[fromIndex, toIndex)范围内元素的ArrayList子列表实例。 @throws { BusinessError } 10200001 - The value of fromIndex or toIndex is out of range. @throws { BusinessError } 10200011 - The subArrayList method cannot be bound. @syscap SystemCapability.Utils.Lang @crossplatform<br>**适用版本：** 10 |
 
 **错误码：**
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [10200001](../errorcode-utils.md#10200001-参数范围越界错误) | The value of fromIndex or toIndex is out of range. |
-| [10200011](../errorcode-utils.md#10200011-传入的thisobject不是容器类的实例) | The subArrayList method cannot be bound. |
+| [10200001](../errorcode-utils.md#10200001-参数范围越界错误) |  |
+| [10200011](../errorcode-utils.md#10200011-传入的thisobject不是容器类的实例) |  |
 
 **示例**
 

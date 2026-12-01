@@ -40,6 +40,7 @@
 - [Mechanic Kit (68)](interface_sdk-js-md/zh-cn/application-dev/reference/apis-mechanic-kit/arkts-apis/arkts-mechanic-distributedhardware-mechanicmanager.md)
 - [Media Kit (247)](interface_sdk-js-md/zh-cn/application-dev/reference/apis-media-kit/arkts-apis/arkts-media-multimedia-media.md)
 - [Media Library Kit (314)](interface_sdk-js-md/zh-cn/application-dev/reference/apis-media-library-kit/arkts-apis/arkts-medialibrary-file-albumpickercomponent.md)
+- [Model Manager System Kit (15)](interface_sdk-js-md/zh-cn/application-dev/reference/apis-model-manager-system-kit/arkts-apis/arkts-modelmanagersystem-data-modelmanager.md)
 - [Multimodal Awareness Kit (149)](interface_sdk-js-md/zh-cn/application-dev/reference/apis-multimodal-awareness-kit/arkts-apis/arkts-multimodalawareness-multimodalawareness-behaviorawareness.md)
 - [Network Kit (499)](interface_sdk-js-md/zh-cn/application-dev/reference/apis-network-kit/arkts-apis/arkts-network-app-ability-vpnextensionability.md)
 - [Neural Network Runtime Kit (17)](interface_sdk_c-md/zh-cn/application-dev/reference/apis-neural-network-runtime-kit/c-apis/capi-neural-network-runtime-kit-neuralnetworkruntime.md)

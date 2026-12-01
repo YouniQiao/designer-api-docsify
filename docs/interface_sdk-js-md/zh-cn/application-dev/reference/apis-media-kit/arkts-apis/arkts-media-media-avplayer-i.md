@@ -579,7 +579,7 @@ getCurrentTrack(trackType: MediaType): Promise<number>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| trackType | MediaType](arkts-media-media-mediatype-e.md) | 是 | 指定的媒体类型，见[MediaType. |
+| trackType | [MediaType](arkts-media-media-mediatype-e.md) | 是 | 指定的媒体类型，见MediaType. |
 
 **返回值：**
 
@@ -3987,8 +3987,8 @@ setPlaybackRange(startTimeMs: number, endTimeMs: number, mode?: SeekMode) : Prom
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| startTimeMs | number | 是 | 区间开始位置，单位ms，取值[0, duration)。可以设置-1值，系统将会从0位置开始播放。 |
-| endTimeMs | number | 是 | 区间结束位置，单位ms，取值(startTimeMs, duration]。可以设置-1值，系统将会播放到资源末尾。 |
+| startTimeMs | number | 是 | 区间开始位置，单位ms，取值[0, duration)。可以设置-1值，系统将会从0位置开始播放。 @param { int } endTimeMs - 区间结束位置，单位ms，取值(startTimeMs, duration]。可以设置-1值，系统将会播放到资源末尾。 |
+| endTimeMs | number | 是 |  |
 | mode | [SeekMode](arkts-media-media-seekmode-e.md) | 否 | 支持SeekMode.SEEK_PREV_SYNC和SeekMode.SEEK_CLOSEST, <br>默认值: SeekMode.SEEK_PREV_SYNC。 |
 
 **返回值：**

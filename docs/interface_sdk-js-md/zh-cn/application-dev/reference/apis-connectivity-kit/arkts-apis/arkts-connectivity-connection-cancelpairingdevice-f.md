@@ -42,8 +42,8 @@ function cancelPairingDevice(deviceId: string, callback: AsyncCallback<void>): v
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability; <br>2. The chip does not support the capability; <br>3. A dependent service feature is not supported. |
 | [2900001](../errorcode-bluetoothManager.md#2900001-蓝牙服务停止) | Service stopped. |
 | [2900003](../errorcode-bluetoothManager.md#2900003-蓝牙开关关闭) | Bluetooth disabled. |
-| 2900018 | The pairing is initiated by another application and cannot be cancelled.<br>**适用版本：** 26.1.0+ |
-| 2900019 | The device is not in the pairing state.<br>**适用版本：** 26.1.0+ |
+| [2900018](../errorcode-bluetoothManager.md#2900018-配对由其他应用发起) | The pairing is initiated by another application and cannot be cancelled.<br>**适用版本：** 26.1.0+ |
+| [2900019](../errorcode-bluetoothManager.md#2900019-设备未处于配对状态) | The device is not in the pairing state.<br>**适用版本：** 26.1.0+ |
 | [2900099](../errorcode-bluetoothManager.md#2900099-操作失败) | Operation failed. |
 
 **示例**
@@ -99,8 +99,8 @@ function cancelPairingDevice(deviceId: string): Promise<void>
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability; <br>2. The chip does not support the capability; <br>3. A dependent service feature is not supported. |
 | [2900001](../errorcode-bluetoothManager.md#2900001-蓝牙服务停止) | Service stopped. |
 | [2900003](../errorcode-bluetoothManager.md#2900003-蓝牙开关关闭) | Bluetooth disabled. |
-| 2900018 | The pairing is initiated by another application and cannot be cancelled.<br>**适用版本：** 26.1.0+ |
-| 2900019 | The device is not in the pairing state.<br>**适用版本：** 26.1.0+ |
+| [2900018](../errorcode-bluetoothManager.md#2900018-配对由其他应用发起) | The pairing is initiated by another application and cannot be cancelled.<br>**适用版本：** 26.1.0+ |
+| [2900019](../errorcode-bluetoothManager.md#2900019-设备未处于配对状态) | The device is not in the pairing state.<br>**适用版本：** 26.1.0+ |
 | [2900099](../errorcode-bluetoothManager.md#2900099-操作失败) | Operation failed. |
 
 **示例**
