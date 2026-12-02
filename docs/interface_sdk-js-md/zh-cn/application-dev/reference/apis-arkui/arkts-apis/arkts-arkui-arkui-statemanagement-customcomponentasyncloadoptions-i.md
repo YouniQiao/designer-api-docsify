@@ -24,11 +24,11 @@ import { AppStorageV2, PersistenceV2, Type, UIUtils, ConnectOptions, Binding, Mu
 placeholder?: PlaceholderOptions
 ```
 
-异步加载期间显示的占位组件。取值为PlaceholderOptions对象：**id**指向经getPlaceholderRegister()注册的模板，**size**为**SizeOptions**类型的布局建议。若配置，该尺寸作为占位根节点的理想尺寸参与测量：数字单位为vp，带单位字符串保留其单位，Resource类型视为未设置。**size**未配置，或其中某一维未设置或非法时，占位组件按占位模板自身的设置布局。
+异步加载期间显示的占位组件。取值为[PlaceholderOptions](arkts-arkui-arkui-placeholderregister-placeholderoptions-i.md)对象：**id**指向经getPlaceholderRegister()注册的模板，**size**为**SizeOptions**类型的布局建议。若配置，该尺寸作为占位根节点的理想尺寸参与测量：数字单位为vp，带单位字符串保留其单位，Resource类型视为未设置。**size**未配置，或其中某一维未设置或非法时，占位组件按占位模板自身的设置布局。
 
 未配置**placeholder**，或其**id**为空或未注册时，异步加载完成前不显示占位组件。
 
-**类型：** PlaceholderOptions
+**类型：** [PlaceholderOptions](arkts-arkui-arkui-placeholderregister-placeholderoptions-i.md)
 
 **起始版本：** 26.1.0
 

@@ -85,6 +85,7 @@ Grid(scroller?: Scroller, layoutOptions?: GridLayoutOptions)
 | 名称 | 说明 |
 | --- | --- |
 | [OnGridScrollIndexCallback](arkts-arkui-grid-comp-ongridscrollindexcallback-t.md) | Grid组件可见区域item变化事件的回调类型。 |
+| [PlaceholderProvider](arkts-arkui-grid-comp-placeholderprovider-t.md) | 网格项占位信息的提供函数。 |
 
 <!--Del-->
 ### 类型（系统接口）

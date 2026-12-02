@@ -92,6 +92,7 @@ import { avSession } from '@kit.AVSessionKit';
 | [startCastDeviceDiscovery](arkts-avsession-avsession-startcastdevicediscovery-f-sys.md#startcastdevicediscovery-3) | 开始设备搜索发现。结果通过Promise异步回调方式返回。 |
 | [startCasting](arkts-avsession-avsession-startcasting-f-sys.md#startcasting-1) | 启动投播。结果通过callback异步回调方式返回。 |
 | [startCasting](arkts-avsession-avsession-startcasting-f-sys.md#startcasting-2) | 启动投播。结果通过Promise异步回调方式返回。 |
+| [startCasting](arkts-avsession-avsession-startcasting-f-sys.md#startcasting-3) | 对远端设备进行投播。此接口用于支持投播时携带投播服务需要的部分扩展信息。 |
 | [startDeviceLogging](arkts-avsession-avsession-startdevicelogging-f-sys.md#startdevicelogging-1) | 开始将设备日志写入文件。结果通过Promise异步回调方式返回。 |
 | [stopCastDeviceDiscovery](arkts-avsession-avsession-stopcastdevicediscovery-f-sys.md#stopcastdevicediscovery-1) | 结束设备搜索发现。结果通过callback异步回调方式返回。 |
 | [stopCastDeviceDiscovery](arkts-avsession-avsession-stopcastdevicediscovery-f-sys.md#stopcastdevicediscovery-2) | 结束设备搜索发现。结果通过Promise异步回调方式返回。 |

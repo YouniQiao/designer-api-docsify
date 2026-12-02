@@ -45,9 +45,9 @@ export function checkModelUpdate(modelInfo: ModelInfo): Promise<boolean>
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
-| 37001001 | Internal service error. |
-| 37001002 | Model processing failed. |
-| 37002001 | Model not found. |
-| 37003003 | WLAN auto download disabled. |
-| 37003004 | Network unavailable. |
-| 37003006 | WLAN unavailable. |
+| [37001001](../errorcode-modelManager.md#37001001-内部服务错误) | Internal service error. |
+| [37001002](../errorcode-modelManager.md#37001002-模型处理失败) | Model processing failed. |
+| [37002001](../errorcode-modelManager.md#37002001-模型不存在) | Model not found. |
+| [37003003](../errorcode-modelManager.md#37003003-wlan自动下载关闭) | WLAN auto download disabled. |
+| [37003004](../errorcode-modelManager.md#37003004-网络不可用) | Network unavailable. |
+| [37003006](../errorcode-modelManager.md#37003006-wlan不可用) | WLAN unavailable. |

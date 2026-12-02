@@ -4,7 +4,7 @@
 declare class ApplicationContext extends Context
 ```
 
-ApplicationContext作为应用上下文，继承自[Context](arkts-ability-context.md)，提供了应用生命周期监听、进程管理、应用环境设置等应用级别的管控能力。
+ApplicationContext作为应用上下文，继承自[Context](arkts-ability-context-depr.md)，提供了应用生命周期监听、进程管理、应用环境设置等应用级别的管控能力。
 
 > **说明：** 
 > 
@@ -1147,7 +1147,7 @@ offAppProcessStateChange(observer?: AppProcessStateObserver): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [16000050](../errorcode-ability.md#16000050-内部错误) | Connect to system server failed. |
-| [16300004](../errorcode-ability.md#16300004-指定的observer不存在) | If the observer does not exist |
+| [16300004](../errorcode-ability.md#16300004-指定的observer不存在) | The observer does not exist. |
 
 ## offSystemConfigurationUpdated
 

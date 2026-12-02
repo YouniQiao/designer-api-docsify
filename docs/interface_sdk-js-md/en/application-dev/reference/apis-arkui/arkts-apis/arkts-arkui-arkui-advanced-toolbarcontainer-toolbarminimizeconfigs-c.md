@@ -17,7 +17,7 @@ Observable configuration store for the minimized floating ball, corresponding to
 ## Modules to Import
 
 ```TypeScript
-import { ToolBarState, DockArea, DockCornerMode, ToolBarSafeAreaMode, HandednessAdaptationMode, ToolBarFloatingOptions, ToolBarFloatingConfigs, ToolBarMinimizeOptions, ToolBarMinimizeConfigs, ToolBarController, ToolBarInitialParams, ToolBarParams, ToolBarConfigs, ToolBarCallbacks, ToolBarDockOffsetOptions, ToolBarSafeAreaOptions, ToolBarContainerOptions, ToolBarContainerConfigs, ToolBarContainer, ToolBarDragStateCallback, ToolBarDragOffsetCallback, ToolBarStateCallback, ToolBarDockCallback, } from '@kit.ArkUI';
+import { ToolBarState, DockArea, DockCornerMode, ToolBarSafeAreaMode, HandednessAdaptationMode, ToolBarFloatingOptions, ToolBarFloatingConfigs, ToolBarMinimizeOptions, ToolBarMinimizeConfigs, ToolBarController, ToolBarInitialParams, ToolBarParams, ToolBarConfigs, ToolBarCallbacks, ToolBarDockOffsetOptions, ToolBarSafeAreaOptions, ToolBarContainerOptions, ToolBarContainerConfigs, ToolBarHideMode, ToolBarHideController, ToolBarScrollController, ToolBarContainer, ToolBarDragStateCallback, ToolBarDragOffsetCallback, ToolBarStateCallback, ToolBarDockCallback, } from '@kit.ArkUI';
 ```
 
 ## constructor
@@ -72,7 +72,7 @@ Custom builder. Default value: undefined, indicating that there is no custom con
 buoySize?: LengthMetrics
 ```
 
-Diameter of the minimized floating ball.
+Diameter of the minimized floating ball. Default value: toolbar cross-axis length (clamped to a minimum of 36vp).
 
 **Type:** [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md)
 
@@ -160,7 +160,7 @@ Icon size.
 text?: ResourceStr
 ```
 
-Text label. Default value: undefined, indicating that there is no text content.
+Text label. Default value: undefined, indicating that when the buoy icon is derived from a toolbar item, the text of that item is displayed; otherwise no text is displayed.
 
 **Type:** [ResourceStr](arkts-arkui-resourcestr-t.md)
 

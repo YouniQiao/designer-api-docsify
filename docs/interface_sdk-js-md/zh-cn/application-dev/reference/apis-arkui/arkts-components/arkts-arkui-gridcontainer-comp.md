@@ -51,3 +51,79 @@ GridContainer(value?: GridContainerOptions)
 | 名称 | 说明 |
 | --- | --- |
 | [SizeType](arkts-arkui-gridcontainer-comp-sizetype-e.md) | 设备宽度类型枚举，用于在栅格布局中区分不同宽度的设备类型，实现响应式布局。 |
+
+## 示例
+
+```TypeScript
+// xxx.ets
+// 栅格布局示例：GridContainer配合useSizeType实现响应式布局
+@Entry
+@Component
+struct GridContainerExample {
+  @State sizeType: SizeType = SizeType.XS // 当前设备宽度类型
+
+  build() {
+    Column({ space: 5 }) {
+      // 配置12列栅格布局，列间距10vp，两侧间距20vp
+      GridContainer({ columns: 12, sizeType: this.sizeType, gutter: 10, margin: 20 }) {
+        Row() {
+          // 子组件通过useSizeType设置不同设备宽度类型下的span（占列数）和offset（偏移列数）
+          Text('1')
+            .useSizeType({
+              xs: { span: 6, offset: 0 },
+              sm: { span: 2, offset: 0 },
+              md: { span: 2, offset: 0 },
+              lg: { span: 2, offset: 0 }
+            })
+            .height(50).backgroundColor(0x4682B4).textAlign(TextAlign.Center)
+          Text('2')
+            .useSizeType({
+              xs: { span: 2, offset: 6 },
+              sm: { span: 6, offset: 2 },
+              md: { span: 2, offset: 2 },
+              lg: { span: 2, offset: 2 }
+            })
+            .height(50).backgroundColor(0x00BFFF).textAlign(TextAlign.Center)
+          Text('3')
+            .useSizeType({
+              xs: { span: 2, offset: 8 },
+              sm: { span: 2, offset: 8 },
+              md: { span: 6, offset: 4 },
+              lg: { span: 2, offset: 4 }
+            })
+            .height(50).backgroundColor(0x4682B4).textAlign(TextAlign.Center)
+          Text('4')
+            .useSizeType({
+              xs: { span: 2, offset: 10 },
+              sm: { span: 2, offset: 10 },
+              md: { span: 2, offset: 10 },
+              lg: { span: 6, offset: 6 }
+            })
+            .height(50).backgroundColor(0x00BFFF).textAlign(TextAlign.Center)
+        }
+      }.width('90%')
+
+      Text('Click Simulate to change the device width').fontSize(9).width('90%').fontColor(0xCCCCCC)
+      // 点击按钮切换设备宽度类型，观察响应式布局变化
+      Row() {
+        Button('XS')
+          .onClick(() => {
+            this.sizeType = SizeType.XS
+          }).backgroundColor(0x317aff)
+        Button('SM')
+          .onClick(() => {
+            this.sizeType = SizeType.SM
+          }).backgroundColor(0x317aff)
+        Button('MD')
+          .onClick(() => {
+            this.sizeType = SizeType.MD
+          }).backgroundColor(0x317aff)
+        Button('LG')
+          .onClick(() => {
+            this.sizeType = SizeType.LG
+          }).backgroundColor(0x317aff)
+      }
+    }.width('100%').margin({ top: 5 })
+  }
+}
+```

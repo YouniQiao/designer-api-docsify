@@ -790,6 +790,7 @@
   <!--Del-->
   - [OnGetStartIndexByOffsetCallback（系统接口）](arkts-arkui-grid-comp-ongetstartindexbyoffsetcallback-t-sys.md)<!--DelEnd-->
   - [OnGridScrollIndexCallback](arkts-arkui-grid-comp-ongridscrollindexcallback-t.md)
+  - [PlaceholderProvider](arkts-arkui-grid-comp-placeholderprovider-t.md)
   - [GridDirection](arkts-arkui-grid-comp-griddirection-e.md)
   - [GridItemAlignment](arkts-arkui-grid-comp-griditemalignment-e.md)
 - [GridCol](arkts-arkui-gridcol-comp.md)
@@ -895,6 +896,7 @@
   - [VisibleListContentInfo](arkts-arkui-list-comp-visiblelistcontentinfo-i.md)
   - [OnListScrollIndexCallback](arkts-arkui-list-comp-onlistscrollindexcallback-t.md)
   - [OnScrollVisibleContentChangeCallback](arkts-arkui-list-comp-onscrollvisiblecontentchangecallback-t.md)
+  - [PlaceholderProvider](arkts-arkui-list-comp-placeholderprovider-t.md)
   <!--Del-->
   - [ChainEdgeEffect（系统接口）](arkts-arkui-list-comp-chainedgeeffect-e-sys.md)<!--DelEnd-->
   - [ListItemAlign](arkts-arkui-list-comp-listitemalign-e.md)
@@ -1547,6 +1549,7 @@
   - [WaterFlowOptions](arkts-arkui-waterflow-comp-waterflowoptions-i.md)
   - [GetItemMainSizeByIndex](arkts-arkui-waterflow-comp-getitemmainsizebyindex-t.md)
   - [OnWaterFlowScrollIndexCallback](arkts-arkui-waterflow-comp-onwaterflowscrollindexcallback-t.md)
+  - [PlaceholderProvider](arkts-arkui-waterflow-comp-placeholderprovider-t.md)
   - [WaterFlowLayoutMode](arkts-arkui-waterflow-comp-waterflowlayoutmode-e.md)
 - [WithTheme（Defines WithTheme component.）](arkts-arkui-withtheme-comp.md)
   - [WithTheme属性/事件](arkts-arkui-withtheme-comp-attribute.md)

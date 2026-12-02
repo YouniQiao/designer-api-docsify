@@ -52,6 +52,28 @@ audioVolumeManager.getAppVolumePercentage().then((value: number) => {
 });
 ```
 
+## getAppVolumePercentageSetByUser
+
+```TypeScript
+getAppVolumePercentageSetByUser(): number
+```
+
+获取系统为当前应用设置的音量百分比，取值范围为0到100。[getAppVolumePercentage](#getappvolumepercentage)返回的是应用自身设置的音量，而本方法返回的是系统音量条为应用设置的音量。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-AudioVolumeManager-getAppVolumePercentageSetByUser(): int--><!--Device-AudioVolumeManager-getAppVolumePercentageSetByUser(): int-End-->
+
+**系统能力：** SystemCapability.Multimedia.Audio.Volume
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| number | 系统为应用设置的音量百分比，取值范围为0到100。 |
+
 ## getMaxVolumeByStream
 
 ```TypeScript

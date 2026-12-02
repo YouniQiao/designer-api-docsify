@@ -15,7 +15,7 @@ Parameters for constructing a toolbar, including the item list, modifier, floati
 ## Modules to Import
 
 ```TypeScript
-import { ToolBarState, DockArea, DockCornerMode, ToolBarSafeAreaMode, HandednessAdaptationMode, ToolBarFloatingOptions, ToolBarFloatingConfigs, ToolBarMinimizeOptions, ToolBarMinimizeConfigs, ToolBarController, ToolBarInitialParams, ToolBarParams, ToolBarConfigs, ToolBarCallbacks, ToolBarDockOffsetOptions, ToolBarSafeAreaOptions, ToolBarContainerOptions, ToolBarContainerConfigs, ToolBarContainer, ToolBarDragStateCallback, ToolBarDragOffsetCallback, ToolBarStateCallback, ToolBarDockCallback, } from '@kit.ArkUI';
+import { ToolBarState, DockArea, DockCornerMode, ToolBarSafeAreaMode, HandednessAdaptationMode, ToolBarFloatingOptions, ToolBarFloatingConfigs, ToolBarMinimizeOptions, ToolBarMinimizeConfigs, ToolBarController, ToolBarInitialParams, ToolBarParams, ToolBarConfigs, ToolBarCallbacks, ToolBarDockOffsetOptions, ToolBarSafeAreaOptions, ToolBarContainerOptions, ToolBarContainerConfigs, ToolBarHideMode, ToolBarHideController, ToolBarScrollController, ToolBarContainer, ToolBarDragStateCallback, ToolBarDragOffsetCallback, ToolBarStateCallback, ToolBarDockCallback, } from '@kit.ArkUI';
 ```
 
 ## advancedToolBarModifier
@@ -95,6 +95,26 @@ Floating behavior configuration of the toolbar. Default value: the respective de
 **Atomic service API:** This API can be used in atomic services since API version 26.1.0.
 
 <!--Device-ToolBarParams-floatingConfigs?: ToolBarFloatingConfigs--><!--Device-ToolBarParams-floatingConfigs?: ToolBarFloatingConfigs-End-->
+
+**System capability:** SystemCapability.ArkUI.ArkUI.Full
+
+## hideController
+
+```TypeScript
+hideController?: ToolBarHideController
+```
+
+Controller used to show or hide the toolbar.
+
+**Type:** [ToolBarHideController](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarhidecontroller-c.md)
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
+
+<!--Device-ToolBarParams-hideController?: ToolBarHideController--><!--Device-ToolBarParams-hideController?: ToolBarHideController-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 

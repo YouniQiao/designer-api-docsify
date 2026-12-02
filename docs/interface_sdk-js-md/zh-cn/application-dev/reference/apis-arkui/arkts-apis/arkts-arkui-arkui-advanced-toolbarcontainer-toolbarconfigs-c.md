@@ -17,7 +17,7 @@ export class ToolBarConfigs
 ## 导入模块
 
 ```TypeScript
-import { ToolBarState, DockArea, DockCornerMode, ToolBarSafeAreaMode, HandednessAdaptationMode, ToolBarFloatingOptions, ToolBarFloatingConfigs, ToolBarMinimizeOptions, ToolBarMinimizeConfigs, ToolBarController, ToolBarInitialParams, ToolBarParams, ToolBarConfigs, ToolBarCallbacks, ToolBarDockOffsetOptions, ToolBarSafeAreaOptions, ToolBarContainerOptions, ToolBarContainerConfigs, ToolBarContainer, ToolBarDragStateCallback, ToolBarDragOffsetCallback, ToolBarStateCallback, ToolBarDockCallback, } from '@kit.ArkUI';
+import { ToolBarState, DockArea, DockCornerMode, ToolBarSafeAreaMode, HandednessAdaptationMode, ToolBarFloatingOptions, ToolBarFloatingConfigs, ToolBarMinimizeOptions, ToolBarMinimizeConfigs, ToolBarController, ToolBarInitialParams, ToolBarParams, ToolBarConfigs, ToolBarCallbacks, ToolBarDockOffsetOptions, ToolBarSafeAreaOptions, ToolBarContainerOptions, ToolBarContainerConfigs, ToolBarHideMode, ToolBarHideController, ToolBarScrollController, ToolBarContainer, ToolBarDragStateCallback, ToolBarDragOffsetCallback, ToolBarStateCallback, ToolBarDockCallback, } from '@kit.ArkUI';
 ```
 
 ## constructor
@@ -127,6 +127,26 @@ floatingConfigs?: ToolBarFloatingConfigs
 **原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
 
 <!--Device-ToolBarConfigs-floatingConfigs?: ToolBarFloatingConfigs--><!--Device-ToolBarConfigs-floatingConfigs?: ToolBarFloatingConfigs-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+## hideController
+
+```TypeScript
+hideController?: ToolBarHideController
+```
+
+用于控制工具栏显隐的控制器。
+
+**类型：** [ToolBarHideController](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarhidecontroller-c.md)
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-ToolBarConfigs-hideController?: ToolBarHideController--><!--Device-ToolBarConfigs-hideController?: ToolBarHideController-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 

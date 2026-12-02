@@ -45,6 +45,6 @@ export function reportModelUsage(modelName: string): Promise<void>
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
-| 37001001 | Internal service error. |
-| 37002001 | Model not found. |
-| 37002002 | Model not installed. |
+| [37001001](../errorcode-modelManager.md#37001001-内部服务错误) | Internal service error. |
+| [37002001](../errorcode-modelManager.md#37002001-模型不存在) | Model not found. |
+| [37002002](../errorcode-modelManager.md#37002002-模型未安装) | Model not installed. |

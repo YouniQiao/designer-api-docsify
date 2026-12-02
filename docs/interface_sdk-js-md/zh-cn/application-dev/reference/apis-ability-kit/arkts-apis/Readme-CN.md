@@ -690,10 +690,12 @@
   - [WindowStageCallbackFn](arkts-ability-windowstagecallbackfn-t.md)
 - [@ohos.app.ability.kioskManager（Kiosk模式管理）](arkts-ability-app-ability-kioskmanager.md)
   - [enterKioskMode](arkts-ability-kioskmanager-enterkioskmode-f.md)
+  - [enterKioskModeWithExitPolicy](arkts-ability-kioskmanager-enterkioskmodewithexitpolicy-f.md)
   - [exitKioskMode](arkts-ability-kioskmanager-exitkioskmode-f.md)
   <!--Del-->
   - [getKioskStatus（系统接口）](arkts-ability-kioskmanager-getkioskstatus-f-sys.md)<!--DelEnd-->
   - [KioskStatus](arkts-ability-kioskmanager-kioskstatus-t.md)
+  - [KioskExitPolicy](arkts-ability-kioskmanager-kioskexitpolicy-e.md)
 - [@ohos.app.ability.launchServiceManager](arkts-ability-app-ability-launchservicemanager.md)
   - [connectService](arkts-ability-launchservicemanager-connectservice-f.md)
   - [disconnectService](arkts-ability-launchservicemanager-disconnectservice-f.md)
@@ -1734,13 +1736,13 @@
     - [Want](arkts-ability-want-i.md)
 - app<!--arkts-abilitykit-app-->
   - [appVersionInfo（AppVersionInfo）](arkts-ability-appversioninfo.md)
-    - [AppVersionInfo](arkts-ability-appversioninfo-depr-i.md)
+    - [AppVersionInfo](arkts-ability-appversioninfo-depr-appversioninfo-i.md)
   - [context（FA模型的上下文基类）](arkts-ability-context.md)
-    - [Context](arkts-ability-context-depr-i.md)
-    - [PermissionOptions](arkts-ability-context-permissionoptions-depr-i.md)
-    - [PermissionRequestResult](arkts-ability-context-permissionrequestresult-depr-i.md)
+    - [Context](arkts-ability-context-depr-context-i.md)
+    - [PermissionOptions](arkts-ability-context-depr-permissionoptions-i.md)
+    - [PermissionRequestResult](arkts-ability-context-depr-permissionrequestresult-i.md)
   - [processInfo](arkts-ability-processinfo.md)
-    - [ProcessInfo](arkts-ability-processinfo-depr-i.md)
+    - [ProcessInfo](arkts-ability-processinfo-depr-processinfo-i.md)
 - application<!--arkts-abilitykit-application-->
   - [AbilityDelegator（AbilityDelegator）](arkts-ability-abilitydelegator.md)
     - [AbilityDelegator](arkts-ability-abilitydelegator-i.md)
@@ -2044,49 +2046,49 @@
     - [ProcessRunningInfo](arkts-ability-processrunninginfo-i.md)
 - bundle<!--arkts-abilitykit-bundle-->
   - [abilityInfo（AbilityInfo）](arkts-ability-abilityinfo.md)
-    - [AbilityInfo](arkts-ability-abilityinfo-depr-i.md)
+    - [AbilityInfo](arkts-ability-abilityinfo-depr-abilityinfo-i.md)
   - [applicationInfo（ApplicationInfo）](arkts-ability-applicationinfo.md)
-    - [ApplicationInfo](arkts-ability-applicationinfo-depr-i.md)
+    - [ApplicationInfo](arkts-ability-applicationinfo-depr-applicationinfo-i.md)
   - [bundleInfo（BundleInfo）](arkts-ability-bundleinfo.md)
-    - [BundleInfo](arkts-ability-bundleinfo-depr-i.md)
-    - [ReqPermissionDetail](arkts-ability-bundleinfo-reqpermissiondetail-depr-i.md)
-    - [UsedScene](arkts-ability-bundleinfo-usedscene-depr-i.md)
+    - [BundleInfo](arkts-ability-bundleinfo-depr-bundleinfo-i.md)
+    - [ReqPermissionDetail](arkts-ability-bundleinfo-depr-reqpermissiondetail-i.md)
+    - [UsedScene](arkts-ability-bundleinfo-depr-usedscene-i.md)
   <!--Del-->
   - [bundleInstaller（BundleInstaller）](arkts-ability-bundleinstaller.md)<!--DelEnd-->
     <!--Del-->
-    - [BundleInstaller（系统接口）](arkts-ability-bundleinstaller-depr-i-sys.md)<!--DelEnd-->
+    - [BundleInstaller（系统接口）](arkts-ability-bundleinstaller-depr-bundleinstaller-i-sys.md)<!--DelEnd-->
     <!--Del-->
-    - [InstallParam（系统接口）](arkts-ability-bundleinstaller-installparam-depr-i-sys.md)<!--DelEnd-->
+    - [InstallParam（系统接口）](arkts-ability-bundleinstaller-depr-installparam-i-sys.md)<!--DelEnd-->
     <!--Del-->
-    - [InstallStatus（系统接口）](arkts-ability-bundleinstaller-installstatus-depr-i-sys.md)<!--DelEnd-->
+    - [InstallStatus（系统接口）](arkts-ability-bundleinstaller-depr-installstatus-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [bundleStatusCallback（BundleStatusCallback）](arkts-ability-bundlestatuscallback.md)<!--DelEnd-->
     <!--Del-->
-    - [BundleStatusCallback（系统接口）](arkts-ability-bundlestatuscallback-depr-i-sys.md)<!--DelEnd-->
+    - [BundleStatusCallback（系统接口）](arkts-ability-bundlestatuscallback-depr-bundlestatuscallback-i-sys.md)<!--DelEnd-->
   - [customizeData（CustomizeData）](arkts-ability-customizedata.md)
-    - [CustomizeData](arkts-ability-customizedata-depr-i.md)
+    - [CustomizeData](arkts-ability-customizedata-depr-customizedata-i.md)
   - [elementName（ElementName）](arkts-ability-elementname.md)
-    - [ElementName](arkts-ability-elementname-depr-i.md)
+    - [ElementName](arkts-ability-elementname-depr-elementname-i.md)
   - [hapModuleInfo（HapModuleInfo）](arkts-ability-hapmoduleinfo.md)
-    - [HapModuleInfo](arkts-ability-hapmoduleinfo-depr-i.md)
+    - [HapModuleInfo](arkts-ability-hapmoduleinfo-depr-hapmoduleinfo-i.md)
   <!--Del-->
   - [launcherAbilityInfo（LauncherAbilityInfo）](arkts-ability-launcherabilityinfo.md)<!--DelEnd-->
     <!--Del-->
-    - [LauncherAbilityInfo（系统接口）](arkts-ability-launcherabilityinfo-depr-i-sys.md)<!--DelEnd-->
+    - [LauncherAbilityInfo（系统接口）](arkts-ability-launcherabilityinfo-depr-launcherabilityinfo-i-sys.md)<!--DelEnd-->
   - [moduleInfo（ModuleInfo）](arkts-ability-moduleinfo.md)
-    - [ModuleInfo](arkts-ability-moduleinfo-depr-i.md)
+    - [ModuleInfo](arkts-ability-moduleinfo-depr-moduleinfo-i.md)
   <!--Del-->
   - [PermissionDef（PermissionDef）](arkts-ability-permissiondef.md)<!--DelEnd-->
     <!--Del-->
-    - [PermissionDef（系统接口）](arkts-ability-permissiondef-depr-i-sys.md)<!--DelEnd-->
+    - [PermissionDef（系统接口）](arkts-ability-permissiondef-depr-permissiondef-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [remoteAbilityInfo（RemoteAbilityInfo）](arkts-ability-remoteabilityinfo.md)<!--DelEnd-->
     <!--Del-->
-    - [RemoteAbilityInfo（系统接口）](arkts-ability-remoteabilityinfo-depr-i-sys.md)<!--DelEnd-->
+    - [RemoteAbilityInfo（系统接口）](arkts-ability-remoteabilityinfo-depr-remoteabilityinfo-i-sys.md)<!--DelEnd-->
   - [shortcutInfo（ShortcutInfo）](arkts-ability-shortcutinfo.md)
-    - [ShortcutInfo](arkts-ability-shortcutinfo-depr-i.md)
+    - [ShortcutInfo](arkts-ability-shortcutinfo-depr-shortcutinfo-i.md)
     <!--Del-->
-    - [ShortcutWant（系统接口）](arkts-ability-shortcutinfo-shortcutwant-depr-i-sys.md)<!--DelEnd-->
+    - [ShortcutWant（系统接口）](arkts-ability-shortcutinfo-depr-shortcutwant-i-sys.md)<!--DelEnd-->
 - bundleManager<!--arkts-abilitykit-bundlemanager-->
   - [AbilityInfo（AbilityInfo）](arkts-ability-abilityinfo.md)
     - [AbilityInfo](arkts-ability-abilityinfo-i.md)

@@ -86,6 +86,7 @@ import { applicationManager } from '@kit.MDMKit';
 | [removeFreezeExemptedApps](arkts-mdm-applicationmanager-removefreezeexemptedapps-f.md#removefreezeexemptedapps-1) | 为指定用户删除后台防冻结应用名单。删除后，应用可以被系统冻结。执行删除策略时，若参数列表中包含未安装应用，删除操作仍能成功执行；已安装的应用将被删除，未安装的应用不影响删除操作。 |
 | [removeHideLauncherIcon](arkts-mdm-applicationmanager-removehidelaunchericon-f.md#removehidelaunchericon-1) | 取消隐藏桌面应用图标名单。 |
 | [removeKeepAliveApps](arkts-mdm-applicationmanager-removekeepaliveapps-f.md#removekeepaliveapps-1) | 移除保活应用名单中的指定应用。 |
+| [removeNotification](arkts-mdm-applicationmanager-removenotification-f.md#removenotification-1) | 删除通知。仅超级设备管理员应用可调用，且只删除管控通道允许删除的通知。 |
 | [removeOptimizationBatteryExclusionApps](arkts-mdm-applicationmanager-removeoptimizationbatteryexclusionapps-f.md#removeoptimizationbatteryexclusionapps-1) | 将应用从电池优化排除列表中移除。使用异步回调返回结果。 |
 | [removeUserNonStopApps](arkts-mdm-applicationmanager-removeusernonstopapps-f.md#removeusernonstopapps-1) | 为指定用户删除不可关停应用名单。删除后，用户可以在设备上正常关停该应用。执行删除策略时，若参数列表中包含未安装应用，删除操作仍能成功执行；已安装的应用将被删除，未安装的应用不影响删除操作。 |
 | [requestExemptionResource](arkts-mdm-applicationmanager-requestexemptionresource-f.md#requestexemptionresource-1) | 为指定的应用申请备用资源豁免。申请成功后，即使设备进入待机模式，指定的应用程序也可以使用豁免的资源（如网络访问）。 |

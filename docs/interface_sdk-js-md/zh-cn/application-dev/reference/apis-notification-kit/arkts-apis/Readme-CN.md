@@ -297,6 +297,8 @@
   <!--Del-->
   - [NotificationControlFlagStatus（系统接口）](arkts-notification-notificationmanager-notificationcontrolflagstatus-e-sys.md)<!--DelEnd-->
   <!--Del-->
+  - [NotificationType（系统接口）](arkts-notification-notificationmanager-notificationtype-e-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [PriorityEnableStatus（系统接口）](arkts-notification-notificationmanager-priorityenablestatus-e-sys.md)<!--DelEnd-->
   - [PriorityNotificationType](arkts-notification-notificationmanager-prioritynotificationtype-e.md)
   <!--Del-->

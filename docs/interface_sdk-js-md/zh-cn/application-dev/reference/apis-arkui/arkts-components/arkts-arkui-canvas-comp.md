@@ -134,3 +134,91 @@ Canvas(params: CanvasParams)
 | [DrawingCanvas](arkts-arkui-canvas-comp-drawingcanvas-t.md) | 可用于向DrawingRenderingContext上绘制内容的画布对象。 |
 | [FrameNode](arkts-arkui-canvas-comp-framenode-t.md) | 为Canvas导入FrameNode类型对象。 |
 | [ImageSmoothingQuality](arkts-arkui-canvas-comp-imagesmoothingquality-t.md) | 定义图片平滑度类型。取值类型为下表类型中的并集。 |
+
+## 示例
+
+使用drawImage绘制图像，通过getImageData接口获取ImageData对象，再使用putImageData接口将图像数据绘制到Canvas上。
+
+```TypeScript
+// xxx.ets
+@Entry
+@Component
+struct Translate {
+  private settings: RenderingContextSettings = new RenderingContextSettings(true);
+  private context: CanvasRenderingContext2D = new CanvasRenderingContext2D(this.settings);
+  // "common/images/1234.png"需要替换为开发者所需的图像资源文件
+  private img: ImageBitmap = new ImageBitmap("common/images/1234.png");
+
+  build() {
+    Flex({ direction: FlexDirection.Column, alignItems: ItemAlign.Center, justifyContent: FlexAlign.Center }) {
+      Canvas(this.context)
+        .width('100%')
+        .height('100%')
+        .backgroundColor('#ffff00')
+        .onReady(() => {
+          this.context.drawImage(this.img, 0, 0, 130, 130)
+          let imageData = this.context.getImageData(50, 50, 130, 130)
+          this.context.putImageData(imageData, 150, 150)
+        })
+    }
+    .width('100%')
+    .height('100%')
+  }
+}
+```
+
+通过createPattern创建CanvasPattern对象，在onReady回调和按钮点击时分别设置matrix参数，并调用setTransform方法进行矩阵变换。
+
+> 说明：
+> 
+> 此示例的资源不在src > main > resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption > resOptions > copyCodeResource > enable设置为true，详见resOptions中[copyCodeResource](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-profile#section754823013348)相关介绍。
+
+```TypeScript
+// xxx.ets
+@Entry
+@Component
+struct CanvasPatternPage {
+  private settings: RenderingContextSettings = new RenderingContextSettings(true);
+  private context: CanvasRenderingContext2D = new CanvasRenderingContext2D(this.settings);
+  private matrix: Matrix2D = new Matrix2D();
+  // "common/pattern.jpg"需要替换为开发者所需的图像资源文件
+  private img: ImageBitmap = new ImageBitmap('common/pattern.jpg');
+  private pattern: CanvasPattern | null = null;
+
+  build() {
+      Column() {
+        Button('Click to set transform')
+          .onClick(() => {
+            this.matrix.scaleY = 1
+            this.matrix.scaleX = 1
+            this.matrix.translateX = 50
+            this.matrix.translateY = 200
+            if (this.pattern) {
+              this.pattern.setTransform(this.matrix)
+            }
+            this.context.fillRect(0, 0, 480, 720)
+          })
+          .width('45%')
+          .margin('5px')
+        Canvas(this.context)
+          .width('100%')
+          .height('80%')
+          .backgroundColor('#FFFFFF')
+          .onReady(() => {
+            this.pattern = this.context.createPattern(this.img, 'no-repeat')
+            this.matrix.scaleY = 0.5
+            this.matrix.scaleX = 0.5
+            this.matrix.translateX = 50
+            this.matrix.translateY = 50
+            if (this.pattern) {
+              this.context.fillStyle = this.pattern
+              this.pattern.setTransform(this.matrix)
+            }
+            this.context.fillRect(0, 0, 480, 720)
+          })
+      }
+      .width('100%')
+      .height('100%')
+  }
+}
+```

@@ -327,41 +327,17 @@ Set whether to support scrolling by dragging with the left mouse button pressed.
 fadingEdge(enabled: Optional<boolean>, options?: FadingEdgeOptions): T
 ```
 
-Sets whether to enable the edge fading effect and the length of the fading edge.
+Sets whether to enable the edge fade effect and the edge fade length.
 
 > **NOTE:** 
 > 
-> **fadingEdge** is implemented by setting the [overlay](arkts-arkui-common-comp-commonmethod-c.md#overlay) attribute and the
-> [blendMode](arkts-arkui-common-comp-commonmethod-c.md#blendmode-1) attribute (with the parameter
-> values **BlendMode.SRC_OVER** and **BlendApplyType.OFFSCREEN**). When **fadingEdge** takes effect, it overrides
-> the **.overlay()** and **.blendMode()** attributes of the original component, and causes the APIs that require
-> screen capture of the current component and its child components to fail to capture the correct image. The APIs
-> that require screen capture include [blur](arkts-arkui-common-comp-commonmethod-c.md#blur-1),
-> [linearGradientBlur](arkts-arkui-common-comp-commonmethod-c.md#lineargradientblur-1),
-> [brightness](arkts-arkui-common-comp-commonmethod-c.md#brightness-1), [visualEffect](arkts-arkui-common-comp-commonmethod-c.md#visualeffect),
-> [grayscale](arkts-arkui-common-comp-commonmethod-c.md#grayscale-1), [saturate](arkts-arkui-common-comp-commonmethod-c.md#saturate-1),
-> [contrast](arkts-arkui-common-comp-commonmethod-c.md#contrast-1),
-> [invert](arkts-arkui-common-comp-commonmethod-c.md#invert-1),
-> [sepia](arkts-arkui-common-comp-commonmethod-c.md#sepia-1),
-> [hueRotate](arkts-arkui-common-comp-commonmethod-c.md#huerotate-1),
-> [colorBlend](arkts-arkui-common-comp-commonmethod-c.md#colorblend-1),
-> [lightUpEffect](arkts-arkui-common-comp-commonmethod-c.md#lightupeffect-1),
-> [pixelStretchEffect](arkts-arkui-common-comp-commonmethod-c.md#pixelstretcheffect-1),
-> [blendMode](arkts-arkui-common-comp-commonmethod-c.md#blendmode-1), and
-> [backgroundBrightness](arkts-arkui-common-comp-commonmethod-c.md#backgroundbrightness-1).
+> - fadingEdge is implemented by setting the [overlay](arkts-arkui-common-comp-commonmethod-c.md#overlay) and [blendMode](arkts-arkui-common-comp-commonmethod-c.md#blendmode-1) attributes (the parameter values are BlendMode.SRC_OVER and BlendApplyType.OFFSCREEN). When fadingEdge takes effect, the .overlay() and .blendMode() attributes of the original component are overwritten. As a result, the interfaces of the current component and its subcomponents that require screenshots cannot be captured correctly. The following interfaces require screen capture: [blur](arkts-arkui-common-comp-commonmethod-c.md#blur-1),[linearGradientBlur](arkts-arkui-common-comp-commonmethod-c.md#lineargradientblur-1),[brightness](arkts-arkui-common-comp-commonmethod-c.md#brightness-1), [visualEffect](arkts-arkui-common-comp-commonmethod-c.md#visualeffect),[grayscale](arkts-arkui-common-comp-commonmethod-c.md#grayscale-1), [saturate](arkts-arkui-common-comp-commonmethod-c.md#saturate-1),[contrast](arkts-arkui-common-comp-commonmethod-c.md#contrast-1), and [invert](arkts-arkui-common-comp-commonmethod-c.md#invert-1),[sepia](arkts-arkui-common-comp-commonmethod-c.md#sepia-1),[hueRotate](arkts-arkui-common-comp-commonmethod-c.md#huerotate-1),[colorBlend](arkts-arkui-common-comp-commonmethod-c.md#colorblend-1),[lightUpEffect](arkts-arkui-common-comp-commonmethod-c.md#lightupeffect-1),[pixelStretchEffect](arkts-arkui-common-comp-commonmethod-c.md#pixelstretcheffect-1),[blendMode](arkts-arkui-common-comp-commonmethod-c.md#blendmode-1),[backgroundBrightness](arkts-arkui-common-comp-commonmethod-c.md#backgroundbrightness-1).
 > 
-> When **fadingEdge** takes effect, it is recommended not to set the [background](arkts-arkui-common-comp-commonmethod-c.md#background)
-> related attributes on the component on which the **fadingEdge** attribute is set, because doing so affects the
-> fading display effect.
+> - When fadingEdge takes effect, you are advised not to set the [background](arkts-arkui-common-comp-commonmethod-c.md#background)attributes on the component where the fadingEdge attribute is set. Otherwise, the faded display effect will be affected.
 > 
-> When **fadingEdge** takes effect, it is recommended not to set the
-> [systemMaterial](arkts-arkui-common-comp-commonmethod-c.md#systemmaterial) related attributes on the component on which the
-> **fadingEdge** attribute is set or on its child components, because doing so affects the display effect of the
-> system material and causes the material effect to be inconsistent with the expected effect.
+> - When fadingEdge takes effect, you are advised not to set [systemMaterial](arkts-arkui-common-comp-commonmethod-c.md#systemmaterial)attributes on the component whose fadingEdge attribute is set and its subcomponents. Otherwise, the display effect of system materials will be affected, and the material effect will be inconsistent with the expected effect.
 > 
-> When **fadingEdge** takes effect, the component on which the **fadingEdge** attribute is set is clipped to the
-> boundary. Setting the [clip](arkts-arkui-common-comp-commonmethod-c.md#clip-1) attribute to **false** on this component
-> does not take effect.
+> - When fadingEdge is in effect, the component that sets the fadingEdge attribute will crop to the boundary, so setting the [clip](arkts-arkui-common-comp-commonmethod-c.md#clip-1) property to false or setting the show parameter of the cachedCount property to true is not recommended.
 
 **Since:** 14
 

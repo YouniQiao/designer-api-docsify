@@ -107,6 +107,7 @@ List(options?: ListOptions)
 | --- | --- |
 | [OnListScrollIndexCallback](arkts-arkui-list-comp-onlistscrollindexcallback-t.md) | List组件可见区域item变化事件的回调类型。 |
 | [OnScrollVisibleContentChangeCallback](arkts-arkui-list-comp-onscrollvisiblecontentchangecallback-t.md) | 有子组件划入或划出List显示区域时触发。 |
+| [PlaceholderProvider](arkts-arkui-list-comp-placeholderprovider-t.md) | 列表项占位信息的提供函数。 |
 
 ### 枚举
 

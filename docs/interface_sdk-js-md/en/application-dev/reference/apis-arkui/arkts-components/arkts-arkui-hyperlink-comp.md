@@ -38,3 +38,32 @@ Defines the constructor of Hyperlink.
 | content | string &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) | No | Text displayed for the hyperlink in the **Hyperlink** component. <br>Default value: **''**. If this parameter is not set and the component has no child components, the **address** parameter value is displayed by default. <br>**NOTE:** <br>If the component has child components, the hyperlink text is not displayed. |
 
 ## Summary
+
+## Examples
+
+This example shows how to create hyperlinks with both images and text that can be clicked to navigate to a specified URL.
+
+```TypeScript
+@Entry
+@Component
+struct HyperlinkExample {
+  build() {
+    Column() {
+      Column() {
+        Hyperlink('https://example.com/') {
+          // Replace $r('app.media.bg') with the image resource file you use.
+          Image($r('app.media.bg'))
+            .width(200)
+            .height(100)
+        }
+      }
+
+      Column() {
+        Hyperlink('https://example.com/', 'Go to the developer website') {
+        }
+        .color(Color.Blue)
+      }
+    }.width('100%').height('100%').justifyContent(FlexAlign.Center)
+  }
+}
+```

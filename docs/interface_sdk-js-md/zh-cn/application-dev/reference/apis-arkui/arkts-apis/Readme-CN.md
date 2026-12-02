@@ -141,7 +141,7 @@
   - [OperateCheckV2Options](arkts-arkui-arkui-advanced-composelistitemv2-operatecheckv2options-i.md)
   - [OperateIconV2Options](arkts-arkui-arkui-advanced-composelistitemv2-operateiconv2options-i.md)
   - [OperateItemV2Options](arkts-arkui-arkui-advanced-composelistitemv2-operateitemv2options-i.md)
-  - [OnActionCallback](arkts-arkui-onactioncallback-t.md)
+  - [OnActionCallback](arkts-arkui-composelistitemv2-onactioncallback-t.md)
   - [OnChangeCallback](arkts-arkui-onchangecallback-t.md)
   - [IconTypeV2](arkts-arkui-arkui-advanced-composelistitemv2-icontypev2-e.md)
 - [@ohos.arkui.advanced.ComposeTitleBar](arkts-arkui-arkui-advanced-composetitlebar.md)
@@ -151,7 +151,7 @@
   - [ComposeTitleBarV2MenuItem](arkts-arkui-arkui-advanced-composetitlebarv2-composetitlebarv2menuitem-c.md)
   - [ComposeTitleBarV2](arkts-arkui-arkui-advanced-composetitlebarv2-composetitlebarv2-s.md)
   - [ComposeTitleBarV2MenuItemParams](arkts-arkui-arkui-advanced-composetitlebarv2-composetitlebarv2menuitemparams-i.md)
-  - [OnActionCallback](arkts-arkui-onactioncallback-t.md)
+  - [OnActionCallback](arkts-arkui-composetitlebarv2-onactioncallback-t.md)
 - [@ohos.arkui.advanced.Counter（Counter组件用于精确调节数值，支持列表型、紧凑型、数值内联型和日期内联型四种样式，适用于购物数量调节、参数设置、日期选择等场）](arkts-arkui-arkui-advanced-counter.md)
   - [CommonOptions](arkts-arkui-arkui-advanced-counter-commonoptions-c.md)
   - [CounterOptions](arkts-arkui-arkui-advanced-counter-counteroptions-c.md)
@@ -227,7 +227,7 @@
   - [EditableTitleV2Options](arkts-arkui-arkui-advanced-editabletitlebarv2-editabletitlev2options-i.md)
   - [EditableTitleBarItemV2](arkts-arkui-editabletitlebaritemv2-t.md)
   - [EditableTitleBarItemV2Options](arkts-arkui-editabletitlebaritemv2options-t.md)
-  - [OnActionCallback](arkts-arkui-onactioncallback-t.md)
+  - [OnActionCallback](arkts-arkui-editabletitlebarv2-onactioncallback-t.md)
   - [EditableLeftIconTypeV2](arkts-arkui-arkui-advanced-editabletitlebarv2-editablelefticontypev2-e.md)
 - [@ohos.arkui.advanced.ExceptionPrompt](arkts-arkui-arkui-advanced-exceptionprompt.md)
   - [ExceptionPrompt](arkts-arkui-arkui-advanced-exceptionprompt-exceptionprompt-s.md)
@@ -390,7 +390,9 @@
   - [ToolBarContainerConfigs](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarcontainerconfigs-c.md)
   - [ToolBarController](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarcontroller-c.md)
   - [ToolBarFloatingConfigs](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarfloatingconfigs-c.md)
+  - [ToolBarHideController](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarhidecontroller-c.md)
   - [ToolBarMinimizeConfigs](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarminimizeconfigs-c.md)
+  - [ToolBarScrollController](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarscrollcontroller-c.md)
   - [ToolBarContainer](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarcontainer-s.md)
   - [ToolBarContainerOptions](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarcontaineroptions-i.md)
   - [ToolBarDockOffsetOptions](arkts-arkui-arkui-advanced-toolbarcontainer-toolbardockoffsetoptions-i.md)
@@ -406,6 +408,7 @@
   - [DockArea](arkts-arkui-arkui-advanced-toolbarcontainer-dockarea-e.md)
   - [DockCornerMode](arkts-arkui-arkui-advanced-toolbarcontainer-dockcornermode-e.md)
   - [HandednessAdaptationMode](arkts-arkui-arkui-advanced-toolbarcontainer-handednessadaptationmode-e.md)
+  - [ToolBarHideMode](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarhidemode-e.md)
   - [ToolBarSafeAreaMode](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarsafeareamode-e.md)
   - [ToolBarState](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarstate-e.md)
 - [@ohos.arkui.advanced.ToolBarV2](arkts-arkui-arkui-advanced-toolbarv2.md)
@@ -416,6 +419,7 @@
   - [ToolBarV2ItemImage](arkts-arkui-arkui-advanced-toolbarv2-toolbarv2itemimage-c.md)
   - [ToolBarV2ItemText](arkts-arkui-arkui-advanced-toolbarv2-toolbarv2itemtext-c.md)
   - [ToolBarV2Modifier](arkts-arkui-arkui-advanced-toolbarv2-toolbarv2modifier-c.md)
+  - [ToolBarV2ResizeConfigs](arkts-arkui-arkui-advanced-toolbarv2-toolbarv2resizeconfigs-c.md)
   - [ToolBarV2StyleConfigs](arkts-arkui-arkui-advanced-toolbarv2-toolbarv2styleconfigs-c.md)
   <!--Del-->
   - [ToolBarV2StyleConfigs（系统接口）](arkts-arkui-arkui-advanced-toolbarv2-toolbarv2styleconfigs-c-sys.md)<!--DelEnd-->
@@ -430,6 +434,7 @@
   - [ToolBarV2ItemTextOptions](arkts-arkui-arkui-advanced-toolbarv2-toolbarv2itemtextoptions-i.md)
   - [ToolBarV2OverflowMenuStyle](arkts-arkui-arkui-advanced-toolbarv2-toolbarv2overflowmenustyle-i.md)
   - [ToolBarV2PaddingOptions](arkts-arkui-arkui-advanced-toolbarv2-toolbarv2paddingoptions-i.md)
+  - [ToolBarV2ResizeOptions](arkts-arkui-arkui-advanced-toolbarv2-toolbarv2resizeoptions-i.md)
   - [ToolBarV2StyleOptions](arkts-arkui-arkui-advanced-toolbarv2-toolbarv2styleoptions-i.md)
   <!--Del-->
   - [ToolBarV2StyleOptions（系统接口）](arkts-arkui-arkui-advanced-toolbarv2-toolbarv2styleoptions-i-sys.md)<!--DelEnd-->
@@ -442,6 +447,7 @@
   - [ToolBarV2ItemState](arkts-arkui-arkui-advanced-toolbarv2-toolbarv2itemstate-e.md)
   <!--Del-->
   - [ToolBarV2MaterialStyle（系统接口）](arkts-arkui-arkui-advanced-toolbarv2-toolbarv2materialstyle-e-sys.md)<!--DelEnd-->
+  - [ToolBarV2ResizeMode](arkts-arkui-arkui-advanced-toolbarv2-toolbarv2resizemode-e.md)
 - [@ohos.arkui.advanced.TreeView](arkts-arkui-arkui-advanced-treeview.md)
   - [TreeController](arkts-arkui-arkui-advanced-treeview-treecontroller-c.md)
   - [TreeListener](arkts-arkui-arkui-advanced-treeview-treelistener-c.md)
@@ -634,6 +640,10 @@
   - [ActionType（系统接口）](arkts-arkui-performancemonitor-actiontype-e-sys.md)<!--DelEnd-->
   <!--Del-->
   - [SourceType（系统接口）](arkts-arkui-performancemonitor-sourcetype-e-sys.md)<!--DelEnd-->
+- [@ohos.arkui.placeholderRegister](arkts-arkui-arkui-placeholderregister.md)
+  - [PlaceholderRegister](arkts-arkui-arkui-placeholderregister-placeholderregister-c.md)
+  - [PlaceholderOptions](arkts-arkui-arkui-placeholderregister-placeholderoptions-i.md)
+  - [PlaceholderProvider](arkts-arkui-placeholderprovider-t.md)
 - [@ohos.arkui.Prefetcher（内容预取）](arkts-arkui-arkui-prefetcher.md)
   - [BasicPrefetcher](arkts-arkui-arkui-prefetcher-basicprefetcher-c.md)
   - [IDataSourcePrefetching](arkts-arkui-arkui-prefetcher-idatasourceprefetching-i.md)
@@ -1469,7 +1479,7 @@
   - [CustomDialogControllerOptions](arkts-arkui-customdialogcontrolleroptions-i.md)
   <!--Del-->
   - [CustomDialogControllerOptions（系统接口）](arkts-arkui-customdialogcontrolleroptions-i-sys.md)<!--DelEnd-->
-  - [DismissDialogAction](arkts-arkui-dismissdialogaction-i.md)
+  - [DismissDialogAction](arkts-arkui-customdialog-comp-dismissdialogaction-i.md)
   - [PromptActionCommonState](arkts-arkui-promptactioncommonstate-t.md)
 - [enums（枚举值）](arkts-arkui-enums.md)
   - [Nullable](arkts-arkui-nullable-t.md)
@@ -1845,7 +1855,7 @@
   - [ActionSheetOptions](arkts-arkui-actionsheetoptions-i.md)
   <!--Del-->
   - [ActionSheetOptions（系统接口）](arkts-arkui-actionsheetoptions-i-sys.md)<!--DelEnd-->
-  - [DismissDialogAction](arkts-arkui-dismissdialogaction-i.md)
+  - [DismissDialogAction](arkts-arkui-actionsheet-comp-dismissdialogaction-i.md)
   - [SheetInfo](arkts-arkui-sheetinfo-i.md)
   - [ImmersiveMode](arkts-arkui-immersivemode-t.md)
   - [LevelMode](arkts-arkui-levelmode-t.md)
@@ -1859,7 +1869,7 @@
   - [AlertDialogParamWithButtons](arkts-arkui-alertdialogparamwithbuttons-i.md)
   - [AlertDialogParamWithConfirm](arkts-arkui-alertdialogparamwithconfirm-i.md)
   - [AlertDialogParamWithOptions](arkts-arkui-alertdialogparamwithoptions-i.md)
-  - [DismissDialogAction](arkts-arkui-dismissdialogaction-i.md)
+  - [DismissDialogAction](arkts-arkui-alertdialog-comp-dismissdialogaction-i.md)
   - [TextStyle](arkts-arkui-textstyle-i.md)
   - [LevelOrder](arkts-arkui-levelorder-t.md)
   - [DialogAlignment](arkts-arkui-dialogalignment-e.md)

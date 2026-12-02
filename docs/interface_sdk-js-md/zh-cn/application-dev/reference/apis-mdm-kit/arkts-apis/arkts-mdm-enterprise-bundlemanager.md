@@ -41,6 +41,7 @@ import { bundleManager } from '@kit.MDMKit';
 | [getInstalledBundleList](arkts-mdm-bundlemanager-getinstalledbundlelist-f.md#getinstalledbundlelist-2) | 根据给定的bundleInfoGetFlag获取设备指定用户下已安装应用列表。使用Promise异步回调。 |
 | [getInstalledBundleStorageStats](arkts-mdm-bundlemanager-getinstalledbundlestoragestats-f.md#getinstalledbundlestoragestats-1) | 获取设备指定用户下已安装应用的存储占用信息。使用Promise异步回调。 |
 | [install](arkts-mdm-bundlemanager-install-f.md#install-3) | 安装指定路径下的应用包。使用Promise异步回调。 |
+| [installExistedApp](arkts-mdm-bundlemanager-installexistedapp-f.md#installexistedapp-1) | 为指定用户安装已存在的应用。 |
 | [installForResult](arkts-mdm-bundlemanager-installforresult-f.md#installforresult-1) | 安装指定路径下的应用包，并返回安装结果。使用Promise异步回调。 |
 | [installMarketApps](arkts-mdm-bundlemanager-installmarketapps-f.md#installmarketapps-1) | 下载并安装应用市场应用。 |
 | [removeAllowedInstallBundlesSync](arkts-mdm-bundlemanager-removeallowedinstallbundlessync-f.md#removeallowedinstallbundlessync-1) | 在应用程序包安装允许名单中移除应用，在允许名单存在的情况下，不在应用程序包安装允许名单中的应用不允许在当前/指定用户下安装。 |

@@ -82,3 +82,85 @@ Provides route information so that clicking the **NavRouter** component redirect
 | Name | Description |
 | --- | --- |
 | [NavRouteMode](arkts-arkui-navrouter-comp-navroutemode-e.md) | Defines the routing policy. |
+
+## Examples
+
+```TypeScript
+// xxx.ets
+@Entry
+@Component
+struct NavRouterExample {
+  @State isActiveWLAN: boolean = false
+  @State isActiveBluetooth: boolean = false
+
+  build() {
+    Navigation() {
+      NavRouter() {
+        Row() {
+          Row()
+            .width(30)
+            .height(30)
+            .borderRadius(30)
+            .margin({ left: 3, right: 10 })
+            .backgroundColor(Color.Pink)
+          Text(`WLAN`)
+            .fontSize(22)
+            .fontWeight(500)
+            .textAlign(TextAlign.Center)
+        }
+        .width('90%')
+        .height(60)
+
+        NavDestination() {
+          Flex({ direction: FlexDirection.Row }) {
+            Text('No WLAN available.').fontSize(30).padding({ left: 15 })
+          }
+        }.title("WLAN")
+      }
+      .margin({ top: 10, bottom: 10 })
+      .backgroundColor(this.isActiveWLAN ? '#ccc' : '#fff')
+      .borderRadius(20)
+      .mode(NavRouteMode.PUSH_WITH_RECREATE)
+      .onStateChange((isActivated: boolean) => {
+        this.isActiveWLAN = isActivated
+      })
+
+      NavRouter() {
+        Row() {
+          Row()
+            .width(30)
+            .height(30)
+            .borderRadius(30)
+            .margin({ left: 3, right: 10 })
+            .backgroundColor(Color.Pink)
+          Text(`Bluetooth`)
+            .fontSize(22)
+            .fontWeight(500)
+            .textAlign(TextAlign.Center)
+        }
+        .width('90%')
+        .height(60)
+
+        NavDestination() {
+          Flex({ direction: FlexDirection.Row }) {
+            Text('No Bluetooth device available.').fontSize(30).padding({ left: 15 })
+          }
+        }.title("Bluetooth")
+      }
+      .margin({ top: 10, bottom: 10 })
+      .backgroundColor(this.isActiveBluetooth ? '#ccc' : '#fff')
+      .borderRadius(20)
+      .mode(NavRouteMode.REPLACE)
+      .onStateChange((isActivated: boolean) => {
+        this.isActiveBluetooth = isActivated
+      })
+    }
+    .height('100%')
+    .width('100%')
+    .title('Settings')
+    .backgroundColor("#F2F3F5")
+    .titleMode(NavigationTitleMode.Free)
+    .mode(NavigationMode.Auto)
+  }
+}
+```

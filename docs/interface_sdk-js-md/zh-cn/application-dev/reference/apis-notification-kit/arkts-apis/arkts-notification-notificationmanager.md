@@ -126,6 +126,7 @@ import { notificationManager } from '@kit.NotificationKit';
 | [getRingtoneInfoByBundle](arkts-notification-notificationmanager-getringtoneinfobybundle-f-sys.md#getringtoneinfobybundle-1) | 获取应用[自定义铃声](../../../notification/notification-glossary.md#customized-ringtone自定义铃声)信息。使用Promise异步回调。 |
 | [getSlotByBundle](arkts-notification-notificationmanager-getslotbybundle-f-sys.md#getslotbybundle-1) | 获取指定应用指定类型的[通知渠道](../../../notification/notification-glossary.md#notification-slot通知渠道)。使用Promise异步回调。 |
 | [getSlotFlagsByBundle](arkts-notification-notificationmanager-getslotflagsbybundle-f-sys.md#getslotflagsbybundle-1) | 获取指定应用的[通知渠道](../../../notification/notification-glossary.md#notification-slot通知渠道)标识位。使用Promise异步回调。 |
+| [getSlotFlagsByBundle](arkts-notification-notificationmanager-getslotflagsbybundle-f-sys.md#getslotflagsbybundle-2) | 获取指定应用中通知类型的提醒方式开关。使用Promise异步回调。 |
 | [getSlotNumByBundle](arkts-notification-notificationmanager-getslotnumbybundle-f-sys.md#getslotnumbybundle-1) | 获取指定应用的[通知渠道](../../../notification/notification-glossary.md#notification-slot通知渠道)数量。使用callback异步回调。 |
 | [getSlotNumByBundle](arkts-notification-notificationmanager-getslotnumbybundle-f-sys.md#getslotnumbybundle-2) | 获取指定应用的[通知渠道](../../../notification/notification-glossary.md#notification-slot通知渠道)数量。使用Promise异步回调。 |
 | [getSlotsByBundle](arkts-notification-notificationmanager-getslotsbybundle-f-sys.md#getslotsbybundle-1) | 获取指定应用的所有[通知渠道](../../../notification/notification-glossary.md#notification-slot通知渠道)。使用callback异步回调。 |
@@ -193,6 +194,7 @@ import { notificationManager } from '@kit.NotificationKit';
 | [setSlotByBundle](arkts-notification-notificationmanager-setslotbybundle-f-sys.md#setslotbybundle-1) | 设置指定应用的[通知渠道](../../../notification/notification-glossary.md#notification-slot通知渠道)。使用callback异步回调。 |
 | [setSlotByBundle](arkts-notification-notificationmanager-setslotbybundle-f-sys.md#setslotbybundle-2) | 设置指定应用的[通知渠道](../../../notification/notification-glossary.md#notification-slot通知渠道)。使用Promise异步回调。 |
 | [setSlotFlagsByBundle](arkts-notification-notificationmanager-setslotflagsbybundle-f-sys.md#setslotflagsbybundle-1) | 设定指定应用的[通知提醒方式](../../../notification/notification-glossary.md#notification-reminder-mode通知提醒方式)开关。使用Promise异步回调。 |
+| [setSlotFlagsByBundle](arkts-notification-notificationmanager-setslotflagsbybundle-f-sys.md#setslotflagsbybundle-2) | 设定指定应用中通知类型的提醒方式开关。使用Promise异步回调。 |
 | [setSmartReminderEnabled](arkts-notification-notificationmanager-setsmartreminderenabled-f-sys.md#setsmartreminderenabled-1) | 设置设备是否与其他设备协同智能提醒。使用Promise异步回调。 |
 | [setTargetDeviceStatus](arkts-notification-notificationmanager-settargetdevicestatus-f-sys.md#settargetdevicestatus-1) | 设置设备配对成功后的状态。当发布通知时，会根据各个设备的状态来确定当前设备的[通知提醒方式](../../../notification/notification-glossary.md#notification-reminder-mode通知提醒方式)。 |
 | [snoozeNotification](arkts-notification-notificationmanager-snoozenotification-f-sys.md#snoozenotification-1) | 设置通知稍后提醒。该通知在指定时间后再次提醒，每次设置只会提醒一次，提醒方式与该通知相同。 |
@@ -298,6 +300,7 @@ import { notificationManager } from '@kit.NotificationKit';
 | [DeviceRemindType](arkts-notification-notificationmanager-deviceremindtype-e-sys.md) | [通知提醒方式](../../../notification/notification-glossary.md#notification-reminder-mode通知提醒方式)。 |
 | [DoNotDisturbType](arkts-notification-notificationmanager-donotdisturbtype-e-sys.md) | 免打扰设置的时间类型。 |
 | [NotificationControlFlagStatus](arkts-notification-notificationmanager-notificationcontrolflagstatus-e-sys.md) | 每个bit位都可以控制通知的提示方式。当notificationControlFlags和下表中枚举值进行按位或操作，则表示关闭其提示方式。 |
+| [NotificationType](arkts-notification-notificationmanager-notificationtype-e-sys.md) | 描述通知类型。 |
 | [PriorityEnableStatus](arkts-notification-notificationmanager-priorityenablestatus-e-sys.md) | 描述应用通知的优先级开关状态。 |
 | [PriorityNotificationType](arkts-notification-notificationmanager-prioritynotificationtype-e-sys.md) | 描述通知的优先级类型。 |
 | [PriorityStrategyStatus](arkts-notification-notificationmanager-prioritystrategystatus-e-sys.md) | 描述应用通知的优先策略。 |

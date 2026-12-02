@@ -105,7 +105,7 @@ Sets the number of columns in the layout of the current **WaterFlow** component.
 
 For example, **'1fr 1fr 2fr'** indicates three columns, with the first column taking up 1/4 of the parent component's full width, the second column 1/4, and the third column 2/4.
 
-You can use **columnsTemplate('repeat(auto-fill,track-size)')** to automatically calculate the number of columns based on the specified column width **track-size**. **repeat** and **auto-fill** are keywords. The units for **track-size** can be px, vp (default), %, or a valid number. For details, see [Example 2](../../../reference/apis-arkui/arkui-ts/ts-container-waterflow.md#example-2-implementing-automatic-column-count-calculation).
+You can use **columnsTemplate('repeat(auto-fill,track-size)')** to automatically calculate the number of columns based on the specified column width **track-size**. **repeat** and **auto-fill** are keywords. The units for **track-size** can be px, vp (default), %, or a valid number. For details, see [Example 2](../../../reference/apis-arkui/arkui-ts/ts-container-waterflow.md#example-2-implementing-automatic-column-count-calculation). In a template string that is not in repeat format, each item can only be in the following formats: Number+fr, Number+px, and Number+%. Vp(for example, columnsTemplate('100vp 100vp')) is not supported. When you need to automatically calculate the number of columns based on a fixed vp size, use repeat(auto-fill, track-size).
 
 **Since:** 9
 
@@ -483,7 +483,7 @@ Sets the number of rows in the layout of the current **WaterFlow** component. If
 
 For example, **'1fr 1fr 2fr'** indicates three rows, with the first row taking up 1/4 of the parent component's full height, the second row 1/4, and the third row 2/4.
 
-You can use **rowsTemplate('repeat(auto-fill,track-size)')** to automatically calculate the number of rows based on the specified row height **track-size**. **repeat** and **auto-fill** are keywords. The units for **track-size** can be px, vp (default), %, or a valid number.
+You can use **rowsTemplate('repeat(auto-fill,track-size)')** to automatically calculate the number of rows based on the specified row height **track-size**. **repeat** and **auto-fill** are keywords. The units for **track-size** can be px, vp (default), %, or a valid number. In a template string that is not in repeat format, each item can only be in the following formats: number+fr, number+px, and number+%. Vp is not supported, for example, rowsTemplate('100vp 100vp'). When you need to automatically calculate the number of rows based on a fixed vp size, use repeat(auto-fill, track-size).
 
 **Since:** 9
 

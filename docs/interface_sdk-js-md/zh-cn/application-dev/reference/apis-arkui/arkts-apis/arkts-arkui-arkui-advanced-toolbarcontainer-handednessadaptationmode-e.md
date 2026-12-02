@@ -18,7 +18,7 @@ export enum HandednessAdaptationMode
 DEFAULT = 1
 ```
 
-工具栏适配启用默认智感握姿适配。
+工具栏启用默认智感握姿适配。
 
 **起始版本：** 26.1.0
 

@@ -59,8 +59,10 @@
   - [setEnterpriseInfo（系统接口）](arkts-mdm-adminmanager-setenterpriseinfo-f-sys.md)<!--DelEnd-->
   - [startAdminProvision](arkts-mdm-adminmanager-startadminprovision-f.md)
   - [subscribeManagedEventSync](arkts-mdm-adminmanager-subscribemanagedeventsync-f.md)
+  - [subscribeNotificationEvent](arkts-mdm-adminmanager-subscribenotificationevent-f.md)
   - [subscribeSmsEvent](arkts-mdm-adminmanager-subscribesmsevent-f.md)
   - [unsubscribeManagedEventSync](arkts-mdm-adminmanager-unsubscribemanagedeventsync-f.md)
+  - [unsubscribeNotificationEvent](arkts-mdm-adminmanager-unsubscribenotificationevent-f.md)
   - [unsubscribeSmsEvent](arkts-mdm-adminmanager-unsubscribesmsevent-f.md)
   <!--Del-->
   - [subscribeManagedEvent（系统接口）](arkts-mdm-adminmanager-subscribemanagedevent-f-sys.md)<!--DelEnd-->
@@ -123,6 +125,7 @@
   - [removeFreezeExemptedApps](arkts-mdm-applicationmanager-removefreezeexemptedapps-f.md)
   - [removeHideLauncherIcon](arkts-mdm-applicationmanager-removehidelaunchericon-f.md)
   - [removeKeepAliveApps](arkts-mdm-applicationmanager-removekeepaliveapps-f.md)
+  - [removeNotification](arkts-mdm-applicationmanager-removenotification-f.md)
   - [removeOptimizationBatteryExclusionApps](arkts-mdm-applicationmanager-removeoptimizationbatteryexclusionapps-f.md)
   - [removeUserNonStopApps](arkts-mdm-applicationmanager-removeusernonstopapps-f.md)
   - [requestExemptionResource](arkts-mdm-applicationmanager-requestexemptionresource-f.md)
@@ -187,6 +190,7 @@
   - [getInstallationAllowedAppDistributionTypes](arkts-mdm-bundlemanager-getinstallationallowedappdistributiontypes-f.md)
   - [getInstalledBundleList](arkts-mdm-bundlemanager-getinstalledbundlelist-f.md)
   - [getInstalledBundleStorageStats](arkts-mdm-bundlemanager-getinstalledbundlestoragestats-f.md)
+  - [installExistedApp](arkts-mdm-bundlemanager-installexistedapp-f.md)
   - [installForResult](arkts-mdm-bundlemanager-installforresult-f.md)
   - [installMarketApps](arkts-mdm-bundlemanager-installmarketapps-f.md)
   - [removeAllowedInstallBundlesSync](arkts-mdm-bundlemanager-removeallowedinstallbundlessync-f.md)
@@ -232,6 +236,7 @@
   - [ApplicationInstance](arkts-mdm-common-applicationinstance-i.md)
   - [ExternalStorageDeviceInfo](arkts-mdm-common-externalstoragedeviceinfo-i.md)
   - [InstallationResult](arkts-mdm-common-installationresult-i.md)
+  - [NotificationInfo](arkts-mdm-common-notificationinfo-i.md)
   - [PolicyChangedEvent](arkts-mdm-common-policychangedevent-i.md)
   - [SmsReceiveInfo](arkts-mdm-common-smsreceiveinfo-i.md)
   - [USBConfigurationInfo](arkts-mdm-common-usbconfigurationinfo-i.md)
@@ -244,6 +249,7 @@
   - [ManagedPolicy](arkts-mdm-common-managedpolicy-e.md)
   - [QueryPolicy](arkts-mdm-common-querypolicy-e.md)
   - [Result](arkts-mdm-common-result-e.md)
+  - [SlotType](arkts-mdm-common-slottype-e.md)
   - [StartupScene](arkts-mdm-common-startupscene-e.md)
 <!--Del-->
 - [@ohos.enterprise.dateTimeManager（系统时间管理）](arkts-mdm-enterprise-datetimemanager.md)<!--DelEnd-->

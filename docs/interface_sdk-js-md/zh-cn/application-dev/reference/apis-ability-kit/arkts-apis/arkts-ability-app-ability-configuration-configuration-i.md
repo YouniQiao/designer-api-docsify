@@ -146,6 +146,26 @@ fontWeightScale?: number
 
 **系统能力：** SystemCapability.Ability.AbilityBase
 
+## hasBrandColorChanged
+
+```TypeScript
+hasBrandColorChanged?: boolean
+```
+
+表示品牌色是否发生过变化。true表示品牌色曾经发生过变化，false表示品牌色未发生变化。
+
+**类型：** boolean
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-Configuration-hasBrandColorChanged?: boolean--><!--Device-Configuration-hasBrandColorChanged?: boolean-End-->
+
+**系统能力：** SystemCapability.Ability.AbilityBase
+
 ## hasPointerDevice
 
 ```TypeScript

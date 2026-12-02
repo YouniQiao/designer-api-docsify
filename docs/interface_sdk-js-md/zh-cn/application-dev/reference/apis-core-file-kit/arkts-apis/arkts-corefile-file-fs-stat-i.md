@@ -317,7 +317,7 @@ readonly atimeNs?:bigint
 readonly blocks?: number
 ```
 
-分配给文件的块数，以512字节为单位。
+该字段表示为文件分配的块数，以 512 字节为单位计数。
 
 **类型：** number
 

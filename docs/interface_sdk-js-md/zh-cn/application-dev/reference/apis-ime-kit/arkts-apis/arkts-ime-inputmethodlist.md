@@ -80,3 +80,60 @@ import { InputMethodListDialog, PatternOptions, Pattern } from '@kit.IMEKit';
 | --- | --- |
 | [Pattern](arkts-ime-inputmethodlist-pattern-i.md) | 输入法模式选项的图标资源定义，用于配置键盘模式在弹窗中的视觉表现。仅当前输入法（即系统预置输入法）可使用。 |
 | [PatternOptions](arkts-ime-inputmethodlist-patternoptions-i.md) | 输入法模式选项配置，用于定义键盘模式的切换选项。 |
+
+## 示例
+
+```TypeScript
+import { PatternOptions, InputMethodListDialog } from '@kit.IMEKit';
+
+@Entry
+// 设置组件
+@Component
+struct SettingsItem {
+  @State defaultPattern: number = 1;
+  private oneHandAction: PatternOptions = {
+    defaultSelected: this.defaultPattern,
+    patterns: [ // patterns中的图标需要在工程的resource中添加对应图标资源后使用
+      {
+        icon: $r('app.media.hand_icon'), // 此处为输入法模式选项的图标资源，例如单手模式图标
+        selectedIcon: $r('app.media.hand_icon_selected') // 此处为输入法模式选项的图标资源选中状态，例如单手模式选中状态的图标
+      },
+      {
+        icon: $r('app.media.hand_icon1'),
+        selectedIcon: $r('app.media.hand_icon_selected1')
+      },
+      {
+        icon: $r('app.media.hand_icon2'),
+        selectedIcon: $r('app.media.hand_icon_selected2')
+      }],
+    // 模式选项改变时的回调函数
+    action: (index: number) => {
+      console.info(`pattern is changed, current is ${index}`);
+      this.defaultPattern = index; // 更新默认选择的模式
+    }
+  };
+  // 创建自定义对话框控制器
+  private listController: CustomDialogController = new CustomDialogController({
+    builder: InputMethodListDialog({ patternOptions: this.oneHandAction }), // 构建输入法切换列表弹窗
+    customStyle: true,
+    maskColor: '#00000000'
+  });
+
+  build() {
+    Column() {
+      Flex({
+        direction: FlexDirection.Column,
+        alignItems: ItemAlign.Center, 
+        justifyContent: FlexAlign.Center 
+      }) {
+        Text('输入法切换列表').fontSize(20)
+      }
+    }
+    .width('13%')
+    .id('bindInputMethod')
+    .onClick((event?: ClickEvent) => {
+      this.listController.open();
+    })
+  }
+}
+```

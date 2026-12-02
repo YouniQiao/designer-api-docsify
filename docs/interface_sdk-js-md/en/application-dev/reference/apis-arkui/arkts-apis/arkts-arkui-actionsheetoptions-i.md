@@ -758,10 +758,10 @@ Interactive dismiss callback.
 
 **NOTE:** 
 
-1. When the user performs interactive operations such as tapping the mask to close, swiping (left/right), pressing the three-key back button, or pressing ESC on the keyboard, if this callback is registered, the dialog box will not be closed immediately. In the callback, you can obtain the operation type that blocks the dialog box closure through reason, and determine whether the dialog box can be closed based on the reason. To close the dialog box, call the **dismiss** method of [DismissDialogAction](arkts-arkui-dismissdialogaction-i.md) in the callback. The reason returned by the current component does not support the **CLOSE_BUTTON** enum value.
+1. When the user performs interactive operations such as tapping the mask to close, swiping (left/right), pressing the three-key back button, or pressing ESC on the keyboard, if this callback is registered, the dialog box will not be closed immediately. In the callback, you can obtain the operation type that blocks the dialog box closure through reason, and determine whether the dialog box can be closed based on the reason. To close the dialog box, call the **dismiss** method of [DismissDialogAction](arkts-arkui-actionsheet-comp-dismissdialogaction-i.md) in the callback. The reason returned by the current component does not support the **CLOSE_BUTTON** enum value.
 2. In the **onWillDismiss** callback, **onWillDismiss** interception cannot be performed again.
 
-**Type:** Callback&lt;[DismissDialogAction](arkts-arkui-dismissdialogaction-i.md)&gt;
+**Type:** Callback&lt;[DismissDialogAction](arkts-arkui-actionsheet-comp-dismissdialogaction-i.md)&gt;
 
 **Since:** 12
 

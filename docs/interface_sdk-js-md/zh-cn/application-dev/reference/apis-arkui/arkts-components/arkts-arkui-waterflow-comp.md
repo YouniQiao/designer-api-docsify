@@ -89,6 +89,7 @@ WaterFlow(options?: WaterFlowOptions)
 | --- | --- |
 | [GetItemMainSizeByIndex](arkts-arkui-waterflow-comp-getitemmainsizebyindex-t.md) | 根据index获取指定Item的主轴大小。 |
 | [OnWaterFlowScrollIndexCallback](arkts-arkui-waterflow-comp-onwaterflowscrollindexcallback-t.md) | WaterFlow组件可见区域item变化事件的回调类型。 |
+| [PlaceholderProvider](arkts-arkui-waterflow-comp-placeholderprovider-t.md) | 瀑布流子组件占位信息的提供函数。 |
 
 ### 枚举
 

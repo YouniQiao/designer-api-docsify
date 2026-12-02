@@ -40,8 +40,9 @@ function getTaskInfo(taskId: number): Promise<TaskInfo>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
+| [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | 9710001 | Memory operation failed. |
 | 9710002 | Parcel operation failed. |
 | 9710003 | Background loader service operation failed. |
 | 9710004 | Parameter error. |
+| 9710006 | Background load prohibited. |

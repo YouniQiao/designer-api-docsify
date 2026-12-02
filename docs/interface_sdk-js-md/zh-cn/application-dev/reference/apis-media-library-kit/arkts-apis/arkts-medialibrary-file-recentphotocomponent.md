@@ -49,3 +49,71 @@ import { RecentPhotoComponent, RecentPhotoCheckResultCallback, RecentPhotoInfo, 
 | 名称 | 说明 |
 | --- | --- |
 | [PhotoSource](arkts-medialibrary-file-recentphotocomponent-photosource-e.md) | 枚举，图片或者视频数据的来源类型。 |
+
+## 示例
+
+```TypeScript
+// xxx.ets
+// 从API version 23开始，推荐使用统一导入方式，从'@kit.MediaLibraryKit'导入所需模块。
+// 在API version 23之前的版本中，需要使用分别导入方式。
+// import { RecentPhotoComponent, RecentPhotoOptions, PhotoSource, RecentPhotoInfo, RecentPhotoCheckResultCallback, RecentPhotoClickCallback, RecentPhotoCheckInfoCallback } from '@ohos.file.RecentPhotoComponent';
+// import { BaseItemInfo } from '@ohos.file.PhotoPickerComponent';
+// import { photoAccessHelper } from '@ohos.file.photoAccessHelper';
+import {
+  photoAccessHelper,
+  RecentPhotoComponent, 
+  RecentPhotoOptions, 
+  PhotoSource, 
+  RecentPhotoInfo, 
+  RecentPhotoCheckResultCallback, 
+  RecentPhotoClickCallback, 
+  RecentPhotoCheckInfoCallback,
+  BaseItemInfo
+} from '@kit.MediaLibraryKit';
+
+@Entry
+@Component
+struct PickerDemo {
+  private recentPhotoOptions: RecentPhotoOptions = new RecentPhotoOptions();
+  private recentPhotoCheckResultCallback: RecentPhotoCheckResultCallback = (recentPhotoExists: boolean) => this.onRecentPhotoCheckResult(recentPhotoExists);
+  private recentPhotoClickCallback: RecentPhotoClickCallback = (recentPhotoInfo: BaseItemInfo): boolean => this.onRecentPhotoClick(recentPhotoInfo);
+  private recentPhotoCheckInfoCallback: RecentPhotoCheckInfoCallback = (recentPhotoExists: boolean, info: RecentPhotoInfo) => this.onRecentPhotoCheckInfo(recentPhotoExists, info);
+
+  aboutToAppear() {
+    this.recentPhotoOptions.MIMEType = photoAccessHelper.PhotoViewMIMETypes.IMAGE_VIDEO_TYPE;
+    this.recentPhotoOptions.period = 30;
+    this.recentPhotoOptions.photoSource = PhotoSource.ALL;
+  }
+
+  private onRecentPhotoCheckResult(recentPhotoExists: boolean): void {
+    // 存在符合条件的照片或视频。
+    if (recentPhotoExists) {
+      console.info('The photo exists.');
+    }
+  }
+
+  private onRecentPhotoClick(recentPhotoInfo: BaseItemInfo): boolean {
+    // 照片或视频返回。
+    if (recentPhotoInfo) {
+      console.info('The photo uri is ' + recentPhotoInfo.uri);
+      return true;
+    }
+    return true;
+  }
+
+  private onRecentPhotoCheckInfo(recentPhotoExists: boolean, info: RecentPhotoInfo): void {
+    // 是否存在符合条件的照片或视频，若存在则可以拿到该照片或视频的相关信息。
+  }
+
+  build() {
+    Stack() {
+      RecentPhotoComponent({
+        recentPhotoOptions: this.recentPhotoOptions,
+        onRecentPhotoCheckResult: this.recentPhotoCheckResultCallback,
+        onRecentPhotoClick: this.recentPhotoClickCallback,
+        onRecentPhotoCheckInfo: this.recentPhotoCheckInfoCallback,
+      }).height('100%').width('100%')
+    }
+  }
+}
+```

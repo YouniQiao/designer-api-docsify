@@ -55,13 +55,13 @@ export function downloadModel(modelInfo: ModelInfo): Promise<void>
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
-| 37001001 | Internal service error. |
-| 37001002 | Model processing failed. |
-| 37002003 | Model not supported. |
-| 37002004 | No new version available. |
-| 37003001 | Operation not allowed in current state. |
-| 37003002 | Download task not found. |
-| 37003003 | WLAN auto download disabled. |
-| 37003004 | Network unavailable. |
-| 37003005 | Insufficient disk space. |
-| 37003006 | WLAN unavailable. |
+| [37001001](../errorcode-modelManager.md#37001001-内部服务错误) | Internal service error. |
+| [37001002](../errorcode-modelManager.md#37001002-模型处理失败) | Model processing failed. |
+| [37002003](../errorcode-modelManager.md#37002003-模型不支持) | Model not supported. |
+| [37002004](../errorcode-modelManager.md#37002004-无可用新版本) | No new version available. |
+| [37003001](../errorcode-modelManager.md#37003001-当前模型状态不允许操作) | Operation not allowed in current state. |
+| [37003002](../errorcode-modelManager.md#37003002-下载任务不存在) | Download task not found. |
+| [37003003](../errorcode-modelManager.md#37003003-wlan自动下载关闭) | WLAN auto download disabled. |
+| [37003004](../errorcode-modelManager.md#37003004-网络不可用) | Network unavailable. |
+| [37003005](../errorcode-modelManager.md#37003005-磁盘空间不足) | Insufficient disk space. |
+| [37003006](../errorcode-modelManager.md#37003006-wlan不可用) | WLAN unavailable. |

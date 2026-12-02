@@ -1081,6 +1081,28 @@ export default class EnterpriseAdminAbility extends EnterpriseAdminExtensionAbil
 }
 ```
 
+## onNotificationReceived
+
+```TypeScript
+onNotificationReceived(notificationInfo: common.NotificationInfo): void
+```
+
+Callback for the notification received event. This callback is triggered when a notification is published, and is triggered again each time a live view notification is updated. You should subscribe to this event through the [adminManager.subscribeNotificationEvent](arkts-mdm-adminmanager-subscribenotificationevent-f.md) API.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-EnterpriseAdminExtensionAbility-onNotificationReceived(notificationInfo: common.NotificationInfo): void--><!--Device-EnterpriseAdminExtensionAbility-onNotificationReceived(notificationInfo: common.NotificationInfo): void-End-->
+
+**System capability:** SystemCapability.Customization.EnterpriseDeviceManager
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| notificationInfo | [common.NotificationInfo](arkts-mdm-common-notificationinfo-i.md) | Yes | Notification information, including the hash code, the bundle name, the clone index, the name of the application that publishes this notification and the notification type. |
+
 ## onPasswordFailed
 
 ```TypeScript

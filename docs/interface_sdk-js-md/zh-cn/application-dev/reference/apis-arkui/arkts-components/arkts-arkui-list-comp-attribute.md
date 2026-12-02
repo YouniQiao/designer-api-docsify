@@ -1109,6 +1109,37 @@ scrollBar(value: BarState)
 | --- | --- | --- | --- |
 | value | [BarState](../arkts-apis/arkts-arkui-barstate-e.md) | 是 | 滚动条状态。<br>默认值：API version 9及以下版本默认值为BarState.Off，API version 10及以上版本的默认值为BarState.Auto。 |
 
+## scrollPlaceholder
+
+```TypeScript
+scrollPlaceholder(provider?: PlaceholderProvider)
+```
+
+设置List组件的滚动占位提供者。当框架预测在剩余帧预算内创建下一个列表项会导致超帧时，先为该项显示占位组件，真实列表项在UI线程分帧创建，以减少快速滚动时的丢帧。
+
+占位提供者在UI线程滚动过程中同步调用，须为纯计算，入参为即将创建的列表项索引。返回的占位信息中，id为通过getPlaceholderRegister().register注册的占位模板ID，size为占位的建议尺寸。
+
+<br>**说明：** </br>
+1. 未设置此属性时，关闭滚动占位，List保持既有行为，并且不会影响syncLoad的行为。
+2. 占位模板须为全局、无参、只读静态渲染的@Builder({ isPlaceholder: true })函数。
+3. 真实列表项创建完成后，在[ListItem](arkts-arkui-listitem-comp.md)的正常布局约束下重新布局并替换占位，同时保持滚动锚点。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-ListAttribute-scrollPlaceholder(provider?: PlaceholderProvider): ListAttribute--><!--Device-ListAttribute-scrollPlaceholder(provider?: PlaceholderProvider): ListAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| provider | [PlaceholderProvider](arkts-arkui-list-comp-placeholderprovider-t.md) | 否 | 列表项的占位提供者。返回undefined表示该列表项不需要占位；返回的id为空、未注册时，使用系统默认占位，且滚动不中断。 |
+
 ## scrollSnapAlign
 
 ```TypeScript

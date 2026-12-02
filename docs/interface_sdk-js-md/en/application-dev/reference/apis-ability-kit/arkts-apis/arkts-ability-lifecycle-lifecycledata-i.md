@@ -250,7 +250,7 @@ Called to carry `AbilityInfo` to this ability after the ability is initialized.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| info | [AbilityInfo](arkts-ability-abilityinfo-depr-i.md) | Yes | Indicates the `AbilityInfo` object containing information about this ability. |
+| info | [AbilityInfo](arkts-ability-abilityinfo-depr-abilityinfo-i.md) | Yes | Indicates the `AbilityInfo` object containing information about this ability. |
 
 ## openFile
 

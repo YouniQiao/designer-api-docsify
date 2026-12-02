@@ -134,3 +134,91 @@ Creates a **Canvas** component that does not cache commands using **CanvasParams
 | [DrawingCanvas](arkts-arkui-canvas-comp-drawingcanvas-t.md) | Defines a canvas object for drawing content on the **XComponent** component. |
 | [FrameNode](arkts-arkui-canvas-comp-framenode-t.md) | Import the frame node type object for Canvas. |
 | [ImageSmoothingQuality](arkts-arkui-canvas-comp-imagesmoothingquality-t.md) | Sets the image smoothness attribute. |
+
+## Examples
+
+Draw an image using drawImage, obtain an ImageData object through the getImageData API, and then draw the image data onto the canvas using the putImageData API.
+
+```TypeScript
+// xxx.ets
+@Entry
+@Component
+struct Translate {
+  private settings: RenderingContextSettings = new RenderingContextSettings(true);
+  private context: CanvasRenderingContext2D = new CanvasRenderingContext2D(this.settings);
+  // Replace "common/images/1234.png" with the image resource file you use.
+  private img: ImageBitmap = new ImageBitmap("common/images/1234.png");
+
+  build() {
+    Flex({ direction: FlexDirection.Column, alignItems: ItemAlign.Center, justifyContent: FlexAlign.Center }) {
+      Canvas(this.context)
+        .width('100%')
+        .height('100%')
+        .backgroundColor('#ffff00')
+        .onReady(() => {
+          this.context.drawImage(this.img, 0, 0, 130, 130)
+          let imageData = this.context.getImageData(50, 50, 130, 130)
+          this.context.putImageData(imageData, 150, 150)
+        })
+    }
+    .width('100%')
+    .height('100%')
+  }
+}
+```
+
+Create a CanvasPattern object via createPattern, set the matrix parameter in the onReady callback and on button click respectively, and call the setTransform method to apply the matrix transformation.
+
+> NOTE
+> 
+> The resources used in this example are not located in the src > main > resource directory. Starting from DevEco Studio 6.0.0 Beta2, the resources that are located outside the resources directory are not packaged by default when a project or module is created. To package these resources, go to buildOption > resOptions > copyCodeResource in the module's build-profile.json5 file, and set enable to true. For details, see the description of [copyCodeResource](https://developer.huawei.com/consumer/en/doc/harmonyos-guides/ide-hvigor-build-profile#section754823013348) in resOptions.
+
+```TypeScript
+// xxx.ets
+@Entry
+@Component
+struct CanvasPatternPage {
+  private settings: RenderingContextSettings = new RenderingContextSettings(true);
+  private context: CanvasRenderingContext2D = new CanvasRenderingContext2D(this.settings);
+  private matrix: Matrix2D = new Matrix2D();
+  // Replace "common/pattern.jpg" with the image resource file you use.
+  private img: ImageBitmap = new ImageBitmap('common/pattern.jpg');
+  private pattern: CanvasPattern | null = null;
+
+  build() {
+      Column() {
+        Button('Click to set transform')
+          .onClick(() => {
+            this.matrix.scaleY = 1
+            this.matrix.scaleX = 1
+            this.matrix.translateX = 50
+            this.matrix.translateY = 200
+            if (this.pattern) {
+              this.pattern.setTransform(this.matrix)
+            }
+            this.context.fillRect(0, 0, 480, 720)
+          })
+          .width('45%')
+          .margin('5px')
+        Canvas(this.context)
+          .width('100%')
+          .height('80%')
+          .backgroundColor('#FFFFFF')
+          .onReady(() => {
+            this.pattern = this.context.createPattern(this.img, 'no-repeat')
+            this.matrix.scaleY = 0.5
+            this.matrix.scaleX = 0.5
+            this.matrix.translateX = 50
+            this.matrix.translateY = 50
+            if (this.pattern) {
+              this.context.fillStyle = this.pattern
+              this.pattern.setTransform(this.matrix)
+            }
+            this.context.fillRect(0, 0, 480, 720)
+          })
+      }
+      .width('100%')
+      .height('100%')
+  }
+}
+```
