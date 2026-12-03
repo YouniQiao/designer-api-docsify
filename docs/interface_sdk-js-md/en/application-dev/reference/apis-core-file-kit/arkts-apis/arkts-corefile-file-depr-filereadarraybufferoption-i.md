@@ -28,6 +28,8 @@ complete?: () => void
 
 Callback invoked when the API call is complete.
 
+**Type:** () =&gt; void
+
 **Since:** 3
 
 **Deprecated since:** 10
@@ -44,6 +46,8 @@ fail?: (data: string, code: number) => void
 
 Callback invoked when the API call fails. **data** indicates the error information. **code** indicates the returned error code: **202**: invalid parameter **300**: I/O error **301**: file or directory not found
 
+**Type:** (data: string, code: number) =&gt; void
+
 **Since:** 3
 
 **Deprecated since:** 10
@@ -51,35 +55,6 @@ Callback invoked when the API call fails. **data** indicates the error informati
 <!--Device-FileReadArrayBufferOption-fail?: (data: string, code: number) => void--><!--Device-FileReadArrayBufferOption-fail?: (data: string, code: number) => void-End-->
 
 **System capability:** SystemCapability.FileManagement.File.FileIO.Lite
-
-**Parameters:**
-
-| Name | Type | Mandatory | Description |
-| --- | --- | --- | --- |
-| data | string | Yes |  |
-| code | number | Yes |  |
-
-## success
-
-```TypeScript
-success?: (data: FileReadArrayBufferResponse) => void
-```
-
-Callback invoked when the API call is successful. **data** is [FileReadArrayBufferResponse](arkts-corefile-file-depr-filereadarraybufferresponse-i.md).
-
-**Since:** 3
-
-**Deprecated since:** 10
-
-<!--Device-FileReadArrayBufferOption-success?: (data: FileReadArrayBufferResponse) => void--><!--Device-FileReadArrayBufferOption-success?: (data: FileReadArrayBufferResponse) => void-End-->
-
-**System capability:** SystemCapability.FileManagement.File.FileIO.Lite
-
-**Parameters:**
-
-| Name | Type | Mandatory | Description |
-| --- | --- | --- | --- |
-| data | [FileReadArrayBufferResponse](arkts-corefile-file-depr-filereadarraybufferresponse-i.md) | Yes |  |
 
 ## length
 
@@ -114,6 +89,24 @@ Position where the reading starts, in bytes. The default value is the start posi
 **Deprecated since:** 10
 
 <!--Device-FileReadArrayBufferOption-position?: number--><!--Device-FileReadArrayBufferOption-position?: number-End-->
+
+**System capability:** SystemCapability.FileManagement.File.FileIO.Lite
+
+## success
+
+```TypeScript
+success?: (data: FileReadArrayBufferResponse) => void
+```
+
+Callback invoked when the API call is successful. **data** is [FileReadArrayBufferResponse](arkts-corefile-file-depr-filereadarraybufferresponse-i.md).
+
+**Type:** (data: FileReadArrayBufferResponse) =&gt; void
+
+**Since:** 3
+
+**Deprecated since:** 10
+
+<!--Device-FileReadArrayBufferOption-success?: (data: FileReadArrayBufferResponse) => void--><!--Device-FileReadArrayBufferOption-success?: (data: FileReadArrayBufferResponse) => void-End-->
 
 **System capability:** SystemCapability.FileManagement.File.FileIO.Lite
 

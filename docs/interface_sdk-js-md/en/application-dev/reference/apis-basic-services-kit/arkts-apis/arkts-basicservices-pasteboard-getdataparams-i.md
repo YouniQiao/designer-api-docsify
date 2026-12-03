@@ -18,22 +18,6 @@ Obtains parameters when an application uses the file copy capability provided by
 import { pasteboard } from '@kit.BasicServicesKit';
 ```
 
-## progressListener
-
-```TypeScript
-progressListener?: ProgressListener
-```
-
-Listener for progress data changes, which is used to obtain the pasting progress. This parameter is valid only when **progressIndicator** is set to **NONE**. When **progressIndicator** is set to **DEFAULT**, this parameter is invalid. By default, this parameter is left empty (the progress is not listened to).
-
-**Since:** 15
-
-**Atomic service API:** This API can be used in atomic services since API version 15.
-
-<!--Device-GetDataParams-progressListener?: ProgressListener--><!--Device-GetDataParams-progressListener?: ProgressListener-End-->
-
-**System capability:** SystemCapability.MiscServices.Pasteboard
-
 ## destUri
 
 ```TypeScript
@@ -89,6 +73,26 @@ Progress indicator options. You can use the default progress indicator as requir
 **Atomic service API:** This API can be used in atomic services since API version 15.
 
 <!--Device-GetDataParams-progressIndicator: ProgressIndicator--><!--Device-GetDataParams-progressIndicator: ProgressIndicator-End-->
+
+**System capability:** SystemCapability.MiscServices.Pasteboard
+
+## progressListener
+
+```TypeScript
+progressListener?: ProgressListener
+```
+
+Listener for progress data changes, which is used to obtain the pasting progress. This parameter is valid only when **progressIndicator** is set to **NONE**. When **progressIndicator** is set to **DEFAULT**, this parameter is invalid. By default, this parameter is left empty (the progress is not listened to).
+
+**Type:** [ProgressListener](arkts-basicservices-pasteboard-progresslistener-t.md)
+
+**Default:** -
+
+**Since:** 15
+
+**Atomic service API:** This API can be used in atomic services since API version 15.
+
+<!--Device-GetDataParams-progressListener?: ProgressListener--><!--Device-GetDataParams-progressListener?: ProgressListener-End-->
 
 **System capability:** SystemCapability.MiscServices.Pasteboard
 

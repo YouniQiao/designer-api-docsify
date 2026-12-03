@@ -64,22 +64,6 @@ This API can only be called from [MouseEvent](arkts-arkui-common-comp-mouseevent
 | --- | --- |
 | Array&lt;[MouseHistoricalPoint](arkts-arkui-common-comp-mousehistoricalpoint-i.md)&gt; | Array of all historical point information for the current frame. |
 
-## stopPropagation
-
-```TypeScript
-stopPropagation: () => void
-```
-
-Disables [event bubbling](../../../ui/arkts-interaction-basic-principles.md#event-bubbling) propagation.
-
-**Since:** 8
-
-**Atomic service API:** This API can be used in atomic services since API version 11.
-
-<!--Device-MouseEvent-stopPropagation: () => void--><!--Device-MouseEvent-stopPropagation: () => void-End-->
-
-**System capability:** SystemCapability.ArkUI.ArkUI.Full
-
 ## action
 
 ```TypeScript
@@ -301,6 +285,24 @@ Before API version 26.0.0, the return value of **rawDeltaY** was not the origina
 **Atomic service API:** This API can be used in atomic services since API version 15.
 
 <!--Device-MouseEvent-rawDeltaY?: number--><!--Device-MouseEvent-rawDeltaY?: number-End-->
+
+**System capability:** SystemCapability.ArkUI.ArkUI.Full
+
+## stopPropagation
+
+```TypeScript
+stopPropagation: () => void
+```
+
+Disables [event bubbling](../../../ui/arkts-interaction-basic-principles.md#event-bubbling) propagation.
+
+**Type:** () =&gt; void
+
+**Since:** 8
+
+**Atomic service API:** This API can be used in atomic services since API version 11.
+
+<!--Device-MouseEvent-stopPropagation: () => void--><!--Device-MouseEvent-stopPropagation: () => void-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 

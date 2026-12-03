@@ -82,7 +82,7 @@ Creates a **CanvasRenderingContext2D** object, allowing for initial configuratio
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | settings | [RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md) | No | Settings of the **CanvasRenderingContext2D** object. Pass this parameter when advanced configurations such as anti-aliasing need to be enabled. If not passed, the default configuration (anti-aliasing disabled) is used. For details, see [RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md). <br>If abnormal values **undefined** and **null** are passed in, the default value of [RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md) is used. |
-| unit | LengthMetricsUnit | No | Unit mode of the **CanvasRenderingContext2D** object. The configuration cannot be changed after being set. **DEFAULT**: default vp unit, suitable for most scenarios. **PX**: pixel unit, suitable for scenarios requiring precise pixel control. <br>If abnormal values **undefined**, **NaN**, and **Infinity** are passed in, the default value is used. <br>Default value: **DEFAULT** |
+| unit | [LengthMetricsUnit](../arkts-apis/arkts-arkui-graphics-lengthmetricsunit-e.md) | No | Unit mode of the **CanvasRenderingContext2D** object. The configuration cannot be changed after being set. **DEFAULT**: default vp unit, suitable for most scenarios. **PX**: pixel unit, suitable for scenarios requiring precise pixel control. <br>If abnormal values **undefined**, **NaN**, and **Infinity** are passed in, the default value is used. <br>Default value: **DEFAULT** |
 
 **Examples**
 
@@ -220,7 +220,7 @@ Unsubscribes from the event when a **CanvasRenderingContext2D** object is bound 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | type | 'onAttach' | Yes | Event type for unsubscribing from the binding event between **CanvasRenderingContext2D** and the **Canvas** component. The value is fixed as **'onAttach'**.<br>Abnormal values such as **undefined** or **null** are treated as invalid. |
-| callback | Callback&lt;void&gt; | No | If empty, cancels all callbacks subscribed for the binding event between **CanvasRenderingContext2D** and the **Canvas** component.<br>If not empty, cancels the callback subscribed for the binding event.<br>Abnormal values such as **undefined** or **null** are treated as invalid. |
+| callback | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;void&gt; | No | If empty, cancels all callbacks subscribed for the binding event between **CanvasRenderingContext2D** and the **Canvas** component.<br>If not empty, cancels the callback subscribed for the binding event.<br>Abnormal values such as **undefined** or **null** are treated as invalid. |
 
 **Error codes:**
 
@@ -251,7 +251,7 @@ Unsubscribes from the event when a **CanvasRenderingContext2D** object is unboun
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | type | 'onDetach' | Yes | Event type for unsubscribing from the **CanvasRenderingContext2D** detach event. It is fixed as **'onDetach'**.<br>Abnormal values such as **undefined** or **null** are treated as invalid values. |
-| callback | Callback&lt;void&gt; | No | If this parameter is empty, all callbacks subscribed for the **CanvasRenderingContext2D** detach event are unsubscribed.<br>If this parameter is not empty, the specific callback for the detach event is unsubscribed.<br>Abnormal values such as **undefined** or **null** are treated as invalid values. |
+| callback | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;void&gt; | No | If this parameter is empty, all callbacks subscribed for the **CanvasRenderingContext2D** detach event are unsubscribed.<br>If this parameter is not empty, the specific callback for the detach event is unsubscribed.<br>Abnormal values such as **undefined** or **null** are treated as invalid values. |
 
 **Error codes:**
 
@@ -391,7 +391,7 @@ Subscribes to the event when a **CanvasRenderingContext2D** object is bound to a
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | type | 'onAttach' | Yes | Event type for subscribing to the binding event between **CanvasRenderingContext2D** and the **Canvas** component. Fixed as **'onAttach'**.<br> Abnormal values such as **undefined** or **null** are treated as invalid values. |
-| callback | Callback&lt;void&gt; | Yes | Callback invoked when **CanvasRenderingContext2D** is bound to the **Canvas** component.<br>Abnormal values such as **undefined** or **null** are treated as invalid values. |
+| callback | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;void&gt; | Yes | Callback invoked when **CanvasRenderingContext2D** is bound to the **Canvas** component.<br>Abnormal values such as **undefined** or **null** are treated as invalid values. |
 
 **Error codes:**
 
@@ -430,7 +430,7 @@ Subscribes to the event when a **CanvasRenderingContext2D** object is unbound fr
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | type | 'onDetach' | Yes | Event type for subscribing to the event of the **CanvasRenderingContext2D** being detached from the **Canvas** component. The value is fixed as **'onDetach'**.<br>Abnormal values **undefined** and **null** are treated as invalid values. |
-| callback | Callback&lt;void&gt; | Yes | Callback invoked when the **CanvasRenderingContext2D** is detached from the **Canvas** component.<br>Abnormal values **undefined** and **null** are treated as invalid values. |
+| callback | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;void&gt; | Yes | Callback invoked when the **CanvasRenderingContext2D** is detached from the **Canvas** component.<br>Abnormal values **undefined** and **null** are treated as invalid values. |
 
 **Error codes:**
 

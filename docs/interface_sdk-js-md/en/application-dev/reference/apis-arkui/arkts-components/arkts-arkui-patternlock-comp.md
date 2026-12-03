@@ -38,6 +38,7 @@ Creates a pattern lock component.
 
 | Name | Description |
 | --- | --- |
+| [PatternLockAttribute](arkts-arkui-patternlock-comp-attribute.md#patternlockattribute) | In addition to the [universal attributes](arkts-arkui-common-comp-commonmethod-c.md), the following attributes are supported. |
 | [PatternLockController](arkts-arkui-patternlock-comp-patternlockcontroller-c.md) | Controller of the **PatternLock** component, used to reset the component state and set the pattern password state. |
 
 ### Interfaces

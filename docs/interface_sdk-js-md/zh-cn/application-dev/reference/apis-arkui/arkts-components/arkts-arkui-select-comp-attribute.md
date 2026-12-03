@@ -353,7 +353,7 @@ menuAlign(alignType: MenuAlignType, offset?: Offset)
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | alignType | [MenuAlignType](arkts-arkui-select-comp-menualigntype-e.md) | 是 | 对齐方式类型。<br>默认值：MenuAlignType.START |
-| offset | Offset | 否 | 按照对齐类型对齐后，下拉菜单相对下拉按钮的偏移量。dx控制水平方向偏移，dy控制垂直方向偏移。<br> 默认值：{dx: 0, dy: 0} |
+| offset | [Offset](../arkts-apis/arkts-arkui-componentutils-offset-i.md) | 否 | 按照对齐类型对齐后，下拉菜单相对下拉按钮的偏移量。dx控制水平方向偏移，dy控制垂直方向偏移。<br> 默认值：{dx: 0, dy: 0} |
 
 ## menuAlign
 
@@ -378,7 +378,7 @@ menuAlign(alignType: Optional<MenuAlignType>, offset?: Offset)
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | alignType | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[MenuAlignType](arkts-arkui-select-comp-menualigntype-e.md)&gt; | 是 | 对齐方式类型。<br>当alignType的值为undefined时，默认值：MenuAlignType.START |
-| offset | Offset | 否 | 按照对齐类型对齐后，下拉菜单相对下拉按钮的偏移量。<br> 默认值：{dx: 0, dy: 0} |
+| offset | [Offset](../arkts-apis/arkts-arkui-componentutils-offset-i.md) | 否 | 按照对齐类型对齐后，下拉菜单相对下拉按钮的偏移量。<br> 默认值：{dx: 0, dy: 0} |
 
 ## menuBackgroundBlurStyle
 
@@ -658,7 +658,7 @@ minKeyboardAvoidDistance(distance: Optional<LengthMetrics>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| distance | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;LengthMetrics&gt; | 是 | 设置下拉菜单避让软键盘的最小距离。设置为负数、undefined时，按照8vp处理。 |
+| distance | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md)&gt; | 是 | 设置下拉菜单避让软键盘的最小距离。设置为负数、undefined时，按照8vp处理。 |
 
 ## onSelect
 
@@ -1022,6 +1022,7 @@ selected(value: number | Resource)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| value | number | 是 | 下拉菜单初始选项的索引，索引值从0开始。<br>**适用版本：** 8 - 10 |
 | value | number &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) | 是 | 下拉菜单初始选项的索引，索引值从0开始。<br>**适用版本：** 11 |
 
 ## selected
@@ -1374,6 +1375,7 @@ value(value: ResourceStr)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| value | string | 是 | 下拉按钮本身的文本内容。<br>**说明：** 文本长度大于列宽时，文本被截断。<br>**适用版本：** 8 - 10 |
 | value | [ResourceStr](../arkts-apis/arkts-arkui-resourcestr-t.md) | 是 | 下拉按钮本身的文本内容。<br>**说明：** 文本长度大于列宽时，文本被截断。<br>**适用版本：** 11 |
 
 ## value

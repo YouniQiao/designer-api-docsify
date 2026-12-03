@@ -20,7 +20,7 @@ dismiss: Callback<void>
 
 Callback for the dialog box dismiss event. The developer calls it when the dialog box needs to be closed. If the dialog box does not need to be closed, it is not called, and the dialog box remains open.
 
-**Type:** Callback&lt;void&gt;
+**Type:** [Callback](arkts-arkui-window-callback-i.md)&lt;void&gt;
 
 **Since:** 12
 

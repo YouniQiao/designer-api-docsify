@@ -8340,6 +8340,7 @@ Executes a JavaScript script asynchronously and returns the script execution res
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| script | string | Yes | JavaScript script.<br>**Since:** 10 - 11 |
 | script | string &#124; ArrayBuffer | Yes | JavaScript script.<br>**Since:** 12 |
 
 **Return value:**
@@ -8566,6 +8567,7 @@ Executes a JavaScript script. This API uses an asynchronous callback to return t
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| script | string | Yes | JavaScript script.<br>**Since:** 10 - 11 |
 | script | string &#124; ArrayBuffer | Yes | JavaScript script.<br>**Since:** 12 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[JsMessageExt](arkts-arkweb-webview-jsmessageext-c.md)&gt; | Yes | Callback used to return the result. |
 

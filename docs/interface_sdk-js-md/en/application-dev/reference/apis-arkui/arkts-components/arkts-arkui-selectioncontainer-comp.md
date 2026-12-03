@@ -50,6 +50,7 @@ Initial configuration options of the component.
 
 | Name | Description |
 | --- | --- |
+| [SelectionContainerAttribute](arkts-arkui-selectioncontainer-comp-attribute.md#selectioncontainerattribute) | [Universal attributes](arkts-arkui-common-comp-commonmethod-c.md) are supported. |
 | [SelectionContainerController](arkts-arkui-selectioncontainer-comp-selectioncontainercontroller-c.md) | Provides the controller of the **SelectionContainer** component. |
 
 ### Interfaces

@@ -353,7 +353,7 @@ Sets the alignment between the drop-down button and the drop-down menu.
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | alignType | [MenuAlignType](arkts-arkui-select-comp-menualigntype-e.md) | Yes | Alignment type.<br>Default value: **MenuAlignType.START** |
-| offset | Offset | No | Offset of the drop-down menu relative to the drop-down button after alignment based on the alignment type.<br> Default value: **{dx: 0, dy: 0}** |
+| offset | [Offset](../arkts-apis/arkts-arkui-componentutils-offset-i.md) | No | Offset of the drop-down menu relative to the drop-down button after alignment based on the alignment type.<br> Default value: **{dx: 0, dy: 0}** |
 
 ## menuAlign
 
@@ -378,7 +378,7 @@ Sets the alignment between the drop-down button and the drop-down menu. Compared
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | alignType | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[MenuAlignType](arkts-arkui-select-comp-menualigntype-e.md)&gt; | Yes | Alignment type.<br>If **alignType** is set to **undefined**, the default value **MenuAlignType.START** is used. |
-| offset | Offset | No | Offset of the drop-down menu relative to the drop-down button after alignment based on the alignment type.<br> Default value: **{dx: 0, dy: 0}** |
+| offset | [Offset](../arkts-apis/arkts-arkui-componentutils-offset-i.md) | No | Offset of the drop-down menu relative to the drop-down button after alignment based on the alignment type.<br> Default value: **{dx: 0, dy: 0}** |
 
 ## menuBackgroundBlurStyle
 
@@ -660,7 +660,7 @@ Sets the minimum distance for the **Select** component to avoid the soft keyboar
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| distance | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;LengthMetrics&gt; | Yes | Sets the minimum distance for the drop-down menu to avoid the soft keyboard. If the value is set to a negative number or **undefined**, the value 8 vp will be used. |
+| distance | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md)&gt; | Yes | Sets the minimum distance for the drop-down menu to avoid the soft keyboard. If the value is set to a negative number or **undefined**, the value 8 vp will be used. |
 
 ## onSelect
 
@@ -1024,6 +1024,7 @@ Since API version 18, this attribute supports two-way binding through [!!](../..
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| value | number | Yes | Index of the initially selected option. The index is zero-based.<br>**Since:** 8 - 10 |
 | value | number &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) | Yes | Index of the initially selected option. The index is zero-based.<br>**Since:** 11 |
 
 ## selected
@@ -1376,6 +1377,7 @@ Since API version 18, this attribute supports two-way binding through [!!](../..
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| value | string | Yes | Text of the drop-down button.<br>Note: If the text exceeds the column width, it will be truncated.<br>**Since:** 8 - 10 |
 | value | [ResourceStr](../arkts-apis/arkts-arkui-resourcestr-t.md) | Yes | Text of the drop-down button.<br>Note: If the text exceeds the column width, it will be truncated.<br>**Since:** 11 |
 
 ## value

@@ -51,6 +51,7 @@ Creates a **Tabs** container.
 
 | Name | Description |
 | --- | --- |
+| [TabsAttribute](arkts-arkui-tabs-comp-attribute.md#tabsattribute) | In addition to the [universal attributes](arkts-arkui-common-comp-commonmethod-c.md), the following attributes are supported. |
 | [TabsController](arkts-arkui-tabs-comp-tabscontroller-c.md) | Defines the controller of the **Tabs** component, used to control the **Tabs** component to perform tab switching. A single **TabsController** cannot control multiple **Tabs** components. |
 
 ### Interfaces
@@ -100,3 +101,4 @@ Creates a **Tabs** container.
 | [TabsCacheMode](arkts-arkui-tabs-comp-tabscachemode-e.md) | Enumerates the caching modes for child components. |
 | [TabsNestedScrollMode](arkts-arkui-tabs-comp-tabsnestedscrollmode-e.md) | Enumerates the nested scrolling modes of the **Tabs** component and its parent container. |
 | [TabsSidebarDisplayStyle](arkts-arkui-tabs-comp-tabssidebardisplaystyle-e.md) | Enumerates the display styles of the tab side bar. |
+| [TabsSidebarStatus](arkts-arkui-tabs-comp-tabssidebarstatus-e.md) | Indicates the enumeration of the tabbar display status. This enumeration is used for [onSidebarStatusChange](arkts-arkui-tabs-comp-attribute.md#onsidebarstatuschange) callback to notify developers when the sidebar switches between the hidden, collapsed, and expanded states. This parameter is valid only when the tab bar is displayed as a sidebar. |

@@ -40,6 +40,7 @@ PatternLock(controller?: PatternLockController)
 
 | 名称 | 说明 |
 | --- | --- |
+| [PatternLockAttribute](arkts-arkui-patternlock-comp-attribute.md) | 除支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)外，还支持以下属性： |
 | [PatternLockController](arkts-arkui-patternlock-comp-patternlockcontroller-c.md) | PatternLock组件的控制器，用于重置组件状态和设置图案密码状态。 |
 
 ### 接口

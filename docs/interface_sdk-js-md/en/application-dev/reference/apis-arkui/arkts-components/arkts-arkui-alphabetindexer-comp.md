@@ -39,6 +39,12 @@ Creates an **AlphabetIndexer** component.
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [AlphabetIndexerAttribute](arkts-arkui-alphabetindexer-comp-attribute.md#alphabetindexerattribute) | When the [width](arkts-arkui-common-comp-commonmethod-c.md#width-1) attribute is set to **"auto"**, the width is adaptive. This means that the width will adjust according to the maximum width of the index items. |
+
 ### Interfaces
 
 | Name | Description |

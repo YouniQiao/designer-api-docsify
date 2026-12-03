@@ -32,7 +32,7 @@ function getRemoteDeviceBatteryInfo(deviceId: BluetoothAddress): Promise<Battery
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | BluetoothAddress | 是 | 表示远端设备的地址信息。BluetoothAddress中的address、addressType、rawAddressType均为必选参数。 |
+| deviceId | [BluetoothAddress](arkts-connectivity-common-bluetoothaddress-i.md) | 是 | 表示远端设备的地址信息。BluetoothAddress中的address、addressType、rawAddressType均为必选参数。 |
 
 **返回值：**
 

@@ -30,6 +30,7 @@ function on(type: 'locationChange', request: LocationRequest | ContinuousLocatio
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | 'locationChange' | 是 | 设置事件类型。type为“locationChange”，表示位置变化。 |
+| request | [LocationRequest](arkts-location-geolocationmanager-locationrequest-i.md) | 是 | 设置位置请求参数。<br>**适用版本：** 9 - 11 |
 | request | [LocationRequest](arkts-location-geolocationmanager-locationrequest-i.md) &#124; [ContinuousLocationRequest](arkts-location-geolocationmanager-continuouslocationrequest-i.md) | 是 | 设置位置请求参数。ContinuousLocationRequest为API12新增参数。<br>**适用版本：** 12 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[Location](arkts-location-geolocationmanager-location-i.md)&gt; | 是 | 回调函数，返回位置信息。 |
 

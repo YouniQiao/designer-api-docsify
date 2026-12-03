@@ -4,6 +4,12 @@ Defines WithTheme Logic Component.
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [WithThemeAttribute](arkts-arkui-withtheme-comp-attribute.md#withthemeattribute) | The [universal attributes](arkts-arkui-common-comp.md) are not supported. |
+
 ### Interfaces
 
 | Name | Description |
@@ -15,6 +21,7 @@ Defines WithTheme Logic Component.
 | Name | Description |
 | --- | --- |
 | [CustomTheme](arkts-arkui-withtheme-comp-customtheme-t.md) | Customizes the color scheme of components within the **WithTheme** scope. The specific color items are configured through the **CustomColors** interface. |
+| [WithThemeInterface](arkts-arkui-withtheme-comp-withthemeinterface-t.md) | Define the function of WithThemeInterface. |
 
 ## Examples
 

@@ -81,6 +81,12 @@ Creates a **Path** object instance, which is used to generate a closed custom sh
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [PathAttribute](arkts-arkui-path-comp-attribute.md#pathattribute) | The [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) and [universal drawing attributes](arkts-arkui-common-comp-commonmethod-c.md) are supported. |
+
 ### Interfaces
 
 | Name | Description |

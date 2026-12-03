@@ -377,6 +377,8 @@ ListItem设置[多态样式](arkts-arkui-common-comp-commonmethod-c.md)时，被
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| value | object &#124; null | 是 | Style of the divider for the list items.<br>Default value: **null**<br>**适用版本：** 7 - 8 |
+| value | {strokeWidth: Length;color?: ResourceColor;startMargin?: Length;endMargin?: Length;} &#124; null | 是 | Style of the divider for the list items.<br>Default value: **null**<br>**适用版本：** 9 - 17 |
 | value | [ListDividerOptions](arkts-arkui-list-comp-listdivideroptions-i.md) &#124; null | 是 | ListItem分割线样式。<br>默认值：null<br>**适用版本：** 18 |
 
 ## edgeEffect
@@ -715,7 +717,7 @@ onEditModeChange(callback: Callback<boolean> | undefined)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | Callback&lt;boolean&gt; &#124; undefined | 是 | 编辑模式状态变化时触发的回调。<br>true表示进入编辑模式，false表示退出编辑模式。<br>传入undefined时取消回调。 |
+| callback | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;boolean&gt; &#124; undefined | 是 | 编辑模式状态变化时触发的回调。<br>true表示进入编辑模式，false表示退出编辑模式。<br>传入undefined时取消回调。 |
 
 ## onItemDragEnter
 
@@ -817,6 +819,7 @@ onItemDragStart(event: OnItemDragStartCallback)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | 是 | Callback triggered when the dragging of a list item starts.<br> In API version 22 and earlier versions, the parameter type is **(event: ItemDragInfo, itemIndex: number) =&gt; (() =&gt; any) &#124; void**. For details about the **event** and **itemIndex** parameters, see [OnItemDragStartCallback](arkts-arkui-common-comp-onitemdragstartcallback-t.md).<br>**适用版本：** 8 - 22 |
 | event | [OnItemDragStartCallback](arkts-arkui-common-comp-onitemdragstartcallback-t.md) | 是 | List的子组件[ListItem](arkts-arkui-listitem-comp.md)拖拽开始时触发的回调。<br> API version 22及之前版本，该参数类型为(event: ItemDragInfo, itemIndex: number) =&gt; (() =&gt; any) &#124; void，其中event和itemIndex参数含义参考[OnItemDragStartCallback](arkts-arkui-common-comp-onitemdragstartcallback-t.md)。<br>**适用版本：** 23 |
 
 ## onItemDrop
@@ -965,6 +968,7 @@ onScrollFrameBegin(event: OnScrollFrameBeginCallback)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | 是 | Callback triggered when each frame scrolling starts.<br>**适用版本：** 9 - 19 |
 | event | [OnScrollFrameBeginCallback](arkts-arkui-scroll-comp-onscrollframebegincallback-t.md) | 是 | 每帧滚动开始回调函数。<br>**适用版本：** 20 |
 
 ## onScrollIndex

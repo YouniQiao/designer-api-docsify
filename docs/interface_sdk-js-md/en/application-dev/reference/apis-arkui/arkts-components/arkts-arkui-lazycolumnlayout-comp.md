@@ -21,3 +21,9 @@ Construct the lazy column layout attribute.
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
 ## Summary
+
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [LazyColumnLayoutAttribute](arkts-arkui-lazycolumnlayout-comp-attribute.md#lazycolumnlayoutattribute) | Defines the lazy column layout attribute. |

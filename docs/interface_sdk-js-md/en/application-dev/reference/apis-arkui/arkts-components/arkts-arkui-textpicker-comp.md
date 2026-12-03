@@ -46,6 +46,7 @@ Creates a text picker based on the specified data list.
 
 | Name | Description |
 | --- | --- |
+| [TextPickerAttribute](arkts-arkui-textpicker-comp-attribute.md#textpickerattribute) | In addition to the [universal attributes](arkts-arkui-common-comp-commonmethod-c.md), the following attributes are supported. |
 | [TextPickerDialog](arkts-arkui-textpicker-comp-textpickerdialog-c.md) | Creates a text picker based on the specified selection range and displays it in a dialog box. This component is applicable to scenarios where users need to select text from preset options, such as setting pages, entering data in AbilityForm, and filtering data. |
 
 ### Interfaces

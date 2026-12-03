@@ -310,6 +310,7 @@ The following table shows how different settings of **format** work out.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| value | string | Yes | Time format to display. <br>Since API version 20, the Resource type is supported.<br>**Since:** 8 - 19 |
 | value | [ResourceStr](../arkts-apis/arkts-arkui-resourcestr-t.md) | Yes | Time format to display. <br>Since API version 20, the Resource type is supported.<br>**Since:** 20 |
 
 ## onDateChange

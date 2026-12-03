@@ -76,6 +76,7 @@ Common()
 | --- | --- |
 | [BaseCustomComponent](arkts-arkui-common-comp-basecustomcomponent-c.md) | 自定义组件基类，它是从类CustomComponent迁移过来的。 |
 | [ChildrenMainSize](arkts-arkui-common-comp-childrenmainsize-c.md) | 维护List组件或ListItemGroup组件的子组件在主轴方向的大小信息，仅支持一对一绑定到List组件或ListItemGroup组件。 |
+| [CommonAttribute](arkts-arkui-common-comp-attribute.md) | IDE使用的CommonAttribute |
 | [CommonMethod](arkts-arkui-common-comp-commonmethod-c.md) | CommonMethod. |
 | [CommonShapeMethod](arkts-arkui-common-comp-commonshapemethod-c.md) | CommonShapeMethod |
 | [ContentTransitionEffect](arkts-arkui-common-comp-contenttransitioneffect-c.md) | 定义内容切换时的过渡效果。 |
@@ -99,7 +100,7 @@ Common()
 | [TouchTestInfo](arkts-arkui-common-comp-touchtestinfo-c.md) | 当前屏幕触点所在组件的坐标系、id和尺寸相关信息。 |
 | [TransitionEffect](arkts-arkui-common-comp-transitioneffect-c.md) | TransitionEffect以函数的形式指定转场效果。 |
 | [WrappedBuilder](arkts-arkui-common-comp-wrappedbuilder-c.md) | `WrappedBuilder`是`@Builder`函数的包装类，用于封装全局`@Builder`函数及其参数，实现按引用传递和动态调用。 |
-| [WritableEnvKey](arkts-arkui-common-comp-writableenvkey-c.md) | 定义可写的系统环境变量Key集合，用于通过@Env装饰器获取对应的系统环境变量。可通过[WithEnv](arkts-arkui-withenv-comp-attribute.md#withenv)中的env方法设置局部环境变量值以影响后代组件渲染，具体示例请参见[示例2（设置局部布局方向）](../../../reference/apis-arkui/arkui-ts/ts-container-with-env.md#示例2设置局部布局方向)。 |
+| [WritableEnvKey](arkts-arkui-common-comp-writableenvkey-c.md) | 定义可写的系统环境变量Key集合，用于通过@Env装饰器获取对应的系统环境变量。可通过[WithEnv](arkts-arkui-withenv-comp.md)中的env方法设置局部环境变量值以影响后代组件渲染，具体示例请参见[示例2（设置局部布局方向）](../../../reference/apis-arkui/arkui-ts/ts-container-with-env.md#示例2设置局部布局方向)。 |
 | [WritableSystemEnvKey](arkts-arkui-common-comp-writablesystemenvkey-c.md) | 定义可写的系统环境变量Key，继承自[SystemEnvKey\<T\>](arkts-arkui-common-comp-systemenvkey-c.md)。 |
 
 <!--Del-->

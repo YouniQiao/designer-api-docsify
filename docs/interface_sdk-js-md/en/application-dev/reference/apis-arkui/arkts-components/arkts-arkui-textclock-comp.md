@@ -43,6 +43,7 @@ Create TextClock component.
 
 | Name | Description |
 | --- | --- |
+| [TextClockAttribute](arkts-arkui-textclock-comp-attribute.md#textclockattribute) | In addition to the [universal attributes](arkts-arkui-common-comp.md), the following attributes are supported: |
 | [TextClockController](arkts-arkui-textclock-comp-textclockcontroller-c.md) | Implements the controller of the **TextClock** component. You can bind the controller to the component to control its start and stop. A **TextClock** component can be bound to only one controller. |
 
 ### Interfaces

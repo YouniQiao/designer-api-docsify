@@ -176,6 +176,7 @@ Image(src: PixelMap | ResourceStr | DrawableDescriptor,
 | 名称 | 说明 |
 | --- | --- |
 | [ColorContent](arkts-arkui-image-comp-colorcontent-c.md) | 指定颜色填充内容。 |
+| [ImageAttribute](arkts-arkui-image-comp-attribute.md) | Image为图片组件，常用于在应用中显示图片。Image支持加载[PixelMap](../../apis-image-kit/arkts-apis/arkts-image-image-pixelmap-i.md)、[ResourceStr](../arkts-apis/arkts-arkui-resourcestr-t.md)和[DrawableDescriptor](arkts-arkui-image-comp-drawabledescriptor-t.md)类型的数据源，支持png、jpg、jpeg、bmp、svg、webp、gif、heif和tiff类型的图片格式，不支持apng和svga格式。 |
 
 ### 接口
 

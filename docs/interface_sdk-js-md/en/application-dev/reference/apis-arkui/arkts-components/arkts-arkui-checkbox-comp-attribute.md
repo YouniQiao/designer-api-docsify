@@ -134,6 +134,7 @@ Invoked when the selected state of the check box changes.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| callback | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Callback used to return the selected state.<br>**Since:** 8 - 17 |
 | callback | [OnCheckboxChangeCallback](arkts-arkui-checkbox-comp-oncheckboxchangecallback-t.md) | Yes | Callback used to return the selected state.<br>**Since:** 18 |
 
 ## onChange

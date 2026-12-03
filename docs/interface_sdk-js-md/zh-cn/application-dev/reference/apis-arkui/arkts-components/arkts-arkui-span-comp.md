@@ -49,6 +49,7 @@ Span(value: string | Resource)
 | 名称 | 说明 |
 | --- | --- |
 | [BaseSpan](arkts-arkui-span-comp-basespan-c.md) | 定义BaseSpan基础类，包含Span的通用属性。 |
+| [SpanAttribute](arkts-arkui-span-comp-attribute.md) | 属性继承自[BaseSpan](arkts-arkui-span-comp-basespan-c.md)。 |
 
 ### 接口
 

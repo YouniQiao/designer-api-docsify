@@ -48,60 +48,6 @@ constructor(hideMode?: ToolBarHideMode, scroller?: Scroller, hideOffsetThreshold
 | scroller | [Scroller](../arkts-components/arkts-arkui-scroll-comp-scroller-c.md) | 否 | 驱动显隐的滚动控制器。 |
 | hideOffsetThreshold | [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md) | 否 | 偏移阈值，默认单位为vp。 |
 
-## onScrollEdge
-
-```TypeScript
-readonly onScrollEdge: OnScrollEdgeCallback
-```
-
-驱动显隐的滚动边缘回调。
-
-**起始版本：** 26.1.0
-
-**模型约束：** 此接口仅可在Stage模型下使用。
-
-**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
-
-<!--Device-ToolBarScrollController-readonly onScrollEdge: OnScrollEdgeCallback--><!--Device-ToolBarScrollController-readonly onScrollEdge: OnScrollEdgeCallback-End-->
-
-**系统能力：** SystemCapability.ArkUI.ArkUI.Full
-
-## onScrollStop
-
-```TypeScript
-readonly onScrollStop: VoidCallback
-```
-
-驱动显隐的滚动停止回调。
-
-**起始版本：** 26.1.0
-
-**模型约束：** 此接口仅可在Stage模型下使用。
-
-**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
-
-<!--Device-ToolBarScrollController-readonly onScrollStop: VoidCallback--><!--Device-ToolBarScrollController-readonly onScrollStop: VoidCallback-End-->
-
-**系统能力：** SystemCapability.ArkUI.ArkUI.Full
-
-## onWillScroll
-
-```TypeScript
-readonly onWillScroll: OnWillScrollCallback
-```
-
-驱动显隐的滚动回调。与通用滚动组件的onWillScroll回调匹配，可直接传它们的onWillScroll属性。
-
-**起始版本：** 26.1.0
-
-**模型约束：** 此接口仅可在Stage模型下使用。
-
-**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
-
-<!--Device-ToolBarScrollController-readonly onWillScroll: OnWillScrollCallback--><!--Device-ToolBarScrollController-readonly onWillScroll: OnWillScrollCallback-End-->
-
-**系统能力：** SystemCapability.ArkUI.ArkUI.Full
-
 ## hideMode
 
 ```TypeScript
@@ -141,6 +87,66 @@ hideOffsetThreshold: LengthMetrics
 **原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
 
 <!--Device-ToolBarScrollController-hideOffsetThreshold: LengthMetrics--><!--Device-ToolBarScrollController-hideOffsetThreshold: LengthMetrics-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+## onScrollEdge
+
+```TypeScript
+readonly onScrollEdge: OnScrollEdgeCallback
+```
+
+驱动显隐的滚动边缘回调。
+
+**类型：** [OnScrollEdgeCallback](../arkts-components/arkts-arkui-scroll-comp-onscrolledgecallback-t.md)
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-ToolBarScrollController-readonly onScrollEdge: OnScrollEdgeCallback--><!--Device-ToolBarScrollController-readonly onScrollEdge: OnScrollEdgeCallback-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+## onScrollStop
+
+```TypeScript
+readonly onScrollStop: VoidCallback
+```
+
+驱动显隐的滚动停止回调。
+
+**类型：** [VoidCallback](arkts-arkui-voidcallback-t.md)
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-ToolBarScrollController-readonly onScrollStop: VoidCallback--><!--Device-ToolBarScrollController-readonly onScrollStop: VoidCallback-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+## onWillScroll
+
+```TypeScript
+readonly onWillScroll: OnWillScrollCallback
+```
+
+驱动显隐的滚动回调。与通用滚动组件的onWillScroll回调匹配，可直接传它们的onWillScroll属性。
+
+**类型：** [OnWillScrollCallback](../arkts-components/arkts-arkui-common-comp-onwillscrollcallback-t.md)
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-ToolBarScrollController-readonly onWillScroll: OnWillScrollCallback--><!--Device-ToolBarScrollController-readonly onWillScroll: OnWillScrollCallback-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 

@@ -2109,7 +2109,7 @@ executeAIPageCommand(command: string): Promise<string>
 > 
 > - 当命令无法分发或无结果返回时，Promise可能返回空字符串。
 > 
-> - 返回值非空时为JSON字符串，应用可通过`JSON.parse`解析后使用。26.0.0
+> - 返回值非空时为JSON字符串，应用可通过`JSON.parse`解析后使用。
 
 **起始版本：** 26.0.0
 
@@ -2340,7 +2340,7 @@ getBlanklessInfoWithKey(key: string) : BlanklessInfo
 > 
 > - 持久缓存容量：默认大小为30MB（约30页），可以通过接口[setBlanklessLoadingCacheCapacity](#setblanklessloadingcachecapacity)设置缓存容量，具体见该接口说明。超过容量时根据LRU（Least Recently Used，淘汰不常用缓存的策略）机制更新缓存。自动清理超过7天的持久缓存数据，缓存清除后第三次加载页面开始有优化效果。
 > 
-> - 如果发现快照相似度（即[BlanklessInfo](arkts-arkweb-webview-blanklessinfo-i.md)极低，请确认key值是否传递正确。
+> - 如果发现快照相似度（即[BlanklessInfo](arkts-arkweb-webview-blanklessinfo-i.md)中的similarity）极低，请确认key值是否传递正确。
 > 
 > - 调用本接口后，将启用页面加载快照检测及生成过渡帧计算，会产生一定的资源开销。
 > 
@@ -8287,6 +8287,7 @@ runJavaScriptExt(script: string | ArrayBuffer): Promise<JsMessageExt>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| script | string | 是 | JavaScript script.<br>**适用版本：** 10 - 11 |
 | script | string &#124; ArrayBuffer | 是 | JavaScript脚本。<br>**适用版本：** 12 |
 
 **返回值：**
@@ -8513,6 +8514,7 @@ runJavaScriptExt(script: string | ArrayBuffer, callback: AsyncCallback<JsMessage
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| script | string | 是 | JavaScript script.<br>**适用版本：** 10 - 11 |
 | script | string &#124; ArrayBuffer | 是 | JavaScript脚本。<br>**适用版本：** 12 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[JsMessageExt](arkts-arkweb-webview-jsmessageext-c.md)&gt; | 是 | 回调执行JavaScript脚本结果。 |
 

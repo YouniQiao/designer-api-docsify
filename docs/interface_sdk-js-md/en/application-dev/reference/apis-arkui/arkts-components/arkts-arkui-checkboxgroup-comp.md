@@ -38,6 +38,12 @@ When this API is used with components that come with the caching mechanism, such
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [CheckboxGroupAttribute](arkts-arkui-checkboxgroup-comp-attribute.md#checkboxgroupattribute) | In addition to the [universal attributes](arkts-arkui-common-comp-commonmethod-c.md), the following attributes are supported. |
+
 ### Interfaces
 
 | Name | Description |

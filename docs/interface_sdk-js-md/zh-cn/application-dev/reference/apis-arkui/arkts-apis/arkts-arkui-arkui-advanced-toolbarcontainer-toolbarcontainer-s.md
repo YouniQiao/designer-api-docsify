@@ -48,7 +48,7 @@ content: Callback<void>
 
 组件中显示的内容。
 
-**类型：** Callback&lt;void&gt;
+**类型：** [Callback](arkts-arkui-window-callback-i.md)&lt;void&gt;
 
 **起始版本：** 26.1.0
 

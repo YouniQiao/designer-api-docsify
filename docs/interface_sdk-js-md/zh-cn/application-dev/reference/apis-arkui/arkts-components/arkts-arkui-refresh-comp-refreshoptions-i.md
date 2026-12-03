@@ -88,7 +88,7 @@ refreshingContent?: ComponentContent
 
 自定义刷新区域显示内容。<br>**说明：** <br>与builder参数同时设置时builder参数不生效。使用本参数自定义刷新区域显示内容时，promptText不显示。<br>自定义组件设置了固定高度时，自定义组件会以固定高度显示在刷新区域下方；自定义组件未设置高度时，自定义组件高度会自适应刷新区域高度，会发生自定义组件高度跟随刷新区域变化至0的现象。建议对自定义组件设置最小高度约束来避免自定义组件高度小于预期的情况发生，具体可参照[示例4](arkts-arkui-refresh-comp.md#refresh)。
 
-**类型：** ComponentContent
+**类型：** [ComponentContent](../arkts-apis/arkts-arkui-componentcontent-c.md)
 
 **起始版本：** 12
 

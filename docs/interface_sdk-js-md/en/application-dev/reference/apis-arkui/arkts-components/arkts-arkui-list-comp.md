@@ -88,6 +88,7 @@ Creates a list container.
 
 | Name | Description |
 | --- | --- |
+| [ListAttribute](arkts-arkui-list-comp-attribute.md#listattribute) | In addition to [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) and [scrollable component common attributes](../../../reference/apis-arkui-ts/ts-container-scrollable-common.md#attributes), the following attributes are also supported. |
 | [ListScroller](arkts-arkui-list-comp-listscroller-c.md) | Implements the scroll controller of the **List** component. A **List** component is bound to a **ListScroller** on a one-to-one basis. |
 
 ### Interfaces

@@ -22,6 +22,8 @@ notifyMissionsChanged: NotifyMissionsChangedCallback
 
 Called by system when mission changed.
 
+**Type:** [NotifyMissionsChangedCallback](arkts-ability-notifymissionschangedcallback-t-sys.md)
+
 **Since:** 9
 
 **Required permissions:** ohos.permission.MANAGE_MISSIONS
@@ -42,6 +44,8 @@ notifyNetDisconnect: NotifyNetDisconnectCallback
 
 Called by system when network disconnect.
 
+**Type:** [NotifyNetDisconnectCallback](arkts-ability-notifynetdisconnectcallback-t-sys.md)
+
 **Since:** 9
 
 **Required permissions:** ohos.permission.MANAGE_MISSIONS
@@ -61,6 +65,8 @@ notifySnapshot: NotifySnapshotCallback
 ```
 
 Called by the system when a snapshot changes. The snapshot refers to a snapshot of the current UI state of the task. This is used in multi-device collaboration scenarios to listen for remote device task UI state changes, such as task switching, task recovery, and multi-screen collaboration UI synchronization.
+
+**Type:** [NotifySnapshotCallback](arkts-ability-notifysnapshotcallback-t-sys.md)
 
 **Since:** 9
 

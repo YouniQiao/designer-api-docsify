@@ -99,6 +99,7 @@ Canvas(params: CanvasParams)
 
 | 名称 | 说明 |
 | --- | --- |
+| [CanvasAttribute](arkts-arkui-canvas-comp-attribute.md) | 支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)。 |
 | [CanvasGradient](arkts-arkui-canvas-comp-canvasgradient-c.md) | OffscreenCanvas支持以下属性： |
 | [CanvasPath](arkts-arkui-canvas-comp-canvaspath-c.md) | 路径对象，提供基本的路径绘制方法。路径相关API的详细说明请参见CanvasRenderingContext2D中的描述。 |
 | [CanvasRenderer](arkts-arkui-canvas-comp-canvasrenderer-c.md) | CanvasRenderingContext2D对象与Canvas组件绑定后，可在Canvas组件上绘制，绘制对象可以是形状、文本、图片等。 |

@@ -28,6 +28,12 @@ Creates a vertical split layout container with dividers between child components
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [ColumnSplitAttribute](arkts-arkui-columnsplit-comp-attribute.md#columnsplitattribute) | The [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) are supported. |
+
 ### Interfaces
 
 | Name | Description |

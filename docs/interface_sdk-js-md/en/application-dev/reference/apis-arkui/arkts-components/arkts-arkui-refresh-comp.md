@@ -46,6 +46,12 @@ Creates a **Refresh** container.
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [RefreshAttribute](arkts-arkui-refresh-comp-attribute.md#refreshattribute) | In addition to the [universal attributes](arkts-arkui-common-comp-commonmethod-c.md), the following attributes are supported. |
+
 ### Interfaces
 
 | Name | Description |

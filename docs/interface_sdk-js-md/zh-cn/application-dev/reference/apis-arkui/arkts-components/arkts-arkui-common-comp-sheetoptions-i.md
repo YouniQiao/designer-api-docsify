@@ -16,44 +16,6 @@ declare interface SheetOptions extends BindOptions
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
-## shouldDismiss
-
-```TypeScript
-shouldDismiss?: (sheetDismiss: SheetDismiss) => void
-```
-
-半模态页面交互式关闭回调函数。
-
-**说明：** 
-
-当用户执行下拉关闭、侧拉关闭、点击遮罩层关闭、点击关闭按钮的交互操作时，如果已注册回调函数，模态窗口将不会立即关闭。要关闭半模态，需在回调函数中调用shouldDismiss.dismiss()方法来实现。
-
-如果不注册该回调函数，则用户执行下拉关闭、侧拉关闭、点击遮罩层关闭、点击关闭按钮的交互操作时，正常关闭半模态，无其他行为。
-
-侧拉关闭又包含侧滑（左滑/右滑）、三键back、键盘ESC关闭。
-
-同时注册onWillSpringBackWhenDismiss回调时，下拉关闭的回弹行为由onWillSpringBackWhenDismiss控制。
-
-shouldDismiss与[onWillDismiss](arkts-arkui-common-comp-sheetoptions-i.md)同为半模态交互式关闭回调函数，不建议同时注册两者。若需获取关闭操作类型并自主决定是否关闭，建议使用[onWillDismiss](arkts-arkui-common-comp-sheetoptions-i.md)替代shouldDismiss。
-
-建议在[二次确认](../../../ui/arkts-sheet-page.md#二次确认能力)场景使用。
-
-**起始版本：** 11
-
-**模型约束：** 此接口仅可在Stage模型下使用。
-
-**原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
-
-<!--Device-SheetOptions-shouldDismiss?: (sheetDismiss: SheetDismiss) => void--><!--Device-SheetOptions-shouldDismiss?: (sheetDismiss: SheetDismiss) => void-End-->
-
-**系统能力：** SystemCapability.ArkUI.ArkUI.Full
-
-**参数：**
-
-| 参数名 | 类型 | 必填 | 说明 |
-| --- | --- | --- | --- |
-| sheetDismiss | [SheetDismiss](arkts-arkui-common-comp-sheetdismiss-i.md) | 是 |  |
-
 ## adaptToHandedness
 
 ```TypeScript
@@ -869,7 +831,7 @@ radius?: LengthMetrics | BorderRadiuses | LocalizedBorderRadiuses
 4. 当圆角的半径大于半模态页面宽度一半时，圆角的半径取值为半模态页面宽度的一半。
 5. 当半模态页面高度过小且圆角半径设置过大时，可能导致显示异常。
 
-**类型：** LengthMetrics &#124; BorderRadiuses &#124; [LocalizedBorderRadiuses](../arkts-apis/arkts-arkui-localizedborderradiuses-i.md)
+**类型：** [LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md) &#124; BorderRadiuses &#124; [LocalizedBorderRadiuses](../arkts-apis/arkts-arkui-localizedborderradiuses-i.md)
 
 **起始版本：** 15
 
@@ -976,6 +938,40 @@ shadow?: ShadowOptions | ShadowStyle
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 
 <!--Device-SheetOptions-shadow?: ShadowOptions | ShadowStyle--><!--Device-SheetOptions-shadow?: ShadowOptions | ShadowStyle-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+## shouldDismiss
+
+```TypeScript
+shouldDismiss?: (sheetDismiss: SheetDismiss) => void
+```
+
+半模态页面交互式关闭回调函数。
+
+**说明：** 
+
+当用户执行下拉关闭、侧拉关闭、点击遮罩层关闭、点击关闭按钮的交互操作时，如果已注册回调函数，模态窗口将不会立即关闭。要关闭半模态，需在回调函数中调用shouldDismiss.dismiss()方法来实现。
+
+如果不注册该回调函数，则用户执行下拉关闭、侧拉关闭、点击遮罩层关闭、点击关闭按钮的交互操作时，正常关闭半模态，无其他行为。
+
+侧拉关闭又包含侧滑（左滑/右滑）、三键back、键盘ESC关闭。
+
+同时注册onWillSpringBackWhenDismiss回调时，下拉关闭的回弹行为由onWillSpringBackWhenDismiss控制。
+
+shouldDismiss与[onWillDismiss](arkts-arkui-common-comp-sheetoptions-i.md)同为半模态交互式关闭回调函数，不建议同时注册两者。若需获取关闭操作类型并自主决定是否关闭，建议使用[onWillDismiss](arkts-arkui-common-comp-sheetoptions-i.md)替代shouldDismiss。
+
+建议在[二次确认](../../../ui/arkts-sheet-page.md#二次确认能力)场景使用。
+
+**类型：** (sheetDismiss: SheetDismiss) =&gt; void
+
+**起始版本：** 11
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
+
+<!--Device-SheetOptions-shouldDismiss?: (sheetDismiss: SheetDismiss) => void--><!--Device-SheetOptions-shouldDismiss?: (sheetDismiss: SheetDismiss) => void-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 

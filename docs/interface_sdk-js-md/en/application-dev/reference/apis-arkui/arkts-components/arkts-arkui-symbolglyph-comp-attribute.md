@@ -106,7 +106,7 @@ Sets the font color of the **SymbolGlyph** component. Compared with the [fontCol
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | Array&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md) &#124; ColorMetrics&gt; &#124; undefined | Yes | Color of the **SymbolGlyph** component. An array of the `ResourceColor` or `ColorMetrics` type is supported. <br> When **value** is **undefined**, the default color of the icon is used, and the default color follows the theme. |
+| value | Array&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md) &#124; [ColorMetrics](../arkts-apis/arkts-arkui-graphics-colormetrics-c.md)&gt; &#124; undefined | Yes | Color of the **SymbolGlyph** component. An array of the `ResourceColor` or `ColorMetrics` type is supported. <br> When **value** is **undefined**, the default color of the icon is used, and the default color follows the theme. |
 
 ## fontSize
 

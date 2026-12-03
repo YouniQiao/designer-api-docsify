@@ -49,6 +49,7 @@ Defines the constructor of Span.
 | Name | Description |
 | --- | --- |
 | [BaseSpan](arkts-arkui-span-comp-basespan-c.md) | Defines the base class **BaseSpan**, including the universal attributes of the **Span** component. |
+| [SpanAttribute](arkts-arkui-span-comp-attribute.md#spanattribute) | Inherited from [BaseSpan](arkts-arkui-span-comp-basespan-c.md). |
 
 ### Interfaces
 

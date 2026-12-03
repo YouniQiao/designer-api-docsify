@@ -62,6 +62,12 @@ Creates a **UIPickerComponent** container. The selected item is determined by th
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [UIPickerComponentAttribute](arkts-arkui-uipickercomponent-comp-attribute.md#uipickercomponentattribute) | In addition to the [universal attributes](arkts-arkui-common-comp-commonmethod-c.md), the following attributes are supported. |
+
 ### Interfaces
 
 | Name | Description |

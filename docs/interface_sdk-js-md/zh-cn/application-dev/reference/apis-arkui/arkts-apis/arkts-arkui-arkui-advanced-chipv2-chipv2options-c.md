@@ -44,30 +44,6 @@ ChipV2Options的构造函数。
 | --- | --- | --- | --- |
 | config | [IChipV2OptionsConfig](arkts-arkui-arkui-advanced-chipv2-ichipv2optionsconfig-i.md) | 是 | ChipV2样式配置，用于自定义ChipV2组件的外观和行为，包含label、prefixIcon、suffixIcon、allowClose、activated、backgroundColor等配置项。 |
 
-## onClose
-
-```TypeScript
-public onClose?: VoidCallback
-```
-
-默认关闭图标点击事件回调函数。
-
-当allowClose为true且suffixIcon没有传入参数时，点击关闭图标执行此回调函数。
-
-默认值：不执行该回调函数。
-
-值为undefined时，按默认值处理。
-
-**起始版本：** 26.0.0
-
-**模型约束：** 此接口仅可在Stage模型下使用。
-
-**原子化服务API：** 从API版本26.0.0开始，该接口支持在原子化服务中使用。
-
-<!--Device-ChipV2Options-public onClose?: VoidCallback--><!--Device-ChipV2Options-public onClose?: VoidCallback-End-->
-
-**系统能力：** SystemCapability.ArkUI.ArkUI.Full
-
 ## accessibilityDescription
 
 ```TypeScript
@@ -563,7 +539,7 @@ ChipV2点击事件回调函数。
 
 值为undefined时，按默认值处理。
 
-**类型：** Callback&lt;void&gt;
+**类型：** [Callback](arkts-arkui-window-callback-i.md)&lt;void&gt;
 
 **起始版本：** 26.0.0
 
@@ -572,6 +548,32 @@ ChipV2点击事件回调函数。
 **原子化服务API：** 从API版本26.0.0开始，该接口支持在原子化服务中使用。
 
 <!--Device-ChipV2Options-public onClicked?: Callback<void>--><!--Device-ChipV2Options-public onClicked?: Callback<void>-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+## onClose
+
+```TypeScript
+public onClose?: VoidCallback
+```
+
+默认关闭图标点击事件回调函数。
+
+当allowClose为true且suffixIcon没有传入参数时，点击关闭图标执行此回调函数。
+
+默认值：不执行该回调函数。
+
+值为undefined时，按默认值处理。
+
+**类型：** [VoidCallback](arkts-arkui-voidcallback-t.md)
+
+**起始版本：** 26.0.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.0.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-ChipV2Options-public onClose?: VoidCallback--><!--Device-ChipV2Options-public onClose?: VoidCallback-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 

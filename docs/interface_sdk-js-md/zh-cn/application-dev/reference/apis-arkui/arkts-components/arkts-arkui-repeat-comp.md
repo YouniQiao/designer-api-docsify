@@ -10,6 +10,7 @@ Repeat基于数组类型数据来进行循环渲染，一般与滚动容器组�
 
 | 名称 | 说明 |
 | --- | --- |
+| [RepeatAttribute](arkts-arkui-repeat-comp-attribute.md) | 除支持[拖拽排序](arkts-arkui-common-comp.md)属性外，还支持以下属性。 |
 | [RepeatController](arkts-arkui-repeat-comp-repeatcontroller-c.md) | Repeat组件的控制器。通过[RepeatOptions](arkts-arkui-repeat-comp-repeatoptions-i.md)中的controller字段将控制器绑定到Repeat组件上，需要清理缓存时调用[clearCache](arkts-arkui-repeat-comp-repeatcontroller-c.md#clearcache)清理Repeat组件复用池中的节点。 |
 
 ### 接口
@@ -26,6 +27,7 @@ Repeat基于数组类型数据来进行循环渲染，一般与滚动容器组�
 | 名称 | 说明 |
 | --- | --- |
 | [RepeatArray](arkts-arkui-repeat-comp-repeatarray-t.md) | Repeat数据源参数联合类型。 |
+| [RepeatInterface](arkts-arkui-repeat-comp-repeatinterface-t.md) | Repeat接口类型。 |
 | [RepeatItemBuilder](arkts-arkui-repeat-comp-repeatitembuilder-t.md) | Repeat子组件构建器。 |
 | [TemplateTypedFunc](arkts-arkui-repeat-comp-templatetypedfunc-t.md) | 模板类型生成函数。 |
 

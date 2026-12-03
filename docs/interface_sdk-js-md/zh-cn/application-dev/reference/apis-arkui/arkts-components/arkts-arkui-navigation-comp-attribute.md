@@ -41,6 +41,7 @@ backButtonIcon(value: string | PixelMap | Resource | SymbolGlyphModifier)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| value | string &#124; [PixelMap](arkts-arkui-common-comp-pixelmap-t.md) &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) | 是 | Icon of the back button in the title bar.<br>**适用版本：** 9 - 11 |
 | value | string &#124; [PixelMap](arkts-arkui-common-comp-pixelmap-t.md) &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) &#124; [SymbolGlyphModifier](arkts-arkui-common-comp-symbolglyphmodifier-t.md) | 是 | 标题栏中返回键图标。<br>**适用版本：** 9 - 11 |
 
 ## backButtonIcon
@@ -650,7 +651,8 @@ onNavBarStateChange(callback: (isVisible: boolean) => void)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | (isVisible: boolean) =&gt; void | 是 | isVisible为true时表示显示，为false时表示隐藏。<br>**适用版本：** 10 |
+| callback | (isVisible: boolean) =&gt; void | 是 | Whether the navigation bar is visible. The value **true** means that the navigation bar is visible, and **false** means the opposite.<br>**适用版本：** 9 |
+| callback | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | 是 | isVisible为true时表示显示，为false时表示隐藏。<br>**适用版本：** 10 |
 
 ## onNavigationModeChange
 
@@ -696,7 +698,8 @@ onTitleModeChange(callback: (titleMode: NavigationTitleMode) => void)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | (titleMode: NavigationTitleMode) =&gt; void | 是 | 标题模式。<br>**适用版本：** 10 |
+| callback | (titleMode: NavigationTitleMode) =&gt; void | 是 | Title mode.<br>**适用版本：** 8 - 9 |
+| callback | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | 是 | 标题模式。<br>**适用版本：** 10 |
 
 ## recoverable
 
@@ -775,7 +778,7 @@ Navigation双栏模式下，支持设置右侧页面显示默认占位页，占�
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| placeholder | ComponentContent | 是 | 设置Navigation双栏模式下右侧的默认占位页。 |
+| placeholder | [ComponentContent](../arkts-apis/arkts-arkui-componentcontent-c.md) | 是 | 设置Navigation双栏模式下右侧的默认占位页。 |
 
 ## systemBarStyle
 
@@ -849,6 +852,8 @@ title(value: ResourceStr | CustomBuilder | NavigationCommonTitle | NavigationCus
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| value | string &#124; [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) | 是 | Page title. When the NavigationCustomTitle type is used to set the height, [titleMode](#titlemode) does not take effect.<br>When the title string is too long:<br>- If no subtitle is set, the string is scaled down, wrapped in two lines, and then clipped.<br> - If a subtitle is set, the subtitle is scaled down and then clipped.<br>**适用版本：** 8 |
+| value | string &#124; [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) &#124; [NavigationCommonTitle](arkts-arkui-navigation-comp-navigationcommontitle-i.md) &#124; [NavigationCustomTitle](arkts-arkui-navigation-comp-navigationcustomtitle-i.md) | 是 | Page title. When the NavigationCustomTitle type is used to set the height, [titleMode](#titlemode) does not take effect.<br>When the title string is too long:<br>- If no subtitle is set, the string is scaled down, wrapped in two lines, and then clipped.<br> - If a subtitle is set, the subtitle is scaled down and then clipped.<br>**适用版本：** 9 |
 | value | [ResourceStr](../arkts-apis/arkts-arkui-resourcestr-t.md) &#124; [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) &#124; [NavigationCommonTitle](arkts-arkui-navigation-comp-navigationcommontitle-i.md) &#124; [NavigationCustomTitle](arkts-arkui-navigation-comp-navigationcustomtitle-i.md) | 是 | 页面标题，使用NavigationCustomTitle类型设置height高度时，[titleMode](#titlemode)属性不会生效。<br>字符串超长时，如果不设置副标题，先缩小再换行（2行）最后截断。如果设置副标题，先缩小最后截断。<br>**适用版本：** 10 |
 | options | [NavigationTitleOptions](arkts-arkui-navigation-comp-navigationtitleoptions-i.md) | 否 | 标题栏选项。 包含标题栏背景颜色、标题栏背景模糊样式及模糊选项、标题栏背景属性、标题栏布局方式、标题栏起始端内间距、标题栏结束端内间距、主标题属性修改器、子标题属性修改器、是否响应悬停态。<br>**适用版本：** 11 |
 

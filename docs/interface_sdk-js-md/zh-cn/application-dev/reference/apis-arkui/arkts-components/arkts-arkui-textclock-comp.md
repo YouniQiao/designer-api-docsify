@@ -42,6 +42,7 @@ TextClock(options?: TextClockOptions)
 
 | 名称 | 说明 |
 | --- | --- |
+| [TextClockAttribute](arkts-arkui-textclock-comp-attribute.md) | 除支持[通用属性](arkts-arkui-common-comp.md)外，还支持以下属性： |
 | [TextClockController](arkts-arkui-textclock-comp-textclockcontroller-c.md) | TextClock容器组件的控制器，可以将该控制器绑定到TextClock组件，通过它控制文本时钟的启动与停止。一个TextClock组件仅支持绑定一个控制器。 |
 
 ### 接口

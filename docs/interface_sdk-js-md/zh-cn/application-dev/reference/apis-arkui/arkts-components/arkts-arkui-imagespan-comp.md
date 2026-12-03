@@ -36,6 +36,12 @@ ImageSpan(value: ResourceStr | PixelMap)
 
 ## 汇总
 
+### 类
+
+| 名称 | 说明 |
+| --- | --- |
+| [ImageSpanAttribute](arkts-arkui-imagespan-comp-attribute.md) | 属性继承自[BaseSpan](arkts-arkui-span-comp-basespan-c.md)，通用属性方法支持[尺寸设置](arkts-arkui-common-comp-commonmethod-c.md)、[背景设置](arkts-arkui-common-comp-commonmethod-c.md)、[边框设置](arkts-arkui-common-comp-commonmethod-c.md)。 |
+
 ### 接口
 
 | 名称 | 说明 |

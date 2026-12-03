@@ -803,6 +803,7 @@ Unsubscribes from **message** events of the **TLSSocketConnection** object. This
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | type | 'message' | Yes | Event type. <br> **message**: message receiving event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;{ message: ArrayBuffer, remoteInfo: SocketRemoteInfo }&gt; | No | Callback used to return the result. If the operation is successful, the TLS socket connection information is returned. If the operation fails, an error message is returned.<br>**Since:** 10 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[SocketMessageInfo](arkts-network-socket-socketmessageinfo-i.md)&gt; | No | Callback used to return the result. If the operation is successful, the TLS socket connection information is returned. If the operation fails, an error message is returned.<br>**Since:** 11 |
 
 **Error codes:**
@@ -1021,6 +1022,7 @@ Subscribes to **message** events of the **TLSSocketConnection** object. This API
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | type | 'message' | Yes | Event type. <br> **message**: message receiving event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;{ message: ArrayBuffer, remoteInfo: SocketRemoteInfo }&gt; | Yes | Callback used to return the result. If the operation is successful, the TLS socket connection information is returned. If the operation fails, an error message is returned.<br>**Since:** 10 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[SocketMessageInfo](arkts-network-socket-socketmessageinfo-i.md)&gt; | Yes | Callback used to return the result. If the operation is successful, the TLS socket connection information is returned. If the operation fails, an error message is returned.<br>**Since:** 11 |
 
 **Error codes:**
@@ -1225,6 +1227,7 @@ Sends a message to the client after a **TLSSocketServer** connection is establis
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| data | string | Yes | Parameters for sending data over a TLS socket server connection.<br>**Since:** 10 - 11 |
 | data | string &#124; ArrayBuffer | Yes | Parameters for sending data over a TLS socket server connection.<br>**Since:** 12 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. If the operation is successful, no value is returned. If the operation fails, an error message is returned. |
 
@@ -1300,6 +1303,7 @@ Sends a message to the server after a **TLSSocketServer** connection is establis
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| data | string | Yes | Parameters for sending data over a TLS socket server connection.<br>**Since:** 10 - 11 |
 | data | string &#124; ArrayBuffer | Yes | Parameters for sending data over a TLS socket server connection.<br>**Since:** 12 |
 
 **Return value:**

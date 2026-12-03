@@ -39,7 +39,7 @@ edgeAlign(alignType: CalendarAlign, offset?: Offset)
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | alignType | [CalendarAlign](arkts-arkui-calendarpicker-comp-calendaralign-e.md) | 是 | 对齐方式的类型。<br>默认值：CalendarAlign.END |
-| offset | Offset | 否 | 按照对齐方式对齐后，选择器相对入口组件的偏移量。<br>默认值：{dx: 0, dy: 0} <br>单位：vp |
+| offset | [Offset](../arkts-apis/arkts-arkui-componentutils-offset-i.md) | 否 | 按照对齐方式对齐后，选择器相对入口组件的偏移量。<br>默认值：{dx: 0, dy: 0} <br>单位：vp |
 
 ## edgeAlign
 
@@ -64,7 +64,7 @@ edgeAlign(alignType: Optional<CalendarAlign>, offset?: Offset)
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | alignType | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[CalendarAlign](arkts-arkui-calendarpicker-comp-calendaralign-e.md)&gt; | 是 | 对齐方式的类型。<br>默认值：CalendarAlign.END <br>当alignType的值为undefined时，使用默认值。 |
-| offset | Offset | 否 | 按照对齐方式对齐后，选择器相对入口组件的偏移量。<br>默认值：{dx: 0, dy: 0} <br>单位：vp |
+| offset | [Offset](../arkts-apis/arkts-arkui-componentutils-offset-i.md) | 否 | 按照对齐方式对齐后，选择器相对入口组件的偏移量。<br>默认值：{dx: 0, dy: 0} <br>单位：vp |
 
 ## firstDayOfWeek
 
@@ -136,7 +136,8 @@ onChange(callback: Callback<Date>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | Callback&lt;Date&gt; | 是 | 日期选择时触发的回调函数。回调参数为Date类型的选中日期值，开发者可在回调函数中获取用户选中的日期并进行相应处理。<br>**适用版本：** 18 |
+| callback | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | 是 | 日期选择时触发的回调函数。回调参数为Date类型的选中日期值，开发者可在回调函数中获取用户选中的日期并进行相应处理。<br>**适用版本：** 10 - 17 |
+| callback | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;Date&gt; | 是 | 日期选择时触发的回调函数。回调参数为Date类型的选中日期值，开发者可在回调函数中获取用户选中的日期并进行相应处理。<br>**适用版本：** 18 |
 
 ## onChange
 
@@ -164,7 +165,7 @@ onChange(callback: Optional<Callback<Date>>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;Callback&lt;Date&gt;&gt; | 是 | 日期选择时触发的回调函数，回调参数为选中的日期值。<br>当callback的值为undefined时，不使用回调函数。 |
+| callback | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[Callback](arkts-arkui-common-comp-callback-i.md)&lt;Date&gt;&gt; | 是 | 日期选择时触发的回调函数，回调参数为选中的日期值。<br>当callback的值为undefined时，不使用回调函数。 |
 
 ## textStyle
 

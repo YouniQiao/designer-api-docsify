@@ -387,6 +387,8 @@ When a list item has [polymorphic styles](arkts-arkui-common-comp-commonmethod-c
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| value | object &#124; null | Yes | Style of the divider for the list items. <br>Default value: **null**<br>**Since:** 7 - 8 |
+| value | {strokeWidth: Length;color?: ResourceColor;startMargin?: Length;endMargin?: Length;} &#124; null | Yes | Style of the divider for the list items. <br>Default value: **null**<br>**Since:** 9 - 17 |
 | value | [ListDividerOptions](arkts-arkui-list-comp-listdivideroptions-i.md) &#124; null | Yes | Style of the divider for the list items. <br>Default value: **null**<br>**Since:** 18 |
 
 ## edgeEffect
@@ -728,7 +730,7 @@ Triggered when the edit mode state changes.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | Callback&lt;boolean&gt; &#124; undefined | Yes | Callback invoked when the edit mode state changes. <br>The value **true** indicates entering the edit mode, and **false** indicates exiting the edit mode. <br>If **undefined** is passed in, the callback is canceled. |
+| callback | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;boolean&gt; &#124; undefined | Yes | Callback invoked when the edit mode state changes. <br>The value **true** indicates entering the edit mode, and **false** indicates exiting the edit mode. <br>If **undefined** is passed in, the callback is canceled. |
 
 ## onItemDragEnter
 
@@ -830,6 +832,7 @@ Automatic scrolling of **List** is not supported when dragging to the edge of **
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Callback invoked when the [ListItem](arkts-arkui-listitem-comp.md) child component of the **List** starts to be dragged. <br> In API version 22 and earlier versions, the type of this parameter is **(event: ItemDragInfo, itemIndex: number) =&gt; (() =&gt; any) &#124; void**, where the meanings of the **event** and **itemIndex** parameters are described in [OnItemDragStartCallback](arkts-arkui-common-comp-onitemdragstartcallback-t.md).<br>**Since:** 8 - 22 |
 | event | [OnItemDragStartCallback](arkts-arkui-common-comp-onitemdragstartcallback-t.md) | Yes | Callback invoked when the [ListItem](arkts-arkui-listitem-comp.md) child component of the **List** starts to be dragged. <br> In API version 22 and earlier versions, the type of this parameter is **(event: ItemDragInfo, itemIndex: number) =&gt; (() =&gt; any) &#124; void**, where the meanings of the **event** and **itemIndex** parameters are described in [OnItemDragStartCallback](arkts-arkui-common-comp-onitemdragstartcallback-t.md).<br>**Since:** 23 |
 
 ## onItemDrop
@@ -978,6 +981,7 @@ This event is not triggered in the following scenarios:
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Callback triggered when each frame scrolling starts.<br>**Since:** 9 - 19 |
 | event | [OnScrollFrameBeginCallback](arkts-arkui-scroll-comp-onscrollframebegincallback-t.md) | Yes | Callback triggered when each frame scrolling starts.<br>**Since:** 20 |
 
 ## onScrollIndex

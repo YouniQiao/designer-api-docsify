@@ -118,7 +118,7 @@ Registers the callback for pan gesture cancellation. This callback is triggered 
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| event | Callback&lt;[GestureEvent](arkts-arkui-tapgesture-comp-gestureevent-i.md)&gt; | Yes | Callback for pan gesture cancellation. |
+| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;[GestureEvent](arkts-arkui-tapgesture-comp-gestureevent-i.md)&gt; | Yes | Callback for pan gesture cancellation. |
 
 **Return value:**
 

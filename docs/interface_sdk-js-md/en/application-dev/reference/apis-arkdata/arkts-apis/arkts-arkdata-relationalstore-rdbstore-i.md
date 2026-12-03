@@ -3731,6 +3731,7 @@ Remove specified observer of specified type from the database.
 | --- | --- | --- | --- |
 | event | string | Yes | Indicates the subscription event. |
 | interProcess | boolean | Yes | Indicates whether it is an interprocess subscription or an in-process subscription. |
+| observer | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;void&gt; | No | The data change observer already registered.<br>**Since:** 10 - 11 |
 | observer | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;void&gt; | No | The data change observer already registered.<br>**Since:** 12 |
 
 **Error codes:**

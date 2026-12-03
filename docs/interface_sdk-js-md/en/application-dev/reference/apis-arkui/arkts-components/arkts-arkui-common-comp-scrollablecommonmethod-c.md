@@ -958,7 +958,7 @@ If this API is not called, the height of the scrollbar track adapts to the heigh
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| height | LengthMetrics &#124; undefined | Yes | Height of the scrollbar track.<br>The value must be greater than or equal to 0. If it is set to **undefined** or a value less than 0, the height adapts to the scrollable component, and on a wearable it is restored to the default value 37 vp. If it is set to 0, the scrollbar is not displayed. |
+| height | [LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md) &#124; undefined | Yes | Height of the scrollbar track.<br>The value must be greater than or equal to 0. If it is set to **undefined** or a value less than 0, the height adapts to the scrollable component, and on a wearable it is restored to the default value 37 vp. If it is set to 0, the scrollbar is not displayed. |
 
 **Return value:**
 

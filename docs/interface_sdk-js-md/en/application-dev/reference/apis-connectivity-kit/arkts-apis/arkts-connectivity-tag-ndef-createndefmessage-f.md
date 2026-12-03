@@ -32,7 +32,7 @@ Creates an NDEF message from raw byte data. The data must comply with the NDEF r
 
 | Type | Description |
 | --- | --- |
-| NdefMessage | NDEF message created. For details, see *NFCForum-TS-NDEF_1.0*. |
+| [NdefMessage](arkts-connectivity-nfctech-ndefmessage-i.md) | NDEF message created. For details, see *NFCForum-TS-NDEF_1.0*. |
 
 **Error codes:**
 
@@ -67,7 +67,7 @@ Creates an NDEF message from the NDEF records list.
 
 | Type | Description |
 | --- | --- |
-| NdefMessage | NDEF message created. For details, see *NFCForum-TS-NDEF_1.0*. |
+| [NdefMessage](arkts-connectivity-nfctech-ndefmessage-i.md) | NDEF message created. For details, see *NFCForum-TS-NDEF_1.0*. |
 
 **Error codes:**
 

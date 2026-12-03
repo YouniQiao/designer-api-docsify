@@ -205,7 +205,7 @@ footer(builder: CustomBuilder | ComponentContent | undefined)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| builder | [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) &#124; ComponentContent &#124; undefined | 是 | **WaterFlow**组件的尾部。<br>默认值：**undefined**。 |
+| builder | [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) &#124; [ComponentContent](../arkts-apis/arkts-arkui-componentcontent-c.md) &#124; undefined | 是 | **WaterFlow**组件的尾部。<br>默认值：**undefined**。 |
 
 ## friction
 
@@ -253,7 +253,7 @@ header(builder: CustomBuilder | ComponentContent | undefined)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| builder | [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) &#124; ComponentContent &#124; undefined | 是 | **WaterFlow**组件的头部。<br>默认值：**undefined**。 |
+| builder | [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) &#124; [ComponentContent](../arkts-apis/arkts-arkui-componentcontent-c.md) &#124; undefined | 是 | **WaterFlow**组件的头部。<br>默认值：**undefined**。 |
 
 ## itemConstraintSize
 
@@ -409,6 +409,7 @@ onScrollFrameBegin(event: OnScrollFrameBeginCallback)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | 是 | Callback triggered when each frame scrolling starts.<br>**适用版本：** 10 - 19 |
 | event | [OnScrollFrameBeginCallback](arkts-arkui-scroll-comp-onscrollframebegincallback-t.md) | 是 | 每帧滚动开始回调函数。<br>**适用版本：** 20 |
 
 ## onScrollIndex

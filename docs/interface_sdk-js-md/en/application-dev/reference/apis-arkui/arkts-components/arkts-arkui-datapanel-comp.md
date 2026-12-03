@@ -40,6 +40,7 @@ Creates a data panel component.
 
 | Name | Description |
 | --- | --- |
+| [DataPanelAttribute](arkts-arkui-datapanel-comp-attribute.md#datapanelattribute) | In addition to the [universal attributes](arkts-arkui-common-comp-commonmethod-c.md), the following attributes are supported. |
 | [LinearGradient](arkts-arkui-datapanel-comp-lineargradient-c.md) | LinearGradient class |
 
 ### Interfaces

@@ -18,6 +18,26 @@ Virtual file information.
 import { pasteboard } from '@kit.BasicServicesKit';
 ```
 
+## itemInfo
+
+```TypeScript
+itemInfo: VirtualFileItem | VirtualDirItem
+```
+
+Metadata of a file or directory.
+
+**Type:** [VirtualFileItem](arkts-basicservices-pasteboard-virtualfileitem-c.md) &#124; [VirtualDirItem](arkts-basicservices-pasteboard-virtualdiritem-c.md)
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
+
+<!--Device-VirtualFileInfo-itemInfo: VirtualFileItem | VirtualDirItem--><!--Device-VirtualFileInfo-itemInfo: VirtualFileItem | VirtualDirItem-End-->
+
+**System capability:** SystemCapability.MiscServices.Pasteboard
+
 ## onCancel
 
 ```TypeScript
@@ -25,6 +45,8 @@ onCancel: VirtualFileOnCancel
 ```
 
 Callback invoked to cancel the operation of specified virtual files.
+
+**Type:** [VirtualFileOnCancel](arkts-basicservices-pasteboard-virtualfileoncancel-t.md)
 
 **Since:** 26.1.0
 
@@ -44,6 +66,8 @@ onRead: VirtualFileOnRead
 
 Callback invoked to read the content of a specified virtual file.
 
+**Type:** [VirtualFileOnRead](arkts-basicservices-pasteboard-virtualfileonread-t.md)
+
 **Since:** 26.1.0
 
 **Model restriction:** This API can be used only in the stage model.
@@ -62,6 +86,8 @@ onStat?: VirtualFileOnStat
 
 Callback invoked to obtain the metadata of a specified virtual file. This parameter is optional. If left unspecified, when [itemInfo](#iteminfo) contains a [VirtualFileItem](arkts-basicservices-pasteboard-virtualfileitem-c.md), the file size must be specified through [size](arkts-basicservices-pasteboard-virtualfileitem-c.md#size) at copy time.
 
+**Type:** [VirtualFileOnStat](arkts-basicservices-pasteboard-virtualfileonstat-t.md)
+
 **Since:** 26.1.0
 
 **Model restriction:** This API can be used only in the stage model.
@@ -69,25 +95,5 @@ Callback invoked to obtain the metadata of a specified virtual file. This parame
 **Atomic service API:** This API can be used in atomic services since API version 26.1.0.
 
 <!--Device-VirtualFileInfo-onStat?: VirtualFileOnStat--><!--Device-VirtualFileInfo-onStat?: VirtualFileOnStat-End-->
-
-**System capability:** SystemCapability.MiscServices.Pasteboard
-
-## itemInfo
-
-```TypeScript
-itemInfo: VirtualFileItem | VirtualDirItem
-```
-
-Metadata of a file or directory.
-
-**Type:** [VirtualFileItem](arkts-basicservices-pasteboard-virtualfileitem-c.md) &#124; [VirtualDirItem](arkts-basicservices-pasteboard-virtualdiritem-c.md)
-
-**Since:** 26.1.0
-
-**Model restriction:** This API can be used only in the stage model.
-
-**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
-
-<!--Device-VirtualFileInfo-itemInfo: VirtualFileItem | VirtualDirItem--><!--Device-VirtualFileInfo-itemInfo: VirtualFileItem | VirtualDirItem-End-->
 
 **System capability:** SystemCapability.MiscServices.Pasteboard

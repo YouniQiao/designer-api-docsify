@@ -112,6 +112,7 @@ XComponent(value: { id: string; type: string; libraryname?: string; controller?:
 
 | 名称 | 说明 |
 | --- | --- |
+| [XComponentAttribute](arkts-arkui-xcomponent-comp-attribute.md) | 定义XComponentAttribute。 |
 | [XComponentController](arkts-arkui-xcomponent-comp-xcomponentcontroller-c.md) | XComponent组件的控制器，可以将此对象绑定至XComponent组件，然后通过控制器来调用组件方法。 |
 
 ### 接口

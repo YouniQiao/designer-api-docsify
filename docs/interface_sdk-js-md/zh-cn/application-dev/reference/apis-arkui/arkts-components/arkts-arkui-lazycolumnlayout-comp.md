@@ -21,3 +21,9 @@ LazyColumnLayout()
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 ## 汇总
+
+### 类
+
+| 名称 | 说明 |
+| --- | --- |
+| [LazyColumnLayoutAttribute](arkts-arkui-lazycolumnlayout-comp-attribute.md) | 定义懒加载列布局属性。 |

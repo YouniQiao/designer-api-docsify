@@ -30,6 +30,7 @@ MovingPhotoView(options: MovingPhotoViewOptions)
 
 | 名称 | 说明 |
 | --- | --- |
+| [MovingPhotoViewAttribute](arkts-medialibrary-movingphotoview-comp-attribute.md) | 定义动态照片属性函数。 |
 | [MovingPhotoViewController](arkts-medialibrary-movingphotoview-comp-movingphotoviewcontroller-c.md) | 定义MovePhotoView控制器。 |
 
 ### 接口

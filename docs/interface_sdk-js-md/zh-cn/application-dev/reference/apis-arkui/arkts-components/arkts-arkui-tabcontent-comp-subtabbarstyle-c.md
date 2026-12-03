@@ -86,7 +86,7 @@ SubTabBarStyle的构造函数。支持ComponentContent设置自定义内容。
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| content | [ResourceStr](../arkts-apis/arkts-arkui-resourcestr-t.md) &#124; ComponentContent | 是 | 页签内的内容。<br>**说明：** <br>1.自定义内容不支持labelStyle属性。<br>2.自定义内容超出页签范围，则不显示超出部分。<br>3.自定义内容小于页签范围，则会居中对齐。<br>4.自定义内容异常或无可用显示组件，则显示空白。 |
+| content | [ResourceStr](../arkts-apis/arkts-arkui-resourcestr-t.md) &#124; [ComponentContent](../arkts-apis/arkts-arkui-componentcontent-c.md) | 是 | 页签内的内容。<br>**说明：** <br>1.自定义内容不支持labelStyle属性。<br>2.自定义内容超出页签范围，则不显示超出部分。<br>3.自定义内容小于页签范围，则会居中对齐。<br>4.自定义内容异常或无可用显示组件，则显示空白。 |
 
 ## id
 
@@ -260,7 +260,7 @@ SubTabBarStyle的静态构造函数。支持ComponentContent设置自定义内�
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| content | [ResourceStr](../arkts-apis/arkts-arkui-resourcestr-t.md) &#124; ComponentContent | 是 | 页签内的内容。支持ComponentContent设置自定义内容。<br>**说明：** <br>1.自定义内容不支持labelStyle属性。<br>2.自定义内容超出页签范围，则不显示超出部分。<br>3.自定义内容小于页签范围，则会居中对齐。<br>4.自定义内容异常或无可用显示组件，则显示空白。 |
+| content | [ResourceStr](../arkts-apis/arkts-arkui-resourcestr-t.md) &#124; [ComponentContent](../arkts-apis/arkts-arkui-componentcontent-c.md) | 是 | 页签内的内容。支持ComponentContent设置自定义内容。<br>**说明：** <br>1.自定义内容不支持labelStyle属性。<br>2.自定义内容超出页签范围，则不显示超出部分。<br>3.自定义内容小于页签范围，则会居中对齐。<br>4.自定义内容异常或无可用显示组件，则显示空白。 |
 
 **返回值：**
 

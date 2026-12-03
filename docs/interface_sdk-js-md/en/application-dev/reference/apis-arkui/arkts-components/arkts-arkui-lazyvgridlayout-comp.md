@@ -60,3 +60,4 @@ Creates a vertical lazy-loading grid layout container.
 | Name | Description |
 | --- | --- |
 | [LazyGridLayoutAttribute](arkts-arkui-lazyvgridlayout-comp-lazygridlayoutattribute-c.md) | Defines the lazy grid layout attribute. |
+| [LazyVGridLayoutAttribute](arkts-arkui-lazyvgridlayout-comp-attribute.md#lazyvgridlayoutattribute) | In addition to the [universal attributes](arkts-arkui-common-comp-commonmethod-c.md), the following attributes are supported. |

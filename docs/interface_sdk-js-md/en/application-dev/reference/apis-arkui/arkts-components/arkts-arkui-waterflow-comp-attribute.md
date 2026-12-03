@@ -205,7 +205,7 @@ This attribute is independent of the **footer** and **footerContent** in [WaterF
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| builder | [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) &#124; ComponentContent &#124; undefined | Yes | Footer of the **WaterFlow** component. <br>Default value: **undefined**. |
+| builder | [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) &#124; [ComponentContent](../arkts-apis/arkts-arkui-componentcontent-c.md) &#124; undefined | Yes | Footer of the **WaterFlow** component. <br>Default value: **undefined**. |
 
 ## friction
 
@@ -253,7 +253,7 @@ Sets the header of the **WaterFlow** component. The header is displayed at the s
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| builder | [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) &#124; ComponentContent &#124; undefined | Yes | Header of the **WaterFlow** component. <br>Default value: **undefined**. |
+| builder | [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) &#124; [ComponentContent](../arkts-apis/arkts-arkui-componentcontent-c.md) &#124; undefined | Yes | Header of the **WaterFlow** component. <br>Default value: **undefined**. |
 
 ## itemConstraintSize
 
@@ -409,6 +409,7 @@ This event is not triggered in the following scenarios:
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Callback triggered when each frame scrolling starts.<br>**Since:** 10 - 19 |
 | event | [OnScrollFrameBeginCallback](arkts-arkui-scroll-comp-onscrollframebegincallback-t.md) | Yes | Callback triggered when each frame scrolling starts.<br>**Since:** 20 |
 
 ## onScrollIndex

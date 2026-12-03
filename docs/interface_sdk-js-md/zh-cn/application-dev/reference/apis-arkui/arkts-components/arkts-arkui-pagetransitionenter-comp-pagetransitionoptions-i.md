@@ -26,7 +26,7 @@ curve?: Curve | string | ICurve
 
 默认值：Curve.Linear
 
-**类型：** Curve &#124; string &#124; ICurve
+**类型：** Curve &#124; string &#124; [ICurve](arkts-arkui-common-comp-icurve-i.md)
 
 **默认值：** Curve.Linear
 

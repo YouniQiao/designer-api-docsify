@@ -116,7 +116,7 @@ onActionCancel(event: Callback<GestureEvent>): PanGestureInterface
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| event | Callback&lt;[GestureEvent](arkts-arkui-tapgesture-comp-gestureevent-i.md)&gt; | 是 | 滑动手势取消回调。 |
+| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;[GestureEvent](arkts-arkui-tapgesture-comp-gestureevent-i.md)&gt; | 是 | 滑动手势取消回调。 |
 
 **返回值：**
 

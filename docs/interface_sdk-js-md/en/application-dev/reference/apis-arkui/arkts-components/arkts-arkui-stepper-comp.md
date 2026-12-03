@@ -35,3 +35,9 @@ Creates a **Stepper** component.
 | value | { index?: number } | No | Index of the **StepperItem** that is currently displayed. <br>Default value: **0** <br>Since API version 10, this parameter supports two-way binding through [$$](../../../ui/state-management/arkts-two-way-sync.md). |
 
 ## Summary
+
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [StepperAttribute](arkts-arkui-stepper-comp-attribute.md#stepperattribute) | Defines the stepper attribute functions |

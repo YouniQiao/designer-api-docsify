@@ -58,6 +58,7 @@ alt(value: string | Resource | PixelMap)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| value | string &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) | 是 | 加载过程中显示的占位图。支持本地图片（PNG、JPG、BMP、SVG、GIF 或 HEIF 格式），但不支持在线图片。<br>- 支持 Base64 字符串。<br>- 支持以 **file://** 路径为前缀的字符串（应用沙箱 URI：**file://<bundleName>/<sandboxPath>**）。有关如何构造应用沙箱路径 URI 的详细信息，请参见[constructor](../../apis-core-file-kit/arkts-apis/arkts-corefile-fileuri-fileuri-c.md#constructor)。沙箱路径必须使用[fileUri.getUriFromPath(path)](../../apis-core-file-kit/arkts-apis/arkts-corefile-fileuri-geturifrompath-f.md) API 转换为应用沙箱 URI 后再传入以进行显示。此外，请确保应用具有指定路径下文件的读取权限。<br>默认值：**null**<br>当该值从有效值（可正确解析并加载的图片资源）切换为无效值（无法解析或加载的图片路径）时，组件将保留先前成功加载的图片内容，不会清除或重置它。<br>**适用版本：** 7 - 11 |
 | value | string &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) &#124; [PixelMap](arkts-arkui-common-comp-pixelmap-t.md) | 是 | 设置图片加载过程中显示的占位图，支持本地图片（png、jpg、bmp、svg、gif和heif类型），支持[PixelMap](../../apis-image-kit/arkts-apis/arkts-image-image-pixelmap-i.md)类型图片，不支持网络图片。<br>- 支持`Base64`字符串。<br>- 支持file://路径前缀的字符串，应用沙箱URI：file://<bundleName>/<sandboxPath>。应用沙箱路径URI构造可参考[constructor](../../apis-core-file-kit/arkts-apis/arkts-corefile-fileuri-fileuri-c.md#constructor)。沙箱路径需要使用[fileUri.getUriFromPath(path)](../../apis-core-file-kit/arkts-apis/arkts-corefile-fileuri-geturifrompath-f.md)方法将路径转换为应用沙箱URI，然后传入显示。同时需要保证目录包路径下的文件有可读权限。<br>默认值：null<br>由有效值（可正常解析并加载的图片资源）切换为无效值（无法解析或加载的图片路径）时，组件保持显示此前成功加载的图片内容，不进行清除或重置操作。<br>**适用版本：** 12 |
 
 ## alt
@@ -186,6 +187,7 @@ colorFilter(value: ColorFilter | DrawingColorFilter)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| value | [ColorFilter](../arkts-apis/arkts-arkui-colorfilter-c.md) | 是 | 1. 图片的颜色滤镜。输入参数为一个 4 x 5 的 RGBA 变换矩阵。         2. 从 API 版本 12 开始，可以使用 **@ohos.graphics.drawing** can be used as an input parameter since API version 12.<br>**NOTE:** <br>This parameter is not available for SVG images in API version 11 and earlier versions.<br>The DrawingColorfilter type can be used in atomic services since API version 12. For SVG sources, the effect only applies when the **stroke** property is set (regardless of the value).<br>Since API version 21, when [supportSvg2](#supportsvg2) is set to **true**, **colorFilter** takes effect on the entire SVG image source.<br>**适用版本：** 9 - 11 |
 | value | [ColorFilter](../arkts-apis/arkts-arkui-colorfilter-c.md) &#124; [DrawingColorFilter](arkts-arkui-image-comp-drawingcolorfilter-t.md) | 是 | 1. 给图像设置颜色滤镜效果，入参为一个4x5的RGBA转换矩阵。<br>2. 从API version12开始支持@ ohos.graphics.drawing的ColorFilter类型作为入参。<br>**说明：** <br>API version 11及之前，SVG类型图源不支持该属性。<br>从API version 12开始，该接口中的DrawingColorFilter类型支持在原子化服务中使用。其中，SVG类型的图源只有设置了stroke属性（无论是否有值）才会生效。<br>从API version 21开始，当[supportSvg2](#supportsvg2)属性设置为true时，colorFilter属性对整个SVG图源起作用。<br>**适用版本：** 12 |
 
 ## colorFilter
@@ -438,7 +440,7 @@ fillColor(color: ResourceColor | ColorContent | ColorMetrics)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| color | [ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md) &#124; [ColorContent](arkts-arkui-image-comp-colorcontent-c.md) &#124; ColorMetrics | 是 | 设置填充颜色。 <br>**说明：** <br> 默认不对组件进行填充。当传入异常值时，系统将使用默认的主题色：浅色模式下为黑色，深色模式下为白色。 <br>从API version 21开始，当[supportSvg2](#supportsvg2)设置为true时，fillColor依赖SVG图源中fill属性的参数配置。当SVG图源中fill属性为'none'时，fillColor不生效。当supportSvg2设置为false时，fillColor生效，替换SVG图片中所有可绘制元素的填充颜色。 |
+| color | [ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md) &#124; [ColorContent](arkts-arkui-image-comp-colorcontent-c.md) &#124; [ColorMetrics](../arkts-apis/arkts-arkui-graphics-colormetrics-c.md) | 是 | 设置填充颜色。 <br>**说明：** <br> 默认不对组件进行填充。当传入异常值时，系统将使用默认的主题色：浅色模式下为黑色，深色模式下为白色。 <br>从API version 21开始，当[supportSvg2](#supportsvg2)设置为true时，fillColor依赖SVG图源中fill属性的参数配置。当SVG图源中fill属性为'none'时，fillColor不生效。当supportSvg2设置为false时，fillColor生效，替换SVG图片中所有可绘制元素的填充颜色。 |
 
 ## fitOriginalSize
 
@@ -958,6 +960,7 @@ onError(callback: ImageErrorCallback)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| callback | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | 是 | Callback triggered when an error occurs during image loading.<br>**NOTE:** <br>You are advised to use this callback to quickly identify the cause of image loading failures. For details, see the [ImageError](arkts-arkui-image-comp-imageerror-i.md) error codes.<br>**适用版本：** 9 - 10 |
 | callback | [ImageErrorCallback](arkts-arkui-image-comp-imageerrorcallback-t.md) | 是 | 图片加载异常时触发的回调。<br>**说明：** <br>建议开发者使用此回调，可快速确认图片加载失败时的具体原因，参见[ImageError](arkts-arkui-image-comp-imageerror-i.md)的错误信息详细介绍。<br>**适用版本：** 11 |
 
 ## onFinish
@@ -1134,6 +1137,7 @@ sourceSize(value: ImageSourceSize)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| value | object | 是 | Decoding size of the image. This parameter can be used to reduce the image resolution when the image display size needs to be smaller than the component size. When this parameter is used with **ImageFit.None** of the [objectFit](#objectfit) API, a small image can be displayed in the component.<br>**适用版本：** 7 - 17 |
 | value | [ImageSourceSize](arkts-arkui-image-comp-imagesourcesize-i.md) | 是 | 图片解码尺寸参数，降低图片的分辨率，常用于需要让图片显示尺寸比组件尺寸更小的场景。和[objectFit](#objectfit)接口的ImageFit.None配合使用时可在组件内显示小图。<br>**适用版本：** 18 |
 
 ## supportSvg2

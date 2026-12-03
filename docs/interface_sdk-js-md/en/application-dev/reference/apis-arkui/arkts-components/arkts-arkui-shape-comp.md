@@ -84,6 +84,12 @@ Draws the **Shape** component. After being called, it creates a **Shape** object
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [ShapeAttribute](arkts-arkui-shape-comp-attribute.md#shapeattribute) | The [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) and [universal drawing attributes](arkts-arkui-common-comp-commonmethod-c.md) are supported. |
+
 ### Interfaces
 
 | Name | Description |

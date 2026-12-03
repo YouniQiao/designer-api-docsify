@@ -136,6 +136,7 @@ onChange(callback: OnCheckboxChangeCallback)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| callback | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | 是 | 返回选中的状态，true表示已选中，false表示未选中。<br>**适用版本：** 8 - 17 |
 | callback | [OnCheckboxChangeCallback](arkts-arkui-checkbox-comp-oncheckboxchangecallback-t.md) | 是 | 返回选中的状态，true表示已选中，false表示未选中。<br>**适用版本：** 18 |
 
 ## onChange

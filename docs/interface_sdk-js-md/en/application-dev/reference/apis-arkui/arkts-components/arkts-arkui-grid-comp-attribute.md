@@ -564,7 +564,7 @@ Triggered when the edit mode state of [enableEditMode](#enableeditmode) changes.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | Callback&lt;boolean&gt; &#124; undefined | Yes | Callback invoked when the edit mode state changes. The callback parameter is of the boolean type. The value **true** indicates entering the edit mode, and **false** indicates exiting the edit mode. <br>If **undefined** is passed in, the callback is canceled. |
+| callback | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;boolean&gt; &#124; undefined | Yes | Callback invoked when the edit mode state changes. The callback parameter is of the boolean type. The value **true** indicates entering the edit mode, and **false** indicates exiting the edit mode. <br>If **undefined** is passed in, the callback is canceled. |
 
 ## onItemDragEnter
 
@@ -668,6 +668,7 @@ Automatic scrolling when dragging to the edge of the **Grid** is not supported. 
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Callback triggered when the drag of a **GridItem** starts. <br>In API version 22 and earlier versions, the type of this parameter is **(event: ItemDragInfo, itemIndex: number) =&gt; (() =&gt; any) &#124; void**. For the meanings of the **event** and **itemIndex** parameters, see [OnItemDragStartCallback](arkts-arkui-common-comp-onitemdragstartcallback-t.md).<br>**Since:** 8 - 22 |
 | event | [OnItemDragStartCallback](arkts-arkui-common-comp-onitemdragstartcallback-t.md) | Yes | Callback triggered when the drag of a **GridItem** starts. <br>In API version 22 and earlier versions, the type of this parameter is **(event: ItemDragInfo, itemIndex: number) =&gt; (() =&gt; any) &#124; void**. For the meanings of the **event** and **itemIndex** parameters, see [OnItemDragStartCallback](arkts-arkui-common-comp-onitemdragstartcallback-t.md).<br>**Since:** 23 |
 
 ## onItemDrop
@@ -810,6 +811,7 @@ This event is not triggered in the following scenarios:
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Callback triggered when each frame scrolling starts.<br>**Since:** 10 - 19 |
 | event | [OnScrollFrameBeginCallback](arkts-arkui-scroll-comp-onscrollframebegincallback-t.md) | Yes | Callback triggered when each frame scrolling starts.<br>**Since:** 20 |
 
 ## onScrollIndex

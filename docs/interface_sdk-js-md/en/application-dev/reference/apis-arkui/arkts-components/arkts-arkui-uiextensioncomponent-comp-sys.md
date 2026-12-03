@@ -49,6 +49,14 @@ Construct the UIExtensionComponent.<br> Called when the UIExtensionComponent is 
 ## Summary
 
 <!--Del-->
+### Classes(System API)
+
+| Name | Description |
+| --- | --- |
+| [UIExtensionComponentAttribute](arkts-arkui-uiextensioncomponent-comp-attribute.md#uiextensioncomponentattribute-system-api) | The [universal attributes](arkts-arkui-common-comp.md) are supported. |
+<!--DelEnd-->
+
+<!--Del-->
 ### Interfaces(System API)
 
 | Name | Description |

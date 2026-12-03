@@ -39,3 +39,9 @@ Defines the constructor of SymbolSpan.
 | value | [Resource](../arkts-apis/arkts-arkui-resource-t.md) | Yes | Resource reference of the SymbolSpan component, for example, $r('sys.symbol.ohos_wifi'). Only system preset symbol resources are supported. Referencing a non-symbol resource will cause display exceptions. |
 
 ## Summary
+
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [SymbolSpanAttribute](arkts-arkui-symbolspan-comp-attribute.md#symbolspanattribute) | The [universal attributes](arkts-arkui-common-comp.md) are not supported. Only the following attributes are supported. |

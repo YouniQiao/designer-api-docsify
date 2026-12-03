@@ -28,6 +28,22 @@ BRIGHTNESS = 1
 
 **系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
 
+## HARMONY_SHARE
+
+```TypeScript
+HARMONY_SHARE = 7
+```
+
+鸿蒙分享
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-ControlPanelTopToggleType-HARMONY_SHARE = 7--><!--Device-ControlPanelTopToggleType-HARMONY_SHARE = 7-End-->
+
+**系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
+
 ## HOTSPOT
 
 ```TypeScript
@@ -41,6 +57,22 @@ HOTSPOT = 5
 **模型约束：** 此接口仅可在Stage模型下使用。
 
 <!--Device-ControlPanelTopToggleType-HOTSPOT = 5--><!--Device-ControlPanelTopToggleType-HOTSPOT = 5-End-->
+
+**系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
+
+## KEYBOARD_MOUSE_SHARING
+
+```TypeScript
+KEYBOARD_MOUSE_SHARING = 9
+```
+
+键鼠共享
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-ControlPanelTopToggleType-KEYBOARD_MOUSE_SHARING = 9--><!--Device-ControlPanelTopToggleType-KEYBOARD_MOUSE_SHARING = 9-End-->
 
 **系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
 
@@ -121,5 +153,21 @@ VOLUME_BRIGHTNESS_SLIDER = 4
 **模型约束：** 此接口仅可在Stage模型下使用。
 
 <!--Device-ControlPanelTopToggleType-VOLUME_BRIGHTNESS_SLIDER = 4--><!--Device-ControlPanelTopToggleType-VOLUME_BRIGHTNESS_SLIDER = 4-End-->
+
+**系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
+
+## WIRELESS_CAST
+
+```TypeScript
+WIRELESS_CAST = 8
+```
+
+无线投屏
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-ControlPanelTopToggleType-WIRELESS_CAST = 8--><!--Device-ControlPanelTopToggleType-WIRELESS_CAST = 8-End-->
 
 **系统能力：** SystemCapability.Customization.EnterpriseDeviceManager

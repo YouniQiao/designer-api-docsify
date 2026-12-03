@@ -72,6 +72,7 @@ ListItem(value?: string)
 
 | 名称 | 说明 |
 | --- | --- |
+| [ListItemAttribute](arkts-arkui-listitem-comp-attribute.md) | 除支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)外，还支持以下属性： |
 | [ListItemSwipeActionManager](arkts-arkui-listitem-comp-listitemswipeactionmanager-c.md) | ListItem划出菜单的管理器。 |
 
 ### 接口

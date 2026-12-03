@@ -60,6 +60,12 @@ Constructor used to draw an ellipse. After being called, it creates an **Ellipse
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [EllipseAttribute](arkts-arkui-ellipse-comp-attribute.md#ellipseattribute) | The [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) and [universal attributes for drawing components](arkts-arkui-common-comp-commonmethod-c.md) are supported. |
+
 ### Interfaces
 
 | Name | Description |

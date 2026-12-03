@@ -77,6 +77,12 @@ Creates a horizontal linear layout container. You can set the spacing between ch
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [RowAttribute](arkts-arkui-row-comp-attribute.md#rowattribute) | The [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) are supported. |
+
 ### Interfaces
 
 | Name | Description |

@@ -77,6 +77,12 @@ Creates a vertical linear layout container. You can set the spacing between chil
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [ColumnAttribute](arkts-arkui-column-comp-attribute.md#columnattribute) | The [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) are supported. |
+
 ### Interfaces
 
 | Name | Description |

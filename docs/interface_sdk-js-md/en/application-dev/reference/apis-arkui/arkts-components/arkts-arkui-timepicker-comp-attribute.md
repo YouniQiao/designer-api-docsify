@@ -348,7 +348,7 @@ The difference from the [onChange](#onchange) event is that this event is trigge
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | Callback&lt;[TimePickerResult](arkts-arkui-timepicker-comp-timepickerresult-i.md)&gt; | Yes | Callback triggered during the scrolling of the time picker when an item enters the divider area. |
+| callback | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;[TimePickerResult](arkts-arkui-timepicker-comp-timepickerresult-i.md)&gt; | Yes | Callback triggered during the scrolling of the time picker when an item enters the divider area. |
 
 ## selectedTextStyle
 

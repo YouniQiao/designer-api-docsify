@@ -36,6 +36,12 @@ Defines the constructor of ImageSpan.
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [ImageSpanAttribute](arkts-arkui-imagespan-comp-attribute.md#imagespanattribute) | The attributes inherit from [BaseSpan](arkts-arkui-span-comp-basespan-c.md). Among the universal attributes, [size](arkts-arkui-common-comp-commonmethod-c.md), [background](arkts-arkui-common-comp-commonmethod-c.md), and [border](arkts-arkui-common-comp-commonmethod-c.md) are supported. |
+
 ### Interfaces
 
 | Name | Description |

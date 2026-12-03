@@ -64,6 +64,12 @@ Grid(scroller?: Scroller, layoutOptions?: GridLayoutOptions)
 
 ## 汇总
 
+### 类
+
+| 名称 | 说明 |
+| --- | --- |
+| [GridAttribute](arkts-arkui-grid-comp-attribute.md) | 除支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)和[滚动组件通用属性](arkts-arkui-common-comp-scrollablecommonmethod-c.md)外，还支持以下属性： |
+
 ### 接口
 
 | 名称 | 说明 |

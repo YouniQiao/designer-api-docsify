@@ -48,6 +48,7 @@ TextPicker(options?: TextPickerOptions)
 
 | 名称 | 说明 |
 | --- | --- |
+| [TextPickerAttribute](arkts-arkui-textpicker-comp-attribute.md) | 除支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)外，还支持以下属性： |
 | [TextPickerDialog](arkts-arkui-textpicker-comp-textpickerdialog-c.md) | 根据指定的选择范围创建文本滑动选择器，展示在弹窗上。该组件适用于设置页面、表单录入、数据筛选等需要用户从预设选项中选择文本的场景。 |
 
 ### 接口

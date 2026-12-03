@@ -29,3 +29,9 @@ Divider()
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 ## 汇总
+
+### 类
+
+| 名称 | 说明 |
+| --- | --- |
+| [DividerAttribute](arkts-arkui-divider-comp-attribute.md) | 支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)。 |

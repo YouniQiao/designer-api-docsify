@@ -38,3 +38,9 @@ SymbolSpan(value: Resource)
 | value | [Resource](../arkts-apis/arkts-arkui-resource-t.md) | 是 | SymbolSpan组件的资源引用，如 $r('sys.symbol.ohos_wifi')。仅支持系统预置的symbol资源，引用非symbol资源将显示异常。 |
 
 ## 汇总
+
+### 类
+
+| 名称 | 说明 |
+| --- | --- |
+| [SymbolSpanAttribute](arkts-arkui-symbolspan-comp-attribute.md) | 不支持[通用属性](arkts-arkui-common-comp.md)，支持以下属性： |

@@ -215,7 +215,7 @@ Default value:
 
 LengthMetrics.resource(`$r('sys.float.margin_right')`)
 
-**Type:** LengthMetrics
+**Type:** [LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md)
 
 **Default:** LengthMetrics.resource($r('sys.float.margin_right'))
 
@@ -246,7 +246,7 @@ Default value:
 
 LengthMetrics.resource(**$r('sys.float.margin_left')**)
 
-**Type:** LengthMetrics
+**Type:** [LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md)
 
 **Default:** LengthMetrics.resource($r('sys.float.margin_left'))
 

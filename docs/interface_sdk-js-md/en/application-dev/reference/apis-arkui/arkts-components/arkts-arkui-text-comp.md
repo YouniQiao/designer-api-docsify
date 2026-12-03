@@ -50,6 +50,7 @@ Defines the constructor of Text.
 
 | Name | Description |
 | --- | --- |
+| [TextAttribute](arkts-arkui-text-comp-attribute.md#textattribute) | In addition to the [universal attributes](arkts-arkui-common-comp-commonmethod-c.md), the following attributes are supported. |
 | [TextController](arkts-arkui-text-comp-textcontroller-c.md) | Defines the controller of the **Text** component. |
 
 ### Interfaces

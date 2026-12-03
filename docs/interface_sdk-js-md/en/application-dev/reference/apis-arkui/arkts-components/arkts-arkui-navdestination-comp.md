@@ -43,6 +43,12 @@ Creates the root container for a subpage in [Navigation](arkts-arkui-navigation-
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [NavDestinationAttribute](arkts-arkui-navdestination-comp-attribute.md#navdestinationattribute) | The [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) are supported. |
+
 ### Interfaces
 
 | Name | Description |

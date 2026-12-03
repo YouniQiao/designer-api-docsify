@@ -120,46 +120,6 @@ Bluetooth device type. Default value: Empty.
 
 **System API:** This is a system API.
 
-## dailyDurationThreshold
-
-```TypeScript
-dailyDurationThreshold?: number
-```
-
-Daily usage duration threshold. Unit: min. The value must be an integer within [0,1440]. Default value: Empty.
-
-**Type:** number
-
-**Since:** 26.1.0
-
-**Model restriction:** This API can be used only in the stage model.
-
-<!--Device-SystemEventAttributes-dailyDurationThreshold?: int--><!--Device-SystemEventAttributes-dailyDurationThreshold?: int-End-->
-
-**System capability:** SystemCapability.MultimodalAwareness.DeviceStatus
-
-**System API:** This is a system API.
-
-## durationThreshold
-
-```TypeScript
-durationThreshold?: number
-```
-
-Single-use duration threshold. Unit: min. The value should be an integer. Default value: Empty.
-
-**Type:** number
-
-**Since:** 26.1.0
-
-**Model restriction:** This API can be used only in the stage model.
-
-<!--Device-SystemEventAttributes-durationThreshold?: int--><!--Device-SystemEventAttributes-durationThreshold?: int-End-->
-
-**System capability:** SystemCapability.MultimodalAwareness.DeviceStatus
-
-**System API:** This is a system API.
-
 ## kind
 
 ```TypeScript

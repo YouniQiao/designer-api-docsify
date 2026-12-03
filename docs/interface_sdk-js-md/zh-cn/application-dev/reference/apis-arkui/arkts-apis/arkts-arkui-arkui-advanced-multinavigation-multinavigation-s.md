@@ -33,6 +33,28 @@ MultiNavigation是一个支持分栏导航的组件，提供多层页面栈管�
 import { SplitPolicy, MultiNavigation, MultiNavPathStack } from '@kit.ArkUI';
 ```
 
+## multiStack
+
+```TypeScript
+multiStack: MultiNavPathStack
+```
+
+设置路由栈。
+
+**类型：** [MultiNavPathStack](arkts-arkui-arkui-advanced-multinavigation-multinavpathstack-c.md)
+
+**起始版本：** 14
+
+**装饰器类型：** @State
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本14开始，该接口支持在原子化服务中使用。
+
+<!--Device-MultiNavigation-multiStack: MultiNavPathStack--><!--Device-MultiNavigation-multiStack: MultiNavPathStack-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
 ## navDestination
 
 ```TypeScript
@@ -40,6 +62,8 @@ navDestination: NavDestinationBuildFunction
 ```
 
 设置加载目标页面的路由规则。
+
+**类型：** [NavDestinationBuildFunction](arkts-arkui-navdestinationbuildfunction-t.md)
 
 **起始版本：** 14
 
@@ -61,6 +85,8 @@ onHomeShowOnTop?: OnHomeShowOnTopCallback
 
 设置主页处于栈顶时的回调。不传入时不监听主页栈顶状态变化。
 
+**类型：** [OnHomeShowOnTopCallback](arkts-arkui-onhomeshowontopcallback-t.md)
+
 **起始版本：** 14
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -79,6 +105,8 @@ onNavigationModeChange?: OnNavigationModeChangeCallback
 
 设置MultiNavigation模式变更时的回调。当需要在导航模式变化时执行特定业务逻辑（如调整页面布局、更新UI状态等）时传入此回调。不传入时不监听导航模式变更事件，导航模式变更时无回调触发。
 
+**类型：** [OnNavigationModeChangeCallback](arkts-arkui-onnavigationmodechangecallback-t.md)
+
 **起始版本：** 14
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -86,27 +114,5 @@ onNavigationModeChange?: OnNavigationModeChangeCallback
 **原子化服务API：** 从API版本14开始，该接口支持在原子化服务中使用。
 
 <!--Device-MultiNavigation-onNavigationModeChange?: OnNavigationModeChangeCallback--><!--Device-MultiNavigation-onNavigationModeChange?: OnNavigationModeChangeCallback-End-->
-
-**系统能力：** SystemCapability.ArkUI.ArkUI.Full
-
-## multiStack
-
-```TypeScript
-multiStack: MultiNavPathStack
-```
-
-设置路由栈。
-
-**类型：** [MultiNavPathStack](arkts-arkui-arkui-advanced-multinavigation-multinavpathstack-c.md)
-
-**起始版本：** 14
-
-**装饰器类型：** @State
-
-**模型约束：** 此接口仅可在Stage模型下使用。
-
-**原子化服务API：** 从API版本14开始，该接口支持在原子化服务中使用。
-
-<!--Device-MultiNavigation-multiStack: MultiNavPathStack--><!--Device-MultiNavigation-multiStack: MultiNavPathStack-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full

@@ -32,7 +32,7 @@ function createNdefMessage(data: number[]): NdefMessage
 
 | 类型 | 说明 |
 | --- | --- |
-| NdefMessage | NDEF标签的Message，详见NDEF技术规范《NFCForum-TS-NDEF_1.0》。 |
+| [NdefMessage](arkts-connectivity-nfctech-ndefmessage-i.md) | NDEF标签的Message，详见NDEF技术规范《NFCForum-TS-NDEF_1.0》。 |
 
 **错误码：**
 
@@ -67,7 +67,7 @@ function createNdefMessage(ndefRecords: NdefRecord[]): NdefMessage
 
 | 类型 | 说明 |
 | --- | --- |
-| NdefMessage | NDEF标签的Message，详见NDEF技术规范《NFCForum-TS-NDEF_1.0》。 |
+| [NdefMessage](arkts-connectivity-nfctech-ndefmessage-i.md) | NDEF标签的Message，详见NDEF技术规范《NFCForum-TS-NDEF_1.0》。 |
 
 **错误码：**
 

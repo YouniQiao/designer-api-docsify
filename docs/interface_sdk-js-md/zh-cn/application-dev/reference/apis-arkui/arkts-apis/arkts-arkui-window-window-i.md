@@ -2922,6 +2922,7 @@ maximize(presentation?: MaximizePresentation): Promise<void>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| presentation | [MaximizePresentation](arkts-arkui-window-maximizepresentation-e.md) | 否 | set window presentation when maximize.<br>**适用版本：** 12 - 19 |
 | presentation | [MaximizePresentation](arkts-arkui-window-maximizepresentation-e.md) | 否 | 主窗口或子窗口最大化时的布局枚举。默认值window.MaximizePresentation.ENTER_IMMERSIVE，即默认最大化时进入全屏模式。 |
 
 **返回值：**
@@ -3958,6 +3959,8 @@ off(type: 'avoidAreaChange', callback?: Callback<AvoidAreaOptions>): void
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | 'avoidAreaChange' | 是 | 监听事件，固定为'avoidAreaChange'，即系统避让区变化事件。 |
+| callback | [Callback](arkts-arkui-window-callback-i.md)&lt;{ type: AvoidAreaType, area: AvoidArea }&gt; | 否 | 回调函数。返回当前避让区以及避让区类型。如果传入参数，则关闭该监听。如果未传入参数，则关闭所有系统避让区变化的监听。<br>**适用版本：** 9 - 11 |
+| callback | [Callback](arkts-arkui-window-callback-i.md)&lt;[AvoidAreaOptions](arkts-arkui-window-avoidareaoptions-i.md)&gt; | 否 | 回调函数。返回当前避让区以及避让区类型。如果传入参数，则关闭该监听。如果未传入参数，则关闭所有系统避让区变化的监听。<br>**适用版本：** 12 - 19 |
 | callback | [Callback](arkts-arkui-window-callback-i.md)&lt;[AvoidAreaOptions](arkts-arkui-window-avoidareaoptions-i.md)&gt; | 否 | 回调函数。返回当前避让区以及避让区类型。如果传入参数，则关闭该监听。如果未传入参数，则关闭所有系统避让区变化的监听。<br>**适用版本：** 20 |
 
 **错误码：**
@@ -4352,6 +4355,7 @@ off(type: 'windowVisibilityChange', callback?: Callback<boolean>): void
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | 'windowVisibilityChange' | 是 | 监听事件，固定为'windowVisibilityChange'，即本窗口可见状态变化的事件。 |
+| callback | [Callback](arkts-arkui-window-callback-i.md)&lt;boolean&gt; | 否 | 回调函数。当本窗口可见状态发生变化时的回调。如果传入参数，则关闭该监听。如果未传入参数，则关闭所有本窗口可见状态变化事件的回调。<br>**适用版本：** 11 |
 | callback | [Callback](arkts-arkui-window-callback-i.md)&lt;boolean&gt; | 否 | 回调函数。当本窗口可见状态发生变化时的回调。如果传入参数，则关闭该监听。如果未传入参数，则关闭所有本窗口可见状态变化事件的回调。<br>**适用版本：** 12 |
 
 **错误码：**
@@ -5613,6 +5617,7 @@ on(type: 'avoidAreaChange', callback: Callback<AvoidAreaOptions>): void
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | 'avoidAreaChange' | 是 | 监听事件，固定为'avoidAreaChange'，即系统避让区变化事件。 |
+| callback | [Callback](arkts-arkui-window-callback-i.md)&lt;{ type: AvoidAreaType, area: AvoidArea }&gt; | 是 | 回调函数。返回当前避让区以及避让区类型。<br>**适用版本：** 9 - 11 |
 | callback | [Callback](arkts-arkui-window-callback-i.md)&lt;[AvoidAreaOptions](arkts-arkui-window-avoidareaoptions-i.md)&gt; | 是 | 回调函数。返回当前避让区以及避让区类型。<br>**适用版本：** 12 |
 
 **错误码：**
@@ -9924,6 +9929,7 @@ Stage模型下，该接口需要在[loadContent()](#loadcontent-1)或[setUIConte
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| color | string | 是 | the specified color.<br>**适用版本：** 9 - 17 |
 | color | string &#124; [ColorMetrics](arkts-arkui-graphics-colormetrics-c.md) | 是 | 需要设置的背景色，为十六进制RGB或ARGB颜色，不区分大小写，例如'#00FF00'或'#FF00FF00'。从API version 18开始，此参数支持ColorMetrics类型。<br>**适用版本：** 18 |
 
 **错误码：**

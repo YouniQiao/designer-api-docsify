@@ -348,7 +348,7 @@ onEnterSelectedArea(callback: Callback<TimePickerResult>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | Callback&lt;[TimePickerResult](arkts-arkui-timepicker-comp-timepickerresult-i.md)&gt; | 是 | 滑动TimePicker过程中，选项进入分割线区域时触发的回调。 |
+| callback | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;[TimePickerResult](arkts-arkui-timepicker-comp-timepickerresult-i.md)&gt; | 是 | 滑动TimePicker过程中，选项进入分割线区域时触发的回调。 |
 
 ## selectedTextStyle
 

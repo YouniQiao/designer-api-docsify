@@ -17,3 +17,15 @@ WithEnv组件用于为子组件树设置局部环境变量作用域。开发者�
 支持单个子组件。
 
 ## 汇总
+
+### 类
+
+| 名称 | 说明 |
+| --- | --- |
+| [WithEnvAttribute](arkts-arkui-withenv-comp-attribute.md) | 定义WithEnv组件的属性功能。 |
+
+### 类型
+
+| 名称 | 说明 |
+| --- | --- |
+| [WithEnvInterface](arkts-arkui-withenv-comp-withenvinterface-t.md) | 定义WithEnv组件的类型。 |

@@ -35,6 +35,12 @@ AlphabetIndexer(options: AlphabetIndexerOptions)
 
 ## 汇总
 
+### 类
+
+| 名称 | 说明 |
+| --- | --- |
+| [AlphabetIndexerAttribute](arkts-arkui-alphabetindexer-comp-attribute.md) | [width](arkts-arkui-common-comp-commonmethod-c.md#width-1)属性设置"auto"时表示自适应宽度，宽度会随索引项最大宽度变化。 |
+
 ### 接口
 
 | 名称 | 说明 |

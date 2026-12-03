@@ -122,7 +122,7 @@ Triggered when the currently selected navigation index changes. The callback pro
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| event | Callback&lt;number&gt; | Yes | Callback invoked when the index of the currently displayed selected indicator changes. The callback parameter is the index value of the currently selected indicator. |
+| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;number&gt; | Yes | Callback invoked when the index of the currently displayed selected indicator changes. The callback parameter is the index value of the currently selected indicator. |
 
 ## style
 

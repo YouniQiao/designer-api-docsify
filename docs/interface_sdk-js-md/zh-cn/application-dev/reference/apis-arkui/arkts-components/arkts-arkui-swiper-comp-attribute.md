@@ -194,7 +194,8 @@ curve(value: Curve | string | ICurve)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | Curve &#124; string &#124; ICurve | 是 | Swiper的动画曲线。<br>string类型来源[curves.init](../arkts-apis/arkts-arkui-curves-init-f.md)，[curves.steps](../arkts-apis/arkts-arkui-curves-steps-f.md)，[curves.cubicBezier](../arkts-apis/arkts-arkui-curves-cubicbezier-f.md)，[curves.spring](../arkts-apis/arkts-arkui-curves-spring-f.md)函数从API version 9开始废弃，推荐使用Curve和ICurve类型。<br>默认值：[interpolatingSpring](../arkts-apis/arkts-arkui-curves-interpolatingspring-f.md)(-1, 1, 328, 34)<br>**适用版本：** 8 - 9 |
+| value | Curve &#124; string | 是 | Animation curve.<br>The **string** type is deprecated since API version 9 (see [curves.init](../arkts-apis/arkts-arkui-curves-init-f.md), [curves.steps](../arkts-apis/arkts-arkui-curves-steps-f.md), [curves.cubicBezier](../arkts-apis/arkts-arkui-curves-cubicbezier-f.md), and [curves.spring](../arkts-apis/arkts-arkui-curves-spring-f.md)). Use **Curve** or **ICurve** instead.<br>Default value: **[interpolatingSpring](../arkts-apis/arkts-arkui-curves-interpolatingspring-f.md)(-1, 1, 328, 34)**.<br>**适用版本：** 8 - 9 |
+| value | Curve &#124; string &#124; [ICurve](arkts-arkui-common-comp-icurve-i.md) | 是 | Swiper的动画曲线。<br>string类型来源[curves.init](../arkts-apis/arkts-arkui-curves-init-f.md)，[curves.steps](../arkts-apis/arkts-arkui-curves-steps-f.md)，[curves.cubicBezier](../arkts-apis/arkts-arkui-curves-cubicbezier-f.md)，[curves.spring](../arkts-apis/arkts-arkui-curves-spring-f.md)函数从API version 9开始废弃，推荐使用Curve和ICurve类型。<br>默认值：[interpolatingSpring](../arkts-apis/arkts-arkui-curves-interpolatingspring-f.md)(-1, 1, 328, 34)<br>**适用版本：** 8 - 9 |
 
 ## customContentTransition
 
@@ -337,6 +338,7 @@ displayCount(value: number | string | SwiperAutoFill, swipeByGroup?: boolean)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| value | number &#124; string | 是 | Number of elements to display per page.<br> Default value: **1**<br>Value range: (0, +∞). If this parameter is set to a value less than or equal to 0, the default value is used.<br>**适用版本：** 8 - 9 |
 | value | number &#124; string &#124; [SwiperAutoFill](arkts-arkui-swiper-comp-swiperautofill-i.md) | 是 | 视窗内显示的子元素个数。<br> 默认值：1<br>取值范围：(0, +∞)，设置小于等于0的值时，按照默认值处理。<br>**适用版本：** 8 - 9 |
 | swipeByGroup | boolean | 否 | 是否按组进行翻页。如果设为true，在翻页时会按组进行翻页，每组内子元素的数量为displayCount value的值；如果为false，则为默认翻页行为，即按照子元素进行翻页。<br> 默认值：false<br>**适用版本：** 11 |
 
@@ -499,6 +501,7 @@ indicator(value: DotIndicator | DigitIndicator | boolean)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| value | boolean | 是 | Style of the navigation indicator.<br> - **DotIndicator**: dot-style indicator.<br> - **DigitIndicator**: digit-style indicator.<br> - **boolean**: whether to enable the navigation indicator. **true** to enable, **false** otherwise.<br> Default value: **true**<br> Default style: **DotIndicator**<br>**适用版本：** 7 - 9 |
 | value | [DotIndicator](arkts-arkui-swiper-comp-dotindicator-c.md) &#124; [DigitIndicator](arkts-arkui-swiper-comp-digitindicator-c.md) &#124; boolean | 是 | 导航点指示器样式。<br> - DotIndicator：圆点指示器样式，适用于展示简洁的位置提示。<br> - DigitIndicator：数字指示器样式，适用于需要明确显示当前位置的场景。<br> - boolean：是否启用导航点指示器。设置为true启用，false不启用。<br>默认值：true<br>默认类型：DotIndicator<br>**适用版本：** 7 - 9 |
 
 ## indicator
@@ -745,6 +748,7 @@ onAnimationEnd(event: OnSwiperAnimationEndCallback)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | 是 | Callback triggered when the page transition animation ends.<br>**适用版本：** 9 - 17 |
 | event | [OnSwiperAnimationEndCallback](arkts-arkui-swiper-comp-onswiperanimationendcallback-t.md) | 是 | 切换动画结束时触发的回调。<br>**适用版本：** 18 |
 
 ## onAnimationStart
@@ -776,6 +780,7 @@ onAnimationStart(event: OnSwiperAnimationStartCallback)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | 是 | Callback triggered when the page transition animation starts.<br>**适用版本：** 9 - 17 |
 | event | [OnSwiperAnimationStartCallback](arkts-arkui-swiper-comp-onswiperanimationstartcallback-t.md) | 是 | 切换动画开始时触发的回调。<br>**适用版本：** 18 |
 
 ## onChange
@@ -807,7 +812,8 @@ Swiper组件结合LazyForEach使用时，不能在onChange事件里触发子页�
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| event | Callback&lt;number&gt; | 是 | 当前显示元素的索引。<br>**适用版本：** 18 |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | 是 | Index of the currently displayed element.<br>**适用版本：** 7 - 17 |
+| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;number&gt; | 是 | 当前显示元素的索引。<br>**适用版本：** 18 |
 
 ## onContentDidScroll
 
@@ -895,6 +901,7 @@ onGestureSwipe(event: OnSwiperGestureSwipeCallback)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | 是 | Callback triggered on a frame-by-frame basis when the page is turned by a swipe. **onGestureSwipe** is called after **onTouch**. For post-release operations, consider using [onAnimationStart](#onanimationstart).<br>**适用版本：** 10 - 17 |
 | event | [OnSwiperGestureSwipeCallback](arkts-arkui-swiper-comp-onswipergestureswipecallback-t.md) | 是 | 在页面跟手滑动过程中，逐帧触发的回调。onGestureSwipe回调触发时机在onTouch之后，如果需要在离手后执行操作建议使用[onAnimationStart](#onanimationstart)。<br>**适用版本：** 18 |
 
 ## onScrollStateChanged
@@ -921,7 +928,7 @@ Swiper滑动状态变化事件回调，在跟手滑动、离手动画、停止�
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| event | Callback&lt;[ScrollState](arkts-arkui-list-comp-scrollstate-e.md)&gt; | 是 | 滑动状态变化的回调。 |
+| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;[ScrollState](arkts-arkui-list-comp-scrollstate-e.md)&gt; | 是 | 滑动状态变化的回调。 |
 
 ## onSelected
 
@@ -947,7 +954,7 @@ onSelected(event: Callback<number>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| event | Callback&lt;number&gt; | 是 | 当前选中元素的索引。 |
+| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;number&gt; | 是 | 当前选中元素的索引。 |
 
 ## onUnselected
 
@@ -973,7 +980,7 @@ onUnselected(event: Callback<number>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| event | Callback&lt;number&gt; | 是 | 将要隐藏元素的索引。 |
+| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;number&gt; | 是 | 将要隐藏元素的索引。 |
 
 ## pageFlipMode
 

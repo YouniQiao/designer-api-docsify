@@ -36,4 +36,5 @@ commands(value: ResourceStr)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| value | string | 是 | 路径绘制的命令字符串，需符合[SVG路径描述规范](arkts-arkui-path-comp.md)，单位为px。<br>默认值：空字符串<br>异常值undefined和null按照默认值处理。<br>**适用版本：** 7 - 19 |
 | value | [ResourceStr](../arkts-apis/arkts-arkui-resourcestr-t.md) | 是 | 路径绘制的命令字符串，需符合[SVG路径描述规范](arkts-arkui-path-comp.md)，单位为px。<br>默认值：空字符串<br>异常值undefined和null按照默认值处理。<br>**适用版本：** 20 |

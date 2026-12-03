@@ -70,6 +70,12 @@ Draws a straight line. The **Line** component draws the line within the rectangu
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [LineAttribute](arkts-arkui-line-comp-attribute.md#lineattribute) | The [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) and [common attributes for drawing components](arkts-arkui-common-comp-commonmethod-c.md) are supported. |
+
 ### Interfaces
 
 | Name | Description |

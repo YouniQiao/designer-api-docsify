@@ -38,6 +38,12 @@ A foldable screen hover layout container that extends Stack. It implements the f
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [FolderStackAttribute](arkts-arkui-folderstack-comp-attribute.md#folderstackattribute) | The [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) are supported. |
+
 ### Interfaces
 
 | Name | Description |

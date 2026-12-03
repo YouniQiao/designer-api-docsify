@@ -42,6 +42,12 @@ Marquee(options: MarqueeOptions)
 
 ## 汇总
 
+### 类
+
+| 名称 | 说明 |
+| --- | --- |
+| [MarqueeAttribute](arkts-arkui-marquee-comp-attribute.md) | 除支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)外，还支持以下属性： |
+
 ### 接口
 
 | 名称 | 说明 |

@@ -47,6 +47,7 @@ Text(content?: string | Resource, value?: TextOptions)
 
 | 名称 | 说明 |
 | --- | --- |
+| [TextAttribute](arkts-arkui-text-comp-attribute.md) | 除支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)，还支持以下属性： |
 | [TextController](arkts-arkui-text-comp-textcontroller-c.md) | Text组件的控制器。 |
 
 ### 接口

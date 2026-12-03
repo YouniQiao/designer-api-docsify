@@ -26,6 +26,8 @@ onDock?: ToolBarDockCallback
 
 工具栏停靠到新区域时的回调。
 
+**类型：** [ToolBarDockCallback](arkts-arkui-toolbardockcallback-t.md)
+
 **起始版本：** 26.1.0
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -43,6 +45,8 @@ onDrag?: ToolBarDragOffsetCallback
 ```
 
 拖拽过程中的回调，返回X/Y轴偏移量，单位为vp。
+
+**类型：** [ToolBarDragOffsetCallback](arkts-arkui-toolbardragoffsetcallback-t.md)
 
 **起始版本：** 26.1.0
 
@@ -62,6 +66,8 @@ onDragEnd?: ToolBarDragStateCallback
 
 用户结束拖拽时的回调。
 
+**类型：** [ToolBarDragStateCallback](arkts-arkui-toolbardragstatecallback-t.md)
+
 **起始版本：** 26.1.0
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -80,6 +86,8 @@ onDragStart?: ToolBarDragStateCallback
 
 用户开始拖拽工具栏时的回调。
 
+**类型：** [ToolBarDragStateCallback](arkts-arkui-toolbardragstatecallback-t.md)
+
 **起始版本：** 26.1.0
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -97,6 +105,8 @@ onStateChange?: ToolBarStateCallback
 ```
 
 工具栏状态变化时的回调。
+
+**类型：** [ToolBarStateCallback](arkts-arkui-toolbarstatecallback-t.md)
 
 **起始版本：** 26.1.0
 

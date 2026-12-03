@@ -20,61 +20,6 @@ export interface FileWriteArrayBufferOption
 import { FileWriteArrayBufferOption } from '@system.file';
 ```
 
-## complete
-
-```TypeScript
-complete?: () => void
-```
-
-接口调用结束的回调函数。
-
-**起始版本：** 3
-
-**废弃版本：** 10
-
-<!--Device-FileWriteArrayBufferOption-complete?: () => void--><!--Device-FileWriteArrayBufferOption-complete?: () => void-End-->
-
-**系统能力：** SystemCapability.FileManagement.File.FileIO.Lite
-
-## fail
-
-```TypeScript
-fail?: (data: string, code: number) => void
-```
-
-接口调用失败的回调函数。
-
-**起始版本：** 3
-
-**废弃版本：** 10
-
-<!--Device-FileWriteArrayBufferOption-fail?: (data: string, code: number) => void--><!--Device-FileWriteArrayBufferOption-fail?: (data: string, code: number) => void-End-->
-
-**系统能力：** SystemCapability.FileManagement.File.FileIO.Lite
-
-**参数：**
-
-| 参数名 | 类型 | 必填 | 说明 |
-| --- | --- | --- | --- |
-| data | string | 是 |  |
-| code | number | 是 |  |
-
-## success
-
-```TypeScript
-success?: () => void
-```
-
-接口调用成功的回调函数。
-
-**起始版本：** 3
-
-**废弃版本：** 10
-
-<!--Device-FileWriteArrayBufferOption-success?: () => void--><!--Device-FileWriteArrayBufferOption-success?: () => void-End-->
-
-**系统能力：** SystemCapability.FileManagement.File.FileIO.Lite
-
 ## append
 
 ```TypeScript
@@ -111,6 +56,42 @@ buffer: Uint8Array
 
 **系统能力：** SystemCapability.FileManagement.File.FileIO.Lite
 
+## complete
+
+```TypeScript
+complete?: () => void
+```
+
+接口调用结束的回调函数。
+
+**类型：** () =&gt; void
+
+**起始版本：** 3
+
+**废弃版本：** 10
+
+<!--Device-FileWriteArrayBufferOption-complete?: () => void--><!--Device-FileWriteArrayBufferOption-complete?: () => void-End-->
+
+**系统能力：** SystemCapability.FileManagement.File.FileIO.Lite
+
+## fail
+
+```TypeScript
+fail?: (data: string, code: number) => void
+```
+
+接口调用失败的回调函数。
+
+**类型：** (data: string, code: number) =&gt; void
+
+**起始版本：** 3
+
+**废弃版本：** 10
+
+<!--Device-FileWriteArrayBufferOption-fail?: (data: string, code: number) => void--><!--Device-FileWriteArrayBufferOption-fail?: (data: string, code: number) => void-End-->
+
+**系统能力：** SystemCapability.FileManagement.File.FileIO.Lite
+
 ## position
 
 ```TypeScript
@@ -126,6 +107,24 @@ position?: number
 **废弃版本：** 10
 
 <!--Device-FileWriteArrayBufferOption-position?: number--><!--Device-FileWriteArrayBufferOption-position?: number-End-->
+
+**系统能力：** SystemCapability.FileManagement.File.FileIO.Lite
+
+## success
+
+```TypeScript
+success?: () => void
+```
+
+接口调用成功的回调函数。
+
+**类型：** () =&gt; void
+
+**起始版本：** 3
+
+**废弃版本：** 10
+
+<!--Device-FileWriteArrayBufferOption-success?: () => void--><!--Device-FileWriteArrayBufferOption-success?: () => void-End-->
 
 **系统能力：** SystemCapability.FileManagement.File.FileIO.Lite
 

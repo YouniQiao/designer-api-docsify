@@ -62,7 +62,7 @@ Default value: `$r('sys.float.segmentbutton_container_shape')`
 
 If the value is **undefined**, the default value is used.
 
-**Type:** LengthMetrics
+**Type:** [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md)
 
 **Since:** 20
 
@@ -360,7 +360,7 @@ Default value: `$r('sys.float.segmentbutton_selected_background_shape')`
 
 If the value is **undefined**, the default value is used.
 
-**Type:** LengthMetrics
+**Type:** [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md)
 
 **Since:** 20
 

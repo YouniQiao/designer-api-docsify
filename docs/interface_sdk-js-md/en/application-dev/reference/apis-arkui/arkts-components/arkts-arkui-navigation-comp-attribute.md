@@ -43,6 +43,7 @@ Sets the icon of the back button in the title bar.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| value | string &#124; [PixelMap](arkts-arkui-common-comp-pixelmap-t.md) &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) | Yes | Icon of the back button in the title bar.<br>**Since:** 9 - 11 |
 | value | string &#124; [PixelMap](arkts-arkui-common-comp-pixelmap-t.md) &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) &#124; [SymbolGlyphModifier](arkts-arkui-common-comp-symbolglyphmodifier-t.md) | Yes | Icon of the back button in the title bar.<br>**Since:** 12 |
 
 ## backButtonIcon
@@ -653,7 +654,8 @@ Callback invoked when the navigation page visibility status changes.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | (isVisible: boolean) =&gt; void | Yes | Whether the navigation bar is visible. The value **true** means that the navigation bar is visible, and **false** means the opposite.<br>**Since:** 10 |
+| callback | (isVisible: boolean) =&gt; void | Yes | Whether the navigation bar is visible. The value **true** means that the navigation bar is visible, and **false** means the opposite.<br>**Since:** 9 |
+| callback | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Whether the navigation bar is visible. The value **true** means that the navigation bar is visible, and **false** means the opposite.<br>**Since:** 10 |
 
 ## onNavigationModeChange
 
@@ -699,7 +701,8 @@ Triggered when [titleMode](#titlemode) is set to **NavigationTitleMode.Free** an
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | (titleMode: NavigationTitleMode) =&gt; void | Yes | Title mode.<br>**Since:** 10 |
+| callback | (titleMode: NavigationTitleMode) =&gt; void | Yes | Title mode.<br>**Since:** 8 - 9 |
+| callback | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Title mode.<br>**Since:** 10 |
 
 ## recoverable
 
@@ -780,7 +783,7 @@ Sets a default placeholder page for the right column in the **Navigation** compo
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| placeholder | ComponentContent | Yes | Default placeholder page for the right column in the **Navigation** component's split-column mode. |
+| placeholder | [ComponentContent](../arkts-apis/arkts-arkui-componentcontent-c.md) | Yes | Default placeholder page for the right column in the **Navigation** component's split-column mode. |
 
 ## systemBarStyle
 
@@ -852,6 +855,8 @@ Sets the page title.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| value | string &#124; [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) | Yes | Page title. When the NavigationCustomTitle type is used to set the height, [titleMode](#titlemode) does not take effect. <br>When the title string is too long: <br>- If no subtitle is set, the string is scaled down, wrapped in two lines, and then clipped. <br> - If a subtitle is set, the subtitle is scaled down and then clipped.<br>**Since:** 8 |
+| value | string &#124; [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) &#124; [NavigationCommonTitle](arkts-arkui-navigation-comp-navigationcommontitle-i.md) &#124; [NavigationCustomTitle](arkts-arkui-navigation-comp-navigationcustomtitle-i.md) | Yes | Page title. When the NavigationCustomTitle type is used to set the height, [titleMode](#titlemode) does not take effect. <br>When the title string is too long: <br>- If no subtitle is set, the string is scaled down, wrapped in two lines, and then clipped. <br> - If a subtitle is set, the subtitle is scaled down and then clipped.<br>**Since:** 9 |
 | value | [ResourceStr](../arkts-apis/arkts-arkui-resourcestr-t.md) &#124; [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) &#124; [NavigationCommonTitle](arkts-arkui-navigation-comp-navigationcommontitle-i.md) &#124; [NavigationCustomTitle](arkts-arkui-navigation-comp-navigationcustomtitle-i.md) | Yes | Page title. When the NavigationCustomTitle type is used to set the height, [titleMode](#titlemode) does not take effect. <br>When the title string is too long: <br>- If no subtitle is set, the string is scaled down, wrapped in two lines, and then clipped. <br> - If a subtitle is set, the subtitle is scaled down and then clipped.<br>**Since:** 10 |
 | options | [NavigationTitleOptions](arkts-arkui-navigation-comp-navigationtitleoptions-i.md) | No | Defines the title bar options. Title bar options include the background color, background blur style, blur options, background properties, layout style, scroll blur effect, padding at the start and end of the title bar, main title attribute modifier, subtitle attribute modifier, and whether to respond when the device is in semi-folded mode. <br><br>**Since:** 11 |
 

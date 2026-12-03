@@ -12,24 +12,6 @@ Provides **ActionSheet** configuration options.
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
-## cancel
-
-```TypeScript
-cancel?: VoidCallback
-```
-
-Callback invoked when the dialog box is closed by tapping the mask.
-
-**Since:** 8
-
-**Model restriction:** This API can be used in both the stage model and FA model.
-
-**Atomic service API:** This API can be used in atomic services since API version 11.
-
-<!--Device-ActionSheetOptions-cancel?: VoidCallback--><!--Device-ActionSheetOptions-cancel?: VoidCallback-End-->
-
-**System capability:** SystemCapability.ArkUI.ArkUI.Full
-
 ## adaptToHandedness
 
 ```TypeScript
@@ -38,7 +20,7 @@ adaptToHandedness?: HandednessFollowMode
 
 Whether and how the dialog adapts to the handedness. FOLLOW_ANCHOR: the dialog is offset towards the position of the component that triggers it (the last interacted component); falls back to the current layout when no trigger component exists. FOLLOW_GRIP_HAND: the dialog is offset towards the grip hand (the hand holding the device, distinguished from the operating hand) reported by the awareness platform; falls back to the current layout when unavailable.
 
-**Type:** HandednessFollowMode
+**Type:** [HandednessFollowMode](arkts-arkui-arkui-dialog-handednessfollowmode-e.md)
 
 **Default:** HandednessFollowMode.NONE
 
@@ -285,6 +267,26 @@ When the **borderWidth** attribute type is **LocalizedEdgeWidths**, the layout o
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
 <!--Device-ActionSheetOptions-borderWidth?: Dimension | EdgeWidths | LocalizedEdgeWidths--><!--Device-ActionSheetOptions-borderWidth?: Dimension | EdgeWidths | LocalizedEdgeWidths-End-->
+
+**System capability:** SystemCapability.ArkUI.ArkUI.Full
+
+## cancel
+
+```TypeScript
+cancel?: VoidCallback
+```
+
+Callback invoked when the dialog box is closed by tapping the mask.
+
+**Type:** [VoidCallback](arkts-arkui-voidcallback-t.md)
+
+**Since:** 8
+
+**Model restriction:** This API can be used in both the stage model and FA model.
+
+**Atomic service API:** This API can be used in atomic services since API version 11.
+
+<!--Device-ActionSheetOptions-cancel?: VoidCallback--><!--Device-ActionSheetOptions-cancel?: VoidCallback-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
@@ -653,7 +655,7 @@ Event callback after the dialog box is displayed.
 3. When the dialog box is quickly displayed and closed, **onWillDisappear** takes effect before **onDidAppear**.
 4. If the dialog box is completely closed before the entrance animation is completed, the animation is interrupted and **onDidAppear** is not triggered.
 
-**Type:** Callback&lt;void&gt;
+**Type:** [Callback](arkts-arkui-window-callback-i.md)&lt;void&gt;
 
 **Since:** 19
 
@@ -680,7 +682,7 @@ The normal sequence is: **onWillAppear** &gt;
 > **onWillDisappear** &gt;
 > **onDidDisappear**.
 
-**Type:** Callback&lt;void&gt;
+**Type:** [Callback](arkts-arkui-window-callback-i.md)&lt;void&gt;
 
 **Since:** 19
 
@@ -708,7 +710,7 @@ Event callback before the dialog box display animation.
 > **onDidDisappear**.
 2. Callback events that change the dialog box display effect set in **onWillAppear** take effect the second time the dialog box is displayed.
 
-**Type:** Callback&lt;void&gt;
+**Type:** [Callback](arkts-arkui-window-callback-i.md)&lt;void&gt;
 
 **Since:** 19
 
@@ -736,7 +738,7 @@ Event callback before the dialog box exit animation.
 > **onDidDisappear**.
 2. When the dialog box is quickly displayed and closed, **onWillDisappear** may take effect before **onDidAppear**.
 
-**Type:** Callback&lt;void&gt;
+**Type:** [Callback](arkts-arkui-window-callback-i.md)&lt;void&gt;
 
 **Since:** 19
 
@@ -761,7 +763,7 @@ Interactive dismiss callback.
 1. When the user performs interactive operations such as tapping the mask to close, swiping (left/right), pressing the three-key back button, or pressing ESC on the keyboard, if this callback is registered, the dialog box will not be closed immediately. In the callback, you can obtain the operation type that blocks the dialog box closure through reason, and determine whether the dialog box can be closed based on the reason. To close the dialog box, call the **dismiss** method of [DismissDialogAction](arkts-arkui-actionsheet-comp-dismissdialogaction-i.md) in the callback. The reason returned by the current component does not support the **CLOSE_BUTTON** enum value.
 2. In the **onWillDismiss** callback, **onWillDismiss** interception cannot be performed again.
 
-**Type:** Callback&lt;[DismissDialogAction](arkts-arkui-actionsheet-comp-dismissdialogaction-i.md)&gt;
+**Type:** [Callback](arkts-arkui-window-callback-i.md)&lt;[DismissDialogAction](arkts-arkui-actionsheet-comp-dismissdialogaction-i.md)&gt;
 
 **Since:** 12
 

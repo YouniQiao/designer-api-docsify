@@ -32,6 +32,12 @@ ImageAnimator is returned.
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [ImageAnimatorAttribute](arkts-arkui-imageanimator-comp-attribute.md#imageanimatorattribute) | In addition to the [universal attributes](arkts-arkui-common-comp-commonmethod-c.md), the following attributes are supported. |
+
 ### Interfaces
 
 | Name | Description |

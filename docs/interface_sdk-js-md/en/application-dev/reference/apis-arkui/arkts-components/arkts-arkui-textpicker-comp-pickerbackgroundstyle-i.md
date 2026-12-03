@@ -32,7 +32,7 @@ radius of all four corners, and the unit parameter is used to set the unit.
 3. The [LocalizedBorderRadiuses](../arkts-apis/arkts-arkui-localizedborderradiuses-i.md) type can set four different corner radii, and the
 unit of each corner can be set separately.
 
-**Type:** LengthMetrics &#124; BorderRadiuses &#124; [LocalizedBorderRadiuses](../arkts-apis/arkts-arkui-localizedborderradiuses-i.md)
+**Type:** [LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md) &#124; BorderRadiuses &#124; [LocalizedBorderRadiuses](../arkts-apis/arkts-arkui-localizedborderradiuses-i.md)
 
 **Default:** { value:24, unit:LengthUnit.VP }
 

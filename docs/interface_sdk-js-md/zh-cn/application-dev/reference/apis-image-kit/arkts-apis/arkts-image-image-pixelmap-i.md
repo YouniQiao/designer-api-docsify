@@ -1463,6 +1463,38 @@ function cropSync(pixelMap: image.PixelMap) {
 }
 ```
 
+## disablePurgeable
+
+```TypeScript
+disablePurgeable(): void
+```
+
+取消PixelMap与可回收内存（purgeable memory）的关联，将PixelMap内存转换为非可回收内存，并释放用于重建的资源。取消关联时会按需恢复PixelMap内容。成功后，[isPurgeable](#ispurgeable)返回false，该PixelMap不能再次关联可回收内存，Pin/Unpin抛出7600201错误码。
+
+调用方无需先调用Pin，也无需先将Pin计数减至0；成功后无需再调用Unpin。此操作保留PixelMap对象及其内存，不替代[release](#release)。对未关联可回收内存的PixelMap调用本接口，直接成功，不执行额外操作。
+
+此接口同步执行，恢复内容可能阻塞UI线程。
+
+在重建回调中，同一线程对正在重建的PixelMap调用本接口时，抛出7600201错误码。取消关联过程中，系统Pin或PixelMap内容恢复失败时，抛出7600307错误码；此时保留可回收内存的关联及重建资源，调用方可以重试。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-PixelMap-disablePurgeable(): void--><!--Device-PixelMap-disablePurgeable(): void-End-->
+
+**系统能力：** SystemCapability.Multimedia.Image.Core
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [7600105](../errorcode-image.md#7600105-pixelmap已被释放) | PixelMap has been released. |
+| [7600106](../errorcode-image.md#7600106-pixelmap已被传递至另一个线程) | PixelMap has been passed to another thread. |
+| 7600107 | PixelMap NAPI operation failed. |
+| [7600201](../errorcode-image.md#7600201-不支持的操作) | Unsupported operation. The API is called on the PixelMap being rebuilt from its rebuild callback on the same thread. |
+| 7600307 | Failed to pin purgeable PixelMap memory. |
+
 ## extractAlphaPixelMap
 
 ```TypeScript
@@ -2101,6 +2133,37 @@ function getUniqueId(pixelMap: image.PixelMap) {
 }
 ```
 
+## isPurgeable
+
+```TypeScript
+isPurgeable(): boolean
+```
+
+查询PixelMap是否关联可回收内存（purgeable memory）。已关联可回收内存或正在重建时，将返回true，与Pin计数以及PixelMap内容是否被回收无关；未关联可回收内存时，将返回false。此接口不执行Pin或重建，也不判断PixelMap内容是否被回收。查询结果仅表示查询时刻的关联状态，不能替代Pin操作。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-PixelMap-isPurgeable(): boolean--><!--Device-PixelMap-isPurgeable(): boolean-End-->
+
+**系统能力：** SystemCapability.Multimedia.Image.Core
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| boolean | 已关联可回收内存时返回true；PixelMap未关联可回收内存或功能未启用时返回false。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [7600105](../errorcode-image.md#7600105-pixelmap已被释放) | PixelMap has been released. |
+| [7600106](../errorcode-image.md#7600106-pixelmap已被传递至另一个线程) | PixelMap has been passed to another thread. |
+| 7600107 | PixelMap NAPI operation failed. |
+| 7600309 | Failed to query the purgeable association status of the PixelMap. |
+
 ## isReleased
 
 ```TypeScript
@@ -2364,6 +2427,40 @@ function opacitySync(pixelMap: image.PixelMap) {
   }
 }
 ```
+
+## pinPurgeableMemory
+
+```TypeScript
+pinPurgeableMemory(): void
+```
+
+对PixelMap关联的可回收内存（purgeable memory）执行Pin操作，使PixelMap内容在Pin计数降为0之前不会被系统回收。如果PixelMap内容已被系统回收，则先同步重建；调用成功后，PixelMap内容可正常访问。解码时的关联条件见[purgeableMode](arkts-image-image-decodingoptions-i.md#purgeablemode)。
+
+每次成功调用使Pin计数加1，使用结束后应调用一次[unpinPurgeableMemory](#unpinpurgeablememory)释放本次增加的Pin引用。Pin/Unpin不提供PixelMap访问互斥锁，也不能替代[release](#release)。
+
+此接口同步执行，重建可能阻塞UI线程。
+
+PixelMap未关联可回收内存、系统未启用可回收内存功能，或在重建回调中同一线程对正在重建的PixelMap调用本接口时，抛出7600201错误码。
+
+内容保护或重建失败时抛出7600307错误码，此时不得访问未受保护的PixelMap内容。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-PixelMap-pinPurgeableMemory(): void--><!--Device-PixelMap-pinPurgeableMemory(): void-End-->
+
+**系统能力：** SystemCapability.Multimedia.Image.Core
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [7600105](../errorcode-image.md#7600105-pixelmap已被释放) | PixelMap has been released. |
+| [7600106](../errorcode-image.md#7600106-pixelmap已被传递至另一个线程) | PixelMap has been passed to another thread. |
+| 7600107 | PixelMap NAPI operation failed. |
+| [7600201](../errorcode-image.md#7600201-不支持的操作) | Unsupported operation. Possible causes: <br>1. The PixelMap is not associated with purgeable memory. <br>2. Purgeable support is disabled. <br>3. The API is called on the PixelMap being rebuilt from its rebuild callback on the same thread. |
+| 7600307 | Failed to pin purgeable PixelMap memory. |
 
 ## readAllPixelsToBuffer
 
@@ -4254,6 +4351,38 @@ async function unmarshal() {
   }
 }
 ```
+
+## unpinPurgeableMemory
+
+```TypeScript
+unpinPurgeableMemory(): void
+```
+
+对PixelMap的可回收内存（purgeable memory）执行Unpin操作，使Pin计数减1。计数降为0后，系统可以在内存压力下回收PixelMap内存，但不表示会立即回收。
+
+应在停止读写PixelMap内容后调用。解码后的首次Unpin可以直接释放初始引用，无需先额外调用Pin。此操作不释放PixelMap对象；计数降为0后不得读写未受保护的PixelMap内容。
+
+此接口同步执行。
+
+Pin计数已经为0时，抛出7600308错误码，计数不变。PixelMap未关联可回收内存、系统未启用可回收内存功能，或在重建回调中同一线程对正在重建的PixelMap调用本接口时，抛出7600201错误码。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-PixelMap-unpinPurgeableMemory(): void--><!--Device-PixelMap-unpinPurgeableMemory(): void-End-->
+
+**系统能力：** SystemCapability.Multimedia.Image.Core
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [7600105](../errorcode-image.md#7600105-pixelmap已被释放) | PixelMap has been released. |
+| [7600106](../errorcode-image.md#7600106-pixelmap已被传递至另一个线程) | PixelMap has been passed to another thread. |
+| 7600107 | PixelMap NAPI operation failed. |
+| [7600201](../errorcode-image.md#7600201-不支持的操作) | Unsupported operation. Possible causes: <br>1. The PixelMap is not associated with purgeable memory. <br>2. Purgeable support is disabled. <br>3. The API is called on the PixelMap being rebuilt from its rebuild callback on the same thread. |
+| 7600308 | Failed to unpin purgeable PixelMap memory. |
 
 ## writeAllPixelsFromBuffer
 

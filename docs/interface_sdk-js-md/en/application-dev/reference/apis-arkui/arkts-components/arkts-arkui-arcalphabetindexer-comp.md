@@ -34,6 +34,12 @@ Creates and initializes an **ArcAlphabetIndexer** component.
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [ArcAlphabetIndexerAttribute](arkts-arkui-arcalphabetindexer-comp-attribute.md#arcalphabetindexerattribute) | In addition to the [universal attributes](arkts-arkui-common-comp.md), the following attributes are supported. |
+
 ### Interfaces
 
 | Name | Description |

@@ -28,6 +28,8 @@ complete?: () => void
 
 Callback invoked when the API call is complete.
 
+**Type:** () =&gt; void
+
 **Since:** 3
 
 **Deprecated since:** 10
@@ -44,34 +46,13 @@ fail?: (data: string, code: number) => void
 
 Callback invoked when the API call fails. **data** indicates the error information. **code** indicates the returned error code: **202**: invalid parameter **300**: I/O error **301**: file or directory not found
 
+**Type:** (data: string, code: number) =&gt; void
+
 **Since:** 3
 
 **Deprecated since:** 10
 
 <!--Device-FileRmdirOption-fail?: (data: string, code: number) => void--><!--Device-FileRmdirOption-fail?: (data: string, code: number) => void-End-->
-
-**System capability:** SystemCapability.FileManagement.File.FileIO.Lite
-
-**Parameters:**
-
-| Name | Type | Mandatory | Description |
-| --- | --- | --- | --- |
-| data | string | Yes |  |
-| code | number | Yes |  |
-
-## success
-
-```TypeScript
-success?: () => void
-```
-
-Callback invoked when the API call is successful.
-
-**Since:** 3
-
-**Deprecated since:** 10
-
-<!--Device-FileRmdirOption-success?: () => void--><!--Device-FileRmdirOption-success?: () => void-End-->
 
 **System capability:** SystemCapability.FileManagement.File.FileIO.Lite
 
@@ -90,6 +71,24 @@ Whether to recursively delete files and subdirectories of the specified director
 **Deprecated since:** 10
 
 <!--Device-FileRmdirOption-recursive?: boolean--><!--Device-FileRmdirOption-recursive?: boolean-End-->
+
+**System capability:** SystemCapability.FileManagement.File.FileIO.Lite
+
+## success
+
+```TypeScript
+success?: () => void
+```
+
+Callback invoked when the API call is successful.
+
+**Type:** () =&gt; void
+
+**Since:** 3
+
+**Deprecated since:** 10
+
+<!--Device-FileRmdirOption-success?: () => void--><!--Device-FileRmdirOption-success?: () => void-End-->
 
 **System capability:** SystemCapability.FileManagement.File.FileIO.Lite
 

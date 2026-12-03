@@ -46,6 +46,7 @@ addComponentContent<T>(content: ComponentContent<T> | ReactiveComponentContent<T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| content | [ComponentContent](arkts-arkui-componentcontent-c.md)&lt;T&gt; | 是 | FrameNode节点中显示的组件内容。<br>**适用版本：** 12 - 21 |
 | content | [ComponentContent](arkts-arkui-componentcontent-c.md)&lt;T&gt; &#124; [ReactiveComponentContent](arkts-arkui-componentcontent-reactivecomponentcontent-c.md)&lt;T&gt; | 是 | FrameNode节点中显示的组件内容。<br>**适用版本：** 22 |
 
 **错误码：**

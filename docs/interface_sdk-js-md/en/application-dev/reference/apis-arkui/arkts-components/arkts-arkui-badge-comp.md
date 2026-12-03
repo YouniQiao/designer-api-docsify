@@ -66,6 +66,12 @@ Creates a badge component based on a string.
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [BadgeAttribute](arkts-arkui-badge-comp-attribute.md#badgeattribute) | The [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) are supported. |
+
 ### Interfaces
 
 | Name | Description |

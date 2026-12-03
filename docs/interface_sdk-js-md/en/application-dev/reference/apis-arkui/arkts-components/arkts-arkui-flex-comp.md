@@ -44,6 +44,12 @@ Creates a **Flex** layout container for arranging and aligning child components 
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [FlexAttribute](arkts-arkui-flex-comp-attribute.md#flexattribute) | The [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) are supported. |
+
 ### Interfaces
 
 | Name | Description |

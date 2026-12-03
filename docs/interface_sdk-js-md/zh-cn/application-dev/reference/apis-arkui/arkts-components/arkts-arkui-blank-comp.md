@@ -38,3 +38,9 @@ Blank(min?: number | string)
 | min | number &#124; string | 否 | 空白填充组件在容器主轴上的最小大小。<br>默认值：0，number类型单位为vp，取值范围为[0, +∞)；string类型可以显式指定像素单位，如'10px'。不指定像素单位时，默认单位vp，如'10'，等同于10vp。<br>非法值：按默认值处理。<br>**说明：** <br>不支持设置百分比。负值使用默认值。当最小值大于容器可用空间时，使用最小值作为自身大小并超出容器。 @returns { BlankAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform |
 
 ## 汇总
+
+### 类
+
+| 名称 | 说明 |
+| --- | --- |
+| [BlankAttribute](arkts-arkui-blank-comp-attribute.md) | 支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)。 |

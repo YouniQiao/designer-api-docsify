@@ -66,6 +66,12 @@ Creates a polyline.
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [PolylineAttribute](arkts-arkui-polyline-comp-attribute.md#polylineattribute) | The [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) and [universal drawing attributes](arkts-arkui-common-comp-commonmethod-c.md) are supported. |
+
 ### Interfaces
 
 | Name | Description |

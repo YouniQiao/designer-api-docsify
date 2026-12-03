@@ -49,6 +49,12 @@ Creates a fixed container for a menu. This API does not have any parameters.
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [MenuAttribute](arkts-arkui-menu-comp-attribute.md#menuattribute) | In addition to the [universal attributes](arkts-arkui-common-comp-commonmethod-c.md), the following attributes are supported. |
+
 ### Enums
 
 | Name | Description |

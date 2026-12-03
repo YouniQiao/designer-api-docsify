@@ -112,6 +112,7 @@ Constructor parameters
 
 | Name | Description |
 | --- | --- |
+| [XComponentAttribute](arkts-arkui-xcomponent-comp-attribute.md#xcomponentattribute) | In addition to universal attributes, the following attributes are supported. |
 | [XComponentController](arkts-arkui-xcomponent-comp-xcomponentcontroller-c.md) | Defines the controller of the **XComponent**. You can bind the controller to the **XComponent** to call the component APIs through the controller. |
 
 ### Interfaces

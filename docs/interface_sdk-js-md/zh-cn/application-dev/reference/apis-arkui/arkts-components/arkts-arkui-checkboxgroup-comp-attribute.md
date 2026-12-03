@@ -168,6 +168,7 @@ CheckboxGroup的选中状态或群组内的Checkbox的选中状态发生变化�
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| callback | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | 是 | 多选框群组的信息。<br>**适用版本：** 8 - 17 |
 | callback | [OnCheckboxGroupChangeCallback](arkts-arkui-checkboxgroup-comp-oncheckboxgroupchangecallback-t.md) | 是 | 多选框群组的信息。<br>**适用版本：** 18 |
 
 ## onChange

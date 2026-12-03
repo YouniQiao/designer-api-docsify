@@ -198,7 +198,7 @@ paddingEnd?: LengthMetrics
 
 LengthMetrics.resource(`$r('sys.float.margin_right')`)
 
-**类型：** LengthMetrics
+**类型：** [LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md)
 
 **默认值：** LengthMetrics.resource($r('sys.float.margin_right'))
 
@@ -229,7 +229,7 @@ paddingStart?: LengthMetrics
 
 LengthMetrics.resource(`$r('sys.float.margin_left')`)。
 
-**类型：** LengthMetrics
+**类型：** [LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md)
 
 **默认值：** LengthMetrics.resource($r('sys.float.margin_left'))
 

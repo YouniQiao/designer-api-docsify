@@ -120,46 +120,6 @@ bluetoothDeviceType?: BluetoothDeviceType
 
 **系统接口：** 此接口为系统接口。
 
-## dailyDurationThreshold
-
-```TypeScript
-dailyDurationThreshold?: number
-```
-
-日使用时长阈值（应用时长事件）。单位：min。取值应为[0,1440]内的整数。默认值：空。
-
-**类型：** number
-
-**起始版本：** 26.1.0
-
-**模型约束：** 此接口仅可在Stage模型下使用。
-
-<!--Device-SystemEventAttributes-dailyDurationThreshold?: int--><!--Device-SystemEventAttributes-dailyDurationThreshold?: int-End-->
-
-**系统能力：** SystemCapability.MultimodalAwareness.DeviceStatus
-
-**系统接口：** 此接口为系统接口。
-
-## durationThreshold
-
-```TypeScript
-durationThreshold?: number
-```
-
-单次使用时长阈值。单位：min。取值限定为整数。默认值：空。
-
-**类型：** number
-
-**起始版本：** 26.1.0
-
-**模型约束：** 此接口仅可在Stage模型下使用。
-
-<!--Device-SystemEventAttributes-durationThreshold?: int--><!--Device-SystemEventAttributes-durationThreshold?: int-End-->
-
-**系统能力：** SystemCapability.MultimodalAwareness.DeviceStatus
-
-**系统接口：** 此接口为系统接口。
-
 ## kind
 
 ```TypeScript

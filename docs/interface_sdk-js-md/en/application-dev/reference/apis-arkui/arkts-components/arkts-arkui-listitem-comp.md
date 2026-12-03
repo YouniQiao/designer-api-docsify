@@ -73,6 +73,7 @@ Creates a **ListItem** component.
 
 | Name | Description |
 | --- | --- |
+| [ListItemAttribute](arkts-arkui-listitem-comp-attribute.md#listitemattribute) | In addition to the [universal attributes](arkts-arkui-common-comp-commonmethod-c.md), the following attributes are supported. |
 | [ListItemSwipeActionManager](arkts-arkui-listitem-comp-listitemswipeactionmanager-c.md) | Implements the swipe action menu manager for list items. |
 
 ### Interfaces

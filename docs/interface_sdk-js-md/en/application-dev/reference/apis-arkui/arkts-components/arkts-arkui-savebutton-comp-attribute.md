@@ -94,6 +94,7 @@ Triggered when the **SaveButton** component is clicked. When a user clicks the s
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Callback object for the click event, which carries click details, authorization result and error information. <br>From API version 10 to 17, the parameter type is (event: [ClickEvent](arkts-arkui-common-comp-clickevent-i.md), result: [SaveButtonOnClickResult](arkts-arkui-savebutton-comp-savebuttononclickresult-e.md)) =&gt; void.<br>**Since:** 10 - 17 |
 | event | [SaveButtonCallback](arkts-arkui-savebutton-comp-savebuttoncallback-t.md) | Yes | Callback object for the click event, which carries click details, authorization result and error information. <br>Starting from API version 18, **SaveButtonCallback** is adopted uniformly, which additionally provides error information.<br>**Since:** 18 |
 
 ## setIcon

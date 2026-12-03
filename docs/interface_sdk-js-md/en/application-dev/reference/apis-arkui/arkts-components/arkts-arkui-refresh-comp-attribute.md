@@ -92,7 +92,7 @@ Called when the pull-down distance changes.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | Callback&lt;number&gt; | Yes | Callback used to listen for the pull-down distance changes. It is triggered when the pull-down distance changes and returns the current pull-down distance. <br>Unit: vp |
+| callback | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;number&gt; | Yes | Callback used to listen for the pull-down distance changes. It is triggered when the pull-down distance changes and returns the current pull-down distance. <br>Unit: vp |
 
 ## onRefreshing
 

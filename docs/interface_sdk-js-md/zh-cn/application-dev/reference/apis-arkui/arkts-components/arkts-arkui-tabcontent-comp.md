@@ -45,6 +45,7 @@ TabContent()
 | [BottomTabBarStyle](arkts-arkui-tabcontent-comp-bottomtabbarstyle-c.md) | 底部页签和侧边页签样式。 |
 | [SubTabBarStyle](arkts-arkui-tabcontent-comp-subtabbarstyle-c.md) | 子页签样式。打开后在切换页签时会播放跳转动画。 |
 | [TabBarSymbol](arkts-arkui-tabcontent-comp-tabbarsymbol-c.md) | 页签内symbol图标样式对象。 |
+| [TabContentAttribute](arkts-arkui-tabcontent-comp-attribute.md) | 除支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)外，还支持以下属性： |
 
 ### 接口
 

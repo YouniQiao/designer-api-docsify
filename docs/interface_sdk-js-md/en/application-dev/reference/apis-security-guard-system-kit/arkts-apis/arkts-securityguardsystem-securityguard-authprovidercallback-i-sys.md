@@ -28,6 +28,8 @@ onClientStatusChanged: (clientInfos: AuthClientInfo[]) => void
 
 Callback triggered when the status of the associated client session changes.
 
+**Type:** (clientInfos: AuthClientInfo[]) =&gt; void
+
 **Since:** 26.1.0
 
 **Model restriction:** This API can be used only in the stage model.
@@ -37,12 +39,6 @@ Callback triggered when the status of the associated client session changes.
 **System capability:** SystemCapability.Security.SecurityGuard
 
 **System API:** This is a system API.
-
-**Parameters:**
-
-| Name | Type | Mandatory | Description |
-| --- | --- | --- | --- |
-| clientInfos | [AuthClientInfo](arkts-securityguardsystem-securityguard-authclientinfo-i-sys.md)[] | Yes | List of all client session information. |
 
 **Error codes:**
 

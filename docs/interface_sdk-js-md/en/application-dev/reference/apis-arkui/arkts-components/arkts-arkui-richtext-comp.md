@@ -26,6 +26,12 @@ Set value.
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [RichTextAttribute](arkts-arkui-richtext-comp-attribute.md#richtextattribute) | Defines the RichText attribute functions. |
+
 ## Examples
 
 You can preview how this component looks on a real device, but not in DevEco Studio Previewer.

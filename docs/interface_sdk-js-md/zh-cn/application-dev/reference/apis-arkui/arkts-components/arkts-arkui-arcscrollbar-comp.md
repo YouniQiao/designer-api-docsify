@@ -36,6 +36,12 @@ ArcScrollBar的构造函数。
 
 ## 汇总
 
+### 类
+
+| 名称 | 说明 |
+| --- | --- |
+| [ArcScrollBarAttribute](arkts-arkui-arcscrollbar-comp-attribute.md) |  |
+
 ### 接口
 
 | 名称 | 说明 |

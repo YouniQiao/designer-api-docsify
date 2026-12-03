@@ -28,6 +28,8 @@ complete?: () => void
 
 接口调用结束的回调函数。
 
+**类型：** () =&gt; void
+
 **起始版本：** 3
 
 **废弃版本：** 10
@@ -44,6 +46,8 @@ fail?: (data: string, code: number) => void
 
 接口调用失败的回调函数。
 
+**类型：** (data: string, code: number) =&gt; void
+
 **起始版本：** 3
 
 **废弃版本：** 10
@@ -51,35 +55,6 @@ fail?: (data: string, code: number) => void
 <!--Device-FileGetOption-fail?: (data: string, code: number) => void--><!--Device-FileGetOption-fail?: (data: string, code: number) => void-End-->
 
 **系统能力：** SystemCapability.FileManagement.File.FileIO.Lite
-
-**参数：**
-
-| 参数名 | 类型 | 必填 | 说明 |
-| --- | --- | --- | --- |
-| data | string | 是 |  |
-| code | number | 是 |  |
-
-## success
-
-```TypeScript
-success?: (file: FileResponse) => void
-```
-
-接口调用成功的回调函数。 返回[FileResponse](arkts-corefile-file-depr-fileresponse-i.md)。
-
-**起始版本：** 3
-
-**废弃版本：** 10
-
-<!--Device-FileGetOption-success?: (file: FileResponse) => void--><!--Device-FileGetOption-success?: (file: FileResponse) => void-End-->
-
-**系统能力：** SystemCapability.FileManagement.File.FileIO.Lite
-
-**参数：**
-
-| 参数名 | 类型 | 必填 | 说明 |
-| --- | --- | --- | --- |
-| file | [FileResponse](arkts-corefile-file-depr-fileresponse-i.md) | 是 |  |
 
 ## recursive
 
@@ -96,6 +71,24 @@ recursive?: boolean
 **废弃版本：** 10
 
 <!--Device-FileGetOption-recursive?: boolean--><!--Device-FileGetOption-recursive?: boolean-End-->
+
+**系统能力：** SystemCapability.FileManagement.File.FileIO.Lite
+
+## success
+
+```TypeScript
+success?: (file: FileResponse) => void
+```
+
+接口调用成功的回调函数。 返回[FileResponse](arkts-corefile-file-depr-fileresponse-i.md)。
+
+**类型：** (file: FileResponse) =&gt; void
+
+**起始版本：** 3
+
+**废弃版本：** 10
+
+<!--Device-FileGetOption-success?: (file: FileResponse) => void--><!--Device-FileGetOption-success?: (file: FileResponse) => void-End-->
 
 **系统能力：** SystemCapability.FileManagement.File.FileIO.Lite
 

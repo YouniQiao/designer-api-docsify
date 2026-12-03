@@ -48,60 +48,6 @@ Constructs a ToolBarScrollController instance.
 | scroller | [Scroller](../arkts-components/arkts-arkui-scroll-comp-scroller-c.md) | No | Scroller that drives show/hide. |
 | hideOffsetThreshold | [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md) | No | Offset threshold. |
 
-## onScrollEdge
-
-```TypeScript
-readonly onScrollEdge: OnScrollEdgeCallback
-```
-
-Scroll edge callback that drives the hide/show behavior. It matches the Scroll component's onScrollEdge callback and can be passed to Scroll's onScrollEdge attribute directly.
-
-**Since:** 26.1.0
-
-**Model restriction:** This API can be used only in the stage model.
-
-**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
-
-<!--Device-ToolBarScrollController-readonly onScrollEdge: OnScrollEdgeCallback--><!--Device-ToolBarScrollController-readonly onScrollEdge: OnScrollEdgeCallback-End-->
-
-**System capability:** SystemCapability.ArkUI.ArkUI.Full
-
-## onScrollStop
-
-```TypeScript
-readonly onScrollStop: VoidCallback
-```
-
-Scroll stop callback that drives the hide/show behavior. It matches the Scroll component's onScrollStop callback and can be passed to Scroll's onScrollStop attribute directly.
-
-**Since:** 26.1.0
-
-**Model restriction:** This API can be used only in the stage model.
-
-**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
-
-<!--Device-ToolBarScrollController-readonly onScrollStop: VoidCallback--><!--Device-ToolBarScrollController-readonly onScrollStop: VoidCallback-End-->
-
-**System capability:** SystemCapability.ArkUI.ArkUI.Full
-
-## onWillScroll
-
-```TypeScript
-readonly onWillScroll: OnWillScrollCallback
-```
-
-Scroll callback that drives the hide/show behavior. It matches the generic scrollable onWillScroll callback used by List, Grid, WaterFlow, and Scroll, and can be passed to their onWillScroll attribute directly.
-
-**Since:** 26.1.0
-
-**Model restriction:** This API can be used only in the stage model.
-
-**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
-
-<!--Device-ToolBarScrollController-readonly onWillScroll: OnWillScrollCallback--><!--Device-ToolBarScrollController-readonly onWillScroll: OnWillScrollCallback-End-->
-
-**System capability:** SystemCapability.ArkUI.ArkUI.Full
-
 ## hideMode
 
 ```TypeScript
@@ -141,6 +87,66 @@ Offset threshold used to trigger hiding or showing. Default value: 56vp.
 **Atomic service API:** This API can be used in atomic services since API version 26.1.0.
 
 <!--Device-ToolBarScrollController-hideOffsetThreshold: LengthMetrics--><!--Device-ToolBarScrollController-hideOffsetThreshold: LengthMetrics-End-->
+
+**System capability:** SystemCapability.ArkUI.ArkUI.Full
+
+## onScrollEdge
+
+```TypeScript
+readonly onScrollEdge: OnScrollEdgeCallback
+```
+
+Scroll edge callback that drives the hide/show behavior. It matches the Scroll component's onScrollEdge callback and can be passed to Scroll's onScrollEdge attribute directly.
+
+**Type:** [OnScrollEdgeCallback](../arkts-components/arkts-arkui-scroll-comp-onscrolledgecallback-t.md)
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
+
+<!--Device-ToolBarScrollController-readonly onScrollEdge: OnScrollEdgeCallback--><!--Device-ToolBarScrollController-readonly onScrollEdge: OnScrollEdgeCallback-End-->
+
+**System capability:** SystemCapability.ArkUI.ArkUI.Full
+
+## onScrollStop
+
+```TypeScript
+readonly onScrollStop: VoidCallback
+```
+
+Scroll stop callback that drives the hide/show behavior. It matches the Scroll component's onScrollStop callback and can be passed to Scroll's onScrollStop attribute directly.
+
+**Type:** [VoidCallback](arkts-arkui-voidcallback-t.md)
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
+
+<!--Device-ToolBarScrollController-readonly onScrollStop: VoidCallback--><!--Device-ToolBarScrollController-readonly onScrollStop: VoidCallback-End-->
+
+**System capability:** SystemCapability.ArkUI.ArkUI.Full
+
+## onWillScroll
+
+```TypeScript
+readonly onWillScroll: OnWillScrollCallback
+```
+
+Scroll callback that drives the hide/show behavior. It matches the generic scrollable onWillScroll callback used by List, Grid, WaterFlow, and Scroll, and can be passed to their onWillScroll attribute directly.
+
+**Type:** [OnWillScrollCallback](../arkts-components/arkts-arkui-common-comp-onwillscrollcallback-t.md)
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
+
+<!--Device-ToolBarScrollController-readonly onWillScroll: OnWillScrollCallback--><!--Device-ToolBarScrollController-readonly onWillScroll: OnWillScrollCallback-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 

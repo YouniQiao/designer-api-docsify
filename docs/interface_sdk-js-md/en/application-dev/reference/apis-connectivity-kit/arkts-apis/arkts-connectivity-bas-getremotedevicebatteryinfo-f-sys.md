@@ -30,7 +30,7 @@ Get remote device battery information.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | BluetoothAddress | Yes | Indicates address of peer device. |
+| deviceId | [BluetoothAddress](arkts-connectivity-common-bluetoothaddress-i.md) | Yes | Indicates address of peer device. |
 
 **Return value:**
 

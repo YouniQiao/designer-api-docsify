@@ -39,6 +39,7 @@ Slider(options?: SliderOptions)
 | 名称 | 说明 |
 | --- | --- |
 | [ColorMetricsLinearGradient](arkts-arkui-slider-comp-colormetricslineargradient-c.md) | 滑轨轨道的线性渐变背景颜色。 |
+| [SliderAttribute](arkts-arkui-slider-comp-attribute.md) | 支持除触摸热区以外的[通用属性](arkts-arkui-common-comp-commonmethod-c.md)。 |
 
 ### 接口
 

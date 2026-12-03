@@ -28,6 +28,8 @@ complete?: () => void
 
 Callback invoked when the API call is complete.
 
+**Type:** () =&gt; void
+
 **Since:** 3
 
 **Deprecated since:** 10
@@ -35,51 +37,6 @@ Callback invoked when the API call is complete.
 <!--Device-FileMoveOption-complete?: () => void--><!--Device-FileMoveOption-complete?: () => void-End-->
 
 **System capability:** SystemCapability.FileManagement.File.FileIO.Lite
-
-## fail
-
-```TypeScript
-fail?: (data: string, code: number) => void
-```
-
-Callback invoked when the API call fails. **data** indicates the error information. **code** indicates the returned error code: **202**: invalid parameter **300**: I/O error **301**: file or directory not found
-
-**Since:** 3
-
-**Deprecated since:** 10
-
-<!--Device-FileMoveOption-fail?: (data: string, code: number) => void--><!--Device-FileMoveOption-fail?: (data: string, code: number) => void-End-->
-
-**System capability:** SystemCapability.FileManagement.File.FileIO.Lite
-
-**Parameters:**
-
-| Name | Type | Mandatory | Description |
-| --- | --- | --- | --- |
-| data | string | Yes |  |
-| code | number | Yes |  |
-
-## success
-
-```TypeScript
-success?: (uri: string) => void
-```
-
-Callback invoked when the API call is successful. This API returns the URI of the destination location.
-
-**Since:** 3
-
-**Deprecated since:** 10
-
-<!--Device-FileMoveOption-success?: (uri: string) => void--><!--Device-FileMoveOption-success?: (uri: string) => void-End-->
-
-**System capability:** SystemCapability.FileManagement.File.FileIO.Lite
-
-**Parameters:**
-
-| Name | Type | Mandatory | Description |
-| --- | --- | --- | --- |
-| uri | string | Yes |  |
 
 ## dstUri
 
@@ -101,6 +58,24 @@ URI of the location to which the file is to move. Restricted by the underlying f
 
 **System capability:** SystemCapability.FileManagement.File.FileIO.Lite
 
+## fail
+
+```TypeScript
+fail?: (data: string, code: number) => void
+```
+
+Callback invoked when the API call fails. **data** indicates the error information. **code** indicates the returned error code: **202**: invalid parameter **300**: I/O error **301**: file or directory not found
+
+**Type:** (data: string, code: number) =&gt; void
+
+**Since:** 3
+
+**Deprecated since:** 10
+
+<!--Device-FileMoveOption-fail?: (data: string, code: number) => void--><!--Device-FileMoveOption-fail?: (data: string, code: number) => void-End-->
+
+**System capability:** SystemCapability.FileManagement.File.FileIO.Lite
+
 ## srcUri
 
 ```TypeScript
@@ -118,5 +93,23 @@ URI of the file to move. Restricted by the underlying file system of lite wearab
 **Deprecated since:** 10
 
 <!--Device-FileMoveOption-srcUri: string--><!--Device-FileMoveOption-srcUri: string-End-->
+
+**System capability:** SystemCapability.FileManagement.File.FileIO.Lite
+
+## success
+
+```TypeScript
+success?: (uri: string) => void
+```
+
+Callback invoked when the API call is successful. This API returns the URI of the destination location.
+
+**Type:** (uri: string) =&gt; void
+
+**Since:** 3
+
+**Deprecated since:** 10
+
+<!--Device-FileMoveOption-success?: (uri: string) => void--><!--Device-FileMoveOption-success?: (uri: string) => void-End-->
 
 **System capability:** SystemCapability.FileManagement.File.FileIO.Lite

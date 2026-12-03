@@ -29,6 +29,7 @@ ArcSwiper(controller?: ArcSwiperController)
 | 名称 | 说明 |
 | --- | --- |
 | [ArcDotIndicator](arkts-arkui-arcswiper-comp-arcdotindicator-c.md) | 提供弧形圆点指示器属性及功能。 |
+| [ArcSwiperAttribute](arkts-arkui-arcswiper-comp-attribute.md) | 除支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)外，还支持以下属性。 |
 | [ArcSwiperController](arkts-arkui-arcswiper-comp-arcswipercontroller-c.md) | ArcSwiper容器组件的控制器，可以将此对象绑定至ArcSwiper组件，可以通过它控制翻页。 |
 
 ### 接口

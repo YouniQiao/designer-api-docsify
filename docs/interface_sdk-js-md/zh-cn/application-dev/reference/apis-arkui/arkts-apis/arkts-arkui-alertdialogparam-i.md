@@ -12,24 +12,6 @@ declare interface AlertDialogParam
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
-## cancel
-
-```TypeScript
-cancel?: VoidCallback
-```
-
-点击遮障层关闭dialog时的回调。
-
-**起始版本：** 7
-
-**模型约束：** 此接口可在Stage模型和FA模型下使用。
-
-**原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
-
-<!--Device-AlertDialogParam-cancel?: VoidCallback--><!--Device-AlertDialogParam-cancel?: VoidCallback-End-->
-
-**系统能力：** SystemCapability.ArkUI.ArkUI.Full
-
 ## adaptToHandedness
 
 ```TypeScript
@@ -38,7 +20,7 @@ adaptToHandedness?: HandednessFollowMode
 
 是否以及如何使对话框适配惯用手。FOLLOW_ANCHOR：对话框向触发它的组件（最近交互的组件）的位置偏移；当不存在触发组件时，回退到当前布局。FOLLOW_GRIP_HAND：对话框向感知平台上报的握持手（握持设备的手，区别于操作手）偏移；当不可用时，回退到当前布局。
 
-**类型：** HandednessFollowMode
+**类型：** [HandednessFollowMode](arkts-arkui-arkui-dialog-handednessfollowmode-e.md)
 
 **默认值：** HandednessFollowMode.NONE
 
@@ -275,6 +257,26 @@ borderWidth?: Dimension | EdgeWidths | LocalizedEdgeWidths
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 
 <!--Device-AlertDialogParam-borderWidth?: Dimension | EdgeWidths | LocalizedEdgeWidths--><!--Device-AlertDialogParam-borderWidth?: Dimension | EdgeWidths | LocalizedEdgeWidths-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+## cancel
+
+```TypeScript
+cancel?: VoidCallback
+```
+
+点击遮障层关闭dialog时的回调。
+
+**类型：** [VoidCallback](arkts-arkui-voidcallback-t.md)
+
+**起始版本：** 7
+
+**模型约束：** 此接口可在Stage模型和FA模型下使用。
+
+**原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
+
+<!--Device-AlertDialogParam-cancel?: VoidCallback--><!--Device-AlertDialogParam-cancel?: VoidCallback-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -633,7 +635,7 @@ onDidAppear?: Callback<void>
 
 4.弹窗入场动效未完成时彻底关闭弹窗，动效打断，onDidAppear不会触发。
 
-**类型：** Callback&lt;void&gt;
+**类型：** [Callback](arkts-arkui-window-callback-i.md)&lt;void&gt;
 
 **起始版本：** 19
 
@@ -660,7 +662,7 @@ onDidDisappear?: Callback<void>
 > onWillDisappear &gt;
 > onDidDisappear。
 
-**类型：** Callback&lt;void&gt;
+**类型：** [Callback](arkts-arkui-window-callback-i.md)&lt;void&gt;
 
 **起始版本：** 19
 
@@ -689,7 +691,7 @@ onWillAppear?: Callback<void>
 
 2.在onWillAppear内设置改变弹窗显示效果的回调事件，二次弹出生效。
 
-**类型：** Callback&lt;void&gt;
+**类型：** [Callback](arkts-arkui-window-callback-i.md)&lt;void&gt;
 
 **起始版本：** 19
 
@@ -716,7 +718,7 @@ onWillDisappear?: Callback<void>
 > onWillDisappear &gt;
 > onDidDisappear。
 
-**类型：** Callback&lt;void&gt;
+**类型：** [Callback](arkts-arkui-window-callback-i.md)&lt;void&gt;
 
 **起始版本：** 19
 
@@ -742,7 +744,7 @@ onWillDismiss?: Callback<DismissDialogAction>
 
 2.在onWillDismiss回调中，不能再做onWillDismiss拦截。
 
-**类型：** Callback&lt;[DismissDialogAction](arkts-arkui-alertdialog-comp-dismissdialogaction-i.md)&gt;
+**类型：** [Callback](arkts-arkui-window-callback-i.md)&lt;[DismissDialogAction](arkts-arkui-alertdialog-comp-dismissdialogaction-i.md)&gt;
 
 **起始版本：** 12
 

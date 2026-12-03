@@ -416,6 +416,7 @@ Subscribes to PiP action events. To avoid potential memory leaks, you are advise
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | type | 'controlPanelActionEvent' | Yes | Event type. The value is fixed at **'controlPanelActionEvent'**, indicating the action event of the PiP controller. |
+| callback | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Action event callback of the PiP controller.<br>**Since:** 11 |
 | callback | [ControlPanelActionEventCallback](arkts-arkui-pipwindow-controlpanelactioneventcallback-t.md) | Yes | Action event callback of the PiP controller.<br>**Since:** 12 |
 
 **Examples**

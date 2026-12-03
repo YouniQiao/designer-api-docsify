@@ -26,7 +26,7 @@ adaptToHandedness?: HandednessFollowMode
 
 是否以及如何使对话框适配惯用手。FOLLOW_ANCHOR：对话框向触发它的组件（最近交互的组件）的位置偏移；当不存在触发组件时，回退到当前布局。FOLLOW_GRIP_HAND：对话框向感知平台上报的握持手（握持设备的手，区别于操作手）偏移；当不可用时，回退到当前布局。
 
-**类型：** HandednessFollowMode
+**类型：** [HandednessFollowMode](arkts-arkui-arkui-dialog-handednessfollowmode-e.md)
 
 **默认值：** HandednessFollowMode.NONE
 
@@ -161,7 +161,7 @@ onDidAppear?: Callback<void>
 
 菜单弹出后的事件回调。<br>**说明：** <br>1.正常时序依次为：onWillAppear&gt;&gt;onDidAppear&gt;&gt;onWillDisappear&gt;&gt;onDidDisappear。<br>2.快速点击弹出，关闭菜单时，onWillDisappear在onDidAppear前生效。
 
-**类型：** Callback&lt;void&gt;
+**类型：** [Callback](arkts-arkui-window-callback-i.md)&lt;void&gt;
 
 **起始版本：** 20
 
@@ -181,7 +181,7 @@ onDidDisappear?: Callback<void>
 
 菜单消失后的事件回调。<br>**说明：** <br>1.正常时序依次为：onWillAppear&gt;&gt;onDidAppear&gt;&gt;onWillDisappear&gt;&gt;onDidDisappear。
 
-**类型：** Callback&lt;void&gt;
+**类型：** [Callback](arkts-arkui-window-callback-i.md)&lt;void&gt;
 
 **起始版本：** 20
 
@@ -201,7 +201,7 @@ onWillAppear?: Callback<void>
 
 菜单显示动效前的事件回调。<br>**说明：** <br>1.正常时序依次为：onWillAppear&gt;&gt;onDidAppear&gt;&gt;onWillDisappear&gt;&gt;onDidDisappear。
 
-**类型：** Callback&lt;void&gt;
+**类型：** [Callback](arkts-arkui-window-callback-i.md)&lt;void&gt;
 
 **起始版本：** 20
 
@@ -221,7 +221,7 @@ onWillDisappear?: Callback<void>
 
 菜单退出动效前的事件回调。<br>**说明：** <br>1.正常时序依次为：onWillAppear&gt;&gt;onDidAppear&gt;&gt;onWillDisappear&gt;&gt;onDidDisappear。
 
-**类型：** Callback&lt;void&gt;
+**类型：** [Callback](arkts-arkui-window-callback-i.md)&lt;void&gt;
 
 **起始版本：** 20
 

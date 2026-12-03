@@ -46,6 +46,7 @@
   - [SelectionContainerTextJoinStyle](arkts-arkui-selectioncontainer-comp-selectioncontainertextjoinstyle-e.md)
 - [WithEnv(Define the WithEnv component that allows setting environment properties for child components.)](arkts-arkui-withenv-comp.md)
   - [WithEnv properties/events](arkts-arkui-withenv-comp-attribute.md)
+  - [WithEnvInterface](arkts-arkui-withenv-comp-withenvinterface-t.md)
 <!--Del-->
 - [AbilityComponent](arkts-arkui-abilitycomponent-comp-sys.md)<!--DelEnd-->
   - [AbilityComponent properties/events](arkts-arkui-abilitycomponent-comp-attribute.md)
@@ -853,6 +854,8 @@
   <!--Del-->
   - [ErrorCallback(system api)](arkts-arkui-isolatedcomponent-comp-errorcallback-t-sys.md)<!--DelEnd-->
   <!--Del-->
+  - [IsolatedComponentInterface(system api)](arkts-arkui-isolatedcomponent-comp-isolatedcomponentinterface-t-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [RestrictedWorker(system api)](arkts-arkui-isolatedcomponent-comp-restrictedworker-t-sys.md)<!--DelEnd-->
   <!--Del-->
   - [Want(system api)](arkts-arkui-isolatedcomponent-comp-want-t-sys.md)<!--DelEnd-->
@@ -1150,6 +1153,7 @@
   - [TemplateOptions](arkts-arkui-repeat-comp-templateoptions-i.md)
   - [VirtualScrollOptions](arkts-arkui-repeat-comp-virtualscrolloptions-i.md)
   - [RepeatArray](arkts-arkui-repeat-comp-repeatarray-t.md)
+  - [RepeatInterface](arkts-arkui-repeat-comp-repeatinterface-t.md)
   - [RepeatItemBuilder](arkts-arkui-repeat-comp-repeatitembuilder-t.md)
   - [TemplateTypedFunc](arkts-arkui-repeat-comp-templatetypedfunc-t.md)
   - [RepeatMemOptStrategy](arkts-arkui-repeat-comp-repeatmemoptstrategy-e.md)
@@ -1436,6 +1440,7 @@
   - [TabsCacheMode](arkts-arkui-tabs-comp-tabscachemode-e.md)
   - [TabsNestedScrollMode](arkts-arkui-tabs-comp-tabsnestedscrollmode-e.md)
   - [TabsSidebarDisplayStyle](arkts-arkui-tabs-comp-tabssidebardisplaystyle-e.md)
+  - [TabsSidebarStatus](arkts-arkui-tabs-comp-tabssidebarstatus-e.md)
 - [Text](arkts-arkui-text-comp.md)
   - [Text properties/events](arkts-arkui-text-comp-attribute.md)
   - [TextController](arkts-arkui-text-comp-textcontroller-c.md)
@@ -1574,6 +1579,7 @@
   - [WithTheme properties/events](arkts-arkui-withtheme-comp-attribute.md)
   - [WithThemeOptions](arkts-arkui-withtheme-comp-withthemeoptions-i.md)
   - [CustomTheme](arkts-arkui-withtheme-comp-customtheme-t.md)
+  - [WithThemeInterface](arkts-arkui-withtheme-comp-withthemeinterface-t.md)
 - [XComponent](arkts-arkui-xcomponent-comp.md)
   - [XComponent properties/events](arkts-arkui-xcomponent-comp-attribute.md)
   - [XComponentController](arkts-arkui-xcomponent-comp-xcomponentcontroller-c.md)

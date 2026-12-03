@@ -52,6 +52,7 @@ Scroll(scroller?: Scroller)
 
 | 名称 | 说明 |
 | --- | --- |
+| [ScrollAttribute](arkts-arkui-scroll-comp-attribute.md) | 除支持[通用属性](arkts-arkui-common-comp.md)和[滚动组件通用属性](arkts-arkui-common-comp-scrollablecommonmethod-c.md)外，还支持以下属性： |
 | [Scroller](arkts-arkui-scroll-comp-scroller-c.md) | 可滚动容器组件的控制器，可以将此组件绑定至容器组件，然后通过它控制容器组件的滚动。同一个控制器不可以控制多个容器组件，目前支持绑定到ArcList、ArcScrollBar、List、Scroll、ScrollBar、Grid、WaterFlow上。 |
 
 ### 接口

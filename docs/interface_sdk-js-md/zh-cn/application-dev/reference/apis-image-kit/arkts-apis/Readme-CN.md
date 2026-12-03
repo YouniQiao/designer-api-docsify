@@ -117,6 +117,7 @@
   - [PropertyKey](arkts-image-image-propertykey-e.md)
   <!--Del-->
   - [PropertyKey（系统接口）](arkts-image-image-propertykey-e-sys.md)<!--DelEnd-->
+  - [PurgeableMode](arkts-image-image-purgeablemode-e.md)
   <!--Del-->
   - [ResolutionQuality（系统接口）](arkts-image-image-resolutionquality-e-sys.md)<!--DelEnd-->
   - [ScaleMode](arkts-image-image-scalemode-e.md)

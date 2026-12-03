@@ -167,6 +167,7 @@ onContinue(wantParam: Record<string, Object>):AbilityConstant.OnContinueResult |
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| wantParam | object | 是 | 开发者通过该参数保存待迁移的数据。<br>**适用版本：** 9 - 10 |
 | wantParam | Record&lt;string, Object&gt; | 是 | 开发者通过该参数保存待迁移的数据。<br>**适用版本：** 11 |
 
 **返回值：**
@@ -671,6 +672,7 @@ onSaveState(reason: AbilityConstant.StateType, wantParam: Record<string, Object>
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | reason | [AbilityConstant.StateType](arkts-ability-abilityconstant-statetype-e.md) | 是 | 触发应用保存状态的原因，当前仅支持APP_RECOVERY（即应用故障恢复场景）。 |
+| wantParam | object | 是 | 用户自定义的应用状态数据，应用再启动时被保存在[onCreate](#oncreate)的Want.parameters中。<br>**适用版本：** 9 - 10 |
 | wantParam | Record&lt;string, Object&gt; | 是 | 用户自定义的应用状态数据，应用再启动时被保存在[onCreate](#oncreate)的Want.parameters中。<br>**适用版本：** 11 |
 
 **返回值：**
@@ -762,6 +764,7 @@ onShare(wantParam: Record<string, Object>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| wantParam | object | 是 | 待分享的数据。<br>**适用版本：** 10 |
 | wantParam | Record&lt;string, Object&gt; | 是 | 待分享的数据。<br>**适用版本：** 11 |
 
 **示例**

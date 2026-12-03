@@ -165,7 +165,9 @@ panel.adjustPanelRect(panelFlag, panelRect);
 changeFlag(flag: PanelFlag): void
 ```
 
-This command is used to change the panel status of the input method application to another [PanelFlag](arkts-ime-inputmethodengine-panelflag-e.md) form. This command takes effect only for the [SOFT_KEYBOARD](arkts-ime-inputmethodengine-paneltype-e.md).
+Change the panel status of the input method application to another [PanelFlag](arkts-ime-inputmethodengine-panelflag-e.md) form, only for [SOFT_KEYBOARD](arkts-ime-inputmethodengine-paneltype-e.md) takes effect. <br> <br>  
+> **Note * * <br>
+> <br>&gt;When the target flag is the new flag in version 26.1.0, this interface is invoked only on panels of the SOFT_KEYBOARD type. When this interface is invoked on panels of other types, the error code 12800027 is returned.
 
 **Since:** 10
 
@@ -186,6 +188,7 @@ This command is used to change the panel status of the input method application 
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1.Mandatory parameters are left unspecified; 2.Incorrect parameter types; 3.Parameter verification failed. |
 | [12800002](../errorcode-inputmethod-framework.md#12800002-input-method-engine-error) | input method engine error. The panel has been destroyed or is unavailable. |
 | [12800013](../errorcode-inputmethod-framework.md#12800013-window-manager-service-error) | window manager service error. |
+| [12800017](../errorcode-inputmethod-framework.md#12800017-invalid-panel-type-or-panel-flag) | invalid panel type or panel flag. Possible causes: <br>1. Panel's type is not SOFT_KEYBOARD and the target flag is FLAG_DETACHED.<br>**Applicable version:** 26.1.0 and later |
 
 **Examples**
 
@@ -272,7 +275,7 @@ let mode: inputMethodEngine.ImmersiveMode = panel.getImmersiveMode();
 getSystemPanelCurrentInsets(displayId: number): Promise<SystemPanelInsets>
 ```
 
-Obtain the offset area of the input method soft keyboard relative to the system panel in the current state(for example, collapsed or expanded) of the specified screen and in the current state(for example, floating or fixed) of the input method keyboard. Use Promise asynchronous callbacks.
+Obtains the offset area of the input method soft keyboard relative to the system panel in the current state(for example, collapsed or expanded) of the specified screen and in the current state(for example, floating, fixed, or detached state) of the input method keyboard. Use Promise asynchronous callbacks. @description In ArkTS static call, when the panel task queue is full or the waiting for sequential execution times out, the operation is aborted and BusinessError 12800013 is returned. Wait for the previous operation to complete and try again. @staticonly @description In ArkTS dynamic calls, when the execution order of panel operations cannot be obtained, the operation is aborted and BusinessError 12800013 is returned. During synchronous invoking, if the previously queued operation is not completed, the operation fails immediately and the JS thread is not blocked. Please wait for the previous operation to complete and try again. @dynamiconly
 
 **Since:** 21
 
@@ -297,7 +300,7 @@ Obtain the offset area of the input method soft keyboard relative to the system 
 | Error Code ID | Error Message |
 | --- | --- |
 | [12800013](../errorcode-inputmethod-framework.md#12800013-window-manager-service-error) | window manager service error. |
-| [12800017](../errorcode-inputmethod-framework.md#12800017-invalid-panel-type-or-panel-flag) | invalid panel type or panel flag. Possible causes:                 1. Current panel's type is not SOFT_KEYBOARD. 2. Panel's flag is not FLG_FIXED or FLG_FLOATING. |
+| [12800017](../errorcode-inputmethod-framework.md#12800017-invalid-panel-type-or-panel-flag) | invalid panel type or panel flag. Possible causes:         1. Current panel's type is not SOFT_KEYBOARD. 2. Panel's flag is not FLG_FIXED, FLG_FLOATING or FLAG_DETACHED. |
 | [12800022](../errorcode-inputmethod-framework.md#12800022-invalid-displayid) | invalid displayId. |
 | [12800002](../errorcode-inputmethod-framework.md#12800002-input-method-engine-error) | input method engine error. The panel has been destroyed or is unavailable. |
 
@@ -593,7 +596,8 @@ Disables listening for the panel size change. This API uses an asynchronous call
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | type | 'sizeChange' | Yes | Event type, which is **'sizeChange'**. |
-| callback | [SizeChangeCallback](arkts-ime-inputmethodengine-sizechangecallback-t.md) | No | Callback used to return the size of the soft keyboard panel, including the width and height.<br>**Since:** 15 |
+| callback | ?Callback&lt;[window.Size](../../apis-arkui/arkts-apis/arkts-arkui-window-size-i.md)&gt; | No | Callback used to return the size of the soft keyboard panel, including the width and height.<br>**Since:** 12 - 14 |
+| callback | ?SizeChangeCallback | No | Callback used to return the size of the soft keyboard panel, including the width and height.<br>**Since:** 15 |
 
 **Error codes:**
 
@@ -711,6 +715,7 @@ Enables listening for the panel size change. This API uses an asynchronous callb
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | type | 'sizeChange' | Yes | Event type, which is **'sizeChange'**. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[window.Size](../../apis-arkui/arkts-apis/arkts-arkui-window-size-i.md)&gt; | Yes | Callback used to return the size of the soft keyboard panel, including the width and height.<br>**Since:** 12 - 14 |
 | callback | [SizeChangeCallback](arkts-ime-inputmethodengine-sizechangecallback-t.md) | Yes | Callback used to return the size of the soft keyboard panel, including the width and height.<br>**Since:** 15 |
 
 **Error codes:**

@@ -558,6 +558,42 @@ struct EdgeLightExample {
 
 <!--DelEnd-->
 
+## emboss
+
+```TypeScript
+emboss(picture: image.PixelMap, outlineWidth: number, embossParam: EmbossParam): Filter
+```
+
+为组件内容添加浮雕效果。该效果提取内容中非透明区域的轮廓生成透明描边以呈现浮雕反光，并模拟折射、边缘光照、压暗、点光源和方向光等多重光效。支持调整描边宽度以及多重光效参数。
+
+> **说明：** 
+> 
+> 建议作为材质滤镜或背景滤镜使用。
+> 
+> 输入内容应为仅包含单个主体、轮廓清晰的抠图图像，主体部分完全不透明，背景区域完全透明，
+> 不符合该标准的输入内容可能产生异常效果。
+> 
+> 输入PixelMap的像素格式应为RGBA_8888、BGRA_8888、RGBA_F16或RGBA_1010102，
+> 不符合该标准的像素格式会导致输出异常。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-Filter-emboss(picture: image.PixelMap, outlineWidth: double, embossParam: EmbossParam): Filter--><!--Device-Filter-emboss(picture: image.PixelMap, outlineWidth: double, embossParam: EmbossParam): Filter-End-->
+
+**系统能力：** SystemCapability.Graphics.Drawing
+
+**系统接口：** 此接口为系统接口。
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| picture | [image.PixelMap](../../apis-image-kit/arkts-apis/arkts-image-image-pixelmap-i.md) | 是 | 用于确定效果施加范围的图片，图片中主体区域不透明，其余区域透明。 |
+| outlineWidth | number | 是 | 描边宽度，单位为px。主体向外扩展出宽度为outlineWidth的透明描边，超过作用图像范围自动截断。取值范围为[0.0, +∞)。 @param { EmbossParam } embossParam - 浮雕多重光效参数，包括折射、边缘光照、压暗、点光源和方向光等。 @returns { Filter } - 返回挂载了浮雕效果的Filter。 @syscap SystemCapability.Graphics.Drawing @systemapi @stagemodelonly @since 26.1.0 dynamic&static |
+| embossParam | [EmbossParam](arkts-arkgraphics2d-uieffect-embossparam-i-sys.md) | 是 |  |
+
 ## flyInFlyOutEffect
 
 ```TypeScript

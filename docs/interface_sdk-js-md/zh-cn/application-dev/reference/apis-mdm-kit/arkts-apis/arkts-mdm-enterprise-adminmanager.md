@@ -38,6 +38,7 @@ import { adminManager } from '@kit.MDMKit';
 | [subscribeManagedEventSync](arkts-mdm-adminmanager-subscribemanagedeventsync-f.md#subscribemanagedeventsync-1) | 订阅系统管理事件。调用成功后，当已订阅的系统管理事件发生时，设备管理应用将收到相应的通知。 |
 | [subscribeNotificationEvent](arkts-mdm-adminmanager-subscribenotificationevent-f.md#subscribenotificationevent-1) | 订阅监听通知到达事件 |
 | [subscribeSmsEvent](arkts-mdm-adminmanager-subscribesmsevent-f.md#subscribesmsevent-1) | 订阅监听短信事件 |
+| [uninstallSelf](arkts-mdm-adminmanager-uninstallself-f.md#uninstallself-1) | 解除激活当前设备管理应用并卸载自身。卸载前会清除该应用下发的全部设备管理策略，应用分身随主应用一并卸载。 |
 | [unsubscribeManagedEventSync](arkts-mdm-adminmanager-unsubscribemanagedeventsync-f.md#unsubscribemanagedeventsync-1) | 取消订阅系统管理事件。调用成功后，将不再收到已取消订阅的系统管理事件通知。 |
 | [unsubscribeNotificationEvent](arkts-mdm-adminmanager-unsubscribenotificationevent-f.md#unsubscribenotificationevent-1) | 取消订阅监听通知到达事件 |
 | [unsubscribeSmsEvent](arkts-mdm-adminmanager-unsubscribesmsevent-f.md#unsubscribesmsevent-1) | 取消订阅监听短信事件 |

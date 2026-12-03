@@ -28,6 +28,8 @@ complete?: () => void
 
 Callback invoked when the API call is complete.
 
+**Type:** () =&gt; void
+
 **Since:** 3
 
 **Deprecated since:** 10
@@ -44,6 +46,8 @@ fail?: (data: string, code: number) => void
 
 Callback invoked when the API call fails. **data** indicates the error information. **code** indicates the returned error code: **202**: invalid parameter **300**: I/O error **301**: file or directory not found
 
+**Type:** (data: string, code: number) =&gt; void
+
 **Since:** 3
 
 **Deprecated since:** 10
@@ -51,13 +55,6 @@ Callback invoked when the API call fails. **data** indicates the error informati
 <!--Device-FileListOption-fail?: (data: string, code: number) => void--><!--Device-FileListOption-fail?: (data: string, code: number) => void-End-->
 
 **System capability:** SystemCapability.FileManagement.File.FileIO.Lite
-
-**Parameters:**
-
-| Name | Type | Mandatory | Description |
-| --- | --- | --- | --- |
-| data | string | Yes |  |
-| code | number | Yes |  |
 
 ## success
 
@@ -67,6 +64,8 @@ success?: (data: FileListResponse) => void
 
 Callback invoked when the API call is successful. **data** is [FileListResponse](arkts-corefile-file-depr-filelistresponse-i.md).
 
+**Type:** (data: FileListResponse) =&gt; void
+
 **Since:** 3
 
 **Deprecated since:** 10
@@ -74,12 +73,6 @@ Callback invoked when the API call is successful. **data** is [FileListResponse]
 <!--Device-FileListOption-success?: (data: FileListResponse) => void--><!--Device-FileListOption-success?: (data: FileListResponse) => void-End-->
 
 **System capability:** SystemCapability.FileManagement.File.FileIO.Lite
-
-**Parameters:**
-
-| Name | Type | Mandatory | Description |
-| --- | --- | --- | --- |
-| data | [FileListResponse](arkts-corefile-file-depr-filelistresponse-i.md) | Yes |  |
 
 ## uri
 

@@ -34,6 +34,12 @@ Creates the Select component.
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [SelectAttribute](arkts-arkui-select-comp-attribute.md#selectattribute) | In addition to the [universal attributes](arkts-arkui-common-comp-commonmethod-c.md), the following attributes are supported. |
+
 ### Interfaces
 
 | Name | Description |

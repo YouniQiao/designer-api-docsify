@@ -39,6 +39,7 @@ import { adminManager } from '@kit.MDMKit';
 | [subscribeManagedEventSync](arkts-mdm-adminmanager-subscribemanagedeventsync-f.md#subscribemanagedeventsync-1) | Subscribes to system management events. After the call is successful, the device administrator application will receive a notification when a subscribed system management event occurs. |
 | [subscribeNotificationEvent](arkts-mdm-adminmanager-subscribenotificationevent-f.md#subscribenotificationevent-1) | Subscribe to notification received events. |
 | [subscribeSmsEvent](arkts-mdm-adminmanager-subscribesmsevent-f.md#subscribesmsevent-1) | Subscribe to SMS listening events. |
+| [uninstallSelf](arkts-mdm-adminmanager-uninstallself-f.md#uninstallself-1) | Deactivate the current device management application and uninstall itself. Before uninstallation, all device management policies delivered by the app will be deleted. The twin app will be uninstalled along with the main app. |
 | [unsubscribeManagedEventSync](arkts-mdm-adminmanager-unsubscribemanagedeventsync-f.md#unsubscribemanagedeventsync-1) | Unsubscribes from system management events. After the API is successfully called, no notifications for the unsubscribed system management events will be received. |
 | [unsubscribeNotificationEvent](arkts-mdm-adminmanager-unsubscribenotificationevent-f.md#unsubscribenotificationevent-1) | Unsubscribe from notification received events. |
 | [unsubscribeSmsEvent](arkts-mdm-adminmanager-unsubscribesmsevent-f.md#unsubscribesmsevent-1) | Unsubscribe from SMS listening events. |

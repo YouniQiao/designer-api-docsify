@@ -62,7 +62,7 @@ backgroundBorderRadius?: LengthMetrics
 
 值为undefined时，按默认值处理。
 
-**类型：** LengthMetrics
+**类型：** [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md)
 
 **起始版本：** 20
 
@@ -360,7 +360,7 @@ itemBorderRadius?: LengthMetrics
 
 值为undefined时，按默认值处理。
 
-**类型：** LengthMetrics
+**类型：** [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md)
 
 **起始版本：** 20
 

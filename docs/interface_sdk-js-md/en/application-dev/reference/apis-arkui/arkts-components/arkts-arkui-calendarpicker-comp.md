@@ -42,6 +42,7 @@ Creates a calendar picker.
 
 | Name | Description |
 | --- | --- |
+| [CalendarPickerAttribute](arkts-arkui-calendarpicker-comp-attribute.md#calendarpickerattribute) | In addition to the [universal attributes](arkts-arkui-common-comp-commonmethod-c.md), the following attributes are supported. |
 | [CalendarPickerDialog](arkts-arkui-calendarpicker-comp-calendarpickerdialog-c.md) | Tapping a date opens a calendar picker dialog, where you can select a date. It is suitable for scenarios requiring date selection within an app, such as schedule management, booking systems, and form filling. |
 
 ### Interfaces

@@ -556,6 +556,43 @@ struct EdgeLightExample {
 
 <!--DelEnd-->
 
+## emboss
+
+```TypeScript
+emboss(picture: image.PixelMap, outlineWidth: number, embossParam: EmbossParam): Filter
+```
+
+Adds an emboss effect to the component content. This effect extracts the edges of non-transparent areas in the content to generate a transparent outline that presents the emboss reflection, and simulates multiple light effects including refraction, edge lighting, darkening, spot light, and directional light. It supports adjusting the outline width and the multiple light effect parameters.
+
+> **NOTE:** 
+> 
+> It is recommended to use this filter as a material filter or background filter.
+> 
+> The input content should be a cutout image containing only a single subject with a clear contour,
+> where the subject area is fully opaque and the background area is fully transparent. Input content
+> that does not meet this standard may produce abnormal effects.
+> 
+> The pixel format of the input PixelMap should be RGBA_8888, BGRA_8888, RGBA_F16, or RGBA_1010102;
+> pixel formats that do not meet this standard may cause abnormal output.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-Filter-emboss(picture: image.PixelMap, outlineWidth: double, embossParam: EmbossParam): Filter--><!--Device-Filter-emboss(picture: image.PixelMap, outlineWidth: double, embossParam: EmbossParam): Filter-End-->
+
+**System capability:** SystemCapability.Graphics.Drawing
+
+**System API:** This is a system API.
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| picture | [image.PixelMap](../../apis-image-kit/arkts-apis/arkts-image-image-pixelmap-i.md) | Yes | The image used to determine the range where the effect is applied. In the image, the subject area is opaque and other areas are transparent. |
+| outlineWidth | number | Yes | Outline width, in px. The subject extends outward with a transparent outline of the width specified by outlineWidth, which is automatically truncated beyond the image range. Value range: [0.0, +∞). @param { EmbossParam } embossParam - Parameters of the multiple light effects of the emboss effect, including refraction, edge lighting, darkening, spot light, and directional light. @returns { Filter } - Returns the Filter with the emboss effect attached. @syscap SystemCapability.Graphics.Drawing @systemapi @stagemodelonly @since 26.1.0 dynamic&static |
+| embossParam | [EmbossParam](arkts-arkgraphics2d-uieffect-embossparam-i-sys.md) | Yes |  |
+
 ## flyInFlyOutEffect
 
 ```TypeScript

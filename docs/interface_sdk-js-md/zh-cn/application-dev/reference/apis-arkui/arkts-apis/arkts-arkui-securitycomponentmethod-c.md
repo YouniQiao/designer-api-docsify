@@ -717,6 +717,7 @@ fontWeight(value: number | FontWeight | string | Resource): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| value | number &#124; [FontWeight](arkts-arkui-fontweight-e.md) &#124; string | 是 | 安全控件上文字粗细。<br>number类型取值[100, 900]，取值间隔为100，取值越大，字体越粗。<br>string类型支持使用数字字符串（如'400'），以及FontWeight中的枚举值对应的字符串（如'bold'、'bolder'、'lighter'、'regular'、'medium'）。<br>从API version 20开始，支持Resource类型。Resource类型仅支持'integer'和'string'。类型为'integer'时，取值参考前述number类型；类型为'string'时，取值参考前述string类型。<br>如果控件未设置fontWeight，文字粗细将默认设置为FontWeight.Medium。value入参为undefined、null，或number类型不在[100, 900]范围内，或string类型不符合FontWeight枚举值对应的字符串格式时，文字粗细将被设置为FontWeight.Normal。<br>**适用版本：** 10 - 19 |
 | value | number &#124; [FontWeight](arkts-arkui-fontweight-e.md) &#124; string &#124; [Resource](arkts-arkui-resource-t.md) | 是 | 安全控件上文字粗细。<br>number类型取值[100, 900]，取值间隔为100，取值越大，字体越粗。<br>string类型支持使用数字字符串（如'400'），以及FontWeight中的枚举值对应的字符串（如'bold'、'bolder'、'lighter'、'regular'、'medium'）。<br>从API version 20开始，支持Resource类型。Resource类型仅支持'integer'和'string'。类型为'integer'时，取值参考前述number类型；类型为'string'时，取值参考前述string类型。<br>如果控件未设置fontWeight，文字粗细将默认设置为FontWeight.Medium。value入参为undefined、null，或number类型不在[100, 900]范围内，或string类型不符合FontWeight枚举值对应的字符串格式时，文字粗细将被设置为FontWeight.Normal。<br>**适用版本：** 20 |
 
 **返回值：**
@@ -937,7 +938,7 @@ markAnchor(value: Position): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | Position | 是 | 安全控件在位置定位时的锚点，以控件左上角作为基准点进行偏移。通常与position()、offset()配合使用，用于更精细地设置控件展示位置。<br>未显式指定单位时，单位为vp。<br>无默认值。<br>传入异常值时该属性不生效。 |
+| value | [Position](arkts-arkui-position-i.md) | 是 | 安全控件在位置定位时的锚点，以控件左上角作为基准点进行偏移。通常与position()、offset()配合使用，用于更精细地设置控件展示位置。<br>未显式指定单位时，单位为vp。<br>无默认值。<br>传入异常值时该属性不生效。 |
 
 **返回值：**
 
@@ -1128,7 +1129,8 @@ offset(value: Position | Edges | LocalizedEdges): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | Position &#124; [Edges](arkts-arkui-edges-i.md) &#124; [LocalizedEdges](arkts-arkui-localizededges-i.md) | 是 | 安全控件相对于自身布局位置的坐标偏移。设置后不会影响父容器布局，仅在绘制阶段调整控件显示位置。<br>未显式指定单位时，单位为vp。<br>无默认值。<br>当入参异常时，该属性不生效。<br>**适用版本：** 12 |
+| value | [Position](arkts-arkui-position-i.md) | 是 | 安全控件相对于自身布局位置的坐标偏移。设置后不会影响父容器布局，仅在绘制阶段调整控件显示位置。<br>未显式指定单位时，单位为vp。<br>无默认值。<br>当入参异常时，该属性不生效。<br>**适用版本：** 10 - 11 |
+| value | [Position](arkts-arkui-position-i.md) &#124; [Edges](arkts-arkui-edges-i.md) &#124; [LocalizedEdges](arkts-arkui-localizededges-i.md) | 是 | 安全控件相对于自身布局位置的坐标偏移。设置后不会影响父容器布局，仅在绘制阶段调整控件显示位置。<br>未显式指定单位时，单位为vp。<br>无默认值。<br>当入参异常时，该属性不生效。<br>**适用版本：** 12 |
 
 **返回值：**
 
@@ -1188,7 +1190,7 @@ position(value: Position): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | Position | 是 | 安全控件左上角相对于父容器左上角的偏移位置。适用于通过绝对定位将安全控件放置到页面固定区域的场景。<br>未显式指定单位时，单位为vp。<br>x和y建议均传入数值型坐标。<br>若参数为undefined、null，或x、y为非数字类型时，该属性不生效，异常坐标会按0处理。 |
+| value | [Position](arkts-arkui-position-i.md) | 是 | 安全控件左上角相对于父容器左上角的偏移位置。适用于通过绝对定位将安全控件放置到页面固定区域的场景。<br>未显式指定单位时，单位为vp。<br>x和y建议均传入数值型坐标。<br>若参数为undefined、null，或x、y为非数字类型时，该属性不生效，异常坐标会按0处理。 |
 
 **返回值：**
 

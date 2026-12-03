@@ -42,6 +42,7 @@ onAuthUkeyPin(handle: string, params: Array<huksExternalCrypto.HuksExternalCrypt
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | handle | string | 是 | 资源句柄。 |
+| params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; | 是 | params indicates the properties of the operation<br>**适用版本：** 22 - 24 |
 | params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; &#124; [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 操作属性。 |
 
 **返回值：**
@@ -89,6 +90,7 @@ onClearUkeyPinAuthState(handle: string, params: Array<huksExternalCrypto.HuksExt
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | handle | string | 是 | 资源句柄 |
+| params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; | 是 | params indicates the properties of the operation<br>**适用版本：** 22 -24 |
 | params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; &#124; [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 操作属性。 |
 
 **返回值：**
@@ -134,6 +136,7 @@ onCloseResource(handle: string, params: Array<huksExternalCrypto.HuksExternalCry
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | handle | string | 是 | 会话句柄。 |
+| params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; | 是 | params indicates the properties of the operation<br>**适用版本：** 22 - 24 |
 | params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; &#124; [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 操作属性。 |
 
 **返回值：**
@@ -179,6 +182,7 @@ onEnumCertificates(params?: Array<huksExternalCrypto.HuksExternalCryptoParam> | 
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; | 否 | params indicates the properties of the operation<br>**适用版本：** 22 - 24 |
 | params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; &#124; [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 否 | 操作属性 |
 
 **返回值：**
@@ -226,6 +230,7 @@ onExportCertificate(resourceId: string, params?: Array<huksExternalCrypto.HuksEx
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | resourceId | string | 是 | 资源ID。 |
+| params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; | 否 | params indicates the properties of the operation<br>**适用版本：** 22 - 24 |
 | params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; &#124; [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 否 | 操作属性 |
 
 **返回值：**
@@ -331,6 +336,7 @@ onFinishSession(initHandle: string, params: huks.HuksOptions | HuksCryptoExtensi
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | initHandle | string | 是 | 资源句柄。 |
+| params | [huks.HuksOptions](arkts-universalkeystore-huks-huksoptions-i.md) | 是 | params indicates the properties of the operation<br>**适用版本：** 22 - 24 |
 | params | [huks.HuksOptions](arkts-universalkeystore-huks-huksoptions-i.md) &#124; [HuksCryptoExtensionParams](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparams-i.md) | 是 | 操作属性。 |
 
 **返回值：**
@@ -444,6 +450,7 @@ onGetProperty(handle: string, propertyId: string, params: Array<huksExternalCryp
 | --- | --- | --- | --- |
 | handle | string | 是 | handle表示onOpenResource打开的句柄。 |
 | propertyId | string | 是 | propertyId表示属性函数的名称，GMT 0016-2023中定义。 |
+| params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; | 是 | params indicates the properties of the operation<br>**适用版本：** 22 - 24 |
 | params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; &#124; [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 操作属性。 |
 
 **返回值：**
@@ -538,6 +545,7 @@ onGetUkeyPinAuthState(handle: string, params: Array<huksExternalCrypto.HuksExter
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | handle | string | 是 | 资源句柄。 |
+| params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; | 是 | params indicates the properties of the operation<br>**适用版本：** 22 - 24 |
 | params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; &#124; [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 操作属性。 |
 
 **返回值：**
@@ -702,6 +710,7 @@ onInitSession(handle: string, params: huks.HuksOptions | HuksCryptoExtensionPara
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | handle | string | 是 | 资源句柄。 |
+| params | [huks.HuksOptions](arkts-universalkeystore-huks-huksoptions-i.md) | 是 | params indicates the properties of the operation<br>**适用版本：** 22 -24 |
 | params | [huks.HuksOptions](arkts-universalkeystore-huks-huksoptions-i.md) &#124; [HuksCryptoExtensionParams](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparams-i.md) | 是 | 操作属性。 |
 
 **返回值：**
@@ -748,6 +757,7 @@ onOpenResource(resourceId: string, params: Array<huksExternalCrypto.HuksExternal
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | resourceId | string | 是 | resourceId表示资源ID |
+| params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; | 是 | params indicates the properties of the operation<br>**适用版本：** 22 - 24 |
 | params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; &#124; [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 操作属性。 |
 
 **返回值：**
@@ -844,6 +854,7 @@ onUpdateSession(initHandle: string, params: huks.HuksOptions | HuksCryptoExtensi
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | initHandle | string | 是 | 资源句柄。 |
+| params | [huks.HuksOptions](arkts-universalkeystore-huks-huksoptions-i.md) | 是 | params indicates the properties of the operation<br>**适用版本：** 22 - 24 |
 | params | [huks.HuksOptions](arkts-universalkeystore-huks-huksoptions-i.md) &#124; [HuksCryptoExtensionParams](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparams-i.md) | 是 | params indicates the properties of the operation<br>**适用版本：** 26.0.0 |
 
 **返回值：**

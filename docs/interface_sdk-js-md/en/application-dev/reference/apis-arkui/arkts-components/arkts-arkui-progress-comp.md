@@ -32,6 +32,12 @@ Creates a progress indicator.
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [ProgressAttribute](arkts-arkui-progress-comp-attribute.md#progressattribute) | In addition to the [universal attributes](arkts-arkui-common-comp-commonmethod-c.md), the following attributes are supported. |
+
 ### Interfaces
 
 | Name | Description |

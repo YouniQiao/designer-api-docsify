@@ -165,6 +165,7 @@ Native卸载完成时回调事件。与onSurfaceDestroyed的区别：onDestroy�
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | 是 | Native卸载完成时回调事件。<br>**适用版本：** 8 - 17 |
 | event | [VoidCallback](../arkts-apis/arkts-arkui-voidcallback-t.md) | 是 | Native卸载完成时回调事件。<br>**适用版本：** 18 |
 
 ## onLoad
@@ -187,4 +188,5 @@ Native加载完成时回调事件。
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| callback | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | 是 | 插件加载完成时回调事件，用于获取XComponent实例对象的context。<br>**适用版本：** 8 - 17 |
 | callback | [OnNativeLoadCallback](arkts-arkui-xcomponent-comp-onnativeloadcallback-t.md) | 是 | Native加载完成时回调事件，用于获取XComponent实例对象的context。<br>**适用版本：** 18 |

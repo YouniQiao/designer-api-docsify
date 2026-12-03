@@ -2818,6 +2818,7 @@ Maximizes the window. The main window can use this API to maximize. For child wi
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| presentation | [MaximizePresentation](arkts-arkui-window-maximizepresentation-e.md) | No | set window presentation when maximize.<br>**Since:** 12 - 19 |
 | presentation | [MaximizePresentation](arkts-arkui-window-maximizepresentation-e.md) | No | Layout when the window is maximized. The default value is window.MaximizePresentation.ENTER_IMMERSIVE, indicating that the window enters the immersive layout when maximized.<br>**Since:** 20 |
 
 **Return value:**
@@ -3801,6 +3802,8 @@ Unsubscribes from the event indicating changes to the area where this window can
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | type | 'avoidAreaChange' | Yes | Event type. The value is fixed at **'avoidAreaChange'**, indicating the event of changes to the area where the window cannot be displayed. |
+| callback | [Callback](arkts-arkui-window-callback-i.md)&lt;{ type: AvoidAreaType, area: AvoidArea }&gt; | No | Callback used to return the area and area type. If a value is passed in, the corresponding subscription is canceled. If no value is passed in, all subscriptions to the specified event are canceled.<br>**Since:** 9 - 11 |
+| callback | [Callback](arkts-arkui-window-callback-i.md)&lt;[AvoidAreaOptions](arkts-arkui-window-avoidareaoptions-i.md)&gt; | No | Callback used to return the area and area type. If a value is passed in, the corresponding subscription is canceled. If no value is passed in, all subscriptions to the specified event are canceled.<br>**Since:** 12 - 19 |
 | callback | [Callback](arkts-arkui-window-callback-i.md)&lt;[AvoidAreaOptions](arkts-arkui-window-avoidareaoptions-i.md)&gt; | No | Callback used to return the area and area type. If a value is passed in, the corresponding subscription is canceled. If no value is passed in, all subscriptions to the specified event are canceled.<br>**Since:** 20 |
 
 **Error codes:**
@@ -4187,6 +4190,7 @@ Unsubscribes from the visibility status change event of this window.
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | type | 'windowVisibilityChange' | Yes | Event type. The value is fixed at **'windowVisibilityChange'**, indicating the visibility status change event. |
+| callback | [Callback](arkts-arkui-window-callback-i.md)&lt;boolean&gt; | No | Callback used to return the visibility status of the window. If a value is passed in, the corresponding subscription is canceled. If no value is passed in, all subscriptions to the specified event are canceled.<br>**Since:** 11 |
 | callback | [Callback](arkts-arkui-window-callback-i.md)&lt;boolean&gt; | No | Callback used to return the visibility status of the window. If a value is passed in, the corresponding subscription is canceled. If no value is passed in, all subscriptions to the specified event are canceled.<br>**Since:** 12 |
 
 **Error codes:**
@@ -5390,6 +5394,7 @@ Global floating window, modal window, or system window:
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | type | 'avoidAreaChange' | Yes | Event type. The value is fixed at **'avoidAreaChange'**, indicating the event of changes to the area where the window cannot be displayed. |
+| callback | [Callback](arkts-arkui-window-callback-i.md)&lt;{ type: AvoidAreaType, area: AvoidArea }&gt; | Yes | Callback used to return the area and area type.<br>**Since:** 9 - 11 |
 | callback | [Callback](arkts-arkui-window-callback-i.md)&lt;[AvoidAreaOptions](arkts-arkui-window-avoidareaoptions-i.md)&gt; | Yes | Callback used to return the area and area type.<br>**Since:** 12 |
 
 **Error codes:**
@@ -9578,6 +9583,7 @@ In the stage model, this API must be used after the call of [loadContent](#loadc
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| color | string | Yes | the specified color.<br>**Since:** 9 - 17 |
 | color | string &#124; [ColorMetrics](arkts-arkui-graphics-colormetrics-c.md) | Yes | the specified color.<br>**Since:** 18 |
 
 **Error codes:**

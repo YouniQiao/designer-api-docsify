@@ -35,6 +35,8 @@ cancel: () => void
 > 使用获取到的[AuthInstance](arkts-userauthentication-userauth-authinstance-i.md)对象调用该接口进行取消认证，此[AuthInstance](arkts-userauthentication-userauth-authinstance-i.md)需要是正
 > 在进行认证的对象。
 
+**类型：** () =&gt; void
+
 **起始版本：** 9
 
 **废弃版本：** 10
@@ -87,6 +89,8 @@ off: (name: AuthEventKey) => void
 > 
 > 需要使用已经成功订阅事件的[AuthInstance](arkts-userauthentication-userauth-authinstance-i.md)对象调用该接口进行取消订阅。
 
+**类型：** (name: AuthEventKey) =&gt; void
+
 **起始版本：** 9
 
 **废弃版本：** 10
@@ -96,12 +100,6 @@ off: (name: AuthEventKey) => void
 <!--Device-AuthInstance-off: (name: AuthEventKey) => void--><!--Device-AuthInstance-off: (name: AuthEventKey) => void-End-->
 
 **系统能力：** SystemCapability.UserIAM.UserAuth.Core
-
-**参数：**
-
-| 参数名 | 类型 | 必填 | 说明 |
-| --- | --- | --- | --- |
-| name | [AuthEventKey](arkts-userauthentication-userauth-autheventkey-t.md) | 是 |  |
 
 **错误码：**
 
@@ -150,6 +148,8 @@ on: (name: AuthEventKey, callback: AuthEvent) => void
 > 
 > 使用获取到的[AuthInstance](arkts-userauthentication-userauth-authinstance-i.md)对象调用该接口进行订阅。
 
+**类型：** (name: AuthEventKey, callback: AuthEvent) =&gt; void
+
 **起始版本：** 9
 
 **废弃版本：** 10
@@ -159,13 +159,6 @@ on: (name: AuthEventKey, callback: AuthEvent) => void
 <!--Device-AuthInstance-on: (name: AuthEventKey, callback: AuthEvent) => void--><!--Device-AuthInstance-on: (name: AuthEventKey, callback: AuthEvent) => void-End-->
 
 **系统能力：** SystemCapability.UserIAM.UserAuth.Core
-
-**参数：**
-
-| 参数名 | 类型 | 必填 | 说明 |
-| --- | --- | --- | --- |
-| name | [AuthEventKey](arkts-userauthentication-userauth-autheventkey-t.md) | 是 |  |
-| callback | [AuthEvent](arkts-userauthentication-userauth-authevent-i.md) | 是 |  |
 
 **错误码：**
 
@@ -224,6 +217,8 @@ start: () => void
 > **说明：** 
 > 
 > 使用获取到的[AuthInstance](arkts-userauthentication-userauth-authinstance-i.md)对象调用该接口进行认证。
+
+**类型：** () =&gt; void
 
 **起始版本：** 9
 

@@ -37,6 +37,8 @@ add: (bundleName: string, userId: number) => void
 
 Used to obtain information when a bundle is installed.
 
+**Type:** (bundleName: string, userId: number) =&gt; void
+
 **Since:** 8
 
 **Deprecated since:** 9
@@ -51,13 +53,6 @@ Used to obtain information when a bundle is installed.
 
 **System API:** This is a system API.
 
-**Parameters:**
-
-| Name | Type | Mandatory | Description |
-| --- | --- | --- | --- |
-| bundleName | string | Yes |  |
-| userId | number | Yes |  |
-
 ## remove
 
 ```TypeScript
@@ -65,6 +60,8 @@ remove: (bundleName: string, userId: number) => void
 ```
 
 Used to obtain information when a bundle is uninstalled.
+
+**Type:** (bundleName: string, userId: number) =&gt; void
 
 **Since:** 8
 
@@ -80,13 +77,6 @@ Used to obtain information when a bundle is uninstalled.
 
 **System API:** This is a system API.
 
-**Parameters:**
-
-| Name | Type | Mandatory | Description |
-| --- | --- | --- | --- |
-| bundleName | string | Yes |  |
-| userId | number | Yes |  |
-
 ## update
 
 ```TypeScript
@@ -94,6 +84,8 @@ update: (bundleName: string, userId: number) => void
 ```
 
 Used to obtain information when a bundle is updated.
+
+**Type:** (bundleName: string, userId: number) =&gt; void
 
 **Since:** 8
 
@@ -108,10 +100,3 @@ Used to obtain information when a bundle is updated.
 **System capability:** SystemCapability.BundleManager.BundleFramework
 
 **System API:** This is a system API.
-
-**Parameters:**
-
-| Name | Type | Mandatory | Description |
-| --- | --- | --- | --- |
-| bundleName | string | Yes |  |
-| userId | number | Yes |  |

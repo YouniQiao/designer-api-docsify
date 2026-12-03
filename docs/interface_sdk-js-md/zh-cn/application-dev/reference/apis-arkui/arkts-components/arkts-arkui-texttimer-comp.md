@@ -42,6 +42,7 @@ TextTimer(options?: TextTimerOptions)
 
 | 名称 | 说明 |
 | --- | --- |
+| [TextTimerAttribute](arkts-arkui-texttimer-comp-attribute.md) | 除支持[通用属性](arkts-arkui-common-comp.md)外，还支持以下属性： |
 | [TextTimerController](arkts-arkui-texttimer-comp-texttimercontroller-c.md) | TextTimer组件的控制器，用于控制文本计时器。一个TextTimer组件仅支持绑定一个控制器，组件创建完成后相关指令才能被调用。一个TextTimerController只能控制最后一个绑定此TextTimerController的TextTimer组件。 |
 
 ### 接口

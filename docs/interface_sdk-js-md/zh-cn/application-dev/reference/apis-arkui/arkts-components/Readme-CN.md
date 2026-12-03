@@ -46,6 +46,7 @@
   - [SelectionContainerTextJoinStyle](arkts-arkui-selectioncontainer-comp-selectioncontainertextjoinstyle-e.md)
 - [WithEnv（定义WithEnv组件，允许为子组件设置环境属性。）](arkts-arkui-withenv-comp.md)
   - [WithEnv属性/事件](arkts-arkui-withenv-comp-attribute.md)
+  - [WithEnvInterface](arkts-arkui-withenv-comp-withenvinterface-t.md)
 <!--Del-->
 - [AbilityComponent](arkts-arkui-abilitycomponent-comp-sys.md)<!--DelEnd-->
   - [AbilityComponent属性/事件](arkts-arkui-abilitycomponent-comp-attribute.md)
@@ -854,6 +855,8 @@
   <!--Del-->
   - [ErrorCallback（系统接口）](arkts-arkui-isolatedcomponent-comp-errorcallback-t-sys.md)<!--DelEnd-->
   <!--Del-->
+  - [IsolatedComponentInterface（系统接口）](arkts-arkui-isolatedcomponent-comp-isolatedcomponentinterface-t-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [RestrictedWorker（系统接口）](arkts-arkui-isolatedcomponent-comp-restrictedworker-t-sys.md)<!--DelEnd-->
   <!--Del-->
   - [Want（系统接口）](arkts-arkui-isolatedcomponent-comp-want-t-sys.md)<!--DelEnd-->
@@ -1151,6 +1154,7 @@
   - [TemplateOptions](arkts-arkui-repeat-comp-templateoptions-i.md)
   - [VirtualScrollOptions](arkts-arkui-repeat-comp-virtualscrolloptions-i.md)
   - [RepeatArray](arkts-arkui-repeat-comp-repeatarray-t.md)
+  - [RepeatInterface](arkts-arkui-repeat-comp-repeatinterface-t.md)
   - [RepeatItemBuilder](arkts-arkui-repeat-comp-repeatitembuilder-t.md)
   - [TemplateTypedFunc](arkts-arkui-repeat-comp-templatetypedfunc-t.md)
   - [RepeatMemOptStrategy](arkts-arkui-repeat-comp-repeatmemoptstrategy-e.md)
@@ -1555,6 +1559,7 @@
   - [WithTheme属性/事件](arkts-arkui-withtheme-comp-attribute.md)
   - [WithThemeOptions](arkts-arkui-withtheme-comp-withthemeoptions-i.md)
   - [CustomTheme](arkts-arkui-withtheme-comp-customtheme-t.md)
+  - [WithThemeInterface](arkts-arkui-withtheme-comp-withthemeinterface-t.md)
 - [XComponent](arkts-arkui-xcomponent-comp.md)
   - [XComponent属性/事件](arkts-arkui-xcomponent-comp-attribute.md)
   - [XComponentController](arkts-arkui-xcomponent-comp-xcomponentcontroller-c.md)

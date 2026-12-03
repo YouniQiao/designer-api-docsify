@@ -64,6 +64,7 @@ RichEditor(options: RichEditorStyledStringOptions)
 
 | 名称 | 说明 |
 | --- | --- |
+| [RichEditorAttribute](arkts-arkui-richeditor-comp-attribute.md) | 除支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)外，还支持以下属性： |
 | [RichEditorBaseController](arkts-arkui-richeditor-comp-richeditorbasecontroller-c.md) | RichEditor组件控制器基类。 |
 | [RichEditorController](arkts-arkui-richeditor-comp-richeditorcontroller-c.md) | RichEditor组件的控制器，继承自[RichEditorBaseController](arkts-arkui-richeditor-comp-richeditorbasecontroller-c.md)。 |
 | [RichEditorStyledStringController](arkts-arkui-richeditor-comp-richeditorstyledstringcontroller-c.md) | 使用属性字符串构建的RichEditor组件的控制器，继承自[RichEditorBaseController](arkts-arkui-richeditor-comp-richeditorbasecontroller-c.md)。 |

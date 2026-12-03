@@ -34,4 +34,5 @@ IndicatorComponent(controller?: IndicatorComponentController)
 
 | 名称 | 说明 |
 | --- | --- |
+| [IndicatorComponentAttribute](arkts-arkui-indicatorcomponent-comp-attribute.md) | 除支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)外，还支持以下属性。 |
 | [IndicatorComponentController](arkts-arkui-indicatorcomponent-comp-indicatorcomponentcontroller-c.md) | Indicator组件的控制器，可以将此对象绑定至Indicator组件来控制翻页。通过将同一IndicatorComponentController实例传入IndicatorComponent的构造函数和Swiper组件的indicator属性，可实现Indicator与Swiper的绑定联动。 |

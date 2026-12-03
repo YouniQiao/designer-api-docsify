@@ -44,7 +44,7 @@ curve?: Curve | ICurve
 
 滚动曲线。
 
-**类型：** Curve &#124; ICurve
+**类型：** Curve &#124; [ICurve](arkts-arkui-common-comp-icurve-i.md)
 
 **默认值：** Curve.Ease
 

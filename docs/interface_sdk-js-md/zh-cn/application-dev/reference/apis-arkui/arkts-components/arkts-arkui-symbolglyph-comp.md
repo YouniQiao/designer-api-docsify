@@ -50,6 +50,7 @@ SymbolGlyph(value?: Resource)
 | [ReplaceSymbolEffect](arkts-arkui-symbolglyph-comp-replacesymboleffect-c.md) | ReplaceSymbolEffect继承自父类SymbolEffect。 |
 | [ScaleSymbolEffect](arkts-arkui-symbolglyph-comp-scalesymboleffect-c.md) | ScaleSymbolEffect继承自父类SymbolEffect。 |
 | [SymbolEffect](arkts-arkui-symbolglyph-comp-symboleffect-c.md) | 定义SymbolEffect类。 |
+| [SymbolGlyphAttribute](arkts-arkui-symbolglyph-comp-attribute.md) | 支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)，不支持文本通用属性，仅支持以下特有属性： |
 
 ### 枚举
 

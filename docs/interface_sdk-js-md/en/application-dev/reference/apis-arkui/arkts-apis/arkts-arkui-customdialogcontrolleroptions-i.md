@@ -31,24 +31,6 @@ Defines the style of the custom dialog box.
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
-## cancel
-
-```TypeScript
-cancel?: () => void
-```
-
-Callback invoked when the dialog box is closed after the Back button or mask is touched or the Esc key is pressed.
-
-**Since:** 7
-
-**Model restriction:** This API can be used in both the stage model and FA model.
-
-**Atomic service API:** This API can be used in atomic services since API version 11.
-
-<!--Device-CustomDialogControllerOptions-cancel?: () => void--><!--Device-CustomDialogControllerOptions-cancel?: () => void-End-->
-
-**System capability:** SystemCapability.ArkUI.ArkUI.Full
-
 ## adaptToHandedness
 
 ```TypeScript
@@ -57,7 +39,7 @@ adaptToHandedness?: HandednessFollowMode
 
 Whether and how the dialog adapts to the handedness. FOLLOW_ANCHOR: the dialog is offset towards the position of the component that triggers it (the last interacted component); falls back to the current layout when no trigger component exists. FOLLOW_GRIP_HAND: the dialog is offset towards the grip hand (the hand holding the device, distinguished from the operating hand) reported by the awareness platform; falls back to the current layout when unavailable.
 
-**Type:** HandednessFollowMode
+**Type:** [HandednessFollowMode](arkts-arkui-arkui-dialog-handednessfollowmode-e.md)
 
 **Default:** HandednessFollowMode.NONE
 
@@ -310,6 +292,26 @@ To listen for data changes in the builder, use the @Link or @Consume decorator; 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
 <!--Device-CustomDialogControllerOptions-builder: any--><!--Device-CustomDialogControllerOptions-builder: any-End-->
+
+**System capability:** SystemCapability.ArkUI.ArkUI.Full
+
+## cancel
+
+```TypeScript
+cancel?: () => void
+```
+
+Callback invoked when the dialog box is closed after the Back button or mask is touched or the Esc key is pressed.
+
+**Type:** () =&gt; void
+
+**Since:** 7
+
+**Model restriction:** This API can be used in both the stage model and FA model.
+
+**Atomic service API:** This API can be used in atomic services since API version 11.
+
+<!--Device-CustomDialogControllerOptions-cancel?: () => void--><!--Device-CustomDialogControllerOptions-cancel?: () => void-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
@@ -673,7 +675,7 @@ How the dialog box avoids the soft keyboard when it is brought up.
 
 Default value: **KeyboardAvoidMode.DEFAULT**
 
-**Type:** KeyboardAvoidMode
+**Type:** [KeyboardAvoidMode](arkts-arkui-arkui-uicontext-keyboardavoidmode-e.md)
 
 **Default:** KeyboardAvoidMode.DEFAULT
 
@@ -855,7 +857,7 @@ The settings take effect next time the dialog box appears.
 4. If the dialog box is dismissed before its entrance animation is finished, the animation will be interrupted,
 and **onDidAppear** will not be triggered.
 
-**Type:** Callback&lt;void&gt;
+**Type:** [Callback](arkts-arkui-window-callback-i.md)&lt;void&gt;
 
 **Since:** 19
 
@@ -879,7 +881,7 @@ Event callback after the dialog box disappears.
 
 1. The normal timing sequence is as follows: onWillAppear &gt; onDidAppear &gt; onWillDisappear &gt; onDidDisappear.
 
-**Type:** Callback&lt;void&gt;
+**Type:** [Callback](arkts-arkui-window-callback-i.md)&lt;void&gt;
 
 **Since:** 19
 
@@ -904,7 +906,7 @@ Event callback when the dialog box is about to appear.
 1. The normal timing sequence is as follows: onWillAppear &gt; onDidAppear &gt; onWillDisappear &gt; onDidDisappear.
 2. You can set the callback event for changing the dialog box display effect in **onWillAppear**. The settings take effect next time the dialog box appears.
 
-**Type:** Callback&lt;void&gt;
+**Type:** [Callback](arkts-arkui-window-callback-i.md)&lt;void&gt;
 
 **Since:** 19
 
@@ -928,7 +930,7 @@ Event callback when the dialog box is about to disappear.
 
 1. The normal timing sequence is as follows: onWillAppear &gt; onDidAppear &gt; onWillDisappear &gt; onDidDisappear.
 
-**Type:** Callback&lt;void&gt;
+**Type:** [Callback](arkts-arkui-window-callback-i.md)&lt;void&gt;
 
 **Since:** 19
 
@@ -954,7 +956,7 @@ Callback for interactive closure of the dialog box.
 the user touches the mask or the Back button, presses the Esc key, or swipes left or right on the screen. The **reason** parameter in the callback is used to determine whether the dialog box can be closed. The reason returned by the component does not support the value **CLOSE_BUTTON**.
 2. In the **onWillDismiss** callback, another **onWillDismiss** callback is not allowed.
 
-**Type:** Callback&lt;[DismissDialogAction](arkts-arkui-customdialog-comp-dismissdialogaction-i.md)&gt;
+**Type:** [Callback](arkts-arkui-window-callback-i.md)&lt;[DismissDialogAction](arkts-arkui-customdialog-comp-dismissdialogaction-i.md)&gt;
 
 **Since:** 12
 

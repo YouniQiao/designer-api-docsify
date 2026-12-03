@@ -49,6 +49,7 @@ Video(value: VideoOptions)
 
 | 名称 | 说明 |
 | --- | --- |
+| [VideoAttribute](arkts-arkui-video-comp-attribute.md) | 支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)。 |
 | [VideoController](arkts-arkui-video-comp-videocontroller-c.md) | 一个VideoController对象可以控制一个或多个Video。 |
 | [VideoControllerAsync](arkts-arkui-video-comp-videocontrollerasync-c.md) | VideoControllerAsync是VideoController的异步版本，可以通过Promise获取部分播控命令的结果。不支持同时控制多个Video。 |
 

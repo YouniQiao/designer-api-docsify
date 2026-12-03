@@ -48,7 +48,7 @@ deviceId: BluetoothAddress
 
 Identify of the discovery device.
 
-**Type:** BluetoothAddress
+**Type:** [BluetoothAddress](arkts-connectivity-common-bluetoothaddress-i.md)
 
 **Since:** 26.0.0
 

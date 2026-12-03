@@ -48,6 +48,7 @@ Tabs(options?: TabsOptions)
 
 | 名称 | 说明 |
 | --- | --- |
+| [TabsAttribute](arkts-arkui-tabs-comp-attribute.md) | 除支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)外，还支持以下属性： |
 | [TabsController](arkts-arkui-tabs-comp-tabscontroller-c.md) | Tabs组件的控制器，用于控制Tabs组件进行页签切换。不支持一个TabsController控制多个Tabs组件。 |
 
 ### 接口

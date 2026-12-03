@@ -38,7 +38,7 @@ fill(value: ResourceColor | ColorMetrics)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md) &#124; ColorMetrics | 是 | 填充区域颜色。<br>默认值：Color.Black <br>异常值undefined、null、NaN和Infinity按照默认值处理。 |
+| value | [ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md) &#124; [ColorMetrics](../arkts-apis/arkts-arkui-graphics-colormetrics-c.md) | 是 | 填充区域颜色。<br>默认值：Color.Black <br>异常值undefined、null、NaN和Infinity按照默认值处理。 |
 
 ## stroke
 
@@ -64,4 +64,4 @@ stroke(value: ResourceColor | ColorMetrics)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md) &#124; ColorMetrics | 是 | 边框颜色。<br>默认值：Color.Transparent <br>异常值undefined和null按照默认值处理，NaN和Infinity按照Color.Black处理。 |
+| value | [ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md) &#124; [ColorMetrics](../arkts-apis/arkts-arkui-graphics-colormetrics-c.md) | 是 | 边框颜色。<br>默认值：Color.Transparent <br>异常值undefined和null按照默认值处理，NaN和Infinity按照Color.Black处理。 |

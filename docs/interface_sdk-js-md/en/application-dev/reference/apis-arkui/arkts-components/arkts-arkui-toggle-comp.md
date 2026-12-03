@@ -36,6 +36,12 @@ Creates the Toggle component.
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [ToggleAttribute](arkts-arkui-toggle-comp-attribute.md#toggleattribute) | In addition to the [universal attributes](arkts-arkui-common-comp-commonmethod-c.md), the following attributes are supported. |
+
 ### Interfaces
 
 | Name | Description |

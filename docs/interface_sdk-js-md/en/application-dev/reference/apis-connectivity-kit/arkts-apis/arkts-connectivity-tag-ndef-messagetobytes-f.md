@@ -26,7 +26,7 @@ Converts an NDEF message to bytes.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| ndefMessage | NdefMessage | Yes | NDEF message to convert. |
+| ndefMessage | [NdefMessage](arkts-connectivity-nfctech-ndefmessage-i.md) | Yes | NDEF message to convert. |
 
 **Return value:**
 

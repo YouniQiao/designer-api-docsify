@@ -40,6 +40,12 @@ Provides **Checkbox** component for selection among multiple options.
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [CheckboxAttribute](arkts-arkui-checkbox-comp-attribute.md#checkboxattribute) | In addition to the [universal attributes](arkts-arkui-common-comp-commonmethod-c.md), the following attributes are supported. |
+
 ### Interfaces
 
 | Name | Description |

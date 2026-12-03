@@ -41,6 +41,12 @@ Creates a radio button.
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [RadioAttribute](arkts-arkui-radio-comp-attribute.md#radioattribute) | In addition to the [universal attributes](arkts-arkui-common-comp-commonmethod-c.md), the following attributes are supported. |
+
 ### Interfaces
 
 | Name | Description |

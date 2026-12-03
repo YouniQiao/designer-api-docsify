@@ -26,4 +26,5 @@ Construct the lazy vertical waterflow attribute.
 
 | Name | Description |
 | --- | --- |
+| [LazyVWaterFlowLayoutAttribute](arkts-arkui-lazyvwaterflowlayout-comp-attribute.md#lazyvwaterflowlayoutattribute) | Defines the lazy vertical waterflow layout attribute. |
 | [LazyWaterFlowLayoutAttribute](arkts-arkui-lazyvwaterflowlayout-comp-lazywaterflowlayoutattribute-c.md) | Defines the lazy waterflow layout attribute. |

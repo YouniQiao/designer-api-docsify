@@ -26,6 +26,12 @@ RichText(content: string | Resource)
 
 ## 汇总
 
+### 类
+
+| 名称 | 说明 |
+| --- | --- |
+| [RichTextAttribute](arkts-arkui-richtext-comp-attribute.md) | 定义RichText属性函数。 |
+
 ## 示例
 
 示例效果请以真机运行为准，当前DevEco Studio预览器不支持。

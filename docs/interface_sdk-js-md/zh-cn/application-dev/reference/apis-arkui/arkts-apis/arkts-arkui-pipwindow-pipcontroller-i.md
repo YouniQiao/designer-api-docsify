@@ -416,6 +416,7 @@ on(type: 'controlPanelActionEvent', callback: ControlPanelActionEventCallback): 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | 'controlPanelActionEvent' | 是 | 事件类型，固定为'controlPanelActionEvent'，即画中画控制面板控件动作事件。 |
+| callback | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | 是 | 描述画中画控制面板控件动作事件回调。<br>**适用版本：** 11 |
 | callback | [ControlPanelActionEventCallback](arkts-arkui-pipwindow-controlpanelactioneventcallback-t.md) | 是 | 描述画中画控制面板控件动作事件回调。<br>**适用版本：** 12 |
 
 **示例**

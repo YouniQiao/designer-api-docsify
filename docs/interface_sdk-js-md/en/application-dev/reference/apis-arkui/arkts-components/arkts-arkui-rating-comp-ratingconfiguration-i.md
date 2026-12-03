@@ -124,7 +124,7 @@ triggerChange: Callback<number>
 
 Called when the rating value changes. The parameter is the new rating value.
 
-**Type:** Callback&lt;number&gt;
+**Type:** [Callback](arkts-arkui-common-comp-callback-i.md)&lt;number&gt;
 
 **Since:** 12
 

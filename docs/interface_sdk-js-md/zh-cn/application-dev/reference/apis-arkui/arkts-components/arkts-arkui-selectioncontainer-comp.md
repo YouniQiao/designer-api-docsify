@@ -50,6 +50,7 @@ SelectionContainer(value?: SelectionContainerOptions)
 
 | 名称 | 说明 |
 | --- | --- |
+| [SelectionContainerAttribute](arkts-arkui-selectioncontainer-comp-attribute.md) | 支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)。 |
 | [SelectionContainerController](arkts-arkui-selectioncontainer-comp-selectioncontainercontroller-c.md) | SelectionContainer组件的控制器。 |
 
 ### 接口

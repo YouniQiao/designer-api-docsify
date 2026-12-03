@@ -193,6 +193,7 @@ Callback event triggered when native unloading is complete. Difference from [onS
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Callback invoked when the native component is unloaded.<br>**Since:** 8 - 17 |
 | event | [VoidCallback](../arkts-apis/arkts-arkui-voidcallback-t.md) | Yes | Callback invoked when the native component is unloaded.<br>**Since:** 18 |
 
 ## onLoad
@@ -221,4 +222,5 @@ Callback event triggered when native loading is complete.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| callback | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Callback invoked when the native content is loaded, used to obtain the context of the XComponent instance.<br>**Since:** 8 - 17 |
 | callback | [OnNativeLoadCallback](arkts-arkui-xcomponent-comp-onnativeloadcallback-t.md) | Yes | Callback invoked when the native content is loaded, used to obtain the context of the XComponent instance.<br>**Since:** 18 |

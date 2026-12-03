@@ -8,6 +8,7 @@ Defines Repeat Component, and Add More Array Type.
 
 | Name | Description |
 | --- | --- |
+| [RepeatAttribute](arkts-arkui-repeat-comp-attribute.md#repeatattribute) | In addition to the [drag-and-drop sorting](arkts-arkui-common-comp-commonmethod-c.md) attribute, the following attributes are supported. |
 | [RepeatController](arkts-arkui-repeat-comp-repeatcontroller-c.md) | Defines a controller of the **Repeat** component. You can bind the controller to the **Repeat** component through the **controller** field in [RepeatOptions](arkts-arkui-repeat-comp-repeatoptions-i.md) and call [clearCache](arkts-arkui-repeat-comp-repeatcontroller-c.md#clearcache) to clear the nodes in the reuse pool of the **Repeat** component as needed. |
 
 ### Interfaces
@@ -24,6 +25,7 @@ Defines Repeat Component, and Add More Array Type.
 | Name | Description |
 | --- | --- |
 | [RepeatArray](arkts-arkui-repeat-comp-repeatarray-t.md) | Defines a union type for **Repeat** data source parameters. |
+| [RepeatInterface](arkts-arkui-repeat-comp-repeatinterface-t.md) | Indicates the type of Repeat. |
 | [RepeatItemBuilder](arkts-arkui-repeat-comp-repeatitembuilder-t.md) | Defines builder function to render one template type. |
 | [TemplateTypedFunc](arkts-arkui-repeat-comp-templatetypedfunc-t.md) | Function that returns typed string to render one template. |
 

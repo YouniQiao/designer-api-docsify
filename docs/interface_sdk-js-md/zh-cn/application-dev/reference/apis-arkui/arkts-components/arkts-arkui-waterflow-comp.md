@@ -74,6 +74,7 @@ WaterFlow(options?: WaterFlowOptions)
 | 名称 | 说明 |
 | --- | --- |
 | [SectionOptions](arkts-arkui-waterflow-comp-sectionoptions-c.md) | FlowItem分组配置信息。 |
+| [WaterFlowAttribute](arkts-arkui-waterflow-comp-attribute.md) | 除支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)和[滚动组件通用属性](arkts-arkui-common-comp-scrollablecommonmethod-c.md)外，还支持以下属性： |
 | [WaterFlowSections](arkts-arkui-waterflow-comp-waterflowsections-c.md) | 瀑布流分组信息。 |
 
 ### 接口

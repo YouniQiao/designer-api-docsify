@@ -18,70 +18,6 @@ AtomicServiceSearch中“搜索区”的可选属性。
 import { AtomicServiceSearch, InputFilterParams, SearchButtonParams, MenuAlignParams, SearchParams, SelectParams, OperationParams, } from '@kit.ArkUI';
 ```
 
-## onChange
-
-```TypeScript
-onChange?: EditableTextOnChangeCallback
-```
-
-输入内容发生变化时，触发该回调。默认值为`undefined`。
-
-**起始版本：** 18
-
-**原子化服务API：** 从API版本18开始，该接口支持在原子化服务中使用。
-
-<!--Device-SearchParams-onChange?: EditableTextOnChangeCallback--><!--Device-SearchParams-onChange?: EditableTextOnChangeCallback-End-->
-
-**系统能力：** SystemCapability.ArkUI.ArkUI.Full
-
-## onContentScroll
-
-```TypeScript
-onContentScroll?: OnContentScrollCallback
-```
-
-文本内容滚动时，触发该回调。默认值为`undefined`。
-
-**起始版本：** 18
-
-**原子化服务API：** 从API版本18开始，该接口支持在原子化服务中使用。
-
-<!--Device-SearchParams-onContentScroll?: OnContentScrollCallback--><!--Device-SearchParams-onContentScroll?: OnContentScrollCallback-End-->
-
-**系统能力：** SystemCapability.ArkUI.ArkUI.Full
-
-## onPaste
-
-```TypeScript
-onPaste?: OnPasteCallback
-```
-
-进行粘贴操作时，触发该回调。默认值为`undefined`。
-
-**起始版本：** 18
-
-**原子化服务API：** 从API版本18开始，该接口支持在原子化服务中使用。
-
-<!--Device-SearchParams-onPaste?: OnPasteCallback--><!--Device-SearchParams-onPaste?: OnPasteCallback-End-->
-
-**系统能力：** SystemCapability.ArkUI.ArkUI.Full
-
-## onTextSelectionChange
-
-```TypeScript
-onTextSelectionChange?: OnTextSelectionChangeCallback
-```
-
-文本选择的位置发生变化或编辑状态下光标位置发生变化时，触发该回调。默认值为`undefined`。
-
-**起始版本：** 18
-
-**原子化服务API：** 从API版本18开始，该接口支持在原子化服务中使用。
-
-<!--Device-SearchParams-onTextSelectionChange?: OnTextSelectionChangeCallback--><!--Device-SearchParams-onTextSelectionChange?: OnTextSelectionChangeCallback-End-->
-
-**系统能力：** SystemCapability.ArkUI.ArkUI.Full
-
 ## cancelIcon
 
 ```TypeScript
@@ -92,7 +28,7 @@ cancelIcon?: IconOptions
 
 当style为CancelButtonStyle.CONSTANT时，默认显示清除样式。
 
-**类型：** IconOptions
+**类型：** [IconOptions](arkts-arkui-arkui-advanced-chipgroup-iconoptions-i.md)
 
 **起始版本：** 18
 
@@ -424,6 +360,42 @@ minFontSize?: number | string | Resource
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
+## onChange
+
+```TypeScript
+onChange?: EditableTextOnChangeCallback
+```
+
+输入内容发生变化时，触发该回调。默认值为`undefined`。
+
+**类型：** [EditableTextOnChangeCallback](arkts-arkui-editabletextonchangecallback-t.md)
+
+**起始版本：** 18
+
+**原子化服务API：** 从API版本18开始，该接口支持在原子化服务中使用。
+
+<!--Device-SearchParams-onChange?: EditableTextOnChangeCallback--><!--Device-SearchParams-onChange?: EditableTextOnChangeCallback-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+## onContentScroll
+
+```TypeScript
+onContentScroll?: OnContentScrollCallback
+```
+
+文本内容滚动时，触发该回调。默认值为`undefined`。
+
+**类型：** [OnContentScrollCallback](arkts-arkui-oncontentscrollcallback-t.md)
+
+**起始版本：** 18
+
+**原子化服务API：** 从API版本18开始，该接口支持在原子化服务中使用。
+
+<!--Device-SearchParams-onContentScroll?: OnContentScrollCallback--><!--Device-SearchParams-onContentScroll?: OnContentScrollCallback-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
 ## onCopy
 
 ```TypeScript
@@ -432,7 +404,7 @@ onCopy?: Callback<string>
 
 进行复制操作时，触发该回调，string为被复制的文本内容。默认值为`undefined`。
 
-**类型：** Callback&lt;string&gt;
+**类型：** [Callback](arkts-arkui-window-callback-i.md)&lt;string&gt;
 
 **起始版本：** 18
 
@@ -450,7 +422,7 @@ onCut?: Callback<string>
 
 进行剪切操作时，触发该回调，string为被剪切的文本内容。默认值为`undefined`。
 
-**类型：** Callback&lt;string&gt;
+**类型：** [Callback](arkts-arkui-window-callback-i.md)&lt;string&gt;
 
 **起始版本：** 18
 
@@ -468,7 +440,7 @@ onDidDelete?: Callback<DeleteValue>
 
 在删除完成时触发该回调，在onWillDelete之后触发。当onWillDelete返回false拦截删除操作时，该回调不触发。默认值为`undefined`。
 
-**类型：** Callback&lt;[DeleteValue](arkts-arkui-deletevalue-i.md)&gt;
+**类型：** [Callback](arkts-arkui-window-callback-i.md)&lt;[DeleteValue](arkts-arkui-deletevalue-i.md)&gt;
 
 **起始版本：** 18
 
@@ -486,7 +458,7 @@ onDidInsert?: Callback<InsertValue>
 
 在输入完成时触发该回调，在onWillInsert之后触发。当onWillInsert返回false拦截插入操作时，该回调不触发。默认值为`undefined`。当enablePreviewText为true时，不触发本回调。
 
-**类型：** Callback&lt;[InsertValue](arkts-arkui-insertvalue-i.md)&gt;
+**类型：** [Callback](arkts-arkui-window-callback-i.md)&lt;[InsertValue](arkts-arkui-insertvalue-i.md)&gt;
 
 **起始版本：** 18
 
@@ -504,13 +476,31 @@ onEditChange?: Callback<boolean>
 
 输入状态变化时，触发该回调。有光标时为编辑态，无光标时为非编辑态。isEditing为true表示正在输入。默认值为`undefined`。
 
-**类型：** Callback&lt;boolean&gt;
+**类型：** [Callback](arkts-arkui-window-callback-i.md)&lt;boolean&gt;
 
 **起始版本：** 18
 
 **原子化服务API：** 从API版本18开始，该接口支持在原子化服务中使用。
 
 <!--Device-SearchParams-onEditChange?: Callback<boolean>--><!--Device-SearchParams-onEditChange?: Callback<boolean>-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+## onPaste
+
+```TypeScript
+onPaste?: OnPasteCallback
+```
+
+进行粘贴操作时，触发该回调。默认值为`undefined`。
+
+**类型：** [OnPasteCallback](arkts-arkui-onpastecallback-t.md)
+
+**起始版本：** 18
+
+**原子化服务API：** 从API版本18开始，该接口支持在原子化服务中使用。
+
+<!--Device-SearchParams-onPaste?: OnPasteCallback--><!--Device-SearchParams-onPaste?: OnPasteCallback-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -522,13 +512,31 @@ onSubmit?: Callback<string> | SearchSubmitCallback
 
 点击搜索图标、搜索按钮或者按下软键盘搜索按钮时触发该回调。string为当前搜索框中输入的文本内容。默认值为`undefined`。
 
-**类型：** Callback&lt;string&gt; &#124; [SearchSubmitCallback](../arkts-components/arkts-arkui-search-comp-searchsubmitcallback-t.md)
+**类型：** [Callback](arkts-arkui-window-callback-i.md)&lt;string&gt; &#124; [SearchSubmitCallback](../arkts-components/arkts-arkui-search-comp-searchsubmitcallback-t.md)
 
 **起始版本：** 18
 
 **原子化服务API：** 从API版本18开始，该接口支持在原子化服务中使用。
 
 <!--Device-SearchParams-onSubmit?: Callback<string> | SearchSubmitCallback--><!--Device-SearchParams-onSubmit?: Callback<string> | SearchSubmitCallback-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+## onTextSelectionChange
+
+```TypeScript
+onTextSelectionChange?: OnTextSelectionChangeCallback
+```
+
+文本选择的位置发生变化或编辑状态下光标位置发生变化时，触发该回调。默认值为`undefined`。
+
+**类型：** [OnTextSelectionChangeCallback](arkts-arkui-ontextselectionchangecallback-t.md)
+
+**起始版本：** 18
+
+**原子化服务API：** 从API版本18开始，该接口支持在原子化服务中使用。
+
+<!--Device-SearchParams-onTextSelectionChange?: OnTextSelectionChangeCallback--><!--Device-SearchParams-onTextSelectionChange?: OnTextSelectionChangeCallback-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -540,7 +548,7 @@ onWillDelete?: Callback<DeleteValue, boolean>
 
 在将要删除时，触发该回调。true表示正常删除，false表示不删除。默认值为`undefined`。
 
-**类型：** Callback&lt;[DeleteValue](arkts-arkui-deletevalue-i.md), boolean&gt;
+**类型：** [Callback](arkts-arkui-window-callback-i.md)&lt;[DeleteValue](arkts-arkui-deletevalue-i.md), boolean&gt;
 
 **起始版本：** 18
 
@@ -558,7 +566,7 @@ onWillInsert?: Callback<InsertValue, boolean>
 
 在将要输入时，触发该回调。true表示将输入内容正常插入结果字符串，false表示不插入。默认值为`undefined`。当enablePreviewText为true时，不触发本回调。
 
-**类型：** Callback&lt;[InsertValue](arkts-arkui-insertvalue-i.md), boolean&gt;
+**类型：** [Callback](arkts-arkui-window-callback-i.md)&lt;[InsertValue](arkts-arkui-insertvalue-i.md), boolean&gt;
 
 **起始版本：** 18
 
@@ -656,7 +664,7 @@ searchIcon?: IconOptions | SymbolGlyphModifier
 
 深色模式默认值：`{size: '16vp', color: '#99ffffff', src: ' '}`。
 
-**类型：** IconOptions &#124; [SymbolGlyphModifier](../arkts-components/arkts-arkui-common-comp-symbolglyphmodifier-t.md)
+**类型：** [IconOptions](arkts-arkui-arkui-advanced-chipgroup-iconoptions-i.md) &#124; [SymbolGlyphModifier](../arkts-components/arkts-arkui-common-comp-symbolglyphmodifier-t.md)
 
 **起始版本：** 18
 

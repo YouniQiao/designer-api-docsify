@@ -43,6 +43,12 @@ The **RelativeContainer** component is a container component used for relative l
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [RelativeContainerAttribute](arkts-arkui-relativecontainer-comp-attribute.md#relativecontainerattribute) | The [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) are supported. |
+
 ### Interfaces
 
 | Name | Description |

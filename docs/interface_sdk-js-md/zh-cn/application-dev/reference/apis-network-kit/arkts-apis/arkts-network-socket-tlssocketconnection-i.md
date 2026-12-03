@@ -802,6 +802,7 @@ off(type: 'message', callback?: Callback<SocketMessageInfo>): void
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | 'message' | 是 | 订阅的事件类型。'message'：接收消息事件。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;{ message: ArrayBuffer, remoteInfo: SocketRemoteInfo }&gt; | 否 | Callback used to return the result. If the operation is successful, the TLS socket connection information is returned. If the operation fails, an error message is returned.<br>**适用版本：** 10 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[SocketMessageInfo](arkts-network-socket-socketmessageinfo-i.md)&gt; | 否 | 回调函数。成功时返回TLSSocketConnection连接信息，失败时返回错误码、错误信息。<br>**适用版本：** 11 |
 
 **错误码：**
@@ -1020,6 +1021,7 @@ on(type: 'message', callback: Callback<SocketMessageInfo>): void
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | 'message' | 是 | 订阅的事件类型。'message'：接收消息事件。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;{ message: ArrayBuffer, remoteInfo: SocketRemoteInfo }&gt; | 是 | Callback used to return the result. If the operation is successful, the TLS socket connection information is returned. If the operation fails, an error message is returned.<br>**适用版本：** 10 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[SocketMessageInfo](arkts-network-socket-socketmessageinfo-i.md)&gt; | 是 | 回调函数。成功时返回TLSSocketConnection连接信息，失败时返回错误码、错误信息。<br>**适用版本：** 11 |
 
 **错误码：**
@@ -1224,6 +1226,7 @@ send(data: string | ArrayBuffer, callback: AsyncCallback<void>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| data | string | 是 | TLSSocketServer发送数据所需要的参数。<br>**适用版本：** 10 - 11 |
 | data | string &#124; ArrayBuffer | 是 | TLSSocketServer发送数据所需要的参数。<br>**适用版本：** 10 - 11 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | 是 | 回调函数，成功返回空，失败返回错误码、错误信息。 |
 
@@ -1299,6 +1302,7 @@ send(data: string | ArrayBuffer): Promise<void>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| data | string | 是 | TLSSocketServer发送数据所需要的参数。<br>**适用版本：** 10 - 11 |
 | data | string &#124; ArrayBuffer | 是 | TLSSocketServer发送数据所需要的参数。<br>**适用版本：** 10 - 11 |
 
 **返回值：**

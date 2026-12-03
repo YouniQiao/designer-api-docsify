@@ -197,7 +197,8 @@ Sets the animation curve. The interpolating spring curve is used by default. For
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | Curve &#124; string &#124; ICurve | Yes | Animation curve. <br>The **string** type is deprecated since API version 9 (see [curves.init](../arkts-apis/arkts-arkui-curves-init-f.md), [curves.steps](../arkts-apis/arkts-arkui-curves-steps-f.md), [curves.cubicBezier](../arkts-apis/arkts-arkui-curves-cubicbezier-f.md), and [curves.spring](../arkts-apis/arkts-arkui-curves-spring-f.md)). Use **Curve** or **ICurve** instead. <br>Default value: **[interpolatingSpring](../arkts-apis/arkts-arkui-curves-interpolatingspring-f.md)(-1, 1, 328, 34)**.<br>**Since:** 10 |
+| value | Curve &#124; string | Yes | Animation curve. <br>The **string** type is deprecated since API version 9 (see [curves.init](../arkts-apis/arkts-arkui-curves-init-f.md), [curves.steps](../arkts-apis/arkts-arkui-curves-steps-f.md), [curves.cubicBezier](../arkts-apis/arkts-arkui-curves-cubicbezier-f.md), and [curves.spring](../arkts-apis/arkts-arkui-curves-spring-f.md)). Use **Curve** or **ICurve** instead. <br>Default value: **[interpolatingSpring](../arkts-apis/arkts-arkui-curves-interpolatingspring-f.md)(-1, 1, 328, 34)**.<br>**Since:** 8 - 9 |
+| value | Curve &#124; string &#124; [ICurve](arkts-arkui-common-comp-icurve-i.md) | Yes | Animation curve. <br>The **string** type is deprecated since API version 9 (see [curves.init](../arkts-apis/arkts-arkui-curves-init-f.md), [curves.steps](../arkts-apis/arkts-arkui-curves-steps-f.md), [curves.cubicBezier](../arkts-apis/arkts-arkui-curves-cubicbezier-f.md), and [curves.spring](../arkts-apis/arkts-arkui-curves-spring-f.md)). Use **Curve** or **ICurve** instead. <br>Default value: **[interpolatingSpring](../arkts-apis/arkts-arkui-curves-interpolatingspring-f.md)(-1, 1, 328, 34)**.<br>**Since:** 10 |
 
 ## customContentTransition
 
@@ -336,6 +337,7 @@ Sets the number of elements to display per page.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| value | number &#124; string | Yes | Number of elements to display per page. <br> Default value: **1** <br>Value range: (0, +∞). If this parameter is set to a value less than or equal to 0, the default value is used.<br>**Since:** 8 - 9 |
 | value | number &#124; string &#124; [SwiperAutoFill](arkts-arkui-swiper-comp-swiperautofill-i.md) | Yes | Number of elements to display per page. <br> Default value: **1** <br>Value range: (0, +∞). If this parameter is set to a value less than or equal to 0, the default value is used.<br>**Since:** 10 |
 | swipeByGroup | boolean | No | Whether to turn pages by group. If set to **true**, pages are turned by group, and the number of child elements in each group is the value of **displayCount**. If set to **false**, the default page turning behavior is used, that is, pages are turned by child element.<br>Default value: **false** <br><br>**Since:** 11 |
 
@@ -498,6 +500,7 @@ Sets the style of the navigation indicator.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| value | boolean | Yes | Style of the navigation indicator. <br> - **DotIndicator**: dot-style indicator. <br> - **DigitIndicator**: digit-style indicator. <br> - **boolean**: whether to enable the navigation indicator. **true** to enable, **false** otherwise. <br>Default value: **true**. <br>Default type: **DotIndicator**<br>**Since:** 7 - 9 |
 | value | [DotIndicator](arkts-arkui-swiper-comp-dotindicator-c.md) &#124; [DigitIndicator](arkts-arkui-swiper-comp-digitindicator-c.md) &#124; boolean | Yes | Style of the navigation indicator. <br> - **DotIndicator**: dot-style indicator. <br> - **DigitIndicator**: digit-style indicator. <br> - **boolean**: whether to enable the navigation indicator. **true** to enable, **false** otherwise. <br>Default value: **true**. <br>Default type: **DotIndicator**<br>**Since:** 10 |
 
 ## indicator
@@ -757,6 +760,7 @@ This event is triggered when the switching animation of the **Swiper** component
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Callback triggered when the page transition animation ends.<br>**Since:** 9 - 17 |
 | event | [OnSwiperAnimationEndCallback](arkts-arkui-swiper-comp-onswiperanimationendcallback-t.md) | Yes | Callback triggered when the page transition animation ends.<br>**Since:** 18 |
 
 ## onAnimationStart
@@ -788,6 +792,7 @@ Triggered when the page transition animation starts.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Callback triggered when the page transition animation starts.<br>**Since:** 9 - 17 |
 | event | [OnSwiperAnimationStartCallback](arkts-arkui-swiper-comp-onswiperanimationstartcallback-t.md) | Yes | Callback triggered when the page transition animation starts.<br>**Since:** 18 |
 
 ## onChange
@@ -820,7 +825,8 @@ When the **Swiper** component is used together with **LazyForEach**, the subpage
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| event | Callback&lt;number&gt; | Yes | Index of the currently displayed element.<br>**Since:** 18 |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Index of the currently displayed element.<br>**Since:** 7 - 17 |
+| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;number&gt; | Yes | Index of the currently displayed element.<br>**Since:** 18 |
 
 ## onContentDidScroll
 
@@ -907,6 +913,7 @@ Triggered on a frame-by-frame basis when the page is turned by a swipe.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Callback triggered frame by frame during the finger-following swipe of the page. The onGestureSwipe callback is triggered after onTouch. If you need to perform an operation when the animation starts after the finger leaves the screen, use [onAnimationStart](#onanimationstart).<br>**Since:** 10 - 17 |
 | event | [OnSwiperGestureSwipeCallback](arkts-arkui-swiper-comp-onswipergestureswipecallback-t.md) | Yes | Callback triggered frame by frame during the finger-following swipe of the page. The onGestureSwipe callback is triggered after onTouch. If you need to perform an operation when the animation starts after the finger leaves the screen, use [onAnimationStart](#onanimationstart).<br>**Since:** 18 |
 
 ## onScrollStateChanged
@@ -933,7 +940,7 @@ Defines the callback of the swipe state change event for the **Swiper** componen
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| event | Callback&lt;[ScrollState](arkts-arkui-list-comp-scrollstate-e.md)&gt; | Yes | Callback triggered when the sliding status changes. |
+| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;[ScrollState](arkts-arkui-list-comp-scrollstate-e.md)&gt; | Yes | Callback triggered when the sliding status changes. |
 
 ## onSelected
 
@@ -968,7 +975,7 @@ Triggered when the selected element changes. The index of the currently selected
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| event | Callback&lt;number&gt; | Yes | Index of the currently selected element. |
+| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;number&gt; | Yes | Index of the currently selected element. |
 
 ## onUnselected
 
@@ -994,7 +1001,7 @@ Triggered when the selected element changes. The index of the element that is ab
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| event | Callback&lt;number&gt; | Yes | Index of the element that is about to be hidden. |
+| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;number&gt; | Yes | Index of the element that is about to be hidden. |
 
 ## pageFlipMode
 

@@ -221,6 +221,7 @@ import { image } from '@kit.ImageKit';
 | [PixelMapFormat](arkts-image-image-pixelmapformat-e.md) | 表示图片像素格式的枚举，包含像素数据的颜色通道排列和位深信息。 |
 | [PngPropertyKey](arkts-image-image-pngpropertykey-e.md) | 表示PNG图片信息的枚举。 |
 | [PropertyKey](arkts-image-image-propertykey-e.md) | 表示Exif（Exchangeable image file format）图像信息的枚举。 |
+| [PurgeableMode](arkts-image-image-purgeablemode-e.md) | 解码创建PixelMap时请求的可丢弃内存（purgeable memory）模式。 |
 | [ScaleMode](arkts-image-image-scalemode-e.md) | 表示图像的缩放模式的枚举。 |
 | [TiffPropertyKey](arkts-image-image-tiffpropertykey-e.md) | 表示TIFF图片信息的枚举。 |
 | [WebPPropertyKey](arkts-image-image-webppropertykey-e.md) | 表示WebP图片信息的枚举。 |

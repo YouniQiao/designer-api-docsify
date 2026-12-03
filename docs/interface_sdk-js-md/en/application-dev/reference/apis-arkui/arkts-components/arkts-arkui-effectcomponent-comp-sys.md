@@ -53,6 +53,14 @@ Creates an effect rendering merging component. When no parameter is passed or th
 ## Summary
 
 <!--Del-->
+### Classes(System API)
+
+| Name | Description |
+| --- | --- |
+| [EffectComponentAttribute](arkts-arkui-effectcomponent-comp-attribute.md#effectcomponentattribute-system-api) | The universal attributes are supported. Currently, this component only works with the **backgroundBlurStyle** attribute. |
+<!--DelEnd-->
+
+<!--Del-->
 ### Interfaces(System API)
 
 | Name | Description |

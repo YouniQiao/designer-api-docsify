@@ -39,6 +39,6 @@ function removeNotification(hashcode: string): void
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-设备管理器权限不够) | The administrator application does not have permission to manage the device. |
 | [9200012](../errorcode-enterpriseDeviceManager.md#9200012-参数校验失败) | Parameter verification failed. |
 | [9200016](../errorcode-enterpriseDeviceManager.md#9200016-服务超时) | Service timeout. |
-| 9201066 | The system Live View cannot be deleted. |
-| 9201067 | Only the user can delete this notification. |
-| 9201068 | The notification does not exist. |
+| [9201066](../errorcode-enterpriseDeviceManager.md#9201066-系统实况窗通知不允许移除) | The system Live View cannot be deleted. |
+| [9201067](../errorcode-enterpriseDeviceManager.md#9201067-仅用户可删的通知不允许移除) | Only the user can delete this notification. |
+| [9201068](../errorcode-enterpriseDeviceManager.md#9201068-通知不存在或已失效) | The notification does not exist. |

@@ -60,6 +60,12 @@ Creates a circle. After the call, a **Circle** object is created, and its width 
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [CircleAttribute](arkts-arkui-circle-comp-attribute.md#circleattribute) | The [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) and [universal drawing attributes](arkts-arkui-common-comp-commonmethod-c.md) are supported. |
+
 ### Interfaces
 
 | Name | Description |

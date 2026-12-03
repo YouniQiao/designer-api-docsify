@@ -26,6 +26,7 @@ Converts an ArkTS value to a JavaScript Object Notation (JSON) string. Extra sup
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| value | [ISendable](arkts-arkts-utils-ason-isendable-t.md) &#124; null &#124; undefined | Yes | The value to stringify.<br>**Since:** 12 - 17 |
 | value | Object &#124; null &#124; undefined | Yes | The value to stringify.<br>**Since:** 18 |
 
 **Return value:**

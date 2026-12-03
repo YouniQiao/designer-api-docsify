@@ -50,6 +50,7 @@ Defines the constructor of SymbolGlyph.
 | [ReplaceSymbolEffect](arkts-arkui-symbolglyph-comp-replacesymboleffect-c.md) | Inherits from **SymbolEffect**. |
 | [ScaleSymbolEffect](arkts-arkui-symbolglyph-comp-scalesymboleffect-c.md) | Inherits from **SymbolEffect**. |
 | [SymbolEffect](arkts-arkui-symbolglyph-comp-symboleffect-c.md) | Defines the **SymbolEffect** class. |
+| [SymbolGlyphAttribute](arkts-arkui-symbolglyph-comp-attribute.md#symbolglyphattribute) | The [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) are supported. For text attributes, only the following attributes are supported. |
 
 ### Enums
 

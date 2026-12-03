@@ -70,6 +70,12 @@ Draws a rectangle. After being called, it creates a **Rect** object, for which a
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [RectAttribute](arkts-arkui-rect-comp-attribute.md#rectattribute) | The [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) and [universal drawing attributes](arkts-arkui-common-comp-commonmethod-c.md) are supported. |
+
 ### Interfaces
 
 | Name | Description |

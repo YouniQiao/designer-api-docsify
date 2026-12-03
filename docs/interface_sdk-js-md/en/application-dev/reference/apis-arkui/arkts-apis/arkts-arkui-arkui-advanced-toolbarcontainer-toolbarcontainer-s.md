@@ -48,7 +48,7 @@ content: Callback<void>
 
 Content displayed in the component.
 
-**Type:** Callback&lt;void&gt;
+**Type:** [Callback](arkts-arkui-window-callback-i.md)&lt;void&gt;
 
 **Since:** 26.1.0
 

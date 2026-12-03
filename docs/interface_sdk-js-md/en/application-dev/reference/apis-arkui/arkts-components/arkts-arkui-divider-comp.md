@@ -30,3 +30,9 @@ Creates a **Divider** component.
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
 ## Summary
+
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [DividerAttribute](arkts-arkui-divider-comp-attribute.md#dividerattribute) | The [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) are supported. |

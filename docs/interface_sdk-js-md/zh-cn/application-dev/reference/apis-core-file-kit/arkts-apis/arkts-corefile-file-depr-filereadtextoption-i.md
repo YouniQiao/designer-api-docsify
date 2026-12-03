@@ -28,6 +28,8 @@ complete?: () => void
 
 接口调用结束的回调函数。
 
+**类型：** () =&gt; void
+
 **起始版本：** 3
 
 **废弃版本：** 10
@@ -35,51 +37,6 @@ complete?: () => void
 <!--Device-FileReadTextOption-complete?: () => void--><!--Device-FileReadTextOption-complete?: () => void-End-->
 
 **系统能力：** SystemCapability.FileManagement.File.FileIO.Lite
-
-## fail
-
-```TypeScript
-fail?: (data: string, code: number) => void
-```
-
-接口调用失败的回调函数。
-
-**起始版本：** 3
-
-**废弃版本：** 10
-
-<!--Device-FileReadTextOption-fail?: (data: string, code: number) => void--><!--Device-FileReadTextOption-fail?: (data: string, code: number) => void-End-->
-
-**系统能力：** SystemCapability.FileManagement.File.FileIO.Lite
-
-**参数：**
-
-| 参数名 | 类型 | 必填 | 说明 |
-| --- | --- | --- | --- |
-| data | string | 是 |  |
-| code | number | 是 |  |
-
-## success
-
-```TypeScript
-success?: (data: FileReadTextResponse) => void
-```
-
-接口调用成功的回调函数。返回[FileReadTextResponse](arkts-corefile-file-depr-filereadtextresponse-i.md)。
-
-**起始版本：** 3
-
-**废弃版本：** 10
-
-<!--Device-FileReadTextOption-success?: (data: FileReadTextResponse) => void--><!--Device-FileReadTextOption-success?: (data: FileReadTextResponse) => void-End-->
-
-**系统能力：** SystemCapability.FileManagement.File.FileIO.Lite
-
-**参数：**
-
-| 参数名 | 类型 | 必填 | 说明 |
-| --- | --- | --- | --- |
-| data | [FileReadTextResponse](arkts-corefile-file-depr-filereadtextresponse-i.md) | 是 |  |
 
 ## encoding
 
@@ -96,6 +53,24 @@ encoding?: string
 **废弃版本：** 10
 
 <!--Device-FileReadTextOption-encoding?: string--><!--Device-FileReadTextOption-encoding?: string-End-->
+
+**系统能力：** SystemCapability.FileManagement.File.FileIO.Lite
+
+## fail
+
+```TypeScript
+fail?: (data: string, code: number) => void
+```
+
+接口调用失败的回调函数。
+
+**类型：** (data: string, code: number) =&gt; void
+
+**起始版本：** 3
+
+**废弃版本：** 10
+
+<!--Device-FileReadTextOption-fail?: (data: string, code: number) => void--><!--Device-FileReadTextOption-fail?: (data: string, code: number) => void-End-->
 
 **系统能力：** SystemCapability.FileManagement.File.FileIO.Lite
 
@@ -132,6 +107,24 @@ position?: number
 **废弃版本：** 10
 
 <!--Device-FileReadTextOption-position?: number--><!--Device-FileReadTextOption-position?: number-End-->
+
+**系统能力：** SystemCapability.FileManagement.File.FileIO.Lite
+
+## success
+
+```TypeScript
+success?: (data: FileReadTextResponse) => void
+```
+
+接口调用成功的回调函数。返回[FileReadTextResponse](arkts-corefile-file-depr-filereadtextresponse-i.md)。
+
+**类型：** (data: FileReadTextResponse) =&gt; void
+
+**起始版本：** 3
+
+**废弃版本：** 10
+
+<!--Device-FileReadTextOption-success?: (data: FileReadTextResponse) => void--><!--Device-FileReadTextOption-success?: (data: FileReadTextResponse) => void-End-->
 
 **系统能力：** SystemCapability.FileManagement.File.FileIO.Lite
 

@@ -35,3 +35,9 @@ QRCode(value: ResourceStr)
 | value | [ResourceStr](../arkts-apis/arkts-arkui-resourcestr-t.md) | 是 | 二维码内容字符串。最大支持512个字符，若超出，则截取前512个字符。<br>从API version 20开始，支持Resource类型。<br>**说明：** <br>设置为null时与设置字符串"null"效果一致；设置为undefined时与设置字符串"undefined"效果一致；当传入空字符串时，将生成无效二维码。 |
 
 ## 汇总
+
+### 类
+
+| 名称 | 说明 |
+| --- | --- |
+| [QRCodeAttribute](arkts-arkui-qrcode-comp-attribute.md) | 除支持[通用属性](arkts-arkui-common-comp.md)外，还支持以下属性： |

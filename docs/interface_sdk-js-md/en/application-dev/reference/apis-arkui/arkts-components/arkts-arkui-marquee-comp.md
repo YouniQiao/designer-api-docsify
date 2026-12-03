@@ -44,6 +44,12 @@ Creates a marquee.
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [MarqueeAttribute](arkts-arkui-marquee-comp-attribute.md#marqueeattribute) | In addition to the [universal attributes](arkts-arkui-common-comp-commonmethod-c.md), the following attributes are supported. |
+
 ### Interfaces
 
 | Name | Description |

@@ -28,6 +28,22 @@ Brightness.
 
 **System capability:** SystemCapability.Customization.EnterpriseDeviceManager
 
+## HARMONY_SHARE
+
+```TypeScript
+HARMONY_SHARE = 7
+```
+
+Harmony Share.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-ControlPanelTopToggleType-HARMONY_SHARE = 7--><!--Device-ControlPanelTopToggleType-HARMONY_SHARE = 7-End-->
+
+**System capability:** SystemCapability.Customization.EnterpriseDeviceManager
+
 ## HOTSPOT
 
 ```TypeScript
@@ -41,6 +57,22 @@ Hotspot.
 **Model restriction:** This API can be used only in the stage model.
 
 <!--Device-ControlPanelTopToggleType-HOTSPOT = 5--><!--Device-ControlPanelTopToggleType-HOTSPOT = 5-End-->
+
+**System capability:** SystemCapability.Customization.EnterpriseDeviceManager
+
+## KEYBOARD_MOUSE_SHARING
+
+```TypeScript
+KEYBOARD_MOUSE_SHARING = 9
+```
+
+Keyboard and mouse sharing.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-ControlPanelTopToggleType-KEYBOARD_MOUSE_SHARING = 9--><!--Device-ControlPanelTopToggleType-KEYBOARD_MOUSE_SHARING = 9-End-->
 
 **System capability:** SystemCapability.Customization.EnterpriseDeviceManager
 
@@ -121,5 +153,21 @@ Vertical volume and brightness slider.
 **Model restriction:** This API can be used only in the stage model.
 
 <!--Device-ControlPanelTopToggleType-VOLUME_BRIGHTNESS_SLIDER = 4--><!--Device-ControlPanelTopToggleType-VOLUME_BRIGHTNESS_SLIDER = 4-End-->
+
+**System capability:** SystemCapability.Customization.EnterpriseDeviceManager
+
+## WIRELESS_CAST
+
+```TypeScript
+WIRELESS_CAST = 8
+```
+
+Wireless Cast.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-ControlPanelTopToggleType-WIRELESS_CAST = 8--><!--Device-ControlPanelTopToggleType-WIRELESS_CAST = 8-End-->
 
 **System capability:** SystemCapability.Customization.EnterpriseDeviceManager

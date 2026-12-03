@@ -91,6 +91,7 @@ onClick(event: SaveButtonCallback)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | 是 | 点击事件的回调对象，包含点击事件信息、授权结果和错误信息。<br>从API version 10-17时, 参数类型为 (event: [ClickEvent](arkts-arkui-common-comp-clickevent-i.md), result: [SaveButtonOnClickResult](arkts-arkui-savebutton-comp-savebuttononclickresult-e.md)) =&gt; void.<br>**适用版本：** 10 - 17 |
 | event | [SaveButtonCallback](arkts-arkui-savebutton-comp-savebuttoncallback-t.md) | 是 | 点击事件的回调对象，包含点击事件信息、授权结果和错误信息。<br>从APIversion 18开始，统一使用SaveButtonCallback，可额外获取error信息。<br>**适用版本：** 18 |
 
 ## setIcon

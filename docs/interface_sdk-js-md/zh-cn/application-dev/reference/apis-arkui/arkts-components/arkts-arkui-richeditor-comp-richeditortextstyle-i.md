@@ -316,7 +316,7 @@ strokeWidth?: LengthMetrics | number
 
 与[shaderStyle](arkts-arkui-richeditor-comp-richeditorparagraphstyle-i.md)同时设置时，shaderStyle不生效。
 
-**类型：** LengthMetrics &#124; number
+**类型：** [LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md) &#124; number
 
 **起始版本：** 23
 

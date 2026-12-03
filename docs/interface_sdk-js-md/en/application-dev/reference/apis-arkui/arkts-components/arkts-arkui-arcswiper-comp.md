@@ -31,6 +31,7 @@ Creates an **ArcSwiper** component.
 | Name | Description |
 | --- | --- |
 | [ArcDotIndicator](arkts-arkui-arcswiper-comp-arcdotindicator-c.md) | Describes the properties and behavior of the arc dot navigation indicator. |
+| [ArcSwiperAttribute](arkts-arkui-arcswiper-comp-attribute.md#arcswiperattribute) | In addition to the [universal attributes](arkts-arkui-common-comp.md), the following attributes are supported. |
 | [ArcSwiperController](arkts-arkui-arcswiper-comp-arcswipercontroller-c.md) | Implements the controller of the **ArcSwiper** component. You can bind this object to the **ArcSwiper** component and use it to control page switching. |
 
 ### Interfaces

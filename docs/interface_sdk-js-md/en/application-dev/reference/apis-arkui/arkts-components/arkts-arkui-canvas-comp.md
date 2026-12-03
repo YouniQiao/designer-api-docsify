@@ -99,6 +99,7 @@ Creates a **Canvas** component that does not cache commands using **CanvasParams
 
 | Name | Description |
 | --- | --- |
+| [CanvasAttribute](arkts-arkui-canvas-comp-attribute.md#canvasattribute) | The [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) are supported. |
 | [CanvasGradient](arkts-arkui-canvas-comp-canvasgradient-c.md) | A gradient object that allows multiple color breakpoints to be set through the **addColorStop** method, achieving smooth color transitions. It is suitable for canvas filling and stroking scenarios. |
 | [CanvasPath](arkts-arkui-canvas-comp-canvaspath-c.md) | Path object, which provides basic methods for drawing paths. For details about the path-related APIs, see the description in **CanvasRenderingContext2D**. |
 | [CanvasRenderer](arkts-arkui-canvas-comp-canvasrenderer-c.md) | After the **CanvasRenderingContext2D** object is bound to the **Canvas** component, you can draw shapes, texts, and images on the **Canvas** component. |

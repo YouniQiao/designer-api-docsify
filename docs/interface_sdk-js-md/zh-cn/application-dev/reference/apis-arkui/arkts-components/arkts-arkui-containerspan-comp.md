@@ -25,3 +25,9 @@ ContainerSpan()
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 ## 汇总
+
+### 类
+
+| 名称 | 说明 |
+| --- | --- |
+| [ContainerSpanAttribute](arkts-arkui-containerspan-comp-attribute.md) | 仅支持以下属性： |

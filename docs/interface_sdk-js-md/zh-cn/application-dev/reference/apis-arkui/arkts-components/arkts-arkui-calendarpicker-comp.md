@@ -44,6 +44,7 @@ CalendarPicker(options?: CalendarOptions)
 
 | 名称 | 说明 |
 | --- | --- |
+| [CalendarPickerAttribute](arkts-arkui-calendarpicker-comp-attribute.md) | 除支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)外，还支持以下属性： |
 | [CalendarPickerDialog](arkts-arkui-calendarpicker-comp-calendarpickerdialog-c.md) | 点击日期弹出日历选择器弹窗，可在弹窗内选择日期。适用于需要在应用中进行日期选择的场景，如日程管理、预订系统、表单填写等。 |
 
 ### 接口

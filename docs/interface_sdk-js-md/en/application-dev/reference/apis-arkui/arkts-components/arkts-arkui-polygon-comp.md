@@ -66,6 +66,12 @@ Draws a polygon.
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [PolygonAttribute](arkts-arkui-polygon-comp-attribute.md#polygonattribute) | The [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) and [common attributes of drawing components](arkts-arkui-common-comp-commonmethod-c.md) are supported. |
+
 ### Interfaces
 
 | Name | Description |

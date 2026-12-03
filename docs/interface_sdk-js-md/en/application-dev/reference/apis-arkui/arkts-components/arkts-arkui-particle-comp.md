@@ -38,6 +38,12 @@ Anonymous Object Rectification.
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [ParticleAttribute](arkts-arkui-particle-comp-attribute.md#particleattribute) | In addition to the [universal attributes](arkts-arkui-common-comp.md), the following attributes are supported. |
+
 ### Interfaces
 
 | Name | Description |

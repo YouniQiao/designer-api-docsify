@@ -7,11 +7,15 @@
   - [ColorPicker](arkts-arkgraphics2d-effectkit-colorpicker-i.md)
   <!--Del-->
   - [ColorPicker(system api)](arkts-arkgraphics2d-effectkit-colorpicker-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [EmbossParam(system api)](arkts-arkgraphics2d-effectkit-embossparam-i-sys.md)<!--DelEnd-->
   - [Filter](arkts-arkgraphics2d-effectkit-filter-i.md)
   <!--Del-->
   - [Filter(system api)](arkts-arkgraphics2d-effectkit-filter-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [HalftoneParam(system api)](arkts-arkgraphics2d-effectkit-halftoneparam-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [IridescenceParam(system api)](arkts-arkgraphics2d-effectkit-iridescenceparam-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [ShadowOptions(system api)](arkts-arkgraphics2d-effectkit-shadowoptions-i-sys.md)<!--DelEnd-->
   <!--Del-->
@@ -196,6 +200,8 @@
     - [ColorfulBrightnessBlender(system api)](arkts-arkgraphics2d-uieffect-colorfulbrightnessblender-i-sys.md)<!--DelEnd-->
     <!--Del-->
     - [ColorfulBrightnessBlenderOptions(system api)](arkts-arkgraphics2d-uieffect-colorfulbrightnessblenderoptions-i-sys.md)<!--DelEnd-->
+    <!--Del-->
+    - [EmbossParam(system api)](arkts-arkgraphics2d-uieffect-embossparam-i-sys.md)<!--DelEnd-->
     - [Filter](arkts-arkgraphics2d-uieffect-filter-i.md)
     <!--Del-->
     - [Filter(system api)](arkts-arkgraphics2d-uieffect-filter-i-sys.md)<!--DelEnd-->
@@ -212,7 +218,11 @@
     <!--Del-->
     - [HeatDistortionEffectParam(system api)](arkts-arkgraphics2d-uieffect-heatdistortioneffectparam-i-sys.md)<!--DelEnd-->
     <!--Del-->
+    - [IridescenceParam(system api)](arkts-arkgraphics2d-uieffect-iridescenceparam-i-sys.md)<!--DelEnd-->
+    <!--Del-->
     - [LiquidMaterialEffectParam(system api)](arkts-arkgraphics2d-uieffect-liquidmaterialeffectparam-i-sys.md)<!--DelEnd-->
+    <!--Del-->
+    - [ShadowOptions(system api)](arkts-arkgraphics2d-uieffect-shadowoptions-i-sys.md)<!--DelEnd-->
     <!--Del-->
     - [SweepRefractionMaskOptions(system api)](arkts-arkgraphics2d-uieffect-sweeprefractionmaskoptions-i-sys.md)<!--DelEnd-->
     <!--Del-->

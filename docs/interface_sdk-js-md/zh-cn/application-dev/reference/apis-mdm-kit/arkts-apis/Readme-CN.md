@@ -61,6 +61,7 @@
   - [subscribeManagedEventSync](arkts-mdm-adminmanager-subscribemanagedeventsync-f.md)
   - [subscribeNotificationEvent](arkts-mdm-adminmanager-subscribenotificationevent-f.md)
   - [subscribeSmsEvent](arkts-mdm-adminmanager-subscribesmsevent-f.md)
+  - [uninstallSelf](arkts-mdm-adminmanager-uninstallself-f.md)
   - [unsubscribeManagedEventSync](arkts-mdm-adminmanager-unsubscribemanagedeventsync-f.md)
   - [unsubscribeNotificationEvent](arkts-mdm-adminmanager-unsubscribenotificationevent-f.md)
   - [unsubscribeSmsEvent](arkts-mdm-adminmanager-unsubscribesmsevent-f.md)

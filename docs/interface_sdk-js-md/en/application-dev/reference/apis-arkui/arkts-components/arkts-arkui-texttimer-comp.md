@@ -43,6 +43,7 @@ Create TextTimer component.
 
 | Name | Description |
 | --- | --- |
+| [TextTimerAttribute](arkts-arkui-texttimer-comp-attribute.md#texttimerattribute) | In addition to the [universal attributes](arkts-arkui-common-comp.md), the following attributes are supported. |
 | [TextTimerController](arkts-arkui-texttimer-comp-texttimercontroller-c.md) | Defines the controller for controlling the **TextTimer** component. A **TextTimer** component can only be bound to one controller, and the relevant commands can only be called after the component has been created. A **TextTimerController** can control only the last **TextTimer** component bound to it. |
 
 ### Interfaces

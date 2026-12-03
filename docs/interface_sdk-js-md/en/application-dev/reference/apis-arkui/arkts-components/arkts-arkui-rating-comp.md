@@ -40,6 +40,12 @@ Creates the Rating component.
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [RatingAttribute](arkts-arkui-rating-comp-attribute.md#ratingattribute) | In addition to the [universal attributes](arkts-arkui-common-comp-commonmethod-c.md), the following attributes are supported. |
+
 ### Interfaces
 
 | Name | Description |

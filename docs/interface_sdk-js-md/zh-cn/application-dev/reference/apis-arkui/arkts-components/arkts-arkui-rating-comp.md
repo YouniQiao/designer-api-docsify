@@ -46,6 +46,12 @@ Rating(options?: RatingOptions)
 
 ## 汇总
 
+### 类
+
+| 名称 | 说明 |
+| --- | --- |
+| [RatingAttribute](arkts-arkui-rating-comp-attribute.md) |  |
+
 ### 接口
 
 | 名称 | 说明 |

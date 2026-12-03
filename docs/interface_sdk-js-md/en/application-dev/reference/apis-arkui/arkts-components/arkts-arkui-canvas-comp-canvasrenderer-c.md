@@ -1606,7 +1606,7 @@ Default value: **0** (when an invalid value is input, the letter spacing is set 
 > 
 > **LengthMetrics** is recommended for better performance.
 
-**Type:** LengthMetrics &#124; string
+**Type:** [LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md) &#124; string
 
 **Default:** 0vp
 

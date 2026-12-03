@@ -151,7 +151,8 @@ finishAnimation(callback?: VoidCallback)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [VoidCallback](../arkts-apis/arkts-arkui-voidcallback-t.md) | 否 | 动画结束的回调。<br>**适用版本：** 18 |
+| callback | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | 否 | Callback invoked when the animation stops.<br>**适用版本：** 7 - 17 |
+| callback | ?VoidCallback | 否 | 动画结束的回调。<br>**适用版本：** 18 |
 
 ## isFakeDragging
 

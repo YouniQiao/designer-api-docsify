@@ -310,6 +310,7 @@ a：上午/下午（当设置小时制式为H时，该参数不生效）
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
+| value | string | 是 | Time format to set.<br>**适用版本：** 8 - 19 |
 | value | [ResourceStr](../arkts-apis/arkts-arkui-resourcestr-t.md) | 是 | 显示时间格式。<br>**适用版本：** 20 |
 
 ## onDateChange

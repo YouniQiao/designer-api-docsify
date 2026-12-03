@@ -26,4 +26,5 @@ LazyVWaterFlowLayout()
 
 | 名称 | 说明 |
 | --- | --- |
+| [LazyVWaterFlowLayoutAttribute](arkts-arkui-lazyvwaterflowlayout-comp-attribute.md) | 定义懒加载垂直瀑布流布局属性。 |
 | [LazyWaterFlowLayoutAttribute](arkts-arkui-lazyvwaterflowlayout-comp-lazywaterflowlayoutattribute-c.md) | 定义懒加载瀑布流布局属性。 |

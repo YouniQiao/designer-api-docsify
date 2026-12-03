@@ -32,6 +32,12 @@ Creates a loading progress component.
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [LoadingProgressAttribute](arkts-arkui-loadingprogress-comp-attribute.md#loadingprogressattribute) | In addition to the [universal attributes](arkts-arkui-common-comp-commonmethod-c.md), the following attributes are supported. |
+
 ### Interfaces
 
 | Name | Description |

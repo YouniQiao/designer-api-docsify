@@ -400,7 +400,7 @@ scrollBarColor(color: Optional<ColorMetrics>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| color | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;ColorMetrics&gt; | 是 | 设置滚动条颜色。<br>默认值：ColorMetrics.numeric(0xA9FFFFFF) |
+| color | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ColorMetrics](../arkts-apis/arkts-arkui-graphics-colormetrics-c.md)&gt; | 是 | 设置滚动条颜色。<br>默认值：ColorMetrics.numeric(0xA9FFFFFF) |
 
 ## scrollBarWidth
 
@@ -422,7 +422,7 @@ scrollBarWidth(width: Optional<LengthMetrics>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| width | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;LengthMetrics&gt; | 是 | ArcList滚动条在按压态下的宽度。<br>默认值：LengthMetrics.vp(24) <br>非按压态宽度：LengthMetrics.vp(4) <br>设置为负值、undefined等异常值时，按滚动条的普通态宽度处理。<br>单位：vp |
+| width | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md)&gt; | 是 | ArcList滚动条在按压态下的宽度。<br>默认值：LengthMetrics.vp(24) <br>非按压态宽度：LengthMetrics.vp(4) <br>设置为负值、undefined等异常值时，按滚动条的普通态宽度处理。<br>单位：vp |
 
 ## space
 
@@ -444,4 +444,4 @@ space(space: Optional<LengthMetrics>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| space | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;LengthMetrics&gt; | 是 | 列表子项之间的间距。<br>默认值：LengthMetrics.vp(0) <br>ArcList子组件的[visibility](arkts-arkui-common-comp-commonmethod-c.md#visibility)属性设置为None时不显示，但该子组件上下的space还会生效。 |
+| space | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md)&gt; | 是 | 列表子项之间的间距。<br>默认值：LengthMetrics.vp(0) <br>ArcList子组件的[visibility](arkts-arkui-common-comp-commonmethod-c.md#visibility)属性设置为None时不显示，但该子组件上下的space还会生效。 |

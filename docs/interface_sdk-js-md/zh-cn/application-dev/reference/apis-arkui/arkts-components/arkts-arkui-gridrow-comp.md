@@ -36,6 +36,12 @@ GridRow(option?: GridRowOptions)
 
 ## 汇总
 
+### 类
+
+| 名称 | 说明 |
+| --- | --- |
+| [GridRowAttribute](arkts-arkui-gridrow-comp-attribute.md) | 支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)。 |
+
 ### 接口
 
 | 名称 | 说明 |

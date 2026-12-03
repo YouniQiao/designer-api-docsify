@@ -55,7 +55,7 @@ function cancelSession(sessionId: string, signal?: CancellationSignal): Promise<
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [35600032](../errorcode-ability.md#35600032-指定的session不存在) | The specified session does not exist or is not running. |
-| 35600037 | The tool does not support cancellation. |
-| 35600038 | Failed to send the signal to the tool process. |
-| 35600039 | The caller is not the session owner. |
+| [35600037](../errorcode-ability.md#35600037-工具不支持取消) | The tool does not support cancellation. |
+| [35600038](../errorcode-ability.md#35600038-向工具进程发送信号失败) | Failed to send the signal to the tool process. |
+| [35600039](../errorcode-ability.md#35600039-调用方非会话所有者) | The caller is not the session owner. |
 | [35600050](../errorcode-ability.md#35600050-偶发性报错) | System Error. <br>1. Failed to connect to the system service; <br>2. The system service failed to communicate with the dependent module. |

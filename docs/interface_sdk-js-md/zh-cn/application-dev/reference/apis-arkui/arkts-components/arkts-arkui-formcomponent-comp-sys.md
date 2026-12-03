@@ -27,6 +27,14 @@ Set a new value of form info.
 ## 汇总
 
 <!--Del-->
+### 类（系统接口）
+
+| 名称 | 说明 |
+| --- | --- |
+| [FormComponentAttribute](arkts-arkui-formcomponent-comp-attribute.md#formcomponentattribute系统接口) |  |
+<!--DelEnd-->
+
+<!--Del-->
 ### 接口（系统接口）
 
 | 名称 | 说明 |

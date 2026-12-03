@@ -63,6 +63,12 @@ Creates a **ListItemGroup** component. The parent component of this component ca
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [ListItemGroupAttribute](arkts-arkui-listitemgroup-comp-attribute.md#listitemgroupattribute) | In addition to the universal attributes, the following attributes are supported. |
+
 ### Interfaces
 
 | Name | Description |

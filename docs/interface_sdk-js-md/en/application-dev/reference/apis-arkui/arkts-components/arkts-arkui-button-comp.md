@@ -85,6 +85,12 @@ By default, the text content is displayed in a one line.
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [ButtonAttribute](arkts-arkui-button-comp-attribute.md#buttonattribute) | In addition to the [universal attributes](arkts-arkui-common-comp-commonmethod-c.md), the following attributes are supported. |
+
 ### Interfaces
 
 | Name | Description |

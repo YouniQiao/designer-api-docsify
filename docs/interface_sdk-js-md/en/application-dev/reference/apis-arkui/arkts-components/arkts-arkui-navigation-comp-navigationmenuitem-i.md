@@ -20,6 +20,8 @@ action?: () => void
 
 Callback invoked when the menu item is selected.
 
+**Type:** () =&gt; void
+
 **Since:** 8
 
 **Atomic service API:** This API can be used in atomic services since API version 11.

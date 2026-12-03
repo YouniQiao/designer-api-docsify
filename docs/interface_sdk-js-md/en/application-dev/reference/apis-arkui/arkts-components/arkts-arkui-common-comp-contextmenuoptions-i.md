@@ -49,6 +49,8 @@ aboutToAppear?: () => void
 
 Callback triggered when the menu is about to appear.
 
+**Type:** () =&gt; void
+
 **Since:** 11
 
 **Model restriction:** This API can be used only in the stage model.
@@ -67,6 +69,8 @@ aboutToDisappear?: () => void
 
 Callback triggered when the menu is about to disappear.
 
+**Type:** () =&gt; void
+
 **Since:** 11
 
 **Model restriction:** This API can be used only in the stage model.
@@ -74,42 +78,6 @@ Callback triggered when the menu is about to disappear.
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
 <!--Device-ContextMenuOptions-aboutToDisappear?: () => void--><!--Device-ContextMenuOptions-aboutToDisappear?: () => void-End-->
-
-**System capability:** SystemCapability.ArkUI.ArkUI.Full
-
-## onAppear
-
-```TypeScript
-onAppear?: () => void
-```
-
-Callback invoked after the menu appears.
-
-**Since:** 10
-
-**Model restriction:** This API can be used only in the stage model.
-
-**Atomic service API:** This API can be used in atomic services since API version 11.
-
-<!--Device-ContextMenuOptions-onAppear?: () => void--><!--Device-ContextMenuOptions-onAppear?: () => void-End-->
-
-**System capability:** SystemCapability.ArkUI.ArkUI.Full
-
-## onDisappear
-
-```TypeScript
-onDisappear?: () => void
-```
-
-Callback invoked after the menu disappears.
-
-**Since:** 10
-
-**Model restriction:** This API can be used only in the stage model.
-
-**Atomic service API:** This API can be used in atomic services since API version 11.
-
-<!--Device-ContextMenuOptions-onDisappear?: () => void--><!--Device-ContextMenuOptions-onDisappear?: () => void-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
@@ -583,7 +551,7 @@ maxHeight?: LengthMetrics
 
 Defines the max height of menu.
 
-**Type:** LengthMetrics
+**Type:** [LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md)
 
 **Since:** 26.0.0
 
@@ -607,7 +575,7 @@ Minimum distance for the menu to avoid the soft keyboard.
 
 If this parameter is not set, or set to a negative value or **undefined**, the value will be treated as 8 vp. This API is valid only when **keyboardAvoidMode** is set to avoid the soft keyboard.
 
-**Type:** LengthMetrics
+**Type:** [LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md)
 
 **Since:** 23
 
@@ -681,6 +649,26 @@ If the display position of the menu is adjusted (different from the main directi
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
+## onAppear
+
+```TypeScript
+onAppear?: () => void
+```
+
+Callback invoked after the menu appears.
+
+**Type:** () =&gt; void
+
+**Since:** 10
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 11.
+
+<!--Device-ContextMenuOptions-onAppear?: () => void--><!--Device-ContextMenuOptions-onAppear?: () => void-End-->
+
+**System capability:** SystemCapability.ArkUI.ArkUI.Full
+
 ## onDidAppear
 
 ```TypeScript
@@ -744,6 +732,26 @@ Callback invoked after the menu disappears.
 **Atomic service API:** This API can be used in atomic services since API version 20.
 
 <!--Device-ContextMenuOptions-onDidDisappear?: Callback<void>--><!--Device-ContextMenuOptions-onDidDisappear?: Callback<void>-End-->
+
+**System capability:** SystemCapability.ArkUI.ArkUI.Full
+
+## onDisappear
+
+```TypeScript
+onDisappear?: () => void
+```
+
+Callback invoked after the menu disappears.
+
+**Type:** () =&gt; void
+
+**Since:** 10
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 11.
+
+<!--Device-ContextMenuOptions-onDisappear?: () => void--><!--Device-ContextMenuOptions-onDisappear?: () => void-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
@@ -1067,7 +1075,7 @@ targetSpace?: LengthMetrics
 
 Sets the space between the menu and target. When both targetSpace and offset are set, they take effect additively. It is recommended to use targetSpace to set the space between the menu and target, and use offset for additional offset.
 
-**Type:** LengthMetrics
+**Type:** [LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md)
 
 **Since:** 26.0.0
 

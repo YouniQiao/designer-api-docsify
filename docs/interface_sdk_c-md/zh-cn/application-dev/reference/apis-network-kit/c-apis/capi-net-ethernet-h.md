@@ -6,9 +6,11 @@
 
 **库：** libnet_ethernet.so
 
+**系统能力：** SystemCapability.Communication.NetManager.Ethernet
+
 **起始版本：** 26.0.0
 
-**相关模块：** [netmanager_ext](capi-netmanager-ext.md)
+**相关模块：** [netmanager_ext](capi-network-kit-netmanager-ext.md)
 
 ## 汇总
 
@@ -31,6 +33,10 @@ int32_t OH_Ethernet_GetMacAddress(Ethernet_MacAddrInfoList *macAddrList)
 
 获取以太网网卡MAC地址列表。
 
+<!--Device-int32_t OH_Ethernet_GetMacAddress(Ethernet_MacAddrInfoList *macAddrList)--><!--Device-int32_t OH_Ethernet_GetMacAddress(Ethernet_MacAddrInfoList *macAddrList)-End-->
+
+**系统能力：** SystemCapability.Communication.NetManager.Ethernet
+
 **需要权限：** ohos.permission.GET_ETHERNET_LOCAL_MAC
 
 **起始版本：** 26.0.0
@@ -39,13 +45,13 @@ int32_t OH_Ethernet_GetMacAddress(Ethernet_MacAddrInfoList *macAddrList)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Ethernet_MacAddrInfoList](capi-netmanager-ext-ethernet-macaddrinfolist.md) *macAddrList | 以太网网卡MAC地址列表。 |
+| [Ethernet_MacAddrInfoList](capi-netethernet-ethernet-macaddrinfolist.md) *macAddrList | 以太网网卡MAC地址列表。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 0 - 成功。 201 - 缺少权限。<br>2200001 - 参数错误。 2200002 - 无法连接到服务。<br>2201005 - 设备信息不存在。 |
+| int32_t | **0**: 成功。<br>**201**: 缺少权限。<br>**2200001**: 参数错误。<br>**2200002**: 无法连接到服务。<br>**2201005**: 设备信息不存在。 |
 
 ### OH_Ethernet_GetNetAddress()
 
@@ -57,6 +63,10 @@ int32_t OH_Ethernet_GetNetAddress(Ethernet_NetAddrList *netAddrList)
 
 获取以太网网卡IP地址列表。
 
+<!--Device-int32_t OH_Ethernet_GetNetAddress(Ethernet_NetAddrList *netAddrList)--><!--Device-int32_t OH_Ethernet_GetNetAddress(Ethernet_NetAddrList *netAddrList)-End-->
+
+**系统能力：** SystemCapability.Communication.NetManager.Ethernet
+
 **需要权限：** ohos.permission.GET_NETWORK_INFO
 
 **起始版本：** 26.0.0
@@ -65,12 +75,12 @@ int32_t OH_Ethernet_GetNetAddress(Ethernet_NetAddrList *netAddrList)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Ethernet_NetAddrList](capi-netmanager-ext-ethernet-netaddrlist.md) *netAddrList | 以太网网卡IP地址列表。 |
+| [Ethernet_NetAddrList](capi-netethernet-ethernet-netaddrlist.md) *netAddrList | 以太网网卡IP地址列表。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 0 - 成功。 201 - 缺少权限。<br>2200001 - 参数错误。 2200002 - 无法连接到服务。<br>2201005 - 设备信息不存在。 |
+| int32_t | **0**: 成功。<br>**201**: 缺少权限。<br>**2200001**: 参数错误。<br>**2200002**: 无法连接到服务。<br>**2201005**: 设备信息不存在。 |
 
 

@@ -45,6 +45,7 @@ Creates the Slider component.
 | Name | Description |
 | --- | --- |
 | [ColorMetricsLinearGradient](arkts-arkui-slider-comp-colormetricslineargradient-c.md) | Sets the linear gradient background color of the track. |
+| [SliderAttribute](arkts-arkui-slider-comp-attribute.md#sliderattribute) | All the [universal attributes](arkts-arkui-common-comp.md) except **responseRegion** are supported. |
 
 ### Interfaces
 

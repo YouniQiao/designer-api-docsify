@@ -28,6 +28,8 @@ onClientStatusChanged: (clientInfos: AuthClientInfo[]) => void
 
 关联的客户端会话状态变更时回调。
 
+**类型：** (clientInfos: AuthClientInfo[]) =&gt; void
+
 **起始版本：** 26.1.0
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -37,12 +39,6 @@ onClientStatusChanged: (clientInfos: AuthClientInfo[]) => void
 **系统能力：** SystemCapability.Security.SecurityGuard
 
 **系统接口：** 此接口为系统接口。
-
-**参数：**
-
-| 参数名 | 类型 | 必填 | 说明 |
-| --- | --- | --- | --- |
-| clientInfos | [AuthClientInfo](arkts-securityguardsystem-securityguard-authclientinfo-i-sys.md)[] | 是 | 全部客户端会话信息列表。 |
 
 **错误码：**
 

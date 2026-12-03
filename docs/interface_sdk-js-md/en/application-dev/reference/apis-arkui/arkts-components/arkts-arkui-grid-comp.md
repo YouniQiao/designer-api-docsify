@@ -75,6 +75,12 @@ Creates a **Grid** component.
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [GridAttribute](arkts-arkui-grid-comp-attribute.md#gridattribute) | In addition to [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) and [scrollable component common attributes](../../../reference/apis-arkui/arkui-ts/ts-container-scrollable-common.md#attributes), the following attributes are also supported. |
+
 ### Interfaces
 
 | Name | Description |

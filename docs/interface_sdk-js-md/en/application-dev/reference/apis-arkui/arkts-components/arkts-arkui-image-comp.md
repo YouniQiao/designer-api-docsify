@@ -183,6 +183,7 @@ Obtains an image. The [ImageAIOptions](../arkts-apis/arkts-arkui-imageaioptions-
 | Name | Description |
 | --- | --- |
 | [ColorContent](arkts-arkui-image-comp-colorcontent-c.md) | Defines the content for color filling. |
+| [ImageAttribute](arkts-arkui-image-comp-attribute.md#imageattribute) | The **Image** component is usually used to display images in applications. It supports data sources of the following types: [PixelMap](../../apis-image-kit/arkts-apis/arkts-image-image-pixelmap-i.md), [ResourceStr](../arkts-apis/arkts-arkui-resourcestr-t.md), and [DrawableDescriptor](arkts-arkui-image-comp-drawabledescriptor-t.md). Supported image formats include PNG, JPG, JPEG, BMP, SVG, WEBP, GIF, HEIF, and TIFF. Note that the APNG and SVGA formats are not supported. |
 
 ### Interfaces
 

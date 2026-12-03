@@ -13,3 +13,15 @@ The **WithEnv** component is used to set a local environment variable scope for 
 This component supports only one child component.
 
 ## Summary
+
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [WithEnvAttribute](arkts-arkui-withenv-comp-attribute.md#withenvattribute) | The [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) are not supported. |
+
+### Types
+
+| Name | Description |
+| --- | --- |
+| [WithEnvInterface](arkts-arkui-withenv-comp-withenvinterface-t.md) | Define the WithEnv component's type. |

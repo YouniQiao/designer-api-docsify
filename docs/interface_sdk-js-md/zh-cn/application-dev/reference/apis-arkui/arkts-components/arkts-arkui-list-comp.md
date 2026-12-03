@@ -80,6 +80,7 @@ List(options?: ListOptions)
 
 | 名称 | 说明 |
 | --- | --- |
+| [ListAttribute](arkts-arkui-list-comp-attribute.md) | 除支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)和[滚动组件通用属性](arkts-arkui-common-comp-scrollablecommonmethod-c.md)外，还支持以下属性： |
 | [ListScroller](arkts-arkui-list-comp-listscroller-c.md) | List组件的滚动控制器，通过它控制List组件的滚动，仅支持一对一绑定到List组件。 |
 
 ### 接口

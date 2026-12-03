@@ -46,6 +46,12 @@ Creates a gauge.
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [GaugeAttribute](arkts-arkui-gauge-comp-attribute.md#gaugeattribute) | In addition to the [universal attributes](arkts-arkui-common-comp-commonmethod-c.md), the following attributes are supported. |
+
 ### Interfaces
 
 | Name | Description |

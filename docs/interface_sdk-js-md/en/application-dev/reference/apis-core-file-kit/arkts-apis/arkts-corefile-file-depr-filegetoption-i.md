@@ -28,6 +28,8 @@ complete?: () => void
 
 Callback invoked when the API call is complete.
 
+**Type:** () =&gt; void
+
 **Since:** 3
 
 **Deprecated since:** 10
@@ -44,6 +46,8 @@ fail?: (data: string, code: number) => void
 
 Callback invoked when the API call fails. **data** indicates the error information. **code** indicates the returned error code: **202**: invalid parameter **300**: I/O error **301**: file or directory not found
 
+**Type:** (data: string, code: number) =&gt; void
+
 **Since:** 3
 
 **Deprecated since:** 10
@@ -51,35 +55,6 @@ Callback invoked when the API call fails. **data** indicates the error informati
 <!--Device-FileGetOption-fail?: (data: string, code: number) => void--><!--Device-FileGetOption-fail?: (data: string, code: number) => void-End-->
 
 **System capability:** SystemCapability.FileManagement.File.FileIO.Lite
-
-**Parameters:**
-
-| Name | Type | Mandatory | Description |
-| --- | --- | --- | --- |
-| data | string | Yes |  |
-| code | number | Yes |  |
-
-## success
-
-```TypeScript
-success?: (file: FileResponse) => void
-```
-
-Callback invoked when the API call is successful. **file** is [FileResponse](arkts-corefile-file-depr-fileresponse-i.md).
-
-**Since:** 3
-
-**Deprecated since:** 10
-
-<!--Device-FileGetOption-success?: (file: FileResponse) => void--><!--Device-FileGetOption-success?: (file: FileResponse) => void-End-->
-
-**System capability:** SystemCapability.FileManagement.File.FileIO.Lite
-
-**Parameters:**
-
-| Name | Type | Mandatory | Description |
-| --- | --- | --- | --- |
-| file | [FileResponse](arkts-corefile-file-depr-fileresponse-i.md) | Yes |  |
 
 ## recursive
 
@@ -96,6 +71,24 @@ Indicates whether to recursively obtain the file list in a subdirectory. The val
 **Deprecated since:** 10
 
 <!--Device-FileGetOption-recursive?: boolean--><!--Device-FileGetOption-recursive?: boolean-End-->
+
+**System capability:** SystemCapability.FileManagement.File.FileIO.Lite
+
+## success
+
+```TypeScript
+success?: (file: FileResponse) => void
+```
+
+Callback invoked when the API call is successful. **file** is [FileResponse](arkts-corefile-file-depr-fileresponse-i.md).
+
+**Type:** (file: FileResponse) =&gt; void
+
+**Since:** 3
+
+**Deprecated since:** 10
+
+<!--Device-FileGetOption-success?: (file: FileResponse) => void--><!--Device-FileGetOption-success?: (file: FileResponse) => void-End-->
 
 **System capability:** SystemCapability.FileManagement.File.FileIO.Lite
 

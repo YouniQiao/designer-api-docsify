@@ -30,6 +30,8 @@ defaultCreator?: StorageDefaultCreator<T>
 
 Persists container data. **defaultSubCreator** should be provided together with **defaultCreator**; otherwise, the container data cannot be persisted. The collection item type **S** must be the same as the return type of **defaultSubCreator**.
 
+**Type:** [StorageDefaultCreator](arkts-arkui-storagedefaultcreator-t.md)&lt;T&gt;
+
 **Since:** 23
 
 **Model restriction:** This API can be used only in the stage model.
@@ -47,6 +49,8 @@ defaultSubCreator?: StorageDefaultCreator<S>
 ```
 
 Default constructor function of the collection item, which is used to persist container data. When this parameter is used, **defaultCreator** must also be provided; otherwise, persistence will fail. When container data is persisted, if this parameter is not passed in, or if **defaultSubCreator** returns **undefined** or **null**, the persistence operation will fail. When a collection of user-defined classes (such as **Array<ClassA>**) is persisted, the generic type **T** in **defaultCreator** is **Array<ClassA>**, and **S** in **defaultSubCreator** is **ClassA**.
+
+**Type:** [StorageDefaultCreator](arkts-arkui-storagedefaultcreator-t.md)&lt;S&gt;
 
 **Since:** 23
 

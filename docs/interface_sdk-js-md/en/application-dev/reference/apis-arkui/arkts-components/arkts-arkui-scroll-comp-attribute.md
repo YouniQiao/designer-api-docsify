@@ -319,6 +319,7 @@ input settings that trigger scrolling.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Edge position to scroll to. <br>For horizontal scrolling, [Edge.Center](../arkts-apis/arkts-arkui-edge-e.md) represents the start position, and [Edge.Baseline](../arkts-apis/arkts-arkui-edge-e.md) represents the end position. Note: The enum values [Edge.Center](../arkts-apis/arkts-arkui-edge-e.md) and [Edge.Baseline](../arkts-apis/arkts-arkui-edge-e.md) are deprecated. You are advised to use the onReachStart and onReachEnd to detect when the component reaches its boundary.<br>**Since:** 7 - 17 |
 | event | [OnScrollEdgeCallback](arkts-arkui-scroll-comp-onscrolledgecallback-t.md) | Yes | Edge position to scroll to. <br>For horizontal scrolling, [Edge.Center](../arkts-apis/arkts-arkui-edge-e.md) represents the start position, and [Edge.Baseline](../arkts-apis/arkts-arkui-edge-e.md) represents the end position. Note: The enum values [Edge.Center](../arkts-apis/arkts-arkui-edge-e.md) and [Edge.Baseline](../arkts-apis/arkts-arkui-edge-e.md) are deprecated. You are advised to use the onReachStart and onReachEnd to detect when the component reaches its boundary.<br>**Since:** 18 |
 
 ## onScrollFrameBegin
@@ -359,6 +360,7 @@ This event is not triggered when any of the following conditions is met:
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Callback triggered when each frame scrolling starts.<br>**Since:** 9 - 17 |
 | event | [OnScrollFrameBeginCallback](arkts-arkui-scroll-comp-onscrollframebegincallback-t.md) | Yes | Callback triggered when each frame scrolling starts.<br>**Since:** 18 |
 
 ## onScrollStart
@@ -389,6 +391,7 @@ settings that trigger scrolling.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Callback triggered when scrolling starts.<br>**Since:** 9 - 17 |
 | event | [VoidCallback](../arkts-apis/arkts-arkui-voidcallback-t.md) | Yes | Callback triggered when scrolling starts.<br>**Since:** 18 |
 
 ## onScrollStop
@@ -419,6 +422,7 @@ operations and other input settings that trigger scrolling.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
+| event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Callback triggered when scrolling stops.<br>**Since:** 9 - 17 |
 | event | [VoidCallback](../arkts-apis/arkts-arkui-voidcallback-t.md) | Yes | Callback triggered when scrolling stops.<br>**Since:** 18 |
 
 ## onWillScroll

@@ -75,6 +75,7 @@ Constructor
 | --- | --- |
 | [BaseCustomComponent](arkts-arkui-common-comp-basecustomcomponent-c.md) | Custom Component base class and it is migrated from class CustomComponent. |
 | [ChildrenMainSize](arkts-arkui-common-comp-childrenmainsize-c.md) | Provides the size information of the child components of the **List** or **ListItemGroup** component along the main axis. This object only supports one-to-one binding to the **List** or **ListItemGroup** component. |
+| [CommonAttribute](arkts-arkui-common-comp-attribute.md#commonattribute) | CommonAttribute for ide. |
 | [CommonMethod](arkts-arkui-common-comp-commonmethod-c.md) | CommonMethod. |
 | [CommonShapeMethod](arkts-arkui-common-comp-commonshapemethod-c.md) | CommonShapeMethod |
 | [ContentTransitionEffect](arkts-arkui-common-comp-contenttransitioneffect-c.md) | Defines the content transition effect. |
@@ -98,7 +99,7 @@ Constructor
 | [TouchTestInfo](arkts-arkui-common-comp-touchtestinfo-c.md) | Provides information about the coordinate system, ID, and size of the component where the current touch point is located. |
 | [TransitionEffect](arkts-arkui-common-comp-transitioneffect-c.md) | Defines the transition effect by using the provided APIs, as listed below. |
 | [WrappedBuilder](arkts-arkui-common-comp-wrappedbuilder-c.md) | `WrappedBuilder` is a wrapper class for `@Builder` functions. It is used to encapsulate a global `@Builder` function and its parameters to implement pass-by-reference and dynamic invocation. |
-| [WritableEnvKey](arkts-arkui-common-comp-writableenvkey-c.md) | Defines the set of writable system environment variable keys, which are used to obtain the corresponding system environment variables through the **\@Env** decorator. You can use the env method in [WithEnv](arkts-arkui-withenv-comp-attribute.md#withenv) to set local environment variable values to affect the rendering of descendant components. For details, see [Example 2: Setting Local Layout Direction](arkts-arkui-withenv-comp-attribute.md#withenv). |
+| [WritableEnvKey](arkts-arkui-common-comp-writableenvkey-c.md) | Defines the set of writable system environment variable keys, which are used to obtain the corresponding system environment variables through the **\@Env** decorator. You can use the env method in [WithEnv](arkts-arkui-withenv-comp.md) to set local environment variable values to affect the rendering of descendant components. For details, see [Example 2: Setting Local Layout Direction](arkts-arkui-withenv-comp.md). |
 | [WritableSystemEnvKey](arkts-arkui-common-comp-writablesystemenvkey-c.md) | Defines a writable system environment variable key, which inherits from [SystemEnvKey<T>](arkts-arkui-common-comp-systemenvkey-c.md). |
 
 <!--Del-->

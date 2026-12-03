@@ -174,7 +174,7 @@ onClose?: Callback<void>
 
 默认不设置关闭按钮回调函数。
 
-**类型：** Callback&lt;void&gt;
+**类型：** [Callback](arkts-arkui-window-callback-i.md)&lt;void&gt;
 
 **起始版本：** 26.0.0
 

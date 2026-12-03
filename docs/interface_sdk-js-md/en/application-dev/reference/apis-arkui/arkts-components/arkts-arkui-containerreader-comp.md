@@ -46,6 +46,12 @@ Creates a **ContainerReader** component and configures container reader paramete
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [ContainerReaderAttribute](arkts-arkui-containerreader-comp-attribute.md#containerreaderattribute) | The [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) are supported. |
+
 ### Interfaces
 
 | Name | Description |

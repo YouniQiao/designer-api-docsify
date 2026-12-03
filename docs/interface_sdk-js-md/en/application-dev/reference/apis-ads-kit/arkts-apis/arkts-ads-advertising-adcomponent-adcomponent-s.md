@@ -29,24 +29,6 @@ This module provides the capability of displaying ads, covering native, roll, sp
 import { AdComponent } from '@kit.AdsKit';
 ```
 
-## adRenderer
-
-```TypeScript
-adRenderer?: () => void
-```
-
-Application self-rendered ad style. The application self-rendered ad style is a restricted capability. For details, please consult [Traffic Monetization Official Website Customer Support](https://developer.huawei.com/consumer/en/doc/monetize/ support-0000001061434261).
-
-**Since:** 12
-
-**Decorator:** @BuilderParam
-
-**Atomic service API:** This API can be used in atomic services since API version 20.
-
-<!--Device-AdComponent-adRenderer?: () => void--><!--Device-AdComponent-adRenderer?: () => void-End-->
-
-**System capability:** SystemCapability.Advertising.Ads
-
 ## build
 
 ```TypeScript
@@ -60,6 +42,26 @@ A constructor used to create an **AdComponent** object.
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
 <!--Device-AdComponent-build(): void--><!--Device-AdComponent-build(): void-End-->
+
+**System capability:** SystemCapability.Advertising.Ads
+
+## adRenderer
+
+```TypeScript
+adRenderer?: () => void
+```
+
+Application self-rendered ad style. The application self-rendered ad style is a restricted capability. For details, please consult [Traffic Monetization Official Website Customer Support](https://developer.huawei.com/consumer/en/doc/monetize/ support-0000001061434261).
+
+**Type:** () =&gt; void
+
+**Since:** 12
+
+**Decorator:** @BuilderParam
+
+**Atomic service API:** This API can be used in atomic services since API version 20.
+
+<!--Device-AdComponent-adRenderer?: () => void--><!--Device-AdComponent-adRenderer?: () => void-End-->
 
 **System capability:** SystemCapability.Advertising.Ads
 

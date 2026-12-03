@@ -117,6 +117,7 @@
   - [PropertyKey](arkts-image-image-propertykey-e.md)
   <!--Del-->
   - [PropertyKey(system api)](arkts-image-image-propertykey-e-sys.md)<!--DelEnd-->
+  - [PurgeableMode](arkts-image-image-purgeablemode-e.md)
   <!--Del-->
   - [ResolutionQuality(system api)](arkts-image-image-resolutionquality-e-sys.md)<!--DelEnd-->
   - [ScaleMode](arkts-image-image-scalemode-e.md)

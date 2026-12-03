@@ -26,6 +26,8 @@ onDock?: ToolBarDockCallback
 
 Callback invoked when the toolbar docks to a new area.
 
+**Type:** [ToolBarDockCallback](arkts-arkui-toolbardockcallback-t.md)
+
 **Since:** 26.1.0
 
 **Model restriction:** This API can be used only in the stage model.
@@ -43,6 +45,8 @@ onDrag?: ToolBarDragOffsetCallback
 ```
 
 Callback invoked during dragging, which returns the X-axis and Y-axis offsets in vp.
+
+**Type:** [ToolBarDragOffsetCallback](arkts-arkui-toolbardragoffsetcallback-t.md)
 
 **Since:** 26.1.0
 
@@ -62,6 +66,8 @@ onDragEnd?: ToolBarDragStateCallback
 
 Callback invoked when the user finishes dragging the toolbar.
 
+**Type:** [ToolBarDragStateCallback](arkts-arkui-toolbardragstatecallback-t.md)
+
 **Since:** 26.1.0
 
 **Model restriction:** This API can be used only in the stage model.
@@ -80,6 +86,8 @@ onDragStart?: ToolBarDragStateCallback
 
 Callback invoked when the user starts dragging the toolbar.
 
+**Type:** [ToolBarDragStateCallback](arkts-arkui-toolbardragstatecallback-t.md)
+
 **Since:** 26.1.0
 
 **Model restriction:** This API can be used only in the stage model.
@@ -97,6 +105,8 @@ onStateChange?: ToolBarStateCallback
 ```
 
 Callback invoked when the toolbar state changes.
+
+**Type:** [ToolBarStateCallback](arkts-arkui-toolbarstatecallback-t.md)
 
 **Since:** 26.1.0
 

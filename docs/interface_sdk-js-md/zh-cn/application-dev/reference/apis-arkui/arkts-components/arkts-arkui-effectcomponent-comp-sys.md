@@ -61,6 +61,14 @@ EffectComponent(options?: EffectComponentOptions)
 ## 汇总
 
 <!--Del-->
+### 类（系统接口）
+
+| 名称 | 说明 |
+| --- | --- |
+| [EffectComponentAttribute](arkts-arkui-effectcomponent-comp-attribute.md#effectcomponentattribute系统接口) | 支持通用属性，目前仅支持对backgroundBlurStyle属性做绘制合并优化。 |
+<!--DelEnd-->
+
+<!--Del-->
 ### 接口（系统接口）
 
 | 名称 | 说明 |

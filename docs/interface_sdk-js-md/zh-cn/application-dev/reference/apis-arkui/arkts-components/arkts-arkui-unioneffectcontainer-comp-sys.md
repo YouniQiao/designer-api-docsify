@@ -29,6 +29,14 @@ UnionEffectContainer(options?: UnionEffectContainerOptions)
 ## 汇总
 
 <!--Del-->
+### 类（系统接口）
+
+| 名称 | 说明 |
+| --- | --- |
+| [UnionEffectContainerAttribute](arkts-arkui-unioneffectcontainer-comp-attribute.md#unioneffectcontainerattribute系统接口) | 支持通用属性，支持宽高设置。 |
+<!--DelEnd-->
+
+<!--Del-->
 ### 接口（系统接口）
 
 | 名称 | 说明 |

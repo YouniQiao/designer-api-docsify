@@ -37,3 +37,9 @@ Stepper(value?: { index?: number })
 | value | { index?: number } | 否 | Index of the **StepperItem** that is currently displayed.<br>Default value: **0**<br> Since API version 10, this parameter supports two-way binding through [$$](../../../ui/state-management/arkts-two-way-sync.md). |
 
 ## 汇总
+
+### 类
+
+| 名称 | 说明 |
+| --- | --- |
+| [StepperAttribute](arkts-arkui-stepper-comp-attribute.md) | 无 |

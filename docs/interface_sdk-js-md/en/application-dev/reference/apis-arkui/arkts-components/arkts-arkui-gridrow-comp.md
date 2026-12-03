@@ -36,6 +36,12 @@ Defines a grid row layout container. It can only be used with grid child compone
 
 ## Summary
 
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [GridRowAttribute](arkts-arkui-gridrow-comp-attribute.md#gridrowattribute) | The [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) are supported. |
+
 ### Interfaces
 
 | Name | Description |

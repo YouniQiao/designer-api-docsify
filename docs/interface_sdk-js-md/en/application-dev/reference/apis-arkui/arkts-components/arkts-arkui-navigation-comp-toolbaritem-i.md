@@ -20,6 +20,8 @@ action?: () => void
 
 Callback invoked when the menu item is selected.
 
+**Type:** () =&gt; void
+
 **Since:** 10
 
 **Model restriction:** This API can be used only in the stage model.

@@ -32,6 +32,7 @@ Creates a **Scroll** component.
 
 | Name | Description |
 | --- | --- |
+| [ScrollAttribute](arkts-arkui-scroll-comp-attribute.md#scrollattribute) | In addition to [universal attributes](arkts-arkui-common-comp.md) and [scrollable component common attributes](arkts-arkui-common-comp-scrollablecommonmethod-c.md), the following attributes are also supported. |
 | [Scroller](arkts-arkui-scroll-comp-scroller-c.md) | Defines a controller for scrollable container components. It can be bound to a container component to control its scrolling behavior. A single **Scroller** instance cannot control multiple container components simultaneously. Currently, it can be bound to the following components: **ArcList**, **ArcScrollBar**, **List**, **Scroll**, **ScrollBar**, **Grid**, and **WaterFlow**. |
 
 ### Interfaces

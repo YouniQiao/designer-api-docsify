@@ -1558,7 +1558,7 @@ letterSpacing: LengthMetrics | string
 > 
 > 推荐使用LengthMetrics，性能更好。
 
-**类型：** LengthMetrics &#124; string
+**类型：** [LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md) &#124; string
 
 **默认值：** 0vp
 

@@ -25,3 +25,9 @@ Defines the constructor of ContainerSpan.
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
 ## Summary
+
+### Classes
+
+| Name | Description |
+| --- | --- |
+| [ContainerSpanAttribute](arkts-arkui-containerspan-comp-attribute.md#containerspanattribute) | Only the following attributes are supported. |

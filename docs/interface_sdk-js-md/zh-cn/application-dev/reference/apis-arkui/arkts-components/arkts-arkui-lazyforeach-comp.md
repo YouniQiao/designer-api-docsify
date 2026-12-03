@@ -80,6 +80,7 @@ LazyForEach从提供的数据源中按需迭代数据，并在每次迭代过程
 
 | 名称 | 说明 |
 | --- | --- |
+| [LazyForEachAttribute](arkts-arkui-lazyforeach-comp-attribute.md) | 支持[拖拽排序](arkts-arkui-common-comp.md)属性。 |
 | [LazyForEachController](arkts-arkui-lazyforeach-comp-lazyforeachcontroller-c.md) | LazyForEach组件的控制器。通过[LazyForEachOptions](arkts-arkui-lazyforeach-comp-lazyforeachoptions-i.md)中的controller字段将控制器绑定到LazyForEach组件上，需要清理缓存时调用[clearCache](arkts-arkui-lazyforeach-comp-lazyforeachcontroller-c.md#clearcache)清理LazyForEach组件预加载的子组件。 |
 
 ### 接口

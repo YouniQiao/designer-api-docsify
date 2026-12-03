@@ -30,6 +30,8 @@ Callback for the suffix icon tap event. Pass in this callback when you need to b
 
 Default value: **undefined**, meaning no suffix icon event is set. When **undefined** or no value is passed, tapping the suffix icon triggers no custom response.
 
+**Type:** [VoidCallback](arkts-arkui-voidcallback-t.md)
+
 **Since:** 26.0.0
 
 **Model restriction:** This API can be used only in the stage model.

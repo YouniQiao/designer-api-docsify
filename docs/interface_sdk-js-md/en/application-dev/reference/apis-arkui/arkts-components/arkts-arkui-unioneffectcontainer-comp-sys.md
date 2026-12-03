@@ -29,6 +29,14 @@ Specify the construction options for the UnionEffectContainer to create the Unio
 ## Summary
 
 <!--Del-->
+### Classes(System API)
+
+| Name | Description |
+| --- | --- |
+| [UnionEffectContainerAttribute](arkts-arkui-unioneffectcontainer-comp-attribute.md#unioneffectcontainerattribute-system-api) | Universal attributes are supported. The width and height can be set. |
+<!--DelEnd-->
+
+<!--Del-->
 ### Interfaces(System API)
 
 | Name | Description |

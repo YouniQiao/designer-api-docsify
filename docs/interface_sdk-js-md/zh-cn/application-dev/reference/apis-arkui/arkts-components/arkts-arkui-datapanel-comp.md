@@ -42,6 +42,7 @@ DataPanel(options: DataPanelOptions)
 
 | 名称 | 说明 |
 | --- | --- |
+| [DataPanelAttribute](arkts-arkui-datapanel-comp-attribute.md) | 除支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)外，还支持以下属性： |
 | [LinearGradient](arkts-arkui-datapanel-comp-lineargradient-c.md) | 线性渐变颜色类。 |
 
 ### 接口
