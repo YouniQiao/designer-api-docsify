@@ -14,8 +14,6 @@ declare namespace promptAction
 
 **起始版本：** 9
 
-**模型约束：** 此接口可在Stage模型和FA模型下使用。
-
 <!--Device-unnamed-declare namespace promptAction--><!--Device-unnamed-declare namespace promptAction-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full

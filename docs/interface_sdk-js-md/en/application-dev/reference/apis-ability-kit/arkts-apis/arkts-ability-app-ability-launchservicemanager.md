@@ -4,8 +4,6 @@ This module provides the capability of managing LaunchService.
 
 **Since:** 26.1.0
 
-**Model restriction:** This API can be used only in the stage model.
-
 <!--Device-unnamed-declare namespace launchServiceManager--><!--Device-unnamed-declare namespace launchServiceManager-End-->
 
 **System capability:** SystemCapability.Ability.AbilityRuntime.Core

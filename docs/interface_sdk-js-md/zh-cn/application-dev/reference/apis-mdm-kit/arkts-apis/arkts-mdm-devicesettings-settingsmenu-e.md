@@ -370,7 +370,7 @@ MANAGE_DATA_USAGE = 38
 MEETIME_COMMUNICATIONS = 57
 ```
 
-畅联通信。
+畅连通信。
 
 **起始版本：** 26.1.0
 
@@ -1026,7 +1026,7 @@ WLAN 代理。
 WIFI_SWITCH = 45
 ```
 
-WLAN-WLAN。
+WLAN-Wi-Fi开关。
 
 **起始版本：** 26.1.0
 

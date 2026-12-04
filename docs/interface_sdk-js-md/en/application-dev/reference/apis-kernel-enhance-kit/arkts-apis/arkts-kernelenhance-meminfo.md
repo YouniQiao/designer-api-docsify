@@ -4,8 +4,6 @@ Query memory hardware information, including the memory capacity and frequency.
 
 **Since:** 26.1.0
 
-**Model restriction:** This API can be used only in the stage model.
-
 <!--Device-unnamed-declare namespace meminfo--><!--Device-unnamed-declare namespace meminfo-End-->
 
 **System capability:** SystemCapability.Kernel.Memory

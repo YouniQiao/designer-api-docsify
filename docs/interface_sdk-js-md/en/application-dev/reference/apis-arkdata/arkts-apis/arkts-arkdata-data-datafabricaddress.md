@@ -4,8 +4,6 @@ This module provides the capability of subscribing to and unsubscribing from add
 
 **Since:** 26.1.0
 
-**Model restriction:** This API can be used only in the stage model.
-
 <!--Device-unnamed-declare namespace dataFabricAddress--><!--Device-unnamed-declare namespace dataFabricAddress-End-->
 
 **System capability:** SystemCapability.DistributedDataManager.DataFabric.Address

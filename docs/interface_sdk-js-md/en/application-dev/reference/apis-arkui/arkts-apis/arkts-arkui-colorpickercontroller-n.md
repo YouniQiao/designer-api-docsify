@@ -13,8 +13,6 @@ This API supports both SDR and HDR color formats. The returned [brightness](arkt
 
 **Since:** 26.1.0
 
-**Model restriction:** This API can be used only in the stage model.
-
 <!--Device-unnamed-declare namespace colorPickerController--><!--Device-unnamed-declare namespace colorPickerController-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full

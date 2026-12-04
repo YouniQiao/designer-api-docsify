@@ -66,6 +66,10 @@ import { connection } from '@kit.NetworkKit';
 | [isDefaultNetMetered](arkts-network-connection-isdefaultnetmetered-f.md#isdefaultnetmetered-1) | 检查当前默认网络上的数据流量使用是否被计费（例如：WiFi网络不会被计费，蜂窝网络会被计费）。使用callback异步回调。 |
 | [isDefaultNetMetered](arkts-network-connection-isdefaultnetmetered-f.md#isdefaultnetmetered-2) | 检查当前默认网络上的数据流量使用是否被计费（例如：WiFi网络不会被计费，蜂窝网络会被计费）。使用Promise异步回调。 |
 | [isDefaultNetMeteredSync](arkts-network-connection-isdefaultnetmeteredsync-f.md#isdefaultnetmeteredsync-1) | 检查当前网络上的数据流量使用是否被计费（例如：WiFi网络不会被计费，蜂窝网络会被计费）。使用同步方式返回。 |
+| [offAppHttpProxy](arkts-network-connection-offapphttpproxy-f.md#offapphttpproxy-1) | 取消订阅当前应用的HTTP代理变化。 |
+| [offDefaultHttpProxy](arkts-network-connection-offdefaulthttpproxy-f.md#offdefaulthttpproxy-1) | 取消订阅当前应用的默认HTTP代理变化。 |
+| [onAppHttpProxy](arkts-network-connection-onapphttpproxy-f.md#onapphttpproxy-1) | 订阅当前应用的HTTP代理变化。 |
+| [onDefaultHttpProxy](arkts-network-connection-ondefaulthttpproxy-f.md#ondefaulthttpproxy-1) | 订阅当前默认HTTP代理的变化。应用级代理优先于全局代理，选择规则与[getDefaultHttpProxy](arkts-network-connection-getdefaulthttpproxy-f.md)一致。 |
 | [queryProbeResult](arkts-network-connection-queryproberesult-f.md#queryproberesult-1) | 查询网络探测结果。若出现异常（例如断网），导致发送请求失败，则接口会立即返回，不再进行后续探测。本接口使用Promise方式作为异步方法。 |
 | [queryTraceRoute](arkts-network-connection-querytraceroute-f.md#querytraceroute-1) | 查询网络路由跟踪信息，使用Promise方式作为异步方法。 |
 | [refreshGlobalHttpProxy](arkts-network-connection-refreshglobalhttpproxy-f.md#refreshglobalhttpproxy-1) | 通知系统重新认证全局代理。 |

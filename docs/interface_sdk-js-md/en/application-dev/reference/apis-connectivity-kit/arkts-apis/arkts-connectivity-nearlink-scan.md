@@ -4,8 +4,6 @@ This module provides functions related to star flash scanning, including initiat
 
 **Since:** 26.0.0
 
-**Model restriction:** This API can be used only in the stage model.
-
 <!--Device-unnamed-declare namespace scan--><!--Device-unnamed-declare namespace scan-End-->
 
 **System capability:** SystemCapability.Communication.NearLink.Base

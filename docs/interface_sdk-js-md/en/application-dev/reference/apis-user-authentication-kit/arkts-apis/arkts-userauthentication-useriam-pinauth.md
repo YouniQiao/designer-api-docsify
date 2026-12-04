@@ -4,8 +4,6 @@ The **pinAuth** module is part of the OpenHarmony User Identity and Access Manag
 
 **Since:** 26.1.0
 
-**Model restriction:** This API can be used only in the stage model.
-
 <!--Device-unnamed-declare namespace pinAuth--><!--Device-unnamed-declare namespace pinAuth-End-->
 
 **System capability:** SystemCapability.UserIAM.UserAuth.Core

@@ -4,8 +4,6 @@ Provides model management capabilities for system applications, such as managing
 
 **Since:** 26.1.0
 
-**Model restriction:** This API can be used only in the stage model.
-
 <!--Device-unnamed-declare namespace modelManager--><!--Device-unnamed-declare namespace modelManager-End-->
 
 **System capability:** SystemCapability.DistributedDataManager.ModelManager

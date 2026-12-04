@@ -12,7 +12,7 @@ import { serialManager } from '@kit.BasicServicesKit';
 function writeSync(portId: number, buffer: Uint8Array, timeout?: number): number
 ```
 
-向串口设备同步写数据，使用前需先调用[open](arkts-basicservices-serialmanager-open-f.md)打开串口设备。每次写入数据长度不超过4KB，数据过大会导致数据丢失，长数据建议分包写入。适用于需要阻塞式等待写入完成、发送重要指令、或对写入顺序有严格要求的场景。
+向串口设备同步写数据，等待目标端口缓冲区可写后写入数据，使用前需先调用[open](arkts-basicservices-serialmanager-open-f.md)打开串口设备。每次写入数据长度不超过4KB，数据过大会导致数据丢失，长数据建议分包写入。会阻塞主线程直到缓冲区可写或超时。适用于需要阻塞式等待写入完成、发送重要指令、或对写入顺序有严格要求的场景。
 
 **前置条件：**  
 - 需要先调用[getPortList](arkts-basicservices-serialmanager-getportlist-f.md)获取端口号  
@@ -31,7 +31,7 @@ function writeSync(portId: number, buffer: Uint8Array, timeout?: number): number
 | --- | --- | --- | --- |
 | portId | number | 是 | 端口号，来自[getPortList](arkts-basicservices-serialmanager-getportlist-f.md)返回的[SerialPort](arkts-basicservices-serialmanager-serialport-i.md)对象，必须使用getPortList返回的有效端口号，传入无效值时抛出错误码31400003异常。 |
 | buffer | Uint8Array | 是 | 写入数据的缓冲区，包含要发送到串口设备的二进制数据。每次写入的数据长度不超过4KB，超过会导致数据丢失，长数据建议分包写入。 |
-| timeout | number | 否 | 超时时间（单位：毫秒）。API在写入数据时等待缓冲区可写，在指定时间后返回。默认值0或不传参时，表示不等待直接返回。传入负数时抛出参数错误异常。具体值需根据设备响应速度和数据量合理设置。 |
+| timeout | number | 否 | 超时时间（单位：毫秒）。API等待目标端口缓冲区可写，等待指定时间内若缓冲区可写，则返回成功，否则失败。默认值为0或不传参时不等待，直接根据缓冲区是否可写返回成功或失败。传入负数时抛出参数错误异常。具体值需根据设备响应速度和数据量合理设置。 |
 
 **返回值：**
 

@@ -16,6 +16,12 @@ import { sharing } from '@kit.NetworkKit';
 
 ## 汇总
 
+### 函数
+
+| 名称 | 说明 |
+| --- | --- |
+| [getSharingAddress](arkts-network-sharing-getsharingaddress-f.md#getsharingaddress-1) | 获取指定网络共享类型的共享IP地址。使用Promise异步回调。 |
+
 <!--Del-->
 ### 函数（系统接口）
 
@@ -61,7 +67,14 @@ import { sharing } from '@kit.NetworkKit';
 
 | 名称 | 说明 |
 | --- | --- |
+| [NetAddress](arkts-network-sharing-netaddress-t.md) | 定义网络地址。 |
 | [NetHandle](arkts-network-sharing-nethandle-t.md) | 数据网络的句柄。在调用NetHandle的方法之前，需要先获取NetHandle对象。 |
+
+### 枚举
+
+| 名称 | 说明 |
+| --- | --- |
+| [SharingIfaceType](arkts-network-sharing-sharingifacetype-e.md) | 网络共享类型。 |
 
 <!--Del-->
 ### 枚举（系统接口）
@@ -69,5 +82,4 @@ import { sharing } from '@kit.NetworkKit';
 | 名称 | 说明 |
 | --- | --- |
 | [SharingIfaceState](arkts-network-sharing-sharingifacestate-e-sys.md) | 网络共享状态。 |
-| [SharingIfaceType](arkts-network-sharing-sharingifacetype-e-sys.md) | 网络共享类型。 |
 <!--DelEnd-->

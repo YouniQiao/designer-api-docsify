@@ -14,8 +14,6 @@ When processing data, UDMF does not parse the content of user data, and the stor
 
 **Since:** 10
 
-**Model restriction:** This API can be used only in the stage model.
-
 <!--Device-unnamed-declare namespace unifiedDataChannel--><!--Device-unnamed-declare namespace unifiedDataChannel-End-->
 
 **System capability:** SystemCapability.DistributedDataManager.UDMF.Core

@@ -18,6 +18,26 @@ Describes the parameters used for creating a child window.
 import { window } from '@kit.ArkUI';
 ```
 
+## bindDock
+
+```TypeScript
+bindDock?: boolean
+```
+
+Whether bind the dock icon and the hover thumbnail preview. If true, the current window will display its icon and hover thumbnail preview on the dock.
+
+**Type:** boolean
+
+**Default:** false
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-SubWindowOptions-bindDock?: boolean--><!--Device-SubWindowOptions-bindDock?: boolean-End-->
+
+**System capability:** SystemCapability.Window.SessionManager
+
 ## decorEnabled
 
 ```TypeScript

@@ -10,8 +10,6 @@
 
 **起始版本：** 11
 
-**模型约束：** 此接口仅可在Stage模型下使用。
-
 <!--Device-unnamed-declare namespace insightIntentDriver--><!--Device-unnamed-declare namespace insightIntentDriver-End-->
 
 **系统能力：** SystemCapability.Ability.AbilityRuntime.Core

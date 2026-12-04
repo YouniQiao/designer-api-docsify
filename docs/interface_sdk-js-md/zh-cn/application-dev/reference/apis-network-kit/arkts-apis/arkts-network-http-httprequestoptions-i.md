@@ -221,6 +221,34 @@ dnsServers?: Array<string>
 
 **系统能力：** SystemCapability.Communication.NetStack
 
+## enableCertRevocationCheck
+
+```TypeScript
+enableCertRevocationCheck?: boolean
+```
+
+是否启用证书吊销状态校验。默认值为false。
+
+设置为false时不校验证书吊销状态。
+
+设置为true时，在TLS握手阶段通过证书吊销列表（Certificate Revocation List, CRL）或在线证书状态协议（Online Certificate Status Protocol, OCSP）校验证书是否被吊销；
+
+若证书已被吊销或无法获取OCSP/CRL导致吊销状态无法确定，则中断本次请求并返回错误码2300060。
+
+启用后会强制新建连接并禁用TLS会话复用，可能增加请求延迟。
+
+命中缓存、remoteValidation设置为'skip'或通过validationCallback接管证书校验时，该字段不生效。
+
+**类型：** boolean
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-HttpRequestOptions-enableCertRevocationCheck?: boolean--><!--Device-HttpRequestOptions-enableCertRevocationCheck?: boolean-End-->
+
+**系统能力：** SystemCapability.Communication.NetStack
+
 ## enablePartialChain
 
 ```TypeScript

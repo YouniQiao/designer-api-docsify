@@ -9,8 +9,6 @@ The initialization process during app startup can be performed in advance as qui
 
 **Since:** 24
 
-**Model restriction:** This API can be used only in the stage model.
-
 <!--Device-unnamed-declare namespace hyperSnapManager--><!--Device-unnamed-declare namespace hyperSnapManager-End-->
 
 **System capability:** SystemCapability.Ability.AbilityRuntime.Core

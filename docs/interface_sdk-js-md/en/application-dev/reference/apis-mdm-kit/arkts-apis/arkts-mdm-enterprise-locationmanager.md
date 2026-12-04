@@ -11,8 +11,6 @@ The **locationManager** module provides location service management capabilities
 
 **Since:** 12
 
-**Model restriction:** This API can be used only in the stage model.
-
 <!--Device-unnamed-declare namespace locationManager--><!--Device-unnamed-declare namespace locationManager-End-->
 
 **System capability:** SystemCapability.Customization.EnterpriseDeviceManager

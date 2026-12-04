@@ -18,6 +18,26 @@ interface SubWindowOptions
 import { window } from '@kit.ArkUI';
 ```
 
+## bindDock
+
+```TypeScript
+bindDock?: boolean
+```
+
+是否绑定Dock栏图标及悬停缩略图预览。若为true，当前窗口将在Dock栏上显示其图标及悬停缩略图预览。
+
+**类型：** boolean
+
+**默认值：** false
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-SubWindowOptions-bindDock?: boolean--><!--Device-SubWindowOptions-bindDock?: boolean-End-->
+
+**系统能力：** SystemCapability.Window.SessionManager
+
 ## decorEnabled
 
 ```TypeScript

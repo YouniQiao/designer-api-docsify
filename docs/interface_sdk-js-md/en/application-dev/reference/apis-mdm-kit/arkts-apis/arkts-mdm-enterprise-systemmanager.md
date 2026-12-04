@@ -9,8 +9,6 @@ This module provides system management capabilities, including NTP time server s
 
 **Since:** 12
 
-**Model restriction:** This API can be used only in the stage model.
-
 <!--Device-unnamed-declare namespace systemManager--><!--Device-unnamed-declare namespace systemManager-End-->
 
 **System capability:** SystemCapability.Customization.EnterpriseDeviceManager

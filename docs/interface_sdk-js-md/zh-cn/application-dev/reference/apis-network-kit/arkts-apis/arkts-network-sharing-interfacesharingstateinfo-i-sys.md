@@ -64,7 +64,7 @@ type: SharingIfaceType
 
 网络共享类型。
 
-**类型：** [SharingIfaceType](arkts-network-sharing-sharingifacetype-e-sys.md)
+**类型：** [SharingIfaceType](arkts-network-sharing-sharingifacetype-e.md)
 
 **起始版本：** 11
 

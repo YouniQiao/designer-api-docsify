@@ -13,8 +13,6 @@ time through callbacks. This helps the phone app respond to connection exception
 
 **Since:** 20
 
-**Model restriction:** This API can be used only in the stage model.
-
 <!--Device-unnamed-declare namespace proxyChannelManager--><!--Device-unnamed-declare namespace proxyChannelManager-End-->
 
 **System capability:** SystemCapability.DistributedSched.AppCollaboration

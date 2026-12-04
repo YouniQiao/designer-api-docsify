@@ -4,8 +4,6 @@
 
 **起始版本：** 23
 
-**模型约束：** 此接口仅可在Stage模型下使用。
-
 <!--Device-unnamed-declare namespace imageGeneration--><!--Device-unnamed-declare namespace imageGeneration-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full

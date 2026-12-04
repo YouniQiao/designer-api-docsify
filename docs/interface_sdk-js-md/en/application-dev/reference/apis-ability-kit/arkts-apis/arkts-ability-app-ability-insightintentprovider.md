@@ -4,8 +4,6 @@ This module provides management capabilities for intent providers, such as proac
 
 **Since:** 23
 
-**Model restriction:** This API can be used only in the stage model.
-
 <!--Device-unnamed-declare namespace insightIntentProvider--><!--Device-unnamed-declare namespace insightIntentProvider-End-->
 
 **System capability:** SystemCapability.Ability.AbilityRuntime.Core

@@ -4,8 +4,6 @@ dialogSession模块用于支持系统应用弹框功能。
 
 **起始版本：** 11
 
-**模型约束：** 此接口仅可在Stage模型下使用。
-
 <!--Device-unnamed-declare namespace dialogSession--><!--Device-unnamed-declare namespace dialogSession-End-->
 
 **系统能力：** SystemCapability.Ability.AbilityRuntime.Core

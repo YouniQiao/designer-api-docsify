@@ -9,8 +9,6 @@ This module provides enterprise device security management capabilities, includi
 
 **Since:** 12
 
-**Model restriction:** This API can be used only in the stage model.
-
 <!--Device-unnamed-declare namespace securityManager--><!--Device-unnamed-declare namespace securityManager-End-->
 
 **System capability:** SystemCapability.Customization.EnterpriseDeviceManager

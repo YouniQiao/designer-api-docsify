@@ -52,6 +52,10 @@
   - [hasDefaultNetSync](arkts-network-connection-hasdefaultnetsync-f.md)
   - [isDefaultNetMetered](arkts-network-connection-isdefaultnetmetered-f.md)
   - [isDefaultNetMeteredSync](arkts-network-connection-isdefaultnetmeteredsync-f.md)
+  - [offAppHttpProxy](arkts-network-connection-offapphttpproxy-f.md)
+  - [offDefaultHttpProxy](arkts-network-connection-offdefaulthttpproxy-f.md)
+  - [onAppHttpProxy](arkts-network-connection-onapphttpproxy-f.md)
+  - [onDefaultHttpProxy](arkts-network-connection-ondefaulthttpproxy-f.md)
   - [queryProbeResult](arkts-network-connection-queryproberesult-f.md)
   - [queryTraceRoute](arkts-network-connection-querytraceroute-f.md)
   - [refreshGlobalHttpProxy](arkts-network-connection-refreshglobalhttpproxy-f.md)
@@ -328,6 +332,7 @@
 - [@ohos.net.sharing（网络共享管理）](arkts-network-net-sharing.md)
   <!--Del-->
   - [getSharableRegexes（系统接口）](arkts-network-sharing-getsharableregexes-f-sys.md)<!--DelEnd-->
+  - [getSharingAddress](arkts-network-sharing-getsharingaddress-f.md)
   <!--Del-->
   - [getSharingIfaces（系统接口）](arkts-network-sharing-getsharingifaces-f-sys.md)<!--DelEnd-->
   <!--Del-->
@@ -352,11 +357,11 @@
   - [stopSharing（系统接口）](arkts-network-sharing-stopsharing-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [InterfaceSharingStateInfo（系统接口）](arkts-network-sharing-interfacesharingstateinfo-i-sys.md)<!--DelEnd-->
+  - [NetAddress](arkts-network-sharing-netaddress-t.md)
   - [NetHandle](arkts-network-sharing-nethandle-t.md)
   <!--Del-->
   - [SharingIfaceState（系统接口）](arkts-network-sharing-sharingifacestate-e-sys.md)<!--DelEnd-->
-  <!--Del-->
-  - [SharingIfaceType（系统接口）](arkts-network-sharing-sharingifacetype-e-sys.md)<!--DelEnd-->
+  - [SharingIfaceType](arkts-network-sharing-sharingifacetype-e.md)
 - [@ohos.net.socket（Socket连接）](arkts-network-net-socket.md)
   - [constructLocalSocketInstance](arkts-network-socket-constructlocalsocketinstance-f.md)
   - [constructLocalSocketServerInstance](arkts-network-socket-constructlocalsocketserverinstance-f.md)

@@ -64,7 +64,7 @@ type: SharingIfaceType
 
 Enumerates the network sharing types of an NIC.
 
-**Type:** [SharingIfaceType](arkts-network-sharing-sharingifacetype-e-sys.md)
+**Type:** [SharingIfaceType](arkts-network-sharing-sharingifacetype-e.md)
 
 **Since:** 11
 

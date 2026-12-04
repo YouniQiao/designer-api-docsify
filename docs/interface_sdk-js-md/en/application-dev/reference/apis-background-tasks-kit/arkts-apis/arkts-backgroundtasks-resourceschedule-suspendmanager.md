@@ -8,8 +8,6 @@ Manages the freeze state of background applications. The **suspendManager** modu
 
 **Since:** 26.1.0
 
-**Model restriction:** This API can be used only in the stage model.
-
 <!--Device-unnamed-declare namespace suspendManager--><!--Device-unnamed-declare namespace suspendManager-End-->
 
 **System capability:** SystemCapability.Resourceschedule.BackgroundProcessManager

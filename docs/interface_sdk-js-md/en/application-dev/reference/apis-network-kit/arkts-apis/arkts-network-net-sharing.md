@@ -16,6 +16,12 @@ import { sharing } from '@kit.NetworkKit';
 
 ## Summary
 
+### Functions
+
+| Name | Description |
+| --- | --- |
+| [getSharingAddress](arkts-network-sharing-getsharingaddress-f.md#getsharingaddress-1) | Obtains the shared IP address of a specified network sharing type. Use Promise asynchronous callback. |
+
 <!--Del-->
 ### Functions(System API)
 
@@ -61,7 +67,14 @@ import { sharing } from '@kit.NetworkKit';
 
 | Name | Description |
 | --- | --- |
+| [NetAddress](arkts-network-sharing-netaddress-t.md) | Defines a network address. |
 | [NetHandle](arkts-network-sharing-nethandle-t.md) | Defines the handle of the data network. Before calling the **NetHandle** function, call the **getNetHandle** function to obtain a **NetHandle** object. |
+
+### Enums
+
+| Name | Description |
+| --- | --- |
+| [SharingIfaceType](arkts-network-sharing-sharingifacetype-e.md) | Enumerates the network sharing types of an NIC. |
 
 <!--Del-->
 ### Enums(System API)
@@ -69,5 +82,4 @@ import { sharing } from '@kit.NetworkKit';
 | Name | Description |
 | --- | --- |
 | [SharingIfaceState](arkts-network-sharing-sharingifacestate-e-sys.md) | Enumerates the network sharing states of an NIC. |
-| [SharingIfaceType](arkts-network-sharing-sharingifacetype-e-sys.md) | Enumerates the network sharing types of an NIC. |
 <!--DelEnd-->

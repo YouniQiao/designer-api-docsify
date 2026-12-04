@@ -8,8 +8,6 @@ This module provides APIs for system materials. Different system materials corre
 
 **Since:** 26.0.0
 
-**Model restriction:** This API can be used only in the stage model.
-
 <!--Device-unnamed-declare namespace uiMaterial--><!--Device-unnamed-declare namespace uiMaterial-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full

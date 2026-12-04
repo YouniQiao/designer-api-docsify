@@ -10,8 +10,6 @@ These interfaces are internal implementation details and are exposed as system A
 
 **Since:** 24
 
-**Model restriction:** This API can be used only in the stage model.
-
 <!--Device-unnamed-declare namespace jsLeakWatcherNative--><!--Device-unnamed-declare namespace jsLeakWatcherNative-End-->
 
 **System capability:** SystemCapability.HiviewDFX.HiChecker
