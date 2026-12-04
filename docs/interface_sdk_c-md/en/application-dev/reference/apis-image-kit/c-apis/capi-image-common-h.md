@@ -89,6 +89,9 @@ Enumerates the return values that may be used by the interface.
 | IMAGE_INIT_FAILED = 7600304 | &nbsp;Initialization failed<br>**Since**: 22<br><!--Device-IMAGE_INIT_FAILED = 7600304--><!--Device-IMAGE_INIT_FAILED = 7600304-End--> |
 | IMAGE_CREATE_PIXELMAP_FAILED = 7600305 | &nbsp;Create PixelMap failed<br>**Since**: 22<br><!--Device-IMAGE_CREATE_PIXELMAP_FAILED = 7600305--><!--Device-IMAGE_CREATE_PIXELMAP_FAILED = 7600305-End--> |
 | IMAGE_DATA_CONVERSION_FAILED = 7600306 | &nbsp;Data conversion failed.<br>**Since**: 26.0.0<br><!--Device-IMAGE_DATA_CONVERSION_FAILED = 7600306--><!--Device-IMAGE_DATA_CONVERSION_FAILED = 7600306-End--> |
+| IMAGE_PURGEABLE_PIN_FAILED = 7600307 | Pin operation failed on PixelMap's recyclable memory.<br>**Since**: 26.1.0<br><!--Device-IMAGE_PURGEABLE_PIN_FAILED = 7600307--><!--Device-IMAGE_PURGEABLE_PIN_FAILED = 7600307-End--> |
+| IMAGE_PURGEABLE_UNPIN_FAILED = 7600308 | Unpin operation failed on PixelMap's reclaimable memory.<br>**Since**: 26.1.0<br><!--Device-IMAGE_PURGEABLE_UNPIN_FAILED = 7600308--><!--Device-IMAGE_PURGEABLE_UNPIN_FAILED = 7600308-End--> |
+| IMAGE_PURGEABLE_QUERY_FAILED = 7600309 | Failed to query the recoverable memory association status of the PixelMap.<br>**Since**: 26.1.0<br><!--Device-IMAGE_PURGEABLE_QUERY_FAILED = 7600309--><!--Device-IMAGE_PURGEABLE_QUERY_FAILED = 7600309-End--> |
 | IMAGE_ALLOCATOR_MODE_UNSUPPORTED = 7600501 | &nbsp;unsupported allocator mode, e.g., use share memory to create a HDR image as only DMA supported hdr metadata.<br>**Since**: 20<br><!--Device-IMAGE_ALLOCATOR_MODE_UNSUPPORTED = 7600501--><!--Device-IMAGE_ALLOCATOR_MODE_UNSUPPORTED = 7600501-End--> |
 | IMAGE_UNKNOWN_ERROR = 7600901 | unknown error<br><!--Device-IMAGE_UNKNOWN_ERROR = 7600901--><!--Device-IMAGE_UNKNOWN_ERROR = 7600901-End--> |
 | IMAGE_BAD_SOURCE = 7700101 | decode data source exception<br><!--Device-IMAGE_BAD_SOURCE = 7700101--><!--Device-IMAGE_BAD_SOURCE = 7700101-End--> |

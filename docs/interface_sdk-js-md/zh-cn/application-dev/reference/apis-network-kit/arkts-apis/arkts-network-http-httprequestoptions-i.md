@@ -390,6 +390,48 @@ inactivityMs?: number
 
 **系统能力：** SystemCapability.Communication.NetStack
 
+## lowSpeedLimit
+
+```TypeScript
+lowSpeedLimit?: number
+```
+
+低速阈值。单位为字节/秒（byte/s），默认不设置该字段，此时不启用低速检测。需与lowSpeedTime同时设置为大于0的整数才生效。在一次HTTP传输中，若传输速率持续低于该值且持续时间超过lowSpeedTime，则中断本次请求，并返回2300028（Operation timeout）错误码。
+
+该检测使用整段传输的平均速率（上传与下载合并计算），不按方向独立判定；平均速率恢复到阈值以上后，低速计时重置。该超时与readTimeout相互独立，任一条件满足时即触发超时。
+
+取值范围：[1, 2147483647]。
+
+**类型：** number
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-HttpRequestOptions-lowSpeedLimit?: int--><!--Device-HttpRequestOptions-lowSpeedLimit?: int-End-->
+
+**系统能力：** SystemCapability.Communication.NetStack
+
+## lowSpeedTime
+
+```TypeScript
+lowSpeedTime?: number
+```
+
+低速持续时间阈值。单位为毫秒（ms），默认不设置该字段，此时不启用低速检测。需与lowSpeedLimit同时设置为大于0的整数才生效。底层按秒向上取整，例如1~1000ms按1秒处理，1001~2000ms按2秒处理，依此类推。传输速率持续低于lowSpeedLimit且持续时间超过该值后，中断本次请求，并返回2300028（Operation timeout）错误码。该超时与readTimeout相互独立，任一条件满足时即触发超时。
+
+取值范围：[1, 2147483647]。
+
+**类型：** number
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-HttpRequestOptions-lowSpeedTime?: int--><!--Device-HttpRequestOptions-lowSpeedTime?: int-End-->
+
+**系统能力：** SystemCapability.Communication.NetStack
+
 ## maxLimit
 
 ```TypeScript

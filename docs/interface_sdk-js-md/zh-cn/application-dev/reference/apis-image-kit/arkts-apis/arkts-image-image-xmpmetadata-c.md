@@ -18,6 +18,28 @@ XMPMetadata instance.
 import { image } from '@kit.ImageKit';
 ```
 
+## createInstance
+
+```TypeScript
+static createInstance(): XMPMetadata
+```
+
+创建一个空的[XMPMetadata](arkts-image-image-xmpmetadata-c.md)实例。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-XMPMetadata-static createInstance(): XMPMetadata--><!--Device-XMPMetadata-static createInstance(): XMPMetadata-End-->
+
+**系统能力：** SystemCapability.Multimedia.Image.Core
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| [XMPMetadata](arkts-image-image-xmpmetadata-c.md) | 返回XMPMetadata的实例。 |
+
 ## enumerateTags
 
 ```TypeScript

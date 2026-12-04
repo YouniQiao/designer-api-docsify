@@ -46,7 +46,7 @@ abilityName: string
 cancellable?: boolean
 ```
 
-声明意图的可取消能力。设置为**true**时，意图纳入系统取消链路：该意图的执行可被调用方（通过[CancellationSignal](arkts-ability-insightintentdriver-cancellationsignal-c-sys.md)）和系统（超时、资源约束）取消，且子类带[InsightIntentExecutionContext](arkts-ability-app-ability-insightintentexecutor-insightintentexecutioncontext-c.md)参数的[onExecute](arkts-ability-app-ability-insightintententryexecutor-insightintententryexecutor-c.md#onexecute)重载在每次执行时收到上下文。不设置（默认**false**）时，该意图的执行不可被取消，直接调用无参onExecute入口。
+声明当前意图是否支持取消执行，默认值为false。设置为**true**时，意图接入系统取消机制，支持由调用方（通过CancellationSignal）或系统（如超时、资源受限）触发取消。框架在每次执行时，会调用子类带InsightIntentExecutionContext参数的onExecute重载方法并传入上下文实例。未设置或设置为**false**时，意图不支持取消，框架直接调用无参的onExecute入口方法。默认值：false。
 
 **类型：** boolean
 

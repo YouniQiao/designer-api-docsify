@@ -43,7 +43,7 @@ import { insightIntentDriver } from '@kit.AbilityKit';
 
 | Name | Description |
 | --- | --- |
-| [CancellationSignal](arkts-ability-insightintentdriver-cancellationsignal-c-sys.md) | Cancellation signal used to cancel an in-flight intent execution. After creating an instance, the caller passes it through [ExecuteParam.cancellationSignal](arkts-ability-insightintentdriver-executeparam-i-sys.md#cancellationsignal) to [execute](arkts-ability-insightintentdriver-execute-f-sys.md), and can call cancel() afterwards to cancel the execution. The cancellation chain is established only when the intent declares the cancellable capability (the **cancellable** field of the intent definition): passing this signal for an intent that does not declare the capability is rejected with 401 at submission. |
+| [CancellationSignal](arkts-ability-insightintentdriver-cancellationsignal-c-sys.md) | Cancellation signal used to proactively cancel an intent execution in progress. After creating an instance, the caller passes it through [ExecuteParam.cancellationSignal](arkts-ability-insightintentdriver-executeparam-i-sys.md#cancellationsignal) to insightIntentDriver.execute, and can call cancel() afterwards to cancel that execution. cancel() is idempotent (only the first call takes effect), returns void, and does not throw. If the bound execution does not exist or has already ended, cancel() is a silent no-op; the final result is always converged through the Promise returned by execute() (after cancellation converges, the Promise is rejected with error code 16000139). |
 <!--DelEnd-->
 
 <!--Del-->

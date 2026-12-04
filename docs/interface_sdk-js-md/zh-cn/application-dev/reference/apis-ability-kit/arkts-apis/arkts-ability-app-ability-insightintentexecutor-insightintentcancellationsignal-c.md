@@ -4,11 +4,7 @@
 declare class InsightIntentCancellationSignal
 ```
 
-系统在实现方进程重建的取消信号代理，传入[InsightIntentExecutor](arkts-ability-app-ability-insightintentexecutor-insightintentexecutor-c.md)的执行接口（onExecuteXXX）。仅对声明了可取消能力的意图可用；在该能力的执行中，其cancellationSignal成员反映本次执行的取消状态——无论取消源自调用方（经[insightIntentDriver.execute](arkts-ability-insightintentdriver-execute-f-sys.md)并经[ExecuteParam.cancellationSignal](arkts-ability-insightintentdriver-executeparam-i-sys.md#cancellationsignal)传入的[CancellationSignal](arkts-ability-insightintentdriver-cancellationsignal-c-sys.md)）还是源自系统（超时、资源约束）。实现方在执行接口内就地注册取消监听器：闭包捕获本次执行的业务上下文，无需在执行器实例上按执行维度建表。
-
-- 若取消先于setOnCancelListener注册到达，则注册时立即补调监听器（早到的取消不丢失）。  
-- 监听器在本次执行期间保持注册状态；执行收敛时由框架注销。  
-- 监听器返回void。若清理需异步完成，在监听器内启动清理任务并经[insightIntentProvider.sendExecuteResult](arkts-ability-insightintentprovider-sendexecuteresult-f.md)回传结果（受系统宽限期约束）。
+系统在实现方进程中重建的取消信号代理，通过[InsightIntentExecutor](arkts-ability-app-ability-insightintentexecutor-insightintentexecutor-c.md)的执行接口传入。仅对声明了可取消能力（**cancellable**为true）的意图生效，其signal实时反映本次执行的取消状态。实现方只需在执行接口内就地注册取消监听器，直接通过闭包捕获本次执行的业务上下文，无需在执行器实例上按执行维度自行维护映射表。若取消通知先于setOnCancelListener注册到达，框架会在注册时立刻补调一次监听器。监听器在本次执行期间保持注册状态，待执行结束收敛时由框架自动注销。监听器返回void；若资源清理需要异步完成，请在监听器内部启动异步清理任务，并在完成后通过[insightIntentProvider.sendExecuteResult](arkts-ability-insightintentprovider-sendexecuteresult-f.md)回传执行结果（需在系统宽限期内完成）。
 
 **起始版本：** 26.1.0
 
@@ -52,7 +48,7 @@ isCancelled(): boolean
 setOnCancelListener(listener: insightIntent.CancelListenerCallback): void
 ```
 
-为本次执行注册取消监听器。应在onExecuteXXX执行接口内注册：闭包捕获本次执行的业务上下文（订单ID、任务句柄等）。
+为本次执行注册取消监听器。应在执行接口内注册；闭包捕获本次执行的业务上下文（订单ID、任务句柄等）；
 
 若取消先于本调用到达，则注册时立即补调监听器。监听器在执行收敛前保持注册状态。
 

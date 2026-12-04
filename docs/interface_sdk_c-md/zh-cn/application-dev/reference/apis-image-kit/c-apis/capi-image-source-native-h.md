@@ -30,6 +30,7 @@
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
 | [IMAGE_DYNAMIC_RANGE](#image_dynamic_range) | IMAGE_DYNAMIC_RANGE | 解码指定期望动态范围。 |
+| [OH_ImageSource_PurgeableMode](#oh_imagesource_purgeablemode) | OH_ImageSource_PurgeableMode | 解码创建PixelMap对象时请求的可回收内存模式。 |
 | [IMAGE_ALLOCATOR_TYPE](#image_allocator_type) | IMAGE_ALLOCATOR_TYPE | 用于分配PixelMap内存的分配器类型。 |
 | [Image_CropAndScaleStrategy](#image_cropandscalestrategy) | Image_CropAndScaleStrategy | 在同时指定desiredSize和desiredRegion时执行裁剪和缩放的策略。 <br>如果在配置解码选项[OH_DecodingOptions](capi-image-nativemodule-oh-decodingoptions.md)时，未填入参数Image_CropAndScaleStrategy，并且同时设置了desiredRegion和desiredSize， 由于系统对于不同图片格式采用的解码算法不同，最终解码效果将略有差异。 <br>例如原始图片大小200x200，传入desiredSize:{width: 150, height: 150}，desiredRegion:{x: 0, y: 0, width: 100, height: 100}， 即预期解码原图左上角1/4区域，最终将pixelMap大小缩放至150x150返回。 <br>对于jpeg、webp图片（部分dng图片解码时会优先解码图片中的jpeg预览图，在此场景下也会被视为jpeg图片格式）会先进行下采样，例如按照7/8下采样，再基于175x175的图片大小进行区域裁剪， 因此最终的区域内容稍大于原图的左上角1/4区域。 <br>对于svg图片，由于是矢量图，可以任意缩放不损失清晰度，在解码时会根据desiredSize与原图Size的比例选择缩放比例，再基于缩放后的图片大小进行区域裁剪，因此最终返回的解码区域会有所差异。 <br>针对该场景，建议在解码选项同时设置了desiredRegion与desiredSize时，参数Image_CropAndScaleStrategy应传入CROP_FIRST参数保证效果一致。 |
 
@@ -59,6 +60,8 @@
 | [Image_ErrorCode OH_DecodingOptions_GetCropAndScaleStrategy(OH_DecodingOptions *options, int32_t *cropAndScaleStrategy)](#oh_decodingoptions_getcropandscalestrategy) | 获取解码选项的裁剪和缩放策略。 |
 | [Image_ErrorCode OH_DecodingOptions_SetCropAndScaleStrategy(OH_DecodingOptions *options, int32_t cropAndScaleStrategy)](#oh_decodingoptions_setcropandscalestrategy) | 设置解码选项的裁剪和缩放策略。 |
 | [Image_ErrorCode OH_DecodingOptions_SetDesiredColorSpace(OH_DecodingOptions *options, int32_t colorSpace)](#oh_decodingoptions_setdesiredcolorspace) | 设置解码期望得到的色彩空间。 |
+| [Image_ErrorCode OH_DecodingOptions_GetPurgeableMode(OH_DecodingOptions *options, OH_ImageSource_PurgeableMode *mode)](#oh_decodingoptions_getpurgeablemode) | 获取解码创建PixelMap时请求的可回收内存模式。 |
+| [Image_ErrorCode OH_DecodingOptions_SetPurgeableMode(OH_DecodingOptions *options, OH_ImageSource_PurgeableMode mode)](#oh_decodingoptions_setpurgeablemode) | 设置解码创建PixelMap时请求的可回收内存模式。 |
 | [Image_ErrorCode OH_DecodingOptions_GetDesiredColorSpace(OH_DecodingOptions *options, int32_t *colorSpace)](#oh_decodingoptions_getdesiredcolorspace) | 获取解码参数中设置的色彩空间。 |
 | [Image_ErrorCode OH_DecodingOptions_SetCropRegion(OH_DecodingOptions *options, Image_Region *cropRegion)](#oh_decodingoptions_setcropregion) | 设置解码参数中的裁剪区域。 |
 | [Image_ErrorCode OH_DecodingOptions_GetCropRegion(OH_DecodingOptions *options, Image_Region *cropRegion)](#oh_decodingoptions_getcropregion) | 获取解码参数中的裁剪区域。 |
@@ -127,6 +130,27 @@ enum IMAGE_DYNAMIC_RANGE
 | IMAGE_DYNAMIC_RANGE_AUTO = 0 | 根据图片自适应处理。<br><!--Device-IMAGE_DYNAMIC_RANGE_AUTO = 0--><!--Device-IMAGE_DYNAMIC_RANGE_AUTO = 0-End--> |
 | IMAGE_DYNAMIC_RANGE_SDR = 1 | 标准动态范围。<br><!--Device-IMAGE_DYNAMIC_RANGE_SDR = 1--><!--Device-IMAGE_DYNAMIC_RANGE_SDR = 1-End--> |
 | IMAGE_DYNAMIC_RANGE_HDR = 2 | 高动态范围。<br><!--Device-IMAGE_DYNAMIC_RANGE_HDR = 2--><!--Device-IMAGE_DYNAMIC_RANGE_HDR = 2-End--> |
+
+### OH_ImageSource_PurgeableMode
+
+```c
+enum OH_ImageSource_PurgeableMode
+```
+
+**描述：**
+
+解码创建PixelMap对象时请求的可回收内存模式。
+
+<!--Device-enum OH_ImageSource_PurgeableMode--><!--Device-enum OH_ImageSource_PurgeableMode-End-->
+
+**系统能力：** SystemCapability.Multimedia.Image.ImageSource
+
+**起始版本：** 26.1.0
+
+| 枚举项 | 描述 |
+| -- | -- |
+| OH_IMAGESOURCE_PURGEABLE_MODE_NONE = 0 | 不请求关联可回收内存。<br>**起始版本：** 26.1.0<br><!--Device-OH_IMAGESOURCE_PURGEABLE_MODE_NONE = 0--><!--Device-OH_IMAGESOURCE_PURGEABLE_MODE_NONE = 0-End--> |
+| OH_IMAGESOURCE_PURGEABLE_MODE_REBUILD = 1 | 请求关联可回收内存，内存回收后可重建。关联失败不影响解码成功，仍返回普通PixelMap对象。 成功关联时为调用方提供一次内存驻留计数。<br>**起始版本：** 26.1.0<br><!--Device-OH_IMAGESOURCE_PURGEABLE_MODE_REBUILD = 1--><!--Device-OH_IMAGESOURCE_PURGEABLE_MODE_REBUILD = 1-End--> |
 
 ### IMAGE_ALLOCATOR_TYPE
 
@@ -812,6 +836,64 @@ Image_ErrorCode OH_DecodingOptions_SetDesiredColorSpace(OH_DecodingOptions *opti
 | 类型 | 说明 |
 | -- | -- |
 | [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | IMAGE_SUCCESS：执行成功。<br>IMAGE_SOURCE_INVALID_PARAMETER：参数错误。options为空，或者传入了不支持的colorSpace。 |
+
+### OH_DecodingOptions_GetPurgeableMode()
+
+```c
+Image_ErrorCode OH_DecodingOptions_GetPurgeableMode(OH_DecodingOptions *options, OH_ImageSource_PurgeableMode *mode)
+```
+
+**描述：**
+
+获取解码创建PixelMap时请求的可回收内存模式。
+
+<!--Device-Image_ErrorCode OH_DecodingOptions_GetPurgeableMode(OH_DecodingOptions *options, OH_ImageSource_PurgeableMode *mode)--><!--Device-Image_ErrorCode OH_DecodingOptions_GetPurgeableMode(OH_DecodingOptions *options, OH_ImageSource_PurgeableMode *mode)-End-->
+
+**系统能力：** SystemCapability.Multimedia.Image.ImageSource
+
+**起始版本：** 26.1.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| [OH_DecodingOptions](capi-image-nativemodule-oh-decodingoptions.md) *options | 解码参数。 |
+| [OH_ImageSource_PurgeableMode](capi-image-source-native-h.md#oh_imagesource_purgeablemode) *mode | 解码参数中设置的可回收内存模式。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| -- | -- |
+| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | <ul> <li>[IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode):操作成功。</li> <li>[IMAGE_SOURCE_INVALID_PARAMETER](capi-image-common-h.md#image_errorcode): 参数错误，options或mode为空。</li> </ul> |
+
+### OH_DecodingOptions_SetPurgeableMode()
+
+```c
+Image_ErrorCode OH_DecodingOptions_SetPurgeableMode(OH_DecodingOptions *options, OH_ImageSource_PurgeableMode mode)
+```
+
+**描述：**
+
+设置解码创建PixelMap时请求的可回收内存模式。
+
+<!--Device-Image_ErrorCode OH_DecodingOptions_SetPurgeableMode(OH_DecodingOptions *options, OH_ImageSource_PurgeableMode mode)--><!--Device-Image_ErrorCode OH_DecodingOptions_SetPurgeableMode(OH_DecodingOptions *options, OH_ImageSource_PurgeableMode mode)-End-->
+
+**系统能力：** SystemCapability.Multimedia.Image.ImageSource
+
+**起始版本：** 26.1.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| [OH_DecodingOptions](capi-image-nativemodule-oh-decodingoptions.md) *options | 解码参数。 |
+| [OH_ImageSource_PurgeableMode](capi-image-source-native-h.md#oh_imagesource_purgeablemode) mode | 期望的可回收内存模式。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| -- | -- |
+| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | <ul> <li>[IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode):操作成功。</li> <li>[IMAGE_SOURCE_INVALID_PARAMETER](capi-image-common-h.md#image_errorcode):参数错误。options为空，或者传入了不支持的mode。</li> </ul> |
 
 ### OH_DecodingOptions_GetDesiredColorSpace()
 

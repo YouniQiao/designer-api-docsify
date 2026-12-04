@@ -231,6 +231,7 @@ import { audio } from '@kit.AudioKit';
 | [AsrVoiceMuteMode](arkts-audio-audio-asrvoicemutemode-e-sys.md) | 枚举，自动语音识别（ASR）场景下，音频通路的静音模式。 |
 | [AsrWhisperDetectionMode](arkts-audio-audio-asrwhisperdetectionmode-e-sys.md) | 枚举，自动语音识别（ASR）的耳语检测模式。 |
 | [AudioDevcieSelectStrategy](arkts-audio-audio-audiodevcieselectstrategy-e-sys.md) | 表示设备选择策略的枚举。 |
+| [AudioEffectFileType](arkts-audio-audio-audioeffectfiletype-e-sys.md) | 音效文件类型枚举。 |
 | [AudioLoopbackUnavailableReason](arkts-audio-audio-audioloopbackunavailablereason-e-sys.md) | 枚举音频返听功能不可用的原因。 |
 | [AudioPlaybackCaptureMode](arkts-audio-audio-audioplaybackcapturemode-e-sys.md) | 表示内录（录制设备内部应用的声音）模式的枚举。不同模式决定可录制的目标播放流类型。支持通过按位或组合枚举值，当前仅支持MODE_DEFAULT（0x0）、MODE_MEDIA（0x1）、MODE_EXCLUDING_SELF（0x 8000），以及MODE_MEDIA和MODE_EXCLUDING_SELF的按位或组合（0x8001）。 |
 | [AudioSeparationVolumeType](arkts-audio-audio-audioseparationvolumetype-e-sys.md) | 表示音频分离效果的音量类型。 |

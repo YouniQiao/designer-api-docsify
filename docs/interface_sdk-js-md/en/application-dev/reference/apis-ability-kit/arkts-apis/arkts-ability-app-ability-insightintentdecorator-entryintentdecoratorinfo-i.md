@@ -46,7 +46,7 @@ Name of the ability bound to the intent.
 cancellable?: boolean
 ```
 
-Declares the cancellable capability of the intent. When set to **true**, the intent is brought into the system cancellation chain: the execution of this intent can be cancelled by the caller (through [CancellationSignal](arkts-ability-insightintentdriver-cancellationsignal-c-sys.md)) and by the system (timeout and resource constraints), and the subclass [onExecute](arkts-ability-app-ability-insightintententryexecutor-insightintententryexecutor-c.md#onexecute) overload with an [InsightIntentExecutionContext](arkts-ability-app-ability-insightintentexecutor-insightintentexecutioncontext-c.md) parameter receives the context at each execution. When not set (default **false**), the execution of this intent cannot be cancelled and the parameterless onExecute entry is invoked directly.
+Declares whether the intent supports canceling the execution. Default value: **false**. When set to **true**, the intent is brought into the system cancellation mechanism, and its execution can be cancelled by the caller (through CancellationSignal) or the system (for example, timeout and resource constraints). The framework invokes the subclass onExecute overload with an [InsightIntentExecutionContext](arkts-ability-app-ability-insightintentexecutor-insightintentexecutioncontext-c.md) parameter and passes in a context instance at each execution. When not set or set to **false**, the intent does not support cancellation, and the framework directly invokes the parameterless onExecute entry method. Default value: **false**.
 
 **Type:** boolean
 

@@ -56,6 +56,7 @@ Executes a call to an intent. This API uses an asynchronous callback to return t
 | [16000055](../errorcode-ability.md#16000055-installation-free-timeout) | Installation-free timed out. |
 | [16000137](../errorcode-ability.md#16000137-cross-device-intent-execution-connection-failed) | Cross-device execution failed due to a connection error.<br>**Applicable version:** 26.0.0 and later |
 | [16000138](../errorcode-ability.md#16000138-device-disconnected-during-cross-device-intent-execution) | Device disconnected during cross-device intent execution.<br>**Applicable version:** 26.0.0 and later |
+| 16000139 | The intent execution was cancelled.<br>**Applicable version:** 26.1.0 and later |
 
 <!--Del-->
 **Examples**
@@ -150,6 +151,7 @@ Executes a call to an intent. This API uses a promise to return the result. When
 | [16000055](../errorcode-ability.md#16000055-installation-free-timeout) | Installation-free timed out. |
 | [16000137](../errorcode-ability.md#16000137-cross-device-intent-execution-connection-failed) | Cross-device execution failed due to a connection error.<br>**Applicable version:** 26.0.0 and later |
 | [16000138](../errorcode-ability.md#16000138-device-disconnected-during-cross-device-intent-execution) | Device disconnected during cross-device intent execution.<br>**Applicable version:** 26.0.0 and later |
+| 16000139 | The intent execution was cancelled.<br>**Applicable version:** 26.1.0 and later |
 
 <!--Del-->
 **Examples**

@@ -18,6 +18,24 @@ Describes the options for image encoding.
 import { image } from '@kit.ImageKit';
 ```
 
+## auxiliaryPictureQualityMap
+
+```TypeScript
+auxiliaryPictureQualityMap?: Map<AuxiliaryPictureType, number>
+```
+
+Set independent encoding quality parameters for the specified auxiliary graph type. The parameters are transferred in the data structure of Map<Key, Value>. The key of the map indicates the auxiliary graph type, and the value indicates the encoding quality of the corresponding auxiliary graph. The value range of the quality parameter is [0, 100]. * * 0 * * indicates the lowest quality and * * 100 * * indicates the highest quality. This parameter is valid only for JPEG and HEIF images. For any auxiliary image type, if no independent encoding quality is specified, the corresponding auxiliary image encoding quality is [PackingOption.quality](#quality).
+
+**Type:** Map&lt;[AuxiliaryPictureType](arkts-image-image-auxiliarypicturetype-e.md), number&gt;
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-PackingOption-auxiliaryPictureQualityMap?: Map<AuxiliaryPictureType, int>--><!--Device-PackingOption-auxiliaryPictureQualityMap?: Map<AuxiliaryPictureType, int>-End-->
+
+**System capability:** SystemCapability.Multimedia.Image.ImagePacker
+
 ## backgroundColor
 
 ```TypeScript
@@ -141,6 +159,24 @@ Whether encoding image property information, for example, Exif, is required. **t
 **Since:** 12
 
 <!--Device-PackingOption-needsPackProperties?: boolean--><!--Device-PackingOption-needsPackProperties?: boolean-End-->
+
+**System capability:** SystemCapability.Multimedia.Image.ImagePacker
+
+## needsPackXMP
+
+```TypeScript
+needsPackXMP?: boolean
+```
+
+Indicates whether to pack the XMP metadata. Default value: false.
+
+**Type:** boolean
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-PackingOption-needsPackXMP?: boolean--><!--Device-PackingOption-needsPackXMP?: boolean-End-->
 
 **System capability:** SystemCapability.Multimedia.Image.ImagePacker
 

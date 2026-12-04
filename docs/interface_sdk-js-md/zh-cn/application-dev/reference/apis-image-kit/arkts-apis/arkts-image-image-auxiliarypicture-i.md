@@ -196,6 +196,28 @@ async function GetAuxiliaryPictureType(auxPictureObj : image.AuxiliaryPicture) {
 }
 ```
 
+## getXMPMetadata
+
+```TypeScript
+getXMPMetadata(): Promise<XMPMetadata | undefined>
+```
+
+获取辅助图的XMP元数据对象。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-AuxiliaryPicture-getXMPMetadata(): Promise<XMPMetadata | undefined>--><!--Device-AuxiliaryPicture-getXMPMetadata(): Promise<XMPMetadata | undefined>-End-->
+
+**系统能力：** SystemCapability.Multimedia.Image.Core
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| Promise&lt;[XMPMetadata](arkts-image-image-xmpmetadata-c.md) &#124; undefined&gt; | Promise对象，返回[XMPMetadata](arkts-image-image-xmpmetadata-c.md)对象，若XMP元数据不存在，则返回undefined。 |
+
 ## readPixelsToBuffer
 
 ```TypeScript
@@ -392,6 +414,34 @@ async function SetAuxPictureObjMetadata(exifContext: Context, auxPictureObj: ima
   }
 }
 ```
+
+## setXMPMetadata
+
+```TypeScript
+setXMPMetadata(xmpMetadata: XMPMetadata): Promise<void>
+```
+
+设置辅助图的XMP元数据对象。若要将XMP元数据持久化到输出文件中，请在编码时将[PackingOption.needsPackXMP](arkts-image-image-packingoption-i.md#needspackxmp)设置为true。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-AuxiliaryPicture-setXMPMetadata(xmpMetadata: XMPMetadata): Promise<void>--><!--Device-AuxiliaryPicture-setXMPMetadata(xmpMetadata: XMPMetadata): Promise<void>-End-->
+
+**系统能力：** SystemCapability.Multimedia.Image.Core
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| xmpMetadata | [XMPMetadata](arkts-image-image-xmpmetadata-c.md) | 是 | 表示要设置的XMP元数据对象。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 ## writePixelsFromBuffer
 

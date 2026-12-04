@@ -46,6 +46,24 @@ Indicates the strong authentication reason requested after boot.
 
 **System API:** This is a system API.
 
+## AFTER_CREDENTIAL_ADDED
+
+```TypeScript
+AFTER_CREDENTIAL_ADDED = 0x00000020
+```
+
+Indicates the strong authentication reason requested after a new credential is added.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-StrongAuthReasonFlags-AFTER_CREDENTIAL_ADDED = 0x00000020--><!--Device-StrongAuthReasonFlags-AFTER_CREDENTIAL_ADDED = 0x00000020-End-->
+
+**System capability:** SystemCapability.MiscServices.ScreenLock
+
+**System API:** This is a system API.
+
 ## AFTER_TIMEOUT
 
 ```TypeScript
@@ -89,6 +107,24 @@ Indicates the strong authentication reason requested by policy restriction.
 **Since:** 12
 
 <!--Device-StrongAuthReasonFlags-POLICY_RESTRICTION = 0x00000008--><!--Device-StrongAuthReasonFlags-POLICY_RESTRICTION = 0x00000008-End-->
+
+**System capability:** SystemCapability.MiscServices.ScreenLock
+
+**System API:** This is a system API.
+
+## SECURITY_ENHANCEMENT
+
+```TypeScript
+SECURITY_ENHANCEMENT = 0x00000010
+```
+
+Indicates the strong authentication reason requested by security enhancement.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-StrongAuthReasonFlags-SECURITY_ENHANCEMENT = 0x00000010--><!--Device-StrongAuthReasonFlags-SECURITY_ENHANCEMENT = 0x00000010-End-->
 
 **System capability:** SystemCapability.MiscServices.ScreenLock
 

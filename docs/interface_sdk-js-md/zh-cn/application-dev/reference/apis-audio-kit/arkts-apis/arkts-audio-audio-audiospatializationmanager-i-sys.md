@@ -18,6 +18,51 @@ interface AudioSpatializationManager
 import { audio } from '@kit.AudioKit';
 ```
 
+## downloadAudioEffectFile
+
+```TypeScript
+downloadAudioEffectFile(fd: number, length: number, fileType: AudioEffectFileType): Promise<void>
+```
+
+通过文件描述符下载音效文件到系统内。
+
+**起始版本：** 26.1.0
+
+**需要权限：** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-AudioSpatializationManager-downloadAudioEffectFile(fd: int, length: long, fileType: AudioEffectFileType): Promise<void>--><!--Device-AudioSpatializationManager-downloadAudioEffectFile(fd: int, length: long, fileType: AudioEffectFileType): Promise<void>-End-->
+
+**系统能力：** SystemCapability.Multimedia.Audio.Spatialization
+
+**系统接口：** 此接口为系统接口。
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| fd | number | 是 | 音效文件描述符。 |
+| length | number | 是 | 整个音效文件大小，单位为字节，最大允许10MB的文件。 |
+| fileType | [AudioEffectFileType](arkts-audio-audio-audioeffectfiletype-e-sys.md) | 是 | 音效文件类型。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
+| [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
+| [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
+| [6800101](../errorcode-audio.md#6800101-无效入参) | Parameter verification failed, The parameter value is invalid. |
+| [6800105](../errorcode-audio.md#6800105-处理超时) | Processing timeout. Task takes too long. |
+| [6800301](../errorcode-audio.md#6800301-系统处理异常) | System error. An unexpected error occurred in audio system. |
+
 ## downloadPersonalizedHRTF
 
 ```TypeScript

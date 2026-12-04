@@ -67,7 +67,7 @@ import { sharing } from '@kit.NetworkKit';
 
 | Name | Description |
 | --- | --- |
-| [NetAddress](arkts-network-sharing-netaddress-t.md) | Defines a network address. |
+| [NetAddress](arkts-network-sharing-netaddress-t.md) | Network address. |
 | [NetHandle](arkts-network-sharing-nethandle-t.md) | Defines the handle of the data network. Before calling the **NetHandle** function, call the **getNetHandle** function to obtain a **NetHandle** object. |
 
 ### Enums

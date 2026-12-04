@@ -24,6 +24,51 @@ Before calling any API in AudioSpatializationManager, you must use [getSpatializ
 import { audio } from '@kit.AudioKit';
 ```
 
+## downloadAudioEffectFile
+
+```TypeScript
+downloadAudioEffectFile(fd: number, length: number, fileType: AudioEffectFileType): Promise<void>
+```
+
+Downloads the audio effect file to the system through the file descriptor.
+
+**Since:** 26.1.0
+
+**Required permissions:** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioSpatializationManager-downloadAudioEffectFile(fd: int, length: long, fileType: AudioEffectFileType): Promise<void>--><!--Device-AudioSpatializationManager-downloadAudioEffectFile(fd: int, length: long, fileType: AudioEffectFileType): Promise<void>-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Spatialization
+
+**System API:** This is a system API.
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| fd | number | Yes | File descriptor of the audio effect file. |
+| length | number | Yes | Size of the entire audio effect file, in bytes. The maximum allowed file size is 10 MB. |
+| fileType | [AudioEffectFileType](arkts-audio-audio-audioeffectfiletype-e-sys.md) | Yes | Type of the audio effect file. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| Promise&lt;void&gt; | Promise used to return the result. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
+| [6800101](../errorcode-audio.md#6800101-invalid-parameter) | Parameter verification failed, The parameter value is invalid. |
+| [6800105](../errorcode-audio.md#6800105-processing-timeout) | Processing timeout. Task takes too long. |
+| [6800301](../errorcode-audio.md#6800301-system-error) | System error. An unexpected error occurred in audio system. |
+
 ## downloadPersonalizedHRTF
 
 ```TypeScript

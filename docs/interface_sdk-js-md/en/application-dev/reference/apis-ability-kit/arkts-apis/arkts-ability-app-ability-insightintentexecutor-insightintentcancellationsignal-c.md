@@ -4,14 +4,9 @@
 declare class InsightIntentCancellationSignal
 ```
 
-Cancellation signal proxy rebuilt by the system in the implementer process and passed to the execution entry (onExecuteXXX) of [InsightIntentExecutor](arkts-ability-app-ability-insightintentexecutor-insightintentexecutor-c.md). It is available only for intents that declare the cancellable capability; in the execution of such an intent, the cancellationSignal member reflects the cancellation state of the current execution, whether the cancellation originates from the caller (the [CancellationSignal](arkts-ability-insightintentdriver-cancellationsignal-c-sys.md) passed through [ExecuteParam.cancellationSignal](arkts-ability-insightintentdriver-executeparam-i-sys.md#cancellationsignal) of [insightIntentDriver.execute](arkts-ability-insightintentdriver-execute-f-sys.md)) or from the system (timeout and resource constraints). The implementer registers the cancellation listener in place within the execution entry: the closure captures the business context of the current execution, so there is no need to build a per-execution table on the executor instance.
+Cancellation signal proxy rebuilt by the system in the implementer process and passed to the execution entry (onExecuteXXX) of [InsightIntentExecutor](arkts-ability-app-ability-insightintentexecutor-insightintentexecutor-c.md). It takes effect only for intents that declare the cancellable capability (the **cancellable** field set to **true**), and its signal reflects the cancellation state of the current execution in real time. The implementer only needs to register the cancellation listener in place within the execution entry and capture the business context of the current execution directly through the closure, without maintaining a per-execution mapping table on the executor instance.
 
-- If the cancellation arrives before setOnCancelListener is registered, the listener is invoked immediately upon  
-registration (an early cancellation is not lost).  
-- The listener remains registered during the current execution and is unregistered by the framework when the execution  
-converges.  
-- The listener returns void. If the cleanup must be completed asynchronously, start a cleanup task within the listener  
-and return the result through [insightIntentProvider.sendExecuteResult](arkts-ability-insightintentprovider-sendexecuteresult-f.md) (subject to the system grace period).
+If the cancellation notification arrives before setOnCancelListener is registered, the framework immediately invokes the listener once upon registration. The listener remains registered during the current execution and is automatically unregistered by the framework when the execution converges. The listener returns void. If the resource cleanup must be completed asynchronously, start an asynchronous cleanup task within the listener and return the execution result through [insightIntentProvider.sendExecuteResult](arkts-ability-insightintentprovider-sendexecuteresult-f.md) (within the system grace period).
 
 **Since:** 26.1.0
 

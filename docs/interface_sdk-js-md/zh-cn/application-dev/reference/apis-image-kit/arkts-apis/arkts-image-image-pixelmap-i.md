@@ -1491,9 +1491,9 @@ disablePurgeable(): void
 | --- | --- |
 | [7600105](../errorcode-image.md#7600105-pixelmap已被释放) | PixelMap has been released. |
 | [7600106](../errorcode-image.md#7600106-pixelmap已被传递至另一个线程) | PixelMap has been passed to another thread. |
-| 7600107 | PixelMap NAPI operation failed. |
+| [7600107](../errorcode-image.md#7600107-pixelmap-napi操作失败) | PixelMap NAPI operation failed. |
 | [7600201](../errorcode-image.md#7600201-不支持的操作) | Unsupported operation. The API is called on the PixelMap being rebuilt from its rebuild callback on the same thread. |
-| 7600307 | Failed to pin purgeable PixelMap memory. |
+| [7600307](../errorcode-image.md#7600307-锁定可回收pixelmap内存失败) | Failed to pin purgeable PixelMap memory. |
 
 ## extractAlphaPixelMap
 
@@ -2161,8 +2161,8 @@ isPurgeable(): boolean
 | --- | --- |
 | [7600105](../errorcode-image.md#7600105-pixelmap已被释放) | PixelMap has been released. |
 | [7600106](../errorcode-image.md#7600106-pixelmap已被传递至另一个线程) | PixelMap has been passed to another thread. |
-| 7600107 | PixelMap NAPI operation failed. |
-| 7600309 | Failed to query the purgeable association status of the PixelMap. |
+| [7600107](../errorcode-image.md#7600107-pixelmap-napi操作失败) | PixelMap NAPI operation failed. |
+| [7600309](../errorcode-image.md#7600309-查询pixelmap的可回收内存关联状态失败) | Failed to query the purgeable association status of the PixelMap. |
 
 ## isReleased
 
@@ -2458,9 +2458,9 @@ PixelMap未关联可回收内存、系统未启用可回收内存功能，或在
 | --- | --- |
 | [7600105](../errorcode-image.md#7600105-pixelmap已被释放) | PixelMap has been released. |
 | [7600106](../errorcode-image.md#7600106-pixelmap已被传递至另一个线程) | PixelMap has been passed to another thread. |
-| 7600107 | PixelMap NAPI operation failed. |
+| [7600107](../errorcode-image.md#7600107-pixelmap-napi操作失败) | PixelMap NAPI operation failed. |
 | [7600201](../errorcode-image.md#7600201-不支持的操作) | Unsupported operation. Possible causes: <br>1. The PixelMap is not associated with purgeable memory. <br>2. Purgeable support is disabled. <br>3. The API is called on the PixelMap being rebuilt from its rebuild callback on the same thread. |
-| 7600307 | Failed to pin purgeable PixelMap memory. |
+| [7600307](../errorcode-image.md#7600307-锁定可回收pixelmap内存失败) | Failed to pin purgeable PixelMap memory. |
 
 ## readAllPixelsToBuffer
 
@@ -4380,9 +4380,9 @@ Pin计数已经为0时，抛出7600308错误码，计数不变。PixelMap未关�
 | --- | --- |
 | [7600105](../errorcode-image.md#7600105-pixelmap已被释放) | PixelMap has been released. |
 | [7600106](../errorcode-image.md#7600106-pixelmap已被传递至另一个线程) | PixelMap has been passed to another thread. |
-| 7600107 | PixelMap NAPI operation failed. |
+| [7600107](../errorcode-image.md#7600107-pixelmap-napi操作失败) | PixelMap NAPI operation failed. |
 | [7600201](../errorcode-image.md#7600201-不支持的操作) | Unsupported operation. Possible causes: <br>1. The PixelMap is not associated with purgeable memory. <br>2. Purgeable support is disabled. <br>3. The API is called on the PixelMap being rebuilt from its rebuild callback on the same thread. |
-| 7600308 | Failed to unpin purgeable PixelMap memory. |
+| [7600308](../errorcode-image.md#7600308-解除可回收pixelmap内存锁定失败) | Failed to unpin purgeable PixelMap memory. |
 
 ## writeAllPixelsFromBuffer
 

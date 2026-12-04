@@ -34,6 +34,26 @@ DEPTH_MAP = 2
 
 **系统能力：** SystemCapability.Multimedia.Image.Core
 
+## DISPARITY_MAP
+
+```TypeScript
+DISPARITY_MAP = 13
+```
+
+视差图（Disparity Map）。
+
+用于存储每个像素在双目/多视图图像间的水平位置偏移量（视差），其值与像素到摄像头的距离成反比，视差越大表示物体越近，视差越小表示越远，结合相机基线与焦距可转换为深度图。
+
+可用于立体匹配、深度估计、3D重建、背景分离和场景理解等任务。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-AuxiliaryPictureType-DISPARITY_MAP = 13--><!--Device-AuxiliaryPictureType-DISPARITY_MAP = 13-End-->
+
+**系统能力：** SystemCapability.Multimedia.Image.Core
+
 ## FRAGMENT_MAP
 
 ```TypeScript

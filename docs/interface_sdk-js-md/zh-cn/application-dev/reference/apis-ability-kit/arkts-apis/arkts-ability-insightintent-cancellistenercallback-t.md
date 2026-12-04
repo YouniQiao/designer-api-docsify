@@ -4,7 +4,7 @@
 type CancelListenerCallback = (reason: CancelReason) => void
 ```
 
-定义意图执行的取消监听器回调，通过[setOnCancelListener](arkts-ability-app-ability-insightintentexecutor-insightintentcancellationsignal-c.md#setoncancellistener)注册。
+定义意图执行的取消监听器回调，通过setOnCancelListener注册。
 
 **起始版本：** 26.1.0
 

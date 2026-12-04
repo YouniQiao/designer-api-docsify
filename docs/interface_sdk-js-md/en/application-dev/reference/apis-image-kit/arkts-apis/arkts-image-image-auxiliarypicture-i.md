@@ -164,6 +164,28 @@ async function GetAuxiliaryPictureType(auxPictureObj : image.AuxiliaryPicture) {
 }
 ```
 
+## getXMPMetadata
+
+```TypeScript
+getXMPMetadata(): Promise<XMPMetadata | undefined>
+```
+
+Gets the XMP metadata object of the auxiliary graph.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AuxiliaryPicture-getXMPMetadata(): Promise<XMPMetadata | undefined>--><!--Device-AuxiliaryPicture-getXMPMetadata(): Promise<XMPMetadata | undefined>-End-->
+
+**System capability:** SystemCapability.Multimedia.Image.Core
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| Promise&lt;[XMPMetadata](arkts-image-image-xmpmetadata-c.md) &#124; undefined&gt; | Promise object. The [XMPMetadata](arkts-image-image-xmpmetadata-c.md) object is returned. If the XMP metadata does not exist, undefined is returned. |
+
 ## readPixelsToBuffer
 
 ```TypeScript
@@ -360,6 +382,34 @@ async function SetAuxPictureObjMetadata(exifContext: Context, auxPictureObj: ima
   }
 }
 ```
+
+## setXMPMetadata
+
+```TypeScript
+setXMPMetadata(xmpMetadata: XMPMetadata): Promise<void>
+```
+
+Sets the XMP metadata object of the auxiliary graph. To persist the XMP metadata to the output file, set [PackingOption.needsPackXMP](arkts-image-image-packingoption-i.md#needspackxmp) to true at encoding time.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AuxiliaryPicture-setXMPMetadata(xmpMetadata: XMPMetadata): Promise<void>--><!--Device-AuxiliaryPicture-setXMPMetadata(xmpMetadata: XMPMetadata): Promise<void>-End-->
+
+**System capability:** SystemCapability.Multimedia.Image.Core
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| xmpMetadata | [XMPMetadata](arkts-image-image-xmpmetadata-c.md) | Yes | Represents the XMP metadata object to be set. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| Promise&lt;void&gt; | Promise object. No result is returned. |
 
 ## writePixelsFromBuffer
 

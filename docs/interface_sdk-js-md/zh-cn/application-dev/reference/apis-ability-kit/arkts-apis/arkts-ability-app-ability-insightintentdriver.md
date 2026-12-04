@@ -43,7 +43,7 @@ import { insightIntentDriver } from '@kit.AbilityKit';
 
 | 名称 | 说明 |
 | --- | --- |
-| [CancellationSignal](arkts-ability-insightintentdriver-cancellationsignal-c-sys.md) | 取消信号，用于取消在途的意图执行。调用方创建实例后，通过[ExecuteParam.cancellationSignal](arkts-ability-insightintentdriver-executeparam-i-sys.md#cancellationsignal)传入[execute](arkts-ability-insightintentdriver-execute-f-sys.md)，此后可调用cancel()取消该执行。仅当意图声明了可取消能力（意图定义的**cancellable**字段）时才会建立取消链路：对未声明该能力的意图传入本signal将在提交时以401拒绝。 |
+| [CancellationSignal](arkts-ability-insightintentdriver-cancellationsignal-c-sys.md) | 取消信号，用于主动取消正在执行中的意图。调用方创建实例后，通过[ExecuteParam.cancellationSignal](arkts-ability-insightintentdriver-executeparam-i-sys.md#cancellationsignal)传入insightIntentDriver.execute，即可在后续调用cancel()方法取消该次执行。cancel()方法具有幂等性（仅首次调用生效），返回void且不会抛出异常。若绑定的执行任务不存在或已结束，调用cancel()将执行静默空操作(no-op)；最终执行结果一律通过execute()返回的Promise收敛（取消完成后，Promise会以错误码16000139拒绝）。 |
 <!--DelEnd-->
 
 <!--Del-->

@@ -24,7 +24,7 @@ import { functionManager, FunctionHook, InvokeFunctionParam, FunctionResultWrap 
 cancellationSignal?: insightIntentDriver.CancellationSignal
 ```
 
-Cancellation signal bound to this Function invocation. An agent can cancel the in-flight invocation through [CancellationSignal.cancel](arkts-ability-insightintentdriver-cancellationsignal-c-sys.md#cancel). A signal can be bound to only one in-flight invocation at a time. This takes effect only when the invoked Function is an intent that declares the cancellable capability; passing a signal for a Function that does not declare the capability is a parameter error.
+Cancellation signal bound to this Function invocation. An agent can cancel the in-flight intent invocation through CancellationSignal.cancel.
 
 **Type:** [insightIntentDriver.CancellationSignal](arkts-ability-insightintentdriver-cancellationsignal-c-sys.md)
 

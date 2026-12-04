@@ -4,13 +4,7 @@
 class CancellationSignal
 ```
 
-取消信号，用于取消在途的意图执行。调用方创建实例后，通过[ExecuteParam.cancellationSignal](arkts-ability-insightintentdriver-executeparam-i-sys.md#cancellationsignal)传入[execute](arkts-ability-insightintentdriver-execute-f-sys.md)，此后可调用cancel()取消该执行。仅当意图声明了可取消能力（意图定义的**cancellable**字段）时才会建立取消链路：对未声明该能力的意图传入本signal将在提交时以401拒绝。
-
-- cancel()幂等（仅首次调用生效），返回void且不抛错：当绑定的执行不存在或已结束时，cancel()为静默no-op，  
-最终结果一律经execute()的Promise收敛（取消收敛后以16000139拒绝）。  
-- 一个signal同一时刻至多绑定一个在途执行；绑定执行收敛后，signal可复用于后续的execute()。  
-- signal一旦取消则永久保持取消状态。向execute()传入已取消的signal会立即以16000139拒绝，不派发执行（fail fast）。  
-- 系统侧取消（超时、资源约束）不会置位本signal；调用方通过execute()的Promise拒绝感知此类取消。
+取消信号，用于主动取消正在执行中的意图。调用方创建实例后，通过[ExecuteParam.cancellationSignal](arkts-ability-insightintentdriver-executeparam-i-sys.md#cancellationsignal)传入insightIntentDriver.execute，即可在后续调用cancel()方法取消该次执行。cancel()方法具有幂等性（仅首次调用生效），返回void且不会抛出异常。若绑定的执行任务不存在或已结束，调用cancel()将执行静默空操作(no-op)；最终执行结果一律通过execute()返回的Promise收敛（取消完成后，Promise会以错误码16000139拒绝）。
 
 **起始版本：** 26.1.0
 
@@ -32,9 +26,7 @@ import { insightIntentDriver } from '@kit.AbilityKit';
 cancel(): void
 ```
 
-取消与本信号绑定的在途意图执行（若存在）。
-
-本方法立即置位本地取消标志（isCancelled()立刻返回true，无需等待IPC往返），随后向系统提交取消请求，系统执行与超时完全相同的取消链路。本方法在请求提交后即返回：不等待实现方完成清理。
+取消与当前信号绑定的执行中意图（若存在）。调用本方法会立即置位本地取消标志（无需等待IPC往返，调用后isCancelled()会立刻返回true），随后向系统提交取消请求，系统将沿用与超时相同的取消链路进行处理。本方法在取消请求提交后即可返回，不会阻塞等待实现方完成资源清理。
 
 **起始版本：** 26.1.0
 

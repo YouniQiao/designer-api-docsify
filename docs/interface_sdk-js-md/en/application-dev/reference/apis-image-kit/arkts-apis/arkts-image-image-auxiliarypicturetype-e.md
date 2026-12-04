@@ -34,6 +34,22 @@ It is useful for tasks like 3D reconstruction, background separation, and scene 
 
 **System capability:** SystemCapability.Multimedia.Image.Core
 
+## DISPARITY_MAP
+
+```TypeScript
+DISPARITY_MAP = 13
+```
+
+Disparity Map. Stores the horizontal position offset(parallax) of each pixel between binocular or multi-view images. The value is inversely proportional to the distance between the pixel and the camera. A larger parallax indicates a closer object, and a smaller parallax indicates a farther object. The combination of the camera baseline and focal length can be converted to a depth map. It can be used for tasks such as stereo matching, depth estimation, 3D reconstruction, background separation, and scene understanding.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AuxiliaryPictureType-DISPARITY_MAP = 13--><!--Device-AuxiliaryPictureType-DISPARITY_MAP = 13-End-->
+
+**System capability:** SystemCapability.Multimedia.Image.Core
+
 ## FRAGMENT_MAP
 
 ```TypeScript

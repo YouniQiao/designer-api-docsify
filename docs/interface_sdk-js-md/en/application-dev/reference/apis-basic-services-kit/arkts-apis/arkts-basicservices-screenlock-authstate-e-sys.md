@@ -125,3 +125,57 @@ Indicates the screen lock is pre authenticated by fingerprint.
 **System capability:** SystemCapability.MiscServices.ScreenLock
 
 **System API:** This is a system API.
+
+## PRE_AUTHED_RESULT_BY_CREDENTIAL
+
+```TypeScript
+PRE_AUTHED_RESULT_BY_CREDENTIAL = 7
+```
+
+Indicates the screen lock is pre authenticated and received the auth result by credential.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AuthState-PRE_AUTHED_RESULT_BY_CREDENTIAL = 7--><!--Device-AuthState-PRE_AUTHED_RESULT_BY_CREDENTIAL = 7-End-->
+
+**System capability:** SystemCapability.MiscServices.ScreenLock
+
+**System API:** This is a system API.
+
+## PRE_AUTHED_RESULT_BY_FACE
+
+```TypeScript
+PRE_AUTHED_RESULT_BY_FACE = 9
+```
+
+Indicates the screen lock is pre authenticated and received the auth result by face.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AuthState-PRE_AUTHED_RESULT_BY_FACE = 9--><!--Device-AuthState-PRE_AUTHED_RESULT_BY_FACE = 9-End-->
+
+**System capability:** SystemCapability.MiscServices.ScreenLock
+
+**System API:** This is a system API.
+
+## PRE_AUTHED_RESULT_BY_FINGERPRINT
+
+```TypeScript
+PRE_AUTHED_RESULT_BY_FINGERPRINT = 8
+```
+
+Indicates the screen lock is pre authenticated and received the auth result by fingerprint.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AuthState-PRE_AUTHED_RESULT_BY_FINGERPRINT = 8--><!--Device-AuthState-PRE_AUTHED_RESULT_BY_FINGERPRINT = 8-End-->
+
+**System capability:** SystemCapability.MiscServices.ScreenLock
+
+**System API:** This is a system API.

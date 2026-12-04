@@ -18,6 +18,28 @@ XMPMetadata instance.
 import { image } from '@kit.ImageKit';
 ```
 
+## createInstance
+
+```TypeScript
+static createInstance(): XMPMetadata
+```
+
+Create an empty [XMPMetadata](arkts-image-image-xmpmetadata-c.md) instance.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-XMPMetadata-static createInstance(): XMPMetadata--><!--Device-XMPMetadata-static createInstance(): XMPMetadata-End-->
+
+**System capability:** SystemCapability.Multimedia.Image.Core
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| [XMPMetadata](arkts-image-image-xmpmetadata-c.md) | Returns an instance of XMPMetadata. |
+
 ## enumerateTags
 
 ```TypeScript

@@ -133,9 +133,7 @@ onExecuteInServiceExtensionAbility(name: string, param: Record<string, Object>,
     executionContext: InsightIntentExecutionContext):insightIntent.ExecuteResult | Promise<insightIntent.ExecuteResult>
 ```
 
-当意图执行依赖ServiceExtensionAbility组件启动时，会在ServiceExtensionAbility组件生命周期执行中触发本意图执行接口，并携带按次执行上下文。支持同步返回和使用Promise异步返回。实现方应在本执行接口内通过上下文注册取消监听器（闭包捕获本次执行的业务上下文）。
-
-executionContext为系统在实现方进程重建的按次执行上下文。仅当意图声明了可取消能力（配置文件意图的**cancellable**字段，或装饰器意图的[EntryIntentDecoratorInfo](arkts-ability-app-ability-insightintentdecorator-entryintentdecoratorinfo-i.md) / [FunctionIntentDecoratorInfo](arkts-ability-app-ability-insightintentdecorator-functionintentdecoratorinfo-i.md)的**cancellable**字段）时才会注入：声明该能力即把意图纳入取消链路，且其cancellationSignal成员反映本次执行的取消状态——无论取消源自调用方（经[insightIntentDriver.execute](arkts-ability-insightintentdriver-execute-f-sys.md)并经[ExecuteParam.cancellationSignal](arkts-ability-insightintentdriver-executeparam-i-sys.md#cancellationsignal)传入的[CancellationSignal](arkts-ability-insightintentdriver-cancellationsignal-c-sys.md)）还是源自系统（超时与系统侧取消仍会触发监听器）。未来的按次执行能力（撤销、进度上报、长时任务控制等）将作为上下文的新成员加入，本签名保持稳定。
+当意图执行依赖ServiceExtensionAbility组件启动时，系统会在该组件生命周期执行中触发本接口，并接入按次隔离的执行上下文。支持同步返回或使用Promise异步返回。建议实现方在方法内部通过该上下文注册取消监听器（利用闭包捕获本次执行的业务上下文）；若清理操作需要异步完成，可在监听器内部启动清理任务并回传结果。仅当意图声明了可取消能力（即配置文件意图中的**cancellable**字段，或装饰器意图[EntryIntentDecoratorInfo](arkts-ability-app-ability-insightintentdecorator-entryintentdecoratorinfo-i.md) / [FunctionIntentDecoratorInfo](arkts-ability-app-ability-insightintentdecorator-functionintentdecoratorinfo-i.md)中的**cancellable**字段为true）时，系统才会在实现方进程重建并注入executionContext。声明该能力即把意图纳入取消链路，且其cancellationSignal反映本次执行的取消状态。
 
 **起始版本：** 26.1.0
 
@@ -157,7 +155,7 @@ executionContext为系统在实现方进程重建的按次执行上下文。仅�
 
 | 类型 | 说明 |
 | --- | --- |
-| [insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md) &#124; Promise&lt;[insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md)&gt; | Intent execution result or a Promise object containing the intent execution result, representing the data returned to the system entry point from this intent execution. |
+| [insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md) &#124; Promise&lt;[insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md)&gt; | Promise对象，返回insightIntent.ExecuteResult。返回意图执行结果或返回带有意图执行结果的Promise对象，表示本次意图执行返回给系统入口的数据。 |
 
 ## onExecuteInUIAbilityBackgroundMode
 
@@ -260,9 +258,7 @@ onExecuteInUIAbilityBackgroundMode(name: string, param: Record<string, Object>,
     executionContext: InsightIntentExecutionContext):insightIntent.ExecuteResult | Promise<insightIntent.ExecuteResult>
 ```
 
-当意图执行依赖[UIAbility](arkts-ability-app-ability-uiability-uiability-c.md)组件后台启动时，会在UIAbility组件生命周期执行中触发本意图执行接口，并携带按次执行上下文。支持同步返回和使用Promise异步返回。实现方应在本执行接口内通过上下文注册取消监听器（闭包捕获本次执行的业务上下文），若清理需异步完成，在监听器内启动清理任务并通过[insightIntentProvider.sendExecuteResult](arkts-ability-insightintentprovider-sendexecuteresult-f.md)回传结果。
-
-executionContext为系统在实现方进程重建的按次执行上下文。仅当意图声明了可取消能力（配置文件意图的**cancellable**字段，或装饰器意图的[EntryIntentDecoratorInfo](arkts-ability-app-ability-insightintentdecorator-entryintentdecoratorinfo-i.md) / [FunctionIntentDecoratorInfo](arkts-ability-app-ability-insightintentdecorator-functionintentdecoratorinfo-i.md)的**cancellable**字段）时才会注入：声明该能力即把意图纳入取消链路，且调用方通过[insightIntentDriver.execute](arkts-ability-insightintentdriver-execute-f-sys.md)并经[ExecuteParam.cancellationSignal](arkts-ability-insightintentdriver-executeparam-i-sys.md#cancellationsignal)传入的[CancellationSignal](arkts-ability-insightintentdriver-cancellationsignal-c-sys.md)）还是源自系统（超时与系统侧取消仍会触发监听器）。未来的按次执行能力（撤销、进度上报、长时任务控制等）将作为上下文的新成员加入，本签名保持稳定。
+当意图执行依赖[UIAbility](arkts-ability-app-ability-uiability-uiability-c.md)组件后台启动时，系统会在该组件生命周期执行中触发本接口，并接入按次隔离的执行上下文。支持同步返回或使用Promise异步返回。建议实现方在方法内部通过该上下文注册取消监听器（利用闭包捕获本次执行的业务上下文）；若清理操作需要异步完成，可在监听器内部启动清理任务并回传结果。仅当意图声明了可取消能力（即配置文件意图中的**cancellable**字段，或装饰器意图[EntryIntentDecoratorInfo](arkts-ability-app-ability-insightintentdecorator-entryintentdecoratorinfo-i.md) / [FunctionIntentDecoratorInfo](arkts-ability-app-ability-insightintentdecorator-functionintentdecoratorinfo-i.md)中的**cancellable**字段为true）时，系统才会在实现方进程重建并注入executionContext。声明该能力即把意图纳入取消链路，且其cancellationSignal反映本次执行的取消状态。
 
 **起始版本：** 26.1.0
 
@@ -286,7 +282,7 @@ executionContext为系统在实现方进程重建的按次执行上下文。仅�
 
 | 类型 | 说明 |
 | --- | --- |
-| [insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md) &#124; Promise&lt;[insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md)&gt; | Intent execution result or a Promise object containing the intent execution result, representing the data returned to the system entry point from this intent execution. |
+| [insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md) &#124; Promise&lt;[insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md)&gt; | Promise对象，返回insightIntent.ExecuteResult。返回意图执行结果或返回带有意图执行结果的Promise对象，表示本次意图执行返回给系统入口的数据。 |
 
 ## onExecuteInUIAbilityForegroundMode
 
@@ -418,9 +414,7 @@ onExecuteInUIAbilityForegroundMode(name: string, param: Record<string, Object>, 
     executionContext: InsightIntentExecutionContext):insightIntent.ExecuteResult | Promise<insightIntent.ExecuteResult>
 ```
 
-当意图执行依赖[UIAbility](arkts-ability-app-ability-uiability-uiability-c.md)组件前台启动时，会在UIAbility组件生命周期执行中触发本意图执行接口，并携带按次执行上下文。支持同步返回和使用Promise异步返回。实现方应在本执行接口内通过上下文注册取消监听器（闭包捕获本次执行的业务上下文）。
-
-executionContext为系统在实现方进程重建的按次执行上下文。仅当意图声明了可取消能力（配置文件意图的**cancellable**字段，或装饰器意图的[EntryIntentDecoratorInfo](arkts-ability-app-ability-insightintentdecorator-entryintentdecoratorinfo-i.md) / [FunctionIntentDecoratorInfo](arkts-ability-app-ability-insightintentdecorator-functionintentdecoratorinfo-i.md)的**cancellable**字段）时才会注入：声明该能力即把意图纳入取消链路，且其cancellationSignal成员反映本次执行的取消状态——无论取消源自调用方（经[insightIntentDriver.execute](arkts-ability-insightintentdriver-execute-f-sys.md)并经[ExecuteParam.cancellationSignal](arkts-ability-insightintentdriver-executeparam-i-sys.md#cancellationsignal)传入的[CancellationSignal](arkts-ability-insightintentdriver-cancellationsignal-c-sys.md)）还是源自系统（超时与系统侧取消仍会触发监听器）。未来的按次执行能力（撤销、进度上报、长时任务控制等）将作为上下文的新成员加入，本签名保持稳定。
+当意图执行依赖[UIAbility](arkts-ability-app-ability-uiability-uiability-c.md)组件前台启动时，系统会在UIAbility组件生命周期执行过程中触发本意图执行接口，并传入按次隔离的执行上下文。本接口支持同步返回以及使用Promise异步返回。建议实现方在方法内部通过该上下文注册取消监听器（利用闭包捕获本次执行的业务上下文）。仅当意图声明了可取消能力（即配置文件意图中的**cancellable**字段，或装饰器意图[EntryIntentDecoratorInfo](arkts-ability-app-ability-insightintentdecorator-entryintentdecoratorinfo-i.md) / [FunctionIntentDecoratorInfo](arkts-ability-app-ability-insightintentdecorator-functionintentdecoratorinfo-i.md)中的**cancellable**字段为true）时，系统才会在实现方进程重建并注入executionContext。声明该能力即把意图纳入取消链路，且其cancellationSignal反映本次执行的取消状态。
 
 **起始版本：** 26.1.0
 
@@ -445,7 +439,7 @@ executionContext为系统在实现方进程重建的按次执行上下文。仅�
 
 | 类型 | 说明 |
 | --- | --- |
-| [insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md) &#124; Promise&lt;[insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md)&gt; | Intent execution result or a Promise object containing the intent execution result, representing the data returned to the system entry point from this intent execution. |
+| [insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md) &#124; Promise&lt;[insightIntent.ExecuteResult](arkts-ability-insightintent-executeresult-i.md)&gt; | Promise对象，返回insightIntent.ExecuteResult。返回意图执行结果或返回带有意图执行结果的Promise对象，表示本次意图执行返回给系统入口的数据。 |
 
 ## onExecuteInUIExtensionAbility
 

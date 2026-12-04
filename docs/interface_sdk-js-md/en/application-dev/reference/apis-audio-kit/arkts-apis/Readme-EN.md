@@ -171,6 +171,8 @@
   - [AudioDataCallbackResult](arkts-audio-audio-audiodatacallbackresult-e.md)
   <!--Del-->
   - [AudioDevcieSelectStrategy(system api)](arkts-audio-audio-audiodevcieselectstrategy-e-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [AudioEffectFileType(system api)](arkts-audio-audio-audioeffectfiletype-e-sys.md)<!--DelEnd-->
   - [AudioEffectMode](arkts-audio-audio-audioeffectmode-e.md)
   - [AudioEncodingType](arkts-audio-audio-audioencodingtype-e.md)
   - [AudioErrors](arkts-audio-audio-audioerrors-e.md)

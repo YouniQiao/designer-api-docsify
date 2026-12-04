@@ -24,7 +24,7 @@ import { InsightIntentContext } from '@kit.AbilityKit';
 isExecutionCancelled(): boolean
 ```
 
-Checks whether the current intent execution has been cancelled. This is available only when the intent declares the cancellable capability: for an execution that does not declare the capability, this method always returns **false**. The implementer can poll this method in cleanup paths where the cancellation listener registered through [setOnCancelListener](arkts-ability-app-ability-insightintentexecutor-insightintentcancellationsignal-c.md#setoncancellistener) cannot be delivered in time (for example, a synchronous loop within the execution entry).
+Checks whether the current intent execution has been cancelled. This is available only when the intent declares the cancellable capability: for an execution that does not declare the capability, this method always returns **false**. The implementer can poll this method in cleanup paths where the cancellation listener registered through setOnCancelListener cannot be delivered in time (for example, a synchronous loop within the execution entry).
 
 **Since:** 26.1.0
 

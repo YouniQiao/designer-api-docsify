@@ -51,13 +51,13 @@ import { insightIntent } from '@kit.AbilityKit';
 
 | Name | Description |
 | --- | --- |
-| [CancelListenerCallback](arkts-ability-insightintent-cancellistenercallback-t.md) | Defines the cancellation listener callback for intent execution. It is registered through [setOnCancelListener](arkts-ability-app-ability-insightintentexecutor-insightintentcancellationsignal-c.md#setoncancellistener). |
+| [CancelListenerCallback](arkts-ability-insightintent-cancellistenercallback-t.md) | Defines the cancellation listener callback for intent execution. It is registered through setOnCancelListener. |
 
 ### Enums
 
 | Name | Description |
 | --- | --- |
-| [CancelReason](arkts-ability-insightintent-cancelreason-e.md) | Enumerates the reasons for intent execution cancellation. The reasons are shared by both the caller and the implementer: the implementer receives the reason through the cancellation listener of the cancellation signal passed to the [InsightIntentExecutor](arkts-ability-app-ability-insightintentexecutor-insightintentexecutor-c.md) execution entry. |
+| [CancelReason](arkts-ability-insightintent-cancelreason-e.md) | Enumerates the reasons for intent execution cancellation. The reasons are shared by both the caller and the implementer, which can register a listener through the cancellation signal passed to the [InsightIntentExecutor](arkts-ability-app-ability-insightintentexecutor-insightintentexecutor-c.md) execution entry to receive the specific cancellation reason. |
 | [ExecuteMode](arkts-ability-insightintent-executemode-e.md) | Intent execution mode. Indicates the mode passed when a system entry triggers intent execution. The execution modes supported by each intent are defined during intent development. |
 | [QueryType](arkts-ability-insightintent-querytype-e.md) | Enum for query entity mode. |
 | [ReturnMode](arkts-ability-insightintent-returnmode-e.md) | Enumerates the modes that define how the execution result of an intent is returned to the intent initiator. |

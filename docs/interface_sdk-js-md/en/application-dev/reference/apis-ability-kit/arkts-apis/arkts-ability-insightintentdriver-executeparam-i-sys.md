@@ -66,7 +66,7 @@ Name of the bundle to which the ability to be called belongs.
 cancellationSignal?: CancellationSignal
 ```
 
-Cancellation signal bound to this execution. After this field is set, the system binds it to this execution, after which the caller can cancel the in-flight execution through [CancellationSignal.cancel](arkts-ability-insightintentdriver-cancellationsignal-c-sys.md#cancel). The signal takes effect only when the intent declares the cancellable capability (the **cancellable** field of the intent definition): passing a signal for an intent that does not declare the capability is rejected with 401 at submission (fail fast, not dispatched). When this field is not set, no cancellation signal is bound to this execution, and the existing behavior is maintained: the execution cannot be proactively cancelled by the caller, but can still be cancelled by the system (timeout and resource constraints).
+Cancellation signal bound to this execution. After this field is set, the system binds it to this execution, after which the caller can cancel the in-flight execution through [CancellationSignal.cancel](arkts-ability-insightintentdriver-cancellationsignal-c-sys.md#cancel). When this field is not set, no cancellation signal is bound to this execution, and the existing behavior is maintained: the execution cannot be proactively cancelled by the caller, but can still be cancelled by the system (timeout and resource constraints).
 
 **Type:** [CancellationSignal](arkts-ability-insightintentdriver-cancellationsignal-c-sys.md)
 

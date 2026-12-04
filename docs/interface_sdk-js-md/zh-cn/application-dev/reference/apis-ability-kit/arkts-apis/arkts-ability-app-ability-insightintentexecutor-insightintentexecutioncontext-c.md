@@ -4,7 +4,7 @@
 declare class InsightIntentExecutionContext
 ```
 
-框架注入到[InsightIntentExecutor](arkts-ability-app-ability-insightintentexecutor-insightintentexecutor-c.md)和[InsightIntentEntryExecutor](arkts-ability-app-ability-insightintententryexecutor-insightintententryexecutor-c.md)的执行接口（onExecuteXXX）、以及意图声明了可取消能力且方法声明了尾参时被[@InsightIntentFunctionMethod](arkts-ability-app-ability-insightintentdecorator-insightintentfunctionmethod-d.md#insightintentfunctionmethod)装饰的静态方法的按次执行上下文。上下文仅为可取消的执行创建：未声明该能力的意图永远不会拿到上下文，声明即开启整条按次执行能力链路的唯一开关。将按执行维度的能力收敛到一个上下文对象，使执行接口签名保持稳定：未来的能力（撤销、进度上报、长时任务控制等）将作为本类的新成员加入，而不会新增尾参或新的onExecuteXXX重载。
+框架在单次执行维度上注入的执行上下文，适用于[InsightIntentExecutor](arkts-ability-app-ability-insightintentexecutor-insightintentexecutor-c.md)的执行接口、[InsightIntentEntryExecutor](arkts-ability-app-ability-insightintententryexecutor-insightintententryexecutor-c.md)的onExecute重载，以及声明了尾参的[@InsightIntentFunctionMethod](arkts-ability-app-ability-insightintentdecorator-insightintentfunctionmethod-d.md#insightintentfunctionmethod)静态方法。仅当意图声明了可取消能力（**cancellable**为true）时，框架才会创建并注入此上下文（未声明该能力的意图不会获取该实例）。声明可取消能力是开启整条按次执行能力链路的唯一开关。
 
 该类是[InsightIntentContext](arkts-ability-app-ability-insightintentcontext-insightintentcontext-c.md)在按执行维度的对应物（后者绑定在执行器实例上、跨执行共享）：提供执行器实例本身不暴露的按次执行能力，尤其是取消能力。
 

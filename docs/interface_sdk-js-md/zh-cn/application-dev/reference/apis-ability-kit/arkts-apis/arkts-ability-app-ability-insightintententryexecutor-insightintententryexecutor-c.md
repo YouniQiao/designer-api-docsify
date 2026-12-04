@@ -48,11 +48,7 @@ onExecute(): Promise<insightIntent.IntentResult<T>>
 onExecute(executionContext: InsightIntentExecutionContext): Promise<insightIntent.IntentResult<T>>
 ```
 
-当AI入口触发意图执行时，系统拉起绑定的Ability组件，触发回调并携带按次执行上下文。子类应重写本重载以接收取消通知（调用方/用户/超时/系统）。应在本执行接口内通过上下文注册取消监听器（闭包捕获本次执行的业务上下文）。
-
-executionContext为系统在实现方进程重建的按次执行上下文。仅当意图声明了可取消能力（[EntryIntentDecoratorInfo](arkts-ability-app-ability-insightintentdecorator-entryintentdecoratorinfo-i.md)的**cancellable**字段）时才会注入：声明该能力即把意图纳入取消链路，且其cancellationSignal成员反映本次执行的取消状态——无论取消源自调用方（经[insightIntentDriver.execute](arkts-ability-insightintentdriver-execute-f-sys.md)并经[ExecuteParam.cancellationSignal](arkts-ability-insightintentdriver-executeparam-i-sys.md#cancellationsignal)传入的[CancellationSignal](arkts-ability-insightintentdriver-cancellationsignal-c-sys.md)）还是源自系统（超时与系统侧取消仍会触发监听器）。未来的按次执行能力（撤销、进度上报、长时任务控制等）将作为上下文的新成员加入，本签名保持稳定。
-
-未重写本重载的子类，默认实现回退到[onExecute](#onexecute)（无上下文版本），存量代码不受影响，只是不感知取消。未声明可取消能力的意图不注入上下文，直接调用无参[onExecute](#onexecute)入口。
+当AI入口触发意图执行时，系统拉起绑定的Ability组件并触发本回调，同时传入按次隔离的执行上下文。子类应重写本重载以接收取消通知（包括调用方取消、用户取消、超时或系统取消），并建议方法内部通过该上下文注册取消监听器（利用闭包捕获本次执行的业务上下文）。**触发与注入条件**：仅当意图在[EntryIntentDecoratorInfo](arkts-ability-app-ability-insightintentdecorator-entryintentdecoratorinfo-i.md)中声明了可取消能力（**cancellable**为true）时，系统才会在实现方进程重建并注入executionContext，同时该意图纳入取消链路。无论取消源自调用方（通过insightIntentDriver.execute并经ExecuteParam.cancellationSignal传入CancellationSignal）还是系统侧（如超时或资源约束），上下文中的cancellationSignal都会同步反映取消状态并触发监听器。若子类未重写本重载，默认实现会自动回退到无上下文版本的[onExecute](#onexecute)，存量代码可正常兼容运行（仅不感知取消状态）。若意图未声明可取消能力，系统不会注入执行上下文，而是直接调用无参的[onExecute](#onexecute)入口。
 
 **起始版本：** 26.1.0
 
@@ -68,13 +64,13 @@ executionContext为系统在实现方进程重建的按次执行上下文。仅�
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| executionContext | [InsightIntentExecutionContext](arkts-ability-app-ability-insightintentexecutor-insightintentexecutioncontext-c.md) | 是 | 系统在实现方进程重建的按次执行上下文，仅当意图声明了可取消能力时注入。通过[setOnCancelListener](arkts-ability-app-ability-insightintentexecutor-insightintentcancellationsignal-c.md#setoncancellistener)注册取消监听器，接收取消通知（调用方/用户/超时/系统）；在同步循环中轮询[isCancelled](arkts-ability-app-ability-insightintentexecutor-insightintentcancellationsignal-c.md#iscancelled)。 |
+| executionContext | [InsightIntentExecutionContext](arkts-ability-app-ability-insightintentexecutor-insightintentexecutioncontext-c.md) | 是 | 系统在实现方进程重建的按次执行上下文，仅当意图声明了可取消能力时注入。通过setOnCancelListener注册取消监听器，接收取消通知（调用方/用户/超时/系统）；在同步循环中轮询isCancelled。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;[insightIntent.IntentResult](arkts-ability-insightintent-intentresult-i.md)&lt;T&gt;&gt; | Promise对象。返回[insightIntent.IntentResult<T>](arkts-ability-insightintent-intentresult-i.md)对象，表示意图执行结果。 |
+| Promise&lt;[insightIntent.IntentResult](arkts-ability-insightintent-intentresult-i.md)&lt;T&gt;&gt; | Promise对象。返回insightIntent.IntentResult<T>。表示意图执行结果。 |
 
 ## context
 

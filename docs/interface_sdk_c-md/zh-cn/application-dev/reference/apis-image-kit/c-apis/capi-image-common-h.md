@@ -89,6 +89,9 @@ enum Image_ErrorCode
 | IMAGE_INIT_FAILED = 7600304 | &nbsp;Initialization failed<br>**起始版本：** 22<br><!--Device-IMAGE_INIT_FAILED = 7600304--><!--Device-IMAGE_INIT_FAILED = 7600304-End--> |
 | IMAGE_CREATE_PIXELMAP_FAILED = 7600305 | &nbsp;Create PixelMap failed<br>**起始版本：** 22<br><!--Device-IMAGE_CREATE_PIXELMAP_FAILED = 7600305--><!--Device-IMAGE_CREATE_PIXELMAP_FAILED = 7600305-End--> |
 | IMAGE_DATA_CONVERSION_FAILED = 7600306 | &nbsp;Data conversion failed.<br>**起始版本：** 26.0.0<br><!--Device-IMAGE_DATA_CONVERSION_FAILED = 7600306--><!--Device-IMAGE_DATA_CONVERSION_FAILED = 7600306-End--> |
+| IMAGE_PURGEABLE_PIN_FAILED = 7600307 | 对PixelMap的可回收内存（purgeable memory）执行Pin操作失败。<br>**起始版本：** 26.1.0<br><!--Device-IMAGE_PURGEABLE_PIN_FAILED = 7600307--><!--Device-IMAGE_PURGEABLE_PIN_FAILED = 7600307-End--> |
+| IMAGE_PURGEABLE_UNPIN_FAILED = 7600308 | 对PixelMap的可回收内存（purgeable memory）执行Unpin操作失败。<br>**起始版本：** 26.1.0<br><!--Device-IMAGE_PURGEABLE_UNPIN_FAILED = 7600308--><!--Device-IMAGE_PURGEABLE_UNPIN_FAILED = 7600308-End--> |
+| IMAGE_PURGEABLE_QUERY_FAILED = 7600309 | 查询PixelMap的可回收内存（purgeable memory）关联状态失败。<br>**起始版本：** 26.1.0<br><!--Device-IMAGE_PURGEABLE_QUERY_FAILED = 7600309--><!--Device-IMAGE_PURGEABLE_QUERY_FAILED = 7600309-End--> |
 | IMAGE_ALLOCATOR_MODE_UNSUPPORTED = 7600501 | &nbsp;unsupported allocator mode, e.g., use share memory to create a HDR image as only DMA supported hdr metadata.<br>**起始版本：** 20<br><!--Device-IMAGE_ALLOCATOR_MODE_UNSUPPORTED = 7600501--><!--Device-IMAGE_ALLOCATOR_MODE_UNSUPPORTED = 7600501-End--> |
 | IMAGE_UNKNOWN_ERROR = 7600901 | 未知错误。<br><!--Device-IMAGE_UNKNOWN_ERROR = 7600901--><!--Device-IMAGE_UNKNOWN_ERROR = 7600901-End--> |
 | IMAGE_BAD_SOURCE = 7700101 | 解码数据源异常。<br><!--Device-IMAGE_BAD_SOURCE = 7700101--><!--Device-IMAGE_BAD_SOURCE = 7700101-End--> |

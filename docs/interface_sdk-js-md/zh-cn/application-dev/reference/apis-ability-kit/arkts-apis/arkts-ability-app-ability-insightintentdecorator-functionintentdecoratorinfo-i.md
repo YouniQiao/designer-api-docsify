@@ -26,7 +26,7 @@ import { InsightIntentLink, InsightIntentPage, InsightIntentFunctionMethod, Insi
 cancellable?: boolean
 ```
 
-声明意图的可取消能力。设置为**true**时，意图纳入系统取消链路：该意图的执行可被调用方（通过[CancellationSignal](arkts-ability-insightintentdriver-cancellationsignal-c-sys.md)）和系统（超时、资源约束）取消。若被装饰的静态方法声明了[InsightIntentExecutionContext](arkts-ability-app-ability-insightintentexecutor-insightintentexecutioncontext-c.md)类型的最后一个参数，框架将该签名识别为可取消感知：该尾参不纳入意图参数schema，框架在每次执行时注入上下文实例——方法即可通过上下文感知取消（注册[setOnCancelListener](arkts-ability-app-ability-insightintentexecutor-insightintentcancellationsignal-c.md#setoncancellistener)或轮询[isCancelled](arkts-ability-app-ability-insightintentexecutor-insightintentcancellationsignal-c.md#iscancelled)）。不带尾参的方法仍可被取消（调用方/系统取消生效，取消收敛后execute()的Promise以16000139拒绝），但方法感知不到取消、会运行至完成——对应入口意图的无参onExecute回退行为。不设置（默认**false**）时，该意图的执行不可被取消，也不注入上下文。
+声明当前意图是否支持取消执行，默认值为false。设置为**true**时，意图接入系统取消机制，支持由调用方或系统（如超时、资源受限）触发取消。若被装饰的静态方法在最后一个参数声明了InsightIntentExecutionContext类型，框架会将该签名识别为可取消感知：此尾参不纳入意图参数schema，框架在每次执行时自动注入上下文实例，方法即可通过注册setOnCancelListener或轮询isCancelled感知取消状态。未设置或设置为**false**时，意图不支持取消，框架也不会注入上下文实例。默认值：false。
 
 **类型：** boolean
 

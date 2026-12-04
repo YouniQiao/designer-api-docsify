@@ -30,6 +30,7 @@ The file declares the APIs for image decoding.
 | -- | -- | -- |
 | [IMAGE_DYNAMIC_RANGE](#image_dynamic_range) | IMAGE_DYNAMIC_RANGE | Enumerates the desired dynamic range for decoding. |
 | [IMAGE_ALLOCATOR_TYPE](#image_allocator_type) | IMAGE_ALLOCATOR_TYPE | Enumerates the types of allocators used to allocate PixelMap memory. |
+| [OH_ImageSource_PurgeableMode](#oh_imagesource_purgeablemode) | OH_ImageSource_PurgeableMode | Decode the recyclable memory mode requested when creating a PixelMap object. |
 | [Image_CropAndScaleStrategy](#image_cropandscalestrategy) | Image_CropAndScaleStrategy | Enumerates the cropping and scaling strategies when **desiredSize** and **desiredRegion** are both specified.<br> If the **ImageCropAndScaleStrategy** parameter is not specified in [OH_DecodingOptions](capi-image-nativemodule-oh-decodingoptions.md) and both **desiredRegion** and **desiredSize** are set, the final decoding result may vary slightly due to differences in decoding algorithms used for different image formats.<br> For example, if the original image size is 200x200, and you specify **desiredSize:{width: 150, height: 150}, desiredRegion:{x: 0, y: 0, width: 100, height: 100}**, the expectation is to decode the top-left 1/4 region of the original image and then scale the pixelMap size to 150x150.<br> For JPEG and WebP images (as well as some DNG images that decode a JPEG preview within the file and therefore are treated as JPEG format), the system first performs downsampling. For instance, it might downsample by 7/8 and then crop the region based on a 175x175 image size. As a result, the final cropped region will be slightly larger than the top-left 1/4 of the original image.<br> For SVG images, which are vector-based and can be scaled without losing clarity, the system scales the image based on the ratio of **desiredSize** to the original image size and then crops the region. This results in a decoded region that may differ from the exact 1/4 region of the original image.<br> To ensure consistent results when both **desiredRegion** and **desiredSize** are set, set the **ImageCropAndScaleStrategy**<br>parameter to **CROP_FIRST**. |
 
 ### Functions
@@ -58,6 +59,8 @@ The file declares the APIs for image decoding.
 | [Image_ErrorCode OH_DecodingOptions_GetCropAndScaleStrategy(OH_DecodingOptions *options, int32_t *cropAndScaleStrategy)](#oh_decodingoptions_getcropandscalestrategy) | Obtains the cropping and scaling strategy used during decoding. |
 | [Image_ErrorCode OH_DecodingOptions_SetCropAndScaleStrategy(OH_DecodingOptions *options, int32_t cropAndScaleStrategy)](#oh_decodingoptions_setcropandscalestrategy) | Sets the cropping and scaling strategy used during decoding. |
 | [Image_ErrorCode OH_DecodingOptions_SetDesiredColorSpace(OH_DecodingOptions *options, int32_t colorSpace)](#oh_decodingoptions_setdesiredcolorspace) | Sets the desired color space for the decoding options. |
+| [Image_ErrorCode OH_DecodingOptions_GetPurgeableMode(OH_DecodingOptions *options, OH_ImageSource_PurgeableMode *mode)](#oh_decodingoptions_getpurgeablemode) | Gets the recyclable memory mode requested when the PixelMap is created during decoding. |
+| [Image_ErrorCode OH_DecodingOptions_SetPurgeableMode(OH_DecodingOptions *options, OH_ImageSource_PurgeableMode mode)](#oh_decodingoptions_setpurgeablemode) | Sets the recyclable memory mode requested when a PixelMap is created during decoding. |
 | [Image_ErrorCode OH_DecodingOptions_GetDesiredColorSpace(OH_DecodingOptions *options, int32_t *colorSpace)](#oh_decodingoptions_getdesiredcolorspace) | Obtains the color space set in the decoding options. |
 | [Image_ErrorCode OH_DecodingOptions_SetCropRegion(OH_DecodingOptions *options, Image_Region *cropRegion)](#oh_decodingoptions_setcropregion) | Sets the cropping region in the decoding options. |
 | [Image_ErrorCode OH_DecodingOptions_GetCropRegion(OH_DecodingOptions *options, Image_Region *cropRegion)](#oh_decodingoptions_getcropregion) | Obtains the cropping region in the decoding options. |
@@ -148,6 +151,27 @@ Enumerates the types of allocators used to allocate PixelMap memory.
 | IMAGE_ALLOCATOR_TYPE_AUTO = 0 | The system determines which memory to use to create the PixelMap.<br><!--Device-IMAGE_ALLOCATOR_TYPE_AUTO = 0--><!--Device-IMAGE_ALLOCATOR_TYPE_AUTO = 0-End--> |
 | IMAGE_ALLOCATOR_TYPE_DMA = 1 | Use DMA buffer to create the PixelMap.<br><!--Device-IMAGE_ALLOCATOR_TYPE_DMA = 1--><!--Device-IMAGE_ALLOCATOR_TYPE_DMA = 1-End--> |
 | IMAGE_ALLOCATOR_TYPE_SHARE_MEMORY = 2 | Use share memory to create the PixelMap.<br><!--Device-IMAGE_ALLOCATOR_TYPE_SHARE_MEMORY = 2--><!--Device-IMAGE_ALLOCATOR_TYPE_SHARE_MEMORY = 2-End--> |
+
+### OH_ImageSource_PurgeableMode
+
+```c
+enum OH_ImageSource_PurgeableMode
+```
+
+**Description**
+
+Decode the recyclable memory mode requested when creating a PixelMap object.
+
+<!--Device-enum OH_ImageSource_PurgeableMode--><!--Device-enum OH_ImageSource_PurgeableMode-End-->
+
+**System capability**: SystemCapability.Multimedia.Image.ImageSource
+
+**Since**: 26.1.0
+
+| Enum item | Description |
+| -- | -- |
+| OH_IMAGESOURCE_PURGEABLE_MODE_NONE = 0 | Associated recyclable memory is not requested.<br>**Since**: 26.1.0<br><!--Device-OH_IMAGESOURCE_PURGEABLE_MODE_NONE = 0--><!--Device-OH_IMAGESOURCE_PURGEABLE_MODE_NONE = 0-End--> |
+| OH_IMAGESOURCE_PURGEABLE_MODE_REBUILD = 1 | Recyclable memory is associated with the request. The memory can be rebuilt after being reclaimed. The association failure does not affect the decoding success. The common PixelMap object is still returned. Provides a memory-resident count for the caller once on a successful association.<br>**Since**: 26.1.0<br><!--Device-OH_IMAGESOURCE_PURGEABLE_MODE_REBUILD = 1--><!--Device-OH_IMAGESOURCE_PURGEABLE_MODE_REBUILD = 1-End--> |
 
 ### Image_CropAndScaleStrategy
 
@@ -811,6 +835,64 @@ Sets the desired color space for the decoding options.
 | Type | Description |
 | -- | -- |
 | [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | [IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) if the execution is successful. <br>[IMAGE_SOURCE_INVALID_PARAMETER](capi-image-common-h.md#image_errorcode) if options is a null pointer or colorSpace is not supported. |
+
+### OH_DecodingOptions_GetPurgeableMode()
+
+```c
+Image_ErrorCode OH_DecodingOptions_GetPurgeableMode(OH_DecodingOptions *options, OH_ImageSource_PurgeableMode *mode)
+```
+
+**Description**
+
+Gets the recyclable memory mode requested when the PixelMap is created during decoding.
+
+<!--Device-Image_ErrorCode OH_DecodingOptions_GetPurgeableMode(OH_DecodingOptions *options, OH_ImageSource_PurgeableMode *mode)--><!--Device-Image_ErrorCode OH_DecodingOptions_GetPurgeableMode(OH_DecodingOptions *options, OH_ImageSource_PurgeableMode *mode)-End-->
+
+**System capability**: SystemCapability.Multimedia.Image.ImageSource
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_DecodingOptions](capi-image-nativemodule-oh-decodingoptions.md) *options | Decoding parameters. |
+| [OH_ImageSource_PurgeableMode](capi-image-source-native-h.md#oh_imagesource_purgeablemode) *mode | Recyclable memory mode set in decoding parameters. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | <ul> <li>[IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode): Operation succeeded. </li> <li>[IMAGE_SOURCE_INVALID_PARAMETER](capi-image-common-h.md#image_errorcode): The parameter is incorrect. Options or mode is empty. </li> </ul> |
+
+### OH_DecodingOptions_SetPurgeableMode()
+
+```c
+Image_ErrorCode OH_DecodingOptions_SetPurgeableMode(OH_DecodingOptions *options, OH_ImageSource_PurgeableMode mode)
+```
+
+**Description**
+
+Sets the recyclable memory mode requested when a PixelMap is created during decoding.
+
+<!--Device-Image_ErrorCode OH_DecodingOptions_SetPurgeableMode(OH_DecodingOptions *options, OH_ImageSource_PurgeableMode mode)--><!--Device-Image_ErrorCode OH_DecodingOptions_SetPurgeableMode(OH_DecodingOptions *options, OH_ImageSource_PurgeableMode mode)-End-->
+
+**System capability**: SystemCapability.Multimedia.Image.ImageSource
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_DecodingOptions](capi-image-nativemodule-oh-decodingoptions.md) *options | Decoding parameters. |
+| [OH_ImageSource_PurgeableMode](capi-image-source-native-h.md#oh_imagesource_purgeablemode) mode | The desired recyclable memory mode. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | <ul> <li>[IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode): Operation succeeded. </li> <li>[IMAGE_SOURCE_INVALID_PARAMETER](capi-image-common-h.md#image_errorcode): The parameter is incorrect. Options is empty, or an unsupported mode is transferred. </li> </ul> |
 
 ### OH_DecodingOptions_GetDesiredColorSpace()
 

@@ -56,6 +56,7 @@ function execute(param: ExecuteParam, callback: AsyncCallback<insightIntent.Exec
 | [16000055](../errorcode-ability.md#16000055-免安装超时) | Installation-free timed out. |
 | [16000137](../errorcode-ability.md#16000137-跨设备执行意图连接失败) | Cross-device execution failed due to a connection error.<br>**适用版本：** 26.0.0+ |
 | [16000138](../errorcode-ability.md#16000138-跨设备执行意图设备断连) | Device disconnected during cross-device intent execution.<br>**适用版本：** 26.0.0+ |
+| [16000139](../errorcode-ability.md#16000139-意图执行被取消) | The intent execution was cancelled.<br>**适用版本：** 26.1.0+ |
 
 <!--Del-->
 **示例**
@@ -150,6 +151,7 @@ function execute(param: ExecuteParam): Promise<insightIntent.ExecuteResult>
 | [16000055](../errorcode-ability.md#16000055-免安装超时) | Installation-free timed out. |
 | [16000137](../errorcode-ability.md#16000137-跨设备执行意图连接失败) | Cross-device execution failed due to a connection error.<br>**适用版本：** 26.0.0+ |
 | [16000138](../errorcode-ability.md#16000138-跨设备执行意图设备断连) | Device disconnected during cross-device intent execution.<br>**适用版本：** 26.0.0+ |
+| [16000139](../errorcode-ability.md#16000139-意图执行被取消) | The intent execution was cancelled.<br>**适用版本：** 26.1.0+ |
 
 <!--Del-->
 **示例**

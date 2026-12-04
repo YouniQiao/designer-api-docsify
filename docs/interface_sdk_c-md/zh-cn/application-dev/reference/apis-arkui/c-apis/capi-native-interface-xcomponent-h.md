@@ -136,6 +136,7 @@
 | [void OH_ArkUI_XComponentSurfaceConfig_SetIsOpaque(ArkUI_XComponentSurfaceConfig* config, bool isOpaque)](#oh_arkui_xcomponentsurfaceconfig_setisopaque) | 设置XComponent组件持有的Surface在渲染时是否被视为不透明，无论该Surface是否存在半透明像素。 |
 | [int32_t OH_ArkUI_SurfaceHolder_SetSurfaceConfig(OH_ArkUI_SurfaceHolder *surfaceHolder, ArkUI_XComponentSurfaceConfig *config)](#oh_arkui_surfaceholder_setsurfaceconfig) | 为[OH_ArkUI_SurfaceHolder](capi-oh-nativexcomponent-native-xcomponent-oh-arkui-surfaceholder.md)实例设置Surface选项。 |
 | [int32_t OH_ArkUI_XComponent_EnableSurfaceVisibilityLifecycle(OH_NativeXComponent *component, bool isVisibilityLifecycle)](#oh_arkui_xcomponent_enablesurfacevisibilitylifecycle) | 为XComponent启用表面可见性生命周期。 仅支持UI线程调用。 |
+| [int32_t OH_ArkUI_XComponent_ReportNodePath(OH_NativeXComponent *component, const char *path)](#oh_arkui_xcomponent_reportnodepath) | 上报XComponent组件的组件节点路径信息。 |
 
 ### 变量
 
@@ -2476,5 +2477,34 @@ int32_t OH_ArkUI_XComponent_EnableSurfaceVisibilityLifecycle(OH_NativeXComponent
 | 类型 | 说明 |
 | -- | -- |
 | int32_t | 返回执行结果。返回 ARKUI_ERROR_CODE_NO_ERROR - 执行成功。返回 ARKUI_ERROR_CODE_PARAM_INVALID - 传入参数异常。 |
+
+### OH_ArkUI_XComponent_ReportNodePath()
+
+```c
+int32_t OH_ArkUI_XComponent_ReportNodePath(OH_NativeXComponent *component, const char *path)
+```
+
+**描述：**
+
+上报XComponent组件的组件节点路径信息。
+
+<!--Device-int32_t OH_ArkUI_XComponent_ReportNodePath(OH_NativeXComponent *component, const char *path)--><!--Device-int32_t OH_ArkUI_XComponent_ReportNodePath(OH_NativeXComponent *component, const char *path)-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**起始版本：** 26.1.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| [OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md) *component | [in] 表示指向[OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md)实例的指针，不能为NULL。 |
+| const char *path | [in] 表示组件节点路径字符串，不能为NULL或空字符串。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| -- | -- |
+| int32_t | 返回执行结果。<ul> <li>[ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) - 执行成功。</li> <li>[ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) - 传入参数异常，component为空指针，或path为空指针或空字符串。</li> <li>[ARKUI_ERROR_CODE_XCOMPONENT_NOT_SUPPORTED](capi-error-code-h.md#arkui_errorcode) - 当前XComponent不支持节点路径上报。</li> </ul> |
 
 

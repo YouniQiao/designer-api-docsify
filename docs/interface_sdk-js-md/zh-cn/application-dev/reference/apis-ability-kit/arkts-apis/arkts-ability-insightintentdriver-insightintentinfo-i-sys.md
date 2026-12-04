@@ -46,9 +46,7 @@ readonly bundleName: string
 readonly cancellable?: boolean
 ```
 
-意图是否声明了可取消能力：即意图定义（配置文件意图的[insight_intent.json配置文件] (../../../application-models/insight-intent-config-development.md#description-of-the-insight_intentjson-file)的**cancellable**字段，或装饰器意图的装饰器信息）中的**cancellable**字段。仅声明了该能力的意图才会纳入取消链路：其执行可被调用方（通过[ExecuteParam.cancellationSignal](arkts-ability-insightintentdriver-executeparam-i-sys.md#cancellationsignal)）和系统（超时、资源约束）取消。调用方可在向[execute](arkts-ability-insightintentdriver-execute-f-sys.md)传入取消信号前查询本字段：对未声明该能力的意图传入信号，将在调用点同步以401拒绝，执行不会被分发到实现方。
-
-缺省值为**false**。在存量意图定义中新增本字段是向后兼容的：未声明本字段（或声明为**false**）的意图行为与之前完全一致，存量配置无需迁移即保持有效。
+标识当前意图是否声明了可取消能力，默认值为**false**。该能力由意图定义中的**cancellable**字段指定（对应配置文件意图的[insight_intent.json配置文件](../../../application-models/insight-intent-config-development.md#description-of-the-insight_intentjson-file)或装饰器意图的装饰器配置信息）。仅当该字段设置为**true**时，意图才会接入系统取消链路，其执行过程可被调用方（通过[ExecuteParam.cancellationSignal](arkts-ability-insightintentdriver-executeparam-i-sys.md#cancellationsignal)）或系统（如超时、资源约束）取消。存量意图配置无需迁移修改，未显式声明该字段（或显式设置为**false**）的意图将保持原有不可取消的默认行为。
 
 **类型：** boolean
 
@@ -61,12 +59,6 @@ readonly cancellable?: boolean
 **系统能力：** SystemCapability.Ability.AbilityRuntime.Core
 
 **系统接口：** 此接口为系统接口。
-
-**错误码：**
-
-| 错误码ID | 错误信息 |
-| --- | --- |
-| [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
 ## developType
 

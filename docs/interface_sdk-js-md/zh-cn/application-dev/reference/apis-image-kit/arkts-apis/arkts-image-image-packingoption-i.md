@@ -18,6 +18,24 @@ interface PackingOption
 import { image } from '@kit.ImageKit';
 ```
 
+## auxiliaryPictureQualityMap
+
+```TypeScript
+auxiliaryPictureQualityMap?: Map<AuxiliaryPictureType, number>
+```
+
+为指定的辅助图类型设置独立的编码质量参数，以Map<Key, Value>的数据结构传入。Map的Key为辅助图类型，Value为对应辅助图的编码质量。质量参数取值范围为[0, 100]。0表示质量最低，100表示质量最高。仅对JPEG和HEIF格式图片有效。对于任何辅助图类型，如果没有指定独立的编码质量，则对应的辅助图编码时使用的质量为[PackingOption.quality](#quality)。
+
+**类型：** Map&lt;[AuxiliaryPictureType](arkts-image-image-auxiliarypicturetype-e.md), number&gt;
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-PackingOption-auxiliaryPictureQualityMap?: Map<AuxiliaryPictureType, int>--><!--Device-PackingOption-auxiliaryPictureQualityMap?: Map<AuxiliaryPictureType, int>-End-->
+
+**系统能力：** SystemCapability.Multimedia.Image.ImagePacker
+
 ## backgroundColor
 
 ```TypeScript
@@ -157,6 +175,24 @@ needsPackProperties?: boolean
 **起始版本：** 12
 
 <!--Device-PackingOption-needsPackProperties?: boolean--><!--Device-PackingOption-needsPackProperties?: boolean-End-->
+
+**系统能力：** SystemCapability.Multimedia.Image.ImagePacker
+
+## needsPackXMP
+
+```TypeScript
+needsPackXMP?: boolean
+```
+
+是否封装XMP元数据。默认值：false。
+
+**类型：** boolean
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-PackingOption-needsPackXMP?: boolean--><!--Device-PackingOption-needsPackXMP?: boolean-End-->
 
 **系统能力：** SystemCapability.Multimedia.Image.ImagePacker
 

@@ -125,6 +125,7 @@ Declares APIs for accessing a Native XComponent.
 | [void OH_ArkUI_XComponentSurfaceConfig_SetIsOpaque(ArkUI_XComponentSurfaceConfig* config, bool isOpaque)](#oh_arkui_xcomponentsurfaceconfig_setisopaque) | Set whether the surface held by XComponent needs to be considered opaque, even if the surface has translucent pixel. |
 | [int32_t OH_ArkUI_SurfaceHolder_SetSurfaceConfig(OH_ArkUI_SurfaceHolder *surfaceHolder, ArkUI_XComponentSurfaceConfig *config)](#oh_arkui_surfaceholder_setsurfaceconfig) | Set surface config for this <b>OH_ArkUI_SurfaceHolder</b> instance. |
 | [int32_t OH_ArkUI_XComponent_EnableSurfaceVisibilityLifecycle(OH_NativeXComponent *component, bool isVisibilityLifecycle)](#oh_arkui_xcomponent_enablesurfacevisibilitylifecycle) | Enables the surface visibility lifecycle for an XComponent. Only supports being called on the UI thread. |
+| [int32_t OH_ArkUI_XComponent_ReportNodePath(OH_NativeXComponent *component, const char *path)](#oh_arkui_xcomponent_reportnodepath) | This interface is used to report the node path information of the XComponent component. |
 
 ### Variables
 
@@ -2452,5 +2453,34 @@ Enables the surface visibility lifecycle for an XComponent. Only supports being 
 | Type | Description |
 | -- | -- |
 | int32_t | Returns the status code of the execution. <ul> <li>ARKUI_ERROR_CODE_NO_ERROR the execution is successful.</li> <li>ARKUI_ERROR_CODE_PARAM_INVALID if a parameter error occurs.</li> </ul> |
+
+### OH_ArkUI_XComponent_ReportNodePath()
+
+```c
+int32_t OH_ArkUI_XComponent_ReportNodePath(OH_NativeXComponent *component, const char *path)
+```
+
+**Description**
+
+This interface is used to report the node path information of the XComponent component.
+
+<!--Device-int32_t OH_ArkUI_XComponent_ReportNodePath(OH_NativeXComponent *component, const char *path)--><!--Device-int32_t OH_ArkUI_XComponent_ReportNodePath(OH_NativeXComponent *component, const char *path)-End-->
+
+**System capability**: SystemCapability.ArkUI.ArkUI.Full
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md) *component | [in] indicates the pointer to the [OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md) instance. The value cannot be NULL. |
+| const char *path | [in] indicates the component node path, which cannot be null or empty. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| int32_t | The execution result is returned. <ul> <li>ARKUI_ERROR_CODE_NO_ERROR - Execution succeeded. </li> <li>ARKUI_ERROR_CODE_PARAM_INVALID - Input parameter exception. The component is a null pointer, or the path is a null pointer or a null string. </li> <li>ARKUI_ERROR_CODE_XCOMPONENT_NOT_SUPPORTED - The current XComponent does not support node path reporting. </li> </ul> |
 
 

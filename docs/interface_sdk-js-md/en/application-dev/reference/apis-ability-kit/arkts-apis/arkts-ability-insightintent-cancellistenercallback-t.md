@@ -4,7 +4,7 @@
 type CancelListenerCallback = (reason: CancelReason) => void
 ```
 
-Defines the cancellation listener callback for intent execution. It is registered through [setOnCancelListener](arkts-ability-app-ability-insightintentexecutor-insightintentcancellationsignal-c.md#setoncancellistener).
+Defines the cancellation listener callback for intent execution. It is registered through setOnCancelListener.
 
 **Since:** 26.1.0
 

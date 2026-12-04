@@ -67,3 +67,21 @@ Indicates that the screen lock is unlocked using only the extended authenticatio
 **System capability:** SystemCapability.MiscServices.ScreenLock
 
 **System API:** This is a system API.
+
+## EXTENDED_AUTH_OR_SYSTEM
+
+```TypeScript
+EXTENDED_AUTH_OR_SYSTEM = 3
+```
+
+Indicates that the screen lock is unlocked using the extended or system authentication modes.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-UnlockPolicy-EXTENDED_AUTH_OR_SYSTEM = 3--><!--Device-UnlockPolicy-EXTENDED_AUTH_OR_SYSTEM = 3-End-->
+
+**System capability:** SystemCapability.MiscServices.ScreenLock
+
+**System API:** This is a system API.
