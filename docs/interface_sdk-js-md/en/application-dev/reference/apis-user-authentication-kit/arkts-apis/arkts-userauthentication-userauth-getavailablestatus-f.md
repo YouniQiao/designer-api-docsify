@@ -12,7 +12,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 function getAvailableStatus(authType: UserAuthType, authTrustLevel: AuthTrustLevel): void
 ```
 
-Checks whether the specified authentication capability is supported. This API is used to check whether the current device supports the specified authentication type and authentication trust level. It helps an application determine whether the authentication capability is available before initiating authentication, thereby avoiding unnecessary authentication failures. If the query is successful (no error is thrown), the authentication capability is available. If an error is thrown, the application should determine the cause based on the error code and take appropriate measures.
+Query whether the authentication capability of a specified type and level is supported. This interface is used to check whether the current device supports the specified authentication type and authentication trust level. This helps applications determine whether the authentication capability is available before initiating authentication, preventing unnecessary authentication failures. If the query is successful(no error is thrown), the authentication capability is available. If an error is thrown, the application should Determine the specific cause based on the error code and take corresponding measures.
 
 Error code return sequence description:
 
@@ -43,7 +43,7 @@ If the screen lock password is a 4-digit PIN, the authentication trust level is 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | authType | [UserAuthType](arkts-userauthentication-userauth-userauthtype-e.md) | Yes | Authentication type. This parameter specifies the authentication type to be queried. The options are **FACE**, **FINGERPRINT**, **PIN**, and **COMPANION_DEVICE**. <br>Note: <br>PIN is supported since API version 11. <br>COMPANION_DEVICE query is supported since API version 26.0.0. |
-| authTrustLevel | [AuthTrustLevel](arkts-userauthentication-userauth-authtrustlevel-e.md) | Yes | Authentication trust level. This parameter specifies the authentication trust level to be queried. The valid values are **ATL1(10000)**, **ATL2(20000)**, **ATL3(30000)**, and **ATL4(40000)**. A higher level indicates a higher requirement on the liveness detection capability of the authentication solution. |
+| authTrustLevel | [AuthTrustLevel](arkts-userauthentication-userauth-authtrustlevel-e.md) | Yes | Authentication trust level. This parameter specifies the authentication trust level to be queried. The value can be ATL1(10000), ATL2(20000), ATL3(30000), or ATL4(40000). The higher the level, the higher the liveness detection capability of the certification scheme. |
 
 **Error codes:**
 

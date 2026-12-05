@@ -57,4 +57,4 @@
 - [Test Kit (55)](interface_sdk-js-md/en/application-dev/reference/apis-test-kit/arkts-apis/arkts-test-app-ability-abilitydelegatorregistry.md)
 - [Third_Party (1463)](interface_sdk_c-md/en/application-dev/reference/apis-third_party/c-apis/capi--slohbufferqueuestate-.md)
 - [Universal Keystore Kit (130)](interface_sdk-js-md/en/application-dev/reference/apis-universal-keystore-kit/arkts-apis/arkts-universalkeystore-security-cryptoextensionability.md)
-- [User Authentication Kit (107)](interface_sdk-js-md/en/application-dev/reference/apis-user-authentication-kit/arkts-apis/arkts-userauthentication-app-ability-userauthextensionability.md)
+- [User Authentication Kit (117)](interface_sdk-js-md/en/application-dev/reference/apis-user-authentication-kit/arkts-apis/arkts-userauthentication-app-ability-userauthextensionability.md)

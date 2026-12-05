@@ -110,6 +110,26 @@ Credential enrollment ID. It indicates the original value of **credentialDigest*
 
 **System API:** This is a system API.
 
+## schedules
+
+```TypeScript
+schedules?: userAuth.TokenRedemptionSchedule[]
+```
+
+Redemption schedule for the timed authentication token statement.
+
+**Type:** [userAuth.TokenRedemptionSchedule](arkts-userauthentication-userauth-tokenredemptionschedule-i-sys.md)[]
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AuthToken-schedules?: userAuth.TokenRedemptionSchedule[]--><!--Device-AuthToken-schedules?: userAuth.TokenRedemptionSchedule[]-End-->
+
+**System capability:** SystemCapability.UserIAM.UserAuth.Core
+
+**System API:** This is a system API.
+
 ## secureUid
 
 ```TypeScript

@@ -12,6 +12,24 @@ enum UserAuthType
 
 **系统能力：** SystemCapability.UserIAM.UserAuth.Core
 
+## CUSTOM
+
+```TypeScript
+CUSTOM = 128
+```
+
+自定义认证。用户通过预先配置的三方自定义认证凭据完成认证。主要用于使用UKey、短信、扫码等方式登录设备的场景。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-UserAuthType-CUSTOM = 128--><!--Device-UserAuthType-CUSTOM = 128-End-->
+
+**系统能力：** SystemCapability.UserIAM.UserAuth.Core
+
+**系统接口：** 此接口为系统接口。
+
 ## PRIVATE_PIN
 
 ```TypeScript
@@ -23,6 +41,22 @@ PRIVATE_PIN = 16
 **起始版本：** 14
 
 <!--Device-UserAuthType-PRIVATE_PIN = 16--><!--Device-UserAuthType-PRIVATE_PIN = 16-End-->
+
+**系统能力：** SystemCapability.UserIAM.UserAuth.Core
+
+**系统接口：** 此接口为系统接口。
+
+## RECOVERY_KEY
+
+```TypeScript
+RECOVERY_KEY = 8
+```
+
+恢复密钥。一种特殊的PIN认证类型。用户忘记PIN后，可使用此前录入的恢复密钥重置PIN。
+
+**起始版本：** 26.1.0
+
+<!--Device-UserAuthType-RECOVERY_KEY = 8--><!--Device-UserAuthType-RECOVERY_KEY = 8-End-->
 
 **系统能力：** SystemCapability.UserIAM.UserAuth.Core
 

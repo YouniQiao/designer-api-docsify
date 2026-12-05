@@ -142,6 +142,26 @@ isOnline: boolean
 
 **系统接口：** 此接口为系统接口。
 
+## maxAuthTrustLevel
+
+```TypeScript
+maxAuthTrustLevel?: UserAuth.AuthTrustLevel
+```
+
+设备支持的最大认证信任等级。取值为ATL1（10000）、ATL2（20000）、ATL3（30000）或ATL4（40000）。等级越高，表示认证安全性越强。设备未上报该字段时，该字段不存在。
+
+**类型：** [UserAuth.AuthTrustLevel](arkts-userauthentication-userauth-authtrustlevel-e.md)
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-DeviceStatus-maxAuthTrustLevel?: UserAuth.AuthTrustLevel--><!--Device-DeviceStatus-maxAuthTrustLevel?: UserAuth.AuthTrustLevel-End-->
+
+**系统能力：** SystemCapability.UserIAM.UserAuth.CompanionDeviceAuth
+
+**系统接口：** 此接口为系统接口。
+
 ## supportedBusinessIds
 
 ```TypeScript

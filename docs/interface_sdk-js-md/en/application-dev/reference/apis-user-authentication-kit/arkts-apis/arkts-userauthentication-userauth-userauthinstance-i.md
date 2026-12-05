@@ -380,12 +380,16 @@ try {
 start(): void
 ```
 
-Starts authentication. This API is commonly used in the following service scenarios: initiating identity authentication when a user taps the payment button; performing authentication when a user logs in to an application; confirming identity when a user accesses sensitive data or performs sensitive operations.
+Start authentication. This interface is used in the following service scenarios: Identity authentication is initiated when a user clicks the payment button. Authenticate users when logging in to the application. Identity verification is performed when users access sensitive data or perform sensitive operations.
 
-> **NOTE:** 
-
-> Each **UserAuthInstance** can be used for authentication only once. To perform authentication again, you must
-> obtain a new **UserAuthInstance**.
+> **Note: * *
+> 
+> <ul>
+> <li>A UserAuthInstance can be authenticated only once. If authentication is required again, the
+> UserAuthInstance must be obtained again. </li>
+> <li>When an application needs to initiate background authentication, it needs to apply for
+> ohos.permission.USER_AUTH_FROM_BACKGROUND. This capability and permission are available only to system
+> applications. </li></ul>
 
 **Since:** 10
 

@@ -47,8 +47,10 @@ function verifyAuthToken(authToken: Uint8Array, allowableDuration: number): Prom
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
 | [12500002](../errorcode-useriam.md#12500002-身份认证系统通用错误码) | General operation error. |
+| [12500008](../errorcode-useriam.md#12500008-参数校验失败) | The parameter is out of range. |
 | [12500015](../errorcode-useriam.md#12500015-authtoken完整性校验失败) | AuthToken integrity check failed. |
 | [12500016](../errorcode-useriam.md#12500016-authtoken过期) | AuthToken has expired. |
+| 12500019 | The credential bound to the token is deleted. |
 
 <!--Del-->
 **示例**

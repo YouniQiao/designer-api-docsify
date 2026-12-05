@@ -12,6 +12,24 @@ Enumerates the identity authentication types. This enum defines the authenticati
 
 **System capability:** SystemCapability.UserIAM.UserAuth.Core
 
+## CUSTOM
+
+```TypeScript
+CUSTOM = 128
+```
+
+User-defined authentication: Users are authenticated using pre-configured third-party user-defined authentication credentials. This mode is used to log in to a device through UKey, SMS, or QR code scanning.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-UserAuthType-CUSTOM = 128--><!--Device-UserAuthType-CUSTOM = 128-End-->
+
+**System capability:** SystemCapability.UserIAM.UserAuth.Core
+
+**System API:** This is a system API.
+
 ## PRIVATE_PIN
 
 ```TypeScript
@@ -23,6 +41,22 @@ Privacy PIN. It is a special PIN authentication type, which is generally used fo
 **Since:** 14
 
 <!--Device-UserAuthType-PRIVATE_PIN = 16--><!--Device-UserAuthType-PRIVATE_PIN = 16-End-->
+
+**System capability:** SystemCapability.UserIAM.UserAuth.Core
+
+**System API:** This is a system API.
+
+## RECOVERY_KEY
+
+```TypeScript
+RECOVERY_KEY = 8
+```
+
+Recovery key. A special type of PIN authentication. If the user forgets the PIN, the PIN can be reset using the recovery key that was previously entered.
+
+**Since:** 26.1.0
+
+<!--Device-UserAuthType-RECOVERY_KEY = 8--><!--Device-UserAuthType-RECOVERY_KEY = 8-End-->
 
 **System capability:** SystemCapability.UserIAM.UserAuth.Core
 

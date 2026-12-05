@@ -24,7 +24,7 @@ function getLevel(): ThermalLevel
 
 | 类型 | 说明 |
 | --- | --- |
-| [ThermalLevel](arkts-basicservices-thermal-thermallevel-e.md) | 当前设备的热档位等级，反映设备的温度状态，可用于指导业务的热控策略调整。 |
+| [ThermalLevel](arkts-basicservices-thermal-thermallevel-e.md) | 当前设备的热档位等级，反映设备的温度状态，可用于指导业务的热控策略调整。返回枚举值以外的值时表示获取当前设备的热档位失败。 |
 
 **示例**
 

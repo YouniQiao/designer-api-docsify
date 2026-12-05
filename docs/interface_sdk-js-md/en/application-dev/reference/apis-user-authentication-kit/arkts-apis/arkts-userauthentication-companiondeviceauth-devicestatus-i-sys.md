@@ -142,6 +142,26 @@ Device online status. The value **true** indicates that the device is online and
 
 **System API:** This is a system API.
 
+## maxAuthTrustLevel
+
+```TypeScript
+maxAuthTrustLevel?: UserAuth.AuthTrustLevel
+```
+
+Maximum authentication trust level supported by the device. The value can be ATL1(10000), ATL2(20000), ATL3(30000), or ATL4(40000). The higher the level, the stronger the authentication security. If the device does not report this field, this field does not exist.
+
+**Type:** [UserAuth.AuthTrustLevel](arkts-userauthentication-userauth-authtrustlevel-e.md)
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-DeviceStatus-maxAuthTrustLevel?: UserAuth.AuthTrustLevel--><!--Device-DeviceStatus-maxAuthTrustLevel?: UserAuth.AuthTrustLevel-End-->
+
+**System capability:** SystemCapability.UserIAM.UserAuth.CompanionDeviceAuth
+
+**System API:** This is a system API.
+
 ## supportedBusinessIds
 
 ```TypeScript

@@ -56,7 +56,7 @@ const batteryTemperature: number
 const chargingStatus: BatteryChargeState
 ```
 
-表示当前设备电池的充电状态。
+表示当前设备电池的充电状态。返回枚举值以外的值表示获取当前设备电池的充电状态失败。
 
 **类型：** [BatteryChargeState](arkts-basicservices-batteryinfo-batterychargestate-e.md)
 
@@ -74,7 +74,7 @@ const chargingStatus: BatteryChargeState
 const healthStatus: BatteryHealthState
 ```
 
-表示当前设备电池的健康状态。
+表示当前设备电池的健康状态。返回枚举值以外的值表示获取当前设备电池的健康状态失败。
 
 **类型：** [BatteryHealthState](arkts-basicservices-batteryinfo-batteryhealthstate-e.md)
 
@@ -90,7 +90,7 @@ const healthStatus: BatteryHealthState
 const isBatteryPresent: boolean
 ```
 
-表示当前设备是否支持电池以及电池是否在位。true表示设备支持电池且电池在位，false表示设备不支持电池或电池不在位，默认为false。
+表示当前设备是否支持电池以及电池是否在位。true表示设备支持电池且电池在位，false表示设备不支持电池或电池不在位。
 
 **类型：** boolean
 
@@ -122,7 +122,7 @@ const nowCurrent: number
 const pluggedType: BatteryPluggedType
 ```
 
-表示当前设备连接的充电器类型。
+表示当前设备连接的充电器类型。返回枚举值以外的值表示获取当前设备连接的充电器类型失败。
 
 **类型：** [BatteryPluggedType](arkts-basicservices-batteryinfo-batterypluggedtype-e.md)
 

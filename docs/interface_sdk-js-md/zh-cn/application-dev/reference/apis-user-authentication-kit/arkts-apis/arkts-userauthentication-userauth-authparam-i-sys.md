@@ -18,6 +18,44 @@ interface AuthParam
 import { userAuth } from '@kit.UserAuthenticationKit';
 ```
 
+## additionalInfo
+
+```TypeScript
+additionalInfo?: string
+```
+
+身份认证的附加信息，默认为undefined。最大长度为10000字符。
+
+**类型：** string
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-AuthParam-additionalInfo?: string--><!--Device-AuthParam-additionalInfo?: string-End-->
+
+**系统能力：** SystemCapability.UserIAM.UserAuth.Core
+
+**系统接口：** 此接口为系统接口。
+
+## authIntent
+
+```TypeScript
+authIntent?: AuthIntent
+```
+
+认证意图，默认为undefined。
+
+**类型：** [AuthIntent](arkts-userauthentication-userauth-authintent-e-sys.md)
+
+**起始版本：** 26.1.0
+
+<!--Device-AuthParam-authIntent?: AuthIntent--><!--Device-AuthParam-authIntent?: AuthIntent-End-->
+
+**系统能力：** SystemCapability.UserIAM.UserAuth.Core
+
+**系统接口：** 此接口为系统接口。
+
 ## credentialIdList
 
 ```TypeScript
@@ -33,6 +71,44 @@ credentialIdList?: Uint8Array[]
 **模型约束：** 此接口仅可在Stage模型下使用。
 
 <!--Device-AuthParam-credentialIdList?: Uint8Array[]--><!--Device-AuthParam-credentialIdList?: Uint8Array[]-End-->
+
+**系统能力：** SystemCapability.UserIAM.UserAuth.Core
+
+**系统接口：** 此接口为系统接口。
+
+## remoteAuthOptions
+
+```TypeScript
+remoteAuthOptions?: RemoteAuthOptions
+```
+
+远程认证选项，默认为undefined。不能与scheduledAuthTokenOptions同时指定。该参数仅系统认证支持（例如[getSystemUserAuthInstance](arkts-userauthentication-userauth-getsystemuserauthinstance-f-sys.md)）；在[getUserAuthInstance](arkts-userauthentication-userauth-getuserauthinstance-f.md)中指定会导致参数错误。
+
+**类型：** [RemoteAuthOptions](arkts-userauthentication-userauth-remoteauthoptions-i-sys.md)
+
+**起始版本：** 26.1.0
+
+<!--Device-AuthParam-remoteAuthOptions?: RemoteAuthOptions--><!--Device-AuthParam-remoteAuthOptions?: RemoteAuthOptions-End-->
+
+**系统能力：** SystemCapability.UserIAM.UserAuth.Core
+
+**系统接口：** 此接口为系统接口。
+
+## scheduledAuthTokenOptions
+
+```TypeScript
+scheduledAuthTokenOptions?: TokenRedemptionSchedule[]
+```
+
+签发定时认证令牌的选项，默认为undefined。不指定时签发普通认证令牌。不能与remoteAuthOptions同时指定。该参数仅系统认证支持（例如[getSystemUserAuthInstance](arkts-userauthentication-userauth-getsystemuserauthinstance-f-sys.md)）；在[getUserAuthInstance](arkts-userauthentication-userauth-getuserauthinstance-f.md)中指定会导致参数错误。
+
+**类型：** [TokenRedemptionSchedule](arkts-userauthentication-userauth-tokenredemptionschedule-i-sys.md)[]
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-AuthParam-scheduledAuthTokenOptions?: TokenRedemptionSchedule[]--><!--Device-AuthParam-scheduledAuthTokenOptions?: TokenRedemptionSchedule[]-End-->
 
 **系统能力：** SystemCapability.UserIAM.UserAuth.Core
 

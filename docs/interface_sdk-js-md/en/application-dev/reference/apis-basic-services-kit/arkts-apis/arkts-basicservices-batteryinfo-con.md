@@ -92,8 +92,6 @@ const isBatteryPresent: boolean
 
 Whether the battery is supported or present. The value **true** means that the battery is supported or present; **false** means the opposite.
 
-Default value: **false**.
-
 **Type:** boolean
 
 **Since:** 7

@@ -377,7 +377,9 @@ start(): void
 
 > **说明：** 
 > 
-> 每个UserAuthInstance只能进行一次认证，需要再次认证时，必须重新获取UserAuthInstance。
+> <ul>
+> <li>每个UserAuthInstance只能进行一次认证，需要再次认证时，必须重新获取UserAuthInstance。</li>
+> <li>当应用需要发起后台认证时，需申请ohos.permission.USER_AUTH_FROM_BACKGROUND，该能力及权限仅面向系统应用开放。</li></ul>
 
 **起始版本：** 10
 

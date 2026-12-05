@@ -4,9 +4,7 @@
 enum UserRecognitionStatus
 ```
 
-Enumerates the user recognition statuses.
-
-**Device behavior difference:** This API can be called normally only on car devices and returns null on other device types.
+User identification status enumeration.
 
 **Since:** 26.0.1
 

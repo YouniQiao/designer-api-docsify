@@ -85,6 +85,8 @@
 <!--Del-->
 - [@ohos.userIAM.userAccessCtrl(User Access Control)](arkts-userauthentication-useriam-useraccessctrl.md)<!--DelEnd-->
   <!--Del-->
+  - [redeemScheduledAuthToken(system api)](arkts-userauthentication-useraccessctrl-redeemscheduledauthtoken-f-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [verifyAuthToken(system api)](arkts-userauthentication-useraccessctrl-verifyauthtoken-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [AuthToken(system api)](arkts-userauthentication-useraccessctrl-authtoken-i-sys.md)<!--DelEnd-->
@@ -94,6 +96,8 @@
   - [getAuthLockState](arkts-userauthentication-userauth-getauthlockstate-f.md)
   - [getAvailableStatus](arkts-userauthentication-userauth-getavailablestatus-f.md)
   - [getEnrolledState](arkts-userauthentication-userauth-getenrolledstate-f.md)
+  <!--Del-->
+  - [getSystemUserAuthInstance(system api)](arkts-userauthentication-userauth-getsystemuserauthinstance-f-sys.md)<!--DelEnd-->
   - [getUserAuthInstance](arkts-userauthentication-userauth-getuserauthinstance-f.md)
   <!--Del-->
   - [getUserAuthWidgetMgr(system api)](arkts-userauthentication-userauth-getuserauthwidgetmgr-f-sys.md)<!--DelEnd-->
@@ -114,15 +118,27 @@
   <!--Del-->
   - [AuthParam(system api)](arkts-userauthentication-userauth-authparam-i-sys.md)<!--DelEnd-->
   - [AuthTipInfo](arkts-userauthentication-userauth-authtipinfo-i.md)
+  <!--Del-->
+  - [AuthTipInfo(system api)](arkts-userauthentication-userauth-authtipinfo-i-sys.md)<!--DelEnd-->
   - [EnrolledState](arkts-userauthentication-userauth-enrolledstate-i.md)
   - [IAuthCallback](arkts-userauthentication-userauth-iauthcallback-i.md)
   <!--Del-->
   - [IAuthWidgetCallback(system api)](arkts-userauthentication-userauth-iauthwidgetcallback-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [IRemoteAuthCallback(system api)](arkts-userauthentication-userauth-iremoteauthcallback-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [RedemptionWindow(system api)](arkts-userauthentication-userauth-redemptionwindow-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [RemoteAuthOptions(system api)](arkts-userauthentication-userauth-remoteauthoptions-i-sys.md)<!--DelEnd-->
   - [ReuseUnlockResult](arkts-userauthentication-userauth-reuseunlockresult-i.md)
+  <!--Del-->
+  - [SystemUserAuthInstance(system api)](arkts-userauthentication-userauth-systemuserauthinstance-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [TokenRedemptionSchedule(system api)](arkts-userauthentication-userauth-tokenredemptionschedule-i-sys.md)<!--DelEnd-->
   - [UserAuthInstance](arkts-userauthentication-userauth-userauthinstance-i.md)
   - [UserAuthResult](arkts-userauthentication-userauth-userauthresult-i.md)
+  <!--Del-->
+  - [UserAuthResult(system api)](arkts-userauthentication-userauth-userauthresult-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [UserAuthWidgetMgr(system api)](arkts-userauthentication-userauth-userauthwidgetmgr-i-sys.md)<!--DelEnd-->
   - [UserRecognitionMgr](arkts-userauthentication-userauth-userrecognitionmgr-i.md)
@@ -137,6 +153,7 @@
   - [AuthResultInfo](arkts-userauthentication-userauth-authresultinfo-i.md)
   - [IUserAuthCallback](arkts-userauthentication-userauth-iuserauthcallback-i.md)
   - [TipInfo](arkts-userauthentication-userauth-tipinfo-i.md)
+  - [AuthCallbackOnResultFunc](arkts-userauthentication-userauth-authcallbackonresultfunc-t.md)
   - [AuthTipCallback](arkts-userauthentication-userauth-authtipcallback-t.md)
   <!--Del-->
   - [ResultCallback(system api)](arkts-userauthentication-userauth-resultcallback-t-sys.md)<!--DelEnd-->
@@ -147,6 +164,8 @@
   - [AuthType](arkts-userauthentication-userauth-authtype-t.md)
   - [EventInfo](arkts-userauthentication-userauth-eventinfo-t.md)
   - [SecureLevel](arkts-userauthentication-userauth-securelevel-t.md)
+  <!--Del-->
+  - [AuthIntent(system api)](arkts-userauthentication-userauth-authintent-e-sys.md)<!--DelEnd-->
   - [AuthTrustLevel](arkts-userauthentication-userauth-authtrustlevel-e.md)
   <!--Del-->
   - [NoticeType(system api)](arkts-userauthentication-userauth-noticetype-e-sys.md)<!--DelEnd-->

@@ -6,8 +6,6 @@ enum UserRecognitionStatus
 
 用户识别状态枚举。
 
-**设备行为差异：** 该接口仅在Car设备中可正常调用，在其他设备类型中返回null。
-
 **起始版本：** 26.0.1
 
 <!--Device-userAuth-enum UserRecognitionStatus--><!--Device-userAuth-enum UserRecognitionStatus-End-->

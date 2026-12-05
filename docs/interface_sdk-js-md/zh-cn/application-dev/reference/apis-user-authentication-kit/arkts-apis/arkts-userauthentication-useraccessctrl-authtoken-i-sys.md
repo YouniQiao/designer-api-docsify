@@ -110,6 +110,26 @@ enrolledId?: bigint
 
 **系统接口：** 此接口为系统接口。
 
+## schedules
+
+```TypeScript
+schedules?: userAuth.TokenRedemptionSchedule[]
+```
+
+定时认证令牌声明的兑换计划。
+
+**类型：** [userAuth.TokenRedemptionSchedule](arkts-userauthentication-userauth-tokenredemptionschedule-i-sys.md)[]
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-AuthToken-schedules?: userAuth.TokenRedemptionSchedule[]--><!--Device-AuthToken-schedules?: userAuth.TokenRedemptionSchedule[]-End-->
+
+**系统能力：** SystemCapability.UserIAM.UserAuth.Core
+
+**系统接口：** 此接口为系统接口。
+
 ## secureUid
 
 ```TypeScript

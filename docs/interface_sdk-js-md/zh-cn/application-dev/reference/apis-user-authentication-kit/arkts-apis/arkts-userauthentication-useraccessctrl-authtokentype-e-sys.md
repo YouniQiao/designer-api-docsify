@@ -61,3 +61,21 @@ TOKEN_TYPE_LOCAL_RESIGN = 1
 **系统能力：** SystemCapability.UserIAM.UserAuth.Core
 
 **系统接口：** 此接口为系统接口。
+
+## TOKEN_TYPE_SCHEDULED_AUTH
+
+```TypeScript
+TOKEN_TYPE_SCHEDULED_AUTH = 3
+```
+
+定时认证令牌。可在声明的兑换计划窗口内兑换为实时认证令牌。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-AuthTokenType-TOKEN_TYPE_SCHEDULED_AUTH = 3--><!--Device-AuthTokenType-TOKEN_TYPE_SCHEDULED_AUTH = 3-End-->
+
+**系统能力：** SystemCapability.UserIAM.UserAuth.Core
+
+**系统接口：** 此接口为系统接口。

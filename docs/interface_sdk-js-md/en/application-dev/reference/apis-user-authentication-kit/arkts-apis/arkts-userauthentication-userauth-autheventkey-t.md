@@ -18,5 +18,5 @@ It consists of the fields in **Type** in the following table.
 
 | Type | Description |
 | --- | --- |
-| 'result' | If the first parameter of [on](arkts-userauthentication-userauth-authinstance-i.md#on) is **tip**, the [callback](arkts-userauthentication-userauth-authevent-i.md#callback) returns the authentication tip information. |
-| 'tip' |  |
+| 'result' | When the first parameter of the [on](arkts-userauthentication-userauth-authinstance-i.md#on) interface is result: [callback](arkts-userauthentication-userauth-authevent-i.md#callback) Callback to return the authentication result. |
+| 'tip' | When the first parameter of the [on](arkts-userauthentication-userauth-authinstance-i.md#on) interface is tip: [callback](arkts-userauthentication-userauth-authevent-i.md#callback) Callback to return the prompt information in the authentication operation. |

@@ -29,6 +29,7 @@ import { userAccessCtrl } from '@kit.UserAuthenticationKit';
 
 | Name | Description |
 | --- | --- |
+| [redeemScheduledAuthToken](arkts-userauthentication-useraccessctrl-redeemscheduledauthtoken-f-sys.md#redeemscheduledauthtoken-1) | Redeem the timed authentication token to obtain the real-time authentication token. Use Promise asynchronous callbacks. Redemption succeeds only when the integrity of the timing authentication token is verified, the current time is within the redemption window, and the credentials bound to the token are still valid. The validity period of the redeemed authentication token is determined by the system policy and cannot exceed schedule.validEndTime. This interface can be invoked multiple times in a redemption window. The token returned for each redemption has different issuing time and takes effect independently. The redeemed token can be verified by [verifyAuthToken](arkts-userauthentication-useraccessctrl-verifyauthtoken-f-sys.md). |
 | [verifyAuthToken](arkts-userauthentication-useraccessctrl-verifyauthtoken-f-sys.md#verifyauthtoken-1) | Verifies an authentication token. This API is used to verify the validity of an **AuthToken**, including the integrity and validity check. After the verification is successful, the detailed information about the parsed **AuthToken** is returned. This API uses a promise to return the result. |
 <!--DelEnd-->
 

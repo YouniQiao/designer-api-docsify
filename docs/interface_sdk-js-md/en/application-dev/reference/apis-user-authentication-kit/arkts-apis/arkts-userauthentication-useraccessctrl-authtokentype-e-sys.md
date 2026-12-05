@@ -61,3 +61,21 @@ Local resigning token. It is an authentication token signed based on the reused 
 **System capability:** SystemCapability.UserIAM.UserAuth.Core
 
 **System API:** This is a system API.
+
+## TOKEN_TYPE_SCHEDULED_AUTH
+
+```TypeScript
+TOKEN_TYPE_SCHEDULED_AUTH = 3
+```
+
+Timed authentication token. Redeemable for real-time authentication tokens within the claimed redemption schedule window.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AuthTokenType-TOKEN_TYPE_SCHEDULED_AUTH = 3--><!--Device-AuthTokenType-TOKEN_TYPE_SCHEDULED_AUTH = 3-End-->
+
+**System capability:** SystemCapability.UserIAM.UserAuth.Core
+
+**System API:** This is a system API.
