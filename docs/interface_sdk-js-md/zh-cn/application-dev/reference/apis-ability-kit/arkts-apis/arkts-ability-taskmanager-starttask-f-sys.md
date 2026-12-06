@@ -9,7 +9,7 @@ import { taskManager } from '@kit.AbilityKit';
 ## startTask
 
 ```TypeScript
-function startTask(taskId: string): Promise<void>
+function startTask(taskId: string, taskOptions?: TaskOptions): Promise<void>
 ```
 
 以指定任务ID启动任务。任务立即激活，归因到该任务的进程由系统统一调度。任务持续存活，直至调用finishTask或系统自动结束（如任务超时、创建者进程退出）。若指定任务ID的任务已存在，该promise被拒绝。
@@ -18,7 +18,7 @@ function startTask(taskId: string): Promise<void>
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-<!--Device-taskManager-function startTask(taskId: string): Promise<void>--><!--Device-taskManager-function startTask(taskId: string): Promise<void>-End-->
+<!--Device-taskManager-function startTask(taskId: string, taskOptions?: TaskOptions): Promise<void>--><!--Device-taskManager-function startTask(taskId: string, taskOptions?: TaskOptions): Promise<void>-End-->
 
 **系统能力：** SystemCapability.Ability.AgentRuntime.Core
 
@@ -29,6 +29,7 @@ function startTask(taskId: string): Promise<void>
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | taskId | string | 是 | 任务ID，作为任务执行期间所拉起进程的归因主键。长度范围为 1~256 个字符。 |
+| taskOptions | [TaskOptions](arkts-ability-taskmanager-taskoptions-i-sys.md) | 否 | 任务启动配置，可选，字段约束见TaskOptions。 |
 
 **返回值：**
 

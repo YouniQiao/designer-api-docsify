@@ -928,6 +928,8 @@
   - [finishTask(system api)](arkts-ability-taskmanager-finishtask-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [startTask(system api)](arkts-ability-taskmanager-starttask-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [TaskOptions(system api)](arkts-ability-taskmanager-taskoptions-i-sys.md)<!--DelEnd-->
 - [@ohos.app.appstartup.StartupConfig(AppStartup Configuration)](arkts-ability-app-appstartup-startupconfig.md)
   - [StartupConfig](arkts-ability-app-appstartup-startupconfig-startupconfig-i.md)
 - [@ohos.app.appstartup.StartupConfigEntry(AppStartup Configuration Entry)](arkts-ability-app-appstartup-startupconfigentry.md)

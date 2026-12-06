@@ -902,6 +902,8 @@
   - [finishTask（系统接口）](arkts-ability-taskmanager-finishtask-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [startTask（系统接口）](arkts-ability-taskmanager-starttask-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [TaskOptions（系统接口）](arkts-ability-taskmanager-taskoptions-i-sys.md)<!--DelEnd-->
 - [@ohos.app.appstartup.StartupConfig（启动框架配置信息）](arkts-ability-app-appstartup-startupconfig.md)
   - [StartupConfig](arkts-ability-app-appstartup-startupconfig-startupconfig-i.md)
 - [@ohos.app.appstartup.StartupConfigEntry（启动框架配置）](arkts-ability-app-appstartup-startupconfigentry.md)

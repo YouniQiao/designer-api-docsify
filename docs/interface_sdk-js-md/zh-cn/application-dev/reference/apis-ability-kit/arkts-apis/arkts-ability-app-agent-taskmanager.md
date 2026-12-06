@@ -26,3 +26,11 @@ import { taskManager } from '@kit.AbilityKit';
 | [finishTask](arkts-ability-taskmanager-finishtask-f-sys.md#finishtask-1) | 以指定任务ID结束任务。撤销对归因到该任务的进程施加的资源管控，恢复进程的调度状态。任务不存在或已结束时，该promise被拒绝。 |
 | [startTask](arkts-ability-taskmanager-starttask-f-sys.md#starttask-1) | 以指定任务ID启动任务。任务立即激活，归因到该任务的进程由系统统一调度。任务持续存活，直至调用finishTask或系统自动结束（如任务超时、创建者进程退出）。若指定任务ID的任务已存在，该promise被拒绝。 |
 <!--DelEnd-->
+
+<!--Del-->
+### 接口（系统接口）
+
+| 名称 | 说明 |
+| --- | --- |
+| [TaskOptions](arkts-ability-taskmanager-taskoptions-i-sys.md) | 任务启动配置。 |
+<!--DelEnd-->

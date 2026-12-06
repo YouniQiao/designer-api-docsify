@@ -9,7 +9,7 @@ import { taskManager } from '@kit.AbilityKit';
 ## startTask
 
 ```TypeScript
-function startTask(taskId: string): Promise<void>
+function startTask(taskId: string, taskOptions?: TaskOptions): Promise<void>
 ```
 
 Starts a task with the specified task ID. The task is activated immediately, and the processes attributed to the task are centrally scheduled by the system. The task remains active until finishTask is called or the task is automatically ended by the system (for example, when the task times out or the creator process exits). If a task with the specified task ID already exists, this promise is rejected.
@@ -18,7 +18,7 @@ Starts a task with the specified task ID. The task is activated immediately, and
 
 **Model restriction:** This API can be used only in the stage model.
 
-<!--Device-taskManager-function startTask(taskId: string): Promise<void>--><!--Device-taskManager-function startTask(taskId: string): Promise<void>-End-->
+<!--Device-taskManager-function startTask(taskId: string, taskOptions?: TaskOptions): Promise<void>--><!--Device-taskManager-function startTask(taskId: string, taskOptions?: TaskOptions): Promise<void>-End-->
 
 **System capability:** SystemCapability.Ability.AgentRuntime.Core
 
@@ -29,6 +29,7 @@ Starts a task with the specified task ID. The task is activated immediately, and
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | taskId | string | Yes | ID of the task, which is used as the attribution key for the processes launched during the task execution. The value must contain 1 to 256 characters. |
+| taskOptions | [TaskOptions](arkts-ability-taskmanager-taskoptions-i-sys.md) | No | Task start configuration. This parameter is optional. For details about the field constraints, see TaskOptions. |
 
 **Return value:**
 
