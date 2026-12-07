@@ -48,6 +48,24 @@ Center dialog box.
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
+## CENTER_LARGE
+
+```TypeScript
+CENTER_LARGE = 5
+```
+
+Large-size centered dialog box. The default size of the dialog box is 85% of the window width and height. If the current window width is less than 600vp, it switches to the bottom style, that is, consistent with BOTTOM.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
+
+<!--Device-SheetType-CENTER_LARGE = 5--><!--Device-SheetType-CENTER_LARGE = 5-End-->
+
+**System capability:** SystemCapability.ArkUI.ArkUI.Full
+
 ## CONTENT_COVER
 
 ```TypeScript

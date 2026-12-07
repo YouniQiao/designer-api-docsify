@@ -150,6 +150,24 @@ Proxy configuration. By default, the system network proxy is used.
 
 **System capability:** SystemCapability.Communication.NetStack
 
+## serverName
+
+```TypeScript
+serverName?: string
+```
+
+The domain name to send as Server Name Indication (SNI) during the TLS handshake for a WSS connection (a WebSocket connection encrypted with TLS). Set this parameter when connecting directly to an IP address so the server can select the appropriate certificate. <br>- If set, the client uses this domain name as SNI and as the hostname in the Host header of the handshake request. The Host header follows the existing port rules. Any custom Host header in `header` is removed, and all other request headers are preserved. <br>- If unset, the client uses the hostname from [url](arkts-network-websocket-websocket-i.md#connect-3) (the domain name or IP address without the port) for both SNI and the Host header. <br>- This parameter is read and applied when you call [WebSocket.connect()] [connect](arkts-network-websocket-websocket-i.md#connect-3). Changes after the connection is established have no effect on that connection. To apply a change, close the current connection and call WebSocket.connect() again. <br>- This parameter applies only to encrypted WSS connections. Plaintext WebSocket connections ignore it. <br>- An invalid value, such as an IP address, an invalid domain name, or a value longer than 127 bytes, is treated as unset. The maximum length is 127 bytes. The default value is `undefined`.
+
+**Type:** string
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-WebSocketRequestOptions-serverName?: string--><!--Device-WebSocketRequestOptions-serverName?: string-End-->
+
+**System capability:** SystemCapability.Communication.NetStack
+
 ## skipServerCertVerification
 
 ```TypeScript

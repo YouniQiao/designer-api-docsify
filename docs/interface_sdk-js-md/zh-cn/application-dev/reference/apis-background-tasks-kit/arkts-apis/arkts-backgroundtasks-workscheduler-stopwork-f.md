@@ -27,7 +27,7 @@ function stopWork(work: WorkInfo, needCancel?: boolean): void
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | work | [WorkInfo](arkts-backgroundtasks-workscheduler-workinfo-i.md) | 是 | 要停止或移除的延迟任务。 |
-| needCancel | boolean | 否 | 是否需要移除任务。  true表示停止并移除，false表示只停止不移除。默认为false。如果任务后续不再需要，建议设置为true以释放系统资源；如果任务可能需要重新触发，建议设置为false。 |
+| needCancel | boolean | 否 | 是否移除任务，默认为false。设为true时将停止并移除任务，彻底释放系统资源，适用于后续不再使用的任务；设为false时仅停止任务而不移除，适用于未来可能需要重新触发的场景。 |
 
 **错误码：**
 

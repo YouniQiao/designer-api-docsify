@@ -48,6 +48,24 @@ CENTER = 1
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
+## CENTER_LARGE
+
+```TypeScript
+CENTER_LARGE = 5
+```
+
+居中的大尺寸弹窗。此时弹窗的默认尺寸为窗口宽高的85%。如果当前窗口宽度小于600vp，则切换为底部样式，即和BOTTOM保持一致。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-SheetType-CENTER_LARGE = 5--><!--Device-SheetType-CENTER_LARGE = 5-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
 ## CONTENT_COVER
 
 ```TypeScript

@@ -34,10 +34,10 @@ import { statistics } from '@kit.NetworkKit';
 | [getAllRxBytes](arkts-network-statistics-getallrxbytes-f.md#getallrxbytes-2) | 获取所有网卡从最近一次开机开始至接口调用时刻的下行流量总和（单位：字节）。使用Promise异步回调。 |
 | [getAllTxBytes](arkts-network-statistics-getalltxbytes-f.md#getalltxbytes-1) | 获取所有网卡从最近一次开机开始至接口调用时刻的上行流量总和（单位：字节）。使用callback异步回调。 |
 | [getAllTxBytes](arkts-network-statistics-getalltxbytes-f.md#getalltxbytes-2) | 获取所有网卡从最近一次开机开始至接口调用时刻的上行流量总和（单位：字节）。使用Promise异步回调。 |
-| [getCellularRxBytes](arkts-network-statistics-getcellularrxbytes-f.md#getcellularrxbytes-1) | 获取当前已处于连接状态的蜂窝网络对应的网卡从最近一次开机开始至接口调用时刻的下行流量总和（单位：字节）。使用callback异步回调。 |
-| [getCellularRxBytes](arkts-network-statistics-getcellularrxbytes-f.md#getcellularrxbytes-2) | 获取当前已处于连接状态的蜂窝网络对应的网卡从最近一次开机开始至接口调用时刻的下行流量总和（单位：字节）。使用Promise异步回调。 |
-| [getCellularTxBytes](arkts-network-statistics-getcellulartxbytes-f.md#getcellulartxbytes-1) | 获取当前已处于连接状态的蜂窝网络对应的网卡从最近一次开机开始至接口调用时刻的上行流量总和（单位：字节）。使用callback异步回调。 |
-| [getCellularTxBytes](arkts-network-statistics-getcellulartxbytes-f.md#getcellulartxbytes-2) | 获取当前已处于连接状态的蜂窝网络对应的网卡从最近一次开机开始至接口调用时刻的上行流量总和（单位：字节）。使用Promise异步回调。 |
+| [getCellularRxBytes](arkts-network-statistics-getcellularrxbytes-f.md#getcellularrxbytes-1) | 获取蜂窝网络从最近一次开机开始至接口调用时刻的下行流量总和（单位：字节）。使用callback异步回调。 |
+| [getCellularRxBytes](arkts-network-statistics-getcellularrxbytes-f.md#getcellularrxbytes-2) | 获取蜂窝网络从最近一次开机开始至接口调用时刻的下行流量总和（单位：字节）。使用Promise异步回调。 |
+| [getCellularTxBytes](arkts-network-statistics-getcellulartxbytes-f.md#getcellulartxbytes-1) | 获取蜂窝网络从最近一次开机开始至接口调用时刻的上行流量总和（单位：字节）。使用callback异步回调。 |
+| [getCellularTxBytes](arkts-network-statistics-getcellulartxbytes-f.md#getcellulartxbytes-2) | 获取蜂窝网络从最近一次开机开始至接口调用时刻的上行流量总和（单位：字节）。使用Promise异步回调。 |
 | [getIfaceRxBytes](arkts-network-statistics-getifacerxbytes-f.md#getifacerxbytes-1) | 获取指定网卡从最近一次开机开始至接口调用时刻的下行流量总和（单位：字节）。使用callback异步回调。 |
 | [getIfaceRxBytes](arkts-network-statistics-getifacerxbytes-f.md#getifacerxbytes-2) | 获取指定网卡从最近一次开机开始至接口调用时刻的下行流量总和（单位：字节）。使用Promise异步回调。 |
 | [getIfaceTxBytes](arkts-network-statistics-getifacetxbytes-f.md#getifacetxbytes-1) | 获取指定网卡从最近一次开机开始至接口调用时刻的上行流量总和（单位：字节）。使用callback异步回调。 |

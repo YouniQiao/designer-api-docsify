@@ -144,6 +144,26 @@ networkProtocolName: string
 
 **系统能力：** SystemCapability.Communication.NetStack
 
+## receivedTotalBytes
+
+```TypeScript
+receivedTotalBytes?: number
+```
+
+request请求过程中实际接收的总字节数，包括状态行、响应头和响应体。仅统计本次请求（重定向各跳合并计算为一次请求），不包含连接复用期间其他请求的数据量。其中响应体按实际传输字节统计：压缩传输时为压缩后的字节数，不按解压后的响应体大小统计；分块传输时为去除分块编码开销后的响应体字节数。在重定向场景下为各跳响应头字节数之和加最后一跳响应体字节数。当未发生实际网络传输（如缓存命中、拦截器短路）或无法获取时，返回0。
+
+取值范围：[0, 9223372036854775807]，单位为Byte。
+
+**类型：** number
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-ConnectionExtraInfo-receivedTotalBytes?: long--><!--Device-ConnectionExtraInfo-receivedTotalBytes?: long-End-->
+
+**系统能力：** SystemCapability.Communication.NetStack
+
 ## redirectCount
 
 ```TypeScript
@@ -195,6 +215,26 @@ request请求过程中的服务端端口，取值范围[1, 65535]。
 **模型约束：** 此接口仅可在Stage模型下使用。
 
 <!--Device-ConnectionExtraInfo-remotePort: int--><!--Device-ConnectionExtraInfo-remotePort: int-End-->
+
+**系统能力：** SystemCapability.Communication.NetStack
+
+## sentTotalBytes
+
+```TypeScript
+sentTotalBytes?: number
+```
+
+request请求过程中实际发送的总字节数，包括请求行、请求头和请求体。仅统计本次请求（重定向各跳合并计算为一次请求），不包含连接复用期间其他请求的数据量。在重定向场景下为各跳请求字节数之和。当未发生实际网络传输（如缓存命中、拦截器短路）或无法获取时，返回0。
+
+取值范围：[0, 9223372036854775807]，单位为Byte。
+
+**类型：** number
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-ConnectionExtraInfo-sentTotalBytes?: long--><!--Device-ConnectionExtraInfo-sentTotalBytes?: long-End-->
 
 **系统能力：** SystemCapability.Communication.NetStack
 

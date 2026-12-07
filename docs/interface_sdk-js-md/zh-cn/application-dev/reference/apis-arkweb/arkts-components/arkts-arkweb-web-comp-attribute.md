@@ -1869,7 +1869,9 @@ onContextMenuUpdate(callback: OnContextMenuUpdateCallback)
 
 注册回调，在内核异步更新上下文菜单项状态时调用。内核完成异步处理后触发该回调，通知应用更新菜单项的显示状态。
 
-shouldOfferLinkToText()方法返回同步初始值，此回调提供异步最终值，两者互补。
+shouldOfferLinkToText()方法返回的是同步初始值，而此回调提供的是异步最终值，两者互为补充。
+
+在单次上下文菜单会话期间，此回调可能被多次调用，每个被内核异步更新状态的菜单项各触发一次。回调绑定于Web组件生命周期，组件销毁时自动释放。
 
 **起始版本：** 26.1.0
 

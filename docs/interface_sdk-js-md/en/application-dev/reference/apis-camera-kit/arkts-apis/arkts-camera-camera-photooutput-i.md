@@ -237,11 +237,11 @@ Configures the C2PA signature settings. This API enables or disables C2PA signat
 
 Before calling this API, check whether C2PA signature is supported by calling [isC2PASignatureSupported](#isc2pasignaturesupported).
 
-**Since:** 26.0.1
+**Since:** 26.1.0
 
 **Model restriction:** This API can be used only in the stage model.
 
-**Atomic service API:** This API can be used in atomic services since API version 26.0.1.
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
 
 <!--Device-PhotoOutput-configureC2PASignature(enableC2PA: boolean, config?: C2PASignatureConfig): void--><!--Device-PhotoOutput-configureC2PASignature(enableC2PA: boolean, config?: C2PASignatureConfig): void-End-->
 
@@ -650,11 +650,11 @@ isC2PASignatureSupported(): boolean
 
 Checks whether C2PA signature is supported.
 
-**Since:** 26.0.1
+**Since:** 26.1.0
 
 **Model restriction:** This API can be used only in the stage model.
 
-**Atomic service API:** This API can be used in atomic services since API version 26.0.1.
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
 
 <!--Device-PhotoOutput-isC2PASignatureSupported(): boolean--><!--Device-PhotoOutput-isC2PASignatureSupported(): boolean-End-->
 

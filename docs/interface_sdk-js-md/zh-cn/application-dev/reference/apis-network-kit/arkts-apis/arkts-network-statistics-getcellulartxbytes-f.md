@@ -12,11 +12,12 @@ import { statistics } from '@kit.NetworkKit';
 function getCellularTxBytes(callback: AsyncCallback<number>): void
 ```
 
-获取当前已处于连接状态的蜂窝网络对应的网卡从最近一次开机开始至接口调用时刻的上行流量总和（单位：字节）。使用callback异步回调。
+获取蜂窝网络从最近一次开机开始至接口调用时刻的上行流量总和（单位：字节）。使用callback异步回调。
 
 > **说明：** 
 > 
-> 本接口建议在蜂窝网络处于连接状态时调用，否则会抛出2103012错误码。
+> - 在API版本26.1.0之前，请在蜂窝网络处于连接状态时调用本接口，否则将抛出错误码2103012。
+> - 从API版本26.1.0开始，蜂窝网络未连接时也可调用本接口，查询已消耗的上行蜂窝网络流量数据。
 
 **起始版本：** 10
 
@@ -38,7 +39,7 @@ function getCellularTxBytes(callback: AsyncCallback<number>): void
 | [2100003](../errorcode-net-connection.md#2100003-系统内部错误) | System internal error. |
 | [2103005](../errorcode-net-statistics.md#2103005-读取系统map失败) | Failed to read the system map. |
 | [2103011](../errorcode-net-statistics.md#2103011-系统map创建失败) | Failed to create a system map. |
-| [2103012](../errorcode-net-statistics.md#2103012-获取网卡名失败) | Failed to obtain the NIC name. |
+| [2103012](../errorcode-net-statistics.md#2103012-获取网卡名失败) | Failed to obtain the NIC name.<br>**适用版本：** 10-26.0.1 |
 
 **示例**
 
@@ -62,11 +63,12 @@ statistics.getCellularTxBytes((error: BusinessError, stats: number) => {
 function getCellularTxBytes(): Promise<number>
 ```
 
-获取当前已处于连接状态的蜂窝网络对应的网卡从最近一次开机开始至接口调用时刻的上行流量总和（单位：字节）。使用Promise异步回调。
+获取蜂窝网络从最近一次开机开始至接口调用时刻的上行流量总和（单位：字节）。使用Promise异步回调。
 
 > **说明：** 
 > 
-> 本接口建议在蜂窝网络处于连接状态时调用，否则会抛出2103012错误码。
+> - 在API版本26.1.0之前，请在蜂窝网络处于连接状态时调用本接口，否则将抛出错误码2103012。
+> - 从API版本26.1.0开始，蜂窝网络未连接时也可调用本接口，查询已消耗的上行蜂窝网络流量数据。
 
 **起始版本：** 10
 
@@ -78,7 +80,7 @@ function getCellularTxBytes(): Promise<number>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;number&gt; | The promise returned by the function. |
+| Promise&lt;number&gt; | Promise对象，返回蜂窝网络从最近一次开机开始至接口调用时刻的上行流量总和（单位：字节）。 |
 
 **错误码：**
 
@@ -88,7 +90,7 @@ function getCellularTxBytes(): Promise<number>
 | [2100003](../errorcode-net-connection.md#2100003-系统内部错误) | System internal error. |
 | [2103005](../errorcode-net-statistics.md#2103005-读取系统map失败) | Failed to read the system map. |
 | [2103011](../errorcode-net-statistics.md#2103011-系统map创建失败) | Failed to create a system map. |
-| [2103012](../errorcode-net-statistics.md#2103012-获取网卡名失败) | Failed to obtain the NIC name. |
+| [2103012](../errorcode-net-statistics.md#2103012-获取网卡名失败) | Failed to obtain the NIC name.<br>**适用版本：** 10-26.0.1 |
 
 **示例**
 

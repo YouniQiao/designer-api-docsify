@@ -6,7 +6,7 @@ interface C2PASignatureConfig
 
 Describes the C2PA signature configuration, which includes the author name and author ID for C2PA signature generation.
 
-**Since:** 26.0.1
+**Since:** 26.1.0
 
 <!--Device-camera-interface C2PASignatureConfig--><!--Device-camera-interface C2PASignatureConfig-End-->
 
@@ -28,11 +28,11 @@ Author ID for the C2PA signature. This field is optional. If not set, the author
 
 **Type:** string
 
-**Since:** 26.0.1
+**Since:** 26.1.0
 
 **Model restriction:** This API can be used only in the stage model.
 
-**Atomic service API:** This API can be used in atomic services since API version 26.0.1.
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
 
 <!--Device-C2PASignatureConfig-authorID?: string--><!--Device-C2PASignatureConfig-authorID?: string-End-->
 
@@ -48,11 +48,11 @@ Author name for the C2PA signature. This field is optional. If not set, the auth
 
 **Type:** string
 
-**Since:** 26.0.1
+**Since:** 26.1.0
 
 **Model restriction:** This API can be used only in the stage model.
 
-**Atomic service API:** This API can be used in atomic services since API version 26.0.1.
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
 
 <!--Device-C2PASignatureConfig-authorName?: string--><!--Device-C2PASignatureConfig-authorName?: string-End-->
 

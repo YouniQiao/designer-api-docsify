@@ -12,12 +12,12 @@ import { statistics } from '@kit.NetworkKit';
 function getCellularTxBytes(callback: AsyncCallback<number>): void
 ```
 
-Obtains the total uplink traffic (in bytes) of the NIC corresponding to the currently connected cellular network from the last startup to the time when this API is called. This API uses an asynchronous callback to return the result.
+Obtains the total uplink traffic(in bytes) of the cellular network from the last startup to the time when this API is called. This API uses an asynchronous callback to return the result.
 
 > **NOTE:** 
 > 
-> It is recommended to call this API when the cellular network is in the connected state.
-> Otherwise, error code 2103012 will be thrown.
+> - In versions earlier than API version 26.1.0, call this API when the cellular network is connected. Otherwise,error code 2103012 will be returned.
+> - Since API version 26.1.0, this API can be called to query the consumed cellular network traffic even when the cellular network is not connected.
 
 **Since:** 10
 
@@ -29,7 +29,7 @@ Obtains the total uplink traffic (in bytes) of the NIC corresponding to the curr
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;number&gt; | Yes | Callback used to return the result. If the traffic data is successfully obtained, **error** is **undefined**; otherwise, it is an error object. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;number&gt; | Yes | Callback used to return the result. If the traffic data is successfully obtained, **err** is **undefined**; otherwise, it is an error object. |
 
 **Error codes:**
 
@@ -63,12 +63,12 @@ statistics.getCellularTxBytes((error: BusinessError, stats: number) => {
 function getCellularTxBytes(): Promise<number>
 ```
 
-Obtains the total uplink traffic (in bytes) of the NIC corresponding to the currently connected cellular network from the last startup to the time when this API is called. This API uses a promise to return the result.
+Obtains the total uplink traffic(in bytes) of the cellular network from the last startup to the time when this API is called. This API uses a promise to return the result.
 
 > **NOTE:** 
 > 
-> It is recommended to call this API when the cellular network is in the connected state.
-> Otherwise, error code 2103012 will be thrown.
+> - In versions earlier than API version 26.1.0, call this API when the cellular network is connected. Otherwise,error code 2103012 will be returned.
+> - Since API version 26.1.0, this API can be called to query the consumed cellular network traffic even when the cellular network is not connected.
 
 **Since:** 10
 
@@ -80,7 +80,7 @@ Obtains the total uplink traffic (in bytes) of the NIC corresponding to the curr
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;number&gt; | Promise used to return the total uplink traffic consumed on the cellular network from the last boot to now (in bytes). |
+| Promise&lt;number&gt; | Promise used to return the total uplink traffic(in bytes) of the cellular network from the last startup to the current time. |
 
 **Error codes:**
 
