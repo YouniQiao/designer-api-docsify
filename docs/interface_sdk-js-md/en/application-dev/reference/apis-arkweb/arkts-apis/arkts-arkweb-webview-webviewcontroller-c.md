@@ -10317,14 +10317,13 @@ The user data is associated with the NavigationEntry lifecycle. The current navi
 setNavigationThrottle(throttle: NavigationThrottle): void
 ```
 
-Set NavigationThrottle to intercept navigation requests in multiple phases.
+Sets the NavigationThrottle that intercepts navigation requests from the **Web** component in four phases. The application can allow, cancel, or defer navigation.
 
-NavigationThrottle provides callbacks for four navigation phases: `willStartRequest`, `willRedirectRequest`, `willProcessResponse`, `willFailRequest`. Each callback can return whether it isPROCEED, CANCEL, or DEFER. When DEFER is returned, navigation pauses until `proceed()` or `cancel()` of DeferThrottleCallback is called.
-
-> **Description* *
+> **NOTE:** 
 > 
-> - Invoking this interface replaces the previously set NavigationThrottle, and the original navigationThrottle is no longer invoked.
-> - This interface does not affect [onOverrideUrlLoading](../arkts-components/arkts-arkweb-web-comp-attribute.md#onoverrideurlloading). When both are set,Invoke [onOverrideUrlLoading](../arkts-components/arkts-arkweb-web-comp-attribute.md#onoverrideurlloading) and then the NavigationThrottle callback.
+> - Each WebviewController can have only one active NavigationThrottle. Calling this API again replaces the previous instance, which stops receiving callbacks.
+> - This API does not affect [onOverrideUrlLoading](../arkts-components/arkts-arkweb-web-comp-attribute.md#onoverrideurlloading). When both are set, [onOverrideUrlLoading](../arkts-components/arkts-arkweb-web-comp-attribute.md#onoverrideurlloading) runs first. If it returns **true**, the application handles the navigation and NavigationThrottle is not called.
+> - Associate the WebviewController with a **Web** component before calling this API.
 
 **Since:** 26.1.0
 
@@ -10338,7 +10337,7 @@ NavigationThrottle provides callbacks for four navigation phases: `willStartRequ
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| throttle | [NavigationThrottle](arkts-arkweb-webview-navigationthrottle-i.md) | Yes | The NavigationThrottle instance used to intercept navigation. Pass **undefined** or **null** to clear the current NavigationThrottle. |
+| throttle | [NavigationThrottle](arkts-arkweb-webview-navigationthrottle-i.md) | Yes | Navigation interceptor instance. Pass `undefined` or `null` to clear the current NavigationThrottle. After it is cleared, navigation behaves as if no interceptor were registered. |
 
 **Error codes:**
 
@@ -11034,6 +11033,15 @@ setUrlTrustList(urlTrustList: string): void
 
 Sets a URL trust list for the Web. Only URLs in the trust list are allowed to be loaded or navigated to. Otherwise, they are intercepted and an alert page is displayed.
 
+**Parameters in JSON format**
+
+| Name | Type | Mandatory | Description |  
+| ---- | ---- | ---- | ---- |  
+| scheme | string | No | Optional parameter. The supported protocols are HTTP and HTTPS. |  
+| host | string | Yes | Mandatory parameter. Exact match: the request is allowed only when the host field of the URL exactly matches the rule field. Multiple rules can take effect simultaneously for the same host. |  
+| port | number | No | Optional parameter. If not set, this item is not matched. |  
+| path | string | No | Optional parameter. If not set, this item is not matched. This field uses prefix matching.For example, in **pathA/pathB/pathC**, all level-3 directories such as **pathC** can be accessed, which must be a complete directory name or file name. Partial matching is not allowed. |
+
 **Since:** 12
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
@@ -11126,6 +11134,16 @@ setUrlTrustList(urlTrustList: string, allowOpaqueOrigin: boolean, supportWildcar
 ```
 
 Sets a URL trust list for the Web. Only URLs in the trust list are allowed to be loaded or navigated to. Otherwise, they are intercepted and an alert page is displayed. This API extends the control over opaque origin URLs and wildcard rules.
+
+**Parameters in JSON format**
+
+| Name | Type | Mandatory | Description |  
+| ---- | ---- | ---- | ---- |  
+| scheme | string | No | Optional parameter. The supported protocols are HTTP and HTTPS. |  
+| host | string | Yes | Mandatory parameter.<br>When **supportWildcard** is **false**, exact match is used,meaning the URL host field must exactly match the rule field for the request to be allowed. Multiple rules can take effect simultaneously for the same host.<br>When **supportWildcard** is **true**, the wildcard \* can be used for arbitrary string matching. The matching rules are as follows:<br>1. The host is segmented by ".". <br>2. A single wildcard \* matches only one segment. For example, `www.*.com` matches `www.example.com` but not `www.example1.example2.com`.<br>3. Multiple wildcards can be used to match multiple segments. For example, `www.*.*` matches `www.example.com` but not `www.example1.example2.com`. <br>4. Wildcards can only be used alone. Consecutive \* characters or combining \* with other strings is not supported, for example, `**.example.com` or `*ww.example.com`.<br>5. Wildcards cannot be used for IP address matching. For example, `127.0.0.*` cannot match `127.0.0.1`.<br>6. For non-ASCII hosts (such as Chinese domain names), IDN conversion must be performed in advance. |  
+| port | number | No | Optional field. If not set, this item is not matched. |  
+| path | string | No | Optional field. If not set, this item is not matched.<br>When **supportWildcard** is  
+**false**, prefix matching is used. Taking `pathA/pathB/pathC` as an example: all content under the three-level directory `pathA/pathB/pathC` is allowed, where pathC must be a complete directory name or file name. Partial matching is not supported.<br>When **supportWildcard** is **true**, the wildcard \* can be used for arbitrary string matching. The matching rules are as follows:<br>1. The path is segmented by "/". <br>2. If the wildcard \* is not the last segment, it matches only one segment. For example, `pathA/*\/pathD` matches `pathA/pathB/pathD` but not `pathA/pathB/pathC/pathD`.<br>3. If the wildcard \* is the last segment, it can match multiple subsequent segments. For example, `pathA/*` matches `pathA/pathB` and also `pathA/pathB/pathC`; it can also match files such as `pathA/xxx.txt`.<br>4. Wildcards can only be used alone. Multiple \* characters or combining \* with other strings is not supported, for example, `**\/pathA/pathB` or `path*\/pathB/pathC`.<br>5. The URL part in the rule must be URL-encoded. |
 
 **Since:** 24
 

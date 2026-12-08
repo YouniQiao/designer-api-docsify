@@ -1350,7 +1350,7 @@ ERR_FILE_NO_SPACE = -18
 ERR_FILE_NOT_FOUND = -6
 ```
 
-文件未找到。
+文件或目录无法找到。
 
 **起始版本：** 12
 
@@ -2454,7 +2454,7 @@ ERR_NOT_IMPLEMENTED = -11
 ERR_OUT_OF_MEMORY = -13
 ```
 
-内存溢出。
+内存分配失败。
 
 **起始版本：** 12
 

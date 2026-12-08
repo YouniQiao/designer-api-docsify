@@ -597,7 +597,7 @@ Check if the automatic auxiliary photo delivery is supported.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| 7400115 | Parameter out of the range. The auxPhotoType value is invalid. Check the CameraAuxiliaryPhotoType enum for valid values. |
+| [7400115](../errorcode-camera.md#7400115-parameter-out-of-range) | Parameter out of the range. The auxPhotoType value is invalid. Check the CameraAuxiliaryPhotoType enum for valid values. |
 
 ## isAutoExtendedGainmapDeliverySupported
 
@@ -1690,7 +1690,7 @@ Enable or disable auto auxiliary photo delivery.
 | Error Code ID | Error Message |
 | --- | --- |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Check if the camera device supports the required auxiliary photo types by using capability query APIs. |
-| 7400115 | Parameter out of the range. The auxPhotoType value is invalid. Check the CameraAuxiliaryPhotoType enum for valid values. |
+| [7400115](../errorcode-camera.md#7400115-parameter-out-of-range) | Parameter out of the range. The auxPhotoType value is invalid. Check the CameraAuxiliaryPhotoType enum for valid values. |
 | [7400201](../errorcode-camera.md#7400201-camera-service-error) | Camera service fatal error. |
 
 ## setMovingPhotoVideoCodecType

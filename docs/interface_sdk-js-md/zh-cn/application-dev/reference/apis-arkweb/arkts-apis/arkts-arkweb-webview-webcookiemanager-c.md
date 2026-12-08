@@ -821,7 +821,7 @@ static fetchAllCookies(incognito: boolean):  Promise<Array<WebHttpCookie>>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| incognito | boolean | 是 | `true` Gets all cookies in incognito context; `false` otherwise. |
+| incognito | boolean | 是 | true表示获取隐私模式下webview的所有cookies，false表示正常非隐私模式下的所有cookies。 |
 
 **返回值：**
 
@@ -1687,7 +1687,7 @@ static setLazyInitializeWebEngine(lazy: boolean): void
 > 
 > - 该接口仅适用于调用后会初始化CookieManager的接口，比如本类WebCookieManager的其他接口。调用本接口设置为true后，再调用适用的接口，会在初始化CookieManager时跳过初始化ArkWeb内核，后续需自行初始化ArkWeb内核。
 > 
-> - 从API版本26.0.1开始，调用本接口设置为true后，WebCookieManager的接口支持在异步线程使用。
+> - 从API版本26.0.1开始，调用本接口设置为true后，WebCookieManager的接口支持在非UI线程使用。
 
 **起始版本：** 22
 
@@ -1699,7 +1699,7 @@ static setLazyInitializeWebEngine(lazy: boolean): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| lazy | boolean | 是 | Controls whether to delay the initialization of the web engine. |
+| lazy | boolean | 是 | 是否延后初始化ArkWeb内核，true：延后，false：不延后。 |
 
 **示例**
 

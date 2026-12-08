@@ -248,7 +248,14 @@ NODE_SLIDER_BLOCK_LINEAR_GRADIENT_COLOR
 
 **描述：**
 
-Slider滑块的线性渐变颜色，支持属性设置，属性重置和属性获取。<br> **属性设置方法参数[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul> <li>.object: 参数类型为[ArkUI_ColorStop](capi-arkui-nativemodule-arkui-colorstop.md)。指定相对比例位置处的渐变色颜色，设置非法颜色直接跳过：<br>- colors：渐变色颜色。<br>- stops：渐变位置。<br>- size：颜色个数。</li> <li>colors: 渐变色颜色。</li> <li>stops: 渐变位置。</li> <li>size: 颜色个数。</li> </ul> **属性获取方法返回值[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul> <li>.object: 参数类型为[ArkUI_ColorStop](capi-arkui-nativemodule-arkui-colorstop.md)。指定相对比例位置处的渐变色颜色：<br>- colors：渐变色颜色。<br>- stops：渐变位置。<br>- size：颜色个数。</li> <li>colors: 渐变色颜色。</li> <li>stops: 渐变位置。</li> <li>size: 颜色个数。</li> </ul>
+Slider滑块的线性渐变颜色，支持属性设置，属性重置和属性获取。<br> **属性设置方法参数[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul><li>.object: 参数类型为[ArkUI_ColorStop](capi-arkui-nativemodule-arkui-colorstop.md)。指定相对比例位置处的渐变色颜色，设置非法颜色直接跳过：<br>
+
+- colors：渐变色颜色。<br>
+- stops：渐变位置。<br>
+- size：颜色个数。</li> <li>colors: 渐变色颜色。</li> <li>stops: 渐变位置。</li> <li>size: 颜色个数。</li> </ul> **属性获取方法返回值[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul><li>.object: 参数类型为[ArkUI_ColorStop](capi-arkui-nativemodule-arkui-colorstop.md)。指定相对比例位置处的渐变色颜色：<br>
+- colors：渐变色颜色。<br>
+- stops：渐变位置。<br>
+- size：颜色个数。</li> <li>colors: 渐变色颜色。</li> <li>stops: 渐变位置。</li> <li>size: 颜色个数。</li> </ul>
 
 <!--Device-NODE_SLIDER_BLOCK_LINEAR_GRADIENT_COLOR--><!--Device-NODE_SLIDER_BLOCK_LINEAR_GRADIENT_COLOR-End-->
 
@@ -262,7 +269,14 @@ NODE_SLIDER_TRACK_LINEAR_GRADIENT_COLOR
 
 **描述：**
 
-Slider滑轨的背景线性渐变颜色，支持属性设置，属性重置和属性获取。<br> **属性设置方法参数[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul> <li>.object: 参数类型为[ArkUI_ColorStop](capi-arkui-nativemodule-arkui-colorstop.md)。指定相对比例位置处的渐变色颜色，设置非法颜色直接跳过：<br>- colors：渐变色颜色。<br>- stops：渐变位置。<br>- size：颜色个数。</li> <li>colors: 渐变色颜色。</li> <li>stops: 渐变位置。</li> <li>size: 颜色个数。</li> </ul> **属性获取方法返回值[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul> <li>.object: 参数类型为[ArkUI_ColorStop](capi-arkui-nativemodule-arkui-colorstop.md)。指定相对比例位置处的渐变色颜色：<br>- colors：渐变色颜色。<br>- stops：渐变位置。<br>- size：颜色个数。</li> <li>colors: 渐变色颜色。</li> <li>stops: 渐变位置。</li> <li>size: 颜色个数。</li> </ul>
+Slider滑轨的背景线性渐变颜色，支持属性设置，属性重置和属性获取。<br> **属性设置方法参数[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul><li>.object: 参数类型为[ArkUI_ColorStop](capi-arkui-nativemodule-arkui-colorstop.md)。指定相对比例位置处的渐变色颜色，设置非法颜色直接跳过：<br>
+
+- colors：渐变色颜色。<br>
+- stops：渐变位置。<br>
+- size：颜色个数。</li> <li>colors: 渐变色颜色。</li> <li>stops: 渐变位置。</li> <li>size: 颜色个数。</li> </ul> **属性获取方法返回值[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul><li>.object: 参数类型为[ArkUI_ColorStop](capi-arkui-nativemodule-arkui-colorstop.md)。指定相对比例位置处的渐变色颜色：<br>
+- colors：渐变色颜色。<br>
+- stops：渐变位置。<br>
+- size：颜色个数。</li> <li>colors: 渐变色颜色。</li> <li>stops: 渐变位置。</li> <li>size: 颜色个数。</li> </ul>
 
 <!--Device-NODE_SLIDER_TRACK_LINEAR_GRADIENT_COLOR--><!--Device-NODE_SLIDER_TRACK_LINEAR_GRADIENT_COLOR-End-->
 
@@ -276,7 +290,14 @@ NODE_SLIDER_SELECTED_LINEAR_GRADIENT_COLOR
 
 **描述：**
 
-Slider滑轨的已滑动部分线性渐变颜色，支持属性设置，属性重置和属性获取。<br> **属性设置方法参数[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul> <li>.object: 参数类型为[ArkUI_ColorStop](capi-arkui-nativemodule-arkui-colorstop.md)。指定相对比例位置处的渐变色颜色，设置非法颜色直接跳过：<br>- colors：渐变色颜色。<br>- stops：渐变位置。<br>- size：颜色个数。</li> <li>colors: 渐变色颜色。</li> <li>stops: 渐变位置。</li> <li>size: 颜色个数。</li> </ul> **属性获取方法返回值[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul> <li>.object: 参数类型为[ArkUI_ColorStop](capi-arkui-nativemodule-arkui-colorstop.md)。指定相对比例位置处的渐变色颜色：<br>- colors：渐变色颜色。<br>- stops：渐变位置。<br>- size：颜色个数。</li> <li>colors: 渐变色颜色。</li> <li>stops: 渐变位置。</li> <li>size: 颜色个数。</li> </ul>
+Slider滑轨的已滑动部分线性渐变颜色，支持属性设置，属性重置和属性获取。<br> **属性设置方法参数[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul><li>.object: 参数类型为[ArkUI_ColorStop](capi-arkui-nativemodule-arkui-colorstop.md)。指定相对比例位置处的渐变色颜色，设置非法颜色直接跳过：<br>
+
+- colors：渐变色颜色。<br>
+- stops：渐变位置。<br>
+- size：颜色个数。</li> <li>colors: 渐变色颜色。</li> <li>stops: 渐变位置。</li> <li>size: 颜色个数。</li> </ul> **属性获取方法返回值[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul><li>.object: 参数类型为[ArkUI_ColorStop](capi-arkui-nativemodule-arkui-colorstop.md)。指定相对比例位置处的渐变色颜色：<br>
+- colors：渐变色颜色。<br>
+- stops：渐变位置。<br>
+- size：颜色个数。</li> <li>colors: 渐变色颜色。</li> <li>stops: 渐变位置。</li> <li>size: 颜色个数。</li> </ul>
 
 <!--Device-NODE_SLIDER_SELECTED_LINEAR_GRADIENT_COLOR--><!--Device-NODE_SLIDER_SELECTED_LINEAR_GRADIENT_COLOR-End-->
 

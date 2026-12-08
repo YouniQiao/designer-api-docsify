@@ -248,6 +248,28 @@ Space between the top of the component and the first row of the grid thumbnail. 
 
 **System capability:** SystemCapability.FileManagement.PhotoAccessHelper.Core
 
+## isDateGroupView
+
+```TypeScript
+isDateGroupView?: boolean
+```
+
+是否开启宫格页的日期分组视图，true表示开启，false表示不开启。本属性支持在Picker组件生命周期内更新，更新后立即生效。
+
+默认值：undefined。
+
+**Type:** boolean
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
+
+<!--Device-PickerOptions-isDateGroupView?: boolean--><!--Device-PickerOptions-isDateGroupView?: boolean-End-->
+
+**System capability:** SystemCapability.FileManagement.PhotoAccessHelper.Core
+
 ## isRepeatSelectSupported
 
 ```TypeScript

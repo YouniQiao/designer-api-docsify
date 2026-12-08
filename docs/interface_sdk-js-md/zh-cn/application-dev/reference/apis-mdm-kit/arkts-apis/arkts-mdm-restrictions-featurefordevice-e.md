@@ -526,6 +526,22 @@ PACKET_FILTERING = 3
 
 **系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
 
+## PARENT_CONTROL
+
+```TypeScript
+PARENT_CONTROL = 61
+```
+
+健康使用设备。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-FeatureForDevice-PARENT_CONTROL = 61--><!--Device-FeatureForDevice-PARENT_CONTROL = 61-End-->
+
+**系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
+
 ## POWER_SAVING_MODE
 
 ```TypeScript

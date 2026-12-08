@@ -2341,7 +2341,13 @@ Triggered when the key event is intercepted and before it is consumed by the web
 onInterceptRequest(callback: Callback<OnInterceptRequestEvent, WebResourceResponse>)
 ```
 
-Triggered when the **Web** component is about to access a URL. This API is used to block the URL and return the response data. The **onInterceptRequest** API can intercept all redirection requests and return response data, but cannot access POST request body content and obtain buffer data. In this scenario, use [WebSchemeHandler](../arkts-apis/arkts-arkweb-webview-webschemehandler-c.md) based on service requirements.
+Triggered when the **Web** component is about to access a URL. This API is used to block the URL and return the response data.
+
+> **NOTE:** 
+> 
+> - When **onInterceptRequest** returns a custom response, you must set the MIME type through [setResponseMimeType](arkts-arkweb-web-comp-webresourceresponse-c.md#setresponsemimetype). If you do not want to set the MIME type,use [WebSchemeHandler](../arkts-apis/arkts-arkweb-webview-webschemehandler-c.md) instead.
+> 
+> - The **onInterceptRequest** API can intercept all redirection requests and return response data, but cannot access POST request body content and obtain buffer data. In this scenario, use [WebSchemeHandler](../arkts-apis/arkts-arkweb-webview-webschemehandler-c.md) based on service requirements.
 
 **Since:** 9
 
@@ -2355,8 +2361,8 @@ Triggered when the **Web** component is about to access a URL. This API is used 
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Callback invoked when the **Web** component is about to load a URL. <br>The return value is [WebResourceResponse](arkts-arkweb-web-comp.md). If response data is returned, the data is loaded based on the response data. If no response data is returned, null is returned, indicating that the data is loaded in the original mode.<br>**Since:** 9 - 11 |
-| callback | Callback&lt;[OnInterceptRequestEvent](arkts-arkweb-web-comp-oninterceptrequestevent-i.md), [WebResourceResponse](arkts-arkweb-web-comp-webresourceresponse-c.md)&gt; | Yes | Callback invoked when the **Web** component is about to load a URL. <br>The return value is [WebResourceResponse](arkts-arkweb-web-comp.md). If response data is returned, the data is loaded based on the response data. If no response data is returned, null is returned, indicating that the data is loaded in the original mode.<br>**Since:** 12 |
+| callback | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Callback invoked when the **Web** component is about to load a URL. <br>The return value is [WebResourceResponse](arkts-arkweb-web-comp-webresourceresponse-c.md). If response data is returned, the data is loaded based on the response data. If no response data is returned, null is returned, indicating that the data is loaded in the original mode.<br>**Since:** 9 - 11 |
+| callback | Callback&lt;[OnInterceptRequestEvent](arkts-arkweb-web-comp-oninterceptrequestevent-i.md), [WebResourceResponse](arkts-arkweb-web-comp-webresourceresponse-c.md)&gt; | Yes | Callback invoked when the **Web** component is about to load a URL. <br>The return value is [WebResourceResponse](arkts-arkweb-web-comp-webresourceresponse-c.md). If response data is returned, the data is loaded based on the response data. If no response data is returned, null is returned, indicating that the data is loaded in the original mode.<br>**Since:** 12 |
 
 ## onLargestContentfulPaint
 
@@ -2437,6 +2443,16 @@ onLoadIntercept(callback: Callback<OnLoadInterceptEvent, boolean>)
 ```
 
 Triggered when the **Web** component is about to access a URL. This API is used to determine whether to block the access.
+
+> **NOTE:** 
+> 
+> - The **onLoadIntercept** callback is triggered synchronously before page navigation. The current navigation is suspended until the callback returns.
+> 
+> - Do not directly call APIs that trigger new navigation (such as [refresh()](../arkts-apis/arkts-arkweb-webview-webviewcontroller-c.md#refresh),[loadUrl()](../arkts-apis/arkts-arkweb-webview-webviewcontroller-c.md#loadurl), and [setCustomUserAgent()](../arkts-apis/arkts-arkweb-webview-webviewcontroller-c.md#setcustomuseragent)) in the callback.Otherwise, callback re-entrance or navigation state disorder may occur.
+> 
+> - To reload the page after interception, delay the call through asynchronous methods such as [setTimeout()](../../apis-arkui/arkts-apis/arkts-arkui-global-settimeout-f.md) after the callback returns.
+> 
+> - **onLoadIntercept** cannot obtain the complete headers. To obtain the complete headers, use [onInterceptRequest](#oninterceptrequest) or [onRequestStart](../arkts-apis/arkts-arkweb-webview-webschemehandler-c.md#onrequeststart) of WebSchemeHandler.
 
 **Since:** 10
 

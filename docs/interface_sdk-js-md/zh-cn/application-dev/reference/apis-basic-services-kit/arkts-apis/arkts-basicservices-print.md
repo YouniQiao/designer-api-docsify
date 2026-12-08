@@ -69,6 +69,7 @@ import { print } from '@kit.BasicServicesKit';
 | [discoverUsbPrinters](arkts-basicservices-print-discoverusbprinters-f-sys.md#discoverusbprinters-1) | 发现USB打印机，使用Promise异步回调。返回发现的USB打印机信息，其打印机URI可用于[queryPrinterCapabilityByUri](arkts-basicservices-print-queryprintercapabilitybyuri-f-sys.md)查询打印机能力或[addPrinterToCups](arkts-basicservices-print-addprintertocups-f-sys.md)添加打印机到CUPS。 |
 | [getPrinterDefaultPreferences](arkts-basicservices-print-getprinterdefaultpreferences-f-sys.md#getprinterdefaultpreferences-1) | 按打印机ID获取默认首选项，使用Promise异步回调。 |
 | [getPrinterInfoById](arkts-basicservices-print-getprinterinfobyid-f-sys.md#getprinterinfobyid-1) | 根据打印机ID获取打印机信息，使用Promise异步回调。 |
+| [getPrinterLocalizedStrings](arkts-basicservices-print-getprinterlocalizedstrings-f-sys.md#getprinterlocalizedstrings-1) | 查询指定打印机驱动中内嵌的指定语言选项文案，使用Promise异步回调。 |
 | [getSharedHosts](arkts-basicservices-print-getsharedhosts-f-sys.md#getsharedhosts-1) | 获取所有可用的共享主机，使用Promise异步回调。 |
 | notifyPrintService('spooler_closed_for_cancelled' &#124; 'spooler_closed_for_started') | 将打印预览界面关闭信息通知打印服务，使用callback异步回调。用于在打印预览界面关闭后，让打印服务进行清理、退出等操作。 |
 | notifyPrintService('spooler_closed_for_cancelled' &#124; 'spooler_closed_for_started') | 将打印预览界面关闭信息通知打印服务，使用Promise异步回调。用于在打印预览界面关闭后，让打印服务进行清理、退出等操作。 |

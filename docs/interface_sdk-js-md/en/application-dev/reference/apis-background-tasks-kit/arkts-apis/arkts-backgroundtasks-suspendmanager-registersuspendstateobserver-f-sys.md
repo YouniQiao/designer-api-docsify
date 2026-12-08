@@ -40,5 +40,5 @@ Registers a suspend state observer to listen for application freeze state change
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| 31800005 | Parameter error. |
-| 31800006 | Failed to get suspend manager service. |
+| [31800005](../errorcode-suspendManager.md#31800005-invalid-parameter) | Parameter error. |
+| [31800006](../errorcode-suspendManager.md#31800006-failed-to-obtain-the-frozen-management-service) | Failed to get suspend manager service. |

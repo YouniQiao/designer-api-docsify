@@ -20,7 +20,9 @@ import { policy } from '@kit.NetworkKit';
 
 | Name | Description |
 | --- | --- |
+| [getAppNetAccessPolicy](arkts-network-policy-getappnetaccesspolicy-f.md#getappnetaccesspolicy-1) | Queries the network access policy that actually takes effect for this application (the combined result of the policy set by the user and the policy set by the application). This API uses a promise to return the result. |
 | [getNetAccessPolicy](arkts-network-policy-getnetaccesspolicy-f.md#getnetaccesspolicy-1) | Queries the network access policy of an application (whether cellular or Wi-Fi network access is allowed). You can check the policy by choosing **Settings**  > **Mobile network** > **Manage data usage** > **Network access**. This API uses a promise to return the result. |
+| [setAppNetAccessPolicy](arkts-network-policy-setappnetaccesspolicy-f.md#setappnetaccesspolicy-1) | Sets the network access policy of this application (that is, whether the application is allowed to access the Internet over Wi-Fi and cellular networks). This API uses a promise to return the result. |
 | [showAppNetPolicySettings](arkts-network-policy-showappnetpolicysettings-f.md#showappnetpolicysettings-1) | Sets whether the current application can connect to the Wi-Fi or cellular network. You can call this API to open the network access settings page of the current application and set the network access permission of the application. This API uses a promise to return the result. |
 
 <!--Del-->

@@ -402,6 +402,8 @@
   - [getPrinterInfoById（系统接口）](arkts-basicservices-print-getprinterinfobyid-f-sys.md)<!--DelEnd-->
   - [getPrinterInformationById](arkts-basicservices-print-getprinterinformationbyid-f.md)
   <!--Del-->
+  - [getPrinterLocalizedStrings（系统接口）](arkts-basicservices-print-getprinterlocalizedstrings-f-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [getSharedHosts（系统接口）](arkts-basicservices-print-getsharedhosts-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [notifyPrintService（系统接口）](arkts-basicservices-print-notifyprintservice-f-sys.md)<!--DelEnd-->

@@ -1685,7 +1685,7 @@ Sets whether to delay the initialization of the ArkWeb kernel. If this method is
 > 
 > - This API applies only to APIs that initialize CookieManager when called, such as other APIs of this class WebCookieManager. After this API is called and set to **true**, calling applicable APIs skips the initialization of the ArkWeb kernel when initializing CookieManager. You need to initialize the ArkWeb kernel separately afterwards.
 > 
-> - Since API version 26.0.1, when set to **true**, WebCookieManager interfaces can be called in non-UI threads.
+> - Since API version 26.0.1, after calling this interface and setting it to true, the WebCookieManager interfaces support being used on non-UI threads.
 
 **Since:** 22
 
@@ -1697,7 +1697,7 @@ Sets whether to delay the initialization of the ArkWeb kernel. If this method is
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| lazy | boolean | Yes | Controls whether to delay the initialization of the web engine. |
+| lazy | boolean | Yes | Whether to delay the initialization of the ArkWeb kernel. The value **true** means to delay the initialization, and **false** means the opposite. |
 
 **Examples**
 

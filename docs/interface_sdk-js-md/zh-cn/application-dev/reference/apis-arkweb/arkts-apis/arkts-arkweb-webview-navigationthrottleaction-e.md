@@ -18,7 +18,7 @@ NavigationThrottle 回调可执行的动作枚举。
 CANCEL = 1
 ```
 
-取消导航。当导航应被阻止时使用。
+取消导航。需要拦截导航时使用该动作。
 
 **起始版本：** 26.1.0
 
@@ -34,7 +34,7 @@ CANCEL = 1
 DEFER = 2
 ```
 
-暂缓决策。导航暂停，直到在[DeferThrottleCallback](arkts-arkweb-webview-deferthrottlecallback-i.md)上调用`proceed()`或`cancel()`。
+挂起决策。导航暂停，直到在[DeferThrottleCallback](arkts-arkweb-webview-deferthrottlecallback-i.md)上调用`proceed()`或`cancel()`。
 
 **起始版本：** 26.1.0
 
@@ -50,7 +50,7 @@ DEFER = 2
 PROCEED = 0
 ```
 
-允许导航继续。当回调未实现或返回无效值时，默认使用此动作。
+允许导航继续。当回调未实现或返回无效值时，默认使用该动作。
 
 **起始版本：** 26.1.0
 

@@ -3935,8 +3935,6 @@ getSubframeErrorPageEnabled(): boolean
 
 查询是否启用了subframe错误页功能。
 
-26.0.0
-
 **起始版本：** 26.0.0
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -7293,10 +7291,6 @@ static removeAllCache(clearRom: boolean): void
 
 清除应用内所有Webview(含隐私模式)产生的资源缓存。
 
-> **说明：** 
-> 
-> 可以通过在data/app/el2/100/base/\<applicationPackageName\>/cache/web/目录下查看Webview的缓存。
-
 **起始版本：** 18
 
 <!--Device-WebviewController-static removeAllCache(clearRom: boolean): void--><!--Device-WebviewController-static removeAllCache(clearRom: boolean): void-End-->
@@ -10016,7 +10010,7 @@ setErrorPageEnabled(enable: boolean, includeSubframe: boolean): void
 > 
 > - 当includeSubframe设置为false时，本接口行为与[setErrorPageEnabled](#seterrorpageenabled-1)一致，即仅启用mainframe错误页功能，不启用subframe错误页功能。
 > 
-> - 可通过[errorPageEvent.request.isMainFrame()](../arkts-components/arkts-arkweb-web-comp-webresourcerequest-c.md#ismainframe)判断错误来源是mainframe还是subframe，以便在onOverrideErrorPage回调中分别设置对应的自定义错误页。26.0.0
+> - 可通过[errorPageEvent.request.isMainFrame()](../arkts-components/arkts-arkweb-web-comp-webresourcerequest-c.md#ismainframe)判断错误来源是mainframe还是subframe，以便在onOverrideErrorPage回调中分别设置对应的自定义错误页。
 
 **起始版本：** 26.0.0
 
@@ -10238,14 +10232,13 @@ setNavigationEntryUserData(key: string, value: string): void
 setNavigationThrottle(throttle: NavigationThrottle): void
 ```
 
-设置 NavigationThrottle，用于在多个阶段拦截导航请求。
-
-NavigationThrottle 提供四个导航阶段的回调：`willStartRequest`、`willRedirectRequest`、`willProcessResponse`、`willFailRequest`。每个回调可返回 PROCEED、CANCEL 或 DEFER。返回 DEFER 时，导航暂停，直到调用 DeferThrottleCallback 的`proceed()`或`cancel()`。
+设置NavigationThrottle，在四个导航阶段拦截Web组件的导航请求，由应用决策放行、取消或挂起。
 
 > **说明：** 
 > 
-> - 调用本接口会替换之前设置的 NavigationThrottle，原 throttle 不再被调用。
-> - 本接口不影响[onOverrideUrlLoading](../arkts-components/arkts-arkweb-web-comp-attribute.md#onoverrideurlloading)。两者同时设置时，先调用[onOverrideUrlLoading](../arkts-components/arkts-arkweb-web-comp-attribute.md#onoverrideurlloading)，再调用 NavigationThrottle 回调。
+> - 每个WebviewController至多一个生效的NavigationThrottle，重复调用本接口会替换旧实例，被替换的实例不再收到回调。
+> - 本接口不影响[onOverrideUrlLoading](../arkts-components/arkts-arkweb-web-comp-attribute.md#onoverrideurlloading)。两者同时设置时，先回调[onOverrideUrlLoading](../arkts-components/arkts-arkweb-web-comp-attribute.md#onoverrideurlloading)。其返回**true**（应用接管）时，本次导航不再触发NavigationThrottle回调。
+> - 需在WebviewController关联Web组件后调用，否则抛出错误码17100001。
 
 **起始版本：** 26.1.0
 
@@ -10259,7 +10252,7 @@ NavigationThrottle 提供四个导航阶段的回调：`willStartRequest`、`wil
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| throttle | [NavigationThrottle](arkts-arkweb-webview-navigationthrottle-i.md) | 是 | 用于拦截导航的 NavigationThrottle 实例。传入**undefined**或**null**清除当前 NavigationThrottle。 |
+| throttle | [NavigationThrottle](arkts-arkweb-webview-navigationthrottle-i.md) | 是 | 导航拦截器实例。传入`undefined`或`null`时清除当前设置的NavigationThrottle，清除后导航行为与未注册时一致。 |
 
 **错误码：**
 
@@ -10743,7 +10736,7 @@ Scroll Test
 static setServiceWorkerWebSchemeHandler(scheme: string, handler: WebSchemeHandler): void
 ```
 
-为当前应用的所有Web组件设置用于拦截ServiceWorker的WebSchemeHandler。
+为当前应用的所有Web组件设置WebSchemeHandler，用于拦截ServiceWorker中指定scheme的请求。
 
 **起始版本：** 12
 
@@ -10951,6 +10944,15 @@ setUrlTrustList(urlTrustList: string): void
 
 设置Web的URL白名单，只有白名单内的URL才能允许加载/跳转，否则将拦截并弹出告警页。
 
+**白名单json格式参数**
+
+| 字段 | 参数类型 | 必填 | 参数描述 |  
+| ---- | ---- | ---- | ---- |  
+| scheme | string | 否 | 可选参数，不设置即不匹配该项，支持协议：http、https。 |  
+| host | string | 是 | 必选参数，精准匹配，即URL的host字段和规则字段完全一致才会放行，可允许同一host多条规则同时生效。 |  
+| port | number | 否 | 可选字段，不设置即不匹配该项。 |  
+| path | string | 否 | 可选字段，不设置即不匹配该项，匹配方式为前缀匹配，以"pathA/pathB/pathC"为例：pathA/pathB/pathC三级目录下全部允许访问，其中pathC必须是完整的目录名或者文件名，不允许部分匹配。 |
+
 **起始版本：** 12
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
@@ -11043,6 +11045,15 @@ setUrlTrustList(urlTrustList: string, allowOpaqueOrigin: boolean, supportWildcar
 ```
 
 设置Web的URL白名单，只有白名单内的URL才能允许加载/跳转，否则将拦截并弹出告警页。扩展了对Opaque Origin URL以及通配符规则的控制能力。
+
+**白名单json格式参数**
+
+| 字段 | 参数类型 | 必填 | 参数描述 |  
+| ---- | ---- | ---- | ---- |  
+| scheme | string | 否 | 可选参数，不设置即不匹配该项，支持协议：http、https。 |  
+| host | string | 是 | 必选参数。<br>当supportWildcard为false时，精准匹配，即URL的host字段和规则字段完全一致才会放行，可允许同一host多条规则同时生效。<br>当supportWildcard为true时，允许使用通配符\*进行任意字符串匹配，匹配规则如下：<br>1. host以“.”进行分段。<br>2. 一个通配符\*只能匹配一个段。例如`www.*.com`只能匹配`www.example.com`，不能匹配`www.example1.example2.com`。<br>3. 可以使用多个通配符匹配多个段。例如`www.*.*`，可以匹配`www.example.com`，不能匹配`www.example1.example2.com`。<br>4. 通配符只能单独使用，不支持连续多个\*或者与其他的字符串一起使用，例如`**.example.com`，或者`*ww.example.com`是不支持的。<br>5. 通配符不能用在IP地址的匹配上。例如`127.0.0.*`无法匹配`127.0.0.1`。<br>6. 如果是非ASCII的host（例如中文域名等），需要提前进行IDN转换。 |  
+| port | number | 否 | 可选字段，不设置即不匹配该项。 |  
+| path | string | 否 | 可选字段，不设置即不匹配该项。<br>当supportWildcard为false时，匹配方式为前缀匹配，以`pathA/pathB/pathC`为例：`pathA/pathB/pathC`三级目录下全部允许访问，其中pathC必须是完整的目录名或者文件名，不支持部分匹配。<br>当supportWildcard为true时，允许使用通配符\*进行任意字符串匹配，匹配规则如下：<br>1. path以“/”进行分段。<br>2. 如果通配符\*不是最后一段，那只能匹配一个段。例如`pathA/*\/pathD`，只能匹配`pathA/pathB/pathD`，不能匹配`pathA/pathB/pathC/pathD`。<br>3.如果通配符\*是最后一段，则可以匹配后续的多个段。例如`pathA/*`，可以匹配`pathA/pathB`，也可以匹配`pathA/pathB/pathC`；也可以匹配文件类例如`pathA/xxx.txt`。<br>4. 通配符只能单独使用，不支持多个\*或者与其他的字符串一起使用，例如`**\/pathA/pathB`，或者`path*\/pathB/pathC`是不支持的。<br>5.规则中URL部分需要做URL-encoded转换。 |
 
 **起始版本：** 24
 

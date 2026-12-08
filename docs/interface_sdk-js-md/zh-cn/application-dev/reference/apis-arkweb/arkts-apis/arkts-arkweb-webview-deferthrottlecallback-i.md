@@ -4,9 +4,14 @@
 interface DeferThrottleCallback
 ```
 
-为返回 DEFER 的[NavigationThrottle](arkts-arkweb-webview-navigationthrottle-i.md)回调提供异步决策能力。
+DeferThrottleCallback是[NavigationThrottle](arkts-arkweb-webview-navigationthrottle-i.md)回调返回[NavigationThrottleAction](arkts-arkweb-webview-navigationthrottleaction-e.md).DEFER后使用的异步决策句柄，作为四阶段回调的第二个参数传入。回调返回DEFER时导航挂起，应用可调用`proceed()`恢复导航或`cancel()`取消导航，适用于弹窗确认、云端校验等长耗时决策场景。
 
-当 NavigationThrottle 回调返回[NavigationThrottleAction](arkts-arkweb-webview-navigationthrottleaction-e.md).DEFER 时，导航暂停。NavigationThrottle 回调方法的第二个参数为 DeferThrottleCallback。调用`proceed()`恢复导航，或调用`cancel()`取消导航。
+> **说明：** 
+> 
+> - 仅回调返回DEFER后调用有效；未处于DEFER状态时调用被安全忽略，不抛出异常。
+> - 同一DeferThrottleCallback仅首次调用生效，后续调用被安全忽略。
+> - DEFER无内置超时，导航持续挂起直至应用调用proceed()/cancel()或Web组件销毁。
+> - Web组件销毁后句柄失效，调用被安全忽略，不会产生崩溃。
 
 **起始版本：** 26.1.0
 
@@ -26,7 +31,7 @@ import { webview } from '@kit.ArkWeb';
 cancel(): void
 ```
 
-取消暂缓的导航。重复调用，或在`proceed()`之后调用，均无效。
+取消被挂起的导航。取消后本次导航终止，页面保持当前文档，最终结果与回调同步返回CANCEL一致。
 
 **起始版本：** 26.1.0
 
@@ -42,7 +47,7 @@ cancel(): void
 proceed(): void
 ```
 
-恢复暂缓的导航。重复调用，或在`cancel()`之后调用，均无效。
+恢复被挂起的导航。恢复后导航从挂起点继续，最终结果与回调同步返回PROCEED一致。
 
 **起始版本：** 26.1.0
 

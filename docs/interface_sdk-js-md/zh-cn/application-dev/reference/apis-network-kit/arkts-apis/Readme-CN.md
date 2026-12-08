@@ -261,6 +261,7 @@
   - [CertBlob](arkts-network-networksecurity-certblob-i.md)
   - [CertType](arkts-network-networksecurity-certtype-e.md)
 - [@ohos.net.policy（网络策略管理）](arkts-network-net-policy.md)
+  - [getAppNetAccessPolicy](arkts-network-policy-getappnetaccesspolicy-f.md)
   <!--Del-->
   - [getBackgroundPolicyByUid（系统接口）](arkts-network-policy-getbackgroundpolicybyuid-f-sys.md)<!--DelEnd-->
   <!--Del-->
@@ -288,6 +289,7 @@
   - [resetPolicies（系统接口）](arkts-network-policy-resetpolicies-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [restoreAllPolicies（系统接口）](arkts-network-policy-restoreallpolicies-f-sys.md)<!--DelEnd-->
+  - [setAppNetAccessPolicy](arkts-network-policy-setappnetaccesspolicy-f.md)
   <!--Del-->
   - [setBackgroundAllowed（系统接口）](arkts-network-policy-setbackgroundallowed-f-sys.md)<!--DelEnd-->
   <!--Del-->

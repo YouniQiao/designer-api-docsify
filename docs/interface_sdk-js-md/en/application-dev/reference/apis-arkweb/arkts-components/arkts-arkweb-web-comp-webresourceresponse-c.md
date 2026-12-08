@@ -351,11 +351,11 @@ Sets whether the resource response data is ready.
 
 > **NOTE:** 
 > 
-> - In resource request interception scenarios, call setResponseData(), setResponseEncoding(), setResponseMimeType(), setResponseHeader(), setResponseCode(), setReasonMessage(), and other methods first to set the response attributes. Finally, call setResponseIsReady(true) to trigger resource return.
+> - In resource request interception scenarios, call setResponseData(), setResponseBody(), setResponseEncoding(),setResponseMimeType(), setResponseHeader(), setResponseCode(), and setReasonMessage() to set the response attributes first. Finally, call setResponseIsReady(true) to trigger resource return.
 > 
-> - Asynchronous data scenario: Call setResponseIsReady(false) first. After the data is ready, call setResponseData () and other setting methods, and finally call setResponseIsReady(true) to trigger resource return.
+> - Asynchronous data scenario: call setResponseIsReady(false) first, then call setResponseData() and other setting methods after the data is ready, and finally call setResponseIsReady(true) to trigger the resource return.
 > 
-> - If the calling sequence is incorrect, XMLHttpRequest synchronous requests may be blocked.
+> - If the call sequence is not set correctly, XMLHttpRequest synchronous requests may be blocked.
 
 **Since:** 9
 

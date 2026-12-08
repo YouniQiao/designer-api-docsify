@@ -467,6 +467,8 @@
   - [getPrinterInfoById(system api)](arkts-basicservices-print-getprinterinfobyid-f-sys.md)<!--DelEnd-->
   - [getPrinterInformationById](arkts-basicservices-print-getprinterinformationbyid-f.md)
   <!--Del-->
+  - [getPrinterLocalizedStrings(system api)](arkts-basicservices-print-getprinterlocalizedstrings-f-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [getSharedHosts(system api)](arkts-basicservices-print-getsharedhosts-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [notifyPrintService(system api)](arkts-basicservices-print-notifyprintservice-f-sys.md)<!--DelEnd-->

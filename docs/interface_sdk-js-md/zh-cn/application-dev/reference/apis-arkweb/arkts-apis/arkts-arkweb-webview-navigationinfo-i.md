@@ -4,12 +4,14 @@
 interface NavigationInfo
 ```
 
-传递给[NavigationThrottle](arkts-arkweb-webview-navigationthrottle-i.md)回调的导航信息。不同字段在不同回调阶段有效：  
-- **willStartRequest**：url、isMainFrame、hasUserGesture、pageTransition、requestMethod、isRendererInitiated 有效。  
-- **willRedirectRequest**：url（重定向目标）、isMainFrame、hasUserGesture、isRedirect、pageTransition、  
-requestMethod、isRendererInitiated 有效。  
-- **willProcessResponse**：url、isMainFrame、statusCode、mimeType、contentDisposition 有效。  
-- **willFailRequest**：url、isMainFrame、errorCode、errorDescription 有效。
+NavigationInfo定义[NavigationThrottle](arkts-arkweb-webview-navigationthrottle-i.md)回调收到的导航信息，仅包含导航元数据（URL、页面跳转值、帧信息、重定向状态、请求方法、HTTP头、错误信息）。各阶段赋值或更新部分字段，其余字段沿用之前阶段的取值，此前未赋值时取表中的默认值。
+
+| 回调阶段 | 本阶段赋值或更新的字段 | 其余字段尚未赋值时的默认值 |  
+| --- | --- | --- |  
+| `willStartRequest` | `url`、`isMainFrame`、`hasUserGesture`、`pageTransition`、`requestMethod`、`isRendererInitiated` | `isRedirect`为`false`，`statusCode`为`0`，`errorCode`为`NET_OK`，`mimeType`、`contentDisposition`和`errorDescription`为空字符串。 |  
+| `willRedirectRequest` | `url`（重定向目标）、`isMainFrame`、`hasUserGesture`、`isRedirect`（`true`）、`pageTransition`、`requestMethod`、`isRendererInitiated`、`statusCode`（3xx值） | `errorCode`为`NET_OK`，`mimeType`、`contentDisposition`和`errorDescription`为空字符串。 |  
+| `willProcessResponse` | `url`、`isMainFrame`、`statusCode`、`mimeType`、`contentDisposition` | `hasUserGesture`、`isRedirect`和`isRendererInitiated`为`false`，`pageTransition`为`0`，`errorCode`为`NET_OK`，`requestMethod`和`errorDescription`为空字符串。 |  
+| `willFailRequest` | `url`、`isMainFrame`、`errorCode`、`errorDescription` | `hasUserGesture`、`isRedirect`和`isRendererInitiated`为`false`，`pageTransition`和`statusCode`为`0`，`requestMethod`、`mimeType`和`contentDisposition`为空字符串。 |
 
 **起始版本：** 26.1.0
 
@@ -29,7 +31,7 @@ import { webview } from '@kit.ArkWeb';
 contentDisposition: string
 ```
 
-响应的Content-Disposition头。仅在willProcessResponse中有效。
+响应的Content-Disposition头，如attachment。仅在willProcessResponse阶段有效，可用于下载类响应的判断。
 
 **类型：** string
 
@@ -47,7 +49,7 @@ contentDisposition: string
 errorCode: WebNetErrorList
 ```
 
-网络错误码。仅在 willFailRequest 中有效。详情参见[WebNetErrorList](arkts-arkweb-web-neterrorlist-webneterrorlist-e.md)。
+网络错误码。仅在willFailRequest阶段有效，其余阶段为NET_OK。详情参见[WebNetErrorList](arkts-arkweb-web-neterrorlist-webneterrorlist-e.md)。
 
 **类型：** [WebNetErrorList](arkts-arkweb-web-neterrorlist-webneterrorlist-e.md)
 
@@ -65,7 +67,7 @@ errorCode: WebNetErrorList
 errorDescription: string
 ```
 
-错误描述。仅在willFailRequest中有效。
+错误描述。仅在willFailRequest阶段有效且非空，如net::ERR_INTERNET_DISCONNECTED，其余阶段为''。
 
 **类型：** string
 
@@ -83,7 +85,7 @@ errorDescription: string
 hasUserGesture: boolean
 ```
 
-导航是否由用户手势触发。
+导航是否由用户手势（触摸、点击等真实手势）触发。通过JavaScript修改`location.href`等程序化跳转时为`false`。在`willStartRequest`阶段首次有效，后续阶段保持不变。
 
 **类型：** boolean
 
@@ -101,7 +103,7 @@ hasUserGesture: boolean
 isMainFrame: boolean
 ```
 
-是否为主帧导航。
+导航是否发生在主框架。为false时表示子框架（iframe）导航，主框架文档不变。
 
 **类型：** boolean
 
@@ -119,7 +121,7 @@ isMainFrame: boolean
 isRedirect: boolean
 ```
 
-是否为服务端重定向。仅在 willRedirectRequest 中有效。
+导航是否处于服务端重定向链中。在`willRedirectRequest`阶段首次有效，后续阶段保持不变。
 
 **类型：** boolean
 
@@ -155,7 +157,7 @@ isRendererInitiated: boolean
 mimeType: string
 ```
 
-响应的MIME（多用途Internet邮件扩展）类型。仅在willProcessResponse中有效。
+响应的MIME类型（多用途互联网邮件扩展类型），如`text/html`、`application/json`。仅在`willProcessResponse`阶段有效，可用于下载类响应的判断。
 
 **类型：** string
 
@@ -173,7 +175,7 @@ mimeType: string
 pageTransition: number
 ```
 
-页面跳转值，由[PageTransition](arkts-arkweb-webview-pagetransition-e.md)中定义的核心类型与修饰标志按位或得到。可使用掩码常量（`CORE_MASK`、`QUALIFIER_MASK`、`IS_REDIRECT_MASK`）进行拆解。
+页面跳转值，由[PageTransition](arkts-arkweb-webview-pagetransition-e.md)中定义的核心类型与修饰标志按位或得到。可使用掩码常量（`CORE_MASK`、`QUALIFIER_MASK`）进行拆解。在`willStartRequest`阶段首次有效，后续阶段保持不变。
 
 **类型：** number
 
@@ -191,7 +193,7 @@ pageTransition: number
 requestMethod: string
 ```
 
-导航请求的 HTTP 方法，如`GET`、`POST`。在 willStartRequest 阶段首次有效；在 willRedirectRequest 阶段可能更新（如重定向可能改变方法）；后续阶段保持不变。
+导航请求的HTTP方法，如`GET`、`POST`。在`willStartRequest`阶段首次有效，后续阶段保持不变。
 
 **类型：** string
 
@@ -209,7 +211,7 @@ requestMethod: string
 statusCode: number
 ```
 
-响应的HTTP状态码，有效范围【100,599】。仅在willProcessResponse中有效。
+响应的HTTP状态码，取值范围[100, 599]。在`willRedirectRequest`阶段为3xx重定向状态码（301/302/307/308），在`willProcessResponse`阶段为最终响应状态码。其余阶段保持之前阶段的取值，此前未赋值时为`0`。
 
 **类型：** number
 
@@ -227,7 +229,7 @@ statusCode: number
 url: string
 ```
 
-导航请求的URL。
+导航请求的URL。在willRedirectRequest阶段为重定向目标URL；在willFailRequest阶段为失败导航的URL。
 
 **类型：** string
 

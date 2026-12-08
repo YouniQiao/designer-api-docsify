@@ -18,7 +18,7 @@ NavigationThrottle callback action enumeration.
 CANCEL = 1
 ```
 
-Cancel navigation. Use when navigation should be blocked.
+Cancels navigation. Use this action to block navigation.
 
 **Since:** 26.1.0
 
@@ -34,7 +34,7 @@ Cancel navigation. Use when navigation should be blocked.
 DEFER = 2
 ```
 
-:: Suspend decision-making. Navigation pauses until `proceed()` or `cancel()` is called on [DeferThrottleCallback](arkts-arkweb-webview-deferthrottlecallback-i.md).
+Defers the decision. Navigation pauses until `proceed()` or `cancel()` is called on [DeferThrottleCallback](arkts-arkweb-webview-deferthrottlecallback-i.md).
 
 **Since:** 26.1.0
 
@@ -50,7 +50,7 @@ DEFER = 2
 PROCEED = 0
 ```
 
-Allow navigation to continue. This action is used by default when the callback is not implemented or an invalid value is returned.
+Allows navigation to continue. This action is used by default when the callback is not implemented or an invalid value is returned.
 
 **Since:** 26.1.0
 

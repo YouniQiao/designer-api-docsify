@@ -4,13 +4,14 @@
 interface NavigationInfo
 ```
 
-Navigation information passed to the [NavigationThrottle](arkts-arkweb-webview-navigationthrottle-i.md) callback. Different fields are valid in different callback phases:  
-- **willStartRequest**: url, isMainFrame, hasUserGesture, pageTransition, requestMethod, and isRendererInitiated  
-are valid.  
-- **willRedirectRequest**: url (redirect target), isMainFrame, hasUserGesture, isRedirect, pageTransition,  
-requestMethod and isRendererInitiated are valid.  
-- **willProcessResponse**: URL, isMainFrame, statusCode, mimeType, and contentDisposition are valid.  
-- **willFailRequest**: URL, isMainFrame, errorCode, and errorDescription are valid.
+Navigation information passed to the [NavigationThrottle](arkts-arkweb-webview-navigationthrottle-i.md) callbacks. It contains only navigation metadata (URL, page transition, frame information, redirect state, request method, HTTP headers, and error information). Each phase sets or updates specific fields. Other fields retain their previous values or use the defaults below if they have yet to be set.
+
+| Callback phase | Fields set or updated | Defaults for other fields when unset |  
+| --- | --- | --- |  
+| `willStartRequest` | `url`, `isMainFrame`, `hasUserGesture`, `pageTransition`, `requestMethod`, `isRendererInitiated` | `isRedirect` is `false`. `statusCode` is `0`. `errorCode` is `NET_OK`. `mimeType`, `contentDisposition`, and `errorDescription` are empty strings. |  
+| `willRedirectRequest` | `url` (redirect target), `isMainFrame`, `hasUserGesture`, `isRedirect` (`true`), `pageTransition`, `requestMethod`, `isRendererInitiated`, `statusCode` (3xx) | `errorCode` is `NET_OK`. `mimeType`, `contentDisposition`, and `errorDescription` are empty strings. |  
+| `willProcessResponse` | `url`, `isMainFrame`, `statusCode`, `mimeType`, `contentDisposition` | `hasUserGesture`, `isRedirect`, and `isRendererInitiated` are `false`. `pageTransition` is `0`. `errorCode` is `NET_OK`. `requestMethod` and `errorDescription` are empty strings. |  
+| `willFailRequest` | `url`, `isMainFrame`, `errorCode`, `errorDescription` | `hasUserGesture`, `isRedirect`, and `isRendererInitiated` are `false`. `pageTransition` and `statusCode` are `0`. `requestMethod`, `mimeType`, and `contentDisposition` are empty strings. |
 
 **Since:** 26.1.0
 
@@ -30,7 +31,7 @@ import { webview } from '@kit.ArkWeb';
 contentDisposition: string
 ```
 
-Content-Disposition header of the response. This parameter is valid only in willProcessResponse.
+Content-Disposition header of the response, such as `attachment`. Valid only in `willProcessResponse`. It can help identify download responses.
 
 **Type:** string
 
@@ -48,7 +49,7 @@ Content-Disposition header of the response. This parameter is valid only in will
 errorCode: WebNetErrorList
 ```
 
-Network error code. This parameter is valid only in willFailRequest. See [WebNetErrorList](arkts-arkweb-web-neterrorlist-webneterrorlist-e.md) for details.
+Network error code. Valid only in `willFailRequest`. In all other phases it is `NET_OK`. For details, see [WebNetErrorList](arkts-arkweb-web-neterrorlist-webneterrorlist-e.md).
 
 **Type:** [WebNetErrorList](arkts-arkweb-web-neterrorlist-webneterrorlist-e.md)
 
@@ -66,7 +67,7 @@ Network error code. This parameter is valid only in willFailRequest. See [WebNet
 errorDescription: string
 ```
 
-Error description. This parameter is valid only in willFailRequest.
+Error description. It is valid and non-empty only in `willFailRequest`, for example `net::ERR_INTERNET_DISCONNECTED`. It is an empty string in all other phases.
 
 **Type:** string
 
@@ -84,7 +85,7 @@ Error description. This parameter is valid only in willFailRequest.
 hasUserGesture: boolean
 ```
 
-Whether navigation is triggered by user gestures.
+Whether navigation is triggered by a user gesture, such as a touch or click. It is `false` for programmatic navigation, such as changing `location.href` in JavaScript. The value first becomes valid in `willStartRequest` and carries forward to later phases.
 
 **Type:** boolean
 
@@ -102,7 +103,7 @@ Whether navigation is triggered by user gestures.
 isMainFrame: boolean
 ```
 
-Whether to navigate the main frame.
+Whether navigation occurs in the main frame. If `false`, navigation occurs in a subframe (iframe), and the main frame document remains unchanged.
 
 **Type:** boolean
 
@@ -120,7 +121,7 @@ Whether to navigate the main frame.
 isRedirect: boolean
 ```
 
-Indicates whether redirection is performed on the server. This parameter is valid only in willRedirectRequest.
+Whether navigation is in a server redirect chain. The value first becomes valid in `willRedirectRequest` and carries forward to later phases.
 
 **Type:** boolean
 
@@ -138,7 +139,7 @@ Indicates whether redirection is performed on the server. This parameter is vali
 isRendererInitiated: boolean
 ```
 
-Whether navigation is initiated by the rendering process. `true` indicates that it is initiated by the rendering process(such as clicking a link or redirecting a script). `false` indicates that the request is initiated by a browser process (for example, through an API). Valid for the first time in the willStartRequest phase; The subsequent phases remain the same.
+Whether navigation is initiated by the rendering process. `true` indicates the renderer process, for example after a link click or script redirect. `false` indicates the browser process, for example when the application calls a navigation API. The value first becomes valid in `willStartRequest` and carries forward to later phases.
 
 **Type:** boolean
 
@@ -156,7 +157,7 @@ Whether navigation is initiated by the rendering process. `true` indicates that 
 mimeType: string
 ```
 
-MIME(Multipurpose Internet Mail Extensions) type of the response. This parameter is valid only in willProcessResponse.
+MIME (Multipurpose Internet Mail Extensions) type of the response, such as `text/html` or `application/json`. Valid only in `willProcessResponse`. It can help identify download responses.
 
 **Type:** string
 
@@ -174,7 +175,7 @@ MIME(Multipurpose Internet Mail Extensions) type of the response. This parameter
 pageTransition: number
 ```
 
-Page redirection value, which is obtained by bitwise ORing the core type and modifier flag defined in [PageTransition](arkts-arkweb-webview-pagetransition-e.md). The mask constants (`CORE_MASK`, `QUALATOR_MASK`, and `IS_REDIRECT_MASK`) can be used for disassembly.
+Page transition value obtained by bitwise ORing the core type and modifier flags defined in [PageTransition](arkts-arkweb-webview-pagetransition-e.md). Use `CORE_MASK` and `QUALIFIER_MASK` to extract the core type and modifier flags. The value first becomes valid in `willStartRequest` and carries forward to later phases.
 
 **Type:** number
 
@@ -192,7 +193,7 @@ Page redirection value, which is obtained by bitwise ORing the core type and mod
 requestMethod: string
 ```
 
-HTTP method of the navigation request, such as `GET` and `POST`. Valid for the first time in the willStartRequest phase; It may be updated in the willRedirectRequest phase(for example, redirection may change the method). The subsequent phases remain the same.
+HTTP method of the navigation request, such as `GET` and `POST`. The value first becomes valid in `willStartRequest` and carries forward to later phases.
 
 **Type:** string
 
@@ -210,7 +211,7 @@ HTTP method of the navigation request, such as `GET` and `POST`. Valid for the f
 statusCode: number
 ```
 
-HTTP status code of the response. The value ranges from 100 to 599. This parameter is valid only in willProcessResponse.
+HTTP response status code, in the range [100, 599]. In `willRedirectRequest`, it is a 3xx redirect status code (301, 302, 307, or 308). In `willProcessResponse`, it is the final response status code. In other phases, it retains its previous value and defaults to `0` if it has yet to be set.
 
 **Type:** number
 
@@ -228,7 +229,7 @@ HTTP status code of the response. The value ranges from 100 to 599. This paramet
 url: string
 ```
 
-URL of the navigation request.
+URL of the navigation request. In `willRedirectRequest`, it is the redirect target URL. In `willFailRequest`, it is the URL of the failed navigation.
 
 **Type:** string
 
