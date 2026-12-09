@@ -108,17 +108,10 @@ micInStreamInfo: AudioStreamInfo
 preferredInputDevice?: AudioDeviceDescriptor
 ```
 
-当前音频采集器的偏好输入设备。对于该设备有以下要求：
-
-- 此设备必须为输入设备，并且**capturerInfo**中的源类型必须为[SOURCE_TYPE_VOICE_RECOGNITION](arkts-apis-audio-e.md#sourcetype8)、SOURCE_TYPE_VOICE_TRANSCRIPTION或SOURCE_TYPE_UNPROCESSED_VOICE_ASSISTANT，否则此参数将被忽略。  
-- 如果用户未指定设备，系统会按当前音频路由策略自动选择可用输入设备。  
-- 当用户指定偏好设备时：
-
-1. 如果偏好设备在线，当前音频采集器使用该设备录音；如果录音过程中该设备离线，系统会按当前音频路由策略自动选择其他可用输入设备。
-2. 如果偏好设备离线，系统会按当前音频路由策略自动选择其他可用输入设备；如果录音过程中该设备上线，系统会自动切换到偏好设备。
-
-- 用户可通过[getCurrentAudioCapturerChangeInfo](arkts-audio-audio-audiocapturer-i.md#getcurrentaudiocapturerchangeinfo)  
-查询当前实际使用的设备。
+当前音频采集器的偏好输入设备。偏好设备必须为输入设备，且音频采集器的录音源类型必须为[SourceType.SOURCE_TYPE_VOICE_RECOGNITION](arkts-audio-audio-sourcetype-e.md#source_type_voice_recognition)、[SourceType.SOURCE_TYPE_VOICE_TRANSCRIPTION](arkts-audio-audio-sourcetype-e-sys.md#source_type_voice_transcription)或[SourceType.SOURCE_TYPE_UNPROCESSED_VOICE_ASSISTANT](arkts-audio-audio-sourcetype-e-sys.md#source_type_unprocessed_voice_assistant)，否则此参数将被忽略。在API26.1.0版本，新增支持[SourceType.SOURCE_TYPE_AI_CONVERSATION](arkts-audio-audio-sourcetype-e.md#source_type_ai_conversation)录音源类型。若调用者未指定设备，系统会自动为音频采集器选择录音设备。当调用者指定偏好设备创建录音流时：
+1. 若设备在线，当前音频采集器可使用该设备录音；若运行过程中偏好设备离线，系统会自动选择一个其他录音设备。
+2. 若设备离线，系统会自动选择一个其他录音设备；若运行过程中偏好设备上线，可以切换到该偏好设备进行录音。
+调用者还可通过[AudioCapturer.getCurrentAudioCapturerChangeInfo](arkts-audio-audio-audiocapturer-i.md#getcurrentaudiocapturerchangeinfo)查询当前正在使用的设备。
 
 **类型：** [AudioDeviceDescriptor](arkts-audio-audio-audiodevicedescriptor-i.md)
 

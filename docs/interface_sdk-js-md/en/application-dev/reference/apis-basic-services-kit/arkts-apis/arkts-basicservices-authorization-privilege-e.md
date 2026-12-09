@@ -12,6 +12,26 @@ Enumerates the privileges that can be authorized. Before requesting authorizatio
 
 **System capability:** SystemCapability.Account.OsAccount
 
+## PRIVILEGE_MONITOR_RAW_BLUETOOTH_PACKETS
+
+```TypeScript
+PRIVILEGE_MONITOR_RAW_BLUETOOTH_PACKETS = 'ohos.privilege.monitor_raw_bluetooth_packets'
+```
+
+Privilege to monitor raw Bluetooth packets. After authorization, applications are allowed to directly monitor the sending and receiving of local Bluetooth data packets, including reading Bluetooth endpoint data and monitoring Bluetooth bus traffic. This capability can be used for Bluetooth packet capture, protocol analysis, and performance test.
+
+> **NOTE:** 
+> This privilege allows the app to read the communication data of all Bluetooth devices on the phone.
+> Exercise caution when granting this privilege.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-Privilege-PRIVILEGE_MONITOR_RAW_BLUETOOTH_PACKETS = 'ohos.privilege.monitor_raw_bluetooth_packets'--><!--Device-Privilege-PRIVILEGE_MONITOR_RAW_BLUETOOTH_PACKETS = 'ohos.privilege.monitor_raw_bluetooth_packets'-End-->
+
+**System capability:** SystemCapability.Account.OsAccount
+
 ## PRIVILEGE_MONITOR_RAW_USB_PACKETS
 
 ```TypeScript

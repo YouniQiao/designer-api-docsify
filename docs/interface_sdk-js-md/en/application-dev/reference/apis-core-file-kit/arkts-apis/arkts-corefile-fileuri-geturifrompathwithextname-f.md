@@ -12,7 +12,7 @@ import { fileUri } from '@kit.CoreFileKit';
 function getUriFromPathWithExtName(path: string, extensionName: string): string
 ```
 
-Generates a URI based on the file path in the application sandbox. Chinese characters and non-digit characters in the path are encoded into percentages.
+Obtains the URI of an application extension based on the input path and extension name(which specifies the name of the extension ability). When converting the path to a URI, Chinese characters and non-digit characters in the path are encoded into percentages and concatenated to the URI. The input path can be obtained from the application context, for example, **context.filesDir**.
 
 **Since:** 26.1.0
 
@@ -28,8 +28,8 @@ Generates a URI based on the file path in the application sandbox. Chinese chara
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| path | string | Yes | File path in the application sandbox. |
-| extensionName | string | Yes | Extension ability name of the application. |
+| path | string | Yes | Sandbox path of the file. Chinese characters and non-digit characters in the path are encoded into percentages. If the parameter is invalid, error code 401 is thrown. |
+| extensionName | string | Yes | Extension ability name of the application. If the parameter is invalid, error code 401 is thrown. |
 
 **Return value:**
 

@@ -16,11 +16,13 @@ Queries the network access policy that actually takes effect for this applicatio
 
 > **NOTE:** 
 > 
-> - This API returns the combined network access policy that takes effect after the application calls [setAppNetAccessPolicy()](arkts-network-policy-setappnetaccesspolicy-f.md), while [getNetAccessPolicy()](arkts-network-policy-getnetaccesspolicy-f.md) returns the switch status on the
+> This API returns the combined network access policy that takes effect after the application calls
+> [setAppNetAccessPolicy()](arkts-network-policy-setappnetaccesspolicy-f.md), while
+> [getNetAccessPolicy()](arkts-network-policy-getnetaccesspolicy-f.md) returns the switch status on the
 > **Settings
-> Mobile Network
-> Mobile Data
-> App Networking** screen. The results of the two APIs may differ.
+> Manage data usage
+> Data usage
+> Network access** screen. The results of the two APIs may differ.
 
 **Since:** 26.1.0
 

@@ -74,6 +74,16 @@ Stores key-value pair data on the application disk. If the given key already exi
 | --- | --- |
 | T &#124; undefined | Returns the data if creation or acquisition is successful; otherwise, returns **undefined**. |
 
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [140103](../errorcode-stateManagement.md#140103-appstoragev2-and-persistencev2-use-unsupported-data-types) | The specified type is not supported. |
+| [140105](../errorcode-stateManagement.md#140105-persistencev2-mixes-connect-and-globalconnect-that-use-the-same-key) | The key has already been connected by connect. |
+| [140106](../errorcode-stateManagement.md#140106-using-persistencev2-to-store-data-at-an-unsupported-encryption-level) | The specified security level is not in the range **0** to **4**. |
+| [140107](../errorcode-stateManagement.md#140107-data-types-of-appstoragev2-and-persistencev2-do-not-match) | The data type does not match the key. |
+| [140116](../errorcode-stateManagement.md#140116-appstoragev2-or-persistencev2-uses-an-invalid-key) | The key is invalid; for example, the key cannot be parsed as a valid key. |
+
 ## globalConnect
 
 ```TypeScript
@@ -115,6 +125,16 @@ Stores key-value pair data on the application disk. Supports the persistence of 
 | Type | Description |
 | --- | --- |
 | T &#124; undefined | Returns the data if creation or acquisition is successful; otherwise, returns **undefined**. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [140103](../errorcode-stateManagement.md#140103-appstoragev2-and-persistencev2-use-unsupported-data-types) | The specified type is not supported. |
+| [140105](../errorcode-stateManagement.md#140105-persistencev2-mixes-connect-and-globalconnect-that-use-the-same-key) | The key has already been connected by connect. |
+| [140106](../errorcode-stateManagement.md#140106-using-persistencev2-to-store-data-at-an-unsupported-encryption-level) | The specified security level is not in the range **0** to **4**. |
+| [140107](../errorcode-stateManagement.md#140107-data-types-of-appstoragev2-and-persistencev2-do-not-match) | The data type does not match the key. |
+| [140116](../errorcode-stateManagement.md#140116-appstoragev2-or-persistencev2-uses-an-invalid-key) | The key is invalid; for example, the key cannot be parsed as a valid key. |
 
 **Examples**
 
@@ -178,7 +198,7 @@ Registers a callback invoked when persistence fails.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [PersistenceErrorCallback](arkts-arkui-persistenceerrorcallback-t.md) &#124; undefined | Yes | Callback called when persistence fails. The callback parameters include **key** (the key that caused the error), **reason** (the type of error cause, which can be **'quota'**, **'serialization'**, or **'unknown'**), **message** (detailed error information), and **oldValue** (optional, indicating the old data returned when deserialization fails). |
+| callback | [PersistenceErrorCallback](arkts-arkui-persistenceerrorcallback-t.md) &#124; undefined | Yes | Callback function when persistence fails. The callback parameters include key(error key value) and reason.(Error cause type. The value can be quota, serialization, or unknown.), message(details of the error), and oldValue(Optional) Old data returned when deserialization fails. If this interface is not invoked(or **undefined** is transferred to cancel the registration callback), the persistence error is exposed by throwing an exception or recording an error log based on the type. Developers are advised to register callbacks to detect persistence failures. |
 
 **Examples**
 
@@ -205,6 +225,14 @@ Persists the specified key-value pair data once.
 > corresponding key.
 > 
 > It is useless to manually persist the keys that are not in the **connect** state in the memory.
+> 
+> When an error(such as serialization failure or quota exceeding) occurs during persistence, if the callback has been
+> registered through [notifyOnError](#notifyonerror), the error passes through this callback.
+> Report. Developers are advised to register callbacks to detect persistence failures. Otherwise, the error is exposed
+> by throwing an exception or logging the error, depending on the type.
+> 
+> When the input parameter is **null** or **undefined**, no exception is thrown and only a warning is reported. This
+> API does not take effect.
 
 **Since:** 12
 
@@ -221,6 +249,13 @@ Persists the specified key-value pair data once.
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | keyOrType | string &#124; [TypeConstructorWithArgs](arkts-arkui-arkui-statemanagement-typeconstructorwithargs-i.md)&lt;T&gt; | Yes | Key to be persisted. If a type is specified, the key for persistence is the name of the type. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [140103](../errorcode-stateManagement.md#140103-appstoragev2-and-persistencev2-use-unsupported-data-types) | The specified type is not supported. |
+| [140116](../errorcode-stateManagement.md#140116-appstoragev2-or-persistencev2-uses-an-invalid-key) | The key is invalid; for example, the key cannot be parsed as a valid key. |
 
 **Examples**
 

@@ -55,6 +55,7 @@ import { print } from '@kit.BasicServicesKit';
 | [addPrinters](arkts-basicservices-print-addprinters-f-sys.md#addprinters-1) | Adds printers. This API uses an asynchronous callback to return the result. |
 | [addPrinters](arkts-basicservices-print-addprinters-f-sys.md#addprinters-2) | Adds printers. This API uses a promise to return the result. |
 | [addPrinterToCups](arkts-basicservices-print-addprintertocups-f-sys.md#addprintertocups-1) | Adds a printer to CUPS. This API uses an asynchronous callback to return the result. CUPS is the print service framework in the system, which is used to manage printers and print jobs. |
+| [addPrinterWithPpdFile](arkts-basicservices-print-addprinterwithppdfile-f-sys.md#addprinterwithppdfile-1) | Use the local PPD file to add the printer to the system, using the Promise asynchronous callback. This interface is applicable to the scenario where you manually specify the local PPD driver file to add a printer. |
 | [analyzePrintEvents](arkts-basicservices-print-analyzeprintevents-f-sys.md#analyzeprintevents-1) | Analyze print events. |
 | [authPrintJob](arkts-basicservices-print-authprintjob-f-sys.md#authprintjob-1) | Authenticate a print job. |
 | [authSmbDeviceAsRegisteredUser](arkts-basicservices-print-authsmbdeviceasregistereduser-f-sys.md#authsmbdeviceasregistereduser-1) | Authenticate SMB device as registered user and get available printers. |

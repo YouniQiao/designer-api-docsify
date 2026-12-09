@@ -440,6 +440,8 @@
   - [addPrinterToCups(system api)](arkts-basicservices-print-addprintertocups-f-sys.md)<!--DelEnd-->
   - [addPrinterToDiscovery](arkts-basicservices-print-addprintertodiscovery-f.md)
   <!--Del-->
+  - [addPrinterWithPpdFile(system api)](arkts-basicservices-print-addprinterwithppdfile-f-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [analyzePrintEvents(system api)](arkts-basicservices-print-analyzeprintevents-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [authPrintJob(system api)](arkts-basicservices-print-authprintjob-f-sys.md)<!--DelEnd-->

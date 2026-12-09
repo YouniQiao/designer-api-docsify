@@ -64,6 +64,15 @@ Stores key-value pair data in the application memory. If the given key already e
 | --- | --- |
 | T &#124; undefined | Returns data if the creation or data acquisition from AppStorageV2 is successful; returns **undefined** otherwise. |
 
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [140103](../errorcode-stateManagement.md#140103-appstoragev2-and-persistencev2-use-unsupported-data-types) | The specified type is not supported. |
+| [140104](../errorcode-stateManagement.md#140104-appstoragev2-and-persistencev2-use-the-invalid-default-value-to-create-a-function) | The data is not stored in AppStorageV2, and the constructor used to obtain the default value is not a valid function. |
+| [140107](../errorcode-stateManagement.md#140107-data-types-of-appstoragev2-and-persistencev2-do-not-match) | The default value type or the connected data type does not match the key. |
+| [140116](../errorcode-stateManagement.md#140116-appstoragev2-or-persistencev2-uses-an-invalid-key) | The key is invalid; for example, the type name cannot be resolved to a valid key. |
+
 **Examples**
 
 ```TypeScript
@@ -147,6 +156,12 @@ Removes the specified key-value pair from [AppStorageV2](../../../ui/state-manag
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | keyOrType | string &#124; [TypeConstructorWithArgs](arkts-arkui-arkui-statemanagement-typeconstructorwithargs-i.md)&lt;T&gt; | Yes | Key to be removed. If a type is specified, the key to be removed is the name of that type. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [140116](../errorcode-stateManagement.md#140116-appstoragev2-or-persistencev2-uses-an-invalid-key) | The key is invalid: the actual type does not match the type or the string. |
 
 **Examples**
 

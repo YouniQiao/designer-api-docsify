@@ -38,5 +38,5 @@ Registers a proxy input method. The proxy input method is activated when an edit
 
 | Error Code ID | Error Message |
 | --- | --- |
-| 12800027 | The caller is not a focused application. |
-| 12800028 | The input method extension is not allowed. |
+| [12800027](../errorcode-inputmethod-framework.md#12800027-the-caller-is-not-a-focused-application) | The caller is not a focused application. |
+| [12800028](../errorcode-inputmethod-framework.md#12800028-input-method-extension-call-not-allowed) | The input method extension is not allowed. |

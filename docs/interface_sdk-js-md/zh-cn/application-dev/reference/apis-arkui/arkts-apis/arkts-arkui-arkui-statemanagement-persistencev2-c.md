@@ -74,6 +74,16 @@ static globalConnect<T extends object>(
 | --- | --- |
 | T &#124; undefined | 创建或获取数据成功时，返回数据；否则返回undefined。 |
 
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [140103](../errorcode-stateManagement.md#140103-appstoragev2和persistencev2使用不支持的数据类型) | The specified type is not supported. |
+| [140105](../errorcode-stateManagement.md#140105-persistencev2混用connect和globalconnect并使用相同的key) | The key has already been connected by connect. |
+| [140106](../errorcode-stateManagement.md#140106-使用persistencev2存储数据到不支持的加密级别) | The specified security level is not in the range **0** to **4**. |
+| [140107](../errorcode-stateManagement.md#140107-appstoragev2和persistencev2数据类型不匹配) | The data type does not match the key. |
+| [140116](../errorcode-stateManagement.md#140116-appstoragev2或persistencev2使用非法的key) | The key is invalid; for example, the key cannot be parsed as a valid key. |
+
 ## globalConnect
 
 ```TypeScript
@@ -115,6 +125,16 @@ static globalConnect<T extends CollectionType<S>, S extends object>(
 | 类型 | 说明 |
 | --- | --- |
 | T &#124; undefined | 创建或获取数据成功时，返回数据；否则返回undefined。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [140103](../errorcode-stateManagement.md#140103-appstoragev2和persistencev2使用不支持的数据类型) | The specified type is not supported. |
+| [140105](../errorcode-stateManagement.md#140105-persistencev2混用connect和globalconnect并使用相同的key) | The key has already been connected by connect. |
+| [140106](../errorcode-stateManagement.md#140106-使用persistencev2存储数据到不支持的加密级别) | The specified security level is not in the range **0** to **4**. |
+| [140107](../errorcode-stateManagement.md#140107-appstoragev2和persistencev2数据类型不匹配) | The data type does not match the key. |
+| [140116](../errorcode-stateManagement.md#140116-appstoragev2或persistencev2使用非法的key) | The key is invalid; for example, the key cannot be parsed as a valid key. |
 
 **示例**
 
@@ -178,7 +198,7 @@ static notifyOnError(callback: PersistenceErrorCallback | undefined): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [PersistenceErrorCallback](arkts-arkui-persistenceerrorcallback-t.md) &#124; undefined | 是 | 持久化失败时的回调函数。回调参数包括：key（出错的键值）、reason（出错原因类型，取值为'quota'、'serialization'或'unknown'）、message（出错的详细信息）和oldValue（反序列化失败时返回的旧数据，可选）。 |
+| callback | [PersistenceErrorCallback](arkts-arkui-persistenceerrorcallback-t.md) &#124; undefined | 是 | 持久化失败时的回调函数。回调参数包括：key（出错的键值）、reason（出错原因类型，取值为'quota'、'serialization'或'unknown'）、message（出错的详细信息）和oldValue（反序列化失败时返回的旧数据，可选）。若未调用该接口（或传入**undefined**取消注册回调），持久化错误将依据类型以抛出异常或记录错误日志的方式暴露。建议开发者注册回调以感知持久化失败。 |
 
 **示例**
 
@@ -204,6 +224,11 @@ static save<T>(keyOrType: string | TypeConstructorWithArgs<T>): void
 > 可调用该接口持久化对应key的数据。
 > 
 > 手动持久化当前内存中不处于connect状态的key是无意义的。
+> 
+> 持久化过程中发生错误（如序列化失败或配额超限）时，若已通过[notifyOnError](#notifyonerror)注册回调，则错误通过该回调
+> 上报。建议开发者注册回调以感知持久化失败；否则，错误将依据类型以抛出异常或记录错误日志的方式暴露。
+> 
+> 入参为**null**或**undefined**时不会抛出异常，仅上报警告，该接口不生效。
 
 **起始版本：** 12
 
@@ -220,6 +245,13 @@ static save<T>(keyOrType: string | TypeConstructorWithArgs<T>): void
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | keyOrType | string &#124; [TypeConstructorWithArgs](arkts-arkui-arkui-statemanagement-typeconstructorwithargs-i.md)&lt;T&gt; | 是 | 需要持久化的key；如果指定的是type类型，持久化的key为type的name。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [140103](../errorcode-stateManagement.md#140103-appstoragev2和persistencev2使用不支持的数据类型) | The specified type is not supported. |
+| [140116](../errorcode-stateManagement.md#140116-appstoragev2或persistencev2使用非法的key) | The key is invalid; for example, the key cannot be parsed as a valid key. |
 
 **示例**
 

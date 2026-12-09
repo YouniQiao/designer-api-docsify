@@ -48,8 +48,10 @@ import { statistics } from '@kit.NetworkKit';
 | [getSockfdTxBytes](arkts-network-statistics-getsockfdtxbytes-f.md#getsockfdtxbytes-2) | Obtains the uplink traffic (in bytes) of the specified socket. This API uses a promise to return the result. |
 | [getUidRxBytes](arkts-network-statistics-getuidrxbytes-f.md#getuidrxbytes-1) | Obtains the total downlink traffic (in bytes) of the specified application from the last startup to the time when this API is called. This API uses an asynchronous callback to return the result. |
 | [getUidRxBytes](arkts-network-statistics-getuidrxbytes-f.md#getuidrxbytes-2) | Obtains the total downlink traffic (in bytes) of the specified application from the last startup to the time when this API is called. This API uses a promise to return the result. |
+| [getUidRxBytesByBearType](arkts-network-statistics-getuidrxbytesbybeartype-f.md#getuidrxbytesbybeartype-1) | Obtains, by network type, the total downlink traffic (in bytes) of a specified application, counted from the latest system startup to the time when this API is called. This API uses a promise to return the result. |
 | [getUidTxBytes](arkts-network-statistics-getuidtxbytes-f.md#getuidtxbytes-1) | Obtains the total uplink traffic (in bytes) of the specified application from the last startup to the time when this API is called. This API uses an asynchronous callback to return the result. |
 | [getUidTxBytes](arkts-network-statistics-getuidtxbytes-f.md#getuidtxbytes-2) | Obtains the total uplink traffic of the specified application from the last startup to the time when this API is called (in bytes). This API uses a promise to return the result. |
+| [getUidTxBytesByBearType](arkts-network-statistics-getuidtxbytesbybeartype-f.md#getuidtxbytesbybeartype-1) | Obtains, by network type, the total uplink traffic (in bytes) of a specified application, counted from the latest system startup to the time when this API is called. This API uses a promise to return the result. |
 
 <!--Del-->
 ### Functions(System API)
@@ -94,6 +96,7 @@ import { statistics } from '@kit.NetworkKit';
 | Name | Description |
 | --- | --- |
 | [NetBearType](arkts-network-statistics-netbeartype-t.md) | Defines the network type. |
+| [NetBytesByBearType](arkts-network-statistics-netbytesbybeartype-t.md) | A collection of traffic, with the network type as the key. |
 
 <!--Del-->
 ### Types(System API)

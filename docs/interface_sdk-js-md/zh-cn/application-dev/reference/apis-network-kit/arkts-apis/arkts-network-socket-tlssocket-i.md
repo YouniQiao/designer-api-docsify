@@ -231,6 +231,11 @@ connect(options: TLSConnectOptions, callback: AsyncCallback<void>): void
 
 在TLSSocket上bind成功之后，进行通信连接，并创建和初始化TLS会话，实现建立连接过程，启动与服务器的TLS/SSL握手，实现数据传输功能，使用callback异步回调。需要注意options入参下secureOptions内的ca在API11及之前的版本为必填项，需填入服务端的ca证书(用于认证校验服务端的数字证书)，证书内容以"-----BEGIN CERTIFICATE-----"开头，以"-----END CERTIFICATE-----"结尾，自API12开始，为非必填项。
 
+> **注意：**
+> 
+> 仅在设置certAlias时，需要申请ohos.permission.ACCESS_CERT_MANAGER权限。接口返回错误码201表示应用未具备所需的证书管理权限。
+> 若未申请ohos.permission.ACCESS_CERT_MANAGER权限，使用certAlias时，会返回错误码201。
+
 **起始版本：** 9
 
 <!--Device-TLSSocket-connect(options: TLSConnectOptions, callback: AsyncCallback<void>): void--><!--Device-TLSSocket-connect(options: TLSConnectOptions, callback: AsyncCallback<void>): void-End-->
@@ -248,6 +253,7 @@ connect(options: TLSConnectOptions, callback: AsyncCallback<void>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
+| [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API.<br>**适用版本：** 26.1.0+ |
 | [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. |
 | [2303104](../errorcode-net-socket.md#2303104-中断系统调用) | Interrupted system call. |
 | [2303109](../errorcode-net-socket.md#2303109-错误文件编号) | Bad file number. |
@@ -271,6 +277,9 @@ connect(options: TLSConnectOptions, callback: AsyncCallback<void>): void
 | [2301211](../errorcode-net-socket.md#2301211-socks5接收消息失败) | Socks5 failed to receive the message.<br>**适用版本：** 18+ |
 | [2301212](../errorcode-net-socket.md#2301212-socks5消息序列化失败) | Socks5 serialization error.<br>**适用版本：** 18+ |
 | [2301213](../errorcode-net-socket.md#2301213-socks5消息反序列化失败) | Socks5 deserialization error.<br>**适用版本：** 18+ |
+| [2303604](../errorcode-net-socket.md#2303604-证书密钥别名不存在或证书不可用) | Certificate alias not found or the certificate is unavailable.<br>**适用版本：** 26.1.0+ |
+| [2303605](../errorcode-net-socket.md#2303605-证书管理服务异常) | Certificate manager service error.<br>**适用版本：** 26.1.0+ |
+| [2303606](../errorcode-net-socket.md#2303606-无权使用别名对应的私钥) | Access to the private key of the alias is denied.<br>**适用版本：** 26.1.0+ |
 
 **示例**
 
@@ -432,6 +441,11 @@ connect(options: TLSConnectOptions): Promise<void>
 
 在TLSSocket上bind成功之后，进行通信连接，并创建和初始化TLS会话，实现建立连接过程，启动与服务器的TLS/SSL握手，实现数据传输功能，该连接包括两种认证方式，单向认证与双向认证，使用Promise异步回调。需要注意options入参下secureOptions内的ca在API11及之前的版本为必填项，需填入服务端的ca证书(用于认证校验服务端的数字证书)，证书内容以"-----BEGIN CERTIFICATE-----"开头，以"-----END CERTIFICATE-----"结尾，自API12开始，为非必填项。
 
+> **注意：**
+> 
+> 仅在设置certAlias时，需要申请ohos.permission.ACCESS_CERT_MANAGER权限。接口返回错误码201表示应用未具备所需的证书管理权限。
+> 若未申请ohos.permission.ACCESS_CERT_MANAGER权限，使用certAlias时，会返回错误码201。
+
 **起始版本：** 9
 
 <!--Device-TLSSocket-connect(options: TLSConnectOptions): Promise<void>--><!--Device-TLSSocket-connect(options: TLSConnectOptions): Promise<void>-End-->
@@ -454,6 +468,7 @@ connect(options: TLSConnectOptions): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
+| [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API.<br>**适用版本：** 26.1.0+ |
 | [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. |
 | [2303104](../errorcode-net-socket.md#2303104-中断系统调用) | Interrupted system call. |
 | [2303109](../errorcode-net-socket.md#2303109-错误文件编号) | Bad file number. |
@@ -477,6 +492,9 @@ connect(options: TLSConnectOptions): Promise<void>
 | [2301211](../errorcode-net-socket.md#2301211-socks5接收消息失败) | Socks5 failed to receive the message.<br>**适用版本：** 18+ |
 | [2301212](../errorcode-net-socket.md#2301212-socks5消息序列化失败) | Socks5 serialization error.<br>**适用版本：** 18+ |
 | [2301213](../errorcode-net-socket.md#2301213-socks5消息反序列化失败) | Socks5 deserialization error.<br>**适用版本：** 18+ |
+| [2303604](../errorcode-net-socket.md#2303604-证书密钥别名不存在或证书不可用) | Certificate alias not found or the certificate is unavailable.<br>**适用版本：** 26.1.0+ |
+| [2303605](../errorcode-net-socket.md#2303605-证书管理服务异常) | Certificate manager service error.<br>**适用版本：** 26.1.0+ |
+| [2303606](../errorcode-net-socket.md#2303606-无权使用别名对应的私钥) | Access to the private key of the alias is denied.<br>**适用版本：** 26.1.0+ |
 
 **示例**
 

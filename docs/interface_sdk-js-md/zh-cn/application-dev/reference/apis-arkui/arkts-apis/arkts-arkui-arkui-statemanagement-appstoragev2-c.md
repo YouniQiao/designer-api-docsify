@@ -64,6 +64,15 @@ static connect<T extends object>(
 | --- | --- |
 | T &#124; undefined | 创建或获取AppStorageV2数据成功时，返回数据；否则返回undefined。 |
 
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [140103](../errorcode-stateManagement.md#140103-appstoragev2和persistencev2使用不支持的数据类型) | The specified type is not supported. |
+| [140104](../errorcode-stateManagement.md#140104-appstoragev2和persistencev2使用非法的默认值创建函数) | The data is not stored in AppStorageV2, and the constructor used to obtain the default value is not a valid function. |
+| [140107](../errorcode-stateManagement.md#140107-appstoragev2和persistencev2数据类型不匹配) | The default value type or the connected data type does not match the key. |
+| [140116](../errorcode-stateManagement.md#140116-appstoragev2或persistencev2使用非法的key) | The key is invalid; for example, the type name cannot be resolved to a valid key. |
+
 **示例**
 
 ```TypeScript
@@ -146,6 +155,12 @@ static remove<T>(keyOrType: string | TypeConstructorWithArgs<T>): void
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | keyOrType | string &#124; [TypeConstructorWithArgs](arkts-arkui-arkui-statemanagement-typeconstructorwithargs-i.md)&lt;T&gt; | 是 | 需要删除的key；如果指定的是type类型，删除的key为type的name。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [140116](../errorcode-stateManagement.md#140116-appstoragev2或persistencev2使用非法的key) | The key is invalid: the actual type does not match the type or the string. |
 
 **示例**
 

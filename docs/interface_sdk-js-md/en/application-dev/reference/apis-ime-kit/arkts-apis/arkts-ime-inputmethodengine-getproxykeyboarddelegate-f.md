@@ -32,4 +32,4 @@ Obtains a [ProxyKeyboardDelegate](arkts-ime-inputmethodengine-proxykeyboarddeleg
 
 | Error Code ID | Error Message |
 | --- | --- |
-| 12800028 | The input method extension is not allowed. |
+| [12800028](../errorcode-inputmethod-framework.md#12800028-input-method-extension-call-not-allowed) | The input method extension is not allowed. |

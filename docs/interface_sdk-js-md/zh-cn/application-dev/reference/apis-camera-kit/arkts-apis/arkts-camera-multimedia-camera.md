@@ -130,6 +130,7 @@ import { camera } from '@kit.CameraKit';
 | [ApertureInfo](arkts-camera-camera-apertureinfo-i-sys.md) | 描述光圈信息。 |
 | [ApertureQuery](arkts-camera-camera-aperturequery-i-sys.md) | 物理光圈查询对象。 |
 | [ApertureVideoSession](arkts-camera-camera-aperturevideosession-i-sys.md) | 光圈视频会话对象。 |
+| [AutoDeviceSwitch](arkts-camera-camera-autodeviceswitch-i-sys.md) | 自动切换镜头类，用于使能或去使能自动切换镜头。自动切换镜头能力仅支持折叠屏设备使用，详细开发指导请参考[自动切换摄像头实践](../../../media/camera/camera-auto-switch.md)。 |
 | [Beauty](arkts-camera-camera-beauty-i-sys.md) | 提供获取和设置美颜效果的接口。 |
 | [BeautyQuery](arkts-camera-camera-beautyquery-i-sys.md) | 提供获取和设置美颜效果的接口。 |
 | [CameraDevice](arkts-camera-camera-cameradevice-i-sys.md) | 相机设备信息。 |

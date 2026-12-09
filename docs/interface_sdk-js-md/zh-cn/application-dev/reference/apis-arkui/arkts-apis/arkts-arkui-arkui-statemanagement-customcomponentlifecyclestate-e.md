@@ -6,6 +6,18 @@ export declare enum CustomComponentLifecycleState
 
 自定义组件当前的生命周期状态。
 
+生命周期状态由内部状态机驱动。仅以下状态转换为合法转换，[CustomComponentLifecycleObserver](arkts-arkui-arkui-statemanagement-customcomponentlifecycleobserver-i.md)的回调和生命周期装饰器仅在这些转换时触发：
+
+| 当前状态 | 合法的下一状态 | 触发的回调 |  
+| -------------- | ------------------------------------ | ------------------ |  
+| INIT | APPEARED, DISAPPEARED | \@ComponentAppear / aboutToAppear |  
+| APPEARED | BUILT, DISAPPEARED | \@ComponentBuilt / onDidBuild |  
+| BUILT | RECYCLED, DISAPPEARED | \@ComponentRecycle / aboutToRecycle, \@ComponentDisappear / aboutToDisappear |  
+| RECYCLED | BUILT（复用）, DISAPPEARED | \@ComponentReuse / aboutToReuse |  
+| DISAPPEARED | （终态） | - |
+
+可随时调用[getCurrentState](arkts-arkui-arkui-statemanagement-customcomponentlifecycle-i.md#getcurrentstate)查询当前状态。非法的状态事件将被状态机忽略并记录于错误日志中。
+
 **起始版本：** 23
 
 <!--Device-unnamed-export declare enum CustomComponentLifecycleState--><!--Device-unnamed-export declare enum CustomComponentLifecycleState-End-->

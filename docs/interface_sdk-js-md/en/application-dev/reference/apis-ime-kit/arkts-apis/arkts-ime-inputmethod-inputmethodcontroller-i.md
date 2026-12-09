@@ -1878,7 +1878,7 @@ Requests system input capability. This API uses a promise to return the result. 
 | [12800008](../errorcode-inputmethod-framework.md#12800008-input-method-manager-service-error) | input method manager service error. Possible cause: a system error, such as null pointer, IPC exception. |
 | [12800009](../errorcode-inputmethod-framework.md#12800009-input-method-client-detached) | input method client detached. |
 | [12800010](../errorcode-inputmethod-framework.md#12800010-not-preconfigured-default-input-method) | current ime application is not the system-configured default input method. |
-| 12800029 | the input type is not supported. |
+| [12800029](../errorcode-inputmethod-framework.md#12800029-input-type-not-supported) | the input type is not supported. |
 
 ## sendMessage
 

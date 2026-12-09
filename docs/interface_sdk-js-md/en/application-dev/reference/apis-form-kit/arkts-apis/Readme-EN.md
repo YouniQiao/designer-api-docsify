@@ -7,6 +7,8 @@
   <!--Del-->
   - [getVisibleFormRect(system api)](arkts-form-formagent-getvisibleformrect-f-sys.md)<!--DelEnd-->
   <!--Del-->
+  - [requestDeleteForms(system api)](arkts-form-formagent-requestdeleteforms-f-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [requestPublishForm(system api)](arkts-form-formagent-requestpublishform-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [requestPublishFormCrossDevice(system api)](arkts-form-formagent-requestpublishformcrossdevice-f-sys.md)<!--DelEnd-->

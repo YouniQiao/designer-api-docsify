@@ -19,7 +19,7 @@ function getAppNetAccessPolicy(): Promise<NetAccessPolicy>
 > 本接口返回的是应用调用[setAppNetAccessPolicy()](arkts-network-policy-setappnetaccesspolicy-f.md)后的叠加生效的联网策略，
 > 而[getNetAccessPolicy()](arkts-network-policy-getnetaccesspolicy-f.md)接口返回的是"设置
 > 移动网络
-> 移动数据
+> 流量管理
 > 应用联网"界面的开关状态，
 > 两者会存在不一致的情况。
 

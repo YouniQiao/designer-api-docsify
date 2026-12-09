@@ -375,6 +375,8 @@
   - [addPrinterToCups（系统接口）](arkts-basicservices-print-addprintertocups-f-sys.md)<!--DelEnd-->
   - [addPrinterToDiscovery](arkts-basicservices-print-addprintertodiscovery-f.md)
   <!--Del-->
+  - [addPrinterWithPpdFile（系统接口）](arkts-basicservices-print-addprinterwithppdfile-f-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [analyzePrintEvents（系统接口）](arkts-basicservices-print-analyzeprintevents-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [authPrintJob（系统接口）](arkts-basicservices-print-authprintjob-f-sys.md)<!--DelEnd-->

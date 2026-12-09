@@ -40,7 +40,7 @@ compress(dest: ArrayBuffer, source: ArrayBuffer, sourceLen?: number): Promise<Zi
 | --- | --- | --- | --- |
 | dest | ArrayBuffer | 是 | 目标缓冲区。 |
 | source | ArrayBuffer | 是 | 源数据缓冲区。 |
-| sourceLen | number | 否 | 源数据长度。默认值为0。 |
+| sourceLen | number | 否 | 源数据长度，单位为字节。取值范围为[0, source.byteLength]。未传入时，默认使用source.byteLength。 |
 
 **返回值：**
 
@@ -99,7 +99,7 @@ compress2(dest: ArrayBuffer, source: ArrayBuffer, level: CompressLevel, sourceLe
 | dest | ArrayBuffer | 是 | 目标缓冲区。 |
 | source | ArrayBuffer | 是 | 源数据缓冲区。 |
 | level | [CompressLevel](arkts-basicservices-zlib-compresslevel-e.md) | 是 | 参考[CompressLevel枚举定义](arkts-basicservices-zlib-compresslevel-e.md)。 |
-| sourceLen | number | 否 | 源数据长度。默认值为0。 |
+| sourceLen | number | 否 | 源数据长度，单位为字节。取值范围为[0, source.byteLength]。未传入时，默认使用source.byteLength。 |
 
 **返回值：**
 
@@ -612,7 +612,7 @@ deflateInit2(strm: ZStream, level: CompressLevel, method: CompressMethod, window
 | strm | [ZStream](arkts-basicservices-zlib-zstream-i.md) | 是 | 参考[ZStream定义](arkts-basicservices-zlib-zstream-i.md)。 |
 | level | [CompressLevel](arkts-basicservices-zlib-compresslevel-e.md) | 是 | 参考[CompressLevel枚举定义](arkts-basicservices-zlib-compresslevel-e.md)。 |
 | method | [CompressMethod](arkts-basicservices-zlib-compressmethod-e.md) | 是 | 参考[CompressMethod枚举定义](arkts-basicservices-zlib-compressmethod-e.md)。 |
-| windowBits | number | 是 | 控制内存窗口的大小，并指定数据的格式（zlib、gzip、raw deflate）。取值如下：<br>zlib格式：[1, 15]。<br>gzip格式：大于15。<br>raw deflate格式：[-15, -1]。 |
+| windowBits | number | 是 | 控制内存窗口的大小，并指定压缩输出的数据格式。取值如下：<br>zlib格式：[8, 15]。<br>gzip格式：[25, 31]。<br>raw deflate格式：[-15, -9]。 |
 | memLevel | [MemLevel](arkts-basicservices-zlib-memlevel-e.md) | 是 | 参考[MemLevel枚举定义](arkts-basicservices-zlib-memlevel-e.md)。 |
 | strategy | [CompressStrategy](arkts-basicservices-zlib-compressstrategy-e.md) | 是 | 参考[CompressStrategy枚举定义](arkts-basicservices-zlib-compressstrategy-e.md)。 |
 
@@ -1574,8 +1574,8 @@ inflateBackInit(strm: ZStream, windowBits: number, window: ArrayBuffer): Promise
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | strm | [ZStream](arkts-basicservices-zlib-zstream-i.md) | 是 | 参考[ZStream定义](arkts-basicservices-zlib-zstream-i.md)。 |
-| windowBits | number | 是 | 控制内存窗口的大小，并指定数据的格式（zlib、gzip、raw deflate）。取值如下：<br>zlib格式：[1, 15]。<br>gzip格式：大于15。<br>raw deflate格式：[-15, -1]。 |
-| window | ArrayBuffer | 是 | 预设的窗口缓冲区。 |
+| windowBits | number | 是 | raw deflate解压缩窗口大小（字节数）以2为底的对数。取值范围为[8, 15]。 |
+| window | ArrayBuffer | 是 | 调用方提供的窗口缓冲区，大小至少为2的windowBits次方字节。 |
 
 **返回值：**
 
@@ -1995,7 +1995,7 @@ inflateInit2(strm: ZStream, windowBits: number): Promise<ReturnStatus>
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | strm | [ZStream](arkts-basicservices-zlib-zstream-i.md) | 是 | 参考[ZStream定义](arkts-basicservices-zlib-zstream-i.md)。 |
-| windowBits | number | 是 | 控制内存窗口的大小，并指定数据的格式（zlib、gzip、raw deflate）。取值如下：<br>zlib格式：[1, 15]。<br>gzip格式：大于15。<br>raw deflate格式：[-15, -1]。 |
+| windowBits | number | 是 | 控制内存窗口的大小，并指定数据的格式（zlib、gzip、raw deflate）。取值如下：<br>zlib格式：[8, 15]。<br>gzip格式：[24, 31]。<br>raw deflate格式：[-15, -8]。 |
 
 **返回值：**
 
@@ -2245,7 +2245,7 @@ inflateReset2(strm: ZStream, windowBits: number): Promise<ReturnStatus>
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | strm | [ZStream](arkts-basicservices-zlib-zstream-i.md) | 是 | 参考[ZStream定义](arkts-basicservices-zlib-zstream-i.md)。 |
-| windowBits | number | 是 | 控制内存窗口的大小，并指定数据的格式（zlib、gzip、raw deflate）。取值如下：<br>zlib格式：[1, 15]。<br>gzip格式：大于15。<br>raw deflate格式：[-15, -1]。 |
+| windowBits | number | 是 | 控制内存窗口的大小，并指定数据的格式（zlib、gzip、raw deflate）。取值如下：<br>zlib格式：[8, 15]。<br>gzip格式：[24, 31]。<br>raw deflate格式：[-15, -8]。 |
 
 **返回值：**
 
@@ -2698,7 +2698,7 @@ uncompress(dest:ArrayBuffer, source: ArrayBuffer, sourceLen?: number): Promise<Z
 | --- | --- | --- | --- |
 | dest | ArrayBuffer | 是 | 目标缓冲区。 |
 | source | ArrayBuffer | 是 | 源数据缓冲区。 |
-| sourceLen | number | 否 | 源数据长度。默认值为0。 |
+| sourceLen | number | 否 | 源数据长度，单位为字节。取值范围为[0, source.byteLength]。未传入时，默认使用source.byteLength。 |
 
 **返回值：**
 
@@ -2763,7 +2763,7 @@ uncompress2(dest: ArrayBuffer, source: ArrayBuffer, sourceLen?: number): Promise
 | --- | --- | --- | --- |
 | dest | ArrayBuffer | 是 | 目标缓冲区。 |
 | source | ArrayBuffer | 是 | 源数据缓冲区。 |
-| sourceLen | number | 否 | 源数据长度。默认值为0。 |
+| sourceLen | number | 否 | 源数据长度，单位为字节。取值范围为[0, source.byteLength]。未传入时，默认使用source.byteLength。 |
 
 **返回值：**
 

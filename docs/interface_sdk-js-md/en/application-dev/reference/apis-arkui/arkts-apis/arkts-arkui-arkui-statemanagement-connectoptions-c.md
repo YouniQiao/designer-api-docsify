@@ -24,7 +24,7 @@ import { AppStorageV2, PersistenceV2, Type, UIUtils, ConnectOptions, Binding, Mu
 areaMode?: contextConstant.AreaMode
 ```
 
-Encryption level, ranging from EL1 to EL5 (corresponding to the value from 0 to 4). For details, see [Encryption Levels](../../../application-models/application-context-stage.md#obtaining-and-modifying-encryption-levels). If no value is passed in, EL2 is used by default. Storage paths vary based on the encryption levels. If the input value of encryption level is not in the range of **0** to **4**, a crash occurs. When the same key uses different encryption levels, the encryption level in the first **globalConnect** call is used.
+Encryption level: EL1 to EL5. The value ranges from 0 to 4. For details, see [Encryption Level](../../../application-models/application-context-stage.md# Obtaining and Modifying Encrypted Partitions). If this parameter is not transferred, the default value EL2 is used. Different encryption levels correspond to different encryption partitions, that is, different storage paths. If the input encryption level is not in the range 0 to 4, the **BusinessError** exception(140106) is thrown. If the same key uses different encryption levels, the encryption level of the first GlobalConnect takes effect.
 
 **Type:** [contextConstant.AreaMode](../../apis-ability-kit/arkts-apis/arkts-ability-contextconstant-areamode-e.md)
 

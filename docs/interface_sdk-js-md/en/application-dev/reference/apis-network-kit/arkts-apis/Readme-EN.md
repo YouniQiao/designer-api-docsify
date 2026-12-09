@@ -427,7 +427,9 @@
   <!--Del-->
   - [getTrafficStatsByUidNetwork(system api)](arkts-network-statistics-gettrafficstatsbyuidnetwork-f-sys.md)<!--DelEnd-->
   - [getUidRxBytes](arkts-network-statistics-getuidrxbytes-f.md)
+  - [getUidRxBytesByBearType](arkts-network-statistics-getuidrxbytesbybeartype-f.md)
   - [getUidTxBytes](arkts-network-statistics-getuidtxbytes-f.md)
+  - [getUidTxBytesByBearType](arkts-network-statistics-getuidtxbytesbybeartype-f.md)
   <!--Del-->
   - [off(system api)](arkts-network-statistics-off-f-sys.md)<!--DelEnd-->
   <!--Del-->
@@ -449,6 +451,7 @@
   <!--Del-->
   - [UidInfo(system api)](arkts-network-statistics-uidinfo-i-sys.md)<!--DelEnd-->
   - [NetBearType](arkts-network-statistics-netbeartype-t.md)
+  - [NetBytesByBearType](arkts-network-statistics-netbytesbybeartype-t.md)
   <!--Del-->
   - [NetStatsInfoSequence(system api)](arkts-network-statistics-netstatsinfosequence-t-sys.md)<!--DelEnd-->
   <!--Del-->

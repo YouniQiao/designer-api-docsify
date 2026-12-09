@@ -233,6 +233,13 @@ connect(options: TLSConnectOptions, callback: AsyncCallback<void>): void
 
 Sets up a **TLSSocket** connection, and creates and initializes a TLS session after **bind** is successfully called. During this process, a TLS/SSL handshake is performed between the application and the server to implement data transmission. This API uses an asynchronous callback to return the result. Note that **ca** in **secureOptions** of the **options** parameter is mandatory in API version 11 or earlier. You need to enter the CA certificate of the server for certificate authentication. The certificate content starts with "-----BEGIN CERTIFICATE-----" and ends with "-----END CERTIFICATE-----". This field is optional since API version 12.
 
+> **NOTE:** 
+> 
+> The application needs the `ohos.permission.ACCESS_CERT_MANAGER` permission only when `certAlias` is set.
+> Error code 201 indicates that the application lacks the required certificate management permission.
+> If the application has not requested the `ohos.permission.ACCESS_CERT_MANAGER` permission,
+> using `certAlias` returns error code 201.
+
 **Since:** 9
 
 <!--Device-TLSSocket-connect(options: TLSConnectOptions, callback: AsyncCallback<void>): void--><!--Device-TLSSocket-connect(options: TLSConnectOptions, callback: AsyncCallback<void>): void-End-->
@@ -250,6 +257,7 @@ Sets up a **TLSSocket** connection, and creates and initializes a TLS session af
 
 | Error Code ID | Error Message |
 | --- | --- |
+| [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API.<br>**Applicable version:** 26.1.0 and later |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. |
 | [2303104](../errorcode-net-socket.md#2303104-system-call-interrupted) | Interrupted system call. |
 | [2303109](../errorcode-net-socket.md#2303109-error-file-number) | Bad file number. |
@@ -273,6 +281,9 @@ Sets up a **TLSSocket** connection, and creates and initializes a TLS session af
 | [2301211](../errorcode-net-socket.md#2301211-failed-to-receive-messages-via-socks5) | Socks5 failed to receive the message.<br>**Applicable version:** 18 and later |
 | [2301212](../errorcode-net-socket.md#2301212-failed-to-serialize-messages-for-socks5) | Socks5 serialization error.<br>**Applicable version:** 18 and later |
 | [2301213](../errorcode-net-socket.md#2301213-failed-to-deserialize-messages-for-socks5) | Socks5 deserialization error.<br>**Applicable version:** 18 and later |
+| 2303604 | Certificate alias not found or the certificate is unavailable.<br>**Applicable version:** 26.1.0 and later |
+| 2303605 | Certificate manager service error.<br>**Applicable version:** 26.1.0 and later |
+| 2303606 | Access to the private key of the alias is denied.<br>**Applicable version:** 26.1.0 and later |
 
 **Examples**
 
@@ -434,6 +445,13 @@ connect(options: TLSConnectOptions): Promise<void>
 
 Sets up a **TLSSocket** connection, and creates and initializes a TLS session after **bind** is successfully called. During this process, a TLS/SSL handshake is performed between the application and the server to implement data transmission. Both two-way and one-way authentication modes are supported. This API uses a promise to return the result. Note that **ca** in **secureOptions** of the **options** parameter is mandatory in API version 11 or earlier. You need to enter the CA certificate of the server for certificate authentication. The certificate content starts with "-----BEGIN CERTIFICATE-----" and ends with "-----END CERTIFICATE-----". This field is optional since API version 12.
 
+> **NOTE:** 
+> 
+> The application needs the `ohos.permission.ACCESS_CERT_MANAGER` permission only when `certAlias` is set.
+> Error code 201 indicates that the application lacks the required certificate management permission.
+> If the application has not requested the `ohos.permission.ACCESS_CERT_MANAGER` permission,
+> using `certAlias` returns error code 201.
+
 **Since:** 9
 
 <!--Device-TLSSocket-connect(options: TLSConnectOptions): Promise<void>--><!--Device-TLSSocket-connect(options: TLSConnectOptions): Promise<void>-End-->
@@ -456,6 +474,7 @@ Sets up a **TLSSocket** connection, and creates and initializes a TLS session af
 
 | Error Code ID | Error Message |
 | --- | --- |
+| [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API.<br>**Applicable version:** 26.1.0 and later |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. |
 | [2303104](../errorcode-net-socket.md#2303104-system-call-interrupted) | Interrupted system call. |
 | [2303109](../errorcode-net-socket.md#2303109-error-file-number) | Bad file number. |
@@ -479,6 +498,9 @@ Sets up a **TLSSocket** connection, and creates and initializes a TLS session af
 | [2301211](../errorcode-net-socket.md#2301211-failed-to-receive-messages-via-socks5) | Socks5 failed to receive the message.<br>**Applicable version:** 18 and later |
 | [2301212](../errorcode-net-socket.md#2301212-failed-to-serialize-messages-for-socks5) | Socks5 serialization error.<br>**Applicable version:** 18 and later |
 | [2301213](../errorcode-net-socket.md#2301213-failed-to-deserialize-messages-for-socks5) | Socks5 deserialization error.<br>**Applicable version:** 18 and later |
+| 2303604 | Certificate alias not found or the certificate is unavailable.<br>**Applicable version:** 26.1.0 and later |
+| 2303605 | Certificate manager service error.<br>**Applicable version:** 26.1.0 and later |
+| 2303606 | Access to the private key of the alias is denied.<br>**Applicable version:** 26.1.0 and later |
 
 **Examples**
 

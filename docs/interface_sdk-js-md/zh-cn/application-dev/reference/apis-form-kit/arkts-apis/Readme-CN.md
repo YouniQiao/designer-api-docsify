@@ -7,6 +7,8 @@
   <!--Del-->
   - [getVisibleFormRect（系统接口）](arkts-form-formagent-getvisibleformrect-f-sys.md)<!--DelEnd-->
   <!--Del-->
+  - [requestDeleteForms（系统接口）](arkts-form-formagent-requestdeleteforms-f-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [requestPublishForm（系统接口）](arkts-form-formagent-requestpublishform-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [requestPublishFormCrossDevice（系统接口）](arkts-form-formagent-requestpublishformcrossdevice-f-sys.md)<!--DelEnd-->

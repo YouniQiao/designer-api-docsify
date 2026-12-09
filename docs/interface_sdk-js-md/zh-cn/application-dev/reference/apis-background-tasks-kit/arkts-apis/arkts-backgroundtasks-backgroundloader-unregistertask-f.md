@@ -35,9 +35,9 @@ function unregisterTask(taskInfo: TaskInfo): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
-| 9710001 | Memory operation failed. |
-| 9710002 | Parcel operation failed. |
-| 9710003 | Background loader service operation failed. |
-| 9710004 | Parameter error. |
-| 9710005 | Background load failed. |
-| 9710006 | Background load prohibited. |
+| [9710001](../errorcode-backgroundLoader.md#9710001-内存操作失败) | Memory operation failed. |
+| [9710002](../errorcode-backgroundLoader.md#9710002-parcel读写操作失败) | Parcel operation failed. |
+| [9710003](../errorcode-backgroundLoader.md#9710003-后台加载系统服务操作失败) | Background loader service operation failed. |
+| [9710004](../errorcode-backgroundLoader.md#9710004-参数校验失败) | Parameter error. |
+| [9710005](../errorcode-backgroundLoader.md#9710005-后台加载失败) | Background load failed. |
+| [9710006](../errorcode-backgroundLoader.md#9710006-禁止执行后台加载) | Background load prohibited. |

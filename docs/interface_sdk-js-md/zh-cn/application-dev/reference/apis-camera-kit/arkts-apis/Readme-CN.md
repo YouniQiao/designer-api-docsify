@@ -15,6 +15,8 @@
   <!--Del-->
   - [ApertureVideoSession（系统接口）](arkts-camera-camera-aperturevideosession-i-sys.md)<!--DelEnd-->
   - [AutoDeviceSwitch](arkts-camera-camera-autodeviceswitch-i.md)
+  <!--Del-->
+  - [AutoDeviceSwitch（系统接口）](arkts-camera-camera-autodeviceswitch-i-sys.md)<!--DelEnd-->
   - [AutoDeviceSwitchQuery](arkts-camera-camera-autodeviceswitchquery-i.md)
   - [AutoDeviceSwitchStatus](arkts-camera-camera-autodeviceswitchstatus-i.md)
   - [AutoExposure](arkts-camera-camera-autoexposure-i.md)

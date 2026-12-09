@@ -55,6 +55,7 @@ import { print } from '@kit.BasicServicesKit';
 | [addPrinters](arkts-basicservices-print-addprinters-f-sys.md#addprinters-1) | 添加打印机，使用callback异步回调。 |
 | [addPrinters](arkts-basicservices-print-addprinters-f-sys.md#addprinters-2) | 添加打印机，使用Promise异步回调。 |
 | [addPrinterToCups](arkts-basicservices-print-addprintertocups-f-sys.md#addprintertocups-1) | 添加打印机到CUPS，使用Promise异步回调。CUPS是系统中的打印服务框架，用于管理打印机和打印任务。 |
+| [addPrinterWithPpdFile](arkts-basicservices-print-addprinterwithppdfile-f-sys.md#addprinterwithppdfile-1) | 使用本地PPD文件添加打印机到系统中，使用Promise异步回调。该接口面向用户手动指定本地PPD驱动文件添加打印机的场景。 |
 | [analyzePrintEvents](arkts-basicservices-print-analyzeprintevents-f-sys.md#analyzeprintevents-1) | 分析打印事件，使用Promise异步回调。 |
 | [authPrintJob](arkts-basicservices-print-authprintjob-f-sys.md#authprintjob-1) | 验证打印作业，使用Promise异步回调。 |
 | [authSmbDeviceAsRegisteredUser](arkts-basicservices-print-authsmbdeviceasregistereduser-f-sys.md#authsmbdeviceasregistereduser-1) | 以注册用户身份对SMB设备进行身份验证，并获取可用打印机，使用Promise异步回调。 |

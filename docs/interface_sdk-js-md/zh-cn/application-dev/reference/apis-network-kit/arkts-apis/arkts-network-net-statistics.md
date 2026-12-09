@@ -49,8 +49,10 @@ import { statistics } from '@kit.NetworkKit';
 | [getSockfdTxBytes](arkts-network-statistics-getsockfdtxbytes-f.md#getsockfdtxbytes-2) | 获取指定Socket的上行流量（单位：字节）。使用Promise异步回调。 |
 | [getUidRxBytes](arkts-network-statistics-getuidrxbytes-f.md#getuidrxbytes-1) | 获取指定应用从最近一次开机开始至接口调用时刻的下行流量总和（单位：字节）。使用callback异步回调。 |
 | [getUidRxBytes](arkts-network-statistics-getuidrxbytes-f.md#getuidrxbytes-2) | 获取指定应用从最近一次开机开始至接口调用时刻的下行流量总和（单位：字节）。使用Promise异步回调。 |
+| [getUidRxBytesByBearType](arkts-network-statistics-getuidrxbytesbybeartype-f.md#getuidrxbytesbybeartype-1) | 按网络类型获取指定应用从最近一次开机开始至接口调用时刻的下行流量总和（单位：字节）。使用Promise异步回调。 |
 | [getUidTxBytes](arkts-network-statistics-getuidtxbytes-f.md#getuidtxbytes-1) | 获取指定应用从最近一次开机开始至接口调用时刻的上行流量总和（单位：字节）。使用callback异步回调。 |
 | [getUidTxBytes](arkts-network-statistics-getuidtxbytes-f.md#getuidtxbytes-2) | 获取指定应用从最近一次开机开始至接口调用时刻的上行流量总和（单位：字节）。使用Promise异步回调。 |
+| [getUidTxBytesByBearType](arkts-network-statistics-getuidtxbytesbybeartype-f.md#getuidtxbytesbybeartype-1) | 按网络类型获取指定应用自最近一次开机起的上行流量总和（单位：字节）。使用Promise异步回调。 |
 
 <!--Del-->
 ### 函数（系统接口）
@@ -95,6 +97,7 @@ import { statistics } from '@kit.NetworkKit';
 | 名称 | 说明 |
 | --- | --- |
 | [NetBearType](arkts-network-statistics-netbeartype-t.md) | 网络类型。 |
+| [NetBytesByBearType](arkts-network-statistics-netbytesbybeartype-t.md) | 以网络类型为键的流量集合。 |
 
 <!--Del-->
 ### 类型（系统接口）
