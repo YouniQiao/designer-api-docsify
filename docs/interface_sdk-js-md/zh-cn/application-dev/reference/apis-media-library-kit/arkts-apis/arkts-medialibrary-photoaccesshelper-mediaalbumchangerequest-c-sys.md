@@ -373,7 +373,7 @@ deleteAssetsWithUri(assetUris: Array<string>): void
 dismiss(): void
 ```
 
-删除合影相册。
+删除合影相册。API版本26.1.0开始，也支持删除人和宠物合影相册、宠物和宠物合影相册。
 
 **起始版本：** 13
 

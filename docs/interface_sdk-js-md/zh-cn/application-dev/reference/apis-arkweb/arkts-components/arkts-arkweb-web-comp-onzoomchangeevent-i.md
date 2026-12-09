@@ -4,7 +4,7 @@
 declare interface OnZoomChangeEvent
 ```
 
-描述网页浏览器级缩放倍率变化的信息。
+页面缩放倍率变化的详细信息。回调参数由浏览器提供，无需开发者自行构造；修改回调参数中的字段不会改变页面实际生效的缩放倍率。可通过WebviewController.getZoomFactor获取当前页面缩放倍率。该事件不会返回负值、NaN或Infinity。
 
 **起始版本：** 26.1.0
 
@@ -18,7 +18,7 @@ declare interface OnZoomChangeEvent
 newZoomFactor: number
 ```
 
-变化后的浏览器级缩放倍率。
+变化后的页面缩放倍率。无单位浮点数，取值范围 [0.25, 5]，1 表示不缩放。
 
 **类型：** number
 
@@ -36,7 +36,7 @@ newZoomFactor: number
 oldZoomFactor: number
 ```
 
-变化前的浏览器级缩放倍率。
+变化前的页面缩放倍率。无单位浮点数，取值范围 [0.25, 5]，1 表示不缩放。
 
 **类型：** number
 

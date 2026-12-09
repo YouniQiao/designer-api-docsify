@@ -1671,6 +1671,8 @@ The text can be displayed in the [RadialGradientStyle](../arkts-apis/arkts-arkui
 
 **Atomic service API:** This API can be used in atomic services since API version 20.
 
+**Widget capability:** This API can be used in ArkTS widgets since API version 26.1.0.
+
 <!--Device-TextAttribute-shaderStyle(shader: ShaderStyle): TextAttribute--><!--Device-TextAttribute-shaderStyle(shader: ShaderStyle): TextAttribute-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full

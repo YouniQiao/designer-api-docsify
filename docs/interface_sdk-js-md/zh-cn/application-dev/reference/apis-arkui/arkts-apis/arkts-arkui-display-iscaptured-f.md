@@ -65,13 +65,13 @@ function isCaptured(bundleNameList: Array<string>): boolean
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| bundleNameList | Array&lt;string&gt; | 是 | 需要检查的应用包名称列表。数组的最大大小为100。 |
+| bundleNameList | Array&lt;string&gt; | 是 | 需要检查的应用列表。数组最大长度为100，超过最大长度返回1400004错误码。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| boolean | true表示该设备包名称列表中的任何应用捕获、投影或录制。 |
+| boolean | boolean值，返回设备的屏幕显示信息是否存在被获取的情况。返回true表示设备的屏幕信息正在被指定应用列表中的应用获取；返回false表示设备的屏幕信息当前没有被指定应用列表中的应用获取。 |
 
 **错误码：**
 

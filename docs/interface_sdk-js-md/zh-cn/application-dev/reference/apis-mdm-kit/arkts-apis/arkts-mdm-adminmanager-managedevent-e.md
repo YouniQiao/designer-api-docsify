@@ -144,6 +144,22 @@ MANAGED_EVENT_BUNDLE_UPDATED = 10
 
 **系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
 
+## MANAGED_EVENT_INTERFACE_STATE_CHANGE
+
+```TypeScript
+MANAGED_EVENT_INTERFACE_STATE_CHANGE = 12
+```
+
+网卡接口状态变化事件。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-ManagedEvent-MANAGED_EVENT_INTERFACE_STATE_CHANGE = 12--><!--Device-ManagedEvent-MANAGED_EVENT_INTERFACE_STATE_CHANGE = 12-End-->
+
+**系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
+
 ## MANAGED_EVENT_PASSWORD_FAILED
 
 ```TypeScript

@@ -60,7 +60,7 @@ import { pasteboard } from '@kit.BasicServicesKit';
 | --- | --- |
 | [ProgressListener](arkts-basicservices-pasteboard-progresslistener-t.md) | 定义进度数据变化的订阅函数，当选择不使用系统默认进度显示时，可设置该项获取粘贴过程的进度。 |
 | [UpdateCallback](arkts-basicservices-pasteboard-updatecallback-t.md) | 表示剪贴板内容变更的回调。 |
-| [ValueType](arkts-basicservices-pasteboard-valuetype-t.md) | 用于表示允许的数据字段类型。从API 26.1.0开始，支持在[createData](arkts-basicservices-pasteboard-createdata-f.md#createdata-1)、[createRecord](arkts-basicservices-pasteboard-createrecord-f.md#createrecord-1)和[addEntry](arkts-basicservices-pasteboard-pastedatarecord-i.md#addentry)中，使用[VirtualFileInfo](arkts-basicservices-pasteboard-virtualfileinfo-c.md)类型。 |
+| [ValueType](arkts-basicservices-pasteboard-valuetype-t.md) | 用于表示允许的数据字段类型。从API 26.1.0开始，支持在[createData](arkts-basicservices-pasteboard-createdata-f.md#createdata-1)、[createRecord](arkts-basicservices-pasteboard-createrecord-f.md#createrecord-1)、addRecord和addEntry中，使用[VirtualFileInfo](arkts-basicservices-pasteboard-virtualfileinfo-c.md)类型。向剪贴板写入[VirtualFileInfo](arkts-basicservices-pasteboard-virtualfileinfo-c.md)后，在UI线程调用同步接口（如fs.readSync）会直接失败以避免线程自锁，建议使用对应的异步接口。 |
 | [VirtualFileOnCancel](arkts-basicservices-pasteboard-virtualfileoncancel-t.md) | 用于取消指定虚拟文件的操作。 |
 | [VirtualFileOnRead](arkts-basicservices-pasteboard-virtualfileonread-t.md) | 用于查询指定虚拟文件的文件内容。 |
 | [VirtualFileOnStat](arkts-basicservices-pasteboard-virtualfileonstat-t.md) | 用于查询指定虚拟文件的元数据。 |

@@ -283,8 +283,10 @@
   - [isUidNetAllowed（系统接口）](arkts-network-policy-isuidnetallowed-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [off（系统接口）](arkts-network-policy-off-f-sys.md)<!--DelEnd-->
+  - [offAppNetAccessPolicyChange](arkts-network-policy-offappnetaccesspolicychange-f.md)
   <!--Del-->
   - [on（系统接口）](arkts-network-policy-on-f-sys.md)<!--DelEnd-->
+  - [onAppNetAccessPolicyChange](arkts-network-policy-onappnetaccesspolicychange-f.md)
   <!--Del-->
   - [resetPolicies（系统接口）](arkts-network-policy-resetpolicies-f-sys.md)<!--DelEnd-->
   <!--Del-->

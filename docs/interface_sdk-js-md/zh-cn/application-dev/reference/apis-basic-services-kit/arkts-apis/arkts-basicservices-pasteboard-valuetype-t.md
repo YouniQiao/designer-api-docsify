@@ -4,7 +4,7 @@
 type ValueType = string | image.PixelMap | Want | ArrayBuffer | VirtualFileInfo
 ```
 
-用于表示允许的数据字段类型。从API 26.1.0开始，支持在[createData](arkts-basicservices-pasteboard-createdata-f.md#createdata-1)、[createRecord](arkts-basicservices-pasteboard-createrecord-f.md#createrecord-1)和[addEntry](arkts-basicservices-pasteboard-pastedatarecord-i.md#addentry)中，使用[VirtualFileInfo](arkts-basicservices-pasteboard-virtualfileinfo-c.md)类型。
+用于表示允许的数据字段类型。从API 26.1.0开始，支持在[createData](arkts-basicservices-pasteboard-createdata-f.md#createdata-1)、[createRecord](arkts-basicservices-pasteboard-createrecord-f.md#createrecord-1)、addRecord和addEntry中，使用[VirtualFileInfo](arkts-basicservices-pasteboard-virtualfileinfo-c.md)类型。向剪贴板写入[VirtualFileInfo](arkts-basicservices-pasteboard-virtualfileinfo-c.md)后，在UI线程调用同步接口（如fs.readSync）会直接失败以避免线程自锁，建议使用对应的异步接口。
 
 **起始版本：** 9
 

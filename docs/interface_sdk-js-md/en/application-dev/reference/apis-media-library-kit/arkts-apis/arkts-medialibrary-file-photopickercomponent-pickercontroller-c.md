@@ -101,11 +101,14 @@ Sends removal configuration data to the **PhotoPickerComponent**. The **DataType
 enterSearchPage(): Promise<void>
 ```
 
-Enter the search page of the picker.
+Go to the image selector component search recommendation page.
 
-Prerequisites for the call to take effect:  
-  - The picker has been initialized (onPickerControllerReady has been invoked).  
-  - The picker option `isSearchSupported` is set to `false`.
+** Note: * *  
+- The picture selector component is already initialized, i.e.[onPickerControllerReady](arkts-medialibrary-file-photopickercomponent-photopickercomponent-s.md#onpickercontrollerready) The callback has been triggered.  
+- The image selector component option isSearchSupported is set to false, that is, the search box is drawn by the  
+application.
+
+After the interface is invoked successfully, the image selector component enters the search state and displays the search recommendation page. [onPickerStateChanged](arkts-medialibrary-file-photopickercomponent-photopickercomponent-s.md#onpickerstatechanged)Callback, The parameter is [PickerState.SEARCH](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#search).
 
 **Since:** 26.1.0
 
@@ -121,13 +124,13 @@ Prerequisites for the call to take effect:
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Promise that returns no value. |
+| Promise&lt;void&gt; | Promise object. No result is returned. |
 
 **Error codes:**
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [23800202](../errorcode-medialibrary.md#23800202-invalid-scenario-call) | Invalid call context. That is, one of the following conditions is met:         1. The picker is not ready (onPickerControllerReady has not been invoked).         2. The search UI is rendered by the picker itself (that is, `isSearchSupported` is set to `true`).         3. The picker is in the photo browsing view. |
+| [23800202](../errorcode-medialibrary.md#23800202-invalid-scenario-call) | Invalid call context. Possible causes:<br>         1. The picker is not ready (onPickerControllerReady has not been invoked).<br>         2. The search UI is rendered by the picker itself (that is, `isSearchSupported` is set to `true`).<br>         3. The picker is in the photo browsing view. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
 
 ## exitPhotoBrowser
@@ -156,10 +159,12 @@ Exits the photo browser page.
 exitSearchPage(): Promise<void>
 ```
 
-Exit the search page and the picker returns to the default album grid.
+Exit the search page. The image selector component returns to the home page.
 
-Prerequisites:  
-  - The picker is currently in the search state (PickerState.SEARCH).
+** Note: * *  
+- The picture selector component is currently searching, i.e.[PickerState.SEARCH](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#search).
+
+After the interface is invoked successfully, the image selector component returns to the home page and triggers the interface. [onPickerStateChanged](arkts-medialibrary-file-photopickercomponent-photopickercomponent-s.md#onpickerstatechanged)Callback, The parameter is [PickerState.DEFAULT](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#default).
 
 **Since:** 26.1.0
 
@@ -175,7 +180,7 @@ Prerequisites:
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Promise that returns no value. |
+| Promise&lt;void&gt; | Promise object. No result is returned. |
 
 **Error codes:**
 
@@ -190,10 +195,10 @@ Prerequisites:
 navigateBackInSearchPage(): Promise<void>
 ```
 
-Navigates back one level within the search page.
+Go back to the previous level in the search page. Equivalent to the return operation.
 
-Prerequisites:  
-  - The picker is currently in the search state (PickerState.SEARCH).
+** Note: * *  
+- The picture selector component is currently searching, i.e.[PickerState.SEARCH](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#search).
 
 **Since:** 26.1.0
 
@@ -209,7 +214,7 @@ Prerequisites:
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Promise that returns no value. |
+| Promise&lt;void&gt; | Promise object. No result is returned. |
 
 **Error codes:**
 
@@ -313,12 +318,11 @@ Saves files in a URI list. This API uses a promise to return the result.
 search(searchInfo: SearchInfo): Promise<void>
 ```
 
-Invoke the picker search capability with the given search information. The picker shows the search result page and the onPickerStateChanged callback is invoked with PickerState.SEARCH if the picker was not already in the search state.
+Trigger the image selector component search based on the given search information. The search result page is displayed in the Picker.
 
-Prerequisites:  
-  - The picker is currently in the search state (PickerState.SEARCH).  
-If the picker is in the default state, call enterSearch first.  
-  - At least one of `searchInfo.text` and `searchInfo.smartEntityIds` is non-empty.
+** Note: * *  
+- The picture selector component is currently searching, i.e.[PickerState.SEARCH](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#search). If the image selector component is in the default state, call [enterSearchPage](#entersearchpage) first. Enter the search state.  
+- The search information [searchInfo](arkts-medialibrary-file-photopickercomponent-searchinfo-c.md) is not empty.
 
 **Since:** 26.1.0
 
@@ -334,13 +338,13 @@ If the picker is in the default state, call enterSearch first.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| searchInfo | [SearchInfo](arkts-medialibrary-file-photopickercomponent-searchinfo-c.md) | Yes | The search information. |
+| searchInfo | [SearchInfo](arkts-medialibrary-file-photopickercomponent-searchinfo-c.md) | Yes | Search information, including the search text and intelligent entity ID list. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Promise that returns no value. |
+| Promise&lt;void&gt; | Promise object. No result is returned. |
 
 **Error codes:**
 

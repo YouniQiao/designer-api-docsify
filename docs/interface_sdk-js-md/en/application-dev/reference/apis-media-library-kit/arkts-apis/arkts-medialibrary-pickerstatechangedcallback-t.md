@@ -4,7 +4,7 @@
 export type PickerStateChangedCallback = (pickerState: PickerState) => void
 ```
 
-The callback of onPickerStateChanged event.
+Callback of the image selector component status change event.
 
 **Since:** 26.1.0
 
@@ -20,4 +20,4 @@ The callback of onPickerStateChanged event.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| pickerState | [PickerState](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md) | Yes |  |
+| pickerState | [PickerState](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md) | Yes | Status of the picture selector component after switching. |

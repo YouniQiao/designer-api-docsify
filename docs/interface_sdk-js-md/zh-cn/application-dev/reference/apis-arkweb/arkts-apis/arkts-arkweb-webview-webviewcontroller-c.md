@@ -2804,6 +2804,30 @@ struct WebComponent {
 }
 ```
 
+## getDataDirectorySuffix
+
+```TypeScript
+static getDataDirectorySuffix(): string
+```
+
+获取当前进程的数据目录后缀。
+
+若未设置数据目录后缀，则返回空字符串。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-WebviewController-static getDataDirectorySuffix(): string--><!--Device-WebviewController-static getDataDirectorySuffix(): string-End-->
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| string | 当前的数据目录后缀，未设置时返回空字符串。 |
+
 ## getDefaultUserAgent
 
 ```TypeScript
@@ -4351,6 +4375,8 @@ getZoomFactor(): number
 > **说明：** 
 > 
 > - 本接口返回当前Web组件实际生效的页面缩放倍率。该倍率可能由本Controller通过[setZoomFactor](#setzoomfactor)设置，也可能在[zoomControlAccess](../arkts-components/arkts-arkweb-web-comp-attribute.md#zoomcontrolaccess)开启时由用户通过Ctrl+'-/+'或Ctrl+鼠标滚轮/触摸板调整，还可能受其他同Host Web组件的缩放操作影响，因此不一定等于本Controller上次设置的值。
+> 
+> - 当设置的倍率已生效且未被其他操作改变时，由于内部浮点换算，查询值可能与设置后预期的倍率存在小于`0.001`的数值差异。例如，设置为`5`时可能查询到`4.999999999999999`，不影响页面缩放效果。
 > 
 > - 浏览器实例尚未创建时，**getZoomFactor**返回默认值**1.0**，不会返回尚待应用的设置值。
 
@@ -9824,6 +9850,30 @@ struct WebComponent {
   }
 }
 ```
+
+## setDataDirectorySuffix
+
+```TypeScript
+static setDataDirectorySuffix(suffix: string): void
+```
+
+设置当前进程WebEngine的数据目录后缀。
+
+设置的后缀会被追加到数据目录路径上，以实现不同进程间的数据隔离。若未调用本接口，则不使用后缀，当前进程WebEngine使用默认数据目录。本接口必须在WebEngine初始化之前调用。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-WebviewController-static setDataDirectorySuffix(suffix: string): void--><!--Device-WebviewController-static setDataDirectorySuffix(suffix: string): void-End-->
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| suffix | string | 是 | 数据目录后缀。<br>最大长度为128。<br>不能包含路径分隔符。<br>该值不能为空。 |
 
 ## setDeviceGuardPolicy
 

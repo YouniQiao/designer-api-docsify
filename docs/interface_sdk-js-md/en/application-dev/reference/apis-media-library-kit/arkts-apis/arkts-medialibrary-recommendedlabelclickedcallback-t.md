@@ -4,7 +4,7 @@
 export type RecommendedLabelClickedCallback = (recommendedLabel: RecommendedLabel) => void
 ```
 
-The callback of onRecommendedLabelClicked event.
+Callback of the recommendation tag click event.
 
 **Since:** 26.1.0
 
@@ -20,4 +20,4 @@ The callback of onRecommendedLabelClicked event.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| recommendedLabel | [RecommendedLabel](arkts-medialibrary-file-photopickercomponent-recommendedlabel-c.md) | Yes |  |
+| recommendedLabel | [RecommendedLabel](arkts-medialibrary-file-photopickercomponent-recommendedlabel-c.md) | Yes | Recommendation tag clicked by a user. |

@@ -54,6 +54,7 @@ import { common } from '@kit.MDMKit';
 | [DiskType](arkts-mdm-common-disktype-e.md) | 磁盘类型 |
 | [ManagedFeature](arkts-mdm-common-managedfeature-e.md) | 管控特性。 |
 | [ManagedPolicy](arkts-mdm-common-managedpolicy-e.md) | 企业设备管控策略。 |
+| [NetworkInterfaceState](arkts-mdm-common-networkinterfacestate-e.md) | 枚举网络接口状态。 |
 | [QueryPolicy](arkts-mdm-common-querypolicy-e.md) | 查询企业设备管理策略 |
 | [Result](arkts-mdm-common-result-e.md) | 应用安装结果码。 |
 | [SlotType](arkts-mdm-common-slottype-e.md) | 通知类型。 |

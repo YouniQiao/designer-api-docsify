@@ -4,7 +4,7 @@
 export declare class SmartEntity
 ```
 
-Indicates a smart entity in the recommendation label.
+Intelligent entity associated with a recommendation tag.
 
 **Since:** 26.1.0
 
@@ -24,7 +24,7 @@ import { PhotoPickerComponent, PickerController, PickerOptions, DataType, BaseIt
 id: number
 ```
 
-Unique id of the entity, valid within the current picker session lifecycle. The value should be an integer.
+Unique ID of the recommended intelligent entity, which is valid only in the current image selector session life cycle.
 
 **Type:** number
 
@@ -44,7 +44,7 @@ Unique id of the entity, valid within the current picker session lifecycle. The 
 name?: string
 ```
 
-Name of the entity.
+Indicates the name of an IN entity.
 
 **Type:** string
 
@@ -64,7 +64,7 @@ Name of the entity.
 thumbnail?: image.PixelMap
 ```
 
-Thumbnail to be displayed for the entity, for example a portrait avatar.
+Thumbnail corresponding to an intelligent entity, for example, a person's avatar.
 
 **Type:** [image.PixelMap](../../apis-image-kit/arkts-apis/arkts-image-image-pixelmap-i.md)
 

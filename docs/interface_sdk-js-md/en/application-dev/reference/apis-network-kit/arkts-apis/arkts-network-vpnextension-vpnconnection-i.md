@@ -448,3 +448,46 @@ Protect the socket from VPN connections, and data sent through the socket will b
 | [2200002](../errorcode-net-ethernet.md#2200002-service-connection-failure) | Operation failed. Cannot connect to service. |
 | [2200003](../errorcode-net-ethernet.md#2200003-system-internal-error) | System internal error. |
 | [2203004](../errorcode-net-vpn.md#2203004-invalid-descriptor) | Invalid socket file descriptor. |
+
+## updateVpnConfig
+
+```TypeScript
+updateVpnConfig(config: VpnConfig): Promise<number>
+```
+
+Update connected VPN network configuration online. Use Promise asynchronous callbacks.
+
+> **Note: * *
+> 
+> - This API can update only the VPNs that are connected and created by the current caller process. The VPN cannot be updated after being disconnected or destroyed. After the VPN creation process is restarted, the VPN creation process needs to be invoked again.[create](#create)Create a VPN.
+> - Parameters that can be updated online include addresses, routes, dnsAddresses, searchDomains, mtu,isIPv4Accepted, isIPv6Accepted, trustedApplications, and blockedApplications. Other parameters cannot be updated online. The addresses parameter contains at least one valid address. The current VPN address is completely replaced each time the interface is invoked. Replace the original values of the transferred parameters and retain the original values of the parameters that are not transferred,If an empty array is input, the corresponding configuration is cleared.
+> - To use the multi-VPN capability of the system, you need to specify the vpnId parameter, which must be the same as the vpnId used for creating the target VPN. This parameter is used to locate the VPN to be updated. In the single-VPN scenario, the vpnId parameter does not need to be transferred.
+> - If the interface fails to be invoked, only part of the VPN configuration may be updated in some scenarios,which may cause the VPN function to be abnormal. In this case, disconnect and reconnect to the VPN.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-VpnConnection-updateVpnConfig(config: VpnConfig): Promise<int>--><!--Device-VpnConnection-updateVpnConfig(config: VpnConfig): Promise<int>-End-->
+
+**System capability:** SystemCapability.Communication.NetManager.Vpn
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| config | [VpnConfig](arkts-network-vpnextension-vpnconfig-i.md) | Yes | Specifies the VPN configuration to be updated online. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| Promise&lt;number&gt; | Promise object. If 0 is returned, the configuration is updated successfully. If the configuration fails to be updated, the corresponding error code is returned. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [2200001](../errorcode-net-ethernet.md#2200001-invalid-parameter-value) | Invalid parameter value. |
+| [2200002](../errorcode-net-ethernet.md#2200002-service-connection-failure) | Operation failed. Cannot connect to service. |
+| [2200003](../errorcode-net-ethernet.md#2200003-system-internal-error) | System internal error. |

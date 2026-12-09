@@ -272,6 +272,10 @@ caretColor(value: ResourceColor)
 > 
 > - 精确颜色值 **#00000000** 保留为重置哨兵值。重置后使用网页CSS `caret-color`；CSS为 **auto** 或未设置时使用内置默认颜色。
 
+本属性影响输入光标、选择手柄的外圈及连接线，不改变手柄内圈或文字选区背景。
+
+应用需自行配置适合深色和浅色模式的颜色，例如提供对应主题的颜色资源，或监听模式变化后重新设置颜色。本属性不自动选择适配颜色或保证对比度。
+
 **起始版本：** 26.1.0
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -372,6 +376,8 @@ dataDetectorConfig(config: TextDataDetectorConfig)
 设置文本识别配置。
 
 需配合[enableDataDetector](#enabledatadetector)一起使用，设置enableDataDetector为true时，dataDetectorConfig的配置才能生效。
+
+TextDataDetectorConfig中的onDetectResultUpdate在Web组件中不支持，设置的回调不会调用。copyOptions设置为CopyOptions.None时，TextDataDetectorConfig中的enablePreviewMenu配置项无效。
 
 当两个实体A、B重叠时，按以下规则保留实体：
 
@@ -584,9 +590,9 @@ enableDataDetector(enable: boolean)
 > [dataDetectorConfig](#datadetectorconfig)和
 > [enableSelectedDataDetector](#enableselecteddatadetector)等属性依赖此属性开启时才能正常生效。
 > 当enableDataDetector设置为true，同时不设置[dataDetectorConfig](#datadetectorconfig)属性时，默认识别所有类型的实体，所识别实体的
-> color和decoration会被更改为如下样式：
+> color和decoration会被更改为默认高亮样式（默认色#ff0a59f7、下划线SOLID）。
 
-<!--code_no_check-->
+属性配置动态更新后，需刷新页面才能生效。
 
 当enableDataDetector设置为true且[copyOptions](#copyoptions)设置为CopyOptions.LocalDevice时，AI菜单功能将被激活。此时，在网页中选中文本后，文本选择菜单能够展示对应的AI菜单项，包括[TextMenuItemId](../../apis-arkui/arkts-apis/arkts-arkui-textmenuitemid-c.md)中的url（打开链接）、email（新建邮件）、phoneNumber（呼叫）、address（导航至该位置）、dateTime（新建日程提醒）。
 
@@ -861,6 +867,8 @@ enableSelectedDataDetector(enable: boolean)
 ```
 
 设置是否启用文本选择的AI菜单功能，启用后可识别选区中的邮件、电话、网址、日期、地址等，并在文本选择菜单中展示对应的AI菜单项。默认启用AI菜单功能。
+
+当enableSelectedDataDetector未配置或设置为true时，将遵循dataDetectorConfig中types的配置；若dataDetectorConfig也未配置，则默认识别所有类型。当enableSelectedDataDetector设置为false时，不激活实体文本选择AI菜单项。
 
 AI菜单功能启用时，在网页中选中文本后，文本选择菜单能够展示对应的AI菜单项，包括[TextMenuItemId](../../apis-arkui/arkts-apis/arkts-arkui-textmenuitemid-c.md)中的url（打开链接）、email（新建邮件）、phoneNumber（呼叫）、address（导航前往）、dateTime（新建日程）。
 
@@ -3560,7 +3568,19 @@ onWindowNewExt(callback: Callback<OnWindowNewExtEvent>)
 onZoomChange(callback: OnZoomChangeCallback)
 ```
 
-当网页的浏览器级缩放倍率变化时触发。
+当网页的页面缩放倍率发生变化时触发该回调。
+
+> **说明：** 
+> 
+> - 通过setZoomFactor设置，或zoomControlAccess为`true`时通过Ctrl+'-/+'或Ctrl+鼠标滚轮/触摸板缩放，均会触发该回调。
+> 
+> - 在同一浏览数据上下文中，其他同Host Web组件改变页面缩放倍率后，如果当前Web组件的实际倍率随之变化，也会触发该回调。
+> 
+> - 回调中的`oldZoomFactor`和`newZoomFactor`由内部浮点换算得到，可能与对应的预期倍率存在小于`0.001`的数值差异，不影响页面缩放效果。
+> 
+> - 页面缩放会缩放文字、图片并重新布局页面；CSS `zoom`不会触发该回调，捏合缩放导致的页面显示比例变化由onScaleChange通知。
+> 
+> - 当前Web组件导航至其他Host时，若实际倍率发生变化则触发回调；实际倍率不变时不会重复触发。
 
 **起始版本：** 26.1.0
 
@@ -3574,7 +3594,7 @@ onZoomChange(callback: OnZoomChangeCallback)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [OnZoomChangeCallback](arkts-arkweb-web-comp-onzoomchangecallback-t.md) | 是 | 浏览器级缩放倍率变化时触发的回调。该回调仅由浏览器级缩放变化（例如[setZoomFactor](../arkts-apis/arkts-arkweb-webview-webviewcontroller-c.md#setzoomfactor)）触发；页面显示比例变化（捏合缩放）由[onScaleChange](#onscalechange)通知。 |
+| callback | [OnZoomChangeCallback](arkts-arkweb-web-comp-onzoomchangecallback-t.md) | 是 | 页面缩放倍率变化时触发的回调。 |
 
 ## optimizeParserBudget
 

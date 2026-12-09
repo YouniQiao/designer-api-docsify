@@ -4,7 +4,7 @@
 type ValueType = string | image.PixelMap | Want | ArrayBuffer | VirtualFileInfo
 ```
 
-Indicates type of value. On API 26.1.0 and above, it can also support using [VirtualFileInfo](arkts-basicservices-pasteboard-virtualfileinfo-c.md) in [createData](arkts-basicservices-pasteboard-createdata-f.md#createdata-1), [createRecord](arkts-basicservices-pasteboard-createrecord-f.md#createrecord-1) and [addEntry](arkts-basicservices-pasteboard-pastedatarecord-i.md#addentry).
+Indicates type of value. On API 26.1.0 and above, it can also support using [VirtualFileInfo](arkts-basicservices-pasteboard-virtualfileinfo-c.md) in [createData](arkts-basicservices-pasteboard-createdata-f.md#createdata-1), [createRecord](arkts-basicservices-pasteboard-createrecord-f.md#createrecord-1), addRecord and addEntry. After [VirtualFileInfo](arkts-basicservices-pasteboard-virtualfileinfo-c.md) is written to the pasteboard, calling a synchronous API (for example, fs.readSync) on the UI thread fails directly to avoid thread self-lock. You are advised to use the corresponding asynchronous API.
 
 **Since:** 9
 

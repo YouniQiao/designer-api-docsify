@@ -357,7 +357,7 @@ isEditable(): boolean
 isOverTextFragment(): boolean
 ```
 
-检查当前网页是否存在Text Fragment高亮。使用此接口判断是否应显示"移除高亮"和"重新分享链接"菜单项。
+检查当前网页是否存在Text Fragment高亮。使用此接口判断是否应显示"撤销突出显示"和"重新分享链接"菜单项。
 
 建议在**onContextMenuShow**事件回调中使用此接口。结果与Chromium的**GetExistingSelectors**行为一致。
 

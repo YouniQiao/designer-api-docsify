@@ -71,3 +71,23 @@ Spacing between grid items.
 <!--Device-SingleLineConfig-itemGap?: Length--><!--Device-SingleLineConfig-itemGap?: Length-End-->
 
 **System capability:** SystemCapability.FileManagement.PhotoAccessHelper.Core
+
+## maxDisplayCount
+
+```TypeScript
+maxDisplayCount?: number
+```
+
+Maximum number of assets that can be displayed in single-line mode. If it is not set, or is set to a negative number, non-integer, or 0, it is deemed that there is no limit and all assets are displayed in the current order. If this parameter is set to a positive integer N, only the first N assets are displayed in the current sequence. Value range: 0 or a positive integer; The actual number of album assets to be displayed is restricted by the number of album assets. When the configuration takes effect, the search capability in the image selector is not supported because the single-line mode has a limit on the maximum number of displayed images. Default value: 0.
+
+**Type:** number
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
+
+<!--Device-SingleLineConfig-maxDisplayCount?: number--><!--Device-SingleLineConfig-maxDisplayCount?: number-End-->
+
+**System capability:** SystemCapability.FileManagement.PhotoAccessHelper.Core

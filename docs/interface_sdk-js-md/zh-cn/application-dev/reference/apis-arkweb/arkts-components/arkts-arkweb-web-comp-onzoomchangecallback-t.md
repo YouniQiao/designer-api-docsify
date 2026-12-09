@@ -4,7 +4,7 @@
 type OnZoomChangeCallback = (zoomChangeInfo: OnZoomChangeEvent) => void
 ```
 
-浏览器级缩放倍率变化时触发的回调类型。
+页面缩放倍率变化时所调用的回调函数类型。
 
 **起始版本：** 26.1.0
 
@@ -18,4 +18,4 @@ type OnZoomChangeCallback = (zoomChangeInfo: OnZoomChangeEvent) => void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| zoomChangeInfo | [OnZoomChangeEvent](arkts-arkweb-web-comp-onzoomchangeevent-i.md) | 是 | 浏览器级缩放倍率变化信息。 |
+| zoomChangeInfo | [OnZoomChangeEvent](arkts-arkweb-web-comp-onzoomchangeevent-i.md) | 是 | 页面缩放倍率变化的详细信息。 |

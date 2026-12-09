@@ -1081,6 +1081,31 @@ export default class EnterpriseAdminAbility extends EnterpriseAdminExtensionAbil
 }
 ```
 
+## onNetworkInterfaceStateChange
+
+```TypeScript
+onNetworkInterfaceStateChange(interfaceName: string, state: common.NetworkInterfaceState): void
+```
+
+Callback for network interface state change events. Called when the state of a network interface changes, such as when the interface is up or down.
+
+You should register the **MANAGED_EVENT_INTERFACE_STATE_CHANGE** event through the [adminManager.subscribeManagedEventSync](arkts-mdm-adminmanager-subscribemanagedeventsync-f.md) API.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-EnterpriseAdminExtensionAbility-onNetworkInterfaceStateChange(interfaceName: string, state: common.NetworkInterfaceState): void--><!--Device-EnterpriseAdminExtensionAbility-onNetworkInterfaceStateChange(interfaceName: string, state: common.NetworkInterfaceState): void-End-->
+
+**System capability:** SystemCapability.Customization.EnterpriseDeviceManager
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| interfaceName | string | Yes | Name of the network interface whose state has changed, for example, "eth0" or "wlan0". |
+| state | [common.NetworkInterfaceState](arkts-mdm-common-networkinterfacestate-e.md) | Yes | New state of the network interface. Common values are UP (0) and DOWN (1). |
+
 ## onNotificationReceived
 
 ```TypeScript

@@ -165,7 +165,7 @@ promise.then((data: display.CutoutInfo) => {
 getDisplayCapability(): string
 ```
 
-Get current display capability, including foldstatus, displaymode, rotation, and orientation information.
+获取当前设备屏幕的折叠状态、显示模式、旋转角度和显示方向信息。
 
 **起始版本：** 18
 
@@ -181,7 +181,7 @@ Get current display capability, including foldstatus, displaymode, rotation, and
 
 | 类型 | 说明 |
 | --- | --- |
-| string | Indicates the current foldstatus, displaymode, rotation, and orientation information. |
+| string | JSON字符串，包含以下字段：capability：设备支持的各折叠状态foldStatus（取值及含义可见[FoldStatus](arkts-arkui-display-foldstatus-e.md)）与显示模式foldDisplayMode（取值及含义可见[FoldDisplayMode](arkts-arkui-display-folddisplaymode-e.md)）组合，以及各组合下支持的旋转角度rotation（取值及含义可见[Display属性](arkts-arkui-display-display-i.md)中的rotation属性）和显示方向orientation（取值及含义可见[Orientation](arkts-arkui-display-orientation-e.md)）。foldScreenType：设备折叠产品类型。例如“6,1,0,0”，其中第一位参数表示：1：大折叠（内折），2：小折叠，3：大折叠（外折），4：阔折叠，5：折叠PC，6：双折轴设备；第二位参数表示存在几块物理屏幕；第三、四位参数暂未使用，返回默认值0。buildin_screen：设备是否存在内置屏幕。值为“0”时表示无内置屏幕，值为“1”时表示有内置屏幕。allCreaseRegion：各显示模式foldDisplayMode（取值及含义可见[FoldDisplayMode](arkts-arkui-display-folddisplaymode-e.md)）下不同显示方向displayOrientation（取值及含义可见[Orientation](arkts-arkui-display-orientation-e.md)）对应的折痕区域creaseRects（取值及含义可见[FoldCreaseRegion](arkts-arkui-display-foldcreaseregion-i.md)）。该字段仅在可折叠设备上返回。 |
 
 **错误码：**
 
@@ -391,8 +391,6 @@ alive: boolean
 
 显示设备的启用状态，表示设备是否处于正常运行状态。true表示已启用，处于正常运行状态；false表示未启用，未处于正常运行状态。
 
-SystemCapability.WindowManager.WindowManager.Core
-
 **类型：** boolean
 
 **起始版本：** 7
@@ -411,9 +409,7 @@ availableHeight: number
 
 显示设备的可用区域高度，单位为px，该参数为大于0的整数。
 
-SystemCapability.WindowManager.WindowManager.Core
-
-该接口在2in1设备、Tablet设备中可正常调用；在其他设备中不可用，请通过height属性获取当前设备屏幕的可用区域高度。
+在搭载OpenHarmony 7.0.0及以上版本的设备上，该接口可正常调用。针对OpenHarmony 7.0.0以下版本的设备，该接口在PC/2in1设备、Tablet设备中可正常调用；在其他设备中不可用，请通过height属性获取当前设备屏幕的可用区域高度。
 
 **类型：** number
 
@@ -433,9 +429,7 @@ availableWidth: number
 
 显示设备的可用区域宽度，单位为px，该参数为大于0的整数。
 
-SystemCapability.WindowManager.WindowManager.Core
-
-该接口在2in1设备、Tablet设备中可正常调用；在其他设备中不可用，请通过width属性获取当前设备屏幕的可用区域宽度。
+在搭载OpenHarmony 7.0.0及以上版本的设备上，该接口可正常调用。针对OpenHarmony 7.0.0以下版本的设备，该接口在PC/2in1设备、Tablet设备中可正常调用；在其他设备中不可用，请通过width属性获取当前设备屏幕的可用区域宽度。
 
 **类型：** number
 
@@ -455,8 +449,6 @@ colorSpaces: Array<colorSpaceManager.ColorSpace>
 
 显示设备支持的所有色域类型。
 
-SystemCapability.WindowManager.WindowManager.Core
-
 **类型：** Array&lt;[colorSpaceManager.ColorSpace](../../apis-arkgraphics2d/arkts-apis/arkts-arkgraphics2d-colorspacemanager-colorspace-e.md)&gt;
 
 **起始版本：** 11
@@ -474,8 +466,6 @@ densityDPI: number
 ```
 
 显示设备的物理像素密度，表示每英寸上的像素点数。该参数为浮点数，单位为px。一般取值160.0、480.0等，实际能取到的值取决于不同设备设置里提供的可选值。
-
-SystemCapability.WindowManager.WindowManager.Core
 
 **类型：** number
 
@@ -497,8 +487,6 @@ densityPixels: number
 
 该参数为浮点数，受densityDPI范围限制，取值范围在[0.5，4.0]。一般取值1.0、3.0等，实际取值取决于不同设备提供的densityDPI。
 
-SystemCapability.WindowManager.WindowManager.Core
-
 **类型：** number
 
 **起始版本：** 7
@@ -516,8 +504,6 @@ hdrFormats: Array<hdrCapability.HDRFormat>
 ```
 
 显示设备支持的所有HDR格式。
-
-SystemCapability.WindowManager.WindowManager.Core
 
 **类型：** Array&lt;[hdrCapability.HDRFormat](../../apis-arkgraphics2d/arkts-apis/arkts-arkgraphics2d-hdrcapability-hdrformat-e.md)&gt;
 
@@ -537,8 +523,6 @@ height: number
 
 显示设备的屏幕高度，单位为px，该参数为整数。
 
-SystemCapability.WindowManager.WindowManager.Core
-
 **类型：** number
 
 **起始版本：** 7
@@ -556,8 +540,6 @@ id: number
 ```
 
 显示设备的屏幕ID，该参数为大于等于0的整数。
-
-SystemCapability.WindowManager.WindowManager.Core
 
 **类型：** number
 
@@ -577,8 +559,6 @@ name: string
 
 显示设备的名称。
 
-SystemCapability.WindowManager.WindowManager.Core
-
 **类型：** string
 
 **起始版本：** 7
@@ -597,8 +577,6 @@ orientation: Orientation
 
 表示显示设备当前显示的方向。
 
-SystemCapability.WindowManager.WindowManager.Core
-
 **类型：** [Orientation](arkts-arkui-display-orientation-e.md)
 
 **起始版本：** 10
@@ -616,8 +594,6 @@ refreshRate: number
 ```
 
 显示设备当前采用的刷新率，该参数为整数，单位为Hz。
-
-SystemCapability.WindowManager.WindowManager.Core
 
 **类型：** number
 
@@ -645,8 +621,6 @@ rotation: number
 
 值为3时，表示显示设备屏幕顺时针旋转为270°。
 
-SystemCapability.WindowManager.WindowManager.Core
-
 **类型：** number
 
 **起始版本：** 7
@@ -665,8 +639,6 @@ scaledDensity: number
 
 显示设备上的字体的缩放因子。该参数为浮点数，通常与densityPixels相同。
 
-SystemCapability.WindowManager.WindowManager.Core
-
 **类型：** number
 
 **起始版本：** 7
@@ -683,9 +655,7 @@ SystemCapability.WindowManager.WindowManager.Core
 screenShape?: ScreenShape
 ```
 
-显示设备的屏幕形状，默认值为RECTANGLE。
-
-SystemCapability.WindowManager.WindowManager.Core
+显示设备的屏幕形状，默认值为ScreenShape.RECTANGLE。
 
 **类型：** [ScreenShape](arkts-arkui-display-screenshape-e.md)
 
@@ -705,8 +675,6 @@ sourceMode?: DisplaySourceMode
 
 显示设备的显示模式枚举，默认值为DisplaySourceMode.NONE。
 
-SystemCapability.Window.SessionManager
-
 **类型：** [DisplaySourceMode](arkts-arkui-display-displaysourcemode-e.md)
 
 **起始版本：** 19
@@ -725,8 +693,6 @@ state: DisplayState
 
 显示设备的状态。
 
-SystemCapability.WindowManager.WindowManager.Core
-
 **类型：** [DisplayState](arkts-arkui-display-displaystate-e.md)
 
 **起始版本：** 7
@@ -743,9 +709,7 @@ SystemCapability.WindowManager.WindowManager.Core
 supportedRefreshRates?: Array<number>
 ```
 
-显示设备支持的所有刷新率，从小到大排序。刷新率值为正整数，单位为Hz。默认为空。
-
-SystemCapability.Window.SessionManager
+显示设备支持的所有刷新率，从小到大排序。刷新率值为正整数，单位为Hz。默认为空数组。
 
 **类型：** Array&lt;number&gt;
 
@@ -765,8 +729,6 @@ width: number
 
 显示设备的屏幕宽度，单位为px，该参数为整数。
 
-SystemCapability.WindowManager.WindowManager.Core
-
 **类型：** number
 
 **起始版本：** 7
@@ -784,8 +746,6 @@ x?: number
 ```
 
 显示设备左上角相对于原点的y轴坐标，原点为主屏左上角，单位为px，该参数为整数，默认值为0。仅DisplaySourceMode为MAIN和EXTEND时返回实际值，其余默认返回默认值0。
-
-SystemCapability.Window.SessionManager
 
 **类型：** number
 
@@ -805,8 +765,6 @@ xDPI: number
 
 x轴方向中每英寸屏幕的确切物理像素值，该参数为浮点数。
 
-SystemCapability.WindowManager.WindowManager.Core
-
 **类型：** number
 
 **起始版本：** 7
@@ -825,8 +783,6 @@ y?: number
 
 显示设备左上角相对于原点的y轴坐标，原点为主屏左上角，单位为px，该参数为整数，默认值为0。仅DisplaySourceMode为MAIN和EXTEND时返回实际值，其余默认返回默认值0。
 
-SystemCapability.Window.SessionManager
-
 **类型：** number
 
 **起始版本：** 19
@@ -844,8 +800,6 @@ yDPI: number
 ```
 
 y轴方向中每英寸屏幕的确切物理像素值，该参数为浮点数。
-
-SystemCapability.WindowManager.WindowManager.Core
 
 **类型：** number
 

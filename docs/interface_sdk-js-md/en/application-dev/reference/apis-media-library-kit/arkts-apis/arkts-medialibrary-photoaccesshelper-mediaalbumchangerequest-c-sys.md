@@ -369,7 +369,7 @@ Permanently deletes assets from the trash.
 dismiss(): void
 ```
 
-Removes this group photo album.
+Removes this group photo album. Starting from API version 26.1.0, this API also supports deleting human-pet group photo albums, and pet group photo albums.
 
 **Since:** 13
 

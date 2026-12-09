@@ -248,6 +248,7 @@
   - [DiskType](arkts-mdm-common-disktype-e.md)
   - [ManagedFeature](arkts-mdm-common-managedfeature-e.md)
   - [ManagedPolicy](arkts-mdm-common-managedpolicy-e.md)
+  - [NetworkInterfaceState](arkts-mdm-common-networkinterfacestate-e.md)
   - [QueryPolicy](arkts-mdm-common-querypolicy-e.md)
   - [Result](arkts-mdm-common-result-e.md)
   - [SlotType](arkts-mdm-common-slottype-e.md)
@@ -350,6 +351,7 @@
   - [getGlobalProxySync](arkts-mdm-networkmanager-getglobalproxysync-f.md)
   - [getIpAddressSync](arkts-mdm-networkmanager-getipaddresssync-f.md)
   - [getMacSync](arkts-mdm-networkmanager-getmacsync-f.md)
+  - [getNetworkInterfaceState](arkts-mdm-networkmanager-getnetworkinterfacestate-f.md)
   - [getSharedList](arkts-mdm-networkmanager-getsharedlist-f.md)
   - [isNetworkInterfaceDisabledSync](arkts-mdm-networkmanager-isnetworkinterfacedisabledsync-f.md)
   <!--Del-->
@@ -363,6 +365,7 @@
   - [setGlobalProxyForAccount](arkts-mdm-networkmanager-setglobalproxyforaccount-f.md)
   - [setGlobalProxySync](arkts-mdm-networkmanager-setglobalproxysync-f.md)
   - [setNetworkInterfaceDisabledSync](arkts-mdm-networkmanager-setnetworkinterfacedisabledsync-f.md)
+  - [setNetworkInterfaceState](arkts-mdm-networkmanager-setnetworkinterfacestate-f.md)
   - [setPreferredApn](arkts-mdm-networkmanager-setpreferredapn-f.md)
   - [turnOffMobileData](arkts-mdm-networkmanager-turnoffmobiledata-f.md)
   - [turnOnMobileData](arkts-mdm-networkmanager-turnonmobiledata-f.md)

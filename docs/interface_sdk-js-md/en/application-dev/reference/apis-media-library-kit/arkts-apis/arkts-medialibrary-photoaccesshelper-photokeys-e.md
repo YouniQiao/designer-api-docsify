@@ -204,7 +204,9 @@ File name displayed. The file name must meet the following requirements:
 
 - A valid file name must include a base name and a supported image or video extension.  
 - The file name length ranges from 1 to 255.  
-- The base name must not contain any invalid characters, which are:.. \ / : * ? " ' ` &lt; &gt; | { } [ ]
+- The base name must not contain any invalid characters.  
+- API version 26.1.0 and later versions. Invalid characters include: \ / : * ? " ' ` &lt; &gt; | { } [ ]; A period (.) is allowed, but a period (.) cannot be used as the first character.  
+- Before API26.1.0, illegal characters include: . \ / : * ? " ' ` &lt; &gt; | { } [ ]
 
 **Since:** 10
 

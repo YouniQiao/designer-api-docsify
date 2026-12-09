@@ -92,6 +92,45 @@ connect(): Promise<void>
 | [36100003](../errorcode-nearlink-service.md#36100003-星闪关闭) | NearLink disabled. |
 | [36100099](../errorcode-nearlink-service.md#36100099-操作失败) | Operation failed. |
 
+## disableAutoConnect
+
+```TypeScript
+disableAutoConnect(): Promise<void>
+```
+
+取消远端设备自动连接的使能。使用Promise异步回调。仅取消后续的自动连接与自动重连，不会断开已建立的连接。
+
+本接口不会终止正在建立的连接；自动连接未使能时，本接口无效果。如需断开当前连接，请使用[remoteDevice.disconnect](#disconnect)。
+
+**起始版本：** 26.1.0
+
+**需要权限：** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-RemoteDevice-disableAutoConnect(): Promise<void>--><!--Device-RemoteDevice-disableAutoConnect(): Promise<void>-End-->
+
+**系统能力：** SystemCapability.Communication.NearLink.Base
+
+**系统接口：** 此接口为系统接口。
+
+**参见：** [enableAutoConnect](#enableautoconnect) 使能自动连接。
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
+| [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
+| [36100003](../errorcode-nearlink-service.md#36100003-星闪关闭) | NearLink disabled. |
+| [36100099](../errorcode-nearlink-service.md#36100099-操作失败) | Operation failed. |
+
 ## disconnect
 
 ```TypeScript
@@ -128,6 +167,49 @@ disconnect(): Promise<void>
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [36100003](../errorcode-nearlink-service.md#36100003-星闪关闭) | NearLink disabled. |
 | [36100099](../errorcode-nearlink-service.md#36100099-操作失败) | Operation failed. |
+
+## enableAutoConnect
+
+```TypeScript
+enableAutoConnect(): Promise<void>
+```
+
+使能远端设备的自动连接。使用Promise异步回调。使能后，远端设备可连接时，系统自动发起连接；连接断开后，系统自动发起重连，直至调用[remoteDevice.disableAutoConnect](#disableautoconnect)。
+
+调用本接口前，远端设备必须已与本端设备配对。与[remoteDevice.connect](#connect)发起的一次性连接请求不同，本接口对同一远端设备只需调用一次，重复调用不产生额外效果。连接状态变化通过[remoteDevice.onConnectionStateChange](arkts-connectivity-remotedevice-onconnectionstatechange-f.md)上报。
+
+> **注意**：
+> 
+> 调用方应用退出或星闪关闭后使能失效，需重新使能。本接口的Promise用于返回使能结果，而非连接结果。
+
+**起始版本：** 26.1.0
+
+**需要权限：** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-RemoteDevice-enableAutoConnect(): Promise<void>--><!--Device-RemoteDevice-enableAutoConnect(): Promise<void>-End-->
+
+**系统能力：** SystemCapability.Communication.NearLink.Base
+
+**系统接口：** 此接口为系统接口。
+
+**参见：** [disableAutoConnect](#disableautoconnect) 取消自动连接的使能。
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
+| [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
+| [36100003](../errorcode-nearlink-service.md#36100003-星闪关闭) | NearLink disabled. |
+| [36100099](../errorcode-nearlink-service.md#36100099-操作失败) | Operation failed. Possible causes: The remote device is not paired with the local device. |
 
 ## getDeviceAlias
 

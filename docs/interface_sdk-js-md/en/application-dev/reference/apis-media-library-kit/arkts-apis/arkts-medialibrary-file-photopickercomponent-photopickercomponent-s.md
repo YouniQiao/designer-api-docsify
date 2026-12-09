@@ -296,7 +296,7 @@ Callback when pickerController is ready. Set data to picker component by pickerC
 onPickerStateChanged?: PickerStateChangedCallback
 ```
 
-Called when the picker state changes between the default state and the search state. The initial state is PickerState.DEFAULT.
+Callback event generated when the image selector component switches between the default state and search state. Triggering time: triggered after entering or exiting the search state. The initial status of the picture selector component is [PickerState.DEFAULT](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#default). In the search state, the callback parameter is [PickerState.SEARCH](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#search); When the home page is displayed, the callback parameter is [PickerState.DEFAULT](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#default).
 
 **Type:** [PickerStateChangedCallback](arkts-medialibrary-pickerstatechangedcallback-t.md)
 
@@ -336,7 +336,7 @@ Callback when the grid's level is switched via pinch gesture.
 onRecommendedLabelClicked?: RecommendedLabelClickedCallback
 ```
 
-Called when the user clicks a recommendation label on the search page. The label is either a pure text label or a smart entity label. The third-party app can use the callback payload to render its own search box.
+Callback event generated when a user clicks a recommendation tag on the search recommendation page. After you click this button, the recommended intelligent entity can be obtained through [RecommendedLabel#smartEntity](arkts-medialibrary-file-photopickercomponent-recommendedlabel-c.md#smartentity) in the callback parameter. When [search](arkts-medialibrary-file-photopickercomponent-pickercontroller-c.md#search) is invoked, the intelligent entity [id](arkts-medialibrary-file-photopickercomponent-smartentity-c.md#id) is transferred to perform associated search.
 
 **Type:** [RecommendedLabelClickedCallback](arkts-medialibrary-recommendedlabelclickedcallback-t.md)
 

@@ -4,7 +4,7 @@
 export declare enum PickerState
 ```
 
-Indicates the picker page state.
+Enumeration representing the page status of the Image Selector component.
 
 **Since:** 26.1.0
 

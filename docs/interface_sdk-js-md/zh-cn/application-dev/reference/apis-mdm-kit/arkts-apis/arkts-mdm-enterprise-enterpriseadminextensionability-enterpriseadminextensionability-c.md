@@ -1076,6 +1076,29 @@ export default class EnterpriseAdminAbility extends EnterpriseAdminExtensionAbil
 }
 ```
 
+## onNetworkInterfaceStateChange
+
+```TypeScript
+onNetworkInterfaceStateChange(interfaceName: string, state: common.NetworkInterfaceState): void
+```
+
+网卡状态变更事件回调。在网络启用或断开你需要注册MANAGED_EVENT_INTERFACE_STATE_CHANGE事件使用: [adminManager.subscribeManagedEventSync](arkts-mdm-adminmanager-subscribemanagedeventsync-f.md) API.
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-EnterpriseAdminExtensionAbility-onNetworkInterfaceStateChange(interfaceName: string, state: common.NetworkInterfaceState): void--><!--Device-EnterpriseAdminExtensionAbility-onNetworkInterfaceStateChange(interfaceName: string, state: common.NetworkInterfaceState): void-End-->
+
+**系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| interfaceName | string | 是 | Name of the network interface whose state has changed, for example, "eth0" or "wlan0". |
+| state | [common.NetworkInterfaceState](arkts-mdm-common-networkinterfacestate-e.md) | 是 | New state of the network interface. Common values are UP (0) and DOWN (1). |
+
 ## onNotificationReceived
 
 ```TypeScript

@@ -522,3 +522,46 @@ protectSync(socketFd: number): void
 | [2200002](../errorcode-net-ethernet.md#2200002-连接服务失败) | Operation failed. Cannot connect to service. |
 | [2200003](../errorcode-net-ethernet.md#2200003-系统内部错误) | System internal error. |
 | [2203004](../errorcode-net-vpn.md#2203004-无效描述符) | Invalid socket file descriptor. |
+
+## updateVpnConfig
+
+```TypeScript
+updateVpnConfig(config: VpnConfig): Promise<number>
+```
+
+在线更新已连接的VPN网络配置。使用Promise异步回调。
+
+> **说明：** 
+> 
+> - 本接口仅支持更新已连接且由当前调用方进程创建的VPN。VPN断开或销毁后不能继续更新；创建VPN的进程重启后，需要重新调用[create](#create)创建VPN。
+> - 可在线更新的参数包括addresses、routes、dnsAddresses、searchDomains、mtu、isIPv4Accepted、isIPv6Accepted、trustedApplications和blockedApplications，其余参数不支持在线更新。其中addresses参数至少包含一个有效地址，每次调用都会全量替换当前VPN地址。已传入的参数替换原值，未传入的参数保持原值，数组参数传入空数组表示清空对应配置。
+> - 使用系统多VPN能力时，需指定vpnId参数，且需与创建目标VPN时使用的vpnId一致，用于定位需要更新的VPN；单VPN场景无需传入vpnId参数。
+> - 如果接口调用失败，部分场景下可能造成VPN仅有部分配置更新，会导致vpn功能异常，此时请断开并重新连接VPN。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-VpnConnection-updateVpnConfig(config: VpnConfig): Promise<int>--><!--Device-VpnConnection-updateVpnConfig(config: VpnConfig): Promise<int>-End-->
+
+**系统能力：** SystemCapability.Communication.NetManager.Vpn
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| config | [VpnConfig](arkts-network-vpnextension-vpnconfig-i.md) | 是 | 指定需要在线更新的VPN配置。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| Promise&lt;number&gt; | Promise对象，返回0表示配置更新成功。配置更新失败时则返回对应的错误码。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [2200001](../errorcode-net-ethernet.md#2200001-非法参数值) | Invalid parameter value. |
+| [2200002](../errorcode-net-ethernet.md#2200002-连接服务失败) | Operation failed. Cannot connect to service. |
+| [2200003](../errorcode-net-ethernet.md#2200003-系统内部错误) | System internal error. |

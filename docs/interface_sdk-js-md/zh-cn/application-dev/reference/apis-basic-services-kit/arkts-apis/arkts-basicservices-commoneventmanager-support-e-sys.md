@@ -622,8 +622,6 @@ COMMON_EVENT_SCREEN_SHARE = 'usual.event.SCREEN_SHARE'
 
 这是一个受保护的公共事件，只能由系统发送。
 
-要订阅此事件，您的应用必须具备ohos.permission.RECEIVE_SMS权限（该权限仅系统应用可申请）
-
 **起始版本：** 20
 
 <!--Device-Support-COMMON_EVENT_SCREEN_SHARE = 'usual.event.SCREEN_SHARE'--><!--Device-Support-COMMON_EVENT_SCREEN_SHARE = 'usual.event.SCREEN_SHARE'-End-->

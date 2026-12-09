@@ -283,8 +283,10 @@
   - [isUidNetAllowed(system api)](arkts-network-policy-isuidnetallowed-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [off(system api)](arkts-network-policy-off-f-sys.md)<!--DelEnd-->
+  - [offAppNetAccessPolicyChange](arkts-network-policy-offappnetaccesspolicychange-f.md)
   <!--Del-->
   - [on(system api)](arkts-network-policy-on-f-sys.md)<!--DelEnd-->
+  - [onAppNetAccessPolicyChange](arkts-network-policy-onappnetaccesspolicychange-f.md)
   <!--Del-->
   - [resetPolicies(system api)](arkts-network-policy-resetpolicies-f-sys.md)<!--DelEnd-->
   <!--Del-->

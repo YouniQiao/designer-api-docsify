@@ -76,6 +76,8 @@ Sets the stroke width of the border. This attribute does not take effect when th
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
+**Widget capability:** This API can be used in ArkTS widgets since API version 26.1.0.
+
 <!--Device-DataPanelAttribute-strokeWidth(value: Length): DataPanelAttribute--><!--Device-DataPanelAttribute-strokeWidth(value: Length): DataPanelAttribute-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
@@ -99,6 +101,8 @@ Sets the background color.
 **Model restriction:** This API can be used only in the stage model.
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
+
+**Widget capability:** This API can be used in ArkTS widgets since API version 26.1.0.
 
 <!--Device-DataPanelAttribute-trackBackgroundColor(value: ResourceColor): DataPanelAttribute--><!--Device-DataPanelAttribute-trackBackgroundColor(value: ResourceColor): DataPanelAttribute-End-->
 
@@ -147,6 +151,8 @@ Sets an array of data segment colors.
 **Model restriction:** This API can be used only in the stage model.
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
+
+**Widget capability:** This API can be used in ArkTS widgets since API version 26.1.0.
 
 <!--Device-DataPanelAttribute-valueColors(value: Array<ResourceColor | LinearGradient>): DataPanelAttribute--><!--Device-DataPanelAttribute-valueColors(value: Array<ResourceColor | LinearGradient>): DataPanelAttribute-End-->
 

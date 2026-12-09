@@ -26,6 +26,8 @@ import { policy } from '@kit.NetworkKit';
 | --- | --- |
 | [getAppNetAccessPolicy](arkts-network-policy-getappnetaccesspolicy-f.md#getappnetaccesspolicy-1) | 查询本应用当前实际生效的联网策略（用户设置策略与本应用自设策略的叠加结果）。使用Promise异步回调。 |
 | [getNetAccessPolicy](arkts-network-policy-getnetaccesspolicy-f.md#getnetaccesspolicy-1) | 查询自身应用的联网策略（是否允许使用蜂窝、Wi-Fi网络上网），可在设备中“设置 &gt; 移动网络 &gt; 流量管理 &gt; 应用联网”中查看。使用Promise异步回调。 |
+| [offAppNetAccessPolicyChange](arkts-network-policy-offappnetaccesspolicychange-f.md#offappnetaccesspolicychange-1) | 注销应用自身联网访问策略发生改变时的回调。取消注册后，当应用的网络访问策略发生变更时，指定的回调将不再被调用。 |
+| [onAppNetAccessPolicyChange](arkts-network-policy-onappnetaccesspolicychange-f.md#onappnetaccesspolicychange-1) | 注册应用自身联网访问策略发生改变时的回调。 |
 | [setAppNetAccessPolicy](arkts-network-policy-setappnetaccesspolicy-f.md#setappnetaccesspolicy-1) | 设置本应用的联网策略（是否允许使用Wi-Fi、蜂窝网络上网）。使用Promise异步回调。 |
 | [showAppNetPolicySettings](arkts-network-policy-showappnetpolicysettings-f.md#showappnetpolicysettings-1) | 当需要设置当前应用能否使用Wi-Fi/蜂窝联网时，调用该接口可以打开当前应用的联网设置界面，以设置应用的联网权限。使用Promise异步回调。 |
 

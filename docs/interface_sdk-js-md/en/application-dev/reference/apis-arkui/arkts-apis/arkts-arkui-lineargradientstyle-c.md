@@ -28,6 +28,8 @@ A constructor used to create a **LinearGradientStyle** object.
 
 **Atomic service API:** This API can be used in atomic services since API version 20.
 
+**Widget capability:** This API can be used in ArkTS widgets since API version 26.1.0.
+
 <!--Device-LinearGradientStyle-constructor(options: LinearGradientOptions)--><!--Device-LinearGradientStyle-constructor(options: LinearGradientOptions)-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
@@ -53,6 +55,8 @@ Options for displaying a linear gradient.
 **Model restriction:** This API can be used only in the stage model.
 
 **Atomic service API:** This API can be used in atomic services since API version 20.
+
+**Widget capability:** This API can be used in ArkTS widgets since API version 26.1.0.
 
 <!--Device-LinearGradientStyle-options: LinearGradientOptions--><!--Device-LinearGradientStyle-options: LinearGradientOptions-End-->
 

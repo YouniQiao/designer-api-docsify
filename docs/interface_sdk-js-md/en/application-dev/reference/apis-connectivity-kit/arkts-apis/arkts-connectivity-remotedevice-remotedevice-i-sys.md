@@ -92,6 +92,45 @@ Initiates a connection request to a remote device. This API uses a promise to re
 | [36100003](../errorcode-nearlink-service.md#36100003-nearlink-disabled) | NearLink disabled. |
 | [36100099](../errorcode-nearlink-service.md#36100099-operation-failed) | Operation failed. |
 
+## disableAutoConnect
+
+```TypeScript
+disableAutoConnect(): Promise<void>
+```
+
+Disables the automatic connection function of the remote device. This API uses a promise to return the result.
+
+Only subsequent automatic connection and automatic reconnection are canceled. Established connections are not disconnected. This API does not terminate a connection that is being established. If automatic connection is not enabled, this API has no effect. To disconnect the current connection, use [disconnect](#disconnect).
+
+**Since:** 26.1.0
+
+**Required permissions:** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-RemoteDevice-disableAutoConnect(): Promise<void>--><!--Device-RemoteDevice-disableAutoConnect(): Promise<void>-End-->
+
+**System capability:** SystemCapability.Communication.NearLink.Base
+
+**System API:** This is a system API.
+
+**See also:** [enableAutoConnect](#enableautoconnect) Enables automatic connection.
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| Promise&lt;void&gt; | Promise object. No result is returned. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
+| [36100003](../errorcode-nearlink-service.md#36100003-nearlink-disabled) | NearLink disabled. |
+| [36100099](../errorcode-nearlink-service.md#36100099-operation-failed) | Operation failed. |
+
 ## disconnect
 
 ```TypeScript
@@ -128,6 +167,52 @@ Disconnects from the remote device. This API uses a promise to return the result
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [36100003](../errorcode-nearlink-service.md#36100003-nearlink-disabled) | NearLink disabled. |
 | [36100099](../errorcode-nearlink-service.md#36100099-operation-failed) | Operation failed. |
+
+## enableAutoConnect
+
+```TypeScript
+enableAutoConnect(): Promise<void>
+```
+
+Enables automatic connection of the remote device. This API uses a promise to return the result.
+
+After this API is enabled, the system automatically initiates a connection when the remote device is connectable. After the connection is disconnected, the system automatically reconnects until [disableAutoConnect](#disableautoconnect) is called.
+
+The remote device must have been paired with the local device before this API is called. Unlike the one-off connection request initiated by [connect](#connect), this API only needs to be called once for the same remote device. Repeated calls have no additional effect. Connection state changes are reported through [onConnectionStateChange](arkts-connectivity-remotedevice-onconnectionstatechange-f.md).
+
+> **NOTE:** 
+> 
+> After the caller application exits or NearLink is disabled, the enablement becomes invalid and needs to be
+> enabled again. The promise returned by this API indicates the enablement result, not the connection result.
+
+**Since:** 26.1.0
+
+**Required permissions:** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-RemoteDevice-enableAutoConnect(): Promise<void>--><!--Device-RemoteDevice-enableAutoConnect(): Promise<void>-End-->
+
+**System capability:** SystemCapability.Communication.NearLink.Base
+
+**System API:** This is a system API.
+
+**See also:** [disableAutoConnect](#disableautoconnect) Disables automatic connection.
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| Promise&lt;void&gt; | Promise object. No result is returned. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
+| [36100003](../errorcode-nearlink-service.md#36100003-nearlink-disabled) | NearLink disabled. |
+| [36100099](../errorcode-nearlink-service.md#36100099-operation-failed) | Operation failed. Possible causes: The remote device is not paired with the local device. |
 
 ## getDeviceAlias
 

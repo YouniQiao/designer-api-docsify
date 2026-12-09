@@ -28,6 +28,8 @@ constructor(color: ResourceColor)
 
 **原子化服务API：** 从API版本20开始，该接口支持在原子化服务中使用。
 
+**卡片能力：** 从API版本26.1.0开始，该接口支持在ArkTS卡片中使用。
+
 <!--Device-ColorShaderStyle-constructor(color: ResourceColor)--><!--Device-ColorShaderStyle-constructor(color: ResourceColor)-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
@@ -53,6 +55,8 @@ color: ResourceColor
 **模型约束：** 此接口仅可在Stage模型下使用。
 
 **原子化服务API：** 从API版本20开始，该接口支持在原子化服务中使用。
+
+**卡片能力：** 从API版本26.1.0开始，该接口支持在ArkTS卡片中使用。
 
 <!--Device-ColorShaderStyle-color: ResourceColor--><!--Device-ColorShaderStyle-color: ResourceColor-End-->
 

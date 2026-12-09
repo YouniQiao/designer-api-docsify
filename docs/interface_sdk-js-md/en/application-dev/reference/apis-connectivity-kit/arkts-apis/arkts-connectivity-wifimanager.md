@@ -134,7 +134,6 @@ import { wifiManager } from '@kit.ConnectivityKit';
 | [getP2pGroups](arkts-connectivity-wifimanager-getp2pgroups-f-sys.md#getp2pgroups-1) | Obtains information about all P2P groups. This API uses a promise to return the result. |
 | [getP2pGroups](arkts-connectivity-wifimanager-getp2pgroups-f-sys.md#getp2pgroups-2) | Obtains information about all P2P groups. This API uses an asynchronous callback to return the result. |
 | [getScanAlwaysAllowed](arkts-connectivity-wifimanager-getscanalwaysallowed-f-sys.md#getscanalwaysallowed-1) | Obtains whether scan is always allowed. |
-| [getSpecialWifiInfo](arkts-connectivity-wifimanager-getspecialwifiinfo-f-sys.md#getspecialwifiinfo-1) | Get special Wi-Fi info |
 | [getStations](arkts-connectivity-wifimanager-getstations-f-sys.md#getstations-1) | Obtains the list of all devices that are currently connected to the hotspot of the device. |
 | [getSupportedFeatures](arkts-connectivity-wifimanager-getsupportedfeatures-f-sys.md#getsupportedfeatures-1) | Obtains the features supported by this device. |
 | [getWifiCapability](arkts-connectivity-wifimanager-getwificapability-f-sys.md#getwificapability-1) | Obtains the Wi-Fi capabilities. |

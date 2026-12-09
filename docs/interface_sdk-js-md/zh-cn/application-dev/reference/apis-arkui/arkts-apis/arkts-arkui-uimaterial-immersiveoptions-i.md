@@ -104,6 +104,26 @@ Swiper组件的[fontColor](../arkts-components/arkts-arkui-swiper-comp-digitindi
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
+## colorMode
+
+```TypeScript
+colorMode?: ThemeColorMode
+```
+
+材质颜色模式。注意：修复材质的明暗模式，覆盖WithTheme，独立于系统主题。这仅影响材质效果，使子组件和其他属性保持不变。
+
+**类型：** [ThemeColorMode](../arkts-components/arkts-arkui-common-comp-themecolormode-e.md)
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-ImmersiveOptions-colorMode?: ThemeColorMode--><!--Device-ImmersiveOptions-colorMode?: ThemeColorMode-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
 ## interactive
 
 ```TypeScript

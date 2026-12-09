@@ -3219,10 +3219,10 @@ Triggered to notify the global scrolling position of the web page.
 > 
 > The change of the partial scrolling position cannot trigger this callback.
 > 
-> To determine whether a page is globally scrolled, print **window.pagYOffset** or **window.pagXOffset** before and
+> To determine whether a page is globally scrolled, print **window.pageYOffset** or **window.pageXOffset** before and
 > after scrolling.
 > 
-> If the web page is scrolled globally, the value of **window.pagYOffset** or **window.pagXOffset** changes after
+> If the web page is scrolled globally, the value of **window.pageYOffset** or **window.pageXOffset** changes after
 > the web page is scrolled. Otherwise, the value does not change.
 
 **Since:** 9

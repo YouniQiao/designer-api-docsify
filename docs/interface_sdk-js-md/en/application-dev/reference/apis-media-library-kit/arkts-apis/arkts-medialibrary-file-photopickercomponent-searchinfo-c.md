@@ -4,7 +4,7 @@
 export declare class SearchInfo
 ```
 
-Indicates the search information used to invoke the picker search capability. At least one of `text` and `smartEntityIds` must be non-empty; otherwise an error is thrown.
+Search information, which is used to invoke the [search](arkts-medialibrary-file-photopickercomponent-pickercontroller-c.md#search) interface to search for the image selector component.
 
 **Since:** 26.1.0
 
@@ -24,7 +24,7 @@ import { PhotoPickerComponent, PickerController, PickerOptions, DataType, BaseIt
 smartEntityIds?: Array<number>
 ```
 
-Smart entity id list obtained from the recommendation label callback. Each id is valid only within the current picker session lifecycle.
+Intelligent entity ID list. The ID comes from [SmartEntity#id](arkts-medialibrary-file-photopickercomponent-smartentity-c.md#id) returned by the recommendation tag callback [onRecommendedLabelClicked](arkts-medialibrary-file-photopickercomponent-photopickercomponent-s.md#onrecommendedlabelclicked). Each ID is valid only for the life of the current picture selector component session.
 
 **Type:** Array&lt;number&gt;
 
@@ -44,7 +44,7 @@ Smart entity id list obtained from the recommendation label callback. Each id is
 text?: string
 ```
 
-Search text typed by the user. If both `text` and `smartEntityIds` are provided, the picker searches using the combined condition.
+Search for text.
 
 **Type:** string
 

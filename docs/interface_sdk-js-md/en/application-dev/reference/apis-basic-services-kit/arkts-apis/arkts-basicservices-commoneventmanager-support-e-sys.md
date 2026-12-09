@@ -618,8 +618,6 @@ Indicates that a screen sharing event has occurred in the system.
 
 This is a protected common event and can be sent only by the system.
 
-To subscribe to this common event, your application must have the ohos.permission.RECEIVE_SMS permission.(This permission is available only for system applications.)
-
 **Since:** 20
 
 <!--Device-Support-COMMON_EVENT_SCREEN_SHARE = 'usual.event.SCREEN_SHARE'--><!--Device-Support-COMMON_EVENT_SCREEN_SHARE = 'usual.event.SCREEN_SHARE'-End-->

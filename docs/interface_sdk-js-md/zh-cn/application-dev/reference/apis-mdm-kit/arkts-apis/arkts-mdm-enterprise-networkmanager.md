@@ -36,6 +36,7 @@ import { networkManager } from '@kit.MDMKit';
 | [getGlobalProxySync](arkts-mdm-networkmanager-getglobalproxysync-f.md#getglobalproxysync-1) | 获取网络全局代理。适用于企业网络管理场景，例如审计当前网络代理配置、验证代理策略是否生效、排查网络访问问题，帮助企业检查网络代理设置，确保网络访问策略正确执行。 |
 | [getIpAddressSync](arkts-mdm-networkmanager-getipaddresssync-f.md#getipaddresssync-1) | 根据网络接口获取设备IP地址。适用于企业网络管理场景，例如网络审计、设备定位、网络连接问题排查、IP地址分配管理，帮助企业IT管理员了解设备网络配置，便于网络管理和故障诊断。 |
 | [getMacSync](arkts-mdm-networkmanager-getmacsync-f.md#getmacsync-1) | 根据网络接口获取设备MAC地址。适用于企业网络管理场景，例如设备识别、网络准入控制、MAC地址审计、设备资产管理，帮助企业识别和追踪设备，实现精细化的网络访问控制。 |
+| [getNetworkInterfaceState](arkts-mdm-networkmanager-getnetworkinterfacestate-f.md#getnetworkinterfacestate-1) | 获取网络接口状态。该接口适用于企业网络管理场景，例如查询当前网络接口状态、审计网络连接状态以及排查网络问题。帮助企业掌握设备网络连接情况，便于对网络资源进行集中管理。 |
 | [getSharedList](arkts-mdm-networkmanager-getsharedlist-f.md#getsharedlist-1) | 获取设备上通过网络领域共享的所有文件夹路径列表。 |
 | [isNetworkInterfaceDisabledSync](arkts-mdm-networkmanager-isnetworkinterfacedisabledsync-f.md#isnetworkinterfacedisabledsync-1) | 查询指定网络接口是否被禁用。适用于企业网络管理场景，例如检查网络接口状态、审计网络接口使用情况、验证网络策略执行效果，帮助企业确认网络接口管理策略是否生效，便于策略调整和问题排查。 |
 | [isNetworkInterfaceDisabledSync](arkts-mdm-networkmanager-isnetworkinterfacedisabledsync-f.md#isnetworkinterfacedisabledsync-2) | 查询指定网络接口是否被禁用。适用于企业网络管理场景，例如检查网络接口状态、审计网络接口使用情况、验证网络策略执行效果，帮助企业确认网络接口管理策略是否生效，便于策略调整和问题排查。 |
@@ -47,6 +48,7 @@ import { networkManager } from '@kit.MDMKit';
 | [setGlobalProxyForAccount](arkts-mdm-networkmanager-setglobalproxyforaccount-f.md#setglobalproxyforaccount-1) | 设置指定用户下的网络代理。适用于企业多用户环境下的网络管理场景，例如为不同用户设置不同的网络代理策略、实现用户级网络访问控制、满足不同用户的网络访问需求，帮助企业实现精细化的用户级网络管理。 |
 | [setGlobalProxySync](arkts-mdm-networkmanager-setglobalproxysync-f.md#setglobalproxysync-1) | 设置网络全局代理。适用于企业网络管理场景，例如设置企业统一的网络代理、实现网络访问审计、控制网络访问路径、优化网络性能，帮助企业集中管理网络访问，实现网络访问的可审计和可控制。 |
 | [setNetworkInterfaceDisabledSync](arkts-mdm-networkmanager-setnetworkinterfacedisabledsync-f.md#setnetworkinterfacedisabledsync-1) | 禁止设备使用指定网络接口。适用于企业网络安全管控场景，例如禁用高风险网络接口、限制设备使用特定网络连接、防止通过网络接口进行数据泄露，帮助企业降低网络安全风险，防止通过特定网络接口进行的攻击或数据外泄。 |
+| [setNetworkInterfaceState](arkts-mdm-networkmanager-setnetworkinterfacestate-f.md#setnetworkinterfacestate-1) | 设置网络接口状态。该接口适用于企业网络管理场景，例如启用或禁用指定网络接口、实现网络访问控制以及优化网络资源分配。帮助企业集中管理网络连接，确保网络访问符合企业安全策略。 |
 | [setPreferredApn](arkts-mdm-networkmanager-setpreferredapn-f.md#setpreferredapn-1) | 设置优选APN。 |
 | [turnOffMobileData](arkts-mdm-networkmanager-turnoffmobiledata-f.md#turnoffmobiledata-1) | 关闭移动数据网络。 |
 | [turnOnMobileData](arkts-mdm-networkmanager-turnonmobiledata-f.md#turnonmobiledata-1) | 开启移动数据网络。 |

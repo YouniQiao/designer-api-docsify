@@ -806,8 +806,6 @@
   - [getScanInfoList](arkts-connectivity-wifimanager-getscaninfolist-f.md)
   - [getSignalLevel](arkts-connectivity-wifimanager-getsignallevel-f.md)
   <!--Del-->
-  - [getSpecialWifiInfo(system api)](arkts-connectivity-wifimanager-getspecialwifiinfo-f-sys.md)<!--DelEnd-->
-  <!--Del-->
   - [getStations(system api)](arkts-connectivity-wifimanager-getstations-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [getSupportedFeatures(system api)](arkts-connectivity-wifimanager-getsupportedfeatures-f-sys.md)<!--DelEnd-->

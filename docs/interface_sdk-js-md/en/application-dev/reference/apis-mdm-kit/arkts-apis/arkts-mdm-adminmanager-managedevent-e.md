@@ -142,6 +142,22 @@ Application update event.
 
 **System capability:** SystemCapability.Customization.EnterpriseDeviceManager
 
+## MANAGED_EVENT_INTERFACE_STATE_CHANGE
+
+```TypeScript
+MANAGED_EVENT_INTERFACE_STATE_CHANGE = 12
+```
+
+Network adapter interface status change event.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-ManagedEvent-MANAGED_EVENT_INTERFACE_STATE_CHANGE = 12--><!--Device-ManagedEvent-MANAGED_EVENT_INTERFACE_STATE_CHANGE = 12-End-->
+
+**System capability:** SystemCapability.Customization.EnterpriseDeviceManager
+
 ## MANAGED_EVENT_PASSWORD_FAILED
 
 ```TypeScript
