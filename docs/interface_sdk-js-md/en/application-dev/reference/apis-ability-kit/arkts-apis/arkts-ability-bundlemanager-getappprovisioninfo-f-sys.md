@@ -79,6 +79,8 @@ Obtains the provision profile based on the given bundle name and user ID. This A
 
 No permission is required for obtaining the caller's own information.
 
+To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
+
 **Since:** 10
 
 **Required permissions:** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
@@ -144,6 +146,8 @@ function getAppProvisionInfo(bundleName: string, userId?: number): Promise<AppPr
 Obtains the provision profile based on the given bundle name and user ID. This API uses a promise to return the result.
 
 No permission is required for obtaining the caller's own information.
+
+To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
 
 **Since:** 10
 

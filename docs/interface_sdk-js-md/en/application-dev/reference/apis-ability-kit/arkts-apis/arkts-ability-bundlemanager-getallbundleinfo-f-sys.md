@@ -72,7 +72,7 @@ try {
 function getAllBundleInfo(bundleFlags: number, userId: number, callback: AsyncCallback<Array<BundleInfo>>): void
 ```
 
-Obtains all the bundle information in the system based on the given bundle flags and user ID. This API uses an asynchronous callback to return the result.
+Obtains all the bundle information in the system based on the given bundle flags and user ID. This API uses an asynchronous callback to return the result. To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
 
 **Since:** 9
 
@@ -135,7 +135,7 @@ try {
 function getAllBundleInfo(bundleFlags: number, userId?: number): Promise<Array<BundleInfo>>
 ```
 
-Obtains all the bundle information in the system based on the given bundle flags and user ID. This API uses a promise to return the result.
+Obtains all the bundle information in the system based on the given bundle flags and user ID. This API uses a promise to return the result. To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
 
 **Since:** 9
 

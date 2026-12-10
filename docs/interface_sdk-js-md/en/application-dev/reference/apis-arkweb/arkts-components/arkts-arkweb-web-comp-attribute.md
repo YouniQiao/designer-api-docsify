@@ -558,7 +558,7 @@ Sets whether to enable web page autofill. By default, this feature is enabled.
 enableBlankScreenMonitor(enable: boolean)
 ```
 
-Enables or disables the blank screen monitor. When the monitor is enabled, the onMonitoredBlankScreen callback will be triggered after blank screen is monitored.
+Enables or disables the blank screen monitor. When the monitor is enabled, the onMonitoredBlankScreen callback will be triggered after a blank screen is monitored and root cause attribution is complete. When this attribute is not explicitly called, the blank screen monitor is disabled by default.
 
 **Since:** 26.0.1
 

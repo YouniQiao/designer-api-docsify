@@ -6,29 +6,11 @@ enum SceneFeatureType
 
 Enumerates the scene features.
 
-**Since:** 12
+**Since:** 26.1.0
 
 <!--Device-camera-enum SceneFeatureType--><!--Device-camera-enum SceneFeatureType-End-->
 
 **System capability:** SystemCapability.Multimedia.Camera.Core
-
-**System API:** This is a system API.
-
-## LOW_LIGHT_BOOST
-
-```TypeScript
-LOW_LIGHT_BOOST = 2
-```
-
-Scene for long exposure photography. This is a system API.
-
-**Since:** 13
-
-<!--Device-SceneFeatureType-LOW_LIGHT_BOOST = 2--><!--Device-SceneFeatureType-LOW_LIGHT_BOOST = 2-End-->
-
-**System capability:** SystemCapability.Multimedia.Camera.Core
-
-**System API:** This is a system API.
 
 ## MOON_CAPTURE_BOOST
 

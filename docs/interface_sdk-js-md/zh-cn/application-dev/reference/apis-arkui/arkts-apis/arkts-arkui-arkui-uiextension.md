@@ -1,6 +1,6 @@
 # @ohos.arkui.uiExtension
 
-用于[EmbeddedUIExtensionAbility](../../../application-models/embeddeduiextensionability.md)（或[UIExtensionAbility](../../apis-ability-kit/arkts-apis/arkts-ability-app-ability-uiextensionability-uiextensionability-c.md)）中获取宿主应用的窗口信息或对应的[EmbeddedComponent](../arkts-components/arkts-arkui-embeddedcomponent-comp.md)<!--Del-->（或[UIExtensionComponent](../arkts-components/arkts-arkui-uiextensioncomponent-comp-sys.md)）<!--DelEnd-->组件的信息。
+用于[EmbeddedUIExtensionAbility](../../../application-models/embeddeduiextensionability.md)（或[UIExtensionAbility](../../apis-ability-kit/arkts-apis/arkts-ability-app-ability-uiextensionability-uiextensionability-c.md)）中获取宿主应用的窗口信息或对应的[EmbeddedComponent](../arkts-components/arkts-arkui-embeddedcomponent-comp.md)<!--Del-->（或UIExtensionComponent）<!--DelEnd-->组件的信息。
 
 > **说明：** 
 > 

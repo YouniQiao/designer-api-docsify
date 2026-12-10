@@ -6,7 +6,7 @@ typedef struct OH_CryptoEcPoint OH_CryptoEcPoint
 
 ## Overview
 
-Elliptic curve point structure, representing a point on the elliptic curve.
+Defines a struct for an EC point.
 
 <!--Device-typedef struct OH_CryptoEcPoint OH_CryptoEcPoint--><!--Device-typedef struct OH_CryptoEcPoint OH_CryptoEcPoint-End-->
 

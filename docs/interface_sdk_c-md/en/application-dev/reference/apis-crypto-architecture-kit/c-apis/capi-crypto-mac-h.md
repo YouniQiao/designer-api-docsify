@@ -2,7 +2,7 @@
 
 ## Overview
 
-Defines the message authentication code interfaces.
+Defines the message authentication code (MAC) APIs.
 
 **File to Include**: <CryptoArchitectureKit/crypto_mac.h>
 
@@ -20,24 +20,24 @@ Defines the message authentication code interfaces.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [OH_CryptoMac](capi-cryptomacapi-oh-cryptomac.md) | OH_CryptoMac | MAC structure, representing a MAC context. |
+| [OH_CryptoMac](capi-cryptomacapi-oh-cryptomac.md) | OH_CryptoMac | Defines a struct for a MAC, which indicates the MAC context. |
 
 ### Enums
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [CryptoMac_ParamType](#cryptomac_paramtype) | CryptoMac_ParamType | Defines MAC algorithm parameter types. |
+| [CryptoMac_ParamType](#cryptomac_paramtype) | CryptoMac_ParamType | Defines the parameter type for the MAC algorithm. |
 
 ### Functions
 
 | Name | Description |
 | -- | -- |
 | [OH_Crypto_ErrCode OH_CryptoMac_Create(const char \*algoName, OH_CryptoMac \*\*ctx)](#oh_cryptomac_create) | Creates a MAC context based on the given algorithm name. |
-| [OH_Crypto_ErrCode OH_CryptoMac_SetParam(OH_CryptoMac \*ctx, CryptoMac_ParamType type, const Crypto_DataBlob \*value)](#oh_cryptomac_setparam) | Sets the specified parameter of the MAC context. |
-| [OH_Crypto_ErrCode OH_CryptoMac_Init(OH_CryptoMac \*ctx, const OH_CryptoSymKey \*key)](#oh_cryptomac_init) | Initializes the MAC context with a symmetric key. |
-| [OH_Crypto_ErrCode OH_CryptoMac_Update(OH_CryptoMac \*ctx, const Crypto_DataBlob \*in)](#oh_cryptomac_update) | Updates MAC data. |
-| [OH_Crypto_ErrCode OH_CryptoMac_Final(OH_CryptoMac \*ctx, Crypto_DataBlob \*out)](#oh_cryptomac_final) | Finishes the MAC operation. |
-| [OH_Crypto_ErrCode OH_CryptoMac_GetLength(OH_CryptoMac \*ctx, uint32_t \*length)](#oh_cryptomac_getlength) | Obtains the MAC result length. |
+| [OH_Crypto_ErrCode OH_CryptoMac_SetParam(OH_CryptoMac \*ctx, CryptoMac_ParamType type, const Crypto_DataBlob \*value)](#oh_cryptomac_setparam) | Sets parameters of a MAC context. |
+| [OH_Crypto_ErrCode OH_CryptoMac_Init(OH_CryptoMac \*ctx, const OH_CryptoSymKey \*key)](#oh_cryptomac_init) | Initializes the MAC context using a symmetric key. |
+| [OH_Crypto_ErrCode OH_CryptoMac_Update(OH_CryptoMac \*ctx, const Crypto_DataBlob \*in)](#oh_cryptomac_update) | Updates the MAC data. |
+| [OH_Crypto_ErrCode OH_CryptoMac_Final(OH_CryptoMac \*ctx, Crypto_DataBlob \*out)](#oh_cryptomac_final) | Finalizes the MAC operation. |
+| [OH_Crypto_ErrCode OH_CryptoMac_GetLength(OH_CryptoMac \*ctx, uint32_t \*length)](#oh_cryptomac_getlength) | Obtains the length of the MAC result. |
 | [void OH_CryptoMac_Destroy(OH_CryptoMac \*ctx)](#oh_cryptomac_destroy) | Destroys the MAC context. |
 
 ## Enum type description
@@ -50,7 +50,7 @@ enum CryptoMac_ParamType
 
 **Description**
 
-Defines MAC algorithm parameter types.
+Defines the parameter type for the MAC algorithm.
 
 <!--Device-enum CryptoMac_ParamType--><!--Device-enum CryptoMac_ParamType-End-->
 
@@ -99,7 +99,7 @@ Creates a MAC context based on the given algorithm name.
 
 **Reference**:
 
-[OH_CryptoMac_SetParam](capi-crypto-mac-h.md#oh_cryptomac_setparam) Sets the specified parameter of the MAC context
+[OH_CryptoMac_SetParam](capi-crypto-mac-h.md#oh_cryptomac_setparam)
 
 
 ### OH_CryptoMac_SetParam()
@@ -110,7 +110,7 @@ OH_Crypto_ErrCode OH_CryptoMac_SetParam(OH_CryptoMac *ctx, CryptoMac_ParamType t
 
 **Description**
 
-Sets the specified parameter of the MAC context.
+Sets parameters of a MAC context.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoMac_SetParam(OH_CryptoMac *ctx, CryptoMac_ParamType type, const Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoMac_SetParam(OH_CryptoMac *ctx, CryptoMac_ParamType type, const Crypto_DataBlob *value)-End-->
 
@@ -134,7 +134,7 @@ Sets the specified parameter of the MAC context.
 
 **Reference**:
 
-[OH_CryptoMac_Init](capi-crypto-mac-h.md#oh_cryptomac_init) Initializes the MAC context with a symmetric key
+[OH_CryptoMac_Init](capi-crypto-mac-h.md#oh_cryptomac_init)
 
 
 ### OH_CryptoMac_Init()
@@ -145,7 +145,7 @@ OH_Crypto_ErrCode OH_CryptoMac_Init(OH_CryptoMac *ctx, const OH_CryptoSymKey *ke
 
 **Description**
 
-Initializes the MAC context with a symmetric key.
+Initializes the MAC context using a symmetric key.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoMac_Init(OH_CryptoMac *ctx, const OH_CryptoSymKey *key)--><!--Device-OH_Crypto_ErrCode OH_CryptoMac_Init(OH_CryptoMac *ctx, const OH_CryptoSymKey *key)-End-->
 
@@ -164,11 +164,11 @@ Initializes the MAC context with a symmetric key.
 
 | Type | Description |
 | -- | -- |
-| [OH_Crypto_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | <ul> <li>[CRYPTO_SUCCESS](capi-crypto-common-h.md#oh_crypto_errcode) if the operation succeeds.</li> <li>[CRYPTO_PARAMETER_CHECK_FAILED](capi-crypto-common-h.md#oh_crypto_errcode) if ctx or key is NULL.</li> <li>[CRYPTO_NOT_SUPPORTED](capi-crypto-common-h.md#oh_crypto_errcode) if unsupported operation or algorithm.</li> <li>[CRYPTO_MEMORY_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if memory operation fails.</li> <li>[CRYPTO_OPERTION_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if MAC init fails. Possible causes: the key length does not match the algorithm (e.g. CMAC with AES-128 requires a 16-byte key).</li> </ul> |
+| [OH_Crypto_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | <ul> <li>[CRYPTO_SUCCESS](capi-crypto-common-h.md#oh_crypto_errcode) if the operation succeeds.</li> <li>[CRYPTO_PARAMETER_CHECK_FAILED](capi-crypto-common-h.md#oh_crypto_errcode) if ctx or key is NULL.</li> <li>[CRYPTO_NOT_SUPPORTED](capi-crypto-common-h.md#oh_crypto_errcode) if unsupported operation or algorithm.</li> <li>[CRYPTO_MEMORY_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if memory operation fails.</li> <li>[CRYPTO_OPERTION_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if MAC initialization fails. Possible causes: The key length does not meet the algorithm requirement. For example, AES-128 used by CMAC requires a 16-byte key.</li> </ul> |
 
 **Reference**:
 
-[OH_CryptoMac_Update](capi-crypto-mac-h.md#oh_cryptomac_update) Updates MAC data
+[OH_CryptoMac_Update](capi-crypto-mac-h.md#oh_cryptomac_update)
 
 
 ### OH_CryptoMac_Update()
@@ -179,7 +179,7 @@ OH_Crypto_ErrCode OH_CryptoMac_Update(OH_CryptoMac *ctx, const Crypto_DataBlob *
 
 **Description**
 
-Updates MAC data.
+Updates the MAC data.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoMac_Update(OH_CryptoMac *ctx, const Crypto_DataBlob *in)--><!--Device-OH_Crypto_ErrCode OH_CryptoMac_Update(OH_CryptoMac *ctx, const Crypto_DataBlob *in)-End-->
 
@@ -202,7 +202,7 @@ Updates MAC data.
 
 **Reference**:
 
-[OH_CryptoMac_Final](capi-crypto-mac-h.md#oh_cryptomac_final) Finishes the MAC operation
+[OH_CryptoMac_Final](capi-crypto-mac-h.md#oh_cryptomac_final)
 
 
 ### OH_CryptoMac_Final()
@@ -213,7 +213,7 @@ OH_Crypto_ErrCode OH_CryptoMac_Final(OH_CryptoMac *ctx, Crypto_DataBlob *out)
 
 **Description**
 
-Finishes the MAC operation.
+Finalizes the MAC operation.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoMac_Final(OH_CryptoMac *ctx, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoMac_Final(OH_CryptoMac *ctx, Crypto_DataBlob *out)-End-->
 
@@ -244,7 +244,7 @@ OH_Crypto_ErrCode OH_CryptoMac_GetLength(OH_CryptoMac *ctx, uint32_t *length)
 
 **Description**
 
-Obtains the MAC result length.
+Obtains the length of the MAC result.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoMac_GetLength(OH_CryptoMac *ctx, uint32_t *length)--><!--Device-OH_Crypto_ErrCode OH_CryptoMac_GetLength(OH_CryptoMac *ctx, uint32_t *length)-End-->
 
@@ -257,7 +257,7 @@ Obtains the MAC result length.
 | Parameter | Description |
 | -- | -- |
 | [OH_CryptoMac](capi-cryptomacapi-oh-cryptomac.md) \*ctx | [in] MAC context. Cannot be NULL. |
-| uint32_t \*length | [out] MAC length in bytes. Cannot be NULL. Memory allocated by the caller. |
+| uint32_t \*length | [out] Pointer to a uint32_t variable that receives the MAC result length, in bytes. Cannot be NULL. |
 
 **Returns**:
 

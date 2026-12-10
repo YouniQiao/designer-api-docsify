@@ -6,6 +6,10 @@ export interface AddFormOptions
 
 **起始版本：** 12
 
+**废弃版本：** 26.1.0
+
+**替代接口：** [openFormManager](../../apis-form-kit/arkts-apis/arkts-form-formprovider-openformmanager-f.md)
+
 <!--Device-unnamed-export interface AddFormOptions--><!--Device-unnamed-export interface AddFormOptions-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
@@ -28,6 +32,10 @@ The callback is used to return the form id.
 
 **起始版本：** 12
 
+**废弃版本：** 26.1.0
+
+**替代接口：** [openFormManager](../../apis-form-kit/arkts-apis/arkts-form-formprovider-openformmanager-f.md)
+
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 
 <!--Device-AddFormOptions-callback?: AsyncCallback<string>--><!--Device-AddFormOptions-callback?: AsyncCallback<string>-End-->
@@ -46,6 +54,10 @@ Indicates the form data.
 
 **起始版本：** 12
 
+**废弃版本：** 26.1.0
+
+**替代接口：** [openFormManager](../../apis-form-kit/arkts-apis/arkts-form-formprovider-openformmanager-f.md)
+
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 
 <!--Device-AddFormOptions-formBindingData?: formBindingData.FormBindingData--><!--Device-AddFormOptions-formBindingData?: formBindingData.FormBindingData-End-->
@@ -63,6 +75,10 @@ The style of the menu item.
 **类型：** [FormMenuItemStyle](arkts-arkui-arkui-advanced-formmenu-formmenuitemstyle-i.md)
 
 **起始版本：** 12
+
+**废弃版本：** 26.1.0
+
+**替代接口：** [openFormManager](../../apis-form-kit/arkts-apis/arkts-form-formprovider-openformmanager-f.md)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 

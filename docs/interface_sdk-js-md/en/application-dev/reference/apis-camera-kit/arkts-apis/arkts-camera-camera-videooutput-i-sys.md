@@ -225,34 +225,6 @@ Confirm if auto deferred video enhancement is supported in the specific device.
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Not System Application. |
 | [7400201](../errorcode-camera.md#7400201-camera-service-error) | Camera service fatal error. |
 
-## isAutoVideoFrameRateSupported
-
-```TypeScript
-isAutoVideoFrameRateSupported(): boolean
-```
-
-Determine whether auto frame rate is supported.
-
-**Since:** 18
-
-<!--Device-VideoOutput-isAutoVideoFrameRateSupported(): boolean--><!--Device-VideoOutput-isAutoVideoFrameRateSupported(): boolean-End-->
-
-**System capability:** SystemCapability.Multimedia.Camera.Core
-
-**System API:** This is a system API.
-
-**Return value:**
-
-| Type | Description |
-| --- | --- |
-| boolean | Is auto frame rate supported. |
-
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Not System Application. |
-
 ## isRotationSupported
 
 ```TypeScript

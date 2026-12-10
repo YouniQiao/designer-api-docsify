@@ -20,6 +20,10 @@ Build function of AddFormMenuItem.
 
 **Since:** 12
 
+**Deprecated since:** 26.1.0
+
+**Substitutes:** [openFormManager](../../apis-form-kit/arkts-apis/arkts-form-formprovider-openformmanager-f.md)
+
 **Decorator:** @Builder
 
 **Atomic service API:** This API can be used in atomic services since API version 12.

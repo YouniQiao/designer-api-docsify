@@ -45,6 +45,7 @@ import { http } from '@kit.NetworkKit';
 | [HttpRequestOptions](arkts-network-http-httprequestoptions-i.md) | 发起HTTP请求时，可选配置信息。 |
 | [HttpResponse](arkts-network-http-httpresponse-i.md) | request方法回调函数的返回值类型。 |
 | [HttpResponseCache](arkts-network-http-httpresponsecache-i.md) | 存储HTTP访问请求响应的对象。在调用HttpResponseCache的方法前，需要先通过[createHttpResponseCache()](arkts-network-http-createhttpresponsecache-f.md)创建一个任务。 |
+| [HttpResponseMetadata](arkts-network-http-httpresponsemetadata-i.md) | HTTP响应元数据，包含响应状态码和响应头，不包含响应体。 |
 | [MultiFormData](arkts-network-http-multiformdata-i.md) | 多部分表单数据的类型。 |
 | [PerformanceTiming](arkts-network-http-performancetiming-i.md) | 性能打点(单位：ms)。 |
 | [ServerAuthentication](arkts-network-http-serverauthentication-i.md) | HTTP服务器身份验证。 |

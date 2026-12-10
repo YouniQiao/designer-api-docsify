@@ -60,7 +60,7 @@ enum CryptoMac_ParamType
 
 | 枚举项 | 描述 |
 | -- | -- |
-| CRYPTO_MAC_DIGEST_NAME_STR = 0 | HMAC的消息摘要算法名称，通过[OH_CryptoMac_SetParam](capi-crypto-mac-h.md#oh_cryptomac_setparam)设置。 取值："SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"、"SM3"、"MD5"。 从API version 26.0.0开始支持"SHA3-256"、"SHA3-384"、"SHA3-512"。<br>**起始版本：** 20<br><!--Device-CRYPTO_MAC_DIGEST_NAME_STR = 0--><!--Device-CRYPTO_MAC_DIGEST_NAME_STR = 0-End--> |
+| CRYPTO_MAC_DIGEST_NAME_STR = 0 | HMAC的消息摘要算法名称，通过[OH_CryptoMac_SetParam](capi-crypto-mac-h.md#oh_cryptomac_setparam)设置。 取值："SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"、"SM3"、"MD5"。 从API版本26.0.0开始支持"SHA3-256"、"SHA3-384"、"SHA3-512"。<br>**起始版本：** 20<br><!--Device-CRYPTO_MAC_DIGEST_NAME_STR = 0--><!--Device-CRYPTO_MAC_DIGEST_NAME_STR = 0-End--> |
 | CRYPTO_MAC_CIPHER_NAME_STR = 1 | CMAC的对称加密算法名称，通过[OH_CryptoMac_SetParam](capi-crypto-mac-h.md#oh_cryptomac_setparam)设置。 取值："AES128"、"AES256"。<br>**起始版本：** 20<br><!--Device-CRYPTO_MAC_CIPHER_NAME_STR = 1--><!--Device-CRYPTO_MAC_CIPHER_NAME_STR = 1-End--> |
 
 
@@ -88,7 +88,7 @@ OH_Crypto_ErrCode OH_CryptoMac_Create(const char *algoName, OH_CryptoMac **ctx)
 
 | 参数项 | 描述 |
 | -- | -- |
-| const char \*algoName | [in] MAC算法名称，不能为NULL。支持“HMAC”和“CMAC”。 |
+| const char \*algoName | [in] MAC算法名称，不能为NULL。支持"HMAC"和"CMAC"。 |
 | [OH_CryptoMac](capi-cryptomacapi-oh-cryptomac.md) \*\*ctx | [out] 指向MAC上下文指针的指针。ctx不能为NULL，*ctx必须为NULL。 |
 
 **返回值：**
@@ -99,7 +99,7 @@ OH_Crypto_ErrCode OH_CryptoMac_Create(const char *algoName, OH_CryptoMac **ctx)
 
 **参考：**
 
-[OH_CryptoMac_SetParam](capi-crypto-mac-h.md#oh_cryptomac_setparam) 设置MAC上下文的指定参数。
+[OH_CryptoMac_SetParam](capi-crypto-mac-h.md#oh_cryptomac_setparam)
 
 
 ### OH_CryptoMac_SetParam()
@@ -134,7 +134,7 @@ OH_Crypto_ErrCode OH_CryptoMac_SetParam(OH_CryptoMac *ctx, CryptoMac_ParamType t
 
 **参考：**
 
-[OH_CryptoMac_Init](capi-crypto-mac-h.md#oh_cryptomac_init) 使用对称密钥初始化MAC上下文。
+[OH_CryptoMac_Init](capi-crypto-mac-h.md#oh_cryptomac_init)
 
 
 ### OH_CryptoMac_Init()
@@ -168,7 +168,7 @@ OH_Crypto_ErrCode OH_CryptoMac_Init(OH_CryptoMac *ctx, const OH_CryptoSymKey *ke
 
 **参考：**
 
-[OH_CryptoMac_Update](capi-crypto-mac-h.md#oh_cryptomac_update) 更新MAC数据。
+[OH_CryptoMac_Update](capi-crypto-mac-h.md#oh_cryptomac_update)
 
 
 ### OH_CryptoMac_Update()
@@ -202,7 +202,7 @@ OH_Crypto_ErrCode OH_CryptoMac_Update(OH_CryptoMac *ctx, const Crypto_DataBlob *
 
 **参考：**
 
-[OH_CryptoMac_Final](capi-crypto-mac-h.md#oh_cryptomac_final) 结束MAC操作。
+[OH_CryptoMac_Final](capi-crypto-mac-h.md#oh_cryptomac_final)
 
 
 ### OH_CryptoMac_Final()
@@ -257,7 +257,7 @@ OH_Crypto_ErrCode OH_CryptoMac_GetLength(OH_CryptoMac *ctx, uint32_t *length)
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_CryptoMac](capi-cryptomacapi-oh-cryptomac.md) \*ctx | [in] MAC上下文。不能为NULL。 |
-| uint32_t \*length | [out] MAC结果的字节长度。不能为NULL。由调用者分配内存。 |
+| uint32_t \*length | [out] 指向uint32_t变量的指针，用于接收MAC结果的字节长度。不能为NULL。 |
 
 **返回值：**
 

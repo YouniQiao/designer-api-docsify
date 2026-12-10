@@ -2,7 +2,7 @@
 
 ## Overview
 
-Describes the random number generation interfaces provided by OpenHarmony for applications.
+Describes the APIs provided by OpenHarmony for random number generation.
 
 **System capability**: SystemCapability.Security.CryptoFramework
 
@@ -12,4 +12,4 @@ Describes the random number generation interfaces provided by OpenHarmony for ap
 
 | Name | Description |
 | -- | -- |
-| [crypto_rand.h](capi-crypto-rand-h.md) | Defines the random number generator interfaces. |
+| [crypto_rand.h](capi-crypto-rand-h.md) | Defines APIs for a random number generator. |

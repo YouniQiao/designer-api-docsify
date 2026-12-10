@@ -2,7 +2,7 @@
 
 ## Overview
 
-Describes the asymmetric key interfaces provided by OpenHarmony for applications.
+Describes the APIs provided by OpenHarmony for managing asymmetric keys.
 
 **System capability**: SystemCapability.Security.CryptoFramework
 
@@ -12,4 +12,4 @@ Describes the asymmetric key interfaces provided by OpenHarmony for applications
 
 | Name | Description |
 | -- | -- |
-| [crypto_asym_key.h](capi-crypto-asym-key-h.md) | Defines the asymmetric key interfaces. |
+| [crypto_asym_key.h](capi-crypto-asym-key-h.md) | Defines APIs for asymmetric key operations. |

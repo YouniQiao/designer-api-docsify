@@ -6,7 +6,7 @@ typedef struct OH_CryptoSymCipherParams OH_CryptoSymCipherParams
 
 ## Overview
 
-Symmetric cipher parameters structure, representing symmetric cipher parameters.
+Defines a symmetric cipher parameter struct, indicating the symmetric cipher parameters.
 
 <!--Device-typedef struct OH_CryptoSymCipherParams OH_CryptoSymCipherParams--><!--Device-typedef struct OH_CryptoSymCipherParams OH_CryptoSymCipherParams-End-->
 

@@ -1,6 +1,11 @@
 # @ohos.arkui.uiExtension
 
-The **uiExtension** module provides APIs for the [EmbeddedUIExtensionAbility](../../../application-models/embeddeduiextensionability.md) (or [UIExtensionAbility](../../apis-ability-kit/arkts-apis/arkts-ability-app-ability-uiextensionability-uiextensionability-c.md)) to obtain the host application window information or the information about the corresponding [EmbeddedComponent](../arkts-components/arkts-arkui-embeddedcomponent-comp.md)<!--Del--> (or [UIExtensionComponent](../arkts-components/arkts-arkui-uiextensioncomponent-comp-sys.md))<!--DelEnd--> component.
+The **uiExtension** module provides APIs for the [EmbeddedUIExtensionAbility](../../../application-models/embeddeduiextensionability.md)(or [UIExtensionAbility](../../apis-ability-kit/arkts-apis/arkts-ability-app-ability-uiextensionability-uiextensionability-c.md)) to obtain the host application window information or the information about the corresponding [EmbeddedComponent](../arkts-components/arkts-arkui-embeddedcomponent-comp.md)<!--Del--> (or UIExtensionComponent)<!--DelEnd--> component.
+
+> **NOTE:** 
+> 
+> The initial APIs of this module are supported since API version 12. Updates will be marked with a superscript to
+> indicate their earliest API version.
 
 **Since:** 12
 

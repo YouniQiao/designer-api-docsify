@@ -91,7 +91,7 @@ properly deployed and accessible.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -180,7 +180,7 @@ properly deployed and accessible.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -266,7 +266,7 @@ abnormal status.
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter verification failed. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -368,7 +368,7 @@ abnormal status.
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter verification failed. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -471,7 +471,7 @@ message will be returned, indicating that the current version is the latest vers
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter verification failed. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -582,7 +582,7 @@ message will be returned, indicating that the current version is the latest vers
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter verification failed. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -677,7 +677,7 @@ then call this method to obtain the detailed description for display.
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter verification failed. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -768,7 +768,7 @@ then call this method to obtain the detailed description for display.
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter verification failed. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -841,7 +841,7 @@ This method reads the current version information from the local system files an
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -915,7 +915,7 @@ This method reads the current version information from the local system files an
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -998,7 +998,7 @@ information.
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter verification failed. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -1096,7 +1096,7 @@ information.
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter verification failed. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -1201,7 +1201,7 @@ only when **isExistNewVersion** is **true**.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -1295,7 +1295,7 @@ only when **isExistNewVersion** is **true**.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -1383,7 +1383,7 @@ determine the follow-up procedure.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -1474,7 +1474,7 @@ determine the follow-up procedure.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -1543,7 +1543,7 @@ This method queries the upgrade policy configuration from the system upgrade ser
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -1613,7 +1613,7 @@ This method queries the upgrade policy configuration from the system upgrade ser
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -1854,7 +1854,7 @@ resume the download and complete the installation first.
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter verification failed. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -1955,7 +1955,7 @@ resume the download and complete the installation first.
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter verification failed. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -2046,7 +2046,7 @@ The process is as follows: Read the progress status saved when the download is p
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter verification failed. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -2140,7 +2140,7 @@ The process is as follows: Read the progress status saved when the download is p
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter verification failed. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -2221,7 +2221,7 @@ The process is as follows: Verify the validity of the policy parameters. Write t
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -2304,7 +2304,7 @@ The process is as follows: Verify the validity of the policy parameters. Write t
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -2391,7 +2391,7 @@ The process is as follows: Check the current task status, and only download or i
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -2474,7 +2474,7 @@ The process is as follows: Check the current task status, and only download or i
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -2563,7 +2563,7 @@ If the **upgrade** method fails (the status is **UPGRADE_FAIL**), you must call 
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter verification failed. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -2669,7 +2669,7 @@ If the **upgrade** method fails (the status is **UPGRADE_FAIL**), you must call 
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter verification failed. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**

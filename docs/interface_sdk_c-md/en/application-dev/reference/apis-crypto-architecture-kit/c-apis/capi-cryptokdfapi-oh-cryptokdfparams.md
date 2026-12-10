@@ -6,7 +6,7 @@ typedef struct OH_CryptoKdfParams OH_CryptoKdfParams
 
 ## Overview
 
-KDF parameters structure, representing KDF parameters.
+Defines a KDF parameter struct, which indicates the KDF parameters.
 
 <!--Device-typedef struct OH_CryptoKdfParams OH_CryptoKdfParams--><!--Device-typedef struct OH_CryptoKdfParams OH_CryptoKdfParams-End-->
 

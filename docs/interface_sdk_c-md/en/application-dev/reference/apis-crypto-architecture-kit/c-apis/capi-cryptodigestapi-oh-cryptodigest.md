@@ -6,7 +6,7 @@ typedef struct OH_CryptoDigest OH_CryptoDigest
 
 ## Overview
 
-Digest structure, representing a digest context.
+Defines a struct, which indicates the digest context.
 
 <!--Device-typedef struct OH_CryptoDigest OH_CryptoDigest--><!--Device-typedef struct OH_CryptoDigest OH_CryptoDigest-End-->
 

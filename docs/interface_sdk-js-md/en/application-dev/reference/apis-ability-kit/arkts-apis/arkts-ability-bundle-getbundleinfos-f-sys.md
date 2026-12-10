@@ -14,6 +14,8 @@ function getBundleInfos(bundleFlag: BundleFlag, userId: number, callback: AsyncC
 
 Obtains all BundleInfo for a specified user in the system. This API uses an asynchronous callback to return the result.
 
+To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
+
 **Since:** 7
 
 **Deprecated since:** 8
@@ -113,6 +115,8 @@ function getBundleInfos(bundleFlag: BundleFlag, userId?: number): Promise<Array<
 ```
 
 Obtains all BundleInfo for a specified user. This API uses a promise to return the result.
+
+To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
 
 **Since:** 7
 

@@ -6,7 +6,7 @@ typedef struct OH_CryptoEccSignatureSpec OH_CryptoEccSignatureSpec
 
 ## Overview
 
-ECC signature specification structure, representing an ECC signature specification.
+Defines a struct for ECC signing specifications.
 
 <!--Device-typedef struct OH_CryptoEccSignatureSpec OH_CryptoEccSignatureSpec--><!--Device-typedef struct OH_CryptoEccSignatureSpec OH_CryptoEccSignatureSpec-End-->
 

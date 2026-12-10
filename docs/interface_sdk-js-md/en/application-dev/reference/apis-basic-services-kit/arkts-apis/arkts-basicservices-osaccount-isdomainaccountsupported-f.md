@@ -32,7 +32,7 @@ Checks whether this domain account is supported. This API uses a promise to retu
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 
 **Examples**
 

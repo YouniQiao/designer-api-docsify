@@ -2,7 +2,7 @@
 
 ## Overview
 
-Describes the message authentication code (MAC) interfaces provided by OpenHarmony for applications.
+Describes the message authentication code (MAC) APIs provided by OpenHarmony.
 
 **System capability**: SystemCapability.Security.CryptoFramework
 
@@ -12,4 +12,4 @@ Describes the message authentication code (MAC) interfaces provided by OpenHarmo
 
 | Name | Description |
 | -- | -- |
-| [crypto_mac.h](capi-crypto-mac-h.md) | Defines the message authentication code interfaces. |
+| [crypto_mac.h](capi-crypto-mac-h.md) | Defines the message authentication code (MAC) APIs. |

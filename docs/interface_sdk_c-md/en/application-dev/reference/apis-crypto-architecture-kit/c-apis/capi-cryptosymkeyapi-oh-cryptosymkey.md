@@ -6,7 +6,7 @@ typedef struct OH_CryptoSymKey OH_CryptoSymKey
 
 ## Overview
 
-Symmetric key structure, representing a symmetric key.
+Defines a symmetric key struct.
 
 <!--Device-typedef struct OH_CryptoSymKey OH_CryptoSymKey--><!--Device-typedef struct OH_CryptoSymKey OH_CryptoSymKey-End-->
 

@@ -26,7 +26,7 @@ Executes a task periodically. In this execution mode, you can set the task prior
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| period | number | Yes | Execution period, in ms. The value must be greater than or equal to 0. The value should be an integer. <br>Unit:milliseconds. |
+| period | number | Yes | Execution period, in ms. The value should be a non-negative integer. If decimals are passed in, they will be truncated toward zero. <br>Unit:milliseconds. The value range is [0, 2147483647]. If the value exceeds the int32 range, it overflows and wraps around. If the value is negative after truncation or wraparound, an error is reported; if the wrapped value is non-negative, the wrapped value is used for execution. |
 | task | [Task](arkts-arkts-taskpool-task-c.md) | Yes | Task to be executed. |
 | priority | [Priority](arkts-arkts-taskpool-priority-e.md) | No | Priority of the task. The default value is **taskpool.Priority.MEDIUM**. |
 
@@ -102,7 +102,7 @@ Executes a generic task periodically, without verifying the parameter type and r
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| period | number | Yes | Execution period, in ms. The value must be greater than or equal to 0. The value should be an integer. <br>Unit:milliseconds. |
+| period | number | Yes | Execution period, in ms. The value should be a non-negative integer. If decimals are passed in, they will be truncated toward zero. <br>Unit:milliseconds. The value range is [0, 2147483647]. If the value exceeds the int32 range, it overflows and wraps around. If the value is negative after truncation or wraparound, an error is reported; if the wrapped value is non-negative, the wrapped value is used for execution. |
 | task | [GenericsTask](arkts-arkts-taskpool-genericstask-c.md)&lt;A, R&gt; | Yes | Generic task to be executed periodically. |
 | priority | [Priority](arkts-arkts-taskpool-priority-e.md) | No | Priority of the task. The default value is **taskpool.Priority.MEDIUM**. |
 

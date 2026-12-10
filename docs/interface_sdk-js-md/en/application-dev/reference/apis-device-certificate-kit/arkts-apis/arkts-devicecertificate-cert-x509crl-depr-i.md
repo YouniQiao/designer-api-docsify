@@ -6,11 +6,6 @@ interface X509Crl
 
 Provides APIs for X.509 CRL operations.
 
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use [X509CRL()](arkts-devicecertificate-cert-x509crl-i.md)
-> instead.
-
 **Since:** 9
 
 **Deprecated since:** 11
@@ -34,11 +29,6 @@ getEncoded(callback: AsyncCallback<EncodingBlob>): void
 ```
 
 Obtains the serialized X.509 CRL data. This API uses an asynchronous callback to return the result.
-
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRL.getEncoded()](arkts-devicecertificate-cert-x509crl-i.md#getencoded-1) instead.
 
 **Since:** 9
 
@@ -163,11 +153,6 @@ getEncoded(): Promise<EncodingBlob>
 
 Obtains the serialized X.509 CRL data. This API uses a promise to return the result.
 
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRL.getEncoded()](arkts-devicecertificate-cert-x509crl-i.md#getencoded) instead.
-
 **Since:** 9
 
 **Deprecated since:** 11
@@ -284,11 +269,6 @@ getIssuerName(): DataBlob
 ```
 
 Obtains the issuer of the X.509 CRL.
-
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRL.getIssuerName()](arkts-devicecertificate-cert-x509crl-i.md#getissuername) instead.
 
 **Since:** 9
 
@@ -414,11 +394,6 @@ getLastUpdate(): string
 
 Obtains the last update date of this X.509 CRL.
 
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRL.getLastUpdate()](arkts-devicecertificate-cert-x509crl-i.md#getlastupdate) instead.
-
 **Since:** 9
 
 **Deprecated since:** 11
@@ -542,11 +517,6 @@ getNextUpdate(): string
 ```
 
 Obtains the next update date of this CRL.
-
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRL.getNextUpdate()](arkts-devicecertificate-cert-x509crl-i.md#getnextupdate) instead.
 
 **Since:** 9
 
@@ -672,11 +642,6 @@ getRevokedCert(serialNumber: number): X509CrlEntry
 
 Obtains the revoked certificate entry from the X.509 CRL based on the specified serial number of the certificate.
 
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRL.getRevokedCert()](arkts-devicecertificate-cert-x509crl-i.md#getrevokedcert) instead.
-
 **Since:** 9
 
 **Deprecated since:** 11
@@ -762,12 +727,6 @@ getRevokedCerts(callback: AsyncCallback<Array<X509CrlEntry>>): void
 
 Obtains all the revoked certificate entries from the X.509 CRL. This API uses an asynchronous callback to return the result.
 
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRL.getRevokedCerts()](arkts-devicecertificate-cert-x509crl-i.md#getrevokedcerts-1)
-> instead.
-
 **Since:** 9
 
 **Deprecated since:** 11
@@ -846,11 +805,6 @@ getRevokedCerts(): Promise<Array<X509CrlEntry>>
 
 Obtains all the revoked certificate entries from the X.509 CRL. This API uses a promise to return the result.
 
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRL.getRevokedCerts()](arkts-devicecertificate-cert-x509crl-i.md#getrevokedcerts) instead.
-
 **Since:** 9
 
 **Deprecated since:** 11
@@ -925,11 +879,6 @@ getRevokedCertWithCert(cert: X509Cert): X509CrlEntry
 ```
 
 Obtains the revoked certificate entry from the X.509 CRL based on the specified certificate.
-
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRL.getRevokedCertWithCert()](arkts-devicecertificate-cert-x509crl-i.md#getrevokedcertwithcert) instead.
 
 **Since:** 9
 
@@ -1051,11 +1000,6 @@ getSignature(): DataBlob
 ```
 
 Obtains the signature data of the X.509 CRL.
-
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRL.getSignature()](arkts-devicecertificate-cert-x509crl-i.md#getsignature) instead.
 
 **Since:** 9
 
@@ -1181,11 +1125,6 @@ getSignatureAlgName(): string
 
 Obtains the signature algorithm of the X.509 CRL.
 
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRL.getSignatureAlgName()](arkts-devicecertificate-cert-x509crl-i.md#getsignaturealgname) instead.
-
 **Since:** 9
 
 **Deprecated since:** 11
@@ -1310,11 +1249,6 @@ getSignatureAlgOid(): string
 
 Obtains the OID of the X.509 CRL signature algorithm. OIDs are allocated by the ISO.
 
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRL.getSignatureAlgOid()](arkts-devicecertificate-cert-x509crl-i.md#getsignaturealgoid) instead.
-
 **Since:** 9
 
 **Deprecated since:** 11
@@ -1438,11 +1372,6 @@ getSignatureAlgParams(): DataBlob
 ```
 
 Obtains the parameters of the X.509 CRL signature algorithm.
-
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRL.getSignatureAlgParams()](arkts-devicecertificate-cert-x509crl-i.md#getsignaturealgparams) instead.
 
 **Since:** 9
 
@@ -1569,11 +1498,6 @@ getTbsInfo(): DataBlob
 
 Obtains the DER-encoded CRL information, that is, **tbsCertList** from this CRL.
 
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRL.getTBSInfo()](arkts-devicecertificate-cert-x509crl-i.md#gettbsinfo) instead.
-
 **Since:** 9
 
 **Deprecated since:** 11
@@ -1652,11 +1576,6 @@ getType(): string
 ```
 
 Obtains the CRL type.
-
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRL.getType()](arkts-devicecertificate-cert-x509crl-i.md#gettype) instead.
 
 **Since:** 9
 
@@ -1762,11 +1681,6 @@ getVersion(): number
 
 Obtains the version of the X.509 CRL.
 
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRL.getVersion()](arkts-devicecertificate-cert-x509crl-i.md#getversion) instead.
-
 **Since:** 9
 
 **Deprecated since:** 11
@@ -1870,11 +1784,6 @@ isRevoked(cert: X509Cert): boolean
 ```
 
 Checks whether an X.509 certificate is revoked.
-
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRL.isRevoked()](arkts-devicecertificate-cert-x509crl-i.md#isrevoked) instead.
 
 **Since:** 9
 
@@ -2049,12 +1958,6 @@ verify(key: cryptoFramework.PubKey, callback: AsyncCallback<void>): void
 ```
 
 Verifies the signature of the X.509 CRL. The RSA algorithm is supported. This API uses an asynchronous callback to return the result.
-
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRL.verify()](arkts-devicecertificate-cert-x509crl-i.md#verify-1)
-> instead.
 
 **Since:** 9
 
@@ -2335,11 +2238,6 @@ verify(key: cryptoFramework.PubKey): Promise<void>
 ```
 
 Verifies the signature of the X.509 CRL. The RSA algorithm is supported. This API uses a promise to return the result.
-
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRL.verify()](arkts-devicecertificate-cert-x509crl-i.md#verify-2) instead.
 
 **Since:** 9
 

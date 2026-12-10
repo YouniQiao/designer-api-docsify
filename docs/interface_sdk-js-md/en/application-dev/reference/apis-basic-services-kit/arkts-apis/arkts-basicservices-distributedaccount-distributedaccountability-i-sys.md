@@ -51,8 +51,8 @@ Obtains the distributed account information about an OS account. This API uses a
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 <!--Del-->
 **Examples**
@@ -117,8 +117,8 @@ Obtains the distributed account information about an OS account. This API uses a
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 <!--Del-->
 **Examples**
@@ -175,11 +175,11 @@ Sets the distributed account information about an OS account. This API uses an a
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid distributedInfo. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account identified by localId or by distributedInfo not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account identified by localId or by distributedInfo not found. |
 | [12300008](../errorcode-account.md#12300008-restricted-account) | Restricted OS account. |
-| 12300406 | The distributed account information has already been bound to a sub-profile of the target OS account.<br>**Applicable version:** 26.0.0 and later |
+| [12300406](../errorcode-account.md#12300406-distributed-account-bound-to-a-sub-identity-profile-of-the-target-os-account) | The distributed account information has already been bound to a sub-profile of the target OS account.<br>**Applicable version:** 26.0.0 and later |
 
 <!--Del-->
 **Examples**
@@ -244,11 +244,11 @@ Sets the distributed account information about an OS account. This API uses a pr
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid distributedInfo. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account identified by localId or by distributedInfo not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account identified by localId or by distributedInfo not found. |
 | [12300008](../errorcode-account.md#12300008-restricted-account) | Restricted OS account. |
-| 12300406 | The distributed account information has already been bound to a sub-profile of the target OS account.<br>**Applicable version:** 26.0.0 and later |
+| [12300406](../errorcode-account.md#12300406-distributed-account-bound-to-a-sub-identity-profile-of-the-target-os-account) | The distributed account information has already been bound to a sub-profile of the target OS account.<br>**Applicable version:** 26.0.0 and later |
 
 <!--Del-->
 **Examples**

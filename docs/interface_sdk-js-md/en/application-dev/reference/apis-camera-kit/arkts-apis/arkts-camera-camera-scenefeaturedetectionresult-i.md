@@ -1,4 +1,4 @@
-# SceneFeatureDetectionResult (System API)
+# SceneFeatureDetectionResult
 
 ```TypeScript
 interface SceneFeatureDetectionResult
@@ -6,13 +6,11 @@ interface SceneFeatureDetectionResult
 
 Describes the scene feature detection result.
 
-**Since:** 12
+**Since:** 26.1.0
 
 <!--Device-camera-interface SceneFeatureDetectionResult--><!--Device-camera-interface SceneFeatureDetectionResult-End-->
 
 **System capability:** SystemCapability.Multimedia.Camera.Core
-
-**System API:** This is a system API.
 
 ## Modules to Import
 
@@ -30,13 +28,13 @@ Whether the specified scene feature is detected. **true** if detected, **false**
 
 **Type:** boolean
 
-**Since:** 12
+**Since:** 26.1.0
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
 
 <!--Device-SceneFeatureDetectionResult-readonly detected: boolean--><!--Device-SceneFeatureDetectionResult-readonly detected: boolean-End-->
 
 **System capability:** SystemCapability.Multimedia.Camera.Core
-
-**System API:** This is a system API.
 
 ## featureType
 
@@ -46,12 +44,12 @@ readonly featureType: SceneFeatureType
 
 Scene feature type.
 
-**Type:** [SceneFeatureType](arkts-camera-camera-scenefeaturetype-e-sys.md)
+**Type:** [SceneFeatureType](arkts-camera-camera-scenefeaturetype-e.md)
 
-**Since:** 12
+**Since:** 26.1.0
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
 
 <!--Device-SceneFeatureDetectionResult-readonly featureType: SceneFeatureType--><!--Device-SceneFeatureDetectionResult-readonly featureType: SceneFeatureType-End-->
 
 **System capability:** SystemCapability.Multimedia.Camera.Core
-
-**System API:** This is a system API.

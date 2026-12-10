@@ -51,18 +51,18 @@ Authenticates a domain account.
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid domainAccountInfo or credential. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Domain account does not exist. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Domain account does not exist. |
 | [12300013](../errorcode-account.md#12300013-network-exception) | Network exception. |
 | [12300101](../errorcode-account.md#12300101-incorrect-credential) | Authentication failed. |
-| [12300109](../errorcode-account.md#12300109-authentication-credential-enrollment-or-update-canceled) | The authentication, enrollment, or update operation is canceled. |
+| [12300109](../errorcode-account.md#12300109-authentication-enrollment-or-update-operation-canceled) | The authentication, enrollment, or update operation is canceled. |
 | [12300110](../errorcode-account.md#12300110-authentication-locked) | The authentication is locked. |
-| [12300111](../errorcode-account.md#12300111-authentication-timed-out) | The authentication time out. |
-| [12300112](../errorcode-account.md#12300112-authentication-service-does-not-respond) | The authentication service is busy. |
-| [12300113](../errorcode-account.md#12300113-authentication-service-not-found) | The account authentication service does not exist. |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | The account authentication service works abnormally. |
-| 12300211 | Server unreachable. |
+| [12300111](../errorcode-account.md#12300111-authentication-timeout) | The authentication time out. |
+| [12300112](../errorcode-account.md#12300112-authentication-service-busy) | The authentication service is busy. |
+| [12300113](../errorcode-account.md#12300113-authentication-service-does-not-exist) | The account authentication service does not exist. |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | The account authentication service works abnormally. |
+| [12300211](../errorcode-account.md#12300211-server-unreachable) | Server unreachable. |
 
 <!--Del-->
 **Examples**
@@ -128,18 +128,18 @@ Authenticates a specified domain account. You can specify authentication options
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid domainAccountInfo or credential. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Domain account does not exist. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Domain account does not exist. |
 | [12300013](../errorcode-account.md#12300013-network-exception) | Network exception. |
 | [12300101](../errorcode-account.md#12300101-incorrect-credential) | Authentication failed. |
-| [12300109](../errorcode-account.md#12300109-authentication-credential-enrollment-or-update-canceled) | The authentication, enrollment, or update operation is canceled. |
+| [12300109](../errorcode-account.md#12300109-authentication-enrollment-or-update-operation-canceled) | The authentication, enrollment, or update operation is canceled. |
 | [12300110](../errorcode-account.md#12300110-authentication-locked) | The authentication is locked. |
-| [12300111](../errorcode-account.md#12300111-authentication-timed-out) | The authentication time out. |
-| [12300112](../errorcode-account.md#12300112-authentication-service-does-not-respond) | The authentication service is busy. |
-| [12300113](../errorcode-account.md#12300113-authentication-service-not-found) | The account authentication service does not exist. |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | The account authentication service works abnormally. |
-| 12300211 | Server unreachable. |
+| [12300111](../errorcode-account.md#12300111-authentication-timeout) | The authentication time out. |
+| [12300112](../errorcode-account.md#12300112-authentication-service-busy) | The authentication service is busy. |
+| [12300113](../errorcode-account.md#12300113-authentication-service-does-not-exist) | The account authentication service does not exist. |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | The account authentication service works abnormally. |
+| [12300211](../errorcode-account.md#12300211-server-unreachable) | Server unreachable. |
 
 <!--Del-->
 **Examples**
@@ -207,17 +207,17 @@ Authenticates a domain account in a pop-up window.
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API.<br>**Applicable version:** 10 |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | No domain account is bound. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | No domain account is bound. |
 | [12300013](../errorcode-account.md#12300013-network-exception) | Network exception. |
 | [12300101](../errorcode-account.md#12300101-incorrect-credential) | Authentication failed. |
-| [12300109](../errorcode-account.md#12300109-authentication-credential-enrollment-or-update-canceled) | The authentication, enrollment, or update operation is canceled. |
+| [12300109](../errorcode-account.md#12300109-authentication-enrollment-or-update-operation-canceled) | The authentication, enrollment, or update operation is canceled. |
 | [12300110](../errorcode-account.md#12300110-authentication-locked) | The authentication is locked. |
-| [12300111](../errorcode-account.md#12300111-authentication-timed-out) | The authentication time out. |
-| [12300112](../errorcode-account.md#12300112-authentication-service-does-not-respond) | The authentication service is busy. |
-| [12300113](../errorcode-account.md#12300113-authentication-service-not-found) | The account authentication service does not exist. |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | The account authentication service works abnormally. |
-| 12300211 | Server unreachable.<br>**Applicable version:** 11 and later |
+| [12300111](../errorcode-account.md#12300111-authentication-timeout) | The authentication time out. |
+| [12300112](../errorcode-account.md#12300112-authentication-service-busy) | The authentication service is busy. |
+| [12300113](../errorcode-account.md#12300113-authentication-service-does-not-exist) | The account authentication service does not exist. |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | The account authentication service works abnormally. |
+| [12300211](../errorcode-account.md#12300211-server-unreachable) | Server unreachable.<br>**Applicable version:** 11 and later |
 
 <!--Del-->
 **Examples**
@@ -274,18 +274,18 @@ Authenticates a domain account in a pop-up window.
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API.<br>**Applicable version:** 10 |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid localId. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | No domain account is bound. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | No domain account is bound. |
 | [12300013](../errorcode-account.md#12300013-network-exception) | Network exception. |
 | [12300101](../errorcode-account.md#12300101-incorrect-credential) | Authentication failed. |
-| [12300109](../errorcode-account.md#12300109-authentication-credential-enrollment-or-update-canceled) | The authentication, enrollment, or update operation is canceled. |
+| [12300109](../errorcode-account.md#12300109-authentication-enrollment-or-update-operation-canceled) | The authentication, enrollment, or update operation is canceled. |
 | [12300110](../errorcode-account.md#12300110-authentication-locked) | The authentication is locked. |
-| [12300111](../errorcode-account.md#12300111-authentication-timed-out) | The authentication time out. |
-| [12300112](../errorcode-account.md#12300112-authentication-service-does-not-respond) | The authentication service is busy. |
-| [12300113](../errorcode-account.md#12300113-authentication-service-not-found) | The account authentication service does not exist. |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | The account authentication service works abnormally. |
-| 12300211 | Server unreachable.<br>**Applicable version:** 11 and later |
+| [12300111](../errorcode-account.md#12300111-authentication-timeout) | The authentication time out. |
+| [12300112](../errorcode-account.md#12300112-authentication-service-busy) | The authentication service is busy. |
+| [12300113](../errorcode-account.md#12300113-authentication-service-does-not-exist) | The account authentication service does not exist. |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | The account authentication service works abnormally. |
+| [12300211](../errorcode-account.md#12300211-server-unreachable) | Server unreachable.<br>**Applicable version:** 11 and later |
 
 <!--Del-->
 **Examples**
@@ -337,14 +337,14 @@ Obtains the business access token of a domain account. This API uses an asynchro
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid business parameters. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Domain account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Domain account not found. |
 | [12300013](../errorcode-account.md#12300013-network-exception) | Network exception. |
 | [12300014](../errorcode-account.md#12300014-domain-account-not-authenticated) | The domain account is not authenticated. |
-| [12300111](../errorcode-account.md#12300111-authentication-timed-out) | The operation time out. |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | The authentication service works abnormally. |
-| 12300211 | Server unreachable. |
+| [12300111](../errorcode-account.md#12300111-authentication-timeout) | The operation time out. |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | The authentication service works abnormally. |
+| [12300211](../errorcode-account.md#12300211-server-unreachable) | Server unreachable. |
 
 <!--Del-->
 **Examples**
@@ -407,14 +407,14 @@ Obtains the business access token of a domain account. This API uses a promise t
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid business parameters. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Domain account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Domain account not found. |
 | [12300013](../errorcode-account.md#12300013-network-exception) | Network exception. |
 | [12300014](../errorcode-account.md#12300014-domain-account-not-authenticated) | The domain account is not authenticated. |
-| [12300111](../errorcode-account.md#12300111-authentication-timed-out) | The operation time out. |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | The authentication service works abnormally. |
-| 12300211 | Server unreachable. |
+| [12300111](../errorcode-account.md#12300111-authentication-timeout) | The operation time out. |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | The authentication service works abnormally. |
+| [12300211](../errorcode-account.md#12300211-server-unreachable) | Server unreachable. |
 
 <!--Del-->
 **Examples**
@@ -473,13 +473,13 @@ Obtains information about a specified domain account. This API uses an asynchron
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 | [12300013](../errorcode-account.md#12300013-network-exception) | Network exception. |
 | [12300014](../errorcode-account.md#12300014-domain-account-not-authenticated) | Not authenticated. |
-| [12300111](../errorcode-account.md#12300111-authentication-timed-out) | The operation time out. |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | The authentication service works abnormally. |
-| 12300211 | Server unreachable. |
+| [12300111](../errorcode-account.md#12300111-authentication-timeout) | The operation time out. |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | The authentication service works abnormally. |
+| [12300211](../errorcode-account.md#12300211-server-unreachable) | Server unreachable. |
 
 <!--Del-->
 **Examples**
@@ -545,13 +545,13 @@ Obtains information about a specified domain account. This API uses a promise to
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 | [12300013](../errorcode-account.md#12300013-network-exception) | Network exception. |
 | [12300014](../errorcode-account.md#12300014-domain-account-not-authenticated) | Not authenticated. |
-| [12300111](../errorcode-account.md#12300111-authentication-timed-out) | The operation time out. |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | The authentication service works abnormally. |
-| 12300211 | Server unreachable. |
+| [12300111](../errorcode-account.md#12300111-authentication-timeout) | The operation time out. |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | The authentication service works abnormally. |
+| [12300211](../errorcode-account.md#12300211-server-unreachable) | Server unreachable. |
 
 <!--Del-->
 **Examples**
@@ -610,13 +610,13 @@ Checks whether a domain account exists. This API uses an asynchronous callback t
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid domainAccountInfo. |
 | [12300013](../errorcode-account.md#12300013-network-exception) | Network exception. |
 | [12300014](../errorcode-account.md#12300014-domain-account-not-authenticated) | Not authenticated. |
-| [12300111](../errorcode-account.md#12300111-authentication-timed-out) | The operation time out. |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | The authentication service works abnormally. |
-| 12300211 | Server unreachable. |
+| [12300111](../errorcode-account.md#12300111-authentication-timeout) | The operation time out. |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | The authentication service works abnormally. |
+| [12300211](../errorcode-account.md#12300211-server-unreachable) | Server unreachable. |
 
 <!--Del-->
 **Examples**
@@ -681,13 +681,13 @@ Checks whether a domain account exists. This API uses a promise to return the re
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid domainAccountInfo. |
 | [12300013](../errorcode-account.md#12300013-network-exception) | Network exception. |
 | [12300014](../errorcode-account.md#12300014-domain-account-not-authenticated) | Not authenticated. |
-| [12300111](../errorcode-account.md#12300111-authentication-timed-out) | The operation time out. |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | The authentication service works abnormally. |
-| 12300211 | Server unreachable. |
+| [12300111](../errorcode-account.md#12300111-authentication-timeout) | The operation time out. |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | The authentication service works abnormally. |
+| [12300211](../errorcode-account.md#12300211-server-unreachable) | Server unreachable. |
 
 <!--Del-->
 **Examples**
@@ -750,8 +750,8 @@ Checks whether the authentication of a domain account has expired. This API uses
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Domain account not found. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Domain account not found. |
 
 <!--Del-->
 **Examples**
@@ -806,7 +806,7 @@ Registers a domain plug-in.
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability;         3. A dependent service feature is not supported.<br>**Applicable version:** 18 and later |
-| 12300201 | The domain plugin has been registered. |
+| [12300201](../errorcode-account.md#12300201-domain-plugin-registered) | The domain plugin has been registered. |
 
 <!--Del-->
 **Examples**
@@ -922,9 +922,9 @@ Updates the token of a domain account. An empty token means an invalid token. Th
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid token. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 <!--Del-->
 **Examples**
@@ -991,9 +991,9 @@ Updates the token of a domain account. An empty token means an invalid token. Th
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid token. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 <!--Del-->
 **Examples**

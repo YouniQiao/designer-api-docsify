@@ -59,8 +59,8 @@ Returns the startup result to the caller of [startAbilityForResult](#startabilit
 | [16000009](../errorcode-ability.md#16000009-ability-start-or-stop-failure-in-wukong-mode) | An ability cannot be started or stopped in Wukong mode. |
 | [16000011](../errorcode-ability.md#16000011-context-does-not-exist) | The context does not exist. |
 | [16000050](../errorcode-ability.md#16000050-internal-error) | Internal error. Possible causes: 1.Connect to system service failed; 2.System service failed to communicate with dependency module. |
-| [16000074](../errorcode-ability.md#16000074-caller-corresponding-to-requestcode-does-not-exist-when-the-result-is-returned) | The caller does not exist. |
-| [16000075](../errorcode-ability.md#16000075-caller-cannot-be-started-when-the-result-is-returned) | BackToCaller is not supported. |
+| [16000074](../errorcode-ability.md#16000074-caller-corresponding-to-requestcode-does-not-exist-when-the-result-is-returned) | The caller application does not exist. |
+| [16000075](../errorcode-ability.md#16000075-caller-cannot-be-started-when-the-result-is-returned) | Current application does not support back to caller application. |
 
 ## connectAppServiceExtensionAbility
 
@@ -4164,8 +4164,8 @@ Returns the startup result to the caller of [startAbilityForResult](#startabilit
 | [16000009](../errorcode-ability.md#16000009-ability-start-or-stop-failure-in-wukong-mode) | An ability cannot be started or stopped in Wukong mode. |
 | [16000011](../errorcode-ability.md#16000011-context-does-not-exist) | The context does not exist. |
 | [16000050](../errorcode-ability.md#16000050-internal-error) | Internal error. |
-| [16000074](../errorcode-ability.md#16000074-caller-corresponding-to-requestcode-does-not-exist-when-the-result-is-returned) | The caller does not exist. |
-| [16000075](../errorcode-ability.md#16000075-caller-cannot-be-started-when-the-result-is-returned) | BackToCaller is not supported. |
+| [16000074](../errorcode-ability.md#16000074-caller-corresponding-to-requestcode-does-not-exist-when-the-result-is-returned) | The caller application does not exist. |
+| [16000075](../errorcode-ability.md#16000075-caller-cannot-be-started-when-the-result-is-returned) | Current application does not support back to caller application. |
 
 ## abilityInfo
 

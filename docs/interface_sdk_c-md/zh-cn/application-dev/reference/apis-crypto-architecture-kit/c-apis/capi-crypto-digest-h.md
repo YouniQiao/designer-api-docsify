@@ -57,7 +57,7 @@ OH_Crypto_ErrCode OH_CryptoDigest_Create(const char *algoName, OH_CryptoDigest *
 
 | 参数项 | 描述 |
 | -- | -- |
-| const char \*algoName | [in] 摘要算法名称，不能为NULL。取值如下： - 从API version 12开始支持"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"、"MD5"、"SM3"。 - 从API version 22开始支持"SHA3-256"、"SHA3-384"、"SHA3-512"。 |
+| const char \*algoName | [in] 摘要算法名称，不能为NULL。取值如下： - 从API版本12开始支持"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"、"MD5"、"SM3"。 - 从API版本22开始支持"SHA3-256"、"SHA3-384"、"SHA3-512"。 |
 | [OH_CryptoDigest](capi-cryptodigestapi-oh-cryptodigest.md) \*\*ctx | [out] 指向摘要上下文指针的指针。ctx不能为NULL，*ctx必须为NULL。 |
 
 **返回值：**
@@ -68,7 +68,7 @@ OH_Crypto_ErrCode OH_CryptoDigest_Create(const char *algoName, OH_CryptoDigest *
 
 **参考：**
 
-[OH_CryptoDigest_Update](capi-crypto-digest-h.md#oh_cryptodigest_update) 更新摘要数据。
+[OH_CryptoDigest_Update](capi-crypto-digest-h.md#oh_cryptodigest_update)
 
 
 ### OH_CryptoDigest_Update()
@@ -102,7 +102,7 @@ OH_Crypto_ErrCode OH_CryptoDigest_Update(OH_CryptoDigest *ctx, Crypto_DataBlob *
 
 **参考：**
 
-[OH_CryptoDigest_Final](capi-crypto-digest-h.md#oh_cryptodigest_final) 完成摘要操作，输出摘要结果。
+[OH_CryptoDigest_Final](capi-crypto-digest-h.md#oh_cryptodigest_final)
 
 
 ### OH_CryptoDigest_Final()
@@ -162,7 +162,7 @@ uint32_t OH_CryptoDigest_GetLength(OH_CryptoDigest *ctx)
 
 | 类型 | 说明 |
 | -- | -- |
-| uint32_t | 返回摘要结果的字节长度。 特殊说明：如果输入参数ctx为NULL，返回401；其他失败场景返回0。 |
+| uint32_t | 返回摘要结果的字节长度。输入参数ctx为NULL时返回401；其他失败场景返回0。 |
 
 ### OH_CryptoDigest_GetAlgoName()
 

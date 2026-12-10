@@ -2,7 +2,7 @@
 
 ## Overview
 
-Defines the random number generator interfaces.
+Defines APIs for a random number generator.
 
 **File to Include**: <CryptoArchitectureKit/crypto_rand.h>
 
@@ -20,7 +20,7 @@ Defines the random number generator interfaces.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [OH_CryptoRand](capi-cryptorandapi-oh-cryptorand.md) | OH_CryptoRand | Random number generator structure, representing a random number generator context. |
+| [OH_CryptoRand](capi-cryptorandapi-oh-cryptorand.md) | OH_CryptoRand | Defines a struct for a random number generator, which indicates the context of the random number generator. |
 
 ### Functions
 
@@ -29,7 +29,7 @@ Defines the random number generator interfaces.
 | [OH_Crypto_ErrCode OH_CryptoRand_Create(OH_CryptoRand \*\*ctx)](#oh_cryptorand_create) | Creates a random number generator context. |
 | [OH_Crypto_ErrCode OH_CryptoRand_GenerateRandom(OH_CryptoRand \*ctx, int len, Crypto_DataBlob \*out)](#oh_cryptorand_generaterandom) | Generates random numbers. |
 | [const char \*OH_CryptoRand_GetAlgoName(OH_CryptoRand \*ctx)](#oh_cryptorand_getalgoname) | Obtains the algorithm name of the random number generator. |
-| [OH_Crypto_ErrCode OH_CryptoRand_SetSeed(OH_CryptoRand \*ctx, Crypto_DataBlob \*seed)](#oh_cryptorand_setseed) | Sets the seed for the random number generator. |
+| [OH_Crypto_ErrCode OH_CryptoRand_SetSeed(OH_CryptoRand \*ctx, Crypto_DataBlob \*seed)](#oh_cryptorand_setseed) | Sets the seed of a random number generator. |
 | [OH_Crypto_ErrCode OH_CryptoRand_EnableHardwareEntropy(OH_CryptoRand \*ctx)](#oh_cryptorand_enablehardwareentropy) | Enables hardware entropy source. |
 | [void OH_CryptoRand_Destroy(OH_CryptoRand \*ctx)](#oh_cryptorand_destroy) | Destroys the random number generator context. |
 
@@ -57,7 +57,7 @@ Creates a random number generator context.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_CryptoRand](capi-cryptorandapi-oh-cryptorand.md) \*\*ctx | [out] Pointer to the random number generator context pointer. ctx cannot be NULL, *ctx must be NULL. |
+| [OH_CryptoRand](capi-cryptorandapi-oh-cryptorand.md) \*\*ctx | [out] A pointer to the random number generator context. ctx cannot be NULL, *ctx must be NULL. |
 
 **Returns**:
 
@@ -89,7 +89,7 @@ Generates random numbers.
 | -- | -- |
 | [OH_CryptoRand](capi-cryptorandapi-oh-cryptorand.md) \*ctx | [in] Random number generator context. Cannot be NULL. |
 | int len | [in] Byte length of the random number. |
-| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*out | [out] Pointer to the Crypto_DataBlob structure for storing the random number. Cannot be NULL. Initialize out to {0} before calling. Do not pre-allocate out->data. |
+| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*out | [out] A pointer to the **Crypto_DataBlob** struct used to store the random number. The value cannot be NULL. Before calling this method, initialize the structure pointed to by **out** to {0}. Do not pre-allocate out->data. |
 
 **Returns**:
 
@@ -123,7 +123,7 @@ Obtains the algorithm name of the random number generator.
 
 | Type | Description |
 | -- | -- |
-| const char \* | Returns the random number generator algorithm name. No need to free by the caller. Invalid after the context is destroyed. |
+| const char \* | Name of the random number generator algorithm, which does not need to be released by the caller. This value cannot be used after the context is destroyed. |
 
 ### OH_CryptoRand_SetSeed()
 
@@ -133,7 +133,7 @@ OH_Crypto_ErrCode OH_CryptoRand_SetSeed(OH_CryptoRand *ctx, Crypto_DataBlob *see
 
 **Description**
 
-Sets the seed for the random number generator.
+Sets the seed of a random number generator.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoRand_SetSeed(OH_CryptoRand *ctx, Crypto_DataBlob *seed)--><!--Device-OH_Crypto_ErrCode OH_CryptoRand_SetSeed(OH_CryptoRand *ctx, Crypto_DataBlob *seed)-End-->
 
@@ -146,7 +146,7 @@ Sets the seed for the random number generator.
 | Parameter | Description |
 | -- | -- |
 | [OH_CryptoRand](capi-cryptorandapi-oh-cryptorand.md) \*ctx | [in] Random number generator context. Cannot be NULL. |
-| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*seed | [in] Seed data. This function performs a deep copy of the data in seed. The caller can release seed immediately after the function returns. Cannot be NULL. |
+| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*seed | [in] The seed data. This API performs a deep copy of the data in **seed**. The caller can immediately release **seed** after the API returns a result. The value cannot be NULL. |
 
 **Returns**:
 

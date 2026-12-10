@@ -6,7 +6,7 @@ typedef struct OH_CryptoSign OH_CryptoSign
 
 ## Overview
 
-Signing structure, representing a signing context.
+Defines a struct for signing, which indicates the signing context.
 
 <!--Device-typedef struct OH_CryptoSign OH_CryptoSign--><!--Device-typedef struct OH_CryptoSign OH_CryptoSign-End-->
 

@@ -12,7 +12,7 @@ import { shortcutManager } from '@kit.AbilityKit';
 function addDesktopShortcutInfo(shortcutInfo: ShortcutInfo, userId: number): Promise<void>
 ```
 
-Adds a shortcut for the given user. This API uses a promise to return the result.
+Adds a shortcut for the given user. This API uses a promise to return the result. To add shortcuts for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
 
 **Since:** 12
 

@@ -24,7 +24,7 @@ Defines the struct of a binary large object (BLOB).
 
 | Name | Description |
 | -- | -- |
-| uint32_t size | Data size in bytes.<br><!--Device-uint32_t size--><!--Device-uint32_t size-End--> |
-| uint8_t \*data | Pointer to the data.<br><!--Device-uint8_t *data--><!--Device-uint8_t *data-End--> |
+| uint32_t size | Data size, in bytes.<br>**Since**: 9<br><!--Device-uint32_t size--><!--Device-uint32_t size-End--> |
+| uint8_t \*data | Pointer to the data.<br>**Since**: 9<br><!--Device-uint8_t *data--><!--Device-uint8_t *data-End--> |
 
 

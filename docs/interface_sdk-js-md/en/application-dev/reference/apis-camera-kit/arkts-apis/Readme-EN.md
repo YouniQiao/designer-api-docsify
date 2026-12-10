@@ -197,12 +197,11 @@
   - [Rect](arkts-camera-camera-rect-i.md)
   <!--Del-->
   - [RGBBias(system api)](arkts-camera-camera-rgbbias-i-sys.md)<!--DelEnd-->
+  - [SceneDetection](arkts-camera-camera-scenedetection-i.md)
   <!--Del-->
   - [SceneDetection(system api)](arkts-camera-camera-scenedetection-i-sys.md)<!--DelEnd-->
-  <!--Del-->
-  - [SceneDetectionQuery(system api)](arkts-camera-camera-scenedetectionquery-i-sys.md)<!--DelEnd-->
-  <!--Del-->
-  - [SceneFeatureDetectionResult(system api)](arkts-camera-camera-scenefeaturedetectionresult-i-sys.md)<!--DelEnd-->
+  - [SceneDetectionQuery](arkts-camera-camera-scenedetectionquery-i.md)
+  - [SceneFeatureDetectionResult](arkts-camera-camera-scenefeaturedetectionresult-i.md)
   - [SecureSession](arkts-camera-camera-securesession-i.md)
   - [Session](arkts-camera-camera-session-i.md)
   <!--Del-->
@@ -328,6 +327,7 @@
   - [QualityPrioritization](arkts-camera-camera-qualityprioritization-e.md)
   <!--Del-->
   - [RestoreParamType(system api)](arkts-camera-camera-restoreparamtype-e-sys.md)<!--DelEnd-->
+  - [SceneFeatureType](arkts-camera-camera-scenefeaturetype-e.md)
   <!--Del-->
   - [SceneFeatureType(system api)](arkts-camera-camera-scenefeaturetype-e-sys.md)<!--DelEnd-->
   - [SceneMode](arkts-camera-camera-scenemode-e.md)

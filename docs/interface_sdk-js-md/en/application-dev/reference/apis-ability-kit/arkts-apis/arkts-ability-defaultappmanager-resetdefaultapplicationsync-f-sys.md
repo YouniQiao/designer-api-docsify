@@ -12,7 +12,7 @@ import { defaultAppManager } from '@kit.AbilityKit';
 function resetDefaultApplicationSync(type: string, userId?: number): void
 ```
 
-Resets the default application based on a system-defined application type, a file type that complies with the media type format (either specified by **type** or **subtype**), or a [uniform data type](../../apis-arkdata/arkts-apis/arkts-arkdata-data-uniformtypedescriptor.md). This API returns the result synchronously.
+Resets the default application based on a system-defined application type, a file type that complies with the media type format (either specified by **type** or **subtype**), or a [uniform data type](../../apis-arkdata/arkts-apis/arkts-arkdata-data-uniformtypedescriptor.md). This API returns the result synchronously. To reset the default application for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
 
 **Since:** 10
 

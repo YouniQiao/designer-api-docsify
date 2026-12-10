@@ -6,7 +6,7 @@ typedef struct OH_CryptoSm2CiphertextSpec OH_CryptoSm2CiphertextSpec
 
 ## Overview
 
-SM2 ciphertext specification structure, representing an SM2 ciphertext specification.
+Defines a struct for SM2 ciphertext specifications.
 
 <!--Device-typedef struct OH_CryptoSm2CiphertextSpec OH_CryptoSm2CiphertextSpec--><!--Device-typedef struct OH_CryptoSm2CiphertextSpec OH_CryptoSm2CiphertextSpec-End-->
 

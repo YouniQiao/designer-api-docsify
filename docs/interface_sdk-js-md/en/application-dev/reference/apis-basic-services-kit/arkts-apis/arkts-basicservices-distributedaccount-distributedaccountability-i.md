@@ -45,7 +45,7 @@ Obtains the distributed account information. This API uses an asynchronous callb
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 
 **Examples**
 
@@ -96,7 +96,7 @@ Obtains the distributed account information. This API uses a promise to return t
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 
 **Examples**
 
@@ -145,10 +145,10 @@ Sets the distributed account information. This API uses an asynchronous callback
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid accountInfo. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| 12300406 | The distributed account information has already been bound to a sub-profile of the same OS account.<br>**Applicable version:** 26.0.0 and later |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300406](../errorcode-account.md#12300406-distributed-account-bound-to-a-sub-identity-profile-of-the-target-os-account) | The distributed account information has already been bound to a sub-profile of the same OS account.<br>**Applicable version:** 26.0.0 and later |
 
 **Examples**
 
@@ -207,10 +207,10 @@ Sets the distributed account information. This API uses a promise to return the 
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid accountInfo. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| 12300406 | The distributed account information has already been bound to a sub-profile of the same OS account.<br>**Applicable version:** 26.0.0 and later |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300406](../errorcode-account.md#12300406-distributed-account-bound-to-a-sub-identity-profile-of-the-target-os-account) | The distributed account information has already been bound to a sub-profile of the same OS account.<br>**Applicable version:** 26.0.0 and later |
 
 **Examples**
 

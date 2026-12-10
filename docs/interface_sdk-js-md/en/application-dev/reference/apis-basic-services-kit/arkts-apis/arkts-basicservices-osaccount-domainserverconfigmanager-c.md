@@ -52,11 +52,11 @@ Adds domain server configuration. This API uses a promise to return the result.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid server config parameters. |
-| 12300211 | Server unreachable. |
-| 12300213 | Server config already exists. |
-| 12300215 | The number of server config reaches the upper limit. |
+| [12300211](../errorcode-account.md#12300211-server-unreachable) | Server unreachable. |
+| [12300213](../errorcode-account.md#12300213-server-configuration-already-exists) | Server config already exists. |
+| [12300215](../errorcode-account.md#12300215-server-configurations-reaches-the-upper-limit) | The number of server config reaches the upper limit. |
 
 **Examples**
 
@@ -109,8 +109,8 @@ Obtains the server configuration of a domain account. This API uses a promise to
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Domain account not found. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Domain account not found. |
 
 **Examples**
 
@@ -157,7 +157,7 @@ Obtains the configurations of all domain servers. This API uses a promise to ret
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 
 **Examples**
 
@@ -215,8 +215,8 @@ Obtains the domain server configuration. This API uses a promise to return the r
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
-| 12300212 | Server config not found. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
+| [12300212](../errorcode-account.md#12300212-server-configuration-not-found) | Server config not found. |
 
 **Examples**
 
@@ -274,9 +274,9 @@ Removes domain server configuration. This API uses a promise to return the resul
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
-| 12300212 | Server config not found. |
-| 12300214 | Server config has been associated with an account. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
+| [12300212](../errorcode-account.md#12300212-server-configuration-not-found) | Server config not found. |
+| [12300214](../errorcode-account.md#12300214-server-configuration-associated-with-an-account) | Server config has been associated with an account. |
 
 **Examples**
 
@@ -332,12 +332,12 @@ Updates the domain server configuration. This API uses a promise to return the r
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid server config parameters. |
-| 12300211 | Server unreachable. |
-| 12300212 | Server config not found. |
-| 12300213 | Server config already exists. |
-| 12300214 | Server config has been associated with an account. |
+| [12300211](../errorcode-account.md#12300211-server-unreachable) | Server unreachable. |
+| [12300212](../errorcode-account.md#12300212-server-configuration-not-found) | Server config not found. |
+| [12300213](../errorcode-account.md#12300213-server-configuration-already-exists) | Server config already exists. |
+| [12300214](../errorcode-account.md#12300214-server-configuration-associated-with-an-account) | Server config has been associated with an account. |
 
 **Examples**
 

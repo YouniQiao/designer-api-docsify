@@ -449,6 +449,34 @@ let httpRequest = http.createHttp();
 httpRequest.off("headerReceive");
 ```
 
+## offMetadataReceive
+
+```TypeScript
+offMetadataReceive(callback?: Callback<HttpResponseMetadata>): void
+```
+
+Unsubscribe from the HTTP response metadata event.
+
+> **NOTE:** 
+> 
+> If the callback used in [onMetadataReceive](#onmetadatareceive) is
+> passed, the subscription corresponding to the callback is canceled. If no callback is passed, all HTTP
+> response metadata event subscriptions are canceled.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-HttpRequest-offMetadataReceive(callback?: Callback<HttpResponseMetadata>): void--><!--Device-HttpRequest-offMetadataReceive(callback?: Callback<HttpResponseMetadata>): void-End-->
+
+**System capability:** SystemCapability.Communication.NetStack
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[HttpResponseMetadata](arkts-network-http-httpresponsemetadata-i.md)&gt; | No | Callback to cancel. If not specified, all `metadataReceive` subscriptions are canceled. |
+
 ## on("headersReceive")
 
 ```TypeScript
@@ -779,6 +807,37 @@ httpRequest.once("headersReceive", (header: Object) => {
   console.info("header: " + JSON.stringify(header));
 });
 ```
+
+## onMetadataReceive
+
+```TypeScript
+onMetadataReceive(callback: Callback<HttpResponseMetadata>): void
+```
+
+Subscribe to the HTTP response metadata event.
+
+> **NOTE:** 
+> 
+> The callback is triggered when the client receives the complete response header. The callback carries the
+> current response status code and response headers, and is invoked before the first `dataReceive` event.
+> When a 1xx response (for example, 103 Early Hints) or automatic redirection occurs, the status code and
+> response headers of each response are notified in the order they are received.
+> When the response is served from the cache, only the cached response status code and response headers are
+> notified.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-HttpRequest-onMetadataReceive(callback: Callback<HttpResponseMetadata>): void--><!--Device-HttpRequest-onMetadataReceive(callback: Callback<HttpResponseMetadata>): void-End-->
+
+**System capability:** SystemCapability.Communication.NetStack
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[HttpResponseMetadata](arkts-network-http-httpresponsemetadata-i.md)&gt; | Yes | Callback used to return the HTTP response metadata. |
 
 ## request
 

@@ -6,7 +6,7 @@ typedef struct OH_CryptoVerify OH_CryptoVerify
 
 ## Overview
 
-Verification structure, representing a verification context.
+Defines a struct for signature verification, which indicates the signature verification context.
 
 <!--Device-typedef struct OH_CryptoVerify OH_CryptoVerify--><!--Device-typedef struct OH_CryptoVerify OH_CryptoVerify-End-->
 

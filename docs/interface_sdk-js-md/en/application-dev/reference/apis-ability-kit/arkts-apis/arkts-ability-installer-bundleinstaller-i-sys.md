@@ -171,6 +171,8 @@ destroyAppClone(bundleName: string, appIndex: number, userId?: number): Promise<
 
 Destroys an app clone or a CLI sandbox app. This API uses a promise to return the result.
 
+To destroy app clones or CLI sandbox apps for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
+
 **Since:** 12
 
 **Required permissions:** ohos.permission.UNINSTALL_CLONE_BUNDLE
@@ -728,6 +730,8 @@ Installs the app with the specified bundleName for the specified user. This API 
 > This API does not support installing apps whose
 > [appDistributionType](arkts-ability-applicationinfo-i.md) is enterprise, enterprise_mdm, or
 > enterprise_normal.
+
+To install applications for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
 
 **Since:** 12
 

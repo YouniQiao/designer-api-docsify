@@ -45,12 +45,12 @@ Authenticates an application account. This API uses an asynchronous callback to 
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name, owner or authType. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Account service busy. |
-| [12300113](../errorcode-account.md#12300113-authentication-service-not-found) | Authenticator service not found. |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | Authenticator service exception. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Account service busy. |
+| [12300113](../errorcode-account.md#12300113-authentication-service-does-not-exist) | Authenticator service not found. |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | Authenticator service exception. |
 
 **Examples**
 
@@ -132,12 +132,12 @@ Authenticates an application account. This API uses an asynchronous callback to 
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name, owner, authType or options. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Account service busy. |
-| [12300113](../errorcode-account.md#12300113-authentication-service-not-found) | Authenticator service not found. |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | Authenticator service exception. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Account service busy. |
+| [12300113](../errorcode-account.md#12300113-authentication-service-does-not-exist) | Authenticator service not found. |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | Authenticator service exception. |
 
 **Examples**
 
@@ -215,12 +215,12 @@ Checks whether an application account has specific labels. This API uses an asyn
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name, owner or labels. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Account service busy. |
-| [12300113](../errorcode-account.md#12300113-authentication-service-not-found) | Authenticator service not found. |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | Authenticator service exception. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Account service busy. |
+| [12300113](../errorcode-account.md#12300113-authentication-service-does-not-exist) | Authenticator service not found. |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | Authenticator service exception. |
 
 **Examples**
 
@@ -275,12 +275,12 @@ Checks whether an application account has specific labels. This API uses a promi
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name, owner or labels. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Account service busy. |
-| [12300113](../errorcode-account.md#12300113-authentication-service-not-found) | Authenticator service not found. |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | Authenticator service exception. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Account service busy. |
+| [12300113](../errorcode-account.md#12300113-authentication-service-does-not-exist) | Authenticator service not found. |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | Authenticator service exception. |
 
 **Examples**
 
@@ -327,9 +327,9 @@ Checks whether the caller can access the account data that belongs to the target
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name or bundleName. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 **Examples**
 
@@ -382,9 +382,9 @@ Checks whether the caller can access the account data that belongs to the target
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name or bundleName. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 **Examples**
 
@@ -430,10 +430,10 @@ Checks the visibility of an authorization token of the specified authentication 
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name, authType or bundleName. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12300107](../errorcode-account.md#12300107-authentication-type-not-found) | AuthType not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300107](../errorcode-account.md#12300107-the-authentication-type-does-not-exist) | AuthType not found. |
 
 **Examples**
 
@@ -487,10 +487,10 @@ Checks the visibility of an authorization token of the specified authentication 
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name, authType or bundleName. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12300107](../errorcode-account.md#12300107-authentication-type-not-found) | AuthType not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300107](../errorcode-account.md#12300107-the-authentication-type-does-not-exist) | AuthType not found. |
 
 **Examples**
 
@@ -538,9 +538,9 @@ Checks whether data synchronization is enabled for an application account. This 
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 **Examples**
 
@@ -594,9 +594,9 @@ Checks whether data synchronization is enabled for an application account. This 
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 **Examples**
 
@@ -640,10 +640,10 @@ Creates an application account with the given name. This API uses an asynchronou
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name. |
 | [12300004](../errorcode-account.md#12300004-account-already-exists) | Account already exists. |
-| [12300007](../errorcode-account.md#12300007-account-count-reached-the-limit) | The number of accounts reaches the upper limit. |
+| [12300007](../errorcode-account.md#12300007-the-number-of-accounts-has-reached-the-upper-limit) | The number of accounts reaches the upper limit. |
 
 **Examples**
 
@@ -690,10 +690,10 @@ Creates an application account with custom data. This API uses an asynchronous c
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name or options. |
 | [12300004](../errorcode-account.md#12300004-account-already-exists) | Account already exists. |
-| [12300007](../errorcode-account.md#12300007-account-count-reached-the-limit) | The number of accounts reaches the upper limit. |
+| [12300007](../errorcode-account.md#12300007-the-number-of-accounts-has-reached-the-upper-limit) | The number of accounts reaches the upper limit. |
 
 **Examples**
 
@@ -750,10 +750,10 @@ Creates an application account with custom data. This API uses a promise to retu
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name or options. |
 | [12300004](../errorcode-account.md#12300004-account-already-exists) | Account already exists. |
-| [12300007](../errorcode-account.md#12300007-account-count-reached-the-limit) | The number of accounts reaches the upper limit. |
+| [12300007](../errorcode-account.md#12300007-the-number-of-accounts-has-reached-the-upper-limit) | The number of accounts reaches the upper limit. |
 
 **Examples**
 
@@ -802,12 +802,12 @@ Creates an application account automatically by the authenticator based on the s
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid owner. |
-| [12300007](../errorcode-account.md#12300007-account-count-reached-the-limit) | The number of accounts reaches the upper limit. |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Account service busy. |
-| [12300113](../errorcode-account.md#12300113-authentication-service-not-found) | Authenticator service not found. |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | Authenticator service exception. |
+| [12300007](../errorcode-account.md#12300007-the-number-of-accounts-has-reached-the-upper-limit) | The number of accounts reaches the upper limit. |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Account service busy. |
+| [12300113](../errorcode-account.md#12300113-authentication-service-does-not-exist) | Authenticator service not found. |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | Authenticator service exception. |
 
 **Examples**
 
@@ -880,12 +880,12 @@ Creates an application account automatically by the authenticator based on the s
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid owner or options. |
-| [12300007](../errorcode-account.md#12300007-account-count-reached-the-limit) | The number of accounts reaches the upper limit. |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Account service busy. |
-| [12300113](../errorcode-account.md#12300113-authentication-service-not-found) | Authenticator service not found. |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | Authenticator service exception. |
+| [12300007](../errorcode-account.md#12300007-the-number-of-accounts-has-reached-the-upper-limit) | The number of accounts reaches the upper limit. |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Account service busy. |
+| [12300113](../errorcode-account.md#12300113-authentication-service-does-not-exist) | Authenticator service not found. |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | Authenticator service exception. |
 
 **Examples**
 
@@ -964,10 +964,10 @@ Deletes the authorization token of the specified authentication type for an appl
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name, owner, authType or token. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12300107](../errorcode-account.md#12300107-authentication-type-not-found) | AuthType not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300107](../errorcode-account.md#12300107-the-authentication-type-does-not-exist) | AuthType not found. |
 
 **Examples**
 
@@ -1022,10 +1022,10 @@ Deletes the authorization token of the specified authentication type for an appl
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name, owner, authType or token. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12300107](../errorcode-account.md#12300107-authentication-type-not-found) | AuthType not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300107](../errorcode-account.md#12300107-the-authentication-type-does-not-exist) | AuthType not found. |
 
 **Examples**
 
@@ -1070,10 +1070,10 @@ Deletes the credential for the specified type of an application account. This AP
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name or credentialType. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12300102](../errorcode-account.md#12300102-credential-not-found) | Credential not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300102](../errorcode-account.md#12300102-credential-does-not-exist) | Credential not found. |
 
 **Examples**
 
@@ -1125,10 +1125,10 @@ Deletes the credential for the specified type of an application account. This AP
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name or credentialType. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12300102](../errorcode-account.md#12300102-credential-not-found) | Credential not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300102](../errorcode-account.md#12300102-credential-does-not-exist) | Credential not found. |
 
 **Examples**
 
@@ -1172,9 +1172,9 @@ Obtains the application accounts that can be accessed by the invoker based on th
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid owner. |
-| [12400001](../errorcode-account.md#12400001-application-not-found) | Application not found.<br>**Applicable version:** 9 - 13 |
+| [12400001](../errorcode-account.md#12400001-application-does-not-exist) | Application not found.<br>**Applicable version:** 9 - 13 |
 
 **Examples**
 
@@ -1226,9 +1226,9 @@ Obtains the application accounts that can be accessed by the invoker based on th
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid owner. |
-| [12400001](../errorcode-account.md#12400001-application-not-found) | Application not found.<br>**Applicable version:** 9 - 13 |
+| [12400001](../errorcode-account.md#12400001-application-does-not-exist) | Application not found.<br>**Applicable version:** 9 - 13 |
 
 **Examples**
 
@@ -1272,7 +1272,7 @@ Obtains information about all accessible application accounts. This API uses an 
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 
 **Examples**
 
@@ -1317,7 +1317,7 @@ Obtains information about all accessible application accounts. This API uses a p
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 
 **Examples**
 
@@ -1460,9 +1460,9 @@ Obtains all tokens visible to the invoker for an application account. This API u
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name or owner. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 **Examples**
 
@@ -1515,9 +1515,9 @@ Obtains all tokens visible to the invoker for an application account. This API u
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name or owner. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 **Examples**
 
@@ -1562,9 +1562,9 @@ Obtains the authenticator callback for an authentication session. This API uses 
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid sessionId. |
-| [12300108](../errorcode-account.md#12300108-authentication-session-not-found) | Session not found. |
+| [12300108](../errorcode-account.md#12300108-the-authentication-session-does-not-exist) | Session not found. |
 
 **Examples**
 
@@ -1631,9 +1631,9 @@ Obtains the authenticator callback for an authentication session. This API uses 
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid sessionId. |
-| [12300108](../errorcode-account.md#12300108-authentication-session-not-found) | Session not found. |
+| [12300108](../errorcode-account.md#12300108-the-authentication-session-does-not-exist) | Session not found. |
 
 **Examples**
 
@@ -1694,10 +1694,10 @@ Obtains the authorization list of the specified authentication type for an appli
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name or authType. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12300107](../errorcode-account.md#12300107-authentication-type-not-found) | AuthType not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300107](../errorcode-account.md#12300107-the-authentication-type-does-not-exist) | AuthType not found. |
 
 **Examples**
 
@@ -1749,10 +1749,10 @@ Obtains the authorization list of the specified authentication type for an appli
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name or authType. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12300107](../errorcode-account.md#12300107-authentication-type-not-found) | AuthType not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300107](../errorcode-account.md#12300107-the-authentication-type-does-not-exist) | AuthType not found. |
 
 **Examples**
 
@@ -1798,10 +1798,10 @@ Obtains the authorization token of the specified authentication type for an appl
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name, owner or authType. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12300107](../errorcode-account.md#12300107-authentication-type-not-found) | AuthType not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300107](../errorcode-account.md#12300107-the-authentication-type-does-not-exist) | AuthType not found. |
 
 **Examples**
 
@@ -1855,10 +1855,10 @@ Obtains the authorization token of the specified authentication type for an appl
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name, owner or authType. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12300107](../errorcode-account.md#12300107-authentication-type-not-found) | AuthType not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300107](../errorcode-account.md#12300107-the-authentication-type-does-not-exist) | AuthType not found. |
 
 **Examples**
 
@@ -1903,10 +1903,10 @@ Obtains the credential of an application account. This API uses an asynchronous 
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name or credentialType. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12300102](../errorcode-account.md#12300102-credential-not-found) | Credential not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300102](../errorcode-account.md#12300102-credential-does-not-exist) | Credential not found. |
 
 **Examples**
 
@@ -1958,10 +1958,10 @@ Obtains the credential of an application account. This API uses a promise to ret
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name or credentialType. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12300102](../errorcode-account.md#12300102-credential-not-found) | Credential not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300102](../errorcode-account.md#12300102-credential-does-not-exist) | Credential not found. |
 
 **Examples**
 
@@ -2006,10 +2006,10 @@ Obtains the custom data of an application account based on the specified key. Th
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name or key. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12400002](../errorcode-account.md#12400002-custom-data-not-found) | Custom data not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12400002](../errorcode-account.md#12400002-custom-data-does-not-exist) | Custom data not found. |
 
 **Examples**
 
@@ -2061,10 +2061,10 @@ Obtains the custom data of an application account based on the specified key. Th
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name or key. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12400002](../errorcode-account.md#12400002-custom-data-not-found) | Custom data not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12400002](../errorcode-account.md#12400002-custom-data-does-not-exist) | Custom data not found. |
 
 **Examples**
 
@@ -2114,10 +2114,10 @@ Obtains the custom data of an application account based on the specified key. Th
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name or key. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12400002](../errorcode-account.md#12400002-custom-data-not-found) | Custom data not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12400002](../errorcode-account.md#12400002-custom-data-does-not-exist) | Custom data not found. |
 
 **Examples**
 
@@ -2158,7 +2158,7 @@ Unsubscribes from account information changes.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid type. |
 
 **Examples**
@@ -2261,9 +2261,9 @@ Subscribes to account information changes of apps.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid type or owners. |
-| [12400001](../errorcode-account.md#12400001-application-not-found) | Application not found.<br>**Applicable version:** 9 - 13 |
+| [12400001](../errorcode-account.md#12400001-application-does-not-exist) | Application not found.<br>**Applicable version:** 9 - 13 |
 
 **Examples**
 
@@ -2356,9 +2356,9 @@ Obtains the authenticator information of an application. This API uses an asynch
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid owner. |
-| [12300113](../errorcode-account.md#12300113-authentication-service-not-found) | Authenticator service not found. |
+| [12300113](../errorcode-account.md#12300113-authentication-service-does-not-exist) | Authenticator service not found. |
 
 **Examples**
 
@@ -2410,9 +2410,9 @@ Obtains the authenticator information of an application. This API uses a promise
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid owner. |
-| [12300113](../errorcode-account.md#12300113-authentication-service-not-found) | Authenticator service not found. |
+| [12300113](../errorcode-account.md#12300113-authentication-service-does-not-exist) | Authenticator service not found. |
 
 **Examples**
 
@@ -2457,9 +2457,9 @@ Removes an application account. This API uses an asynchronous callback to return
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 **Examples**
 
@@ -2510,9 +2510,9 @@ Removes an application account. This API uses a promise to return the result.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 **Examples**
 
@@ -2556,10 +2556,10 @@ Selects the accounts that can be accessed by the invoker based on the options. T
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid options. |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Account service busy. |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | Authenticator service exception. |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Account service busy. |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | Authenticator service exception. |
 
 **Examples**
 
@@ -2615,10 +2615,10 @@ Selects the accounts that can be accessed by the invoker based on the options. T
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid options. |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Account service busy. |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | Authenticator service exception. |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Account service busy. |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | Authenticator service exception. |
 
 **Examples**
 
@@ -2667,11 +2667,11 @@ Sets the access to the data of an account for an application. This API uses an a
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name or bundleName. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12400001](../errorcode-account.md#12400001-application-not-found) | Application not found.<br>**Applicable version:** 9 - 13 |
-| [12400005](../errorcode-account.md#12400005-bundles-in-the-oauth-list-reached-the-limit) | The size of authorization list reaches the upper limit.<br>**Applicable version:** 14 and later |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12400001](../errorcode-account.md#12400001-application-does-not-exist) | Application not found.<br>**Applicable version:** 9 - 13 |
+| [12400005](../errorcode-account.md#12400005-authorization-list-reaches-the-upper-limit) | The size of authorization list reaches the upper limit.<br>**Applicable version:** 14 and later |
 
 **Examples**
 
@@ -2724,11 +2724,11 @@ Sets the access to the data of an account for an application. This API uses a pr
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name or bundleName. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12400001](../errorcode-account.md#12400001-application-not-found) | Application not found.<br>**Applicable version:** 9 - 13 |
-| [12400005](../errorcode-account.md#12400005-bundles-in-the-oauth-list-reached-the-limit) | The size of authorization list reaches the upper limit.<br>**Applicable version:** 14 and later |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12400001](../errorcode-account.md#12400001-application-does-not-exist) | Application not found.<br>**Applicable version:** 9 - 13 |
+| [12400005](../errorcode-account.md#12400005-authorization-list-reaches-the-upper-limit) | The size of authorization list reaches the upper limit.<br>**Applicable version:** 14 and later |
 
 **Examples**
 
@@ -2772,11 +2772,11 @@ Sets the authenticator attributes of an application. This API uses an asynchrono
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid owner. |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Account service busy. |
-| [12300113](../errorcode-account.md#12300113-authentication-service-not-found) | Authenticator service not found. |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | Authenticator service exception. |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Account service busy. |
+| [12300113](../errorcode-account.md#12300113-authentication-service-does-not-exist) | Authenticator service not found. |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | Authenticator service exception. |
 
 **Examples**
 
@@ -2826,11 +2826,11 @@ Sets the authenticator attributes of an application. This API uses an asynchrono
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid owner or options. |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Account service busy. |
-| [12300113](../errorcode-account.md#12300113-authentication-service-not-found) | Authenticator service not found. |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | Authenticator service exception. |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Account service busy. |
+| [12300113](../errorcode-account.md#12300113-authentication-service-does-not-exist) | Authenticator service not found. |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | Authenticator service exception. |
 
 **Examples**
 
@@ -2884,10 +2884,10 @@ Sets an authorization token of the specific authentication type for an applicati
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name, authType or token. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12400004](../errorcode-account.md#12400004-token-count-reached-the-limit) | The number of tokens reaches the upper limit. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12400004](../errorcode-account.md#12400004-the-number-of-tokens-reached-the-upper-limit) | The number of tokens reaches the upper limit. |
 
 **Examples**
 
@@ -2940,10 +2940,10 @@ Sets an authorization token of the specific authentication type for an applicati
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name, authType or token. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12400004](../errorcode-account.md#12400004-token-count-reached-the-limit) | The number of tokens reaches the upper limit. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12400004](../errorcode-account.md#12400004-the-number-of-tokens-reached-the-upper-limit) | The number of tokens reaches the upper limit. |
 
 **Examples**
 
@@ -2996,12 +2996,12 @@ Sets the visibility of an authorization token to an application. This API uses a
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name, authType or bundleName. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12300107](../errorcode-account.md#12300107-authentication-type-not-found) | AuthType not found. |
-| [12400001](../errorcode-account.md#12400001-application-not-found) | Application not found.<br>**Applicable version:** 9 - 13 |
-| [12400005](../errorcode-account.md#12400005-bundles-in-the-oauth-list-reached-the-limit) | The size of authorization list reaches the upper limit. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300107](../errorcode-account.md#12300107-the-authentication-type-does-not-exist) | AuthType not found. |
+| [12400001](../errorcode-account.md#12400001-application-does-not-exist) | Application not found.<br>**Applicable version:** 9 - 13 |
+| [12400005](../errorcode-account.md#12400005-authorization-list-reaches-the-upper-limit) | The size of authorization list reaches the upper limit. |
 
 **Examples**
 
@@ -3056,12 +3056,12 @@ Sets the visibility of an authorization token to an application. This API uses a
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name, authType or bundleName. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12300107](../errorcode-account.md#12300107-authentication-type-not-found) | AuthType not found. |
-| [12400001](../errorcode-account.md#12400001-application-not-found) | Application not found.<br>**Applicable version:** 9 - 13 |
-| [12400005](../errorcode-account.md#12400005-bundles-in-the-oauth-list-reached-the-limit) | The size of authorization list reaches the upper limit. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300107](../errorcode-account.md#12300107-the-authentication-type-does-not-exist) | AuthType not found. |
+| [12400001](../errorcode-account.md#12400001-application-does-not-exist) | Application not found.<br>**Applicable version:** 9 - 13 |
+| [12400005](../errorcode-account.md#12400005-authorization-list-reaches-the-upper-limit) | The size of authorization list reaches the upper limit. |
 
 **Examples**
 
@@ -3108,9 +3108,9 @@ Sets a credential for an application account. This API uses an asynchronous call
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name, credentialType or credential. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 **Examples**
 
@@ -3163,9 +3163,9 @@ Sets a credential for an application account. This API uses a promise to return 
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name, credentialType or credential. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 **Examples**
 
@@ -3211,10 +3211,10 @@ Sets custom data for an application account. This API uses an asynchronous callb
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name, key or value. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12400003](../errorcode-account.md#12400003-custom-data-records-reached-the-limit) | The number of custom data reaches the upper limit. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12400003](../errorcode-account.md#12400003-quantity-of-custom-data-reached-the-upper-limit) | The number of custom data reaches the upper limit. |
 
 **Examples**
 
@@ -3267,10 +3267,10 @@ Sets custom data for an application account. This API uses a promise to return t
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name, key or value. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12400003](../errorcode-account.md#12400003-custom-data-records-reached-the-limit) | The number of custom data reaches the upper limit. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12400003](../errorcode-account.md#12400003-quantity-of-custom-data-reached-the-upper-limit) | The number of custom data reaches the upper limit. |
 
 **Examples**
 
@@ -3318,9 +3318,9 @@ Sets data synchronization for an application account. This API uses an asynchron
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 **Examples**
 
@@ -3371,9 +3371,9 @@ Sets data synchronization for an application account. This API uses a promise to
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 **Examples**
 
@@ -3418,12 +3418,12 @@ Verifies the validity of a specified account credential. This API uses an asynch
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name or owner. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Account service busy. |
-| [12300113](../errorcode-account.md#12300113-authentication-service-not-found) | Authenticator service not found. |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | Authenticator service exception. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Account service busy. |
+| [12300113](../errorcode-account.md#12300113-authentication-service-does-not-exist) | Authenticator service not found. |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | Authenticator service exception. |
 
 **Examples**
 
@@ -3474,12 +3474,12 @@ Verifies the credential of an application account. This API uses an asynchronous
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name, owner or options. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Account service busy. |
-| [12300113](../errorcode-account.md#12300113-authentication-service-not-found) | Authenticator service not found. |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | Authenticator service exception. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Account service busy. |
+| [12300113](../errorcode-account.md#12300113-authentication-service-does-not-exist) | Authenticator service not found. |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | Authenticator service exception. |
 
 **Examples**
 

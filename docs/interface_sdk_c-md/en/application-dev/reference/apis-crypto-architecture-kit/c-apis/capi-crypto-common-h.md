@@ -2,7 +2,7 @@
 
 ## Overview
 
-Defines common data structures and error codes for crypto operations.
+Defines the common data structures and error codes for crypto operations.
 
 **File to Include**: <CryptoArchitectureKit/crypto_common.h>
 
@@ -20,7 +20,7 @@ Defines common data structures and error codes for crypto operations.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) | Crypto_DataBlob | Crypto data structure. |
+| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) | Crypto_DataBlob | Defines the crypto data structure. |
 
 ### Enums
 
@@ -33,7 +33,7 @@ Defines common data structures and error codes for crypto operations.
 
 | Name | Description |
 | -- | -- |
-| [void OH_Crypto_FreeDataBlob(Crypto_DataBlob \*dataBlob)](#oh_crypto_freedatablob) | Frees the memory of a data blob. |
+| [void OH_Crypto_FreeDataBlob(Crypto_DataBlob \*dataBlob)](#oh_crypto_freedatablob) | Releases the memory of a data blob. |
 
 ## Enum type description
 
@@ -55,13 +55,13 @@ Enumerates the error codes.
 
 | Enum item | Description |
 | -- | -- |
-| CRYPTO_SUCCESS = 0 | Operation succeeded.<br>**Since**: 12<br><!--Device-CRYPTO_SUCCESS = 0--><!--Device-CRYPTO_SUCCESS = 0-End--> |
-| CRYPTO_INVALID_PARAMS = 401 | Invalid input parameters.<br>**Since**: 12<br><!--Device-CRYPTO_INVALID_PARAMS = 401--><!--Device-CRYPTO_INVALID_PARAMS = 401-End--> |
-| CRYPTO_NOT_SUPPORTED = 801 | Unsupported feature or algorithm.<br>**Since**: 12<br><!--Device-CRYPTO_NOT_SUPPORTED = 801--><!--Device-CRYPTO_NOT_SUPPORTED = 801-End--> |
-| CRYPTO_MEMORY_ERROR = 17620001 | Memory operation failed.<br>**Since**: 12<br><!--Device-CRYPTO_MEMORY_ERROR = 17620001--><!--Device-CRYPTO_MEMORY_ERROR = 17620001-End--> |
-| CRYPTO_PARAMETER_CHECK_FAILED = 17620003 | Parameter check failed.<br>**Since**: 20<br><!--Device-CRYPTO_PARAMETER_CHECK_FAILED = 17620003--><!--Device-CRYPTO_PARAMETER_CHECK_FAILED = 17620003-End--> |
-| CRYPTO_INVALID_CALL = 17620004 | Invalid function call.<br>**Since**: 26.0.0<br><!--Device-CRYPTO_INVALID_CALL = 17620004--><!--Device-CRYPTO_INVALID_CALL = 17620004-End--> |
-| CRYPTO_OPERTION_ERROR = 17630001 | Crypto operation error.<br>**Since**: 12<br><!--Device-CRYPTO_OPERTION_ERROR = 17630001--><!--Device-CRYPTO_OPERTION_ERROR = 17630001-End--> |
+| CRYPTO_SUCCESS = 0 | The operation is successful.<br>**Since**: 12<br><!--Device-CRYPTO_SUCCESS = 0--><!--Device-CRYPTO_SUCCESS = 0-End--> |
+| CRYPTO_INVALID_PARAMS = 401 | The input parameter is invalid.<br>**Since**: 12<br><!--Device-CRYPTO_INVALID_PARAMS = 401--><!--Device-CRYPTO_INVALID_PARAMS = 401-End--> |
+| CRYPTO_NOT_SUPPORTED = 801 | The feature or algorithm is not supported.<br>**Since**: 12<br><!--Device-CRYPTO_NOT_SUPPORTED = 801--><!--Device-CRYPTO_NOT_SUPPORTED = 801-End--> |
+| CRYPTO_MEMORY_ERROR = 17620001 | The memory operation fails.<br>**Since**: 12<br><!--Device-CRYPTO_MEMORY_ERROR = 17620001--><!--Device-CRYPTO_MEMORY_ERROR = 17620001-End--> |
+| CRYPTO_PARAMETER_CHECK_FAILED = 17620003 | The parameter verification fails.<br>**Since**: 20<br><!--Device-CRYPTO_PARAMETER_CHECK_FAILED = 17620003--><!--Device-CRYPTO_PARAMETER_CHECK_FAILED = 17620003-End--> |
+| CRYPTO_INVALID_CALL = 17620004 | The function call is invalid.<br>**Since**: 26.0.0<br><!--Device-CRYPTO_INVALID_CALL = 17620004--><!--Device-CRYPTO_INVALID_CALL = 17620004-End--> |
+| CRYPTO_OPERTION_ERROR = 17630001 | The crypto operation fails.<br>**Since**: 12<br><!--Device-CRYPTO_OPERTION_ERROR = 17630001--><!--Device-CRYPTO_OPERTION_ERROR = 17630001-End--> |
 
 ### Crypto_CipherMode
 
@@ -81,8 +81,8 @@ Defines the cipher mode.
 
 | Enum item | Description |
 | -- | -- |
-| CRYPTO_ENCRYPT_MODE = 0 | Encryption operation.<br>**Since**: 12<br><!--Device-CRYPTO_ENCRYPT_MODE = 0--><!--Device-CRYPTO_ENCRYPT_MODE = 0-End--> |
-| CRYPTO_DECRYPT_MODE = 1 | Decryption operation.<br>**Since**: 12<br><!--Device-CRYPTO_DECRYPT_MODE = 1--><!--Device-CRYPTO_DECRYPT_MODE = 1-End--> |
+| CRYPTO_ENCRYPT_MODE = 0 | Encryption.<br>**Since**: 12<br><!--Device-CRYPTO_ENCRYPT_MODE = 0--><!--Device-CRYPTO_ENCRYPT_MODE = 0-End--> |
+| CRYPTO_DECRYPT_MODE = 1 | Decryption.<br>**Since**: 12<br><!--Device-CRYPTO_DECRYPT_MODE = 1--><!--Device-CRYPTO_DECRYPT_MODE = 1-End--> |
 
 
 ## Function description
@@ -95,7 +95,7 @@ void OH_Crypto_FreeDataBlob(Crypto_DataBlob *dataBlob)
 
 **Description**
 
-Frees the memory of a data blob.
+Releases the memory of a data blob.
 
 <!--Device-void OH_Crypto_FreeDataBlob(Crypto_DataBlob *dataBlob)--><!--Device-void OH_Crypto_FreeDataBlob(Crypto_DataBlob *dataBlob)-End-->
 
@@ -107,6 +107,6 @@ Frees the memory of a data blob.
 
 | Parameter | Description |
 | -- | -- |
-| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*dataBlob | [in] Data blob to free. |
+| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*dataBlob | [in] A pointer to the data blob to be released. |
 
 

@@ -80,7 +80,7 @@ radius(radius: number | string | Array<number | string>): RectShape
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| radius | number &#124; string &#124; Array&lt;number &#124; string&gt; | 是 | 矩形形状的圆角半径。仅接受数组的前四个元素，分别为矩形左上、右上、左下、右下的圆角半径。<br> 类型为number时取值范围是[0, +∞)，string时是[Length](arkts-arkui-length-t.md)。<br>单位：vp <br>取值为异常值时按照0vp处理。 @returns { RectShape } 返回设置圆角半径宽度后的RectShape对象，可用于链式调用继续配置矩形形状。 @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @form @atomicservice @since 12 dynamic |
+| radius | number &#124; string &#124; Array&lt;number &#124; string&gt; | 是 | 矩形形状的圆角半径。仅接受数组的前四个元素，分别为矩形左上、右上、右下、左下的圆角半径。<br> 类型为number时取值范围是[0, +∞)，string时是[Length](arkts-arkui-length-t.md)。<br>单位：vp <br>取值为异常值时按照0vp处理。 @returns { RectShape } 返回设置圆角半径宽度后的RectShape对象，可用于链式调用继续配置矩形形状。 @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @form @atomicservice @since 12 dynamic |
 
 ## radiusHeight
 

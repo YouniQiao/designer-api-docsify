@@ -73,7 +73,7 @@ function getAllApplicationInfo(appFlags: number,
     userId: number, callback: AsyncCallback<Array<ApplicationInfo>>): void
 ```
 
-Obtains all the application information in the system based on the given application flags and user ID. This API uses an asynchronous callback to return the result.
+Obtains all the application information in the system based on the given application flags and user ID. This API uses an asynchronous callback to return the result. To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
 
 **Since:** 9
 
@@ -136,7 +136,7 @@ try {
 function getAllApplicationInfo(appFlags: number, userId?: number): Promise<Array<ApplicationInfo>>
 ```
 
-Obtains all the application information in the system based on the given application flags and user ID. This API uses a promise to return the result.
+Obtains all the application information in the system based on the given application flags and user ID. This API uses a promise to return the result. To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
 
 **Since:** 9
 

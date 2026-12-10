@@ -16,6 +16,10 @@ function getAllAppCloneBundleInfo(bundleName: string, bundleFlags: number, userI
 
 获取调用方自身的信息时不需要权限。
 
+> **说明：** 
+> 
+> 跨用户查询时还需要 ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS。
+
 **起始版本：** 12
 
 **需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED

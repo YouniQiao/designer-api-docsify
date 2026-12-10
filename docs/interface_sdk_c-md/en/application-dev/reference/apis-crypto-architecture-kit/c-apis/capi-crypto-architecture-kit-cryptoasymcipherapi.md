@@ -2,7 +2,7 @@
 
 ## Overview
 
-Describes the asymmetric cipher interfaces provided by OpenHarmony for applications.
+Describes the APIs provided by OpenHarmony for asymmetric encryption and decryption.
 
 **System capability**: SystemCapability.Security.CryptoFramework
 
@@ -12,4 +12,4 @@ Describes the asymmetric cipher interfaces provided by OpenHarmony for applicati
 
 | Name | Description |
 | -- | -- |
-| [crypto_asym_cipher.h](capi-crypto-asym-cipher-h.md) | Defines the asymmetric cipher interfaces. |
+| [crypto_asym_cipher.h](capi-crypto-asym-cipher-h.md) | Defines APIs for asymmetric encryption and decryption. |

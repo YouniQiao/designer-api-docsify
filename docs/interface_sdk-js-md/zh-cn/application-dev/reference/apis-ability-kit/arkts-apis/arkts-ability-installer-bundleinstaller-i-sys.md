@@ -171,6 +171,10 @@ destroyAppClone(bundleName: string, appIndex: number, userId?: number): Promise<
 
 删除应用分身或CLI沙箱应用。使用Promise异步回调。
 
+> **说明：** 
+> 
+> 跨用户删除分身应用或CLI沙箱应用时还需要 ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS。
+
 **起始版本：** 12
 
 **需要权限：** ohos.permission.UNINSTALL_CLONE_BUNDLE
@@ -724,6 +728,10 @@ installPreexistingApp(bundleName: string, userId?: number): Promise<void>
 > 
 > 该接口不支持安装appDistributionType为enterprise，enterprise_mdm和
 > enterprise_normal的应用。
+
+> **说明：** 
+> 
+> 跨用户安装应用时还需要 ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS。
 
 **起始版本：** 12
 

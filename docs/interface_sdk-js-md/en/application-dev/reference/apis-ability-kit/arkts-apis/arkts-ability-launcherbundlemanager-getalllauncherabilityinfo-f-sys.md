@@ -14,6 +14,8 @@ function getAllLauncherAbilityInfo(userId: number, callback: AsyncCallback<Array
 
 Obtains the [launcher ability information](arkts-ability-launcherabilityinfo-i.md) of all applications based on the given user ID. This API uses an asynchronous callback to return the result.
 
+To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
+
 **Since:** 9
 
 **Required permissions:** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
@@ -74,6 +76,8 @@ function getAllLauncherAbilityInfo(userId: number) : Promise<Array<LauncherAbili
 ```
 
 Obtains the [launcher ability information](arkts-ability-launcherabilityinfo-i.md) of all applications based on the given user ID. This API uses a promise to return the result.
+
+To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
 
 **Since:** 9
 

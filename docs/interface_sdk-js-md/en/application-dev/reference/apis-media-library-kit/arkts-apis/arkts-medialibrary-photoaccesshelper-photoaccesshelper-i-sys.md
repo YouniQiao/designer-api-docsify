@@ -2152,6 +2152,47 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 <!--DelEnd-->
 
+## getLivePhoto4dCapability
+
+```TypeScript
+getLivePhoto4dCapability(bundleName: string): Promise<LivePhoto4dCapability>
+```
+
+This interface is used to obtain the adaptation status of a specified application to dynamic photos whose video duration exceeds 4s.
+
+**Since:** 26.1.0
+
+**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-PhotoAccessHelper-getLivePhoto4dCapability(bundleName: string): Promise<LivePhoto4dCapability>--><!--Device-PhotoAccessHelper-getLivePhoto4dCapability(bundleName: string): Promise<LivePhoto4dCapability>-End-->
+
+**System capability:** SystemCapability.FileManagement.PhotoAccessHelper.Core
+
+**System API:** This is a system API.
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| bundleName | string | Yes | Specifies the name of the application package. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| Promise&lt;[LivePhoto4dCapability](arkts-medialibrary-photoaccesshelper-livephoto4dcapability-i-sys.md)&gt; | Promise object that returns ${LivePhoto4dCapability}. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
+| [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
+| [23800151](../errorcode-medialibrary.md#23800151-failed-to-verify-scene-parameters) | The bundleName is invalid, such as null, undefined and empty. |
+| [23800301](../errorcode-medialibrary.md#23800301-system-internal-error) | Internal system error. It is recommended to retry and check the logs. Possible causes: <br>1. Database corrupted; <br>2. The file system is abnormal; <br>3. The IPC request timed out. |
+
 ## getPhotoAlbumOrder
 
 ```TypeScript

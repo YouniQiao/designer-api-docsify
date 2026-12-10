@@ -6,7 +6,7 @@ typedef struct OH_CryptoAsymKeyGeneratorWithSpec OH_CryptoAsymKeyGeneratorWithSp
 
 ## Overview
 
-Specification-based asymmetric key generator structure, representing a specification-based asymmetric key generator.
+Defines a struct for an asymmetric key generator with specifications.
 
 <!--Device-typedef struct OH_CryptoAsymKeyGeneratorWithSpec OH_CryptoAsymKeyGeneratorWithSpec--><!--Device-typedef struct OH_CryptoAsymKeyGeneratorWithSpec OH_CryptoAsymKeyGeneratorWithSpec-End-->
 

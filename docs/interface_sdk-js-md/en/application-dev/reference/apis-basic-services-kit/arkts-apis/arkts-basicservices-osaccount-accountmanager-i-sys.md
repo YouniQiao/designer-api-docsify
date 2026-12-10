@@ -49,13 +49,13 @@ Activates an OS account. This API uses an asynchronous callback to return the re
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid localId. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 | [12300008](../errorcode-account.md#12300008-restricted-account) | Restricted Account. |
 | [12300009](../errorcode-account.md#12300009-account-already-activated) | Account has been activated.<br>**Applicable version:** 7 - 11 |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Service busy. Possible causes: The target account is being operated.<br>**Applicable version:** 12 and later |
-| [12300016](../errorcode-account.md#12300016-login-accounts-reached-the-limit) | The number of logged in accounts reaches the upper limit.<br>**Applicable version:** 12 and later |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Service busy. Possible causes: The target account is being operated.<br>**Applicable version:** 12 and later |
+| [12300016](../errorcode-account.md#12300016-the-number-of-logged-in-accounts-reaches-the-upper-limit) | The number of logged in accounts reaches the upper limit.<br>**Applicable version:** 12 and later |
 
 <!--Del-->
 **Examples**
@@ -119,13 +119,13 @@ Activates an OS account. This API uses a promise to return the result.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid localId. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 | [12300008](../errorcode-account.md#12300008-restricted-account) | Restricted Account. |
 | [12300009](../errorcode-account.md#12300009-account-already-activated) | Account has been activated.<br>**Applicable version:** 7 - 11 |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Service busy. Possible causes: The target account is being operated.<br>**Applicable version:** 12 and later |
-| [12300016](../errorcode-account.md#12300016-login-accounts-reached-the-limit) | The number of logged in accounts reaches the upper limit.<br>**Applicable version:** 12 and later |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Service busy. Possible causes: The target account is being operated.<br>**Applicable version:** 12 and later |
+| [12300016](../errorcode-account.md#12300016-the-number-of-logged-in-accounts-reaches-the-upper-limit) | The number of logged in accounts reaches the upper limit.<br>**Applicable version:** 12 and later |
 
 <!--Del-->
 **Examples**
@@ -191,12 +191,12 @@ Currently, cross-logical-display activation is not supported. That is, you canno
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 | [12300008](../errorcode-account.md#12300008-restricted-account) | Restricted Account. |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Service busy. Possible causes: The target account is being operated. |
-| [12300016](../errorcode-account.md#12300016-login-accounts-reached-the-limit) | The number of logged in accounts reaches the upper limit. |
-| [12300018](../errorcode-account.md#12300018-logical-display-not-found) | Display not found. |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Service busy. Possible causes: The target account is being operated. |
+| [12300016](../errorcode-account.md#12300016-the-number-of-logged-in-accounts-reaches-the-upper-limit) | The number of logged in accounts reaches the upper limit. |
+| [12300018](../errorcode-account.md#12300018-display-not-found) | Display not found. |
 | [12300019](../errorcode-account.md#12300019-cross-display-activation-not-supported) | Cross-display activation not supported. |
 
 <!--Del-->
@@ -262,12 +262,12 @@ Binds a domain account to an OS account. This API uses a promise to return the r
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid domain account information. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | The OS account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | The OS account not found. |
 | [12300008](../errorcode-account.md#12300008-restricted-account) | Restricted OS account. Possible causes: The OS account cannot be bound. |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Service busy. Possible causes: The target OS account or domain account is being operated. |
-| [12300021](../errorcode-account.md#12300021-os-account-already-bound) | The OS account is already bound. |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Service busy. Possible causes: The target OS account or domain account is being operated. |
+| [12300021](../errorcode-account.md#12300021-system-account-already-bound-to-a-domain-account) | The OS account is already bound. |
 | [12300022](../errorcode-account.md#12300022-domain-account-already-bound) | The domain account is already bound. |
 
 <!--Del-->
@@ -327,13 +327,13 @@ Creates an OS account. This API uses an asynchronous callback to return the resu
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [204](../../errorcode-universal.md#204-access-denied-by-user-access-control-policy) | Access denied due to user access control policy. Possible causes:         1. The operation is restricted by the OS-account constraint.         2. The required privilege for the operation has not been granted.<br>**Applicable version:** 24 and later |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid localName or type. |
 | [12300004](../errorcode-account.md#12300004-account-already-exists) | Local name already exists.<br>**Applicable version:** 12 and later |
-| [12300005](../errorcode-account.md#12300005-multiple-users-not-supported) | Multi-user not supported. |
+| [12300005](../errorcode-account.md#12300005-unsupported-multi-user) | Multi-user not supported. |
 | [12300006](../errorcode-account.md#12300006-unsupported-account-type) | Unsupported account type. |
-| [12300007](../errorcode-account.md#12300007-account-count-reached-the-limit) | The number of accounts has reached the upper limit. |
-| [12300023](../errorcode-account.md#12300023-accounts-of-a-specified-type-reached-the-limit) | The number of accounts of the specified type has reached the upper limit.<br>**Applicable version:** 24 and later |
+| [12300007](../errorcode-account.md#12300007-the-number-of-accounts-has-reached-the-upper-limit) | The number of accounts has reached the upper limit. |
+| [12300023](../errorcode-account.md#12300023-the-number-of-accounts-of-the-specified-type-has-reached-the-upper-limit) | The number of accounts of the specified type has reached the upper limit.<br>**Applicable version:** 24 and later |
 
 <!--Del-->
 **Examples**
@@ -398,15 +398,15 @@ Creates an OS account. This API uses a promise to return the result.
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [204](../../errorcode-universal.md#204-access-denied-by-user-access-control-policy) | Access denied due to user access control policy. Possible causes:         1. The operation is restricted by the OS-account constraint.         2. The required privilege for the operation has not been granted.<br>**Applicable version:** 24 and later |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid localName, type or options. |
 | [12300004](../errorcode-account.md#12300004-account-already-exists) | Local name already exists.<br>**Applicable version:** 12 and later |
-| [12300005](../errorcode-account.md#12300005-multiple-users-not-supported) | Multi-user not supported. |
+| [12300005](../errorcode-account.md#12300005-unsupported-multi-user) | Multi-user not supported. |
 | [12300006](../errorcode-account.md#12300006-unsupported-account-type) | Unsupported account type. |
-| [12300007](../errorcode-account.md#12300007-account-count-reached-the-limit) | The number of accounts has reached the upper limit. |
-| [12300015](../errorcode-account.md#12300015-duplicate-short-name) | The short name already exists.<br>**Applicable version:** 12 and later |
-| [12300023](../errorcode-account.md#12300023-accounts-of-a-specified-type-reached-the-limit) | The number of accounts of the specified type has reached the upper limit.<br>**Applicable version:** 24 and later |
-| 12300024 | The specified OS account ID already exists. Suggested solutions: Use a different ID, or remove the existing OS account with the same ID and try again.<br>**Applicable version:** 26.1.0 and later |
+| [12300007](../errorcode-account.md#12300007-the-number-of-accounts-has-reached-the-upper-limit) | The number of accounts has reached the upper limit. |
+| [12300015](../errorcode-account.md#12300015-short-name-already-exists) | The short name already exists.<br>**Applicable version:** 12 and later |
+| [12300023](../errorcode-account.md#12300023-the-number-of-accounts-of-the-specified-type-has-reached-the-upper-limit) | The number of accounts of the specified type has reached the upper limit.<br>**Applicable version:** 24 and later |
+| [12300024](../errorcode-account.md#12300024-os-account-id-already-exists) | The specified OS account ID already exists. Suggested solutions: Use a different ID, or remove the existing OS account with the same ID and try again.<br>**Applicable version:** 26.1.0 and later |
 
 <!--Del-->
 **Examples**
@@ -473,13 +473,13 @@ Creates an OS account and associates it with the specified domain account. This 
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [204](../../errorcode-universal.md#204-access-denied-by-user-access-control-policy) | Access denied due to user access control policy. Possible causes:         1. The operation is restricted by the OS-account constraint.         2. The required privilege for the operation has not been granted.<br>**Applicable version:** 24 and later |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability;         3. A dependent service feature is not supported.<br>**Applicable version:** 12 and later |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid type or domainInfo. |
 | [12300004](../errorcode-account.md#12300004-account-already-exists) | Account already exists. |
-| [12300005](../errorcode-account.md#12300005-multiple-users-not-supported) | Multi-user not supported. |
+| [12300005](../errorcode-account.md#12300005-unsupported-multi-user) | Multi-user not supported. |
 | [12300006](../errorcode-account.md#12300006-unsupported-account-type) | Unsupported account type. |
-| [12300007](../errorcode-account.md#12300007-account-count-reached-the-limit) | The number of accounts has reached the upper limit. |
-| [12300023](../errorcode-account.md#12300023-accounts-of-a-specified-type-reached-the-limit) | The number of accounts of the specified type has reached the upper limit.<br>**Applicable version:** 24 and later |
+| [12300007](../errorcode-account.md#12300007-the-number-of-accounts-has-reached-the-upper-limit) | The number of accounts has reached the upper limit. |
+| [12300023](../errorcode-account.md#12300023-the-number-of-accounts-of-the-specified-type-has-reached-the-upper-limit) | The number of accounts of the specified type has reached the upper limit.<br>**Applicable version:** 24 and later |
 
 <!--Del-->
 **Examples**
@@ -547,15 +547,15 @@ Creates an OS account and associates it with the specified domain account. This 
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [204](../../errorcode-universal.md#204-access-denied-by-user-access-control-policy) | Access denied due to user access control policy. Possible causes:         1. The operation is restricted by the OS-account constraint.         2. The required privilege for the operation has not been granted.<br>**Applicable version:** 24 and later |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability;         3. A dependent service feature is not supported.<br>**Applicable version:** 12 and later |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid type, domainInfo or options. |
 | [12300004](../errorcode-account.md#12300004-account-already-exists) | Account already exists. |
-| [12300005](../errorcode-account.md#12300005-multiple-users-not-supported) | Multi-user not supported. |
+| [12300005](../errorcode-account.md#12300005-unsupported-multi-user) | Multi-user not supported. |
 | [12300006](../errorcode-account.md#12300006-unsupported-account-type) | Unsupported account type. |
-| [12300007](../errorcode-account.md#12300007-account-count-reached-the-limit) | The number of accounts has reached the upper limit. |
-| [12300015](../errorcode-account.md#12300015-duplicate-short-name) | The short name already exists.<br>**Applicable version:** 12 and later |
-| [12300023](../errorcode-account.md#12300023-accounts-of-a-specified-type-reached-the-limit) | The number of accounts of the specified type has reached the upper limit.<br>**Applicable version:** 24 and later |
-| 12300024 | The specified OS account ID already exists. Suggested solutions: Use a different ID, or remove the existing OS account with the same ID and try again.<br>**Applicable version:** 26.1.0 and later |
+| [12300007](../errorcode-account.md#12300007-the-number-of-accounts-has-reached-the-upper-limit) | The number of accounts has reached the upper limit. |
+| [12300015](../errorcode-account.md#12300015-short-name-already-exists) | The short name already exists.<br>**Applicable version:** 12 and later |
+| [12300023](../errorcode-account.md#12300023-the-number-of-accounts-of-the-specified-type-has-reached-the-upper-limit) | The number of accounts of the specified type has reached the upper limit.<br>**Applicable version:** 24 and later |
+| [12300024](../errorcode-account.md#12300024-os-account-id-already-exists) | The specified OS account ID already exists. Suggested solutions: Use a different ID, or remove the existing OS account with the same ID and try again.<br>**Applicable version:** 26.1.0 and later |
 
 <!--Del-->
 **Examples**
@@ -620,10 +620,10 @@ Deactivates an OS account. This API uses a promise to return the result.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 | [12300008](../errorcode-account.md#12300008-restricted-account) | Restricted Account. |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Service busy. Possible causes: The target account is being operated. |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Service busy. Possible causes: The target account is being operated. |
 
 <!--Del-->
 **Examples**
@@ -677,7 +677,7 @@ Obtains the bundle ID based on the specified UID. This API uses an asynchronous 
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid uid. |
 
 <!--Del-->
@@ -738,7 +738,7 @@ Obtains the bundle ID based on the specified UID. This API uses a promise to ret
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid uid. |
 
 <!--Del-->
@@ -853,8 +853,8 @@ Obtains all the enabled constraints of an OS account. This API uses a promise to
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 <!--Del-->
 **Examples**
@@ -916,8 +916,8 @@ Obtains the logical display ID of the specified foreground OS account. This API 
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
-| [12300017](../errorcode-account.md#12300017-foreground-os-account-not-found) | The foreground OS account is not found. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
+| [12300017](../errorcode-account.md#12300017-foreground-system-account-not-found) | The foreground OS account is not found. |
 
 <!--Del-->
 **Examples**
@@ -977,8 +977,8 @@ Obtains the ID of the foreground OS account running on a specified logical displ
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
-| [12300017](../errorcode-account.md#12300017-foreground-os-account-not-found) | The foreground OS account is not found. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
+| [12300017](../errorcode-account.md#12300017-foreground-system-account-not-found) | The foreground OS account is not found. |
 
 <!--Del-->
 **Examples**
@@ -1034,9 +1034,9 @@ Obtains the constraint source information of an OS account. This API uses an asy
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name or constraint. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 <!--Del-->
 **Examples**
@@ -1099,9 +1099,9 @@ Obtains the constraint source information of an OS account. This API uses a prom
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid name or constraint. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 <!--Del-->
 **Examples**
@@ -1156,9 +1156,9 @@ Obtains the profile photo of an OS account. This API uses an asynchronous callba
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid localId. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 <!--Del-->
 **Examples**
@@ -1222,9 +1222,9 @@ Obtains the profile photo of an OS account. This API uses a promise to return th
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid localId. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 <!--Del-->
 **Examples**
@@ -1286,8 +1286,8 @@ Obtains the type of a specified OS account. This API uses a promise to return th
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 <!--Del-->
 **Examples**
@@ -1341,7 +1341,7 @@ Checks whether the current process belongs to the main OS account. This API uses
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 
 <!--Del-->
 **Examples**
@@ -1396,7 +1396,7 @@ Checks whether the current process belongs to the main OS account. This API uses
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 
 <!--Del-->
 **Examples**
@@ -1455,8 +1455,8 @@ Checks whether an OS account is activated. This API uses a promise to return the
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 <!--Del-->
 **Examples**
@@ -1519,8 +1519,8 @@ Checks whether a constraint is enabled for an OS account. This API uses a promis
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 <!--Del-->
 **Examples**
@@ -1583,8 +1583,8 @@ Checks whether an OS account has been unlocked. This API uses a promise to retur
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 <!--Del-->
 **Examples**
@@ -1640,7 +1640,7 @@ Unsubscribes from the OS account activation states, including the states of the 
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid type or name. |
 
 <!--Del-->
@@ -1698,7 +1698,7 @@ Unsubscribes from the switchover between a foreground OS account and a backgroun
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid type. |
 
 <!--Del-->
@@ -1751,7 +1751,7 @@ Unsubscribes from the end of a switchover between a foreground OS account and a 
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid type. |
 
 <!--Del-->
@@ -1798,7 +1798,7 @@ Unsubscribes from constraint change events associated with the specified callbac
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 
 <!--Del-->
 **Examples**
@@ -1861,7 +1861,7 @@ Subscribes to the OS account activation states, including the states of the acco
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid type or name. |
 
 <!--Del-->
@@ -1919,7 +1919,7 @@ Subscribes to the switchover between a foreground OS account and a background OS
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid type. |
 
 <!--Del-->
@@ -1977,7 +1977,7 @@ Subscribes to the end of a switchover between a foreground OS account and a back
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid type. |
 
 <!--Del-->
@@ -2030,7 +2030,7 @@ Subscribes to one or more constraint change events of the OS account to which th
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | One or more constraints are invalid. |
 
 <!--Del-->
@@ -2085,7 +2085,7 @@ Queries information about all the OS accounts created. This API uses an asynchro
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 
 <!--Del-->
 **Examples**
@@ -2140,7 +2140,7 @@ Queries information about all the OS accounts created. This API uses a promise t
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 
 <!--Del-->
 **Examples**
@@ -2190,7 +2190,7 @@ Queries the maximum number of OS accounts allowed to log in to the system. This 
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 
 <!--Del-->
 **Examples**
@@ -2240,7 +2240,7 @@ Queries the maximum number of OS accounts that can be created. This API uses an 
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 
 <!--Del-->
 **Examples**
@@ -2292,7 +2292,7 @@ Queries the maximum number of OS accounts that can be created. This API uses a p
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 
 <!--Del-->
 **Examples**
@@ -2345,7 +2345,7 @@ Obtains information about the OS account to which the current process belongs. T
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 
 <!--Del-->
 **Examples**
@@ -2399,9 +2399,9 @@ Queries information about the OS account of the given ID. This API uses an async
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid localId. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 <!--Del-->
 **Examples**
@@ -2465,9 +2465,9 @@ Queries information about the OS account of the given ID. This API uses a promis
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid localId. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 
 <!--Del-->
 **Examples**
@@ -2525,11 +2525,11 @@ Removes an OS account. This API uses an asynchronous callback to return the resu
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [204](../../errorcode-universal.md#204-access-denied-by-user-access-control-policy) | Access denied due to user access control policy. Possible causes:         1. The operation is restricted by the OS-account constraint.         2. The required privilege for the operation has not been granted.<br>**Applicable version:** 24 and later |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid localId. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 | [12300008](../errorcode-account.md#12300008-restricted-account) | Restricted Account. |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Service busy. Possible causes: The target account is being operated on. |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Service busy. Possible causes: The target account is being operated on. |
 
 <!--Del-->
 **Examples**
@@ -2595,11 +2595,11 @@ Removes an OS account. This API uses a promise to return the result.
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [204](../../errorcode-universal.md#204-access-denied-by-user-access-control-policy) | Access denied due to user access control policy. Possible causes:         1. The operation is restricted by the OS-account constraint.         2. The required privilege for the operation has not been granted.<br>**Applicable version:** 24 and later |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid localId. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 | [12300008](../errorcode-account.md#12300008-restricted-account) | Restricted Account. |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Service busy. Possible causes: The target account is being operated. |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Service busy. Possible causes: The target account is being operated. |
 
 <!--Del-->
 **Examples**
@@ -2664,11 +2664,11 @@ Removes a specified OS account based on the options. This API uses a promise to 
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [204](../../errorcode-universal.md#204-access-denied-by-user-access-control-policy) | Access denied due to user access control policy. Possible causes:         1. The operation is restricted by the OS-account constraint.         2. The required privilege for the operation has not been granted. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid localId or options. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 | [12300008](../errorcode-account.md#12300008-restricted-account) | Restricted Account. |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Service busy. Possible causes: The target account is being operated on. |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Service busy. Possible causes: The target account is being operated on. |
 
 <!--Del-->
 **Examples**
@@ -2732,9 +2732,9 @@ Sets or removes constraints for an OS account. This API uses an asynchronous cal
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid localId or constraints. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 | [12300008](../errorcode-account.md#12300008-restricted-account) | Restricted Account. |
 
 <!--Del-->
@@ -2802,9 +2802,9 @@ Sets or removes constraints for an OS account. This API uses a promise to return
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid localId or constraints. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 | [12300008](../errorcode-account.md#12300008-restricted-account) | Restricted Account. |
 
 <!--Del-->
@@ -2863,9 +2863,9 @@ Sets the name of an OS account. This API uses an asynchronous callback to return
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid localId or localName. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 | [12300008](../errorcode-account.md#12300008-restricted-account) | Restricted Account. |
 
 <!--Del-->
@@ -2932,9 +2932,9 @@ Sets the name of an OS account. This API uses a promise to return the result.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid localId or localName. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 | [12300008](../errorcode-account.md#12300008-restricted-account) | Restricted Account. |
 
 <!--Del-->
@@ -2994,9 +2994,9 @@ Sets a profile photo for an OS account. This API uses an asynchronous callback t
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid localId or photo. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 | [12300008](../errorcode-account.md#12300008-restricted-account) | Restricted Account. |
 
 <!--Del-->
@@ -3066,9 +3066,9 @@ Sets a profile photo for an OS account. This API uses a promise to return the re
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid localId or photo. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 | [12300008](../errorcode-account.md#12300008-restricted-account) | Restricted Account. |
 
 <!--Del-->
@@ -3138,12 +3138,12 @@ Sets the type of a specified OS account. This API uses a promise to return the r
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [204](../../errorcode-universal.md#204-access-denied-by-user-access-control-policy) | Access denied due to user access control policy. Possible causes:         1. The operation is restricted by the OS-account constraint.         2. The required privilege for the operation has not been granted. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid type or options. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 | [12300008](../errorcode-account.md#12300008-restricted-account) | Restricted OS account. |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Service busy. Possible causes: The target account is being operated. |
-| [12300023](../errorcode-account.md#12300023-accounts-of-a-specified-type-reached-the-limit) | The number of accounts of the specified type has reached the upper limit. |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Service busy. Possible causes: The target account is being operated. |
+| [12300023](../errorcode-account.md#12300023-the-number-of-accounts-of-the-specified-type-has-reached-the-upper-limit) | The number of accounts of the specified type has reached the upper limit. |
 
 <!--Del-->
 **Examples**

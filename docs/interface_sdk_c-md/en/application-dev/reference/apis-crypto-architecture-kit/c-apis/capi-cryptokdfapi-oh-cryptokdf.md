@@ -6,7 +6,7 @@ typedef struct OH_CryptoKdf OH_CryptoKdf
 
 ## Overview
 
-KDF structure, representing a KDF context.
+Defines a KDF struct, which indicates the KDF context.
 
 <!--Device-typedef struct OH_CryptoKdf OH_CryptoKdf--><!--Device-typedef struct OH_CryptoKdf OH_CryptoKdf-End-->
 

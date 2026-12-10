@@ -12,7 +12,7 @@ import { shortcutManager } from '@kit.AbilityKit';
 function getShortcutInfoByAbility(bundleName: string, moduleName: string, abilityName: string, userId?: number, appIndex?: number): Array<ShortcutInfo>
 ```
 
-Queries the shortcut information of a specified UIAbility under a specified user.
+Queries the shortcut information of a specified UIAbility under a specified user. To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
 
 **Since:** 24
 

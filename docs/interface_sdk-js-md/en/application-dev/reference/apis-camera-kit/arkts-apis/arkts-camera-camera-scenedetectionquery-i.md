@@ -1,4 +1,4 @@
-# SceneDetectionQuery (System API)
+# SceneDetectionQuery
 
 ```TypeScript
 interface SceneDetectionQuery
@@ -6,13 +6,11 @@ interface SceneDetectionQuery
 
 Provides the scene detection and query capabilities.
 
-**Since:** 12
+**Since:** 26.1.0
 
 <!--Device-camera-interface SceneDetectionQuery--><!--Device-camera-interface SceneDetectionQuery-End-->
 
 **System capability:** SystemCapability.Multimedia.Camera.Core
-
-**System API:** This is a system API.
 
 ## Modules to Import
 
@@ -28,19 +26,19 @@ isSceneFeatureSupported(type: SceneFeatureType): boolean
 
 Checks whether a scene feature is supported.
 
-**Since:** 12
+**Since:** 26.1.0
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
 
 <!--Device-SceneDetectionQuery-isSceneFeatureSupported(type: SceneFeatureType): boolean--><!--Device-SceneDetectionQuery-isSceneFeatureSupported(type: SceneFeatureType): boolean-End-->
 
 **System capability:** SystemCapability.Multimedia.Camera.Core
 
-**System API:** This is a system API.
-
 **Parameters:**
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | [SceneFeatureType](arkts-camera-camera-scenefeaturetype-e-sys.md) | Yes | Scene feature. |
+| type | [SceneFeatureType](arkts-camera-camera-scenefeaturetype-e.md) | Yes | Scene feature. |
 
 **Return value:**
 
@@ -52,10 +50,8 @@ Checks whether a scene feature is supported.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Not System Application, only throw in session usage. |
 | [7400101](../errorcode-camera.md#7400101-invalid-parameter) | Parameter missing or parameter type incorrect. |
 
-<!--Del-->
 **Examples**
 
 ```TypeScript
@@ -64,5 +60,3 @@ function isSceneFeatureSupported(photoSessionForSys: camera.PhotoSessionForSys, 
   return isSupported;
 }
 ```
-
-<!--DelEnd-->

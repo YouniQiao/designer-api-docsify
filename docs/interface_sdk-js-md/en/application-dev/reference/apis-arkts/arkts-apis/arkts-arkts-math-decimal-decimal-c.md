@@ -68,12 +68,6 @@ Return a new Decimal whose value is the absolute value of `n`.
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
 
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
-
 ## acos
 
 ```TypeScript
@@ -134,7 +128,6 @@ Return a new Decimal whose value is the arccosine in radians of `n`.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 | [10200060](../errorcode-utils.md#10200060-precision-limit-is-exceeded) | Precision limit exceeded. |
 
 ## acosh
@@ -197,7 +190,6 @@ Return a new Decimal whose value is the inverse of the hyperbolic cosine of `n`,
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 | [10200060](../errorcode-utils.md#10200060-precision-limit-is-exceeded) | Precision limit exceeded. |
 
 ## add
@@ -228,12 +220,6 @@ Return a new Decimal whose value is the value of this Decimal plus `n`, rounded 
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
 
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
-
 ## add
 
 ```TypeScript
@@ -262,12 +248,6 @@ Return a new Decimal whose value is the sum of `x` and `y`, rounded to `precisio
 | Type | Description |
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
-
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 
 ## asin
 
@@ -329,7 +309,6 @@ Return a new Decimal whose value is the arcsine in radians of `n`, rounded to `p
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 | [10200060](../errorcode-utils.md#10200060-precision-limit-is-exceeded) | Precision limit exceeded. |
 
 ## asinh
@@ -392,7 +371,6 @@ Return a new Decimal whose value is the inverse of the hyperbolic sine of `n`, r
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 | [10200060](../errorcode-utils.md#10200060-precision-limit-is-exceeded) | Precision limit exceeded. |
 
 ## atan
@@ -455,7 +433,6 @@ Return a new Decimal whose value is the arctangent in radians of `n`, rounded to
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 | [10200060](../errorcode-utils.md#10200060-precision-limit-is-exceeded) | Precision limit exceeded. |
 
 ## atan2
@@ -491,7 +468,6 @@ Return a new Decimal whose value is the arctangent in radians of `y/x` in the ra
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 | [10200060](../errorcode-utils.md#10200060-precision-limit-is-exceeded) | Precision limit exceeded. |
 
 ## atanh
@@ -554,7 +530,6 @@ Return a new Decimal whose value is the inverse of the hyperbolic tangent of `n`
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 | [10200060](../errorcode-utils.md#10200060-precision-limit-is-exceeded) | Precision limit exceeded. |
 
 ## cbrt
@@ -607,12 +582,6 @@ Return a new Decimal whose value is the cube root of `n`, rounded to `precision`
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
 
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
-
 ## ceil
 
 ```TypeScript
@@ -663,12 +632,6 @@ Return a new Decimal whose value is `n` rounded to an integer using `ROUND_CEIL`
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
 
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
-
 ## clamp
 
 ```TypeScript
@@ -702,7 +665,6 @@ Return a new Decimal whose value is the value of this Decimal clamped to the ran
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 | [10200001](../errorcode-utils.md#10200001-value-out-of-range) | The value of `min` is out of range. |
 
 ## clamp
@@ -739,7 +701,6 @@ Return a new Decimal whose value is `n` clamped to the range delineated by `min`
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 | [10200001](../errorcode-utils.md#10200001-value-out-of-range) | The value of `min` is out of range. |
 
 ## comparedTo
@@ -770,12 +731,6 @@ Return 1 if the value of this Decimal is greater than the value of `n`, -1 if th
 | --- | --- |
 | number | the number type |
 
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
-
 ## constructor
 
 ```TypeScript
@@ -797,12 +752,6 @@ Return a new Decimal whose value is the absolute value of this Decimal.
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | n | [Value](arkts-arkts-value-t.md) | Yes | {double &#124; string &#124; Decimal} |
-
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 
 ## cos
 
@@ -854,12 +803,6 @@ Return a new Decimal whose value is the cosine of `n`, rounded to `precision` si
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
 
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
-
 ## cosh
 
 ```TypeScript
@@ -909,12 +852,6 @@ Return a new Decimal whose value is the hyperbolic cosine of `n`, rounded to pre
 | Type | Description |
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
-
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 
 ## decimalPlaces
 
@@ -966,12 +903,6 @@ Return a new Decimal whose value is the value of this Decimal divided by `n`, ro
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
 
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
-
 ## div
 
 ```TypeScript
@@ -1001,12 +932,6 @@ Return a new Decimal whose value is `x` divided by `y`, rounded to `precision` s
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
 
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
-
 ## dividedToIntegerBy
 
 ```TypeScript
@@ -1035,12 +960,6 @@ Return a new Decimal whose value is the integer part of dividing the value of th
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
 
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
-
 ## equals
 
 ```TypeScript
@@ -1068,12 +987,6 @@ Return true if the value of this Decimal is equal to the value of `n`, otherwise
 | Type | Description |
 | --- | --- |
 | boolean | the boolean type |
-
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 
 ## exp
 
@@ -1135,7 +1048,6 @@ Return a new Decimal whose value is the natural exponential of `n`, rounded to `
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 | [10200060](../errorcode-utils.md#10200060-precision-limit-is-exceeded) | Precision limit exceeded. |
 
 ## floor
@@ -1188,12 +1100,6 @@ Return a new Decimal whose value is `n` round to an integer using `ROUND_FLOOR`.
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
 
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
-
 ## greaterThan
 
 ```TypeScript
@@ -1221,12 +1127,6 @@ Return true if the value of this Decimal is greater than the value of `n`, other
 | Type | Description |
 | --- | --- |
 | boolean | the boolean type |
-
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 
 ## greaterThanOrEqualTo
 
@@ -1256,12 +1156,6 @@ Return true if the value of this Decimal is greater than or equal to the value o
 | --- | --- |
 | boolean | the boolean type |
 
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
-
 ## hypot
 
 ```TypeScript
@@ -1289,12 +1183,6 @@ Return a new Decimal whose value is the square root of the sum of the squares of
 | Type | Description |
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
-
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 
 ## isFinite
 
@@ -1456,12 +1344,6 @@ Return true if the value of this Decimal is less than `n`, otherwise return fals
 | --- | --- |
 | boolean | the boolean type |
 
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
-
 ## lessThanOrEqualTo
 
 ```TypeScript
@@ -1489,12 +1371,6 @@ Return true if the value of this Decimal is less than or equal to `n`, otherwise
 | Type | Description |
 | --- | --- |
 | boolean | the boolean type |
-
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 
 ## ln
 
@@ -1556,7 +1432,6 @@ Return a new Decimal whose value is the natural logarithm of `n`, rounded to `pr
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 | [10200060](../errorcode-utils.md#10200060-precision-limit-is-exceeded) | Precision limit exceeded. |
 
 ## log
@@ -1591,7 +1466,6 @@ Return the logarithm of the value of this Decimal to the specified base, rounded
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 | [10200060](../errorcode-utils.md#10200060-precision-limit-is-exceeded) | Precision limit exceeded. |
 
 ## log
@@ -1627,7 +1501,6 @@ Return a new Decimal whose value is the log of `n` to the base `base`, rounded t
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 | [10200060](../errorcode-utils.md#10200060-precision-limit-is-exceeded) | Precision limit exceeded. |
 
 ## log10
@@ -1662,7 +1535,6 @@ Return a new Decimal whose value is the base 10 logarithm of `n`, rounded to `pr
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 | [10200060](../errorcode-utils.md#10200060-precision-limit-is-exceeded) | Precision limit exceeded. |
 
 ## log2
@@ -1697,7 +1569,6 @@ Return a new Decimal whose value is the base 2 logarithm of `n`, rounded to `pre
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 | [10200060](../errorcode-utils.md#10200060-precision-limit-is-exceeded) | Precision limit exceeded. |
 
 ## max
@@ -1728,12 +1599,6 @@ Return a new Decimal whose value is the maximum of the arguments.
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
 
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
-
 ## min
 
 ```TypeScript
@@ -1762,12 +1627,6 @@ Return a new Decimal whose value is the minimum of the arguments.
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
 
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
-
 ## mod
 
 ```TypeScript
@@ -1795,12 +1654,6 @@ Return a new Decimal whose value is the value of this Decimal modulo `n`, rounde
 | Type | Description |
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
-
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 
 ## mod
 
@@ -1831,12 +1684,6 @@ Return a new Decimal whose value is `x` modulo `y`, rounded to `precision` signi
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
 
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
-
 ## mul
 
 ```TypeScript
@@ -1864,12 +1711,6 @@ Return a new Decimal whose value is this Decimal times `n`, rounded to `precisio
 | Type | Description |
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
-
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 
 ## mul
 
@@ -1899,12 +1740,6 @@ Return a new Decimal whose value is `x` multiplied by `y`, rounded to `precision
 | Type | Description |
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
-
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 
 ## negate
 
@@ -1960,7 +1795,6 @@ Return a new Decimal whose value is the value of this Decimal raised to the powe
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 | [10200060](../errorcode-utils.md#10200060-precision-limit-is-exceeded) | Precision limit exceeded. |
 
 ## pow
@@ -1996,7 +1830,6 @@ Return a new Decimal whose value is `base` raised to the power `exponent`, round
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 | [10200060](../errorcode-utils.md#10200060-precision-limit-is-exceeded) | Precision limit exceeded. |
 
 ## precision
@@ -2116,7 +1949,6 @@ Returns a new Decimal with a random value equal to or greater than 0 and less th
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 | [10200061](../errorcode-utils.md#10200061-encryption-method-is-unavailable) | Crypto unavailable. |
 
 ## round
@@ -2147,12 +1979,6 @@ Return a new Decimal whose value is `n` rounded to an integer using rounding mod
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
 
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
-
 ## set
 
 ```TypeScript
@@ -2179,7 +2005,6 @@ Configures the 'global' settings for this particular Decimal constructor.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 | [10200001](../errorcode-utils.md#10200001-value-out-of-range) | The value of `DecimalConfig.properties` is out of range. |
 | [10200061](../errorcode-utils.md#10200061-encryption-method-is-unavailable) | Crypto unavailable. |
 
@@ -2211,12 +2036,6 @@ Return the sign of the passed value to the method. 1 if x &gt; 0, -1 if x &lt; 0
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type<br>**Since:** 12 - 17 |
 | number | the Decimal type<br>**Since:** 18 |
-
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 
 ## sin
 
@@ -2268,12 +2087,6 @@ Return a new Decimal whose value is the sine of `n`, rounded to `precision` sign
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
 
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
-
 ## sinh
 
 ```TypeScript
@@ -2323,12 +2136,6 @@ Return a new Decimal whose value is the hyperbolic sine of `n`, rounded to `prec
 | Type | Description |
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
-
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 
 ## sqrt
 
@@ -2380,12 +2187,6 @@ Return a new Decimal whose value is the square root of `n`, rounded to `precisio
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
 
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
-
 ## sub
 
 ```TypeScript
@@ -2413,12 +2214,6 @@ Return a new Decimal whose value is the value of this Decimal minus `n`, rounded
 | Type | Description |
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
-
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 
 ## sub
 
@@ -2449,12 +2244,6 @@ Return a new Decimal whose value is `x` minus `y`, rounded to `precision` signif
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
 
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
-
 ## sum
 
 ```TypeScript
@@ -2484,12 +2273,6 @@ Only the result is rounded, not the intermediate calculations.
 | Type | Description |
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
-
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 
 ## tan
 
@@ -2541,12 +2324,6 @@ Return a new Decimal whose value is the tangent of `n`, rounded to `precision` s
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
 
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
-
 ## tanh
 
 ```TypeScript
@@ -2596,12 +2373,6 @@ Return a new Decimal whose value is the hyperbolic tangent of `n`, rounded to `p
 | Type | Description |
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
-
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 
 ## toBinary
 
@@ -3017,12 +2788,6 @@ Return an array representing the value of this Decimal as a simple fraction with
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md)[] | the Decimal[] type |
 
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
-
 ## toHexadecimal
 
 ```TypeScript
@@ -3142,12 +2907,6 @@ Returns a new Decimal whose value is the nearest multiple of `n`.
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
 
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
-
 ## toNearest
 
 ```TypeScript
@@ -3181,7 +2940,6 @@ Returns a new Decimal whose value is the nearest multiple of `n` in the directio
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 | [10200001](../errorcode-utils.md#10200001-value-out-of-range) | The value of `rounding` is out of range. |
 
 ## toNumber
@@ -3550,12 +3308,6 @@ Return a new Decimal whose value is `n` truncated to an integer.
 | Type | Description |
 | --- | --- |
 | [Decimal](arkts-arkts-math-decimal-decimal-c.md) | the Decimal type |
-
-**Error codes:**
-
-| Error Code ID | Error Message |
-| --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Incorrect parameter types;         2. Parameter verification failed. |
 
 ## valueOf
 

@@ -6,7 +6,7 @@ typedef struct OH_CryptoKeyPair OH_CryptoKeyPair
 
 ## Overview
 
-Key pair structure, representing a key pair.
+Defines a struct for an asymmetric key pair.
 
 <!--Device-typedef struct OH_CryptoKeyPair OH_CryptoKeyPair--><!--Device-typedef struct OH_CryptoKeyPair OH_CryptoKeyPair-End-->
 

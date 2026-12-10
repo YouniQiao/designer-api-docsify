@@ -137,6 +137,8 @@
   <!--Del-->
   - [IntervalInfo(system api)](arkts-medialibrary-photoaccesshelper-intervalinfo-i-sys.md)<!--DelEnd-->
   <!--Del-->
+  - [LivePhoto4dCapability(system api)](arkts-medialibrary-photoaccesshelper-livephoto4dcapability-i-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [LocalEnhancementTaskState(system api)](arkts-medialibrary-photoaccesshelper-localenhancementtaskstate-i-sys.md)<!--DelEnd-->
   - [MediaAssetDataHandler](arkts-medialibrary-photoaccesshelper-mediaassetdatahandler-i.md)
   - [MediaAssetProgressHandler](arkts-medialibrary-photoaccesshelper-mediaassetprogresshandler-i.md)
@@ -189,6 +191,8 @@
   - [SharedAlbumAsset(system api)](arkts-medialibrary-photoaccesshelper-sharedalbumasset-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [SharedPhotoAsset(system api)](arkts-medialibrary-photoaccesshelper-sharedphotoasset-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [TemporaryCompatibleConfig(system api)](arkts-medialibrary-photoaccesshelper-temporarycompatibleconfig-i-sys.md)<!--DelEnd-->
   - [TextContextInfo](arkts-medialibrary-photoaccesshelper-textcontextinfo-i.md)
   <!--Del-->
   - [ToolCancelConfig(system api)](arkts-medialibrary-photoaccesshelper-toolcancelconfig-i-sys.md)<!--DelEnd-->

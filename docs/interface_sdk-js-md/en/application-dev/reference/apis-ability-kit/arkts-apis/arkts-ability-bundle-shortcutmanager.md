@@ -29,12 +29,12 @@ import { shortcutManager } from '@kit.AbilityKit';
 
 | Name | Description |
 | --- | --- |
-| [addDesktopShortcutInfo](arkts-ability-shortcutmanager-adddesktopshortcutinfo-f-sys.md#adddesktopshortcutinfo-1) | Adds a shortcut for the given user. This API uses a promise to return the result. |
+| [addDesktopShortcutInfo](arkts-ability-shortcutmanager-adddesktopshortcutinfo-f-sys.md#adddesktopshortcutinfo-1) | Adds a shortcut for the given user. This API uses a promise to return the result. To add shortcuts for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted. |
 | [addDynamicShortcutInfos](arkts-ability-shortcutmanager-adddynamicshortcutinfos-f-sys.md#adddynamicshortcutinfos-1) | Adds dynamic shortcuts for the given user. |
 | [deleteDesktopShortcutInfo](arkts-ability-shortcutmanager-deletedesktopshortcutinfo-f-sys.md#deletedesktopshortcutinfo-1) | Deletes a shortcut for the given user. This API uses a promise to return the result. |
 | [deleteDynamicShortcutInfos](arkts-ability-shortcutmanager-deletedynamicshortcutinfos-f-sys.md#deletedynamicshortcutinfos-1) | Deletes dynamic shortcuts. |
-| [getAllDesktopShortcutInfo](arkts-ability-shortcutmanager-getalldesktopshortcutinfo-f-sys.md#getalldesktopshortcutinfo-1) | Obtains the information about all shortcuts of the given user. |
-| [getShortcutInfoByAbility](arkts-ability-shortcutmanager-getshortcutinfobyability-f-sys.md#getshortcutinfobyability-1) | Queries the shortcut information of a specified UIAbility under a specified user. |
+| [getAllDesktopShortcutInfo](arkts-ability-shortcutmanager-getalldesktopshortcutinfo-f-sys.md#getalldesktopshortcutinfo-1) | Obtains the information about all shortcuts of the given user. To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted. |
+| [getShortcutInfoByAbility](arkts-ability-shortcutmanager-getshortcutinfobyability-f-sys.md#getshortcutinfobyability-1) | Queries the shortcut information of a specified UIAbility under a specified user. To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted. |
 | [setShortcutsEnabled](arkts-ability-shortcutmanager-setshortcutsenabled-f-sys.md#setshortcutsenabled-1) | Enables or disables the specified static shortcuts. This API uses a promise to return the result. |
 | [updateDesktopShortcutInfo](arkts-ability-shortcutmanager-updatedesktopshortcutinfo-f-sys.md#updatedesktopshortcutinfo-1) | Updates the shortcut information of the specified user. This API uses a promise to return the result. |
 <!--DelEnd-->

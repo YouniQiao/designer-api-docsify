@@ -8,6 +8,10 @@ Defines the add form options.
 
 **Since:** 12
 
+**Deprecated since:** 26.1.0
+
+**Substitutes:** [openFormManager](../../apis-form-kit/arkts-apis/arkts-form-formprovider-openformmanager-f.md)
+
 <!--Device-unnamed-export interface AddFormOptions--><!--Device-unnamed-export interface AddFormOptions-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
@@ -30,6 +34,10 @@ The callback is used to return the form id.
 
 **Since:** 12
 
+**Deprecated since:** 26.1.0
+
+**Substitutes:** [openFormManager](../../apis-form-kit/arkts-apis/arkts-form-formprovider-openformmanager-f.md)
+
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
 <!--Device-AddFormOptions-callback?: AsyncCallback<string>--><!--Device-AddFormOptions-callback?: AsyncCallback<string>-End-->
@@ -48,6 +56,10 @@ Indicates the form data.
 
 **Since:** 12
 
+**Deprecated since:** 26.1.0
+
+**Substitutes:** [openFormManager](../../apis-form-kit/arkts-apis/arkts-form-formprovider-openformmanager-f.md)
+
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
 <!--Device-AddFormOptions-formBindingData?: formBindingData.FormBindingData--><!--Device-AddFormOptions-formBindingData?: formBindingData.FormBindingData-End-->
@@ -65,6 +77,10 @@ The style of the menu item.
 **Type:** [FormMenuItemStyle](arkts-arkui-arkui-advanced-formmenu-formmenuitemstyle-i.md)
 
 **Since:** 12
+
+**Deprecated since:** 26.1.0
+
+**Substitutes:** [openFormManager](../../apis-form-kit/arkts-apis/arkts-form-formprovider-openformmanager-f.md)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 

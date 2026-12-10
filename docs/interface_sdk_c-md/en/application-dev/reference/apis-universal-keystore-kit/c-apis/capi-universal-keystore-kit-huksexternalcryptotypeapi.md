@@ -2,7 +2,7 @@
 
 ## Overview
 
-Defines the macros, enumerated values, data structures, used by OpenHarmony Universal KeyStore (HUKS) APIs.
+定义通用密钥库（HUKS）针对外部密钥管理扩展使用的宏、枚举值和数据结构。
 
 **System capability**: SystemCapability.Security.Huks.CryptoExtension
 

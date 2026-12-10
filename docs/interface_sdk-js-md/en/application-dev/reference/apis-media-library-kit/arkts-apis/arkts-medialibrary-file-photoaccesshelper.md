@@ -145,6 +145,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 | [FusionAssetsInfo](arkts-medialibrary-photoaccesshelper-fusionassetsinfo-i-sys.md) | Fusion assets information. |
 | [GalleryFormInfo](arkts-medialibrary-photoaccesshelper-galleryforminfo-i-sys.md) | Defines the Gallery widget information. |
 | [IntervalInfo](arkts-medialibrary-photoaccesshelper-intervalinfo-i-sys.md) | Interval information. |
+| [LivePhoto4dCapability](arkts-medialibrary-photoaccesshelper-livephoto4dcapability-i-sys.md) | App adaptation to dynamic photos longer than 4s in the video. |
 | [LocalEnhancementTaskState](arkts-medialibrary-photoaccesshelper-localenhancementtaskstate-i-sys.md) | Local AI-enhanced task status. |
 | [MovingPhoto](arkts-medialibrary-photoaccesshelper-movingphoto-i-sys.md) | MovingPhoto provides APIs for managing a moving photo instance. |
 | [Options](arkts-medialibrary-photoaccesshelper-options-i-sys.md) | Provides APIs for input Options. |
@@ -165,6 +166,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 | [SearchSuggestionResult](arkts-medialibrary-photoaccesshelper-searchsuggestionresult-i-sys.md) | Search suggestion result. |
 | [SharedAlbumAsset](arkts-medialibrary-photoaccesshelper-sharedalbumasset-i-sys.md) | Defines the shared album asset |
 | [SharedPhotoAsset](arkts-medialibrary-photoaccesshelper-sharedphotoasset-i-sys.md) | Describes the information about a shared media asset. |
+| [TemporaryCompatibleConfig](arkts-medialibrary-photoaccesshelper-temporarycompatibleconfig-i-sys.md) | Configuration for generating a compatible transcoding file. |
 | [ToolCancelConfig](arkts-medialibrary-photoaccesshelper-toolcancelconfig-i-sys.md) | Configuration for canceling an analysis tool. |
 | [ToolInvokeConfig](arkts-medialibrary-photoaccesshelper-toolinvokeconfig-i-sys.md) | Configuration for invoking an analysis tool. |
 <!--DelEnd-->

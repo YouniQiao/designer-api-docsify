@@ -58,11 +58,11 @@ Creates an OS account sub-profile. This API uses a promise to return the result.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | The OS account not found. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | The OS account not found. |
 | [12300008](../errorcode-account.md#12300008-restricted-account) | Restricted OS account. |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Service busy. Possible causes: The target OS account is being operated. |
-| [12300402](../errorcode-account.md#12300402-number-of-os-account-sub-profiles-has-reached-the-upper-limit) | The number of sub-profiles under the OS account has reached limit. |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Service busy. Possible causes: The target OS account is being operated. |
+| [12300402](../errorcode-account.md#12300402-the-number-of-sub-identity-profiles-under-the-system-account-has-reached-the-upper-limit) | The number of sub-profiles under the OS account has reached limit. |
 
 <!--Del-->
 **Examples**
@@ -127,11 +127,11 @@ Deletes an OS account sub-profile. This API uses a promise to return the result.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Service busy. Possible causes: The OS account or sub-profile is being operated. |
-| [12300401](../errorcode-account.md#12300401-os-account-sub-profile-not-found) | Sub-profile not found. |
-| [12300403](../errorcode-account.md#12300403-restricted-os-account-sub-profile) | Restricted sub-profile cannot be deleted. |
-| [12300404](../errorcode-account.md#12300404-foreground-sub-profile-of-the-os-account-cannot-be-deleted) | The foreground sub-profile cannot be deleted. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Service busy. Possible causes: The OS account or sub-profile is being operated. |
+| [12300401](../errorcode-account.md#12300401-system-account-sub-identity-profile-does-not-exist) | Sub-profile not found. |
+| [12300403](../errorcode-account.md#12300403-restricted-system-account-sub-identity-profile) | Restricted sub-profile cannot be deleted. |
+| [12300404](../errorcode-account.md#12300404-the-foreground-sub-identity-profile-of-the-system-account-cannot-be-deleted) | The foreground sub-profile cannot be deleted. |
 
 <!--Del-->
 **Examples**
@@ -187,8 +187,8 @@ Obtains the foreground sub-profile ID of the OS account of the caller. This API 
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
-| [12300401](../errorcode-account.md#12300401-os-account-sub-profile-not-found) | Sub-profile not found. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
+| [12300401](../errorcode-account.md#12300401-system-account-sub-identity-profile-does-not-exist) | Sub-profile not found. |
 
 <!--Del-->
 **Examples**
@@ -246,9 +246,9 @@ Obtains the foreground sub-profile ID of the specified OS account. This API uses
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | OS account not found. |
-| [12300401](../errorcode-account.md#12300401-os-account-sub-profile-not-found) | The foreground sub-profile not found. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | OS account not found. |
+| [12300401](../errorcode-account.md#12300401-system-account-sub-identity-profile-does-not-exist) | The foreground sub-profile not found. |
 
 <!--Del-->
 **Examples**
@@ -309,8 +309,8 @@ Obtains the local ID of the OS account of a sub-profile. This API uses a promise
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
-| [12300401](../errorcode-account.md#12300401-os-account-sub-profile-not-found) | Sub-profile not found. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
+| [12300401](../errorcode-account.md#12300401-system-account-sub-identity-profile-does-not-exist) | Sub-profile not found. |
 
 <!--Del-->
 **Examples**
@@ -374,8 +374,8 @@ Obtains the sub-profile of the OS account of the caller. This API uses a promise
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
-| [12300401](../errorcode-account.md#12300401-os-account-sub-profile-not-found) | Sub-profile not found. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
+| [12300401](../errorcode-account.md#12300401-system-account-sub-identity-profile-does-not-exist) | Sub-profile not found. |
 
 <!--Del-->
 **Examples**
@@ -440,8 +440,8 @@ Obtains the sub-profile of the specified OS account. This API uses a promise to 
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
-| [12300401](../errorcode-account.md#12300401-os-account-sub-profile-not-found) | Sub-profile not found. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
+| [12300401](../errorcode-account.md#12300401-system-account-sub-identity-profile-does-not-exist) | Sub-profile not found. |
 
 <!--Del-->
 **Examples**
@@ -500,7 +500,7 @@ Obtains the sub-profile IDs of the OS account of the caller. This API uses a pro
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 
 <!--Del-->
 **Examples**
@@ -561,8 +561,8 @@ Obtains the sub-profile IDs of the specified OS account. This API uses a promise
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | OS account not found. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | OS account not found. |
 
 <!--Del-->
 **Examples**
@@ -617,7 +617,7 @@ Unsubscribes from OS account sub-profile events. This API uses an asynchronous c
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 
 <!--Del-->
 **Examples**
@@ -668,7 +668,7 @@ Subscribes to OS account sub-profile events. This API uses an asynchronous callb
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid event. |
 
 <!--Del-->
@@ -732,11 +732,11 @@ Switches to an OS account sub-profile. This API uses a promise to return the res
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
-| [12300010](../errorcode-account.md#12300010-account-service-not-respond) | Service busy. Possible causes: The OS account or sub-profile is being operated. |
-| [12300401](../errorcode-account.md#12300401-os-account-sub-profile-not-found) | Sub-profile not found. |
-| [12300403](../errorcode-account.md#12300403-restricted-os-account-sub-profile) | Restricted sub-profile cannot be switched to foreground. |
-| [12300405](../errorcode-account.md#12300405-foreground-sub-profile-with-a-logged-in-distributed-account-cannot-be-directly-switched-to-the-background) | The foreground sub-profile bound with a logged-in distributed account cannot be directly switched to background. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
+| [12300010](../errorcode-account.md#12300010-account-service-busy) | Service busy. Possible causes: The OS account or sub-profile is being operated. |
+| [12300401](../errorcode-account.md#12300401-system-account-sub-identity-profile-does-not-exist) | Sub-profile not found. |
+| [12300403](../errorcode-account.md#12300403-restricted-system-account-sub-identity-profile) | Restricted sub-profile cannot be switched to foreground. |
+| [12300405](../errorcode-account.md#12300405-the-foreground-sub-identity-of-a-logged-in-distributed-account-cannot-be-directly-switched-to-the-background) | The foreground sub-profile bound with a logged-in distributed account cannot be directly switched to background. |
 
 <!--Del-->
 **Examples**

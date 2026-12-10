@@ -352,7 +352,7 @@ enum OH_AudioStream_SourceType
 | -- | -- |
 | AUDIOSTREAM_SOURCE_TYPE_INVALID = -1 | 无效类型。<br>**起始版本：** 10<br><!--Device-AUDIOSTREAM_SOURCE_TYPE_INVALID = -1--><!--Device-AUDIOSTREAM_SOURCE_TYPE_INVALID = -1-End--> |
 | AUDIOSTREAM_SOURCE_TYPE_MIC = 0 | 常规麦克风录音。<br>**起始版本：** 10<br><!--Device-AUDIOSTREAM_SOURCE_TYPE_MIC = 0--><!--Device-AUDIOSTREAM_SOURCE_TYPE_MIC = 0-End--> |
-| AUDIOSTREAM_SOURCE_TYPE_VOICE_RECOGNITION = 1 | 语音识别。<br>**起始版本：** 10<br><!--Device-AUDIOSTREAM_SOURCE_TYPE_VOICE_RECOGNITION = 1--><!--Device-AUDIOSTREAM_SOURCE_TYPE_VOICE_RECOGNITION = 1-End--> |
+| AUDIOSTREAM_SOURCE_TYPE_VOICE_RECOGNITION = 1 | 语音识别。 本类型的录音策略优先考虑时延。在使用无线耳机的情况，系统优先选择本机麦克风作为录音设备， 推荐用于语音输入法、语音翻译等单次语音识别的半双工（Half Duplex）场景。 从API版本26.1.0开始，对于AI语音助手等AI连续语音对话的全双工（Full Duplex）场景， 推荐使用[AUDIOSTREAM_SOURCE_TYPE_AI_CONVERSATION](capi-native-audiostream-base-h.md#oh_audiostream_sourcetype)，其录音设备选择策略优先 跟随输出设备，有更佳的回声消除效果。<br>**起始版本：** 10<br><!--Device-AUDIOSTREAM_SOURCE_TYPE_VOICE_RECOGNITION = 1--><!--Device-AUDIOSTREAM_SOURCE_TYPE_VOICE_RECOGNITION = 1-End--> |
 | AUDIOSTREAM_SOURCE_TYPE_PLAYBACK_CAPTURE = 2 | 内录（录制设备内部应用的声音）。<br>**起始版本：** 10<br>**废弃版本：** 12<br>**替代接口：** OH_AVScreenCapture in native interface.<br><!--Device-AUDIOSTREAM_SOURCE_TYPE_PLAYBACK_CAPTURE = 2--><!--Device-AUDIOSTREAM_SOURCE_TYPE_PLAYBACK_CAPTURE = 2-End--> |
 | AUDIOSTREAM_SOURCE_TYPE_VOICE_COMMUNICATION = 7 | 语音通话。<br>**起始版本：** 10<br><!--Device-AUDIOSTREAM_SOURCE_TYPE_VOICE_COMMUNICATION = 7--><!--Device-AUDIOSTREAM_SOURCE_TYPE_VOICE_COMMUNICATION = 7-End--> |
 | AUDIOSTREAM_SOURCE_TYPE_VOICE_MESSAGE = 10 | 语音消息。<br>**起始版本：** 12<br><!--Device-AUDIOSTREAM_SOURCE_TYPE_VOICE_MESSAGE = 10--><!--Device-AUDIOSTREAM_SOURCE_TYPE_VOICE_MESSAGE = 10-End--> |
@@ -360,6 +360,7 @@ enum OH_AudioStream_SourceType
 | AUDIOSTREAM_SOURCE_TYPE_UNPROCESSED = 14 | 麦克风纯净录音（系统不做任何算法处理）。<br>**起始版本：** 14<br><!--Device-AUDIOSTREAM_SOURCE_TYPE_UNPROCESSED = 14--><!--Device-AUDIOSTREAM_SOURCE_TYPE_UNPROCESSED = 14-End--> |
 | AUDIOSTREAM_SOURCE_TYPE_LIVE = 17 | 直播。<br>**起始版本：** 20<br><!--Device-AUDIOSTREAM_SOURCE_TYPE_LIVE = 17--><!--Device-AUDIOSTREAM_SOURCE_TYPE_LIVE = 17-End--> |
 | AUDIOSTREAM_SOURCE_TYPE_VOICE_DOWNLINK = 22 | 蜂窝通话下行录音（通话中对方声音）。使用此输入流的音频采集器应在蜂窝通话开始后创建。 使用[OH_AudioStreamBuilder_GenerateCapturer](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_generatecapturer)创建采集流时需要ohos. permission.CAPTURE_PLAYBACK_DOWNLINK权限，否则函数将返回错误。<br>**起始版本：** 26.0.0<br><!--Device-AUDIOSTREAM_SOURCE_TYPE_VOICE_DOWNLINK = 22--><!--Device-AUDIOSTREAM_SOURCE_TYPE_VOICE_DOWNLINK = 22-End--> |
+| AUDIOSTREAM_SOURCE_TYPE_AI_CONVERSATION = 23 | AI对话。 同为语音类型的[AUDIOSTREAM_SOURCE_TYPE_VOICE_RECOGNITION](capi-native-audiostream-base-h.md#oh_audiostream_sourcetype)，录音策略优先考虑时延。 在使用无线耳机的情况，系统优先选择本机麦克风作为录音设备， 推荐用于语音输入法、语音翻译等单次语音识别的半双工（Half Duplex）场景。 而本AI对话类型的录音策略优先考虑语音对话交互体验，录音设备选择优先跟随输出设备，以保障回声消除的效果， 推荐用于AI语音助手等AI连续对话的全双工（Full Duplex）场景。<br>**起始版本：** 26.1.0<br><!--Device-AUDIOSTREAM_SOURCE_TYPE_AI_CONVERSATION = 23--><!--Device-AUDIOSTREAM_SOURCE_TYPE_AI_CONVERSATION = 23-End--> |
 
 ### OH_AudioInterrupt_Mode
 

@@ -14,6 +14,10 @@ function getShortcutInfoByAbility(bundleName: string, moduleName: string, abilit
 
 查询指定用户下指定UIAbility的快捷方式信息。
 
+> **说明：** 
+> 
+> 跨用户查询时还需要 ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS。
+
 **起始版本：** 24
 
 **需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED or (ohos.permission.GET_BUNDLE_INFO_PRIVILEGED and ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS)

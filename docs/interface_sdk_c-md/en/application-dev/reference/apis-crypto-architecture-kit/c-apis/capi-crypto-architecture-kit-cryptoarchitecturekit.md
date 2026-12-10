@@ -2,7 +2,7 @@
 
 ## Overview
 
-Provides a unified entry point for crypto header files for developer convenience.
+Provides a unified entry for crypto header files.
 
 **System capability**: SystemCapability.Security.CryptoFramework
 
@@ -12,4 +12,4 @@ Provides a unified entry point for crypto header files for developer convenience
 
 | Name | Description |
 | -- | -- |
-| [crypto_architecture_kit.h](capi-crypto-architecture-kit-h.md) | Provides a unified entry point for crypto header files for developer convenience. |
+| [crypto_architecture_kit.h](capi-crypto-architecture-kit-h.md) | Provides a unified entry for crypto header files. |

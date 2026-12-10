@@ -16,6 +16,8 @@ Obtains the application information based on the given bundle name, application 
 
 No permission is required for obtaining the caller's own information.
 
+To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
+
 **Since:** 9
 
 **Required permissions:** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED or ohos.permission.GET_BUNDLE_INFO

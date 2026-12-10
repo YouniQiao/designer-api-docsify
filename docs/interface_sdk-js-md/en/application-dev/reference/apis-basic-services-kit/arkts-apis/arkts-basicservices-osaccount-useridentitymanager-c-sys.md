@@ -51,19 +51,19 @@ Adds credentials of specified types, including the credential type, subtype, and
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid credentialInfo, i.e. authType or authSubType. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found.<br>**Applicable version:** 12 and later |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found.<br>**Applicable version:** 12 and later |
 | [12300008](../errorcode-account.md#12300008-restricted-account) | Restricted account.<br>**Applicable version:** 12 and later |
-| 12300020 | Device hardware abnormal.<br>**Applicable version:** 23 and later |
-| 12300090 | Cross-device capability not supported.<br>**Applicable version:** 23 and later |
-| 12300091 | Cross-device communication failed.<br>**Applicable version:** 23 and later |
+| [12300020](../errorcode-account.md#12300020-abnormal-device-hardware) | Device hardware abnormal.<br>**Applicable version:** 23 and later |
+| [12300090](../errorcode-account.md#12300090-cross-device-authentication-unsupported) | Cross-device capability not supported.<br>**Applicable version:** 23 and later |
+| [12300091](../errorcode-account.md#12300091-cross-device-communication-failed) | Cross-device communication failed.<br>**Applicable version:** 23 and later |
 | [12300101](../errorcode-account.md#12300101-incorrect-credential) | The token is invalid. |
-| [12300106](../errorcode-account.md#12300106-authentication-type-not-supported) | The authentication type is not supported. |
-| [12300109](../errorcode-account.md#12300109-authentication-credential-enrollment-or-update-canceled) | The authentication, enrollment, or update operation is canceled. |
-| [12300111](../errorcode-account.md#12300111-authentication-timed-out) | The operation timeout. |
-| [12300115](../errorcode-account.md#12300115-user-authentication-passwords-reached-the-limit) | The number of credentials reaches the upper limit. |
-| [12300116](../errorcode-account.md#12300116-failed-to-verify-the-credential-complexity) | Credential complexity verification failed.<br>**Applicable version:** 12 and later |
+| [12300106](../errorcode-account.md#12300106-unsupported-authentication-type) | The authentication type is not supported. |
+| [12300109](../errorcode-account.md#12300109-authentication-enrollment-or-update-operation-canceled) | The authentication, enrollment, or update operation is canceled. |
+| [12300111](../errorcode-account.md#12300111-authentication-timeout) | The operation timeout. |
+| [12300115](../errorcode-account.md#12300115-the-number-of-user-authentication-passwords-reaches-the-upper-limit) | The number of credentials reaches the upper limit. |
+| [12300116](../errorcode-account.md#12300116-credential-complexity-verification-failed) | Credential complexity verification failed.<br>**Applicable version:** 12 and later |
 
 <!--Del-->
 **Examples**
@@ -132,7 +132,7 @@ Cancels an entry based on the challenge value.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid challenge. |
 
 <!--Del-->
@@ -183,8 +183,8 @@ Closes this session to terminate IDM.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally.<br>**Applicable version:** 12 and later |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found.<br>**Applicable version:** 12 and later |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally.<br>**Applicable version:** 12 and later |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found.<br>**Applicable version:** 12 and later |
 | [12300008](../errorcode-account.md#12300008-restricted-account) | Restricted account.<br>**Applicable version:** 12 and later |
 
 <!--Del-->
@@ -261,10 +261,10 @@ Deletes user credentials.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid credentialId. |
 | [12300101](../errorcode-account.md#12300101-incorrect-credential) | The token is invalid. |
-| [12300102](../errorcode-account.md#12300102-credential-not-found) | The credential does not exist. |
+| [12300102](../errorcode-account.md#12300102-credential-does-not-exist) | The credential does not exist. |
 
 <!--Del-->
 **Examples**
@@ -321,7 +321,7 @@ Deletes a user with an authentication token. This API uses an asynchronous callb
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300101](../errorcode-account.md#12300101-incorrect-credential) | The token is invalid. |
 
 <!--Del-->
@@ -377,8 +377,8 @@ Obtains authentication information. This API uses an asynchronous callback to re
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
-| 12300020 | Device hardware abnormal.<br>**Applicable version:** 23 and later |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
+| [12300020](../errorcode-account.md#12300020-abnormal-device-hardware) | Device hardware abnormal.<br>**Applicable version:** 23 and later |
 
 <!--Del-->
 **Examples**
@@ -434,9 +434,9 @@ Obtains authentication information of the specified type. This API uses an async
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid authType. |
-| 12300020 | Device hardware abnormal.<br>**Applicable version:** 23 and later |
+| [12300020](../errorcode-account.md#12300020-abnormal-device-hardware) | Device hardware abnormal.<br>**Applicable version:** 23 and later |
 
 <!--Del-->
 **Examples**
@@ -498,9 +498,9 @@ Obtains authentication information. This API uses a promise to return the result
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid authType. |
-| 12300020 | Device hardware abnormal.<br>**Applicable version:** 23 and later |
+| [12300020](../errorcode-account.md#12300020-abnormal-device-hardware) | Device hardware abnormal.<br>**Applicable version:** 23 and later |
 
 <!--Del-->
 **Examples**
@@ -559,10 +559,10 @@ Obtains authentication information. This API uses a promise to return the result
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid options. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| 12300020 | Device hardware abnormal.<br>**Applicable version:** 23 and later |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300020](../errorcode-account.md#12300020-abnormal-device-hardware) | Device hardware abnormal.<br>**Applicable version:** 23 and later |
 
 <!--Del-->
 **Examples**
@@ -626,12 +626,12 @@ Obtains the ID of the enrolled credential based on the credential type and accou
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid authType. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
-| 12300020 | Device hardware abnormal.<br>**Applicable version:** 23 and later |
-| [12300102](../errorcode-account.md#12300102-credential-not-found) | The credential does not exist. |
-| [12300106](../errorcode-account.md#12300106-authentication-type-not-supported) | The authentication type is not supported. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
+| [12300020](../errorcode-account.md#12300020-abnormal-device-hardware) | Device hardware abnormal.<br>**Applicable version:** 23 and later |
+| [12300102](../errorcode-account.md#12300102-credential-does-not-exist) | The credential does not exist. |
+| [12300106](../errorcode-account.md#12300106-unsupported-authentication-type) | The authentication type is not supported. |
 
 <!--Del-->
 **Examples**
@@ -686,7 +686,7 @@ Unsubscribes from credential change events. If no callback is not specified, thi
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 
 <!--Del-->
 **Examples**
@@ -756,9 +756,9 @@ Subscribes to one or more types of credential change events. This API uses a cal
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | One or more credential types are invalid. |
-| [12300106](../errorcode-account.md#12300106-authentication-type-not-supported) | One or more credential types are not supported. |
+| [12300106](../errorcode-account.md#12300106-unsupported-authentication-type) | One or more credential types are not supported. |
 
 <!--Del-->
 **Examples**
@@ -819,7 +819,7 @@ Opens a session to obtain the challenge value. This API uses an asynchronous cal
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 
 <!--Del-->
 **Examples**
@@ -880,8 +880,8 @@ Opens a session. This API returns a challenge value, which can be used to determ
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found.<br>**Applicable version:** 12 and later |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found.<br>**Applicable version:** 12 and later |
 | [12300008](../errorcode-account.md#12300008-restricted-account) | Restricted account.<br>**Applicable version:** 12 and later |
 
 <!--Del-->
@@ -937,16 +937,16 @@ Updates credentials. This API uses an asynchronous callback to return the result
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid credentialInfo, i.e. authType or authSubType. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found.<br>**Applicable version:** 12 and later |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found.<br>**Applicable version:** 12 and later |
 | [12300101](../errorcode-account.md#12300101-incorrect-credential) | The token is invalid. |
-| [12300102](../errorcode-account.md#12300102-credential-not-found) | The credential does not exist. |
-| [12300106](../errorcode-account.md#12300106-authentication-type-not-supported) | The authentication type is not supported. |
-| [12300109](../errorcode-account.md#12300109-authentication-credential-enrollment-or-update-canceled) | The authentication, enrollment, or update operation is canceled. |
-| [12300111](../errorcode-account.md#12300111-authentication-timed-out) | The operation time out. |
-| [12300116](../errorcode-account.md#12300116-failed-to-verify-the-credential-complexity) | Credential complexity verification failed.<br>**Applicable version:** 12 and later |
-| 12300121 | The credential has been used recently and cannot be reused. Suggested solutions: Use an unused credential.<br>**Applicable version:** 26.1.0 and later |
+| [12300102](../errorcode-account.md#12300102-credential-does-not-exist) | The credential does not exist. |
+| [12300106](../errorcode-account.md#12300106-unsupported-authentication-type) | The authentication type is not supported. |
+| [12300109](../errorcode-account.md#12300109-authentication-enrollment-or-update-operation-canceled) | The authentication, enrollment, or update operation is canceled. |
+| [12300111](../errorcode-account.md#12300111-authentication-timeout) | The operation time out. |
+| [12300116](../errorcode-account.md#12300116-credential-complexity-verification-failed) | Credential complexity verification failed.<br>**Applicable version:** 12 and later |
+| [12300121](../errorcode-account.md#12300121-credential-used-recently) | The credential has been used recently and cannot be reused. Suggested solutions: Use an unused credential.<br>**Applicable version:** 26.1.0 and later |
 
 <!--Del-->
 **Examples**

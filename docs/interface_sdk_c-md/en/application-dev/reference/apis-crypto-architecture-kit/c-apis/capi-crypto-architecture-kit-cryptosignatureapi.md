@@ -2,7 +2,7 @@
 
 ## Overview
 
-Describes the signing and verification interfaces provided by OpenHarmony for applications.
+Describes the APIs provided by OpenHarmony for signing and signature verification.
 
 **System capability**: SystemCapability.Security.CryptoFramework
 
@@ -12,4 +12,4 @@ Describes the signing and verification interfaces provided by OpenHarmony for ap
 
 | Name | Description |
 | -- | -- |
-| [crypto_signature.h](capi-crypto-signature-h.md) | Defines the signing and verification interfaces. |
+| [crypto_signature.h](capi-crypto-signature-h.md) | Defines APIs for signing and signature verification. |

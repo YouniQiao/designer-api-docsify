@@ -12,7 +12,7 @@ import { bundleManager } from '@kit.AbilityKit';
 function removeBackupBundleData(bundleName: string, userId: number, appIndex: number): Promise<void>
 ```
 
-Deletes the backup data for a specified application or application clone under a specified user. This API uses a promise to return the result.
+Deletes the backup data for a specified application or application clone under a specified user. This API uses a promise to return the result. To delete backup data for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
 
 **Since:** 21
 

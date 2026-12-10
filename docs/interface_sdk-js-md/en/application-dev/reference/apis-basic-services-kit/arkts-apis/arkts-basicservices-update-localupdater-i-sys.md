@@ -85,7 +85,7 @@ Use scenarios: This method is used to upgrade the system from a local storage de
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter verification failed. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -169,7 +169,7 @@ Use scenarios: This method is used to upgrade the system from a local storage de
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter verification failed. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -391,7 +391,7 @@ successful.
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter verification failed. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -479,7 +479,7 @@ system may be damaged.
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter verification failed. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**

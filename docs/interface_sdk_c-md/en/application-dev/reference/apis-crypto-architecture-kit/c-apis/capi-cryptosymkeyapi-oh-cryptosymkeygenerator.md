@@ -6,7 +6,7 @@ typedef struct OH_CryptoSymKeyGenerator OH_CryptoSymKeyGenerator
 
 ## Overview
 
-Symmetric key generator structure, representing a symmetric key generator.
+Defines a struct for a symmetric key generator.
 
 <!--Device-typedef struct OH_CryptoSymKeyGenerator OH_CryptoSymKeyGenerator--><!--Device-typedef struct OH_CryptoSymKeyGenerator OH_CryptoSymKeyGenerator-End-->
 

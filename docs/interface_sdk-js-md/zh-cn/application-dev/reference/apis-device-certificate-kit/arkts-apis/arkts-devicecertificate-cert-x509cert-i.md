@@ -2651,11 +2651,6 @@ getSerialNumber(): number
 
 表示获取X.509证书序列号。
 
-> **说明：** 
-> 
-> 从API版本9开始支持，从API版本10开始废弃，建议使用
-> [X509Cert.getCertSerialNumber()](#getcertserialnumber)替代。
-
 **起始版本：** 9
 
 **废弃版本：** 10

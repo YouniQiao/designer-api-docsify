@@ -14,6 +14,10 @@ function getAllLauncherAbilityInfo(userId: number, callback: AsyncCallback<Array
 
 查询指定用户下所有应用的[LauncherAbilityInfo](arkts-ability-launcherabilityinfo-i.md)。使用callback异步回调。
 
+> **说明：** 
+> 
+> 跨用户查询时还需要 ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS。
+
 **起始版本：** 9
 
 **需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
@@ -74,6 +78,10 @@ function getAllLauncherAbilityInfo(userId: number) : Promise<Array<LauncherAbili
 ```
 
 查询指定用户下所有应用的[LauncherAbilityInfo](arkts-ability-launcherabilityinfo-i.md)。使用Promise异步回调。
+
+> **说明：** 
+> 
+> 跨用户查询时还需要 ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS。
 
 **起始版本：** 9
 

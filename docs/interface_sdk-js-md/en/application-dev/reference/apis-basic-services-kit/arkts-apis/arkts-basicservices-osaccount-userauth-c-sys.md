@@ -64,26 +64,26 @@ Performs authentication of the current user.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid challenge, authType or authTrustLevel. |
 | [12300013](../errorcode-account.md#12300013-network-exception) | Network exception.<br>**Applicable version:** 12 and later |
-| 12300020 | Device hardware abnormal.<br>**Applicable version:** 20 and later |
-| 12300090 | Cross-device capability not supported.<br>**Applicable version:** 20 and later |
-| 12300091 | Cross-device communication failed.<br>**Applicable version:** 20 and later |
+| [12300020](../errorcode-account.md#12300020-abnormal-device-hardware) | Device hardware abnormal.<br>**Applicable version:** 20 and later |
+| [12300090](../errorcode-account.md#12300090-cross-device-authentication-unsupported) | Cross-device capability not supported.<br>**Applicable version:** 20 and later |
+| [12300091](../errorcode-account.md#12300091-cross-device-communication-failed) | Cross-device communication failed.<br>**Applicable version:** 20 and later |
 | [12300101](../errorcode-account.md#12300101-incorrect-credential) | The credential is incorrect. |
-| [12300102](../errorcode-account.md#12300102-credential-not-found) | The credential does not exist. |
-| [12300105](../errorcode-account.md#12300105-trust-level-not-supported) | The trust level is not supported. |
-| [12300106](../errorcode-account.md#12300106-authentication-type-not-supported) | The authentication type is not supported. |
-| [12300109](../errorcode-account.md#12300109-authentication-credential-enrollment-or-update-canceled) | The authentication, enrollment, or update operation is canceled. |
+| [12300102](../errorcode-account.md#12300102-credential-does-not-exist) | The credential does not exist. |
+| [12300105](../errorcode-account.md#12300105-trust-level-unsupported) | The trust level is not supported. |
+| [12300106](../errorcode-account.md#12300106-unsupported-authentication-type) | The authentication type is not supported. |
+| [12300109](../errorcode-account.md#12300109-authentication-enrollment-or-update-operation-canceled) | The authentication, enrollment, or update operation is canceled. |
 | [12300110](../errorcode-account.md#12300110-authentication-locked) | The authentication is locked. |
-| [12300111](../errorcode-account.md#12300111-authentication-timed-out) | The authentication time out. |
-| [12300112](../errorcode-account.md#12300112-authentication-service-does-not-respond) | The authentication service is busy. |
-| [12300113](../errorcode-account.md#12300113-authentication-service-not-found) | The authentication service does not exist.<br>**Applicable version:** 12 and later |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | The authentication service works abnormally.<br>**Applicable version:** 12 and later |
+| [12300111](../errorcode-account.md#12300111-authentication-timeout) | The authentication time out. |
+| [12300112](../errorcode-account.md#12300112-authentication-service-busy) | The authentication service is busy. |
+| [12300113](../errorcode-account.md#12300113-authentication-service-does-not-exist) | The authentication service does not exist.<br>**Applicable version:** 12 and later |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | The authentication service works abnormally.<br>**Applicable version:** 12 and later |
 | [12300117](../errorcode-account.md#12300117-pin-expired) | PIN is expired.<br>**Applicable version:** 12 and later |
-| 12300119 | Multi-factor authentication failed.<br>**Applicable version:** 20 and later |
-| [12300120](../errorcode-account.md#12300120-credential-expired) | The credentials are no longer valid.<br>**Applicable version:** 23 and later |
-| 12300211 | Server unreachable.<br>**Applicable version:** 12 and later |
+| [12300119](../errorcode-account.md#12300119-multi-factor-authentication-failed) | Multi-factor authentication failed.<br>**Applicable version:** 20 and later |
+| [12300120](../errorcode-account.md#12300120-credentials-no-longer-valid) | The credentials are no longer valid.<br>**Applicable version:** 23 and later |
+| [12300211](../errorcode-account.md#12300211-server-unreachable) | Server unreachable.<br>**Applicable version:** 12 and later |
 
 <!--Del-->
 **Examples**
@@ -156,27 +156,27 @@ Starts user authentication based on the specified challenge value, authenticatio
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid challenge, authType, authTrustLevel or options. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found. |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found. |
 | [12300013](../errorcode-account.md#12300013-network-exception) | Network exception. |
-| 12300020 | Device hardware abnormal.<br>**Applicable version:** 20 and later |
-| 12300090 | Cross-device capability not supported.<br>**Applicable version:** 20 and later |
-| 12300091 | Cross-device communication failed.<br>**Applicable version:** 20 and later |
+| [12300020](../errorcode-account.md#12300020-abnormal-device-hardware) | Device hardware abnormal.<br>**Applicable version:** 20 and later |
+| [12300090](../errorcode-account.md#12300090-cross-device-authentication-unsupported) | Cross-device capability not supported.<br>**Applicable version:** 20 and later |
+| [12300091](../errorcode-account.md#12300091-cross-device-communication-failed) | Cross-device communication failed.<br>**Applicable version:** 20 and later |
 | [12300101](../errorcode-account.md#12300101-incorrect-credential) | The credential is incorrect. |
-| [12300102](../errorcode-account.md#12300102-credential-not-found) | The credential does not exist. |
-| [12300105](../errorcode-account.md#12300105-trust-level-not-supported) | The trust level is not supported. |
-| [12300106](../errorcode-account.md#12300106-authentication-type-not-supported) | The authentication type is not supported. |
-| [12300109](../errorcode-account.md#12300109-authentication-credential-enrollment-or-update-canceled) | The authentication, enrollment, or update operation is canceled. |
+| [12300102](../errorcode-account.md#12300102-credential-does-not-exist) | The credential does not exist. |
+| [12300105](../errorcode-account.md#12300105-trust-level-unsupported) | The trust level is not supported. |
+| [12300106](../errorcode-account.md#12300106-unsupported-authentication-type) | The authentication type is not supported. |
+| [12300109](../errorcode-account.md#12300109-authentication-enrollment-or-update-operation-canceled) | The authentication, enrollment, or update operation is canceled. |
 | [12300110](../errorcode-account.md#12300110-authentication-locked) | The authentication is locked. |
-| [12300111](../errorcode-account.md#12300111-authentication-timed-out) | The authentication timeout. |
-| [12300112](../errorcode-account.md#12300112-authentication-service-does-not-respond) | The authentication service is busy. |
-| [12300113](../errorcode-account.md#12300113-authentication-service-not-found) | The authentication service does not exist. |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | The authentication service works abnormally. |
+| [12300111](../errorcode-account.md#12300111-authentication-timeout) | The authentication timeout. |
+| [12300112](../errorcode-account.md#12300112-authentication-service-busy) | The authentication service is busy. |
+| [12300113](../errorcode-account.md#12300113-authentication-service-does-not-exist) | The authentication service does not exist. |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | The authentication service works abnormally. |
 | [12300117](../errorcode-account.md#12300117-pin-expired) | PIN is expired. |
-| 12300119 | Multi-factor authentication failed.<br>**Applicable version:** 20 and later |
-| [12300120](../errorcode-account.md#12300120-credential-expired) | The credentials are no longer valid.<br>**Applicable version:** 23 and later |
-| 12300211 | Server unreachable. |
+| [12300119](../errorcode-account.md#12300119-multi-factor-authentication-failed) | Multi-factor authentication failed.<br>**Applicable version:** 20 and later |
+| [12300120](../errorcode-account.md#12300120-credentials-no-longer-valid) | The credentials are no longer valid.<br>**Applicable version:** 23 and later |
+| [12300211](../errorcode-account.md#12300211-server-unreachable) | Server unreachable. |
 
 <!--Del-->
 **Examples**
@@ -252,27 +252,27 @@ Authenticates a specified user. This API uses an asynchronous callback to return
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid challenge, authType or authTrustLevel. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found.<br>**Applicable version:** 12 and later |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found.<br>**Applicable version:** 12 and later |
 | [12300013](../errorcode-account.md#12300013-network-exception) | Network exception.<br>**Applicable version:** 12 and later |
-| 12300020 | Device hardware abnormal.<br>**Applicable version:** 20 and later |
-| 12300090 | Cross-device capability not supported.<br>**Applicable version:** 20 and later |
-| 12300091 | Cross-device communication failed.<br>**Applicable version:** 20 and later |
+| [12300020](../errorcode-account.md#12300020-abnormal-device-hardware) | Device hardware abnormal.<br>**Applicable version:** 20 and later |
+| [12300090](../errorcode-account.md#12300090-cross-device-authentication-unsupported) | Cross-device capability not supported.<br>**Applicable version:** 20 and later |
+| [12300091](../errorcode-account.md#12300091-cross-device-communication-failed) | Cross-device communication failed.<br>**Applicable version:** 20 and later |
 | [12300101](../errorcode-account.md#12300101-incorrect-credential) | The credential is incorrect. |
-| [12300102](../errorcode-account.md#12300102-credential-not-found) | The credential does not exist. |
-| [12300105](../errorcode-account.md#12300105-trust-level-not-supported) | The trust level is not supported. |
-| [12300106](../errorcode-account.md#12300106-authentication-type-not-supported) | The authentication type is not supported. |
-| [12300109](../errorcode-account.md#12300109-authentication-credential-enrollment-or-update-canceled) | The authentication, enrollment, or update operation is canceled. |
+| [12300102](../errorcode-account.md#12300102-credential-does-not-exist) | The credential does not exist. |
+| [12300105](../errorcode-account.md#12300105-trust-level-unsupported) | The trust level is not supported. |
+| [12300106](../errorcode-account.md#12300106-unsupported-authentication-type) | The authentication type is not supported. |
+| [12300109](../errorcode-account.md#12300109-authentication-enrollment-or-update-operation-canceled) | The authentication, enrollment, or update operation is canceled. |
 | [12300110](../errorcode-account.md#12300110-authentication-locked) | The authentication is locked. |
-| [12300111](../errorcode-account.md#12300111-authentication-timed-out) | The authentication timeout. |
-| [12300112](../errorcode-account.md#12300112-authentication-service-does-not-respond) | The authentication service is busy. |
-| [12300113](../errorcode-account.md#12300113-authentication-service-not-found) | The authentication service does not exist.<br>**Applicable version:** 12 and later |
-| [12300114](../errorcode-account.md#12300114-authentication-service-abnormal) | The authentication service works abnormally.<br>**Applicable version:** 12 and later |
+| [12300111](../errorcode-account.md#12300111-authentication-timeout) | The authentication timeout. |
+| [12300112](../errorcode-account.md#12300112-authentication-service-busy) | The authentication service is busy. |
+| [12300113](../errorcode-account.md#12300113-authentication-service-does-not-exist) | The authentication service does not exist.<br>**Applicable version:** 12 and later |
+| [12300114](../errorcode-account.md#12300114-authentication-service-exception) | The authentication service works abnormally.<br>**Applicable version:** 12 and later |
 | [12300117](../errorcode-account.md#12300117-pin-expired) | PIN is expired.<br>**Applicable version:** 12 and later |
-| 12300119 | Multi-factor authentication failed.<br>**Applicable version:** 20 and later |
-| [12300120](../errorcode-account.md#12300120-credential-expired) | The credentials are no longer valid.<br>**Applicable version:** 23 and later |
-| 12300211 | Server unreachable.<br>**Applicable version:** 12 and later |
+| [12300119](../errorcode-account.md#12300119-multi-factor-authentication-failed) | Multi-factor authentication failed.<br>**Applicable version:** 20 and later |
+| [12300120](../errorcode-account.md#12300120-credentials-no-longer-valid) | The credentials are no longer valid.<br>**Applicable version:** 23 and later |
+| [12300211](../errorcode-account.md#12300211-server-unreachable) | Server unreachable.<br>**Applicable version:** 12 and later |
 
 <!--Del-->
 **Examples**
@@ -330,7 +330,7 @@ Cancels an authentication.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid contextId. |
 
 <!--Del-->
@@ -426,7 +426,7 @@ Obtains the available status of the authentication capability corresponding to t
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid authType or authTrustLevel. |
 | [12300117](../errorcode-account.md#12300117-pin-expired) | PIN is expired. |
 
@@ -481,10 +481,10 @@ Obtains the executor property based on the request. This API uses an asynchronou
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid request. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found.<br>**Applicable version:** 12 and later |
-| 12300020 | Device hardware abnormal.<br>**Applicable version:** 23 and later |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found.<br>**Applicable version:** 12 and later |
+| [12300020](../errorcode-account.md#12300020-abnormal-device-hardware) | Device hardware abnormal.<br>**Applicable version:** 23 and later |
 
 <!--Del-->
 **Examples**
@@ -554,10 +554,10 @@ Obtains the executor property based on the request. This API uses a promise to r
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid request. |
-| [12300003](../errorcode-account.md#12300003-account-not-found) | Account not found.<br>**Applicable version:** 12 and later |
-| 12300020 | Device hardware abnormal.<br>**Applicable version:** 23 and later |
+| [12300003](../errorcode-account.md#12300003-account-does-not-exist) | Account not found.<br>**Applicable version:** 12 and later |
+| [12300020](../errorcode-account.md#12300020-abnormal-device-hardware) | Device hardware abnormal.<br>**Applicable version:** 23 and later |
 
 <!--Del-->
 **Examples**
@@ -626,10 +626,10 @@ Obtains the specified property information of the associated executor based on t
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid keys. |
-| 12300020 | Device hardware abnormal.<br>**Applicable version:** 23 and later |
-| [12300102](../errorcode-account.md#12300102-credential-not-found) | The credential does not exist. |
+| [12300020](../errorcode-account.md#12300020-abnormal-device-hardware) | Device hardware abnormal.<br>**Applicable version:** 23 and later |
+| [12300102](../errorcode-account.md#12300102-credential-does-not-exist) | The credential does not exist. |
 
 <!--Del-->
 **Examples**
@@ -748,11 +748,11 @@ Prepares for remote authentication. This API uses a promise to return the result
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | System service exception. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | System service exception. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid remoteNetworkId. |
-| 12300090 | Cross-device capability not supported.<br>**Applicable version:** 20 and later |
-| 12300091 | Cross-device communication failed.<br>**Applicable version:** 20 and later |
-| [12300111](../errorcode-account.md#12300111-authentication-timed-out) | Operation timeout.<br>**Applicable version:** 20 and later |
+| [12300090](../errorcode-account.md#12300090-cross-device-authentication-unsupported) | Cross-device capability not supported.<br>**Applicable version:** 20 and later |
+| [12300091](../errorcode-account.md#12300091-cross-device-communication-failed) | Cross-device communication failed.<br>**Applicable version:** 20 and later |
+| [12300111](../errorcode-account.md#12300111-authentication-timeout) | Operation timeout.<br>**Applicable version:** 20 and later |
 
 <!--Del-->
 **Examples**
@@ -813,7 +813,7 @@ Sets the property for the initialization algorithm. This API uses an asynchronou
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid request. |
 
 <!--Del-->
@@ -880,7 +880,7 @@ Sets the property for the initialization algorithm. This API uses a promise to r
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [12300001](../errorcode-account.md#12300001-system-service-abnormal) | The system service works abnormally. |
+| [12300001](../errorcode-account.md#12300001-system-service-exception) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-invalid-parameter) | Invalid request. |
 
 <!--Del-->

@@ -6,10 +6,6 @@ interface X509CrlEntry
 
 证书吊销条目。
 
-> **说明：** 
-> 
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry()](arkts-devicecertificate-cert-x509crlentry-i.md)替代。
-
 **起始版本：** 9
 
 **废弃版本：** 11
@@ -33,11 +29,6 @@ getCertIssuer(): DataBlob
 ```
 
 表示获取被吊销的证书的颁发者名称。
-
-> **说明：** 
-> 
-> 从API版本9开始支持，从API版本11开始废弃，建议使用
-> [X509CRLEntry.getCertIssuer()](arkts-devicecertificate-cert-x509crlentry-i.md#getcertissuer)替代。
 
 **起始版本：** 9
 
@@ -166,11 +157,6 @@ getEncoded(callback: AsyncCallback<EncodingBlob>): void
 ```
 
 表示获取证书吊销条目的序列化数据。使用Callback异步回调。
-
-> **说明：** 
-> 
-> 从API版本9开始支持，从API版本11开始废弃，建议使用
-> [X509CRLEntry.getEncoded()](arkts-devicecertificate-cert-x509crlentry-i.md#getencoded-1)替代。
 
 **起始版本：** 9
 
@@ -311,10 +297,6 @@ getEncoded(): Promise<EncodingBlob>
 
 表示获取证书吊销条目的序列化数据。使用Promise方式返回结果。
 
-> **说明：** 
-> 
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getEncoded()](arkts-devicecertificate-cert-x509crlentry-i.md#getencoded)替代。
-
 **起始版本：** 9
 
 **废弃版本：** 11
@@ -450,11 +432,6 @@ getRevocationDate(): string
 
 获取证书的吊销日期。
 
-> **说明：** 
-> 
-> 从API版本9开始支持，从API版本11开始废弃，建议使用
-> [X509CRLEntry.getRevocationDate()](arkts-devicecertificate-cert-x509crlentry-i.md#getrevocationdate)替代。
-
 **起始版本：** 9
 
 **废弃版本：** 11
@@ -582,11 +559,6 @@ getSerialNumber(): number
 ```
 
 表示获取被吊销的证书的序列号。
-
-> **说明：** 
-> 
-> 从API版本9开始支持，从API版本11开始废弃，建议使用
-> [X509CRLEntry.getSerialNumber()](arkts-devicecertificate-cert-x509crlentry-i.md#getserialnumber)替代。
 
 **起始版本：** 9
 

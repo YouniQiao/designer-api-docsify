@@ -3,8 +3,10 @@
 - [@ohos.enterprise.accountManager（账号管理）](arkts-mdm-enterprise-accountmanager.md)
   - [activateOsAccount](arkts-mdm-accountmanager-activateosaccount-f.md)
   - [addOsAccountAsync](arkts-mdm-accountmanager-addosaccountasync-f.md)
+  - [connectAppServiceExtensionAbilityByOsAccount](arkts-mdm-accountmanager-connectappserviceextensionabilitybyosaccount-f.md)
   - [createNormalOsAccount](arkts-mdm-accountmanager-createnormalosaccount-f.md)
   - [disallowOsAccountAddition](arkts-mdm-accountmanager-disallowosaccountaddition-f.md)
+  - [disconnectAppServiceExtensionAbility](arkts-mdm-accountmanager-disconnectappserviceextensionability-f.md)
   - [getDomainAccountPolicy](arkts-mdm-accountmanager-getdomainaccountpolicy-f.md)
   - [isOsAccountAdditionDisallowed](arkts-mdm-accountmanager-isosaccountadditiondisallowed-f.md)
   - [removeOsAccount](arkts-mdm-accountmanager-removeosaccount-f.md)
@@ -17,6 +19,7 @@
   - [disallowAddOsAccountByUser（系统接口）](arkts-mdm-accountmanager-disallowaddosaccountbyuser-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [isAddOsAccountByUserDisallowed（系统接口）](arkts-mdm-accountmanager-isaddosaccountbyuserdisallowed-f-sys.md)<!--DelEnd-->
+  - [ConnectCallback](arkts-mdm-accountmanager-connectcallback-i.md)
   - [DomainAccountPolicy](arkts-mdm-accountmanager-domainaccountpolicy-i.md)
 - [@ohos.enterprise.adminManager（admin权限管理）](arkts-mdm-enterprise-adminmanager.md)
   <!--Del-->

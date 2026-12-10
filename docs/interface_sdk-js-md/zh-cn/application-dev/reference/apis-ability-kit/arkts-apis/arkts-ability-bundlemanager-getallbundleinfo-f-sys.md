@@ -74,6 +74,10 @@ function getAllBundleInfo(bundleFlags: number, userId: number, callback: AsyncCa
 
 根据给定的bundleFlags和userId获取系统中所有的BundleInfo。使用callback异步回调。
 
+> **说明：** 
+> 
+> 跨用户查询时还需要 ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS。
+
 **起始版本：** 9
 
 **需要权限：** ohos.permission.GET_INSTALLED_BUNDLE_LIST
@@ -136,6 +140,10 @@ function getAllBundleInfo(bundleFlags: number, userId?: number): Promise<Array<B
 ```
 
 根据给定的bundleFlags和userId获取系统中所有的BundleInfo。使用Promise异步回调。
+
+> **说明：** 
+> 
+> 跨用户查询时还需要 ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS。
 
 **起始版本：** 9
 

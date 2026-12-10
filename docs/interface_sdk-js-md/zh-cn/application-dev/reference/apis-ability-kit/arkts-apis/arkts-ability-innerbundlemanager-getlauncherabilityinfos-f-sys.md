@@ -15,6 +15,10 @@ function getLauncherAbilityInfos(bundleName: string,
 
 根据给定的Bundle名称获取LauncherAbilityInfos，使用callback异步回调。
 
+> **说明：** 
+> 
+> 跨用户查询时还需要 ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS。
+
 **起始版本：** 8
 
 **废弃版本：** 9
@@ -45,6 +49,10 @@ function getLauncherAbilityInfos(bundleName: string, userId: number): Promise<Ar
 ```
 
 根据给定的Bundle名称获取LauncherAbilityInfos，使用Promise异步回调。
+
+> **说明：** 
+> 
+> 跨用户查询时还需要 ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS。
 
 **起始版本：** 8
 

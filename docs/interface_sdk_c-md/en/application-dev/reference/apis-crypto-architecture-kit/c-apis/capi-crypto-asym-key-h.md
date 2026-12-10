@@ -2,7 +2,7 @@
 
 ## Overview
 
-Defines the asymmetric key interfaces.
+Defines APIs for asymmetric key operations.
 
 **File to Include**: <CryptoArchitectureKit/crypto_asym_key.h>
 
@@ -20,23 +20,23 @@ Defines the asymmetric key interfaces.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [OH_CryptoKeyPair](capi-cryptoasymkeyapi-oh-cryptokeypair.md) | OH_CryptoKeyPair | Key pair structure, representing a key pair. |
-| [OH_CryptoPubKey](capi-cryptoasymkeyapi-oh-cryptopubkey.md) | OH_CryptoPubKey | Public key structure, representing a public key. |
-| [OH_CryptoPrivKey](capi-cryptoasymkeyapi-oh-cryptoprivkey.md) | OH_CryptoPrivKey | Private key structure, representing a private key. |
-| [OH_CryptoAsymKeyGenerator](capi-cryptoasymkeyapi-oh-cryptoasymkeygenerator.md) | OH_CryptoAsymKeyGenerator | Asymmetric key generator structure, representing an asymmetric key generator. |
-| [OH_CryptoPrivKeyEncodingParams](capi-cryptoasymkeyapi-oh-cryptoprivkeyencodingparams.md) | OH_CryptoPrivKeyEncodingParams | Private key encoding parameters structure, representing private key encoding parameters. |
-| [OH_CryptoAsymKeySpec](capi-cryptoasymkeyapi-oh-cryptoasymkeyspec.md) | OH_CryptoAsymKeySpec | Asymmetric key specification structure, representing an asymmetric key specification. |
-| [OH_CryptoAsymKeyGeneratorWithSpec](capi-cryptoasymkeyapi-oh-cryptoasymkeygeneratorwithspec.md) | OH_CryptoAsymKeyGeneratorWithSpec | Specification-based asymmetric key generator structure, representing a specification-based asymmetric key generator. |
-| [OH_CryptoEcPoint](capi-cryptoasymkeyapi-oh-cryptoecpoint.md) | OH_CryptoEcPoint | Elliptic curve point structure, representing a point on the elliptic curve. |
+| [OH_CryptoKeyPair](capi-cryptoasymkeyapi-oh-cryptokeypair.md) | OH_CryptoKeyPair | Defines a struct for an asymmetric key pair. |
+| [OH_CryptoPubKey](capi-cryptoasymkeyapi-oh-cryptopubkey.md) | OH_CryptoPubKey | Defines a struct for a public key. |
+| [OH_CryptoPrivKey](capi-cryptoasymkeyapi-oh-cryptoprivkey.md) | OH_CryptoPrivKey | Defines a struct for a private key. |
+| [OH_CryptoAsymKeyGenerator](capi-cryptoasymkeyapi-oh-cryptoasymkeygenerator.md) | OH_CryptoAsymKeyGenerator | Defines a struct for an asymmetric key generator. |
+| [OH_CryptoPrivKeyEncodingParams](capi-cryptoasymkeyapi-oh-cryptoprivkeyencodingparams.md) | OH_CryptoPrivKeyEncodingParams | Defines a struct for private key encoding parameters. |
+| [OH_CryptoAsymKeySpec](capi-cryptoasymkeyapi-oh-cryptoasymkeyspec.md) | OH_CryptoAsymKeySpec | Defines a struct for asymmetric key specifications. |
+| [OH_CryptoAsymKeyGeneratorWithSpec](capi-cryptoasymkeyapi-oh-cryptoasymkeygeneratorwithspec.md) | OH_CryptoAsymKeyGeneratorWithSpec | Defines a struct for an asymmetric key generator with specifications. |
+| [OH_CryptoEcPoint](capi-cryptoasymkeyapi-oh-cryptoecpoint.md) | OH_CryptoEcPoint | Defines a struct for an EC point. |
 
 ### Enums
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [CryptoAsymKey_ParamType](#cryptoasymkey_paramtype) | CryptoAsymKey_ParamType | Defines asymmetric key parameter types. |
-| [Crypto_EncodingType](#crypto_encodingtype) | Crypto_EncodingType | Defines the encoding type. |
-| [CryptoPrivKeyEncoding_ParamType](#cryptoprivkeyencoding_paramtype) | CryptoPrivKeyEncoding_ParamType | Defines private key encoding parameter types. |
-| [CryptoAsymKeySpec_Type](#cryptoasymkeyspec_type) | CryptoAsymKeySpec_Type | Defines asymmetric key specification types. |
+| [CryptoAsymKey_ParamType](#cryptoasymkey_paramtype) | CryptoAsymKey_ParamType | Enumerates the types of the asymmetric key parameters. |
+| [Crypto_EncodingType](#crypto_encodingtype) | Crypto_EncodingType | Defines the encoding types. |
+| [CryptoPrivKeyEncoding_ParamType](#cryptoprivkeyencoding_paramtype) | CryptoPrivKeyEncoding_ParamType | Defines the parameter type for private key encoding. |
+| [CryptoAsymKeySpec_Type](#cryptoasymkeyspec_type) | CryptoAsymKeySpec_Type | Defines the specification type of an asymmetric key. |
 
 ### Functions
 
@@ -46,30 +46,30 @@ Defines the asymmetric key interfaces.
 | [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Generate(OH_CryptoAsymKeyGenerator \*ctx, OH_CryptoKeyPair \*\*keyCtx)](#oh_cryptoasymkeygenerator_generate) | Generates an asymmetric key pair. |
 | [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Convert(OH_CryptoAsymKeyGenerator \*ctx, Crypto_EncodingType type, Crypto_DataBlob \*pubKeyData, Crypto_DataBlob \*priKeyData, OH_CryptoKeyPair \*\*keyCtx)](#oh_cryptoasymkeygenerator_convert) | Converts asymmetric key data to a key pair. |
 | [const char \*OH_CryptoAsymKeyGenerator_GetAlgoName(OH_CryptoAsymKeyGenerator \*ctx)](#oh_cryptoasymkeygenerator_getalgoname) | Obtains the algorithm name of the asymmetric key generator. |
-| [void OH_CryptoAsymKeyGenerator_Destroy(OH_CryptoAsymKeyGenerator \*ctx)](#oh_cryptoasymkeygenerator_destroy) | Destroys the asymmetric key generator. |
+| [void OH_CryptoAsymKeyGenerator_Destroy(OH_CryptoAsymKeyGenerator \*ctx)](#oh_cryptoasymkeygenerator_destroy) | Destroys the asymmetric key generator instance. |
 | [void OH_CryptoKeyPair_Destroy(OH_CryptoKeyPair \*keyCtx)](#oh_cryptokeypair_destroy) | Destroys the key pair. |
 | [OH_CryptoPubKey \*OH_CryptoKeyPair_GetPubKey(OH_CryptoKeyPair \*keyCtx)](#oh_cryptokeypair_getpubkey) | Obtains the public key from the key pair. |
 | [OH_CryptoPrivKey \*OH_CryptoKeyPair_GetPrivKey(OH_CryptoKeyPair \*keyCtx)](#oh_cryptokeypair_getprivkey) | Obtains the private key from the key pair. |
 | [OH_Crypto_ErrCode OH_CryptoPubKey_Encode(OH_CryptoPubKey \*key, Crypto_EncodingType type, const char \*encodingStandard, Crypto_DataBlob \*out)](#oh_cryptopubkey_encode) | Encodes the public key. |
 | [OH_Crypto_ErrCode OH_CryptoPubKey_GetParam(OH_CryptoPubKey \*key, CryptoAsymKey_ParamType item, Crypto_DataBlob \*value)](#oh_cryptopubkey_getparam) | Obtains the specified parameter of the public key. |
-| [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerator \*ctx, const unsigned char \*password, uint32_t passwordLen)](#oh_cryptoasymkeygenerator_setpassword) | Sets the password for the asymmetric key generator. Call this method to set the password if you need to use [OH_CryptoAsymKeyGenerator_Convert](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert) to convert encrypted private key data to a key pair. |
+| [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerator \*ctx, const unsigned char \*password, uint32_t passwordLen)](#oh_cryptoasymkeygenerator_setpassword) | Sets the password of the asymmetric key generator. If you need to use [OH_CryptoAsymKeyGenerator_Convert](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert) to convert the encrypted private key data into a key pair, call this method to set the password. |
 | [OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_Create(OH_CryptoPrivKeyEncodingParams \*\*ctx)](#oh_cryptoprivkeyencodingparams_create) | Creates private key encoding parameters. |
 | [OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_SetParam(OH_CryptoPrivKeyEncodingParams \*ctx, CryptoPrivKeyEncoding_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoprivkeyencodingparams_setparam) | Sets private key encoding parameters. |
 | [void OH_CryptoPrivKeyEncodingParams_Destroy(OH_CryptoPrivKeyEncodingParams \*ctx)](#oh_cryptoprivkeyencodingparams_destroy) | Destroys private key encoding parameters. |
 | [OH_Crypto_ErrCode OH_CryptoPrivKey_Encode(OH_CryptoPrivKey \*key, Crypto_EncodingType type, const char \*encodingStandard, OH_CryptoPrivKeyEncodingParams \*params, Crypto_DataBlob \*out)](#oh_cryptoprivkey_encode) | Encodes the private key. |
 | [OH_Crypto_ErrCode OH_CryptoPrivKey_GetParam(OH_CryptoPrivKey \*key, CryptoAsymKey_ParamType item, Crypto_DataBlob \*value)](#oh_cryptoprivkey_getparam) | Obtains the specified parameter of the private key. |
-| [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GenEcCommonParamsSpec(const char \*curveName, OH_CryptoAsymKeySpec \*\*spec)](#oh_cryptoasymkeyspec_geneccommonparamsspec) | Generates EC common parameter specification. |
-| [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GenDhCommonParamsSpec(int pLen, int skLen, OH_CryptoAsymKeySpec \*\*spec)](#oh_cryptoasymkeyspec_gendhcommonparamsspec) | Generates DH common parameter specification. |
+| [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GenEcCommonParamsSpec(const char \*curveName, OH_CryptoAsymKeySpec \*\*spec)](#oh_cryptoasymkeyspec_geneccommonparamsspec) | Generates EC common parameter specifications. |
+| [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GenDhCommonParamsSpec(int pLen, int skLen, OH_CryptoAsymKeySpec \*\*spec)](#oh_cryptoasymkeyspec_gendhcommonparamsspec) | Generates DH common parameter specifications. |
 | [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_Create(const char \*algoName, CryptoAsymKeySpec_Type type, OH_CryptoAsymKeySpec \*\*spec)](#oh_cryptoasymkeyspec_create) | Creates an asymmetric key specification based on the given algorithm name and specification type. |
 | [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetParam(OH_CryptoAsymKeySpec \*spec, CryptoAsymKey_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoasymkeyspec_setparam) | Sets the specified parameter of the asymmetric key specification. |
-| [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetCommonParamsSpec(OH_CryptoAsymKeySpec \*spec, OH_CryptoAsymKeySpec \*commonParamsSpec)](#oh_cryptoasymkeyspec_setcommonparamsspec) | Sets the common parameter specification into the asymmetric key specification. |
+| [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetCommonParamsSpec(OH_CryptoAsymKeySpec \*spec, OH_CryptoAsymKeySpec \*commonParamsSpec)](#oh_cryptoasymkeyspec_setcommonparamsspec) | Sets the common parameter specifications into the asymmetric key specifications. |
 | [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GetParam(OH_CryptoAsymKeySpec \*spec, CryptoAsymKey_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoasymkeyspec_getparam) | Obtains the specified parameter of the asymmetric key specification. |
 | [void OH_CryptoAsymKeySpec_Destroy(OH_CryptoAsymKeySpec \*spec)](#oh_cryptoasymkeyspec_destroy) | Destroys the asymmetric key specification. |
 | [OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_Create(OH_CryptoAsymKeySpec \*keySpec, OH_CryptoAsymKeyGeneratorWithSpec \*\*generator)](#oh_cryptoasymkeygeneratorwithspec_create) | Creates a key generator based on the asymmetric key specification. |
 | [OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair(OH_CryptoAsymKeyGeneratorWithSpec \*generator, OH_CryptoKeyPair \*\*keyPair)](#oh_cryptoasymkeygeneratorwithspec_genkeypair) | Generates a key pair based on the asymmetric key specification. |
 | [void OH_CryptoAsymKeyGeneratorWithSpec_Destroy(OH_CryptoAsymKeyGeneratorWithSpec \*generator)](#oh_cryptoasymkeygeneratorwithspec_destroy) | Destroys the specification-based asymmetric key generator. |
 | [OH_Crypto_ErrCode OH_CryptoEcPoint_Create(const char \*curveName, Crypto_DataBlob \*ecKeyData, OH_CryptoEcPoint \*\*point)](#oh_cryptoecpoint_create) | Creates an elliptic curve point. |
-| [OH_Crypto_ErrCode OH_CryptoEcPoint_GetCoordinate(OH_CryptoEcPoint \*point, Crypto_DataBlob \*x, Crypto_DataBlob \*y)](#oh_cryptoecpoint_getcoordinate) | Obtains the x and y coordinates of the elliptic curve point. |
+| [OH_Crypto_ErrCode OH_CryptoEcPoint_GetCoordinate(OH_CryptoEcPoint \*point, Crypto_DataBlob \*x, Crypto_DataBlob \*y)](#oh_cryptoecpoint_getcoordinate) | Obtains the X and Y coordinates of an elliptic curve point. |
 | [OH_Crypto_ErrCode OH_CryptoEcPoint_SetCoordinate(OH_CryptoEcPoint \*point, Crypto_DataBlob \*x, Crypto_DataBlob \*y)](#oh_cryptoecpoint_setcoordinate) | Sets the x and y coordinates of the elliptic curve point. |
 | [OH_Crypto_ErrCode OH_CryptoEcPoint_Encode(OH_CryptoEcPoint \*point, const char \*format, Crypto_DataBlob \*out)](#oh_cryptoecpoint_encode) | Encodes the elliptic curve point to the specified format. |
 | [void OH_CryptoEcPoint_Destroy(OH_CryptoEcPoint \*point)](#oh_cryptoecpoint_destroy) | Destroys the elliptic curve point. |
@@ -84,7 +84,7 @@ enum CryptoAsymKey_ParamType
 
 **Description**
 
-Defines asymmetric key parameter types.
+Enumerates the types of the asymmetric key parameters.
 
 <!--Device-enum CryptoAsymKey_ParamType--><!--Device-enum CryptoAsymKey_ParamType-End-->
 
@@ -94,36 +94,36 @@ Defines asymmetric key parameter types.
 
 | Enum item | Description |
 | -- | -- |
-| CRYPTO_DSA_P_DATABLOB = 101 | Prime p of the DSA algorithm.<br>**Since**: 12<br><!--Device-CRYPTO_DSA_P_DATABLOB = 101--><!--Device-CRYPTO_DSA_P_DATABLOB = 101-End--> |
+| CRYPTO_DSA_P_DATABLOB = 101 | Prime modulus **p** in the DSA algorithm.<br>**Since**: 12<br><!--Device-CRYPTO_DSA_P_DATABLOB = 101--><!--Device-CRYPTO_DSA_P_DATABLOB = 101-End--> |
 | CRYPTO_DSA_Q_DATABLOB = 102 | Sub-prime q of the DSA algorithm.<br>**Since**: 12<br><!--Device-CRYPTO_DSA_Q_DATABLOB = 102--><!--Device-CRYPTO_DSA_Q_DATABLOB = 102-End--> |
 | CRYPTO_DSA_G_DATABLOB = 103 | Base g of the DSA algorithm.<br>**Since**: 12<br><!--Device-CRYPTO_DSA_G_DATABLOB = 103--><!--Device-CRYPTO_DSA_G_DATABLOB = 103-End--> |
 | CRYPTO_DSA_SK_DATABLOB = 104 | Private key of the DSA algorithm.<br>**Since**: 12<br><!--Device-CRYPTO_DSA_SK_DATABLOB = 104--><!--Device-CRYPTO_DSA_SK_DATABLOB = 104-End--> |
 | CRYPTO_DSA_PK_DATABLOB = 105 | Public key of the DSA algorithm.<br>**Since**: 12<br><!--Device-CRYPTO_DSA_PK_DATABLOB = 105--><!--Device-CRYPTO_DSA_PK_DATABLOB = 105-End--> |
-| CRYPTO_ECC_FP_P_DATABLOB = 201 | Prime p of the elliptic curve (EC) prime field.<br>**Since**: 12<br><!--Device-CRYPTO_ECC_FP_P_DATABLOB = 201--><!--Device-CRYPTO_ECC_FP_P_DATABLOB = 201-End--> |
+| CRYPTO_ECC_FP_P_DATABLOB = 201 | Prime modulus **p** in the prime field of an elliptic curve (EC).<br>**Since**: 12<br><!--Device-CRYPTO_ECC_FP_P_DATABLOB = 201--><!--Device-CRYPTO_ECC_FP_P_DATABLOB = 201-End--> |
 | CRYPTO_ECC_A_DATABLOB = 202 | First coefficient a of the elliptic curve.<br>**Since**: 12<br><!--Device-CRYPTO_ECC_A_DATABLOB = 202--><!--Device-CRYPTO_ECC_A_DATABLOB = 202-End--> |
 | CRYPTO_ECC_B_DATABLOB = 203 | Second coefficient b of the elliptic curve.<br>**Since**: 12<br><!--Device-CRYPTO_ECC_B_DATABLOB = 203--><!--Device-CRYPTO_ECC_B_DATABLOB = 203-End--> |
 | CRYPTO_ECC_G_X_DATABLOB = 204 | Affine x-coordinate of the base point g.<br>**Since**: 12<br><!--Device-CRYPTO_ECC_G_X_DATABLOB = 204--><!--Device-CRYPTO_ECC_G_X_DATABLOB = 204-End--> |
 | CRYPTO_ECC_G_Y_DATABLOB = 205 | Affine y-coordinate of the base point g.<br>**Since**: 12<br><!--Device-CRYPTO_ECC_G_Y_DATABLOB = 205--><!--Device-CRYPTO_ECC_G_Y_DATABLOB = 205-End--> |
 | CRYPTO_ECC_N_DATABLOB = 206 | Order of the base point g.<br>**Since**: 12<br><!--Device-CRYPTO_ECC_N_DATABLOB = 206--><!--Device-CRYPTO_ECC_N_DATABLOB = 206-End--> |
 | CRYPTO_ECC_H_INT = 207 | Cofactor of the elliptic curve.<br>**Since**: 12<br><!--Device-CRYPTO_ECC_H_INT = 207--><!--Device-CRYPTO_ECC_H_INT = 207-End--> |
-| CRYPTO_ECC_SK_DATABLOB = 208 | Private key value of the ECC private key.<br>**Since**: 12<br><!--Device-CRYPTO_ECC_SK_DATABLOB = 208--><!--Device-CRYPTO_ECC_SK_DATABLOB = 208-End--> |
+| CRYPTO_ECC_SK_DATABLOB = 208 | Private key value in ECC.<br>**Since**: 12<br><!--Device-CRYPTO_ECC_SK_DATABLOB = 208--><!--Device-CRYPTO_ECC_SK_DATABLOB = 208-End--> |
 | CRYPTO_ECC_PK_X_DATABLOB = 209 | Affine x-coordinate of the public key point in the ECC public key.<br>**Since**: 12<br><!--Device-CRYPTO_ECC_PK_X_DATABLOB = 209--><!--Device-CRYPTO_ECC_PK_X_DATABLOB = 209-End--> |
 | CRYPTO_ECC_PK_Y_DATABLOB = 210 | Affine y-coordinate of the public key point in the ECC public key.<br>**Since**: 12<br><!--Device-CRYPTO_ECC_PK_Y_DATABLOB = 210--><!--Device-CRYPTO_ECC_PK_Y_DATABLOB = 210-End--> |
 | CRYPTO_ECC_FIELD_TYPE_STR = 211 | Finite field type of the elliptic curve.<br>**Since**: 12<br><!--Device-CRYPTO_ECC_FIELD_TYPE_STR = 211--><!--Device-CRYPTO_ECC_FIELD_TYPE_STR = 211-End--> |
 | CRYPTO_ECC_FIELD_SIZE_INT = 212 | Bit length of the finite field.<br>**Since**: 12<br><!--Device-CRYPTO_ECC_FIELD_SIZE_INT = 212--><!--Device-CRYPTO_ECC_FIELD_SIZE_INT = 212-End--> |
-| CRYPTO_ECC_CURVE_NAME_STR = 213 | Curve name of the SECG standard.<br>**Since**: 12<br><!--Device-CRYPTO_ECC_CURVE_NAME_STR = 213--><!--Device-CRYPTO_ECC_CURVE_NAME_STR = 213-End--> |
-| CRYPTO_RSA_N_DATABLOB = 301 | Modulus n of the RSA algorithm.<br>**Since**: 12<br><!--Device-CRYPTO_RSA_N_DATABLOB = 301--><!--Device-CRYPTO_RSA_N_DATABLOB = 301-End--> |
-| CRYPTO_RSA_D_DATABLOB = 302 | Private key exponent d of the RSA algorithm.<br>**Since**: 12<br><!--Device-CRYPTO_RSA_D_DATABLOB = 302--><!--Device-CRYPTO_RSA_D_DATABLOB = 302-End--> |
-| CRYPTO_RSA_E_DATABLOB = 303 | Public key exponent e of the RSA algorithm.<br>**Since**: 12<br><!--Device-CRYPTO_RSA_E_DATABLOB = 303--><!--Device-CRYPTO_RSA_E_DATABLOB = 303-End--> |
+| CRYPTO_ECC_CURVE_NAME_STR = 213 | SECG curve name.<br>**Since**: 12<br><!--Device-CRYPTO_ECC_CURVE_NAME_STR = 213--><!--Device-CRYPTO_ECC_CURVE_NAME_STR = 213-End--> |
+| CRYPTO_RSA_N_DATABLOB = 301 | Modulus **n** in the RSA algorithm.<br>**Since**: 12<br><!--Device-CRYPTO_RSA_N_DATABLOB = 301--><!--Device-CRYPTO_RSA_N_DATABLOB = 301-End--> |
+| CRYPTO_RSA_D_DATABLOB = 302 | Private key exponent **d** in the RSA algorithm.<br>**Since**: 12<br><!--Device-CRYPTO_RSA_D_DATABLOB = 302--><!--Device-CRYPTO_RSA_D_DATABLOB = 302-End--> |
+| CRYPTO_RSA_E_DATABLOB = 303 | Public key exponent **e** in the RSA algorithm.<br>**Since**: 12<br><!--Device-CRYPTO_RSA_E_DATABLOB = 303--><!--Device-CRYPTO_RSA_E_DATABLOB = 303-End--> |
 | CRYPTO_DH_P_DATABLOB = 401 | Prime p of the DH algorithm.<br>**Since**: 12<br><!--Device-CRYPTO_DH_P_DATABLOB = 401--><!--Device-CRYPTO_DH_P_DATABLOB = 401-End--> |
 | CRYPTO_DH_G_DATABLOB = 402 | Generator g of the DH algorithm.<br>**Since**: 12<br><!--Device-CRYPTO_DH_G_DATABLOB = 402--><!--Device-CRYPTO_DH_G_DATABLOB = 402-End--> |
 | CRYPTO_DH_L_INT = 403 | Bit length of the private key in the DH algorithm.<br>**Since**: 12<br><!--Device-CRYPTO_DH_L_INT = 403--><!--Device-CRYPTO_DH_L_INT = 403-End--> |
-| CRYPTO_DH_SK_DATABLOB = 404 | Private key value of the DH private key.<br>**Since**: 12<br><!--Device-CRYPTO_DH_SK_DATABLOB = 404--><!--Device-CRYPTO_DH_SK_DATABLOB = 404-End--> |
-| CRYPTO_DH_PK_DATABLOB = 405 | Public key value of the DH public key.<br>**Since**: 12<br><!--Device-CRYPTO_DH_PK_DATABLOB = 405--><!--Device-CRYPTO_DH_PK_DATABLOB = 405-End--> |
-| CRYPTO_ED25519_SK_DATABLOB = 501 | Private key value of the ED25519 private key.<br>**Since**: 12<br><!--Device-CRYPTO_ED25519_SK_DATABLOB = 501--><!--Device-CRYPTO_ED25519_SK_DATABLOB = 501-End--> |
-| CRYPTO_ED25519_PK_DATABLOB = 502 | Public key value of the ED25519 public key.<br>**Since**: 12<br><!--Device-CRYPTO_ED25519_PK_DATABLOB = 502--><!--Device-CRYPTO_ED25519_PK_DATABLOB = 502-End--> |
-| CRYPTO_X25519_SK_DATABLOB = 601 | Private key value of the X25519 private key.<br>**Since**: 12<br><!--Device-CRYPTO_X25519_SK_DATABLOB = 601--><!--Device-CRYPTO_X25519_SK_DATABLOB = 601-End--> |
-| CRYPTO_X25519_PK_DATABLOB = 602 | Public key value of the X25519 public key.<br>**Since**: 12<br><!--Device-CRYPTO_X25519_PK_DATABLOB = 602--><!--Device-CRYPTO_X25519_PK_DATABLOB = 602-End--> |
+| CRYPTO_DH_SK_DATABLOB = 404 | Private key value in DH.<br>**Since**: 12<br><!--Device-CRYPTO_DH_SK_DATABLOB = 404--><!--Device-CRYPTO_DH_SK_DATABLOB = 404-End--> |
+| CRYPTO_DH_PK_DATABLOB = 405 | Public key value in DH.<br>**Since**: 12<br><!--Device-CRYPTO_DH_PK_DATABLOB = 405--><!--Device-CRYPTO_DH_PK_DATABLOB = 405-End--> |
+| CRYPTO_ED25519_SK_DATABLOB = 501 | Private key value in ED25519.<br>**Since**: 12<br><!--Device-CRYPTO_ED25519_SK_DATABLOB = 501--><!--Device-CRYPTO_ED25519_SK_DATABLOB = 501-End--> |
+| CRYPTO_ED25519_PK_DATABLOB = 502 | Public key value in ED25519.<br>**Since**: 12<br><!--Device-CRYPTO_ED25519_PK_DATABLOB = 502--><!--Device-CRYPTO_ED25519_PK_DATABLOB = 502-End--> |
+| CRYPTO_X25519_SK_DATABLOB = 601 | Private key value in X25519.<br>**Since**: 12<br><!--Device-CRYPTO_X25519_SK_DATABLOB = 601--><!--Device-CRYPTO_X25519_SK_DATABLOB = 601-End--> |
+| CRYPTO_X25519_PK_DATABLOB = 602 | Public key value in X25519.<br>**Since**: 12<br><!--Device-CRYPTO_X25519_PK_DATABLOB = 602--><!--Device-CRYPTO_X25519_PK_DATABLOB = 602-End--> |
 
 ### Crypto_EncodingType
 
@@ -133,7 +133,7 @@ enum Crypto_EncodingType
 
 **Description**
 
-Defines the encoding type.
+Defines the encoding types.
 
 <!--Device-enum Crypto_EncodingType--><!--Device-enum Crypto_EncodingType-End-->
 
@@ -143,8 +143,8 @@ Defines the encoding type.
 
 | Enum item | Description |
 | -- | -- |
-| CRYPTO_PEM = 0 | PEM format.<br>**Since**: 12<br><!--Device-CRYPTO_PEM = 0--><!--Device-CRYPTO_PEM = 0-End--> |
-| CRYPTO_DER = 1 | DER format.<br>**Since**: 12<br><!--Device-CRYPTO_DER = 1--><!--Device-CRYPTO_DER = 1-End--> |
+| CRYPTO_PEM = 0 | PEM.<br>**Since**: 12<br><!--Device-CRYPTO_PEM = 0--><!--Device-CRYPTO_PEM = 0-End--> |
+| CRYPTO_DER = 1 | DER.<br>**Since**: 12<br><!--Device-CRYPTO_DER = 1--><!--Device-CRYPTO_DER = 1-End--> |
 
 ### CryptoPrivKeyEncoding_ParamType
 
@@ -154,7 +154,7 @@ enum CryptoPrivKeyEncoding_ParamType
 
 **Description**
 
-Defines private key encoding parameter types.
+Defines the parameter type for private key encoding.
 
 <!--Device-enum CryptoPrivKeyEncoding_ParamType--><!--Device-enum CryptoPrivKeyEncoding_ParamType-End-->
 
@@ -165,7 +165,7 @@ Defines private key encoding parameter types.
 | Enum item | Description |
 | -- | -- |
 | CRYPTO_PRIVATE_KEY_ENCODING_PASSWORD_STR = 0 | Password string.<br>**Since**: 20<br><!--Device-CRYPTO_PRIVATE_KEY_ENCODING_PASSWORD_STR = 0--><!--Device-CRYPTO_PRIVATE_KEY_ENCODING_PASSWORD_STR = 0-End--> |
-| CRYPTO_PRIVATE_KEY_ENCODING_SYMMETRIC_CIPHER_STR = 1 | Symmetric cipher algorithm name, set via [OH_CryptoPrivKeyEncodingParams_SetParam](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_setparam). Values: "DES-EDE3-CBC", "AES-128-CBC", "AES-192-CBC", "AES-256-CBC".<br>**Since**: 20<br><!--Device-CRYPTO_PRIVATE_KEY_ENCODING_SYMMETRIC_CIPHER_STR = 1--><!--Device-CRYPTO_PRIVATE_KEY_ENCODING_SYMMETRIC_CIPHER_STR = 1-End--> |
+| CRYPTO_PRIVATE_KEY_ENCODING_SYMMETRIC_CIPHER_STR = 1 | Name of the symmetric encryption algorithm, which is set using [OH_CryptoPrivKeyEncodingParams_SetParam](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_setparam). The options include **DES-EDE3-CBC**, **AES-128-CBC**, **AES-192-CBC**, or **AES-256-CBC**.<br>**Since**: 20<br><!--Device-CRYPTO_PRIVATE_KEY_ENCODING_SYMMETRIC_CIPHER_STR = 1--><!--Device-CRYPTO_PRIVATE_KEY_ENCODING_SYMMETRIC_CIPHER_STR = 1-End--> |
 
 ### CryptoAsymKeySpec_Type
 
@@ -175,7 +175,7 @@ enum CryptoAsymKeySpec_Type
 
 **Description**
 
-Defines asymmetric key specification types.
+Defines the specification type of an asymmetric key.
 
 <!--Device-enum CryptoAsymKeySpec_Type--><!--Device-enum CryptoAsymKeySpec_Type-End-->
 
@@ -185,10 +185,10 @@ Defines asymmetric key specification types.
 
 | Enum item | Description |
 | -- | -- |
-| CRYPTO_ASYM_KEY_COMMON_PARAMS_SPEC = 0 | Common parameter specification.<br>**Since**: 20<br><!--Device-CRYPTO_ASYM_KEY_COMMON_PARAMS_SPEC = 0--><!--Device-CRYPTO_ASYM_KEY_COMMON_PARAMS_SPEC = 0-End--> |
-| CRYPTO_ASYM_KEY_PRIVATE_KEY_SPEC = 1 | Private key specification.<br>**Since**: 20<br><!--Device-CRYPTO_ASYM_KEY_PRIVATE_KEY_SPEC = 1--><!--Device-CRYPTO_ASYM_KEY_PRIVATE_KEY_SPEC = 1-End--> |
-| CRYPTO_ASYM_KEY_PUBLIC_KEY_SPEC = 2 | Public key specification.<br>**Since**: 20<br><!--Device-CRYPTO_ASYM_KEY_PUBLIC_KEY_SPEC = 2--><!--Device-CRYPTO_ASYM_KEY_PUBLIC_KEY_SPEC = 2-End--> |
-| CRYPTO_ASYM_KEY_KEY_PAIR_SPEC = 3 | Key pair specification.<br>**Since**: 20<br><!--Device-CRYPTO_ASYM_KEY_KEY_PAIR_SPEC = 3--><!--Device-CRYPTO_ASYM_KEY_KEY_PAIR_SPEC = 3-End--> |
+| CRYPTO_ASYM_KEY_COMMON_PARAMS_SPEC = 0 | Common parameter specifications.<br>**Since**: 20<br><!--Device-CRYPTO_ASYM_KEY_COMMON_PARAMS_SPEC = 0--><!--Device-CRYPTO_ASYM_KEY_COMMON_PARAMS_SPEC = 0-End--> |
+| CRYPTO_ASYM_KEY_PRIVATE_KEY_SPEC = 1 | Private key specifications.<br>**Since**: 20<br><!--Device-CRYPTO_ASYM_KEY_PRIVATE_KEY_SPEC = 1--><!--Device-CRYPTO_ASYM_KEY_PRIVATE_KEY_SPEC = 1-End--> |
+| CRYPTO_ASYM_KEY_PUBLIC_KEY_SPEC = 2 | Public key specifications.<br>**Since**: 20<br><!--Device-CRYPTO_ASYM_KEY_PUBLIC_KEY_SPEC = 2--><!--Device-CRYPTO_ASYM_KEY_PUBLIC_KEY_SPEC = 2-End--> |
+| CRYPTO_ASYM_KEY_KEY_PAIR_SPEC = 3 | Key pair specifications.<br>**Since**: 20<br><!--Device-CRYPTO_ASYM_KEY_KEY_PAIR_SPEC = 3--><!--Device-CRYPTO_ASYM_KEY_KEY_PAIR_SPEC = 3-End--> |
 
 
 ## Function description
@@ -226,8 +226,8 @@ Creates an asymmetric key generator based on the given algorithm name.
 
 **Reference**:
 
-[OH_CryptoAsymKeyGenerator_Generate](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_generate) Generates an asymmetric key pair
-[OH_CryptoAsymKeyGenerator_Convert](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert) Converts asymmetric key data to a key pair
+[OH_CryptoAsymKeyGenerator_Generate](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_generate)
+[OH_CryptoAsymKeyGenerator_Convert](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)
 
 
 ### OH_CryptoAsymKeyGenerator_Generate()
@@ -331,7 +331,7 @@ void OH_CryptoAsymKeyGenerator_Destroy(OH_CryptoAsymKeyGenerator *ctx)
 
 **Description**
 
-Destroys the asymmetric key generator.
+Destroys the asymmetric key generator instance.
 
 <!--Device-void OH_CryptoAsymKeyGenerator_Destroy(OH_CryptoAsymKeyGenerator *ctx)--><!--Device-void OH_CryptoAsymKeyGenerator_Destroy(OH_CryptoAsymKeyGenerator *ctx)-End-->
 
@@ -447,14 +447,14 @@ Encodes the public key.
 | -- | -- |
 | [OH_CryptoPubKey](capi-cryptoasymkeyapi-oh-cryptopubkey.md) \*key | [in] Public key. Cannot be NULL. |
 | [Crypto_EncodingType](capi-crypto-asym-key-h.md#crypto_encodingtype) type | [in] Encoding type. |
-| const char \*encodingStandard | [in] Encoding standard. Supports "X509". Cannot be NULL. |
+| const char \*encodingStandard | [in] Encoding standard. Supports "X509" or "PKCS1". "PKCS1" is supported only for RSA public keys and is available since API version 26.0.0. For the PEM encoding type, this parameter cannot be NULL. For the DER encoding type, this parameter can be NULL, in which case the default encoding standard is used. For ECC keys with the DER encoding type, if this parameter is not NULL, it must be "X509\|COMPRESSED" or "X509\|UNCOMPRESSED". |
 | [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*out | [out] Pointer to the Crypto_DataBlob structure for storing the encoding result. Cannot be NULL. Initialize out to {0} before calling. Do not pre-allocate out->data. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [OH_Crypto_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | <ul> <li>[CRYPTO_SUCCESS](capi-crypto-common-h.md#oh_crypto_errcode) if the operation succeeds.</li> <li>[CRYPTO_INVALID_PARAMS](capi-crypto-common-h.md#oh_crypto_errcode) if key, out, or encodingStandard is NULL, type is not a valid Crypto_EncodingType, or the encoding standard is incompatible with the key type.</li> <li>[CRYPTO_NOT_SUPPORTED](capi-crypto-common-h.md#oh_crypto_errcode) if the encoding format is not supported.</li> <li>[CRYPTO_MEMORY_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if memory allocation fails.</li> <li>[CRYPTO_OPERTION_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if encoding fails.</li> </ul> |
+| [OH_Crypto_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | <ul> <li>[CRYPTO_SUCCESS](capi-crypto-common-h.md#oh_crypto_errcode) if the operation succeeds.</li> <li>[CRYPTO_INVALID_PARAMS](capi-crypto-common-h.md#oh_crypto_errcode) if key or out is NULL, type is not a valid Crypto_EncodingType, the encoding standard is incompatible with the key type, or the PEM encoding type is used while encodingStandard is NULL.</li> <li>[CRYPTO_NOT_SUPPORTED](capi-crypto-common-h.md#oh_crypto_errcode) if the encoding format is not supported.</li> <li>[CRYPTO_MEMORY_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if memory allocation fails.</li> <li>[CRYPTO_OPERTION_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if encoding fails.</li> </ul> |
 
 ### OH_CryptoPubKey_GetParam()
 
@@ -496,7 +496,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerato
 
 **Description**
 
-Sets the password for the asymmetric key generator. Call this method to set the password if you need to use [OH_CryptoAsymKeyGenerator_Convert](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert) to convert encrypted private key data to a key pair.
+Sets the password of the asymmetric key generator. If you need to use [OH_CryptoAsymKeyGenerator_Convert](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert) to convert the encrypted private key data into a key pair, call this method to set the password.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerator *ctx, const unsigned char *password, uint32_t passwordLen)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerator *ctx, const unsigned char *password, uint32_t passwordLen)-End-->
 
@@ -509,7 +509,7 @@ Sets the password for the asymmetric key generator. Call this method to set the 
 | Parameter | Description |
 | -- | -- |
 | [OH_CryptoAsymKeyGenerator](capi-cryptoasymkeyapi-oh-cryptoasymkeygenerator.md) \*ctx | [in] Asymmetric key generator. Cannot be NULL. |
-| const unsigned char \*password | [in] Password. This function performs a deep copy of the data in password. The caller can release password immediately after the function returns. Cannot be NULL. |
+| const unsigned char \*password | [in] Password. This API performs a deep copy of the data in **password**. The caller can immediately release **password** after the API returns a result. Cannot be NULL. |
 | uint32_t passwordLen | [in] Byte length of the password. Must be greater than 0. |
 
 **Returns**:
@@ -550,7 +550,7 @@ Creates private key encoding parameters.
 
 **Reference**:
 
-[OH_CryptoPrivKeyEncodingParams_SetParam](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_setparam) Sets private key encoding parameters
+[OH_CryptoPrivKeyEncodingParams_SetParam](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_setparam)
 
 
 ### OH_CryptoPrivKeyEncodingParams_SetParam()
@@ -629,7 +629,7 @@ Encodes the private key.
 | -- | -- |
 | [OH_CryptoPrivKey](capi-cryptoasymkeyapi-oh-cryptoprivkey.md) \*key | [in] Private key. Cannot be NULL. |
 | [Crypto_EncodingType](capi-crypto-asym-key-h.md#crypto_encodingtype) type | [in] Encoding type. |
-| const char \*encodingStandard | [in] Encoding standard. Supports "PKCS8" and "PKCS1". "PKCS1" is only supported for RSA private keys. Cannot be NULL. |
+| const char \*encodingStandard | [in] Encoding standard. Supports "PKCS8" and "PKCS1". "PKCS1" is only supported for RSA private keys. For the PEM encoding type, this parameter cannot be NULL. For the DER encoding type, this parameter can be NULL, in which case the default encoding standard is used. |
 | [OH_CryptoPrivKeyEncodingParams](capi-cryptoasymkeyapi-oh-cryptoprivkeyencodingparams.md) \*params | [in] Private key encoding parameters. Can be NULL. Set this parameter if the private key needs to be encrypted. |
 | [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*out | [out] Pointer to the Crypto_DataBlob structure for storing the encoding result. Cannot be NULL. Initialize out to {0} before calling. Do not pre-allocate out->data. |
 
@@ -637,7 +637,7 @@ Encodes the private key.
 
 | Type | Description |
 | -- | -- |
-| [OH_Crypto_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | <ul> <li>[CRYPTO_SUCCESS](capi-crypto-common-h.md#oh_crypto_errcode) if the operation succeeds.</li> <li>[CRYPTO_PARAMETER_CHECK_FAILED](capi-crypto-common-h.md#oh_crypto_errcode) if key, out, or encodingStandard is NULL, type is not a valid Crypto_EncodingType, or the encoding standard is incompatible with the key type.</li> <li>[CRYPTO_NOT_SUPPORTED](capi-crypto-common-h.md#oh_crypto_errcode) if the encoding format is not supported.</li> <li>[CRYPTO_MEMORY_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if memory allocation fails.</li> <li>[CRYPTO_OPERTION_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if encoding fails.</li> </ul> |
+| [OH_Crypto_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | <ul> <li>[CRYPTO_SUCCESS](capi-crypto-common-h.md#oh_crypto_errcode) if the operation succeeds.</li> <li>[CRYPTO_PARAMETER_CHECK_FAILED](capi-crypto-common-h.md#oh_crypto_errcode) if key or out is NULL, type is not a valid Crypto_EncodingType, the encoding standard is incompatible with the key type, or the PEM encoding type is used while encodingStandard is NULL.</li> <li>[CRYPTO_NOT_SUPPORTED](capi-crypto-common-h.md#oh_crypto_errcode) if the encoding format is not supported.</li> <li>[CRYPTO_MEMORY_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if memory allocation fails.</li> <li>[CRYPTO_OPERTION_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if encoding fails.</li> </ul> |
 
 ### OH_CryptoPrivKey_GetParam()
 
@@ -679,7 +679,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GenEcCommonParamsSpec(const char *curveNa
 
 **Description**
 
-Generates EC common parameter specification.
+Generates EC common parameter specifications.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GenEcCommonParamsSpec(const char *curveName, OH_CryptoAsymKeySpec **spec)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GenEcCommonParamsSpec(const char *curveName, OH_CryptoAsymKeySpec **spec)-End-->
 
@@ -693,7 +693,7 @@ Generates EC common parameter specification.
 
 | Parameter | Description |
 | -- | -- |
-| const char \*curveName | [in] NID (Name Identifier) string of the ECC curve. Cannot be NULL. e.g. "NID_X9_62_prime256v1", "NID_secp384r1", "NID_secp521r1", "NID_sm2". |
+| const char \*curveName | [in] NID of the ECC curve. Cannot be NULL. e.g. "NID_X9_62_prime256v1", "NID_secp384r1", "NID_secp521r1", "NID_sm2". |
 | [OH_CryptoAsymKeySpec](capi-cryptoasymkeyapi-oh-cryptoasymkeyspec.md) \*\*spec | [out] Pointer to the asymmetric key specification pointer. spec cannot be NULL, *spec must be NULL. |
 
 **Returns**:
@@ -710,7 +710,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GenDhCommonParamsSpec(int pLen, int skLen
 
 **Description**
 
-Generates DH common parameter specification.
+Generates DH common parameter specifications.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GenDhCommonParamsSpec(int pLen, int skLen, OH_CryptoAsymKeySpec **spec)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GenDhCommonParamsSpec(int pLen, int skLen, OH_CryptoAsymKeySpec **spec)-End-->
 
@@ -804,7 +804,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetCommonParamsSpec(OH_CryptoAsymKeySpec 
 
 **Description**
 
-Sets the common parameter specification into the asymmetric key specification.
+Sets the common parameter specifications into the asymmetric key specifications.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetCommonParamsSpec(OH_CryptoAsymKeySpec *spec, OH_CryptoAsymKeySpec *commonParamsSpec)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetCommonParamsSpec(OH_CryptoAsymKeySpec *spec, OH_CryptoAsymKeySpec *commonParamsSpec)-End-->
 
@@ -912,7 +912,7 @@ Creates a key generator based on the asymmetric key specification.
 
 **Reference**:
 
-[OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair](capi-crypto-asym-key-h.md#oh_cryptoasymkeygeneratorwithspec_genkeypair) Generates a key pair based on the asymmetric key specification
+[OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair](capi-crypto-asym-key-h.md#oh_cryptoasymkeygeneratorwithspec_genkeypair)
 
 
 ### OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair()
@@ -1002,8 +1002,8 @@ Creates an elliptic curve point.
 
 **Reference**:
 
-[OH_CryptoEcPoint_GetCoordinate](capi-crypto-asym-key-h.md#oh_cryptoecpoint_getcoordinate) Obtains the x and y coordinates of the elliptic curve point
-[OH_CryptoEcPoint_SetCoordinate](capi-crypto-asym-key-h.md#oh_cryptoecpoint_setcoordinate) Sets the x and y coordinates of the elliptic curve point
+[OH_CryptoEcPoint_GetCoordinate](capi-crypto-asym-key-h.md#oh_cryptoecpoint_getcoordinate)
+[OH_CryptoEcPoint_SetCoordinate](capi-crypto-asym-key-h.md#oh_cryptoecpoint_setcoordinate)
 
 
 ### OH_CryptoEcPoint_GetCoordinate()
@@ -1014,7 +1014,7 @@ OH_Crypto_ErrCode OH_CryptoEcPoint_GetCoordinate(OH_CryptoEcPoint *point, Crypto
 
 **Description**
 
-Obtains the x and y coordinates of the elliptic curve point.
+Obtains the X and Y coordinates of an elliptic curve point.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoEcPoint_GetCoordinate(OH_CryptoEcPoint *point, Crypto_DataBlob *x, Crypto_DataBlob *y)--><!--Device-OH_Crypto_ErrCode OH_CryptoEcPoint_GetCoordinate(OH_CryptoEcPoint *point, Crypto_DataBlob *x, Crypto_DataBlob *y)-End-->
 
@@ -1070,7 +1070,7 @@ Sets the x and y coordinates of the elliptic curve point.
 
 **Reference**:
 
-[OH_CryptoEcPoint_Encode](capi-crypto-asym-key-h.md#oh_cryptoecpoint_encode) Encodes the elliptic curve point to the specified format
+[OH_CryptoEcPoint_Encode](capi-crypto-asym-key-h.md#oh_cryptoecpoint_encode)
 
 
 ### OH_CryptoEcPoint_Encode()
@@ -1096,7 +1096,7 @@ Encodes the elliptic curve point to the specified format.
 | Parameter | Description |
 | -- | -- |
 | [OH_CryptoEcPoint](capi-cryptoasymkeyapi-oh-cryptoecpoint.md) \*point | [in] Elliptic curve point. Cannot be NULL. |
-| const char \*format | [in] Encoding format. Cannot be NULL. Supports "UNCOMPRESSED" and "COMPRESSED". |
+| const char \*format | [in] Encoding format. Cannot be NULL. This parameter can be set to **UNCOMPRESSED** or **COMPRESSED**. |
 | [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*out | [out] Pointer to the Crypto_DataBlob structure for storing the encoded point data. Cannot be NULL. Initialize out to {0} before calling. Do not pre-allocate out->data. |
 
 **Returns**:

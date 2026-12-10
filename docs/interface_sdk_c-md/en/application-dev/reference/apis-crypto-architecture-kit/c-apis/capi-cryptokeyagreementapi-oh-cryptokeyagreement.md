@@ -6,7 +6,7 @@ typedef struct OH_CryptoKeyAgreement OH_CryptoKeyAgreement
 
 ## Overview
 
-Key agreement structure, representing a key agreement context.
+Defines a struct for key agreement, which indicates the key agreement context.
 
 <!--Device-typedef struct OH_CryptoKeyAgreement OH_CryptoKeyAgreement--><!--Device-typedef struct OH_CryptoKeyAgreement OH_CryptoKeyAgreement-End-->
 

@@ -16,6 +16,8 @@ Obtains the JSON strings of the profile based on the given profile type, bundle 
 
 No permission is required for obtaining the caller's own profile.
 
+To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
+
 **Since:** 11
 
 **Required permissions:** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED or ohos.permission.GET_BUNDLE_INFO

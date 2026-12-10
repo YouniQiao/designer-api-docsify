@@ -286,6 +286,33 @@ function getDeviceDegree(): Promise<number> {
 }
 ```
 
+## isAutoVideoFrameRateSupported
+
+```TypeScript
+isAutoVideoFrameRateSupported(): boolean
+```
+
+Determine whether auto frame rate is supported.
+
+**Since:** 26.1.0
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
+
+<!--Device-VideoOutput-isAutoVideoFrameRateSupported(): boolean--><!--Device-VideoOutput-isAutoVideoFrameRateSupported(): boolean-End-->
+
+**System capability:** SystemCapability.Multimedia.Camera.Core
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| boolean | Is auto frame rate supported. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+
 ## isMirrorSupported
 
 ```TypeScript
@@ -545,6 +572,37 @@ function registerVideoOutputError(videoOutput: camera.VideoOutput): void {
   videoOutput.on('error', callback);
 }
 ```
+
+## setAutoVideoFrameRateEnabled
+
+```TypeScript
+setAutoVideoFrameRateEnabled(enabled: boolean): void
+```
+
+Enables or disables the dynamic video frame rate. After this function is enabled, the video frame rate is dynamically adjusted based on the environment. If the video frame rate is set to 60 fps, the frame rate ranges from 24 to 60; if the video frame rate is set to 30 fps, the frame rate ranges from 24 to 30, in fps.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0 dynamic.
+
+<!--Device-VideoOutput-setAutoVideoFrameRateEnabled(enabled: boolean): void--><!--Device-VideoOutput-setAutoVideoFrameRateEnabled(enabled: boolean): void-End-->
+
+**System capability:** SystemCapability.Multimedia.Camera.Core
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| enabled | boolean | Yes | The value true indicates that the specified feature is enabled, and the value false indicates that the specified feature is disabled. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
+| [7400103](../errorcode-camera.md#7400103-session-not-configured) | Session not config. |
 
 ## setFrameRate
 

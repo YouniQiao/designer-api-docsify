@@ -14,6 +14,10 @@ function addDesktopShortcutInfo(shortcutInfo: ShortcutInfo, userId: number): Pro
 
 增加指定用户的快捷方式信息。使用Promise异步回调。
 
+> **说明：** 
+> 
+> 跨用户添加快捷方式时还需要 ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS。
+
 **起始版本：** 12
 
 **需要权限：** ohos.permission.MANAGE_SHORTCUTS

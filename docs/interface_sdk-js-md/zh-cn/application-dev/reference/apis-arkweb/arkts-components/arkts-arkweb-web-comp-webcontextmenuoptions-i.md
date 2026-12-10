@@ -18,7 +18,7 @@ declare interface WebContextMenuOptions
 enable?: boolean
 ```
 
-上下文菜单项是否可用。默认值：默认值：false。
+上下文菜单项是否可用。默认值：false。
 
 **类型：** boolean
 

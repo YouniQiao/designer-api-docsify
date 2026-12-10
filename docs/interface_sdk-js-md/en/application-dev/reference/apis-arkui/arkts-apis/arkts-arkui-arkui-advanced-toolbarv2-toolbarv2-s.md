@@ -34,7 +34,7 @@ import { ToolBarV2ItemState, ToolBarV2SymbolGlyph, ToolBarV2SymbolGlyphOptions, 
 activatedIndex?: number
 ```
 
-Define ToolBarV2 activate item index, default is -1. Which is only used for ToolBarV2Item.
+Define ToolBarV2 activate item index, default is -1, which indicates no activated item. Value range: [-1, 4]. Which is only used for ToolBarV2Item.
 
 **Type:** number
 

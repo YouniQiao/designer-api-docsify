@@ -27,8 +27,10 @@ import { accountManager } from '@kit.MDMKit';
 | --- | --- |
 | [activateOsAccount](arkts-mdm-accountmanager-activateosaccount-f.md#activateosaccount-1) | Switches the system account. Currently, this API is supported only on phones and tablets, and can only switch between normal system accounts created via [createNormalOsAccount](arkts-mdm-accountmanager-createnormalosaccount-f.md) and the default system account (ID: 100). |
 | [addOsAccountAsync('osAccount.OsAccountType')](arkts-mdm-accountmanager-addosaccountasync-f.md) | Adds an account in the background. This API uses a promise to return the result. This API is applicable to scenarios where enterprises need to create accounts in batches or remotely manage accounts. Accounts can be created without user interaction, improving management efficiency. |
+| [connectAppServiceExtensionAbilityByOsAccount](arkts-mdm-accountmanager-connectappserviceextensionabilitybyosaccount-f.md#connectappserviceextensionabilitybyosaccount-1) | Connects to an AppServiceExtensionAbility across OS accounts. This API connects to the AppServiceExtensionAbility running in the specified OS account through the MDM service. |
 | [createNormalOsAccount](arkts-mdm-accountmanager-createnormalosaccount-f.md#createnormalosaccount-1) | Creates a normal system account. A maximum of two normal system accounts ([osAccount.OsAccountType](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-osaccount-osaccounttype-e.md)) can be created. |
 | [disallowOsAccountAddition](arkts-mdm-accountmanager-disallowosaccountaddition-f.md#disallowosaccountaddition-1) | Users are not allowed to add accounts. After the API is successfully called, the system forbids the specified user or all users from adding new accounts. This API is applicable to enterprise device management scenarios, such as preventing employees from creating local accounts and enhancing device security management. |
+| [disconnectAppServiceExtensionAbility](arkts-mdm-accountmanager-disconnectappserviceextensionability-f.md#disconnectappserviceextensionability-1) | Disconnects from an AppServiceExtensionAbility. |
 | [getDomainAccountPolicy](arkts-mdm-accountmanager-getdomainaccountpolicy-f.md#getdomainaccountpolicy-1) | Obtains the domain account policy. This API is applicable to enterprise management scenarios, such as querying the current domain account policy configuration and auditing policy compliance. |
 | [isOsAccountAdditionDisallowed](arkts-mdm-accountmanager-isosaccountadditiondisallowed-f.md#isosaccountadditiondisallowed-1) | Queries whether a user is not allowed to add an account. |
 | [isOsAccountAdditionDisallowed](arkts-mdm-accountmanager-isosaccountadditiondisallowed-f.md#isosaccountadditiondisallowed-2) | Queries whether a user is not allowed to add an account. This API is applicable to enterprise audit and compliance check scenarios, helping administrators confirm the execution of account policies. |
@@ -51,4 +53,5 @@ import { accountManager } from '@kit.MDMKit';
 
 | Name | Description |
 | --- | --- |
+| [ConnectCallback](arkts-mdm-accountmanager-connectcallback-i.md) | Defines the callback used to receive connection state changes when connecting to an AppServiceExtensionAbility. |
 | [DomainAccountPolicy](arkts-mdm-accountmanager-domainaccountpolicy-i.md) | Domain account policy. |

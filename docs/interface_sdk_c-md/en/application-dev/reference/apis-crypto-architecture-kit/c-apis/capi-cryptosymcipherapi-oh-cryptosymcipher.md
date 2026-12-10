@@ -6,7 +6,7 @@ typedef struct OH_CryptoSymCipher OH_CryptoSymCipher
 
 ## Overview
 
-Symmetric cipher structure, representing a symmetric cipher context.
+Defines a symmetric cipher struct, indicating the symmetric cipher context.
 
 <!--Device-typedef struct OH_CryptoSymCipher OH_CryptoSymCipher--><!--Device-typedef struct OH_CryptoSymCipher OH_CryptoSymCipher-End-->
 

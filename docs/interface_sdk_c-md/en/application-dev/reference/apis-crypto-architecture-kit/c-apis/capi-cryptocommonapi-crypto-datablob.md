@@ -6,7 +6,7 @@ typedef struct Crypto_DataBlob {...} Crypto_DataBlob
 
 ## Overview
 
-Crypto data structure.
+Defines the crypto data structure.
 
 <!--Device-struct Crypto_DataBlob {...}--><!--Device-struct Crypto_DataBlob {...}-End-->
 

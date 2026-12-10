@@ -14,6 +14,10 @@ function getAllPluginInfo(hostBundleName: string, userId?: number): Promise<Arra
 
 根据给定的hostBundleName和userId获取所有的PluginBundleInfo。使用Promise异步回调。接口调用失败时可能返回空数组，需校验返回值后使用。
 
+> **说明：** 
+> 
+> 跨用户查询时还需要 ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS。
+
 **起始版本：** 19
 
 **需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED

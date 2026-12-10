@@ -6,11 +6,6 @@ interface X509CrlEntry
 
 Provides APIs for operating on a revoked certificate entry in a CRL.
 
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRLEntry()](arkts-devicecertificate-cert-x509crlentry-i.md) instead.
-
 **Since:** 9
 
 **Deprecated since:** 11
@@ -34,11 +29,6 @@ getCertIssuer(): DataBlob
 ```
 
 Obtains the issuer name of the revoked certificate.
-
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRLEntry.getCertIssuer()](arkts-devicecertificate-cert-x509crlentry-i.md#getcertissuer) instead.
 
 **Since:** 9
 
@@ -167,11 +157,6 @@ getEncoded(callback: AsyncCallback<EncodingBlob>): void
 ```
 
 Obtains the serialized data of this revoked certificate entry. This API uses an asynchronous callback to return the result.
-
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRLEntry.getEncoded()](arkts-devicecertificate-cert-x509crlentry-i.md#getencoded-1) instead.
 
 **Since:** 9
 
@@ -312,11 +297,6 @@ getEncoded(): Promise<EncodingBlob>
 
 Obtains the serialized data of this revoked certificate entry. This API uses a promise to return the result.
 
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRLEntry.getEncoded()](arkts-devicecertificate-cert-x509crlentry-i.md#getencoded) instead.
-
 **Since:** 9
 
 **Deprecated since:** 11
@@ -452,11 +432,6 @@ getRevocationDate(): string
 
 Obtains the certificate's revocation date.
 
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRLEntry.getRevocationDate()](arkts-devicecertificate-cert-x509crlentry-i.md#getrevocationdate) instead.
-
 **Since:** 9
 
 **Deprecated since:** 11
@@ -584,11 +559,6 @@ getSerialNumber(): number
 ```
 
 Obtains the serial number of this revoked certificate.
-
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 11. Use
-> [X509CRLEntry.getSerialNumber()](arkts-devicecertificate-cert-x509crlentry-i.md#getserialnumber) instead.
 
 **Since:** 9
 

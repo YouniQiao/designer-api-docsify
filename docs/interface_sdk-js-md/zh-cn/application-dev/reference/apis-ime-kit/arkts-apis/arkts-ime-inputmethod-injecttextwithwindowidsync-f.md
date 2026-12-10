@@ -44,5 +44,5 @@ function injectTextWithWindowIdSync(windowId: number, text: string): void
 | [12800003](../errorcode-inputmethod-framework.md#12800003-客户端应用异常) | input method client error. Possible causes: 1.the edit box is not focused. 2.no edit box is bound to current input method application. 3.ipc failed due to the large amount of data transferred or other reasons. |
 | [12800008](../errorcode-inputmethod-framework.md#12800008-输入法管理服务异常) | input method manager service error. Possible cause: a system error, such as null pointer, IPC exception. |
 | [12800016](../errorcode-inputmethod-framework.md#12800016-输入法客户端未处于编辑状态) | input method client is not editable. |
-| 12800030 | the specified window does not exist. |
-| 12800031 | the specified window does not support this operation. Possible cause: Multiple windows exist in the same application process. |
+| [12800030](../errorcode-inputmethod-framework.md#12800030-指定的窗口不存在) | the specified window does not exist. |
+| [12800031](../errorcode-inputmethod-framework.md#12800031-指定的窗口不支持此操作) | the specified window does not support this operation. Possible cause: Multiple windows exist in the same application process. |

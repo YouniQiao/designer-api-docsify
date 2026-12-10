@@ -36,7 +36,7 @@ Claims a USB device interface exclusively. When this API is called, the system c
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [14400001](../errorcode-usb.md#14400001-usb-device-connection-denied) | Permission denied. |
+| [14400001](../errorcode-usb.md#14400001-usb-access-permission-denied) | Permission denied. |
 | [14400004](../errorcode-usb.md#14400004-service-exception) | Service exception. |
 | [14400007](../errorcode-usb.md#14400007-resource-busy) | Resource busy. Possible cause: The interface is claimed by another program or driver. |
 | [14400010](../errorcode-usb.md#14400010-unrecognized-error) | USB driver error. Possible causes: <br>1. The device is not connected using [usbManager.connectDevice](arkts-basicservices-usbmanager-connectdevice-f.md#connectdevice-1). <br>2. The USB device state is abnormal. |

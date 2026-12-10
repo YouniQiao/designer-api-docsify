@@ -32,7 +32,7 @@ function executePeriodically(period: number, task: Task, priority?: Priority): v
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| period | number | 是 | 周期时长。单位：ms。period值必须要大于等于0。 |
+| period | number | 是 | 周期时长。单位：ms。建议传入非负整数，若传入小数，会被向零截断。取值范围为[0, 2147483647]，超出int32范围时会溢出回绕。截断或回绕后为负数的值都会报错，回绕为非负数时按回绕后的值执行。 |
 | task | [Task](arkts-arkts-taskpool-task-c.md) | 是 | 需要周期执行的任务。 |
 | priority | [Priority](arkts-arkts-taskpool-priority-e.md) | 否 | 周期执行的任务的优先级，该参数默认值为**taskpool.Priority.MEDIUM**。 |
 
@@ -108,7 +108,7 @@ function executePeriodically<A extends Array<Object>, R>(period: number, task: G
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| period | number | 是 | 周期时长。单位：ms。period值必须要大于等于0。 |
+| period | number | 是 | 周期时长。单位：ms。建议传入非负整数，若传入小数，会被向零截断。取值范围为[0, 2147483647]，超出int32范围时会溢出回绕。截断或回绕后为负数的值都会报错，回绕为非负数时按回绕后的值执行。 |
 | task | [GenericsTask](arkts-arkts-taskpool-genericstask-c.md)&lt;A, R&gt; | 是 | 需要周期执行的泛型任务。 |
 | priority | [Priority](arkts-arkts-taskpool-priority-e.md) | 否 | 周期执行的任务的优先级，该参数默认值为**taskpool.Priority.MEDIUM**。 |
 

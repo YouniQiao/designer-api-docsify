@@ -31,3 +31,19 @@ Desktop mode, when the following conditions are met:
 <!--Device-WindowPostureMode-DESKTOP_MODE = 0--><!--Device-WindowPostureMode-DESKTOP_MODE = 0-End-->
 
 **System capability:** SystemCapability.Window.SessionManager
+
+## TENT_MODE
+
+```TypeScript
+TENT_MODE = 1
+```
+
+Tent mode. When the foldable device is folded into an inverted V ("Λ") shape and placed, and the window is fullscreen and displayed in the foreground, the window is in tent mode.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-WindowPostureMode-TENT_MODE = 1--><!--Device-WindowPostureMode-TENT_MODE = 1-End-->
+
+**System capability:** SystemCapability.Window.SessionManager

@@ -12,6 +12,11 @@ import { bundle } from '@kit.AbilityKit';
 function getBundleInfos(bundleFlag: BundleFlag, userId: number, callback: AsyncCallback<Array<BundleInfo>>): void
 ```
 
+
+> **说明：** 
+> 
+> 跨用户查询时还需要 ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS。
+
 **起始版本：** 7
 
 **废弃版本：** 8
@@ -107,6 +112,11 @@ bundle.getBundleInfos(bundleFlag, (err, data) => {
 ```TypeScript
 function getBundleInfos(bundleFlag: BundleFlag, userId?: number): Promise<Array<BundleInfo>>
 ```
+
+
+> **说明：** 
+> 
+> 跨用户查询时还需要 ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS。
 
 **起始版本：** 7
 

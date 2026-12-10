@@ -2,7 +2,7 @@
 
 ## Overview
 
-Describes the OpenHarmony Universal KeyStore (HUKS) capabilities specifical for external crypto extensions, including provider management and ukey pin management and other operations, provided for applications.
+通用密钥库（HUKS）针对外部密钥管理扩展的能力，包括提供者管理、UKey PIN码管理及其它对应用提供的操作接口。
 
 **System capability**: SystemCapability.Security.Huks.CryptoExtension
 
@@ -12,4 +12,4 @@ Describes the OpenHarmony Universal KeyStore (HUKS) capabilities specifical for 
 
 | Name | Description |
 | -- | -- |
-| [native_huks_external_crypto_api.h](capi-native-huks-external-crypto-api-h.md) | Defines the OpenHarmony Universal KeyStore (HUKS) APIs for external key management extensions. |
+| [native_huks_external_crypto_api.h](capi-native-huks-external-crypto-api-h.md) | Declares the HUKS APIs for external key management extensions. |

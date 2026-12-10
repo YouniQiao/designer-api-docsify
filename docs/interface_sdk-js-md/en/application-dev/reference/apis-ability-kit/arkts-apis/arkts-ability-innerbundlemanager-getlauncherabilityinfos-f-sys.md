@@ -21,6 +21,8 @@ Obtains an array of the launcher ability information based on a given bundle nam
 > [getLauncherAbilityInfo](arkts-ability-launcherbundlemanager-getlauncherabilityinfo-f-sys.md)
 > instead.
 
+To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
+
 **Since:** 8
 
 **Deprecated since:** 9
@@ -57,6 +59,8 @@ Obtains an array of the launcher ability information based on a given bundle nam
 > This API has been supported since API version 8 and deprecated since API version 9. You are advised to use
 > [getLauncherAbilityInfo](arkts-ability-launcherbundlemanager-getlauncherabilityinfo-f-sys.md)
 > instead.
+
+To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
 
 **Since:** 8
 

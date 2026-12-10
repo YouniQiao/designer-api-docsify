@@ -2,7 +2,7 @@
 
 ## Overview
 
-Provides a unified entry point for crypto header files for developer convenience.
+Provides a unified entry for crypto header files.
 
 **File to Include**: <CryptoArchitectureKit/crypto_architecture_kit.h>
 

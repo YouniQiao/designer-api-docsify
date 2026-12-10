@@ -17,6 +17,8 @@ Obtains the ExtensionAbility information based on the given want, ExtensionAbili
 
 No permission is required for obtaining the caller's own information.
 
+To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
+
 **Since:** 10
 
 **Required permissions:** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED or ohos.permission.GET_BUNDLE_INFO
@@ -118,6 +120,8 @@ Obtains the ExtensionAbility information based on the given Want, ExtensionAbili
 
 No permission is required for obtaining the caller's own information.
 
+To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
+
 **Since:** 11
 
 **Required permissions:** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED or ohos.permission.GET_BUNDLE_INFO
@@ -218,6 +222,8 @@ function queryExtensionAbilityInfoSync(extensionAbilityType: string, extensionAb
 Obtains the ExtensionAbility information based on the given ExtensionAbility type, ExtensionAbility flags, and user ID.
 
 No permission is required for obtaining the caller's own information.
+
+To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
 
 **Since:** 11
 

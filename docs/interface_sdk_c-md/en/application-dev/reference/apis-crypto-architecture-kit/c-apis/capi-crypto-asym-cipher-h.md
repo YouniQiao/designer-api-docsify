@@ -2,7 +2,7 @@
 
 ## Overview
 
-Defines the asymmetric cipher interfaces.
+Defines APIs for asymmetric encryption and decryption.
 
 **File to Include**: <CryptoArchitectureKit/crypto_asym_cipher.h>
 
@@ -20,28 +20,28 @@ Defines the asymmetric cipher interfaces.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [OH_CryptoAsymCipher](capi-cryptoasymcipherapi-oh-cryptoasymcipher.md) | OH_CryptoAsymCipher | Asymmetric cipher structure, representing an asymmetric cipher context. |
-| [OH_CryptoSm2CiphertextSpec](capi-cryptoasymcipherapi-oh-cryptosm2ciphertextspec.md) | OH_CryptoSm2CiphertextSpec | SM2 ciphertext specification structure, representing an SM2 ciphertext specification. |
+| [OH_CryptoAsymCipher](capi-cryptoasymcipherapi-oh-cryptoasymcipher.md) | OH_CryptoAsymCipher | Defines an asymmetric cipher struct, indicating the asymmetric cipher context. |
+| [OH_CryptoSm2CiphertextSpec](capi-cryptoasymcipherapi-oh-cryptosm2ciphertextspec.md) | OH_CryptoSm2CiphertextSpec | Defines a struct for SM2 ciphertext specifications. |
 
 ### Enums
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [CryptoSm2CiphertextSpec_item](#cryptosm2ciphertextspec_item) | CryptoSm2CiphertextSpec_item | Defines SM2 ciphertext specification item types. |
+| [CryptoSm2CiphertextSpec_item](#cryptosm2ciphertextspec_item) | CryptoSm2CiphertextSpec_item | Defines the type of SM2 ciphertext specification items. |
 
 ### Functions
 
 | Name | Description |
 | -- | -- |
 | [OH_Crypto_ErrCode OH_CryptoAsymCipher_Create(const char \*algoName, OH_CryptoAsymCipher \*\*ctx)](#oh_cryptoasymcipher_create) | Creates an asymmetric cipher context based on the given algorithm name. |
-| [OH_Crypto_ErrCode OH_CryptoAsymCipher_Init(OH_CryptoAsymCipher \*ctx, Crypto_CipherMode mode, OH_CryptoKeyPair \*key)](#oh_cryptoasymcipher_init) | Initializes the asymmetric cipher context with the given cipher mode and key. |
-| [OH_Crypto_ErrCode OH_CryptoAsymCipher_Final(OH_CryptoAsymCipher \*ctx, const Crypto_DataBlob \*in, Crypto_DataBlob \*out)](#oh_cryptoasymcipher_final) | Finishes the cipher operation. |
+| [OH_Crypto_ErrCode OH_CryptoAsymCipher_Init(OH_CryptoAsymCipher \*ctx, Crypto_CipherMode mode, OH_CryptoKeyPair \*key)](#oh_cryptoasymcipher_init) | Initializes the asymmetric cipher context using the given cipher mode and key. |
+| [OH_Crypto_ErrCode OH_CryptoAsymCipher_Final(OH_CryptoAsymCipher \*ctx, const Crypto_DataBlob \*in, Crypto_DataBlob \*out)](#oh_cryptoasymcipher_final) | Finalizes the cipher operation. |
 | [void OH_CryptoAsymCipher_Destroy(OH_CryptoAsymCipher \*ctx)](#oh_cryptoasymcipher_destroy) | Destroys the asymmetric cipher context. |
-| [OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Create(Crypto_DataBlob \*sm2Ciphertext, OH_CryptoSm2CiphertextSpec \*\*spec)](#oh_cryptosm2ciphertextspec_create) | Creates an SM2 ciphertext specification. |
-| [OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_GetItem(OH_CryptoSm2CiphertextSpec \*spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob \*out)](#oh_cryptosm2ciphertextspec_getitem) | Obtains the specified item of the SM2 ciphertext. |
-| [OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_SetItem(OH_CryptoSm2CiphertextSpec \*spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob \*in)](#oh_cryptosm2ciphertextspec_setitem) | Sets the specified item of the SM2 ciphertext specification. |
-| [OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Encode(OH_CryptoSm2CiphertextSpec \*spec, Crypto_DataBlob \*out)](#oh_cryptosm2ciphertextspec_encode) | Encodes the SM2 ciphertext specification to DER format ciphertext. |
-| [void OH_CryptoSm2CiphertextSpec_Destroy(OH_CryptoSm2CiphertextSpec \*spec)](#oh_cryptosm2ciphertextspec_destroy) | Destroys the SM2 ciphertext specification. |
+| [OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Create(Crypto_DataBlob \*sm2Ciphertext, OH_CryptoSm2CiphertextSpec \*\*spec)](#oh_cryptosm2ciphertextspec_create) | Creates SM2 ciphertext specifications. |
+| [OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_GetItem(OH_CryptoSm2CiphertextSpec \*spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob \*out)](#oh_cryptosm2ciphertextspec_getitem) | Obtains a specified item in SM2 ciphertext specifications. |
+| [OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_SetItem(OH_CryptoSm2CiphertextSpec \*spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob \*in)](#oh_cryptosm2ciphertextspec_setitem) | Sets a specified item in the SM2 ciphertext specifications. |
+| [OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Encode(OH_CryptoSm2CiphertextSpec \*spec, Crypto_DataBlob \*out)](#oh_cryptosm2ciphertextspec_encode) | Encodes the SM2 ciphertext specifications into DER-format ciphertext. |
+| [void OH_CryptoSm2CiphertextSpec_Destroy(OH_CryptoSm2CiphertextSpec \*spec)](#oh_cryptosm2ciphertextspec_destroy) | Destroys SM2 ciphertext specifications. |
 
 ## Enum type description
 
@@ -53,7 +53,7 @@ enum CryptoSm2CiphertextSpec_item
 
 **Description**
 
-Defines SM2 ciphertext specification item types.
+Defines the type of SM2 ciphertext specification items.
 
 <!--Device-enum CryptoSm2CiphertextSpec_item--><!--Device-enum CryptoSm2CiphertextSpec_item-End-->
 
@@ -63,7 +63,7 @@ Defines SM2 ciphertext specification item types.
 
 | Enum item | Description |
 | -- | -- |
-| CRYPTO_SM2_CIPHERTEXT_C1_X = 0 | Public key x, also known as C1x.<br>**Since**: 20<br><!--Device-CRYPTO_SM2_CIPHERTEXT_C1_X = 0--><!--Device-CRYPTO_SM2_CIPHERTEXT_C1_X = 0-End--> |
+| CRYPTO_SM2_CIPHERTEXT_C1_X = 0 | Public key x, also called C1x.<br>**Since**: 20<br><!--Device-CRYPTO_SM2_CIPHERTEXT_C1_X = 0--><!--Device-CRYPTO_SM2_CIPHERTEXT_C1_X = 0-End--> |
 | CRYPTO_SM2_CIPHERTEXT_C1_Y = 1 | Public key y, also known as C1y.<br>**Since**: 20<br><!--Device-CRYPTO_SM2_CIPHERTEXT_C1_Y = 1--><!--Device-CRYPTO_SM2_CIPHERTEXT_C1_Y = 1-End--> |
 | CRYPTO_SM2_CIPHERTEXT_C2 = 2 | Ciphertext data, also known as C2.<br>**Since**: 20<br><!--Device-CRYPTO_SM2_CIPHERTEXT_C2 = 2--><!--Device-CRYPTO_SM2_CIPHERTEXT_C2 = 2-End--> |
 | CRYPTO_SM2_CIPHERTEXT_C3 = 3 | Message digest (hash value), also known as C3.<br>**Since**: 20<br><!--Device-CRYPTO_SM2_CIPHERTEXT_C3 = 3--><!--Device-CRYPTO_SM2_CIPHERTEXT_C3 = 3-End--> |
@@ -104,7 +104,7 @@ Creates an asymmetric cipher context based on the given algorithm name.
 
 **Reference**:
 
-[OH_CryptoAsymCipher_Init](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_init) Initializes the asymmetric cipher context
+[OH_CryptoAsymCipher_Init](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_init)
 
 
 ### OH_CryptoAsymCipher_Init()
@@ -115,7 +115,7 @@ OH_Crypto_ErrCode OH_CryptoAsymCipher_Init(OH_CryptoAsymCipher *ctx, Crypto_Ciph
 
 **Description**
 
-Initializes the asymmetric cipher context with the given cipher mode and key.
+Initializes the asymmetric cipher context using the given cipher mode and key.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymCipher_Init(OH_CryptoAsymCipher *ctx, Crypto_CipherMode mode, OH_CryptoKeyPair *key)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymCipher_Init(OH_CryptoAsymCipher *ctx, Crypto_CipherMode mode, OH_CryptoKeyPair *key)-End-->
 
@@ -139,7 +139,7 @@ Initializes the asymmetric cipher context with the given cipher mode and key.
 
 **Reference**:
 
-[OH_CryptoAsymCipher_Final](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_final) Finishes the cipher operation
+[OH_CryptoAsymCipher_Final](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_final)
 
 
 ### OH_CryptoAsymCipher_Final()
@@ -150,7 +150,7 @@ OH_Crypto_ErrCode OH_CryptoAsymCipher_Final(OH_CryptoAsymCipher *ctx, const Cryp
 
 **Description**
 
-Finishes the cipher operation.
+Finalizes the cipher operation.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymCipher_Final(OH_CryptoAsymCipher *ctx, const Crypto_DataBlob *in, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymCipher_Final(OH_CryptoAsymCipher *ctx, const Crypto_DataBlob *in, Crypto_DataBlob *out)-End-->
 
@@ -172,7 +172,7 @@ Finishes the cipher operation.
 
 | Type | Description |
 | -- | -- |
-| [OH_Crypto_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | <ul> <li>[CRYPTO_SUCCESS](capi-crypto-common-h.md#oh_crypto_errcode) if the operation succeeds.</li> <li>[CRYPTO_PARAMETER_CHECK_FAILED](capi-crypto-common-h.md#oh_crypto_errcode) if ctx, in, or out is NULL.</li> <li>[CRYPTO_NOT_SUPPORTED](capi-crypto-common-h.md#oh_crypto_errcode) if unsupported operation or algorithm.</li> <li>[CRYPTO_MEMORY_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if memory allocation fails.</li> <li>[CRYPTO_OPERTION_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if cipher final fails. Possible causes: RSA encryption where plaintext exceeds the maximum length allowed by the key size and padding mode; RSA decryption with incorrect key or corrupted ciphertext; SM2 decryption with incorrect key or corrupted ciphertext; SM2 ciphertext with invalid ASN.1 structure.</li> </ul> |
+| [OH_Crypto_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | <ul> <li>[CRYPTO_SUCCESS](capi-crypto-common-h.md#oh_crypto_errcode) if the operation succeeds.</li> <li>[CRYPTO_PARAMETER_CHECK_FAILED](capi-crypto-common-h.md#oh_crypto_errcode) if ctx, in, or out is NULL.</li> <li>[CRYPTO_NOT_SUPPORTED](capi-crypto-common-h.md#oh_crypto_errcode) if unsupported operation or algorithm.</li> <li>[CRYPTO_MEMORY_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if memory allocation fails.</li> <li>[CRYPTO_OPERTION_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if the cipher operation fails. The possible causes are as follows: During encryption using RSA, the length of the plaintext exceeds the maximum length allowed by the key length and padding mode. During decryption using RSA, the key is incorrect or the ciphertext is damaged. During decryption using SM2, the key is incorrect or the ciphertext is damaged. The ASN.1 structure of the SM2 ciphertext is invalid.</li> </ul> |
 
 ### OH_CryptoAsymCipher_Destroy()
 
@@ -204,7 +204,7 @@ OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Create(Crypto_DataBlob *sm2Cipherte
 
 **Description**
 
-Creates an SM2 ciphertext specification.
+Creates SM2 ciphertext specifications.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Create(Crypto_DataBlob *sm2Ciphertext, OH_CryptoSm2CiphertextSpec **spec)--><!--Device-OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Create(Crypto_DataBlob *sm2Ciphertext, OH_CryptoSm2CiphertextSpec **spec)-End-->
 
@@ -229,8 +229,8 @@ Creates an SM2 ciphertext specification.
 
 **Reference**:
 
-[OH_CryptoSm2CiphertextSpec_GetItem](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_getitem) Obtains the specified item of the SM2 ciphertext
-[OH_CryptoSm2CiphertextSpec_SetItem](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_setitem) Sets the specified item of the SM2 ciphertext
+[OH_CryptoSm2CiphertextSpec_GetItem](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_getitem)
+[OH_CryptoSm2CiphertextSpec_SetItem](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_setitem)
 
 
 ### OH_CryptoSm2CiphertextSpec_GetItem()
@@ -241,7 +241,7 @@ OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_GetItem(OH_CryptoSm2CiphertextSpec 
 
 **Description**
 
-Obtains the specified item of the SM2 ciphertext.
+Obtains a specified item in SM2 ciphertext specifications.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_GetItem(OH_CryptoSm2CiphertextSpec *spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_GetItem(OH_CryptoSm2CiphertextSpec *spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob *out)-End-->
 
@@ -273,7 +273,7 @@ OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_SetItem(OH_CryptoSm2CiphertextSpec 
 
 **Description**
 
-Sets the specified item of the SM2 ciphertext specification.
+Sets a specified item in the SM2 ciphertext specifications.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_SetItem(OH_CryptoSm2CiphertextSpec *spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob *in)--><!--Device-OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_SetItem(OH_CryptoSm2CiphertextSpec *spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob *in)-End-->
 
@@ -287,7 +287,7 @@ Sets the specified item of the SM2 ciphertext specification.
 | -- | -- |
 | [OH_CryptoSm2CiphertextSpec](capi-cryptoasymcipherapi-oh-cryptosm2ciphertextspec.md) \*spec | [in] SM2 ciphertext specification. Cannot be NULL. |
 | [CryptoSm2CiphertextSpec_item](capi-crypto-asym-cipher-h.md#cryptosm2ciphertextspec_item) item | [in] SM2 ciphertext specification item. |
-| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*in | [in] Input data. Cannot be NULL. This function performs a deep copy of the input data. The caller can release in immediately after the function returns. |
+| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*in | [in] Input data. Cannot be NULL. This API performs a deep copy of the input data. The caller can immediately release the input data after the API returns a result. |
 
 **Returns**:
 
@@ -297,7 +297,7 @@ Sets the specified item of the SM2 ciphertext specification.
 
 **Reference**:
 
-[OH_CryptoSm2CiphertextSpec_Encode](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_encode) Encodes the SM2 ciphertext specification to DER format
+[OH_CryptoSm2CiphertextSpec_Encode](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_encode)
 
 
 ### OH_CryptoSm2CiphertextSpec_Encode()
@@ -308,7 +308,7 @@ OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Encode(OH_CryptoSm2CiphertextSpec *
 
 **Description**
 
-Encodes the SM2 ciphertext specification to DER format ciphertext.
+Encodes the SM2 ciphertext specifications into DER-format ciphertext.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Encode(OH_CryptoSm2CiphertextSpec *spec, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Encode(OH_CryptoSm2CiphertextSpec *spec, Crypto_DataBlob *out)-End-->
 
@@ -339,7 +339,7 @@ void OH_CryptoSm2CiphertextSpec_Destroy(OH_CryptoSm2CiphertextSpec *spec)
 
 **Description**
 
-Destroys the SM2 ciphertext specification.
+Destroys SM2 ciphertext specifications.
 
 <!--Device-void OH_CryptoSm2CiphertextSpec_Destroy(OH_CryptoSm2CiphertextSpec *spec)--><!--Device-void OH_CryptoSm2CiphertextSpec_Destroy(OH_CryptoSm2CiphertextSpec *spec)-End-->
 

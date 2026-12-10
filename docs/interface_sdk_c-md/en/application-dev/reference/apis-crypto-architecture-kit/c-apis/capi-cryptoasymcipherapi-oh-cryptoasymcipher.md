@@ -6,7 +6,7 @@ typedef struct OH_CryptoAsymCipher OH_CryptoAsymCipher
 
 ## Overview
 
-Asymmetric cipher structure, representing an asymmetric cipher context.
+Defines an asymmetric cipher struct, indicating the asymmetric cipher context.
 
 <!--Device-typedef struct OH_CryptoAsymCipher OH_CryptoAsymCipher--><!--Device-typedef struct OH_CryptoAsymCipher OH_CryptoAsymCipher-End-->
 

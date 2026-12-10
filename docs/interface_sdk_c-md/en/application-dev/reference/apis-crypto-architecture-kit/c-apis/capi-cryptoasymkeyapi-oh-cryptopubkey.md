@@ -6,7 +6,7 @@ typedef struct OH_CryptoPubKey OH_CryptoPubKey
 
 ## Overview
 
-Public key structure, representing a public key.
+Defines a struct for a public key.
 
 <!--Device-typedef struct OH_CryptoPubKey OH_CryptoPubKey--><!--Device-typedef struct OH_CryptoPubKey OH_CryptoPubKey-End-->
 

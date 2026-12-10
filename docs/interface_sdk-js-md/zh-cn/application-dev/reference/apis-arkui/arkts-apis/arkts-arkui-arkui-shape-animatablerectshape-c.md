@@ -68,7 +68,7 @@ radius(radius: number | string | Array<number | string>): AnimatableRectShape
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| radius | number &#124; string &#124; Array&lt;number &#124; string&gt; | 是 | 矩形形状的圆角半径。仅接受数组的前四个元素，分别为矩形左上、右上、左下、右下的圆角半径。<br>若类型为number，有效值范围为[0, +∞)，若类型为string，该值必须符合[Length](arkts-arkui-length-t.md)类型规范。<br>单位：vp。<br>取值为异常值时按照0vp处理。 @returns { AnimatableRectShape } AnimatableRectShape对象，可用于链式调用。 @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 26.1.0 dynamic |
+| radius | number &#124; string &#124; Array&lt;number &#124; string&gt; | 是 | 矩形形状的圆角半径。仅接受数组的前四个元素，分别为矩形左上、右上、右下、左下的圆角半径。<br>若类型为number，有效值范围为[0, +∞)，若类型为string，该值必须符合[Length](arkts-arkui-length-t.md)类型规范。<br>单位：vp。<br>取值为异常值时按照0vp处理。 @returns { AnimatableRectShape } AnimatableRectShape对象，可用于链式调用。 @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 26.1.0 dynamic |
 
 ## radiusHeight
 

@@ -2,7 +2,7 @@
 
 ## Overview
 
-Describes the key agreement interfaces provided by OpenHarmony for applications.
+Describes the APIs provided by OpenHarmony for key agreement.
 
 **System capability**: SystemCapability.Security.CryptoFramework
 
@@ -12,4 +12,4 @@ Describes the key agreement interfaces provided by OpenHarmony for applications.
 
 | Name | Description |
 | -- | -- |
-| [crypto_key_agreement.h](capi-crypto-key-agreement-h.md) | Defines the key agreement interfaces. |
+| [crypto_key_agreement.h](capi-crypto-key-agreement-h.md) | Defines key agreement APIs. |

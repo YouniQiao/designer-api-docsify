@@ -12,4 +12,4 @@ Describes the common crypto interfaces provided by OpenHarmony for applications.
 
 | Name | Description |
 | -- | -- |
-| [crypto_common.h](capi-crypto-common-h.md) | Defines common data structures and error codes for crypto operations. |
+| [crypto_common.h](capi-crypto-common-h.md) | Defines the common data structures and error codes for crypto operations. |

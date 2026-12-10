@@ -20,6 +20,8 @@ Obtains the information about all launcher abilities. This API uses an asynchron
 > [getAllLauncherAbilityInfo](arkts-ability-launcherbundlemanager-getalllauncherabilityinfo-f-sys.md)
 > instead.
 
+To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
+
 **Since:** 8
 
 **Deprecated since:** 9
@@ -55,6 +57,8 @@ Obtains the information about all launcher abilities. This API uses a promise to
 > This API has been supported since API version 8 and deprecated since API version 9. You are advised to use
 > [getAllLauncherAbilityInfo](arkts-ability-launcherbundlemanager-getalllauncherabilityinfo-f-sys.md)
 > instead.
+
+To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
 
 **Since:** 8
 

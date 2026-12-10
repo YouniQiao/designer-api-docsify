@@ -79,6 +79,8 @@ Obtains the [shortcut information](arkts-ability-shortcutinfo-i.md) of the speci
 
 No permission is required for obtaining the caller's own information.
 
+To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
+
 **Since:** 13
 
 **Required permissions:** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED or ohos.permission.GET_BUNDLE_INFO

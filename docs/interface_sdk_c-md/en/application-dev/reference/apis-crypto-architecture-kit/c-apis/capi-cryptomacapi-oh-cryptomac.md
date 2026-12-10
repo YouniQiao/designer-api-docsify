@@ -6,7 +6,7 @@ typedef struct OH_CryptoMac OH_CryptoMac
 
 ## Overview
 
-MAC structure, representing a MAC context.
+Defines a struct for a MAC, which indicates the MAC context.
 
 <!--Device-typedef struct OH_CryptoMac OH_CryptoMac--><!--Device-typedef struct OH_CryptoMac OH_CryptoMac-End-->
 

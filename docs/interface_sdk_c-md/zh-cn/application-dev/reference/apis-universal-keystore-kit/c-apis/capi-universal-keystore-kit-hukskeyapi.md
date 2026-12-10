@@ -2,7 +2,7 @@
 
 ## 概述
 
-通用密钥库（HUKS）向应用提供密钥库能力，支持密钥管理和密钥的密码学操作。应用可以导入密钥或者调用HUKS接口生成密钥。
+描述OpenHarmony通用密钥库（Universal Keystore Kit，HUKS）提供的能力，包括面向应用的密钥管理和 密码运算能力。HUKS管理的密钥可以由应用导入，也可以通过调用HUKS接口生成。
 
 **系统能力：** SystemCapability.Security.Huks.Core
 
@@ -12,4 +12,4 @@
 
 | 名称 | 描述 |
 | -- | -- |
-| [native_huks_api.h](capi-native-huks-api-h.md) | 声明用于访问通用密钥库（Universal KeyStore，HUKS）的API。 |
+| [native_huks_api.h](capi-native-huks-api-h.md) | 声明用于访问HUKS的API。 |

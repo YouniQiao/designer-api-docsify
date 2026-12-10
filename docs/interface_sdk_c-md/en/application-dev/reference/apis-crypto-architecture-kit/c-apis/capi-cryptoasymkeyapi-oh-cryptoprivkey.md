@@ -6,7 +6,7 @@ typedef struct OH_CryptoPrivKey OH_CryptoPrivKey
 
 ## Overview
 
-Private key structure, representing a private key.
+Defines a struct for a private key.
 
 <!--Device-typedef struct OH_CryptoPrivKey OH_CryptoPrivKey--><!--Device-typedef struct OH_CryptoPrivKey OH_CryptoPrivKey-End-->
 

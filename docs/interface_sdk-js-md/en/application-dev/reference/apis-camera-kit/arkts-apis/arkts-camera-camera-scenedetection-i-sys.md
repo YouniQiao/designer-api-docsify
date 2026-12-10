@@ -4,17 +4,15 @@
 interface SceneDetection extends SceneDetectionQuery
 ```
 
-Provides the scene detection capability. It inherits from [SceneDetectionQuery](arkts-camera-camera-scenedetectionquery-i-sys.md).
+Camera scenario detection means that after a corresponding scenario is identified, the corresponding scenario information may be obtained through a listening interface, and the application enables function enhancement for the scenario as required. For example, after detecting a dark light enhancement scenario, the system returns the scenario information to the application. When this enhancement is enabled, the camera lengthens the exposure time to improve low-light shooting. Inherits (SceneDetectionQuery}[SceneDetectionQuery](arkts-camera-camera-scenedetectionquery-i.md).
 
-**Inheritance/Implementation:** SceneDetection extends [SceneDetectionQuery](arkts-camera-camera-scenedetectionquery-i-sys.md)
+**Inheritance/Implementation:** SceneDetection extends [SceneDetectionQuery](arkts-camera-camera-scenedetectionquery-i.md)
 
-**Since:** 12
+**Since:** 26.1.0
 
 <!--Device-camera-interface SceneDetection extends SceneDetectionQuery--><!--Device-camera-interface SceneDetection extends SceneDetectionQuery-End-->
 
 **System capability:** SystemCapability.Multimedia.Camera.Core
-
-**System API:** This is a system API.
 
 ## Modules to Import
 
@@ -28,7 +26,7 @@ import { camera } from '@kit.CameraKit';
 enableSceneFeature(type: SceneFeatureType, enabled: boolean): void
 ```
 
-Enables or disables a scene feature. This API must be called after [SceneFeatureDetectionResult](arkts-camera-camera-scenefeaturedetectionresult-i-sys.md) of the corresponding scene feature is received.
+Enables or disables a scene feature. This API must be called after [SceneFeatureDetectionResult](arkts-camera-camera-scenefeaturedetectionresult-i.md) of the corresponding scene feature is received.
 
 **Since:** 12
 
@@ -42,7 +40,7 @@ Enables or disables a scene feature. This API must be called after [SceneFeature
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | [SceneFeatureType](arkts-camera-camera-scenefeaturetype-e-sys.md) | Yes | Scene feature. |
+| type | [SceneFeatureType](arkts-camera-camera-scenefeaturetype-e.md) | Yes | Scene feature. |
 | enabled | boolean | Yes | Whether to enable the scene feature. **true** to enable, **false** otherwise. |
 
 **Error codes:**

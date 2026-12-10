@@ -42,7 +42,7 @@ Opens a serial port device. Before calling this API, you need to call [requestSe
 | [31400001](../errorcode-usb.md#31400001-serial-port-service-error) |  |
 | [31400002](../errorcode-usb.md#31400002-no-serial-port-device-access-permission) |  |
 | [31400003](../errorcode-usb.md#31400003-port-number-not-exist) |  |
-| [31400004](../errorcode-usb.md#31400004-port-in-use) |  |
+| [31400004](../errorcode-usb.md#31400004-serial-device-occupied) |  |
 
 **Examples**
 

@@ -2,7 +2,7 @@
 
 ## Overview
 
-Defines the signing and verification interfaces.
+Defines APIs for signing and signature verification.
 
 **File to Include**: <CryptoArchitectureKit/crypto_signature.h>
 
@@ -20,42 +20,42 @@ Defines the signing and verification interfaces.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [OH_CryptoVerify](capi-cryptosignatureapi-oh-cryptoverify.md) | OH_CryptoVerify | Verification structure, representing a verification context. |
-| [OH_CryptoSign](capi-cryptosignatureapi-oh-cryptosign.md) | OH_CryptoSign | Signing structure, representing a signing context. |
-| [OH_CryptoEccSignatureSpec](capi-cryptosignatureapi-oh-cryptoeccsignaturespec.md) | OH_CryptoEccSignatureSpec | ECC signature specification structure, representing an ECC signature specification. |
+| [OH_CryptoVerify](capi-cryptosignatureapi-oh-cryptoverify.md) | OH_CryptoVerify | Defines a struct for signature verification, which indicates the signature verification context. |
+| [OH_CryptoSign](capi-cryptosignatureapi-oh-cryptosign.md) | OH_CryptoSign | Defines a struct for signing, which indicates the signing context. |
+| [OH_CryptoEccSignatureSpec](capi-cryptosignatureapi-oh-cryptoeccsignaturespec.md) | OH_CryptoEccSignatureSpec | Defines a struct for ECC signing specifications. |
 
 ### Enums
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [CryptoSignature_ParamType](#cryptosignature_paramtype) | CryptoSignature_ParamType | Defines signature parameter types. |
+| [CryptoSignature_ParamType](#cryptosignature_paramtype) | CryptoSignature_ParamType | Enumerates the types of signing parameters. |
 
 ### Functions
 
 | Name | Description |
 | -- | -- |
-| [OH_Crypto_ErrCode OH_CryptoVerify_Create(const char \*algoName, OH_CryptoVerify \*\*verify)](#oh_cryptoverify_create) | Creates a verification context based on the given algorithm name. |
-| [OH_Crypto_ErrCode OH_CryptoVerify_Init(OH_CryptoVerify \*ctx, OH_CryptoPubKey \*pubKey)](#oh_cryptoverify_init) | Initializes the verification context with the given public key. |
-| [OH_Crypto_ErrCode OH_CryptoVerify_Update(OH_CryptoVerify \*ctx, Crypto_DataBlob \*in)](#oh_cryptoverify_update) | Appends message data to be verified. |
+| [OH_Crypto_ErrCode OH_CryptoVerify_Create(const char \*algoName, OH_CryptoVerify \*\*verify)](#oh_cryptoverify_create) | Creates a signature verification context based on the given algorithm name. |
+| [OH_Crypto_ErrCode OH_CryptoVerify_Init(OH_CryptoVerify \*ctx, OH_CryptoPubKey \*pubKey)](#oh_cryptoverify_init) | Initializes the signature verification context using the given public key. |
+| [OH_Crypto_ErrCode OH_CryptoVerify_Update(OH_CryptoVerify \*ctx, Crypto_DataBlob \*in)](#oh_cryptoverify_update) | Updates the message data to be verified. |
 | [bool OH_CryptoVerify_Final(OH_CryptoVerify \*ctx, Crypto_DataBlob \*in, Crypto_DataBlob \*signData)](#oh_cryptoverify_final) | Verifies message data. |
-| [OH_Crypto_ErrCode OH_CryptoVerify_Recover(OH_CryptoVerify \*ctx, Crypto_DataBlob \*signData, Crypto_DataBlob \*rawSignData)](#oh_cryptoverify_recover) | Recovers signature data. Only RSA algorithm is supported. |
-| [const char \*OH_CryptoVerify_GetAlgoName(OH_CryptoVerify \*ctx)](#oh_cryptoverify_getalgoname) | Obtains the algorithm name of the verification context. |
-| [OH_Crypto_ErrCode OH_CryptoVerify_SetParam(OH_CryptoVerify \*ctx, CryptoSignature_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoverify_setparam) | Sets the specified parameter of the verification context. |
-| [OH_Crypto_ErrCode OH_CryptoVerify_GetParam(OH_CryptoVerify \*ctx, CryptoSignature_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoverify_getparam) | Obtains the specified parameter of the verification context. |
+| [OH_Crypto_ErrCode OH_CryptoVerify_Recover(OH_CryptoVerify \*ctx, Crypto_DataBlob \*signData, Crypto_DataBlob \*rawSignData)](#oh_cryptoverify_recover) | Recovers the raw signature data. Only the RSA algorithm is supported. |
+| [const char \*OH_CryptoVerify_GetAlgoName(OH_CryptoVerify \*ctx)](#oh_cryptoverify_getalgoname) | Obtains the name of the algorithm used for generating the signature verification context. |
+| [OH_Crypto_ErrCode OH_CryptoVerify_SetParam(OH_CryptoVerify \*ctx, CryptoSignature_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoverify_setparam) | Sets parameters of a signature verification context. |
+| [OH_Crypto_ErrCode OH_CryptoVerify_GetParam(OH_CryptoVerify \*ctx, CryptoSignature_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoverify_getparam) | Obtains parameters of a signature verification context. |
 | [void OH_CryptoVerify_Destroy(OH_CryptoVerify \*ctx)](#oh_cryptoverify_destroy) | Destroys the verification context. |
 | [OH_Crypto_ErrCode OH_CryptoSign_Create(const char \*algoName, OH_CryptoSign \*\*sign)](#oh_cryptosign_create) | Creates a signing context based on the given algorithm name. |
 | [OH_Crypto_ErrCode OH_CryptoSign_Init(OH_CryptoSign \*ctx, OH_CryptoPrivKey \*privKey)](#oh_cryptosign_init) | Initializes the signing context. |
 | [OH_Crypto_ErrCode OH_CryptoSign_Update(OH_CryptoSign \*ctx, const Crypto_DataBlob \*in)](#oh_cryptosign_update) | Updates data to be signed. |
-| [OH_Crypto_ErrCode OH_CryptoSign_Final(OH_CryptoSign \*ctx, const Crypto_DataBlob \*in, Crypto_DataBlob \*out)](#oh_cryptosign_final) | Finishes the signing operation. |
-| [const char \*OH_CryptoSign_GetAlgoName(OH_CryptoSign \*ctx)](#oh_cryptosign_getalgoname) | Obtains the algorithm name of the signing context. |
-| [OH_Crypto_ErrCode OH_CryptoSign_SetParam(OH_CryptoSign \*ctx, CryptoSignature_ParamType type, const Crypto_DataBlob \*value)](#oh_cryptosign_setparam) | Sets the specified parameter for the signing context. |
-| [OH_Crypto_ErrCode OH_CryptoSign_GetParam(OH_CryptoSign \*ctx, CryptoSignature_ParamType type, Crypto_DataBlob \*value)](#oh_cryptosign_getparam) | Obtains the specified parameter from the signing context. |
+| [OH_Crypto_ErrCode OH_CryptoSign_Final(OH_CryptoSign \*ctx, const Crypto_DataBlob \*in, Crypto_DataBlob \*out)](#oh_cryptosign_final) | Finalizes the signing operation. |
+| [const char \*OH_CryptoSign_GetAlgoName(OH_CryptoSign \*ctx)](#oh_cryptosign_getalgoname) | Obtains the name of the algorithm used for generating the signing context. |
+| [OH_Crypto_ErrCode OH_CryptoSign_SetParam(OH_CryptoSign \*ctx, CryptoSignature_ParamType type, const Crypto_DataBlob \*value)](#oh_cryptosign_setparam) | Sets parameters of a signing context. |
+| [OH_Crypto_ErrCode OH_CryptoSign_GetParam(OH_CryptoSign \*ctx, CryptoSignature_ParamType type, Crypto_DataBlob \*value)](#oh_cryptosign_getparam) | Obtains parameters of a signing context. |
 | [void OH_CryptoSign_Destroy(OH_CryptoSign \*ctx)](#oh_cryptosign_destroy) | Destroys the signing context. |
-| [OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Create(Crypto_DataBlob \*eccSignature, OH_CryptoEccSignatureSpec \*\*spec)](#oh_cryptoeccsignaturespec_create) | Creates an ECC signature specification. Also supports SM2 signatures. |
-| [OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_GetRAndS(OH_CryptoEccSignatureSpec \*spec, Crypto_DataBlob \*r, Crypto_DataBlob \*s)](#oh_cryptoeccsignaturespec_getrands) | Gets the r and s values from the ECC signature specification. |
-| [OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_SetRAndS(OH_CryptoEccSignatureSpec \*spec, Crypto_DataBlob \*r, Crypto_DataBlob \*s)](#oh_cryptoeccsignaturespec_setrands) | Sets the r and s values for the ECC signature specification. |
-| [OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Encode(OH_CryptoEccSignatureSpec \*spec, Crypto_DataBlob \*out)](#oh_cryptoeccsignaturespec_encode) | Encodes the ECC signature specification into DER format signature data. |
-| [void OH_CryptoEccSignatureSpec_Destroy(OH_CryptoEccSignatureSpec \*spec)](#oh_cryptoeccsignaturespec_destroy) | Destroys the ECC signature specification. |
+| [OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Create(Crypto_DataBlob \*eccSignature, OH_CryptoEccSignatureSpec \*\*spec)](#oh_cryptoeccsignaturespec_create) | Creates ECC signing specifications. The specifications also support SM2 signing. |
+| [OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_GetRAndS(OH_CryptoEccSignatureSpec \*spec, Crypto_DataBlob \*r, Crypto_DataBlob \*s)](#oh_cryptoeccsignaturespec_getrands) | Obtains the **r** and **s** values in ECC signing specifications. |
+| [OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_SetRAndS(OH_CryptoEccSignatureSpec \*spec, Crypto_DataBlob \*r, Crypto_DataBlob \*s)](#oh_cryptoeccsignaturespec_setrands) | Sets the **r** and **s** values in ECC signing specifications. |
+| [OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Encode(OH_CryptoEccSignatureSpec \*spec, Crypto_DataBlob \*out)](#oh_cryptoeccsignaturespec_encode) | Encodes ECC signing specifications into signing data in DER format. |
+| [void OH_CryptoEccSignatureSpec_Destroy(OH_CryptoEccSignatureSpec \*spec)](#oh_cryptoeccsignaturespec_destroy) | Destroys ECC signing specifications. |
 
 ## Enum type description
 
@@ -67,7 +67,7 @@ enum CryptoSignature_ParamType
 
 **Description**
 
-Defines signature parameter types.
+Enumerates the types of signing parameters.
 
 <!--Device-enum CryptoSignature_ParamType--><!--Device-enum CryptoSignature_ParamType-End-->
 
@@ -77,12 +77,12 @@ Defines signature parameter types.
 
 | Enum item | Description |
 | -- | -- |
-| CRYPTO_PSS_MD_NAME_STR = 100 | Algorithm name of the message digest function.<br>**Since**: 12<br><!--Device-CRYPTO_PSS_MD_NAME_STR = 100--><!--Device-CRYPTO_PSS_MD_NAME_STR = 100-End--> |
+| CRYPTO_PSS_MD_NAME_STR = 100 | Name of the algorithm used by the message digest function.<br>**Since**: 12<br><!--Device-CRYPTO_PSS_MD_NAME_STR = 100--><!--Device-CRYPTO_PSS_MD_NAME_STR = 100-End--> |
 | CRYPTO_PSS_MGF_NAME_STR = 101 | Algorithm name of the mask generation function.<br>**Since**: 12<br><!--Device-CRYPTO_PSS_MGF_NAME_STR = 101--><!--Device-CRYPTO_PSS_MGF_NAME_STR = 101-End--> |
 | CRYPTO_PSS_MGF1_NAME_STR = 102 | Message digest parameter of the MGF1 mask generation function.<br>**Since**: 12<br><!--Device-CRYPTO_PSS_MGF1_NAME_STR = 102--><!--Device-CRYPTO_PSS_MGF1_NAME_STR = 102-End--> |
-| CRYPTO_PSS_SALT_LEN_INT = 103 | Byte length of the salt value.<br>**Since**: 12<br><!--Device-CRYPTO_PSS_SALT_LEN_INT = 103--><!--Device-CRYPTO_PSS_SALT_LEN_INT = 103-End--> |
+| CRYPTO_PSS_SALT_LEN_INT = 103 | Salt length, in bytes.<br>**Since**: 12<br><!--Device-CRYPTO_PSS_SALT_LEN_INT = 103--><!--Device-CRYPTO_PSS_SALT_LEN_INT = 103-End--> |
 | CRYPTO_PSS_TRAILER_FIELD_INT = 104 | Value of the trailer field.<br>**Since**: 12<br><!--Device-CRYPTO_PSS_TRAILER_FIELD_INT = 104--><!--Device-CRYPTO_PSS_TRAILER_FIELD_INT = 104-End--> |
-| CRYPTO_SM2_USER_ID_DATABLOB = 105 | User ID value for the SM2 algorithm.<br>**Since**: 12<br><!--Device-CRYPTO_SM2_USER_ID_DATABLOB = 105--><!--Device-CRYPTO_SM2_USER_ID_DATABLOB = 105-End--> |
+| CRYPTO_SM2_USER_ID_DATABLOB = 105 | User ID of the SM2 algorithm.<br>**Since**: 12<br><!--Device-CRYPTO_SM2_USER_ID_DATABLOB = 105--><!--Device-CRYPTO_SM2_USER_ID_DATABLOB = 105-End--> |
 
 
 ## Function description
@@ -95,7 +95,7 @@ OH_Crypto_ErrCode OH_CryptoVerify_Create(const char *algoName, OH_CryptoVerify *
 
 **Description**
 
-Creates a verification context based on the given algorithm name.
+Creates a signature verification context based on the given algorithm name.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoVerify_Create(const char *algoName, OH_CryptoVerify **verify)--><!--Device-OH_Crypto_ErrCode OH_CryptoVerify_Create(const char *algoName, OH_CryptoVerify **verify)-End-->
 
@@ -120,7 +120,7 @@ Creates a verification context based on the given algorithm name.
 
 **Reference**:
 
-[OH_CryptoVerify_Init](capi-crypto-signature-h.md#oh_cryptoverify_init) Initializes the verification context with the given public key
+[OH_CryptoVerify_Init](capi-crypto-signature-h.md#oh_cryptoverify_init)
 
 
 ### OH_CryptoVerify_Init()
@@ -131,7 +131,7 @@ OH_Crypto_ErrCode OH_CryptoVerify_Init(OH_CryptoVerify *ctx, OH_CryptoPubKey *pu
 
 **Description**
 
-Initializes the verification context with the given public key.
+Initializes the signature verification context using the given public key.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoVerify_Init(OH_CryptoVerify *ctx, OH_CryptoPubKey *pubKey)--><!--Device-OH_Crypto_ErrCode OH_CryptoVerify_Init(OH_CryptoVerify *ctx, OH_CryptoPubKey *pubKey)-End-->
 
@@ -154,9 +154,9 @@ Initializes the verification context with the given public key.
 
 **Reference**:
 
-[OH_CryptoVerify_Update](capi-crypto-signature-h.md#oh_cryptoverify_update) Appends message data to be verified
-[OH_CryptoVerify_Final](capi-crypto-signature-h.md#oh_cryptoverify_final) Verifies message data
-[OH_CryptoVerify_Recover](capi-crypto-signature-h.md#oh_cryptoverify_recover) Recovers signature data
+[OH_CryptoVerify_Update](capi-crypto-signature-h.md#oh_cryptoverify_update)
+[OH_CryptoVerify_Final](capi-crypto-signature-h.md#oh_cryptoverify_final)
+[OH_CryptoVerify_Recover](capi-crypto-signature-h.md#oh_cryptoverify_recover)
 
 
 ### OH_CryptoVerify_Update()
@@ -167,7 +167,7 @@ OH_Crypto_ErrCode OH_CryptoVerify_Update(OH_CryptoVerify *ctx, Crypto_DataBlob *
 
 **Description**
 
-Appends message data to be verified.
+Updates the message data to be verified.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoVerify_Update(OH_CryptoVerify *ctx, Crypto_DataBlob *in)--><!--Device-OH_Crypto_ErrCode OH_CryptoVerify_Update(OH_CryptoVerify *ctx, Crypto_DataBlob *in)-End-->
 
@@ -186,11 +186,11 @@ Appends message data to be verified.
 
 | Type | Description |
 | -- | -- |
-| [OH_Crypto_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | <ul> <li>[CRYPTO_SUCCESS](capi-crypto-common-h.md#oh_crypto_errcode) if the operation succeeds.</li> <li>[CRYPTO_INVALID_PARAMS](capi-crypto-common-h.md#oh_crypto_errcode) if ctx or in is NULL.</li> <li>[CRYPTO_NOT_SUPPORTED](capi-crypto-common-h.md#oh_crypto_errcode) if unsupported operation or algorithm.</li> <li>[CRYPTO_MEMORY_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if memory operation fails.</li> <li>[CRYPTO_INVALID_CALL](capi-crypto-common-h.md#oh_crypto_errcode) if the function call is invalid. [since 26.0.0]</li> <li>[CRYPTO_OPERTION_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if verify update fails.</li> </ul> |
+| [OH_Crypto_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | <ul> <li>[CRYPTO_SUCCESS](capi-crypto-common-h.md#oh_crypto_errcode) if the operation succeeds.</li> <li>[CRYPTO_INVALID_PARAMS](capi-crypto-common-h.md#oh_crypto_errcode) if ctx or in is NULL.</li> <li>[CRYPTO_NOT_SUPPORTED](capi-crypto-common-h.md#oh_crypto_errcode) if unsupported operation or algorithm.</li> <li>[CRYPTO_MEMORY_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if memory operation fails.</li> <li>[CRYPTO_INVALID_CALL](capi-crypto-common-h.md#oh_crypto_errcode) if the function call is invalid. (new in API version 26.0.0)</li> <li>[CRYPTO_OPERTION_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if verify update fails.</li> </ul> |
 
 **Reference**:
 
-[OH_CryptoVerify_Final](capi-crypto-signature-h.md#oh_cryptoverify_final) Verifies message data
+[OH_CryptoVerify_Final](capi-crypto-signature-h.md#oh_cryptoverify_final)
 
 
 ### OH_CryptoVerify_Final()
@@ -231,7 +231,7 @@ OH_Crypto_ErrCode OH_CryptoVerify_Recover(OH_CryptoVerify *ctx, Crypto_DataBlob 
 
 **Description**
 
-Recovers signature data. Only RSA algorithm is supported.
+Recovers the raw signature data. Only the RSA algorithm is supported.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoVerify_Recover(OH_CryptoVerify *ctx, Crypto_DataBlob *signData, Crypto_DataBlob *rawSignData)--><!--Device-OH_Crypto_ErrCode OH_CryptoVerify_Recover(OH_CryptoVerify *ctx, Crypto_DataBlob *signData, Crypto_DataBlob *rawSignData)-End-->
 
@@ -253,7 +253,7 @@ Recovers signature data. Only RSA algorithm is supported.
 
 | Type | Description |
 | -- | -- |
-| [OH_Crypto_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | <ul> <li>[CRYPTO_SUCCESS](capi-crypto-common-h.md#oh_crypto_errcode) if the operation succeeds.</li> <li>[CRYPTO_INVALID_PARAMS](capi-crypto-common-h.md#oh_crypto_errcode) if ctx, signData, or rawSignData is NULL.</li> <li>[CRYPTO_NOT_SUPPORTED](capi-crypto-common-h.md#oh_crypto_errcode) if unsupported operation or algorithm.</li> <li>[CRYPTO_MEMORY_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if memory operation fails.</li> <li>[CRYPTO_INVALID_CALL](capi-crypto-common-h.md#oh_crypto_errcode) if the function call is invalid. [since 26.0.0]</li> <li>[CRYPTO_OPERTION_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if recover fails. Possible causes: signature data length does not match the RSA key modulus size.</li> </ul> |
+| [OH_Crypto_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | <ul> <li>[CRYPTO_SUCCESS](capi-crypto-common-h.md#oh_crypto_errcode) if the operation succeeds.</li> <li>[CRYPTO_INVALID_PARAMS](capi-crypto-common-h.md#oh_crypto_errcode) if ctx, signData, or rawSignData is NULL.</li> <li>[CRYPTO_NOT_SUPPORTED](capi-crypto-common-h.md#oh_crypto_errcode) if unsupported operation or algorithm.</li> <li>[CRYPTO_MEMORY_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if memory operation fails.</li> <li>[CRYPTO_INVALID_CALL](capi-crypto-common-h.md#oh_crypto_errcode) if the function call is invalid. (new in API version 26.0.0)</li> <li>[CRYPTO_OPERTION_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if recover fails. Possible causes: signature data length does not match the RSA key modulus size.</li> </ul> |
 
 ### OH_CryptoVerify_GetAlgoName()
 
@@ -263,7 +263,7 @@ const char *OH_CryptoVerify_GetAlgoName(OH_CryptoVerify *ctx)
 
 **Description**
 
-Obtains the algorithm name of the verification context.
+Obtains the name of the algorithm used for generating the signature verification context.
 
 <!--Device-const char *OH_CryptoVerify_GetAlgoName(OH_CryptoVerify *ctx)--><!--Device-const char *OH_CryptoVerify_GetAlgoName(OH_CryptoVerify *ctx)-End-->
 
@@ -291,7 +291,7 @@ OH_Crypto_ErrCode OH_CryptoVerify_SetParam(OH_CryptoVerify *ctx, CryptoSignature
 
 **Description**
 
-Sets the specified parameter of the verification context.
+Sets parameters of a signature verification context.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoVerify_SetParam(OH_CryptoVerify *ctx, CryptoSignature_ParamType type, Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoVerify_SetParam(OH_CryptoVerify *ctx, CryptoSignature_ParamType type, Crypto_DataBlob *value)-End-->
 
@@ -321,7 +321,7 @@ OH_Crypto_ErrCode OH_CryptoVerify_GetParam(OH_CryptoVerify *ctx, CryptoSignature
 
 **Description**
 
-Obtains the specified parameter of the verification context.
+Obtains parameters of a signature verification context.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoVerify_GetParam(OH_CryptoVerify *ctx, CryptoSignature_ParamType type, Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoVerify_GetParam(OH_CryptoVerify *ctx, CryptoSignature_ParamType type, Crypto_DataBlob *value)-End-->
 
@@ -400,7 +400,7 @@ Creates a signing context based on the given algorithm name.
 
 **Reference**:
 
-[OH_CryptoSign_Init](capi-crypto-signature-h.md#oh_cryptosign_init) Initializes the signing context
+[OH_CryptoSign_Init](capi-crypto-signature-h.md#oh_cryptosign_init)
 
 
 ### OH_CryptoSign_Init()
@@ -434,8 +434,8 @@ Initializes the signing context.
 
 **Reference**:
 
-[OH_CryptoSign_Update](capi-crypto-signature-h.md#oh_cryptosign_update) Updates data to be signed
-[OH_CryptoSign_Final](capi-crypto-signature-h.md#oh_cryptosign_final) Finishes the signing operation
+[OH_CryptoSign_Update](capi-crypto-signature-h.md#oh_cryptosign_update)
+[OH_CryptoSign_Final](capi-crypto-signature-h.md#oh_cryptosign_final)
 
 
 ### OH_CryptoSign_Update()
@@ -465,11 +465,11 @@ Updates data to be signed.
 
 | Type | Description |
 | -- | -- |
-| [OH_Crypto_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | <ul> <li>[CRYPTO_SUCCESS](capi-crypto-common-h.md#oh_crypto_errcode) if the operation succeeds.</li> <li>[CRYPTO_PARAMETER_CHECK_FAILED](capi-crypto-common-h.md#oh_crypto_errcode) if ctx or in is NULL.</li> <li>[CRYPTO_NOT_SUPPORTED](capi-crypto-common-h.md#oh_crypto_errcode) if unsupported operation or algorithm.</li> <li>[CRYPTO_MEMORY_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if memory operation fails.</li> <li>[CRYPTO_INVALID_CALL](capi-crypto-common-h.md#oh_crypto_errcode) if the function call is invalid. [since 26.0.0]</li> <li>[CRYPTO_OPERTION_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if sign update fails.</li> </ul> |
+| [OH_Crypto_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | <ul> <li>[CRYPTO_SUCCESS](capi-crypto-common-h.md#oh_crypto_errcode) if the operation succeeds.</li> <li>[CRYPTO_PARAMETER_CHECK_FAILED](capi-crypto-common-h.md#oh_crypto_errcode) if ctx or in is NULL.</li> <li>[CRYPTO_NOT_SUPPORTED](capi-crypto-common-h.md#oh_crypto_errcode) if unsupported operation or algorithm.</li> <li>[CRYPTO_MEMORY_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if memory operation fails.</li> <li>[CRYPTO_INVALID_CALL](capi-crypto-common-h.md#oh_crypto_errcode) if the function call is invalid. (new in API version 26.0.0)</li> <li>[CRYPTO_OPERTION_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if sign update fails.</li> </ul> |
 
 **Reference**:
 
-[OH_CryptoSign_Final](capi-crypto-signature-h.md#oh_cryptosign_final) Finishes the signing operation
+[OH_CryptoSign_Final](capi-crypto-signature-h.md#oh_cryptosign_final)
 
 
 ### OH_CryptoSign_Final()
@@ -480,7 +480,7 @@ OH_Crypto_ErrCode OH_CryptoSign_Final(OH_CryptoSign *ctx, const Crypto_DataBlob 
 
 **Description**
 
-Finishes the signing operation.
+Finalizes the signing operation.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSign_Final(OH_CryptoSign *ctx, const Crypto_DataBlob *in, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoSign_Final(OH_CryptoSign *ctx, const Crypto_DataBlob *in, Crypto_DataBlob *out)-End-->
 
@@ -512,7 +512,7 @@ const char *OH_CryptoSign_GetAlgoName(OH_CryptoSign *ctx)
 
 **Description**
 
-Obtains the algorithm name of the signing context.
+Obtains the name of the algorithm used for generating the signing context.
 
 <!--Device-const char *OH_CryptoSign_GetAlgoName(OH_CryptoSign *ctx)--><!--Device-const char *OH_CryptoSign_GetAlgoName(OH_CryptoSign *ctx)-End-->
 
@@ -540,7 +540,7 @@ OH_Crypto_ErrCode OH_CryptoSign_SetParam(OH_CryptoSign *ctx, CryptoSignature_Par
 
 **Description**
 
-Sets the specified parameter for the signing context.
+Sets parameters of a signing context.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSign_SetParam(OH_CryptoSign *ctx, CryptoSignature_ParamType type, const Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoSign_SetParam(OH_CryptoSign *ctx, CryptoSignature_ParamType type, const Crypto_DataBlob *value)-End-->
 
@@ -570,7 +570,7 @@ OH_Crypto_ErrCode OH_CryptoSign_GetParam(OH_CryptoSign *ctx, CryptoSignature_Par
 
 **Description**
 
-Obtains the specified parameter from the signing context.
+Obtains parameters of a signing context.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSign_GetParam(OH_CryptoSign *ctx, CryptoSignature_ParamType type, Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoSign_GetParam(OH_CryptoSign *ctx, CryptoSignature_ParamType type, Crypto_DataBlob *value)-End-->
 
@@ -624,7 +624,7 @@ OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Create(Crypto_DataBlob *eccSignature
 
 **Description**
 
-Creates an ECC signature specification. Also supports SM2 signatures.
+Creates ECC signing specifications. The specifications also support SM2 signing.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Create(Crypto_DataBlob *eccSignature, OH_CryptoEccSignatureSpec **spec)--><!--Device-OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Create(Crypto_DataBlob *eccSignature, OH_CryptoEccSignatureSpec **spec)-End-->
 
@@ -649,8 +649,8 @@ Creates an ECC signature specification. Also supports SM2 signatures.
 
 **Reference**:
 
-[OH_CryptoEccSignatureSpec_GetRAndS](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_getrands) Gets the r and s values from the ECC signature specification
-[OH_CryptoEccSignatureSpec_SetRAndS](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_setrands) Sets the r and s values for the ECC signature specification
+[OH_CryptoEccSignatureSpec_GetRAndS](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_getrands)
+[OH_CryptoEccSignatureSpec_SetRAndS](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_setrands)
 
 
 ### OH_CryptoEccSignatureSpec_GetRAndS()
@@ -661,7 +661,7 @@ OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_GetRAndS(OH_CryptoEccSignatureSpec *
 
 **Description**
 
-Gets the r and s values from the ECC signature specification.
+Obtains the **r** and **s** values in ECC signing specifications.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_GetRAndS(OH_CryptoEccSignatureSpec *spec, Crypto_DataBlob *r, Crypto_DataBlob *s)--><!--Device-OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_GetRAndS(OH_CryptoEccSignatureSpec *spec, Crypto_DataBlob *r, Crypto_DataBlob *s)-End-->
 
@@ -693,7 +693,7 @@ OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_SetRAndS(OH_CryptoEccSignatureSpec *
 
 **Description**
 
-Sets the r and s values for the ECC signature specification.
+Sets the **r** and **s** values in ECC signing specifications.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_SetRAndS(OH_CryptoEccSignatureSpec *spec, Crypto_DataBlob *r, Crypto_DataBlob *s)--><!--Device-OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_SetRAndS(OH_CryptoEccSignatureSpec *spec, Crypto_DataBlob *r, Crypto_DataBlob *s)-End-->
 
@@ -717,7 +717,7 @@ Sets the r and s values for the ECC signature specification.
 
 **Reference**:
 
-[OH_CryptoEccSignatureSpec_Encode](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_encode) Encodes the ECC signature specification into DER format signature data
+[OH_CryptoEccSignatureSpec_Encode](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_encode)
 
 
 ### OH_CryptoEccSignatureSpec_Encode()
@@ -728,7 +728,7 @@ OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Encode(OH_CryptoEccSignatureSpec *sp
 
 **Description**
 
-Encodes the ECC signature specification into DER format signature data.
+Encodes ECC signing specifications into signing data in DER format.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Encode(OH_CryptoEccSignatureSpec *spec, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Encode(OH_CryptoEccSignatureSpec *spec, Crypto_DataBlob *out)-End-->
 
@@ -759,7 +759,7 @@ void OH_CryptoEccSignatureSpec_Destroy(OH_CryptoEccSignatureSpec *spec)
 
 **Description**
 
-Destroys the ECC signature specification.
+Destroys ECC signing specifications.
 
 <!--Device-void OH_CryptoEccSignatureSpec_Destroy(OH_CryptoEccSignatureSpec *spec)--><!--Device-void OH_CryptoEccSignatureSpec_Destroy(OH_CryptoEccSignatureSpec *spec)-End-->
 

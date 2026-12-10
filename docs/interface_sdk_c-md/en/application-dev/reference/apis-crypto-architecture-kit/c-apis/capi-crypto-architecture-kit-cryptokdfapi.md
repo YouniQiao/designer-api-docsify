@@ -2,7 +2,7 @@
 
 ## Overview
 
-Describes the key derivation function (KDF) interfaces provided by OpenHarmony for applications.
+Describes the APIs provided by OpenHarmony for key derivation functions (KDFs).
 
 **System capability**: SystemCapability.Security.CryptoFramework
 
@@ -12,4 +12,4 @@ Describes the key derivation function (KDF) interfaces provided by OpenHarmony f
 
 | Name | Description |
 | -- | -- |
-| [crypto_kdf.h](capi-crypto-kdf-h.md) | Defines the key derivation interfaces. |
+| [crypto_kdf.h](capi-crypto-kdf-h.md) | Defines key derivation function (KDF) APIs. |

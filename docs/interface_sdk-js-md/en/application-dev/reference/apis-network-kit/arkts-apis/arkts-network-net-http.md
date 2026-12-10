@@ -45,6 +45,7 @@ import { http } from '@kit.NetworkKit';
 | [HttpRequestOptions](arkts-network-http-httprequestoptions-i.md) | Defines the options for initiating an HTTP request. |
 | [HttpResponse](arkts-network-http-httpresponse-i.md) | Defines the response to an HTTP request. |
 | [HttpResponseCache](arkts-network-http-httpresponsecache-i.md) | Defines an object that stores the response to an HTTP request. Before invoking APIs provided by **HttpResponseCache**, you must call [createHttpResponseCache()](arkts-network-http-createhttpresponsecache-f.md) to create an **HttpRequestTask** object. |
+| [HttpResponseMetadata](arkts-network-http-httpresponsemetadata-i.md) | HTTP response metadata, including the response status code and response headers, but not the response body. |
 | [MultiFormData](arkts-network-http-multiformdata-i.md) | Defines the type of multi-form data. |
 | [PerformanceTiming](arkts-network-http-performancetiming-i.md) | Defines the performance timing (unit: ms). |
 | [ServerAuthentication](arkts-network-http-serverauthentication-i.md) | Defines HTTP server identity verification information. |

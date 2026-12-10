@@ -2651,11 +2651,6 @@ getSerialNumber(): number
 
 Obtains the X.509 certificate serial number.
 
-> **NOTE:** 
-> 
-> This API is supported since API version 9 and deprecated since API version 10. Use
-> [X509Cert.getCertSerialNumber()](#getcertserialnumber) instead.
-
 **Since:** 9
 
 **Deprecated since:** 10

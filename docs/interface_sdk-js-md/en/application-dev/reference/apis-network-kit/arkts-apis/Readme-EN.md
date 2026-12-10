@@ -181,6 +181,7 @@
   - [HttpRequestOptions](arkts-network-http-httprequestoptions-i.md)
   - [HttpResponse](arkts-network-http-httpresponse-i.md)
   - [HttpResponseCache](arkts-network-http-httpresponsecache-i.md)
+  - [HttpResponseMetadata](arkts-network-http-httpresponsemetadata-i.md)
   - [MultiFormData](arkts-network-http-multiformdata-i.md)
   - [PerformanceTiming](arkts-network-http-performancetiming-i.md)
   - [ServerAuthentication](arkts-network-http-serverauthentication-i.md)

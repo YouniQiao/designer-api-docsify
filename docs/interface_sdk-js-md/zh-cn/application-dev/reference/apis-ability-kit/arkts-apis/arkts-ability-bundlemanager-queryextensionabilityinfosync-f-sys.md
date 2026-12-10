@@ -17,6 +17,10 @@ function queryExtensionAbilityInfoSync(want: Want, extensionAbilityType: Extensi
 
 获取调用方自身的信息时不需要权限。
 
+> **说明：** 
+> 
+> 跨用户查询时还需要 ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS。
+
 **起始版本：** 10
 
 **需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED or ohos.permission.GET_BUNDLE_INFO
@@ -118,6 +122,10 @@ function queryExtensionAbilityInfoSync(want: Want, extensionAbilityType: string,
 
 获取调用方自身的信息时不需要权限。
 
+> **说明：** 
+> 
+> 跨用户查询时还需要 ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS。
+
 **起始版本：** 11
 
 **需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED or ohos.permission.GET_BUNDLE_INFO
@@ -218,6 +226,10 @@ function queryExtensionAbilityInfoSync(extensionAbilityType: string, extensionAb
 根据给定的extensionAbilityType、extensionAbilityFlags和userId获取ExtensionAbilityInfo。
 
 获取调用方自身的信息时不需要权限。
+
+> **说明：** 
+> 
+> 跨用户查询时还需要 ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS。
 
 **起始版本：** 11
 

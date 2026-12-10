@@ -28,12 +28,17 @@ Sets whether to hide non-secure windows. This API uses a promise to return the r
 
 > **NOTE:** 
 > 
-> - A non-secure window refers to any window that may obstruct the [EmbeddedComponent](../arkts-components/arkts-arkui-embeddedcomponent-comp.md) or [UIExtensionComponent](../arkts-components/arkts-arkui-uiextensioncomponent-comp-sys.md), such as global floating windows , host subwindows, and dialog box windows created by the host application (excluding windows of these types created by system applications).
+> - A non-secure window refers to any window that may obstruct the [EmbeddedComponent](../arkts-components/arkts-arkui-embeddedcomponent-comp.md)(or
+> **UIExtensionComponent**) component, such as global floating windows, host subwindows, and dialog box windows
+> created by the host window
+> (excluding windows of these types created by system applications).
 > 
-> - When using the **EmbeddedComponent** or **UIExtensionComponent** to display sensitive information, call this API to hide non-secure windows and prevent information obstruction. Hidden non-secure windows will reappear when the **EmbeddedComponent** or **UIExtensionComponent** is hidden or destroyed.
+> - When using the **EmbeddedComponent**(or **UIExtensionComponent**) component to display sensitive operation prompts, you can choose to hide non-secure windows to protect the prompts from being obscured. When the
+> **EmbeddedComponent**(or
+> **UIExtensionComponent**) component is not displayed or is destroyed, the non-secure windows will be displayed
+> again.
 > 
-> - On PCs/2-in-1 devices, global floating windows within non-secure windows remain visible when
-> **hideNonSecureWindows(true)** is called.
+> - For PCs/2-in-1 devices, when **hideNonSecureWindows(true)** is called, global floating windows within the non-secure windows are not hidden.
 
 **Since:** 12
 

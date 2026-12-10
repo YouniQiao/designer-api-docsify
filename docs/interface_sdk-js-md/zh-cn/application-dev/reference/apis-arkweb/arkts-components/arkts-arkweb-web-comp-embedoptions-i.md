@@ -70,9 +70,9 @@ supportDefaultIntrinsicSize?: boolean
 supportTransformRotateAndSkew?: boolean
 ```
 
-同层渲染组件是否支持CSS变换旋转和倾斜。
+同层渲染组件是否支持CSS transform中的rotate和skew属性（rotate用于围绕定点旋转元素，skew用于倾斜元素）。
 
-该属性仅在enableNatvieEmbedMode开关打开时生效，不支持动态修改。
+该属性仅在enableNativeEmbedMode开关打开时生效，不支持动态修改。
 
 设置为**true**时，同层渲染组件可以正确处理CSS变换旋转/倾斜。
 

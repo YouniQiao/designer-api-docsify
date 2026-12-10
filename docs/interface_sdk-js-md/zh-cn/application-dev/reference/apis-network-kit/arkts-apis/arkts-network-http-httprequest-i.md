@@ -314,6 +314,32 @@ let httpRequest = http.createHttp();
 httpRequest.off("headerReceive");
 ```
 
+## offMetadataReceive
+
+```TypeScript
+offMetadataReceive(callback?: Callback<HttpResponseMetadata>): void
+```
+
+取消订阅HTTP响应元数据事件。
+
+> **说明：** 
+> 
+> 传入[onMetadataReceive](#onmetadatareceive)中使用的callback时，取消该callback对应的订阅；未传入callback时，取消全部HTTP响应元数据事件订阅。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-HttpRequest-offMetadataReceive(callback?: Callback<HttpResponseMetadata>): void--><!--Device-HttpRequest-offMetadataReceive(callback?: Callback<HttpResponseMetadata>): void-End-->
+
+**系统能力：** SystemCapability.Communication.NetStack
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[HttpResponseMetadata](arkts-network-http-httpresponsemetadata-i.md)&gt; | 否 | 要取消的回调函数。不填时取消全部metadataReceive订阅。 |
+
 ## on("headersReceive")
 
 ```TypeScript
@@ -560,6 +586,34 @@ httpRequest.once("headersReceive", (header: Object) => {
   console.info("header: " + JSON.stringify(header));
 });
 ```
+
+## onMetadataReceive
+
+```TypeScript
+onMetadataReceive(callback: Callback<HttpResponseMetadata>): void
+```
+
+订阅HTTP响应元数据事件。
+
+> **说明：** 
+> 
+> 当客户端收到完整的响应头时触发，回调携带当前响应状态码和响应头，早于首个dataReceive事件。
+> 存在1xx响应（例如103 Early Hints）或自动重定向时，会按接收顺序分别通知各次响应的状态码和响应头。
+> 缓存命中时，仅通知缓存响应的状态码和响应头。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-HttpRequest-onMetadataReceive(callback: Callback<HttpResponseMetadata>): void--><!--Device-HttpRequest-onMetadataReceive(callback: Callback<HttpResponseMetadata>): void-End-->
+
+**系统能力：** SystemCapability.Communication.NetStack
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[HttpResponseMetadata](arkts-network-http-httpresponsemetadata-i.md)&gt; | 是 | 回调函数，返回HTTP响应元数据。 |
 
 ## request
 

@@ -18,7 +18,7 @@ Defines the options for a context menu item.
 enable?: boolean
 ```
 
-Whether the context menu item is enabled. Default value: Default value: false.
+Whether the context menu item is enabled. Default value: false.
 
 **Type:** boolean
 

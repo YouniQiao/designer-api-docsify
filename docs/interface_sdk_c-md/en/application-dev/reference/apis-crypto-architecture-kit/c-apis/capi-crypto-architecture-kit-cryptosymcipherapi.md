@@ -2,7 +2,7 @@
 
 ## Overview
 
-Describes the symmetric key cipher interfaces provided by OpenHarmony for applications.
+Describes the APIs provided by OpenHarmony for symmetric encryption and decryption.
 
 **System capability**: SystemCapability.Security.CryptoFramework
 
@@ -12,4 +12,4 @@ Describes the symmetric key cipher interfaces provided by OpenHarmony for applic
 
 | Name | Description |
 | -- | -- |
-| [crypto_sym_cipher.h](capi-crypto-sym-cipher-h.md) | Defines the symmetric key cipher interfaces. |
+| [crypto_sym_cipher.h](capi-crypto-sym-cipher-h.md) | Defines APIs for symmetric encryption and decryption. |

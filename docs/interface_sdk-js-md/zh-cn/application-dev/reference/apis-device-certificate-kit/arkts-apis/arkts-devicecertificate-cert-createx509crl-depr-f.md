@@ -14,11 +14,6 @@ function createX509Crl(inStream: EncodingBlob, callback: AsyncCallback<X509Crl>)
 
 表示创建X.509证书吊销列表对象。使用Callback异步回调。
 
-> **说明：** 
-> 
-> 从API版本9开始支持，从API版本11开始废弃，建议使用
-> [cert.createX509CRL()](arkts-devicecertificate-cert-createx509crl-f.md#createx509crl-1)替代。
-
 **起始版本：** 9
 
 **废弃版本：** 11
@@ -91,11 +86,6 @@ function createX509Crl(inStream: EncodingBlob): Promise<X509Crl>
 ```
 
 表示创建X.509证书吊销列表对象。使用Promise方式返回结果。
-
-> **说明：** 
-> 
-> 从API版本9开始支持，从API版本11开始废弃，建议使用
-> [cert.createX509CRL()](arkts-devicecertificate-cert-createx509crl-f.md#createx509crl-2)替代。
 
 **起始版本：** 9
 

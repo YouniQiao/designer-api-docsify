@@ -102,7 +102,7 @@ app status needs to be saved in advance.
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [203](../../errorcode-universal.md#203-system-function-prohibited-by-enterprise-management-policies) | This function is prohibited by enterprise management policies. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -174,7 +174,7 @@ The process is as follows: Verify the permission to call APIs. Clear data in the
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [203](../../errorcode-universal.md#203-system-function-prohibited-by-enterprise-management-policies) | This function is prohibited by enterprise management policies. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -245,7 +245,7 @@ The process is as follows: Verify the permission to call APIs. Clear data in the
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [203](../../errorcode-universal.md#203-system-function-prohibited-by-enterprise-management-policies) | This function is prohibited by enterprise management policies. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -317,7 +317,7 @@ and device handover.
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [203](../../errorcode-universal.md#203-system-function-prohibited-by-enterprise-management-policies) | This function is prohibited by enterprise management policies. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**
@@ -393,7 +393,7 @@ not perform the deep factory reset. Otherwise, the operation may fail due to pow
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [11500104](../errorcode-update.md#11500104-ipc-error) | IPC error. |
+| 11500104 | IPC error. |
 
 <!--Del-->
 **Examples**

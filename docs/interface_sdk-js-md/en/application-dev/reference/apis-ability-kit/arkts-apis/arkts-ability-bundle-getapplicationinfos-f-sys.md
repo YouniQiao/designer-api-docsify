@@ -14,6 +14,8 @@ function getApplicationInfos(bundleFlags: number, userId: number, callback: Asyn
 
 Obtains information about all installed apps for a specified user. This API uses an asynchronous callback to return the result.
 
+To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
+
 **Since:** 7
 
 **Deprecated since:** 8
@@ -113,6 +115,8 @@ function getApplicationInfos(bundleFlags: number, userId?: number): Promise<Arra
 ```
 
 Obtains information about all installed apps for a specified user. This API uses a promise to return the result.
+
+To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
 
 **Since:** 7
 

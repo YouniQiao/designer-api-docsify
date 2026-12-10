@@ -14,6 +14,10 @@ function recoverBackupBundleData(bundleName: string, userId: number, appIndex: n
 
 恢复指定用户下指定应用或分身应用的备份数据。使用Promise异步回调。
 
+> **说明：** 
+> 
+> 跨用户恢复备份数据时还需要 ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS。
+
 **起始版本：** 21
 
 **需要权限：** ohos.permission.RECOVER_BUNDLE

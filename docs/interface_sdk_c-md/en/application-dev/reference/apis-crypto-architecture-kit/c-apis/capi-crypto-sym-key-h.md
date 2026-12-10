@@ -2,7 +2,7 @@
 
 ## Overview
 
-Defines the symmetric key interfaces.
+Provides APIs for symmetric keys.
 
 **File to Include**: <CryptoArchitectureKit/crypto_sym_key.h>
 
@@ -20,21 +20,21 @@ Defines the symmetric key interfaces.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [OH_CryptoSymKey](capi-cryptosymkeyapi-oh-cryptosymkey.md) | OH_CryptoSymKey | Symmetric key structure, representing a symmetric key. |
-| [OH_CryptoSymKeyGenerator](capi-cryptosymkeyapi-oh-cryptosymkeygenerator.md) | OH_CryptoSymKeyGenerator | Symmetric key generator structure, representing a symmetric key generator. |
+| [OH_CryptoSymKey](capi-cryptosymkeyapi-oh-cryptosymkey.md) | OH_CryptoSymKey | Defines a symmetric key struct. |
+| [OH_CryptoSymKeyGenerator](capi-cryptosymkeyapi-oh-cryptosymkeygenerator.md) | OH_CryptoSymKeyGenerator | Defines a struct for a symmetric key generator. |
 
 ### Functions
 
 | Name | Description |
 | -- | -- |
-| [OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Create(const char \*algoName, OH_CryptoSymKeyGenerator \*\*ctx)](#oh_cryptosymkeygenerator_create) | Creates a symmetric key generator based on the given algorithm name, e.g. AES256. |
+| [OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Create(const char \*algoName, OH_CryptoSymKeyGenerator \*\*ctx)](#oh_cryptosymkeygenerator_create) | Creates a symmetric key generator instance based on the given algorithm name. For example, **AES256**. |
 | [OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Generate(OH_CryptoSymKeyGenerator \*ctx, OH_CryptoSymKey \*\*keyCtx)](#oh_cryptosymkeygenerator_generate) | Generates a symmetric key randomly. |
-| [OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Convert(OH_CryptoSymKeyGenerator \*ctx, const Crypto_DataBlob \*keyData, OH_CryptoSymKey \*\*keyCtx)](#oh_cryptosymkeygenerator_convert) | Converts symmetric key data to a symmetric key. |
-| [const char \*OH_CryptoSymKeyGenerator_GetAlgoName(OH_CryptoSymKeyGenerator \*ctx)](#oh_cryptosymkeygenerator_getalgoname) | Obtains the algorithm name of the symmetric key generator. |
+| [OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Convert(OH_CryptoSymKeyGenerator \*ctx, const Crypto_DataBlob \*keyData, OH_CryptoSymKey \*\*keyCtx)](#oh_cryptosymkeygenerator_convert) | Converts binary data into a symmetric key. |
+| [const char \*OH_CryptoSymKeyGenerator_GetAlgoName(OH_CryptoSymKeyGenerator \*ctx)](#oh_cryptosymkeygenerator_getalgoname) | Obtains the algorithm name of the symmetric key generator instance. |
 | [void OH_CryptoSymKeyGenerator_Destroy(OH_CryptoSymKeyGenerator \*ctx)](#oh_cryptosymkeygenerator_destroy) | Destroys the symmetric key generator. |
-| [const char \*OH_CryptoSymKey_GetAlgoName(OH_CryptoSymKey \*keyCtx)](#oh_cryptosymkey_getalgoname) | Obtains the symmetric key algorithm name from the symmetric key. |
-| [OH_Crypto_ErrCode OH_CryptoSymKey_GetKeyData(OH_CryptoSymKey \*keyCtx, Crypto_DataBlob \*out)](#oh_cryptosymkey_getkeydata) | Obtains the symmetric key data from the symmetric key. |
-| [void OH_CryptoSymKey_Destroy(OH_CryptoSymKey \*keyCtx)](#oh_cryptosymkey_destroy) | Destroys the symmetric key. |
+| [const char \*OH_CryptoSymKey_GetAlgoName(OH_CryptoSymKey \*keyCtx)](#oh_cryptosymkey_getalgoname) | Obtains the algorithm name of a symmetric key. |
+| [OH_Crypto_ErrCode OH_CryptoSymKey_GetKeyData(OH_CryptoSymKey \*keyCtx, Crypto_DataBlob \*out)](#oh_cryptosymkey_getkeydata) | Obtains the data of a symmetric key. |
+| [void OH_CryptoSymKey_Destroy(OH_CryptoSymKey \*keyCtx)](#oh_cryptosymkey_destroy) | Destroys a symmetric key instance. |
 
 ## Function description
 
@@ -46,7 +46,7 @@ OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Create(const char *algoName, OH_Crypt
 
 **Description**
 
-Creates a symmetric key generator based on the given algorithm name, e.g. AES256.
+Creates a symmetric key generator instance based on the given algorithm name. For example, **AES256**.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Create(const char *algoName, OH_CryptoSymKeyGenerator **ctx)--><!--Device-OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Create(const char *algoName, OH_CryptoSymKeyGenerator **ctx)-End-->
 
@@ -71,8 +71,8 @@ Creates a symmetric key generator based on the given algorithm name, e.g. AES256
 
 **Reference**:
 
-[OH_CryptoSymKeyGenerator_Generate](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_generate) Generates a symmetric key randomly
-[OH_CryptoSymKeyGenerator_Convert](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_convert) Converts symmetric key data to a symmetric key
+[OH_CryptoSymKeyGenerator_Generate](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_generate)
+[OH_CryptoSymKeyGenerator_Convert](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_convert)
 
 
 ### OH_CryptoSymKeyGenerator_Generate()
@@ -104,7 +104,7 @@ Generates a symmetric key randomly.
 
 | Type | Description |
 | -- | -- |
-| [OH_Crypto_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | <ul> <li>[CRYPTO_SUCCESS](capi-crypto-common-h.md#oh_crypto_errcode) if the operation succeeds.</li> <li>[CRYPTO_INVALID_PARAMS](capi-crypto-common-h.md#oh_crypto_errcode) if ctx or keyCtx is NULL.</li> <li>[CRYPTO_NOT_SUPPORTED](capi-crypto-common-h.md#oh_crypto_errcode) if unsupported operation or algorithm.</li> <li>[CRYPTO_MEMORY_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if memory operation fails.</li> <li>[CRYPTO_INVALID_CALL](capi-crypto-common-h.md#oh_crypto_errcode) if the function call is invalid. Possible causes: the algorithm does not support random key generation (e.g. RC2, RC4, Blowfish, CAST), use OH_CryptoSymKeyGenerator_Convert interface instead.[since 26.0.0]</li> <li>[CRYPTO_OPERTION_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if crypto operation fails.</li> </ul> |
+| [OH_Crypto_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | <ul> <li>[CRYPTO_SUCCESS](capi-crypto-common-h.md#oh_crypto_errcode) if the operation succeeds.</li> <li>[CRYPTO_INVALID_PARAMS](capi-crypto-common-h.md#oh_crypto_errcode) if ctx or keyCtx is NULL.</li> <li>[CRYPTO_NOT_SUPPORTED](capi-crypto-common-h.md#oh_crypto_errcode) if unsupported operation or algorithm.</li> <li>[CRYPTO_MEMORY_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if memory operation fails.</li> <li>[CRYPTO_INVALID_CALL](capi-crypto-common-h.md#oh_crypto_errcode) if the function call is invalid. Possible causes: the algorithm does not support random key generation (e.g. RC2, RC4, Blowfish, CAST), use OH_CryptoSymKeyGenerator_Convert interface instead. (new in API version 26.0.0)</li> <li>[CRYPTO_OPERTION_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if crypto operation fails.</li> </ul> |
 
 ### OH_CryptoSymKeyGenerator_Convert()
 
@@ -114,7 +114,7 @@ OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Convert(OH_CryptoSymKeyGenerator *ctx
 
 **Description**
 
-Converts symmetric key data to a symmetric key.
+Converts binary data into a symmetric key.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Convert(OH_CryptoSymKeyGenerator *ctx, const Crypto_DataBlob *keyData, OH_CryptoSymKey **keyCtx)--><!--Device-OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Convert(OH_CryptoSymKeyGenerator *ctx, const Crypto_DataBlob *keyData, OH_CryptoSymKey **keyCtx)-End-->
 
@@ -146,7 +146,7 @@ const char *OH_CryptoSymKeyGenerator_GetAlgoName(OH_CryptoSymKeyGenerator *ctx)
 
 **Description**
 
-Obtains the algorithm name of the symmetric key generator.
+Obtains the algorithm name of the symmetric key generator instance.
 
 <!--Device-const char *OH_CryptoSymKeyGenerator_GetAlgoName(OH_CryptoSymKeyGenerator *ctx)--><!--Device-const char *OH_CryptoSymKeyGenerator_GetAlgoName(OH_CryptoSymKeyGenerator *ctx)-End-->
 
@@ -164,7 +164,7 @@ Obtains the algorithm name of the symmetric key generator.
 
 | Type | Description |
 | -- | -- |
-| const char \* | Returns the symmetric key algorithm name. No need to free by the caller. Invalid after the generator is destroyed. |
+| const char \* | Name of the symmetric key algorithm, which does not need to be released by the caller. This value cannot be used after the generator instance is destroyed. |
 
 ### OH_CryptoSymKeyGenerator_Destroy()
 
@@ -196,7 +196,7 @@ const char *OH_CryptoSymKey_GetAlgoName(OH_CryptoSymKey *keyCtx)
 
 **Description**
 
-Obtains the symmetric key algorithm name from the symmetric key.
+Obtains the algorithm name of a symmetric key.
 
 <!--Device-const char *OH_CryptoSymKey_GetAlgoName(OH_CryptoSymKey *keyCtx)--><!--Device-const char *OH_CryptoSymKey_GetAlgoName(OH_CryptoSymKey *keyCtx)-End-->
 
@@ -214,7 +214,7 @@ Obtains the symmetric key algorithm name from the symmetric key.
 
 | Type | Description |
 | -- | -- |
-| const char \* | Returns the algorithm name. No need to free by the caller. Invalid after the key is destroyed. |
+| const char \* | Algorithm name, which does not need to be released by the caller and cannot be used after the key is destroyed. |
 
 ### OH_CryptoSymKey_GetKeyData()
 
@@ -224,7 +224,7 @@ OH_Crypto_ErrCode OH_CryptoSymKey_GetKeyData(OH_CryptoSymKey *keyCtx, Crypto_Dat
 
 **Description**
 
-Obtains the symmetric key data from the symmetric key.
+Obtains the data of a symmetric key.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSymKey_GetKeyData(OH_CryptoSymKey *keyCtx, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoSymKey_GetKeyData(OH_CryptoSymKey *keyCtx, Crypto_DataBlob *out)-End-->
 
@@ -255,7 +255,7 @@ void OH_CryptoSymKey_Destroy(OH_CryptoSymKey *keyCtx)
 
 **Description**
 
-Destroys the symmetric key.
+Destroys a symmetric key instance.
 
 <!--Device-void OH_CryptoSymKey_Destroy(OH_CryptoSymKey *keyCtx)--><!--Device-void OH_CryptoSymKey_Destroy(OH_CryptoSymKey *keyCtx)-End-->
 

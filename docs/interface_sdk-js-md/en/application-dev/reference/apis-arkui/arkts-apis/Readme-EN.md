@@ -261,10 +261,6 @@
   - [OnHoverStatusChangeHandler](arkts-arkui-onhoverstatuschangehandler-t.md)
   - [ExtraRegionPosition](arkts-arkui-arkui-advanced-foldsplitcontainer-extraregionposition-e.md)
   - [PresetSplitRatio](arkts-arkui-arkui-advanced-foldsplitcontainer-presetsplitratio-e.md)
-- [@ohos.arkui.advanced.FormMenu(Defines the form menu)](arkts-arkui-arkui-advanced-formmenu.md)
-  - [AddFormMenuItem](arkts-arkui-arkui-advanced-formmenu-addformmenuitem-f.md)
-  - [AddFormOptions](arkts-arkui-arkui-advanced-formmenu-addformoptions-i.md)
-  - [FormMenuItemStyle](arkts-arkui-arkui-advanced-formmenu-formmenuitemstyle-i.md)
 - [@ohos.arkui.advanced.FullScreenLaunchComponent(Defines the fullScreen launch component)](arkts-arkui-arkui-advanced-fullscreenlaunchcomponent.md)
   - [FullScreenLaunchComponent](arkts-arkui-arkui-advanced-fullscreenlaunchcomponent-fullscreenlaunchcomponent-s.md)
 - [@ohos.arkui.advanced.GridObjectSortComponent](arkts-arkui-arkui-advanced-gridobjectsortcomponent.md)
@@ -1834,6 +1830,10 @@
   - [WindowExtensionAbility(system api)](arkts-arkui-application-windowextensionability-windowextensionability-c-sys.md)<!--DelEnd-->
   <!--Del-->
   - [WindowExtensionContext(system api)](arkts-arkui-windowextensioncontext-t-sys.md)<!--DelEnd-->
+- [@ohos.arkui.advanced.FormMenu(Defines the form menu)](arkts-arkui-arkui-advanced-formmenu.md)
+  - [AddFormMenuItem](arkts-arkui-arkui-advanced-formmenu-addformmenuitem-f.md)
+  - [AddFormOptions](arkts-arkui-arkui-advanced-formmenu-addformoptions-i.md)
+  - [FormMenuItemStyle](arkts-arkui-arkui-advanced-formmenu-formmenuitemstyle-i.md)
 - [@ohos.prompt(Prompt)](arkts-arkui-prompt.md)
   - [showActionMenu](arkts-arkui-prompt-showactionmenu-f.md)
   - [showDialog](arkts-arkui-prompt-showdialog-f.md)

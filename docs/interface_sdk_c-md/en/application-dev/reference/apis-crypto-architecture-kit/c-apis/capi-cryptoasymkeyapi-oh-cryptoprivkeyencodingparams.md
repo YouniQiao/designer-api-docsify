@@ -6,7 +6,7 @@ typedef struct OH_CryptoPrivKeyEncodingParams OH_CryptoPrivKeyEncodingParams
 
 ## Overview
 
-Private key encoding parameters structure, representing private key encoding parameters.
+Defines a struct for private key encoding parameters.
 
 <!--Device-typedef struct OH_CryptoPrivKeyEncodingParams OH_CryptoPrivKeyEncodingParams--><!--Device-typedef struct OH_CryptoPrivKeyEncodingParams OH_CryptoPrivKeyEncodingParams-End-->
 

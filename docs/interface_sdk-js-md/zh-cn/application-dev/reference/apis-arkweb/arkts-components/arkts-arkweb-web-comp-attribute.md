@@ -561,7 +561,7 @@ enableAutoFill(value: boolean)
 enableBlankScreenMonitor(enable: boolean)
 ```
 
-设置是否开启白屏监控。开启白屏监控后，监测到白屏时会触发回调onMonitoredBlankScreen。
+设置是否开启白屏监控。开启白屏监控后，监测到白屏并完成根因归因时会触发回调onMonitoredBlankScreen。当属性没有显式调用时，默认关闭白屏监控。
 
 **起始版本：** 26.0.1
 

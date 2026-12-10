@@ -2,7 +2,7 @@
 
 ## Overview
 
-Defines the OpenHarmony Universal KeyStore (HUKS) APIs for external key management extensions.
+Declares the HUKS APIs for external key management extensions.
 
 **File to Include**: <huks/native_huks_external_crypto_api.h>
 
@@ -56,14 +56,14 @@ Registers an external key management extension provider.
 
 | Parameter | Description |
 | -- | -- |
-| const struct OH_Huks_Blob \*providerName | Pointer to the provider name. |
-| [const OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*paramSet | Pointer to the registration parameters. |
+| const struct OH_Huks_Blob \*providerName | [in] Pointer to the provider name. The value cannot be null. |
+| [const OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*paramSet | [in] Pointer to the registration parameters. The value cannot be null. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| struct OH_Huks_Result | Possible error codes (**errorCode**): <br>OH_HUKS_SUCCESS 0: Operation successful. <br>OH_HUKS_ERR_CODE_PERMISSION_FAIL 201: Permission verification fails. Apply for the required permission first. <br>OH_HUKS_ERR_CODE_NOT_SUPPORTED_API 801: Unsupported API. <br>OH_HUKS_ERR_CODE_MISSING_CRYPTO_ALG_ARGUMENT 12000002: Failed to obtain the provider parameters. <br>OH_HUKS_ERR_CODE_COMMUNICATION_FAIL 12000005: IPC communication failed. <br>OH_HUKS_ERR_CODE_INSUFFICIENT_MEMORY 12000014: Insufficient memory. <br>OH_HUKS_ERR_CODE_INVALID_ARGUMENT 12000018: Invalid **providerName** or **paramSet**. <br>OH_HUKS_ERR_CODE_ITEM_EXISTS 12000019: The provider has been registered. <br>OH_HUKS_ERR_CODE_EXTERNAL_ERROR 12000020: An error occurs in the dependent module. <br>OH_HUKS_ERR_CODE_EXCEED_LIMIT 12000025: The number of providers exceeds the upper limit. |
+| struct OH_Huks_Result | Possible error codes (**errorCode**): <ul> <li>OH_HUKS_SUCCESS 0: Operation successful. </li> <li>OH_HUKS_ERR_CODE_PERMISSION_FAIL 201: Permission verification fails. Apply for the required permission first. </li> <li>OH_HUKS_ERR_CODE_NOT_SUPPORTED_API 801: The API is not supported. </li> <li>OH_HUKS_ERR_CODE_MISSING_CRYPTO_ALG_ARGUMENT 12000002: Failed to obtain the provider parameters. </li> <li>OH_HUKS_ERR_CODE_COMMUNICATION_FAIL 12000005: IPC communication failed. </li> <li>OH_HUKS_ERR_CODE_INSUFFICIENT_MEMORY 12000014: Insufficient memory. </li> <li>OH_HUKS_ERR_CODE_INVALID_ARGUMENT 12000018: Invalid **providerName** or **paramSet**. </li> <li>OH_HUKS_ERR_CODE_ITEM_EXISTS 12000019: The provider has been registered. </li> <li>OH_HUKS_ERR_CODE_EXTERNAL_MODULE 12000020: An error occurs in the dependent module. </li> <li>OH_HUKS_ERR_CODE_EXCEED_LIMIT 12000025: The number of providers exceeds the upper limit. </li> </ul> |
 
 ### OH_Huks_UnregisterProvider()
 
@@ -87,14 +87,14 @@ Unregisters an external key management extension provider.
 
 | Parameter | Description |
 | -- | -- |
-| const struct OH_Huks_Blob \*providerName | Pointer to the provider name. |
-| [const OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*paramSet | Pointer to the registration parameters. |
+| const struct OH_Huks_Blob \*providerName | [in] Pointer to the provider name. The value cannot be null. |
+| [const OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*paramSet | [in] Pointer to the unregistration parameters. The value cannot be null. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| struct OH_Huks_Result | Possible error codes (**errorCode**): <br>OH_HUKS_SUCCESS 0: Operation successful. <br>OH_HUKS_ERR_CODE_PERMISSION_FAIL 201: Permission verification fails. Apply for the required permission first. <br>OH_HUKS_ERR_CODE_NOT_SUPPORTED_API 801: Unsupported API. <br>OH_HUKS_ERR_CODE_COMMUNICATION_FAIL 12000005: IPC communication failed. <br>OH_HUKS_ERR_CODE_ITEM_NOT_EXIST 12000011: The specified provider is not found. <br>[OH_HUKS_ERR_CODE_INTERNAL_ERROR](capi-native-huks-type-h.md#oh_huks_errcode) 12000012: An internal system error occurs. The key management extension module is not loaded. <br>OH_HUKS_ERR_CODE_INSUFFICIENT_MEMORY 12000014: Insufficient memory. <br>OH_HUKS_ERR_CODE_INVALID_ARGUMENT 12000018: Invalid **providerName**. |
+| struct OH_Huks_Result | Possible error codes (**errorCode**): <ul> <li>OH_HUKS_SUCCESS 0: Operation successful. </li> <li>OH_HUKS_ERR_CODE_PERMISSION_FAIL 201: Permission verification fails. Apply for the required permission first. </li> <li>OH_HUKS_ERR_CODE_NOT_SUPPORTED_API 801: The API is not supported. </li> <li>OH_HUKS_ERR_CODE_COMMUNICATION_FAIL 12000005: IPC communication failed. </li> <li>OH_HUKS_ERR_CODE_ITEM_NOT_EXIST 12000011: The specified provider is not found. </li> <li>OH_HUKS_ERR_CODE_INTERNAL_ERROR 12000012: An internal system error occurs. The key management extension module is not loaded. </li> <li>OH_HUKS_ERR_CODE_INSUFFICIENT_MEMORY 12000014: Insufficient memory. </li> <li>OH_HUKS_ERR_CODE_INVALID_ARGUMENT 12000018: Invalid **providerName**. </li> </ul> |
 
 ### OH_Huks_OpenResource()
 
@@ -116,14 +116,14 @@ Opens a resource based on the specified resource ID. <br>Note: The opened resour
 
 | Parameter | Description |
 | -- | -- |
-| const struct OH_Huks_Blob \*resourceId | Pointer to the resource ID of the specified provider. |
-| [const OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*paramSet | Pointer to the handle operation parameters. |
+| const struct OH_Huks_Blob \*resourceId | [in] Pointer to the resource ID of the specified provider. The value cannot be null. |
+| [const OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*paramSet | [in] Pointer to the handle operation parameters. The value cannot be null. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| struct OH_Huks_Result | Possible error codes (**errorCode**): <br>OH_HUKS_SUCCESS 0: Operation successful. <br>OH_HUKS_ERR_CODE_NOT_SUPPORTED_API 801: Unsupported API. <br>OH_HUKS_ERR_CODE_COMMUNICATION_FAIL 12000005: IPC communication failed. <br>OH_HUKS_ERR_CODE_CRYPTO_FAIL 12000006: The UKey driver reports an error. <br>OH_HUKS_ERR_CODE_ITEM_NOT_EXIST 12000011: The cached resource handle is not found. Open the resource based on the resource ID first. <br>OH_HUKS_ERR_CODE_INTERNAL_ERROR 12000012: An internal system error occurs. The processing function is not found. <br>OH_HUKS_ERR_CODE_INSUFFICIENT_MEMORY 12000014: Insufficient memory. <br>OH_HUKS_ERR_CODE_KEY_ALREADY_EXIST 12000017: The resource is already open. <br>OH_HUKS_ERR_CODE_INVALID_ARGUMENT 12000018: Invalid **resourceId** or **paramSet**. <br>OH_HUKS_ERR_CODE_EXTERNAL_ERROR 12000020: Provider execution fails. <br>OH_HUKS_ERR_CODE_BUSY 12000024: The provider or UKey is busy. <br>OH_HUKS_ERR_CODE_EXCEED_LIMIT 12000025: The number of opened resources exceeds the limit. |
+| struct OH_Huks_Result | Possible error codes (**errorCode**): <ul> <li>OH_HUKS_SUCCESS 0: Operation successful. </li> <li>OH_HUKS_ERR_CODE_NOT_SUPPORTED_API 801: The API is not supported. </li> <li>OH_HUKS_ERR_CODE_COMMUNICATION_FAIL 12000005: IPC communication failed. </li> <li>OH_HUKS_ERR_CODE_CRYPTO_FAIL 12000006: The UKey driver reports an error. </li> <li>OH_HUKS_ERR_CODE_ITEM_NOT_EXIST 12000011: The cached resource handle is not found. Open the resource based on the resource ID first. </li> <li>OH_HUKS_ERR_CODE_INTERNAL_ERROR 12000012: An internal system error occurs. The processing function is not found. </li> <li>OH_HUKS_ERR_CODE_INSUFFICIENT_MEMORY 12000014: Insufficient memory. </li> <li>OH_HUKS_ERR_CODE_KEY_ALREADY_EXIST 12000017: The resource is already open. </li> <li>OH_HUKS_ERR_CODE_INVALID_ARGUMENT 12000018: Invalid **resourceId** or **paramSet**. </li> <li>OH_HUKS_ERR_CODE_EXTERNAL_MODULE 12000020: Provider execution fails. </li> <li>OH_HUKS_ERR_CODE_BUSY 12000024: The provider or UKey is busy. </li> <li>OH_HUKS_ERR_CODE_EXCEED_LIMIT 12000025: The number of opened resources exceeds the limit. </li> </ul> |
 
 ### OH_Huks_CloseResource()
 
@@ -145,14 +145,14 @@ Closes a resource based on the specified resource ID.
 
 | Parameter | Description |
 | -- | -- |
-| const struct OH_Huks_Blob \*resourceId | Pointer to the resource ID of the specified provider. |
-| [const OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*paramSet | Pointer to the handle operation parameters. |
+| const struct OH_Huks_Blob \*resourceId | [in] Pointer to the resource ID of the specified provider. The value cannot be null. |
+| [const OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*paramSet | [in] Pointer to the handle operation parameters. The value cannot be null. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| struct OH_Huks_Result | Possible error codes (**errorCode**): <br>OH_HUKS_SUCCESS 0: Operation successful. <br>OH_HUKS_ERR_CODE_NOT_SUPPORTED_API 801: Unsupported API. <br>OH_HUKS_ERR_CODE_COMMUNICATION_FAIL 12000005: IPC communication failed. <br>OH_HUKS_ERR_CODE_CRYPTO_FAIL 12000006: The UKey driver reports an error. <br>OH_HUKS_ERR_CODE_INTERNAL_ERROR 12000012: An internal system error occurs. The processing function is not found. <br>OH_HUKS_ERR_CODE_INSUFFICIENT_MEMORY 12000014: Insufficient memory. <br>OH_HUKS_ERR_CODE_INVALID_ARGUMENT 12000018: Invalid **resourceId** or **paramSet**. <br>OH_HUKS_ERR_CODE_EXTERNAL_ERROR 12000020: Provider execution fails. <br>OH_HUKS_ERR_CODE_BUSY 12000024: The provider or UKey is busy. |
+| struct OH_Huks_Result | Possible error codes (**errorCode**): <ul> <li>OH_HUKS_SUCCESS 0: Operation successful. </li> <li>OH_HUKS_ERR_CODE_NOT_SUPPORTED_API 801: The API is not supported. </li> <li>OH_HUKS_ERR_CODE_COMMUNICATION_FAIL 12000005: IPC communication failed. </li> <li>OH_HUKS_ERR_CODE_CRYPTO_FAIL 12000006: The UKey driver reports an error. </li> <li>OH_HUKS_ERR_CODE_INTERNAL_ERROR 12000012: An internal system error occurs. The processing function is not found. </li> <li>OH_HUKS_ERR_CODE_INSUFFICIENT_MEMORY 12000014: Insufficient memory. </li> <li>OH_HUKS_ERR_CODE_INVALID_ARGUMENT 12000018: Invalid **resourceId** or **paramSet**. </li> <li>OH_HUKS_ERR_CODE_EXTERNAL_MODULE 12000020: Provider execution fails. </li> <li>OH_HUKS_ERR_CODE_BUSY 12000024: The provider or UKey is busy. </li> </ul> |
 
 ### OH_Huks_GetUkeyPinAuthState()
 
@@ -174,15 +174,15 @@ Obtains the PIN authorization state of the specified UKey resource ID.
 
 | Parameter | Description |
 | -- | -- |
-| const struct OH_Huks_Blob \*resourceId | Pointer to the resource ID of the specified provider. |
-| [const OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*paramSet | Pointer to the PIN authorization parameters. |
-| [OH_Huks_ExternalPinAuthState](capi-native-huks-external-crypto-type-h.md#oh_huks_externalpinauthstate) \*authState | Pointer to whether a specified index is authorized. |
+| const struct OH_Huks_Blob \*resourceId | [in] Pointer to the resource ID of the specified provider. The value cannot be null. |
+| [const OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*paramSet | [in] Pointer to the PIN authorization parameters. The value cannot be null. |
+| [OH_Huks_ExternalPinAuthState](capi-native-huks-external-crypto-type-h.md#oh_huks_externalpinauthstate) \*authState | [out] Pointer to whether a specified index is authorized. The value cannot be null. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| struct OH_Huks_Result | Possible error codes (**errorCode**): <br>OH_HUKS_SUCCESS 0: Operation successful. <br>OH_HUKS_ERR_CODE_NOT_SUPPORTED_API 801: Unsupported API. <br>OH_HUKS_ERR_CODE_COMMUNICATION_FAIL 12000005: IPC communication failed. <br>OH_HUKS_ERR_CODE_CRYPTO_FAIL 12000006: The UKey driver reports an error. <br>OH_HUKS_ERR_CODE_ITEM_NOT_EXIST 12000011: The specified resource ID is invalid. <br>OH_HUKS_ERR_CODE_INTERNAL_ERROR 12000012: An internal system error occurs. The processing function is not found. <br>OH_HUKS_ERR_CODE_INSUFFICIENT_MEMORY 12000014: Insufficient memory. <br>OH_HUKS_ERR_CODE_INVALID_ARGUMENT 12000018: Invalid **resourceId** or **paramSet**. <br>OH_HUKS_ERR_CODE_EXTERNAL_ERROR 12000020: Provider execution fails. <br>OH_HUKS_ERR_CODE_BUSY 12000024: The provider or UKey is busy. |
+| struct OH_Huks_Result | Possible error codes (**errorCode**): <ul> <li>OH_HUKS_SUCCESS 0: Operation successful. </li> <li>OH_HUKS_ERR_CODE_NOT_SUPPORTED_API 801: The API is not supported. </li> <li>OH_HUKS_ERR_CODE_COMMUNICATION_FAIL 12000005: IPC communication failed. </li> <li>OH_HUKS_ERR_CODE_CRYPTO_FAIL 12000006: The UKey driver reports an error. </li> <li>OH_HUKS_ERR_CODE_ITEM_NOT_EXIST 12000011: The specified resource ID is invalid. </li> <li>OH_HUKS_ERR_CODE_INTERNAL_ERROR 12000012: An internal system error occurs. The processing function is not found. </li> <li>OH_HUKS_ERR_CODE_INSUFFICIENT_MEMORY 12000014: Insufficient memory. </li> <li>OH_HUKS_ERR_CODE_INVALID_ARGUMENT 12000018: Invalid **resourceId** or **paramSet**. </li> <li>OH_HUKS_ERR_CODE_EXTERNAL_MODULE 12000020: Provider execution fails. </li> <li>OH_HUKS_ERR_CODE_BUSY 12000024: The provider or UKey is busy. </li> </ul> |
 
 ### OH_Huks_GetProperty()
 
@@ -204,16 +204,16 @@ Obtains the property information of the external key management capability exten
 
 | Parameter | Description |
 | -- | -- |
-| const struct OH_Huks_Blob \*resourceId | Pointer to the resource ID of the specified provider. |
-| const struct OH_Huks_Blob \*propertyId | Pointer to the name of the property function defined by GMT 0016-2023. |
-| [const OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*paramSetIn | Pointer to the input operation parameters. |
-| [OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*\*paramSetOut | Double pointer to the output parameters, which must contain the **<br>OH_HUKS_EXT_CRYPTO_TAG_EXTRA_DATA** parameter. |
+| const struct OH_Huks_Blob \*resourceId | [in] Pointer to the resource ID of the specified provider. The value cannot be null. |
+| const struct OH_Huks_Blob \*propertyId | [in] Pointer to the name of the property function defined by GMT 0016-2023. The value cannot be null. |
+| [const OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*paramSetIn | [in] Pointer to the input operation parameters. The value cannot be null. |
+| [OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*\*paramSetOut | [out] Double pointer to the output parameters, which must contain the **OH_HUKS_EXT_CRYPTO_TAG_EXTRA_DATA** parameter. The value cannot be null. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| struct OH_Huks_Result | Possible error codes (**errorCode**): <br>OH_HUKS_SUCCESS 0: Operation successful. <br>OH_HUKS_ERR_CODE_NOT_SUPPORTED_API 801: Unsupported API. <br>OH_HUKS_ERR_CODE_COMMUNICATION_FAIL 12000005: IPC communication failed. <br>OH_HUKS_ERR_CODE_CRYPTO_FAIL 12000006: Driver error. <br>OH_HUKS_ERR_CODE_ITEM_NOT_EXIST 12000011: The specified handle in the cache is not found. <br>OH_HUKS_ERR_CODE_INTERNAL_ERROR 12000012: An internal system error occurs. The processing function is not found. <br>OH_HUKS_ERR_CODE_INSUFFICIENT_MEMORY 12000014: Insufficient memory. <br>OH_HUKS_ERR_CODE_INVALID_ARGUMENT 12000018: The **resourceId**, **propertyId**, **paramSetIn**, or ** paramSetOut** parameter is invalid. <br>OH_HUKS_ERR_CODE_EXTERNAL_ERROR 12000020: The provider or Ukey internal execution fails. <br>OH_HUKS_ERR_CODE_PIN_LOCKED 12000021: The PIN is locked. <br>OH_HUKS_ERR_CODE_PIN_NO_AUTH 12000023: PIN authentication fails. <br>OH_HUKS_ERR_CODE_BUSY 12000024: The resources in the provider or Ukey are being used. |
+| struct OH_Huks_Result | Possible error codes (**errorCode**): <ul> <li>OH_HUKS_SUCCESS 0: Operation successful. </li> <li>OH_HUKS_ERR_CODE_NOT_SUPPORTED_API 801: The API is not supported. </li> <li>OH_HUKS_ERR_CODE_COMMUNICATION_FAIL 12000005: IPC communication failed. </li> <li>OH_HUKS_ERR_CODE_CRYPTO_FAIL 12000006: Driver error. </li> <li>OH_HUKS_ERR_CODE_ITEM_NOT_EXIST 12000011: The specified handle in the cache is not found. </li> <li>OH_HUKS_ERR_CODE_INTERNAL_ERROR 12000012: An internal system error occurs. The processing function is not found. </li> <li>OH_HUKS_ERR_CODE_INSUFFICIENT_MEMORY 12000014: Insufficient memory. </li> <li>OH_HUKS_ERR_CODE_INVALID_ARGUMENT 12000018: The **resourceId**, **propertyId**, **paramSetIn**, or **paramSetOut** parameter is invalid. </li> <li>OH_HUKS_ERR_CODE_EXTERNAL_MODULE 12000020: The provider or Ukey internal execution failed. </li> <li>OH_HUKS_ERR_CODE_PIN_LOCKED 12000021: The PIN is locked. </li> <li>OH_HUKS_ERR_CODE_PIN_NO_AUTH 12000023: The PIN authentication failed. </li> <li>OH_HUKS_ERR_CODE_BUSY 12000024: The resources in the provider or Ukey are being used. </li> </ul> |
 
 ### OH_Huks_InitExternalCryptoParamSet()
 
@@ -235,13 +235,13 @@ Initializes a parameter set.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*\*paramSet | Double pointer to the parameter set to initialize. |
+| [OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*\*paramSet | [out] Double pointer to the parameter set to initialize. The value cannot be null. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| struct OH_Huks_Result | Possible error codes (**errorCode**): <br>OH_HUKS_SUCCESS 0: Operation successful. <br>OH_HUKS_ERR_CODE_INSUFFICIENT_MEMORY 12000014: Insufficient memory. <br>OH_HUKS_ERR_CODE_INVALID_ARGUMENT 12000018: Invalid **paramSet**. |
+| struct OH_Huks_Result | Possible error codes (**errorCode**): <ul> <li>OH_HUKS_SUCCESS 0: Operation successful. </li> <li>OH_HUKS_ERR_CODE_INSUFFICIENT_MEMORY 12000014: Insufficient memory. </li> <li>OH_HUKS_ERR_CODE_INVALID_ARGUMENT 12000018: Invalid **paramSet**. </li> </ul> |
 
 ### OH_Huks_AddExternalCryptoParams()
 
@@ -263,15 +263,15 @@ Adds parameters to a parameter set.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*paramSet | Pointer to the parameter set to which parameters are to be added. |
-| [const OH_Huks_ExternalCryptoParam](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparam.md) \*params | Pointer to the parameter array to be added. |
-| uint32_t paramCnt | Number of parameters to be added. |
+| [OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*paramSet | [in,out] Pointer to the parameter set to which parameters are to be added. The value cannot be null. |
+| [const OH_Huks_ExternalCryptoParam](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparam.md) \*params | [in] Pointer to the parameter array to be added. The value cannot be null. |
+| uint32_t paramCnt | [in] Number of parameters to be added. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| struct OH_Huks_Result | Possible error codes (**errorCode**): <br>OH_HUKS_SUCCESS 0: Operation successful. <br>OH_HUKS_ERR_CODE_INVALID_ARGUMENT 12000018: **params** is **NULL** or **paramSet** is invalid. |
+| struct OH_Huks_Result | Possible error codes (**errorCode**): <ul> <li>OH_HUKS_SUCCESS 0: Operation successful. </li> <li>OH_HUKS_ERR_CODE_INVALID_ARGUMENT 12000018: **params** is **NULL** or **paramSet** is invalid. </li> </ul> |
 
 ### OH_Huks_BuildExternalCryptoParamSet()
 
@@ -293,13 +293,13 @@ Builds a parameter set.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*\*paramSet | Double pointer to the parameter set to build. |
+| [OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*\*paramSet | [in,out] Double pointer to the parameter set to build. The value cannot be null. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| struct OH_Huks_Result | Possible error codes (**errorCode**): <br>OH_HUKS_SUCCESS 0: Operation successful. <br>OH_HUKS_ERR_CODE_INVALID_ARGUMENT 12000018: Invalid **paramSet**. <br>OH_HUKS_ERR_CODE_INSUFFICIENT_MEMORY 12000014: Insufficient memory. |
+| struct OH_Huks_Result | Possible error codes (**errorCode**): <ul> <li>OH_HUKS_SUCCESS 0: Operation successful. </li> <li>OH_HUKS_ERR_CODE_INVALID_ARGUMENT 12000018: Invalid **paramSet**. </li> <li>OH_HUKS_ERR_CODE_INSUFFICIENT_MEMORY 12000014: Insufficient memory. </li> </ul> |
 
 ### OH_Huks_FreeExternalCryptoParamSet()
 
@@ -321,7 +321,7 @@ Destroys a parameter set and releases related memory.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*\*paramSet | Double pointer to the parameter set to destroy. |
+| [OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*\*paramSet | [in,out] Double pointer to the parameter set to destroy. If this parameter is null, no operation is performed. |
 
 ### OH_Huks_GetExternalCryptoParam()
 
@@ -343,14 +343,14 @@ Obtains a specified parameter from a parameter set.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*paramSet | Pointer to the target parameter set. |
-| const uint32_t tag | Tag value of the parameter to obtain. |
-| [OH_Huks_ExternalCryptoParam](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparam.md) \*\*param | Double pointer used to return the obtained parameter. |
+| [OH_Huks_ExternalCryptoParamSet](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparamset.md) \*paramSet | [in] Pointer to the target parameter set. The value cannot be null. |
+| const uint32_t tag | [in] Tag of the parameter to obtain. |
+| [OH_Huks_ExternalCryptoParam](capi-huksexternalcryptotypeapi-oh-huks-externalcryptoparam.md) \*\*param | [out] Double pointer to the obtained parameter. The value cannot be null. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| struct OH_Huks_Result | Possible error codes (**errorCode**): <br>OH_HUKS_SUCCESS 0: Operation successful. <br>OH_HUKS_ERR_CODE_INVALID_ARGUMENT 12000018: The **paramSet** or **param** is invalid, or the parameter does not exist in the set. |
+| struct OH_Huks_Result | Possible error codes (**errorCode**): <ul> <li>OH_HUKS_SUCCESS 0: Operation successful. </li> <li>OH_HUKS_ERR_CODE_INVALID_ARGUMENT 12000018: The **paramSet** or **param** is invalid, or the parameter does not exist in the set. </li> </ul> |
 
 

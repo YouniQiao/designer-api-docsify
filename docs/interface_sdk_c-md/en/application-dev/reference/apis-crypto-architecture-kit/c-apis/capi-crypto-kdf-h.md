@@ -2,7 +2,7 @@
 
 ## Overview
 
-Defines the key derivation interfaces.
+Defines key derivation function (KDF) APIs.
 
 **File to Include**: <CryptoArchitectureKit/crypto_kdf.h>
 
@@ -20,14 +20,14 @@ Defines the key derivation interfaces.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [OH_CryptoKdf](capi-cryptokdfapi-oh-cryptokdf.md) | OH_CryptoKdf | KDF structure, representing a KDF context. |
-| [OH_CryptoKdfParams](capi-cryptokdfapi-oh-cryptokdfparams.md) | OH_CryptoKdfParams | KDF parameters structure, representing KDF parameters. |
+| [OH_CryptoKdf](capi-cryptokdfapi-oh-cryptokdf.md) | OH_CryptoKdf | Defines a KDF struct, which indicates the KDF context. |
+| [OH_CryptoKdfParams](capi-cryptokdfapi-oh-cryptokdfparams.md) | OH_CryptoKdfParams | Defines a KDF parameter struct, which indicates the KDF parameters. |
 
 ### Enums
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [CryptoKdf_ParamType](#cryptokdf_paramtype) | CryptoKdf_ParamType | Defines KDF parameter types. |
+| [CryptoKdf_ParamType](#cryptokdf_paramtype) | CryptoKdf_ParamType | Enumerates KDF parameter types. |
 
 ### Functions
 
@@ -50,7 +50,7 @@ enum CryptoKdf_ParamType
 
 **Description**
 
-Defines KDF parameter types.
+Enumerates KDF parameter types.
 
 <!--Device-enum CryptoKdf_ParamType--><!--Device-enum CryptoKdf_ParamType-End-->
 
@@ -60,14 +60,14 @@ Defines KDF parameter types.
 
 | Enum item | Description |
 | -- | -- |
-| CRYPTO_KDF_KEY_DATABLOB = 0 | Key or password for KDF.<br>**Since**: 20<br><!--Device-CRYPTO_KDF_KEY_DATABLOB = 0--><!--Device-CRYPTO_KDF_KEY_DATABLOB = 0-End--> |
-| CRYPTO_KDF_SALT_DATABLOB = 1 | Salt value for KDF.<br>**Since**: 20<br><!--Device-CRYPTO_KDF_SALT_DATABLOB = 1--><!--Device-CRYPTO_KDF_SALT_DATABLOB = 1-End--> |
-| CRYPTO_KDF_INFO_DATABLOB = 2 | Info for KDF.<br>**Since**: 20<br><!--Device-CRYPTO_KDF_INFO_DATABLOB = 2--><!--Device-CRYPTO_KDF_INFO_DATABLOB = 2-End--> |
-| CRYPTO_KDF_ITER_COUNT_INT = 3 | Iteration count for PBKDF2.<br>**Since**: 20<br><!--Device-CRYPTO_KDF_ITER_COUNT_INT = 3--><!--Device-CRYPTO_KDF_ITER_COUNT_INT = 3-End--> |
-| CRYPTO_KDF_SCRYPT_N_UINT64 = 4 | n parameter for SCRYPT KDF.<br>**Since**: 20<br><!--Device-CRYPTO_KDF_SCRYPT_N_UINT64 = 4--><!--Device-CRYPTO_KDF_SCRYPT_N_UINT64 = 4-End--> |
-| CRYPTO_KDF_SCRYPT_R_UINT64 = 5 | r parameter for SCRYPT KDF.<br>**Since**: 20<br><!--Device-CRYPTO_KDF_SCRYPT_R_UINT64 = 5--><!--Device-CRYPTO_KDF_SCRYPT_R_UINT64 = 5-End--> |
-| CRYPTO_KDF_SCRYPT_P_UINT64 = 6 | p parameter for SCRYPT KDF.<br>**Since**: 20<br><!--Device-CRYPTO_KDF_SCRYPT_P_UINT64 = 6--><!--Device-CRYPTO_KDF_SCRYPT_P_UINT64 = 6-End--> |
-| CRYPTO_KDF_SCRYPT_MAX_MEM_UINT64 = 7 | Maximum memory parameter for SCRYPT KDF.<br>**Since**: 20<br><!--Device-CRYPTO_KDF_SCRYPT_MAX_MEM_UINT64 = 7--><!--Device-CRYPTO_KDF_SCRYPT_MAX_MEM_UINT64 = 7-End--> |
+| CRYPTO_KDF_KEY_DATABLOB = 0 | Key or password of the KDF.<br>**Since**: 20<br><!--Device-CRYPTO_KDF_KEY_DATABLOB = 0--><!--Device-CRYPTO_KDF_KEY_DATABLOB = 0-End--> |
+| CRYPTO_KDF_SALT_DATABLOB = 1 | Salt value of the KDF.<br>**Since**: 20<br><!--Device-CRYPTO_KDF_SALT_DATABLOB = 1--><!--Device-CRYPTO_KDF_SALT_DATABLOB = 1-End--> |
+| CRYPTO_KDF_INFO_DATABLOB = 2 | Information of the KDF.<br>**Since**: 20<br><!--Device-CRYPTO_KDF_INFO_DATABLOB = 2--><!--Device-CRYPTO_KDF_INFO_DATABLOB = 2-End--> |
+| CRYPTO_KDF_ITER_COUNT_INT = 3 | Iteration count of PBKDF2.<br>**Since**: 20<br><!--Device-CRYPTO_KDF_ITER_COUNT_INT = 3--><!--Device-CRYPTO_KDF_ITER_COUNT_INT = 3-End--> |
+| CRYPTO_KDF_SCRYPT_N_UINT64 = 4 | Parameter **n** of the SCRYPT KDF.<br>**Since**: 20<br><!--Device-CRYPTO_KDF_SCRYPT_N_UINT64 = 4--><!--Device-CRYPTO_KDF_SCRYPT_N_UINT64 = 4-End--> |
+| CRYPTO_KDF_SCRYPT_R_UINT64 = 5 | Parameter **r** of the SCRYPT KDF.<br>**Since**: 20<br><!--Device-CRYPTO_KDF_SCRYPT_R_UINT64 = 5--><!--Device-CRYPTO_KDF_SCRYPT_R_UINT64 = 5-End--> |
+| CRYPTO_KDF_SCRYPT_P_UINT64 = 6 | Parameter **p** of the SCRYPT KDF.<br>**Since**: 20<br><!--Device-CRYPTO_KDF_SCRYPT_P_UINT64 = 6--><!--Device-CRYPTO_KDF_SCRYPT_P_UINT64 = 6-End--> |
+| CRYPTO_KDF_SCRYPT_MAX_MEM_UINT64 = 7 | Maximum memory parameter of the SCRYPT KDF.<br>**Since**: 20<br><!--Device-CRYPTO_KDF_SCRYPT_MAX_MEM_UINT64 = 7--><!--Device-CRYPTO_KDF_SCRYPT_MAX_MEM_UINT64 = 7-End--> |
 
 
 ## Function description
@@ -94,8 +94,8 @@ Creates KDF parameters.
 
 | Parameter | Description |
 | -- | -- |
-| const char \*algoName | [in] KDF parameter algorithm name. Cannot be NULL. Values: - "HKDF", "PBKDF2", "SCRYPT" supported since API version 20. - "X963KDF" supported since API version 22. |
-| [OH_CryptoKdfParams](capi-cryptokdfapi-oh-cryptokdfparams.md) \*\*params | [out] Pointer to the KDF parameters pointer. params cannot be NULL, *params must be NULL. |
+| const char \*algoName | [in] The KDF algorithm name. Cannot be NULL. Values: - "HKDF", "PBKDF2", "SCRYPT" supported since API version 20. - "X963KDF" supported since API version 22. |
+| [OH_CryptoKdfParams](capi-cryptokdfapi-oh-cryptokdfparams.md) \*\*params | [out] A pointer to the KDF parameter. params cannot be NULL, *params must be NULL. |
 
 **Returns**:
 
@@ -105,7 +105,7 @@ Creates KDF parameters.
 
 **Reference**:
 
-[OH_CryptoKdfParams_SetParam](capi-crypto-kdf-h.md#oh_cryptokdfparams_setparam) Sets KDF parameters
+[OH_CryptoKdfParams_SetParam](capi-crypto-kdf-h.md#oh_cryptokdfparams_setparam)
 
 
 ### OH_CryptoKdfParams_SetParam()
@@ -130,7 +130,7 @@ Sets KDF parameters.
 | -- | -- |
 | [OH_CryptoKdfParams](capi-cryptokdfapi-oh-cryptokdfparams.md) \*params | [in] KDF parameters. Cannot be NULL. |
 | [CryptoKdf_ParamType](capi-crypto-kdf-h.md#cryptokdf_paramtype) type | [in] KDF parameter type. |
-| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*value | [in] KDF parameter value. This function performs a deep copy of the data in value. The caller can release value immediately after the function returns. Cannot be NULL. |
+| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*value | [in] KDF parameter value. This API performs a deep copy of the data in **value**. The caller can immediately release **value** after the API returns a result. Cannot be NULL. |
 
 **Returns**:
 
@@ -193,7 +193,7 @@ Creates a KDF context based on the given algorithm name.
 
 **Reference**:
 
-[OH_CryptoKdf_Derive](capi-crypto-kdf-h.md#oh_cryptokdf_derive) Derives a key
+[OH_CryptoKdf_Derive](capi-crypto-kdf-h.md#oh_cryptokdf_derive)
 
 
 ### OH_CryptoKdf_Derive()
@@ -221,7 +221,7 @@ Derives a key.
 | [OH_CryptoKdf](capi-cryptokdfapi-oh-cryptokdf.md) \*ctx | [in] KDF context. Cannot be NULL. |
 | [const OH_CryptoKdfParams](capi-cryptokdfapi-oh-cryptokdfparams.md) \*params | [in] KDF parameters. Cannot be NULL. |
 | int keyLen | [in] Byte length of the derived key. |
-| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*key | [out] Pointer to the Crypto_DataBlob structure for storing the derived key. Cannot be NULL. Initialize key to {0} before calling. Do not pre-allocate key->data. |
+| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*key | [out] A pointer to the **Crypto_DataBlob** struct used to store the derived key. The value cannot be NULL. Before calling this method, initialize the structure pointed to by **key** to {0}. Do not pre-allocate key->data. |
 
 **Returns**:
 

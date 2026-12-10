@@ -18,6 +18,10 @@ export declare function AddFormMenuItem(
 
 **起始版本：** 12
 
+**废弃版本：** 26.1.0
+
+**替代接口：** [openFormManager](../../apis-form-kit/arkts-apis/arkts-form-formprovider-openformmanager-f.md)
+
 **装饰器类型：** @Builder
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。

@@ -12,7 +12,7 @@ import { shortcutManager } from '@kit.AbilityKit';
 function getAllDesktopShortcutInfo(userId: number): Promise<Array<ShortcutInfo>>
 ```
 
-Obtains the information about all shortcuts of the given user.
+Obtains the information about all shortcuts of the given user. To query information for other local accounts, the permission ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS must also be granted.
 
 **Since:** 12
 

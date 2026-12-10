@@ -497,7 +497,7 @@ Opens a serial port device. This API uses a promise to return the result. This A
 | [35700002](../errorcode-busmanager-serial.md#35700002-parameter-error) | Invalid parameter. |
 | [35700003](../errorcode-busmanager-serial.md#35700003-virtual-serial-port-disconnected) | Virtual serial port disconnected. |
 | [35700004](../errorcode-busmanager-serial.md#35700004-port-in-use) | Port already in use. |
-| [35700007](../errorcode-busmanager-serial.md#35700007-user-authorization-rejected) | User authorization required. |
+| [35700007](../errorcode-busmanager-serial.md#35700007-user-authorization-required) | User authorization required. |
 
 **Examples**
 

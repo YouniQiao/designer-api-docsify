@@ -16,6 +16,10 @@ function getJsonProfile(profileType: ProfileType, bundleName: string, moduleName
 
 获取调用方自己的配置文件时不需要权限。
 
+> **说明：** 
+> 
+> 跨用户查询时还需要 ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS。
+
 **起始版本：** 11
 
 **需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED or ohos.permission.GET_BUNDLE_INFO

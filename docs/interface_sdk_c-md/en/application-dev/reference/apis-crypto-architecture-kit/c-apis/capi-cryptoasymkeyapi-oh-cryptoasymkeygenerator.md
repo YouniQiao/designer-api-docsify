@@ -6,7 +6,7 @@ typedef struct OH_CryptoAsymKeyGenerator OH_CryptoAsymKeyGenerator
 
 ## Overview
 
-Asymmetric key generator structure, representing an asymmetric key generator.
+Defines a struct for an asymmetric key generator.
 
 <!--Device-typedef struct OH_CryptoAsymKeyGenerator OH_CryptoAsymKeyGenerator--><!--Device-typedef struct OH_CryptoAsymKeyGenerator OH_CryptoAsymKeyGenerator-End-->
 

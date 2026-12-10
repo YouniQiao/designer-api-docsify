@@ -59,8 +59,8 @@ backToCallerAppWithResult(abilityResult: AbilityResult, requestCode: string): Pr
 | [16000009](../errorcode-ability.md#16000009-wukong模式不允许启动停止ability) | An ability cannot be started or stopped in Wukong mode. |
 | [16000011](../errorcode-ability.md#16000011-上下文对象不存在) | The context does not exist. |
 | [16000050](../errorcode-ability.md#16000050-内部错误) | Internal error. Possible causes: 1.Connect to system service failed; 2.System service failed to communicate with dependency module. |
-| [16000074](../errorcode-ability.md#16000074-返回结果时requestcode对应的调用方不存在) | The caller does not exist. |
-| [16000075](../errorcode-ability.md#16000075-不支持返回结果时拉起调用方) | BackToCaller is not supported. |
+| [16000074](../errorcode-ability.md#16000074-返回结果时requestcode对应的调用方不存在) | The caller application does not exist. |
+| [16000075](../errorcode-ability.md#16000075-不支持返回结果时拉起调用方) | Current application does not support back to caller application. |
 
 ## connectAppServiceExtensionAbility
 
@@ -4211,8 +4211,8 @@ backToCallerAbilityWithResult(abilityResult: AbilityResult, requestCode: string)
 | [16000009](../errorcode-ability.md#16000009-wukong模式不允许启动停止ability) | An ability cannot be started or stopped in Wukong mode. |
 | [16000011](../errorcode-ability.md#16000011-上下文对象不存在) | The context does not exist. |
 | [16000050](../errorcode-ability.md#16000050-内部错误) | Internal error. |
-| [16000074](../errorcode-ability.md#16000074-返回结果时requestcode对应的调用方不存在) | The caller does not exist. |
-| [16000075](../errorcode-ability.md#16000075-不支持返回结果时拉起调用方) | BackToCaller is not supported. |
+| [16000074](../errorcode-ability.md#16000074-返回结果时requestcode对应的调用方不存在) | The caller application does not exist. |
+| [16000075](../errorcode-ability.md#16000075-不支持返回结果时拉起调用方) | Current application does not support back to caller application. |
 
 ## abilityInfo
 
