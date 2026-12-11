@@ -50,7 +50,7 @@ function verifyAuthToken(authToken: Uint8Array, allowableDuration: number): Prom
 | [12500008](../errorcode-useriam.md#12500008-参数校验失败) | The parameter is out of range. |
 | [12500015](../errorcode-useriam.md#12500015-authtoken完整性校验失败) | AuthToken integrity check failed. |
 | [12500016](../errorcode-useriam.md#12500016-authtoken过期) | AuthToken has expired. |
-| 12500019 | The credential bound to the token is deleted. |
+| [12500019](../errorcode-useriam.md#12500019-令牌绑定的凭据已删除) | The credential bound to the token is deleted. |
 
 <!--Del-->
 **示例**

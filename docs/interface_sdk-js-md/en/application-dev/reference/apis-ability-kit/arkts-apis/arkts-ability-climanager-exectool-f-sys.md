@@ -50,5 +50,5 @@ Execute a CLI command
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [35600030](../errorcode-ability.md#35600030-cli-tool-does-not-exist) | No tool with the specified name exists. |
-| [35600031](../errorcode-ability.md#35600031-maximum-number-of-concurrent-tools-reached) | Maximum number of processes has been reached. |
+| [35600031](../errorcode-ability.md#35600031-maximum-number-of-concurrent-tools-reached) | The maximum number of concurrent tool processes has been reached. |
 | [35600050](../errorcode-ability.md#35600050-occasional-error) | System Error. 1. Connect to system service failed;         2. The system service failed to communicate with the dependent module. |

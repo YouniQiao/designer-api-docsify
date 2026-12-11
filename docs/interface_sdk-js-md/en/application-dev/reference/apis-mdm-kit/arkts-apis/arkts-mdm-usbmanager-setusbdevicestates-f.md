@@ -40,4 +40,4 @@ Sets the state of USB devices.
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-permission-denied) | The administrator application does not have permission to manage the device. |
 | [9200012](../errorcode-enterpriseDeviceManager.md#9200012-parameter-verification-failed) | Parameter verification failed. |
 | [9200016](../errorcode-enterpriseDeviceManager.md#9200016-service-timeout) | Service timeout. |
-| 9201059 | Failed to set the state because dynamic USB control is not enabled. |
+| [9201059](../errorcode-enterpriseDeviceManager.md#9201059-dynamic-usb-control-not-enabled) | Failed to set the state because dynamic USB control is not enabled. |

@@ -26,6 +26,7 @@ import { netFirewall } from '@kit.NetworkKit';
 | [getNetFirewallRules](arkts-network-netfirewall-getnetfirewallrules-f.md#getnetfirewallrules-1) | Obtains firewall rules by user ID. You need to specify the pagination query parameter when calling this API. Currently, firewall rules can be sorted by name. This API uses a promise to return the result. |
 | [removeNetFirewallRule](arkts-network-netfirewall-removenetfirewallrule-f.md#removenetfirewallrule-1) | Deletes a specified firewall rule of a system user ID. This API uses a promise to return the result. |
 | [setNetFirewallPolicy](arkts-network-netfirewall-setnetfirewallpolicy-f.md#setnetfirewallpolicy-1) | Sets the firewall policy for a system user ID, including the firewall switch status and default inbound or outbound behavior (allow or deny). Different firewall policies can be configured for different system user IDs. This API uses a promise to return the result. |
+| [setNetworkWaterMark](arkts-network-netfirewall-setnetworkwatermark-f.md#setnetworkwatermark-1) | Sets the network watermark for tcp communication. |
 | [updateNetFirewallRule](arkts-network-netfirewall-updatenetfirewallrule-f.md#updatenetfirewallrule-1) | Updates a firewall rule. This API uses a promise to return the result. |
 
 <!--Del-->

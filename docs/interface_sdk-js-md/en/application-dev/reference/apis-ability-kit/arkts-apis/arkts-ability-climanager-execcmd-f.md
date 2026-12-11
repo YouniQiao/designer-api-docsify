@@ -33,8 +33,8 @@ If an event callback is provided in the options, the system automatically subscr
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| cmd | string | Yes | The command to execute. |
-| execCmdOptions | [ExecCmdOptions](arkts-ability-climanager-execcmdoptions-i.md) | No | The options of this action. |
+| cmd | string | Yes | Shell command to execute. <br>Value constraint: When execCmdOptions.isShellCommand is set to true, the length of the cmd parameter of execCmd is not limited. When isShellCommand is set to false, the maximum length of the cmd parameter is 8192 bytes. |
+| execCmdOptions | [ExecCmdOptions](arkts-ability-climanager-execcmdoptions-i.md) | No | Optional parameter of the command. <br>Default value: For details, see the attributes of [ExecCmdOptions](arkts-ability-climanager-execcmdoptions-i.md). |
 
 **Return value:**
 
@@ -48,5 +48,5 @@ If an event callback is provided in the options, the system automatically subscr
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: Failed to call the API due to limited device capabilities.<br>**Applicable version:** 26.0.1 and later |
-| [35600031](../errorcode-ability.md#35600031-maximum-number-of-concurrent-tools-reached) | Maximum number of processes has been reached. |
+| [35600031](../errorcode-ability.md#35600031-maximum-number-of-concurrent-tools-reached) | The maximum number of concurrent tool processes has been reached. |
 | [35600050](../errorcode-ability.md#35600050-occasional-error) | System Error. 1. Failed to connect to the system service;         2. The system service failed to communicate with the dependent module. |

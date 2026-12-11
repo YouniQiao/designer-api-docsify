@@ -18,15 +18,18 @@ Defines the data structures for the C APIs of the global HTTP interceptor module
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
+| [OH_Http_PerformanceTimingInfo](capi-netstack-oh-http-performancetiminginfo.md) | OH_Http_PerformanceTimingInfo | Defines the performance time of each HTTP response phase, in milliseconds. You can use the [OH_Http_GetResponsePerformanceTimingInfo](capi-http-interceptor-h.md#oh_http_getresponseperformancetiminginfo) interface to obtain the value from the interceptor processing function callback. <br>Value range: The type of all member variables is double. The time unit is ms. The value range is a real number greater than or equal to 0. The actual value depends on the request duration.<br>* |
 | [OH_Http_Interceptor_Headers](capi-netstack-oh-http-interceptor-headers.md) | OH_Http_Interceptor_Headers | Defines a struct for the request/response header information of the interceptor. |
 | [OH_Http_Interceptor_Request](capi-netstack-oh-http-interceptor-request.md) | OH_Http_Interceptor_Request | Defines a struct for the HTTP request data packet of the interceptor. |
 | [OH_Http_Interceptor_Response](capi-netstack-oh-http-interceptor-response.md) | OH_Http_Interceptor_Response | Defines a struct for the HTTP response data packet of the interceptor. |
+| [OH_Http_ConnectionExtraInfo](capi-netstack-oh-http-connectionextrainfo.md) | OH_Http_ConnectionExtraInfo | Defines the extra connection information of an HTTP response, same fields as the connectionExtraInfo of @ohos.net.http HttpResponse. |
 | [OH_Http_Interceptor](capi-netstack-oh-http-interceptor.md) | OH_Http_Interceptor | Defines a struct for the configuration information of the global HTTP interceptor. |
 
 ### Enums
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
+| [OH_Http_TlsVersion](#oh_http_tlsversion) | OH_Http_TlsVersion | Defines the TLS version of the connection. |
 | [OH_Interceptor_Stage](#oh_interceptor_stage) | OH_Interceptor_Stage | Defines an enum for the interceptor stages. |
 | [OH_Interceptor_Type](#oh_interceptor_type) | OH_Interceptor_Type | Defines an enum for the interceptor types. |
 | [OH_Interceptor_Result](#oh_interceptor_result) | OH_Interceptor_Result | Defines an enum for the interceptor results. |
@@ -38,6 +41,30 @@ Defines the data structures for the C APIs of the global HTTP interceptor module
 | [typedef OH_Interceptor_Result (\*OH_Http_InterceptorHandler)(OH_Http_Interceptor_Request \*request, OH_Http_Interceptor_Response \*response, int32_t \*isModified)](#oh_http_interceptorhandler) | OH_Http_InterceptorHandler | Defines the HTTP interceptor handler function. |
 
 ## Enum type description
+
+### OH_Http_TlsVersion
+
+```c
+enum OH_Http_TlsVersion
+```
+
+**Description**
+
+Defines the TLS version of the connection.
+
+<!--Device-enum OH_Http_TlsVersion--><!--Device-enum OH_Http_TlsVersion-End-->
+
+**System capability**: SystemCapability.Communication.NetStack
+
+**Since**: 26.1.0
+
+| Enum item | Description |
+| -- | -- |
+| OH_HTTP_TLS_VERSION_DEFAULT = 0 | Unknown TLS version: indicates that the TLS version has not been negotiated or cannot be determined. The default value is used. The TLS version of the plaintext HTTP connection is 0 by default.<br>**Since**: 26.1.0<br><!--Device-OH_HTTP_TLS_VERSION_DEFAULT = 0--><!--Device-OH_HTTP_TLS_VERSION_DEFAULT = 0-End--> |
+| OH_HTTP_TLS_VERSION_1_0 = 4 | TLS 1.0.<br>**Since**: 26.1.0<br><!--Device-OH_HTTP_TLS_VERSION_1_0 = 4--><!--Device-OH_HTTP_TLS_VERSION_1_0 = 4-End--> |
+| OH_HTTP_TLS_VERSION_1_1 = 5 | TLS 1.1.<br>**Since**: 26.1.0<br><!--Device-OH_HTTP_TLS_VERSION_1_1 = 5--><!--Device-OH_HTTP_TLS_VERSION_1_1 = 5-End--> |
+| OH_HTTP_TLS_VERSION_1_2 = 6 | TLS 1.2.<br>**Since**: 26.1.0<br><!--Device-OH_HTTP_TLS_VERSION_1_2 = 6--><!--Device-OH_HTTP_TLS_VERSION_1_2 = 6-End--> |
+| OH_HTTP_TLS_VERSION_1_3 = 7 | TLS 1.3.<br>**Since**: 26.1.0<br><!--Device-OH_HTTP_TLS_VERSION_1_3 = 7--><!--Device-OH_HTTP_TLS_VERSION_1_3 = 7-End--> |
 
 ### OH_Interceptor_Stage
 

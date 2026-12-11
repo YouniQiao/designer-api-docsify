@@ -1,4 +1,4 @@
-# InterfaceConfiguration (System API)
+# InterfaceConfiguration
 
 ```TypeScript
 export interface InterfaceConfiguration
@@ -6,13 +6,11 @@ export interface InterfaceConfiguration
 
 Defines the network configuration for the Ethernet connection.
 
-**Since:** 9
+**Since:** 26.1.0
 
 <!--Device-ethernet-export interface InterfaceConfiguration--><!--Device-ethernet-export interface InterfaceConfiguration-End-->
 
 **System capability:** SystemCapability.Communication.NetManager.Ethernet
-
-**System API:** This is a system API.
 
 ## Modules to Import
 
@@ -26,17 +24,15 @@ import { ethernet } from '@kit.NetworkKit';
 dnsServers: string
 ```
 
-DNS server addresses of the Ethernet connection. The value must be an IPv4 address, which is a 32-bit number displayed in dotted decimal notation and each 8-bit field ranges from 0 to 255. This parameter does not need to be configured in DHCP mode. Multiple addresses are separated by commas (,).
+DNS server addresses. Multiple addresses are separated by commas (,).
 
 **Type:** string
 
-**Since:** 9
+**Since:** 26.1.0
 
 <!--Device-InterfaceConfiguration-dnsServers: string--><!--Device-InterfaceConfiguration-dnsServers: string-End-->
 
 **System capability:** SystemCapability.Communication.NetManager.Ethernet
-
-**System API:** This is a system API.
 
 ## gateway
 
@@ -44,17 +40,15 @@ DNS server addresses of the Ethernet connection. The value must be an IPv4 addre
 gateway: string
 ```
 
-Gateway of the Ethernet connection. The value must be an IPv4 address, which is a 32-bit number displayed in dotted decimal notation and each 8-bit field ranges from 0 to 255. This parameter does not need to be configured in DHCP mode.
+Gateway. Multiple addresses are separated by commas (,).
 
 **Type:** string
 
-**Since:** 9
+**Since:** 26.1.0
 
 <!--Device-InterfaceConfiguration-gateway: string--><!--Device-InterfaceConfiguration-gateway: string-End-->
 
 **System capability:** SystemCapability.Communication.NetManager.Ethernet
-
-**System API:** This is a system API.
 
 ## httpProxy
 
@@ -62,17 +56,15 @@ Gateway of the Ethernet connection. The value must be an IPv4 address, which is 
 httpProxy?: HttpProxy
 ```
 
-HTTP proxy of the Ethernet connection. By default, no proxy is configured.
+HTTP proxy of the Ethernet connection. This field is not returned when no proxy is configured.
 
 **Type:** [HttpProxy](arkts-network-ethernet-httpproxy-t.md)
 
-**Since:** 10
+**Since:** 26.1.0
 
 <!--Device-InterfaceConfiguration-httpProxy?: HttpProxy--><!--Device-InterfaceConfiguration-httpProxy?: HttpProxy-End-->
 
 **System capability:** SystemCapability.Communication.NetManager.Ethernet
-
-**System API:** This is a system API.
 
 ## ipAddr
 
@@ -80,17 +72,15 @@ HTTP proxy of the Ethernet connection. By default, no proxy is configured.
 ipAddr: string
 ```
 
-Static IP address of the Ethernet connection. The value must be an IPv4 address, which is a 32-bit number displayed in dotted decimal notation and each 8-bit field ranges from 0 to 255. This parameter does not need to be configured in Dynamic Host Configuration Protocol (DHCP) mode.
+Static IP address. Multiple addresses are separated by commas (,).
 
 **Type:** string
 
-**Since:** 9
+**Since:** 26.1.0
 
 <!--Device-InterfaceConfiguration-ipAddr: string--><!--Device-InterfaceConfiguration-ipAddr: string-End-->
 
 **System capability:** SystemCapability.Communication.NetManager.Ethernet
-
-**System API:** This is a system API.
 
 ## mode
 
@@ -100,15 +90,13 @@ mode: IPSetMode
 
 Configuration mode of the Ethernet connection.
 
-**Type:** [IPSetMode](arkts-network-ethernet-ipsetmode-e-sys.md)
+**Type:** [IPSetMode](arkts-network-ethernet-ipsetmode-e.md)
 
-**Since:** 9
+**Since:** 26.1.0
 
 <!--Device-InterfaceConfiguration-mode: IPSetMode--><!--Device-InterfaceConfiguration-mode: IPSetMode-End-->
 
 **System capability:** SystemCapability.Communication.NetManager.Ethernet
-
-**System API:** This is a system API.
 
 ## netMask
 
@@ -116,17 +104,15 @@ Configuration mode of the Ethernet connection.
 netMask: string
 ```
 
-Subnet mask of the Ethernet connection. The value must be an IPv4 address, which is a 32-bit number displayed in dotted decimal notation and each 8-bit field ranges from 0 to 255. This parameter does not need to be configured in DHCP mode.
+Subnet mask in dotted decimal notation. Multiple addresses are separated by commas (,).
 
 **Type:** string
 
-**Since:** 9
+**Since:** 26.1.0
 
 <!--Device-InterfaceConfiguration-netMask: string--><!--Device-InterfaceConfiguration-netMask: string-End-->
 
 **System capability:** SystemCapability.Communication.NetManager.Ethernet
-
-**System API:** This is a system API.
 
 ## route
 
@@ -134,14 +120,12 @@ Subnet mask of the Ethernet connection. The value must be an IPv4 address, which
 route: string
 ```
 
-Route of the Ethernet connection. The value must be an IPv4 address, which is a 32-bit number displayed in dotted decimal notation and each 8-bit field ranges from 0 to 255. This parameter does not need to be configured in DHCP mode.
+Static route. Multiple addresses are separated by commas (,).
 
 **Type:** string
 
-**Since:** 9
+**Since:** 26.1.0
 
 <!--Device-InterfaceConfiguration-route: string--><!--Device-InterfaceConfiguration-route: string-End-->
 
 **System capability:** SystemCapability.Communication.NetManager.Ethernet
-
-**System API:** This is a system API.

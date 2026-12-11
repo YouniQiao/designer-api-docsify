@@ -12,6 +12,22 @@ Enumerates the default application types.
 
 **System capability:** SystemCapability.BundleManager.BundleFramework.DefaultApp
 
+## ARCHIVE
+
+```TypeScript
+ARCHIVE = 'Archive Viewer'
+```
+
+Default Compressed File Viewer.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-ApplicationType-ARCHIVE = 'Archive Viewer'--><!--Device-ApplicationType-ARCHIVE = 'Archive Viewer'-End-->
+
+**System capability:** SystemCapability.BundleManager.BundleFramework.DefaultApp
+
 ## AUDIO
 
 ```TypeScript
@@ -107,6 +123,22 @@ Default PPT viewer.
 **Since:** 9
 
 <!--Device-ApplicationType-PPT = "PPT Viewer"--><!--Device-ApplicationType-PPT = "PPT Viewer"-End-->
+
+**System capability:** SystemCapability.BundleManager.BundleFramework.DefaultApp
+
+## TEXT
+
+```TypeScript
+TEXT = 'Text Viewer'
+```
+
+Default text viewer.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-ApplicationType-TEXT = 'Text Viewer'--><!--Device-ApplicationType-TEXT = 'Text Viewer'-End-->
 
 **System capability:** SystemCapability.BundleManager.BundleFramework.DefaultApp
 

@@ -1073,7 +1073,11 @@
   <!--Del-->
   - [cleanAllBundleCache(system api)](arkts-ability-bundlemanager-cleanallbundlecache-f-sys.md)<!--DelEnd-->
   <!--Del-->
+  - [cleanAllBundleCacheAndGetSize(system api)](arkts-ability-bundlemanager-cleanallbundlecacheandgetsize-f-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [cleanBundleCacheFiles(system api)](arkts-ability-bundlemanager-cleanbundlecachefiles-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [cleanBundleCacheFilesAndGetSize(system api)](arkts-ability-bundlemanager-cleanbundlecachefilesandgetsize-f-sys.md)<!--DelEnd-->
   - [cleanBundleCacheFilesForSelf](arkts-ability-bundlemanager-cleanbundlecachefilesforself-f.md)
   <!--Del-->
   - [deleteAbc(system api)](arkts-ability-bundlemanager-deleteabc-f-sys.md)<!--DelEnd-->

@@ -40,7 +40,7 @@ import { ToolBarV2ItemState, ToolBarV2SymbolGlyph, ToolBarV2SymbolGlyphOptions, 
 activatedIndex?: number
 ```
 
-定义ToolBarV2激活项的索引，默认值为-1，即无工具栏子项为激活态。取值范围：[-1,4]。仅用于ToolBarV2Item组成的普通工具栏。
+定义ToolBarV2激活项的索引，默认值为-1，即无工具栏子项为激活态。取值范围：[-1,4]。仅用于ToolBarV2Item组成的普通工具栏，对子项为AdvancedToolBarV2Item的高级工具栏无效。
 
 **类型：** number
 

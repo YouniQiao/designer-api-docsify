@@ -12,6 +12,22 @@ export enum ApplicationType
 
 **系统能力：** SystemCapability.BundleManager.BundleFramework.DefaultApp
 
+## ARCHIVE
+
+```TypeScript
+ARCHIVE = 'Archive Viewer'
+```
+
+默认压缩文件查看器。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-ApplicationType-ARCHIVE = 'Archive Viewer'--><!--Device-ApplicationType-ARCHIVE = 'Archive Viewer'-End-->
+
+**系统能力：** SystemCapability.BundleManager.BundleFramework.DefaultApp
+
 ## AUDIO
 
 ```TypeScript
@@ -107,6 +123,22 @@ PPT = "PPT Viewer"
 **起始版本：** 9
 
 <!--Device-ApplicationType-PPT = "PPT Viewer"--><!--Device-ApplicationType-PPT = "PPT Viewer"-End-->
+
+**系统能力：** SystemCapability.BundleManager.BundleFramework.DefaultApp
+
+## TEXT
+
+```TypeScript
+TEXT = 'Text Viewer'
+```
+
+默认文本查看器。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-ApplicationType-TEXT = 'Text Viewer'--><!--Device-ApplicationType-TEXT = 'Text Viewer'-End-->
 
 **系统能力：** SystemCapability.BundleManager.BundleFramework.DefaultApp
 

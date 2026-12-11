@@ -26,6 +26,7 @@ import { netFirewall } from '@kit.NetworkKit';
 | [getNetFirewallRules](arkts-network-netfirewall-getnetfirewallrules-f.md#getnetfirewallrules-1) | 按用户ID获取防火墙规则，需要指定分页查询参数。目前支持根据防火墙规则名排序。使用Promise异步回调。 |
 | [removeNetFirewallRule](arkts-network-netfirewall-removenetfirewallrule-f.md#removenetfirewallrule-1) | 删除系统用户ID的指定防火墙规则。使用Promise异步回调。 |
 | [setNetFirewallPolicy](arkts-network-netfirewall-setnetfirewallpolicy-f.md#setnetfirewallpolicy-1) | 设置系统用户ID的防火墙策略，包含防火墙开关状态，默认的出站/入站行为（允许/阻止）。支持不同的系统用户ID配置不同的防火墙策略。使用Promise异步回调。 |
+| [setNetworkWaterMark](arkts-network-netfirewall-setnetworkwatermark-f.md#setnetworkwatermark-1) | 设置tcp通信的网络水印。 |
 | [updateNetFirewallRule](arkts-network-netfirewall-updatenetfirewallrule-f.md#updatenetfirewallrule-1) | 更新防火墙规则。使用Promise异步回调。 |
 
 <!--Del-->

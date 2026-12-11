@@ -45,9 +45,9 @@ Checks whether an updated version of the specified model is available. This inte
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
-| 37001001 | Internal service error. |
-| 37001002 | Model processing failed. |
-| 37002001 | Model not found. |
-| 37003003 | WLAN auto download disabled. |
-| 37003004 | Network unavailable. |
-| 37003006 | WLAN unavailable. |
+| [37001001](../errorcode-modelManager.md#37001001-internal-service-error) | Internal service error. |
+| [37001002](../errorcode-modelManager.md#37001002-model-processing-failure) | Model processing failed. |
+| [37002001](../errorcode-modelManager.md#37002001-model-does-not-exist) | Model not found. |
+| [37003003](../errorcode-modelManager.md#37003003-wlan-automatic-download-disabled) | WLAN auto download disabled. |
+| [37003004](../errorcode-modelManager.md#37003004-network-unavailable) | Network unavailable. |
+| [37003006](../errorcode-modelManager.md#37003006-wlan-unavailable) | WLAN unavailable. |

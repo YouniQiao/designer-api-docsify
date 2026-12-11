@@ -1041,7 +1041,11 @@
   <!--Del-->
   - [cleanAllBundleCache（系统接口）](arkts-ability-bundlemanager-cleanallbundlecache-f-sys.md)<!--DelEnd-->
   <!--Del-->
+  - [cleanAllBundleCacheAndGetSize（系统接口）](arkts-ability-bundlemanager-cleanallbundlecacheandgetsize-f-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [cleanBundleCacheFiles（系统接口）](arkts-ability-bundlemanager-cleanbundlecachefiles-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [cleanBundleCacheFilesAndGetSize（系统接口）](arkts-ability-bundlemanager-cleanbundlecachefilesandgetsize-f-sys.md)<!--DelEnd-->
   - [cleanBundleCacheFilesForSelf](arkts-ability-bundlemanager-cleanbundlecachefilesforself-f.md)
   <!--Del-->
   - [deleteAbc（系统接口）](arkts-ability-bundlemanager-deleteabc-f-sys.md)<!--DelEnd-->

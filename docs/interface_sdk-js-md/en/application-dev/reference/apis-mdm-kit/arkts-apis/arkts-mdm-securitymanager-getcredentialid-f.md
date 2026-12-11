@@ -45,5 +45,5 @@ Obtains the credential ID based on the authentication token. This API uses a pro
 | [9200001](../errorcode-enterpriseDeviceManager.md#9200001-deviceadmin-not-enabled) | The application is not an administrator application of the device. |
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-permission-denied) | The administrator application does not have permission to manage the device. |
 | [9200016](../errorcode-enterpriseDeviceManager.md#9200016-service-timeout) | Service timeout. |
-| 9201057 | Invalid authentication token. |
-| 9201058 | The authentication token parsing duration is out of the allowed range. |
+| [9201057](../errorcode-enterpriseDeviceManager.md#9201057-invalid-authentication-token) | Invalid authentication token. |
+| [9201058](../errorcode-enterpriseDeviceManager.md#9201058-authentication-token-parsing-duration-exceeds-the-allowed-range) | The authentication token parsing duration is out of the allowed range. |

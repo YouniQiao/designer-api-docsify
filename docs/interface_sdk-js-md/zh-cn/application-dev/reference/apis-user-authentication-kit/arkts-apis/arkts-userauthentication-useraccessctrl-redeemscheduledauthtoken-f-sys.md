@@ -51,6 +51,6 @@ function redeemScheduledAuthToken(challenge: Uint8Array, scheduledAuthToken: Uin
 | [12500008](../errorcode-useriam.md#12500008-参数校验失败) | The parameter is out of range. |
 | [12500015](../errorcode-useriam.md#12500015-authtoken完整性校验失败) | AuthToken integrity check failed. |
 | [12500016](../errorcode-useriam.md#12500016-authtoken过期) | AuthToken has expired. |
-| 12500018 | Current time is not within any schedule window. |
-| 12500019 | The credential bound to the token is deleted. |
-| 12500020 | The caller of the redemption is different from the caller that performed the token authentication. |
+| [12500018](../errorcode-useriam.md#12500018-当前时间不在定时认证令牌的兑换窗口内) | Current time is not within any schedule window. |
+| [12500019](../errorcode-useriam.md#12500019-令牌绑定的凭据已删除) | The credential bound to the token is deleted. |
+| [12500020](../errorcode-useriam.md#12500020-兑换调用者与认证调用者不一致) | The caller of the redemption is different from the caller that performed the token authentication. |

@@ -109,7 +109,7 @@ Adds an external subtitle to a video based on the FD. Currently, the external su
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | The parameter check failed. Return by promise. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Async] Parameter error. Possible causes:                                                                 1. Mandatory parameters are left unspecified;                                                                 2. Incorrect parameter types;                                                                 3. Parameter verification failed. |
 | [5400102](../errorcode-media.md#5400102-unsupported-operation) | Operation not allowed. Return by promise. |
 
 **Examples**
@@ -156,7 +156,7 @@ Adds an external subtitle to a video based on the URL. Currently, the external s
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | The parameter check failed. Return by promise. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Async] Parameter error. Possible causes:                                                                 1. Mandatory parameters are left unspecified;                                                                 2. Incorrect parameter types;                                                                 3. Parameter verification failed. |
 | [5400102](../errorcode-media.md#5400102-unsupported-operation) | Operation not allowed. Return by promise. |
 
 **Examples**
@@ -438,7 +438,7 @@ Deselects the specified track when the AVPlayer plays multimedia resources with 
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | The parameter check failed. Return by promise. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Async] Parameter error. Possible causes:                                                                 1. Mandatory parameters are left unspecified;                                                                 2. Incorrect parameter types;                                                                 3. Parameter verification failed. |
 | [5400102](../errorcode-media.md#5400102-unsupported-operation) | Operation not allowed. Return by promise. |
 
 **Examples**
@@ -1730,7 +1730,7 @@ Unsubscribes from audio stream output device changes and reasons. This API uses 
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. 3.Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:                                                                 1. Mandatory parameters are left unspecified;                                                                 2. Incorrect parameter types;                                                                 3. Parameter verification failed. |
 
 **Examples**
 
@@ -2635,9 +2635,9 @@ Subscribes to AVPlayer errors. This event is used only for error prompt and does
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | The parameter check failed. |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. |
+| [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:                                                                 1. Mandatory parameters are left unspecified;                                                                 2. Incorrect parameter types;                                                                 3. Parameter verification failed. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes:                                                                 1. The hardware does not support the capability;                                                                 2. The chip does not support the capability;                                                                 3. A dependent service feature is not supported. |
 | [5400101](../errorcode-media.md#5400101-memory-allocation-failed) | No memory. |
 | [5400102](../errorcode-media.md#5400102-unsupported-operation) | Operation not allowed. |
 | [5400103](../errorcode-media.md#5400103-io-error) | I/O error.<br>**Applicable version:** 9 - 13 |
@@ -2701,7 +2701,7 @@ When subscribing to this event, you are advised to implement the player behavior
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. 3.Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:                                                                 1. Mandatory parameters are left unspecified;                                                                 2. Incorrect parameter types;                                                                 3. Parameter verification failed. |
 
 **Examples**
 
@@ -3692,7 +3692,7 @@ Selects a track when the AVPlayer plays multimedia resources with multiple audio
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | The parameter check failed. Return by promise. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Async] Parameter error. Possible causes:                                                                 1. Mandatory parameters are left unspecified;                                                                 2. Incorrect parameter types;                                                                 3. Parameter verification failed. |
 | [5400102](../errorcode-media.md#5400102-unsupported-operation) | Operation not allowed. Return by promise. |
 
 **Examples**
@@ -3782,7 +3782,7 @@ Sets the decryption configuration. When receiving an [on('mediaKeySystemInfoUpda
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. 3.Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:                                                                 1. Mandatory parameters are left unspecified;                                                                 2. Incorrect parameter types;                                                                 3. Parameter verification failed. |
 
 **Examples**
 
@@ -3893,7 +3893,7 @@ This API can be called only when the AVPlayer is in the prepared, playing, pause
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | The parameter check failed. Return by promise. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Async] Parameter error. Possible causes:                                                                 1. Mandatory parameters are left unspecified;                                                                 2. Incorrect parameter types;                                                                 3. Parameter verification failed. |
 | [5400102](../errorcode-media.md#5400102-unsupported-operation) | Operation not allowed. Return by promise. |
 
 **Examples**
@@ -3947,7 +3947,7 @@ Sets a source of streaming media that can be pre-downloaded, downloads the media
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. 3.Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Async] Parameter error. Possible causes:                                                                 1. Mandatory parameters are left unspecified;                                                                 2. Incorrect parameter types;                                                                 3. Parameter verification failed. |
 | [5400102](../errorcode-media.md#5400102-unsupported-operation) | Operation not allowed. Return by promise. |
 
 **Examples**
@@ -4003,7 +4003,7 @@ Sets the playback range and seeks to the start position of the range based on th
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | The parameter check failed. Return by promise. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Async] Parameter error. Possible causes:                                                                 1. Mandatory parameters are left unspecified;                                                                 2. Incorrect parameter types;                                                                 3. Parameter verification failed. |
 | [5400102](../errorcode-media.md#5400102-unsupported-operation) | Operation not allowed. Return by promise. |
 
 **Examples**
@@ -4096,7 +4096,7 @@ Sets a playback strategy. This API can be called only when the AVPlayer is in th
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Incorrect parameter types. 2. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Async] Parameter error. Possible causes:                                                                 1. Mandatory parameters are left unspecified;                                                                 2. Incorrect parameter types;                                                                 3. Parameter verification failed. |
 | [5400102](../errorcode-media.md#5400102-unsupported-operation) | Operation not allowed. Return by promise. |
 
 **Examples**

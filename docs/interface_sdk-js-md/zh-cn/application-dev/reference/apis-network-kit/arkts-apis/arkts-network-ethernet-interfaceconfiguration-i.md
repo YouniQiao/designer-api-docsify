@@ -1,4 +1,4 @@
-# InterfaceConfiguration（系统接口）
+# InterfaceConfiguration
 
 ```TypeScript
 export interface InterfaceConfiguration
@@ -6,13 +6,11 @@ export interface InterfaceConfiguration
 
 以太网连接配置网络信息。
 
-**起始版本：** 9
+**起始版本：** 26.1.0
 
 <!--Device-ethernet-export interface InterfaceConfiguration--><!--Device-ethernet-export interface InterfaceConfiguration-End-->
 
 **系统能力：** SystemCapability.Communication.NetManager.Ethernet
-
-**系统接口：** 此接口为系统接口。
 
 ## 导入模块
 
@@ -26,17 +24,15 @@ import { ethernet } from '@kit.NetworkKit';
 dnsServers: string
 ```
 
-以太网连接配置dns服务地址，地址值范围：0-255.0-255.0-255.0-255（DHCP模式无需配置）多地址间用“,”隔开。
+DNS服务器地址。多个地址以英文逗号分隔。
 
 **类型：** string
 
-**起始版本：** 9
+**起始版本：** 26.1.0
 
 <!--Device-InterfaceConfiguration-dnsServers: string--><!--Device-InterfaceConfiguration-dnsServers: string-End-->
 
 **系统能力：** SystemCapability.Communication.NetManager.Ethernet
-
-**系统接口：** 此接口为系统接口。
 
 ## gateway
 
@@ -44,17 +40,15 @@ dnsServers: string
 gateway: string
 ```
 
-以太网连接配置网关信息，地址值范围：0-255.0-255.0-255.0-255（DHCP模式无需配置）。
+网关。多个地址以英文逗号分隔。
 
 **类型：** string
 
-**起始版本：** 9
+**起始版本：** 26.1.0
 
 <!--Device-InterfaceConfiguration-gateway: string--><!--Device-InterfaceConfiguration-gateway: string-End-->
 
 **系统能力：** SystemCapability.Communication.NetManager.Ethernet
-
-**系统接口：** 此接口为系统接口。
 
 ## httpProxy
 
@@ -62,17 +56,15 @@ gateway: string
 httpProxy?: HttpProxy
 ```
 
-以太网连接代理配置信息，默认情况下不配置任何代理信息。
+HTTP代理配置。未配置代理时不返回该字段。
 
 **类型：** [HttpProxy](arkts-network-ethernet-httpproxy-t.md)
 
-**起始版本：** 10
+**起始版本：** 26.1.0
 
 <!--Device-InterfaceConfiguration-httpProxy?: HttpProxy--><!--Device-InterfaceConfiguration-httpProxy?: HttpProxy-End-->
 
 **系统能力：** SystemCapability.Communication.NetManager.Ethernet
-
-**系统接口：** 此接口为系统接口。
 
 ## ipAddr
 
@@ -80,17 +72,15 @@ httpProxy?: HttpProxy
 ipAddr: string
 ```
 
-以太网连接静态配置ip信息，地址值范围：0-255.0-255.0-255.0-255（DHCP模式无需配置）。
+静态IP地址。多个地址以英文逗号分隔。
 
 **类型：** string
 
-**起始版本：** 9
+**起始版本：** 26.1.0
 
 <!--Device-InterfaceConfiguration-ipAddr: string--><!--Device-InterfaceConfiguration-ipAddr: string-End-->
 
 **系统能力：** SystemCapability.Communication.NetManager.Ethernet
-
-**系统接口：** 此接口为系统接口。
 
 ## mode
 
@@ -100,15 +90,13 @@ mode: IPSetMode
 
 以太网连接配置模式。
 
-**类型：** [IPSetMode](arkts-network-ethernet-ipsetmode-e-sys.md)
+**类型：** [IPSetMode](arkts-network-ethernet-ipsetmode-e.md)
 
-**起始版本：** 9
+**起始版本：** 26.1.0
 
 <!--Device-InterfaceConfiguration-mode: IPSetMode--><!--Device-InterfaceConfiguration-mode: IPSetMode-End-->
 
 **系统能力：** SystemCapability.Communication.NetManager.Ethernet
-
-**系统接口：** 此接口为系统接口。
 
 ## netMask
 
@@ -116,17 +104,15 @@ mode: IPSetMode
 netMask: string
 ```
 
-以太网连接配置子网掩码，地址值范围：0-255.0-255.0-255.0-255（DHCP模式无需配置）。
+子网掩码（点分十进制）。多个地址以英文逗号分隔。
 
 **类型：** string
 
-**起始版本：** 9
+**起始版本：** 26.1.0
 
 <!--Device-InterfaceConfiguration-netMask: string--><!--Device-InterfaceConfiguration-netMask: string-End-->
 
 **系统能力：** SystemCapability.Communication.NetManager.Ethernet
-
-**系统接口：** 此接口为系统接口。
 
 ## route
 
@@ -134,14 +120,12 @@ netMask: string
 route: string
 ```
 
-以太网连接静态配置路由信息，地址值范围：0-255.0-255.0-255.0-255（DHCP模式无需配置）。
+静态路由。多个地址以英文逗号分隔。
 
 **类型：** string
 
-**起始版本：** 9
+**起始版本：** 26.1.0
 
 <!--Device-InterfaceConfiguration-route: string--><!--Device-InterfaceConfiguration-route: string-End-->
 
 **系统能力：** SystemCapability.Communication.NetManager.Ethernet
-
-**系统接口：** 此接口为系统接口。

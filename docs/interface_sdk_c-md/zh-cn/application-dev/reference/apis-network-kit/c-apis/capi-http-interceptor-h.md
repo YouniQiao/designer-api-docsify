@@ -24,6 +24,8 @@
 | [int32_t OH_Http_RemoveAllInterceptors(int32_t groupId)](#oh_http_removeallinterceptors) | 删除指定组ID的所有HTTP拦截器。 |
 | [int32_t OH_Http_StartAllInterceptors(int32_t groupId)](#oh_http_startallinterceptors) | 启用指定组ID的所有HTTP拦截器。 |
 | [int32_t OH_Http_StopAllInterceptors(int32_t groupId)](#oh_http_stopallinterceptors) | 停用指定组ID的所有HTTP拦截器。 |
+| [int32_t OH_Http_GetResponsePerformanceTimingInfo(const struct OH_Http_Interceptor_Response \*response, OH_Http_PerformanceTimingInfo \*timingInfo)](#oh_http_getresponseperformancetiminginfo) | 获取拦截器处理函数回调中HTTP响应的完整性能时间信息。<br> <br>- 该接口仅支持在响应阶段（OH_STAGE_RESPONSE）拦截器回调中调用，且response必须为回调传入的响应指针。 <br>response由Network Kit持有，仅在回调函数内部有效，回调返回后失效，调用方不得释放。 <br>- 调用前无需初始化timingInfo，调用成功时会填充各字段；调用失败时timingInfo保持不变。 <br>- timingInfo返回的dnsTiming、tcpTiming、tlsTiming、firstSendTiming、firstReceiveTiming、totalFinishTiming、 <br>redirectTiming与响应结构体response的performanceTiming字段中同名项的取值相同； <br>responseHeaderTiming、responseBodyTiming、 <br>totalTiming在回调时由Network Kit自行计时，仅当请求发起时已存在启用的响应拦截器时才有意义； <br>未在请求发起时启用响应拦截器时为0。 <br>- 该接口只能在拦截器处理函数回调所在线程内同步调用，在回调内另起新线程或 <br>异步调用该接口会导致入参response指针为空，返回401错误码。 |
+| [int32_t OH_Http_GetResponseConnectionExtraInfo(const struct OH_Http_Interceptor_Response \*response, OH_Http_ConnectionExtraInfo \*info)](#oh_http_getresponseconnectionextrainfo) | 获取拦截器处理函数回调中HTTP响应的扩展连接信息。<br> <br>- 该接口仅支持在响应阶段（OH_STAGE_RESPONSE）拦截器回调中调用，且response必须为回调传入的响应指针。 <br>response由Network Kit持有，仅在回调函数内部有效，回调返回后失效，调用方不得释放。 <br>- 调用前无需初始化info，调用成功时会填充各字段；调用失败时info保持不变。 <br>- 该接口只能在拦截器处理函数回调所在线程内同步调用，在回调内另起新线程或 <br>异步调用该接口会导致入参response指针为空，返回401错误码。 <br>- 对于明文HTTP连接，info中的tlsVersion字段为 <br>[OH_HTTP_TLS_VERSION_DEFAULT](capi-http-interceptor-type-h.md#oh_http_tlsversion)，cipherSuite字段为空字符串。 |
 
 ## 函数说明
 
@@ -218,5 +220,73 @@ int32_t OH_Http_StopAllInterceptors(int32_t groupId)
 | 类型 | 说明 |
 | -- | -- |
 | int32_t | [OH_HTTP_RESULT_OK](capi-net-http-type-h.md#http_errcode) 0 -if the operation is successful. [OH_HTTP_PERMISSION_DENIED](capi-net-http-type-h.md#http_errcode) 201 -if permission is denied. |
+
+### OH_Http_GetResponsePerformanceTimingInfo()
+
+```c
+int32_t OH_Http_GetResponsePerformanceTimingInfo(const struct OH_Http_Interceptor_Response *response, OH_Http_PerformanceTimingInfo *timingInfo)
+```
+
+**描述：**
+
+获取拦截器处理函数回调中HTTP响应的完整性能时间信息。<br>
+
+- 该接口仅支持在响应阶段（OH_STAGE_RESPONSE）拦截器回调中调用，且response必须为回调传入的响应指针。 <br>response由Network Kit持有，仅在回调函数内部有效，回调返回后失效，调用方不得释放。<br>
+- 调用前无需初始化timingInfo，调用成功时会填充各字段；调用失败时timingInfo保持不变。<br>
+- timingInfo返回的dnsTiming、tcpTiming、tlsTiming、firstSendTiming、firstReceiveTiming、totalFinishTiming、 <br>redirectTiming与响应结构体response的performanceTiming字段中同名项的取值相同； <br>responseHeaderTiming、responseBodyTiming、 <br>totalTiming在回调时由Network Kit自行计时，仅当请求发起时已存在启用的响应拦截器时才有意义； <br>未在请求发起时启用响应拦截器时为0。<br>
+- 该接口只能在拦截器处理函数回调所在线程内同步调用，在回调内另起新线程或 <br>异步调用该接口会导致入参response指针为空，返回401错误码。
+
+<!--Device-int32_t OH_Http_GetResponsePerformanceTimingInfo(const struct OH_Http_Interceptor_Response *response, OH_Http_PerformanceTimingInfo *timingInfo)--><!--Device-int32_t OH_Http_GetResponsePerformanceTimingInfo(const struct OH_Http_Interceptor_Response *response, OH_Http_PerformanceTimingInfo *timingInfo)-End-->
+
+**系统能力：** SystemCapability.Communication.NetStack
+
+**起始版本：** 26.1.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| [const struct OH_Http_Interceptor_Response](capi-netstack-oh-http-interceptor-response.md) \*response | [in] 拦截器处理函数回调中传入的HTTP响应，指向 [OH_Http_Interceptor_Response](capi-netstack-oh-http-interceptor-response.md)结构体的指针，不能为NULL。该指针由Network Kit持有， 仅在回调函数内部有效，回调返回后失效，调用方不得释放。 |
+| [OH_Http_PerformanceTimingInfo](capi-netstack-oh-http-performancetiminginfo.md) \*timingInfo | [out] 指向用于接收性能时间信息的 [OH_Http_PerformanceTimingInfo](capi-netstack-oh-http-performancetiminginfo.md)结构体的指针，不能为NULL。调用前无需初始化， 调用成功时会填充各字段，调用失败时结构体保持不变。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| -- | -- |
+| int32_t | <ul><li>返回值为0表示执行成功。</li> <li>返回值为401表示参数错误（如指针为NULL，不在拦截器处理函数回调中调用，或响应并非由Network Kit创建，或response入参中的性能时间信息不可用）。详细错误码请参考[OH_HTTP_RESULT_OK](capi-net-http-type-h.md#http_errcode)和[OH_HTTP_PARAMETER_ERROR](capi-net-http-type-h.md#http_errcode)。</li></ul> |
+
+### OH_Http_GetResponseConnectionExtraInfo()
+
+```c
+int32_t OH_Http_GetResponseConnectionExtraInfo(const struct OH_Http_Interceptor_Response *response, OH_Http_ConnectionExtraInfo *info)
+```
+
+**描述：**
+
+获取拦截器处理函数回调中HTTP响应的扩展连接信息。<br>
+
+- 该接口仅支持在响应阶段（OH_STAGE_RESPONSE）拦截器回调中调用，且response必须为回调传入的响应指针。 <br>response由Network Kit持有，仅在回调函数内部有效，回调返回后失效，调用方不得释放。<br>
+- 调用前无需初始化info，调用成功时会填充各字段；调用失败时info保持不变。<br>
+- 该接口只能在拦截器处理函数回调所在线程内同步调用，在回调内另起新线程或 <br>异步调用该接口会导致入参response指针为空，返回401错误码。<br>
+- 对于明文HTTP连接，info中的tlsVersion字段为 <br>[OH_HTTP_TLS_VERSION_DEFAULT](capi-http-interceptor-type-h.md#oh_http_tlsversion)，cipherSuite字段为空字符串。
+
+<!--Device-int32_t OH_Http_GetResponseConnectionExtraInfo(const struct OH_Http_Interceptor_Response *response, OH_Http_ConnectionExtraInfo *info)--><!--Device-int32_t OH_Http_GetResponseConnectionExtraInfo(const struct OH_Http_Interceptor_Response *response, OH_Http_ConnectionExtraInfo *info)-End-->
+
+**系统能力：** SystemCapability.Communication.NetStack
+
+**起始版本：** 26.1.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| [const struct OH_Http_Interceptor_Response](capi-netstack-oh-http-interceptor-response.md) \*response | [in] 拦截器处理函数回调中传入的HTTP响应，指向 [OH_Http_Interceptor_Response](capi-netstack-oh-http-interceptor-response.md)结构体的指针，不能为NULL。该指针由Network Kit持有， 仅在回调函数内部有效，回调返回后失效，调用方不得释放。 |
+| [OH_Http_ConnectionExtraInfo](capi-netstack-oh-http-connectionextrainfo.md) \*info | [out] 指向用于接收连接信息的 [OH_Http_ConnectionExtraInfo](capi-netstack-oh-http-connectionextrainfo.md)结构体的指针，不能为NULL。调用前无需初始化， 调用成功时会填充各字段，调用失败时结构体保持不变。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| -- | -- |
+| int32_t | <ul><li>返回值为0表示执行成功。</li> <li>返回值为401表示参数错误（如指针为NULL，不在拦截器处理函数回调中调用，或响应并非由Network Kit创建，或连接信息不可用）。详细错误码请参考[OH_HTTP_RESULT_OK](capi-net-http-type-h.md#http_errcode)和[OH_HTTP_PARAMETER_ERROR](capi-net-http-type-h.md#http_errcode)。</li></ul> |
 
 

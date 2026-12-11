@@ -1,4 +1,4 @@
-# on (System API)
+# on
 
 ## Modules to Import
 
@@ -12,9 +12,9 @@ import { ethernet } from '@kit.NetworkKit';
 function on(type: 'interfaceStateChange', callback: Callback<InterfaceStateInfo>): void
 ```
 
-Registers the observer for NIC hot swap events. This API uses an asynchronous callback to return the result.
+Registers a listener for network card hot-swap events. This API uses an asynchronous callback to return the result.
 
-**Since:** 10
+**Since:** 26.1.0
 
 **Required permissions:** ohos.permission.GET_NETWORK_INFO
 
@@ -22,25 +22,20 @@ Registers the observer for NIC hot swap events. This API uses an asynchronous ca
 
 **System capability:** SystemCapability.Communication.NetManager.Ethernet
 
-**System API:** This is a system API.
-
 **Parameters:**
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | type | 'interfaceStateChange' | Yes | Event type. The value is **interfaceStateChange**. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;{ iface: string, active: boolean }&gt; | Yes | Callback used to return the result.<br>**Since:** 10 |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[InterfaceStateInfo](arkts-network-ethernet-interfacestateinfo-i-sys.md)&gt; | Yes | Callback used to return the result.<br>**Since:** 11 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[InterfaceStateInfo](arkts-network-ethernet-interfacestateinfo-i-sys.md)&gt; | Yes | Callback invoked to return the Ethernet card status information.<br>**Since:** 11 |
 
 **Error codes:**
 
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
-| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Non-system applications use system APIs. |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. |
 
-<!--Del-->
 **Examples**
 
 ```TypeScript
@@ -50,5 +45,3 @@ ethernet.on('interfaceStateChange', (data: object) => {
   console.info('on interfaceSharingStateChange: ' + JSON.stringify(data));
 });
 ```
-
-<!--DelEnd-->

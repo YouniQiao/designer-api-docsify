@@ -793,6 +793,42 @@ if (currentAVSession !== undefined) {
 }
 ```
 
+## occupy
+
+```TypeScript
+occupy(moduleName?: string): Promise<void>
+```
+
+设置是否抢占当前AVSession对象在应用内多个模块复用一个会话时使用该接口进行抢占
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-AVSession-occupy(moduleName?: string): Promise<void>--><!--Device-AVSession-occupy(moduleName?: string): Promise<void>-End-->
+
+**系统能力：** SystemCapability.Multimedia.AVSession.Core
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| moduleName | string | 否 | 抢占会话的模块名，用于通知被抢占者抢占来源。当传入为空时，moduleName为空字符串。moduleName会在[onOccupiedLost](#onoccupiedlost)注册的回调函数中，以入参的形式传入。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [6600102](../errorcode-avsession.md#6600102-会话不存在) | The session does not exist. |
+
 ## off('play')
 
 ```TypeScript
@@ -1761,6 +1797,36 @@ offFastForward(callback?: TwoParamCallback<number, CommandInfo>): void
 ```TypeScript
 currentAVSession.offFastForward();
 ```
+
+## offOccupiedLost
+
+```TypeScript
+offOccupiedLost(callback?: Callback<string>): void
+```
+
+取消监听当前的AVSession是否被抢占。在应用内多个模块复用一个会话时需要注册该监听。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-AVSession-offOccupiedLost(callback?: Callback<string>): void--><!--Device-AVSession-offOccupiedLost(callback?: Callback<string>): void-End-->
+
+**系统能力：** SystemCapability.Multimedia.AVSession.Core
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;string&gt; | 否 | 处理会话抢占事件的回调。当传入有效值时，取消对应的抢占事件监听，当传入为空时，取消当前进程所有的抢占事件监听。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [6600102](../errorcode-avsession.md#6600102-会话不存在) | The session does not exist. |
 
 ## offPlay
 
@@ -2973,6 +3039,36 @@ currentAVSession.onFastForward((time: number, info: avSession.CommandInfo) => {
   console.info('on fastForward entry');
 });
 ```
+
+## onOccupiedLost
+
+```TypeScript
+onOccupiedLost(callback: Callback<string>): void
+```
+
+设置监听当前的AVSession是否被抢占。在应用内多个模块复用一个会话时需要注册该监听。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-AVSession-onOccupiedLost(callback: Callback<string>): void--><!--Device-AVSession-onOccupiedLost(callback: Callback<string>): void-End-->
+
+**系统能力：** SystemCapability.Multimedia.AVSession.Core
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;string&gt; | 是 | 处理会话抢占事件的回调。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [6600102](../errorcode-avsession.md#6600102-会话不存在) | The session does not exist. |
 
 ## onPlay
 

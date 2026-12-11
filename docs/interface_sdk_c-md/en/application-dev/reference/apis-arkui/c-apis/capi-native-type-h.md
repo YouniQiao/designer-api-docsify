@@ -36,6 +36,7 @@ Defines the common types for the native module.
 | [ArkUI_ContentTransitionEffect](capi-arkui-nativemodule-arkui-contenttransitioneffect.md) | ArkUI_ContentTransitionEffect | Defines the content transition effect. |
 | [OH_ArkUI_LinearGradientOptions](capi-arkui-nativemodule-oh-arkui-lineargradientoptions.md) | OH_ArkUI_LinearGradientOptions | Defines the linear gradient effect options, which describe the linear color gradient configuration of a UI component. It supports setting the gradient direction, angle, and color, helping you implement flexible linear gradient effects and improve the visual presentation of the UI. It is applicable to scenarios where a linear gradient style needs to be applied to a component. |
 | [OH_ArkUI_RadialGradientOptions](capi-arkui-nativemodule-oh-arkui-radialgradientoptions.md) | OH_ArkUI_RadialGradientOptions | Defines the radial gradient options for implementing radial gradient effects in UI components, helping you enrich the visual hierarchy of the UI. |
+| [OH_ArkUI_PickedColorInfo](capi-arkui-nativemodule-oh-arkui-pickedcolorinfo.md) | OH_ArkUI_PickedColorInfo | Defines the coloring result. |
 
 ### Enums
 
@@ -64,235 +65,245 @@ Defines the common types for the native module.
 | [OH_ArkUI_CrossLanguageOperatingStatus](#oh_arkui_crosslanguageoperatingstatus) | OH_ArkUI_CrossLanguageOperatingStatus | Enumerates the node tree operation states of cross-language configuration options. |
 | [OH_ArkUI_NodeMountPolicy](#oh_arkui_nodemountpolicy) | OH_ArkUI_NodeMountPolicy | Enumerates the child node mounting policy types. |
 | [OH_ArkUI_ArcDirection](#oh_arkui_arcdirection) | OH_ArkUI_ArcDirection | Enumerates arc directions. |
+| [OH_ArkUI_ColorSpace](#oh_arkui_colorspace) | OH_ArkUI_ColorSpace | Defines the color space enumeration. |
 
 ### Functions
 
-| Name | Description |
-| -- | -- |
-| [ArkUI_LayoutConstraint\* OH_ArkUI_LayoutConstraint_Create()](#oh_arkui_layoutconstraint_create) | Creates layout constraints. After the created layout constraint pointer is used, call [OH_ArkUI_LayoutConstraint_Dispose](capi-native-type-h.md#oh_arkui_layoutconstraint_dispose) to release it. If the pointer is not released, memory leakage may occur. |
-| [ArkUI_LayoutConstraint\* OH_ArkUI_LayoutConstraint_Copy(const ArkUI_LayoutConstraint\* Constraint)](#oh_arkui_layoutconstraint_copy) | Performs a deep copy of a layout constraint. The new layout constraint pointer returned by the deep copy is independent of the original pointer. You need to call [OH_ArkUI_LayoutConstraint_Dispose](capi-native-type-h.md#oh_arkui_layoutconstraint_dispose) to release them separately after use. |
-| [void\* OH_ArkUI_LayoutConstraint_Dispose(ArkUI_LayoutConstraint\* Constraint)](#oh_arkui_layoutconstraint_dispose) | Disposes of a layout constraint pointer. This API must be used together with [OH_ArkUI_LayoutConstraint_Create](capi-native-type-h.md#oh_arkui_layoutconstraint_create) or [OH_ArkUI_LayoutConstraint_Copy](capi-native-type-h.md#oh_arkui_layoutconstraint_copy). Each layout constraint pointer can be destroyed only once. After being destroyed, the pointer should not be used anymore. |
-| [int32_t OH_ArkUI_LayoutConstraint_GetMaxWidth(const ArkUI_LayoutConstraint\* Constraint)](#oh_arkui_layoutconstraint_getmaxwidth) | Obtains the maximum width using a layout constraint. |
-| [int32_t OH_ArkUI_LayoutConstraint_GetMinWidth(const ArkUI_LayoutConstraint\* Constraint)](#oh_arkui_layoutconstraint_getminwidth) | Obtains the minimum width using a layout constraint. |
-| [int32_t OH_ArkUI_LayoutConstraint_GetMaxHeight(const ArkUI_LayoutConstraint\* Constraint)](#oh_arkui_layoutconstraint_getmaxheight) | Obtains the maximum height using a layout constraint. |
-| [int32_t OH_ArkUI_LayoutConstraint_GetMinHeight(const ArkUI_LayoutConstraint\* Constraint)](#oh_arkui_layoutconstraint_getminheight) | Obtains the minimum height using a layout constraint. |
-| [int32_t OH_ArkUI_LayoutConstraint_GetPercentReferenceWidth(const ArkUI_LayoutConstraint\* Constraint)](#oh_arkui_layoutconstraint_getpercentreferencewidth) | Obtains the width percentage reference using a layout constraint. |
-| [int32_t OH_ArkUI_LayoutConstraint_GetPercentReferenceHeight(const ArkUI_LayoutConstraint\* Constraint)](#oh_arkui_layoutconstraint_getpercentreferenceheight) | Obtains the height percentage reference using a layout constraint. |
-| [void OH_ArkUI_LayoutConstraint_SetMaxWidth(ArkUI_LayoutConstraint\* Constraint, int32_t value)](#oh_arkui_layoutconstraint_setmaxwidth) | Sets the maximum width. |
-| [void OH_ArkUI_LayoutConstraint_SetMinWidth(ArkUI_LayoutConstraint\* Constraint, int32_t value)](#oh_arkui_layoutconstraint_setminwidth) | Sets the minimum width. |
-| [void OH_ArkUI_LayoutConstraint_SetMaxHeight(ArkUI_LayoutConstraint\* Constraint, int32_t value)](#oh_arkui_layoutconstraint_setmaxheight) | Sets the maximum height. |
-| [void OH_ArkUI_LayoutConstraint_SetMinHeight(ArkUI_LayoutConstraint\* Constraint, int32_t value)](#oh_arkui_layoutconstraint_setminheight) | Sets the minimum height. |
-| [void OH_ArkUI_LayoutConstraint_SetPercentReferenceWidth(ArkUI_LayoutConstraint\* Constraint, int32_t value)](#oh_arkui_layoutconstraint_setpercentreferencewidth) | Sets the width percentage reference. |
-| [void OH_ArkUI_LayoutConstraint_SetPercentReferenceHeight(ArkUI_LayoutConstraint\* Constraint, int32_t value)](#oh_arkui_layoutconstraint_setpercentreferenceheight) | Sets the height percentage reference. |
-| [void\* OH_ArkUI_DrawContext_GetCanvas(ArkUI_DrawContext\* context)](#oh_arkui_drawcontext_getcanvas) | Obtains the pointer to the canvas for drawing, which can be converted into the [OH_Drawing_Canvas](../../apis-arkgraphics2d/c-apis/capi-drawing-oh-drawing-canvas.md) pointer of the graphics library for drawing. |
-| [ArkUI_IntSize OH_ArkUI_DrawContext_GetSize(ArkUI_DrawContext\* context)](#oh_arkui_drawcontext_getsize) | Obtains the size of a drawing area. |
-| [void OH_ArkUI_SwiperDigitIndicator_SetFontWeight(ArkUI_SwiperDigitIndicator \*indicator, ArkUI_FontWeight fontWeight)](#oh_arkui_swiperdigitindicator_setfontweight) | Sets the font weight of the digit-style navigation indicator for the **Swiper** component. |
-| [ArkUI_FontWeight OH_ArkUI_SwiperDigitIndicator_GetFontWeight(ArkUI_SwiperDigitIndicator\* indicator)](#oh_arkui_swiperdigitindicator_getfontweight) | Obtains the font weight of the digit-style navigation indicator of the **Swiper** component. |
-| [void OH_ArkUI_SwiperDigitIndicator_SetSelectedFontWeight(ArkUI_SwiperDigitIndicator \*indicator, ArkUI_FontWeight selectedFontWeight)](#oh_arkui_swiperdigitindicator_setselectedfontweight) | Sets the font weight of the selected digit-style navigation indicator for the **Swiper** component. |
-| [ArkUI_FontWeight OH_ArkUI_SwiperDigitIndicator_GetSelectedFontWeight(ArkUI_SwiperDigitIndicator\* indicator)](#oh_arkui_swiperdigitindicator_getselectedfontweight) | Obtains the font weight of the selected digit-style navigation indicator of the **Swiper** component. |
-| [ArkUI_ContentTransitionEffect\* OH_ArkUI_ContentTransitionEffect_Create(int32_t type)](#oh_arkui_contenttransitioneffect_create) | Creates a **ContentTransitionEffect** attribute object. |
-| [ArkUI_AccessibilityState\* OH_ArkUI_AccessibilityState_Create(void)](#oh_arkui_accessibilitystate_create) | Creates an accessibility state. |
-| [void OH_ArkUI_AccessibilityState_Dispose(ArkUI_AccessibilityState\* state)](#oh_arkui_accessibilitystate_dispose) | Disposes of the pointer to an accessibility state. |
-| [void OH_ArkUI_AccessibilityState_SetDisabled(ArkUI_AccessibilityState\* state, int32_t isDisabled)](#oh_arkui_accessibilitystate_setdisabled) | Sets whether an accessibility state is disabled. |
-| [int32_t OH_ArkUI_AccessibilityState_IsDisabled(ArkUI_AccessibilityState\* state)](#oh_arkui_accessibilitystate_isdisabled) | Obtains whether an accessibility state is disabled. |
-| [void OH_ArkUI_AccessibilityState_SetSelected(ArkUI_AccessibilityState\* state, int32_t isSelected)](#oh_arkui_accessibilitystate_setselected) | Sets whether an accessibility state is selected. |
-| [int32_t OH_ArkUI_AccessibilityState_IsSelected(ArkUI_AccessibilityState\* state)](#oh_arkui_accessibilitystate_isselected) | Obtains whether an accessibility state is selected. |
-| [void OH_ArkUI_AccessibilityState_SetCheckedState(ArkUI_AccessibilityState\* state, int32_t checkedState)](#oh_arkui_accessibilitystate_setcheckedstate) | Sets the check box state of an accessibility state. |
-| [int32_t OH_ArkUI_AccessibilityState_GetCheckedState(ArkUI_AccessibilityState\* state)](#oh_arkui_accessibilitystate_getcheckedstate) | Obtains the check box state of an accessibility state. |
-| [ArkUI_AccessibilityValue\* OH_ArkUI_AccessibilityValue_Create(void)](#oh_arkui_accessibilityvalue_create) | Creates an **AccessibilityValue** instance. |
-| [void OH_ArkUI_AccessibilityValue_Dispose(ArkUI_AccessibilityValue\* value)](#oh_arkui_accessibilityvalue_dispose) | Disposes of the pointer to an **AccessibilityValue** instance. |
-| [void OH_ArkUI_AccessibilityValue_SetMin(ArkUI_AccessibilityValue\* value, int32_t min)](#oh_arkui_accessibilityvalue_setmin) | Sets the minimum accessibility value. |
-| [int32_t OH_ArkUI_AccessibilityValue_GetMin(ArkUI_AccessibilityValue\* value)](#oh_arkui_accessibilityvalue_getmin) | Obtains the minimum accessibility value. |
-| [void OH_ArkUI_AccessibilityValue_SetMax(ArkUI_AccessibilityValue\* value, int32_t max)](#oh_arkui_accessibilityvalue_setmax) | Sets the maximum accessibility value. |
-| [int32_t OH_ArkUI_AccessibilityValue_GetMax(ArkUI_AccessibilityValue\* value)](#oh_arkui_accessibilityvalue_getmax) | Obtains the maximum accessibility value. |
-| [void OH_ArkUI_AccessibilityValue_SetCurrent(ArkUI_AccessibilityValue\* value, int32_t current)](#oh_arkui_accessibilityvalue_setcurrent) | Sets the current accessibility value. |
-| [int32_t OH_ArkUI_AccessibilityValue_GetCurrent(ArkUI_AccessibilityValue\* value)](#oh_arkui_accessibilityvalue_getcurrent) | Obtains the current accessibility value. |
-| [void OH_ArkUI_AccessibilityValue_SetRangeMin(ArkUI_AccessibilityValue\* value, int32_t rangeMin)](#oh_arkui_accessibilityvalue_setrangemin) | Sets the minimum value for accessibility information of the range-based component. |
-| [int32_t OH_ArkUI_AccessibilityValue_GetRangeMin(ArkUI_AccessibilityValue\* value)](#oh_arkui_accessibilityvalue_getrangemin) | Obtains the minimum value for accessibility information of the range-based component. |
-| [void OH_ArkUI_AccessibilityValue_SetRangeMax(ArkUI_AccessibilityValue\* value, int32_t rangeMax)](#oh_arkui_accessibilityvalue_setrangemax) | Sets the maximum value for accessibility information of the range-based component. |
-| [int32_t OH_ArkUI_AccessibilityValue_GetRangeMax(ArkUI_AccessibilityValue\* value)](#oh_arkui_accessibilityvalue_getrangemax) | Obtains the maximum value for accessibility information of the range-based component. |
-| [void OH_ArkUI_AccessibilityValue_SetRangeCurrent(ArkUI_AccessibilityValue\* value, int32_t rangeCurrent)](#oh_arkui_accessibilityvalue_setrangecurrent) | Sets the current value for accessibility information of the range-based component. |
-| [int32_t OH_ArkUI_AccessibilityValue_GetRangeCurrent(ArkUI_AccessibilityValue\* value)](#oh_arkui_accessibilityvalue_getrangecurrent) | Obtains the current value for accessibility information of the range-based component. |
-| [void OH_ArkUI_AccessibilityValue_SetText(ArkUI_AccessibilityValue\* value, const char\* text)](#oh_arkui_accessibilityvalue_settext) | Sets the text description of an **AccessibilityValue** instance. |
-| [const char\* OH_ArkUI_AccessibilityValue_GetText(ArkUI_AccessibilityValue\* value)](#oh_arkui_accessibilityvalue_gettext) | Obtains the text description of an **AccessibilityValue** instance. |
-| [void OH_ArkUI_CustomProperty_Destroy(ArkUI_CustomProperty\* handle)](#oh_arkui_customproperty_destroy) | Destroys an [ArkUI_CustomProperty](capi-arkui-nativemodule-arkui-customproperty.md) instance. |
-| [const char\* OH_ArkUI_CustomProperty_GetStringValue(ArkUI_CustomProperty\* handle)](#oh_arkui_customproperty_getstringvalue) | Obtains the value of a custom property object. |
-| [const char\* OH_ArkUI_HostWindowInfo_GetName(ArkUI_HostWindowInfo\* info)](#oh_arkui_hostwindowinfo_getname) | Obtains the window name in an [ArkUI_HostWindowInfo](capi-arkui-nativemodule-arkui-hostwindowinfo.md) object. |
-| [void OH_ArkUI_HostWindowInfo_Destroy(ArkUI_HostWindowInfo\* info)](#oh_arkui_hostwindowinfo_destroy) | Destroys an [ArkUI_HostWindowInfo](capi-arkui-nativemodule-arkui-hostwindowinfo.md) object. |
-| [void OH_ArkUI_ActiveChildrenInfo_Destroy(ArkUI_ActiveChildrenInfo\* handle)](#oh_arkui_activechildreninfo_destroy) | Destroys the [ArkUI_ActiveChildrenInfo](capi-arkui-nativemodule-arkui-activechildreninfo.md) instance and releases the resources allocated when obtaining information about active child nodes. |
-| [ArkUI_NodeHandle OH_ArkUI_ActiveChildrenInfo_GetNodeByIndex(ArkUI_ActiveChildrenInfo\* handle, int32_t index)](#oh_arkui_activechildreninfo_getnodebyindex) | Obtains the child node whose subscript is index in the [ArkUI_ActiveChildrenInfo](capi-arkui-nativemodule-arkui-activechildreninfo.md) struct. This API is applicable to traversing active child nodes by subscript. |
-| [int32_t OH_ArkUI_ActiveChildrenInfo_GetCount(ArkUI_ActiveChildrenInfo\* handle)](#oh_arkui_activechildreninfo_getcount) | Obtains the number of child nodes in an [ArkUI_ActiveChildrenInfo](capi-arkui-nativemodule-arkui-activechildreninfo.md) struct. This API is applicable to determining the number of child nodes before traversing active child nodes. |
-| [ArkUI_CrossLanguageOption\* OH_ArkUI_CrossLanguageOption_Create(void)](#oh_arkui_crosslanguageoption_create) | Creates an instance of the cross-language configuration option. |
-| [void OH_ArkUI_CrossLanguageOption_Destroy(ArkUI_CrossLanguageOption\* option)](#oh_arkui_crosslanguageoption_destroy) | Destroys an instance of the cross-language configuration option. |
-| [void OH_ArkUI_CrossLanguageOption_SetAttributeSettingStatus(ArkUI_CrossLanguageOption\* option, bool enabled)](#oh_arkui_crosslanguageoption_setattributesettingstatus) | Sets whether cross-language attribute setting is allowed in the configuration option. |
-| [bool OH_ArkUI_CrossLanguageOption_GetAttributeSettingStatus(ArkUI_CrossLanguageOption\* option)](#oh_arkui_crosslanguageoption_getattributesettingstatus) | Checks whether cross-language attribute setting is allowed in the configuration option. |
-| [ArkUI_ErrorCode OH_ArkUI_TextMenuItem_SetContent(ArkUI_TextMenuItem\* item, const char\* content)](#oh_arkui_textmenuitem_setcontent) | Sets the title of a text menu item. |
-| [ArkUI_ErrorCode OH_ArkUI_TextMenuItem_GetContent(const ArkUI_TextMenuItem\* item, char\* buffer, int32_t bufferSize, int32_t\* writeLength)](#oh_arkui_textmenuitem_getcontent) | Obtains the title of a text menu item. |
-| [ArkUI_ErrorCode OH_ArkUI_TextMenuItem_SetIcon(ArkUI_TextMenuItem\* item, const char\* icon)](#oh_arkui_textmenuitem_seticon) | Sets the icon path of a text menu item. |
-| [ArkUI_ErrorCode OH_ArkUI_TextMenuItem_GetIcon(const ArkUI_TextMenuItem\* item, char\* buffer, int32_t bufferSize, int32_t\* writeLength)](#oh_arkui_textmenuitem_geticon) | Obtains the icon path of a text menu item. |
-| [ArkUI_ErrorCode OH_ArkUI_TextMenuItem_SetLabelInfo(ArkUI_TextMenuItem\* item, const char\* labelInfo)](#oh_arkui_textmenuitem_setlabelinfo) | Sets the shortcut hint for a text menu item, for example, the shortcut hint for the **Copy** menu item can be set to **Ctrl+C**. |
-| [ArkUI_ErrorCode OH_ArkUI_TextMenuItem_GetLabelInfo(const ArkUI_TextMenuItem\* item, char\* buffer, int32_t bufferSize, int32_t\* writeLength)](#oh_arkui_textmenuitem_getlabelinfo) | Obtains the shortcut hint for a text menu item, for example, the shortcut hint for the **Copy** menu item is typically **Ctrl+C**. |
-| [ArkUI_ErrorCode OH_ArkUI_TextMenuItem_SetId(ArkUI_TextMenuItem\* item, int32_t id)](#oh_arkui_textmenuitem_setid) | Sets the ID of a text menu item. |
-| [ArkUI_ErrorCode OH_ArkUI_TextMenuItem_GetId(const ArkUI_TextMenuItem\* item, int32_t\* id)](#oh_arkui_textmenuitem_getid) | Obtains the ID of a text menu item. |
-| [ArkUI_ErrorCode OH_ArkUI_TextMenuItemArray_GetSize(ArkUI_TextMenuItemArray\* items, int32_t\* size)](#oh_arkui_textmenuitemarray_getsize) | Obtains the size of the text menu item array. |
-| [ArkUI_ErrorCode OH_ArkUI_TextMenuItemArray_GetItem(ArkUI_TextMenuItemArray\* items, int32_t index, ArkUI_TextMenuItem\*\* item)](#oh_arkui_textmenuitemarray_getitem) | Obtains the text menu item at a specified index from the text menu item array. |
-| [ArkUI_ErrorCode OH_ArkUI_TextMenuItemArray_Insert(ArkUI_TextMenuItemArray\* items, ArkUI_TextMenuItem\* item, int32_t index)](#oh_arkui_textmenuitemarray_insert) | Inserts a text menu item at a specified index into the text menu item array. |
-| [ArkUI_ErrorCode OH_ArkUI_TextMenuItemArray_Erase(ArkUI_TextMenuItemArray\* items, int32_t index)](#oh_arkui_textmenuitemarray_erase) | Deletes the text menu item at a specified index from the text menu item array. |
-| [ArkUI_ErrorCode OH_ArkUI_TextMenuItemArray_Clear(ArkUI_TextMenuItemArray\* items)](#oh_arkui_textmenuitemarray_clear) | Clears all text menu items in the text menu item array. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditMenuOptions_RegisterOnCreateMenuCallback(ArkUI_TextEditMenuOptions\* editMenuOptions, void\* userData, ArkUI_TextCreateMenuCallback cb)](#oh_arkui_texteditmenuoptions_registeroncreatemenucallback) | Registers the callback for creating text menus. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditMenuOptions_RegisterOnPrepareMenuCallback(ArkUI_TextEditMenuOptions\* editMenuOptions, void\* userData, ArkUI_TextPrepareMenuCallback cb)](#oh_arkui_texteditmenuoptions_registeronpreparemenucallback) | Registers the callback for preparing text menus. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditMenuOptions_RegisterOnMenuItemClickCallback(ArkUI_TextEditMenuOptions\* editMenuOptions, void\* userData, ArkUI_TextMenuItemClickCallback cb)](#oh_arkui_texteditmenuoptions_registeronmenuitemclickcallback) | Registers the callback for text menu item clicks. |
-| [ArkUI_ErrorCode OH_ArkUI_TextSelectionMenuOptions_SetSpanType(ArkUI_TextSelectionMenuOptions\* selectionMenuOptions, ArkUI_TextSpanType textSpanType)](#oh_arkui_textselectionmenuoptions_setspantype) | Sets the text recognition type of a custom text selection menu. |
-| [ArkUI_ErrorCode OH_ArkUI_TextSelectionMenuOptions_GetSpanType(ArkUI_TextSelectionMenuOptions\* selectionMenuOptions, ArkUI_TextSpanType\* spanType)](#oh_arkui_textselectionmenuoptions_getspantype) | Obtains the text recognition type of a custom text selection menu. |
-| [ArkUI_ErrorCode OH_ArkUI_TextSelectionMenuOptions_SetContentNode(ArkUI_TextSelectionMenuOptions\* selectionMenuOptions, ArkUI_NodeHandle node)](#oh_arkui_textselectionmenuoptions_setcontentnode) | Sets the content node of a custom text selection menu. |
-| [ArkUI_ErrorCode OH_ArkUI_TextSelectionMenuOptions_GetContentNode(ArkUI_TextSelectionMenuOptions\* selectionMenuOptions, ArkUI_NodeHandle\* node)](#oh_arkui_textselectionmenuoptions_getcontentnode) | Obtains the content node of a custom text selection menu. |
-| [ArkUI_ErrorCode OH_ArkUI_TextSelectionMenuOptions_SetResponseType(ArkUI_TextSelectionMenuOptions\* selectionMenuOptions, ArkUI_TextResponseType responseType)](#oh_arkui_textselectionmenuoptions_setresponsetype) | Sets the response type of a custom text selection menu. |
-| [ArkUI_ErrorCode OH_ArkUI_TextSelectionMenuOptions_GetResponseType(ArkUI_TextSelectionMenuOptions\* selectionMenuOptions, ArkUI_TextResponseType\* responseType)](#oh_arkui_textselectionmenuoptions_getresponsetype) | Obtains the response type of a custom text selection menu. |
-| [ArkUI_ErrorCode OH_ArkUI_TextSelectionMenuOptions_RegisterOnMenuShowCallback(ArkUI_TextSelectionMenuOptions\* selectionMenuOptions, void\* userData, void (\*callback)(int32_t start, int32_t end, void\* userData))](#oh_arkui_textselectionmenuoptions_registeronmenushowcallback) | Registers the callback for the event of showing a custom text selection menu. |
-| [ArkUI_ErrorCode OH_ArkUI_TextSelectionMenuOptions_RegisterOnMenuHideCallback(ArkUI_TextSelectionMenuOptions\* selectionMenuOptions, void\* userData, void (\*callback)(int32_t start, int32_t end, void\* userData))](#oh_arkui_textselectionmenuoptions_registeronmenuhidecallback) | Registers the callback for the event of hiding a custom text selection menu. |
-| [ArkUI_SelectionOptions\* OH_ArkUI_SelectionOptions_Create()](#oh_arkui_selectionoptions_create) | Creates a selection option. |
-| [void OH_ArkUI_SelectionOptions_Dispose(ArkUI_SelectionOptions\* options)](#oh_arkui_selectionoptions_dispose) | Releases a selection option object. |
-| [void OH_ArkUI_SelectionOptions_SetMenuPolicy(ArkUI_SelectionOptions\* options, ArkUI_MenuPolicy menuPolicy)](#oh_arkui_selectionoptions_setmenupolicy) | Sets the menu pop-up policy for selection options. |
-| [ArkUI_MenuPolicy OH_ArkUI_SelectionOptions_GetMenuPolicy(ArkUI_SelectionOptions\* options)](#oh_arkui_selectionoptions_getmenupolicy) | Obtains the menu pop-up policy for selection options. |
-| [ArkUI_SelectedDragPreviewStyle\* OH_ArkUI_SelectedDragPreviewStyle_Create()](#oh_arkui_selecteddragpreviewstyle_create) | Creates a preview style shown when dragging selected text. |
-| [void OH_ArkUI_SelectedDragPreviewStyle_Dispose(ArkUI_SelectedDragPreviewStyle\* config)](#oh_arkui_selecteddragpreviewstyle_dispose) | Destroys the preview style shown when dragging selected text. |
-| [void OH_ArkUI_SelectedDragPreviewStyle_SetColor(ArkUI_SelectedDragPreviewStyle\* config, uint32_t color)](#oh_arkui_selecteddragpreviewstyle_setcolor) | Sets the background color of the preview style shown when dragging selected text. |
-| [uint32_t OH_ArkUI_SelectedDragPreviewStyle_GetColor(ArkUI_SelectedDragPreviewStyle\* config)](#oh_arkui_selecteddragpreviewstyle_getcolor) | Obtains the background color of the preview style shown when dragging selected text. |
-| [ArkUI_ErrorCode OH_ArkUI_DecorationStyleOptions_SetTextDecorationType(OH_ArkUI_DecorationStyleOptions\* options, ArkUI_TextDecorationType type)](#oh_arkui_decorationstyleoptions_settextdecorationtype) | Sets the decoration type of the decorative line style. |
-| [ArkUI_ErrorCode OH_ArkUI_DecorationStyleOptions_GetTextDecorationType(OH_ArkUI_DecorationStyleOptions\* options, ArkUI_TextDecorationType\* type)](#oh_arkui_decorationstyleoptions_gettextdecorationtype) | Obtains the decoration type of the decorative line style. |
-| [ArkUI_ErrorCode OH_ArkUI_DecorationStyleOptions_SetColor(OH_ArkUI_DecorationStyleOptions\* options, uint32_t color)](#oh_arkui_decorationstyleoptions_setcolor) | Sets the color of the decorative line. |
-| [ArkUI_ErrorCode OH_ArkUI_DecorationStyleOptions_GetColor(OH_ArkUI_DecorationStyleOptions\* options, uint32_t\* color)](#oh_arkui_decorationstyleoptions_getcolor) | Obtains the color of the decorative line. |
-| [ArkUI_ErrorCode OH_ArkUI_DecorationStyleOptions_SetTextDecorationStyle(OH_ArkUI_DecorationStyleOptions\* options, ArkUI_TextDecorationStyle style)](#oh_arkui_decorationstyleoptions_settextdecorationstyle) | Sets the style of the decorative line. |
-| [ArkUI_ErrorCode OH_ArkUI_DecorationStyleOptions_GetTextDecorationStyle(OH_ArkUI_DecorationStyleOptions\* options, ArkUI_TextDecorationStyle\* style)](#oh_arkui_decorationstyleoptions_gettextdecorationstyle) | Obtains the style of the decorative line. |
-| [ArkUI_ErrorCode OH_ArkUI_DecorationStyleOptions_SetThicknessScale(OH_ArkUI_DecorationStyleOptions\* options, float thicknessScale)](#oh_arkui_decorationstyleoptions_setthicknessscale) | Sets the scale factor of the decorative line thickness. |
-| [ArkUI_ErrorCode OH_ArkUI_DecorationStyleOptions_GetThicknessScale(OH_ArkUI_DecorationStyleOptions\* options, float\* thicknessScale)](#oh_arkui_decorationstyleoptions_getthicknessscale) | Obtains the scale factor of the decorative line thickness. |
-| [ArkUI_ErrorCode OH_ArkUI_TextDataDetectorConfig_SetTypes(OH_ArkUI_TextDataDetectorConfig\* config, const ArkUI_TextDataDetectorType\* types, int32_t length)](#oh_arkui_textdatadetectorconfig_settypes) | Sets the types of the text entity recognition configuration. |
-| [ArkUI_ErrorCode OH_ArkUI_TextDataDetectorConfig_GetTypes(OH_ArkUI_TextDataDetectorConfig\* config, ArkUI_TextDataDetectorType\* buffer, int32_t bufferSize, int32_t\* writeLength)](#oh_arkui_textdatadetectorconfig_gettypes) | Obtains the types of the text entity recognition configuration. |
-| [ArkUI_ErrorCode OH_ArkUI_TextDataDetectorConfig_RegisterOnDetectResultUpdateCallback(OH_ArkUI_TextDataDetectorConfig\* config, void\* userData, void (\*callback)(const char\* result, int32_t length, void\* userData))](#oh_arkui_textdatadetectorconfig_registerondetectresultupdatecallback) | Sets the callback for text entity recognition result updates. |
-| [ArkUI_ErrorCode OH_ArkUI_TextDataDetectorConfig_SetColor(OH_ArkUI_TextDataDetectorConfig\* config, uint32_t color)](#oh_arkui_textdatadetectorconfig_setcolor) | Sets the color of the recognized content. |
-| [ArkUI_ErrorCode OH_ArkUI_TextDataDetectorConfig_GetColor(OH_ArkUI_TextDataDetectorConfig\* config, uint32_t\* color)](#oh_arkui_textdatadetectorconfig_getcolor) | Obtains the color of the recognized content. |
-| [ArkUI_ErrorCode OH_ArkUI_TextDataDetectorConfig_SetDecorationStyleOptions(OH_ArkUI_TextDataDetectorConfig\* config, OH_ArkUI_DecorationStyleOptions\* decoration)](#oh_arkui_textdatadetectorconfig_setdecorationstyleoptions) | Sets the decoration style of the recognized content. |
-| [ArkUI_ErrorCode OH_ArkUI_TextDataDetectorConfig_GetDecorationStyleOptions(OH_ArkUI_TextDataDetectorConfig\* config, OH_ArkUI_DecorationStyleOptions\* decoration)](#oh_arkui_textdatadetectorconfig_getdecorationstyleoptions) | Obtains the decoration style of the recognized content. |
-| [ArkUI_ErrorCode OH_ArkUI_TextDataDetectorConfig_SetEnablePreviewMenu(OH_ArkUI_TextDataDetectorConfig\* config, bool enablePreviewMenu)](#oh_arkui_textdatadetectorconfig_setenablepreviewmenu) | Sets whether to display the preview menu when the recognized content is long-pressed. |
-| [ArkUI_ErrorCode OH_ArkUI_TextDataDetectorConfig_GetEnablePreviewMenu(OH_ArkUI_TextDataDetectorConfig\* config, bool\* enablePreviewMenu)](#oh_arkui_textdatadetectorconfig_getenablepreviewmenu) | Obtains whether the preview menu is displayed when the recognized content is long-pressed. |
-| [ArkUI_ErrorCode OH_ArkUI_TextController_SetStyledString(OH_ArkUI_TextController\* controller, ArkUI_StyledString_Descriptor\* descriptor)](#oh_arkui_textcontroller_setstyledstring) | Sets a styled string for the text component. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_SetValue(OH_ArkUI_TextEditorPlaceholderOptions\* options, const char\* value)](#oh_arkui_texteditorplaceholderoptions_setvalue) | Sets the text for the placeholder text options used when there is no input. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_GetValue(OH_ArkUI_TextEditorPlaceholderOptions\* options, char\* buffer, int32_t bufferSize, int32_t\* writeLength)](#oh_arkui_texteditorplaceholderoptions_getvalue) | Obtains the text for the placeholder text options used when there is no input. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_SetFontSize(OH_ArkUI_TextEditorPlaceholderOptions\* options, float fontSize)](#oh_arkui_texteditorplaceholderoptions_setfontsize) | Sets the font size for the placeholder text options used when there is no input. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_GetFontSize(OH_ArkUI_TextEditorPlaceholderOptions\* options, float\* fontSize)](#oh_arkui_texteditorplaceholderoptions_getfontsize) | Obtains the font size for the placeholder text options used when there is no input. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_SetFontWeight(OH_ArkUI_TextEditorPlaceholderOptions\* options, uint32_t fontWeight)](#oh_arkui_texteditorplaceholderoptions_setfontweight) | Sets the font weight for the placeholder text options used when there is no input. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_GetFontWeight(OH_ArkUI_TextEditorPlaceholderOptions\* options, uint32_t\* fontWeight)](#oh_arkui_texteditorplaceholderoptions_getfontweight) | Obtains the font weight for the placeholder text options used when there is no input. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_SetFontFamily(OH_ArkUI_TextEditorPlaceholderOptions\* options, const char\* fontFamily)](#oh_arkui_texteditorplaceholderoptions_setfontfamily) | Sets the font family for the placeholder text options used when there is no input. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_GetFontFamily(OH_ArkUI_TextEditorPlaceholderOptions\* options, char\* buffer, int32_t bufferSize, int32_t\* writeLength)](#oh_arkui_texteditorplaceholderoptions_getfontfamily) | Obtains the font family for the placeholder text options used when there is no input. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_SetFontStyle(OH_ArkUI_TextEditorPlaceholderOptions\* options, ArkUI_FontStyle fontStyle)](#oh_arkui_texteditorplaceholderoptions_setfontstyle) | Sets the font style for the placeholder text options used when there is no input. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_GetFontStyle(OH_ArkUI_TextEditorPlaceholderOptions\* options, ArkUI_FontStyle\* fontStyle)](#oh_arkui_texteditorplaceholderoptions_getfontstyle) | Obtains the font style for the placeholder text options used when there is no input. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_SetFontColor(OH_ArkUI_TextEditorPlaceholderOptions\* options, uint32_t fontColor)](#oh_arkui_texteditorplaceholderoptions_setfontcolor) | Sets the font color for the placeholder text options used when there is no input. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_GetFontColor(OH_ArkUI_TextEditorPlaceholderOptions\* options, uint32_t\* fontColor)](#oh_arkui_texteditorplaceholderoptions_getfontcolor) | Obtains the font color for the placeholder text options used when there is no input. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_SetCaretOffset(OH_ArkUI_TextEditorStyledStringController\* controller, int32_t caretOffset)](#oh_arkui_texteditorstyledstringcontroller_setcaretoffset) | Sets the caret offset using the styled string controller. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_GetCaretOffset(OH_ArkUI_TextEditorStyledStringController\* controller, int32_t\* caretOffset)](#oh_arkui_texteditorstyledstringcontroller_getcaretoffset) | Obtains the caret offset using the styled string controller. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_SetSelection(OH_ArkUI_TextEditorStyledStringController\* controller, uint32_t start, uint32_t end, ArkUI_MenuPolicy menuPolicy)](#oh_arkui_texteditorstyledstringcontroller_setselection) | Sets the selected area using the styled string controller. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_IsEditing(OH_ArkUI_TextEditorStyledStringController\* controller, bool\* isEditing)](#oh_arkui_texteditorstyledstringcontroller_isediting) | Obtains the editing status of the text editor using the styled string controller. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_StopEditing(OH_ArkUI_TextEditorStyledStringController\* controller)](#oh_arkui_texteditorstyledstringcontroller_stopediting) | Exits the editing status of the text editor using the styled string controller. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_GetPreviewText(OH_ArkUI_TextEditorStyledStringController\* controller, uint32_t\* offset, char\* buffer, int32_t bufferSize, int32_t\* writeLength)](#oh_arkui_texteditorstyledstringcontroller_getpreviewtext) | Obtains the preview text using the styled string controller. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_GetCaretRect(OH_ArkUI_TextEditorStyledStringController\* controller, ArkUI_Rect\* rect)](#oh_arkui_texteditorstyledstringcontroller_getcaretrect) | Obtains the caret-selected rectangle using the styled string controller. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_DeleteBackward(OH_ArkUI_TextEditorStyledStringController\* controller)](#oh_arkui_texteditorstyledstringcontroller_deletebackward) | Deletes characters using the styled string controller. If no content is selected, one character before the current caret position is deleted. If content is selected, the selected content is deleted. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_SetTextAlign(OH_ArkUI_TextEditorParagraphStyle\* style, ArkUI_TextAlignment align)](#oh_arkui_texteditorparagraphstyle_settextalign) | Sets the text alignment mode in the paragraph style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_GetTextAlign(OH_ArkUI_TextEditorParagraphStyle\* style, ArkUI_TextAlignment\* align)](#oh_arkui_texteditorparagraphstyle_gettextalign) | Obtains the text alignment mode in the paragraph style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_SetLeadingMarginPixelMap(OH_ArkUI_TextEditorParagraphStyle\* style, struct OH_PixelmapNative\* pixelmap)](#oh_arkui_texteditorparagraphstyle_setleadingmarginpixelmap) | Sets the PixelMap for paragraph indentation in the paragraph style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_GetLeadingMarginPixelMap(OH_ArkUI_TextEditorParagraphStyle\* style, struct OH_PixelmapNative\*\* pixelmap)](#oh_arkui_texteditorparagraphstyle_getleadingmarginpixelmap) | Obtains the PixelMap for paragraph indentation in the paragraph style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_SetLeadingMarginWidth(OH_ArkUI_TextEditorParagraphStyle\* style, uint32_t width)](#oh_arkui_texteditorparagraphstyle_setleadingmarginwidth) | Sets the width for paragraph indentation in the paragraph style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_GetLeadingMarginWidth(OH_ArkUI_TextEditorParagraphStyle\* style, uint32_t\* width)](#oh_arkui_texteditorparagraphstyle_getleadingmarginwidth) | Obtains the width for paragraph indentation in the paragraph style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_SetLeadingMarginHeight(OH_ArkUI_TextEditorParagraphStyle\* style, uint32_t height)](#oh_arkui_texteditorparagraphstyle_setleadingmarginheight) | Sets the height for paragraph indentation in the paragraph style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_GetLeadingMarginHeight(OH_ArkUI_TextEditorParagraphStyle\* style, uint32_t\* height)](#oh_arkui_texteditorparagraphstyle_getleadingmarginheight) | Obtains the height for paragraph indentation in the paragraph style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_SetWordBreak(OH_ArkUI_TextEditorParagraphStyle\* style, ArkUI_WordBreak wordBreak)](#oh_arkui_texteditorparagraphstyle_setwordbreak) | Sets the word breaking mode in the paragraph style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_GetWordBreak(OH_ArkUI_TextEditorParagraphStyle\* style, ArkUI_WordBreak\* wordBreak)](#oh_arkui_texteditorparagraphstyle_getwordbreak) | Obtains the word breaking mode in the paragraph style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_SetLineBreakStrategy(OH_ArkUI_TextEditorParagraphStyle\* style, OH_ArkUI_LineBreakStrategy lineBreakStrategy)](#oh_arkui_texteditorparagraphstyle_setlinebreakstrategy) | Sets the line breaking strategy in the paragraph style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_GetLineBreakStrategy(OH_ArkUI_TextEditorParagraphStyle\* style, OH_ArkUI_LineBreakStrategy\* lineBreakStrategy)](#oh_arkui_texteditorparagraphstyle_getlinebreakstrategy) | Obtains the line breaking strategy in the paragraph style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_SetParagraphSpacing(OH_ArkUI_TextEditorParagraphStyle\* style, uint32_t paragraphSpacing)](#oh_arkui_texteditorparagraphstyle_setparagraphspacing) | Sets the paragraph spacing in the paragraph style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_GetParagraphSpacing(OH_ArkUI_TextEditorParagraphStyle\* style, uint32_t\* paragraphSpacing)](#oh_arkui_texteditorparagraphstyle_getparagraphspacing) | Obtains the paragraph spacing in the paragraph style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_SetTextVerticalAlign(OH_ArkUI_TextEditorParagraphStyle\* style, ArkUI_TextVerticalAlignment verticalAlignment)](#oh_arkui_texteditorparagraphstyle_settextverticalalign) | Sets the text vertical alignment mode in the paragraph style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_GetTextVerticalAlign(OH_ArkUI_TextEditorParagraphStyle\* style, ArkUI_TextVerticalAlignment\* verticalAlignment)](#oh_arkui_texteditorparagraphstyle_gettextverticalalign) | Obtains the text vertical alignment mode in the paragraph style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_SetTextDirection(OH_ArkUI_TextEditorParagraphStyle\* style, ArkUI_TextDirection textDirection)](#oh_arkui_texteditorparagraphstyle_settextdirection) | Sets the text direction in the paragraph style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_GetTextDirection(OH_ArkUI_TextEditorParagraphStyle\* style, ArkUI_TextDirection\* textDirection)](#oh_arkui_texteditorparagraphstyle_gettextdirection) | Obtains the text direction in the paragraph style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_SetTypingParagraphStyle(OH_ArkUI_TextEditorStyledStringController\* controller, OH_ArkUI_TextEditorParagraphStyle\* style)](#oh_arkui_texteditorstyledstringcontroller_settypingparagraphstyle) | Sets the typing paragraph style using the styled string controller. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetFontColor(OH_ArkUI_TextEditorTextStyle\* style, uint32_t color)](#oh_arkui_texteditortextstyle_setfontcolor) | Sets the font color of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetFontColor(OH_ArkUI_TextEditorTextStyle\* style, uint32_t\* color)](#oh_arkui_texteditortextstyle_getfontcolor) | Obtains the font color of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetFontSize(OH_ArkUI_TextEditorTextStyle\* style, float size)](#oh_arkui_texteditortextstyle_setfontsize) | Sets the font size of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetFontSize(OH_ArkUI_TextEditorTextStyle\* style, float\* size)](#oh_arkui_texteditortextstyle_getfontsize) | Obtains the font size of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetFontStyle(OH_ArkUI_TextEditorTextStyle\* style, ArkUI_FontStyle fontStyle)](#oh_arkui_texteditortextstyle_setfontstyle) | Sets the font style of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetFontStyle(OH_ArkUI_TextEditorTextStyle\* style, ArkUI_FontStyle\* fontStyle)](#oh_arkui_texteditortextstyle_getfontstyle) | Obtains the font style of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetFontWeight(OH_ArkUI_TextEditorTextStyle\* style, uint32_t fontWeight)](#oh_arkui_texteditortextstyle_setfontweight) | Sets the font weight of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetFontWeight(OH_ArkUI_TextEditorTextStyle\* style, uint32_t\* fontWeight)](#oh_arkui_texteditortextstyle_getfontweight) | Obtains the font weight of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetFontFamily(OH_ArkUI_TextEditorTextStyle\* style, const char\* fontFamily)](#oh_arkui_texteditortextstyle_setfontfamily) | Sets the font family of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetFontFamily(OH_ArkUI_TextEditorTextStyle\* style, char\* buffer, int32_t bufferSize, int32_t\* writeLength)](#oh_arkui_texteditortextstyle_getfontfamily) | Obtains the font family of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetDecoration(OH_ArkUI_TextEditorTextStyle\* style, OH_ArkUI_DecorationStyleOptions\* options)](#oh_arkui_texteditortextstyle_setdecoration) | Sets the text decoration options of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetDecoration(OH_ArkUI_TextEditorTextStyle\* style, OH_ArkUI_DecorationStyleOptions\* options)](#oh_arkui_texteditortextstyle_getdecoration) | Obtains the text decoration options of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetTextShadows(OH_ArkUI_TextEditorTextStyle\* style, const OH_ArkUI_ShadowOptions\*\* options, int32_t length)](#oh_arkui_texteditortextstyle_settextshadows) | Sets the text shadow options of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetTextShadows(OH_ArkUI_TextEditorTextStyle\* style, OH_ArkUI_ShadowOptions\*\* shadowOptions, uint32_t shadowOptionsSize, uint32_t\* writeLength)](#oh_arkui_texteditortextstyle_gettextshadows) | Obtains the text shadow options of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetLineHeight(OH_ArkUI_TextEditorTextStyle\* style, int32_t lineHeight)](#oh_arkui_texteditortextstyle_setlineheight) | Sets the line height of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetLineHeight(OH_ArkUI_TextEditorTextStyle\* style, int32_t\* lineHeight)](#oh_arkui_texteditortextstyle_getlineheight) | Obtains the line height of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetLetterSpacing(OH_ArkUI_TextEditorTextStyle\* style, int32_t letterSpacing)](#oh_arkui_texteditortextstyle_setletterspacing) | Sets the letter spacing of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetLetterSpacing(OH_ArkUI_TextEditorTextStyle\* style, int32_t\* letterSpacing)](#oh_arkui_texteditortextstyle_getletterspacing) | Obtains the letter spacing of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetFontFeature(OH_ArkUI_TextEditorTextStyle\* style, const char\* fontFeature)](#oh_arkui_texteditortextstyle_setfontfeature) | Sets the font feature of the text style, such as monospaced digits. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetFontFeature(OH_ArkUI_TextEditorTextStyle\* style, char\* buffer, int32_t bufferSize, int32_t\* writeLength)](#oh_arkui_texteditortextstyle_getfontfeature) | Obtains the font feature of the text style, such as monospaced digits. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetHalfLeading(OH_ArkUI_TextEditorTextStyle\* style, bool halfLeading)](#oh_arkui_texteditortextstyle_sethalfleading) | Sets whether to evenly distribute the line spacing to the top and bottom of each line in the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetHalfLeading(OH_ArkUI_TextEditorTextStyle\* style, bool\* halfLeading)](#oh_arkui_texteditortextstyle_gethalfleading) | Obtains whether the line spacing is evenly distributed to the top and bottom of each line in the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetTextBackgroundColor(OH_ArkUI_TextEditorTextStyle\* style, uint32_t color)](#oh_arkui_texteditortextstyle_settextbackgroundcolor) | Sets the text background color of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetTextBackgroundColor(OH_ArkUI_TextEditorTextStyle\* style, uint32_t\* color)](#oh_arkui_texteditortextstyle_gettextbackgroundcolor) | Obtains the text background color of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetTextBackgroundRadius(OH_ArkUI_TextEditorTextStyle\* style, float topLeft, float topRight, float bottomLeft, float bottomRight)](#oh_arkui_texteditortextstyle_settextbackgroundradius) | Sets the radius of the rounded corner of the text background of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetTextBackgroundRadius(OH_ArkUI_TextEditorTextStyle\* style, float\* topLeft, float\* topRight, float\* bottomLeft, float\* bottomRight)](#oh_arkui_texteditortextstyle_gettextbackgroundradius) | Obtains the radius of the rounded corner of the text background of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetTextBackgroundBorderWidth(OH_ArkUI_TextEditorTextStyle\* style, float borderWidth)](#oh_arkui_texteditortextstyle_settextbackgroundborderwidth) | Sets the text background border width of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetTextBackgroundBorderWidth(OH_ArkUI_TextEditorTextStyle\* style, float\* borderWidth)](#oh_arkui_texteditortextstyle_gettextbackgroundborderwidth) | Obtains the text background border width of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetTextBackgroundBorderColor(OH_ArkUI_TextEditorTextStyle\* style, uint32_t borderColor)](#oh_arkui_texteditortextstyle_settextbackgroundbordercolor) | Sets the text background border color of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetTextBackgroundBorderColor(OH_ArkUI_TextEditorTextStyle\* style, uint32_t\* borderColor)](#oh_arkui_texteditortextstyle_gettextbackgroundbordercolor) | Obtains the text background border color of the text style. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_SetTypingStyle(OH_ArkUI_TextEditorStyledStringController\* controller, OH_ArkUI_TextEditorTextStyle\* style)](#oh_arkui_texteditorstyledstringcontroller_settypingstyle) | Sets the typing style using the styled string controller. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_GetTypingStyle(OH_ArkUI_TextEditorStyledStringController\* controller, OH_ArkUI_TextEditorTextStyle\* style)](#oh_arkui_texteditorstyledstringcontroller_gettypingstyle) | Obtains the typing style using the styled string controller. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_SetSpanType(OH_ArkUI_TextEditorSelectionMenuOptions\* options, OH_ArkUI_TextEditorSpanType textEditorSpanType)](#oh_arkui_texteditorselectionmenuoptions_setspantype) | Sets the span type of the text selection menu in the text editor. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_GetSpanType(OH_ArkUI_TextEditorSelectionMenuOptions\* options, OH_ArkUI_TextEditorSpanType\* textEditorSpanType)](#oh_arkui_texteditorselectionmenuoptions_getspantype) | Obtains the span type of the text selection menu in the text editor. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_SetContentNode(OH_ArkUI_TextEditorSelectionMenuOptions\* options, ArkUI_NodeHandle node)](#oh_arkui_texteditorselectionmenuoptions_setcontentnode) | Sets the content node of the text selection menu in the text editor. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_GetContentNode(OH_ArkUI_TextEditorSelectionMenuOptions\* options, ArkUI_NodeHandle\* node)](#oh_arkui_texteditorselectionmenuoptions_getcontentnode) | Obtains the content node of the text selection menu in the text editor. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_SetResponseType(OH_ArkUI_TextEditorSelectionMenuOptions\* options, OH_ArkUI_TextEditorResponseType responseType)](#oh_arkui_texteditorselectionmenuoptions_setresponsetype) | Sets the response type of the text selection menu in the text editor. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_GetResponseType(OH_ArkUI_TextEditorSelectionMenuOptions\* options, OH_ArkUI_TextEditorResponseType\* responseType)](#oh_arkui_texteditorselectionmenuoptions_getresponsetype) | Obtains the response type of the text selection menu in the text editor. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_SetMenuType(OH_ArkUI_TextEditorSelectionMenuOptions\* options, OH_ArkUI_TextMenuType menuType)](#oh_arkui_texteditorselectionmenuoptions_setmenutype) | Sets the type of the text selection menu in the text editor. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_GetMenuType(OH_ArkUI_TextEditorSelectionMenuOptions\* options, OH_ArkUI_TextMenuType\* menuType)](#oh_arkui_texteditorselectionmenuoptions_getmenutype) | Obtains the type of the text selection menu in the text editor. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_RegisterOnMenuShowCallback(OH_ArkUI_TextEditorSelectionMenuOptions\* options, void\* userData, void (\*callback)(int32_t start, int32_t end, void\* callbackUserData))](#oh_arkui_texteditorselectionmenuoptions_registeronmenushowcallback) | Sets the callback triggered when the text selection menu is displayed. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_RegisterOnMenuHideCallback(OH_ArkUI_TextEditorSelectionMenuOptions\* options, void\* userData, void (\*callback)(int32_t start, int32_t end, void\* callbackUserData))](#oh_arkui_texteditorselectionmenuoptions_registeronmenuhidecallback) | Sets the callback triggered when the text selection menu is hidden. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_RegisterOnMenuAppearCallback(OH_ArkUI_TextEditorSelectionMenuOptions\* options, void\* userData, void (\*callback)(int32_t start, int32_t end, void\* callbackUserData))](#oh_arkui_texteditorselectionmenuoptions_registeronmenuappearcallback) | Sets the callback triggered when the text selection menu appears. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_RegisterOnMenuDisappearCallback(OH_ArkUI_TextEditorSelectionMenuOptions\* options, void\* userData, void (\*callback)(void\* callbackUserData))](#oh_arkui_texteditorselectionmenuoptions_registeronmenudisappearcallback) | Sets the callback triggered when the text selection menu disappears. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_SetHapticFeedbackMode(OH_ArkUI_TextEditorSelectionMenuOptions\* options, OH_ArkUI_HapticFeedbackMode mode)](#oh_arkui_texteditorselectionmenuoptions_sethapticfeedbackmode) | Sets the haptic feedback mode of the text selection menu in the text editor. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_GetHapticFeedbackMode(OH_ArkUI_TextEditorSelectionMenuOptions\* options, OH_ArkUI_HapticFeedbackMode\* mode)](#oh_arkui_texteditorselectionmenuoptions_gethapticfeedbackmode) | Obtains the haptic feedback mode of the text selection menu in the text editor. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_CloseSelectionMenu(OH_ArkUI_TextEditorStyledStringController\* controller)](#oh_arkui_texteditorstyledstringcontroller_closeselectionmenu) | Closes the text selection menu of the styled string controller in the text editor. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_GetSelection(const OH_ArkUI_TextEditorStyledStringController\* controller, uint32_t\* start, uint32_t\* end)](#oh_arkui_texteditorstyledstringcontroller_getselection) | Obtains the selected area using the styled string controller. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_SetStyledString(const OH_ArkUI_TextEditorStyledStringController\* controller, const ArkUI_StyledString_Descriptor\* descriptor)](#oh_arkui_texteditorstyledstringcontroller_setstyledstring) | Sets the styled string displayed using the styled string controller. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_GetStyledString(const OH_ArkUI_TextEditorStyledStringController\* controller, ArkUI_StyledString_Descriptor\* descriptor)](#oh_arkui_texteditorstyledstringcontroller_getstyledstring) | Obtains the styled string displayed using the styled string controller. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_SetStyledPlaceholder(const OH_ArkUI_TextEditorStyledStringController\* controller, const ArkUI_StyledString_Descriptor\* descriptor)](#oh_arkui_texteditorstyledstringcontroller_setstyledplaceholder) | Sets the placeholder text in the styled string style using the styled string controller. |
-| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_ScrollToVisible(const OH_ArkUI_TextEditorStyledStringController\* controller, int32_t start, int32_t end)](#oh_arkui_texteditorstyledstringcontroller_scrolltovisible) | Scrolls the content within the range from the specified start index to the end index to the visible area using the styled string controller. |
-| [ArkUI_ErrorCode OH_ArkUI_PickerIndicatorStyle_ConfigureBackground(ArkUI_PickerIndicatorStyle\* style, ArkUI_PickerIndicatorBackground\* background)](#oh_arkui_pickerindicatorstyle_configurebackground) | Sets the background style. This API takes effect only when the type of the selected item indicator is [ARKUI_PICKER_INDICATOR_BACKGROUND](capi-picker-h.md#arkui_pickerindicatortype). |
-| [ArkUI_ErrorCode OH_ArkUI_PickerIndicatorStyle_ConfigureDivider(ArkUI_PickerIndicatorStyle\* style, ArkUI_PickerIndicatorDivider\* divider)](#oh_arkui_pickerindicatorstyle_configuredivider) | Sets the divider style. This API takes effect only when the type of the selected item indicator is [ARKUI_PICKER_INDICATOR_DIVIDER](capi-picker-h.md#arkui_pickerindicatortype). |
-| [void OH_ArkUI_CrossLanguageOption_SetTreeOperatingStatus(ArkUI_CrossLanguageOption\* option, OH_ArkUI_CrossLanguageOperatingStatus status)](#oh_arkui_crosslanguageoption_settreeoperatingstatus) | Sets the node tree operation state of a cross-language configuration option. |
-| [OH_ArkUI_CrossLanguageOperatingStatus OH_ArkUI_CrossLanguageOption_GetTreeOperatingStatus(ArkUI_CrossLanguageOption\* option)](#oh_arkui_crosslanguageoption_gettreeoperatingstatus) | Obtains the node tree operation state of a cross-language configuration option. |
-| [OH_ArkUI_LinearGradientOptions\* OH_ArkUI_LinearGradientOptions_Create()](#oh_arkui_lineargradientoptions_create) | Creates an object for linear gradient effect options. |
-| [void OH_ArkUI_LinearGradientOptions_Destroy(OH_ArkUI_LinearGradientOptions\* options)](#oh_arkui_lineargradientoptions_destroy) | Destroys the object for linear gradient effect options. |
-| [ArkUI_ErrorCode OH_ArkUI_LinearGradientOptions_SetAngle(OH_ArkUI_LinearGradientOptions\* options, float angle)](#oh_arkui_lineargradientoptions_setangle) | Sets the angle in linear gradient effect options. |
-| [ArkUI_ErrorCode OH_ArkUI_LinearGradientOptions_GetAngle(const OH_ArkUI_LinearGradientOptions\* options, float\* angle)](#oh_arkui_lineargradientoptions_getangle) | Obtains the angle in linear gradient effect options. |
-| [ArkUI_ErrorCode OH_ArkUI_LinearGradientOptions_SetDirection(OH_ArkUI_LinearGradientOptions\* options, ArkUI_LinearGradientDirection direction)](#oh_arkui_lineargradientoptions_setdirection) | Sets the direction in linear gradient effect options. |
-| [ArkUI_ErrorCode OH_ArkUI_LinearGradientOptions_GetDirection(const OH_ArkUI_LinearGradientOptions\* options, ArkUI_LinearGradientDirection\* direction)](#oh_arkui_lineargradientoptions_getdirection) | Obtains the direction in linear gradient effect options. |
-| [ArkUI_ErrorCode OH_ArkUI_LinearGradientOptions_SetRepeating(OH_ArkUI_LinearGradientOptions\* options, bool repeating)](#oh_arkui_lineargradientoptions_setrepeating) | Sets whether the color is repeated in linear gradient effect options. |
-| [ArkUI_ErrorCode OH_ArkUI_LinearGradientOptions_GetRepeating(const OH_ArkUI_LinearGradientOptions\* options, bool\* repeating)](#oh_arkui_lineargradientoptions_getrepeating) | Obtains whether the color is repeated in linear gradient effect options. |
-| [ArkUI_ErrorCode OH_ArkUI_LinearGradientOptions_SetColorStop(OH_ArkUI_LinearGradientOptions\* options, const uint32_t\* colors, const float\* stops, int32_t colorsAndStopsSize)](#oh_arkui_lineargradientoptions_setcolorstop) | Sets the color stop in linear gradient effect options. |
-| [ArkUI_ErrorCode OH_ArkUI_LinearGradientOptions_GetColorStop(const OH_ArkUI_LinearGradientOptions\* options, uint32_t\* colors, float\* stops, int32_t colorsAndStopsSize, int32_t\* writeLength)](#oh_arkui_lineargradientoptions_getcolorstop) | Obtains the color stop in linear gradient effect options. |
-| [OH_ArkUI_RadialGradientOptions\* OH_ArkUI_RadialGradientOptions_Create()](#oh_arkui_radialgradientoptions_create) | Creates an object for radial gradient effect options. |
-| [void OH_ArkUI_RadialGradientOptions_Destroy(OH_ArkUI_RadialGradientOptions\* options)](#oh_arkui_radialgradientoptions_destroy) | Destroys the object for radial gradient effect options. |
-| [ArkUI_ErrorCode OH_ArkUI_RadialGradientOptions_SetCenterX(OH_ArkUI_RadialGradientOptions\* options, float centerX)](#oh_arkui_radialgradientoptions_setcenterx) | Sets the X coordinate of the center point in radial gradient effect options. |
-| [ArkUI_ErrorCode OH_ArkUI_RadialGradientOptions_GetCenterX(const OH_ArkUI_RadialGradientOptions\* options, float\* centerX)](#oh_arkui_radialgradientoptions_getcenterx) | Obtains the X coordinate of the center point in radial gradient effect options. |
-| [ArkUI_ErrorCode OH_ArkUI_RadialGradientOptions_SetCenterY(OH_ArkUI_RadialGradientOptions\* options, float centerY)](#oh_arkui_radialgradientoptions_setcentery) | Sets the Y coordinate of the center point in radial gradient effect options. |
-| [ArkUI_ErrorCode OH_ArkUI_RadialGradientOptions_GetCenterY(const OH_ArkUI_RadialGradientOptions\* options, float\* centerY)](#oh_arkui_radialgradientoptions_getcentery) | Obtains the Y coordinate of the center point in radial gradient effect options. |
-| [ArkUI_ErrorCode OH_ArkUI_RadialGradientOptions_SetRadius(OH_ArkUI_RadialGradientOptions\* options, float radius)](#oh_arkui_radialgradientoptions_setradius) | Sets the radius in radial gradient effect options. |
-| [ArkUI_ErrorCode OH_ArkUI_RadialGradientOptions_GetRadius(const OH_ArkUI_RadialGradientOptions\* options, float\* radius)](#oh_arkui_radialgradientoptions_getradius) | Obtains the radius in radial gradient effect options. |
-| [ArkUI_ErrorCode OH_ArkUI_RadialGradientOptions_SetRepeating(OH_ArkUI_RadialGradientOptions\* options, bool repeating)](#oh_arkui_radialgradientoptions_setrepeating) | Sets whether the color is repeated in radial gradient effect options. |
-| [ArkUI_ErrorCode OH_ArkUI_RadialGradientOptions_GetRepeating(const OH_ArkUI_RadialGradientOptions\* options, bool\* repeating)](#oh_arkui_radialgradientoptions_getrepeating) | Obtains whether the color is repeated in radial gradient effect options. |
-| [ArkUI_ErrorCode OH_ArkUI_RadialGradientOptions_SetColorStop(OH_ArkUI_RadialGradientOptions\* options, const uint32_t\* colors, const float\* stops, int32_t colorsAndStopsSize)](#oh_arkui_radialgradientoptions_setcolorstop) | Sets the color stop in radial gradient effect options. |
-| [ArkUI_ErrorCode OH_ArkUI_RadialGradientOptions_GetColorStop(const OH_ArkUI_RadialGradientOptions\* options, uint32_t\* colors, float\* stops, int32_t colorsAndStopsSize, int32_t\* writeLength)](#oh_arkui_radialgradientoptions_getcolorstop) | Obtains the color stop in radial gradient effect options. |
+| Name | typedef keyword | Description |
+| -- | -- | -- |
+| [ArkUI_LayoutConstraint\* OH_ArkUI_LayoutConstraint_Create()](#oh_arkui_layoutconstraint_create) | - | Creates layout constraints. After the created layout constraint pointer is used, call [OH_ArkUI_LayoutConstraint_Dispose](capi-native-type-h.md#oh_arkui_layoutconstraint_dispose) to release it. If the pointer is not released, memory leakage may occur. |
+| [ArkUI_LayoutConstraint\* OH_ArkUI_LayoutConstraint_Copy(const ArkUI_LayoutConstraint\* Constraint)](#oh_arkui_layoutconstraint_copy) | - | Performs a deep copy of a layout constraint. The new layout constraint pointer returned by the deep copy is independent of the original pointer. You need to call [OH_ArkUI_LayoutConstraint_Dispose](capi-native-type-h.md#oh_arkui_layoutconstraint_dispose) to release them separately after use. |
+| [void\* OH_ArkUI_LayoutConstraint_Dispose(ArkUI_LayoutConstraint\* Constraint)](#oh_arkui_layoutconstraint_dispose) | - | Disposes of a layout constraint pointer. This API must be used together with [OH_ArkUI_LayoutConstraint_Create](capi-native-type-h.md#oh_arkui_layoutconstraint_create) or [OH_ArkUI_LayoutConstraint_Copy](capi-native-type-h.md#oh_arkui_layoutconstraint_copy). Each layout constraint pointer can be destroyed only once. After being destroyed, the pointer should not be used anymore. |
+| [int32_t OH_ArkUI_LayoutConstraint_GetMaxWidth(const ArkUI_LayoutConstraint\* Constraint)](#oh_arkui_layoutconstraint_getmaxwidth) | - | Obtains the maximum width using a layout constraint. |
+| [int32_t OH_ArkUI_LayoutConstraint_GetMinWidth(const ArkUI_LayoutConstraint\* Constraint)](#oh_arkui_layoutconstraint_getminwidth) | - | Obtains the minimum width using a layout constraint. |
+| [int32_t OH_ArkUI_LayoutConstraint_GetMaxHeight(const ArkUI_LayoutConstraint\* Constraint)](#oh_arkui_layoutconstraint_getmaxheight) | - | Obtains the maximum height using a layout constraint. |
+| [int32_t OH_ArkUI_LayoutConstraint_GetMinHeight(const ArkUI_LayoutConstraint\* Constraint)](#oh_arkui_layoutconstraint_getminheight) | - | Obtains the minimum height using a layout constraint. |
+| [int32_t OH_ArkUI_LayoutConstraint_GetPercentReferenceWidth(const ArkUI_LayoutConstraint\* Constraint)](#oh_arkui_layoutconstraint_getpercentreferencewidth) | - | Obtains the width percentage reference using a layout constraint. |
+| [int32_t OH_ArkUI_LayoutConstraint_GetPercentReferenceHeight(const ArkUI_LayoutConstraint\* Constraint)](#oh_arkui_layoutconstraint_getpercentreferenceheight) | - | Obtains the height percentage reference using a layout constraint. |
+| [void OH_ArkUI_LayoutConstraint_SetMaxWidth(ArkUI_LayoutConstraint\* Constraint, int32_t value)](#oh_arkui_layoutconstraint_setmaxwidth) | - | Sets the maximum width. |
+| [void OH_ArkUI_LayoutConstraint_SetMinWidth(ArkUI_LayoutConstraint\* Constraint, int32_t value)](#oh_arkui_layoutconstraint_setminwidth) | - | Sets the minimum width. |
+| [void OH_ArkUI_LayoutConstraint_SetMaxHeight(ArkUI_LayoutConstraint\* Constraint, int32_t value)](#oh_arkui_layoutconstraint_setmaxheight) | - | Sets the maximum height. |
+| [void OH_ArkUI_LayoutConstraint_SetMinHeight(ArkUI_LayoutConstraint\* Constraint, int32_t value)](#oh_arkui_layoutconstraint_setminheight) | - | Sets the minimum height. |
+| [void OH_ArkUI_LayoutConstraint_SetPercentReferenceWidth(ArkUI_LayoutConstraint\* Constraint, int32_t value)](#oh_arkui_layoutconstraint_setpercentreferencewidth) | - | Sets the width percentage reference. |
+| [void OH_ArkUI_LayoutConstraint_SetPercentReferenceHeight(ArkUI_LayoutConstraint\* Constraint, int32_t value)](#oh_arkui_layoutconstraint_setpercentreferenceheight) | - | Sets the height percentage reference. |
+| [void\* OH_ArkUI_DrawContext_GetCanvas(ArkUI_DrawContext\* context)](#oh_arkui_drawcontext_getcanvas) | - | Obtains the pointer to the canvas for drawing, which can be converted into the [OH_Drawing_Canvas](../../apis-arkgraphics2d/c-apis/capi-drawing-oh-drawing-canvas.md) pointer of the graphics library for drawing. |
+| [ArkUI_IntSize OH_ArkUI_DrawContext_GetSize(ArkUI_DrawContext\* context)](#oh_arkui_drawcontext_getsize) | - | Obtains the size of a drawing area. |
+| [void OH_ArkUI_SwiperDigitIndicator_SetFontWeight(ArkUI_SwiperDigitIndicator \*indicator, ArkUI_FontWeight fontWeight)](#oh_arkui_swiperdigitindicator_setfontweight) | - | Sets the font weight of the digit-style navigation indicator for the **Swiper** component. |
+| [ArkUI_FontWeight OH_ArkUI_SwiperDigitIndicator_GetFontWeight(ArkUI_SwiperDigitIndicator\* indicator)](#oh_arkui_swiperdigitindicator_getfontweight) | - | Obtains the font weight of the digit-style navigation indicator of the **Swiper** component. |
+| [void OH_ArkUI_SwiperDigitIndicator_SetSelectedFontWeight(ArkUI_SwiperDigitIndicator \*indicator, ArkUI_FontWeight selectedFontWeight)](#oh_arkui_swiperdigitindicator_setselectedfontweight) | - | Sets the font weight of the selected digit-style navigation indicator for the **Swiper** component. |
+| [ArkUI_FontWeight OH_ArkUI_SwiperDigitIndicator_GetSelectedFontWeight(ArkUI_SwiperDigitIndicator\* indicator)](#oh_arkui_swiperdigitindicator_getselectedfontweight) | - | Obtains the font weight of the selected digit-style navigation indicator of the **Swiper** component. |
+| [ArkUI_ContentTransitionEffect\* OH_ArkUI_ContentTransitionEffect_Create(int32_t type)](#oh_arkui_contenttransitioneffect_create) | - | Creates a **ContentTransitionEffect** attribute object. |
+| [ArkUI_AccessibilityState\* OH_ArkUI_AccessibilityState_Create(void)](#oh_arkui_accessibilitystate_create) | - | Creates an accessibility state. |
+| [void OH_ArkUI_AccessibilityState_Dispose(ArkUI_AccessibilityState\* state)](#oh_arkui_accessibilitystate_dispose) | - | Disposes of the pointer to an accessibility state. |
+| [void OH_ArkUI_AccessibilityState_SetDisabled(ArkUI_AccessibilityState\* state, int32_t isDisabled)](#oh_arkui_accessibilitystate_setdisabled) | - | Sets whether an accessibility state is disabled. |
+| [int32_t OH_ArkUI_AccessibilityState_IsDisabled(ArkUI_AccessibilityState\* state)](#oh_arkui_accessibilitystate_isdisabled) | - | Obtains whether an accessibility state is disabled. |
+| [void OH_ArkUI_AccessibilityState_SetSelected(ArkUI_AccessibilityState\* state, int32_t isSelected)](#oh_arkui_accessibilitystate_setselected) | - | Sets whether an accessibility state is selected. |
+| [int32_t OH_ArkUI_AccessibilityState_IsSelected(ArkUI_AccessibilityState\* state)](#oh_arkui_accessibilitystate_isselected) | - | Obtains whether an accessibility state is selected. |
+| [void OH_ArkUI_AccessibilityState_SetCheckedState(ArkUI_AccessibilityState\* state, int32_t checkedState)](#oh_arkui_accessibilitystate_setcheckedstate) | - | Sets the check box state of an accessibility state. |
+| [int32_t OH_ArkUI_AccessibilityState_GetCheckedState(ArkUI_AccessibilityState\* state)](#oh_arkui_accessibilitystate_getcheckedstate) | - | Obtains the check box state of an accessibility state. |
+| [ArkUI_AccessibilityValue\* OH_ArkUI_AccessibilityValue_Create(void)](#oh_arkui_accessibilityvalue_create) | - | Creates an **AccessibilityValue** instance. |
+| [void OH_ArkUI_AccessibilityValue_Dispose(ArkUI_AccessibilityValue\* value)](#oh_arkui_accessibilityvalue_dispose) | - | Disposes of the pointer to an **AccessibilityValue** instance. |
+| [void OH_ArkUI_AccessibilityValue_SetMin(ArkUI_AccessibilityValue\* value, int32_t min)](#oh_arkui_accessibilityvalue_setmin) | - | Sets the minimum accessibility value. |
+| [int32_t OH_ArkUI_AccessibilityValue_GetMin(ArkUI_AccessibilityValue\* value)](#oh_arkui_accessibilityvalue_getmin) | - | Obtains the minimum accessibility value. |
+| [void OH_ArkUI_AccessibilityValue_SetMax(ArkUI_AccessibilityValue\* value, int32_t max)](#oh_arkui_accessibilityvalue_setmax) | - | Sets the maximum accessibility value. |
+| [int32_t OH_ArkUI_AccessibilityValue_GetMax(ArkUI_AccessibilityValue\* value)](#oh_arkui_accessibilityvalue_getmax) | - | Obtains the maximum accessibility value. |
+| [void OH_ArkUI_AccessibilityValue_SetCurrent(ArkUI_AccessibilityValue\* value, int32_t current)](#oh_arkui_accessibilityvalue_setcurrent) | - | Sets the current accessibility value. |
+| [int32_t OH_ArkUI_AccessibilityValue_GetCurrent(ArkUI_AccessibilityValue\* value)](#oh_arkui_accessibilityvalue_getcurrent) | - | Obtains the current accessibility value. |
+| [void OH_ArkUI_AccessibilityValue_SetRangeMin(ArkUI_AccessibilityValue\* value, int32_t rangeMin)](#oh_arkui_accessibilityvalue_setrangemin) | - | Sets the minimum value for accessibility information of the range-based component. |
+| [int32_t OH_ArkUI_AccessibilityValue_GetRangeMin(ArkUI_AccessibilityValue\* value)](#oh_arkui_accessibilityvalue_getrangemin) | - | Obtains the minimum value for accessibility information of the range-based component. |
+| [void OH_ArkUI_AccessibilityValue_SetRangeMax(ArkUI_AccessibilityValue\* value, int32_t rangeMax)](#oh_arkui_accessibilityvalue_setrangemax) | - | Sets the maximum value for accessibility information of the range-based component. |
+| [int32_t OH_ArkUI_AccessibilityValue_GetRangeMax(ArkUI_AccessibilityValue\* value)](#oh_arkui_accessibilityvalue_getrangemax) | - | Obtains the maximum value for accessibility information of the range-based component. |
+| [void OH_ArkUI_AccessibilityValue_SetRangeCurrent(ArkUI_AccessibilityValue\* value, int32_t rangeCurrent)](#oh_arkui_accessibilityvalue_setrangecurrent) | - | Sets the current value for accessibility information of the range-based component. |
+| [int32_t OH_ArkUI_AccessibilityValue_GetRangeCurrent(ArkUI_AccessibilityValue\* value)](#oh_arkui_accessibilityvalue_getrangecurrent) | - | Obtains the current value for accessibility information of the range-based component. |
+| [void OH_ArkUI_AccessibilityValue_SetText(ArkUI_AccessibilityValue\* value, const char\* text)](#oh_arkui_accessibilityvalue_settext) | - | Sets the text description of an **AccessibilityValue** instance. |
+| [const char\* OH_ArkUI_AccessibilityValue_GetText(ArkUI_AccessibilityValue\* value)](#oh_arkui_accessibilityvalue_gettext) | - | Obtains the text description of an **AccessibilityValue** instance. |
+| [void OH_ArkUI_CustomProperty_Destroy(ArkUI_CustomProperty\* handle)](#oh_arkui_customproperty_destroy) | - | Destroys an [ArkUI_CustomProperty](capi-arkui-nativemodule-arkui-customproperty.md) instance. |
+| [const char\* OH_ArkUI_CustomProperty_GetStringValue(ArkUI_CustomProperty\* handle)](#oh_arkui_customproperty_getstringvalue) | - | Obtains the value of a custom property object. |
+| [const char\* OH_ArkUI_HostWindowInfo_GetName(ArkUI_HostWindowInfo\* info)](#oh_arkui_hostwindowinfo_getname) | - | Obtains the window name in an [ArkUI_HostWindowInfo](capi-arkui-nativemodule-arkui-hostwindowinfo.md) object. |
+| [void OH_ArkUI_HostWindowInfo_Destroy(ArkUI_HostWindowInfo\* info)](#oh_arkui_hostwindowinfo_destroy) | - | Destroys an [ArkUI_HostWindowInfo](capi-arkui-nativemodule-arkui-hostwindowinfo.md) object. |
+| [void OH_ArkUI_ActiveChildrenInfo_Destroy(ArkUI_ActiveChildrenInfo\* handle)](#oh_arkui_activechildreninfo_destroy) | - | Destroys the [ArkUI_ActiveChildrenInfo](capi-arkui-nativemodule-arkui-activechildreninfo.md) instance and releases the resources allocated when obtaining information about active child nodes. |
+| [ArkUI_NodeHandle OH_ArkUI_ActiveChildrenInfo_GetNodeByIndex(ArkUI_ActiveChildrenInfo\* handle, int32_t index)](#oh_arkui_activechildreninfo_getnodebyindex) | - | Obtains the child node whose subscript is index in the [ArkUI_ActiveChildrenInfo](capi-arkui-nativemodule-arkui-activechildreninfo.md) struct. This API is applicable to traversing active child nodes by subscript. |
+| [int32_t OH_ArkUI_ActiveChildrenInfo_GetCount(ArkUI_ActiveChildrenInfo\* handle)](#oh_arkui_activechildreninfo_getcount) | - | Obtains the number of child nodes in an [ArkUI_ActiveChildrenInfo](capi-arkui-nativemodule-arkui-activechildreninfo.md) struct. This API is applicable to determining the number of child nodes before traversing active child nodes. |
+| [ArkUI_CrossLanguageOption\* OH_ArkUI_CrossLanguageOption_Create(void)](#oh_arkui_crosslanguageoption_create) | - | Creates an instance of the cross-language configuration option. |
+| [void OH_ArkUI_CrossLanguageOption_Destroy(ArkUI_CrossLanguageOption\* option)](#oh_arkui_crosslanguageoption_destroy) | - | Destroys an instance of the cross-language configuration option. |
+| [void OH_ArkUI_CrossLanguageOption_SetAttributeSettingStatus(ArkUI_CrossLanguageOption\* option, bool enabled)](#oh_arkui_crosslanguageoption_setattributesettingstatus) | - | Sets whether cross-language attribute setting is allowed in the configuration option. |
+| [bool OH_ArkUI_CrossLanguageOption_GetAttributeSettingStatus(ArkUI_CrossLanguageOption\* option)](#oh_arkui_crosslanguageoption_getattributesettingstatus) | - | Checks whether cross-language attribute setting is allowed in the configuration option. |
+| [ArkUI_ErrorCode OH_ArkUI_TextMenuItem_SetContent(ArkUI_TextMenuItem\* item, const char\* content)](#oh_arkui_textmenuitem_setcontent) | - | Sets the title of a text menu item. |
+| [ArkUI_ErrorCode OH_ArkUI_TextMenuItem_GetContent(const ArkUI_TextMenuItem\* item, char\* buffer, int32_t bufferSize, int32_t\* writeLength)](#oh_arkui_textmenuitem_getcontent) | - | Obtains the title of a text menu item. |
+| [ArkUI_ErrorCode OH_ArkUI_TextMenuItem_SetIcon(ArkUI_TextMenuItem\* item, const char\* icon)](#oh_arkui_textmenuitem_seticon) | - | Sets the icon path of a text menu item. |
+| [ArkUI_ErrorCode OH_ArkUI_TextMenuItem_GetIcon(const ArkUI_TextMenuItem\* item, char\* buffer, int32_t bufferSize, int32_t\* writeLength)](#oh_arkui_textmenuitem_geticon) | - | Obtains the icon path of a text menu item. |
+| [ArkUI_ErrorCode OH_ArkUI_TextMenuItem_SetLabelInfo(ArkUI_TextMenuItem\* item, const char\* labelInfo)](#oh_arkui_textmenuitem_setlabelinfo) | - | Sets the shortcut hint for a text menu item, for example, the shortcut hint for the **Copy** menu item can be set to **Ctrl+C**. |
+| [ArkUI_ErrorCode OH_ArkUI_TextMenuItem_GetLabelInfo(const ArkUI_TextMenuItem\* item, char\* buffer, int32_t bufferSize, int32_t\* writeLength)](#oh_arkui_textmenuitem_getlabelinfo) | - | Obtains the shortcut hint for a text menu item, for example, the shortcut hint for the **Copy** menu item is typically **Ctrl+C**. |
+| [ArkUI_ErrorCode OH_ArkUI_TextMenuItem_SetId(ArkUI_TextMenuItem\* item, int32_t id)](#oh_arkui_textmenuitem_setid) | - | Sets the ID of a text menu item. |
+| [ArkUI_ErrorCode OH_ArkUI_TextMenuItem_GetId(const ArkUI_TextMenuItem\* item, int32_t\* id)](#oh_arkui_textmenuitem_getid) | - | Obtains the ID of a text menu item. |
+| [ArkUI_ErrorCode OH_ArkUI_TextMenuItemArray_GetSize(ArkUI_TextMenuItemArray\* items, int32_t\* size)](#oh_arkui_textmenuitemarray_getsize) | - | Obtains the size of the text menu item array. |
+| [ArkUI_ErrorCode OH_ArkUI_TextMenuItemArray_GetItem(ArkUI_TextMenuItemArray\* items, int32_t index, ArkUI_TextMenuItem\*\* item)](#oh_arkui_textmenuitemarray_getitem) | - | Obtains the text menu item at a specified index from the text menu item array. |
+| [ArkUI_ErrorCode OH_ArkUI_TextMenuItemArray_Insert(ArkUI_TextMenuItemArray\* items, ArkUI_TextMenuItem\* item, int32_t index)](#oh_arkui_textmenuitemarray_insert) | - | Inserts a text menu item at a specified index into the text menu item array. |
+| [ArkUI_ErrorCode OH_ArkUI_TextMenuItemArray_Erase(ArkUI_TextMenuItemArray\* items, int32_t index)](#oh_arkui_textmenuitemarray_erase) | - | Deletes the text menu item at a specified index from the text menu item array. |
+| [ArkUI_ErrorCode OH_ArkUI_TextMenuItemArray_Clear(ArkUI_TextMenuItemArray\* items)](#oh_arkui_textmenuitemarray_clear) | - | Clears all text menu items in the text menu item array. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditMenuOptions_RegisterOnCreateMenuCallback(ArkUI_TextEditMenuOptions\* editMenuOptions, void\* userData, ArkUI_TextCreateMenuCallback cb)](#oh_arkui_texteditmenuoptions_registeroncreatemenucallback) | - | Registers the callback for creating text menus. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditMenuOptions_RegisterOnPrepareMenuCallback(ArkUI_TextEditMenuOptions\* editMenuOptions, void\* userData, ArkUI_TextPrepareMenuCallback cb)](#oh_arkui_texteditmenuoptions_registeronpreparemenucallback) | - | Registers the callback for preparing text menus. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditMenuOptions_RegisterOnMenuItemClickCallback(ArkUI_TextEditMenuOptions\* editMenuOptions, void\* userData, ArkUI_TextMenuItemClickCallback cb)](#oh_arkui_texteditmenuoptions_registeronmenuitemclickcallback) | - | Registers the callback for text menu item clicks. |
+| [ArkUI_ErrorCode OH_ArkUI_TextSelectionMenuOptions_SetSpanType(ArkUI_TextSelectionMenuOptions\* selectionMenuOptions, ArkUI_TextSpanType textSpanType)](#oh_arkui_textselectionmenuoptions_setspantype) | - | Sets the text recognition type of a custom text selection menu. |
+| [ArkUI_ErrorCode OH_ArkUI_TextSelectionMenuOptions_GetSpanType(ArkUI_TextSelectionMenuOptions\* selectionMenuOptions, ArkUI_TextSpanType\* spanType)](#oh_arkui_textselectionmenuoptions_getspantype) | - | Obtains the text recognition type of a custom text selection menu. |
+| [ArkUI_ErrorCode OH_ArkUI_TextSelectionMenuOptions_SetContentNode(ArkUI_TextSelectionMenuOptions\* selectionMenuOptions, ArkUI_NodeHandle node)](#oh_arkui_textselectionmenuoptions_setcontentnode) | - | Sets the content node of a custom text selection menu. |
+| [ArkUI_ErrorCode OH_ArkUI_TextSelectionMenuOptions_GetContentNode(ArkUI_TextSelectionMenuOptions\* selectionMenuOptions, ArkUI_NodeHandle\* node)](#oh_arkui_textselectionmenuoptions_getcontentnode) | - | Obtains the content node of a custom text selection menu. |
+| [ArkUI_ErrorCode OH_ArkUI_TextSelectionMenuOptions_SetResponseType(ArkUI_TextSelectionMenuOptions\* selectionMenuOptions, ArkUI_TextResponseType responseType)](#oh_arkui_textselectionmenuoptions_setresponsetype) | - | Sets the response type of a custom text selection menu. |
+| [ArkUI_ErrorCode OH_ArkUI_TextSelectionMenuOptions_GetResponseType(ArkUI_TextSelectionMenuOptions\* selectionMenuOptions, ArkUI_TextResponseType\* responseType)](#oh_arkui_textselectionmenuoptions_getresponsetype) | - | Obtains the response type of a custom text selection menu. |
+| [ArkUI_ErrorCode OH_ArkUI_TextSelectionMenuOptions_RegisterOnMenuShowCallback(ArkUI_TextSelectionMenuOptions\* selectionMenuOptions, void\* userData, void (\*callback)(int32_t start, int32_t end, void\* userData))](#oh_arkui_textselectionmenuoptions_registeronmenushowcallback) | - | Registers the callback for the event of showing a custom text selection menu. |
+| [ArkUI_ErrorCode OH_ArkUI_TextSelectionMenuOptions_RegisterOnMenuHideCallback(ArkUI_TextSelectionMenuOptions\* selectionMenuOptions, void\* userData, void (\*callback)(int32_t start, int32_t end, void\* userData))](#oh_arkui_textselectionmenuoptions_registeronmenuhidecallback) | - | Registers the callback for the event of hiding a custom text selection menu. |
+| [ArkUI_SelectionOptions\* OH_ArkUI_SelectionOptions_Create()](#oh_arkui_selectionoptions_create) | - | Creates a selection option. |
+| [void OH_ArkUI_SelectionOptions_Dispose(ArkUI_SelectionOptions\* options)](#oh_arkui_selectionoptions_dispose) | - | Releases a selection option object. |
+| [void OH_ArkUI_SelectionOptions_SetMenuPolicy(ArkUI_SelectionOptions\* options, ArkUI_MenuPolicy menuPolicy)](#oh_arkui_selectionoptions_setmenupolicy) | - | Sets the menu pop-up policy for selection options. |
+| [ArkUI_MenuPolicy OH_ArkUI_SelectionOptions_GetMenuPolicy(ArkUI_SelectionOptions\* options)](#oh_arkui_selectionoptions_getmenupolicy) | - | Obtains the menu pop-up policy for selection options. |
+| [ArkUI_SelectedDragPreviewStyle\* OH_ArkUI_SelectedDragPreviewStyle_Create()](#oh_arkui_selecteddragpreviewstyle_create) | - | Creates a preview style shown when dragging selected text. |
+| [void OH_ArkUI_SelectedDragPreviewStyle_Dispose(ArkUI_SelectedDragPreviewStyle\* config)](#oh_arkui_selecteddragpreviewstyle_dispose) | - | Destroys the preview style shown when dragging selected text. |
+| [void OH_ArkUI_SelectedDragPreviewStyle_SetColor(ArkUI_SelectedDragPreviewStyle\* config, uint32_t color)](#oh_arkui_selecteddragpreviewstyle_setcolor) | - | Sets the background color of the preview style shown when dragging selected text. |
+| [uint32_t OH_ArkUI_SelectedDragPreviewStyle_GetColor(ArkUI_SelectedDragPreviewStyle\* config)](#oh_arkui_selecteddragpreviewstyle_getcolor) | - | Obtains the background color of the preview style shown when dragging selected text. |
+| [ArkUI_ErrorCode OH_ArkUI_DecorationStyleOptions_SetTextDecorationType(OH_ArkUI_DecorationStyleOptions\* options, ArkUI_TextDecorationType type)](#oh_arkui_decorationstyleoptions_settextdecorationtype) | - | Sets the decoration type of the decorative line style. |
+| [ArkUI_ErrorCode OH_ArkUI_DecorationStyleOptions_GetTextDecorationType(OH_ArkUI_DecorationStyleOptions\* options, ArkUI_TextDecorationType\* type)](#oh_arkui_decorationstyleoptions_gettextdecorationtype) | - | Obtains the decoration type of the decorative line style. |
+| [ArkUI_ErrorCode OH_ArkUI_DecorationStyleOptions_SetColor(OH_ArkUI_DecorationStyleOptions\* options, uint32_t color)](#oh_arkui_decorationstyleoptions_setcolor) | - | Sets the color of the decorative line. |
+| [ArkUI_ErrorCode OH_ArkUI_DecorationStyleOptions_GetColor(OH_ArkUI_DecorationStyleOptions\* options, uint32_t\* color)](#oh_arkui_decorationstyleoptions_getcolor) | - | Obtains the color of the decorative line. |
+| [ArkUI_ErrorCode OH_ArkUI_DecorationStyleOptions_SetTextDecorationStyle(OH_ArkUI_DecorationStyleOptions\* options, ArkUI_TextDecorationStyle style)](#oh_arkui_decorationstyleoptions_settextdecorationstyle) | - | Sets the style of the decorative line. |
+| [ArkUI_ErrorCode OH_ArkUI_DecorationStyleOptions_GetTextDecorationStyle(OH_ArkUI_DecorationStyleOptions\* options, ArkUI_TextDecorationStyle\* style)](#oh_arkui_decorationstyleoptions_gettextdecorationstyle) | - | Obtains the style of the decorative line. |
+| [ArkUI_ErrorCode OH_ArkUI_DecorationStyleOptions_SetThicknessScale(OH_ArkUI_DecorationStyleOptions\* options, float thicknessScale)](#oh_arkui_decorationstyleoptions_setthicknessscale) | - | Sets the scale factor of the decorative line thickness. |
+| [ArkUI_ErrorCode OH_ArkUI_DecorationStyleOptions_GetThicknessScale(OH_ArkUI_DecorationStyleOptions\* options, float\* thicknessScale)](#oh_arkui_decorationstyleoptions_getthicknessscale) | - | Obtains the scale factor of the decorative line thickness. |
+| [ArkUI_ErrorCode OH_ArkUI_TextDataDetectorConfig_SetTypes(OH_ArkUI_TextDataDetectorConfig\* config, const ArkUI_TextDataDetectorType\* types, int32_t length)](#oh_arkui_textdatadetectorconfig_settypes) | - | Sets the types of the text entity recognition configuration. |
+| [ArkUI_ErrorCode OH_ArkUI_TextDataDetectorConfig_GetTypes(OH_ArkUI_TextDataDetectorConfig\* config, ArkUI_TextDataDetectorType\* buffer, int32_t bufferSize, int32_t\* writeLength)](#oh_arkui_textdatadetectorconfig_gettypes) | - | Obtains the types of the text entity recognition configuration. |
+| [ArkUI_ErrorCode OH_ArkUI_TextDataDetectorConfig_RegisterOnDetectResultUpdateCallback(OH_ArkUI_TextDataDetectorConfig\* config, void\* userData, void (\*callback)(const char\* result, int32_t length, void\* userData))](#oh_arkui_textdatadetectorconfig_registerondetectresultupdatecallback) | - | Sets the callback for text entity recognition result updates. |
+| [ArkUI_ErrorCode OH_ArkUI_TextDataDetectorConfig_SetColor(OH_ArkUI_TextDataDetectorConfig\* config, uint32_t color)](#oh_arkui_textdatadetectorconfig_setcolor) | - | Sets the color of the recognized content. |
+| [ArkUI_ErrorCode OH_ArkUI_TextDataDetectorConfig_GetColor(OH_ArkUI_TextDataDetectorConfig\* config, uint32_t\* color)](#oh_arkui_textdatadetectorconfig_getcolor) | - | Obtains the color of the recognized content. |
+| [ArkUI_ErrorCode OH_ArkUI_TextDataDetectorConfig_SetDecorationStyleOptions(OH_ArkUI_TextDataDetectorConfig\* config, OH_ArkUI_DecorationStyleOptions\* decoration)](#oh_arkui_textdatadetectorconfig_setdecorationstyleoptions) | - | Sets the decoration style of the recognized content. |
+| [ArkUI_ErrorCode OH_ArkUI_TextDataDetectorConfig_GetDecorationStyleOptions(OH_ArkUI_TextDataDetectorConfig\* config, OH_ArkUI_DecorationStyleOptions\* decoration)](#oh_arkui_textdatadetectorconfig_getdecorationstyleoptions) | - | Obtains the decoration style of the recognized content. |
+| [ArkUI_ErrorCode OH_ArkUI_TextDataDetectorConfig_SetEnablePreviewMenu(OH_ArkUI_TextDataDetectorConfig\* config, bool enablePreviewMenu)](#oh_arkui_textdatadetectorconfig_setenablepreviewmenu) | - | Sets whether to display the preview menu when the recognized content is long-pressed. |
+| [ArkUI_ErrorCode OH_ArkUI_TextDataDetectorConfig_GetEnablePreviewMenu(OH_ArkUI_TextDataDetectorConfig\* config, bool\* enablePreviewMenu)](#oh_arkui_textdatadetectorconfig_getenablepreviewmenu) | - | Obtains whether the preview menu is displayed when the recognized content is long-pressed. |
+| [ArkUI_ErrorCode OH_ArkUI_TextController_SetStyledString(OH_ArkUI_TextController\* controller, ArkUI_StyledString_Descriptor\* descriptor)](#oh_arkui_textcontroller_setstyledstring) | - | Sets a styled string for the text component. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_SetValue(OH_ArkUI_TextEditorPlaceholderOptions\* options, const char\* value)](#oh_arkui_texteditorplaceholderoptions_setvalue) | - | Sets the text for the placeholder text options used when there is no input. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_GetValue(OH_ArkUI_TextEditorPlaceholderOptions\* options, char\* buffer, int32_t bufferSize, int32_t\* writeLength)](#oh_arkui_texteditorplaceholderoptions_getvalue) | - | Obtains the text for the placeholder text options used when there is no input. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_SetFontSize(OH_ArkUI_TextEditorPlaceholderOptions\* options, float fontSize)](#oh_arkui_texteditorplaceholderoptions_setfontsize) | - | Sets the font size for the placeholder text options used when there is no input. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_GetFontSize(OH_ArkUI_TextEditorPlaceholderOptions\* options, float\* fontSize)](#oh_arkui_texteditorplaceholderoptions_getfontsize) | - | Obtains the font size for the placeholder text options used when there is no input. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_SetFontWeight(OH_ArkUI_TextEditorPlaceholderOptions\* options, uint32_t fontWeight)](#oh_arkui_texteditorplaceholderoptions_setfontweight) | - | Sets the font weight for the placeholder text options used when there is no input. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_GetFontWeight(OH_ArkUI_TextEditorPlaceholderOptions\* options, uint32_t\* fontWeight)](#oh_arkui_texteditorplaceholderoptions_getfontweight) | - | Obtains the font weight for the placeholder text options used when there is no input. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_SetFontFamily(OH_ArkUI_TextEditorPlaceholderOptions\* options, const char\* fontFamily)](#oh_arkui_texteditorplaceholderoptions_setfontfamily) | - | Sets the font family for the placeholder text options used when there is no input. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_GetFontFamily(OH_ArkUI_TextEditorPlaceholderOptions\* options, char\* buffer, int32_t bufferSize, int32_t\* writeLength)](#oh_arkui_texteditorplaceholderoptions_getfontfamily) | - | Obtains the font family for the placeholder text options used when there is no input. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_SetFontStyle(OH_ArkUI_TextEditorPlaceholderOptions\* options, ArkUI_FontStyle fontStyle)](#oh_arkui_texteditorplaceholderoptions_setfontstyle) | - | Sets the font style for the placeholder text options used when there is no input. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_GetFontStyle(OH_ArkUI_TextEditorPlaceholderOptions\* options, ArkUI_FontStyle\* fontStyle)](#oh_arkui_texteditorplaceholderoptions_getfontstyle) | - | Obtains the font style for the placeholder text options used when there is no input. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_SetFontColor(OH_ArkUI_TextEditorPlaceholderOptions\* options, uint32_t fontColor)](#oh_arkui_texteditorplaceholderoptions_setfontcolor) | - | Sets the font color for the placeholder text options used when there is no input. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorPlaceholderOptions_GetFontColor(OH_ArkUI_TextEditorPlaceholderOptions\* options, uint32_t\* fontColor)](#oh_arkui_texteditorplaceholderoptions_getfontcolor) | - | Obtains the font color for the placeholder text options used when there is no input. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_SetCaretOffset(OH_ArkUI_TextEditorStyledStringController\* controller, int32_t caretOffset)](#oh_arkui_texteditorstyledstringcontroller_setcaretoffset) | - | Sets the caret offset using the styled string controller. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_GetCaretOffset(OH_ArkUI_TextEditorStyledStringController\* controller, int32_t\* caretOffset)](#oh_arkui_texteditorstyledstringcontroller_getcaretoffset) | - | Obtains the caret offset using the styled string controller. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_SetSelection(OH_ArkUI_TextEditorStyledStringController\* controller, uint32_t start, uint32_t end, ArkUI_MenuPolicy menuPolicy)](#oh_arkui_texteditorstyledstringcontroller_setselection) | - | Sets the selected area using the styled string controller. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_IsEditing(OH_ArkUI_TextEditorStyledStringController\* controller, bool\* isEditing)](#oh_arkui_texteditorstyledstringcontroller_isediting) | - | Obtains the editing status of the text editor using the styled string controller. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_StopEditing(OH_ArkUI_TextEditorStyledStringController\* controller)](#oh_arkui_texteditorstyledstringcontroller_stopediting) | - | Exits the editing status of the text editor using the styled string controller. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_GetPreviewText(OH_ArkUI_TextEditorStyledStringController\* controller, uint32_t\* offset, char\* buffer, int32_t bufferSize, int32_t\* writeLength)](#oh_arkui_texteditorstyledstringcontroller_getpreviewtext) | - | Obtains the preview text using the styled string controller. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_GetCaretRect(OH_ArkUI_TextEditorStyledStringController\* controller, ArkUI_Rect\* rect)](#oh_arkui_texteditorstyledstringcontroller_getcaretrect) | - | Obtains the caret-selected rectangle using the styled string controller. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_DeleteBackward(OH_ArkUI_TextEditorStyledStringController\* controller)](#oh_arkui_texteditorstyledstringcontroller_deletebackward) | - | Deletes characters using the styled string controller. If no content is selected, one character before the current caret position is deleted. If content is selected, the selected content is deleted. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_SetTextAlign(OH_ArkUI_TextEditorParagraphStyle\* style, ArkUI_TextAlignment align)](#oh_arkui_texteditorparagraphstyle_settextalign) | - | Sets the text alignment mode in the paragraph style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_GetTextAlign(OH_ArkUI_TextEditorParagraphStyle\* style, ArkUI_TextAlignment\* align)](#oh_arkui_texteditorparagraphstyle_gettextalign) | - | Obtains the text alignment mode in the paragraph style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_SetLeadingMarginPixelMap(OH_ArkUI_TextEditorParagraphStyle\* style, struct OH_PixelmapNative\* pixelmap)](#oh_arkui_texteditorparagraphstyle_setleadingmarginpixelmap) | - | Sets the PixelMap for paragraph indentation in the paragraph style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_GetLeadingMarginPixelMap(OH_ArkUI_TextEditorParagraphStyle\* style, struct OH_PixelmapNative\*\* pixelmap)](#oh_arkui_texteditorparagraphstyle_getleadingmarginpixelmap) | - | Obtains the PixelMap for paragraph indentation in the paragraph style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_SetLeadingMarginWidth(OH_ArkUI_TextEditorParagraphStyle\* style, uint32_t width)](#oh_arkui_texteditorparagraphstyle_setleadingmarginwidth) | - | Sets the width for paragraph indentation in the paragraph style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_GetLeadingMarginWidth(OH_ArkUI_TextEditorParagraphStyle\* style, uint32_t\* width)](#oh_arkui_texteditorparagraphstyle_getleadingmarginwidth) | - | Obtains the width for paragraph indentation in the paragraph style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_SetLeadingMarginHeight(OH_ArkUI_TextEditorParagraphStyle\* style, uint32_t height)](#oh_arkui_texteditorparagraphstyle_setleadingmarginheight) | - | Sets the height for paragraph indentation in the paragraph style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_GetLeadingMarginHeight(OH_ArkUI_TextEditorParagraphStyle\* style, uint32_t\* height)](#oh_arkui_texteditorparagraphstyle_getleadingmarginheight) | - | Obtains the height for paragraph indentation in the paragraph style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_SetWordBreak(OH_ArkUI_TextEditorParagraphStyle\* style, ArkUI_WordBreak wordBreak)](#oh_arkui_texteditorparagraphstyle_setwordbreak) | - | Sets the word breaking mode in the paragraph style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_GetWordBreak(OH_ArkUI_TextEditorParagraphStyle\* style, ArkUI_WordBreak\* wordBreak)](#oh_arkui_texteditorparagraphstyle_getwordbreak) | - | Obtains the word breaking mode in the paragraph style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_SetLineBreakStrategy(OH_ArkUI_TextEditorParagraphStyle\* style, OH_ArkUI_LineBreakStrategy lineBreakStrategy)](#oh_arkui_texteditorparagraphstyle_setlinebreakstrategy) | - | Sets the line breaking strategy in the paragraph style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_GetLineBreakStrategy(OH_ArkUI_TextEditorParagraphStyle\* style, OH_ArkUI_LineBreakStrategy\* lineBreakStrategy)](#oh_arkui_texteditorparagraphstyle_getlinebreakstrategy) | - | Obtains the line breaking strategy in the paragraph style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_SetParagraphSpacing(OH_ArkUI_TextEditorParagraphStyle\* style, uint32_t paragraphSpacing)](#oh_arkui_texteditorparagraphstyle_setparagraphspacing) | - | Sets the paragraph spacing in the paragraph style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_GetParagraphSpacing(OH_ArkUI_TextEditorParagraphStyle\* style, uint32_t\* paragraphSpacing)](#oh_arkui_texteditorparagraphstyle_getparagraphspacing) | - | Obtains the paragraph spacing in the paragraph style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_SetTextVerticalAlign(OH_ArkUI_TextEditorParagraphStyle\* style, ArkUI_TextVerticalAlignment verticalAlignment)](#oh_arkui_texteditorparagraphstyle_settextverticalalign) | - | Sets the text vertical alignment mode in the paragraph style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_GetTextVerticalAlign(OH_ArkUI_TextEditorParagraphStyle\* style, ArkUI_TextVerticalAlignment\* verticalAlignment)](#oh_arkui_texteditorparagraphstyle_gettextverticalalign) | - | Obtains the text vertical alignment mode in the paragraph style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_SetTextDirection(OH_ArkUI_TextEditorParagraphStyle\* style, ArkUI_TextDirection textDirection)](#oh_arkui_texteditorparagraphstyle_settextdirection) | - | Sets the text direction in the paragraph style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorParagraphStyle_GetTextDirection(OH_ArkUI_TextEditorParagraphStyle\* style, ArkUI_TextDirection\* textDirection)](#oh_arkui_texteditorparagraphstyle_gettextdirection) | - | Obtains the text direction in the paragraph style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_SetTypingParagraphStyle(OH_ArkUI_TextEditorStyledStringController\* controller, OH_ArkUI_TextEditorParagraphStyle\* style)](#oh_arkui_texteditorstyledstringcontroller_settypingparagraphstyle) | - | Sets the typing paragraph style using the styled string controller. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetFontColor(OH_ArkUI_TextEditorTextStyle\* style, uint32_t color)](#oh_arkui_texteditortextstyle_setfontcolor) | - | Sets the font color of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetFontColor(OH_ArkUI_TextEditorTextStyle\* style, uint32_t\* color)](#oh_arkui_texteditortextstyle_getfontcolor) | - | Obtains the font color of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetFontSize(OH_ArkUI_TextEditorTextStyle\* style, float size)](#oh_arkui_texteditortextstyle_setfontsize) | - | Sets the font size of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetFontSize(OH_ArkUI_TextEditorTextStyle\* style, float\* size)](#oh_arkui_texteditortextstyle_getfontsize) | - | Obtains the font size of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetFontStyle(OH_ArkUI_TextEditorTextStyle\* style, ArkUI_FontStyle fontStyle)](#oh_arkui_texteditortextstyle_setfontstyle) | - | Sets the font style of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetFontStyle(OH_ArkUI_TextEditorTextStyle\* style, ArkUI_FontStyle\* fontStyle)](#oh_arkui_texteditortextstyle_getfontstyle) | - | Obtains the font style of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetFontWeight(OH_ArkUI_TextEditorTextStyle\* style, uint32_t fontWeight)](#oh_arkui_texteditortextstyle_setfontweight) | - | Sets the font weight of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetFontWeight(OH_ArkUI_TextEditorTextStyle\* style, uint32_t\* fontWeight)](#oh_arkui_texteditortextstyle_getfontweight) | - | Obtains the font weight of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetFontFamily(OH_ArkUI_TextEditorTextStyle\* style, const char\* fontFamily)](#oh_arkui_texteditortextstyle_setfontfamily) | - | Sets the font family of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetFontFamily(OH_ArkUI_TextEditorTextStyle\* style, char\* buffer, int32_t bufferSize, int32_t\* writeLength)](#oh_arkui_texteditortextstyle_getfontfamily) | - | Obtains the font family of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetDecoration(OH_ArkUI_TextEditorTextStyle\* style, OH_ArkUI_DecorationStyleOptions\* options)](#oh_arkui_texteditortextstyle_setdecoration) | - | Sets the text decoration options of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetDecoration(OH_ArkUI_TextEditorTextStyle\* style, OH_ArkUI_DecorationStyleOptions\* options)](#oh_arkui_texteditortextstyle_getdecoration) | - | Obtains the text decoration options of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetTextShadows(OH_ArkUI_TextEditorTextStyle\* style, const OH_ArkUI_ShadowOptions\*\* options, int32_t length)](#oh_arkui_texteditortextstyle_settextshadows) | - | Sets the text shadow options of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetTextShadows(OH_ArkUI_TextEditorTextStyle\* style, OH_ArkUI_ShadowOptions\*\* shadowOptions, uint32_t shadowOptionsSize, uint32_t\* writeLength)](#oh_arkui_texteditortextstyle_gettextshadows) | - | Obtains the text shadow options of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetLineHeight(OH_ArkUI_TextEditorTextStyle\* style, int32_t lineHeight)](#oh_arkui_texteditortextstyle_setlineheight) | - | Sets the line height of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetLineHeight(OH_ArkUI_TextEditorTextStyle\* style, int32_t\* lineHeight)](#oh_arkui_texteditortextstyle_getlineheight) | - | Obtains the line height of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetLetterSpacing(OH_ArkUI_TextEditorTextStyle\* style, int32_t letterSpacing)](#oh_arkui_texteditortextstyle_setletterspacing) | - | Sets the letter spacing of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetLetterSpacing(OH_ArkUI_TextEditorTextStyle\* style, int32_t\* letterSpacing)](#oh_arkui_texteditortextstyle_getletterspacing) | - | Obtains the letter spacing of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetFontFeature(OH_ArkUI_TextEditorTextStyle\* style, const char\* fontFeature)](#oh_arkui_texteditortextstyle_setfontfeature) | - | Sets the font feature of the text style, such as monospaced digits. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetFontFeature(OH_ArkUI_TextEditorTextStyle\* style, char\* buffer, int32_t bufferSize, int32_t\* writeLength)](#oh_arkui_texteditortextstyle_getfontfeature) | - | Obtains the font feature of the text style, such as monospaced digits. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetHalfLeading(OH_ArkUI_TextEditorTextStyle\* style, bool halfLeading)](#oh_arkui_texteditortextstyle_sethalfleading) | - | Sets whether to evenly distribute the line spacing to the top and bottom of each line in the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetHalfLeading(OH_ArkUI_TextEditorTextStyle\* style, bool\* halfLeading)](#oh_arkui_texteditortextstyle_gethalfleading) | - | Obtains whether the line spacing is evenly distributed to the top and bottom of each line in the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetTextBackgroundColor(OH_ArkUI_TextEditorTextStyle\* style, uint32_t color)](#oh_arkui_texteditortextstyle_settextbackgroundcolor) | - | Sets the text background color of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetTextBackgroundColor(OH_ArkUI_TextEditorTextStyle\* style, uint32_t\* color)](#oh_arkui_texteditortextstyle_gettextbackgroundcolor) | - | Obtains the text background color of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetTextBackgroundRadius(OH_ArkUI_TextEditorTextStyle\* style, float topLeft, float topRight, float bottomLeft, float bottomRight)](#oh_arkui_texteditortextstyle_settextbackgroundradius) | - | Sets the radius of the rounded corner of the text background of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetTextBackgroundRadius(OH_ArkUI_TextEditorTextStyle\* style, float\* topLeft, float\* topRight, float\* bottomLeft, float\* bottomRight)](#oh_arkui_texteditortextstyle_gettextbackgroundradius) | - | Obtains the radius of the rounded corner of the text background of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetTextBackgroundBorderWidth(OH_ArkUI_TextEditorTextStyle\* style, float borderWidth)](#oh_arkui_texteditortextstyle_settextbackgroundborderwidth) | - | Sets the text background border width of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetTextBackgroundBorderWidth(OH_ArkUI_TextEditorTextStyle\* style, float\* borderWidth)](#oh_arkui_texteditortextstyle_gettextbackgroundborderwidth) | - | Obtains the text background border width of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetTextBackgroundBorderColor(OH_ArkUI_TextEditorTextStyle\* style, uint32_t borderColor)](#oh_arkui_texteditortextstyle_settextbackgroundbordercolor) | - | Sets the text background border color of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetTextBackgroundBorderColor(OH_ArkUI_TextEditorTextStyle\* style, uint32_t\* borderColor)](#oh_arkui_texteditortextstyle_gettextbackgroundbordercolor) | - | Obtains the text background border color of the text style. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_SetTypingStyle(OH_ArkUI_TextEditorStyledStringController\* controller, OH_ArkUI_TextEditorTextStyle\* style)](#oh_arkui_texteditorstyledstringcontroller_settypingstyle) | - | Sets the typing style using the styled string controller. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_GetTypingStyle(OH_ArkUI_TextEditorStyledStringController\* controller, OH_ArkUI_TextEditorTextStyle\* style)](#oh_arkui_texteditorstyledstringcontroller_gettypingstyle) | - | Obtains the typing style using the styled string controller. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_SetSpanType(OH_ArkUI_TextEditorSelectionMenuOptions\* options, OH_ArkUI_TextEditorSpanType textEditorSpanType)](#oh_arkui_texteditorselectionmenuoptions_setspantype) | - | Sets the span type of the text selection menu in the text editor. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_GetSpanType(OH_ArkUI_TextEditorSelectionMenuOptions\* options, OH_ArkUI_TextEditorSpanType\* textEditorSpanType)](#oh_arkui_texteditorselectionmenuoptions_getspantype) | - | Obtains the span type of the text selection menu in the text editor. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_SetContentNode(OH_ArkUI_TextEditorSelectionMenuOptions\* options, ArkUI_NodeHandle node)](#oh_arkui_texteditorselectionmenuoptions_setcontentnode) | - | Sets the content node of the text selection menu in the text editor. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_GetContentNode(OH_ArkUI_TextEditorSelectionMenuOptions\* options, ArkUI_NodeHandle\* node)](#oh_arkui_texteditorselectionmenuoptions_getcontentnode) | - | Obtains the content node of the text selection menu in the text editor. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_SetResponseType(OH_ArkUI_TextEditorSelectionMenuOptions\* options, OH_ArkUI_TextEditorResponseType responseType)](#oh_arkui_texteditorselectionmenuoptions_setresponsetype) | - | Sets the response type of the text selection menu in the text editor. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_GetResponseType(OH_ArkUI_TextEditorSelectionMenuOptions\* options, OH_ArkUI_TextEditorResponseType\* responseType)](#oh_arkui_texteditorselectionmenuoptions_getresponsetype) | - | Obtains the response type of the text selection menu in the text editor. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_SetMenuType(OH_ArkUI_TextEditorSelectionMenuOptions\* options, OH_ArkUI_TextMenuType menuType)](#oh_arkui_texteditorselectionmenuoptions_setmenutype) | - | Sets the type of the text selection menu in the text editor. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_GetMenuType(OH_ArkUI_TextEditorSelectionMenuOptions\* options, OH_ArkUI_TextMenuType\* menuType)](#oh_arkui_texteditorselectionmenuoptions_getmenutype) | - | Obtains the type of the text selection menu in the text editor. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_RegisterOnMenuShowCallback(OH_ArkUI_TextEditorSelectionMenuOptions\* options, void\* userData, void (\*callback)(int32_t start, int32_t end, void\* callbackUserData))](#oh_arkui_texteditorselectionmenuoptions_registeronmenushowcallback) | - | Sets the callback triggered when the text selection menu is displayed. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_RegisterOnMenuHideCallback(OH_ArkUI_TextEditorSelectionMenuOptions\* options, void\* userData, void (\*callback)(int32_t start, int32_t end, void\* callbackUserData))](#oh_arkui_texteditorselectionmenuoptions_registeronmenuhidecallback) | - | Sets the callback triggered when the text selection menu is hidden. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_RegisterOnMenuAppearCallback(OH_ArkUI_TextEditorSelectionMenuOptions\* options, void\* userData, void (\*callback)(int32_t start, int32_t end, void\* callbackUserData))](#oh_arkui_texteditorselectionmenuoptions_registeronmenuappearcallback) | - | Sets the callback triggered when the text selection menu appears. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_RegisterOnMenuDisappearCallback(OH_ArkUI_TextEditorSelectionMenuOptions\* options, void\* userData, void (\*callback)(void\* callbackUserData))](#oh_arkui_texteditorselectionmenuoptions_registeronmenudisappearcallback) | - | Sets the callback triggered when the text selection menu disappears. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_SetHapticFeedbackMode(OH_ArkUI_TextEditorSelectionMenuOptions\* options, OH_ArkUI_HapticFeedbackMode mode)](#oh_arkui_texteditorselectionmenuoptions_sethapticfeedbackmode) | - | Sets the haptic feedback mode of the text selection menu in the text editor. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorSelectionMenuOptions_GetHapticFeedbackMode(OH_ArkUI_TextEditorSelectionMenuOptions\* options, OH_ArkUI_HapticFeedbackMode\* mode)](#oh_arkui_texteditorselectionmenuoptions_gethapticfeedbackmode) | - | Obtains the haptic feedback mode of the text selection menu in the text editor. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_CloseSelectionMenu(OH_ArkUI_TextEditorStyledStringController\* controller)](#oh_arkui_texteditorstyledstringcontroller_closeselectionmenu) | - | Closes the text selection menu of the styled string controller in the text editor. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_GetSelection(const OH_ArkUI_TextEditorStyledStringController\* controller, uint32_t\* start, uint32_t\* end)](#oh_arkui_texteditorstyledstringcontroller_getselection) | - | Obtains the selected area using the styled string controller. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_SetStyledString(const OH_ArkUI_TextEditorStyledStringController\* controller, const ArkUI_StyledString_Descriptor\* descriptor)](#oh_arkui_texteditorstyledstringcontroller_setstyledstring) | - | Sets the styled string displayed using the styled string controller. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_GetStyledString(const OH_ArkUI_TextEditorStyledStringController\* controller, ArkUI_StyledString_Descriptor\* descriptor)](#oh_arkui_texteditorstyledstringcontroller_getstyledstring) | - | Obtains the styled string displayed using the styled string controller. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_SetStyledPlaceholder(const OH_ArkUI_TextEditorStyledStringController\* controller, const ArkUI_StyledString_Descriptor\* descriptor)](#oh_arkui_texteditorstyledstringcontroller_setstyledplaceholder) | - | Sets the placeholder text in the styled string style using the styled string controller. |
+| [ArkUI_ErrorCode OH_ArkUI_TextEditorStyledStringController_ScrollToVisible(const OH_ArkUI_TextEditorStyledStringController\* controller, int32_t start, int32_t end)](#oh_arkui_texteditorstyledstringcontroller_scrolltovisible) | - | Scrolls the content within the range from the specified start index to the end index to the visible area using the styled string controller. |
+| [ArkUI_ErrorCode OH_ArkUI_PickerIndicatorStyle_ConfigureBackground(ArkUI_PickerIndicatorStyle\* style, ArkUI_PickerIndicatorBackground\* background)](#oh_arkui_pickerindicatorstyle_configurebackground) | - | Sets the background style. This API takes effect only when the type of the selected item indicator is [ARKUI_PICKER_INDICATOR_BACKGROUND](capi-picker-h.md#arkui_pickerindicatortype). |
+| [ArkUI_ErrorCode OH_ArkUI_PickerIndicatorStyle_ConfigureDivider(ArkUI_PickerIndicatorStyle\* style, ArkUI_PickerIndicatorDivider\* divider)](#oh_arkui_pickerindicatorstyle_configuredivider) | - | Sets the divider style. This API takes effect only when the type of the selected item indicator is [ARKUI_PICKER_INDICATOR_DIVIDER](capi-picker-h.md#arkui_pickerindicatortype). |
+| [void OH_ArkUI_CrossLanguageOption_SetTreeOperatingStatus(ArkUI_CrossLanguageOption\* option, OH_ArkUI_CrossLanguageOperatingStatus status)](#oh_arkui_crosslanguageoption_settreeoperatingstatus) | - | Sets the node tree operation state of a cross-language configuration option. |
+| [OH_ArkUI_CrossLanguageOperatingStatus OH_ArkUI_CrossLanguageOption_GetTreeOperatingStatus(ArkUI_CrossLanguageOption\* option)](#oh_arkui_crosslanguageoption_gettreeoperatingstatus) | - | Obtains the node tree operation state of a cross-language configuration option. |
+| [OH_ArkUI_LinearGradientOptions\* OH_ArkUI_LinearGradientOptions_Create()](#oh_arkui_lineargradientoptions_create) | - | Creates an object for linear gradient effect options. |
+| [void OH_ArkUI_LinearGradientOptions_Destroy(OH_ArkUI_LinearGradientOptions\* options)](#oh_arkui_lineargradientoptions_destroy) | - | Destroys the object for linear gradient effect options. |
+| [ArkUI_ErrorCode OH_ArkUI_LinearGradientOptions_SetAngle(OH_ArkUI_LinearGradientOptions\* options, float angle)](#oh_arkui_lineargradientoptions_setangle) | - | Sets the angle in linear gradient effect options. |
+| [ArkUI_ErrorCode OH_ArkUI_LinearGradientOptions_GetAngle(const OH_ArkUI_LinearGradientOptions\* options, float\* angle)](#oh_arkui_lineargradientoptions_getangle) | - | Obtains the angle in linear gradient effect options. |
+| [ArkUI_ErrorCode OH_ArkUI_LinearGradientOptions_SetDirection(OH_ArkUI_LinearGradientOptions\* options, ArkUI_LinearGradientDirection direction)](#oh_arkui_lineargradientoptions_setdirection) | - | Sets the direction in linear gradient effect options. |
+| [ArkUI_ErrorCode OH_ArkUI_LinearGradientOptions_GetDirection(const OH_ArkUI_LinearGradientOptions\* options, ArkUI_LinearGradientDirection\* direction)](#oh_arkui_lineargradientoptions_getdirection) | - | Obtains the direction in linear gradient effect options. |
+| [ArkUI_ErrorCode OH_ArkUI_LinearGradientOptions_SetRepeating(OH_ArkUI_LinearGradientOptions\* options, bool repeating)](#oh_arkui_lineargradientoptions_setrepeating) | - | Sets whether the color is repeated in linear gradient effect options. |
+| [ArkUI_ErrorCode OH_ArkUI_LinearGradientOptions_GetRepeating(const OH_ArkUI_LinearGradientOptions\* options, bool\* repeating)](#oh_arkui_lineargradientoptions_getrepeating) | - | Obtains whether the color is repeated in linear gradient effect options. |
+| [ArkUI_ErrorCode OH_ArkUI_LinearGradientOptions_SetColorStop(OH_ArkUI_LinearGradientOptions\* options, const uint32_t\* colors, const float\* stops, int32_t colorsAndStopsSize)](#oh_arkui_lineargradientoptions_setcolorstop) | - | Sets the color stop in linear gradient effect options. |
+| [ArkUI_ErrorCode OH_ArkUI_LinearGradientOptions_GetColorStop(const OH_ArkUI_LinearGradientOptions\* options, uint32_t\* colors, float\* stops, int32_t colorsAndStopsSize, int32_t\* writeLength)](#oh_arkui_lineargradientoptions_getcolorstop) | - | Obtains the color stop in linear gradient effect options. |
+| [OH_ArkUI_RadialGradientOptions\* OH_ArkUI_RadialGradientOptions_Create()](#oh_arkui_radialgradientoptions_create) | - | Creates an object for radial gradient effect options. |
+| [void OH_ArkUI_RadialGradientOptions_Destroy(OH_ArkUI_RadialGradientOptions\* options)](#oh_arkui_radialgradientoptions_destroy) | - | Destroys the object for radial gradient effect options. |
+| [ArkUI_ErrorCode OH_ArkUI_RadialGradientOptions_SetCenterX(OH_ArkUI_RadialGradientOptions\* options, float centerX)](#oh_arkui_radialgradientoptions_setcenterx) | - | Sets the X coordinate of the center point in radial gradient effect options. |
+| [ArkUI_ErrorCode OH_ArkUI_RadialGradientOptions_GetCenterX(const OH_ArkUI_RadialGradientOptions\* options, float\* centerX)](#oh_arkui_radialgradientoptions_getcenterx) | - | Obtains the X coordinate of the center point in radial gradient effect options. |
+| [ArkUI_ErrorCode OH_ArkUI_RadialGradientOptions_SetCenterY(OH_ArkUI_RadialGradientOptions\* options, float centerY)](#oh_arkui_radialgradientoptions_setcentery) | - | Sets the Y coordinate of the center point in radial gradient effect options. |
+| [ArkUI_ErrorCode OH_ArkUI_RadialGradientOptions_GetCenterY(const OH_ArkUI_RadialGradientOptions\* options, float\* centerY)](#oh_arkui_radialgradientoptions_getcentery) | - | Obtains the Y coordinate of the center point in radial gradient effect options. |
+| [ArkUI_ErrorCode OH_ArkUI_RadialGradientOptions_SetRadius(OH_ArkUI_RadialGradientOptions\* options, float radius)](#oh_arkui_radialgradientoptions_setradius) | - | Sets the radius in radial gradient effect options. |
+| [ArkUI_ErrorCode OH_ArkUI_RadialGradientOptions_GetRadius(const OH_ArkUI_RadialGradientOptions\* options, float\* radius)](#oh_arkui_radialgradientoptions_getradius) | - | Obtains the radius in radial gradient effect options. |
+| [ArkUI_ErrorCode OH_ArkUI_RadialGradientOptions_SetRepeating(OH_ArkUI_RadialGradientOptions\* options, bool repeating)](#oh_arkui_radialgradientoptions_setrepeating) | - | Sets whether the color is repeated in radial gradient effect options. |
+| [ArkUI_ErrorCode OH_ArkUI_RadialGradientOptions_GetRepeating(const OH_ArkUI_RadialGradientOptions\* options, bool\* repeating)](#oh_arkui_radialgradientoptions_getrepeating) | - | Obtains whether the color is repeated in radial gradient effect options. |
+| [ArkUI_ErrorCode OH_ArkUI_RadialGradientOptions_SetColorStop(OH_ArkUI_RadialGradientOptions\* options, const uint32_t\* colors, const float\* stops, int32_t colorsAndStopsSize)](#oh_arkui_radialgradientoptions_setcolorstop) | - | Sets the color stop in radial gradient effect options. |
+| [ArkUI_ErrorCode OH_ArkUI_RadialGradientOptions_GetColorStop(const OH_ArkUI_RadialGradientOptions\* options, uint32_t\* colors, float\* stops, int32_t colorsAndStopsSize, int32_t\* writeLength)](#oh_arkui_radialgradientoptions_getcolorstop) | - | Obtains the color stop in radial gradient effect options. |
+| [uint32_t OH_ArkUI_PickedColorInfo_GetAlpha(const OH_ArkUI_PickedColorInfo \*info)](#oh_arkui_pickedcolorinfo_getalpha) | - | Obtains the transparency of the coloring result. |
+| [uint32_t OH_ArkUI_PickedColorInfo_GetRed(const OH_ArkUI_PickedColorInfo \*info)](#oh_arkui_pickedcolorinfo_getred) | - | Obtains the red region of the coloring result. |
+| [uint32_t OH_ArkUI_PickedColorInfo_GetGreen(const OH_ArkUI_PickedColorInfo \*info)](#oh_arkui_pickedcolorinfo_getgreen) | - | Obtains the green field of the coloring result. |
+| [uint32_t OH_ArkUI_PickedColorInfo_GetBlue(const OH_ArkUI_PickedColorInfo \*info)](#oh_arkui_pickedcolorinfo_getblue) | - | Obtains the blue field of the coloring result. |
+| [OH_ArkUI_ColorSpace OH_ArkUI_PickedColorInfo_GetColorSpace(const OH_ArkUI_PickedColorInfo \*info)](#oh_arkui_pickedcolorinfo_getcolorspace) | - | Obtains the color space of the color selection result. |
+| [uint64_t OH_ArkUI_PickedColorInfo_GetTimestamp(const OH_ArkUI_PickedColorInfo \*info)](#oh_arkui_pickedcolorinfo_gettimestamp) | - | Obtains the timestamp of the coloring result. |
+| [float OH_ArkUI_PickedColorInfo_GetBrightness(const OH_ArkUI_PickedColorInfo \*info)](#oh_arkui_pickedcolorinfo_getbrightness) | - | Obtains the color luminance of the color selection result. When the color pixel is the SDR content, the value is 0. When the color pixel is the HDR content, the color luminance is returned. |
+| [typedef void (\*OH_ArkUI_PickForResultCallback)(int32_t errCode, const OH_ArkUI_PickedColorInfo \*result)](#oh_arkui_pickforresultcallback) | OH_ArkUI_PickForResultCallback | Defines the color obtaining result callback. This callback is invoked in the main thread. If the callback is successful, the color obtaining result is returned. If the callback fails, the result is a null pointer. |
+| [ArkUI_ErrorCode OH_ArkUI_ColorPickerController_PickForResult(int32_t x, int32_t y, bool showValue, OH_ArkUI_PickForResultCallback callback)](#oh_arkui_colorpickercontroller_pickforresult) | - | Performs global color selection in SDR and HDR formats. After the interface is called, a color ring is displayed at the specified initial position on the screen and follows the movement of the user's finger or stylus. When the user lifts the finger or stylus, the color value of the last point is returned through callback. |
 
 ## Enum type description
 
@@ -803,6 +814,53 @@ Enumerates arc directions.
 | OH_ARKUI_ARCDIRECTION_THREE_CLOCK_DIRECTION = 0 | 3 o'clock direction.<br>**Since**: 26.0.1<br><!--Device-OH_ARKUI_ARCDIRECTION_THREE_CLOCK_DIRECTION = 0--><!--Device-OH_ARKUI_ARCDIRECTION_THREE_CLOCK_DIRECTION = 0-End--> |
 | OH_ARKUI_ARCDIRECTION_SIX_CLOCK_DIRECTION = 1 | 6 o'clock direction.<br>**Since**: 26.0.1<br><!--Device-OH_ARKUI_ARCDIRECTION_SIX_CLOCK_DIRECTION = 1--><!--Device-OH_ARKUI_ARCDIRECTION_SIX_CLOCK_DIRECTION = 1-End--> |
 | OH_ARKUI_ARCDIRECTION_NINE_CLOCK_DIRECTION = 2 | 9 o'clock direction.<br>**Since**: 26.0.1<br><!--Device-OH_ARKUI_ARCDIRECTION_NINE_CLOCK_DIRECTION = 2--><!--Device-OH_ARKUI_ARCDIRECTION_NINE_CLOCK_DIRECTION = 2-End--> |
+
+### OH_ArkUI_ColorSpace
+
+```c
+enum OH_ArkUI_ColorSpace
+```
+
+**Description**
+
+Defines the color space enumeration.
+
+<!--Device-enum OH_ArkUI_ColorSpace--><!--Device-enum OH_ArkUI_ColorSpace-End-->
+
+**System capability**: SystemCapability.ArkUI.ArkUI.Full
+
+**Since**: 26.1.0
+
+| Enum item | Description |
+| -- | -- |
+| OH_ARKUI_COLOR_SPACE_UNKNOWN = 0 | Unknown color space.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_UNKNOWN = 0--><!--Device-OH_ARKUI_COLOR_SPACE_UNKNOWN = 0-End--> |
+| OH_ARKUI_COLOR_SPACE_ADOBE_RGB = 1 | Color space based on Adobe RGB.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_ADOBE_RGB = 1--><!--Device-OH_ARKUI_COLOR_SPACE_ADOBE_RGB = 1-End--> |
+| OH_ARKUI_COLOR_SPACE_DCI_P3 = 2 | Color space based on SMPTE RP 431-2-2007 and IEC 61966-2.1:1999.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_DCI_P3 = 2--><!--Device-OH_ARKUI_COLOR_SPACE_DCI_P3 = 2-End--> |
+| OH_ARKUI_COLOR_SPACE_DISPLAY_P3 = 3 | Color space based on SMPTE RP 431-2-2007 and IEC 61966-2.1:1999.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_DISPLAY_P3 = 3--><!--Device-OH_ARKUI_COLOR_SPACE_DISPLAY_P3 = 3-End--> |
+| OH_ARKUI_COLOR_SPACE_SRGB = 4 | Standard red-green-blue (SRGB) color space based on IEC 61966-2.1:1999.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_SRGB = 4--><!--Device-OH_ARKUI_COLOR_SPACE_SRGB = 4-End--> |
+| OH_ARKUI_COLOR_SPACE_CUSTOM = 5 | Color space defined by developers.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_CUSTOM = 5--><!--Device-OH_ARKUI_COLOR_SPACE_CUSTOM = 5-End--> |
+| OH_ARKUI_COLOR_SPACE_BT709 = 6 | The color space is based on ITU-R BT.709.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_BT709 = 6--><!--Device-OH_ARKUI_COLOR_SPACE_BT709 = 6-End--> |
+| OH_ARKUI_COLOR_SPACE_BT601_EBU = 7 | The color space is based on ITU-R BT.601.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_BT601_EBU = 7--><!--Device-OH_ARKUI_COLOR_SPACE_BT601_EBU = 7-End--> |
+| OH_ARKUI_COLOR_SPACE_BT601_SMPTE_C = 8 | The color space is based on ITU-R BT.601.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_BT601_SMPTE_C = 8--><!--Device-OH_ARKUI_COLOR_SPACE_BT601_SMPTE_C = 8-End--> |
+| OH_ARKUI_COLOR_SPACE_BT2020_HLG = 9 | The color space is based on ITU-R BT.2020.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_BT2020_HLG = 9--><!--Device-OH_ARKUI_COLOR_SPACE_BT2020_HLG = 9-End--> |
+| OH_ARKUI_COLOR_SPACE_BT2020_PQ = 10 | The color space is based on ITU-R BT.2020.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_BT2020_PQ = 10--><!--Device-OH_ARKUI_COLOR_SPACE_BT2020_PQ = 10-End--> |
+| OH_ARKUI_COLOR_SPACE_P3_HLG = 11 | Color space with P3_D65 as the primary color, HLG as the transfer characteristic, and Full as the color range.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_P3_HLG = 11--><!--Device-OH_ARKUI_COLOR_SPACE_P3_HLG = 11-End--> |
+| OH_ARKUI_COLOR_SPACE_P3_PQ = 12 | Color space with P3_D65 as the primary color, PQ as the transfer characteristic, and Full as the color range.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_P3_PQ = 12--><!--Device-OH_ARKUI_COLOR_SPACE_P3_PQ = 12-End--> |
+| OH_ARKUI_COLOR_SPACE_ADOBE_RGB_LIMIT = 13 | Color space whose primary color is ADOBE_RGB, transfer characteristic is ADOBE_RGB, and color range is Limit.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_ADOBE_RGB_LIMIT = 13--><!--Device-OH_ARKUI_COLOR_SPACE_ADOBE_RGB_LIMIT = 13-End--> |
+| OH_ARKUI_COLOR_SPACE_DISPLAY_P3_LIMIT = 14 | Color space with P3_D65 as the primary color, SRGB as the transfer characteristic, andLimit as the color range.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_DISPLAY_P3_LIMIT = 14--><!--Device-OH_ARKUI_COLOR_SPACE_DISPLAY_P3_LIMIT = 14-End--> |
+| OH_ARKUI_COLOR_SPACE_SRGB_LIMIT = 15 | Color space with SRGB as the primary color, SRGB as the transfer characteristic, andLimit as the color range.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_SRGB_LIMIT = 15--><!--Device-OH_ARKUI_COLOR_SPACE_SRGB_LIMIT = 15-End--> |
+| OH_ARKUI_COLOR_SPACE_BT709_LIMIT = 16 | Color space with BT.709 as the primary color, BT.709 as the transfer characteristic, and Limit as the color range.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_BT709_LIMIT = 16--><!--Device-OH_ARKUI_COLOR_SPACE_BT709_LIMIT = 16-End--> |
+| OH_ARKUI_COLOR_SPACE_BT601_EBU_LIMIT = 17 | Color space with BT.601_P as the primary color, BT.709 as the transfer characteristic, and Limit as the color range.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_BT601_EBU_LIMIT = 17--><!--Device-OH_ARKUI_COLOR_SPACE_BT601_EBU_LIMIT = 17-End--> |
+| OH_ARKUI_COLOR_SPACE_BT601_SMPTE_C_LIMIT = 18 | Color space with BT.601_N as the primary color, BT.709 as the transfer characteristic, and Limit as the color range.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_BT601_SMPTE_C_LIMIT = 18--><!--Device-OH_ARKUI_COLOR_SPACE_BT601_SMPTE_C_LIMIT = 18-End--> |
+| OH_ARKUI_COLOR_SPACE_BT2020_HLG_LIMIT = 19 | Color space with BT.2020 as the primary color, HLG as the transfer characteristic, and Limit as the color range.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_BT2020_HLG_LIMIT = 19--><!--Device-OH_ARKUI_COLOR_SPACE_BT2020_HLG_LIMIT = 19-End--> |
+| OH_ARKUI_COLOR_SPACE_BT2020_PQ_LIMIT = 20 | Color space with BT.2020 as the primary color, PQ as the transfer characteristic, and Limit as the color range.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_BT2020_PQ_LIMIT = 20--><!--Device-OH_ARKUI_COLOR_SPACE_BT2020_PQ_LIMIT = 20-End--> |
+| OH_ARKUI_COLOR_SPACE_P3_HLG_LIMIT = 21 | Color space with P3_D65 as the primary color, HLG as the transfer characteristic, and Limit as the color range.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_P3_HLG_LIMIT = 21--><!--Device-OH_ARKUI_COLOR_SPACE_P3_HLG_LIMIT = 21-End--> |
+| OH_ARKUI_COLOR_SPACE_P3_PQ_LIMIT = 22 | Color space with P3_D65 as the primary color, PQ as the transfer characteristic, and Limit as the color range.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_P3_PQ_LIMIT = 22--><!--Device-OH_ARKUI_COLOR_SPACE_P3_PQ_LIMIT = 22-End--> |
+| OH_ARKUI_COLOR_SPACE_LINEAR_P3 = 23 | Color space with P3_D65 as the primary color and LINEAR as the transfer characteristic.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_LINEAR_P3 = 23--><!--Device-OH_ARKUI_COLOR_SPACE_LINEAR_P3 = 23-End--> |
+| OH_ARKUI_COLOR_SPACE_LINEAR_SRGB = 24 | Color space with SRGB as the primary color and LINEAR as the transfer characteristic.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_LINEAR_SRGB = 24--><!--Device-OH_ARKUI_COLOR_SPACE_LINEAR_SRGB = 24-End--> |
+| OH_ARKUI_COLOR_SPACE_LINEAR_BT2020 = 25 | The color primary color is BT.2020 and the transmission characteristic is LINEAR color space.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_LINEAR_BT2020 = 25--><!--Device-OH_ARKUI_COLOR_SPACE_LINEAR_BT2020 = 25-End--> |
+| OH_ARKUI_COLOR_SPACE_BT2020_LOG_FULL = 27 | Color space whose primary color is BT2020, transfer characteristic is PRIV_LOG, and color range is Full.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_BT2020_LOG_FULL = 27--><!--Device-OH_ARKUI_COLOR_SPACE_BT2020_LOG_FULL = 27-End--> |
+| OH_ARKUI_COLOR_SPACE_BT2020_LOG_LIMIT = 28 | Color space with BT2020 as the primary color, PRIV_LOG as the transfer characteristic, and Limit as the color range.<br>**Since**: 26.1.0<br><!--Device-OH_ARKUI_COLOR_SPACE_BT2020_LOG_LIMIT = 28--><!--Device-OH_ARKUI_COLOR_SPACE_BT2020_LOG_LIMIT = 28-End--> |
 
 
 ## Function description
@@ -7075,5 +7133,255 @@ Obtains the color stop in radial gradient effect options.
 | Type | Description |
 | -- | -- |
 | [ArkUI_ErrorCode](capi-error-code-h.md#arkui_errorcode) | Result code.<br> <br>Returns [ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) if the operation is successful.<br> <br>Returns [ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) if a parameter error occurs. |
+
+### OH_ArkUI_PickedColorInfo_GetAlpha()
+
+```c
+uint32_t OH_ArkUI_PickedColorInfo_GetAlpha(const OH_ArkUI_PickedColorInfo *info)
+```
+
+**Description**
+
+Obtains the transparency of the coloring result.
+
+<!--Device-uint32_t OH_ArkUI_PickedColorInfo_GetAlpha(const OH_ArkUI_PickedColorInfo *info)--><!--Device-uint32_t OH_ArkUI_PickedColorInfo_GetAlpha(const OH_ArkUI_PickedColorInfo *info)-End-->
+
+**System capability**: SystemCapability.ArkUI.ArkUI.Full
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [const OH_ArkUI_PickedColorInfo](capi-arkui-nativemodule-oh-arkui-pickedcolorinfo.md) \*info | [in] Pointer to the coloring result. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| uint32_t | <ul> <li>Transparency. The value is an integer ranging from 0 to 255. </li> </ul> |
+
+### OH_ArkUI_PickedColorInfo_GetRed()
+
+```c
+uint32_t OH_ArkUI_PickedColorInfo_GetRed(const OH_ArkUI_PickedColorInfo *info)
+```
+
+**Description**
+
+Obtains the red region of the coloring result.
+
+<!--Device-uint32_t OH_ArkUI_PickedColorInfo_GetRed(const OH_ArkUI_PickedColorInfo *info)--><!--Device-uint32_t OH_ArkUI_PickedColorInfo_GetRed(const OH_ArkUI_PickedColorInfo *info)-End-->
+
+**System capability**: SystemCapability.ArkUI.ArkUI.Full
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [const OH_ArkUI_PickedColorInfo](capi-arkui-nativemodule-oh-arkui-pickedcolorinfo.md) \*info | [in] Pointer to the coloring result. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| uint32_t | <ul> <li>In the red field, the value is an integer ranging from 0 to 255. </li> </ul> |
+
+### OH_ArkUI_PickedColorInfo_GetGreen()
+
+```c
+uint32_t OH_ArkUI_PickedColorInfo_GetGreen(const OH_ArkUI_PickedColorInfo *info)
+```
+
+**Description**
+
+Obtains the green field of the coloring result.
+
+<!--Device-uint32_t OH_ArkUI_PickedColorInfo_GetGreen(const OH_ArkUI_PickedColorInfo *info)--><!--Device-uint32_t OH_ArkUI_PickedColorInfo_GetGreen(const OH_ArkUI_PickedColorInfo *info)-End-->
+
+**System capability**: SystemCapability.ArkUI.ArkUI.Full
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [const OH_ArkUI_PickedColorInfo](capi-arkui-nativemodule-oh-arkui-pickedcolorinfo.md) \*info | [in] Pointer to the coloring result. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| uint32_t | <ul> <li>The value in the green field is an integer ranging from 0 to 255. </li> </ul> |
+
+### OH_ArkUI_PickedColorInfo_GetBlue()
+
+```c
+uint32_t OH_ArkUI_PickedColorInfo_GetBlue(const OH_ArkUI_PickedColorInfo *info)
+```
+
+**Description**
+
+Obtains the blue field of the coloring result.
+
+<!--Device-uint32_t OH_ArkUI_PickedColorInfo_GetBlue(const OH_ArkUI_PickedColorInfo *info)--><!--Device-uint32_t OH_ArkUI_PickedColorInfo_GetBlue(const OH_ArkUI_PickedColorInfo *info)-End-->
+
+**System capability**: SystemCapability.ArkUI.ArkUI.Full
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [const OH_ArkUI_PickedColorInfo](capi-arkui-nativemodule-oh-arkui-pickedcolorinfo.md) \*info | [in] Pointer to the coloring result. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| uint32_t | <ul> <li>In the blue field, the value is an integer ranging from 0 to 255. </li> </ul> |
+
+### OH_ArkUI_PickedColorInfo_GetColorSpace()
+
+```c
+OH_ArkUI_ColorSpace OH_ArkUI_PickedColorInfo_GetColorSpace(const OH_ArkUI_PickedColorInfo *info)
+```
+
+**Description**
+
+Obtains the color space of the color selection result.
+
+<!--Device-OH_ArkUI_ColorSpace OH_ArkUI_PickedColorInfo_GetColorSpace(const OH_ArkUI_PickedColorInfo *info)--><!--Device-OH_ArkUI_ColorSpace OH_ArkUI_PickedColorInfo_GetColorSpace(const OH_ArkUI_PickedColorInfo *info)-End-->
+
+**System capability**: SystemCapability.ArkUI.ArkUI.Full
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [const OH_ArkUI_PickedColorInfo](capi-arkui-nativemodule-oh-arkui-pickedcolorinfo.md) \*info | [in] Pointer to the coloring result. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| [OH_ArkUI_ColorSpace](capi-native-type-h.md#oh_arkui_colorspace) | <ul> <li>Color space. For details, see [OH_ArkUI_ColorSpace](capi-native-type-h.md#oh_arkui_colorspace). </li> </ul> |
+
+### OH_ArkUI_PickedColorInfo_GetTimestamp()
+
+```c
+uint64_t OH_ArkUI_PickedColorInfo_GetTimestamp(const OH_ArkUI_PickedColorInfo *info)
+```
+
+**Description**
+
+Obtains the timestamp of the coloring result.
+
+<!--Device-uint64_t OH_ArkUI_PickedColorInfo_GetTimestamp(const OH_ArkUI_PickedColorInfo *info)--><!--Device-uint64_t OH_ArkUI_PickedColorInfo_GetTimestamp(const OH_ArkUI_PickedColorInfo *info)-End-->
+
+**System capability**: SystemCapability.ArkUI.ArkUI.Full
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [const OH_ArkUI_PickedColorInfo](capi-arkui-nativemodule-oh-arkui-pickedcolorinfo.md) \*info | [in] Pointer to the coloring result. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| uint64_t | <ul> <li>Time stamp, which is the elapsed time since the system is started, in ms. </li> </ul> |
+
+### OH_ArkUI_PickedColorInfo_GetBrightness()
+
+```c
+float OH_ArkUI_PickedColorInfo_GetBrightness(const OH_ArkUI_PickedColorInfo *info)
+```
+
+**Description**
+
+Obtains the color luminance of the color selection result. When the color pixel is the SDR content, the value is 0. When the color pixel is the HDR content, the color luminance is returned.
+
+<!--Device-float OH_ArkUI_PickedColorInfo_GetBrightness(const OH_ArkUI_PickedColorInfo *info)--><!--Device-float OH_ArkUI_PickedColorInfo_GetBrightness(const OH_ArkUI_PickedColorInfo *info)-End-->
+
+**System capability**: SystemCapability.ArkUI.ArkUI.Full
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [const OH_ArkUI_PickedColorInfo](capi-arkui-nativemodule-oh-arkui-pickedcolorinfo.md) \*info | [in] Pointer to the coloring result. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| float | <ul> <li>Color luminance (unit: nit) </li> </ul> |
+
+### OH_ArkUI_PickForResultCallback()
+
+```c
+typedef void (*OH_ArkUI_PickForResultCallback)(int32_t errCode, const OH_ArkUI_PickedColorInfo *result)
+```
+
+**Description**
+
+Defines the color obtaining result callback. This callback is invoked in the main thread. If the callback is successful, the color obtaining result is returned. If the callback fails, the result is a null pointer.
+
+<!--Device-typedef void (*OH_ArkUI_PickForResultCallback)(int32_t errCode, const OH_ArkUI_PickedColorInfo *result)--><!--Device-typedef void (*OH_ArkUI_PickForResultCallback)(int32_t errCode, const OH_ArkUI_PickedColorInfo *result)-End-->
+
+**System capability**: SystemCapability.ArkUI.ArkUI.Full
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| int32_t errCode | [in] Error code. The value is the same as that of ArkUI_ErrorCode. [ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) indicates success. Other values indicate failure. |
+| [const OH_ArkUI_PickedColorInfo](capi-arkui-nativemodule-oh-arkui-pickedcolorinfo.md) \*result | [in] Pointer to the coloring result. This parameter is valid only during the callback execution and cannot be retained after the callback is returned. If errCode is not [ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode), this parameter is a null pointer. Use the getter function of [OH_ArkUI_PickedColorInfo](capi-arkui-nativemodule-oh-arkui-pickedcolorinfo.md) to obtain the color component, for example, [OH_ArkUI_PickedColorInfo_GetAlpha](capi-native-type-h.md#oh_arkui_pickedcolorinfo_getalpha). |
+
+### OH_ArkUI_ColorPickerController_PickForResult()
+
+```c
+ArkUI_ErrorCode OH_ArkUI_ColorPickerController_PickForResult(int32_t x, int32_t y, bool showValue, OH_ArkUI_PickForResultCallback callback)
+```
+
+**Description**
+
+Performs global color selection in SDR and HDR formats. After the interface is called, a color ring is displayed at the specified initial position on the screen and follows the movement of the user's finger or stylus. When the user lifts the finger or stylus, the color value of the last point is returned through callback.
+
+<!--Device-ArkUI_ErrorCode OH_ArkUI_ColorPickerController_PickForResult(int32_t x, int32_t y, bool showValue, OH_ArkUI_PickForResultCallback callback)--><!--Device-ArkUI_ErrorCode OH_ArkUI_ColorPickerController_PickForResult(int32_t x, int32_t y, bool showValue, OH_ArkUI_PickForResultCallback callback)-End-->
+
+**System capability**: SystemCapability.ArkUI.ArkUI.Full
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| int32_t x | [in] x-axis coordinate of the initial position of the color finder. Value range: [0, actual screen width]. Unit: px. Default value: 1/2 screen width. |
+| int32_t y | [in] Y-axis coordinate of the initial position of the color finder. Value range: [0, actual screen height]. Unit: px. Default value: 1/2 screen height. |
+| bool showValue | [in] Indicates whether to display the RGB value in real time. true: yes; false: no. |
+| [OH_ArkUI_PickForResultCallback](capi-native-type-h.md#oh_arkui_pickforresultcallback) callback | [in] Callback for receiving the color obtaining result. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| [ArkUI_ErrorCode](capi-error-code-h.md#arkui_errorcode) | <ul> <li>[ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode)Operation succeeded. </li> <li>[ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) Parameter error. The callback function is returned when the value is null or x or y exceeds the screen range. </li> </ul> |
 
 

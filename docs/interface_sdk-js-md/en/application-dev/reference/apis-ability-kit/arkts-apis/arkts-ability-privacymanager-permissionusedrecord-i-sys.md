@@ -210,7 +210,7 @@ Default value: Query the last 10 failed or rejected records.
 targetBundleName?: string
 ```
 
-Bundle name of the target application. Only valid when permissionName is ohos.permission.AUTOMATION_CONTROL, indicating the bundle name of the target application being controlled in an automation control scenario. An empty string indicates a normal permission record (non-automation control). <br>Default value: "".
+Bundle name of the target application. Only valid when querying automation control records. An empty string indicates a normal permission record (non-automation control). <br>Default value: "".
 
 **Type:** string
 
@@ -230,7 +230,7 @@ Bundle name of the target application. Only valid when permissionName is ohos.pe
 targetTokenId?: number
 ```
 
-Identity identifier of the target application. Only valid when permissionName is ohos.permission.AUTOMATION_CONTROL, indicating the target application being controlled in an automation control scenario. A value of 0 indicates a normal permission record (non-automation control). The value should be an integer. <br>Default value: 0.
+Identity identifier of the target application. Only valid when querying automation control records. A value of 0 indicates a normal permission record (non-automation control). The value should be an integer. <br>Default value: 0.
 
 **Type:** number
 

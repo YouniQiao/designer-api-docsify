@@ -96,7 +96,7 @@ fsType: string
 path: string
 ```
 
-卷设备的挂载地址，一般为/mnt/data/external/{uuid}。格式化卷设备会改变其挂载路径。
+卷设备的挂载路径，一般为/mnt/data/external/{uuid}。格式化卷设备会改变其挂载路径。
 
 **类型：** string
 

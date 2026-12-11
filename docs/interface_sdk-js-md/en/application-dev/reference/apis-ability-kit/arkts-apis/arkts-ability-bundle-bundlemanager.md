@@ -57,9 +57,11 @@ import { bundleManager } from '@kit.AbilityKit';
 | Name | Description |
 | --- | --- |
 | [cleanAllBundleCache](arkts-ability-bundlemanager-cleanallbundlecache-f-sys.md#cleanallbundlecache-1) | Clears the global cache. This API uses a promise to return the result. |
+| [cleanAllBundleCacheAndGetSize](arkts-ability-bundlemanager-cleanallbundlecacheandgetsize-f-sys.md#cleanallbundlecacheandgetsize-1) | Clears the global cache. This API uses a promise to return the result. |
 | [cleanBundleCacheFiles](arkts-ability-bundlemanager-cleanbundlecachefiles-f-sys.md#cleanbundlecachefiles-1) | Clears the bundle cache based on the given bundle name. This API uses an asynchronous callback to return the result. |
 | [cleanBundleCacheFiles](arkts-ability-bundlemanager-cleanbundlecachefiles-f-sys.md#cleanbundlecachefiles-2) | Clears the bundle cache based on the given bundle name. This API uses a promise to return the result. |
 | [cleanBundleCacheFiles](arkts-ability-bundlemanager-cleanbundlecachefiles-f-sys.md#cleanbundlecachefiles-3) | Clears the bundle cache based on the given bundle name and application index. This API uses a promise to return the result. |
+| [cleanBundleCacheFilesAndGetSize](arkts-ability-bundlemanager-cleanbundlecachefilesandgetsize-f-sys.md#cleanbundlecachefilesandgetsize-1) | Clears the bundle cache based on the given bundle name and application index. This API uses a promise to return the result. |
 | [deleteAbc](arkts-ability-bundlemanager-deleteabc-f-sys.md#deleteabc-1) | Deletes an .abc file based on the specified file path. This API uses a promise to return the result. |
 | [disableDynamicIcon](arkts-ability-bundlemanager-disabledynamicicon-f-sys.md#disabledynamicicon-1) | Disables the dynamic icon based on the given bundle name. This API uses a promise to return the result. |
 | [disableDynamicIcon](arkts-ability-bundlemanager-disabledynamicicon-f-sys.md#disabledynamicicon-2) | Disables the dynamic icon based on the given bundle name and bundle options. This API uses a promise to return the result. |

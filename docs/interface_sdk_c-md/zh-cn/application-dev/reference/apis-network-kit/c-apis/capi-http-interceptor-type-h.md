@@ -18,15 +18,18 @@
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
+| [OH_Http_PerformanceTimingInfo](capi-netstack-oh-http-performancetiminginfo.md) | OH_Http_PerformanceTimingInfo | 定义HTTP响应各阶段的性能时间信息，时间单位为毫秒（ms）。可通过[OH_Http_GetResponsePerformanceTimingInfo](capi-http-interceptor-h.md#oh_http_getresponseperformancetiminginfo)接口在拦截器处理函数回调中获取。 <br>取值范围：所有成员变量的类型均为double，时间单位为毫秒（ms），取值范围为大于等于0的实数，实际取值取决于请求耗时。 |
 | [OH_Http_Interceptor_Headers](capi-netstack-oh-http-interceptor-headers.md) | OH_Http_Interceptor_Headers | 定义拦截器的请求/响应头信息。 |
 | [OH_Http_Interceptor_Request](capi-netstack-oh-http-interceptor-request.md) | OH_Http_Interceptor_Request | 定义拦截器的HTTP请求数据包结构。 |
 | [OH_Http_Interceptor_Response](capi-netstack-oh-http-interceptor-response.md) | OH_Http_Interceptor_Response | 定义拦截器的HTTP响应数据包结构。 |
+| [OH_Http_ConnectionExtraInfo](capi-netstack-oh-http-connectionextrainfo.md) | OH_Http_ConnectionExtraInfo | 定义HTTP响应的扩展连接信息，包括网络协议、TLS版本、加密套件、IP地址和端口、连接复用、代理及重定向等信息。 <br>可通过[OH_Http_GetResponseConnectionExtraInfo](capi-http-interceptor-h.md#oh_http_getresponseconnectionextrainfo)接口在拦截器处理函数回调中获取。发生重定向时，上述连接信息为最终一跳连接的信息。 |
 | [OH_Http_Interceptor](capi-netstack-oh-http-interceptor.md) | OH_Http_Interceptor | 定义HTTP全局拦截器的配置信息。 |
 
 ### 枚举
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
+| [OH_Http_TlsVersion](#oh_http_tlsversion) | OH_Http_TlsVersion | 定义连接的TLS版本。 |
 | [OH_Interceptor_Stage](#oh_interceptor_stage) | OH_Interceptor_Stage | 定义拦截器的执行阶段。 |
 | [OH_Interceptor_Type](#oh_interceptor_type) | OH_Interceptor_Type | 定义拦截器的类型。 |
 | [OH_Interceptor_Result](#oh_interceptor_result) | OH_Interceptor_Result | 定义拦截器的处理结果。 |
@@ -38,6 +41,30 @@
 | [typedef OH_Interceptor_Result (\*OH_Http_InterceptorHandler)(OH_Http_Interceptor_Request \*request, OH_Http_Interceptor_Response \*response, int32_t \*isModified)](#oh_http_interceptorhandler) | OH_Http_InterceptorHandler | 定义HTTP拦截器处理函数。 |
 
 ## 枚举类型说明
+
+### OH_Http_TlsVersion
+
+```c
+enum OH_Http_TlsVersion
+```
+
+**描述：**
+
+定义连接的TLS版本。
+
+<!--Device-enum OH_Http_TlsVersion--><!--Device-enum OH_Http_TlsVersion-End-->
+
+**系统能力：** SystemCapability.Communication.NetStack
+
+**起始版本：** 26.1.0
+
+| 枚举项 | 描述 |
+| -- | -- |
+| OH_HTTP_TLS_VERSION_DEFAULT = 0 | 未知TLS版本，表示TLS版本尚未协商或无法判定，采用系统默认值。明文HTTP连接的TLS版本默认返回0。<br>**起始版本：** 26.1.0<br><!--Device-OH_HTTP_TLS_VERSION_DEFAULT = 0--><!--Device-OH_HTTP_TLS_VERSION_DEFAULT = 0-End--> |
+| OH_HTTP_TLS_VERSION_1_0 = 4 | TLS 1.0版本。<br>**起始版本：** 26.1.0<br><!--Device-OH_HTTP_TLS_VERSION_1_0 = 4--><!--Device-OH_HTTP_TLS_VERSION_1_0 = 4-End--> |
+| OH_HTTP_TLS_VERSION_1_1 = 5 | TLS 1.1版本。<br>**起始版本：** 26.1.0<br><!--Device-OH_HTTP_TLS_VERSION_1_1 = 5--><!--Device-OH_HTTP_TLS_VERSION_1_1 = 5-End--> |
+| OH_HTTP_TLS_VERSION_1_2 = 6 | TLS 1.2版本。<br>**起始版本：** 26.1.0<br><!--Device-OH_HTTP_TLS_VERSION_1_2 = 6--><!--Device-OH_HTTP_TLS_VERSION_1_2 = 6-End--> |
+| OH_HTTP_TLS_VERSION_1_3 = 7 | TLS 1.3版本。<br>**起始版本：** 26.1.0<br><!--Device-OH_HTTP_TLS_VERSION_1_3 = 7--><!--Device-OH_HTTP_TLS_VERSION_1_3 = 7-End--> |
 
 ### OH_Interceptor_Stage
 

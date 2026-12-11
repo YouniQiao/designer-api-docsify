@@ -55,13 +55,13 @@ Download a specified model. Use Promise asynchronous callbacks.
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
-| 37001001 | Internal service error. |
-| 37001002 | Model processing failed. |
-| 37002003 | Model not supported. |
-| 37002004 | No new version available. |
-| 37003001 | Operation not allowed in current state. |
-| 37003002 | Download task not found. |
-| 37003003 | WLAN auto download disabled. |
-| 37003004 | Network unavailable. |
-| 37003005 | Insufficient disk space. |
-| 37003006 | WLAN unavailable. |
+| [37001001](../errorcode-modelManager.md#37001001-internal-service-error) | Internal service error. |
+| [37001002](../errorcode-modelManager.md#37001002-model-processing-failure) | Model processing failed. |
+| [37002003](../errorcode-modelManager.md#37002003-model-not-supported) | Model not supported. |
+| [37002004](../errorcode-modelManager.md#37002004-no-new-version-available) | No new version available. |
+| [37003001](../errorcode-modelManager.md#37003001-operation-not-allowed-in-current-model-state) | Operation not allowed in current state. |
+| [37003002](../errorcode-modelManager.md#37003002-download-task-does-not-exist) | Download task not found. |
+| [37003003](../errorcode-modelManager.md#37003003-wlan-automatic-download-disabled) | WLAN auto download disabled. |
+| [37003004](../errorcode-modelManager.md#37003004-network-unavailable) | Network unavailable. |
+| [37003005](../errorcode-modelManager.md#37003005-insufficient-disk-space) | Insufficient disk space. |
+| [37003006](../errorcode-modelManager.md#37003006-wlan-unavailable) | WLAN unavailable. |

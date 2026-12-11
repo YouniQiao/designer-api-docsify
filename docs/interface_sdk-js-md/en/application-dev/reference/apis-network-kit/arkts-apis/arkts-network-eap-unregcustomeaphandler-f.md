@@ -14,6 +14,8 @@ function unregCustomEapHandler(netType:number, eapCode: number, eapType: number,
 
 Unregisters the custom handler of EAP packets for extensible authentication. This API returns the result asynchronously through a callback.
 
+Only callbacks registered by eap.regCustomEapHandler are canceled. The callback is matched by (netType, eapCode, eapType), and the callback parameter is not used for matching. Only one callback is retained for the same (netType, eapCode, eapType) in an application; repeated registration does not add a new callback. When eapCode is 99, all callbacks for non-standard EAP code packets registered by the current process under the specified netType are canceled.
+
 **Since:** 20
 
 **Required permissions:** ohos.permission.MANAGE_ENTERPRISE_WIFI_CONNECTION
@@ -27,7 +29,7 @@ Unregisters the custom handler of EAP packets for extensible authentication. Thi
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | netType | number | Yes | Network type. The value **1** indicates WLAN (WLAN is supported only on PCs/2-in-1 devices), and the value **2** indicates Ethernet. |
-| eapCode | number | Yes | EAP code. The value can be any of the following: <br>code=1 Request, code=2 Response, code=3 Success, code=4 Failure. |
+| eapCode | number | Yes | EAP code. The value can be any of the following: <br>code=1 Request, code=2 Response, code=3 Success, code=4 Failure. Starting from API version 26.1.0, code=99 can be used to cancel customization of non-standard EAP code packets. |
 | eapType | number | Yes | EAP method. The value range is [0, 255]. <br>Common values include the following: eapType=1 Identity, eapType=2 Notification, eapType=3 NAK, eapType=4 MD5-Challenge, eapType=5 OTP (One-Time Password), eapType=6 GTC (Generic Token Card), eapType=13 EAP-TLS, eapType=21 EAP-TTLS, eapType=25 EAP-PEAP, eapType=254 Expanded Types, and eapType=255 Experimental use. |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[EapData](arkts-network-eap-eapdata-i.md)&gt; | Yes | Callback function, which returns the packet of the specified eapCode+ eapType. |
 

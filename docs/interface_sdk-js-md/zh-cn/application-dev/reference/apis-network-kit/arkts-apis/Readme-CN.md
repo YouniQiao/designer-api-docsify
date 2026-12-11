@@ -138,33 +138,25 @@
   - [enableEthernetInterface（系统接口）](arkts-network-ethernet-enableethernetinterface-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [getAllActiveIfaces（系统接口）](arkts-network-ethernet-getallactiveifaces-f-sys.md)<!--DelEnd-->
-  <!--Del-->
-  - [getEthernetDeviceInfos（系统接口）](arkts-network-ethernet-getethernetdeviceinfos-f-sys.md)<!--DelEnd-->
-  <!--Del-->
-  - [getIfaceConfig（系统接口）](arkts-network-ethernet-getifaceconfig-f-sys.md)<!--DelEnd-->
+  - [getEthernetDeviceInfos](arkts-network-ethernet-getethernetdeviceinfos-f.md)
+  - [getIfaceConfig](arkts-network-ethernet-getifaceconfig-f.md)
   - [getMacAddress](arkts-network-ethernet-getmacaddress-f.md)
   <!--Del-->
   - [isEthernetEnabled（系统接口）](arkts-network-ethernet-isethernetenabled-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [isIfaceActive（系统接口）](arkts-network-ethernet-isifaceactive-f-sys.md)<!--DelEnd-->
-  <!--Del-->
-  - [off（系统接口）](arkts-network-ethernet-off-f-sys.md)<!--DelEnd-->
-  <!--Del-->
-  - [on（系统接口）](arkts-network-ethernet-on-f-sys.md)<!--DelEnd-->
+  - [off](arkts-network-ethernet-off-f.md)
+  - [on](arkts-network-ethernet-on-f.md)
   <!--Del-->
   - [setIfaceConfig（系统接口）](arkts-network-ethernet-setifaceconfig-f-sys.md)<!--DelEnd-->
-  <!--Del-->
-  - [EthernetDeviceInfos（系统接口）](arkts-network-ethernet-ethernetdeviceinfos-i-sys.md)<!--DelEnd-->
-  <!--Del-->
-  - [InterfaceConfiguration（系统接口）](arkts-network-ethernet-interfaceconfiguration-i-sys.md)<!--DelEnd-->
+  - [EthernetDeviceInfos](arkts-network-ethernet-ethernetdeviceinfos-i.md)
+  - [InterfaceConfiguration](arkts-network-ethernet-interfaceconfiguration-i.md)
   <!--Del-->
   - [InterfaceStateInfo（系统接口）](arkts-network-ethernet-interfacestateinfo-i-sys.md)<!--DelEnd-->
   - [MacAddressInfo](arkts-network-ethernet-macaddressinfo-i.md)
   - [HttpProxy](arkts-network-ethernet-httpproxy-t.md)
-  <!--Del-->
-  - [DeviceConnectionType（系统接口）](arkts-network-ethernet-deviceconnectiontype-e-sys.md)<!--DelEnd-->
-  <!--Del-->
-  - [IPSetMode（系统接口）](arkts-network-ethernet-ipsetmode-e-sys.md)<!--DelEnd-->
+  - [DeviceConnectionType](arkts-network-ethernet-deviceconnectiontype-e.md)
+  - [IPSetMode](arkts-network-ethernet-ipsetmode-e.md)
 - [@ohos.net.http（数据请求）](arkts-network-net-http.md)
   - [createHttp](arkts-network-http-createhttp-f.md)
   - [createHttpResponseCache](arkts-network-http-createhttpresponsecache-f.md)
@@ -235,6 +227,7 @@
   - [getNetFirewallRules](arkts-network-netfirewall-getnetfirewallrules-f.md)
   - [removeNetFirewallRule](arkts-network-netfirewall-removenetfirewallrule-f.md)
   - [setNetFirewallPolicy](arkts-network-netfirewall-setnetfirewallpolicy-f.md)
+  - [setNetworkWaterMark](arkts-network-netfirewall-setnetworkwatermark-f.md)
   - [updateNetFirewallRule](arkts-network-netfirewall-updatenetfirewallrule-f.md)
   - [FirewallRulePage](arkts-network-netfirewall-firewallrulepage-i.md)
   <!--Del-->
@@ -498,6 +491,7 @@
   <!--Del-->
   - [SysVpnType（系统接口）](arkts-network-vpn-sysvpntype-e-sys.md)<!--DelEnd-->
 - [@ohos.net.vpnExtension（VPN增强管理）](arkts-network-net-vpnextension.md)
+  - [connectToVpnExtension](arkts-network-vpnextension-connecttovpnextension-f.md)
   - [createVpnConnection](arkts-network-vpnextension-createvpnconnection-f.md)
   - [createVpnObserver](arkts-network-vpnextension-createvpnobserver-f.md)
   <!--Del-->

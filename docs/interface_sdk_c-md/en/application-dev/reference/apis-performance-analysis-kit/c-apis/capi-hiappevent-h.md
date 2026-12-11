@@ -2,7 +2,7 @@
 
 ## Overview
 
-The **HiAppEvent** module provides event subscription and event logging function definitions. Before performing application event logging, you must construct a parameter list object to store the input event parameters and specify the event domain, event name, and event type. <p>Event domain: domain associated with the application event. <p>Event name: name of the application event. <p>Event type: fault, statistics, security, or behavior. <p> Parameter list: a linked list used to store event parameters. Each parameter consists of a parameter name and a parameter value.
+The **HiAppEvent** module provides event subscription and event logging function definitions. Before performing application event logging, you must construct a parameter list object to store the input event parameters and specify the event domain, event name, and event type. <p>Event domain: domain associated with the application event. <p>Event name: name of the application event. <p>Event type: fault, statistics, security, or behavior. <p> Parameter list: a linked list used to store event parameters. Each parameter consists of a parameter name and a parameter value.<br> > **NOTE**<br>> > Some APIs of this module involve I/O operations, and the call duration depends on the device I/O performance. > On some devices, the call may take a long time. To prevent the main thread from being blocked and causing > application jank, you are advised to call related APIs in a child thread.
 
 **File to Include**: <hiappevent/hiappevent.h>
 
@@ -65,15 +65,15 @@ The **HiAppEvent** module provides event subscription and event logging function
 | [int OH_HiAppEvent_Write(const char \*domain, const char \*name, enum EventType type, const ParamList list)](#oh_hiappevent_write) | - | Logs application events whose parameters are of the list type. Before application event logging, use this API to verify parameters of the events. If the verification is successful, the API writes the events to the event file. |
 | [bool OH_HiAppEvent_Configure(const char \*name, const char \*value)](#oh_hiappevent_configure) | - | Configures the application event logging function. This function is used to configure the event logging function and the storage quota of the event file directory. |
 | [HiAppEvent_Watcher \*OH_HiAppEvent_CreateWatcher(const char \*name)](#oh_hiappevent_createwatcher) | - | Creates a watcher for application events. Note: If a created watcher is no longer used, destroy it by calling [OH_HiAppEvent_DestroyWatcher](capi-hiappevent-h.md#oh_hiappevent_destroywatcher). |
-| [void OH_HiAppEvent_DestroyWatcher(HiAppEvent_Watcher \*watcher)](#oh_hiappevent_destroywatcher) | - | Destroys a created watcher. Note: If a created watcher is no longer used, destroy it to release memory to prevent memory leaks. After the watcher is destroyed, set its pointer to null. |
+| [void OH_HiAppEvent_DestroyWatcher(HiAppEvent_Watcher \*watcher)](#oh_hiappevent_destroywatcher) | - | Destroys a created watcher. Note: If a created watcher is no longer used, destroy it to release memory to prevent memory leaks. After the watcher is destroyed, set its pointer to null.<br> > **NOTE**<br>> > This API involves I/O operations and may take a long time to execute. To prevent the main thread from being > blocked and causing application jank, you are advised not to call this API in the main thread. |
 | [int OH_HiAppEvent_SetTriggerCondition(HiAppEvent_Watcher \*watcher, int row, int size, int timeOut)](#oh_hiappevent_settriggercondition) | - | Sets the trigger condition of the [OH_HiAppEvent_OnTrigger](capi-hiappevent-h.md#oh_hiappevent_ontrigger) callback. You can set the trigger condition by the number and size of new events received by the watcher, and **onTrigger**<br>timeout interval. Ensure that at least one of the trigger conditions is set on the caller side. |
 | [int OH_HiAppEvent_SetAppEventFilter(HiAppEvent_Watcher \*watcher, const char \*domain, uint8_t eventTypes, const char \*const \*names, int namesLen)](#oh_hiappevent_setappeventfilter) | - | Sets the type of events to listen for. This function can be called repeatedly. You can add multiple filtering conditions instead of replacing them. The watcher will receive notifications of events that meet any of the filtering conditions. |
 | [int OH_HiAppEvent_SetWatcherOnTrigger(HiAppEvent_Watcher \*watcher, OH_HiAppEvent_OnTrigger onTrigger)](#oh_hiappevent_setwatcherontrigger) | - | Sets the **onTrigger** callback. If **OnReceive** is not set or is set to **nullptr**, the application events received by the watcher will be saved. If the saved application events meet the trigger conditions of the **onTrigger** callback, the **onTrigger**<br>callback will be called. |
 | [int OH_HiAppEvent_SetWatcherOnReceive(HiAppEvent_Watcher \*watcher, OH_HiAppEvent_OnReceive onReceive)](#oh_hiappevent_setwatcheronreceive) | - | Sets the **onReceive** callback. When the listener detects the corresponding event, the onReceive callback is called. |
-| [int OH_HiAppEvent_TakeWatcherData(HiAppEvent_Watcher \*watcher, uint32_t eventNum, OH_HiAppEvent_OnTake onTake)](#oh_hiappevent_takewatcherdata) | - | Obtains the event saved by the watcher. |
-| [int OH_HiAppEvent_AddWatcher(HiAppEvent_Watcher \*watcher)](#oh_hiappevent_addwatcher) | - | Adds a watcher. Once a watcher is added, it starts to listen for system messages.<br> > **NOTE**<br>> > The [OH_HiAppEvent_AddWatcher](capi-hiappevent-h.md#oh_hiappevent_addwatcher) API involves I/O operations. In performance-sensitive service scenarios, > you need to determine whether to call this API in the main thread or a child thread based on the actual service > requirements. > The name passed to the [OH_HiAppEvent_AddWatcher](capi-hiappevent-h.md#oh_hiappevent_addwatcher) API should be unique. If the same name is passed, the > previous subscription will be overwritten. |
-| [int OH_HiAppEvent_RemoveWatcher(HiAppEvent_Watcher \*watcher)](#oh_hiappevent_removewatcher) | - | Removes a watcher. Once a watcher is removed, it stops listening for system messages. Note: This API only enables the watcher to stop listening for system messages. It does not destroy the watcher. The watcher still resides in the memory until the [OH_HiAppEvent_DestroyWatcher](capi-hiappevent-h.md#oh_hiappevent_destroywatcher) API is called. |
-| [void OH_HiAppEvent_ClearData()](#oh_hiappevent_cleardata) | - | Clears the events saved by all watchers. |
+| [int OH_HiAppEvent_TakeWatcherData(HiAppEvent_Watcher \*watcher, uint32_t eventNum, OH_HiAppEvent_OnTake onTake)](#oh_hiappevent_takewatcherdata) | - | Obtains the event saved by the watcher.<br> > **NOTE**<br>> > This API involves I/O operations and may take a long time to execute. To prevent the main thread from being > blocked and causing application jank, you are advised not to call this API in the main thread. |
+| [int OH_HiAppEvent_AddWatcher(HiAppEvent_Watcher \*watcher)](#oh_hiappevent_addwatcher) | - | Adds a watcher. Once a watcher is added, it starts to listen for system messages.<br> > **NOTE**<br>> > The [OH_HiAppEvent_AddWatcher](capi-hiappevent-h.md#oh_hiappevent_addwatcher) API involves I/O operations and may take a long time to execute. To prevent > the main thread from being blocked and causing application jank, you are advised not to call this API in the > main thread. > The name passed to the [OH_HiAppEvent_AddWatcher](capi-hiappevent-h.md#oh_hiappevent_addwatcher) API should be unique. If the same name is passed, the > previous subscription will be overwritten. |
+| [int OH_HiAppEvent_RemoveWatcher(HiAppEvent_Watcher \*watcher)](#oh_hiappevent_removewatcher) | - | Removes a watcher. Once a watcher is removed, it stops listening for system messages. Note: This API only enables the watcher to stop listening for system messages. It does not destroy the watcher. The watcher still resides in the memory until the [OH_HiAppEvent_DestroyWatcher](capi-hiappevent-h.md#oh_hiappevent_destroywatcher) API is called.<br> > **NOTE**<br>> > This API involves I/O operations and may take a long time to execute. To prevent the main thread from being > blocked and causing application jank, you are advised not to call this API in the main thread. |
+| [void OH_HiAppEvent_ClearData()](#oh_hiappevent_cleardata) | - | Clears the events saved by all watchers.<br> > **NOTE**<br>> > This API involves I/O operations and may take a long time to execute. To prevent the main thread from being > blocked and causing application jank, you are advised not to call this API in the main thread. |
 | [HiAppEvent_Processor \*OH_HiAppEvent_CreateProcessor(const char \*name)](#oh_hiappevent_createprocessor) | - | Creates a processor for application events. Note: If a created processor is no longer used, destroy it by calling [OH_HiAppEvent_DestroyProcessor](capi-hiappevent-h.md#oh_hiappevent_destroyprocessor). |
 | [int OH_HiAppEvent_SetReportRoute(HiAppEvent_Processor \*processor, const char \*appId, const char \*routeInfo)](#oh_hiappevent_setreportroute) | - | Sets the report route for the processor. |
 | [int OH_HiAppEvent_SetReportPolicy(HiAppEvent_Processor \*processor, int periodReport, int batchReport, bool onStartReport, bool onBackgroundReport)](#oh_hiappevent_setreportpolicy) | - | Sets the report policy for the processor. |
@@ -83,16 +83,16 @@ The **HiAppEvent** module provides event subscription and event logging function
 | [int OH_HiAppEvent_SetConfigName(HiAppEvent_Processor \*processor, const char \*configName)](#oh_hiappevent_setconfigname) | - | Sets the configuration name of the processor. |
 | [int OH_HiAppEvent_SetReportUserId(HiAppEvent_Processor \*processor, const char \*const \*userIdNames, int size)](#oh_hiappevent_setreportuserid) | - | Sets the report user ID of the processor. |
 | [int OH_HiAppEvent_SetReportUserProperty(HiAppEvent_Processor \*processor, const char \*const \*userPropertyNames, int size)](#oh_hiappevent_setreportuserproperty) | - | Sets the report user property of the processor. |
-| [int64_t OH_HiAppEvent_AddProcessor(HiAppEvent_Processor \*processor)](#oh_hiappevent_addprocessor) | - | Adds a processor. You can add a processor to migrate event data to the cloud. You can preset the implementation of the processor on the device and set its properties based on its constraints. Note that the configuration information of **Processor** must be provided by the data processor. Yet, as no data processor is preset in the device for interaction for the moment, migrating events to the cloud is unavailable. |
+| [int64_t OH_HiAppEvent_AddProcessor(HiAppEvent_Processor \*processor)](#oh_hiappevent_addprocessor) | - | Adds a processor. You can add a processor to migrate event data to the cloud. You can preset the implementation of the processor on the device and set its properties based on its constraints. Note that the configuration information of **Processor** must be provided by the data processor. Yet, as no data processor is preset in the device for interaction for the moment, migrating events to the cloud is unavailable.<br> > **NOTE**<br>> > This API involves I/O operations and may take a long time to execute. To prevent the main thread from being > blocked and causing application jank, you are advised not to call this API in the main thread. |
 | [void OH_HiAppEvent_DestroyProcessor(HiAppEvent_Processor \*processor)](#oh_hiappevent_destroyprocessor) | - | Destroys a processor. Note: If a processor is no longer used, destroy it to release memory to prevent memory leaks. After the processor is destroyed, set its pointer to null. |
-| [int OH_HiAppEvent_RemoveProcessor(int64_t processorId)](#oh_hiappevent_removeprocessor) | - | Removes a processor. Once a processor is removed, it stops reporting events. Note: This API only stops the processor reporting events but does not destroy the processor. You can call [OH_HiAppEvent_DestroyProcessor](capi-hiappevent-h.md#oh_hiappevent_destroyprocessor) to destroy the processor and release the memory. |
+| [int OH_HiAppEvent_RemoveProcessor(int64_t processorId)](#oh_hiappevent_removeprocessor) | - | Removes a processor. Once a processor is removed, it stops reporting events. Note: This API only stops the processor reporting events but does not destroy the processor. You can call [OH_HiAppEvent_DestroyProcessor](capi-hiappevent-h.md#oh_hiappevent_destroyprocessor) to destroy the processor and release the memory.<br> > **NOTE**<br>> > This API involves I/O operations and may take a long time to execute. To prevent the main thread from being > blocked and causing application jank, you are advised not to call this API in the main thread. |
 | [HiAppEvent_Config \*OH_HiAppEvent_CreateConfig(void)](#oh_hiappevent_createconfig) | - | Creates a pointer to the configuration object that sets the conditions for triggering system events. Note: If the created pointer to the configuration object that sets the conditions for triggering system events is no longer used, destroy it by calling [OH_HiAppEvent_DestroyConfig](capi-hiappevent-h.md#oh_hiappevent_destroyconfig). |
 | [void OH_HiAppEvent_DestroyConfig(HiAppEvent_Config \*config)](#oh_hiappevent_destroyconfig) | - | Destroys a configuration object. Note: If a configuration object is no longer used, destroy it to release memory to prevent memory leaks. After the object is destroyed, set its pointer to null. |
 | [int OH_HiAppEvent_SetConfigItem(HiAppEvent_Config \*config, const char \*itemName, const char \*itemValue)](#oh_hiappevent_setconfigitem) | - | Sets the items in the configuration object. |
-| [int OH_HiAppEvent_SetEventConfig(const char \*name, HiAppEvent_Config \*config)](#oh_hiappevent_seteventconfig) | - | This topic describes how to set event-related parameters.<br> Different events have different configuration items. Currently, only the following events are supported: **MAIN_THREAD_JANK**. **MAIN_THREAD_JANK_V2**. **EVENT_APP_CRASH** This event is supported in API version 24 and later versions. |
+| [int OH_HiAppEvent_SetEventConfig(const char \*name, HiAppEvent_Config \*config)](#oh_hiappevent_seteventconfig) | - | This topic describes how to set event-related parameters.<br> Different events have different configuration items. Currently, only the following events are supported: **MAIN_THREAD_JANK**. **MAIN_THREAD_JANK_V2**. **EVENT_APP_CRASH** This event is supported in API version 24 and later versions.<br> > **NOTE**<br>> > This API involves I/O operations and may take a long time to execute. To prevent the main thread from being > blocked and causing application jank, you are advised not to call this API in the main thread. |
 | [typedef void (\*OH_HiAppEvent_ExternalLogCapacityReachedCallback)(OH_HiAppEvent_ExternalLog \*externalLogArr, uint32_t arrLen)](#oh_hiappevent_externallogcapacityreachedcallback) | OH_HiAppEvent_ExternalLogCapacityReachedCallback | The parameter of OH_HiAppEvent_RegExternalLogCapacityReachedCallback function which acts as the callback function when external log directory capacity is reached. |
 | [int OH_HiAppEvent_RegExternalLogCapacityReachedCallback(OH_HiAppEvent_ExternalLogCapacityReachedCallback callback)](#oh_hiappevent_regexternallogcapacityreachedcallback) | - | The interface to set the callback when external log directory capacity is reached. |
-| [int OH_HiAppEvent_ReportFrameworkMemAnomaly(enum OH_HiAppEvent_FrameworkType frameworkType, const char \*frameworkVersion, const char \*description)](#oh_hiappevent_reportframeworkmemanomaly) | - | Reports information about abnormal memory usage of the application framework. <br>This API can be called once every minute at most. If the frequency limit is exceeded, the error code **HIAPPEVENT_REPORT_FREQUENCY_EXCEEDED** will be returned. <br>When the application detects that the memory usage of the application framework is abnormal and the operation is successful after this API is called: <br>1. If you have subscribed to the application event whose domain is **HIVIEWDFX** and name is **FW_MEM_ANOMALY**, the application will receive a callback containing the information about the abnormal memory usage of the application framework. <br>2. If you have not subscribed to this application event, the application will not receive the callback containing the information about the abnormal memory usage of the application framework. |
+| [int OH_HiAppEvent_ReportFrameworkMemAnomaly(enum OH_HiAppEvent_FrameworkType frameworkType, const char \*frameworkVersion, const char \*description)](#oh_hiappevent_reportframeworkmemanomaly) | - | Reports information about abnormal memory usage of the application framework. <br>This API can be called once every minute at most. If the frequency limit is exceeded, the error code **HIAPPEVENT_REPORT_FREQUENCY_EXCEEDED** will be returned. <br>When the application detects that the memory usage of the application framework is abnormal and the operation is successful after this API is called: <br>1. If you have subscribed to the application event whose domain is **HIVIEWDFX** and name is **FW_MEM_ANOMALY**, the application will receive a callback containing the information about the abnormal memory usage of the application framework. <br>2. If you have not subscribed to this application event, the application will not receive the callback containing the information about the abnormal memory usage of the application framework.<br> > **NOTE**<br>> > This API involves I/O operations and may take a long time to execute. To prevent the main thread from being > blocked and causing application jank, you are advised not to call this API in the main thread. |
 
 ## Enum type description
 
@@ -895,7 +895,12 @@ void OH_HiAppEvent_DestroyWatcher(HiAppEvent_Watcher *watcher)
 
 **Description**
 
-Destroys a created watcher. Note: If a created watcher is no longer used, destroy it to release memory to prevent memory leaks. After the watcher is destroyed, set its pointer to null.
+Destroys a created watcher. Note: If a created watcher is no longer used, destroy it to release memory to prevent memory leaks. After the watcher is destroyed, set its pointer to null.<br>
+
+> **NOTE**
+>
+> This API involves I/O operations and may take a long time to execute. To prevent the main thread from being
+> blocked and causing application jank, you are advised not to call this API in the main thread.
 
 <!--Device-void OH_HiAppEvent_DestroyWatcher(HiAppEvent_Watcher *watcher)--><!--Device-void OH_HiAppEvent_DestroyWatcher(HiAppEvent_Watcher *watcher)-End-->
 
@@ -1038,7 +1043,12 @@ int OH_HiAppEvent_TakeWatcherData(HiAppEvent_Watcher *watcher, uint32_t eventNum
 
 **Description**
 
-Obtains the event saved by the watcher.
+Obtains the event saved by the watcher.<br>
+
+> **NOTE**
+>
+> This API involves I/O operations and may take a long time to execute. To prevent the main thread from being
+> blocked and causing application jank, you are advised not to call this API in the main thread.
 
 <!--Device-int OH_HiAppEvent_TakeWatcherData(HiAppEvent_Watcher *watcher, uint32_t eventNum, OH_HiAppEvent_OnTake onTake)--><!--Device-int OH_HiAppEvent_TakeWatcherData(HiAppEvent_Watcher *watcher, uint32_t eventNum, OH_HiAppEvent_OnTake onTake)-End-->
 
@@ -1072,9 +1082,9 @@ Adds a watcher. Once a watcher is added, it starts to listen for system messages
 
 > **NOTE**
 >
-> The [OH_HiAppEvent_AddWatcher](capi-hiappevent-h.md#oh_hiappevent_addwatcher) API involves I/O operations. In performance-sensitive service scenarios,
-> you need to determine whether to call this API in the main thread or a child thread based on the actual service
-> requirements.
+> The [OH_HiAppEvent_AddWatcher](capi-hiappevent-h.md#oh_hiappevent_addwatcher) API involves I/O operations and may take a long time to execute. To prevent
+> the main thread from being blocked and causing application jank, you are advised not to call this API in the
+> main thread.
 > The name passed to the [OH_HiAppEvent_AddWatcher](capi-hiappevent-h.md#oh_hiappevent_addwatcher) API should be unique. If the same name is passed, the
 > previous subscription will be overwritten.
 
@@ -1104,7 +1114,12 @@ int OH_HiAppEvent_RemoveWatcher(HiAppEvent_Watcher *watcher)
 
 **Description**
 
-Removes a watcher. Once a watcher is removed, it stops listening for system messages. Note: This API only enables the watcher to stop listening for system messages. It does not destroy the watcher. The watcher still resides in the memory until the [OH_HiAppEvent_DestroyWatcher](capi-hiappevent-h.md#oh_hiappevent_destroywatcher) API is called.
+Removes a watcher. Once a watcher is removed, it stops listening for system messages. Note: This API only enables the watcher to stop listening for system messages. It does not destroy the watcher. The watcher still resides in the memory until the [OH_HiAppEvent_DestroyWatcher](capi-hiappevent-h.md#oh_hiappevent_destroywatcher) API is called.<br>
+
+> **NOTE**
+>
+> This API involves I/O operations and may take a long time to execute. To prevent the main thread from being
+> blocked and causing application jank, you are advised not to call this API in the main thread.
 
 <!--Device-int OH_HiAppEvent_RemoveWatcher(HiAppEvent_Watcher *watcher)--><!--Device-int OH_HiAppEvent_RemoveWatcher(HiAppEvent_Watcher *watcher)-End-->
 
@@ -1132,7 +1147,12 @@ void OH_HiAppEvent_ClearData()
 
 **Description**
 
-Clears the events saved by all watchers.
+Clears the events saved by all watchers.<br>
+
+> **NOTE**
+>
+> This API involves I/O operations and may take a long time to execute. To prevent the main thread from being
+> blocked and causing application jank, you are advised not to call this API in the main thread.
 
 <!--Device-void OH_HiAppEvent_ClearData()--><!--Device-void OH_HiAppEvent_ClearData()-End-->
 
@@ -1417,7 +1437,12 @@ int64_t OH_HiAppEvent_AddProcessor(HiAppEvent_Processor *processor)
 
 **Description**
 
-Adds a processor. You can add a processor to migrate event data to the cloud. You can preset the implementation of the processor on the device and set its properties based on its constraints. Note that the configuration information of **Processor** must be provided by the data processor. Yet, as no data processor is preset in the device for interaction for the moment, migrating events to the cloud is unavailable.
+Adds a processor. You can add a processor to migrate event data to the cloud. You can preset the implementation of the processor on the device and set its properties based on its constraints. Note that the configuration information of **Processor** must be provided by the data processor. Yet, as no data processor is preset in the device for interaction for the moment, migrating events to the cloud is unavailable.<br>
+
+> **NOTE**
+>
+> This API involves I/O operations and may take a long time to execute. To prevent the main thread from being
+> blocked and causing application jank, you are advised not to call this API in the main thread.
 
 <!--Device-int64_t OH_HiAppEvent_AddProcessor(HiAppEvent_Processor *processor)--><!--Device-int64_t OH_HiAppEvent_AddProcessor(HiAppEvent_Processor *processor)-End-->
 
@@ -1467,7 +1492,12 @@ int OH_HiAppEvent_RemoveProcessor(int64_t processorId)
 
 **Description**
 
-Removes a processor. Once a processor is removed, it stops reporting events. Note: This API only stops the processor reporting events but does not destroy the processor. You can call [OH_HiAppEvent_DestroyProcessor](capi-hiappevent-h.md#oh_hiappevent_destroyprocessor) to destroy the processor and release the memory.
+Removes a processor. Once a processor is removed, it stops reporting events. Note: This API only stops the processor reporting events but does not destroy the processor. You can call [OH_HiAppEvent_DestroyProcessor](capi-hiappevent-h.md#oh_hiappevent_destroyprocessor) to destroy the processor and release the memory.<br>
+
+> **NOTE**
+>
+> This API involves I/O operations and may take a long time to execute. To prevent the main thread from being
+> blocked and causing application jank, you are advised not to call this API in the main thread.
 
 <!--Device-int OH_HiAppEvent_RemoveProcessor(int64_t processorId)--><!--Device-int OH_HiAppEvent_RemoveProcessor(int64_t processorId)-End-->
 
@@ -1569,7 +1599,12 @@ int OH_HiAppEvent_SetEventConfig(const char *name, HiAppEvent_Config *config)
 
 **Description**
 
-This topic describes how to set event-related parameters.<br> Different events have different configuration items. Currently, only the following events are supported: **MAIN_THREAD_JANK**. **MAIN_THREAD_JANK_V2**. **EVENT_APP_CRASH** This event is supported in API version 24 and later versions.
+This topic describes how to set event-related parameters.<br> Different events have different configuration items. Currently, only the following events are supported: **MAIN_THREAD_JANK**. **MAIN_THREAD_JANK_V2**. **EVENT_APP_CRASH** This event is supported in API version 24 and later versions.<br>
+
+> **NOTE**
+>
+> This API involves I/O operations and may take a long time to execute. To prevent the main thread from being
+> blocked and causing application jank, you are advised not to call this API in the main thread.
 
 <!--Device-int OH_HiAppEvent_SetEventConfig(const char *name, HiAppEvent_Config *config)--><!--Device-int OH_HiAppEvent_SetEventConfig(const char *name, HiAppEvent_Config *config)-End-->
 
@@ -1649,7 +1684,12 @@ int OH_HiAppEvent_ReportFrameworkMemAnomaly(enum OH_HiAppEvent_FrameworkType fra
 
 **Description**
 
-Reports information about abnormal memory usage of the application framework. <br>This API can be called once every minute at most. If the frequency limit is exceeded, the error code **HIAPPEVENT_REPORT_FREQUENCY_EXCEEDED** will be returned. <br>When the application detects that the memory usage of the application framework is abnormal and the operation is successful after this API is called: <br>1. If you have subscribed to the application event whose domain is **HIVIEWDFX** and name is **FW_MEM_ANOMALY**, the application will receive a callback containing the information about the abnormal memory usage of the application framework. <br>2. If you have not subscribed to this application event, the application will not receive the callback containing the information about the abnormal memory usage of the application framework.
+Reports information about abnormal memory usage of the application framework. <br>This API can be called once every minute at most. If the frequency limit is exceeded, the error code **HIAPPEVENT_REPORT_FREQUENCY_EXCEEDED** will be returned. <br>When the application detects that the memory usage of the application framework is abnormal and the operation is successful after this API is called: <br>1. If you have subscribed to the application event whose domain is **HIVIEWDFX** and name is **FW_MEM_ANOMALY**, the application will receive a callback containing the information about the abnormal memory usage of the application framework. <br>2. If you have not subscribed to this application event, the application will not receive the callback containing the information about the abnormal memory usage of the application framework.<br>
+
+> **NOTE**
+>
+> This API involves I/O operations and may take a long time to execute. To prevent the main thread from being
+> blocked and causing application jank, you are advised not to call this API in the main thread.
 
 <!--Device-int OH_HiAppEvent_ReportFrameworkMemAnomaly(enum OH_HiAppEvent_FrameworkType frameworkType, const char *frameworkVersion, const char *description)--><!--Device-int OH_HiAppEvent_ReportFrameworkMemAnomaly(enum OH_HiAppEvent_FrameworkType frameworkType, const char *frameworkVersion, const char *description)-End-->
 

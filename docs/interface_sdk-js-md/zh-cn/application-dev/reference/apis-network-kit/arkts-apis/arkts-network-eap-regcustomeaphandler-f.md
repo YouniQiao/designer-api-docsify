@@ -16,6 +16,10 @@ function regCustomEapHandler(netType: number, eapCode: number, eapType: number, 
 
 系统会将符合条件的EAP报文送入callback函数中供企业应用获取。
 
+当eapCode取值为99时，用于订阅所有非标准EAP code的报文。此类报文不会进入系统EAP状态机，应用可在回调中自行处理。
+
+同一时刻仅支持一个网络接口（WLAN 或以太网）的99订阅，后注册的订阅会覆盖之前的订阅。
+
 **起始版本：** 20
 
 **需要权限：** ohos.permission.MANAGE_ENTERPRISE_WIFI_CONNECTION
@@ -29,9 +33,9 @@ function regCustomEapHandler(netType: number, eapCode: number, eapType: number, 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | netType | number | 是 | 网络类型，取值为1或2。<br>netType=1表示WLAN（WLAN仅支持PC/2in1），netType=2表示以太网。 |
-| eapCode | number | 是 | 需要进行定制的EAP code，取值为1、2、3、4 。<br>code=1 Request、 code=2 Response、 code=3 Success、 code=4 Failure。 |
+| eapCode | number | 是 | 需要进行定制的EAP code，取值为1、2、3、4或99。<br>code=1 Request、code=2 Response、code=3 Success、code=4 Failure。从API版本26.1.0开始，可通过code=99定制非标准EAP code。 |
 | eapType | number | 是 | 需要进行定制处理的EAP method类型，取值范围[0, 255]。<br>常用取值包括：eapType=1 Identity，eapType=2 Notification，eapType=3 NAK，eapType=4 MD5-Challenge，eapType=5 OTP（One-Time Password），eapType=6 GTC（Generic Token Card），eapType=13 EAP-TLS，eapType=21 EAP-TTLS，eapType=25 EAP-PEAP，eapType=254 Expanded Types，eapType=255 Experimental use。 |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[EapData](arkts-network-eap-eapdata-i.md)&gt; | 是 | 回调函数，返回指定的eapCode+eapType的报文。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[EapData](arkts-network-eap-eapdata-i.md)&gt; | 是 | 回调函数，返回指定的eapCode+eapType的报文。eapCode取值为99时，返回非标准EAP报文，实际的eapCode可从EapData.eapBuffer的EAP header中解析。 |
 
 **错误码：**
 

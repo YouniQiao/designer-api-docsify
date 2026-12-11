@@ -787,6 +787,42 @@ if (currentAVSession !== undefined) {
 }
 ```
 
+## occupy
+
+```TypeScript
+occupy(moduleName?: string): Promise<void>
+```
+
+This interface is used to set whether to preempt the current AVSession object. When multiple modules in an application multiplex a session, this interface is used to preempt the current AVSession object.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
+
+<!--Device-AVSession-occupy(moduleName?: string): Promise<void>--><!--Device-AVSession-occupy(moduleName?: string): Promise<void>-End-->
+
+**System capability:** SystemCapability.Multimedia.AVSession.Core
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| moduleName | string | No | Name of the module that preempts the session, which is used to notify the preempted party of the preemption source. If this parameter is left blank, the moduleName parameter is an empty string. moduleName is transferred as an input parameter in the callback function registered by [onOccupiedLost](#onoccupiedlost). |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| Promise&lt;void&gt; | Promise object. No result is returned. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [6600102](../errorcode-avsession.md#6600102-session-does-not-exist) | The session does not exist. |
+
 ## off('play')
 
 ```TypeScript
@@ -1747,6 +1783,36 @@ Unregister fastForward command callback. When canceling the callback, need to up
 ```TypeScript
 currentAVSession.offFastForward();
 ```
+
+## offOccupiedLost
+
+```TypeScript
+offOccupiedLost(callback?: Callback<string>): void
+```
+
+Cancel the listening on whether the current AVSession is preempted. When multiple modules in an application share a session, the LI needs to be registered.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
+
+<!--Device-AVSession-offOccupiedLost(callback?: Callback<string>): void--><!--Device-AVSession-offOccupiedLost(callback?: Callback<string>): void-End-->
+
+**System capability:** SystemCapability.Multimedia.AVSession.Core
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;string&gt; | No | Callback for processing session preemption events. When a valid value is transferred, the corresponding preemption event listening is canceled. When the input value is empty, all preemption event listening of the current process is canceled. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [6600102](../errorcode-avsession.md#6600102-session-does-not-exist) | The session does not exist. |
 
 ## offPlay
 
@@ -2901,6 +2967,36 @@ currentAVSession.onFastForward((time: number, info: avSession.CommandInfo) => {
   console.info('on fastForward entry');
 });
 ```
+
+## onOccupiedLost
+
+```TypeScript
+onOccupiedLost(callback: Callback<string>): void
+```
+
+Sets whether the current AVSession is preempted. When multiple modules in an application share a session, the LI needs to be registered.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
+
+<!--Device-AVSession-onOccupiedLost(callback: Callback<string>): void--><!--Device-AVSession-onOccupiedLost(callback: Callback<string>): void-End-->
+
+**System capability:** SystemCapability.Multimedia.AVSession.Core
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;string&gt; | Yes | Callback for processing session preemption events. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [6600102](../errorcode-avsession.md#6600102-session-does-not-exist) | The session does not exist. |
 
 ## onPlay
 

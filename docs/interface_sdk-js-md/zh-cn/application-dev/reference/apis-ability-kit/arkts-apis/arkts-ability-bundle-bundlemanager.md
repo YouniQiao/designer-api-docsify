@@ -57,9 +57,11 @@ import { bundleManager } from '@kit.AbilityKit';
 | 名称 | 说明 |
 | --- | --- |
 | [cleanAllBundleCache](arkts-ability-bundlemanager-cleanallbundlecache-f-sys.md#cleanallbundlecache-1) | 清理全局缓存。使用Promise异步回调。 |
+| [cleanAllBundleCacheAndGetSize](arkts-ability-bundlemanager-cleanallbundlecacheandgetsize-f-sys.md#cleanallbundlecacheandgetsize-1) | 清理全局缓存。使用Promise异步回调。 |
 | [cleanBundleCacheFiles](arkts-ability-bundlemanager-cleanbundlecachefiles-f-sys.md#cleanbundlecachefiles-1) | 根据给定的bundleName清理BundleCache。使用callback异步回调。 |
 | [cleanBundleCacheFiles](arkts-ability-bundlemanager-cleanbundlecachefiles-f-sys.md#cleanbundlecachefiles-2) | 根据给定的bundleName清理BundleCache。使用Promise异步回调。 |
 | [cleanBundleCacheFiles](arkts-ability-bundlemanager-cleanbundlecachefiles-f-sys.md#cleanbundlecachefiles-3) | 根据给定的bundleName和appIndex清理BundleCache。使用Promise异步回调。 |
+| [cleanBundleCacheFilesAndGetSize](arkts-ability-bundlemanager-cleanbundlecachefilesandgetsize-f-sys.md#cleanbundlecachefilesandgetsize-1) | 根据给定的bundleName和appIndex清理BundleCache。使用Promise异步回调。 |
 | [deleteAbc](arkts-ability-bundlemanager-deleteabc-f-sys.md#deleteabc-1) | 根据给定的abcPath删除.abc文件。使用Promise异步回调。 |
 | [disableDynamicIcon](arkts-ability-bundlemanager-disabledynamicicon-f-sys.md#disabledynamicicon-1) | 根据给定的bundleName禁用动态图标。使用Promise异步回调。 |
 | [disableDynamicIcon](arkts-ability-bundlemanager-disabledynamicicon-f-sys.md#disabledynamicicon-2) | 根据给定的bundleName和option禁用动态图标。使用Promise异步回调。 |

@@ -20,7 +20,12 @@ import { ethernet } from '@kit.NetworkKit';
 
 | Name | Description |
 | --- | --- |
+| [getEthernetDeviceInfos](arkts-network-ethernet-getethernetdeviceinfos-f.md#getethernetdeviceinfos-1) | Obtains the device information of the local Ethernet NIC.(for example, vendor name, product name, and maximum connection rate). Use Promise asynchronous callback. |
+| [getIfaceConfig](arkts-network-ethernet-getifaceconfig-f.md#getifaceconfig-1) | Obtains the configuration of the specified network interface. This API uses an asynchronous callback to return the result. |
+| [getIfaceConfig](arkts-network-ethernet-getifaceconfig-f.md#getifaceconfig-2) | Obtains the configuration of the specified network interface. This API uses a promise to return the result. |
 | [getMacAddress](arkts-network-ethernet-getmacaddress-f.md#getmacaddress-1) | Obtains the names of all Ethernet NICs and the MAC address information of the corresponding NICs. This API uses a promise to return the result. |
+| [off('interfaceStateChange')](arkts-network-ethernet-off-f.md#offinterfacestatechange) | Unregisters the listener for network card hot-swap events. This API uses an asynchronous callback to return the result. |
+| [on('interfaceStateChange')](arkts-network-ethernet-on-f.md#oninterfacestatechange) | Registers a listener for network card hot-swap events. This API uses an asynchronous callback to return the result. |
 
 <!--Del-->
 ### Functions(System API)
@@ -31,14 +36,9 @@ import { ethernet } from '@kit.NetworkKit';
 | [enableEthernetInterface](arkts-network-ethernet-enableethernetinterface-f-sys.md#enableethernetinterface-1) | Enable the ethernet interface. |
 | [getAllActiveIfaces](arkts-network-ethernet-getallactiveifaces-f-sys.md#getallactiveifaces-1) | Obtains the active network interfaces. This API uses an asynchronous callback to return the result. |
 | [getAllActiveIfaces](arkts-network-ethernet-getallactiveifaces-f-sys.md#getallactiveifaces-2) | Obtains the active network interfaces. This API uses a promise to return the result. |
-| [getEthernetDeviceInfos](arkts-network-ethernet-getethernetdeviceinfos-f-sys.md#getethernetdeviceinfos-1) | Obtains the device information (such as the vendor name, product name, and maximum connection rate) of the local Ethernet NIC. This API uses a promise to return the result. |
-| [getIfaceConfig](arkts-network-ethernet-getifaceconfig-f-sys.md#getifaceconfig-1) | Obtains the information about a specified network interface. This API uses an asynchronous callback to return the result. |
-| [getIfaceConfig](arkts-network-ethernet-getifaceconfig-f-sys.md#getifaceconfig-2) | Obtains the information about a specified network interface. This API uses a promise to return the result. |
 | [isEthernetEnabled](arkts-network-ethernet-isethernetenabled-f-sys.md#isethernetenabled-1) | Check whether the global ethernet switch is enabled. |
 | [isIfaceActive](arkts-network-ethernet-isifaceactive-f-sys.md#isifaceactive-1) | Checks whether the interface is active. This API uses an asynchronous callback to return the result. |
 | [isIfaceActive](arkts-network-ethernet-isifaceactive-f-sys.md#isifaceactive-2) | Checks whether the interface is active. This API uses a promise to return the result. |
-| [off('interfaceStateChange')](arkts-network-ethernet-off-f-sys.md#offinterfacestatechange) | Unregisters the observer for NIC hot swap events. This API uses an asynchronous callback to return the result. |
-| [on('interfaceStateChange')](arkts-network-ethernet-on-f-sys.md#oninterfacestatechange) | Registers the observer for NIC hot swap events. This API uses an asynchronous callback to return the result. |
 | [setIfaceConfig](arkts-network-ethernet-setifaceconfig-f-sys.md#setifaceconfig-1) | Sets the network interface configuration. This API uses an asynchronous callback to return the result. |
 | [setIfaceConfig](arkts-network-ethernet-setifaceconfig-f-sys.md#setifaceconfig-2) | Sets the network interface configuration. This API uses a promise to return the result. |
 <!--DelEnd-->
@@ -47,6 +47,8 @@ import { ethernet } from '@kit.NetworkKit';
 
 | Name | Description |
 | --- | --- |
+| [EthernetDeviceInfos](arkts-network-ethernet-ethernetdeviceinfos-i.md) | Defines Ethernet device information. |
+| [InterfaceConfiguration](arkts-network-ethernet-interfaceconfiguration-i.md) | Defines the network configuration for the Ethernet connection. |
 | [MacAddressInfo](arkts-network-ethernet-macaddressinfo-i.md) | Defines the name and MAC address of an Ethernet NIC. |
 
 <!--Del-->
@@ -54,8 +56,6 @@ import { ethernet } from '@kit.NetworkKit';
 
 | Name | Description |
 | --- | --- |
-| [EthernetDeviceInfos](arkts-network-ethernet-ethernetdeviceinfos-i-sys.md) | Defines Ethernet device information. |
-| [InterfaceConfiguration](arkts-network-ethernet-interfaceconfiguration-i-sys.md) | Defines the network configuration for the Ethernet connection. |
 | [InterfaceStateInfo](arkts-network-ethernet-interfacestateinfo-i-sys.md) | Listens for status changes of an Ethernet NIC. |
 <!--DelEnd-->
 
@@ -65,11 +65,9 @@ import { ethernet } from '@kit.NetworkKit';
 | --- | --- |
 | [HttpProxy](arkts-network-ethernet-httpproxy-t.md) | Defines the network proxy configuration. |
 
-<!--Del-->
-### Enums(System API)
+### Enums
 
 | Name | Description |
 | --- | --- |
-| [DeviceConnectionType](arkts-network-ethernet-deviceconnectiontype-e-sys.md) | Enumerates Ethernet device connection modes. |
-| [IPSetMode](arkts-network-ethernet-ipsetmode-e-sys.md) | Defines the configuration mode of the Ethernet connection. |
-<!--DelEnd-->
+| [DeviceConnectionType](arkts-network-ethernet-deviceconnectiontype-e.md) | Enumerates Ethernet device connection modes. |
+| [IPSetMode](arkts-network-ethernet-ipsetmode-e.md) | Defines the configuration mode of the Ethernet connection. |

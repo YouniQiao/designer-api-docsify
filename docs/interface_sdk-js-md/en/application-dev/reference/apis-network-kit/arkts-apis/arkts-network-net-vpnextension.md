@@ -39,9 +39,11 @@ import { vpnExtension } from '@kit.NetworkKit';
 
 | Name | Description |
 | --- | --- |
+| [connectToVpnExtension](arkts-network-vpnextension-connecttovpnextension-f.md#connecttovpnextension-1) | Takes over a VPN extension ability of this application that is still running after the app's main process restarts. This API uses a promise to return the result. |
 | [createVpnConnection](arkts-network-vpnextension-createvpnconnection-f.md#createvpnconnection-1) | Creates a **VpnConnection** object. |
 | [createVpnObserver](arkts-network-vpnextension-createvpnobserver-f.md#createvpnobserver-1) | Creates a VPN observer object. It is used to listen for VPN-related events. |
 | [startVpnExtensionAbility](arkts-network-vpnextension-startvpnextensionability-f.md#startvpnextensionability-1) | Enables the VPN extension ability. This API uses a promise to return the result. |
+| [startVpnExtensionAbility](arkts-network-vpnextension-startvpnextensionability-f.md#startvpnextensionability-2) | Enables the VPN extension ability, with the option to enable system proxy keepalive. This API uses a promise to return the result. |
 | [stopVpnExtensionAbility](arkts-network-vpnextension-stopvpnextensionability-f.md#stopvpnextensionability-1) | Stops the VPN extension ability. This API uses a promise to return the result. |
 
 <!--Del-->

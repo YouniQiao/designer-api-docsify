@@ -29,7 +29,7 @@ Sets the network interface configuration. This API uses an asynchronous callback
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | iface | string | Yes | Interface name. |
-| ic | [InterfaceConfiguration](arkts-network-ethernet-interfaceconfiguration-i-sys.md) | Yes | Network interface configuration to set. |
+| ic | [InterfaceConfiguration](arkts-network-ethernet-interfaceconfiguration-i.md) | Yes | Network interface configuration to set. |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. If the operation is successful, the return result is empty. If the operation fails, an error code is returned. |
 
 **Error codes:**
@@ -98,7 +98,7 @@ Sets the network interface configuration. This API uses a promise to return the 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | iface | string | Yes | Interface name. |
-| ic | [InterfaceConfiguration](arkts-network-ethernet-interfaceconfiguration-i-sys.md) | Yes | Network interface configuration to set. |
+| ic | [InterfaceConfiguration](arkts-network-ethernet-interfaceconfiguration-i.md) | Yes | Network interface configuration to set. |
 
 **Return value:**
 

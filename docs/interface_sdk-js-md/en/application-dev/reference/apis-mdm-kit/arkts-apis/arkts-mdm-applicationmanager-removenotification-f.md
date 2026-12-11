@@ -39,6 +39,6 @@ Removes a notification. This API can be called only by a super device administra
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-permission-denied) | The administrator application does not have permission to manage the device. |
 | [9200012](../errorcode-enterpriseDeviceManager.md#9200012-parameter-verification-failed) | Parameter verification failed. |
 | [9200016](../errorcode-enterpriseDeviceManager.md#9200016-service-timeout) | Service timeout. |
-| 9201066 | The system Live View cannot be deleted. |
-| 9201067 | Only the user can delete this notification. |
-| 9201068 | The notification does not exist. |
+| [9201066](../errorcode-enterpriseDeviceManager.md#9201066-system-live-view-notification-removal-is-not-allowed) | The system Live View cannot be deleted. |
+| [9201067](../errorcode-enterpriseDeviceManager.md#9201067-notification-that-can-be-deleted-only-by-the-user-cannot-be-removed) | Only the user can delete this notification. |
+| [9201068](../errorcode-enterpriseDeviceManager.md#9201068-notification-does-not-exist-or-is-invalid) | The notification does not exist. |

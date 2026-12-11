@@ -1,4 +1,4 @@
-# DeviceConnectionType (System API)
+# DeviceConnectionType
 
 ```TypeScript
 export enum DeviceConnectionType
@@ -6,13 +6,11 @@ export enum DeviceConnectionType
 
 Enumerates Ethernet device connection modes.
 
-**Since:** 20
+**Since:** 26.1.0
 
 <!--Device-ethernet-export enum DeviceConnectionType--><!--Device-ethernet-export enum DeviceConnectionType-End-->
 
 **System capability:** SystemCapability.Communication.NetManager.Ethernet
-
-**System API:** This is a system API.
 
 ## BUILT_IN
 
@@ -22,13 +20,11 @@ BUILT_IN = 0
 
 Internal connection mode.
 
-**Since:** 20
+**Since:** 26.1.0
 
 <!--Device-DeviceConnectionType-BUILT_IN = 0--><!--Device-DeviceConnectionType-BUILT_IN = 0-End-->
 
 **System capability:** SystemCapability.Communication.NetManager.Ethernet
-
-**System API:** This is a system API.
 
 ## EXTERNAL
 
@@ -38,10 +34,8 @@ EXTERNAL = 1
 
 External connection mode. For example, the Ethernet device is connected through a USB.
 
-**Since:** 20
+**Since:** 26.1.0
 
 <!--Device-DeviceConnectionType-EXTERNAL = 1--><!--Device-DeviceConnectionType-EXTERNAL = 1-End-->
 
 **System capability:** SystemCapability.Communication.NetManager.Ethernet
-
-**System API:** This is a system API.

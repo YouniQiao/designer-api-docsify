@@ -1,4 +1,4 @@
-# EthernetDeviceInfos (System API)
+# EthernetDeviceInfos
 
 ```TypeScript
 export interface EthernetDeviceInfos
@@ -6,13 +6,11 @@ export interface EthernetDeviceInfos
 
 Defines Ethernet device information.
 
-**Since:** 20
+**Since:** 26.1.0
 
 <!--Device-ethernet-export interface EthernetDeviceInfos--><!--Device-ethernet-export interface EthernetDeviceInfos-End-->
 
 **System capability:** SystemCapability.Communication.NetManager.Ethernet
-
-**System API:** This is a system API.
 
 ## Modules to Import
 
@@ -28,15 +26,13 @@ connectionMode: DeviceConnectionType
 
 Device connection mode.
 
-**Type:** [DeviceConnectionType](arkts-network-ethernet-deviceconnectiontype-e-sys.md)
+**Type:** [DeviceConnectionType](arkts-network-ethernet-deviceconnectiontype-e.md)
 
-**Since:** 20
+**Since:** 26.1.0
 
 <!--Device-EthernetDeviceInfos-connectionMode: DeviceConnectionType--><!--Device-EthernetDeviceInfos-connectionMode: DeviceConnectionType-End-->
 
 **System capability:** SystemCapability.Communication.NetManager.Ethernet
-
-**System API:** This is a system API.
 
 ## deviceName
 
@@ -48,13 +44,11 @@ Device name.
 
 **Type:** string
 
-**Since:** 20
+**Since:** 26.1.0
 
 <!--Device-EthernetDeviceInfos-deviceName: string--><!--Device-EthernetDeviceInfos-deviceName: string-End-->
 
 **System capability:** SystemCapability.Communication.NetManager.Ethernet
-
-**System API:** This is a system API.
 
 ## ifaceName
 
@@ -66,13 +60,11 @@ Interface name.
 
 **Type:** string
 
-**Since:** 20
+**Since:** 26.1.0
 
 <!--Device-EthernetDeviceInfos-ifaceName: string--><!--Device-EthernetDeviceInfos-ifaceName: string-End-->
 
 **System capability:** SystemCapability.Communication.NetManager.Ethernet
-
-**System API:** This is a system API.
 
 ## maximumRate
 
@@ -80,17 +72,15 @@ Interface name.
 maximumRate: string
 ```
 
-Maximum connection rate.
+Maximum connection rate, in Mb/s.
 
 **Type:** string
 
-**Since:** 20
+**Since:** 26.1.0
 
 <!--Device-EthernetDeviceInfos-maximumRate: string--><!--Device-EthernetDeviceInfos-maximumRate: string-End-->
 
 **System capability:** SystemCapability.Communication.NetManager.Ethernet
-
-**System API:** This is a system API.
 
 ## productName
 
@@ -102,13 +92,11 @@ Product name.
 
 **Type:** string
 
-**Since:** 20
+**Since:** 26.1.0
 
 <!--Device-EthernetDeviceInfos-productName: string--><!--Device-EthernetDeviceInfos-productName: string-End-->
 
 **System capability:** SystemCapability.Communication.NetManager.Ethernet
-
-**System API:** This is a system API.
 
 ## supplierId
 
@@ -120,13 +108,11 @@ Supplier ID.
 
 **Type:** string
 
-**Since:** 20
+**Since:** 26.1.0
 
 <!--Device-EthernetDeviceInfos-supplierId: string--><!--Device-EthernetDeviceInfos-supplierId: string-End-->
 
 **System capability:** SystemCapability.Communication.NetManager.Ethernet
-
-**System API:** This is a system API.
 
 ## supplierName
 
@@ -138,10 +124,8 @@ Vendor name.
 
 **Type:** string
 
-**Since:** 20
+**Since:** 26.1.0
 
 <!--Device-EthernetDeviceInfos-supplierName: string--><!--Device-EthernetDeviceInfos-supplierName: string-End-->
 
 **System capability:** SystemCapability.Communication.NetManager.Ethernet
-
-**System API:** This is a system API.

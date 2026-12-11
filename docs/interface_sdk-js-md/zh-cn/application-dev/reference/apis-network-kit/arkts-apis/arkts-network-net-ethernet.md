@@ -20,7 +20,12 @@ import { ethernet } from '@kit.NetworkKit';
 
 | 名称 | 说明 |
 | --- | --- |
+| [getEthernetDeviceInfos](arkts-network-ethernet-getethernetdeviceinfos-f.md#getethernetdeviceinfos-1) | 获取本机以太网网卡的设备信息（如供应商名称、产品名称、最大连接速率等）。使用Promise异步回调。 |
+| [getIfaceConfig](arkts-network-ethernet-getifaceconfig-f.md#getifaceconfig-1) | 获取指定网络接口信息。使用callback异步回调。 |
+| [getIfaceConfig](arkts-network-ethernet-getifaceconfig-f.md#getifaceconfig-2) | 获取指定网络接口信息。使用Promise异步回调。 |
 | [getMacAddress](arkts-network-ethernet-getmacaddress-f.md#getmacaddress-1) | 获取所有以太网网卡名称及对应网卡的MAC地址信息，使用Promise异步回调。 |
+| [off('interfaceStateChange')](arkts-network-ethernet-off-f.md#offinterfacestatechange) | 注销网卡热插拔事件。使用callback异步回调。 |
+| [on('interfaceStateChange')](arkts-network-ethernet-on-f.md#oninterfacestatechange) | 注册网卡热插拔事件。使用callback异步回调。 |
 
 <!--Del-->
 ### 函数（系统接口）
@@ -31,14 +36,9 @@ import { ethernet } from '@kit.NetworkKit';
 | [enableEthernetInterface](arkts-network-ethernet-enableethernetinterface-f-sys.md#enableethernetinterface-1) | 启用以太网接口。 |
 | [getAllActiveIfaces](arkts-network-ethernet-getallactiveifaces-f-sys.md#getallactiveifaces-1) | 获取活动的网络接口。使用callback异步回调。 |
 | [getAllActiveIfaces](arkts-network-ethernet-getallactiveifaces-f-sys.md#getallactiveifaces-2) | 获取活动的网络接口。使用Promise异步回调。 |
-| [getEthernetDeviceInfos](arkts-network-ethernet-getethernetdeviceinfos-f-sys.md#getethernetdeviceinfos-1) | 获取本机以太网卡的设备信息（如供应商名称、产品名称、最大连接速率等）使用Promise异步回调。 |
-| [getIfaceConfig](arkts-network-ethernet-getifaceconfig-f-sys.md#getifaceconfig-1) | 获取指定网络接口信息，使用callback异步回调。 |
-| [getIfaceConfig](arkts-network-ethernet-getifaceconfig-f-sys.md#getifaceconfig-2) | 获取指定网络接口信息，使用Promise异步回调。 |
 | [isEthernetEnabled](arkts-network-ethernet-isethernetenabled-f-sys.md#isethernetenabled-1) | 检查全局以太网开关是否启用。 |
 | [isIfaceActive](arkts-network-ethernet-isifaceactive-f-sys.md#isifaceactive-1) | 判断接口是否已激活。使用callback异步回调。 |
 | [isIfaceActive](arkts-network-ethernet-isifaceactive-f-sys.md#isifaceactive-2) | 判断接口是否已激活。使用Promise异步回调。 |
-| [off('interfaceStateChange')](arkts-network-ethernet-off-f-sys.md#offinterfacestatechange) | 注销网卡热插拔事件，使用callback异步回调。 |
-| [on('interfaceStateChange')](arkts-network-ethernet-on-f-sys.md#oninterfacestatechange) | 注册网卡热插拔事件，使用callback异步回调。 |
 | [setIfaceConfig](arkts-network-ethernet-setifaceconfig-f-sys.md#setifaceconfig-1) | 设置网络接口配置信息。使用callback异步回调。 |
 | [setIfaceConfig](arkts-network-ethernet-setifaceconfig-f-sys.md#setifaceconfig-2) | 设置网络接口配置信息。使用Promise异步回调。 |
 <!--DelEnd-->
@@ -47,6 +47,8 @@ import { ethernet } from '@kit.NetworkKit';
 
 | 名称 | 说明 |
 | --- | --- |
+| [EthernetDeviceInfos](arkts-network-ethernet-ethernetdeviceinfos-i.md) | 以太网设备信息。 |
+| [InterfaceConfiguration](arkts-network-ethernet-interfaceconfiguration-i.md) | 以太网连接配置网络信息。 |
 | [MacAddressInfo](arkts-network-ethernet-macaddressinfo-i.md) | 以太网网卡名称及MAC地址信息。 |
 
 <!--Del-->
@@ -54,8 +56,6 @@ import { ethernet } from '@kit.NetworkKit';
 
 | 名称 | 说明 |
 | --- | --- |
-| [EthernetDeviceInfos](arkts-network-ethernet-ethernetdeviceinfos-i-sys.md) | 以太网设备信息。 |
-| [InterfaceConfiguration](arkts-network-ethernet-interfaceconfiguration-i-sys.md) | 以太网连接配置网络信息。 |
 | [InterfaceStateInfo](arkts-network-ethernet-interfacestateinfo-i-sys.md) | 监听以太网卡状态变化。 |
 <!--DelEnd-->
 
@@ -65,11 +65,9 @@ import { ethernet } from '@kit.NetworkKit';
 | --- | --- |
 | [HttpProxy](arkts-network-ethernet-httpproxy-t.md) | 网络代理配置信息。 |
 
-<!--Del-->
-### 枚举（系统接口）
+### 枚举
 
 | 名称 | 说明 |
 | --- | --- |
-| [DeviceConnectionType](arkts-network-ethernet-deviceconnectiontype-e-sys.md) | 以太网设备连接模式。 |
-| [IPSetMode](arkts-network-ethernet-ipsetmode-e-sys.md) | 以太网连接模式。 |
-<!--DelEnd-->
+| [DeviceConnectionType](arkts-network-ethernet-deviceconnectiontype-e.md) | 以太网设备连接模式。 |
+| [IPSetMode](arkts-network-ethernet-ipsetmode-e.md) | 以太网连接模式。 |

@@ -39,4 +39,4 @@ Clears the DNS cache of the specified network of the current user. After the DNS
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-permission-denied) | The administrator application does not have permission to manage the device. |
 | [9200012](../errorcode-enterpriseDeviceManager.md#9200012-parameter-verification-failed) | Parameter verification failed. |
 | [9200016](../errorcode-enterpriseDeviceManager.md#9200016-service-timeout) | Service timeout. |
-| 9201065 | DNS cache does not exist. |
+| [9201065](../errorcode-enterpriseDeviceManager.md#9201065-dns-cache-does-not-exist) | DNS cache does not exist. |
