@@ -353,7 +353,7 @@ public resetShareCoverUri(owner: string): void
 
 重置共享相册的封面。
 
-**起始版本：** 26.0.1
+**起始版本：** 26.1.0
 
 **需要权限：** ohos.permission.MANAGE_SHARE_PHOTO and ohos.permission.WRITE_IMAGEVIDEO
 
@@ -422,7 +422,7 @@ public setShareCoverUri(owner: string, coverUri: string): void
 
 设置共享相册的封面。
 
-**起始版本：** 26.0.1
+**起始版本：** 26.1.0
 
 **需要权限：** ohos.permission.MANAGE_SHARE_PHOTO and ohos.permission.WRITE_IMAGEVIDEO
 

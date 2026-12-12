@@ -352,7 +352,7 @@ Defines a callback used to return the check result for whether a camera lens is 
 | Parameter | Description |
 | -- | -- |
 | [const Camera_Input](capi-oh-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
-| [Camera_OcclusionDetectionResult](capi-oh-camera-camera-occlusiondetectionresult.md) occlusionDetectionResult | Check result for whether a camera lens is blocked or dirty. |
+| [Camera_OcclusionDetectionResult](capi-camera-camera-occlusiondetectionresult.md) occlusionDetectionResult | Check result for whether a camera lens is blocked or dirty. |
 
 ### OH_CameraInput_RegisterOcclusionDetectionCallback()
 

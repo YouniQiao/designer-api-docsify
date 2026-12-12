@@ -16,7 +16,7 @@ Queries the pending P2P service discovery requests. This API uses a promise to r
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.GET_WIFI_INFO_INTERNAL
+**Required permissions:** ohos.permission.GET_WIFI_INFO
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -31,6 +31,8 @@ albumUri对应媒体库中相册的uri。
 - 当上次在所有图片中选择时，albumUri为固定的"allPhotos"字符串。  
 - 当用户在搜索结果/文本推荐/头像推荐中完成选择退出时，不支持下次恢复现场，此时Picker返回的albumUri为空字符串。
 
+自API版本26.1.0起，开启isShareAlbumSupported且退出时位于共享相册时，本字段为空，由字段shareAlbumUri携带该共享相册的URI。
+
 默认值为空字符串。
 
 **类型：** string

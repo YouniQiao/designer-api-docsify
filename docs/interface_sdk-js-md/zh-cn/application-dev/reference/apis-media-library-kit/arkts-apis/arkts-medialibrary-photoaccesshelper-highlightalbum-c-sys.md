@@ -47,8 +47,8 @@ constructor(album: Album)
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
-| 14000011 | Internal system error |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
+| 14000011 | Internal system error. |
 
 <!--Del-->
 **示例**
@@ -110,8 +110,8 @@ static deleteHighlightAlbums(context: Context, albums: Array<Album>): Promise<nu
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
-| 14000011 | Internal system error. It is recommended to retry and check the logs. <br>Possible causes: <br>1. Database corrupted; <br>2. The file system is abnormal; <br>3. The IPC request timed out. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
+| 14000011 | Internal system error. It is recommended to retry and check the logs. <br>Possible causes: <br>1. Database corrupted. <br>2. The file system is abnormal. <br>3. The IPC request timed out. |
 
 <!--Del-->
 **示例**
@@ -181,8 +181,8 @@ getHighlightAlbumInfo(type: HighlightAlbumInfoType): Promise<string>
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
-| 14000011 | Internal system error |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
+| 14000011 | Internal system error. |
 
 <!--Del-->
 **示例**
@@ -226,9 +226,9 @@ static getHighlightAlbumInfos(context: Context, type: HighlightAlbumInfoType, ur
 
 > **说明：** 
 > 
-> - 当前仅支持type为COVER_INFO，返回各时刻相册的封面信息；type为PLAY_INFO或ALBUM_INFO暂不支持，传入抛出23800151错误。
+> - 当前仅支持type为COVER_INFO，返回各时刻相册的封面信息；type为PLAY_INFO或ALBUM_INFO暂不支持，传入将抛出23800151错误。
 > 
-> - 返回的[ResultSet](arkts-medialibrary-photoaccesshelper-resultset-c-sys.md)每行对应uris数组中的一个时刻相册的封面信息。应用可以通过[goToNextRow](arkts-medialibrary-photoaccesshelper-resultset-c-sys.md#gotonextrow)遍历、[getValue](arkts-medialibrary-photoaccesshelper-resultset-c-sys.md#getvalue)按列索引取值。
+> - 返回的[ResultSet](arkts-medialibrary-photoaccesshelper-resultset-c-sys.md)每行对应uris数组中的一个时刻相册的封面信息。应用可以通过[goToNextRow](arkts-medialibrary-photoaccesshelper-resultset-c-sys.md#gotonextrow)遍历，[getValue](arkts-medialibrary-photoaccesshelper-resultset-c-sys.md#getvalue)按列索引取值。
 > 
 > - ResultSet行顺序与uris数组顺序不保证一致，调用方需通过列值（album_id）自行匹配URI。
 > 
@@ -252,7 +252,7 @@ static getHighlightAlbumInfos(context: Context, type: HighlightAlbumInfoType, ur
 | --- | --- | --- | --- |
 | context | [Context](../../apis-ability-kit/arkts-apis/arkts-ability-context-c.md) | 是 | 传入Ability实例的Context。 |
 | type | [HighlightAlbumInfoType](arkts-medialibrary-photoaccesshelper-highlightalbuminfotype-e-sys.md) | 是 | 需要获取的时刻相册信息类型。 |
-| uris | string[] | 是 | 要获取的时刻相册Uri列表，数组中元素个数不超过100个。 |
+| uris | string[] | 是 | 要获取的时刻相册URI列表，数组中元素个数不超过100个。 |
 
 **返回值：**
 
@@ -266,8 +266,8 @@ static getHighlightAlbumInfos(context: Context, type: HighlightAlbumInfoType, ur
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [23800151](../errorcode-medialibrary.md#23800151-场景参数校验不通过) | The scenario parameter verification fails. Possible causes: <br>1. The uri format is incorrect; <br>2. The number of uris exceeds the 100 limit; <br>3. The context is invalid; <br>4. The type is not supported. |
-| [23800301](../errorcode-medialibrary.md#23800301-系统内部错误) | Internal system error. It is recommended to retry and check the logs. Possible causes: <br>1. Database corrupted; <br>2. The file system is abnormal; <br>3. The IPC request timed out. |
+| [23800151](../errorcode-medialibrary.md#23800151-场景参数校验不通过) | The scenario parameter verification fails. Possible causes: <br>1. The uri format is incorrect. <br>2. The number of uris exceeds the 100 limit. <br>3. The context is invalid. <br>4. The type is not supported. |
+| [23800301](../errorcode-medialibrary.md#23800301-系统内部错误) | Internal system error. It is recommended to retry and check the logs. Possible causes: <br>1. Database corrupted. <br>2. The file system is abnormal. <br>3. The IPC request timed out. |
 
 ## getHighlightResource
 
@@ -305,8 +305,8 @@ getHighlightResource(resourceUri: string): Promise<ArrayBuffer>
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
-| 14000011 | Internal system error. Possible causes: <br>1. The database is corrupted; <br>2. The file system is abnormal; <br>3. The IPC request timed out. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
+| 14000011 | Internal system error. Possible causes: <br>1. The database is corrupted. <br>2. The file system is abnormal. <br>3. The IPC request timed out. |
 
 <!--Del-->
 **示例**
@@ -375,8 +375,8 @@ setHighlightUserActionData(type: HighlightUserActionType, actionData: number): P
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
-| 14000011 | Internal system error |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
+| 14000011 | Internal system error. |
 
 <!--Del-->
 **示例**
@@ -452,5 +452,5 @@ setSubTitle(subTitle: string): Promise<void>
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
-| 14000011 | Internal system error. It is recommended to retry and check the logs. <br>Possible causes: <br>1. Database corrupted; <br>2. The file system is abnormal; <br>3. The IPC request timed out. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
+| 14000011 | Internal system error. It is recommended to retry and check the logs. <br>Possible causes: <br>1. Database corrupted. <br>2. The file system is abnormal. <br>3. The IPC request timed out. |

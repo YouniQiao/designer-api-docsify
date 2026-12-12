@@ -38,7 +38,7 @@ Clones a media asset. The file name can be set, but the file type cannot be chan
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| title | string | Yes | Title of the cloned asset. The title must meet the following requirements: <br>- It must not contain a file name extension. <br>- The string length ranges from 1 to 255. (The asset file name is in the format of title + file name extension.) <br>- Invalid English characters. <br>- API version 26.1.0 and later versions. Invalid characters include: \ / : * ? " ' ` &lt; &gt; &#124; { } [ ]; A period (.) is allowed,but a period (.) cannot be used as the first character. <br>- Before API26.1.0, invalid characters include: . \ / : * ? " ' ` &lt; &gt; &#124; { } [ ] |
+| title | string | Yes | Title of the cloned asset. The parameter specification is: <br>- Should not contain the extension. <br>-The length of the file name string ranges from 1 to 255. (The name of an asset file is in the format of title + extension.) <br>-Invalid English characters. <br>- API version 26.1.0 and later versions. Invalid characters include:\ /: *?. "'`&lt; &gt; &#124; {} []; A period (.) is allowed, but a period (.) cannot be used as the first character.<br>- Before API26.1.0, invalid characters include:.\\ /: *? "'`&lt; &gt; &#124; {} [] |
 
 **Return value:**
 
@@ -51,8 +51,8 @@ Clones a media asset. The file name can be set, but the file type cannot be chan
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
-| 14000011 | MediaLibrary inner fail. Possible causes: <br>1.System internal error, possible causes: (1)Database exception; (2)File system exception; (3)IPC timeout. Please retry and check logs |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
+| 14000011 | MediaLibrary inner fail. Possible causes: <br>System internal error, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs. |
 
 **Examples**
 
@@ -109,11 +109,11 @@ Commits the modification on the file metadata to the database. This API uses an 
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API.<br>**Applicable version:** 11 and later |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
-| 13900012 | Permission denied<br>**Applicable version:** 10 |
-| 13900020 | Invalid parameter. Possible causes: <br>1.The number of parameters exceeds the maximum limit; <br>2.The member parameter must be a string. |
-| 14000001 | Display name invalid. Possible causes: <br>1.Title is invalid; <br>2.Cannot modify displayName for burst photos; <br>3.Invalid displayName. |
-| 14000011 | MediaLibrary inner fail. Possible causes: <br>1.IPC call failed, possible causes: (1)Server internal error; (2)Database operation failed. Please retry and check logs; <br>2.Database update failed, possible causes: (1)Database exception; (2)IPC timeout. Please retry and check logs. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
+| 13900012 | Permission denied.<br>**Applicable version:** 10 |
+| 13900020 | Invalid parameter. Possible causes: <br>1. The number of parameters exceeds the maximum limit. <br>2. The member parameter must be a string. |
+| 14000001 | Display name invalid. Possible causes: <br>1. Title is invalid. <br>2. Cannot modify displayName for burst photos. <br>3. Invalid displayName. |
+| 14000011 | MediaLibrary inner fail. Possible causes: <br>1. IPC call failed, possible causes: (1) Server internal error. (2) Database operation failed. Please retry and check logs. <br>2. Database update failed, possible causes: (1) Database exception. (2) IPC timeout. Please retry and check logs. |
 
 **Examples**
 
@@ -175,11 +175,11 @@ Commits the modification on the file metadata to the database. This API uses a p
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API.<br>**Applicable version:** 11 and later |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
-| 13900012 | Permission denied<br>**Applicable version:** 10 |
-| 13900020 | Invalid parameter. Possible causes: <br>1.The number of parameters exceeds the maximum limit; <br>2.The member parameter must be a string. |
-| 14000001 | Display name invalid. Possible causes: <br>1.Title is invalid; <br>2.Cannot modify displayName for burst photos; <br>3.Invalid displayName. |
-| 14000011 | MediaLibrary inner fail. Possible causes: <br>1.IPC call failed, possible causes: (1)Server internal error; (2)Database operation failed. Please retry and check logs; <br>2.Database update failed, possible causes: (1)Database exception; (2)IPC timeout. Please retry and check logs. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
+| 13900012 | Permission denied.<br>**Applicable version:** 10 |
+| 13900020 | Invalid parameter. Possible causes: <br>1. The number of parameters exceeds the maximum limit. <br>2. The member parameter must be a string. |
+| 14000001 | Display name invalid. Possible causes: <br>1. Title is invalid. <br>2. Cannot modify displayName for burst photos. <br>3. Invalid displayName. |
+| 14000011 | MediaLibrary inner fail. Possible causes: <br>1. IPC call failed, possible causes: (1) Server internal error. (2) Database operation failed. Please retry and check logs. <br>2. Database update failed, possible causes: (1) Database exception. (2) IPC timeout. Please retry and check logs. |
 
 **Examples**
 
@@ -247,7 +247,7 @@ Obtains a **PhotoAsset** member parameter.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| 13900020 | Invalid parameter. Possible causes: <br>1.The member parameter is invalid, must be a valid member key of the asset data. |
+| 13900020 | Invalid parameter. Possible causes: <br>The member parameter is invalid, must be a valid member key of the asset data. |
 | 14000014 | member not exist. |
 
 **Examples**
@@ -304,10 +304,10 @@ Obtains the thumbnail of a file. This API uses an asynchronous callback to retur
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
-| 13900012 | Permission denied |
-| 13900020 | Invalid parameter. Possible causes: <br>1.Parameter count exceeds the limit, maximum 2 parameters; <br>2.Invalid parameter type. |
-| 14000011 | MediaLibrary inner fail. Possible causes: <br>1.The PhotoAsset object is not a valid PhotoAsset; <br>2.System internal error, possible causes: (1)Database exception; (2)File system exception; (3)IPC timeout. Please retry and check logs; <br>3.Failed to query the thumbnail, possible causes: (1)Thumbnail does not exist; (2)Database exception. Please retry and check logs. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
+| 13900012 | Permission denied. |
+| 13900020 | Invalid parameter. Possible causes: <br>1. Parameter count exceeds the limit, maximum 2 parameters. <br>2. Invalid parameter type. |
+| 14000011 | MediaLibrary inner fail. Possible causes: <br>1. The PhotoAsset object is not a valid PhotoAsset. <br>2. System internal error, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs. <br>3. Failed to query the thumbnail, possible causes: (1) Thumbnail does not exist. (2) Database exception. Please retry and check logs. |
 
 **Examples**
 
@@ -365,10 +365,10 @@ Obtains the file thumbnail of the given size. This API uses an asynchronous call
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
-| 13900012 | Permission denied |
-| 13900020 | Invalid parameter. Possible causes: <br>1.Parameter count exceeds the limit, maximum 2 parameters; <br>2.Invalid parameter type. |
-| 14000011 | MediaLibrary inner fail. Possible causes: <br>1.Invalid number of parameters, expected 0 to 2 parameters; <br>2.The PhotoAsset object is not a valid PhotoAsset; <br>3.The size parameter is not a valid image.Size object, please check if width and height are valid numbers; <br>4.System internal error, possible causes: (1)Database exception; (2)File system exception; (3)IPC timeout. Please retry and check logs; <br>5.Failed to query the thumbnail, possible causes: (1)Thumbnail does not exist; (2)Database exception. Please retry and check logs. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
+| 13900012 | Permission denied. |
+| 13900020 | Invalid parameter. Possible causes: <br>1. Parameter count exceeds the limit, maximum 2 parameters. <br>2. Invalid parameter type. |
+| 14000011 | MediaLibrary inner fail. Possible causes: <br>1. Invalid number of parameters, expected 0 to 2 parameters. <br>2. The PhotoAsset object is not a valid PhotoAsset. <br>3. The size parameter is not a valid image.Size object, please check if width and height are valid numbers. <br>4. System internal error, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs. <br>5. Failed to query the thumbnail, possible causes: (1) Thumbnail does not exist. (2) Database exception. Please retry and check logs. |
 
 **Examples**
 
@@ -437,10 +437,10 @@ Obtains the file thumbnail of the given size. This API uses a promise to return 
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
-| 13900012 | Permission denied |
-| 13900020 | Invalid parameter. Possible causes: <br>1.Parameter count exceeds the limit, maximum 2 parameters; <br>2.Invalid parameter type. |
-| 14000011 | MediaLibrary inner fail. Possible causes: <br>1.Invalid number of parameters, expected 0 to 2 parameters; <br>2.The PhotoAsset object is not a valid PhotoAsset; <br>3.The size parameter is not a valid image.Size object, please check if width and height are valid numbers; <br>4.System internal error, possible causes: (1)Database exception; (2)File system exception; (3)IPC timeout. Please retry and check logs; <br>5.Failed to query the thumbnail, possible causes: (1)Thumbnail does not exist; (2)Database exception. Please retry and check logs. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
+| 13900012 | Permission denied. |
+| 13900020 | Invalid parameter. Possible causes: <br>1. Parameter count exceeds the limit, maximum 2 parameters. <br>2. Invalid parameter type. |
+| 14000011 | MediaLibrary inner fail. Possible causes: <br>1. Invalid number of parameters, expected 0 to 2 parameters. <br>2. The PhotoAsset object is not a valid PhotoAsset. <br>3. The size parameter is not a valid image.Size object, please check if width and height are valid numbers. <br>4. System internal error, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs. <br>5. Failed to query the thumbnail, possible causes: (1) Thumbnail does not exist. (2) Database exception. Please retry and check logs. |
 
 **Examples**
 
@@ -489,14 +489,14 @@ Sets a **PhotoAsset** member parameter.
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | member | string | Yes | Name of the member parameter to set, for example, [PhotoKeys](arkts-medialibrary-photoaccesshelper-photokeys-e.md).TITLE. The string length ranges from 1 to 255. |
-| value | string | Yes | Value of the member parameter to set. Only the value of [PhotoKeys](arkts-medialibrary-photoaccesshelper-photokeys-e.md).TITLE can be changed. The title must meet the following requirements: <br>- It must not contain a file name extension. <br>- The string length ranges from 1 to 255. (The asset file name is in the format of title + file name extension.) <br>- Invalid English characters. <br>- API version 26.1.0 and later versions. Invalid characters include: \ / : * ? " ' ` &lt; &gt; &#124; { } [ ]; A period (.) is allowed,but a period (.) cannot be used as the first character. <br>- Before API26.1.0, invalid characters include: . \ / : * ? " ' ` &lt; &gt; &#124; { } [ ] |
+| value | string | Yes | Specifies the name of a member parameter. Only the value of [PhotoKeys](arkts-medialibrary-photoaccesshelper-photokeys-e.md).TITLE can be changed. The parameter specification of * title is as follows: <br>-Do not contain the extension. <br>-The length of the file name string ranges from 1 to 255. (The name of an asset file is in the format of title + extension.) <br>-Invalid English characters. <br>- API version 26.1.0 and later versions. Invalid characters include:\ /: *?. "'`&lt; &gt; &#124; {} []; A period (.) is allowed, but a period (.) cannot be used as the first character.<br>- Before API26.1.0, invalid characters include:.\\ /: *? "'`&lt; &gt; &#124; {} [] |
 
 **Error codes:**
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
-| 13900020 | Invalid parameter. Possible causes: <br>1.The number of parameters is invalid, expected 1 or 2 parameters; <br>2.The member parameter must be a string. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
+| 13900020 | Invalid parameter. Possible causes: <br>1. The number of parameters is invalid, expected 1 or 2 parameters. <br>2. The member parameter must be a string. |
 | 14000014 | member not exist. |
 
 **Examples**
@@ -553,9 +553,9 @@ Closes the current file. This API uses an asynchronous callback to return the re
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
-| 13900020 | Invalid parameter. Possible causes: <br>1.The member parameter is invalid, must be a valid member key. |
-| 14000011 | MediaLibrary inner fail. Possible causes: <br>1.The fd parameter is not a valid number, please check if it is a valid file descriptor returned by getReadOnlyFd(); <br>2.System internal error, possible causes: (1)Database exception; (2)File system exception; (3)IPC timeout. Please retry and check logs. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
+| 13900020 | Invalid parameter. Possible causes: <br>The member parameter is invalid, must be a valid member key. |
+| 14000011 | MediaLibrary inner fail. Possible causes: <br>1. The fd parameter is not a valid number, please check if it is a valid file descriptor returned by getReadOnlyFd(). <br>2. System internal error, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs. |
 
 **Examples**
 
@@ -623,9 +623,9 @@ Closes the current file. This API uses a promise to return the result.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
-| 13900020 | Invalid parameter. Possible causes: <br>1.The member parameter is invalid, must be a valid member key. |
-| 14000011 | MediaLibrary inner fail. Possible causes: <br>1.The fd parameter is not a valid number, please check if it is a valid file descriptor returned by getReadOnlyFd(); <br>2.System internal error, possible causes: (1)Database exception; (2)File system exception; (3)IPC timeout. Please retry and check logs. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
+| 13900020 | Invalid parameter. Possible causes: <br>1. The member parameter is invalid, must be a valid member key. |
+| 14000011 | MediaLibrary inner fail. Possible causes: <br>1. The fd parameter is not a valid number, please check if it is a valid file descriptor returned by getReadOnlyFd(). <br>2. System internal error, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs. |
 
 **Examples**
 
@@ -687,9 +687,9 @@ The returned FD must be closed when it is not required.
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
-| 13900020 | Invalid parameter. Possible causes: <br>1.Parameter count exceeds the limit or invalid PhotoAsset object; <br>2.The PhotoAsset is not a valid PhotoAsset object. |
-| 14000011 | MediaLibrary inner fail. Possible causes: <br>1.System internal error, possible causes: (1)Database exception; (2)File system exception; (3)IPC timeout. Please retry and check logs; <br>2.Failed to open the file, please check if the file exists and the application has permission to access it. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
+| 13900020 | Invalid parameter. Possible causes: <br>1. Parameter count exceeds the limit or invalid PhotoAsset object. <br>2. The PhotoAsset is not a valid PhotoAsset object. |
+| 14000011 | MediaLibrary inner fail. Possible causes: <br>1. System internal error, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs. <br>2. Failed to open the file, please check if the file exists and the application has permission to access it. |
 
 **Examples**
 
@@ -752,9 +752,9 @@ The returned FD must be closed when it is not required.
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
-| 13900020 | Invalid parameter. Possible causes: <br>1.Parameter count exceeds the limit or invalid PhotoAsset object; <br>2.The PhotoAsset is not a valid PhotoAsset object. |
-| 14000011 | MediaLibrary inner fail. Possible causes: <br>1.System internal error, possible causes: (1)Database exception; (2)File system exception; (3)IPC timeout. Please retry and check logs; <br>2.Failed to open the file, please check if the file exists and the application has permission to access it. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
+| 13900020 | Invalid parameter. Possible causes: <br>1. Parameter count exceeds the limit or invalid PhotoAsset object. <br>2. The PhotoAsset is not a valid PhotoAsset object. |
+| 14000011 | MediaLibrary inner fail. Possible causes: <br>1. System internal error, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs. <br>2. Failed to open the file, please check if the file exists and the application has permission to access it. |
 
 **Examples**
 

@@ -47,8 +47,8 @@ Constructor.
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
-| 14000011 | Internal system error |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
+| 14000011 | Internal system error. |
 
 <!--Del-->
 **Examples**
@@ -110,8 +110,8 @@ Deletes highlight albums.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
-| 14000011 | Internal system error. It is recommended to retry and check the logs. <br>Possible causes: <br>1. Database corrupted; <br>2. The file system is abnormal; <br>3. The IPC request timed out. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
+| 14000011 | Internal system error. It is recommended to retry and check the logs. <br>Possible causes: <br>1. Database corrupted. <br>2. The file system is abnormal. <br>3. The IPC request timed out. |
 
 <!--Del-->
 **Examples**
@@ -181,8 +181,8 @@ Obtains specific information about the **Highlights** album.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
-| 14000011 | Internal system error |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
+| 14000011 | Internal system error. |
 
 <!--Del-->
 **Examples**
@@ -222,17 +222,17 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 static getHighlightAlbumInfos(context: Context, type: HighlightAlbumInfoType, uris: string[]): Promise<ResultSet>
 ```
 
-Obtains cover information for the specified highlight albums in a batch. This API uses a promise.
+This interface is used to obtain the cover information of the album list at a specified time in batches. Use Promise asynchronous callbacks.
 
-> **NOTE:** 
+> **Note: * *
 > 
-> - Only COVER_INFO is supported. It returns the cover information for the specified highlight albums.Passing PLAY_INFO or ALBUM_INFO results in error 23800151.
+> - Currently, only type Cover_INFO is supported. The cover information of the album at each moment is returned. If type is set to PLAY_INFO or ALBUM_INFO, the 23800151 error is reported.
 > 
-> - Each row in the returned [ResultSet](arkts-medialibrary-photoaccesshelper-resultset-c-sys.md) contains cover information for one highlight album in the uris array. Use [goToNextRow](arkts-medialibrary-photoaccesshelper-resultset-c-sys.md#gotonextrow)to iterate through the rows and [getValue](arkts-medialibrary-photoaccesshelper-resultset-c-sys.md#getvalue) to read values by column index.
+> - Each row of [ResultSet](arkts-medialibrary-photoaccesshelper-resultset-c-sys.md) returned corresponds to the cover information of an album at a moment in the uris array.Applications can use [goToNextRow](arkts-medialibrary-photoaccesshelper-resultset-c-sys.md#gotonextrow) to traverse and [getValue](arkts-medialibrary-photoaccesshelper-resultset-c-sys.md#getvalue) to obtain values by column index.
 > 
-> - The result rows may appear in a different order from the uris array. Use the album_id column to match each row to its URI.
+> - The row sequence of ResultSet is different from that of uris. The caller needs to match the URI based on the column value(album_id).
 > 
-> - For COVER_INFO, the ResultSet columns appear in the following order:Album ID (album_id), highlight dataset ID (ai_album_id),highlight subtitle (sub_title), highlight category (cluster_type),highlight subcategory (cluster_sub_type), clustering dimension (cluster_condition),earliest capture time (min_date_added), latest capture time (max_date_added),generation or update time (generate_time), highlight version (highlight_version),placeholder for extended information (remarks), highlight status (highlight_status),aspect ratio (ratio), background image (background), foreground image (foreground),decorative text (wordart), whether the cover is obscured (is_covered),decorative text color (color), blur radius (radius), saturation (saturation),brightness (brightness), background color type (background_color_type),whether a shadow is applied (shadow_level), horizontal title scale (title_scale_x),vertical title scale (title_scale_y), title area width (title_rect_width),title area height (title_rect_height), horizontal background scale (background_scale_x),vertical background scale (background_scale_y), background area width (background_rect_width),background area height (background_rect_height), layout index (layout_index),cover algorithm version (cover_algo_version), cover key (cover_key), status (status),whether muted (is_muted), whether favorited (is_favorite), highlight theme (theme),pinned display time (pin_time), and whether the user has set a subtitle (use_subtitle).Column value types are determined by the actual database schema.
+> - ResultSet columns corresponding to the Cover_INFO type: album ID(album_id) and moment data set ID(ai_album_id).Time subtitle (sub_title), time category (cluster_type),Time subcategory(cluster_sub_type), cluster dimension(cluster_condition), and earliest shooting time(min_date_added)Latest shooting time (max_date_added), generation time/update time (generate_time),Moment version (highlight_version), extended information placeholder (remarks), moment status (highlight_status)aspect ratio(ratio), background image(background), foreground image(foreground), wordart(wordart), occlusion(is_covered),WordArt color(color), blur radius(radius), saturation(saturation), brightness(brightness), background color type(background_color_type),Shadow (shadow_level), title horizontal axis scaling (title_scale_x), title vertical axis scaling (title_scale_y),Title area width(title_rect_width), title area height(title_rect_height), background horizontal axis scaling(background_scale_x),Background vertical axis scaling (background_scale_y), background area width (background_rect_width),Background area height(background_rect_height), layout index(layout_index), cover algorithm version(cover_algo_version)cover key (cover_key), status (status), muted (is_muted), or favorite (is_favorite).Time theme (theme), pin_time (pin_time), and subtitle (use_subtitle)The column value type is subject to the actual database schema.
 
 **Since:** 26.1.0
 
@@ -250,15 +250,15 @@ Obtains cover information for the specified highlight albums in a batch. This AP
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| context | [Context](../../apis-ability-kit/arkts-apis/arkts-ability-context-c.md) | Yes | Context of the ability instance. |
-| type | [HighlightAlbumInfoType](arkts-medialibrary-photoaccesshelper-highlightalbuminfotype-e-sys.md) | Yes | Type of highlight album information to obtain. |
-| uris | string[] | Yes | URIs of the highlight albums to query. The array can contain up to 100 URIs. |
+| context | [Context](../../apis-ability-kit/arkts-apis/arkts-ability-context-c.md) | Yes | Context of the transferred capability instance. |
+| type | [HighlightAlbumInfoType](arkts-medialibrary-photoaccesshelper-highlightalbuminfotype-e-sys.md) | Yes | Type of the time album information to be obtained. |
+| uris | string[] | Yes | Time album URI list to be obtained. The array contains a maximum of 100 elements. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;[ResultSet](arkts-medialibrary-photoaccesshelper-resultset-c-sys.md)&gt; | Promise used to return the query results. Each row contains information for one highlight album. |
+| Promise&lt;[ResultSet](arkts-medialibrary-photoaccesshelper-resultset-c-sys.md)&gt; | Promise object, which returns the query result set. Each line corresponds to the information about an album at a time. |
 
 **Error codes:**
 
@@ -266,8 +266,8 @@ Obtains cover information for the specified highlight albums in a batch. This AP
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [23800151](../errorcode-medialibrary.md#23800151-failed-to-verify-scene-parameters) | The scenario parameter verification fails. Possible causes: <br>1. The uri format is incorrect; <br>2. The number of uris exceeds the 100 limit; <br>3. The context is invalid; <br>4. The type is not supported. |
-| [23800301](../errorcode-medialibrary.md#23800301-system-internal-error) | Internal system error. It is recommended to retry and check the logs. Possible causes: <br>1. Database corrupted; <br>2. The file system is abnormal; <br>3. The IPC request timed out. |
+| [23800151](../errorcode-medialibrary.md#23800151-failed-to-verify-scene-parameters) | The scenario parameter verification fails. Possible causes: <br>1. The uri format is incorrect. <br>2. The number of uris exceeds the 100 limit. <br>3. The context is invalid. <br>4. The type is not supported. |
+| [23800301](../errorcode-medialibrary.md#23800301-system-internal-error) | Internal system error. It is recommended to retry and check the logs. Possible causes: <br>1. Database corrupted. <br>2. The file system is abnormal. <br>3. The IPC request timed out. |
 
 ## getHighlightResource
 
@@ -305,8 +305,8 @@ Obtains the ArrayBuffer for caching the specified asset.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
-| 14000011 | Internal system error. Possible causes: <br>1. The database is corrupted; <br>2. The file system is abnormal; <br>3. The IPC request timed out. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
+| 14000011 | Internal system error. Possible causes: <br>1. The database is corrupted. <br>2. The file system is abnormal. <br>3. The IPC request timed out. |
 
 <!--Del-->
 **Examples**
@@ -375,8 +375,8 @@ Sets the user behavior data for the **Highlights** album.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
-| 14000011 | Internal system error |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
+| 14000011 | Internal system error. |
 
 <!--Del-->
 **Examples**
@@ -452,5 +452,5 @@ The subtitle must meet the following requirements:
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; <br>3. Parameter verification failed. |
-| 14000011 | Internal system error. It is recommended to retry and check the logs. <br>Possible causes: <br>1. Database corrupted; <br>2. The file system is abnormal; <br>3. The IPC request timed out. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
+| 14000011 | Internal system error. It is recommended to retry and check the logs. <br>Possible causes: <br>1. Database corrupted. <br>2. The file system is abnormal. <br>3. The IPC request timed out. |

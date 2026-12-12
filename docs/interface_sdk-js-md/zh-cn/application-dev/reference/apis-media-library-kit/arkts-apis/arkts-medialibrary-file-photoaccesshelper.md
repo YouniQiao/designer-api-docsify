@@ -1,4 +1,4 @@
-# @ohos.file.photoAccessHelper(相册管理模块)
+# @ohos.file.photoAccessHelper(MediaAssetManager)
 
 该模块提供相册管理能力，包括创建相册、访问和修改相册中的媒体数据。
 
@@ -76,7 +76,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 | [MediaHighlightAlbumChangeRequest](arkts-medialibrary-photoaccesshelper-mediahighlightalbumchangerequest-c-sys.md) | 时刻相册变更请求，MediaHighlightAlbumChangeRequest继承自[MediaAnalysisAlbumChangeRequest](arkts-medialibrary-photoaccesshelper-mediaanalysisalbumchangerequest-c-sys.md)。 |
 | [MediaShareAlbumChangeRequest](arkts-medialibrary-photoaccesshelper-mediasharealbumchangerequest-c-sys.md) | 表示管理共享相册的变更请求。 |
 | [MemberInfo](arkts-medialibrary-photoaccesshelper-memberinfo-c-sys.md) | 成员信息 |
-| [PhotoAssetCustomRecordManager](arkts-medialibrary-photoaccesshelper-photoassetcustomrecordmanager-c-sys.md) | 媒体库支持图库自定义用户统计行为。 |
+| [PhotoAssetCustomRecordManager](arkts-medialibrary-photoaccesshelper-photoassetcustomrecordmanager-c-sys.md) | Provides APIs for custom user behavior recording for Gallery. |
 | [PhotoSelectOptions](arkts-medialibrary-photoaccesshelper-photoselectoptions-c-sys.md) | 图库选择选项子类，继承于BaseSelectOptions。用于拉起对应userId空间的picker。 |
 | [RecommendationOptions](arkts-medialibrary-photoaccesshelper-recommendationoptions-c-sys.md) | 图片推荐选项(基于图片数据分析结果，依赖设备适配)。 |
 | [ResultSet](arkts-medialibrary-photoaccesshelper-resultset-c-sys.md) | 提供通过查询数据库生成的数据库结果集的访问方法。 |
@@ -129,7 +129,8 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 | [AnalysisConfig](arkts-medialibrary-photoaccesshelper-analysisconfig-i-sys.md) | 资产分析配置。 |
 | [AnalysisResult](arkts-medialibrary-photoaccesshelper-analysisresult-i-sys.md) | 资产分析结果信息。 |
 | [AnalysisToolResult](arkts-medialibrary-photoaccesshelper-analysistoolresult-i-sys.md) | 分析工具执行的结果。 |
-| [AssetUriResult](arkts-medialibrary-photoaccesshelper-asseturiresult-i-sys.md) | 媒体资产URI的操作结果信息。 |
+| [AssetOperation](arkts-medialibrary-photoaccesshelper-assetoperation-i-sys.md) | 资产操作信息。 |
+| [AssetUriResult](arkts-medialibrary-photoaccesshelper-asseturiresult-i-sys.md) | 资产URI操作结果信息。 |
 | [BatchOperationOptions](arkts-medialibrary-photoaccesshelper-batchoperationoptions-i-sys.md) | 批量复制操作选项。 |
 | [ChangeData](arkts-medialibrary-photoaccesshelper-changedata-i-sys.md) | 监听器回调函数的返回值。 |
 | [CleanupSize](arkts-medialibrary-photoaccesshelper-cleanupsize-i-sys.md) | Rom收益 |
@@ -137,6 +138,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 | [CloudAssetDownloadStatus](arkts-medialibrary-photoaccesshelper-cloudassetdownloadstatus-i-sys.md) | 批量下载任务信息。 |
 | [CloudEnhancementTaskState](arkts-medialibrary-photoaccesshelper-cloudenhancementtaskstate-i-sys.md) | 云增强任务状态，应用调用云增强任务查询接口的返回类型，包含云增强任务状态及部分状态下的额外信息。 |
 | [CloudMediaAssetStatus](arkts-medialibrary-photoaccesshelper-cloudmediaassetstatus-i-sys.md) | 云端媒体资产下载任务的详细信息，应用调用云端资产下载任务查询接口的返回类型。 |
+| [CloudMediaSceneInfo](arkts-medialibrary-photoaccesshelper-cloudmediasceneinfo-i-sys.md) | 云端媒体资产场景信息。 |
 | [ContextMap](arkts-medialibrary-photoaccesshelper-contextmap-i-sys.md) | 用户输入的字段类型 |
 | [DeepOptimizeSpaceProgress](arkts-medialibrary-photoaccesshelper-deepoptimizespaceprogress-i-sys.md) | 深度优化存储空间的进度信息。 |
 | [DirtyDataResultInfo](arkts-medialibrary-photoaccesshelper-dirtydataresultinfo-i-sys.md) | 脏数据查询结果 |
@@ -145,6 +147,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 | [FusionAssetsInfo](arkts-medialibrary-photoaccesshelper-fusionassetsinfo-i-sys.md) | 融合资产信息。 |
 | [GalleryFormInfo](arkts-medialibrary-photoaccesshelper-galleryforminfo-i-sys.md) | 图库卡片相关信息。 |
 | [IntervalInfo](arkts-medialibrary-photoaccesshelper-intervalinfo-i-sys.md) | 时间区域信息 |
+| [LivePhoto4dCapability](arkts-medialibrary-photoaccesshelper-livephoto4dcapability-i-sys.md) | 应用对视频部分超过4s的动态照片的适配情况。 |
 | [LocalEnhancementTaskState](arkts-medialibrary-photoaccesshelper-localenhancementtaskstate-i-sys.md) | 端侧AI增强任务状态。 |
 | [MovingPhoto](arkts-medialibrary-photoaccesshelper-movingphoto-i-sys.md) | 动态照片对象。 |
 | [Options](arkts-medialibrary-photoaccesshelper-options-i-sys.md) | 可选参数 |
@@ -165,6 +168,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 | [SearchSuggestionResult](arkts-medialibrary-photoaccesshelper-searchsuggestionresult-i-sys.md) | 搜索推荐词结果 |
 | [SharedAlbumAsset](arkts-medialibrary-photoaccesshelper-sharedalbumasset-i-sys.md) | Defines the shared album asset |
 | [SharedPhotoAsset](arkts-medialibrary-photoaccesshelper-sharedphotoasset-i-sys.md) | 共享图片资产。 |
+| [TemporaryCompatibleConfig](arkts-medialibrary-photoaccesshelper-temporarycompatibleconfig-i-sys.md) | 生成转码兼容文件时的配置。 |
 | [ToolCancelConfig](arkts-medialibrary-photoaccesshelper-toolcancelconfig-i-sys.md) | 取消分析工具的配置。 |
 | [ToolInvokeConfig](arkts-medialibrary-photoaccesshelper-toolinvokeconfig-i-sys.md) | 调用分析工具的配置。 |
 <!--DelEnd-->
@@ -223,6 +227,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 | [ResourceType](arkts-medialibrary-photoaccesshelper-resourcetype-e.md) | 枚举，写入资源的类型。 |
 | [SceneType](arkts-medialibrary-photoaccesshelper-scenetype-e.md) | 枚举，动态照片播放的场景。 |
 | [SingleSelectionMode](arkts-medialibrary-photoaccesshelper-singleselectionmode-e.md) | 枚举，单选模式类型。 |
+| [SortType](arkts-medialibrary-photoaccesshelper-sorttype-e.md) | 图片视频宫格资产的排序方式。 |
 | [VideoMode](arkts-medialibrary-photoaccesshelper-videomode-e.md) | 枚举，视频文件的log模式。 |
 
 <!--Del-->
@@ -238,6 +243,8 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 | [AnalysisToolType](arkts-medialibrary-photoaccesshelper-analysistooltype-e-sys.md) | 枚举智慧分析工具类型。 |
 | [AnalysisType](arkts-medialibrary-photoaccesshelper-analysistype-e-sys.md) | 枚举，智慧分析类型。 |
 | [AppLinkState](arkts-medialibrary-photoaccesshelper-applinkstate-e-sys.md) | 枚举，用于标识文件记忆链接的状态信息。 |
+| [AssetAttribute](arkts-medialibrary-photoaccesshelper-assetattribute-e-sys.md) | 表示资产属性的枚举。 |
+| [AssetOperationType](arkts-medialibrary-photoaccesshelper-assetoperationtype-e-sys.md) | 资产属性的操作枚举。 |
 | [AssetSourceType](arkts-medialibrary-photoaccesshelper-assetsourcetype-e-sys.md) | 资产的来源 |
 | [AuthorizationMode](arkts-medialibrary-photoaccesshelper-authorizationmode-e-sys.md) | 枚举，授权模式。 |
 | [CloudAssetDownloadCode](arkts-medialibrary-photoaccesshelper-cloudassetdownloadcode-e-sys.md) | 枚举，批量下载添加返回值类型。 |
@@ -247,6 +254,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 | [CloudMediaAssetTaskStatus](arkts-medialibrary-photoaccesshelper-cloudmediaassettaskstatus-e-sys.md) | 枚举，表示云端媒体资产的下载任务状态。 |
 | [CloudMediaDownloadType](arkts-medialibrary-photoaccesshelper-cloudmediadownloadtype-e-sys.md) | 枚举，表示云端媒体资产的下载方式。 |
 | [CloudMediaRetainType](arkts-medialibrary-photoaccesshelper-cloudmediaretaintype-e-sys.md) | 枚举，表示云端媒体资产的删除方式。 |
+| [CloudMediaScene](arkts-medialibrary-photoaccesshelper-cloudmediascene-e-sys.md) | 表示云端媒体资产操作场景的枚举。 |
 | [CloudMediaTaskPauseCause](arkts-medialibrary-photoaccesshelper-cloudmediataskpausecause-e-sys.md) | 枚举，表示云端媒体资产下载任务暂停的类型。 |
 | [CompositeDisplayMode](arkts-medialibrary-photoaccesshelper-compositedisplaymode-e-sys.md) | 枚举，表示复合图显示模式。 |
 | [CoverUriSource](arkts-medialibrary-photoaccesshelper-coverurisource-e-sys.md) | 枚举，表示相册封面的来源。 |

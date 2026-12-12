@@ -4,7 +4,7 @@
 
 Defines APIs for querying the list and details of different types of certificates and credentials and importing USB key certificates.
 
-**File to Include**: <security/device_certificate/certmanager/cm_native_api.h>
+**File to Include**: <device_certificate/certmanager/cm_native_api.h>
 
 **Library**: libohcert_manager.z.so
 
@@ -20,12 +20,12 @@ Defines APIs for querying the list and details of different types of certificate
 
 | Name | Description |
 | -- | -- |
-| [int32_t OH_CertManager_GetUkeyCertificate(const OH_CM_Blob \*keyUri, const OH_CM_UkeyInfo \*ukeyInfo, OH_CM_CredentialDetailList \*certificateList)](#oh_certmanager_getukeycertificate) | Obtains the detail list of USB certificate credentials. After the call is complete, call OH_CertManager_FreeUkeyCertificate to release the certificateList memory. |
+| [int32_t OH_CertManager_GetUkeyCertificate(const OH_CM_Blob \*keyUri, const OH_CM_UkeyInfo \*ukeyInfo, OH_CM_CredentialDetailList \*certificateList)](#oh_certmanager_getukeycertificate) | This interface is used to obtain details about the specified USB key certificate based on keyUri. After the call is complete, call OH_CertManager_FreeUkeyCertificate to release the certificateList memory. |
 | [int32_t OH_CertManager_GetPrivateCertificate(const OH_CM_Blob \*keyUri, OH_CM_Credential \*certificate)](#oh_certmanager_getprivatecertificate) | Obtains the details of a private certificate credential of a specific application. After the call is complete, call OH_CertManager_FreeCredential to release the certificate memory. |
 | [int32_t OH_CertManager_GetPublicCertificate(const OH_CM_Blob \*keyUri, OH_CM_Credential \*certificate)](#oh_certmanager_getpubliccertificate) | Obtains the details of a public certificate credential of a specific user. After the call is complete, call OH_CertManager_FreeCredential to release the certificate memory. |
-| [void OH_CertManager_FreeUkeyCertificate(OH_CM_CredentialDetailList \*certificateList)](#oh_certmanager_freeukeycertificate) | Destroys the certificate detail list. |
-| [void OH_CertManager_FreeCredential(OH_CM_Credential \*certificate)](#oh_certmanager_freecredential) | Destroys the certificate details. |
-| [int32_t OH_CertManager_GetUkeyCertificateList(const OH_CM_Blob \*ukeyProvider, const OH_CM_UkeyInfo \*ukeyInfo, OH_CM_CredentialDetailList \*certificateList)](#oh_certmanager_getukeycertificatelist) | This interface is used to query the USB key certificate credential list. After the call is complete, call OH_CertManager_FreeUkeyCertificate to release the certificateList memory. |
+| [void OH_CertManager_FreeUkeyCertificate(OH_CM_CredentialDetailList \*certificateList)](#oh_certmanager_freeukeycertificate) | Destroy certificate credential details list. |
+| [void OH_CertManager_FreeCredential(OH_CM_Credential \*certificate)](#oh_certmanager_freecredential) | Destroy certificate credential details. |
+| [int32_t OH_CertManager_GetUkeyCertificateList(const OH_CM_Blob \*ukeyProvider, const OH_CM_UkeyInfo \*ukeyInfo, OH_CM_CredentialDetailList \*certificateList)](#oh_certmanager_getukeycertificatelist) | Queries the certificate credential list of the USB key based on ukeyProvider. After the call is complete, call OH_CertManager_FreeUkeyCertificate to release the certificateList memory. |
 | [int32_t OH_CertManager_ImportUkeyCert(const OH_CM_Blob \*keyUri, const OH_CM_Blob \*cert, const OH_CM_UkeyInfo \*ukeyInfo)](#oh_certmanager_importukeycert) | Import the certificate to the USB key device. |
 
 ## Function description
@@ -38,7 +38,7 @@ int32_t OH_CertManager_GetUkeyCertificate(const OH_CM_Blob *keyUri, const OH_CM_
 
 **Description**
 
-Obtains the detail list of USB certificate credentials. After the call is complete, call OH_CertManager_FreeUkeyCertificate to release the certificateList memory.
+This interface is used to obtain details about the specified USB key certificate based on keyUri. After the call is complete, call OH_CertManager_FreeUkeyCertificate to release the certificateList memory.
 
 <!--Device-int32_t OH_CertManager_GetUkeyCertificate(const OH_CM_Blob *keyUri, const OH_CM_UkeyInfo *ukeyInfo, OH_CM_CredentialDetailList *certificateList)--><!--Device-int32_t OH_CertManager_GetUkeyCertificate(const OH_CM_Blob *keyUri, const OH_CM_UkeyInfo *ukeyInfo, OH_CM_CredentialDetailList *certificateList)-End-->
 
@@ -52,15 +52,15 @@ Obtains the detail list of USB certificate credentials. After the call is comple
 
 | Parameter | Description |
 | -- | -- |
-| [const OH_CM_Blob](capi-certmanagertype-oh-cm-blob.md) \*keyUri | Pointer to the URI that stores the USB certificate credentials, in string format. |
-| [const OH_CM_UkeyInfo](capi-certmanagertype-oh-cm-ukeyinfo.md) \*ukeyInfo | Pointer to the property information of the USB certificate credential. |
-| [OH_CM_CredentialDetailList](capi-certmanagertype-oh-cm-credentialdetaillist.md) \*certificateList | Pointer to the USB certificate credential detail list obtained. |
+| [const OH_CM_Blob](capi-certmanagertype-oh-cm-blob.md) \*keyUri | Unique identifier (in character string format) for storing the USB key certificate credential. |
+| [const OH_CM_UkeyInfo](capi-certmanagertype-oh-cm-ukeyinfo.md) \*ukeyInfo | Indicates the attribute information of the USB key certificate. |
+| [OH_CM_CredentialDetailList](capi-certmanagertype-oh-cm-credentialdetaillist.md) \*certificateList | List of obtained USB key certificate credential details. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| int32_t | <ul> <li>[OH_CM_ErrorCode](capi-cm-native-type-h.md#oh_cm_errorcode) : </li> <li>**OH_CM_SUCCESS = 0**: Operation successful.</li> <li>**OH_CM_HAS_NO_PERMISSION = 201**: Permission verification failed.</li> <li>**OH_CM_CAPABILITY_NOT_SUPPORTED = 801**: The device is not supported.</li> <li>**OH_CM_PARAMETER_VALIDATION_FAILED = 17500011**: Input parameter verification failed. Possible causes: 1. Incorrect parameter format. 2. Invalid parameter value range.</li> <li>**OH_CM_INNER_FAILURE = 17500001**: Internal error. Possible causes: 1. IPC failure. 2. Memory operation error. 3. File operation error.</li> <li>**OH_CM_NOT_FOUND = 17500002**: The certificate does not exist.</li> <li>**OH_CM_ACCESS_UKEY_SERVICE_FAILED = 17500010**: Failed to access the USB certificate credential.</li> </ul> |
+| int32_t | <ul> <li>[OH_CM_ErrorCode](capi-cm-native-type-h.md#oh_cm_errorcode): </li> <li>**OH_CM_SUCCESS = 0**: Operation succeeded. </li> <li>**OH_CM_HAS_NO_PERMIT = 201**: Permission verification failed. </li> <li>**OH_CM_CAPABLE_NOT_SUPPORTED = 801**: The device does not support this function. </li> <li>**OH_CM_PARAMETER_VALIDATION_FAILED = 17500011**: Input parameter validation failed. Possible causes: 1. The parameter format is incorrect. 2. Invalid parameter range. </li> <li>**OH_CM_INNER_FAILURE = 17500001**: Internal error. Possible causes: 1. IPC communication fails. 2. Memory operation error. 3. File operation error. </li> <li>**OH_CM_NOT_FOUND = 17500002**: The certificate does not exist. </li> <li>**OH_CM_ACCESS_UKEY_SERVICE_FAILED = 17500010**: Failed to access the USB key certificate. </li> </ul> |
 
 ### OH_CertManager_GetPrivateCertificate()
 
@@ -91,7 +91,7 @@ Obtains the details of a private certificate credential of a specific applicatio
 
 | Type | Description |
 | -- | -- |
-| int32_t | <ul> <li>[OH_CM_ErrorCode](capi-cm-native-type-h.md#oh_cm_errorcode) : </li> <li>**OH_CM_SUCCESS = 0**: Operation successful.</li> <li>**OH_CM_HAS_NO_PERMISSION = 201**: Permission verification failed.</li> <li>**OH_CM_PARAMETER_VALIDATION_FAILED = 17500011**: Input parameter verification failed. Possible causes: 1. Incorrect parameter format. 2. Invalid parameter value range.</li> <li>**OH_CM_INNER_FAILURE = 17500001**: Internal error. Possible causes: 1. IPC failure. 2. Memory operation error. 3. File operation error.</li> <li>**OH_CM_NOT_FOUND = 17500002**: The certificate does not exist.</li> </ul> |
+| int32_t | [OH_CM_ErrorCode](capi-cm-native-type-h.md#oh_cm_errorcode): OH_CM_SUCCESS = 0: The operation is successful. OH_CM_HAS_NO_PERMIT = 201: The permission fails to be verified. OH_CM_PARAMETER_VALIDATION_FAILED = 17500011: indicates that the input parameter fails to be verified. Possible causes: 1. The parameter format is incorrect. 2. The parameter range is invalid. OH_CM_INNER_FAILURE = 17500001: indicates an internal error. Possible causes: 1. IPC communication fails. 2. Memory operation error. 3. File operation error. OH_CM_NOT_FOUND = 17500002: The certificate does not exist. |
 
 ### OH_CertManager_GetPublicCertificate()
 
@@ -122,7 +122,7 @@ Obtains the details of a public certificate credential of a specific user. After
 
 | Type | Description |
 | -- | -- |
-| int32_t | <ul> <li>[OH_CM_ErrorCode](capi-cm-native-type-h.md#oh_cm_errorcode) : </li> <li>**OH_CM_SUCCESS = 0**: Operation successful.</li> <li>**OH_CM_HAS_NO_PERMISSION = 201**: Permission verification failed.</li> <li>**OH_CM_PARAMETER_VALIDATION_FAILED = 17500011**: Input parameter verification failed. Possible causes: 1. Incorrect parameter format. 2. Invalid parameter value range.</li> <li>**OH_CM_INNER_FAILURE = 17500001**: Internal error. Possible causes: 1. IPC failure. 2. Memory operation error. 3. File operation error.</li> <li>**OH_CM_NOT_FOUND = 17500002**: The certificate does not exist.</li> <li>**OH_CM_NO_AUTHORIZATION = 17500005**: The application is not authorized.</li> </ul> |
+| int32_t | <ul> <li>[OH_CM_ErrorCode](capi-cm-native-type-h.md#oh_cm_errorcode): </li> <li>OH_CM_SUCCESS = 0: The operation is successful. </li> <li>OH_CM_HAS_NO_PERGENT = 201: The permission verification fails. </li> <li>OH_CM_PARAMETER_VALIDATION_FAILED = 17500011: Input parameter validation failed. Possible causes: 1. The parameter format is incorrect. 2. Invalid parameter range. </li> <li>OH_CM_INNER_FAILURE = 17500001: Internal error. Possible causes: 1. The IPC communication fails. 2. Memory operation error. 3. File operation error. </li> <li>OH_CM_NOT_FOUND = 17500002: The certificate does not exist. </li> <li>OH_CM_NO_AUTHORIZATION = 17500005: The application is not authorized by the user. </li> </ul> |
 
 ### OH_CertManager_FreeUkeyCertificate()
 
@@ -132,7 +132,7 @@ void OH_CertManager_FreeUkeyCertificate(OH_CM_CredentialDetailList *certificateL
 
 **Description**
 
-Destroys the certificate detail list.
+Destroy certificate credential details list.
 
 <!--Device-void OH_CertManager_FreeUkeyCertificate(OH_CM_CredentialDetailList *certificateList)--><!--Device-void OH_CertManager_FreeUkeyCertificate(OH_CM_CredentialDetailList *certificateList)-End-->
 
@@ -154,7 +154,7 @@ void OH_CertManager_FreeCredential(OH_CM_Credential *certificate)
 
 **Description**
 
-Destroys the certificate details.
+Destroy certificate credential details.
 
 <!--Device-void OH_CertManager_FreeCredential(OH_CM_Credential *certificate)--><!--Device-void OH_CertManager_FreeCredential(OH_CM_Credential *certificate)-End-->
 
@@ -176,7 +176,7 @@ int32_t OH_CertManager_GetUkeyCertificateList(const OH_CM_Blob *ukeyProvider, co
 
 **Description**
 
-This interface is used to query the USB key certificate credential list. After the call is complete, call OH_CertManager_FreeUkeyCertificate to release the certificateList memory.
+Queries the certificate credential list of the USB key based on ukeyProvider. After the call is complete, call OH_CertManager_FreeUkeyCertificate to release the certificateList memory.
 
 <!--Device-int32_t OH_CertManager_GetUkeyCertificateList(const OH_CM_Blob *ukeyProvider, const OH_CM_UkeyInfo *ukeyInfo, OH_CM_CredentialDetailList *certificateList)--><!--Device-int32_t OH_CertManager_GetUkeyCertificateList(const OH_CM_Blob *ukeyProvider, const OH_CM_UkeyInfo *ukeyInfo, OH_CM_CredentialDetailList *certificateList)-End-->
 
@@ -190,15 +190,15 @@ This interface is used to query the USB key certificate credential list. After t
 
 | Parameter | Description |
 | -- | -- |
-| [const OH_CM_Blob](capi-certmanagertype-oh-cm-blob.md) \*ukeyProvider | [Input parameter] USB key vendor name. |
-| [const OH_CM_UkeyInfo](capi-certmanagertype-oh-cm-ukeyinfo.md) \*ukeyInfo | [Input parameter] USB certificate credential attribute information. |
-| [OH_CM_CredentialDetailList](capi-certmanagertype-oh-cm-credentialdetaillist.md) \*certificateList | [Output parameter] Obtained USB certificate credential list. |
+| [const OH_CM_Blob](capi-certmanagertype-oh-cm-blob.md) \*ukeyProvider | [in] USB key vendor name. |
+| [const OH_CM_UkeyInfo](capi-certmanagertype-oh-cm-ukeyinfo.md) \*ukeyInfo | [in] USB key certificate credential attribute information. |
+| [OH_CM_CredentialDetailList](capi-certmanagertype-oh-cm-credentialdetaillist.md) \*certificateList | [out] Indicates the obtained USB key certificate credential list. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| int32_t | Certificate management error code. For the definition of the error code, see [OH_CM_ErrorCode](capi-cm-native-type-h.md#oh_cm_errorcode).<ul> <li>[OH_CM_SUCCESS](capi-cm-native-type-h.md#oh_cm_errorcode): Operation succeeded. </li> <li>[OH_CM_HAS_NO_PERMISSION](capi-cm-native-type-h.md#oh_cm_errorcode): Permission verification failed. </li> <li>[OH_CM_CAPABILITY_NOT_SUPPORTED](capi-cm-native-type-h.md#oh_cm_errorcode): The device does not support this function. </li> <li>\_\_LINK\_\_4_: Internal error. Possible causes: <br>1. The IPC communication fails. <br>2. Memory operation error. <br>3. File operation error. </li> <li>[OH_CM_ACCESS_UKEY_SERVICE_FAILED](capi-cm-native-type-h.md#oh_cm_errorcode): Failed to access the USB certificate credentials. </li> <li>[OH_CM_PARAMETER_VALIDATION_FAILED](capi-cm-native-type-h.md#oh_cm_errorcode): Input parameter validation failed. Possible causes: <br>1. The parameter format is incorrect. <br>2. The parameter range is invalid. </li> </ul> |
+| int32_t | Certificate management error code. For details about the error code definition, see [OH_CM_ErrorCode](capi-cm-native-type-h.md#oh_cm_errorcode).<ul> <li>[OH_CM_SUCCESS](capi-cm-native-type-h.md#oh_cm_errorcode): Operation succeeded. </li> <li>[OH_CM_HAS_NO_PERMISSION](capi-cm-native-type-h.md#oh_cm_errorcode): Failed to verify the permission. </li> <li>[OH_CM_CAPABILITY_NOT_SUPPORTED](capi-cm-native-type-h.md#oh_cm_errorcode): The device does not support this function. </li> <li>[OH_CM_INNER_FAILURE](capi-cm-native-type-h.md#oh_cm_errorcode): Internal error. Possible causes: <br>1. The IPC communication fails. <br>2. Memory operation error. <br>3. File operation error. </li> <li>[OH_CM_ACCESS_UKEY_SERVICE_FAILED](capi-cm-native-type-h.md#oh_cm_errorcode): Failed to access the USB key certificate credentials. </li> <li>[OH_CM_PARAMETER_VALIDATION_FAILED](capi-cm-native-type-h.md#oh_cm_errorcode): Input parameter validation failed. Possible causes: <br>1. The parameter format is incorrect. <br>2. The parameter range is invalid. </li> </ul> |
 
 ### OH_CertManager_ImportUkeyCert()
 
@@ -222,14 +222,14 @@ Import the certificate to the USB key device.
 
 | Parameter | Description |
 | -- | -- |
-| [const OH_CM_Blob](capi-certmanagertype-oh-cm-blob.md) \*keyUri | [Input parameter] Unique identifier of the USB certificate (character string format). |
-| [const OH_CM_Blob](capi-certmanagertype-oh-cm-blob.md) \*cert | [Input parameter] Certificate file to be imported. |
-| [const OH_CM_UkeyInfo](capi-certmanagertype-oh-cm-ukeyinfo.md) \*ukeyInfo | [Input parameter] USB certificate credential attribute information. |
+| [const OH_CM_Blob](capi-certmanagertype-oh-cm-blob.md) \*keyUri | [in] Unique identifier of the USB key certificate (character string format). |
+| [const OH_CM_Blob](capi-certmanagertype-oh-cm-blob.md) \*cert | [in] Certificate file to be imported. |
+| [const OH_CM_UkeyInfo](capi-certmanagertype-oh-cm-ukeyinfo.md) \*ukeyInfo | [in] USB key certificate credential attribute information. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| int32_t | Certificate management error code. For details about the error code definition, see [OH_CM_ErrorCode](capi-cm-native-type-h.md#oh_cm_errorcode).<ul> <li>[OH_CM_SUCCESS](capi-cm-native-type-h.md#oh_cm_errorcode): Operation succeeded. </li> <li>[OH_CM_HAS_NO_PERMISSION](capi-cm-native-type-h.md#oh_cm_errorcode): Permission verification failed. </li> <li>[OH_CM_CAPABILITY_NOT_SUPPORTED](capi-cm-native-type-h.md#oh_cm_errorcode): The device does not support this function. </li> <li>\_\_LINK\_\_4_: Internal error. Possible causes: <br>1. The IPC communication fails. <br>2. Memory operation error. <br>3. File operation error. </li> <li>[OH_CM_NOT_FOUND](capi-cm-native-type-h.md#oh_cm_errorcode): The certificate credential specified by keyUri does not exist. </li> <li>[OH_CM_ACCESS_UKEY_SERVICE_FAILED](capi-cm-native-type-h.md#oh_cm_errorcode): Failed to access the USB certificate credentials. </li> <li>[OH_CM_PARAMETER_VALIDATION_FAILED](capi-cm-native-type-h.md#oh_cm_errorcode): Input parameter validation failed. Possible causes: <br>1. The parameter format is incorrect. <br>2. The parameter range is invalid. </li> </ul> |
+| int32_t | Certificate management error code. For details about the error code definition, see [OH_CM_ErrorCode](capi-cm-native-type-h.md#oh_cm_errorcode).<ul> <li>[OH_CM_SUCCESS](capi-cm-native-type-h.md#oh_cm_errorcode): Operation succeeded. </li> <li>[OH_CM_HAS_NO_PERMISSION](capi-cm-native-type-h.md#oh_cm_errorcode): Failed to verify the permission. </li> <li>[OH_CM_CAPABILITY_NOT_SUPPORTED](capi-cm-native-type-h.md#oh_cm_errorcode): The device does not support this function. </li> <li>[OH_CM_INNER_FAILURE](capi-cm-native-type-h.md#oh_cm_errorcode): Internal error. Possible causes: <br>1. The IPC communication fails. <br>2. Memory operation error. <br>3. File operation error. </li> <li>[OH_CM_NOT_FOUND](capi-cm-native-type-h.md#oh_cm_errorcode): The certificate credential specified by keyUri does not exist. </li> <li>[OH_CM_ACCESS_UKEY_SERVICE_FAILED](capi-cm-native-type-h.md#oh_cm_errorcode): Failed to access the USB key certificate credentials. </li> <li>[OH_CM_PARAMETER_VALIDATION_FAILED](capi-cm-native-type-h.md#oh_cm_errorcode): Input parameter validation failed. Possible causes: <br>1. The parameter format is incorrect. <br>2. The parameter range is invalid. </li> </ul> |
 
 

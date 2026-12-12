@@ -6,7 +6,7 @@ typedef struct OH_AudioAccessoryManager OH_AudioAccessoryManager
 
 ## 概述
 
-声明音频配件管理器。<br> 用于管理音频配件相关功能。
+声明音频配件管理器。用于管理音频配件相关功能。
 
 <!--Device-typedef struct OH_AudioAccessoryManager OH_AudioAccessoryManager--><!--Device-typedef struct OH_AudioAccessoryManager OH_AudioAccessoryManager-End-->
 

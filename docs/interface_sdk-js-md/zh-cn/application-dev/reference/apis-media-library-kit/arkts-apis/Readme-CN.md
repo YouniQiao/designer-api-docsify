@@ -6,7 +6,7 @@
   - [AlbumPickerOptions](arkts-medialibrary-file-albumpickercomponent-albumpickeroptions-c.md)
   - [AlbumPickerComponent](arkts-medialibrary-file-albumpickercomponent-albumpickercomponent-s.md)
   - [EmptyAreaClickCallback](arkts-medialibrary-emptyareaclickcallback-t.md)
-- [@ohos.file.photoAccessHelper（相册管理模块）](arkts-medialibrary-file-photoaccesshelper.md)
+- [@ohos.file.photoAccessHelper（MediaAssetManager）](arkts-medialibrary-file-photoaccesshelper.md)
   - [getPhotoAccessHelper](arkts-medialibrary-photoaccesshelper-getphotoaccesshelper-f.md)
   <!--Del-->
   - [getPhotoAccessHelper（系统接口）](arkts-medialibrary-photoaccesshelper-getphotoaccesshelper-f-sys.md)<!--DelEnd-->
@@ -100,6 +100,8 @@
   - [AnalysisToolResult（系统接口）](arkts-medialibrary-photoaccesshelper-analysistoolresult-i-sys.md)<!--DelEnd-->
   - [AssetCompatibleCapability](arkts-medialibrary-photoaccesshelper-assetcompatiblecapability-i.md)
   <!--Del-->
+  - [AssetOperation（系统接口）](arkts-medialibrary-photoaccesshelper-assetoperation-i-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [AssetUriResult（系统接口）](arkts-medialibrary-photoaccesshelper-asseturiresult-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [BatchOperationOptions（系统接口）](arkts-medialibrary-photoaccesshelper-batchoperationoptions-i-sys.md)<!--DelEnd-->
@@ -116,6 +118,8 @@
   - [CloudEnhancementTaskState（系统接口）](arkts-medialibrary-photoaccesshelper-cloudenhancementtaskstate-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [CloudMediaAssetStatus（系统接口）](arkts-medialibrary-photoaccesshelper-cloudmediaassetstatus-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [CloudMediaSceneInfo（系统接口）](arkts-medialibrary-photoaccesshelper-cloudmediasceneinfo-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [ContextMap（系统接口）](arkts-medialibrary-photoaccesshelper-contextmap-i-sys.md)<!--DelEnd-->
   - [CreateOptions](arkts-medialibrary-photoaccesshelper-createoptions-i.md)
@@ -136,6 +140,8 @@
   - [GalleryFormInfo（系统接口）](arkts-medialibrary-photoaccesshelper-galleryforminfo-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [IntervalInfo（系统接口）](arkts-medialibrary-photoaccesshelper-intervalinfo-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [LivePhoto4dCapability（系统接口）](arkts-medialibrary-photoaccesshelper-livephoto4dcapability-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [LocalEnhancementTaskState（系统接口）](arkts-medialibrary-photoaccesshelper-localenhancementtaskstate-i-sys.md)<!--DelEnd-->
   - [MediaAssetDataHandler](arkts-medialibrary-photoaccesshelper-mediaassetdatahandler-i.md)
@@ -189,6 +195,8 @@
   - [SharedAlbumAsset（系统接口）](arkts-medialibrary-photoaccesshelper-sharedalbumasset-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [SharedPhotoAsset（系统接口）](arkts-medialibrary-photoaccesshelper-sharedphotoasset-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [TemporaryCompatibleConfig（系统接口）](arkts-medialibrary-photoaccesshelper-temporarycompatibleconfig-i-sys.md)<!--DelEnd-->
   - [TextContextInfo](arkts-medialibrary-photoaccesshelper-textcontextinfo-i.md)
   <!--Del-->
   - [ToolCancelConfig（系统接口）](arkts-medialibrary-photoaccesshelper-toolcancelconfig-i-sys.md)<!--DelEnd-->
@@ -225,6 +233,10 @@
   <!--Del-->
   - [AppLinkState（系统接口）](arkts-medialibrary-photoaccesshelper-applinkstate-e-sys.md)<!--DelEnd-->
   <!--Del-->
+  - [AssetAttribute（系统接口）](arkts-medialibrary-photoaccesshelper-assetattribute-e-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [AssetOperationType（系统接口）](arkts-medialibrary-photoaccesshelper-assetoperationtype-e-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [AssetSourceType（系统接口）](arkts-medialibrary-photoaccesshelper-assetsourcetype-e-sys.md)<!--DelEnd-->
   <!--Del-->
   - [AuthorizationMode（系统接口）](arkts-medialibrary-photoaccesshelper-authorizationmode-e-sys.md)<!--DelEnd-->
@@ -243,6 +255,8 @@
   - [CloudMediaDownloadType（系统接口）](arkts-medialibrary-photoaccesshelper-cloudmediadownloadtype-e-sys.md)<!--DelEnd-->
   <!--Del-->
   - [CloudMediaRetainType（系统接口）](arkts-medialibrary-photoaccesshelper-cloudmediaretaintype-e-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [CloudMediaScene（系统接口）](arkts-medialibrary-photoaccesshelper-cloudmediascene-e-sys.md)<!--DelEnd-->
   <!--Del-->
   - [CloudMediaTaskPauseCause（系统接口）](arkts-medialibrary-photoaccesshelper-cloudmediataskpausecause-e-sys.md)<!--DelEnd-->
   - [CompatibleMode](arkts-medialibrary-photoaccesshelper-compatiblemode-e.md)
@@ -324,6 +338,7 @@
   <!--Del-->
   - [ShareMemberStatus（系统接口）](arkts-medialibrary-photoaccesshelper-sharememberstatus-e-sys.md)<!--DelEnd-->
   - [SingleSelectionMode](arkts-medialibrary-photoaccesshelper-singleselectionmode-e.md)
+  - [SortType](arkts-medialibrary-photoaccesshelper-sorttype-e.md)
   <!--Del-->
   - [SourceMode（系统接口）](arkts-medialibrary-photoaccesshelper-sourcemode-e-sys.md)<!--DelEnd-->
   <!--Del-->

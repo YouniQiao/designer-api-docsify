@@ -162,7 +162,7 @@ Highlights suggestion album.
 HUMAN_PET_GROUP_PHOTO = 4112
 ```
 
-Human-pet group photo album.
+Photo albums of people and pets.
 
 **Since:** 26.1.0
 
@@ -198,7 +198,7 @@ LIVEPHOTO_4D = 1033
 PET = 4106
 ```
 
-Pet album.
+Pet photo albums.
 
 **Since:** 26.1.0
 
@@ -216,7 +216,7 @@ Pet album.
 PET_GROUP_PHOTO = 4113
 ```
 
-Pet group photo album.
+Pets and pet photo albums.
 
 **Since:** 26.1.0
 

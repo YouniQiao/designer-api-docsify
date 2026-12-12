@@ -212,6 +212,24 @@ NEGATIVE_FILTER_TOOL_TYPE = 2
 
 **系统接口：** 此接口为系统接口。
 
+## PET_ORIENTATION_TOOL_TYPE
+
+```TypeScript
+PET_ORIENTATION_TOOL_TYPE = 15
+```
+
+宠物脸部朝向检测类型。用于检测资产中宠物脸部的朝向，检测结果可用于获取宠物脸部正面朝向的图片资产。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-AnalysisToolType-PET_ORIENTATION_TOOL_TYPE = 15--><!--Device-AnalysisToolType-PET_ORIENTATION_TOOL_TYPE = 15-End-->
+
+**系统能力：** SystemCapability.FileManagement.PhotoAccessHelper.Core
+
+**系统接口：** 此接口为系统接口。
+
 ## PORTRAIT_ALBUM_TOOL_TYPE
 
 ```TypeScript

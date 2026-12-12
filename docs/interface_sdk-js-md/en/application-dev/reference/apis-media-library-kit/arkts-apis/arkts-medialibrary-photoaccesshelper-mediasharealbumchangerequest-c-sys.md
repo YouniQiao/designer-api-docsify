@@ -353,7 +353,7 @@ public resetShareCoverUri(owner: string): void
 
 reset the cover of share album.
 
-**Since:** 26.0.1
+**Since:** 26.1.0
 
 **Required permissions:** ohos.permission.MANAGE_SHARE_PHOTO and ohos.permission.WRITE_IMAGEVIDEO
 
@@ -422,7 +422,7 @@ public setShareCoverUri(owner: string, coverUri: string): void
 
 set the cover of share album.
 
-**Since:** 26.0.1
+**Since:** 26.1.0
 
 **Required permissions:** ohos.permission.MANAGE_SHARE_PHOTO and ohos.permission.WRITE_IMAGEVIDEO
 

@@ -4,13 +4,15 @@
 
 Defines the basic APIs of the camera.
 
+**File to Include**: <ohcamera/camera.h>
+
 **Library**: libohcamera.so
 
 **System capability**: SystemCapability.Multimedia.Camera.Core
 
 **Since**: 11
 
-**Related module**: [OH_Camera](capi-camera-kit-oh-camera.md)
+**Related module**: [Camera](capi-camera-kit-camera.md)
 
 ## Summary
 
@@ -18,35 +20,35 @@ Defines the basic APIs of the camera.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [Camera_Size](capi-oh-camera-camera-size.md) | Camera_Size | The struct describes the parameters related to the size. |
-| [Camera_Profile](capi-oh-camera-camera-profile.md) | Camera_Profile | The struct describes the profile of a camera stream. |
-| [Camera_FrameRateRange](capi-oh-camera-camera-frameraterange.md) | Camera_FrameRateRange | The struct describes the frame rate range. |
-| [Camera_VideoProfile](capi-oh-camera-camera-videoprofile.md) | Camera_VideoProfile | The struct describes the video profile. |
-| [Camera_OutputCapability](capi-oh-camera-camera-outputcapability.md) | Camera_OutputCapability | The struct describes the camera output capability. |
-| [Camera_Device](capi-oh-camera-camera-device.md) | Camera_Device | The struct describes the camera device. |
-| [Camera_StatusInfo](capi-oh-camera-camera-statusinfo.md) | Camera_StatusInfo | The struct describes the camera status information. |
-| [Camera_Point](capi-oh-camera-camera-point.md) | Camera_Point | The struct describes the parameters related to a point. |
-| [Camera_Location](capi-oh-camera-camera-location.md) | Camera_Location | The struct describes the location where a photo is taken. |
-| [Camera_PhotoCaptureSetting](capi-oh-camera-camera-photocapturesetting.md) | Camera_PhotoCaptureSetting | The struct describes the parameters related to photo capture. |
-| [Camera_FrameShutterInfo](capi-oh-camera-camera-frameshutterinfo.md) | Camera_FrameShutterInfo | The struct describes the frame shutter information. |
-| [Camera_CaptureEndInfo](capi-oh-camera-camera-captureendinfo.md) | Camera_CaptureEndInfo | The struct describes the capture end information. |
-| [Camera_Rect](capi-oh-camera-camera-rect.md) | Camera_Rect | The struct describes a rectangle. The coordinate system for the returned detection points is based on the landscape device orientation, with the charging port on the right. In this coordinate system, the top-left corner is (0, 0), and the bottom-right corner corresponds to the pixel dimensions of the camera preview output stream. All member values are integer pixel values. Here, **topLeftX** and **topLeftY** represent the coordinates of the top-left corner of the rectangle, whereas **width** and **height** represent the width and height of the rectangle, respectively. |
-| [Camera_MetadataObject](capi-oh-camera-camera-metadataobject.md) | Camera_MetadataObject | The struct describes the camera metadata. |
-| [Camera_TorchStatusInfo](capi-oh-camera-camera-torchstatusinfo.md) | Camera_TorchStatusInfo | The struct describes the flashlight status information. |
-| [Camera_SmoothZoomInfo](capi-oh-camera-camera-smoothzoominfo.md) | Camera_SmoothZoomInfo | The struct describes the smooth zoom information. |
-| [Camera_CaptureStartInfo](capi-oh-camera-camera-capturestartinfo.md) | Camera_CaptureStartInfo | The struct describes the capture start information. |
-| [Camera_FrameShutterEndInfo](capi-oh-camera-camera-frameshutterendinfo.md) | Camera_FrameShutterEndInfo | The struct describes the frame shutter end information during capture. |
-| [Camera_FoldStatusInfo](capi-oh-camera-camera-foldstatusinfo.md) | Camera_FoldStatusInfo | The struct describes the fold status information of the camera. |
-| [Camera_AutoDeviceSwitchStatusInfo](capi-oh-camera-camera-autodeviceswitchstatusinfo.md) | Camera_AutoDeviceSwitchStatusInfo | Auto device switch status info. |
-| [Camera_ConcurrentInfo](capi-oh-camera-camera-concurrentinfo.md) | Camera_ConcurrentInfo | Concurrency capability infos. |
-| [Camera_ControlCenterStatusInfo](capi-oh-camera-camera-controlcenterstatusinfo.md) | Camera_ControlCenterStatusInfo | The struct describes the effect status information of a camera controller. |
-| [Camera_DeviceQueryInfo](capi-oh-camera-camera-devicequeryinfo.md) | Camera_DeviceQueryInfo | Camera device query information. |
-| [Camera_OcclusionDetectionResult](capi-oh-camera-camera-occlusiondetectionresult.md) | Camera_OcclusionDetectionResult | Provides the check result for whether a camera lens is blocked or dirty. |
-| [OH_Camera_ZoomRange](capi-oh-camera-oh-camera-zoomrange.md) | OH_Camera_ZoomRange | Describes the zoom range configuration. |
-| [OH_Camera_PhysicalAperture](capi-oh-camera-oh-camera-physicalaperture.md) | OH_Camera_PhysicalAperture | Describes the physical aperture configuration. |
-| [OH_Camera_ZoomPointInfo](capi-oh-camera-oh-camera-zoompointinfo.md) | OH_Camera_ZoomPointInfo | Describes the zoom point info. |
-| [OH_Camera_Rect_Ext](capi-oh-camera-oh-camera-rect-ext.md) | OH_Camera_Rect_Ext | Describes the camera rect ext. |
-| [Camera_Manager](capi-oh-camera-camera-manager.md) | Camera_Manager | The struct describes the camera manager. |
+| [Camera_Size](capi-camera-camera-size.md) | Camera_Size | The struct describes the parameters related to the size. |
+| [Camera_Profile](capi-camera-camera-profile.md) | Camera_Profile | The struct describes the profile of a camera stream. |
+| [Camera_FrameRateRange](capi-camera-camera-frameraterange.md) | Camera_FrameRateRange | The struct describes the frame rate range. |
+| [Camera_VideoProfile](capi-camera-camera-videoprofile.md) | Camera_VideoProfile | The struct describes the video profile. |
+| [Camera_OutputCapability](capi-camera-camera-outputcapability.md) | Camera_OutputCapability | The struct describes the camera output capability. |
+| [Camera_Device](capi-camera-camera-device.md) | Camera_Device | The struct describes the camera device. |
+| [Camera_StatusInfo](capi-camera-camera-statusinfo.md) | Camera_StatusInfo | The struct describes the camera status information. |
+| [Camera_Point](capi-camera-camera-point.md) | Camera_Point | The struct describes the parameters related to a point. |
+| [Camera_Location](capi-camera-camera-location.md) | Camera_Location | The struct describes the location where a photo is taken. |
+| [Camera_PhotoCaptureSetting](capi-camera-camera-photocapturesetting.md) | Camera_PhotoCaptureSetting | The struct describes the parameters related to photo capture. |
+| [Camera_FrameShutterInfo](capi-camera-camera-frameshutterinfo.md) | Camera_FrameShutterInfo | The struct describes the frame shutter information. |
+| [Camera_CaptureEndInfo](capi-camera-camera-captureendinfo.md) | Camera_CaptureEndInfo | The struct describes the capture end information. |
+| [Camera_Rect](capi-camera-camera-rect.md) | Camera_Rect | The struct describes a rectangle. The coordinate system for the returned detection points is based on the landscape device orientation, with the charging port on the right. In this coordinate system, the top-left corner is (0, 0), and the bottom-right corner corresponds to the pixel dimensions of the camera preview output stream. All member values are integer pixel values. Here, **topLeftX** and **topLeftY** represent the coordinates of the top-left corner of the rectangle, whereas **width** and **height** represent the width and height of the rectangle, respectively. |
+| [Camera_MetadataObject](capi-camera-camera-metadataobject.md) | Camera_MetadataObject | The struct describes the camera metadata. |
+| [Camera_TorchStatusInfo](capi-camera-camera-torchstatusinfo.md) | Camera_TorchStatusInfo | The struct describes the flashlight status information. |
+| [Camera_SmoothZoomInfo](capi-camera-camera-smoothzoominfo.md) | Camera_SmoothZoomInfo | The struct describes the smooth zoom information. |
+| [Camera_CaptureStartInfo](capi-camera-camera-capturestartinfo.md) | Camera_CaptureStartInfo | The struct describes the capture start information. |
+| [Camera_FrameShutterEndInfo](capi-camera-camera-frameshutterendinfo.md) | Camera_FrameShutterEndInfo | The struct describes the frame shutter end information during capture. |
+| [Camera_FoldStatusInfo](capi-camera-camera-foldstatusinfo.md) | Camera_FoldStatusInfo | The struct describes the fold status information of the camera. |
+| [Camera_AutoDeviceSwitchStatusInfo](capi-camera-camera-autodeviceswitchstatusinfo.md) | Camera_AutoDeviceSwitchStatusInfo | Auto device switch status info. |
+| [Camera_ConcurrentInfo](capi-camera-camera-concurrentinfo.md) | Camera_ConcurrentInfo | Concurrency capability infos. |
+| [Camera_ControlCenterStatusInfo](capi-camera-camera-controlcenterstatusinfo.md) | Camera_ControlCenterStatusInfo | The struct describes the effect status information of a camera controller. |
+| [Camera_DeviceQueryInfo](capi-camera-camera-devicequeryinfo.md) | Camera_DeviceQueryInfo | Camera device query information. |
+| [Camera_OcclusionDetectionResult](capi-camera-camera-occlusiondetectionresult.md) | Camera_OcclusionDetectionResult | Provides the check result for whether a camera lens is blocked or dirty. |
+| [OH_Camera_ZoomRange](capi-camera-oh-camera-zoomrange.md) | OH_Camera_ZoomRange | Describes the zoom range configuration. |
+| [OH_Camera_PhysicalAperture](capi-camera-oh-camera-physicalaperture.md) | OH_Camera_PhysicalAperture | Describes the physical aperture configuration. |
+| [OH_Camera_ZoomPointInfo](capi-camera-oh-camera-zoompointinfo.md) | OH_Camera_ZoomPointInfo | Describes the zoom point info. |
+| [OH_Camera_Rect_Ext](capi-camera-oh-camera-rect-ext.md) | OH_Camera_Rect_Ext | Describes the camera rect ext. |
+| [Camera_Manager](capi-camera-camera-manager.md) | Camera_Manager | The struct describes the camera manager. |
 
 ### Enums
 
@@ -131,7 +133,7 @@ Enumerates the camera error codes.
 | CAMERA_SERVICE_FATAL_ERROR = 7400201 | The camera service is abnormal, for example, no camera permission, camera service restart, or abnormal cross- process invocation.<br><!--Device-CAMERA_SERVICE_FATAL_ERROR = 7400201--><!--Device-CAMERA_SERVICE_FATAL_ERROR = 7400201-End--> |
 | CAMERA_ERROR_CAPABILITY_NOT_SUPPORTED = 7400114 | The capability is not supported.<br>**Since**: 26.0.0<br><!--Device-CAMERA_ERROR_CAPABILITY_NOT_SUPPORTED = 7400114--><!--Device-CAMERA_ERROR_CAPABILITY_NOT_SUPPORTED = 7400114-End--> |
 | CAMERA_ERROR_UNSUPPORTED_MULTI_CAMERA_COMBINATION = 7400115 | The multiple cameras combination isn't supported. This error is returned when attempting to use an unsupported combination of multiple cameras due to hardware limitations or driver constraints. Consider using a different camera combination or check the device's supported camera configurations.<br>**Since**: 26.0.1<br><!--Device-CAMERA_ERROR_UNSUPPORTED_MULTI_CAMERA_COMBINATION = 7400115--><!--Device-CAMERA_ERROR_UNSUPPORTED_MULTI_CAMERA_COMBINATION = 7400115-End--> |
-| CAMERA_ERROR_PARAM_OUT_OF_RANGE = 7400116 | The parameter is out of range. This error is returned when a parameter value exceeds the valid range, such as ISO, exposure time, or focus distance. Check the parameter constraints in the API documentation and ensure the value is within the supported range for the current camera configuration.<br>**Since**: 26.0.1<br><!--Device-CAMERA_ERROR_PARAM_OUT_OF_RANGE = 7400116--><!--Device-CAMERA_ERROR_PARAM_OUT_OF_RANGE = 7400116-End--> |
+| CAMERA_ERROR_PARAM_OUT_OF_RANGE = 7400116 | The parameter is out of range. This error is returned when the parameter value(such as ISO, exposure time, or focus distance) is outside the valid range. Ensure that the value is within the range supported by the current camera configuration.<br>**Since**: 26.0.1<br><!--Device-CAMERA_ERROR_PARAM_OUT_OF_RANGE = 7400116--><!--Device-CAMERA_ERROR_PARAM_OUT_OF_RANGE = 7400116-End--> |
 
 ### Camera_Status
 
@@ -976,7 +978,7 @@ Obtains a Camera_Manager instance.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\*\* cameraManager | Double pointer to the Camera_Manager instance created, if the function is successfully called. |
+| [Camera_Manager](capi-camera-camera-manager.md)\*\* cameraManager | Double pointer to the Camera_Manager instance created, if the function is successfully called. |
 
 **Returns**:
 
@@ -1004,7 +1006,7 @@ Deletes a Camera_Manager instance.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the target Camera_Manager instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the target Camera_Manager instance. |
 
 **Returns**:
 

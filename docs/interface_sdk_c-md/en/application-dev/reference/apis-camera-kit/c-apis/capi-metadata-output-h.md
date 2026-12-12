@@ -69,7 +69,7 @@ Defines the callback defined in the [MetadataOutput_Callbacks](capi-oh-camera-me
 | Parameter | Description |
 | -- | -- |
 | [Camera_MetadataOutput](capi-oh-camera-camera-metadataoutput.md)\* metadataOutput | Pointer to the MetadataOutput instance that transfers the callback. |
-| [Camera_MetadataObject](capi-oh-camera-camera-metadataobject.md)\* metadataObject | Pointer to the metadata output data. |
+| [Camera_MetadataObject](capi-camera-camera-metadataobject.md)\* metadataObject | Pointer to the metadata output data. |
 | uint32_t size | Size of the metadata object. |
 
 ### OH_MetadataOutput_OnMetadataObjectExtAvailable()
@@ -523,7 +523,7 @@ Lock metadata object tracking, can be unlocked by [OH_MetadataOutput_UnlockMetad
 | Parameter | Description |
 | -- | -- |
 | [Camera_MetadataOutput](capi-oh-camera-camera-metadataoutput.md)\* metadataOutput | Pointer to a MetadataOutput instance. |
-| [Camera_Point](capi-oh-camera-camera-point.md)\* pointOfInterest | Pointer to the point of interest. |
+| [Camera_Point](capi-camera-camera-point.md)\* pointOfInterest | Pointer to the point of interest. |
 
 **Returns**:
 

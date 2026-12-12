@@ -60,7 +60,7 @@ Instance name of the discovered Bonjour service.
 registrationType: string
 ```
 
-Registration type of the discovered Bonjour service. The value prefix is the same as the serviceType input parameter in [addDnsSdLocalP2pService](arkts-connectivity-wifimanager-adddnssdlocalp2pservice-f.md), with ".local." appended at the end.
+Registration type of the discovered Bonjour service. The value prefix is the same as the serviceType input parameter in [addDnsSdLocalP2pService](arkts-connectivity-wifimanager-adddnssdlocalp2pservice-f.md), with ".local." appended at the end. For example, if serviceType is "_http._tcp", the value is "_http._tcp.local.".
 
 **Type:** string
 

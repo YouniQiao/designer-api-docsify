@@ -642,7 +642,7 @@ The photo visibility of photo asset.
 PHOTO_XT_STYLE_TEMPLATE_NUMBER = 'xt_style_template_number'
 ```
 
-Camera personalized color card shooting type.
+Photographing type of the camera's personalized color card.
 
 **Since:** 26.1.0
 

@@ -20,6 +20,13 @@ import { onScreen } from '@kit.MultimodalAwarenessKit';
 
 ## Summary
 
+### Functions
+
+| Name | Description |
+| --- | --- |
+| [declarePageInfo](arkts-multimodalawareness-onscreen-declarepageinfo-f.md#declarepageinfo-1) | Declares the current live streaming page status. |
+| [updatePageInfo](arkts-multimodalawareness-onscreen-updatepageinfo-f.md#updatepageinfo-1) | Updates the current live streaming page status. |
+
 <!--Del-->
 ### Functions(System API)
 
@@ -37,6 +44,15 @@ import { onScreen } from '@kit.MultimodalAwarenessKit';
 | [unsubscribe](arkts-multimodalawareness-onscreen-unsubscribe-f-sys.md#unsubscribe-1) | Disables proactive awareness on screen content and unsubscribes from a screen awareness result. |
 <!--DelEnd-->
 
+### Interfaces
+
+| Name | Description |
+| --- | --- |
+| [OnscreenPageInfo](arkts-multimodalawareness-onscreen-onscreenpageinfo-i.md) | Provides live streaming page information. |
+| [OnscreenPageInfoEntry](arkts-multimodalawareness-onscreen-onscreenpageinfoentry-i.md) | Provides the page information entry to update, which consists of the unique key of the page information returned by declarePageInfo and the new page information. |
+| [OnscreenPageItem](arkts-multimodalawareness-onscreen-onscreenpageitem-i.md) | Wraps a live streaming data item in a live streaming page. |
+| [OnscreenPageItemInfo](arkts-multimodalawareness-onscreen-onscreenpageiteminfo-i.md) | Provides live streaming data item information. |
+
 <!--Del-->
 ### Interfaces(System API)
 
@@ -53,6 +69,14 @@ import { onScreen } from '@kit.MultimodalAwarenessKit';
 | [Paragraph](arkts-multimodalawareness-onscreen-paragraph-i-sys.md) | Defines the paragraph information. |
 | [ReadingScreenPermissionStatus](arkts-multimodalawareness-onscreen-readingscreenpermissionstatus-i-sys.md) | Returns the status of the permission for reading screen information. |
 <!--DelEnd-->
+
+### Enums
+
+| Name | Description |
+| --- | --- |
+| [OnscreenLiveStatus](arkts-multimodalawareness-onscreen-onscreenlivestatus-e.md) | Enumerates the live streaming status. |
+| [OnscreenPageItemName](arkts-multimodalawareness-onscreen-onscreenpageitemname-e.md) | Enumerates the live streaming data item names. |
+| [OnscreenPageItemType](arkts-multimodalawareness-onscreen-onscreenpageitemtype-e.md) | Enumerates the live streaming data item types. |
 
 <!--Del-->
 ### Enums(System API)

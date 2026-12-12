@@ -286,7 +286,7 @@ Obtains the profile of a PreviewOutput instance.
 | Parameter | Description |
 | -- | -- |
 | [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance for which the profile is to be obtained. |
-| [Camera_Profile](capi-oh-camera-camera-profile.md)\*\* profile | Double pointer to the preview output profile obtained. |
+| [Camera_Profile](capi-camera-camera-profile.md)\*\* profile | Double pointer to the preview output profile obtained. |
 
 **Returns**:
 
@@ -314,7 +314,7 @@ Deletes the profile of a PreviewOutput instance.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Profile](capi-oh-camera-camera-profile.md)\* profile | Pointer to the profile to delete. |
+| [Camera_Profile](capi-camera-camera-profile.md)\* profile | Pointer to the profile to delete. |
 
 **Returns**:
 
@@ -432,7 +432,7 @@ Obtains the list of frame rates supported by a PreviewOutput instance.
 | Parameter | Description |
 | -- | -- |
 | [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance used to obtain the frame rates. |
-| [Camera_FrameRateRange](capi-oh-camera-camera-frameraterange.md)\*\* frameRateRange | Double pointer to the list of frame rates, if the function is successfully called. |
+| [Camera_FrameRateRange](capi-camera-camera-frameraterange.md)\*\* frameRateRange | Double pointer to the list of frame rates, if the function is successfully called. |
 | uint32_t\* size | Pointer to the size of the list of frame rates. |
 
 **Returns**:
@@ -462,7 +462,7 @@ Deletes the frame rate list.
 | Parameter | Description |
 | -- | -- |
 | [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the target PreviewOutput instance. |
-| [Camera_FrameRateRange](capi-oh-camera-camera-frameraterange.md)\* frameRateRange | Pointer to the list of frame rates to delete. |
+| [Camera_FrameRateRange](capi-camera-camera-frameraterange.md)\* frameRateRange | Pointer to the list of frame rates to delete. |
 
 **Returns**:
 
@@ -521,7 +521,7 @@ Obtains the active frame rates of a PreviewOutput instance.
 | Parameter | Description |
 | -- | -- |
 | [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance used to obtain the active frame rates. |
-| [Camera_FrameRateRange](capi-oh-camera-camera-frameraterange.md)\* frameRateRange | Pointer to the frame rate range, which is defined in the [Camera_FrameRateRange](capi-oh-camera-camera-frameraterange.md) struct, if the function is successfully called. |
+| [Camera_FrameRateRange](capi-camera-camera-frameraterange.md)\* frameRateRange | Pointer to the frame rate range, which is defined in the [Camera_FrameRateRange](capi-camera-camera-frameraterange.md) struct, if the function is successfully called. |
 
 **Returns**:
 

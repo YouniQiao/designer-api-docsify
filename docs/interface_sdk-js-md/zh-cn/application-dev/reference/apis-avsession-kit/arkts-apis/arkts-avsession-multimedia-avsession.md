@@ -107,6 +107,14 @@ import { avSession } from '@kit.AVSessionKit';
 | --- | --- |
 | [AVCastPickerHelper](arkts-avsession-avsession-avcastpickerhelper-c.md) | 投播半模态对象，可拉起半模态窗口，选择投播设备。在使用前，需要创建AVCastPickerHelper实例。 |
 
+<!--Del-->
+### 类（系统接口）
+
+| 名称 | 说明 |
+| --- | --- |
+| [AVCastPickerHelper](arkts-avsession-avsession-avcastpickerhelper-c-sys.md) | 投播半模态对象，可拉起半模态窗口，选择投播设备。在使用前，需要创建AVCastPickerHelper实例。 |
+<!--DelEnd-->
+
 ### 接口
 
 | 名称 | 说明 |

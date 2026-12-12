@@ -18,6 +18,36 @@ A helper to enable a picker to select output devices
 import { avSession } from '@kit.AVSessionKit';
 ```
 
+## close
+
+```TypeScript
+close(pickerId?: number) : Promise<void>
+```
+
+Closes the AVCastPicker created by this PickerHelper instance. When the input pickerId value is valid, the corresponding AVCastPicker is closed. If this parameter is left empty, all AVCastPickers in the PickerHelper are closed. If the AVCastPicker needs to be displayed again, call the select interface to start the AVCastPicker again.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
+
+<!--Device-AVCastPickerHelper-close(pickerId?: int) : Promise<void>--><!--Device-AVCastPickerHelper-close(pickerId?: int) : Promise<void>-End-->
+
+**System capability:** SystemCapability.Multimedia.AVSession.AVCast
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| pickerId | number | No | picker id. When omitted or undefined, closes all created pickers. <br>The value should be an integer. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| Promise&lt;void&gt; | Promise object. No result is returned. |
+
 ## constructor
 
 ```TypeScript
@@ -256,3 +286,33 @@ this.avCastPicker.select(avCastPickerOptions).then(() => {
   }
 }
 ```
+
+## selectForId
+
+```TypeScript
+selectForId(options?: AVCastPickerOptions): Promise<number>
+```
+
+Starting the AVCastPicker window by selecting a mode. This interface is used to start the page when the ID of the playback component is required.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
+
+<!--Device-AVCastPickerHelper-selectForId(options?: AVCastPickerOptions): Promise<int>--><!--Device-AVCastPickerHelper-selectForId(options?: AVCastPickerOptions): Promise<int>-End-->
+
+**System capability:** SystemCapability.Multimedia.AVSession.AVCast
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| options | [AVCastPickerOptions](arkts-avsession-avsession-avcastpickeroptions-i.md) | No | represents the options provided to the picker. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| Promise&lt;number&gt; | Promise used to return picker id. Returns a non-negative integer (&gt;= 0) on success. |

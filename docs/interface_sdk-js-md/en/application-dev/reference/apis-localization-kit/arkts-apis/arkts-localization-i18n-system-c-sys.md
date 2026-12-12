@@ -557,6 +557,39 @@ try {
 
 <!--DelEnd-->
 
+## restoreLocalizationSettings
+
+```TypeScript
+static restoreLocalizationSettings(): boolean
+```
+
+Restore the local settings, such as the system language, system region, and system time, to factory defaults.
+
+**Since:** 26.1.0
+
+**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-System-static restoreLocalizationSettings(): boolean--><!--Device-System-static restoreLocalizationSettings(): boolean-End-->
+
+**System capability:** SystemCapability.Global.I18n
+
+**System API:** This is a system API.
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| boolean | true - The factory defaults are restored successfully. false - Reverting to factory defaults failed. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
+
 ## set24HourClock
 
 ```TypeScript

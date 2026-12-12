@@ -117,7 +117,7 @@ Obtains the bounding box of the metadata object extension.
 | Parameter | Description |
 | -- | -- |
 | [const OH_Camera_MetadataObjectExt](capi-oh-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | Pointer to a OH_Camera_MetadataObjectExt instance. |
-| [OH_Camera_Rect_Ext](capi-oh-camera-oh-camera-rect-ext.md)\* boundingBox | Pointer to the metadata object bounding box, which is an **OH_Camera_Rect_Ext** instance. |
+| [OH_Camera_Rect_Ext](capi-camera-oh-camera-rect-ext.md)\* boundingBox | Pointer to the metadata object bounding box, which is an **OH_Camera_Rect_Ext** instance. |
 
 **Returns**:
 
@@ -233,7 +233,7 @@ Obtains the left eye bounding box of the metadata object extension.
 | Parameter | Description |
 | -- | -- |
 | [const OH_Camera_MetadataObjectExt](capi-oh-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | Pointer to a OH_Camera_MetadataObjectExt instance. |
-| [OH_Camera_Rect_Ext](capi-oh-camera-oh-camera-rect-ext.md)\* boundingBox | Pointer to the metadata object bounding box, which is an **OH_Camera_Rect_Ext** instance. |
+| [OH_Camera_Rect_Ext](capi-camera-oh-camera-rect-ext.md)\* boundingBox | Pointer to the metadata object bounding box, which is an **OH_Camera_Rect_Ext** instance. |
 
 **Returns**:
 
@@ -262,7 +262,7 @@ Obtains the right eye bounding box of the metadata object extension.
 | Parameter | Description |
 | -- | -- |
 | [const OH_Camera_MetadataObjectExt](capi-oh-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | Pointer to a OH_Camera_MetadataObjectExt instance. |
-| [OH_Camera_Rect_Ext](capi-oh-camera-oh-camera-rect-ext.md)\* boundingBox | Pointer to the metadata object bounding box, which is an **OH_Camera_Rect_Ext** instance. |
+| [OH_Camera_Rect_Ext](capi-camera-oh-camera-rect-ext.md)\* boundingBox | Pointer to the metadata object bounding box, which is an **OH_Camera_Rect_Ext** instance. |
 
 **Returns**:
 

@@ -144,6 +144,7 @@
   - [apperceive（系统接口）](arkts-multimodalawareness-onscreen-apperceive-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [capture（系统接口）](arkts-multimodalawareness-onscreen-capture-f-sys.md)<!--DelEnd-->
+  - [declarePageInfo](arkts-multimodalawareness-onscreen-declarepageinfo-f.md)
   <!--Del-->
   - [getPageContent（系统接口）](arkts-multimodalawareness-onscreen-getpagecontent-f-sys.md)<!--DelEnd-->
   <!--Del-->
@@ -160,6 +161,7 @@
   - [trigger（系统接口）](arkts-multimodalawareness-onscreen-trigger-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [unsubscribe（系统接口）](arkts-multimodalawareness-onscreen-unsubscribe-f-sys.md)<!--DelEnd-->
+  - [updatePageInfo](arkts-multimodalawareness-onscreen-updatepageinfo-f.md)
   <!--Del-->
   - [AwarenessItem（系统接口）](arkts-multimodalawareness-onscreen-awarenessitem-i-sys.md)<!--DelEnd-->
   <!--Del-->
@@ -174,6 +176,10 @@
   - [OnscreenAwarenessInfo（系统接口）](arkts-multimodalawareness-onscreen-onscreenawarenessinfo-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [OnscreenAwarenessOptions（系统接口）](arkts-multimodalawareness-onscreen-onscreenawarenessoptions-i-sys.md)<!--DelEnd-->
+  - [OnscreenPageInfo](arkts-multimodalawareness-onscreen-onscreenpageinfo-i.md)
+  - [OnscreenPageInfoEntry](arkts-multimodalawareness-onscreen-onscreenpageinfoentry-i.md)
+  - [OnscreenPageItem](arkts-multimodalawareness-onscreen-onscreenpageitem-i.md)
+  - [OnscreenPageItemInfo](arkts-multimodalawareness-onscreen-onscreenpageiteminfo-i.md)
   <!--Del-->
   - [PageContent（系统接口）](arkts-multimodalawareness-onscreen-pagecontent-i-sys.md)<!--DelEnd-->
   <!--Del-->
@@ -184,6 +190,9 @@
   - [CollectStrategy（系统接口）](arkts-multimodalawareness-onscreen-collectstrategy-e-sys.md)<!--DelEnd-->
   <!--Del-->
   - [EventType（系统接口）](arkts-multimodalawareness-onscreen-eventtype-e-sys.md)<!--DelEnd-->
+  - [OnscreenLiveStatus](arkts-multimodalawareness-onscreen-onscreenlivestatus-e.md)
+  - [OnscreenPageItemName](arkts-multimodalawareness-onscreen-onscreenpageitemname-e.md)
+  - [OnscreenPageItemType](arkts-multimodalawareness-onscreen-onscreenpageitemtype-e.md)
   <!--Del-->
   - [Scenario（系统接口）](arkts-multimodalawareness-onscreen-scenario-e-sys.md)<!--DelEnd-->
 <!--Del-->

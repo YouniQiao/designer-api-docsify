@@ -2,9 +2,9 @@
 
 ## 概述
 
-Provides certificate management capabilities, including querying and importing certificates and credentials for applications.
+提供证书管理能力，包括为应用程序提供证书和凭证的查询、导入等管理操作。
 
-**系统能力：** SystemCapability.Security.CertificateManager
+**系统能力：** SystemCapability.Security.CertificateManagerDialog
 
 **起始版本：** 22
 
@@ -12,4 +12,6 @@ Provides certificate management capabilities, including querying and importing c
 
 | 名称 | 描述 |
 | -- | -- |
-| [cm_native_api.h](capi-cm-native-api-h.md) | Defines APIs for querying the list and details of different types of certificates and credentials and importing USB key certificates. |
+| [cm_dialog_api.h](capi-cm-dialog-api-h.md) | 定义打开证书管理对话框相关的API接口。 |
+| [cm_native_api.h](capi-cm-native-api-h.md) | 定义查询不同类型证书和凭据列表、详情，导入USB Key证书相关的API接口。 |
+| [cm_dialog_type.h](capi-cm-dialog-type-h.md) | 定义证书管理对话框API所使用的宏、枚举值、数据结构和错误码。 |

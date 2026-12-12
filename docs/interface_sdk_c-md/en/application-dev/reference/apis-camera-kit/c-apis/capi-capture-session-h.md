@@ -4,13 +4,15 @@
 
 The file declares the capture session concepts.
 
+**File to Include**: <ohcamera/capture_session.h>
+
 **Library**: libohcamera.so
 
 **System capability**: SystemCapability.Multimedia.Camera.Core
 
 **Since**: 11
 
-**Related module**: [OH_Camera](capi-camera-kit-oh-camera.md)
+**Related module**: [Camera](capi-camera-kit-camera.md)
 
 ## Summary
 
@@ -18,15 +20,15 @@ The file declares the capture session concepts.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [CaptureSession_Callbacks](capi-oh-camera-capturesession-callbacks.md) | CaptureSession_Callbacks | The struct describes the callbacks related to a capture session. |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) | Camera_CaptureSession | The struct describes the capture session object. |
+| [CaptureSession_Callbacks](capi-camera-capturesession-callbacks.md) | CaptureSession_Callbacks | The struct describes the callbacks related to a capture session. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md) | Camera_CaptureSession | The struct describes the capture session object. |
 
 ### Functions
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [typedef void (\*OH_CaptureSession_OnFocusStateChange)(Camera_CaptureSession\* session, Camera_FocusState focusState)](#oh_capturesession_onfocusstatechange) | OH_CaptureSession_OnFocusStateChange | Defines the callback defined in the [CaptureSession_Callbacks](capi-oh-camera-capturesession-callbacks.md) struct and used to report focus status changes of a capture session. |
-| [typedef void (\*OH_CaptureSession_OnError)(Camera_CaptureSession\* session, Camera_ErrorCode errorCode)](#oh_capturesession_onerror) | OH_CaptureSession_OnError | Defines the callback defined in the [CaptureSession_Callbacks](capi-oh-camera-capturesession-callbacks.md) struct and used to report capture session errors. |
+| [typedef void (\*OH_CaptureSession_OnFocusStateChange)(Camera_CaptureSession\* session, Camera_FocusState focusState)](#oh_capturesession_onfocusstatechange) | OH_CaptureSession_OnFocusStateChange | Defines the callback defined in the [CaptureSession_Callbacks](capi-camera-capturesession-callbacks.md) struct and used to report focus status changes of a capture session. |
+| [typedef void (\*OH_CaptureSession_OnError)(Camera_CaptureSession\* session, Camera_ErrorCode errorCode)](#oh_capturesession_onerror) | OH_CaptureSession_OnError | Defines the callback defined in the [CaptureSession_Callbacks](capi-camera-capturesession-callbacks.md) struct and used to report capture session errors. |
 | [typedef void (\*OH_CaptureSession_OnSmoothZoomInfo)(Camera_CaptureSession\* session, Camera_SmoothZoomInfo\* smoothZoomInfo)](#oh_capturesession_onsmoothzoominfo) | OH_CaptureSession_OnSmoothZoomInfo | Defines the callback invoked when smooth zoom is triggered for a capture session. |
 | [typedef void (\*OH_CaptureSession_OnAutoDeviceSwitchStatusChange)(Camera_CaptureSession\* session, Camera_AutoDeviceSwitchStatusInfo\* autoDeviceSwitchStatusInfo)](#oh_capturesession_onautodeviceswitchstatuschange) | OH_CaptureSession_OnAutoDeviceSwitchStatusChange | Capture session device switch status callback. |
 | [typedef void (\*OH_CaptureSession_OnSystemPressureLevelChange)(Camera_CaptureSession\* session, Camera_SystemPressureLevel systemPressureLevel)](#oh_capturesession_onsystempressurelevelchange) | OH_CaptureSession_OnSystemPressureLevelChange | Defines the callback used to listen for capture system pressure level changes. |
@@ -160,6 +162,7 @@ The file declares the capture session concepts.
 | [bool OH_CaptureSession_IsLockFocusTrackingSupported(const Camera_CaptureSession\* session)](#oh_capturesession_islockfocustrackingsupported) | - | Checks whether the lock focus tracking is supported. |
 | [Camera_ErrorCode OH_CaptureSession_LockFocusTracking(Camera_CaptureSession\* session, Camera_Point focusPoint)](#oh_capturesession_lockfocustracking) | - | Lock focus tracking, can be unlocked by [OH_CaptureSession_UnlockFocusTracking](capi-capture-session-h.md#oh_capturesession_unlockfocustracking). |
 | [Camera_ErrorCode OH_CaptureSession_UnlockFocusTracking(Camera_CaptureSession\* session)](#oh_capturesession_unlockfocustracking) | - | Unlock focus tracking. |
+| [Camera_ErrorCode OH_Camera_CaptureSession_GetSceneDetection(const Camera_CaptureSession \*session, OH_Camera_SceneDetection \*\*sceneDetection)](#oh_camera_capturesession_getscenedetection) | - | Obtains the SceneDetection object. This object is held by CaptureSession and does not need to be released by the caller. |
 
 ## Function description
 
@@ -171,7 +174,7 @@ typedef void (*OH_CaptureSession_OnFocusStateChange)(Camera_CaptureSession* sess
 
 **Description**
 
-Defines the callback defined in the [CaptureSession_Callbacks](capi-oh-camera-capturesession-callbacks.md) struct and used to report focus status changes of a capture session.
+Defines the callback defined in the [CaptureSession_Callbacks](capi-camera-capturesession-callbacks.md) struct and used to report focus status changes of a capture session.
 
 <!--Device-typedef void (*OH_CaptureSession_OnFocusStateChange)(Camera_CaptureSession* session, Camera_FocusState focusState)--><!--Device-typedef void (*OH_CaptureSession_OnFocusStateChange)(Camera_CaptureSession* session, Camera_FocusState focusState)-End-->
 
@@ -183,7 +186,7 @@ Defines the callback defined in the [CaptureSession_Callbacks](capi-oh-camera-ca
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
 | [Camera_FocusState](capi-camera-h.md#camera_focusstate) focusState | Focus status. |
 
 ### OH_CaptureSession_OnError()
@@ -194,7 +197,7 @@ typedef void (*OH_CaptureSession_OnError)(Camera_CaptureSession* session, Camera
 
 **Description**
 
-Defines the callback defined in the [CaptureSession_Callbacks](capi-oh-camera-capturesession-callbacks.md) struct and used to report capture session errors.
+Defines the callback defined in the [CaptureSession_Callbacks](capi-camera-capturesession-callbacks.md) struct and used to report capture session errors.
 
 <!--Device-typedef void (*OH_CaptureSession_OnError)(Camera_CaptureSession* session, Camera_ErrorCode errorCode)--><!--Device-typedef void (*OH_CaptureSession_OnError)(Camera_CaptureSession* session, Camera_ErrorCode errorCode)-End-->
 
@@ -206,7 +209,7 @@ Defines the callback defined in the [CaptureSession_Callbacks](capi-oh-camera-ca
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
 | [Camera_ErrorCode](capi-camera-h.md#camera_errorcode) errorCode | Error code reported in a capture session. |
 
 **Reference**:
@@ -234,8 +237,8 @@ Defines the callback invoked when smooth zoom is triggered for a capture session
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
-| [Camera_SmoothZoomInfo](capi-oh-camera-camera-smoothzoominfo.md)\* smoothZoomInfo | Pointer to the smooth zoom information passed by the callback. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
+| [Camera_SmoothZoomInfo](capi-camera-camera-smoothzoominfo.md)\* smoothZoomInfo | Pointer to the smooth zoom information passed by the callback. |
 
 ### OH_CaptureSession_OnAutoDeviceSwitchStatusChange()
 
@@ -257,8 +260,8 @@ Capture session device switch status callback.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) which deliver the callback. |
-| [Camera_AutoDeviceSwitchStatusInfo](capi-oh-camera-camera-autodeviceswitchstatusinfo.md)\* autoDeviceSwitchStatusInfo | the [Camera_AutoDeviceSwitchStatusInfo](capi-oh-camera-camera-autodeviceswitchstatusinfo.md) which delivered by the callback. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-camera-camera-capturesession.md) which deliver the callback. |
+| [Camera_AutoDeviceSwitchStatusInfo](capi-camera-camera-autodeviceswitchstatusinfo.md)\* autoDeviceSwitchStatusInfo | the [Camera_AutoDeviceSwitchStatusInfo](capi-camera-camera-autodeviceswitchstatusinfo.md) which delivered by the callback. |
 
 ### OH_CaptureSession_OnSystemPressureLevelChange()
 
@@ -280,7 +283,7 @@ Defines the callback used to listen for capture system pressure level changes.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
 | [Camera_SystemPressureLevel](capi-camera-h.md#camera_systempressurelevel) systemPressureLevel | Pointer to the system pressure level passed by the callback. |
 
 ### OH_CaptureSession_RegisterCallback()
@@ -303,8 +306,8 @@ Registers a callback to listen for capture session events.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
-| [CaptureSession_Callbacks](capi-oh-camera-capturesession-callbacks.md)\* callback | Pointer to the target callback. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
+| [CaptureSession_Callbacks](capi-camera-capturesession-callbacks.md)\* callback | Pointer to the target callback. |
 
 **Returns**:
 
@@ -332,8 +335,8 @@ Unregisters the callback used to listen for capture session events.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
-| [CaptureSession_Callbacks](capi-oh-camera-capturesession-callbacks.md)\* callback | Pointer to the target callback. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
+| [CaptureSession_Callbacks](capi-camera-capturesession-callbacks.md)\* callback | Pointer to the target callback. |
 
 **Returns**:
 
@@ -361,7 +364,7 @@ Registers a callback to listen for smooth zoom events.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
 | [OH_CaptureSession_OnSmoothZoomInfo](capi-capture-session-h.md#oh_capturesession_onsmoothzoominfo) smoothZoomInfoCallback | Pointer to the target callback. |
 
 **Returns**:
@@ -390,7 +393,7 @@ Unregisters the callback used to listen for smooth zoom events.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
 | [OH_CaptureSession_OnSmoothZoomInfo](capi-capture-session-h.md#oh_capturesession_onsmoothzoominfo) smoothZoomInfoCallback | Pointer to the target callback. |
 
 **Returns**:
@@ -419,7 +422,7 @@ Sets a session mode. This API cannot be called after [OH_CaptureSession_BeginCon
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_SceneMode](capi-camera-h.md#camera_scenemode) sceneMode | Scene mode. |
 
 **Returns**:
@@ -448,7 +451,7 @@ Marks a preview output stream as secure output.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the target Camera_PreviewOutput instance. |
 
 **Returns**:
@@ -477,7 +480,7 @@ Starts the configuration for a capture session.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 
 **Returns**:
 
@@ -505,7 +508,7 @@ Commits the configuration for a capture session.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 
 **Returns**:
 
@@ -533,7 +536,7 @@ Adds a Camera_Input instance to a session.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_Input](capi-oh-camera-camera-input.md)\* cameraInput | Pointer to the Camera_Input instance to add. |
 
 **Returns**:
@@ -562,7 +565,7 @@ Removes a Camera_Input instance from a session.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_Input](capi-oh-camera-camera-input.md)\* cameraInput | Pointer to the Camera_Input instance to remove. |
 
 **Returns**:
@@ -591,7 +594,7 @@ Adds a PreviewOutput instance to a session.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance to add. |
 
 **Returns**:
@@ -620,7 +623,7 @@ Removes a PreviewOutput instance from a session.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance to remove. |
 
 **Returns**:
@@ -649,7 +652,7 @@ Adds a PhotoOutput instance to a session.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance to add. |
 
 **Returns**:
@@ -678,7 +681,7 @@ Removes a PhotoOutput instance from a session.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance to remove. |
 
 **Returns**:
@@ -707,8 +710,8 @@ Adds a **VideoOutput** instance to a session.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
-| [Camera_VideoOutput](capi-oh-camera-camera-videooutput.md)\* videoOutput | Pointer to the **VideoOutput** instance to add. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md)\* videoOutput | Pointer to the **VideoOutput** instance to add. |
 
 **Returns**:
 
@@ -736,8 +739,8 @@ Removes a VideoOutput instance from a session.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
-| [Camera_VideoOutput](capi-oh-camera-camera-videooutput.md)\* videoOutput | Pointer to the VideoOutput instance to remove. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md)\* videoOutput | Pointer to the VideoOutput instance to remove. |
 
 **Returns**:
 
@@ -765,7 +768,7 @@ Adds a MetadataOutput instance to a session.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_MetadataOutput](capi-oh-camera-camera-metadataoutput.md)\* metadataOutput | Pointer to the MetadataOutput instance to add. |
 
 **Returns**:
@@ -794,7 +797,7 @@ Removes a MetadataOutput instance from a session.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_MetadataOutput](capi-oh-camera-camera-metadataoutput.md)\* metadataOutput | Pointer to the MetadataOutput instance to remove. |
 
 **Returns**:
@@ -823,7 +826,7 @@ Starts a capture session.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance to start. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance to start. |
 
 **Returns**:
 
@@ -851,7 +854,7 @@ Stops a capture session.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance to stop. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance to stop. |
 
 **Returns**:
 
@@ -879,7 +882,7 @@ Releases a CaptureSession instance.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance to release. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance to release. |
 
 **Returns**:
 
@@ -907,7 +910,7 @@ Checks whether the device has flash.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | bool\* hasFlash | Pointer to the check result for whether the device has flash. **true** if the device has flash, **<br>false** otherwise. |
 
 **Returns**:
@@ -936,7 +939,7 @@ Checks whether a flash mode is supported.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_FlashMode](capi-camera-h.md#camera_flashmode) flashMode | Flash mode to check. |
 | bool\* isSupported | Pointer to the check result for the support of the flash mode. **true** if supported, **false**<br>otherwise. |
 
@@ -966,7 +969,7 @@ Obtains the flash mode in use.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_FlashMode](capi-camera-h.md#camera_flashmode)\* flashMode | Pointer to the flash mode. |
 
 **Returns**:
@@ -995,7 +998,7 @@ Sets a flash mode for the device.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_FlashMode](capi-camera-h.md#camera_flashmode) flashMode | Flash mode to set. |
 
 **Returns**:
@@ -1024,7 +1027,7 @@ Capture session flash state change callback.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) which deliver the callback. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) which deliver the callback. |
 | [OH_Camera_FlashState](capi-camera-h.md#oh_camera_flashstate) flashState | The [OH_Camera_FlashState](capi-camera-h.md#oh_camera_flashstate) which delivered by the callback. |
 
 ### OH_CaptureSession_RegisterFlashStateChangeCallback()
@@ -1047,7 +1050,7 @@ Register flash state change event callback.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | [OH_CaptureSession_OnFlashStateChange](capi-capture-session-h.md#oh_capturesession_onflashstatechange) flashStateChange | The [OH_CaptureSession_OnFlashStateChange](capi-capture-session-h.md#oh_capturesession_onflashstatechange) to be registered. |
 
 **Returns**:
@@ -1076,7 +1079,7 @@ Unregister flash state change callback.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | [OH_CaptureSession_OnFlashStateChange](capi-capture-session-h.md#oh_capturesession_onflashstatechange) flashStateChange | The [OH_CaptureSession_OnFlashStateChange](capi-capture-session-h.md#oh_capturesession_onflashstatechange) to be unregistered. |
 
 **Returns**:
@@ -1128,7 +1131,7 @@ Registers a callback for exposure state changes.<br> After this callback is regi
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | void\* context | Indicates the pointer to the user-defined context. |
 | [OH_CaptureSession_OnExposureStateChange](capi-capture-session-h.md#oh_capturesession_onexposurestatechange) callback | [OH_CaptureSession_OnExposureStateChange](capi-capture-session-h.md#oh_capturesession_onexposurestatechange) Indicates the callback to register. |
 
@@ -1158,7 +1161,7 @@ Unregisters the callback for exposure state changes.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | void\* context | Indicates the pointer to the user-defined context specified when the callback was registered. |
 | [OH_CaptureSession_OnExposureStateChange](capi-capture-session-h.md#oh_capturesession_onexposurestatechange) callback | [OH_CaptureSession_OnExposureStateChange](capi-capture-session-h.md#oh_capturesession_onexposurestatechange) Indicates the callback to unregister. |
 
@@ -1191,8 +1194,8 @@ Defines a callback function that is invoked when the camera device switch reques
 | Parameter | Description |
 | -- | -- |
 | void \*userContext | [out] Output parameter indicating the pointer to the user-defined context. |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) \*userSession | [out] Output parameter indicating the pointer to the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
-| [Camera_Device](capi-oh-camera-camera-device.md) \*userDevice | [out] Output parameter indicating the pointer to the [Camera_Device](capi-oh-camera-camera-device.md) instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md) \*userSession | [out] Output parameter indicating the pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
+| [Camera_Device](capi-camera-camera-device.md) \*userDevice | [out] Output parameter indicating the pointer to the [Camera_Device](capi-camera-camera-device.md) instance. |
 
 ### OH_CaptureSession_RegisterCameraDeviceSwitchRequestCallback()
 
@@ -1214,7 +1217,7 @@ Registers a callback for camera device switch request.<br> After this callback i
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) \*session | [in] the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md) \*session | [in] the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | void \*context | [in] Indicates the pointer to the user-defined context. |
 | [OH_CaptureSession_OnCameraDeviceSwitchRequest](capi-capture-session-h.md#oh_capturesession_oncameradeviceswitchrequest) callback | [in] [OH_CaptureSession_OnCameraDeviceSwitchRequest](capi-capture-session-h.md#oh_capturesession_oncameradeviceswitchrequest) Indicates the callback to register. |
 
@@ -1249,7 +1252,7 @@ Unregisters the callback for camera device switch request.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) \*session | [in] the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md) \*session | [in] the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | void \*context | [in] Indicates the pointer to the user-defined context specified when the callback was registered. |
 | [OH_CaptureSession_OnCameraDeviceSwitchRequest](capi-capture-session-h.md#oh_capturesession_oncameradeviceswitchrequest) callback | [in] [OH_CaptureSession_OnCameraDeviceSwitchRequest](capi-capture-session-h.md#oh_capturesession_oncameradeviceswitchrequest) Indicates the callback to unregister. |
 
@@ -1284,7 +1287,7 @@ Checks whether an exposure mode is supported.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_ExposureMode](capi-camera-h.md#camera_exposuremode) exposureMode | Exposure mode to check. |
 | bool\* isSupported | Pointer to the check result for the support of the exposure mode. **true** if supported, **false**<br>otherwise. |
 
@@ -1314,7 +1317,7 @@ Obtains the exposure mode in use. This API directly returns an invalid value if 
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_ExposureMode](capi-camera-h.md#camera_exposuremode)\* exposureMode | Pointer to the exposure mode. |
 
 **Returns**:
@@ -1343,7 +1346,7 @@ Checks whether the specified white balance mode is supported.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_WhiteBalanceMode](capi-camera-h.md#camera_whitebalancemode) whiteBalanceMode | White balance mode. |
 | bool\* isSupported | Pointer to the check result for the support of the specified white balance mode. **true** if supported, **false** otherwise. |
 
@@ -1373,7 +1376,7 @@ Obtains the white balance mode in use.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_WhiteBalanceMode](capi-camera-h.md#camera_whitebalancemode)\* whiteBalanceMode | Pointer to the white balance mode. |
 
 **Returns**:
@@ -1402,7 +1405,7 @@ Sets a white balance mode.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_WhiteBalanceMode](capi-camera-h.md#camera_whitebalancemode) whiteBalanceMode | White balance mode. |
 
 **Returns**:
@@ -1431,7 +1434,7 @@ Obtains the supported white balance color temperature range.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | int32_t \*minColorTemperature | Pointer to the minimum supported color temperature, in Kelvin. |
 | int32_t \*maxColorTemperature | Pointer to the maximum supported color temperature, in Kelvin. |
 
@@ -1461,7 +1464,7 @@ Obtains the white balance color temperature.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | int32_t \*colorTemperature | Pointer to the white balance color temperature, in Kelvin. |
 
 **Returns**:
@@ -1490,7 +1493,7 @@ Sets the white balance color temperature. Before setting this parameter, you are
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | int32_t colorTemperature | White balance color temperature, in Kelvin. |
 
 **Returns**:
@@ -1519,7 +1522,7 @@ Obtains the supported white balance color tint range.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to a [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to a [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | int32_t \*minColorTint | Pointer to the minimum color tint. |
 | int32_t \*maxColorTint | Pointer to the maximum color tint. |
 
@@ -1549,7 +1552,7 @@ Obtains the white balance color tint.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to a [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to a [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | int32_t \*colorTint | Pointer to the color tint. |
 
 **Returns**:
@@ -1578,7 +1581,7 @@ Sets the white balance color tint.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to a [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to a [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | int32_t colorTint | Color tint. |
 
 **Returns**:
@@ -1607,7 +1610,7 @@ Sets an exposure mode for the device.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_ExposureMode](capi-camera-h.md#camera_exposuremode) exposureMode | Exposure mode to set. |
 
 **Returns**:
@@ -1636,8 +1639,8 @@ Obtains the metering point in use.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
-| [Camera_Point](capi-oh-camera-camera-point.md)\* point | Pointer to the metering point. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_Point](capi-camera-camera-point.md)\* point | Pointer to the metering point. |
 
 **Returns**:
 
@@ -1665,8 +1668,8 @@ Sets the metering point, which is the center point of the metering rectangle.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
-| [Camera_Point](capi-oh-camera-camera-point.md) point | Metering point to set. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_Point](capi-camera-camera-point.md) point | Metering point to set. |
 
 **Returns**:
 
@@ -1694,7 +1697,7 @@ Check whether a specified exposure metering mode is supported.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | [OH_Camera_ExposureMeteringMode](capi-camera-h.md#oh_camera_exposuremeteringmode) exposureMeteringMode | The [OH_Camera_ExposureMeteringMode](capi-camera-h.md#oh_camera_exposuremeteringmode) to be checked. |
 | bool\* isSupported | Pointer to the result of whether exposure mode supported. |
 
@@ -1724,7 +1727,7 @@ Get current exposure metering mode.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | [OH_Camera_ExposureMeteringMode](capi-camera-h.md#oh_camera_exposuremeteringmode)\* exposureMeteringMode | Pointer to the [OH_Camera_ExposureMeteringMode](capi-camera-h.md#oh_camera_exposuremeteringmode) instance. |
 
 **Returns**:
@@ -1753,7 +1756,7 @@ Set exposure metering mode.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | [OH_Camera_ExposureMeteringMode](capi-camera-h.md#oh_camera_exposuremeteringmode) exposureMeteringMode | The target [OH_Camera_ExposureMeteringMode](capi-camera-h.md#oh_camera_exposuremeteringmode) to set. |
 
 **Returns**:
@@ -1782,7 +1785,7 @@ Query the iso range.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | int32_t \*minIsoValue | the minimum of iso value. |
 | int32_t \*maxIsoValue | the Maximum of iso value. |
 
@@ -1812,7 +1815,7 @@ Get current iso sensitivity value, as defined in ISO 12232:2006.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | int32_t\* isoValue | Pointer to the current iso sensitivity value. |
 
 **Returns**:
@@ -1841,7 +1844,7 @@ Sets ISO sensitivity value, within the range of getSupportedIsoRange. This contr
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | int32_t isoValue | Indicates target iso value to set. |
 
 **Returns**:
@@ -1870,7 +1873,7 @@ Defines the callback used to listen for ISO changes in a camera session.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the **Camera_CaptureSession** instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the **Camera_CaptureSession** instance. |
 | int32_t isoValue | ISO value obtained in the callback. |
 
 ### OH_CaptureSession_RegisterIsoChangeCallback()
@@ -1893,7 +1896,7 @@ Registers a callback to listen for ISO changes.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance. |
 | [OH_CaptureSession_OnIsoChange](capi-capture-session-h.md#oh_capturesession_onisochange) isoChange | Callback of the **OH_CaptureSession_OnIsoChange** type, which is used to listen for ISO changes. |
 
 **Returns**:
@@ -1922,7 +1925,7 @@ Unregisters the callback used to listen for ISO changes.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance. |
 | [OH_CaptureSession_OnIsoChange](capi-capture-session-h.md#oh_capturesession_onisochange) isoChange | Callback of the **OH_CaptureSession_OnIsoChange** type, which is used to listen for ISO changes. |
 
 **Returns**:
@@ -1951,8 +1954,8 @@ Gets the supported physical apertures list. Release the physical apertures memor
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance |
-| [OH_Camera_PhysicalAperture](capi-oh-camera-oh-camera-physicalaperture.md)\*\* apertures | pointer to an array for storing physical aperture values |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance |
+| [OH_Camera_PhysicalAperture](capi-camera-oh-camera-physicalaperture.md)\*\* apertures | pointer to an array for storing physical aperture values |
 | uint32_t\* size | the size of physical apertures. |
 
 **Returns**:
@@ -1981,7 +1984,7 @@ Gets the current physical aperture value
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance |
 | double\* aperture | returned current aperture value |
 
 **Returns**:
@@ -2010,8 +2013,8 @@ Delete the physical apertures.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
-| [OH_Camera_PhysicalAperture](capi-oh-camera-oh-camera-physicalaperture.md)\* apertures | pointer to an array for storing physical aperture values |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
+| [OH_Camera_PhysicalAperture](capi-camera-oh-camera-physicalaperture.md)\* apertures | pointer to an array for storing physical aperture values |
 | uint32_t size | the array size of the physical apertures. |
 
 **Returns**:
@@ -2040,7 +2043,7 @@ Set physical aperture value.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance |
 | double aperture | the aperture value to set |
 
 **Returns**:
@@ -2069,7 +2072,7 @@ Obtains the exposure compensation values of the device.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | float\* minExposureBias | Pointer to the minimum exposure compensation value. |
 | float\* maxExposureBias | Pointer to the maximum exposure compensation value. |
 | float\* step | Pointer to the exposure compensation step. |
@@ -2100,7 +2103,7 @@ Sets an exposure compensation value for the device.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | float exposureBias | Exposure compensation value to set. |
 
 **Returns**:
@@ -2129,7 +2132,7 @@ Obtains the exposure compensation value in use.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | float\* exposureBias | Pointer to the exposure compensation value. |
 
 **Returns**:
@@ -2158,7 +2161,7 @@ Get the supported range of exposure durations. Units: Microseconds.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | int32_t\* minExposureDuration | Pointer to the minimum of exposure duration. |
 | int32_t\* maxExposureDuration | Pointer to the maximum of exposure duration. |
 
@@ -2188,7 +2191,7 @@ Set exposure duration. Units: Microseconds.This control is only effective if Exp
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | int32_t exposureDuration | the target exposure duration to set. |
 
 **Returns**:
@@ -2217,7 +2220,7 @@ Get current exposure duration. Units: Microseconds.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | int32_t\* exposureDuration | Pointer to the current exposure duration. |
 
 **Returns**:
@@ -2246,7 +2249,7 @@ Capture session exposure duration change callback.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) which deliver the callback. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) which deliver the callback. |
 | int32_t exposureDuration | The exposure duration which delivered by the callback. |
 
 ### OH_CaptureSession_RegisterExposureInfoChangeCallback()
@@ -2269,7 +2272,7 @@ Register exposure info change event callback. After exposure parameters are chan
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | [OH_CaptureSession_OnExposureDurationChange](capi-capture-session-h.md#oh_capturesession_onexposuredurationchange) exposureDurationChange | The [OH_CaptureSession_OnExposureDurationChange](capi-capture-session-h.md#oh_capturesession_onexposuredurationchange) to be registered. |
 
 **Returns**:
@@ -2298,7 +2301,7 @@ Unregister exposure info change callback.Invoke this method after finishing came
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | [OH_CaptureSession_OnExposureDurationChange](capi-capture-session-h.md#oh_capturesession_onexposuredurationchange) exposureDurationChange | The [OH_CaptureSession_OnExposureDurationChange](capi-capture-session-h.md#oh_capturesession_onexposuredurationchange) to be unregistered. |
 
 **Returns**:
@@ -2327,7 +2330,7 @@ Checks whether a focus mode is supported.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_FocusMode](capi-camera-h.md#camera_focusmode) focusMode | Focus mode to check. |
 | bool\* isSupported | Pointer to the check result for the support of the focus mode. **true** if supported, **false**<br>otherwise. |
 
@@ -2357,7 +2360,7 @@ Obtains the focus mode in use.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_FocusMode](capi-camera-h.md#camera_focusmode)\* focusMode | Pointer to the focus mode. |
 
 **Returns**:
@@ -2386,7 +2389,7 @@ Sets a focus mode for the device.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_FocusMode](capi-camera-h.md#camera_focusmode) focusMode | Focus mode to set. |
 
 **Returns**:
@@ -2415,8 +2418,8 @@ Obtains the focal point in use.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
-| [Camera_Point](capi-oh-camera-camera-point.md)\* focusPoint | Pointer to the focal point. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_Point](capi-camera-camera-point.md)\* focusPoint | Pointer to the focal point. |
 
 **Returns**:
 
@@ -2444,8 +2447,8 @@ Sets a focal point for the device.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
-| [Camera_Point](capi-oh-camera-camera-point.md) focusPoint | Focal point to set. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_Point](capi-camera-camera-point.md) focusPoint | Focal point to set. |
 
 **Returns**:
 
@@ -2473,7 +2476,7 @@ Obtains the supported zoom ratio range.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | float\* minZoom | Pointer to the minimum zoom ratio. |
 | float\* maxZoom | Pointer to the maximum zoom ratio. |
 
@@ -2503,7 +2506,7 @@ Obtains the zoom ratio in use.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | float\* zoom | Pointer to the zoom ratio. |
 
 **Returns**:
@@ -2532,7 +2535,7 @@ Sets a zoom ratio for the device.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | float zoom | Target zoom ratio. It takes some time for the zoom ratio to take effect at the bottom layer. To obtain the correct zoom ratio, you need to wait for one to two frames. |
 
 **Returns**:
@@ -2561,7 +2564,7 @@ Checks whether a video stabilization mode is supported.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_VideoStabilizationMode](capi-camera-h.md#camera_videostabilizationmode) mode | Video stabilization mode to check. |
 | bool\* isSupported | Pointer to the check result for the support of the video stabilization mode. **true** if supported, **false** otherwise. |
 
@@ -2591,7 +2594,7 @@ Obtains the video stabilization mode in use.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_VideoStabilizationMode](capi-camera-h.md#camera_videostabilizationmode)\* mode | Pointer to the video stabilization mode. |
 
 **Returns**:
@@ -2620,7 +2623,7 @@ Sets a video stabilization mode for the device.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_VideoStabilizationMode](capi-camera-h.md#camera_videostabilizationmode) mode | Video stabilization mode to set. |
 
 **Returns**:
@@ -2649,7 +2652,7 @@ Checks whether a Camera_Input instance can be added to a session.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_Input](capi-oh-camera-camera-input.md)\* cameraInput | Pointer to the Camera_Input instance to check. |
 | bool\* isSuccessful | Pointer to the check result for whether the Camera_Input instance can be added to the session. **<br>true** if it can be added to the session, **false** otherwise. |
 
@@ -2679,7 +2682,7 @@ Checks whether a PreviewOutput instance can be added to a session.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* cameraOutput | Pointer to the PreviewOutput instance to check. |
 | bool\* isSuccessful | Pointer to the check result for whether the PreviewOutput instance can be added to the session. *<br>*true** if it can be added to the session, **false** otherwise. |
 
@@ -2709,7 +2712,7 @@ Checks whether a PhotoOutput instance can be added to a session.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* cameraOutput | Pointer to the PhotoOutput instance to check. |
 | bool\* isSuccessful | Pointer to the check result for whether the PhotoOutput instance can be added to the session. **<br>true** if it can be added to the session, **false** otherwise. |
 
@@ -2739,8 +2742,8 @@ Checks whether a **VideoOutput** instance can be added to a session.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
-| [Camera_VideoOutput](capi-oh-camera-camera-videooutput.md)\* cameraOutput | Pointer to the **VideoOutput** instance to check. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md)\* cameraOutput | Pointer to the **VideoOutput** instance to check. |
 | bool\* isSuccessful | Pointer to the check result for whether the VideoOutput instance can be added to the session. **<br>true** if it can be added to the session, **false** otherwise. |
 
 **Returns**:
@@ -2769,7 +2772,7 @@ Checks whether a preconfigured resolution type is supported.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_PreconfigType](capi-camera-h.md#camera_preconfigtype) preconfigType | Target preconfigured resolution type. |
 | bool\* canPreconfig | Pointer to the check result for the support of the preconfigured resolution type. **true** if supported, **false** otherwise. |
 
@@ -2799,7 +2802,7 @@ Checks whether a preconfigured resolution type with an aspect ratio is supported
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_PreconfigType](capi-camera-h.md#camera_preconfigtype) preconfigType | Target preconfigured resolution type. |
 | [Camera_PreconfigRatio](capi-camera-h.md#camera_preconfigratio) preconfigRatio | Target preconfigured aspect ratio. |
 | bool\* canPreconfig | Pointer to the check result for the support of the preconfigured resolution type. **true** if supported, **false** otherwise. |
@@ -2830,7 +2833,7 @@ Sets a preconfigured resolution type.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_PreconfigType](capi-camera-h.md#camera_preconfigtype) preconfigType | Target preconfigured resolution type. |
 
 **Returns**:
@@ -2859,7 +2862,7 @@ Sets a preconfigured resolution type with an aspect ratio.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_PreconfigType](capi-camera-h.md#camera_preconfigtype) preconfigType | Target preconfigured resolution type. |
 | [Camera_PreconfigRatio](capi-camera-h.md#camera_preconfigratio) preconfigRatio | Target preconfigured aspect ratio. |
 
@@ -2889,7 +2892,7 @@ Obtains the exposure value.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | float\* exposureValue | Pointer to the exposure value. |
 
 **Returns**:
@@ -2918,7 +2921,7 @@ Obtains the current focal length.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | float\* focalLength | Pointer to the focal length. |
 
 **Returns**:
@@ -2947,7 +2950,7 @@ Check whether focus distance is supported.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | bool\* isSupported | Pointer to the result of whether focus distance is supported. |
 
 **Returns**:
@@ -2976,7 +2979,7 @@ Get current focus distance, ranging from 0.0 to 1.0, with 0.0 being shortest dis
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | float\* focusDistance | Pointer to the current focus distance. |
 
 **Returns**:
@@ -3005,7 +3008,7 @@ Sets focus distance. Possible distance values range from 0.0 to 1.0, with 0.0 be
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | float focusDistance | The focus distance to be set. |
 
 **Returns**:
@@ -3034,7 +3037,7 @@ Sets smooth zoom.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | float targetZoom | Target zoom ratio. |
 | [Camera_SmoothZoomMode](capi-camera-h.md#camera_smoothzoommode) smoothZoomMode | Smooth zoom mode. |
 
@@ -3064,7 +3067,7 @@ Obtains the supported color spaces.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | OH_NativeBuffer_ColorSpace\*\* colorSpace | Double pointer to the list of supported color spaces, which are defined in the OH_NativeBuffer_ColorSpace struct, if the function is successfully called. |
 | uint32_t\* size | Pointer to the size of the list of supported color spaces. |
 
@@ -3094,7 +3097,7 @@ Deletes color spaces.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | OH_NativeBuffer_ColorSpace\* colorSpace | Pointer to the list of color spaces, which are defined in the OH_NativeBuffer_ColorSpace struct. |
 
 **Returns**:
@@ -3123,7 +3126,7 @@ Obtains the active color space.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | OH_NativeBuffer_ColorSpace\* colorSpace | Pointer to the OH_NativeBuffer_ColorSpace instance. |
 
 **Returns**:
@@ -3152,7 +3155,7 @@ Sets the active color space.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | OH_NativeBuffer_ColorSpace colorSpace | Target OH_NativeBuffer_ColorSpace instance. |
 
 **Returns**:
@@ -3181,7 +3184,7 @@ Register device switch event callback.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | [OH_CaptureSession_OnAutoDeviceSwitchStatusChange](capi-capture-session-h.md#oh_capturesession_onautodeviceswitchstatuschange) autoDeviceSwitchStatusChange | the [OH_CaptureSession_OnAutoDeviceSwitchStatusChange](capi-capture-session-h.md#oh_capturesession_onautodeviceswitchstatuschange) to be registered. |
 
 **Returns**:
@@ -3210,7 +3213,7 @@ Unregister device switch event callback.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | [OH_CaptureSession_OnAutoDeviceSwitchStatusChange](capi-capture-session-h.md#oh_capturesession_onautodeviceswitchstatuschange) autoDeviceSwitchStatusChange | the [OH_CaptureSession_OnAutoDeviceSwitchStatusChange](capi-capture-session-h.md#oh_capturesession_onautodeviceswitchstatuschange) to be unregistered. |
 
 **Returns**:
@@ -3239,7 +3242,7 @@ Check whether auto device switch is supported.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | bool\* isSupported | the result of whether auto device switch supported. |
 
 **Returns**:
@@ -3268,7 +3271,7 @@ Enable auto switch or not for the camera device.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | bool enabled | the flag of enable auto switch or not. |
 
 **Returns**:
@@ -3297,7 +3300,7 @@ Set quality prioritization.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | [Camera_QualityPrioritization](capi-camera-h.md#camera_qualityprioritization) qualityPrioritization | the target [Camera_QualityPrioritization](capi-camera-h.md#camera_qualityprioritization) to set. |
 
 **Returns**:
@@ -3326,7 +3329,7 @@ Checks whether macro photography is supported.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | bool\* isSupported | Pointer to the check result for the support of macro photography. **true** if supported, **false**<br>otherwise. |
 
 **Returns**:
@@ -3355,7 +3358,7 @@ Enables or disables macro photography for the camera device.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | bool enabled | Whether to enable or disable macro capability. **true** to enable, **false** otherwise. |
 
 **Returns**:
@@ -3384,7 +3387,7 @@ Defines the callback used to listen for macro status changes of a camera session
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance. |
 | bool isMacroDetected | Whether the camera is in macro mode. **true** if the camera is in macro mode, **false**<br>otherwise. |
 
 ### OH_CaptureSession_RegisterMacroStatusChangeCallback()
@@ -3407,7 +3410,7 @@ Registers a callback to listen for macro status changes of a camera session.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance. |
 | [OH_CaptureSession_OnMacroStatusChange](capi-capture-session-h.md#oh_capturesession_onmacrostatuschange) macroStatusChange | Callback used to return the macro status change. |
 
 **Returns**:
@@ -3436,7 +3439,7 @@ Unregisters the callback used to listen for macro status changes of a camera ses
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance. |
 | [OH_CaptureSession_OnMacroStatusChange](capi-capture-session-h.md#oh_capturesession_onmacrostatuschange) macroStatusChange | Callback used to return the macro status change. |
 
 **Returns**:
@@ -3465,7 +3468,7 @@ Registers a callback to listen for capture system pressure level changes.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
 | [OH_CaptureSession_OnSystemPressureLevelChange](capi-capture-session-h.md#oh_capturesession_onsystempressurelevelchange) systemPressureLevelChange | Target callback, which is OH_CaptureSession_OnSystemPressureLevelChange. |
 
 **Returns**:
@@ -3494,7 +3497,7 @@ Unregisters the callback used to listen for capture system pressure level change
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
 | [OH_CaptureSession_OnSystemPressureLevelChange](capi-capture-session-h.md#oh_capturesession_onsystempressurelevelchange) systemPressureLevelChange | Target callback, which is OH_CaptureSession_OnSystemPressureLevelChange. |
 
 **Returns**:
@@ -3523,7 +3526,7 @@ Checks whether the camera controller is supported.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | bool\* isSupported | Pointer to the check result for the support of the camera controller. **true** if supported, **<br>false** otherwise. |
 
 **Returns**:
@@ -3552,7 +3555,7 @@ Obtains the effect types supported by the camera controller.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_ControlCenterEffectType](capi-camera-h.md#camera_controlcentereffecttype)\*\* types | Double pointer to the list of supported effect types, which are defined in the Camera_ControlCenterEffectType struct, if the function is successfully called. |
 | uint32_t\* size | Pointer to the size of the list of supported effect types. |
 
@@ -3582,7 +3585,7 @@ Deletes the effect types supported by the camera controller.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | [Camera_ControlCenterEffectType](capi-camera-h.md#camera_controlcentereffecttype)\* types | Pointer to the list of effect types, which are defined in the Camera_ControlCenterEffectType struct. |
 | uint32_t size | Size of the list of supported effect types. |
 
@@ -3612,7 +3615,7 @@ Enables or disables the camera controller.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the target Camera_CaptureSession instance. |
 | bool enabled | Whether to enable the camera controller. **true** to enable, **false** otherwise. |
 
 **Returns**:
@@ -3641,8 +3644,8 @@ Defines the callback used to listen for effect status changes of a camera contro
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
-| [Camera_ControlCenterStatusInfo](capi-oh-camera-camera-controlcenterstatusinfo.md)\* controlCenterStatusInfo | Pointer to the effect status information passed by the callback. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
+| [Camera_ControlCenterStatusInfo](capi-camera-camera-controlcenterstatusinfo.md)\* controlCenterStatusInfo | Pointer to the effect status information passed by the callback. |
 
 ### OH_CaptureSession_RegisterControlCenterEffectStatusChangeCallback()
 
@@ -3664,7 +3667,7 @@ Registers a callback to listen for effect status changes of a camera controller.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
 | [OH_CaptureSession_OnControlCenterEffectStatusChange](capi-capture-session-h.md#oh_capturesession_oncontrolcentereffectstatuschange) controlCenterEffectStatusChange | Target callback, which is OH_CaptureSession_OnControlCenterEffectStatusChange. |
 
 **Returns**:
@@ -3693,7 +3696,7 @@ Unregisters the callback used to listen for effect status changes of a camera co
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the Camera_CaptureSession instance that transfers the callback. |
 | [OH_CaptureSession_OnControlCenterEffectStatusChange](capi-capture-session-h.md#oh_capturesession_oncontrolcentereffectstatuschange) controlCenterEffectStatusChange | Target callback, which is OH_CaptureSession_OnControlCenterEffectStatusChange. |
 
 **Returns**:
@@ -3722,7 +3725,7 @@ Query the raw zoom range.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | float\* minZoom | the minimum of zoom value. |
 | float\* maxZoom | the Maximum of zoom value. |
 
@@ -3752,7 +3755,7 @@ Checks if the specified OIS mode is supported.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to a session. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to a session. |
 | [OH_Camera_OISMode](capi-camera-h.md#oh_camera_oismode) oisMode | The OIS mode [OH_Camera_OISMode](capi-camera-h.md#oh_camera_oismode) to check. |
 | bool\* isSupported | Output parameter indicating support status. |
 
@@ -3782,7 +3785,7 @@ Gets the supported bias range for the specified OIS axis.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to a session. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to a session. |
 | [OH_Camera_OISAxes](capi-camera-h.md#oh_camera_oisaxes) oisAxis | The OIS axis [OH_Camera_OISAxes](capi-camera-h.md#oh_camera_oisaxes) |
 | float\* minBias | Output parameter for minimum bias value. |
 | float\* maxBias | Output parameter for maximum bias value. |
@@ -3814,7 +3817,7 @@ Gets the current OIS mode.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to a session. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to a session. |
 | [OH_Camera_OISMode](capi-camera-h.md#oh_camera_oismode)\* oisMode | Output parameter for current OIS mode [OH_Camera_OISMode](capi-camera-h.md#oh_camera_oismode). |
 
 **Returns**:
@@ -3843,7 +3846,7 @@ Gets the current custom bias values for all OIS axes.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to a session. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to a session. |
 | float\* pitchBias | Output parameter for pitch axis bias value. |
 | float\* yawBias | Output parameter for yaw axis bias value. |
 
@@ -3873,7 +3876,7 @@ Sets the OIS mode.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to a session. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to a session. |
 | [OH_Camera_OISMode](capi-camera-h.md#oh_camera_oismode) oisMode | The OIS mode [OH_Camera_OISMode](capi-camera-h.md#oh_camera_oismode) to set. |
 
 **Returns**:
@@ -3902,7 +3905,7 @@ Sets custom OIS bias values for all axes.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to a session. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to a session. |
 | float pitchBias | Bias value for pitch axis. |
 | float yawBias | Bias value for yaw axis. |
 
@@ -3932,9 +3935,9 @@ Gets the zoom point infos. Release the zoom point infos memory by calling [OH_Ca
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 | uint32_t\* size | Pointer to the size of queried zoom point info. |
-| [OH_Camera_ZoomPointInfo](capi-oh-camera-oh-camera-zoompointinfo.md)\*\* zoomPointInfo | Double pointer to the queried zoom point info. |
+| [OH_Camera_ZoomPointInfo](capi-camera-oh-camera-zoompointinfo.md)\*\* zoomPointInfo | Double pointer to the queried zoom point info. |
 
 **Returns**:
 
@@ -3962,8 +3965,8 @@ Delete the zoom point infos.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
-| [OH_Camera_ZoomPointInfo](capi-oh-camera-oh-camera-zoompointinfo.md)\* zoomPointInfo | the target Camera_ZoomPointInfo list to be deleted if the method call succeeds. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
+| [OH_Camera_ZoomPointInfo](capi-camera-oh-camera-zoompointinfo.md)\* zoomPointInfo | the target Camera_ZoomPointInfo list to be deleted if the method call succeeds. |
 
 **Returns**:
 
@@ -3991,7 +3994,7 @@ Checks whether the lock focus tracking is supported.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 
 **Returns**:
 
@@ -4019,8 +4022,8 @@ Lock focus tracking, can be unlocked by [OH_CaptureSession_UnlockFocusTracking](
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
-| [Camera_Point](capi-oh-camera-camera-point.md) focusPoint | Pointer to the lock focus tracking point. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
+| [Camera_Point](capi-camera-camera-point.md) focusPoint | Pointer to the lock focus tracking point. |
 
 **Returns**:
 
@@ -4048,12 +4051,41 @@ Unlock focus tracking.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
 | [Camera_ErrorCode](capi-camera-h.md#camera_errorcode) | <ul> <li>[CAMERA_OK](capi-camera-h.md#camera_errorcode) The operation is successful.</li> <li>[CAMERA_INVALID_ARGUMENT](capi-camera-h.md#camera_errorcode) A parameter is missing or the parameter type is incorrect.</li> <li>[CAMERA_SESSION_NOT_CONFIG](capi-camera-h.md#camera_errorcode) The capture session is not configured.</li> <li>[CAMERA_SERVICE_FATAL_ERROR](capi-camera-h.md#camera_errorcode) The camera service is abnormal.</li> </ul> |
+
+### OH_Camera_CaptureSession_GetSceneDetection()
+
+```c
+Camera_ErrorCode OH_Camera_CaptureSession_GetSceneDetection(const Camera_CaptureSession *session, OH_Camera_SceneDetection **sceneDetection)
+```
+
+**Description**
+
+Obtains the SceneDetection object. This object is held by CaptureSession and does not need to be released by the caller.
+
+<!--Device-Camera_ErrorCode OH_Camera_CaptureSession_GetSceneDetection(const Camera_CaptureSession *session, OH_Camera_SceneDetection **sceneDetection)--><!--Device-Camera_ErrorCode OH_Camera_CaptureSession_GetSceneDetection(const Camera_CaptureSession *session, OH_Camera_SceneDetection **sceneDetection)-End-->
+
+**System capability**: SystemCapability.Multimedia.Camera.Core
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [const Camera_CaptureSession](capi-camera-camera-capturesession.md) \*session | [in] Pointer to the [Camera_CaptureSession](capi-camera-camera-capturesession.md) instance. |
+| [OH_Camera_SceneDetection](capi-camera-oh-camera-scenedetection.md) \*\*sceneDetection | [out] Second-level pointer to the [OH_Camera_SceneDetection](capi-camera-oh-camera-scenedetection.md) instance. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| [Camera_ErrorCode](capi-camera-h.md#camera_errorcode) | <ul> <li>[CAMERA_OK](capi-camera-h.md#camera_errorcode): Operation succeeded. </li> <li>[CAMERA_INVALID_ARGUMENT](capi-camera-h.md#camera_errorcode): The parameter is missing or the parameter type is incorrect. </li> <li>[CAMERA_ERROR_CAPABILITY_NOT_SUPPORTED](capi-camera-h.md#camera_errorcode): The feature is not supported. </li> </ul> |
 
 

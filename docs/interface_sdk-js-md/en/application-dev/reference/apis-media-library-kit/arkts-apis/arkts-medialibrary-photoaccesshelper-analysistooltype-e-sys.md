@@ -212,6 +212,24 @@ Negative filter tool type.
 
 **System API:** This is a system API.
 
+## PET_ORIENTATION_TOOL_TYPE
+
+```TypeScript
+PET_ORIENTATION_TOOL_TYPE = 15
+```
+
+Pet face orientation detection type. used to detect an orientation of a pet's face in an asset, and a detection result may be used to obtain a picture asset in which the pet's face faces are facing.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AnalysisToolType-PET_ORIENTATION_TOOL_TYPE = 15--><!--Device-AnalysisToolType-PET_ORIENTATION_TOOL_TYPE = 15-End-->
+
+**System capability:** SystemCapability.FileManagement.PhotoAccessHelper.Core
+
+**System API:** This is a system API.
+
 ## PORTRAIT_ALBUM_TOOL_TYPE
 
 ```TypeScript

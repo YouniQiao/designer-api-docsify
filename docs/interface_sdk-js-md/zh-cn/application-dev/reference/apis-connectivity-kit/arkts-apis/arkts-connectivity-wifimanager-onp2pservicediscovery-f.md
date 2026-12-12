@@ -28,7 +28,7 @@ function onP2pServiceDiscovery(callback: Callback<P2pServiceDiscoveryInfo>): voi
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[P2pServiceDiscoveryInfo](arkts-connectivity-wifimanager-p2pservicediscoveryinfo-t.md)&gt; | 是 | 收到对端设备的服务发现响应时触发的回调函数。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[P2pServiceDiscoveryInfo](arkts-connectivity-wifimanager-p2pservicediscoveryinfo-t.md)&gt; | 是 | 收到对端设备的服务发现响应时触发的回调函数。如果应用申请了ohos.permission.GET_WIFI_PEERS_MAC权限，则回调中WifiP2pDevice的deviceAddress为真实设备地址，否则替换为00:00:00:00:00:00。 |
 
 **错误码：**
 

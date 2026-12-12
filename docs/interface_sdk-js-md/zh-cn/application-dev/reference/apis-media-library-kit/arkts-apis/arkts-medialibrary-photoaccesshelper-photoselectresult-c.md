@@ -62,7 +62,7 @@ movingPhotoBadgeStates: Array<MovingPhotoBadgeStateType>
 
 返回图库选择的媒体文件动态照片状态数组。
 
-当isMovingPhotoBadgeShown为true时，movingPhotoBadgeStates携带动态照片状态，反之为空。
+当isMovingPhotoBadgeShown为true时，movingPhotoBadgeStates携带动态照片状态，反之为空。自API 26.1.0起，本数组与[assetUris](arkts-medialibrary-photoaccesshelper-galleryforminfo-i-sys.md#asseturis)一一对应。未开启isShareAlbumSupported时，与[photoUris](#photouris)也保持对应。
 
 **类型：** Array&lt;[MovingPhotoBadgeStateType](arkts-medialibrary-photoaccesshelper-movingphotobadgestatetype-e.md)&gt;
 
@@ -82,11 +82,13 @@ photoUris: Array<string>
 
 返回图库选择后的媒体文件的URI数组。
 
-此URI数组只能通过临时授权的方式调用[photoAccessHelper.getAssets](arkts-medialibrary-photoaccesshelper-photoaccesshelper-i.md#getassets-1)接口去使用，具体使用方式请参考[媒体文件URI的使用方式](../../../file-management/user-file-uri-intro.md#媒体文件uri的使用方式)。
+此URI数组只能通过临时授权的方式调用[photoAccessHelper.getAssets](arkts-medialibrary-photoaccesshelper-photoaccesshelper-i.md#getassets-1)接口去使用，具体使用方式请参考[媒体文件URI的使用方式](../../../file-management/user-file-uri-intro.md#媒体文件URI的使用方式)。
 
 **注意：**
 
-当资源为连拍照片类型时，则返回该连拍组的所有资源，判断是否为连拍图的方式请参考[通过URI判断连拍图资源](../../../media/medialibrary/medialibrary-faqs/medialibrary-asset-judgment-faq.md#通过uri判断连拍图资源)。
+当资源为连拍照片类型时，则返回该连拍组的所有资源，判断是否为连拍图的方式请参考[通过URI判断连拍图资源](../../../media/medialibrary/medialibrary-faqs/medialibrary-asset-judgment-faq.md#通过URI判断连拍图资源)。
+
+本字段仅包含类型为AssetType.DEFAULT资产的URI；若用户选择其他类型如AssetType.SHARE的资产，其URI将不会返回。请使用字段[assetUris](arkts-medialibrary-photoaccesshelper-galleryforminfo-i-sys.md#asseturis)获取全部所选资产的URI信息。
 
 **类型：** Array&lt;string&gt;
 

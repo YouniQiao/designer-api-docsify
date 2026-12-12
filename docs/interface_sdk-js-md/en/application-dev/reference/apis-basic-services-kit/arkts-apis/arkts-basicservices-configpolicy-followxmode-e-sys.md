@@ -78,6 +78,24 @@ Files are searched in **etc/carrier/${opkey}** at each configuration level based
 
 **System API:** This is a system API.
 
+## SIM_3
+
+```TypeScript
+SIM_3 = 13
+```
+
+Files are searched in **etc/carrier/${opkey}** at each configuration level based on the opkey of card 3.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used in both the stage model and FA model.
+
+<!--Device-FollowXMode-SIM_3 = 13--><!--Device-FollowXMode-SIM_3 = 13-End-->
+
+**System capability:** SystemCapability.Customization.ConfigPolicy
+
+**System API:** This is a system API.
+
 ## SIM_DEFAULT
 
 ```TypeScript

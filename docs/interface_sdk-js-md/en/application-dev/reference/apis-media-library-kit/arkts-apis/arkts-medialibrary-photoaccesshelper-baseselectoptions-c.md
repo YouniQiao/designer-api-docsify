@@ -355,7 +355,7 @@ Preferred compatibility mode.
 preselectedUris?: Array<string>
 ```
 
-URI of the preselected image.
+URI data of the pre-selected image. Only the URI of the asset type AssetType.DEFAULT is supported. You cannot preselect other types of assets. Use preselectedAssetUris to preselect assets.
 
 **Type:** Array&lt;string&gt;
 
@@ -420,6 +420,26 @@ Single selection mode. The default value is **SingleSelectionMode.BROWSER_MODE**
 **Atomic service API:** This API can be used in atomic services since API version 18.
 
 <!--Device-BaseSelectOptions-singleSelectionMode?: SingleSelectionMode--><!--Device-BaseSelectOptions-singleSelectionMode?: SingleSelectionMode-End-->
+
+**System capability:** SystemCapability.FileManagement.PhotoAccessHelper.Core
+
+## sortType
+
+```TypeScript
+sortType?: SortType
+```
+
+Sorting mode of Gong Ge assets. After the configuration, the asset grid is displayed in the specified sorting mode. The priority is higher than that of the default sequence of the system gallery album. When this field is set to undefined, no sorting mode is specified. The grids are displayed in the sequence in which the system gallery albums are displayed. Some grids do not support specified sorting modes, such as smart album grids, search result grids, and recommended label grids. These grids are also displayed in the sequence of system gallery albums. The specific support scope depends on the system gallery capability. Applications do not need to be aware of the capability, and there is no query interface. Relationship with the scroll bar date: After the [showDateOnScrollbar](#showdateonscrollbar) is enabled, the scroll bar date follows the corresponding time reference and forward/reverse order when sorting by shooting time or adding time. The scroll bar does not display date information when sorting by file name or file size. Relationship with the date grouping view: After [isDateGroupView](arkts-medialibrary-file-photopickercomponent-pickeroptions-c.md#isdategroupview) is enabled, the data is displayed in the date grouping view when the data is sorted by shooting time or adding time(including forward and reverse order). When the view is sorted by file name or file size, the view is not grouped by date, and the value of the date grouping switch remains unchanged. The default value is undefined, which is sorted according to the system gallery album.
+
+**Type:** [SortType](arkts-medialibrary-photoaccesshelper-sorttype-e.md)
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
+
+<!--Device-BaseSelectOptions-sortType?: SortType--><!--Device-BaseSelectOptions-sortType?: SortType-End-->
 
 **System capability:** SystemCapability.FileManagement.PhotoAccessHelper.Core
 

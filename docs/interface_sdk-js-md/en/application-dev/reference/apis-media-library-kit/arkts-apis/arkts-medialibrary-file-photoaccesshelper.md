@@ -129,7 +129,8 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 | [AnalysisConfig](arkts-medialibrary-photoaccesshelper-analysisconfig-i-sys.md) | Defines the asset analysis configuration. |
 | [AnalysisResult](arkts-medialibrary-photoaccesshelper-analysisresult-i-sys.md) | Defines the asset analysis result. |
 | [AnalysisToolResult](arkts-medialibrary-photoaccesshelper-analysistoolresult-i-sys.md) | Result of an analysis tool execution. |
-| [AssetUriResult](arkts-medialibrary-photoaccesshelper-asseturiresult-i-sys.md) | Describes the operation result of a media asset URI. |
+| [AssetOperation](arkts-medialibrary-photoaccesshelper-assetoperation-i-sys.md) | Asset operation information. |
+| [AssetUriResult](arkts-medialibrary-photoaccesshelper-asseturiresult-i-sys.md) | Asset URI operation result information. |
 | [BatchOperationOptions](arkts-medialibrary-photoaccesshelper-batchoperationoptions-i-sys.md) | Batch operation options |
 | [ChangeData](arkts-medialibrary-photoaccesshelper-changedata-i-sys.md) | Defines the return value of the listener callback. |
 | [CleanupSize](arkts-medialibrary-photoaccesshelper-cleanupsize-i-sys.md) | ROM revenue. |
@@ -137,6 +138,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 | [CloudAssetDownloadStatus](arkts-medialibrary-photoaccesshelper-cloudassetdownloadstatus-i-sys.md) | Describes the status information about a batch download. |
 | [CloudEnhancementTaskState](arkts-medialibrary-photoaccesshelper-cloudenhancementtaskstate-i-sys.md) | Represents the cloud enhancement task information, which includes the cloud enhancement task state and other information related to certain states. |
 | [CloudMediaAssetStatus](arkts-medialibrary-photoaccesshelper-cloudmediaassetstatus-i-sys.md) | Describes the details of a cloud media asset download task. It is the return value of the API used by applications to obtain the cloud asset download task status. |
+| [CloudMediaSceneInfo](arkts-medialibrary-photoaccesshelper-cloudmediasceneinfo-i-sys.md) | Cloud media asset scenario information. |
 | [ContextMap](arkts-medialibrary-photoaccesshelper-contextmap-i-sys.md) | Provides APIs for input Context Map. |
 | [DeepOptimizeSpaceProgress](arkts-medialibrary-photoaccesshelper-deepoptimizespaceprogress-i-sys.md) | Defines the DeepOptimizeSpaceProgress data structure. |
 | [DirtyDataResultInfo](arkts-medialibrary-photoaccesshelper-dirtydataresultinfo-i-sys.md) | Dirty data query results. |
@@ -225,6 +227,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 | [ResourceType](arkts-medialibrary-photoaccesshelper-resourcetype-e.md) | Enumerates the types of the resources to write. |
 | [SceneType](arkts-medialibrary-photoaccesshelper-scenetype-e.md) | Enumerates the scene types of the moving photo playback. |
 | [SingleSelectionMode](arkts-medialibrary-photoaccesshelper-singleselectionmode-e.md) | Enumerates the single selection mode types. |
+| [SortType](arkts-medialibrary-photoaccesshelper-sorttype-e.md) | Sorting mode of image and video grid assets. |
 | [VideoMode](arkts-medialibrary-photoaccesshelper-videomode-e.md) | Enumerates the log modes of video files. |
 
 <!--Del-->
@@ -240,6 +243,8 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 | [AnalysisToolType](arkts-medialibrary-photoaccesshelper-analysistooltype-e-sys.md) | Enumerates the smart analysis tool types. |
 | [AnalysisType](arkts-medialibrary-photoaccesshelper-analysistype-e-sys.md) | Enumerates the smart analysis types. |
 | [AppLinkState](arkts-medialibrary-photoaccesshelper-applinkstate-e-sys.md) | Enumerates the states of a file memory link. |
+| [AssetAttribute](arkts-medialibrary-photoaccesshelper-assetattribute-e-sys.md) | Represents an enumeration of asset attributes. |
+| [AssetOperationType](arkts-medialibrary-photoaccesshelper-assetoperationtype-e-sys.md) | Operation enumeration of asset attributes. |
 | [AssetSourceType](arkts-medialibrary-photoaccesshelper-assetsourcetype-e-sys.md) | Enumerates the flags of asset source. |
 | [AuthorizationMode](arkts-medialibrary-photoaccesshelper-authorizationmode-e-sys.md) | Enumerates the authorization modes. |
 | [CloudAssetDownloadCode](arkts-medialibrary-photoaccesshelper-cloudassetdownloadcode-e-sys.md) | Enumerates the status codes returned when adding an item to a batch download. |
@@ -249,6 +254,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 | [CloudMediaAssetTaskStatus](arkts-medialibrary-photoaccesshelper-cloudmediaassettaskstatus-e-sys.md) | Enumerates the statuses of tasks used for downloading cloud media assets. |
 | [CloudMediaDownloadType](arkts-medialibrary-photoaccesshelper-cloudmediadownloadtype-e-sys.md) | Enumerates the types of download tasks. |
 | [CloudMediaRetainType](arkts-medialibrary-photoaccesshelper-cloudmediaretaintype-e-sys.md) | Enumerates the modes used for deleting cloud media assets. |
+| [CloudMediaScene](arkts-medialibrary-photoaccesshelper-cloudmediascene-e-sys.md) | Indicates the enumeration of cloud media asset operation scenarios. |
 | [CloudMediaTaskPauseCause](arkts-medialibrary-photoaccesshelper-cloudmediataskpausecause-e-sys.md) | Enumerates the reasons why a cloud media asset download task is paused. |
 | [CompositeDisplayMode](arkts-medialibrary-photoaccesshelper-compositedisplaymode-e-sys.md) | Enumerates the display modes available for a composite image. |
 | [CoverUriSource](arkts-medialibrary-photoaccesshelper-coverurisource-e-sys.md) | Enumerates the sources of the album covers. |

@@ -355,7 +355,9 @@ preferredCompatibleMode?: PreferredCompatibleMode
 preselectedUris?: Array<string>
 ```
 
-预选择图片的uri数据。
+预选择图片的URI数据。
+
+仅支持类型AssetType.DEFAULT资产的URI，无法预选其他类型的资产，请使用preselectedAssetUris进行预勾选资产。
 
 **类型：** Array&lt;string&gt;
 
@@ -423,13 +425,41 @@ singleSelectionMode?: SingleSelectionMode
 
 **系统能力：** SystemCapability.FileManagement.PhotoAccessHelper.Core
 
+## sortType
+
+```TypeScript
+sortType?: SortType
+```
+
+宫格资产的排序方式。
+
+配置后资产宫格按指定排序方式呈现，优先级高于跟随系统图库相册顺序的默认表现；本字段为undefined时不指定排序方式，宫格按系统图库相册的展示顺序呈现。部分宫格不支持指定排序方式，如智慧相册宫格、搜索结果宫格、推荐标签宫格等，这些宫格同样按系统图库相册的展示顺序呈现。具体支持范围跟随系统图库能力，应用无需感知，无查询接口。
+
+与滚动条日期的关系：开启[showDateOnScrollbar](#showdateonscrollbar)后，按拍摄时间或添加时间排序时，滚动条日期跟随对应时间基准与正反序方向；按文件名称或文件大小排序时，滚动条不显示日期信息。
+
+与日期分组视图的关系：开启isDateGroupView后，按拍摄时间或添加时间排序（含正反序）时以日期分组视图展示；按文件名称或文件大小排序时视图退化为非日期分组形式，日期分组开关取值保持不变。
+
+默认为undefined，跟随系统图库相册排序。
+
+**类型：** [SortType](arkts-medialibrary-photoaccesshelper-sorttype-e.md)
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-BaseSelectOptions-sortType?: SortType--><!--Device-BaseSelectOptions-sortType?: SortType-End-->
+
+**系统能力：** SystemCapability.FileManagement.PhotoAccessHelper.Core
+
 ## textColor
 
 ```TypeScript
 textColor?: string
 ```
 
-选择器网格和搜索页面中显示的文本的字体颜色。如搜索中推荐的气泡内容、分类和时间标签等。8位十六进制色码。如果值是无效的颜色格式，使用默认字体颜色，不会抛出错误。
+图片选择器页面和搜索页面中显示的文本的字体颜色。例如，图片选择器页面中的推荐标签文字颜色，搜索中推荐的气泡内容、分类和时间标签等。格式为8位十六进制颜色代码（#AARRGGBB）。前2位表示透明度，后6位表示RGB颜色值。**注意：** 此格式与CSS标准的#RRGGBBAA格式不同，CSS标准中alpha在最后两位。示例：“#FFFFFFFF”表示白色不透明；“#80FF0000”表示半透明红色。
 
 **类型：** string
 

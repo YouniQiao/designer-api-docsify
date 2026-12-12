@@ -4,7 +4,7 @@
 interface AssetUriResult
 ```
 
-Describes the operation result of a media asset URI.
+Asset URI operation result information.
 
 **Since:** 26.1.0
 
@@ -26,7 +26,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 readonly isSuccess: boolean
 ```
 
-Whether the operation is successful. **true** if the operation is successful, **false** otherwise. If the operation fails, **resultUri** is an empty string.
+Indicates whether the operation is successful. The value true indicates success, and the value false indicates failure. In the case of failure, resultUri is an empty string.
 
 **Type:** boolean
 
@@ -66,7 +66,7 @@ URI of the original asset corresponding to the operation.
 readonly resultUri: string
 ```
 
-URI of the asset corresponding to the operation result. The value is an empty string if the operation fails.
+Asset URI corresponding to the operation result. If the operation fails, the value is an empty string.
 
 **Type:** string
 

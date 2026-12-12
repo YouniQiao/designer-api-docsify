@@ -17,7 +17,7 @@ Adds and registers the local P2P service description of the UPnP (Universal Plug
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.GET_WIFI_INFO_INTERNAL
+**Required permissions:** ohos.permission.SET_WIFI_INFO
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -31,7 +31,7 @@ Adds and registers the local P2P service description of the UPnP (Universal Plug
 | --- | --- | --- | --- |
 | uuid | string | Yes | UUID, which is in the form of a string. For details about the format, see [RFC 4122](http://www.ietf.org/rfc/rfc4122.txt). The value has a fixed length of 36 characters and cannot contain spaces, for example, **6859dede-8574-59ab-9332-123456789012**. |
 | device | string | Yes | UPnP device type, which is in the form of a string. For details about the format, see [UPnP Device Architecture 1.1](http://www.upnp.org/specs/arch/UPnP-arch-DeviceArchitecture-v1.1.pdf). The length depends on the protocol definition and cannot contain spaces. The length is generally dozens of characters, and it is recommended to keep it within 255 bytes, for example, **urn:schemas-upnp-org:device:MediaServer:1**. |
-| services | Array&lt;string&gt; | Yes | Array of UPnP service types, which is in the form of a string. For details about the format, see [UPnP Device Architecture 1.1](http://www.upnp.org/specs/arch/UPnP-arch-DeviceArchitecture-v1.1.pdf). The length of each element in the array must not exceed 512 bytes, and the array should not contain too many elements. An example of this parameter is **urn:schemas-upnp-org:service:ContentDirectory:1**. |
+| services | Array&lt;string&gt; | Yes | Array of UPnP service types, which is in the form of a string. For details about the format, see [UPnP Device Architecture 1.1](http://www.upnp.org/specs/arch/UPnP-arch-DeviceArchitecture-v1.1.pdf). The length of each element in the array must not exceed 512 bytes, and the number of elements in the array cannot exceed 64. An example of this parameter is **urn:schemas-upnp-org:service:ContentDirectory:1**. |
 | serviceName | string | Yes | Service name used to identify the local service object. The value contains a maximum of 63 characters. |
 
 **Error codes:**

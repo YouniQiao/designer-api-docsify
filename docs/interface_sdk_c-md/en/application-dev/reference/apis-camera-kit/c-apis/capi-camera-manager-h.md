@@ -87,8 +87,8 @@ Defines the callback defined in the [CameraManager_Callbacks](capi-oh-camera-cam
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance that transfers the callback. |
-| [Camera_StatusInfo](capi-oh-camera-camera-statusinfo.md)\* status | Pointer to the status information of each camera. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance that transfers the callback. |
+| [Camera_StatusInfo](capi-camera-camera-statusinfo.md)\* status | Pointer to the status information of each camera. |
 
 ### OH_CameraManager_TorchStatusCallback()
 
@@ -110,8 +110,8 @@ Defines the callback to listen for flashlight status changes.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance that transfers the callback. |
-| [Camera_TorchStatusInfo](capi-oh-camera-camera-torchstatusinfo.md)\* status | Pointer to the flashlight status information. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance that transfers the callback. |
+| [Camera_TorchStatusInfo](capi-camera-camera-torchstatusinfo.md)\* status | Pointer to the flashlight status information. |
 
 ### OH_CameraManager_OnFoldStatusInfoChange()
 
@@ -133,8 +133,8 @@ Defines the callback to listen for fold status changes of the camera manager.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance that transfers the callback. |
-| [Camera_FoldStatusInfo](capi-oh-camera-camera-foldstatusinfo.md)\* foldStatusInfo | Pointer to the fold status information of the device. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance that transfers the callback. |
+| [Camera_FoldStatusInfo](capi-camera-camera-foldstatusinfo.md)\* foldStatusInfo | Pointer to the fold status information of the device. |
 
 ### OH_CameraManager_RegisterCallback()
 
@@ -156,7 +156,7 @@ Registers a callback to listen for camera status changes.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
 | [CameraManager_Callbacks](capi-oh-camera-cameramanager-callbacks.md)\* callback | Pointer to the target callback. |
 
 **Returns**:
@@ -185,7 +185,7 @@ Unregisters the callback used to listen for camera status changes.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
 | [CameraManager_Callbacks](capi-oh-camera-cameramanager-callbacks.md)\* callback | Pointer to the target callback. |
 
 **Returns**:
@@ -214,7 +214,7 @@ Registers a callback to listen for flashlight status changes.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
 | [OH_CameraManager_TorchStatusCallback](capi-camera-manager-h.md#oh_cameramanager_torchstatuscallback) torchStatusCallback | Target callback. |
 
 **Returns**:
@@ -243,7 +243,7 @@ Unregisters the callback used to listen for flashlight status changes.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
 | [OH_CameraManager_TorchStatusCallback](capi-camera-manager-h.md#oh_cameramanager_torchstatuscallback) torchStatusCallback | Target callback. |
 
 **Returns**:
@@ -272,7 +272,7 @@ Registers a callback to listen for fold status changes.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
 | [OH_CameraManager_OnFoldStatusInfoChange](capi-camera-manager-h.md#oh_cameramanager_onfoldstatusinfochange) foldStatusInfoCallback | Target callback. |
 
 **Returns**:
@@ -301,7 +301,7 @@ Unregisters the callback used to listen for fold status changes.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
 | [OH_CameraManager_OnFoldStatusInfoChange](capi-camera-manager-h.md#oh_cameramanager_onfoldstatusinfochange) foldStatusInfoCallback | Target callback. |
 
 **Returns**:
@@ -330,8 +330,8 @@ Obtains the supported cameras.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
-| [Camera_Device](capi-oh-camera-camera-device.md)\*\* cameras | Double pointer to the list of cameras, which are defined in the Camera_Device struct, if the function is successfully called. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_Device](capi-camera-camera-device.md)\*\* cameras | Double pointer to the list of cameras, which are defined in the Camera_Device struct, if the function is successfully called. |
 | uint32_t\* size | Pointer to the size of the list of cameras. |
 
 **Returns**:
@@ -360,8 +360,8 @@ Deletes supported cameras.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
-| [Camera_Device](capi-oh-camera-camera-device.md)\* cameras | Pointer to a list of cameras, which are defined in the Camera_Device struct. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_Device](capi-camera-camera-device.md)\* cameras | Pointer to a list of cameras, which are defined in the Camera_Device struct. |
 | uint32_t size | The size of the list of cameras. |
 
 **Returns**:
@@ -390,9 +390,9 @@ Obtains the output capability supported by a camera.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
-| cameras | the [Camera_Device](capi-oh-camera-camera-device.md) to be queried. |
-| [Camera_OutputCapability](capi-oh-camera-camera-outputcapability.md)\*\* cameraOutputCapability | Double pointer to the output capability, which is defined in the Camera_OutputCapability struct, if the function is successfully called. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| cameras | the [Camera_Device](capi-camera-camera-device.md) to be queried. |
+| [Camera_OutputCapability](capi-camera-camera-outputcapability.md)\*\* cameraOutputCapability | Double pointer to the output capability, which is defined in the Camera_OutputCapability struct, if the function is successfully called. |
 
 **Returns**:
 
@@ -420,10 +420,10 @@ Obtains the output capability supported by a camera in the specified mode.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
-| [const Camera_Device](capi-oh-camera-camera-device.md)\* camera | Pointer to the **Camera_Device** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [const Camera_Device](capi-camera-camera-device.md)\* camera | Pointer to the **Camera_Device** instance. |
 | [Camera_SceneMode](capi-camera-h.md#camera_scenemode) sceneMode | Scene mode. |
-| [Camera_OutputCapability](capi-oh-camera-camera-outputcapability.md)\*\* cameraOutputCapability | Double pointer to output capability, which is defined in the **Camera_OutputCapability*<br> struct, if the function is successfully called. |
+| [Camera_OutputCapability](capi-camera-camera-outputcapability.md)\*\* cameraOutputCapability | Double pointer to output capability, which is defined in the **Camera_OutputCapability*<br> struct, if the function is successfully called. |
 
 **Returns**:
 
@@ -451,10 +451,10 @@ Obtains the complete output capabilities supported by a specified camera in a sp
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
-| [const Camera_Device](capi-oh-camera-camera-device.md)\* camera | Pointer to the **Camera_Device** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [const Camera_Device](capi-camera-camera-device.md)\* camera | Pointer to the **Camera_Device** instance. |
 | [Camera_SceneMode](capi-camera-h.md#camera_scenemode) sceneMode | Scene mode. |
-| [Camera_OutputCapability](capi-oh-camera-camera-outputcapability.md)\*\* cameraOutputCapability | Double pointer to output capability, which is defined in the **Camera_OutputCapability*<br> struct, if the function is successfully called. |
+| [Camera_OutputCapability](capi-camera-camera-outputcapability.md)\*\* cameraOutputCapability | Double pointer to output capability, which is defined in the **Camera_OutputCapability*<br> struct, if the function is successfully called. |
 
 **Returns**:
 
@@ -482,8 +482,8 @@ Deletes the output capability supported by a camera.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
-| [Camera_OutputCapability](capi-oh-camera-camera-outputcapability.md)\* cameraOutputCapability | Pointer to the output capability, which is defined in the **Camera_OutputCapability**<br>struct. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_OutputCapability](capi-camera-camera-outputcapability.md)\* cameraOutputCapability | Pointer to the output capability, which is defined in the **Camera_OutputCapability**<br>struct. |
 
 **Returns**:
 
@@ -511,7 +511,7 @@ Checks whether a camera is muted.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
 | bool\* isCameraMuted | Pointer to the check result for whether the camera is muted, if the function is successfully called. **true** if muted, **false** otherwise. |
 
 **Returns**:
@@ -540,8 +540,8 @@ Creates a **CaptureSession** instance.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)\*\* captureSession | Double pointer to the **Camera_CaptureSession** instance created, if the function is successfully called. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_CaptureSession](capi-camera-camera-capturesession.md)\*\* captureSession | Double pointer to the **Camera_CaptureSession** instance created, if the function is successfully called. |
 
 **Returns**:
 
@@ -571,8 +571,8 @@ Creates a **Camera_Input** instance.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
-| [const Camera_Device](capi-oh-camera-camera-device.md)\* camera | Pointer to the **Camera_Device** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [const Camera_Device](capi-camera-camera-device.md)\* camera | Pointer to the **Camera_Device** instance. |
 | [Camera_Input](capi-oh-camera-camera-input.md)\*\* cameraInput | Double pointer to the **Camera_Input** instance created, if the function is successfully called. |
 
 **Returns**:
@@ -603,7 +603,7 @@ Creates a **Camera_Input** instance with the specified camera position and type.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
 | [Camera_Position](capi-camera-h.md#camera_position) position | Camera position. |
 | [Camera_Type](capi-camera-h.md#camera_type) type | Camera type. |
 | [Camera_Input](capi-oh-camera-camera-input.md)\*\* cameraInput | Double pointer to the **Camera_Input** instance created, if the function is successfully called. |
@@ -634,8 +634,8 @@ Creates a **PreviewOutput** instance.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
-| [const Camera_Profile](capi-oh-camera-camera-profile.md)\* profile | Pointer to the profile used for creating the **Camera_PreviewOutput** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [const Camera_Profile](capi-camera-camera-profile.md)\* profile | Pointer to the profile used for creating the **Camera_PreviewOutput** instance. |
 | const char\* surfaceId | Pointer to the surface ID used for creating the **Camera_PreviewOutput** instance. |
 | [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\*\* previewOutput | Double pointer to the **Camera_PreviewOutput** instance created, if the function is successfully called. |
 
@@ -665,7 +665,7 @@ Creates a **PreviewOutput** instance to be used in a preconfiguration stream.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
 | const char\* surfaceId | Pointer to the surface ID used for creating the **Camera_PreviewOutput** instance. |
 | [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\*\* previewOutput | Double pointer to the **Camera_PreviewOutput** instance created, if the function is successfully called. |
 
@@ -695,8 +695,8 @@ Create a defer preview output instance.The caller must call [OH_PreviewOutput_Re
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | the [Camera_Manager](capi-oh-camera-camera-manager.md) instance. |
-| [const Camera_Profile](capi-oh-camera-camera-profile.md)\* profile | the [Camera_Profile](capi-oh-camera-camera-profile.md) to create [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md). |
+| [const Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | the [Camera_Manager](capi-camera-camera-manager.md) instance. |
+| [const Camera_Profile](capi-camera-camera-profile.md)\* profile | the [Camera_Profile](capi-camera-camera-profile.md) to create [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md). |
 | [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\*\* previewOutput | the [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md) will be created if the method call succeeds. |
 
 **Returns**:
@@ -725,8 +725,8 @@ Creates a **PhotoOutput** instance. This API can only be used to create a **Phot
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
-| [const Camera_Profile](capi-oh-camera-camera-profile.md)\* profile | Pointer to the profile used for creating the **Camera_PhotoOutput** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [const Camera_Profile](capi-camera-camera-profile.md)\* profile | Pointer to the profile used for creating the **Camera_PhotoOutput** instance. |
 | const char\* surfaceId | Pointer to the surface ID used for creating the **Camera_PhotoOutput** instance. |
 | [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\*\* photoOutput | Double pointer to the **Camera_PhotoOutput** instance created, if the function is successfully called. |
 
@@ -756,7 +756,7 @@ Creates a **PhotoOutput** instance to be used in a preconfiguration stream.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
 | const char\* surfaceId | Pointer to the surface ID used for creating the **Camera_PhotoOutput** instance. |
 | [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\*\* photoOutput | Double pointer to the **Camera_PhotoOutput** instance created, if the function is successfully called. |
 
@@ -786,8 +786,8 @@ Creates a **PhotoOutput** instance. **surfaceId** is not required in this functi
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md) \*cameraManager | Pointer to the **Camera_Manager** instance. |
-| [const Camera_Profile](capi-oh-camera-camera-profile.md) \*profile | Pointer to the profile used for creating the **Camera_PhotoOutput** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md) \*cameraManager | Pointer to the **Camera_Manager** instance. |
+| [const Camera_Profile](capi-camera-camera-profile.md) \*profile | Pointer to the profile used for creating the **Camera_PhotoOutput** instance. |
 | [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md) \*\*photoOutput | Double pointer to the **Camera_PhotoOutput** instance created, if the function is successfully called. |
 
 **Returns**:
@@ -816,10 +816,10 @@ Creates a **VideoOutput** instance.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
-| [const Camera_VideoProfile](capi-oh-camera-camera-videoprofile.md)\* profile | Pointer to the profile for creating the **Camera_VideoOutput** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [const Camera_VideoProfile](capi-camera-camera-videoprofile.md)\* profile | Pointer to the profile for creating the **Camera_VideoOutput** instance. |
 | const char\* surfaceId | Pointer to the surface ID used for creating the **Camera_VideoOutput** instance. |
-| [Camera_VideoOutput](capi-oh-camera-camera-videooutput.md)\*\* videoOutput | Double pointer to the **Camera_VideoOutput** instance created, if the function is successfully called. |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md)\*\* videoOutput | Double pointer to the **Camera_VideoOutput** instance created, if the function is successfully called. |
 
 **Returns**:
 
@@ -847,9 +847,9 @@ Creates a **VideoOutput** instance to be used in a preconfiguration stream.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
 | const char\* surfaceId | Pointer to the surface ID used for creating the **Camera_VideoOutput** instance. |
-| [Camera_VideoOutput](capi-oh-camera-camera-videooutput.md)\*\* videoOutput | Double pointer to the **Camera_VideoOutput** instance created, if the function is successfully called. |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md)\*\* videoOutput | Double pointer to the **Camera_VideoOutput** instance created, if the function is successfully called. |
 
 **Returns**:
 
@@ -877,7 +877,7 @@ Creates a **MetadataOutput** instance.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
 | [const Camera_MetadataObjectType](capi-camera-h.md#camera_metadataobjecttype)\* profile | Pointer to the metadata object type used for creating the **Camera_MetadataOutput** instance. |
 | [Camera_MetadataOutput](capi-oh-camera-camera-metadataoutput.md)\*\* metadataOutput | Double pointer to the **Camera_MetadataOutput** instance created, if the function is successfully called. |
 
@@ -907,7 +907,7 @@ Creates a **metadataOutput** instance using an array of metadata object types.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
 | [const Camera_MetadataObjectType](capi-camera-h.md#camera_metadataobjecttype)\* metadataObjectTypes | Pointer to the metadata object types used for creating the **Camera_MetadataOutput**<br>instance. |
 | uint32_t size | Length of the metadata object type array. |
 | [Camera_MetadataOutput](capi-oh-camera-camera-metadataoutput.md)\*\* metadataOutput | Double pointer to the **Camera_MetadataOutput** instance created, if the function is successfully called. |
@@ -938,7 +938,7 @@ Obtains the scene modes supported by a camera.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Device](capi-oh-camera-camera-device.md)\* camera | Pointer to the **Camera_Device** instance. |
+| [Camera_Device](capi-camera-camera-device.md)\* camera | Pointer to the **Camera_Device** instance. |
 | [Camera_SceneMode](capi-camera-h.md#camera_scenemode)\*\* sceneModes | Double pointer to the list of scene modes, which are defined in the Camera_SceneMode struct, if the function is successfully called. |
 | uint32_t\* size | Pointer to the size of the list of scene modes. |
 
@@ -968,7 +968,7 @@ Deletes scene modes.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
 | [Camera_SceneMode](capi-camera-h.md#camera_scenemode)\* sceneModes | Pointer to the list of scene modes to delete. |
 
 **Returns**:
@@ -997,7 +997,7 @@ Checks whether the device supports the flashlight.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
 | bool\* isTorchSupported | Pointer to the check result for the support of the flashlight. **true** if supported, **<br>false** otherwise. |
 
 **Returns**:
@@ -1026,7 +1026,7 @@ Checks whether the device supports the specified flashlight mode.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
 | [Camera_TorchMode](capi-camera-h.md#camera_torchmode) torchMode | Flashlight mode to check. |
 | bool\* isTorchSupported | Pointer to the check result for the support of the flashlight mode. **true** if supported, **<br>false** otherwise. |
 
@@ -1056,7 +1056,7 @@ Sets a flashlight mode.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
 | [Camera_TorchMode](capi-camera-h.md#camera_torchmode) torchMode | Flashlight mode to set. |
 
 **Returns**:
@@ -1085,7 +1085,7 @@ Checks whether the device supports flashlight brightness control.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [const Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
 | bool\* isTorchLevelControlSupported | Whether the device supports flashlight brightness control. |
 
 **Returns**:
@@ -1114,7 +1114,7 @@ Turns on the flashlight and sets the brightness level.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
 | double torchLevel | Target brightness level. The value range is [0.0, 1.0]. |
 
 **Returns**:
@@ -1143,10 +1143,10 @@ Queries a specified device based on position and type.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | the [Camera_Manager](capi-oh-camera-camera-manager.md) instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | the [Camera_Manager](capi-camera-camera-manager.md) instance. |
 | [Camera_Position](capi-camera-h.md#camera_position) position | the [Camera_Position](capi-camera-h.md#camera_position) instance. |
 | [Camera_Type](capi-camera-h.md#camera_type) type | the [Camera_Type](capi-camera-h.md#camera_type) instance. |
-| [Camera_Device](capi-oh-camera-camera-device.md)\* camera | the [Camera_Device](capi-oh-camera-camera-device.md) to be set. |
+| [Camera_Device](capi-camera-camera-device.md)\* camera | the [Camera_Device](capi-camera-camera-device.md) to be set. |
 
 **Returns**:
 
@@ -1174,10 +1174,10 @@ Obtains the list of cameras that meet the search criteria based on the camera po
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
-| [Camera_DeviceQueryInfo](capi-oh-camera-camera-devicequeryinfo.md)\* deviceQueryInfo | Camera device query information instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_DeviceQueryInfo](capi-camera-camera-devicequeryinfo.md)\* deviceQueryInfo | Camera device query information instance. |
 | uint32_t\* cameraSize | Size of the list of supported cameras. |
-| [Camera_Device](capi-oh-camera-camera-device.md)\*\* cameras | List of supported cameras. |
+| [Camera_Device](capi-camera-camera-device.md)\*\* cameras | List of supported cameras. |
 
 **Returns**:
 
@@ -1205,8 +1205,8 @@ Deletes the specified camera.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
-| [Camera_Device](capi-oh-camera-camera-device.md)\* cameras | List of cameras to be deleted. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | Pointer to the **Camera_Manager** instance. |
+| [Camera_Device](capi-camera-camera-device.md)\* cameras | List of cameras to be deleted. |
 
 **Returns**:
 
@@ -1234,10 +1234,10 @@ Obtains the concurrent information of specified cameras, the empty return means 
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | the [Camera_Manager](capi-oh-camera-camera-manager.md) instance. |
-| [const Camera_Device](capi-oh-camera-camera-device.md)\* camera | the [Camera_Device](capi-oh-camera-camera-device.md) instance. |
+| [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | the [Camera_Manager](capi-camera-camera-manager.md) instance. |
+| [const Camera_Device](capi-camera-camera-device.md)\* camera | the [Camera_Device](capi-camera-camera-device.md) instance. |
 | uint32_t deviceSize | length of the input device array. |
-| [Camera_ConcurrentInfo](capi-oh-camera-camera-concurrentinfo.md)\*\* cameraConcurrentInfo | the [Camera_ConcurrentInfo](capi-oh-camera-camera-concurrentinfo.md) to be set. |
+| [Camera_ConcurrentInfo](capi-camera-camera-concurrentinfo.md)\*\* cameraConcurrentInfo | the [Camera_ConcurrentInfo](capi-camera-camera-concurrentinfo.md) to be set. |
 | uint32_t\* infoSize | length of the returned concurrency information array. |
 
 **Returns**:

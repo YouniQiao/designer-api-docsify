@@ -16,7 +16,7 @@ Adds a DNS-SD service discovery request that matches DNS-SD services.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.GET_WIFI_INFO_INTERNAL
+**Required permissions:** ohos.permission.SET_WIFI_INFO
 
 **Model restriction:** This API can be used only in the stage model.
 

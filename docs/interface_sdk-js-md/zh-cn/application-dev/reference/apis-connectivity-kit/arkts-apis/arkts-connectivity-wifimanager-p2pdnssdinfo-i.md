@@ -60,7 +60,7 @@ instanceName: string
 registrationType: string
 ```
 
-已发现的Bonjour服务注册类型。其前缀与[addDnsSdLocalP2pService](arkts-connectivity-wifimanager-adddnssdlocalp2pservice-f.md)的入参serviceType相同，末尾追加".local."。
+已发现的Bonjour服务注册类型。其前缀与[addDnsSdLocalP2pService](arkts-connectivity-wifimanager-adddnssdlocalp2pservice-f.md)的入参serviceType相同，末尾追加".local."。例如serviceType为"_http._tcp"时，取值为"_http._tcp.local."。
 
 **类型：** string
 

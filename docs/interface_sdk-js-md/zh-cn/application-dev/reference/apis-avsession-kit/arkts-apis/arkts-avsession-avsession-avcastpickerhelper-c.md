@@ -24,6 +24,36 @@ class AVCastPickerHelper
 import { avSession } from '@kit.AVSessionKit';
 ```
 
+## close
+
+```TypeScript
+close(pickerId?: number) : Promise<void>
+```
+
+关闭由本PickerHelper实例创建的AVCastPicker。当传入pickerId为有效值时，关闭对应的AVCastPicker。当传入为空时，关闭本PickerHelper下所有的AVCastPicker。如果需要再次显示AVCastPicker，调用select接口再次拉起即可。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-AVCastPickerHelper-close(pickerId?: int) : Promise<void>--><!--Device-AVCastPickerHelper-close(pickerId?: int) : Promise<void>-End-->
+
+**系统能力：** SystemCapability.Multimedia.AVSession.AVCast
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| pickerId | number | 否 | picker的唯一标识。<br>取值限定为整数。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
+
 ## constructor
 
 ```TypeScript
@@ -264,3 +294,33 @@ this.avCastPicker.select(avCastPickerOptions).then(() => {
   }
 }
 ```
+
+## selectForId
+
+```TypeScript
+selectForId(options?: AVCastPickerOptions): Promise<number>
+```
+
+通过选择模式拉起AVCastPicker界面在需要投播组件的ID时使用此接口拉起此界面
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-AVCastPickerHelper-selectForId(options?: AVCastPickerOptions): Promise<int>--><!--Device-AVCastPickerHelper-selectForId(options?: AVCastPickerOptions): Promise<int>-End-->
+
+**系统能力：** SystemCapability.Multimedia.AVSession.AVCast
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| options | [AVCastPickerOptions](arkts-avsession-avsession-avcastpickeroptions-i.md) | 否 | AVCastPicker选择选项。无此参数时，以AVCastPickerOptions默认值拉起。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| Promise&lt;number&gt; | Promise对象。当命令发送成功，返回组件ID，否则返回错误对象。 |

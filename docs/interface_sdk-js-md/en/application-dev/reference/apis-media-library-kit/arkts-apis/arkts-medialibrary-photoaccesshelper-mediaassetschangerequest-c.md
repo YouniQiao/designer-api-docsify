@@ -44,7 +44,7 @@ Constructor.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| 14000011 | System inner fail |
+| 14000011 | System inner fail. |
 
 **Examples**
 
@@ -90,7 +90,7 @@ Favorites or unfavorites this file asset.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| 14000011 | System inner fail |
+| 14000011 | System inner fail. |
 
 **Examples**
 
@@ -118,3 +118,21 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
   });
 }
 ```
+
+## comment
+
+```TypeScript
+readonly comment: string
+```
+
+Used to verify the [MediaChangeRequest](arkts-medialibrary-photoaccesshelper-mediachangerequest-i.md) type. <br>If a class (such as **MediaAssetsChangeRequest**) object can be accessed, it is an implementation class of **MediaChangeRequest**.
+
+**Type:** string
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-MediaAssetsChangeRequest-readonly comment: string--><!--Device-MediaAssetsChangeRequest-readonly comment: string-End-->
+
+**System capability:** SystemCapability.FileManagement.PhotoAccessHelper.Core

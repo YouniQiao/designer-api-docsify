@@ -2,7 +2,7 @@
 
 ## 概述
 
-声明外部音频配件设备接口的公共数据结构。<br> 定义音频配件接口的公共类型。
+声明外部音频配件设备接口的公共数据结构。 <br>定义音频配件接口的公共类型。
 
 **库：** libohaudio.so
 
@@ -18,18 +18,20 @@
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [OH_AudioAccessoryInfo](capi-ohaudio-oh-audioaccessoryinfo.md) | OH_AudioAccessoryInfo | 定义音频配件的基本信息。<br> <b>版本控制：</b>调用方在将此结构体传递给框架之前，必须将structSize设置为sizeof(OH_AudioAccessoryInfo)。 |
+| [OH_AudioAccessoryInfo](capi-ohaudio-oh-audioaccessoryinfo.md) | OH_AudioAccessoryInfo | 定义音频配件的基本信息。<br>调用方在将此结构体传递给系统之前，需将structSize设置为sizeof(OH_AudioAccessoryInfo)。 |
 | [OH_AudioAccessoryNoiseReductionCapability](capi-ohaudio-oh-audioaccessorynoisereductioncapability.md) | OH_AudioAccessoryNoiseReductionCapability | 定义音频配件的降噪能力。 |
-| [OH_AudioAccessoryCapabilities](capi-ohaudio-oh-audioaccessorycapabilities.md) | OH_AudioAccessoryCapabilities | 定义音频配件的能力。<br> <b>版本控制：</b>调用方必须将structSize设置为sizeof(OH_AudioAccessoryCapabilities)。 |
-| [OH_AudioAccessoryManager](capi-ohaudio-oh-audioaccessorymanager.md) | OH_AudioAccessoryManager | 声明音频配件管理器。<br> 用于管理音频配件相关功能。 |
-| [OH_AudioAccessory](capi-ohaudio-oh-audioaccessory.md) | OH_AudioAccessory | 声明音频配件。<br> 用于表示一个音频配件设备实例。 |
-| [OH_AudioAccessoryInputStream](capi-ohaudio-oh-audioaccessoryinputstream.md) | OH_AudioAccessoryInputStream | 声明音频配件输入流。<br> 用于表示音频配件的输入音频流。 |
+| [OH_AudioAccessoryCapabilities](capi-ohaudio-oh-audioaccessorycapabilities.md) | OH_AudioAccessoryCapabilities | 定义音频配件的能力。<br>调用方需将structSize设置为sizeof(OH_AudioAccessoryCapabilities)。 |
+| [OH_AudioAccessoryManager](capi-ohaudio-oh-audioaccessorymanager.md) | OH_AudioAccessoryManager | 声明音频配件管理器。用于管理音频配件相关功能。 |
+| [OH_AudioAccessory](capi-ohaudio-oh-audioaccessory.md) | OH_AudioAccessory | 声明音频配件。用于表示一个音频配件设备实例。 |
+| [OH_AudioAccessoryInputStream](capi-ohaudio-oh-audioaccessoryinputstream.md) | OH_AudioAccessoryInputStream | 声明音频配件输入流。用于表示音频配件的输入音频流。 |
+| [OH_Audio_AccessoryOutputStream](capi-ohaudio-oh-audio-accessoryoutputstream.md) | OH_Audio_AccessoryOutputStream | 声明音频配件输出流。<br> 输出流表示一个虚拟音频渲染 sink。当应用播放路由到已连接虚拟输出配件的音频时， 框架会打开输出流，并通过 [native_audio_accessory_output_stream_manager.h](capi-native-audio-accessory-output-stream-manager-h.md) 中声明的回调向配件推送播放帧。 |
 
 ### 枚举
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
 | [OH_AudioAccessoryType](#oh_audioaccessorytype) | OH_AudioAccessoryType | 枚举音频配件连接类型。 |
+| [OH_Audio_AccessoryDmDeviceType](#oh_audio_accessorydmdevicetype) | OH_Audio_AccessoryDmDeviceType | 枚举音频配件的分布式设备管理（DM）设备类型。<br> 当配件关联到分布式设备管理（DM）设备时使用此类型，帮助框架在分布式场景下进行音频路由和配件管理。 |
 
 ## 枚举类型说明
 
@@ -52,5 +54,27 @@ enum OH_AudioAccessoryType
 | 枚举项 | 描述 |
 | -- | -- |
 | AUDIO_ACCESSORY_TYPE_BT_SPP = 1 | 蓝牙SPP（Serial Port Profile，即串口通信协议）连接。<br>**起始版本：** 26.0.0<br><!--Device-AUDIO_ACCESSORY_TYPE_BT_SPP = 1--><!--Device-AUDIO_ACCESSORY_TYPE_BT_SPP = 1-End--> |
+| AUDIO_ACCESSORY_TYPE_WLAN = 2 | WLAN（Wi-Fi）连接。<br>**起始版本：** 26.1.0<br><!--Device-AUDIO_ACCESSORY_TYPE_WLAN = 2--><!--Device-AUDIO_ACCESSORY_TYPE_WLAN = 2-End--> |
+
+### OH_Audio_AccessoryDmDeviceType
+
+```c
+enum OH_Audio_AccessoryDmDeviceType
+```
+
+**描述：**
+
+枚举音频配件的分布式设备管理（DM）设备类型。<br> 当配件关联到分布式设备管理（DM）设备时使用此类型，帮助框架在分布式场景下进行音频路由和配件管理。
+
+<!--Device-enum OH_Audio_AccessoryDmDeviceType--><!--Device-enum OH_Audio_AccessoryDmDeviceType-End-->
+
+**系统能力：** SystemCapability.Multimedia.Audio.Core
+
+**起始版本：** 26.1.0
+
+| 枚举项 | 描述 |
+| -- | -- |
+| OH_AUDIO_ACCESSORY_DM_DEVICE_TYPE_INVALID = 0 | 无效设备类型。配件未关联任何分布式设备。<br>**起始版本：** 26.1.0<br><!--Device-OH_AUDIO_ACCESSORY_DM_DEVICE_TYPE_INVALID = 0--><!--Device-OH_AUDIO_ACCESSORY_DM_DEVICE_TYPE_INVALID = 0-End--> |
+| OH_AUDIO_ACCESSORY_DM_DEVICE_TYPE_SMART_DISPLAY = 1 | 智慧屏设备，如用于显示输出的电视或平板。<br>**起始版本：** 26.1.0<br><!--Device-OH_AUDIO_ACCESSORY_DM_DEVICE_TYPE_SMART_DISPLAY = 1--><!--Device-OH_AUDIO_ACCESSORY_DM_DEVICE_TYPE_SMART_DISPLAY = 1-End--> |
 
 

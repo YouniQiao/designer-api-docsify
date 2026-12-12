@@ -33,6 +33,7 @@
     - [native_audio_debugging_manager.h](capi-native-audio-debugging-manager-h.md)
     - [native_audio_device_enhance_manager.h](capi-native-audio-device-enhance-manager-h.md)
     - [native_audio_routing_manager.h](capi-native-audio-routing-manager-h.md)
+    - [native_audio_accessory_output_stream_manager.h](capi-native-audio-accessory-output-stream-manager-h.md)
 - 结构体<!--audiokit-struct-->
     - [OH_MIDIEvent](capi-ohmidi-oh-midievent.md)
     - [OH_MIDIDeviceInformation](capi-ohmidi-oh-midideviceinformation.md)
@@ -72,6 +73,7 @@
     - [OH_AudioAccessoryManager](capi-ohaudio-oh-audioaccessorymanager.md)
     - [OH_AudioAccessory](capi-ohaudio-oh-audioaccessory.md)
     - [OH_AudioAccessoryInputStream](capi-ohaudio-oh-audioaccessoryinputstream.md)
+    - [OH_Audio_AccessoryOutputStream](capi-ohaudio-oh-audio-accessoryoutputstream.md)
     - [OH_AudioStreamInfo](capi-ohaudio-oh-audiostreaminfo.md)
     - [OH_AudioRenderer_Callbacks_Struct](capi-ohaudio-oh-audiorenderer-callbacks-struct.md)
     - [OH_AudioCapturer_Callbacks_Struct](capi-ohaudio-oh-audiocapturer-callbacks-struct.md)

@@ -24,13 +24,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 albumUri: string
 ```
 
-URI of the album in the media library when the user selects an image and exits.
-
-- If the user selects from all images, **albumUri** is a fixed **"allPhotos"** string.  
-- If the user exits after selecting from search results, text recommendations, or avatar recommendations, the  
-next restoration is not supported, and the returned **albumUri** is an empty string.
-
-The default value is an empty string.
+Album information when a user exits after selecting a picture. albumUri: URI of the album in the media library. - albumUri is a fixed "allPhotos" string when last selected in all pictures. - When a user chooses to exit from the search result, text recommendation, or avatar recommendation, the next scene cannot be resumed. In this case, the albumUri returned by the Picker is an empty character string. In API version 26.1.0 and later versions, if the isShareAlbumSupported function is enabled and the shared album is exited, this field is left blank, and the URI of the shared album is carried by the shareAlbumUri field. The default value is an empty string.
 
 **Type:** string
 

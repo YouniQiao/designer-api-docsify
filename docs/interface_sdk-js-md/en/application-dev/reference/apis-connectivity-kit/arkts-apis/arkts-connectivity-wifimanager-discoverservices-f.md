@@ -16,7 +16,7 @@ Starts P2P service discovery. The pending requests' TLV queries are used, fallin
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.GET_WIFI_PEERS_MAC
+**Required permissions:** ohos.permission.SET_WIFI_INFO
 
 **Model restriction:** This API can be used only in the stage model.
 

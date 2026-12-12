@@ -183,6 +183,8 @@
   <!--Del-->
   - [stopDeviceLogging(system api)](arkts-avsession-avsession-stopdevicelogging-f-sys.md)<!--DelEnd-->
   - [AVCastPickerHelper](arkts-avsession-avsession-avcastpickerhelper-c.md)
+  <!--Del-->
+  - [AVCastPickerHelper(system api)](arkts-avsession-avsession-avcastpickerhelper-c-sys.md)<!--DelEnd-->
   - [AudioCapabilities](arkts-avsession-avsession-audiocapabilities-i.md)
   - [AVCallState](arkts-avsession-avsession-avcallstate-i.md)
   - [AVCastControlCommand](arkts-avsession-avsession-avcastcontrolcommand-i.md)

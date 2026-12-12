@@ -4,7 +4,7 @@
 interface AssetUriResult
 ```
 
-媒体资产URI的操作结果信息。
+资产URI操作结果信息。
 
 **起始版本：** 26.1.0
 

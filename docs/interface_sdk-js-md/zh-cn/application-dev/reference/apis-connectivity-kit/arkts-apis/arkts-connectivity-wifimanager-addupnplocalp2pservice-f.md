@@ -17,7 +17,7 @@ function addUpnpLocalP2pService(uuid: string, device: string,
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.GET_WIFI_INFO_INTERNAL
+**需要权限：** ohos.permission.SET_WIFI_INFO
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -31,7 +31,7 @@ function addUpnpLocalP2pService(uuid: string, device: string,
 | --- | --- | --- | --- |
 | uuid | string | 是 | 该UUID的字符串表示形式，格式参见[RFC 4122](http://www.ietf.org/rfc/rfc4122.txt)。标准固定长度为36个字符，不允许包含空格，例如"6859dede-8574-59ab-9332-123456789012"。 |
 | device | string | 是 | UPnP设备类型，字符串表示形式，格式参见[UPnP Device Architecture 1.1](http://www.upnp.org/specs/arch/UPnP-arch-DeviceArchitecture-v1.1.pdf)。长度取决于标准定义，不允许包含空格，建议保持在255字节以内，例如"urn:schemas-upnp-org:device:MediaServer:1"。 |
-| services | Array&lt;string&gt; | 是 | UPnP服务类型列表，字符串表示形式，格式参见[UPnP Device Architecture 1.1](http://www.upnp.org/specs/arch/UPnP-arch-DeviceArchitecture-v1.1.pdf)。每个服务的长度不得超过512字节，数组中的元素数量不宜过多，例如"urn:schemas-upnp-org:service:ContentDirectory:1"。 |
+| services | Array&lt;string&gt; | 是 | UPnP服务类型列表，字符串表示形式，格式参见[UPnP Device Architecture 1.1](http://www.upnp.org/specs/arch/UPnP-arch-DeviceArchitecture-v1.1.pdf)。每个服务的长度不得超过512字节，数组中的元素数量不得超过64，例如"urn:schemas-upnp-org:service:ContentDirectory:1"。 |
 | serviceName | string | 是 | 用于标识本地服务对象的服务名称，最大长度为63字符。 |
 
 **错误码：**

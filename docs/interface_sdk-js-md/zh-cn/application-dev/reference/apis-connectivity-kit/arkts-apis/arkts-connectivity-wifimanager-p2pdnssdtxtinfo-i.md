@@ -60,7 +60,7 @@ txtRecord: Map<string, string>
 wholeDomainName: string
 ```
 
-TXT记录的完整域名。格式为instanceName + "." + serviceType + ".local."。
+TXT记录的完整域名。格式为instanceName + "." + serviceType + ".local."。例如instanceName为"instanceName"、serviceType为"_http._tcp"时，取值为"instanceName._http._tcp.local."。
 
 **类型：** string
 

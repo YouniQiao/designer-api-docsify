@@ -130,7 +130,7 @@ Defines the callback defined in the [PhotoOutput_Callbacks](capi-oh-camera-photo
 | Parameter | Description |
 | -- | -- |
 | [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
-| [Camera_FrameShutterInfo](capi-oh-camera-camera-frameshutterinfo.md)\* info | Pointer to the frame shutter information. |
+| [Camera_FrameShutterInfo](capi-camera-camera-frameshutterinfo.md)\* info | Pointer to the frame shutter information. |
 
 ### OH_PhotoOutput_OnFrameEnd()
 
@@ -227,7 +227,7 @@ Defines the callback invoked when the capture starts.
 | Parameter | Description |
 | -- | -- |
 | [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
-| [Camera_CaptureStartInfo](capi-oh-camera-camera-capturestartinfo.md)\* Info | the [Camera_CaptureStartInfo](capi-oh-camera-camera-capturestartinfo.md) which is delivered by the callback. |
+| [Camera_CaptureStartInfo](capi-camera-camera-capturestartinfo.md)\* Info | the [Camera_CaptureStartInfo](capi-camera-camera-capturestartinfo.md) which is delivered by the callback. |
 
 ### OH_PhotoOutput_OnFrameShutterEnd()
 
@@ -250,7 +250,7 @@ Defines the callback invoked when frame shutter ends.
 | Parameter | Description |
 | -- | -- |
 | [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
-| [Camera_FrameShutterInfo](capi-oh-camera-camera-frameshutterinfo.md)\* Info | the [Camera_CaptureStartInfo](capi-oh-camera-camera-capturestartinfo.md) which is delivered by the callback. |
+| [Camera_FrameShutterInfo](capi-camera-camera-frameshutterinfo.md)\* Info | the [Camera_CaptureStartInfo](capi-camera-camera-capturestartinfo.md) which is delivered by the callback. |
 
 ### OH_PhotoOutput_CaptureReady()
 
@@ -915,7 +915,7 @@ Captures a photo with photographing parameters.
 | Parameter | Description |
 | -- | -- |
 | [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
-| [Camera_PhotoCaptureSetting](capi-oh-camera-camera-photocapturesetting.md) setting | Photographing parameters, which are defined in the [Camera_PhotoCaptureSetting](capi-oh-camera-camera-photocapturesetting.md) struct. |
+| [Camera_PhotoCaptureSetting](capi-camera-camera-photocapturesetting.md) setting | Photographing parameters, which are defined in the [Camera_PhotoCaptureSetting](capi-camera-camera-photocapturesetting.md) struct. |
 
 **Returns**:
 
@@ -1030,7 +1030,7 @@ Obtains the profile of a PhotoOutput instance.
 | Parameter | Description |
 | -- | -- |
 | [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
-| [Camera_Profile](capi-oh-camera-camera-profile.md)\*\* profile | Double pointer to the photo output profile obtained. |
+| [Camera_Profile](capi-camera-camera-profile.md)\*\* profile | Double pointer to the photo output profile obtained. |
 
 **Returns**:
 
@@ -1058,7 +1058,7 @@ Deletes the profile of a PhotoOutput instance.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Profile](capi-oh-camera-camera-profile.md)\* profile | Pointer to the target PhotoOutput instance. |
+| [Camera_Profile](capi-camera-camera-profile.md)\* profile | Pointer to the target PhotoOutput instance. |
 
 **Returns**:
 
@@ -1377,7 +1377,7 @@ Sets the image location for the photo capture extension configuration.
 | Parameter | Description |
 | -- | -- |
 | [OH_Camera_PhotoCaptureSettingExt](capi-oh-camera-oh-camera-photocapturesettingext.md)\* photoCaptureSettingExt | Pointer to the photo capture extension settings object. |
-| [Camera_Location](capi-oh-camera-camera-location.md) location | Image location, defined in the Camera_Location enumeration. |
+| [Camera_Location](capi-camera-camera-location.md) location | Image location, defined in the Camera_Location enumeration. |
 
 **Returns**:
 

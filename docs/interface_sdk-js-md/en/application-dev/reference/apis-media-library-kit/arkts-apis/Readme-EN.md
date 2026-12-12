@@ -100,6 +100,8 @@
   - [AnalysisToolResult(system api)](arkts-medialibrary-photoaccesshelper-analysistoolresult-i-sys.md)<!--DelEnd-->
   - [AssetCompatibleCapability](arkts-medialibrary-photoaccesshelper-assetcompatiblecapability-i.md)
   <!--Del-->
+  - [AssetOperation(system api)](arkts-medialibrary-photoaccesshelper-assetoperation-i-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [AssetUriResult(system api)](arkts-medialibrary-photoaccesshelper-asseturiresult-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [BatchOperationOptions(system api)](arkts-medialibrary-photoaccesshelper-batchoperationoptions-i-sys.md)<!--DelEnd-->
@@ -116,6 +118,8 @@
   - [CloudEnhancementTaskState(system api)](arkts-medialibrary-photoaccesshelper-cloudenhancementtaskstate-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [CloudMediaAssetStatus(system api)](arkts-medialibrary-photoaccesshelper-cloudmediaassetstatus-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [CloudMediaSceneInfo(system api)](arkts-medialibrary-photoaccesshelper-cloudmediasceneinfo-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [ContextMap(system api)](arkts-medialibrary-photoaccesshelper-contextmap-i-sys.md)<!--DelEnd-->
   - [CreateOptions](arkts-medialibrary-photoaccesshelper-createoptions-i.md)
@@ -229,6 +233,10 @@
   <!--Del-->
   - [AppLinkState(system api)](arkts-medialibrary-photoaccesshelper-applinkstate-e-sys.md)<!--DelEnd-->
   <!--Del-->
+  - [AssetAttribute(system api)](arkts-medialibrary-photoaccesshelper-assetattribute-e-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [AssetOperationType(system api)](arkts-medialibrary-photoaccesshelper-assetoperationtype-e-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [AssetSourceType(system api)](arkts-medialibrary-photoaccesshelper-assetsourcetype-e-sys.md)<!--DelEnd-->
   <!--Del-->
   - [AuthorizationMode(system api)](arkts-medialibrary-photoaccesshelper-authorizationmode-e-sys.md)<!--DelEnd-->
@@ -247,6 +255,8 @@
   - [CloudMediaDownloadType(system api)](arkts-medialibrary-photoaccesshelper-cloudmediadownloadtype-e-sys.md)<!--DelEnd-->
   <!--Del-->
   - [CloudMediaRetainType(system api)](arkts-medialibrary-photoaccesshelper-cloudmediaretaintype-e-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [CloudMediaScene(system api)](arkts-medialibrary-photoaccesshelper-cloudmediascene-e-sys.md)<!--DelEnd-->
   <!--Del-->
   - [CloudMediaTaskPauseCause(system api)](arkts-medialibrary-photoaccesshelper-cloudmediataskpausecause-e-sys.md)<!--DelEnd-->
   - [CompatibleMode](arkts-medialibrary-photoaccesshelper-compatiblemode-e.md)
@@ -328,6 +338,7 @@
   <!--Del-->
   - [ShareMemberStatus(system api)](arkts-medialibrary-photoaccesshelper-sharememberstatus-e-sys.md)<!--DelEnd-->
   - [SingleSelectionMode](arkts-medialibrary-photoaccesshelper-singleselectionmode-e.md)
+  - [SortType](arkts-medialibrary-photoaccesshelper-sorttype-e.md)
   <!--Del-->
   - [SourceMode(system api)](arkts-medialibrary-photoaccesshelper-sourcemode-e-sys.md)<!--DelEnd-->
   <!--Del-->

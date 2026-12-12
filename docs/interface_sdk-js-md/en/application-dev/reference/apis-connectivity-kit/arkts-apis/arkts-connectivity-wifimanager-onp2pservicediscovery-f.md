@@ -28,7 +28,7 @@ Subscribes to generic service response events from peer devices.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[P2pServiceDiscoveryInfo](arkts-connectivity-wifimanager-p2pservicediscoveryinfo-t.md)&gt; | Yes | Callback invoked when a service discovery response is received from a peer device. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[P2pServiceDiscoveryInfo](arkts-connectivity-wifimanager-p2pservicediscoveryinfo-t.md)&gt; | Yes | Callback invoked when a service discovery response is received from a peer device. If the application has the ohos.permission.GET_WIFI_PEERS_MAC permission, deviceAddress of WifiP2pDevice in the callback is the real device address. Otherwise, it is replaced with 00:00:00:00:00:00. |
 
 **Error codes:**
 

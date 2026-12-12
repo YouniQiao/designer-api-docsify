@@ -20,6 +20,13 @@ import { onScreen } from '@kit.MultimodalAwarenessKit';
 
 ## 汇总
 
+### 函数
+
+| 名称 | 说明 |
+| --- | --- |
+| [declarePageInfo](arkts-multimodalawareness-onscreen-declarepageinfo-f.md#declarepageinfo-1) | 声明当前直播页面状态。 |
+| [updatePageInfo](arkts-multimodalawareness-onscreen-updatepageinfo-f.md#updatepageinfo-1) | 更新当前直播页面状态。 |
+
 <!--Del-->
 ### 函数（系统接口）
 
@@ -37,6 +44,15 @@ import { onScreen } from '@kit.MultimodalAwarenessKit';
 | [unsubscribe](arkts-multimodalawareness-onscreen-unsubscribe-f-sys.md#unsubscribe-1) | 关闭屏幕内容主动感知，并取消订阅屏幕感知结果。 |
 <!--DelEnd-->
 
+### 接口
+
+| 名称 | 说明 |
+| --- | --- |
+| [OnscreenPageInfo](arkts-multimodalawareness-onscreen-onscreenpageinfo-i.md) | 直播页面信息。 |
+| [OnscreenPageInfoEntry](arkts-multimodalawareness-onscreen-onscreenpageinfoentry-i.md) | 待更新的页面信息条目，由declarePageInfo返回的页面信息唯一标识key和新的页面信息组成。 |
+| [OnscreenPageItem](arkts-multimodalawareness-onscreen-onscreenpageitem-i.md) | 直播页面中数据项。 |
+| [OnscreenPageItemInfo](arkts-multimodalawareness-onscreen-onscreenpageiteminfo-i.md) | 直播数据项信息。 |
+
 <!--Del-->
 ### 接口（系统接口）
 
@@ -53,6 +69,14 @@ import { onScreen } from '@kit.MultimodalAwarenessKit';
 | [Paragraph](arkts-multimodalawareness-onscreen-paragraph-i-sys.md) | 段落信息。 |
 | [ReadingScreenPermissionStatus](arkts-multimodalawareness-onscreen-readingscreenpermissionstatus-i-sys.md) | 读取屏幕信息的授权状态。 |
 <!--DelEnd-->
+
+### 枚举
+
+| 名称 | 说明 |
+| --- | --- |
+| [OnscreenLiveStatus](arkts-multimodalawareness-onscreen-onscreenlivestatus-e.md) | 直播状态枚举。 |
+| [OnscreenPageItemName](arkts-multimodalawareness-onscreen-onscreenpageitemname-e.md) | 直播数据项名称枚举。 |
+| [OnscreenPageItemType](arkts-multimodalawareness-onscreen-onscreenpageitemtype-e.md) | 直播数据项类型枚举。 |
 
 <!--Del-->
 ### 枚举（系统接口）

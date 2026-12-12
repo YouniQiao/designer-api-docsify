@@ -60,7 +60,7 @@ TXT record map containing key/value pairs.
 wholeDomainName: string
 ```
 
-The full domain name of the TXT record. The format is instanceName + "." + serviceType + ".local.".
+Full domain name of the TXT record. The format is instanceName + "." + serviceType + ".local.". For example, if instanceName is "instanceName" and serviceType is "_http._tcp", the value is"instanceName._http._tcp.local.".
 
 **Type:** string
 

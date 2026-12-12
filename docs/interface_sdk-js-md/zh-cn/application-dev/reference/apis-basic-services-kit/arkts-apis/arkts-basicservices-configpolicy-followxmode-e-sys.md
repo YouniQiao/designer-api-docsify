@@ -76,6 +76,24 @@ SIM_2 = 12
 
 **系统接口：** 此接口为系统接口。
 
+## SIM_3
+
+```TypeScript
+SIM_3 = 13
+```
+
+跟随卡3模式，会根据卡3的opkey在各配置层级下的etc/carrier/${opkey}下查找文件。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口可在Stage模型和FA模型下使用。
+
+<!--Device-FollowXMode-SIM_3 = 13--><!--Device-FollowXMode-SIM_3 = 13-End-->
+
+**系统能力：** SystemCapability.Customization.ConfigPolicy
+
+**系统接口：** 此接口为系统接口。
+
 ## SIM_DEFAULT
 
 ```TypeScript

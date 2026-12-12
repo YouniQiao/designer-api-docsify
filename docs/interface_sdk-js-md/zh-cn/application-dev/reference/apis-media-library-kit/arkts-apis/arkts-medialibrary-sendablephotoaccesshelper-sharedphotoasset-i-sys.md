@@ -4,7 +4,7 @@
 interface SharedPhotoAsset extends lang.ISendable
 ```
 
-共享图片资产。
+定义共享图片资产。
 
 **继承/实现关系：** SharedPhotoAsset extends [lang.ISendable](../../apis-arkts/arkts-apis/arkts-arkts-lang-isendable-i.md)
 
@@ -28,7 +28,7 @@ import { sendablePhotoAccessHelper } from '@kit.MediaLibraryKit';
 cameraShotKey: string
 ```
 
-Camera shot key of photo asset
+图片资产相机拍摄信息。
 
 **类型：** string
 
@@ -64,7 +64,7 @@ data: string
 dateAdded: number
 ```
 
-添加图片资产数据。单位为： ms，取值应为≥0的整数。
+图片资产创建时间。单位为秒（s），取值应为≥0的整数。
 
 **类型：** number
 
@@ -82,7 +82,7 @@ dateAdded: number
 dateAddedMs: number
 ```
 
-Added date of photo asset in milliseconds
+最近修改时间，单位为毫秒（ms），取值应为≥0的整数。
 
 **类型：** number
 
@@ -100,7 +100,7 @@ Added date of photo asset in milliseconds
 dateDay: string
 ```
 
-The day of the file created
+图片资产创建日时间。
 
 **类型：** string
 
@@ -118,7 +118,7 @@ The day of the file created
 dateModified: number
 ```
 
-更改了图片资产数据。单位为： ms，取值应为≥0的整数。
+图片资产最后修改时间。单位为秒（s），取值应为≥0的整数。
 
 **类型：** number
 
@@ -136,7 +136,7 @@ dateModified: number
 dateModifiedMs: number
 ```
 
-Modified time of the asset in milliseconds
+图片资产最后修改时间，单位为毫秒（ms），取值应为≥0的整数。
 
 **类型：** number
 
@@ -154,7 +154,7 @@ Modified time of the asset in milliseconds
 dateMonth: string
 ```
 
-The month of the file created
+图片资产创建月份时间。
 
 **类型：** string
 
@@ -172,7 +172,7 @@ The month of the file created
 dateTaken: number
 ```
 
-图片资产拍照后存入本地时间。单位为： ms，取值应为≥0的整数。
+图片资产拍照后存入本地时间。单位为毫秒（ms），取值应为≥0的整数。
 
 **类型：** number
 
@@ -190,7 +190,7 @@ dateTaken: number
 dateTrashed: number
 ```
 
-图片资产是否在回收站中。
+图片资产被移入回收站的时长。单位为秒（s），取值应为≥0的整数。
 
 **类型：** number
 
@@ -208,7 +208,7 @@ dateTrashed: number
 dateTrashedMs: number
 ```
 
-Trashed time of the asset in milliseconds
+图片资产被移入回收站的时长，单位为毫秒（ms），取值应为≥0的整数。
 
 **类型：** number
 
@@ -226,7 +226,7 @@ Trashed time of the asset in milliseconds
 dateYear: string
 ```
 
-The year of the file created
+图片资产创建年份时间。
 
 **类型：** string
 
@@ -262,7 +262,7 @@ displayName: string
 duration: number
 ```
 
-视频类型的图片资产时长。单位为： ms，取值应为≥0的整数。
+视频类型的图片资产时长。单位为毫秒（ms），取值应为≥0的整数。
 
 **类型：** number
 
@@ -280,7 +280,7 @@ duration: number
 dynamicRangeType: DynamicRangeType
 ```
 
-Dynamic range type of the asset
+媒体文件的动态范围类型。
 
 **类型：** [DynamicRangeType](arkts-medialibrary-sendablephotoaccesshelper-dynamicrangetype-e.md)
 
@@ -298,7 +298,7 @@ Dynamic range type of the asset
 fileId: number
 ```
 
-图片资产标识id。
+图片资产标识ID。
 
 **类型：** number
 
@@ -316,7 +316,7 @@ fileId: number
 height: number
 ```
 
-图片资产的像素高度。单位为： px，取值应为≥0的整数。
+图片资产的像素高度。单位为像素（px），取值应为≥0的整数。
 
 **类型：** number
 
@@ -334,7 +334,7 @@ height: number
 hidden: boolean
 ```
 
-图片资产是否隐藏。true表示已隐藏，false表示未隐藏。
+图片资产是否隐藏。true表示已隐藏，false表示未隐藏，默认为false。
 
 **类型：** boolean
 
@@ -352,7 +352,7 @@ hidden: boolean
 isFavorite: boolean
 ```
 
-是否收藏了此图片。true表示已收藏，false表示未收藏。
+图片资源是否已被收藏。true表示已收藏，false表示未收藏，默认为false。
 
 **类型：** boolean
 
@@ -370,7 +370,7 @@ isFavorite: boolean
 lcdSize: string
 ```
 
-Width and height information of lcd picture
+图片资产的lcd（Liquid Crystal Display）缩略图宽高信息。
 
 **类型：** string
 
@@ -406,7 +406,7 @@ mediaType: PhotoType
 movingPhotoEffectMode: MovingPhotoEffectMode
 ```
 
-Effect mode of moving photo
+动态照片效果模式。
 
 **类型：** [MovingPhotoEffectMode](arkts-medialibrary-sendablephotoaccesshelper-movingphotoeffectmode-e-sys.md)
 
@@ -424,7 +424,7 @@ Effect mode of moving photo
 orientation: number
 ```
 
-图片资产的旋转角度。单位为： deg，取值应为[0,359]内的整数。
+图片资产的旋转角度。单位为度（°），取值应为[0, 359]内的整数。
 
 **类型：** number
 
@@ -442,7 +442,7 @@ orientation: number
 pending: boolean
 ```
 
-Pending state of the asset, true means asset is pending
+图片资产是否是等待状态，true表示是等待状态，false表示解除等待状态，默认为false。
 
 **类型：** boolean
 
@@ -478,7 +478,7 @@ position: PositionType
 size: number
 ```
 
-图片资产文件大小。单位为： Byte，取值应为≥0的整数。
+图片资产文件大小。 单位为字节（Byte），取值应为≥0的整数。
 
 **类型：** number
 
@@ -496,7 +496,7 @@ size: number
 subtype: PhotoSubtype
 ```
 
-Subtype of photo asset
+图片资产子类型。
 
 **类型：** [PhotoSubtype](arkts-medialibrary-sendablephotoaccesshelper-photosubtype-e.md)
 
@@ -514,7 +514,7 @@ Subtype of photo asset
 thmSize: string
 ```
 
-Width and height information of thumbnail picture
+图片资产的缩略图（Thumb）宽高信息。
 
 **类型：** string
 
@@ -532,7 +532,7 @@ Width and height information of thumbnail picture
 thumbnailModifiedMs: number
 ```
 
-modified time of thumbnail status
+图片资产的缩略图状态改变时间，单位为毫秒（ms），取值应为≥0的整数。
 
 **类型：** number
 
@@ -550,7 +550,7 @@ modified time of thumbnail status
 thumbnailReady: boolean
 ```
 
-Ready state of thumbnail
+图片资产的缩略图是否准备好。true表示已准备好，false表示未准备好，默认为false。
 
 **类型：** boolean
 
@@ -568,7 +568,7 @@ Ready state of thumbnail
 thumbnailVisible: ThumbnailVisibility
 ```
 
-visibility of thumbnails
+图片资产缩略图的可见性。
 
 **类型：** [ThumbnailVisibility](arkts-medialibrary-sendablephotoaccesshelper-thumbnailvisibility-e-sys.md)
 
@@ -604,7 +604,7 @@ title: string
 uri: string
 ```
 
-图片资产uri。
+图片资产URI。
 
 **类型：** string
 
@@ -640,7 +640,7 @@ userComment: string
 width: number
 ```
 
-图片资产的像素宽度。单位为： px，取值应为≥0的整数。
+图片资产的像素宽度。单位为像素（px），取值应为≥0的整数。
 
 **类型：** number
 

@@ -107,6 +107,14 @@ import { avSession } from '@kit.AVSessionKit';
 | --- | --- |
 | [AVCastPickerHelper](arkts-avsession-avsession-avcastpickerhelper-c.md) | A helper to enable a picker to select output devices |
 
+<!--Del-->
+### Classes(System API)
+
+| Name | Description |
+| --- | --- |
+| [AVCastPickerHelper](arkts-avsession-avsession-avcastpickerhelper-c-sys.md) | A helper to enable a picker to select output devices |
+<!--DelEnd-->
+
 ### Interfaces
 
 | Name | Description |

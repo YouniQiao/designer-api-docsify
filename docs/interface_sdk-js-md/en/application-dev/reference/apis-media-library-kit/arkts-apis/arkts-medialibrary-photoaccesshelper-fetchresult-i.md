@@ -38,8 +38,8 @@ Closes this FetchResult instance to invalidate it. After this instance is releas
 
 | Error Code ID | Error Message |
 | --- | --- |
-| 13900020 | Invalid argument. Possible causes:         1. Parameter count exceeds the limit; 2. The current object is invalid. |
-| 14000011 | MediaLibrary inner fail. Possible causes: <br>System internal error. Possible causes: (1)Database exception; (2)IPC timeout. Please retry and check logs. |
+| 13900020 | Invalid argument. Possible causes:         1. Parameter count exceeds the limit. 2. The current object is invalid. |
+| 14000011 | MediaLibrary inner fail. Possible causes: <br>System internal error. Possible causes: (1) Database exception. (2) IPC timeout. Please retry and check logs. |
 
 **Examples**
 
@@ -146,8 +146,8 @@ Obtains all the file assets in the result set. This API uses an asynchronous cal
 
 | Error Code ID | Error Message |
 | --- | --- |
-| 13900020 | Invalid parameter. Possible causes: <br>1.Parameter count exceeds the limit; <br>2.The object is not a valid instance. |
-| 14000011 | MediaLibrary inner fail. Possible causes: <br>1.System internal error. Possible causes: (1)Database exception; (2)IPC timeout. Please retry and check logs. |
+| 13900020 | Invalid parameter. Possible causes: <br>1. Parameter count exceeds the limit. <br>2. The object is not a valid instance. |
+| 14000011 | MediaLibrary inner fail. Possible causes: <br>System internal error. Possible causes: (1) Database exception. (2) IPC timeout. Please retry and check logs. |
 
 **Examples**
 
@@ -200,8 +200,8 @@ Obtains all the file assets in the result set. This API uses a promise to return
 
 | Error Code ID | Error Message |
 | --- | --- |
-| 13900020 | Invalid parameter. Possible causes: <br>1.Parameter count exceeds the limit; <br>2.The object is not a valid instance. |
-| 14000011 | MediaLibrary inner fail. Possible causes: <br>1. System internal error. Possible causes: (1)Database exception; (2)IPC timeout. Please retry and check logs. |
+| 13900020 | Invalid parameter. Possible causes: <br>1. Parameter count exceeds the limit. <br>2. The object is not a valid instance. |
+| 14000011 | MediaLibrary inner fail. Possible causes: <br>System internal error. Possible causes: (1) Database exception. (2) IPC timeout. Please retry and check logs. |
 
 **Examples**
 
@@ -298,8 +298,8 @@ Obtains the first file asset in the result set. This API uses an asynchronous ca
 
 | Error Code ID | Error Message |
 | --- | --- |
-| 13900020 | Invalid parameter. Possible causes: <br>1.Parameter count exceeds the limit; <br>2.The object is not a valid instance. |
-| 14000011 | MediaLibrary inner fail. Possible causes: <br>1. System internal error. Possible causes: (1)Database exception; (2)IPC timeout. Please retry and check logs. |
+| 13900020 | Invalid parameter. Possible causes: <br>1. Parameter count exceeds the limit. <br>2. The object is not a valid instance. |
+| 14000011 | MediaLibrary inner fail. Possible causes: <br>System internal error. Possible causes: (1) Database exception. (2) IPC timeout. Please retry and check logs. |
 
 **Examples**
 
@@ -352,8 +352,8 @@ Obtains the first file asset in the result set. This API uses a promise to retur
 
 | Error Code ID | Error Message |
 | --- | --- |
-| 13900020 | Invalid parameter. Possible causes: <br>1.Parameter count exceeds the limit; <br>2.The object is not a valid instance. |
-| 14000011 | MediaLibrary inner fail. Possible causes: <br>1. System internal error. Possible causes: (1)Database exception; (2)IPC timeout. Please retry and check logs. |
+| 13900020 | Invalid parameter. Possible causes: <br>1. Parameter count exceeds the limit. <br>2. The object is not a valid instance. |
+| 14000011 | MediaLibrary inner fail. Possible causes: <br>System internal error. Possible causes: (1) Database exception. (2) IPC timeout. Please retry and check logs. |
 
 **Examples**
 
@@ -456,8 +456,8 @@ Obtains the last file asset in the result set. This API uses an asynchronous cal
 
 | Error Code ID | Error Message |
 | --- | --- |
-| 13900020 | 1.Parameter count exceeds the limit; <br>2.The object is not a valid instance. |
-| 14000011 | MediaLibrary inner fail. Possible causes: <br>1. System internal error. Possible causes: (1)Database exception; (2)IPC timeout. Please retry and check logs. |
+| 13900020 | Invalid parameter. Possible causes: <br>1. Parameter count exceeds the limit. <br>2. The object is not a valid instance. |
+| 14000011 | MediaLibrary inner fail. Possible causes: <br>System internal error. Possible causes: (1) Database exception. (2) IPC timeout. Please retry and check logs. |
 
 **Examples**
 
@@ -510,8 +510,8 @@ Obtains the last file asset in the result set. This API uses a promise to return
 
 | Error Code ID | Error Message |
 | --- | --- |
-| 13900020 | Invalid parameter. Possible causes: <br>1.Parameter count exceeds the limit; <br>2.The object is not a valid instance. |
-| 14000011 | MediaLibrary inner fail. Possible causes: <br>1. System internal error. Possible causes: (1)Database exception; (2)IPC timeout. Please retry and check logs. |
+| 13900020 | Invalid parameter. Possible causes: <br>1. Parameter count exceeds the limit. <br>2. The object is not a valid instance. |
+| 14000011 | MediaLibrary inner fail. Possible causes: <br>System internal error. Possible causes: (1) Database exception. (2) IPC timeout. Please retry and check logs. |
 
 **Examples**
 
@@ -561,8 +561,8 @@ Before using this API, you must use [isAfterLast()](#isafterlast) to check wheth
 
 | Error Code ID | Error Message |
 | --- | --- |
-| 13900020 | Invalid parameter. Possible causes: <br>1.Parameter count exceeds the limit; <br>2.The object is not a valid instance. |
-| 14000011 | MediaLibrary inner fail. Possible causes: <br>1. System internal error. Possible causes: (1)Database exception; (2)IPC timeout. Please retry and check logs. |
+| 13900020 | Invalid parameter. Possible causes: <br>1. Parameter count exceeds the limit. <br>2. The object is not a valid instance. |
+| 14000011 | MediaLibrary inner fail. Possible causes: <br>System internal error. Possible causes: (1) Database exception. (2) IPC timeout. Please retry and check logs. |
 
 **Examples**
 
@@ -620,8 +620,8 @@ Before using this API, you must use [isAfterLast()](#isafterlast) to check wheth
 
 | Error Code ID | Error Message |
 | --- | --- |
-| 13900020 | Invalid parameter. Possible causes: <br>1.Parameter count exceeds the limit; <br>2.The object is not a valid instance. |
-| 14000011 | MediaLibrary inner fail. Possible causes: <br>1. System internal error. Possible causes: (1)Database exception; (2)IPC timeout. Please retry and check logs. |
+| 13900020 | Invalid parameter. Possible causes: <br>1. Parameter count exceeds the limit. <br>2. The object is not a valid instance. |
+| 14000011 | MediaLibrary inner fail. Possible causes: <br>System internal error. Possible causes: (1) Database exception. (2) IPC timeout. Please retry and check logs. |
 
 **Examples**
 
@@ -673,8 +673,8 @@ Obtains a file asset with the specified index in the result set. This API uses a
 
 | Error Code ID | Error Message |
 | --- | --- |
-| 13900020 | Invalid parameter. Possible causes: <br>1.Parameter count exceeds the limit; <br>2.The object is not a valid instance. |
-| 14000011 | MediaLibrary inner fail. Possible causes: <br>1. System internal error. Possible causes: (1)Database exception; (2)IPC timeout. Please retry and check logs. |
+| 13900020 | Invalid parameter. Possible causes: <br>1. Parameter count exceeds the limit. <br>2. The object is not a valid instance. |
+| 14000011 | MediaLibrary inner fail. Possible causes: <br>System internal error. Possible causes: (1) Database exception. (2) IPC timeout. Please retry and check logs. |
 
 **Examples**
 
@@ -733,8 +733,8 @@ Obtains a file asset with the specified index in the result set. This API uses a
 
 | Error Code ID | Error Message |
 | --- | --- |
-| 13900020 | Invalid parameter. Possible causes: <br>1.Parameter count exceeds the limit; <br>2.The object is not a valid instance. |
-| 14000011 | MediaLibrary inner fail. Possible causes: <br>1. System internal error. Possible causes: (1)Database exception; (2)IPC timeout. Please retry and check logs. |
+| 13900020 | Invalid parameter. Possible causes: <br>1. Parameter count exceeds the limit. <br>2. The object is not a valid instance. |
+| 14000011 | MediaLibrary inner fail. Possible causes: <br>System internal error. Possible causes: (1) Database exception. (2) IPC timeout. Please retry and check logs. |
 
 **Examples**
 
@@ -794,7 +794,7 @@ Obtains the file asset array corresponding to the specified index set in the res
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [23800151](../errorcode-medialibrary.md#23800151-failed-to-verify-scene-parameters) | Invalid parameter. Possible causes: <br>1.The index is out of range, must be within [0, count); <br>2.The FetchResType is not supported, must be a valid FetchResType enum value. @syscap SystemCapability.FileManagement.PhotoAccessHelper.Core @stagemodelonly @atomicservice @since 23 dynamic&static |
+| [23800151](../errorcode-medialibrary.md#23800151-failed-to-verify-scene-parameters) | Invalid parameter. Possible causes: <br>1. The index is out of range, must be within [0, count). <br>2. The FetchResType is not supported, must be a valid FetchResType enum value. @syscap SystemCapability.FileManagement.PhotoAccessHelper.Core @stagemodelonly @atomicservice @since 23 dynamic&static |
 
 **Examples**
 
