@@ -4,7 +4,7 @@
 export declare class SmartEntity
 ```
 
-推荐标签中的智能实体。
+推荐标签关联的智能实体。
 
 **起始版本：** 26.1.0
 
@@ -24,7 +24,7 @@ import { PhotoPickerComponent, PickerController, PickerOptions, DataType, BaseIt
 id: number
 ```
 
-实体的唯一id，在当前picker会话生命周期内有效。取值限定为整数。
+推荐的智能实体唯一id，仅在当前图片选择器组件会话生命周期内有效。
 
 **类型：** number
 
@@ -44,7 +44,7 @@ id: number
 name?: string
 ```
 
-实体名称。
+智能实体名称。
 
 **类型：** string
 
@@ -64,7 +64,7 @@ name?: string
 thumbnail?: image.PixelMap
 ```
 
-要为实体显示的缩略图，例如肖像头像。
+智能实体对应的缩略图，例如人物头像。
 
 **类型：** [image.PixelMap](../../apis-image-kit/arkts-apis/arkts-image-image-pixelmap-i.md)
 

@@ -31,7 +31,7 @@ import { backgroundProcessManager } from '@kit.BackgroundTasksKit';
 
 | 名称 | 说明 |
 | --- | --- |
-| [clearBackgroundApps](arkts-backgroundtasks-backgroundprocessmanager-clearbackgroundapps-f-sys.md#clearbackgroundapps-1) | 主动清理后台资源。 |
+| [clearBackgroundApps](arkts-backgroundtasks-backgroundprocessmanager-clearbackgroundapps-f-sys.md#clearbackgroundapps-1) | 主动清理后台资源。使用Promise异步回调。 |
 <!--DelEnd-->
 
 ### 枚举

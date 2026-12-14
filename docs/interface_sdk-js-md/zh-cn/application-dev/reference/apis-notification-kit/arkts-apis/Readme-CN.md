@@ -328,6 +328,8 @@
   <!--Del-->
   - [subscribeSelf（系统接口）](arkts-notification-notificationsubscribe-subscribeself-f-sys.md)<!--DelEnd-->
   <!--Del-->
+  - [triggerUserReply（系统接口）](arkts-notification-notificationsubscribe-triggeruserreply-f-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [unsubscribe（系统接口）](arkts-notification-notificationsubscribe-unsubscribe-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [subscribe（系统接口）](arkts-notification-notificationsubscribe-subscribe-f-sys.md)<!--DelEnd-->

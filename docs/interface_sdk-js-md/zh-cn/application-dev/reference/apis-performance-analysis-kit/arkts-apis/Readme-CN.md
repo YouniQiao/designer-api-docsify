@@ -192,6 +192,7 @@
     - [MainThreadJankPolicy](arkts-performanceanalysis-hiappevent-mainthreadjankpolicy-i.md)
     - [Processor](arkts-performanceanalysis-hiappevent-processor-i.md)
     - [ResourceOverlimitPolicy](arkts-performanceanalysis-hiappevent-resourceoverlimitpolicy-i.md)
+    - [ScrollJankPolicy](arkts-performanceanalysis-hiappevent-scrolljankpolicy-i.md)
     - [TriggerCondition](arkts-performanceanalysis-hiappevent-triggercondition-i.md)
     - [Watcher](arkts-performanceanalysis-hiappevent-watcher-i.md)
     - [ParamType](arkts-performanceanalysis-hiappevent-paramtype-t.md)

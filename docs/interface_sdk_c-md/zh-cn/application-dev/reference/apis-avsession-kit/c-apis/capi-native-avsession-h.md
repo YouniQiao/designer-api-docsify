@@ -57,12 +57,16 @@
 | [AVSession_ErrCode OH_AVSession_RegisterToggleFavoriteCallback(OH_AVSession\* avsession, OH_AVSessionCallback_OnToggleFavorite callback, void\* userData)](#oh_avsession_registertogglefavoritecallback) | - | 设置收藏的回调。 |
 | [AVSession_ErrCode OH_AVSession_UnregisterToggleFavoriteCallback(OH_AVSession\* avsession, OH_AVSessionCallback_OnToggleFavorite callback)](#oh_avsession_unregistertogglefavoritecallback) | - | 取消设置收藏的回调。 |
 | [AVSession_ErrCode OH_AVSession_RegisterOutputDeviceChangeCallback(OH_AVSession\* avsession, OH_AVSessionCallback_OutputDeviceChange callback)](#oh_avsession_registeroutputdevicechangecallback) | - | 注册设备变化的回调。 |
+| [typedef AVSessionCallback_Result (\*OH_AVSessionCallback_SessionOccupiedLost)(OH_AVSession \*session, const char\* moduleName)](#oh_avsessioncallback_sessionoccupiedlost) | OH_AVSessionCallback_SessionOccupiedLost | 设置监听当前媒体会话是否被抢占的回调。 |
+| [AVSession_ErrCode OH_AVSession_RegisterOccupiedLost(OH_AVSession \*avsession, OH_AVSessionCallback_SessionOccupiedLost callback)](#oh_avsession_registeroccupiedlost) | - | 设置监听当前的媒体会话是否被抢占。 |
+| [AVSession_ErrCode OH_AVSession_UnregisterOccupiedLost(OH_AVSession \*avsession, OH_AVSessionCallback_SessionOccupiedLost callback)](#oh_avsession_unregisteroccupiedlost) | - | 取消监听当前的媒体会话是否被抢占。 |
 | [AVSession_ErrCode OH_AVSession_UnregisterOutputDeviceChangeCallback(OH_AVSession\* avsession, OH_AVSessionCallback_OutputDeviceChange callback)](#oh_avsession_unregisteroutputdevicechangecallback) | - | 取消注册设备变化的回调。 |
 | [AVSession_ErrCode OH_AVSession_AcquireSession(const char\* sessionTag, const char\* bundleName, const char\* abilityName, OH_AVSession\*\* avsession)](#oh_avsession_acquiresession) | - | 获取已经存在的媒体会话对象。 当不再使用媒体会话对象时，调用[OH_AVSession_Destroy](capi-native-avsession-h.md#oh_avsession_destroy)进行释放。 |
 | [AVSession_ErrCode OH_AVSession_CreateAVCastController(OH_AVSession\* avsession, OH_AVCastController\*\* avcastcontroller)](#oh_avsession_createavcastcontroller) | - | 创建投播控制器对象。 当投播控制器对象不再使用时，调用[OH_AVCastController_Destroy](capi-native-avcastcontroller-h.md#oh_avcastcontroller_destroy)进行释放。 |
 | [AVSession_ErrCode OH_AVSession_StopCasting(OH_AVSession\* avsession)](#oh_avsession_stopcasting) | - | 停止当前投播并断开设备连接。 |
 | [AVSession_ErrCode OH_AVSession_AcquireOutputDevice(OH_AVSession\* avsession, AVSession_OutputDeviceInfo\*\* outputDeviceInfo)](#oh_avsession_acquireoutputdevice) | - | 获取当前输出设备。 |
 | [AVSession_ErrCode OH_AVSession_ReleaseOutputDevice(OH_AVSession\* avsession, AVSession_OutputDeviceInfo \*outputDeviceInfo)](#oh_avsession_releaseoutputdevice) | - | 释放输出设备对象。 |
+| [AVSession_ErrCode OH_AVSession_Occupy(OH_AVSession \*avsession, char \*moduleName)](#oh_avsession_occupy) | - | 抢占媒体会话对象。当一个进程已有媒体会话时，该进程无法再创建新的媒体会话。 若此时需要为本进程已创建的媒体会话设置其他媒体信息，且无法通过进程内通信告知创建媒体会话的模块销毁媒体会话时， 可以通过该接口获取媒体会话的所有权，进行媒体信息设置等操作。 |
 
 ## 函数说明
 
@@ -967,6 +971,87 @@ AVSession_ErrCode OH_AVSession_RegisterOutputDeviceChangeCallback(OH_AVSession* 
 | -- | -- |
 | [AVSession_ErrCode](capi-native-avsession-errors-h.md#avsession_errcode) | AV_SESSION_ERR_SUCCESS：函数执行成功。\n AV_SESSION_ERR_SERVICE_EXCEPTION：会话服务异常。\n AV_SESSION_ERR_INVALID_PARAMETER：\n 1. 参数avsession为nullptr。\n 2. 参数callback为nullptr。 |
 
+### OH_AVSessionCallback_SessionOccupiedLost()
+
+```c
+typedef AVSessionCallback_Result (*OH_AVSessionCallback_SessionOccupiedLost)(OH_AVSession *session, const char* moduleName)
+```
+
+**描述：**
+
+设置监听当前媒体会话是否被抢占的回调。
+
+<!--Device-typedef AVSessionCallback_Result (*OH_AVSessionCallback_SessionOccupiedLost)(OH_AVSession *session, const char* moduleName)--><!--Device-typedef AVSessionCallback_Result (*OH_AVSessionCallback_SessionOccupiedLost)(OH_AVSession *session, const char* moduleName)-End-->
+
+**系统能力：** SystemCapability.Multimedia.AVSession.Core
+
+**起始版本：** 26.1.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| [OH_AVSession](capi-ohavsession-oh-avsession.md) \*session | [in] 媒体会话对象。 |
+| const char\* moduleName | [in] 本次抢占媒体会话的模块名。 |
+
+### OH_AVSession_RegisterOccupiedLost()
+
+```c
+AVSession_ErrCode OH_AVSession_RegisterOccupiedLost(OH_AVSession *avsession, OH_AVSessionCallback_SessionOccupiedLost callback)
+```
+
+**描述：**
+
+设置监听当前的媒体会话是否被抢占。
+
+<!--Device-AVSession_ErrCode OH_AVSession_RegisterOccupiedLost(OH_AVSession *avsession, OH_AVSessionCallback_SessionOccupiedLost callback)--><!--Device-AVSession_ErrCode OH_AVSession_RegisterOccupiedLost(OH_AVSession *avsession, OH_AVSessionCallback_SessionOccupiedLost callback)-End-->
+
+**系统能力：** SystemCapability.Multimedia.AVSession.Core
+
+**起始版本：** 26.1.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| [OH_AVSession](capi-ohavsession-oh-avsession.md) \*avsession | [in] 媒体会话对象。 |
+| [OH_AVSessionCallback_SessionOccupiedLost](capi-native-avsession-h.md#oh_avsessioncallback_sessionoccupiedlost) callback | [in] 媒体会话被抢占的回调。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| -- | -- |
+| [AVSession_ErrCode](capi-native-avsession-errors-h.md#avsession_errcode) | 返回状态码：<ul> <li>[AV_SESSION_ERR_SUCCESS](capi-native-avsession-errors-h.md#avsession_errcode): 函数执行成功。</li> <li>[AV_SESSION_ERR_SERVICE_EXCEPTION](capi-native-avsession-errors-h.md#avsession_errcode): 会话服务异常。</li> <li>[AV_SESSION_ERR_INVALID_PARAMETER](capi-native-avsession-errors-h.md#avsession_errcode):</li> <li>1. 参数avsession为nullptr。</li> <li>2. 参数callback为nullptr。</li> </ul> |
+
+### OH_AVSession_UnregisterOccupiedLost()
+
+```c
+AVSession_ErrCode OH_AVSession_UnregisterOccupiedLost(OH_AVSession *avsession, OH_AVSessionCallback_SessionOccupiedLost callback)
+```
+
+**描述：**
+
+取消监听当前的媒体会话是否被抢占。
+
+<!--Device-AVSession_ErrCode OH_AVSession_UnregisterOccupiedLost(OH_AVSession *avsession, OH_AVSessionCallback_SessionOccupiedLost callback)--><!--Device-AVSession_ErrCode OH_AVSession_UnregisterOccupiedLost(OH_AVSession *avsession, OH_AVSessionCallback_SessionOccupiedLost callback)-End-->
+
+**系统能力：** SystemCapability.Multimedia.AVSession.Core
+
+**起始版本：** 26.1.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| [OH_AVSession](capi-ohavsession-oh-avsession.md) \*avsession | [in] 媒体会话对象。 |
+| [OH_AVSessionCallback_SessionOccupiedLost](capi-native-avsession-h.md#oh_avsessioncallback_sessionoccupiedlost) callback | [in] 媒体会话被抢占的回调。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| -- | -- |
+| [AVSession_ErrCode](capi-native-avsession-errors-h.md#avsession_errcode) | 返回状态码：<ul> <li>[AV_SESSION_ERR_SUCCESS](capi-native-avsession-errors-h.md#avsession_errcode): 函数执行成功。</li> <li>[AV_SESSION_ERR_SERVICE_EXCEPTION](capi-native-avsession-errors-h.md#avsession_errcode): 会话服务异常。</li> <li>[AV_SESSION_ERR_INVALID_PARAMETER](capi-native-avsession-errors-h.md#avsession_errcode):</li> <li>1. 参数avsession为nullptr。</li> <li>2. 参数callback为nullptr。</li> </ul> |
+
 ### OH_AVSession_UnregisterOutputDeviceChangeCallback()
 
 ```c
@@ -1141,5 +1226,34 @@ AVSession_ErrCode OH_AVSession_ReleaseOutputDevice(OH_AVSession* avsession, AVSe
 | 类型 | 说明 |
 | -- | -- |
 | [AVSession_ErrCode](capi-native-avsession-errors-h.md#avsession_errcode) | AV_SESSION_ERR_SUCCESS：函数执行成功。\n AV_SESSION_ERR_INVALID_PARAMETER：\n 1. 参数avsession为nullptr。\n 2. 参数outputDeviceInfo为nullptr。 |
+
+### OH_AVSession_Occupy()
+
+```c
+AVSession_ErrCode OH_AVSession_Occupy(OH_AVSession *avsession, char *moduleName)
+```
+
+**描述：**
+
+抢占媒体会话对象。当一个进程已有媒体会话时，该进程无法再创建新的媒体会话。 若此时需要为本进程已创建的媒体会话设置其他媒体信息，且无法通过进程内通信告知创建媒体会话的模块销毁媒体会话时， 可以通过该接口获取媒体会话的所有权，进行媒体信息设置等操作。
+
+<!--Device-AVSession_ErrCode OH_AVSession_Occupy(OH_AVSession *avsession, char *moduleName)--><!--Device-AVSession_ErrCode OH_AVSession_Occupy(OH_AVSession *avsession, char *moduleName)-End-->
+
+**系统能力：** SystemCapability.Multimedia.AVSession.Core
+
+**起始版本：** 26.1.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| [OH_AVSession](capi-ohavsession-oh-avsession.md) \*avsession | [in] 媒体会话对象。 |
+| char \*moduleName | [in] 抢占媒体会话的模块名。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| -- | -- |
+| [AVSession_ErrCode](capi-native-avsession-errors-h.md#avsession_errcode) | 返回状态码：<ul> <li>[AV_SESSION_ERR_SUCCESS](capi-native-avsession-errors-h.md#avsession_errcode): 函数执行成功。</li> <li>[AV_SESSION_ERR_INVALID_PARAMETER](capi-native-avsession-errors-h.md#avsession_errcode):</li> <li>1. 参数avsession为nullptr。</li> <li>2. 参数moduleName为nullptr。</li> </ul> |
 
 

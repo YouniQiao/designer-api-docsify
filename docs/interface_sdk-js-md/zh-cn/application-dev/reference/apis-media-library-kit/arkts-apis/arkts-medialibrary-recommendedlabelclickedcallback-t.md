@@ -4,7 +4,7 @@
 export type RecommendedLabelClickedCallback = (recommendedLabel: RecommendedLabel) => void
 ```
 
-onRequestLabelClicked事件的回调。
+推荐标签点击事件的回调。
 
 **起始版本：** 26.1.0
 
@@ -20,4 +20,4 @@ onRequestLabelClicked事件的回调。
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| recommendedLabel | [RecommendedLabel](arkts-medialibrary-file-photopickercomponent-recommendedlabel-c.md) | 是 |  |
+| recommendedLabel | [RecommendedLabel](arkts-medialibrary-file-photopickercomponent-recommendedlabel-c.md) | 是 | 用户点击的推荐标签。 |

@@ -16,7 +16,7 @@ function unregisterConversationListener(bundleName: string, abilityName: string)
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC and ohos.permission.sec.ACCESS_UDID
+**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

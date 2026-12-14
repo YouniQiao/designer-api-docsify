@@ -325,7 +325,7 @@ readDataFromAshmem(size: number, offset: number): ArrayBuffer
 
 > **说明：** 
 > 
-> 对Ashmem对象进行写操作时，需要先调用[mapReadWriteAshmem](#mapreadwriteashmem)进行映射。
+> 对Ashmem对象进行读操作时，需要先调用[mapReadWriteAshmem](#mapreadwriteashmem)进行映射。
 
 **起始版本：** 11
 
@@ -735,7 +735,7 @@ readAshmem(size: number, offset: number): number[]
 
 > **说明：** 
 > 
-> 对Ashmem对象进行写操作时，需要先调用[mapReadWriteAshmem](#mapreadwriteashmem)进行映射。
+> 对Ashmem对象进行读操作时，需要先调用[mapReadWriteAshmem](#mapreadwriteashmem)进行映射。
 
 **起始版本：** 9
 
@@ -798,7 +798,7 @@ readFromAshmem(size: number, offset: number): number[]
 
 > **说明：** 
 > 
-> 对Ashmem对象进行写操作时，需要先调用[mapReadWriteAshmem](#mapreadwriteashmem)进行映射。
+> 对Ashmem对象进行读操作时，需要先调用[mapReadWriteAshmem](#mapreadwriteashmem)进行映射。
 
 **起始版本：** 8
 

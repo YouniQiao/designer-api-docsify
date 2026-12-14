@@ -24,7 +24,7 @@ import { huks } from '@kit.UniversalKeystoreKit';
 inData?: Uint8Array
 ```
 
-标签。
+输入数据。默认为undefined。
 
 **类型：** Uint8Array
 
@@ -44,7 +44,7 @@ inData?: Uint8Array
 properties?: Array<HuksParam>
 ```
 
-标签。
+属性，用于存储HuksParam的数组。默认为undefined。
 
 **类型：** Array&lt;[HuksParam](arkts-universalkeystore-huks-huksparam-i.md)&gt;
 

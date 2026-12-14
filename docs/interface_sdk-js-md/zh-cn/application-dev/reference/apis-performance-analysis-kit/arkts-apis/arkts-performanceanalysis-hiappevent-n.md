@@ -82,6 +82,7 @@ import { hiAppEvent } from '@kit.PerformanceAnalysisKit';
 | [MainThreadJankPolicy](arkts-performanceanalysis-hiappevent-mainthreadjankpolicy-i.md) | 提供主线程超时事件配置策略的定义。 |
 | [Processor](arkts-performanceanalysis-hiappevent-processor-i.md) | 可以上报事件的数据处理者对象。用于事件的上报和管理，开发者可自定义数据处理配置，满足不同的数据处理需求。 |
 | [ResourceOverlimitPolicy](arkts-performanceanalysis-hiappevent-resourceoverlimitpolicy-i.md) | 提供资源泄漏事件配置策略的定义。 |
+| [ScrollJankPolicy](arkts-performanceanalysis-hiappevent-scrolljankpolicy-i.md) | 滑动卡顿事件配置策略。 |
 | [TriggerCondition](arkts-performanceanalysis-hiappevent-triggercondition-i.md) | 提供设置[Watcher](arkts-performanceanalysis-hiappevent-watcher-i.md)的onTrigger回调触发条件的参数选项。 |
 | [Watcher](arkts-performanceanalysis-hiappevent-watcher-i.md) | 提供事件观察者的参数选项。用于配置和管理事件的观察者，实现对特定事件的监听和处理。 |
 

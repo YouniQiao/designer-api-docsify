@@ -91,6 +91,26 @@ Extra image information of the live view. This parameter is left empty by defaul
 
 **System API:** This is a system API.
 
+## replyButtons
+
+```TypeScript
+replyButtons?: Array<NotificationActionButton>
+```
+
+Reply buttons of the live view notification.
+
+**Type:** Array&lt;[NotificationActionButton](arkts-notification-notificationactionbutton-i.md)&gt;
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-NotificationLiveViewContent-replyButtons?: Array<NotificationActionButton>--><!--Device-NotificationLiveViewContent-replyButtons?: Array<NotificationActionButton>-End-->
+
+**System capability:** SystemCapability.Notification.Notification
+
+**System API:** This is a system API.
+
 ## status
 
 ```TypeScript

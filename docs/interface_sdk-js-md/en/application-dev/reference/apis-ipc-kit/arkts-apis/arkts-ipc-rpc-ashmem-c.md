@@ -328,7 +328,7 @@ Reads data from the shared file associated with this **Ashmem** object.
 
 > **NOTE:** 
 > 
-> Before writing an **Ashmem** object, you need to call
+> Before reading an **Ashmem** object, you need to call
 > [mapReadWriteAshmem](#mapreadwriteashmem) for mapping.
 
 **Since:** 11
@@ -740,7 +740,7 @@ Reads data from the shared file associated with this **Ashmem** object.
 
 > **NOTE:** 
 > 
-> - Before writing an **Ashmem** object, you need to call [mapReadWriteAshmem](#mapreadwriteashmem) for mapping.
+> - Before reading an **Ashmem** object, you need to call [mapReadWriteAshmem](#mapreadwriteashmem) for mapping.
 
 **Since:** 9
 
@@ -803,7 +803,7 @@ Reads data from the shared file associated with this **Ashmem** object.
 
 > **NOTE:** 
 > 
-> - Before writing an **Ashmem** object, you need to call [mapReadWriteAshmem](#mapreadwriteashmem) for mapping.
+> - Before reading an **Ashmem** object, you need to call [mapReadWriteAshmem](#mapreadwriteashmem) for mapping.
 
 **Since:** 8
 

@@ -100,9 +100,14 @@ deleteData(dataType: DataType, data: Object): void
 enterSearchPage(): Promise<void>
 ```
 
-进入Picker的搜索页面。
+进入图片选择器组件搜索推荐页面。
 
-呼叫生效的前提条件：-picker已经被初始化（onPickerControllerReady已经被调用）。-选择器选项`isSearchSupported`设置为`false`。
+**说明：** 
+- 图片选择器组件已完成初始化，即[onPickerControllerReady](arkts-medialibrary-file-photopickercomponent-photopickercomponent-s.md#onpickercontrollerready)
+回调已被触发。  
+- 图片选择器组件选项isSearchSupported设置为false，即搜索框由应用自绘。
+
+调用成功后，图片选择器组件进入搜索状态并显示搜索推荐页面，同时触发[onPickerStateChanged](arkts-medialibrary-file-photopickercomponent-photopickercomponent-s.md#onpickerstatechanged)回调，参数为[PickerState.SEARCH](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#search)。
 
 **起始版本：** 26.1.0
 
@@ -118,13 +123,13 @@ enterSearchPage(): Promise<void>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | 不返回任何值的Promise。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [23800202](../errorcode-medialibrary.md#23800202-非法场景调用错误) | Invalid call context. That is, one of the following conditions is met:         1. The picker is not ready (onPickerControllerReady has not been invoked).         2. The search UI is rendered by the picker itself (that is, `isSearchSupported` is set to `true`).         3. The picker is in the photo browsing view. |
+| [23800202](../errorcode-medialibrary.md#23800202-非法场景调用错误) | Invalid call context. Possible causes:<br>         1. The picker is not ready (onPickerControllerReady has not been invoked).<br>         2. The search UI is rendered by the picker itself (that is, `isSearchSupported` is set to `true`).<br>         3. The picker is in the photo browsing view. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
 
 ## exitPhotoBrowser
@@ -153,9 +158,12 @@ exitPhotoBrowser(): void
 exitSearchPage(): Promise<void>
 ```
 
-退出搜索页面，选择器返回默认相册网格。
+退出搜索页面，图片选择器组件返回首页宫格界面。
 
-前提条件：-选择器当前处于搜索状态（PickerState.SEARCH）。
+**说明：** 
+- 图片选择器组件当前处于搜索状态，即[PickerState.SEARCH](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#search)。
+
+调用成功后，图片选择器组件返回首页宫格界面，同时触发[onPickerStateChanged](arkts-medialibrary-file-photopickercomponent-photopickercomponent-s.md#onpickerstatechanged)回调，参数为[PickerState.DEFAULT](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#default)。
 
 **起始版本：** 26.1.0
 
@@ -171,7 +179,7 @@ exitSearchPage(): Promise<void>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | 不返回任何值的Promise。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
@@ -186,9 +194,10 @@ exitSearchPage(): Promise<void>
 navigateBackInSearchPage(): Promise<void>
 ```
 
-Navigates back one level within the search page.在搜索页面中返回一层。第一个调用从搜索结果页面返回到搜索推荐页面。并且随后的调用从搜索推荐页面返回到默认的相册网格（相当于exitSearch）。
+在搜索页面中返回上一级。等同于返回操作。
 
-前提条件：-选择器当前处于搜索状态（PickerState.SEARCH）。
+**说明：** 
+- 图片选择器组件当前处于搜索状态，即[PickerState.SEARCH](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#search)。
 
 **起始版本：** 26.1.0
 
@@ -204,7 +213,7 @@ Navigates back one level within the search page.在搜索页面中返回一层�
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | 不返回任何值的Promise。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
@@ -307,9 +316,12 @@ saveTrustedPhotoAssetsEx(trustedUris: Array<string>,settings?: Array<photoAccess
 search(searchInfo: SearchInfo): Promise<void>
 ```
 
-使用给定的搜索信息调用选择器搜索功能。picker显示搜索结果页面和onPickerStateChanged回调如果选择器尚未处于搜索状态，则使用PickerState.SEARCH调用。
+根据给定搜索信息触发图片选择器组件搜索，Picker内显示搜索结果页面。
 
-前提条件：-选择器当前处于搜索状态（PickerState.SEARCH）。如果picker处于默认状态，则先调用enterSearch。-`searchInfo.text`和`searchInfo.smartEntityIds`至少有一个为非空。
+**说明：** 
+- 图片选择器组件当前处于搜索状态，即[PickerState.SEARCH](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#search)。
+若图片选择器组件处于默认状态，需先调用[enterSearchPage](#entersearchpage)进入搜索状态。  
+- 搜索信息[searchInfo](arkts-medialibrary-file-photopickercomponent-searchinfo-c.md)不为空。
 
 **起始版本：** 26.1.0
 
@@ -325,13 +337,13 @@ search(searchInfo: SearchInfo): Promise<void>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| searchInfo | [SearchInfo](arkts-medialibrary-file-photopickercomponent-searchinfo-c.md) | 是 | 搜索信息。 |
+| searchInfo | [SearchInfo](arkts-medialibrary-file-photopickercomponent-searchinfo-c.md) | 是 | 搜索信息，包含搜索文本与智能实体ID列表。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | 不返回任何值的Promise。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 

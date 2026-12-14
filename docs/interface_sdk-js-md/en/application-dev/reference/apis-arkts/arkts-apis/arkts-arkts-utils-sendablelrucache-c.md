@@ -339,7 +339,7 @@ Adds a key-value pair to the SendableLruCache.
 
 | Type | Description |
 | --- | --- |
-| V | The value associated with the added key or the original value if the key to add already exists. |
+| V | The value associated with the added key or the value passed in if the key to add already exists. |
 
 ## remove
 

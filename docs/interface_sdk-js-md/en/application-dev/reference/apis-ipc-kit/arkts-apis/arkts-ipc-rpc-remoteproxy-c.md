@@ -138,7 +138,7 @@ Obtains the **LocalInterface** object of an interface token.
 | Error Code ID | Error Message |
 | --- | --- |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | check param failed |
-| [1900006](../errorcode-rpc.md#1900006-ipc-object-permission-error) | Operation allowed only for the remote object. |
+| [1900006](../errorcode-rpc.md#1900006-ipc-object-permission-error-only-for-the-remoteobject-object) | Operation allowed only for the remote object. |
 
 **Examples**
 

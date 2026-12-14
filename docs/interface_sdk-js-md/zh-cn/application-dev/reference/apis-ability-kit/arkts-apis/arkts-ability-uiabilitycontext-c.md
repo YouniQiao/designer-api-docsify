@@ -2326,7 +2326,7 @@ export default class EntryAbility extends UIAbility {
 showAbility(params: ShowParams): Promise<void>
 ```
 
-显示了这种UIAability。该接口使用promise返回结果。它只能在主线程上调用。调用该接口前，请确保应用已添加到状态栏中。该接口只能在PC二合一设备和平板电脑上正常调用。在其他设备上，它返回错误代码801.。**系统能力**:SystemCapability.Ability.AbilityRuntime.Core
+显示了这种UIAbility。该接口使用promise返回结果。它只能在主线程上调用。调用该接口前，请确保应用已添加到状态栏中。该接口只能在PC二合一设备和平板电脑上正常调用。在其他设备上，它返回错误代码801.。**系统能力**:SystemCapability.Ability.AbilityRuntime.Core
 
 **起始版本：** 26.1.0
 

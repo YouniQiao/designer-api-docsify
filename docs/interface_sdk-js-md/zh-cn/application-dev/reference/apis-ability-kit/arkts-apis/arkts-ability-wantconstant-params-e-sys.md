@@ -54,7 +54,7 @@ ASSERT_FAULT_SESSION_ID = 'ohos.ability.params.asssertFaultSessionId'
 BACKGROUND_PROCESS_PROMOTE_PRIORITY = 'ohos.param.promoteBackgroundProcessPriority'
 ```
 
-启动或连接业务扩展能力时，优先提升标志位。设置该参数后，系统将提升目标业务扩展流程的优先级。调用方必须具有ohos.permission.PROMOTE_SERVICE_EXTENSION_PRIORITY权限，否则这参数将被忽略。
+启动或连接业务扩展能力时，优先提升标志位。设置该参数后，系统将提升目标业务扩展流程的优先级。调用方必须具有ohos.permission.PROMOTE_BACKGROUND_PROCESS_PRIORITY权限，否则此参数将被忽略。
 
 **起始版本：** 26.1.0
 

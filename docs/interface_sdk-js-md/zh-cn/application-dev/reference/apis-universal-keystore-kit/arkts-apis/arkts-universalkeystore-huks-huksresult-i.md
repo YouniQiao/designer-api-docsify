@@ -34,7 +34,7 @@ import { huks } from '@kit.UniversalKeystoreKit';
 certChains?: Array<string>
 ```
 
-原为预留字段。
+表示证书链数据。默认为空。
 
 **说明：** 从API version 9开始废弃，无替代接口。
 
@@ -54,7 +54,7 @@ certChains?: Array<string>
 errorCode: number
 ```
 
-原为预留字段。
+表示错误码。
 
 **说明：** 从API version 9开始废弃，无替代接口。
 
@@ -74,7 +74,7 @@ errorCode: number
 outData?: Uint8Array
 ```
 
-原为预留字段。
+表示输出数据。默认为空。
 
 **说明：** 从API version 9开始废弃，无替代接口。
 
@@ -94,7 +94,7 @@ outData?: Uint8Array
 properties?: Array<HuksParam>
 ```
 
-原为预留字段。
+表示属性信息。默认为空。
 
 **说明：** 从API version 9开始废弃，无替代接口。
 

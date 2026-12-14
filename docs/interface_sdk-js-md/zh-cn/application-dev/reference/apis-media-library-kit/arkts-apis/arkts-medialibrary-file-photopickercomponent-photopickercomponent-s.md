@@ -292,7 +292,7 @@ onPickerControllerReady?: () => void
 onPickerStateChanged?: PickerStateChangedCallback
 ```
 
-当选择器状态在默认状态和搜索状态之间更改时调用。初始状态为PickerState.DEFAULT。
+图片选择器组件在默认状态与搜索状态之间切换时产生的回调事件。触发时机：进入或退出搜索状态后触发。图片选择器组件初始状态为[PickerState.DEFAULT](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#default)；进入搜索状态时，回调参数为[PickerState.SEARCH](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#search)；返回首页宫格界面时，回调参数为[PickerState.DEFAULT](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#default)。
 
 **类型：** [PickerStateChangedCallback](arkts-medialibrary-pickerstatechangedcallback-t.md)
 
@@ -332,7 +332,7 @@ onPinchGridSwitched?: PinchGridSwitchedCallback
 onRecommendedLabelClicked?: RecommendedLabelClickedCallback
 ```
 
-当用户在搜索页面点击推荐标签时调用。标签可以是纯文本标签，也可以是智能实体标签。第三方应用可以使用回调payload来渲染自己的搜索框。
+用户在搜索推荐页面点击推荐标签时产生的回调事件。点击后，可通过回调参数中的[RecommendedLabel#smartEntity](arkts-medialibrary-file-photopickercomponent-recommendedlabel-c.md#smartentity)获取推荐的智能实体，在调用[search](arkts-medialibrary-file-photopickercomponent-pickercontroller-c.md#search)时通过传入智能实体[id](arkts-medialibrary-file-photopickercomponent-smartentity-c.md#id)执行关联搜索。
 
 **类型：** [RecommendedLabelClickedCallback](arkts-medialibrary-recommendedlabelclickedcallback-t.md)
 

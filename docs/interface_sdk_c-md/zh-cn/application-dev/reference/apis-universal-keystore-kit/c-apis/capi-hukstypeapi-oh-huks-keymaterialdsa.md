@@ -25,7 +25,7 @@ typedef struct OH_Huks_KeyMaterialDsa {...} OH_Huks_KeyMaterialDsa
 | 名称 | 描述 |
 | -- | -- |
 | enum [OH_Huks_KeyAlg](capi-native-huks-type-h.md#oh_huks_keyalg) keyAlg | 密钥的算法类型。<br>**起始版本：** 9<br><!--Device-enum OH_Huks_KeyAlg keyAlg--><!--Device-enum OH_Huks_KeyAlg keyAlg-End--> |
-| uint32_t keySize | 密钥的长度，单位：Bit。<br>**起始版本：** 9<br><!--Device-uint32_t keySize--><!--Device-uint32_t keySize-End--> |
+| uint32_t keySize | 密钥的长度，单位：bit。<br>**起始版本：** 9<br><!--Device-uint32_t keySize--><!--Device-uint32_t keySize-End--> |
 | uint32_t xSize | x值的长度，单位：Byte。<br>**起始版本：** 9<br><!--Device-uint32_t xSize--><!--Device-uint32_t xSize-End--> |
 | uint32_t ySize | y值的长度，单位：Byte。<br>**起始版本：** 9<br><!--Device-uint32_t ySize--><!--Device-uint32_t ySize-End--> |
 | uint32_t pSize | p值的长度，单位：Byte。<br>**起始版本：** 9<br><!--Device-uint32_t pSize--><!--Device-uint32_t pSize-End--> |

@@ -2297,7 +2297,7 @@ Shows this UIAbility. This API uses a promise to return the result. It can be ca
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| params | [ShowParams](../../apis-default/arkts-apis/arkts-app-ability-showparams-showparams-c.md) | Yes | Parameters used for showing the UIAbility. |
+| params | [ShowParams](arkts-ability-app-ability-showparams-showparams-c.md) | Yes | Parameters used for showing the UIAbility. |
 
 **Return value:**
 

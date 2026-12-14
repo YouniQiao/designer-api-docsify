@@ -66,7 +66,7 @@ backgroundColor?: string
 
 图片选择器组件宫格页面背景色。格式为8位十六进制颜色代码。前2位表示透明度，后6位表示RGB颜色值。
 
-示例：'#FFFFFFFF'表示白色不透明背景。
+示例：“#FFFFFFFF”表示白色不透明背景。
 
 **类型：** string
 

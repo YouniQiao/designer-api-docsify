@@ -4,7 +4,7 @@
 export declare class SearchInfo
 ```
 
-用于调用picker搜索能力的搜索信息。`text`和`smartEntityIds`中至少有一个必须为非空，否则将抛出错误。
+搜索信息，用于调用[search](arkts-medialibrary-file-photopickercomponent-pickercontroller-c.md#search)接口执行图片选择器组件搜索。
 
 **起始版本：** 26.1.0
 
@@ -24,7 +24,7 @@ import { PhotoPickerComponent, PickerController, PickerOptions, DataType, BaseIt
 smartEntityIds?: Array<number>
 ```
 
-从推荐标签回调中获取的智能实体id列表。每个id仅在当前picker会话生命周期内有效。
+智能实体ID列表，ID来源于推荐标签回调[onRecommendedLabelClicked](arkts-medialibrary-file-photopickercomponent-photopickercomponent-s.md#onrecommendedlabelclicked)返回的[SmartEntity#id](arkts-medialibrary-file-photopickercomponent-smartentity-c.md#id)。每个ID仅在当前图片选择器组件会话生命周期内有效。
 
 **类型：** Array&lt;number&gt;
 
@@ -44,7 +44,7 @@ smartEntityIds?: Array<number>
 text?: string
 ```
 
-用户键入的搜索文本。如果同时提供了`text`和`smartEntityIds`，则选择器将使用组合条件进行搜索。
+搜索文本。
 
 **类型：** string
 

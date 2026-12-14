@@ -4,7 +4,7 @@
 export declare class RecommendedLabel
 ```
 
-用户在搜索页面点击的推荐标签。推荐标签要么是纯文本标签（只提供`text`）或智能实体标签（提供了`smartEntity`）。这两种情况是互斥的。
+搜索推荐页面展示的推荐标签，用户点击后通过[onRecommendedLabelClicked](arkts-medialibrary-file-photopickercomponent-photopickercomponent-s.md#onrecommendedlabelclicked)回调返回给应用。
 
 **起始版本：** 26.1.0
 
@@ -24,7 +24,7 @@ import { PhotoPickerComponent, PickerController, PickerOptions, DataType, BaseIt
 smartEntity?: SmartEntity
 ```
 
-智能实体，关联搜索生成标签时应用。
+标签关联的智能实体。可通过智能实体[id](arkts-medialibrary-file-photopickercomponent-smartentity-c.md#id)执行关联搜索。
 
 **类型：** [SmartEntity](arkts-medialibrary-file-photopickercomponent-smartentity-c.md)
 

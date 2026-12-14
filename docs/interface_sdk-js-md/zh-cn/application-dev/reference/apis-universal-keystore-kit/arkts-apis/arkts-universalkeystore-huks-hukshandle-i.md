@@ -14,7 +14,7 @@ huks Handle结构体。
 
 **废弃版本：** 9
 
-**替代接口：** null
+**替代接口：** [HuksSessionHandle](arkts-universalkeystore-huks-hukssessionhandle-i.md)
 
 <!--Device-huks-export interface HuksHandle--><!--Device-huks-export interface HuksHandle-End-->
 
@@ -32,7 +32,7 @@ import { huks } from '@kit.UniversalKeystoreKit';
 errorCode: number
 ```
 
-原为预留字段。
+表示错误码。
 
 **说明：** 从API version 9开始废弃，无替代接口。
 
@@ -52,7 +52,7 @@ errorCode: number
 handle: number
 ```
 
-原为预留字段。
+表示无符号整数类型的handle值。
 
 **说明：** 从API version 9开始废弃，无替代接口。
 
@@ -72,7 +72,7 @@ handle: number
 token?: Uint8Array
 ```
 
-原为预留字段。
+表示[init]操作之后获取到的challenge信息。默认为空。
 
 **说明：** 从API version 9开始废弃，无替代接口。
 

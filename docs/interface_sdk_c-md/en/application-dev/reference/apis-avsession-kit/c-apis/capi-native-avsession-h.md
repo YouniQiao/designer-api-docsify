@@ -57,12 +57,16 @@ Declare avsession interface.
 | [AVSession_ErrCode OH_AVSession_RegisterToggleFavoriteCallback(OH_AVSession\* avsession, OH_AVSessionCallback_OnToggleFavorite callback, void\* userData)](#oh_avsession_registertogglefavoritecallback) | - | Request to register toggle favorite callback. |
 | [AVSession_ErrCode OH_AVSession_UnregisterToggleFavoriteCallback(OH_AVSession\* avsession, OH_AVSessionCallback_OnToggleFavorite callback)](#oh_avsession_unregistertogglefavoritecallback) | - | Request to unregister toggle favorite callback. |
 | [AVSession_ErrCode OH_AVSession_RegisterOutputDeviceChangeCallback(OH_AVSession\* avsession, OH_AVSessionCallback_OutputDeviceChange callback)](#oh_avsession_registeroutputdevicechangecallback) | - | Request to register output device change callback. |
+| [typedef AVSessionCallback_Result (\*OH_AVSessionCallback_SessionOccupiedLost)(OH_AVSession \*session, const char\* moduleName)](#oh_avsessioncallback_sessionoccupiedlost) | OH_AVSessionCallback_SessionOccupiedLost | Sets the callback for listening on whether the current media session is preempted. |
+| [AVSession_ErrCode OH_AVSession_RegisterOccupiedLost(OH_AVSession \*avsession, OH_AVSessionCallback_SessionOccupiedLost callback)](#oh_avsession_registeroccupiedlost) | - | This command is used to set whether the current media session is preempted. |
+| [AVSession_ErrCode OH_AVSession_UnregisterOccupiedLost(OH_AVSession \*avsession, OH_AVSessionCallback_SessionOccupiedLost callback)](#oh_avsession_unregisteroccupiedlost) | - | This command is used to cancel the monitoring on whether the current media session is preempted. |
 | [AVSession_ErrCode OH_AVSession_UnregisterOutputDeviceChangeCallback(OH_AVSession\* avsession, OH_AVSessionCallback_OutputDeviceChange callback)](#oh_avsession_unregisteroutputdevicechangecallback) | - | Request to unregister output device change callback. |
 | [AVSession_ErrCode OH_AVSession_AcquireSession(const char\* sessionTag, const char\* bundleName, const char\* abilityName, OH_AVSession\*\* avsession)](#oh_avsession_acquiresession) | - | Request to acquire an AVSession instance if already created. Call [OH_AVSession_Destroy](capi-native-avsession-h.md#oh_avsession_destroy) to release the OH_AVSession when it is not used anymore. |
 | [AVSession_ErrCode OH_AVSession_CreateAVCastController(OH_AVSession\* avsession, OH_AVCastController\*\* avcastcontroller)](#oh_avsession_createavcastcontroller) | - | Create an AVCastController object. Call [OH_AVCastController_Destroy](capi-native-avcastcontroller-h.md#oh_avcastcontroller_destroy) to release the OH_AVCastController when it is not used anymore. |
 | [AVSession_ErrCode OH_AVSession_StopCasting(OH_AVSession\* avsession)](#oh_avsession_stopcasting) | - | Request to stop current cast and disconnect device connection. |
 | [AVSession_ErrCode OH_AVSession_AcquireOutputDevice(OH_AVSession\* avsession, AVSession_OutputDeviceInfo\*\* outputDeviceInfo)](#oh_avsession_acquireoutputdevice) | - | Acquire current output device. |
 | [AVSession_ErrCode OH_AVSession_ReleaseOutputDevice(OH_AVSession\* avsession, AVSession_OutputDeviceInfo \*outputDeviceInfo)](#oh_avsession_releaseoutputdevice) | - | Release outputDeviceInfo object. |
+| [AVSession_ErrCode OH_AVSession_Occupy(OH_AVSession \*avsession, char \*moduleName)](#oh_avsession_occupy) | - | Preempts a media session object. If a process has a media session, the process cannot create a new media session. If other media information needs to be set for a media session created by the process and the module that creates the media session cannot be notified through intra-process communication to destroy the media session, this interface can be used to obtain the ownership of the media session and perform operations such as media information setting. |
 
 ## Function description
 
@@ -967,6 +971,87 @@ Request to register output device change callback.
 | -- | -- |
 | [AVSession_ErrCode](capi-native-avsession-errors-h.md#avsession_errcode) | Function result code: [AV_SESSION_ERR_SUCCESS](capi-native-avsession-errors-h.md#avsession_errcode) If the execution is successful. [AV_SESSION_ERR_SERVICE_EXCEPTION](capi-native-avsession-errors-h.md#avsession_errcode) Internal server error. [AV_SESSION_ERR_INVALID_PARAMETER](capi-native-avsession-errors-h.md#avsession_errcode) 1. The param of avsession is nullptr. 2. The param of callback is nullptr. |
 
+### OH_AVSessionCallback_SessionOccupiedLost()
+
+```c
+typedef AVSessionCallback_Result (*OH_AVSessionCallback_SessionOccupiedLost)(OH_AVSession *session, const char* moduleName)
+```
+
+**Description**
+
+Sets the callback for listening on whether the current media session is preempted.
+
+<!--Device-typedef AVSessionCallback_Result (*OH_AVSessionCallback_SessionOccupiedLost)(OH_AVSession *session, const char* moduleName)--><!--Device-typedef AVSessionCallback_Result (*OH_AVSessionCallback_SessionOccupiedLost)(OH_AVSession *session, const char* moduleName)-End-->
+
+**System capability**: SystemCapability.Multimedia.AVSession.Core
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_AVSession](capi-ohavsession-oh-avsession.md) \*session | [in] Media session object. |
+| const char\* moduleName | [in] Name of the module that preempts the media session. |
+
+### OH_AVSession_RegisterOccupiedLost()
+
+```c
+AVSession_ErrCode OH_AVSession_RegisterOccupiedLost(OH_AVSession *avsession, OH_AVSessionCallback_SessionOccupiedLost callback)
+```
+
+**Description**
+
+This command is used to set whether the current media session is preempted.
+
+<!--Device-AVSession_ErrCode OH_AVSession_RegisterOccupiedLost(OH_AVSession *avsession, OH_AVSessionCallback_SessionOccupiedLost callback)--><!--Device-AVSession_ErrCode OH_AVSession_RegisterOccupiedLost(OH_AVSession *avsession, OH_AVSessionCallback_SessionOccupiedLost callback)-End-->
+
+**System capability**: SystemCapability.Multimedia.AVSession.Core
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_AVSession](capi-ohavsession-oh-avsession.md) \*avsession | [in] Media session object. |
+| [OH_AVSessionCallback_SessionOccupiedLost](capi-native-avsession-h.md#oh_avsessioncallback_sessionoccupiedlost) callback | [in] Callback when a media session is preempted. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| [AVSession_ErrCode](capi-native-avsession-errors-h.md#avsession_errcode) | Returned status code: <ul> <li>[AV_SESSION_ERR_SUCCESS](capi-native-avsession-errors-h.md#avsession_errcode): The function is executed successfully. </li> <li>[AV_SESSION_ERR_SERVICE_EXCEPTION](capi-native-avsession-errors-h.md#avsession_errcode): The session service is abnormal. </li> <li>[AV_SESSION_ERR_INVALID_PARAMETER](capi-native-avsession-errors-h.md#avsession_errcode):</li> <li>1. The value of avsession is nullptr. </li> <li>2. The callback parameter is nullptr. </li> </ul> |
+
+### OH_AVSession_UnregisterOccupiedLost()
+
+```c
+AVSession_ErrCode OH_AVSession_UnregisterOccupiedLost(OH_AVSession *avsession, OH_AVSessionCallback_SessionOccupiedLost callback)
+```
+
+**Description**
+
+This command is used to cancel the monitoring on whether the current media session is preempted.
+
+<!--Device-AVSession_ErrCode OH_AVSession_UnregisterOccupiedLost(OH_AVSession *avsession, OH_AVSessionCallback_SessionOccupiedLost callback)--><!--Device-AVSession_ErrCode OH_AVSession_UnregisterOccupiedLost(OH_AVSession *avsession, OH_AVSessionCallback_SessionOccupiedLost callback)-End-->
+
+**System capability**: SystemCapability.Multimedia.AVSession.Core
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_AVSession](capi-ohavsession-oh-avsession.md) \*avsession | [in] Media session object. |
+| [OH_AVSessionCallback_SessionOccupiedLost](capi-native-avsession-h.md#oh_avsessioncallback_sessionoccupiedlost) callback | [in] Callback when a media session is preempted. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| [AVSession_ErrCode](capi-native-avsession-errors-h.md#avsession_errcode) | Returned status code: <ul> <li>[AV_SESSION_ERR_SUCCESS](capi-native-avsession-errors-h.md#avsession_errcode): The function is executed successfully. </li> <li>[AV_SESSION_ERR_SERVICE_EXCEPTION](capi-native-avsession-errors-h.md#avsession_errcode): The session service is abnormal. </li> <li>[AV_SESSION_ERR_INVALID_PARAMETER](capi-native-avsession-errors-h.md#avsession_errcode):</li> <li>1. The value of avsession is nullptr. </li> <li>2. The callback parameter is nullptr. </li> </ul> |
+
 ### OH_AVSession_UnregisterOutputDeviceChangeCallback()
 
 ```c
@@ -1141,5 +1226,34 @@ Release outputDeviceInfo object.
 | Type | Description |
 | -- | -- |
 | [AVSession_ErrCode](capi-native-avsession-errors-h.md#avsession_errcode) | Function result code: [AV_SESSION_ERR_SUCCESS](capi-native-avsession-errors-h.md#avsession_errcode) If the execution is successful. [AV_SESSION_ERR_INVALID_PARAMETER](capi-native-avsession-errors-h.md#avsession_errcode) 1.The param of avsession is nullptr; 2.The param of outputDeviceInfo is nullptr. |
+
+### OH_AVSession_Occupy()
+
+```c
+AVSession_ErrCode OH_AVSession_Occupy(OH_AVSession *avsession, char *moduleName)
+```
+
+**Description**
+
+Preempts a media session object. If a process has a media session, the process cannot create a new media session. If other media information needs to be set for a media session created by the process and the module that creates the media session cannot be notified through intra-process communication to destroy the media session, this interface can be used to obtain the ownership of the media session and perform operations such as media information setting.
+
+<!--Device-AVSession_ErrCode OH_AVSession_Occupy(OH_AVSession *avsession, char *moduleName)--><!--Device-AVSession_ErrCode OH_AVSession_Occupy(OH_AVSession *avsession, char *moduleName)-End-->
+
+**System capability**: SystemCapability.Multimedia.AVSession.Core
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_AVSession](capi-ohavsession-oh-avsession.md) \*avsession | [in] Media session object. |
+| char \*moduleName | [in] Name of the module that preempts the media session. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| [AVSession_ErrCode](capi-native-avsession-errors-h.md#avsession_errcode) | Returned status code: <ul> <li>[AV_SESSION_ERR_SUCCESS](capi-native-avsession-errors-h.md#avsession_errcode): The function is executed successfully. </li> <li>[AV_SESSION_ERR_INVALID_PARAMETER](capi-native-avsession-errors-h.md#avsession_errcode):</li> <li>1. The value of avsession is nullptr. </li> <li>2. The moduleName parameter is nullptr. </li> </ul> |
 
 

@@ -18,10 +18,10 @@ function anonAttestKeyItemOfflineAsUser(userId: number, keyAlias: string,
 > **说明：** 
 > 
 > 
-> -离线密钥证明依赖于网络。您需要定期连接网络才能使用此API更新离线证书。
+> - 离线密钥证明依赖于网络。您需要定期连接网络才能使用此API更新离线证书。
 > 
 > 
-> -离线匿名密钥证明要求本地时间准确。否则，可能导致对端无法正常工作。验证证书过期。
+> - 离线匿名密钥证明要求本地时间准确。否则，可能导致对端无法正常工作。
 
 **起始版本：** 26.0.0
 
@@ -47,7 +47,7 @@ function anonAttestKeyItemOfflineAsUser(userId: number, keyAlias: string,
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;[HuksReturnResult](arkts-universalkeystore-huks-huksreturnresult-i.md)&gt; | Promise用于返回结果。如果操作成功。HuksReturnResult中的certChains包含获取到的证书链。 |
+| Promise&lt;[HuksReturnResult](arkts-universalkeystore-huks-huksreturnresult-i.md)&gt; | Promise用于返回结果。如果操作成功，HuksReturnResult中的certChains包含获取到的证书链。 |
 
 **错误码：**
 

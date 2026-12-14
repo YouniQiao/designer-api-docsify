@@ -82,6 +82,7 @@ import { hiAppEvent } from '@kit.PerformanceAnalysisKit';
 | [MainThreadJankPolicy](arkts-performanceanalysis-hiappevent-mainthreadjankpolicy-i.md) | Defines the configuration policy for the main thread jank event. |
 | [Processor](arkts-performanceanalysis-hiappevent-processor-i.md) | Defines a data processor for reporting and managing events. You can customize processor configurations as required. |
 | [ResourceOverlimitPolicy](arkts-performanceanalysis-hiappevent-resourceoverlimitpolicy-i.md) | Defines the resource leak event configuration policy. |
+| [ScrollJankPolicy](arkts-performanceanalysis-hiappevent-scrolljankpolicy-i.md) | Sliding frame freezing event configuration policy. |
 | [TriggerCondition](arkts-performanceanalysis-hiappevent-triggercondition-i.md) | Defines the triggering condition parameters of the **onTrigger** callback of a [Watcher](arkts-performanceanalysis-hiappevent-watcher-i.md). |
 | [Watcher](arkts-performanceanalysis-hiappevent-watcher-i.md) | Defines parameters for a **Watcher** object. This API is used to configure and manage event watchers to subscribe to and process specified events. |
 

@@ -52,7 +52,7 @@ picker宫格页面背景色。
 
 **注意：** 此格式与CSS标准的#RRGGBBAA格式不同，CSS标准中alpha在最后两位。
 
-示例：'#FFFFFFFF'表示白色不透明背景；'#80FF0000'表示半透明红色背景。
+示例：“#FFFFFFFF”表示白色不透明背景；“#80FF0000”表示半透明红色背景。
 
 **类型：** string
 
@@ -114,7 +114,7 @@ checkBoxColor?: string
 
 **注意：** 此格式与CSS标准的#RRGGBBAA格式不同，CSS标准中alpha在最后两位。
 
-示例：'#FFFFFFFF'表示白色不透明背景；'#80FF0000'表示半透明红色背景。
+示例：“#FFFFFFFF”表示白色不透明背景；“#80FF0000”表示半透明红色背景。
 
 **类型：** string
 
@@ -138,7 +138,7 @@ checkboxTextColor?: string
 
 **注意：** 此格式与CSS标准的#RRGGBBAA格式不同，CSS标准中alpha在最后两位。
 
-示例：'#FFFFFFFF'表示白色不透明背景；'#80FF0000'表示半透明红色背景。（该能力从API version 19开始支持，API version 19之前系统默认为白色）。
+示例：“#FFFFFFFF”表示白色不透明背景；“#80FF0000”表示半透明红色背景。（该能力从API version 19开始支持，API version 19之前系统默认为白色）。
 
 **类型：** string
 

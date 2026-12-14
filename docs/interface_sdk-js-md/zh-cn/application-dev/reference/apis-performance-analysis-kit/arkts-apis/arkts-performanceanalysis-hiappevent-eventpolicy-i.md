@@ -133,3 +133,23 @@ resourceOverlimitPolicy?: ResourceOverlimitPolicy
 <!--Device-EventPolicy-resourceOverlimitPolicy?: ResourceOverlimitPolicy--><!--Device-EventPolicy-resourceOverlimitPolicy?: ResourceOverlimitPolicy-End-->
 
 **系统能力：** SystemCapability.HiviewDFX.HiAppEvent
+
+## scrollJankPolicy
+
+```TypeScript
+scrollJankPolicy?: ScrollJankPolicy
+```
+
+滑动卡顿事件配置策略。
+
+**类型：** [ScrollJankPolicy](arkts-performanceanalysis-hiappevent-scrolljankpolicy-i.md)
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口可在Stage模型和FA模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-EventPolicy-scrollJankPolicy?: ScrollJankPolicy--><!--Device-EventPolicy-scrollJankPolicy?: ScrollJankPolicy-End-->
+
+**系统能力：** SystemCapability.HiviewDFX.HiAppEvent

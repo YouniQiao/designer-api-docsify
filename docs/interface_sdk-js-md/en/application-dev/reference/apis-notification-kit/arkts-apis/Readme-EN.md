@@ -328,6 +328,8 @@
   <!--Del-->
   - [subscribeSelf(system api)](arkts-notification-notificationsubscribe-subscribeself-f-sys.md)<!--DelEnd-->
   <!--Del-->
+  - [triggerUserReply(system api)](arkts-notification-notificationsubscribe-triggeruserreply-f-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [unsubscribe(system api)](arkts-notification-notificationsubscribe-unsubscribe-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [subscribe(system api)](arkts-notification-notificationsubscribe-subscribe-f-sys.md)<!--DelEnd-->

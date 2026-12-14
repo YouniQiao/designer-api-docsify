@@ -45,6 +45,7 @@ import { notificationSubscribe } from '@kit.NotificationKit';
 | [subscribeNotification](arkts-notification-notificationsubscribe-subscribenotification-f-sys.md#subscribenotification-1) | 订阅通知；订阅后，通过订阅者中的回调函数接收新消息。使用Promise异步回调。 |
 | [subscribeNotification](arkts-notification-notificationsubscribe-subscribenotification-f-sys.md#subscribenotification-2) | 订阅通知；订阅后，通过订阅者中的回调函数接收新消息。使用Promise异步回调。 |
 | [subscribeSelf](arkts-notification-notificationsubscribe-subscribeself-f-sys.md#subscribeself-1) | 订阅本应用的通知。使用Promise异步回调。 |
+| [triggerUserReply](arkts-notification-notificationsubscribe-triggeruserreply-f-sys.md#triggeruserreply-1) | 触发用户向应用程序进行回复。使用Promise异步回调。 |
 | [unsubscribe](arkts-notification-notificationsubscribe-unsubscribe-f-sys.md#unsubscribe-1) | 取消订阅。使用callback异步回调。 |
 | [unsubscribe](arkts-notification-notificationsubscribe-unsubscribe-f-sys.md#unsubscribe-2) | 取消订阅。使用Promise异步回调。 |
 | [subscribe](arkts-notification-notificationsubscribe-subscribe-f-sys.md#subscribe-1) | 订阅当前用户下所有应用的通知。使用callback异步回调。 |

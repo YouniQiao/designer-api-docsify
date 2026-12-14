@@ -134,7 +134,7 @@ enum OH_Huks_KeyDigest
 | -- | -- |
 | OH_HUKS_DIGEST_NONE = 0 | 无摘要算法。<br>**起始版本：** 9<br><!--Device-OH_HUKS_DIGEST_NONE = 0--><!--Device-OH_HUKS_DIGEST_NONE = 0-End--> |
 | OH_HUKS_DIGEST_MD5 = 1 | MD5摘要算法。<br>**起始版本：** 9<br><!--Device-OH_HUKS_DIGEST_MD5 = 1--><!--Device-OH_HUKS_DIGEST_MD5 = 1-End--> |
-| OH_HUKS_DIGEST_SM3 = 2 | SM3摘要算法。<br>**起始版本：** 9<br><!--Device-OH_HUKS_DIGEST_SM3 = 2--><!--Device-OH_HUKS_DIGEST_SM3 = 2-End--> |
+| OH_HUKS_DIGEST_SM3 = 2 | 使用SM3算法。<br>**起始版本：** 9<br><!--Device-OH_HUKS_DIGEST_SM3 = 2--><!--Device-OH_HUKS_DIGEST_SM3 = 2-End--> |
 | OH_HUKS_DIGEST_SHA1 = 10 | SHA1摘要算法。<br>**起始版本：** 9<br><!--Device-OH_HUKS_DIGEST_SHA1 = 10--><!--Device-OH_HUKS_DIGEST_SHA1 = 10-End--> |
 | OH_HUKS_DIGEST_SHA224 = 11 | SHA224摘要算法。<br>**起始版本：** 9<br><!--Device-OH_HUKS_DIGEST_SHA224 = 11--><!--Device-OH_HUKS_DIGEST_SHA224 = 11-End--> |
 | OH_HUKS_DIGEST_SHA256 = 12 | SHA256摘要算法。<br>**起始版本：** 9<br><!--Device-OH_HUKS_DIGEST_SHA256 = 12--><!--Device-OH_HUKS_DIGEST_SHA256 = 12-End--> |
@@ -266,7 +266,7 @@ enum OH_Huks_KeyAlg
 | OH_HUKS_ALG_ED25519 = 102 | 使用ED25519算法。<br>**起始版本：** 9<br><!--Device-OH_HUKS_ALG_ED25519 = 102--><!--Device-OH_HUKS_ALG_ED25519 = 102-End--> |
 | OH_HUKS_ALG_DH = 103 | 使用DH算法。<br>**起始版本：** 9<br><!--Device-OH_HUKS_ALG_DH = 103--><!--Device-OH_HUKS_ALG_DH = 103-End--> |
 | OH_HUKS_ALG_SM2 = 150 | 使用SM2算法。<br>**起始版本：** 9<br><!--Device-OH_HUKS_ALG_SM2 = 150--><!--Device-OH_HUKS_ALG_SM2 = 150-End--> |
-| OH_HUKS_ALG_SM3 = 151 | SM3摘要算法。<br>**起始版本：** 9<br><!--Device-OH_HUKS_ALG_SM3 = 151--><!--Device-OH_HUKS_ALG_SM3 = 151-End--> |
+| OH_HUKS_ALG_SM3 = 151 | 使用SM3算法。<br>**起始版本：** 9<br><!--Device-OH_HUKS_ALG_SM3 = 151--><!--Device-OH_HUKS_ALG_SM3 = 151-End--> |
 | OH_HUKS_ALG_SM4 = 152 | 使用SM4算法。<br>**起始版本：** 9<br><!--Device-OH_HUKS_ALG_SM4 = 152--><!--Device-OH_HUKS_ALG_SM4 = 152-End--> |
 | OH_HUKS_ALG_DES = 160 | 使用DES算法。<br>**起始版本：** 18<br><!--Device-OH_HUKS_ALG_DES = 160--><!--Device-OH_HUKS_ALG_DES = 160-End--> |
 | OH_HUKS_ALG_3DES = 161 | 使用3DES算法。<br>**起始版本：** 18<br><!--Device-OH_HUKS_ALG_3DES = 161--><!--Device-OH_HUKS_ALG_3DES = 161-End--> |
@@ -703,7 +703,7 @@ enum OH_Huks_Tag
 | -- | -- |
 | OH_HUKS_TAG_ALGORITHM = OH_HUKS_TAG_TYPE_UINT \| 1 | 算法类型，类型可在枚举[OH_Huks_KeyAlg](capi-native-huks-type-h.md#oh_huks_keyalg)中选择。<br>**起始版本：** 9<br><!--Device-OH_HUKS_TAG_ALGORITHM = OH_HUKS_TAG_TYPE_UINT \| 1--><!--Device-OH_HUKS_TAG_ALGORITHM = OH_HUKS_TAG_TYPE_UINT \| 1-End--> |
 | OH_HUKS_TAG_PURPOSE = OH_HUKS_TAG_TYPE_UINT \| 2 | 密钥用途，类型可在枚举[OH_Huks_KeyPurpose](capi-native-huks-type-h.md#oh_huks_keypurpose)中选择。<br>**起始版本：** 9<br><!--Device-OH_HUKS_TAG_PURPOSE = OH_HUKS_TAG_TYPE_UINT \| 2--><!--Device-OH_HUKS_TAG_PURPOSE = OH_HUKS_TAG_TYPE_UINT \| 2-End--> |
-| OH_HUKS_TAG_KEY_SIZE = OH_HUKS_TAG_TYPE_UINT \| 3 | 密钥长度，长度可在枚举[OH_Huks_KeySize](capi-native-huks-type-h.md#oh_huks_keysize)中选择，单位：Bit。<br>**起始版本：** 9<br><!--Device-OH_HUKS_TAG_KEY_SIZE = OH_HUKS_TAG_TYPE_UINT \| 3--><!--Device-OH_HUKS_TAG_KEY_SIZE = OH_HUKS_TAG_TYPE_UINT \| 3-End--> |
+| OH_HUKS_TAG_KEY_SIZE = OH_HUKS_TAG_TYPE_UINT \| 3 | 密钥长度，长度可在枚举[OH_Huks_KeySize](capi-native-huks-type-h.md#oh_huks_keysize)中选择，单位：bit。<br>**起始版本：** 9<br><!--Device-OH_HUKS_TAG_KEY_SIZE = OH_HUKS_TAG_TYPE_UINT \| 3--><!--Device-OH_HUKS_TAG_KEY_SIZE = OH_HUKS_TAG_TYPE_UINT \| 3-End--> |
 | OH_HUKS_TAG_DIGEST = OH_HUKS_TAG_TYPE_UINT \| 4 | 摘要算法，类型可在枚举[OH_Huks_KeyDigest](capi-native-huks-type-h.md#oh_huks_keydigest)中选择。<br>**起始版本：** 9<br><!--Device-OH_HUKS_TAG_DIGEST = OH_HUKS_TAG_TYPE_UINT \| 4--><!--Device-OH_HUKS_TAG_DIGEST = OH_HUKS_TAG_TYPE_UINT \| 4-End--> |
 | OH_HUKS_TAG_PADDING = OH_HUKS_TAG_TYPE_UINT \| 5 | 填充算法，类型可在枚举[OH_Huks_KeyPadding](capi-native-huks-type-h.md#oh_huks_keypadding)中选择。<br>**起始版本：** 9<br><!--Device-OH_HUKS_TAG_PADDING = OH_HUKS_TAG_TYPE_UINT \| 5--><!--Device-OH_HUKS_TAG_PADDING = OH_HUKS_TAG_TYPE_UINT \| 5-End--> |
 | OH_HUKS_TAG_BLOCK_MODE = OH_HUKS_TAG_TYPE_UINT \| 6 | 加密模式，类型可在枚举[OH_Huks_CipherMode](capi-native-huks-type-h.md#oh_huks_ciphermode)中选择。<br>**起始版本：** 9<br><!--Device-OH_HUKS_TAG_BLOCK_MODE = OH_HUKS_TAG_TYPE_UINT \| 6--><!--Device-OH_HUKS_TAG_BLOCK_MODE = OH_HUKS_TAG_TYPE_UINT \| 6-End--> |
@@ -719,7 +719,7 @@ enum OH_Huks_Tag
 | OH_HUKS_TAG_AGREE_PUBLIC_KEY_IS_KEY_ALIAS = OH_HUKS_TAG_TYPE_BOOL \| 20 | 密钥协商时的公钥别名。<br>**起始版本：** 9<br><!--Device-OH_HUKS_TAG_AGREE_PUBLIC_KEY_IS_KEY_ALIAS = OH_HUKS_TAG_TYPE_BOOL \| 20--><!--Device-OH_HUKS_TAG_AGREE_PUBLIC_KEY_IS_KEY_ALIAS = OH_HUKS_TAG_TYPE_BOOL \| 20-End--> |
 | OH_HUKS_TAG_AGREE_PRIVATE_KEY_ALIAS = OH_HUKS_TAG_TYPE_BYTES \| 21 | 密钥协商时的私钥别名。<br>**起始版本：** 9<br><!--Device-OH_HUKS_TAG_AGREE_PRIVATE_KEY_ALIAS = OH_HUKS_TAG_TYPE_BYTES \| 21--><!--Device-OH_HUKS_TAG_AGREE_PRIVATE_KEY_ALIAS = OH_HUKS_TAG_TYPE_BYTES \| 21-End--> |
 | OH_HUKS_TAG_AGREE_PUBLIC_KEY = OH_HUKS_TAG_TYPE_BYTES \| 22 | 用于协商的公钥。<br>**起始版本：** 9<br><!--Device-OH_HUKS_TAG_AGREE_PUBLIC_KEY = OH_HUKS_TAG_TYPE_BYTES \| 22--><!--Device-OH_HUKS_TAG_AGREE_PUBLIC_KEY = OH_HUKS_TAG_TYPE_BYTES \| 22-End--> |
-| OH_HUKS_TAG_KEY_ALIAS = OH_HUKS_TAG_TYPE_BYTES \| 23 | 密钥认证时的别名。<br>**起始版本：** 9<br><!--Device-OH_HUKS_TAG_KEY_ALIAS = OH_HUKS_TAG_TYPE_BYTES \| 23--><!--Device-OH_HUKS_TAG_KEY_ALIAS = OH_HUKS_TAG_TYPE_BYTES \| 23-End--> |
+| OH_HUKS_TAG_KEY_ALIAS = OH_HUKS_TAG_TYPE_BYTES \| 23 | 密钥的别名。<br>**起始版本：** 9<br><!--Device-OH_HUKS_TAG_KEY_ALIAS = OH_HUKS_TAG_TYPE_BYTES \| 23--><!--Device-OH_HUKS_TAG_KEY_ALIAS = OH_HUKS_TAG_TYPE_BYTES \| 23-End--> |
 | OH_HUKS_TAG_DERIVE_KEY_SIZE = OH_HUKS_TAG_TYPE_UINT \| 24 | 派生密钥大小，单位：Byte。<br>**起始版本：** 9<br><!--Device-OH_HUKS_TAG_DERIVE_KEY_SIZE = OH_HUKS_TAG_TYPE_UINT \| 24--><!--Device-OH_HUKS_TAG_DERIVE_KEY_SIZE = OH_HUKS_TAG_TYPE_UINT \| 24-End--> |
 | OH_HUKS_TAG_IMPORT_KEY_TYPE = OH_HUKS_TAG_TYPE_UINT \| 25 | 导入密钥类型，类型可在枚举[OH_Huks_ImportKeyType](capi-native-huks-type-h.md#oh_huks_importkeytype)中选择。<br>**起始版本：** 9<br><!--Device-OH_HUKS_TAG_IMPORT_KEY_TYPE = OH_HUKS_TAG_TYPE_UINT \| 25--><!--Device-OH_HUKS_TAG_IMPORT_KEY_TYPE = OH_HUKS_TAG_TYPE_UINT \| 25-End--> |
 | OH_HUKS_TAG_UNWRAP_ALGORITHM_SUITE = OH_HUKS_TAG_TYPE_UINT \| 26 | 导入加密密钥的套件，类型可在枚举[OH_Huks_AlgSuite](capi-native-huks-type-h.md#oh_huks_algsuite)中选择。<br>**起始版本：** 9<br><!--Device-OH_HUKS_TAG_UNWRAP_ALGORITHM_SUITE = OH_HUKS_TAG_TYPE_UINT \| 26--><!--Device-OH_HUKS_TAG_UNWRAP_ALGORITHM_SUITE = OH_HUKS_TAG_TYPE_UINT \| 26-End--> |
@@ -740,7 +740,7 @@ enum OH_Huks_Tag
 | OH_HUKS_TAG_USER_AUTH_MODE = OH_HUKS_TAG_TYPE_UINT \| 319 | 表示密钥访问控制中用户认证模式，类型可在枚举[OH_Huks_UserAuthMode](capi-native-huks-type-h.md#oh_huks_userauthmode)中选择。<br>**起始版本：** 12<br><!--Device-OH_HUKS_TAG_USER_AUTH_MODE = OH_HUKS_TAG_TYPE_UINT \| 319--><!--Device-OH_HUKS_TAG_USER_AUTH_MODE = OH_HUKS_TAG_TYPE_UINT \| 319-End--> |
 | OH_HUKS_TAG_ATTESTATION_CHALLENGE = OH_HUKS_TAG_TYPE_BYTES \| 501 | 密钥认证时的挑战值。<br>**起始版本：** 9<br><!--Device-OH_HUKS_TAG_ATTESTATION_CHALLENGE = OH_HUKS_TAG_TYPE_BYTES \| 501--><!--Device-OH_HUKS_TAG_ATTESTATION_CHALLENGE = OH_HUKS_TAG_TYPE_BYTES \| 501-End--> |
 | OH_HUKS_TAG_ATTESTATION_APPLICATION_ID = OH_HUKS_TAG_TYPE_BYTES \| 502 | 密钥认证时拥有该密钥的应用的ID。<br>**起始版本：** 9<br><!--Device-OH_HUKS_TAG_ATTESTATION_APPLICATION_ID = OH_HUKS_TAG_TYPE_BYTES \| 502--><!--Device-OH_HUKS_TAG_ATTESTATION_APPLICATION_ID = OH_HUKS_TAG_TYPE_BYTES \| 502-End--> |
-| OH_HUKS_TAG_ATTESTATION_ID_ALIAS = OH_HUKS_TAG_TYPE_BYTES \| 511 | 密钥认证时的别名。<br>**起始版本：** 9<br><!--Device-OH_HUKS_TAG_ATTESTATION_ID_ALIAS = OH_HUKS_TAG_TYPE_BYTES \| 511--><!--Device-OH_HUKS_TAG_ATTESTATION_ID_ALIAS = OH_HUKS_TAG_TYPE_BYTES \| 511-End--> |
+| OH_HUKS_TAG_ATTESTATION_ID_ALIAS = OH_HUKS_TAG_TYPE_BYTES \| 511 | 密钥的别名。<br>**起始版本：** 9<br><!--Device-OH_HUKS_TAG_ATTESTATION_ID_ALIAS = OH_HUKS_TAG_TYPE_BYTES \| 511--><!--Device-OH_HUKS_TAG_ATTESTATION_ID_ALIAS = OH_HUKS_TAG_TYPE_BYTES \| 511-End--> |
 | OH_HUKS_TAG_ATTESTATION_ID_SEC_LEVEL_INFO = OH_HUKS_TAG_TYPE_BYTES \| 514 | 密钥认证时的安全凭据。<br>**起始版本：** 9<br><!--Device-OH_HUKS_TAG_ATTESTATION_ID_SEC_LEVEL_INFO = OH_HUKS_TAG_TYPE_BYTES \| 514--><!--Device-OH_HUKS_TAG_ATTESTATION_ID_SEC_LEVEL_INFO = OH_HUKS_TAG_TYPE_BYTES \| 514-End--> |
 | OH_HUKS_TAG_ATTESTATION_ID_VERSION_INFO = OH_HUKS_TAG_TYPE_BYTES \| 515 | 密钥认证时的版本号。<br>**起始版本：** 9<br><!--Device-OH_HUKS_TAG_ATTESTATION_ID_VERSION_INFO = OH_HUKS_TAG_TYPE_BYTES \| 515--><!--Device-OH_HUKS_TAG_ATTESTATION_ID_VERSION_INFO = OH_HUKS_TAG_TYPE_BYTES \| 515-End--> |
 | OH_HUKS_TAG_KEY_OVERRIDE = OH_HUKS_TAG_TYPE_BOOL \| 520 | 是否覆写同名密钥。<br>**起始版本：** 20<br><!--Device-OH_HUKS_TAG_KEY_OVERRIDE = OH_HUKS_TAG_TYPE_BOOL \| 520--><!--Device-OH_HUKS_TAG_KEY_OVERRIDE = OH_HUKS_TAG_TYPE_BOOL \| 520-End--> |

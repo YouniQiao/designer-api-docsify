@@ -16,7 +16,7 @@ function connectAppServiceExtensionAbilityByOsAccount(want: Want, callback: Conn
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.ENTERPRISE_SET_ACCOUNT_POLICY
+**需要权限：** ohos.permission.ENTERPRISE_INTERACT_ACROSS_LOCAL_ACCOUNTS
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

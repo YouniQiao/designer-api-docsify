@@ -4,7 +4,7 @@
 export type PickerStateChangedCallback = (pickerState: PickerState) => void
 ```
 
-onPickerStateChanged事件的回调。
+图片选择器组件状态变化事件的回调。
 
 **起始版本：** 26.1.0
 
@@ -20,4 +20,4 @@ onPickerStateChanged事件的回调。
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| pickerState | [PickerState](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md) | 是 |  |
+| pickerState | [PickerState](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md) | 是 | 切换后的图片选择器组件状态。 |

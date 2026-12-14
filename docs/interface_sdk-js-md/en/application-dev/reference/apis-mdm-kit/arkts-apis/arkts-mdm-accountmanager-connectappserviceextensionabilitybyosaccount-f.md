@@ -16,7 +16,7 @@ Connects to an AppServiceExtensionAbility across OS accounts. This API connects 
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_SET_ACCOUNT_POLICY
+**Required permissions:** ohos.permission.ENTERPRISE_INTERACT_ACROSS_LOCAL_ACCOUNTS
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -12,7 +12,7 @@ import { backgroundProcessManager } from '@kit.BackgroundTasksKit';
 function clearBackgroundApps(clearType: ClearType): Promise<void>
 ```
 
-主动清理后台资源。
+主动清理后台资源。使用Promise异步回调。
 
 **起始版本：** 26.0.1
 
@@ -36,7 +36,7 @@ function clearBackgroundApps(clearType: ClearType): Promise<void>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | Promise对象。无返回结果的Promise对象。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 

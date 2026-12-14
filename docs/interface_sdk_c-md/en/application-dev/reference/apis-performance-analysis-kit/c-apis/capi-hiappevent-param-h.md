@@ -37,4 +37,5 @@ Defines the param names of all predefined events.<br> In addition to custom even
 | OH_APP_CRASH_PARAM_MERGE_CPPCRASH_APP_LOG "merge_cppcrash_app_log" | Merge the app log into the system cppcrash log and return it via external_log in the APP_CRASH event<br>**Since**: 24 |
 | OH_APP_CRASH_PARAM_COLLECT_MINIDUMP "collect_minidump" | <!--RP1-->Indicates whether to enable minidump for the APP_CRASH event. <!--RP1End--><br>**Since**: 26.0.0 |
 | OH_APP_CRASH_PARAM_PUBLISH_ON_NEXT_LAUNCH "publish_on_next_launch" | Publish the APP_CRASH event when the application starts next time.<br>**Since**: 26.1.0 |
+| OH_SCROLL_JANK_PARAM_THRESHOLD "scroll_jank_threshold" | This parameter specifies the threshold for reporting frame freezing detection in the SCROW_JANK event.<br>**Since**: 26.1.0 |
 

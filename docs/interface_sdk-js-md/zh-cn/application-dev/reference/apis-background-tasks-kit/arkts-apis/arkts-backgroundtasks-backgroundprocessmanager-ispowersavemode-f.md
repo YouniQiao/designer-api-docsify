@@ -26,7 +26,7 @@ function isPowerSaveMode(pid: number): Promise<boolean>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| pid | number | 是 | 进程号。 |
+| pid | number | 是 | 进程号。<br>取值为正整数。 |
 
 **返回值：**
 

@@ -389,7 +389,7 @@ getSize(): number
 
 | 类型 | 说明 |
 | --- | --- |
-| number | 获取的MessageSequence实例的数据大小。以字节为单位。用于调整数据读取范围，建议设置为实际写入数据的大小。 |
+| number | 获取的MessageSequence实例的数据大小。以字节为单位。 |
 
 **示例**
 

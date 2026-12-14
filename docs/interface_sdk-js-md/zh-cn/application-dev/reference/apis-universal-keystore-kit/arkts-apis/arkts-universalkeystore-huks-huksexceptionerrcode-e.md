@@ -484,7 +484,7 @@ HUKS_ERR_CODE_PERMISSION_FAIL = 201
 HUKS_ERR_CODE_PIN_INCORRECT = 12000022
 ```
 
-Ukey PIN码错误。
+UKey PIN码错误。
 
 **起始版本：** 22
 
@@ -500,7 +500,7 @@ Ukey PIN码错误。
 HUKS_ERR_CODE_PIN_LOCKED = 12000021
 ```
 
-Ukey PIN码被锁。
+UKey PIN码被锁定。
 
 **起始版本：** 22
 
@@ -516,7 +516,7 @@ Ukey PIN码被锁。
 HUKS_ERR_CODE_PIN_NO_AUTH = 12000023
 ```
 
-Ukey PIN码未认证。
+UKey PIN码未认证。
 
 **起始版本：** 22
 

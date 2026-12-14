@@ -91,6 +91,26 @@ pictureInfo?: Record<string, Array<image.PixelMap>>
 
 **系统接口：** 此接口为系统接口。
 
+## replyButtons
+
+```TypeScript
+replyButtons?: Array<NotificationActionButton>
+```
+
+实况通知回复按钮。
+
+**类型：** Array&lt;[NotificationActionButton](arkts-notification-notificationactionbutton-i.md)&gt;
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-NotificationLiveViewContent-replyButtons?: Array<NotificationActionButton>--><!--Device-NotificationLiveViewContent-replyButtons?: Array<NotificationActionButton>-End-->
+
+**系统能力：** SystemCapability.Notification.Notification
+
+**系统接口：** 此接口为系统接口。
+
 ## status
 
 ```TypeScript

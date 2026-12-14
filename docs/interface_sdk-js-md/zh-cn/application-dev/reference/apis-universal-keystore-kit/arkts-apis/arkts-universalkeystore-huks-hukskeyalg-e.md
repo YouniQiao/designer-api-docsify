@@ -230,7 +230,7 @@ HUKS_ALG_HMAC = 50
 HUKS_ALG_ML_DSA = 201
 ```
 
-ML-DSA算法
+ML-DSA算法。
 
 **起始版本：** 26.0.0
 
@@ -248,7 +248,7 @@ ML-DSA算法
 HUKS_ALG_ML_KEM = 200
 ```
 
-ML-KEM算法
+ML-KEM算法。
 
 **起始版本：** 26.0.0
 

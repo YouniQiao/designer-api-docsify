@@ -790,7 +790,7 @@
   - [ServiceExtensionAbility（系统接口）](arkts-ability-app-ability-serviceextensionability-serviceextensionability-c-sys.md)<!--DelEnd-->
 - [@ohos.app.ability.ShareExtensionAbility（支持分享详情页接入的ExtensionAbility组件）](arkts-ability-app-ability-shareextensionability.md)
   - [ShareExtensionAbility](arkts-ability-app-ability-shareextensionability-shareextensionability-c.md)
-- [@ohos.app.ability.ShowParams](arkts-ability-app-ability-showparams.md)
+- [@ohos.app.ability.ShowParams（showAbility的参数）](arkts-ability-app-ability-showparams.md)
   - [ShowParams](arkts-ability-app-ability-showparams-showparams-c.md)
 - [@ohos.app.ability.StartOptions（startAbility的可选参数）](arkts-ability-app-ability-startoptions.md)
   - [StartOptions](arkts-ability-app-ability-startoptions-startoptions-c.md)

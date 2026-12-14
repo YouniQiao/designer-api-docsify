@@ -1250,7 +1250,7 @@ HUKS_TAG_ACTIVE_DATETIME = HuksTagType.HUKS_TAG_TYPE_ULONG | 201
 HUKS_TAG_ATTESTATION_ID_BRAND = HuksTagType.HUKS_TAG_TYPE_BYTES | 503
 ```
 
-原为预留字段。
+表示设备的品牌。
 
 **说明：** 从API version 9开始废弃，无替代接口。
 
@@ -1268,7 +1268,7 @@ HUKS_TAG_ATTESTATION_ID_BRAND = HuksTagType.HUKS_TAG_TYPE_BYTES | 503
 HUKS_TAG_ATTESTATION_ID_DEVICE = HuksTagType.HUKS_TAG_TYPE_BYTES | 504
 ```
 
-原为预留字段。
+表示设备的设备ID。
 
 **说明：** 从API version 9开始废弃，无替代接口。
 
@@ -1286,7 +1286,7 @@ HUKS_TAG_ATTESTATION_ID_DEVICE = HuksTagType.HUKS_TAG_TYPE_BYTES | 504
 HUKS_TAG_ATTESTATION_ID_IMEI = HuksTagType.HUKS_TAG_TYPE_BYTES | 507
 ```
 
-原为预留字段。
+表示设备的IMEI号。
 
 **说明：** 从API version 9开始废弃，无替代接口。
 
@@ -1304,7 +1304,7 @@ HUKS_TAG_ATTESTATION_ID_IMEI = HuksTagType.HUKS_TAG_TYPE_BYTES | 507
 HUKS_TAG_ATTESTATION_ID_MANUFACTURER = HuksTagType.HUKS_TAG_TYPE_BYTES | 509
 ```
 
-原为预留字段。
+表示设备的制造商。
 
 **说明：** 从API version 9开始废弃，无替代接口。
 
@@ -1322,7 +1322,7 @@ HUKS_TAG_ATTESTATION_ID_MANUFACTURER = HuksTagType.HUKS_TAG_TYPE_BYTES | 509
 HUKS_TAG_ATTESTATION_ID_MEID = HuksTagType.HUKS_TAG_TYPE_BYTES | 508
 ```
 
-原为预留字段。
+表示设备的MEID号。
 
 **说明：** 从API version 9开始废弃，无替代接口。
 
@@ -1340,7 +1340,7 @@ HUKS_TAG_ATTESTATION_ID_MEID = HuksTagType.HUKS_TAG_TYPE_BYTES | 508
 HUKS_TAG_ATTESTATION_ID_MODEL = HuksTagType.HUKS_TAG_TYPE_BYTES | 510
 ```
 
-原为预留字段。
+表示设备的型号。
 
 **说明：** 从API version 9开始废弃，无替代接口。
 
@@ -1358,7 +1358,7 @@ HUKS_TAG_ATTESTATION_ID_MODEL = HuksTagType.HUKS_TAG_TYPE_BYTES | 510
 HUKS_TAG_ATTESTATION_ID_PRODUCT = HuksTagType.HUKS_TAG_TYPE_BYTES | 505
 ```
 
-原为预留字段。
+表示设备的产品名。
 
 **说明：** 从API version 9开始废弃，无替代接口。
 
@@ -1376,7 +1376,7 @@ HUKS_TAG_ATTESTATION_ID_PRODUCT = HuksTagType.HUKS_TAG_TYPE_BYTES | 505
 HUKS_TAG_ATTESTATION_ID_SERIAL = HuksTagType.HUKS_TAG_TYPE_BYTES | 506
 ```
 
-原为预留字段。
+表示设备的SN号。
 
 **说明：** 从API version 9开始废弃，无替代接口。
 
@@ -1394,7 +1394,7 @@ HUKS_TAG_ATTESTATION_ID_SERIAL = HuksTagType.HUKS_TAG_TYPE_BYTES | 506
 HUKS_TAG_ATTESTATION_ID_SOCID = HuksTagType.HUKS_TAG_TYPE_BYTES | 512
 ```
 
-原为预留字段。
+表示设备的SOCID。
 
 **说明：** 从API version 9开始废弃，无替代接口。
 
@@ -1412,7 +1412,7 @@ HUKS_TAG_ATTESTATION_ID_SOCID = HuksTagType.HUKS_TAG_TYPE_BYTES | 512
 HUKS_TAG_ATTESTATION_ID_UDID = HuksTagType.HUKS_TAG_TYPE_BYTES | 513
 ```
 
-原为预留字段。
+表示设备的UDID。
 
 **说明：** 从API version 9开始废弃，无替代接口。
 
@@ -1468,7 +1468,7 @@ HUKS_TAG_CRYPTO_CTX = HuksTagType.HUKS_TAG_TYPE_ULONG | 10005
 HUKS_TAG_DERIVE_ALG = HuksTagType.HUKS_TAG_TYPE_UINT | 18
 ```
 
-原为预留字段。
+表示密钥派生时的算法类型。
 
 **说明：** 从API version 9开始废弃，无替代接口。
 
@@ -1486,7 +1486,7 @@ HUKS_TAG_DERIVE_ALG = HuksTagType.HUKS_TAG_TYPE_UINT | 18
 HUKS_TAG_DERIVE_FACTOR = HuksTagType.HUKS_TAG_TYPE_BYTES | 17
 ```
 
-原为预留字段。
+表示密钥派生时的派生因子。
 
 **说明：** 从API version 9开始废弃，无替代接口。
 
@@ -1504,7 +1504,7 @@ HUKS_TAG_DERIVE_FACTOR = HuksTagType.HUKS_TAG_TYPE_BYTES | 17
 HUKS_TAG_DERIVE_MAIN_KEY = HuksTagType.HUKS_TAG_TYPE_BYTES | 16
 ```
 
-原为预留字段。
+表示密钥派生时的主密钥。
 
 **说明：** 从API version 9开始废弃，无替代接口。
 
@@ -1562,7 +1562,7 @@ HUKS_TAG_IS_KEY_HANDLE = HuksTagType.HUKS_TAG_TYPE_ULONG | 10010
 HUKS_TAG_KEY_VERSION = HuksTagType.HUKS_TAG_TYPE_UINT | 10007
 ```
 
-原为预留字段。
+表示密钥版本的tag。
 
 **说明：** 从API version 9开始废弃，无替代接口。
 
@@ -1676,7 +1676,7 @@ HUKS_TAG_PAYLOAD_LEN = HuksTagType.HUKS_TAG_TYPE_UINT | 10008
 HUKS_TAG_PROCESS_NAME = HuksTagType.HUKS_TAG_TYPE_BYTES | 10001
 ```
 
-表示操作系统补丁级别的Tag。
+表示进程名称的tag。
 
 **说明：** 从API version 8开始支持，从API version 9开始废弃。
 

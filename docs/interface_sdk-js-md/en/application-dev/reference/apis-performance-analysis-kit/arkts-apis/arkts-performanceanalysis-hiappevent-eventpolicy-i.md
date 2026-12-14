@@ -133,3 +133,23 @@ RESOURCE_OVERLIMIT event configuration policy.
 <!--Device-EventPolicy-resourceOverlimitPolicy?: ResourceOverlimitPolicy--><!--Device-EventPolicy-resourceOverlimitPolicy?: ResourceOverlimitPolicy-End-->
 
 **System capability:** SystemCapability.HiviewDFX.HiAppEvent
+
+## scrollJankPolicy
+
+```TypeScript
+scrollJankPolicy?: ScrollJankPolicy
+```
+
+Sliding frame freezing event configuration policy.
+
+**Type:** [ScrollJankPolicy](arkts-performanceanalysis-hiappevent-scrolljankpolicy-i.md)
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used in both the stage model and FA model.
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
+
+<!--Device-EventPolicy-scrollJankPolicy?: ScrollJankPolicy--><!--Device-EventPolicy-scrollJankPolicy?: ScrollJankPolicy-End-->
+
+**System capability:** SystemCapability.HiviewDFX.HiAppEvent

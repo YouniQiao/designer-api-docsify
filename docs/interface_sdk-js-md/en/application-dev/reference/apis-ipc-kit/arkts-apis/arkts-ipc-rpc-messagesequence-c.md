@@ -394,7 +394,7 @@ Obtains the data size of this **MessageSequence** object.
 
 | Type | Description |
 | --- | --- |
-| number | Size of the **MessageSequence** instance obtained, in bytes. It is used to adjust the data read range. You are advised to set this parameter to the actual size of the written data. |
+| number | Size of the **MessageSequence** instance obtained, in bytes. |
 
 **Examples**
 
