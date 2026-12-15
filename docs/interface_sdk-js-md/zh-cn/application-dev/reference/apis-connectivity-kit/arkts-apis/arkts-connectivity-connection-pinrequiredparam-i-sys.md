@@ -24,7 +24,7 @@ import { connection } from '@kit.ConnectivityKit';
 pinType: PinType
 ```
 
-表示要配对的设备类型。&lt;br/
+表示要配对的设备类型。
 
 **类型：** [PinType](arkts-connectivity-connection-pintype-e-sys.md)
 

@@ -12,7 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function on(type: 'bluetoothDeviceFind', callback: Callback<Array<string>>): void
 ```
 
-Subscribe the event reported when a remote Bluetooth device is discovered.
+Subscribes to the Bluetooth device scan result reporting event. This API uses an asynchronous callback to return the result.
+
+<br>- The device types that can be scanned include classic Bluetooth devices and Bluetooth Low Energy devices. <br>- This reporting method supports obtaining only the device address information. <br>- It is recommended that you use the [connection.on('discoveryResult')](#ondiscoveryresult) scan reporting method supported since API version 18, which can obtain more device information, including the device address, device signal strength, device name, and device type.
 
 **Since:** 10
 
@@ -30,8 +32,8 @@ Subscribe the event reported when a remote Bluetooth device is discovered.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'bluetoothDeviceFind' | Yes | Type of the discovering event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;Array&lt;string&gt;&gt; | Yes | Callback used to listen for the discovering event. |
+| type | 'bluetoothDeviceFind' | Yes | Type of the event to subscribe to. The supported event is 'bluetoothDeviceFind', which indicates the Bluetooth device scan result reporting event. After [connection.startBluetoothDiscovery](arkts-connectivity-connection-startbluetoothdiscovery-f.md) is called, device scanning starts. If a device is scanned, this event is triggered. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;Array&lt;string&gt;&gt; | Yes | Callback invoked to return the set of scanned device addresses. <br>For information security purposes, the device address obtained here is a virtual MAC address. <br>- The address of a paired device does not change. <br>- If Bluetooth is restarted on the device, the re-obtained virtual address changes immediately. <br>- If pairing is canceled, the Bluetooth subsystem determines the subsequent change timing based on the actual usage of the address. If another application is using the address, it will not change immediately. <br>- To persist the address, use [access.addPersistentDeviceId](arkts-connectivity-access-addpersistentdeviceid-f.md). |
 
 **Error codes:**
 
@@ -62,7 +64,9 @@ try {
 function on(type: 'discoveryResult', callback: Callback<Array<DiscoveryResult>>): void
 ```
 
-Subscribe the event reported when a remote Bluetooth device is discovered.
+Subscribes to the Bluetooth device scan result reporting event. This API uses an asynchronous callback to return the result.
+
+<br>- The device types that can be scanned include classic Bluetooth devices and Bluetooth Low Energy devices. <br>- This reporting method supports obtaining the device address, device signal strength, device name, and device type.
 
 **Since:** 18
 
@@ -80,8 +84,8 @@ Subscribe the event reported when a remote Bluetooth device is discovered.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'discoveryResult' | Yes | Type of the discovering event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;Array&lt;[DiscoveryResult](arkts-connectivity-connection-discoveryresult-i.md)&gt;&gt; | Yes | Callback used to listen for the discovering event. |
+| type | 'discoveryResult' | Yes | Event callback type. The supported event is 'discoveryResult', which indicates the Bluetooth device scan result reporting event. After [connection.startBluetoothDiscovery](arkts-connectivity-connection-startbluetoothdiscovery-f.md) is called, device scan starts. If a device is scanned, this event is triggered. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;Array&lt;[DiscoveryResult](arkts-connectivity-connection-discoveryresult-i.md)&gt;&gt; | Yes | Callback invoked to return the set of scan results. |
 
 **Error codes:**
 
@@ -112,7 +116,7 @@ try {
 function on(type: 'bondStateChange', callback: Callback<BondStateParam>): void
 ```
 
-Subscribe the event reported when a remote Bluetooth device is bonded.
+Subscribes to Bluetooth pairing status change events. This API uses an asynchronous callback to return the result.
 
 **Since:** 10
 
@@ -128,8 +132,8 @@ Subscribe the event reported when a remote Bluetooth device is bonded.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'bondStateChange' | Yes | Type of the bond state event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BondStateParam](arkts-connectivity-connection-bondstateparam-i.md)&gt; | Yes | Callback used to listen for the bond state event. |
+| type | 'bondStateChange' | Yes | Type of the event to subscribe to. The supported event is 'bondStateChange', which indicates a Bluetooth pairing status change event. <br>This event is triggered when [connection.pairDevice](arkts-connectivity-connection-pairdevice-f.md) is called to initiate pairing, or when the local device receives a pairing request from another device. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BondStateParam](arkts-connectivity-connection-bondstateparam-i.md)&gt; | Yes | Callback invoked to return the pairing status result. |
 
 **Error codes:**
 
@@ -160,7 +164,7 @@ try {
 function on(type: 'pinRequired', callback: Callback<PinRequiredParam>): void
 ```
 
-Subscribe the event of a pairing request from a remote Bluetooth device.
+Subscribes to the pairing request event. This API uses an asynchronous callback to return the result.
 
 **Since:** 10
 
@@ -176,8 +180,8 @@ Subscribe the event of a pairing request from a remote Bluetooth device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'pinRequired' | Yes | Type of the pairing request event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[PinRequiredParam](arkts-connectivity-connection-pinrequiredparam-i.md)&gt; | Yes | Callback used to listen for the pairing request event. |
+| type | 'pinRequired' | Yes | Event type. The value **pinRequired** indicates a pairing request event. This event is triggered when [connection.pairDevice](arkts-connectivity-connection-pairdevice-f.md) is called to initiate pairing or the local device receives a pairing request from another device. After receiving a pairing request, you can call [connection.setDevicePairingConfirmation](arkts-connectivity-connection-setdevicepairingconfirmation-f.md) to accept or reject the request. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[PinRequiredParam](arkts-connectivity-connection-pinrequiredparam-i.md)&gt; | Yes | Callback used to return the pairing request. |
 
 **Error codes:**
 
@@ -208,7 +212,7 @@ try {
 function on(type: 'batteryChange', callback: Callback<BatteryInfo>): void
 ```
 
-Subscribe the event of battery state changed from a remote device.
+Subscribes to the battery information change event of the peer device. This API uses an asynchronous callback to return the result.
 
 **Since:** 12
 
@@ -224,8 +228,8 @@ Subscribe the event of battery state changed from a remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'batteryChange' | Yes | Type of the battery event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BatteryInfo](arkts-connectivity-connection-batteryinfo-i.md)&gt; | Yes | Callback used to listen. |
+| type | 'batteryChange' | Yes | Event callback type. The supported event is 'batteryChange', which indicates the battery information change event of the peer device. This event is triggered when the device notifies a battery change. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BatteryInfo](arkts-connectivity-connection-batteryinfo-i.md)&gt; | Yes | Callback invoked to return the battery information. |
 
 **Error codes:**
 

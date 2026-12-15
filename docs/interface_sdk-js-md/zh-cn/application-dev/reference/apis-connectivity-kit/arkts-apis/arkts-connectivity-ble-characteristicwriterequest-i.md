@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 characteristicUuid: string
 ```
 
-client端需要写入的特征值UUID。例如：00002a11-0000-1000-8000-00805f9b34fb。
+特征值UUID。例如：00002a11-0000-1000-8000-00805f9b34fb。
 
 **类型：** string
 
@@ -44,7 +44,7 @@ client端需要写入的特征值UUID。例如：00002a11-0000-1000-8000-00805f9
 deviceId: string
 ```
 
-client端蓝牙设备地址。例如："XX:XX:XX:XX:XX:XX"。
+client端蓝牙设备地址。例如："11:22:33:44:55:66"。
 
 **类型：** string
 

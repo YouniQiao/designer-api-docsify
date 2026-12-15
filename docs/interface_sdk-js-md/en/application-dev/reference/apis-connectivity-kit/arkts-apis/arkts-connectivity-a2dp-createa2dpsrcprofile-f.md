@@ -12,7 +12,7 @@ import { a2dp } from '@kit.ConnectivityKit';
 function createA2dpSrcProfile(): A2dpSourceProfile
 ```
 
-create the instance of a2dp profile.
+Creates an [A2DP Source](../../../connectivity/bluetooth/terminology.md#a2dp-source) instance. Through this instance, you can use the methods provided by the local device when it functions as the A2DP Source device, such as obtaining the audio playback state based on the Bluetooth protocol between the local device and other devices.
 
 **Since:** 10
 
@@ -24,7 +24,7 @@ create the instance of a2dp profile.
 
 | Type | Description |
 | --- | --- |
-| [A2dpSourceProfile](arkts-connectivity-a2dp-a2dpsourceprofile-i.md) | Returns the instance of profile. |
+| [A2dpSourceProfile](arkts-connectivity-a2dp-a2dpsourceprofile-i.md) | **A2dpSourceProfile** instance. |
 
 **Error codes:**
 

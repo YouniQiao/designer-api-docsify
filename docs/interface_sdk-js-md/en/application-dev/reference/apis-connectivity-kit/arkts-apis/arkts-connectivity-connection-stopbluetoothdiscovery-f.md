@@ -12,7 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function stopBluetoothDiscovery(): void
 ```
 
-Stops Bluetooth device scanning.
+Stops Bluetooth scanning.
+
+<br>- The scanning to be stopped is triggered by [connection.startBluetoothDiscovery](arkts-connectivity-connection-startbluetoothdiscovery-f.md). <br>- When an application no longer needs to scan for devices, it must proactively call this method to stop scanning. <br>- If scanning is not in progress, do not call this method repeatedly. (You can use [connection.isBluetoothDiscovering](arkts-connectivity-connection-isbluetoothdiscovering-f.md) to check whether Bluetooth is currently scanning.)
 
 **Since:** 10
 

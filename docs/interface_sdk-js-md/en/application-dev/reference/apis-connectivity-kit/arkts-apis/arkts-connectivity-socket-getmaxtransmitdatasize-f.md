@@ -12,7 +12,9 @@ import { socket } from '@kit.ConnectivityKit';
 function getMaxTransmitDataSize(clientSocket: number): number
 ```
 
-Obtain the maximum data size that can be transmitted through this socket channel.
+Obtains the maximum size of data that can be sent on the current socket link type. This API can be used by both the client and server. When [socket.sppWrite](arkts-connectivity-socket-sppwrite-f.md) or [socket.sppWriteAsync](arkts-connectivity-socket-sppwriteasync-f.md) is called to send data, the size of data sent at a time cannot exceed the return value of this API. This limitation does not apply to the **SPP_RFCOMM** link type. For example, when a large amount of data needs to be sent, such as file transfer and audio/video data transmission, you can call this API to obtain the maximum amount of data that can be sent at a time, so that the data to be sent can be fragmented.
+
+<br>- To use this API on the client, make sure that a connection has been established successfully after [socket.sppConnect](arkts-connectivity-socket-sppconnect-f.md) is called. <br>- To use this API on the server, make sure that a connection has been established successfully after [socket.sppAccept](arkts-connectivity-socket-sppaccept-f.md) is called. <br>- The return value is **0** if the socket link type is [SPP_RFCOMM](arkts-connectivity-socket-spptype-e.md), indicating that the maximum size of data to be sent is unlimited.
 
 **Since:** 22
 
@@ -24,13 +26,13 @@ Obtain the maximum data size that can be transmitted through this socket channel
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| clientSocket | number | Yes | Indicates the client socket ID, returned by [sppAccept](arkts-connectivity-socket-sppaccept-f.md) or [sppConnect](arkts-connectivity-socket-sppconnect-f.md). |
+| clientSocket | number | Yes | ID of the client socket. <br>You can obtain the value from the asynchronous callback returned after [sppAccept](arkts-connectivity-socket-sppaccept-f.md) or [sppConnect](arkts-connectivity-socket-sppconnect-f.md) is called. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| number | Maximum transmitted data size |
+| number | Maximum size of the sent data, in bytes. |
 
 **Examples**
 

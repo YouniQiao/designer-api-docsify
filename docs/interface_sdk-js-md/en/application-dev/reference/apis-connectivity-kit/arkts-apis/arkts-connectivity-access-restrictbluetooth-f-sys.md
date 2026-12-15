@@ -12,7 +12,7 @@ import { access } from '@kit.ConnectivityKit';
 function restrictBluetooth(): Promise<void>
 ```
 
-Restrict Bluetooth BR/EDR ability on a device.
+Restricts the BR/EDR capability of this Bluetooth device, after which, the classic Bluetooth function of the device is restricted. This method applies to scenarios where only BLE is required. This API uses a promise to return the result.
 
 **Since:** 12
 

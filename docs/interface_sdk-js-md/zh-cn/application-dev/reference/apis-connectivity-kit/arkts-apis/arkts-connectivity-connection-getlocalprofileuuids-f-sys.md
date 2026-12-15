@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function getLocalProfileUuids(callback: AsyncCallback<Array<ProfileUuids>>): void
 ```
 
-获取本地设备的profile UUID。使用Callback异步回调。
+获取本地设备的profile UUID。使用callback异步回调。
 
 **起始版本：** 10
 
@@ -84,7 +84,7 @@ function getLocalProfileUuids(): Promise<Array<ProfileUuids>>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;Array&lt;[ProfileUuids](arkts-connectivity-connection-profileuuids-t.md)&gt;&gt; | Promise对象，返回本地设备的ProfileUuids数组。 |
+| Promise&lt;Array&lt;[ProfileUuids](arkts-connectivity-connection-profileuuids-t.md)&gt;&gt; | Promise对象，返回本端设备的ProfileUuids数组。 |
 
 **错误码：**
 

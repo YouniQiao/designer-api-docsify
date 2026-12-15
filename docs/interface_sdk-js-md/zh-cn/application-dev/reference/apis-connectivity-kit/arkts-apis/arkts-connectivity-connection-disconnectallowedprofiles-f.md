@@ -12,9 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function disconnectAllowedProfiles(deviceId: string): Promise<void>
 ```
 
-断开对端设备支持的Profile（只包括A2DP和HFP）。
+断开对端设备支持的Profile。使用Promise异步回调。
 
-需要与接口[connection.connectAllowedProfiles](arkts-connectivity-connection-connectallowedprofiles-f.md)配合使用。
+<br>- 非系统应用调用该接口需要与接口[connection.connectAllowedProfiles](arkts-connectivity-connection-connectallowedprofiles-f.md)配合使用，直接调用该接口会抛出错误码2900099。非系统应用调用该接口仅允许断开A2DP和HFP两类Profile，其他Profile涉及系统应用功能，仅限系统应用操作。<br>- 系统应用可直接调用该接口，断开当前连接的全部Profile，包括A2DP，HFP，HID，PAN等。
 
 **起始版本：** 26.0.0
 
@@ -32,13 +32,13 @@ function disconnectAllowedProfiles(deviceId: string): Promise<void>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示需要断开连接的对端设备MAC地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示需要断开连接的对端设备MAC地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | Promise对象。无返回结果。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 

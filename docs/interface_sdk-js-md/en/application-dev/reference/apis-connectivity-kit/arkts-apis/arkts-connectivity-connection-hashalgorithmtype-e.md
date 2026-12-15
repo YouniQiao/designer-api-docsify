@@ -4,7 +4,9 @@
 enum HashAlgorithmType
 ```
 
-Enum for the hash algorithm type.
+Enumerates the hash algorithm types.
+
+A hash algorithm is a mathematical function that generates a unique, fixed-length string (that is, a hash value) by performing complex computations on the input data. It is commonly used for data integrity verification, digital signatures, and other scenarios.
 
 **Since:** 24
 
@@ -18,7 +20,7 @@ Enum for the hash algorithm type.
 HASH_ALGORITHM_SHA256 = 0
 ```
 
-SHA256 hash algorithm
+SHA-256.
 
 **Since:** 24
 

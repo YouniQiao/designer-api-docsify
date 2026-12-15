@@ -12,7 +12,7 @@ import { access } from '@kit.ConnectivityKit';
 function factoryReset(callback: AsyncCallback<void>): void
 ```
 
-Restoring bluetooth settings.
+Restores the Bluetooth factory settings. This API uses an asynchronous callback to return the result.
 
 **Since:** 11
 
@@ -28,7 +28,7 @@ Restoring bluetooth settings.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. If the Bluetooth factory settings are restored successfully, **err** is **undefined**. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -65,7 +65,7 @@ try {
 function factoryReset(): Promise<void>
 ```
 
-Restoring bluetooth settings.
+Restores the Bluetooth factory settings. This API uses a promise to return the result.
 
 **Since:** 11
 

@@ -18,7 +18,7 @@ enum CodecBitRate
 CODEC_BIT_RATE_128000 = 1
 ```
 
-Codec bit rate 128k.
+128kbps
 
 **起始版本：** 19
 
@@ -32,7 +32,7 @@ Codec bit rate 128k.
 CODEC_BIT_RATE_1500000 = 9
 ```
 
-Codec bit rate 1.5M.
+1500kbps
 
 **起始版本：** 21
 
@@ -46,7 +46,7 @@ Codec bit rate 1.5M.
 CODEC_BIT_RATE_192000 = 2
 ```
 
-Codec bit rate 192k.
+192kbps
 
 **起始版本：** 19
 
@@ -60,7 +60,7 @@ Codec bit rate 192k.
 CODEC_BIT_RATE_2300000 = 10
 ```
 
-Codec bit rate 2.3M.
+2300kbps
 
 **起始版本：** 21
 
@@ -74,7 +74,7 @@ Codec bit rate 2.3M.
 CODEC_BIT_RATE_256000 = 3
 ```
 
-Codec bit rate 256k.
+256kbps
 
 **起始版本：** 19
 
@@ -88,7 +88,7 @@ Codec bit rate 256k.
 CODEC_BIT_RATE_320000 = 4
 ```
 
-Codec bit rate 320k.
+320kbps
 
 **起始版本：** 19
 
@@ -102,7 +102,7 @@ Codec bit rate 320k.
 CODEC_BIT_RATE_480000 = 5
 ```
 
-Codec bit rate 480k.
+480kbps
 
 **起始版本：** 19
 
@@ -116,7 +116,7 @@ Codec bit rate 480k.
 CODEC_BIT_RATE_640000 = 6
 ```
 
-Codec bit rate 640k.
+640kbps
 
 **起始版本：** 19
 
@@ -130,7 +130,7 @@ Codec bit rate 640k.
 CODEC_BIT_RATE_96000 = 0
 ```
 
-Codec bit rate 96k.
+96kbps
 
 **起始版本：** 19
 
@@ -144,7 +144,7 @@ Codec bit rate 96k.
 CODEC_BIT_RATE_960000 = 7
 ```
 
-Codec bit rate 960k.
+960kbps
 
 **起始版本：** 19
 

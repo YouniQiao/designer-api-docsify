@@ -4,7 +4,9 @@
 interface HandsFreeHfProfile extends BaseProfile
 ```
 
-Manage hfp sink profile.
+Represents the [HF](../../../connectivity/bluetooth/terminology.md#hf) role in Bluetooth call audio.
+
+<br>- This class is inherited from [BaseProfile](arkts-connectivity-baseprofile-baseprofile-i.md). Therefore, you can use the APIs in its parent class. <br>- Before using the APIs of this class, you need to construct an instance of this class by calling [createHfpHfProfile](arkts-connectivity-hfp-createhfphfprofile-f.md). <br>- The counterpart of the HF role is the [HFP AG](../../../connectivity/bluetooth/terminology.md#hfp-ag) role.
 
 **Inheritance/Implementation:** HandsFreeHfProfile extends [BaseProfile](arkts-connectivity-hfp-baseprofile-t.md)
 
@@ -26,7 +28,9 @@ import { hfp } from '@kit.ConnectivityKit';
 connect(deviceId: string): void
 ```
 
-Initiate the HFP connection to a remote device.
+Connects to the HFP service of a device. For example, this API is used when you need to proactively connect Bluetooth earphones or an in-vehicle device to a phone for a hands-free call.
+
+You need to register the callback using the [BaseProfile.on('connectionStateChange')](arkts-connectivity-baseprofile-baseprofile-i.md#onconnectionstatechange) API to detect the connection status change of the HFP profile of the device.
 
 **Since:** 26.0.0
 
@@ -44,7 +48,7 @@ Initiate the HFP connection to a remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | MAC address of the remote device, for example, "XX:XX:XX:XX:XX:XX". |
 
 **Error codes:**
 
@@ -78,7 +82,9 @@ try {
 disconnect(deviceId: string): void
 ```
 
-Disconnect the HFP connection with the remote device.
+Disconnects the HFP connection of a device.
+
+You need to register the callback using the [BaseProfile.on('connectionStateChange')](arkts-connectivity-baseprofile-baseprofile-i.md#onconnectionstatechange) API to detect the connection status change of the HFP profile of the device.
 
 **Since:** 26.0.0
 
@@ -96,7 +102,7 @@ Disconnect the HFP connection with the remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | MAC address of the remote device, for example, "XX:XX:XX:XX:XX:XX". |
 
 **Error codes:**
 

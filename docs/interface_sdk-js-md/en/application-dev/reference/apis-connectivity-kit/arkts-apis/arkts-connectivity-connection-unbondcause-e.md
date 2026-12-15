@@ -4,7 +4,7 @@
 enum UnbondCause
 ```
 
-Enum for cause of unbond.
+Enumerates the causes of pairing failure.
 
 **Since:** 12
 
@@ -18,7 +18,7 @@ Enum for cause of unbond.
 AUTH_FAILURE = 2
 ```
 
-Wrong PIN code.
+Authentication failed. For example, the keys of the two devices do not match.
 
 **Since:** 12
 
@@ -34,7 +34,7 @@ Wrong PIN code.
 AUTH_REJECTED = 3
 ```
 
-Remote device rejected.
+Authentication was rejected. For example, the peer device rejected the pairing request.
 
 **Since:** 12
 
@@ -50,7 +50,7 @@ Remote device rejected.
 INTERNAL_ERROR = 4
 ```
 
-Internal error.
+An internal error occurred. For example, the device does not support pairing, or the pairing process timed out.
 
 **Since:** 12
 
@@ -66,7 +66,7 @@ Internal error.
 REMOTE_DEVICE_DOWN = 1
 ```
 
-Remote device shut down.
+The peer device is offline. For example, Bluetooth is disabled on the peer device.
 
 **Since:** 12
 
@@ -82,7 +82,7 @@ Remote device shut down.
 USER_REMOVED = 0
 ```
 
-User proactively removed device.
+The user removed the device. If the pairing state [BondState](arkts-connectivity-connection-bondstate-e.md) is bonded, it also indicates that pairing is successful.
 
 **Since:** 12
 

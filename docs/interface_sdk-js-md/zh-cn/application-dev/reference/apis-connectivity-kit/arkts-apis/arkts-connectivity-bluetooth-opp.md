@@ -2,8 +2,6 @@
 
 OPP模块提供了使用蓝牙传输文件的功能，包括发送文件、接收文件和获取文件传输进度等。
 
-当前页面仅包含本模块的系统接口。
-
 **起始版本：** 16
 
 <!--Device-unnamed-declare namespace opp--><!--Device-unnamed-declare namespace opp-End-->

@@ -4,9 +4,9 @@
 interface HidDeviceProfile extends BaseProfile
 ```
 
-该实例表示蓝牙HID通信中的HID Device角色。
+该实例表示蓝牙HID通信中的[HID Device](../../../connectivity/bluetooth/terminology.md#hid-device)角色。
 
-该类继承于[BaseProfile](arkts-connectivity-hid-baseprofile-t.md)，因此可以使用其父类中的方法。使用该类的方法前，需通过[createHidDeviceProfile](arkts-connectivity-hid-createhiddeviceprofile-f.md)方法构造该类的实例。通过该实例可以操作设备端的行为，如注册HID设备（[registerHidDevice](#registerhiddevice)），发送报告（[sendReport](#sendreport)）等。和该实例角色相对应的是HID Host。
+<br>- 该类继承于[BaseProfile](arkts-connectivity-baseprofile-baseprofile-i.md)，因此可以使用其父类中的方法。<br>- 使用该类的方法前，需通过[createHidDeviceProfile](arkts-connectivity-hid-createhiddeviceprofile-f.md)方法构造该类的实例。<br>- 通过该实例可以操作设备端的行为，如注册HID设备（[registerHidDevice](#registerhiddevice)），发送报告（[sendReport](#sendreport)）等。<br>- 和该实例角色相对应的是[HID Host](../../../connectivity/bluetooth/terminology.md#hid-host)。
 
 **继承/实现关系：** HidDeviceProfile extends [BaseProfile](arkts-connectivity-hid-baseprofile-t.md)
 
@@ -30,7 +30,7 @@ connect(deviceId: BluetoothAddress): void
 
 向指定的HID主机发起连接。
 
-调用该接口前需要先调用[registerHidDevice](#registerhiddevice)完成HID设备能力注册。可通过订阅[on('connectionStateChange')](../../../reference/apis-connectivity-kit/js-apis-bluetooth-baseProfile.md#baseprofileonconnectionstatechange)事件来感知连接是否成功。当不需要连接时需调用[disconnect](#disconnect)断开连接。此外，调用[unregisterHidDevice](#unregisterhiddevice)解除注册也会断开已有的HID主机连接。
+<br>- 调用该接口前需要先调用[registerHidDevice](#registerhiddevice)完成HID设备能力注册。<br>- 可通过订阅[on('connectionStateChange')](arkts-connectivity-baseprofile-baseprofile-i.md#onconnectionstatechange)事件来感知连接是否成功。<br>- 当不需要连接时需调用[disconnect](#disconnect)断开连接。此外，调用[unregisterHidDevice](#unregisterhiddevice)解除注册也会断开已有的HID主机连接。
 
 **起始版本：** 23
 
@@ -84,7 +84,7 @@ disconnect(): void
 
 断开与当前HID主机的连接，并释放相关的资源。
 
-调用成功后不影响当前HID设备的注册状态，应用仍处于已注册状态，可以再次调用[connect](#connect)连接新的HID主机。
+<br>- 调用成功后不影响当前HID设备的注册状态，应用仍处于已注册状态，可以再次调用[connect](#connect)连接新的HID主机。
 
 **起始版本：** 23
 
@@ -123,7 +123,7 @@ try {
 offGetReport(callback?: Callback<GetReportData>): void
 ```
 
-取消订阅主机向HID设备发出的GET_REPORT传输请求事件的回调。使用callback异步回调。
+取消订阅主机向HID设备发出的[GET_REPORT](../../../connectivity/bluetooth/terminology.md#hid)传输请求事件的回调。
 
 **起始版本：** 23
 
@@ -169,7 +169,7 @@ try {
 offInterruptDataReceived(callback?: Callback<InterruptData>): void
 ```
 
-取消订阅主机通过中断传输通道发送数据事件的回调。使用callback异步回调。
+取消订阅主机通过中断传输通道发送数据事件的回调。
 
 **起始版本：** 23
 
@@ -215,7 +215,7 @@ try {
 offSetProtocol(callback?: Callback<ProtocolData>): void
 ```
 
-取消订阅主机向HID设备发送的SET_PROTOCOL请求事件的回调。使用callback异步回调。
+取消订阅主机向HID设备发送的[SET_PROTOCOL](../../../connectivity/bluetooth/terminology.md#hid)请求事件的回调。
 
 **起始版本：** 23
 
@@ -261,7 +261,7 @@ try {
 offSetReport(callback?: Callback<SetReportData>): void
 ```
 
-取消订阅主机向HID设备发出的SET_REPORT传输请求事件的回调。使用callback异步回调。
+取消订阅主机向HID设备发出的[SET_REPORT](../../../connectivity/bluetooth/terminology.md#hid)传输请求事件的回调。
 
 **起始版本：** 23
 
@@ -307,7 +307,7 @@ try {
 offVirtualCableUnplug(callback?: Callback<void>): void
 ```
 
-取消订阅主机断开HID虚拟链路事件的回调。使用callback异步回调。
+取消订阅主机断开HID虚拟链路事件的回调。
 
 **起始版本：** 23
 
@@ -353,7 +353,7 @@ try {
 onGetReport(callback: Callback<GetReportData>): void
 ```
 
-订阅HID主机向HID设备发送的GET_REPORT传输请求事件，使用callback异步回调。收到回调后可以通过调用接口[replyReport](#replyreport)进行回复。当收到的数据不符合预期时，可以通过调用接口[reportError](#reporterror)进行回复。
+订阅HID主机向HID设备发送的[GET_REPORT](../../../connectivity/bluetooth/terminology.md#hid)传输请求事件，使用callback异步回调。收到回调后可以通过调用接口[replyReport](#replyreport)进行回复。当收到的数据不符合预期时，可以通过调用接口[reportError](#reporterror)进行回复。
 
 **起始版本：** 23
 
@@ -443,7 +443,7 @@ try {
 onSetProtocol(callback: Callback<ProtocolData>): void
 ```
 
-订阅HID主机向HID设备发送的SET_PROTOCOL请求事件，使用callback异步回调。
+订阅HID主机向HID设备发送的[SET_PROTOCOL](../../../connectivity/bluetooth/terminology.md#hid)请求事件，使用callback异步回调。
 
 **起始版本：** 23
 
@@ -488,7 +488,7 @@ try {
 onSetReport(callback: Callback<SetReportData>): void
 ```
 
-订阅HID主机向HID设备发送的SET_REPORT传输请求事件，使用callback异步回调。当收到的数据不符合预期时，可以通过调用接口[reportError](#reporterror)进行回复。
+订阅HID主机向HID设备发送的[SET_REPORT](../../../connectivity/bluetooth/terminology.md#hid)传输请求事件，使用callback异步回调。当收到的数据不符合预期时，可以通过调用接口[reportError](#reporterror)进行回复。
 
 **起始版本：** 23
 
@@ -580,7 +580,7 @@ registerHidDevice(sdp: HidDeviceSdp, inQos: HidDeviceQos, outQos: HidDeviceQos, 
 
 应用注册HID设备能力，以便与HID主机（如电脑、手机）进行通信。使用callback异步回调。
 
-当应用调用该接口并注册成功后，可以通过调用[connect](#connect)接口连接HID主机。同一时间仅允许一个应用成功注册HID设备能力，同一应用重复注册将失败，注册成功后其他应用注册也将失败。当应用不再需要HID设备能力时，需要主动调用[unregisterHidDevice](#unregisterhiddevice)接口解除注册HID设备能力。调用该接口时，应用必须处于前台，否则无法注册成功。应用注册成功之后，若切换到后台，HID设备会自动解除注册，注册状态变化将通过回调上报给上层应用。
+<br>- 当应用调用该接口并注册成功后，可以通过调用[connect](#connect)接口连接HID主机。<br>- 同一时间仅允许一个应用成功注册HID设备能力，同一应用重复注册将失败，注册成功后其他应用注册也将失败。<br>- 当应用不再需要HID设备能力时，需要主动调用[unregisterHidDevice](#unregisterhiddevice)接口解除注册HID设备能力。<br>- 调用该接口时，应用必须处于前台，否则无法注册成功。<br>- 应用注册成功之后，若切换到后台，HID设备会自动解除注册，注册状态变化将通过回调上报给上层应用。
 
 **起始版本：** 23
 
@@ -671,7 +671,7 @@ replyReport(type: ReportType, id: number, reportData: Uint8Array): void
 
 回复已连接HID主机的特定请求。
 
-调用该接口前必须已调用[registerHidDevice](#registerhiddevice)完成注册，并通过[connect](#connect)建立与HID主机的连接。通过订阅[onGetReport](#ongetreport)应用可以接收主机的请求。
+<br>- 调用该接口前必须已调用[registerHidDevice](#registerhiddevice)完成注册，并通过[connect](#connect)建立与HID主机的连接。<br>- 通过订阅[onGetReport](#ongetreport)应用可以接收主机的请求。
 
 **起始版本：** 23
 
@@ -724,7 +724,7 @@ reportError(error: ErrorReason): void
 
 向已连接的HID主机报告特定的错误类型。常用于在收到[onGetReport](#ongetreport)或[onSetReport](#onsetreport)回调后，当数据不符合预期时进行错误回复。
 
-调用该接口前必须已调用[registerHidDevice](#registerhiddevice)完成注册，并通过[connect](#connect)建立与HID主机的连接。
+<br>- 调用该接口前必须已调用[registerHidDevice](#registerhiddevice)完成注册，并通过[connect](#connect)建立与HID主机的连接。
 
 **起始版本：** 23
 
@@ -773,7 +773,7 @@ sendReport(id: number, reportData: Uint8Array): void
 
 向已连接的HID主机发送报告数据。
 
-调用该接口前必须已调用[registerHidDevice](#registerhiddevice)完成注册，并通过[connect](#connect)建立与HID主机的连接。报告数据的长度和内容必须与HID设备注册时通过[HidDeviceSdp](arkts-connectivity-hid-hiddevicesdp-i.md)所定义的规范保持一致，否则HID主机将无法正确解析。
+<br>- 调用该接口前必须已调用[registerHidDevice](#registerhiddevice)完成注册，并通过[connect](#connect)建立与HID主机的连接。<br>- 报告数据的长度和内容必须与HID设备注册时通过[HidDeviceSdp](arkts-connectivity-hid-hiddevicesdp-i.md)所定义的规范保持一致，否则HID主机将无法正确解析。
 
 **起始版本：** 23
 
@@ -824,7 +824,7 @@ unregisterHidDevice(): void
 
 解除注册本端作为HID设备的能力，并释放所有相关资源。
 
-若调用该接口前，本端已通过调用[connect](#connect)建立与HID主机的连接，调用后本端与HID主机的连接会被断开。
+<br>- 若调用该接口前，本端已通过调用[connect](#connect)建立与HID主机的连接，调用后本端与HID主机的连接会被断开。
 
 **起始版本：** 23
 

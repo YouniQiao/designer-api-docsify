@@ -4,7 +4,7 @@
 enum CodecSampleRate
 ```
 
-Describes the codec sample rate.
+Enumerates the sampling rates of the Bluetooth media audio codec. A sampling rate indicates the number of times that Bluetooth audio is sampled per second, in units of Hz. It affects the audio quality and transmission efficiency.
 
 **Since:** 11
 
@@ -18,7 +18,7 @@ Describes the codec sample rate.
 CODEC_SAMPLE_RATE_176400 = 5
 ```
 
-Codec sample rate 176.4k.
+176.4kHz
 
 **Since:** 11
 
@@ -32,7 +32,7 @@ Codec sample rate 176.4k.
 CODEC_SAMPLE_RATE_192000 = 6
 ```
 
-Codec sample rate 192k.
+192kHz
 
 **Since:** 11
 
@@ -46,7 +46,7 @@ Codec sample rate 192k.
 CODEC_SAMPLE_RATE_44100 = 1
 ```
 
-Codec sample rate 44.1k.
+44.1kHz
 
 **Since:** 11
 
@@ -60,7 +60,7 @@ Codec sample rate 44.1k.
 CODEC_SAMPLE_RATE_48000 = 2
 ```
 
-Codec sample rate 48k.
+48kHz
 
 **Since:** 11
 
@@ -74,7 +74,7 @@ Codec sample rate 48k.
 CODEC_SAMPLE_RATE_88200 = 3
 ```
 
-Codec sample rate 88.2k.
+88.2kHz
 
 **Since:** 11
 
@@ -88,7 +88,7 @@ Codec sample rate 88.2k.
 CODEC_SAMPLE_RATE_96000 = 4
 ```
 
-Codec sample rate 96k.
+96kHz
 
 **Since:** 11
 
@@ -102,7 +102,7 @@ Codec sample rate 96k.
 CODEC_SAMPLE_RATE_NONE = 0
 ```
 
-Codec sample rate none.
+Sampling rate unknown.
 
 **Since:** 11
 

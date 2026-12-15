@@ -4,7 +4,7 @@
 interface PhyValue
 ```
 
-Describes the parameters of the Ble phy.
+Enumerates the physical channel types of the link.
 
 **Since:** 23
 
@@ -24,7 +24,9 @@ import { ble } from '@kit.ConnectivityKit';
 phyMode?: CodedPhyMode
 ```
 
-Preferred coded phy mode.
+Encoding mode of the physical channel whose type is [BLE_PHY_CODED](arkts-connectivity-ble-blephy-e.md).
+
+The default value is **0**, indicating that no specific encoding mode is specified and the Bluetooth subsystem determines the encoding mode.
 
 **Type:** [CodedPhyMode](arkts-connectivity-ble-codedphymode-e.md)
 
@@ -42,7 +44,7 @@ Preferred coded phy mode.
 rxPhy: BlePhy
 ```
 
-Receiver phy.
+Type of the physical channel on the receiver.
 
 **Type:** [BlePhy](arkts-connectivity-ble-blephy-e.md)
 
@@ -60,7 +62,7 @@ Receiver phy.
 txPhy: BlePhy
 ```
 
-Transmitter phy.
+Type of the physical channel on the sender.
 
 **Type:** [BlePhy](arkts-connectivity-ble-blephy-e.md)
 

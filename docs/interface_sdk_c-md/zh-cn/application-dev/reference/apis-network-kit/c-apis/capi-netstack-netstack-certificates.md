@@ -6,7 +6,7 @@ typedef struct NetStack_Certificates {...} NetStack_Certificates
 
 ## 概述
 
-Define certificate information.
+定义证书信息。
 
 <!--Device-struct NetStack_Certificates {...}--><!--Device-struct NetStack_Certificates {...}-End-->
 
@@ -24,7 +24,7 @@ Define certificate information.
 
 | 名称 | 描述 |
 | -- | -- |
-| char \*\*content | PEM content of the certificate.<br><!--Device-char **content--><!--Device-char **content-End--> |
-| size_t length | Number of certificates.<br><!--Device-size_t length--><!--Device-size_t length-End--> |
+| char \*\*content | 证书的PEM内容。<br><!--Device-char **content--><!--Device-char **content-End--> |
+| size_t length | 证书数量。<br><!--Device-size_t length--><!--Device-size_t length-End--> |
 
 

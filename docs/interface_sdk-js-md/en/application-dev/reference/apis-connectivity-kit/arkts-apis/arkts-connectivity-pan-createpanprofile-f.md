@@ -12,7 +12,7 @@ import { pan } from '@kit.ConnectivityKit';
 function createPanProfile(): PanProfile
 ```
 
-create the instance of pan profile.
+Creates a Bluetooth [PAN](../../../connectivity/bluetooth/terminology.md#pan) instance. Through this instance, you can use the local devices as the [NAP](../../../connectivity/bluetooth/terminology.md#nap) and [PANU](../../../connectivity/bluetooth/terminology.md#panu) and implement functions such as obtaining the PAN service connection status.
 
 **Since:** 10
 
@@ -26,7 +26,7 @@ create the instance of pan profile.
 
 | Type | Description |
 | --- | --- |
-| [PanProfile](arkts-connectivity-pan-panprofile-i.md) | Returns the instance of pan profile. |
+| [PanProfile](arkts-connectivity-pan-panprofile-i.md) | PAN instance. The **PanProfile** class is inherited from [BaseProfile](arkts-connectivity-baseprofile-baseprofile-i.md). Therefore, you can use the APIs in its parent class. |
 
 **Error codes:**
 

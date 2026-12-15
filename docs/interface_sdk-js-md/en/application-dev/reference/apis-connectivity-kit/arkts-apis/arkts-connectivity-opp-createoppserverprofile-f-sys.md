@@ -12,7 +12,7 @@ import { opp } from '@kit.ConnectivityKit';
 function createOppServerProfile(): OppServerProfile
 ```
 
-create the instance of OPP server profile.
+Creates an **OppServerProfile** instance.
 
 **Since:** 16
 
@@ -28,7 +28,7 @@ create the instance of OPP server profile.
 
 | Type | Description |
 | --- | --- |
-| [OppServerProfile](arkts-connectivity-opp-oppserverprofile-i-sys.md) | Returns the instance of opp profile. |
+| [OppServerProfile](arkts-connectivity-opp-oppserverprofile-i-sys.md) | **OppServerProfile** instance. |
 
 **Error codes:**
 

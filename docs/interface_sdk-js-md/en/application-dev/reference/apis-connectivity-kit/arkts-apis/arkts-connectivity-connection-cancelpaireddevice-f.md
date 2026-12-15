@@ -12,7 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function cancelPairedDevice(deviceId: string, callback: AsyncCallback<void>): void
 ```
 
-Delete the paired peer device. Use the Callback asynchronous callback. The API version is 26.1.0 or later. When an NA calls this API, a confirmation dialog box is displayed before the pairing is deleted. The pairing is removed only after the confirmation dialog box is displayed.
+Removes a paired remote device. This API uses an asynchronous callback to return the result.
+
+From API version 26.1.0, when a third-party application calls this API, a system confirmation dialog box is displayed before the paired device is deleted. The pairing is removed only after the user confirms in the dialog box.
 
 **Since:** 26.1.0
 
@@ -28,8 +30,8 @@ Delete the paired peer device. Use the Callback asynchronous callback. The API v
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates the MAC address of the peer device to be deleted. The value consists of 12 hexadecimal characters and five colons(:), for example, 11:22:33:AA:BB:FF. |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback function. If the paired device is deleted successfully, the value of err is undefined. Otherwise, the object is incorrect. |
+| deviceId | string | Yes | MAC address of the remote device to cancel, consisting of 12 hexadecimal characters and 5 colons (:), for example, 11:22:33:AA:BB:FF. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. If the operation is successful, **err** is **undefined**. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -66,7 +68,9 @@ try {
 function cancelPairedDevice(deviceId: string): Promise<void>
 ```
 
-Delete the paired peer device. Use Promise asynchronous callbacks. The API version is 26.1.0 or later. When an NA calls this API, a confirmation dialog box is displayed before the pairing is deleted. The pairing is removed only after the confirmation dialog box is displayed.
+Removes a paired remote device. This API uses a promise to return the result.
+
+From API version 26.1.0, when a third-party application calls this API, a system confirmation dialog box is displayed before the paired device is deleted. The pairing is removed only after the user confirms in the dialog box.
 
 **Since:** 26.1.0
 
@@ -82,13 +86,13 @@ Delete the paired peer device. Use Promise asynchronous callbacks. The API versi
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates the MAC address of the peer device to be deleted. The value consists of 12 hexadecimal characters and five colons(:), for example, 11:22:33:AA:BB:FF. |
+| deviceId | string | Yes | MAC address of the remote device to cancel, consisting of 12 hexadecimal characters and 5 colons (:), for example, 11:22:33:AA:BB:FF. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Promise object. No result is returned. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 

@@ -12,7 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function getRemoteProfileUuids(deviceId: string, callback: AsyncCallback<Array<ProfileUuids>>): void
 ```
 
-Obtains the profile UUIDs supported by the remote device.
+Obtains the profile protocol capabilities of the peer Bluetooth device, distinguished by UUID. This API uses an asynchronous callback to return the result.
+
+<br>- It is recommended that this method be called only for paired devices. <br>- Starting from API version 21, this API can be used to obtain the profile protocol capabilities by using the actual MAC address of the peer device.
 
 **Since:** 12
 
@@ -28,8 +30,8 @@ Obtains the profile UUIDs supported by the remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;Array&lt;[ProfileUuids](arkts-connectivity-connection-profileuuids-t.md)&gt;&gt; | Yes | the callback of getRemoteProfileUuids. |
+| deviceId | string | Yes | Address of the peer device, for example, "XX:XX:XX:XX:XX:XX". |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;Array&lt;[ProfileUuids](arkts-connectivity-connection-profileuuids-t.md)&gt;&gt; | Yes | Callback used to return the result. If the UUIDs are obtained successfully, **err** is **undefined** and the returned value is the set of profile protocol capabilities; otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -62,7 +64,9 @@ try {
 function getRemoteProfileUuids(deviceId: string): Promise<Array<ProfileUuids>>
 ```
 
-Obtains the profile UUIDs supported by the remote device.
+Obtains the profile protocol capabilities of the peer Bluetooth device, which are distinguished by UUID. This API uses a promise to return the result.
+
+<br>- It is recommended that this method be called only for paired devices. <br>- Starting from API version 21, this API can be used to obtain the profile protocol capabilities by using the actual MAC address of the peer device.
 
 **Since:** 12
 
@@ -78,13 +82,13 @@ Obtains the profile UUIDs supported by the remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the peer device, for example, "XX:XX:XX:XX:XX:XX". |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;Array&lt;[ProfileUuids](arkts-connectivity-connection-profileuuids-t.md)&gt;&gt; | Returns the promise object. |
+| Promise&lt;Array&lt;[ProfileUuids](arkts-connectivity-connection-profileuuids-t.md)&gt;&gt; | Promise object used to return the set of supported profile protocol capabilities. |
 
 **Error codes:**
 

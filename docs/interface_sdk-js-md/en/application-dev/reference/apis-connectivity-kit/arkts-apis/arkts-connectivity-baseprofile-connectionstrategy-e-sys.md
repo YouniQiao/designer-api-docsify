@@ -4,7 +4,7 @@
 export enum ConnectionStrategy
 ```
 
-Enum for connection strategy of the profile
+Enumerates the profile connection strategies.
 
 **Since:** 10
 
@@ -20,7 +20,9 @@ Enum for connection strategy of the profile
 CONNECTION_STRATEGY_ALLOWED = 1
 ```
 
-The value of connection strategy allowed.
+Connection strategy to use when the device is allowed to accept or initiate pairing.
+
+This API is a system API.
 
 **Since:** 10
 
@@ -38,7 +40,9 @@ The value of connection strategy allowed.
 CONNECTION_STRATEGY_FORBIDDEN = 2
 ```
 
-The value of connection strategy forbidden.
+Connection strategy to use when the device is not allowed to accept or initiate pairing.
+
+This API is a system API.
 
 **Since:** 10
 
@@ -56,7 +60,9 @@ The value of connection strategy forbidden.
 CONNECTION_STRATEGY_UNSUPPORTED = 0
 ```
 
-The value of connection strategy unsupported.
+Default connection strategy to use when the device is not paired.
+
+This API is a system API.
 
 **Since:** 10
 

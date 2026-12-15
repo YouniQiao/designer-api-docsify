@@ -12,9 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function connectAllowedProfiles(deviceId: string, callback: AsyncCallback<void>): void
 ```
 
-连接对端设备支持的Profile（只包括A2DP、HFP和HID）。使用Callback异步回调。
+连接对端设备所支持的Profile（包括A2DP、HFP、HID和PAN），蓝牙子系统会识别对端设备支持的Profile类型。使用callback异步回调。
 
-API版本26.0.0之前，需先调用[connection.pairDevice](arkts-connectivity-connection-pairdevice-f.md)发起配对，且仅允许在每次发起配对后30秒内调用此接口一次。从API版本26.0.0开始，针对A2DP和HFP，调用接口无时间限制，可以在调用[connection.pairDevice](arkts-connectivity-connection-pairdevice-f.md)发起配对后任意时间内进行调用。针对HID，仍需在每次发起配对后30秒内调用此接口。当配对成功后，建议先调用[getRemoteProfileUuids](arkts-connectivity-connection-getremoteprofileuuids-f.md)主动查询目标设备支持的Profile能力。若存在应用需要的能力，才调用此接口。需要与接口[connection.disconnectAllowedProfiles](arkts-connectivity-connection-disconnectallowedprofiles-f.md)配合使用。从API version 21开始，此接口支持使用对端设备的实际MAC地址进行Profile连接。
+<br>- API版本26.0.0之前，需先调用[connection.pairDevice](arkts-connectivity-connection-pairdevice-f.md)发起配对，且仅允许在每次发起配对后30秒内调用此接口一次。<br>- 从API版本26.0.0开始，针对A2DP和HFP，调用接口无时间限制，可以在调用[connection.pairDevice](arkts-connectivity-connection-pairdevice-f.md)发起配对后任意时间内进行调用。针对HID，仍需在每次发起配对后30秒内调用此接口。<br>- 当配对成功后，建议先调用[getRemoteProfileUuids](arkts-connectivity-connection-getremoteprofileuuids-f.md)主动查询目标设备支持的Profile能力。若存在应用需要的能力，才调用此接口。<br>- 需要与接口[connection.disconnectAllowedProfiles](arkts-connectivity-connection-disconnectallowedprofiles-f.md)配合使用。<br>- 从API version 21开始，此接口支持使用对端设备的实际MAC地址进行Profile连接。
 
 **起始版本：** 16
 
@@ -32,7 +32,7 @@ API版本26.0.0之前，需先调用[connection.pairDevice](arkts-connectivity-c
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示需要连接的对端设备MAC地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示需要连接的对端设备MAC地址，例如："11:22:33:44:55:66"。 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | 是 | 回调函数。当发起连接成功，err为undefined，否则为错误对象。 |
 
 **错误码：**
@@ -70,9 +70,9 @@ try {
 function connectAllowedProfiles(deviceId: string): Promise<void>
 ```
 
-连接对端设备支持的Profile（只包括A2DP、HFP和HID）。使用Promise异步回调。
+连接对端设备所支持的Profile（包括A2DP、HFP、HID和PAN），蓝牙子系统会识别对端设备支持的Profile类型。使用Promise异步回调。
 
-API版本26.0.0之前，需先调用[connection.pairDevice](arkts-connectivity-connection-pairdevice-f.md)发起配对，且仅允许在每次发起配对后30秒内调用此接口一次。从API版本26.0.0开始，针对A2DP和HFP，调用接口无时间限制，可以在调用[connection.pairDevice](arkts-connectivity-connection-pairdevice-f.md)发起配对后任意时间内进行调用。针对HID，仍需在每次发起配对后30秒内调用此接口。当配对成功后，建议先调用[getRemoteProfileUuids](arkts-connectivity-connection-getremoteprofileuuids-f.md)主动查询目标设备支持的Profile能力。若存在应用需要的能力，才调用此接口。需要与接口[connection.disconnectAllowedProfiles](arkts-connectivity-connection-disconnectallowedprofiles-f.md)配合使用。从API version 21开始，此接口支持使用对端设备的实际MAC地址进行Profile连接。
+<br>- API版本26.0.0之前，需先调用[connection.pairDevice](arkts-connectivity-connection-pairdevice-f.md)发起配对，且仅允许在每次发起配对后30秒内调用此接口一次。<br>- 从API版本26.0.0开始，针对A2DP和HFP，调用接口无时间限制，可以在调用[connection.pairDevice](arkts-connectivity-connection-pairdevice-f.md)发起配对后任意时间内进行调用。针对HID，仍需在每次发起配对后30秒内调用此接口。<br>- 当配对成功后，建议先调用[getRemoteProfileUuids](arkts-connectivity-connection-getremoteprofileuuids-f.md)主动查询目标设备支持的Profile能力。若存在应用需要的能力，才调用此接口。<br>- 需要与接口[connection.disconnectAllowedProfiles](arkts-connectivity-connection-disconnectallowedprofiles-f.md)配合使用。<br>- 从API version 21开始，此接口支持使用对端设备的实际MAC地址进行Profile连接。
 
 **起始版本：** 16
 
@@ -90,13 +90,13 @@ API版本26.0.0之前，需先调用[connection.pairDevice](arkts-connectivity-c
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示需要连接的对端设备MAC地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示需要连接的对端设备MAC地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | Promise对象。无返回结果。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 

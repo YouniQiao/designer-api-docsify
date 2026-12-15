@@ -100,7 +100,7 @@ backDisplaySync?.start()
 setExpectedFrameRateRange(rateRange: ExpectedFrameRateRange) : void
 ```
 
-设置期望的帧率范围。设置的期望帧率范围将作为系统调度的参考，系统会尽量在此范围内调整绘制帧率。未调用该方法或传入ExpectedFrameRateRange(0, 0, 0)时将跟随应用当前运行的帧率。建议在调用start前设置，以便立即生效；调用start之后设置也可生效但可能存在延迟。
+设置期望的帧率范围。设置的期望帧率范围将作为系统调度的参考，系统会尽量在此范围内调整绘制帧率。未调用该方法时将跟随应用当前运行的帧率。建议在调用start前设置，以便立即生效；调用start之后设置也可生效但可能存在延迟。
 
 **起始版本：** 11
 
@@ -114,13 +114,13 @@ setExpectedFrameRateRange(rateRange: ExpectedFrameRateRange) : void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| rateRange | ExpectedFrameRateRange | 是 | 设置DisplaySync期望的帧率范围，包含expected、min和max三个字段，单位为帧/秒（fps），字段需为非负整数，取值范围为[0, 设备最大帧率]，且满足min &lt;= expected &lt;= max。超出有效范围时会抛出401错误码。 |
+| rateRange | ExpectedFrameRateRange | 是 | 设置DisplaySync期望的帧率范围，包含expected、min和max三个字段，单位为帧/秒（fps），字段需为非负整数，取值范围为[0, 设备最大帧率]，需满足min &lt;= expected &lt;= max，且三个值不能同时为0。超出有效范围时会抛出401错误码。 |
 
 **错误码：**
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:                                                                 1. Mandatory parameters are left unspecified.                                                                 2. Incorrect parameters types.                                                                 3. Parameter verification failed. or check if ExpectedFrameRateRange is valid. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. <br>Or check if ExpectedFrameRateRange is valid. |
 
 **示例**
 

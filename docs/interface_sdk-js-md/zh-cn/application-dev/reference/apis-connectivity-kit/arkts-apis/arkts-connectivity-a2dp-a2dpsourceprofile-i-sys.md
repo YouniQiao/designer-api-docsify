@@ -4,9 +4,9 @@
 interface A2dpSourceProfile extends BaseProfile
 ```
 
-该实例表示蓝牙媒体音频中的A2DP Source角色。
+该实例表示蓝牙媒体音频中的[A2DP Source](../../../connectivity/bluetooth/terminology.md#a2dp-source)角色。
 
-该类继承于[BaseProfile](arkts-connectivity-a2dp-baseprofile-t.md)，因此可以使用其父类中的方法。使用该类的方法前，需通过[createA2dpSrcProfile](arkts-connectivity-a2dp-createa2dpsrcprofile-f.md)方法构造该类的实例。和该实例角色相对应的是A2DP Sink。
+<br>- 该类继承于[BaseProfile](arkts-connectivity-baseprofile-baseprofile-i.md)，因此可以使用其父类中的方法。<br>- 使用该类的方法前，需通过[createA2dpSrcProfile](arkts-connectivity-a2dp-createa2dpsrcprofile-f.md)方法构造该类的实例。<br>- 和该实例角色相对应的是[A2DP Sink](../../../connectivity/bluetooth/terminology.md#a2dp-sink)。
 
 **继承/实现关系：** A2dpSourceProfile extends [BaseProfile](arkts-connectivity-a2dp-baseprofile-t.md)
 
@@ -44,7 +44,7 @@ connect(deviceId: string): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **错误码：**
 
@@ -96,13 +96,13 @@ disableAbsoluteVolume(deviceId: string): Promise<void>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | 以Promise的形式返回结果。如果成功，err为undefined，否则为错误对象。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
@@ -139,7 +139,7 @@ try {
 disableAbsoluteVolume(deviceId: string, callback: AsyncCallback<void>): void
 ```
 
-关闭设备绝对音量能力。需要在设备支持绝对音量的情况下(参考[isAbsoluteVolumeSupported](#isabsolutevolumesupported-2))，再关闭设备绝对音量能力。使用Callback异步回调。
+关闭设备绝对音量能力。需要在设备支持绝对音量的情况下(参考[isAbsoluteVolumeSupported](#isabsolutevolumesupported-2))，再关闭设备绝对音量能力。使用callback异步回调。
 
 **起始版本：** 11
 
@@ -155,7 +155,7 @@ disableAbsoluteVolume(deviceId: string, callback: AsyncCallback<void>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | 是 | 回调函数。如果成功，err为undefined，否则为错误对象。 |
 
 **错误码：**
@@ -211,14 +211,14 @@ disableAutoPlay(deviceId: string, duration: number): Promise<void>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 | duration | number | 是 | 拦截时长，取值范围：[3000, 20000]，单位：ms。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | 以Promise的形式返回结果。如果成功，err为undefined，否则为错误对象。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
@@ -272,7 +272,7 @@ disconnect(deviceId: string): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **错误码：**
 
@@ -324,13 +324,13 @@ enableAbsoluteVolume(deviceId: string): Promise<void>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | 以Promise的形式返回结果。如果成功，err为undefined，否则为错误对象。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
@@ -368,7 +368,7 @@ try {
 enableAbsoluteVolume(deviceId: string, callback: AsyncCallback<void>): void
 ```
 
-开启设备绝对音量能力。需要在设备支持绝对音量的情况下(参考[isAbsoluteVolumeSupported](#isabsolutevolumesupported-2))，再开启设备绝对音量能力。使用Callback异步回调。
+开启设备绝对音量能力。需要在设备支持绝对音量的情况下(参考[isAbsoluteVolumeSupported](#isabsolutevolumesupported-2))，再开启设备绝对音量能力。使用callback异步回调。
 
 **起始版本：** 11
 
@@ -384,7 +384,7 @@ enableAbsoluteVolume(deviceId: string, callback: AsyncCallback<void>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | 是 | 回调函数。如果成功，err为undefined，否则为错误对象。 |
 
 **错误码：**
@@ -440,13 +440,13 @@ enableAutoPlay(deviceId: string): Promise<void>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | 以Promise的形式返回结果。如果成功，err为undefined，否则为错误对象。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
@@ -499,13 +499,13 @@ getAutoPlayDisabledDuration(deviceId: string): Promise<number>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;number&gt; | 以Promise的形式返回结果。number为返回的拦截时长，单位：ms。如果返回-1，则表示允许设备在连接成功后自动播放音乐。 |
+| Promise&lt;number&gt; | Promise对象，返回拦截时长，单位：ms。如果返回-1，则表示允许设备在连接成功后自动播放音乐。 |
 
 **错误码：**
 
@@ -558,7 +558,7 @@ getCurrentCodecInfo(deviceId: string): CodecInfo
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 
@@ -615,7 +615,7 @@ getCurrentFullCodecInfo(deviceId: string): CodecInfoList[]
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 对端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 对端设备地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 
@@ -672,7 +672,7 @@ isAbsoluteVolumeEnabled(deviceId: string): Promise<boolean>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 
@@ -715,7 +715,7 @@ try {
 isAbsoluteVolumeEnabled(deviceId: string, callback: AsyncCallback<boolean>): void
 ```
 
-获取设备绝对音量能力是否开启。需要在设备支持绝对音量的情况下(参考[isAbsoluteVolumeSupported](#isabsolutevolumesupported-2))，再获取设备绝对音量能力是否开启。使用Callback异步回调。
+获取设备绝对音量能力是否开启。需要在设备支持绝对音量的情况下(参考[isAbsoluteVolumeSupported](#isabsolutevolumesupported-2))，再获取设备绝对音量能力是否开启。使用callback异步回调。
 
 **起始版本：** 11
 
@@ -731,7 +731,7 @@ isAbsoluteVolumeEnabled(deviceId: string, callback: AsyncCallback<boolean>): voi
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;boolean&gt; | 是 | 回调函数。当接口调用返回成功，err为undefined，data为获取到的绝对音量能力开启结果，true表示设备支持绝对音量能力，返回false表示设备不支持绝对音量能力；否则为错误对象。 |
 
 **错误码：**
@@ -785,7 +785,7 @@ isAbsoluteVolumeSupported(deviceId: string): Promise<boolean>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 
@@ -828,7 +828,7 @@ try {
 isAbsoluteVolumeSupported(deviceId: string, callback: AsyncCallback<boolean>): void
 ```
 
-获取设备是否支持绝对音量能力。使用Callback异步回调。
+获取设备是否支持绝对音量能力。使用callback异步回调。
 
 **起始版本：** 11
 
@@ -844,7 +844,7 @@ isAbsoluteVolumeSupported(deviceId: string, callback: AsyncCallback<boolean>): v
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;boolean&gt; | 是 | 回调函数。当接口调用返回成功，err为undefined，data为获取到的设备是否支持绝对音量结果；否则为错误对象。 |
 
 **错误码：**
@@ -898,7 +898,7 @@ setCurrentCodecInfo(deviceId: string, codecInfo: CodecInfo): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 | codecInfo | [CodecInfo](arkts-connectivity-a2dp-codecinfo-i.md) | 是 | 编码器信息。 |
 
 **错误码：**

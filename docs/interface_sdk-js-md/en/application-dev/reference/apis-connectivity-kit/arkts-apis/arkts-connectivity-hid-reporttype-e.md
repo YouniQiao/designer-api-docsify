@@ -4,7 +4,7 @@
 enum ReportType
 ```
 
-Describe the report type.
+Enumerates report types.
 
 **Since:** 23
 
@@ -18,7 +18,7 @@ Describe the report type.
 REPORT_TYPE_FEATURE = 3
 ```
 
-Report type feature.
+Feature report, indicating the configuration data for bidirectional transmission.
 
 **Since:** 23
 
@@ -34,7 +34,7 @@ Report type feature.
 REPORT_TYPE_INPUT = 1
 ```
 
-Report type input.
+Input report, indicating the data sent by the local end to an HID host.
 
 **Since:** 23
 
@@ -50,7 +50,7 @@ Report type input.
 REPORT_TYPE_OUTPUT = 2
 ```
 
-Report type output.
+Output report, indicating the data sent by the host of the HID connection to the local device.
 
 **Since:** 23
 

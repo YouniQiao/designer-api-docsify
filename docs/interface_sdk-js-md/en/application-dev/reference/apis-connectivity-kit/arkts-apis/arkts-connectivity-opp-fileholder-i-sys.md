@@ -4,7 +4,7 @@
 interface FileHolder
 ```
 
-Describes the file info for transfer
+Describes the information about the file to be sent.
 
 **Since:** 16
 
@@ -26,7 +26,7 @@ import { opp } from '@kit.ConnectivityKit';
 fileFd: number
 ```
 
-The file fd
+Opened file descriptor of the file to be sent. The file descriptor must be kept open until the file transfer is complete.
 
 **Type:** number
 
@@ -46,7 +46,7 @@ The file fd
 filePath: string
 ```
 
-The file path
+URI of the file to be sent, for example, **file://media/Photo/1/IMG_1739266559_000/test.jpg**.
 
 **Type:** string
 
@@ -66,7 +66,7 @@ The file path
 fileSize: number
 ```
 
-The file size
+Size of the file to be sent, in bytes.
 
 **Type:** number
 

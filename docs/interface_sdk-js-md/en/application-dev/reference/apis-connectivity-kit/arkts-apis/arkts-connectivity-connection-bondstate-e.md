@@ -4,7 +4,7 @@
 enum BondState
 ```
 
-The enum of bond state.
+Enumerates the bond states.
 
 **Since:** 10
 
@@ -18,7 +18,7 @@ The enum of bond state.
 BOND_STATE_BONDED = 2
 ```
 
-Indicate the bond state is bonded
+Paired.
 
 **Since:** 10
 
@@ -36,7 +36,7 @@ Indicate the bond state is bonded
 BOND_STATE_BONDING = 1
 ```
 
-Indicate the bond state is bonding
+Pairing.
 
 **Since:** 10
 
@@ -54,7 +54,7 @@ Indicate the bond state is bonding
 BOND_STATE_INVALID = 0
 ```
 
-Indicate the bond state is invalid
+Unpaired.
 
 **Since:** 10
 

@@ -4,7 +4,7 @@
 enum TransferResult
 ```
 
-Enum for the file transfer result.
+Enumerates file transfer results.
 
 **Since:** 16
 
@@ -20,7 +20,7 @@ Enum for the file transfer result.
 ERROR_BAD_REQUEST = 2
 ```
 
-The peer device cannot process the request.
+The peer device cannot process the file transfer request.
 
 **Since:** 16
 
@@ -38,7 +38,7 @@ The peer device cannot process the request.
 ERROR_CANCELED = 4
 ```
 
-The peer device cancels the ongoing file transfer process.
+The peer device cancels the file transfer.
 
 **Since:** 16
 
@@ -56,7 +56,7 @@ The peer device cancels the ongoing file transfer process.
 ERROR_CONNECTION_FAILED = 5
 ```
 
-Failed to connect to the peer device.
+The peer device is disconnected.
 
 **Since:** 16
 
@@ -74,7 +74,7 @@ Failed to connect to the peer device.
 ERROR_NOT_ACCEPTABLE = 3
 ```
 
-The peer device refuses to receive the file.
+The peer device rejects the file transfer request.
 
 **Since:** 16
 
@@ -92,7 +92,7 @@ The peer device refuses to receive the file.
 ERROR_TRANSFER_FAILED = 6
 ```
 
-Indicates that the file transfer fails.
+An error occurs during file transfer.
 
 **Since:** 16
 
@@ -110,7 +110,7 @@ Indicates that the file transfer fails.
 ERROR_UNKNOWN = 7
 ```
 
-Unknown error
+An unknown error occurs.
 
 **Since:** 16
 
@@ -128,7 +128,7 @@ Unknown error
 ERROR_UNSUPPORTED_TYPE = 1
 ```
 
-The transfer file type is not supported.
+The type of files to be transferred is not supported.
 
 **Since:** 16
 
@@ -146,7 +146,7 @@ The transfer file type is not supported.
 SUCCESS = 0
 ```
 
-Success
+File transfer is successful.
 
 **Since:** 16
 

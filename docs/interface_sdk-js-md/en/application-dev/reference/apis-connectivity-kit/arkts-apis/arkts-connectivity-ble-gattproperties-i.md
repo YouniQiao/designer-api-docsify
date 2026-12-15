@@ -4,7 +4,7 @@
 interface GattProperties
 ```
 
-Describes the properties of a gatt characteristic.
+Describes the properties supported by a GATT characteristic. The properties determine how the characteristic and its descriptors are used and accessed.
 
 **Since:** 10
 
@@ -24,7 +24,9 @@ import { ble } from '@kit.ConnectivityKit';
 authenticatedSignedWrite?: boolean
 ```
 
-Support authenticated signed write property of the characteristic.
+Whether the characteristic can be written with a signature.
+
+The value **true** indicates that the characteristic can be written with a signature, and the value **false** indicates the opposite. Set this parameter to **true** if you want to replace the encryption process with signature verification. Ensure that **writeSigned** or **writeSignedMitm** in [GattPermissions](arkts-connectivity-ble-gattpermissions-i.md) is also set to **true**. Otherwise, this parameter does not take effect. false
 
 **Type:** boolean
 
@@ -44,7 +46,9 @@ Support authenticated signed write property of the characteristic.
 broadcast?: boolean
 ```
 
-Support broadcast property of the characteristic.
+Whether the characteristic can be sent by the server in advertising packets.
+
+The value **true** indicates that the characteristic can be sent by the server as [ServiceData](arkts-connectivity-ble-servicedata-i.md) in advertising packets, and the value **false** indicates the opposite. false
 
 **Type:** boolean
 
@@ -64,7 +68,9 @@ Support broadcast property of the characteristic.
 extendedProperties?: boolean
 ```
 
-Support extended properties property of the characteristic.
+Whether the characteristic has extended attributes.
+
+The value **true** indicates that the characteristic has extended attributes, and the value **false** indicates the opposite. false
 
 **Type:** boolean
 
@@ -84,7 +90,9 @@ Support extended properties property of the characteristic.
 indicate?: boolean
 ```
 
-Support indicate property of the characteristic.
+Whether the indication operation is supported.
+
+The value **true** indicates that the indication operation is supported with requiring a confirmation response, and the value **false** indicates the indication operation is not supported. false
 
 **Type:** boolean
 
@@ -104,7 +112,9 @@ Support indicate property of the characteristic.
 notify?: boolean
 ```
 
-Support notify property of the characteristic.
+Whether the notification operation is supported.
+
+The value **true** indicates that the notification operation is supported without requiring a confirmation response, and the value **false** indicates the notification operation is not supported. false
 
 **Type:** boolean
 
@@ -124,7 +134,9 @@ Support notify property of the characteristic.
 read?: boolean
 ```
 
-Support read property of the characteristic.
+Whether the read operation is supported.
+
+**true** if supported; **false** otherwise. The default value is **true**.
 
 **Type:** boolean
 
@@ -144,7 +156,9 @@ Support read property of the characteristic.
 write?: boolean
 ```
 
-Support write property of the characteristic.
+Whether the write operation is supported.
+
+The value **true** indicates that the write operation is supported and a response is required, and the value **false** indicates that the write operation is not supported. The default value is **true**.
 
 **Type:** boolean
 
@@ -164,7 +178,9 @@ Support write property of the characteristic.
 writeNoResponse?: boolean
 ```
 
-Support write no response property of the characteristic.
+Whether the write operation is supported.
+
+The value **true** indicates that the write operation is supported without requiring a response, and the value **false** indicates that the write operation is not supported. The default value is **true**.
 
 **Type:** boolean
 

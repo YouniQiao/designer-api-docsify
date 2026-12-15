@@ -4,7 +4,7 @@
 interface PinRequiredParam
 ```
 
-Describes the bond key param.
+Describes the parameter structure of a pairing request.
 
 **Since:** 10
 
@@ -24,7 +24,7 @@ import { connection } from '@kit.ConnectivityKit';
 deviceId: string
 ```
 
-ID of the device to pair.
+Address of the peer device to pair.
 
 **Type:** string
 
@@ -42,7 +42,7 @@ ID of the device to pair.
 pinCode: string
 ```
 
-Key for the device pairing.
+PIN code used in the pairing process.
 
 **Type:** string
 

@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 irk?: Uint8Array
 ```
 
-通过蓝牙设备地址解析密钥（Identity Resolving Key, IRK）过滤携带[可解析私有地址](arkts-connectivity-common-bluetoothrawaddresstype-e.md)的BLE广播报文。默认值为空，表示不按IRK过滤广播报文。
+通过蓝牙设备地址解析密钥（Identity Resolving Key, IRK）过滤携带可解析私有地址([BluetoothRawAddressType](arkts-connectivity-common-bluetoothrawaddresstype-e.md))的BLE广播报文。
 
 蓝牙设备的可解析私有地址会随时间变化，若已知该设备的IRK和Public类型地址或者Static Random类型的地址，即可过滤同一个蓝牙设备在不同时间发出的BLE广播报文。
 

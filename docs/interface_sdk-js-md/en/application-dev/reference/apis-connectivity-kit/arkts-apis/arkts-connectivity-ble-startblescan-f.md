@@ -12,7 +12,9 @@ import { ble } from '@kit.ConnectivityKit';
 function startBLEScan(filters: Array<ScanFilter>, options?: ScanOptions): void
 ```
 
-Starts scanning for specified BLE devices with filters.
+Starts BLE scanning.
+
+<br>- You can obtain the scan result through the callback of [ble.on('BLEDeviceFind')](arkts-connectivity-ble-on-f.md#onbledevicefind). Only BLE devices can be discovered. You can call [ble.stopBLEScan](arkts-connectivity-ble-stopblescan-f.md) to stop the BLE scan. <br>- This API supports only single-channel scans. That is, the application can call this API only once at a time. Before calling this API again, you need to call [ble.stopBLEScan](arkts-connectivity-ble-stopblescan-f.md) to stop the previous scan. <br>- To use multi-channel scans, call [BleScanner](arkts-connectivity-ble-blescanner-i.md).
 
 **Since:** 10
 
@@ -30,8 +32,8 @@ Starts scanning for specified BLE devices with filters.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| filters | Array&lt;[ScanFilter](arkts-connectivity-ble-scanfilter-i.md)&gt; | Yes | Indicates the list of filters used to filter out specified devices. If you do not want to use filter, set this parameter to `null`. |
-| options | [ScanOptions](arkts-connectivity-ble-scanoptions-i.md) | No | Indicates the parameter settings for scanning. If this parameter is left blank, the default configuration is used. |
+| filters | Array&lt;[ScanFilter](arkts-connectivity-ble-scanfilter-i.md)&gt; | Yes | Rules for filtering the scan result. Devices that meet the filtering rules will be retained. <br>If this parameter is set to **null**, all discoverable BLE devices nearby will be scanned. However, this method is not recommended as it may pick up unexpected devices and increase power consumption. |
+| options | [ScanOptions](arkts-connectivity-ble-scanoptions-i.md) | No | Scan options. If this parameter is not specified, the default configuration is used. |
 
 **Error codes:**
 

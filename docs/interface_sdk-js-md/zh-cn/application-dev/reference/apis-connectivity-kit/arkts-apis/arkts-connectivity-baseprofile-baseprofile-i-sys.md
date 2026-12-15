@@ -24,7 +24,7 @@ import { baseProfile } from '@kit.ConnectivityKit';
 getConnectionStrategy(deviceId: string, callback: AsyncCallback<ConnectionStrategy>): void
 ```
 
-获取该Profile的连接策略。使用Callback异步回调。例如：在蓝牙设备管理中，需要查询当前设备的连接策略以展示策略状态或决定后续连接操作时调用。
+获取该Profile的连接策略。使用callback异步回调。例如：在蓝牙设备管理中，需要查询当前设备的连接策略以展示策略状态或决定后续连接操作时调用。
 
 **起始版本：** 10
 
@@ -42,8 +42,8 @@ getConnectionStrategy(deviceId: string, callback: AsyncCallback<ConnectionStrate
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示配对的远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[ConnectionStrategy](arkts-connectivity-baseprofile-connectionstrategy-e-sys.md)&gt; | 是 | 回调函数。当获取策略成功，err为undefined，data为获取到的连接策略，否则为错误对象。 |
+| deviceId | string | 是 | 表示配对的远端设备地址，例如："11:22:33:44:55:66"。 |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[ConnectionStrategy](arkts-connectivity-baseprofile-connectionstrategy-e-sys.md)&gt; | 是 | 回调函数。当获取策略成功，err为undefined，data为获取到的连接策略；否则为错误对象。 |
 
 **错误码：**
 
@@ -100,13 +100,13 @@ getConnectionStrategy(deviceId: string): Promise<ConnectionStrategy>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示配对的远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示配对的远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;[ConnectionStrategy](arkts-connectivity-baseprofile-connectionstrategy-e-sys.md)&gt; | 返回Promise对象，包含获取到的连接策略。 |
+| Promise&lt;[ConnectionStrategy](arkts-connectivity-baseprofile-connectionstrategy-e-sys.md)&gt; | Promise对象，返回获取到的连接策略。 |
 
 **错误码：**
 
@@ -165,7 +165,7 @@ setConnectionStrategy(deviceId: string, strategy: ConnectionStrategy): Promise<v
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示配对的远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示配对的远端设备地址，例如："11:22:33:44:55:66"。 |
 | strategy | [ConnectionStrategy](arkts-connectivity-baseprofile-connectionstrategy-e-sys.md) | 是 | Profile的连接策略。 |
 
 **返回值：**
@@ -213,7 +213,7 @@ try {
 setConnectionStrategy(deviceId: string, strategy: ConnectionStrategy, callback: AsyncCallback<void>): void
 ```
 
-设置该设备Profile的连接策略。使用Callback异步回调。例如：在蓝牙设备管理中，需要限制或允许特定设备自动发起或接受配对连接时，可调用此接口设置相应的连接策略。
+设置该设备Profile的连接策略。使用callback异步回调。例如：在蓝牙设备管理中，需要限制或允许特定设备自动发起或接受配对连接时，可调用此接口设置相应的连接策略。
 
 **起始版本：** 10
 
@@ -231,7 +231,7 @@ setConnectionStrategy(deviceId: string, strategy: ConnectionStrategy, callback: 
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示配对的远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示配对的远端设备地址，例如："11:22:33:44:55:66"。 |
 | strategy | [ConnectionStrategy](arkts-connectivity-baseprofile-connectionstrategy-e-sys.md) | 是 | Profile的连接策略。 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | 是 | 回调函数。当设置成功，err为undefined，否则为错误对象。 |
 

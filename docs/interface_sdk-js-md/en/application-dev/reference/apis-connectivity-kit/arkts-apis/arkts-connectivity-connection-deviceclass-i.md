@@ -4,7 +4,7 @@
 interface DeviceClass
 ```
 
-Describes the class of a bluetooth device.
+Describes the type of a Bluetooth device.
 
 **Since:** 10
 
@@ -24,7 +24,7 @@ import { connection } from '@kit.ConnectivityKit';
 classOfDevice: number
 ```
 
-Class of the device.
+Class of the Bluetooth device. This is a standard field in the Bluetooth protocol. It includes the [MajorClass](arkts-connectivity-constant-majorclass-e.md), [MajorMinorClass](arkts-connectivity-constant-majorminorclass-e.md), and supported major services.
 
 **Type:** number
 
@@ -42,7 +42,7 @@ Class of the device.
 majorClass: MajorClass
 ```
 
-Major classes of Bluetooth devices.
+Main class. This is a standard field in the Bluetooth protocol.
 
 **Type:** [MajorClass](arkts-connectivity-connection-majorclass-t.md)
 
@@ -60,7 +60,7 @@ Major classes of Bluetooth devices.
 majorMinorClass: MajorMinorClass
 ```
 
-Major and minor classes of Bluetooth devices.
+Subclass, which is further classified based on the major class. This is a standard field in the Bluetooth protocol.
 
 **Type:** [MajorMinorClass](arkts-connectivity-connection-majorminorclass-t.md)
 

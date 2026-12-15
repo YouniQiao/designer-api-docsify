@@ -4,7 +4,7 @@
 interface CharacteristicReadRequest
 ```
 
-Describes the parameters of the Gatt client's characteristic read request.
+Defines the structure of characteristic read request sent from the client.
 
 **Since:** 10
 
@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 characteristicUuid: string
 ```
 
-The UUID of a CharacteristicReadRequest instance
+Characteristic UUID, for example, 00002a11-0000-1000-8000-00805f9b34fb.
 
 **Type:** string
 
@@ -44,7 +44,7 @@ The UUID of a CharacteristicReadRequest instance
 deviceId: string
 ```
 
-Indicates the address of the client that initiates the read request
+Bluetooth device address of the client. Example: XX:XX:XX:XX:XX:XX
 
 **Type:** string
 
@@ -64,7 +64,9 @@ Indicates the address of the client that initiates the read request
 offset: number
 ```
 
-Indicates the byte offset of the start position for reading characteristic value
+Read offset of the client. For example, **k** indicates that the read starts from the kth byte.
+
+It must be the same as the **offset** in the response returned by the server.
 
 **Type:** number
 
@@ -84,7 +86,7 @@ Indicates the byte offset of the start position for reading characteristic value
 serviceUuid: string
 ```
 
-The UUID of the service to which the characteristic belongs
+Service UUID of the characteristic, for example, 00001888-0000-1000-8000-00805f9b34fb.
 
 **Type:** string
 
@@ -104,7 +106,7 @@ The UUID of the service to which the characteristic belongs
 transId: number
 ```
 
-The Id of the read request
+Transaction identifier of the characteristic read request. It must be the same as the **transId** in the response returned by the server.
 
 **Type:** number
 

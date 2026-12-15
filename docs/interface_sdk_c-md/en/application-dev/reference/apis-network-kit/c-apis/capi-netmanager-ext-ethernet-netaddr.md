@@ -14,7 +14,7 @@ Defines a network address.
 
 **Since**: 26.0.0
 
-**Related module**: [NetEthernet](capi-network-kit-netethernet.md)
+**Related module**: [netmanager_ext](capi-network-kit-netmanager-ext.md)
 
 **Header file**: [net_ethernet_type.h](capi-net-ethernet-type-h.md)
 

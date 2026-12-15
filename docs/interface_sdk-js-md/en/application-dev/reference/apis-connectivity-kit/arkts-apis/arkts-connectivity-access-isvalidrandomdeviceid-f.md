@@ -12,7 +12,9 @@ import { access } from '@kit.ConnectivityKit';
 function isValidRandomDeviceId(deviceId: string): boolean
 ```
 
-Determine whether the randomized device address application can still be used.
+Checks whether the virtual MAC address of the peer device is valid.
+
+<br>- Valid virtual MAC addresses are typically obtained from Bluetooth scan results, which can be retrieved, for example, by calling [startScan](arkts-connectivity-ble-blescanner-i.md#startscan) or [connection.startBluetoothDiscovery](arkts-connectivity-connection-startbluetoothdiscovery-f.md).
 
 **Since:** 16
 
@@ -28,13 +30,13 @@ Determine whether the randomized device address application can still be used.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | the randomized address of remote device. |
+| deviceId | string | Yes | Virtual MAC address of the peer device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| boolean | Returns whether the randomized device address is valid. |
+| boolean | Whether the virtual MAC address of the Bluetooth device is valid. The value **true** indicates that the MAC address is valid, and the value **false** indicates the opposite. |
 
 **Error codes:**
 

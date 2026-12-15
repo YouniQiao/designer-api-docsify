@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function updateCloudBluetoothDevice(trustedPairedDevices: TrustedPairedDevices): Promise<void>
 ```
 
-update cloud devices.
+Updates cloud devices in Bluetooth settings. This API is applicable to device change restoration or cross-device synchronization scenarios, where the paired device information on the cloud needs to be synchronized to the local Bluetooth settings. This API uses a promise to return the result.
 
 **Since:** 15
 
@@ -30,13 +30,13 @@ update cloud devices.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| trustedPairedDevices | [TrustedPairedDevices](arkts-connectivity-connection-trustedpaireddevices-i-sys.md) | Yes | Indicates the cloud devices. |
+| trustedPairedDevices | [TrustedPairedDevices](arkts-connectivity-connection-trustedpaireddevices-i-sys.md) | Yes | Cloud device list. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise used to return the result. If the setting fails, an error code is returned. |
 
 **Error codes:**
 

@@ -12,9 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function getRemoteProfileUuids(deviceId: string, callback: AsyncCallback<Array<ProfileUuids>>): void
 ```
 
-获取对端蓝牙设备的Profile协议能力，通过UUID区分。使用Callback异步回调。
+获取对端蓝牙设备的Profile协议能力，通过UUID区分。使用callback异步回调。
 
-建议仅对已配对的设备调用该方法。从API version 21开始，此接口支持使用对端设备的实际MAC地址获取Profile协议能力。
+<br>- 建议仅对已配对的设备调用该方法。<br>- 从API version 21开始，此接口支持使用对端设备的实际MAC地址获取Profile协议能力。
 
 **起始版本：** 12
 
@@ -30,8 +30,8 @@ function getRemoteProfileUuids(deviceId: string, callback: AsyncCallback<Array<P
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示对端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;Array&lt;[ProfileUuids](arkts-connectivity-connection-profileuuids-t.md)&gt;&gt; | 是 | 回调函数。当获取UUID成功，err为undefined，获取到的是Profile协议能力集合；否则为错误对象。 |
+| deviceId | string | 是 | 表示对端设备地址，例如："11:22:33:44:55:66"。 |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;Array&lt;[ProfileUuids](arkts-connectivity-connection-profileuuids-t.md)&gt;&gt; | 是 | 回调函数。当获取UUID成功，err为undefined，data为获取到的Profile协议能力集合；否则为错误对象。 |
 
 **错误码：**
 
@@ -66,7 +66,7 @@ function getRemoteProfileUuids(deviceId: string): Promise<Array<ProfileUuids>>
 
 获取对端蓝牙设备的Profile协议能力，通过UUID区分。使用Promise异步回调。
 
-建议仅对已配对的设备调用该方法。从API version 21开始，此接口支持使用对端设备的实际MAC地址获取Profile协议能力。
+<br>- 建议仅对已配对的设备调用该方法。<br>- 从API version 21开始，此接口支持使用对端设备的实际MAC地址获取Profile协议能力。
 
 **起始版本：** 12
 
@@ -82,7 +82,7 @@ function getRemoteProfileUuids(deviceId: string): Promise<Array<ProfileUuids>>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示对端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示对端设备地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 

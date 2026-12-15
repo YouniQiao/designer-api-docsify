@@ -6,7 +6,7 @@ interface BleScanner
 
 BLE扫描类，提供了扫描相关的操作方法。
 
-使用该类的方法前，需通过[createBleScanner](arkts-connectivity-ble-createblescanner-f.md)方法构造该类的实例。通过创建不同的该类实例，可以管理多路不同的扫描流程。
+<br>- 使用该类的方法前，需通过[createBleScanner](arkts-connectivity-ble-createblescanner-f.md)方法构造该类的实例。<br>- 通过创建不同的该类实例，可以管理多路不同的扫描流程。
 
 **起始版本：** 15
 
@@ -28,7 +28,7 @@ off(type: 'BLEDeviceFind', callback?: Callback<ScanReport>): void
 
 取消订阅BLE设备扫描结果上报事件。
 
-若不再需要扫描BLE设备，调用[stopScan](#stopscan)方法后，需要调用此方法取消订阅。
+<br>- 若不再需要扫描BLE设备，调用[stopScan](#stopscan)方法后，需要调用此方法取消订阅。
 
 **起始版本：** 15
 
@@ -47,7 +47,7 @@ off(type: 'BLEDeviceFind', callback?: Callback<ScanReport>): void
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | 'BLEDeviceFind' | 是 | 事件回调类型，支持的事件为'BLEDeviceFind'，表示BLE设备扫描结果上报事件。 |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[ScanReport](arkts-connectivity-ble-scanreport-i.md)&gt; | 否 | 指定取消订阅的回调函数通知。若传参，则需与[on('BLEDeviceFind')](#onbledevicefind)中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[ScanReport](arkts-connectivity-ble-scanreport-i.md)&gt; | 否 | 指定取消订阅的回调函数通知。<br>若传参，则需与[on('BLEDeviceFind')](#onbledevicefind)中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
 
 **错误码：**
 
@@ -80,7 +80,7 @@ try {
 on(type: 'BLEDeviceFind', callback: Callback<ScanReport>): void
 ```
 
-订阅BLE设备扫描结果上报事件。使用Callback异步回调。
+订阅BLE设备扫描结果上报事件。使用callback异步回调。
 
 **起始版本：** 15
 
@@ -98,7 +98,7 @@ on(type: 'BLEDeviceFind', callback: Callback<ScanReport>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'BLEDeviceFind' | 是 | 事件回调类型，支持的事件为'BLEDeviceFind'，表示BLE设备扫描结果上报事件。当调用[startScan](#startscan) 后，开始BLE扫描，若扫描到BLE设备，触发该事件。 |
+| type | 'BLEDeviceFind' | 是 | 事件回调类型，支持的事件为'BLEDeviceFind'，表示BLE设备扫描结果上报事件。<br>当调用[startScan](#startscan) 后，开始BLE扫描，若扫描到BLE设备，触发该事件。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[ScanReport](arkts-connectivity-ble-scanreport-i.md)&gt; | 是 | 指定订阅的回调函数，会携带扫描结果的集合。 |
 
 **错误码：**
@@ -133,7 +133,7 @@ startScan(filters: Array<ScanFilter>, options?: ScanOptions): Promise<void>
 
 发起BLE扫描流程。使用Promise异步回调。
 
-该接口只能扫描BLE设备。扫描结果会通过[on('BLEDeviceFind')](#onbledevicefind)的回调函数获取到。调用[stopScan](#stopscan)可以停止该方法开启的扫描流程。
+<br>- 该接口只能扫描BLE设备。<br>- 扫描结果会通过[on('BLEDeviceFind')](#onbledevicefind)的回调函数获取到。<br>- 调用[stopScan](#stopscan)可以停止该方法开启的扫描流程。
 
 **起始版本：** 15
 
@@ -151,14 +151,14 @@ startScan(filters: Array<ScanFilter>, options?: ScanOptions): Promise<void>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| filters | Array&lt;[ScanFilter](arkts-connectivity-ble-scanfilter-i.md)&gt; | 是 | 扫描BLE广播的过滤条件集合，符合过滤条件的设备会被上报。           - 若该参数设置为null，将扫描所有可发现的周边BLE设备，但是不建议使用此方式，可能扫描到非预期设备，并增加功耗。           - 围栏模式下（[ScanReportMode](arkts-connectivity-ble-scanreportmode-e.md)设置为FENCE_SENSITIVITY_LOW或FENCE_SENSITIVITY_HIGH时），该参数不可   设置为null，需传入非空过滤器。           - 过滤器资源为所有应用共享，建议单个应用使用过滤器数量不超过3个，否则过滤器资源占满将导致开启扫描失败，返回2900009错误码。 |
+| filters | Array&lt;[ScanFilter](arkts-connectivity-ble-scanfilter-i.md)&gt; | 是 | 扫描BLE广播的过滤条件集合，符合过滤条件的设备会被上报。<br>- 若该参数设置为null，将扫描所有可发现的周边BLE设备，但是不建议使用此方式，可能扫描到非预期设备，并增加功耗。<br>- 围栏模式下（[ScanReportMode](arkts-connectivity-ble-scanreportmode-e.md)设置为FENCE_SENSITIVITY_LOW或FENCE_SENSITIVITY_HIGH时），该参数不可设置为null，需传入非空过滤器。<br>- 过滤器资源为所有应用共享，建议单个应用使用过滤器数量不超过3个，否则过滤器资源占满将导致开启扫描失败，返回2900009错误码。 |
 | options | [ScanOptions](arkts-connectivity-ble-scanoptions-i.md) | 否 | 扫描的配置参数。不填写时使用默认配置。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | Promise对象。无返回结果的Promise对象。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
@@ -210,7 +210,7 @@ stopScan(): Promise<void>
 
 停止正在进行的BLE扫描。使用Promise异步回调。
 
-停止的扫描是由[startScan](#startscan)触发的。当应用不再需要扫描BLE设备时，需主动调用该方法停止扫描。
+<br>- 停止的扫描是由[startScan](#startscan)触发的。<br>- 当应用不再需要扫描BLE设备时，需主动调用该方法停止扫描。
 
 **起始版本：** 15
 
@@ -228,7 +228,7 @@ stopScan(): Promise<void>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | Promise对象。无返回结果的Promise对象。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 

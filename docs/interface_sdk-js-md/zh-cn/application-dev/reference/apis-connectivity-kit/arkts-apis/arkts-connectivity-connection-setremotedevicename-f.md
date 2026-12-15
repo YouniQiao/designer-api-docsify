@@ -14,7 +14,7 @@ function setRemoteDeviceName(deviceId: string, name: string): Promise<void>
 
 设置对端蓝牙设备的名称，不能设置为空字符串。如果设为空字符串会失败。使用Promise异步回调。
 
-建议仅对已配对的设备调用该方法。从API version 21开始，此接口支持使用对端设备的实际MAC地址进行名称设置。
+<br>- 建议仅对已配对的设备调用该方法。<br>- 从API version 21开始，此接口支持使用对端设备的实际MAC地址进行名称设置。
 
 **起始版本：** 12
 
@@ -32,14 +32,14 @@ function setRemoteDeviceName(deviceId: string, name: string): Promise<void>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示对端设备MAC地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示对端设备MAC地址，例如："11:22:33:44:55:66"。 |
 | name | string | 是 | 修改对端设备名称，名称长度范围：(0, 64]，单位：Byte。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | Promise对象。无返回结果的Promise对象。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 

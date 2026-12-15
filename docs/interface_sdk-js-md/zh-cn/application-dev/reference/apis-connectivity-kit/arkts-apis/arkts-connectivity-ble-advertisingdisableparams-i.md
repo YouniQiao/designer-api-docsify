@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 advertisingId: number
 ```
 
-需要停止的广播标识。该值由[ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md)首次启动广播时分配。
+需要启动的广播标识。该值由[ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md)首次启动广播时分配。
 
 **类型：** number
 

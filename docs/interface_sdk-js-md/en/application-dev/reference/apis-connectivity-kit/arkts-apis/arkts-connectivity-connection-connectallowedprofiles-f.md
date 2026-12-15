@@ -12,7 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function connectAllowedProfiles(deviceId: string, callback: AsyncCallback<void>): void
 ```
 
-Connects all allowed bluetooth profiles between the local and remote device.
+Connects to the profiles (including A2DP, HFP, HID, and PAN) supported by the peer device. The Bluetooth subsystem identifies the profile types supported by the peer device. This API uses an asynchronous callback to return the result.
+
+<br>- For versions earlier than API version 26.0.0, call [connection.pairDevice](arkts-connectivity-connection-pairdevice-f.md) to initiate pairing first. This API can be called only once within 30 seconds after each pairing is initiated. <br>- Starting from API version 26.0.0, there is no time limit for calling this API for A2DP and HFP. You can call this API at any time after calling [connection.pairDevice](arkts-connectivity-connection-pairdevice-f.md) to initiate pairing. For HID, this API still needs to be called within 30 seconds after each pairing is initiated. <br>- Upon successful pairing, you are advised to call [getRemoteProfileUuids](arkts-connectivity-connection-getremoteprofileuuids-f.md) to query the profiles supported by the target device. This API is called only if the target device supports the profile required by the application. <br>- This API must be used together with [connection.disconnectAllowedProfiles](arkts-connectivity-connection-disconnectallowedprofiles-f.md). <br>- Starting from API version 21, this API can be used to perform profile connection using the actual MAC address of the peer device.
 
 **Since:** 16
 
@@ -30,8 +32,8 @@ Connects all allowed bluetooth profiles between the local and remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | the callback result. |
+| deviceId | string | Yes | MAC address of the peer device to connect, for example, "XX:XX:XX:XX:XX:XX". |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. If the connection is initiated successfully, **err** is **undefined**. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -68,7 +70,9 @@ try {
 function connectAllowedProfiles(deviceId: string): Promise<void>
 ```
 
-Connects all allowed bluetooth profiles between the local and remote device.
+Connects to the profiles (including A2DP, HFP, HID, and PAN) supported by the peer device. The Bluetooth subsystem identifies the profile types supported by the peer device. This API uses a promise to return the result.
+
+<br>- For versions earlier than API version 26.0.0, call [connection.pairDevice](arkts-connectivity-connection-pairdevice-f.md) to initiate pairing first. This API can be called only once within 30 seconds after each pairing is initiated. <br>- Starting from API version 26.0.0, there is no time limit for calling this API for A2DP and HFP. You can call this API at any time after calling [connection.pairDevice](arkts-connectivity-connection-pairdevice-f.md) to initiate pairing. For HID, this API still needs to be called within 30 seconds after each pairing is initiated. <br>- Upon successful pairing, you are advised to call [getRemoteProfileUuids](arkts-connectivity-connection-getremoteprofileuuids-f.md) to query the profiles supported by the target device. This API is called only if the target device supports the profile required by the application. <br>- This API must be used together with [connection.disconnectAllowedProfiles](arkts-connectivity-connection-disconnectallowedprofiles-f.md). <br>- Starting from API version 21, this API can be used to perform profile connection using the actual MAC address of the peer device.
 
 **Since:** 16
 
@@ -86,13 +90,13 @@ Connects all allowed bluetooth profiles between the local and remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | MAC address of the peer device to connect, for example, "XX:XX:XX:XX:XX:XX". |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 

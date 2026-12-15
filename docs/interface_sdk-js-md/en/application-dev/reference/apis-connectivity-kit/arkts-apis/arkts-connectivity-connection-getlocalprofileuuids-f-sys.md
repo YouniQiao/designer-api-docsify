@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function getLocalProfileUuids(callback: AsyncCallback<Array<ProfileUuids>>): void
 ```
 
-Obtains the profile UUIDs supported by the local device.
+Obtains the profile UUIDs of the local device. This API uses an asynchronous callback to return the result.
 
 **Since:** 10
 
@@ -30,7 +30,7 @@ Obtains the profile UUIDs supported by the local device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;Array&lt;[ProfileUuids](arkts-connectivity-connection-profileuuids-t.md)&gt;&gt; | Yes | the callback of getLocalProfileUuids. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;Array&lt;[ProfileUuids](arkts-connectivity-connection-profileuuids-t.md)&gt;&gt; | Yes | Callback used to return the result. If the operation is successful, **err** is **undefined**, and **data** is the set of profile protocol capabilities obtained. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -66,7 +66,7 @@ try {
 function getLocalProfileUuids(): Promise<Array<ProfileUuids>>
 ```
 
-Obtains the profile UUIDs supported by the local device.
+Obtains the profile UUIDs of the local device. This API uses a promise to return the result.
 
 **Since:** 10
 
@@ -84,7 +84,7 @@ Obtains the profile UUIDs supported by the local device.
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;Array&lt;[ProfileUuids](arkts-connectivity-connection-profileuuids-t.md)&gt;&gt; | Returns the promise object. |
+| Promise&lt;Array&lt;[ProfileUuids](arkts-connectivity-connection-profileuuids-t.md)&gt;&gt; | Promise used to return the **ProfileUuids** array of the local device. |
 
 **Error codes:**
 

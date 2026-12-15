@@ -4,7 +4,7 @@
 enum TransferStatus
 ```
 
-Enum for the file transfer status.
+Enumerates the file transfer states.
 
 **Since:** 16
 
@@ -20,7 +20,7 @@ Enum for the file transfer status.
 FINISH = 2
 ```
 
-The file is transfer finished.
+File transfer completed.
 
 **Since:** 16
 
@@ -38,7 +38,7 @@ The file is transfer finished.
 PENDING = 0
 ```
 
-The file is waiting next operate.
+Waiting for transfer.
 
 **Since:** 16
 
@@ -56,7 +56,7 @@ The file is waiting next operate.
 RUNNING = 1
 ```
 
-The file is transfering.
+File transfer in progress.
 
 **Since:** 16
 

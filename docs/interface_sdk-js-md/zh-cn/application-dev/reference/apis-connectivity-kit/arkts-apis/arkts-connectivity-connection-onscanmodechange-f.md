@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function onScanModeChange(callback: Callback<ScanMode>): void
 ```
 
-订阅蓝牙扫描模式变更事件。使用Callback异步回调。当调用[setBluetoothScanMode](arkts-connectivity-connection-setbluetoothscanmode-f.md)更改当前蓝牙扫描模式后，如订阅此事件，则会收到携带最新扫描模式的回调函数。
+订阅蓝牙扫描模式变更事件。使用callback异步回调。当调用[setBluetoothScanMode](arkts-connectivity-connection-setbluetoothscanmode-f.md)更改当前蓝牙扫描模式后，如订阅此事件，则会收到携带最新扫描模式的回调函数。
 
 **起始版本：** 23
 

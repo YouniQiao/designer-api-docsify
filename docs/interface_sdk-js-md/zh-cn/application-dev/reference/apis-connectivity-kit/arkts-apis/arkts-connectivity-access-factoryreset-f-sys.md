@@ -12,7 +12,7 @@ import { access } from '@kit.ConnectivityKit';
 function factoryReset(callback: AsyncCallback<void>): void
 ```
 
-恢复蓝牙出厂设置。使用Callback异步回调。
+恢复蓝牙出厂设置。使用callback异步回调。
 
 **起始版本：** 11
 
@@ -81,7 +81,7 @@ function factoryReset(): Promise<void>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | Promise对象。无返回结果的Promise对象。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 

@@ -12,7 +12,7 @@ import { hfp } from '@kit.ConnectivityKit';
 function createHfpHfProfile(): HandsFreeHfProfile
 ```
 
-create the instance of HF(Hands-Free Unit) for HFP(Hands-Free Profile).
+Creates an [HF](../../../connectivity/bluetooth/terminology.md#hf) instance. Through this instance, you can use the local device as the HF and implement functions such as obtaining the Bluetooth call audio connection status. Typical use scenarios include the hands-free call function of Bluetooth earphones and the in-vehicle hands-free call system. The local device functions as the hands-free (HF) role to receive and process call audio.
 
 **Since:** 26.0.0
 
@@ -26,7 +26,7 @@ create the instance of HF(Hands-Free Unit) for HFP(Hands-Free Profile).
 
 | Type | Description |
 | --- | --- |
-| [HandsFreeHfProfile](arkts-connectivity-hfp-handsfreehfprofile-i-sys.md) | Returns the instance of profile. |
+| [HandsFreeHfProfile](arkts-connectivity-hfp-handsfreehfprofile-i-sys.md) | HF instance, which can be used to obtain the Bluetooth call audio connection status with other devices. |
 
 **Error codes:**
 

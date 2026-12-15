@@ -12,7 +12,7 @@ import { access } from '@kit.ConnectivityKit';
 function isBluetoothSupported(): boolean
 ```
 
-Check whether Bluetooth is available.
+Check whether a device supports Bluetooth.
 
 **Since:** 26.0.0
 
@@ -26,7 +26,7 @@ Check whether Bluetooth is available.
 
 | Type | Description |
 | --- | --- |
-| boolean | Returns `true` if Bluetooth is available, returns `false` otherwise. |
+| boolean | Whether a device supports Bluetooth. The value **true** indicates that the device supports Bluetooth, and the value **false** indicates the opposite. |
 
 **Error codes:**
 

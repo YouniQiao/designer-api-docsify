@@ -14,7 +14,7 @@ function isValidRandomDeviceId(deviceId: string): boolean
 
 判断对端蓝牙设备的虚拟MAC地址是否有效。
 
-有效的虚拟MAC地址一般来源于蓝牙扫描结果，如：通过调用[startScan](arkts-connectivity-ble-blescanner-i.md#startscan)或[connection.startBluetoothDiscovery](arkts-connectivity-connection-startbluetoothdiscovery-f.md)扫描得到。
+<br>- 有效的虚拟MAC地址一般来源于蓝牙扫描结果，如：通过调用[startScan](arkts-connectivity-ble-blescanner-i.md#startscan)或[connection.startBluetoothDiscovery](arkts-connectivity-connection-startbluetoothdiscovery-f.md)扫描得到。
 
 **起始版本：** 16
 
@@ -30,7 +30,7 @@ function isValidRandomDeviceId(deviceId: string): boolean
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 对端设备的虚拟MAC地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 对端设备的虚拟MAC地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 

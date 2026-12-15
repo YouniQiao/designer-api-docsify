@@ -46,7 +46,7 @@ address?: BluetoothAddress
 deviceId?: string
 ```
 
-过滤该BLE设备地址的广播报文。例如："XX:XX:XX:XX:XX:XX"。若同时设置了address参数，则以address参数为准，deviceId不生效。
+过滤该BLE设备地址的广播报文。例如："11:22:33:44:55:66"。若同时设置了address参数，则以address参数为准，deviceId不生效。
 
 **类型：** string
 

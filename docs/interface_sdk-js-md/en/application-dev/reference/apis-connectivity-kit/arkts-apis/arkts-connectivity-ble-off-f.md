@@ -12,7 +12,7 @@ import { ble } from '@kit.ConnectivityKit';
 function off(type: 'advertisingStateChange', callback?: Callback<AdvertisingStateChangeInfo>): void
 ```
 
-Unsubscribe from advertising state change event.
+Unsubscribes from BLE advertising status. No BLE advertising state change events will be received when BLE advertising is stopped or started.
 
 **Since:** 11
 
@@ -28,8 +28,8 @@ Unsubscribe from advertising state change event.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'advertisingStateChange' | Yes | Type of the advertising state to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[AdvertisingStateChangeInfo](arkts-connectivity-ble-advertisingstatechangeinfo-i.md)&gt; | No | Specifies the callback function notification for unsubscription. If the parameter is transferred, the parameter must be set to [ble.on('advertisingStateChange')] [on](arkts-connectivity-ble-on-f.md#onadvertisingstatechange) The callback functions in * are the same. If no parameter is transferred, all callback function notifications corresponding to the type are unsubscribed from. |
+| type | 'advertisingStateChange' | Yes | Event type. The value **advertisingStateChange** indicates an advertising state change event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[AdvertisingStateChangeInfo](arkts-connectivity-ble-advertisingstatechangeinfo-i.md)&gt; | No | Callback to unregister. <br>If this parameter is specified, it must be the same as the callback in [ble.on('advertisingStateChange')](arkts-connectivity-ble-on-f.md#onadvertisingstatechange). If this parameter is not specified, all callbacks corresponding to the event type are unsubscribed. |
 
 **Error codes:**
 
@@ -61,7 +61,9 @@ try {
 function off(type: 'BLEDeviceFind', callback?: Callback<Array<ScanResult>>): void
 ```
 
-Unsubscribe BLE scan result.
+Unsubscribes from BLE scan result reporting events.
+
+<br>- After [ble.stopBLEScan](arkts-connectivity-ble-stopblescan-f.md) is called to stop the BLE scan, call this API to unsubscribe from scan result reporting events if device discovery is no longer needed.
 
 **Since:** 10
 
@@ -79,8 +81,8 @@ Unsubscribe BLE scan result.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'BLEDeviceFind' | Yes | Type of the scan result event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;Array&lt;[ScanResult](arkts-connectivity-ble-scanresult-i.md)&gt;&gt; | No | Specifies the callback function notification for unsubscription. If the parameter is transferred, the parameter must be set to The callback functions in [ble.on('BLEDeviceFind')](arkts-connectivity-ble-on-f.md#onbledevicefind) are consistent; if If there is no input parameter, all callback function notifications corresponding to the type are unsubscribed. |
+| type | 'BLEDeviceFind' | Yes | Event type. The value **BLEDeviceFind** indicates a scan result reporting event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;Array&lt;[ScanResult](arkts-connectivity-ble-scanresult-i.md)&gt;&gt; | No | Callback to unregister. <br>If this parameter is specified, it must be the same as the callback in [ble.on('BLEDeviceFind')](arkts-connectivity-ble-on-f.md#onbledevicefind). If this parameter is not specified, all callbacks corresponding to the event type are unsubscribed. |
 
 **Error codes:**
 

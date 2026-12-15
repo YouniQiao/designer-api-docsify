@@ -12,7 +12,7 @@ import { access } from '@kit.ConnectivityKit';
 function off(type: 'stateChange', callback?: Callback<BluetoothState>): void
 ```
 
-Unsubscribe the event reported when the Bluetooth state changes.
+Disables listening for Bluetooth status change events of the local device. Since API version 18, the **ohos.permission.ACCESS_BLUETOOTH** permission is no longer verified.
 
 **Since:** 10
 
@@ -30,8 +30,8 @@ Unsubscribe the event reported when the Bluetooth state changes.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'stateChange' | Yes | Type of the Bluetooth state changes event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BluetoothState](arkts-connectivity-access-bluetoothstate-e.md)&gt; | No | Specifies the callback function notification for unsubscription. If a parameter is transferred, the parameter value must be the same as [access.on('stateChange')](arkts-connectivity-access-on-f.md#onstatechange). The callback functions in * are the same. If no parameter is transferred, all callback function notifications corresponding to the type are unsubscribed from. |
+| type | 'stateChange' | Yes | Event type. The value **stateChange** indicates a Bluetooth status change event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BluetoothState](arkts-connectivity-access-bluetoothstate-e.md)&gt; | No | Callback to unregister. <br>If this parameter is specified, it must be the same as the callback in [access.on('stateChange')](arkts-connectivity-access-on-f.md#onstatechange). If this parameter is not specified, all callbacks corresponding to the event type are unregistered. |
 
 **Error codes:**
 

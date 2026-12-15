@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function getVirtualAddressByHash(algorithmType: HashAlgorithmType, hashValue: string): string
 ```
 
-根据已配对设备实际MAC地址的哈希值获取对应的虚拟MAC地址。
+根据已配对设备[实际MAC地址](../../../connectivity/bluetooth/bluetooth-overview.md#蓝牙设备地址类型)的哈希值获取对应的[虚拟MAC地址](../../../connectivity/bluetooth/bluetooth-overview.md#蓝牙设备地址类型)。
 
 当[HashAlgorithmType](arkts-connectivity-connection-hashalgorithmtype-e.md)为HASH_ALGORITHM_SHA256时，应使用大写实际MAC地址通过SHA256算法生成对应的哈希值（十六进制64位），取后32位作为输入，哈希值字母不区分大小写。
 
@@ -37,7 +37,7 @@ function getVirtualAddressByHash(algorithmType: HashAlgorithmType, hashValue: st
 
 | 类型 | 说明 |
 | --- | --- |
-| string | 返回与哈希值相对应的设备虚拟MAC地址，例如："XX:XX:XX:XX:XX:XX"，返回地址为大写。 |
+| string | 返回与哈希值相对应的设备虚拟MAC地址，例如："11:22:33:44:55:66"，返回地址为大写。 |
 
 **错误码：**
 

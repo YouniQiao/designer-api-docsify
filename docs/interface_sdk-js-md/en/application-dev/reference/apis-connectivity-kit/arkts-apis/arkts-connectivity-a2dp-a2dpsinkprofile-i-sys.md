@@ -4,7 +4,9 @@
 interface A2dpSinkProfile extends BaseProfile
 ```
 
-Manage a2dp sink profile.
+Represents the [A2DP Sink](../../../connectivity/bluetooth/terminology.md#a2dp-sink) role in A2DP.
+
+<br>- The **A2dpSinkProfile** class is inherited from [BaseProfile](arkts-connectivity-baseprofile-baseprofile-i.md). Therefore, you can use the APIs in its parent class. <br>- Before using the APIs of this class, you need to construct an **A2dpSinkProfile** instance by calling [createA2dpSnkProfile](arkts-connectivity-a2dp-createa2dpsnkprofile-f.md). <br>- The counterpart of the A2DP Sink role is the [A2DP Source](../../../connectivity/bluetooth/terminology.md#a2dp-source) role.
 
 **Inheritance/Implementation:** A2dpSinkProfile extends [BaseProfile](arkts-connectivity-a2dp-baseprofile-t.md)
 
@@ -26,7 +28,7 @@ import { a2dp } from '@kit.ConnectivityKit';
 connect(deviceId: string): void
 ```
 
-Initiate an a2dp sink connection to a remote device.
+Connects to the A2DP Sink service of a remote device.
 
 **Since:** 26.0.1
 
@@ -44,7 +46,7 @@ Initiate an a2dp sink connection to a remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Error codes:**
 
@@ -80,7 +82,7 @@ try {
 disconnect(deviceId: string): void
 ```
 
-Disconnect the a2dp sink connection with the remote device.
+Disconnects the A2DP Sink connection of a remote device.
 
 **Since:** 26.0.1
 
@@ -98,7 +100,7 @@ Disconnect the a2dp sink connection with the remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Error codes:**
 
@@ -133,7 +135,7 @@ try {
 getPlayingState(deviceId: string): PlayingState
 ```
 
-Obtain the playing state of device.
+Obtains the playback state of a device.
 
 **Since:** 26.0.1
 
@@ -151,13 +153,13 @@ Obtain the playing state of device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| [PlayingState](arkts-connectivity-a2dp-playingstate-e.md) | Returns the playing state. |
+| [PlayingState](arkts-connectivity-a2dp-playingstate-e.md) | Playback state. |
 
 **Error codes:**
 

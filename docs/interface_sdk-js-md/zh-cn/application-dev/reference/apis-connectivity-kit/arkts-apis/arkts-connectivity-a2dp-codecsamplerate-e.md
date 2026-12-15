@@ -18,7 +18,7 @@ enum CodecSampleRate
 CODEC_SAMPLE_RATE_176400 = 5
 ```
 
-Codec sample rate 176.4k.
+176.4kHz
 
 **起始版本：** 11
 
@@ -32,7 +32,7 @@ Codec sample rate 176.4k.
 CODEC_SAMPLE_RATE_192000 = 6
 ```
 
-Codec sample rate 192k.
+192kHz
 
 **起始版本：** 11
 
@@ -46,7 +46,7 @@ Codec sample rate 192k.
 CODEC_SAMPLE_RATE_44100 = 1
 ```
 
-Codec sample rate 44.1k.
+44.1kHz
 
 **起始版本：** 11
 
@@ -60,7 +60,7 @@ Codec sample rate 44.1k.
 CODEC_SAMPLE_RATE_48000 = 2
 ```
 
-Codec sample rate 48k.
+48kHz
 
 **起始版本：** 11
 
@@ -74,7 +74,7 @@ Codec sample rate 48k.
 CODEC_SAMPLE_RATE_88200 = 3
 ```
 
-Codec sample rate 88.2k.
+88.2kHz
 
 **起始版本：** 11
 
@@ -88,7 +88,7 @@ Codec sample rate 88.2k.
 CODEC_SAMPLE_RATE_96000 = 4
 ```
 
-Codec sample rate 96k.
+96kHz
 
 **起始版本：** 11
 

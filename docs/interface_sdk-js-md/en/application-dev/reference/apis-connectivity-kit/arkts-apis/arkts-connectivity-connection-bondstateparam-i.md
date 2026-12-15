@@ -4,7 +4,7 @@
 interface BondStateParam
 ```
 
-Bond state change parameters.
+Describes the parameter structure of the pairing state result.
 
 **Since:** 10
 
@@ -24,7 +24,7 @@ import { connection } from '@kit.ConnectivityKit';
 cause: UnbondCause
 ```
 
-Cause of unbond.
+Reason why the pairing fails.
 
 **Type:** [UnbondCause](arkts-connectivity-connection-unbondcause-e.md)
 
@@ -42,7 +42,7 @@ Cause of unbond.
 causeMessage?: string
 ```
 
-Cause message of unbond.
+Specific reason why the pairing fails. For example, when the local service proactively deletes the pairing, **USER_REMOVED** is returned.
 
 **Type:** string
 
@@ -60,7 +60,7 @@ Cause message of unbond.
 deviceId: string
 ```
 
-Address of a Bluetooth device.
+Address of the peer device.
 
 **Type:** string
 
@@ -78,7 +78,7 @@ Address of a Bluetooth device.
 state: BondState
 ```
 
-Bond state of the device.
+Pairing status.
 
 **Type:** [BondState](arkts-connectivity-connection-bondstate-e.md)
 

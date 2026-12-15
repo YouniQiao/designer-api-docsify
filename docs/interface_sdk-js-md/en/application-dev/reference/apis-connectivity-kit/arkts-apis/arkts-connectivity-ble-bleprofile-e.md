@@ -4,7 +4,7 @@
 enum BleProfile
 ```
 
-The Profile of the BLE protocol.
+Enumerates the profile types of the local device.
 
 **Since:** 21
 
@@ -18,7 +18,7 @@ The Profile of the BLE protocol.
 GATT = 1
 ```
 
-Indicates the profile type of the gatt, including gatt client and gatt server.
+The local device serves as both the client and server in the GATT link.
 
 **Since:** 21
 
@@ -34,7 +34,7 @@ Indicates the profile type of the gatt, including gatt client and gatt server.
 GATT_CLIENT = 2
 ```
 
-Indicates the profile type of the gatt client.
+The local device serves as the client in the GATT link.
 
 **Since:** 21
 
@@ -50,7 +50,7 @@ Indicates the profile type of the gatt client.
 GATT_SERVER = 3
 ```
 
-Indicates the profile type of the gatt server.
+The local device serves as the server in the GATT link.
 
 **Since:** 21
 

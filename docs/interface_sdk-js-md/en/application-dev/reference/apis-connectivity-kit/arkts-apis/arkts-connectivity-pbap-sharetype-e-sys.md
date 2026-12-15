@@ -4,7 +4,7 @@
 enum ShareType
 ```
 
-Enum for the share type.
+Enumerates the phone book share types.
 
 **Since:** 11
 
@@ -20,7 +20,7 @@ Enum for the share type.
 SHARE_ALL = 1
 ```
 
-Share all the information.
+Share all information.
 
 **Since:** 11
 
@@ -36,7 +36,7 @@ Share all the information.
 SHARE_NAME_AND_PHONE_NUMBER = 0
 ```
 
-Share the names and numbers in contacts.
+Share the name and number.
 
 **Since:** 11
 

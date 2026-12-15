@@ -4,7 +4,7 @@
 type AccessAuthorization = constant.AccessAuthorization
 ```
 
-Indicate the phone book access authorization.
+表示电话簿访问授权。
 
 **类型：** [constant.AccessAuthorization](arkts-connectivity-constant-accessauthorization-e-sys.md)
 

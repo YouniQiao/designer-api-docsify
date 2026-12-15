@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function onAclStateChange(callback: Callback<AclStateResult>): void
 ```
 
-订阅蓝牙ACL链路连接状态变化事件。当触发蓝牙ACL链路连接或断开时，如订阅此事件，则会收到携带对应设备的地址与连接状态的回调函数。
+订阅蓝牙ACL链路连接状态变化事件。使用callback异步回调。当触发蓝牙ACL链路连接或断开时，如订阅此事件，则会收到携带对应设备的地址与连接状态的回调函数。
 
 **起始版本：** 26.0.0
 

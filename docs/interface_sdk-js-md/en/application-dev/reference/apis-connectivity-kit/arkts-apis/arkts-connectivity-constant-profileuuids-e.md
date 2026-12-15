@@ -4,7 +4,7 @@
 export enum ProfileUuids
 ```
 
-Enum for the profile's uuid
+Enumerates the [Universally Unique Identifiers (UUIDs)](../../../connectivity/bluetooth/terminology.md#uuid) of Bluetooth profiles, which are defined by [Bluetooth Special Interest Group](../../../connectivity/bluetooth/terminology.md#bluetooth-sig).
 
 **Since:** 12
 
@@ -18,7 +18,7 @@ Enum for the profile's uuid
 PROFILE_UUID_A2DP_SINK = '0000110B-0000-1000-8000-00805F9B34FB'
 ```
 
-Advanced Audio Distribution Profile: Sink
+A2DP sink profile.
 
 **Since:** 12
 
@@ -32,7 +32,7 @@ Advanced Audio Distribution Profile: Sink
 PROFILE_UUID_A2DP_SRC = '0000110A-0000-1000-8000-00805F9B34FB'
 ```
 
-Advanced Audio Distribution Profile: Source
+A2DP source profile.
 
 **Since:** 12
 
@@ -46,7 +46,7 @@ Advanced Audio Distribution Profile: Source
 PROFILE_UUID_AVRCP_CT = '0000110E-0000-1000-8000-00805F9B34FB'
 ```
 
-Audio/Video Remote Control Profile: Controller
+AVRCP controller profile.
 
 **Since:** 12
 
@@ -60,7 +60,7 @@ Audio/Video Remote Control Profile: Controller
 PROFILE_UUID_AVRCP_TG = '0000110C-0000-1000-8000-00805F9B34FB'
 ```
 
-Audio/Video Remote Control Profile: Target
+AVRCP target profile.
 
 **Since:** 12
 
@@ -74,7 +74,7 @@ Audio/Video Remote Control Profile: Target
 PROFILE_UUID_HFP_AG = '0000111F-0000-1000-8000-00805F9B34FB'
 ```
 
-Hands-Free Profile: Audio Gateway
+Hands-free audio gateway profile.
 
 **Since:** 12
 
@@ -88,7 +88,7 @@ Hands-Free Profile: Audio Gateway
 PROFILE_UUID_HFP_HF = '0000111E-0000-1000-8000-00805F9B34FB'
 ```
 
-Hands-Free Profile: Hands Free
+Hands-free profile.
 
 **Since:** 12
 
@@ -102,7 +102,7 @@ Hands-Free Profile: Hands Free
 PROFILE_UUID_HID = '00001124-0000-1000-8000-00805F9B34FB'
 ```
 
-Human Interface Device Profile
+HID profile.
 
 **Since:** 12
 
@@ -116,7 +116,7 @@ Human Interface Device Profile
 PROFILE_UUID_HOGP = '00001812-0000-1000-8000-00805F9B34FB'
 ```
 
-HID over GATT Profile
+HID over GATT profile.
 
 **Since:** 12
 
@@ -130,7 +130,7 @@ HID over GATT Profile
 PROFILE_UUID_HSP_AG = '00001112-0000-1000-8000-00805F9B34FB'
 ```
 
-Headset Profile: Audio Gateway
+Headset audio gateway profile.
 
 **Since:** 12
 
@@ -144,7 +144,7 @@ Headset Profile: Audio Gateway
 PROFILE_UUID_HSP_HS = '00001108-0000-1000-8000-00805F9B34FB'
 ```
 
-Headset Profile: Headset
+Headset profile.
 
 **Since:** 12
 

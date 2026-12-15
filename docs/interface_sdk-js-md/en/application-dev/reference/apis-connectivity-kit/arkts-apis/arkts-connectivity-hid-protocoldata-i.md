@@ -4,7 +4,7 @@
 interface ProtocolData
 ```
 
-Describe the protocol data is received from remote host.
+Describes the communication protocol data received from an HID host.
 
 **Since:** 23
 
@@ -24,7 +24,7 @@ import { hid } from '@kit.ConnectivityKit';
 protocol: ProtocolType
 ```
 
-protocol of protocol data.
+Communication protocol type of the host.
 
 **Type:** [ProtocolType](arkts-connectivity-hid-protocoltype-e.md)
 

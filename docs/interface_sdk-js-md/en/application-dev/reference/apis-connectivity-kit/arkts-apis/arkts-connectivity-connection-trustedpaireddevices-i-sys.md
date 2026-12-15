@@ -4,7 +4,7 @@
 interface TrustedPairedDevices
 ```
 
-Describes the cloud pair device.
+Defines the cloud device list.
 
 **Since:** 15
 
@@ -26,7 +26,7 @@ import { connection } from '@kit.ConnectivityKit';
 trustedPairedDevices: Array<TrustedPairedDevice>
 ```
 
-The list of cloud pair devices.
+Cloud device list.
 
 **Type:** Array&lt;[TrustedPairedDevice](arkts-connectivity-connection-trustedpaireddevice-i-sys.md)&gt;
 

@@ -4,7 +4,9 @@
 interface A2dpSourceProfile extends BaseProfile
 ```
 
-Manager a2dp source profile.
+Represents the [A2DP Source](../../../connectivity/bluetooth/terminology.md#a2dp-source) role in A2DP.
+
+<br>- The **A2dpSourceProfile** class is inherited from [BaseProfile](arkts-connectivity-baseprofile-baseprofile-i.md). Therefore, you can use the APIs in its parent class. <br>- Before using the APIs of this class, you need to construct an **A2dpSourceProfile** instance by calling [createA2dpSrcProfile](arkts-connectivity-a2dp-createa2dpsrcprofile-f.md). <br>- The counterpart of the A2DP Source role is the [A2DP Sink](../../../connectivity/bluetooth/terminology.md#a2dp-sink) role.
 
 **Inheritance/Implementation:** A2dpSourceProfile extends [BaseProfile](arkts-connectivity-a2dp-baseprofile-t.md)
 
@@ -26,7 +28,9 @@ import { a2dp } from '@kit.ConnectivityKit';
 getPlayingState(deviceId: string): PlayingState
 ```
 
-Obtains the playing state of device.
+Obtains the media audio playback status between the local and peer devices. For example, in a music player app, this API can be used to check whether Bluetooth audio is being played, so that the play/pause button status on the UI can be updated accordingly.
+
+<br>- Starting from API version 21, this API can be used to obtain the media audio playback status by using the actual MAC address of the peer device.
 
 **Since:** 10
 
@@ -40,13 +44,13 @@ Obtains the playing state of device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the peer device, for example, **XX:XX:XX:XX:XX:XX**. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| [PlayingState](arkts-connectivity-a2dp-playingstate-e.md) | Returns the playing state. |
+| [PlayingState](arkts-connectivity-a2dp-playingstate-e.md) | Bluetooth media audio playback status. |
 
 **Error codes:**
 

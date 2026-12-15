@@ -12,7 +12,7 @@ import { socket } from '@kit.ConnectivityKit';
 function isConnected(clientSocket: number): boolean
 ```
 
-Check whether the current socket connection has been established.
+Checks whether the current link is connected. This API can be used by both the client and server.
 
 **Since:** 22
 
@@ -24,13 +24,13 @@ Check whether the current socket connection has been established.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| clientSocket | number | Yes | Indicates client socket. |
+| clientSocket | number | Yes | ID of the client socket. <br>You can obtain the value from the asynchronous callback returned after [sppAccept](arkts-connectivity-socket-sppaccept-f.md) or [sppConnect](arkts-connectivity-socket-sppconnect-f.md) is called. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| boolean | Indicates whether or not it is connected. |
+| boolean | Whether the socket link is connected. The value **true** indicates that the socket link is connected, and **false** indicates the opposite. |
 
 **Examples**
 

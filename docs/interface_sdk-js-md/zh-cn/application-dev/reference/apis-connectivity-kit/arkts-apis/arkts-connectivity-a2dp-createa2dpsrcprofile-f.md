@@ -12,7 +12,7 @@ import { a2dp } from '@kit.ConnectivityKit';
 function createA2dpSrcProfile(): A2dpSourceProfile
 ```
 
-创建蓝牙媒体A2DP Source实例。通过该实例，可以使用本端作为A2DP Source设备时提供的各项方法，如：获取和其他设备间的蓝牙媒体音频播放状态。
+创建蓝牙媒体[A2DP Source](../../../connectivity/bluetooth/terminology.md#a2dp-source)实例。通过该实例，可以使用本端作为A2DP Source设备时提供的各项方法，如：获取和其他设备间的蓝牙媒体音频播放状态。
 
 **起始版本：** 10
 

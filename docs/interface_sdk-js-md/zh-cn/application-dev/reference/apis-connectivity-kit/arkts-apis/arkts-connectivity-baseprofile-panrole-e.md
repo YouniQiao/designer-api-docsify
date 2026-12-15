@@ -18,7 +18,7 @@ enum PanRole
 ROLE_PANNAP = 0
 ```
 
-NAP角色。
+[NAP](../../../connectivity/bluetooth/terminology.md#nap)角色。
 
 **起始版本：** 26.0.0
 
@@ -34,7 +34,7 @@ NAP角色。
 ROLE_PANU = 1
 ```
 
-PANU角色。
+[PANU](../../../connectivity/bluetooth/terminology.md#panu)角色。
 
 **起始版本：** 26.0.0
 

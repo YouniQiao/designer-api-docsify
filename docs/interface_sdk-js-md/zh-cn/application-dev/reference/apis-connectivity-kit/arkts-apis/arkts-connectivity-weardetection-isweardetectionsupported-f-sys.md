@@ -12,7 +12,7 @@ import { wearDetection } from '@kit.ConnectivityKit';
 function isWearDetectionSupported(deviceId: string, callback: AsyncCallback<boolean>): void
 ```
 
-判断设备是否支持佩戴检测能力。使用Callback异步回调。
+判断设备是否支持佩戴检测能力。使用callback异步回调。
 
 **起始版本：** 11
 
@@ -28,7 +28,7 @@ function isWearDetectionSupported(deviceId: string, callback: AsyncCallback<bool
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;boolean&gt; | 是 | 回调函数。当接口调用成功，err为undefined，data为true表示支持佩戴检测能力，data为false表示不支持佩戴检测能力；否则为错误对象。 |
 
 **错误码：**
@@ -81,7 +81,7 @@ function isWearDetectionSupported(deviceId: string): Promise<boolean>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 

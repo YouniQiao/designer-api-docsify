@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function setCarKeyDfxData(deviceId: string, action: CarKeyActionType): void
 ```
 
-Set the dfx data of car key.
+Notifies the Bluetooth module of the event that a vehicle key is used to add or delete a card, so that the Bluetooth module can record the corresponding maintenance and debugging (DFX) data for subsequent fault locating.
 
 **Since:** 26.0.0
 
@@ -28,8 +28,8 @@ Set the dfx data of car key.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| action | [CarKeyActionType](arkts-connectivity-connection-carkeyactiontype-e-sys.md) | Yes | Indicates the action to set the data. |
+| deviceId | string | Yes | MAC address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
+| action | [CarKeyActionType](arkts-connectivity-connection-carkeyactiontype-e-sys.md) | Yes | Operation performed by the car key, for example, adding or deleting a card. |
 
 **Error codes:**
 

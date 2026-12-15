@@ -4,7 +4,7 @@
 interface HidHostProfile extends BaseProfile
 ```
 
-Manager hid host profile.
+The **HidHostProfile** class provides functions such as connecting to and disconnecting from Bluetooth HID devices. It is applicable to scenarios where the system app manages Bluetooth HID devices. Before using the **HidHostProfile** APIs, you need to create an instance of this class by using [createHidHostProfile()](arkts-connectivity-hid-createhidhostprofile-f.md).
 
 **Inheritance/Implementation:** HidHostProfile extends [BaseProfile](arkts-connectivity-hid-baseprofile-t.md)
 
@@ -26,7 +26,7 @@ import { hid } from '@kit.ConnectivityKit';
 connect(deviceId: string): void
 ```
 
-Initiate an HID connection to a remote device.
+Connects to the HidHost service of a device. Use scenarios: When an app needs to connect to HID peripherals such as Bluetooth keyboards, mouse devices, and game handle controls for input interaction, this API is called to initiate an HID connection to the host.
 
 **Since:** 10
 
@@ -42,7 +42,7 @@ Initiate an HID connection to a remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Error codes:**
 
@@ -78,7 +78,7 @@ try {
 disconnect(deviceId: string): void
 ```
 
-Disconnect the HID connection with the remote device.
+Disconnects from the HidHost service of a device. Use scenarios: When the HID device is no longer used, another HID device needs to be switched, or the Bluetooth HID connection resources need to be released, call this API to terminate the HID connection to the host.
 
 **Since:** 10
 
@@ -94,7 +94,7 @@ Disconnect the HID connection with the remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Error codes:**
 

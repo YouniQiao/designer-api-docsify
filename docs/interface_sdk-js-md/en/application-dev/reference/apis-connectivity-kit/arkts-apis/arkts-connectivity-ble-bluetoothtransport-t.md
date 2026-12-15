@@ -4,7 +4,7 @@
 type BluetoothTransport = connection.BluetoothTransport
 ```
 
-Indicate the transport of a remote device.
+Represents the transport type of the remote device.
 
 **Type:** [connection.BluetoothTransport](arkts-connectivity-connection-bluetoothtransport-e.md)
 

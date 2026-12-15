@@ -12,7 +12,11 @@ import { socket } from '@kit.ConnectivityKit';
 function sppReadAsync(clientSocket: number): Promise<ArrayBuffer>
 ```
 
-Asynchronous interface for reading data from the socket.
+Reads data sent by the peer end. This API can be used on both the client and server. This API uses a promise to return the result. When the connection is terminated, this API throws and returns an error code.
+
+<br>- To use this API on the client, make sure that a connection has been established successfully after [socket.sppConnect](arkts-connectivity-socket-sppconnect-f.md) is called. <br>- To use this API on the server, make sure that a connection has been established successfully after [socket.sppAccept](arkts-connectivity-socket-sppaccept-f.md) is called. <br>- This API cannot be used with [socket.on('sppRead')](arkts-connectivity-socket-on-f.md#onsppread), which is supported since API version 10. For the same socket, only the [socket.on('sppRead')](arkts-connectivity-socket-on-f.md#onsppread) or **socket.sppReadAsync** API can be used. <br>- This API returns the read data using a promise. You are advised to call this API cyclically after successful connection to obtain the received data. If this API is not called in a timely manner, the received data will be lost. <br>- This API works in asynchronous mode. The next call is allowed only after the asynchronous callback is returned.
+
+<!--RP4--><!--RP4End-->
 
 **Since:** 18
 
@@ -24,13 +28,13 @@ Asynchronous interface for reading data from the socket.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| clientSocket | number | Yes | Indicates the client socket ID, returned by [sppAccept](arkts-connectivity-socket-sppaccept-f.md) or [sppConnect](arkts-connectivity-socket-sppconnect-f.md). |
+| clientSocket | number | Yes | ID of the client socket. <br>You can obtain the value from the asynchronous callback returned after [sppAccept](arkts-connectivity-socket-sppaccept-f.md) or [sppConnect](arkts-connectivity-socket-sppconnect-f.md) is called. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;ArrayBuffer&gt; | Returns the promise object, used to get the spp read data. |
+| Promise&lt;ArrayBuffer&gt; | Promise used to return the read data. |
 
 **Error codes:**
 

@@ -151,8 +151,7 @@
   - [setIfaceConfig(system api)](arkts-network-ethernet-setifaceconfig-f-sys.md)<!--DelEnd-->
   - [EthernetDeviceInfos](arkts-network-ethernet-ethernetdeviceinfos-i.md)
   - [InterfaceConfiguration](arkts-network-ethernet-interfaceconfiguration-i.md)
-  <!--Del-->
-  - [InterfaceStateInfo(system api)](arkts-network-ethernet-interfacestateinfo-i-sys.md)<!--DelEnd-->
+  - [InterfaceStateInfo](arkts-network-ethernet-interfacestateinfo-i.md)
   - [MacAddressInfo](arkts-network-ethernet-macaddressinfo-i.md)
   - [HttpProxy](arkts-network-ethernet-httpproxy-t.md)
   - [DeviceConnectionType](arkts-network-ethernet-deviceconnectiontype-e.md)
@@ -470,6 +469,8 @@
   <!--Del-->
   - [getSysVpnConfigList(system api)](arkts-network-vpn-getsysvpnconfiglist-f-sys.md)<!--DelEnd-->
   <!--Del-->
+  - [getVpnAppInfoList(system api)](arkts-network-vpn-getvpnappinfolist-f-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [off(system api)](arkts-network-vpn-off-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [on(system api)](arkts-network-vpn-on-f-sys.md)<!--DelEnd-->
@@ -481,6 +482,8 @@
   - [OpenVpnConfig(system api)](arkts-network-vpn-openvpnconfig-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [SysVpnConfig(system api)](arkts-network-vpn-sysvpnconfig-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [VpnAppInfo(system api)](arkts-network-vpn-vpnappinfo-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [VpnConfig(system api)](arkts-network-vpn-vpnconfig-i-sys.md)<!--DelEnd-->
   <!--Del-->

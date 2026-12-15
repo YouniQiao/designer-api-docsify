@@ -12,7 +12,7 @@ import { access } from '@kit.ConnectivityKit';
 function getLocalAddress(): string
 ```
 
-Obtaining the MAC address of the local device.
+Obtains the Bluetooth address of the local device.
 
 **Since:** 11
 
@@ -28,7 +28,7 @@ Obtaining the MAC address of the local device.
 
 | Type | Description |
 | --- | --- |
-| string | The local MAC address. For example, "11:22:33:AA:BB:FF". |
+| string | Bluetooth address obtained. |
 
 **Error codes:**
 

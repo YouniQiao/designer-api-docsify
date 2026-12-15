@@ -12,7 +12,7 @@ import { hid } from '@kit.ConnectivityKit';
 function createHidHostProfile(): HidHostProfile
 ```
 
-创建蓝牙HID Host实例。通过该实例可使用本端作为HID Host的接口，如：获取和其他设备间的蓝牙HID连接状态。
+创建蓝牙[HID Host](../../../connectivity/bluetooth/terminology.md#hid-host)实例。通过该实例可使用本端作为HID Host的接口，如：获取和其他设备间的蓝牙HID连接状态。
 
 **起始版本：** 10
 
@@ -24,7 +24,7 @@ function createHidHostProfile(): HidHostProfile
 
 | 类型 | 说明 |
 | --- | --- |
-| [HidHostProfile](arkts-connectivity-bluetoothmanager-hidhostprofile-i.md) | 返回HID Host实例。该类继承于[BaseProfile](arkts-connectivity-hid-baseprofile-t.md)，因此可以使用其父类中的方法。和该实例角色相对应的是HID Device角色。 |
+| [HidHostProfile](arkts-connectivity-bluetoothmanager-hidhostprofile-i.md) | 返回HID Host实例。<br>- 该类继承于[BaseProfile](arkts-connectivity-baseprofile-baseprofile-i.md)，因此可以使用其父类中的方法。<br>- 和该实例角色相对应的是[HID Device](../../../connectivity/bluetooth/terminology.md#hid-device)角色。 |
 
 **错误码：**
 

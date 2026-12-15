@@ -12,7 +12,7 @@ import { access } from '@kit.ConnectivityKit';
 function restrictBluetooth(): Promise<void>
 ```
 
-约束当前蓝牙设备的BR/EDR能力，约束后设备的经典蓝牙功能将受限，适用于仅需使用低功耗蓝牙的场景。使用Promise异步回调。
+约束当前蓝牙设备的BR/EDR能力，约束后设备的传统蓝牙功能将受限，适用于仅需使用低功耗蓝牙的场景。使用Promise异步回调。
 
 **起始版本：** 12
 
@@ -28,7 +28,7 @@ function restrictBluetooth(): Promise<void>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | Promise对象。无返回结果的Promise对象。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 

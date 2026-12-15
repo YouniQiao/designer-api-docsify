@@ -12,7 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function startBluetoothDiscovery(): void
 ```
 
-Starts scanning Bluetooth devices.
+Starts Bluetooth scanning to discover peer Bluetooth devices.
+
+<br>- This API supports discovering both classic Bluetooth devices and Bluetooth Low Energy devices. The entire Bluetooth scanning process lasts about 12 seconds. <br>- The scan results can be obtained through the callback function of [connection.on('bluetoothDeviceFind')](arkts-connectivity-connection-on-f.md#onbluetoothdevicefind), supported since API version 10, or [connection.on('discoveryResult')](arkts-connectivity-connection-on-f.md#ondiscoveryresult), supported since API version 18. It is recommended to use [connection.on('discoveryResult')](arkts-connectivity-connection-on-f.md#ondiscoveryresult), which can obtain more device information. <br>- Do not call this API repeatedly during scanning. You can use [connection.isBluetoothDiscovering](arkts-connectivity-connection-isbluetoothdiscovering-f.md) to check whether Bluetooth is currently scanning. <br>- Calling [connection.stopBluetoothDiscovery](arkts-connectivity-connection-stopbluetoothdiscovery-f.md) stops the scanning process started by this API. Only after scanning stops can the next Bluetooth scan be started.
 
 **Since:** 10
 

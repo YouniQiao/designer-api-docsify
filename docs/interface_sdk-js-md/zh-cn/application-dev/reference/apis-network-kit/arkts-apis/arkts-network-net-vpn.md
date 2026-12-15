@@ -34,6 +34,7 @@ import { vpn } from '@kit.NetworkKit';
 | [getConnectedVpnAppInfo](arkts-network-vpn-getconnectedvpnappinfo-f-sys.md#getconnectedvpnappinfo-1) | 获取已连接的VPN应用信息。 |
 | [getSysVpnConfig](arkts-network-vpn-getsysvpnconfig-f-sys.md#getsysvpnconfig-1) | 获取指定vpnId的系统VPN网络配置。 |
 | [getSysVpnConfigList](arkts-network-vpn-getsysvpnconfiglist-f-sys.md#getsysvpnconfiglist-1) | 获取所有系统VPN网络配置。 |
+| [getVpnAppInfoList](arkts-network-vpn-getvpnappinfolist-f-sys.md#getvpnappinfolist-1) | 获取全部已授权的VPN信息。使用Promise异步返回结果。查询范围为调用此接口的应用进程所属的设备本地用户。结果包含已连接和未连接的授权VPN应用，按应用包名去重。 |
 | [off('connect')](arkts-network-vpn-off-f-sys.md#offconnect) | 取消订阅VPN连接状态变化事件。 |
 | [off('connectMulti')](arkts-network-vpn-off-f-sys.md#offconnectmulti) | 取消订阅VPN连接状态变化事件。 |
 | [on('connect')](arkts-network-vpn-on-f-sys.md#onconnect) | 订阅VPN连接状态变化事件。 |
@@ -49,6 +50,7 @@ import { vpn } from '@kit.NetworkKit';
 | [L2tpVpnConfig](arkts-network-vpn-l2tpvpnconfig-i-sys.md) | 定义L2TP VPN网络的配置。 |
 | [OpenVpnConfig](arkts-network-vpn-openvpnconfig-i-sys.md) | 定义开放VPN网络的配置。 |
 | [SysVpnConfig](arkts-network-vpn-sysvpnconfig-i-sys.md) | 定义系统VPN网络的配置。 |
+| [VpnAppInfo](arkts-network-vpn-vpnappinfo-i-sys.md) | 已获得VPN授权的应用信息。 |
 | [VpnConfig](arkts-network-vpn-vpnconfig-i-sys.md) | VPN 配置参数。 |
 | [VpnConnection](arkts-network-vpn-vpnconnection-i-sys.md) | VPN 连接对象。在调用 VpnConnection 的方法前，需要先通过[vpn.createVpnConnection](arkts-network-vpn-createvpnconnection-f-sys.md)创建 VPN 连接对象。 |
 <!--DelEnd-->

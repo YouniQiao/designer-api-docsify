@@ -4,7 +4,7 @@
 export enum BluetoothAddressType
 ```
 
-Enum for the type of Bluetooth address.
+Enumerates the Bluetooth device address types defined by the Bluetooth subsystem. The actual MAC address of a Bluetooth device is private information. During device discovery, the Bluetooth subsystem assigns a virtual MAC address to each Bluetooth device and saves the mapping between the virtual MAC address and the actual MAC address. For details about the address types, see [Bluetooth Device Address Type](../../../connectivity/bluetooth/bluetooth-overview.md#bluetooth-device-address-type).
 
 **Since:** 21
 
@@ -18,7 +18,7 @@ Enum for the type of Bluetooth address.
 REAL = 2
 ```
 
-real address.
+Actual MAC address.
 
 **Since:** 21
 
@@ -32,7 +32,7 @@ real address.
 VIRTUAL = 1
 ```
 
-virtual address.
+Virtual MAC address.
 
 **Since:** 21
 

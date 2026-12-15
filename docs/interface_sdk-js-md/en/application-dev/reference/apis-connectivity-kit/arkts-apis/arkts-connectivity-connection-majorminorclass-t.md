@@ -4,7 +4,7 @@
 type MajorMinorClass = constant.MajorMinorClass
 ```
 
-Indicate the major minor class of a bluetooth device.
+Subtype of the Bluetooth device, further classified based on [MajorClass](arkts-connectivity-constant-majorclass-e.md). A standard Bluetooth protocol field.
 
 **Type:** [constant.MajorMinorClass](arkts-connectivity-constant-majorminorclass-e.md)
 

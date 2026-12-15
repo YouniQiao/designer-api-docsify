@@ -18,7 +18,7 @@ enum CodecType
 CODEC_TYPE_AAC = 1
 ```
 
-AAC - Advanced Audio Coding.
+高级音频编码（Advanced Audio Coding，AAC）。
 
 **起始版本：** 11
 
@@ -46,7 +46,7 @@ CODEC_TYPE_INVALID = -1
 CODEC_TYPE_L2HC = 2
 ```
 
-L2HC.
+低时延高清编解码（Low Latency High-definition Codec，L2HC）。
 
 **起始版本：** 11
 
@@ -60,7 +60,7 @@ L2HC.
 CODEC_TYPE_L2HCST = 3
 ```
 
-L2HCST.
+标准低时延高清编解码（Low Latency High-definition Codec Standard，L2HCST）。
 
 **起始版本：** 13
 
@@ -74,7 +74,7 @@ L2HCST.
 CODEC_TYPE_LDAC = 4
 ```
 
-LDAC.
+低时延音频编解码（Low Delay Audio Codec，LDAC）。
 
 **起始版本：** 13
 
@@ -88,7 +88,7 @@ LDAC.
 CODEC_TYPE_SBC = 0
 ```
 
-SBC - Sub-band coding.
+子带编码（Sub-band Coding，SBC）。
 
 **起始版本：** 11
 

@@ -4,7 +4,7 @@
 interface BLECharacteristic
 ```
 
-Describes the Gatt characteristic.
+Defines the structure of GATT characteristic, which is the core data unit of [GattService](arkts-connectivity-ble-gattservice-i.md).
 
 **Since:** 10
 
@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 characteristicUuid: string
 ```
 
-The UUID of a BLECharacteristic instance
+Characteristic UUID, for example, 00002a11-0000-1000-8000-00805f9b34fb.
 
 **Type:** string
 
@@ -44,7 +44,7 @@ The UUID of a BLECharacteristic instance
 characteristicValue: ArrayBuffer
 ```
 
-The value of a BLECharacteristic instance
+Characteristic value.
 
 **Type:** ArrayBuffer
 
@@ -64,7 +64,7 @@ The value of a BLECharacteristic instance
 characteristicValueHandle?: number
 ```
 
-The characteristic value handle of a BLECharacteristic instance
+Unique handle of the characteristic. It can be used to distinguish characteristics if the BLE device that serves as the server provides multiple characteristics with the same UUID. If this parameter is not set, the value is **undefined**.
 
 **Type:** number
 
@@ -84,7 +84,7 @@ The characteristic value handle of a BLECharacteristic instance
 descriptors: Array<BLEDescriptor>
 ```
 
-The list of [BLEDescriptor](arkts-connectivity-ble-bledescriptor-i.md) contained in the characteristic
+Descriptors contained in the characteristic.
 
 **Type:** Array&lt;[BLEDescriptor](arkts-connectivity-ble-bledescriptor-i.md)&gt;
 
@@ -104,7 +104,7 @@ The list of [BLEDescriptor](arkts-connectivity-ble-bledescriptor-i.md) contained
 permissions?: GattPermissions
 ```
 
-The permissions of a BLECharacteristic instance. The default value is Readable and Writable.
+Permissions required for characteristic read and write operations. If this parameter is not set, the default permission value is used.
 
 **Type:** [GattPermissions](arkts-connectivity-ble-gattpermissions-i.md)
 
@@ -124,7 +124,7 @@ The permissions of a BLECharacteristic instance. The default value is Readable a
 properties?: GattProperties
 ```
 
-The properties of a BLECharacteristic instance
+Properties supported by the characteristic. If this parameter is not set, the default property value is used.
 
 **Type:** [GattProperties](arkts-connectivity-ble-gattproperties-i.md)
 
@@ -144,7 +144,7 @@ The properties of a BLECharacteristic instance
 serviceUuid: string
 ```
 
-The UUID of the [GattService](arkts-connectivity-ble-gattservice-i.md) instance to which the characteristic belongs
+Service UUID of the characteristic, for example, 00001888-0000-1000-8000-00805f9b34fb.
 
 **Type:** string
 

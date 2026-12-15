@@ -4,7 +4,7 @@
 type MajorClass = constant.MajorClass
 ```
 
-Indicate the major class of a bluetooth device.
+Enumerates the types of Bluetooth devices. This is a standard field in the Bluetooth protocol.
 
 **Type:** [constant.MajorClass](arkts-connectivity-constant-majorclass-e.md)
 

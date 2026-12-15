@@ -4,7 +4,7 @@
 enum PhyType
 ```
 
-Phy type used during scan.
+Enumerates the physical channels that are used to receive BLE advertising packets.
 
 **Since:** 12
 
@@ -18,7 +18,7 @@ Phy type used during scan.
 PHY_LE_1M = 1
 ```
 
-Use 1M phy for scanning.
+1M PHY type.
 
 **Since:** 12
 
@@ -36,7 +36,7 @@ Use 1M phy for scanning.
 PHY_LE_ALL_SUPPORTED = 255
 ```
 
-Use all supported Phys for scanning.
+All supported PHY types.
 
 **Since:** 12
 

@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function getLocalName(): string
 ```
 
-Obtains the Bluetooth local name of a device.
+Obtains the name of the local Bluetooth device.
 
 **Since:** 10
 
@@ -28,7 +28,7 @@ Obtains the Bluetooth local name of a device.
 
 | Type | Description |
 | --- | --- |
-| string | Returns the name the device. |
+| string | Name of the local Bluetooth device. |
 
 **Error codes:**
 

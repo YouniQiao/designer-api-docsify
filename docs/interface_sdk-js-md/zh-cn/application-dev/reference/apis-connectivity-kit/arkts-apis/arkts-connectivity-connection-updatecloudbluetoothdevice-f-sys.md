@@ -36,7 +36,7 @@ function updateCloudBluetoothDevice(trustedPairedDevices: TrustedPairedDevices):
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | 以Promise形式返回设置云设备的结果。设置失败时返回错误码信息。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 

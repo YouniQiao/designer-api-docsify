@@ -12,7 +12,7 @@ import { pbap } from '@kit.ConnectivityKit';
 function createPbapClientProfile(): PbapClientProfile
 ```
 
-创建PBAP客户端配置文件的实例。
+创建蓝牙电话簿访问协议中的[PCE](../../../connectivity/bluetooth/terminology.md#pce)实例。通过该实例可使用本端作为PCE设备时提供的接口，如：获取电话簿同步状态、订阅电话簿同步状态变化事件等。典型使用场景包括：车载蓝牙系统作为PCE访问手机电话簿、跨设备联系人同步等。
 
 **起始版本：** 26.0.1
 
@@ -26,7 +26,7 @@ function createPbapClientProfile(): PbapClientProfile
 
 | 类型 | 说明 |
 | --- | --- |
-| [PbapClientProfile](arkts-connectivity-pbap-pbapclientprofile-i-sys.md) | 返回pbap客户端配置文件的实例。 |
+| [PbapClientProfile](arkts-connectivity-pbap-pbapclientprofile-i-sys.md) | 返回PCE实例。<br>- 该类继承于[BaseProfile](arkts-connectivity-baseprofile-baseprofile-i.md)，因此可以使用其父类中的方法。<br>- 和该实例角色相对应的是[PSE](../../../connectivity/bluetooth/terminology.md#pse)角色。 |
 
 **错误码：**
 

@@ -288,7 +288,7 @@ Humidifier.
 DEVICE_HVAC = 0x000A00
 ```
 
-HVAC.
+Heating, Ventilating and Air Conditioning (HVAC).
 
 **Since:** 26.0.0
 

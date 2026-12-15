@@ -4,7 +4,7 @@
 interface ScanEnhanceMode
 ```
 
-Describes the configuration of scan enhance mode.
+描述扫描增强模式的配置。
 
 **起始版本：** 26.0.0
 

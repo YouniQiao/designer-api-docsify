@@ -4,9 +4,9 @@
 interface A2dpSourceProfile extends BaseProfile
 ```
 
-该实例表示蓝牙媒体音频中的A2DP Source角色。
+该实例表示蓝牙媒体音频中的[A2DP Source](../../../connectivity/bluetooth/terminology.md#a2dp-source)角色。
 
-该类继承于[BaseProfile](arkts-connectivity-a2dp-baseprofile-t.md)，因此可以使用其父类中的方法。使用该类的方法前，需通过[createA2dpSrcProfile](arkts-connectivity-a2dp-createa2dpsrcprofile-f.md)方法构造该类的实例。和该实例角色相对应的是A2DP Sink。
+<br>- 该类继承于[BaseProfile](arkts-connectivity-baseprofile-baseprofile-i.md)，因此可以使用其父类中的方法。<br>- 使用该类的方法前，需通过[createA2dpSrcProfile](arkts-connectivity-a2dp-createa2dpsrcprofile-f.md)方法构造该类的实例。<br>- 和该实例角色相对应的是[A2DP Sink](../../../connectivity/bluetooth/terminology.md#a2dp-sink)。
 
 **继承/实现关系：** A2dpSourceProfile extends [BaseProfile](arkts-connectivity-a2dp-baseprofile-t.md)
 
@@ -30,7 +30,7 @@ getPlayingState(deviceId: string): PlayingState
 
 获取本端和对端设备间的媒体音频播放状态。例如，在音乐播放器应用中可用于检查蓝牙音频是否正在播放，从而同步更新界面的播放/暂停按钮状态。
 
-从API version 21开始，此接口支持使用对端设备的实际MAC地址获取媒体音频播放状态。
+<br>- 从API version 21开始，此接口支持使用对端设备的实际MAC地址获取媒体音频播放状态。
 
 **起始版本：** 10
 
@@ -44,7 +44,7 @@ getPlayingState(deviceId: string): PlayingState
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 对端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 对端设备地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 

@@ -4,7 +4,7 @@
 interface OppServerProfile
 ```
 
-Manager OPP server profile.
+Represents the **OppServerProfile** class. Before using APIs of this class, you need to create an **OppServerProfile** instance by using the [createOppServerProfile ()](arkts-connectivity-opp-createoppserverprofile-f-sys.md).
 
 **Since:** 16
 
@@ -24,7 +24,7 @@ import { opp } from '@kit.ConnectivityKit';
 cancelTransfer(): Promise<void>
 ```
 
-cancel the current file transfer action.
+Cancels Bluetooth file transfer. This API uses a promise to return the result.
 
 **Since:** 16
 
@@ -42,7 +42,7 @@ cancel the current file transfer action.
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 
@@ -82,7 +82,7 @@ try {
 getCurrentTransferInformation(): Promise<OppTransferInformation>
 ```
 
-Obtains the information about the file that is being transferred.
+Obtains the information about the file that is being transferred. This API uses a promise to return the result.
 
 **Since:** 16
 
@@ -100,7 +100,7 @@ Obtains the information about the file that is being transferred.
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;[OppTransferInformation](arkts-connectivity-opp-opptransferinformation-i-sys.md)&gt; | Returns the promise object. |
+| Promise&lt;[OppTransferInformation](arkts-connectivity-opp-opptransferinformation-i-sys.md)&gt; | Promise used to return the current file information object. |
 
 **Error codes:**
 
@@ -122,7 +122,7 @@ Obtains the information about the file that is being transferred.
 off(type: 'transferStateChange', callback?: Callback<OppTransferInformation>): void
 ```
 
-Unsubscribe the event reported when the file transfer status changes.
+Unsubscribes from the progress and status changes of Bluetooth file transfer.
 
 **Since:** 16
 
@@ -140,7 +140,7 @@ Unsubscribe the event reported when the file transfer status changes.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'transferStateChange' | Yes | Type of transport state change event to listen for. |
+| type | 'transferStateChange' | Yes | Event type. The field has a fixed value of **transferStateChange**. After **off('transferStateChange')** is called, the file transfer progress and status change events will not be returned. |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[OppTransferInformation](arkts-connectivity-opp-opptransferinformation-i-sys.md)&gt; | No | Callback used to listen for event. |
 
 **Error codes:**
@@ -179,7 +179,7 @@ try {
 off(type: 'receiveIncomingFile', callback?: Callback<OppTransferInformation>): void
 ```
 
-Unsubscribe to the event of receiving a file transfer request.
+Unsubscribes from Bluetooth file transfer events.
 
 **Since:** 16
 
@@ -197,7 +197,7 @@ Unsubscribe to the event of receiving a file transfer request.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'receiveIncomingFile' | Yes | Type of the event for receiving a file request to listen for. |
+| type | 'receiveIncomingFile' | Yes | Event type. The field has a fixed value of **receiveIncomingFile**. After **off('receiveIncomingFile')** is called, an event will not be returned when file transfer stops. |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[OppTransferInformation](arkts-connectivity-opp-opptransferinformation-i-sys.md)&gt; | No | Callback used to listen for event. |
 
 **Error codes:**
@@ -235,7 +235,7 @@ try {
 on(type: 'transferStateChange', callback: Callback<OppTransferInformation>): void
 ```
 
-Subscribe the event reported when the file transfer status changes.
+Subscribes to the progress and status changes of Bluetooth file transfer. This API uses an asynchronous callback to return the result.
 
 **Since:** 16
 
@@ -253,8 +253,8 @@ Subscribe the event reported when the file transfer status changes.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'transferStateChange' | Yes | Type of transport state change event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[OppTransferInformation](arkts-connectivity-opp-opptransferinformation-i-sys.md)&gt; | Yes | Callback used to listen for event. |
+| type | 'transferStateChange' | Yes | Event type. The field has a fixed value of **transferStateChange**. After **on('transferStateChange')** is called, the file transfer progress and status change events will be returned. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[OppTransferInformation](arkts-connectivity-opp-opptransferinformation-i-sys.md)&gt; | Yes | Callback used to return the file transfer progress and status change events. |
 
 **Error codes:**
 
@@ -300,7 +300,7 @@ try {
 on(type: 'receiveIncomingFile', callback: Callback<OppTransferInformation>): void
 ```
 
-Subscribe to the event of receiving a file transfer request.
+Subscribes to Bluetooth file transfer start events. This API uses an asynchronous callback to return the result.
 
 **Since:** 16
 
@@ -318,8 +318,8 @@ Subscribe to the event of receiving a file transfer request.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'receiveIncomingFile' | Yes | Type of the event for receiving a file request to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[OppTransferInformation](arkts-connectivity-opp-opptransferinformation-i-sys.md)&gt; | Yes | Callback used to listen for event. |
+| type | 'receiveIncomingFile' | Yes | Event type. The field has a fixed value of **receiveIncomingFile**. After **on('receiveIncomingFile')** is called, an event will be returned when file transfer begins. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[OppTransferInformation](arkts-connectivity-opp-opptransferinformation-i-sys.md)&gt; | Yes | Callback used to return the file transfer progress and status change events. |
 
 **Error codes:**
 
@@ -365,7 +365,7 @@ try {
 sendFile(deviceId: string, fileHolds: Array<FileHolder>): Promise<void>
 ```
 
-Send files to the remote device.
+Sends files over Bluetooth. This API uses a promise to return the result.
 
 **Since:** 16
 
@@ -383,14 +383,14 @@ Send files to the remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| fileHolds | Array&lt;[FileHolder](arkts-connectivity-opp-fileholder-i-sys.md)&gt; | Yes | Indicates the information about files to be sent. |
+| deviceId | string | Yes | Bluetooth MAC address of the receiver. |
+| fileHolds | Array&lt;[FileHolder](arkts-connectivity-opp-fileholder-i-sys.md)&gt; | Yes | File data to transfer. Data is sent according to the sequence it is inserted into the array. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 
@@ -449,7 +449,7 @@ try {
 setIncomingFileConfirmation(accept: boolean, fileFd: number): Promise<void>
 ```
 
-Set the user confirmation information for incoming files.
+Receives files over Bluetooth. This API uses a promise to return the result.
 
 **Since:** 16
 
@@ -467,14 +467,14 @@ Set the user confirmation information for incoming files.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| accept | boolean | Yes | Indicates whether to accept the incoming file, `true` indicates accept or `false` otherwise. |
-| fileFd | number | Yes | : the receive file fd to receive need contains open when accepting. |
+| accept | boolean | Yes | Whether to accept the file receiving request. The value **true** means to accept the file receiving request, and the value **false** means the opposite. |
+| fileFd | number | Yes | File descriptor, which must be enabled during file receiving. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 
@@ -523,7 +523,7 @@ try {
 setLastReceivedFileUri(uri: string): Promise<void>
 ```
 
-Set the URI of the last received file.
+Sets the URI of the last received file. This API uses a promise to return the result.
 
 **Since:** 16
 
@@ -541,13 +541,13 @@ Set the URI of the last received file.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| uri | string | Yes | the uri of last received file. |
+| uri | string | Yes | URI of the last received file. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 

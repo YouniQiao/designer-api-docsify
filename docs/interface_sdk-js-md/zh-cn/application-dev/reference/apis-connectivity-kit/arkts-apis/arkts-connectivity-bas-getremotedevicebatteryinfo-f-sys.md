@@ -12,9 +12,9 @@ import { bas } from '@kit.ConnectivityKit';
 function getRemoteDeviceBatteryInfo(deviceId: BluetoothAddress): Promise<BatteryInfo>
 ```
 
-查询远端设备的电量信息。
+查询远端设备的电量信息。使用Promise异步回调。
 
-使用此接口前建议使用[isBasSupported](arkts-connectivity-bas-isbassupported-f-sys.md)查询本机是否支持获取远端设备的电量。只有支持蓝牙标准协议定义的电量服务（UUID：0000180F-0000-1000-8000-00805F9B34FB）的BLE远端设备才支持获取电量信息。对端蓝牙设备的电量信息变更通过onBatteryChange的回调结果获取。此接口支持使用对端设备的实际MAC地址和随机MAC地址获取电量信息。
+<br>- 使用此接口前建议使用[isBasSupported](arkts-connectivity-bas-isbassupported-f-sys.md)查询本机是否支持获取远端设备的电量。<br>- 只有支持蓝牙标准协议定义的电量服务（UUID：0000180F-0000-1000-8000-00805F9B34FB）的BLE远端设备才支持获取电量信息。<br>- 对端蓝牙设备的电量信息变更通过[onBatteryChange](arkts-connectivity-bas-onbatterychange-f-sys.md)的回调结果获取。<br>- 此接口支持使用对端设备的实际MAC地址和随机MAC地址获取电量信息。
 
 **起始版本：** 26.0.0
 
@@ -32,7 +32,7 @@ function getRemoteDeviceBatteryInfo(deviceId: BluetoothAddress): Promise<Battery
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | [BluetoothAddress](arkts-connectivity-common-bluetoothaddress-i.md) | 是 | 表示远端设备的地址信息。BluetoothAddress中的address、addressType、rawAddressType均为必选参数。 |
+| deviceId | [BluetoothAddress](arkts-connectivity-common-bluetoothaddress-i.md) | 是 | 表示远端设备的地址信息。<br>- 此参数必须携带BluetoothAddress的可选字段rawAddressType。 |
 
 **返回值：**
 

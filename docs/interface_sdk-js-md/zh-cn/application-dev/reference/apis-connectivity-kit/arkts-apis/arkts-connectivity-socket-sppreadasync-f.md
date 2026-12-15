@@ -14,7 +14,9 @@ function sppReadAsync(clientSocket: number): Promise<ArrayBuffer>
 
 客户端和服务端均可使用，读取对端发送数据的异步接口。使用Promise异步回调。当连接断开时，该接口会抛出错误码并返回。
 
-<br>若客户端使用，需在调用[socket.sppConnect](arkts-connectivity-socket-sppconnect-f.md)后，且连接成功后使用。<br>若服务端使用，需在调用[socket.sppAccept](arkts-connectivity-socket-sppaccept-f.md)后，且连接成功后使用。<br>不可以和API version 10开始支持的[socket.on('sppRead')](arkts-connectivity-socket-on-f.md#onsppread)接口混用，同一路socket只能使用[socket.on('sppRead')](arkts-connectivity-socket-on-f.md#onsppread)接口或者socket.sppReadAsync接口。<br>通过Promise异步返回读取的数据，建议在连接成功后循环调用去获取接收到的数据，若不及时调用会丢失接收的数据。<br>该接口为异步接口，需要等异步回调结果返回后才能进行下一次调用。<!--RP4--><!--RP4End-->
+<br>- 若客户端使用，需在调用[socket.sppConnect](arkts-connectivity-socket-sppconnect-f.md)后，且连接成功后使用。<br>- 若服务端使用，需在调用[socket.sppAccept](arkts-connectivity-socket-sppaccept-f.md)后，且连接成功后使用。<br>- 不可以和API version 10开始支持的[socket.on('sppRead')](arkts-connectivity-socket-on-f.md#onsppread)接口混用，同一路socket只能使用[socket.on('sppRead')](arkts-connectivity-socket-on-f.md#onsppread)接口或者socket.sppReadAsync接口。<br>- 通过Promise异步返回读取的数据，建议在连接成功后循环调用去获取接收到的数据，若不及时调用会丢失接收的数据。<br>- 该接口为异步接口，需要等异步回调结果返回后才能进行下一次调用。
+
+<!--RP4--><!--RP4End-->
 
 **起始版本：** 18
 
@@ -26,7 +28,7 @@ function sppReadAsync(clientSocket: number): Promise<ArrayBuffer>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| clientSocket | number | 是 | 客户端套接字的ID。该值是调用[sppAccept](arkts-connectivity-socket-sppaccept-f.md)或[sppConnect](arkts-connectivity-socket-sppconnect-f.md)接口，通过其异步callback获取到的。 |
+| clientSocket | number | 是 | 客户端套接字的ID。<br>该值是调用[sppAccept](arkts-connectivity-socket-sppaccept-f.md)或[sppConnect](arkts-connectivity-socket-sppconnect-f.md)接口，通过其异步callback获取到的。 |
 
 **返回值：**
 

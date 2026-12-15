@@ -12,7 +12,7 @@ import { wearDetection } from '@kit.ConnectivityKit';
 function disableWearDetection(deviceId: string, callback: AsyncCallback<void>): void
 ```
 
-禁用佩戴检测。使用Callback异步回调。
+禁用佩戴检测。使用callback异步回调。
 
 **起始版本：** 11
 
@@ -28,7 +28,7 @@ function disableWearDetection(deviceId: string, callback: AsyncCallback<void>): 
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | 是 | 回调函数。当禁用佩戴检测成功，err为undefined，否则为错误对象。 |
 
 **错误码：**
@@ -83,7 +83,7 @@ function disableWearDetection(deviceId: string): Promise<void>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 

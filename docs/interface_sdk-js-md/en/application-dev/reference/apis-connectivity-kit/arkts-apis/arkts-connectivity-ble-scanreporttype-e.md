@@ -4,7 +4,7 @@
 enum ScanReportType
 ```
 
-Scan report type used during scan.
+Enumerates scan report types.
 
 **Since:** 15
 
@@ -18,7 +18,7 @@ Scan report type used during scan.
 ON_BATCH = 3
 ```
 
-The type of advertisement packet reported in batch mode.
+Triggers reporting when BLE advertising packets that meet the filter criteria are found. The reporting interval is the value of **interval** in [ScanOptions](arkts-connectivity-ble-scanoptions-i.md). It applies only to the batch reporting mode ([BATCH](arkts-connectivity-ble-scanreportmode-e.md)).
 
 **Since:** 19
 
@@ -36,7 +36,7 @@ The type of advertisement packet reported in batch mode.
 ON_FOUND = 1
 ```
 
-The found of advertisement packet.
+Triggers reporting when BLE advertising packets that meet the filter criteria are found. It applies to both the conventional and geofence reporting modes.
 
 **Since:** 15
 
@@ -54,7 +54,7 @@ The found of advertisement packet.
 ON_LOST = 2
 ```
 
-The lost of advertisement packet.
+Triggers reporting when no BLE advertising packets that meet the filter criteria are found. It applies only to the geofence reporting mode.
 
 **Since:** 15
 

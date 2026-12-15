@@ -6,7 +6,7 @@ interface GattClientDevice
 
 GATT客户端类，提供了和服务端进行连接和数据传输等操作方法。
 
-使用该类的方法前，需通过[createGattClientDevice](arkts-connectivity-ble-creategattclientdevice-f.md)方法构造该类的实例。通过创建不同的该类实例，可以管理多路GATT连接。
+<br>- 使用该类的方法前，需通过[createGattClientDevice](arkts-connectivity-ble-creategattclientdevice-f.md)方法构造该类的实例。<br>- 通过创建不同的该类实例，可以管理多路GATT连接。
 
 **起始版本：** 10
 
@@ -70,7 +70,7 @@ connect(): void
 
 client端主动发起和server蓝牙设备的GATT协议连接。
 
-远端设备地址已通过[createGattClientDevice](arkts-connectivity-ble-creategattclientdevice-f.md)方法中的deviceId参数指定。client可通过订阅[on('BLEConnectionStateChange')](#onbleconnectionstatechange)事件来感知连接是否成功。
+<br>- 远端设备地址已通过[createGattClientDevice](arkts-connectivity-ble-creategattclientdevice-f.md)方法中的deviceId参数指定。<br>- client可通过订阅[on('BLEConnectionStateChange')](#onbleconnectionstatechange)事件来感知连接是否成功。<br>- 调用该接口进行直接连接时，若连接未成功建立，最多等待30秒后会返回超时失败。直接连接的场景包括：<br>- 通过[createGattClientDevice](arkts-connectivity-ble-creategattclientdevice-f.md)方法创建实例后，调用此接口。<br>- 从API版本26.0.0开始，通过[createGattClientDevice](arkts-connectivity-ble-creategattclientdevice-f.md)方法创建实例时，将[GattSetting](arkts-connectivity-ble-gattsetting-i.md)参数中的autoConnect设为false，再调用此接口。
 
 **起始版本：** 10
 
@@ -114,7 +114,7 @@ disconnect(): void
 
 client断开与远端蓝牙低功耗设备的连接。
 
-client可通过订阅[on('BLEConnectionStateChange')](#onbleconnectionstatechange)事件来感知断连是否成功。
+<br>- client可通过订阅[on('BLEConnectionStateChange')](#onbleconnectionstatechange)事件来感知断连是否成功。
 
 **起始版本：** 10
 
@@ -202,9 +202,9 @@ try {
 getDeviceName(callback: AsyncCallback<string>): void
 ```
 
-client获取server端设备名称。使用Callback异步回调。
+client获取server端设备名称。使用callback异步回调。
 
-需先调用[connect](arkts-connectivity-ble-gattserver-i.md#connect)方法，等GATT profile连接成功后才能使用。
+需先调用[connect](#connect)方法，等GATT profile连接成功后才能使用。
 
 **起始版本：** 10
 
@@ -222,7 +222,7 @@ client获取server端设备名称。使用Callback异步回调。
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;string&gt; | 是 | 回调函数。当读取成功，err为undefined，data为server端设备名称。 |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;string&gt; | 是 | 回调函数。当读取成功，err为undefined，data为获取到的server端设备名称；否则为错误对象。 |
 
 **错误码：**
 
@@ -265,7 +265,7 @@ getDeviceName(): Promise<string>
 
 client获取server端设备名称。使用Promise异步回调。
 
-需先调用[connect](arkts-connectivity-ble-gattserver-i.md#connect)方法，等GATT profile连接成功后才能使用。
+需先调用[connect](#connect)方法，等GATT profile连接成功后才能使用。
 
 **起始版本：** 10
 
@@ -283,7 +283,7 @@ client获取server端设备名称。使用Promise异步回调。
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;string&gt; | Promise对象，携带server端设备名称。 |
+| Promise&lt;string&gt; | Promise对象，返回server端设备名称。 |
 
 **错误码：**
 
@@ -324,9 +324,9 @@ try {
 getRssiValue(callback: AsyncCallback<number>): void
 ```
 
-client端获取GATT连接链路信号强度 (Received Signal Strength Indication, RSSI)。使用Callback异步回调。
+client端获取GATT连接链路信号强度 (Received Signal Strength Indication, RSSI)。使用callback异步回调。
 
-需先调用[connect](arkts-connectivity-ble-gattserver-i.md#connect)方法，等GATT profile连接成功后才能使用。
+<br>- 需先调用[connect](#connect)方法，等GATT profile连接成功后才能使用。
 
 **起始版本：** 10
 
@@ -381,7 +381,7 @@ getRssiValue(): Promise<number>
 
 client端获取GATT连接链路信号强度 (Received Signal Strength Indication, RSSI)。使用Promise异步回调。
 
-需先调用[connect](arkts-connectivity-ble-gattserver-i.md#connect)方法，等GATT profile连接成功后才能使用。
+<br>- 需先调用[connect](#connect)方法，等GATT profile连接成功后才能使用。
 
 **起始版本：** 10
 
@@ -432,21 +432,15 @@ try {
 getServices(callback: AsyncCallback<Array<GattService>>): void
 ```
 
-client获取server端支持的所有服务能力，即服务发现流程。使用Callback异步回调。
+client获取server端支持的所有服务能力，即服务发现流程。使用callback异步回调。
 
-需先调用[connect](arkts-connectivity-ble-gattserver-i.md#connect)方法，等GATT profile连接成功后才能使用。应用调用该方法后，才能调用其他读写特征值、描述符等其他方法，且需确保server支持的服务能力中包含需要操作的特征值或描述符。包含接口如下所示：
-
-[readCharacteristicValue](#readcharacteristicvalue-1)
-
-[readDescriptorValue](#readdescriptorvalue-1)
-
-[writeCharacteristicValue](#writecharacteristicvalue-1)
-
-[writeDescriptorValue](#writedescriptorvalue-1)
-
-[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)
-
-[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)
+<br>- 需先调用[connect](#connect)方法，等GATT profile连接成功后才能使用。<br>- 应用调用该方法后，才能调用其他读写特征值、描述符等其他方法，且需确保server支持的服务能力中包含需要操作的特征值或描述符。包含接口如下所示：  
+- [readCharacteristicValue](#readcharacteristicvalue-1)  
+- [readDescriptorValue](#readdescriptorvalue-1)  
+- [writeCharacteristicValue](#writecharacteristicvalue-1)  
+- [writeDescriptorValue](#writedescriptorvalue-1)  
+- [setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)  
+- [setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)
 
 **起始版本：** 10
 
@@ -464,7 +458,7 @@ client获取server端支持的所有服务能力，即服务发现流程。使�
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;Array&lt;[GattService](arkts-connectivity-ble-gattservice-i.md)&gt;&gt; | 是 | 回调函数。当读取成功，err为undefined，data为server端的服务列表。 |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;Array&lt;[GattService](arkts-connectivity-ble-gattservice-i.md)&gt;&gt; | 是 | 回调函数。当读取成功，err为undefined，data为获取到的server端的服务列表；否则为错误对象。 |
 
 **错误码：**
 
@@ -516,7 +510,7 @@ getServices(): Promise<Array<GattService>>
 
 client端获取server端支持的所有服务能力，即服务发现流程。使用Promise异步回调。
 
-需先调用[connect](arkts-connectivity-ble-gattserver-i.md#connect)方法，等GATT profile连接成功后才能使用。
+需先调用[connect](#connect)方法，等GATT profile连接成功后才能使用。
 
 **起始版本：** 10
 
@@ -593,7 +587,7 @@ client端取消订阅server端特征值变化事件。
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | 'BLECharacteristicChange' | 是 | 事件回调类型，支持的事件为'BLECharacteristicChange'，表示server端特征值变化事件。 |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md)&gt; | 否 | 指定取消订阅的回调函数通知。若传参，则需与[on('BLECharacteristicChange')](#onblecharacteristicchange)中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md)&gt; | 否 | 指定取消订阅的回调函数通知。<br>若传参，则需与[on('BLECharacteristicChange')](#onblecharacteristicchange)中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
 
 **错误码：**
 
@@ -639,7 +633,7 @@ client端取消订阅GATT profile协议的连接状态变化事件。
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | 'BLEConnectionStateChange' | 是 | 事件回调类型，支持的事件为'BLEConnectionStateChange'，表示连接状态变化事件。 |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BLEConnectionChangeState](arkts-connectivity-ble-bleconnectionchangestate-i.md)&gt; | 否 | 指定取消订阅的回调函数通知。若传参，则需与[on('BLEConnectionStateChange')](#onbleconnectionstatechange)中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BLEConnectionChangeState](arkts-connectivity-ble-bleconnectionchangestate-i.md)&gt; | 否 | 指定取消订阅的回调函数通知。<br>若传参，则需与[on('BLEConnectionStateChange')](#onbleconnectionstatechange)中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
 
 **错误码：**
 
@@ -666,7 +660,7 @@ try {
 off(type: 'BLEMtuChange', callback?: Callback<number>): void
 ```
 
-client端取消订阅MTU（最大传输单元）大小变更事件。
+client端取消订阅MTU大小变更事件。
 
 **起始版本：** 10
 
@@ -714,7 +708,7 @@ off(type: 'serviceChange', callback?: Callback<void>): void
 
 client端设备取消订阅server端设备服务变化的通知事件。
 
-取消订阅后，server端设备服务变化，client端将不再收到事件通知。
+<br>- 取消订阅后，server端设备服务变化，client端将不再收到事件通知。
 
 **起始版本：** 22
 
@@ -730,7 +724,7 @@ client端设备取消订阅server端设备服务变化的通知事件。
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'serviceChange' | 是 | 事件回调类型，支持的事件为'serviceChange'，表示服务变化通知事件。当server端添加或删除服务时，会触发该事件通知client端。 |
+| type | 'serviceChange' | 是 | 事件回调类型，支持的事件为'serviceChange'，表示服务变化通知事件。<br>当server端添加或删除服务时，会触发该事件通知client端。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;void&gt; | 否 | 指定取消订阅服务变化的回调函数通知。若传参，则需与[on('serviceChange')](#onservicechange)中传入的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
 
 **错误码：**
@@ -763,7 +757,7 @@ try {
 offBlePhyUpdate(callback?: Callback<PhyValue>): void
 ```
 
-取消订阅物理通道类型变更事件。使用Callback异步回调。
+取消订阅物理通道类型变更事件。
 
 **起始版本：** 23
 
@@ -779,7 +773,7 @@ offBlePhyUpdate(callback?: Callback<PhyValue>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[PhyValue](arkts-connectivity-ble-phyvalue-i.md)&gt; | 否 | 指定取消订阅的回调函数。若传参，则需与[onBlePhyUpdate](arkts-connectivity-ble-gattserver-i.md#onblephyupdate)中的回调函数一致。若无传参，则取消订阅所有物理通道类型变更的回调函数通知。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[PhyValue](arkts-connectivity-ble-phyvalue-i.md)&gt; | 否 | 指定取消订阅的回调函数。若传参，则需与[onBlePhyUpdate](arkts-connectivity-ble-gattserver-i.md#onblephyupdate)中的回调函数一致，<br>若无传参，则取消订阅所有物理通道类型变更的回调函数通知。 |
 
 **错误码：**
 
@@ -839,9 +833,9 @@ offCongestionChange(callback?: Callback<CongestionChangeState>): void
 on(type: 'BLECharacteristicChange', callback: Callback<BLECharacteristic>): void
 ```
 
-client端订阅server端特征值变化事件。使用Callback异步回调。
+client端订阅server端特征值变化事件。使用callback异步回调。
 
-需调用[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)或者[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)，且启用通知或者指示能力后，才能接收到server端的特征值内容变更通知或者指示。
+<br>- 需调用[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)或者[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)，且启用通知或者指示能力后，才能接收到server端的特征值内容变更通知或者指示。
 
 **起始版本：** 10
 
@@ -859,7 +853,7 @@ client端订阅server端特征值变化事件。使用Callback异步回调。
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'BLECharacteristicChange' | 是 | 事件回调类型，支持的事件为'BLECharacteristicChange'，表示server端特征值变化事件。当client端收到server端特征值内容变更的通知或者指示时，触发该事件。 |
+| type | 'BLECharacteristicChange' | 是 | 事件回调类型，支持的事件为'BLECharacteristicChange'，表示server端特征值变化事件。<br>当client端收到server端特征值内容变更的通知或者指示时，触发该事件。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md)&gt; | 是 | 指定订阅的回调函数，会携带server端变化后的特征值内容。 |
 
 **错误码：**
@@ -892,7 +886,7 @@ try {
 on(type: 'BLEConnectionStateChange', callback: Callback<BLEConnectionChangeState>): void
 ```
 
-client端订阅GATT profile协议的连接状态变化事件。使用Callback异步回调。
+client端订阅GATT profile协议的连接状态变化事件。使用callback异步回调。
 
 **起始版本：** 10
 
@@ -910,7 +904,7 @@ client端订阅GATT profile协议的连接状态变化事件。使用Callback异
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'BLEConnectionStateChange' | 是 | 事件回调类型，支持的事件为'BLEConnectionStateChange'，表示连接状态变化事件。client和server端之间的连接状态发生变化时，触发该事件。当client端调用[connect](arkts-connectivity-ble-gattserver-i.md#connect)或[disconnect](arkts-connectivity-ble-gattserver-i.md#disconnect)时，可能引起连接状态发生变化。 |
+| type | 'BLEConnectionStateChange' | 是 | 事件回调类型，支持的事件为'BLEConnectionStateChange'，表示连接状态变化事件。<br>client和server端之间的连接状态发生变化时，触发该事件。<br>当client端调用[connect](#connect)或[disconnect](#disconnect)时，可能引起连接状态发生变化。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BLEConnectionChangeState](arkts-connectivity-ble-bleconnectionchangestate-i.md)&gt; | 是 | 指定订阅的回调函数，会携带连接状态信息。 |
 
 **错误码：**
@@ -942,7 +936,7 @@ try {
 on(type: 'BLEMtuChange', callback: Callback<number>): void
 ```
 
-client端订阅MTU（最大传输单元）大小变更事件。使用Callback异步回调。
+client端订阅MTU大小变更事件。使用callback异步回调。
 
 **起始版本：** 10
 
@@ -960,7 +954,7 @@ client端订阅MTU（最大传输单元）大小变更事件。使用Callback异
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'BLEMtuChange' | 是 | 事件回调类型，支持的事件为'BLEMtuChange'，表示MTU大小变更事件。当调用[setBLEMtuSize](#setblemtusize)方法，client端发起MTU大小协商后，会触发该事件。 |
+| type | 'BLEMtuChange' | 是 | 事件回调类型，支持的事件为'BLEMtuChange'，表示MTU大小变更事件。<br>当调用[setBLEMtuSize](#setblemtusize)方法，client端发起MTU大小协商后，会触发该事件。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;number&gt; | 是 | 指定订阅的回调函数，会携带协商后的MTU大小。单位：Byte。 |
 
 **错误码：**
@@ -990,9 +984,9 @@ try {
 on(type: 'serviceChange', callback: Callback<void>): void
 ```
 
-client端设备订阅server端设备服务变化的通知事件，使用Callback异步回调。
+client端设备订阅server端设备服务变化的通知事件，使用callback异步回调。
 
-如client端已订阅该事件，当server端添加或删除服务时，client端均会收到服务变化通知。client端收到服务变化通知时，建议重新调用[getServices](#getservices-1)获取server端设备支持的最新服务能力。
+<br>- 如client端已订阅该事件，当server端添加或删除服务时，client端均会收到服务变化通知。<br>- client端收到服务变化通知时，建议重新调用[getServices](#getservices-1)获取server端设备支持的最新服务能力。
 
 **起始版本：** 22
 
@@ -1008,7 +1002,7 @@ client端设备订阅server端设备服务变化的通知事件，使用Callback
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'serviceChange' | 是 | 事件回调类型，支持的事件为'serviceChange'，表示服务变化通知事件。当server端添加或删除服务时，会触发该事件通知client端。 |
+| type | 'serviceChange' | 是 | 事件回调类型，支持的事件为'serviceChange'，表示服务变化通知事件。<br>当server端添加或删除服务时，会触发该事件通知client端。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;void&gt; | 是 | 通知client端设备，server端服务已发生变更。 |
 
 **错误码：**
@@ -1041,7 +1035,7 @@ try {
 onBlePhyUpdate(callback: Callback<PhyValue>): void
 ```
 
-订阅物理通道类型变更事件。使用Callback异步回调。
+订阅物理通道类型变更事件。使用callback异步回调。
 
 **起始版本：** 23
 
@@ -1057,7 +1051,7 @@ onBlePhyUpdate(callback: Callback<PhyValue>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[PhyValue](arkts-connectivity-ble-phyvalue-i.md)&gt; | 是 | 指定订阅的回调函数，会携带变更后最新的物理通道类型。当本端client调用[setPhy](arkts-connectivity-ble-gattserver-i.md#setphy)或对端变更当前物理通道类型后，如订阅此事件，均会收到携带最新物理通道类型的回调函数。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[PhyValue](arkts-connectivity-ble-phyvalue-i.md)&gt; | 是 | 指定订阅的回调函数，会携带变更后最新的物理通道类型。<br>当本端client调用[setPhy](arkts-connectivity-ble-gattserver-i.md#setphy)或对端变更当前物理通道类型后，如订阅此事件，均会收到携带最新物理通道类型的回调函数。 |
 
 **错误码：**
 
@@ -1086,7 +1080,7 @@ try {
 onCongestionChange(callback: Callback<CongestionChangeState>): void
 ```
 
-订阅GATT流控拥塞状态改变事件。
+订阅GATT流控拥塞状态改变事件。使用callback异步回调。
 
 当该设备的GATT连接进入或退出拥塞状态时，会调用该回调。
 
@@ -1119,9 +1113,9 @@ onCongestionChange(callback: Callback<CongestionChangeState>): void
 readCharacteristicValue(characteristic: BLECharacteristic, callback: AsyncCallback<BLECharacteristic>): void
 ```
 
-client端从指定的server端特征值读取数据。使用Callback异步回调。
+client端从指定的server端特征值读取数据。使用callback异步回调。
 
-需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且包含指定的入参特征值UUID；否则会读取失败。异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。读取特征值过程中，需确保[BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md)入参特征值的serviceUuid、characteristicUuid准确。characteristicValue表示的数据内容长度可由用户任意指定，不会影响实际读取到的特征值数据内容。
+<br>- 需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且包含指定的入参特征值UUID；否则会读取失败。<br>- 异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。<br>- 读取特征值过程中，需确保[BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md)入参特征值的serviceUuid、characteristicUuid准确。characteristicValue表示的数据内容长度可由用户任意指定，不会影响实际读取到的特征值数据内容。
 
 **起始版本：** 10
 
@@ -1204,7 +1198,7 @@ readCharacteristicValue(characteristic: BLECharacteristic): Promise<BLECharacter
 
 client端从指定的server端特征值读取数据。使用Promise异步回调。
 
-需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且包含指定的入参特征值UUID；否则会读取失败。异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。读取特征值过程中，需确保[BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md)入参特征值的serviceUuid、characteristicUuid准确。characteristicValue表示的数据内容长度可由用户任意指定，不会影响实际读取到的特征值数据内容。
+<br>- 需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且包含指定的入参特征值UUID；否则会读取失败。<br>- 异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。<br>- 读取特征值过程中，需确保[BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md)入参特征值的serviceUuid、characteristicUuid准确。characteristicValue表示的数据内容长度可由用户任意指定，不会影响实际读取到的特征值数据内容。
 
 **起始版本：** 10
 
@@ -1279,9 +1273,9 @@ try {
 readDescriptorValue(descriptor: BLEDescriptor, callback: AsyncCallback<BLEDescriptor>): void
 ```
 
-client端从指定的server端描述符读取数据。使用Callback异步回调。
+client端从指定的server端描述符读取数据。使用callback异步回调。
 
-需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且包含指定的入参描述符UUID；否则会读取失败。异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。读取描述符过程中，需确保[BLEDescriptor](arkts-connectivity-ble-bledescriptor-i.md)入参描述符的serviceUuid、characteristicUuid、descriptorUuid准确。descriptorValue表示的数据内容长度可由用户任意指定，不会影响实际读取到的描述符数据内容。
+<br>- 需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且包含指定的入参描述符UUID；否则会读取失败。<br>- 异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。<br>- 读取描述符过程中，需确保[BLEDescriptor](arkts-connectivity-ble-bledescriptor-i.md)入参描述符的serviceUuid、characteristicUuid、descriptorUuid准确。descriptorValue表示的数据内容长度可由用户任意指定，不会影响实际读取到的描述符数据内容。
 
 **起始版本：** 10
 
@@ -1355,7 +1349,7 @@ readDescriptorValue(descriptor: BLEDescriptor): Promise<BLEDescriptor>
 
 client端从指定的server端描述符读取数据。使用Promise异步回调。
 
-需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且包含指定的入参描述符UUID；否则会读取失败。异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。读取描述符过程中，需确保[BLEDescriptor](arkts-connectivity-ble-bledescriptor-i.md)入参描述符的serviceUuid、characteristicUuid、descriptorUuid准确。descriptorValue表示的数据内容长度可由用户任意指定，不会影响实际读取到的描述符数据内容。
+<br>- 需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且包含指定的入参描述符UUID；否则会读取失败。<br>- 异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。<br>- 读取描述符过程中，需确保[BLEDescriptor](arkts-connectivity-ble-bledescriptor-i.md)入参描述符的serviceUuid、characteristicUuid、descriptorUuid准确。descriptorValue表示的数据内容长度可由用户任意指定，不会影响实际读取到的描述符数据内容。
 
 **起始版本：** 10
 
@@ -1425,7 +1419,7 @@ readPhy(): Promise<PhyValue>
 
 获取client端连接链路的物理通道类型。使用Promise异步回调。
 
-需先调用[connect](arkts-connectivity-ble-gattserver-i.md#connect)方法发起连接，并等待连接成功后，再调用该方法。
+<br>- 需先调用[connect](#connect)方法发起连接，并等待连接成功后，再调用该方法。
 
 **起始版本：** 23
 
@@ -1472,9 +1466,9 @@ try {
 refreshServices(): Promise<void>
 ```
 
-刷新已连接的BLE外围设备的服务缓存。
+client端刷新已连接server端设备的服务信息。使用Promise异步回调。
 
-对端设备缓存的业务被清除，刷新后重新发现。承诺是当刷新请求被传递到服务时，重新发现将异步进行。调用getServices获取刷新后的服务列表。
+<br>- 调用本接口后会清空client端缓存的server端服务信息，并异步重新执行服务发现。刷新请求下发成功后，重新发现将异步进行。可通过[getServices](#getservices-1)方法获取刷新后的服务列表。<br>- 需先调用[connect](#connect)方法，待GATT profile连接成功后方可使用；建议已通过[getServices](#getservices-1)方法获取过服务信息后再调用本接口。<br>- 调用本接口会重新触发服务发现，属于耗时操作，建议在服务发现失败后尝试恢复等场景调用。比如：设备MTU异常导致服务发现失败场景；server端添加或删除服务时，client端未感知场景等。
 
 **起始版本：** 26.1.0
 
@@ -1490,7 +1484,7 @@ refreshServices(): Promise<void>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | 不返回任何值的Promise。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
@@ -1537,9 +1531,9 @@ try {
 setBLEMtu(mtu: number): Promise<number>
 ```
 
-client端同server端协商MTU（最大传输单元）大小。与[setBLEMtuSize](#setblemtusize)相比，本接口直接通过Promise返回实际协商成功的MTU结果，无需额外订阅on('BLEMtuChange')事件获取协商结果。
+client端同server端协商[MTU](../../../connectivity/bluetooth/terminology.md#mtu)大小。与[setBLEMtuSize](#setblemtusize)相比，本接口直接通过Promise返回实际协商成功的MTU结果，无需额外订阅on('BLEMtuChange')事件获取协商结果。使用Promise异步回调。
 
-需先调用[connect](arkts-connectivity-ble-gattserver-i.md#connect)方法，等GATT profile连接成功后才能使用。需保证入参符合取值范围，不在取值范围内会直接返回异常。如果未协商，MTU大小默认为23字节。
+<br>- 需先调用[connect](#connect)方法，等GATT profile连接成功后才能使用。<br>- 应用调用该接口后，本端设备会向对端设备发起MTU协商请求。<br>- 需保证入参符合取值范围，不在取值范围内会直接返回异常。<br>- 如果未协商，MTU大小默认为23字节。
 
 **起始版本：** 26.0.0
 
@@ -1594,9 +1588,9 @@ try {
 setBLEMtuSize(mtu: number): void
 ```
 
-client端同server端协商MTU（最大传输单元）大小。
+client端同server端协商[MTU](../../../connectivity/bluetooth/terminology.md#mtu)大小。
 
-需先调用[connect](arkts-connectivity-ble-gattserver-i.md#connect)方法，等GATT profile连接成功后才能使用。通过on('BLEMtuChange')，订阅MTU协商结果。如果未协商，MTU大小默认为23字节。
+<br>- 需先调用[connect](#connect)方法，等GATT profile连接成功后才能使用。<br>- 应用调用该接口后，本端设备会向对端设备发起MTU协商请求。<br>- 通过on('BLEMtuChange')，订阅MTU协商结果。<br>- 如果未协商，MTU大小默认为23字节。
 
 **起始版本：** 10
 
@@ -1647,9 +1641,9 @@ setCharacteristicChangeIndication(
     ): void
 ```
 
-client端启用或者禁用接收server端特征值内容变更指示的能力。使用Callback异步回调。
+client端启用或者禁用接收server端特征值内容变更指示的能力。使用callback异步回调。
 
-需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且需包含指定的入参特征值UUID。server端对应的特征值需包含标准协议定义的Client Characteristic Configuration描述符UUID（00002902-0000-1000-8000-00805f9b34fb），server端才能支持发送变更指示。若启用该能力，系统蓝牙服务会自动往server端写Client Characteristic Configuration描述符，启用server端的指示能力。若禁用该能力，系统蓝牙服务会自动往server端写Client Characteristic Configuration描述符，禁用server端的指示能力。通过[on('BLECharacteristicChange')](#onblecharacteristicchange)接收server端特征值内容变更指示。若client端收到server端特征值内容变更指示后，系统蓝牙服务会主动回复确认，应用无需关注。异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。
+<br>- 需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且需包含指定的入参特征值UUID。<br>- server端对应的特征值需包含标准协议定义的Client Characteristic Configuration描述符UUID（00002902-0000-1000-8000-00805f9b34fb），server端才能支持发送变更指示。<br>- 若启用该能力，系统蓝牙服务会自动往server端写Client Characteristic Configuration描述符，启用server端的指示能力。<br>- 若禁用该能力，系统蓝牙服务会自动往server端写Client Characteristic Configuration描述符，禁用server端的指示能力。<br>- 通过[on('BLECharacteristicChange')](#onblecharacteristicchange)接收server端特征值内容变更指示。<br>- 若client端收到server端特征值内容变更指示后，系统蓝牙服务会主动回复确认，应用无需关注。<br>- 异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。
 
 **起始版本：** 10
 
@@ -1668,7 +1662,7 @@ client端启用或者禁用接收server端特征值内容变更指示的能力�
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | characteristic | [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) | 是 | 需要管理的server端特征值。 |
-| enable | boolean | 是 | 是否启用接收server端特征值指示的能力。true表示启用，false表示禁用。 |
+| enable | boolean | 是 | 是否启用接收server端特征值指示的能力。<br>true表示启用，false表示禁用。 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | 是 | 回调函数。当调用成功，err为undefined，否则为错误对象。 |
 
 **错误码：**
@@ -1721,7 +1715,7 @@ setCharacteristicChangeIndication(characteristic: BLECharacteristic, enable: boo
 
 client端启用或者禁用接收server端特征值内容变更指示的能力。使用Promise异步回调。
 
-需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且需包含指定的入参特征值UUID。server端对应的特征值需包含标准协议定义的Client Characteristic Configuration描述符UUID（00002902-0000-1000-8000-00805f9b34fb），server端才能支持发送变更指示。若启用该能力，系统蓝牙服务会自动往server端写Client Characteristic Configuration描述符，启用server端的指示能力。若禁用该能力，系统蓝牙服务会自动往server端写Client Characteristic Configuration描述符，禁用server端的指示能力。通过[on('BLECharacteristicChange')](#onblecharacteristicchange)接收server端特征值内容变更指示。若client端收到server端特征值内容变更指示后，系统蓝牙服务会主动回复确认，应用无需关注。异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。
+<br>- 需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且需包含指定的入参特征值UUID。<br>- server端对应的特征值需包含标准协议定义的Client Characteristic Configuration描述符UUID（00002902-0000-1000-8000-00805f9b34fb），server端才能支持发送变更指示。<br>- 若启用该能力，系统蓝牙服务会自动往server端写Client Characteristic Configuration描述符，启用server端的指示能力。<br>- 若禁用该能力，系统蓝牙服务会自动往server端写Client Characteristic Configuration描述符，禁用server端的指示能力。<br>- 通过[on('BLECharacteristicChange')](#onblecharacteristicchange)接收server端特征值内容变更指示。<br>- 若client端收到server端特征值内容变更指示后，系统蓝牙服务会主动回复确认，应用无需关注。<br>- 异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。
 
 **起始版本：** 10
 
@@ -1740,13 +1734,13 @@ client端启用或者禁用接收server端特征值内容变更指示的能力�
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | characteristic | [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) | 是 | 需要管理的server端特征值。 |
-| enable | boolean | 是 | 是否启用接收server端特征值指示的能力。true表示启用，false表示禁用。 |
+| enable | boolean | 是 | 是否启用接收server端特征值指示的能力。<br>true表示启用，false表示禁用。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | Promise对象。无返回结果的Promise对象。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
@@ -1794,9 +1788,9 @@ setCharacteristicChangeNotification(
     ): void
 ```
 
-client端启用或者禁用接收server端特征值内容变更通知的能力。使用Callback异步回调。
+client端启用或者禁用接收server端特征值内容变更通知的能力。使用callback异步回调。
 
-需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且需包含指定的入参特征值UUID。server端对应的特征值需包含标准协议定义的Client Characteristic Configuration描述符UUID（00002902-0000-1000-8000-00805f9b34fb），server端才能支持发送变更通知。若启用该能力，系统蓝牙服务会自动往server端写Client Characteristic Configuration描述符，启用server端的通知能力。若禁用该能力，系统蓝牙服务会自动往server端写Client Characteristic Configuration描述符，禁用server端的通知能力。通过[on('BLECharacteristicChange')](#onblecharacteristicchange)接收server端特征值内容变更通知。若client端收到server端特征值内容变更通知后，无需回复确认。异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。
+<br>- 需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且需包含指定的入参特征值UUID。<br>- server端对应的特征值需包含标准协议定义的Client Characteristic Configuration描述符UUID（00002902-0000-1000-8000-00805f9b34fb），server端才能支持发送变更通知。<br>- 若启用该能力，系统蓝牙服务会自动往server端写Client Characteristic Configuration描述符，启用server端的通知能力。<br>- 若禁用该能力，系统蓝牙服务会自动往server端写Client Characteristic Configuration描述符，禁用server端的通知能力。<br>- 通过[on('BLECharacteristicChange')](#onblecharacteristicchange)接收server端特征值内容变更通知。<br>- 若client端收到server端特征值内容变更通知后，无需回复确认。<br>- 异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。
 
 **起始版本：** 10
 
@@ -1815,7 +1809,7 @@ client端启用或者禁用接收server端特征值内容变更通知的能力�
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | characteristic | [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) | 是 | 需要管理的server端特征值。 |
-| enable | boolean | 是 | 是否启用接收server端特征值通知的能力。true表示启用，false表示禁用。 |
+| enable | boolean | 是 | 是否启用接收server端特征值通知的能力。<br>true表示启用，false表示禁用。 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | 是 | 回调函数。当调用成功，err为undefined，否则为错误对象。 |
 
 **错误码：**
@@ -1868,7 +1862,7 @@ setCharacteristicChangeNotification(characteristic: BLECharacteristic, enable: b
 
 client端启用或者禁用接收server端特征值内容变更通知的能力。使用Promise异步回调。
 
-需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且需包含指定的入参特征值UUID。server端对应的特征值需包含标准协议定义的Client Characteristic Configuration描述符UUID（00002902-0000-1000-8000-00805f9b34fb），server端才能支持发送变更通知。若启用该能力，系统蓝牙服务会自动往server端写Client Characteristic Configuration描述符，启用server端的通知能力。若禁用该能力，系统蓝牙服务会自动往server端写Client Characteristic Configuration描述符，禁用server端的通知能力。通过[on('BLECharacteristicChange')](#onblecharacteristicchange)接收server端特征值内容变更通知。若client端收到server端特征值内容变更通知后，无需回复确认。异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。
+<br>- 需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且需包含指定的入参特征值UUID。<br>- server端对应的特征值需包含标准协议定义的Client Characteristic Configuration描述符UUID（00002902-0000-1000-8000-00805f9b34fb），server端才能支持发送变更通知。<br>- 若启用该能力，系统蓝牙服务会自动往server端写Client Characteristic Configuration描述符，启用server端的通知能力。<br>- 若禁用该能力，系统蓝牙服务会自动往server端写Client Characteristic Configuration描述符，禁用server端的通知能力。<br>- 通过[on('BLECharacteristicChange')](#onblecharacteristicchange)接收server端特征值内容变更通知。<br>- 若client端收到server端特征值内容变更通知后，无需回复确认。<br>- 异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。
 
 **起始版本：** 10
 
@@ -1887,13 +1881,13 @@ client端启用或者禁用接收server端特征值内容变更通知的能力�
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | characteristic | [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) | 是 | 需要管理的server端特征值。 |
-| enable | boolean | 是 | 是否启用接收server端特征值通知的能力。true表示启用，false表示禁用。 |
+| enable | boolean | 是 | 是否启用接收server端特征值通知的能力。<br>true表示启用，false表示禁用。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | Promise对象。无返回结果的Promise对象。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
@@ -1939,7 +1933,7 @@ setPhy(phyValue: PhyValue): Promise<void>
 
 client端设置连接链路的物理通道类型。使用Promise异步回调。
 
-需先调用[connect](arkts-connectivity-ble-gattserver-i.md#connect)方法发起连接，并等待连接成功后，再调用该方法。本端client调用setPhy设置物理通道类型后，底层会根据对端设备能力，协商出本端和对端设备均支持的物理通道类型作为最终结果。例如本端支持并设置[BLE_PHY_2M](arkts-connectivity-ble-blephy-e.md)，但对端设备仅支持[BLE_PHY_1M](arkts-connectivity-ble-blephy-e.md)，则最终设置的结果仍为[BLE_PHY_1M](arkts-connectivity-ble-blephy-e.md)。协商后的最终物理通道类型可通过订阅[onBlePhyUpdate](arkts-connectivity-ble-gattserver-i.md#onblephyupdate)事件获取。
+<br>- 需先调用[connect](#connect)方法发起连接，并等待连接成功后，再调用该方法。<br>- 本端client调用setPhy设置物理通道类型后，底层会根据对端设备能力，协商出本端和对端设备均支持的物理通道类型作为最终结果。例如本端支持并设置[BLE_PHY_2M](arkts-connectivity-ble-blephy-e.md)，但对端设备仅支持[BLE_PHY_1M](arkts-connectivity-ble-blephy-e.md)，则最终设置的结果仍为[BLE_PHY_1M](arkts-connectivity-ble-blephy-e.md)。<br>- 协商后的最终物理通道类型可通过订阅[onBlePhyUpdate](arkts-connectivity-ble-gattserver-i.md#onblephyupdate)事件获取。
 
 **起始版本：** 23
 
@@ -1996,7 +1990,7 @@ updateConnectionParam(param: ConnectionParam): Promise<void>
 
 向对端设备发起连接参数更新请求，调用成功后可以切换与对端数据传输速度。使用Promise异步回调。
 
-需先调用[connect](arkts-connectivity-ble-gattserver-i.md#connect)方法，等GATT profile连接成功后才能使用。不调用该接口时，默认连接参数类型为[ble.ConnectionParam.BALANCED](arkts-connectivity-ble-connectionparam-e.md)。
+<br>- 需先调用[connect](#connect)方法，等GATT profile连接成功后才能使用。<br>- 不调用该接口时，默认连接参数类型为[ble.ConnectionParam.BALANCED](arkts-connectivity-ble-connectionparam-e.md)。
 
 **起始版本：** 22
 
@@ -2018,7 +2012,7 @@ updateConnectionParam(param: ConnectionParam): Promise<void>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | Promise对象。无返回结果。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
@@ -2053,9 +2047,9 @@ writeCharacteristicValue(
     ): void
 ```
 
-client端向指定的server端特征值写入数据。使用Callback异步回调。
+client端向指定的server端特征值写入数据。使用callback异步回调。
 
-需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且包含指定的入参特征值UUID；否则会写入失败。异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。应用单次可写入的特征值数据长度限制为（MTU-3）字节。调用方可根据实际需要通过[setBLEMtuSize](#setblemtusize)接口指定MTU大小，进而修改单次可写入的特征值数据长度。
+<br>- 需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且包含指定的入参特征值UUID；否则会写入失败。<br>- 异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。<br>- 应用单次可写入的特征值数据长度限制为（MTU-3）字节。调用方可根据实际需要通过[setBLEMtuSize](#setblemtusize)接口指定MTU大小，进而修改单次可写入的特征值数据长度。
 
 **起始版本：** 10
 
@@ -2073,7 +2067,7 @@ client端向指定的server端特征值写入数据。使用Callback异步回调
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| characteristic | [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) | 是 | Indicates the characteristic to write. |
+| characteristic | [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) | 是 | 需要写入的特征值，包含写入的数据内容。 |
 | writeType | [GattWriteType](arkts-connectivity-ble-gattwritetype-e.md) | 是 | 写入特征值的方式。 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | 是 | 回调函数。当写入成功，err为undefined，否则为错误对象。 |
 
@@ -2135,7 +2129,7 @@ writeCharacteristicValue(characteristic: BLECharacteristic, writeType: GattWrite
 
 client端向指定的server端特征值写入数据。使用Promise异步回调。
 
-需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且包含指定的入参特征值UUID；否则会写入失败。异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。应用单次可写入的特征值数据长度限制为（MTU-3）字节。调用方可根据实际需要通过[setBLEMtuSize](#setblemtusize)接口指定MTU大小，进而修改单次可写入的特征值数据长度。
+<br>- 需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且包含指定的入参特征值UUID；否则会写入失败。<br>- 异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。<br>- 应用单次可写入的特征值数据长度限制为（MTU-3）字节。调用方可根据实际需要通过[setBLEMtuSize](#setblemtusize)接口指定MTU大小，进而修改单次可写入的特征值数据长度。
 
 **起始版本：** 10
 
@@ -2160,7 +2154,7 @@ client端向指定的server端特征值写入数据。使用Promise异步回调�
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | Promise对象。无返回结果的Promise对象。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
@@ -2216,7 +2210,7 @@ writeCharacteristicValue(
     ): Promise<void>
 ```
 
-写入BLE外围设备的特征。
+写入BLE外围设备的特征。使用Promise异步回调。
 
 **起始版本：** 26.1.0
 
@@ -2236,13 +2230,13 @@ writeCharacteristicValue(
 | --- | --- | --- | --- |
 | characteristic | [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) | 是 | 指示要写入的特征。 |
 | writeType | [GattWriteType](arkts-connectivity-ble-gattwritetype-e.md) | 是 | 特征的写入类型。 |
-| isCongestionReportEnabled | boolean | 是 | Whether to report the congestion state of the connection through the result of this call. The value `true` indicates that report is enabled. If the connection is congested when this method is called, the API fails with error code 2901004 and the data is not sent. And the value `false` indicates that report is disabled. |
+| isCongestionReportEnabled | boolean | 是 | 是否通过该接口的调用结果上报连接的拥塞状态。`true`表示开启上报：若调用该接口时连接已处于拥塞状态，接口报错误码2901004，且数据不发送。`false`表示关闭上报。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | 不返回任何值的Promise。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
@@ -2266,9 +2260,9 @@ writeCharacteristicValue(
 writeDescriptorValue(descriptor: BLEDescriptor, callback: AsyncCallback<void>): void
 ```
 
-client端向指定的server端描述符写入数据。使用Callback异步回调。
+client端向指定的server端描述符写入数据。使用callback异步回调。
 
-需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且包含指定的入参描述符UUID；否则会写入失败。异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。应用单次可写入的描述符数据长度限制为（MTU-3）字节。调用方可根据实际需要通过[setBLEMtuSize](#setblemtusize)接口指定MTU大小，进而修改单次可写入的描述符数据长度。Client Characteristic Configuration描述符（UUID：00002902-0000-1000-8000-00805f9b34fb）和 Server Characteristic Configuration描述符（UUID：00002903-0000-1000-8000-00805f9b34fb）较为特殊，蓝牙标准协议规定内容长度为2字节，写入内容长度应设置为2字节。
+<br>- 需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且包含指定的入参描述符UUID；否则会写入失败。<br>- 异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。<br>- 应用单次可写入的描述符数据长度限制为（MTU-3）字节。调用方可根据实际需要通过[setBLEMtuSize](#setblemtusize)接口指定MTU大小，进而修改单次可写入的描述符数据长度。<br>- Client Characteristic Configuration描述符（UUID：00002902-0000-1000-8000-00805f9b34fb）和 Server Characteristic Configuration描述符（UUID：00002903-0000-1000-8000-00805f9b34fb）较为特殊，蓝牙标准协议规定内容长度为2字节，写入内容长度应设置为2字节。
 
 **起始版本：** 10
 
@@ -2341,7 +2335,7 @@ writeDescriptorValue(descriptor: BLEDescriptor): Promise<void>
 
 client端向指定的server端描述符写入数据。使用Promise异步回调。
 
-需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且包含指定的入参描述符UUID；否则会写入失败。异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。应用单次可写入的描述符数据长度限制为（MTU-3）字节。调用方可根据实际需要通过[setBLEMtuSize](#setblemtusize)接口指定MTU大小，进而修改单次可写入的描述符数据长度。Client Characteristic Configuration描述符（UUID：00002902-0000-1000-8000-00805f9b34fb）和 Server Characteristic Configuration描述符（UUID：00002903-0000-1000-8000-00805f9b34fb）较为特殊，蓝牙标准协议规定内容长度为2字节，写入内容长度应设置为2字节。
+<br>- 需要先调用[getServices](#getservices-1)，获取到server端所有支持的能力，且包含指定的入参描述符UUID；否则会写入失败。<br>- 异步回调结果返回后，才能调用下一次读取或者写入操作，如[readCharacteristicValue](#readcharacteristicvalue-1)、[readDescriptorValue](#readdescriptorvalue-1)、[writeCharacteristicValue](#writecharacteristicvalue-1)、[writeDescriptorValue](#writedescriptorvalue-1)、[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)和[setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)。<br>- 应用单次可写入的描述符数据长度限制为（MTU-3）字节。调用方可根据实际需要通过[setBLEMtuSize](#setblemtusize)接口指定MTU大小，进而修改单次可写入的描述符数据长度。<br>- Client Characteristic Configuration描述符（UUID：00002902-0000-1000-8000-00805f9b34fb）和 Server Characteristic Configuration描述符（UUID：00002903-0000-1000-8000-00805f9b34fb）较为特殊，蓝牙标准协议规定内容长度为2字节，写入内容长度应设置为2字节。
 
 **起始版本：** 10
 
@@ -2365,7 +2359,7 @@ client端向指定的server端描述符写入数据。使用Promise异步回调�
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | Promise对象。无返回结果的Promise对象。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 

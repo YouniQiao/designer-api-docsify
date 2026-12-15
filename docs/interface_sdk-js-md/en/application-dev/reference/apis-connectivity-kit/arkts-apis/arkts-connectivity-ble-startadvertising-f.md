@@ -12,16 +12,9 @@ import { ble } from '@kit.ConnectivityKit';
 function startAdvertising(setting: AdvertiseSetting, advData: AdvertiseData, advResponse?: AdvertiseData): void
 ```
 
-Starts BLE advertising.
+Starts sending BLE advertising packets.
 
-- If only [includeDeviceName](arkts-connectivity-ble-advertisedata-i.md#includedevicename) is set to true,  
-the local name will be carried in the broadcast packet.  
-- If only [advertiseName](arkts-connectivity-ble-advertisedata-i.md#advertisename) is set,  
-its value will be used as a custom name and carried in the broadcast packet.  
-- If [includeDeviceName](arkts-connectivity-ble-advertisedata-i.md#includedevicename) is set to true and [advertiseName](arkts-connectivity-ble-advertisedata-i.md#advertisename) is specified,  
-the [advertiseName](arkts-connectivity-ble-advertisedata-i.md#advertisename) property will take effect.  
-- To set [advertiseName](arkts-connectivity-ble-advertisedata-i.md#advertisename),  
-ensure that ohos.permission.MANAGE_BLUETOOTH_ADVERTISER_NAME has been added.
+<br>- Call [ble.stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md) if the application no longer needs to send BLE advertising packets. <br>- This API works in synchronous mode. It cannot be used with [ble.stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md) of API version 11.
 
 **Since:** 10
 
@@ -41,9 +34,9 @@ ensure that ohos.permission.MANAGE_BLUETOOTH_ADVERTISER_NAME has been added.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| setting | [AdvertiseSetting](arkts-connectivity-ble-advertisesetting-i.md) | Yes | Indicates the settings for BLE advertising. |
-| advData | [AdvertiseData](arkts-connectivity-ble-advertisedata-i.md) | Yes | Indicates the advertising data. |
-| advResponse | [AdvertiseData](arkts-connectivity-ble-advertisedata-i.md) | No | BLE scanning reply broadcast packets. If this parameter is left blank, the scanning reply broadcast packet is not carried. |
+| setting | [AdvertiseSetting](arkts-connectivity-ble-advertisesetting-i.md) | Yes | Settings related to BLE advertising. |
+| advData | [AdvertiseData](arkts-connectivity-ble-advertisedata-i.md) | Yes | BLE advertising data. |
+| advResponse | [AdvertiseData](arkts-connectivity-ble-advertisedata-i.md) | No | BLE advertising response. If this parameter is not specified, the advertising response is not carried. |
 
 **Error codes:**
 
@@ -114,16 +107,9 @@ try {
 function startAdvertising(advertisingParams: AdvertisingParams, callback: AsyncCallback<number>): void
 ```
 
-Starts BLE advertising. The API returns a advertising ID. The ID can be used to temporarily enable or disable this advertising using the API [enableAdvertising](arkts-connectivity-ble-enableadvertising-f.md) or [disableAdvertising](arkts-connectivity-ble-disableadvertising-f.md). To completely stop the advertising corresponding to the ID, invoke the API [stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md) with ID.
+Starts sending BLE advertising packets for the first time. This API uses an asynchronous callback to return the result.
 
-- If only [includeDeviceName](arkts-connectivity-ble-advertisedata-i.md#includedevicename) is set to true,  
-the local name will be carried in the broadcast packet.  
-- If only [advertiseName](arkts-connectivity-ble-advertisedata-i.md#advertisename) is set,  
-its value will be used as a custom name and carried in the broadcast packet.  
-- If [includeDeviceName](arkts-connectivity-ble-advertisedata-i.md#includedevicename) is set to true and [advertiseName](arkts-connectivity-ble-advertisedata-i.md#advertisename) is specified,  
-the [advertiseName](arkts-connectivity-ble-advertisedata-i.md#advertisename) property will take effect.  
-- To set [advertiseName](arkts-connectivity-ble-advertisedata-i.md#advertisename),  
-ensure that ohos.permission.MANAGE_BLUETOOTH_ADVERTISER_NAME has been added.
+<br>- After this API is called, the Bluetooth subsystem allocates related resources and returns the advertising ID using an asynchronous callback. <br>- If the advertising duration is specified, advertising will stop after the duration elapses, but the allocated advertising resources will remain. You can call [ble.enableAdvertising](arkts-connectivity-ble-enableadvertising-f.md) to enable advertising again. <br>- Since API version 15, you can call this API multiple times to establish multiple advertising channels, each being identified by a unique ID. <br>- Call [ble.stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md) (supported since API version 11) if advertising is no longer needed. Do not use this API with [ble.stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md) (supported since API version 10).
 
 **Since:** 11
 
@@ -141,8 +127,8 @@ ensure that ohos.permission.MANAGE_BLUETOOTH_ADVERTISER_NAME has been added.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| advertisingParams | [AdvertisingParams](arkts-connectivity-ble-advertisingparams-i.md) | Yes | Indicates the params for BLE advertising. |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;number&gt; | Yes | the callback of advertise ID. |
+| advertisingParams | [AdvertisingParams](arkts-connectivity-ble-advertisingparams-i.md) | Yes | Parameters for starting BLE advertising. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;number&gt; | Yes | Callback used to return the result. If the advertising is started successfully, **err** is **undefined** and **data** is the allocated advertising ID. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -227,16 +213,9 @@ try {
 function startAdvertising(advertisingParams: AdvertisingParams): Promise<number>
 ```
 
-Starts BLE advertising. The API returns a advertising ID. The ID can be used to temporarily enable or disable this advertising using the API [enableAdvertising](arkts-connectivity-ble-enableadvertising-f.md) or [disableAdvertising](arkts-connectivity-ble-disableadvertising-f.md). To completely stop the advertising corresponding to the ID, invoke the API [stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md) with ID.
+Starts sending BLE advertising packets for the first time. This API uses a promise to return the result.
 
-- If only [includeDeviceName](arkts-connectivity-ble-advertisedata-i.md#includedevicename) is set to true,  
-the local name will be carried in the broadcast packet.  
-- If only [advertiseName](arkts-connectivity-ble-advertisedata-i.md#advertisename) is set,  
-its value will be used as a custom name and carried in the broadcast packet.  
-- If [includeDeviceName](arkts-connectivity-ble-advertisedata-i.md#includedevicename) is set to true and [advertiseName](arkts-connectivity-ble-advertisedata-i.md#advertisename) is specified,  
-the [advertiseName](arkts-connectivity-ble-advertisedata-i.md#advertisename) property will take effect.  
-- To set [advertiseName](arkts-connectivity-ble-advertisedata-i.md#advertisename),  
-ensure that ohos.permission.MANAGE_BLUETOOTH_ADVERTISER_NAME has been added.
+<br>- After this API is called, the Bluetooth subsystem allocates related resources and returns the advertising ID using a promise. <br>- If the advertising duration is specified, advertising will stop after the duration elapses, but the allocated advertising resources will remain. You can call [ble.enableAdvertising](arkts-connectivity-ble-enableadvertising-f.md) to enable advertising again. <br>- Since API version 15, you can call this API multiple times to establish multiple advertising channels, each being identified by a unique ID. <br>- Call [ble.stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md) (supported since API version 11) if advertising is no longer needed. Do not use this API with [ble.stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md) (supported since API version 10).
 
 **Since:** 11
 
@@ -254,13 +233,13 @@ ensure that ohos.permission.MANAGE_BLUETOOTH_ADVERTISER_NAME has been added.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| advertisingParams | [AdvertisingParams](arkts-connectivity-ble-advertisingparams-i.md) | Yes | Indicates the param for BLE advertising. |
+| advertisingParams | [AdvertisingParams](arkts-connectivity-ble-advertisingparams-i.md) | Yes | Parameters for starting BLE advertising. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;number&gt; | Returns the promise object. |
+| Promise&lt;number&gt; | Promise used to return the BLE advertisement ID. |
 
 **Error codes:**
 

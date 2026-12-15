@@ -4,7 +4,7 @@
 interface CodecInfo
 ```
 
-Describes the codec information.
+Defines the codec used by the Bluetooth media audio.
 
 **Since:** 11
 
@@ -24,7 +24,7 @@ import { a2dp } from '@kit.ConnectivityKit';
 codecBitRate?: CodecBitRate
 ```
 
-codec bit rate.
+Bit rate of the codec. The default value is **CODEC_BIT_RATE_ABR**.
 
 **Type:** [CodecBitRate](arkts-connectivity-a2dp-codecbitrate-e.md)
 
@@ -40,7 +40,7 @@ codec bit rate.
 codecBitsPerSample: CodecBitsPerSample
 ```
 
-codec bits per sample.
+Bit depth of each sampling point. The default value is **CODEC_BITS_PER_SAMPLE_NONE**.
 
 **Type:** [CodecBitsPerSample](arkts-connectivity-a2dp-codecbitspersample-e.md)
 
@@ -56,7 +56,7 @@ codec bits per sample.
 codecChannelMode: CodecChannelMode
 ```
 
-codec channel mode.
+Channel mode of the codec. The default value is **CODEC_CHANNEL_MODE_NONE**.
 
 **Type:** [CodecChannelMode](arkts-connectivity-a2dp-codecchannelmode-e.md)
 
@@ -72,7 +72,7 @@ codec channel mode.
 codecFrameLength?: CodecFrameLength
 ```
 
-codec frame length.
+Frame length of the codec. The default value is **CODEC_FRAME_LENGTH_10MS**.
 
 **Type:** [CodecFrameLength](arkts-connectivity-a2dp-codecframelength-e.md)
 
@@ -88,7 +88,7 @@ codec frame length.
 codecSampleRate: CodecSampleRate
 ```
 
-codec sample rate.
+Sampling rate of the codec. The default value is **CODEC_SAMPLE_RATE_NONE**.
 
 **Type:** [CodecSampleRate](arkts-connectivity-a2dp-codecsamplerate-e.md)
 
@@ -104,7 +104,7 @@ codec sample rate.
 codecType: CodecType
 ```
 
-codec type
+Codec type. The default value is **CODEC_TYPE_SBC**.
 
 **Type:** [CodecType](arkts-connectivity-a2dp-codectype-e.md)
 

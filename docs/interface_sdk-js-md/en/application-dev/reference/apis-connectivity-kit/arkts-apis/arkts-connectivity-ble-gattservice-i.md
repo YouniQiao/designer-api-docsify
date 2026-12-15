@@ -4,7 +4,7 @@
 interface GattService
 ```
 
-Describes the Gatt service.
+Defines the structure of GATT service, which can contain multiple [BLECharacteristics](arkts-connectivity-ble-blecharacteristic-i.md) and other dependent services.
 
 **Since:** 10
 
@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 characteristics: Array<BLECharacteristic>
 ```
 
-The [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) list belongs to this GattService instance
+Characteristics of the GATT service.
 
 **Type:** Array&lt;[BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md)&gt;
 
@@ -44,7 +44,7 @@ The [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) list belo
 includeServices?: Array<GattService>
 ```
 
-The list of GATT services contained in the service
+Services on which the service depends. If this parameter is not set, the service does not depend on other services by default.
 
 **Type:** Array&lt;[GattService](arkts-connectivity-ble-gattservice-i.md)&gt;
 
@@ -64,7 +64,7 @@ The list of GATT services contained in the service
 isPrimary: boolean
 ```
 
-Indicates whether the GattService instance is primary or secondary.
+Whether the service is a primary service. The value **true** indicates that the service is a primary service, and the value **false** indicates the opposite.
 
 **Type:** boolean
 
@@ -84,7 +84,7 @@ Indicates whether the GattService instance is primary or secondary.
 serviceUuid: string
 ```
 
-The UUID of a GattService instance
+UUID of the GATT service, for example, 00001888-0000-1000-8000-00805f9b34fb.
 
 **Type:** string
 

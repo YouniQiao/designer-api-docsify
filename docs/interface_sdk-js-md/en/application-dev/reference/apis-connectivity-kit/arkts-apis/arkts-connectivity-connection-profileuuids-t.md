@@ -4,7 +4,7 @@
 type ProfileUuids = constant.ProfileUuids
 ```
 
-Indicate the profile uuid.
+UUID of the Bluetooth Profile protocol.
 
 **Type:** [constant.ProfileUuids](arkts-connectivity-constant-profileuuids-e.md)
 

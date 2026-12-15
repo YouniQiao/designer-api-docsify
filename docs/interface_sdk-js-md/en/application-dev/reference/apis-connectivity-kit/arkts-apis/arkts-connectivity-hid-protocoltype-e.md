@@ -4,7 +4,7 @@
 enum ProtocolType
 ```
 
-Describe the protocol type.
+Enumerates the protocol types for communication between an HID device and an HID host.
 
 **Since:** 23
 
@@ -18,7 +18,7 @@ Describe the protocol type.
 PROTOCOL_BOOT_MODE = 0
 ```
 
-Protocol type boot mode.
+Compatible mode. Ensures that the device can be identified as a basic input device during system startup and on all platforms. This mode provides the best compatibility but limited capabilities, and is suitable for simple peripheral development such as keyboards and mice.
 
 **Since:** 23
 
@@ -34,7 +34,7 @@ Protocol type boot mode.
 PROTOCOL_REPORT_MODE = 1
 ```
 
-Protocol type report mode.
+Complete report protocol mode, which allows the device to use the complete HID descriptor and all report types. This mode is suitable for complex peripherals that require rich capabilities and custom data formats, such as gamepads and touchscreens.
 
 **Since:** 23
 

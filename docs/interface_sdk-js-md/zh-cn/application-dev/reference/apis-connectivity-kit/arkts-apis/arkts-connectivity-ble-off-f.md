@@ -29,7 +29,7 @@ function off(type: 'advertisingStateChange', callback?: Callback<AdvertisingStat
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | 'advertisingStateChange' | 是 | 事件回调类型，支持的事件为'advertisingStateChange'，表示广播状态事件。 |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[AdvertisingStateChangeInfo](arkts-connectivity-ble-advertisingstatechangeinfo-i.md)&gt; | 否 | 指定取消订阅的回调函数通知。若传参，则需与[ble.on('advertisingStateChange')](arkts-connectivity-ble-on-f.md#onadvertisingstatechange)中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[AdvertisingStateChangeInfo](arkts-connectivity-ble-advertisingstatechangeinfo-i.md)&gt; | 否 | 指定取消订阅的回调函数通知。<br>若传参，则需与[ble.on('advertisingStateChange')](arkts-connectivity-ble-on-f.md#onadvertisingstatechange)中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
 
 **错误码：**
 
@@ -63,7 +63,7 @@ function off(type: 'BLEDeviceFind', callback?: Callback<Array<ScanResult>>): voi
 
 取消订阅BLE设备扫描结果上报事件。
 
-若不再需要扫描BLE设备，调用[ble.stopBLEScan](arkts-connectivity-ble-stopblescan-f.md)方法后，需要调用此方法取消订阅。
+<br>- 若不再需要扫描BLE设备，调用[ble.stopBLEScan](arkts-connectivity-ble-stopblescan-f.md)方法后，需要调用此方法取消订阅。
 
 **起始版本：** 10
 
@@ -82,7 +82,7 @@ function off(type: 'BLEDeviceFind', callback?: Callback<Array<ScanResult>>): voi
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | 'BLEDeviceFind' | 是 | 事件回调类型，支持的事件为'BLEDeviceFind'，表示BLE设备扫描结果上报事件。 |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;Array&lt;[ScanResult](arkts-connectivity-ble-scanresult-i.md)&gt;&gt; | 否 | 指定取消订阅的回调函数通知。若传参，则需与[ble.on('BLEDeviceFind')](arkts-connectivity-ble-on-f.md#onbledevicefind)中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;Array&lt;[ScanResult](arkts-connectivity-ble-scanresult-i.md)&gt;&gt; | 否 | 指定取消订阅的回调函数通知。<br>若传参，则需与[ble.on('BLEDeviceFind')](arkts-connectivity-ble-on-f.md#onbledevicefind)中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
 
 **错误码：**
 

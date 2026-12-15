@@ -4,7 +4,7 @@
 interface AdvertiseSetting
 ```
 
-Describes the settings for BLE advertising.
+Defines the BLE advertising parameters.
 
 **Since:** 10
 
@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 connectable?: boolean
 ```
 
-Indicates whether the BLE is connectable, default is `true`
+Whether the advertising is connectable. The value **true** indicates that the advertising is connectable, and the value false indicates the opposite. The default value is **true**.
 
 **Type:** boolean
 
@@ -44,7 +44,11 @@ Indicates whether the BLE is connectable, default is `true`
 interval?: number
 ```
 
-Minimum slot value for the advertising interval, which is `32` (20 ms) Maximum slot value for the advertising interval, which is `16777215` (10485.759375s) Default slot value for the advertising interval, which is `1600` (1s)
+Advertising interval.
+
+The value range is [32, 16777215], in slots. One slot represents 0.625 ms. The default value is **1600**.
+
+The maximum value is **16384** for traditional advertising.
 
 **Type:** number
 
@@ -64,7 +68,7 @@ Minimum slot value for the advertising interval, which is `32` (20 ms) Maximum s
 isExtended?: boolean
 ```
 
-Indicates whether the advertisement is extended, default is `false`
+Whether to use extended advertising. The value **false** indicates that the traditional advertising is used, and the maximum packet length is 31 bytes. The value **true** indicates that the extended advertising is used, and the maximum packet length is determined by the Bluetooth chip capability. false
 
 **Type:** boolean
 
@@ -84,7 +88,9 @@ Indicates whether the advertisement is extended, default is `false`
 txPower?: number
 ```
 
-Minimum transmission power level for advertising, which is `-127` Maximum transmission power level for advertising, which is `1` Default transmission power level for advertising, which is `-7`
+Transmit power. The value range is [–127, 1], in dBm. The default value is **–7**.
+
+Considering performance and power consumption, the recommended parameter values are as follows: **1** for high level, **-7** for medium level, and **-15** for low level.
 
 **Type:** number
 

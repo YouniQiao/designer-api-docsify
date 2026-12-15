@@ -513,7 +513,7 @@ editMenuOptions(editMenu: EditMenuOptions)
 
 在[onPrepareMenu<sup>20+</sup>](../../../reference/apis-arkui/arkui-ts/ts-text-common.md#属性-1)中，当文本选择区域变化后显示菜单之前触发该回调，可在该回调中进行修改、增加、删除菜单选项，实现动态更新菜单。
 
-本接口在与[selectionMenuOptions<sup>(deprecated)</sup>](#selectionmenuoptions)同时使用时，会使selectionMenuOptions<sup>(deprecated)</sup>不生效。
+本接口在与selectionMenuOptions<sup>(deprecated)</sup>同时使用时，会使selectionMenuOptions<sup>(deprecated)</sup>不生效。
 
 **起始版本：** 12
 

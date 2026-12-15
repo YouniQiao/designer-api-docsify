@@ -74,6 +74,7 @@ Provides the JSVM API type define.<br> Provides API to Provide independent, stan
 | [JSVM_PromiseRejectEvent](#jsvm_promiserejectevent) | JSVM_PromiseRejectEvent | The promise-reject event. |
 | [JSVM_MessageErrorLevel](#jsvm_messageerrorlevel) | JSVM_MessageErrorLevel | The level of message error. |
 | [JSVM_DefineClassOptionsId](#jsvm_defineclassoptionsid) | JSVM_DefineClassOptionsId | DefineClass options id. |
+| [JSVM_RawHeapSnapshotFormat](#jsvm_rawheapsnapshotformat) | JSVM_RawHeapSnapshotFormat | Raw heap snapshot output format. The JSVM default is v4. |
 | [JSVM_CBTriggerTimeForGC](#jsvm_cbtriggertimeforgc) | JSVM_CBTriggerTimeForGC | The timing of GC callback trigger. |
 | [JSVM_GCType](#jsvm_gctype) | JSVM_GCType | The GC type. |
 | [JSVM_GCCallbackFlags](#jsvm_gccallbackflags) | JSVM_GCCallbackFlags | The GC callback flags. |
@@ -584,6 +585,27 @@ DefineClass options id.
 | JSVM_DEFINE_CLASS_NORMAL | Defining a class in normal mode.<br><!--Device-JSVM_DEFINE_CLASS_NORMAL--><!--Device-JSVM_DEFINE_CLASS_NORMAL-End--> |
 | JSVM_DEFINE_CLASS_WITH_COUNT | Defining a class with count.<br><!--Device-JSVM_DEFINE_CLASS_WITH_COUNT--><!--Device-JSVM_DEFINE_CLASS_WITH_COUNT-End--> |
 | JSVM_DEFINE_CLASS_WITH_PROPERTY_HANDLER | Defining a class with property handler.<br><!--Device-JSVM_DEFINE_CLASS_WITH_PROPERTY_HANDLER--><!--Device-JSVM_DEFINE_CLASS_WITH_PROPERTY_HANDLER-End--> |
+
+### JSVM_RawHeapSnapshotFormat
+
+```c
+enum JSVM_RawHeapSnapshotFormat
+```
+
+**Description**
+
+Raw heap snapshot output format. The JSVM default is v4.
+
+<!--Device-enum JSVM_RawHeapSnapshotFormat--><!--Device-enum JSVM_RawHeapSnapshotFormat-End-->
+
+**System capability**: SystemCapability.ArkCompiler.JSVM
+
+**Since**: 26.1.0
+
+| Enum item | Description |
+| -- | -- |
+| JSVM_RAW_HEAP_V3 = 3 | Legacy rawheap v3 format, for consumers that require v3 output.<br><!--Device-JSVM_RAW_HEAP_V3 = 3--><!--Device-JSVM_RAW_HEAP_V3 = 3-End--> |
+| JSVM_RAW_HEAP_V4 = 4 | Optimized rawheap v4 format, used by default. Requires a v4-capable reader.<br><!--Device-JSVM_RAW_HEAP_V4 = 4--><!--Device-JSVM_RAW_HEAP_V4 = 4-End--> |
 
 ### JSVM_CBTriggerTimeForGC
 

@@ -4,7 +4,7 @@
 enum PanRole
 ```
 
-Enum for PAN profile role.
+Enumerates the PAN roles.
 
 **Since:** 26.0.0
 
@@ -18,7 +18,7 @@ Enum for PAN profile role.
 ROLE_PANNAP = 0
 ```
 
-The PAN role of the device is PANNAP.
+[NAP](../../../connectivity/bluetooth/terminology.md#nap) role.
 
 **Since:** 26.0.0
 
@@ -34,7 +34,7 @@ The PAN role of the device is PANNAP.
 ROLE_PANU = 1
 ```
 
-The PAN role of the device is PANU.
+[PANU](../../../connectivity/bluetooth/terminology.md#panu) role.
 
 **Since:** 26.0.0
 

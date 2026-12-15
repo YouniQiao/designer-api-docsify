@@ -10,7 +10,7 @@ Defines the data structures for the C APIs of the Ethernet NIC module.
 
 **Since**: 26.0.0
 
-**Related module**: [NetEthernet](capi-network-kit-netethernet.md)
+**Related module**: [netmanager_ext](capi-network-kit-netmanager-ext.md)
 
 ## Summary
 
@@ -18,15 +18,16 @@ Defines the data structures for the C APIs of the Ethernet NIC module.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [Ethernet_MacAddressInfo](capi-netethernet-ethernet-macaddressinfo.md) | Ethernet_MacAddressInfo | Defines the MAC address of the Ethernet NIC. |
-| [Ethernet_MacAddrInfoList](capi-netethernet-ethernet-macaddrinfolist.md) | Ethernet_MacAddrInfoList | Defines the MAC address list of Ethernet NICs. |
-| [Ethernet_NetAddr](capi-netethernet-ethernet-netaddr.md) | Ethernet_NetAddr | Defines a network address. |
-| [Ethernet_NetAddrInfo](capi-netethernet-ethernet-netaddrinfo.md) | Ethernet_NetAddrInfo | Defines the network address of the Ethernet NIC, including the Ethernet NIC name and the network address information. |
-| [Ethernet_NetAddrList](capi-netethernet-ethernet-netaddrlist.md) | Ethernet_NetAddrList | Defines the network address list of Ethernet NICs. |
+| [Ethernet_MacAddressInfo](capi-netmanager-ext-ethernet-macaddressinfo.md) | Ethernet_MacAddressInfo | Defines the MAC address of the Ethernet NIC. |
+| [Ethernet_MacAddrInfoList](capi-netmanager-ext-ethernet-macaddrinfolist.md) | Ethernet_MacAddrInfoList | Defines the MAC address list of Ethernet NICs. |
+| [Ethernet_NetAddr](capi-netmanager-ext-ethernet-netaddr.md) | Ethernet_NetAddr | Defines a network address. |
+| [Ethernet_NetAddrInfo](capi-netmanager-ext-ethernet-netaddrinfo.md) | Ethernet_NetAddrInfo | Defines the network address of the Ethernet NIC, including the Ethernet NIC name and the network address information. |
+| [Ethernet_NetAddrList](capi-netmanager-ext-ethernet-netaddrlist.md) | Ethernet_NetAddrList | Defines the network address list of Ethernet NICs. |
 
 ### Macros
 
 | Name | Description |
 | -- | -- |
-| ETHERNET_MAX_NET_SIZE 32 | **Since**: 26.0.0 |
+| ETHERNET_MAX_NET_SIZE 32 | Maximum number of Ethernet NIC connections.<br>**Since**: 26.0.0 |
+| ETHERNET_MAX_STR_LEN 256 | Maximum length of the Ethernet NIC MAC address and IP address.<br>**Since**: 26.0.0 |
 

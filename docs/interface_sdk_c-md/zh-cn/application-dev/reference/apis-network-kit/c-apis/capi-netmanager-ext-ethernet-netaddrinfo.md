@@ -14,7 +14,7 @@ typedef struct Ethernet_NetAddrInfo {...} Ethernet_NetAddrInfo
 
 **起始版本：** 26.0.0
 
-**相关模块：** [NetEthernet](capi-network-kit-netethernet.md)
+**相关模块：** [netmanager_ext](capi-network-kit-netmanager-ext.md)
 
 **所在头文件：** [net_ethernet_type.h](capi-net-ethernet-type-h.md)
 
@@ -25,7 +25,7 @@ typedef struct Ethernet_NetAddrInfo {...} Ethernet_NetAddrInfo
 | 名称 | 描述 |
 | -- | -- |
 | char ifaceName[ETHERNET_MAX_STR_LEN] | 以太网网卡名称。<br>**起始版本：** 26.0.0<br><!--Device-char ifaceName[ETHERNET_MAX_STR_LEN]--><!--Device-char ifaceName[ETHERNET_MAX_STR_LEN]-End--> |
-| [Ethernet_NetAddr](capi-netethernet-ethernet-netaddr.md) netAddrInfo[ETHERNET_MAX_NET_SIZE] | 网络地址。<br>**起始版本：** 26.0.0<br><!--Device-Ethernet_NetAddr netAddrInfo[ETHERNET_MAX_NET_SIZE]--><!--Device-Ethernet_NetAddr netAddrInfo[ETHERNET_MAX_NET_SIZE]-End--> |
-| int32_t netAddrInfoSize | 网络地址数组的实际大小。<br>**起始版本：** 26.0.0<br><!--Device-int32_t netAddrInfoSize--><!--Device-int32_t netAddrInfoSize-End--> |
+| [Ethernet_NetAddr](capi-netmanager-ext-ethernet-netaddr.md) netAddrInfo[ETHERNET_MAX_NET_SIZE] | 网络地址。<br>**起始版本：** 26.0.0<br><!--Device-Ethernet_NetAddr netAddrInfo[ETHERNET_MAX_NET_SIZE]--><!--Device-Ethernet_NetAddr netAddrInfo[ETHERNET_MAX_NET_SIZE]-End--> |
+| int32_t netAddrInfoSize | netAddrInfo数组的实际大小。<br>**起始版本：** 26.0.0<br><!--Device-int32_t netAddrInfoSize--><!--Device-int32_t netAddrInfoSize-End--> |
 
 

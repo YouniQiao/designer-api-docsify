@@ -510,7 +510,7 @@ You can use [onMenuItemClick](../../apis-arkui/arkts-apis/arkts-arkui-editmenuop
 
 In [onPrepareMenu<sup>20+</sup>](../../../reference/apis-arkui/arkui-ts/ts-text-common.md#properties-1), this callback is triggered after the text selection area changes and before the menu is displayed. You can modify, add, or delete menu options in the callback to dynamically update the menu.
 
-If this method is used together with [selectionMenuOptions<sup>(deprecated)</sup>](#selectionmenuoptions), the **selectionMenuOptions<sup> (deprecated) </sup>** method does not take effect.
+If this method is used together with selectionMenuOptions<sup>(deprecated)</sup>, the **selectionMenuOptions<sup> (deprecated) </sup>** method does not take effect.
 
 **Since:** 12
 

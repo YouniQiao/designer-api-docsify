@@ -12,7 +12,9 @@ import { bas } from '@kit.ConnectivityKit';
 function onBatteryChange(callback: Callback<BatteryInfo>): void
 ```
 
-Subscribe the event of battery state changed from a remote device.
+Subscribes to battery level change events of a peer device. This API uses an asynchronous callback to return the result.
+
+<br>- Only BLE peripheral devices that support the battery service (with UUID of **0000180F-0000-1000-8000-00805F9B34FB**) defined by the Bluetooth protocol can report the battery level. This API cannot be used together with [connection.on('batteryChange')](arkts-connectivity-connection-on-f.md#onbatterychange). <br>- When this API is called, the latest valid battery level of the device connected to the battery service is reported immediately. Subsequently, the battery level is reported only when it changes on the peer device.
 
 **Since:** 26.0.0
 
@@ -30,7 +32,7 @@ Subscribe the event of battery state changed from a remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BatteryInfo](arkts-connectivity-connection-batteryinfo-i.md)&gt; | Yes | Callback used to listen. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BatteryInfo](arkts-connectivity-connection-batteryinfo-i.md)&gt; | Yes | Callback used to return the battery level. |
 
 **Error codes:**
 

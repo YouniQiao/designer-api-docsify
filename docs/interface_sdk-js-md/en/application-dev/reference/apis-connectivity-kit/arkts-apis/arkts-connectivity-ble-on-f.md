@@ -12,7 +12,7 @@ import { ble } from '@kit.ConnectivityKit';
 function on(type: 'advertisingStateChange', callback: Callback<AdvertisingStateChangeInfo>): void
 ```
 
-Subscribing to advertising state change event.
+Subscribes to BLE advertising status. This API uses an asynchronous callback to return the result.
 
 **Since:** 11
 
@@ -28,8 +28,8 @@ Subscribing to advertising state change event.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'advertisingStateChange' | Yes | Type of the advertising state to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[AdvertisingStateChangeInfo](arkts-connectivity-ble-advertisingstatechangeinfo-i.md)&gt; | Yes | Callback used to listen for the advertising state. |
+| type | 'advertisingStateChange' | Yes | Event type. The value **advertisingStateChange** indicates an advertising state change event. <br>This event is triggered if the advertising state changes when [ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md), [ble.stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md), [ble.enableAdvertising](arkts-connectivity-ble-enableadvertising-f.md) or [ble.disableAdvertising](arkts-connectivity-ble-disableadvertising-f.md) is called. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[AdvertisingStateChangeInfo](arkts-connectivity-ble-advertisingstatechangeinfo-i.md)&gt; | Yes | Callback used to return the advertising state change event. |
 
 **Error codes:**
 
@@ -60,7 +60,7 @@ try {
 function on(type: 'BLEDeviceFind', callback: Callback<Array<ScanResult>>): void
 ```
 
-Subscribe BLE scan result.
+Subscribes to BLE scan result reporting events. This API uses an asynchronous callback to return the result.
 
 **Since:** 10
 
@@ -78,8 +78,8 @@ Subscribe BLE scan result.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'BLEDeviceFind' | Yes | Type of the scan result event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;Array&lt;[ScanResult](arkts-connectivity-ble-scanresult-i.md)&gt;&gt; | Yes | Callback used to listen for the scan result event. |
+| type | 'BLEDeviceFind' | Yes | Event type. The value **BLEDeviceFind** indicates a scan result reporting event. <br>This event is triggered if a BLE device is discovered when [ble.startBLEScan](arkts-connectivity-ble-startblescan-f.md) is called. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;Array&lt;[ScanResult](arkts-connectivity-ble-scanresult-i.md)&gt;&gt; | Yes | Callback used to return the set of scan results. |
 
 **Error codes:**
 

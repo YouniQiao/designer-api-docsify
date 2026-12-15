@@ -28,11 +28,11 @@ psm?: number
 
 对于客户端：
 
-SppType设置为SPP_RFCOMM时，该参数不填。SppType设置为SPP_L2CAP_BLE或SPP_L2CAP时，需和服务端的psm值保持一致。
+<br>- SppType设置为SPP_RFCOMM时，该参数不填。<br>- SppType设置为SPP_L2CAP_BLE或SPP_L2CAP时，需和服务端的psm值保持一致。
 
 对于服务端：
 
-SppType设置为SPP_RFCOMM时，该参数不填。SppType设置为SPP_L2CAP_BLE时，psm值必须由系统自动分配，有效值范围为[0x01, 0xFF]。SppType设置为SPP_L2CAP时，psm值可以主动设置或蓝牙子系统分配，若为主动设置，其有效范围为[0x01, 0xFFFF]，并且需要满足低位字节最低位必须为1，高位字节最低位必须为0；若为蓝牙子系统分配，该参数不填，可以通过[socket.getL2capPsm](arkts-connectivity-socket-getl2cappsm-f.md)接口获取psm值。
+<br>- SppType设置为SPP_RFCOMM时，该参数不填。<br>- SppType设置为SPP_L2CAP_BLE时，psm值必须由系统自动分配，有效值范围为[0x01, 0xFF]。<br>- SppType设置为SPP_L2CAP时，psm值可以主动设置或蓝牙子系统分配，若为主动设置，其有效范围为[0x01, 0xFEFF]，并且需要满足低位字节最低位必须为1，高位字节最低位必须为0；若为蓝牙子系统分配，该参数不填，可以通过[socket.getL2capPsm](arkts-connectivity-socket-getl2cappsm-f.md)接口获取psm值。
 
 **类型：** number
 
@@ -82,7 +82,7 @@ uuid: string
 
 RFCOMM套接字链路类型的服务UUID，例如"00001101-0000-1000-8000-00805F9B34FB"。
 
-建议开发者使用自定义的服务UUID（可通过工具函数[util.generateRandomUUID](../../apis-arkts/arkts-apis/arkts-arkts-util-generaterandomuuid-f.md)生成），也可以使用标准协议定义的Serial Port UUID服务(00001101-0000-1000-8000-00805F9B34FB)。SppType设置为SPP_RFCOMM时该参数必选。SppType设置为SPP_L2CAP或SPP_L2CAP_BLE时设置为空字符串。
+<br>- 建议开发者使用自定义的服务UUID（可通过工具函数[util.generateRandomUUID](../../apis-arkts/arkts-apis/arkts-arkts-util-generaterandomuuid-f.md)生成），也可以使用标准协议定义的Serial Port UUID服务(00001101-0000-1000-8000-00805F9B34FB)。<br>- SppType设置为SPP_RFCOMM时该参数必选。<br>- SppType设置为SPP_L2CAP或SPP_L2CAP_BLE时设置为空字符串。
 
 **类型：** string
 

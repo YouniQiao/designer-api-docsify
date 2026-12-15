@@ -12,11 +12,13 @@ import { ethernet } from '@kit.NetworkKit';
 function off(type: 'interfaceStateChange', callback?: Callback<InterfaceStateInfo>): void
 ```
 
-Unregisters the listener for network card hot-swap events. This API uses an asynchronous callback to return the result.
+Deregisters the event of monitoring the status change of the Ethernet adapter.
 
 **Since:** 26.1.0
 
 **Required permissions:** ohos.permission.GET_NETWORK_INFO
+
+**Model restriction:** This API can be used only in the stage model.
 
 <!--Device-ethernet-function off(type: 'interfaceStateChange', callback?: Callback<InterfaceStateInfo>): void--><!--Device-ethernet-function off(type: 'interfaceStateChange', callback?: Callback<InterfaceStateInfo>): void-End-->
 
@@ -26,15 +28,14 @@ Unregisters the listener for network card hot-swap events. This API uses an asyn
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'interfaceStateChange' | Yes | Event type. The value is **interfaceStateChange**. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[InterfaceStateInfo](arkts-network-ethernet-interfacestateinfo-i-sys.md)&gt; | No | Callback invoked to return the Ethernet card status information.<br>**Since:** 11 |
+| type | 'interfaceStateChange' | Yes | Indicates the type of the unsubscription event.'interfaceStateChange': deregisters the event of listening on the status change of the Ethernet adapter. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[InterfaceStateInfo](arkts-network-ethernet-interfacestateinfo-i.md)&gt; | No | Callback function. You can specify the incoming callback to cancel the corresponding subscription, or do not specify the callback to cancel all subscriptions.<br>**Since:** 11 |
 
 **Error codes:**
 
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. |
 
 **Examples**
 

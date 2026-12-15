@@ -4,7 +4,7 @@
 interface AclStateResult
 ```
 
-Acl state change result.
+Describes the parameter structure of the ACL connection state.
 
 **Since:** 26.0.0
 
@@ -24,7 +24,7 @@ import { connection } from '@kit.ConnectivityKit';
 deviceId: string
 ```
 
-The virtual address of a Bluetooth device. For example, "11:22:33:AA:BB:FF".
+Address of the peer device, for example, "XX:XX:XX:XX:XX:XX".
 
 **Type:** string
 
@@ -42,7 +42,7 @@ The virtual address of a Bluetooth device. For example, "11:22:33:AA:BB:FF".
 state: AclState
 ```
 
-Acl state of the device.
+Connection status.
 
 **Type:** [AclState](arkts-connectivity-connection-aclstate-e.md)
 

@@ -24,8 +24,8 @@ import { ethernet } from '@kit.NetworkKit';
 | [getIfaceConfig](arkts-network-ethernet-getifaceconfig-f.md#getifaceconfig-1) | 获取指定网络接口信息。使用callback异步回调。 |
 | [getIfaceConfig](arkts-network-ethernet-getifaceconfig-f.md#getifaceconfig-2) | 获取指定网络接口信息。使用Promise异步回调。 |
 | [getMacAddress](arkts-network-ethernet-getmacaddress-f.md#getmacaddress-1) | 获取所有以太网网卡名称及对应网卡的MAC地址信息，使用Promise异步回调。 |
-| [off('interfaceStateChange')](arkts-network-ethernet-off-f.md#offinterfacestatechange) | 注销网卡热插拔事件。使用callback异步回调。 |
-| [on('interfaceStateChange')](arkts-network-ethernet-on-f.md#oninterfacestatechange) | 注册网卡热插拔事件。使用callback异步回调。 |
+| [off('interfaceStateChange')](arkts-network-ethernet-off-f.md#offinterfacestatechange) | 注销监听以太网卡状态变化的事件。 |
+| [on('interfaceStateChange')](arkts-network-ethernet-on-f.md#oninterfacestatechange) | 注册监听以太网卡状态变化的事件。 |
 
 <!--Del-->
 ### 函数（系统接口）
@@ -49,15 +49,8 @@ import { ethernet } from '@kit.NetworkKit';
 | --- | --- |
 | [EthernetDeviceInfos](arkts-network-ethernet-ethernetdeviceinfos-i.md) | 以太网设备信息。 |
 | [InterfaceConfiguration](arkts-network-ethernet-interfaceconfiguration-i.md) | 以太网连接配置网络信息。 |
+| [InterfaceStateInfo](arkts-network-ethernet-interfacestateinfo-i.md) | 监听以太网卡状态变化。 |
 | [MacAddressInfo](arkts-network-ethernet-macaddressinfo-i.md) | 以太网网卡名称及MAC地址信息。 |
-
-<!--Del-->
-### 接口（系统接口）
-
-| 名称 | 说明 |
-| --- | --- |
-| [InterfaceStateInfo](arkts-network-ethernet-interfacestateinfo-i-sys.md) | 监听以太网卡状态变化。 |
-<!--DelEnd-->
 
 ### 类型
 

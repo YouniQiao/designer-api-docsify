@@ -4,7 +4,7 @@
 type ProfileConnectionState = constant.ProfileConnectionState
 ```
 
-Indicate the profile connection state.
+Represents the profile connection status between the local and peer Bluetooth devices.
 
 **Type:** [constant.ProfileConnectionState](arkts-connectivity-constant-profileconnectionstate-e.md)
 

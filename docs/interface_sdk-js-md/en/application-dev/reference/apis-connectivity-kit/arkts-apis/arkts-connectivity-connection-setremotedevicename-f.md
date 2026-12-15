@@ -12,7 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function setRemoteDeviceName(deviceId: string, name: string): Promise<void>
 ```
 
-Modify remote device name.
+Sets the name of the peer Bluetooth device. The name cannot be an empty string; setting it to an empty string will fail. This API uses a promise to return the result asynchronously.
+
+<br>- It is recommended to call this method only for paired devices. <br>- Since API version 21, this API supports setting the name using the actual MAC address of the peer device.
 
 **Since:** 12
 
@@ -30,14 +32,14 @@ Modify remote device name.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| name | string | Yes | New device name. Max length is 64 bytes. |
+| deviceId | string | Yes | MAC address of the peer device, for example, "XX:XX:XX:XX:XX:XX". |
+| name | string | Yes | New name of the peer device. The name length ranges from (0, 64], in bytes. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 

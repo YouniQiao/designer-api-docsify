@@ -12,7 +12,9 @@ import { access } from '@kit.ConnectivityKit';
 function disableBluetooth(): void
 ```
 
-Disables Bluetooth on a device.
+Disables Bluetooth.
+
+<br>- When this API is called, a dialog box is displayed, asking you whether to disable Bluetooth. If your application needs to detect the user's action in operating the Bluetooth switch dialog, you are advised to use [access.disableBluetoothAsync](arkts-connectivity-access-disablebluetoothasync-f.md). <br>- You can obtain the Bluetooth switch status through the [access.on('stateChange')](arkts-connectivity-access-on-f.md#onstatechange) callback. <br>- You are advised to call this API only when the Bluetooth switch status is [STATE_ON](arkts-connectivity-access-bluetoothstate-e.md). (You can call [access.getState](arkts-connectivity-access-getstate-f.md) to check the Bluetooth switch status.)
 
 **Since:** 10
 

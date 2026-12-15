@@ -6,6 +6,12 @@ enum ServiceType
 
 枚举，描述HID设备与主机之间连接的服务类型。
 
+| 名称 | 值| 说明 |  
+| --------------------| --| ----------------- |  
+| SERVICE_NO_TRAFFIC | 0 | 低功耗模式，仅维持连接，不传输应用数据，功耗最低。 |  
+| SERVICE_BEST_EFFORT | 1 | 高速模式，传输速率最快，但是数据包可能丢失或乱序，适用于对延迟敏感但对丢包不敏感的场景。 |  
+| SERVICE_GUARANTEED | 2 | 可靠模式，传输速度稍慢，但是保证数据正确送达，适用于文件传输等场景。 |
+
 **起始版本：** 23
 
 <!--Device-hid-enum ServiceType--><!--Device-hid-enum ServiceType-End-->

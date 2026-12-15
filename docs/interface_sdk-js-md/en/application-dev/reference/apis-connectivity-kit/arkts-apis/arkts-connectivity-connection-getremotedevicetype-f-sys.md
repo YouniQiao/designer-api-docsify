@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function getRemoteDeviceType(deviceId: string): Promise<DeviceType>
 ```
 
-Get remote device custom type.
+Obtains the custom type of a remote Bluetooth device set by **setRemoteDeviceType**. This API uses a promise to return the result. Starting from API version 18, this API does not verify the ohos.permission.ACCESS_BLUETOOTH permission.
 
 **Since:** 12
 
@@ -32,13 +32,13 @@ Get remote device custom type.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | MAC address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;[DeviceType](arkts-connectivity-connection-devicetype-e-sys.md)&gt; | Returns the device type. |
+| Promise&lt;[DeviceType](arkts-connectivity-connection-devicetype-e-sys.md)&gt; | Promise used to return the device type obtained. |
 
 **Error codes:**
 

@@ -4,7 +4,9 @@
 interface A2dpSinkProfile extends BaseProfile
 ```
 
-管理a2dp sink业务。
+该实例表示蓝牙媒体音频中的[A2DP Sink](../../../connectivity/bluetooth/terminology.md#a2dp-sink)角色。
+
+<br>- 该类继承于[BaseProfile](arkts-connectivity-baseprofile-baseprofile-i.md)，因此可以使用其父类中的方法。<br>- 使用该类的接口前，需通过[createA2dpSnkProfile](arkts-connectivity-a2dp-createa2dpsnkprofile-f.md)接口构造该类的实例。<br>- 和该实例角色相对应的是[A2DP Source](../../../connectivity/bluetooth/terminology.md#a2dp-source)角色。
 
 **继承/实现关系：** A2dpSinkProfile extends [BaseProfile](arkts-connectivity-a2dp-baseprofile-t.md)
 
@@ -26,7 +28,7 @@ import { a2dp } from '@kit.ConnectivityKit';
 connect(deviceId: string): void
 ```
 
-向远端设备发起A2DP sink连接。
+向远端设备发起A2DP Sink连接。
 
 **起始版本：** 26.0.1
 
@@ -44,7 +46,7 @@ connect(deviceId: string): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 设备ID。例如，“11:22:33:AA:BB:FF”。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **错误码：**
 
@@ -80,7 +82,7 @@ try {
 disconnect(deviceId: string): void
 ```
 
-断开与远端设备的A2DP sink连接。
+断开与远端设备的A2DP Sink连接。
 
 **起始版本：** 26.0.1
 
@@ -98,7 +100,7 @@ disconnect(deviceId: string): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 设备ID。例如，“11:22:33:AA:BB:FF”。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **错误码：**
 
@@ -151,7 +153,7 @@ getPlayingState(deviceId: string): PlayingState
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 设备ID。例如，“11:22:33:AA:BB:FF”。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 

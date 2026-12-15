@@ -12,9 +12,9 @@ import { socket } from '@kit.ConnectivityKit';
 function sppListen(name: string, options: SppOptions, callback: AsyncCallback<number>): void
 ```
 
-服务端使用，创建一个服务端监听套接字。使用Callback异步回调。
+服务端使用，创建一个服务端监听套接字。使用callback异步回调。
 
-通过入参[socket.SppOptions](arkts-connectivity-socket-sppoptions-i.md)的type参数，可以创建不同链路类型的服务端套接字，适用于不同的场景。该操作会在蓝牙子系统中注册对应的服务，表示服务端支持的能力。客户端可通过[socket.sppConnect](arkts-connectivity-socket-sppconnect-f.md)向该服务端发起连接请求。当应用不再需要该服务端套接字时，需通过[socket.sppCloseServerSocket](arkts-connectivity-socket-sppcloseserversocket-f.md)主动关闭创建时获取到的套接字，蓝牙子系统会删除此前注册的服务。如果此时客户端发起连接，就会连接失败。
+<br>- 通过入参[socket.SppOptions](arkts-connectivity-socket-sppoptions-i.md)的type参数，可以创建不同链路类型的服务端套接字，适用于不同的场景。该操作会在蓝牙子系统中注册对应的服务，表示服务端支持的能力。<br>- 客户端可通过[socket.sppConnect](arkts-connectivity-socket-sppconnect-f.md)向该服务端发起连接请求。<br>- 当应用不再需要该服务端套接字时，需通过[socket.sppCloseServerSocket](arkts-connectivity-socket-sppcloseserversocket-f.md)主动关闭创建时获取到的套接字，蓝牙子系统会删除此前注册的服务。如果此时客户端发起连接，就会连接失败。
 
 **起始版本：** 10
 

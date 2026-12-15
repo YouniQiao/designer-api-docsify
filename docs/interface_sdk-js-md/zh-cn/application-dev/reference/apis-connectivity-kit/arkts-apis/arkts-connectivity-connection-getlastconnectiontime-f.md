@@ -14,7 +14,7 @@ function getLastConnectionTime(deviceId: string): Promise<number>
 
 获取对端蓝牙设备最近一次连接的时间点。使用Promise异步回调。
 
-从API version 21开始，此接口支持使用对端设备的实际MAC地址获取最近一次连接时间。
+<br>- 从API version 21开始，此接口支持使用对端设备的实际MAC地址获取最近一次连接时间。
 
 **起始版本：** 15
 
@@ -28,7 +28,7 @@ function getLastConnectionTime(deviceId: string): Promise<number>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示对端设备MAC地址。例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示对端设备MAC地址。例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 

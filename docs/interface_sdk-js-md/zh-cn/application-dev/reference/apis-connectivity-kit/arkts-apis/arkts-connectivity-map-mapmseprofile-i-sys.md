@@ -4,11 +4,9 @@
 interface MapMseProfile extends BaseProfile
 ```
 
-该实例表示蓝牙消息访问协议中的MSE角色。
+该实例表示蓝牙消息访问协议中的[MSE](../../../connectivity/bluetooth/terminology.md#mse)角色。
 
-- 该类继承于[BaseProfile](arkts-connectivity-map-baseprofile-t.md)，因此可以使用其父类中的方法。  
-- 使用该类的接口前，需通过[createMapMseProfile](arkts-connectivity-map-createmapmseprofile-f.md)接口构造该类的实例。  
-- 和该实例角色相对应的是MCE角色。
+<br>- 该类继承于[BaseProfile](arkts-connectivity-baseprofile-baseprofile-i.md)，因此可以使用其父类中的方法。<br>- 使用该类的接口前，需通过[createMapMseProfile](arkts-connectivity-map-createmapmseprofile-f.md)接口构造该类的实例。<br>- 和该实例角色相对应的是[MCE](../../../connectivity/bluetooth/terminology.md#mce)角色。
 
 **继承/实现关系：** MapMseProfile extends [BaseProfile](arkts-connectivity-map-baseprofile-t.md)
 
@@ -46,7 +44,7 @@ disconnect(deviceId: string): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **错误码：**
 
@@ -83,13 +81,13 @@ getMessageAccessAuthorization(deviceId: string): Promise<AccessAuthorization>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;[AccessAuthorization](arkts-connectivity-map-accessauthorization-t-sys.md)&gt; | 以Promise的形式返回结果。如果成功，err为undefined，否则为错误对象。 |
+| Promise&lt;[AccessAuthorization](arkts-connectivity-map-accessauthorization-t-sys.md)&gt; | Promise对象，返回信息的访问权限。 |
 
 **错误码：**
 
@@ -126,14 +124,14 @@ setMessageAccessAuthorization(deviceId: string, authorization: AccessAuthorizati
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示远端设备地址，例如："11:22:33:44:55:66"。 |
 | authorization | [AccessAuthorization](arkts-connectivity-map-accessauthorization-t-sys.md) | 是 | 表示对信息访问的授权状态，例如允许访问（ACCESS_ALLOWED）、拒绝访问（ACCESS_DENIED）等。具体枚举值及含义详见[AccessAuthorization](arkts-connectivity-constant-accessauthorization-e-sys.md)。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | 以Promise的形式返回结果。如果成功，err为undefined，否则为错误对象。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 

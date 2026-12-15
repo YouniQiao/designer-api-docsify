@@ -4,6 +4,8 @@
 
 定义获取和使用NativeDisplaySoloist的相关函数。
 
+**引用文件：** <native_display_soloist/native_display_soloist.h>
+
 **库：** libnative_display_soloist.so
 
 **系统能力：** SystemCapability.Graphic.Graphic2D.HyperGraphicManager
@@ -30,7 +32,7 @@
 | [int32_t OH_DisplaySoloist_Destroy(OH_DisplaySoloist\* displaySoloist)](#oh_displaysoloist_destroy) | - | 销毁OH_DisplaySoloist实例并回收对象占用的内存。销毁前应先调用OH_DisplaySoloist_Stop停止回调。销毁后不应再访问该实例或依赖其回调。 |
 | [int32_t OH_DisplaySoloist_Start(OH_DisplaySoloist\* displaySoloist, OH_DisplaySoloist_FrameCallback callback, void\* data)](#oh_displaysoloist_start) | - | 开始请求VSync信号，并且每次VSync信号到来时调用回调函数。如果通过OH_DisplaySoloist_SetExpectedFrameRateRange设置了期望帧率范围，则开始生效该期望帧率范围。 |
 | [int32_t OH_DisplaySoloist_Stop(OH_DisplaySoloist\* displaySoloist)](#oh_displaysoloist_stop) | - | 用于停止请求VSync信号，并停止调用回调函数callback；同时会使通过OH_DisplaySoloist_SetExpectedFrameRateRange设置的期望帧率范围失效。 停止后可再次调用OH_DisplaySoloist_Start重新启动。与OH_DisplaySoloist_Start成对使用，且必须在OH_DisplaySoloist_Start之后调用。 |
-| [int32_t OH_DisplaySoloist_SetExpectedFrameRateRange(OH_DisplaySoloist\* displaySoloist, DisplaySoloist_ExpectedRateRange\* range)](#oh_displaysoloist_setexpectedframeraterange) | - | 设置VSync期望帧率范围，设置的期望帧率范围将作为系统调度的参考，系统会尽量在此范围内调整绘制帧率。 未调用该方法或传入DisplaySoloist_ExpectedRateRange(0, 0, 0)时，将跟随应用当前运行的帧率。 建议在调用OH_DisplaySoloist_Start前设置，以便立即生效；调用OH_DisplaySoloist_Start之后设置也可以生效但可能存在延迟。 |
+| [int32_t OH_DisplaySoloist_SetExpectedFrameRateRange(OH_DisplaySoloist\* displaySoloist, DisplaySoloist_ExpectedRateRange\* range)](#oh_displaysoloist_setexpectedframeraterange) | - | 设置VSync期望帧率范围，设置的期望帧率范围将作为系统调度的参考，系统会尽量在此范围内调整绘制帧率。未调用该方法时，将跟随应用当前运行的帧率。 建议在调用OH_DisplaySoloist_Start前设置，以便立即生效；调用OH_DisplaySoloist_Start之后设置也可以生效但可能存在延迟。 |
 
 ## 函数说明
 
@@ -54,9 +56,9 @@ OH_DisplaySoloist回调函数类型。在每次VSync信号到来时被系统调�
 
 | 参数项 | 描述 |
 | -- | -- |
-| long long timestamp | 当前帧VSync时间戳（单位：纳秒）。 |
-| long long targetTimestamp | 预期的下一帧VSync时间戳（单位：纳秒）。 |
-| void\* data | 用户自定义数据的指针。 |
+| long long timestamp | [入参] 当前帧VSync时间戳（单位：纳秒）。 |
+| long long targetTimestamp | [入参] 预期的下一帧VSync时间戳（单位：纳秒）。 |
+| void\* data | [入参] 用户自定义数据的指针。 |
 
 ### OH_DisplaySoloist_Create()
 
@@ -78,7 +80,7 @@ OH_DisplaySoloist* OH_DisplaySoloist_Create(bool useExclusiveThread)
 
 | 参数项 | 描述 |
 | -- | -- |
-| bool useExclusiveThread | 表示此OH_DisplaySoloist实例是否独占线程。true表示独占线程，false表示共享线程（与其他实例共享线程）。 |
+| bool useExclusiveThread | [入参] 表示此OH_DisplaySoloist实例是否独占线程。true表示独占线程，false表示共享线程（与其他实例共享线程）。 |
 
 **返回值：**
 
@@ -106,13 +108,13 @@ int32_t OH_DisplaySoloist_Destroy(OH_DisplaySoloist* displaySoloist)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_DisplaySoloist](capi-nativedisplaysoloist-oh-displaysoloist.md)\* displaySoloist | 一个指向OH_DisplaySoloist实例的指针，不能为空。 |
+| [OH_DisplaySoloist](capi-nativedisplaysoloist-oh-displaysoloist.md)\* displaySoloist | [入参] 一个指向OH_DisplaySoloist实例的指针，不能为空。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 返回值为0表示执行成功；-1表示执行失败，可能原因是传入错误的displaySoloist。 |
+| int32_t | <ul> <li>返回值为0表示执行成功。</li> <li>返回值为-1表示执行失败，可能原因是传入错误的displaySoloist。</li> </ul> |
 
 ### OH_DisplaySoloist_Start()
 
@@ -134,15 +136,15 @@ int32_t OH_DisplaySoloist_Start(OH_DisplaySoloist* displaySoloist, OH_DisplaySol
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_DisplaySoloist](capi-nativedisplaysoloist-oh-displaysoloist.md)\* displaySoloist | 一个指向OH_DisplaySoloist实例的指针，不能为空。 |
-| [OH_DisplaySoloist_FrameCallback](capi-native-display-soloist-h.md#oh_displaysoloist_framecallback) callback | 表示下一次VSync信号到来时执行的回调函数。 |
-| void\* data | 用户自定义数据的指针，用于传递自定义数据给回调函数。需要在回调函数中访问自定义数据时传入，可以为空。 |
+| [OH_DisplaySoloist](capi-nativedisplaysoloist-oh-displaysoloist.md)\* displaySoloist | [入参] 一个指向OH_DisplaySoloist实例的指针，不能为空。 |
+| [OH_DisplaySoloist_FrameCallback](capi-native-display-soloist-h.md#oh_displaysoloist_framecallback) callback | [入参] 表示下一次VSync信号到来时执行的回调函数。 |
+| void\* data | [入参] 用户自定义数据的指针，用于传递自定义数据给回调函数。需要在回调函数中访问自定义数据时传入，可以为空。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 返回值为0表示执行成功；-1表示执行失败，可能原因是传入错误的displaySoloist或callback。 |
+| int32_t | <ul> <li>返回值为0表示执行成功。</li> <li>返回值为-1表示执行失败，可能原因是传入错误的displaySoloist。</li> </ul> |
 
 ### OH_DisplaySoloist_Stop()
 
@@ -164,13 +166,13 @@ int32_t OH_DisplaySoloist_Stop(OH_DisplaySoloist* displaySoloist)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_DisplaySoloist](capi-nativedisplaysoloist-oh-displaysoloist.md)\* displaySoloist | 一个指向OH_DisplaySoloist实例的指针，不能为空。 |
+| [OH_DisplaySoloist](capi-nativedisplaysoloist-oh-displaysoloist.md)\* displaySoloist | [入参] 一个指向OH_DisplaySoloist实例的指针，不能为空。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 返回值为0表示执行成功；-1表示执行失败，可能原因是传入错误的displaySoloist。 |
+| int32_t | <ul> <li>返回值为0表示执行成功。</li> <li>返回值为-1表示执行失败，可能原因是传入错误的displaySoloist。</li> </ul> |
 
 ### OH_DisplaySoloist_SetExpectedFrameRateRange()
 
@@ -180,7 +182,7 @@ int32_t OH_DisplaySoloist_SetExpectedFrameRateRange(OH_DisplaySoloist* displaySo
 
 **描述：**
 
-设置VSync期望帧率范围，设置的期望帧率范围将作为系统调度的参考，系统会尽量在此范围内调整绘制帧率。 未调用该方法或传入DisplaySoloist_ExpectedRateRange(0, 0, 0)时，将跟随应用当前运行的帧率。 建议在调用OH_DisplaySoloist_Start前设置，以便立即生效；调用OH_DisplaySoloist_Start之后设置也可以生效但可能存在延迟。
+设置VSync期望帧率范围，设置的期望帧率范围将作为系统调度的参考，系统会尽量在此范围内调整绘制帧率。未调用该方法时，将跟随应用当前运行的帧率。 建议在调用OH_DisplaySoloist_Start前设置，以便立即生效；调用OH_DisplaySoloist_Start之后设置也可以生效但可能存在延迟。
 
 <!--Device-int32_t OH_DisplaySoloist_SetExpectedFrameRateRange(OH_DisplaySoloist* displaySoloist, DisplaySoloist_ExpectedRateRange* range)--><!--Device-int32_t OH_DisplaySoloist_SetExpectedFrameRateRange(OH_DisplaySoloist* displaySoloist, DisplaySoloist_ExpectedRateRange* range)-End-->
 
@@ -192,13 +194,13 @@ int32_t OH_DisplaySoloist_SetExpectedFrameRateRange(OH_DisplaySoloist* displaySo
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_DisplaySoloist](capi-nativedisplaysoloist-oh-displaysoloist.md)\* displaySoloist | 一个指向OH_DisplaySoloist实例的指针，不能为空。 |
-| [DisplaySoloist_ExpectedRateRange](capi-nativedisplaysoloist-displaysoloist-expectedraterange.md)\* range | 一个指向期望帧率范围DisplaySoloist_ExpectedRateRange实例的指针，不能为空。包含expected、min、max三个字段，单位为帧/秒（fps）， 字段需为非负整数，取值范围为[0, 设备最大帧率]，且满足min <= expected <= max。超出有效范围时参数校验失败。 |
+| [OH_DisplaySoloist](capi-nativedisplaysoloist-oh-displaysoloist.md)\* displaySoloist | [入参] 一个指向OH_DisplaySoloist实例的指针，不能为空。 |
+| [DisplaySoloist_ExpectedRateRange](capi-nativedisplaysoloist-displaysoloist-expectedraterange.md)\* range | [入参] 一个指向期望帧率范围DisplaySoloist_ExpectedRateRange实例的指针，不能为空。包含expected、min、max三个字段，单位为帧/秒（fps）， 字段需为非负整数，取值范围为[0, 设备最大帧率]，需满足min <= expected <= max，且三个值不能同时为0。超出有效范围时参数校验失败。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 返回值为0表示执行成功；-1表示执行失败，可能的失败原因：1. 必填参数未指定；2. 参数类型错误；3. 参数校验失败或DisplaySoloist_ExpectedRateRange无效。 |
+| int32_t | <ul> <li>返回值为0表示执行成功。</li> <li>返回值为-1表示执行失败，可能的失败原因：1. 必填参数未指定；2. 参数类型错误；3. 参数校验失败或DisplaySoloist_ExpectedRateRange无效。</li> </ul> |
 
 

@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function setRemoteDeviceType(deviceId: string, type: DeviceType): Promise<void>
 ```
 
-Set remote device custom type.
+Sets the custom type for a remote Bluetooth device. This API is applicable to scenarios where Bluetooth settings or device management apps display or process devices by type (such as cars, headsets, and hearing aids). This API uses a promise to return the result.
 
 **Since:** 12
 
@@ -30,14 +30,14 @@ Set remote device custom type.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| type | [DeviceType](arkts-connectivity-connection-devicetype-e-sys.md) | Yes | Indicates device type. |
+| deviceId | string | Yes | MAC address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
+| type | [DeviceType](arkts-connectivity-connection-devicetype-e-sys.md) | Yes | Device type to set. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise used to return the device type set. If the operation fails, an error code is returned. |
 
 **Error codes:**
 

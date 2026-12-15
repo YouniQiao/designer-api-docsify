@@ -12,7 +12,7 @@ import { access } from '@kit.ConnectivityKit';
 function on(type: 'stateChange', callback: Callback<BluetoothState>): void
 ```
 
-订阅本端蓝牙开关状态变化事件。使用Callback异步回调。从API18开始不再校验ohos.permission.ACCESS_BLUETOOTH权限。
+订阅本端蓝牙开关状态变化事件。使用callback异步回调。从API18开始不再校验ohos.permission.ACCESS_BLUETOOTH权限。
 
 **起始版本：** 10
 
@@ -30,7 +30,7 @@ function on(type: 'stateChange', callback: Callback<BluetoothState>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'stateChange' | 是 | 事件回调类型，支持的事件为'stateChange'，表示蓝牙开关状态变化事件。如：当调用[access.enableBluetooth](arkts-connectivity-access-enablebluetooth-f.md)或[access.disableBluetooth](arkts-connectivity-access-disablebluetooth-f.md)时，可触发该事件。 |
+| type | 'stateChange' | 是 | 事件回调类型，支持的事件为'stateChange'，表示蓝牙开关状态变化事件。<br>如：当调用[access.enableBluetooth](arkts-connectivity-access-enablebluetooth-f.md)或[access.disableBluetooth](arkts-connectivity-access-disablebluetooth-f.md)时，可触发该事件。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BluetoothState](arkts-connectivity-access-bluetoothstate-e.md)&gt; | 是 | 指定订阅的回调函数，会携带蓝牙开关状态。 |
 
 **错误码：**

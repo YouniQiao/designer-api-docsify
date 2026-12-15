@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function controlDeviceAction(controlDeviceActionParams: ControlDeviceActionParams): Promise<void>
 ```
 
-Controls the actions of Bluetooth peripherals.
+Sends a control command to Bluetooth headsets during scanning. This API uses a promise to return the result.
 
 **Since:** 15
 
@@ -30,13 +30,13 @@ Controls the actions of Bluetooth peripherals.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| controlDeviceActionParams | [ControlDeviceActionParams](arkts-connectivity-connection-controldeviceactionparams-i-sys.md) | Yes | Indicates the action for Bluetooth peripherals. |
+| controlDeviceActionParams | [ControlDeviceActionParams](arkts-connectivity-connection-controldeviceactionparams-i-sys.md) | Yes | Bluetooth peripheral control information. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 

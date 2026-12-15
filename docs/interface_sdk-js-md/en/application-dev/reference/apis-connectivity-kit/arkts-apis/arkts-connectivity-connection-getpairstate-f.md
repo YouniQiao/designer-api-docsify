@@ -12,7 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function getPairState(deviceId: string): BondState
 ```
 
-Obtains the pair state of a specified device.
+Obtains the pairing state of the peer Bluetooth device.
+
+<br>- Starting from API version 21, this API can be used to obtain the pairing state by using the actual MAC address of the peer device.
 
 **Since:** 11
 
@@ -30,13 +32,13 @@ Obtains the pair state of a specified device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the peer device, for example, "XX:XX:XX:XX:XX:XX". |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| [BondState](arkts-connectivity-connection-bondstate-e.md) | Returns the pair state. |
+| [BondState](arkts-connectivity-connection-bondstate-e.md) | Bluetooth pairing state of the device. |
 
 **Error codes:**
 

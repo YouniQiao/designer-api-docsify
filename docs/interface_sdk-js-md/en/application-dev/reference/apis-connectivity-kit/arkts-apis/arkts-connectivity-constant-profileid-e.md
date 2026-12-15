@@ -4,7 +4,7 @@
 export enum ProfileId
 ```
 
-The enum of profile id.
+Enumerates the Bluetooth profile IDs.
 
 **Since:** 10
 
@@ -18,7 +18,7 @@ The enum of profile id.
 PROFILE_A2DP_SOURCE = 1
 ```
 
-A2DP profile.
+[A2DP Source](../../../connectivity/bluetooth/terminology.md#a2dp-source) profile, which is used to send audio data.
 
 **Since:** 10
 
@@ -32,7 +32,7 @@ A2DP profile.
 PROFILE_HANDSFREE_AUDIO_GATEWAY = 4
 ```
 
-HFP profile.
+[HFP AG](../../../connectivity/bluetooth/terminology.md#hfp-ag) profile, which is used to send call audio data.
 
 **Since:** 10
 
@@ -46,7 +46,7 @@ HFP profile.
 PROFILE_HID_HOST = 6
 ```
 
-Human Interface Device (HID) profile.
+[HID Host](../../../connectivity/bluetooth/terminology.md#hid-host) profile, which is used to establish communication with the [HID Device](../../../connectivity/bluetooth/terminology.md#hid-device) and exchange data.
 
 **Since:** 10
 
@@ -60,7 +60,7 @@ Human Interface Device (HID) profile.
 PROFILE_PAN_NETWORK = 7
 ```
 
-PAN profile.
+[NAP](../../../connectivity/bluetooth/terminology.md#nap) profile, which is used to implement network sharing.
 
 **Since:** 10
 

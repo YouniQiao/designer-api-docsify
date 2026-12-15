@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function generateLocalOobData(transport: BluetoothTransport): Promise<OobData>
 ```
 
-Generate out-of-band data of the local device.
+Obtains the out-of-band ([OOB](../../../connectivity/bluetooth/terminology.md#oob)) communication data of the local device. After the generated OOB data is transmitted to the peer device through the out-of-band channel, the peer device can use the data to initiate a pairing process through [pairDeviceOutOfBand](arkts-connectivity-connection-pairdeviceoutofband-f-sys.md). This API uses a promise to return the result.
 
 **Since:** 23
 
@@ -30,13 +30,13 @@ Generate out-of-band data of the local device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| transport | [BluetoothTransport](arkts-connectivity-connection-bluetoothtransport-e.md) | Yes | Indicates the transport of a remote Bluetooth device. |
+| transport | [BluetoothTransport](arkts-connectivity-connection-bluetoothtransport-e.md) | Yes | Transport mode used for pairing with a peer device. <br>- If BR/EDR is used, pass **TRANSPORT_BR_EDR**. If BLE is used, pass **TRANSPORT_LE**. Other [BluetoothTransport](arkts-connectivity-connection-bluetoothtransport-e.md) types are not supported. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;[OobData](arkts-connectivity-connection-oobdata-i-sys.md)&gt; | Returns the out-of-band data. |
+| Promise&lt;[OobData](arkts-connectivity-connection-oobdata-i-sys.md)&gt; | Promise used to return the OOB data of the local device. |
 
 **Error codes:**
 

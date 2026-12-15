@@ -12,7 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function getRemoteDeviceName(deviceId: string): string
 ```
 
-Obtains the name of a peer Bluetooth device.
+Obtains the name of the peer Bluetooth device.
+
+<br>- Starting from API version 21, this API can be used to obtain the device name by using the actual MAC address of the peer device.
 
 **Since:** 10
 
@@ -30,13 +32,13 @@ Obtains the name of a peer Bluetooth device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the peer device, for example, "XX:XX:XX:XX:XX:XX". |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| string | Returns the device name in character string format. |
+| string | Device name returned as a string. |
 
 **Error codes:**
 
@@ -67,7 +69,9 @@ try {
 function getRemoteDeviceName(deviceId: string, alias?: boolean): string
 ```
 
-Obtains the name or alias of the Bluetooth peer device.
+Obtains the name of the peer Bluetooth device, where alias is an optional parameter.
+
+<br>- Starting from API version 21, this API can be used to obtain the device name by using the actual MAC address of the peer device.
 
 **Since:** 16
 
@@ -85,14 +89,14 @@ Obtains the name or alias of the Bluetooth peer device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| alias | boolean | No | Indicates whether to obtain the device alias. If the parameter is not provided, the device alias is obtained by default. |
+| deviceId | string | Yes | Address of the peer device, for example, "XX:XX:XX:XX:XX:XX". |
+| alias | boolean | No | Whether to obtain the alias of the peer Bluetooth device. <br>- If alias is carried, whether to obtain the alias of the peer Bluetooth device is determined by alias: true indicates obtaining the alias of the peer Bluetooth device, and false indicates obtaining the original name of the peer Bluetooth device. <br>- If alias is not carried, the default value is true, and the alias of the peer Bluetooth device is returned. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| string | Returns the device name in character string format. |
+| string | Device name returned in string format. |
 
 **Error codes:**
 

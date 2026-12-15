@@ -4,7 +4,7 @@
 export enum BluetoothState
 ```
 
-The enum of bluetooth state.
+Enumerates the Bluetooth states.
 
 **Since:** 10
 
@@ -18,7 +18,7 @@ The enum of bluetooth state.
 STATE_BLE_ON = 5
 ```
 
-Indicates the local Bluetooth is in LE only mode
+Bluetooth is in LE-only mode.
 
 **Since:** 10
 
@@ -34,7 +34,7 @@ Indicates the local Bluetooth is in LE only mode
 STATE_BLE_TURNING_OFF = 6
 ```
 
-Indicates the local Bluetooth is turning off LE only mode
+The LE-only mode is being turned off for Bluetooth.
 
 **Since:** 10
 
@@ -50,7 +50,7 @@ Indicates the local Bluetooth is turning off LE only mode
 STATE_BLE_TURNING_ON = 4
 ```
 
-Indicates the local Bluetooth is turning LE mode on
+The LE-only mode is being turned on for Bluetooth.
 
 **Since:** 10
 
@@ -66,7 +66,7 @@ Indicates the local Bluetooth is turning LE mode on
 STATE_OFF = 0
 ```
 
-Indicates the local Bluetooth is off
+Bluetooth is turned off.
 
 **Since:** 10
 
@@ -82,7 +82,7 @@ Indicates the local Bluetooth is off
 STATE_ON = 2
 ```
 
-Indicates the local Bluetooth is on, and ready for use
+Bluetooth is turned on.
 
 **Since:** 10
 
@@ -98,7 +98,7 @@ Indicates the local Bluetooth is on, and ready for use
 STATE_TURNING_OFF = 3
 ```
 
-Indicates the local Bluetooth is turning off
+Bluetooth is being turned off.
 
 **Since:** 10
 
@@ -114,7 +114,7 @@ Indicates the local Bluetooth is turning off
 STATE_TURNING_ON = 1
 ```
 
-Indicates the local Bluetooth is turning on
+Bluetooth is being turned on.
 
 **Since:** 10
 

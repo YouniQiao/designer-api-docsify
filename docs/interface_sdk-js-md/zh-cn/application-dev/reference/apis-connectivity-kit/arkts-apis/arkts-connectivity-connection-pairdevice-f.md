@@ -12,9 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function pairDevice(deviceId: string, callback: AsyncCallback<void>): void
 ```
 
-主动发起与对端蓝牙设备的配对流程。使用Callback异步回调。
+主动发起与对端蓝牙设备的配对流程。使用callback异步回调。
 
-若开发者不知道目标设备的[地址类型](arkts-connectivity-common-bluetoothaddresstype-e.md)，建议调用此接口发起配对。蓝牙配对状态通过[on('bondStateChange')](arkts-connectivity-connection-on-f.md#onbondstatechange)的回调结果获取。
+<br>- 若开发者不知道目标设备的[地址类型](arkts-connectivity-common-bluetoothaddresstype-e.md)，建议调用此接口发起配对。<br>- 蓝牙配对状态通过[on('bondStateChange')](arkts-connectivity-connection-on-f.md#onbondstatechange)的回调结果获取。
 
 **起始版本：** 10
 
@@ -32,7 +32,7 @@ function pairDevice(deviceId: string, callback: AsyncCallback<void>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 需要配对的对端蓝牙设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 需要配对的对端蓝牙设备地址，例如："11:22:33:44:55:66"。 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | 是 | 回调函数。当配对成功，err为undefined，否则为错误对象。 |
 
 **错误码：**
@@ -69,7 +69,7 @@ function pairDevice(deviceId: string): Promise<void>
 
 主动发起与对端蓝牙设备的配对流程。使用Promise异步回调。
 
-若开发者不知道目标设备的[地址类型](arkts-connectivity-common-bluetoothaddresstype-e.md)，建议调用此接口发起配对。蓝牙配对状态通过[on('bondStateChange')](arkts-connectivity-connection-on-f.md#onbondstatechange)的回调结果获取。
+<br>- 若开发者不知道目标设备的[地址类型](arkts-connectivity-common-bluetoothaddresstype-e.md)，建议调用此接口发起配对。<br>- 蓝牙配对状态通过[on('bondStateChange')](arkts-connectivity-connection-on-f.md#onbondstatechange)的回调结果获取。
 
 **起始版本：** 10
 
@@ -87,13 +87,13 @@ function pairDevice(deviceId: string): Promise<void>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 需要配对的对端蓝牙设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 需要配对的对端蓝牙设备地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | Promise对象。无返回结果的Promise对象。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
@@ -132,7 +132,7 @@ function pairDevice(deviceId: BluetoothAddress): Promise<void>
 
 主动发起与对端蓝牙设备的配对流程。使用Promise异步回调。
 
-若开发者已知目标设备的MAC地址及[地址类型](arkts-connectivity-common-bluetoothaddresstype-e.md)，建议调用此接口发起配对。蓝牙配对状态通过[on('bondStateChange')](arkts-connectivity-connection-on-f.md#onbondstatechange)的回调结果获取。
+<br>- 若开发者已知目标设备的MAC地址及[地址类型](arkts-connectivity-common-bluetoothaddresstype-e.md)，建议调用此接口发起配对。<br>- 蓝牙配对状态通过[on('bondStateChange')](arkts-connectivity-connection-on-f.md#onbondstatechange)的回调结果获取。
 
 **起始版本：** 21
 

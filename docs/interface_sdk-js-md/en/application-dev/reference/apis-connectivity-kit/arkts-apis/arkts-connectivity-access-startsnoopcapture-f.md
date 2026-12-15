@@ -16,6 +16,8 @@ Start capturing HCI packet and returns a socket file descriptor carrying the rea
 
 The data stream is encapsulated in the standard btsnoop format and can be forwarded to a PC for real-time parsing (for example, Wireshark). Multiple applications are not allowed to capture HCI packet simultaneously.
 
+Before calling this API, the application must obtain the **PRIVILEGE_MONITOR_RAW_BLUETOOTH_PACKETS** privilege. You can call [requestAuthorization](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-authorization-authorizationmanager-i.md#requestauthorization) to request the authorization.
+
 **Since:** 26.1.0
 
 **Required permissions:** ohos.permission.ACCESS_BLUETOOTH

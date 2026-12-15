@@ -4,7 +4,9 @@
 interface BleScanner
 ```
 
-Manages the ble scanner. Before calling a ble scanner method, you must use [createBleScanner](arkts-connectivity-ble-createblescanner-f.md) to create an BleScanner instance.
+Represents the BLE scanner class, which provides scan-related APIs.
+
+<br>- Before using the APIs of this class, you need to call [createBleScanner](arkts-connectivity-ble-createblescanner-f.md) to construct a BLE scanner instance. <br>- You can create multiple instances of this class to manage multiple scan processes.
 
 **Since:** 15
 
@@ -24,7 +26,9 @@ import { ble } from '@kit.ConnectivityKit';
 off(type: 'BLEDeviceFind', callback?: Callback<ScanReport>): void
 ```
 
-Unsubscribe BLE scan result.
+Unsubscribes from BLE scan result reporting events.
+
+<br>- After [stopScan](#stopscan) is called to stop the BLE scan, call this API to unsubscribe from scan result reporting events if device discovery is no longer needed.
 
 **Since:** 15
 
@@ -42,8 +46,8 @@ Unsubscribe BLE scan result.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'BLEDeviceFind' | Yes | Type of the scan result event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[ScanReport](arkts-connectivity-ble-scanreport-i.md)&gt; | No | Specifies the callback function notification for unsubscription. If the parameter is transferred, the parameter must be set to Callback function 1 in [on('BLEDeviceFind')] [on](#onbledevicefind): If no parameter is transferred, all callback function notifications corresponding to the type are unsubscribed from. |
+| type | 'BLEDeviceFind' | Yes | Event type. The value **BLEDeviceFind** indicates a scan result reporting event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[ScanReport](arkts-connectivity-ble-scanreport-i.md)&gt; | No | Callback to unregister. <br>If this parameter is specified, it must be the same as the callback in [on('BLEDeviceFind')](#onbledevicefind). If this parameter is not specified, all callbacks corresponding to the event type are unsubscribed. |
 
 **Error codes:**
 
@@ -76,7 +80,7 @@ try {
 on(type: 'BLEDeviceFind', callback: Callback<ScanReport>): void
 ```
 
-Subscribe BLE scan result.
+Subscribes to BLE scan result reporting events. This API uses an asynchronous callback to return the result.
 
 **Since:** 15
 
@@ -94,8 +98,8 @@ Subscribe BLE scan result.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'BLEDeviceFind' | Yes | Type of the scan result event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[ScanReport](arkts-connectivity-ble-scanreport-i.md)&gt; | Yes | Callback used to listen for the scan result event. |
+| type | 'BLEDeviceFind' | Yes | Event type. The value **BLEDeviceFind** indicates a scan result reporting event. <br>This event is triggered if a BLE device is discovered when [startScan](#startscan) is called. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[ScanReport](arkts-connectivity-ble-scanreport-i.md)&gt; | Yes | Callback used to return the set of scan results. |
 
 **Error codes:**
 
@@ -127,7 +131,9 @@ try {
 startScan(filters: Array<ScanFilter>, options?: ScanOptions): Promise<void>
 ```
 
-Starts scanning for specified BLE devices with filters.
+Starts BLE scanning. This API uses a promise to return the result.
+
+<br>- This API can be used to scan only BLE devices. <br>- You can obtain the scan result through the callback of [on('BLEDeviceFind')](#onbledevicefind). <br>- You can call [stopScan](#stopscan) to stop the BLE scan.
 
 **Since:** 15
 
@@ -145,14 +151,14 @@ Starts scanning for specified BLE devices with filters.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| filters | Array&lt;[ScanFilter](arkts-connectivity-ble-scanfilter-i.md)&gt; | Yes | Indicates the list of filters used to filter out specified devices. If you do not want to use filter, set this parameter to `null`. |
-| options | [ScanOptions](arkts-connectivity-ble-scanoptions-i.md) | No | Indicates the scanning configuration parameter. If this parameter is left blank, the default configuration is used. |
+| filters | Array&lt;[ScanFilter](arkts-connectivity-ble-scanfilter-i.md)&gt; | Yes | Filter criteria for BLE advertising. Devices that meet the filter criteria will be reported. <br>- If this parameter is set to **null**, all discoverable BLE devices nearby will be scanned. However, this method is not recommended as it may pick up unexpected devices and increase power consumption. <br>- In geofence scan reporting mode (that is, [ScanReportMode](arkts-connectivity-ble-scanreportmode-e.md) is set to **FENCE_SENSITIVITY_LOW** or **FENCE_SENSITIVITY_HIGH**), this parameter cannot be set to **null**; that is, non-null filters must be passed. <br>- Filter resources are shared by all applications. It is recommended that an application use no more than three filters. If filter resources are exhausted, the scan will fail and error code 2900009 will be returned. |
+| options | [ScanOptions](arkts-connectivity-ble-scanoptions-i.md) | No | Defines the scan configuration parameters. If this parameter is not specified, the default configuration is used. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Promise used to return the result. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 
@@ -202,7 +208,9 @@ try {
 stopScan(): Promise<void>
 ```
 
-Stops BLE scanning.
+Stops an ongoing BLE scan. This API uses a promise to return the result.
+
+<br>- This API works for a scan initiated by calling [startScan](#startscan). <br>- Call this API to stop the scanning if BLE device scanning is no longer needed.
 
 **Since:** 15
 
@@ -220,7 +228,7 @@ Stops BLE scanning.
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Promise used to return the result. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 

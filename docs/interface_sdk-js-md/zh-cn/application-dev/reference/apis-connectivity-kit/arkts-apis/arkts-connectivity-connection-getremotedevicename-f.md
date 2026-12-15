@@ -14,7 +14,7 @@ function getRemoteDeviceName(deviceId: string): string
 
 获取对端蓝牙设备的名称。
 
-从API version 21开始，此接口支持使用对端设备的实际MAC地址获取设备名称。
+<br>- 从API version 21开始，此接口支持使用对端设备的实际MAC地址获取设备名称。
 
 **起始版本：** 10
 
@@ -32,7 +32,7 @@ function getRemoteDeviceName(deviceId: string): string
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示对端设备的地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示对端设备的地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 
@@ -71,7 +71,7 @@ function getRemoteDeviceName(deviceId: string, alias?: boolean): string
 
 获取对端蓝牙设备的名称，其中alias为可选参数。
 
-从API version 21开始，此接口支持使用对端设备的实际MAC地址获取设备名称。
+<br>- 从API version 21开始，此接口支持使用对端设备的实际MAC地址获取设备名称。
 
 **起始版本：** 16
 
@@ -89,8 +89,8 @@ function getRemoteDeviceName(deviceId: string, alias?: boolean): string
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示对端设备的地址，例如："XX:XX:XX:XX:XX:XX"。 |
-| alias | boolean | 否 | 表示是否获取对端蓝牙设备别名。如果携带alias，则根据alias判断是否获取对端蓝牙设备别名：true表示获取对端蓝牙设备别名，false表示获取对端蓝牙设备原始名称。如果未携带alias，则默认值为true，返回对端蓝牙设备别名。 |
+| deviceId | string | 是 | 表示对端设备的地址，例如："11:22:33:44:55:66"。 |
+| alias | boolean | 否 | 表示是否获取对端蓝牙设备别名。<br>- 如果携带alias，则根据alias判断是否获取对端蓝牙设备别名：true表示获取对端蓝牙设备别名，false表示获取对端蓝牙设备原始名称。<br>- 如果未携带alias，则默认值为true，返回对端蓝牙设备别名。 |
 
 **返回值：**
 

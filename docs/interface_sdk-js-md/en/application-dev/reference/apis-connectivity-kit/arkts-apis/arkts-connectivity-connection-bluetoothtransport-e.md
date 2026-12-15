@@ -4,7 +4,7 @@
 enum BluetoothTransport
 ```
 
-Enum for the transport of a remote device
+Enumerates the device transport types.
 
 **Since:** 10
 
@@ -18,7 +18,7 @@ Enum for the transport of a remote device
 TRANSPORT_BR_EDR = 0
 ```
 
-The value of bluetooth transport BR/EDR.
+Transport mode of a classic Bluetooth (Basic Rate/Enhanced Data Rate, BR/EDR) device.
 
 **Since:** 10
 
@@ -34,7 +34,7 @@ The value of bluetooth transport BR/EDR.
 TRANSPORT_DUAL = 2
 ```
 
-The value of bluetooth transport DUAL.
+Transport mode of a dual-mode device that supports both classic Bluetooth (BR/EDR) and Bluetooth Low Energy (BLE). The device can select either classic Bluetooth (BR/EDR) or Bluetooth Low Energy (BLE) for communication as needed.
 
 **Since:** 20
 
@@ -50,7 +50,7 @@ The value of bluetooth transport DUAL.
 TRANSPORT_LE = 1
 ```
 
-The value of bluetooth transport LE.
+Transport mode of a Bluetooth Low Energy (BLE) device.
 
 **Since:** 10
 
@@ -66,7 +66,7 @@ The value of bluetooth transport LE.
 TRANSPORT_UNKNOWN = 3
 ```
 
-The unknown bluetooth transport.
+Unknown device transport mode.
 
 **Since:** 20
 

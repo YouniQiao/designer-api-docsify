@@ -4,7 +4,7 @@
 interface GattPermissions
 ```
 
-Describes the permission of a att attribute item.
+Defines the permissions required for GATT characteristic or descriptor read/write operations.
 
 **Since:** 20
 
@@ -24,7 +24,9 @@ import { ble } from '@kit.ConnectivityKit';
 read?: boolean
 ```
 
-The attribute field has the read permission.
+Whether reading characteristics or descriptors is allowed.
+
+**true** to enable, **false** otherwise. The default value is **true**.
 
 **Type:** boolean
 
@@ -44,7 +46,9 @@ The attribute field has the read permission.
 readEncrypted?: boolean
 ```
 
-The attribute field has the encrypted read permission.
+Whether the characteristic or descriptor needs to be encrypted before being read.
+
+The value **true** indicates that the characteristic or descriptor needs to be encrypted before being read, and the value **false** indicates the opposite. The default value is **false**.
 
 **Type:** boolean
 
@@ -64,7 +68,9 @@ The attribute field has the encrypted read permission.
 readEncryptedMitm?: boolean
 ```
 
-The attribute field has the read permission for encryption authentication.
+Whether the characteristic or descriptor to be read needs to be encrypted to prevent man-in-the-middle (MITM) attacks.
+
+Enabling encryption helps to prevent data from being tampered with by a third party. The value **true** means to enable encryption, and the value **false** indicates the opposite. The default value is **false**.
 
 **Type:** boolean
 
@@ -84,7 +90,9 @@ The attribute field has the read permission for encryption authentication.
 write?: boolean
 ```
 
-The attribute field has the write permission.
+Whether writing characteristics or descriptors is allowed.
+
+**true** to enable, **false** otherwise. The default value is **true**.
 
 **Type:** boolean
 
@@ -104,7 +112,9 @@ The attribute field has the write permission.
 writeEncrypted?: boolean
 ```
 
-The attribute field has the encrypted write permission.
+Whether the characteristic or descriptor needs to be encrypted before being written.
+
+The value **true** indicates that the characteristic or descriptor needs to be encrypted before being written, and the value **false** indicates the opposite. The default value is **false**.
 
 **Type:** boolean
 
@@ -124,7 +134,9 @@ The attribute field has the encrypted write permission.
 writeEncryptedMitm?: boolean
 ```
 
-The attribute field has the write permission for encryption authentication.
+Whether the characteristic or descriptor to be written needs to be encrypted to prevent MITM attacks.
+
+The value **true** means to enable encryption, and the value **false** indicates the opposite. The default value is **false**.
 
 **Type:** boolean
 
@@ -144,7 +156,9 @@ The attribute field has the write permission for encryption authentication.
 writeSigned?: boolean
 ```
 
-The attribute field has the signed write permission.
+Whether the characteristic or descriptor needs to be signed before being written.
+
+The value **true** means to enable encryption, and the value **false** indicates the opposite. The default value is **false**.
 
 **Type:** boolean
 
@@ -164,7 +178,9 @@ The attribute field has the signed write permission.
 writeSignedMitm?: boolean
 ```
 
-The attribute field has the write permission for signature authentication.
+Whether the characteristic or descriptor to be written needs to be signed to prevent MITM attacks.
+
+The value **true** means to enable encryption, and the value **false** indicates the opposite. The default value is **false**.
 
 **Type:** boolean
 

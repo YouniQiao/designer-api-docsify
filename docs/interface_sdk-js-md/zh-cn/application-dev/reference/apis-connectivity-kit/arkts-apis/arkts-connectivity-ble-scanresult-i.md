@@ -64,7 +64,7 @@ advertisingDataMap?: Map<number, Uint8Array>
 
 扫描到的设备广播数据集，从原始数据data字段中解析而来。
 
-Map的key表示广播数据类型，value表示对应数据类型的具体内容，如advertisingDataMap字段中key为0x0A的对应value含义为txPowerLevel值。若广播报文中携带任意广播数据内容，则该字段有值，否则内容为undefined。
+<br>- Map的key表示广播数据类型，value表示对应数据类型的具体内容，如advertisingDataMap字段中key为0x0A的对应value含义为txPowerLevel值。<br>- 若广播报文中携带任意广播数据内容，则该字段有值，否则内容为undefined。
 
 **类型：** Map&lt;number, Uint8Array&gt;
 
@@ -124,11 +124,11 @@ data: ArrayBuffer
 deviceId: string
 ```
 
-扫描到的蓝牙设备地址。例如："XX:XX:XX:XX:XX:XX"。
+扫描到的蓝牙设备地址。例如："11:22:33:44:55:66"。
 
 基于信息安全考虑，若应用开启扫描时没有在[ScanFilter](arkts-connectivity-ble-scanfilter-i.md)中配置[实际MAC地址](arkts-connectivity-common-bluetoothaddresstype-e.md)，则此处获取的设备地址为[虚拟MAC地址](arkts-connectivity-common-bluetoothaddresstype-e.md)。
 
-若和该设备地址配对成功后，该地址不会变更。若该设备重启蓝牙开关，重新获取到的虚拟地址会立即变更。若取消配对，蓝牙子系统会根据该地址的实际使用情况，决策后续变更时机；若其他应用正在使用该地址，则不会立刻变更。若要持久化保存该地址，可使用[access.addPersistentDeviceId](arkts-connectivity-access-addpersistentdeviceid-f.md)方法。
+<br>- 若和该设备地址配对成功后，该地址不会变更。<br>- 若该设备重启蓝牙开关，重新获取到的虚拟地址会立即变更。<br>- 若取消配对，蓝牙子系统会根据该地址的实际使用情况，决策后续变更时机；若其他应用正在使用该地址，则不会立刻变更。<br>- 若要持久化保存该地址，可使用[access.addPersistentDeviceId](arkts-connectivity-access-addpersistentdeviceid-f.md)方法。
 
 **类型：** string
 
@@ -170,7 +170,7 @@ manufacturerDataMap?: Map<number, Uint8Array>
 
 扫描到的设备制造商数据集合，从原始数据data字段中解析而来，在蓝牙协议中广播数据类型为0xFF。若广播报文中携带设备制造商数据，则该字段有值，否则内容为undefined。
 
-Map的key表示制造商ID，value表示对应制造商数据的具体内容。
+<br>- Map的key表示制造商ID，value表示对应制造商数据的具体内容。
 
 **类型：** Map&lt;number, Uint8Array&gt;
 
@@ -212,7 +212,7 @@ serviceDataMap?: Map<string, Uint8Array>
 
 扫描到的设备服务数据集合，从原始数据data字段中解析而来，在蓝牙协议中广播数据类型为0x16。若广播报文中携带设备服务数据，则该字段有值，否则内容为undefined。
 
-Map的key表示服务UUID，value表示对应UUID服务的具体内容。
+<br>- Map的key表示服务UUID，value表示对应UUID服务的具体内容。
 
 **类型：** Map&lt;string, Uint8Array&gt;
 

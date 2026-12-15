@@ -1039,7 +1039,7 @@ attributeModifier(modifier: AttributeModifier<T>): T
 
 | 类型 | 说明 |
 | --- | --- |
-| T | Current component. |
+| T | 返回当前组件。 |
 
 ## backdropBlur
 

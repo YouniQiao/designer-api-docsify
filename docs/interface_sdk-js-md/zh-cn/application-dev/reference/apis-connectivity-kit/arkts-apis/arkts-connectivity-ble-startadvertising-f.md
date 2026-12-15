@@ -14,7 +14,7 @@ function startAdvertising(setting: AdvertiseSetting, advData: AdvertiseData, adv
 
 开始发送BLE广播报文。
 
-当应用不再需要发送BLE广播报文时，需主动调用[ble.stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md)停止发送。同步接口，不要和API version 11的[ble.stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md)搭配使用。
+<br>- 当应用不再需要发送BLE广播报文时，需主动调用[ble.stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md)停止发送。<br>- 同步接口，不要和API version 11的[ble.stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md)搭配使用。
 
 **起始版本：** 10
 
@@ -107,9 +107,9 @@ try {
 function startAdvertising(advertisingParams: AdvertisingParams, callback: AsyncCallback<number>): void
 ```
 
-首次启动发送BLE广播报文。使用Callback异步回调。
+首次启动发送BLE广播报文。使用callback异步回调。
 
-启动成功后，蓝牙子系统会分配相关资源，并使用Callback异步返回该广播的标识。若携带了发送广播持续时间，则达到该持续时间后，广播会停止发送，但分配的广播资源还存在，可以通过[ble.enableAdvertising](arkts-connectivity-ble-enableadvertising-f.md)重新启动发送该广播。从API version 15开始，应用可多次调用，支持发起多路广播，每一路广播通过不同的ID标识管理。当应用不再需要该广播时，需调用API version 11开始支持的[ble.stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md)完全停止该广播，不要与API version 10开始支持的[ble.stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md)混用。
+<br>- 启动成功后，蓝牙子系统会分配相关资源，并使用callback异步返回该广播的标识。<br>- 若携带了发送广播持续时间，则达到该持续时间后，广播会停止发送，但分配的广播资源还存在，可以通过[ble.enableAdvertising](arkts-connectivity-ble-enableadvertising-f.md)重新启动发送该广播。<br>- 从API version 15开始，应用可多次调用，支持发起多路广播，每一路广播通过不同的ID标识管理。<br>- 当应用不再需要该广播时，需调用API version 11开始支持的[ble.stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md)完全停止该广播，不要与API version 10开始支持的[ble.stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md)混用。
 
 **起始版本：** 11
 
@@ -215,7 +215,7 @@ function startAdvertising(advertisingParams: AdvertisingParams): Promise<number>
 
 首次启动发送BLE广播报文。使用Promise异步回调。
 
-启动成功后，蓝牙子系统会分配相关资源，并使用Promise异步返回该广播的标识。若携带了发送广播持续时间，则达到该持续时间后，广播会停止发送，但分配的广播资源还存在，可以通过[ble.enableAdvertising](arkts-connectivity-ble-enableadvertising-f.md)重新启动发送该广播。从API version 15开始，应用可多次调用，支持发起多路广播，每一路广播通过不同的ID标识管理。当应用不再需要该广播时，需调用API version 11开始支持的[ble.stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md)完全停止该广播，不要与API version 10开始支持的[ble.stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md)混用。
+<br>- 启动成功后，蓝牙子系统会分配相关资源，并使用Promise异步返回该广播的标识。<br>- 若携带了发送广播持续时间，则达到该持续时间后，广播会停止发送，但分配的广播资源还存在，可以通过[ble.enableAdvertising](arkts-connectivity-ble-enableadvertising-f.md)重新启动发送该广播。<br>- 从API version 15开始，应用可多次调用，支持发起多路广播，每一路广播通过不同的ID标识管理。<br>- 当应用不再需要该广播时，需调用API version 11开始支持的[ble.stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md)完全停止该广播，不要与API version 10开始支持的[ble.stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md)混用。
 
 **起始版本：** 11
 
@@ -239,7 +239,7 @@ function startAdvertising(advertisingParams: AdvertisingParams): Promise<number>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;number&gt; | 广播ID标识，通过promise形式获取。 |
+| Promise&lt;number&gt; | Promise对象，返回广播ID标识。 |
 
 **错误码：**
 

@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function disconnectAllowedProfiles(deviceId: string, callback: AsyncCallback<void>): void
 ```
 
-Disconnects all allowed bluetooth profiles between the local and remote device.
+Disconnects all connected profiles for a remote device. This API uses an asynchronous callback to return the result.
 
 **Since:** 11
 
@@ -30,8 +30,8 @@ Disconnects all allowed bluetooth profiles between the local and remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | the callback result. |
+| deviceId | string | Yes | Address of the remote device to disconnect, for example, XX:XX:XX:XX:XX:XX. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. If the operation is successful, **err** is **undefined**. Otherwise, **err** is an error object. |
 
 **Error codes:**
 

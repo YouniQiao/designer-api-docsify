@@ -4,7 +4,7 @@
 interface AdvertisingDisableParams
 ```
 
-Parameter for dynamically disable advertising.
+Defines the parameters for disabling BLE advertising.
 
 **Since:** 11
 
@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 advertisingId: number
 ```
 
-Indicates the ID of current advertising.
+Advertising ID. The value is assigned when [ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md) is called to start advertising for the first time.
 
 **Type:** number
 

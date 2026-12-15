@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function setDevicePinCode(deviceId: string, code: string, callback: AsyncCallback<void>): void
 ```
 
-Set the pin during pairing when the pin type is PIN_TYPE_ENTER_PIN_CODE.
+During Bluetooth pairing, a dialog box prompts the user to enter a personal identification number (PIN). Call this API to set the PIN and complete Bluetooth pairing. This API uses an asynchronous callback to return the result.
 
 **Since:** 10
 
@@ -28,9 +28,9 @@ Set the pin during pairing when the pin type is PIN_TYPE_ENTER_PIN_CODE.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| code | string | Yes | The pin code entered by the user. |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | the callback of setDevicePinCode. |
+| deviceId | string | Yes | MAC address of the peer device, for example, "XX:XX:XX:XX:XX:XX". |
+| code | string | Yes | PIN entered by the user. The number of characters ranges from (0, 16], for example, "12345". |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. If the PIN is set successfully, **err** is **undefined**. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -64,7 +64,7 @@ try {
 function setDevicePinCode(deviceId: string, code: string): Promise<void>
 ```
 
-Set the pin during pairing when the pin type is PIN_TYPE_ENTER_PIN_CODE.
+Sets the PIN used to complete Bluetooth pairing. This API uses a promise to return the result.
 
 **Since:** 10
 
@@ -80,14 +80,14 @@ Set the pin during pairing when the pin type is PIN_TYPE_ENTER_PIN_CODE.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| code | string | Yes | The pin code entered by the user. |
+| deviceId | string | Yes | MAC address of the peer device, for example, "XX:XX:XX:XX:XX:XX". |
+| code | string | Yes | PIN entered by the user. The number of characters ranges from (0, 16], for example, "12345". |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 

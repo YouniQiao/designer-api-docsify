@@ -1,6 +1,6 @@
-# @ohos.bluetooth.wearDetection(Bluetooth wear detection module)
+# @ohos.bluetooth.wearDetection(Bluetooth Wear Detection Module)
 
-Provides methods to manage the wearing detection function.
+The **bluetooth.wearDetection** module provides APIs for checking whether a Bluetooth audio device (such as a Bluetooth earphone) supports wear detection and whether wear detection is enabled, and enabling or disabling wear detection for a device.
 
 **Since:** 11
 
@@ -21,12 +21,12 @@ import { wearDetection } from '@kit.ConnectivityKit';
 
 | Name | Description |
 | --- | --- |
-| [disableWearDetection](arkts-connectivity-weardetection-disableweardetection-f-sys.md#disableweardetection-1) | Turn off the wearing detection switch. |
-| [disableWearDetection](arkts-connectivity-weardetection-disableweardetection-f-sys.md#disableweardetection-2) | Turn off the wearing detection switch. |
-| [enableWearDetection](arkts-connectivity-weardetection-enableweardetection-f-sys.md#enableweardetection-1) | Turn on the wearing detection switch. |
-| [enableWearDetection](arkts-connectivity-weardetection-enableweardetection-f-sys.md#enableweardetection-2) | Turn on the wearing detection switch. |
-| [isWearDetectionEnabled](arkts-connectivity-weardetection-isweardetectionenabled-f-sys.md#isweardetectionenabled-1) | Check whether the wearing detection is enabled. |
-| [isWearDetectionEnabled](arkts-connectivity-weardetection-isweardetectionenabled-f-sys.md#isweardetectionenabled-2) | Check whether the wearing detection is enabled. |
-| [isWearDetectionSupported](arkts-connectivity-weardetection-isweardetectionsupported-f-sys.md#isweardetectionsupported-1) | Checks whether the device supports wear detection. |
-| [isWearDetectionSupported](arkts-connectivity-weardetection-isweardetectionsupported-f-sys.md#isweardetectionsupported-2) | Checks whether the device supports wear detection. |
+| [disableWearDetection](arkts-connectivity-weardetection-disableweardetection-f-sys.md#disableweardetection-1) | Disables wear detection for a device. This API uses an asynchronous callback to return the result. |
+| [disableWearDetection](arkts-connectivity-weardetection-disableweardetection-f-sys.md#disableweardetection-2) | Disables wear detection for a device. This API uses a promise to return the result. |
+| [enableWearDetection](arkts-connectivity-weardetection-enableweardetection-f-sys.md#enableweardetection-1) | Enables wear detection for a device. This API uses an asynchronous callback to return the result. |
+| [enableWearDetection](arkts-connectivity-weardetection-enableweardetection-f-sys.md#enableweardetection-2) | Enables wear detection for a device. This API uses a promise to return the result. |
+| [isWearDetectionEnabled](arkts-connectivity-weardetection-isweardetectionenabled-f-sys.md#isweardetectionenabled-1) | Checks whether wearing detection is enabled for a device. This API uses an asynchronous callback to return the result. |
+| [isWearDetectionEnabled](arkts-connectivity-weardetection-isweardetectionenabled-f-sys.md#isweardetectionenabled-2) | Checks whether wearing detection is enabled for a device. This API uses a promise to return the result. |
+| [isWearDetectionSupported](arkts-connectivity-weardetection-isweardetectionsupported-f-sys.md#isweardetectionsupported-1) | Checks whether the device supports wearing detection. This API uses an asynchronous callback to return the result. |
+| [isWearDetectionSupported](arkts-connectivity-weardetection-isweardetectionsupported-f-sys.md#isweardetectionsupported-2) | Checks whether the device supports wearing detection. This API uses a promise to return the result. |
 <!--DelEnd-->

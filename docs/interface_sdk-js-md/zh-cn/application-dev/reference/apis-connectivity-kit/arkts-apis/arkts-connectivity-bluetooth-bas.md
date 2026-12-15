@@ -1,6 +1,6 @@
 # @ohos.bluetooth.bas(蓝牙bas模块)
 
-提供了访问BAS（Battery Service，电量服务）相关能力的方法，包括读取远端设备电量信息、监听远端设备电量信息变化等。
+bas模块提供了访问BAS（Battery Service，电量服务）相关能力的方法，包括读取远端设备电量信息、监听远端设备电量信息变化等。
 
 **起始版本：** 26.0.0
 
@@ -23,10 +23,10 @@ import { bas } from '@kit.ConnectivityKit';
 
 | 名称 | 说明 |
 | --- | --- |
-| [getRemoteDeviceBatteryInfo](arkts-connectivity-bas-getremotedevicebatteryinfo-f-sys.md#getremotedevicebatteryinfo-1) | 查询远端设备的电量信息。 |
+| [getRemoteDeviceBatteryInfo](arkts-connectivity-bas-getremotedevicebatteryinfo-f-sys.md#getremotedevicebatteryinfo-1) | 查询远端设备的电量信息。使用Promise异步回调。 |
 | [isBasSupported](arkts-connectivity-bas-isbassupported-f-sys.md#isbassupported-1) | 判断本机设备是否可以获取远端设备的电量。 |
 | [offBatteryChange](arkts-connectivity-bas-offbatterychange-f-sys.md#offbatterychange-1) | 取消订阅远端设备电量状态变化事件。 |
-| [onBatteryChange](arkts-connectivity-bas-onbatterychange-f-sys.md#onbatterychange-1) | 订阅远端设备电量状态变化事件。 |
+| [onBatteryChange](arkts-connectivity-bas-onbatterychange-f-sys.md#onbatterychange-1) | 订阅远端设备电量状态变化事件。使用callback异步回调。 |
 <!--DelEnd-->
 
 <!--Del-->

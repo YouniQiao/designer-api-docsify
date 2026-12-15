@@ -4,7 +4,7 @@
 type BluetoothAddress = common.BluetoothAddress
 ```
 
-Bluetooth device address.
+Defines the address information of a Bluetooth device, including the address and address type.
 
 **Type:** [common.BluetoothAddress](arkts-connectivity-common-bluetoothaddress-i.md)
 

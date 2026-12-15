@@ -14,7 +14,7 @@ function stopBluetoothDiscovery(): void
 
 关闭蓝牙扫描。
 
-关闭的扫描是由[connection.startBluetoothDiscovery](arkts-connectivity-connection-startbluetoothdiscovery-f.md)触发的。当应用不再需要扫描设备时，需主动调用该方法关闭扫描。若不在扫描过程中，请勿重复调用该方法（可使用[connection.isBluetoothDiscovering](arkts-connectivity-connection-isbluetoothdiscovering-f.md)判断蓝牙当前是否处于扫描过程中）。
+<br>- 关闭的扫描是由[connection.startBluetoothDiscovery](arkts-connectivity-connection-startbluetoothdiscovery-f.md)触发的。<br>- 当应用不再需要扫描设备时，需主动调用该方法关闭扫描。<br>- 若不在扫描过程中，请勿重复调用该方法（可使用[connection.isBluetoothDiscovering](arkts-connectivity-connection-isbluetoothdiscovering-f.md)判断蓝牙当前是否处于扫描过程中）。
 
 **起始版本：** 10
 

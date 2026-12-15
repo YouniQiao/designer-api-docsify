@@ -4,7 +4,7 @@
 enum PinType
 ```
 
-Enum for the type of pairing to a remote device
+Enumerates the Bluetooth pairing types.
 
 **Since:** 10
 
@@ -20,7 +20,7 @@ Enum for the type of pairing to a remote device
 PIN_TYPE_CONFIRM_PASSKEY = 2
 ```
 
-The user needs to confirm the passkey displayed on the local device.
+The user needs to confirm the PASSKEY displayed on the local device.
 
 **Since:** 10
 
@@ -38,7 +38,7 @@ The user needs to confirm the passkey displayed on the local device.
 PIN_TYPE_DISPLAY_PIN_CODE = 5
 ```
 
-The user needs to enter the pin code displayed on the peer device, used for bluetooth 2.0.
+The user needs to enter the PIN displayed on the peer device for Bluetooth 2.0 devices.
 
 **Since:** 10
 
@@ -56,7 +56,7 @@ The user needs to enter the pin code displayed on the peer device, used for blue
 PIN_TYPE_ENTER_PASSKEY = 1
 ```
 
-The user needs to enter the passkey displayed on the peer device.
+The user needs to enter the PASSKEY displayed on the peer device.
 
 **Since:** 10
 
@@ -74,7 +74,7 @@ The user needs to enter the passkey displayed on the peer device.
 PIN_TYPE_ENTER_PIN_CODE = 0
 ```
 
-The user needs to enter the pin code displayed on the peer device.
+The user needs to enter the PIN displayed on the peer device.
 
 **Since:** 10
 
@@ -92,7 +92,7 @@ The user needs to enter the pin code displayed on the peer device.
 PIN_TYPE_NO_PASSKEY_CONSENT = 3
 ```
 
-The user needs to accept or deny the pairing request.
+There is no PASSKEY, and the user needs to accept or reject the pairing request.
 
 **Since:** 10
 
@@ -110,7 +110,7 @@ The user needs to accept or deny the pairing request.
 PIN_TYPE_NOTIFY_PASSKEY = 4
 ```
 
-The user needs to enter the passkey displayed on the local device on the peer device.
+The user needs to enter the PASSKEY displayed on the local device on the peer device.
 
 **Since:** 10
 
@@ -128,7 +128,7 @@ The user needs to enter the passkey displayed on the local device on the peer de
 PIN_TYPE_OOB_CONSENT = 6
 ```
 
-The user needs to accept or deny the OOB pairing request.
+The user needs to accept or reject the out of band (OOB) pairing request.
 
 **Since:** 10
 
@@ -146,7 +146,7 @@ The user needs to accept or deny the OOB pairing request.
 PIN_TYPE_PIN_16_DIGITS = 7
 ```
 
-The user needs to enter the 16-digit pin code displayed on the peer device.
+The user needs to enter the 16-digit PIN displayed on the peer device.
 
 **Since:** 10
 

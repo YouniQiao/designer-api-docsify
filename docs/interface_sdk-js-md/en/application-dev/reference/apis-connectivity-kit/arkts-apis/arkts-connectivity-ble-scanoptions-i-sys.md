@@ -4,7 +4,7 @@
 interface ScanOptions
 ```
 
-Describes the parameters for scan.
+Defines the scan options.
 
 **Since:** 10
 

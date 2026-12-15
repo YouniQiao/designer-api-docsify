@@ -4,7 +4,7 @@
 interface ScanReport
 ```
 
-Describes the contents of the scan report.
+Defines the scan report.
 
 **Since:** 15
 
@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 reportType: ScanReportType
 ```
 
-The type of scan report
+Type of the scan report.
 
 **Type:** [ScanReportType](arkts-connectivity-ble-scanreporttype-e.md)
 
@@ -44,7 +44,7 @@ The type of scan report
 scanResult: Array<ScanResult>
 ```
 
-Describes the contents of the scan results.
+Scan result to be reported upon scanning advertising packets that meet the filter criteria.
 
 **Type:** Array&lt;[ScanResult](arkts-connectivity-ble-scanresult-i.md)&gt;
 

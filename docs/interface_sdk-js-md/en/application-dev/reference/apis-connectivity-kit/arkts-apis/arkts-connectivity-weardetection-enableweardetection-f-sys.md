@@ -12,7 +12,7 @@ import { wearDetection } from '@kit.ConnectivityKit';
 function enableWearDetection(deviceId: string, callback: AsyncCallback<void>): void
 ```
 
-Turn on the wearing detection switch.
+Enables wear detection for a device. This API uses an asynchronous callback to return the result.
 
 **Since:** 11
 
@@ -28,8 +28,8 @@ Turn on the wearing detection switch.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID.For example, "11:22:33:AA:BB:FF", |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | the Callback result. |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. If the operation is successful, **err** is **undefined**. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -67,7 +67,7 @@ try {
 function enableWearDetection(deviceId: string): Promise<void>
 ```
 
-Turn on the wearing detection switch.
+Enables wear detection for a device. This API uses a promise to return the result.
 
 **Since:** 11
 
@@ -83,13 +83,13 @@ Turn on the wearing detection switch.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID.For example, "11:22:33:AA:BB:FF", |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 

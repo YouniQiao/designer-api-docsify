@@ -24,8 +24,8 @@ import { ethernet } from '@kit.NetworkKit';
 | [getIfaceConfig](arkts-network-ethernet-getifaceconfig-f.md#getifaceconfig-1) | Obtains the configuration of the specified network interface. This API uses an asynchronous callback to return the result. |
 | [getIfaceConfig](arkts-network-ethernet-getifaceconfig-f.md#getifaceconfig-2) | Obtains the configuration of the specified network interface. This API uses a promise to return the result. |
 | [getMacAddress](arkts-network-ethernet-getmacaddress-f.md#getmacaddress-1) | Obtains the names of all Ethernet NICs and the MAC address information of the corresponding NICs. This API uses a promise to return the result. |
-| [off('interfaceStateChange')](arkts-network-ethernet-off-f.md#offinterfacestatechange) | Unregisters the listener for network card hot-swap events. This API uses an asynchronous callback to return the result. |
-| [on('interfaceStateChange')](arkts-network-ethernet-on-f.md#oninterfacestatechange) | Registers a listener for network card hot-swap events. This API uses an asynchronous callback to return the result. |
+| [off('interfaceStateChange')](arkts-network-ethernet-off-f.md#offinterfacestatechange) | Deregisters the event of monitoring the status change of the Ethernet adapter. |
+| [on('interfaceStateChange')](arkts-network-ethernet-on-f.md#oninterfacestatechange) | Registers the event of listening on the status change of the Ethernet adapter. This event is triggered when an Ethernet card is added, removed, or the link activation status changes. After the listener is registered, the system does not receive the notification of the current network adapter status immediately. The callback is triggered only when the network adapter status changes. If the same callback function is invoked repeatedly, the callback function takes effect only once, and no repeated notification is received. To register multiple listeners, use different callback functions. Each callback function receives event notifications. |
 
 <!--Del-->
 ### Functions(System API)
@@ -49,15 +49,8 @@ import { ethernet } from '@kit.NetworkKit';
 | --- | --- |
 | [EthernetDeviceInfos](arkts-network-ethernet-ethernetdeviceinfos-i.md) | Defines Ethernet device information. |
 | [InterfaceConfiguration](arkts-network-ethernet-interfaceconfiguration-i.md) | Defines the network configuration for the Ethernet connection. |
+| [InterfaceStateInfo](arkts-network-ethernet-interfacestateinfo-i.md) | Listens for status changes of an Ethernet NIC. |
 | [MacAddressInfo](arkts-network-ethernet-macaddressinfo-i.md) | Defines the name and MAC address of an Ethernet NIC. |
-
-<!--Del-->
-### Interfaces(System API)
-
-| Name | Description |
-| --- | --- |
-| [InterfaceStateInfo](arkts-network-ethernet-interfacestateinfo-i-sys.md) | Listens for status changes of an Ethernet NIC. |
-<!--DelEnd-->
 
 ### Types
 

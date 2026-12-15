@@ -4,7 +4,7 @@
 interface HidDeviceQos
 ```
 
-Represents the Quality of Service (QoS) settings for a bluetooth hid device application.
+Describes the QoS parameters of an HID device. This API defines the traffic control, delay guarantee, and reliability policy of an HID data transmission channel, optimizing Bluetooth transmission performance and ensuring real-time responsiveness of the device.
 
 **Since:** 23
 
@@ -24,7 +24,7 @@ import { hid } from '@kit.ConnectivityKit';
 delayVariation?: number
 ```
 
-L2CAP delay variation, default = -1.
+Latency fluctuation range allowed, in μs. The default value is **-1**, indicating that there is no latency fluctuation range limit.
 
 **Type:** number
 
@@ -42,7 +42,7 @@ L2CAP delay variation, default = -1.
 latency?: number
 ```
 
-L2CAP latency, default = -1.
+Maximum latency allowed, in μs. The default value is **-1**, indicating that there is no latency limit.
 
 **Type:** number
 
@@ -60,7 +60,7 @@ L2CAP latency, default = -1.
 peakBandwidth?: number
 ```
 
-L2CAP peak bandwidth, default = 0.
+Maximum transfer rate, in bytes/s. The default value is **0**, indicating that there is no limit on the transfer rate.
 
 **Type:** number
 
@@ -78,7 +78,7 @@ L2CAP peak bandwidth, default = 0.
 serviceType?: ServiceType
 ```
 
-L2CAP service type, default = SERVICE_BEST_EFFORT.
+Service type. The default value is **SERVICE_BEST_EFFORT**.
 
 **Type:** [ServiceType](arkts-connectivity-hid-servicetype-e.md)
 
@@ -96,7 +96,7 @@ L2CAP service type, default = SERVICE_BEST_EFFORT.
 tokenBucketSize?: number
 ```
 
-L2CAP token bucket size, default = 0.
+Maximum amount of data that can exceed the value of **tokenRate** in a short period of time, in bytes. The default value is **0**, indicating that there is no limit on the maximum amount of data.
 
 **Type:** number
 
@@ -114,7 +114,7 @@ L2CAP token bucket size, default = 0.
 tokenRate?: number
 ```
 
-L2CAP tokenRate, means transmission rate, default = 0.
+Average amount of data that can be transmitted per unit time, in byte/s. The default value is **0**, indicating that there is no limit on the average amount of data.
 
 **Type:** number
 

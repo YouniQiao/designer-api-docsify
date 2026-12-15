@@ -4,7 +4,7 @@
 interface HidDeviceSdp
 ```
 
-描述HID设备在服务发现协议（SDP）中的服务注册配置。该结构定义了HID设备的身份标识、能力描述和协议特征，是HID主机发现、识别和连接HID设备的关键参数。
+描述HID设备在服务发现协议（[SDP](../../../connectivity/bluetooth/terminology.md#sdp)）中的服务注册配置。该结构定义了HID设备的身份标识、能力描述和协议特征，是HID主机发现、识别和连接HID设备的关键参数。
 
 **起始版本：** 23
 
@@ -42,7 +42,7 @@ HID设备的描述信息，要求长度范围：[1, 50]，单位：Byte。
 descriptors: Uint8Array
 ```
 
-用于标识蓝牙HID设备功能定义的描述符。描述符会为每个支持的报告分配一个唯一的ID， 并详细定义该ID下报告的长度、结构与各字段含义。填写时需要遵循USB HID规范。
+用于标识蓝牙HID设备功能定义的描述符。描述符会为每个支持的报告分配一个唯一的ID， 并详细定义该ID下报告的长度、结构与各字段含义。填写时需要遵循[USB HID](https://www.usb.org/hid)规范。
 
 **类型：** Uint8Array
 

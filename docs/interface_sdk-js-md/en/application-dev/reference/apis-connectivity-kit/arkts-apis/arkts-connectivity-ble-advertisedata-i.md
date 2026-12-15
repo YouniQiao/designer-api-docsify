@@ -4,7 +4,9 @@
 interface AdvertiseData
 ```
 
-Describes the advertising data.
+Defines the BLE advertising packet data, which can also be used in the response to a scan request. Both traditional advertising and extended advertising are supported. The maximum length of a traditional advertising packet is 31 bytes, and the maximum length of an extended advertising packet is determined by the Bluetooth chip capability. The advertising will fail if the maximum length is exceeded.
+
+<br>- In the traditional advertising mode, when all parameters are included (especially the advertising name, which is set by **includeDeviceName** or **advertiseName**), pay attention to the length of advertising packets.
 
 **Since:** 10
 
@@ -24,7 +26,11 @@ import { ble } from '@kit.ConnectivityKit';
 advertiseName?: string
 ```
 
-Indicates the local name data type in the advertisement packet. If both the property and [includeDeviceName](#includedevicename) property are used together, the [advertiseName](#advertisename) property will ultimately take effect.
+Custom advertising name. If this parameter is not set, the custom advertising name is not carried by default.
+
+This parameter cannot be used with **includeDeviceName**.
+
+[ohos.permission.MANAGE_BLUETOOTH_ADVERTISER_NAME](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_bluetooth_advertiser_name)
 
 **Type:** string
 
@@ -46,7 +52,11 @@ Indicates the local name data type in the advertisement packet. If both the prop
 includeDeviceName?: boolean
 ```
 
-Indicates whether the device name will be included in the advertisement packet.
+Whether to include the device name as the advertising name.
+
+The value **true** means to include the Bluetooth device name, and the value **false** means the opposite. The default value is **false**.
+
+If the application needs to customize an advertising name, **advertiseName** can be used. This parameter cannot be used with **advertiseName**.
 
 **Type:** boolean
 
@@ -66,7 +76,11 @@ Indicates whether the device name will be included in the advertisement packet.
 includeTxPower?: boolean
 ```
 
-Indicates whether the tx power will be included in the advertisement packet.
+Whether to include the transmit power.
+
+The value **true** means to include the transmit power, and the value **false** means the opposite. The default value is **false**.
+
+This parameter occupies three bytes.
 
 **Type:** boolean
 
@@ -86,7 +100,7 @@ Indicates whether the tx power will be included in the advertisement packet.
 manufactureData: Array<ManufactureData>
 ```
 
-The specified manufacturer data list to this advertisement
+Manufacturer data.
 
 **Type:** Array&lt;[ManufactureData](arkts-connectivity-ble-manufacturedata-i.md)&gt;
 
@@ -106,7 +120,7 @@ The specified manufacturer data list to this advertisement
 serviceData: Array<ServiceData>
 ```
 
-The specified service data list to this advertisement
+Service data.
 
 **Type:** Array&lt;[ServiceData](arkts-connectivity-ble-servicedata-i.md)&gt;
 
@@ -126,7 +140,7 @@ The specified service data list to this advertisement
 serviceUuids: Array<string>
 ```
 
-The specified service UUID list to this advertisement
+Service UUID.
 
 **Type:** Array&lt;string&gt;
 

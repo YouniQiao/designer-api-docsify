@@ -4,7 +4,7 @@
 interface InterruptData
 ```
 
-Describe the interrupt data is received from remote host.
+Describes the interrupt data received from an HID host.
 
 **Since:** 23
 
@@ -24,7 +24,7 @@ import { hid } from '@kit.ConnectivityKit';
 data: Uint8Array
 ```
 
-data of interrupt data.
+Interrupt data. The content length and parsing mode must strictly match the format defined for the report ID in the descriptor provided by [HidDeviceSdp](arkts-connectivity-hid-hiddevicesdp-i.md) during HID device registration.
 
 **Type:** Uint8Array
 
@@ -42,7 +42,7 @@ data of interrupt data.
 id: number
 ```
 
-id of interrupt data.
+Report ID defined in the descriptor provided by [HidDeviceSdp](arkts-connectivity-hid-hiddevicesdp-i.md) during HID device registration, which is used to identify the report type. For a simple device without an ID, this parameter must be set to **0**. For a device that defines multiple report IDs, the corresponding ID value must be passed, which must be the same as the value defined in the descriptor.
 
 **Type:** number
 

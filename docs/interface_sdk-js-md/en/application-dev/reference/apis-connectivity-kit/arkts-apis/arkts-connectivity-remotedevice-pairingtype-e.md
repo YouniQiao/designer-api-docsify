@@ -54,7 +54,7 @@ Pairing type with authentication based on digit comparison. Users must ensure th
 PAIRING_TYPE_PASSCODE = 1
 ```
 
-Pairing type with passcode authentication. Users need to enter the pairing code displayed on one device into the other device.
+Indicates the passcode authentication mode. You need to enter the pairing passcode displayed on the other device on one device.
 
 **Since:** 26.0.0
 

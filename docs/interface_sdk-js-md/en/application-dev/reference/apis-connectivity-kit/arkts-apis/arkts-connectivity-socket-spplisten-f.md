@@ -12,7 +12,9 @@ import { socket } from '@kit.ConnectivityKit';
 function sppListen(name: string, options: SppOptions, callback: AsyncCallback<number>): void
 ```
 
-Creates a Bluetooth server listening socket.
+Creates a server listening socket. This API uses an asynchronous callback to return the result.
+
+<br>- To adapt to different use cases, you can create server sockets for different link types by setting the **type** parameter in [socket.SppOptions](arkts-connectivity-socket-sppoptions-i.md). This operation registers the corresponding service with the Bluetooth subsystem to indicate the capabilities supported by the server. <br>- The client can send a connection request to the server by calling [socket.sppConnect](arkts-connectivity-socket-sppconnect-f.md). <br>- If the server socket is no longer needed, the application needs to proactively close the socket by calling [socket.sppCloseServerSocket](arkts-connectivity-socket-sppcloseserversocket-f.md). The Bluetooth subsystem then deletes the corresponding service registered earlier. If the client initiates a connection at this time, the connection fails.
 
 **Since:** 10
 
@@ -26,9 +28,9 @@ Creates a Bluetooth server listening socket.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| name | string | Yes | Indicates the service name. |
-| options | [SppOptions](arkts-connectivity-socket-sppoptions-i.md) | Yes | Indicates the listen parameters. |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;number&gt; | Yes | Callback used to return a server socket ID. |
+| name | string | Yes | Service name, which is a string of 0 to 256 characters. |
+| options | [SppOptions](arkts-connectivity-socket-sppoptions-i.md) | Yes | Socket configuration parameters. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;number&gt; | Yes | Callback used to return the result. If the server socket is created successfully, **err** is **undefined**, and **data** is the ID (a non-negative number) of the server socket. Otherwise, **err** is an error object. |
 
 **Error codes:**
 

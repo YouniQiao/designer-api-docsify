@@ -12,7 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function pairDevice(deviceId: string, callback: AsyncCallback<void>): void
 ```
 
-Starts pairing with a remote Bluetooth device.
+Initiates the pairing process with a peer Bluetooth device. This API uses an asynchronous callback to return the result.
+
+<br>- If the developer does not know the [address type](arkts-connectivity-common-bluetoothaddresstype-e.md) of the target device, it is recommended to call this API to initiate pairing. <br>- The Bluetooth pairing state is obtained through the callback result of [on('bondStateChange')](arkts-connectivity-connection-on-f.md#onbondstatechange).
 
 **Since:** 10
 
@@ -30,8 +32,8 @@ Starts pairing with a remote Bluetooth device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | the callback of pairDevice. |
+| deviceId | string | Yes | Address of the peer Bluetooth device to be paired, for example, "XX:XX:XX:XX:XX:XX". |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. If pairing is successful, **err** is **undefined**. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -65,7 +67,9 @@ try {
 function pairDevice(deviceId: string): Promise<void>
 ```
 
-Starts pairing with a remote Bluetooth device.
+Initiates the pairing process with a peer Bluetooth device. This API uses a promise to return the result asynchronously.
+
+<br>- If the developer does not know the [address type](arkts-connectivity-common-bluetoothaddresstype-e.md) of the target device, it is recommended to call this API to initiate pairing. <br>- The Bluetooth pairing state is obtained through the callback result of [on('bondStateChange')](arkts-connectivity-connection-on-f.md#onbondstatechange).
 
 **Since:** 10
 
@@ -83,13 +87,13 @@ Starts pairing with a remote Bluetooth device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the peer Bluetooth device to be paired, for example, "XX:XX:XX:XX:XX:XX". |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 
@@ -126,7 +130,9 @@ try {
 function pairDevice(deviceId: BluetoothAddress): Promise<void>
 ```
 
-Starts pairing with a remote Bluetooth device.
+Initiates the pairing process with a peer Bluetooth device. This API uses a promise to return the result asynchronously.
+
+<br>- If the developer knows the MAC address and [address type](arkts-connectivity-common-bluetoothaddresstype-e.md) of the target device, it is recommended to call this API to initiate pairing. <br>- The Bluetooth pairing state is obtained through the callback result of [on('bondStateChange')](arkts-connectivity-connection-on-f.md#onbondstatechange).
 
 **Since:** 21
 
@@ -142,13 +148,13 @@ Starts pairing with a remote Bluetooth device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | [BluetoothAddress](arkts-connectivity-connection-bluetoothaddress-t.md) | Yes | Indicates address of peer device. |
+| deviceId | [BluetoothAddress](arkts-connectivity-connection-bluetoothaddress-t.md) | Yes | Address information of the peer Bluetooth device to be paired, including the address and address type. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 

@@ -12,7 +12,7 @@ import { access } from '@kit.ConnectivityKit';
 function on(type: 'stateChange', callback: Callback<BluetoothState>): void
 ```
 
-Subscribe the event reported when the Bluetooth state changes.
+Enables listening for Bluetooth status change events of the local device. This API uses an asynchronous callback to return the result. Since API version 18, the **ohos.permission.ACCESS_BLUETOOTH** permission is no longer verified.
 
 **Since:** 10
 
@@ -30,8 +30,8 @@ Subscribe the event reported when the Bluetooth state changes.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'stateChange' | Yes | Type of the Bluetooth state changes event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BluetoothState](arkts-connectivity-access-bluetoothstate-e.md)&gt; | Yes | Callback used to listen for the Bluetooth state event. |
+| type | 'stateChange' | Yes | Event type. The value **stateChange** indicates a Bluetooth status change event. <br>For example, this event is triggered when [access.enableBluetooth](arkts-connectivity-access-enablebluetooth-f.md) or [access.disableBluetooth](arkts-connectivity-access-disablebluetooth-f.md) is called. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BluetoothState](arkts-connectivity-access-bluetoothstate-e.md)&gt; | Yes | Callback used to return the Bluetooth switch status. |
 
 **Error codes:**
 

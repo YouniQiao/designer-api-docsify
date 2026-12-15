@@ -4,7 +4,7 @@
 interface ScanOptions
 ```
 
-Describes the parameters for scan.
+Defines the scan options.
 
 **Since:** 10
 
@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 dutyMode?: ScanDuty
 ```
 
-Bluetooth LE scan mode
+Scan mode. The default value is **SCAN_MODE_LOW_POWER**.
 
 **Type:** [ScanDuty](arkts-connectivity-ble-scanduty-e.md)
 
@@ -44,7 +44,9 @@ Bluetooth LE scan mode
 interval?: number
 ```
 
-Time of delay for reporting the scan result
+Delay for reporting the scan result, in ms. The default value is **0**. This parameter is used together with [ScanReportMode](arkts-connectivity-ble-scanreportmode-e.md).
+
+<br>- This parameter does not take effect in normal and geofence scan reporting modes. The advertising packets that meet the filtering criteria are reported immediately. <br>- This parameter takes effect in batch scan reporting mode. The advertising packets that meet the filtering criteria are stored in the cache queue and reported after the specified delay. If this parameter is not set or its value is in the range of [0, 5000), the Bluetooth subsystem sets the delay to **5000** by default. If the number of advertising packets that meet the filtering criteria exceeds the hardware's cache capability within the specified delay, the Bluetooth subsystem reports the scan result in advance.
 
 **Type:** number
 
@@ -64,7 +66,7 @@ Time of delay for reporting the scan result
 isExtended?: boolean
 ```
 
-Indicates whether the scan is extended, default is `false`
+Whether to use extended scanning. The value **false** indicates traditional scanning is used; the value **true** indicates extended scanning is used. false
 
 **Type:** boolean
 
@@ -84,7 +86,7 @@ Indicates whether the scan is extended, default is `false`
 matchMode?: MatchMode
 ```
 
-Match mode for Bluetooth LE scan filters hardware match
+Hardware match mode. The default value is **MATCH_MODE_AGGRESSIVE**.
 
 **Type:** [MatchMode](arkts-connectivity-ble-matchmode-e.md)
 
@@ -104,7 +106,7 @@ Match mode for Bluetooth LE scan filters hardware match
 phyType?: PhyType
 ```
 
-Physical Layer used during scan.
+Physical channel type. The default value is **PHY_LE_1M**.
 
 **Type:** [PhyType](arkts-connectivity-ble-phytype-e.md)
 
@@ -124,7 +126,7 @@ Physical Layer used during scan.
 reportMode?: ScanReportMode
 ```
 
-Report mode used during scan.
+Reporting mode. The default value is **NORMAL**.
 
 **Type:** [ScanReportMode](arkts-connectivity-ble-scanreportmode-e.md)
 

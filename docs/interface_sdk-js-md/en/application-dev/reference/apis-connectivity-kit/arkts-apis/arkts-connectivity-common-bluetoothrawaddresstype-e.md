@@ -4,7 +4,7 @@
 export enum BluetoothRawAddressType
 ```
 
-Enum for the type of Bluetooth raw address. The enum is used only when the [addressType](arkts-connectivity-common-bluetoothaddress-i.md#addresstype) is [REAL](arkts-connectivity-common-bluetoothaddresstype-e.md#real).
+Enumerates the Bluetooth device address types defined by the Bluetooth protocol. For details about the address types, see [Bluetooth Device Address Type](../../../connectivity/bluetooth/bluetooth-overview.md#bluetooth-device-address-type).
 
 **Since:** 23
 
@@ -18,7 +18,7 @@ Enum for the type of Bluetooth raw address. The enum is used only when the [addr
 PUBLIC = 0
 ```
 
-Public address type defined by the Bluetooth Core Specification.
+Public device address type, which is allocated by the IEEE and is globally unique. The address remains unchanged permanently.
 
 **Since:** 23
 
@@ -32,7 +32,7 @@ Public address type defined by the Bluetooth Core Specification.
 RANDOM = 1
 ```
 
-Random address type defined by the Bluetooth Core Specification.
+Random device address type, which is randomly generated and includes sub-types such as static random address and private random address. The address may change periodically.
 
 **Since:** 23
 

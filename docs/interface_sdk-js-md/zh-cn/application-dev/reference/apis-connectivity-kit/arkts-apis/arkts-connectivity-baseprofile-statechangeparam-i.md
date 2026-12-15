@@ -42,7 +42,7 @@ Profile断开连接的原因。
 deviceId: string
 ```
 
-对端设备地址，例如："XX:XX:XX:XX:XX:XX"。
+对端设备地址，例如："11:22:33:44:55:66"。
 
 **类型：** string
 
@@ -60,7 +60,9 @@ deviceId: string
 role?: PanRole
 ```
 
-当前对端设备对应的PAN角色。仅PAN Profile连接状态发生变化时返回该字段，非PAN场景下该字段不存在。
+当前对端设备对应的[PAN](../../../connectivity/bluetooth/terminology.md#pan)角色。仅PAN Profile连接状态发生变化时返回该字段，非PAN场景下该字段不存在。
+
+**起始版本**：26.0.0
 
 **类型：** [PanRole](arkts-connectivity-baseprofile-panrole-e.md)
 

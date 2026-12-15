@@ -106,7 +106,7 @@ Defines an enum for the interceptor types.
 | Enum item | Description |
 | -- | -- |
 | OH_TYPE_READ_ONLY | Read-only interceptor.<br>**Since**: 24<br><!--Device-OH_TYPE_READ_ONLY--><!--Device-OH_TYPE_READ_ONLY-End--> |
-| OH_TYPE_MODIFY_NETWORK_KIT | interceptor will modify the packet from Network Kit<br>**Since**: 26.0.0<br><!--Device-OH_TYPE_MODIFY_NETWORK_KIT--><!--Device-OH_TYPE_MODIFY_NETWORK_KIT-End--> |
+| OH_TYPE_MODIFY_NETWORK_KIT | Modifiable interceptor. Takes effect only for Network Kit HTTP requests.<br>**Since**: 26.0.0<br><!--Device-OH_TYPE_MODIFY_NETWORK_KIT--><!--Device-OH_TYPE_MODIFY_NETWORK_KIT-End--> |
 
 ### OH_Interceptor_Result
 
@@ -152,14 +152,14 @@ Defines the HTTP interceptor handler function.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Http_Interceptor_Request](capi-netstack-oh-http-interceptor-request.md) \*request | Pointer to the HTTP request data packet (valid only in the request stage). |
-| [OH_Http_Interceptor_Response](capi-netstack-oh-http-interceptor-response.md) \*response | Pointer to the HTTP response data packet (valid only in the response stage). |
-| int32_t \*isModified | Output parameter, which indicates whether the interceptor has modified the data packet. This parameter is invalid for the interceptor of the **OH_TYPE_READ_ONLY** type. |
+| [OH_Http_Interceptor_Request](capi-netstack-oh-http-interceptor-request.md) \*request | Pointer to the HTTP request packet (valid only during the request phase). |
+| [OH_Http_Interceptor_Response](capi-netstack-oh-http-interceptor-response.md) \*response | Pointer to the HTTP response packet (valid only during the response phase). |
+| int32_t \*isModified | Pointer to whether the interceptor has modified the packet. This is invalid for **OH_TYPE_READ_ONLY** interceptors and can be set to **nullptr**.<br>- **0** indicates that no modification has been performed on the data.<br>- Non-0 values indicate that modification has been performed on the data. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [OH_Interceptor_Result](capi-http-interceptor-type-h.md#oh_interceptor_result) | Interceptor processing result. - **OH_CONTINUE**: The processing continues. - **OH_ABORT**: The processing is aborted. |
+| [OH_Interceptor_Result](capi-http-interceptor-type-h.md#oh_interceptor_result) | Interceptor processing result. <ul><li>**OH_CONTINUE**: continue processing</li> <li>**OH_ABORT**: abort processing</li></ul> |
 
 

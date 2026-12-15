@@ -4,7 +4,7 @@
 interface GetReportData
 ```
 
-描述HID主机向HID设备发送的GET_REPORT传输请求事件的信息。
+描述HID主机向HID设备发送的[GET_REPORT](../../../connectivity/bluetooth/terminology.md#hid)传输请求事件的信息。
 
 **起始版本：** 23
 

@@ -4,11 +4,9 @@
 interface HandsFreeHfProfile extends BaseProfile
 ```
 
-该实例表示蓝牙通话音频中的HF角色‌。
+该实例表示蓝牙通话音频中的[HF](../../../connectivity/bluetooth/terminology.md#hf)角色。
 
-- 该类继承于[BaseProfile](arkts-connectivity-hfp-baseprofile-t.md)，因此可以使用其父类中的方法。  
-- 使用该类的接口前，需通过[createHfpHfProfile](arkts-connectivity-hfp-createhfphfprofile-f.md)接口构造该类的实例。  
-- 和该实例角色相对应的是HFP AG角色。
+<br>- 该类继承于[BaseProfile](arkts-connectivity-baseprofile-baseprofile-i.md)，因此可以使用其父类中的方法。<br>- 使用该类的接口前，需通过[createHfpHfProfile](arkts-connectivity-hfp-createhfphfprofile-f.md)接口构造该类的实例。<br>- 和该实例角色相对应的是[HFP AG](../../../connectivity/bluetooth/terminology.md#hfp-ag)角色。
 
 **继承/实现关系：** HandsFreeHfProfile extends [BaseProfile](arkts-connectivity-hfp-baseprofile-t.md)
 
@@ -32,7 +30,7 @@ connect(deviceId: string): void
 
 连接设备的HFP服务。例如，在蓝牙耳机或车载设备需要主动连接手机以进行免提通话时使用。
 
-需要通过on('connectionStateChange')接口注册回调，感知设备的HFP Profile的连接状态变化。
+需要通过[BaseProfile.on('connectionStateChange')](arkts-connectivity-baseprofile-baseprofile-i.md#onconnectionstatechange)接口注册回调，感知设备的HFP Profile的连接状态变化。
 
 **起始版本：** 26.0.0
 
@@ -50,7 +48,7 @@ connect(deviceId: string): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备的MAC地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备的MAC地址，例如："11:22:33:44:55:66"。 |
 
 **错误码：**
 
@@ -86,7 +84,7 @@ disconnect(deviceId: string): void
 
 断开连接设备的HFP服务。
 
-需要通过on('connectionStateChange')接口注册回调，感知设备的HFP Profile的连接状态变化。
+需要通过[BaseProfile.on('connectionStateChange')](arkts-connectivity-baseprofile-baseprofile-i.md#onconnectionstatechange)接口注册回调，感知设备的HFP Profile的连接状态变化。
 
 **起始版本：** 26.0.0
 
@@ -104,7 +102,7 @@ disconnect(deviceId: string): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备的MAC地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备的MAC地址，例如："11:22:33:44:55:66"。 |
 
 **错误码：**
 

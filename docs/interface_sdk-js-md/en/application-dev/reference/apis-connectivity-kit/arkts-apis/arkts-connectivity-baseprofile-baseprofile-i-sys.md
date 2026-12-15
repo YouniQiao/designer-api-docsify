@@ -4,7 +4,7 @@
 export interface BaseProfile
 ```
 
-Base interface of profile.
+**BaseProfile** class, which provides common capabilities such as obtaining the connection status and listening for connection status changes. For example, profiles such as [A2dpSourceProfile](arkts-connectivity-a2dp-a2dpsourceprofile-i.md) and [HandsFreeAudioGatewayProfile](arkts-connectivity-hfp-handsfreeaudiogatewayprofile-i-sys.md) are inherited from this class.
 
 **Since:** 10
 
@@ -24,7 +24,7 @@ import { baseProfile } from '@kit.ConnectivityKit';
 getConnectionStrategy(deviceId: string, callback: AsyncCallback<ConnectionStrategy>): void
 ```
 
-Get connection strategy of this profile.
+Obtains the profile connection strategy. This API uses an asynchronous callback to return the result. For example, in Bluetooth device management, you can call this API to query the connection strategy of the current device to display the strategy status or determine subsequent connection operations.
 
 **Since:** 10
 
@@ -42,8 +42,8 @@ Get connection strategy of this profile.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[ConnectionStrategy](arkts-connectivity-baseprofile-connectionstrategy-e-sys.md)&gt; | Yes | the callback of getConnectionStrategy. |
+| deviceId | string | Yes | Address of the device to pair, for example, XX:XX:XX:XX:XX:XX. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[ConnectionStrategy](arkts-connectivity-baseprofile-connectionstrategy-e-sys.md)&gt; | Yes | Callback used to return the result. If the connection strategy is obtained successfully, **err** is **undefined** and **data** is the connection strategy obtained. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -82,7 +82,7 @@ try {
 getConnectionStrategy(deviceId: string): Promise<ConnectionStrategy>
 ```
 
-Get connection strategy of this profile.
+Obtains the profile connection strategy. This API uses a promise to return the result. For example, in Bluetooth device management, you can call this API to query the connection strategy of the current device to display the strategy status or determine subsequent connection operations.
 
 **Since:** 10
 
@@ -100,13 +100,13 @@ Get connection strategy of this profile.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the device to pair, for example, XX:XX:XX:XX:XX:XX. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;[ConnectionStrategy](arkts-connectivity-baseprofile-connectionstrategy-e-sys.md)&gt; | Returns the promise object. |
+| Promise&lt;[ConnectionStrategy](arkts-connectivity-baseprofile-connectionstrategy-e-sys.md)&gt; | Promise used to return the connection strategy obtained. |
 
 **Error codes:**
 
@@ -147,7 +147,7 @@ try {
 setConnectionStrategy(deviceId: string, strategy: ConnectionStrategy): Promise<void>
 ```
 
-Set connection strategy of this profile.
+Sets the profile connection strategy for this device. This API uses a promise to return the result. For example, when managing Bluetooth devices, you can call this API to set the connection strategy for a specific device to allow or prevent it from automatically initiating or accepting pairing requests.
 
 **Since:** 10
 
@@ -165,14 +165,14 @@ Set connection strategy of this profile.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| strategy | [ConnectionStrategy](arkts-connectivity-baseprofile-connectionstrategy-e-sys.md) | Yes | the connection strategy of this profile. |
+| deviceId | string | Yes | Address of the device to pair, for example, XX:XX:XX:XX:XX:XX. |
+| strategy | [ConnectionStrategy](arkts-connectivity-baseprofile-connectionstrategy-e-sys.md) | Yes | Profile connection strategy to set. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 
@@ -213,7 +213,7 @@ try {
 setConnectionStrategy(deviceId: string, strategy: ConnectionStrategy, callback: AsyncCallback<void>): void
 ```
 
-Set connection strategy of this profile.
+Sets the profile connection strategy for this device. This API uses an asynchronous callback to return the result. For example, when managing Bluetooth devices, you can call this API to set the connection strategy for a specific device to allow or prevent it from automatically initiating or accepting pairing requests.
 
 **Since:** 10
 
@@ -231,9 +231,9 @@ Set connection strategy of this profile.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| strategy | [ConnectionStrategy](arkts-connectivity-baseprofile-connectionstrategy-e-sys.md) | Yes | the connection strategy of this profile. |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | the callback of setConnectionStrategy. |
+| deviceId | string | Yes | Address of the device to pair, for example, XX:XX:XX:XX:XX:XX. |
+| strategy | [ConnectionStrategy](arkts-connectivity-baseprofile-connectionstrategy-e-sys.md) | Yes | Profile connection strategy to set. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. If the operation is successful, **err** is **undefined**. Otherwise, **err** is an error object. |
 
 **Error codes:**
 

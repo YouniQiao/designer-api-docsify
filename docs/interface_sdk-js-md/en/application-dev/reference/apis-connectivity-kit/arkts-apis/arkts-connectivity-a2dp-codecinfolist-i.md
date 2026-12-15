@@ -4,7 +4,7 @@
 interface CodecInfoList
 ```
 
-Describes the codec information.
+Defines the capabilities supported by the Bluetooth media audio codec. The bit depth, channel mode, sampling rate, bit rate, and frame length supported by different codecs are related to the capabilities of the audio receiver device.
 
 **Since:** 19
 
@@ -24,7 +24,7 @@ import { a2dp } from '@kit.ConnectivityKit';
 codecBitRateArray: CodecBitRate[]
 ```
 
-codec bit rate list.
+Bit rate capabilities supported by the codec.
 
 **Type:** [CodecBitRate](arkts-connectivity-a2dp-codecbitrate-e.md)[]
 
@@ -40,7 +40,7 @@ codec bit rate list.
 codecBitsPerSampleArray: CodecBitsPerSample[]
 ```
 
-codec bits per sample list.
+Bit depth capability set supported by the codec.
 
 **Type:** [CodecBitsPerSample](arkts-connectivity-a2dp-codecbitspersample-e.md)[]
 
@@ -56,7 +56,7 @@ codec bits per sample list.
 codecChannelModeArray: CodecChannelMode[]
 ```
 
-codec channel mode list.
+Audio channel mode capabilities supported by the codec.
 
 **Type:** [CodecChannelMode](arkts-connectivity-a2dp-codecchannelmode-e.md)[]
 
@@ -72,7 +72,7 @@ codec channel mode list.
 codecFrameLengthArray: CodecFrameLength[]
 ```
 
-codec frame length list.
+Frame length capabilities supported by the codec.
 
 **Type:** [CodecFrameLength](arkts-connectivity-a2dp-codecframelength-e.md)[]
 
@@ -88,7 +88,7 @@ codec frame length list.
 codecSampleRateArray: CodecSampleRate[]
 ```
 
-codec sample rate list.
+Sampling rate capabilities supported by the codec.
 
 **Type:** [CodecSampleRate](arkts-connectivity-a2dp-codecsamplerate-e.md)[]
 
@@ -104,7 +104,7 @@ codec sample rate list.
 codecType: CodecType
 ```
 
-codec type
+Codec type.
 
 **Type:** [CodecType](arkts-connectivity-a2dp-codectype-e.md)
 

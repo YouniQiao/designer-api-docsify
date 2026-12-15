@@ -4,7 +4,9 @@
 interface BatteryInfo
 ```
 
-Describes the contents of the battery information.
+Describes the battery level of a device.
+
+Only devices that support the specific **Attention** (AT) command (including +XEVENT and IPHONEACCEV) can report valid battery level information.
 
 **Since:** 12
 
@@ -24,7 +26,7 @@ import { connection } from '@kit.ConnectivityKit';
 deviceId: string
 ```
 
-Identify of the discovery device.
+MAC address of the remote device.
 
 **Type:** string
 

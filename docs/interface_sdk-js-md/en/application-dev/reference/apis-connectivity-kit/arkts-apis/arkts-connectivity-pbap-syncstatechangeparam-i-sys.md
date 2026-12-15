@@ -4,7 +4,7 @@
 interface SyncStateChangeParam
 ```
 
-Information about the phone book sync state change.
+Represents the phone book synchronization state change information.
 
 **Since:** 26.0.1
 
@@ -26,7 +26,7 @@ import { pbap } from '@kit.ConnectivityKit';
 deviceId: string
 ```
 
-The address of the remote device.
+Address of the remote device.
 
 **Type:** string
 
@@ -46,7 +46,7 @@ The address of the remote device.
 state: SyncStateType
 ```
 
-Phone book sync state.
+Phone book synchronization state.
 
 **Type:** [SyncStateType](arkts-connectivity-pbap-syncstatetype-e-sys.md)
 

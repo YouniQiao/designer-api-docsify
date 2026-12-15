@@ -14,6 +14,8 @@ function stopBLEScan(): void
 
 Stops BLE scanning.
 
+<br>- You can call [ble.startBLEScan](arkts-connectivity-ble-startblescan-f.md) to stop the BLE scan. <br>- Call this API to stop the scanning if BLE device scanning is no longer needed. <br>- Scan results will not be reported after this API is called. You need to start a BLE device scan again for device discovery.
+
 **Since:** 10
 
 **Required permissions:** ohos.permission.ACCESS_BLUETOOTH

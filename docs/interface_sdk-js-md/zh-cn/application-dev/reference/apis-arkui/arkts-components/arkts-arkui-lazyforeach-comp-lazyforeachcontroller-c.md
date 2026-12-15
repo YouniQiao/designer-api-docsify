@@ -6,6 +6,11 @@ declare class LazyForEachController
 
 LazyForEach组件的控制器。通过[LazyForEachOptions](arkts-arkui-lazyforeach-comp-lazyforeachoptions-i.md)中的controller字段将控制器绑定到LazyForEach组件上，需要清理缓存时调用[clearCache](#clearcache)清理LazyForEach组件预加载的子组件。
 
+> **说明：** 
+> 
+> 1. controller仅在LazyForEach创建时绑定，不支持动态修改。
+> 2. 一个控制器只能控制一个LazyForEach组件。若将控制器绑定到另一个LazyForEach，则之前的绑定自动失效，控制器仅控制最后绑定的组件。
+
 **起始版本：** 26.1.0
 
 <!--Device-unnamed-declare class LazyForEachController--><!--Device-unnamed-declare class LazyForEachController-End-->

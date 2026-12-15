@@ -4,7 +4,7 @@
 enum CodecBitsPerSample
 ```
 
-Describes the codec bits per sample.
+Enumerates the bit depths of the Bluetooth media codec. A bit depth indicates the number of bits used by the Bluetooth audio signal in the digital representation, in units of bit. It determines the dynamic range and precision that can be represented by each sampling point.
 
 **Since:** 11
 
@@ -18,7 +18,7 @@ Describes the codec bits per sample.
 CODEC_BITS_PER_SAMPLE_16 = 1
 ```
 
-Codec 16 bits per sample.
+16bit
 
 **Since:** 11
 
@@ -32,7 +32,7 @@ Codec 16 bits per sample.
 CODEC_BITS_PER_SAMPLE_24 = 2
 ```
 
-Codec 24 bits per sample.
+24bit
 
 **Since:** 11
 
@@ -46,7 +46,7 @@ Codec 24 bits per sample.
 CODEC_BITS_PER_SAMPLE_32 = 3
 ```
 
-Codec 32 bits per sample.
+32bit
 
 **Since:** 11
 
@@ -60,7 +60,7 @@ Codec 32 bits per sample.
 CODEC_BITS_PER_SAMPLE_NONE = 0
 ```
 
-Codec bits per sample none.
+Bit depth unknown.
 
 **Since:** 11
 

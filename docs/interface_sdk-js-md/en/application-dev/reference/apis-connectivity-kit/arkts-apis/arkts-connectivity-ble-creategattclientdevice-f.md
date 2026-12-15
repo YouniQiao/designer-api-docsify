@@ -12,7 +12,9 @@ import { ble } from '@kit.ConnectivityKit';
 function createGattClientDevice(deviceId: string): GattClientDevice
 ```
 
-create a Gatt client device instance.
+Creates a [GattClientDevice](arkts-connectivity-ble-gattclientdevice-i.md) instance, which represents the client in a GATT connection.
+
+<br>- This API supports only the BLE transport type. To customize the [BluetoothTransport](arkts-connectivity-connection-bluetoothtransport-e.md) type, use [createGattClientDevice](arkts-connectivity-ble-creategattclientdevice-f.md). <br>- You can use this instance to operate the client, for example, call [connect](arkts-connectivity-ble-gattserver-i.md#connect) to initiate a connection to the peer device and call [getServices](arkts-connectivity-ble-gattclientdevice-i.md#getservices-1) to obtain all service capabilities supported by the peer device. <br>- This API requires the device address of the server. You can obtain the device address of the server by calling [ble.startBLEScan](arkts-connectivity-ble-startblescan-f.md) or [startScan](arkts-connectivity-ble-blescanner-i.md#startscan) of [BleScanner](arkts-connectivity-ble-blescanner-i.md). Ensure that the BLE advertising of the server is enabled.
 
 **Since:** 10
 
@@ -28,13 +30,13 @@ create a Gatt client device instance.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the peer device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| [GattClientDevice](arkts-connectivity-ble-gattclientdevice-i.md) | Returns a Gatt client device instance `GattClientDevice`. |
+| [GattClientDevice](arkts-connectivity-ble-gattclientdevice-i.md) | **GattClientDevice** instance. |
 
 **Error codes:**
 
@@ -60,7 +62,9 @@ try {
 function createGattClientDevice(deviceId: string, setting: GattSetting): GattClientDevice
 ```
 
-create a Gatt client device instance with custom setting.
+Creates a [GattClientDevice](arkts-connectivity-ble-gattclientdevice-i.md) instance, which represents the client in a GATT connection. You can use [GattSetting](arkts-connectivity-ble-gattsetting-i.md) to set GATT connection parameters.
+
+<br>- You can use this instance to operate the client, for example, call [connect](arkts-connectivity-ble-gattserver-i.md#connect) to initiate a connection to the peer device and call [getServices](arkts-connectivity-ble-gattclientdevice-i.md#getservices-1) to obtain all service capabilities supported by the peer device. <br>- This API requires the device address of the server. You can obtain the device address of the server by calling [ble.startBLEScan](arkts-connectivity-ble-startblescan-f.md) or [startScan](arkts-connectivity-ble-blescanner-i.md#startscan) of [BleScanner](arkts-connectivity-ble-blescanner-i.md). Ensure that the BLE advertising of the server is enabled. <br>- When setting the transport type of the connection using [GattSetting](arkts-connectivity-ble-gattsetting-i.md), if the [BluetoothTransport](arkts-connectivity-connection-bluetoothtransport-e.md) type of the device is unknown, the default value is [TRANSPORT_LE](arkts-connectivity-connection-bluetoothtransport-e.md). However, the value cannot be set to [TRANSPORT_UNKNOWN](arkts-connectivity-connection-bluetoothtransport-e.md) (unknown device transport type). Otherwise, the [GattClientDevice](arkts-connectivity-ble-gattclientdevice-i.md) instance cannot be created. <br>- If automatic connection is supported when a remote device is available, that is, **autoConnect** is set to **true** for the **GattSetting** parameter, the [peer Bluetooth device address type](../../../connectivity/bluetooth/bluetooth-overview.md#bluetooth-device-address-type) must be a public address or static random address, or a resolvable private address obtained through [connection.pairDevice](arkts-connectivity-connection-pairdevice-f.md#pairdevice-1) pairing. A resolvable private address that is not paired does not support automatic connection when the remote device is available. The peer device cannot be connected by calling the **connect** method.
 
 **Since:** 26.0.0
 
@@ -76,14 +80,14 @@ create a Gatt client device instance with custom setting.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| setting | [GattSetting](arkts-connectivity-ble-gattsetting-i.md) | Yes | Indicates Gatt setting for connection. |
+| deviceId | string | Yes | MAC address of the peer device, for example, XX:XX:XX:XX:XX:XX. |
+| setting | [GattSetting](arkts-connectivity-ble-gattsetting-i.md) | Yes | GATT connection settings. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| [GattClientDevice](arkts-connectivity-ble-gattclientdevice-i.md) | Returns a Gatt client device instance `GattClientDevice`. |
+| [GattClientDevice](arkts-connectivity-ble-gattclientdevice-i.md) | **GattClientDevice** instance. |
 
 **Error codes:**
 

@@ -14,7 +14,7 @@ Defines the MAC address of the Ethernet NIC.
 
 **Since**: 26.0.0
 
-**Related module**: [NetEthernet](capi-network-kit-netethernet.md)
+**Related module**: [netmanager_ext](capi-network-kit-netmanager-ext.md)
 
 **Header file**: [net_ethernet_type.h](capi-net-ethernet-type-h.md)
 
@@ -24,7 +24,7 @@ Defines the MAC address of the Ethernet NIC.
 
 | Name | Description |
 | -- | -- |
-| char ifaceName[ETHERNET_MAX_STR_LEN] | The ethernet iface name.<br>**Since**: 26.0.0<br><!--Device-char ifaceName[ETHERNET_MAX_STR_LEN]--><!--Device-char ifaceName[ETHERNET_MAX_STR_LEN]-End--> |
-| char macAddr[ETHERNET_MAX_STR_LEN] | The character array of device Mac address.<br>**Since**: 26.0.0<br><!--Device-char macAddr[ETHERNET_MAX_STR_LEN]--><!--Device-char macAddr[ETHERNET_MAX_STR_LEN]-End--> |
+| char ifaceName[ETHERNET_MAX_STR_LEN] | Name of the Ethernet NIC.<br>**Since**: 26.0.0<br><!--Device-char ifaceName[ETHERNET_MAX_STR_LEN]--><!--Device-char ifaceName[ETHERNET_MAX_STR_LEN]-End--> |
+| char macAddr[ETHERNET_MAX_STR_LEN] | MAC address of the Ethernet NIC.<br>**Since**: 26.0.0<br><!--Device-char macAddr[ETHERNET_MAX_STR_LEN]--><!--Device-char macAddr[ETHERNET_MAX_STR_LEN]-End--> |
 
 

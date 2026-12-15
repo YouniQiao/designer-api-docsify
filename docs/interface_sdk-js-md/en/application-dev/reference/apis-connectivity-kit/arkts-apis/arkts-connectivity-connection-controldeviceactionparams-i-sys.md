@@ -4,7 +4,7 @@
 interface ControlDeviceActionParams
 ```
 
-Describes information about controlling the Bluetooth peripheral.
+Defines the configuration parameters of the control command.
 
 **Since:** 15
 
@@ -26,7 +26,7 @@ import { connection } from '@kit.ConnectivityKit';
 controlObject: ControlObject
 ```
 
-Indicates the control object.
+Control object.
 
 **Type:** [ControlObject](arkts-connectivity-connection-controlobject-e-sys.md)
 
@@ -46,7 +46,7 @@ Indicates the control object.
 deviceId: string
 ```
 
-Indicates the address of the peripheral.
+Address of the device to be controlled, for example, XX:XX:XX:XX:XX:XX.
 
 **Type:** string
 
@@ -66,7 +66,7 @@ Indicates the address of the peripheral.
 type: ControlType
 ```
 
-Indicates the control type.
+Control type.
 
 **Type:** [ControlType](arkts-connectivity-connection-controltype-e-sys.md)
 
@@ -86,7 +86,7 @@ Indicates the control type.
 typeValue: ControlTypeValue
 ```
 
-Indicates the control value.
+Control action.
 
 **Type:** [ControlTypeValue](arkts-connectivity-connection-controltypevalue-e-sys.md)
 

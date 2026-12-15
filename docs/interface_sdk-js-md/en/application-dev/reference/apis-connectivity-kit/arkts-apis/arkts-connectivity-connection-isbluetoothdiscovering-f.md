@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function isBluetoothDiscovering(): boolean
 ```
 
-Check if bluetooth is discovering.
+Checks whether the local Bluetooth device is in the Device Scan state.
 
 **Since:** 11
 
@@ -28,7 +28,7 @@ Check if bluetooth is discovering.
 
 | Type | Description |
 | --- | --- |
-| boolean | Returns `true` if the local device is discovering; returns `false` otherwise. |
+| boolean | Whether Bluetooth discovery is enabled. The value **true** indicates that a Device Scan is being initiated, and **false** indicates that no Device Scan is being initiated. |
 
 **Error codes:**
 

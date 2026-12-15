@@ -12,9 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function getBleMacByBrMac(brMac: string): string
 ```
 
-根据配对远端设备的真实BR地址，获取配对远端设备的真实BLE地址。
+根据已配对的对端设备的实际BR地址，获取该设备的实际BLE地址。
 
-该接口用于识别配对中同一双模设备的BR表项和BLE表项。设备列表。输入brMac是配对的远程设备的真实BR地址，返回值是同一远端设备的真实BLE地址。
+当双模设备的BR地址与BLE地址不同时，该设备会在已配对列表中呈现为BR和BLE两个条目，本接口用于识别这两个条目是否属于同一设备。参数brMac是某个已配对远程设备的实际BR地址，返回值则是同一远程设备的实际BLE地址。
 
 **起始版本：** 26.0.1
 
@@ -32,13 +32,13 @@ function getBleMacByBrMac(brMac: string): string
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| brMac | string | 是 | 配对的远端设备的真实BR地址。例如：“11:22:33:AA:BB:FF”。 |
+| brMac | string | 是 | 表示已配对的对端设备的实际BR地址，例如"11:22:33:44:55:66"。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| string | 返回远端设备的真实BLE地址。例如，“11:22:33:AA:BB:FF”。 |
+| string | 表示对端设备的实际BLE地址，例如"11:22:33:44:55:66"。 |
 
 **错误码：**
 

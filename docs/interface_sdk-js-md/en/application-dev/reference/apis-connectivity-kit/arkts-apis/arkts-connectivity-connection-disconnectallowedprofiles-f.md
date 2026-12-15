@@ -12,7 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function disconnectAllowedProfiles(deviceId: string): Promise<void>
 ```
 
-Disconnects all allowed bluetooth profiles between the local and remote device.
+Disconnects the profiles supported by the peer device. This API uses a promise to return the result.
+
+<br>- For non-system apps, this API must be used together with [connection.connectAllowedProfiles](arkts-connectivity-connection-connectallowedprofiles-f.md). If this API is directly called, error code 2900099 will be returned. For non-system apps, this API can only be used to disconnect from the A2DP and HFP profiles. Other profiles involve system app functions and can only be operated by system apps. <br>- System apps can directly call this API to disconnect from all connected profiles, including A2DP, HFP, HID, and PAN.
 
 **Since:** 26.0.0
 
@@ -30,13 +32,13 @@ Disconnects all allowed bluetooth profiles between the local and remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | MAC address of the peer device to disconnect, for example, "XX:XX:XX:XX:XX:XX". |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 

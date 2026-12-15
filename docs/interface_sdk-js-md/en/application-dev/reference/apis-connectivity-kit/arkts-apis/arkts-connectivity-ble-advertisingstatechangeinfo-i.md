@@ -4,7 +4,7 @@
 interface AdvertisingStateChangeInfo
 ```
 
-Advertising state change information.
+Defines the BLE advertising status information.
 
 **Since:** 11
 
@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 advertisingId: number
 ```
 
-Indicates the ID of current advertising.
+Advertising ID. It is assigned in initial advertising and is used to identify subsequent advertising operations.
 
 **Type:** number
 
@@ -42,7 +42,7 @@ Indicates the ID of current advertising.
 state: AdvertisingState
 ```
 
-Indicates the advertising state.
+BLE advertising status.
 
 **Type:** [AdvertisingState](arkts-connectivity-ble-advertisingstate-e.md)
 

@@ -6,7 +6,7 @@ interface GattServer
 
 GATT通信中的服务端类。
 
-通过[ble.createGattServer](arkts-connectivity-ble-creategattserver-f.md)方法可以构造server实例。通过该实例可以操作server端的行为，如添加服务[addService](#addservice)、通知特征值变化[notifyCharacteristicChanged](#notifycharacteristicchanged-1)等。可通过订阅[on('connectionStateChange')](#onconnectionstatechange)事件来感知连接状态，以及发起连接的client端设备地址。
+<br>- 通过[ble.createGattServer](arkts-connectivity-ble-creategattserver-f.md)方法可以构造server实例。<br>- 通过该实例可以操作server端的行为，如添加服务[addService](#addservice)、通知特征值变化[notifyCharacteristicChanged](#notifycharacteristicchanged-1)等。<br>- 可通过订阅[on('connectionStateChange')](#onconnectionstatechange)事件来感知连接状态，以及发起连接的client端设备地址。
 
 **起始版本：** 10
 
@@ -44,7 +44,7 @@ server端添加服务。该操作会在蓝牙子系统中注册该服务，表�
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| service | [GattService](arkts-connectivity-ble-gattservice-i.md) | 是 | server端的service数据。表示支持的特定功能。例如：00001800-0000-1000-8000-00805f9b34fb表示通用访问服务；00001801-0000-1000-8000-00805f9b34fb表示通用属性服务等。 |
+| service | [GattService](arkts-connectivity-ble-gattservice-i.md) | 是 | server端的service数据。表示支持的特定功能。<br>例如：00001800-0000-1000-8000-00805f9b34fb表示通用访问服务；00001801-0000-1000-8000-00805f9b34fb表示通用属性服务等。 |
 
 **错误码：**
 
@@ -141,7 +141,7 @@ connect(deviceId: string, autoConnect?: boolean): void
 
 调用方充当GATT客户端，发起和远端BLE设备连接，通过参数autoConnect设置是否直接连接到远端设备或者在远端设备可用时自动重连。
 
-若要实现在远端设备可用时自动重连（即[autoConnect](arkts-connectivity-ble-gattsetting-i.md)为true），需保证client端[createGattClientDevice](arkts-connectivity-ble-creategattclientdevice-f.md)发起连接，并设置[autoConnect](arkts-connectivity-ble-gattsetting-i.md)为true。server端可通过订阅[on('BLEConnectionStateChange')](arkts-connectivity-ble-gattclientdevice-i.md#onbleconnectionstatechange)事件感知连接状态。当server端想要断开连接时，可主动调用[disconnect](#disconnect)。
+<br>- 若要实现在远端设备可用时自动重连（即[autoConnect](arkts-connectivity-ble-gattsetting-i.md)为true），需保证client端[createGattClientDevice](arkts-connectivity-ble-creategattclientdevice-f.md)发起连接，并设置[autoConnect](arkts-connectivity-ble-gattsetting-i.md)为true。<br>- server端可通过订阅[on('connectionStateChange')](#onconnectionstatechange)事件感知连接状态。<br>- 当server端想要断开连接时，可主动调用[disconnect](#disconnect)。<br>- 调用该接口进行直接连接（[autoConnect](arkts-connectivity-ble-gattsetting-i.md)为false）时，若连接未成功建立，最多等待30秒后会返回超时失败。
 
 **起始版本：** 26.0.0
 
@@ -159,7 +159,7 @@ connect(deviceId: string, autoConnect?: boolean): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 对端设备的MAC地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 对端设备的MAC地址，例如："11:22:33:44:55:66"。 |
 | autoConnect | boolean | 否 | 是否直接连接到远端设备或者在远端设备可用时自动连接。true表示在远端设备可用时自动连接，false表示直接连接到远端设备。默认值为false。 |
 
 **错误码：**
@@ -193,7 +193,7 @@ disconnect(deviceId: string): void
 
 调用方充当GATT客户端，主动发起与远端设备断连，或停止正在进行的连接。
 
-可通过订阅[on('BLEConnectionStateChange')](arkts-connectivity-ble-gattclientdevice-i.md#onbleconnectionstatechange)事件来感知连接状态。
+可通过订阅[on('connectionStateChange')](#onconnectionstatechange)事件来感知连接状态。
 
 **起始版本：** 26.0.0
 
@@ -211,7 +211,7 @@ disconnect(deviceId: string): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 对端设备的MAC地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 对端设备的MAC地址，例如："11:22:33:44:55:66"。 |
 
 **错误码：**
 
@@ -257,7 +257,7 @@ getConnectedState(deviceId: string): ProfileConnectionState
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 要查询连接状态的对端蓝牙设备地址。例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 要查询连接状态的对端蓝牙设备地址。例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 
@@ -296,7 +296,7 @@ getService(serviceUuid: string): GattService
 
 获取指定的server端服务能力。
 
-该服务已经通过[addService](#addservice)方法添加后才能返回有效值。一个应用可以通过[ble.createGattServer](arkts-connectivity-ble-creategattserver-f.md)方法创建多个[GattServer](arkts-connectivity-ble-gattserver-i.md)实例。本方法仅支持获取当前实例添加过的服务，无法获取当前应用创建的其他实例或由其他应用创建的实例添加过的服务。
+<br>- 该服务已经通过[addService](#addservice)方法添加后才能返回有效值。<br>- 一个应用可以通过[ble.createGattServer](arkts-connectivity-ble-creategattserver-f.md)方法创建多个[GattServer](arkts-connectivity-ble-gattserver-i.md)实例。本方法仅支持获取当前实例添加过的服务，无法获取当前应用创建的其他实例或由其他应用创建的实例添加过的服务。
 
 **起始版本：** 22
 
@@ -356,7 +356,7 @@ getServices(): GattService[]
 
 server端获取本端已添加的服务能力。
 
-一个应用可以通过[ble.createGattServer](arkts-connectivity-ble-creategattserver-f.md)方法创建多个[GattServer](arkts-connectivity-ble-gattserver-i.md)实例。本方法仅支持获取当前实例添加过的服务，无法获取当前应用创建的其他实例或由其他应用创建的实例添加过的服务。
+<br>- 一个应用可以通过[ble.createGattServer](arkts-connectivity-ble-creategattserver-f.md)方法创建多个[GattServer](arkts-connectivity-ble-gattserver-i.md)实例。本方法仅支持获取当前实例添加过的服务，无法获取当前应用创建的其他实例或由其他应用创建的实例添加过的服务。
 
 **起始版本：** 22
 
@@ -410,9 +410,9 @@ notifyCharacteristicChanged(
     ): void
 ```
 
-server端发送特征值变化通知或者指示给client端。使用Callback异步回调。
+server端发送特征值变化通知或者指示给client端。使用callback异步回调。
 
-建议该特征值的Client Characteristic Configuration描述符（UUID：00002902-0000-1000-8000-00805f9b34fb）notification（通知）或indication（指示）能力已被使能。蓝牙标准协议规定Client Characteristic Configuration描述符的数据内容长度为2字节，bit0和bit1分别表示notification（通知）和indication（指示）能力是否使能，例如bit0 = 1表示notification enabled。该特征值数据内容变化时调用。[notifyCharacteristic](arkts-connectivity-ble-notifycharacteristic-i.md)入参的characteristicValue数据长度默认限制为（MTU-3）字节，MTU大小可从订阅的回调on('BLEMtuChange')获取。
+<br>- 建议该特征值的Client Characteristic Configuration描述符（UUID：00002902-0000-1000-8000-00805f9b34fb）notification（通知）或indication（指示）能力已被使能。<br>- 蓝牙标准协议规定Client Characteristic Configuration描述符的数据内容长度为2字节，bit0和bit1分别表示notification（通知）和indication（指示）能力是否使能，例如bit0 = 1表示notification enabled。<br>- 该特征值数据内容变化时调用。<br>- [notifyCharacteristic](arkts-connectivity-ble-notifycharacteristic-i.md)入参的characteristicValue数据长度默认限制为（MTU-3）字节，MTU（最大传输单元）大小可从订阅的回调on('BLEMtuChange')获取。
 
 **起始版本：** 10
 
@@ -430,7 +430,7 @@ server端发送特征值变化通知或者指示给client端。使用Callback异
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 接收通知的client设备地址。例如：“XX:XX:XX:XX:XX:XX”。 |
+| deviceId | string | 是 | 接收通知的client设备地址。例如：“11:22:33:44:55:66”。 |
 | notifyCharacteristic | [NotifyCharacteristic](arkts-connectivity-ble-notifycharacteristic-i.md) | 是 | 通知给client的特征值数据对象。 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | 是 | 回调函数。当通知成功，err为undefined，否则为错误对象。 |
 
@@ -478,7 +478,7 @@ notifyCharacteristicChanged(deviceId: string, notifyCharacteristic: NotifyCharac
 
 server端发送特征值变化通知或者指示给client端。使用Promise异步回调。
 
-建议该特征值的Client Characteristic Configuration描述符notification（通知）或indication（指示）能力已被使能。蓝牙标准协议规定Client Characteristic Configuration描述符的数据内容长度为2字节，bit0和bit1分别表示notification（通知）和indication（指示）能力是否使能，例如bit0 = 1表示notification enabled。该特征值数据内容变化时调用。[notifyCharacteristic](arkts-connectivity-ble-notifycharacteristic-i.md)入参的characteristicValue数据长度默认限制为（MTU-3）字节，MTU大小可从订阅的回调on('BLEMtuChange')获取。
+<br>- 建议该特征值的Client Characteristic Configuration描述符notification（通知）或indication（指示）能力已被使能。<br>- 蓝牙标准协议规定Client Characteristic Configuration描述符的数据内容长度为2字节，bit0和bit1分别表示notification（通知）和indication（指示）能力是否使能，例如bit0 = 1表示notification enabled。<br>- 该特征值数据内容变化时调用。<br>- [notifyCharacteristic](arkts-connectivity-ble-notifycharacteristic-i.md)入参的characteristicValue数据长度默认限制为（MTU-3）字节，MTU大小可从订阅的回调on('BLEMtuChange')获取。
 
 **起始版本：** 10
 
@@ -496,14 +496,14 @@ server端发送特征值变化通知或者指示给client端。使用Promise异�
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 接收通知的client设备地址。例如：“XX:XX:XX:XX:XX:XX”。 |
+| deviceId | string | 是 | 接收通知的client设备地址。例如：“11:22:33:44:55:66”。 |
 | notifyCharacteristic | [NotifyCharacteristic](arkts-connectivity-ble-notifycharacteristic-i.md) | 是 | 通知给client的特征值数据对象。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | Promise对象。无返回结果的Promise对象。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
@@ -547,7 +547,7 @@ notifyCharacteristicChanged(
     ): Promise<void>
 ```
 
-通过异步回调发送指定本地特征更改的通知。
+通过异步回调发送指定本地特征更改的通知。使用Promise异步回调。
 
 对于请求通知的每个BLE外围设备都应该调用此方法。
 
@@ -569,13 +569,13 @@ notifyCharacteristicChanged(
 | --- | --- | --- | --- |
 | deviceId | string | 是 | 设备ID。例如，“11:22:33:AA:BB:FF”。 |
 | notifyCharacteristic | [NotifyCharacteristic](arkts-connectivity-ble-notifycharacteristic-i.md) | 是 | 指示已更改的本地特征。 |
-| isCongestionReportEnabled | boolean | 是 | 是否上报连接的拥塞状态通过此次调用的结果。`true`表示开启报表功能。如果连接拥塞，此时方法被调用，该API失败，错误代码为2901004，并且数据未发送。而值`false`表示禁用报表。 |
+| isCongestionReportEnabled | boolean | 是 | 是否通过该接口的调用结果上报连接的拥塞状态。`true`表示开启上报：若调用该接口时连接已处于拥塞状态，接口报错误码2901004，且数据不发送。`false`表示关闭上报。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | 不返回任何值的Promise。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
@@ -613,7 +613,7 @@ server端取消订阅client的特征值读请求事件。
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | 'characteristicRead' | 是 | 事件回调类型，支持的事件为'characteristicRead'，表示特征值读请求事件。 |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[CharacteristicReadRequest](arkts-connectivity-ble-characteristicreadrequest-i.md)&gt; | 否 | 指定取消订阅的回调函数通知。若传参，则需与[on('characteristicRead')](#oncharacteristicread)中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[CharacteristicReadRequest](arkts-connectivity-ble-characteristicreadrequest-i.md)&gt; | 否 | 指定取消订阅的回调函数通知。<br>若传参，则需与[on('characteristicRead')](#oncharacteristicread)中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
 
 **错误码：**
 
@@ -659,7 +659,7 @@ server端取消订阅client的特征值写请求事件。
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | 'characteristicWrite' | 是 | 事件回调类型，支持的事件为'characteristicWrite'，表示特征值写请求事件。 |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[CharacteristicWriteRequest](arkts-connectivity-ble-characteristicwriterequest-i.md)&gt; | 否 | 指定取消订阅的回调函数通知。若传参，则需与[on('characteristicWrite')](#oncharacteristicwrite)中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[CharacteristicWriteRequest](arkts-connectivity-ble-characteristicwriterequest-i.md)&gt; | 否 | 指定取消订阅的回调函数通知。<br>若传参，则需与[on('characteristicWrite')](#oncharacteristicwrite)中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
 
 **错误码：**
 
@@ -705,7 +705,7 @@ server端取消订阅client的描述符读请求事件。
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | 'descriptorRead' | 是 | 事件回调类型，支持的事件为'descriptorRead'，表示描述符读请求事件。 |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[DescriptorReadRequest](arkts-connectivity-ble-descriptorreadrequest-i.md)&gt; | 否 | 指定取消订阅的回调函数通知。若传参，则需与[on('descriptorRead')](#ondescriptorread)中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[DescriptorReadRequest](arkts-connectivity-ble-descriptorreadrequest-i.md)&gt; | 否 | 指定取消订阅的回调函数通知。<br>若传参，则需与[on('descriptorRead')](#ondescriptorread)中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
 
 **错误码：**
 
@@ -751,7 +751,7 @@ server端取消订阅client的描述符写请求事件。
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | 'descriptorWrite' | 是 | 事件回调类型，支持的事件为'descriptorWrite'，表示描述符写请求事件。 |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[DescriptorWriteRequest](arkts-connectivity-ble-descriptorwriterequest-i.md)&gt; | 否 | 指定取消订阅的回调函数通知。若传参，则需与[on('descriptorWrite')](#ondescriptorwrite)中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[DescriptorWriteRequest](arkts-connectivity-ble-descriptorwriterequest-i.md)&gt; | 否 | 指定取消订阅的回调函数通知。<br>若传参，则需与[on('descriptorWrite')](#ondescriptorwrite)中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
 
 **错误码：**
 
@@ -797,7 +797,7 @@ server端取消订阅GATT profile协议的连接状态变化事件。
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | 'connectionStateChange' | 是 | 事件回调类型，支持的事件为'connectionStateChange'，表示GATT profile连接状态发生变化的事件。 |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BLEConnectionChangeState](arkts-connectivity-ble-bleconnectionchangestate-i.md)&gt; | 否 | 指定取消订阅的回调函数通知。若传参，则需与[on('connectionStateChange')](#onconnectionstatechange)中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BLEConnectionChangeState](arkts-connectivity-ble-bleconnectionchangestate-i.md)&gt; | 否 | 指定取消订阅的回调函数通知。<br>若传参，则需与[on('connectionStateChange')](#onconnectionstatechange)中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
 
 **错误码：**
 
@@ -824,7 +824,7 @@ try {
 off(type: 'BLEMtuChange', callback?: Callback<number>): void
 ```
 
-server端取消订阅MTU（最大传输单元）大小变更事件。
+server端取消订阅MTU大小变更事件。
 
 **起始版本：** 10
 
@@ -841,7 +841,7 @@ server端取消订阅MTU（最大传输单元）大小变更事件。
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | 'BLEMtuChange' | 是 | 事件回调类型，支持的事件为"BLEMtuChange"，表示MTU状态变化事件。 |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;number&gt; | 否 | 指定取消订阅的回调函数通知。若传参，则需与on('BLEMtuChange')中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;number&gt; | 否 | 指定取消订阅的回调函数通知。<br>若传参，则需与on('BLEMtuChange')中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
 
 **错误码：**
 
@@ -868,7 +868,7 @@ try {
 offBlePhyUpdate(callback?: Callback<PhyValue>): void
 ```
 
-取消订阅物理通道类型变更事件。使用Callback异步回调。
+取消订阅物理通道类型变更事件。
 
 **起始版本：** 23
 
@@ -884,7 +884,7 @@ offBlePhyUpdate(callback?: Callback<PhyValue>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[PhyValue](arkts-connectivity-ble-phyvalue-i.md)&gt; | 否 | 指定取消订阅的回调函数。若传参，则需与[onBlePhyUpdate](#onblephyupdate)中的回调函数一致，若无传参，则取消订阅所有物理通道类型变更的回调函数通知。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[PhyValue](arkts-connectivity-ble-phyvalue-i.md)&gt; | 否 | 指定取消订阅的回调函数。若传参，则需与[onBlePhyUpdate](#onblephyupdate)中的回调函数一致，<br>若无传参，则取消订阅所有物理通道类型变更的回调函数通知。 |
 
 **错误码：**
 
@@ -943,7 +943,7 @@ offCongestionChange(callback?: Callback<CongestionChangeState>): void
 on(type: 'characteristicRead', callback: Callback<CharacteristicReadRequest>): void
 ```
 
-server端订阅client的特征值读请求事件，server端收到该事件后需要调用[sendResponse](#sendresponse)接口回复client。使用Callback异步回调。
+server端订阅client的特征值读请求事件，server端收到该事件后需要调用[sendResponse](#sendresponse)接口回复client。使用callback异步回调。
 
 **起始版本：** 10
 
@@ -961,7 +961,7 @@ server端订阅client的特征值读请求事件，server端收到该事件后�
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'characteristicRead' | 是 | 事件回调类型，支持的事件为'characteristicRead'，表示特征值读请求事件。当收到client端设备的读取特征值请求时，触发该事件。 |
+| type | 'characteristicRead' | 是 | 事件回调类型，支持的事件为'characteristicRead'，表示特征值读请求事件。<br>当收到client端设备的读取特征值请求时，触发该事件。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[CharacteristicReadRequest](arkts-connectivity-ble-characteristicreadrequest-i.md)&gt; | 是 | 指定订阅的回调函数，会携带client端发送的读请求数据。 |
 
 **错误码：**
@@ -1002,7 +1002,7 @@ gattServer.on('characteristicRead', ReadCharacteristicReq);
 on(type: 'characteristicWrite', callback: Callback<CharacteristicWriteRequest>): void
 ```
 
-server端订阅client的特征值写请求事件，server端收到该事件后需要根据[CharacteristicWriteRequest](arkts-connectivity-ble-characteristicwriterequest-i.md)中的needRsp决定是否调用[sendResponse](#sendresponse)接口回复client。
+server端订阅client的特征值写请求事件，server端收到该事件后需要根据[CharacteristicWriteRequest](arkts-connectivity-ble-characteristicwriterequest-i.md)中的needRsp决定是否调用[sendResponse](#sendresponse)接口回复client。使用callback异步回调。
 
 **起始版本：** 10
 
@@ -1020,7 +1020,7 @@ server端订阅client的特征值写请求事件，server端收到该事件后�
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'characteristicWrite' | 是 | 事件回调类型，支持的事件为'characteristicWrite'，表示特征值写请求事件。当收到client端设备的写特征值请求时，触发该事件。 |
+| type | 'characteristicWrite' | 是 | 事件回调类型，支持的事件为'characteristicWrite'，表示特征值写请求事件。<br>当收到client端设备的写特征值请求时，触发该事件。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[CharacteristicWriteRequest](arkts-connectivity-ble-characteristicwriterequest-i.md)&gt; | 是 | 指定订阅的回调函数，会携带client端发送的写请求数据。 |
 
 **错误码：**
@@ -1064,7 +1064,7 @@ gattServer.on('characteristicWrite', WriteCharacteristicReq);
 on(type: 'descriptorRead', callback: Callback<DescriptorReadRequest>): void
 ```
 
-server端订阅client的描述符读请求事件，server端收到该事件后需要调用[sendResponse](#sendresponse)接口回复client。
+server端订阅client的描述符读请求事件，server端收到该事件后需要调用[sendResponse](#sendresponse)接口回复client。使用callback异步回调。
 
 **起始版本：** 10
 
@@ -1082,7 +1082,7 @@ server端订阅client的描述符读请求事件，server端收到该事件后�
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'descriptorRead' | 是 | 事件回调类型，支持的事件为'descriptorRead'，表示描述符读请求事件。当收到client端设备的读取描述符请求时，触发该事件。 |
+| type | 'descriptorRead' | 是 | 事件回调类型，支持的事件为'descriptorRead'，表示描述符读请求事件。<br>当收到client端设备的读取描述符请求时，触发该事件。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[DescriptorReadRequest](arkts-connectivity-ble-descriptorreadrequest-i.md)&gt; | 是 | 指定订阅的回调函数，会携带client端发送的读请求数据。 |
 
 **错误码：**
@@ -1123,7 +1123,7 @@ gattServer.on('descriptorRead', ReadDescriptorReq);
 on(type: 'descriptorWrite', callback: Callback<DescriptorWriteRequest>): void
 ```
 
-server端订阅client的描述符写请求事件，server端收到该事件后需要根据[DescriptorWriteRequest](arkts-connectivity-ble-descriptorwriterequest-i.md)里的needRsp决定是否调用[sendResponse](#sendresponse)接口回复client。
+server端订阅client的描述符写请求事件，server端收到该事件后需要根据[DescriptorWriteRequest](arkts-connectivity-ble-descriptorwriterequest-i.md)里的needRsp决定是否调用[sendResponse](#sendresponse)接口回复client。使用callback异步回调。
 
 **起始版本：** 10
 
@@ -1141,7 +1141,7 @@ server端订阅client的描述符写请求事件，server端收到该事件后�
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'descriptorWrite' | 是 | 事件回调类型，支持的事件为'descriptorWrite'，表示描述符写请求事件。当收到client端设备的写描述符请求时，触发该事件。 |
+| type | 'descriptorWrite' | 是 | 事件回调类型，支持的事件为'descriptorWrite'，表示描述符写请求事件。<br>当收到client端设备的写描述符请求时，触发该事件。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[DescriptorWriteRequest](arkts-connectivity-ble-descriptorwriterequest-i.md)&gt; | 是 | 指定订阅的回调函数，会携带client端发送的写请求数据。 |
 
 **错误码：**
@@ -1185,7 +1185,7 @@ gattServer.on('descriptorWrite', WriteDescriptorReq);
 on(type: 'connectionStateChange', callback: Callback<BLEConnectionChangeState>): void
 ```
 
-server端订阅GATT profile协议的连接状态变化事件。使用Callback异步回调。
+server端订阅GATT profile协议的连接状态变化事件。使用callback异步回调。
 
 **起始版本：** 10
 
@@ -1203,7 +1203,7 @@ server端订阅GATT profile协议的连接状态变化事件。使用Callback异
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'connectionStateChange' | 是 | 事件回调类型，支持的事件为'connectionStateChange'，表示GATT profile连接状态发生变化的事件。当client和server端之间的连接状态发生变化时，触发该事件。例如：收到连接请求或者断连请求时，可能引起连接状态发生变化。 |
+| type | 'connectionStateChange' | 是 | 事件回调类型，支持的事件为'connectionStateChange'，表示GATT profile连接状态发生变化的事件。<br>当client和server端之间的连接状态发生变化时，触发该事件。<br>例如：收到连接请求或者断连请求时，可能引起连接状态发生变化。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BLEConnectionChangeState](arkts-connectivity-ble-bleconnectionchangestate-i.md)&gt; | 是 | 指定订阅的回调函数，会携带连接状态。 |
 
 **错误码：**
@@ -1236,7 +1236,7 @@ try {
 on(type: 'BLEMtuChange', callback: Callback<number>): void
 ```
 
-server端订阅MTU（最大传输单元）大小变更事件。使用Callback异步回调。
+server端订阅MTU大小变更事件。使用callback异步回调。
 
 **起始版本：** 10
 
@@ -1252,7 +1252,7 @@ server端订阅MTU（最大传输单元）大小变更事件。使用Callback异
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'BLEMtuChange' | 是 | 事件回调类型，支持的事件为'BLEMtuChange'，表示MTU状态变化事件。当收到client端发起的MTU协商请求时，触发该事件。 |
+| type | 'BLEMtuChange' | 是 | 事件回调类型，支持的事件为'BLEMtuChange'，表示MTU状态变化事件。<br>当收到client端发起的MTU协商请求时，触发该事件。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;number&gt; | 是 | 指定订阅的回调函数，会携带协商后的MTU大小。单位：Byte。 |
 
 **错误码：**
@@ -1282,7 +1282,7 @@ try {
 onBlePhyUpdate(callback: Callback<PhyValue>): void
 ```
 
-订阅物理通道类型变更事件。使用Callback异步回调。
+订阅物理通道类型变更事件。使用callback异步回调。
 
 **起始版本：** 23
 
@@ -1298,7 +1298,7 @@ onBlePhyUpdate(callback: Callback<PhyValue>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[PhyValue](arkts-connectivity-ble-phyvalue-i.md)&gt; | 是 | 指定订阅的回调函数，会携带变更后最新的物理通道类型。当本端server调用[setPhy](#setphy)或对端变更当前物理通道类型后，如订阅此事件，均会收到携带最新物理通道类型的回调函数。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[PhyValue](arkts-connectivity-ble-phyvalue-i.md)&gt; | 是 | 指定订阅的回调函数，会携带变更后最新的物理通道类型。<br>当本端server调用[setPhy](#setphy)或对端变更当前物理通道类型后，如订阅此事件，均会收到携带最新物理通道类型的回调函数。 |
 
 **错误码：**
 
@@ -1327,7 +1327,7 @@ try {
 onCongestionChange(callback: Callback<CongestionChangeState>): void
 ```
 
-订阅GATT流控拥塞状态改变事件。
+订阅GATT流控拥塞状态改变事件。使用callback异步回调。
 
 当该设备的GATT连接进入或退出拥塞状态时，会调用该回调。
 
@@ -1361,7 +1361,7 @@ readPhy(deviceId: string): Promise<PhyValue>
 
 获取server端和指定设备连接链路的物理通道类型。使用Promise异步回调。
 
-需先由client端发起连接，并等待连接成功后，再调用该方法。deviceId为对端client的蓝牙设备地址，可从server端订阅的[on('connectionStateChange')](#onconnectionstatechange)回调中获取。
+<br>- 需先由client端发起连接，并等待连接成功后，再调用该方法。<br>- deviceId为对端client的蓝牙设备地址，可从server端订阅的[on('connectionStateChange')](#onconnectionstatechange)回调中获取。
 
 **起始版本：** 23
 
@@ -1377,7 +1377,7 @@ readPhy(deviceId: string): Promise<PhyValue>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 需要读取物理通道类型的client端蓝牙设备地址。例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 需要读取物理通道类型的client端蓝牙设备地址。例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 
@@ -1458,7 +1458,7 @@ removeService(serviceUuid: string): void
 
 删除server端已添加的服务。
 
-该服务曾通过[addService](#addservice)添加。
+<br>- 该服务曾通过[addService](#addservice)添加。
 
 **起始版本：** 10
 
@@ -1512,13 +1512,12 @@ server端收到client的请求操作后，需要调用此接口回复client，�
 
 client请求是指通过下述接口订阅回调收到的请求消息：
 
-[on('characteristicRead')](#oncharacteristicread)
-
-[on('characteristicWrite')](#oncharacteristicwrite)，需根据[CharacteristicWriteRequest](arkts-connectivity-ble-characteristicwriterequest-i.md)中的needRsp决定是否需要回复。
-
-[on('descriptorRead')](#ondescriptorread)
-
-[on('descriptorWrite')](#ondescriptorwrite)，需根据[DescriptorWriteRequest](arkts-connectivity-ble-descriptorwriterequest-i.md)中的needRsp决定是否需要回复。
+- [on('characteristicRead')](#oncharacteristicread)  
+- [on('characteristicWrite')](#oncharacteristicwrite)  
+，需根据[CharacteristicWriteRequest](arkts-connectivity-ble-characteristicwriterequest-i.md)中的needRsp决定是否需要回复。  
+- [on('descriptorRead')](#ondescriptorread)  
+- [on('descriptorWrite')](#ondescriptorwrite)  
+，需根据[DescriptorWriteRequest](arkts-connectivity-ble-descriptorwriterequest-i.md)中的needRsp决定是否需要回复。
 
 **起始版本：** 10
 
@@ -1580,7 +1579,7 @@ setPhy(deviceId: string, phyValue: PhyValue): Promise<void>
 
 server端设置和指定设备连接链路的物理通道类型。使用Promise异步回调。
 
-需先由client端发起连接，并等待连接成功后，再调用该方法。本端server调用setPhy设置和指定设备连接链路的物理通道类型后，底层会根据对端设备能力，协商出本端和对端设备均支持的物理通道类型作为最终结果。例如本端支持并设置[BLE_PHY_2M](arkts-connectivity-ble-blephy-e.md)，但对端设备仅支持[BLE_PHY_1M](arkts-connectivity-ble-blephy-e.md)，则最终设置的结果仍为[BLE_PHY_1M](arkts-connectivity-ble-blephy-e.md)。协商后的最终物理通道类型可通过订阅[onBlePhyUpdate](#onblephyupdate)事件获取。
+<br>- 需先由client端发起连接，并等待连接成功后，再调用该方法。<br>- 本端server调用setPhy设置和指定设备连接链路的物理通道类型后，底层会根据对端设备能力，协商出本端和对端设备均支持的物理通道类型作为最终结果。例如本端支持并设置[BLE_PHY_2M](arkts-connectivity-ble-blephy-e.md)，但对端设备仅支持[BLE_PHY_1M](arkts-connectivity-ble-blephy-e.md)，则最终设置的结果仍为[BLE_PHY_1M](arkts-connectivity-ble-blephy-e.md)。<br>- 协商后的最终物理通道类型可通过订阅[onBlePhyUpdate](#onblephyupdate)事件获取。
 
 **起始版本：** 23
 
@@ -1596,7 +1595,7 @@ server端设置和指定设备连接链路的物理通道类型。使用Promise�
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 需要设置物理通道类型的client端蓝牙设备地址。例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 需要设置物理通道类型的client端蓝牙设备地址。例如："11:22:33:44:55:66"。 |
 | phyValue | [PhyValue](arkts-connectivity-ble-phyvalue-i.md) | 是 | 连接链路的物理通道类型配置参数。 |
 
 **返回值：**

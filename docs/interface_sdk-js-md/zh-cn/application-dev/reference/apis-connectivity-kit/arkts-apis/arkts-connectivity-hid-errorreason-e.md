@@ -6,6 +6,15 @@ enum ErrorReason
 
 枚举，描述错误原因。
 
+| 名称 | 值 | 说明 |  
+| -----------------------| --| --------------------- |  
+| RSP_SUCCESS | 0 | 成功无异常。 |  
+| RSP_NOT_READY | 1 | 设备未准备好处理请求。建议主机稍后重试。 |  
+| RSP_INVALID_REPORT_ID | 2 | 无效的报告ID。建议主机确认当前支持的ID列表，并使用正确的ID重发消息。 |  
+| RSP_UNSUPPORTED_REQ | 3 | 当前请求不支持，建议主机检查当前请求类型或报告类型是否在当前协议模式下被本端支持。 |  
+| RSP_INVALID_PARAM | 4 | 无效参数。建议主机检查请求中的参数是否超出本端声明的范围或不符合报告描述符的定义。 |  
+| RSP_UNKNOWN |14 | 未知错误原因。建议主机记录错误上下文并重试。 |
+
 **起始版本：** 23
 
 <!--Device-hid-enum ErrorReason--><!--Device-hid-enum ErrorReason-End-->

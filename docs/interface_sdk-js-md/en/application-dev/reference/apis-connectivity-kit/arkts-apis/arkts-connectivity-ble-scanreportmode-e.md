@@ -4,7 +4,9 @@
 enum ScanReportMode
 ```
 
-Report mode used during scan.
+Enumerates scan result reporting modes.
+
+<!--Table: 20%; 10%; 70%-->
 
 **Since:** 15
 
@@ -18,7 +20,9 @@ Report mode used during scan.
 BATCH = 2
 ```
 
-Enables delayed sending of advertising packets in batch mode by the interval specified by [interval](arkts-connectivity-ble-scanoptions-i.md#interval).
+Batch scan reporting mode.
+
+<br>- In this mode, you need to use the APIs in the [BleScanner](arkts-connectivity-ble-blescanner-i.md) class to initiate scanning. <br>- This mode reduces the frequency at which scan results are reported, enabling the system to remain in sleep mode for extended periods and thus reducing the overall power consumption of the device. <br>- In this mode, the BLE advertising packets that meet the filtering criteria are not reported immediately. Instead, they are reported after being cached for a period of time (specified by **interval** in [ScanOptions](arkts-connectivity-ble-scanoptions-i.md)).
 
 **Since:** 19
 
@@ -36,7 +40,9 @@ Enables delayed sending of advertising packets in batch mode by the interval spe
 FENCE_SENSITIVITY_HIGH = 11
 ```
 
-In high sensitivity fence mode, the advertisement packets are reported only when they are received for the first time and lost for the last time. The reception sensitivity is high.
+High-sensitivity geofence reporting mode.
+
+<br>- In this mode, advertising packets are reported only when the device enters or leaves the geofence. <br>- This mode is applicable when the signal strength is relatively low and advertising packets are transmitted sparsely within a short period of time. <br>- When advertising packets are detected for the first time, the device enters the geofence and reporting is triggered once. <br>- If no advertising packets are detected within the specified period of time, the device leaves the geofence and reporting is triggered once.
 
 **Since:** 18
 
@@ -54,7 +60,9 @@ In high sensitivity fence mode, the advertisement packets are reported only when
 FENCE_SENSITIVITY_LOW = 10
 ```
 
-In low sensitivity fence mode, the advertisement packets are reported only when they are received for the first time and lost for the last time. The reception sensitivity is low.
+Low-sensitivity geofence reporting mode.
+
+<br>- In this mode, advertising packets are reported only when the device enters or leaves the geofence. <br>- This mode is applicable when the signal strength is relatively high and advertising packets are transmitted densely within a short period of time. <br>- When advertising packets are detected for the first time, the device enters the geofence and reporting is triggered once. <br>- If no advertising packets are detected within the specified period of time, the device leaves the geofence and reporting is triggered once.
 
 **Since:** 18
 
@@ -72,7 +80,7 @@ In low sensitivity fence mode, the advertisement packets are reported only when 
 NORMAL = 1
 ```
 
-In normal mode, the advertisement packet is reported immediately after being scanned.
+Conventional reporting mode. The BLE advertising packets that meet the filter criteria are reported immediately after being scanned.
 
 **Since:** 15
 

@@ -1730,7 +1730,7 @@ Unsubscribes from audio stream output device changes and reasons. This API uses 
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:                                                                 1. Mandatory parameters are left unspecified;                                                                 2. Incorrect parameter types;                                                                 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Async] Parameter error. Possible causes:                                                                 1. Mandatory parameters are left unspecified;                                                                 2. Incorrect parameter types;                                                                 3. Parameter verification failed. |
 
 **Examples**
 
@@ -2636,7 +2636,7 @@ Subscribes to AVPlayer errors. This event is used only for error prompt and does
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:                                                                 1. Mandatory parameters are left unspecified;                                                                 2. Incorrect parameter types;                                                                 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Async] Parameter error. Possible causes:                                                                 1. Mandatory parameters are left unspecified;                                                                 2. Incorrect parameter types;                                                                 3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes:                                                                 1. The hardware does not support the capability;                                                                 2. The chip does not support the capability;                                                                 3. A dependent service feature is not supported. |
 | [5400101](../errorcode-media.md#5400101-memory-allocation-failed) | No memory. |
 | [5400102](../errorcode-media.md#5400102-unsupported-operation) | Operation not allowed. |
@@ -2701,7 +2701,7 @@ When subscribing to this event, you are advised to implement the player behavior
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:                                                                 1. Mandatory parameters are left unspecified;                                                                 2. Incorrect parameter types;                                                                 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Async] Parameter error. Possible causes:                                                                 1. Mandatory parameters are left unspecified;                                                                 2. Incorrect parameter types;                                                                 3. Parameter verification failed. |
 
 **Examples**
 
@@ -3782,7 +3782,7 @@ Sets the decryption configuration. When receiving an [on('mediaKeySystemInfoUpda
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:                                                                 1. Mandatory parameters are left unspecified;                                                                 2. Incorrect parameter types;                                                                 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Async] Parameter error. Possible causes:                                                                 1. Mandatory parameters are left unspecified;                                                                 2. Incorrect parameter types;                                                                 3. Parameter verification failed. |
 
 **Examples**
 
@@ -4311,7 +4311,7 @@ Before calling [prepare()](#prepare-1), enable super resolution by using [Playba
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Return by promise. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Async] Parameter error. Possible causes:                                                                 1. Mandatory parameters are left unspecified;                                                                 2. Incorrect parameter types;                                                                 3. Parameter verification failed. |
 | [5400102](../errorcode-media.md#5400102-unsupported-operation) | Operation not allowed. Return by promise. |
 | [5410003](../errorcode-media.md#5410003-super-resolution-is-not-supported) | Super-resolution not supported. Return by promise. |
 | [5410004](../errorcode-media.md#5410004-super-resolution-is-not-enabled) | Missing enable super-resolution feature in [PlaybackStrategy](arkts-media-media-playbackstrategy-i.md). Return by promise. |

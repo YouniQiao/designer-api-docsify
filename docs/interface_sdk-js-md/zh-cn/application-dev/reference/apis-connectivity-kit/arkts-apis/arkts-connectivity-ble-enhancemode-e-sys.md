@@ -38,7 +38,7 @@ BLE_SCAN_ENHANCE_MODE_BALANCED = 0
 BLE_SCAN_ENHANCE_MODE_FAST = 2
 ```
 
-优先保障扫描速度，对蓝牙其他业务有一定影响。
+尽量保障扫描性能，对蓝牙其他业务性能有一定影响。
 
 **起始版本：** 26.0.0
 
@@ -56,7 +56,7 @@ BLE_SCAN_ENHANCE_MODE_FAST = 2
 BLE_SCAN_ENHANCE_MODE_MEDIUM = 1
 ```
 
-尽量保障扫描性能，对蓝牙其他业务性能有一定影响。
+扫描性能有所提升，对蓝牙其他业务性能有轻微影响。
 
 **起始版本：** 26.0.0
 
@@ -74,7 +74,7 @@ BLE_SCAN_ENHANCE_MODE_MEDIUM = 1
 BLE_SCAN_ENHANCE_MODE_ULTRA_FAST = 3
 ```
 
-全力保障扫描速度，对蓝牙其他业务有较大影响。
+全力保障扫描性能，对蓝牙其他业务性能有较大影响。
 
 **起始版本：** 26.0.0
 

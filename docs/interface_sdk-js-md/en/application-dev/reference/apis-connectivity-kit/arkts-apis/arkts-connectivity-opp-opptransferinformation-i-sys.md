@@ -4,7 +4,7 @@
 interface OppTransferInformation
 ```
 
-Describes the transferred file information.
+Describes the file transfer information.
 
 **Since:** 16
 
@@ -26,7 +26,7 @@ import { opp } from '@kit.ConnectivityKit';
 currentBytes: number
 ```
 
-Number of bytes of the file that have been transferred currently
+Number of transferred bytes.
 
 **Type:** number
 
@@ -46,7 +46,7 @@ Number of bytes of the file that have been transferred currently
 currentCount: number
 ```
 
-Number of files currently transferred
+Sequence number of the file to be transferred.
 
 **Type:** number
 
@@ -66,7 +66,7 @@ Number of files currently transferred
 direction: DirectionType
 ```
 
-File Transfer Direction
+Transfer direction.
 
 **Type:** [DirectionType](arkts-connectivity-opp-directiontype-e-sys.md)
 
@@ -86,7 +86,7 @@ File Transfer Direction
 filePath: string
 ```
 
-Path of the file to be transferred.
+URI of the file to be sent, for example, **file://media/Photo/1/IMG_1739266559_000/test.jpg**.
 
 **Type:** string
 
@@ -106,7 +106,7 @@ Path of the file to be transferred.
 remoteDeviceId: string
 ```
 
-Device Address of the peer transmission object
+MAC address of the peer device.
 
 **Type:** string
 
@@ -126,7 +126,7 @@ Device Address of the peer transmission object
 remoteDeviceName: string
 ```
 
-Device name of the peer transmission object
+Name of the peer device.
 
 **Type:** string
 
@@ -146,7 +146,7 @@ Device name of the peer transmission object
 result: TransferResult
 ```
 
-File transfer result
+Transfer result.
 
 **Type:** [TransferResult](arkts-connectivity-opp-transferresult-e-sys.md)
 
@@ -166,7 +166,7 @@ File transfer result
 status: TransferStatus
 ```
 
-File transfer status
+Transfer status.
 
 **Type:** [TransferStatus](arkts-connectivity-opp-transferstatus-e-sys.md)
 
@@ -186,7 +186,7 @@ File transfer status
 totalBytes: number
 ```
 
-Total number of file bytes to transfer
+Total number of bytes to be transferred.
 
 **Type:** number
 
@@ -206,7 +206,7 @@ Total number of file bytes to transfer
 totalCount: number
 ```
 
-Total number of transferred files
+Total number of transferred files.
 
 **Type:** number
 

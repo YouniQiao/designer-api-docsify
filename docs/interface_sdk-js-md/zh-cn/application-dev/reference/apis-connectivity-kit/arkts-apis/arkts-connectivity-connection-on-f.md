@@ -12,9 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function on(type: 'bluetoothDeviceFind', callback: Callback<Array<string>>): void
 ```
 
-订阅蓝牙设备扫描结果上报事件。使用Callback异步回调。
+订阅蓝牙设备扫描结果上报事件。使用callback异步回调。
 
-可扫描到的设备类型包括传统蓝牙设备和低功耗蓝牙设备。该上报方式只支持获取设备地址信息。推荐使用API version 18开始支持的[connection.on('discoveryResult')](#ondiscoveryresult)扫描上报方式，可获取到更多设备信息，包括设备地址、设备信号强度、设备名称和设备类型。
+<br>- 可扫描到的设备类型包括传统蓝牙设备和低功耗蓝牙设备。<br>- 该上报方式只支持获取设备地址信息。<br>- 推荐使用API version 18开始支持的[connection.on('discoveryResult')](#ondiscoveryresult)扫描上报方式，可获取到更多设备信息，包括设备地址、设备信号强度、设备名称和设备类型。
 
 **起始版本：** 10
 
@@ -33,7 +33,7 @@ function on(type: 'bluetoothDeviceFind', callback: Callback<Array<string>>): voi
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | 'bluetoothDeviceFind' | 是 | 事件回调类型，支持的事件为'bluetoothDeviceFind'，表示蓝牙设备扫描结果上报事件。当调用[connection.startBluetoothDiscovery](arkts-connectivity-connection-startbluetoothdiscovery-f.md)后，开始设备扫描，若扫描到设备，触发该事件。 |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;Array&lt;string&gt;&gt; | 是 | 指定订阅的回调函数，会携带扫描到的设备地址集合。基于信息安全考虑，此处获取的设备地址为虚拟MAC地址。已配对的地址不会变更。若该设备重启蓝牙开关，重新获取到的虚拟地址会立即变更。若取消配对，蓝牙子系统会根据该地址的实际使用情况，决策后续变更时机；若其他应用正在使用该地址，则不会立刻变更。若要持久化保存该地址，可使用[access.addPersistentDeviceId](arkts-connectivity-access-addpersistentdeviceid-f.md)方法。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;Array&lt;string&gt;&gt; | 是 | 指定订阅的回调函数，会携带扫描到的设备地址集合。<br>基于信息安全考虑，此处获取的设备地址为虚拟MAC地址。<br>- 已配对的地址不会变更。<br>- 若该设备重启蓝牙开关，重新获取到的虚拟地址会立即变更。<br>- 若取消配对，蓝牙子系统会根据该地址的实际使用情况，决策后续变更时机；若其他应用正在使用该地址，则不会立刻变更。<br>- 若要持久化保存该地址，可使用[access.addPersistentDeviceId](arkts-connectivity-access-addpersistentdeviceid-f.md)方法。 |
 
 **错误码：**
 
@@ -64,9 +64,9 @@ try {
 function on(type: 'discoveryResult', callback: Callback<Array<DiscoveryResult>>): void
 ```
 
-订阅蓝牙设备扫描结果上报事件。使用Callback异步回调。
+订阅蓝牙设备扫描结果上报事件。使用callback异步回调。
 
-可扫描到的设备类型包括传统蓝牙设备和低功耗蓝牙设备。该上报方式支持获取设备地址、设备信号强度、设备名称和设备类型。
+<br>- 可扫描到的设备类型包括传统蓝牙设备和低功耗蓝牙设备。<br>- 该上报方式支持获取设备地址、设备信号强度、设备名称和设备类型。
 
 **起始版本：** 18
 
@@ -116,7 +116,7 @@ try {
 function on(type: 'bondStateChange', callback: Callback<BondStateParam>): void
 ```
 
-订阅蓝牙配对状态变化事件。使用Callback异步回调。
+订阅蓝牙配对状态变化事件。使用callback异步回调。
 
 **起始版本：** 10
 
@@ -132,7 +132,7 @@ function on(type: 'bondStateChange', callback: Callback<BondStateParam>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'bondStateChange' | 是 | 事件回调类型，支持的事件为'bondStateChange'，表示蓝牙配对状态变化事件。当调用[connection.pairDevice](arkts-connectivity-connection-pairdevice-f.md)发起主动配对，或者本机设备收到其他设备的配对请求时，触发该事件。 |
+| type | 'bondStateChange' | 是 | 事件回调类型，支持的事件为'bondStateChange'，表示蓝牙配对状态变化事件。<br>当调用[connection.pairDevice](arkts-connectivity-connection-pairdevice-f.md)发起主动配对，或者本机设备收到其他设备的配对请求时，触发该事件。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BondStateParam](arkts-connectivity-connection-bondstateparam-i.md)&gt; | 是 | 指定订阅的回调函数，会携带配对状态结果。 |
 
 **错误码：**
@@ -164,7 +164,7 @@ try {
 function on(type: 'pinRequired', callback: Callback<PinRequiredParam>): void
 ```
 
-订阅配对请求事件。使用Callback异步回调。
+订阅配对请求事件。使用callback异步回调。
 
 **起始版本：** 10
 
@@ -212,7 +212,7 @@ try {
 function on(type: 'batteryChange', callback: Callback<BatteryInfo>): void
 ```
 
-订阅对端设备的电量信息变化事件。使用Callback异步回调。
+订阅对端设备的电量信息变化事件。使用callback异步回调。
 
 **起始版本：** 12
 

@@ -4,7 +4,7 @@
 enum DialogType
 ```
 
-The enum of bluetooth dialog type.
+Enumerates the dialog types.
 
 **Since:** 20
 
@@ -20,7 +20,7 @@ The enum of bluetooth dialog type.
 BLUETOOTH_SWITCH = 0
 ```
 
-The type of bluetooth switch dialog.
+Bluetooth switch dialog.
 
 **Since:** 20
 

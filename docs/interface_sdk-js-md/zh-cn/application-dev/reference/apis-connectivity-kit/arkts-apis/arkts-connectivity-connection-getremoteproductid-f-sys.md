@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function getRemoteProductId(deviceId: string): string
 ```
 
-获取对端蓝牙设备的Product ID。从API version 16开始不再校验ohos.permission.ACCESS_BLUETOOTH 和 ohos.permission.MANAGE_BLUETOOTH权限。
+获取对端蓝牙设备的Product ID。
 
 **起始版本：** 11
 
@@ -32,7 +32,7 @@ function getRemoteProductId(deviceId: string): string
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示远程设备的地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示远程设备的地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 

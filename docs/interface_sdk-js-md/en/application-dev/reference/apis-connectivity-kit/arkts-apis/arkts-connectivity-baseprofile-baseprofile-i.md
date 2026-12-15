@@ -4,7 +4,7 @@
 export interface BaseProfile
 ```
 
-Base interface of profile.
+**BaseProfile** class, which provides common capabilities such as obtaining the connection status and listening for connection status changes. For example, profiles such as [A2dpSourceProfile](arkts-connectivity-a2dp-a2dpsourceprofile-i.md) and [HandsFreeAudioGatewayProfile](arkts-connectivity-hfp-handsfreeaudiogatewayprofile-i-sys.md) are inherited from this class.
 
 **Since:** 10
 
@@ -24,7 +24,7 @@ import { baseProfile } from '@kit.ConnectivityKit';
 getConnectedDevices(): Array<string>
 ```
 
-Obtains the connected devices list of profile.
+Obtains the list of peer devices that have connected to the profile of the local device. For example, in a Bluetooth audio playback app, you can use this method to obtain the list of connected A2DP audio devices for device display or management.
 
 **Since:** 10
 
@@ -40,7 +40,7 @@ Obtains the connected devices list of profile.
 
 | Type | Description |
 | --- | --- |
-| Array&lt;string&gt; | Returns the address of connected devices list. |
+| Array&lt;string&gt; | List of peer devices that have connected to the profile of the local device. <br>For security purposes, the device addresses obtained are virtual MAC addresses. <br>- The virtual address of a paired Bluetooth device will not change. <br>- If Bluetooth is disabled and then enabled again, the virtual address will change immediately. <br>- If the pairing is canceled, the Bluetooth subsystem will determine when to change the address based on the actual usage of the address. If the address is being used by another application, the address will not change immediately. <br>- To persistently save the address, call [access.addPersistentDeviceId](arkts-connectivity-access-addpersistentdeviceid-f.md). |
 
 **Error codes:**
 
@@ -73,7 +73,9 @@ try {
 getConnectionState(deviceId: string): ProfileConnectionState
 ```
 
-Obtains the profile connection state.
+Obtains the profile connection status between the local and peer devices. For example, in a Bluetooth app, you can use this API to determine whether a device is connected, and then decide whether to initiate data transfer or update the device connection status.
+
+<br>- Starting from API version 21, this API can be used to obtain the profile connection status by using the actual MAC address of the peer device.
 
 **Since:** 10
 
@@ -89,13 +91,13 @@ Obtains the profile connection state.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the peer device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| [ProfileConnectionState](arkts-connectivity-baseprofile-profileconnectionstate-t.md) | Returns the connection state. |
+| [ProfileConnectionState](arkts-connectivity-baseprofile-profileconnectionstate-t.md) | Profile connection status. |
 
 **Error codes:**
 
@@ -129,7 +131,7 @@ try {
 off(type: 'connectionStateChange', callback?: Callback<StateChangeParam>): void
 ```
 
-Unsubscribe the event reported when the profile connection state changes .
+Unsubscribes from profile connection status change events.
 
 **Since:** 10
 
@@ -145,8 +147,8 @@ Unsubscribe the event reported when the profile connection state changes .
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'connectionStateChange' | Yes | Type of the profile connection state changes event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[StateChangeParam](arkts-connectivity-baseprofile-statechangeparam-i.md)&gt; | No | Specifies the callback function for canceling subscriptions. If a parameter is transferred, the parameter value must be the same as [on('connectionStateChange')](#onconnectionstatechange). The callback function in * is the same. In this case, unsubscribe from the callback function. If the input callback is different from the subscribed callback, the corresponding subscription cannot be canceled. If there is no input parameter, unsubscribe from all callback functions corresponding to the type. |
+| type | 'connectionStateChange' | Yes | Event type. The value **connectionStateChange** indicates a profile connection status change event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[StateChangeParam](arkts-connectivity-baseprofile-statechangeparam-i.md)&gt; | No | Callback to unregister. <br>If this parameter is specified, it must be the same as the callback in [BaseProfile.on('connectionStateChange')](#onconnectionstatechange). In this case, the callback is canceled. If the passed callback is different from the registered callback, the subscription cannot be canceled. If no parameter is passed, all callbacks of the specified type are unregistered. |
 
 **Error codes:**
 
@@ -162,7 +164,7 @@ Unsubscribe the event reported when the profile connection state changes .
 on(type: 'connectionStateChange', callback: Callback<StateChangeParam>): void
 ```
 
-Subscribe the event reported when the profile connection state changes .
+Subscribes to profile connection status change events. This API uses an asynchronous callback to return the result. For example, in a Bluetooth audio app, when the earphones are connected or disconnected, the playback screen status is updated in real time or a message is displayed to notify the user. In API version 26.0.0 and later, if the application uses the **ohos.permission.GET_BLUETOOTH_PEERS_MAC** permission, the address type of the remote device is real. Otherwise, the address type of the remote device is virtual.
 
 **Since:** 10
 
@@ -178,8 +180,8 @@ Subscribe the event reported when the profile connection state changes .
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'connectionStateChange' | Yes | Type of the profile connection state changes event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[StateChangeParam](arkts-connectivity-baseprofile-statechangeparam-i.md)&gt; | Yes | Callback used to listen for event. |
+| type | 'connectionStateChange' | Yes | Event type. The value **connectionStateChange** indicates a profile connection status change event. <br>This event is triggered when the profile connection status changes. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[StateChangeParam](arkts-connectivity-baseprofile-statechangeparam-i.md)&gt; | Yes | Callback used to return the profile connection status. |
 
 **Error codes:**
 

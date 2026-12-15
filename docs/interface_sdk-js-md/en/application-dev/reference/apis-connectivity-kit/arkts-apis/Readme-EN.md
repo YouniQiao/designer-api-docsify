@@ -1,6 +1,6 @@
 # ArkTS API<!--arkts-connectivitykit-->
 
-- [@ohos.bluetooth.a2dp(Bluetooth a2dp module)](arkts-connectivity-bluetooth-a2dp.md)
+- [@ohos.bluetooth.a2dp(Bluetooth A2DP Module)](arkts-connectivity-bluetooth-a2dp.md)
   - [createA2dpSnkProfile](arkts-connectivity-a2dp-createa2dpsnkprofile-f.md)
   - [createA2dpSrcProfile](arkts-connectivity-a2dp-createa2dpsrcprofile-f.md)
   <!--Del-->
@@ -18,7 +18,7 @@
   - [CodecSampleRate](arkts-connectivity-a2dp-codecsamplerate-e.md)
   - [CodecType](arkts-connectivity-a2dp-codectype-e.md)
   - [PlayingState](arkts-connectivity-a2dp-playingstate-e.md)
-- [@ohos.bluetooth.access](arkts-connectivity-bluetooth-access.md)
+- [@ohos.bluetooth.access(Bluetooth Access Module)](arkts-connectivity-bluetooth-access.md)
   - [addPersistentDeviceId](arkts-connectivity-access-addpersistentdeviceid-f.md)
   - [convertUuid](arkts-connectivity-access-convertuuid-f.md)
   - [deletePersistentDeviceId](arkts-connectivity-access-deletepersistentdeviceid-f.md)
@@ -48,7 +48,7 @@
   <!--Del-->
   - [DialogType(system api)](arkts-connectivity-access-dialogtype-e-sys.md)<!--DelEnd-->
 <!--Del-->
-- [@ohos.bluetooth.bas](arkts-connectivity-bluetooth-bas.md)<!--DelEnd-->
+- [@ohos.bluetooth.bas(Bluetooth BAS Module)](arkts-connectivity-bluetooth-bas.md)<!--DelEnd-->
   <!--Del-->
   - [getRemoteDeviceBatteryInfo(system api)](arkts-connectivity-bas-getremotedevicebatteryinfo-f-sys.md)<!--DelEnd-->
   <!--Del-->
@@ -61,7 +61,7 @@
   - [BatteryInfo(system api)](arkts-connectivity-bas-batteryinfo-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [BluetoothAddress(system api)](arkts-connectivity-bas-bluetoothaddress-t-sys.md)<!--DelEnd-->
-- [@ohos.bluetooth.baseProfile(Bluetooth baseProfile module)](arkts-connectivity-bluetooth-baseprofile.md)
+- [@ohos.bluetooth.baseProfile(Bluetooth baseProfile Module)](arkts-connectivity-bluetooth-baseprofile.md)
   - [BaseProfile](arkts-connectivity-baseprofile-baseprofile-i.md)
   <!--Del-->
   - [BaseProfile(system api)](arkts-connectivity-baseprofile-baseprofile-i-sys.md)<!--DelEnd-->
@@ -71,7 +71,7 @@
   - [ConnectionStrategy(system api)](arkts-connectivity-baseprofile-connectionstrategy-e-sys.md)<!--DelEnd-->
   - [DisconnectCause](arkts-connectivity-baseprofile-disconnectcause-e.md)
   - [PanRole](arkts-connectivity-baseprofile-panrole-e.md)
-- [@ohos.bluetooth.ble(Bluetooth ble module)](arkts-connectivity-bluetooth-ble.md)
+- [@ohos.bluetooth.ble(Bluetooth BLE Module)](arkts-connectivity-bluetooth-ble.md)
   - [createBleScanner](arkts-connectivity-ble-createblescanner-f.md)
   - [createGattClientDevice](arkts-connectivity-ble-creategattclientdevice-f.md)
   - [createGattServer](arkts-connectivity-ble-creategattserver-f.md)
@@ -141,11 +141,11 @@
   - [ScanDuty](arkts-connectivity-ble-scanduty-e.md)
   - [ScanReportMode](arkts-connectivity-ble-scanreportmode-e.md)
   - [ScanReportType](arkts-connectivity-ble-scanreporttype-e.md)
-- [@ohos.bluetooth.common](arkts-connectivity-bluetooth-common.md)
+- [@ohos.bluetooth.common(Bluetooth Common Module)](arkts-connectivity-bluetooth-common.md)
   - [BluetoothAddress](arkts-connectivity-common-bluetoothaddress-i.md)
   - [BluetoothAddressType](arkts-connectivity-common-bluetoothaddresstype-e.md)
   - [BluetoothRawAddressType](arkts-connectivity-common-bluetoothrawaddresstype-e.md)
-- [@ohos.bluetooth.connection](arkts-connectivity-bluetooth-connection.md)
+- [@ohos.bluetooth.connection(Bluetooth Connection Module)](arkts-connectivity-bluetooth-connection.md)
   - [cancelPairedDevice](arkts-connectivity-connection-cancelpaireddevice-f.md)
   - [cancelPairingDevice](arkts-connectivity-connection-cancelpairingdevice-f.md)
   - [connectAllowedProfiles](arkts-connectivity-connection-connectallowedprofiles-f.md)
@@ -250,7 +250,7 @@
   - [PinType(system api)](arkts-connectivity-connection-pintype-e-sys.md)<!--DelEnd-->
   - [ScanMode](arkts-connectivity-connection-scanmode-e.md)
   - [UnbondCause](arkts-connectivity-connection-unbondcause-e.md)
-- [@ohos.bluetooth.constant](arkts-connectivity-bluetooth-constant.md)
+- [@ohos.bluetooth.constant(Bluetooth constant Module)](arkts-connectivity-bluetooth-constant.md)
   <!--Del-->
   - [AccessAuthorization(system api)](arkts-connectivity-constant-accessauthorization-e-sys.md)<!--DelEnd-->
   - [MajorClass](arkts-connectivity-constant-majorclass-e.md)
@@ -258,7 +258,7 @@
   - [ProfileConnectionState](arkts-connectivity-constant-profileconnectionstate-e.md)
   - [ProfileId](arkts-connectivity-constant-profileid-e.md)
   - [ProfileUuids](arkts-connectivity-constant-profileuuids-e.md)
-- [@ohos.bluetooth.hfp](arkts-connectivity-bluetooth-hfp.md)
+- [@ohos.bluetooth.hfp(Bluetooth HFP Module)](arkts-connectivity-bluetooth-hfp.md)
   - [createHfpAgProfile](arkts-connectivity-hfp-createhfpagprofile-f.md)
   - [createHfpHfProfile](arkts-connectivity-hfp-createhfphfprofile-f.md)
   <!--Del-->
@@ -266,7 +266,7 @@
   <!--Del-->
   - [HandsFreeHfProfile(system api)](arkts-connectivity-hfp-handsfreehfprofile-i-sys.md)<!--DelEnd-->
   - [BaseProfile](arkts-connectivity-hfp-baseprofile-t.md)
-- [@ohos.bluetooth.hid](arkts-connectivity-bluetooth-hid.md)
+- [@ohos.bluetooth.hid(Bluetooth HID Module)](arkts-connectivity-bluetooth-hid.md)
   - [createHidDeviceProfile](arkts-connectivity-hid-createhiddeviceprofile-f.md)
   - [createHidHostProfile](arkts-connectivity-hid-createhidhostprofile-f.md)
   - [GetReportData](arkts-connectivity-hid-getreportdata-i.md)
@@ -285,14 +285,14 @@
   - [ReportType](arkts-connectivity-hid-reporttype-e.md)
   - [ServiceType](arkts-connectivity-hid-servicetype-e.md)
   - [Subclass](arkts-connectivity-hid-subclass-e.md)
-- [@ohos.bluetooth.map](arkts-connectivity-bluetooth-map.md)
+- [@ohos.bluetooth.map(Bluetooth MAP Module)](arkts-connectivity-bluetooth-map.md)
   - [createMapMseProfile](arkts-connectivity-map-createmapmseprofile-f.md)
   <!--Del-->
   - [MapMseProfile(system api)](arkts-connectivity-map-mapmseprofile-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [AccessAuthorization(system api)](arkts-connectivity-map-accessauthorization-t-sys.md)<!--DelEnd-->
   - [BaseProfile](arkts-connectivity-map-baseprofile-t.md)
-- [@ohos.bluetooth.opp](arkts-connectivity-bluetooth-opp.md)
+- [@ohos.bluetooth.opp(Bluetooth OPP Module)](arkts-connectivity-bluetooth-opp.md)
   <!--Del-->
   - [createOppServerProfile(system api)](arkts-connectivity-opp-createoppserverprofile-f-sys.md)<!--DelEnd-->
   <!--Del-->
@@ -307,13 +307,13 @@
   - [TransferResult(system api)](arkts-connectivity-opp-transferresult-e-sys.md)<!--DelEnd-->
   <!--Del-->
   - [TransferStatus(system api)](arkts-connectivity-opp-transferstatus-e-sys.md)<!--DelEnd-->
-- [@ohos.bluetooth.pan](arkts-connectivity-bluetooth-pan.md)
+- [@ohos.bluetooth.pan(Bluetooth PAN Module)](arkts-connectivity-bluetooth-pan.md)
   - [createPanProfile](arkts-connectivity-pan-createpanprofile-f.md)
   - [PanProfile](arkts-connectivity-pan-panprofile-i.md)
   <!--Del-->
   - [PanProfile(system api)](arkts-connectivity-pan-panprofile-i-sys.md)<!--DelEnd-->
   - [BaseProfile](arkts-connectivity-pan-baseprofile-t.md)
-- [@ohos.bluetooth.pbap](arkts-connectivity-bluetooth-pbap.md)
+- [@ohos.bluetooth.pbap(Bluetooth PBAP Module)](arkts-connectivity-bluetooth-pbap.md)
   - [createPbapClientProfile](arkts-connectivity-pbap-createpbapclientprofile-f.md)
   - [createPbapServerProfile](arkts-connectivity-pbap-createpbapserverprofile-f.md)
   <!--Del-->
@@ -329,7 +329,7 @@
   - [ShareType(system api)](arkts-connectivity-pbap-sharetype-e-sys.md)<!--DelEnd-->
   <!--Del-->
   - [SyncStateType(system api)](arkts-connectivity-pbap-syncstatetype-e-sys.md)<!--DelEnd-->
-- [@ohos.bluetooth.socket](arkts-connectivity-bluetooth-socket.md)
+- [@ohos.bluetooth.socket(Bluetooth Socket Module)](arkts-connectivity-bluetooth-socket.md)
   - [getDeviceId](arkts-connectivity-socket-getdeviceid-f.md)
   - [getL2capPsm](arkts-connectivity-socket-getl2cappsm-f.md)
   - [getMaxReceiveDataSize](arkts-connectivity-socket-getmaxreceivedatasize-f.md)
@@ -348,7 +348,7 @@
   - [SppOptions](arkts-connectivity-socket-sppoptions-i.md)
   - [SppType](arkts-connectivity-socket-spptype-e.md)
 <!--Del-->
-- [@ohos.bluetooth.wearDetection(Bluetooth wear detection module)](arkts-connectivity-bluetooth-weardetection.md)<!--DelEnd-->
+- [@ohos.bluetooth.wearDetection(Bluetooth Wear Detection Module)](arkts-connectivity-bluetooth-weardetection.md)<!--DelEnd-->
   <!--Del-->
   - [disableWearDetection(system api)](arkts-connectivity-weardetection-disableweardetection-f-sys.md)<!--DelEnd-->
   <!--Del-->
@@ -435,7 +435,7 @@
   - [DeviceClass](arkts-connectivity-nearlinkconstant-deviceclass-e.md)
   - [FrameType](arkts-connectivity-nearlinkconstant-frametype-e.md)
   - [PairingState](arkts-connectivity-nearlinkconstant-pairingstate-e.md)
-- [@ohos.nearlink.dataTransfer](arkts-connectivity-nearlink-datatransfer.md)
+- [@ohos.nearlink.dataTransfer(Starflash data transmission capability)](arkts-connectivity-nearlink-datatransfer.md)
   - [connect](arkts-connectivity-datatransfer-connect-f.md)
   - [createPort](arkts-connectivity-datatransfer-createport-f.md)
   - [destroyPort](arkts-connectivity-datatransfer-destroyport-f.md)
@@ -881,8 +881,6 @@
   - [P2pDnsSdTxtInfo](arkts-connectivity-wifimanager-p2pdnssdtxtinfo-i.md)
   - [P2pGenericInfo](arkts-connectivity-wifimanager-p2pgenericinfo-i.md)
   - [P2pUpnpInfo](arkts-connectivity-wifimanager-p2pupnpinfo-i.md)
-  <!--Del-->
-  - [SpecialWifiInfo(system api)](arkts-connectivity-wifimanager-specialwifiinfo-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [StationInfo(system api)](arkts-connectivity-wifimanager-stationinfo-i-sys.md)<!--DelEnd-->
   - [WifiDeviceConfig](arkts-connectivity-wifimanager-wifideviceconfig-i.md)

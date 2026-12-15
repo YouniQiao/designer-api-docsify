@@ -42,7 +42,7 @@ cancelTransfer(): Promise<void>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | Promise对象。无返回结果。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
@@ -141,7 +141,7 @@ off(type: 'transferStateChange', callback?: Callback<OppTransferInformation>): v
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | 'transferStateChange' | 是 | 事件回调类型，支持的事件为'transferStateChange'，调用off('transferStateChange')后，停止接收文件传输进度和状态变化事件。 |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[OppTransferInformation](arkts-connectivity-opp-opptransferinformation-i-sys.md)&gt; | 否 | Callback used to listen for event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[OppTransferInformation](arkts-connectivity-opp-opptransferinformation-i-sys.md)&gt; | 否 | 指定取消订阅的回调函数通知。<br>若传参，则需与[on('transferStateChange')](#ontransferstatechange)中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
 
 **错误码：**
 
@@ -179,7 +179,7 @@ try {
 off(type: 'receiveIncomingFile', callback?: Callback<OppTransferInformation>): void
 ```
 
-取消订阅蓝牙文件传输完成的事件。
+取消订阅蓝牙文件传输事件。
 
 **起始版本：** 16
 
@@ -198,7 +198,7 @@ off(type: 'receiveIncomingFile', callback?: Callback<OppTransferInformation>): v
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | 'receiveIncomingFile' | 是 | 事件回调类型，支持的事件为'receiveIncomingFile'，调用off('receiveIncomingFile')后，停止接收文件传输通知的事件。 |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[OppTransferInformation](arkts-connectivity-opp-opptransferinformation-i-sys.md)&gt; | 否 | Callback used to listen for event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[OppTransferInformation](arkts-connectivity-opp-opptransferinformation-i-sys.md)&gt; | 否 | 指定取消订阅的回调函数通知。<br>若传参，则需与[on('receiveIncomingFile')](#onreceiveincomingfile)中的回调函数一致；若无传参，则取消订阅该type对应的所有回调函数通知。 |
 
 **错误码：**
 
@@ -235,7 +235,7 @@ try {
 on(type: 'transferStateChange', callback: Callback<OppTransferInformation>): void
 ```
 
-订阅蓝牙文件传输的进度和状态变化。
+订阅蓝牙文件传输的进度和状态变化。使用callback异步回调。
 
 **起始版本：** 16
 
@@ -300,7 +300,7 @@ try {
 on(type: 'receiveIncomingFile', callback: Callback<OppTransferInformation>): void
 ```
 
-订阅蓝牙文件传输事件以接收文件。
+订阅蓝牙文件传输事件以接收文件。使用callback异步回调。
 
 **起始版本：** 16
 
@@ -390,7 +390,7 @@ sendFile(deviceId: string, fileHolds: Array<FileHolder>): Promise<void>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | Promise对象。无返回结果。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
@@ -474,7 +474,7 @@ setIncomingFileConfirmation(accept: boolean, fileFd: number): Promise<void>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | Promise对象。无返回结果。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
@@ -547,7 +547,7 @@ setLastReceivedFileUri(uri: string): Promise<void>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | Promise对象。无返回结果。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 

@@ -12,7 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function getRemoteDeviceBatteryInfo(deviceId: string): Promise<BatteryInfo>
 ```
 
-Get remote device battery information.
+Obtains the battery information of the peer Bluetooth device. This API uses a promise to return the result asynchronously.
+
+<br>- Changes in the battery information of the peer Bluetooth device are obtained through the callback result of [on('batteryChange')](arkts-connectivity-connection-on-f.md#onbatterychange). <br>- Starting from API version 21, this API can be used to obtain the battery information by using the actual MAC address of the peer device.
 
 **Since:** 12
 
@@ -28,13 +30,13 @@ Get remote device battery information.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | MAC address of the peer Bluetooth device, for example, "XX:XX:XX:XX:XX:XX". |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;[BatteryInfo](arkts-connectivity-connection-batteryinfo-i.md)&gt; | Returns battery info. |
+| Promise&lt;[BatteryInfo](arkts-connectivity-connection-batteryinfo-i.md)&gt; | Promise object used to return the battery information object. |
 
 **Error codes:**
 

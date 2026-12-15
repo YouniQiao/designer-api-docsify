@@ -4,7 +4,7 @@
 enum DeviceChargeState
 ```
 
-Enum for the charge state.
+Enumerates the current charging states of a device.
 
 **Since:** 12
 
@@ -18,7 +18,7 @@ Enum for the charge state.
 DEVICE_NORMAL_CHARGE_IN_CHARGING = 1
 ```
 
-Not support super charge, and in charging.
+The device that does not support super fast charging is currently being charged.
 
 **Since:** 12
 
@@ -34,7 +34,7 @@ Not support super charge, and in charging.
 DEVICE_NORMAL_CHARGE_NOT_CHARGED = 0
 ```
 
-Not support super charge, and not charged.
+The device that does not support super fast charging is currently not being charged.
 
 **Since:** 12
 
@@ -50,7 +50,7 @@ Not support super charge, and not charged.
 DEVICE_SUPER_CHARGE_IN_CHARGING = 3
 ```
 
-Support super charge, and in charging.
+The device that supports super fast charging is currently being charged.
 
 **Since:** 12
 
@@ -66,7 +66,7 @@ Support super charge, and in charging.
 DEVICE_SUPER_CHARGE_NOT_CHARGED = 2
 ```
 
-Support super charge, and not charged.
+The device that supports super fast charging is currently not being charged.
 
 **Since:** 12
 

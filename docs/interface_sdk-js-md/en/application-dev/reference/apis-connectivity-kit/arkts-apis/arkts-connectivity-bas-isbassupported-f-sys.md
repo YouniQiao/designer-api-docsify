@@ -12,7 +12,7 @@ import { bas } from '@kit.ConnectivityKit';
 function isBasSupported(): boolean
 ```
 
-Determine whether the local device can obtain the battery level of the remote device.
+Checks whether the local device can obtain the battery level of a peer device.
 
 **Since:** 26.0.0
 
@@ -28,7 +28,7 @@ Determine whether the local device can obtain the battery level of the remote de
 
 | Type | Description |
 | --- | --- |
-| boolean | Returns true if the battery service is enabled; returns false otherwise. |
+| boolean | The value **true** indicates that the local device supports obtaining the battery level of a remote device. The value **false** indicates otherwise. |
 
 **Error codes:**
 

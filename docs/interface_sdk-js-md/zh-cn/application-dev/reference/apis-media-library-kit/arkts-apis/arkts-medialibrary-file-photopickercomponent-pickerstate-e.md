@@ -4,7 +4,7 @@
 export declare enum PickerState
 ```
 
-选择器页面状态。
+表示图片选择器组件页面状态的枚举。
 
 **起始版本：** 26.1.0
 

@@ -12,7 +12,7 @@ import { pbap } from '@kit.ConnectivityKit';
 function createPbapServerProfile(): PbapServerProfile
 ```
 
-create the instance of PBAP server profile.
+Creates a [PSE](../../../connectivity/bluetooth/terminology.md#pse) instance. Through this instance, you can use the local device as the PSE and implement functions such as obtaining the phone book service connection status between the local device and other devices. Typical use scenarios include the Bluetooth car kit accessing the phone book of a mobile phone and cross-device contacts synchronization, where the local device needs to function as the phone book server.
 
 **Since:** 11
 
@@ -24,7 +24,7 @@ create the instance of PBAP server profile.
 
 | Type | Description |
 | --- | --- |
-| [PbapServerProfile](arkts-connectivity-pbap-pbapserverprofile-i-sys.md) | Returns the instance of pbap profile. |
+| [PbapServerProfile](arkts-connectivity-pbap-pbapserverprofile-i-sys.md) | PSE instance. <br>- The class is inherited from [BaseProfile](arkts-connectivity-baseprofile-baseprofile-i.md). Therefore, you can use the APIs in its parent class. <br>- The counterpart of the PSE role is the [PCE](../../../connectivity/bluetooth/terminology.md#pce) role. |
 
 **Error codes:**
 

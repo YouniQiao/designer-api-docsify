@@ -12,7 +12,7 @@ import { ble } from '@kit.ConnectivityKit';
 function on(type: 'advertisingStateChange', callback: Callback<AdvertisingStateChangeInfo>): void
 ```
 
-订阅BLE广播状态。使用Callback异步回调。
+订阅BLE广播状态。使用callback异步回调。
 
 **起始版本：** 11
 
@@ -28,7 +28,7 @@ function on(type: 'advertisingStateChange', callback: Callback<AdvertisingStateC
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'advertisingStateChange' | 是 | 事件回调类型，支持的事件为'advertisingStateChange'，表示广播状态事件。当调用[ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md)、[ble.stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md)、[ble.enableAdvertising](arkts-connectivity-ble-enableadvertising-f.md)、[ble.disableAdvertising](arkts-connectivity-ble-disableadvertising-f.md)，广播状态改变时，均会触发该事件。 |
+| type | 'advertisingStateChange' | 是 | 事件回调类型，支持的事件为'advertisingStateChange'，表示广播状态事件。<br>当调用[ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md)、[ble.stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md)、[ble.enableAdvertising](arkts-connectivity-ble-enableadvertising-f.md)、[ble.disableAdvertising](arkts-connectivity-ble-disableadvertising-f.md)，广播状态改变时，均会触发该事件。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[AdvertisingStateChangeInfo](arkts-connectivity-ble-advertisingstatechangeinfo-i.md)&gt; | 是 | 指定订阅的回调函数，会携带广播状态信息。 |
 
 **错误码：**
@@ -60,7 +60,7 @@ try {
 function on(type: 'BLEDeviceFind', callback: Callback<Array<ScanResult>>): void
 ```
 
-订阅BLE设备扫描结果上报事件。使用Callback异步回调。
+订阅BLE设备扫描结果上报事件。使用callback异步回调。
 
 **起始版本：** 10
 
@@ -78,7 +78,7 @@ function on(type: 'BLEDeviceFind', callback: Callback<Array<ScanResult>>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'BLEDeviceFind' | 是 | 事件回调类型，支持的事件为'BLEDeviceFind'，表示BLE设备扫描结果上报事件。当调用[ble.startBLEScan](arkts-connectivity-ble-startblescan-f.md) 后，开始BLE扫描，若扫描到BLE设备，触发该事件。 |
+| type | 'BLEDeviceFind' | 是 | 事件回调类型，支持的事件为'BLEDeviceFind'，表示BLE设备扫描结果上报事件。<br>当调用[ble.startBLEScan](arkts-connectivity-ble-startblescan-f.md) 后，开始BLE扫描，若扫描到BLE设备，触发该事件。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;Array&lt;[ScanResult](arkts-connectivity-ble-scanresult-i.md)&gt;&gt; | 是 | 指定订阅的回调函数，会携带扫描结果的集合。 |
 
 **错误码：**

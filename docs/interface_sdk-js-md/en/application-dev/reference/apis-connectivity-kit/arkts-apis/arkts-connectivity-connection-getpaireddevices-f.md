@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function getPairedDevices(): Array<string>
 ```
 
-Obtains the list of Bluetooth devices that have been paired with the current device.
+Obtains the address set of paired Bluetooth devices.
 
 **Since:** 10
 
@@ -30,7 +30,7 @@ Obtains the list of Bluetooth devices that have been paired with the current dev
 
 | Type | Description |
 | --- | --- |
-| Array&lt;string&gt; | Returns a list of paired Bluetooth devices's address. |
+| Array&lt;string&gt; | Address set of paired Bluetooth devices. <br>For information security purposes, the device address obtained here is a virtual MAC address. <br>- The address of a paired device does not change. <br>- If Bluetooth is restarted on the device, the virtual address obtained again changes immediately. <br>- If pairing is canceled, the Bluetooth subsystem determines when to change the address based on its actual usage. If another application is using the address, it will not be changed immediately. <br>- To persist the address, use the [access.addPersistentDeviceId](arkts-connectivity-access-addpersistentdeviceid-f.md) method. |
 
 **Error codes:**
 

@@ -12,7 +12,9 @@ import { access } from '@kit.ConnectivityKit';
 function notifyDialogResult(notifyDialogResultParams: NotifyDialogResultParams): Promise<void>
 ```
 
-Notify bluetooth the result of bluetooth dialog.
+Notifies the Bluetooth service of the user's action in operating the Bluetooth switch dialog. This API uses a promise to return the result.
+
+<br>- Use this API with [access.enableBluetoothAsync](arkts-connectivity-access-enablebluetoothasync-f.md) (supported since API version 20). When an application requests to enable Bluetooth, call this API to notify the Bluetooth service of the user's action in operating the Bluetooth switch dialog. <br>- Use this API with [access.disableBluetoothAsync](arkts-connectivity-access-disablebluetoothasync-f.md) (supported since API version 20). When an application requests to disable Bluetooth, call this API to notify the Bluetooth service of the user's action in operating the Bluetooth switch dialog.
 
 **Since:** 20
 
@@ -28,13 +30,13 @@ Notify bluetooth the result of bluetooth dialog.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| notifyDialogResultParams | [NotifyDialogResultParams](arkts-connectivity-access-notifydialogresultparams-i-sys.md) | Yes | Indicates the params for dialog result. |
+| notifyDialogResultParams | [NotifyDialogResultParams](arkts-connectivity-access-notifydialogresultparams-i-sys.md) | Yes | User's action in operating the Bluetooth switch dialog. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 

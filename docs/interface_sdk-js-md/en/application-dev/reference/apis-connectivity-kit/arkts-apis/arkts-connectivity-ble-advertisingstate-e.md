@@ -4,7 +4,7 @@
 enum AdvertisingState
 ```
 
-The enum of BLE advertising state.
+Enumerates BLE advertising states.
 
 **Since:** 11
 
@@ -18,7 +18,7 @@ The enum of BLE advertising state.
 DISABLED = 3
 ```
 
-advertising temporarily disabled.
+After [disableAdvertising](arkts-connectivity-ble-disableadvertising-f.md) is called, advertising is disabled successfully.
 
 **Since:** 11
 
@@ -34,7 +34,7 @@ advertising temporarily disabled.
 ENABLED = 2
 ```
 
-advertising temporarily enabled.
+After [enableAdvertising](arkts-connectivity-ble-enableadvertising-f.md) is called, advertising is enabled successfully.
 
 **Since:** 11
 
@@ -50,7 +50,7 @@ advertising temporarily enabled.
 STARTED = 1
 ```
 
-advertising started.
+After [startAdvertising](arkts-connectivity-ble-startadvertising-f.md) is called, advertising is successfully started and related resources are allocated.
 
 **Since:** 11
 
@@ -66,7 +66,7 @@ advertising started.
 STOPPED = 4
 ```
 
-advertising stopped.
+After [stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md) is called, advertising is disabled successfully and the resources allocated during initial advertising are released.
 
 **Since:** 11
 

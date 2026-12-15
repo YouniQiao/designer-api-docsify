@@ -14,7 +14,7 @@ function setDevicePairingConfirmation(deviceId: string, accept: boolean): void
 
 收到对端蓝牙设备的配对请求事件后，确认请求结果。
 
-对端蓝牙的配对请求通过[on('pinRequired')](arkts-connectivity-connection-on-f.md#onpinrequired)的回调结果获取。
+<br>- 对端蓝牙的配对请求通过[on('pinRequired')](arkts-connectivity-connection-on-f.md#onpinrequired)的回调结果获取。
 
 **起始版本：** 10
 
@@ -30,7 +30,7 @@ function setDevicePairingConfirmation(deviceId: string, accept: boolean): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示对端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示对端设备地址，例如："11:22:33:44:55:66"。 |
 | accept | boolean | 是 | 是否接受对端设备的配对请求。true表示接受，false表示不接受。 |
 
 **错误码：**

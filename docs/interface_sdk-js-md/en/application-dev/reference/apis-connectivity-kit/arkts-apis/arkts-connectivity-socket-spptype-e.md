@@ -4,7 +4,9 @@
 enum SppType
 ```
 
-The enum of SPP type.
+Enumerates the Bluetooth socket types.
+
+<br>- You need to select different socket types for different Bluetooth devices. <br>- You must use the L2CAP socket type for BLE devices. <br>- You are advised to use the RFCOMM socket type for BR/EDR devices. This mode enables dynamic negotiation of channels via the service UUID (that is, the process where devices automatically determine communication channels by querying the service UUID), while providing higher security and reliability.
 
 **Since:** 10
 
@@ -18,7 +20,7 @@ The enum of SPP type.
 SPP_L2CAP = 1
 ```
 
-L2CAP of the BR type
+L2CAP socket for BR/EDR devices.
 
 **Since:** 20
 
@@ -32,7 +34,7 @@ L2CAP of the BR type
 SPP_L2CAP_BLE = 2
 ```
 
-L2CAP of the BLE type
+L2CAP socket for BLE devices.
 
 **Since:** 20
 
@@ -46,7 +48,7 @@ L2CAP of the BLE type
 SPP_RFCOMM = 0
 ```
 
-RFCOMM
+RFCOMM socket for BR/EDR devices.
 
 **Since:** 10
 

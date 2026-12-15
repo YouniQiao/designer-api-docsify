@@ -60,7 +60,7 @@ latency?: number
 peakBandwidth?: number
 ```
 
-最大传输速率限制，取值范围[0, +∞)，单位为Byte/s，默认为0，表示没有传输速率限制。
+最大传输速率限制，单位为Byte/s。默认为0，表示没有传输速率限制。
 
 **类型：** number
 

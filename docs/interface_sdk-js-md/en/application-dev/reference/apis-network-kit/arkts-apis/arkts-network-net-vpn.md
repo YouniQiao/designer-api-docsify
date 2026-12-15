@@ -28,6 +28,7 @@ import { vpn } from '@kit.NetworkKit';
 | [getConnectedVpnAppInfo](arkts-network-vpn-getconnectedvpnappinfo-f-sys.md#getconnectedvpnappinfo-1) | Get the connected VPN App Info. |
 | [getSysVpnConfig](arkts-network-vpn-getsysvpnconfig-f-sys.md#getsysvpnconfig-1) | Get the configuration of system VPN network by the specified vpnId. |
 | [getSysVpnConfigList](arkts-network-vpn-getsysvpnconfiglist-f-sys.md#getsysvpnconfiglist-1) | Get all system VPN network configuration. |
+| [getVpnAppInfoList](arkts-network-vpn-getvpnappinfolist-f-sys.md#getvpnappinfolist-1) | Gets information about all authorized VPN apps. This API uses a promise to return the result. The query is scoped to the local device user that the calling app process belongs to. The result includes connected and disconnected authorized VPN apps, with one entry per bundle name. |
 | [off('connect')](arkts-network-vpn-off-f-sys.md#offconnect) | Unsubscribes from vpn connect state changes. |
 | [off('connectMulti')](arkts-network-vpn-off-f-sys.md#offconnectmulti) | Unsubscribes from vpn connect state changes. |
 | [on('connect')](arkts-network-vpn-on-f-sys.md#onconnect) | Subscribes to vpn connect state changes. |
@@ -43,6 +44,7 @@ import { vpn } from '@kit.NetworkKit';
 | [L2tpVpnConfig](arkts-network-vpn-l2tpvpnconfig-i-sys.md) | Define configuration of the l2tp VPN network. |
 | [OpenVpnConfig](arkts-network-vpn-openvpnconfig-i-sys.md) | Define configuration of the open VPN network. |
 | [SysVpnConfig](arkts-network-vpn-sysvpnconfig-i-sys.md) | Define configuration of the system VPN network. |
+| [VpnAppInfo](arkts-network-vpn-vpnappinfo-i-sys.md) | Information about an authorized VPN app. |
 | [VpnConfig](arkts-network-vpn-vpnconfig-i-sys.md) | Defines the VPN configuration. |
 | [VpnConnection](arkts-network-vpn-vpnconnection-i-sys.md) | VPN connection object. Before calling the methods of **VpnConnection**, you must create a VPN connection object through [vpn.createVpnConnection](arkts-network-vpn-createvpnconnection-f-sys.md). |
 <!--DelEnd-->

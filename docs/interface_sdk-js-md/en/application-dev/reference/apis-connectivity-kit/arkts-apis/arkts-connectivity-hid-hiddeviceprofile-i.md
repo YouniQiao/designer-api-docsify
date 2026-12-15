@@ -4,7 +4,9 @@
 interface HidDeviceProfile extends BaseProfile
 ```
 
-Manager HID device profile.
+Represents the [HID Device](../../../connectivity/bluetooth/terminology.md#hid-device) role in Bluetooth HID communication.
+
+<br>- This class is inherited from [BaseProfile](arkts-connectivity-baseprofile-baseprofile-i.md). Therefore, you can use the APIs in its parent class. <br>- Before using the APIs of this class, you need to construct an instance of the class by calling [createHidDeviceProfile](arkts-connectivity-hid-createhiddeviceprofile-f.md). <br>- You can use this instance to operate the device, for example, call [registerHidDevice](#registerhiddevice) to register an HID device and call [sendReport](#sendreport) to send a report. <br>- The role corresponding to this instance role is [HID host](../../../connectivity/bluetooth/terminology.md#hid-host).
 
 **Inheritance/Implementation:** HidDeviceProfile extends [BaseProfile](arkts-connectivity-hid-baseprofile-t.md)
 
@@ -26,7 +28,9 @@ import { hid } from '@kit.ConnectivityKit';
 connect(deviceId: BluetoothAddress): void
 ```
 
-Initiate an HID connection to a remote HID host device.
+Initiates a connection to a specified HID host.
+
+<br>- Before calling this API, call [registerHidDevice](#registerhiddevice) to register the HID device. <br>- You can call [on('connectionStateChange')](arkts-connectivity-baseprofile-baseprofile-i.md#onconnectionstatechange) to subscribe to connection status change events. <br>- When the connection is no longer needed, call [disconnect](#disconnect) to disconnect. In addition, calling [unregisterHidDevice](#unregisterhiddevice) to unregister also disconnects the existing HID host connection.
 
 **Since:** 23
 
@@ -42,7 +46,7 @@ Initiate an HID connection to a remote HID host device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | [BluetoothAddress](arkts-connectivity-hid-bluetoothaddress-t.md) | Yes | Indicates the address of the remote Bluetooth device. |
+| deviceId | [BluetoothAddress](arkts-connectivity-hid-bluetoothaddress-t.md) | Yes | Address information of the peer Bluetooth device to be connected. **rawAddressType** is not involved in the HID device and does not need to be set. |
 
 **Error codes:**
 
@@ -78,7 +82,9 @@ try {
 disconnect(): void
 ```
 
-Disconnect the HID connection with the remote device.
+Disconnects from the HID host and releases related resources.
+
+<br>- After the call is successful, the capability registration status of the current HID device is not affected. The application is still in the registration status and can call [connect](#connect) again to connect to a new HID host.
 
 **Since:** 23
 
@@ -117,7 +123,7 @@ try {
 offGetReport(callback?: Callback<GetReportData>): void
 ```
 
-Unsubscribe from the event that a GET_REPORT message is received from the peer device.
+Unsubscribes from the events for sending [GET_REPORT](../../../connectivity/bluetooth/terminology.md#hid) transmission requests by an HID host to an HID device.
 
 **Since:** 23
 
@@ -133,7 +139,7 @@ Unsubscribe from the event that a GET_REPORT message is received from the peer d
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[GetReportData](arkts-connectivity-hid-getreportdata-i.md)&gt; | No | Callback used to listen for event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[GetReportData](arkts-connectivity-hid-getreportdata-i.md)&gt; | No | Callback to unregister. If this parameter is specified, it must be the same as the callback in [onGetReport](#ongetreport). If this parameter is not specified, all callbacks corresponding to the event type are unsubscribed. |
 
 **Error codes:**
 
@@ -163,7 +169,7 @@ try {
 offInterruptDataReceived(callback?: Callback<InterruptData>): void
 ```
 
-Unsubscribe from the event reported when InterruptData is received from the remote.
+Unsubscribes from the events where an HID host sends data through the interrupt transfer channel.
 
 **Since:** 23
 
@@ -179,7 +185,7 @@ Unsubscribe from the event reported when InterruptData is received from the remo
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[InterruptData](arkts-connectivity-hid-interruptdata-i.md)&gt; | No | Callback used to listen for event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[InterruptData](arkts-connectivity-hid-interruptdata-i.md)&gt; | No | Callback to unregister. If this parameter is specified, it must be the same as the callback in [onInterruptDataReceived](#oninterruptdatareceived). If this parameter is not specified, all callbacks corresponding to the event type are unsubscribed. |
 
 **Error codes:**
 
@@ -209,7 +215,7 @@ try {
 offSetProtocol(callback?: Callback<ProtocolData>): void
 ```
 
-Unsubscribe from the event that a SET_PROTOCOL message is received from the peer device.
+Unsubscribes from the events for sending [SET_PROTOCOL](../../../connectivity/bluetooth/terminology.md#hid) requests by an HID host to an HID device.
 
 **Since:** 23
 
@@ -225,7 +231,7 @@ Unsubscribe from the event that a SET_PROTOCOL message is received from the peer
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[ProtocolData](arkts-connectivity-hid-protocoldata-i.md)&gt; | No | Callback used to listen for event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[ProtocolData](arkts-connectivity-hid-protocoldata-i.md)&gt; | No | Callback to unregister. If this parameter is specified, it must be the same as the callback in [onSetProtocol](#onsetprotocol). If this parameter is not specified, all callbacks corresponding to the event type are unsubscribed. |
 
 **Error codes:**
 
@@ -255,7 +261,7 @@ try {
 offSetReport(callback?: Callback<SetReportData>): void
 ```
 
-Unsubscribe from the event that a SET_REPORT message is received from the peer device.
+Unsubscribes from the events for sending [SET_REPORT](../../../connectivity/bluetooth/terminology.md#hid) transmission requests by an HID host to an HID device.
 
 **Since:** 23
 
@@ -271,7 +277,7 @@ Unsubscribe from the event that a SET_REPORT message is received from the peer d
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[SetReportData](arkts-connectivity-hid-setreportdata-i.md)&gt; | No | Callback used to listen for event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[SetReportData](arkts-connectivity-hid-setreportdata-i.md)&gt; | No | Callback to unregister. If this parameter is specified, it must be the same as the callback in [onSetReport](#onsetreport). If this parameter is not specified, all callbacks corresponding to the event type are unsubscribed. |
 
 **Error codes:**
 
@@ -301,7 +307,7 @@ try {
 offVirtualCableUnplug(callback?: Callback<void>): void
 ```
 
-Unsubscribe from the event reported when virtual Cable is removed.
+Unsubscribes from the events where an HID host disconnects the virtual link from an HID device.
 
 **Since:** 23
 
@@ -317,7 +323,7 @@ Unsubscribe from the event reported when virtual Cable is removed.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;void&gt; | No | Callback used to listen for event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;void&gt; | No | Callback to unregister. If this parameter is specified, it must be the same as the callback in [onVirtualCableUnplug](#onvirtualcableunplug). If this parameter is not specified, all callbacks corresponding to the event type are unsubscribed. |
 
 **Error codes:**
 
@@ -347,7 +353,7 @@ try {
 onGetReport(callback: Callback<GetReportData>): void
 ```
 
-Subscribe to the event reported when GET_REPORT message is received from the remote.
+Subscribes to the events for sending [GET_REPORT](../../../connectivity/bluetooth/terminology.md#hid) transmission requests by an HID host to an HID device. This API uses an asynchronous callback to return the result. After receiving the callback, you can call the [replyReport](#replyreport) API to reply. When the received data does not meet the expectation, you can call the [reportError](#reporterror) API to reply.
 
 **Since:** 23
 
@@ -363,7 +369,7 @@ Subscribe to the event reported when GET_REPORT message is received from the rem
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[GetReportData](arkts-connectivity-hid-getreportdata-i.md)&gt; | Yes | Callback used to listen for event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[GetReportData](arkts-connectivity-hid-getreportdata-i.md)&gt; | Yes | Callback used to return the received report data. |
 
 **Error codes:**
 
@@ -392,7 +398,7 @@ try {
 onInterruptDataReceived(callback: Callback<InterruptData>): void
 ```
 
-Subscribe to the event reported when InterruptData is received from the remote.
+Subscribes to the events where an HID host sends data through the interrupt transfer channel. This API uses an asynchronous callback to return the result. After receiving the interrupt data, the app can parse and process the data based on the report ID. For example, the app can process the output report (such as the keyboard LED status) delivered by the host.
 
 **Since:** 23
 
@@ -408,7 +414,7 @@ Subscribe to the event reported when InterruptData is received from the remote.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[InterruptData](arkts-connectivity-hid-interruptdata-i.md)&gt; | Yes | Callback used to listen for event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[InterruptData](arkts-connectivity-hid-interruptdata-i.md)&gt; | Yes | Callback used to return the received interrupt data. |
 
 **Error codes:**
 
@@ -437,7 +443,7 @@ try {
 onSetProtocol(callback: Callback<ProtocolData>): void
 ```
 
-Subscribe to the event reported when SET_PROTOCOL message is received from the remote.
+Subscribes to the events for sending [SET_PROTOCOL](../../../connectivity/bluetooth/terminology.md#hid) requests by an HID host to an HID device. This API uses an asynchronous callback to return the result.
 
 **Since:** 23
 
@@ -453,7 +459,7 @@ Subscribe to the event reported when SET_PROTOCOL message is received from the r
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[ProtocolData](arkts-connectivity-hid-protocoldata-i.md)&gt; | Yes | Callback used to listen for event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[ProtocolData](arkts-connectivity-hid-protocoldata-i.md)&gt; | Yes | Callback used to return the received protocol data. |
 
 **Error codes:**
 
@@ -482,7 +488,7 @@ try {
 onSetReport(callback: Callback<SetReportData>): void
 ```
 
-Subscribe to the event reported when SET_REPORT message is received from the remote.
+Subscribes to the events for sending [SET_REPORT](../../../connectivity/bluetooth/terminology.md#hid) transmission requests by an HID host to an HID device. This API uses an asynchronous callback to return the result. When the received data does not meet the expectation, you can call the [reportError](#reporterror) API to reply.
 
 **Since:** 23
 
@@ -498,7 +504,7 @@ Subscribe to the event reported when SET_REPORT message is received from the rem
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[SetReportData](arkts-connectivity-hid-setreportdata-i.md)&gt; | Yes | Callback used to listen for event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[SetReportData](arkts-connectivity-hid-setreportdata-i.md)&gt; | Yes | Callback used to return the received report data. |
 
 **Error codes:**
 
@@ -527,7 +533,7 @@ try {
 onVirtualCableUnplug(callback: Callback<void>): void
 ```
 
-Subscribe to the event reported when virtual Cable is removed.
+Subscribes to the events where an HID host disconnects the virtual link from an HID device. This API uses an asynchronous callback to return the result.
 
 **Since:** 23
 
@@ -543,7 +549,7 @@ Subscribe to the event reported when virtual Cable is removed.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;void&gt; | Yes | Callback used to listen for event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;void&gt; | Yes | Callback returned when the host disconnects the virtual link. |
 
 **Error codes:**
 
@@ -572,7 +578,9 @@ try {
 registerHidDevice(sdp: HidDeviceSdp, inQos: HidDeviceQos, outQos: HidDeviceQos, callback: Callback<boolean>): void
 ```
 
-Application registers the HID Device capability. The application will only successfully call this API when it's in the foreground. If the application that has registered the HID Device capability is switched to the background, the system automatically cancels the HID Device capability registration. The application can listen to the appStatusChange callback to detect the status change.
+Registers an HID device so that the application can communicate with an HID host (such as a computer or mobile phone). This API uses an asynchronous callback to return the result.
+
+<br>- After calling this API to register the HID device successfully, the application can call the [connect](#connect) API to connect to the HID host. <br>- Only one application can successfully register an HID device at a time. If the same application registers the HID device repeatedly, the registration will fail. After the registration is successful, other applications will also fail to register the HID device. <br>- When the application no longer needs the HID device, it needs to call the [unregisterHidDevice](#unregisterhiddevice) API to unregister the HID device. <br>- When this API is called, the application must be in the foreground. Otherwise, the registration will fail. <br>- After the registration is successful, if the application transitions to the background, the HID device will be automatically unregistered. The registration status change is reported to the upper-layer application through a callback.
 
 **Since:** 23
 
@@ -588,10 +596,10 @@ Application registers the HID Device capability. The application will only succe
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| sdp | [HidDeviceSdp](arkts-connectivity-hid-hiddevicesdp-i.md) | Yes | Describe the hid device capability fields of this endpoint being queried. |
-| inQos | [HidDeviceQos](arkts-connectivity-hid-hiddeviceqos-i.md) | Yes | Describe the In Quality of Service (QoS) settings for the Bluetooth HID device application. |
-| outQos | [HidDeviceQos](arkts-connectivity-hid-hiddeviceqos-i.md) | Yes | Describe the Out Quality of Service (QoS) settings for the Bluetooth HID device application. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;boolean&gt; | Yes | Callback for HID device registration status changes, `true` indicates register success or `false` otherwise. |
+| sdp | [HidDeviceSdp](arkts-connectivity-hid-hiddevicesdp-i.md) | Yes | Service capability record of an HID device, which defines the device type, descriptor, and other information. |
+| inQos | [HidDeviceQos](arkts-connectivity-hid-hiddeviceqos-i.md) | Yes | QoS configuration of the input channel, which is used to define the data flow parameters from the peer end to the local end. |
+| outQos | [HidDeviceQos](arkts-connectivity-hid-hiddeviceqos-i.md) | Yes | QoS configuration of the output channel, which is used to define the data flow parameters from the local end to the peer end. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;boolean&gt; | Yes | Callback used to return the registration status. **true** is returned if the HID device is registered; **false** otherwise. |
 
 **Error codes:**
 
@@ -661,7 +669,9 @@ try {
 replyReport(type: ReportType, id: number, reportData: Uint8Array): void
 ```
 
-Reply report to a remote HID host device.
+Replies to a specific request from a connected HID host.
+
+<br>- Before calling this API, ensure that [registerHidDevice](#registerhiddevice) has been called to complete the registration and [connect](#connect) has been called to establish a connection with the HID host. <br>- You can call [onGetReport](#ongetreport) to subscribe to events for receiving requests from hosts.
 
 **Since:** 23
 
@@ -677,9 +687,9 @@ Reply report to a remote HID host device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | [ReportType](arkts-connectivity-hid-reporttype-e.md) | Yes | Report type for reply |
-| id | number | Yes | Report Id, as defined in descriptor. It can be 0 in case Report Id are not defined in descriptor. |
-| reportData | Uint8Array | Yes | Report Data send to host. |
+| type | [ReportType](arkts-connectivity-hid-reporttype-e.md) | Yes | Report type, which must be the same as the type received in the [onGetReport](#ongetreport) callback. |
+| id | number | Yes | Report ID defined in the descriptor provided by [HidDeviceSdp](arkts-connectivity-hid-hiddevicesdp-i.md) during HID device registration, which is used to identify the report type. For a simple device without an ID, this parameter must be set to **0**. For a device that defines multiple report IDs, the corresponding ID value must be passed, which must be the same as the value defined in the descriptor. |
+| reportData | Uint8Array | Yes | Report data. The content length and parsing mode must strictly match the format defined for the report ID in the descriptor. |
 
 **Error codes:**
 
@@ -712,7 +722,9 @@ try {
 reportError(error: ErrorReason): void
 ```
 
-Report error to a remote HID host device.
+Reports errors of a specific type to a connected HID host. This API is usually used to report an error when the data received from the [onGetReport](#ongetreport) or [onSetReport](#onsetreport) callback does not meet the expectation.
+
+<br>- Before calling this API, ensure that [registerHidDevice](#registerhiddevice) has been called to complete the registration and [connect](#connect) has been called to establish a connection with the HID host.
 
 **Since:** 23
 
@@ -728,7 +740,7 @@ Report error to a remote HID host device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| error | [ErrorReason](arkts-connectivity-hid-errorreason-e.md) | Yes | error reason to send. |
+| error | [ErrorReason](arkts-connectivity-hid-errorreason-e.md) | Yes | Type of the error to be reported to the HID host. |
 
 **Error codes:**
 
@@ -759,7 +771,9 @@ try {
 sendReport(id: number, reportData: Uint8Array): void
 ```
 
-Send report to a remote HID host device.
+Sends report data to a connected HID host.
+
+<br>- Before calling this API, ensure that [registerHidDevice](#registerhiddevice) has been called to complete the registration and [connect](#connect) has been called to establish a connection with the HID host. <br>- The length and content of the report data must be the same as those defined by [HidDeviceSdp](arkts-connectivity-hid-hiddevicesdp-i.md) during HID device registration. Otherwise, the HID host cannot correctly parse the report data.
 
 **Since:** 23
 
@@ -775,8 +789,8 @@ Send report to a remote HID host device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| id | number | Yes | Report ID defined in the descriptor. |
-| reportData | Uint8Array | Yes | Report data sent to the host device. |
+| id | number | Yes | Report ID defined in the descriptor provided by [HidDeviceSdp](arkts-connectivity-hid-hiddevicesdp-i.md) during HID device registration, which is used to identify the report type. For a simple device without an ID, this parameter must be set to **0**. For a device that defines multiple report IDs, the corresponding ID value must be passed, which must be the same as the value defined in the descriptor. |
+| reportData | Uint8Array | Yes | Report data. The content length and parsing mode must strictly match the format defined for the report ID in the descriptor. |
 
 **Error codes:**
 
@@ -808,7 +822,9 @@ try {
 unregisterHidDevice(): void
 ```
 
-Application unregisters the HID Device capability.
+Unregisters an HID device and releases all related resources.
+
+<br>- If the local end has established a connection with the HID host by calling [connect](#connect) before this API is called, the connection will be disconnected after this API is called.
 
 **Since:** 23
 

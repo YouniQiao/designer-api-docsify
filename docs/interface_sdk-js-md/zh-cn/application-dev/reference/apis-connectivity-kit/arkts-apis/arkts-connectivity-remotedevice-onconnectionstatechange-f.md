@@ -26,7 +26,7 @@ function onConnectionStateChange(callback: Callback<ConnectionStateParam>): void
 
 **系统能力：** SystemCapability.Communication.NearLink.Base
 
-**参见：** [offConnectionStateChange](arkts-connectivity-remotedevice-offconnectionstatechange-f.md) 取消订阅连接状态变化事件。
+**参见：** [offConnectionStateChange](arkts-connectivity-remotedevice-offconnectionstatechange-f.md#offconnectionstatechange-1) 取消订阅连接状态变化事件。
 
 **参数：**
 

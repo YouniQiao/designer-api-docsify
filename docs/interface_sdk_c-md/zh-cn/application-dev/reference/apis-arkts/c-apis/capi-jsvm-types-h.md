@@ -76,6 +76,7 @@
 | [JSVM_PromiseRejectEvent](#jsvm_promiserejectevent) | JSVM_PromiseRejectEvent | promise-reject事件。 |
 | [JSVM_MessageErrorLevel](#jsvm_messageerrorlevel) | JSVM_MessageErrorLevel | message的报错级别。 |
 | [JSVM_DefineClassOptionsId](#jsvm_defineclassoptionsid) | JSVM_DefineClassOptionsId | 定义Class的选项ID。 |
+| [JSVM_RawHeapSnapshotFormat](#jsvm_rawheapsnapshotformat) | JSVM_RawHeapSnapshotFormat | 原始堆快照输出格式。JSVM默认输出v4。 |
 | [JSVM_DebugOption](#jsvm_debugoption) | JSVM_DebugOption | 调试选项。 |
 
 ### 宏定义
@@ -662,6 +663,27 @@ enum JSVM_DefineClassOptionsId
 | JSVM_DEFINE_CLASS_NORMAL | 在常规模式下定义Class。<br><!--Device-JSVM_DEFINE_CLASS_NORMAL--><!--Device-JSVM_DEFINE_CLASS_NORMAL-End--> |
 | JSVM_DEFINE_CLASS_WITH_COUNT | 为所创建的Class预留指定数量的interfield槽位，在这些槽位中可以存放native-data。<br><!--Device-JSVM_DEFINE_CLASS_WITH_COUNT--><!--Device-JSVM_DEFINE_CLASS_WITH_COUNT-End--> |
 | JSVM_DEFINE_CLASS_WITH_PROPERTY_HANDLER | 为所创建的Class设置监听拦截属性以及设置作为函数调用时回调函数。<br><!--Device-JSVM_DEFINE_CLASS_WITH_PROPERTY_HANDLER--><!--Device-JSVM_DEFINE_CLASS_WITH_PROPERTY_HANDLER-End--> |
+
+### JSVM_RawHeapSnapshotFormat
+
+```c
+enum JSVM_RawHeapSnapshotFormat
+```
+
+**描述：**
+
+原始堆快照输出格式。JSVM默认输出v4。
+
+<!--Device-enum JSVM_RawHeapSnapshotFormat--><!--Device-enum JSVM_RawHeapSnapshotFormat-End-->
+
+**系统能力：** SystemCapability.ArkCompiler.JSVM
+
+**起始版本：** 26.1.0
+
+| 枚举项 | 描述 |
+| -- | -- |
+| JSVM_RAW_HEAP_V3 = 3 | 历史rawheap v3格式，适用于依赖v3格式的解析端。<br><!--Device-JSVM_RAW_HEAP_V3 = 3--><!--Device-JSVM_RAW_HEAP_V3 = 3-End--> |
+| JSVM_RAW_HEAP_V4 = 4 | 优化后的rawheap v4格式，默认使用该格式，需配合支持v4的解析端使用。<br><!--Device-JSVM_RAW_HEAP_V4 = 4--><!--Device-JSVM_RAW_HEAP_V4 = 4-End--> |
 
 ### JSVM_DebugOption
 

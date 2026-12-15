@@ -4,7 +4,7 @@
 export enum ProfileConnectionState
 ```
 
-The enum of profile connection state.
+Enumerates the states of the profile connection between the local and peer Bluetooth devices.
 
 **Since:** 10
 
@@ -18,7 +18,7 @@ The enum of profile connection state.
 STATE_CONNECTED = 2
 ```
 
-the current profile is connected
+The profile connection is established.
 
 **Since:** 10
 
@@ -34,7 +34,7 @@ the current profile is connected
 STATE_CONNECTING = 1
 ```
 
-the current profile is being connected
+The profile connection is being established.
 
 **Since:** 10
 
@@ -50,7 +50,7 @@ the current profile is being connected
 STATE_DISCONNECTED = 0
 ```
 
-the current profile is disconnected
+The profile connection is disconnected.
 
 **Since:** 10
 
@@ -66,7 +66,7 @@ the current profile is disconnected
 STATE_DISCONNECTING = 3
 ```
 
-the current profile is being disconnected
+The profile connection is being disconnected.
 
 **Since:** 10
 

@@ -4,7 +4,7 @@
 enum ScanDuty
 ```
 
-The enum of scan duty.
+Enumerates scan modes.
 
 **Since:** 10
 
@@ -18,7 +18,7 @@ The enum of scan duty.
 SCAN_MODE_BALANCED = 1
 ```
 
-balanced power mode
+Balanced mode, which features balanced performance and power consumption.
 
 **Since:** 10
 
@@ -36,7 +36,7 @@ balanced power mode
 SCAN_MODE_LOW_LATENCY = 2
 ```
 
-Scan using highest duty cycle
+Low-latency mode, which features high performance but high power consumption.
 
 **Since:** 10
 
@@ -54,7 +54,7 @@ Scan using highest duty cycle
 SCAN_MODE_LOW_POWER = 0
 ```
 
-low power mode
+Low-power mode, which features lower power consumption but lower performance.
 
 **Since:** 10
 

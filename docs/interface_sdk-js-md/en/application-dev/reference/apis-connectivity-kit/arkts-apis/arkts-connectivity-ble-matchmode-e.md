@@ -4,7 +4,7 @@
 enum MatchMode
 ```
 
-The enum of BLE match mode.
+Enumerates the hardware match modes of BLE scan filters.
 
 **Since:** 10
 
@@ -18,7 +18,7 @@ The enum of BLE match mode.
 MATCH_MODE_AGGRESSIVE = 1
 ```
 
-aggressive mode
+Reports advertising packets only if their signal strength is relatively low or they are transmitted sparsely within a short period of time.
 
 **Since:** 10
 
@@ -36,7 +36,7 @@ aggressive mode
 MATCH_MODE_STICKY = 2
 ```
 
-sticky mode
+Reports advertising packets only if their signal strength is high or they are transmitted intensively within a short period of time.
 
 **Since:** 10
 

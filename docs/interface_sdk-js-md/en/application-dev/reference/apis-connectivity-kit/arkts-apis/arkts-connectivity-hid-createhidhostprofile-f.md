@@ -12,7 +12,7 @@ import { hid } from '@kit.ConnectivityKit';
 function createHidHostProfile(): HidHostProfile
 ```
 
-create the instance of hid profile.
+Creates a Bluetooth [HID host](../../../connectivity/bluetooth/terminology.md#hid-host) instance. Through this instance, you can use the local device as the HID host and implement functions such as obtaining the Bluetooth HID connection status.
 
 **Since:** 10
 
@@ -24,7 +24,7 @@ create the instance of hid profile.
 
 | Type | Description |
 | --- | --- |
-| [HidHostProfile](arkts-connectivity-bluetoothmanager-hidhostprofile-i.md) | Returns the instance of hid profile. |
+| [HidHostProfile](arkts-connectivity-bluetoothmanager-hidhostprofile-i.md) | HID host instance. <br>- The **HidHostProfile** class is inherited from [BaseProfile](arkts-connectivity-baseprofile-baseprofile-i.md). Therefore, you can use the APIs in its parent class. <br>- The counterpart of the HID host role is the [HID device](../../../connectivity/bluetooth/terminology.md#hid-device) role. |
 
 **Error codes:**
 

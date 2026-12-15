@@ -14,7 +14,7 @@ function getPairState(deviceId: string): BondState
 
 获取对端蓝牙设备的配对状态信息。
 
-从API version 21开始，此接口支持使用对端设备的实际MAC地址获取配对状态信息。
+<br>- 从API version 21开始，此接口支持使用对端设备的实际MAC地址获取配对状态信息。
 
 **起始版本：** 11
 
@@ -32,7 +32,7 @@ function getPairState(deviceId: string): BondState
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示对端设备的地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示对端设备的地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 

@@ -4,7 +4,7 @@
 export enum MajorClass
 ```
 
-The enum of major class of a bluetooth device.
+Enumerates the types of Bluetooth devices. This is a standard field in the Bluetooth protocol.
 
 **Since:** 10
 
@@ -74,7 +74,7 @@ Imaging device.
 MAJOR_MISC = 0x0000
 ```
 
-Miscellaneous device.
+Miscellaneous device, which that does not belong to any standard category.
 
 **Since:** 10
 
@@ -88,7 +88,7 @@ Miscellaneous device.
 MAJOR_NETWORKING = 0x0300
 ```
 
-Network device.
+LAN or network access point.
 
 **Since:** 10
 

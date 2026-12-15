@@ -1,6 +1,6 @@
-# @ohos.bluetooth.pan
+# @ohos.bluetooth.pan(Bluetooth PAN Module)
 
-Provides methods to accessing bluetooth PAN(Personal Area Networking Profile)-related capabilities.
+This module implements Bluetooth-based network sharing through the [Personal Area Networking (PAN)](../../../connectivity/bluetooth/terminology.md#pan). It allows the local device to function as an [NAP](../../../connectivity/bluetooth/terminology.md#nap) or [PANU](../../../connectivity/bluetooth/terminology.md#panu) device to query the PAN support status, network sharing status, and connection status. This module is applicable to scenarios where Bluetooth is used for PAN sharing.
 
 **Since:** 10
 
@@ -20,24 +20,24 @@ import { pan } from '@kit.ConnectivityKit';
 
 | Name | Description |
 | --- | --- |
-| [createPanProfile](arkts-connectivity-pan-createpanprofile-f.md#createpanprofile-1) | create the instance of pan profile. |
+| [createPanProfile](arkts-connectivity-pan-createpanprofile-f.md#createpanprofile-1) | Creates a Bluetooth [PAN](../../../connectivity/bluetooth/terminology.md#pan) instance. Through this instance, you can use the local devices as the [NAP](../../../connectivity/bluetooth/terminology.md#nap) and [PANU](../../../connectivity/bluetooth/terminology.md#panu) and implement functions such as obtaining the PAN service connection status. |
 
 ### Interfaces
 
 | Name | Description |
 | --- | --- |
-| [PanProfile](arkts-connectivity-pan-panprofile-i.md) | Manager pan host profile. |
+| [PanProfile](arkts-connectivity-pan-panprofile-i.md) | Represents a Bluetooth PAN communication instance. It provides capabilities such as querying the PAN support status and network sharing status of the local device. This class is applicable to Bluetooth PAN sharing scenarios. |
 
 <!--Del-->
 ### Interfaces(System API)
 
 | Name | Description |
 | --- | --- |
-| [PanProfile](arkts-connectivity-pan-panprofile-i-sys.md) | Manager pan host profile. |
+| [PanProfile](arkts-connectivity-pan-panprofile-i-sys.md) | Represents a Bluetooth PAN communication instance. It provides capabilities such as querying the PAN support status and network sharing status of the local device. This class is applicable to Bluetooth PAN sharing scenarios. |
 <!--DelEnd-->
 
 ### Types
 
 | Name | Description |
 | --- | --- |
-| [BaseProfile](arkts-connectivity-pan-baseprofile-t.md) | Base interface of profile. |
+| [BaseProfile](arkts-connectivity-pan-baseprofile-t.md) | **BaseProfile** class, which provides public capabilities such as obtaining the connection status and listening for connection status changes. |

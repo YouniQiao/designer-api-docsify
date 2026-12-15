@@ -12,9 +12,11 @@ import { socket } from '@kit.ConnectivityKit';
 function on(type: 'sppRead', clientSocket: number, callback: Callback<ArrayBuffer>): void
 ```
 
-客户端和服务端均可使用，订阅套接字读请求事件。调用该接口后，当收到对端发送的数据会执行订阅的回调函数。
+客户端和服务端均可使用，订阅套接字读请求事件。使用callback异步回调。调用该接口后，当收到对端发送的数据会执行订阅的回调函数。
 
-<br>若客户端使用，需在调用[socket.sppConnect](arkts-connectivity-socket-sppconnect-f.md)后，且连接成功后使用。<br>若服务端使用，需在调用[socket.sppAccept](arkts-connectivity-socket-sppaccept-f.md)后，且连接成功后使用。<br>不可以和API version 18开始支持的[socket.sppReadAsync](arkts-connectivity-socket-sppreadasync-f.md)接口混用，同一路套接字连接只能使用socket.on('sppRead')接口或者[socket.sppReadAsync](arkts-connectivity-socket-sppreadasync-f.md)接口。<br>若开发者需感知传输过程中异常断连等错误，建议使用[socket.sppReadAsync](arkts-connectivity-socket-sppreadasync-f.md)。<!--RP2--><!--RP2End-->
+<br>- 若客户端使用，需在调用[socket.sppConnect](arkts-connectivity-socket-sppconnect-f.md)后，且连接成功后使用。<br>- 若服务端使用，需在调用[socket.sppAccept](arkts-connectivity-socket-sppaccept-f.md)后，且连接成功后使用。<br>- 不可以和API version 18开始支持的[socket.sppReadAsync](arkts-connectivity-socket-sppreadasync-f.md)接口混用，同一路套接字连接只能使用socket.on('sppRead')接口或者[socket.sppReadAsync](arkts-connectivity-socket-sppreadasync-f.md)接口。<br>- 若开发者需感知传输过程中异常断连等错误，建议使用[socket.sppReadAsync](arkts-connectivity-socket-sppreadasync-f.md)。
+
+<!--RP2--><!--RP2End-->
 
 **起始版本：** 10
 
@@ -26,8 +28,8 @@ function on(type: 'sppRead', clientSocket: number, callback: Callback<ArrayBuffe
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'sppRead' | 是 | 事件回调类型，支持的事件为'sppRead'，表示订阅spp读请求事件。当收到了对端发送的数据时，触发该事件。 |
-| clientSocket | number | 是 | 客户端套接字的ID。该值是调用[socket.sppAccept](arkts-connectivity-socket-sppaccept-f.md)或[socket.sppConnect](arkts-connectivity-socket-sppconnect-f.md)接口，通过其异步callback获取到的。 |
+| type | 'sppRead' | 是 | 事件回调类型，支持的事件为'sppRead'，表示订阅spp读请求事件。<br>当收到了对端发送的数据时，触发该事件。 |
+| clientSocket | number | 是 | 客户端套接字的ID。<br>该值是调用[socket.sppAccept](arkts-connectivity-socket-sppaccept-f.md)或[socket.sppConnect](arkts-connectivity-socket-sppconnect-f.md)接口，通过其异步callback获取到的。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;ArrayBuffer&gt; | 是 | 指定订阅的回调函数，会返回读取到的数据。 |
 
 **错误码：**

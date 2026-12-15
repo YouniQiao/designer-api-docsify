@@ -4,7 +4,7 @@
 interface BatteryInfo
 ```
 
-Describe the contents of the battery information.
+Describes the battery information of a device.
 
 **Since:** 26.0.0
 
@@ -26,7 +26,7 @@ import { bas } from '@kit.ConnectivityKit';
 batteryLevel: number
 ```
 
-Battery value of the device. `-1` means no power information.
+Battery level. The value range is [–1, 100], in percentage. The value **–1** indicates that there is no battery level information.
 
 **Type:** number
 
@@ -46,7 +46,7 @@ Battery value of the device. `-1` means no power information.
 deviceId: BluetoothAddress
 ```
 
-Identify of the discovery device.
+Address of the peer device.
 
 **Type:** [BluetoothAddress](arkts-connectivity-common-bluetoothaddress-i.md)
 

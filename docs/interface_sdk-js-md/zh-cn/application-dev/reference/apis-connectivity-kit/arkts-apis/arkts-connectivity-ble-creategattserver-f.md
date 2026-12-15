@@ -14,7 +14,7 @@ function createGattServer(): GattServer
 
 创建[GattServer](arkts-connectivity-ble-gattserver-i.md)实例，表示GATT连接中的server端。
 
-通过该实例可以操作server端的行为，如添加服务[addService](arkts-connectivity-ble-gattserver-i.md#addservice)、通知特征值变化[notifyCharacteristicChanged](arkts-connectivity-ble-gattserver-i.md#notifycharacteristicchanged-1)等。
+<br>- 通过该实例可以操作server端的行为，如添加服务[addService](arkts-connectivity-ble-gattserver-i.md#addservice)、通知特征值变化[notifyCharacteristicChanged](arkts-connectivity-ble-gattserver-i.md#notifycharacteristicchanged-1)等。
 
 **起始版本：** 10
 

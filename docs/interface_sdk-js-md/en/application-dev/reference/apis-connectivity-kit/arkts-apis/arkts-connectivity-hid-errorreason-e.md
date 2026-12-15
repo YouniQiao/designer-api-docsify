@@ -4,7 +4,7 @@
 enum ErrorReason
 ```
 
-Describe the error reason.
+Enumerates error causes.
 
 **Since:** 23
 
@@ -18,7 +18,7 @@ Describe the error reason.
 RSP_INVALID_PARAM = 4
 ```
 
-Constant representing error response for set report due to invalid parameter.
+Invalid parameter. It is recommended that the host check whether the parameters in the request are beyond the scope declared by the local end or do not comply with the definition of the report descriptor.
 
 **Since:** 23
 
@@ -34,7 +34,7 @@ Constant representing error response for set report due to invalid parameter.
 RSP_INVALID_REPORT_ID = 2
 ```
 
-Constant representing error response for set report due to invalid report ID.
+Invalid report ID. It is recommended that the host confirm the supported ID list and resend the message using the correct ID.
 
 **Since:** 23
 
@@ -50,7 +50,7 @@ Constant representing error response for set report due to invalid report ID.
 RSP_NOT_READY = 1
 ```
 
-Constant representing error response for set report due to not ready.
+The device is not ready to process the request. It is recommended that the host retry the operation later.
 
 **Since:** 23
 
@@ -66,7 +66,7 @@ Constant representing error response for set report due to not ready.
 RSP_SUCCESS = 0
 ```
 
-Constant representing success response for set report.
+Success. No exception occurs.
 
 **Since:** 23
 
@@ -82,7 +82,7 @@ Constant representing success response for set report.
 RSP_UNKNOWN = 14
 ```
 
-Constant representing error response for Set Report with unknown reason.
+Unknown error. It is recommended that the host record the error context and try again.
 
 **Since:** 23
 
@@ -98,7 +98,7 @@ Constant representing error response for Set Report with unknown reason.
 RSP_UNSUPPORTED_REQ = 3
 ```
 
-Constant representing error response for set report due to unsupported request.
+The current request is not supported. It is recommended that the host check whether the current request type or report type is supported by the local end in the current protocol mode.
 
 **Since:** 23
 

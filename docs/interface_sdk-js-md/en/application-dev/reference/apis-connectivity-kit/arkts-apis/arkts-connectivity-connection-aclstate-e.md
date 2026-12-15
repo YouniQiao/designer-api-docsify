@@ -4,7 +4,7 @@
 export enum AclState
 ```
 
-The enum of acl state.
+Enumerates the ACL connection states.
 
 **Since:** 26.0.0
 
@@ -18,7 +18,7 @@ The enum of acl state.
 STATE_CONNECTED = 0
 ```
 
-acl is connected
+The ACL link is connected.
 
 **Since:** 26.0.0
 
@@ -34,7 +34,7 @@ acl is connected
 STATE_DISCONNECTED = 1
 ```
 
-acl is disconnected
+The ACL link is disconnected.
 
 **Since:** 26.0.0
 

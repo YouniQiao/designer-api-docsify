@@ -4,7 +4,7 @@
 enum ControlObject
 ```
 
-Describes the control object.
+Enumerates control objects.
 
 **Since:** 15
 
@@ -20,7 +20,7 @@ Describes the control object.
 LEFT_EAR = 0
 ```
 
-Control object of left ear.
+Left earbud.
 
 **Since:** 15
 
@@ -38,7 +38,7 @@ Control object of left ear.
 LEFT_RIGHT_EAR = 2
 ```
 
-Control object of left and right ear.
+Left and right earbuds.
 
 **Since:** 15
 
@@ -56,7 +56,7 @@ Control object of left and right ear.
 RIGHT_EAR = 1
 ```
 
-Control object of right ear.
+Right earbud.
 
 **Since:** 15
 

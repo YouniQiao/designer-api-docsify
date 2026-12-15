@@ -12,7 +12,7 @@ import { wearDetection } from '@kit.ConnectivityKit';
 function isWearDetectionSupported(deviceId: string, callback: AsyncCallback<boolean>): void
 ```
 
-Checks whether the device supports wear detection.
+Checks whether the device supports wearing detection. This API uses an asynchronous callback to return the result.
 
 **Since:** 11
 
@@ -28,8 +28,8 @@ Checks whether the device supports wear detection.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID.For example, "11:22:33:AA:BB:FF", |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;boolean&gt; | Yes | the Callback result. |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;boolean&gt; | Yes | Callback used to return the result. If the API is successfully called, **err** is **undefined**. If **data** is **true**, it indicates that the wearing detection capability is supported. If **data** is **false**, the wearing detection capability is not supported. If the API call fails, **err** is an error object. |
 
 **Error codes:**
 
@@ -65,7 +65,7 @@ try {
 function isWearDetectionSupported(deviceId: string): Promise<boolean>
 ```
 
-Checks whether the device supports wear detection.
+Checks whether the device supports wearing detection. This API uses a promise to return the result.
 
 **Since:** 11
 
@@ -81,13 +81,13 @@ Checks whether the device supports wear detection.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID.For example, "11:22:33:AA:BB:FF", |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;boolean&gt; | Returns the promise object. |
+| Promise&lt;boolean&gt; | Promise used to return the result. The value **true** indicates that wearing detection is supported, and the value **false** indicates the opposite. |
 
 **Error codes:**
 

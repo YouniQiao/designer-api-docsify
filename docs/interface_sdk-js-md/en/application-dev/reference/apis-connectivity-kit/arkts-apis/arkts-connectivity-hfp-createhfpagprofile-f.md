@@ -12,7 +12,7 @@ import { hfp } from '@kit.ConnectivityKit';
 function createHfpAgProfile(): HandsFreeAudioGatewayProfile
 ```
 
-create the instance of hfp profile.
+Creates an [HFP AG](../../../connectivity/bluetooth/terminology.md#hfp-ag) instance. Through this instance, you can use the local device as the HFP AG and implement functions such as obtaining the Bluetooth call audio connection status. Typical use scenarios include the Bluetooth call function of the in-vehicle infotainment (IVI) system. The local device functions as the audio gateway (AG) to manage the call audio route.
 
 **Since:** 10
 
@@ -24,7 +24,7 @@ create the instance of hfp profile.
 
 | Type | Description |
 | --- | --- |
-| HandsFreeAudioGatewayProfile | Returns the instance of profile. |
+| HandsFreeAudioGatewayProfile | HFP AG instance, which can be used to obtain the Bluetooth call audio connection status with other devices. |
 
 **Error codes:**
 

@@ -20,7 +20,7 @@ enum PinType
 PIN_TYPE_CONFIRM_PASSKEY = 2
 ```
 
-用户需要确认本地设备上显示的PASSKEY。&lt;br/
+用户需要确认本地设备上显示的PASSKEY。
 
 **起始版本：** 10
 
@@ -38,7 +38,7 @@ PIN_TYPE_CONFIRM_PASSKEY = 2
 PIN_TYPE_DISPLAY_PIN_CODE = 5
 ```
 
-bluetooth 2.0设备，用户需要输入对端设备上显示的PIN码。&lt;br/
+bluetooth 2.0设备，用户需要输入对端设备上显示的PIN码。
 
 **起始版本：** 10
 
@@ -56,7 +56,7 @@ bluetooth 2.0设备，用户需要输入对端设备上显示的PIN码。&lt;br/
 PIN_TYPE_ENTER_PASSKEY = 1
 ```
 
-用户需要输入对端设备上显示的PASSKEY。&lt;br/
+用户需要输入对端设备上显示的PASSKEY。
 
 **起始版本：** 10
 
@@ -74,7 +74,7 @@ PIN_TYPE_ENTER_PASSKEY = 1
 PIN_TYPE_ENTER_PIN_CODE = 0
 ```
 
-用户需要输入对端设备上显示的PIN码。&lt;br/
+用户需要输入对端设备上显示的PIN码。
 
 **起始版本：** 10
 
@@ -92,7 +92,7 @@ PIN_TYPE_ENTER_PIN_CODE = 0
 PIN_TYPE_NO_PASSKEY_CONSENT = 3
 ```
 
-无PASSKEY，用户需要接受或拒绝配对请求。&lt;br/
+无PASSKEY，用户需要接受或拒绝配对请求。
 
 **起始版本：** 10
 
@@ -110,7 +110,7 @@ PIN_TYPE_NO_PASSKEY_CONSENT = 3
 PIN_TYPE_NOTIFY_PASSKEY = 4
 ```
 
-本地设备显示PASSKEY，用户需要在对端设备上输入该PASSKEY。&lt;br/
+本地设备显示PASSKEY，用户需要在对端设备上输入该PASSKEY。
 
 **起始版本：** 10
 
@@ -128,7 +128,7 @@ PIN_TYPE_NOTIFY_PASSKEY = 4
 PIN_TYPE_OOB_CONSENT = 6
 ```
 
-用户需要接受或拒绝OOB配对请求。&lt;br/
+用户需要接受或拒绝OOB配对请求。
 
 **起始版本：** 10
 
@@ -146,7 +146,7 @@ PIN_TYPE_OOB_CONSENT = 6
 PIN_TYPE_PIN_16_DIGITS = 7
 ```
 
-用户需要输入对端设备上显示的16位PIN码。&lt;br/
+用户需要输入对端设备上显示的16位PIN码。
 
 **起始版本：** 10
 

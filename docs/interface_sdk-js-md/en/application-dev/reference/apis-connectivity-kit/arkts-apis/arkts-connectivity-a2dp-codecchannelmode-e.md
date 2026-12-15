@@ -4,7 +4,7 @@
 enum CodecChannelMode
 ```
 
-Describes the codec channel mode.
+Enumerates the audio channel modes of Bluetooth media audio codec. A channel mode indicates the number of independent spatial signal paths during audio playback. It affects the stereo effect and spatial positioning of the audio.
 
 **Since:** 11
 
@@ -18,7 +18,7 @@ Describes the codec channel mode.
 CODEC_CHANNEL_MODE_MONO = 1
 ```
 
-Codec channel mode MONO.
+Mono.
 
 **Since:** 11
 
@@ -32,7 +32,7 @@ Codec channel mode MONO.
 CODEC_CHANNEL_MODE_NONE = 0
 ```
 
-Codec channel mode none.
+Channel unknown.
 
 **Since:** 11
 
@@ -46,7 +46,7 @@ Codec channel mode none.
 CODEC_CHANNEL_MODE_STEREO = 2
 ```
 
-Codec channel mode STEREO.
+Stereo.
 
 **Since:** 11
 

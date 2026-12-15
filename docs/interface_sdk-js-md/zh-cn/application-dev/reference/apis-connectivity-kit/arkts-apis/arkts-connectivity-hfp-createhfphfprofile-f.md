@@ -12,7 +12,7 @@ import { hfp } from '@kit.ConnectivityKit';
 function createHfpHfProfile(): HandsFreeHfProfile
 ```
 
-创建蓝牙通话音频中的HF实例。通过该实例可使用本端作为HF设备的接口，如：获取和其他设备间的蓝牙通话音频连接状态。典型应用场景包括蓝牙耳机的免提通话功能、车载免提系统等，本端设备作为免提（HF）角色接收和处理通话音频。
+创建蓝牙通话音频中的[HF](../../../connectivity/bluetooth/terminology.md#hf)实例。通过该实例可使用本端作为HF设备的接口，如：获取和其他设备间的蓝牙通话音频连接状态。典型应用场景包括蓝牙耳机的免提通话功能、车载免提系统等，本端设备作为免提（HF）角色接收和处理通话音频。
 
 **起始版本：** 26.0.0
 

@@ -12,7 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function offAclStateChange(callback?: Callback<AclStateResult>): void
 ```
 
-Unsubscribe the event of acl state changed from a remote device.
+Unsubscribes from the Bluetooth ACL link connection state change event.
+
+**Required Permission:** ohos.permission.ACCESS_BLUETOOTH or (ohos.permission.ACCESS_BLUETOOTH and ohos.permission.GET_BLUETOOTH_PEERS_MAC)
 
 **Since:** 26.0.0
 
@@ -28,7 +30,7 @@ Unsubscribe the event of acl state changed from a remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[AclStateResult](arkts-connectivity-connection-aclstateresult-i.md)&gt; | No | Callback used to listen. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[AclStateResult](arkts-connectivity-connection-aclstateresult-i.md)&gt; | No | Callback for the Bluetooth ACL connection state change event. <br>If this parameter is passed, it must be the same as the callback in [connection.onAclStateChange](arkts-connectivity-connection-onaclstatechange-f.md#onaclstatechange-1). If this parameter is not passed, all callbacks for the Bluetooth ACL connection state change event are unsubscribed. |
 
 **Error codes:**
 

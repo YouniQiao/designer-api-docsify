@@ -4,7 +4,7 @@
 interface PbapClientProfile extends BaseProfile
 ```
 
-Manage the PBAP client profile.
+Manages the PBAP client profile.
 
 **Inheritance/Implementation:** PbapClientProfile extends [BaseProfile](arkts-connectivity-pbap-baseprofile-t.md)
 
@@ -26,7 +26,7 @@ import { pbap } from '@kit.ConnectivityKit';
 connect(deviceId: string): void
 ```
 
-Connect the PBAP client connection with the remote device.
+Connects the PBAP client to a remote device.
 
 **Since:** 26.0.1
 
@@ -44,7 +44,7 @@ Connect the PBAP client connection with the remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Error codes:**
 
@@ -78,7 +78,7 @@ try {
 disconnect(deviceId: string): void
 ```
 
-Disconnect the PBAP client connection with the remote device.
+Disconnects the PBAP client from a remote device.
 
 **Since:** 26.0.1
 
@@ -96,7 +96,7 @@ Disconnect the PBAP client connection with the remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Error codes:**
 
@@ -130,7 +130,7 @@ try {
 getSyncState(deviceId: string): SyncStateType
 ```
 
-Get the PBAP phone book sync state, only the synchronization sub-state is reported.
+Obtains the PBAP phone book synchronization state. Only the synchronization sub-state is reported.
 
 **Since:** 26.0.1
 
@@ -148,13 +148,13 @@ Get the PBAP phone book sync state, only the synchronization sub-state is report
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| [SyncStateType](arkts-connectivity-pbap-syncstatetype-e-sys.md) | Returns the phone book sync state. |
+| [SyncStateType](arkts-connectivity-pbap-syncstatetype-e-sys.md) | Phone book synchronization state. |
 
 **Error codes:**
 
@@ -188,7 +188,7 @@ try {
 offSyncStateChange(callback?: Callback<SyncStateChangeParam>): void
 ```
 
-Unsubscribe to the event reported when the phone book sync state changes.
+Unsubscribes from phone book synchronization state change events.
 
 **Since:** 26.0.1
 
@@ -206,7 +206,7 @@ Unsubscribe to the event reported when the phone book sync state changes.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[SyncStateChangeParam](arkts-connectivity-pbap-syncstatechangeparam-i-sys.md)&gt; | No | Callback used to listen for event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[SyncStateChangeParam](arkts-connectivity-pbap-syncstatechangeparam-i-sys.md)&gt; | No | Callback for the phone book synchronization state change event. <br>If this parameter is passed, it must be the same as the callback in [onSyncStateChange](#onsyncstatechange). If this parameter is not passed, all callbacks registered for this event are unsubscribed. |
 
 **Error codes:**
 
@@ -238,7 +238,7 @@ try {
 onSyncStateChange(callback: Callback<SyncStateChangeParam>): void
 ```
 
-Subscribe to the event reported when the phone book sync state changes. Only the synchronization sub-state is reported.
+Subscribes to phone book synchronization state change events. Only the synchronization sub-state is reported. This API uses an asynchronous callback to return the result.
 
 **Since:** 26.0.1
 
@@ -256,7 +256,7 @@ Subscribe to the event reported when the phone book sync state changes. Only the
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[SyncStateChangeParam](arkts-connectivity-pbap-syncstatechangeparam-i-sys.md)&gt; | Yes | Callback used to listen for event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[SyncStateChangeParam](arkts-connectivity-pbap-syncstatechangeparam-i-sys.md)&gt; | Yes | Callback used to return the phone book synchronization state change information. |
 
 **Error codes:**
 

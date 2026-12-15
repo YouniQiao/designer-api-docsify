@@ -12,7 +12,9 @@ import { access } from '@kit.ConnectivityKit';
 function addPersistentDeviceId(deviceId: string): Promise<void>
 ```
 
-Add a persistent random device address. Once the randomized address is successfully added, the application can save it for an extended period of time.
+Stores the virtual MAC address of a Bluetooth device persistently. This API uses a promise to return the result.
+
+<br>- The device address (virtual MAC address) obtained through Bluetooth APIs, such as the scan API, is different from the actual device MAC address. The Bluetooth subsystem stores the mapping between the virtual MAC address and the actual device MAC address. If the application wants to perform operations on the Bluetooth device for a long time, you are advised to use this API to store the virtual MAC address of the device persistently. The address mapping will not change. <br>- The virtual MAC address to be stored persistently must be valid. You can use [access.isValidRandomDeviceId](arkts-connectivity-access-isvalidrandomdeviceid-f.md) to check whether its validity. <br>- When using this API, ensure that the real address of the peer Bluetooth device corresponding to the virtual MAC address remains unchanged. If the real address of the peer device changes, the persistently stored address will become invalid and unusable. If the app is uninstalled and reinstalled, the persistent storage will become invalid and the app needs to be added again. <br>- You can call [access.deletePersistentDeviceId](arkts-connectivity-access-deletepersistentdeviceid-f.md) to delete the persistently stored virtual MAC address.
 
 **Since:** 16
 
@@ -28,13 +30,13 @@ Add a persistent random device address. Once the randomized address is successfu
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | the randomized address of remote device. |
+| deviceId | string | Yes | Virtual MAC address of the peer device, for example, XX:XX:XX:XX:XX:XX. <br>This address is typically obtained from Bluetooth scan results, which can be retrieved, for example, by calling [startScan](arkts-connectivity-ble-blescanner-i.md#startscan) or [connection.startBluetoothDiscovery](arkts-connectivity-connection-startbluetoothdiscovery-f.md). |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 

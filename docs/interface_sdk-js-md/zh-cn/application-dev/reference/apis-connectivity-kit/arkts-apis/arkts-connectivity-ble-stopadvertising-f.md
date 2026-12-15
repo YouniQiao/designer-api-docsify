@@ -14,7 +14,7 @@ function stopAdvertising(): void
 
 停止发送BLE广播报文。
 
-停止的BLE广播是由[ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md)触发的。不可以和API version 11的[ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md)搭配使用。当应用不再需要发送BLE广播报文时，需主动调用该方法停止发送。
+<br>- 停止的BLE广播是由[ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md)触发的。<br>- 不可以和API version 11的[ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md)搭配使用。<br>- 当应用不再需要发送BLE广播报文时，需主动调用该方法停止发送。
 
 **起始版本：** 10
 
@@ -55,9 +55,9 @@ try {
 function stopAdvertising(advertisingId: number, callback: AsyncCallback<void>): void
 ```
 
-完全停止发送BLE广播。使用Callback异步回调。
+完全停止发送BLE广播。使用callback异步回调。
 
-与API version 11开始支持的[ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md)搭配使用，会释放已经申请的广播资源。[ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md)首次启动广播时分配的广播标识也将失效。不可以和API version 10开始支持的[ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md)接口搭配使用。通过[ble.on('advertisingStateChange')](arkts-connectivity-ble-on-f.md#onadvertisingstatechange)回调获取完全停止广播结果。
+<br>- 与API version 11开始支持的[ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md)搭配使用，会释放已经申请的广播资源。<br>- [ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md)首次启动广播时分配的广播标识也将失效。<br>- 不可以和API version 10开始支持的[ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md)接口搭配使用。<br>- 通过[ble.on('advertisingStateChange')](arkts-connectivity-ble-on-f.md#onadvertisingstatechange)回调获取完全停止广播结果。
 
 **起始版本：** 11
 
@@ -164,7 +164,7 @@ function stopAdvertising(advertisingId: number): Promise<void>
 
 完全停止发送BLE广播。使用Promise异步回调。
 
-与API version 11开始支持的[ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md)搭配使用，会释放已经申请的广播资源。[ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md)首次启动广播时分配的广播标识也将失效。不可以和API version 10开始支持的[ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md)接口搭配使用。通过[ble.on('advertisingStateChange')](arkts-connectivity-ble-on-f.md#onadvertisingstatechange)回调获取完全停止广播结果。
+<br>- 与API version 11开始支持的[ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md)搭配使用，会释放已经申请的广播资源。<br>- [ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md)首次启动广播时分配的广播标识也将失效。<br>- 不可以和API version 10开始支持的[ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md)接口搭配使用。<br>- 通过[ble.on('advertisingStateChange')](arkts-connectivity-ble-on-f.md#onadvertisingstatechange)回调获取完全停止广播结果。
 
 **起始版本：** 11
 

@@ -14,7 +14,7 @@ function sppCloseClientSocket(socket: number): void
 
 客户端和服务端均可使用，关闭指定的客户端套接字，并断开客户端和服务端之间的连接。
 
-若客户端使用，需在调用[socket.sppConnect](arkts-connectivity-socket-sppconnect-f.md)后，且连接成功后使用。若服务端使用，需在调用[socket.sppAccept](arkts-connectivity-socket-sppaccept-f.md)后，且连接成功后使用。当应用不再需要已建立好的套接字连接时，需主动调用该接口断开客户端和服务端之间的连接。
+<br>- 若客户端使用，需在调用[socket.sppConnect](arkts-connectivity-socket-sppconnect-f.md)后，且连接成功后使用。<br>- 若服务端使用，需在调用[socket.sppAccept](arkts-connectivity-socket-sppaccept-f.md)后，且连接成功后使用。<br>- 当应用不再需要已建立好的套接字连接时，需主动调用该接口断开客户端和服务端之间的连接。
 
 **起始版本：** 10
 

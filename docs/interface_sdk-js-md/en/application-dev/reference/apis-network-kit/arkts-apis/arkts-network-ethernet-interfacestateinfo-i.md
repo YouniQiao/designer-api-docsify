@@ -1,4 +1,4 @@
-# InterfaceStateInfo (System API)
+# InterfaceStateInfo
 
 ```TypeScript
 export interface InterfaceStateInfo
@@ -6,13 +6,11 @@ export interface InterfaceStateInfo
 
 Listens for status changes of an Ethernet NIC.
 
-**Since:** 11
+**Since:** 26.1.0
 
 <!--Device-ethernet-export interface InterfaceStateInfo--><!--Device-ethernet-export interface InterfaceStateInfo-End-->
 
 **System capability:** SystemCapability.Communication.NetManager.Ethernet
-
-**System API:** This is a system API.
 
 ## Modules to Import
 
@@ -26,17 +24,15 @@ import { ethernet } from '@kit.NetworkKit';
 active: boolean
 ```
 
-Whether the Ethernet NIC is activated. The value **true** indicates that the Ethernet NIC is activated, and the value **false** indicates the opposite.
+Indicates whether the Ethernet card is activated. true: activated; false: deactivated. This field indicates only the link status. It does not indicate that an IP address has been configured for the network adapter.
 
 **Type:** boolean
 
-**Since:** 11
+**Since:** 26.1.0
 
 <!--Device-InterfaceStateInfo-active: boolean--><!--Device-InterfaceStateInfo-active: boolean-End-->
 
 **System capability:** SystemCapability.Communication.NetManager.Ethernet
-
-**System API:** This is a system API.
 
 ## iface
 
@@ -48,10 +44,8 @@ Name of the Ethernet NIC.
 
 **Type:** string
 
-**Since:** 11
+**Since:** 26.1.0
 
 <!--Device-InterfaceStateInfo-iface: string--><!--Device-InterfaceStateInfo-iface: string-End-->
 
 **System capability:** SystemCapability.Communication.NetManager.Ethernet
-
-**System API:** This is a system API.

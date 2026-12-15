@@ -4,7 +4,7 @@
 export interface BluetoothAddress
 ```
 
-Describe the type of Bluetooth address.
+Defines the address information of a Bluetooth device, including the address and address type.
 
 **Since:** 21
 
@@ -24,7 +24,7 @@ import { common } from '@kit.ConnectivityKit';
 address: string
 ```
 
-The string of the Bluetooth address.
+Address of the Bluetooth device, for example, XX:XX:XX:XX:XX:XX.
 
 **Type:** string
 
@@ -40,7 +40,7 @@ The string of the Bluetooth address.
 addressType: BluetoothAddressType
 ```
 
-The type of the Bluetooth address.
+Address type, which can be the actual or virtual MAC address of the Bluetooth device.
 
 **Type:** [BluetoothAddressType](arkts-connectivity-common-bluetoothaddresstype-e.md)
 
@@ -56,7 +56,7 @@ The type of the Bluetooth address.
 rawAddressType?: BluetoothRawAddressType
 ```
 
-Address type defined by the Bluetooth Core Specification. It is used only when the [addressType](#addresstype) is [REAL](arkts-connectivity-common-bluetoothaddresstype-e.md#real).
+Bluetooth device address type defined by the Bluetooth protocol, which can be **Public** or **Random**. For details about the default value, see the related API description. If no value is passed, the default address type of the system is used.
 
 **Type:** [BluetoothRawAddressType](arkts-connectivity-common-bluetoothrawaddresstype-e.md)
 

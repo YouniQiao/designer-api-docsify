@@ -4,7 +4,7 @@
 enum GattDisconnectReason
 ```
 
-The enum of gatt disconnection reasons.
+Enumerates the reasons of GATT disconnection.
 
 **Since:** 20
 
@@ -18,7 +18,7 @@ The enum of gatt disconnection reasons.
 CONN_TERMINATE_LOCAL_HOST = 3
 ```
 
-The connection is disconnected due to the local host.
+The local device proactively closes the connection.
 
 **Since:** 20
 
@@ -36,7 +36,7 @@ The connection is disconnected due to the local host.
 CONN_TERMINATE_PEER_USER = 2
 ```
 
-The connection is disconnected due to the peer.
+The peer device proactively closes the connection.
 
 **Since:** 20
 
@@ -54,7 +54,7 @@ The connection is disconnected due to the peer.
 CONN_TIMEOUT = 1
 ```
 
-Disconnection due to timeout.
+The connection times out.
 
 **Since:** 20
 
@@ -72,7 +72,7 @@ Disconnection due to timeout.
 CONN_UNKNOWN = 4
 ```
 
-Disconnection due to unknown reason.
+Unknown reason.
 
 **Since:** 20
 

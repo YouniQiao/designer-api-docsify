@@ -4,7 +4,7 @@
 enum GattWriteType
 ```
 
-The enum of gatt characteristic write type
+Enumerates GATT characteristic write modes.
 
 **Since:** 10
 
@@ -18,7 +18,7 @@ The enum of gatt characteristic write type
 WRITE = 1
 ```
 
-Write characteristic with response.
+The peer Bluetooth device needs to send a confirmation after the write operation is complete.
 
 **Since:** 10
 
@@ -36,7 +36,7 @@ Write characteristic with response.
 WRITE_NO_RESPONSE = 2
 ```
 
-Write characteristic without response.
+The peer Bluetooth device does not need to send a confirmation after the write operation is complete.
 
 **Since:** 10
 

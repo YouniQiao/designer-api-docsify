@@ -12,7 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function getRemoteDeviceTransport(deviceId: string): BluetoothTransport
 ```
 
-Get the transport of the bluetooth device.
+Obtains the transport type of the peer Bluetooth device.
+
+<br>- Starting from API version 21, this API can be used to obtain the transport type of the device by using the actual MAC address of the peer device.
 
 **Since:** 20
 
@@ -26,13 +28,13 @@ Get the transport of the bluetooth device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the peer device, for example, "XX:XX:XX:XX:XX:XX". |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| [BluetoothTransport](arkts-connectivity-connection-bluetoothtransport-e.md) | The transport of bluetooth device. |
+| [BluetoothTransport](arkts-connectivity-connection-bluetoothtransport-e.md) | Transport type of the peer device. |
 
 **Error codes:**
 

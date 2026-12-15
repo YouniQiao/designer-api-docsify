@@ -46,7 +46,7 @@ controlObject: ControlObject
 deviceId: string
 ```
 
-表示要控制的设备地址，例如："XX:XX:XX:XX:XX:XX"。
+表示要控制的设备地址，例如："11:22:33:44:55:66"。
 
 **类型：** string
 

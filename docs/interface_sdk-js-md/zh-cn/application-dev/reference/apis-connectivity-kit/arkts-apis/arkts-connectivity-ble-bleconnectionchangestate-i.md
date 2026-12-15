@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 deviceId: string
 ```
 
-对端蓝牙设备地址。例如："XX:XX:XX:XX:XX:XX"。
+对端蓝牙设备地址。例如："11:22:33:44:55:66"。
 
 **类型：** string
 

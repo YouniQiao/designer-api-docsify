@@ -4,7 +4,7 @@
 enum PlayingState
 ```
 
-The enum of a2dp playing state.
+Enumerates the Bluetooth media audio playback states.
 
 **Since:** 10
 
@@ -18,7 +18,7 @@ The enum of a2dp playing state.
 STATE_NOT_PLAYING = 0
 ```
 
-Not playing.
+Media audio is not played.
 
 **Since:** 10
 
@@ -32,7 +32,7 @@ Not playing.
 STATE_PLAYING = 1
 ```
 
-Playing.
+Media audio is being played.
 
 **Since:** 10
 

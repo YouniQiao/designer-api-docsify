@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function onScanModeChange(callback: Callback<ScanMode>): void
 ```
 
-Subscribe to an event indicating that the scanning mode of the local device has changed.
+Subscribes to the Bluetooth scan mode change event. This API uses an asynchronous callback to return the result. After [setBluetoothScanMode](arkts-connectivity-connection-setbluetoothscanmode-f.md) is called to change the current Bluetooth scan mode, if this event is subscribed, the callback function carrying the latest scan mode is invoked.
 
 **Since:** 23
 
@@ -28,7 +28,7 @@ Subscribe to an event indicating that the scanning mode of the local device has 
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[ScanMode](arkts-connectivity-connection-scanmode-e.md)&gt; | Yes | Callback used to listen. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[ScanMode](arkts-connectivity-connection-scanmode-e.md)&gt; | Yes | Callback invoked to return the latest Bluetooth scan mode after the change. |
 
 **Error codes:**
 

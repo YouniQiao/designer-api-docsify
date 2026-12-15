@@ -12,7 +12,7 @@ import { ble } from '@kit.ConnectivityKit';
 function createBleScanner(): BleScanner
 ```
 
-Create a ble scanner instance. Each ble scanner instance can be independently started or stopped.
+Creates a [BleScanner](arkts-connectivity-ble-blescanner-i.md) instance, which can be used to initiate or stop the BLE scan.
 
 **Since:** 15
 
@@ -28,7 +28,7 @@ Create a ble scanner instance. Each ble scanner instance can be independently st
 
 | Type | Description |
 | --- | --- |
-| [BleScanner](arkts-connectivity-ble-blescanner-i.md) | Returns the promise object. |
+| [BleScanner](arkts-connectivity-ble-blescanner-i.md) | **BleScanner** instance. |
 
 **Examples**
 

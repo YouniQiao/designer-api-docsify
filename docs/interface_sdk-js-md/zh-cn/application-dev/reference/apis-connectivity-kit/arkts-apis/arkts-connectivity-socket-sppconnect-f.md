@@ -12,9 +12,9 @@ import { socket } from '@kit.ConnectivityKit';
 function sppConnect(deviceId: string, options: SppOptions, callback: AsyncCallback<number>): void
 ```
 
-客户端使用，创建一个客户端套接字，并向服务端的特定服务发起连接请求。
+客户端使用，创建一个客户端套接字，并向服务端的特定服务发起连接请求。使用callback异步回调。
 
-通过[SppOptions](arkts-connectivity-socket-sppoptions-i.md)参数的type表示需要连接的服务类型。需确保服务端设备已具备需要连接的服务。服务端可通过[socket.sppListen](arkts-connectivity-socket-spplisten-f.md)注册并监听连接请求。连接建立成功后，即可通过[socket.sppWrite](arkts-connectivity-socket-sppwrite-f.md)或[socket.sppWriteAsync](arkts-connectivity-socket-sppwriteasync-f.md)接口，同服务端进行数据传输。当客户端不再需要已建立的连接时，可通过[socket.sppCloseClientSocket](arkts-connectivity-socket-sppcloseclientsocket-f.md)主动断开连接。
+<br>- 通过[SppOptions](arkts-connectivity-socket-sppoptions-i.md)参数的type表示需要连接的服务类型。<br>- 需确保服务端设备已具备需要连接的服务。服务端可通过[socket.sppListen](arkts-connectivity-socket-spplisten-f.md)注册并监听连接请求。<br>- 连接建立成功后，即可通过[socket.sppWrite](arkts-connectivity-socket-sppwrite-f.md)或[socket.sppWriteAsync](arkts-connectivity-socket-sppwriteasync-f.md)接口，同服务端进行数据传输。<br>- 当客户端不再需要已建立的连接时，可通过[socket.sppCloseClientSocket](arkts-connectivity-socket-sppcloseclientsocket-f.md)主动断开连接。
 
 **起始版本：** 10
 
@@ -28,7 +28,7 @@ function sppConnect(deviceId: string, options: SppOptions, callback: AsyncCallba
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 对端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 对端设备地址，例如："11:22:33:44:55:66"。 |
 | options | [SppOptions](arkts-connectivity-socket-sppoptions-i.md) | 是 | 客户端套接字连接配置参数。 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;number&gt; | 是 | 回调函数。当客户端发起连接成功，err为undefined，data为当前客户端套接字的ID，有效值为非负值；否则为错误对象。 |
 

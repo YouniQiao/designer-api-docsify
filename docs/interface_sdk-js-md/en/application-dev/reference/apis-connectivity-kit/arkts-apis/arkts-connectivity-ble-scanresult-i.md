@@ -4,7 +4,7 @@
 interface ScanResult
 ```
 
-Describes the contents of the scan results.
+Defines the scan result to be reported upon scanning advertising packets that meet the filter criteria.
 
 **Since:** 10
 
@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 address?: BluetoothAddress
 ```
 
-The address object of a BLE peripheral device, including the address type.
+Bluetooth device address information, including the address and address type. If this parameter is not set, the value is **undefined**.
 
 **Type:** [BluetoothAddress](arkts-connectivity-ble-bluetoothaddress-t.md)
 
@@ -42,7 +42,7 @@ The address object of a BLE peripheral device, including the address type.
 advertiseFlags?: number
 ```
 
-This field is used to identify the discovery mode and supported capabilities of the peer device.
+Broadcast flag of the discovered device, which is parsed from the data field of the raw data. The broadcast data type in the Bluetooth protocol is 0x01. If the broadcast packet carries the flag, this field has a value. Otherwise, the content is undefined.
 
 **Type:** number
 
@@ -62,7 +62,9 @@ This field is used to identify the discovery mode and supported capabilities of 
 advertisingDataMap?: Map<number, Uint8Array>
 ```
 
-Map of advertising data fields.
+Broadcast data set of the discovered device, which is parsed from the data field of the raw data.
+
+<br>- The key of the map indicates the broadcast data type, and the value indicates the content of the corresponding data type. For example, in the advertisingDataMap field, the value corresponding to the key 0x0A indicates the txPowerLevel value. <br>- If the broadcast packet carries any broadcast data content, this field has a value. Otherwise, the content is undefined.
 
 **Type:** Map&lt;number, Uint8Array&gt;
 
@@ -82,7 +84,7 @@ Map of advertising data fields.
 connectable: boolean
 ```
 
-Connectable of the remote device
+Whether the discovered device is connectable. The value **true** indicates that the discovered device is connectable, and the value **false** indicates the opposite.
 
 **Type:** boolean
 
@@ -102,7 +104,7 @@ Connectable of the remote device
 data: ArrayBuffer
 ```
 
-The raw data of broadcast packet
+Raw unresolved broadcast packets sent by the discovered device.
 
 **Type:** ArrayBuffer
 
@@ -122,7 +124,11 @@ The raw data of broadcast packet
 deviceId: string
 ```
 
-Address of the scanned device
+Bluetooth device address. Example: XX:XX:XX:XX:XX:XX
+
+For information security purposes, if the [actual MAC address](arkts-connectivity-common-bluetoothaddresstype-e.md) is not configured in [ScanFilter](arkts-connectivity-ble-scanfilter-i.md) when the application starts scanning, the device address obtained here is the [virtual MAC address](arkts-connectivity-common-bluetoothaddresstype-e.md).
+
+<br>- The virtual address remains unchanged after a device is paired successfully. <br>- If Bluetooth is disabled and then enabled again, the virtual address will change immediately. <br>- If the pairing is canceled, the Bluetooth subsystem will determine when to change the address based on the actual usage of the address. If the address is being used by another application, the address will not change immediately. <br>- To persistently save the addresses, call [access.addPersistentDeviceId](arkts-connectivity-access-addpersistentdeviceid-f.md).
 
 **Type:** string
 
@@ -142,7 +148,7 @@ Address of the scanned device
 deviceName: string
 ```
 
-The local name of the BLE device
+Name of the discovered device, which is parsed from the data field of the raw data. The broadcast data type in the Bluetooth protocol is 0x09.
 
 **Type:** string
 
@@ -162,7 +168,9 @@ The local name of the BLE device
 manufacturerDataMap?: Map<number, Uint8Array>
 ```
 
-Map of manufacturer data.
+Collection of the discovered device manufacturer data, which is parsed from the data field of the raw data. The broadcast data type in the Bluetooth protocol is 0xFF. If the broadcast packet carries the device manufacturer data, this field has a value. Otherwise, the content is undefined.
+
+<br>- The key of the map indicates the manufacturer ID, and the value indicates the specific content of the corresponding manufacturer data.
 
 **Type:** Map&lt;number, Uint8Array&gt;
 
@@ -182,7 +190,7 @@ Map of manufacturer data.
 rssi: number
 ```
 
-RSSI of the remote device
+Signal strength, in dBm.
 
 **Type:** number
 
@@ -202,7 +210,9 @@ RSSI of the remote device
 serviceDataMap?: Map<string, Uint8Array>
 ```
 
-Map of service data.
+Collection of the discovered device service data, which is parsed from the data field of the raw data. The broadcast data type in the Bluetooth protocol is 0x16. If the broadcast packet carries the device service data, this field has a value. Otherwise, the content is undefined.
+
+<br>- The key of the map indicates the service UUID, and the value indicates the specific content of the corresponding UUID service.
 
 **Type:** Map&lt;string, Uint8Array&gt;
 
@@ -222,7 +232,7 @@ Map of service data.
 serviceUuids?: string[]
 ```
 
-The list of service uuid.
+Collection of the discovered device service UUIDs, which is parsed from the data field of the raw data. The broadcast data type of a 16-bit UUID is 0x03, that of a 32-bit UUID is 0x05, and that of a 128-bit UUID is 0x07. If the broadcast packet carries the device service UUID, this field has a value. Otherwise, the content is undefined.
 
 **Type:** string[]
 
@@ -242,7 +252,7 @@ The list of service uuid.
 txPowerLevel?: number
 ```
 
-The tx power level of the packet in dBm.
+Broadcast transmit power of the discovered device, in dBm, which is parsed from the data field of the raw data. The broadcast data type in the Bluetooth protocol is 0x0A. If the broadcast packet carries the broadcast transmit power of the device, this field has a value. Otherwise, the content is undefined.
 
 **Type:** number
 

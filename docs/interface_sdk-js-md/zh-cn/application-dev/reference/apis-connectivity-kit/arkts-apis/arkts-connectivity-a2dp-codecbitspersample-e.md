@@ -18,7 +18,7 @@ enum CodecBitsPerSample
 CODEC_BITS_PER_SAMPLE_16 = 1
 ```
 
-Codec 16 bits per sample.
+16bit
 
 **起始版本：** 11
 
@@ -32,7 +32,7 @@ Codec 16 bits per sample.
 CODEC_BITS_PER_SAMPLE_24 = 2
 ```
 
-Codec 24 bits per sample.
+24bit
 
 **起始版本：** 11
 
@@ -46,7 +46,7 @@ Codec 24 bits per sample.
 CODEC_BITS_PER_SAMPLE_32 = 3
 ```
 
-Codec 32 bits per sample.
+32bit
 
 **起始版本：** 11
 

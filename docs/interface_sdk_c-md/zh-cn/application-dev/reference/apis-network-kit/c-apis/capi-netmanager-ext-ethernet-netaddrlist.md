@@ -14,7 +14,7 @@ typedef struct Ethernet_NetAddrList {...} Ethernet_NetAddrList
 
 **起始版本：** 26.0.0
 
-**相关模块：** [NetEthernet](capi-network-kit-netethernet.md)
+**相关模块：** [netmanager_ext](capi-network-kit-netmanager-ext.md)
 
 **所在头文件：** [net_ethernet_type.h](capi-net-ethernet-type-h.md)
 
@@ -24,7 +24,7 @@ typedef struct Ethernet_NetAddrList {...} Ethernet_NetAddrList
 
 | 名称 | 描述 |
 | -- | -- |
-| [Ethernet_NetAddrInfo](capi-netethernet-ethernet-netaddrinfo.md) netAddrList[ETHERNET_MAX_NET_SIZE] | 以太网网络地址列表。<br>**起始版本：** 26.0.0<br><!--Device-Ethernet_NetAddrInfo netAddrList[ETHERNET_MAX_NET_SIZE]--><!--Device-Ethernet_NetAddrInfo netAddrList[ETHERNET_MAX_NET_SIZE]-End--> |
+| [Ethernet_NetAddrInfo](capi-netmanager-ext-ethernet-netaddrinfo.md) netAddrList[ETHERNET_MAX_NET_SIZE] | 以太网网络地址列表。<br>**起始版本：** 26.0.0<br><!--Device-Ethernet_NetAddrInfo netAddrList[ETHERNET_MAX_NET_SIZE]--><!--Device-Ethernet_NetAddrInfo netAddrList[ETHERNET_MAX_NET_SIZE]-End--> |
 | int32_t netAddrListSize | netAddrList的实际大小。<br>**起始版本：** 26.0.0<br><!--Device-int32_t netAddrListSize--><!--Device-int32_t netAddrListSize-End--> |
 
 

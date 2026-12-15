@@ -26,7 +26,7 @@ import { pbap } from '@kit.ConnectivityKit';
 connect(deviceId: string): void
 ```
 
-将PBAP客户端连接与远程设备连接。
+连接PBAP客户端与远端设备。
 
 **起始版本：** 26.0.1
 
@@ -44,7 +44,7 @@ connect(deviceId: string): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 设备ID。例如，“11:22:33:AA:BB:FF”。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **错误码：**
 
@@ -78,7 +78,7 @@ try {
 disconnect(deviceId: string): void
 ```
 
-断开PBAP客户端与远程设备的连接。
+断开PBAP客户端与远端设备的连接。
 
 **起始版本：** 26.0.1
 
@@ -96,7 +96,7 @@ disconnect(deviceId: string): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 设备ID。例如，“11:22:33:AA:BB:FF”。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **错误码：**
 
@@ -130,7 +130,7 @@ try {
 getSyncState(deviceId: string): SyncStateType
 ```
 
-获取PBAP电话本同步状态，只上报同步子状态。
+获取PBAP电话簿同步状态，只上报同步子状态。
 
 **起始版本：** 26.0.1
 
@@ -148,7 +148,7 @@ getSyncState(deviceId: string): SyncStateType
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 设备ID。例如，“11:22:33:AA:BB:FF”。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 
@@ -188,7 +188,7 @@ try {
 offSyncStateChange(callback?: Callback<SyncStateChangeParam>): void
 ```
 
-取消订阅电话本同步状态变化事件。
+取消订阅电话簿同步状态变化事件。
 
 **起始版本：** 26.0.1
 
@@ -206,7 +206,7 @@ offSyncStateChange(callback?: Callback<SyncStateChangeParam>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[SyncStateChangeParam](arkts-connectivity-pbap-syncstatechangeparam-i-sys.md)&gt; | 否 | 用于监听事件的回调。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[SyncStateChangeParam](arkts-connectivity-pbap-syncstatechangeparam-i-sys.md)&gt; | 否 | 指定取消订阅的回调函数通知。<br>若传参，则需与[onSyncStateChange](#onsyncstatechange)中的回调函数一致；若无传参，则取消订阅该事件的所有回调函数通知。 |
 
 **错误码：**
 
@@ -238,7 +238,7 @@ try {
 onSyncStateChange(callback: Callback<SyncStateChangeParam>): void
 ```
 
-订阅电话本同步状态变化事件。只上报同步子状态。
+订阅电话簿同步状态变化事件。使用callback异步回调。只上报同步子状态。
 
 **起始版本：** 26.0.1
 
@@ -256,7 +256,7 @@ onSyncStateChange(callback: Callback<SyncStateChangeParam>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[SyncStateChangeParam](arkts-connectivity-pbap-syncstatechangeparam-i-sys.md)&gt; | 是 | 用于监听事件的回调。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[SyncStateChangeParam](arkts-connectivity-pbap-syncstatechangeparam-i-sys.md)&gt; | 是 | 回调函数，返回电话簿同步状态变化信息。 |
 
 **错误码：**
 

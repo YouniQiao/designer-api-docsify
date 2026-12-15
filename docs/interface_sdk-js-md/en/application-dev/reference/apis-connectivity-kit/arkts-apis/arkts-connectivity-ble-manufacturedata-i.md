@@ -4,7 +4,7 @@
 interface ManufactureData
 ```
 
-Describes the manufacturer data.
+Defines the manufacturer data in the BLE advertising packet data.
 
 **Since:** 10
 
@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 manufactureId: number
 ```
 
-Indicates the manufacturer ID assigned by Bluetooth SIG
+Manufacturer ID allocated by the Bluetooth Special Interest Group (SIG).
 
 **Type:** number
 
@@ -44,7 +44,7 @@ Indicates the manufacturer ID assigned by Bluetooth SIG
 manufactureValue: ArrayBuffer
 ```
 
-Indicates the manufacturer data to add
+Manufacturer data.
 
 **Type:** ArrayBuffer
 

@@ -12,7 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function getLastConnectionTime(deviceId: string): Promise<number>
 ```
 
-Get latest connection time of device.
+Obtains the time of the last connection to the peer Bluetooth device. This API uses a promise to return the result asynchronously.
+
+<br>- Starting from API version 21, this API can be used to obtain the last connection time by using the actual MAC address of the peer device.
 
 **Since:** 15
 
@@ -26,13 +28,13 @@ Get latest connection time of device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | MAC address of the peer device, for example, "XX:XX:XX:XX:XX:XX". |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;number&gt; | Returns latest connection time. |
+| Promise&lt;number&gt; | Promise object that returns the time of the last connection to the peer Bluetooth device, in the format of a UNIX timestamp in seconds. |
 
 **Error codes:**
 

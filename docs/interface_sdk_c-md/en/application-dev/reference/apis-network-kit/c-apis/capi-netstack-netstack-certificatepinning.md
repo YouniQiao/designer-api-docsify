@@ -24,8 +24,9 @@ Defines certificate pinning information.
 
 | Name | Description |
 | -- | -- |
-| [NetStack_CertificatePinningKind](capi-net-ssl-c-type-h.md#netstack_certificatepinningkind) kind | Certificate lock type<br><!--Device-NetStack_CertificatePinningKind kind--><!--Device-NetStack_CertificatePinningKind kind-End--> |
-| [NetStack_HashAlgorithm](capi-net-ssl-c-type-h.md#netstack_hashalgorithm) hashAlgorithm | Hash algorithm<br><!--Device-NetStack_HashAlgorithm hashAlgorithm--><!--Device-NetStack_HashAlgorithm hashAlgorithm-End--> |
-| \*publicKeyHash | <!--Device-*publicKeyHash--><!--Device-*publicKeyHash-End--> |
+| [NetStack_CertificatePinningKind](capi-net-ssl-c-type-h.md#netstack_certificatepinningkind) kind | Certificate lock type.<br><!--Device-NetStack_CertificatePinningKind kind--><!--Device-NetStack_CertificatePinningKind kind-End--> |
+| [NetStack_HashAlgorithm](capi-net-ssl-c-type-h.md#netstack_hashalgorithm) hashAlgorithm | Hash algorithm.<br><!--Device-NetStack_HashAlgorithm hashAlgorithm--><!--Device-NetStack_HashAlgorithm hashAlgorithm-End--> |
+| #pragma clang diagnostic push<br>#pragma clang diagnostic ignored "-Wc11-extensions"<br>#pragma GCC diagnostic push<br>#pragma GCC diagnostic ignored "-Wpedantic"<br>    /\*\* Hash value \*/<br>    union {<br>        char \*publicKeyHash;<br>    } | <!--Device-#pragma clang diagnostic push #pragma clang diagnostic ignored "-Wc11-extensions" #pragma GCC diagnostic push #pragma GCC diagnostic ignored "-Wpedantic" /** Hash value */ union { char *publicKeyHash; }--><!--Device-#pragma clang diagnostic push #pragma clang diagnostic ignored "-Wc11-extensions" #pragma GCC diagnostic push #pragma GCC diagnostic ignored "-Wpedantic" /** Hash value */ union { char *publicKeyHash; }-End--> |
+| #pragma clang diagnostic pop<br>#pragma GCC diagnostic pop | <!--Device-#pragma clang diagnostic pop #pragma GCC diagnostic pop--><!--Device-#pragma clang diagnostic pop #pragma GCC diagnostic pop-End--> |
 
 

@@ -12,7 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function getRemoteDeviceClass(deviceId: string): DeviceClass
 ```
 
-Obtains the class of a peer Bluetooth device.
+Obtains the class of the peer Bluetooth device.
+
+<br>- Starting from API version 18, this API no longer verifies the ohos.permission.ACCESS_BLUETOOTH permission. <br>- Starting from API version 21, this API can be used to obtain the device class information by using the actual MAC address of the peer device.
 
 **Since:** 10
 
@@ -30,13 +32,13 @@ Obtains the class of a peer Bluetooth device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the peer device, for example, "XX:XX:XX:XX:XX:XX". |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| [DeviceClass](arkts-connectivity-connection-deviceclass-i.md) | The class of the remote device. |
+| [DeviceClass](arkts-connectivity-connection-deviceclass-i.md) | Class of the peer device. |
 
 **Error codes:**
 

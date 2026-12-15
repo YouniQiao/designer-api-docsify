@@ -4,7 +4,7 @@
 interface PbapServerProfile extends BaseProfile
 ```
 
-Manager PBAP server profile.
+Provides APIs for accessing the phone book of a device. Before using any API of **PbapServerProfile**, you need to create an instance of this class by using **createPbapServerProfile()**.
 
 **Inheritance/Implementation:** PbapServerProfile extends [BaseProfile](arkts-connectivity-pbap-baseprofile-t.md)
 
@@ -26,7 +26,7 @@ import { pbap } from '@kit.ConnectivityKit';
 disconnect(deviceId: string): void
 ```
 
-Disconnect the PBAP connection with the remote device.
+Disconnects the PBAP service for a device.
 
 **Since:** 11
 
@@ -42,7 +42,7 @@ Disconnect the PBAP connection with the remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Error codes:**
 
@@ -78,7 +78,7 @@ try {
 getPhoneBookAccessAuthorization(deviceId: string, callback: AsyncCallback<AccessAuthorization>): void
 ```
 
-Get the phone book access authorization.
+Obtains the phone book access authorization of a device. This API uses an asynchronous callback to return the result.
 
 **Since:** 11
 
@@ -94,8 +94,8 @@ Get the phone book access authorization.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[AccessAuthorization](arkts-connectivity-pbap-accessauthorization-t-sys.md)&gt; | Yes | the callback result. |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[AccessAuthorization](arkts-connectivity-pbap-accessauthorization-t-sys.md)&gt; | Yes | Callback used to return the result. <br> If the operation is successful, **err** is **undefined**. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -133,7 +133,7 @@ try {
 getPhoneBookAccessAuthorization(deviceId: string): Promise<AccessAuthorization>
 ```
 
-Get the phone book access authorization.
+Obtains the phone book access authorization of a device. This API uses a promise to return the result.
 
 **Since:** 11
 
@@ -149,13 +149,13 @@ Get the phone book access authorization.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;[AccessAuthorization](arkts-connectivity-pbap-accessauthorization-t-sys.md)&gt; | Returns the promise object. |
+| Promise&lt;[AccessAuthorization](arkts-connectivity-pbap-accessauthorization-t-sys.md)&gt; | Promise used to return the access authorization of the phonebook. |
 
 **Error codes:**
 
@@ -193,7 +193,7 @@ try {
 getShareType(deviceId: string, callback: AsyncCallback<ShareType>): void
 ```
 
-Get the PBAP sharing type.
+Obtains the phone book share type of a device. This API uses an asynchronous callback to return the result.
 
 **Since:** 11
 
@@ -209,8 +209,8 @@ Get the PBAP sharing type.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[ShareType](arkts-connectivity-pbap-sharetype-e-sys.md)&gt; | Yes | the callback result. |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[ShareType](arkts-connectivity-pbap-sharetype-e-sys.md)&gt; | Yes | Callback used to return the result. <br> If the operation is successful, **err** is **undefined**. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -248,7 +248,7 @@ try {
 getShareType(deviceId: string): Promise<ShareType>
 ```
 
-Get the PBAP sharing type.
+Obtains the phone book share type of a device. This API uses a promise to return the result.
 
 **Since:** 11
 
@@ -264,13 +264,13 @@ Get the PBAP sharing type.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;[ShareType](arkts-connectivity-pbap-sharetype-e-sys.md)&gt; | Returns the promise object. |
+| Promise&lt;[ShareType](arkts-connectivity-pbap-sharetype-e-sys.md)&gt; | Promise used to return the share type of the phonebook. |
 
 **Error codes:**
 
@@ -312,7 +312,7 @@ setPhoneBookAccessAuthorization(
     ): void
 ```
 
-Set the phone book access authorization.
+Sets the phone book access authorization for a device. This API uses an asynchronous callback to return the result.
 
 **Since:** 11
 
@@ -328,9 +328,9 @@ Set the phone book access authorization.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| authorization | [AccessAuthorization](arkts-connectivity-pbap-accessauthorization-t-sys.md) | Yes | Indicates the permission. |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | the callback result. |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
+| authorization | [AccessAuthorization](arkts-connectivity-pbap-accessauthorization-t-sys.md) | Yes | Phone book access authorization to set. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. <br> If the operation is successful, **err** is **undefined**. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -368,7 +368,7 @@ try {
 setPhoneBookAccessAuthorization(deviceId: string, authorization: AccessAuthorization): Promise<void>
 ```
 
-Set the phone book access authorization.
+Sets the phone book access authorization for a device. This API uses a promise to return the result.
 
 **Since:** 11
 
@@ -384,14 +384,14 @@ Set the phone book access authorization.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| authorization | [AccessAuthorization](arkts-connectivity-pbap-accessauthorization-t-sys.md) | Yes | Indicates the permission. |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
+| authorization | [AccessAuthorization](arkts-connectivity-pbap-accessauthorization-t-sys.md) | Yes | Phone book access authorization to set. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 
@@ -429,7 +429,7 @@ try {
 setShareType(deviceId: string, type: ShareType, callback: AsyncCallback<void>): void
 ```
 
-Set the PBAP sharing type.
+Sets the share type of the phone book information for a device. This API uses an asynchronous callback to return the result.
 
 **Since:** 11
 
@@ -445,9 +445,9 @@ Set the PBAP sharing type.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| type | [ShareType](arkts-connectivity-pbap-sharetype-e-sys.md) | Yes | Indicates the PBAP sharing type. |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | the callback result. |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
+| type | [ShareType](arkts-connectivity-pbap-sharetype-e-sys.md) | Yes | Share type to set. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. <br> If the operation is successful, **err** is **undefined**. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -485,7 +485,7 @@ try {
 setShareType(deviceId: string, type: ShareType): Promise<void>
 ```
 
-Set the PBAP sharing type.
+Sets the share type of the phone book information for a device. This API uses a promise to return the result.
 
 **Since:** 11
 
@@ -501,14 +501,14 @@ Set the PBAP sharing type.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| type | [ShareType](arkts-connectivity-pbap-sharetype-e-sys.md) | Yes | Indicates the PBAP sharing type. |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
+| type | [ShareType](arkts-connectivity-pbap-sharetype-e-sys.md) | Yes | Share type to set. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 

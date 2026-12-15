@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function setBluetoothScanMode(mode: ScanMode, duration: number): void
 ```
 
-Sets the Bluetooth scan mode for a device.
+Sets the Bluetooth scan mode to determine whether the local device can be connected or discovered. Used together with [onScanModeChange](arkts-connectivity-connection-onscanmodechange-f.md#onscanmodechange-1), this API allows real-time listening for Bluetooth scan mode change events.
 
 **Since:** 10
 
@@ -28,8 +28,8 @@ Sets the Bluetooth scan mode for a device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| mode | [ScanMode](arkts-connectivity-connection-scanmode-e.md) | Yes | Indicates the Bluetooth scan mode to set. |
-| duration | number | Yes | Indicates the duration in milliseconds, in which the host is discoverable. |
+| mode | [ScanMode](arkts-connectivity-connection-scanmode-e.md) | Yes | Bluetooth scan mode to set. If the scan times out (**duration** is not **0**) when the scan mode is **SCAN_MODE_GENERAL_DISCOVERABLE**, the scan mode will be reset to **SCAN_MODE_CONNECTABLE**. |
+| duration | number | Yes | Duration during which the device can be discovered, in milliseconds. If the value is set to **0**, the device can be discovered permanently. |
 
 **Error codes:**
 

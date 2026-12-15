@@ -4,7 +4,7 @@
 enum ConnectionParam
 ```
 
-GATT connection parameters.
+Enumerates connection parameter types.
 
 **Since:** 22
 
@@ -18,7 +18,7 @@ GATT connection parameters.
 BALANCED = 2
 ```
 
-balanced power mode.
+Balanced mode. The delay and power consumption are balanced. If no connection parameter update is requested, this is the default value.
 
 **Since:** 22
 
@@ -34,7 +34,9 @@ balanced power mode.
 HIGH = 3
 ```
 
-Use the highest connection parameters.
+High-speed mode. Data transmission is fast, but the power consumption is high.
+
+<br>- This connection parameter should be used when a large amount of data needs to be quickly transmitted. After the transmission is complete, the BALANCED connection parameter should be requested to reduce power consumption.
 
 **Since:** 22
 
@@ -50,7 +52,7 @@ Use the highest connection parameters.
 LOW_POWER = 1
 ```
 
-low power mode.
+Low-power mode. Data transmission is slow, but the power consumption is low.
 
 **Since:** 22
 

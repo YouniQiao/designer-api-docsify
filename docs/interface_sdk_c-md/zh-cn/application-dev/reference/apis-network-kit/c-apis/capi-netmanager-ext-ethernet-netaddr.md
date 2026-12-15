@@ -14,7 +14,7 @@ typedef struct Ethernet_NetAddr {...} Ethernet_NetAddr
 
 **起始版本：** 26.0.0
 
-**相关模块：** [NetEthernet](capi-network-kit-netethernet.md)
+**相关模块：** [netmanager_ext](capi-network-kit-netmanager-ext.md)
 
 **所在头文件：** [net_ethernet_type.h](capi-net-ethernet-type-h.md)
 

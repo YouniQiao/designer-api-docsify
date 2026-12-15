@@ -12,7 +12,7 @@ import { pan } from '@kit.ConnectivityKit';
 function createPanProfile(): PanProfile
 ```
 
-创建蓝牙PAN实例。通过该实例可使用本端作为NAP设备和PANU设备的接口，如：获取和其他设备间的蓝牙个人局域网服务连接状态。
+创建蓝牙[PAN](../../../connectivity/bluetooth/terminology.md#pan)实例。通过该实例可使用本端作为[NAP](../../../connectivity/bluetooth/terminology.md#nap)设备和[PANU](../../../connectivity/bluetooth/terminology.md#panu)设备的接口，如：获取和其他设备间的蓝牙个人局域网服务连接状态。
 
 **起始版本：** 10
 
@@ -26,7 +26,7 @@ function createPanProfile(): PanProfile
 
 | 类型 | 说明 |
 | --- | --- |
-| [PanProfile](arkts-connectivity-pan-panprofile-i.md) | 返回PAN实例。该类继承于[BaseProfile](arkts-connectivity-pan-baseprofile-t.md)，因此可以使用其父类中的方法。 |
+| [PanProfile](arkts-connectivity-pan-panprofile-i.md) | 返回PAN实例。该类继承于[BaseProfile](arkts-connectivity-baseprofile-baseprofile-i.md)，因此可以使用其父类中的方法。 |
 
 **错误码：**
 

@@ -4,7 +4,7 @@
 interface AdvertisingEnableParams
 ```
 
-Parameter for dynamically enable advertising.
+Defines the parameters for enabling BLE advertising.
 
 **Since:** 11
 
@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 advertisingId: number
 ```
 
-Indicates the ID of current advertising.
+Advertising ID. The value is assigned when [ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md) is called to start advertising for the first time.
 
 **Type:** number
 
@@ -42,7 +42,9 @@ Indicates the ID of current advertising.
 duration?: number
 ```
 
-Indicates the duration for advertising continuously. The duration, in 10ms unit. Valid range is from 1 (10ms) to 65535 (655,350 ms). If this parameter is not specified or is set to 0, advertise is continuously sent.
+Advertising duration. The value range is [1, 65535], in 10 ms.
+
+If this parameter is not specified or set to **0**, advertising packets are sent continuously.
 
 **Type:** number
 

@@ -4,7 +4,7 @@
 interface DiscoveryResult
 ```
 
-Describes the contents of the discovery results
+Scan result reported after a device is discovered.
 
 **Since:** 18
 
@@ -24,7 +24,7 @@ import { connection } from '@kit.ConnectivityKit';
 deviceClass: DeviceClass
 ```
 
-The class of the device
+Type of the discovered device.
 
 **Type:** [DeviceClass](arkts-connectivity-connection-deviceclass-i.md)
 
@@ -42,7 +42,11 @@ The class of the device
 deviceId: string
 ```
 
-Identify of the discovered device
+Address of the discovered device.
+
+For information security purposes, the device address obtained here is a virtual MAC address.
+
+<br>- The address of a paired device does not change. <br>- If the Bluetooth switch of the device is restarted, the virtual address obtained again changes immediately. <br>- If pairing is canceled, the Bluetooth subsystem decides when to change the address later based on the actual usage of the address. If another application is using the address, it is not changed immediately. <br>- To persist this address, use the [access.addPersistentDeviceId](arkts-connectivity-access-addpersistentdeviceid-f.md) method.
 
 **Type:** string
 
@@ -60,7 +64,7 @@ Identify of the discovered device
 deviceName: string
 ```
 
-The local name of the device
+Name of the discovered device.
 
 **Type:** string
 
@@ -78,7 +82,7 @@ The local name of the device
 rssi: number
 ```
 
-RSSI of the remote device
+Signal strength of the discovered device, in dBm.
 
 **Type:** number
 

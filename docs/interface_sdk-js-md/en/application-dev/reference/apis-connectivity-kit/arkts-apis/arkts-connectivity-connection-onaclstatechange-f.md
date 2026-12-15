@@ -12,7 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function onAclStateChange(callback: Callback<AclStateResult>): void
 ```
 
-Subscribe the event of acl state changed from a remote device.
+Subscribes to the Bluetooth ACL link connection status change event. If this event is subscribed to, a callback containing the address and connection status of the corresponding device will be received when the Bluetooth ACL link is connected or disconnected. This API uses an asynchronous callback to return the result.
+
+**Required Permission:** ohos.permission.ACCESS_BLUETOOTH or (ohos.permission.ACCESS_BLUETOOTH and ohos.permission.GET_BLUETOOTH_PEERS_MAC)
 
 **Since:** 26.0.0
 
@@ -28,7 +30,7 @@ Subscribe the event of acl state changed from a remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[AclStateResult](arkts-connectivity-connection-aclstateresult-i.md)&gt; | Yes | Callback used to listen. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[AclStateResult](arkts-connectivity-connection-aclstateresult-i.md)&gt; | Yes | Callback used to return the Bluetooth ACL link connection status. |
 
 **Error codes:**
 

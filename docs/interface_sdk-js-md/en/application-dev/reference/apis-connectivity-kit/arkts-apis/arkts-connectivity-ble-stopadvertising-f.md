@@ -12,7 +12,9 @@ import { ble } from '@kit.ConnectivityKit';
 function stopAdvertising(): void
 ```
 
-Stops BLE advertising.
+Stops sending BLE advertising packets.
+
+<br>- This API works for BLE advertising initiated by [ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md). <br>- This API cannot be used with [ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md) of API version 11. <br>- Call this API if the application no longer needs to send BLE advertising packets.
 
 **Since:** 10
 
@@ -53,7 +55,9 @@ try {
 function stopAdvertising(advertisingId: number, callback: AsyncCallback<void>): void
 ```
 
-Stops BLE advertising. Completely stop the advertising corresponding to the ID.
+Stops sending BLE advertising packets. This API uses an asynchronous callback to return the result.
+
+<br>- If this API is used with [ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md) (supported since API version 11), the requested advertising resources will be released. <br>- The **advertisingId** allocated when [ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md) is called to start advertising for the first time will also become invalid. <br>- This API cannot be used with [ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md) (supported since API version 10). <br>- You can obtain the operation result through the callback of [ble.on('advertisingStateChange')](arkts-connectivity-ble-on-f.md#onadvertisingstatechange).
 
 **Since:** 11
 
@@ -69,8 +73,8 @@ Stops BLE advertising. Completely stop the advertising corresponding to the ID.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| advertisingId | number | Yes | Indicates the ID for this BLE advertising. |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | the callback result. |
+| advertisingId | number | Yes | ID of the advertisement to stop. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. If the advertising is completely stopped, **err** is **undefined**. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -158,7 +162,9 @@ try {
 function stopAdvertising(advertisingId: number): Promise<void>
 ```
 
-Stops BLE advertising. Completely stop the advertising corresponding to the ID.
+Stops sending BLE advertising packets. This API uses a promise to return the result.
+
+<br>- If this API is used with [ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md) (supported since API version 11), the requested advertising resources will be released. <br>- The **advertisingId** allocated when [ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md) is called to start advertising for the first time will also become invalid. <br>- This API cannot be used with [ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md) (supported since API version 10). <br>- You can obtain the operation result through the callback of [ble.on('advertisingStateChange')](arkts-connectivity-ble-on-f.md#onadvertisingstatechange).
 
 **Since:** 11
 
@@ -174,13 +180,13 @@ Stops BLE advertising. Completely stop the advertising corresponding to the ID.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| advertisingId | number | Yes | Indicates the ID for this BLE advertising. |
+| advertisingId | number | Yes | ID of the advertisement to stop. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 

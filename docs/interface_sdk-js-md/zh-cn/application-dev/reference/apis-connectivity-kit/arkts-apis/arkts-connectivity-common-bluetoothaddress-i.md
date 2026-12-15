@@ -24,7 +24,7 @@ import { common } from '@kit.ConnectivityKit';
 address: string
 ```
 
-表示蓝牙设备的地址，例如："XX:XX:XX:XX:XX:XX"。
+表示蓝牙设备的地址，例如："11:22:33:44:55:66"。
 
 **类型：** string
 

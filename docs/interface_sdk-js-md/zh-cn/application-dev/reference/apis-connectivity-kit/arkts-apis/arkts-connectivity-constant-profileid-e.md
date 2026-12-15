@@ -18,7 +18,7 @@ export enum ProfileId
 PROFILE_A2DP_SOURCE = 1
 ```
 
-A2DP Source Profile，负责发送音频数据端使用的协议。
+[A2DP Source](../../../connectivity/bluetooth/terminology.md#a2dp-source) Profile，负责发送音频数据端使用的协议。
 
 **起始版本：** 10
 
@@ -32,7 +32,7 @@ A2DP Source Profile，负责发送音频数据端使用的协议。
 PROFILE_HANDSFREE_AUDIO_GATEWAY = 4
 ```
 
-HFP Ag Profile，负责通话音频网关使用的协议。
+[HFP Ag](../../../connectivity/bluetooth/terminology.md#hfp-ag) Profile，负责通话音频网关使用的协议。
 
 **起始版本：** 10
 
@@ -46,7 +46,7 @@ HFP Ag Profile，负责通话音频网关使用的协议。
 PROFILE_HID_HOST = 6
 ```
 
-HID Host Profile，负责与HID Device 建立通信并处理数据交互的协议。
+[HID Host](../../../connectivity/bluetooth/terminology.md#hid-host) Profile，负责与[HID Device](../../../connectivity/bluetooth/terminology.md#hid-device)建立通信并处理数据交互的协议。
 
 **起始版本：** 10
 
@@ -60,7 +60,7 @@ HID Host Profile，负责与HID Device 建立通信并处理数据交互的协�
 PROFILE_PAN_NETWORK = 7
 ```
 
-NAP Profile，负责提供网络共享端使用的协议。
+[NAP](../../../connectivity/bluetooth/terminology.md#nap) Profile，负责提供网络共享端使用的协议。
 
 **起始版本：** 10
 

@@ -32,13 +32,13 @@ function getRemoteDeviceType(deviceId: string): Promise<DeviceType>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示远端设备MAC地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示远端设备MAC地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;[DeviceType](arkts-connectivity-connection-devicetype-e-sys.md)&gt; | 以Promise形式返回获取蓝牙远端设备类型的结果，返回值为设备类型。 |
+| Promise&lt;[DeviceType](arkts-connectivity-connection-devicetype-e-sys.md)&gt; | Promise对象，返回设备类型。 |
 
 **错误码：**
 

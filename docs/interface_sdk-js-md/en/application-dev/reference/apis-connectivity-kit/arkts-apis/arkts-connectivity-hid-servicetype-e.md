@@ -4,7 +4,7 @@
 enum ServiceType
 ```
 
-Describe the l2cap service type.
+Enumerates the service types of the connection between an HID host and an HID device.
 
 **Since:** 23
 
@@ -18,7 +18,7 @@ Describe the l2cap service type.
 SERVICE_BEST_EFFORT = 1
 ```
 
-Service type best effort.
+High-speed mode. The transmission rate is the fastest, but data packets may be lost or out of order. This mode is applicable to scenarios that are sensitive to latency but insensitive to packet loss.
 
 **Since:** 23
 
@@ -34,7 +34,7 @@ Service type best effort.
 SERVICE_GUARANTEED = 2
 ```
 
-Service type guaranteed.
+Reliable mode. The transmission speed is slow, but data is correctly delivered. This mode is applicable to scenarios such as file transfer.
 
 **Since:** 23
 
@@ -50,7 +50,7 @@ Service type guaranteed.
 SERVICE_NO_TRAFFIC = 0
 ```
 
-Service type no traffic.
+Low-power mode. Only the connection is maintained, and no application data is transmitted. The power consumption is the lowest.
 
 **Since:** 23
 

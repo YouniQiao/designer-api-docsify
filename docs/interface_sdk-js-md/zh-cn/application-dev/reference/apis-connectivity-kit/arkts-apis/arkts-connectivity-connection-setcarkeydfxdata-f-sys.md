@@ -28,7 +28,7 @@ function setCarKeyDfxData(deviceId: string, action: CarKeyActionType): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示远端设备MAC地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示远端设备MAC地址，例如："11:22:33:44:55:66"。 |
 | action | [CarKeyActionType](arkts-connectivity-connection-carkeyactiontype-e-sys.md) | 是 | 表示车钥匙执行的操作，例如开卡、删卡。 |
 
 **错误码：**

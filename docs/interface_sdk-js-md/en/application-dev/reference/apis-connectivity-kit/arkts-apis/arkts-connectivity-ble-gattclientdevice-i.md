@@ -4,7 +4,9 @@
 interface GattClientDevice
 ```
 
-Manages GATT client. Before calling an Gatt client method, you must use [createGattClientDevice](arkts-connectivity-ble-creategattclientdevice-f.md) to create an GattClientDevice instance.
+Represents a GATT client class. It provides APIs for connecting to and transmitting data with the server.
+
+<br>- Before using the APIs of this class, you need to call [createGattClientDevice](arkts-connectivity-ble-creategattclientdevice-f.md) to construct a GATT client instance. <br>- You can create multiple instances of this class to manage multiple GATT connections.
 
 **Since:** 10
 
@@ -24,9 +26,7 @@ import { ble } from '@kit.ConnectivityKit';
 close(): void
 ```
 
-Disables a BLE peripheral device.
-
-This method unregisters the device and clears the registered callbacks and handles.
+Closes a client instance. The instance created by calling [GattClientDevice](arkts-connectivity-ble-gattclientdevice-i.md) is unavailable after being closed.
 
 **Since:** 10
 
@@ -68,9 +68,9 @@ try {
 connect(): void
 ```
 
-Connects to a BLE peripheral device.
+Initiates a GATT connection to the server.
 
-The 'BLEConnectionStateChange' event is subscribed to return the connection state.
+<br>- The address of the peer device has been specified by the **deviceId** in [createGattClientDevice](arkts-connectivity-ble-creategattclientdevice-f.md). <br>- The client can use [on('BLEConnectionStateChange')](#onbleconnectionstatechange) to subscribe to connection state change events and check whether the connection is successful.
 
 **Since:** 10
 
@@ -112,7 +112,9 @@ try {
 disconnect(): void
 ```
 
-Disconnects from or stops an ongoing connection to a BLE peripheral device.
+Disconnects the GATT connection from the server.
+
+<br>- The client can use [on('BLEConnectionStateChange')](#onbleconnectionstatechange) to subscribe to connection state change events and check whether the disconnection is successful.
 
 **Since:** 10
 
@@ -154,7 +156,7 @@ try {
 getConnectedState(): ProfileConnectionState
 ```
 
-Get the connection status of a specific device.
+Obtains the current connection status with the server device.
 
 **Since:** 22
 
@@ -170,7 +172,7 @@ Get the connection status of a specific device.
 
 | Type | Description |
 | --- | --- |
-| [ProfileConnectionState](arkts-connectivity-ble-profileconnectionstate-t.md) | Connection state. |
+| [ProfileConnectionState](arkts-connectivity-ble-profileconnectionstate-t.md) | Profile connection status of the Bluetooth device. |
 
 **Error codes:**
 
@@ -200,7 +202,9 @@ try {
 getDeviceName(callback: AsyncCallback<string>): void
 ```
 
-Obtains the name of BLE peripheral device.
+Obtains the device name of the server. This API uses an asynchronous callback to return the result.
+
+You can call this API only after the GATT profile is connected by calling [connect](#connect).
 
 **Since:** 10
 
@@ -218,7 +222,7 @@ Obtains the name of BLE peripheral device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;string&gt; | Yes | Callback used to obtain the device name. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;string&gt; | Yes | Callback used to return the result. If the operation is successful, **err** is **undefined**, and **data** is the device name of the server. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -259,7 +263,9 @@ try {
 getDeviceName(): Promise<string>
 ```
 
-Obtains the name of BLE peripheral device.
+Obtains the device name of the server. This API uses a promise to return the result.
+
+You can call this API only after the GATT profile is connected by calling [connect](#connect).
 
 **Since:** 10
 
@@ -277,7 +283,7 @@ Obtains the name of BLE peripheral device.
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;string&gt; | Returns a string representation of the name if obtained; |
+| Promise&lt;string&gt; | Promise used to return the device name. |
 
 **Error codes:**
 
@@ -318,7 +324,9 @@ try {
 getRssiValue(callback: AsyncCallback<number>): void
 ```
 
-Get the RSSI value of this BLE peripheral device.
+Obtains the RSSI of a GATT connection. This API uses an asynchronous callback to return the result.
+
+<br>- You can call this API only after the GATT profile is connected by calling [connect](#connect).
 
 **Since:** 10
 
@@ -336,7 +344,7 @@ Get the RSSI value of this BLE peripheral device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;number&gt; | Yes | Callback invoked to return the RSSI, in dBm. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;number&gt; | Yes | Callback used to return the result. If the operation is successful, **err** is **undefined**, and **data** is the obtained RSSI (unit: dBm). Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -371,7 +379,9 @@ try {
 getRssiValue(): Promise<number>
 ```
 
-Get the RSSI value of this BLE peripheral device.
+Obtains the RSSI of a GATT connection. This API uses a promise to return the result.
+
+<br>- You can call this API only after the GATT profile is connected by calling [connect](#connect).
 
 **Since:** 10
 
@@ -389,7 +399,7 @@ Get the RSSI value of this BLE peripheral device.
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;number&gt; | Returns the RSSI value. |
+| Promise&lt;number&gt; | Promise used to return the signal strength, in dBm. |
 
 **Error codes:**
 
@@ -422,7 +432,15 @@ try {
 getServices(callback: AsyncCallback<Array<GattService>>): void
 ```
 
-Starts discovering services.
+Obtains the list of services supported by the server. This API uses an asynchronous callback to return the result.
+
+<br>- You can call this API only after the GATT profile is connected by calling [connect](#connect). <br>- Before invoking characteristic or descriptor read and write APIs, call this API to obtain the services supported by the server and ensure that the services include the characteristics or descriptors to be operated. The related APIs include:  
+- [readCharacteristicValue](#readcharacteristicvalue-1)  
+- [readDescriptorValue](#readdescriptorvalue-1)  
+- [writeCharacteristicValue](#writecharacteristicvalue-1)  
+- [writeDescriptorValue](#writedescriptorvalue-1)  
+- [setCharacteristicChangeNotification](#setcharacteristicchangenotification-1)  
+- [setCharacteristicChangeIndication](#setcharacteristicchangeindication-1)
 
 **Since:** 10
 
@@ -440,7 +458,7 @@ Starts discovering services.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;Array&lt;[GattService](arkts-connectivity-ble-gattservice-i.md)&gt;&gt; | Yes | Callback used to catch the services. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;Array&lt;[GattService](arkts-connectivity-ble-gattservice-i.md)&gt;&gt; | Yes | Callback used to return the result. If the operation is successful, **err** is **undefined**, and **data** is the list of services supported by the server. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -490,7 +508,9 @@ try {
 getServices(): Promise<Array<GattService>>
 ```
 
-Starts discovering services.
+Obtains the list of services supported by the server. This API uses a promise to return the result.
+
+You can call this API only after the GATT profile is connected by calling [connect](#connect).
 
 **Since:** 10
 
@@ -508,7 +528,7 @@ Starts discovering services.
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;Array&lt;[GattService](arkts-connectivity-ble-gattservice-i.md)&gt;&gt; | Returns the list of services [GattService](arkts-connectivity-ble-gattservice-i.md) of the BLE peripheral device. |
+| Promise&lt;Array&lt;[GattService](arkts-connectivity-ble-gattservice-i.md)&gt;&gt; | Promise used to return the list of services supported by the server. |
 
 **Error codes:**
 
@@ -548,7 +568,7 @@ try {
 off(type: 'BLECharacteristicChange', callback?: Callback<BLECharacteristic>): void
 ```
 
-Unsubscribe characteristic value changed event.
+Unsubscribes from the characteristic change events of the server.
 
 **Since:** 10
 
@@ -566,8 +586,8 @@ Unsubscribe characteristic value changed event.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'BLECharacteristicChange' | Yes | Type of the characteristic value changed event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md)&gt; | No | Specifies the callback function notification for unsubscription. If the parameter is transferred, the parameter must be set to [on('BLECharacteristicChange')] on  The callback functions in * are the same. If no parameter is transferred, all callback function notifications corresponding to the type are unsubscribed from. |
+| type | 'BLECharacteristicChange' | Yes | Event type. The value **BLECharacteristicChange** indicates a characteristic change event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md)&gt; | No | Callback to unregister. <br>If this parameter is specified, it must be the same as the callback in [on('BLECharacteristicChange')](#onblecharacteristicchange). If this parameter is not specified, all callbacks corresponding to the event type are unsubscribed. |
 
 **Error codes:**
 
@@ -594,7 +614,7 @@ try {
 off(type: 'BLEConnectionStateChange', callback?: Callback<BLEConnectionChangeState>): void
 ```
 
-Unsubscribe client connection state changed event.
+Unsubscribes from connection state change events of GATT profile on the client.
 
 **Since:** 10
 
@@ -612,8 +632,8 @@ Unsubscribe client connection state changed event.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'BLEConnectionStateChange' | Yes | Type of the connection state changed event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BLEConnectionChangeState](arkts-connectivity-ble-bleconnectionchangestate-i.md)&gt; | No | Specifies the callback function notification for unsubscription. If the parameter is transferred, the parameter must be set to [on('BLEConnectionStateChange')] on  The callback functions in * are the same. If no parameter is transferred, all callback function notifications corresponding to the type are unsubscribed from. |
+| type | 'BLEConnectionStateChange' | Yes | Event type. The value **BLEConnectionStateChange** indicates a connection state change event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BLEConnectionChangeState](arkts-connectivity-ble-bleconnectionchangestate-i.md)&gt; | No | Callback to unregister. <br>If this parameter is specified, it must be the same as the callback in [on('BLEConnectionStateChange')](#onbleconnectionstatechange). If this parameter is not specified, all callbacks corresponding to the event type are unsubscribed. |
 
 **Error codes:**
 
@@ -640,7 +660,7 @@ try {
 off(type: 'BLEMtuChange', callback?: Callback<number>): void
 ```
 
-Unsubscribe mtu changed event.
+Unsubscribes from MTU change events on the client.
 
 **Since:** 10
 
@@ -658,8 +678,8 @@ Unsubscribe mtu changed event.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'BLEMtuChange' | Yes | Type of the mtu changed event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;number&gt; | No | Specifies the callback function notification for unsubscription. If the parameter is transferred, the parameter must be set to The callback functions in [on('BLEMtuChange')] on are the same. If no parameter is transferred, cancel the operation. Subscribe to all callback function notifications corresponding to the type. |
+| type | 'BLEMtuChange' | Yes | Event type. The value **BLEMtuChange** indicates an MTU change event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;number&gt; | No | Callback to unregister. If this parameter is specified, it must be the same as the callback in on('BLEMtuChange'). If this parameter is not specified, all callbacks corresponding to the event type are unsubscribed. |
 
 **Error codes:**
 
@@ -686,7 +706,9 @@ try {
 off(type: 'serviceChange', callback?: Callback<void>): void
 ```
 
-Unsubscribe to GATT service changed event.
+Unsubscribes from service change events of the server device on the client.
+
+<br>- After the unsubscription, if the service of the server device changes, the client does not receive the event notification.
 
 **Since:** 22
 
@@ -702,8 +724,8 @@ Unsubscribe to GATT service changed event.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'serviceChange' | Yes | Type of the service changed event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;void&gt; | No | Callback used to listen for the service changed event. |
+| type | 'serviceChange' | Yes | Event callback type. The supported event is "serviceChange", indicating a service change notification event. <br>When a service is added or deleted on the server, this event is triggered to notify the client. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;void&gt; | No | Callback function to unsubscribe from the specified service change events. If this parameter is specified, it must be the same as the passed callback in [on('serviceChange')](#onservicechange). If this parameter is not specified, all callbacks corresponding to the event type are unsubscribed. |
 
 **Error codes:**
 
@@ -735,7 +757,7 @@ try {
 offBlePhyUpdate(callback?: Callback<PhyValue>): void
 ```
 
-Unsubscribe phy updated event.
+Unsubscribes from physical channel type change events.
 
 **Since:** 23
 
@@ -751,7 +773,7 @@ Unsubscribe phy updated event.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[PhyValue](arkts-connectivity-ble-phyvalue-i.md)&gt; | No | Callback used to listen for the phy updated event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[PhyValue](arkts-connectivity-ble-phyvalue-i.md)&gt; | No | Callback to unregister. If this parameter is specified, it must be the same as the callback in [onBlePhyUpdate](arkts-connectivity-ble-gattserver-i.md#onblephyupdate). <br>If this parameter is not specified, all callbacks corresponding to the event type are unsubscribed. |
 
 **Error codes:**
 
@@ -811,7 +833,9 @@ Unsubscribe from the GATT flow control congestion state changed event.
 on(type: 'BLECharacteristicChange', callback: Callback<BLECharacteristic>): void
 ```
 
-Subscribe characteristic value changed event.
+Subscribes to the characteristic change events of the server. This API uses an asynchronous callback to return the result.
+
+<br>- You can receive characteristic change notifications or indications only after calling [setCharacteristicChangeNotification](#setcharacteristicchangenotification-1) or [setCharacteristicChangeIndication](#setcharacteristicchangeindication-1) to enable the notification or indication function.
 
 **Since:** 10
 
@@ -829,8 +853,8 @@ Subscribe characteristic value changed event.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'BLECharacteristicChange' | Yes | Type of the characteristic value changed event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md)&gt; | Yes | Callback used to listen for the characteristic value changed event. |
+| type | 'BLECharacteristicChange' | Yes | Event type. The value **BLECharacteristicChange** indicates a characteristic change event. <br>This event is triggered when the client receives a characteristic change notification or indication from the server. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md)&gt; | Yes | Callback used to return the updated characteristic. |
 
 **Error codes:**
 
@@ -862,7 +886,7 @@ try {
 on(type: 'BLEConnectionStateChange', callback: Callback<BLEConnectionChangeState>): void
 ```
 
-Subscribe client connection state changed event.
+Subscribes to connection state change events of GATT profile on the client. This API uses an asynchronous callback to return the result.
 
 **Since:** 10
 
@@ -880,8 +904,8 @@ Subscribe client connection state changed event.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'BLEConnectionStateChange' | Yes | Type of the connection state changed event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BLEConnectionChangeState](arkts-connectivity-ble-bleconnectionchangestate-i.md)&gt; | Yes | Callback used to listen for the connection state changed event. |
+| type | 'BLEConnectionStateChange' | Yes | Event type. The value **BLEConnectionStateChange** indicates a connection state change event. <br>This event is triggered when the GATT connection state changes. <br>For example, the connection status may change when the client calls [connect](#connect) or [disconnect](#disconnect). |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BLEConnectionChangeState](arkts-connectivity-ble-bleconnectionchangestate-i.md)&gt; | Yes | Callback used to return the GATT connection state change event. |
 
 **Error codes:**
 
@@ -912,7 +936,7 @@ try {
 on(type: 'BLEMtuChange', callback: Callback<number>): void
 ```
 
-Subscribe mtu changed event.
+Subscribes to MTU change events on the client. This API uses an asynchronous callback to return the result.
 
 **Since:** 10
 
@@ -930,8 +954,8 @@ Subscribe mtu changed event.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'BLEMtuChange' | Yes | Type of the mtu changed event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;number&gt; | Yes | Callback used to listen for the mtu changed event. |
+| type | 'BLEMtuChange' | Yes | Event type. The value **BLEMtuChange** indicates an MTU change event. <br>This event is triggered when the client initiates MTU negotiation by calling [setBLEMtuSize](#setblemtusize). |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;number&gt; | Yes | Callback used to return the negotiated MTU, in bytes. |
 
 **Error codes:**
 
@@ -960,7 +984,9 @@ try {
 on(type: 'serviceChange', callback: Callback<void>): void
 ```
 
-Subscribe to GATT service changed event. Receiving this event indicates that the peer GATT database has been refreshed, and it is necessary to re-fetch the GATT service list.
+Subscribes to service change events of the server device on the client. This API uses an asynchronous callback to return the result.
+
+<br>- If the client has subscribed to the event, the client will receive a service change notification when the server adds or deletes a service. <br>- When the client receives a service change notification, you are advised to call [getServices](#getservices-1) again to obtain the latest service capabilities supported by the server device.
 
 **Since:** 22
 
@@ -976,8 +1002,8 @@ Subscribe to GATT service changed event. Receiving this event indicates that the
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'serviceChange' | Yes | Type of the service changed event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;void&gt; | Yes | Callback used to listen for the service changed event. |
+| type | 'serviceChange' | Yes | Event callback type. The supported event is "serviceChange", indicating a service change notification event. <br>When a service is added or deleted on the server, this event is triggered to notify the client. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;void&gt; | Yes | Notifies the client that the server service has changed. |
 
 **Error codes:**
 
@@ -1009,7 +1035,7 @@ try {
 onBlePhyUpdate(callback: Callback<PhyValue>): void
 ```
 
-Subscribe phy updated event.
+Subscribes to physical channel type change events. This API uses an asynchronous callback to return the result.
 
 **Since:** 23
 
@@ -1025,7 +1051,7 @@ Subscribe phy updated event.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[PhyValue](arkts-connectivity-ble-phyvalue-i.md)&gt; | Yes | Callback used to listen for the phy updated event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[PhyValue](arkts-connectivity-ble-phyvalue-i.md)&gt; | Yes | Callback used to return the latest physical channel type. <br>If such events are subscribed to, after the client calls [setPhy](arkts-connectivity-ble-gattserver-i.md#setphy) or the device changes the current physical channel type, the callback containing the latest physical channel type will be received. |
 
 **Error codes:**
 
@@ -1054,7 +1080,7 @@ try {
 onCongestionChange(callback: Callback<CongestionChangeState>): void
 ```
 
-Subscribe to the GATT flow control congestion state changed event.
+Subscribe to the GATT flow control congestion state changed event. This API uses an asynchronous callback to return the result.
 
 The callback is invoked when a GATT connection of this device enters or exits the congestion state.
 
@@ -1087,7 +1113,17 @@ The callback is invoked when a GATT connection of this device enters or exits th
 readCharacteristicValue(characteristic: BLECharacteristic, callback: AsyncCallback<BLECharacteristic>): void
 ```
 
-Reads the characteristic of a BLE peripheral device.
+Reads the value of the specified characteristic. This API uses an asynchronous callback to return the result.
+
+<br>- You need to call [getServices](#getservices-1) to obtain all services supported by the server, and ensure that the UUID of the specified characteristic is included. Otherwise, the read operation will fail. <br>- You can call the following APIs only after receiving an asynchronous callback: [readCharacteristicValue](#readcharacteristicvalue-1),
+
+[readDescriptorValue](#readdescriptorvalue-1),
+
+[writeCharacteristicValue](#writecharacteristicvalue-1),
+
+[writeDescriptorValue](#writedescriptorvalue-1),
+
+[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1), and [setCharacteristicChangeIndication](#setcharacteristicchangeindication-1). <br>- During characteristic reading, ensure that the **serviceUuid** and **characteristicUuid** in **[BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md)** are correct. The data length of **characteristicValue** can be customized, which does not affect the actually read characteristic value.
 
 **Since:** 10
 
@@ -1105,8 +1141,8 @@ Reads the characteristic of a BLE peripheral device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| characteristic | [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) | Yes | Indicates the characteristic to read. |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md)&gt; | Yes | Callback invoked to return the characteristic value read. |
+| characteristic | [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) | Yes | Characteristic to read. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md)&gt; | Yes | Callback used to return the result. If the operation is successful, **err** is **undefined**, and **data** is the characteristic object containing the read data. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -1168,7 +1204,17 @@ try {
 readCharacteristicValue(characteristic: BLECharacteristic): Promise<BLECharacteristic>
 ```
 
-Reads the characteristic of a BLE peripheral device.
+Reads the value of the specified characteristic. This API uses a promise to return the result.
+
+<br>- You need to call [getServices](#getservices-1) to obtain all services supported by the server, and ensure that the UUID of the specified characteristic is included. Otherwise, the read operation will fail. <br>- You can call the following APIs only after receiving an asynchronous callback: [readCharacteristicValue](#readcharacteristicvalue-1),
+
+[readDescriptorValue](#readdescriptorvalue-1),
+
+[writeCharacteristicValue](#writecharacteristicvalue-1),
+
+[writeDescriptorValue](#writedescriptorvalue-1),
+
+[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1), and [setCharacteristicChangeIndication](#setcharacteristicchangeindication-1). <br>- During characteristic reading, ensure that the **serviceUuid** and **characteristicUuid** in **[BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md)** are correct. The data length of **characteristicValue** can be customized, which does not affect the actually read characteristic value.
 
 **Since:** 10
 
@@ -1184,13 +1230,13 @@ Reads the characteristic of a BLE peripheral device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| characteristic | [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) | Yes | Indicates the characteristic to read. |
+| characteristic | [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) | Yes | Characteristic to read. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;[BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md)&gt; | Promise used to return the characteristic value read. |
+| Promise&lt;[BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md)&gt; | Promise used to return the characteristic object containing the read data. |
 
 **Error codes:**
 
@@ -1243,7 +1289,17 @@ try {
 readDescriptorValue(descriptor: BLEDescriptor, callback: AsyncCallback<BLEDescriptor>): void
 ```
 
-Reads the descriptor of a BLE peripheral device.
+Reads data from the specified descriptor. This API uses an asynchronous callback to return the result.
+
+<br>- You need to call [getServices](#getservices-1) to obtain all services supported by the server, and ensure that the UUID of the specified descriptor is included. Otherwise, the read operation will fail. <br>- You can call the following APIs only after receiving an asynchronous callback: [readCharacteristicValue](#readcharacteristicvalue-1),
+
+[readDescriptorValue](#readdescriptorvalue-1),
+
+[writeCharacteristicValue](#writecharacteristicvalue-1),
+
+[writeDescriptorValue](#writedescriptorvalue-1),
+
+[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1), and [setCharacteristicChangeIndication](#setcharacteristicchangeindication-1). <br>- During descriptor reading, ensure that the **serviceUuid**, **characteristicUuid**, and **descriptorUuid** of **[BLEDescriptor](arkts-connectivity-ble-bledescriptor-i.md)** are correct. The data length of **descriptorValue** can be customized, which does not affect the actually read descriptor value.
 
 **Since:** 10
 
@@ -1259,8 +1315,8 @@ Reads the descriptor of a BLE peripheral device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| descriptor | [BLEDescriptor](arkts-connectivity-ble-bledescriptor-i.md) | Yes | Indicates the descriptor to read. |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[BLEDescriptor](arkts-connectivity-ble-bledescriptor-i.md)&gt; | Yes | Callback invoked to return the descriptor read. |
+| descriptor | [BLEDescriptor](arkts-connectivity-ble-bledescriptor-i.md) | Yes | Descriptor to read. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[BLEDescriptor](arkts-connectivity-ble-bledescriptor-i.md)&gt; | Yes | Callback used to return the result. If the operation is successful, **err** is **undefined**, and **data** is the descriptor object containing the read data. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -1315,7 +1371,17 @@ try {
 readDescriptorValue(descriptor: BLEDescriptor): Promise<BLEDescriptor>
 ```
 
-Reads the descriptor of a BLE peripheral device.
+Reads data from the specified descriptor. This API uses a promise to return the result.
+
+<br>- You need to call [getServices](#getservices-1) to obtain all services supported by the server, and ensure that the UUID of the specified descriptor is included. Otherwise, the read operation will fail. <br>- You can call the following APIs only after receiving an asynchronous callback: [readCharacteristicValue](#readcharacteristicvalue-1),
+
+[readDescriptorValue](#readdescriptorvalue-1),
+
+[writeCharacteristicValue](#writecharacteristicvalue-1),
+
+[writeDescriptorValue](#writedescriptorvalue-1),
+
+[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1), and [setCharacteristicChangeIndication](#setcharacteristicchangeindication-1). <br>- During descriptor reading, ensure that the **serviceUuid**, **characteristicUuid**, and **descriptorUuid** of **[BLEDescriptor](arkts-connectivity-ble-bledescriptor-i.md)** are correct. The data length of **descriptorValue** can be customized, which does not affect the actually read descriptor value.
 
 **Since:** 10
 
@@ -1331,13 +1397,13 @@ Reads the descriptor of a BLE peripheral device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| descriptor | [BLEDescriptor](arkts-connectivity-ble-bledescriptor-i.md) | Yes | Indicates the descriptor to read. |
+| descriptor | [BLEDescriptor](arkts-connectivity-ble-bledescriptor-i.md) | Yes | Descriptor to read. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;[BLEDescriptor](arkts-connectivity-ble-bledescriptor-i.md)&gt; | Promise used to return the descriptor read. |
+| Promise&lt;[BLEDescriptor](arkts-connectivity-ble-bledescriptor-i.md)&gt; | Promise used to return the descriptor object containing the read data. |
 
 **Error codes:**
 
@@ -1383,7 +1449,9 @@ try {
 readPhy(): Promise<PhyValue>
 ```
 
-Read the phy associated with the connection.
+Obtains the physical channel type of the link on the client. This API uses a promise to return the result.
+
+<br>- This method can be called only after the [connect](#connect) method is called to initiate a connection and the connection is successful.
 
 **Since:** 23
 
@@ -1399,7 +1467,7 @@ Read the phy associated with the connection.
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;[PhyValue](arkts-connectivity-ble-phyvalue-i.md)&gt; | Promise used to return the phy value read. |
+| Promise&lt;[PhyValue](arkts-connectivity-ble-phyvalue-i.md)&gt; | Promise used to return the physical channel type of the link on the client. |
 
 **Error codes:**
 
@@ -1465,7 +1533,9 @@ The cached services of the peer device are cleared and rediscovered after the re
 setBLEMtu(mtu: number): Promise<number>
 ```
 
-Asynchronous interface for setting the mtu size of a BLE peripheral device. The API returns the mtu size that takes effect.
+Negotiates the MTU size between the client and server. For details, see [MTU](../../../connectivity/bluetooth/terminology.md#mtu). Compared with [setBLEMTUSize](#setblemtusize), this API directly returns the negotiated MTU size using a promise, without the need to subscribe to the on('BLEMTUChange') event to obtain the negotiation result. This API uses a promise to return the result.
+
+<br>- You can call this API only after the GATT profile is connected by calling [connect](#connect). <br>- After this API is called, the local device sends an MTU negotiation request to the peer device. <br>- Ensure that the input parameter is within the value range. Otherwise, an exception will be returned. <br>- If no negotiation is performed, the MTU size is 23 bytes by default.
 
 **Since:** 26.0.0
 
@@ -1483,13 +1553,13 @@ Asynchronous interface for setting the mtu size of a BLE peripheral device. The 
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| mtu | number | Yes | The maximum transmission unit. |
+| mtu | number | Yes | MTU to negotiate. The value range is [23, 517], in bytes. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;number&gt; | Promise used to return the mtu size that takes effect. |
+| Promise&lt;number&gt; | Promise used to return the MTU that is successfully negotiated, in bytes. |
 
 **Error codes:**
 
@@ -1520,7 +1590,9 @@ try {
 setBLEMtuSize(mtu: number): void
 ```
 
-Set the mtu size of a BLE peripheral device.
+Negotiates the MTU size between the client and server. For details, see [MTU](../../../connectivity/bluetooth/terminology.md#mtu).
+
+<br>- You can call this API only after the GATT profile is connected by calling [connect](#connect). <br>- After this API is called, the local device sends an MTU negotiation request to the peer device. <br>- You can call on('BLEMtuChange') to subscribe to the MTU negotiation result. <br>- If no negotiation is performed, the MTU size is 23 bytes by default.
 
 **Since:** 10
 
@@ -1538,7 +1610,7 @@ Set the mtu size of a BLE peripheral device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| mtu | number | Yes | The maximum transmission unit. |
+| mtu | number | Yes | MTU to negotiate. The value range is [23, 517], in bytes. |
 
 **Error codes:**
 
@@ -1571,7 +1643,17 @@ setCharacteristicChangeIndication(
     ): void
 ```
 
-Enables or disables indication of a characteristic when value changed.
+Sets whether to enable the client to receive characteristic change indications from the server. This API uses an asynchronous callback to return the result.
+
+<br>- You need to call [getServices](#getservices-1) to obtain all services supported by the server, and ensure that the UUID of the specified characteristic is included. <br>- The server can send change indications only if the specified characteristic contains the UUID (00002902-0000-1000-8000-00805f9b34fb) of the Client Characteristic Configuration descriptor. <br>- If **enable** is set to **true**, the system Bluetooth service automatically writes the Client Characteristic Configuration descriptor to the server to enable the change indication function. <br>- If **enable** is set to **false**, the system Bluetooth service automatically writes the Client Characteristic Configuration descriptor to the server to disable the change indication function. <br>- You can call [on('BLECharacteristicChange')](#onblecharacteristicchange) to subscribe to characteristic change indications of the server. <br>- When receiving a characteristic change indication from the server, the client does not need to send a response as this will be done by the Bluetooth service. <br>- You can call the following APIs only after receiving an asynchronous callback: [readCharacteristicValue](#readcharacteristicvalue-1),
+
+[readDescriptorValue](#readdescriptorvalue-1),
+
+[writeCharacteristicValue](#writecharacteristicvalue-1),
+
+[writeDescriptorValue](#writedescriptorvalue-1),
+
+[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1), and [setCharacteristicChangeIndication](#setcharacteristicchangeindication-1).
 
 **Since:** 10
 
@@ -1589,9 +1671,9 @@ Enables or disables indication of a characteristic when value changed.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| characteristic | [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) | Yes | Indicates the characteristic to indicate. |
-| enable | boolean | Yes | Specifies whether to enable indication of the characteristic. The value `true` indicates that indication is enabled, and the value `false` indicates that indication is disabled. |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | the callback of setCharacteristicChangeIndication. |
+| characteristic | [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) | Yes | Characteristic of the server. |
+| enable | boolean | Yes | Whether to enable characteristic change indication. <br>**true** to enable; **false** otherwise. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. If the operation is successful, **err** is **undefined**. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -1641,7 +1723,17 @@ try {
 setCharacteristicChangeIndication(characteristic: BLECharacteristic, enable: boolean): Promise<void>
 ```
 
-Enables or disables indication of a characteristic when value changed.
+Sets whether to enable the client to receive characteristic change indications from the server. This API uses a promise to return the result.
+
+<br>- You need to call [getServices](#getservices-1) to obtain all services supported by the server, and ensure that the UUID of the specified characteristic is included. <br>- The server can send change indications only if the specified characteristic contains the UUID (00002902-0000-1000-8000-00805f9b34fb) of the Client Characteristic Configuration descriptor. <br>- If **enable** is set to **true**, the system Bluetooth service automatically writes the Client Characteristic Configuration descriptor to the server to enable the change indication function. <br>- If **enable** is set to **false**, the system Bluetooth service automatically writes the Client Characteristic Configuration descriptor to the server to disable the change indication function. <br>- You can call [on('BLECharacteristicChange')](#onblecharacteristicchange) to subscribe to characteristic change indications of the server. <br>- When receiving a characteristic change indication from the server, the client does not need to send a response as this will be done by the Bluetooth service. <br>- You can call the following APIs only after receiving an asynchronous callback: [readCharacteristicValue](#readcharacteristicvalue-1),
+
+[readDescriptorValue](#readdescriptorvalue-1),
+
+[writeCharacteristicValue](#writecharacteristicvalue-1),
+
+[writeDescriptorValue](#writedescriptorvalue-1),
+
+[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1), and [setCharacteristicChangeIndication](#setcharacteristicchangeindication-1).
 
 **Since:** 10
 
@@ -1659,14 +1751,14 @@ Enables or disables indication of a characteristic when value changed.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| characteristic | [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) | Yes | Indicates the characteristic to indicate. |
-| enable | boolean | Yes | Specifies whether to enable indication of the characteristic. The value `true` indicates that indication is enabled, and the value `false` indicates that indication is disabled. |
+| characteristic | [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) | Yes | Characteristic of the server. |
+| enable | boolean | Yes | Whether to enable characteristic change indication. <br>**true** to enable; **false** otherwise. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 
@@ -1714,7 +1806,17 @@ setCharacteristicChangeNotification(
     ): void
 ```
 
-Enables or disables notification of a characteristic when value changed.
+Sets whether to enable the client to receive characteristic change notifications from the server. This API uses an asynchronous callback to return the result.
+
+<br>- You need to call [getServices](#getservices-1) to obtain all services supported by the server, and ensure that the UUID of the specified characteristic is included. <br>- The server can send change notifications only if the specified characteristic contains the UUID (00002902-0000- 1000-8000-00805f9b34fb) of the Client Characteristic Configuration descriptor. <br>- If **enable** is set to **true**, the system Bluetooth service automatically writes the Client Characteristic Configuration descriptor to the server to enable the change notification function. <br>- If **enable** is set to **false**, the system Bluetooth service automatically writes the Client Characteristic Configuration descriptor to the server to disable the change notification function. <br>- You can call [on('BLECharacteristicChange')](#onblecharacteristicchange) to subscribe to characteristic change notifications of the server. <br>- The client does not need to send a response when receiving a characteristic change notification from the server. <br>- You can call the following APIs only after receiving an asynchronous callback: [readCharacteristicValue](#readcharacteristicvalue-1),
+
+[readDescriptorValue](#readdescriptorvalue-1),
+
+[writeCharacteristicValue](#writecharacteristicvalue-1),
+
+[writeDescriptorValue](#writedescriptorvalue-1),
+
+[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1), and [setCharacteristicChangeIndication](#setcharacteristicchangeindication-1).
 
 **Since:** 10
 
@@ -1732,9 +1834,9 @@ Enables or disables notification of a characteristic when value changed.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| characteristic | [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) | Yes | Indicates the characteristic to indicate. |
-| enable | boolean | Yes | Specifies whether to enable indication of the characteristic. The value `true` indicates that notification is enabled, and the value `false` indicates that indication is disabled. |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | the callback of setCharacteristicChangeNotification. |
+| characteristic | [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) | Yes | Characteristic of the server. |
+| enable | boolean | Yes | Whether to enable characteristic change notification. <br>**true** to enable; **false** otherwise. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. If the operation is successful, **err** is **undefined**. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -1784,7 +1886,17 @@ try {
 setCharacteristicChangeNotification(characteristic: BLECharacteristic, enable: boolean): Promise<void>
 ```
 
-Enables or disables indication of a characteristic when value changed.
+Sets whether to enable the client to receive characteristic change notifications from the server. This API uses a promise to return the result.
+
+<br>- You need to call [getServices](#getservices-1) to obtain all services supported by the server, and ensure that the UUID of the specified characteristic is included. <br>- The server can send change notifications only if the specified characteristic contains the UUID (00002902-0000- 1000-8000-00805f9b34fb) of the Client Characteristic Configuration descriptor. <br>- If **enable** is set to **true**, the system Bluetooth service automatically writes the Client Characteristic Configuration descriptor to the server to enable the change notification function. <br>- If **enable** is set to **false**, the system Bluetooth service automatically writes the Client Characteristic Configuration descriptor to the server to disable the change notification function. <br>- You can call [on('BLECharacteristicChange')](#onblecharacteristicchange) to subscribe to characteristic change notifications of the server. <br>- The client does not need to send a response when receiving a characteristic change notification from the server. <br>- You can call the following APIs only after receiving an asynchronous callback: [readCharacteristicValue](#readcharacteristicvalue-1),
+
+[readDescriptorValue](#readdescriptorvalue-1),
+
+[writeCharacteristicValue](#writecharacteristicvalue-1),
+
+[writeDescriptorValue](#writedescriptorvalue-1),
+
+[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1), and [setCharacteristicChangeIndication](#setcharacteristicchangeindication-1).
 
 **Since:** 10
 
@@ -1802,14 +1914,14 @@ Enables or disables indication of a characteristic when value changed.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| characteristic | [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) | Yes | Indicates the characteristic to indicate. |
-| enable | boolean | Yes | Specifies whether to enable indication of the characteristic. The value `true` indicates that indication is enabled, and the value `false` indicates that indication is disabled. |
+| characteristic | [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) | Yes | Characteristic of the server. |
+| enable | boolean | Yes | Whether to enable characteristic change notification. <br>**true** to enable; **false** otherwise. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 
@@ -1853,7 +1965,9 @@ try {
 setPhy(phyValue: PhyValue): Promise<void>
 ```
 
-Set the preferred phy associated with the connection. Whether the phy value will be changed depends on the strategy of the Bluetooth chip. A successful call to this interface does not guarantee that the chip's phy value has been successfully set.
+Sets the physical channel type of the link on the client. This API uses a promise to return the result.
+
+<br>- This method can be called only after the [connect](#connect) method is called to initiate a connection and the connection is successful. <br>- After the client calls **setPhy** to set the physical channel type, the underlying layer will perform negotiation and produce the physical channel type supported by both the client and device based on the capabilities of the device. For example, if the server supports and sets [BLE_PHY_2M](arkts-connectivity-ble-blephy-e.md), but the device supports only [BLE_PHY_1M](arkts-connectivity-ble-blephy-e.md), the final type remains [BLE_PHY_1M](arkts-connectivity-ble-blephy-e.md). <br>- You can obtain the negotiated physical channel type by subscribing to the [onBlePhyUpdate](arkts-connectivity-ble-gattserver-i.md#onblephyupdate) event.
 
 **Since:** 23
 
@@ -1869,13 +1983,13 @@ Set the preferred phy associated with the connection. Whether the phy value will
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| phyValue | [PhyValue](arkts-connectivity-ble-phyvalue-i.md) | Yes | Indicates the phy to set. |
+| phyValue | [PhyValue](arkts-connectivity-ble-phyvalue-i.md) | Yes | Physical channel type of the link. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Promise used to return the result. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 
@@ -1908,7 +2022,9 @@ try {
 updateConnectionParam(param: ConnectionParam): Promise<void>
 ```
 
-Update the connection parameters of the current GATT link to save power or improve transmission performance.
+Initiates a connection parameter update request to the peer device. After this API is successfully called, the data transmission speed with the peer device can be switched. This API uses a promise to return the result.
+
+<br>- You can call this API only after the GATT profile is connected by calling [connect](#connect). <br>- If this API is not called, the default connection parameter type is [ble.ConnectionParam.BALANCED](arkts-connectivity-ble-connectionparam-e.md).
 
 **Since:** 22
 
@@ -1924,13 +2040,13 @@ Update the connection parameters of the current GATT link to save power or impro
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| param | [ConnectionParam](arkts-connectivity-ble-connectionparam-e.md) | Yes | GATT connection parameters. |
+| param | [ConnectionParam](arkts-connectivity-ble-connectionparam-e.md) | Yes | Connection parameter type. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Promise used to return the result. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 
@@ -1965,7 +2081,17 @@ writeCharacteristicValue(
     ): void
 ```
 
-Writes the characteristic of a BLE peripheral device.
+Writes a value to the specified characteristic. This API uses an asynchronous callback to return the result.
+
+<br>- You need to call [getServices](#getservices-1) to obtain all services supported by the server, and ensure that the UUID of the specified characteristic is included. Otherwise, the write operation will fail. <br>- You can call the following APIs only after receiving an asynchronous callback: [readCharacteristicValue](#readcharacteristicvalue-1),
+
+[readDescriptorValue](#readdescriptorvalue-1),
+
+[writeCharacteristicValue](#writecharacteristicvalue-1),
+
+[writeDescriptorValue](#writedescriptorvalue-1),
+
+[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1), and [setCharacteristicChangeIndication](#setcharacteristicchangeindication-1). <br>- The length of the characteristic data that can be written by an application at a time is limited to (MTU – 3) bytes. You can call the [setBLEMtuSize](#setblemtusize) API to specify the MTU size as required, and then change the length of the characteristic data that can be written by an application at a time.
 
 **Since:** 10
 
@@ -1983,9 +2109,9 @@ Writes the characteristic of a BLE peripheral device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| characteristic | [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) | Yes | Indicates the characteristic to write. |
-| writeType | [GattWriteType](arkts-connectivity-ble-gattwritetype-e.md) | Yes | Write type of the characteristic. |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. |
+| characteristic | [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) | Yes | Characteristic to write. |
+| writeType | [GattWriteType](arkts-connectivity-ble-gattwritetype-e.md) | Yes | Write mode. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. If the write operation is successful, **err** is **undefined**. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -2043,7 +2169,17 @@ try {
 writeCharacteristicValue(characteristic: BLECharacteristic, writeType: GattWriteType): Promise<void>
 ```
 
-Writes the characteristic of a BLE peripheral device.
+Writes a value to the specified characteristic. This API uses a promise to return the result.
+
+<br>- You need to call [getServices](#getservices-1) to obtain all services supported by the server, and ensure that the UUID of the specified characteristic is included. Otherwise, the write operation will fail. <br>- You can call the following APIs only after receiving an asynchronous callback: [readCharacteristicValue](#readcharacteristicvalue-1),
+
+[readDescriptorValue](#readdescriptorvalue-1),
+
+[writeCharacteristicValue](#writecharacteristicvalue-1),
+
+[writeDescriptorValue](#writedescriptorvalue-1),
+
+[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1), and [setCharacteristicChangeIndication](#setcharacteristicchangeindication-1). <br>- The length of the characteristic data that can be written by an application at a time is limited to (MTU – 3) bytes. You can call the [setBLEMtuSize](#setblemtusize) API to specify the MTU size as required, and then change the length of the characteristic data that can be written by an application at a time.
 
 **Since:** 10
 
@@ -2061,14 +2197,14 @@ Writes the characteristic of a BLE peripheral device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| characteristic | [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) | Yes | Indicates the characteristic to write. |
-| writeType | [GattWriteType](arkts-connectivity-ble-gattwritetype-e.md) | Yes | Write type of the characteristic. |
+| characteristic | [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) | Yes | Characteristic to write. |
+| writeType | [GattWriteType](arkts-connectivity-ble-gattwritetype-e.md) | Yes | Write mode. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Promise used to return the result. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 
@@ -2124,7 +2260,7 @@ writeCharacteristicValue(
     ): Promise<void>
 ```
 
-Writes the characteristic of a BLE peripheral device.
+Writes the characteristic of a BLE peripheral device. This API uses a promise to return the result.
 
 **Since:** 26.1.0
 
@@ -2174,7 +2310,17 @@ Writes the characteristic of a BLE peripheral device.
 writeDescriptorValue(descriptor: BLEDescriptor, callback: AsyncCallback<void>): void
 ```
 
-Writes the descriptor of a BLE peripheral device.
+Writes data to the specified descriptor. This API uses an asynchronous callback to return the result.
+
+<br>- You need to call [getServices](#getservices-1) to obtain all services supported by the server, and ensure that the UUID of the specified descriptor is included. Otherwise, the write operation will fail. <br>- You can call the following APIs only after receiving an asynchronous callback: [readCharacteristicValue](#readcharacteristicvalue-1),
+
+[readDescriptorValue](#readdescriptorvalue-1),
+
+[writeCharacteristicValue](#writecharacteristicvalue-1),
+
+[writeDescriptorValue](#writedescriptorvalue-1),
+
+[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1), and [setCharacteristicChangeIndication](#setcharacteristicchangeindication-1). <br>- The length of the descriptor data that can be written by an application at a time is limited to (MTU – 3) bytes. You can call the [setBLEMtuSize](#setblemtusize) API to specify the MTU size as required, and then change the length of the descriptor that can be written by an application at a time. <br>- The Client Characteristic Configuration descriptor (UUID: 00002902-0000-1000-8000-00805f9b34fb) and Server Characteristic Configuration descriptor (UUID: 00002903-0000-1000-8000-00805f9b34fb) are exceptional cases. As per the Bluetooth standard, their data length is 2 bytes, and therefore the length of the content to be written must be set to 2 bytes.
 
 **Since:** 10
 
@@ -2192,8 +2338,8 @@ Writes the descriptor of a BLE peripheral device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| descriptor | [BLEDescriptor](arkts-connectivity-ble-bledescriptor-i.md) | Yes | Indicates the descriptor to write. |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. |
+| descriptor | [BLEDescriptor](arkts-connectivity-ble-bledescriptor-i.md) | Yes | Descriptor to write. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. If the write operation is successful, **err** is **undefined**. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -2245,7 +2391,17 @@ try {
 writeDescriptorValue(descriptor: BLEDescriptor): Promise<void>
 ```
 
-Writes the descriptor of a BLE peripheral device.
+Writes data to the specified descriptor. This API uses a promise to return the result.
+
+<br>- You need to call [getServices](#getservices-1) to obtain all services supported by the server, and ensure that the UUID of the specified descriptor is included. Otherwise, the write operation will fail. <br>- You can call the following APIs only after receiving an asynchronous callback: [readCharacteristicValue](#readcharacteristicvalue-1),
+
+[readDescriptorValue](#readdescriptorvalue-1),
+
+[writeCharacteristicValue](#writecharacteristicvalue-1),
+
+[writeDescriptorValue](#writedescriptorvalue-1),
+
+[setCharacteristicChangeNotification](#setcharacteristicchangenotification-1), and [setCharacteristicChangeIndication](#setcharacteristicchangeindication-1). <br>- The length of the descriptor data that can be written by an application at a time is limited to (MTU – 3) bytes. You can call the [setBLEMtuSize](#setblemtusize) API to specify the MTU size as required, and then change the length of the descriptor that can be written by an application at a time. <br>- The Client Characteristic Configuration descriptor (UUID: 00002902-0000-1000-8000-00805f9b34fb) and Server Characteristic Configuration descriptor (UUID: 00002903-0000-1000-8000-00805f9b34fb) are exceptional cases. As per the Bluetooth standard, their data length is 2 bytes, and therefore the length of the content to be written must be set to 2 bytes.
 
 **Since:** 10
 
@@ -2263,13 +2419,13 @@ Writes the descriptor of a BLE peripheral device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| descriptor | [BLEDescriptor](arkts-connectivity-ble-bledescriptor-i.md) | Yes | Indicates the descriptor to write. |
+| descriptor | [BLEDescriptor](arkts-connectivity-ble-bledescriptor-i.md) | Yes | Descriptor to write. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Promise used to return the result. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 

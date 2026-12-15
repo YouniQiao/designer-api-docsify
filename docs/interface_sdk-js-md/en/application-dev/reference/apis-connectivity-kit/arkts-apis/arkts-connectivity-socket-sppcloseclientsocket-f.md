@@ -12,7 +12,9 @@ import { socket } from '@kit.ConnectivityKit';
 function sppCloseClientSocket(socket: number): void
 ```
 
-Disables an spp client socket and releases related resources.
+Closes the specified client socket and disconnects the client from the server. This API can be used on both the client and server.
+
+<br>- To use this API on the client, make sure that a connection has been established successfully after [socket.sppConnect](arkts-connectivity-socket-sppconnect-f.md) is called. <br>- To use this API on the server, make sure that a connection has been established successfully after [socket.sppAccept](arkts-connectivity-socket-sppaccept-f.md) is called. <br>- If a socket connection is no longer needed, the application must disconnect the connection between the client and server by calling this API.
 
 **Since:** 10
 
@@ -24,7 +26,7 @@ Disables an spp client socket and releases related resources.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| socket | number | Yes | Indicates the client socket ID, returned by [sppAccept](arkts-connectivity-socket-sppaccept-f.md) or [sppConnect](arkts-connectivity-socket-sppconnect-f.md). |
+| socket | number | Yes | ID of the client socket. <br>You can obtain the value from the asynchronous callback returned after [socket.sppAccept](arkts-connectivity-socket-sppaccept-f.md) or [socket.sppConnect](arkts-connectivity-socket-sppconnect-f.md) is called. |
 
 **Error codes:**
 

@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function getCarKeyDfxData(): string
 ```
 
-Get the dfx data of car key.
+Obtains maintenance and debugging data of the car key, for example, maintenance and debugging data related to Bluetooth car key connection and pairing.
 
 **Since:** 26.0.0
 
@@ -28,7 +28,7 @@ Get the dfx data of car key.
 
 | Type | Description |
 | --- | --- |
-| string | Returns the dfx data in character string format. |
+| string | Maintenance and debugging data of the car key in the form of a character string. |
 
 **Error codes:**
 

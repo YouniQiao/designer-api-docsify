@@ -14,6 +14,8 @@ function stopSnoopCapture(): void
 
 停止HCI报文嗅探。
 
+调用此接口前，应用需要获取PRIVILEGE_MONITOR_RAW_BLUETOOTH_PACKETS特权。可通过调用[requestAuthorization](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-authorization-authorizationmanager-i.md#requestauthorization)请求授权。
+
 **起始版本：** 26.1.0
 
 **需要权限：** ohos.permission.ACCESS_BLUETOOTH

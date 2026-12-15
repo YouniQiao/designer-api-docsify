@@ -193,7 +193,6 @@ import { wifiManager } from '@kit.ConnectivityKit';
 | [HotspotConfig](arkts-connectivity-wifimanager-hotspotconfig-i-sys.md) | Represents the hotspot configuration. |
 | [IpConfig](arkts-connectivity-wifimanager-ipconfig-i-sys.md) | Represents IP configuration information. |
 | [Ipv6Config](arkts-connectivity-wifimanager-ipv6config-i-sys.md) | Wi-Fi Ipv6 configuration information. |
-| [SpecialWifiInfo](arkts-connectivity-wifimanager-specialwifiinfo-i-sys.md) | Special Wi-Fi info |
 | [StationInfo](arkts-connectivity-wifimanager-stationinfo-i-sys.md) | Represents the station information. This information contains details about the device that is connected to Wi-Fi. |
 | [WifiDeviceConfig](arkts-connectivity-wifimanager-wifideviceconfig-i-sys.md) | Represents the Wi-Fi configuration information. |
 | [WifiLinkedInfo](arkts-connectivity-wifimanager-wifilinkedinfo-i-sys.md) | Wi-Fi connection information. |

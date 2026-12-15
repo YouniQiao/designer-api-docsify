@@ -42,7 +42,7 @@ disconnect(deviceId: string): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **错误码：**
 
@@ -78,7 +78,7 @@ try {
 getPhoneBookAccessAuthorization(deviceId: string, callback: AsyncCallback<AccessAuthorization>): void
 ```
 
-获取电话簿信息的访问权限。使用Callback异步回调。
+获取电话簿信息的访问权限。使用callback异步回调。
 
 **起始版本：** 11
 
@@ -94,7 +94,7 @@ getPhoneBookAccessAuthorization(deviceId: string, callback: AsyncCallback<Access
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示远端设备地址，例如："11:22:33:44:55:66"。 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[AccessAuthorization](arkts-connectivity-pbap-accessauthorization-t-sys.md)&gt; | 是 | 回调函数。当获取成功，err为undefined，否则为错误对象。 |
 
 **错误码：**
@@ -149,13 +149,13 @@ getPhoneBookAccessAuthorization(deviceId: string): Promise<AccessAuthorization>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;[AccessAuthorization](arkts-connectivity-pbap-accessauthorization-t-sys.md)&gt; | 以Promise的形式返回结果。如果成功，err为undefined，否则为错误对象。 |
+| Promise&lt;[AccessAuthorization](arkts-connectivity-pbap-accessauthorization-t-sys.md)&gt; | Promise对象，返回电话簿信息的访问权限。 |
 
 **错误码：**
 
@@ -193,7 +193,7 @@ try {
 getShareType(deviceId: string, callback: AsyncCallback<ShareType>): void
 ```
 
-获取电话簿信息的共享类型。使用Callback异步回调。
+获取电话簿信息的共享类型。使用callback异步回调。
 
 **起始版本：** 11
 
@@ -209,7 +209,7 @@ getShareType(deviceId: string, callback: AsyncCallback<ShareType>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示远端设备地址，例如："11:22:33:44:55:66"。 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[ShareType](arkts-connectivity-pbap-sharetype-e-sys.md)&gt; | 是 | 回调函数。当获取成功，err为undefined，否则为错误对象。 |
 
 **错误码：**
@@ -264,13 +264,13 @@ getShareType(deviceId: string): Promise<ShareType>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;[ShareType](arkts-connectivity-pbap-sharetype-e-sys.md)&gt; | 以Promise的形式返回结果。如果成功，err为undefined，否则为错误对象。 |
+| Promise&lt;[ShareType](arkts-connectivity-pbap-sharetype-e-sys.md)&gt; | Promise对象，返回电话簿信息的共享类型。 |
 
 **错误码：**
 
@@ -312,7 +312,7 @@ setPhoneBookAccessAuthorization(
     ): void
 ```
 
-Set the phone book access authorization.
+设置电话簿信息的访问权限。使用callback异步回调。
 
 **起始版本：** 11
 
@@ -328,9 +328,9 @@ Set the phone book access authorization.
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| authorization | [AccessAuthorization](arkts-connectivity-pbap-accessauthorization-t-sys.md) | 是 | Indicates the permission. |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | 是 | the callback result. |
+| deviceId | string | 是 | 表示远端设备地址，例如："11:22:33:44:55:66"。 |
+| authorization | [AccessAuthorization](arkts-connectivity-pbap-accessauthorization-t-sys.md) | 是 | 表示访问权限枚举值。 |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | 是 | 回调函数。当设置成功，err为undefined，否则为错误对象。 |
 
 **错误码：**
 
@@ -384,14 +384,14 @@ setPhoneBookAccessAuthorization(deviceId: string, authorization: AccessAuthoriza
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示远端设备地址，例如："11:22:33:44:55:66"。 |
 | authorization | [AccessAuthorization](arkts-connectivity-pbap-accessauthorization-t-sys.md) | 是 | 表示访问权限枚举值。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | 以Promise的形式返回结果。如果成功，err为undefined，否则为错误对象。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
@@ -429,7 +429,7 @@ try {
 setShareType(deviceId: string, type: ShareType, callback: AsyncCallback<void>): void
 ```
 
-设置电话簿信息的共享类型。使用Callback异步回调。
+设置电话簿信息的共享类型。使用callback异步回调。
 
 **起始版本：** 11
 
@@ -445,7 +445,7 @@ setShareType(deviceId: string, type: ShareType, callback: AsyncCallback<void>): 
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示远端设备地址，例如："11:22:33:44:55:66"。 |
 | type | [ShareType](arkts-connectivity-pbap-sharetype-e-sys.md) | 是 | 表示共享类型的枚举值。 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | 是 | 回调函数。当设置成功，err为undefined，否则为错误对象。 |
 
@@ -501,14 +501,14 @@ setShareType(deviceId: string, type: ShareType): Promise<void>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示远端设备地址，例如："11:22:33:44:55:66"。 |
 | type | [ShareType](arkts-connectivity-pbap-sharetype-e-sys.md) | 是 | 表示共享类型的枚举值。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | 以Promise的形式返回结果。如果成功，err为undefined，否则为错误对象。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 

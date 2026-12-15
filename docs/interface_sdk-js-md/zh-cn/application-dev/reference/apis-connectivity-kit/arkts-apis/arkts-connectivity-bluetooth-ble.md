@@ -1,8 +1,10 @@
 # @ohos.bluetooth.ble(蓝牙ble模块)
 
-本模块提供了基于低功耗蓝牙（Bluetooth Low Energy，BLE）技术的蓝牙能力，支持发起BLE扫描、发送BLE广播报文、以及基于通用属性协议（Generic Attribute Profile，GATT）的连接和传输数据。适用于智能穿戴设备、健康监测、物联网设备互联等低功耗短距离无线通信场景，有助于降低设备功耗、延长续航时间。
+本模块提供了基于低功耗蓝牙（Bluetooth Low Energy，[BLE](../../../connectivity/bluetooth/terminology.md#ble)）技术的蓝牙能力，支持发起BLE扫描、发送BLE广播报文、以及基于通用属性协议（Generic Attribute Profile，[GATT](../../../connectivity/bluetooth/terminology.md#gatt)）的连接和传输数据。适用于智能穿戴设备、健康监测、物联网设备互联等低功耗短距离无线通信场景，有助于降低设备功耗、延长续航时间。
 
-接口中涉及的UUID服务，可以通过工具函数[util.generateRandomUUID](../../apis-arkts/arkts-apis/arkts-arkts-util-generaterandomuuid-f.md)生成。
+> **说明：** 
+> 
+> - 接口中涉及的[UUID](../../../connectivity/bluetooth/terminology.md#uuid)服务，可以通过工具函数[util.generateRandomUUID](../../apis-arkts/arkts-apis/arkts-arkts-util-generaterandomuuid-f.md)生成。
 
 **起始版本：** 10
 
@@ -26,22 +28,22 @@ import { ble } from '@kit.ConnectivityKit';
 | [createGattClientDevice](arkts-connectivity-ble-creategattclientdevice-f.md#creategattclientdevice-1) | 创建[GattClientDevice](arkts-connectivity-ble-gattclientdevice-i.md)实例，表示GATT连接中的client端。 |
 | [createGattClientDevice](arkts-connectivity-ble-creategattclientdevice-f.md#creategattclientdevice-2) | 创建[GattClientDevice](arkts-connectivity-ble-gattclientdevice-i.md)实例，表示GATT连接中的client端，可通过[GattSetting](arkts-connectivity-ble-gattsetting-i.md)设置GATT连接参数。 |
 | [createGattServer](arkts-connectivity-ble-creategattserver-f.md#creategattserver-1) | 创建[GattServer](arkts-connectivity-ble-gattserver-i.md)实例，表示GATT连接中的server端。 |
-| [disableAdvertising](arkts-connectivity-ble-disableadvertising-f.md#disableadvertising-1) | 停止指定标识的BLE广播。使用Callback异步回调。 |
+| [disableAdvertising](arkts-connectivity-ble-disableadvertising-f.md#disableadvertising-1) | 停止指定标识的BLE广播。使用callback异步回调。 |
 | [disableAdvertising](arkts-connectivity-ble-disableadvertising-f.md#disableadvertising-2) | 停止指定标识的BLE广播。使用Promise异步回调。 |
-| [enableAdvertising](arkts-connectivity-ble-enableadvertising-f.md#enableadvertising-1) | 重新启动指定标识的BLE广播。使用Callback异步回调。 |
+| [enableAdvertising](arkts-connectivity-ble-enableadvertising-f.md#enableadvertising-1) | 重新启动指定标识的BLE广播。使用callback异步回调。 |
 | [enableAdvertising](arkts-connectivity-ble-enableadvertising-f.md#enableadvertising-2) | 重新启动指定标识的BLE广播。使用Promise异步回调。 |
 | [getConnectedBLEDevices](arkts-connectivity-ble-getconnectedbledevices-f.md#getconnectedbledevices-1) | 获取和本机设备已连接GATT的BLE设备集合。 |
 | [getConnectedBLEDevices](arkts-connectivity-ble-getconnectedbledevices-f.md#getconnectedbledevices-2) | 根据指定的本机设备Profile协议类型，获取和本机设备已连接GATT的BLE设备集合。 |
 | [off('advertisingStateChange')](arkts-connectivity-ble-off-f.md#offadvertisingstatechange) | 取消订阅BLE广播状态。广播停止或启动将不再收到通知。 |
 | [off('BLEDeviceFind')](arkts-connectivity-ble-off-f.md#offbledevicefind) | 取消订阅BLE设备扫描结果上报事件。 |
-| [on('advertisingStateChange')](arkts-connectivity-ble-on-f.md#onadvertisingstatechange) | 订阅BLE广播状态。使用Callback异步回调。 |
-| [on('BLEDeviceFind')](arkts-connectivity-ble-on-f.md#onbledevicefind) | 订阅BLE设备扫描结果上报事件。使用Callback异步回调。 |
+| [on('advertisingStateChange')](arkts-connectivity-ble-on-f.md#onadvertisingstatechange) | 订阅BLE广播状态。使用callback异步回调。 |
+| [on('BLEDeviceFind')](arkts-connectivity-ble-on-f.md#onbledevicefind) | 订阅BLE设备扫描结果上报事件。使用callback异步回调。 |
 | [startAdvertising](arkts-connectivity-ble-startadvertising-f.md#startadvertising-1) | 开始发送BLE广播报文。 |
-| [startAdvertising](arkts-connectivity-ble-startadvertising-f.md#startadvertising-2) | 首次启动发送BLE广播报文。使用Callback异步回调。 |
+| [startAdvertising](arkts-connectivity-ble-startadvertising-f.md#startadvertising-2) | 首次启动发送BLE广播报文。使用callback异步回调。 |
 | [startAdvertising](arkts-connectivity-ble-startadvertising-f.md#startadvertising-3) | 首次启动发送BLE广播报文。使用Promise异步回调。 |
 | [startBLEScan](arkts-connectivity-ble-startblescan-f.md#startblescan-1) | 发起BLE扫描流程。 |
 | [stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md#stopadvertising-1) | 停止发送BLE广播报文。 |
-| [stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md#stopadvertising-2) | 完全停止发送BLE广播。使用Callback异步回调。 |
+| [stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md#stopadvertising-2) | 完全停止发送BLE广播。使用callback异步回调。 |
 | [stopAdvertising](arkts-connectivity-ble-stopadvertising-f.md#stopadvertising-3) | 完全停止发送BLE广播。使用Promise异步回调。 |
 | [stopBLEScan](arkts-connectivity-ble-stopblescan-f.md#stopblescan-1) | 停止BLE扫描流程。 |
 
@@ -87,7 +89,7 @@ import { ble } from '@kit.ConnectivityKit';
 | --- | --- |
 | [GattClientDevice](arkts-connectivity-ble-gattclientdevice-i-sys.md) | GATT客户端类，提供了和服务端进行连接和数据传输等操作方法。 |
 | [GattRspContext](arkts-connectivity-ble-gattrspcontext-i-sys.md) | client端调用[writeCharacteristicValueWithContext](arkts-connectivity-ble-gattclientdevice-i-sys.md#writecharacteristicvaluewithcontext)等接口并接收到server端的回复消息后，蓝牙子系统上报给应用的信息。 |
-| [ScanEnhanceMode](arkts-connectivity-ble-scanenhancemode-i-sys.md) | Describes the configuration of scan enhance mode. |
+| [ScanEnhanceMode](arkts-connectivity-ble-scanenhancemode-i-sys.md) | 描述扫描增强模式的配置。 |
 | [ScanFilter](arkts-connectivity-ble-scanfilter-i-sys.md) | 扫描BLE广播的过滤条件，只有符合该条件的广播报文才会上报。 |
 | [ScanOptions](arkts-connectivity-ble-scanoptions-i-sys.md) | BLE扫描的配置参数。 |
 <!--DelEnd-->

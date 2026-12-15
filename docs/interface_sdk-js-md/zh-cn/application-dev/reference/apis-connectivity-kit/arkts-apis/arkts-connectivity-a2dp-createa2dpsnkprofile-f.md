@@ -12,7 +12,7 @@ import { a2dp } from '@kit.ConnectivityKit';
 function createA2dpSnkProfile(): A2dpSinkProfile
 ```
 
-创建a2dp sink实例。
+创建蓝牙媒体[A2DP Sink](../../../connectivity/bluetooth/terminology.md#a2dp-sink)实例。通过该实例，可以调用本端作为A2DP Sink设备时所需的各项方法。
 
 **起始版本：** 26.0.1
 
@@ -26,7 +26,7 @@ function createA2dpSnkProfile(): A2dpSinkProfile
 
 | 类型 | 说明 |
 | --- | --- |
-| [A2dpSinkProfile](arkts-connectivity-a2dp-a2dpsinkprofile-i-sys.md) | 返回profile的实例。 |
+| [A2dpSinkProfile](arkts-connectivity-a2dp-a2dpsinkprofile-i-sys.md) | 返回蓝牙媒体音频接收端实例。 |
 
 **错误码：**
 

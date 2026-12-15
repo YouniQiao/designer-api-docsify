@@ -20,7 +20,7 @@ enum DeviceType
 DEVICE_TYPE_CAR = 1
 ```
 
-汽车。&lt;br/
+汽车。
 
 **起始版本：** 12
 
@@ -38,7 +38,7 @@ DEVICE_TYPE_CAR = 1
 DEVICE_TYPE_DEFAULT = 0
 ```
 
-默认设备类型，与原类型一致。&lt;br/
+默认设备类型，与原类型一致。
 
 **起始版本：** 12
 
@@ -56,7 +56,7 @@ DEVICE_TYPE_DEFAULT = 0
 DEVICE_TYPE_GLASSES = 4
 ```
 
-眼镜。&lt;br/
+眼镜。
 
 **起始版本：** 12
 
@@ -74,7 +74,7 @@ DEVICE_TYPE_GLASSES = 4
 DEVICE_TYPE_HEADSET = 2
 ```
 
-耳机。&lt;br/
+耳机。
 
 **起始版本：** 12
 
@@ -92,7 +92,7 @@ DEVICE_TYPE_HEADSET = 2
 DEVICE_TYPE_HEARING = 3
 ```
 
-助听器&lt;br/
+助听器。
 
 **起始版本：** 12
 
@@ -110,7 +110,7 @@ DEVICE_TYPE_HEARING = 3
 DEVICE_TYPE_OTHERS = 7
 ```
 
-其他设备。&lt;br/
+其他设备。
 
 **起始版本：** 12
 
@@ -128,7 +128,7 @@ DEVICE_TYPE_OTHERS = 7
 DEVICE_TYPE_SPEAKER = 6
 ```
 
-音响。&lt;br/
+音响。
 
 **起始版本：** 12
 
@@ -146,7 +146,7 @@ DEVICE_TYPE_SPEAKER = 6
 DEVICE_TYPE_WATCH = 5
 ```
 
-手表。&lt;br/
+手表。
 
 **起始版本：** 12
 

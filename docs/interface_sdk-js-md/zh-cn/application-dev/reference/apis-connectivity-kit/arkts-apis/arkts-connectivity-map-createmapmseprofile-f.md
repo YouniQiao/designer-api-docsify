@@ -12,7 +12,7 @@ import { map } from '@kit.ConnectivityKit';
 function createMapMseProfile(): MapMseProfile
 ```
 
-创建蓝牙消息访问协议中的MSE实例。通过该实例可使用本端作为MSE设备时提供的接口，如：获取和其他设备间的蓝牙消息服务连接状态。适用于蓝牙消息同步、车载蓝牙消息查看等场景。
+创建蓝牙消息访问协议中的[MSE](../../../connectivity/bluetooth/terminology.md#mse)实例。通过该实例可使用本端作为MSE设备时提供的接口，如：获取和其他设备间的蓝牙消息服务连接状态。适用于蓝牙消息同步、车载蓝牙消息查看等场景。
 
 **起始版本：** 11
 

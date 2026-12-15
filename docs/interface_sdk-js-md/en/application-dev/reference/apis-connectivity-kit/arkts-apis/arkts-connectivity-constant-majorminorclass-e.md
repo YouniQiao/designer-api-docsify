@@ -4,7 +4,7 @@
 export enum MajorMinorClass
 ```
 
-The enum of major minor class of a bluetooth device.
+Enumerates the Bluetooth device subclasses, which are further subdivided based on [MajorClass](arkts-connectivity-constant-majorclass-e.md). This is a standard field in the Bluetooth protocol.
 
 **Since:** 10
 
@@ -74,7 +74,7 @@ Audio or video headphones.
 AUDIO_VIDEO_HIFI_AUDIO = 0x0428
 ```
 
-High-fidelity speaker device.
+High-fidelity audio or video device.
 
 **Since:** 10
 
@@ -172,7 +172,7 @@ Video cassette recording (VCR) device.
 AUDIO_VIDEO_VIDEO_CAMERA = 0x0430
 ```
 
-Camera.
+Video camera.
 
 **Since:** 10
 
@@ -186,7 +186,7 @@ Camera.
 AUDIO_VIDEO_VIDEO_CONFERENCING = 0x0440
 ```
 
-Video conferencing device.
+Video conference device.
 
 **Since:** 10
 
@@ -200,7 +200,7 @@ Video conferencing device.
 AUDIO_VIDEO_VIDEO_DISPLAY_AND_LOUDSPEAKER = 0x043C
 ```
 
-Video display or loudspeaker.
+Video device with a display and speaker.
 
 **Since:** 10
 
@@ -214,7 +214,7 @@ Video display or loudspeaker.
 AUDIO_VIDEO_VIDEO_GAMING_TOY = 0x0448
 ```
 
-Audio or video gaming toy.
+Video gaming toy.
 
 **Since:** 10
 
@@ -228,7 +228,7 @@ Audio or video gaming toy.
 AUDIO_VIDEO_VIDEO_MONITOR = 0x0438
 ```
 
-Audio or video monitor.
+Video monitor.
 
 **Since:** 10
 
@@ -340,7 +340,7 @@ Tablet.
 COMPUTER_UNCATEGORIZED = 0x0100
 ```
 
-The Minor Device Class field Computer Major Class
+Unclassified computer.
 
 **Since:** 10
 
@@ -480,7 +480,7 @@ Medication monitor.
 HEALTH_PEAK_FLOW_MONITOR = 0x0928
 ```
 
-Hygrometer.
+Peak flow monitor.
 
 **Since:** 10
 
@@ -564,7 +564,7 @@ Thermometer.
 HEALTH_UNCATEGORIZED = 0x0900
 ```
 
-Minor Device Class field - Health
+Unclassified health devices.
 
 **Since:** 10
 
@@ -648,7 +648,7 @@ Imaging scanner.
 IMAGING_UNCATEGORIZED = 0x0600
 ```
 
-Imaging Major Class
+Unclassified imaging device.
 
 **Since:** 10
 
@@ -662,7 +662,7 @@ Imaging Major Class
 NETWORK_17_TO_33_UTILIZED = 0x0340
 ```
 
-Device used on network 17 to 33.
+Network device with a network load of 17% to 33%.
 
 **Since:** 10
 
@@ -676,7 +676,7 @@ Device used on network 17 to 33.
 NETWORK_1_TO_17_UTILIZED = 0x0320
 ```
 
-Device used on network 1 to 17.
+Network device with a network load of 1% to 17%.
 
 **Since:** 10
 
@@ -690,7 +690,7 @@ Device used on network 1 to 17.
 NETWORK_33_TO_50_UTILIZED = 0x0360
 ```
 
-Device used on network 33 to 50.
+Network device with a network load of 33% to 50%.
 
 **Since:** 10
 
@@ -704,7 +704,7 @@ Device used on network 33 to 50.
 NETWORK_60_TO_67_UTILIZED = 0x0380
 ```
 
-Device used on network 60 to 67.
+Network device with a network load of 60% to 67%.
 
 **Since:** 10
 
@@ -718,7 +718,7 @@ Device used on network 60 to 67.
 NETWORK_67_TO_83_UTILIZED = 0x03A0
 ```
 
-Device used on network 67 to 83.
+Network device with a network load of 67% to 83%.
 
 **Since:** 10
 
@@ -732,7 +732,7 @@ Device used on network 67 to 83.
 NETWORK_83_TO_99_UTILIZED = 0x03C0
 ```
 
-Device used on network 83 to 99.
+Network device with a network load of 83% to 99%.
 
 **Since:** 10
 
@@ -746,7 +746,7 @@ Device used on network 83 to 99.
 NETWORK_FULLY_AVAILABLE = 0x0300
 ```
 
-LAN/Network Access Point Major Class
+Network device with a network load of 0%.
 
 **Since:** 10
 
@@ -760,7 +760,7 @@ LAN/Network Access Point Major Class
 NETWORK_NO_SERVICE = 0x03E0
 ```
 
-Device without network service.
+Network device with a network load of 100%.
 
 **Since:** 10
 
@@ -858,7 +858,7 @@ Peripheral joystick.
 PERIPHERAL_KEYBOARD = 0x0540
 ```
 
-Keyboard device.
+Peripheral keyboard.
 
 **Since:** 10
 
@@ -886,7 +886,7 @@ Keyboard pointing device.
 PERIPHERAL_NON_KEYBOARD_NON_POINTING = 0x0500
 ```
 
-Peripheral Major Class
+Non-keyboard or non-pointing peripheral device.
 
 **Since:** 10
 
@@ -1040,7 +1040,7 @@ Smartphone.
 PHONE_UNCATEGORIZED = 0x0200
 ```
 
-Phone Major Class
+Unclassified mobile phone.
 
 **Since:** 10
 
@@ -1110,7 +1110,7 @@ Toy robot.
 TOY_UNCATEGORIZED = 0x0800
 ```
 
-Minor Device Class field - Toy Major Class
+Unclassified toy.
 
 **Since:** 10
 
@@ -1166,7 +1166,7 @@ Wearable helmet.
 WEARABLE_JACKET = 0x070C
 ```
 
-Smart jacket.
+Wearable jacket.
 
 **Since:** 10
 
@@ -1194,7 +1194,7 @@ Wearable pager.
 WEARABLE_UNCATEGORIZED = 0x0700
 ```
 
-Wearable Major Class
+Unclassified wearable device.
 
 **Since:** 10
 

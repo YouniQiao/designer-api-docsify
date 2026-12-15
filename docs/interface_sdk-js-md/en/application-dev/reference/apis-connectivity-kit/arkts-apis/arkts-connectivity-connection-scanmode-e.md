@@ -4,7 +4,7 @@
 enum ScanMode
 ```
 
-The enum of BR scan mode.
+Enumerates the scan modes. The mode determines whether the device is discoverable or connectable.
 
 **Since:** 10
 
@@ -18,7 +18,7 @@ The enum of BR scan mode.
 SCAN_MODE_CONNECTABLE = 1
 ```
 
-Indicates the scan mode is connectable
+Connectable.
 
 **Since:** 10
 
@@ -34,7 +34,7 @@ Indicates the scan mode is connectable
 SCAN_MODE_CONNECTABLE_GENERAL_DISCOVERABLE = 4
 ```
 
-Indicates the scan mode is connectable and general discoverable
+Connectable and generally discoverable.
 
 **Since:** 10
 
@@ -50,7 +50,7 @@ Indicates the scan mode is connectable and general discoverable
 SCAN_MODE_CONNECTABLE_LIMITED_DISCOVERABLE = 5
 ```
 
-Indicates the scan mode is connectable and limited discoverable
+Connectable and limited discoverable.
 
 **Since:** 10
 
@@ -66,7 +66,7 @@ Indicates the scan mode is connectable and limited discoverable
 SCAN_MODE_GENERAL_DISCOVERABLE = 2
 ```
 
-Indicates the scan mode is general discoverable
+Generally discoverable, and can be discovered for a long time.
 
 **Since:** 10
 
@@ -82,7 +82,7 @@ Indicates the scan mode is general discoverable
 SCAN_MODE_LIMITED_DISCOVERABLE = 3
 ```
 
-Indicates the scan mode is limited discoverable
+Limited discoverable, and discoverable for a certain period of time.
 
 **Since:** 10
 
@@ -98,7 +98,7 @@ Indicates the scan mode is limited discoverable
 SCAN_MODE_NONE = 0
 ```
 
-Indicates the scan mode is none
+Not discoverable or connectable.
 
 **Since:** 10
 

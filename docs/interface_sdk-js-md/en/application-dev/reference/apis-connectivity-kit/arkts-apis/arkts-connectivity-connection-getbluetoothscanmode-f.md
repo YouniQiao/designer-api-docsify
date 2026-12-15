@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function getBluetoothScanMode(): ScanMode
 ```
 
-Obtains the Bluetooth scanning mode of a device.
+Obtains the Bluetooth scan mode. Used together with [onScanModeChange](arkts-connectivity-connection-onscanmodechange-f.md#onscanmodechange-1), this API can listen for Bluetooth scan mode change events in real time.
 
 **Since:** 10
 
@@ -28,7 +28,7 @@ Obtains the Bluetooth scanning mode of a device.
 
 | Type | Description |
 | --- | --- |
-| [ScanMode](arkts-connectivity-connection-scanmode-e.md) | Returns the Bluetooth scanning mode. |
+| [ScanMode](arkts-connectivity-connection-scanmode-e.md) | Bluetooth scan mode. |
 
 **Error codes:**
 

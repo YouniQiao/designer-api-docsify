@@ -14,7 +14,7 @@ function notifyDialogResult(notifyDialogResultParams: NotifyDialogResultParams):
 
 将用户操作蓝牙对话框的行为通知给蓝牙服务。使用Promise异步回调。
 
-与API version 20开始支持的[access.enableBluetoothAsync](arkts-connectivity-access-enablebluetoothasync-f.md)搭配使用，应用申请开启蓝牙，调用该接口会将用户操作开关蓝牙对话框的行为通知给蓝牙服务。与API version 20开始支持的[access.disableBluetoothAsync](arkts-connectivity-access-disablebluetoothasync-f.md)搭配使用，应用申请关闭蓝牙，调用该接口会将用户操作开关蓝牙对话框的行为通知给蓝牙服务。
+<br>- 与API version 20开始支持的[access.enableBluetoothAsync](arkts-connectivity-access-enablebluetoothasync-f.md)搭配使用，应用申请开启蓝牙，调用该接口会将用户操作开关蓝牙对话框的行为通知给蓝牙服务。<br>- 与API version 20开始支持的[access.disableBluetoothAsync](arkts-connectivity-access-disablebluetoothasync-f.md)搭配使用，应用申请关闭蓝牙，调用该接口会将用户操作开关蓝牙对话框的行为通知给蓝牙服务。
 
 **起始版本：** 20
 

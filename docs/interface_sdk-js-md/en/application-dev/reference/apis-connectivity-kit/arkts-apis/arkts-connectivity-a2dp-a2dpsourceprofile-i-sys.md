@@ -4,7 +4,9 @@
 interface A2dpSourceProfile extends BaseProfile
 ```
 
-Manager a2dp source profile.
+Represents the [A2DP Source](../../../connectivity/bluetooth/terminology.md#a2dp-source) role in A2DP.
+
+<br>- The **A2dpSourceProfile** class is inherited from [BaseProfile](arkts-connectivity-baseprofile-baseprofile-i.md). Therefore, you can use the APIs in its parent class. <br>- Before using the APIs of this class, you need to construct an **A2dpSourceProfile** instance by calling [createA2dpSrcProfile](arkts-connectivity-a2dp-createa2dpsrcprofile-f.md). <br>- The counterpart of the A2DP Source role is the [A2DP Sink](../../../connectivity/bluetooth/terminology.md#a2dp-sink) role.
 
 **Inheritance/Implementation:** A2dpSourceProfile extends [BaseProfile](arkts-connectivity-a2dp-baseprofile-t.md)
 
@@ -26,7 +28,7 @@ import { a2dp } from '@kit.ConnectivityKit';
 connect(deviceId: string): void
 ```
 
-Initiate an A2DP connection to a remote device.
+Connects to an A2DP device.
 
 **Since:** 10
 
@@ -42,7 +44,7 @@ Initiate an A2DP connection to a remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Error codes:**
 
@@ -78,7 +80,7 @@ try {
 disableAbsoluteVolume(deviceId: string): Promise<void>
 ```
 
-Turn off the absolute volume switch.
+Disables the absolute volume capability for a device. Before using this API, use [isAbsoluteVolumeSupported](#isabsolutevolumesupported-2) to check whether the device supports the absolute volume capability. This API uses a promise to return the result.
 
 **Since:** 11
 
@@ -94,13 +96,13 @@ Turn off the absolute volume switch.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 
@@ -137,7 +139,7 @@ try {
 disableAbsoluteVolume(deviceId: string, callback: AsyncCallback<void>): void
 ```
 
-Turn off the absolute volume switch..
+Disables the absolute volume capability for a device. Before using this API, use [isAbsoluteVolumeSupported](#isabsolutevolumesupported-2) to check whether the device supports the absolute volume capability. This API uses an asynchronous callback to return the result.
 
 **Since:** 11
 
@@ -153,8 +155,8 @@ Turn off the absolute volume switch..
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | the callback result. |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. If the operation is successful, **err** is **undefined**. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -193,7 +195,7 @@ try {
 disableAutoPlay(deviceId: string, duration: number): Promise<void>
 ```
 
-Restriction devices to play music within `duration` milliseconds of connection.
+Disables auto play of music for the specified duration after a device is connected. This API uses a promise to return the result.
 
 **Since:** 12
 
@@ -209,14 +211,14 @@ Restriction devices to play music within `duration` milliseconds of connection.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| duration | number | Yes | Restricted duration <milliseconds>. Valid range is from 3000ms to 20000ms. |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
+| duration | number | Yes | Interception duration, in milliseconds. The value range is [3000, 20000]. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 
@@ -254,7 +256,7 @@ try {
 disconnect(deviceId: string): void
 ```
 
-Disconnect the A2DP connection with the remote device.
+Disconnects from an A2DP device.
 
 **Since:** 10
 
@@ -270,7 +272,7 @@ Disconnect the A2DP connection with the remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Error codes:**
 
@@ -306,7 +308,7 @@ try {
 enableAbsoluteVolume(deviceId: string): Promise<void>
 ```
 
-Turn on the absolute volume switch.
+Enables the absolute volume capability for a device. Before using this API, use [isAbsoluteVolumeSupported](#isabsolutevolumesupported-2) to check whether the device supports the absolute volume capability. This API uses a promise to return the result.
 
 **Since:** 11
 
@@ -322,13 +324,13 @@ Turn on the absolute volume switch.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 
@@ -366,7 +368,7 @@ try {
 enableAbsoluteVolume(deviceId: string, callback: AsyncCallback<void>): void
 ```
 
-Turn on the absolute volume switch..
+Enables the absolute volume capability for a device. Before using this API, use [isAbsoluteVolumeSupported](#isabsolutevolumesupported-2) to check whether the device supports the absolute volume capability. This API uses an asynchronous callback to return the result.
 
 **Since:** 11
 
@@ -382,8 +384,8 @@ Turn on the absolute volume switch..
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | the callback result. |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. If the operation is successful, **err** is **undefined**. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -422,7 +424,7 @@ try {
 enableAutoPlay(deviceId: string): Promise<void>
 ```
 
-Allow devices to automatically play music when connected.
+Enables auto play of music after a device is connected. This API uses a promise to return the result.
 
 **Since:** 12
 
@@ -438,13 +440,13 @@ Allow devices to automatically play music when connected.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 
@@ -481,7 +483,7 @@ try {
 getAutoPlayDisabledDuration(deviceId: string): Promise<number>
 ```
 
-Obtains the duration for which automatic playback is disabled.
+Obtains the auto-play disabled duration or auto play switch. This API uses a promise to return the result.
 
 **Since:** 12
 
@@ -497,13 +499,13 @@ Obtains the duration for which automatic playback is disabled.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;number&gt; | Returns the duration <milliseconds>; If returns { @code -1 } means allow devices automatic play music when connected. |
+| Promise&lt;number&gt; | Promise used to return the interception duration, in milliseconds. If -1 is returned, the device is allowed to automatically play music after being connected. |
 
 **Error codes:**
 
@@ -540,7 +542,7 @@ try {
 getCurrentCodecInfo(deviceId: string): CodecInfo
 ```
 
-Get codec information.
+Obtains the current codec information.
 
 **Since:** 11
 
@@ -556,13 +558,13 @@ Get codec information.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| [CodecInfo](arkts-connectivity-a2dp-codecinfo-i.md) | Returns the CodecInfo. |
+| [CodecInfo](arkts-connectivity-a2dp-codecinfo-i.md) | Codec information obtained. |
 
 **Error codes:**
 
@@ -597,7 +599,7 @@ try {
 getCurrentFullCodecInfo(deviceId: string): CodecInfoList[]
 ```
 
-Get the full codec capabilities negotiated between the active device and the local device.
+Obtains the full list of codecs supported by the device.
 
 **Since:** 19
 
@@ -613,13 +615,13 @@ Get the full codec capabilities negotiated between the active device and the loc
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the peer device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| [CodecInfoList](arkts-connectivity-a2dp-codecinfolist-i.md)[] | Returns the CodecInfoList. |
+| [CodecInfoList](arkts-connectivity-a2dp-codecinfolist-i.md)[] | Full list of codecs supported by the device. |
 
 **Error codes:**
 
@@ -654,7 +656,7 @@ try {
 isAbsoluteVolumeEnabled(deviceId: string): Promise<boolean>
 ```
 
-Checks whether the absolute volume is enabled.
+Checks whether the absolute volume capability is enabled for a device. Before using this API, use [isAbsoluteVolumeSupported](#isabsolutevolumesupported-2) to check whether the device supports the absolute volume capability. This API uses a promise to return the result.
 
 **Since:** 11
 
@@ -670,13 +672,13 @@ Checks whether the absolute volume is enabled.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;boolean&gt; | Returns the promise object. |
+| Promise&lt;boolean&gt; | Promise used to return the result. The value **true** indicates that the absolute volume capability is enabled, and the value **false** indicates the opposite. |
 
 **Error codes:**
 
@@ -713,7 +715,7 @@ try {
 isAbsoluteVolumeEnabled(deviceId: string, callback: AsyncCallback<boolean>): void
 ```
 
-Checks whether the absolute volume is enabled.
+Checks whether the absolute volume capability is enabled for a device. Before using this API, use [isAbsoluteVolumeSupported](#isabsolutevolumesupported-2) to check whether the device supports the absolute volume capability. This API uses an asynchronous callback to return the result.
 
 **Since:** 11
 
@@ -729,8 +731,8 @@ Checks whether the absolute volume is enabled.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;boolean&gt; | Yes | the callback result. |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;boolean&gt; | Yes | Callback used to return the result. If the operation is successful, **err** is **undefined** and **data** is the result indicating whether the absolute volume capability is enabled. If the operation fails, **err** is an error object. |
 
 **Error codes:**
 
@@ -767,7 +769,7 @@ try {
 isAbsoluteVolumeSupported(deviceId: string): Promise<boolean>
 ```
 
-Checks whether the device supports absolute volume.
+Checks whether a device supports the absolute volume capability. This API uses a promise to return the result.
 
 **Since:** 11
 
@@ -783,13 +785,13 @@ Checks whether the device supports absolute volume.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;boolean&gt; | Returns the promise object. |
+| Promise&lt;boolean&gt; | Promise used to return the result. The value **true** indicates that the device supports absolute volume, and the value **false** indicates the opposite. |
 
 **Error codes:**
 
@@ -826,7 +828,7 @@ try {
 isAbsoluteVolumeSupported(deviceId: string, callback: AsyncCallback<boolean>): void
 ```
 
-Checks whether the device supports absolute volume.
+Checks whether a device supports the absolute volume capability. This API uses an asynchronous callback to return the result.
 
 **Since:** 11
 
@@ -842,8 +844,8 @@ Checks whether the device supports absolute volume.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;boolean&gt; | Yes | Callback used to listen for the pairing request event. |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;boolean&gt; | Yes | Callback used to return the result. If the operation is successful, **err** is **undefined** and **data** is the result indicating the support for absolute volume. If the operation fails, **err** is an error object. |
 
 **Error codes:**
 
@@ -880,7 +882,7 @@ try {
 setCurrentCodecInfo(deviceId: string, codecInfo: CodecInfo): void
 ```
 
-Set codec information.
+Sets the current codec information.
 
 **Since:** 11
 
@@ -896,8 +898,8 @@ Set codec information.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| codecInfo | [CodecInfo](arkts-connectivity-a2dp-codecinfo-i.md) | Yes | Indicates the CodecInfo. |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
+| codecInfo | [CodecInfo](arkts-connectivity-a2dp-codecinfo-i.md) | Yes | Codec information to set. |
 
 **Error codes:**
 

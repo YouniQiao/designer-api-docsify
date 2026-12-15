@@ -4,7 +4,9 @@
 interface PanProfile extends BaseProfile
 ```
 
-Manager pan host profile.
+Represents a Bluetooth PAN communication instance. It provides capabilities such as querying the PAN support status and network sharing status of the local device. This class is applicable to Bluetooth PAN sharing scenarios.
+
+<br>- Before using any API of **PanProfile**, you need to create an instance of this class by using [createPanProfile](arkts-connectivity-pan-createpanprofile-f.md). <br>- This class is inherited from [BaseProfile](arkts-connectivity-baseprofile-baseprofile-i.md). Therefore, you can use the APIs in its parent class.
 
 **Inheritance/Implementation:** PanProfile extends [BaseProfile](arkts-connectivity-pan-baseprofile-t.md)
 
@@ -26,7 +28,7 @@ import { pan } from '@kit.ConnectivityKit';
 isPanSupported(): boolean
 ```
 
-Determine whether the local device supports PAN.
+Checks whether the local device supports PAN when it is used as the NAP.
 
 **Since:** 26.0.0
 
@@ -40,7 +42,7 @@ Determine whether the local device supports PAN.
 
 | Type | Description |
 | --- | --- |
-| boolean | Returns true if the local device supports PAN; returns false otherwise. |
+| boolean | Whether the PAN is supported on the device. The value **true** indicates it is supported, and **false** indicates otherwise. |
 
 **Error codes:**
 
@@ -65,7 +67,7 @@ try {
 isTetheringOn(): boolean
 ```
 
-Obtains the tethering enable or disable.
+Obtains the tethering status when the local device is used as the NAP.
 
 **Since:** 26.0.0
 
@@ -81,7 +83,7 @@ Obtains the tethering enable or disable.
 
 | Type | Description |
 | --- | --- |
-| boolean | Returns the value `true` is tethering is on, returns `false` otherwise. |
+| boolean | Whether tethering is available over a Bluetooth PAN. The value **true** indicates it is available, and **false** indicates otherwise. |
 
 **Error codes:**
 

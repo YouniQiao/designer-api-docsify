@@ -6,7 +6,7 @@ typedef struct OH_Archive_Stream_Config {...} OH_Archive_Stream_Config
 
 ## 概述
 
-流式压缩配置结构体。
+流式压缩/解压缩配置结构体。
 
 <!--Device-typedef struct OH_Archive_Stream_Config {...} OH_Archive_Stream_Config--><!--Device-typedef struct OH_Archive_Stream_Config {...} OH_Archive_Stream_Config-End-->
 

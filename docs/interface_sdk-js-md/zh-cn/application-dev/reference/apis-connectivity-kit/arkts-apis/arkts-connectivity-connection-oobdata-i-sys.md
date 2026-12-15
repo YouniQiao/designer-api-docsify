@@ -48,7 +48,7 @@ deviceId: BluetoothAddress
 
 蓝牙设备的地址信息。
 
-在使用OobData时，[BluetoothAddress](arkts-connectivity-common-bluetoothaddress-i.md)中的address、addressType和rawAddressType均为必选参数，且addressType必须设置为REAL。
+<br>- 在使用OobData时，[BluetoothAddress](arkts-connectivity-common-bluetoothaddress-i.md)中的address、addressType和rawAddressType均为必选参数，且addressType必须设置为REAL。
 
 **类型：** [BluetoothAddress](arkts-connectivity-connection-bluetoothaddress-t.md)
 

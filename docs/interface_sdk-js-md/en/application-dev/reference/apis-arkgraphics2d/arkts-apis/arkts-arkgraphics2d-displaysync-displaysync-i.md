@@ -100,7 +100,7 @@ backDisplaySync?.start()
 setExpectedFrameRateRange(rateRange: ExpectedFrameRateRange) : void
 ```
 
-Sets the expected frame rate range. The expected frame rate range is used as a reference for system scheduling, and the system tries to adjust the drawing frame rate within this range. If this API is not called or ExpectedFrameRateRange(0, 0, 0) is passed in, the current frame rate of the application is followed. It is recommended to set the range before calling start so that it takes effect immediately. Setting the range after calling start also takes effect, but there may be a delay.
+Sets the expected frame rate range. The expected frame rate range is used as a reference for system scheduling, and the system tries to adjust the drawing frame rate within this range. If this API is not called, the current frame rate of the application is followed. It is recommended to set the range before calling start so that it takes effect immediately. Setting the range after calling start also takes effect, but there may be a delay.
 
 **Since:** 11
 
@@ -114,13 +114,13 @@ Sets the expected frame rate range. The expected frame rate range is used as a r
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| rateRange | ExpectedFrameRateRange | Yes | Sets the expected frame rate range of DisplaySync, which contains three fields: expected, min, and max, in frames per second (fps). The fields must be non-negative integers, with a value range of [0, the maximum frame rate of the device], and must satisfy min &lt;= expected &lt;= max. If the value is out of the valid range, error code 401 is thrown. |
+| rateRange | ExpectedFrameRateRange | Yes | Sets the expected frame rate range of DisplaySync, which contains three fields: expected, min, and max, in frames per second (fps). The fields must be non-negative integers, with a value range of [0, the maximum frame rate of the device], must satisfy min &lt;= expected &lt;= max, and must not all be 0. If the value is out of the valid range, error code 401 is thrown. |
 
 **Error codes:**
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:                                                                 1. Mandatory parameters are left unspecified.                                                                 2. Incorrect parameter types.                                                                 3. Parameter verification failed. Or check if ExpectedFrameRateRange is valid. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. <br>Or check if ExpectedFrameRateRange is valid. |
 
 **Examples**
 

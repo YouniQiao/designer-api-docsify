@@ -4,7 +4,9 @@
 interface BatteryInfo
 ```
 
-Describes the contents of the battery information.
+Describes the battery level of a device.
+
+Only devices that support the specific **Attention** (AT) command (including +XEVENT and IPHONEACCEV) can report valid battery level information.
 
 **Since:** 12
 
@@ -24,7 +26,7 @@ import { connection } from '@kit.ConnectivityKit';
 batteryLevel: number
 ```
 
-Electricity value of the general device. `-1` means no power information.
+Battery level of the device. The value range is [0, 100], in percentage (%). If the value is **-1**, no battery level is available.
 
 **Type:** number
 
@@ -42,7 +44,7 @@ Electricity value of the general device. `-1` means no power information.
 boxBatteryLevel: number
 ```
 
-Electricity value of the box. `-1` means no power information.
+Battery level of the earbud compartment if the device is a Bluetooth earbud. The value range is [0, 100], in percentage (%). If the value is **-1**, no battery level is available.
 
 **Type:** number
 
@@ -60,7 +62,7 @@ Electricity value of the box. `-1` means no power information.
 boxChargeState: DeviceChargeState
 ```
 
-The charge state of the box.
+Charging status of the earbud compartment if the device is a Bluetooth earbud.
 
 **Type:** [DeviceChargeState](arkts-connectivity-connection-devicechargestate-e.md)
 
@@ -78,7 +80,7 @@ The charge state of the box.
 leftEarBatteryLevel: number
 ```
 
-Electricity value of the left ear. `-1` means no power information.
+Battery level of the left earbud if the device is a Bluetooth earbud. The value range is [0, 100], in percentage (%). If the value is **-1**, no battery level is available.
 
 **Type:** number
 
@@ -96,7 +98,7 @@ Electricity value of the left ear. `-1` means no power information.
 leftEarChargeState: DeviceChargeState
 ```
 
-The charge state of the left ear.
+Charging status of the left earbud if the device is a Bluetooth earbud.
 
 **Type:** [DeviceChargeState](arkts-connectivity-connection-devicechargestate-e.md)
 
@@ -114,7 +116,7 @@ The charge state of the left ear.
 rightEarBatteryLevel: number
 ```
 
-Electricity value of the right ear. `-1` means no power information.
+Battery level of the right earbud if the device is a Bluetooth earbud. The value range is [0, 100], in percentage (%). If the value is **-1**, no battery level is available.
 
 **Type:** number
 
@@ -132,7 +134,7 @@ Electricity value of the right ear. `-1` means no power information.
 rightEarChargeState: DeviceChargeState
 ```
 
-The charge state of the right ear.
+Charging status of the right earbud if the device is a Bluetooth earbud.
 
 **Type:** [DeviceChargeState](arkts-connectivity-connection-devicechargestate-e.md)
 

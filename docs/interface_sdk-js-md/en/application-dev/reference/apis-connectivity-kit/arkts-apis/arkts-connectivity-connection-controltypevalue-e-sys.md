@@ -4,7 +4,7 @@
 enum ControlTypeValue
 ```
 
-Describes the control type value.
+Enumerates control actions.
 
 **Since:** 15
 
@@ -20,7 +20,7 @@ Describes the control type value.
 DISABLE = 0
 ```
 
-Indicates the action of disable.
+Disable
 
 **Since:** 15
 
@@ -38,7 +38,7 @@ Indicates the action of disable.
 ENABLE = 1
 ```
 
-Indicates the action of enable.
+Enable
 
 **Since:** 15
 
@@ -56,7 +56,7 @@ Indicates the action of enable.
 QUERY = 2
 ```
 
-Indicates the action of query.
+Query
 
 **Since:** 15
 

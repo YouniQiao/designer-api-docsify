@@ -4,7 +4,7 @@
 interface NotifyDialogResultParams
 ```
 
-Describes the result of bluetooth dialog.
+Defines the user's action in operating the Bluetooth switch dialog.
 
 **Since:** 20
 
@@ -26,7 +26,7 @@ import { access } from '@kit.ConnectivityKit';
 dialogResult: boolean
 ```
 
-The result of bluetooth dailog. The value true indicates that the user approves the request, and the value false indicates that the user rejects the request.
+User's action in operating the Bluetooth switch dialog. The value **true** means to enable Bluetooth, and the value **false** means the opposite.
 
 **Type:** boolean
 
@@ -44,7 +44,7 @@ The result of bluetooth dailog. The value true indicates that the user approves 
 dialogType: DialogType
 ```
 
-The type of bluetooth dialog.
+Dialog type.
 
 **Type:** [DialogType](arkts-connectivity-access-dialogtype-e-sys.md)
 

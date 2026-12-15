@@ -12,7 +12,7 @@ import { access } from '@kit.ConnectivityKit';
 function getPersistentDeviceIds(): string[]
 ```
 
-Obtains the persistent randomized device address of the application.
+Obtains the persistently stored virtual MAC address of a Bluetooth device.
 
 **Since:** 16
 
@@ -28,7 +28,7 @@ Obtains the persistent randomized device address of the application.
 
 | Type | Description |
 | --- | --- |
-| string[] | Returns the list of persistent random device addresses. |
+| string[] | List of persistently stored virtual MAC addresses. |
 
 **Error codes:**
 

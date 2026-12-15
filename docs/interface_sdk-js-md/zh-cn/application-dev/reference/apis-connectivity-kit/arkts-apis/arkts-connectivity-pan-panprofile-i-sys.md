@@ -6,7 +6,7 @@ interface PanProfile extends BaseProfile
 
 表示蓝牙PAN通信的实例，提供查询本端PAN支持状态、网络共享状态等能力，适用于蓝牙个人局域网共享网络场景。
 
-使用PanProfile方法之前需要创建该类的实例进行操作，通过[createPanProfile](arkts-connectivity-pan-createpanprofile-f.md)方法构造此实例。该类继承于[BaseProfile](arkts-connectivity-pan-baseprofile-t.md)，因此可以使用其父类中的方法。
+<br>- 使用PanProfile方法之前需要创建该类的实例进行操作，通过[createPanProfile](arkts-connectivity-pan-createpanprofile-f.md)方法构造此实例。<br>- 该类继承于[BaseProfile](arkts-connectivity-baseprofile-baseprofile-i.md)，因此可以使用其父类中的方法。
 
 **继承/实现关系：** PanProfile extends [BaseProfile](arkts-connectivity-pan-baseprofile-t.md)
 
@@ -30,7 +30,7 @@ connect(deviceId: string): void
 
 本端作为PANU（个人区域网用户）角色时使用，向指定设备发起PAN服务连接请求。需确保对端设备已启用网络共享（NAP）能力才能成功连接。适用于本端需要通过蓝牙PAN连接到远端NAP设备以获取网络访问的场景，例如设备间通过蓝牙共享网络连接。
 
-可通过订阅on('connectionStateChange')事件来感知连接是否成功。当不需要连接时需调用[disconnect](#disconnect)断开连接。
+<br>- 可通过订阅[on('connectionStateChange')](arkts-connectivity-baseprofile-baseprofile-i.md#onconnectionstatechange)事件来感知连接是否成功。<br>- 当不需要连接时需调用[disconnect](#disconnect)断开连接。
 
 **起始版本：** 26.0.0
 
@@ -48,7 +48,7 @@ connect(deviceId: string): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示远端设备MAC地址。例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示远端设备MAC地址。例如："11:22:33:44:55:66"。 |
 
 **错误码：**
 
@@ -81,9 +81,9 @@ try {
 disconnect(deviceId: string): void
 ```
 
-本端作为PANU（个人区域网用户）角色时使用，断开与当前连接设备的PAN服务，并释放相关的资源。适用于不再需要通过蓝牙PAN获取网络服务时主动断开连接的场景。
+本端作为PANU角色时使用，断开与当前连接设备的PAN服务，并释放相关的资源。适用于不再需要通过蓝牙PAN获取网络服务时主动断开连接的场景。
 
-可通过订阅on('connectionStateChange')事件来感知断开是否成功。
+<br>- 可通过订阅[on('connectionStateChange')](arkts-connectivity-baseprofile-baseprofile-i.md#onconnectionstatechange)事件来感知断开是否成功。
 
 **起始版本：** 10
 
@@ -101,7 +101,7 @@ disconnect(deviceId: string): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 远端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 远端设备地址，例如："11:22:33:44:55:66"。 |
 
 **错误码：**
 
@@ -137,7 +137,7 @@ setTethering(enable: boolean): void
 
 本端作为NAP（网络接入点）角色时使用，用于设置网络共享状态。
 
-当本端未启用网络共享能力时，作为PANU角色的对端设备无法连接本端的PAN服务。调用该接口前，建议先调用[isTetheringOn](arkts-connectivity-pan-panprofile-i.md#istetheringon)判断当前的网络共享状态。开启网络共享状态后，可以通过订阅on('connectionStateChange')事件来感知作为PANU角色的对端设备的连接。
+<br>- 当本端未启用网络共享能力时，作为PANU角色的对端设备无法连接本端的PAN服务。<br>- 调用该接口前，建议先调用[isTetheringOn](arkts-connectivity-pan-panprofile-i.md#istetheringon)判断当前的网络共享状态。<br>- 开启网络共享状态后，可以通过订阅[on('connectionStateChange')](arkts-connectivity-baseprofile-baseprofile-i.md#onconnectionstatechange)事件来感知作为PANU角色的对端设备的连接。
 
 **起始版本：** 10
 

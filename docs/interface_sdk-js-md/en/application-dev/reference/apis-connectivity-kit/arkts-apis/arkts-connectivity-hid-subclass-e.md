@@ -4,7 +4,7 @@
 enum Subclass
 ```
 
-Describe the subclass.
+Enumerates HID device types.
 
 **Since:** 23
 
@@ -18,7 +18,7 @@ Describe the subclass.
 SUBCLASS_CARD_READER = 6
 ```
 
-Card reader subclass.
+Card reader.
 
 **Since:** 23
 
@@ -34,7 +34,7 @@ Card reader subclass.
 SUBCLASS_COMBO = 192
 ```
 
-Combo subclass.
+Composite input device.
 
 **Since:** 23
 
@@ -50,7 +50,7 @@ Combo subclass.
 SUBCLASS_DIGITIZER_TABLET = 5
 ```
 
-digitizer tablet subclass.
+Digital tablet.
 
 **Since:** 23
 
@@ -66,7 +66,7 @@ digitizer tablet subclass.
 SUBCLASS_GAMEPAD = 2
 ```
 
-Gamepad subclass.
+Gamepad.
 
 **Since:** 23
 
@@ -82,7 +82,7 @@ Gamepad subclass.
 SUBCLASS_JOYSTICK = 1
 ```
 
-Joystick subclass.
+Joystick.
 
 **Since:** 23
 
@@ -98,7 +98,7 @@ Joystick subclass.
 SUBCLASS_KEYBOARD = 64
 ```
 
-Keyboard subclass.
+Standard keyboard.
 
 **Since:** 23
 
@@ -114,7 +114,7 @@ Keyboard subclass.
 SUBCLASS_MOUSE = 128
 ```
 
-Mouse subclass.
+Standard mouse.
 
 **Since:** 23
 
@@ -130,7 +130,7 @@ Mouse subclass.
 SUBCLASS_REMOTE_CONTROL = 3
 ```
 
-Remote control subclass.
+Remote control.
 
 **Since:** 23
 
@@ -146,7 +146,7 @@ Remote control subclass.
 SUBCLASS_SENSING_DEVICE = 4
 ```
 
-Sensing device subclass.
+Sensing device.
 
 **Since:** 23
 
@@ -162,7 +162,7 @@ Sensing device subclass.
 SUBCLASS_UNCATEGORIZED = 0
 ```
 
-Uncategorized subclass.
+Uncategorized HID device.
 
 **Since:** 23
 

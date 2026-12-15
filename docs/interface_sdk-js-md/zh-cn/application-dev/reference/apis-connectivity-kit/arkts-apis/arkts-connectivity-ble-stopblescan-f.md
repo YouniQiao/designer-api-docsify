@@ -14,7 +14,7 @@ function stopBLEScan(): void
 
 停止BLE扫描流程。
 
-停止的BLE扫描由[ble.startBLEScan](arkts-connectivity-ble-startblescan-f.md)触发。当应用不再需要扫描BLE设备时，需主动调用该方法停止扫描。调用此接口后将不再收到扫描结果上报，重新开启BLE扫描即可再次扫到BLE设备。
+<br>- 停止的BLE扫描由[ble.startBLEScan](arkts-connectivity-ble-startblescan-f.md)触发。<br>- 当应用不再需要扫描BLE设备时，需主动调用该方法停止扫描。<br>- 调用此接口后将不再收到扫描结果上报，重新开启BLE扫描即可再次扫到BLE设备。
 
 **起始版本：** 10
 

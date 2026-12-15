@@ -12,7 +12,11 @@ import { socket } from '@kit.ConnectivityKit';
 function on(type: 'sppRead', clientSocket: number, callback: Callback<ArrayBuffer>): void
 ```
 
-Subscribe the event reported when data is read from the socket.
+Subscribes to socket read request events. This API can be used on both the client and server. After this API is called, the subscribed callback is invoked when data sent by the peer end is received. This API uses an asynchronous callback to return the result.
+
+<br>- To use this API on the client, make sure that a connection has been established successfully after [socket.sppConnect](arkts-connectivity-socket-sppconnect-f.md) is called. <br>- To use this API on the server, make sure that a connection has been established successfully after [socket.sppAccept](arkts-connectivity-socket-sppaccept-f.md) is called. <br>- This API cannot be used with [socket.sppReadAsync](arkts-connectivity-socket-sppreadasync-f.md), which is supported since API version 18. For the same socket connection, only the **socket.on('sppRead')** or [socket.sppReadAsync](arkts-connectivity-socket-sppreadasync-f.md) API can be used. <br>- If you need to detect errors such as abnormal disconnection during data transmission, you are advised to use [socket.sppReadAsync](arkts-connectivity-socket-sppreadasync-f.md).
+
+<!--RP2--><!--RP2End-->
 
 **Since:** 10
 
@@ -24,9 +28,9 @@ Subscribe the event reported when data is read from the socket.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'sppRead' | Yes | Type of the spp read event to listen for. |
-| clientSocket | number | Yes | Client socket ID, which is obtained by sppAccept or sppConnect. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;ArrayBuffer&gt; | Yes | Callback used to listen for the spp read event. |
+| type | 'sppRead' | Yes | Event type. The value **sppRead** indicates the SPP read request event. <br>This event is triggered when data sent by the peer device is received. |
+| clientSocket | number | Yes | ID of the client socket. <br>You can obtain the value from the asynchronous callback returned after [socket.sppAccept](arkts-connectivity-socket-sppaccept-f.md) or [socket.sppConnect](arkts-connectivity-socket-sppconnect-f.md) is called. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;ArrayBuffer&gt; | Yes | Callback used to return the read data. |
 
 **Error codes:**
 

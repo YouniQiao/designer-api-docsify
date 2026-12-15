@@ -4,7 +4,7 @@
 interface ServerResponse
 ```
 
-Describes the parameters of a response send by the server to a specified read or write request.
+Defines the structure of server response to a read/write request from the client.
 
 **Since:** 10
 
@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 deviceId: string
 ```
 
-Indicates the address of the client to which to send the response
+Bluetooth device address of the client. Example: XX:XX:XX:XX:XX:XX
 
 **Type:** string
 
@@ -44,7 +44,7 @@ Indicates the address of the client to which to send the response
 offset: number
 ```
 
-Indicates the byte offset of the start position for reading or writing operation
+Read/write offset. It must be the same as the **offset** in the read/write request sent from the client.
 
 **Type:** number
 
@@ -64,7 +64,7 @@ Indicates the byte offset of the start position for reading or writing operation
 status: number
 ```
 
-Indicates the status of the read or write request, set this parameter to '0' in normal cases
+Response state. Set this parameter to **0**, which indicates a normal response.
 
 **Type:** number
 
@@ -84,7 +84,7 @@ Indicates the status of the read or write request, set this parameter to '0' in 
 transId: number
 ```
 
-The Id of the read or write request
+Transaction identifier of the read/write request. It must be the same as the **transId** in the response returned by the server.
 
 **Type:** number
 
@@ -104,7 +104,7 @@ The Id of the read or write request
 value: ArrayBuffer
 ```
 
-Indicates the value to be sent
+Response data.
 
 **Type:** ArrayBuffer
 

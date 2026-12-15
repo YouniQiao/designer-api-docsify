@@ -4,7 +4,7 @@
 interface ServiceData
 ```
 
-Describes the service data.
+Represents the service data in the BLE advertising packet data.
 
 **Since:** 10
 
@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 serviceUuid: string
 ```
 
-Indicates the UUID of the service data to add
+Service UUID.
 
 **Type:** string
 
@@ -44,7 +44,7 @@ Indicates the UUID of the service data to add
 serviceValue: ArrayBuffer
 ```
 
-Indicates the service data to add
+Service data.
 
 **Type:** ArrayBuffer
 

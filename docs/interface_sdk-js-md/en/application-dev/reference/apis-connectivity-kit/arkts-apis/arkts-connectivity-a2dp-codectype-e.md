@@ -4,7 +4,7 @@
 enum CodecType
 ```
 
-Describes the codec type.
+Enumerates the Bluetooth media audio codec types.
 
 **Since:** 11
 
@@ -32,7 +32,7 @@ AAC - Advanced Audio Coding.
 CODEC_TYPE_INVALID = -1
 ```
 
-invalid codec type.
+Codec type unknown.
 
 **Since:** 11
 
@@ -46,7 +46,7 @@ invalid codec type.
 CODEC_TYPE_L2HC = 2
 ```
 
-L2HC.
+L2HC - Low Latency High-definition Codec.
 
 **Since:** 11
 
@@ -60,7 +60,7 @@ L2HC.
 CODEC_TYPE_L2HCST = 3
 ```
 
-L2HCST.
+L2HCST - Low Latency High-definition Codec Standard.
 
 **Since:** 13
 
@@ -74,7 +74,7 @@ L2HCST.
 CODEC_TYPE_LDAC = 4
 ```
 
-LDAC.
+LDAC - Low Delay Audio Codec.
 
 **Since:** 13
 
@@ -88,7 +88,7 @@ LDAC.
 CODEC_TYPE_SBC = 0
 ```
 
-SBC - Sub-band coding.
+SBC - Sub-band Coding.
 
 **Since:** 11
 

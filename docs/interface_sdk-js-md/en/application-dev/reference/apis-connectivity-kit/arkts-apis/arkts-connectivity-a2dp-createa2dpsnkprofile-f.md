@@ -12,7 +12,7 @@ import { a2dp } from '@kit.ConnectivityKit';
 function createA2dpSnkProfile(): A2dpSinkProfile
 ```
 
-Create the instance of a2dp sink profile.
+Creates an [A2DP Sink](../../../connectivity/bluetooth/terminology.md#a2dp-sink) instance. Through this instance, you can call the methods required when the local device functions as an A2DP Sink device.
 
 **Since:** 26.0.1
 
@@ -26,7 +26,7 @@ Create the instance of a2dp sink profile.
 
 | Type | Description |
 | --- | --- |
-| [A2dpSinkProfile](arkts-connectivity-a2dp-a2dpsinkprofile-i-sys.md) | Returns the instance of profile. |
+| [A2dpSinkProfile](arkts-connectivity-a2dp-a2dpsinkprofile-i-sys.md) | **A2dpSinkProfile** instance. |
 
 **Error codes:**
 

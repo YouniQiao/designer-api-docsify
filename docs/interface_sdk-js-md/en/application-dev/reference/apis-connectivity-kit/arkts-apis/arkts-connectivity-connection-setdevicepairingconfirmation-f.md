@@ -12,7 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function setDevicePairingConfirmation(deviceId: string, accept: boolean): void
 ```
 
-Sets the confirmation of pairing with a certain device.
+Confirms the result of a pairing request after receiving the pairing request event from the peer Bluetooth device.
+
+<br>- The pairing request from the peer Bluetooth device is obtained through the callback result of [on('pinRequired')](arkts-connectivity-connection-on-f.md#onpinrequired).
 
 **Since:** 10
 
@@ -28,8 +30,8 @@ Sets the confirmation of pairing with a certain device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| accept | boolean | Yes | Indicates whether to accept the pairing request, `true` indicates accept or `false` otherwise. |
+| deviceId | string | Yes | Address of the peer device, for example, "XX:XX:XX:XX:XX:XX". |
+| accept | boolean | Yes | Whether to accept the pairing request from the peer device. The value true means to accept the request, and false means the opposite. |
 
 **Error codes:**
 

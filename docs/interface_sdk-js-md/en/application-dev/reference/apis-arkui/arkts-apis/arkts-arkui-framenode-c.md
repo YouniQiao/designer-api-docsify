@@ -544,6 +544,12 @@ dispatchInputEvent(event: InputEventType, competitionStrategy?: CompetitionStrat
 
 Dispatches a pointer input event to this FrameNode with an optional competition strategy. This API supports TouchEvent, MouseEvent, and AxisEvent. KeyEvent is dispatched by [dispatchKeyEvent](#dispatchkeyevent) instead.
 
+> **NOTE:** 
+> 
+> - When [hitTestBehavior](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#hittestbehavior) of the component is set to
+> **HitTestMode.Transparent**, do not use dispatchInputEvent, because doing so can cause event sequence
+> exceptions.
+
 **Since:** 26.1.0
 
 **Model restriction:** This API can be used only in the stage model.

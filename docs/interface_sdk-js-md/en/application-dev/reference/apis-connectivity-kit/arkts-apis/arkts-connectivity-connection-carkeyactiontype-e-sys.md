@@ -4,7 +4,7 @@
 enum CarKeyActionType
 ```
 
-Enum for the action of car key.
+Enumerates the operations performed by the car key.
 
 **Since:** 26.0.0
 
@@ -20,7 +20,7 @@ Enum for the action of car key.
 CAR_KEY_ACTION_ADD = 0
 ```
 
-Add the data of car key.
+Adding a card.
 
 **Since:** 26.0.0
 
@@ -38,7 +38,7 @@ Add the data of car key.
 CAR_KEY_ACTION_DELETE = 1
 ```
 
-Delete the data of car key.
+Deleting a card.
 
 **Since:** 26.0.0
 

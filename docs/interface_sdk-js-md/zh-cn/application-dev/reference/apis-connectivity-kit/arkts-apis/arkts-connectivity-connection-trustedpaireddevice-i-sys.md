@@ -166,7 +166,7 @@ manufactory: string
 modelId: string
 ```
 
-表示左侧耳机的充电状态。
+表示设备识别码。
 
 **类型：** string
 

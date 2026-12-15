@@ -12,7 +12,9 @@ import { access } from '@kit.ConnectivityKit';
 function deletePersistentDeviceId(deviceId: string): Promise<void>
 ```
 
-Delete a persistent random device address.
+Deletes the persistently stored virtual MAC address of a Bluetooth device. This API uses a promise to return the result.
+
+<br>- The virtual MAC address is persistently stored through [access.addPersistentDeviceId](arkts-connectivity-access-addpersistentdeviceid-f.md).
 
 **Since:** 16
 
@@ -28,13 +30,13 @@ Delete a persistent random device address.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | the randomized address of remote device. |
+| deviceId | string | Yes | Virtual MAC address of the peer device, for example, XX:XX:XX:XX:XX:XX. <br>This address is typically obtained from Bluetooth scan results, which can be retrieved, for example, by calling [startScan](arkts-connectivity-ble-blescanner-i.md#startscan) or [connection.startBluetoothDiscovery](arkts-connectivity-connection-startbluetoothdiscovery-f.md). |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 

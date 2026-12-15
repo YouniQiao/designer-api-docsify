@@ -12,7 +12,9 @@ import { socket } from '@kit.ConnectivityKit';
 function sppCloseServerSocket(socket: number): void
 ```
 
-Disables an spp server socket and releases related resources.
+Deletes the specified server socket. This API can only be used on the server.
+
+<br>- You need to call [socket.sppListen](arkts-connectivity-socket-spplisten-f.md) first to obtain the valid ID of the server socket. <br>- If listening is no longer required for the server socket, you can call this API to close the socket. The Bluetooth subsystem then deletes the corresponding service registered earlier. If the client initiates a connection at this time, the connection fails. <br>- If the server socket is connected to other clients, the connection will be disconnected after this API is called.
 
 **Since:** 10
 
@@ -24,7 +26,7 @@ Disables an spp server socket and releases related resources.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| socket | number | Yes | Indicates the server socket ID, returned by [sppListen](arkts-connectivity-socket-spplisten-f.md). |
+| socket | number | Yes | ID of the server socket. <br>You can obtain the value from the asynchronous callback returned after [socket.sppListen](arkts-connectivity-socket-spplisten-f.md) is called. |
 
 **Error codes:**
 

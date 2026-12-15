@@ -40,7 +40,7 @@ getConnectedDevices(): Array<string>
 
 | 类型 | 说明 |
 | --- | --- |
-| Array&lt;string&gt; | 返回已连接Profile的对端设备列表。基于信息安全考虑，此处获取的设备地址为虚拟MAC地址。已配对的地址不会变更。若该设备重启蓝牙开关，重新获取到的虚拟地址会立即变更。若取消配对，蓝牙子系统会根据该地址的实际使用情况，决策后续变更时机；若其他应用正在使用该地址，则不会立刻变更。若要持久化保存该地址，可使用[access.addPersistentDeviceId](arkts-connectivity-access-addpersistentdeviceid-f.md)方法。 |
+| Array&lt;string&gt; | 返回已连接Profile的对端设备列表。<br>基于信息安全考虑，此处获取的设备地址为虚拟MAC地址。<br>- 已配对的地址不会变更。<br>- 若该设备重启蓝牙开关，重新获取到的虚拟地址会立即变更。<br>- 若取消配对，蓝牙子系统会根据该地址的实际使用情况，决策后续变更时机；若其他应用正在使用该地址，则不会立刻变更。<br>- 若要持久化保存该地址，可使用[access.addPersistentDeviceId](arkts-connectivity-access-addpersistentdeviceid-f.md)方法。 |
 
 **错误码：**
 
@@ -75,7 +75,7 @@ getConnectionState(deviceId: string): ProfileConnectionState
 
 获取和对端设备间Profile的连接状态。例如，在蓝牙应用中判断设备是否已连接，以决定是否可以发起数据传输或更新设备连接状态显示。
 
-从API version 21开始，此接口支持使用对端设备的实际MAC地址获取Profile连接状态。
+<br>- 从API version 21开始，此接口支持使用对端设备的实际MAC地址获取A2DP Profile连接状态。<br>- 从API版本26.0.0开始，此接口支持使用对端设备的实际MAC地址获取HFP、PAN Profile的连接状态。<br>- 不同Profile对实际MAC地址的支持起始版本不同，请按需使用。
 
 **起始版本：** 10
 
@@ -91,7 +91,7 @@ getConnectionState(deviceId: string): ProfileConnectionState
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 对端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 对端设备地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 
@@ -148,7 +148,7 @@ off(type: 'connectionStateChange', callback?: Callback<StateChangeParam>): void
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | 'connectionStateChange' | 是 | 事件回调类型，支持的事件为'connectionStateChange'，表示Profile连接状态变化事件。 |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[StateChangeParam](arkts-connectivity-baseprofile-statechangeparam-i.md)&gt; | 否 | 指定取消订阅的回调函数。若传参，则需与[on('connectionStateChange')](#onconnectionstatechange)中的回调函数一致，此时取消订阅该回调函数；若传入的回调与已订阅的回调不一致，则无法取消对应订阅；若无传参，则取消订阅该type对应的所有回调函数。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[StateChangeParam](arkts-connectivity-baseprofile-statechangeparam-i.md)&gt; | 否 | 指定取消订阅的回调函数。<br>若传参，则需与[BaseProfile.on('connectionStateChange')](#onconnectionstatechange)中的回调函数一致，此时取消订阅该回调函数；若传入的回调与已订阅的回调不一致，则无法取消对应订阅；若无传参，则取消订阅该type对应的所有回调函数。 |
 
 **错误码：**
 
@@ -164,7 +164,7 @@ off(type: 'connectionStateChange', callback?: Callback<StateChangeParam>): void
 on(type: 'connectionStateChange', callback: Callback<StateChangeParam>): void
 ```
 
-订阅Profile的连接状态变化事件。使用Callback异步回调。例如，在蓝牙音频应用中，当耳机连接或断开时实时更新播放界面状态或提示用户。
+订阅Profile的连接状态变化事件。使用callback异步回调。例如，在蓝牙音频应用中，当耳机连接或断开时实时更新播放界面状态或提示用户。
 
 **起始版本：** 10
 
@@ -180,7 +180,7 @@ on(type: 'connectionStateChange', callback: Callback<StateChangeParam>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'connectionStateChange' | 是 | 事件回调类型，支持的事件为'connectionStateChange'，表示Profile连接状态变化事件。当Profile连接状态变化时，触发该事件。 |
+| type | 'connectionStateChange' | 是 | 事件回调类型，支持的事件为'connectionStateChange'，表示Profile连接状态变化事件。<br>当Profile连接状态变化时，触发该事件。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[StateChangeParam](arkts-connectivity-baseprofile-statechangeparam-i.md)&gt; | 是 | 指定订阅的回调函数，会携带Profile连接状态。 |
 
 **错误码：**

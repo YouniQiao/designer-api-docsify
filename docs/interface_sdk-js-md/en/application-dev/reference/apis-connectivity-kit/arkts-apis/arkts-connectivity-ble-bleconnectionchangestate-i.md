@@ -4,7 +4,7 @@
 interface BLEConnectionChangeState
 ```
 
-Describes the Gatt profile connection state.
+Defines the connection status of the GATT profile.
 
 **Since:** 10
 
@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 deviceId: string
 ```
 
-Indicates the peer device address
+Peer Bluetooth device address. Example: XX:XX:XX:XX:XX:XX
 
 **Type:** string
 
@@ -44,7 +44,7 @@ Indicates the peer device address
 reason?: GattDisconnectReason
 ```
 
-Reason of the disconnection of the gatt connection.
+Reason why the GATT connection is disconnected. This parameter is available only when the connection status is [STATE_DISCONNECTED](arkts-connectivity-constant-profileconnectionstate-e.md). Otherwise, the default value **undefined** is used.
 
 **Type:** [GattDisconnectReason](arkts-connectivity-ble-gattdisconnectreason-e.md)
 
@@ -64,7 +64,7 @@ Reason of the disconnection of the gatt connection.
 reasonMessage?: string
 ```
 
-Reason message of the disconnection of the gatt connection.
+Reason why the GATT connection is disconnected. This parameter is available only when the connection status is [STATE_DISCONNECTED](arkts-connectivity-constant-profileconnectionstate-e.md). Otherwise, the default value **undefined** is used. For example, if the local end proactively disconnects the connection, **0X16_LOCAL_HOST** is returned.
 
 **Type:** string
 
@@ -84,7 +84,7 @@ Reason message of the disconnection of the gatt connection.
 state: ProfileConnectionState
 ```
 
-Connection state of the Gatt profile
+Connection status of the GATT profile.
 
 **Type:** [ProfileConnectionState](arkts-connectivity-ble-profileconnectionstate-t.md)
 

@@ -4,7 +4,7 @@
 enum DeviceRole
 ```
 
-枚举，蓝牙设备在连接过程中的角色。
+枚举，蓝牙设备在连接过程中的[角色](../../../connectivity/bluetooth/bluetooth-overview.md#设备角色)。
 
 **起始版本：** 23
 

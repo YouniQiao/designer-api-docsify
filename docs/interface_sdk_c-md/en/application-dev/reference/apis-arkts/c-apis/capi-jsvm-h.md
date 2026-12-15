@@ -175,6 +175,7 @@ Provides the JSVM API define.<br> Provides API to Provide independent, standard,
 | [JSVM_EXTERN JSVM_Status OH_JSVM_StopCpuProfiler(JSVM_VM vm, JSVM_CpuProfiler profiler, JSVM_OutputStream stream, void\* streamData)](#oh_jsvm_stopcpuprofiler) | This function stops the CPU profiler and output to the stream. |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_TakeHeapSnapshot(JSVM_VM vm, JSVM_OutputStream stream, void\* streamData)](#oh_jsvm_takeheapsnapshot) | This function takes the current heap snapshot and output to the stream. |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_TakeRawHeapSnapshot(JSVM_VM vm, JSVM_OutputStream stream, void \*streamData)](#oh_jsvm_takerawheapsnapshot) | This function takes the current heap snapshot and outputs it to the stream in raw heap format (binary format). The raw heap format is VM-specific and its layout is not guaranteed to be stable across different versions. This operation may pause the application temporarily, and frequent invocation may generate large snapshot files and increase disk usage, so callers should manage generated files appropriately if files are written to disk. The stream callback is invoked synchronously on the thread where the VM is running. The callback should avoid long blocking operations. If the callback returns false, the output stream is aborted, snapshot generation stops. |
+| [JSVM_EXTERN JSVM_Status OH_JSVM_TakeRawHeapSnapshotWithFormat(JSVM_VM vm, JSVM_OutputStream stream, void \*streamData, JSVM_RawHeapSnapshotFormat format)](#oh_jsvm_takerawheapsnapshotwithformat) | Takes a raw heap snapshot using the format selected for this call. The stream callback and VM access requirements are the same as for OH_JSVM_TakeRawHeapSnapshot, which outputs v4. Use this API to explicitly select v3 or v4. |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_SetHeapThresholdCallback(JSVM_VM vm, uint64_t threshold, JSVM_HandlerForHeapThreshold callback, void \*data)](#oh_jsvm_setheapthresholdcallback) | Set a heap threshold callback for vm and the vm can only have one heap threshold callback. The registered callback should be cleared by OH_JSVM_ClearHeapThresholdCallback when it is no longer needed. This API is not thread-safe and must be called on the thread where the vm is running. The threshold is checked around GC, and the callback is invoked when the observed heap usage is greater than or equal to threshold. The callback will be called synchronously on the same thread, and threshold checks are skipped while the callback is running. After the callback returns, if the heap usage is still greater than or equal to threshold, the callback will be invoked again around the next GC. The callback does not need to be registered again after it returns. The registered callback is identified (threshold, callback, data). |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_ClearHeapThresholdCallback(JSVM_VM vm, uint64_t threshold, JSVM_HandlerForHeapThreshold callback, void \*data)](#oh_jsvm_clearheapthresholdcallback) | Clear the heap threshold callback previously registered for vm. This API is not thread-safe and must be called on the thread where the vm is running. The registered callback is identified (threshold, callback, data). |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_OpenInspector(JSVM_Env env, const char\* host, uint16_t port)](#oh_jsvm_openinspector) | This functiong activates insepctor on host and port. |
@@ -4817,6 +4818,37 @@ This function takes the current heap snapshot and outputs it to the stream in ra
 | Type | Description |
 | -- | -- |
 | JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | Returns JSVM functions result code. Returns JSVM_INVALID_ARG if vm or stream is NULL. Returns JSVM_OK in all other cases. |
+
+### OH_JSVM_TakeRawHeapSnapshotWithFormat()
+
+```c
+JSVM_EXTERN JSVM_Status OH_JSVM_TakeRawHeapSnapshotWithFormat(JSVM_VM vm, JSVM_OutputStream stream, void *streamData, JSVM_RawHeapSnapshotFormat format)
+```
+
+**Description**
+
+Takes a raw heap snapshot using the format selected for this call. The stream callback and VM access requirements are the same as for OH_JSVM_TakeRawHeapSnapshot, which outputs v4. Use this API to explicitly select v3 or v4.
+
+<!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_TakeRawHeapSnapshotWithFormat(JSVM_VM vm, JSVM_OutputStream stream, void *streamData, JSVM_RawHeapSnapshotFormat format)--><!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_TakeRawHeapSnapshotWithFormat(JSVM_VM vm, JSVM_OutputStream stream, void *streamData, JSVM_RawHeapSnapshotFormat format)-End-->
+
+**System capability**: SystemCapability.ArkCompiler.JSVM
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [JSVM_VM](capi-jsvm-jsvm-vm--8h.md) vm | [in] The VM whose heap snapshot is taken. |
+| [JSVM_OutputStream](capi-jsvm-types-h.md#jsvm_outputstream) stream | [in] The output stream callback for receiving the binary data. |
+| void \*streamData | [in] Optional data to be passed to the stream callback. |
+| [JSVM_RawHeapSnapshotFormat](capi-jsvm-types-h.md#jsvm_rawheapsnapshotformat) format | [in] Output format: JSVM_RAW_HEAP_V3 or JSVM_RAW_HEAP_V4. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | Returns JSVM_INVALID_ARG if vm or stream is NULL, or the format is unsupported. <br> Returns JSVM_OK in all other cases. |
 
 ### OH_JSVM_SetHeapThresholdCallback()
 

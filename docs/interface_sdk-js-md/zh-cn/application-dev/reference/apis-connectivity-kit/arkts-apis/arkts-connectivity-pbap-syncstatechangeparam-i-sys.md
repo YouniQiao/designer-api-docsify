@@ -4,7 +4,7 @@
 interface SyncStateChangeParam
 ```
 
-电话本同步状态变化信息。
+电话簿同步状态变化信息。
 
 **起始版本：** 26.0.1
 
@@ -26,7 +26,7 @@ import { pbap } from '@kit.ConnectivityKit';
 deviceId: string
 ```
 
-远程设备的地址。
+远端设备地址。
 
 **类型：** string
 

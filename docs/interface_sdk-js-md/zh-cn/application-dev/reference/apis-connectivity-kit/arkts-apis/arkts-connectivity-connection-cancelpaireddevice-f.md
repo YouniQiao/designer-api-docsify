@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function cancelPairedDevice(deviceId: string, callback: AsyncCallback<void>): void
 ```
 
-删除已配对的对端设备。使用Callback异步回调。
+删除已配对的对端设备。使用callback异步回调。
 
 API版本26.1.0及以上，第三方应用调用本接口时，删除配对前会弹出系统确认对话框，只有在用户确认对话框后，配对才会被移除。
 

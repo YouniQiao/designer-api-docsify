@@ -12,7 +12,7 @@ import { pbap } from '@kit.ConnectivityKit';
 function createPbapClientProfile(): PbapClientProfile
 ```
 
-create the instance of PBAP client profile.
+Creates a [PCE](../../../connectivity/bluetooth/terminology.md#pce) instance. Through this instance, you can use the local device as the PCE and implement functions such as obtaining the phone book synchronization state and subscribing to phone book synchronization state change events. Typical use scenarios include the Bluetooth car kit accessing the phone book of a mobile phone as the PCE and cross-device contacts synchronization.
 
 **Since:** 26.0.1
 
@@ -26,7 +26,7 @@ create the instance of PBAP client profile.
 
 | Type | Description |
 | --- | --- |
-| [PbapClientProfile](arkts-connectivity-pbap-pbapclientprofile-i-sys.md) | Returns the instance of pbap client profile. |
+| [PbapClientProfile](arkts-connectivity-pbap-pbapclientprofile-i-sys.md) | PCE instance. <br>- The class is inherited from [BaseProfile](arkts-connectivity-baseprofile-baseprofile-i.md). Therefore, you can use the APIs in its parent class. <br>- The counterpart of the PCE role is the [PSE](../../../connectivity/bluetooth/terminology.md#pse) role. |
 
 **Error codes:**
 

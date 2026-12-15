@@ -13,7 +13,7 @@ function startPairOutOfBand(deviceId: string, transport: BluetoothTransport, p19
     p256Data?: OobData): Promise<void>
 ```
 
-使用带外机制开始与特定的远程蓝牙设备配对。该函数为异步函数，通过监听bondStateChange事件获取配对状态。如果没有使用p192Data和p256Data，函数调用将失败。如果同时使用p192Data和p256Data，则以p256Data生效。
+使用带外机制开始与特定的远程蓝牙设备配对。该函数为异步函数，通过监听bondStateChange事件获取配对状态。如果没有使用p192Data和p256Data，函数调用将失败。如果同时使用p192Data和p256Data，则以p256Data生效。使用Promise异步回调。
 
 **起始版本：** 26.0.0
 
@@ -40,7 +40,7 @@ function startPairOutOfBand(deviceId: string, transport: BluetoothTransport, p19
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | 不会返回任何值的Promise。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 

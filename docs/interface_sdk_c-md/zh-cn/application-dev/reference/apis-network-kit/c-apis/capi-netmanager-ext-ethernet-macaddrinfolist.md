@@ -14,7 +14,7 @@ typedef struct Ethernet_MacAddrInfoList {...} Ethernet_MacAddrInfoList
 
 **起始版本：** 26.0.0
 
-**相关模块：** [NetEthernet](capi-network-kit-netethernet.md)
+**相关模块：** [netmanager_ext](capi-network-kit-netmanager-ext.md)
 
 **所在头文件：** [net_ethernet_type.h](capi-net-ethernet-type-h.md)
 
@@ -24,7 +24,7 @@ typedef struct Ethernet_MacAddrInfoList {...} Ethernet_MacAddrInfoList
 
 | 名称 | 描述 |
 | -- | -- |
-| [Ethernet_MacAddressInfo](capi-netethernet-ethernet-macaddressinfo.md) macInfoList[ETHERNET_MAX_NET_SIZE] | 以太网网卡MAC地址列表。<br>**起始版本：** 26.0.0<br><!--Device-Ethernet_MacAddressInfo macInfoList[ETHERNET_MAX_NET_SIZE]--><!--Device-Ethernet_MacAddressInfo macInfoList[ETHERNET_MAX_NET_SIZE]-End--> |
+| [Ethernet_MacAddressInfo](capi-netmanager-ext-ethernet-macaddressinfo.md) macInfoList[ETHERNET_MAX_NET_SIZE] | 以太网网卡MAC地址列表。<br>**起始版本：** 26.0.0<br><!--Device-Ethernet_MacAddressInfo macInfoList[ETHERNET_MAX_NET_SIZE]--><!--Device-Ethernet_MacAddressInfo macInfoList[ETHERNET_MAX_NET_SIZE]-End--> |
 | int32_t macInfoListSize | macInfoList数组的实际大小。<br>**起始版本：** 26.0.0<br><!--Device-int32_t macInfoListSize--><!--Device-int32_t macInfoListSize-End--> |
 
 

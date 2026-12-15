@@ -1,6 +1,10 @@
-# @ohos.bluetooth.opp
+# @ohos.bluetooth.opp(Bluetooth OPP Module)
 
-Provides methods to accessing bluetooth OPP(OBEX OBJECT PUSH Profile)-related capabilities.
+The OPP module provides the Bluetooth-based file transfer functions, including sending files, receiving files, and obtaining the file transfer progress.
+
+> **NOTE:** 
+> 
+> This topic describes only the system APIs provided by the module.
 
 **Since:** 16
 
@@ -21,7 +25,7 @@ import { opp } from '@kit.ConnectivityKit';
 
 | Name | Description |
 | --- | --- |
-| [createOppServerProfile](arkts-connectivity-opp-createoppserverprofile-f-sys.md#createoppserverprofile-1) | create the instance of OPP server profile. |
+| [createOppServerProfile](arkts-connectivity-opp-createoppserverprofile-f-sys.md#createoppserverprofile-1) | Creates an **OppServerProfile** instance. |
 <!--DelEnd-->
 
 <!--Del-->
@@ -29,9 +33,9 @@ import { opp } from '@kit.ConnectivityKit';
 
 | Name | Description |
 | --- | --- |
-| [FileHolder](arkts-connectivity-opp-fileholder-i-sys.md) | Describes the file info for transfer |
-| [OppServerProfile](arkts-connectivity-opp-oppserverprofile-i-sys.md) | Manager OPP server profile. |
-| [OppTransferInformation](arkts-connectivity-opp-opptransferinformation-i-sys.md) | Describes the transferred file information. |
+| [FileHolder](arkts-connectivity-opp-fileholder-i-sys.md) | Describes the information about the file to be sent. |
+| [OppServerProfile](arkts-connectivity-opp-oppserverprofile-i-sys.md) | Represents the **OppServerProfile** class. Before using APIs of this class, you need to create an **OppServerProfile** instance by using the [createOppServerProfile ()](arkts-connectivity-opp-createoppserverprofile-f-sys.md). |
+| [OppTransferInformation](arkts-connectivity-opp-opptransferinformation-i-sys.md) | Describes the file transfer information. |
 <!--DelEnd-->
 
 <!--Del-->
@@ -39,7 +43,7 @@ import { opp } from '@kit.ConnectivityKit';
 
 | Name | Description |
 | --- | --- |
-| [DirectionType](arkts-connectivity-opp-directiontype-e-sys.md) | Enum for file transfer direction. |
-| [TransferResult](arkts-connectivity-opp-transferresult-e-sys.md) | Enum for the file transfer result. |
-| [TransferStatus](arkts-connectivity-opp-transferstatus-e-sys.md) | Enum for the file transfer status. |
+| [DirectionType](arkts-connectivity-opp-directiontype-e-sys.md) | Enumerates file transfer directions. |
+| [TransferResult](arkts-connectivity-opp-transferresult-e-sys.md) | Enumerates file transfer results. |
+| [TransferStatus](arkts-connectivity-opp-transferstatus-e-sys.md) | Enumerates the file transfer states. |
 <!--DelEnd-->

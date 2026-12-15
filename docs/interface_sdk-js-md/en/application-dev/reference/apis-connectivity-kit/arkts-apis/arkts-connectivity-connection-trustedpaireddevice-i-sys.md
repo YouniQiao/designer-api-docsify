@@ -4,7 +4,7 @@
 interface TrustedPairedDevice
 ```
 
-Describes device of cloud pair.
+Defines the cloud device information.
 
 **Since:** 15
 
@@ -26,7 +26,7 @@ import { connection } from '@kit.ConnectivityKit';
 bluetoothClass: number
 ```
 
-Indicates the bluetoothClass of the peripheral.
+Peer device type.
 
 **Type:** number
 
@@ -46,7 +46,7 @@ Indicates the bluetoothClass of the peripheral.
 deviceName: string
 ```
 
-The local name of the device
+Device name.
 
 **Type:** string
 
@@ -66,7 +66,7 @@ The local name of the device
 deviceNameTime: number
 ```
 
-Indicates the deviceNameTime of the peripheral.
+Device name modification time.
 
 **Type:** number
 
@@ -86,7 +86,7 @@ Indicates the deviceNameTime of the peripheral.
 deviceType: string
 ```
 
-Indicates the device type of the peripheral.
+Device type to set.
 
 **Type:** string
 
@@ -106,7 +106,7 @@ Indicates the device type of the peripheral.
 hiLinkVersion: string
 ```
 
-Indicates the HiLink version of the peripheral.
+HiLink version.
 
 **Type:** string
 
@@ -126,7 +126,7 @@ Indicates the HiLink version of the peripheral.
 macAddress: string
 ```
 
-Indicates the macAddress of the peripheral.
+MAC address.
 
 **Type:** string
 
@@ -146,7 +146,7 @@ Indicates the macAddress of the peripheral.
 manufactory: string
 ```
 
-Indicates the manufactory of the peripheral.
+Manufacturer information.
 
 **Type:** string
 
@@ -186,7 +186,7 @@ Indicates the modelId of the peripheral.
 pairState: number
 ```
 
-Indicates the pairState of the peripheral.
+Device pairing status.
 
 **Type:** number
 
@@ -206,7 +206,7 @@ Indicates the pairState of the peripheral.
 productId: string
 ```
 
-Indicates the productId of the peripheral.
+Product information.
 
 **Type:** string
 
@@ -226,7 +226,7 @@ Indicates the productId of the peripheral.
 secureAdvertisingInfo: ArrayBuffer
 ```
 
-Indicates the securityAdvInfo of the peripheral.
+Device advertising information.
 
 **Type:** ArrayBuffer
 
@@ -246,7 +246,7 @@ Indicates the securityAdvInfo of the peripheral.
 serviceId: string
 ```
 
-Indicates the service id of the peripheral.
+Device ID.
 
 **Type:** string
 
@@ -266,7 +266,7 @@ Indicates the service id of the peripheral.
 serviceType: string
 ```
 
-Indicates the service type of the peripheral.
+Service type.
 
 **Type:** string
 
@@ -286,7 +286,7 @@ Indicates the service type of the peripheral.
 sn: string
 ```
 
-Indicates the device identify.
+Device SN.
 
 **Type:** string
 
@@ -306,7 +306,7 @@ Indicates the device identify.
 token: ArrayBuffer
 ```
 
-Indicates the token of the peripheral.
+Device token information.
 
 **Type:** ArrayBuffer
 
@@ -326,7 +326,7 @@ Indicates the token of the peripheral.
 uuids: string
 ```
 
-Indicates the uuid of the peripheral.
+Device UUID.
 
 **Type:** string
 

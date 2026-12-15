@@ -4,7 +4,7 @@
 enum CodecFrameLength
 ```
 
-Describes the codec frame length.
+Enumerates frame lengths of the Bluetooth media audio codec. A frame length indicates the playback duration of an audio frame, in ms. The frame length affects the audio transmission delay and efficiency.
 
 **Since:** 19
 
@@ -18,7 +18,7 @@ Describes the codec frame length.
 CODEC_FRAME_LENGTH_10MS = 1
 ```
 
-Codec frame length 10ms.
+10 ms
 
 **Since:** 19
 
@@ -32,7 +32,7 @@ Codec frame length 10ms.
 CODEC_FRAME_LENGTH_5MS = 0
 ```
 
-Codec frame length 5ms.
+5 ms
 
 **Since:** 19
 

@@ -44,7 +44,7 @@ characteristicUuid: string
 descriptorUuid: string
 ```
 
-client端需要写入的描述符UUID。例如：00002902-0000-1000-8000-00805f9b34fb。
+描述符UUID。例如：00002902-0000-1000-8000-00805f9b34fb。
 
 **类型：** string
 
@@ -64,7 +64,7 @@ client端需要写入的描述符UUID。例如：00002902-0000-1000-8000-00805f9
 deviceId: string
 ```
 
-client端蓝牙设备地址。例如："XX:XX:XX:XX:XX:XX"。
+client端蓝牙设备地址。例如："11:22:33:44:55:66"。
 
 **类型：** string
 
@@ -170,7 +170,7 @@ serviceUuid: string
 transId: number
 ```
 
-client端写请求的标识符，server端回复时需填写相同的transId。取值限定为整数。
+client端写请求的标识符，server端回复时需填写相同的transId。
 
 **类型：** number
 

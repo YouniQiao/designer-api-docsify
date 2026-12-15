@@ -4,7 +4,7 @@
 interface OobData
 ```
 
-Out Of Band data used in Bluetooth device pairing.
+Represents the data object used for OOB pairing.
 
 **Since:** 23
 
@@ -26,7 +26,7 @@ import { connection } from '@kit.ConnectivityKit';
 confirmationHash: Uint8Array
 ```
 
-Confirmation data in OOB pairing, with a size of 16 octets.
+Confirmation hash, which contains 16 bytes.
 
 **Type:** Uint8Array
 
@@ -46,7 +46,9 @@ Confirmation data in OOB pairing, with a size of 16 octets.
 deviceId: BluetoothAddress
 ```
 
-The address of remote Bluetooth device.
+Address information of the Bluetooth device.
+
+<br>- When **OobData** is used, the **address**, **addressType**, and **rawAddressType** parameters in [BluetoothAddress](arkts-connectivity-common-bluetoothaddress-i.md) are mandatory, and **addressType** must be set to **REAL**.
 
 **Type:** [BluetoothAddress](arkts-connectivity-connection-bluetoothaddress-t.md)
 
@@ -66,7 +68,7 @@ The address of remote Bluetooth device.
 deviceName?: string
 ```
 
-The name of the remote Bluetooth device.
+Bluetooth device name. If this parameter is not set, the default value is an empty string.
 
 **Type:** string
 
@@ -86,7 +88,7 @@ The name of the remote Bluetooth device.
 deviceRole?: DeviceRole
 ```
 
-The role of the remote Bluetooth device.
+Bluetooth device role during connection. If this parameter is not set, the default value is **DEVICE_ROLE_PERIPHERAL_ONLY**.
 
 **Type:** [DeviceRole](arkts-connectivity-connection-devicerole-e-sys.md)
 
@@ -106,7 +108,7 @@ The role of the remote Bluetooth device.
 randomizerHash?: Uint8Array
 ```
 
-Randomizer data in OOB pairing, with a size of 16 octets.
+Random hash, which contains 16 bytes. If this parameter is not set, the default value is all 0s.
 
 **Type:** Uint8Array
 

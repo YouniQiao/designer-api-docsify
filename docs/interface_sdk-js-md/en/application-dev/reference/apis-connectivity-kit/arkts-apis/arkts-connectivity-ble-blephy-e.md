@@ -4,7 +4,7 @@
 enum BlePhy
 ```
 
-Phy type for advertising or connection.
+Enumerates the types of the physical channel of the BLE device.
 
 **Since:** 23
 
@@ -18,7 +18,7 @@ Phy type for advertising or connection.
 BLE_PHY_1M = 1
 ```
 
-Use 1M phy for advertising or connection.
+1 Mbit/s physical channel. The theoretical data rate is 1 Mbit/s.
 
 **Since:** 23
 
@@ -34,7 +34,7 @@ Use 1M phy for advertising or connection.
 BLE_PHY_2M = 2
 ```
 
-Use 2M phy for advertising or connection.
+2 Mbit/s physical channel. The theoretical data rate is 2 Mbit/s.
 
 **Since:** 23
 
@@ -50,7 +50,7 @@ Use 2M phy for advertising or connection.
 BLE_PHY_CODED = 3
 ```
 
-Use coded phy for advertising or connection.
+CODED physical channel. This channel is applicable to low-speed but wide-coverage scenarios.
 
 **Since:** 23
 

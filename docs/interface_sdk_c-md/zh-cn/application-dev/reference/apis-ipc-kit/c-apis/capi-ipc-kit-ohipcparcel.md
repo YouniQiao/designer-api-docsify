@@ -2,7 +2,7 @@
 
 ## 概述
 
-提供IPC序列化/反序列化C接口，用于在IPC通信过程中对数据进行序列化和反序列化操作。
+提供IPC数据序列化与反序列化C接口，用于通信过程中的数据编解码操作。
 
 **系统能力：** SystemCapability.Communication.IPC.Core
 
@@ -12,4 +12,4 @@
 
 | 名称 | 描述 |
 | -- | -- |
-| [ipc_cparcel.h](capi-ipc-cparcel-h.md) | 提供IPC序列化/反序列化C接口，用于在IPC通信过程中对数据进行序列化和反序列化操作。 |
+| [ipc_cparcel.h](capi-ipc-cparcel-h.md) | 提供IPC数据序列化与反序列化C接口，用于通信过程中的数据编解码操作。 |

@@ -4,7 +4,7 @@
 interface PinRequiredParam
 ```
 
-Describes the bond key param.
+Describes the parameter structure of a pairing request.
 
 **Since:** 10
 
@@ -24,7 +24,7 @@ import { connection } from '@kit.ConnectivityKit';
 pinType: PinType
 ```
 
-Indicates the pairing type to a peer device.
+Type of the device to pair.
 
 **Type:** [PinType](arkts-connectivity-connection-pintype-e-sys.md)
 

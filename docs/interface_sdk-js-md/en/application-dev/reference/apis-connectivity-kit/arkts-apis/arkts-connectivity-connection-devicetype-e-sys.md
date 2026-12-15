@@ -4,7 +4,7 @@
 enum DeviceType
 ```
 
-Enum for the custom type of remote device.
+Enumerates the custom types of a remote Bluetooth device.
 
 **Since:** 12
 
@@ -20,7 +20,7 @@ Enum for the custom type of remote device.
 DEVICE_TYPE_CAR = 1
 ```
 
-Car bluetooth.
+Car.
 
 **Since:** 12
 
@@ -38,7 +38,7 @@ Car bluetooth.
 DEVICE_TYPE_DEFAULT = 0
 ```
 
-Default type, the type is consistent with COD.
+Default device type, which is the same as the original type.
 
 **Since:** 12
 
@@ -56,7 +56,7 @@ Default type, the type is consistent with COD.
 DEVICE_TYPE_GLASSES = 4
 ```
 
-Glasses device.
+Glasses.
 
 **Since:** 12
 
@@ -74,7 +74,7 @@ Glasses device.
 DEVICE_TYPE_HEADSET = 2
 ```
 
-Headset bluetooth.
+Headset.
 
 **Since:** 12
 
@@ -92,7 +92,7 @@ Headset bluetooth.
 DEVICE_TYPE_HEARING = 3
 ```
 
-Hearing Aid.
+Hearing aid.
 
 **Since:** 12
 
@@ -110,7 +110,7 @@ Hearing Aid.
 DEVICE_TYPE_OTHERS = 7
 ```
 
-Others bluetooth.
+Other device.
 
 **Since:** 12
 
@@ -128,7 +128,7 @@ Others bluetooth.
 DEVICE_TYPE_SPEAKER = 6
 ```
 
-Speaker device.
+Speaker.
 
 **Since:** 12
 
@@ -146,7 +146,7 @@ Speaker device.
 DEVICE_TYPE_WATCH = 5
 ```
 
-Watch device.
+Watch.
 
 **Since:** 12
 

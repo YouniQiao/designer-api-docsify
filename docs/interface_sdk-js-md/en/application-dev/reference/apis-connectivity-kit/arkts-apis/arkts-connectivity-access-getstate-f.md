@@ -12,7 +12,7 @@ import { access } from '@kit.ConnectivityKit';
 function getState(): BluetoothState
 ```
 
-Obtains the Bluetooth status of a device.
+Obtains the Bluetooth state.
 
 **Since:** 10
 
@@ -30,7 +30,7 @@ Obtains the Bluetooth status of a device.
 
 | Type | Description |
 | --- | --- |
-| [BluetoothState](arkts-connectivity-access-bluetoothstate-e.md) | Returns the Bluetooth status. |
+| [BluetoothState](arkts-connectivity-access-bluetoothstate-e.md) | Bluetooth state obtained. |
 
 **Error codes:**
 

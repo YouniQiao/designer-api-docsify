@@ -4,7 +4,7 @@
 interface GattRspContext
 ```
 
-Describe the context of GATT responses.
+Information reported by the Bluetooth subsystem to the application after the client calls the [writeCharacteristicValueWithContext](arkts-connectivity-ble-gattclientdevice-i-sys.md#writecharacteristicvaluewithcontext) API and receives a response from the server.
 
 **Since:** 23
 
@@ -26,7 +26,7 @@ import { ble } from '@kit.ConnectivityKit';
 timestamp: number
 ```
 
-Timestamp of when Bluetooth received the response command.
+Time when the local end receives the GATT response message from the peer end, in the UNIX timestamp format. The value is in microseconds.
 
 **Type:** number
 

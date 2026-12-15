@@ -12,7 +12,13 @@ import { connection } from '@kit.ConnectivityKit';
 function setLocalName(name: string): void
 ```
 
-Sets the Bluetooth friendly name of a device. It is used only by system applications for security. If a non-system application invokes the interface, exception 801 is thrown.
+Sets the name of the local Bluetooth device. The name cannot be an empty string; otherwise, the operation fails.
+
+> **NOTE:** 
+
+> This API is supported since API version 10 and deprecated since API version 12 for security and sensitive
+> information concerns. No substitute is provided. To change the Bluetooth device name of the local device, you can
+> do so in the system settings.
 
 **Since:** 10
 
@@ -30,7 +36,7 @@ Sets the Bluetooth friendly name of a device. It is used only by system applicat
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| name | string | Yes | Indicates a valid Bluetooth name. |
+| name | string | Yes | Bluetooth name to set. The name length ranges from (0, 248], in bytes. |
 
 **Error codes:**
 

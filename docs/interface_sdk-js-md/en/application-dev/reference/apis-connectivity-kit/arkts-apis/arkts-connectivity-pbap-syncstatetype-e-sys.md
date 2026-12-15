@@ -4,7 +4,7 @@
 enum SyncStateType
 ```
 
-Phone book sync state type.
+Enumerates the phone book synchronization state types.
 
 **Since:** 26.0.1
 
@@ -20,7 +20,7 @@ Phone book sync state type.
 PHONEBOOK_STATE_DOWNLOAD_ERROR = 3
 ```
 
-Phone book download error.
+The phone book download failed.
 
 **Since:** 26.0.1
 
@@ -38,7 +38,7 @@ Phone book download error.
 PHONEBOOK_STATE_DOWNLOADED = 2
 ```
 
-Phone book download completed.
+The phone book download is complete.
 
 **Since:** 26.0.1
 
@@ -56,7 +56,7 @@ Phone book download completed.
 PHONEBOOK_STATE_DOWNLOADING = 1
 ```
 
-Phone book is downloading.
+The phone book is being downloaded.
 
 **Since:** 26.0.1
 
@@ -74,7 +74,7 @@ Phone book is downloading.
 PHONEBOOK_STATE_IDLE = 0
 ```
 
-Phone book sync is idle (not started, e.g. connected but not downloading).
+The phone book synchronization is idle (not started, for example, connected but not downloaded).
 
 **Since:** 26.0.1
 

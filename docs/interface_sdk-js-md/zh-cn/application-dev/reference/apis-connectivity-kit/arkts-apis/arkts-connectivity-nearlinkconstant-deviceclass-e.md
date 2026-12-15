@@ -288,7 +288,7 @@ DEVICE_HUMIDIFIER = 0x000A02
 DEVICE_HVAC = 0x000A00
 ```
 
-通用暖通空调。
+HVAC（Heating, Ventilating and Air Conditioning，暖通空调）。
 
 **起始版本：** 26.0.0
 

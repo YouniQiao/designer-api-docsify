@@ -4,7 +4,7 @@
 enum DisconnectCause
 ```
 
-Enum for cause of disconnect.
+Enumerates the reasons of profile disconnection.
 
 **Since:** 12
 
@@ -18,7 +18,7 @@ Enum for cause of disconnect.
 CONNECT_FAIL_INTERNAL = 5
 ```
 
-Connection failed due to an internal error.
+Internal error.
 
 **Since:** 12
 
@@ -34,7 +34,7 @@ Connection failed due to an internal error.
 CONNECT_FROM_CAR = 3
 ```
 
-The connection needs to be initiated from the car side.
+The connection request needs to be initiated from the head unit.
 
 **Since:** 12
 
@@ -50,7 +50,7 @@ The connection needs to be initiated from the car side.
 CONNECT_FROM_KEYBOARD = 1
 ```
 
-The connection needs to be initiated from the keyboard side.
+The connection request needs to be initiated from the keyboard.
 
 **Since:** 12
 
@@ -66,7 +66,7 @@ The connection needs to be initiated from the keyboard side.
 CONNECT_FROM_MOUSE = 2
 ```
 
-The connection needs to be initiated from the mouse side.
+The connection request needs to be initiated from the mouse.
 
 **Since:** 12
 
@@ -82,7 +82,7 @@ The connection needs to be initiated from the mouse side.
 TOO_MANY_CONNECTED_DEVICES = 4
 ```
 
-Too many devices are currently connected.
+The number of connections exceeds the limit.
 
 **Since:** 12
 
@@ -98,7 +98,7 @@ Too many devices are currently connected.
 USER_DISCONNECT = 0
 ```
 
-User disconnect device.
+The user proactively disconnects the connection.
 
 **Since:** 12
 

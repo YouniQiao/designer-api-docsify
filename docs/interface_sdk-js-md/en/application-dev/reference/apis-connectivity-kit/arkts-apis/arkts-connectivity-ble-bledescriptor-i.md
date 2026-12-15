@@ -4,7 +4,7 @@
 interface BLEDescriptor
 ```
 
-Describes the Gatt descriptor.
+Defines the structure of GATT descriptor, which is the data unit of [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) and is used to describe the additional information and properties of the characteristic.
 
 **Since:** 10
 
@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 characteristicUuid: string
 ```
 
-The UUID of the [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.md) instance to which the descriptor belongs
+Characteristic UUID of the descriptor, for example, 00002a11-0000-1000-8000-00805f9b34fb.
 
 **Type:** string
 
@@ -44,7 +44,7 @@ The UUID of the [BLECharacteristic](arkts-connectivity-ble-blecharacteristic-i.m
 descriptorHandle?: number
 ```
 
-The descriptor handle of the BLEDescriptor instance
+Unique handle of the descriptor. It can be used to distinguish descriptors if the BLE device that serves as the server provides multiple descriptors with the same UUID. If this parameter is not set, the value is **undefined**.
 
 **Type:** number
 
@@ -64,7 +64,7 @@ The descriptor handle of the BLEDescriptor instance
 descriptorUuid: string
 ```
 
-The UUID of the BLEDescriptor instance
+Descriptor UUID, for example, 00002902-0000-1000-8000-00805f9b34fb.
 
 **Type:** string
 
@@ -84,7 +84,7 @@ The UUID of the BLEDescriptor instance
 descriptorValue: ArrayBuffer
 ```
 
-The value of the BLEDescriptor instance
+Descriptor value.
 
 **Type:** ArrayBuffer
 
@@ -104,7 +104,7 @@ The value of the BLEDescriptor instance
 permissions?: GattPermissions
 ```
 
-The permissions of a BLEDescriptor instance. The default value is Readable and Writable.
+Permissions required for descriptor read and write operations. If this parameter is not set, the default permission value is used.
 
 **Type:** [GattPermissions](arkts-connectivity-ble-gattpermissions-i.md)
 
@@ -124,7 +124,7 @@ The permissions of a BLEDescriptor instance. The default value is Readable and W
 serviceUuid: string
 ```
 
-The UUID of the [GattService](arkts-connectivity-ble-gattservice-i.md) instance to which the descriptor belongs
+Service UUID of the characteristic, for example, 00001888-0000-1000-8000-00805f9b34fb.
 
 **Type:** string
 

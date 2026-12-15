@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function off(type: 'bluetoothDeviceFind', callback?: Callback<Array<string>>): void
 ```
 
-Unsubscribe the event reported when a remote Bluetooth device is discovered.
+Unsubscribes from Bluetooth device scan result reporting events.
 
 **Since:** 10
 
@@ -30,8 +30,8 @@ Unsubscribe the event reported when a remote Bluetooth device is discovered.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'bluetoothDeviceFind' | Yes | Type of the discovering event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;Array&lt;string&gt;&gt; | No | Specifies the callback function notification for unsubscription. If the parameter is transferred, the parameter must be set to [connection.on('bluetoothDeviceFind')] [on](arkts-connectivity-connection-on-f.md#onbluetoothdevicefind) The callback functions in * are the same. If no parameter is transferred, all callback function notifications corresponding to the type are unsubscribed from. |
+| type | 'bluetoothDeviceFind' | Yes | Type of the event callback. The supported event is 'bluetoothDeviceFind', which indicates the Bluetooth device scan result reporting event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;Array&lt;string&gt;&gt; | No | Callback for the Bluetooth device scan result reporting event. <br>If this parameter is passed, it must be the same as the callback in [connection.on('bluetoothDeviceFind')](arkts-connectivity-connection-on-f.md#onbluetoothdevicefind). If this parameter is not passed, all callbacks registered for this type are unsubscribed. |
 
 **Error codes:**
 
@@ -63,7 +63,7 @@ try {
 function off(type: 'discoveryResult', callback?: Callback<Array<DiscoveryResult>>): void
 ```
 
-Unsubscribe the event reported when a remote Bluetooth device is discovered.
+Unsubscribes from Bluetooth device scan result reporting events.
 
 **Since:** 18
 
@@ -81,8 +81,8 @@ Unsubscribe the event reported when a remote Bluetooth device is discovered.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'discoveryResult' | Yes | Type of the discovering event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;Array&lt;[DiscoveryResult](arkts-connectivity-connection-discoveryresult-i.md)&gt;&gt; | No | Specifies the callback function notification for unsubscription. If the parameter is transferred, the parameter must be set to [connection.on('discoveryResult')](arkts-connectivity-connection-on-f.md#ondiscoveryresult) The callback functions in * are the same. If no parameter is transferred, all callback function notifications corresponding to the type are unsubscribed from. |
+| type | 'discoveryResult' | Yes | Event callback type. The supported event is 'discoveryResult', which indicates the Bluetooth device scan result reporting event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;Array&lt;[DiscoveryResult](arkts-connectivity-connection-discoveryresult-i.md)&gt;&gt; | No | Callback for the Bluetooth device scan result reporting event. <br>If this parameter is passed, it must be the same as the callback in [connection.on('discoveryResult')](arkts-connectivity-connection-on-f.md#ondiscoveryresult). If this parameter is not passed, all callbacks corresponding to this type are unsubscribed. |
 
 **Error codes:**
 
@@ -114,7 +114,7 @@ try {
 function off(type: 'bondStateChange', callback?: Callback<BondStateParam>): void
 ```
 
-Unsubscribe the event reported when a remote Bluetooth device is bonded.
+Unsubscribes from the Bluetooth pairing state change event.
 
 **Since:** 10
 
@@ -130,8 +130,8 @@ Unsubscribe the event reported when a remote Bluetooth device is bonded.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'bondStateChange' | Yes | Type of the bond state event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BondStateParam](arkts-connectivity-connection-bondstateparam-i.md)&gt; | No | Specifies the callback function notification for unsubscription. If the parameter is transferred, the parameter must be set to [connection.on('bondStateChange')] [on](arkts-connectivity-connection-on-f.md#onbondstatechange) The callback functions in * are the same. If no parameter is transferred, all callback function notifications corresponding to the type are unsubscribed from. |
+| type | 'bondStateChange' | Yes | Type of the event callback. The supported event is 'bondStateChange', which indicates the Bluetooth pairing state change event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BondStateParam](arkts-connectivity-connection-bondstateparam-i.md)&gt; | No | Callback for the Bluetooth pairing state change event. <br>If this parameter is passed, it must be the same as the callback in [connection.on('bondStateChange')](arkts-connectivity-connection-on-f.md#onbondstatechange). If this parameter is not passed, all callbacks registered for this type are unsubscribed. |
 
 **Error codes:**
 
@@ -163,7 +163,7 @@ try {
 function off(type: 'pinRequired', callback?: Callback<PinRequiredParam>): void
 ```
 
-Unsubscribe the event of a pairing request from a remote Bluetooth device.
+Unsubscribes from the pairing request event.
 
 **Since:** 10
 
@@ -179,8 +179,8 @@ Unsubscribe the event of a pairing request from a remote Bluetooth device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'pinRequired' | Yes | Type of the pairing request event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[PinRequiredParam](arkts-connectivity-connection-pinrequiredparam-i.md)&gt; | No | Specifies the callback function notification for unsubscription. If the parameter is transferred, the parameter must be set to in [connection.on('pinRequired')](arkts-connectivity-connection-on-f.md#onpinrequired) The callback functions of * are the same. If no parameter is transferred, all callback function notifications corresponding to the type are unsubscribed from. |
+| type | 'pinRequired' | Yes | Type of the event callback. The supported event is 'pinRequired', which indicates the pairing request event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[PinRequiredParam](arkts-connectivity-connection-pinrequiredparam-i.md)&gt; | No | Callback for the pairing request event. <br>If this parameter is passed, it must be the same as the callback in [connection.on('pinRequired')](arkts-connectivity-connection-on-f.md#onpinrequired). If this parameter is not passed, all callbacks for this type are unsubscribed. |
 
 **Error codes:**
 
@@ -212,7 +212,7 @@ try {
 function off(type: 'batteryChange', callback?: Callback<BatteryInfo>): void
 ```
 
-Unsubscribe the event of battery state changed from a remote device.
+Unsubscribes from the battery information change event of the peer device.
 
 **Since:** 12
 
@@ -228,8 +228,8 @@ Unsubscribe the event of battery state changed from a remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'batteryChange' | Yes | Type of the battery event to listen for. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BatteryInfo](arkts-connectivity-connection-batteryinfo-i.md)&gt; | No | Specifies the callback function notification for unsubscription. If the parameter is transferred, the parameter must be set to in [connection.on('batteryChange')](arkts-connectivity-connection-on-f.md#onbatterychange) The callback functions are the same. If no parameter is transferred, all callback function notifications corresponding to the type are unsubscribed from. |
+| type | 'batteryChange' | Yes | Type of the event to unsubscribe from. The supported event is 'batteryChange', which indicates the battery information change event of the peer device. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BatteryInfo](arkts-connectivity-connection-batteryinfo-i.md)&gt; | No | Callback for the battery information change event. <br>If this parameter is passed, it must be the same as the callback in [connection.on('batteryChange')](arkts-connectivity-connection-on-f.md#onbatterychange). If this parameter is not passed, all callbacks subscribed for this type are unsubscribed. |
 
 **Error codes:**
 

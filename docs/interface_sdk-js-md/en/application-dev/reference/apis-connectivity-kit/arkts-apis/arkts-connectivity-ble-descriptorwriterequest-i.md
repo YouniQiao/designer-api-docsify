@@ -4,7 +4,7 @@
 interface DescriptorWriteRequest
 ```
 
-Describes the parameters of the Gatt client's descriptor write request.
+Defines the structure of descriptor write request sent from the client.
 
 **Since:** 10
 
@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 characteristicUuid: string
 ```
 
-The UUID of the characteristic to which the descriptor belongs
+Characteristic UUID of the descriptor, for example, 00002a11-0000-1000-8000-00805f9b34fb.
 
 **Type:** string
 
@@ -44,7 +44,7 @@ The UUID of the characteristic to which the descriptor belongs
 descriptorUuid: string
 ```
 
-The UUID of a DescriptorWriteRequest instance
+Descriptor UUID, for example, 00002902-0000-1000-8000-00805f9b34fb.
 
 **Type:** string
 
@@ -64,7 +64,7 @@ The UUID of a DescriptorWriteRequest instance
 deviceId: string
 ```
 
-Indicates the address of the client that initiates the write request
+Bluetooth device address of the client. Example: XX:XX:XX:XX:XX:XX
 
 **Type:** string
 
@@ -84,7 +84,9 @@ Indicates the address of the client that initiates the write request
 isPrepared: boolean
 ```
 
-Whether this request should be pending for later operation
+Whether to respond immediately after receiving a write request from the client.
+
+The value **true** means to respond at a later time, and the value **false** means to respond immediately.
 
 **Type:** boolean
 
@@ -104,7 +106,9 @@ Whether this request should be pending for later operation
 needRsp: boolean
 ```
 
-Whether the remote client need a response
+Whether to respond to the client.
+
+The value **true** means to respond to the client, and the value **false** means to respond immediately.
 
 **Type:** boolean
 
@@ -124,7 +128,9 @@ Whether the remote client need a response
 offset: number
 ```
 
-Indicates the byte offset of the start position for writing descriptor value
+Write offset of the client. For example, **k** indicates that the write starts from the kth byte.
+
+It must be the same as the **offset** in the response returned by the server.
 
 **Type:** number
 
@@ -144,7 +150,7 @@ Indicates the byte offset of the start position for writing descriptor value
 serviceUuid: string
 ```
 
-The UUID of the service to which the descriptor belongs
+Service UUID of the characteristic, for example, 00001888-0000-1000-8000-00805f9b34fb.
 
 **Type:** string
 
@@ -164,7 +170,7 @@ The UUID of the service to which the descriptor belongs
 transId: number
 ```
 
-The Id of the write request
+Transaction identifier of the characteristic write request. It must be the same as the **transId** in the response returned by the server.
 
 **Type:** number
 
@@ -184,7 +190,7 @@ The Id of the write request
 value: ArrayBuffer
 ```
 
-Indicates the value to be written
+Descriptor value to write.
 
 **Type:** ArrayBuffer
 

@@ -88,7 +88,7 @@ import { PhotoPickerComponent, PickerController, PickerOptions, DataType, BaseIt
 | [PhotoBrowserUIElement](arkts-medialibrary-file-photopickercomponent-photobrowseruielement-e.md) | 大图页大图预览组件外其他UI元素。 |
 | [PickerColorMode](arkts-medialibrary-file-photopickercomponent-pickercolormode-e.md) | Picker的颜色模式。 |
 | [PickerOrientation](arkts-medialibrary-file-photopickercomponent-pickerorientation-e.md) | Picker宫格页面滑动预览的方向。 |
-| [PickerState](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md) | 选择器页面状态。 |
+| [PickerState](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md) | 表示图片选择器组件页面状态的枚举。 |
 | [ReminderMode](arkts-medialibrary-file-photopickercomponent-remindermode-e.md) | 最大选择数量提示方式。 |
 | [SaveMode](arkts-medialibrary-file-photopickercomponent-savemode-e.md) | 图片/视频保存模式。 |
 | [SelectMode](arkts-medialibrary-file-photopickercomponent-selectmode-e.md) | 选择模式。 |

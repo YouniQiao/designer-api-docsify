@@ -4,7 +4,7 @@
 enum DeviceRole
 ```
 
-Enum for the role of device.
+Enumerates Bluetooth device roles during connection.
 
 **Since:** 23
 
@@ -20,7 +20,7 @@ Enum for the role of device.
 DEVICE_ROLE_BOTH_PREFER_CENTRAL = 3
 ```
 
-Central & peripheral supported, central preferred.
+The Bluetooth device can be used as a central device or a peripheral device, but it is preferentially used as a central device.
 
 **Since:** 23
 
@@ -38,7 +38,7 @@ Central & peripheral supported, central preferred.
 DEVICE_ROLE_BOTH_PREFER_PERIPHERAL = 2
 ```
 
-Central & peripheral supported, peripheral preferred.
+The Bluetooth device can be used as a central device or a peripheral device, but it is preferentially used as a peripheral device.
 
 **Since:** 23
 
@@ -56,7 +56,7 @@ Central & peripheral supported, peripheral preferred.
 DEVICE_ROLE_CENTRAL_ONLY = 1
 ```
 
-Only central supported.
+The Bluetooth device can only be used as a central device.
 
 **Since:** 23
 
@@ -74,7 +74,7 @@ Only central supported.
 DEVICE_ROLE_PERIPHERAL_ONLY = 0
 ```
 
-Only peripheral supported.
+The Bluetooth device can only be used as a peripheral device.
 
 **Since:** 23
 

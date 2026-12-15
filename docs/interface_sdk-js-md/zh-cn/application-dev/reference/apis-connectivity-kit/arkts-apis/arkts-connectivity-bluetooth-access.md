@@ -32,7 +32,7 @@ import { access } from '@kit.ConnectivityKit';
 | [isBluetoothSupported](arkts-connectivity-access-isbluetoothsupported-f.md#isbluetoothsupported-1) | 查询本机是否支持蓝牙能力。 |
 | [isValidRandomDeviceId](arkts-connectivity-access-isvalidrandomdeviceid-f.md#isvalidrandomdeviceid-1) | 判断对端蓝牙设备的虚拟MAC地址是否有效。 |
 | [off('stateChange')](arkts-connectivity-access-off-f.md#offstatechange) | 取消订阅本端蓝牙开关状态变化事件。从API18开始不再校验ohos.permission.ACCESS_BLUETOOTH权限。 |
-| [on('stateChange')](arkts-connectivity-access-on-f.md#onstatechange) | 订阅本端蓝牙开关状态变化事件。使用Callback异步回调。从API18开始不再校验ohos.permission.ACCESS_BLUETOOTH权限。 |
+| [on('stateChange')](arkts-connectivity-access-on-f.md#onstatechange) | 订阅本端蓝牙开关状态变化事件。使用callback异步回调。从API18开始不再校验ohos.permission.ACCESS_BLUETOOTH权限。 |
 | [startSnoopCapture](arkts-connectivity-access-startsnoopcapture-f.md#startsnoopcapture-1) | 启动HCI报文嗅探，返回携带实时HCI数据流的socket文件描述符。 |
 | [stopSnoopCapture](arkts-connectivity-access-stopsnoopcapture-f.md#stopsnoopcapture-1) | 停止HCI报文嗅探。 |
 
@@ -41,11 +41,11 @@ import { access } from '@kit.ConnectivityKit';
 
 | 名称 | 说明 |
 | --- | --- |
-| [factoryReset](arkts-connectivity-access-factoryreset-f-sys.md#factoryreset-1) | 恢复蓝牙出厂设置。使用Callback异步回调。 |
+| [factoryReset](arkts-connectivity-access-factoryreset-f-sys.md#factoryreset-1) | 恢复蓝牙出厂设置。使用callback异步回调。 |
 | [factoryReset](arkts-connectivity-access-factoryreset-f-sys.md#factoryreset-2) | 恢复蓝牙出厂设置。使用Promise异步回调。 |
 | [getLocalAddress](arkts-connectivity-access-getlocaladdress-f-sys.md#getlocaladdress-1) | 获取本端设备的蓝牙地址。 |
 | [notifyDialogResult](arkts-connectivity-access-notifydialogresult-f-sys.md#notifydialogresult-1) | 将用户操作蓝牙对话框的行为通知给蓝牙服务。使用Promise异步回调。 |
-| [restrictBluetooth](arkts-connectivity-access-restrictbluetooth-f-sys.md#restrictbluetooth-1) | 约束当前蓝牙设备的BR/EDR能力，约束后设备的经典蓝牙功能将受限，适用于仅需使用低功耗蓝牙的场景。使用Promise异步回调。 |
+| [restrictBluetooth](arkts-connectivity-access-restrictbluetooth-f-sys.md#restrictbluetooth-1) | 约束当前蓝牙设备的BR/EDR能力，约束后设备的传统蓝牙功能将受限，适用于仅需使用低功耗蓝牙的场景。使用Promise异步回调。 |
 <!--DelEnd-->
 
 <!--Del-->

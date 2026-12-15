@@ -4,7 +4,7 @@
 export interface StateChangeParam
 ```
 
-Profile state change parameters.
+Defines the parameters for the profile connection status change between the local and peer Bluetooth devices.
 
 **Since:** 10
 
@@ -24,7 +24,7 @@ import { baseProfile } from '@kit.ConnectivityKit';
 cause: DisconnectCause
 ```
 
-Cause of disconnect
+Reason of profile disconnection.
 
 **Type:** [DisconnectCause](arkts-connectivity-baseprofile-disconnectcause-e.md)
 
@@ -42,7 +42,7 @@ Cause of disconnect
 deviceId: string
 ```
 
-The address of device
+Address of the peer device, for example, XX:XX:XX:XX:XX:XX.
 
 **Type:** string
 
@@ -60,7 +60,7 @@ The address of device
 role?: PanRole
 ```
 
-PAN role of the device
+[PAN](../../../connectivity/bluetooth/terminology.md#pan) role of the current peer device. This field is returned only when the PAN profile connection status changes. It does not exist in non-PAN scenarios.
 
 **Type:** [PanRole](arkts-connectivity-baseprofile-panrole-e.md)
 
@@ -78,7 +78,7 @@ PAN role of the device
 state: ProfileConnectionState
 ```
 
-Profile state value
+Profile connection status.
 
 **Type:** [ProfileConnectionState](arkts-connectivity-baseprofile-profileconnectionstate-t.md)
 

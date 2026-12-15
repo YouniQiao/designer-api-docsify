@@ -6,6 +6,11 @@ declare class RepeatController
 
 Repeat组件的控制器。通过[RepeatOptions](arkts-arkui-repeat-comp-repeatoptions-i.md)中的controller字段将控制器绑定到Repeat组件上，需要清理缓存时调用[clearCache](#clearcache)清理Repeat组件复用池中的节点。
 
+> **说明：** 
+> 
+> 1. controller仅在Repeat创建时绑定，不支持动态修改。
+> 2. 一个控制器只能控制一个Repeat组件。若将控制器绑定到另一个Repeat，则之前的绑定自动失效，控制器仅控制最后绑定的组件。
+
 **起始版本：** 26.1.0
 
 <!--Device-unnamed-declare class RepeatController--><!--Device-unnamed-declare class RepeatController-End-->

@@ -1,4 +1,4 @@
-# @ohos.nearlink.dataTransfer
+# @ohos.nearlink.dataTransfer(Starflash data transmission capability)
 
 This module provides the NearLink data transfer capability, including port channel management, connection management, data sending and receiving, and connection status query and subscription.
 

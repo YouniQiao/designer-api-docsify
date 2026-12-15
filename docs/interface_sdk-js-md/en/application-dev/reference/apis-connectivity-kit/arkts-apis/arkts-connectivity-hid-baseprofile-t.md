@@ -4,7 +4,7 @@
 type BaseProfile = baseProfile.BaseProfile
 ```
 
-Base interface of profile.
+Defines the **BaseProfile** API, which provides common capabilities such as subscription to connection status and connection status obtaining.
 
 **Type:** [baseProfile.BaseProfile](arkts-connectivity-baseprofile-baseprofile-i.md)
 

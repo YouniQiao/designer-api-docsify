@@ -12,7 +12,9 @@ import { connection } from '@kit.ConnectivityKit';
 function getVirtualAddressByHash(algorithmType: HashAlgorithmType, hashValue: string): string
 ```
 
-Obtain the virtual address of the corresponding device based on the hash value of the real address.
+Obtains the corresponding [virtual MAC address](../../../connectivity/bluetooth/bluetooth-overview.md#bluetooth-device-address-type) based on the hash value of the [actual MAC address](../../../connectivity/bluetooth/bluetooth-overview.md#bluetooth-device-address-type) of a paired device.
+
+When [HashAlgorithmType](arkts-connectivity-connection-hashalgorithmtype-e.md) is HASH_ALGORITHM_SHA256, use the uppercase actual MAC address to generate the corresponding hash value (64 hexadecimal digits) through the SHA256 algorithm, take the last 32 digits as the input, and the letters in the hash value are case-insensitive.
 
 **Since:** 24
 
@@ -28,14 +30,14 @@ Obtain the virtual address of the corresponding device based on the hash value o
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| algorithmType | [HashAlgorithmType](arkts-connectivity-connection-hashalgorithmtype-e.md) | Yes | Indicate the hash algorithm type. |
-| hashValue | string | Yes | Indicate the hash value of the device MAC address. |
+| algorithmType | [HashAlgorithmType](arkts-connectivity-connection-hashalgorithmtype-e.md) | Yes | Hash algorithm type. |
+| hashValue | string | Yes | Hash value, for example, "c10b57deb2e1aafd255596e0d4fd6789". |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| string | Returns the virtual mac address. For example, "11:22:33:AA:BB:FF". |
+| string | Returns the virtual MAC address of the device corresponding to the hash value, for example, "XX:XX:XX:XX:XX:XX". The returned address is in uppercase. |
 
 **Error codes:**
 

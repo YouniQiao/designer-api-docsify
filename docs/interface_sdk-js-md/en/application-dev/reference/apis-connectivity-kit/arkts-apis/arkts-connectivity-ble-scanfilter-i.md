@@ -4,7 +4,7 @@
 interface ScanFilter
 ```
 
-Describes the criteria for filtering scanning results can be set.
+Defines the scan filters for BLE advertising packet data. Only advertising packets that meet the filter criteria are reported.
 
 **Since:** 10
 
@@ -24,7 +24,11 @@ import { ble } from '@kit.ConnectivityKit';
 address?: BluetoothAddress
 ```
 
-The address object of a BLE peripheral device, including the address type.
+BLE device address and address type.
+
+Compared with **deviceId**, this parameter can be used to specify both the BLE device address and address type to filter BLE advertising packets.
+
+If both this parameter and **deviceId** are specified, only this parameter takes effect.
 
 **Type:** [BluetoothAddress](arkts-connectivity-ble-bluetoothaddress-t.md)
 
@@ -42,7 +46,7 @@ The address object of a BLE peripheral device, including the address type.
 deviceId?: string
 ```
 
-The address of a BLE peripheral device
+BLE device address. Example: XX:XX:XX:XX:XX:XX If both this parameter and **address** are set, the value of **address** is used and this parameter does not take effect.
 
 **Type:** string
 
@@ -62,7 +66,7 @@ The address of a BLE peripheral device
 manufactureData?: ArrayBuffer
 ```
 
-Manufacture data.
+Manufacturer data. This parameter can be used with **manufactureId** to filter specific manufacturers. Example: [0x1F,0x2F,0x3F]
 
 **Type:** ArrayBuffer
 
@@ -82,7 +86,7 @@ Manufacture data.
 manufactureDataMask?: ArrayBuffer
 ```
 
-Manufacture data mask.
+Manufacturer data mask. This parameter can be used with **manufactureData** to filter specific manufacturer data. Example: [0xFF,0xFF,0xFF]
 
 **Type:** ArrayBuffer
 
@@ -102,7 +106,7 @@ Manufacture data mask.
 manufactureId?: number
 ```
 
-Manufacture id.
+Manufacturer ID, for example, 0x0006.
 
 **Type:** number
 
@@ -122,7 +126,7 @@ Manufacture id.
 name?: string
 ```
 
-The name of a BLE peripheral device
+BLE device name.
 
 **Type:** string
 
@@ -142,7 +146,7 @@ The name of a BLE peripheral device
 rssiThreshold?: number
 ```
 
-RSSI threshold for filtering advertising that pass through.
+RSSI threshold, in dBm. The value range can be [–128, 127] according to the Bluetooth protocol. You are advised to set a value in the range of [–90, 127].
 
 **Type:** number
 
@@ -162,7 +166,7 @@ RSSI threshold for filtering advertising that pass through.
 serviceData?: ArrayBuffer
 ```
 
-Service data.
+Service data, for example, [0x90,0x00,0xF1,0xF2].
 
 **Type:** ArrayBuffer
 
@@ -182,7 +186,7 @@ Service data.
 serviceDataMask?: ArrayBuffer
 ```
 
-Service data mask.
+Service data mask. This parameter can be used with **serviceData** to filter specific service data. Example: [0xFF,0xFF,0xFF,0xFF]
 
 **Type:** ArrayBuffer
 
@@ -202,7 +206,7 @@ Service data mask.
 serviceSolicitationUuid?: string
 ```
 
-Service solicitation UUID.
+Service solicitation UUID. This parameter is usually carried in the broadcast packets of a central device, indicating the UUID of the service that the central device wants to search for. Example: 00001888-0000-1000-8000- 00805F9B34FB
 
 **Type:** string
 
@@ -222,7 +226,7 @@ Service solicitation UUID.
 serviceSolicitationUuidMask?: string
 ```
 
-Service solicitation UUID mask.
+Service solicitation UUID mask. This parameter can be used with **serviceSolicitationUuid** to filter specific service solicitation UUIDs. Example: FFFFFFFF-FFFF-FFFF-FFFF-FFFFFFFFFFFF
 
 **Type:** string
 
@@ -242,7 +246,7 @@ Service solicitation UUID mask.
 serviceUuid?: string
 ```
 
-The service UUID of a BLE peripheral device
+Service UUID. This parameter is usually carried in the broadcast packets of a peripheral device, indicating the service UUID supported by the peripheral device. for example, 00001888-0000-1000-8000-00805f9b34fb.
 
 **Type:** string
 
@@ -262,7 +266,7 @@ The service UUID of a BLE peripheral device
 serviceUuidMask?: string
 ```
 
-Service UUID mask.
+Service UUID mask. This parameter can be used with **serviceUuid** to filter specific service UUIDs. Example: FFFFFFFF-FFFF-FFFF-FFFF-FFFFFFFFFFFF
 
 **Type:** string
 

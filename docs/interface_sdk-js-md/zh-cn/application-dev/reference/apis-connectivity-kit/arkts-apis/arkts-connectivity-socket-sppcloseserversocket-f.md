@@ -14,7 +14,7 @@ function sppCloseServerSocket(socket: number): void
 
 服务端使用，删除指定的服务端套接字。
 
-需先调用[socket.sppListen](arkts-connectivity-socket-spplisten-f.md)并获取到有效的服务端监听套接字标识符。若服务端无需继续监听，可调用本接口以关闭监听套接字，蓝牙子系统会删除此前注册的服务。如果此时客户端发起连接，就会连接失败。若服务端此时与其他客户端存在连接，该接口调用后，也会主动断开与客户端的连接。
+<br>- 需先调用[socket.sppListen](arkts-connectivity-socket-spplisten-f.md)并获取到有效的服务端监听套接字标识符。<br>- 若服务端无需继续监听，可调用本接口以关闭监听套接字，蓝牙子系统会删除此前注册的服务。如果此时客户端发起连接，就会连接失败。<br>- 若服务端此时与其他客户端存在连接，该接口调用后，也会主动断开与客户端的连接。
 
 **起始版本：** 10
 
@@ -26,7 +26,7 @@ function sppCloseServerSocket(socket: number): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| socket | number | 是 | 服务端监听套接字的ID。该值是调用[socket.sppListen](arkts-connectivity-socket-spplisten-f.md)接口，通过其异步callback获取到的。 |
+| socket | number | 是 | 服务端监听套接字的ID。<br>该值是调用[socket.sppListen](arkts-connectivity-socket-spplisten-f.md)接口，通过其异步callback获取到的。 |
 
 **错误码：**
 

@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 characteristicUuid: string
 ```
 
-内容发生变化的特征值UUID。例如：00002a11-0000-1000-8000-00805f9b34fb。
+特征值UUID。例如：00002a11-0000-1000-8000-00805f9b34fb。
 
 **类型：** string
 
@@ -44,7 +44,7 @@ characteristicUuid: string
 characteristicValue: ArrayBuffer
 ```
 
-特征值对应的数据内容。
+特征值的数据内容。
 
 **类型：** ArrayBuffer
 

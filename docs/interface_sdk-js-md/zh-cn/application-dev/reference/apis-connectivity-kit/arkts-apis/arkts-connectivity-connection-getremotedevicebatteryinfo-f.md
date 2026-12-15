@@ -14,7 +14,7 @@ function getRemoteDeviceBatteryInfo(deviceId: string): Promise<BatteryInfo>
 
 获取对端蓝牙设备的电量信息。使用Promise异步回调。
 
-对端蓝牙设备的电量信息变更通过[on('batteryChange')](arkts-connectivity-connection-on-f.md#onbatterychange)的回调结果获取。从API version 21开始，此接口支持使用对端设备的实际MAC地址获取电量信息。
+<br>- 对端蓝牙设备的电量信息变更通过[on('batteryChange')](arkts-connectivity-connection-on-f.md#onbatterychange)的回调结果获取。<br>- 从API version 21开始，此接口支持使用对端设备的实际MAC地址获取电量信息。
 
 **起始版本：** 12
 
@@ -30,7 +30,7 @@ function getRemoteDeviceBatteryInfo(deviceId: string): Promise<BatteryInfo>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示对端蓝牙设备的MAC地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 表示对端蓝牙设备的MAC地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 

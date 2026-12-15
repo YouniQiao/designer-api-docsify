@@ -1,6 +1,6 @@
 # @ohos.bluetooth.baseProfile(蓝牙baseProfile模块)
 
-本模块提供不同的蓝牙技术协议的基础公共方法，为A2DP、HFP、PAN等蓝牙Profile提供连接状态查询、连接状态订阅与取消订阅等公共能力，适用于需要在应用中统一管理多种蓝牙Profile连接状态的场景。
+本模块提供不同的蓝牙技术协议的基础公共方法，为[A2DP](../../../connectivity/bluetooth/terminology.md#a2dp)、[HFP](../../../connectivity/bluetooth/terminology.md#hfp)、[PAN](../../../connectivity/bluetooth/terminology.md#pan)等蓝牙[Profile](../../../connectivity/bluetooth/terminology.md#profile)提供连接状态查询、连接状态订阅与取消订阅等公共能力，适用于需要在应用中统一管理多种蓝牙Profile连接状态的场景。
 
 **起始版本：** 10
 

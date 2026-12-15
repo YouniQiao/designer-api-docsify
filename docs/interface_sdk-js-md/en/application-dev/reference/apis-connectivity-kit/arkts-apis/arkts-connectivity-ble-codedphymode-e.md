@@ -4,7 +4,7 @@
 enum CodedPhyMode
 ```
 
-Coded phy mode for advertising or connection.
+Enumerates the coding modes for the physical channel whose type is **BLE_PHY_CODED**.
 
 **Since:** 23
 
@@ -18,7 +18,7 @@ Coded phy mode for advertising or connection.
 BLE_PHY_CODED_S2 = 1
 ```
 
-Use coded S2 phy for advertising or connection.
+Adds 1 bit of redundancy information each time 1 bit of valid data is sent. The transmission speed is fast, and the anti-interference capability is strong. This mode is suitable for medium distances (10 m to 100 m). The theoretical data rate is 500 kbit/s.
 
 **Since:** 23
 
@@ -34,7 +34,7 @@ Use coded S2 phy for advertising or connection.
 BLE_PHY_CODED_S8 = 2
 ```
 
-Use coded S8 phy for advertising or connection.
+Adds 7 bits of redundancy information each time 1 bit of valid data is sent. The transmission speed is slow, but the anti-interference capability is stronger. This mode is suitable for long distances (100 m to 300 m). The theoretical data rate is 125 kbit/s.
 
 **Since:** 23
 

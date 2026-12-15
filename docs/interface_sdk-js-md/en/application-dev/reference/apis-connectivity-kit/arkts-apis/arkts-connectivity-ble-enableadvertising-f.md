@@ -12,7 +12,9 @@ import { ble } from '@kit.ConnectivityKit';
 function enableAdvertising(advertisingEnableParams: AdvertisingEnableParams, callback: AsyncCallback<void>): void
 ```
 
-Enable the advertising with a specific ID temporarily.
+Enables BLE advertising based on the specified **advertisingId**. This API uses an asynchronous callback to return the result.
+
+<br>- The advertising resource corresponding to **advertisingId** in [AdvertisingEnableParams](arkts-connectivity-ble-advertisingenableparams-i.md) has been allocated when [ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md) is called to start BLE for the first time. <br>- If the advertising duration is specified in [ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md), advertising will stop after the duration elapses. You can call this API to enable advertising again. <br>- If advertising is disabled by calling [ble.disableAdvertising](arkts-connectivity-ble-disableadvertising-f.md), you can call this API to enable advertising again. <br>- You can obtain the operation result through the callback of [ble.on('advertisingStateChange')](arkts-connectivity-ble-on-f.md#onadvertisingstatechange).
 
 **Since:** 11
 
@@ -28,8 +30,8 @@ Enable the advertising with a specific ID temporarily.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| advertisingEnableParams | [AdvertisingEnableParams](arkts-connectivity-ble-advertisingenableparams-i.md) | Yes | Indicates the params for enable advertising. |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | the callback result. |
+| advertisingEnableParams | [AdvertisingEnableParams](arkts-connectivity-ble-advertisingenableparams-i.md) | Yes | Parameters for temporarily enabling BLE advertising. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. If the advertising is successfully restarted, **err** is **undefined**. Otherwise, **err** is an error object. |
 
 **Error codes:**
 
@@ -120,7 +122,9 @@ try {
 function enableAdvertising(advertisingEnableParams: AdvertisingEnableParams): Promise<void>
 ```
 
-Enable the advertising with a specific ID temporarily.
+Enables BLE advertising based on the specified **advertisingId**. This API uses a promise to return the result.
+
+<br>- The advertising resource corresponding to **advertisingId** in [AdvertisingEnableParams](arkts-connectivity-ble-advertisingenableparams-i.md) has been allocated when [ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md) is called to start BLE for the first time. <br>- If the advertising duration is specified in [ble.startAdvertising](arkts-connectivity-ble-startadvertising-f.md), advertising will stop after the duration elapses. You can call this API to enable advertising again. <br>- If advertising is disabled by calling [ble.disableAdvertising](arkts-connectivity-ble-disableadvertising-f.md), you can call this API to enable advertising again. <br>- You can obtain the operation result through the callback of [ble.on('advertisingStateChange')](arkts-connectivity-ble-on-f.md#onadvertisingstatechange).
 
 **Since:** 11
 
@@ -136,13 +140,13 @@ Enable the advertising with a specific ID temporarily.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| advertisingEnableParams | [AdvertisingEnableParams](arkts-connectivity-ble-advertisingenableparams-i.md) | Yes | Indicates the params for enable advertising. |
+| advertisingEnableParams | [AdvertisingEnableParams](arkts-connectivity-ble-advertisingenableparams-i.md) | Yes | Parameters for temporarily enabling BLE advertising. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Returns the promise object. |
+| Promise&lt;void&gt; | Promise that returns no value. |
 
 **Error codes:**
 

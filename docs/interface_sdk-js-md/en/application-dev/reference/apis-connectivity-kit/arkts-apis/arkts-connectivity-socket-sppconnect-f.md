@@ -12,7 +12,9 @@ import { socket } from '@kit.ConnectivityKit';
 function sppConnect(deviceId: string, options: SppOptions, callback: AsyncCallback<number>): void
 ```
 
-Connects to a remote device over the socket.
+Creates a client socket and sends a connection request to the specific service of the server. This API uses an asynchronous callback to return the result.
+
+<br>- The **type** parameter in [SppOptions](arkts-connectivity-socket-sppoptions-i.md) indicates the type of the service to be connected. <br>- Ensure that the service to be connected is available on the server. The server can use [socket.sppListen](arkts-connectivity-socket-spplisten-f.md) to subscribe to connection requests from the client. <br>- After the connection is established, the client can call [socket.sppWrite](arkts-connectivity-socket-sppwrite-f.md) or [socket.sppWriteAsync](arkts-connectivity-socket-sppwriteasync-f.md) to transmit data with the server. <br>- If the connection is no longer needed, the client can call [socket.sppCloseClientSocket](arkts-connectivity-socket-sppcloseclientsocket-f.md) to disconnect the connection.
 
 **Since:** 10
 
@@ -26,9 +28,9 @@ Connects to a remote device over the socket.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Indicates device ID. For example, "11:22:33:AA:BB:FF". |
-| options | [SppOptions](arkts-connectivity-socket-sppoptions-i.md) | Yes | Indicates the connect parameters [SppOptions](arkts-connectivity-socket-sppoptions-i.md). |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;number&gt; | Yes | Callback used to return a client socket ID. |
+| deviceId | string | Yes | Address of the remote device, for example, XX:XX:XX:XX:XX:XX. |
+| options | [SppOptions](arkts-connectivity-socket-sppoptions-i.md) | Yes | Socket configuration parameters. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;number&gt; | Yes | Callback used to return the result. If the connection is successfully initiated by the client, **err** is **undefined**, and **data** is the ID (a non-negative number) of the current client socket. Otherwise, **err** is an error object. |
 
 **Error codes:**
 

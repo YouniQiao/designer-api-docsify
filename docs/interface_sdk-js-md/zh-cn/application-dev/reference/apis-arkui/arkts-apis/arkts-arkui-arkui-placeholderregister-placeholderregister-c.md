@@ -85,7 +85,7 @@ register(id: string, builder: WrappedBuilder<[]>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [100031](../errorcode-scroll.md#100031-占位模板注册被拒绝) | Registration rejected: the builder is not marked with **@Builder({ isPlaceholder: true })**. The ID is not registered. |
+| [100031](../errorcode-scroll.md#100031-占位模板注册被拒绝) | Registration rejected: the builder is not marked with @Builder({ isPlaceholder: true }). The ID is not registered. |
 
 ## unregister
 

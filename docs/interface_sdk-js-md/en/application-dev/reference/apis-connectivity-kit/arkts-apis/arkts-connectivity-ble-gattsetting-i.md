@@ -4,7 +4,7 @@
 interface GattSetting
 ```
 
-Describes the setting for Gatt Connection.
+Describes the parameters of a GATT connection.
 
 **Since:** 26.0.0
 
@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 autoConnect?: boolean
 ```
 
-Indicates whether to automatically connect to the remote device, default is `false`
+Whether to directly connect to the remote device or automatically connect to the remote device when it is available. The value **true** indicates that the remote device is automatically connected when it is available, and the value **false** indicates that the remote device is directly connected. false
 
 **Type:** boolean
 
@@ -44,7 +44,7 @@ Indicates whether to automatically connect to the remote device, default is `fal
 transport?: BluetoothTransport
 ```
 
-Transport of the connection, default is `TRANSPORT_LE`
+Transport type of the connection. The default value is **TRANSPORT_LE**.
 
 **Type:** [BluetoothTransport](arkts-connectivity-ble-bluetoothtransport-t.md)
 

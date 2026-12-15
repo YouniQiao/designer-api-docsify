@@ -12,7 +12,7 @@ import { map } from '@kit.ConnectivityKit';
 function createMapMseProfile(): MapMseProfile
 ```
 
-create the instance of MAP MSE profile.
+Creates a [Message Server Equipment (MSE)](../../../connectivity/bluetooth/terminology.md#mse) instance. Through this instance, you can use API provided when the local device is used as the MSE and implement functions such as obtaining the Bluetooth message service connection status of the local device. This API is applicable to scenarios such as Bluetooth message synchronization and viewing messages of the Bluetooth car kit.
 
 **Since:** 11
 
@@ -24,7 +24,7 @@ create the instance of MAP MSE profile.
 
 | Type | Description |
 | --- | --- |
-| [MapMseProfile](arkts-connectivity-map-mapmseprofile-i-sys.md) | Returns the instance of map mse profile. |
+| [MapMseProfile](arkts-connectivity-map-mapmseprofile-i-sys.md) | **MapMseProfile** instance. This instance can be used by the local device as an MSE to access Bluetooth messages. |
 
 **Error codes:**
 

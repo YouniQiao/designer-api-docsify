@@ -4,7 +4,7 @@
 export enum AccessAuthorization
 ```
 
-Enum for the PBAP or MAP access authorization.
+Enumerates the Bluetooth access authorization states. This method can be used to indicate the authorization state for a peer Bluetooth device to access the local Bluetooth profile (such as contacts and messages), which can be used in Bluetooth data access authorization scenarios.
 
 **Since:** 11
 
@@ -20,7 +20,7 @@ Enum for the PBAP or MAP access authorization.
 ALLOWED = 1
 ```
 
-Allow access.
+Access allowed.
 
 **Since:** 11
 
@@ -52,7 +52,7 @@ Access rejected.
 UNKNOWN = 0
 ```
 
-Authorization unknown.
+Unknown.
 
 **Since:** 11
 

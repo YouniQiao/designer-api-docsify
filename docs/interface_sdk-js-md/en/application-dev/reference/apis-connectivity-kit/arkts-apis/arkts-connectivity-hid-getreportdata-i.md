@@ -4,7 +4,7 @@
 interface GetReportData
 ```
 
-Describe the GET_REPORT data is received from remote host.
+Describes the events for sending [GET_REPORT](../../../connectivity/bluetooth/terminology.md#hid) transmission requests by an HID host to an HID device.
 
 **Since:** 23
 
@@ -24,7 +24,7 @@ import { hid } from '@kit.ConnectivityKit';
 bufferSize: number
 ```
 
-bufferSize of GET_REPORT data, maximum number of octets to transfer during data phase.
+Length of received data, in bytes.
 
 **Type:** number
 
@@ -42,7 +42,7 @@ bufferSize of GET_REPORT data, maximum number of octets to transfer during data 
 id: number
 ```
 
-id of GET_REPORT data.
+Report ID defined in the descriptor provided by [HidDeviceSdp](arkts-connectivity-hid-hiddevicesdp-i.md) during HID device registration, which is used to identify the report type. For a simple device without an ID, this parameter must be set to **0**. For a device that defines multiple report IDs, the corresponding ID value must be passed, which must be the same as the value defined in the descriptor.
 
 **Type:** number
 
@@ -60,7 +60,7 @@ id of GET_REPORT data.
 type: ReportType
 ```
 
-reportType of GET_REPORT data.
+Report type.
 
 **Type:** [ReportType](arkts-connectivity-hid-reporttype-e.md)
 

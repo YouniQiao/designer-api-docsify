@@ -4,7 +4,7 @@
 enum ControlType
 ```
 
-Describes the control type.
+Enumerates control types.
 
 **Since:** 15
 
@@ -20,7 +20,7 @@ Describes the control type.
 ERASE = 4
 ```
 
-Indicates the control command of erase.
+Erase
 
 **Since:** 15
 
@@ -38,7 +38,7 @@ Indicates the control command of erase.
 FLASH = 2
 ```
 
-Indicates the control command of flash.
+Flash
 
 **Since:** 15
 
@@ -56,7 +56,7 @@ Indicates the control command of flash.
 LOCK = 3
 ```
 
-Indicates the control command of lock.
+Lock
 
 **Since:** 15
 
@@ -74,7 +74,7 @@ Indicates the control command of lock.
 PLAY = 0
 ```
 
-Indicates the control command of play.
+Play
 
 **Since:** 15
 
@@ -92,7 +92,7 @@ Indicates the control command of play.
 VIBRATE = 1
 ```
 
-Indicates the control command of vibration.
+Vibration
 
 **Since:** 15
 

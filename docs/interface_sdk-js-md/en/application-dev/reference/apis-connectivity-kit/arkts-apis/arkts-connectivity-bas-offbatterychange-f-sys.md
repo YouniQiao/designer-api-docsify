@@ -12,7 +12,9 @@ import { bas } from '@kit.ConnectivityKit';
 function offBatteryChange(callback?: Callback<BatteryInfo>): void
 ```
 
-Unsubscribe the event of battery state changes from a remote device.
+Unsubscribes from battery level change events of a peer device.
+
+This API cannot be used together with [connection.off('batteryChange')](arkts-connectivity-connection-off-f.md#offbatterychange).
 
 **Since:** 26.0.0
 
@@ -30,7 +32,7 @@ Unsubscribe the event of battery state changes from a remote device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BatteryInfo](arkts-connectivity-connection-batteryinfo-i.md)&gt; | No | Callback used to listen. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[BatteryInfo](arkts-connectivity-connection-batteryinfo-i.md)&gt; | No | Callback used to return the result. <br>If this parameter is specified, it must be the same as the callback in [bas.onBatteryChange](arkts-connectivity-bas-onbatterychange-f-sys.md). If this parameter is not specified, all callbacks for battery level changes are unregistered. |
 
 **Error codes:**
 

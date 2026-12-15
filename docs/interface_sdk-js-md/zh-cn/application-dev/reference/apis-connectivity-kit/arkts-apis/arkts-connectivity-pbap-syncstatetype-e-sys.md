@@ -4,7 +4,7 @@
 enum SyncStateType
 ```
 
-电话本同步状态类型。
+电话簿同步状态类型的枚举。
 
 **起始版本：** 26.0.1
 
@@ -20,7 +20,7 @@ enum SyncStateType
 PHONEBOOK_STATE_DOWNLOAD_ERROR = 3
 ```
 
-电话本下载错误。
+电话簿下载错误。
 
 **起始版本：** 26.0.1
 
@@ -38,7 +38,7 @@ PHONEBOOK_STATE_DOWNLOAD_ERROR = 3
 PHONEBOOK_STATE_DOWNLOADED = 2
 ```
 
-电话本下载完成。
+电话簿下载完成。
 
 **起始版本：** 26.0.1
 

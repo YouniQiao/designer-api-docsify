@@ -4,7 +4,7 @@
 interface NotifyCharacteristic
 ```
 
-Describes the value of the indication or notification sent by the Gatt server.
+Defines the structure of characteristic notification.
 
 **Since:** 10
 
@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 characteristicUuid: string
 ```
 
-The UUID of a NotifyCharacteristic instance
+Characteristic UUID, for example, 00002a11-0000-1000-8000-00805f9b34fb.
 
 **Type:** string
 
@@ -44,7 +44,7 @@ The UUID of a NotifyCharacteristic instance
 characteristicValue: ArrayBuffer
 ```
 
-The value of a NotifyCharacteristic instance
+Characteristic value.
 
 **Type:** ArrayBuffer
 
@@ -64,7 +64,7 @@ The value of a NotifyCharacteristic instance
 confirm: boolean
 ```
 
-Specifies whether to request confirmation from the BLE peripheral device (indication) or send a notification. Value `true` indicates the former and `false` indicates the latter.
+Whether confirmation is required. The value **true** indicates that confirmation is required for an indication, and the value **false** indicates that confirmation is not required for a notification.
 
 **Type:** boolean
 
@@ -84,7 +84,7 @@ Specifies whether to request confirmation from the BLE peripheral device (indica
 serviceUuid: string
 ```
 
-The UUID of the [GattService](arkts-connectivity-ble-gattservice-i.md) instance to which the characteristic belongs
+Service UUID of the characteristic, for example, 00001888-0000-1000-8000-00805f9b34fb.
 
 **Type:** string
 

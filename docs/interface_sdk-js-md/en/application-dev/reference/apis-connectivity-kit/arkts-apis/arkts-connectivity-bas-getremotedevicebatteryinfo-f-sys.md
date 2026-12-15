@@ -12,7 +12,9 @@ import { bas } from '@kit.ConnectivityKit';
 function getRemoteDeviceBatteryInfo(deviceId: BluetoothAddress): Promise<BatteryInfo>
 ```
 
-Get remote device battery information.
+Queries the battery level of a peer device. This API uses a promise to return the result.
+
+<br>- Before using this API, you are advised to use [isBasSupported](arkts-connectivity-bas-isbassupported-f-sys.md) to check whether the local device supports obtaining the battery level of a peer device. <br>- Only BLE peripheral devices that support the battery service (with UUID of **0000180F-0000-1000-8000-00805F9B34FB**) defined by the Bluetooth protocol can obtain the battery level. <br>- You can obtain the battery level of the peer Bluetooth device from the callback of [onBatteryChange](arkts-connectivity-bas-onbatterychange-f-sys.md). <br>- This API can be used to obtain the battery level of the peer Bluetooth device based on the actual and random MAC addresses of the peer device.
 
 **Since:** 26.0.0
 
@@ -30,13 +32,13 @@ Get remote device battery information.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | [BluetoothAddress](arkts-connectivity-common-bluetoothaddress-i.md) | Yes | Indicates address of peer device. |
+| deviceId | [BluetoothAddress](arkts-connectivity-common-bluetoothaddress-i.md) | Yes | Address of the peer device. <br>- **address**, **addressType**, and **rawAddressType** in **BluetoothAddress** are mandatory. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;[BatteryInfo](arkts-connectivity-connection-batteryinfo-i.md)&gt; | Returns the battery info. |
+| Promise&lt;[BatteryInfo](arkts-connectivity-connection-batteryinfo-i.md)&gt; | Promise used to return the battery level of the peer device. |
 
 **Error codes:**
 

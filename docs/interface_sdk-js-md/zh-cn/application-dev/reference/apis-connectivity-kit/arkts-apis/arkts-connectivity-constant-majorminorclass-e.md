@@ -480,7 +480,7 @@ HEALTH_MEDICATION_MONITOR = 0x092C
 HEALTH_PEAK_FLOW_MONITOR = 0x0928
 ```
 
-表示峰值流量计健康设备。
+表示峰值流量监控仪健康设备。
 
 **起始版本：** 10
 

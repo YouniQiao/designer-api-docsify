@@ -72,7 +72,7 @@ Certificate pinning type enums.
 
 | Enum item | Description |
 | -- | -- |
-| PUBLIC_KEY | Public key lock type.<br><!--Device-PUBLIC_KEY--><!--Device-PUBLIC_KEY-End--> |
+| PUBLIC_KEY | Public key pinning type.<br><!--Device-PUBLIC_KEY--><!--Device-PUBLIC_KEY-End--> |
 
 ### NetStack_HashAlgorithm
 
@@ -92,6 +92,6 @@ Hash algorithm enums.
 
 | Enum item | Description |
 | -- | -- |
-| SHA_256 | Sha256<br><!--Device-SHA_256--><!--Device-SHA_256-End--> |
+| SHA_256 | Sha256.<br><!--Device-SHA_256--><!--Device-SHA_256-End--> |
 
 

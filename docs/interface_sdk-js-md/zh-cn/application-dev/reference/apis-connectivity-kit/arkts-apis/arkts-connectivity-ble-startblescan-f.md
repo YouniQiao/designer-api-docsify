@@ -14,7 +14,7 @@ function startBLEScan(filters: Array<ScanFilter>, options?: ScanOptions): void
 
 发起BLE扫描流程。
 
-扫描结果会通过[ble.on('BLEDeviceFind')](arkts-connectivity-ble-on-f.md#onbledevicefind)的回调函数获取到。只能扫描BLE设备，调用[ble.stopBLEScan](arkts-connectivity-ble-stopblescan-f.md)可以停止该方法开启的扫描流程。该接口只支持单路扫描，即应用同时只能调用一次，下一次调用前，需要先调用[ble.stopBLEScan](arkts-connectivity-ble-stopblescan-f.md)停止上一次的扫描流程。若需要使用多路扫描，可使用[BleScanner](arkts-connectivity-ble-blescanner-i.md)。
+<br>- 扫描结果会通过[ble.on('BLEDeviceFind')](arkts-connectivity-ble-on-f.md#onbledevicefind)的回调函数获取到。只能扫描BLE设备，调用[ble.stopBLEScan](arkts-connectivity-ble-stopblescan-f.md)可以停止该方法开启的扫描流程。<br>- 该接口只支持单路扫描，即应用同时只能调用一次，下一次调用前，需要先调用[ble.stopBLEScan](arkts-connectivity-ble-stopblescan-f.md)停止上一次的扫描流程。<br>- 若需要使用多路扫描，可使用[BleScanner](arkts-connectivity-ble-blescanner-i.md)。
 
 **起始版本：** 10
 
@@ -32,7 +32,7 @@ function startBLEScan(filters: Array<ScanFilter>, options?: ScanOptions): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| filters | Array&lt;[ScanFilter](arkts-connectivity-ble-scanfilter-i.md)&gt; | 是 | 表示扫描结果过滤策略集合，符合过滤条件的设备会被保留。若该参数设置为null，将扫描所有可发现的周边BLE设备，但是不建议使用此方式，可能扫描到非预期设备，并增加功耗。 |
+| filters | Array&lt;[ScanFilter](arkts-connectivity-ble-scanfilter-i.md)&gt; | 是 | 表示扫描结果过滤策略集合，符合过滤条件的设备会被保留。<br>- 若该参数设置为null，将扫描所有可发现的周边BLE设备，但是不建议使用此方式，可能扫描到非预期设备，并增加功耗。 |
 | options | [ScanOptions](arkts-connectivity-ble-scanoptions-i.md) | 否 | 表示扫描的参数配置。不填写时使用默认配置。 |
 
 **错误码：**

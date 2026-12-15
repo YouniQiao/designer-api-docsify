@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function cancelPairingDevice(deviceId: string, callback: AsyncCallback<void>): void
 ```
 
-取消当前应用发起的与对端设备的配对。使用Callback异步回调。
+取消当前应用发起的与对端设备的配对。使用callback异步回调。
 
 本接口用于取消正在进行的配对流程，对端设备未处于配对中时调用本接口会失败。
 
@@ -30,7 +30,7 @@ function cancelPairingDevice(deviceId: string, callback: AsyncCallback<void>): v
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示要取消配对的对端设备MAC地址，由12个十六进制字符和5个冒号（:）组成，例如：“11:22:33:AA:BB:FF”。 |
+| deviceId | string | 是 | 表示要取消配对的对端设备MAC地址，由12个十六进制字符和5个冒号（:）组成，例如："11:22:33:AA:BB:FF"。 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | 是 | 回调函数。当取消配对成功，err为undefined，否则为错误对象。 |
 
 **错误码：**
@@ -82,7 +82,7 @@ function cancelPairingDevice(deviceId: string): Promise<void>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 表示要取消配对的对端设备MAC地址，由12个十六进制字符和5个冒号（:）组成，例如：“11:22:33:AA:BB:FF”。 |
+| deviceId | string | 是 | 表示要取消配对的对端设备MAC地址，由12个十六进制字符和5个冒号（:）组成，例如："11:22:33:AA:BB:FF"。 |
 
 **返回值：**
 

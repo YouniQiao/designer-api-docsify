@@ -14,7 +14,7 @@ function getConnectedBLEDevices(): Array<string>
 
 获取和本机设备已连接GATT的BLE设备集合。
 
-建议给server端使用，client端使用返回的设备地址集合为空。
+<br>- 建议给server端使用，client端使用返回的设备地址集合为空。
 
 **起始版本：** 10
 
@@ -30,7 +30,7 @@ function getConnectedBLEDevices(): Array<string>
 
 | 类型 | 说明 |
 | --- | --- |
-| Array&lt;string&gt; | 返回和本机设备已建立GATT连接的BLE设备地址集合。基于信息安全考虑，此处获取的设备地址为虚拟MAC地址。若和该设备地址配对成功后，该地址不会变更。若该设备重启蓝牙开关，重新获取到的虚拟地址会立即变更。若取消配对，蓝牙子系统会根据该地址的实际使用情况，决策后续变更时机；若其他应用正在使用该地址，则不会立刻变更。若要持久化保存该地址，可使用[access.addPersistentDeviceId](arkts-connectivity-access-addpersistentdeviceid-f.md)方法。 |
+| Array&lt;string&gt; | 返回和本机设备已建立GATT连接的BLE设备地址集合。<br>基于信息安全考虑，此处获取的设备地址为虚拟MAC地址。<br>- 若和该设备地址配对成功后，该地址不会变更。<br>- 若该设备重启蓝牙开关，重新获取到的虚拟地址会立即变更。<br>- 若取消配对，蓝牙子系统会根据该地址的实际使用情况，决策后续变更时机；若其他应用正在使用该地址，则不会立刻变更。<br>- 若要持久化保存该地址，可使用[access.addPersistentDeviceId](arkts-connectivity-access-addpersistentdeviceid-f.md)方法。 |
 
 **错误码：**
 
@@ -61,7 +61,7 @@ function getConnectedBLEDevices(profile: BleProfile): Array<string>
 
 根据指定的本机设备Profile协议类型，获取和本机设备已连接GATT的BLE设备集合。
 
-若指定本机设备作为client端，则返回与本机设备连接的所有server端设备地址集合。若指定本机设备作为server端，则返回与本机设备连接的所有client端设备地址集合。若指定本机设备同时作为client端和server端，则返回与本机设备连接的所有client端和server端设备地址集合。
+<br>- 若指定本机设备作为client端，则返回与本机设备连接的所有server端设备地址集合。<br>- 若指定本机设备作为server端，则返回与本机设备连接的所有client端设备地址集合。<br>- 若指定本机设备同时作为client端和server端，则返回与本机设备连接的所有client端和server端设备地址集合。
 
 **起始版本：** 21
 
@@ -77,13 +77,13 @@ function getConnectedBLEDevices(profile: BleProfile): Array<string>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| profile | [BleProfile](arkts-connectivity-ble-bleprofile-e.md) | 是 | 当前设备的Profile协议类型，表明该设备在GATT链路中的通信角色。GATT_CLIENT表示指定本机设备为client端角色，与其建立GATT连接的所有对端设备为server端角色。 |
+| profile | [BleProfile](arkts-connectivity-ble-bleprofile-e.md) | 是 | 当前设备的Profile协议类型，表明该设备在GATT链路中的通信角色。<br>- GATT_CLIENT表示指定本机设备为client端角色，与其建立GATT连接的所有对端设备为server端角色。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Array&lt;string&gt; | 返回和本机设备已建立GATT连接的BLE设备地址集合。基于信息安全考虑，此处获取的设备地址为虚拟MAC地址。若和该设备地址配对成功后，该地址不会变更。取消配对该设备或蓝牙关闭后，若重新获取，该虚拟地址会变更。蓝牙子系统会根据该地址的实际使用情况决策后续变更时机；若其他应用正在使用该地址，则不会立刻变更。若要持久化保存该地址，可使用[access.addPersistentDeviceId](arkts-connectivity-access-addpersistentdeviceid-f.md)方法 |
+| Array&lt;string&gt; | 返回和本机设备已建立GATT连接的BLE设备地址集合。<br>基于信息安全考虑，此处获取的设备地址为虚拟MAC地址。<br>- 若和该设备地址配对成功后，该地址不会变更。<br>- 取消配对该设备或蓝牙关闭后，若重新获取，该虚拟地址会变更。蓝牙子系统会根据该地址的实际使用情况决策后续变更时机；若其他应用正在使用该地址，则不会立刻变更。<br>- 若要持久化保存该地址，可使用[access.addPersistentDeviceId](arkts-connectivity-access-addpersistentdeviceid-f.md)方法。 |
 
 **错误码：**
 

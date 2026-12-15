@@ -14,6 +14,8 @@ function stopSnoopCapture(): void
 
 Stop capturing HCI packet.
 
+Before calling this API, the application must obtain the **PRIVILEGE_MONITOR_RAW_BLUETOOTH_PACKETS** privilege. You can call [requestAuthorization](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-authorization-authorizationmanager-i.md#requestauthorization) to request the authorization.
+
 **Since:** 26.1.0
 
 **Required permissions:** ohos.permission.ACCESS_BLUETOOTH

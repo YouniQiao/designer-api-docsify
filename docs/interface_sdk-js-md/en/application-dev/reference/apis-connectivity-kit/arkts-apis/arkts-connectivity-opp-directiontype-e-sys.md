@@ -4,7 +4,7 @@
 enum DirectionType
 ```
 
-Enum for file transfer direction.
+Enumerates file transfer directions.
 
 **Since:** 16
 
@@ -20,7 +20,7 @@ Enum for file transfer direction.
 INBOUND = 1
 ```
 
-The file transfer direction to receive.
+File receiving.
 
 **Since:** 16
 
@@ -38,7 +38,7 @@ The file transfer direction to receive.
 OUTBOUND = 0
 ```
 
-The file transfer direction to send.
+File sending.
 
 **Since:** 16
 

@@ -4,7 +4,7 @@
 interface HidDeviceSdp
 ```
 
-Describe the HID device capability fields of this endpoint being queried.
+Describes the service registration configuration of an HID device in the service discovery protocol ([SDP](../../../connectivity/bluetooth/terminology.md#sdp)). This API defines the identity, capability description, and protocol characteristics of an HID device, which are key parameters for an HID host to discover, identify, and connect an HID device.
 
 **Since:** 23
 
@@ -24,7 +24,7 @@ import { hid } from '@kit.ConnectivityKit';
 description: string
 ```
 
-description for this Bluetooth hid device. Maximum length is 50 bytes.
+Description of an HID device, in bytes. The value range is [1, 50].
 
 **Type:** string
 
@@ -42,7 +42,7 @@ description for this Bluetooth hid device. Maximum length is 50 bytes.
 descriptors: Uint8Array
 ```
 
-descriptors identifies the descriptors associated with the bluetooth hid device.
+Descriptor used to define Bluetooth HID device capabilities. The descriptors will assign a unique ID to each supported report and define the length, structure, and field meanings in the report. Setting this parameter must comply with the [USB HID](https://www.usb.org/hid) specifications.
 
 **Type:** Uint8Array
 
@@ -60,7 +60,7 @@ descriptors identifies the descriptors associated with the bluetooth hid device.
 name: string
 ```
 
-name of this Bluetooth hid device. Maximum length is 50 bytes.
+Name of an HID device, in bytes. The value range is [1, 50].
 
 **Type:** string
 
@@ -78,7 +78,7 @@ name of this Bluetooth hid device. Maximum length is 50 bytes.
 provider: string
 ```
 
-provider of this Bluetooth hid device. Maximum length is 50 bytes.
+Manufacturer information of an HID device, in bytes. The value range is [1, 50].
 
 **Type:** string
 
@@ -96,7 +96,7 @@ provider of this Bluetooth hid device. Maximum length is 50 bytes.
 subclass: Subclass
 ```
 
-Subclass of this Bluetooth HID device. Subclass represents the specific HID device type.
+Type of an HID device.
 
 **Type:** [Subclass](arkts-connectivity-hid-subclass-e.md)
 

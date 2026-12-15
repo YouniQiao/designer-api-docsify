@@ -24,7 +24,7 @@ import { ble } from '@kit.ConnectivityKit';
 serviceUuid: string
 ```
 
-服务UUID。
+要携带的服务UUID。
 
 **类型：** string
 
@@ -44,7 +44,7 @@ serviceUuid: string
 serviceValue: ArrayBuffer
 ```
 
-服务数据。
+要携带的服务数据内容。
 
 **类型：** ArrayBuffer
 

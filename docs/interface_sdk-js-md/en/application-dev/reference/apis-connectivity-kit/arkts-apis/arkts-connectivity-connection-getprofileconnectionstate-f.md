@@ -12,7 +12,7 @@ import { connection } from '@kit.ConnectivityKit';
 function getProfileConnectionState(profileId?: ProfileId): ProfileConnectionState
 ```
 
-Get the profile connection state of the current device.
+Obtains the connection state of a Bluetooth profile. The parameter ProfileId is optional.
 
 **Since:** 10
 
@@ -28,13 +28,13 @@ Get the profile connection state of the current device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| profileId | [ProfileId](arkts-connectivity-connection-profileid-t.md) | No | Indicate the profile id. This is an optional parameter. With profileId, returns the current connection state of this profile, [ProfileConnectionState](arkts-connectivity-connection-profileconnectionstate-t.md). Without profileId, if any profile is connected, STATE_CONNECTED is returned. Otherwise, STATE_DISCONNECTED is returned. |
+| profileId | [ProfileId](arkts-connectivity-connection-profileid-t.md) | No | Enum value of the profile. If ProfileId is carried, the connection state of the specified profile is returned. If ProfileId is not carried, the connection states of all supported profiles are checked and returned in the following priority order: <br>- If a connected profile exists, [STATE_CONNECTED](arkts-connectivity-constant-profileconnectionstate-e.md) is returned. <br>- If a connecting profile exists, [STATE_CONNECTING](arkts-connectivity-constant-profileconnectionstate-e.md) is returned. <br>- If a disconnecting profile exists, [STATE_DISCONNECTING](arkts-connectivity-constant-profileconnectionstate-e.md) is returned. <br>- If none of the preceding conditions is met, [STATE_DISCONNECTED](arkts-connectivity-constant-profileconnectionstate-e.md) is returned. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| [ProfileConnectionState](arkts-connectivity-connection-profileconnectionstate-t.md) | Returns the connection state. |
+| [ProfileConnectionState](arkts-connectivity-connection-profileconnectionstate-t.md) | Connection state of the profile. |
 
 **Error codes:**
 

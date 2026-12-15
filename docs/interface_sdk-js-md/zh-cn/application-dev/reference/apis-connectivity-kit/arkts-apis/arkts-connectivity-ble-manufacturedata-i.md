@@ -44,7 +44,7 @@ manufactureId: number
 manufactureValue: ArrayBuffer
 ```
 
-制造商特定的数据。
+要携带的制造商数据内容。
 
 **类型：** ArrayBuffer
 
