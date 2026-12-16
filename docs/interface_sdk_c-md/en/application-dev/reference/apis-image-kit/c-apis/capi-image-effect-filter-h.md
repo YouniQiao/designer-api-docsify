@@ -44,7 +44,7 @@ Declares the functions for setting filter parameters, registering custom filter 
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [OH_EffectFilterInfo \*OH_EffectFilterInfo_Create()](#oh_effectfilterinfo_create) | - | Create an OH_EffectFilterInfo instance. It should be noted that the life cycle of the OH_EffectFilterInfo instance pointed to by the return value * needs to be manually released by [OH_EffectFilterInfo_Release](capi-image-effect-filter-h.md#oh_effectfilterinfo_release) |
+| [OH_EffectFilterInfo \*OH_EffectFilterInfo_Create()](#oh_effectfilterinfo_create) | - | Create an OH_EffectFilterInfo instance. It should be noted that the life cycle of the OH_EffectFilterInfo instance pointed to by the return value * needs to be manually released by [OH_EffectFilterInfo_Release()](capi-image-effect-filter-h.md#oh_effectfilterinfo_release) |
 | [ImageEffect_ErrorCode OH_EffectFilterInfo_SetFilterName(OH_EffectFilterInfo \*info, const char \*name)](#oh_effectfilterinfo_setfiltername) | - | Set the filter name for OH_EffectFilterInfo structure |
 | [ImageEffect_ErrorCode OH_EffectFilterInfo_GetFilterName(OH_EffectFilterInfo \*info, char \*\*name)](#oh_effectfilterinfo_getfiltername) | - | Get the filter name from OH_EffectFilterInfo structure |
 | [ImageEffect_ErrorCode OH_EffectFilterInfo_SetSupportedBufferTypes(OH_EffectFilterInfo \*info, uint32_t size, ImageEffect_BufferType \*bufferTypeArray)](#oh_effectfilterinfo_setsupportedbuffertypes) | - | Set the supported buffer types for OH_EffectFilterInfo structure |
@@ -52,7 +52,7 @@ Declares the functions for setting filter parameters, registering custom filter 
 | [ImageEffect_ErrorCode OH_EffectFilterInfo_SetSupportedFormats(OH_EffectFilterInfo \*info, uint32_t size, ImageEffect_Format \*formatArray)](#oh_effectfilterinfo_setsupportedformats) | - | Set the supported formats for OH_EffectFilterInfo structure |
 | [ImageEffect_ErrorCode OH_EffectFilterInfo_GetSupportedFormats(OH_EffectFilterInfo \*info, uint32_t \*size, ImageEffect_Format \*\*formatArray)](#oh_effectfilterinfo_getsupportedformats) | - | Get the supported formats from OH_EffectFilterInfo structure |
 | [ImageEffect_ErrorCode OH_EffectFilterInfo_Release(OH_EffectFilterInfo \*info)](#oh_effectfilterinfo_release) | - | Clear the internal resources of the OH_EffectFilterInfo and destroy the OH_EffectFilterInfo instance |
-| [OH_EffectBufferInfo \*OH_EffectBufferInfo_Create()](#oh_effectbufferinfo_create) | - | Create an OH_EffectBufferInfo instance. It should be noted that the life cycle of the OH_EffectBufferInfo instance pointed to by the return value * needs to be manually released by [OH_EffectBufferInfo_Release](capi-image-effect-filter-h.md#oh_effectbufferinfo_release) |
+| [OH_EffectBufferInfo \*OH_EffectBufferInfo_Create()](#oh_effectbufferinfo_create) | - | Create an OH_EffectBufferInfo instance. It should be noted that the life cycle of the OH_EffectBufferInfo instance pointed to by the return value * needs to be manually released by [OH_EffectBufferInfo_Release()](capi-image-effect-filter-h.md#oh_effectbufferinfo_release) |
 | [ImageEffect_ErrorCode OH_EffectBufferInfo_SetAddr(OH_EffectBufferInfo \*info, void \*addr)](#oh_effectbufferinfo_setaddr) | - | Set access to the address of the image in memory |
 | [ImageEffect_ErrorCode OH_EffectBufferInfo_GetAddr(OH_EffectBufferInfo \*info, void \*\*addr)](#oh_effectbufferinfo_getaddr) | - | Provide direct access to the address of the image in memory for rendering the filter effects |
 | [ImageEffect_ErrorCode OH_EffectBufferInfo_SetWidth(OH_EffectBufferInfo \*info, int32_t width)](#oh_effectbufferinfo_setwidth) | - | Set the width of the image in pixels |
@@ -68,16 +68,16 @@ Declares the functions for setting filter parameters, registering custom filter 
 | [ImageEffect_ErrorCode OH_EffectBufferInfo_SetTextureId(OH_EffectBufferInfo \*info, int32_t textureId)](#oh_effectbufferinfo_settextureid) | - | Sets the texture ID of the image for an OH_EffectBufferInfo struct. |
 | [ImageEffect_ErrorCode OH_EffectBufferInfo_GetTextureId(OH_EffectBufferInfo \*info, int32_t \*textureId)](#oh_effectbufferinfo_gettextureid) | - | Obtains the texture ID of an image from an OH_EffectBufferInfo struct. |
 | [ImageEffect_ErrorCode OH_EffectBufferInfo_Release(OH_EffectBufferInfo \*info)](#oh_effectbufferinfo_release) | - | Clear the internal resources of the OH_EffectBufferInfo and destroy the OH_EffectBufferInfo instance |
-| [typedef bool (\*OH_EffectFilterDelegate_SetValue)(OH_EffectFilter \*filter, const char \*key, const ImageEffect_Any \*value)](#oh_effectfilterdelegate_setvalue) | OH_EffectFilterDelegate_SetValue | When executing the method of [OH_EffectFilter_SetValue](capi-image-effect-filter-h.md#oh_effectfilter_setvalue) for the delegate filter, the function pointer will be called for checking the parameters is valid for the delegate filter |
+| [typedef bool (\*OH_EffectFilterDelegate_SetValue)(OH_EffectFilter \*filter, const char \*key, const ImageEffect_Any \*value)](#oh_effectfilterdelegate_setvalue) | OH_EffectFilterDelegate_SetValue | When executing the method of [OH_EffectFilter_SetValue()](capi-image-effect-filter-h.md#oh_effectfilter_setvalue) for the delegate filter, the function pointer will be called for checking the parameters is valid for the delegate filter |
 | [typedef void (\*OH_EffectFilterDelegate_PushData)(OH_EffectFilter \*filter, OH_EffectBufferInfo \*info)](#oh_effectfilterdelegate_pushdata) | OH_EffectFilterDelegate_PushData | Actively execute this callback function at the end of invoking the method of [OH_EffectFilterDelegate_Render](capi-image-effect-filter-h.md#oh_effectfilterdelegate_render) for passing possible new OH_EffectBufferInfo to the next filter. It should be noted that when passing new OH_EffectBufferInfo, the buffer in OH_EffectBufferInfo needs to be manually released after the execution of the function ends |
 | [typedef bool (\*OH_EffectFilterDelegate_Render)(OH_EffectFilter \*filter, OH_EffectBufferInfo \*info, OH_EffectFilterDelegate_PushData pushData)](#oh_effectfilterdelegate_render) | OH_EffectFilterDelegate_Render | When the method of OH_ImageEffect_Start is executed on delegate filter that is contained in OH_ImageEffect, the function pointer will be called for rendering the delegate filter effects |
 | [typedef bool (\*OH_EffectFilterDelegate_Save)(OH_EffectFilter \*filter, char \*\*info)](#oh_effectfilterdelegate_save) | OH_EffectFilterDelegate_Save | When the method of OH_ImageEffect_Save is executed on delegate filter that is contained in OH_ImageEffect, the function pointer will be called for serializing the delegate filter parameters |
 | [typedef OH_EffectFilter \*(\*OH_EffectFilterDelegate_Restore)(const char \*info)](#oh_effectfilterdelegate_restore) | OH_EffectFilterDelegate_Restore | When the method of OH_ImageEffect_Restore is executed on delegate filter that is contained in OH_ImageEffect, the function pointer will be called for deserializing the delegate filter parameters |
-| [OH_EffectFilter \*OH_EffectFilter_Create(const char \*name)](#oh_effectfilter_create) | - | Create an OH_EffectFilter instance. It should be noted that the life cycle of the OH_EffectFilter instance pointed to by the return value * needs to be manually released by [OH_EffectFilter_Release](capi-image-effect-filter-h.md#oh_effectfilter_release) |
+| [OH_EffectFilter \*OH_EffectFilter_Create(const char \*name)](#oh_effectfilter_create) | - | Create an OH_EffectFilter instance. It should be noted that the life cycle of the OH_EffectFilter instance pointed to by the return value * needs to be manually released by [OH_EffectFilter_Release()](capi-image-effect-filter-h.md#oh_effectfilter_release) |
 | [ImageEffect_ErrorCode OH_EffectFilter_SetValue(OH_EffectFilter \*filter, const char \*key, const ImageEffect_Any \*value)](#oh_effectfilter_setvalue) | - | Set the filter parameter. It can be set multiple parameters by invoking this function multiple times |
 | [ImageEffect_ErrorCode OH_EffectFilter_GetValue(OH_EffectFilter \*filter, const char \*key, ImageEffect_Any \*value)](#oh_effectfilter_getvalue) | - | Get the filter parameter |
 | [ImageEffect_ErrorCode OH_EffectFilter_Register(const OH_EffectFilterInfo \*info, const ImageEffect_FilterDelegate \*delegate)](#oh_effectfilter_register) | - | Register the delegate filter |
-| [ImageEffect_FilterNames \*OH_EffectFilter_LookupFilters(const char \*key)](#oh_effectfilter_lookupfilters) | - | Lookup for the filter names that matches the lookup condition. It should be noted that the allocated memory of ImageEffect_FilterNames can be manually released by invoking [OH_EffectFilter_ReleaseFilterNames](capi-image-effect-filter-h.md#oh_effectfilter_releasefilternames) if need |
+| [ImageEffect_FilterNames \*OH_EffectFilter_LookupFilters(const char \*key)](#oh_effectfilter_lookupfilters) | - | Lookup for the filter names that matches the lookup condition. It should be noted that the allocated memory of ImageEffect_FilterNames can be manually released by invoking [OH_EffectFilter_ReleaseFilterNames()](capi-image-effect-filter-h.md#oh_effectfilter_releasefilternames) if need |
 | [void OH_EffectFilter_ReleaseFilterNames()](#oh_effectfilter_releasefilternames) | - | Clear the internal cached resources of the ImageEffect_FilterNames |
 | [ImageEffect_ErrorCode OH_EffectFilter_LookupFilterInfo(const char \*name, OH_EffectFilterInfo \*info)](#oh_effectfilter_lookupfilterinfo) | - | Lookup for the capabilities that supported by the filter |
 | [ImageEffect_ErrorCode OH_EffectFilter_Render(OH_EffectFilter \*filter, OH_PixelmapNative \*inputPixelmap, OH_PixelmapNative \*outputPixelmap)](#oh_effectfilter_render) | - | Render the filter effects. The function is designed to support the same input and output image |
@@ -172,7 +172,7 @@ OH_EffectFilterInfo *OH_EffectFilterInfo_Create()
 
 **Description**
 
-Create an OH_EffectFilterInfo instance. It should be noted that the life cycle of the OH_EffectFilterInfo instance pointed to by the return value * needs to be manually released by [OH_EffectFilterInfo_Release](capi-image-effect-filter-h.md#oh_effectfilterinfo_release)
+Create an OH_EffectFilterInfo instance. It should be noted that the life cycle of the OH_EffectFilterInfo instance pointed to by the return value * needs to be manually released by [OH_EffectFilterInfo_Release()](capi-image-effect-filter-h.md#oh_effectfilterinfo_release)
 
 <!--Device-OH_EffectFilterInfo *OH_EffectFilterInfo_Create()--><!--Device-OH_EffectFilterInfo *OH_EffectFilterInfo_Create()-End-->
 
@@ -400,7 +400,7 @@ OH_EffectBufferInfo *OH_EffectBufferInfo_Create()
 
 **Description**
 
-Create an OH_EffectBufferInfo instance. It should be noted that the life cycle of the OH_EffectBufferInfo instance pointed to by the return value * needs to be manually released by [OH_EffectBufferInfo_Release](capi-image-effect-filter-h.md#oh_effectbufferinfo_release)
+Create an OH_EffectBufferInfo instance. It should be noted that the life cycle of the OH_EffectBufferInfo instance pointed to by the return value * needs to be manually released by [OH_EffectBufferInfo_Release()](capi-image-effect-filter-h.md#oh_effectbufferinfo_release)
 
 <!--Device-OH_EffectBufferInfo *OH_EffectBufferInfo_Create()--><!--Device-OH_EffectBufferInfo *OH_EffectBufferInfo_Create()-End-->
 
@@ -856,7 +856,7 @@ typedef bool (*OH_EffectFilterDelegate_SetValue)(OH_EffectFilter *filter, const 
 
 **Description**
 
-When executing the method of [OH_EffectFilter_SetValue](capi-image-effect-filter-h.md#oh_effectfilter_setvalue) for the delegate filter, the function pointer will be called for checking the parameters is valid for the delegate filter
+When executing the method of [OH_EffectFilter_SetValue()](capi-image-effect-filter-h.md#oh_effectfilter_setvalue) for the delegate filter, the function pointer will be called for checking the parameters is valid for the delegate filter
 
 <!--Device-typedef bool (*OH_EffectFilterDelegate_SetValue)(OH_EffectFilter *filter, const char *key, const ImageEffect_Any *value)--><!--Device-typedef bool (*OH_EffectFilterDelegate_SetValue)(OH_EffectFilter *filter, const char *key, const ImageEffect_Any *value)-End-->
 
@@ -996,7 +996,7 @@ OH_EffectFilter *OH_EffectFilter_Create(const char *name)
 
 **Description**
 
-Create an OH_EffectFilter instance. It should be noted that the life cycle of the OH_EffectFilter instance pointed to by the return value * needs to be manually released by [OH_EffectFilter_Release](capi-image-effect-filter-h.md#oh_effectfilter_release)
+Create an OH_EffectFilter instance. It should be noted that the life cycle of the OH_EffectFilter instance pointed to by the return value * needs to be manually released by [OH_EffectFilter_Release()](capi-image-effect-filter-h.md#oh_effectfilter_release)
 
 <!--Device-OH_EffectFilter *OH_EffectFilter_Create(const char *name)--><!--Device-OH_EffectFilter *OH_EffectFilter_Create(const char *name)-End-->
 
@@ -1113,7 +1113,7 @@ ImageEffect_FilterNames *OH_EffectFilter_LookupFilters(const char *key)
 
 **Description**
 
-Lookup for the filter names that matches the lookup condition. It should be noted that the allocated memory of ImageEffect_FilterNames can be manually released by invoking [OH_EffectFilter_ReleaseFilterNames](capi-image-effect-filter-h.md#oh_effectfilter_releasefilternames) if need
+Lookup for the filter names that matches the lookup condition. It should be noted that the allocated memory of ImageEffect_FilterNames can be manually released by invoking [OH_EffectFilter_ReleaseFilterNames()](capi-image-effect-filter-h.md#oh_effectfilter_releasefilternames) if need
 
 <!--Device-ImageEffect_FilterNames *OH_EffectFilter_LookupFilters(const char *key)--><!--Device-ImageEffect_FilterNames *OH_EffectFilter_LookupFilters(const char *key)-End-->
 

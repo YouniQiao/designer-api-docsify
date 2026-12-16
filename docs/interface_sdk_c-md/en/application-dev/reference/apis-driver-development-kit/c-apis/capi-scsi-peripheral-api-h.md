@@ -32,7 +32,7 @@ Declares the SCSI Peripheral DDK APIs used by the host to access the SCSI device
 | [int32_t OH_ScsiPeripheral_Write10(ScsiPeripheral_Device \*dev, ScsiPeripheral_IORequest \*request, ScsiPeripheral_Response \*response)](#oh_scsiperipheral_write10) | Writes data to the specified logical block(s) of a device. |
 | [int32_t OH_ScsiPeripheral_Verify10(ScsiPeripheral_Device \*dev, ScsiPeripheral_VerifyRequest \*request, ScsiPeripheral_Response \*response)](#oh_scsiperipheral_verify10) | Verifies the specified logical block(s). |
 | [int32_t OH_ScsiPeripheral_SendRequestByCdb(ScsiPeripheral_Device \*dev, ScsiPeripheral_Request \*request, ScsiPeripheral_Response \*response)](#oh_scsiperipheral_sendrequestbycdb) | Sends SCSI commands in CDB mode. |
-| [int32_t OH_ScsiPeripheral_CreateDeviceMemMap(ScsiPeripheral_Device \*dev, size_t size, ScsiPeripheral_DeviceMemMap \*\*devMmap)](#oh_scsiperipheral_createdevicememmap) | Creates a buffer. To avoid memory leakage, use [OH_ScsiPeripheral_DestroyDeviceMemMap](capi-scsi-peripheral-api-h.md#oh_scsiperipheral_destroydevicememmap) to destroy a buffer after use. |
+| [int32_t OH_ScsiPeripheral_CreateDeviceMemMap(ScsiPeripheral_Device \*dev, size_t size, ScsiPeripheral_DeviceMemMap \*\*devMmap)](#oh_scsiperipheral_createdevicememmap) | Creates a buffer. To avoid memory leakage, use [OH_ScsiPeripheral_DestroyDeviceMemMap()](capi-scsi-peripheral-api-h.md#oh_scsiperipheral_destroydevicememmap) to destroy a buffer after use. |
 | [int32_t OH_ScsiPeripheral_DestroyDeviceMemMap(ScsiPeripheral_DeviceMemMap \*devMmap)](#oh_scsiperipheral_destroydevicememmap) | Destroys a buffer. To prevent resource leakage, destroy a buffer in time after use. |
 | [int32_t OH_ScsiPeripheral_ParseBasicSenseInfo(uint8_t \*senseData, uint8_t senseDataLen, ScsiPeripheral_BasicSenseInfo \*senseInfo)](#oh_scsiperipheral_parsebasicsenseinfo) | Parses basic sense data, including the **Information**, **Command specific information**, and **Sense key specific** fields. |
 
@@ -108,7 +108,7 @@ Opens the SCSI device specified by **deviceId** and **interfaceIndex**. The **de
 
 | Parameter | Description |
 | -- | -- |
-| uint64_t deviceId | ID of the device to be operated, which can be obtained by calling [OH_Usb_GetDevices](capi-usb-ddk-api-h.md#oh_usb_getdevices). |
+| uint64_t deviceId | ID of the device to be operated, which can be obtained by calling [OH_Usb_GetDevices()](capi-usb-ddk-api-h.md#oh_usb_getdevices). |
 | uint8_t interfaceIndex | Interface index, which is the index of the USB interface corresponding to the SCSI device to be opened. |
 | [ScsiPeripheral_Device](capi-scsiperipheralddk-scsiperipheral-device.md) \*\*dev | Device handle. For details, see [ScsiPeripheral_Device](capi-scsiperipheralddk-scsiperipheral-device.md). |
 
@@ -414,7 +414,7 @@ int32_t OH_ScsiPeripheral_CreateDeviceMemMap(ScsiPeripheral_Device *dev, size_t 
 
 **Description**
 
-Creates a buffer. To avoid memory leakage, use [OH_ScsiPeripheral_DestroyDeviceMemMap](capi-scsi-peripheral-api-h.md#oh_scsiperipheral_destroydevicememmap) to destroy a buffer after use.
+Creates a buffer. To avoid memory leakage, use [OH_ScsiPeripheral_DestroyDeviceMemMap()](capi-scsi-peripheral-api-h.md#oh_scsiperipheral_destroydevicememmap) to destroy a buffer after use.
 
 <!--Device-int32_t OH_ScsiPeripheral_CreateDeviceMemMap(ScsiPeripheral_Device *dev, size_t size, ScsiPeripheral_DeviceMemMap **devMmap)--><!--Device-int32_t OH_ScsiPeripheral_CreateDeviceMemMap(ScsiPeripheral_Device *dev, size_t size, ScsiPeripheral_DeviceMemMap **devMmap)-End-->
 
@@ -456,7 +456,7 @@ Destroys a buffer. To prevent resource leakage, destroy a buffer in time after u
 
 | Parameter | Description |
 | -- | -- |
-| [ScsiPeripheral_DeviceMemMap](capi-scsiperipheralddk-scsiperipheral-devicememmap.md) \*devMmap | Pointer to the buffer to be destroyed. The buffer is created by calling [OH_ScsiPeripheral_CreateDeviceMemMap](capi-scsi-peripheral-api-h.md#oh_scsiperipheral_createdevicememmap). |
+| [ScsiPeripheral_DeviceMemMap](capi-scsiperipheralddk-scsiperipheral-devicememmap.md) \*devMmap | Pointer to the buffer to be destroyed. The buffer is created by calling [OH_ScsiPeripheral_CreateDeviceMemMap()](capi-scsi-peripheral-api-h.md#oh_scsiperipheral_createdevicememmap). |
 
 **Returns**:
 

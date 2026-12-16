@@ -23,7 +23,7 @@ Defines the basic APIs of the camera device.
 | [Camera_ErrorCode OH_CameraDevice_GetHostDeviceType(Camera_Device\* camera, Camera_HostDeviceType\* hostDeviceType)](#oh_cameradevice_gethostdevicetype) | Obtains the type of a remote device. |
 | [Camera_ErrorCode OH_CameraDevice_GetLensEquivalentFocalLengths(const Camera_Device\* camera, uint32_t\*\* equivalentFocalLengths, uint32_t\* size)](#oh_cameradevice_getlensequivalentfocallengths) | Gets the equivalent focal lengths of a camera device. |
 | [Camera_ErrorCode OH_CameraDevice_IsLogicalCamera(const Camera_Device\* camera, bool\* isLogicalCamera)](#oh_cameradevice_islogicalcamera) | Checks if a camera device is a logical camera. |
-| [Camera_ErrorCode OH_CameraDevice_GetLogicalCameraConstituentCameraDevices(const Camera_Device\* logicalCamera, Camera_Device\*\* constituentCameras, uint32_t\* size)](#oh_cameradevice_getlogicalcameraconstituentcameradevices) | Gets the constituent camera devices of a logical camera. Release resources of the constituent cameras by calling [OH_CameraDevice_DeleteConstituentCameraDevices](capi-camera-device-h.md#oh_cameradevice_deleteconstituentcameradevices) . |
+| [Camera_ErrorCode OH_CameraDevice_GetLogicalCameraConstituentCameraDevices(const Camera_Device\* logicalCamera, Camera_Device\*\* constituentCameras, uint32_t\* size)](#oh_cameradevice_getlogicalcameraconstituentcameradevices) | Gets the constituent camera devices of a logical camera. Release resources of the constituent cameras by calling [OH_CameraDevice_DeleteConstituentCameraDevices()](capi-camera-device-h.md#oh_cameradevice_deleteconstituentcameradevices) . |
 | [Camera_ErrorCode OH_CameraDevice_DeleteConstituentCameraDevices(const Camera_Device\* logicalCamera, Camera_Device\* constituentCameras, uint32_t size)](#oh_cameradevice_deleteconstituentcameradevices) | delete the constituent cameras of logicalCamera. |
 | [Camera_ErrorCode OH_CameraDevice_GetLensFocalLength(const Camera_Device\* camera, float\* lensFocalLength)](#oh_cameradevice_getlensfocallength) | Gets the focal length of a camera lens. |
 | [Camera_ErrorCode OH_CameraDevice_GetMinimumFocusDistance(const Camera_Device\* camera, float\* minimumFocusDistance)](#oh_cameradevice_getminimumfocusdistance) | Gets the minimum focus distance of a camera device. |
@@ -190,7 +190,7 @@ Camera_ErrorCode OH_CameraDevice_GetLogicalCameraConstituentCameraDevices(const 
 
 **Description**
 
-Gets the constituent camera devices of a logical camera. Release resources of the constituent cameras by calling [OH_CameraDevice_DeleteConstituentCameraDevices](capi-camera-device-h.md#oh_cameradevice_deleteconstituentcameradevices) .
+Gets the constituent camera devices of a logical camera. Release resources of the constituent cameras by calling [OH_CameraDevice_DeleteConstituentCameraDevices()](capi-camera-device-h.md#oh_cameradevice_deleteconstituentcameradevices) .
 
 <!--Device-Camera_ErrorCode OH_CameraDevice_GetLogicalCameraConstituentCameraDevices(const Camera_Device* logicalCamera, Camera_Device** constituentCameras, uint32_t* size)--><!--Device-Camera_ErrorCode OH_CameraDevice_GetLogicalCameraConstituentCameraDevices(const Camera_Device* logicalCamera, Camera_Device** constituentCameras, uint32_t* size)-End-->
 

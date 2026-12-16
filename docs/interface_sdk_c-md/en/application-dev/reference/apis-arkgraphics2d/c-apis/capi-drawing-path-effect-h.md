@@ -26,7 +26,7 @@ This file declares the functions related to the path effect in the drawing modul
 | -- | -- |
 | [OH_Drawing_PathEffect\* OH_Drawing_CreateComposePathEffect(OH_Drawing_PathEffect\* outer, OH_Drawing_PathEffect\* inner)](#oh_drawing_createcomposepatheffect) | Creates a path effect by sequentially applying the inner effect and then the outer effect. |
 | [OH_Drawing_PathEffect\* OH_Drawing_CreateCornerPathEffect(float radius)](#oh_drawing_createcornerpatheffect) | Creates a path effect that transforms the sharp angle between line segments into a rounded corner with the specified radius. |
-| [OH_Drawing_PathEffect\* OH_Drawing_CreateDashPathEffect(float\* intervals, int count, float phase)](#oh_drawing_createdashpatheffect) | Creates a dashed path effect. The dashed line effect is determined by a group of "on" and "off" intervals. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **intervals** is NULL or **count** is less than or equal to 0, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [OH_Drawing_PathEffect\* OH_Drawing_CreateDashPathEffect(float\* intervals, int count, float phase)](#oh_drawing_createdashpatheffect) | Creates a dashed path effect. The dashed line effect is determined by a group of "on" and "off" intervals. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **intervals** is NULL or **count** is less than or equal to 0, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
 | [OH_Drawing_PathEffect\* OH_Drawing_CreateDiscretePathEffect(float segLength, float deviation)](#oh_drawing_creatediscretepatheffect) | Creates a path effect that segments the path and scatters the segments in an irregular pattern along the path. |
 | [OH_Drawing_PathEffect\* OH_Drawing_CreatePathDashEffect(const OH_Drawing_Path\* path, float advance, float phase, OH_Drawing_PathDashStyle type)](#oh_drawing_createpathdasheffect) | Creates a dashed path effect. |
 | [OH_Drawing_PathEffect\* OH_Drawing_CreateSumPathEffect(OH_Drawing_PathEffect\* firstPathEffect, OH_Drawing_PathEffect\* secondPathEffect)](#oh_drawing_createsumpatheffect) | Creates an overlay path effect based on two distinct path effects that take effect separately. |
@@ -124,7 +124,7 @@ OH_Drawing_PathEffect* OH_Drawing_CreateDashPathEffect(float* intervals, int cou
 
 **Description**
 
-Creates a dashed path effect. The dashed line effect is determined by a group of "on" and "off" intervals. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **intervals** is NULL or **count** is less than or equal to 0, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Creates a dashed path effect. The dashed line effect is determined by a group of "on" and "off" intervals. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **intervals** is NULL or **count** is less than or equal to 0, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-OH_Drawing_PathEffect* OH_Drawing_CreateDashPathEffect(float* intervals, int count, float phase)--><!--Device-OH_Drawing_PathEffect* OH_Drawing_CreateDashPathEffect(float* intervals, int count, float phase)-End-->
 

@@ -52,8 +52,8 @@
 | [void OH_ArkUI_TextCascadePickerRangeContentArray_Destroy(ArkUI_TextCascadePickerRangeContentArray\* handle)](#oh_arkui_textcascadepickerrangecontentarray_destroy) | 销毁ArkUI_TextCascadePickerRangeContentArray数组对象。此方法必须与OH_ArkUI_TextCascadePickerRangeContentArray_Create配对使用， 用于释放创建的数组对象资源。 |
 | [ArkUI_PickerIndicatorStyle\* OH_ArkUI_PickerIndicatorStyle_Create(ArkUI_PickerIndicatorType type)](#oh_arkui_pickerindicatorstyle_create) | 创建选中项指示器的样式实例，用于高亮显示用户当前选中的选项，提升用户交互体验。创建后必须在使用完毕后调用OH_ArkUI_PickerIndicatorStyle_Dispose释放资源，否则会导致内存泄漏。 |
 | [void OH_ArkUI_PickerIndicatorStyle_Dispose(ArkUI_PickerIndicatorStyle\* style)](#oh_arkui_pickerindicatorstyle_dispose) | 销毁选中项指示器的样式实例。此方法必须与OH_ArkUI_PickerIndicatorStyle_Create配对使用，用于释放创建的样式实例资源。 |
-| [ArkUI_PickerComponentTextStyle\* OH_ArkUI_PickerComponentTextStyle_Create(void)](#oh_arkui_pickercomponenttextstyle_create) | 创建选择器组件的文本样式实例。使用完毕后，请调用[OH_ArkUI_PickerComponentTextStyle_Dispose](capi-picker-h.md#oh_arkui_pickercomponenttextstyle_dispose)销毁实例。 |
-| [void OH_ArkUI_PickerComponentTextStyle_Dispose(ArkUI_PickerComponentTextStyle\* style)](#oh_arkui_pickercomponenttextstyle_dispose) | 销毁选择器组件的文本样式实例。与[OH_ArkUI_PickerComponentTextStyle_Create](capi-picker-h.md#oh_arkui_pickercomponenttextstyle_create)成对使用，否则会导致内存泄漏。 |
+| [ArkUI_PickerComponentTextStyle\* OH_ArkUI_PickerComponentTextStyle_Create(void)](#oh_arkui_pickercomponenttextstyle_create) | 创建选择器组件的文本样式实例。使用完毕后，请调用[OH_ArkUI_PickerComponentTextStyle_Dispose()](capi-picker-h.md#oh_arkui_pickercomponenttextstyle_dispose)销毁实例。 |
+| [void OH_ArkUI_PickerComponentTextStyle_Dispose(ArkUI_PickerComponentTextStyle\* style)](#oh_arkui_pickercomponenttextstyle_dispose) | 销毁选择器组件的文本样式实例。与[OH_ArkUI_PickerComponentTextStyle_Create()](capi-picker-h.md#oh_arkui_pickercomponenttextstyle_create)成对使用，否则会导致内存泄漏。 |
 | [ArkUI_ErrorCode OH_ArkUI_PickerComponentTextStyle_SetColor(ArkUI_PickerComponentTextStyle\* style, uint32_t color)](#oh_arkui_pickercomponenttextstyle_setcolor) | 设置选择器组件文本样式的字体颜色。 |
 | [ArkUI_ErrorCode OH_ArkUI_PickerComponentTextStyle_SetFontSize(ArkUI_PickerComponentTextStyle\* style, float fontSize)](#oh_arkui_pickercomponenttextstyle_setfontsize) | 设置选择器组件文本样式的字号。 |
 | [ArkUI_ErrorCode OH_ArkUI_PickerComponentTextStyle_SetFontWeight(ArkUI_PickerComponentTextStyle\* style, ArkUI_FontWeight fontWeight)](#oh_arkui_pickercomponenttextstyle_setfontweight) | 设置选择器组件文本样式的字体粗细。 |
@@ -170,7 +170,7 @@ ArkUI_TextPickerRangeContentArray* OH_ArkUI_TextPickerRangeContentArray_Create(i
 
 **起始版本：** 19
 
-**资源释放：** [OH_ArkUI_TextPickerRangeContentArray_Destroy](#oh_arkui_textpickerrangecontentarray_destroy)
+**资源释放：** [OH_ArkUI_TextPickerRangeContentArray_Destroy()](#oh_arkui_textpickerrangecontentarray_destroy)
 
 **参数：**
 
@@ -270,7 +270,7 @@ ArkUI_TextCascadePickerRangeContentArray* OH_ArkUI_TextCascadePickerRangeContent
 
 **起始版本：** 19
 
-**资源释放：** [OH_ArkUI_TextCascadePickerRangeContentArray_Destroy](#oh_arkui_textcascadepickerrangecontentarray_destroy)
+**资源释放：** [OH_ArkUI_TextCascadePickerRangeContentArray_Destroy()](#oh_arkui_textcascadepickerrangecontentarray_destroy)
 
 **参数：**
 
@@ -412,7 +412,7 @@ ArkUI_PickerComponentTextStyle* OH_ArkUI_PickerComponentTextStyle_Create(void)
 
 **描述：**
 
-创建选择器组件的文本样式实例。使用完毕后，请调用[OH_ArkUI_PickerComponentTextStyle_Dispose](capi-picker-h.md#oh_arkui_pickercomponenttextstyle_dispose)销毁实例。
+创建选择器组件的文本样式实例。使用完毕后，请调用[OH_ArkUI_PickerComponentTextStyle_Dispose()](capi-picker-h.md#oh_arkui_pickercomponenttextstyle_dispose)销毁实例。
 
 <!--Device-ArkUI_PickerComponentTextStyle* OH_ArkUI_PickerComponentTextStyle_Create(void)--><!--Device-ArkUI_PickerComponentTextStyle* OH_ArkUI_PickerComponentTextStyle_Create(void)-End-->
 
@@ -420,7 +420,7 @@ ArkUI_PickerComponentTextStyle* OH_ArkUI_PickerComponentTextStyle_Create(void)
 
 **起始版本：** 26.1.0
 
-**资源释放：** [OH_ArkUI_PickerComponentTextStyle_Dispose](#oh_arkui_pickercomponenttextstyle_dispose)
+**资源释放：** [OH_ArkUI_PickerComponentTextStyle_Dispose()](#oh_arkui_pickercomponenttextstyle_dispose)
 
 **返回值：**
 
@@ -436,7 +436,7 @@ void OH_ArkUI_PickerComponentTextStyle_Dispose(ArkUI_PickerComponentTextStyle* s
 
 **描述：**
 
-销毁选择器组件的文本样式实例。与[OH_ArkUI_PickerComponentTextStyle_Create](capi-picker-h.md#oh_arkui_pickercomponenttextstyle_create)成对使用，否则会导致内存泄漏。
+销毁选择器组件的文本样式实例。与[OH_ArkUI_PickerComponentTextStyle_Create()](capi-picker-h.md#oh_arkui_pickercomponenttextstyle_create)成对使用，否则会导致内存泄漏。
 
 <!--Device-void OH_ArkUI_PickerComponentTextStyle_Dispose(ArkUI_PickerComponentTextStyle* style)--><!--Device-void OH_ArkUI_PickerComponentTextStyle_Dispose(ArkUI_PickerComponentTextStyle* style)-End-->
 

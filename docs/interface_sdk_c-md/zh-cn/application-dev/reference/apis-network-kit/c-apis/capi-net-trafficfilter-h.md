@@ -18,14 +18,14 @@
 
 | 名称 | 描述 |
 | -- | -- |
-| [int32_t OH_TrafficFilter_CreateRedirector(uint32_t group_id, uint32_t priority, OH_TrafficFilter_Redirector\*\* redirector)](#oh_trafficfilter_createredirector) | 创建流量重定向实例，用于将TCP流量重定向到代理服务器。 资源管理：必须调用[OH_TrafficFilter_DestroyRedirector](capi-net-trafficfilter-h.md#oh_trafficfilter_destroyredirector)释放资源。 如果该函数失败，不会返回有效的重定向器。 |
+| [int32_t OH_TrafficFilter_CreateRedirector(uint32_t group_id, uint32_t priority, OH_TrafficFilter_Redirector\*\* redirector)](#oh_trafficfilter_createredirector) | 创建流量重定向实例，用于将TCP流量重定向到代理服务器。 资源管理：必须调用[OH_TrafficFilter_DestroyRedirector()](capi-net-trafficfilter-h.md#oh_trafficfilter_destroyredirector)释放资源。 如果该函数失败，不会返回有效的重定向器。 |
 | [int32_t OH_TrafficFilter_DestroyRedirector(OH_TrafficFilter_Redirector\* redirector)](#oh_trafficfilter_destroyredirector) | 销毁重定向实例并释放相关资源（包括规则），调用后句柄将失效。 |
-| [int32_t OH_TrafficFilter_AddRedirectRule(OH_TrafficFilter_Redirector\* redirector, const OH_TrafficFilter_RedirectRule\* rule)](#oh_trafficfilter_addredirectrule) | 添加TCP流量重定向规则，将匹配的流量重定向到指定的代理服务器。 如需清除重定向规则，需要调用[OH_TrafficFilter_ClearRedirectRule](capi-net-trafficfilter-h.md#oh_trafficfilter_clearredirectrule)。 |
+| [int32_t OH_TrafficFilter_AddRedirectRule(OH_TrafficFilter_Redirector\* redirector, const OH_TrafficFilter_RedirectRule\* rule)](#oh_trafficfilter_addredirectrule) | 添加TCP流量重定向规则，将匹配的流量重定向到指定的代理服务器。 如需清除重定向规则，需要调用[OH_TrafficFilter_ClearRedirectRule()](capi-net-trafficfilter-h.md#oh_trafficfilter_clearredirectrule)。 |
 | [int32_t OH_TrafficFilter_ClearRedirectRule(OH_TrafficFilter_Redirector\* redirector)](#oh_trafficfilter_clearredirectrule) | 清除所有重定向规则。 |
 | [int32_t OH_TrafficFilter_QueryProcess(const OH_TrafficFilter_ConnectionInfo\* connection_info, OH_TrafficFilter_ProcessInfo\* process_info)](#oh_trafficfilter_queryprocess) | 根据网络连接信息查询对应的进程信息。 通过源IP、目的IP、源端口、目的端口和协议类型组成的五元组连接信息，查询发起该连接的进程信息。 |
 | [int32_t OH_TrafficFilter_AddPacketRule(OH_TrafficFilter_PacketController\* controller, const OH_TrafficFilter_FilterRule\* rule)](#oh_trafficfilter_addpacketrule) | 设置报文过滤规则 向控制器链添加报文过滤规则。 仅匹配规则的报文会被拦截并发送到回调函数。 |
 | [int32_t OH_TrafficFilter_ClearPacketRule(OH_TrafficFilter_PacketController\* controller)](#oh_trafficfilter_clearpacketrule) | 清除控制器中的所有报文过滤规则。 |
-| [int32_t OH_TrafficFilter_CreatePacketController(uint32_t groupId, uint32_t priority, const OH_TrafficFilter_Config\* config, OH_TrafficFilter_PacketController\*\* controller)](#oh_trafficfilter_createpacketcontroller) | 创建报文控制器实例。 创建用于拦截和过滤网络报文的报文控制器。 资源管理：该实例占用系统资源。 必须调用[OH_TrafficFilter_DestroyPacketController](capi-net-trafficfilter-h.md#oh_trafficfilter_destroypacketcontroller)释放资源。 如果该函数失败，不会返回有效的控制器。 |
+| [int32_t OH_TrafficFilter_CreatePacketController(uint32_t groupId, uint32_t priority, const OH_TrafficFilter_Config\* config, OH_TrafficFilter_PacketController\*\* controller)](#oh_trafficfilter_createpacketcontroller) | 创建报文控制器实例。 创建用于拦截和过滤网络报文的报文控制器。 资源管理：该实例占用系统资源。 必须调用[OH_TrafficFilter_DestroyPacketController()](capi-net-trafficfilter-h.md#oh_trafficfilter_destroypacketcontroller)释放资源。 如果该函数失败，不会返回有效的控制器。 |
 | [int32_t OH_TrafficFilter_DestroyPacketController(OH_TrafficFilter_PacketController\* controller)](#oh_trafficfilter_destroypacketcontroller) | 销毁报文控制器实例。 销毁控制器并释放相关资源，包括规则和回调。 调用此函数后，句柄将失效，请勿再次使用。 |
 | [int32_t OH_TrafficFilter_RegisterPacketCallback(OH_TrafficFilter_PacketController\* controller, OH_TrafficFilter_PacketCallback callback, void\* userData)](#oh_trafficfilter_registerpacketcallback) | 注册报文回调函数。 注册回调函数以处理拦截的报文。 当报文匹配过滤规则时，将触发该回调。 |
 | [int32_t OH_TrafficFilter_UnregisterPacketCallback(OH_TrafficFilter_PacketController\* controller)](#oh_trafficfilter_unregisterpacketcallback) | 注销当前的报文回调函数。 调用此函数后，将不再向回调传递报文。 |
@@ -40,7 +40,7 @@ int32_t OH_TrafficFilter_CreateRedirector(uint32_t group_id, uint32_t priority, 
 
 **描述：**
 
-创建流量重定向实例，用于将TCP流量重定向到代理服务器。 资源管理：必须调用[OH_TrafficFilter_DestroyRedirector](capi-net-trafficfilter-h.md#oh_trafficfilter_destroyredirector)释放资源。 如果该函数失败，不会返回有效的重定向器。
+创建流量重定向实例，用于将TCP流量重定向到代理服务器。 资源管理：必须调用[OH_TrafficFilter_DestroyRedirector()](capi-net-trafficfilter-h.md#oh_trafficfilter_destroyredirector)释放资源。 如果该函数失败，不会返回有效的重定向器。
 
 <!--Device-int32_t OH_TrafficFilter_CreateRedirector(uint32_t group_id, uint32_t priority, OH_TrafficFilter_Redirector** redirector)--><!--Device-int32_t OH_TrafficFilter_CreateRedirector(uint32_t group_id, uint32_t priority, OH_TrafficFilter_Redirector** redirector)-End-->
 
@@ -50,7 +50,7 @@ int32_t OH_TrafficFilter_CreateRedirector(uint32_t group_id, uint32_t priority, 
 
 **起始版本：** 26.0.0
 
-**资源释放：** [OH_TrafficFilter_DestroyRedirector](#oh_trafficfilter_destroyredirector)
+**资源释放：** [OH_TrafficFilter_DestroyRedirector()](#oh_trafficfilter_destroyredirector)
 
 **参数：**
 
@@ -104,7 +104,7 @@ int32_t OH_TrafficFilter_AddRedirectRule(OH_TrafficFilter_Redirector* redirector
 
 **描述：**
 
-添加TCP流量重定向规则，将匹配的流量重定向到指定的代理服务器。 如需清除重定向规则，需要调用[OH_TrafficFilter_ClearRedirectRule](capi-net-trafficfilter-h.md#oh_trafficfilter_clearredirectrule)。
+添加TCP流量重定向规则，将匹配的流量重定向到指定的代理服务器。 如需清除重定向规则，需要调用[OH_TrafficFilter_ClearRedirectRule()](capi-net-trafficfilter-h.md#oh_trafficfilter_clearredirectrule)。
 
 <!--Device-int32_t OH_TrafficFilter_AddRedirectRule(OH_TrafficFilter_Redirector* redirector, const OH_TrafficFilter_RedirectRule* rule)--><!--Device-int32_t OH_TrafficFilter_AddRedirectRule(OH_TrafficFilter_Redirector* redirector, const OH_TrafficFilter_RedirectRule* rule)-End-->
 
@@ -257,7 +257,7 @@ int32_t OH_TrafficFilter_CreatePacketController(uint32_t groupId, uint32_t prior
 
 **描述：**
 
-创建报文控制器实例。 创建用于拦截和过滤网络报文的报文控制器。 资源管理：该实例占用系统资源。 必须调用[OH_TrafficFilter_DestroyPacketController](capi-net-trafficfilter-h.md#oh_trafficfilter_destroypacketcontroller)释放资源。 如果该函数失败，不会返回有效的控制器。
+创建报文控制器实例。 创建用于拦截和过滤网络报文的报文控制器。 资源管理：该实例占用系统资源。 必须调用[OH_TrafficFilter_DestroyPacketController()](capi-net-trafficfilter-h.md#oh_trafficfilter_destroypacketcontroller)释放资源。 如果该函数失败，不会返回有效的控制器。
 
 <!--Device-int32_t OH_TrafficFilter_CreatePacketController(uint32_t groupId, uint32_t priority, const OH_TrafficFilter_Config* config, OH_TrafficFilter_PacketController** controller)--><!--Device-int32_t OH_TrafficFilter_CreatePacketController(uint32_t groupId, uint32_t priority, const OH_TrafficFilter_Config* config, OH_TrafficFilter_PacketController** controller)-End-->
 
@@ -267,7 +267,7 @@ int32_t OH_TrafficFilter_CreatePacketController(uint32_t groupId, uint32_t prior
 
 **起始版本：** 26.0.1
 
-**资源释放：** [OH_TrafficFilter_DestroyPacketController](#oh_trafficfilter_destroypacketcontroller)
+**资源释放：** [OH_TrafficFilter_DestroyPacketController()](#oh_trafficfilter_destroypacketcontroller)
 
 **参数：**
 

@@ -6,7 +6,7 @@ typedef struct Usb_DeviceArray {...} Usb_DeviceArray
 
 ## 概述
 
-设备ID数组，用于存放[OH_Usb_GetDevices](capi-usb-ddk-api-h.md#oh_usb_getdevices)接口获取到的设备ID列表和设备数量。开发者申请设备ID数组，使用完结构体后需释放申请的内存，否则会造成资源泄漏。
+设备ID数组，用于存放[OH_Usb_GetDevices()](capi-usb-ddk-api-h.md#oh_usb_getdevices)接口获取到的设备ID列表和设备数量。开发者申请设备ID数组，使用完结构体后需释放申请的内存，否则会造成资源泄漏。
 
 <!--Device-struct Usb_DeviceArray {...}--><!--Device-struct Usb_DeviceArray {...}-End-->
 

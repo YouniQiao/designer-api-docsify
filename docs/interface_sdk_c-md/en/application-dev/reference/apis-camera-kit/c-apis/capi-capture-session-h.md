@@ -36,7 +36,7 @@ The file declares the capture session concepts.
 | [Camera_ErrorCode OH_CaptureSession_UnregisterCallback(Camera_CaptureSession\* session, CaptureSession_Callbacks\* callback)](#oh_capturesession_unregistercallback) | - | Unregisters the callback used to listen for capture session events. |
 | [Camera_ErrorCode OH_CaptureSession_RegisterSmoothZoomInfoCallback(Camera_CaptureSession\* session, OH_CaptureSession_OnSmoothZoomInfo smoothZoomInfoCallback)](#oh_capturesession_registersmoothzoominfocallback) | - | Registers a callback to listen for smooth zoom events. |
 | [Camera_ErrorCode OH_CaptureSession_UnregisterSmoothZoomInfoCallback(Camera_CaptureSession\* session, OH_CaptureSession_OnSmoothZoomInfo smoothZoomInfoCallback)](#oh_capturesession_unregistersmoothzoominfocallback) | - | Unregisters the callback used to listen for smooth zoom events. |
-| [Camera_ErrorCode OH_CaptureSession_SetSessionMode(Camera_CaptureSession\* session, Camera_SceneMode sceneMode)](#oh_capturesession_setsessionmode) | - | Sets a session mode. This API cannot be called after [OH_CaptureSession_BeginConfig](capi-capture-session-h.md#oh_capturesession_beginconfig). You are advised to call this function immediately after [OH_CameraManager_CreateCaptureSession](capi-camera-manager-h.md#oh_cameramanager_createcapturesession). |
+| [Camera_ErrorCode OH_CaptureSession_SetSessionMode(Camera_CaptureSession\* session, Camera_SceneMode sceneMode)](#oh_capturesession_setsessionmode) | - | Sets a session mode. This API cannot be called after [OH_CaptureSession_BeginConfig()](capi-capture-session-h.md#oh_capturesession_beginconfig). You are advised to call this function immediately after [OH_CameraManager_CreateCaptureSession()](capi-camera-manager-h.md#oh_cameramanager_createcapturesession). |
 | [Camera_ErrorCode OH_CaptureSession_AddSecureOutput(Camera_CaptureSession\* session, Camera_PreviewOutput\* previewOutput)](#oh_capturesession_addsecureoutput) | - | Marks a preview output stream as secure output. |
 | [Camera_ErrorCode OH_CaptureSession_BeginConfig(Camera_CaptureSession\* session)](#oh_capturesession_beginconfig) | - | Starts the configuration for a capture session. |
 | [Camera_ErrorCode OH_CaptureSession_CommitConfig(Camera_CaptureSession\* session)](#oh_capturesession_commitconfig) | - | Commits the configuration for a capture session. |
@@ -67,13 +67,13 @@ The file declares the capture session concepts.
 | [Camera_ErrorCode OH_CaptureSession_RegisterCameraDeviceSwitchRequestCallback(const Camera_CaptureSession \*session, void \*context, OH_CaptureSession_OnCameraDeviceSwitchRequest callback)](#oh_capturesession_registercameradeviceswitchrequestcallback) | - | Registers a callback for camera device switch request.<br> After this callback is registered, the callback is invoked when the camera device switch request happens in the capture session. |
 | [Camera_ErrorCode OH_CaptureSession_UnregisterCameraDeviceSwitchRequestCallback(const Camera_CaptureSession \*session, void \*context, OH_CaptureSession_OnCameraDeviceSwitchRequest callback)](#oh_capturesession_unregistercameradeviceswitchrequestcallback) | - | Unregisters the callback for camera device switch request. |
 | [Camera_ErrorCode OH_CaptureSession_IsExposureModeSupported(Camera_CaptureSession\* session, Camera_ExposureMode exposureMode, bool\* isSupported)](#oh_capturesession_isexposuremodesupported) | - | Checks whether an exposure mode is supported. |
-| [Camera_ErrorCode OH_CaptureSession_GetExposureMode(Camera_CaptureSession\* session, Camera_ExposureMode\* exposureMode)](#oh_capturesession_getexposuremode) | - | Obtains the exposure mode in use. This API directly returns an invalid value if you have not set the exposure mode using [OH_CaptureSession_SetExposureMode](capi-capture-session-h.md#oh_capturesession_setexposuremode). |
+| [Camera_ErrorCode OH_CaptureSession_GetExposureMode(Camera_CaptureSession\* session, Camera_ExposureMode\* exposureMode)](#oh_capturesession_getexposuremode) | - | Obtains the exposure mode in use. This API directly returns an invalid value if you have not set the exposure mode using [OH_CaptureSession_SetExposureMode()](capi-capture-session-h.md#oh_capturesession_setexposuremode). |
 | [Camera_ErrorCode OH_CaptureSession_IsWhiteBalanceModeSupported(Camera_CaptureSession\* session, Camera_WhiteBalanceMode whiteBalanceMode, bool\* isSupported)](#oh_capturesession_iswhitebalancemodesupported) | - | Checks whether the specified white balance mode is supported. |
 | [Camera_ErrorCode OH_CaptureSession_GetWhiteBalanceMode(Camera_CaptureSession\* session, Camera_WhiteBalanceMode\* whiteBalanceMode)](#oh_capturesession_getwhitebalancemode) | - | Obtains the white balance mode in use. |
 | [Camera_ErrorCode OH_CaptureSession_SetWhiteBalanceMode(Camera_CaptureSession\* session, Camera_WhiteBalanceMode whiteBalanceMode)](#oh_capturesession_setwhitebalancemode) | - | Sets a white balance mode. |
 | [Camera_ErrorCode OH_CaptureSession_GetWhiteBalanceRange(Camera_CaptureSession\* session, int32_t \*minColorTemperature, int32_t \*maxColorTemperature)](#oh_capturesession_getwhitebalancerange) | - | Obtains the supported white balance color temperature range. |
 | [Camera_ErrorCode OH_CaptureSession_GetWhiteBalance(Camera_CaptureSession\* session, int32_t \*colorTemperature)](#oh_capturesession_getwhitebalance) | - | Obtains the white balance color temperature. |
-| [Camera_ErrorCode OH_CaptureSession_SetWhiteBalance(Camera_CaptureSession\* session, int32_t colorTemperature)](#oh_capturesession_setwhitebalance) | - | Sets the white balance color temperature. Before setting this parameter, you are advised to use [OH_CaptureSession_GetWhiteBalanceRange](capi-capture-session-h.md#oh_capturesession_getwhitebalancerange) to obtain the supported white balance color temperature range. |
+| [Camera_ErrorCode OH_CaptureSession_SetWhiteBalance(Camera_CaptureSession\* session, int32_t colorTemperature)](#oh_capturesession_setwhitebalance) | - | Sets the white balance color temperature. Before setting this parameter, you are advised to use [OH_CaptureSession_GetWhiteBalanceRange()](capi-capture-session-h.md#oh_capturesession_getwhitebalancerange) to obtain the supported white balance color temperature range. |
 | [Camera_ErrorCode OH_CaptureSession_GetColorTintRange(const Camera_CaptureSession\* session, int32_t \*minColorTint, int32_t \*maxColorTint)](#oh_capturesession_getcolortintrange) | - | Obtains the supported white balance color tint range. |
 | [Camera_ErrorCode OH_CaptureSession_GetColorTint(const Camera_CaptureSession\* session, int32_t \*colorTint)](#oh_capturesession_getcolortint) | - | Obtains the white balance color tint. |
 | [Camera_ErrorCode OH_CaptureSession_SetColorTint(Camera_CaptureSession\* session, int32_t colorTint)](#oh_capturesession_setcolortint) | - | Sets the white balance color tint. |
@@ -89,7 +89,7 @@ The file declares the capture session concepts.
 | [typedef void (\*OH_CaptureSession_OnIsoChange)(Camera_CaptureSession\* session, int32_t isoValue)](#oh_capturesession_onisochange) | OH_CaptureSession_OnIsoChange | Defines the callback used to listen for ISO changes in a camera session. |
 | [Camera_ErrorCode OH_CaptureSession_RegisterIsoChangeCallback(Camera_CaptureSession\* session, OH_CaptureSession_OnIsoChange isoChange)](#oh_capturesession_registerisochangecallback) | - | Registers a callback to listen for ISO changes. |
 | [Camera_ErrorCode OH_CaptureSession_UnregisterIsoChangeCallback(Camera_CaptureSession\* session, OH_CaptureSession_OnIsoChange isoChange)](#oh_capturesession_unregisterisochangecallback) | - | Unregisters the callback used to listen for ISO changes. |
-| [Camera_ErrorCode OH_CaptureSession_GetSupportedPhysicalApertures(const Camera_CaptureSession\* session, OH_Camera_PhysicalAperture\*\* apertures, uint32_t\* size)](#oh_capturesession_getsupportedphysicalapertures) | - | Gets the supported physical apertures list. Release the physical apertures memory by calling [OH_CaptureSession_DeletePhysicalApertures](capi-capture-session-h.md#oh_capturesession_deletephysicalapertures). |
+| [Camera_ErrorCode OH_CaptureSession_GetSupportedPhysicalApertures(const Camera_CaptureSession\* session, OH_Camera_PhysicalAperture\*\* apertures, uint32_t\* size)](#oh_capturesession_getsupportedphysicalapertures) | - | Gets the supported physical apertures list. Release the physical apertures memory by calling [OH_CaptureSession_DeletePhysicalApertures()](capi-capture-session-h.md#oh_capturesession_deletephysicalapertures). |
 | [Camera_ErrorCode OH_CaptureSession_GetPhysicalAperture(const Camera_CaptureSession\* session, double\* aperture)](#oh_capturesession_getphysicalaperture) | - | Gets the current physical aperture value |
 | [Camera_ErrorCode OH_CaptureSession_DeletePhysicalApertures(const Camera_CaptureSession\* session, OH_Camera_PhysicalAperture\* apertures, uint32_t size)](#oh_capturesession_deletephysicalapertures) | - | Delete the physical apertures. |
 | [Camera_ErrorCode OH_CaptureSession_SetPhysicalAperture(const Camera_CaptureSession\* session, double aperture)](#oh_capturesession_setphysicalaperture) | - | Set physical aperture value. |
@@ -157,10 +157,10 @@ The file declares the capture session concepts.
 | [Camera_ErrorCode OH_CaptureSession_GetCurrentCustomOISBias(const Camera_CaptureSession\* session, float\* pitchBias, float\* yawBias)](#oh_capturesession_getcurrentcustomoisbias) | - | Gets the current custom bias values for all OIS axes. |
 | [Camera_ErrorCode OH_CaptureSession_SetOISMode(const Camera_CaptureSession\* session, OH_Camera_OISMode oisMode)](#oh_capturesession_setoismode) | - | Sets the OIS mode. |
 | [Camera_ErrorCode OH_CaptureSession_SetOISModeCustom(const Camera_CaptureSession\* session, float pitchBias, float yawBias)](#oh_capturesession_setoismodecustom) | - | Sets custom OIS bias values for all axes. |
-| [Camera_ErrorCode OH_CaptureSession_GetZoomPointInfos(const Camera_CaptureSession\* session, uint32_t\* size, OH_Camera_ZoomPointInfo\*\* zoomPointInfo)](#oh_capturesession_getzoompointinfos) | - | Gets the zoom point infos. Release the zoom point infos memory by calling [OH_CaptureSession_DeleteZoomPointInfos](capi-capture-session-h.md#oh_capturesession_deletezoompointinfos). |
+| [Camera_ErrorCode OH_CaptureSession_GetZoomPointInfos(const Camera_CaptureSession\* session, uint32_t\* size, OH_Camera_ZoomPointInfo\*\* zoomPointInfo)](#oh_capturesession_getzoompointinfos) | - | Gets the zoom point infos. Release the zoom point infos memory by calling [OH_CaptureSession_DeleteZoomPointInfos()](capi-capture-session-h.md#oh_capturesession_deletezoompointinfos). |
 | [Camera_ErrorCode OH_CaptureSession_DeleteZoomPointInfos(const Camera_CaptureSession\* session, OH_Camera_ZoomPointInfo\* zoomPointInfo)](#oh_capturesession_deletezoompointinfos) | - | Delete the zoom point infos. |
 | [bool OH_CaptureSession_IsLockFocusTrackingSupported(const Camera_CaptureSession\* session)](#oh_capturesession_islockfocustrackingsupported) | - | Checks whether the lock focus tracking is supported. |
-| [Camera_ErrorCode OH_CaptureSession_LockFocusTracking(Camera_CaptureSession\* session, Camera_Point focusPoint)](#oh_capturesession_lockfocustracking) | - | Lock focus tracking, can be unlocked by [OH_CaptureSession_UnlockFocusTracking](capi-capture-session-h.md#oh_capturesession_unlockfocustracking). |
+| [Camera_ErrorCode OH_CaptureSession_LockFocusTracking(Camera_CaptureSession\* session, Camera_Point focusPoint)](#oh_capturesession_lockfocustracking) | - | Lock focus tracking, can be unlocked by [OH_CaptureSession_UnlockFocusTracking()](capi-capture-session-h.md#oh_capturesession_unlockfocustracking). |
 | [Camera_ErrorCode OH_CaptureSession_UnlockFocusTracking(Camera_CaptureSession\* session)](#oh_capturesession_unlockfocustracking) | - | Unlock focus tracking. |
 | [Camera_ErrorCode OH_Camera_CaptureSession_GetSceneDetection(const Camera_CaptureSession \*session, OH_Camera_SceneDetection \*\*sceneDetection)](#oh_camera_capturesession_getscenedetection) | - | Obtains the SceneDetection object. This object is held by CaptureSession and does not need to be released by the caller. |
 
@@ -410,7 +410,7 @@ Camera_ErrorCode OH_CaptureSession_SetSessionMode(Camera_CaptureSession* session
 
 **Description**
 
-Sets a session mode. This API cannot be called after [OH_CaptureSession_BeginConfig](capi-capture-session-h.md#oh_capturesession_beginconfig). You are advised to call this function immediately after [OH_CameraManager_CreateCaptureSession](capi-camera-manager-h.md#oh_cameramanager_createcapturesession).
+Sets a session mode. This API cannot be called after [OH_CaptureSession_BeginConfig()](capi-capture-session-h.md#oh_capturesession_beginconfig). You are advised to call this function immediately after [OH_CameraManager_CreateCaptureSession()](capi-camera-manager-h.md#oh_cameramanager_createcapturesession).
 
 <!--Device-Camera_ErrorCode OH_CaptureSession_SetSessionMode(Camera_CaptureSession* session, Camera_SceneMode sceneMode)--><!--Device-Camera_ErrorCode OH_CaptureSession_SetSessionMode(Camera_CaptureSession* session, Camera_SceneMode sceneMode)-End-->
 
@@ -1305,7 +1305,7 @@ Camera_ErrorCode OH_CaptureSession_GetExposureMode(Camera_CaptureSession* sessio
 
 **Description**
 
-Obtains the exposure mode in use. This API directly returns an invalid value if you have not set the exposure mode using [OH_CaptureSession_SetExposureMode](capi-capture-session-h.md#oh_capturesession_setexposuremode).
+Obtains the exposure mode in use. This API directly returns an invalid value if you have not set the exposure mode using [OH_CaptureSession_SetExposureMode()](capi-capture-session-h.md#oh_capturesession_setexposuremode).
 
 <!--Device-Camera_ErrorCode OH_CaptureSession_GetExposureMode(Camera_CaptureSession* session, Camera_ExposureMode* exposureMode)--><!--Device-Camera_ErrorCode OH_CaptureSession_GetExposureMode(Camera_CaptureSession* session, Camera_ExposureMode* exposureMode)-End-->
 
@@ -1481,7 +1481,7 @@ Camera_ErrorCode OH_CaptureSession_SetWhiteBalance(Camera_CaptureSession* sessio
 
 **Description**
 
-Sets the white balance color temperature. Before setting this parameter, you are advised to use [OH_CaptureSession_GetWhiteBalanceRange](capi-capture-session-h.md#oh_capturesession_getwhitebalancerange) to obtain the supported white balance color temperature range.
+Sets the white balance color temperature. Before setting this parameter, you are advised to use [OH_CaptureSession_GetWhiteBalanceRange()](capi-capture-session-h.md#oh_capturesession_getwhitebalancerange) to obtain the supported white balance color temperature range.
 
 <!--Device-Camera_ErrorCode OH_CaptureSession_SetWhiteBalance(Camera_CaptureSession* session, int32_t colorTemperature)--><!--Device-Camera_ErrorCode OH_CaptureSession_SetWhiteBalance(Camera_CaptureSession* session, int32_t colorTemperature)-End-->
 
@@ -1942,7 +1942,7 @@ Camera_ErrorCode OH_CaptureSession_GetSupportedPhysicalApertures(const Camera_Ca
 
 **Description**
 
-Gets the supported physical apertures list. Release the physical apertures memory by calling [OH_CaptureSession_DeletePhysicalApertures](capi-capture-session-h.md#oh_capturesession_deletephysicalapertures).
+Gets the supported physical apertures list. Release the physical apertures memory by calling [OH_CaptureSession_DeletePhysicalApertures()](capi-capture-session-h.md#oh_capturesession_deletephysicalapertures).
 
 <!--Device-Camera_ErrorCode OH_CaptureSession_GetSupportedPhysicalApertures(const Camera_CaptureSession* session, OH_Camera_PhysicalAperture** apertures, uint32_t* size)--><!--Device-Camera_ErrorCode OH_CaptureSession_GetSupportedPhysicalApertures(const Camera_CaptureSession* session, OH_Camera_PhysicalAperture** apertures, uint32_t* size)-End-->
 
@@ -3923,7 +3923,7 @@ Camera_ErrorCode OH_CaptureSession_GetZoomPointInfos(const Camera_CaptureSession
 
 **Description**
 
-Gets the zoom point infos. Release the zoom point infos memory by calling [OH_CaptureSession_DeleteZoomPointInfos](capi-capture-session-h.md#oh_capturesession_deletezoompointinfos).
+Gets the zoom point infos. Release the zoom point infos memory by calling [OH_CaptureSession_DeleteZoomPointInfos()](capi-capture-session-h.md#oh_capturesession_deletezoompointinfos).
 
 <!--Device-Camera_ErrorCode OH_CaptureSession_GetZoomPointInfos(const Camera_CaptureSession* session, uint32_t* size, OH_Camera_ZoomPointInfo** zoomPointInfo)--><!--Device-Camera_ErrorCode OH_CaptureSession_GetZoomPointInfos(const Camera_CaptureSession* session, uint32_t* size, OH_Camera_ZoomPointInfo** zoomPointInfo)-End-->
 
@@ -4010,7 +4010,7 @@ Camera_ErrorCode OH_CaptureSession_LockFocusTracking(Camera_CaptureSession* sess
 
 **Description**
 
-Lock focus tracking, can be unlocked by [OH_CaptureSession_UnlockFocusTracking](capi-capture-session-h.md#oh_capturesession_unlockfocustracking).
+Lock focus tracking, can be unlocked by [OH_CaptureSession_UnlockFocusTracking()](capi-capture-session-h.md#oh_capturesession_unlockfocustracking).
 
 <!--Device-Camera_ErrorCode OH_CaptureSession_LockFocusTracking(Camera_CaptureSession* session, Camera_Point focusPoint)--><!--Device-Camera_ErrorCode OH_CaptureSession_LockFocusTracking(Camera_CaptureSession* session, Camera_Point focusPoint)-End-->
 

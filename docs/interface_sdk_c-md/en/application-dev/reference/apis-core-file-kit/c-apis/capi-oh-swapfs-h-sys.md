@@ -120,7 +120,7 @@ Creates a swapfs manager.
 
 **Since**: 26.0.0
 
-**Resource release**: [OH_Swapfs_DestroyManager](#oh_swapfs_destroymanager)
+**Resource release**: [OH_Swapfs_DestroyManager()](#oh_swapfs_destroymanager)
 
 **System API:** This is a system API.
 

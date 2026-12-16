@@ -86,7 +86,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipherParams_Create(OH_CryptoSymCipherParams **par
 
 **起始版本：** 12
 
-**资源释放：** [OH_CryptoSymCipherParams_Destroy](#oh_cryptosymcipherparams_destroy)
+**资源释放：** [OH_CryptoSymCipherParams_Destroy()](#oh_cryptosymcipherparams_destroy)
 
 **参数：**
 
@@ -102,7 +102,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipherParams_Create(OH_CryptoSymCipherParams **par
 
 **参考：**
 
-[OH_CryptoSymCipherParams_SetParam](capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_setparam)
+[OH_CryptoSymCipherParams_SetParam()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_setparam)
 
 
 ### OH_CryptoSymCipherParams_SetParam()
@@ -127,7 +127,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipherParams_SetParam(OH_CryptoSymCipherParams *pa
 | -- | -- |
 | [OH_CryptoSymCipherParams](capi-cryptosymcipherapi-oh-cryptosymcipherparams.md) \*params | [in] 加解密参数。不能为NULL。 |
 | [CryptoSymCipher_ParamsType](capi-crypto-sym-cipher-h.md#cryptosymcipher_paramstype) paramsType | [in] 设置的加解密参数类型。 |
-| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*value | [in] 参数值。本接口为浅拷贝，不会复制value中的数据。调用者必须确保value指向的内存在[OH_CryptoSymCipher_Init](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init) 调用完成前保持有效。不能为NULL。 |
+| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*value | [in] 参数值。本接口为浅拷贝，不会复制value中的数据。调用者必须确保value指向的内存在[OH_CryptoSymCipher_Init()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init) 调用完成前保持有效。不能为NULL。 |
 
 **返回值：**
 
@@ -173,7 +173,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Create(const char *algoName, OH_CryptoSymCi
 
 **起始版本：** 12
 
-**资源释放：** [OH_CryptoSymCipher_Destroy](#oh_cryptosymcipher_destroy)
+**资源释放：** [OH_CryptoSymCipher_Destroy()](#oh_cryptosymcipher_destroy)
 
 **参数：**
 
@@ -190,7 +190,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Create(const char *algoName, OH_CryptoSymCi
 
 **参考：**
 
-[OH_CryptoSymCipher_Init](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init)
+[OH_CryptoSymCipher_Init()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init)
 
 
 ### OH_CryptoSymCipher_Init()
@@ -226,8 +226,8 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Init(OH_CryptoSymCipher *ctx, Crypto_Cipher
 
 **参考：**
 
-[OH_CryptoSymCipher_Update](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update)
-[OH_CryptoSymCipher_Final](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final)
+[OH_CryptoSymCipher_Update()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update)
+[OH_CryptoSymCipher_Final()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final)
 
 
 ### OH_CryptoSymCipher_Update()
@@ -246,7 +246,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Update(OH_CryptoSymCipher *ctx, Crypto_Data
 
 **起始版本：** 12
 
-**资源释放：** [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**资源释放：** [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **参数：**
 
@@ -264,7 +264,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Update(OH_CryptoSymCipher *ctx, Crypto_Data
 
 **参考：**
 
-[OH_CryptoSymCipher_Final](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final)
+[OH_CryptoSymCipher_Final()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final)
 
 
 ### OH_CryptoSymCipher_Final()
@@ -283,14 +283,14 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Final(OH_CryptoSymCipher *ctx, Crypto_DataB
 
 **起始版本：** 12
 
-**资源释放：** [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**资源释放：** [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **参数：**
 
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_CryptoSymCipher](capi-cryptosymcipherapi-oh-cryptosymcipher.md) \*ctx | [in] 对称密钥加解密上下文。不能为NULL。 |
-| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*in | [in] 待加密或解密的数据。如果数据已通过[OH_CryptoSymCipher_Update](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update)接口更新了所有数据，此参数可以为NULL。 |
+| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*in | [in] 待加密或解密的数据。如果数据已通过[OH_CryptoSymCipher_Update()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update)接口更新了所有数据，此参数可以为NULL。 |
 | [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*out | [out] 指向用于存储最终结果的Crypto_DataBlob结构体的指针。不能为NULL。调用前需将out初始化为{0}，不要预分配out->data内存。 |
 
 **返回值：**

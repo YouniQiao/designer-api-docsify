@@ -81,8 +81,8 @@
 | [bool OH_CommonEvent_IsOrderedCommonEvent(const CommonEvent_Subscriber\* subscriber)](#oh_commonevent_isorderedcommonevent) | - | 查询当前公共事件是否为有序公共事件。 |
 | [bool OH_CommonEvent_FinishCommonEvent(CommonEvent_Subscriber\* subscriber)](#oh_commonevent_finishcommonevent) | - | 用于订阅者结束对当前有序公共事件的处理。 |
 | [bool OH_CommonEvent_GetAbortCommonEvent(const CommonEvent_Subscriber\* subscriber)](#oh_commonevent_getabortcommonevent) | - | 获取当前有序公共事件是否处于中止状态。 |
-| [bool OH_CommonEvent_AbortCommonEvent(CommonEvent_Subscriber\* subscriber)](#oh_commonevent_abortcommonevent) | - | 该接口与[OH_CommonEvent_FinishCommonEvent](capi-oh-commonevent-h.md#oh_commonevent_finishcommonevent)配合使用，可以中止当前的有序公共事件，使该公共事件不再向下一个订阅者传递。 |
-| [bool OH_CommonEvent_ClearAbortCommonEvent(CommonEvent_Subscriber\* subscriber)](#oh_commonevent_clearabortcommonevent) | - | 该接口与[OH_CommonEvent_FinishCommonEvent](capi-oh-commonevent-h.md#oh_commonevent_finishcommonevent)配合使用，可以取消当前有序公共事件的中止状态，使该公共事件继续向下一个订阅者传递。 |
+| [bool OH_CommonEvent_AbortCommonEvent(CommonEvent_Subscriber\* subscriber)](#oh_commonevent_abortcommonevent) | - | 该接口与[OH_CommonEvent_FinishCommonEvent()](capi-oh-commonevent-h.md#oh_commonevent_finishcommonevent)配合使用，可以中止当前的有序公共事件，使该公共事件不再向下一个订阅者传递。 |
+| [bool OH_CommonEvent_ClearAbortCommonEvent(CommonEvent_Subscriber\* subscriber)](#oh_commonevent_clearabortcommonevent) | - | 该接口与[OH_CommonEvent_FinishCommonEvent()](capi-oh-commonevent-h.md#oh_commonevent_finishcommonevent)配合使用，可以取消当前有序公共事件的中止状态，使该公共事件继续向下一个订阅者传递。 |
 | [int32_t OH_CommonEvent_GetCodeFromSubscriber(const CommonEvent_Subscriber\* subscriber)](#oh_commonevent_getcodefromsubscriber) | - | 获取有序公共事件传递的数据，整数类型。 |
 | [bool OH_CommonEvent_SetCodeToSubscriber(CommonEvent_Subscriber\* subscriber, int32_t code)](#oh_commonevent_setcodetosubscriber) | - | 设置有序公共事件传递的数据，整数类型。 |
 | [const char\* OH_CommonEvent_GetDataFromSubscriber(const CommonEvent_Subscriber\* subscriber)](#oh_commonevent_getdatafromsubscriber) | - | 获取有序公共事件传递的数据，字符串类型。 |
@@ -1533,7 +1533,7 @@ bool OH_CommonEvent_AbortCommonEvent(CommonEvent_Subscriber* subscriber)
 
 **描述：**
 
-该接口与[OH_CommonEvent_FinishCommonEvent](capi-oh-commonevent-h.md#oh_commonevent_finishcommonevent)配合使用，可以中止当前的有序公共事件，使该公共事件不再向下一个订阅者传递。
+该接口与[OH_CommonEvent_FinishCommonEvent()](capi-oh-commonevent-h.md#oh_commonevent_finishcommonevent)配合使用，可以中止当前的有序公共事件，使该公共事件不再向下一个订阅者传递。
 
 <!--Device-bool OH_CommonEvent_AbortCommonEvent(CommonEvent_Subscriber* subscriber)--><!--Device-bool OH_CommonEvent_AbortCommonEvent(CommonEvent_Subscriber* subscriber)-End-->
 
@@ -1561,7 +1561,7 @@ bool OH_CommonEvent_ClearAbortCommonEvent(CommonEvent_Subscriber* subscriber)
 
 **描述：**
 
-该接口与[OH_CommonEvent_FinishCommonEvent](capi-oh-commonevent-h.md#oh_commonevent_finishcommonevent)配合使用，可以取消当前有序公共事件的中止状态，使该公共事件继续向下一个订阅者传递。
+该接口与[OH_CommonEvent_FinishCommonEvent()](capi-oh-commonevent-h.md#oh_commonevent_finishcommonevent)配合使用，可以取消当前有序公共事件的中止状态，使该公共事件继续向下一个订阅者传递。
 
 <!--Device-bool OH_CommonEvent_ClearAbortCommonEvent(CommonEvent_Subscriber* subscriber)--><!--Device-bool OH_CommonEvent_ClearAbortCommonEvent(CommonEvent_Subscriber* subscriber)-End-->
 

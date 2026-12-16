@@ -18,7 +18,7 @@ Defines APIs for game devices.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [GameDevice_AllDeviceInfos](capi-gamecontroller-gamedevice-alldeviceinfos.md) | GameDevice_AllDeviceInfos | Defines the result returned by [OH_GameDevice_GetAllDeviceInfos](capi-game-device-h.md#oh_gamedevice_getalldeviceinfos). |
+| [GameDevice_AllDeviceInfos](capi-gamecontroller-gamedevice-alldeviceinfos.md) | GameDevice_AllDeviceInfos | Defines the result returned by [OH_GameDevice_GetAllDeviceInfos()](capi-game-device-h.md#oh_gamedevice_getalldeviceinfos). |
 
 ### Functions
 
@@ -63,7 +63,7 @@ Obtains information about all online devices.
 
 **Reference**:
 
-[OH_GameDevice_DestroyAllDeviceInfos](capi-game-device-h.md#oh_gamedevice_destroyalldeviceinfos) destroys all device information instances
+[OH_GameDevice_DestroyAllDeviceInfos()](capi-game-device-h.md#oh_gamedevice_destroyalldeviceinfos) destroys all device information instances
 
 
 ### OH_GameDevice_RegisterDeviceMonitor()
@@ -96,7 +96,7 @@ Registers a callback for device status change events.
 
 **Reference**:
 
-[OH_GameDevice_UnregisterDeviceMonitor](capi-game-device-h.md#oh_gamedevice_unregisterdevicemonitor) unregisters the callback for device status change events
+[OH_GameDevice_UnregisterDeviceMonitor()](capi-game-device-h.md#oh_gamedevice_unregisterdevicemonitor) unregisters the callback for device status change events
 
 
 ### OH_GameDevice_UnregisterDeviceMonitor()

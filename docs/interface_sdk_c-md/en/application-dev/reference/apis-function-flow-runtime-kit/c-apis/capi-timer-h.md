@@ -18,7 +18,7 @@ Declares the timer interfaces in C.<br> Provides timer capabilities based on QoS
 
 | Name | Description |
 | -- | -- |
-| [FFRT_C_API ffrt_timer_t ffrt_timer_start(ffrt_qos_t qos, uint64_t timeout, void\* data, ffrt_timer_cb cb, bool repeat)](#ffrt_timer_start) | Starts a timer on an FFRT worker.<br> Avoid calling `exit` or [ffrt_timer_stop](capi-timer-h.md#ffrt_timer_stop) in `cb` to prevent undefined behavior or deadlock. |
+| [FFRT_C_API ffrt_timer_t ffrt_timer_start(ffrt_qos_t qos, uint64_t timeout, void\* data, ffrt_timer_cb cb, bool repeat)](#ffrt_timer_start) | Starts a timer on an FFRT worker.<br> Avoid calling `exit` or [ffrt_timer_stop()](capi-timer-h.md#ffrt_timer_stop) in `cb` to prevent undefined behavior or deadlock. |
 | [FFRT_C_API int ffrt_timer_stop(ffrt_qos_t qos, ffrt_timer_t handle)](#ffrt_timer_stop) | Stops a timer on an FFRT worker.<br> This is a blocking interface. Avoid calling it inside the callback function to prevent deadlock or synchronization issues. If the callback associated with `handle` is currently running, this function waits for the callback to complete before returning. |
 
 ## Function description
@@ -31,7 +31,7 @@ FFRT_C_API ffrt_timer_t ffrt_timer_start(ffrt_qos_t qos, uint64_t timeout, void*
 
 **Description**
 
-Starts a timer on an FFRT worker.<br> Avoid calling `exit` or [ffrt_timer_stop](capi-timer-h.md#ffrt_timer_stop) in `cb` to prevent undefined behavior or deadlock.
+Starts a timer on an FFRT worker.<br> Avoid calling `exit` or [ffrt_timer_stop()](capi-timer-h.md#ffrt_timer_stop) in `cb` to prevent undefined behavior or deadlock.
 
 <!--Device-FFRT_C_API ffrt_timer_t ffrt_timer_start(ffrt_qos_t qos, uint64_t timeout, void* data, ffrt_timer_cb cb, bool repeat)--><!--Device-FFRT_C_API ffrt_timer_t ffrt_timer_start(ffrt_qos_t qos, uint64_t timeout, void* data, ffrt_timer_cb cb, bool repeat)-End-->
 
@@ -57,7 +57,7 @@ Starts a timer on an FFRT worker.<br> Avoid calling `exit` or [ffrt_timer_stop](
 
 **Reference**:
 
-[ffrt_timer_stop](capi-timer-h.md#ffrt_timer_stop)
+[ffrt_timer_stop()](capi-timer-h.md#ffrt_timer_stop)
 
 
 ### ffrt_timer_stop()
@@ -80,8 +80,8 @@ Stops a timer on an FFRT worker.<br> This is a blocking interface. Avoid calling
 
 | Parameter | Description |
 | -- | -- |
-| ffrt_qos_t qos | Indicates the QoS of the worker that runs the timer. Must match the QoS used in [ffrt_timer_start](capi-timer-h.md#ffrt_timer_start). |
-| ffrt_timer_t handle | Indicates the target timer handle returned by [ffrt_timer_start](capi-timer-h.md#ffrt_timer_start). |
+| ffrt_qos_t qos | Indicates the QoS of the worker that runs the timer. Must match the QoS used in [ffrt_timer_start()](capi-timer-h.md#ffrt_timer_start). |
+| ffrt_timer_t handle | Indicates the target timer handle returned by [ffrt_timer_start()](capi-timer-h.md#ffrt_timer_start). |
 
 **Returns**:
 
@@ -91,7 +91,7 @@ Stops a timer on an FFRT worker.<br> This is a blocking interface. Avoid calling
 
 **Reference**:
 
-[ffrt_timer_start](capi-timer-h.md#ffrt_timer_start)
+[ffrt_timer_start()](capi-timer-h.md#ffrt_timer_start)
 
 
 

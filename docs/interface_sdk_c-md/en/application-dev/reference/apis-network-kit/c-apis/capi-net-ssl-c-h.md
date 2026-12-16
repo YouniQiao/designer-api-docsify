@@ -20,7 +20,7 @@ Defines C APIs for the SSL/TLS certificate chain verification module.
 | -- | -- |
 | [uint32_t OH_NetStack_CertVerification(const struct NetStack_CertBlob \*cert, const struct NetStack_CertBlob \*caCert)](#oh_netstack_certverification) | Provides certificate chain verification APIs for external systems. |
 | [uint32_t OH_NetStack_CreateAndVerifySortedCertChain(const struct NetStack_CertBlob \*cert, size_t certCount, const struct NetStack_CertBlob \*caCert, const char \*hostname, struct NetStack_CertBlob \*\*outSortedChain, size_t \*outSortedCount)](#oh_netstack_createandverifysortedcertchain) | Verifies the input certificate chain array and builds a sorted certificate chain from the leaf node to the root node. |
-| [void OH_NetStack_FreeCertChain(struct NetStack_CertBlob \*certChain, size_t certCount)](#oh_netstack_freecertchain) | Frees the memory of the certificate chain allocated by [OH_NetStack_CreateAndVerifySortedCertChain](capi-net-ssl-c-h.md#oh_netstack_createandverifysortedcertchain). |
+| [void OH_NetStack_FreeCertChain(struct NetStack_CertBlob \*certChain, size_t certCount)](#oh_netstack_freecertchain) | Frees the memory of the certificate chain allocated by [OH_NetStack_CreateAndVerifySortedCertChain()](capi-net-ssl-c-h.md#oh_netstack_createandverifysortedcertchain). |
 | [int32_t OH_NetStack_GetPinSetForHostName(const char \*hostname, NetStack_CertificatePinning \*pin)](#oh_netstack_getpinsetforhostname) | Obtains the certificate lock information. |
 | [int32_t OH_NetStack_GetCertificatesForHostName(const char \*hostname, NetStack_Certificates \*certs)](#oh_netstack_getcertificatesforhostname) | Obtains the certificate information. |
 | [void OH_Netstack_DestroyCertificatesContent(NetStack_Certificates \*certs)](#oh_netstack_destroycertificatescontent) | Releases the certificate content. |
@@ -83,7 +83,7 @@ Verifies the input certificate chain array and builds a sorted certificate chain
 | size_t certCount | Actual size of the certificate array **cert** to verify. |
 | [const struct NetStack_CertBlob](capi-netstack-netstack-certblob.md) \*caCert | CA certificate specified by the user. If **NULL** is passed, the system preset certificate is used for verification. |
 | const char \*hostname | Hostname to verify. If **NULL** is passed, hostname verification is skipped. |
-| [struct NetStack_CertBlob](capi-netstack-netstack-certblob.md) \*\*outSortedChain | Output parameter, which is the sorted certificate chain (from the leaf node to the root node). The caller must release it using [OH_NetStack_FreeCertChain](capi-net-ssl-c-h.md#oh_netstack_freecertchain); otherwise, a memory leak occurs. |
+| [struct NetStack_CertBlob](capi-netstack-netstack-certblob.md) \*\*outSortedChain | Output parameter, which is the sorted certificate chain (from the leaf node to the root node). The caller must release it using [OH_NetStack_FreeCertChain()](capi-net-ssl-c-h.md#oh_netstack_freecertchain); otherwise, a memory leak occurs. |
 | size_t \*outSortedCount | Output parameter, which is the actual size of the sorted certificate chain **outSortedChain**. |
 
 **Returns**:
@@ -100,7 +100,7 @@ void OH_NetStack_FreeCertChain(struct NetStack_CertBlob *certChain, size_t certC
 
 **Description**
 
-Frees the memory of the certificate chain allocated by [OH_NetStack_CreateAndVerifySortedCertChain](capi-net-ssl-c-h.md#oh_netstack_createandverifysortedcertchain).
+Frees the memory of the certificate chain allocated by [OH_NetStack_CreateAndVerifySortedCertChain()](capi-net-ssl-c-h.md#oh_netstack_createandverifysortedcertchain).
 
 <!--Device-void OH_NetStack_FreeCertChain(struct NetStack_CertBlob *certChain, size_t certCount)--><!--Device-void OH_NetStack_FreeCertChain(struct NetStack_CertBlob *certChain, size_t certCount)-End-->
 
@@ -112,7 +112,7 @@ Frees the memory of the certificate chain allocated by [OH_NetStack_CreateAndVer
 
 | Parameter | Description |
 | -- | -- |
-| [struct NetStack_CertBlob](capi-netstack-netstack-certblob.md) \*certChain | Certificate chain returned by [OH_NetStack_CreateAndVerifySortedCertChain](capi-net-ssl-c-h.md#oh_netstack_createandverifysortedcertchain). |
+| [struct NetStack_CertBlob](capi-netstack-netstack-certblob.md) \*certChain | Certificate chain returned by [OH_NetStack_CreateAndVerifySortedCertChain()](capi-net-ssl-c-h.md#oh_netstack_createandverifysortedcertchain). |
 | size_t certCount | Actual size of the certificate chain **certChain**. |
 
 ### OH_NetStack_GetPinSetForHostName()

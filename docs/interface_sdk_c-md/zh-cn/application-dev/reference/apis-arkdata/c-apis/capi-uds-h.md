@@ -41,11 +41,11 @@
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [typedef OH_UDMF_VirtualItem\* (\*OH_UDMF_VirtualFileOnStat)(void\* context, const char\* id)](#oh_udmf_virtualfileonstat) | OH_UDMF_VirtualFileOnStat | 需要获取虚拟文件元数据时调用。<br> 返回的节点必须由[OH_UDMF_CreateVirtualFileItem](capi-uds-h.md#oh_udmf_createvirtualfileitem)创建，其所有权将转移给UDMF，回调返回后不得销毁该节点。 |
+| [typedef OH_UDMF_VirtualItem\* (\*OH_UDMF_VirtualFileOnStat)(void\* context, const char\* id)](#oh_udmf_virtualfileonstat) | OH_UDMF_VirtualFileOnStat | 需要获取虚拟文件元数据时调用。<br> 返回的节点必须由[OH_UDMF_CreateVirtualFileItem()](capi-uds-h.md#oh_udmf_createvirtualfileitem)创建，其所有权将转移给UDMF，回调返回后不得销毁该节点。 |
 | [typedef int (\*OH_UDMF_VirtualFileOnRead)(void\* context, const char\* id, int64_t offset, uint32_t length, uint8_t\* data, uint32_t\* bytesRead)](#oh_udmf_virtualfileonread) | OH_UDMF_VirtualFileOnRead | 需要读取虚拟文件数据时调用。<br> 回调最多将<code>length</code>字节写入<code>data</code>，并通过<code>bytesRead</code>返回实际写入字节数。 实际字节数可以小于<code>length</code>，也可以为零。 |
 | [typedef int (\*OH_UDMF_VirtualFileOnCancel)(void\* context, const char\* const \*idList, uint32_t count)](#oh_udmf_virtualfileoncancel) | OH_UDMF_VirtualFileOnCancel | 取消虚拟文件操作时调用。 |
 | [typedef void (\*OH_UDMF_VirtualFileFinalize)(void\* context)](#oh_udmf_virtualfilefinalize) | OH_UDMF_VirtualFileFinalize | 释放UDMF持有的用户上下文。<br> 引用该上下文的全部虚拟文件对象释放后，此回调仅执行一次。回调可能在任意线程执行。 |
-| [OH_UdsPlainText\* OH_UdsPlainText_Create()](#oh_udsplaintext_create) | - | 创建纯文本类型[OH_UdsPlainText](capi-udmf-oh-udsplaintext.md)指针及实例对象。当不再需要使用指针时，请使用[OH_UdsPlainText_Destroy](capi-uds-h.md#oh_udsplaintext_destroy)销毁实例对象，否则会导致内存泄漏。 |
+| [OH_UdsPlainText\* OH_UdsPlainText_Create()](#oh_udsplaintext_create) | - | 创建纯文本类型[OH_UdsPlainText](capi-udmf-oh-udsplaintext.md)指针及实例对象。当不再需要使用指针时，请使用[OH_UdsPlainText_Destroy()](capi-uds-h.md#oh_udsplaintext_destroy)销毁实例对象，否则会导致内存泄漏。 |
 | [void OH_UdsPlainText_Destroy(OH_UdsPlainText\* pThis)](#oh_udsplaintext_destroy) | - | 销毁纯文本类型数据[OH_UdsPlainText](capi-udmf-oh-udsplaintext.md)指针指向的实例对象。 |
 | [const char\* OH_UdsPlainText_GetType(OH_UdsPlainText\* pThis)](#oh_udsplaintext_gettype) | - | 从纯文本类型[OH_UdsPlainText](capi-udmf-oh-udsplaintext.md)中获取类型ID。 |
 | [const char\* OH_UdsPlainText_GetContent(OH_UdsPlainText\* pThis)](#oh_udsplaintext_getcontent) | - | 从纯文本类型[OH_UdsPlainText](capi-udmf-oh-udsplaintext.md)中获取纯文本内容信息。 |
@@ -54,7 +54,7 @@
 | [int OH_UdsPlainText_SetContent(OH_UdsPlainText\* pThis, const char\* content)](#oh_udsplaintext_setcontent) | - | 设置纯文本类型[OH_UdsPlainText](capi-udmf-oh-udsplaintext.md)中的纯文本内容参数。 |
 | [int OH_UdsPlainText_SetAbstract(OH_UdsPlainText\* pThis, const char\* abstract)](#oh_udsplaintext_setabstract) | - | 设置纯文本类型[OH_UdsPlainText](capi-udmf-oh-udsplaintext.md)中的纯文本摘要参数。 |
 | [int OH_UdsPlainText_SetDetails(OH_UdsPlainText\* pThis, const OH_UdsDetails\* details)](#oh_udsplaintext_setdetails) | - | 设置纯文本类型[OH_UdsPlainText](capi-udmf-oh-udsplaintext.md)中的字典类型[OH_UdsDetails](capi-udmf-oh-udsdetails.md)参数。 |
-| [OH_UdsHyperlink\* OH_UdsHyperlink_Create()](#oh_udshyperlink_create) | - | 创建超链接类型[OH_UdsHyperlink](capi-udmf-oh-udshyperlink.md)指针及实例对象。当不再需要使用指针时，请使用[OH_UdsHyperlink_Destroy](capi-uds-h.md#oh_udshyperlink_destroy)销毁实例对象，否则会导致内存泄漏。 |
+| [OH_UdsHyperlink\* OH_UdsHyperlink_Create()](#oh_udshyperlink_create) | - | 创建超链接类型[OH_UdsHyperlink](capi-udmf-oh-udshyperlink.md)指针及实例对象。当不再需要使用指针时，请使用[OH_UdsHyperlink_Destroy()](capi-uds-h.md#oh_udshyperlink_destroy)销毁实例对象，否则会导致内存泄漏。 |
 | [void OH_UdsHyperlink_Destroy(OH_UdsHyperlink\* pThis)](#oh_udshyperlink_destroy) | - | 销毁超链接类型[OH_UdsHyperlink](capi-udmf-oh-udshyperlink.md)指针指向的实例对象。 |
 | [const char\* OH_UdsHyperlink_GetType(OH_UdsHyperlink\* pThis)](#oh_udshyperlink_gettype) | - | 从超链接类型[OH_UdsHyperlink](capi-udmf-oh-udshyperlink.md)中获取类型ID。 |
 | [const char\* OH_UdsHyperlink_GetUrl(OH_UdsHyperlink\* pThis)](#oh_udshyperlink_geturl) | - | 从超链接类型[OH_UdsHyperlink](capi-udmf-oh-udshyperlink.md)中获取URL参数。 |
@@ -63,7 +63,7 @@
 | [int OH_UdsHyperlink_SetUrl(OH_UdsHyperlink\* pThis, const char\* url)](#oh_udshyperlink_seturl) | - | 设置超链接类型[OH_UdsHyperlink](capi-udmf-oh-udshyperlink.md)实例中URL参数。 |
 | [int OH_UdsHyperlink_SetDescription(OH_UdsHyperlink\* pThis, const char\* description)](#oh_udshyperlink_setdescription) | - | 设置超链接类型[OH_UdsHyperlink](capi-udmf-oh-udshyperlink.md)实例中描述参数。 |
 | [int OH_UdsHyperlink_SetDetails(OH_UdsHyperlink\* pThis, const OH_UdsDetails\* details)](#oh_udshyperlink_setdetails) | - | 设置超链接类型[OH_UdsHyperlink](capi-udmf-oh-udshyperlink.md)实例中的字典类型[OH_UdsDetails](capi-udmf-oh-udsdetails.md)参数。 |
-| [OH_UdsHtml\* OH_UdsHtml_Create()](#oh_udshtml_create) | - | 创建超文本标记语言类型[OH_UdsHtml](capi-udmf-oh-udshtml.md)指针及实例对象。当不再需要使用指针时，请使用[OH_UdsHtml_Destroy](capi-uds-h.md#oh_udshtml_destroy)销毁实例对象，否则会导致内存泄漏。 |
+| [OH_UdsHtml\* OH_UdsHtml_Create()](#oh_udshtml_create) | - | 创建超文本标记语言类型[OH_UdsHtml](capi-udmf-oh-udshtml.md)指针及实例对象。当不再需要使用指针时，请使用[OH_UdsHtml_Destroy()](capi-uds-h.md#oh_udshtml_destroy)销毁实例对象，否则会导致内存泄漏。 |
 | [void OH_UdsHtml_Destroy(OH_UdsHtml\* pThis)](#oh_udshtml_destroy) | - | 销毁超文本标记语言类型[OH_UdsHtml](capi-udmf-oh-udshtml.md)指针指向的实例对象。 |
 | [const char\* OH_UdsHtml_GetType(OH_UdsHtml\* pThis)](#oh_udshtml_gettype) | - | 获取超文本标记语言类型[OH_UdsHtml](capi-udmf-oh-udshtml.md)对象中类型ID。 |
 | [const char\* OH_UdsHtml_GetContent(OH_UdsHtml\* pThis)](#oh_udshtml_getcontent) | - | 获取超文本标记语言类型[OH_UdsHtml](capi-udmf-oh-udshtml.md)对象中HTML格式内容参数。 |
@@ -73,7 +73,7 @@
 | [int OH_UdsHtml_SetPlainContent(OH_UdsHtml\* pThis, const char\* plainContent)](#oh_udshtml_setplaincontent) | - | 设置超文本标记语言类型[OH_UdsHtml](capi-udmf-oh-udshtml.md)中的纯文本内容参数。 |
 | [int OH_UdsHtml_SetDetails(OH_UdsHtml\* pThis, const OH_UdsDetails\* details)](#oh_udshtml_setdetails) | - | 设置超文本标记语言类型[OH_UdsHtml](capi-udmf-oh-udshtml.md)中的字典类型[OH_UdsDetails](capi-udmf-oh-udsdetails.md)参数。 |
 | [int OH_UdsHtml_SetAuthPolicy(OH_UdsHtml\* pThis, uint32_t authPolicy)](#oh_udshtml_setauthpolicy) | - | 给[OH_UdsHtml](capi-udmf-oh-udshtml.md)设置授权策略。<br> > **说明：**<br>> 此授权策略仅在拖拽场景下生效，其他场景不生效。 |
-| [OH_UdsAppItem\* OH_UdsAppItem_Create()](#oh_udsappitem_create) | - | 创建桌面图标类型[OH_UdsAppItem](capi-udmf-oh-udsappitem.md)指针及实例对象。当不再需要使用指针时，请使用[OH_UdsAppItem_Destroy](capi-uds-h.md#oh_udsappitem_destroy)销毁实例对象，否则会导致内存泄漏。 |
+| [OH_UdsAppItem\* OH_UdsAppItem_Create()](#oh_udsappitem_create) | - | 创建桌面图标类型[OH_UdsAppItem](capi-udmf-oh-udsappitem.md)指针及实例对象。当不再需要使用指针时，请使用[OH_UdsAppItem_Destroy()](capi-uds-h.md#oh_udsappitem_destroy)销毁实例对象，否则会导致内存泄漏。 |
 | [void OH_UdsAppItem_Destroy(OH_UdsAppItem\* pThis)](#oh_udsappitem_destroy) | - | 销毁桌面图标类型[OH_UdsAppItem](capi-udmf-oh-udsappitem.md)指针指向的实例对象。 |
 | [const char\* OH_UdsAppItem_GetType(OH_UdsAppItem\* pThis)](#oh_udsappitem_gettype) | - | 从桌面图标类型[OH_UdsAppItem](capi-udmf-oh-udsappitem.md)实例获取类型ID。 |
 | [const char\* OH_UdsAppItem_GetId(OH_UdsAppItem\* pThis)](#oh_udsappitem_getid) | - | 从桌面图标类型[OH_UdsAppItem](capi-udmf-oh-udsappitem.md)实例中获取应用ID。 |
@@ -90,7 +90,7 @@
 | [int OH_UdsAppItem_SetBundleName(OH_UdsAppItem\* pThis, const char\* bundleName)](#oh_udsappitem_setbundlename) | - | 设置桌面图标类型[OH_UdsAppItem](capi-udmf-oh-udsappitem.md)对象的bundle名称。 |
 | [int OH_UdsAppItem_SetAbilityName(OH_UdsAppItem\* pThis, const char\* abilityName)](#oh_udsappitem_setabilityname) | - | 设置桌面图标类型[OH_UdsAppItem](capi-udmf-oh-udsappitem.md)对象的ability名称。 |
 | [int OH_UdsAppItem_SetDetails(OH_UdsAppItem\* pThis, const OH_UdsDetails\* details)](#oh_udsappitem_setdetails) | - | 设置桌面图标类型[OH_UdsAppItem](capi-udmf-oh-udsappitem.md)对象的字典类型[OH_UdsDetails](capi-udmf-oh-udsdetails.md)参数。 |
-| [OH_UdsFileUri\* OH_UdsFileUri_Create()](#oh_udsfileuri_create) | - | 创建文件Uri类型[OH_UdsFileUri](capi-udmf-oh-udsfileuri.md)的实例对象以及指向它的指针。当不再需要使用指针时，请使用[OH_UdsFileUri_Destroy](capi-uds-h.md#oh_udsfileuri_destroy)销毁实例对象，否则会导致内存泄漏。 |
+| [OH_UdsFileUri\* OH_UdsFileUri_Create()](#oh_udsfileuri_create) | - | 创建文件Uri类型[OH_UdsFileUri](capi-udmf-oh-udsfileuri.md)的实例对象以及指向它的指针。当不再需要使用指针时，请使用[OH_UdsFileUri_Destroy()](capi-uds-h.md#oh_udsfileuri_destroy)销毁实例对象，否则会导致内存泄漏。 |
 | [void OH_UdsFileUri_Destroy(OH_UdsFileUri\* pThis)](#oh_udsfileuri_destroy) | - | 销毁文件Uri类型[OH_UdsFileUri](capi-udmf-oh-udsfileuri.md)的实例对象。 |
 | [const char\* OH_UdsFileUri_GetType(OH_UdsFileUri\* pThis)](#oh_udsfileuri_gettype) | - | 从文件Uri类型[OH_UdsFileUri](capi-udmf-oh-udsfileuri.md)实例中获取类型ID。 |
 | [const char\* OH_UdsFileUri_GetFileUri(OH_UdsFileUri\* pThis)](#oh_udsfileuri_getfileuri) | - | 从文件Uri类型[OH_UdsFileUri](capi-udmf-oh-udsfileuri.md)实例中获取文件Uri。 |
@@ -100,7 +100,7 @@
 | [int OH_UdsFileUri_SetFileType(OH_UdsFileUri\* pThis, const char\* fileType)](#oh_udsfileuri_setfiletype) | - | 设置文件Uri类型[OH_UdsFileUri](capi-udmf-oh-udsfileuri.md)对象的文件类型。 |
 | [int OH_UdsFileUri_SetDetails(OH_UdsFileUri\* pThis, const OH_UdsDetails\* details)](#oh_udsfileuri_setdetails) | - | 设置文件Uri类型[OH_UdsFileUri](capi-udmf-oh-udsfileuri.md)对象的字典类型[OH_UdsDetails](capi-udmf-oh-udsdetails.md)参数。 |
 | [int OH_UdsFileUri_SetAuthPolicy(OH_UdsFileUri\* pThis, uint32_t authPolicy)](#oh_udsfileuri_setauthpolicy) | - | 给[OH_UdsFileUri](capi-udmf-oh-udsfileuri.md)设置授权策略。<br> > **说明：**<br>> 此授权策略仅在拖拽场景下生效，其他场景不生效。 |
-| [OH_UDMF_VirtualItem\* OH_UDMF_CreateVirtualFileItem(const char\* name, const char\* id, int64_t modifyTime)](#oh_udmf_createvirtualfileitem) | - | 创建必须显式设置文件大小的虚拟文件节点。<br> 将节点添加到目录或创建虚拟文件信息前，必须调用[OH_UDMF_SetVirtualFileSize](capi-uds-h.md#oh_udmf_setvirtualfilesize)设置文件大小。 大小为零表示空文件，未设置大小时不会通过其他方式推断文件大小。 |
+| [OH_UDMF_VirtualItem\* OH_UDMF_CreateVirtualFileItem(const char\* name, const char\* id, int64_t modifyTime)](#oh_udmf_createvirtualfileitem) | - | 创建必须显式设置文件大小的虚拟文件节点。<br> 将节点添加到目录或创建虚拟文件信息前，必须调用[OH_UDMF_SetVirtualFileSize()](capi-uds-h.md#oh_udmf_setvirtualfilesize)设置文件大小。 大小为零表示空文件，未设置大小时不会通过其他方式推断文件大小。 |
 | [OH_UDMF_VirtualItem\* OH_UDMF_CreateVirtualDirectoryItem(const char\* name, int64_t modifyTime)](#oh_udmf_createvirtualdirectoryitem) | - | 创建虚拟目录节点。 |
 | [void OH_UDMF_DestroyVirtualItem(OH_UDMF_VirtualItem\* item)](#oh_udmf_destroyvirtualitem) | - | 销毁虚拟节点。 |
 | [int OH_UDMF_SetVirtualFileSize(OH_UDMF_VirtualItem\* item, int64_t size)](#oh_udmf_setvirtualfilesize) | - | 设置虚拟文件节点的文件大小。 |
@@ -109,18 +109,18 @@
 | [void OH_UDMF_DestroyVirtualFileInfo(OH_UDMF_VirtualFileInfo\* info)](#oh_udmf_destroyvirtualfileinfo) | - | 销毁虚拟文件信息。<br> 虚拟文件信息已附加到文件Uri或统一数据记录时，回调状态会保持有效，直到相关引用全部释放。 |
 | [int OH_UDMF_SetFileUriVirtualEntry(OH_UdsFileUri\* fileUri, const OH_UDMF_VirtualFileInfo\* info)](#oh_udmf_setfileurivirtualentry) | - | 为文件Uri附加虚拟文件信息。 |
 | [int OH_UDMF_ClearFileUriVirtualEntry(OH_UdsFileUri\* fileUri)](#oh_udmf_clearfileurivirtualentry) | - | 从文件Uri移除虚拟文件信息。 |
-| [OH_UdsPixelMap\* OH_UdsPixelMap_Create()](#oh_udspixelmap_create) | - | 创建像素图片类型[OH_UdsPixelMap](capi-udmf-oh-udspixelmap.md)的实例对象以及指向它的指针。当不再需要使用指针时，请使用[OH_UdsPixelMap_Destroy](capi-uds-h.md#oh_udspixelmap_destroy)销毁实例对象，否则会导致内存泄漏。 |
+| [OH_UdsPixelMap\* OH_UdsPixelMap_Create()](#oh_udspixelmap_create) | - | 创建像素图片类型[OH_UdsPixelMap](capi-udmf-oh-udspixelmap.md)的实例对象以及指向它的指针。当不再需要使用指针时，请使用[OH_UdsPixelMap_Destroy()](capi-uds-h.md#oh_udspixelmap_destroy)销毁实例对象，否则会导致内存泄漏。 |
 | [void OH_UdsPixelMap_Destroy(OH_UdsPixelMap\* pThis)](#oh_udspixelmap_destroy) | - | 销毁像素图片类型[OH_UdsPixelMap](capi-udmf-oh-udspixelmap.md)的实例对象。 |
 | [const char\* OH_UdsPixelMap_GetType(OH_UdsPixelMap\* pThis)](#oh_udspixelmap_gettype) | - | 从像素图片类型[OH_UdsPixelMap](capi-udmf-oh-udspixelmap.md)实例中获取类型ID。 |
 | [void OH_UdsPixelMap_GetPixelMap(OH_UdsPixelMap\* pThis, OH_PixelmapNative\* pixelmapNative)](#oh_udspixelmap_getpixelmap) | - | 从像素图片类型[OH_UdsPixelMap](capi-udmf-oh-udspixelmap.md)实例中获取像素图片[OH_PixelmapNative](../../apis-image-kit/c-apis/capi-image-nativemodule-oh-pixelmapnative.md)实例的指针。 |
 | [int OH_UdsPixelMap_GetDetails(OH_UdsPixelMap\* pThis, OH_UdsDetails\* details)](#oh_udspixelmap_getdetails) | - | 从像素图片类型[OH_UdsPixelMap](capi-udmf-oh-udspixelmap.md)实例中获取字典类型[OH_UdsDetails](capi-udmf-oh-udsdetails.md)实例的指针。 |
 | [int OH_UdsPixelMap_SetPixelMap(OH_UdsPixelMap\* pThis, OH_PixelmapNative\* pixelmapNative)](#oh_udspixelmap_setpixelmap) | - | 设置像素图片类型[OH_UdsPixelMap](capi-udmf-oh-udspixelmap.md)对象的像素图片内容。 |
 | [int OH_UdsPixelMap_SetDetails(OH_UdsPixelMap\* pThis, const OH_UdsDetails\* details)](#oh_udspixelmap_setdetails) | - | 设置像素图片类型[OH_UdsPixelMap](capi-udmf-oh-udspixelmap.md)对象的字典类型[OH_UdsDetails](capi-udmf-oh-udsdetails.md)参数。 |
-| [OH_UdsArrayBuffer\* OH_UdsArrayBuffer_Create()](#oh_udsarraybuffer_create) | - | 创建ArrayBuffer类型[OH_UdsArrayBuffer](capi-udmf-oh-udsarraybuffer.md)的实例对象以及指向它的指针。当不再需要使用指针时，请使用[OH_UdsArrayBuffer_Destroy](capi-uds-h.md#oh_udsarraybuffer_destroy)销毁实例对象， 否则会导致内存泄漏。 |
+| [OH_UdsArrayBuffer\* OH_UdsArrayBuffer_Create()](#oh_udsarraybuffer_create) | - | 创建ArrayBuffer类型[OH_UdsArrayBuffer](capi-udmf-oh-udsarraybuffer.md)的实例对象以及指向它的指针。当不再需要使用指针时，请使用[OH_UdsArrayBuffer_Destroy()](capi-uds-h.md#oh_udsarraybuffer_destroy)销毁实例对象， 否则会导致内存泄漏。 |
 | [int OH_UdsArrayBuffer_Destroy(OH_UdsArrayBuffer\* buffer)](#oh_udsarraybuffer_destroy) | - | 销毁ArrayBuffer类型[OH_UdsArrayBuffer](capi-udmf-oh-udsarraybuffer.md)的实例对象。 |
 | [int OH_UdsArrayBuffer_SetData(OH_UdsArrayBuffer\* buffer, unsigned char\* data, unsigned int len)](#oh_udsarraybuffer_setdata) | - | 设置ArrayBuffer类型[OH_UdsArrayBuffer](capi-udmf-oh-udsarraybuffer.md)对象的数据内容。 |
 | [int OH_UdsArrayBuffer_GetData(OH_UdsArrayBuffer\* buffer, unsigned char\*\* data, unsigned int\* len)](#oh_udsarraybuffer_getdata) | - | 从ArrayBuffer类型[OH_UdsArrayBuffer](capi-udmf-oh-udsarraybuffer.md)实例中获取用户自定义的ArrayBuffer数据内容。 |
-| [OH_UdsContentForm\* OH_UdsContentForm_Create()](#oh_udscontentform_create) | - | 创建内容卡片类型[OH_UdsContentForm](capi-udmf-oh-udscontentform.md)指针及实例对象。当不再需要使用指针时，请使用[OH_UdsContentForm_Destroy](capi-uds-h.md#oh_udscontentform_destroy)销毁实例对象，否则会导致内存泄漏。 |
+| [OH_UdsContentForm\* OH_UdsContentForm_Create()](#oh_udscontentform_create) | - | 创建内容卡片类型[OH_UdsContentForm](capi-udmf-oh-udscontentform.md)指针及实例对象。当不再需要使用指针时，请使用[OH_UdsContentForm_Destroy()](capi-uds-h.md#oh_udscontentform_destroy)销毁实例对象，否则会导致内存泄漏。 |
 | [void OH_UdsContentForm_Destroy(OH_UdsContentForm\* pThis)](#oh_udscontentform_destroy) | - | 销毁内容卡片类型数据[OH_UdsContentForm](capi-udmf-oh-udscontentform.md)指针指向的实例对象。 |
 | [const char\* OH_UdsContentForm_GetType(OH_UdsContentForm\* pThis)](#oh_udscontentform_gettype) | - | 从内容卡片类型[OH_UdsContentForm](capi-udmf-oh-udscontentform.md)中获取类型ID。 |
 | [int OH_UdsContentForm_GetThumbData(OH_UdsContentForm\* pThis, unsigned char\*\* thumbData, unsigned int\* len)](#oh_udscontentform_getthumbdata) | - | 从内容卡片类型[OH_UdsContentForm](capi-udmf-oh-udscontentform.md)中获取图片数据。 |
@@ -135,7 +135,7 @@
 | [int OH_UdsContentForm_SetAppIcon(OH_UdsContentForm\* pThis, const unsigned char\* appIcon, unsigned int len)](#oh_udscontentform_setappicon) | - | 设置内容卡片类型[OH_UdsContentForm](capi-udmf-oh-udscontentform.md)中的应用图标数据。 |
 | [int OH_UdsContentForm_SetAppName(OH_UdsContentForm\* pThis, const char\* appName)](#oh_udscontentform_setappname) | - | 设置内容卡片类型[OH_UdsContentForm](capi-udmf-oh-udscontentform.md)中的应用名称数据。 |
 | [int OH_UdsContentForm_SetLinkUri(OH_UdsContentForm\* pThis, const char\* linkUri)](#oh_udscontentform_setlinkuri) | - | 设置内容卡片类型[OH_UdsContentForm](capi-udmf-oh-udscontentform.md)中的超链接数据。 |
-| [OH_UdsDetails\* OH_UdsDetails_Create()](#oh_udsdetails_create) | - | 创建字典类型[OH_UdsDetails](capi-udmf-oh-udsdetails.md)指针及实例对象。 <br>当不再需要使用指针时，请使用[OH_UdsDetails_Destroy](capi-uds-h.md#oh_udsdetails_destroy)销毁实例对象，否则会导致内存泄漏。 |
+| [OH_UdsDetails\* OH_UdsDetails_Create()](#oh_udsdetails_create) | - | 创建字典类型[OH_UdsDetails](capi-udmf-oh-udsdetails.md)指针及实例对象。 <br>当不再需要使用指针时，请使用[OH_UdsDetails_Destroy()](capi-uds-h.md#oh_udsdetails_destroy)销毁实例对象，否则会导致内存泄漏。 |
 | [void OH_UdsDetails_Destroy(OH_UdsDetails\* pThis)](#oh_udsdetails_destroy) | - | 销毁字典类型[OH_UdsDetails](capi-udmf-oh-udsdetails.md)指针指向的实例对象。 |
 | [bool OH_UdsDetails_HasKey(const OH_UdsDetails\* pThis, const char\* key)](#oh_udsdetails_haskey) | - | 检查字典类型[OH_UdsDetails](capi-udmf-oh-udsdetails.md)中是否存在指定键。 |
 | [int OH_UdsDetails_Remove(OH_UdsDetails\* pThis, const char\* key)](#oh_udsdetails_remove) | - | 删除字典类型[OH_UdsDetails](capi-udmf-oh-udsdetails.md)中指定键值对。 |
@@ -196,7 +196,7 @@ typedef OH_UDMF_VirtualItem* (*OH_UDMF_VirtualFileOnStat)(void* context, const c
 
 **描述：**
 
-需要获取虚拟文件元数据时调用。<br> 返回的节点必须由[OH_UDMF_CreateVirtualFileItem](capi-uds-h.md#oh_udmf_createvirtualfileitem)创建，其所有权将转移给UDMF，回调返回后不得销毁该节点。
+需要获取虚拟文件元数据时调用。<br> 返回的节点必须由[OH_UDMF_CreateVirtualFileItem()](capi-uds-h.md#oh_udmf_createvirtualfileitem)创建，其所有权将转移给UDMF，回调返回后不得销毁该节点。
 
 <!--Device-typedef OH_UDMF_VirtualItem* (*OH_UDMF_VirtualFileOnStat)(void* context, const char* id)--><!--Device-typedef OH_UDMF_VirtualItem* (*OH_UDMF_VirtualFileOnStat)(void* context, const char* id)-End-->
 
@@ -208,7 +208,7 @@ typedef OH_UDMF_VirtualItem* (*OH_UDMF_VirtualFileOnStat)(void* context, const c
 
 | 参数项 | 描述 |
 | -- | -- |
-| void\* context | [in] 通过[OH_UDMF_CreateVirtualFileInfo](capi-uds-h.md#oh_udmf_createvirtualfileinfo)传入的用户上下文。 |
+| void\* context | [in] 通过[OH_UDMF_CreateVirtualFileInfo()](capi-uds-h.md#oh_udmf_createvirtualfileinfo)传入的用户上下文。 |
 | const char\* id | [in] 请求的虚拟文件标识。 |
 
 **返回值：**
@@ -237,7 +237,7 @@ typedef int (*OH_UDMF_VirtualFileOnRead)(void* context, const char* id, int64_t 
 
 | 参数项 | 描述 |
 | -- | -- |
-| void\* context | [in] 通过[OH_UDMF_CreateVirtualFileInfo](capi-uds-h.md#oh_udmf_createvirtualfileinfo)传入的用户上下文。 |
+| void\* context | [in] 通过[OH_UDMF_CreateVirtualFileInfo()](capi-uds-h.md#oh_udmf_createvirtualfileinfo)传入的用户上下文。 |
 | const char\* id | [in] 请求的虚拟文件标识。 |
 | int64_t offset | [in] 读取偏移量，单位为字节。 |
 | uint32_t length | [in] 最大读取长度。 |
@@ -275,7 +275,7 @@ typedef int (*OH_UDMF_VirtualFileOnCancel)(void* context, const char* const *idL
 
 | 参数项 | 描述 |
 | -- | -- |
-| void\* context | [in] 通过[OH_UDMF_CreateVirtualFileInfo](capi-uds-h.md#oh_udmf_createvirtualfileinfo)传入的用户上下文。 |
+| void\* context | [in] 通过[OH_UDMF_CreateVirtualFileInfo()](capi-uds-h.md#oh_udmf_createvirtualfileinfo)传入的用户上下文。 |
 | const char\* const \*idList | [in] 被取消的虚拟文件标识列表。 该数组及其中的字符串仅在回调执行期间有效。 |
 | uint32_t count | [in] <code>idList</code>中的标识数量。 |
 
@@ -320,7 +320,7 @@ OH_UdsPlainText* OH_UdsPlainText_Create()
 
 **描述：**
 
-创建纯文本类型[OH_UdsPlainText](capi-udmf-oh-udsplaintext.md)指针及实例对象。当不再需要使用指针时，请使用[OH_UdsPlainText_Destroy](capi-uds-h.md#oh_udsplaintext_destroy)销毁实例对象，否则会导致内存泄漏。
+创建纯文本类型[OH_UdsPlainText](capi-udmf-oh-udsplaintext.md)指针及实例对象。当不再需要使用指针时，请使用[OH_UdsPlainText_Destroy()](capi-uds-h.md#oh_udsplaintext_destroy)销毁实例对象，否则会导致内存泄漏。
 
 <!--Device-OH_UdsPlainText* OH_UdsPlainText_Create()--><!--Device-OH_UdsPlainText* OH_UdsPlainText_Create()-End-->
 
@@ -609,7 +609,7 @@ OH_UdsHyperlink* OH_UdsHyperlink_Create()
 
 **描述：**
 
-创建超链接类型[OH_UdsHyperlink](capi-udmf-oh-udshyperlink.md)指针及实例对象。当不再需要使用指针时，请使用[OH_UdsHyperlink_Destroy](capi-uds-h.md#oh_udshyperlink_destroy)销毁实例对象，否则会导致内存泄漏。
+创建超链接类型[OH_UdsHyperlink](capi-udmf-oh-udshyperlink.md)指针及实例对象。当不再需要使用指针时，请使用[OH_UdsHyperlink_Destroy()](capi-uds-h.md#oh_udshyperlink_destroy)销毁实例对象，否则会导致内存泄漏。
 
 <!--Device-OH_UdsHyperlink* OH_UdsHyperlink_Create()--><!--Device-OH_UdsHyperlink* OH_UdsHyperlink_Create()-End-->
 
@@ -898,7 +898,7 @@ OH_UdsHtml* OH_UdsHtml_Create()
 
 **描述：**
 
-创建超文本标记语言类型[OH_UdsHtml](capi-udmf-oh-udshtml.md)指针及实例对象。当不再需要使用指针时，请使用[OH_UdsHtml_Destroy](capi-uds-h.md#oh_udshtml_destroy)销毁实例对象，否则会导致内存泄漏。
+创建超文本标记语言类型[OH_UdsHtml](capi-udmf-oh-udshtml.md)指针及实例对象。当不再需要使用指针时，请使用[OH_UdsHtml_Destroy()](capi-uds-h.md#oh_udshtml_destroy)销毁实例对象，否则会导致内存泄漏。
 
 <!--Device-OH_UdsHtml* OH_UdsHtml_Create()--><!--Device-OH_UdsHtml* OH_UdsHtml_Create()-End-->
 
@@ -1224,7 +1224,7 @@ OH_UdsAppItem* OH_UdsAppItem_Create()
 
 **描述：**
 
-创建桌面图标类型[OH_UdsAppItem](capi-udmf-oh-udsappitem.md)指针及实例对象。当不再需要使用指针时，请使用[OH_UdsAppItem_Destroy](capi-uds-h.md#oh_udsappitem_destroy)销毁实例对象，否则会导致内存泄漏。
+创建桌面图标类型[OH_UdsAppItem](capi-udmf-oh-udsappitem.md)指针及实例对象。当不再需要使用指针时，请使用[OH_UdsAppItem_Destroy()](capi-uds-h.md#oh_udsappitem_destroy)销毁实例对象，否则会导致内存泄漏。
 
 <!--Device-OH_UdsAppItem* OH_UdsAppItem_Create()--><!--Device-OH_UdsAppItem* OH_UdsAppItem_Create()-End-->
 
@@ -1781,7 +1781,7 @@ OH_UdsFileUri* OH_UdsFileUri_Create()
 
 **描述：**
 
-创建文件Uri类型[OH_UdsFileUri](capi-udmf-oh-udsfileuri.md)的实例对象以及指向它的指针。当不再需要使用指针时，请使用[OH_UdsFileUri_Destroy](capi-uds-h.md#oh_udsfileuri_destroy)销毁实例对象，否则会导致内存泄漏。
+创建文件Uri类型[OH_UdsFileUri](capi-udmf-oh-udsfileuri.md)的实例对象以及指向它的指针。当不再需要使用指针时，请使用[OH_UdsFileUri_Destroy()](capi-uds-h.md#oh_udsfileuri_destroy)销毁实例对象，否则会导致内存泄漏。
 
 <!--Device-OH_UdsFileUri* OH_UdsFileUri_Create()--><!--Device-OH_UdsFileUri* OH_UdsFileUri_Create()-End-->
 
@@ -2107,7 +2107,7 @@ OH_UDMF_VirtualItem* OH_UDMF_CreateVirtualFileItem(const char* name, const char*
 
 **描述：**
 
-创建必须显式设置文件大小的虚拟文件节点。<br> 将节点添加到目录或创建虚拟文件信息前，必须调用[OH_UDMF_SetVirtualFileSize](capi-uds-h.md#oh_udmf_setvirtualfilesize)设置文件大小。 大小为零表示空文件，未设置大小时不会通过其他方式推断文件大小。
+创建必须显式设置文件大小的虚拟文件节点。<br> 将节点添加到目录或创建虚拟文件信息前，必须调用[OH_UDMF_SetVirtualFileSize()](capi-uds-h.md#oh_udmf_setvirtualfilesize)设置文件大小。 大小为零表示空文件，未设置大小时不会通过其他方式推断文件大小。
 
 <!--Device-OH_UDMF_VirtualItem* OH_UDMF_CreateVirtualFileItem(const char* name, const char* id, int64_t modifyTime)--><!--Device-OH_UDMF_VirtualItem* OH_UDMF_CreateVirtualFileItem(const char* name, const char* id, int64_t modifyTime)-End-->
 
@@ -2115,7 +2115,7 @@ OH_UDMF_VirtualItem* OH_UDMF_CreateVirtualFileItem(const char* name, const char*
 
 **起始版本：** 26.1.0
 
-**资源释放：** [OH_UDMF_DestroyVirtualItem](#oh_udmf_destroyvirtualitem)
+**资源释放：** [OH_UDMF_DestroyVirtualItem()](#oh_udmf_destroyvirtualitem)
 
 **参数：**
 
@@ -2147,7 +2147,7 @@ OH_UDMF_VirtualItem* OH_UDMF_CreateVirtualDirectoryItem(const char* name, int64_
 
 **起始版本：** 26.1.0
 
-**资源释放：** [OH_UDMF_DestroyVirtualItem](#oh_udmf_destroyvirtualitem)
+**资源释放：** [OH_UDMF_DestroyVirtualItem()](#oh_udmf_destroyvirtualitem)
 
 **参数：**
 
@@ -2268,7 +2268,7 @@ OH_UDMF_VirtualFileInfo* OH_UDMF_CreateVirtualFileInfo(const OH_UDMF_VirtualItem
 
 **起始版本：** 26.1.0
 
-**资源释放：** [OH_UDMF_DestroyVirtualFileInfo](#oh_udmf_destroyvirtualfileinfo)
+**资源释放：** [OH_UDMF_DestroyVirtualFileInfo()](#oh_udmf_destroyvirtualfileinfo)
 
 **参数：**
 
@@ -2382,7 +2382,7 @@ OH_UdsPixelMap* OH_UdsPixelMap_Create()
 
 **描述：**
 
-创建像素图片类型[OH_UdsPixelMap](capi-udmf-oh-udspixelmap.md)的实例对象以及指向它的指针。当不再需要使用指针时，请使用[OH_UdsPixelMap_Destroy](capi-uds-h.md#oh_udspixelmap_destroy)销毁实例对象，否则会导致内存泄漏。
+创建像素图片类型[OH_UdsPixelMap](capi-udmf-oh-udspixelmap.md)的实例对象以及指向它的指针。当不再需要使用指针时，请使用[OH_UdsPixelMap_Destroy()](capi-uds-h.md#oh_udspixelmap_destroy)销毁实例对象，否则会导致内存泄漏。
 
 <!--Device-OH_UdsPixelMap* OH_UdsPixelMap_Create()--><!--Device-OH_UdsPixelMap* OH_UdsPixelMap_Create()-End-->
 
@@ -2599,7 +2599,7 @@ OH_UdsArrayBuffer* OH_UdsArrayBuffer_Create()
 
 **描述：**
 
-创建ArrayBuffer类型[OH_UdsArrayBuffer](capi-udmf-oh-udsarraybuffer.md)的实例对象以及指向它的指针。当不再需要使用指针时，请使用[OH_UdsArrayBuffer_Destroy](capi-uds-h.md#oh_udsarraybuffer_destroy)销毁实例对象， 否则会导致内存泄漏。
+创建ArrayBuffer类型[OH_UdsArrayBuffer](capi-udmf-oh-udsarraybuffer.md)的实例对象以及指向它的指针。当不再需要使用指针时，请使用[OH_UdsArrayBuffer_Destroy()](capi-uds-h.md#oh_udsarraybuffer_destroy)销毁实例对象， 否则会导致内存泄漏。
 
 <!--Device-OH_UdsArrayBuffer* OH_UdsArrayBuffer_Create()--><!--Device-OH_UdsArrayBuffer* OH_UdsArrayBuffer_Create()-End-->
 
@@ -2729,7 +2729,7 @@ OH_UdsContentForm* OH_UdsContentForm_Create()
 
 **描述：**
 
-创建内容卡片类型[OH_UdsContentForm](capi-udmf-oh-udscontentform.md)指针及实例对象。当不再需要使用指针时，请使用[OH_UdsContentForm_Destroy](capi-uds-h.md#oh_udscontentform_destroy)销毁实例对象，否则会导致内存泄漏。
+创建内容卡片类型[OH_UdsContentForm](capi-udmf-oh-udscontentform.md)指针及实例对象。当不再需要使用指针时，请使用[OH_UdsContentForm_Destroy()](capi-uds-h.md#oh_udscontentform_destroy)销毁实例对象，否则会导致内存泄漏。
 
 <!--Device-OH_UdsContentForm* OH_UdsContentForm_Create()--><!--Device-OH_UdsContentForm* OH_UdsContentForm_Create()-End-->
 
@@ -3224,7 +3224,7 @@ OH_UdsDetails* OH_UdsDetails_Create()
 
 **描述：**
 
-创建字典类型[OH_UdsDetails](capi-udmf-oh-udsdetails.md)指针及实例对象。 <br>当不再需要使用指针时，请使用[OH_UdsDetails_Destroy](capi-uds-h.md#oh_udsdetails_destroy)销毁实例对象，否则会导致内存泄漏。
+创建字典类型[OH_UdsDetails](capi-udmf-oh-udsdetails.md)指针及实例对象。 <br>当不再需要使用指针时，请使用[OH_UdsDetails_Destroy()](capi-uds-h.md#oh_udsdetails_destroy)销毁实例对象，否则会导致内存泄漏。
 
 <!--Device-OH_UdsDetails* OH_UdsDetails_Create()--><!--Device-OH_UdsDetails* OH_UdsDetails_Create()-End-->
 
@@ -3467,7 +3467,7 @@ char** OH_UdsDetails_GetAllKeys(OH_UdsDetails* pThis, unsigned int* count)
 
 | 类型 | 说明 |
 | -- | -- |
-| char\*\* | 执行成功时返回字典类型中键的结果集，否则返回nullptr。<br>当使用[OH_UdsDetails_Destroy](capi-uds-h.md#oh_udsdetails_destroy)销毁字典类型[OH_UdsDetails](capi-udmf-oh-udsdetails.md)指针指向的实例对象，该返回值也会被释放。 |
+| char\*\* | 执行成功时返回字典类型中键的结果集，否则返回nullptr。<br>当使用[OH_UdsDetails_Destroy()](capi-uds-h.md#oh_udsdetails_destroy)销毁字典类型[OH_UdsDetails](capi-udmf-oh-udsdetails.md)指针指向的实例对象，该返回值也会被释放。 |
 
 **参考：**
 

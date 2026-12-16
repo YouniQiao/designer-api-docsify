@@ -37,14 +37,14 @@ Declares the C APIs for USB device management.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [OH_UsbManager_ErrorCode OH_UsbManager_GetUsbDeviceList(OH_UsbManager_UsbDevice \*\*devices, uint32_t \*deviceCount)](#oh_usbmanager_getusbdevicelist) | - | Obtains the list of all connected USB devices. The caller must release the <br>returned array by calling [OH_UsbManager_FreeUsbDeviceList](capi-ohusb-manager-h.md#oh_usbmanager_freeusbdevicelist). |
-| [void OH_UsbManager_FreeUsbDeviceList(OH_UsbManager_UsbDevice \*devices, uint32_t deviceCount)](#oh_usbmanager_freeusbdevicelist) | - | Frees a device array previously returned by [OH_UsbManager_GetUsbDeviceList](capi-ohusb-manager-h.md#oh_usbmanager_getusbdevicelist).<br> <br>After this call, the pointer is invalid and must not be used. Passing null or a <br>count of 0 is a safe no-op. |
-| [OH_UsbManager_ErrorCode OH_UsbManager_ConnectDevice(const OH_UsbManager_UsbDevice \*device, OH_UsbManager_UsbPipe \*pipe)](#oh_usbmanager_connectdevice) | - | Connects to a USB device and opens a pipe for communication. The returned pipe must be closed by calling <br>[OH_UsbManager_ClosePipe](capi-ohusb-manager-h.md#oh_usbmanager_closepipe) to avoid resource leaks.<br> <br>Only the **busNum** and **devAddress** fields in the device structure are required. Other fields are ignored. |
+| [OH_UsbManager_ErrorCode OH_UsbManager_GetUsbDeviceList(OH_UsbManager_UsbDevice \*\*devices, uint32_t \*deviceCount)](#oh_usbmanager_getusbdevicelist) | - | Obtains the list of all connected USB devices. The caller must release the <br>returned array by calling [OH_UsbManager_FreeUsbDeviceList()](capi-ohusb-manager-h.md#oh_usbmanager_freeusbdevicelist). |
+| [void OH_UsbManager_FreeUsbDeviceList(OH_UsbManager_UsbDevice \*devices, uint32_t deviceCount)](#oh_usbmanager_freeusbdevicelist) | - | Frees a device array previously returned by [OH_UsbManager_GetUsbDeviceList()](capi-ohusb-manager-h.md#oh_usbmanager_getusbdevicelist).<br> <br>After this call, the pointer is invalid and must not be used. Passing null or a <br>count of 0 is a safe no-op. |
+| [OH_UsbManager_ErrorCode OH_UsbManager_ConnectDevice(const OH_UsbManager_UsbDevice \*device, OH_UsbManager_UsbPipe \*pipe)](#oh_usbmanager_connectdevice) | - | Connects to a USB device and opens a pipe for communication. The returned pipe must be closed by calling <br>[OH_UsbManager_ClosePipe()](capi-ohusb-manager-h.md#oh_usbmanager_closepipe) to avoid resource leaks.<br> <br>Only the **busNum** and **devAddress** fields in the device structure are required. Other fields are ignored. |
 | [OH_UsbManager_ErrorCode OH_UsbManager_HasPermission(const char \*deviceName, bool \*result)](#oh_usbmanager_haspermission) | - | Checks whether the application has permission to access the specified device. |
-| [typedef void (\*OH_UsbManager_PermissionCallback)(OH_UsbManager_ErrorCode errorCode, bool result, void \*userContext)](#oh_usbmanager_permissioncallback) | OH_UsbManager_PermissionCallback | Defines the callback type used to return the result of <br>[OH_UsbManager_RequestPermission](capi-ohusb-manager-h.md#oh_usbmanager_requestpermission). |
+| [typedef void (\*OH_UsbManager_PermissionCallback)(OH_UsbManager_ErrorCode errorCode, bool result, void \*userContext)](#oh_usbmanager_permissioncallback) | OH_UsbManager_PermissionCallback | Defines the callback type used to return the result of <br>[OH_UsbManager_RequestPermission()](capi-ohusb-manager-h.md#oh_usbmanager_requestpermission). |
 | [OH_UsbManager_ErrorCode OH_UsbManager_RequestPermission(const char \*deviceName, OH_UsbManager_PermissionCallback callback, void \*userContext)](#oh_usbmanager_requestpermission) | - | Requests permission to access the specified USB device asynchronously. <br>This may trigger a system dialog asking the user for permission. The function <br>returns immediately and the result is delivered via the callback. |
 | [OH_UsbManager_ErrorCode OH_UsbManager_GetFileDescriptor(const OH_UsbManager_UsbPipe \*pipe, int32_t \*fd)](#oh_usbmanager_getfiledescriptor) | - | Obtains the file descriptor for the opened USB device pipe. The fd can be <br>used for low-level ioctl-based USB transfers. |
-| [OH_UsbManager_ErrorCode OH_UsbManager_ClosePipe(const OH_UsbManager_UsbPipe \*pipe)](#oh_usbmanager_closepipe) | - | Closes the USB device pipe and releases the underlying resources. <br>The pipe must be obtained from [OH_UsbManager_ConnectDevice](capi-ohusb-manager-h.md#oh_usbmanager_connectdevice). |
+| [OH_UsbManager_ErrorCode OH_UsbManager_ClosePipe(const OH_UsbManager_UsbPipe \*pipe)](#oh_usbmanager_closepipe) | - | Closes the USB device pipe and releases the underlying resources. <br>The pipe must be obtained from [OH_UsbManager_ConnectDevice()](capi-ohusb-manager-h.md#oh_usbmanager_connectdevice). |
 
 ## Enum type description
 
@@ -106,7 +106,7 @@ OH_UsbManager_ErrorCode OH_UsbManager_GetUsbDeviceList(OH_UsbManager_UsbDevice *
 
 **Description**
 
-Obtains the list of all connected USB devices. The caller must release the <br>returned array by calling [OH_UsbManager_FreeUsbDeviceList](capi-ohusb-manager-h.md#oh_usbmanager_freeusbdevicelist).
+Obtains the list of all connected USB devices. The caller must release the <br>returned array by calling [OH_UsbManager_FreeUsbDeviceList()](capi-ohusb-manager-h.md#oh_usbmanager_freeusbdevicelist).
 
 <!--Device-OH_UsbManager_ErrorCode OH_UsbManager_GetUsbDeviceList(OH_UsbManager_UsbDevice **devices, uint32_t *deviceCount)--><!--Device-OH_UsbManager_ErrorCode OH_UsbManager_GetUsbDeviceList(OH_UsbManager_UsbDevice **devices, uint32_t *deviceCount)-End-->
 
@@ -114,13 +114,13 @@ Obtains the list of all connected USB devices. The caller must release the <br>r
 
 **Since**: 26.0.1
 
-**Resource release**: [OH_UsbManager_FreeUsbDeviceList](#oh_usbmanager_freeusbdevicelist)
+**Resource release**: [OH_UsbManager_FreeUsbDeviceList()](#oh_usbmanager_freeusbdevicelist)
 
 **Parameters**:
 
 | Parameter | Description |
 | -- | -- |
-| [OH_UsbManager_UsbDevice](capi-usbmanager-oh-usbmanager-usbdevice.md) \*\*devices | [out] Double pointer to the array of [OH_UsbManager_UsbDevice](capi-usbmanager-oh-usbmanager-usbdevice.md). On success, <br>the function allocates the array and all internal string buffers. The caller <br>must NOT free individual fields; use [OH_UsbManager_FreeUsbDeviceList](capi-ohusb-manager-h.md#oh_usbmanager_freeusbdevicelist) instead. <br>Must not be null. |
+| [OH_UsbManager_UsbDevice](capi-usbmanager-oh-usbmanager-usbdevice.md) \*\*devices | [out] Double pointer to the array of [OH_UsbManager_UsbDevice](capi-usbmanager-oh-usbmanager-usbdevice.md). On success, <br>the function allocates the array and all internal string buffers. The caller <br>must NOT free individual fields; use [OH_UsbManager_FreeUsbDeviceList()](capi-ohusb-manager-h.md#oh_usbmanager_freeusbdevicelist) instead. <br>Must not be null. |
 | uint32_t \*deviceCount | [out] Pointer to the number of devices returned. On success, this is <br>set to the number of elements in the array. Zero indicates no devices present. <br>Must not be null. |
 
 **Returns**:
@@ -137,7 +137,7 @@ void OH_UsbManager_FreeUsbDeviceList(OH_UsbManager_UsbDevice *devices, uint32_t 
 
 **Description**
 
-Frees a device array previously returned by [OH_UsbManager_GetUsbDeviceList](capi-ohusb-manager-h.md#oh_usbmanager_getusbdevicelist).<br> <br>After this call, the pointer is invalid and must not be used. Passing null or a <br>count of 0 is a safe no-op.
+Frees a device array previously returned by [OH_UsbManager_GetUsbDeviceList()](capi-ohusb-manager-h.md#oh_usbmanager_getusbdevicelist).<br> <br>After this call, the pointer is invalid and must not be used. Passing null or a <br>count of 0 is a safe no-op.
 
 <!--Device-void OH_UsbManager_FreeUsbDeviceList(OH_UsbManager_UsbDevice *devices, uint32_t deviceCount)--><!--Device-void OH_UsbManager_FreeUsbDeviceList(OH_UsbManager_UsbDevice *devices, uint32_t deviceCount)-End-->
 
@@ -149,8 +149,8 @@ Frees a device array previously returned by [OH_UsbManager_GetUsbDeviceList](cap
 
 | Parameter | Description |
 | -- | -- |
-| [OH_UsbManager_UsbDevice](capi-usbmanager-oh-usbmanager-usbdevice.md) \*devices | [in] Pointer to the array returned by [OH_UsbManager_GetUsbDeviceList](capi-ohusb-manager-h.md#oh_usbmanager_getusbdevicelist). |
-| uint32_t deviceCount | [in] Number of elements in the array, as returned by <br>[OH_UsbManager_GetUsbDeviceList](capi-ohusb-manager-h.md#oh_usbmanager_getusbdevicelist). |
+| [OH_UsbManager_UsbDevice](capi-usbmanager-oh-usbmanager-usbdevice.md) \*devices | [in] Pointer to the array returned by [OH_UsbManager_GetUsbDeviceList()](capi-ohusb-manager-h.md#oh_usbmanager_getusbdevicelist). |
+| uint32_t deviceCount | [in] Number of elements in the array, as returned by <br>[OH_UsbManager_GetUsbDeviceList()](capi-ohusb-manager-h.md#oh_usbmanager_getusbdevicelist). |
 
 ### OH_UsbManager_ConnectDevice()
 
@@ -160,7 +160,7 @@ OH_UsbManager_ErrorCode OH_UsbManager_ConnectDevice(const OH_UsbManager_UsbDevic
 
 **Description**
 
-Connects to a USB device and opens a pipe for communication. The returned pipe must be closed by calling <br>[OH_UsbManager_ClosePipe](capi-ohusb-manager-h.md#oh_usbmanager_closepipe) to avoid resource leaks.<br> <br>Only the **busNum** and **devAddress** fields in the device structure are required. Other fields are ignored.
+Connects to a USB device and opens a pipe for communication. The returned pipe must be closed by calling <br>[OH_UsbManager_ClosePipe()](capi-ohusb-manager-h.md#oh_usbmanager_closepipe) to avoid resource leaks.<br> <br>Only the **busNum** and **devAddress** fields in the device structure are required. Other fields are ignored.
 
 <!--Device-OH_UsbManager_ErrorCode OH_UsbManager_ConnectDevice(const OH_UsbManager_UsbDevice *device, OH_UsbManager_UsbPipe *pipe)--><!--Device-OH_UsbManager_ErrorCode OH_UsbManager_ConnectDevice(const OH_UsbManager_UsbDevice *device, OH_UsbManager_UsbPipe *pipe)-End-->
 
@@ -179,7 +179,7 @@ Connects to a USB device and opens a pipe for communication. The returned pipe m
 
 | Type | Description |
 | -- | -- |
-| [OH_UsbManager_ErrorCode](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) | [OH_USBMANAGER_SUCCESS](capi-ohusb-manager-h.md#oh_usbmanager_errorcode): The connection is successful. <br>[OH_USBMANAGER_ERROR_PERMISSION_DENIED](capi-ohusb-manager-h.md#oh_usbmanager_errorcode): The app does not have the permission to access the device. <br>Possible causes: The access permission has not been requested, the permission has been revoked, or the user <br>has rejected the request. Suggestion: Call [OH_UsbManager_RequestPermission](capi-ohusb-manager-h.md#oh_usbmanager_requestpermission) to request the access <br>permission. <br>[OH_USBMANAGER_ERROR_SERVICE_EXCEPTION](capi-ohusb-manager-h.md#oh_usbmanager_errorcode): The USB service fails to open the device. Possible causes: The <br>USB service is abnormal (for example, the service is not running or has stopped unexpectedly), or the input <br>**device** is invalid. Suggestion: If **device** is invalid, call [OH_UsbManager_GetUsbDeviceList](capi-ohusb-manager-h.md#oh_usbmanager_getusbdevicelist) to <br>obtain valid device data and try again. <br>[OH_USBMANAGER_ERROR_IO_ERROR](capi-ohusb-manager-h.md#oh_usbmanager_errorcode): The device cannot be opened. For example, the device is disconnected <br>or an I/O error occurs. Possible causes: The device is disconnected or an I/O error occurs on the USB bus. <br>Suggestion: Check the physical connection and device status, and try again. <br>[OH_USBMANAGER_ERROR_INVALID_PARAMETER](capi-ohusb-manager-h.md#oh_usbmanager_errorcode): **device** or **pipe** is null. Possible cause: Mandatory <br>parameters are not provided. Suggestion: Pass a valid non-null pointer. |
+| [OH_UsbManager_ErrorCode](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) | [OH_USBMANAGER_SUCCESS](capi-ohusb-manager-h.md#oh_usbmanager_errorcode): The connection is successful. <br>[OH_USBMANAGER_ERROR_PERMISSION_DENIED](capi-ohusb-manager-h.md#oh_usbmanager_errorcode): The app does not have the permission to access the device. <br>Possible causes: The access permission has not been requested, the permission has been revoked, or the user <br>has rejected the request. Suggestion: Call [OH_UsbManager_RequestPermission()](capi-ohusb-manager-h.md#oh_usbmanager_requestpermission) to request the access <br>permission. <br>[OH_USBMANAGER_ERROR_SERVICE_EXCEPTION](capi-ohusb-manager-h.md#oh_usbmanager_errorcode): The USB service fails to open the device. Possible causes: The <br>USB service is abnormal (for example, the service is not running or has stopped unexpectedly), or the input <br>**device** is invalid. Suggestion: If **device** is invalid, call [OH_UsbManager_GetUsbDeviceList()](capi-ohusb-manager-h.md#oh_usbmanager_getusbdevicelist) to <br>obtain valid device data and try again. <br>[OH_USBMANAGER_ERROR_IO_ERROR](capi-ohusb-manager-h.md#oh_usbmanager_errorcode): The device cannot be opened. For example, the device is disconnected <br>or an I/O error occurs. Possible causes: The device is disconnected or an I/O error occurs on the USB bus. <br>Suggestion: Check the physical connection and device status, and try again. <br>[OH_USBMANAGER_ERROR_INVALID_PARAMETER](capi-ohusb-manager-h.md#oh_usbmanager_errorcode): **device** or **pipe** is null. Possible cause: Mandatory <br>parameters are not provided. Suggestion: Pass a valid non-null pointer. |
 
 ### OH_UsbManager_HasPermission()
 
@@ -208,7 +208,7 @@ Checks whether the application has permission to access the specified device.
 
 | Type | Description |
 | -- | -- |
-| [OH_UsbManager_ErrorCode](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) | [OH_USBMANAGER_SUCCESS](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if the operation is successful. <br>[OH_USBMANAGER_ERROR_SERVICE_EXCEPTION](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if the USB service is unavailable. Possible causes: <br>a USB service fault (for example, the service is not running or has stopped unexpectedly), or the <br>passed deviceName is invalid. Suggested action: if deviceName is invalid, call <br>[OH_UsbManager_GetUsbDeviceList](capi-ohusb-manager-h.md#oh_usbmanager_getusbdevicelist) to obtain a valid device name and retry. <br>[OH_USBMANAGER_ERROR_INVALID_PARAMETER](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if deviceName or result is NULL. Possible cause: <br>a required parameter is not provided. Suggested action: pass valid non-null pointers. |
+| [OH_UsbManager_ErrorCode](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) | [OH_USBMANAGER_SUCCESS](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if the operation is successful. <br>[OH_USBMANAGER_ERROR_SERVICE_EXCEPTION](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if the USB service is unavailable. Possible causes: <br>a USB service fault (for example, the service is not running or has stopped unexpectedly), or the <br>passed deviceName is invalid. Suggested action: if deviceName is invalid, call <br>[OH_UsbManager_GetUsbDeviceList()](capi-ohusb-manager-h.md#oh_usbmanager_getusbdevicelist) to obtain a valid device name and retry. <br>[OH_USBMANAGER_ERROR_INVALID_PARAMETER](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if deviceName or result is NULL. Possible cause: <br>a required parameter is not provided. Suggested action: pass valid non-null pointers. |
 
 ### OH_UsbManager_PermissionCallback()
 
@@ -218,7 +218,7 @@ typedef void (*OH_UsbManager_PermissionCallback)(OH_UsbManager_ErrorCode errorCo
 
 **Description**
 
-Defines the callback type used to return the result of <br>[OH_UsbManager_RequestPermission](capi-ohusb-manager-h.md#oh_usbmanager_requestpermission).
+Defines the callback type used to return the result of <br>[OH_UsbManager_RequestPermission()](capi-ohusb-manager-h.md#oh_usbmanager_requestpermission).
 
 <!--Device-typedef void (*OH_UsbManager_PermissionCallback)(OH_UsbManager_ErrorCode errorCode, bool result, void *userContext)--><!--Device-typedef void (*OH_UsbManager_PermissionCallback)(OH_UsbManager_ErrorCode errorCode, bool result, void *userContext)-End-->
 
@@ -232,7 +232,7 @@ Defines the callback type used to return the result of <br>[OH_UsbManager_Reques
 | -- | -- |
 | [OH_UsbManager_ErrorCode](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) errorCode | [out] Error code of the request. [OH_USBMANAGER_SUCCESS](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) means the <br>request completed normally; other values indicate a service exception. |
 | bool result | [out] true if the permission is granted; false if the user denied the request. <br>This parameter is meaningful only when errorCode is [OH_USBMANAGER_SUCCESS](capi-ohusb-manager-h.md#oh_usbmanager_errorcode). |
-| void \*userContext | [out] User context passed through from [OH_UsbManager_RequestPermission](capi-ohusb-manager-h.md#oh_usbmanager_requestpermission). |
+| void \*userContext | [out] User context passed through from [OH_UsbManager_RequestPermission()](capi-ohusb-manager-h.md#oh_usbmanager_requestpermission). |
 
 ### OH_UsbManager_RequestPermission()
 
@@ -262,7 +262,7 @@ Requests permission to access the specified USB device asynchronously. <br>This 
 
 | Type | Description |
 | -- | -- |
-| [OH_UsbManager_ErrorCode](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) | [OH_USBMANAGER_SUCCESS](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if the request is successfully initiated. <br>[OH_USBMANAGER_ERROR_SERVICE_EXCEPTION](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if the service fails to start the request. Possible <br>causes: a USB service fault (for example, the service is not running or has stopped unexpectedly), or <br>the passed deviceName is invalid. Suggested action: if deviceName is invalid, call <br>[OH_UsbManager_GetUsbDeviceList](capi-ohusb-manager-h.md#oh_usbmanager_getusbdevicelist) to obtain a valid device name and retry. <br>[OH_USBMANAGER_ERROR_INVALID_PARAMETER](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if deviceName or callback is NULL. Possible cause: <br>a required parameter is not provided. Suggested action: pass valid non-null pointers. |
+| [OH_UsbManager_ErrorCode](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) | [OH_USBMANAGER_SUCCESS](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if the request is successfully initiated. <br>[OH_USBMANAGER_ERROR_SERVICE_EXCEPTION](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if the service fails to start the request. Possible <br>causes: a USB service fault (for example, the service is not running or has stopped unexpectedly), or <br>the passed deviceName is invalid. Suggested action: if deviceName is invalid, call <br>[OH_UsbManager_GetUsbDeviceList()](capi-ohusb-manager-h.md#oh_usbmanager_getusbdevicelist) to obtain a valid device name and retry. <br>[OH_USBMANAGER_ERROR_INVALID_PARAMETER](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if deviceName or callback is NULL. Possible cause: <br>a required parameter is not provided. Suggested action: pass valid non-null pointers. |
 
 ### OH_UsbManager_GetFileDescriptor()
 
@@ -284,14 +284,14 @@ Obtains the file descriptor for the opened USB device pipe. The fd can be <br>us
 
 | Parameter | Description |
 | -- | -- |
-| [const OH_UsbManager_UsbPipe](capi-usbmanager-oh-usbmanager-usbpipe.md) \*pipe | [in] Pointer to the [OH_UsbManager_UsbPipe](capi-usbmanager-oh-usbmanager-usbpipe.md) obtained from <br>[OH_UsbManager_ConnectDevice](capi-ohusb-manager-h.md#oh_usbmanager_connectdevice). Must not be null. |
+| [const OH_UsbManager_UsbPipe](capi-usbmanager-oh-usbmanager-usbpipe.md) \*pipe | [in] Pointer to the [OH_UsbManager_UsbPipe](capi-usbmanager-oh-usbmanager-usbpipe.md) obtained from <br>[OH_UsbManager_ConnectDevice()](capi-ohusb-manager-h.md#oh_usbmanager_connectdevice). Must not be null. |
 | int32_t \*fd | [out] Pointer to receive the file descriptor on success. Must not be null. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [OH_UsbManager_ErrorCode](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) | [OH_USBMANAGER_SUCCESS](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if the operation is successful. <br>[OH_USBMANAGER_ERROR_PERMISSION_DENIED](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if the app lacks device access permission. Possible causes: <br>the access permission has not been requested, has been revoked, or the user denied the request. Suggested <br>action: call [OH_UsbManager_RequestPermission](capi-ohusb-manager-h.md#oh_usbmanager_requestpermission) to request the access permission. <br>[OH_USBMANAGER_ERROR_SERVICE_EXCEPTION](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if the pipe is invalid or the service fails. Possible <br>causes: a USB service fault, or the pipe was not obtained from [OH_UsbManager_ConnectDevice](capi-ohusb-manager-h.md#oh_usbmanager_connectdevice) or <br>has been closed. Suggested action: if the pipe is invalid or closed, obtain a valid open pipe from <br>[OH_UsbManager_ConnectDevice](capi-ohusb-manager-h.md#oh_usbmanager_connectdevice) and retry. <br>[OH_USBMANAGER_ERROR_NO_DEVICE](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if the device is not present or has been disconnected. Possible <br>cause: the device has been unplugged. Suggested action: enumerate devices again with <br>[OH_UsbManager_GetUsbDeviceList](capi-ohusb-manager-h.md#oh_usbmanager_getusbdevicelist) and reconnect. <br>[OH_USBMANAGER_ERROR_INVALID_PARAMETER](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if pipe or fd is NULL. Possible cause: a required <br>parameter is not provided. Suggested action: pass valid non-null pointers. |
+| [OH_UsbManager_ErrorCode](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) | [OH_USBMANAGER_SUCCESS](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if the operation is successful. <br>[OH_USBMANAGER_ERROR_PERMISSION_DENIED](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if the app lacks device access permission. Possible causes: <br>the access permission has not been requested, has been revoked, or the user denied the request. Suggested <br>action: call [OH_UsbManager_RequestPermission()](capi-ohusb-manager-h.md#oh_usbmanager_requestpermission) to request the access permission. <br>[OH_USBMANAGER_ERROR_SERVICE_EXCEPTION](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if the pipe is invalid or the service fails. Possible <br>causes: a USB service fault, or the pipe was not obtained from [OH_UsbManager_ConnectDevice()](capi-ohusb-manager-h.md#oh_usbmanager_connectdevice) or <br>has been closed. Suggested action: if the pipe is invalid or closed, obtain a valid open pipe from <br>[OH_UsbManager_ConnectDevice()](capi-ohusb-manager-h.md#oh_usbmanager_connectdevice) and retry. <br>[OH_USBMANAGER_ERROR_NO_DEVICE](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if the device is not present or has been disconnected. Possible <br>cause: the device has been unplugged. Suggested action: enumerate devices again with <br>[OH_UsbManager_GetUsbDeviceList()](capi-ohusb-manager-h.md#oh_usbmanager_getusbdevicelist) and reconnect. <br>[OH_USBMANAGER_ERROR_INVALID_PARAMETER](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if pipe or fd is NULL. Possible cause: a required <br>parameter is not provided. Suggested action: pass valid non-null pointers. |
 
 ### OH_UsbManager_ClosePipe()
 
@@ -301,7 +301,7 @@ OH_UsbManager_ErrorCode OH_UsbManager_ClosePipe(const OH_UsbManager_UsbPipe *pip
 
 **Description**
 
-Closes the USB device pipe and releases the underlying resources. <br>The pipe must be obtained from [OH_UsbManager_ConnectDevice](capi-ohusb-manager-h.md#oh_usbmanager_connectdevice).
+Closes the USB device pipe and releases the underlying resources. <br>The pipe must be obtained from [OH_UsbManager_ConnectDevice()](capi-ohusb-manager-h.md#oh_usbmanager_connectdevice).
 
 <!--Device-OH_UsbManager_ErrorCode OH_UsbManager_ClosePipe(const OH_UsbManager_UsbPipe *pipe)--><!--Device-OH_UsbManager_ErrorCode OH_UsbManager_ClosePipe(const OH_UsbManager_UsbPipe *pipe)-End-->
 
@@ -313,12 +313,12 @@ Closes the USB device pipe and releases the underlying resources. <br>The pipe m
 
 | Parameter | Description |
 | -- | -- |
-| [const OH_UsbManager_UsbPipe](capi-usbmanager-oh-usbmanager-usbpipe.md) \*pipe | [in] Pointer to the [OH_UsbManager_UsbPipe](capi-usbmanager-oh-usbmanager-usbpipe.md) obtained from <br>[OH_UsbManager_ConnectDevice](capi-ohusb-manager-h.md#oh_usbmanager_connectdevice) to close. Must not be null. |
+| [const OH_UsbManager_UsbPipe](capi-usbmanager-oh-usbmanager-usbpipe.md) \*pipe | [in] Pointer to the [OH_UsbManager_UsbPipe](capi-usbmanager-oh-usbmanager-usbpipe.md) obtained from <br>[OH_UsbManager_ConnectDevice()](capi-ohusb-manager-h.md#oh_usbmanager_connectdevice) to close. Must not be null. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [OH_UsbManager_ErrorCode](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) | [OH_USBMANAGER_SUCCESS](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if the pipe is closed successfully. <br>[OH_USBMANAGER_ERROR_PERMISSION_DENIED](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if the app lacks device access permission. Possible causes: <br>the access permission has not been requested, has been revoked, or the user denied the request. Suggested <br>action: call [OH_UsbManager_RequestPermission](capi-ohusb-manager-h.md#oh_usbmanager_requestpermission) to request the access permission. <br>[OH_USBMANAGER_ERROR_SERVICE_EXCEPTION](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if the close operation fails. Possible causes: a USB <br>service fault, or the pipe is invalid or has already been closed. Suggested action: if the pipe is <br>invalid or closed, obtain a valid open pipe from [OH_UsbManager_ConnectDevice](capi-ohusb-manager-h.md#oh_usbmanager_connectdevice) and retry. <br>[OH_USBMANAGER_ERROR_INVALID_PARAMETER](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if pipe is NULL. Possible cause: a required parameter <br>is not provided. Suggested action: pass valid non-null pointers. |
+| [OH_UsbManager_ErrorCode](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) | [OH_USBMANAGER_SUCCESS](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if the pipe is closed successfully. <br>[OH_USBMANAGER_ERROR_PERMISSION_DENIED](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if the app lacks device access permission. Possible causes: <br>the access permission has not been requested, has been revoked, or the user denied the request. Suggested <br>action: call [OH_UsbManager_RequestPermission()](capi-ohusb-manager-h.md#oh_usbmanager_requestpermission) to request the access permission. <br>[OH_USBMANAGER_ERROR_SERVICE_EXCEPTION](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if the close operation fails. Possible causes: a USB <br>service fault, or the pipe is invalid or has already been closed. Suggested action: if the pipe is <br>invalid or closed, obtain a valid open pipe from [OH_UsbManager_ConnectDevice()](capi-ohusb-manager-h.md#oh_usbmanager_connectdevice) and retry. <br>[OH_USBMANAGER_ERROR_INVALID_PARAMETER](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) if pipe is NULL. Possible cause: a required parameter <br>is not provided. Suggested action: pass valid non-null pointers. |
 
 

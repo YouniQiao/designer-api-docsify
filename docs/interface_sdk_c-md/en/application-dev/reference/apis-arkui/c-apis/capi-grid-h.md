@@ -18,8 +18,8 @@ Defines enumerations and APIs related to **Grid**.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [ArkUI_GridItemSize](capi-arkui-nativemodule-arkui-griditemsize.md) | ArkUI_GridItemSize | Defines the return value for the [OH_ArkUI_GridLayoutOptions_RegisterGetIrregularSizeByIndexCallback](capi-grid-h.md#oh_arkui_gridlayoutoptions_registergetirregularsizebyindexcallback) callback in **Grid** layout options, which is used to specify the row span and column span for an irregular grid item at the specified index. |
-| [ArkUI_GridItemRect](capi-arkui-nativemodule-arkui-griditemrect.md) | ArkUI_GridItemRect | Defines the return value for the [OH_ArkUI_GridLayoutOptions_RegisterGetRectByIndexCallback](capi-grid-h.md#oh_arkui_gridlayoutoptions_registergetrectbyindexcallback) callback in **Grid** layout options, which is used to specify the start row, start column, row span, and column span for the grid item in **Grid** at the specified index. |
+| [ArkUI_GridItemSize](capi-arkui-nativemodule-arkui-griditemsize.md) | ArkUI_GridItemSize | Defines the return value for the [OH_ArkUI_GridLayoutOptions_RegisterGetIrregularSizeByIndexCallback()](capi-grid-h.md#oh_arkui_gridlayoutoptions_registergetirregularsizebyindexcallback) callback in **Grid** layout options, which is used to specify the row span and column span for an irregular grid item at the specified index. |
+| [ArkUI_GridItemRect](capi-arkui-nativemodule-arkui-griditemrect.md) | ArkUI_GridItemRect | Defines the return value for the [OH_ArkUI_GridLayoutOptions_RegisterGetRectByIndexCallback()](capi-grid-h.md#oh_arkui_gridlayoutoptions_registergetrectbyindexcallback) callback in **Grid** layout options, which is used to specify the start row, start column, row span, and column span for the grid item in **Grid** at the specified index. |
 | [ArkUI_GridLayoutOptions](capi-arkui-nativemodule-arkui-gridlayoutoptions.md) | ArkUI_GridLayoutOptions | Defines grid layout options, which are used to set layout parameters for irregular grid items in a **Grid**<br>component, including the irregular item index and layout callback. An irregular grid item refers to a grid item that spans rows and columns or has a different size in the grid layout. |
 
 ### Enums
@@ -213,7 +213,7 @@ Registers a callback to obtain the row and column span for the grid item at the 
 | -- | -- |
 | [ArkUI_GridLayoutOptions](capi-arkui-nativemodule-arkui-gridlayoutoptions.md)\* option | Pointer to the **Grid** layout option array. |
 | void\* userData | Pointer to the user-defined data. |
-| ArkUI_GridItemSize (\*callback)(int32_t itemIndex, void\* userData) | Callback that returns the row and column span for the grid item at the specified index. itemIndex: grid item index, which must be within the range set by [OH_ArkUI_GridLayoutOptions_SetIrregularIndexes](capi-grid-h.md#oh_arkui_gridlayoutoptions_setirregularindexes). |
+| ArkUI_GridItemSize (\*callback)(int32_t itemIndex, void\* userData) | Callback that returns the row and column span for the grid item at the specified index. itemIndex: grid item index, which must be within the range set by [OH_ArkUI_GridLayoutOptions_SetIrregularIndexes()](capi-grid-h.md#oh_arkui_gridlayoutoptions_setirregularindexes). |
 
 ### OH_ArkUI_GridLayoutOptions_RegisterGetRectByIndexCallback()
 

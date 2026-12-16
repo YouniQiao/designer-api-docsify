@@ -19,16 +19,16 @@ The file declares the native APIs provided by the LowPowerVideoSink. You can use
 | Name | Description |
 | -- | -- |
 | [OH_LowPowerVideoSink\* OH_LowPowerVideoSink_CreateByMime(const char\* mime)](#oh_lowpowervideosink_createbymime) | Creates an OH_LowPowerVideoSink instance. |
-| [OH_AVErrCode OH_LowPowerVideoSink_Configure(OH_LowPowerVideoSink\* sink, const OH_AVFormat\* format)](#oh_lowpowervideosink_configure) | Configures an OH_LowPowerVideoSink instance. This function must be called before [OH_LowPowerVideoSink_Prepare](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare). |
-| [OH_AVErrCode OH_LowPowerVideoSink_SetParameter(OH_LowPowerVideoSink\* sink, const OH_AVFormat\* format)](#oh_lowpowervideosink_setparameter) | Sets parameters for an OH_LowPowerVideoSink instance. The parameters can be dynamically set after [OH_LowPowerVideoSink_Prepare](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare). |
+| [OH_AVErrCode OH_LowPowerVideoSink_Configure(OH_LowPowerVideoSink\* sink, const OH_AVFormat\* format)](#oh_lowpowervideosink_configure) | Configures an OH_LowPowerVideoSink instance. This function must be called before [OH_LowPowerVideoSink_Prepare()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare). |
+| [OH_AVErrCode OH_LowPowerVideoSink_SetParameter(OH_LowPowerVideoSink\* sink, const OH_AVFormat\* format)](#oh_lowpowervideosink_setparameter) | Sets parameters for an OH_LowPowerVideoSink instance. The parameters can be dynamically set after [OH_LowPowerVideoSink_Prepare()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare). |
 | [OH_AVErrCode OH_LowPowerVideoSink_GetParameter(OH_LowPowerVideoSink\* sink, OH_AVFormat\* format)](#oh_lowpowervideosink_getparameter) | Obtains the parameters of an OH_LowPowerVideoSink instance. |
-| [OH_AVErrCode OH_LowPowerVideoSink_SetVideoSurface(OH_LowPowerVideoSink\* sink, const OHNativeWindow\* surface)](#oh_lowpowervideosink_setvideosurface) | Sets the rendering window for an OH_LowPowerVideoSink instance. This function must be called before [OH_LowPowerVideoSink_Prepare](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare). |
-| [OH_AVErrCode OH_LowPowerVideoSink_Prepare(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_prepare) | Prepares an OH_LowPowerVideoSink instance for decoding and rendering. This function must be called after [OH_LowPowerVideoSink_SetSyncAudioSink](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_setsyncaudiosink). |
-| [OH_AVErrCode OH_LowPowerVideoSink_StartDecoder(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_startdecoder) | Starts an OH_LowPowerVideoSink instance for decoding. This function must be called after [OH_LowPowerVideoSink_Prepare](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare) or if no video is playing, after [OH_LowPowerVideoSink_SetTargetStartFrame](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_settargetstartframe). |
-| [OH_AVErrCode OH_LowPowerVideoSink_RenderFirstFrame(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_renderfirstframe) | Renders the first frame decoded by an OH_LowPowerVideoSink instance. This function must be called after [OH_LowPowerVideoSink_StartDecoder](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startdecoder). |
-| [OH_AVErrCode OH_LowPowerVideoSink_StartRenderer(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_startrenderer) | Starts an OH_LowPowerVideoSink instance for rendering. This function must be called after [OH_LowPowerVideoSink_StartDecoder](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startdecoder). |
-| [OH_AVErrCode OH_LowPowerVideoSink_Pause(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_pause) | Pauses an OH_LowPowerVideoSink instance. This function must be called after [OH_LowPowerVideoSink_StartRenderer](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startrenderer) or [OH_LowPowerVideoSink_Resume](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_resume). |
-| [OH_AVErrCode OH_LowPowerVideoSink_Resume(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_resume) | Resumes an OH_LowPowerVideoSink instance. This function must be called after[OH_LowPowerVideoSink_Pause](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_pause). |
+| [OH_AVErrCode OH_LowPowerVideoSink_SetVideoSurface(OH_LowPowerVideoSink\* sink, const OHNativeWindow\* surface)](#oh_lowpowervideosink_setvideosurface) | Sets the rendering window for an OH_LowPowerVideoSink instance. This function must be called before [OH_LowPowerVideoSink_Prepare()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare). |
+| [OH_AVErrCode OH_LowPowerVideoSink_Prepare(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_prepare) | Prepares an OH_LowPowerVideoSink instance for decoding and rendering. This function must be called after [OH_LowPowerVideoSink_SetSyncAudioSink()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_setsyncaudiosink). |
+| [OH_AVErrCode OH_LowPowerVideoSink_StartDecoder(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_startdecoder) | Starts an OH_LowPowerVideoSink instance for decoding. This function must be called after [OH_LowPowerVideoSink_Prepare()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare) or if no video is playing, after [OH_LowPowerVideoSink_SetTargetStartFrame()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_settargetstartframe). |
+| [OH_AVErrCode OH_LowPowerVideoSink_RenderFirstFrame(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_renderfirstframe) | Renders the first frame decoded by an OH_LowPowerVideoSink instance. This function must be called after [OH_LowPowerVideoSink_StartDecoder()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startdecoder). |
+| [OH_AVErrCode OH_LowPowerVideoSink_StartRenderer(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_startrenderer) | Starts an OH_LowPowerVideoSink instance for rendering. This function must be called after [OH_LowPowerVideoSink_StartDecoder()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startdecoder). |
+| [OH_AVErrCode OH_LowPowerVideoSink_Pause(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_pause) | Pauses an OH_LowPowerVideoSink instance. This function must be called after [OH_LowPowerVideoSink_StartRenderer()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startrenderer) or [OH_LowPowerVideoSink_Resume()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_resume). |
+| [OH_AVErrCode OH_LowPowerVideoSink_Resume(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_resume) | Resumes an OH_LowPowerVideoSink instance. This function must be called after[OH_LowPowerVideoSink_Pause()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_pause). |
 | [OH_AVErrCode OH_LowPowerVideoSink_Flush(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_flush) | Clears all input and output data from the decoders and render buffers of an OH_LowPowerVideoSink instance. |
 | [OH_AVErrCode OH_LowPowerVideoSink_Stop(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_stop) | Stops an OH_LowPowerVideoSink instance. |
 | [OH_AVErrCode OH_LowPowerVideoSink_Reset(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_reset) | Resets an OH_LowPowerVideoSink instance. |
@@ -86,7 +86,7 @@ OH_AVErrCode OH_LowPowerVideoSink_Configure(OH_LowPowerVideoSink* sink, const OH
 
 **Description**
 
-Configures an OH_LowPowerVideoSink instance. This function must be called before [OH_LowPowerVideoSink_Prepare](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare).
+Configures an OH_LowPowerVideoSink instance. This function must be called before [OH_LowPowerVideoSink_Prepare()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare).
 
 <!--Device-OH_AVErrCode OH_LowPowerVideoSink_Configure(OH_LowPowerVideoSink* sink, const OH_AVFormat* format)--><!--Device-OH_AVErrCode OH_LowPowerVideoSink_Configure(OH_LowPowerVideoSink* sink, const OH_AVFormat* format)-End-->
 
@@ -115,7 +115,7 @@ OH_AVErrCode OH_LowPowerVideoSink_SetParameter(OH_LowPowerVideoSink* sink, const
 
 **Description**
 
-Sets parameters for an OH_LowPowerVideoSink instance. The parameters can be dynamically set after [OH_LowPowerVideoSink_Prepare](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare).
+Sets parameters for an OH_LowPowerVideoSink instance. The parameters can be dynamically set after [OH_LowPowerVideoSink_Prepare()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare).
 
 <!--Device-OH_AVErrCode OH_LowPowerVideoSink_SetParameter(OH_LowPowerVideoSink* sink, const OH_AVFormat* format)--><!--Device-OH_AVErrCode OH_LowPowerVideoSink_SetParameter(OH_LowPowerVideoSink* sink, const OH_AVFormat* format)-End-->
 
@@ -173,7 +173,7 @@ OH_AVErrCode OH_LowPowerVideoSink_SetVideoSurface(OH_LowPowerVideoSink* sink, co
 
 **Description**
 
-Sets the rendering window for an OH_LowPowerVideoSink instance. This function must be called before [OH_LowPowerVideoSink_Prepare](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare).
+Sets the rendering window for an OH_LowPowerVideoSink instance. This function must be called before [OH_LowPowerVideoSink_Prepare()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare).
 
 <!--Device-OH_AVErrCode OH_LowPowerVideoSink_SetVideoSurface(OH_LowPowerVideoSink* sink, const OHNativeWindow* surface)--><!--Device-OH_AVErrCode OH_LowPowerVideoSink_SetVideoSurface(OH_LowPowerVideoSink* sink, const OHNativeWindow* surface)-End-->
 
@@ -202,7 +202,7 @@ OH_AVErrCode OH_LowPowerVideoSink_Prepare(OH_LowPowerVideoSink* sink)
 
 **Description**
 
-Prepares an OH_LowPowerVideoSink instance for decoding and rendering. This function must be called after [OH_LowPowerVideoSink_SetSyncAudioSink](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_setsyncaudiosink).
+Prepares an OH_LowPowerVideoSink instance for decoding and rendering. This function must be called after [OH_LowPowerVideoSink_SetSyncAudioSink()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_setsyncaudiosink).
 
 <!--Device-OH_AVErrCode OH_LowPowerVideoSink_Prepare(OH_LowPowerVideoSink* sink)--><!--Device-OH_AVErrCode OH_LowPowerVideoSink_Prepare(OH_LowPowerVideoSink* sink)-End-->
 
@@ -230,7 +230,7 @@ OH_AVErrCode OH_LowPowerVideoSink_StartDecoder(OH_LowPowerVideoSink* sink)
 
 **Description**
 
-Starts an OH_LowPowerVideoSink instance for decoding. This function must be called after [OH_LowPowerVideoSink_Prepare](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare) or if no video is playing, after [OH_LowPowerVideoSink_SetTargetStartFrame](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_settargetstartframe).
+Starts an OH_LowPowerVideoSink instance for decoding. This function must be called after [OH_LowPowerVideoSink_Prepare()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare) or if no video is playing, after [OH_LowPowerVideoSink_SetTargetStartFrame()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_settargetstartframe).
 
 <!--Device-OH_AVErrCode OH_LowPowerVideoSink_StartDecoder(OH_LowPowerVideoSink* sink)--><!--Device-OH_AVErrCode OH_LowPowerVideoSink_StartDecoder(OH_LowPowerVideoSink* sink)-End-->
 
@@ -258,7 +258,7 @@ OH_AVErrCode OH_LowPowerVideoSink_RenderFirstFrame(OH_LowPowerVideoSink* sink)
 
 **Description**
 
-Renders the first frame decoded by an OH_LowPowerVideoSink instance. This function must be called after [OH_LowPowerVideoSink_StartDecoder](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startdecoder).
+Renders the first frame decoded by an OH_LowPowerVideoSink instance. This function must be called after [OH_LowPowerVideoSink_StartDecoder()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startdecoder).
 
 <!--Device-OH_AVErrCode OH_LowPowerVideoSink_RenderFirstFrame(OH_LowPowerVideoSink* sink)--><!--Device-OH_AVErrCode OH_LowPowerVideoSink_RenderFirstFrame(OH_LowPowerVideoSink* sink)-End-->
 
@@ -286,7 +286,7 @@ OH_AVErrCode OH_LowPowerVideoSink_StartRenderer(OH_LowPowerVideoSink* sink)
 
 **Description**
 
-Starts an OH_LowPowerVideoSink instance for rendering. This function must be called after [OH_LowPowerVideoSink_StartDecoder](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startdecoder).
+Starts an OH_LowPowerVideoSink instance for rendering. This function must be called after [OH_LowPowerVideoSink_StartDecoder()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startdecoder).
 
 <!--Device-OH_AVErrCode OH_LowPowerVideoSink_StartRenderer(OH_LowPowerVideoSink* sink)--><!--Device-OH_AVErrCode OH_LowPowerVideoSink_StartRenderer(OH_LowPowerVideoSink* sink)-End-->
 
@@ -314,7 +314,7 @@ OH_AVErrCode OH_LowPowerVideoSink_Pause(OH_LowPowerVideoSink* sink)
 
 **Description**
 
-Pauses an OH_LowPowerVideoSink instance. This function must be called after [OH_LowPowerVideoSink_StartRenderer](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startrenderer) or [OH_LowPowerVideoSink_Resume](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_resume).
+Pauses an OH_LowPowerVideoSink instance. This function must be called after [OH_LowPowerVideoSink_StartRenderer()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startrenderer) or [OH_LowPowerVideoSink_Resume()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_resume).
 
 <!--Device-OH_AVErrCode OH_LowPowerVideoSink_Pause(OH_LowPowerVideoSink* sink)--><!--Device-OH_AVErrCode OH_LowPowerVideoSink_Pause(OH_LowPowerVideoSink* sink)-End-->
 
@@ -342,7 +342,7 @@ OH_AVErrCode OH_LowPowerVideoSink_Resume(OH_LowPowerVideoSink* sink)
 
 **Description**
 
-Resumes an OH_LowPowerVideoSink instance. This function must be called after[OH_LowPowerVideoSink_Pause](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_pause).
+Resumes an OH_LowPowerVideoSink instance. This function must be called after[OH_LowPowerVideoSink_Pause()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_pause).
 
 <!--Device-OH_AVErrCode OH_LowPowerVideoSink_Resume(OH_LowPowerVideoSink* sink)--><!--Device-OH_AVErrCode OH_LowPowerVideoSink_Resume(OH_LowPowerVideoSink* sink)-End-->
 

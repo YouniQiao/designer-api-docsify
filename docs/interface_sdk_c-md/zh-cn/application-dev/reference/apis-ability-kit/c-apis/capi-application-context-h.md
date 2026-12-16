@@ -598,7 +598,7 @@ AbilityRuntime_ErrorCode OH_AbilityRuntime_AcquireUIAbilityChildProcessInfos(OH_
 
 **起始版本：** 26.0.1
 
-**资源释放：** [OH_AbilityRuntime_ReleaseChildProcessInfos](capi-child-process-info-h.md#oh_abilityruntime_releasechildprocessinfos)
+**资源释放：** [OH_AbilityRuntime_ReleaseChildProcessInfos()](capi-child-process-info-h.md#oh_abilityruntime_releasechildprocessinfos)
 
 **参数：**
 

@@ -27,12 +27,12 @@ The file declares the AVMetadataExtractor APIs. You can use the APIs to obtain m
 | [OH_AVErrCode OH_AVMetadataExtractor_SetMediaSource(OH_AVMetadataExtractor \*extractor, OH_AVMediaSource \*source)](#oh_avmetadataextractor_setmediasource) | - | Sets the media source for the extractor. |
 | [OH_AVMetadataExtractor\* OH_AVMetadataExtractor_Create(void)](#oh_avmetadataextractor_create) | - | Creates an **OH_AVMetadataExtractor** instance. |
 | [OH_AVErrCode OH_AVMetadataExtractor_SetFDSource(OH_AVMetadataExtractor\* extractor, int32_t fd, int64_t offset, int64_t size)](#oh_avmetadataextractor_setfdsource) | - | Sets a data source based on the media file descriptor. |
-| [OH_AVErrCode OH_AVMetadataExtractor_FetchMetadata(OH_AVMetadataExtractor\* extractor, OH_AVFormat\* avMetadata)](#oh_avmetadataextractor_fetchmetadata) | - | Obtains metadata from a media asset. This function must be called after [OH_AVMetadataExtractor_SetFDSource](capi-avmetadata-extractor-h.md#oh_avmetadataextractor_setfdsource). |
-| [OH_AVErrCode OH_AVMetadataExtractor_FetchAlbumCover(OH_AVMetadataExtractor\* extractor, OH_PixelmapNative\*\* pixelMap)](#oh_avmetadataextractor_fetchalbumcover) | - | Obtains the cover of an audio album. This function must be called after [OH_AVMetadataExtractor_SetFDSource](capi-avmetadata-extractor-h.md#oh_avmetadataextractor_setfdsource). |
+| [OH_AVErrCode OH_AVMetadataExtractor_FetchMetadata(OH_AVMetadataExtractor\* extractor, OH_AVFormat\* avMetadata)](#oh_avmetadataextractor_fetchmetadata) | - | Obtains metadata from a media asset. This function must be called after [OH_AVMetadataExtractor_SetFDSource()](capi-avmetadata-extractor-h.md#oh_avmetadataextractor_setfdsource). |
+| [OH_AVErrCode OH_AVMetadataExtractor_FetchAlbumCover(OH_AVMetadataExtractor\* extractor, OH_PixelmapNative\*\* pixelMap)](#oh_avmetadataextractor_fetchalbumcover) | - | Obtains the cover of an audio album. This function must be called after [OH_AVMetadataExtractor_SetFDSource()](capi-avmetadata-extractor-h.md#oh_avmetadataextractor_setfdsource). |
 | [OH_AVErrCode OH_AVMetadataExtractor_FetchFrameByTime(OH_AVMetadataExtractor \*extractor, int64_t timeUs, OH_AVMedia_SeekMode seekMode, const OH_AVMetadataExtractor_OutputParam\* outputParam, OH_PixelmapNative\*\* pixelMap)](#oh_avmetadataextractor_fetchframebytime) | - | Extracts an image at a specified time point from the video source. This function must be used after resources are set. |
-| [typedef void (\*OH_AVMetadataExtractor_OnFrameFetched)(OH_AVMetadataExtractor \*extractor, const OH_AVMetadataExtractor_FrameInfo\* frameInfo, OH_AVErrCode code, void \*userData)](#oh_avmetadataextractor_onframefetched) | OH_AVMetadataExtractor_OnFrameFetched | Defines a callback used to obtain the frames captured by **AVMetadataExtractor**. Note: **frameInfo** is automatically released after the callback. However, you need to use [OH_PixelmapNative_Destroy](../../apis-image-kit/c-apis/capi-pixelmap-native-h.md#oh_pixelmapnative_destroy) to release **<br>frameInfo.image** to avoid memory leaks. |
+| [typedef void (\*OH_AVMetadataExtractor_OnFrameFetched)(OH_AVMetadataExtractor \*extractor, const OH_AVMetadataExtractor_FrameInfo\* frameInfo, OH_AVErrCode code, void \*userData)](#oh_avmetadataextractor_onframefetched) | OH_AVMetadataExtractor_OnFrameFetched | Defines a callback used to obtain the frames captured by **AVMetadataExtractor**. Note: **frameInfo** is automatically released after the callback. However, you need to use [OH_PixelmapNative_Destroy()](../../apis-image-kit/c-apis/capi-pixelmap-native-h.md#oh_pixelmapnative_destroy) to release **<br>frameInfo.image** to avoid memory leaks. |
 | [OH_AVErrCode OH_AVMetadataExtractor_FetchFramesByTimes(OH_AVMetadataExtractor \*extractor, int64_t timesUs[], uint16_t timesUsSize, OH_AVMedia_SeekMode seekMode, const OH_AVMetadataExtractor_OutputParam\* outputParam, OH_AVMetadataExtractor_OnFrameFetched onFrameInfoCallback, void\* userData)](#oh_avmetadataextractor_fetchframesbytimes) | - | Extracts images at multiple specified time points from the video source asynchronously. This function must be used after resources are set. |
-| [void OH_AVMetadataExtractor_CancelAllFetchFrames(OH_AVMetadataExtractor \*extractor)](#oh_avmetadataextractor_cancelallfetchframes) | - | Cancels all batch image obtaining operations initiated by [OH_AVMetadataExtractor_FetchFramesByTimes](capi-avmetadata-extractor-h.md#oh_avmetadataextractor_fetchframesbytimes). If this function is called, the pending fetch operation is canceled and the result is marked as canceled in the [OH_AVMetadataExtractor_OnFrameFetched](capi-avmetadata-extractor-h.md#oh_avmetadataextractor_onframefetched) callback. |
+| [void OH_AVMetadataExtractor_CancelAllFetchFrames(OH_AVMetadataExtractor \*extractor)](#oh_avmetadataextractor_cancelallfetchframes) | - | Cancels all batch image obtaining operations initiated by [OH_AVMetadataExtractor_FetchFramesByTimes()](capi-avmetadata-extractor-h.md#oh_avmetadataextractor_fetchframesbytimes). If this function is called, the pending fetch operation is canceled and the result is marked as canceled in the [OH_AVMetadataExtractor_OnFrameFetched](capi-avmetadata-extractor-h.md#oh_avmetadataextractor_onframefetched) callback. |
 | [OH_AVErrCode OH_AVMetadataExtractor_Release(OH_AVMetadataExtractor\* extractor)](#oh_avmetadataextractor_release) | - | Releases the resources used by the **OH_AVMetadataExtractor** instance and destroys the instance. |
 | [OH_AVMetadataExtractor_OutputParam\* OH_AVMetadataExtractor_OutputParam_Create()](#oh_avmetadataextractor_outputparam_create) | - | Creates an **OH_AVMetadataExtractor_OutputParam** instance. |
 | [void OH_AVMetadataExtractor_OutputParam_Destroy(OH_AVMetadataExtractor_OutputParam\* outputParam)](#oh_avmetadataextractor_outputparam_destroy) | - | Releases the **OH_AVMetadataExtractor_OutputParam** instance. |
@@ -65,7 +65,7 @@ Obtains the track description of a specified index from the media source. This f
 
 | Type | Description |
 | -- | -- |
-| [OH_AVFormat \*](../../apis-avcodec-kit/c-apis/capi-core-oh-avformat.md) | Returns a pointer to an OH_AVFormat instance containing track description for success, nullptr for failure. Possible failure causes: extractor is nullptr, no source set, or format is unsupported. Note: User need release OH_AVFormat by [OH_AVFormat_Destroy](../../apis-avcodec-kit/c-apis/capi-native-avformat-h.md#oh_avformat_destroy) after use. |
+| [OH_AVFormat \*](../../apis-avcodec-kit/c-apis/capi-core-oh-avformat.md) | Returns a pointer to an OH_AVFormat instance containing track description for success, nullptr for failure. Possible failure causes: extractor is nullptr, no source set, or format is unsupported. Note: User need release OH_AVFormat by [OH_AVFormat_Destroy()](../../apis-avcodec-kit/c-apis/capi-native-avformat-h.md#oh_avformat_destroy) after use. |
 
 ### OH_AVMetadataExtractor_GetCustomInfo()
 
@@ -91,7 +91,7 @@ Obtains custom metadata from the media source. This function must be used after 
 
 | Type | Description |
 | -- | -- |
-| [OH_AVFormat \*](../../apis-avcodec-kit/c-apis/capi-core-oh-avformat.md) | Returns a pointer to an OH_AVFormat instance containing custom metadata for success, nullptr for failure. Possible failure causes: extractor is nullptr, no source set, or custom info not found. Note: User need release OH_AVFormat by [OH_AVFormat_Destroy](../../apis-avcodec-kit/c-apis/capi-native-avformat-h.md#oh_avformat_destroy) after use. |
+| [OH_AVFormat \*](../../apis-avcodec-kit/c-apis/capi-core-oh-avformat.md) | Returns a pointer to an OH_AVFormat instance containing custom metadata for success, nullptr for failure. Possible failure causes: extractor is nullptr, no source set, or custom info not found. Note: User need release OH_AVFormat by [OH_AVFormat_Destroy()](../../apis-avcodec-kit/c-apis/capi-native-avformat-h.md#oh_avformat_destroy) after use. |
 
 ### OH_AVMetadataExtractor_SetMediaSource()
 
@@ -177,7 +177,7 @@ OH_AVErrCode OH_AVMetadataExtractor_FetchMetadata(OH_AVMetadataExtractor* extrac
 
 **Description**
 
-Obtains metadata from a media asset. This function must be called after [OH_AVMetadataExtractor_SetFDSource](capi-avmetadata-extractor-h.md#oh_avmetadataextractor_setfdsource).
+Obtains metadata from a media asset. This function must be called after [OH_AVMetadataExtractor_SetFDSource()](capi-avmetadata-extractor-h.md#oh_avmetadataextractor_setfdsource).
 
 <!--Device-OH_AVErrCode OH_AVMetadataExtractor_FetchMetadata(OH_AVMetadataExtractor* extractor, OH_AVFormat* avMetadata)--><!--Device-OH_AVErrCode OH_AVMetadataExtractor_FetchMetadata(OH_AVMetadataExtractor* extractor, OH_AVFormat* avMetadata)-End-->
 
@@ -204,7 +204,7 @@ OH_AVErrCode OH_AVMetadataExtractor_FetchAlbumCover(OH_AVMetadataExtractor* extr
 
 **Description**
 
-Obtains the cover of an audio album. This function must be called after [OH_AVMetadataExtractor_SetFDSource](capi-avmetadata-extractor-h.md#oh_avmetadataextractor_setfdsource).
+Obtains the cover of an audio album. This function must be called after [OH_AVMetadataExtractor_SetFDSource()](capi-avmetadata-extractor-h.md#oh_avmetadataextractor_setfdsource).
 
 <!--Device-OH_AVErrCode OH_AVMetadataExtractor_FetchAlbumCover(OH_AVMetadataExtractor* extractor, OH_PixelmapNative** pixelMap)--><!--Device-OH_AVErrCode OH_AVMetadataExtractor_FetchAlbumCover(OH_AVMetadataExtractor* extractor, OH_PixelmapNative** pixelMap)-End-->
 
@@ -244,7 +244,7 @@ Extracts an image at a specified time point from the video source. This function
 | [OH_AVMetadataExtractor](capi-avmetadataextractor-oh-avmetadataextractor.md) \*extractor | Pointer to the **OH_AVMetadataExtractor** instance. |
 | int64_t timeUs | Time (in microseconds) at which an image is extracted from the video resource. |
 | OH_AVMedia_SeekMode seekMode | Seek mode that defines the relationship between the specified time and the key frame. For details, see OH_AVMedia_SeekMode. |
-| [const OH_AVMetadataExtractor_OutputParam](capi-avmetadataextractor-oh-avmetadataextractor-outputparam.md)\* outputParam | Output parameter of the image, for example, the height or width of the image. For details, see [OH_AVMetadataExtractor_OutputParam](capi-avmetadataextractor-oh-avmetadataextractor-outputparam.md). If this parameter is a null pointer, the original size of the video is used. Note: You need to use [OH_PixelmapNative_Destroy](../../apis-image-kit/c-apis/capi-pixelmap-native-h.md#oh_pixelmapnative_destroy) to release the pixel map after using it. |
+| [const OH_AVMetadataExtractor_OutputParam](capi-avmetadataextractor-oh-avmetadataextractor-outputparam.md)\* outputParam | Output parameter of the image, for example, the height or width of the image. For details, see [OH_AVMetadataExtractor_OutputParam](capi-avmetadataextractor-oh-avmetadataextractor-outputparam.md). If this parameter is a null pointer, the original size of the video is used. Note: You need to use [OH_PixelmapNative_Destroy()](../../apis-image-kit/c-apis/capi-pixelmap-native-h.md#oh_pixelmapnative_destroy) to release the pixel map after using it. |
 | [OH_PixelmapNative](../../apis-image-kit/c-apis/capi-image-nativemodule-oh-pixelmapnative.md)\*\* pixelMap | Used to receive images extracted from the video source. For details, see [OH_PixelmapNative](../../apis-image-kit/c-apis/capi-image-nativemodule-oh-pixelmapnative.md). |
 
 **Returns**:
@@ -261,7 +261,7 @@ typedef void (*OH_AVMetadataExtractor_OnFrameFetched)(OH_AVMetadataExtractor *ex
 
 **Description**
 
-Defines a callback used to obtain the frames captured by **AVMetadataExtractor**. Note: **frameInfo** is automatically released after the callback. However, you need to use [OH_PixelmapNative_Destroy](../../apis-image-kit/c-apis/capi-pixelmap-native-h.md#oh_pixelmapnative_destroy) to release **<br>frameInfo.image** to avoid memory leaks.
+Defines a callback used to obtain the frames captured by **AVMetadataExtractor**. Note: **frameInfo** is automatically released after the callback. However, you need to use [OH_PixelmapNative_Destroy()](../../apis-image-kit/c-apis/capi-pixelmap-native-h.md#oh_pixelmapnative_destroy) to release **<br>frameInfo.image** to avoid memory leaks.
 
 <!--Device-typedef void (*OH_AVMetadataExtractor_OnFrameFetched)(OH_AVMetadataExtractor *extractor, const OH_AVMetadataExtractor_FrameInfo* frameInfo, OH_AVErrCode code, void *userData)--><!--Device-typedef void (*OH_AVMetadataExtractor_OnFrameFetched)(OH_AVMetadataExtractor *extractor, const OH_AVMetadataExtractor_FrameInfo* frameInfo, OH_AVErrCode code, void *userData)-End-->
 
@@ -307,7 +307,7 @@ void OH_AVMetadataExtractor_CancelAllFetchFrames(OH_AVMetadataExtractor *extract
 
 **Description**
 
-Cancels all batch image obtaining operations initiated by [OH_AVMetadataExtractor_FetchFramesByTimes](capi-avmetadata-extractor-h.md#oh_avmetadataextractor_fetchframesbytimes). If this function is called, the pending fetch operation is canceled and the result is marked as canceled in the [OH_AVMetadataExtractor_OnFrameFetched](capi-avmetadata-extractor-h.md#oh_avmetadataextractor_onframefetched) callback.
+Cancels all batch image obtaining operations initiated by [OH_AVMetadataExtractor_FetchFramesByTimes()](capi-avmetadata-extractor-h.md#oh_avmetadataextractor_fetchframesbytimes). If this function is called, the pending fetch operation is canceled and the result is marked as canceled in the [OH_AVMetadataExtractor_OnFrameFetched](capi-avmetadata-extractor-h.md#oh_avmetadataextractor_onframefetched) callback.
 
 <!--Device-void OH_AVMetadataExtractor_CancelAllFetchFrames(OH_AVMetadataExtractor *extractor)--><!--Device-void OH_AVMetadataExtractor_CancelAllFetchFrames(OH_AVMetadataExtractor *extractor)-End-->
 

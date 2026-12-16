@@ -18,8 +18,8 @@
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [OH_ImageReceiverNative](capi-image-nativemodule-oh-imagereceivernative.md) | OH_ImageReceiverNative | OH_ImageReceiverNative是native层封装的图片接收器结构体，OH_ImageReceiverNative结构体不可直接操作，而是采用函数调用方式创建、释放结构体以及操作具体字段。<br> 创建OH_ImageReceiverNative对象使用[OH_ImageReceiverNative_Create](capi-image-receiver-native-h.md#oh_imagereceivernative_create)函数。<br>释放OH_ImageReceiverNative对象使用 [OH_ImageReceiverNative_Release](capi-image-receiver-native-h.md#oh_imagereceivernative_release)函数。<br>OH_ImageReceiverNative结构体内容和操作方式如下： |
-| [OH_ImageReceiverOptions](capi-image-nativemodule-oh-imagereceiveroptions.md) | OH_ImageReceiverOptions | 用于定义OH_ImageReceiverOptions数据类型名称。<br>OH_ImageReceiverOptions是native层封装的图片接收器选项设置器结构体， 用于创建OH_ImageReceiverNative时传入设置参数。OH_ImageReceiverOptions结构体不可直接操作，而是采用函数调用方式创建、释放结构体以及操作具体字段。<br> 创建OH_ImageReceiverOptions对象使用[OH_ImageReceiverOptions_Create](capi-image-receiver-native-h.md#oh_imagereceiveroptions_create)函数。<br>释放OH_ImageReceiverOptions对象使用 [OH_ImageReceiverOptions_Release](capi-image-receiver-native-h.md#oh_imagereceiveroptions_release)函数。<br>OH_ImageReceiverOptions结构体内容和操作方式如下： |
+| [OH_ImageReceiverNative](capi-image-nativemodule-oh-imagereceivernative.md) | OH_ImageReceiverNative | OH_ImageReceiverNative是native层封装的图片接收器结构体，OH_ImageReceiverNative结构体不可直接操作，而是采用函数调用方式创建、释放结构体以及操作具体字段。<br> 创建OH_ImageReceiverNative对象使用[OH_ImageReceiverNative_Create()](capi-image-receiver-native-h.md#oh_imagereceivernative_create)函数。<br>释放OH_ImageReceiverNative对象使用 [OH_ImageReceiverNative_Release()](capi-image-receiver-native-h.md#oh_imagereceivernative_release)函数。<br>OH_ImageReceiverNative结构体内容和操作方式如下： |
+| [OH_ImageReceiverOptions](capi-image-nativemodule-oh-imagereceiveroptions.md) | OH_ImageReceiverOptions | 用于定义OH_ImageReceiverOptions数据类型名称。<br>OH_ImageReceiverOptions是native层封装的图片接收器选项设置器结构体， 用于创建OH_ImageReceiverNative时传入设置参数。OH_ImageReceiverOptions结构体不可直接操作，而是采用函数调用方式创建、释放结构体以及操作具体字段。<br> 创建OH_ImageReceiverOptions对象使用[OH_ImageReceiverOptions_Create()](capi-image-receiver-native-h.md#oh_imagereceiveroptions_create)函数。<br>释放OH_ImageReceiverOptions对象使用 [OH_ImageReceiverOptions_Release()](capi-image-receiver-native-h.md#oh_imagereceiveroptions_release)函数。<br>OH_ImageReceiverOptions结构体内容和操作方式如下： |
 
 ### 函数
 
@@ -38,7 +38,7 @@
 | [Image_ErrorCode OH_ImageReceiverNative_ReadLatestImage(OH_ImageReceiverNative\* receiver, OH_ImageNative\*\* image)](#oh_imagereceivernative_readlatestimage) | - | 通过OH_ImageReceiverNative获取最新的一张图片。 |
 | [Image_ErrorCode OH_ImageReceiverNative_ReadNextImage(OH_ImageReceiverNative\* receiver, OH_ImageNative\*\* image)](#oh_imagereceivernative_readnextimage) | - | 通过OH_ImageReceiverNative获取下一张图片。 |
 | [Image_ErrorCode OH_ImageReceiverNative_On(OH_ImageReceiverNative\* receiver, OH_ImageReceiver_OnCallback callback)](#oh_imagereceivernative_on) | - | 注册一个[OH_ImageReceiver_OnCallback](capi-image-receiver-native-h.md#oh_imagereceiver_oncallback)回调事件。 <br>每当接收到新的图片，该回调事件就会响应。 |
-| [Image_ErrorCode OH_ImageReceiverNative_Off(OH_ImageReceiverNative\* receiver)](#oh_imagereceivernative_off) | - | 关闭[OH_ImageReceiver_OnCallback](capi-image-receiver-native-h.md#oh_imagereceiver_oncallback)回调事件。 <br>关闭被[OH_ImageReceiverNative_On](capi-image-receiver-native-h.md#oh_imagereceivernative_on)开启的回调事件。 |
+| [Image_ErrorCode OH_ImageReceiverNative_Off(OH_ImageReceiverNative\* receiver)](#oh_imagereceivernative_off) | - | 关闭[OH_ImageReceiver_OnCallback](capi-image-receiver-native-h.md#oh_imagereceiver_oncallback)回调事件。 <br>关闭被[OH_ImageReceiverNative_On()](capi-image-receiver-native-h.md#oh_imagereceivernative_on)开启的回调事件。 |
 | [Image_ErrorCode OH_ImageReceiverNative_GetSize(OH_ImageReceiverNative\* receiver, Image_Size\* size)](#oh_imagereceivernative_getsize) | - | 通过OH_ImageReceiverNative获取ImageReceiver的大小。 |
 | [Image_ErrorCode OH_ImageReceiverNative_GetCapacity(OH_ImageReceiverNative\* receiver, int32_t\* capacity)](#oh_imagereceivernative_getcapacity) | - | 通过OH_ImageReceiverNative获取ImageReceiver的容量。 |
 | [Image_ErrorCode OH_ImageReceiverNative_Release(OH_ImageReceiverNative\* receiver)](#oh_imagereceivernative_release) | - | 释放Native OH_ImageReceiverNative对象。 |
@@ -430,7 +430,7 @@ Image_ErrorCode OH_ImageReceiverNative_Off(OH_ImageReceiverNative* receiver)
 
 **描述：**
 
-关闭[OH_ImageReceiver_OnCallback](capi-image-receiver-native-h.md#oh_imagereceiver_oncallback)回调事件。 <br>关闭被[OH_ImageReceiverNative_On](capi-image-receiver-native-h.md#oh_imagereceivernative_on)开启的回调事件。
+关闭[OH_ImageReceiver_OnCallback](capi-image-receiver-native-h.md#oh_imagereceiver_oncallback)回调事件。 <br>关闭被[OH_ImageReceiverNative_On()](capi-image-receiver-native-h.md#oh_imagereceivernative_on)开启的回调事件。
 
 <!--Device-Image_ErrorCode OH_ImageReceiverNative_Off(OH_ImageReceiverNative* receiver)--><!--Device-Image_ErrorCode OH_ImageReceiverNative_Off(OH_ImageReceiverNative* receiver)-End-->
 

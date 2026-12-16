@@ -24,7 +24,7 @@ Declare audio manager related interfaces.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [typedef void (\*OH_AudioManager_OnAudioSceneChangeCallback)(void \*userData, OH_AudioScene scene)](#oh_audiomanager_onaudioscenechangecallback) | OH_AudioManager_OnAudioSceneChangeCallback | Prototype for the audio scene change function that is passed to [OH_AudioManager_RegisterAudioSceneChangeCallback](capi-native-audio-manager-h.md#oh_audiomanager_registeraudioscenechangecallback). |
+| [typedef void (\*OH_AudioManager_OnAudioSceneChangeCallback)(void \*userData, OH_AudioScene scene)](#oh_audiomanager_onaudioscenechangecallback) | OH_AudioManager_OnAudioSceneChangeCallback | Prototype for the audio scene change function that is passed to [OH_AudioManager_RegisterAudioSceneChangeCallback()](capi-native-audio-manager-h.md#oh_audiomanager_registeraudioscenechangecallback). |
 | [OH_AudioCommon_Result OH_GetAudioManager(OH_AudioManager \*\*audioManager)](#oh_getaudiomanager) | - | Get audio manager handle. |
 | [OH_AudioCommon_Result OH_GetAudioScene(OH_AudioManager\* manager, OH_AudioScene \*scene)](#oh_getaudioscene) | - | Get audio scene. |
 | [OH_AudioCommon_Result OH_AudioManager_RegisterAudioSceneChangeCallback(OH_AudioManager \*manager, OH_AudioManager_OnAudioSceneChangeCallback callback, void \*userData)](#oh_audiomanager_registeraudioscenechangecallback) | - | Register callback to receive audio scene changed events. |
@@ -40,7 +40,7 @@ typedef void (*OH_AudioManager_OnAudioSceneChangeCallback)(void *userData, OH_Au
 
 **Description**
 
-Prototype for the audio scene change function that is passed to [OH_AudioManager_RegisterAudioSceneChangeCallback](capi-native-audio-manager-h.md#oh_audiomanager_registeraudioscenechangecallback).
+Prototype for the audio scene change function that is passed to [OH_AudioManager_RegisterAudioSceneChangeCallback()](capi-native-audio-manager-h.md#oh_audiomanager_registeraudioscenechangecallback).
 
 <!--Device-typedef void (*OH_AudioManager_OnAudioSceneChangeCallback)(void *userData, OH_AudioScene scene)--><!--Device-typedef void (*OH_AudioManager_OnAudioSceneChangeCallback)(void *userData, OH_AudioScene scene)-End-->
 
@@ -103,7 +103,7 @@ Get audio scene.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioManager](capi-ohaudio-oh-audiomanager.md)\* manager | the [OH_AudioManager](capi-ohaudio-oh-audiomanager.md) handle received from [OH_GetAudioManager](capi-native-audio-manager-h.md#oh_getaudiomanager). |
+| [OH_AudioManager](capi-ohaudio-oh-audiomanager.md)\* manager | the [OH_AudioManager](capi-ohaudio-oh-audiomanager.md) handle received from [OH_GetAudioManager()](capi-native-audio-manager-h.md#oh_getaudiomanager). |
 | [OH_AudioScene](capi-native-audio-common-h.md#oh_audioscene) \*scene | the [OH_AudioScene](capi-native-audio-common-h.md#oh_audioscene) pointer to receive the result. |
 
 **Returns**:
@@ -132,7 +132,7 @@ Register callback to receive audio scene changed events.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioManager](capi-ohaudio-oh-audiomanager.md) \*manager | [OH_AudioManager](capi-ohaudio-oh-audiomanager.md) handle received from [OH_GetAudioManager](capi-native-audio-manager-h.md#oh_getaudiomanager). |
+| [OH_AudioManager](capi-ohaudio-oh-audiomanager.md) \*manager | [OH_AudioManager](capi-ohaudio-oh-audiomanager.md) handle received from [OH_GetAudioManager()](capi-native-audio-manager-h.md#oh_getaudiomanager). |
 | [OH_AudioManager_OnAudioSceneChangeCallback](capi-native-audio-manager-h.md#oh_audiomanager_onaudioscenechangecallback) callback | callback function which will be called when audio scene changed. |
 | void \*userData | pointer to a data structure that will be passed to the callback functions. |
 
@@ -162,8 +162,8 @@ Unregister audio scene change callback.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioManager](capi-ohaudio-oh-audiomanager.md) \*manager | [OH_AudioManager](capi-ohaudio-oh-audiomanager.md) handle received from [OH_GetAudioManager](capi-native-audio-manager-h.md#oh_getaudiomanager). |
-| [OH_AudioManager_OnAudioSceneChangeCallback](capi-native-audio-manager-h.md#oh_audiomanager_onaudioscenechangecallback) callback | callback function which registered in [OH_AudioManager_RegisterAudioSceneChangeCallback](capi-native-audio-manager-h.md#oh_audiomanager_registeraudioscenechangecallback). |
+| [OH_AudioManager](capi-ohaudio-oh-audiomanager.md) \*manager | [OH_AudioManager](capi-ohaudio-oh-audiomanager.md) handle received from [OH_GetAudioManager()](capi-native-audio-manager-h.md#oh_getaudiomanager). |
+| [OH_AudioManager_OnAudioSceneChangeCallback](capi-native-audio-manager-h.md#oh_audiomanager_onaudioscenechangecallback) callback | callback function which registered in [OH_AudioManager_RegisterAudioSceneChangeCallback()](capi-native-audio-manager-h.md#oh_audiomanager_registeraudioscenechangecallback). |
 
 **Returns**:
 

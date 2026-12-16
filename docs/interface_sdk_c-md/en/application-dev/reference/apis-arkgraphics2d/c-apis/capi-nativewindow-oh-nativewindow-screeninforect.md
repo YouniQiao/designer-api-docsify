@@ -6,7 +6,7 @@ typedef struct OH_NativeWindow_ScreenInfoRect {...} OH_NativeWindow_ScreenInfoRe
 
 ## Overview
 
-Describes a rectangle with int32_t coordinates and dimensions.<br> Used by SET_SCREEN_INFO and GET_SCREEN_INFO operation codes of [OH_NativeWindow_NativeWindowHandleOpt](capi-external-window-h.md#oh_nativewindow_nativewindowhandleopt) to carry per-frame offset/size and original-in-screen offset/size.
+Describes a rectangle with int32_t coordinates and dimensions.<br> Used by SET_SCREEN_INFO and GET_SCREEN_INFO operation codes of [OH_NativeWindow_NativeWindowHandleOpt()](capi-external-window-h.md#oh_nativewindow_nativewindowhandleopt) to carry per-frame offset/size and original-in-screen offset/size.
 
 <!--Device-struct OH_NativeWindow_ScreenInfoRect {...}--><!--Device-struct OH_NativeWindow_ScreenInfoRect {...}-End-->
 

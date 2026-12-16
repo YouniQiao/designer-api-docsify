@@ -18,8 +18,8 @@
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [ArkUI_GridItemSize](capi-arkui-nativemodule-arkui-griditemsize.md) | ArkUI_GridItemSize | 定义Grid布局选项[OH_ArkUI_GridLayoutOptions_RegisterGetIrregularSizeByIndexCallback](capi-grid-h.md#oh_arkui_gridlayoutoptions_registergetirregularsizebyindexcallback)回调返回值结构体， 用于通过GridItem索引指定不规则GridItem占用的行数和列数。 |
-| [ArkUI_GridItemRect](capi-arkui-nativemodule-arkui-griditemrect.md) | ArkUI_GridItemRect | 定义Grid布局选项[OH_ArkUI_GridLayoutOptions_RegisterGetRectByIndexCallback](capi-grid-h.md#oh_arkui_gridlayoutoptions_registergetrectbyindexcallback)回调返回值结构体， 用于通过GridItem索引指定该GridItem在Grid中的起始行列位置和占用的行列数。 |
+| [ArkUI_GridItemSize](capi-arkui-nativemodule-arkui-griditemsize.md) | ArkUI_GridItemSize | 定义Grid布局选项[OH_ArkUI_GridLayoutOptions_RegisterGetIrregularSizeByIndexCallback()](capi-grid-h.md#oh_arkui_gridlayoutoptions_registergetirregularsizebyindexcallback)回调返回值结构体， 用于通过GridItem索引指定不规则GridItem占用的行数和列数。 |
+| [ArkUI_GridItemRect](capi-arkui-nativemodule-arkui-griditemrect.md) | ArkUI_GridItemRect | 定义Grid布局选项[OH_ArkUI_GridLayoutOptions_RegisterGetRectByIndexCallback()](capi-grid-h.md#oh_arkui_gridlayoutoptions_registergetrectbyindexcallback)回调返回值结构体， 用于通过GridItem索引指定该GridItem在Grid中的起始行列位置和占用的行列数。 |
 | [ArkUI_GridLayoutOptions](capi-arkui-nativemodule-arkui-gridlayoutoptions.md) | ArkUI_GridLayoutOptions | 定义Grid（网格）布局选项，用于配置Grid组件中不规则GridItem的布局参数，包括不规则项索引和布局回调。不规则GridItem是指在网格布局中跨行跨列或尺寸不同的网格项。 |
 
 ### 枚举
@@ -213,7 +213,7 @@ Grid布局选项通过GridItem索引获取指定Item占用的行列数。
 | -- | -- |
 | [ArkUI_GridLayoutOptions](capi-arkui-nativemodule-arkui-gridlayoutoptions.md)\* option | Grid布局选项。 |
 | void\* userData | 用户自定义数据。 |
-| ArkUI_GridItemSize (\*callback)(int32_t itemIndex, void\* userData) | 根据index获取指定Item占用的行列数。itemIndex: GridItem索引值，取值范围来自 [OH_ArkUI_GridLayoutOptions_SetIrregularIndexes](capi-grid-h.md#oh_arkui_gridlayoutoptions_setirregularindexes). |
+| ArkUI_GridItemSize (\*callback)(int32_t itemIndex, void\* userData) | 根据index获取指定Item占用的行列数。itemIndex: GridItem索引值，取值范围来自 [OH_ArkUI_GridLayoutOptions_SetIrregularIndexes()](capi-grid-h.md#oh_arkui_gridlayoutoptions_setirregularindexes). |
 
 ### OH_ArkUI_GridLayoutOptions_RegisterGetRectByIndexCallback()
 

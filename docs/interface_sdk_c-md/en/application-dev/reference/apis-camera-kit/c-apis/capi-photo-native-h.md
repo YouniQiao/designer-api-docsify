@@ -108,7 +108,7 @@ Obtains an auxiliary image.
 
 **Since**: 26.0.1
 
-**Resource release**: [OH_PhotoNative_ReleaseImage](#oh_photonative_releaseimage)
+**Resource release**: [OH_PhotoNative_ReleaseImage()](#oh_photonative_releaseimage)
 
 **Parameters**:
 
@@ -140,7 +140,7 @@ Obtains an uncompressed auxiliary image.
 
 **Since**: 26.0.1
 
-**Resource release**: [OH_PhotoNative_ReleasePicture](#oh_photonative_releasepicture)
+**Resource release**: [OH_PhotoNative_ReleasePicture()](#oh_photonative_releasepicture)
 
 **Parameters**:
 

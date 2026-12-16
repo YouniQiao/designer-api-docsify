@@ -6,7 +6,7 @@ typedef struct OH_AVRecorder_Range {...} OH_AVRecorder_Range
 
 ## Overview
 
-Defines the value range of AVRecorder parameters (such as the bit rate and frame rate) to limit the configurable range of recording parameters. You can use the [OH_AVRecorder_GetAvailableEncoder][OH_AVRecorder_GetAvailableEncoder](capi-avrecorder-h.md#oh_avrecorder_getavailableencoder) API to obtain the value range of encoder parameters and set the parameter values within the range from **min** to **max** to ensure that the configuration is valid.
+Defines the value range of AVRecorder parameters (such as the bit rate and frame rate) to limit the configurable range of recording parameters. You can use the [OH_AVRecorder_GetAvailableEncoder][OH_AVRecorder_GetAvailableEncoder()](capi-avrecorder-h.md#oh_avrecorder_getavailableencoder) API to obtain the value range of encoder parameters and set the parameter values within the range from **min** to **max** to ensure that the configuration is valid.
 
 <!--Device-struct OH_AVRecorder_Range {...}--><!--Device-struct OH_AVRecorder_Range {...}-End-->
 

@@ -2654,6 +2654,85 @@ Sets the playback speed.
 audioRenderer.setSpeed(1.5);
 ```
 
+## setSystemFadeInEnabled
+
+```TypeScript
+setSystemFadeInEnabled(enabled: boolean): void
+```
+
+Enables or disables the system fade-in effect of the audio stream when the system audio focus is paused and the playback resumes.
+
+When the audio stream is paused due to focus preemption and resumes playback after focus is restored, the system fade-in effect causes the volume to gradient from 0 to the target volume.
+
+The default value is true. After the application process is restarted, the status is reset to the default value.
+
+> **Note:** 
+> 
+> - This interface must be called before [start](#start).
+> - This interface takes effect only when the audio stream is interrupted. It is used to control the fade-in effect of the audio stream. After the interface is disabled, the fade-in effect is not generated when the audio stream is resumed.
+> - If this interface and [setSystemFadeInEnabled](arkts-audio-audio-audiosessionmanager-i.md#setsystemfadeinenabled) are invoked at the same time, the settings of this interface take effect first.
+> - If the application has called [setVolumeWithRamp](#setvolumewithramp), the system fade-in effect is automatically disabled regardless of the value of this setting.
+> - Whether the fade-in feature is supported is determined by the system. In scenarios not supported by the system, this feature cannot be enabled even if enabled is set to true.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioRenderer-setSystemFadeInEnabled(enabled: boolean): void--><!--Device-AudioRenderer-setSystemFadeInEnabled(enabled: boolean): void-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Renderer
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| enabled | boolean | Yes | Indicates whether to enable the system fade-in effect. The value true indicates that the function is enabled, and the value false indicates that the function is disabled. The default value is true. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [6800103](../errorcode-audio.md#6800103-unsupported-state) | State error. Operation is not permitted at current state. Possible causes: <br>1. The current audio stream is running; <br>2. The current stream type does not support the fade-in effect. |
+
+## setSystemFadeOutEnabled
+
+```TypeScript
+setSystemFadeOutEnabled(enabled: boolean): void
+```
+
+Enables or disables the system fade-out effect of the audio stream when the system audio focus is interrupted or the audio stream is paused.
+
+When the audio focus is interrupted, the system fade effect will cause the volume to fade from the current value to 0.
+
+The default value is true. After the application process is restarted, the status is reset to the default value.
+
+> **Note:** 
+> - This interface must be called before [start](#start).
+> - This API takes effect only when the audio stream is interrupted. It is used to control the fade-out effect of the interrupted party. After the function is disabled, the fade-out effect is not generated on the interrupted party.
+> - If this interface and [setSystemFadeOutEnabled](arkts-audio-audio-audiosessionmanager-i.md#setsystemfadeoutenabled) are invoked at the same time, the settings of this interface take effect first.
+> - If the application has called [setVolumeWithRamp](#setvolumewithramp), the system fade-out effect is automatically disabled regardless of the value of this setting.
+> - Whether the fade-out feature is supported is determined by the system. In scenarios not supported by the system, this feature cannot be enabled even if enabled is set to true.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioRenderer-setSystemFadeOutEnabled(enabled: boolean): void--><!--Device-AudioRenderer-setSystemFadeOutEnabled(enabled: boolean): void-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Renderer
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| enabled | boolean | Yes | Indicates whether to enable the system fade-out effect. The value true indicates that the function is enabled, and the value false indicates that the function is disabled. The default value is true. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [6800103](../errorcode-audio.md#6800103-unsupported-state) | State error. Operation is not permitted at current state. Possible causes: <br>1. The current audio stream is running; <br>2. The current stream type does not support the fade-out effect. |
+
 ## setVolume
 
 ```TypeScript

@@ -26,7 +26,7 @@
 
 | 名称 | 描述 |
 | -- | -- |
-| [Image_ErrorCode OH_ImageSourceNative_SetSvgResourceLimitLevel(OH_ImageSourceNative \*source, OH_ImageSource_SVGResourceLimitLevel level)（系统接口）](#oh_imagesourcenative_setsvgresourcelimitlevel) | 设置图像源的SVG资源限制级别。 仅对SVG格式图片生效。对于非SVG图片，此函数无效果。 必须在[OH_ImageSourceNative_CreatePixelmap](capi-image-source-native-h.md#oh_imagesourcenative_createpixelmap)之前调用，以确保限制在DOM解析和渲染阶段均生效。<br>**系统接口：** 此接口为系统接口。 |
+| [Image_ErrorCode OH_ImageSourceNative_SetSvgResourceLimitLevel(OH_ImageSourceNative \*source, OH_ImageSource_SVGResourceLimitLevel level)（系统接口）](#oh_imagesourcenative_setsvgresourcelimitlevel) | 设置图像源的SVG资源限制级别。 仅对SVG格式图片生效。对于非SVG图片，此函数无效果。 必须在[OH_ImageSourceNative_CreatePixelmap()](capi-image-source-native-h.md#oh_imagesourcenative_createpixelmap)之前调用，以确保限制在DOM解析和渲染阶段均生效。<br>**系统接口：** 此接口为系统接口。 |
 | [Image_ErrorCode OH_ImageSourceNative_GetSvgResourceLimitLevel(OH_ImageSourceNative \*source, OH_ImageSource_SVGResourceLimitLevel \*level)（系统接口）](#oh_imagesourcenative_getsvgresourcelimitlevel) | 获取图像源的SVG资源限制级别。<br>**系统接口：** 此接口为系统接口。 |
 | [Image_ErrorCode OH_DecodingOptionsForPicture_GetNeedsDecodeDfxData(OH_DecodingOptionsForPicture \*options, bool \*needsDecodeDfxData)（系统接口）](#oh_decodingoptionsforpicture_getneedsdecodedfxdata) | 获取解码选项中的needsDecodeDfxData参数。<br>**系统接口：** 此接口为系统接口。 |
 | [Image_ErrorCode OH_DecodingOptionsForPicture_SetNeedsDecodeDfxData(OH_DecodingOptionsForPicture \*options, bool needsDecodeDfxData)（系统接口）](#oh_decodingoptionsforpicture_setneedsdecodedfxdata) | 设置解码选项中的needsDecodeDfxData参数。<br>**系统接口：** 此接口为系统接口。 |
@@ -74,7 +74,7 @@ Image_ErrorCode OH_ImageSourceNative_SetSvgResourceLimitLevel(OH_ImageSourceNati
 
 **描述：**
 
-设置图像源的SVG资源限制级别。 仅对SVG格式图片生效。对于非SVG图片，此函数无效果。 必须在[OH_ImageSourceNative_CreatePixelmap](capi-image-source-native-h.md#oh_imagesourcenative_createpixelmap)之前调用，以确保限制在DOM解析和渲染阶段均生效。
+设置图像源的SVG资源限制级别。 仅对SVG格式图片生效。对于非SVG图片，此函数无效果。 必须在[OH_ImageSourceNative_CreatePixelmap()](capi-image-source-native-h.md#oh_imagesourcenative_createpixelmap)之前调用，以确保限制在DOM解析和渲染阶段均生效。
 
 <!--Device-Image_ErrorCode OH_ImageSourceNative_SetSvgResourceLimitLevel(OH_ImageSourceNative *source, OH_ImageSource_SVGResourceLimitLevel level)--><!--Device-Image_ErrorCode OH_ImageSourceNative_SetSvgResourceLimitLevel(OH_ImageSourceNative *source, OH_ImageSource_SVGResourceLimitLevel level)-End-->
 
@@ -330,7 +330,7 @@ Image_ErrorCode OH_ImageSourceNative_ReadImageMetadataByType(OH_ImageSourceNativ
 
 **起始版本：** 26.0.0
 
-**资源释放：** [OH_PictureMetadatas_Release](capi-image-common-h-sys.md#oh_picturemetadatas_release)
+**资源释放：** [OH_PictureMetadatas_Release()](capi-image-common-h-sys.md#oh_picturemetadatas_release)
 
 **系统接口：** 此接口为系统接口。
 

@@ -44,7 +44,7 @@ Declare audio stream related interfaces for input type.
 | [typedef void (\*OH_AudioCapturer_OnPlaybackCaptureStartCallback)(OH_AudioCapturer\* capturer, void\* userData, OH_AudioStream_PlaybackCaptureStartState state)](#oh_audiocapturer_onplaybackcapturestartcallback) | OH_AudioCapturer_OnPlaybackCaptureStartCallback | Callback function to get playback capture start result. |
 | [OH_AudioStream_Result OH_AudioCapturer_RequestPlaybackCaptureStart(OH_AudioCapturer\* capturer, OH_AudioCapturer_OnPlaybackCaptureStartCallback callback, void\* userData)](#oh_audiocapturer_requestplaybackcapturestart) | - | Asynchronously request to start the playback capture stream. This function is non-blocking, which means system will continue to process user authorization and stream starting when receiving the start request. And the final result will be returned by callback. |
 | [OH_AudioStream_Result OH_AudioCapturer_SetMuteHint(OH_AudioCapturer\* capturer, bool mute)](#oh_audiocapturer_setmutehint) | - | Sets recording mute state to audio system. This method is used as a hint for power optimization, it does not mute the recording stream, only affects internal processing strategy. Audio system may disable some recording effects when application notifies its muted state to system. Mute hint state can only be set when current stream is in running state. |
-| [OH_AudioStream_Result OH_AudioCapturer_SetIndependentAudioSessionStrategy(OH_AudioCapturer\* capturer, const OH_AudioSession_Strategy\* strategy, uint32_t behavior)](#oh_audiocapturer_setindependentaudiosessionstrategy) | - | Configure audio session strategy and behavior parameters to adjust the focus preemption policy. Each time you call this interface to set parameters, you need to call the interface [OH_AudioCapturer_Start](capi-native-audiocapturer-h.md#oh_audiocapturer_start) again for the settings to take effect. |
+| [OH_AudioStream_Result OH_AudioCapturer_SetIndependentAudioSessionStrategy(OH_AudioCapturer\* capturer, const OH_AudioSession_Strategy\* strategy, uint32_t behavior)](#oh_audiocapturer_setindependentaudiosessionstrategy) | - | Configure audio session strategy and behavior parameters to adjust the focus preemption policy. Each time you call this interface to set parameters, you need to call the interface [OH_AudioCapturer_Start()](capi-native-audiocapturer-h.md#oh_audiocapturer_start) again for the settings to take effect. |
 | [typedef void (\*OH_AudioCapturer_SensitiveRecordPermitCallback)(OH_AudioCapturer\* capturer, void\* userData, bool isPermitted)](#oh_audiocapturer_sensitiverecordpermitcallback) | OH_AudioCapturer_SensitiveRecordPermitCallback | Callback used to receive when the sensitive warning message playback for cellular call recording is finished. The application must wait for the permitted result before starting cellular call recording. |
 | [OH_AudioStream_Result OH_AudioCapturer_SetNoiseReductionMode(OH_AudioCapturer\* capturer, OH_AudioNoiseReductionMode noiseReductionMode)](#oh_audiocapturer_setnoisereductionmode) | - | Sets noise reduction mode for current audio capturer. The supported mode should be obtained by getSupportedNoiseReductionModes. The actual effect may vary from different audio devices, and will be invalid when there are multiple direct streams running simultaneously. The mode can only be changed in created and stopped state. |
 | [OH_AudioStream_Result OH_AudioCapturer_GetNoiseReductionMode(OH_AudioCapturer\* capturer, OH_AudioNoiseReductionMode\* noiseReductionMode)](#oh_audiocapturer_getnoisereductionmode) | - | Gets the noise reduction mode for current audio capturer. The mode will only consider the default and setted status, audio input device and stream concurrency will not be considered. |
@@ -742,7 +742,7 @@ Callback function to get playback capture start result.
 | Parameter | Description |
 | -- | -- |
 | [OH_AudioCapturer](capi-ohaudio-oh-audiocapturerstruct.md)\* capturer | Pointer to the AudioCapturer instance that triggers the callback. |
-| void\* userData | Pointer to the user data passed when setting the callback via [OH_AudioCapturer_RequestPlaybackCaptureStart](capi-native-audiocapturer-h.md#oh_audiocapturer_requestplaybackcapturestart). |
+| void\* userData | Pointer to the user data passed when setting the callback via [OH_AudioCapturer_RequestPlaybackCaptureStart()](capi-native-audiocapturer-h.md#oh_audiocapturer_requestplaybackcapturestart). |
 | [OH_AudioStream_PlaybackCaptureStartState](capi-native-audiostream-base-h.md#oh_audiostream_playbackcapturestartstate) state | The final state to describe whether start request is successful. |
 
 ### OH_AudioCapturer_RequestPlaybackCaptureStart()
@@ -765,7 +765,7 @@ Asynchronously request to start the playback capture stream.This function is non
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioCapturer](capi-ohaudio-oh-audiocapturerstruct.md)\* capturer | reference created by [OH_AudioStreamBuilder_GenerateCapturer](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_generatecapturer) |
+| [OH_AudioCapturer](capi-ohaudio-oh-audiocapturerstruct.md)\* capturer | reference created by [OH_AudioStreamBuilder_GenerateCapturer()](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_generatecapturer) |
 | [OH_AudioCapturer_OnPlaybackCaptureStartCallback](capi-native-audiocapturer-h.md#oh_audiocapturer_onplaybackcapturestartcallback) callback | Callback function used to receive the final result of start request. |
 | void\* userData | Pointer to an application data structure that will be passed to the callback functions. |
 
@@ -812,7 +812,7 @@ OH_AudioStream_Result OH_AudioCapturer_SetIndependentAudioSessionStrategy(OH_Aud
 
 **Description**
 
-Configure audio session strategy and behavior parameters to adjust the focus preemption policy. Each time you call this interface to set parameters, you need to call the interface [OH_AudioCapturer_Start](capi-native-audiocapturer-h.md#oh_audiocapturer_start) again for the settings to take effect.
+Configure audio session strategy and behavior parameters to adjust the focus preemption policy. Each time you call this interface to set parameters, you need to call the interface [OH_AudioCapturer_Start()](capi-native-audiocapturer-h.md#oh_audiocapturer_start) again for the settings to take effect.
 
 <!--Device-OH_AudioStream_Result OH_AudioCapturer_SetIndependentAudioSessionStrategy(OH_AudioCapturer* capturer, const OH_AudioSession_Strategy* strategy, uint32_t behavior)--><!--Device-OH_AudioStream_Result OH_AudioCapturer_SetIndependentAudioSessionStrategy(OH_AudioCapturer* capturer, const OH_AudioSession_Strategy* strategy, uint32_t behavior)-End-->
 
@@ -854,8 +854,8 @@ Callback used to receive when the sensitive warning message playback for cellula
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioCapturer](capi-ohaudio-oh-audiocapturerstruct.md)\* capturer | The pointer to the [OH_AudioCapturer](capi-ohaudio-oh-audiocapturerstruct.md) object created by [OH_AudioStreamBuilder_GenerateCapturer](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_generatecapturer). |
-| void\* userData | The pointer to user data which is set in [OH_AudioStreamBuilder_SetSensitiveRecordPermitCallback](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_setsensitiverecordpermitcallback). |
+| [OH_AudioCapturer](capi-ohaudio-oh-audiocapturerstruct.md)\* capturer | The pointer to the [OH_AudioCapturer](capi-ohaudio-oh-audiocapturerstruct.md) object created by [OH_AudioStreamBuilder_GenerateCapturer()](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_generatecapturer). |
+| void\* userData | The pointer to user data which is set in [OH_AudioStreamBuilder_SetSensitiveRecordPermitCallback()](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_setsensitiverecordpermitcallback). |
 | bool isPermitted | Indicates whether the sensitive warning message playback is finished. If the result is true, the recording can start, otherwise the recording is not permitted. |
 
 ### OH_AudioCapturer_SetNoiseReductionMode()
@@ -878,7 +878,7 @@ Sets noise reduction mode for current audio capturer. The supported mode should 
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioCapturer](capi-ohaudio-oh-audiocapturerstruct.md)\* capturer | [in] Pointer to the audio capturer created by [OH_AudioStreamBuilder_GenerateCapturer](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_generatecapturer). |
+| [OH_AudioCapturer](capi-ohaudio-oh-audiocapturerstruct.md)\* capturer | [in] Pointer to the audio capturer created by [OH_AudioStreamBuilder_GenerateCapturer()](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_generatecapturer). |
 | OH_AudioNoiseReductionMode noiseReductionMode | [in] The noise reduction mode to set. |
 
 **Returns**:
@@ -907,7 +907,7 @@ Gets the noise reduction mode for current audio capturer. The mode will only con
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioCapturer](capi-ohaudio-oh-audiocapturerstruct.md)\* capturer | [in] Pointer to the audio capturer created by [OH_AudioStreamBuilder_GenerateCapturer](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_generatecapturer). |
+| [OH_AudioCapturer](capi-ohaudio-oh-audiocapturerstruct.md)\* capturer | [in] Pointer to the audio capturer created by [OH_AudioStreamBuilder_GenerateCapturer()](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_generatecapturer). |
 | OH_AudioNoiseReductionMode\* noiseReductionMode | [out] Pointer to get the input noise reduction mode, the default value is [AUDIO_NOISE_REDUCTION_MODE_FIDELITY](capi-native-audio-common-h.md#oh_audionoisereductionmode). |
 
 **Returns**:
@@ -936,7 +936,7 @@ Gets all the supported noise reduction modes for current device platform. Curren
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioCapturer](capi-ohaudio-oh-audiocapturerstruct.md)\* capturer | [in] Pointer to the audio capturer created by [OH_AudioStreamBuilder_GenerateCapturer](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_generatecapturer). |
+| [OH_AudioCapturer](capi-ohaudio-oh-audiocapturerstruct.md)\* capturer | [in] Pointer to the audio capturer created by [OH_AudioStreamBuilder_GenerateCapturer()](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_generatecapturer). |
 | OH_AudioNoiseReductionMode\* noiseReductionModeArray | [out] Pointer to a user-allocated array to get the supported noise reduction modes, at least [AUDIO_NOISE_REDUCTION_MODE_FIDELITY](capi-native-audio-common-h.md#oh_audionoisereductionmode) is supported. |
 | uint32_t inModeArraySize | [in] The allocated size of the 'noiseReductionModeArray' input parameter, it is recommanded to allocate a larger size, such as 20, to adapt the new modes in the future. |
 | uint32_t \*outModeArraySize | [out] Pointer to get the actual modes size. When the supported modes size is larger than 'inModeArraySize', only part of the modes will be filled into 'noiseReductionModeArray', and the 'outModeArraySize' will be equal to 'inModeArraySize'. |

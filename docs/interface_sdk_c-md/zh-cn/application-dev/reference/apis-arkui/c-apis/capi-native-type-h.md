@@ -74,7 +74,7 @@
 | [ArkUI_LinearGradientDirection](#arkui_lineargradientdirection) | ArkUI_LinearGradientDirection | Enumerates the gradient directions. |
 | [ArkUI_TransitionEdge](#arkui_transitionedge) | ArkUI_TransitionEdge | Enumerates the slide-in and slide-out positions of the component from the screen edge during transition. |
 | [ArkUI_BlendApplyType](#arkui_blendapplytype) | ArkUI_BlendApplyType | Defines how the specified blend mode is applied. |
-| [ArkUI_FinishCallbackType](#arkui_finishcallbacktype) | ArkUI_FinishCallbackType | 在动画中定义[OH_ArkUI_AnimatorOption_RegisterOnFinishCallback](capi-native-animate-h.md#oh_arkui_animatoroption_registeronfinishcallback)回调的类型。 |
+| [ArkUI_FinishCallbackType](#arkui_finishcallbacktype) | ArkUI_FinishCallbackType | 在动画中定义[OH_ArkUI_AnimatorOption_RegisterOnFinishCallback()](capi-native-animate-h.md#oh_arkui_animatoroption_registeronfinishcallback)回调的类型。 |
 | [ArkUI_LengthMetricUnit](#arkui_lengthmetricunit) | ArkUI_LengthMetricUnit | Enumerates the component units. |
 | [ArkUI_RenderFit](#arkui_renderfit) | ArkUI_RenderFit | Enumerates the render fit. |
 | [ArkUI_SwiperIndicatorType](#arkui_swiperindicatortype) | ArkUI_SwiperIndicatorType | Define the navigation indicator type of the swiper. |
@@ -144,8 +144,8 @@
 | [uint32_t OH_ArkUI_SwiperIndicator_GetSelectedColor(ArkUI_SwiperIndicator\* indicator)](#oh_arkui_swiperindicator_getselectedcolor) | - | Obtains the color of the selected dot for the dot navigation indicator. |
 | [int32_t OH_ArkUI_SwiperIndicator_SetMaxDisplayCount(ArkUI_SwiperIndicator\* indicator, int32_t maxDisplayCount)](#oh_arkui_swiperindicator_setmaxdisplaycount) | - | Sets the number of maxDisplayCount for the dot navigation indicator. |
 | [int32_t OH_ArkUI_SwiperIndicator_GetMaxDisplayCount(ArkUI_SwiperIndicator\* indicator)](#oh_arkui_swiperindicator_getmaxdisplaycount) | - | Obtains the number of maxDisplayCount for the dot navigation indicator. |
-| [void OH_ArkUI_SwiperIndicator_SetIgnoreSizeOfBottom(ArkUI_SwiperIndicator\* indicator, int32_t ignoreSize)](#oh_arkui_swiperindicator_setignoresizeofbottom) | - | Sets whether to ignore the size of the indicator for [OH_ArkUI_SwiperIndicator_SetBottomPosition](capi-native-type-h.md#oh_arkui_swiperindicator_setbottomposition). |
-| [int32_t OH_ArkUI_SwiperIndicator_GetIgnoreSizeOfBottom(ArkUI_SwiperIndicator\* indicator)](#oh_arkui_swiperindicator_getignoresizeofbottom) | - | Obtains whether to ignore the size of the indicator for [OH_ArkUI_SwiperIndicator_SetBottomPosition](capi-native-type-h.md#oh_arkui_swiperindicator_setbottomposition). |
+| [void OH_ArkUI_SwiperIndicator_SetIgnoreSizeOfBottom(ArkUI_SwiperIndicator\* indicator, int32_t ignoreSize)](#oh_arkui_swiperindicator_setignoresizeofbottom) | - | Sets whether to ignore the size of the indicator for [OH_ArkUI_SwiperIndicator_SetBottomPosition()](capi-native-type-h.md#oh_arkui_swiperindicator_setbottomposition). |
+| [int32_t OH_ArkUI_SwiperIndicator_GetIgnoreSizeOfBottom(ArkUI_SwiperIndicator\* indicator)](#oh_arkui_swiperindicator_getignoresizeofbottom) | - | Obtains whether to ignore the size of the indicator for [OH_ArkUI_SwiperIndicator_SetBottomPosition()](capi-native-type-h.md#oh_arkui_swiperindicator_setbottomposition). |
 | [void OH_ArkUI_SwiperIndicator_SetSpace(ArkUI_SwiperIndicator\* indicator, float space)](#oh_arkui_swiperindicator_setspace) | - | Sets the space between the dots of the navigation indicator. |
 | [float OH_ArkUI_SwiperIndicator_GetSpace(ArkUI_SwiperIndicator\* indicator)](#oh_arkui_swiperindicator_getspace) | - | Obtains the space between the dots of the navigation indicator. |
 | [ArkUI_SwiperDigitIndicator \*OH_ArkUI_SwiperDigitIndicator_Create()](#oh_arkui_swiperdigitindicator_create) | - | Creates a digital indicator. |
@@ -170,8 +170,8 @@
 | [void OH_ArkUI_SwiperDigitIndicator_SetSelectedFontWeight(ArkUI_SwiperDigitIndicator \*indicator, ArkUI_FontWeight selectedFontWeight)](#oh_arkui_swiperdigitindicator_setselectedfontweight) | - | Sets the font weight of selected index in the digital indicator. |
 | [ArkUI_FontWeight OH_ArkUI_SwiperDigitIndicator_GetSelectedFontWeight(ArkUI_SwiperDigitIndicator\* indicator)](#oh_arkui_swiperdigitindicator_getselectedfontweight) | - | Gets the font weight of selected index in the digital indicator. |
 | [void OH_ArkUI_SwiperDigitIndicator_Destroy(ArkUI_SwiperDigitIndicator \*indicator)](#oh_arkui_swiperdigitindicator_destroy) | - | Destroys the digital indicator. |
-| [void OH_ArkUI_SwiperDigitIndicator_SetIgnoreSizeOfBottom(ArkUI_SwiperDigitIndicator\* indicator, int32_t ignoreSize)](#oh_arkui_swiperdigitindicator_setignoresizeofbottom) | - | Sets whether to ignore the size of the indicator for [OH_ArkUI_SwiperDigitIndicator_SetBottomPosition](capi-native-type-h.md#oh_arkui_swiperdigitindicator_setbottomposition). |
-| [int32_t OH_ArkUI_SwiperDigitIndicator_GetIgnoreSizeOfBottom(ArkUI_SwiperDigitIndicator\* indicator)](#oh_arkui_swiperdigitindicator_getignoresizeofbottom) | - | Obtains whether to ignore the size of the indicator for [OH_ArkUI_SwiperDigitIndicator_SetBottomPosition](capi-native-type-h.md#oh_arkui_swiperdigitindicator_setbottomposition). |
+| [void OH_ArkUI_SwiperDigitIndicator_SetIgnoreSizeOfBottom(ArkUI_SwiperDigitIndicator\* indicator, int32_t ignoreSize)](#oh_arkui_swiperdigitindicator_setignoresizeofbottom) | - | Sets whether to ignore the size of the indicator for [OH_ArkUI_SwiperDigitIndicator_SetBottomPosition()](capi-native-type-h.md#oh_arkui_swiperdigitindicator_setbottomposition). |
+| [int32_t OH_ArkUI_SwiperDigitIndicator_GetIgnoreSizeOfBottom(ArkUI_SwiperDigitIndicator\* indicator)](#oh_arkui_swiperdigitindicator_getignoresizeofbottom) | - | Obtains whether to ignore the size of the indicator for [OH_ArkUI_SwiperDigitIndicator_SetBottomPosition()](capi-native-type-h.md#oh_arkui_swiperdigitindicator_setbottomposition). |
 | [ArkUI_SwiperArrowStyle \*OH_ArkUI_SwiperArrowStyle_Create()](#oh_arkui_swiperarrowstyle_create) | - | Creates a arrow style for swiper. |
 | [void OH_ArkUI_SwiperArrowStyle_SetShowBackground(ArkUI_SwiperArrowStyle \*arrowStyle, int32_t showBackground)](#oh_arkui_swiperarrowstyle_setshowbackground) | - | Sets whether to show the background for the arrow. |
 | [int32_t OH_ArkUI_SwiperArrowStyle_GetShowBackground(ArkUI_SwiperArrowStyle\* arrowStyle)](#oh_arkui_swiperarrowstyle_getshowbackground) | - | Gets whether to show the background for the arrow. |
@@ -1061,7 +1061,7 @@ enum ArkUI_FinishCallbackType
 
 **描述：**
 
-在动画中定义[OH_ArkUI_AnimatorOption_RegisterOnFinishCallback](capi-native-animate-h.md#oh_arkui_animatoroption_registeronfinishcallback)回调的类型。
+在动画中定义[OH_ArkUI_AnimatorOption_RegisterOnFinishCallback()](capi-native-animate-h.md#oh_arkui_animatoroption_registeronfinishcallback)回调的类型。
 
 <!--Device-enum ArkUI_FinishCallbackType--><!--Device-enum ArkUI_FinishCallbackType-End-->
 
@@ -2697,7 +2697,7 @@ void OH_ArkUI_SwiperIndicator_SetIgnoreSizeOfBottom(ArkUI_SwiperIndicator* indic
 
 **描述：**
 
-Sets whether to ignore the size of the indicator for [OH_ArkUI_SwiperIndicator_SetBottomPosition](capi-native-type-h.md#oh_arkui_swiperindicator_setbottomposition).
+Sets whether to ignore the size of the indicator for [OH_ArkUI_SwiperIndicator_SetBottomPosition()](capi-native-type-h.md#oh_arkui_swiperindicator_setbottomposition).
 
 <!--Device-void OH_ArkUI_SwiperIndicator_SetIgnoreSizeOfBottom(ArkUI_SwiperIndicator* indicator, int32_t ignoreSize)--><!--Device-void OH_ArkUI_SwiperIndicator_SetIgnoreSizeOfBottom(ArkUI_SwiperIndicator* indicator, int32_t ignoreSize)-End-->
 
@@ -2720,7 +2720,7 @@ int32_t OH_ArkUI_SwiperIndicator_GetIgnoreSizeOfBottom(ArkUI_SwiperIndicator* in
 
 **描述：**
 
-Obtains whether to ignore the size of the indicator for [OH_ArkUI_SwiperIndicator_SetBottomPosition](capi-native-type-h.md#oh_arkui_swiperindicator_setbottomposition).
+Obtains whether to ignore the size of the indicator for [OH_ArkUI_SwiperIndicator_SetBottomPosition()](capi-native-type-h.md#oh_arkui_swiperindicator_setbottomposition).
 
 <!--Device-int32_t OH_ArkUI_SwiperIndicator_GetIgnoreSizeOfBottom(ArkUI_SwiperIndicator* indicator)--><!--Device-int32_t OH_ArkUI_SwiperIndicator_GetIgnoreSizeOfBottom(ArkUI_SwiperIndicator* indicator)-End-->
 
@@ -3353,7 +3353,7 @@ void OH_ArkUI_SwiperDigitIndicator_SetIgnoreSizeOfBottom(ArkUI_SwiperDigitIndica
 
 **描述：**
 
-Sets whether to ignore the size of the indicator for [OH_ArkUI_SwiperDigitIndicator_SetBottomPosition](capi-native-type-h.md#oh_arkui_swiperdigitindicator_setbottomposition).
+Sets whether to ignore the size of the indicator for [OH_ArkUI_SwiperDigitIndicator_SetBottomPosition()](capi-native-type-h.md#oh_arkui_swiperdigitindicator_setbottomposition).
 
 <!--Device-void OH_ArkUI_SwiperDigitIndicator_SetIgnoreSizeOfBottom(ArkUI_SwiperDigitIndicator* indicator, int32_t ignoreSize)--><!--Device-void OH_ArkUI_SwiperDigitIndicator_SetIgnoreSizeOfBottom(ArkUI_SwiperDigitIndicator* indicator, int32_t ignoreSize)-End-->
 
@@ -3376,7 +3376,7 @@ int32_t OH_ArkUI_SwiperDigitIndicator_GetIgnoreSizeOfBottom(ArkUI_SwiperDigitInd
 
 **描述：**
 
-Obtains whether to ignore the size of the indicator for [OH_ArkUI_SwiperDigitIndicator_SetBottomPosition](capi-native-type-h.md#oh_arkui_swiperdigitindicator_setbottomposition).
+Obtains whether to ignore the size of the indicator for [OH_ArkUI_SwiperDigitIndicator_SetBottomPosition()](capi-native-type-h.md#oh_arkui_swiperdigitindicator_setbottomposition).
 
 <!--Device-int32_t OH_ArkUI_SwiperDigitIndicator_GetIgnoreSizeOfBottom(ArkUI_SwiperDigitIndicator* indicator)--><!--Device-int32_t OH_ArkUI_SwiperDigitIndicator_GetIgnoreSizeOfBottom(ArkUI_SwiperDigitIndicator* indicator)-End-->
 
@@ -9696,7 +9696,7 @@ typedef void (*OH_ArkUI_PickForResultCallback)(int32_t errCode, const OH_ArkUI_P
 | 参数项 | 描述 |
 | -- | -- |
 | int32_t errCode | [in] 错误码，取值同ArkUI_ErrorCode枚举。[ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode)表示成功；其他值表示失败。 |
-| [const OH_ArkUI_PickedColorInfo](capi-arkui-nativemodule-oh-arkui-pickedcolorinfo.md) \*result | [in] 指向取色结果的指针。仅在回调执行期间有效，回调返回后不可保留。 当errCode不为[ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode)时，该参数为空指针。 请通过[OH_ArkUI_PickedColorInfo](capi-arkui-nativemodule-oh-arkui-pickedcolorinfo.md)的getter函数获取颜色分量，如[OH_ArkUI_PickedColorInfo_GetAlpha](capi-native-type-h.md#oh_arkui_pickedcolorinfo_getalpha)。 |
+| [const OH_ArkUI_PickedColorInfo](capi-arkui-nativemodule-oh-arkui-pickedcolorinfo.md) \*result | [in] 指向取色结果的指针。仅在回调执行期间有效，回调返回后不可保留。 当errCode不为[ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode)时，该参数为空指针。 请通过[OH_ArkUI_PickedColorInfo](capi-arkui-nativemodule-oh-arkui-pickedcolorinfo.md)的getter函数获取颜色分量，如[OH_ArkUI_PickedColorInfo_GetAlpha()](capi-native-type-h.md#oh_arkui_pickedcolorinfo_getalpha)。 |
 
 ### OH_ArkUI_ColorPickerController_PickForResult()
 

@@ -78,18 +78,18 @@
 | [OH_Drawing_ErrorCode OH_Drawing_GetTypographyStyleAttributeBool(OH_Drawing_TypographyStyle\* style, OH_Drawing_TypographyStyleAttributeId id, bool\* value)](#oh_drawing_gettypographystyleattributebool) | 获取bool类型排版样式的属性。 |
 | [OH_Drawing_ErrorCode OH_Drawing_SetTypographyStyleAttributeDoubleArray(OH_Drawing_TypographyStyle\* style, OH_Drawing_TypographyStyleAttributeId id, double\* arrayValue, size_t arrayLength)](#oh_drawing_settypographystyleattributedoublearray) | 设置浮点数数组类型排版样式的属性。 |
 | [OH_Drawing_ErrorCode OH_Drawing_GetTypographyStyleAttributeDoubleArray(const OH_Drawing_TypographyStyle\* style, OH_Drawing_TypographyStyleAttributeId id, double\*\* arrayValue, size_t\* arrayLength)](#oh_drawing_gettypographystyleattributedoublearray) | 获取浮点数数组类型排版样式的属性。 |
-| [OH_Drawing_TypographyStyle\* OH_Drawing_CreateTypographyStyle(void)](#oh_drawing_createtypographystyle) | 创建指向OH_Drawing_TypographyStyle对象的指针。不再需要[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)时，请使用 [OH_Drawing_DestroyTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_destroytypographystyle)接口释放该对象的指针。 |
+| [OH_Drawing_TypographyStyle\* OH_Drawing_CreateTypographyStyle(void)](#oh_drawing_createtypographystyle) | 创建指向OH_Drawing_TypographyStyle对象的指针。不再需要[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)时，请使用 [OH_Drawing_DestroyTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_destroytypographystyle)接口释放该对象的指针。 |
 | [void OH_Drawing_DestroyTypographyStyle(OH_Drawing_TypographyStyle\* style)](#oh_drawing_destroytypographystyle) | 释放被OH_Drawing_TypographyStyle对象占据的内存。 |
 | [void OH_Drawing_SetTypographyTextDirection(OH_Drawing_TypographyStyle\* style, int direction)](#oh_drawing_settypographytextdirection) | 设置指定排版样式中的文本方向。 |
 | [void OH_Drawing_SetTypographyTextAlign(OH_Drawing_TypographyStyle\* style, int align)](#oh_drawing_settypographytextalign) | 设置文本对齐方式。 |
 | [void OH_Drawing_SetTypographyTextMaxLines(OH_Drawing_TypographyStyle\* style, int lineNumber)](#oh_drawing_settypographytextmaxlines) | 设置文本最大行数。 |
-| [OH_Drawing_TextStyle\* OH_Drawing_CreateTextStyle(void)](#oh_drawing_createtextstyle) | 创建指向OH_Drawing_TextStyle对象的指针。不再需要[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)时，请使用[OH_Drawing_DestroyTextStyle](capi-drawing-text-typography-h.md#oh_drawing_destroytextstyle) 接口释放该对象的指针。 |
+| [OH_Drawing_TextStyle\* OH_Drawing_CreateTextStyle(void)](#oh_drawing_createtextstyle) | 创建指向OH_Drawing_TextStyle对象的指针。不再需要[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)时，请使用[OH_Drawing_DestroyTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_destroytextstyle) 接口释放该对象的指针。 |
 | [void OH_Drawing_DestroyTextStyle(OH_Drawing_TextStyle\* style)](#oh_drawing_destroytextstyle) | 释放被OH_Drawing_TextStyle对象占据的内存。 |
 | [void OH_Drawing_SetTextStyleColor(OH_Drawing_TextStyle\* style, uint32_t color)](#oh_drawing_settextstylecolor) | 设置文本颜色。 |
 | [void OH_Drawing_SetTextStyleFontSize(OH_Drawing_TextStyle\* style, double fontSize)](#oh_drawing_settextstylefontsize) | 设置字号。 |
 | [void OH_Drawing_SetTextStyleFontWeight(OH_Drawing_TextStyle\* style, int fontWeight)](#oh_drawing_settextstylefontweight) | 设置字重。在<!--RP1-->OpenHarmony 6.1<!--RP1End-->之前，仅系统字体中的可变字体支持字重调节；从<!--RP1-->OpenHarmony 6.1<!--RP1End-->开始， 系统字体与三方注册字体中的可变字体均支持字重调节。非可变字体设置字重值小于semi-bold时字体粗细无变化，设置字重值大于等于semi-bold时可能会触发伪加粗效果。 |
 | [void OH_Drawing_SetTextStyleBaseLine(OH_Drawing_TextStyle\* style, int baseline)](#oh_drawing_settextstylebaseline) | 设置文本样式的字体基线位置。 |
-| [void OH_Drawing_SetTextStyleDecoration(OH_Drawing_TextStyle\* style, int decoration)](#oh_drawing_settextstyledecoration) | 设置指定文本样式中的装饰线类型，只能设置一个装饰线类型，添加多个需要使用[OH_Drawing_AddTextStyleDecoration](capi-drawing-text-typography-h.md#oh_drawing_addtextstyledecoration)。 |
+| [void OH_Drawing_SetTextStyleDecoration(OH_Drawing_TextStyle\* style, int decoration)](#oh_drawing_settextstyledecoration) | 设置指定文本样式中的装饰线类型，只能设置一个装饰线类型，添加多个需要使用[OH_Drawing_AddTextStyleDecoration()](capi-drawing-text-typography-h.md#oh_drawing_addtextstyledecoration)。 |
 | [void OH_Drawing_AddTextStyleDecoration(OH_Drawing_TextStyle\* style, int decoration)](#oh_drawing_addtextstyledecoration) | 新增指定装饰，可同时显示多种装饰线。 |
 | [void OH_Drawing_RemoveTextStyleDecoration(OH_Drawing_TextStyle\* style, int decoration)](#oh_drawing_removetextstyledecoration) | 删除指定装饰。 |
 | [void OH_Drawing_SetTextStyleDecorationColor(OH_Drawing_TextStyle\* style, uint32_t color)](#oh_drawing_settextstyledecorationcolor) | 设置指定文本样式中的装饰线颜色。如果不调用该接口或者设置color为0时，装饰线颜色跟随文本颜色。 |
@@ -105,31 +105,31 @@
 | [void OH_Drawing_TextStyleGetBackgroundBrush(OH_Drawing_TextStyle\* style, OH_Drawing_Brush\* backgroundBrush)](#oh_drawing_textstylegetbackgroundbrush) | 返回设置的背景色画刷。 |
 | [void OH_Drawing_SetTextStyleBackgroundPen(OH_Drawing_TextStyle\* style, OH_Drawing_Pen\* backgroundPen)](#oh_drawing_settextstylebackgroundpen) | 设置指定文本样式中的背景色画笔。 |
 | [void OH_Drawing_TextStyleGetBackgroundPen(OH_Drawing_TextStyle\* style, OH_Drawing_Pen\* backgroundPen)](#oh_drawing_textstylegetbackgroundpen) | 返回设置的背景色画笔。 |
-| [OH_Drawing_TypographyCreate\* OH_Drawing_CreateTypographyHandler(OH_Drawing_TypographyStyle\* style, OH_Drawing_FontCollection\* fontCollection)](#oh_drawing_createtypographyhandler) | 创建指向OH_Drawing_TypographyCreate对象的指针。不再需要[OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)时，请使用 [OH_Drawing_DestroyTypographyHandler](capi-drawing-text-typography-h.md#oh_drawing_destroytypographyhandler)接口释放该对象的指针。建议优先使用[OH_Drawing_CreateSharedFontCollection](capi-drawing-font-collection-h.md#oh_drawing_createsharedfontcollection)函数创建 [OH_Drawing_FontCollection](capi-drawing-oh-drawing-fontcollection.md)对象。 |
+| [OH_Drawing_TypographyCreate\* OH_Drawing_CreateTypographyHandler(OH_Drawing_TypographyStyle\* style, OH_Drawing_FontCollection\* fontCollection)](#oh_drawing_createtypographyhandler) | 创建指向OH_Drawing_TypographyCreate对象的指针。不再需要[OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)时，请使用 [OH_Drawing_DestroyTypographyHandler()](capi-drawing-text-typography-h.md#oh_drawing_destroytypographyhandler)接口释放该对象的指针。建议优先使用[OH_Drawing_CreateSharedFontCollection()](capi-drawing-font-collection-h.md#oh_drawing_createsharedfontcollection)函数创建 [OH_Drawing_FontCollection](capi-drawing-oh-drawing-fontcollection.md)对象。 |
 | [void OH_Drawing_DestroyTypographyHandler(OH_Drawing_TypographyCreate\* handler)](#oh_drawing_destroytypographyhandler) | 释放被OH_Drawing_TypographyCreate对象占据的内存。 |
 | [void OH_Drawing_TypographyHandlerPushTextStyle(OH_Drawing_TypographyCreate\* handler, OH_Drawing_TextStyle\* style)](#oh_drawing_typographyhandlerpushtextstyle) | 将指定文本样式压入文本样式栈，后续添加的文本总是会使用栈顶的文本样式。 |
 | [void OH_Drawing_TypographyHandlerAddText(OH_Drawing_TypographyCreate\* handler, const char\* text)](#oh_drawing_typographyhandleraddtext) | 设置文本内容。 |
 | [void OH_Drawing_TypographyHandlerPopTextStyle(OH_Drawing_TypographyCreate\* handler)](#oh_drawing_typographyhandlerpoptextstyle) | 从文本样式栈中弹出栈顶文本样式。 |
-| [OH_Drawing_Typography\* OH_Drawing_CreateTypography(OH_Drawing_TypographyCreate\* handler)](#oh_drawing_createtypography) | 创建指向OH_Drawing_Typography对象的指针。不再需要[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)时，请使用[OH_Drawing_DestroyTypography](capi-drawing-text-typography-h.md#oh_drawing_destroytypography) 接口释放该对象的指针。 |
+| [OH_Drawing_Typography\* OH_Drawing_CreateTypography(OH_Drawing_TypographyCreate\* handler)](#oh_drawing_createtypography) | 创建指向OH_Drawing_Typography对象的指针。不再需要[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)时，请使用[OH_Drawing_DestroyTypography()](capi-drawing-text-typography-h.md#oh_drawing_destroytypography) 接口释放该对象的指针。 |
 | [void OH_Drawing_DestroyTypography(OH_Drawing_Typography\* typography)](#oh_drawing_destroytypography) | 释放OH_Drawing_Typography对象占据的内存。 |
 | [void OH_Drawing_TypographyLayout(OH_Drawing_Typography\* typography, double maxWidth)](#oh_drawing_typographylayout) | 对排版对象进行布局计算，根据指定的最大宽度对文本进行换行。调用该接口后，排版对象的各项属性才可被正确获取。 |
-| [void OH_Drawing_TypographyPaint(OH_Drawing_Typography\* typography, OH_Drawing_Canvas\* canvas, double positionX, double positionY)](#oh_drawing_typographypaint) | 在指定位置绘制文本，从左上角开始绘制，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用并生效之后调用。 |
-| [void OH_Drawing_TypographyPaintOnPath(OH_Drawing_Typography\* typography, OH_Drawing_Canvas\* canvas, OH_Drawing_Path\* path, double hOffset, double vOffset)](#oh_drawing_typographypaintonpath) | 沿指定路径绘制文本，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用并生效之后调用。建议搭配 [OH_Drawing_SetTypographyTextMaxLines](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines)接口设置最大行为1行，避免因文本宽度超过排版宽度出现跨行重叠问题。 |
+| [void OH_Drawing_TypographyPaint(OH_Drawing_Typography\* typography, OH_Drawing_Canvas\* canvas, double positionX, double positionY)](#oh_drawing_typographypaint) | 在指定位置绘制文本，从左上角开始绘制，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用并生效之后调用。 |
+| [void OH_Drawing_TypographyPaintOnPath(OH_Drawing_Typography\* typography, OH_Drawing_Canvas\* canvas, OH_Drawing_Path\* path, double hOffset, double vOffset)](#oh_drawing_typographypaintonpath) | 沿指定路径绘制文本，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用并生效之后调用。建议搭配 [OH_Drawing_SetTypographyTextMaxLines()](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines)接口设置最大行为1行，避免因文本宽度超过排版宽度出现跨行重叠问题。 |
 | [OH_Drawing_RectSize OH_Drawing_TypographyLayoutWithConstraintsWithBuffer(OH_Drawing_Typography\* typography, OH_Drawing_RectSize constraintsRect, OH_Drawing_Array\*\* fitStrRangeArr, size_t\* fitStrRangeArrayLen)](#oh_drawing_typographylayoutwithconstraintswithbuffer) | 在约束矩形内布局文本。 |
 | [OH_Drawing_Range\* OH_Drawing_GetRangeByArrayIndex(OH_Drawing_Array\* array, size_t index)](#oh_drawing_getrangebyarrayindex) | 根据数组索引获取指向OH_Drawing_Range对象的指针。 |
 | [OH_Drawing_ErrorCode OH_Drawing_ReleaseArrayBuffer(OH_Drawing_Array\* array)](#oh_drawing_releasearraybuffer) | 释放[OH_Drawing_Array](capi-drawing-oh-drawing-array.md)对象占用的内存。 |
-| [double OH_Drawing_TypographyGetMaxWidth(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetmaxwidth) | 获取用户设置的排版宽度，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。 |
-| [double OH_Drawing_TypographyGetHeight(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetheight) | 获取排版对象整体的高度，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。 |
-| [double OH_Drawing_TypographyGetLongestLine(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetlongestline) | 获取排版对象最长行的宽度，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用，建议实际使用时将返回值向上取整。当文本内容为空时，返回0.0。 |
-| [double OH_Drawing_TypographyGetLongestLineWithIndent(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetlongestlinewithindent) | 获取排版对象最长行的宽度（该宽度包含当前行缩进的宽度），该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用，建议实际使用时将返回值向上取整。当文本内容为空时，返回0.0。 |
-| [double OH_Drawing_TypographyGetMinIntrinsicWidth(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetminintrinsicwidth) | 获取排版对象的最小固有宽度，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。 |
-| [double OH_Drawing_TypographyGetMaxIntrinsicWidth(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetmaxintrinsicwidth) | 获取排版对象的最大固有宽度，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。 |
-| [double OH_Drawing_TypographyGetAlphabeticBaseline(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetalphabeticbaseline) | 获取排版对象的字母基线位置，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。 |
-| [double OH_Drawing_TypographyGetIdeographicBaseline(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetideographicbaseline) | 获取排版对象的表意文字基线位置，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。 |
+| [double OH_Drawing_TypographyGetMaxWidth(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetmaxwidth) | 获取用户设置的排版宽度，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。 |
+| [double OH_Drawing_TypographyGetHeight(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetheight) | 获取排版对象整体的高度，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。 |
+| [double OH_Drawing_TypographyGetLongestLine(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetlongestline) | 获取排版对象最长行的宽度，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用，建议实际使用时将返回值向上取整。当文本内容为空时，返回0.0。 |
+| [double OH_Drawing_TypographyGetLongestLineWithIndent(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetlongestlinewithindent) | 获取排版对象最长行的宽度（该宽度包含当前行缩进的宽度），该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用，建议实际使用时将返回值向上取整。当文本内容为空时，返回0.0。 |
+| [double OH_Drawing_TypographyGetMinIntrinsicWidth(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetminintrinsicwidth) | 获取排版对象的最小固有宽度，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。 |
+| [double OH_Drawing_TypographyGetMaxIntrinsicWidth(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetmaxintrinsicwidth) | 获取排版对象的最大固有宽度，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。 |
+| [double OH_Drawing_TypographyGetAlphabeticBaseline(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetalphabeticbaseline) | 获取排版对象的字母基线位置，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。 |
+| [double OH_Drawing_TypographyGetIdeographicBaseline(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetideographicbaseline) | 获取排版对象的表意文字基线位置，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。 |
 | [void OH_Drawing_TypographyHandlerAddPlaceholder(OH_Drawing_TypographyCreate\* handler, OH_Drawing_PlaceholderSpan\* span)](#oh_drawing_typographyhandleraddplaceholder) | 设置占位符。 |
-| [bool OH_Drawing_TypographyDidExceedMaxLines(OH_Drawing_Typography\* typography)](#oh_drawing_typographydidexceedmaxlines) | 获取排版对象中文本是否超过最大行，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用，如果没有通过 [OH_Drawing_SetTypographyTextMaxLines](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines)接口设置最大行，则返回false。 |
-| [OH_Drawing_TextBox\* OH_Drawing_TypographyGetRectsForRange(OH_Drawing_Typography\* typography, size_t start, size_t end, OH_Drawing_RectHeightStyle heightStyle, OH_Drawing_RectWidthStyle widthStyle)](#oh_drawing_typographygetrectsforrange) | 获取排版对象中指定范围内的文本框，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。不再需要[OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)时，请使用 [OH_Drawing_TypographyDestroyTextBox](capi-drawing-text-typography-h.md#oh_drawing_typographydestroytextbox)接口释放该对象的指针。 |
-| [OH_Drawing_TextBox\* OH_Drawing_TypographyGetRectsForPlaceholders(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetrectsforplaceholders) | 获取排版对象中占位符的文本框，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。不再需要[OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)时，请使用 [OH_Drawing_TypographyDestroyTextBox](capi-drawing-text-typography-h.md#oh_drawing_typographydestroytextbox)接口释放该对象的指针。 |
+| [bool OH_Drawing_TypographyDidExceedMaxLines(OH_Drawing_Typography\* typography)](#oh_drawing_typographydidexceedmaxlines) | 获取排版对象中文本是否超过最大行，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用，如果没有通过 [OH_Drawing_SetTypographyTextMaxLines()](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines)接口设置最大行，则返回false。 |
+| [OH_Drawing_TextBox\* OH_Drawing_TypographyGetRectsForRange(OH_Drawing_Typography\* typography, size_t start, size_t end, OH_Drawing_RectHeightStyle heightStyle, OH_Drawing_RectWidthStyle widthStyle)](#oh_drawing_typographygetrectsforrange) | 获取排版对象中指定范围内的文本框，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。不再需要[OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)时，请使用 [OH_Drawing_TypographyDestroyTextBox()](capi-drawing-text-typography-h.md#oh_drawing_typographydestroytextbox)接口释放该对象的指针。 |
+| [OH_Drawing_TextBox\* OH_Drawing_TypographyGetRectsForPlaceholders(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetrectsforplaceholders) | 获取排版对象中占位符的文本框，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。不再需要[OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)时，请使用 [OH_Drawing_TypographyDestroyTextBox()](capi-drawing-text-typography-h.md#oh_drawing_typographydestroytextbox)接口释放该对象的指针。 |
 | [float OH_Drawing_GetLeftFromTextBox(OH_Drawing_TextBox\* textbox, int index)](#oh_drawing_getleftfromtextbox) | 获取文本框左侧位置。 |
 | [float OH_Drawing_GetRightFromTextBox(OH_Drawing_TextBox\* textbox, int index)](#oh_drawing_getrightfromtextbox) | 获取文本框右侧位置。 |
 | [float OH_Drawing_GetTopFromTextBox(OH_Drawing_TextBox\* textbox, int index)](#oh_drawing_gettopfromtextbox) | 获取文本框顶部位置。 |
@@ -137,13 +137,13 @@
 | [int OH_Drawing_GetTextDirectionFromTextBox(OH_Drawing_TextBox\* textbox, int index)](#oh_drawing_gettextdirectionfromtextbox) | 获取文本框方向。 |
 | [size_t OH_Drawing_GetSizeOfTextBox(OH_Drawing_TextBox\* textBox)](#oh_drawing_getsizeoftextbox) | 获取文本框的数量。 |
 | [OH_Drawing_PositionAndAffinity\* OH_Drawing_TypographyGetGlyphPositionAtCoordinate(OH_Drawing_Typography\* typography, double dx, double dy)](#oh_drawing_typographygetglyphpositionatcoordinate) | 获取坐标处文本的索引位置和亲和性。(已废弃) |
-| [OH_Drawing_PositionAndAffinity\* OH_Drawing_TypographyGetGlyphPositionAtCoordinateWithCluster(OH_Drawing_Typography\* typography, double dx, double dy)](#oh_drawing_typographygetglyphpositionatcoordinatewithcluster) | 获取坐标处文本所属字符簇的索引位置和亲和性，字符簇指一个或多个字符组成的整体。不再需要[OH_Drawing_PositionAndAffinity](capi-drawing-oh-drawing-positionandaffinity.md)时，请使用 [OH_Drawing_DestroyPositionAndAffinity](capi-drawing-text-typography-h.md#oh_drawing_destroypositionandaffinity)接口释放该对象的指针。 |
+| [OH_Drawing_PositionAndAffinity\* OH_Drawing_TypographyGetGlyphPositionAtCoordinateWithCluster(OH_Drawing_Typography\* typography, double dx, double dy)](#oh_drawing_typographygetglyphpositionatcoordinatewithcluster) | 获取坐标处文本所属字符簇的索引位置和亲和性，字符簇指一个或多个字符组成的整体。不再需要[OH_Drawing_PositionAndAffinity](capi-drawing-oh-drawing-positionandaffinity.md)时，请使用 [OH_Drawing_DestroyPositionAndAffinity()](capi-drawing-text-typography-h.md#oh_drawing_destroypositionandaffinity)接口释放该对象的指针。 |
 | [size_t OH_Drawing_GetPositionFromPositionAndAffinity(OH_Drawing_PositionAndAffinity\* positionAndAffinity)](#oh_drawing_getpositionfrompositionandaffinity) | 获取OH_Drawing_PositionAndAffinity对象的位置属性。 |
 | [int OH_Drawing_GetAffinityFromPositionAndAffinity(OH_Drawing_PositionAndAffinity\* positionAndAffinity)](#oh_drawing_getaffinityfrompositionandaffinity) | 获取OH_Drawing_PositionAndAffinity对象的亲和性，根据亲和性可判断字体会靠近前方文本还是后方文本。 |
-| [OH_Drawing_Range\* OH_Drawing_TypographyGetWordBoundary(OH_Drawing_Typography\* typography, size_t offset)](#oh_drawing_typographygetwordboundary) | 获取排版对象中单词的边界。不再需要[OH_Drawing_Range](capi-drawing-oh-drawing-range.md)时，请使用[OH_Drawing_ReleaseRangeBuffer](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer)接口释放该对象的指针。 |
+| [OH_Drawing_Range\* OH_Drawing_TypographyGetWordBoundary(OH_Drawing_Typography\* typography, size_t offset)](#oh_drawing_typographygetwordboundary) | 获取排版对象中单词的边界。不再需要[OH_Drawing_Range](capi-drawing-oh-drawing-range.md)时，请使用[OH_Drawing_ReleaseRangeBuffer()](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer)接口释放该对象的指针。 |
 | [size_t OH_Drawing_GetStartFromRange(OH_Drawing_Range\* range)](#oh_drawing_getstartfromrange) | 获取OH_Drawing_Range对象开始位置。 |
 | [size_t OH_Drawing_GetEndFromRange(OH_Drawing_Range\* range)](#oh_drawing_getendfromrange) | 获取OH_Drawing_Range对象结束位置。 |
-| [size_t OH_Drawing_TypographyGetLineCount(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetlinecount) | 获取排版对象中文本行数，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。 |
+| [size_t OH_Drawing_TypographyGetLineCount(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetlinecount) | 获取排版对象中文本行数，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。 |
 | [void OH_Drawing_SetTextStyleDecorationStyle(OH_Drawing_TextStyle\* style, int decorationStyle)](#oh_drawing_settextstyledecorationstyle) | 设置指定文本样式中的装饰线样式。 |
 | [void OH_Drawing_SetTextStyleDecorationThicknessScale(OH_Drawing_TextStyle\* style, double decorationThicknessScale)](#oh_drawing_settextstyledecorationthicknessscale) | 设置文本装饰线的粗细缩放比例。 |
 | [void OH_Drawing_SetTextStyleLetterSpacing(OH_Drawing_TextStyle\* style, double letterSpacing)](#oh_drawing_settextstyleletterspacing) | 设置文本的字符间距。 |
@@ -154,20 +154,20 @@
 | [void OH_Drawing_SetTypographyTextBreakStrategy(OH_Drawing_TypographyStyle\* style, int breakStrategy)](#oh_drawing_settypographytextbreakstrategy) | 设置文本的中断策略。 |
 | [void OH_Drawing_SetTypographyTextWordBreakType(OH_Drawing_TypographyStyle\* style, int wordBreakType)](#oh_drawing_settypographytextwordbreaktype) | 设置单词的断词方式。 |
 | [void OH_Drawing_SetTypographyTextEllipsisModal(OH_Drawing_TypographyStyle\* style, int ellipsisModal)](#oh_drawing_settypographytextellipsismodal) | 设置文本的省略模式。 |
-| [double OH_Drawing_TypographyGetLineHeight(OH_Drawing_Typography\* typography, int lineNumber)](#oh_drawing_typographygetlineheight) | 获取排版对象中指定行的行高，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。 |
-| [double OH_Drawing_TypographyGetLineWidth(OH_Drawing_Typography\* typography, int lineNumber)](#oh_drawing_typographygetlinewidth) | 获取指定行的行宽，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。 |
-| [OH_Drawing_Range\* OH_Drawing_TypographyGetLineTextRange(OH_Drawing_Typography\* typography, int lineNumber, bool includeSpaces)](#oh_drawing_typographygetlinetextrange) | 获取排版对象中行的边界，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。该接口只能获取已有行的边界，即输入行索引从0开始，最大行索引为 [OH_Drawing_TypographyGetLineCount](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) - 1。 |
-| [OH_Drawing_FontDescriptor\* OH_Drawing_CreateFontDescriptor(void)](#oh_drawing_createfontdescriptor) | 构造字体描述对象，用于描述系统字体详细信息。不再需要[OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md)时，请使用[OH_Drawing_DestroyFontDescriptor](capi-drawing-text-typography-h.md#oh_drawing_destroyfontdescriptor) 接口释放该对象的指针。 |
+| [double OH_Drawing_TypographyGetLineHeight(OH_Drawing_Typography\* typography, int lineNumber)](#oh_drawing_typographygetlineheight) | 获取排版对象中指定行的行高，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。 |
+| [double OH_Drawing_TypographyGetLineWidth(OH_Drawing_Typography\* typography, int lineNumber)](#oh_drawing_typographygetlinewidth) | 获取指定行的行宽，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。 |
+| [OH_Drawing_Range\* OH_Drawing_TypographyGetLineTextRange(OH_Drawing_Typography\* typography, int lineNumber, bool includeSpaces)](#oh_drawing_typographygetlinetextrange) | 获取排版对象中行的边界，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。该接口只能获取已有行的边界，即输入行索引从0开始，最大行索引为 [OH_Drawing_TypographyGetLineCount()](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) - 1。 |
+| [OH_Drawing_FontDescriptor\* OH_Drawing_CreateFontDescriptor(void)](#oh_drawing_createfontdescriptor) | 构造字体描述对象，用于描述系统字体详细信息。不再需要[OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md)时，请使用[OH_Drawing_DestroyFontDescriptor()](capi-drawing-text-typography-h.md#oh_drawing_destroyfontdescriptor) 接口释放该对象的指针。 |
 | [void OH_Drawing_DestroyFontDescriptor(OH_Drawing_FontDescriptor\* descriptor)](#oh_drawing_destroyfontdescriptor) | 释放字体描述对象占用的内存。 |
-| [OH_Drawing_FontParser\* OH_Drawing_CreateFontParser(void)](#oh_drawing_createfontparser) | 构造字体解析对象，用于解析系统字体。不再需要[OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md)时，请使用[OH_Drawing_DestroyFontParser](capi-drawing-text-typography-h.md#oh_drawing_destroyfontparser)接口释放该对象的指针。 |
+| [OH_Drawing_FontParser\* OH_Drawing_CreateFontParser(void)](#oh_drawing_createfontparser) | 构造字体解析对象，用于解析系统字体。不再需要[OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md)时，请使用[OH_Drawing_DestroyFontParser()](capi-drawing-text-typography-h.md#oh_drawing_destroyfontparser)接口释放该对象的指针。 |
 | [void OH_Drawing_DestroyFontParser(OH_Drawing_FontParser\* parser)](#oh_drawing_destroyfontparser) | 释放字体解析对象占用的内存。 |
-| [char\*\* OH_Drawing_FontParserGetSystemFontList(OH_Drawing_FontParser\* fontParser, size_t\* num)](#oh_drawing_fontparsergetsystemfontlist) | 获取系统字体名称列表。不再需要该列表时，请使用[OH_Drawing_DestroySystemFontList](capi-drawing-text-typography-h.md#oh_drawing_destroysystemfontlist)释放内存。此接口仅在Phone、PC/2in1设备上支持。 |
+| [char\*\* OH_Drawing_FontParserGetSystemFontList(OH_Drawing_FontParser\* fontParser, size_t\* num)](#oh_drawing_fontparsergetsystemfontlist) | 获取系统字体名称列表。不再需要该列表时，请使用[OH_Drawing_DestroySystemFontList()](capi-drawing-text-typography-h.md#oh_drawing_destroysystemfontlist)释放内存。此接口仅在Phone、PC/2in1设备上支持。 |
 | [void OH_Drawing_DestroySystemFontList(char\*\* fontList, size_t num)](#oh_drawing_destroysystemfontlist) | 释放系统字体名称列表占用的内存。 |
 | [OH_Drawing_FontDescriptor\* OH_Drawing_FontParserGetFontByName(OH_Drawing_FontParser\* fontParser, const char\* name)](#oh_drawing_fontparsergetfontbyname) | 根据传入的系统字体名称获取系统字体的相关信息。此接口仅在Phone、PC/2in1设备上支持。 |
-| [OH_Drawing_LineMetrics\* OH_Drawing_TypographyGetLineMetrics(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetlinemetrics) | 获取排版对象的行位置信息，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。不再需要[OH_Drawing_LineMetrics](capi-drawing-oh-drawing-linemetrics.md)时，请使用 [OH_Drawing_DestroyLineMetrics](capi-drawing-text-typography-h.md#oh_drawing_destroylinemetrics)接口释放该对象的指针。 |
+| [OH_Drawing_LineMetrics\* OH_Drawing_TypographyGetLineMetrics(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetlinemetrics) | 获取排版对象的行位置信息，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。不再需要[OH_Drawing_LineMetrics](capi-drawing-oh-drawing-linemetrics.md)时，请使用 [OH_Drawing_DestroyLineMetrics()](capi-drawing-text-typography-h.md#oh_drawing_destroylinemetrics)接口释放该对象的指针。 |
 | [size_t OH_Drawing_LineMetricsGetSize(OH_Drawing_LineMetrics\* lineMetrics)](#oh_drawing_linemetricsgetsize) | 获取行数量。 |
 | [void OH_Drawing_DestroyLineMetrics(OH_Drawing_LineMetrics\* lineMetrics)](#oh_drawing_destroylinemetrics) | 释放行位置信息对象占用的内存。 |
-| [bool OH_Drawing_TypographyGetLineMetricsAt(OH_Drawing_Typography\* typography, int lineNumber, OH_Drawing_LineMetrics\* lineMetric)](#oh_drawing_typographygetlinemetricsat) | 获取排版对象的指定行位置信息，具体参见[OH_Drawing_LineMetrics](capi-drawing-oh-drawing-linemetrics.md)结构体，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。 |
+| [bool OH_Drawing_TypographyGetLineMetricsAt(OH_Drawing_Typography\* typography, int lineNumber, OH_Drawing_LineMetrics\* lineMetric)](#oh_drawing_typographygetlinemetricsat) | 获取排版对象的指定行位置信息，具体参见[OH_Drawing_LineMetrics](capi-drawing-oh-drawing-linemetrics.md)结构体，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。 |
 | [void OH_Drawing_SetTypographyTextEllipsis(OH_Drawing_TypographyStyle\* style, const char\* ellipsis)](#oh_drawing_settypographytextellipsis) | 设置排版样式省略号文本。 |
 | [void OH_Drawing_SetTypographyTextLocale(OH_Drawing_TypographyStyle\* style, const char\* locale)](#oh_drawing_settypographytextlocale) | 设置指定排版样式的语言环境。 |
 | [void OH_Drawing_SetTypographyTextSplitRatio(OH_Drawing_TypographyStyle\* style, float textSplitRatio)](#oh_drawing_settypographytextsplitratio) | 设置文本划分比率，用于点击定位字符时，确定光标在一个字形内的归属位置。 |
@@ -177,7 +177,7 @@
 | [bool OH_Drawing_TypographyIsEllipsized(OH_Drawing_TypographyStyle\* style)](#oh_drawing_typographyisellipsized) | 获取指定排版样式是否配置省略号。 |
 | [void OH_Drawing_SetTypographyTextStyle(OH_Drawing_TypographyStyle\* handler, OH_Drawing_TextStyle\* style)](#oh_drawing_settypographytextstyle) | 设置排版样式。 |
 | [bool OH_Drawing_TextStyleGetFontMetrics(OH_Drawing_Typography\* typography, OH_Drawing_TextStyle\* style, OH_Drawing_Font_Metrics\* fontmetrics)](#oh_drawing_textstylegetfontmetrics) | 获取文本字体属性。 |
-| [bool OH_Drawing_TypographyGetLineInfo(OH_Drawing_Typography\* typography, int lineNumber, bool oneLine, bool includeWhitespace, OH_Drawing_LineMetrics\* drawingLineMetrics)](#oh_drawing_typographygetlineinfo) | 获取排版对象中指定行的位置信息或指定行第一个字符的位置信息，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。 |
+| [bool OH_Drawing_TypographyGetLineInfo(OH_Drawing_Typography\* typography, int lineNumber, bool oneLine, bool includeWhitespace, OH_Drawing_LineMetrics\* drawingLineMetrics)](#oh_drawing_typographygetlineinfo) | 获取排版对象中指定行的位置信息或指定行第一个字符的位置信息，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。 |
 | [void OH_Drawing_SetTypographyTextFontWeight(OH_Drawing_TypographyStyle\* style, int weight)](#oh_drawing_settypographytextfontweight) | 设置排版样式默认字重。在<!--RP1-->OpenHarmony 6.1<!--RP1End-->之前，仅系统字体中的可变字体支持字重调节；从<!--RP1-->OpenHarmony 6.1<!--RP1End--> 开始，系统字体与三方注册字体中的可变字体均支持字重调节。非可变字体设置字重值小于semi-bold时字体粗细无变化，设置字重值大于等于semi-bold时可能会触发伪加粗效果。 |
 | [void OH_Drawing_SetTypographyTextFontStyle(OH_Drawing_TypographyStyle\* style, int fontStyle)](#oh_drawing_settypographytextfontstyle) | 设置排版样式默认的字体样式。 |
 | [void OH_Drawing_SetTypographyTextFontFamily(OH_Drawing_TypographyStyle\* style, const char\* fontFamily)](#oh_drawing_settypographytextfontfamily) | 设置字体家族的名称。 |
@@ -193,9 +193,9 @@
 | [void OH_Drawing_SetTypographyTextLineStyleHalfLeading(OH_Drawing_TypographyStyle\* style, bool lineStyleHalfLeading)](#oh_drawing_settypographytextlinestylehalfleading) | 设置文本排版行样式是否为一半行间距。 |
 | [void OH_Drawing_SetTypographyTextLineStyleSpacingScale(OH_Drawing_TypographyStyle\* style, double spacingScale)](#oh_drawing_settypographytextlinestylespacingscale) | 设置文本排版行样式间距比例。 |
 | [void OH_Drawing_SetTypographyTextLineStyleOnly(OH_Drawing_TypographyStyle\* style, bool lineStyleOnly)](#oh_drawing_settypographytextlinestyleonly) | 设置文本排版是否仅启用行样式。 |
-| [OH_Drawing_TextShadow\* OH_Drawing_CreateTextShadow(void)](#oh_drawing_createtextshadow) | 创建指向文本阴影对象的指针。不再需要[OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)时，请使用[OH_Drawing_DestroyTextShadow](capi-drawing-text-typography-h.md#oh_drawing_destroytextshadow)接口释放该对象的指针。 |
+| [OH_Drawing_TextShadow\* OH_Drawing_CreateTextShadow(void)](#oh_drawing_createtextshadow) | 创建指向文本阴影对象的指针。不再需要[OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)时，请使用[OH_Drawing_DestroyTextShadow()](capi-drawing-text-typography-h.md#oh_drawing_destroytextshadow)接口释放该对象的指针。 |
 | [void OH_Drawing_DestroyTextShadow(OH_Drawing_TextShadow\* shadow)](#oh_drawing_destroytextshadow) | 释放被文本阴影对象占据的内存。 |
-| [OH_Drawing_TextShadow\* OH_Drawing_TextStyleGetShadows(OH_Drawing_TextStyle\* style)](#oh_drawing_textstylegetshadows) | 获取文本阴影容器。不再需要[OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)时，请使用[OH_Drawing_DestroyTextShadows](capi-drawing-text-typography-h.md#oh_drawing_destroytextshadows)接口释放该对象的指针。 |
+| [OH_Drawing_TextShadow\* OH_Drawing_TextStyleGetShadows(OH_Drawing_TextStyle\* style)](#oh_drawing_textstylegetshadows) | 获取文本阴影容器。不再需要[OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)时，请使用[OH_Drawing_DestroyTextShadows()](capi-drawing-text-typography-h.md#oh_drawing_destroytextshadows)接口释放该对象的指针。 |
 | [int OH_Drawing_TextStyleGetShadowCount(OH_Drawing_TextStyle\* style)](#oh_drawing_textstylegetshadowcount) | 获取文本阴影容器的大小。 |
 | [void OH_Drawing_TextStyleAddShadow(OH_Drawing_TextStyle\* style, const OH_Drawing_TextShadow\* shadow)](#oh_drawing_textstyleaddshadow) | 文本阴影容器中添加文本阴影元素。 |
 | [void OH_Drawing_TextStyleClearShadows(OH_Drawing_TextStyle\* style)](#oh_drawing_textstyleclearshadows) | 清除文本阴影容器中的所有元素。 |
@@ -249,16 +249,16 @@
 | [OH_Drawing_StrutStyle\* OH_Drawing_TypographyStyleGetStrutStyle(OH_Drawing_TypographyStyle\* style)](#oh_drawing_typographystylegetstrutstyle) | 获取文本支柱样式。 |
 | [bool OH_Drawing_TypographyStyleStrutStyleEquals(OH_Drawing_StrutStyle\* from, OH_Drawing_StrutStyle\* to)](#oh_drawing_typographystylestrutstyleequals) | 判断支柱样式结构体是否相同。 |
 | [void OH_Drawing_TypographyStyleSetHintsEnabled(OH_Drawing_TypographyStyle\* style, bool hintsEnabled)](#oh_drawing_typographystylesethintsenabled) | 设置文本是否启用字形轮廓自动调整，字形轮廓自动调整用于在渲染小字号文本时改善其可读性和外观。 |
-| [OH_Drawing_Font_Metrics\* OH_Drawing_TypographyGetLineFontMetrics(OH_Drawing_Typography\* typography, size_t lineNumber, size_t\* fontMetricsSize)](#oh_drawing_typographygetlinefontmetrics) | 从排版对象中目标行获取所有字体度量信息，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用，否则会返回空指针。不再需要 [OH_Drawing_Font_Metrics](capi-drawing-oh-drawing-font-metrics.md)时，请使用[OH_Drawing_TypographyDestroyLineFontMetrics](capi-drawing-text-typography-h.md#oh_drawing_typographydestroylinefontmetrics)接口释放该对象的指针。 |
+| [OH_Drawing_Font_Metrics\* OH_Drawing_TypographyGetLineFontMetrics(OH_Drawing_Typography\* typography, size_t lineNumber, size_t\* fontMetricsSize)](#oh_drawing_typographygetlinefontmetrics) | 从排版对象中目标行获取所有字体度量信息，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用，否则会返回空指针。不再需要 [OH_Drawing_Font_Metrics](capi-drawing-oh-drawing-font-metrics.md)时，请使用[OH_Drawing_TypographyDestroyLineFontMetrics()](capi-drawing-text-typography-h.md#oh_drawing_typographydestroylinefontmetrics)接口释放该对象的指针。 |
 | [void OH_Drawing_TypographyDestroyLineFontMetrics(OH_Drawing_Font_Metrics\* lineFontMetric)](#oh_drawing_typographydestroylinefontmetrics) | 释放指定行所有字体度量结构体集合所占用的所有空间。 |
 | [void OH_Drawing_TypographyMarkDirty(OH_Drawing_Typography\* typography)](#oh_drawing_typographymarkdirty) | 将排版标记为脏数据，用于初始化排版状态。 |
-| [int32_t OH_Drawing_TypographyGetUnresolvedGlyphsCount(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetunresolvedglyphscount) | 获取文本中尚未解析的字形的数量，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用并生效之后调用。 |
+| [int32_t OH_Drawing_TypographyGetUnresolvedGlyphsCount(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetunresolvedglyphscount) | 获取文本中尚未解析的字形的数量，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用并生效之后调用。 |
 | [void OH_Drawing_TypographyUpdateFontSize(OH_Drawing_Typography\* typography, size_t from, size_t to, float fontSize)](#oh_drawing_typographyupdatefontsize) | 更新排版对象中的字体大小。 |
-| [void OH_Drawing_TypographyUpdateFontColor(OH_Drawing_Typography\* typography, uint32_t color)](#oh_drawing_typographyupdatefontcolor) | 更新排版对象中的字体颜色。如果当前装饰线未设置颜色，使用该接口也会同时更新装饰线的颜色。使用该接口更新字体颜色属性后，可直接使用[OH_Drawing_TypographyPaint](capi-drawing-text-typography-h.md#oh_drawing_typographypaint)进行绘制生效。 |
-| [void OH_Drawing_TypographyUpdateDecoration(OH_Drawing_Typography\* typography, OH_Drawing_TextDecoration decoration)](#oh_drawing_typographyupdatedecoration) | 更新排版对象中的文本装饰线类型。使用该接口更新文本装饰线类型属性后，可直接使用[OH_Drawing_TypographyPaint](capi-drawing-text-typography-h.md#oh_drawing_typographypaint)进行绘制生效。 |
-| [void OH_Drawing_TypographyUpdateDecorationThicknessScale(OH_Drawing_Typography\* typography, double decorationThicknessScale)](#oh_drawing_typographyupdatedecorationthicknessscale) | 更新排版对象中的文本装饰线的粗细缩放比例。使用该接口更新文本装饰线粗细缩放比例属性后，可直接使用[OH_Drawing_TypographyPaint](capi-drawing-text-typography-h.md#oh_drawing_typographypaint)进行绘制生效。 |
-| [void OH_Drawing_TypographyUpdateDecorationStyle(OH_Drawing_Typography\* typography, OH_Drawing_TextDecorationStyle decorationStyle)](#oh_drawing_typographyupdatedecorationstyle) | 更新排版对象中的文本装饰线样式。使用该接口更新文本装饰线样式属性后，可直接使用[OH_Drawing_TypographyPaint](capi-drawing-text-typography-h.md#oh_drawing_typographypaint)进行绘制生效。 |
-| [void OH_Drawing_TypographyUpdateDecorationColor(OH_Drawing_Typography\* typography, uint32_t color)](#oh_drawing_typographyupdatedecorationcolor) | 更新排版对象中的文本装饰线颜色。 <br> 使用该接口更新文本装饰线颜色属性后，可直接使用[OH_Drawing_TypographyPaint](capi-drawing-text-typography-h.md#oh_drawing_typographypaint)进行绘制生效。 |
+| [void OH_Drawing_TypographyUpdateFontColor(OH_Drawing_Typography\* typography, uint32_t color)](#oh_drawing_typographyupdatefontcolor) | 更新排版对象中的字体颜色。如果当前装饰线未设置颜色，使用该接口也会同时更新装饰线的颜色。使用该接口更新字体颜色属性后，可直接使用[OH_Drawing_TypographyPaint()](capi-drawing-text-typography-h.md#oh_drawing_typographypaint)进行绘制生效。 |
+| [void OH_Drawing_TypographyUpdateDecoration(OH_Drawing_Typography\* typography, OH_Drawing_TextDecoration decoration)](#oh_drawing_typographyupdatedecoration) | 更新排版对象中的文本装饰线类型。使用该接口更新文本装饰线类型属性后，可直接使用[OH_Drawing_TypographyPaint()](capi-drawing-text-typography-h.md#oh_drawing_typographypaint)进行绘制生效。 |
+| [void OH_Drawing_TypographyUpdateDecorationThicknessScale(OH_Drawing_Typography\* typography, double decorationThicknessScale)](#oh_drawing_typographyupdatedecorationthicknessscale) | 更新排版对象中的文本装饰线的粗细缩放比例。使用该接口更新文本装饰线粗细缩放比例属性后，可直接使用[OH_Drawing_TypographyPaint()](capi-drawing-text-typography-h.md#oh_drawing_typographypaint)进行绘制生效。 |
+| [void OH_Drawing_TypographyUpdateDecorationStyle(OH_Drawing_Typography\* typography, OH_Drawing_TextDecorationStyle decorationStyle)](#oh_drawing_typographyupdatedecorationstyle) | 更新排版对象中的文本装饰线样式。使用该接口更新文本装饰线样式属性后，可直接使用[OH_Drawing_TypographyPaint()](capi-drawing-text-typography-h.md#oh_drawing_typographypaint)进行绘制生效。 |
+| [void OH_Drawing_TypographyUpdateDecorationColor(OH_Drawing_Typography\* typography, uint32_t color)](#oh_drawing_typographyupdatedecorationcolor) | 更新排版对象中的文本装饰线颜色。 <br> 使用该接口更新文本装饰线颜色属性后，可直接使用[OH_Drawing_TypographyPaint()](capi-drawing-text-typography-h.md#oh_drawing_typographypaint)进行绘制生效。 |
 | [bool OH_Drawing_TypographyTextGetLineStyle(OH_Drawing_TypographyStyle\* style)](#oh_drawing_typographytextgetlinestyle) | 获取文本排版是否启用行样式。 |
 | [OH_Drawing_FontWeight OH_Drawing_TypographyTextlineStyleGetFontWeight(OH_Drawing_TypographyStyle\* style)](#oh_drawing_typographytextlinestylegetfontweight) | 获取文本排版行样式字重。 |
 | [OH_Drawing_FontStyle OH_Drawing_TypographyTextlineStyleGetFontStyle(OH_Drawing_TypographyStyle\* style)](#oh_drawing_typographytextlinestylegetfontstyle) | 获取文本排版样式中支柱样式的字体样式。 |
@@ -506,11 +506,11 @@ enum OH_Drawing_EllipsisModal
 
 | 枚举项 | 描述 |
 | -- | -- |
-| ELLIPSIS_MODAL_HEAD = 0 | 头部省略号模式，即省略号位置出现在行首。该枚举值仅在使用[OH_Drawing_SetTypographyTextMaxLines](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines)接口设置文本最大行数为1时有效。<br><!--Device-ELLIPSIS_MODAL_HEAD = 0--><!--Device-ELLIPSIS_MODAL_HEAD = 0-End--> |
-| ELLIPSIS_MODAL_MIDDLE = 1 | 中部省略号模式，即省略号位置出现在行的中间。该枚举值仅在使用[OH_Drawing_SetTypographyTextMaxLines](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines)接口设置文本最大行数为1时有效。<br><!--Device-ELLIPSIS_MODAL_MIDDLE = 1--><!--Device-ELLIPSIS_MODAL_MIDDLE = 1-End--> |
-| ELLIPSIS_MODAL_TAIL = 2 | 尾部省略号模式，即省略号位置出现在行的尾部。该枚举值在使用[OH_Drawing_SetTypographyTextMaxLines](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines)接口设置文本最大行数为任何值时均有效。<br><!--Device-ELLIPSIS_MODAL_TAIL = 2--><!--Device-ELLIPSIS_MODAL_TAIL = 2-End--> |
-| ELLIPSIS_MODAL_MULTILINE_HEAD = 3 | 头部省略号模式，即省略号位置出现在行首。该枚举值在使用[OH_Drawing_SetTypographyTextMaxLines](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines)接口设置文本最大行数为任何值时均有效。<br>**起始版本：** 24<br><!--Device-ELLIPSIS_MODAL_MULTILINE_HEAD = 3--><!--Device-ELLIPSIS_MODAL_MULTILINE_HEAD = 3-End--> |
-| ELLIPSIS_MODAL_MULTILINE_MIDDLE = 4 | 中间省略号模式，即省略号位置出现在行的中间。该枚举值在使用[OH_Drawing_SetTypographyTextMaxLines](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines)接口设置文本最大行数为任何值时均有效。<br>**起始版本：** 24<br><!--Device-ELLIPSIS_MODAL_MULTILINE_MIDDLE = 4--><!--Device-ELLIPSIS_MODAL_MULTILINE_MIDDLE = 4-End--> |
+| ELLIPSIS_MODAL_HEAD = 0 | 头部省略号模式，即省略号位置出现在行首。该枚举值仅在使用[OH_Drawing_SetTypographyTextMaxLines()](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines)接口设置文本最大行数为1时有效。<br><!--Device-ELLIPSIS_MODAL_HEAD = 0--><!--Device-ELLIPSIS_MODAL_HEAD = 0-End--> |
+| ELLIPSIS_MODAL_MIDDLE = 1 | 中部省略号模式，即省略号位置出现在行的中间。该枚举值仅在使用[OH_Drawing_SetTypographyTextMaxLines()](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines)接口设置文本最大行数为1时有效。<br><!--Device-ELLIPSIS_MODAL_MIDDLE = 1--><!--Device-ELLIPSIS_MODAL_MIDDLE = 1-End--> |
+| ELLIPSIS_MODAL_TAIL = 2 | 尾部省略号模式，即省略号位置出现在行的尾部。该枚举值在使用[OH_Drawing_SetTypographyTextMaxLines()](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines)接口设置文本最大行数为任何值时均有效。<br><!--Device-ELLIPSIS_MODAL_TAIL = 2--><!--Device-ELLIPSIS_MODAL_TAIL = 2-End--> |
+| ELLIPSIS_MODAL_MULTILINE_HEAD = 3 | 头部省略号模式，即省略号位置出现在行首。该枚举值在使用[OH_Drawing_SetTypographyTextMaxLines()](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines)接口设置文本最大行数为任何值时均有效。<br>**起始版本：** 24<br><!--Device-ELLIPSIS_MODAL_MULTILINE_HEAD = 3--><!--Device-ELLIPSIS_MODAL_MULTILINE_HEAD = 3-End--> |
+| ELLIPSIS_MODAL_MULTILINE_MIDDLE = 4 | 中间省略号模式，即省略号位置出现在行的中间。该枚举值在使用[OH_Drawing_SetTypographyTextMaxLines()](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines)接口设置文本最大行数为任何值时均有效。<br>**起始版本：** 24<br><!--Device-ELLIPSIS_MODAL_MULTILINE_MIDDLE = 4--><!--Device-ELLIPSIS_MODAL_MULTILINE_MIDDLE = 4-End--> |
 
 ### OH_Drawing_BreakStrategy
 
@@ -645,10 +645,10 @@ enum OH_Drawing_TextHeightBehavior
 
 | 枚举项 | 描述 |
 | -- | -- |
-| TEXT_HEIGHT_ALL = 0x0 | 段落中第一行顶部和段落中最后一行底部[OH_Drawing_SetTextStyleFontHeight](capi-drawing-text-typography-h.md#oh_drawing_settextstylefontheight)设置的高度生效。<br><!--Device-TEXT_HEIGHT_ALL = 0x0--><!--Device-TEXT_HEIGHT_ALL = 0x0-End--> |
-| TEXT_HEIGHT_DISABLE_FIRST_ASCENT = 0x1 | 禁止段落中第一行顶部[OH_Drawing_SetTextStyleFontHeight](capi-drawing-text-typography-h.md#oh_drawing_settextstylefontheight)设置的高度生效。<br><!--Device-TEXT_HEIGHT_DISABLE_FIRST_ASCENT = 0x1--><!--Device-TEXT_HEIGHT_DISABLE_FIRST_ASCENT = 0x1-End--> |
-| TEXT_HEIGHT_DISABLE_LAST_ASCENT = 0x2 | 禁止段落中最后一行底部[OH_Drawing_SetTextStyleFontHeight](capi-drawing-text-typography-h.md#oh_drawing_settextstylefontheight)设置的高度生效。<br><!--Device-TEXT_HEIGHT_DISABLE_LAST_ASCENT = 0x2--><!--Device-TEXT_HEIGHT_DISABLE_LAST_ASCENT = 0x2-End--> |
-| TEXT_HEIGHT_DISABLE_ALL = 0x1 \| 0x2 | 禁止段落中第一行顶部和段落中最后一行底部[OH_Drawing_SetTextStyleFontHeight](capi-drawing-text-typography-h.md#oh_drawing_settextstylefontheight)设置的高度生效。<br><!--Device-TEXT_HEIGHT_DISABLE_ALL = 0x1 \| 0x2--><!--Device-TEXT_HEIGHT_DISABLE_ALL = 0x1 \| 0x2-End--> |
+| TEXT_HEIGHT_ALL = 0x0 | 段落中第一行顶部和段落中最后一行底部[OH_Drawing_SetTextStyleFontHeight()](capi-drawing-text-typography-h.md#oh_drawing_settextstylefontheight)设置的高度生效。<br><!--Device-TEXT_HEIGHT_ALL = 0x0--><!--Device-TEXT_HEIGHT_ALL = 0x0-End--> |
+| TEXT_HEIGHT_DISABLE_FIRST_ASCENT = 0x1 | 禁止段落中第一行顶部[OH_Drawing_SetTextStyleFontHeight()](capi-drawing-text-typography-h.md#oh_drawing_settextstylefontheight)设置的高度生效。<br><!--Device-TEXT_HEIGHT_DISABLE_FIRST_ASCENT = 0x1--><!--Device-TEXT_HEIGHT_DISABLE_FIRST_ASCENT = 0x1-End--> |
+| TEXT_HEIGHT_DISABLE_LAST_ASCENT = 0x2 | 禁止段落中最后一行底部[OH_Drawing_SetTextStyleFontHeight()](capi-drawing-text-typography-h.md#oh_drawing_settextstylefontheight)设置的高度生效。<br><!--Device-TEXT_HEIGHT_DISABLE_LAST_ASCENT = 0x2--><!--Device-TEXT_HEIGHT_DISABLE_LAST_ASCENT = 0x2-End--> |
+| TEXT_HEIGHT_DISABLE_ALL = 0x1 \| 0x2 | 禁止段落中第一行顶部和段落中最后一行底部[OH_Drawing_SetTextStyleFontHeight()](capi-drawing-text-typography-h.md#oh_drawing_settextstylefontheight)设置的高度生效。<br><!--Device-TEXT_HEIGHT_DISABLE_ALL = 0x1 \| 0x2--><!--Device-TEXT_HEIGHT_DISABLE_ALL = 0x1 \| 0x2-End--> |
 
 ### OH_Drawing_TextStyleType
 
@@ -724,8 +724,8 @@ enum OH_Drawing_TextStyleAttributeId
 
 | 枚举项 | 描述 |
 | -- | -- |
-| TEXT_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0 | 行高上限。<br>若同时开启行高缩放，当FontHeight（可由[OH_Drawing_TextStyleGetFontHeight](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight)接口获取）大于0时行高上限才生效。<br>取值范围为单精度浮点数正数部分， 默认值为单精度浮点数上限。<br><!--Device-TEXT_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0--><!--Device-TEXT_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0-End--> |
-| TEXT_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1 | 行高下限。<br>若同时开启行高缩放，当FontHeight（可由[OH_Drawing_TextStyleGetFontHeight](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight)接口获取）大于0时行高下限才生效。<br>取值范围为单精度浮点数非负部分， 默认值为0。<br><!--Device-TEXT_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1--><!--Device-TEXT_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1-End--> |
+| TEXT_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0 | 行高上限。<br>若同时开启行高缩放，当FontHeight（可由[OH_Drawing_TextStyleGetFontHeight()](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight)接口获取）大于0时行高上限才生效。<br>取值范围为单精度浮点数正数部分， 默认值为单精度浮点数上限。<br><!--Device-TEXT_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0--><!--Device-TEXT_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0-End--> |
+| TEXT_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1 | 行高下限。<br>若同时开启行高缩放，当FontHeight（可由[OH_Drawing_TextStyleGetFontHeight()](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight)接口获取）大于0时行高下限才生效。<br>取值范围为单精度浮点数非负部分， 默认值为0。<br><!--Device-TEXT_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1--><!--Device-TEXT_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1-End--> |
 | TEXT_STYLE_ATTR_I_LINE_HEIGHT_STYLE = 2 | 行高缩放基数样式。具体行高缩放基数样式可见[OH_Drawing_LineHeightStyle](capi-drawing-text-typography-h.md#oh_drawing_lineheightstyle)。<br><!--Device-TEXT_STYLE_ATTR_I_LINE_HEIGHT_STYLE = 2--><!--Device-TEXT_STYLE_ATTR_I_LINE_HEIGHT_STYLE = 2-End--> |
 | TEXT_STYLE_ATTR_I_FONT_WIDTH = 3 | 字宽。<br><!--Device-TEXT_STYLE_ATTR_I_FONT_WIDTH = 3--><!--Device-TEXT_STYLE_ATTR_I_FONT_WIDTH = 3-End--> |
 | TEXT_STYLE_ATTR_I_FONT_EDGING = 4 | 字体边缘处理方式。默认为抗锯齿，具体字体边缘处理方式可见[OH_Drawing_FontEdging](capi-drawing-font-h.md#oh_drawing_fontedging)。<br>**起始版本：** 24<br><!--Device-TEXT_STYLE_ATTR_I_FONT_EDGING = 4--><!--Device-TEXT_STYLE_ATTR_I_FONT_EDGING = 4-End--> |
@@ -748,8 +748,8 @@ enum OH_Drawing_LineHeightStyle
 
 | 枚举项 | 描述 |
 | -- | -- |
-| TEXT_LINE_HEIGHT_BY_FONT_SIZE = 0 | 以字号大小作为缩放基数。<br>行高计算公式：FontSize * FontHeight。<br>FontSize可由[OH_Drawing_TextStyleGetFontSize](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontsize)接口获取。<br> FontHeight可由[OH_Drawing_TextStyleGetFontHeight](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight)接口获取。<br><!--Device-TEXT_LINE_HEIGHT_BY_FONT_SIZE = 0--><!--Device-TEXT_LINE_HEIGHT_BY_FONT_SIZE = 0-End--> |
-| TEXT_LINE_HEIGHT_BY_FONT_HEIGHT = 1 | 以字形高度作为缩放基数。<br>行高计算公式：字形高度 * FontHeight。<br>字形高度由文本经过字体文件塑形得到。<br>FontHeight（可由 [OH_Drawing_TextStyleGetFontHeight](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight)获取）。<br><!--Device-TEXT_LINE_HEIGHT_BY_FONT_HEIGHT = 1--><!--Device-TEXT_LINE_HEIGHT_BY_FONT_HEIGHT = 1-End--> |
+| TEXT_LINE_HEIGHT_BY_FONT_SIZE = 0 | 以字号大小作为缩放基数。<br>行高计算公式：FontSize * FontHeight。<br>FontSize可由[OH_Drawing_TextStyleGetFontSize()](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontsize)接口获取。<br> FontHeight可由[OH_Drawing_TextStyleGetFontHeight()](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight)接口获取。<br><!--Device-TEXT_LINE_HEIGHT_BY_FONT_SIZE = 0--><!--Device-TEXT_LINE_HEIGHT_BY_FONT_SIZE = 0-End--> |
+| TEXT_LINE_HEIGHT_BY_FONT_HEIGHT = 1 | 以字形高度作为缩放基数。<br>行高计算公式：字形高度 * FontHeight。<br>字形高度由文本经过字体文件塑形得到。<br>FontHeight（可由 [OH_Drawing_TextStyleGetFontHeight()](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight)获取）。<br><!--Device-TEXT_LINE_HEIGHT_BY_FONT_HEIGHT = 1--><!--Device-TEXT_LINE_HEIGHT_BY_FONT_HEIGHT = 1-End--> |
 
 ### OH_Drawing_TypographyStyleAttributeId
 
@@ -769,9 +769,9 @@ enum OH_Drawing_TypographyStyleAttributeId
 
 | 枚举项 | 描述 |
 | -- | -- |
-| TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0 | 行高上限。<br>若同时开启行高缩放，当FontHeight（可由[OH_Drawing_TextStyleGetFontHeight](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight)接口获取）大于0时行高上限才生效。<br>取值范围为单精度浮点数正数部分， 默认值为单精度浮点数上限。<br><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0--><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0-End--> |
-| TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1 | 行高下限。<br>若同时开启行高缩放，当FontHeight（可由[OH_Drawing_TextStyleGetFontHeight](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight)接口获取）大于0时行高下限才生效。<br>取值范围为单精度浮点数非负部分， 默认值为0。<br><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1--><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1-End--> |
-| TYPOGRAPHY_STYLE_ATTR_D_LINE_SPACING = 2 | 行间距。<br>lineSpacing不受行高上下限的限制。<br>尾行默认添加行间距。<br>可通过[OH_Drawing_TypographyTextSetHeightBehavior](capi-drawing-text-typography-h.md#oh_drawing_typographytextsetheightbehavior) 接口设置textHeightBehavior为DISABLE_LAST_ASCENT禁用尾行行间距。<br>默认值为0。<br><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_SPACING = 2--><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_SPACING = 2-End--> |
+| TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0 | 行高上限。<br>若同时开启行高缩放，当FontHeight（可由[OH_Drawing_TextStyleGetFontHeight()](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight)接口获取）大于0时行高上限才生效。<br>取值范围为单精度浮点数正数部分， 默认值为单精度浮点数上限。<br><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0--><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0-End--> |
+| TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1 | 行高下限。<br>若同时开启行高缩放，当FontHeight（可由[OH_Drawing_TextStyleGetFontHeight()](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight)接口获取）大于0时行高下限才生效。<br>取值范围为单精度浮点数非负部分， 默认值为0。<br><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1--><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1-End--> |
+| TYPOGRAPHY_STYLE_ATTR_D_LINE_SPACING = 2 | 行间距。<br>lineSpacing不受行高上下限的限制。<br>尾行默认添加行间距。<br>可通过[OH_Drawing_TypographyTextSetHeightBehavior()](capi-drawing-text-typography-h.md#oh_drawing_typographytextsetheightbehavior) 接口设置textHeightBehavior为DISABLE_LAST_ASCENT禁用尾行行间距。<br>默认值为0。<br><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_SPACING = 2--><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_SPACING = 2-End--> |
 | TYPOGRAPHY_STYLE_ATTR_I_LINE_HEIGHT_STYLE = 3 | 行高缩放基数样式。具体行高缩放基数样式可见[OH_Drawing_LineHeightStyle](capi-drawing-text-typography-h.md#oh_drawing_lineheightstyle)。<br><!--Device-TYPOGRAPHY_STYLE_ATTR_I_LINE_HEIGHT_STYLE = 3--><!--Device-TYPOGRAPHY_STYLE_ATTR_I_LINE_HEIGHT_STYLE = 3-End--> |
 | TYPOGRAPHY_STYLE_ATTR_I_FONT_WIDTH = 4 | 字宽。<br><!--Device-TYPOGRAPHY_STYLE_ATTR_I_FONT_WIDTH = 4--><!--Device-TYPOGRAPHY_STYLE_ATTR_I_FONT_WIDTH = 4-End--> |
 | TYPOGRAPHY_STYLE_ATTR_B_COMPRESS_HEAD_PUNCTUATION = 5 | 设置文本排版时是否启用行首标点压缩。<br>**说明：**<br>1. 需要字体文件支持[OH_Drawing_FontFeature](capi-drawing-oh-drawing-fontfeature.md)中的"ss08"特性，否则无法压缩。<br>2. 在行首标点压缩范围内的标点才在本特性作用范围内。<br>**起始版本：** 23<br><!--Device-TYPOGRAPHY_STYLE_ATTR_B_COMPRESS_HEAD_PUNCTUATION = 5--><!--Device-TYPOGRAPHY_STYLE_ATTR_B_COMPRESS_HEAD_PUNCTUATION = 5-End--> |
@@ -800,7 +800,7 @@ enum OH_Drawing_TypographyAttributeId
 
 | 枚举项 | 描述 |
 | -- | -- |
-| TYPOGRAPHY_ATTR_B_FORCE_REUSE_RASTER_RESULT = 0 | 是否强制复用光栅化结果。设置后，在下次调用[OH_Drawing_TypographyPaint](capi-drawing-text-typography-h.md#oh_drawing_typographypaint)绘制时生效。<br>true表示强制复用光栅化结果，false表示允许更新光栅化结果，默认值为false。<br>**起始版本：** 26.0.0<br><!--Device-TYPOGRAPHY_ATTR_B_FORCE_REUSE_RASTER_RESULT = 0--><!--Device-TYPOGRAPHY_ATTR_B_FORCE_REUSE_RASTER_RESULT = 0-End--> |
+| TYPOGRAPHY_ATTR_B_FORCE_REUSE_RASTER_RESULT = 0 | 是否强制复用光栅化结果。设置后，在下次调用[OH_Drawing_TypographyPaint()](capi-drawing-text-typography-h.md#oh_drawing_typographypaint)绘制时生效。<br>true表示强制复用光栅化结果，false表示允许更新光栅化结果，默认值为false。<br>**起始版本：** 26.0.0<br><!--Device-TYPOGRAPHY_ATTR_B_FORCE_REUSE_RASTER_RESULT = 0--><!--Device-TYPOGRAPHY_ATTR_B_FORCE_REUSE_RASTER_RESULT = 0-End--> |
 
 ### OH_Drawing_TextBadgeType
 
@@ -870,7 +870,7 @@ OH_Drawing_ErrorCode OH_Drawing_GetTypographyAttributeBool(const OH_Drawing_Typo
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向排版对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [const OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向排版对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 | [OH_Drawing_TypographyAttributeId](capi-drawing-text-typography-h.md#oh_drawing_typographyattributeid) id | 排版样式属性id。 |
 | bool\* value | 指向bool类型属性的指针。作为出参使用。 |
 
@@ -900,7 +900,7 @@ OH_Drawing_ErrorCode OH_Drawing_SetTypographyAttributeBool(OH_Drawing_Typography
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向排版对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向排版对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 | [OH_Drawing_TypographyAttributeId](capi-drawing-text-typography-h.md#oh_drawing_typographyattributeid) id | 排版属性id，指定要设置的bool类型属性。 |
 | bool value | 要设置的bool值。 |
 
@@ -1280,7 +1280,7 @@ OH_Drawing_TypographyStyle* OH_Drawing_CreateTypographyStyle(void)
 
 **描述：**
 
-创建指向OH_Drawing_TypographyStyle对象的指针。不再需要[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)时，请使用 [OH_Drawing_DestroyTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_destroytypographystyle)接口释放该对象的指针。
+创建指向OH_Drawing_TypographyStyle对象的指针。不再需要[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)时，请使用 [OH_Drawing_DestroyTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_destroytypographystyle)接口释放该对象的指针。
 
 <!--Device-OH_Drawing_TypographyStyle* OH_Drawing_CreateTypographyStyle(void)--><!--Device-OH_Drawing_TypographyStyle* OH_Drawing_CreateTypographyStyle(void)-End-->
 
@@ -1314,7 +1314,7 @@ void OH_Drawing_DestroyTypographyStyle(OH_Drawing_TypographyStyle* style)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 
 ### OH_Drawing_SetTypographyTextDirection()
 
@@ -1336,7 +1336,7 @@ void OH_Drawing_SetTypographyTextDirection(OH_Drawing_TypographyStyle* style, in
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | int direction | 设置文本方向，设置0为从右到左，设置1或其他值为从左到右，具体可见[OH_Drawing_TextDirection](capi-drawing-text-typography-h.md#oh_drawing_textdirection)枚举。 |
 
 ### OH_Drawing_SetTypographyTextAlign()
@@ -1359,7 +1359,7 @@ void OH_Drawing_SetTypographyTextAlign(OH_Drawing_TypographyStyle* style, int al
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | int align | 设置文本对齐方式，设置1为右对齐，设置2为居中对齐，设置3为两端对齐，设置4为与文字方向相同，设置5为文字方向相反，设置0或其它为左对齐，具体可见[OH_Drawing_TextAlign](capi-drawing-text-typography-h.md#oh_drawing_textalign)枚举。 |
 
 ### OH_Drawing_SetTypographyTextMaxLines()
@@ -1382,7 +1382,7 @@ void OH_Drawing_SetTypographyTextMaxLines(OH_Drawing_TypographyStyle* style, int
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | int lineNumber | 最大行数，整数。传入0或负数时不显示文字。 |
 
 ### OH_Drawing_CreateTextStyle()
@@ -1393,7 +1393,7 @@ OH_Drawing_TextStyle* OH_Drawing_CreateTextStyle(void)
 
 **描述：**
 
-创建指向OH_Drawing_TextStyle对象的指针。不再需要[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)时，请使用[OH_Drawing_DestroyTextStyle](capi-drawing-text-typography-h.md#oh_drawing_destroytextstyle) 接口释放该对象的指针。
+创建指向OH_Drawing_TextStyle对象的指针。不再需要[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)时，请使用[OH_Drawing_DestroyTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_destroytextstyle) 接口释放该对象的指针。
 
 <!--Device-OH_Drawing_TextStyle* OH_Drawing_CreateTextStyle(void)--><!--Device-OH_Drawing_TextStyle* OH_Drawing_CreateTextStyle(void)-End-->
 
@@ -1427,7 +1427,7 @@ void OH_Drawing_DestroyTextStyle(OH_Drawing_TextStyle* style)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 ### OH_Drawing_SetTextStyleColor()
 
@@ -1449,7 +1449,7 @@ void OH_Drawing_SetTextStyleColor(OH_Drawing_TextStyle* style, uint32_t color)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | uint32_t color | 文本颜色，使用ARGB格式，例如入参为0xFFFF0000表示不透明红色。 |
 
 ### OH_Drawing_SetTextStyleFontSize()
@@ -1472,7 +1472,7 @@ void OH_Drawing_SetTextStyleFontSize(OH_Drawing_TextStyle* style, double fontSiz
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | double fontSize | 字号，单位为物理像素px。 |
 
 ### OH_Drawing_SetTextStyleFontWeight()
@@ -1495,7 +1495,7 @@ void OH_Drawing_SetTextStyleFontWeight(OH_Drawing_TextStyle* style, int fontWeig
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | int fontWeight | 设置字重，设置0字重为thin，设置1字重为extra-light，设置2字重为light，设置4字重为medium，设置5字重为semi-bold， <br>设置6字重为bold，设置7字重为extra-bold，设置8字重为black，设置3或其它字重为normal/regular，具体可见[OH_Drawing_FontWeight](capi-drawing-text-typography-h.md#oh_drawing_fontweight)枚举。 |
 
 ### OH_Drawing_SetTextStyleBaseLine()
@@ -1518,7 +1518,7 @@ void OH_Drawing_SetTextStyleBaseLine(OH_Drawing_TextStyle* style, int baseline)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | int baseline | 设置字体基线位置，设置1基线位于底部，设置0或其它基线在中间偏下的位置，具体可见[OH_Drawing_TextBaseline](capi-drawing-text-typography-h.md#oh_drawing_textbaseline)枚举。 |
 
 ### OH_Drawing_SetTextStyleDecoration()
@@ -1529,7 +1529,7 @@ void OH_Drawing_SetTextStyleDecoration(OH_Drawing_TextStyle* style, int decorati
 
 **描述：**
 
-设置指定文本样式中的装饰线类型，只能设置一个装饰线类型，添加多个需要使用[OH_Drawing_AddTextStyleDecoration](capi-drawing-text-typography-h.md#oh_drawing_addtextstyledecoration)。
+设置指定文本样式中的装饰线类型，只能设置一个装饰线类型，添加多个需要使用[OH_Drawing_AddTextStyleDecoration()](capi-drawing-text-typography-h.md#oh_drawing_addtextstyledecoration)。
 
 <!--Device-void OH_Drawing_SetTextStyleDecoration(OH_Drawing_TextStyle* style, int decoration)--><!--Device-void OH_Drawing_SetTextStyleDecoration(OH_Drawing_TextStyle* style, int decoration)-End-->
 
@@ -1541,7 +1541,7 @@ void OH_Drawing_SetTextStyleDecoration(OH_Drawing_TextStyle* style, int decorati
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | int decoration | 设置装饰，设置1为下划线，设置2为上划线，设置4为删除线，设置0或其它为无装饰，具体可见[OH_Drawing_TextDecoration](capi-drawing-text-typography-h.md#oh_drawing_textdecoration)枚举。 |
 
 ### OH_Drawing_AddTextStyleDecoration()
@@ -1564,7 +1564,7 @@ void OH_Drawing_AddTextStyleDecoration(OH_Drawing_TextStyle* style, int decorati
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | int decoration | 要新增的装饰。设置1为新增下划线，设置2为新增上划线，设置4为新增删除线。可通过位或操作一次新增多种装饰线。 <br>设置非[OH_Drawing_TextDecoration](capi-drawing-text-typography-h.md#oh_drawing_textdecoration)枚举的装饰样式则保持原有装饰。 |
 
 ### OH_Drawing_RemoveTextStyleDecoration()
@@ -1587,7 +1587,7 @@ void OH_Drawing_RemoveTextStyleDecoration(OH_Drawing_TextStyle* style, int decor
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | int decoration | 要删除的装饰。应该与现有的装饰相匹配，设置1为删除下划线，设置2为删除上划线，设置4为删除删除线，可通过位或操作一次删除多种装饰线。 <br>设置非[OH_Drawing_TextDecoration](capi-drawing-text-typography-h.md#oh_drawing_textdecoration)枚举的装饰样式则保持原有装饰。 |
 
 ### OH_Drawing_SetTextStyleDecorationColor()
@@ -1610,7 +1610,7 @@ void OH_Drawing_SetTextStyleDecorationColor(OH_Drawing_TextStyle* style, uint32_
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | uint32_t color | 装饰线颜色，使用ARGB格式，例如入参为0xFFFF0000表示不透明红色。如果不调用该接口或者设置color为0时，装饰线颜色跟随文本颜色。 |
 
 ### OH_Drawing_SetTextStyleFontHeight()
@@ -1633,7 +1633,7 @@ void OH_Drawing_SetTextStyleFontHeight(OH_Drawing_TextStyle* style, double fontH
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | double fontHeight | 当前字体大小的倍数。 |
 
 ### OH_Drawing_SetTextStyleFontFamilies()
@@ -1656,7 +1656,7 @@ void OH_Drawing_SetTextStyleFontFamilies(OH_Drawing_TextStyle* style, int fontFa
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | int fontFamiliesNumber | 字体名称数量，禁止填入负数。 |
 | const char\* fontFamilies[] | 指向字体家族类型的指针。 |
 
@@ -1680,7 +1680,7 @@ void OH_Drawing_SetTextStyleFontStyle(OH_Drawing_TextStyle* style, int fontStyle
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | int fontStyle | 设置字体样式，设置1为斜体，设置2为倾斜字体，设置0或其它为非斜体，具体可见[OH_Drawing_FontStyle](capi-drawing-text-typography-h.md#oh_drawing_fontstyle)枚举。 |
 
 ### OH_Drawing_SetTextStyleLocale()
@@ -1703,7 +1703,7 @@ void OH_Drawing_SetTextStyleLocale(OH_Drawing_TextStyle* style, const char* loca
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | const char\* locale | 语言类型，数据类型为指向char的指针。格式参考BCP 47语言标签标准，如'en'代表英文，'zh-Hans'代表简体中文，'zh-Hant'代表繁体中文。未指定时默认locale为'zh-Hans'。 |
 
 ### OH_Drawing_SetTextStyleForegroundBrush()
@@ -1726,8 +1726,8 @@ void OH_Drawing_SetTextStyleForegroundBrush(OH_Drawing_TextStyle* style, OH_Draw
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
-| [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)\* foregroundBrush | 指向画刷[OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)对象的指针，由[OH_Drawing_BrushCreate](capi-drawing-brush-h.md#oh_drawing_brushcreate)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)\* foregroundBrush | 指向画刷[OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)对象的指针，由[OH_Drawing_BrushCreate()](capi-drawing-brush-h.md#oh_drawing_brushcreate)获取。 |
 
 ### OH_Drawing_TextStyleGetForegroundBrush()
 
@@ -1749,8 +1749,8 @@ void OH_Drawing_TextStyleGetForegroundBrush(OH_Drawing_TextStyle* style, OH_Draw
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
-| [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)\* foregroundBrush | 指向画刷[OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)对象的指针，由[OH_Drawing_BrushCreate](capi-drawing-brush-h.md#oh_drawing_brushcreate)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)\* foregroundBrush | 指向画刷[OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)对象的指针，由[OH_Drawing_BrushCreate()](capi-drawing-brush-h.md#oh_drawing_brushcreate)获取。 |
 
 ### OH_Drawing_SetTextStyleForegroundPen()
 
@@ -1772,8 +1772,8 @@ void OH_Drawing_SetTextStyleForegroundPen(OH_Drawing_TextStyle* style, OH_Drawin
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
-| [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)\* foregroundPen | 指向画笔[OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)对象的指针，由[OH_Drawing_PenCreate](capi-drawing-pen-h.md#oh_drawing_pencreate)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)\* foregroundPen | 指向画笔[OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)对象的指针，由[OH_Drawing_PenCreate()](capi-drawing-pen-h.md#oh_drawing_pencreate)获取。 |
 
 ### OH_Drawing_TextStyleGetForegroundPen()
 
@@ -1795,8 +1795,8 @@ void OH_Drawing_TextStyleGetForegroundPen(OH_Drawing_TextStyle* style, OH_Drawin
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
-| [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)\* foregroundPen | 指向画笔[OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)对象的指针，由[OH_Drawing_PenCreate](capi-drawing-pen-h.md#oh_drawing_pencreate)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)\* foregroundPen | 指向画笔[OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)对象的指针，由[OH_Drawing_PenCreate()](capi-drawing-pen-h.md#oh_drawing_pencreate)获取。 |
 
 ### OH_Drawing_SetTextStyleBackgroundBrush()
 
@@ -1818,8 +1818,8 @@ void OH_Drawing_SetTextStyleBackgroundBrush(OH_Drawing_TextStyle* style, OH_Draw
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
-| [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)\* backgroundBrush | 指向画刷[OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)对象的指针，由[OH_Drawing_BrushCreate](capi-drawing-brush-h.md#oh_drawing_brushcreate)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)\* backgroundBrush | 指向画刷[OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)对象的指针，由[OH_Drawing_BrushCreate()](capi-drawing-brush-h.md#oh_drawing_brushcreate)获取。 |
 
 ### OH_Drawing_TextStyleGetBackgroundBrush()
 
@@ -1841,8 +1841,8 @@ void OH_Drawing_TextStyleGetBackgroundBrush(OH_Drawing_TextStyle* style, OH_Draw
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
-| [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)\* backgroundBrush | 指向画刷[OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)对象的指针，由[OH_Drawing_BrushCreate](capi-drawing-brush-h.md#oh_drawing_brushcreate)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)\* backgroundBrush | 指向画刷[OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)对象的指针，由[OH_Drawing_BrushCreate()](capi-drawing-brush-h.md#oh_drawing_brushcreate)获取。 |
 
 ### OH_Drawing_SetTextStyleBackgroundPen()
 
@@ -1864,8 +1864,8 @@ void OH_Drawing_SetTextStyleBackgroundPen(OH_Drawing_TextStyle* style, OH_Drawin
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
-| [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)\* backgroundPen | 指向画笔[OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)对象的指针，由[OH_Drawing_PenCreate](capi-drawing-pen-h.md#oh_drawing_pencreate)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)\* backgroundPen | 指向画笔[OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)对象的指针，由[OH_Drawing_PenCreate()](capi-drawing-pen-h.md#oh_drawing_pencreate)获取。 |
 
 ### OH_Drawing_TextStyleGetBackgroundPen()
 
@@ -1887,8 +1887,8 @@ void OH_Drawing_TextStyleGetBackgroundPen(OH_Drawing_TextStyle* style, OH_Drawin
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
-| [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)\* backgroundPen | 指向画笔[OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)对象的指针，由[OH_Drawing_PenCreate](capi-drawing-pen-h.md#oh_drawing_pencreate)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)\* backgroundPen | 指向画笔[OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)对象的指针，由[OH_Drawing_PenCreate()](capi-drawing-pen-h.md#oh_drawing_pencreate)获取。 |
 
 ### OH_Drawing_CreateTypographyHandler()
 
@@ -1898,7 +1898,7 @@ OH_Drawing_TypographyCreate* OH_Drawing_CreateTypographyHandler(OH_Drawing_Typog
 
 **描述：**
 
-创建指向OH_Drawing_TypographyCreate对象的指针。不再需要[OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)时，请使用 [OH_Drawing_DestroyTypographyHandler](capi-drawing-text-typography-h.md#oh_drawing_destroytypographyhandler)接口释放该对象的指针。建议优先使用[OH_Drawing_CreateSharedFontCollection](capi-drawing-font-collection-h.md#oh_drawing_createsharedfontcollection)函数创建 [OH_Drawing_FontCollection](capi-drawing-oh-drawing-fontcollection.md)对象。
+创建指向OH_Drawing_TypographyCreate对象的指针。不再需要[OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)时，请使用 [OH_Drawing_DestroyTypographyHandler()](capi-drawing-text-typography-h.md#oh_drawing_destroytypographyhandler)接口释放该对象的指针。建议优先使用[OH_Drawing_CreateSharedFontCollection()](capi-drawing-font-collection-h.md#oh_drawing_createsharedfontcollection)函数创建 [OH_Drawing_FontCollection](capi-drawing-oh-drawing-fontcollection.md)对象。
 
 <!--Device-OH_Drawing_TypographyCreate* OH_Drawing_CreateTypographyHandler(OH_Drawing_TypographyStyle* style, OH_Drawing_FontCollection* fontCollection)--><!--Device-OH_Drawing_TypographyCreate* OH_Drawing_CreateTypographyHandler(OH_Drawing_TypographyStyle* style, OH_Drawing_FontCollection* fontCollection)-End-->
 
@@ -1910,8 +1910,8 @@ OH_Drawing_TypographyCreate* OH_Drawing_CreateTypographyHandler(OH_Drawing_Typog
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
-| [OH_Drawing_FontCollection](capi-drawing-oh-drawing-fontcollection.md)\* fontCollection | 指向字体集对象[OH_Drawing_FontCollection](capi-drawing-oh-drawing-fontcollection.md)的指针，由[OH_Drawing_CreateFontCollection](capi-drawing-font-collection-h.md#oh_drawing_createfontcollection)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_FontCollection](capi-drawing-oh-drawing-fontcollection.md)\* fontCollection | 指向字体集对象[OH_Drawing_FontCollection](capi-drawing-oh-drawing-fontcollection.md)的指针，由[OH_Drawing_CreateFontCollection()](capi-drawing-font-collection-h.md#oh_drawing_createfontcollection)获取。 |
 
 **返回值：**
 
@@ -1939,7 +1939,7 @@ void OH_Drawing_DestroyTypographyHandler(OH_Drawing_TypographyCreate* handler)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | 指向[OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)对象的指针，由[OH_Drawing_CreateTypographyHandler](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler)获取。 |
+| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | 指向[OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)对象的指针，由[OH_Drawing_CreateTypographyHandler()](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler)获取。 |
 
 ### OH_Drawing_TypographyHandlerPushTextStyle()
 
@@ -1961,8 +1961,8 @@ void OH_Drawing_TypographyHandlerPushTextStyle(OH_Drawing_TypographyCreate* hand
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | 指向[OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)对象的指针，由[OH_Drawing_CreateTypographyHandler](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler)获取。 |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | 指向[OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)对象的指针，由[OH_Drawing_CreateTypographyHandler()](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 ### OH_Drawing_TypographyHandlerAddText()
 
@@ -1984,7 +1984,7 @@ void OH_Drawing_TypographyHandlerAddText(OH_Drawing_TypographyCreate* handler, c
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | 指向[OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)对象的指针，由[OH_Drawing_CreateTypographyHandler](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler)获取。 |
+| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | 指向[OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)对象的指针，由[OH_Drawing_CreateTypographyHandler()](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler)获取。 |
 | const char\* text | 指向文本内容的指针。 |
 
 ### OH_Drawing_TypographyHandlerPopTextStyle()
@@ -2007,7 +2007,7 @@ void OH_Drawing_TypographyHandlerPopTextStyle(OH_Drawing_TypographyCreate* handl
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | 指向[OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)对象的指针，由[OH_Drawing_CreateTypographyHandler](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler)获取。 |
+| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | 指向[OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)对象的指针，由[OH_Drawing_CreateTypographyHandler()](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler)获取。 |
 
 ### OH_Drawing_CreateTypography()
 
@@ -2017,7 +2017,7 @@ OH_Drawing_Typography* OH_Drawing_CreateTypography(OH_Drawing_TypographyCreate* 
 
 **描述：**
 
-创建指向OH_Drawing_Typography对象的指针。不再需要[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)时，请使用[OH_Drawing_DestroyTypography](capi-drawing-text-typography-h.md#oh_drawing_destroytypography) 接口释放该对象的指针。
+创建指向OH_Drawing_Typography对象的指针。不再需要[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)时，请使用[OH_Drawing_DestroyTypography()](capi-drawing-text-typography-h.md#oh_drawing_destroytypography) 接口释放该对象的指针。
 
 <!--Device-OH_Drawing_Typography* OH_Drawing_CreateTypography(OH_Drawing_TypographyCreate* handler)--><!--Device-OH_Drawing_Typography* OH_Drawing_CreateTypography(OH_Drawing_TypographyCreate* handler)-End-->
 
@@ -2029,7 +2029,7 @@ OH_Drawing_Typography* OH_Drawing_CreateTypography(OH_Drawing_TypographyCreate* 
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | 指向[OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)对象的指针，由[OH_Drawing_CreateTypographyHandler](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler)获取。 |
+| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | 指向[OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)对象的指针，由[OH_Drawing_CreateTypographyHandler()](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler)获取。 |
 
 **返回值：**
 
@@ -2057,7 +2057,7 @@ void OH_Drawing_DestroyTypography(OH_Drawing_Typography* typography)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向排版对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向排版对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 
 ### OH_Drawing_TypographyLayout()
 
@@ -2079,7 +2079,7 @@ void OH_Drawing_TypographyLayout(OH_Drawing_Typography* typography, double maxWi
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向排版对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向排版对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 | double maxWidth | 文本排版的单行最大宽度，单位为物理像素px。取值应大于0。 |
 
 ### OH_Drawing_TypographyPaint()
@@ -2090,7 +2090,7 @@ void OH_Drawing_TypographyPaint(OH_Drawing_Typography* typography, OH_Drawing_Ca
 
 **描述：**
 
-在指定位置绘制文本，从左上角开始绘制，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用并生效之后调用。
+在指定位置绘制文本，从左上角开始绘制，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用并生效之后调用。
 
 <!--Device-void OH_Drawing_TypographyPaint(OH_Drawing_Typography* typography, OH_Drawing_Canvas* canvas, double positionX, double positionY)--><!--Device-void OH_Drawing_TypographyPaint(OH_Drawing_Typography* typography, OH_Drawing_Canvas* canvas, double positionX, double positionY)-End-->
 
@@ -2102,8 +2102,8 @@ void OH_Drawing_TypographyPaint(OH_Drawing_Typography* typography, OH_Drawing_Ca
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
-| [OH_Drawing_Canvas](capi-drawing-oh-drawing-canvas.md)\* canvas | 指向OH_Drawing_Canvas对象的指针，由[OH_Drawing_CanvasCreate](capi-drawing-canvas-h.md#oh_drawing_canvascreate)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Canvas](capi-drawing-oh-drawing-canvas.md)\* canvas | 指向OH_Drawing_Canvas对象的指针，由[OH_Drawing_CanvasCreate()](capi-drawing-canvas-h.md#oh_drawing_canvascreate)获取。 |
 | double positionX | 文本绘制起始位置的水平坐标（即文本区域左上角的x坐标），单位为物理像素px。以画布左上角为坐标原点，向右为正方向。 |
 | double positionY | 文本绘制起始位置的垂直坐标（即文本区域左上角的y坐标），单位为物理像素px。以画布左上角为坐标原点，向下为正方向。 |
 
@@ -2115,7 +2115,7 @@ void OH_Drawing_TypographyPaintOnPath(OH_Drawing_Typography* typography, OH_Draw
 
 **描述：**
 
-沿指定路径绘制文本，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用并生效之后调用。建议搭配 [OH_Drawing_SetTypographyTextMaxLines](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines)接口设置最大行为1行，避免因文本宽度超过排版宽度出现跨行重叠问题。
+沿指定路径绘制文本，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用并生效之后调用。建议搭配 [OH_Drawing_SetTypographyTextMaxLines()](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines)接口设置最大行为1行，避免因文本宽度超过排版宽度出现跨行重叠问题。
 
 <!--Device-void OH_Drawing_TypographyPaintOnPath(OH_Drawing_Typography* typography, OH_Drawing_Canvas* canvas, OH_Drawing_Path* path, double hOffset, double vOffset)--><!--Device-void OH_Drawing_TypographyPaintOnPath(OH_Drawing_Typography* typography, OH_Drawing_Canvas* canvas, OH_Drawing_Path* path, double hOffset, double vOffset)-End-->
 
@@ -2127,9 +2127,9 @@ void OH_Drawing_TypographyPaintOnPath(OH_Drawing_Typography* typography, OH_Draw
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
-| [OH_Drawing_Canvas](capi-drawing-oh-drawing-canvas.md)\* canvas | 指向OH_Drawing_Canvas对象的指针，由[OH_Drawing_CanvasCreate](capi-drawing-canvas-h.md#oh_drawing_canvascreate)获取。 |
-| [OH_Drawing_Path](capi-drawing-oh-drawing-path.md)\* path | 指向OH_Drawing_Path对象的指针，由[OH_Drawing_PathCreate](capi-drawing-path-h.md#oh_drawing_pathcreate)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Canvas](capi-drawing-oh-drawing-canvas.md)\* canvas | 指向OH_Drawing_Canvas对象的指针，由[OH_Drawing_CanvasCreate()](capi-drawing-canvas-h.md#oh_drawing_canvascreate)获取。 |
+| [OH_Drawing_Path](capi-drawing-oh-drawing-path.md)\* path | 指向OH_Drawing_Path对象的指针，由[OH_Drawing_PathCreate()](capi-drawing-path-h.md#oh_drawing_pathcreate)获取。 |
 | double hOffset | 水平偏移量，单位为物理像素px。文本沿路径的水平偏移（X 轴），向右为正，向左为负。 |
 | double vOffset | 垂直偏移量，单位为物理像素px。文本沿路径的垂直偏移（Y 轴），向下为正，向上为负。 |
 
@@ -2153,9 +2153,9 @@ OH_Drawing_RectSize OH_Drawing_TypographyLayoutWithConstraintsWithBuffer(OH_Draw
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向文本对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向文本对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 | [OH_Drawing_RectSize](capi-drawing-oh-drawing-rectsize.md) constraintsRect | 约束布局的高度和宽度。 |
-| [OH_Drawing_Array](capi-drawing-oh-drawing-array.md)\*\* fitStrRangeArr | 作为出参，包含实际容纳的段落文本的字符范围。指向数组对象[OH_Drawing_Array](capi-drawing-oh-drawing-array.md)的指针。 <br>通过[OH_Drawing_ReleaseArrayBuffer](capi-drawing-text-typography-h.md#oh_drawing_releasearraybuffer)释放内存。 |
+| [OH_Drawing_Array](capi-drawing-oh-drawing-array.md)\*\* fitStrRangeArr | 作为出参，包含实际容纳的段落文本的字符范围。指向数组对象[OH_Drawing_Array](capi-drawing-oh-drawing-array.md)的指针。 <br>通过[OH_Drawing_ReleaseArrayBuffer()](capi-drawing-text-typography-h.md#oh_drawing_releasearraybuffer)释放内存。 |
 | size_t\* fitStrRangeArrayLen | 作为出参，容纳的字符串数组的大小。 |
 
 **返回值：**
@@ -2213,7 +2213,7 @@ OH_Drawing_ErrorCode OH_Drawing_ReleaseArrayBuffer(OH_Drawing_Array* array)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Array](capi-drawing-oh-drawing-array.md)\* array | 指向数组对象[OH_Drawing_Array](capi-drawing-oh-drawing-array.md)的指针。 <br>支持的数组类型： <br>字体全名数组，通过[OH_Drawing_GetSystemFontFullNamesByType](capi-drawing-text-font-descriptor-h.md#oh_drawing_getsystemfontfullnamesbytype)获取。 <br>文本行数组，通过[OH_Drawing_TypographyGetTextLines](capi-drawing-text-line-h.md#oh_drawing_typographygettextlines)获取。 <br>字符串索引数组，通过[OH_Drawing_GetRunStringIndices](capi-drawing-text-run-h.md#oh_drawing_getrunstringindices)获取。 <br>矩形数组，通过[OH_Drawing_RectCreateArray](capi-drawing-rect-h.md#oh_drawing_rectcreatearray)获取。 <br>字体描述符数组，通过[OH_Drawing_GetFontFullDescriptorsFromStream](capi-drawing-text-font-descriptor-h.md#oh_drawing_getfontfulldescriptorsfromstream)或 [OH_Drawing_GetFontFullDescriptorsFromPath](capi-drawing-text-font-descriptor-h.md#oh_drawing_getfontfulldescriptorsfrompath)获取。 <br>文本范围数组，通过[OH_Drawing_TypographyLayoutWithConstraintsWithBuffer](capi-drawing-text-typography-h.md#oh_drawing_typographylayoutwithconstraintswithbuffer)获取。 |
+| [OH_Drawing_Array](capi-drawing-oh-drawing-array.md)\* array | 指向数组对象[OH_Drawing_Array](capi-drawing-oh-drawing-array.md)的指针。 <br>支持的数组类型： <br>字体全名数组，通过[OH_Drawing_GetSystemFontFullNamesByType()](capi-drawing-text-font-descriptor-h.md#oh_drawing_getsystemfontfullnamesbytype)获取。 <br>文本行数组，通过[OH_Drawing_TypographyGetTextLines()](capi-drawing-text-line-h.md#oh_drawing_typographygettextlines)获取。 <br>字符串索引数组，通过[OH_Drawing_GetRunStringIndices()](capi-drawing-text-run-h.md#oh_drawing_getrunstringindices)获取。 <br>矩形数组，通过[OH_Drawing_RectCreateArray()](capi-drawing-rect-h.md#oh_drawing_rectcreatearray)获取。 <br>字体描述符数组，通过[OH_Drawing_GetFontFullDescriptorsFromStream()](capi-drawing-text-font-descriptor-h.md#oh_drawing_getfontfulldescriptorsfromstream)或 [OH_Drawing_GetFontFullDescriptorsFromPath()](capi-drawing-text-font-descriptor-h.md#oh_drawing_getfontfulldescriptorsfrompath)获取。 <br>文本范围数组，通过[OH_Drawing_TypographyLayoutWithConstraintsWithBuffer()](capi-drawing-text-typography-h.md#oh_drawing_typographylayoutwithconstraintswithbuffer)获取。 |
 
 **返回值：**
 
@@ -2229,7 +2229,7 @@ double OH_Drawing_TypographyGetMaxWidth(OH_Drawing_Typography* typography)
 
 **描述：**
 
-获取用户设置的排版宽度，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。
+获取用户设置的排版宽度，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。
 
 <!--Device-double OH_Drawing_TypographyGetMaxWidth(OH_Drawing_Typography* typography)--><!--Device-double OH_Drawing_TypographyGetMaxWidth(OH_Drawing_Typography* typography)-End-->
 
@@ -2241,7 +2241,7 @@ double OH_Drawing_TypographyGetMaxWidth(OH_Drawing_Typography* typography)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 
 **返回值：**
 
@@ -2257,7 +2257,7 @@ double OH_Drawing_TypographyGetHeight(OH_Drawing_Typography* typography)
 
 **描述：**
 
-获取排版对象整体的高度，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。
+获取排版对象整体的高度，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。
 
 <!--Device-double OH_Drawing_TypographyGetHeight(OH_Drawing_Typography* typography)--><!--Device-double OH_Drawing_TypographyGetHeight(OH_Drawing_Typography* typography)-End-->
 
@@ -2269,7 +2269,7 @@ double OH_Drawing_TypographyGetHeight(OH_Drawing_Typography* typography)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 
 **返回值：**
 
@@ -2285,7 +2285,7 @@ double OH_Drawing_TypographyGetLongestLine(OH_Drawing_Typography* typography)
 
 **描述：**
 
-获取排版对象最长行的宽度，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用，建议实际使用时将返回值向上取整。当文本内容为空时，返回0.0。
+获取排版对象最长行的宽度，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用，建议实际使用时将返回值向上取整。当文本内容为空时，返回0.0。
 
 <!--Device-double OH_Drawing_TypographyGetLongestLine(OH_Drawing_Typography* typography)--><!--Device-double OH_Drawing_TypographyGetLongestLine(OH_Drawing_Typography* typography)-End-->
 
@@ -2297,7 +2297,7 @@ double OH_Drawing_TypographyGetLongestLine(OH_Drawing_Typography* typography)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 
 **返回值：**
 
@@ -2313,7 +2313,7 @@ double OH_Drawing_TypographyGetLongestLineWithIndent(OH_Drawing_Typography* typo
 
 **描述：**
 
-获取排版对象最长行的宽度（该宽度包含当前行缩进的宽度），该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用，建议实际使用时将返回值向上取整。当文本内容为空时，返回0.0。
+获取排版对象最长行的宽度（该宽度包含当前行缩进的宽度），该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用，建议实际使用时将返回值向上取整。当文本内容为空时，返回0.0。
 
 <!--Device-double OH_Drawing_TypographyGetLongestLineWithIndent(OH_Drawing_Typography* typography)--><!--Device-double OH_Drawing_TypographyGetLongestLineWithIndent(OH_Drawing_Typography* typography)-End-->
 
@@ -2325,7 +2325,7 @@ double OH_Drawing_TypographyGetLongestLineWithIndent(OH_Drawing_Typography* typo
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 
 **返回值：**
 
@@ -2341,7 +2341,7 @@ double OH_Drawing_TypographyGetMinIntrinsicWidth(OH_Drawing_Typography* typograp
 
 **描述：**
 
-获取排版对象的最小固有宽度，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。
+获取排版对象的最小固有宽度，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。
 
 <!--Device-double OH_Drawing_TypographyGetMinIntrinsicWidth(OH_Drawing_Typography* typography)--><!--Device-double OH_Drawing_TypographyGetMinIntrinsicWidth(OH_Drawing_Typography* typography)-End-->
 
@@ -2353,7 +2353,7 @@ double OH_Drawing_TypographyGetMinIntrinsicWidth(OH_Drawing_Typography* typograp
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 
 **返回值：**
 
@@ -2369,7 +2369,7 @@ double OH_Drawing_TypographyGetMaxIntrinsicWidth(OH_Drawing_Typography* typograp
 
 **描述：**
 
-获取排版对象的最大固有宽度，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。
+获取排版对象的最大固有宽度，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。
 
 <!--Device-double OH_Drawing_TypographyGetMaxIntrinsicWidth(OH_Drawing_Typography* typography)--><!--Device-double OH_Drawing_TypographyGetMaxIntrinsicWidth(OH_Drawing_Typography* typography)-End-->
 
@@ -2381,7 +2381,7 @@ double OH_Drawing_TypographyGetMaxIntrinsicWidth(OH_Drawing_Typography* typograp
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 
 **返回值：**
 
@@ -2397,7 +2397,7 @@ double OH_Drawing_TypographyGetAlphabeticBaseline(OH_Drawing_Typography* typogra
 
 **描述：**
 
-获取排版对象的字母基线位置，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。
+获取排版对象的字母基线位置，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。
 
 <!--Device-double OH_Drawing_TypographyGetAlphabeticBaseline(OH_Drawing_Typography* typography)--><!--Device-double OH_Drawing_TypographyGetAlphabeticBaseline(OH_Drawing_Typography* typography)-End-->
 
@@ -2409,7 +2409,7 @@ double OH_Drawing_TypographyGetAlphabeticBaseline(OH_Drawing_Typography* typogra
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 
 **返回值：**
 
@@ -2425,7 +2425,7 @@ double OH_Drawing_TypographyGetIdeographicBaseline(OH_Drawing_Typography* typogr
 
 **描述：**
 
-获取排版对象的表意文字基线位置，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。
+获取排版对象的表意文字基线位置，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。
 
 <!--Device-double OH_Drawing_TypographyGetIdeographicBaseline(OH_Drawing_Typography* typography)--><!--Device-double OH_Drawing_TypographyGetIdeographicBaseline(OH_Drawing_Typography* typography)-End-->
 
@@ -2437,7 +2437,7 @@ double OH_Drawing_TypographyGetIdeographicBaseline(OH_Drawing_Typography* typogr
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 
 **返回值：**
 
@@ -2465,7 +2465,7 @@ void OH_Drawing_TypographyHandlerAddPlaceholder(OH_Drawing_TypographyCreate* han
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | 指向[OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)对象的指针，由[OH_Drawing_CreateTypographyHandler](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler)获取。 |
+| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | 指向[OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)对象的指针，由[OH_Drawing_CreateTypographyHandler()](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler)获取。 |
 | [OH_Drawing_PlaceholderSpan](capi-drawing-oh-drawing-placeholderspan.md)\* span | 指向[OH_Drawing_PlaceholderSpan](capi-drawing-oh-drawing-placeholderspan.md)对象的指针。 |
 
 ### OH_Drawing_TypographyDidExceedMaxLines()
@@ -2476,7 +2476,7 @@ bool OH_Drawing_TypographyDidExceedMaxLines(OH_Drawing_Typography* typography)
 
 **描述：**
 
-获取排版对象中文本是否超过最大行，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用，如果没有通过 [OH_Drawing_SetTypographyTextMaxLines](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines)接口设置最大行，则返回false。
+获取排版对象中文本是否超过最大行，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用，如果没有通过 [OH_Drawing_SetTypographyTextMaxLines()](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines)接口设置最大行，则返回false。
 
 <!--Device-bool OH_Drawing_TypographyDidExceedMaxLines(OH_Drawing_Typography* typography)--><!--Device-bool OH_Drawing_TypographyDidExceedMaxLines(OH_Drawing_Typography* typography)-End-->
 
@@ -2488,7 +2488,7 @@ bool OH_Drawing_TypographyDidExceedMaxLines(OH_Drawing_Typography* typography)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 
 **返回值：**
 
@@ -2504,7 +2504,7 @@ OH_Drawing_TextBox* OH_Drawing_TypographyGetRectsForRange(OH_Drawing_Typography*
 
 **描述：**
 
-获取排版对象中指定范围内的文本框，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。不再需要[OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)时，请使用 [OH_Drawing_TypographyDestroyTextBox](capi-drawing-text-typography-h.md#oh_drawing_typographydestroytextbox)接口释放该对象的指针。
+获取排版对象中指定范围内的文本框，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。不再需要[OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)时，请使用 [OH_Drawing_TypographyDestroyTextBox()](capi-drawing-text-typography-h.md#oh_drawing_typographydestroytextbox)接口释放该对象的指针。
 
 <!--Device-OH_Drawing_TextBox* OH_Drawing_TypographyGetRectsForRange(OH_Drawing_Typography* typography, size_t start, size_t end, OH_Drawing_RectHeightStyle heightStyle, OH_Drawing_RectWidthStyle widthStyle)--><!--Device-OH_Drawing_TextBox* OH_Drawing_TypographyGetRectsForRange(OH_Drawing_Typography* typography, size_t start, size_t end, OH_Drawing_RectHeightStyle heightStyle, OH_Drawing_RectWidthStyle widthStyle)-End-->
 
@@ -2516,7 +2516,7 @@ OH_Drawing_TextBox* OH_Drawing_TypographyGetRectsForRange(OH_Drawing_Typography*
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 | size_t start | 开始位置，取值范围为[0, 文本长度]，按UTF-16代码单元计数。需小于end，否则返回空。 |
 | size_t end | 结束位置，取值范围为[0, 文本长度]，按UTF-16代码单元计数。超出文本长度时按文本长度处理；为0时返回空。 |
 | [OH_Drawing_RectHeightStyle](capi-drawing-text-typography-h.md#oh_drawing_rectheightstyle) heightStyle | 设置高度样式，支持可选的高度样式具体可见[OH_Drawing_RectHeightStyle](capi-drawing-text-typography-h.md#oh_drawing_rectheightstyle)枚举。 |
@@ -2536,7 +2536,7 @@ OH_Drawing_TextBox* OH_Drawing_TypographyGetRectsForPlaceholders(OH_Drawing_Typo
 
 **描述：**
 
-获取排版对象中占位符的文本框，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。不再需要[OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)时，请使用 [OH_Drawing_TypographyDestroyTextBox](capi-drawing-text-typography-h.md#oh_drawing_typographydestroytextbox)接口释放该对象的指针。
+获取排版对象中占位符的文本框，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。不再需要[OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)时，请使用 [OH_Drawing_TypographyDestroyTextBox()](capi-drawing-text-typography-h.md#oh_drawing_typographydestroytextbox)接口释放该对象的指针。
 
 <!--Device-OH_Drawing_TextBox* OH_Drawing_TypographyGetRectsForPlaceholders(OH_Drawing_Typography* typography)--><!--Device-OH_Drawing_TextBox* OH_Drawing_TypographyGetRectsForPlaceholders(OH_Drawing_Typography* typography)-End-->
 
@@ -2548,7 +2548,7 @@ OH_Drawing_TextBox* OH_Drawing_TypographyGetRectsForPlaceholders(OH_Drawing_Typo
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 
 **返回值：**
 
@@ -2576,8 +2576,8 @@ float OH_Drawing_GetLeftFromTextBox(OH_Drawing_TextBox* textbox, int index)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textbox | 指向OH_Drawing_TextBox对象的指针，由[OH_Drawing_TypographyGetRectsForRange](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange)或 [OH_Drawing_TypographyGetRectsForPlaceholders](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders)获取。 |
-| int index | 文本框的索引，取值范围为[0, 文本框数量-1]，文本框数量可通过[OH_Drawing_GetSizeOfTextBox](capi-drawing-text-typography-h.md#oh_drawing_getsizeoftextbox)获取。超出范围时返回0.0。 |
+| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textbox | 指向OH_Drawing_TextBox对象的指针，由[OH_Drawing_TypographyGetRectsForRange()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange)或 [OH_Drawing_TypographyGetRectsForPlaceholders()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders)获取。 |
+| int index | 文本框的索引，取值范围为[0, 文本框数量-1]，文本框数量可通过[OH_Drawing_GetSizeOfTextBox()](capi-drawing-text-typography-h.md#oh_drawing_getsizeoftextbox)获取。超出范围时返回0.0。 |
 
 **返回值：**
 
@@ -2605,8 +2605,8 @@ float OH_Drawing_GetRightFromTextBox(OH_Drawing_TextBox* textbox, int index)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textbox | 指向OH_Drawing_TextBox对象的指针，由[OH_Drawing_TypographyGetRectsForRange](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange)或 [OH_Drawing_TypographyGetRectsForPlaceholders](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders)获取。 |
-| int index | 文本框的索引，取值范围为[0, 文本框数量-1]，文本框数量可通过[OH_Drawing_GetSizeOfTextBox](capi-drawing-text-typography-h.md#oh_drawing_getsizeoftextbox)获取。超出范围时返回0.0。 |
+| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textbox | 指向OH_Drawing_TextBox对象的指针，由[OH_Drawing_TypographyGetRectsForRange()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange)或 [OH_Drawing_TypographyGetRectsForPlaceholders()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders)获取。 |
+| int index | 文本框的索引，取值范围为[0, 文本框数量-1]，文本框数量可通过[OH_Drawing_GetSizeOfTextBox()](capi-drawing-text-typography-h.md#oh_drawing_getsizeoftextbox)获取。超出范围时返回0.0。 |
 
 **返回值：**
 
@@ -2634,8 +2634,8 @@ float OH_Drawing_GetTopFromTextBox(OH_Drawing_TextBox* textbox, int index)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textbox | 指向OH_Drawing_TextBox对象的指针，由[OH_Drawing_TypographyGetRectsForRange](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange)或 [OH_Drawing_TypographyGetRectsForPlaceholders](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders)获取。 |
-| int index | 文本框的索引，取值范围为[0, 文本框数量-1]，文本框数量可通过[OH_Drawing_GetSizeOfTextBox](capi-drawing-text-typography-h.md#oh_drawing_getsizeoftextbox)获取。超出范围时返回0.0。 |
+| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textbox | 指向OH_Drawing_TextBox对象的指针，由[OH_Drawing_TypographyGetRectsForRange()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange)或 [OH_Drawing_TypographyGetRectsForPlaceholders()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders)获取。 |
+| int index | 文本框的索引，取值范围为[0, 文本框数量-1]，文本框数量可通过[OH_Drawing_GetSizeOfTextBox()](capi-drawing-text-typography-h.md#oh_drawing_getsizeoftextbox)获取。超出范围时返回0.0。 |
 
 **返回值：**
 
@@ -2663,8 +2663,8 @@ float OH_Drawing_GetBottomFromTextBox(OH_Drawing_TextBox* textbox, int index)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textbox | 指向OH_Drawing_TextBox对象的指针，由[OH_Drawing_TypographyGetRectsForRange](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange)或 [OH_Drawing_TypographyGetRectsForPlaceholders](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders)获取。 |
-| int index | 文本框的索引，取值范围为[0, 文本框数量-1]，文本框数量可通过[OH_Drawing_GetSizeOfTextBox](capi-drawing-text-typography-h.md#oh_drawing_getsizeoftextbox)获取。超出范围时返回0.0。 |
+| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textbox | 指向OH_Drawing_TextBox对象的指针，由[OH_Drawing_TypographyGetRectsForRange()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange)或 [OH_Drawing_TypographyGetRectsForPlaceholders()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders)获取。 |
+| int index | 文本框的索引，取值范围为[0, 文本框数量-1]，文本框数量可通过[OH_Drawing_GetSizeOfTextBox()](capi-drawing-text-typography-h.md#oh_drawing_getsizeoftextbox)获取。超出范围时返回0.0。 |
 
 **返回值：**
 
@@ -2692,8 +2692,8 @@ int OH_Drawing_GetTextDirectionFromTextBox(OH_Drawing_TextBox* textbox, int inde
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textbox | 指向[OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)对象的指针，由[OH_Drawing_TypographyGetRectsForRange](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange)或 [OH_Drawing_TypographyGetRectsForPlaceholders](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders)获取。 |
-| int index | 文本框的索引，取值范围为[0, 文本框数量-1]，文本框数量可通过[OH_Drawing_GetSizeOfTextBox](capi-drawing-text-typography-h.md#oh_drawing_getsizeoftextbox)获取。超出范围时返回0。 |
+| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textbox | 指向[OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)对象的指针，由[OH_Drawing_TypographyGetRectsForRange()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange)或 [OH_Drawing_TypographyGetRectsForPlaceholders()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders)获取。 |
+| int index | 文本框的索引，取值范围为[0, 文本框数量-1]，文本框数量可通过[OH_Drawing_GetSizeOfTextBox()](capi-drawing-text-typography-h.md#oh_drawing_getsizeoftextbox)获取。超出范围时返回0。 |
 
 **返回值：**
 
@@ -2721,7 +2721,7 @@ size_t OH_Drawing_GetSizeOfTextBox(OH_Drawing_TextBox* textBox)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textBox | 指向OH_Drawing_TextBox对象的指针，由[OH_Drawing_TypographyGetRectsForRange](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange)或 [OH_Drawing_TypographyGetRectsForPlaceholders](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders)获取。 |
+| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textBox | 指向OH_Drawing_TextBox对象的指针，由[OH_Drawing_TypographyGetRectsForRange()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange)或 [OH_Drawing_TypographyGetRectsForPlaceholders()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders)获取。 |
 
 **返回值：**
 
@@ -2753,7 +2753,7 @@ OH_Drawing_PositionAndAffinity* OH_Drawing_TypographyGetGlyphPositionAtCoordinat
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 | double dx | 光标的x坐标。 |
 | double dy | 光标的y坐标。 |
 
@@ -2771,7 +2771,7 @@ OH_Drawing_PositionAndAffinity* OH_Drawing_TypographyGetGlyphPositionAtCoordinat
 
 **描述：**
 
-获取坐标处文本所属字符簇的索引位置和亲和性，字符簇指一个或多个字符组成的整体。不再需要[OH_Drawing_PositionAndAffinity](capi-drawing-oh-drawing-positionandaffinity.md)时，请使用 [OH_Drawing_DestroyPositionAndAffinity](capi-drawing-text-typography-h.md#oh_drawing_destroypositionandaffinity)接口释放该对象的指针。
+获取坐标处文本所属字符簇的索引位置和亲和性，字符簇指一个或多个字符组成的整体。不再需要[OH_Drawing_PositionAndAffinity](capi-drawing-oh-drawing-positionandaffinity.md)时，请使用 [OH_Drawing_DestroyPositionAndAffinity()](capi-drawing-text-typography-h.md#oh_drawing_destroypositionandaffinity)接口释放该对象的指针。
 
 <!--Device-OH_Drawing_PositionAndAffinity* OH_Drawing_TypographyGetGlyphPositionAtCoordinateWithCluster(OH_Drawing_Typography* typography, double dx, double dy)--><!--Device-OH_Drawing_PositionAndAffinity* OH_Drawing_TypographyGetGlyphPositionAtCoordinateWithCluster(OH_Drawing_Typography* typography, double dx, double dy)-End-->
 
@@ -2783,7 +2783,7 @@ OH_Drawing_PositionAndAffinity* OH_Drawing_TypographyGetGlyphPositionAtCoordinat
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 | double dx | 光标的x坐标，单位为px。 |
 | double dy | 光标的y坐标，单位为px。 |
 
@@ -2813,7 +2813,7 @@ size_t OH_Drawing_GetPositionFromPositionAndAffinity(OH_Drawing_PositionAndAffin
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_PositionAndAffinity](capi-drawing-oh-drawing-positionandaffinity.md)\* positionAndAffinity | 指向OH_Drawing_PositionAndAffinity对象的指针，由 [OH_Drawing_TypographyGetGlyphPositionAtCoordinate](capi-drawing-text-typography-h.md#oh_drawing_typographygetglyphpositionatcoordinate)或 [OH_Drawing_TypographyGetGlyphPositionAtCoordinateWithCluster](capi-drawing-text-typography-h.md#oh_drawing_typographygetglyphpositionatcoordinatewithcluster)获取。 |
+| [OH_Drawing_PositionAndAffinity](capi-drawing-oh-drawing-positionandaffinity.md)\* positionAndAffinity | 指向OH_Drawing_PositionAndAffinity对象的指针，由 [OH_Drawing_TypographyGetGlyphPositionAtCoordinate()](capi-drawing-text-typography-h.md#oh_drawing_typographygetglyphpositionatcoordinate)或 [OH_Drawing_TypographyGetGlyphPositionAtCoordinateWithCluster()](capi-drawing-text-typography-h.md#oh_drawing_typographygetglyphpositionatcoordinatewithcluster)获取。 |
 
 **返回值：**
 
@@ -2841,7 +2841,7 @@ int OH_Drawing_GetAffinityFromPositionAndAffinity(OH_Drawing_PositionAndAffinity
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_PositionAndAffinity](capi-drawing-oh-drawing-positionandaffinity.md)\* positionAndAffinity | 指向OH_Drawing_PositionAndAffinity对象的指针，由 [OH_Drawing_TypographyGetGlyphPositionAtCoordinate](capi-drawing-text-typography-h.md#oh_drawing_typographygetglyphpositionatcoordinate)或 [OH_Drawing_TypographyGetGlyphPositionAtCoordinateWithCluster](capi-drawing-text-typography-h.md#oh_drawing_typographygetglyphpositionatcoordinatewithcluster)获取。 |
+| [OH_Drawing_PositionAndAffinity](capi-drawing-oh-drawing-positionandaffinity.md)\* positionAndAffinity | 指向OH_Drawing_PositionAndAffinity对象的指针，由 [OH_Drawing_TypographyGetGlyphPositionAtCoordinate()](capi-drawing-text-typography-h.md#oh_drawing_typographygetglyphpositionatcoordinate)或 [OH_Drawing_TypographyGetGlyphPositionAtCoordinateWithCluster()](capi-drawing-text-typography-h.md#oh_drawing_typographygetglyphpositionatcoordinatewithcluster)获取。 |
 
 **返回值：**
 
@@ -2857,7 +2857,7 @@ OH_Drawing_Range* OH_Drawing_TypographyGetWordBoundary(OH_Drawing_Typography* ty
 
 **描述：**
 
-获取排版对象中单词的边界。不再需要[OH_Drawing_Range](capi-drawing-oh-drawing-range.md)时，请使用[OH_Drawing_ReleaseRangeBuffer](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer)接口释放该对象的指针。
+获取排版对象中单词的边界。不再需要[OH_Drawing_Range](capi-drawing-oh-drawing-range.md)时，请使用[OH_Drawing_ReleaseRangeBuffer()](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer)接口释放该对象的指针。
 
 <!--Device-OH_Drawing_Range* OH_Drawing_TypographyGetWordBoundary(OH_Drawing_Typography* typography, size_t offset)--><!--Device-OH_Drawing_Range* OH_Drawing_TypographyGetWordBoundary(OH_Drawing_Typography* typography, size_t offset)-End-->
 
@@ -2869,7 +2869,7 @@ OH_Drawing_Range* OH_Drawing_TypographyGetWordBoundary(OH_Drawing_Typography* ty
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 | size_t offset | 单词索引，取值范围为[0, n-1]，n为文本长度。超出范围时返回默认值或抛出异常。 |
 
 **返回值：**
@@ -2898,7 +2898,7 @@ size_t OH_Drawing_GetStartFromRange(OH_Drawing_Range* range)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Range](capi-drawing-oh-drawing-range.md)\* range | 指向OH_Drawing_Range对象的指针，由[OH_Drawing_TypographyGetWordBoundary](capi-drawing-text-typography-h.md#oh_drawing_typographygetwordboundary)获取。 |
+| [OH_Drawing_Range](capi-drawing-oh-drawing-range.md)\* range | 指向OH_Drawing_Range对象的指针，由[OH_Drawing_TypographyGetWordBoundary()](capi-drawing-text-typography-h.md#oh_drawing_typographygetwordboundary)获取。 |
 
 **返回值：**
 
@@ -2926,7 +2926,7 @@ size_t OH_Drawing_GetEndFromRange(OH_Drawing_Range* range)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Range](capi-drawing-oh-drawing-range.md)\* range | 指向OH_Drawing_Range对象的指针，由[OH_Drawing_TypographyGetWordBoundary](capi-drawing-text-typography-h.md#oh_drawing_typographygetwordboundary)获取。 |
+| [OH_Drawing_Range](capi-drawing-oh-drawing-range.md)\* range | 指向OH_Drawing_Range对象的指针，由[OH_Drawing_TypographyGetWordBoundary()](capi-drawing-text-typography-h.md#oh_drawing_typographygetwordboundary)获取。 |
 
 **返回值：**
 
@@ -2942,7 +2942,7 @@ size_t OH_Drawing_TypographyGetLineCount(OH_Drawing_Typography* typography)
 
 **描述：**
 
-获取排版对象中文本行数，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。
+获取排版对象中文本行数，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。
 
 <!--Device-size_t OH_Drawing_TypographyGetLineCount(OH_Drawing_Typography* typography)--><!--Device-size_t OH_Drawing_TypographyGetLineCount(OH_Drawing_Typography* typography)-End-->
 
@@ -2954,7 +2954,7 @@ size_t OH_Drawing_TypographyGetLineCount(OH_Drawing_Typography* typography)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 
 **返回值：**
 
@@ -2982,7 +2982,7 @@ void OH_Drawing_SetTextStyleDecorationStyle(OH_Drawing_TextStyle* style, int dec
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | int decorationStyle | 设置的文本装饰样式，支持可选的装饰样式具体可见[OH_Drawing_TextDecorationStyle](capi-drawing-text-typography-h.md#oh_drawing_textdecorationstyle)枚举。 |
 
 ### OH_Drawing_SetTextStyleDecorationThicknessScale()
@@ -3005,7 +3005,7 @@ void OH_Drawing_SetTextStyleDecorationThicknessScale(OH_Drawing_TextStyle* style
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | double decorationThicknessScale | 粗细缩放比例。默认值为1，如果设置的粗细缩放比例小于等于0，不会绘制装饰线。 |
 
 ### OH_Drawing_SetTextStyleLetterSpacing()
@@ -3028,7 +3028,7 @@ void OH_Drawing_SetTextStyleLetterSpacing(OH_Drawing_TextStyle* style, double le
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | double letterSpacing | 间距大小，正值增大间距，负值减小间距，默认值为0，单位为px。 |
 
 ### OH_Drawing_SetTextStyleWordSpacing()
@@ -3051,7 +3051,7 @@ void OH_Drawing_SetTextStyleWordSpacing(OH_Drawing_TextStyle* style, double word
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | double wordSpacing | 间距大小，正值增大间距，负值减小间距，默认值为0，单位为px。 |
 
 ### OH_Drawing_SetTextStyleHalfLeading()
@@ -3074,7 +3074,7 @@ void OH_Drawing_SetTextStyleHalfLeading(OH_Drawing_TextStyle* style, bool halfLe
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | bool halfLeading | 设置一半行间距是否生效。true表示生效，false表示不生效。 |
 
 ### OH_Drawing_SetTextStyleEllipsis()
@@ -3101,7 +3101,7 @@ void OH_Drawing_SetTextStyleEllipsis(OH_Drawing_TextStyle* style, const char* el
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | const char\* ellipsis | 设置省略号内容，数据类型为指向char的指针。 |
 
 ### OH_Drawing_SetTextStyleEllipsisModal()
@@ -3128,7 +3128,7 @@ void OH_Drawing_SetTextStyleEllipsisModal(OH_Drawing_TextStyle* style, int ellip
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | int ellipsisModal | 设置省略号样式，可选的省略号样式具体可见[OH_Drawing_EllipsisModal](capi-drawing-text-typography-h.md#oh_drawing_ellipsismodal)枚举。 |
 
 ### OH_Drawing_SetTypographyTextBreakStrategy()
@@ -3151,7 +3151,7 @@ void OH_Drawing_SetTypographyTextBreakStrategy(OH_Drawing_TypographyStyle* style
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | int breakStrategy | 设置中断策略，支持可选的中断策略具体可见[OH_Drawing_BreakStrategy](capi-drawing-text-typography-h.md#oh_drawing_breakstrategy)枚举。 |
 
 ### OH_Drawing_SetTypographyTextWordBreakType()
@@ -3174,7 +3174,7 @@ void OH_Drawing_SetTypographyTextWordBreakType(OH_Drawing_TypographyStyle* style
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | int wordBreakType | 设置断词方式，支持可选的断词方式样式具体可见[OH_Drawing_WordBreakType](capi-drawing-text-typography-h.md#oh_drawing_wordbreaktype)枚举。 |
 
 ### OH_Drawing_SetTypographyTextEllipsisModal()
@@ -3197,7 +3197,7 @@ void OH_Drawing_SetTypographyTextEllipsisModal(OH_Drawing_TypographyStyle* style
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向OH_Drawing_TypographyStyle对象的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向OH_Drawing_TypographyStyle对象的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | int ellipsisModal | 设置省略号样式，可选的省略号样式具体可见[OH_Drawing_EllipsisModal](capi-drawing-text-typography-h.md#oh_drawing_ellipsismodal)枚举。 |
 
 ### OH_Drawing_TypographyGetLineHeight()
@@ -3208,7 +3208,7 @@ double OH_Drawing_TypographyGetLineHeight(OH_Drawing_Typography* typography, int
 
 **描述：**
 
-获取排版对象中指定行的行高，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。
+获取排版对象中指定行的行高，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。
 
 <!--Device-double OH_Drawing_TypographyGetLineHeight(OH_Drawing_Typography* typography, int lineNumber)--><!--Device-double OH_Drawing_TypographyGetLineHeight(OH_Drawing_Typography* typography, int lineNumber)-End-->
 
@@ -3220,8 +3220,8 @@ double OH_Drawing_TypographyGetLineHeight(OH_Drawing_Typography* typography, int
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
-| int lineNumber | 要获取行号的索引，从0开始，最大为[OH_Drawing_TypographyGetLineCount](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) - 1。超出范围时返回0.0。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| int lineNumber | 要获取行号的索引，从0开始，最大为[OH_Drawing_TypographyGetLineCount()](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) - 1。超出范围时返回0.0。 |
 
 **返回值：**
 
@@ -3237,7 +3237,7 @@ double OH_Drawing_TypographyGetLineWidth(OH_Drawing_Typography* typography, int 
 
 **描述：**
 
-获取指定行的行宽，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。
+获取指定行的行宽，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。
 
 <!--Device-double OH_Drawing_TypographyGetLineWidth(OH_Drawing_Typography* typography, int lineNumber)--><!--Device-double OH_Drawing_TypographyGetLineWidth(OH_Drawing_Typography* typography, int lineNumber)-End-->
 
@@ -3249,8 +3249,8 @@ double OH_Drawing_TypographyGetLineWidth(OH_Drawing_Typography* typography, int 
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
-| int lineNumber | 要获取行号的索引，从0开始，最大为[OH_Drawing_TypographyGetLineCount](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) - 1。超出范围时返回0.0。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| int lineNumber | 要获取行号的索引，从0开始，最大为[OH_Drawing_TypographyGetLineCount()](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) - 1。超出范围时返回0.0。 |
 
 **返回值：**
 
@@ -3266,7 +3266,7 @@ OH_Drawing_Range* OH_Drawing_TypographyGetLineTextRange(OH_Drawing_Typography* t
 
 **描述：**
 
-获取排版对象中行的边界，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。该接口只能获取已有行的边界，即输入行索引从0开始，最大行索引为 [OH_Drawing_TypographyGetLineCount](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) - 1。
+获取排版对象中行的边界，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。该接口只能获取已有行的边界，即输入行索引从0开始，最大行索引为 [OH_Drawing_TypographyGetLineCount()](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) - 1。
 
 <!--Device-OH_Drawing_Range* OH_Drawing_TypographyGetLineTextRange(OH_Drawing_Typography* typography, int lineNumber, bool includeSpaces)--><!--Device-OH_Drawing_Range* OH_Drawing_TypographyGetLineTextRange(OH_Drawing_Typography* typography, int lineNumber, bool includeSpaces)-End-->
 
@@ -3278,7 +3278,7 @@ OH_Drawing_Range* OH_Drawing_TypographyGetLineTextRange(OH_Drawing_Typography* t
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向文本对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向文本对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 | int lineNumber | 行索引 |
 | bool includeSpaces | 设置返回的边界是否包含空格，true为包含空格，false为不包含空格。 |
 
@@ -3296,7 +3296,7 @@ OH_Drawing_FontDescriptor* OH_Drawing_CreateFontDescriptor(void)
 
 **描述：**
 
-构造字体描述对象，用于描述系统字体详细信息。不再需要[OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md)时，请使用[OH_Drawing_DestroyFontDescriptor](capi-drawing-text-typography-h.md#oh_drawing_destroyfontdescriptor) 接口释放该对象的指针。
+构造字体描述对象，用于描述系统字体详细信息。不再需要[OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md)时，请使用[OH_Drawing_DestroyFontDescriptor()](capi-drawing-text-typography-h.md#oh_drawing_destroyfontdescriptor) 接口释放该对象的指针。
 
 <!--Device-OH_Drawing_FontDescriptor* OH_Drawing_CreateFontDescriptor(void)--><!--Device-OH_Drawing_FontDescriptor* OH_Drawing_CreateFontDescriptor(void)-End-->
 
@@ -3330,7 +3330,7 @@ void OH_Drawing_DestroyFontDescriptor(OH_Drawing_FontDescriptor* descriptor)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md)\* descriptor | 指向字体描述对象[OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md)的指针，由[OH_Drawing_CreateFontDescriptor](capi-drawing-text-typography-h.md#oh_drawing_createfontdescriptor)获取。 |
+| [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md)\* descriptor | 指向字体描述对象[OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md)的指针，由[OH_Drawing_CreateFontDescriptor()](capi-drawing-text-typography-h.md#oh_drawing_createfontdescriptor)获取。 |
 
 ### OH_Drawing_CreateFontParser()
 
@@ -3340,7 +3340,7 @@ OH_Drawing_FontParser* OH_Drawing_CreateFontParser(void)
 
 **描述：**
 
-构造字体解析对象，用于解析系统字体。不再需要[OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md)时，请使用[OH_Drawing_DestroyFontParser](capi-drawing-text-typography-h.md#oh_drawing_destroyfontparser)接口释放该对象的指针。
+构造字体解析对象，用于解析系统字体。不再需要[OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md)时，请使用[OH_Drawing_DestroyFontParser()](capi-drawing-text-typography-h.md#oh_drawing_destroyfontparser)接口释放该对象的指针。
 
 <!--Device-OH_Drawing_FontParser* OH_Drawing_CreateFontParser(void)--><!--Device-OH_Drawing_FontParser* OH_Drawing_CreateFontParser(void)-End-->
 
@@ -3374,7 +3374,7 @@ void OH_Drawing_DestroyFontParser(OH_Drawing_FontParser* parser)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md)\* parser | 指向字体解析对象[OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md)的指针，由[OH_Drawing_CreateFontParser](capi-drawing-text-typography-h.md#oh_drawing_createfontparser)获取。 |
+| [OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md)\* parser | 指向字体解析对象[OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md)的指针，由[OH_Drawing_CreateFontParser()](capi-drawing-text-typography-h.md#oh_drawing_createfontparser)获取。 |
 
 ### OH_Drawing_FontParserGetSystemFontList()
 
@@ -3384,7 +3384,7 @@ char** OH_Drawing_FontParserGetSystemFontList(OH_Drawing_FontParser* fontParser,
 
 **描述：**
 
-获取系统字体名称列表。不再需要该列表时，请使用[OH_Drawing_DestroySystemFontList](capi-drawing-text-typography-h.md#oh_drawing_destroysystemfontlist)释放内存。此接口仅在Phone、PC/2in1设备上支持。
+获取系统字体名称列表。不再需要该列表时，请使用[OH_Drawing_DestroySystemFontList()](capi-drawing-text-typography-h.md#oh_drawing_destroysystemfontlist)释放内存。此接口仅在Phone、PC/2in1设备上支持。
 
 <!--Device-char** OH_Drawing_FontParserGetSystemFontList(OH_Drawing_FontParser* fontParser, size_t* num)--><!--Device-char** OH_Drawing_FontParserGetSystemFontList(OH_Drawing_FontParser* fontParser, size_t* num)-End-->
 
@@ -3396,7 +3396,7 @@ char** OH_Drawing_FontParserGetSystemFontList(OH_Drawing_FontParser* fontParser,
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md)\* fontParser | 指向字体解析对象[OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md)的指针，由[OH_Drawing_CreateFontParser](capi-drawing-text-typography-h.md#oh_drawing_createfontparser)获取。 |
+| [OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md)\* fontParser | 指向字体解析对象[OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md)的指针，由[OH_Drawing_CreateFontParser()](capi-drawing-text-typography-h.md#oh_drawing_createfontparser)获取。 |
 | size_t\* num | 返回获取到的系统字体名称数量。 |
 
 **返回值：**
@@ -3448,14 +3448,14 @@ OH_Drawing_FontDescriptor* OH_Drawing_FontParserGetFontByName(OH_Drawing_FontPar
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md)\* fontParser | 指向字体解析对象[OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md)的指针，由[OH_Drawing_CreateFontParser](capi-drawing-text-typography-h.md#oh_drawing_createfontparser)获取。 |
-| const char\* name | 系统字体名，有效的系统字体名称可通过[OH_Drawing_FontParserGetSystemFontList](capi-drawing-text-typography-h.md#oh_drawing_fontparsergetsystemfontlist)接口获取。 |
+| [OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md)\* fontParser | 指向字体解析对象[OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md)的指针，由[OH_Drawing_CreateFontParser()](capi-drawing-text-typography-h.md#oh_drawing_createfontparser)获取。 |
+| const char\* name | 系统字体名，有效的系统字体名称可通过[OH_Drawing_FontParserGetSystemFontList()](capi-drawing-text-typography-h.md#oh_drawing_fontparsergetsystemfontlist)接口获取。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_Drawing_FontDescriptor\*](capi-drawing-oh-drawing-fontdescriptor.md) | 返回系统字体描述对象，不再需要时，请使用[OH_Drawing_DestroyFontDescriptor](capi-drawing-text-typography-h.md#oh_drawing_destroyfontdescriptor)释放该对象指针。 |
+| [OH_Drawing_FontDescriptor\*](capi-drawing-oh-drawing-fontdescriptor.md) | 返回系统字体描述对象，不再需要时，请使用[OH_Drawing_DestroyFontDescriptor()](capi-drawing-text-typography-h.md#oh_drawing_destroyfontdescriptor)释放该对象指针。 |
 
 ### OH_Drawing_TypographyGetLineMetrics()
 
@@ -3465,7 +3465,7 @@ OH_Drawing_LineMetrics* OH_Drawing_TypographyGetLineMetrics(OH_Drawing_Typograph
 
 **描述：**
 
-获取排版对象的行位置信息，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。不再需要[OH_Drawing_LineMetrics](capi-drawing-oh-drawing-linemetrics.md)时，请使用 [OH_Drawing_DestroyLineMetrics](capi-drawing-text-typography-h.md#oh_drawing_destroylinemetrics)接口释放该对象的指针。
+获取排版对象的行位置信息，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。不再需要[OH_Drawing_LineMetrics](capi-drawing-oh-drawing-linemetrics.md)时，请使用 [OH_Drawing_DestroyLineMetrics()](capi-drawing-text-typography-h.md#oh_drawing_destroylinemetrics)接口释放该对象的指针。
 
 <!--Device-OH_Drawing_LineMetrics* OH_Drawing_TypographyGetLineMetrics(OH_Drawing_Typography* typography)--><!--Device-OH_Drawing_LineMetrics* OH_Drawing_TypographyGetLineMetrics(OH_Drawing_Typography* typography)-End-->
 
@@ -3477,7 +3477,7 @@ OH_Drawing_LineMetrics* OH_Drawing_TypographyGetLineMetrics(OH_Drawing_Typograph
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向文本对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向文本对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 
 **返回值：**
 
@@ -3543,7 +3543,7 @@ bool OH_Drawing_TypographyGetLineMetricsAt(OH_Drawing_Typography* typography, in
 
 **描述：**
 
-获取排版对象的指定行位置信息，具体参见[OH_Drawing_LineMetrics](capi-drawing-oh-drawing-linemetrics.md)结构体，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。
+获取排版对象的指定行位置信息，具体参见[OH_Drawing_LineMetrics](capi-drawing-oh-drawing-linemetrics.md)结构体，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。
 
 <!--Device-bool OH_Drawing_TypographyGetLineMetricsAt(OH_Drawing_Typography* typography, int lineNumber, OH_Drawing_LineMetrics* lineMetric)--><!--Device-bool OH_Drawing_TypographyGetLineMetricsAt(OH_Drawing_Typography* typography, int lineNumber, OH_Drawing_LineMetrics* lineMetric)-End-->
 
@@ -3555,8 +3555,8 @@ bool OH_Drawing_TypographyGetLineMetricsAt(OH_Drawing_Typography* typography, in
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向文本对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
-| int lineNumber | 要获取行号的索引，从0开始，最大为[OH_Drawing_TypographyGetLineCount](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) - 1。超出范围时返回false。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向文本对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| int lineNumber | 要获取行号的索引，从0开始，最大为[OH_Drawing_TypographyGetLineCount()](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) - 1。超出范围时返回false。 |
 | [OH_Drawing_LineMetrics](capi-drawing-oh-drawing-linemetrics.md)\* lineMetric | 指向行位置信息对象[OH_Drawing_LineMetrics](capi-drawing-oh-drawing-linemetrics.md)的指针，作为出参使用。 |
 
 **返回值：**
@@ -3585,7 +3585,7 @@ void OH_Drawing_SetTypographyTextEllipsis(OH_Drawing_TypographyStyle* style, con
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | const char\* ellipsis | 省略号文本。 |
 
 ### OH_Drawing_SetTypographyTextLocale()
@@ -3608,7 +3608,7 @@ void OH_Drawing_SetTypographyTextLocale(OH_Drawing_TypographyStyle* style, const
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | const char\* locale | 语言环境，数据类型为指向char的指针。格式参考BCP 47语言标签标准，如'en'代表英文，'zh-Hans'代表简体中文，'zh-Hant'代表繁体中文。未指定时默认locale为'zh-Hans'。 |
 
 ### OH_Drawing_SetTypographyTextSplitRatio()
@@ -3631,7 +3631,7 @@ void OH_Drawing_SetTypographyTextSplitRatio(OH_Drawing_TypographyStyle* style, f
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | float textSplitRatio | 文本划分比率，取值范围为[0, 1]，默认值为0.5。用于点击坐标映射到字符位置时，在一个字形内决定归到当前字符还是下一字符的划分阈值；值越大越偏向当前字符，值越小越偏向下一字符。 |
 
 ### OH_Drawing_TypographyGetTextStyle()
@@ -3654,13 +3654,13 @@ OH_Drawing_TextStyle* OH_Drawing_TypographyGetTextStyle(OH_Drawing_TypographySty
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_Drawing_TextStyle\*](capi-drawing-oh-drawing-textstyle.md) | 返回指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，不再需要时，请使用[OH_Drawing_DestroyTextStyle](capi-drawing-text-typography-h.md#oh_drawing_destroytextstyle)释放该对象指针。 |
+| [OH_Drawing_TextStyle\*](capi-drawing-oh-drawing-textstyle.md) | 返回指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，不再需要时，请使用[OH_Drawing_DestroyTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_destroytextstyle)释放该对象指针。 |
 
 ### OH_Drawing_TypographyGetEffectiveAlignment()
 
@@ -3686,7 +3686,7 @@ int OH_Drawing_TypographyGetEffectiveAlignment(OH_Drawing_TypographyStyle* style
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 
 **返回值：**
 
@@ -3714,7 +3714,7 @@ bool OH_Drawing_TypographyIsLineUnlimited(OH_Drawing_TypographyStyle* style)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向文本风格[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向文本风格[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 
 **返回值：**
 
@@ -3742,7 +3742,7 @@ bool OH_Drawing_TypographyIsEllipsized(OH_Drawing_TypographyStyle* style)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 
 **返回值：**
 
@@ -3770,8 +3770,8 @@ void OH_Drawing_SetTypographyTextStyle(OH_Drawing_TypographyStyle* handler, OH_D
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* handler | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* handler | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 ### OH_Drawing_TextStyleGetFontMetrics()
 
@@ -3793,8 +3793,8 @@ bool OH_Drawing_TextStyleGetFontMetrics(OH_Drawing_Typography* typography, OH_Dr
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向文本对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向文本对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | [OH_Drawing_Font_Metrics](capi-drawing-oh-drawing-font-metrics.md)\* fontmetrics | 指向字体属性对象[OH_Drawing_Font_Metrics](capi-drawing-oh-drawing-font-metrics.md)的指针，由[OH_Drawing_Font_Metrics](capi-drawing-oh-drawing-font-metrics.md)获取。 |
 
 **返回值：**
@@ -3811,7 +3811,7 @@ bool OH_Drawing_TypographyGetLineInfo(OH_Drawing_Typography* typography, int lin
 
 **描述：**
 
-获取排版对象中指定行的位置信息或指定行第一个字符的位置信息，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。
+获取排版对象中指定行的位置信息或指定行第一个字符的位置信息，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。
 
 <!--Device-bool OH_Drawing_TypographyGetLineInfo(OH_Drawing_Typography* typography, int lineNumber, bool oneLine, bool includeWhitespace, OH_Drawing_LineMetrics* drawingLineMetrics)--><!--Device-bool OH_Drawing_TypographyGetLineInfo(OH_Drawing_Typography* typography, int lineNumber, bool oneLine, bool includeWhitespace, OH_Drawing_LineMetrics* drawingLineMetrics)-End-->
 
@@ -3823,8 +3823,8 @@ bool OH_Drawing_TypographyGetLineInfo(OH_Drawing_Typography* typography, int lin
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向文本对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
-| int lineNumber | 要获取行号的索引，从0开始，最大为[OH_Drawing_TypographyGetLineCount](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) - 1。超出范围时返回false。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向文本对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| int lineNumber | 要获取行号的索引，从0开始，最大为[OH_Drawing_TypographyGetLineCount()](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) - 1。超出范围时返回false。 |
 | bool oneLine | true为获取整行的位置信息，false为获取第一个字符的位置信息。 |
 | bool includeWhitespace | 文字宽度是否包含空白符。true表示包含空白符，false表示不包含空白符。 |
 | [OH_Drawing_LineMetrics](capi-drawing-oh-drawing-linemetrics.md)\* drawingLineMetrics | 指向行位置信息对象[OH_Drawing_LineMetrics](capi-drawing-oh-drawing-linemetrics.md)的指针，由[OH_Drawing_LineMetrics](capi-drawing-oh-drawing-linemetrics.md)获取。 |
@@ -3855,7 +3855,7 @@ void OH_Drawing_SetTypographyTextFontWeight(OH_Drawing_TypographyStyle* style, i
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | int weight | 设置字重，设置0字重为thin，设置1字重为extra-light，设置2字重为light，设置4字重为medium，设置5字重为semi-bold， <br>设置6字重为bold，设置7字重为extra-bold，设置8字重为black，设置3或其它字重为normal/regular，具体可见[OH_Drawing_FontWeight](capi-drawing-text-typography-h.md#oh_drawing_fontweight)枚举。 |
 
 ### OH_Drawing_SetTypographyTextFontStyle()
@@ -3878,7 +3878,7 @@ void OH_Drawing_SetTypographyTextFontStyle(OH_Drawing_TypographyStyle* style, in
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | int fontStyle | 设置字体样式，设置1为斜体，设置0或其它为非斜体，具体可见[OH_Drawing_FontStyle](capi-drawing-text-typography-h.md#oh_drawing_fontstyle)枚举。 |
 
 ### OH_Drawing_SetTypographyTextFontFamily()
@@ -3901,7 +3901,7 @@ void OH_Drawing_SetTypographyTextFontFamily(OH_Drawing_TypographyStyle* style, c
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | const char\* fontFamily | 字体家族的名称，数据类型为指向char的指针。 |
 
 ### OH_Drawing_SetTypographyTextFontSize()
@@ -3924,7 +3924,7 @@ void OH_Drawing_SetTypographyTextFontSize(OH_Drawing_TypographyStyle* style, dou
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | double fontSize | 字号（大于0），单位为px。 |
 
 ### OH_Drawing_SetTypographyTextFontHeight()
@@ -3947,7 +3947,7 @@ void OH_Drawing_SetTypographyTextFontHeight(OH_Drawing_TypographyStyle* style, d
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | double fontHeight | 字体高度, 当前字体大小的倍数。取值小于0时按0处理。 |
 
 ### OH_Drawing_SetTypographyTextHalfLeading()
@@ -3970,7 +3970,7 @@ void OH_Drawing_SetTypographyTextHalfLeading(OH_Drawing_TypographyStyle* style, 
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | bool halfLeading | 设置一半行间距是否生效，true表示生效，false表示不生效。 |
 
 ### OH_Drawing_SetTypographyTextUseLineStyle()
@@ -3993,7 +3993,7 @@ void OH_Drawing_SetTypographyTextUseLineStyle(OH_Drawing_TypographyStyle* style,
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | bool useLineStyle | 设置行样式是否启用，true表示启用，false表示不启用。 |
 
 ### OH_Drawing_SetTypographyTextLineStyleFontWeight()
@@ -4016,7 +4016,7 @@ void OH_Drawing_SetTypographyTextLineStyleFontWeight(OH_Drawing_TypographyStyle*
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | int weight | 设置字重，设置0字重为thin，设置1字重为extra-light，设置2字重为light，设置4字重为medium，设置5字重为semi-bold，设置6字重为bold，设置7字重为extra-bold， 设置8字重为black，设置3或其它字重为normal/regular，具体可见[OH_Drawing_FontWeight](capi-drawing-text-typography-h.md#oh_drawing_fontweight)枚举。 |
 
 ### OH_Drawing_SetTypographyTextLineStyleFontStyle()
@@ -4039,7 +4039,7 @@ void OH_Drawing_SetTypographyTextLineStyleFontStyle(OH_Drawing_TypographyStyle* 
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | int fontStyle | 设置字体样式，设置1为斜体，设置0或其它为非斜体，具体可见[OH_Drawing_FontStyle](capi-drawing-text-typography-h.md#oh_drawing_fontstyle)枚举。 |
 
 ### OH_Drawing_SetTypographyTextLineStyleFontFamilies()
@@ -4062,7 +4062,7 @@ void OH_Drawing_SetTypographyTextLineStyleFontFamilies(OH_Drawing_TypographyStyl
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | int fontFamiliesNumber | 字体名称数量，禁止填入负数。 |
 | const char\* fontFamilies[] | 指向字体家族类型数组的指针。 |
 
@@ -4086,7 +4086,7 @@ void OH_Drawing_SetTypographyTextLineStyleFontSize(OH_Drawing_TypographyStyle* s
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | double lineStyleFontSize | 字号（大于0），单位为物理像素px。 |
 
 ### OH_Drawing_SetTypographyTextLineStyleFontHeight()
@@ -4109,7 +4109,7 @@ void OH_Drawing_SetTypographyTextLineStyleFontHeight(OH_Drawing_TypographyStyle*
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | double lineStyleFontHeight | 字体高度，取值应大于0。 |
 
 ### OH_Drawing_SetTypographyTextLineStyleHalfLeading()
@@ -4132,7 +4132,7 @@ void OH_Drawing_SetTypographyTextLineStyleHalfLeading(OH_Drawing_TypographyStyle
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | bool lineStyleHalfLeading | 设置一半行间距是否生效。true表示生效，false表示不生效。 |
 
 ### OH_Drawing_SetTypographyTextLineStyleSpacingScale()
@@ -4155,7 +4155,7 @@ void OH_Drawing_SetTypographyTextLineStyleSpacingScale(OH_Drawing_TypographyStyl
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | double spacingScale | 行样式间距比例，用于缩放行间距，值大于1.0增大行间距，值小于1.0减小行间距,1.0表示原始间距。 |
 
 ### OH_Drawing_SetTypographyTextLineStyleOnly()
@@ -4178,7 +4178,7 @@ void OH_Drawing_SetTypographyTextLineStyleOnly(OH_Drawing_TypographyStyle* style
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | bool lineStyleOnly | 设置仅启用行样式是否生效。true表示生效，false表示不生效。 |
 
 ### OH_Drawing_CreateTextShadow()
@@ -4189,7 +4189,7 @@ OH_Drawing_TextShadow* OH_Drawing_CreateTextShadow(void)
 
 **描述：**
 
-创建指向文本阴影对象的指针。不再需要[OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)时，请使用[OH_Drawing_DestroyTextShadow](capi-drawing-text-typography-h.md#oh_drawing_destroytextshadow)接口释放该对象的指针。
+创建指向文本阴影对象的指针。不再需要[OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)时，请使用[OH_Drawing_DestroyTextShadow()](capi-drawing-text-typography-h.md#oh_drawing_destroytextshadow)接口释放该对象的指针。
 
 <!--Device-OH_Drawing_TextShadow* OH_Drawing_CreateTextShadow(void)--><!--Device-OH_Drawing_TextShadow* OH_Drawing_CreateTextShadow(void)-End-->
 
@@ -4223,7 +4223,7 @@ void OH_Drawing_DestroyTextShadow(OH_Drawing_TextShadow* shadow)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)\* shadow | 指向文本阴影对象[OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)的指针，由[OH_Drawing_CreateTextShadow](capi-drawing-text-typography-h.md#oh_drawing_createtextshadow)获取。 |
+| [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)\* shadow | 指向文本阴影对象[OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)的指针，由[OH_Drawing_CreateTextShadow()](capi-drawing-text-typography-h.md#oh_drawing_createtextshadow)获取。 |
 
 ### OH_Drawing_TextStyleGetShadows()
 
@@ -4233,7 +4233,7 @@ OH_Drawing_TextShadow* OH_Drawing_TextStyleGetShadows(OH_Drawing_TextStyle* styl
 
 **描述：**
 
-获取文本阴影容器。不再需要[OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)时，请使用[OH_Drawing_DestroyTextShadows](capi-drawing-text-typography-h.md#oh_drawing_destroytextshadows)接口释放该对象的指针。
+获取文本阴影容器。不再需要[OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)时，请使用[OH_Drawing_DestroyTextShadows()](capi-drawing-text-typography-h.md#oh_drawing_destroytextshadows)接口释放该对象的指针。
 
 <!--Device-OH_Drawing_TextShadow* OH_Drawing_TextStyleGetShadows(OH_Drawing_TextStyle* style)--><!--Device-OH_Drawing_TextShadow* OH_Drawing_TextStyleGetShadows(OH_Drawing_TextStyle* style)-End-->
 
@@ -4245,7 +4245,7 @@ OH_Drawing_TextShadow* OH_Drawing_TextStyleGetShadows(OH_Drawing_TextStyle* styl
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 **返回值：**
 
@@ -4273,7 +4273,7 @@ int OH_Drawing_TextStyleGetShadowCount(OH_Drawing_TextStyle* style)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 **返回值：**
 
@@ -4301,8 +4301,8 @@ void OH_Drawing_TextStyleAddShadow(OH_Drawing_TextStyle* style, const OH_Drawing
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
-| [const OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)\* shadow | 指向文本阴影对象[OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)的指针，由[OH_Drawing_CreateTextShadow](capi-drawing-text-typography-h.md#oh_drawing_createtextshadow)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [const OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)\* shadow | 指向文本阴影对象[OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)的指针，由[OH_Drawing_CreateTextShadow()](capi-drawing-text-typography-h.md#oh_drawing_createtextshadow)获取。 |
 
 ### OH_Drawing_TextStyleClearShadows()
 
@@ -4324,7 +4324,7 @@ void OH_Drawing_TextStyleClearShadows(OH_Drawing_TextStyle* style)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 ### OH_Drawing_TextStyleGetShadowWithIndex()
 
@@ -4346,8 +4346,8 @@ OH_Drawing_TextShadow* OH_Drawing_TextStyleGetShadowWithIndex(OH_Drawing_TextSty
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
-| int index | 下标索引，取值范围为[0, 阴影数量-1]，阴影数量可通过[OH_Drawing_TextStyleGetShadowCount](capi-drawing-text-typography-h.md#oh_drawing_textstylegetshadowcount)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| int index | 下标索引，取值范围为[0, 阴影数量-1]，阴影数量可通过[OH_Drawing_TextStyleGetShadowCount()](capi-drawing-text-typography-h.md#oh_drawing_textstylegetshadowcount)获取。 |
 
 **返回值：**
 
@@ -4375,7 +4375,7 @@ void OH_Drawing_TypographySetIndents(OH_Drawing_Typography* typography, int inde
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向排版对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向排版对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 | int indentsNumber | 为段落设置的缩进数量。该值应小于或等于 indents 数组的长度，以避免访问数组越界导致的显示异常。 |
 | const float indents[] | 指向浮点类型数组的指针，每个数组元素表示一个缩进宽度，单位为物理像素（px）。在应用[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)接口时，需要先声明并初始化该浮点数组。 |
 
@@ -4399,7 +4399,7 @@ float OH_Drawing_TypographyGetIndentsWithIndex(OH_Drawing_Typography* typography
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向文本对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向文本对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 | int index | 缩进值的下标索引。index小于0时返回0.0。index大于等于缩进值数量时返回最后一个缩进值。 |
 
 **返回值：**
@@ -4428,7 +4428,7 @@ void OH_Drawing_DestroyTextShadows(OH_Drawing_TextShadow* shadow)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)\* shadow | 指向文本阴影对象[OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)的指针，由[OH_Drawing_CreateTextShadow](capi-drawing-text-typography-h.md#oh_drawing_createtextshadow)获取。 |
+| [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)\* shadow | 指向文本阴影对象[OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)的指针，由[OH_Drawing_CreateTextShadow()](capi-drawing-text-typography-h.md#oh_drawing_createtextshadow)获取。 |
 
 ### OH_Drawing_TypographyTextSetHeightBehavior()
 
@@ -4450,7 +4450,7 @@ void OH_Drawing_TypographyTextSetHeightBehavior(OH_Drawing_TypographyStyle* styl
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | [OH_Drawing_TextHeightBehavior](capi-drawing-text-typography-h.md#oh_drawing_textheightbehavior) heightMode | 文本高度修饰符模式，为[OH_Drawing_TextHeightBehavior](capi-drawing-text-typography-h.md#oh_drawing_textheightbehavior)类型的枚举值。 |
 
 ### OH_Drawing_TypographyTextGetHeightBehavior()
@@ -4473,7 +4473,7 @@ OH_Drawing_TextHeightBehavior OH_Drawing_TypographyTextGetHeightBehavior(OH_Draw
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 
 **返回值：**
 
@@ -4501,7 +4501,7 @@ void OH_Drawing_TextStyleSetBackgroundRect(OH_Drawing_TextStyle* style, const OH
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | [const OH_Drawing_RectStyle_Info](capi-drawing-oh-drawing-rectstyle-info.md)\* rectStyleInfo | 指向[OH_Drawing_RectStyle_Info](capi-drawing-oh-drawing-rectstyle-info.md)对象的指针。 |
 | int styleId | 要设置的样式id，仅当背景框为圆角矩形时有效。文本处理时会被划分为多个分段，每个分段都有自己的TextStyle，id标识着这个分段将被绘制于第几个背景矩形框中。 <br>若一行中每个分段的id全为0，表示所有分段绘制在同一个圆角矩形背景框中；若一行中的id为0, 1，则id为0的分段绘制在一个圆角矩形背景框内，id为1的分段绘制在另一个圆角矩形背景框内，以此类推。 |
 
@@ -4525,7 +4525,7 @@ void OH_Drawing_TypographyHandlerAddSymbol(OH_Drawing_TypographyCreate* handler,
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | 指向[OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)对象的指针，由[OH_Drawing_CreateTypographyHandler](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler)获取。 |
+| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | 指向[OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)对象的指针，由[OH_Drawing_CreateTypographyHandler()](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler)获取。 |
 | uint32_t symbol | 设置的symbol码位值，详见主题图标库列表视图下的unicode值。 |
 
 ### OH_Drawing_TextStyleAddFontFeature()
@@ -4548,7 +4548,7 @@ void OH_Drawing_TextStyleAddFontFeature(OH_Drawing_TextStyle* style, const char*
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | const char\* tag | 指向字体特征键值对中关键字所标识的字符串。 |
 | int value | 要设置的字体特征键值对的值。 |
 
@@ -4572,7 +4572,7 @@ void OH_Drawing_TextStyleAddFontVariation(OH_Drawing_TextStyle* style, const cha
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | const char\* axis | 可变字体属性键值对中的键。目前仅支持'wght'，表示字重属性。 |
 | const float value | 设置的可变字体属性键值对的值。目前默认字体下字重属性支持的取值范围为[0,900]。 |
 
@@ -4596,7 +4596,7 @@ void OH_Drawing_TextStyleAddFontVariationWithNormalization(OH_Drawing_TextStyle*
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | const char\* axis | 可变字体属性键值对中的键。 |
 | const float normalizedValue | 设置的可变字体属性键值对的值。归一化取值范围为[-1,1]，映射字体文件中配置的最小值到最大值范围，0表示字体文件中配置的默认值。 |
 
@@ -4620,7 +4620,7 @@ OH_Drawing_FontFeature* OH_Drawing_TextStyleGetFontFeatures(OH_Drawing_TextStyle
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 **返回值：**
 
@@ -4648,7 +4648,7 @@ void OH_Drawing_TextStyleDestroyFontFeatures(OH_Drawing_FontFeature* fontFeature
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_FontFeature](capi-drawing-oh-drawing-fontfeature.md)\* fontFeature | 指向存放容器所有键值对的结构体数组指针，由[OH_Drawing_TextStyleGetFontFeatures](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontfeatures)获取。 |
+| [OH_Drawing_FontFeature](capi-drawing-oh-drawing-fontfeature.md)\* fontFeature | 指向存放容器所有键值对的结构体数组指针，由[OH_Drawing_TextStyleGetFontFeatures()](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontfeatures)获取。 |
 | size_t fontFeatureSize | 存放容器所有键值对的结构体数组的大小。 |
 
 ### OH_Drawing_TextStyleGetFontFeatureSize()
@@ -4671,7 +4671,7 @@ size_t OH_Drawing_TextStyleGetFontFeatureSize(OH_Drawing_TextStyle* style)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 **返回值：**
 
@@ -4699,7 +4699,7 @@ void OH_Drawing_TextStyleClearFontFeature(OH_Drawing_TextStyle* style)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 ### OH_Drawing_TextStyleSetBaselineShift()
 
@@ -4721,7 +4721,7 @@ void OH_Drawing_TextStyleSetBaselineShift(OH_Drawing_TextStyle* style, double li
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | double lineShift | 文本的基线偏移量，正值向上偏移，负值向下偏移，单位为px。 |
 
 ### OH_Drawing_TextStyleGetBaselineShift()
@@ -4744,7 +4744,7 @@ double OH_Drawing_TextStyleGetBaselineShift(OH_Drawing_TextStyle* style)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向OH_Drawing_TextStyle对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 **返回值：**
 
@@ -4772,7 +4772,7 @@ uint32_t OH_Drawing_TextStyleGetColor(OH_Drawing_TextStyle* style)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 **返回值：**
 
@@ -4800,7 +4800,7 @@ OH_Drawing_TextDecorationStyle OH_Drawing_TextStyleGetDecorationStyle(OH_Drawing
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 **返回值：**
 
@@ -4828,7 +4828,7 @@ OH_Drawing_FontWeight OH_Drawing_TextStyleGetFontWeight(OH_Drawing_TextStyle* st
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 **返回值：**
 
@@ -4856,7 +4856,7 @@ OH_Drawing_FontStyle OH_Drawing_TextStyleGetFontStyle(OH_Drawing_TextStyle* styl
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向字体样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向字体样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 **返回值：**
 
@@ -4884,7 +4884,7 @@ OH_Drawing_TextBaseline OH_Drawing_TextStyleGetBaseline(OH_Drawing_TextStyle* st
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 **返回值：**
 
@@ -4912,7 +4912,7 @@ char** OH_Drawing_TextStyleGetFontFamilies(OH_Drawing_TextStyle* style, size_t* 
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | size_t\* num | 指向字体名称数量的指针。 |
 
 **返回值：**
@@ -4964,7 +4964,7 @@ double OH_Drawing_TextStyleGetFontSize(OH_Drawing_TextStyle* style)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 **返回值：**
 
@@ -4992,7 +4992,7 @@ double OH_Drawing_TextStyleGetLetterSpacing(OH_Drawing_TextStyle* style)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 **返回值：**
 
@@ -5020,7 +5020,7 @@ double OH_Drawing_TextStyleGetWordSpacing(OH_Drawing_TextStyle* style)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 **返回值：**
 
@@ -5048,7 +5048,7 @@ double OH_Drawing_TextStyleGetFontHeight(OH_Drawing_TextStyle* style)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 **返回值：**
 
@@ -5076,7 +5076,7 @@ bool OH_Drawing_TextStyleGetHalfLeading(OH_Drawing_TextStyle* style)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 **返回值：**
 
@@ -5104,7 +5104,7 @@ void OH_Drawing_SetTypographyVerticalAlignment(OH_Drawing_TypographyStyle* style
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | [OH_Drawing_TextVerticalAlignment](capi-drawing-text-typography-h.md#oh_drawing_textverticalalignment) align | 设置文本垂直对齐方式。默认为基线对齐，其余对齐方式见[OH_Drawing_TextVerticalAlignment](capi-drawing-text-typography-h.md#oh_drawing_textverticalalignment)。 |
 
 ### OH_Drawing_TextStyleGetLocale()
@@ -5127,7 +5127,7 @@ const char* OH_Drawing_TextStyleGetLocale(OH_Drawing_TextStyle* style)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 **返回值：**
 
@@ -5155,7 +5155,7 @@ void OH_Drawing_SetTextStyleBadgeType(OH_Drawing_TextStyle* style, OH_Drawing_Te
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 表示指向[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 表示指向[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | [OH_Drawing_TextBadgeType](capi-drawing-text-typography-h.md#oh_drawing_textbadgetype) textBadgeType | 设置文本排版时是否启用上标或下标。TEXT_SUPERSCRIPT表示启用上标，TEXT_SUBSCRIPT表示启用下标，默认值为TEXT_BADGE_NONE表示不启用。 |
 
 ### OH_Drawing_SetTextStyleFontStyleStruct()
@@ -5178,7 +5178,7 @@ void OH_Drawing_SetTextStyleFontStyleStruct(OH_Drawing_TextStyle* drawingTextSty
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* drawingTextStyle | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* drawingTextStyle | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 | [OH_Drawing_FontStyleStruct](capi-drawing-oh-drawing-fontstylestruct.md) fontStyle | 字体样式对象，包括字体字重、字体宽度和字体斜度信息。 |
 
 ### OH_Drawing_TextStyleGetFontStyleStruct()
@@ -5201,7 +5201,7 @@ OH_Drawing_FontStyleStruct OH_Drawing_TextStyleGetFontStyleStruct(OH_Drawing_Tex
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* drawingTextStyle | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* drawingTextStyle | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 **返回值：**
 
@@ -5229,7 +5229,7 @@ void OH_Drawing_SetTypographyStyleFontStyleStruct(OH_Drawing_TypographyStyle* dr
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* drawingStyle | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* drawingStyle | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | [OH_Drawing_FontStyleStruct](capi-drawing-oh-drawing-fontstylestruct.md) fontStyle | 字体样式对象，包括字体字重、字体宽度和字体斜度信息。 |
 
 ### OH_Drawing_TypographyStyleGetFontStyleStruct()
@@ -5252,7 +5252,7 @@ OH_Drawing_FontStyleStruct OH_Drawing_TypographyStyleGetFontStyleStruct(OH_Drawi
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* drawingStyle | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* drawingStyle | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 
 **返回值：**
 
@@ -5368,7 +5368,7 @@ void OH_Drawing_TextStyleSetPlaceholder(OH_Drawing_TextStyle* style)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 ### OH_Drawing_TextStyleIsPlaceholder()
 
@@ -5390,7 +5390,7 @@ bool OH_Drawing_TextStyleIsPlaceholder(OH_Drawing_TextStyle* style)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | 指向文本样式对象[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)的指针，由[OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle)获取。 |
 
 **返回值：**
 
@@ -5418,7 +5418,7 @@ OH_Drawing_TextAlign OH_Drawing_TypographyStyleGetEffectiveAlignment(OH_Drawing_
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 
 **返回值：**
 
@@ -5446,7 +5446,7 @@ bool OH_Drawing_TypographyStyleIsHintEnabled(OH_Drawing_TypographyStyle* style)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 
 **返回值：**
 
@@ -5480,7 +5480,7 @@ OH_Drawing_FontConfigInfo* OH_Drawing_GetSystemFontConfigInfo(OH_Drawing_FontCon
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_Drawing_FontConfigInfo\*](capi-drawing-oh-drawing-fontconfiginfo.md) | 返回系统字体配置信息的指针，不再需要时，请使用[OH_Drawing_DestroySystemFontConfigInfo](capi-drawing-text-typography-h.md#oh_drawing_destroysystemfontconfiginfo)释放该对象指针。 |
+| [OH_Drawing_FontConfigInfo\*](capi-drawing-oh-drawing-fontconfiginfo.md) | 返回系统字体配置信息的指针，不再需要时，请使用[OH_Drawing_DestroySystemFontConfigInfo()](capi-drawing-text-typography-h.md#oh_drawing_destroysystemfontconfiginfo)释放该对象指针。 |
 
 ### OH_Drawing_DestroySystemFontConfigInfo()
 
@@ -5502,7 +5502,7 @@ void OH_Drawing_DestroySystemFontConfigInfo(OH_Drawing_FontConfigInfo* drawFontC
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_FontConfigInfo](capi-drawing-oh-drawing-fontconfiginfo.md)\* drawFontCfgInfo | 指向系统字体配置信息[OH_Drawing_FontConfigInfo](capi-drawing-oh-drawing-fontconfiginfo.md)的指针，由[OH_Drawing_GetSystemFontConfigInfo](capi-drawing-text-typography-h.md#oh_drawing_getsystemfontconfiginfo)获取。 |
+| [OH_Drawing_FontConfigInfo](capi-drawing-oh-drawing-fontconfiginfo.md)\* drawFontCfgInfo | 指向系统字体配置信息[OH_Drawing_FontConfigInfo](capi-drawing-oh-drawing-fontconfiginfo.md)的指针，由[OH_Drawing_GetSystemFontConfigInfo()](capi-drawing-text-typography-h.md#oh_drawing_getsystemfontconfiginfo)获取。 |
 
 ### OH_Drawing_SetTypographyStyleTextStrutStyle()
 
@@ -5524,8 +5524,8 @@ void OH_Drawing_SetTypographyStyleTextStrutStyle(OH_Drawing_TypographyStyle* sty
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
-| [OH_Drawing_StrutStyle](capi-drawing-oh-drawing-strutstyle.md)\* strutstyle | 指向支柱样式对象[OH_Drawing_StrutStyle](capi-drawing-oh-drawing-strutstyle.md)的指针，由[OH_Drawing_TypographyStyleGetStrutStyle](capi-drawing-text-typography-h.md#oh_drawing_typographystylegetstrutstyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_StrutStyle](capi-drawing-oh-drawing-strutstyle.md)\* strutstyle | 指向支柱样式对象[OH_Drawing_StrutStyle](capi-drawing-oh-drawing-strutstyle.md)的指针，由[OH_Drawing_TypographyStyleGetStrutStyle()](capi-drawing-text-typography-h.md#oh_drawing_typographystylegetstrutstyle)获取。 |
 
 ### OH_Drawing_TypographyStyleDestroyStrutStyle()
 
@@ -5547,7 +5547,7 @@ void OH_Drawing_TypographyStyleDestroyStrutStyle(OH_Drawing_StrutStyle* strutsty
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_StrutStyle](capi-drawing-oh-drawing-strutstyle.md)\* strutstyle | 指向支柱样式对象[OH_Drawing_StrutStyle](capi-drawing-oh-drawing-strutstyle.md)的指针，由[OH_Drawing_TypographyStyleGetStrutStyle](capi-drawing-text-typography-h.md#oh_drawing_typographystylegetstrutstyle)获取。 |
+| [OH_Drawing_StrutStyle](capi-drawing-oh-drawing-strutstyle.md)\* strutstyle | 指向支柱样式对象[OH_Drawing_StrutStyle](capi-drawing-oh-drawing-strutstyle.md)的指针，由[OH_Drawing_TypographyStyleGetStrutStyle()](capi-drawing-text-typography-h.md#oh_drawing_typographystylegetstrutstyle)获取。 |
 
 ### OH_Drawing_TypographyStyleGetStrutStyle()
 
@@ -5569,7 +5569,7 @@ OH_Drawing_StrutStyle* OH_Drawing_TypographyStyleGetStrutStyle(OH_Drawing_Typogr
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 
 **返回值：**
 
@@ -5620,7 +5620,7 @@ void OH_Drawing_TypographyStyleSetHintsEnabled(OH_Drawing_TypographyStyle* style
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 指向排版样式对象[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | bool hintsEnabled | 是否启用字形轮廓自动调整。true表示启用，false表示不启用。 |
 
 ### OH_Drawing_TypographyGetLineFontMetrics()
@@ -5631,7 +5631,7 @@ OH_Drawing_Font_Metrics* OH_Drawing_TypographyGetLineFontMetrics(OH_Drawing_Typo
 
 **描述：**
 
-从排版对象中目标行获取所有字体度量信息，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用，否则会返回空指针。不再需要 [OH_Drawing_Font_Metrics](capi-drawing-oh-drawing-font-metrics.md)时，请使用[OH_Drawing_TypographyDestroyLineFontMetrics](capi-drawing-text-typography-h.md#oh_drawing_typographydestroylinefontmetrics)接口释放该对象的指针。
+从排版对象中目标行获取所有字体度量信息，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用，否则会返回空指针。不再需要 [OH_Drawing_Font_Metrics](capi-drawing-oh-drawing-font-metrics.md)时，请使用[OH_Drawing_TypographyDestroyLineFontMetrics()](capi-drawing-text-typography-h.md#oh_drawing_typographydestroylinefontmetrics)接口释放该对象的指针。
 
 <!--Device-OH_Drawing_Font_Metrics* OH_Drawing_TypographyGetLineFontMetrics(OH_Drawing_Typography* typography, size_t lineNumber, size_t* fontMetricsSize)--><!--Device-OH_Drawing_Font_Metrics* OH_Drawing_TypographyGetLineFontMetrics(OH_Drawing_Typography* typography, size_t lineNumber, size_t* fontMetricsSize)-End-->
 
@@ -5643,7 +5643,7 @@ OH_Drawing_Font_Metrics* OH_Drawing_TypographyGetLineFontMetrics(OH_Drawing_Typo
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向文本对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向文本对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 | size_t lineNumber | 指定行数，取值为整数，最小有效值为1，最大行取决于文本输入后字体引擎解析出来的行数，若输入值大于最大行会返回错误值并打印错误消息。 |
 | size_t\* fontMetricsSize | 指示从当前行返回的字体度量结构的大小。 |
 
@@ -5695,7 +5695,7 @@ void OH_Drawing_TypographyMarkDirty(OH_Drawing_Typography* typography)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 表示指向文本[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 表示指向文本[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 
 ### OH_Drawing_TypographyGetUnresolvedGlyphsCount()
 
@@ -5705,7 +5705,7 @@ int32_t OH_Drawing_TypographyGetUnresolvedGlyphsCount(OH_Drawing_Typography* typ
 
 **描述：**
 
-获取文本中尚未解析的字形的数量，该接口需要在[OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用并生效之后调用。
+获取文本中尚未解析的字形的数量，该接口需要在[OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用并生效之后调用。
 
 <!--Device-int32_t OH_Drawing_TypographyGetUnresolvedGlyphsCount(OH_Drawing_Typography* typography)--><!--Device-int32_t OH_Drawing_TypographyGetUnresolvedGlyphsCount(OH_Drawing_Typography* typography)-End-->
 
@@ -5717,7 +5717,7 @@ int32_t OH_Drawing_TypographyGetUnresolvedGlyphsCount(OH_Drawing_Typography* typ
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 表示指向文本[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 表示指向文本[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 
 **返回值：**
 
@@ -5745,7 +5745,7 @@ void OH_Drawing_TypographyUpdateFontSize(OH_Drawing_Typography* typography, size
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 表示指向排版对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 表示指向排版对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 | size_t from | 保留字段，暂未使用。 |
 | size_t to | 保留字段，暂未使用。 |
 | float fontSize | 表示更新后的字体大小，取值需大于0，单位为px。 |
@@ -5758,7 +5758,7 @@ void OH_Drawing_TypographyUpdateFontColor(OH_Drawing_Typography* typography, uin
 
 **描述：**
 
-更新排版对象中的字体颜色。如果当前装饰线未设置颜色，使用该接口也会同时更新装饰线的颜色。使用该接口更新字体颜色属性后，可直接使用[OH_Drawing_TypographyPaint](capi-drawing-text-typography-h.md#oh_drawing_typographypaint)进行绘制生效。
+更新排版对象中的字体颜色。如果当前装饰线未设置颜色，使用该接口也会同时更新装饰线的颜色。使用该接口更新字体颜色属性后，可直接使用[OH_Drawing_TypographyPaint()](capi-drawing-text-typography-h.md#oh_drawing_typographypaint)进行绘制生效。
 
 <!--Device-void OH_Drawing_TypographyUpdateFontColor(OH_Drawing_Typography* typography, uint32_t color)--><!--Device-void OH_Drawing_TypographyUpdateFontColor(OH_Drawing_Typography* typography, uint32_t color)-End-->
 
@@ -5770,7 +5770,7 @@ void OH_Drawing_TypographyUpdateFontColor(OH_Drawing_Typography* typography, uin
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 表示指向排版对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 表示指向排版对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 | uint32_t color | 表示更新后的字体颜色。 |
 
 ### OH_Drawing_TypographyUpdateDecoration()
@@ -5781,7 +5781,7 @@ void OH_Drawing_TypographyUpdateDecoration(OH_Drawing_Typography* typography, OH
 
 **描述：**
 
-更新排版对象中的文本装饰线类型。使用该接口更新文本装饰线类型属性后，可直接使用[OH_Drawing_TypographyPaint](capi-drawing-text-typography-h.md#oh_drawing_typographypaint)进行绘制生效。
+更新排版对象中的文本装饰线类型。使用该接口更新文本装饰线类型属性后，可直接使用[OH_Drawing_TypographyPaint()](capi-drawing-text-typography-h.md#oh_drawing_typographypaint)进行绘制生效。
 
 <!--Device-void OH_Drawing_TypographyUpdateDecoration(OH_Drawing_Typography* typography, OH_Drawing_TextDecoration decoration)--><!--Device-void OH_Drawing_TypographyUpdateDecoration(OH_Drawing_Typography* typography, OH_Drawing_TextDecoration decoration)-End-->
 
@@ -5793,7 +5793,7 @@ void OH_Drawing_TypographyUpdateDecoration(OH_Drawing_Typography* typography, OH
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 表示指向排版对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 表示指向排版对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 | [OH_Drawing_TextDecoration](capi-drawing-text-typography-h.md#oh_drawing_textdecoration) decoration | 表示更新后的装饰线类型，具体可见[OH_Drawing_TextDecoration](capi-drawing-text-typography-h.md#oh_drawing_textdecoration)枚举。可通过位或操作一次设置多种装饰线类型。设置非 [OH_Drawing_TextDecoration](capi-drawing-text-typography-h.md#oh_drawing_textdecoration)枚举的装饰样式则保持原有装饰线类型。 |
 
 ### OH_Drawing_TypographyUpdateDecorationThicknessScale()
@@ -5804,7 +5804,7 @@ void OH_Drawing_TypographyUpdateDecorationThicknessScale(OH_Drawing_Typography* 
 
 **描述：**
 
-更新排版对象中的文本装饰线的粗细缩放比例。使用该接口更新文本装饰线粗细缩放比例属性后，可直接使用[OH_Drawing_TypographyPaint](capi-drawing-text-typography-h.md#oh_drawing_typographypaint)进行绘制生效。
+更新排版对象中的文本装饰线的粗细缩放比例。使用该接口更新文本装饰线粗细缩放比例属性后，可直接使用[OH_Drawing_TypographyPaint()](capi-drawing-text-typography-h.md#oh_drawing_typographypaint)进行绘制生效。
 
 <!--Device-void OH_Drawing_TypographyUpdateDecorationThicknessScale(OH_Drawing_Typography* typography, double decorationThicknessScale)--><!--Device-void OH_Drawing_TypographyUpdateDecorationThicknessScale(OH_Drawing_Typography* typography, double decorationThicknessScale)-End-->
 
@@ -5816,7 +5816,7 @@ void OH_Drawing_TypographyUpdateDecorationThicknessScale(OH_Drawing_Typography* 
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 表示指向排版对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 表示指向排版对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 | double decorationThicknessScale | 表示更新后的文本装饰线的粗细缩放比例。装饰线的粗细会随着这个比例变大而变粗，如果更新的粗细缩放比例小于等于0，那么就不会绘制装饰线。 |
 
 ### OH_Drawing_TypographyUpdateDecorationStyle()
@@ -5827,7 +5827,7 @@ void OH_Drawing_TypographyUpdateDecorationStyle(OH_Drawing_Typography* typograph
 
 **描述：**
 
-更新排版对象中的文本装饰线样式。使用该接口更新文本装饰线样式属性后，可直接使用[OH_Drawing_TypographyPaint](capi-drawing-text-typography-h.md#oh_drawing_typographypaint)进行绘制生效。
+更新排版对象中的文本装饰线样式。使用该接口更新文本装饰线样式属性后，可直接使用[OH_Drawing_TypographyPaint()](capi-drawing-text-typography-h.md#oh_drawing_typographypaint)进行绘制生效。
 
 <!--Device-void OH_Drawing_TypographyUpdateDecorationStyle(OH_Drawing_Typography* typography, OH_Drawing_TextDecorationStyle decorationStyle)--><!--Device-void OH_Drawing_TypographyUpdateDecorationStyle(OH_Drawing_Typography* typography, OH_Drawing_TextDecorationStyle decorationStyle)-End-->
 
@@ -5839,7 +5839,7 @@ void OH_Drawing_TypographyUpdateDecorationStyle(OH_Drawing_Typography* typograph
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 表示指向排版对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 表示指向排版对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 | [OH_Drawing_TextDecorationStyle](capi-drawing-text-typography-h.md#oh_drawing_textdecorationstyle) decorationStyle | 表示更新后的文本装饰线样式，支持可选的装饰样式具体可见[OH_Drawing_TextDecorationStyle](capi-drawing-text-typography-h.md#oh_drawing_textdecorationstyle)枚举。 |
 
 ### OH_Drawing_TypographyUpdateDecorationColor()
@@ -5850,7 +5850,7 @@ void OH_Drawing_TypographyUpdateDecorationColor(OH_Drawing_Typography* typograph
 
 **描述：**
 
-更新排版对象中的文本装饰线颜色。 <br> 使用该接口更新文本装饰线颜色属性后，可直接使用[OH_Drawing_TypographyPaint](capi-drawing-text-typography-h.md#oh_drawing_typographypaint)进行绘制生效。
+更新排版对象中的文本装饰线颜色。 <br> 使用该接口更新文本装饰线颜色属性后，可直接使用[OH_Drawing_TypographyPaint()](capi-drawing-text-typography-h.md#oh_drawing_typographypaint)进行绘制生效。
 
 <!--Device-void OH_Drawing_TypographyUpdateDecorationColor(OH_Drawing_Typography* typography, uint32_t color)--><!--Device-void OH_Drawing_TypographyUpdateDecorationColor(OH_Drawing_Typography* typography, uint32_t color)-End-->
 
@@ -5862,7 +5862,7 @@ void OH_Drawing_TypographyUpdateDecorationColor(OH_Drawing_Typography* typograph
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 表示指向排版对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 表示指向排版对象[OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 | uint32_t color | 表示更新后的文本装饰线颜色。 |
 
 ### OH_Drawing_TypographyTextGetLineStyle()
@@ -5885,7 +5885,7 @@ bool OH_Drawing_TypographyTextGetLineStyle(OH_Drawing_TypographyStyle* style)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 
 **返回值：**
 
@@ -5913,7 +5913,7 @@ OH_Drawing_FontWeight OH_Drawing_TypographyTextlineStyleGetFontWeight(OH_Drawing
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 
 **返回值：**
 
@@ -5941,7 +5941,7 @@ OH_Drawing_FontStyle OH_Drawing_TypographyTextlineStyleGetFontStyle(OH_Drawing_T
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 
 **返回值：**
 
@@ -5969,7 +5969,7 @@ char** OH_Drawing_TypographyTextlineStyleGetFontFamilies(OH_Drawing_TypographySt
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | size_t\* num | 指向字体名称数量的指针。 |
 
 **返回值：**
@@ -6021,7 +6021,7 @@ double OH_Drawing_TypographyTextlineStyleGetFontSize(OH_Drawing_TypographyStyle*
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 
 **返回值：**
 
@@ -6049,7 +6049,7 @@ double OH_Drawing_TypographyTextlineStyleGetHeightScale(OH_Drawing_TypographySty
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 
 **返回值：**
 
@@ -6077,7 +6077,7 @@ bool OH_Drawing_TypographyTextlineStyleGetHeightOnly(OH_Drawing_TypographyStyle*
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 
 **返回值：**
 
@@ -6105,7 +6105,7 @@ bool OH_Drawing_TypographyTextlineStyleGetHalfLeading(OH_Drawing_TypographyStyle
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 
 **返回值：**
 
@@ -6133,7 +6133,7 @@ double OH_Drawing_TypographyTextlineStyleGetSpacingScale(OH_Drawing_TypographySt
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 
 **返回值：**
 
@@ -6161,7 +6161,7 @@ bool OH_Drawing_TypographyTextlineGetStyleOnly(OH_Drawing_TypographyStyle* style
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 
 **返回值：**
 
@@ -6189,7 +6189,7 @@ OH_Drawing_TextAlign OH_Drawing_TypographyGetTextAlign(OH_Drawing_TypographyStyl
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 
 **返回值：**
 
@@ -6217,7 +6217,7 @@ OH_Drawing_TextDirection OH_Drawing_TypographyGetTextDirection(OH_Drawing_Typogr
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 
 **返回值：**
 
@@ -6245,7 +6245,7 @@ size_t OH_Drawing_TypographyGetTextMaxLines(OH_Drawing_TypographyStyle* style)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向排版样式[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 
 **返回值：**
 
@@ -6273,13 +6273,13 @@ char* OH_Drawing_TypographyGetTextEllipsis(OH_Drawing_TypographyStyle* style)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| char\* | 返回设置的省略号文本，不再需要时，使用[OH_Drawing_TypographyDestroyEllipsis](capi-drawing-text-typography-h.md#oh_drawing_typographydestroyellipsis)释放文本占用内存。 |
+| char\* | 返回设置的省略号文本，不再需要时，使用[OH_Drawing_TypographyDestroyEllipsis()](capi-drawing-text-typography-h.md#oh_drawing_typographydestroyellipsis)释放文本占用内存。 |
 
 ### OH_Drawing_TypographyDestroyEllipsis()
 
@@ -6374,7 +6374,7 @@ void OH_Drawing_SetTextShadow(OH_Drawing_TextShadow* shadow, uint32_t color, OH_
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)\* shadow | 指向文本阴影对象[OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)的指针，由[OH_Drawing_CreateTextShadow](capi-drawing-text-typography-h.md#oh_drawing_createtextshadow)获取。 |
+| [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)\* shadow | 指向文本阴影对象[OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)的指针，由[OH_Drawing_CreateTextShadow()](capi-drawing-text-typography-h.md#oh_drawing_createtextshadow)获取。 |
 | uint32_t color | 文本阴影的颜色，例如入参为0xAABBCCDD，AA代表透明度，BB代表红色分量的值，CC代表绿色分量的值，DD代表蓝色分量的值。 |
 | [OH_Drawing_Point](capi-drawing-oh-drawing-point.md)\* offset | 指向坐标点对象[OH_Drawing_Point](capi-drawing-oh-drawing-point.md)的指针，文本阴影基于当前文本的偏移位置。 |
 | double blurRadius | 模糊半径，浮点数，没有单位，值为0.0时表示没有模糊效果。 |
@@ -6580,7 +6580,7 @@ void OH_Drawing_TypographyHandlerAddEncodedText(OH_Drawing_TypographyCreate* han
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | 指向[OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)对象的指针，由[OH_Drawing_CreateTypographyHandler](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler)获取。 |
+| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | 指向[OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)对象的指针，由[OH_Drawing_CreateTypographyHandler()](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler)获取。 |
 | const void\* text | 指向文本内容的指针。 |
 | size_t byteLength | 文本的字节长度。 |
 | [OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding) textEncodingType | 文本的编码类型，为[OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding)类型的枚举值。只支持TEXT_ENCODING_UTF8, TEXT_ENCODING_UTF16, TEXT_ENCODING_UTF32。 |
@@ -6605,7 +6605,7 @@ void OH_Drawing_SetTypographyTextAutoSpace(OH_Drawing_TypographyStyle* style, bo
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | 表示指向[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象的指针，由[OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle)获取。 |
 | bool enableAutoSpace | 设置文本排版时是否启用自动间距。true表示启用自动间距，false表示不启用自动间距，默认值为false。 |
 
 ### OH_Drawing_CopyTypographyStyle()
@@ -6634,7 +6634,7 @@ OH_Drawing_TypographyStyle* OH_Drawing_CopyTypographyStyle(OH_Drawing_Typography
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_Drawing_TypographyStyle\*](capi-drawing-oh-drawing-typographystyle.md) | 返回拷贝的[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象指针。如果返回空指针，表示创建失败；可能的原因是无可用内存，或者style为空指针。不再需要时，请使用[OH_Drawing_DestroyTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_destroytypographystyle)释放该对象指针。 |
+| [OH_Drawing_TypographyStyle\*](capi-drawing-oh-drawing-typographystyle.md) | 返回拷贝的[OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)对象指针。如果返回空指针，表示创建失败；可能的原因是无可用内存，或者style为空指针。不再需要时，请使用[OH_Drawing_DestroyTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_destroytypographystyle)释放该对象指针。 |
 
 ### OH_Drawing_CopyTextStyle()
 
@@ -6662,7 +6662,7 @@ OH_Drawing_TextStyle* OH_Drawing_CopyTextStyle(OH_Drawing_TextStyle* style)
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_Drawing_TextStyle\*](capi-drawing-oh-drawing-textstyle.md) | 返回拷贝的[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象指针。如果返回空指针，表示创建失败；可能的原因是无可用内存，或者style为空指针。不再需要时，请使用[OH_Drawing_DestroyTextStyle](capi-drawing-text-typography-h.md#oh_drawing_destroytextstyle)释放该对象指针。 |
+| [OH_Drawing_TextStyle\*](capi-drawing-oh-drawing-textstyle.md) | 返回拷贝的[OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)对象指针。如果返回空指针，表示创建失败；可能的原因是无可用内存，或者style为空指针。不再需要时，请使用[OH_Drawing_DestroyTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_destroytextstyle)释放该对象指针。 |
 
 ### OH_Drawing_CopyTextShadow()
 
@@ -6690,7 +6690,7 @@ OH_Drawing_TextShadow* OH_Drawing_CopyTextShadow(OH_Drawing_TextShadow* shadow)
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_Drawing_TextShadow\*](capi-drawing-oh-drawing-textshadow.md) | 返回拷贝的[OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)对象指针。如果返回空指针，表示创建失败；可能的原因是无可用内存，或者shadow为空指针。不再需要时，请使用[OH_Drawing_DestroyTextShadow](capi-drawing-text-typography-h.md#oh_drawing_destroytextshadow)释放该对象指针。 |
+| [OH_Drawing_TextShadow\*](capi-drawing-oh-drawing-textshadow.md) | 返回拷贝的[OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)对象指针。如果返回空指针，表示创建失败；可能的原因是无可用内存，或者shadow为空指针。不再需要时，请使用[OH_Drawing_DestroyTextShadow()](capi-drawing-text-typography-h.md#oh_drawing_destroytextshadow)释放该对象指针。 |
 
 ### OH_Drawing_DestroyPositionAndAffinity()
 
@@ -6734,17 +6734,17 @@ OH_Drawing_Range* OH_Drawing_TypographyGetCharacterRangeForGlyphRangeWithBuffer(
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 | size_t glyphRangeStart | 表示字形范围的开始位置。 |
 | size_t glyphRangeEnd | 表示字形范围的结束位置。 |
-| [OH_Drawing_Range](capi-drawing-oh-drawing-range.md)\*\* actualGlyphRange | 返回实际的字形范围，表示指向[OH_Drawing_Range](capi-drawing-oh-drawing-range.md)的二级指针，作为出参使用。 <br>当请求的字形范围只包含复杂字形序列的一部分时，该参数返回对应的完整字形范围。 <br>例如：连字、组合表情等可能由多个原子字形组成，必须作为整体处理。 <br>如果该参数为NULL，将不返回实际字形范围，表示调用者不关心实际字形范围信息。 <br>使用后需通过[OH_Drawing_ReleaseRangeBuffer](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer)接口释放该对象。 |
+| [OH_Drawing_Range](capi-drawing-oh-drawing-range.md)\*\* actualGlyphRange | 返回实际的字形范围，表示指向[OH_Drawing_Range](capi-drawing-oh-drawing-range.md)的二级指针，作为出参使用。 <br>当请求的字形范围只包含复杂字形序列的一部分时，该参数返回对应的完整字形范围。 <br>例如：连字、组合表情等可能由多个原子字形组成，必须作为整体处理。 <br>如果该参数为NULL，将不返回实际字形范围，表示调用者不关心实际字形范围信息。 <br>使用后需通过[OH_Drawing_ReleaseRangeBuffer()](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer)接口释放该对象。 |
 | [OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding) textEncodingType | 表示文本编码类型[OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding)。 <br>当前仅支持UTF-8和UTF-16编码类型。 <br>对于UTF-8编码，返回的字符范围表示字节范围。 <br>对于UTF-16编码，返回的字符范围表示UTF-16代码单元范围。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_Drawing_Range\*](capi-drawing-oh-drawing-range.md) | 返回表示字符范围的[OH_Drawing_Range](capi-drawing-oh-drawing-range.md)对象指针，当不再需要该对象时，请使用[OH_Drawing_ReleaseRangeBuffer](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer)接口释放。 |
+| [OH_Drawing_Range\*](capi-drawing-oh-drawing-range.md) | 返回表示字符范围的[OH_Drawing_Range](capi-drawing-oh-drawing-range.md)对象指针，当不再需要该对象时，请使用[OH_Drawing_ReleaseRangeBuffer()](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer)接口释放。 |
 
 ### OH_Drawing_TypographyGetCharacterPositionAtCoordinateWithBuffer()
 
@@ -6766,7 +6766,7 @@ OH_Drawing_PositionAndAffinity* OH_Drawing_TypographyGetCharacterPositionAtCoord
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 | double dx | 文本排版区域内的水平坐标，单位为物理像素（px）。 <br>相对于文本排版区域左上角的x偏移量，向右为正方向。 <br>支持浮点数，可取负值（表示在文本区域左侧）。 <br>坐标超出文本区域范围时，将返回最近的字符位置。可通过触摸事件或点击事件获取。 |
 | double dy | 文本排版区域内的垂直坐标，单位为物理像素（px）。 <br>相对于文本排版区域左上角的y偏移量，向下为正方向。 <br>支持浮点数，可取负值（表示在文本区域上方）。 <br>坐标超出文本区域范围时，将返回最近的字符位置。可通过触摸事件或点击事件获取。 |
 | [OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding) textEncodingType | 表示文本编码类型[OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding)。 <br>当前仅支持UTF-8和UTF-16编码类型。 <br>对于UTF-8编码，返回的位置表示字节偏移量；对于UTF-16编码，返回的位置表示UTF-16代码单元偏移量。 |
@@ -6775,7 +6775,7 @@ OH_Drawing_PositionAndAffinity* OH_Drawing_TypographyGetCharacterPositionAtCoord
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_Drawing_PositionAndAffinity\*](capi-drawing-oh-drawing-positionandaffinity.md) | 返回坐标处的字符索引位置和亲和性，返回类型为[OH_Drawing_PositionAndAffinity](capi-drawing-oh-drawing-positionandaffinity.md)结构体。<br>当不再需要该对象时，请使用[OH_Drawing_DestroyPositionAndAffinity](capi-drawing-text-typography-h.md#oh_drawing_destroypositionandaffinity)接口释放。 |
+| [OH_Drawing_PositionAndAffinity\*](capi-drawing-oh-drawing-positionandaffinity.md) | 返回坐标处的字符索引位置和亲和性，返回类型为[OH_Drawing_PositionAndAffinity](capi-drawing-oh-drawing-positionandaffinity.md)结构体。<br>当不再需要该对象时，请使用[OH_Drawing_DestroyPositionAndAffinity()](capi-drawing-text-typography-h.md#oh_drawing_destroypositionandaffinity)接口释放。 |
 
 ### OH_Drawing_TypographyGetGlyphRangeForCharacterRangeWithBuffer()
 
@@ -6797,17 +6797,17 @@ OH_Drawing_Range* OH_Drawing_TypographyGetGlyphRangeForCharacterRangeWithBuffer(
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | 指向OH_Drawing_Typography对象的指针，由[OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography)获取。 |
 | size_t characterRangeStart | 表示字符范围的开始位置。 |
 | size_t characterRangeEnd | 表示字符范围的结束位置。 |
-| [OH_Drawing_Range](capi-drawing-oh-drawing-range.md)\*\* actualCharacterRange | 返回实际的字符范围，表示指向[OH_Drawing_Range](capi-drawing-oh-drawing-range.md)的二级指针，作为出参使用。 <br>当请求的字符范围只包含组合字符序列的一部分时，该参数返回对应的完整字符范围。 <br>例如：基础字符加变音符号的组合字符，必须作为整体处理。 <br>如果该参数为NULL，将不返回实际字符范围，表示调用者不关心实际字符范围信息。 <br>使用后需通过[OH_Drawing_ReleaseRangeBuffer](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer)接口释放该对象。 |
+| [OH_Drawing_Range](capi-drawing-oh-drawing-range.md)\*\* actualCharacterRange | 返回实际的字符范围，表示指向[OH_Drawing_Range](capi-drawing-oh-drawing-range.md)的二级指针，作为出参使用。 <br>当请求的字符范围只包含组合字符序列的一部分时，该参数返回对应的完整字符范围。 <br>例如：基础字符加变音符号的组合字符，必须作为整体处理。 <br>如果该参数为NULL，将不返回实际字符范围，表示调用者不关心实际字符范围信息。 <br>使用后需通过[OH_Drawing_ReleaseRangeBuffer()](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer)接口释放该对象。 |
 | [OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding) textEncodingType | 表示文本编码类型[OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding)。 <br>当前仅支持UTF-8和UTF-16编码类型。 <br>对于UTF-8编码，输入字符范围应解释为字节范围；对于UTF-16编码，输入字符范围应解释为UTF-16代码单元范围。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_Drawing_Range\*](capi-drawing-oh-drawing-range.md) | 返回表示字形范围的[OH_Drawing_Range](capi-drawing-oh-drawing-range.md)对象指针，当不再需要该对象时，请使用[OH_Drawing_ReleaseRangeBuffer](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer)接口释放。 |
+| [OH_Drawing_Range\*](capi-drawing-oh-drawing-range.md) | 返回表示字形范围的[OH_Drawing_Range](capi-drawing-oh-drawing-range.md)对象指针，当不再需要该对象时，请使用[OH_Drawing_ReleaseRangeBuffer()](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer)接口释放。 |
 
 ### OH_Drawing_ReleaseRangeBuffer()
 

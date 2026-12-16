@@ -6,7 +6,7 @@ typedef struct ArkUI_AttributeItem {...} ArkUI_AttributeItem
 
 ## Overview
 
-Defines the [setAttribute](capi-arkui-nativemodule-arkui-nativenodeapi-1.md#setattribute) function. This is a general input parameter struct. Individual attribute-setting API can use appropriate member variables within it to store parameter data of specific types.
+Defines the [setAttribute()](capi-arkui-nativemodule-arkui-nativenodeapi-1.md#setattribute) function. This is a general input parameter struct. Individual attribute-setting API can use appropriate member variables within it to store parameter data of specific types.
 
 <!--Device-typedef struct ArkUI_AttributeItem {...} ArkUI_AttributeItem--><!--Device-typedef struct ArkUI_AttributeItem {...} ArkUI_AttributeItem-End-->
 

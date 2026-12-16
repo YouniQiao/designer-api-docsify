@@ -18,7 +18,7 @@ Declare avcastcontroller interface.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [OH_AVCastController](capi-ohavsession-oh-avcastcontroller.md) | OH_AVCastController | OH_AVCastController object<br> A pointer can be created using the [OH_AVSession_CreateAVCastController](capi-native-avsession-h.md#oh_avsession_createavcastcontroller) method. |
+| [OH_AVCastController](capi-ohavsession-oh-avcastcontroller.md) | OH_AVCastController | OH_AVCastController object<br> A pointer can be created using the [OH_AVSession_CreateAVCastController()](capi-native-avsession-h.md#oh_avsession_createavcastcontroller) method. |
 
 ### Functions
 
@@ -32,7 +32,7 @@ Declare avcastcontroller interface.
 | [typedef AVSessionCallback_Result(\*OH_AVCastControllerCallback_EndOfStream)(OH_AVCastController\* avcastcontroller, void\* userData)](#oh_avcastcontrollercallback_endofstream) | OH_AVCastControllerCallback_EndOfStream | Declaring the callback struct for EndOfStream |
 | [typedef AVSessionCallback_Result(\*OH_AVCastControllerCallback_Error)(OH_AVCastController\* avcastcontroller, void\* userData, AVSession_ErrCode error)](#oh_avcastcontrollercallback_error) | OH_AVCastControllerCallback_Error | Declaring the callback struct for cast play error |
 | [AVSession_ErrCode OH_AVCastController_Destroy(OH_AVCastController\* avcastcontroller)](#oh_avcastcontroller_destroy) | - | Request to destroy the avcastcontroller. |
-| [AVSession_ErrCode OH_AVCastController_GetPlaybackState(OH_AVCastController\* avcastcontroller, OH_AVSession_AVPlaybackState\*\* playbackState)](#oh_avcastcontroller_getplaybackstate) | - | Get the playback status of the current player. Do not release the playbackState pointer separately. It will be destroyed when [OH_AVCastController_Destroy](capi-native-avcastcontroller-h.md#oh_avcastcontroller_destroy) is called. |
+| [AVSession_ErrCode OH_AVCastController_GetPlaybackState(OH_AVCastController\* avcastcontroller, OH_AVSession_AVPlaybackState\*\* playbackState)](#oh_avcastcontroller_getplaybackstate) | - | Get the playback status of the current player. Do not release the playbackState pointer separately. It will be destroyed when [OH_AVCastController_Destroy()](capi-native-avcastcontroller-h.md#oh_avcastcontroller_destroy) is called. |
 | [AVSession_ErrCode OH_AVCastController_RegisterPlaybackStateChangedCallback(OH_AVCastController\* avcastcontroller, int32_t filter, OH_AVCastControllerCallback_PlaybackStateChanged callback, void\* userData)](#oh_avcastcontroller_registerplaybackstatechangedcallback) | - | Request to register playback state changed callback. |
 | [AVSession_ErrCode OH_AVCastController_UnregisterPlaybackStateChangedCallback(OH_AVCastController\* avcastcontroller, OH_AVCastControllerCallback_PlaybackStateChanged callback)](#oh_avcastcontroller_unregisterplaybackstatechangedcallback) | - | Request to unregister playback state changed callback. |
 | [AVSession_ErrCode OH_AVCastController_RegisterMediaItemChangedCallback(OH_AVCastController\* avcastcontroller, OH_AVCastControllerCallback_MediaItemChange callback, void\* userData)](#oh_avcastcontroller_registermediaitemchangedcallback) | - | Request to register current media changed callback. |
@@ -259,7 +259,7 @@ AVSession_ErrCode OH_AVCastController_GetPlaybackState(OH_AVCastController* avca
 
 **Description**
 
-Get the playback status of the current player. Do not release the playbackState pointer separately. It will be destroyed when [OH_AVCastController_Destroy](capi-native-avcastcontroller-h.md#oh_avcastcontroller_destroy) is called.
+Get the playback status of the current player. Do not release the playbackState pointer separately. It will be destroyed when [OH_AVCastController_Destroy()](capi-native-avcastcontroller-h.md#oh_avcastcontroller_destroy) is called.
 
 <!--Device-AVSession_ErrCode OH_AVCastController_GetPlaybackState(OH_AVCastController* avcastcontroller, OH_AVSession_AVPlaybackState** playbackState)--><!--Device-AVSession_ErrCode OH_AVCastController_GetPlaybackState(OH_AVCastController* avcastcontroller, OH_AVSession_AVPlaybackState** playbackState)-End-->
 

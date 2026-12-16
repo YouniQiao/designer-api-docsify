@@ -80,18 +80,18 @@ This file declares the functions related to typography in the drawing module.
 | [OH_Drawing_ErrorCode OH_Drawing_GetTypographyStyleAttributeBool(OH_Drawing_TypographyStyle\* style, OH_Drawing_TypographyStyleAttributeId id, bool\* value)](#oh_drawing_gettypographystyleattributebool) | Obtains the typography style attribute of the **bool** type. |
 | [OH_Drawing_ErrorCode OH_Drawing_SetTypographyStyleAttributeDoubleArray(OH_Drawing_TypographyStyle\* style, OH_Drawing_TypographyStyleAttributeId id, double\* arrayValue, size_t arrayLength)](#oh_drawing_settypographystyleattributedoublearray) | Sets the typography style attribute of the floating-point array type. |
 | [OH_Drawing_ErrorCode OH_Drawing_GetTypographyStyleAttributeDoubleArray(const OH_Drawing_TypographyStyle\* style, OH_Drawing_TypographyStyleAttributeId id, double\*\* arrayValue, size_t\* arrayLength)](#oh_drawing_gettypographystyleattributedoublearray) | Obtains the typography style attribute of the floating-point array type. |
-| [OH_Drawing_TypographyStyle\* OH_Drawing_CreateTypographyStyle(void)](#oh_drawing_createtypographystyle) | Creates an **OH_Drawing_TypographyStyle** object. Release this pointer by calling [OH_Drawing_DestroyTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_destroytypographystyle) when this object is no longer needed. |
+| [OH_Drawing_TypographyStyle\* OH_Drawing_CreateTypographyStyle(void)](#oh_drawing_createtypographystyle) | Creates an **OH_Drawing_TypographyStyle** object. Release this pointer by calling [OH_Drawing_DestroyTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_destroytypographystyle) when this object is no longer needed. |
 | [void OH_Drawing_DestroyTypographyStyle(OH_Drawing_TypographyStyle\* style)](#oh_drawing_destroytypographystyle) | Destroys an **OH_Drawing_TypographyStyle** object and reclaims the memory occupied by the object. |
 | [void OH_Drawing_SetTypographyTextDirection(OH_Drawing_TypographyStyle\* style, int direction)](#oh_drawing_settypographytextdirection) | Sets the text direction in a typography style. |
 | [void OH_Drawing_SetTypographyTextAlign(OH_Drawing_TypographyStyle\* style, int align)](#oh_drawing_settypographytextalign) | Text alignment mode. |
 | [void OH_Drawing_SetTypographyTextMaxLines(OH_Drawing_TypographyStyle\* style, int lineNumber)](#oh_drawing_settypographytextmaxlines) | Sets the maximum number of lines in the text. |
-| [OH_Drawing_TextStyle\* OH_Drawing_CreateTextStyle(void)](#oh_drawing_createtextstyle) | Creates a pointer to an **OH_Drawing_TextStyle** object. When the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) is no longer needed, use [OH_Drawing_DestroyTextStyle](capi-drawing-text-typography-h.md#oh_drawing_destroytextstyle) to release the pointer to the object. |
+| [OH_Drawing_TextStyle\* OH_Drawing_CreateTextStyle(void)](#oh_drawing_createtextstyle) | Creates a pointer to an **OH_Drawing_TextStyle** object. When the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) is no longer needed, use [OH_Drawing_DestroyTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_destroytextstyle) to release the pointer to the object. |
 | [void OH_Drawing_DestroyTextStyle(OH_Drawing_TextStyle\* style)](#oh_drawing_destroytextstyle) | Destroys an **OH_Drawing_TextStyle** object and reclaims the memory occupied by the object. |
 | [void OH_Drawing_SetTextStyleColor(OH_Drawing_TextStyle\* style, uint32_t color)](#oh_drawing_settextstylecolor) | Sets the color for a text style. |
 | [void OH_Drawing_SetTextStyleFontSize(OH_Drawing_TextStyle\* style, double fontSize)](#oh_drawing_settextstylefontsize) | Sets the font size for a text style. |
 | [void OH_Drawing_SetTextStyleFontWeight(OH_Drawing_TextStyle\* style, int fontWeight)](#oh_drawing_settextstylefontweight) | Sets the font weight. Before <!--RP1-->OpenHarmony 6.1<!--RP1End-->, only variable fonts in system fonts support font weight adjustment. Starting from <!--RP1-->OpenHarmony 6.1<!--RP1End-->, both system fonts and variable fonts in third-party registered fonts support font weight adjustment. For non-variable fonts, the font weight does not change when the weight value is set to less than semi-bold, and a pseudo-bold effect may be triggered when the weight value is set to semi-bold or greater. |
 | [void OH_Drawing_SetTextStyleBaseLine(OH_Drawing_TextStyle\* style, int baseline)](#oh_drawing_settextstylebaseline) | Sets the baseline for a text style. |
-| [void OH_Drawing_SetTextStyleDecoration(OH_Drawing_TextStyle\* style, int decoration)](#oh_drawing_settextstyledecoration) | Sets the decoration for a text style. Only one decoration can be set. To add multiple decorations, use [OH_Drawing_AddTextStyleDecoration](capi-drawing-text-typography-h.md#oh_drawing_addtextstyledecoration). |
+| [void OH_Drawing_SetTextStyleDecoration(OH_Drawing_TextStyle\* style, int decoration)](#oh_drawing_settextstyledecoration) | Sets the decoration for a text style. Only one decoration can be set. To add multiple decorations, use [OH_Drawing_AddTextStyleDecoration()](capi-drawing-text-typography-h.md#oh_drawing_addtextstyledecoration). |
 | [void OH_Drawing_AddTextStyleDecoration(OH_Drawing_TextStyle\* style, int decoration)](#oh_drawing_addtextstyledecoration) | Adds the decoration for a text style. Multiple decoration lines can be displayed. |
 | [void OH_Drawing_RemoveTextStyleDecoration(OH_Drawing_TextStyle\* style, int decoration)](#oh_drawing_removetextstyledecoration) | Removes the decoration for a text style. |
 | [void OH_Drawing_SetTextStyleDecorationColor(OH_Drawing_TextStyle\* style, uint32_t color)](#oh_drawing_settextstyledecorationcolor) | Sets the decoration color for a text style. If this API is not called or **color** is set to **0**, the decoration color follows the text color. |
@@ -107,31 +107,31 @@ This file declares the functions related to typography in the drawing module.
 | [void OH_Drawing_TextStyleGetBackgroundBrush(OH_Drawing_TextStyle\* style, OH_Drawing_Brush\* backgroundBrush)](#oh_drawing_textstylegetbackgroundbrush) | Obtains the background brush of a text style. |
 | [void OH_Drawing_SetTextStyleBackgroundPen(OH_Drawing_TextStyle\* style, OH_Drawing_Pen\* backgroundPen)](#oh_drawing_settextstylebackgroundpen) | Sets the background pen for a text style. |
 | [void OH_Drawing_TextStyleGetBackgroundPen(OH_Drawing_TextStyle\* style, OH_Drawing_Pen\* backgroundPen)](#oh_drawing_textstylegetbackgroundpen) | Obtains the background pen of a text style. |
-| [OH_Drawing_TypographyCreate\* OH_Drawing_CreateTypographyHandler(OH_Drawing_TypographyStyle\* style, OH_Drawing_FontCollection\* fontCollection)](#oh_drawing_createtypographyhandler) | Creates an **OH_Drawing_TypographyCreate** object. Release this pointer by calling [OH_Drawing_DestroyTypographyHandler](capi-drawing-text-typography-h.md#oh_drawing_destroytypographyhandler) when this object is no longer needed. You are advised to use the [OH_Drawing_CreateSharedFontCollection](capi-drawing-font-collection-h.md#oh_drawing_createsharedfontcollection) function to create an [OH_Drawing_FontCollection](capi-drawing-oh-drawing-fontcollection.md) object. |
+| [OH_Drawing_TypographyCreate\* OH_Drawing_CreateTypographyHandler(OH_Drawing_TypographyStyle\* style, OH_Drawing_FontCollection\* fontCollection)](#oh_drawing_createtypographyhandler) | Creates an **OH_Drawing_TypographyCreate** object. Release this pointer by calling [OH_Drawing_DestroyTypographyHandler()](capi-drawing-text-typography-h.md#oh_drawing_destroytypographyhandler) when this object is no longer needed. You are advised to use the [OH_Drawing_CreateSharedFontCollection()](capi-drawing-font-collection-h.md#oh_drawing_createsharedfontcollection) function to create an [OH_Drawing_FontCollection](capi-drawing-oh-drawing-fontcollection.md) object. |
 | [void OH_Drawing_DestroyTypographyHandler(OH_Drawing_TypographyCreate\* handler)](#oh_drawing_destroytypographyhandler) | Destroys an **OH_Drawing_TypographyCreate** object and reclaims the memory occupied by the object. |
 | [void OH_Drawing_TypographyHandlerPushTextStyle(OH_Drawing_TypographyCreate\* handler, OH_Drawing_TextStyle\* style)](#oh_drawing_typographyhandlerpushtextstyle) | Pushes a text style into the text style stack. Any text added afterward will use the style currently on top of the stack. |
 | [void OH_Drawing_TypographyHandlerAddText(OH_Drawing_TypographyCreate\* handler, const char\* text)](#oh_drawing_typographyhandleraddtext) | Adds text. |
 | [void OH_Drawing_TypographyHandlerPopTextStyle(OH_Drawing_TypographyCreate\* handler)](#oh_drawing_typographyhandlerpoptextstyle) | Pops the top text style out of the text style stack. |
-| [OH_Drawing_Typography\* OH_Drawing_CreateTypography(OH_Drawing_TypographyCreate\* handler)](#oh_drawing_createtypography) | Creates an **OH_Drawing_Typography** object. Release this pointer by calling [OH_Drawing_DestroyTypography](capi-drawing-text-typography-h.md#oh_drawing_destroytypography) when this object is no longer needed. |
+| [OH_Drawing_Typography\* OH_Drawing_CreateTypography(OH_Drawing_TypographyCreate\* handler)](#oh_drawing_createtypography) | Creates an **OH_Drawing_Typography** object. Release this pointer by calling [OH_Drawing_DestroyTypography()](capi-drawing-text-typography-h.md#oh_drawing_destroytypography) when this object is no longer needed. |
 | [void OH_Drawing_DestroyTypography(OH_Drawing_Typography\* typography)](#oh_drawing_destroytypography) | Destroys an **OH_Drawing_Typography** object and reclaims the memory occupied by the object. |
 | [void OH_Drawing_TypographyLayout(OH_Drawing_Typography\* typography, double maxWidth)](#oh_drawing_typographylayout) | Performs layout calculation on the typography object and wraps text based on the specified maximum width. After this API is called, the properties of the typography object can be correctly obtained. |
-| [void OH_Drawing_TypographyPaint(OH_Drawing_Typography\* typography, OH_Drawing_Canvas\* canvas, double positionX, double positionY)](#oh_drawing_typographypaint) | Draws text from the upper left corner at a specified position. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called and applied. |
-| [void OH_Drawing_TypographyPaintOnPath(OH_Drawing_Typography\* typography, OH_Drawing_Canvas\* canvas, OH_Drawing_Path\* path, double hOffset, double vOffset)](#oh_drawing_typographypaintonpath) | Draws text along a specified path. This API must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called and takes effect. It is recommended to use [OH_Drawing_SetTypographyTextMaxLines](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines) to set the maximum number of lines to 1 to avoid overlapping issues caused by text width exceeding the typography width. |
+| [void OH_Drawing_TypographyPaint(OH_Drawing_Typography\* typography, OH_Drawing_Canvas\* canvas, double positionX, double positionY)](#oh_drawing_typographypaint) | Draws text from the upper left corner at a specified position. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called and applied. |
+| [void OH_Drawing_TypographyPaintOnPath(OH_Drawing_Typography\* typography, OH_Drawing_Canvas\* canvas, OH_Drawing_Path\* path, double hOffset, double vOffset)](#oh_drawing_typographypaintonpath) | Draws text along a specified path. This API must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called and takes effect. It is recommended to use [OH_Drawing_SetTypographyTextMaxLines()](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines) to set the maximum number of lines to 1 to avoid overlapping issues caused by text width exceeding the typography width. |
 | [OH_Drawing_RectSize OH_Drawing_TypographyLayoutWithConstraintsWithBuffer(OH_Drawing_Typography\* typography, OH_Drawing_RectSize constraintsRect, OH_Drawing_Array\*\* fitStrRangeArr, size_t\* fitStrRangeArrayLen)](#oh_drawing_typographylayoutwithconstraintswithbuffer) | Arranges the text in the constraint rectangle. |
 | [OH_Drawing_Range\* OH_Drawing_GetRangeByArrayIndex(OH_Drawing_Array\* array, size_t index)](#oh_drawing_getrangebyarrayindex) | Obtains the pointer to the OH_Drawing_Range object based on the array index. |
 | [OH_Drawing_ErrorCode OH_Drawing_ReleaseArrayBuffer(OH_Drawing_Array\* array)](#oh_drawing_releasearraybuffer) | Releases the memory occupied by the [OH_Drawing_Array](capi-drawing-oh-drawing-array.md) object. |
-| [double OH_Drawing_TypographyGetMaxWidth(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetmaxwidth) | Obtains the typography width set by the user. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. |
-| [double OH_Drawing_TypographyGetHeight(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetheight) | Obtains the overall height of a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. |
-| [double OH_Drawing_TypographyGetLongestLine(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetlongestline) | Obtains the width of the longest line in a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. You are advised to round up the return value. If the text content is empty, **0.0** is returned. |
-| [double OH_Drawing_TypographyGetLongestLineWithIndent(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetlongestlinewithindent) | Obtains the width of the longest line of a typography object, including its indentation. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. You are advised to round up the return value. If the text content is empty, **0.0** is returned. |
-| [double OH_Drawing_TypographyGetMinIntrinsicWidth(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetminintrinsicwidth) | Obtains the minimum intrinsic width in a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. |
-| [double OH_Drawing_TypographyGetMaxIntrinsicWidth(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetmaxintrinsicwidth) | Obtains the maximum intrinsic width in a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. |
-| [double OH_Drawing_TypographyGetAlphabeticBaseline(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetalphabeticbaseline) | Obtains the alphabetic baseline position of the typography object. This API must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. |
-| [double OH_Drawing_TypographyGetIdeographicBaseline(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetideographicbaseline) | Obtains the ideographic baseline position of the typography object. This API must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. |
+| [double OH_Drawing_TypographyGetMaxWidth(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetmaxwidth) | Obtains the typography width set by the user. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. |
+| [double OH_Drawing_TypographyGetHeight(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetheight) | Obtains the overall height of a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. |
+| [double OH_Drawing_TypographyGetLongestLine(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetlongestline) | Obtains the width of the longest line in a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. You are advised to round up the return value. If the text content is empty, **0.0** is returned. |
+| [double OH_Drawing_TypographyGetLongestLineWithIndent(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetlongestlinewithindent) | Obtains the width of the longest line of a typography object, including its indentation. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. You are advised to round up the return value. If the text content is empty, **0.0** is returned. |
+| [double OH_Drawing_TypographyGetMinIntrinsicWidth(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetminintrinsicwidth) | Obtains the minimum intrinsic width in a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. |
+| [double OH_Drawing_TypographyGetMaxIntrinsicWidth(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetmaxintrinsicwidth) | Obtains the maximum intrinsic width in a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. |
+| [double OH_Drawing_TypographyGetAlphabeticBaseline(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetalphabeticbaseline) | Obtains the alphabetic baseline position of the typography object. This API must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. |
+| [double OH_Drawing_TypographyGetIdeographicBaseline(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetideographicbaseline) | Obtains the ideographic baseline position of the typography object. This API must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. |
 | [void OH_Drawing_TypographyHandlerAddPlaceholder(OH_Drawing_TypographyCreate\* handler, OH_Drawing_PlaceholderSpan\* span)](#oh_drawing_typographyhandleraddplaceholder) | Adds a placeholder. |
-| [bool OH_Drawing_TypographyDidExceedMaxLines(OH_Drawing_Typography\* typography)](#oh_drawing_typographydidexceedmaxlines) | Checks whether the text in the typography object exceeds the line limit. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. It returns **false** if the line limit is not set using [OH_Drawing_SetTypographyTextMaxLines](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines). |
-| [OH_Drawing_TextBox\* OH_Drawing_TypographyGetRectsForRange(OH_Drawing_Typography\* typography, size_t start, size_t end, OH_Drawing_RectHeightStyle heightStyle, OH_Drawing_RectWidthStyle widthStyle)](#oh_drawing_typographygetrectsforrange) | Obtains text boxes in a given range of a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. Release this pointer by calling [OH_Drawing_TypographyDestroyTextBox](capi-drawing-text-typography-h.md#oh_drawing_typographydestroytextbox) when this object is no longer needed. |
-| [OH_Drawing_TextBox\* OH_Drawing_TypographyGetRectsForPlaceholders(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetrectsforplaceholders) | Obtains text boxes for placeholders in a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. Release this pointer by calling [OH_Drawing_TypographyDestroyTextBox](capi-drawing-text-typography-h.md#oh_drawing_typographydestroytextbox) when this object is no longer needed. |
+| [bool OH_Drawing_TypographyDidExceedMaxLines(OH_Drawing_Typography\* typography)](#oh_drawing_typographydidexceedmaxlines) | Checks whether the text in the typography object exceeds the line limit. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. It returns **false** if the line limit is not set using [OH_Drawing_SetTypographyTextMaxLines()](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines). |
+| [OH_Drawing_TextBox\* OH_Drawing_TypographyGetRectsForRange(OH_Drawing_Typography\* typography, size_t start, size_t end, OH_Drawing_RectHeightStyle heightStyle, OH_Drawing_RectWidthStyle widthStyle)](#oh_drawing_typographygetrectsforrange) | Obtains text boxes in a given range of a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. Release this pointer by calling [OH_Drawing_TypographyDestroyTextBox()](capi-drawing-text-typography-h.md#oh_drawing_typographydestroytextbox) when this object is no longer needed. |
+| [OH_Drawing_TextBox\* OH_Drawing_TypographyGetRectsForPlaceholders(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetrectsforplaceholders) | Obtains text boxes for placeholders in a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. Release this pointer by calling [OH_Drawing_TypographyDestroyTextBox()](capi-drawing-text-typography-h.md#oh_drawing_typographydestroytextbox) when this object is no longer needed. |
 | [float OH_Drawing_GetLeftFromTextBox(OH_Drawing_TextBox\* textbox, int index)](#oh_drawing_getleftfromtextbox) | Obtains the left position of a text box. |
 | [float OH_Drawing_GetRightFromTextBox(OH_Drawing_TextBox\* textbox, int index)](#oh_drawing_getrightfromtextbox) | Obtains the right position of a text box. |
 | [float OH_Drawing_GetTopFromTextBox(OH_Drawing_TextBox\* textbox, int index)](#oh_drawing_gettopfromtextbox) | Obtains the top position of a text box. |
@@ -139,13 +139,13 @@ This file declares the functions related to typography in the drawing module.
 | [int OH_Drawing_GetTextDirectionFromTextBox(OH_Drawing_TextBox\* textbox, int index)](#oh_drawing_gettextdirectionfromtextbox) | Obtains the text direction of a text box. |
 | [size_t OH_Drawing_GetSizeOfTextBox(OH_Drawing_TextBox\* textBox)](#oh_drawing_getsizeoftextbox) | Obtains the number of text boxes. |
 | [OH_Drawing_PositionAndAffinity\* OH_Drawing_TypographyGetGlyphPositionAtCoordinate(OH_Drawing_Typography\* typography, double dx, double dy)](#oh_drawing_typographygetglyphpositionatcoordinate) | Obtains the position and affinity of the glyph at the given coordinates.(Deprecated) |
-| [OH_Drawing_PositionAndAffinity\* OH_Drawing_TypographyGetGlyphPositionAtCoordinateWithCluster(OH_Drawing_Typography\* typography, double dx, double dy)](#oh_drawing_typographygetglyphpositionatcoordinatewithcluster) | Obtains the index position and affinity of the character cluster to which the text at the coordinate belongs. A character cluster refers to a group of one or more characters. When the [OH_Drawing_PositionAndAffinity](capi-drawing-oh-drawing-positionandaffinity.md) is no longer needed, use [OH_Drawing_DestroyPositionAndAffinity](capi-drawing-text-typography-h.md#oh_drawing_destroypositionandaffinity) to release the pointer to the object. |
+| [OH_Drawing_PositionAndAffinity\* OH_Drawing_TypographyGetGlyphPositionAtCoordinateWithCluster(OH_Drawing_Typography\* typography, double dx, double dy)](#oh_drawing_typographygetglyphpositionatcoordinatewithcluster) | Obtains the index position and affinity of the character cluster to which the text at the coordinate belongs. A character cluster refers to a group of one or more characters. When the [OH_Drawing_PositionAndAffinity](capi-drawing-oh-drawing-positionandaffinity.md) is no longer needed, use [OH_Drawing_DestroyPositionAndAffinity()](capi-drawing-text-typography-h.md#oh_drawing_destroypositionandaffinity) to release the pointer to the object. |
 | [size_t OH_Drawing_GetPositionFromPositionAndAffinity(OH_Drawing_PositionAndAffinity\* positionAndAffinity)](#oh_drawing_getpositionfrompositionandaffinity) | Obtains the position attribute of an **OH_Drawing_PositionAndAffinity** object. |
 | [int OH_Drawing_GetAffinityFromPositionAndAffinity(OH_Drawing_PositionAndAffinity\* positionAndAffinity)](#oh_drawing_getaffinityfrompositionandaffinity) | Obtains the affinity attribute of an **OH_Drawing_PositionAndAffinity** object. The affinity determines whether the font is close to the front text or rear text. |
-| [OH_Drawing_Range\* OH_Drawing_TypographyGetWordBoundary(OH_Drawing_Typography\* typography, size_t offset)](#oh_drawing_typographygetwordboundary) | Obtains the word boundary in the typography object. When the [OH_Drawing_Range](capi-drawing-oh-drawing-range.md) is no longer needed, use [OH_Drawing_ReleaseRangeBuffer](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer) to release the pointer to the object. |
+| [OH_Drawing_Range\* OH_Drawing_TypographyGetWordBoundary(OH_Drawing_Typography\* typography, size_t offset)](#oh_drawing_typographygetwordboundary) | Obtains the word boundary in the typography object. When the [OH_Drawing_Range](capi-drawing-oh-drawing-range.md) is no longer needed, use [OH_Drawing_ReleaseRangeBuffer()](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer) to release the pointer to the object. |
 | [size_t OH_Drawing_GetStartFromRange(OH_Drawing_Range\* range)](#oh_drawing_getstartfromrange) | Obtains the start position of an **OH_Drawing_Range** object. |
 | [size_t OH_Drawing_GetEndFromRange(OH_Drawing_Range\* range)](#oh_drawing_getendfromrange) | Obtains the end position of an **OH_Drawing_Range** object. |
-| [size_t OH_Drawing_TypographyGetLineCount(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetlinecount) | Obtains the number of lines in a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. |
+| [size_t OH_Drawing_TypographyGetLineCount(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetlinecount) | Obtains the number of lines in a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. |
 | [void OH_Drawing_SetTextStyleDecorationStyle(OH_Drawing_TextStyle\* style, int decorationStyle)](#oh_drawing_settextstyledecorationstyle) | Sets the decoration style for a text style. |
 | [void OH_Drawing_SetTextStyleDecorationThicknessScale(OH_Drawing_TextStyle\* style, double decorationThicknessScale)](#oh_drawing_settextstyledecorationthicknessscale) | Sets the thickness scale factor for the decoration style of a text style. |
 | [void OH_Drawing_SetTextStyleLetterSpacing(OH_Drawing_TextStyle\* style, double letterSpacing)](#oh_drawing_settextstyleletterspacing) | Sets the letter spacing for a text style. |
@@ -156,20 +156,20 @@ This file declares the functions related to typography in the drawing module.
 | [void OH_Drawing_SetTypographyTextBreakStrategy(OH_Drawing_TypographyStyle\* style, int breakStrategy)](#oh_drawing_settypographytextbreakstrategy) | Sets the text break strategy. |
 | [void OH_Drawing_SetTypographyTextWordBreakType(OH_Drawing_TypographyStyle\* style, int wordBreakType)](#oh_drawing_settypographytextwordbreaktype) | Sets the word break type. |
 | [void OH_Drawing_SetTypographyTextEllipsisModal(OH_Drawing_TypographyStyle\* style, int ellipsisModal)](#oh_drawing_settypographytextellipsismodal) | Sets the ellipsis style for a text style. |
-| [double OH_Drawing_TypographyGetLineHeight(OH_Drawing_Typography\* typography, int lineNumber)](#oh_drawing_typographygetlineheight) | Obtains the line height in a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. |
-| [double OH_Drawing_TypographyGetLineWidth(OH_Drawing_Typography\* typography, int lineNumber)](#oh_drawing_typographygetlinewidth) | Obtains the line width of a specified line. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. |
-| [OH_Drawing_Range\* OH_Drawing_TypographyGetLineTextRange(OH_Drawing_Typography\* typography, int lineNumber, bool includeSpaces)](#oh_drawing_typographygetlinetextrange) | Obtains the line bounds in a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. This function can only be used to obtain the bounds of existing lines. That is, the line index must start from 0, and the maximum index is [OH_Drawing_TypographyGetLineCount](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) – 1. |
-| [OH_Drawing_FontDescriptor\* OH_Drawing_CreateFontDescriptor(void)](#oh_drawing_createfontdescriptor) | Constructs a font descriptor object for describing detailed information about a system font. When the [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md) is no longer needed, use [OH_Drawing_DestroyFontDescriptor](capi-drawing-text-typography-h.md#oh_drawing_destroyfontdescriptor) to release the pointer to the object. |
+| [double OH_Drawing_TypographyGetLineHeight(OH_Drawing_Typography\* typography, int lineNumber)](#oh_drawing_typographygetlineheight) | Obtains the line height in a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. |
+| [double OH_Drawing_TypographyGetLineWidth(OH_Drawing_Typography\* typography, int lineNumber)](#oh_drawing_typographygetlinewidth) | Obtains the line width of a specified line. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. |
+| [OH_Drawing_Range\* OH_Drawing_TypographyGetLineTextRange(OH_Drawing_Typography\* typography, int lineNumber, bool includeSpaces)](#oh_drawing_typographygetlinetextrange) | Obtains the line bounds in a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. This function can only be used to obtain the bounds of existing lines. That is, the line index must start from 0, and the maximum index is [OH_Drawing_TypographyGetLineCount()](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) – 1. |
+| [OH_Drawing_FontDescriptor\* OH_Drawing_CreateFontDescriptor(void)](#oh_drawing_createfontdescriptor) | Constructs a font descriptor object for describing detailed information about a system font. When the [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md) is no longer needed, use [OH_Drawing_DestroyFontDescriptor()](capi-drawing-text-typography-h.md#oh_drawing_destroyfontdescriptor) to release the pointer to the object. |
 | [void OH_Drawing_DestroyFontDescriptor(OH_Drawing_FontDescriptor\* descriptor)](#oh_drawing_destroyfontdescriptor) | Destroys an **OH_Drawing_FontDescriptor** object and reclaims the memory occupied by the object. |
-| [OH_Drawing_FontParser\* OH_Drawing_CreateFontParser(void)](#oh_drawing_createfontparser) | Constructs a font parser object for parsing system fonts. When the [OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md) is no longer needed, use [OH_Drawing_DestroyFontParser](capi-drawing-text-typography-h.md#oh_drawing_destroyfontparser) to release the pointer to the object. |
+| [OH_Drawing_FontParser\* OH_Drawing_CreateFontParser(void)](#oh_drawing_createfontparser) | Constructs a font parser object for parsing system fonts. When the [OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md) is no longer needed, use [OH_Drawing_DestroyFontParser()](capi-drawing-text-typography-h.md#oh_drawing_destroyfontparser) to release the pointer to the object. |
 | [void OH_Drawing_DestroyFontParser(OH_Drawing_FontParser\* parser)](#oh_drawing_destroyfontparser) | Destroys an **OH_Drawing_FontParser** object and reclaims the memory occupied by the object. |
-| [char\*\* OH_Drawing_FontParserGetSystemFontList(OH_Drawing_FontParser\* fontParser, size_t\* num)](#oh_drawing_fontparsergetsystemfontlist) | Obtains the list of system font names. When the list is no longer needed, use [OH_Drawing_DestroySystemFontList](capi-drawing-text-typography-h.md#oh_drawing_destroysystemfontlist) to release the memory. This API is supported only on phones and PC/2-in-1 devices. |
+| [char\*\* OH_Drawing_FontParserGetSystemFontList(OH_Drawing_FontParser\* fontParser, size_t\* num)](#oh_drawing_fontparsergetsystemfontlist) | Obtains the list of system font names. When the list is no longer needed, use [OH_Drawing_DestroySystemFontList()](capi-drawing-text-typography-h.md#oh_drawing_destroysystemfontlist) to release the memory. This API is supported only on phones and PC/2-in-1 devices. |
 | [void OH_Drawing_DestroySystemFontList(char\*\* fontList, size_t num)](#oh_drawing_destroysystemfontlist) | Reclaims the memory occupied by the system font list. |
 | [OH_Drawing_FontDescriptor\* OH_Drawing_FontParserGetFontByName(OH_Drawing_FontParser\* fontParser, const char\* name)](#oh_drawing_fontparsergetfontbyname) | Obtains the information about a system font based on the given system font name. This API is supported only on phones and PC/2-in-1 devices. |
-| [OH_Drawing_LineMetrics\* OH_Drawing_TypographyGetLineMetrics(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetlinemetrics) | Obtains the line metrics in a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. Release this pointer by calling [OH_Drawing_DestroyLineMetrics](capi-drawing-text-typography-h.md#oh_drawing_destroylinemetrics) when this object is no longer needed. |
+| [OH_Drawing_LineMetrics\* OH_Drawing_TypographyGetLineMetrics(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetlinemetrics) | Obtains the line metrics in a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. Release this pointer by calling [OH_Drawing_DestroyLineMetrics()](capi-drawing-text-typography-h.md#oh_drawing_destroylinemetrics) when this object is no longer needed. |
 | [size_t OH_Drawing_LineMetricsGetSize(OH_Drawing_LineMetrics\* lineMetrics)](#oh_drawing_linemetricsgetsize) | Obtains the number of lines. |
 | [void OH_Drawing_DestroyLineMetrics(OH_Drawing_LineMetrics\* lineMetrics)](#oh_drawing_destroylinemetrics) | Destroys an **OH_Drawing_LineMetrics** object and reclaims the memory occupied by the object. |
-| [bool OH_Drawing_TypographyGetLineMetricsAt(OH_Drawing_Typography\* typography, int lineNumber, OH_Drawing_LineMetrics\* lineMetric)](#oh_drawing_typographygetlinemetricsat) | Obtains the position information of a specified line in the typography object. For details, see the [OH_Drawing_LineMetrics](capi-drawing-oh-drawing-linemetrics.md) struct. This API must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. |
+| [bool OH_Drawing_TypographyGetLineMetricsAt(OH_Drawing_Typography\* typography, int lineNumber, OH_Drawing_LineMetrics\* lineMetric)](#oh_drawing_typographygetlinemetricsat) | Obtains the position information of a specified line in the typography object. For details, see the [OH_Drawing_LineMetrics](capi-drawing-oh-drawing-linemetrics.md) struct. This API must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. |
 | [void OH_Drawing_SetTypographyTextEllipsis(OH_Drawing_TypographyStyle\* style, const char\* ellipsis)](#oh_drawing_settypographytextellipsis) | Sets the ellipsis text for a typography style. |
 | [void OH_Drawing_SetTypographyTextLocale(OH_Drawing_TypographyStyle\* style, const char\* locale)](#oh_drawing_settypographytextlocale) | Sets the locale for a typography style. |
 | [void OH_Drawing_SetTypographyTextSplitRatio(OH_Drawing_TypographyStyle\* style, float textSplitRatio)](#oh_drawing_settypographytextsplitratio) | Sets the text division ratio, which is used to determine the cursor position within a glyph when tapping to locate a character. |
@@ -179,7 +179,7 @@ This file declares the functions related to typography in the drawing module.
 | [bool OH_Drawing_TypographyIsEllipsized(OH_Drawing_TypographyStyle\* style)](#oh_drawing_typographyisellipsized) | Checks whether an ellipsis is configured for a typography style. |
 | [void OH_Drawing_SetTypographyTextStyle(OH_Drawing_TypographyStyle\* handler, OH_Drawing_TextStyle\* style)](#oh_drawing_settypographytextstyle) | Sets a text style. |
 | [bool OH_Drawing_TextStyleGetFontMetrics(OH_Drawing_Typography\* typography, OH_Drawing_TextStyle\* style, OH_Drawing_Font_Metrics\* fontmetrics)](#oh_drawing_textstylegetfontmetrics) | Obtains the font metrics of a text style. |
-| [bool OH_Drawing_TypographyGetLineInfo(OH_Drawing_Typography\* typography, int lineNumber, bool oneLine, bool includeWhitespace, OH_Drawing_LineMetrics\* drawingLineMetrics)](#oh_drawing_typographygetlineinfo) | Obtains the metrics of a given line or the metrics of the first character in a given line in a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. |
+| [bool OH_Drawing_TypographyGetLineInfo(OH_Drawing_Typography\* typography, int lineNumber, bool oneLine, bool includeWhitespace, OH_Drawing_LineMetrics\* drawingLineMetrics)](#oh_drawing_typographygetlineinfo) | Obtains the metrics of a given line or the metrics of the first character in a given line in a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. |
 | [void OH_Drawing_SetTypographyTextFontWeight(OH_Drawing_TypographyStyle\* style, int weight)](#oh_drawing_settypographytextfontweight) | Sets the default font weight of the typography style. Before <!--RP1-->OpenHarmony 6.1<!--RP1End-->, only variable fonts in system fonts support font weight adjustment. Starting from <!--RP1-->OpenHarmony 6.1<!--RP1End-->, both system fonts and variable fonts in third-party registered fonts support font weight adjustment. For non- variable fonts, the font weight does not change when the weight value is set to less than semi-bold, and a pseudo- bold effect may be triggered when the weight value is set to semi-bold or greater. |
 | [void OH_Drawing_SetTypographyTextFontStyle(OH_Drawing_TypographyStyle\* style, int fontStyle)](#oh_drawing_settypographytextfontstyle) | Sets the default font style for a typography style. |
 | [void OH_Drawing_SetTypographyTextFontFamily(OH_Drawing_TypographyStyle\* style, const char\* fontFamily)](#oh_drawing_settypographytextfontfamily) | Sets the font family name for text. |
@@ -195,9 +195,9 @@ This file declares the functions related to typography in the drawing module.
 | [void OH_Drawing_SetTypographyTextLineStyleHalfLeading(OH_Drawing_TypographyStyle\* style, bool lineStyleHalfLeading)](#oh_drawing_settypographytextlinestylehalfleading) | Sets whether to enable half leading for a text line style. |
 | [void OH_Drawing_SetTypographyTextLineStyleSpacingScale(OH_Drawing_TypographyStyle\* style, double spacingScale)](#oh_drawing_settypographytextlinestylespacingscale) | Sets the spacing scale factor for a text line style. |
 | [void OH_Drawing_SetTypographyTextLineStyleOnly(OH_Drawing_TypographyStyle\* style, bool lineStyleOnly)](#oh_drawing_settypographytextlinestyleonly) | Sets whether to enable the text line style only. |
-| [OH_Drawing_TextShadow\* OH_Drawing_CreateTextShadow(void)](#oh_drawing_createtextshadow) | Creates a pointer to a text shadow object. When the [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md) is no longer needed, use [OH_Drawing_DestroyTextShadow](capi-drawing-text-typography-h.md#oh_drawing_destroytextshadow) to release the pointer to the object. |
+| [OH_Drawing_TextShadow\* OH_Drawing_CreateTextShadow(void)](#oh_drawing_createtextshadow) | Creates a pointer to a text shadow object. When the [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md) is no longer needed, use [OH_Drawing_DestroyTextShadow()](capi-drawing-text-typography-h.md#oh_drawing_destroytextshadow) to release the pointer to the object. |
 | [void OH_Drawing_DestroyTextShadow(OH_Drawing_TextShadow\* shadow)](#oh_drawing_destroytextshadow) | Releases the memory occupied by the text shadow object. |
-| [OH_Drawing_TextShadow\* OH_Drawing_TextStyleGetShadows(OH_Drawing_TextStyle\* style)](#oh_drawing_textstylegetshadows) | Obtains the text shadow container. When the [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md) is no longer needed, use [OH_Drawing_DestroyTextShadows](capi-drawing-text-typography-h.md#oh_drawing_destroytextshadows) to release the pointer to the object. |
+| [OH_Drawing_TextShadow\* OH_Drawing_TextStyleGetShadows(OH_Drawing_TextStyle\* style)](#oh_drawing_textstylegetshadows) | Obtains the text shadow container. When the [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md) is no longer needed, use [OH_Drawing_DestroyTextShadows()](capi-drawing-text-typography-h.md#oh_drawing_destroytextshadows) to release the pointer to the object. |
 | [int OH_Drawing_TextStyleGetShadowCount(OH_Drawing_TextStyle\* style)](#oh_drawing_textstylegetshadowcount) | Obtains the size of the text shadow container. |
 | [void OH_Drawing_TextStyleAddShadow(OH_Drawing_TextStyle\* style, const OH_Drawing_TextShadow\* shadow)](#oh_drawing_textstyleaddshadow) | Adds a text shadow element to the text shadow container. |
 | [void OH_Drawing_TextStyleClearShadows(OH_Drawing_TextStyle\* style)](#oh_drawing_textstyleclearshadows) | Clears all elements in the text shadow container. |
@@ -251,16 +251,16 @@ This file declares the functions related to typography in the drawing module.
 | [OH_Drawing_StrutStyle\* OH_Drawing_TypographyStyleGetStrutStyle(OH_Drawing_TypographyStyle\* style)](#oh_drawing_typographystylegetstrutstyle) | Obtains the strut style of a typography style. |
 | [bool OH_Drawing_TypographyStyleStrutStyleEquals(OH_Drawing_StrutStyle\* from, OH_Drawing_StrutStyle\* to)](#oh_drawing_typographystylestrutstyleequals) | Checks whether two strut styles are equal. |
 | [void OH_Drawing_TypographyStyleSetHintsEnabled(OH_Drawing_TypographyStyle\* style, bool hintsEnabled)](#oh_drawing_typographystylesethintsenabled) | Sets whether to enable font hinting for a typography style. Font hinting is used to improve the readability and appearance of small-sized text when rendering it. |
-| [OH_Drawing_Font_Metrics\* OH_Drawing_TypographyGetLineFontMetrics(OH_Drawing_Typography\* typography, size_t lineNumber, size_t\* fontMetricsSize)](#oh_drawing_typographygetlinefontmetrics) | Obtains all font metrics from a given line in a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. Otherwise, a null pointer is returned. Release this pointer by calling [OH_Drawing_TypographyDestroyLineFontMetrics](capi-drawing-text-typography-h.md#oh_drawing_typographydestroylinefontmetrics) when this object is no longer needed. |
+| [OH_Drawing_Font_Metrics\* OH_Drawing_TypographyGetLineFontMetrics(OH_Drawing_Typography\* typography, size_t lineNumber, size_t\* fontMetricsSize)](#oh_drawing_typographygetlinefontmetrics) | Obtains all font metrics from a given line in a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. Otherwise, a null pointer is returned. Release this pointer by calling [OH_Drawing_TypographyDestroyLineFontMetrics()](capi-drawing-text-typography-h.md#oh_drawing_typographydestroylinefontmetrics) when this object is no longer needed. |
 | [void OH_Drawing_TypographyDestroyLineFontMetrics(OH_Drawing_Font_Metrics\* lineFontMetric)](#oh_drawing_typographydestroylinefontmetrics) | Reclaims the memory occupied by the struct array that holds all the font metrics of a given line. |
 | [void OH_Drawing_TypographyMarkDirty(OH_Drawing_Typography\* typography)](#oh_drawing_typographymarkdirty) | Marks a typography object as dirty data. This function is used to initialize the typography state. |
-| [int32_t OH_Drawing_TypographyGetUnresolvedGlyphsCount(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetunresolvedglyphscount) | Obtains the number of unresolved glyphs in a typography object. This function can be called only after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called and applied. |
+| [int32_t OH_Drawing_TypographyGetUnresolvedGlyphsCount(OH_Drawing_Typography\* typography)](#oh_drawing_typographygetunresolvedglyphscount) | Obtains the number of unresolved glyphs in a typography object. This function can be called only after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called and applied. |
 | [void OH_Drawing_TypographyUpdateFontSize(OH_Drawing_Typography\* typography, size_t from, size_t to, float fontSize)](#oh_drawing_typographyupdatefontsize) | Updates the font size in a typography object. |
-| [void OH_Drawing_TypographyUpdateFontColor(OH_Drawing_Typography\* typography, uint32_t color)](#oh_drawing_typographyupdatefontcolor) | Updates the font color in a typography object. This API call also updates the decoration color if it hasn't been set yet. The updated font color takes effect after you call [OH_Drawing_TypographyPaint](capi-drawing-text-typography-h.md#oh_drawing_typographypaint) to draw the text. |
-| [void OH_Drawing_TypographyUpdateDecoration(OH_Drawing_Typography\* typography, OH_Drawing_TextDecoration decoration)](#oh_drawing_typographyupdatedecoration) | Updates the decoration type of a typography object. The updated decoration type takes effect after you call [OH_Drawing_TypographyPaint](capi-drawing-text-typography-h.md#oh_drawing_typographypaint) to draw the text. |
-| [void OH_Drawing_TypographyUpdateDecorationThicknessScale(OH_Drawing_Typography\* typography, double decorationThicknessScale)](#oh_drawing_typographyupdatedecorationthicknessscale) | Updates the decoration thickness scale of a typography object. The updated decoration thickness scale takes effect after you call [OH_Drawing_TypographyPaint](capi-drawing-text-typography-h.md#oh_drawing_typographypaint) to draw the text. |
-| [void OH_Drawing_TypographyUpdateDecorationStyle(OH_Drawing_Typography\* typography, OH_Drawing_TextDecorationStyle decorationStyle)](#oh_drawing_typographyupdatedecorationstyle) | Updates the decoration style of a typography object. The updated decoration style takes effect after you call [OH_Drawing_TypographyPaint](capi-drawing-text-typography-h.md#oh_drawing_typographypaint) to draw the text. |
-| [void OH_Drawing_TypographyUpdateDecorationColor(OH_Drawing_Typography\* typography, uint32_t color)](#oh_drawing_typographyupdatedecorationcolor) | Updates the decoration color of a typography object. <br> The updated decoration color takes effect after you call [OH_Drawing_TypographyPaint](capi-drawing-text-typography-h.md#oh_drawing_typographypaint) to draw the text. |
+| [void OH_Drawing_TypographyUpdateFontColor(OH_Drawing_Typography\* typography, uint32_t color)](#oh_drawing_typographyupdatefontcolor) | Updates the font color in a typography object. This API call also updates the decoration color if it hasn't been set yet. The updated font color takes effect after you call [OH_Drawing_TypographyPaint()](capi-drawing-text-typography-h.md#oh_drawing_typographypaint) to draw the text. |
+| [void OH_Drawing_TypographyUpdateDecoration(OH_Drawing_Typography\* typography, OH_Drawing_TextDecoration decoration)](#oh_drawing_typographyupdatedecoration) | Updates the decoration type of a typography object. The updated decoration type takes effect after you call [OH_Drawing_TypographyPaint()](capi-drawing-text-typography-h.md#oh_drawing_typographypaint) to draw the text. |
+| [void OH_Drawing_TypographyUpdateDecorationThicknessScale(OH_Drawing_Typography\* typography, double decorationThicknessScale)](#oh_drawing_typographyupdatedecorationthicknessscale) | Updates the decoration thickness scale of a typography object. The updated decoration thickness scale takes effect after you call [OH_Drawing_TypographyPaint()](capi-drawing-text-typography-h.md#oh_drawing_typographypaint) to draw the text. |
+| [void OH_Drawing_TypographyUpdateDecorationStyle(OH_Drawing_Typography\* typography, OH_Drawing_TextDecorationStyle decorationStyle)](#oh_drawing_typographyupdatedecorationstyle) | Updates the decoration style of a typography object. The updated decoration style takes effect after you call [OH_Drawing_TypographyPaint()](capi-drawing-text-typography-h.md#oh_drawing_typographypaint) to draw the text. |
+| [void OH_Drawing_TypographyUpdateDecorationColor(OH_Drawing_Typography\* typography, uint32_t color)](#oh_drawing_typographyupdatedecorationcolor) | Updates the decoration color of a typography object. <br> The updated decoration color takes effect after you call [OH_Drawing_TypographyPaint()](capi-drawing-text-typography-h.md#oh_drawing_typographypaint) to draw the text. |
 | [bool OH_Drawing_TypographyTextGetLineStyle(OH_Drawing_TypographyStyle\* style)](#oh_drawing_typographytextgetlinestyle) | Checks whether the text line style is enabled for a typography style. |
 | [OH_Drawing_FontWeight OH_Drawing_TypographyTextlineStyleGetFontWeight(OH_Drawing_TypographyStyle\* style)](#oh_drawing_typographytextlinestylegetfontweight) | Obtains the font weight of a text line style. |
 | [OH_Drawing_FontStyle OH_Drawing_TypographyTextlineStyleGetFontStyle(OH_Drawing_TypographyStyle\* style)](#oh_drawing_typographytextlinestylegetfontstyle) | Obtains the font style of the strut style in a typography style. |
@@ -508,11 +508,11 @@ Enumerates the ellipsis styles.
 
 | Enum item | Description |
 | -- | -- |
-| ELLIPSIS_MODAL_HEAD = 0 | Header ellipsis mode, that is, the ellipsis appears at the beginning of a line. This enumerated value is valid only when the maximum number of text lines is set to **1** by calling [OH_Drawing_SetTypographyTextMaxLines](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines).<br><!--Device-ELLIPSIS_MODAL_HEAD = 0--><!--Device-ELLIPSIS_MODAL_HEAD = 0-End--> |
-| ELLIPSIS_MODAL_MIDDLE = 1 | Middle ellipsis mode, that is, the ellipsis appears in the middle of a line. This enumerated value is valid only when the maximum number of text lines is set to **1** by calling [OH_Drawing_SetTypographyTextMaxLines](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines).<br><!--Device-ELLIPSIS_MODAL_MIDDLE = 1--><!--Device-ELLIPSIS_MODAL_MIDDLE = 1-End--> |
-| ELLIPSIS_MODAL_TAIL = 2 | End ellipsis mode, that is, the ellipsis appears at the end of a line. This enumerated value is valid when the maximum number of text lines is set to any value by calling [OH_Drawing_SetTypographyTextMaxLines](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines).<br><!--Device-ELLIPSIS_MODAL_TAIL = 2--><!--Device-ELLIPSIS_MODAL_TAIL = 2-End--> |
-| ELLIPSIS_MODAL_MULTILINE_HEAD = 3 | Header ellipsis mode, that is, the ellipsis appears at the beginning of a line. This enumerated value is valid when the maximum number of text lines is set to any value by calling [OH_Drawing_SetTypographyTextMaxLines](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines).<br>**Since**: 24<br><!--Device-ELLIPSIS_MODAL_MULTILINE_HEAD = 3--><!--Device-ELLIPSIS_MODAL_MULTILINE_HEAD = 3-End--> |
-| ELLIPSIS_MODAL_MULTILINE_MIDDLE = 4 | Middle ellipsis mode, that is, the ellipsis appears in the middle of a line. This enumerated value is valid when the maximum number of text lines is set to any value by calling [OH_Drawing_SetTypographyTextMaxLines](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines).<br>**Since**: 24<br><!--Device-ELLIPSIS_MODAL_MULTILINE_MIDDLE = 4--><!--Device-ELLIPSIS_MODAL_MULTILINE_MIDDLE = 4-End--> |
+| ELLIPSIS_MODAL_HEAD = 0 | Header ellipsis mode, that is, the ellipsis appears at the beginning of a line. This enumerated value is valid only when the maximum number of text lines is set to **1** by calling [OH_Drawing_SetTypographyTextMaxLines()](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines).<br><!--Device-ELLIPSIS_MODAL_HEAD = 0--><!--Device-ELLIPSIS_MODAL_HEAD = 0-End--> |
+| ELLIPSIS_MODAL_MIDDLE = 1 | Middle ellipsis mode, that is, the ellipsis appears in the middle of a line. This enumerated value is valid only when the maximum number of text lines is set to **1** by calling [OH_Drawing_SetTypographyTextMaxLines()](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines).<br><!--Device-ELLIPSIS_MODAL_MIDDLE = 1--><!--Device-ELLIPSIS_MODAL_MIDDLE = 1-End--> |
+| ELLIPSIS_MODAL_TAIL = 2 | End ellipsis mode, that is, the ellipsis appears at the end of a line. This enumerated value is valid when the maximum number of text lines is set to any value by calling [OH_Drawing_SetTypographyTextMaxLines()](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines).<br><!--Device-ELLIPSIS_MODAL_TAIL = 2--><!--Device-ELLIPSIS_MODAL_TAIL = 2-End--> |
+| ELLIPSIS_MODAL_MULTILINE_HEAD = 3 | Header ellipsis mode, that is, the ellipsis appears at the beginning of a line. This enumerated value is valid when the maximum number of text lines is set to any value by calling [OH_Drawing_SetTypographyTextMaxLines()](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines).<br>**Since**: 24<br><!--Device-ELLIPSIS_MODAL_MULTILINE_HEAD = 3--><!--Device-ELLIPSIS_MODAL_MULTILINE_HEAD = 3-End--> |
+| ELLIPSIS_MODAL_MULTILINE_MIDDLE = 4 | Middle ellipsis mode, that is, the ellipsis appears in the middle of a line. This enumerated value is valid when the maximum number of text lines is set to any value by calling [OH_Drawing_SetTypographyTextMaxLines()](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines).<br>**Since**: 24<br><!--Device-ELLIPSIS_MODAL_MULTILINE_MIDDLE = 4--><!--Device-ELLIPSIS_MODAL_MULTILINE_MIDDLE = 4-End--> |
 
 ### OH_Drawing_BreakStrategy
 
@@ -647,10 +647,10 @@ Enumerates the text height modifier patterns.
 
 | Enum item | Description |
 | -- | -- |
-| TEXT_HEIGHT_ALL = 0x0 | Enables the height set by calling [OH_Drawing_SetTextStyleFontHeight](capi-drawing-text-typography-h.md#oh_drawing_settextstylefontheight) for the top of the first line and the bottom of the last line in a paragraph.<br><!--Device-TEXT_HEIGHT_ALL = 0x0--><!--Device-TEXT_HEIGHT_ALL = 0x0-End--> |
-| TEXT_HEIGHT_DISABLE_FIRST_ASCENT = 0x1 | Disables the height set by calling [OH_Drawing_SetTextStyleFontHeight](capi-drawing-text-typography-h.md#oh_drawing_settextstylefontheight) for the top of the first line in a paragraph.<br><!--Device-TEXT_HEIGHT_DISABLE_FIRST_ASCENT = 0x1--><!--Device-TEXT_HEIGHT_DISABLE_FIRST_ASCENT = 0x1-End--> |
-| TEXT_HEIGHT_DISABLE_LAST_ASCENT = 0x2 | Disables the height set by calling [OH_Drawing_SetTextStyleFontHeight](capi-drawing-text-typography-h.md#oh_drawing_settextstylefontheight) for the bottom of the last line in a paragraph.<br><!--Device-TEXT_HEIGHT_DISABLE_LAST_ASCENT = 0x2--><!--Device-TEXT_HEIGHT_DISABLE_LAST_ASCENT = 0x2-End--> |
-| TEXT_HEIGHT_DISABLE_ALL = 0x1 \| 0x2 | Disables the height set by calling [OH_Drawing_SetTextStyleFontHeight](capi-drawing-text-typography-h.md#oh_drawing_settextstylefontheight) for both the top of the first line and the bottom of the last line in a paragraph.<br><!--Device-TEXT_HEIGHT_DISABLE_ALL = 0x1 \| 0x2--><!--Device-TEXT_HEIGHT_DISABLE_ALL = 0x1 \| 0x2-End--> |
+| TEXT_HEIGHT_ALL = 0x0 | Enables the height set by calling [OH_Drawing_SetTextStyleFontHeight()](capi-drawing-text-typography-h.md#oh_drawing_settextstylefontheight) for the top of the first line and the bottom of the last line in a paragraph.<br><!--Device-TEXT_HEIGHT_ALL = 0x0--><!--Device-TEXT_HEIGHT_ALL = 0x0-End--> |
+| TEXT_HEIGHT_DISABLE_FIRST_ASCENT = 0x1 | Disables the height set by calling [OH_Drawing_SetTextStyleFontHeight()](capi-drawing-text-typography-h.md#oh_drawing_settextstylefontheight) for the top of the first line in a paragraph.<br><!--Device-TEXT_HEIGHT_DISABLE_FIRST_ASCENT = 0x1--><!--Device-TEXT_HEIGHT_DISABLE_FIRST_ASCENT = 0x1-End--> |
+| TEXT_HEIGHT_DISABLE_LAST_ASCENT = 0x2 | Disables the height set by calling [OH_Drawing_SetTextStyleFontHeight()](capi-drawing-text-typography-h.md#oh_drawing_settextstylefontheight) for the bottom of the last line in a paragraph.<br><!--Device-TEXT_HEIGHT_DISABLE_LAST_ASCENT = 0x2--><!--Device-TEXT_HEIGHT_DISABLE_LAST_ASCENT = 0x2-End--> |
+| TEXT_HEIGHT_DISABLE_ALL = 0x1 \| 0x2 | Disables the height set by calling [OH_Drawing_SetTextStyleFontHeight()](capi-drawing-text-typography-h.md#oh_drawing_settextstylefontheight) for both the top of the first line and the bottom of the last line in a paragraph.<br><!--Device-TEXT_HEIGHT_DISABLE_ALL = 0x1 \| 0x2--><!--Device-TEXT_HEIGHT_DISABLE_ALL = 0x1 \| 0x2-End--> |
 
 ### OH_Drawing_TextStyleType
 
@@ -726,8 +726,8 @@ Enumerates the text style attributes.
 
 | Enum item | Description |
 | -- | -- |
-| TEXT_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0 | Maximum line height.<br>If line height scaling is enabled, the maximum line height takes effect only when ** FontHeight** (which can be obtained from [OH_Drawing_TextStyleGetFontHeight](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight)) is greater than 0.<br>The value is the positive part of a single-precision floating point number.<br><!--Device-TEXT_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0--><!--Device-TEXT_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0-End--> |
-| TEXT_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1 | Minimum line height.<br>If line height scaling is enabled, the minimum line height takes effect only when ** FontHeight** (which can be obtained from [OH_Drawing_TextStyleGetFontHeight](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight)) is greater than 0.<br>The value is the non-negative part of a single-precision floating point number. The default value is **0**.<br><!--Device-TEXT_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1--><!--Device-TEXT_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1-End--> |
+| TEXT_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0 | Maximum line height.<br>If line height scaling is enabled, the maximum line height takes effect only when ** FontHeight** (which can be obtained from [OH_Drawing_TextStyleGetFontHeight()](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight)) is greater than 0.<br>The value is the positive part of a single-precision floating point number.<br><!--Device-TEXT_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0--><!--Device-TEXT_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0-End--> |
+| TEXT_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1 | Minimum line height.<br>If line height scaling is enabled, the minimum line height takes effect only when ** FontHeight** (which can be obtained from [OH_Drawing_TextStyleGetFontHeight()](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight)) is greater than 0.<br>The value is the non-negative part of a single-precision floating point number. The default value is **0**.<br><!--Device-TEXT_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1--><!--Device-TEXT_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1-End--> |
 | TEXT_STYLE_ATTR_I_LINE_HEIGHT_STYLE = 2 | Scaling base style of the line height. For details, see [OH_Drawing_LineHeightStyle](capi-drawing-text-typography-h.md#oh_drawing_lineheightstyle).<br><!--Device-TEXT_STYLE_ATTR_I_LINE_HEIGHT_STYLE = 2--><!--Device-TEXT_STYLE_ATTR_I_LINE_HEIGHT_STYLE = 2-End--> |
 | TEXT_STYLE_ATTR_I_FONT_WIDTH = 3 | Font width.<br><!--Device-TEXT_STYLE_ATTR_I_FONT_WIDTH = 3--><!--Device-TEXT_STYLE_ATTR_I_FONT_WIDTH = 3-End--> |
 | TEXT_STYLE_ATTR_I_FONT_EDGING = 4 | Font edge processing mode. Anti-aliasing is used by default. For details about how to process font edges, see [OH_Drawing_FontEdging](capi-drawing-font-h.md#oh_drawing_fontedging).<br>**Since**: 24<br><!--Device-TEXT_STYLE_ATTR_I_FONT_EDGING = 4--><!--Device-TEXT_STYLE_ATTR_I_FONT_EDGING = 4-End--> |
@@ -750,8 +750,8 @@ Enumerates the scaling base styles of the line height. The default style is **TE
 
 | Enum item | Description |
 | -- | -- |
-| TEXT_LINE_HEIGHT_BY_FONT_SIZE = 0 | Uses the font size as the scaling base.<br>Formula for calculating the line height: **FontSize** x **FontHeight** .<br>**FontSize** can be obtained from the [OH_Drawing_TextStyleGetFontSize](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontsize) API.<br>**FontHeight** can be obtained from the [OH_Drawing_TextStyleGetFontHeight](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight) API.<br><!--Device-TEXT_LINE_HEIGHT_BY_FONT_SIZE = 0--><!--Device-TEXT_LINE_HEIGHT_BY_FONT_SIZE = 0-End--> |
-| TEXT_LINE_HEIGHT_BY_FONT_HEIGHT = 1 | Uses the font height as the scaling base.<br>Formula for calculating the line height: font height x **FontHeight* *.<br>The font height is obtained after the text is shaped using the font file.<br>**FontHeight** can be obtained from the [OH_Drawing_TextStyleGetFontHeight](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight) API.<br><!--Device-TEXT_LINE_HEIGHT_BY_FONT_HEIGHT = 1--><!--Device-TEXT_LINE_HEIGHT_BY_FONT_HEIGHT = 1-End--> |
+| TEXT_LINE_HEIGHT_BY_FONT_SIZE = 0 | Uses the font size as the scaling base.<br>Formula for calculating the line height: **FontSize** x **FontHeight** .<br>**FontSize** can be obtained from the [OH_Drawing_TextStyleGetFontSize()](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontsize) API.<br>**FontHeight** can be obtained from the [OH_Drawing_TextStyleGetFontHeight()](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight) API.<br><!--Device-TEXT_LINE_HEIGHT_BY_FONT_SIZE = 0--><!--Device-TEXT_LINE_HEIGHT_BY_FONT_SIZE = 0-End--> |
+| TEXT_LINE_HEIGHT_BY_FONT_HEIGHT = 1 | Uses the font height as the scaling base.<br>Formula for calculating the line height: font height x **FontHeight* *.<br>The font height is obtained after the text is shaped using the font file.<br>**FontHeight** can be obtained from the [OH_Drawing_TextStyleGetFontHeight()](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight) API.<br><!--Device-TEXT_LINE_HEIGHT_BY_FONT_HEIGHT = 1--><!--Device-TEXT_LINE_HEIGHT_BY_FONT_HEIGHT = 1-End--> |
 
 ### OH_Drawing_TypographyStyleAttributeId
 
@@ -771,9 +771,9 @@ Enumerates the typography style attributes. <br>For the common attributes of the
 
 | Enum item | Description |
 | -- | -- |
-| TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0 | Maximum line height.<br>If line height scaling is enabled, the maximum line height takes effect only when ** FontHeight** (which can be obtained from [OH_Drawing_TextStyleGetFontHeight](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight)) is greater than 0.<br>The value is the positive part of a single-precision floating point number.<br><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0--><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0-End--> |
-| TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1 | Minimum line height.<br>If line height scaling is enabled, the minimum line height takes effect only when ** FontHeight** (which can be obtained from [OH_Drawing_TextStyleGetFontHeight](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight)) is greater than 0.<br>The value is the non-negative part of a single-precision floating point number. The default value is **0**.<br><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1--><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1-End--> |
-| TYPOGRAPHY_STYLE_ATTR_D_LINE_SPACING = 2 | Interline spacing.<br>**lineSpacing** is not restricted by the maximum and minimum line heights.<br>By default, line spacing is added to the last line.<br>You can set **textHeightBehavior** to **DISABLE_LAST_ASCENT** in [OH_Drawing_TypographyTextSetHeightBehavior](capi-drawing-text-typography-h.md#oh_drawing_typographytextsetheightbehavior) to disable the line spacing of the last line.<br>The default value is **0**.<br><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_SPACING = 2--><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_SPACING = 2-End--> |
+| TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0 | Maximum line height.<br>If line height scaling is enabled, the maximum line height takes effect only when ** FontHeight** (which can be obtained from [OH_Drawing_TextStyleGetFontHeight()](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight)) is greater than 0.<br>The value is the positive part of a single-precision floating point number.<br><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0--><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MAXIMUM = 0-End--> |
+| TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1 | Minimum line height.<br>If line height scaling is enabled, the minimum line height takes effect only when ** FontHeight** (which can be obtained from [OH_Drawing_TextStyleGetFontHeight()](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontheight)) is greater than 0.<br>The value is the non-negative part of a single-precision floating point number. The default value is **0**.<br><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1--><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_HEIGHT_MINIMUM = 1-End--> |
+| TYPOGRAPHY_STYLE_ATTR_D_LINE_SPACING = 2 | Interline spacing.<br>**lineSpacing** is not restricted by the maximum and minimum line heights.<br>By default, line spacing is added to the last line.<br>You can set **textHeightBehavior** to **DISABLE_LAST_ASCENT** in [OH_Drawing_TypographyTextSetHeightBehavior()](capi-drawing-text-typography-h.md#oh_drawing_typographytextsetheightbehavior) to disable the line spacing of the last line.<br>The default value is **0**.<br><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_SPACING = 2--><!--Device-TYPOGRAPHY_STYLE_ATTR_D_LINE_SPACING = 2-End--> |
 | TYPOGRAPHY_STYLE_ATTR_I_LINE_HEIGHT_STYLE = 3 | Scaling base style of the line height. For details, see [OH_Drawing_LineHeightStyle](capi-drawing-text-typography-h.md#oh_drawing_lineheightstyle).<br><!--Device-TYPOGRAPHY_STYLE_ATTR_I_LINE_HEIGHT_STYLE = 3--><!--Device-TYPOGRAPHY_STYLE_ATTR_I_LINE_HEIGHT_STYLE = 3-End--> |
 | TYPOGRAPHY_STYLE_ATTR_I_FONT_WIDTH = 4 | Font width.<br><!--Device-TYPOGRAPHY_STYLE_ATTR_I_FONT_WIDTH = 4--><!--Device-TYPOGRAPHY_STYLE_ATTR_I_FONT_WIDTH = 4-End--> |
 | TYPOGRAPHY_STYLE_ATTR_B_COMPRESS_HEAD_PUNCTUATION = 5 | Whether to enable line-start punctuation compression during text typography.<br>**NOTE**<br>1. The font file must support the "ss08" feature in [OH_Drawing_FontFeature](capi-drawing-oh-drawing-fontfeature.md); otherwise, compression cannot be applied.<br> 2. Only punctuation within the line-start punctuation compression range is affected by this feature.<br>**Since**: 23<br><!--Device-TYPOGRAPHY_STYLE_ATTR_B_COMPRESS_HEAD_PUNCTUATION = 5--><!--Device-TYPOGRAPHY_STYLE_ATTR_B_COMPRESS_HEAD_PUNCTUATION = 5-End--> |
@@ -872,7 +872,7 @@ Obtains a bool-type typography attribute.
 
 | Parameter | Description |
 | -- | -- |
-| [const OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the typography object [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md), which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [const OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the typography object [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md), which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 | [OH_Drawing_TypographyAttributeId](capi-drawing-text-typography-h.md#oh_drawing_typographyattributeid) id | Typography style attribute ID. |
 | bool\* value | Pointer to the bool-type attribute. Used as an output parameter. |
 
@@ -902,7 +902,7 @@ Sets a bool-type typography attribute.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the typography object [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md), which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the typography object [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md), which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 | [OH_Drawing_TypographyAttributeId](capi-drawing-text-typography-h.md#oh_drawing_typographyattributeid) id | Typography attribute ID, which specifies the bool-type attribute to set. |
 | bool value | Bool value to set. |
 
@@ -1282,7 +1282,7 @@ OH_Drawing_TypographyStyle* OH_Drawing_CreateTypographyStyle(void)
 
 **Description**
 
-Creates an **OH_Drawing_TypographyStyle** object. Release this pointer by calling [OH_Drawing_DestroyTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_destroytypographystyle) when this object is no longer needed.
+Creates an **OH_Drawing_TypographyStyle** object. Release this pointer by calling [OH_Drawing_DestroyTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_destroytypographystyle) when this object is no longer needed.
 
 <!--Device-OH_Drawing_TypographyStyle* OH_Drawing_CreateTypographyStyle(void)--><!--Device-OH_Drawing_TypographyStyle* OH_Drawing_CreateTypographyStyle(void)-End-->
 
@@ -1316,7 +1316,7 @@ Destroys an **OH_Drawing_TypographyStyle** object and reclaims the memory occupi
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 
 ### OH_Drawing_SetTypographyTextDirection()
 
@@ -1338,7 +1338,7 @@ Sets the text direction in a typography style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | int direction | Text direction. For details about the available options, see [OH_Drawing_TextDirection](capi-drawing-text-typography-h.md#oh_drawing_textdirection). |
 
 ### OH_Drawing_SetTypographyTextAlign()
@@ -1361,7 +1361,7 @@ Text alignment mode.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | int align | Text alignment mode. For details about the available options, see [OH_Drawing_TextAlign](capi-drawing-text-typography-h.md#oh_drawing_textalign). |
 
 ### OH_Drawing_SetTypographyTextMaxLines()
@@ -1384,7 +1384,7 @@ Sets the maximum number of lines in the text.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | int lineNumber | Max lines, which is an integer. If 0 or a negative number is passed, no text is displayed. |
 
 ### OH_Drawing_CreateTextStyle()
@@ -1395,7 +1395,7 @@ OH_Drawing_TextStyle* OH_Drawing_CreateTextStyle(void)
 
 **Description**
 
-Creates a pointer to an **OH_Drawing_TextStyle** object. When the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) is no longer needed, use [OH_Drawing_DestroyTextStyle](capi-drawing-text-typography-h.md#oh_drawing_destroytextstyle) to release the pointer to the object.
+Creates a pointer to an **OH_Drawing_TextStyle** object. When the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) is no longer needed, use [OH_Drawing_DestroyTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_destroytextstyle) to release the pointer to the object.
 
 <!--Device-OH_Drawing_TextStyle* OH_Drawing_CreateTextStyle(void)--><!--Device-OH_Drawing_TextStyle* OH_Drawing_CreateTextStyle(void)-End-->
 
@@ -1429,7 +1429,7 @@ Destroys an **OH_Drawing_TextStyle** object and reclaims the memory occupied by 
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 ### OH_Drawing_SetTextStyleColor()
 
@@ -1451,7 +1451,7 @@ Sets the color for a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | uint32_t color | Text color in ARGB format. For example, an input parameter of 0xFFFF0000 indicates opaque red. |
 
 ### OH_Drawing_SetTextStyleFontSize()
@@ -1474,7 +1474,7 @@ Sets the font size for a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | double fontSize | Font size, in physical pixels (px). |
 
 ### OH_Drawing_SetTextStyleFontWeight()
@@ -1497,7 +1497,7 @@ Sets the font weight. Before <!--RP1-->OpenHarmony 6.1<!--RP1End-->, only variab
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | int fontWeight | Font weight. <br>For details about the available options, see [OH_Drawing_FontWeight](capi-drawing-text-typography-h.md#oh_drawing_fontweight). |
 
 ### OH_Drawing_SetTextStyleBaseLine()
@@ -1520,7 +1520,7 @@ Sets the baseline for a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | int baseline | Text baseline. For details about the available options, see [OH_Drawing_TextBaseline](capi-drawing-text-typography-h.md#oh_drawing_textbaseline). |
 
 ### OH_Drawing_SetTextStyleDecoration()
@@ -1531,7 +1531,7 @@ void OH_Drawing_SetTextStyleDecoration(OH_Drawing_TextStyle* style, int decorati
 
 **Description**
 
-Sets the decoration for a text style. Only one decoration can be set. To add multiple decorations, use [OH_Drawing_AddTextStyleDecoration](capi-drawing-text-typography-h.md#oh_drawing_addtextstyledecoration).
+Sets the decoration for a text style. Only one decoration can be set. To add multiple decorations, use [OH_Drawing_AddTextStyleDecoration()](capi-drawing-text-typography-h.md#oh_drawing_addtextstyledecoration).
 
 <!--Device-void OH_Drawing_SetTextStyleDecoration(OH_Drawing_TextStyle* style, int decoration)--><!--Device-void OH_Drawing_SetTextStyleDecoration(OH_Drawing_TextStyle* style, int decoration)-End-->
 
@@ -1543,7 +1543,7 @@ Sets the decoration for a text style. Only one decoration can be set. To add mul
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | int decoration | Text decoration. For details about the available options, see [OH_Drawing_TextDecoration](capi-drawing-text-typography-h.md#oh_drawing_textdecoration). |
 
 ### OH_Drawing_AddTextStyleDecoration()
@@ -1566,7 +1566,7 @@ Adds the decoration for a text style. Multiple decoration lines can be displayed
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | int decoration | Decoration to add. The value **1** means to add an underline, **2** means to add an overline, and *<br>*4** means to add a strikethrough. You can add various decoration lines at a time via bitwise OR operations. <br>If a decoration style that is not in the [OH_Drawing_TextDecoration](capi-drawing-text-typography-h.md#oh_drawing_textdecoration) enumeration is set, the original decoration is retained. |
 
 ### OH_Drawing_RemoveTextStyleDecoration()
@@ -1589,7 +1589,7 @@ Removes the decoration for a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | int decoration | Decoration to remove. The value **1** means to remove an underline, **2** means to remove an overline, and **4** means to remove a strikethrough. You can remove various text decorations at a time via bitwise OR operations. <br>If a decoration style that is not in the [OH_Drawing_TextDecoration](capi-drawing-text-typography-h.md#oh_drawing_textdecoration) enumeration is set, the original decoration is retained. |
 
 ### OH_Drawing_SetTextStyleDecorationColor()
@@ -1612,7 +1612,7 @@ Sets the decoration color for a text style. If this API is not called or **color
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | uint32_t color | Color of the decoration line, in ARGB format. For example, 0xFFFF0000 indicates opaque red. If this API is not called or color is set to 0, the decoration line color follows the text color. |
 
 ### OH_Drawing_SetTextStyleFontHeight()
@@ -1635,7 +1635,7 @@ Sets the line height based on the multiple of the font size.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | double fontHeight | Multiple of the font size. |
 
 ### OH_Drawing_SetTextStyleFontFamilies()
@@ -1658,7 +1658,7 @@ Sets the font families for a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | int fontFamiliesNumber | Number of font families. A negative number is not allowed. |
 | const char\* fontFamilies[] | Pointer to the font families. |
 
@@ -1682,7 +1682,7 @@ Sets the font style for a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | int fontStyle | Font style. The value **1** indicates italic, **2** indicates oblique, and **0** or other values indicate non-italic. For details, see the [OH_Drawing_FontStyle](capi-drawing-text-typography-h.md#oh_drawing_fontstyle) enum. |
 
 ### OH_Drawing_SetTextStyleLocale()
@@ -1705,7 +1705,7 @@ Sets the locale for a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | const char\* locale | Language type. The data type is a pointer to char. The format follows the BCP 47 language tag standard. For example, 'en' represents English, 'zh-Hans' represents Simplified Chinese, and 'zh-Hant' represents Traditional Chinese. If not specified, the default locale is 'zh-Hans'. |
 
 ### OH_Drawing_SetTextStyleForegroundBrush()
@@ -1728,8 +1728,8 @@ Sets the foreground brush for a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
-| [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)\* foregroundBrush | Pointer to the [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md) object, which is obtained from [OH_Drawing_BrushCreate](capi-drawing-brush-h.md#oh_drawing_brushcreate). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)\* foregroundBrush | Pointer to the [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md) object, which is obtained from [OH_Drawing_BrushCreate()](capi-drawing-brush-h.md#oh_drawing_brushcreate). |
 
 ### OH_Drawing_TextStyleGetForegroundBrush()
 
@@ -1751,8 +1751,8 @@ Obtains the foreground brush of a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
-| [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)\* foregroundBrush | Pointer to the [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md) object, which is obtained from [OH_Drawing_BrushCreate](capi-drawing-brush-h.md#oh_drawing_brushcreate). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)\* foregroundBrush | Pointer to the [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md) object, which is obtained from [OH_Drawing_BrushCreate()](capi-drawing-brush-h.md#oh_drawing_brushcreate). |
 
 ### OH_Drawing_SetTextStyleForegroundPen()
 
@@ -1774,8 +1774,8 @@ Sets the foreground pen for a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
-| [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)\* foregroundPen | Pointer to the [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md) object, which is obtained from [OH_Drawing_PenCreate](capi-drawing-pen-h.md#oh_drawing_pencreate). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)\* foregroundPen | Pointer to the [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md) object, which is obtained from [OH_Drawing_PenCreate()](capi-drawing-pen-h.md#oh_drawing_pencreate). |
 
 ### OH_Drawing_TextStyleGetForegroundPen()
 
@@ -1797,8 +1797,8 @@ Obtains the foreground pen of a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
-| [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)\* foregroundPen | Pointer to the [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md) object, which is obtained from [OH_Drawing_PenCreate](capi-drawing-pen-h.md#oh_drawing_pencreate). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)\* foregroundPen | Pointer to the [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md) object, which is obtained from [OH_Drawing_PenCreate()](capi-drawing-pen-h.md#oh_drawing_pencreate). |
 
 ### OH_Drawing_SetTextStyleBackgroundBrush()
 
@@ -1820,8 +1820,8 @@ Sets the background brush for a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
-| [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)\* backgroundBrush | Pointer to the [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md) object, which is obtained from [OH_Drawing_BrushCreate](capi-drawing-brush-h.md#oh_drawing_brushcreate). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)\* backgroundBrush | Pointer to the [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md) object, which is obtained from [OH_Drawing_BrushCreate()](capi-drawing-brush-h.md#oh_drawing_brushcreate). |
 
 ### OH_Drawing_TextStyleGetBackgroundBrush()
 
@@ -1843,8 +1843,8 @@ Obtains the background brush of a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
-| [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)\* backgroundBrush | Pointer to the [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md) object, which is obtained from [OH_Drawing_BrushCreate](capi-drawing-brush-h.md#oh_drawing_brushcreate). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md)\* backgroundBrush | Pointer to the [OH_Drawing_Brush](capi-drawing-oh-drawing-brush.md) object, which is obtained from [OH_Drawing_BrushCreate()](capi-drawing-brush-h.md#oh_drawing_brushcreate). |
 
 ### OH_Drawing_SetTextStyleBackgroundPen()
 
@@ -1866,8 +1866,8 @@ Sets the background pen for a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
-| [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)\* backgroundPen | Pointer to the [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md) object, which is obtained from [OH_Drawing_PenCreate](capi-drawing-pen-h.md#oh_drawing_pencreate). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)\* backgroundPen | Pointer to the [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md) object, which is obtained from [OH_Drawing_PenCreate()](capi-drawing-pen-h.md#oh_drawing_pencreate). |
 
 ### OH_Drawing_TextStyleGetBackgroundPen()
 
@@ -1889,8 +1889,8 @@ Obtains the background pen of a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
-| [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)\* backgroundPen | Pointer to the [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md) object, which is obtained from [OH_Drawing_PenCreate](capi-drawing-pen-h.md#oh_drawing_pencreate). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md)\* backgroundPen | Pointer to the [OH_Drawing_Pen](capi-drawing-oh-drawing-pen.md) object, which is obtained from [OH_Drawing_PenCreate()](capi-drawing-pen-h.md#oh_drawing_pencreate). |
 
 ### OH_Drawing_CreateTypographyHandler()
 
@@ -1900,7 +1900,7 @@ OH_Drawing_TypographyCreate* OH_Drawing_CreateTypographyHandler(OH_Drawing_Typog
 
 **Description**
 
-Creates an **OH_Drawing_TypographyCreate** object. Release this pointer by calling [OH_Drawing_DestroyTypographyHandler](capi-drawing-text-typography-h.md#oh_drawing_destroytypographyhandler) when this object is no longer needed. You are advised to use the [OH_Drawing_CreateSharedFontCollection](capi-drawing-font-collection-h.md#oh_drawing_createsharedfontcollection) function to create an [OH_Drawing_FontCollection](capi-drawing-oh-drawing-fontcollection.md) object.
+Creates an **OH_Drawing_TypographyCreate** object. Release this pointer by calling [OH_Drawing_DestroyTypographyHandler()](capi-drawing-text-typography-h.md#oh_drawing_destroytypographyhandler) when this object is no longer needed. You are advised to use the [OH_Drawing_CreateSharedFontCollection()](capi-drawing-font-collection-h.md#oh_drawing_createsharedfontcollection) function to create an [OH_Drawing_FontCollection](capi-drawing-oh-drawing-fontcollection.md) object.
 
 <!--Device-OH_Drawing_TypographyCreate* OH_Drawing_CreateTypographyHandler(OH_Drawing_TypographyStyle* style, OH_Drawing_FontCollection* fontCollection)--><!--Device-OH_Drawing_TypographyCreate* OH_Drawing_CreateTypographyHandler(OH_Drawing_TypographyStyle* style, OH_Drawing_FontCollection* fontCollection)-End-->
 
@@ -1912,8 +1912,8 @@ Creates an **OH_Drawing_TypographyCreate** object. Release this pointer by calli
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
-| [OH_Drawing_FontCollection](capi-drawing-oh-drawing-fontcollection.md)\* fontCollection | Pointer to the [OH_Drawing_FontCollection](capi-drawing-oh-drawing-fontcollection.md) object, which is obtained from [OH_Drawing_CreateFontCollection](capi-drawing-font-collection-h.md#oh_drawing_createfontcollection). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_FontCollection](capi-drawing-oh-drawing-fontcollection.md)\* fontCollection | Pointer to the [OH_Drawing_FontCollection](capi-drawing-oh-drawing-fontcollection.md) object, which is obtained from [OH_Drawing_CreateFontCollection()](capi-drawing-font-collection-h.md#oh_drawing_createfontcollection). |
 
 **Returns**:
 
@@ -1941,7 +1941,7 @@ Destroys an **OH_Drawing_TypographyCreate** object and reclaims the memory occup
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | Pointer to the [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md) object, which is obtained from [OH_Drawing_CreateTypographyHandler](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler). |
+| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | Pointer to the [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md) object, which is obtained from [OH_Drawing_CreateTypographyHandler()](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler). |
 
 ### OH_Drawing_TypographyHandlerPushTextStyle()
 
@@ -1963,8 +1963,8 @@ Pushes a text style into the text style stack. Any text added afterward will use
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | Pointer to the [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md) object, which is obtained from [OH_Drawing_CreateTypographyHandler](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler). |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | Pointer to the [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md) object, which is obtained from [OH_Drawing_CreateTypographyHandler()](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 ### OH_Drawing_TypographyHandlerAddText()
 
@@ -1986,7 +1986,7 @@ Adds text.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | Pointer to the [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md) object, which is obtained from [OH_Drawing_CreateTypographyHandler](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler). |
+| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | Pointer to the [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md) object, which is obtained from [OH_Drawing_CreateTypographyHandler()](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler). |
 | const char\* text | Pointer to the text content. |
 
 ### OH_Drawing_TypographyHandlerPopTextStyle()
@@ -2009,7 +2009,7 @@ Pops the top text style out of the text style stack.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | Pointer to the [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md) object, which is obtained from [OH_Drawing_CreateTypographyHandler](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler). |
+| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | Pointer to the [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md) object, which is obtained from [OH_Drawing_CreateTypographyHandler()](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler). |
 
 ### OH_Drawing_CreateTypography()
 
@@ -2019,7 +2019,7 @@ OH_Drawing_Typography* OH_Drawing_CreateTypography(OH_Drawing_TypographyCreate* 
 
 **Description**
 
-Creates an **OH_Drawing_Typography** object. Release this pointer by calling [OH_Drawing_DestroyTypography](capi-drawing-text-typography-h.md#oh_drawing_destroytypography) when this object is no longer needed.
+Creates an **OH_Drawing_Typography** object. Release this pointer by calling [OH_Drawing_DestroyTypography()](capi-drawing-text-typography-h.md#oh_drawing_destroytypography) when this object is no longer needed.
 
 <!--Device-OH_Drawing_Typography* OH_Drawing_CreateTypography(OH_Drawing_TypographyCreate* handler)--><!--Device-OH_Drawing_Typography* OH_Drawing_CreateTypography(OH_Drawing_TypographyCreate* handler)-End-->
 
@@ -2031,7 +2031,7 @@ Creates an **OH_Drawing_Typography** object. Release this pointer by calling [OH
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | Pointer to the [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md) object, which is obtained from [OH_Drawing_CreateTypographyHandler](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler). |
+| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | Pointer to the [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md) object, which is obtained from [OH_Drawing_CreateTypographyHandler()](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler). |
 
 **Returns**:
 
@@ -2059,7 +2059,7 @@ Destroys an **OH_Drawing_Typography** object and reclaims the memory occupied by
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 
 ### OH_Drawing_TypographyLayout()
 
@@ -2081,7 +2081,7 @@ Performs layout calculation on the typography object and wraps text based on the
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 | double maxWidth | Maximum width of a single line in text typography, in physical pixels (px). The value must be greater than 0. |
 
 ### OH_Drawing_TypographyPaint()
@@ -2092,7 +2092,7 @@ void OH_Drawing_TypographyPaint(OH_Drawing_Typography* typography, OH_Drawing_Ca
 
 **Description**
 
-Draws text from the upper left corner at a specified position. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called and applied.
+Draws text from the upper left corner at a specified position. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called and applied.
 
 <!--Device-void OH_Drawing_TypographyPaint(OH_Drawing_Typography* typography, OH_Drawing_Canvas* canvas, double positionX, double positionY)--><!--Device-void OH_Drawing_TypographyPaint(OH_Drawing_Typography* typography, OH_Drawing_Canvas* canvas, double positionX, double positionY)-End-->
 
@@ -2104,8 +2104,8 @@ Draws text from the upper left corner at a specified position. This function mus
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
-| [OH_Drawing_Canvas](capi-drawing-oh-drawing-canvas.md)\* canvas | Pointer to the **OH_Drawing_Canvas** object, which is obtained from [OH_Drawing_CanvasCreate](capi-drawing-canvas-h.md#oh_drawing_canvascreate). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Canvas](capi-drawing-oh-drawing-canvas.md)\* canvas | Pointer to the **OH_Drawing_Canvas** object, which is obtained from [OH_Drawing_CanvasCreate()](capi-drawing-canvas-h.md#oh_drawing_canvascreate). |
 | double positionX | Horizontal coordinate of the starting position for text drawing (that is, the x-coordinate of the upper left corner of the text area), in physical pixels (px). The upper left corner of the canvas serves as the coordinate origin, with the positive direction to the right. |
 | double positionY | Vertical coordinate of the starting position for text drawing (that is, the y-coordinate of the upper left corner of the text area), in physical pixels (px). The upper left corner of the canvas serves as the coordinate origin, with the positive direction downward. |
 
@@ -2117,7 +2117,7 @@ void OH_Drawing_TypographyPaintOnPath(OH_Drawing_Typography* typography, OH_Draw
 
 **Description**
 
-Draws text along a specified path. This API must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called and takes effect. It is recommended to use [OH_Drawing_SetTypographyTextMaxLines](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines) to set the maximum number of lines to 1 to avoid overlapping issues caused by text width exceeding the typography width.
+Draws text along a specified path. This API must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called and takes effect. It is recommended to use [OH_Drawing_SetTypographyTextMaxLines()](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines) to set the maximum number of lines to 1 to avoid overlapping issues caused by text width exceeding the typography width.
 
 <!--Device-void OH_Drawing_TypographyPaintOnPath(OH_Drawing_Typography* typography, OH_Drawing_Canvas* canvas, OH_Drawing_Path* path, double hOffset, double vOffset)--><!--Device-void OH_Drawing_TypographyPaintOnPath(OH_Drawing_Typography* typography, OH_Drawing_Canvas* canvas, OH_Drawing_Path* path, double hOffset, double vOffset)-End-->
 
@@ -2129,9 +2129,9 @@ Draws text along a specified path. This API must be called after [OH_Drawing_Typ
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
-| [OH_Drawing_Canvas](capi-drawing-oh-drawing-canvas.md)\* canvas | Pointer to the **OH_Drawing_Canvas** object, which is obtained from [OH_Drawing_CanvasCreate](capi-drawing-canvas-h.md#oh_drawing_canvascreate). |
-| [OH_Drawing_Path](capi-drawing-oh-drawing-path.md)\* path | Pointer to the **OH_Drawing_Path** object, which is obtained from [OH_Drawing_PathCreate](capi-drawing-path-h.md#oh_drawing_pathcreate). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Canvas](capi-drawing-oh-drawing-canvas.md)\* canvas | Pointer to the **OH_Drawing_Canvas** object, which is obtained from [OH_Drawing_CanvasCreate()](capi-drawing-canvas-h.md#oh_drawing_canvascreate). |
+| [OH_Drawing_Path](capi-drawing-oh-drawing-path.md)\* path | Pointer to the **OH_Drawing_Path** object, which is obtained from [OH_Drawing_PathCreate()](capi-drawing-path-h.md#oh_drawing_pathcreate). |
 | double hOffset | Horizontal offset, in physical pixels (px). The horizontal offset of the text along the path (X-axis), positive to the right and negative to the left. |
 | double vOffset | Vertical offset, in physical pixels (px). The vertical offset of the text along the path (Y-axis), positive downward and negative upward. |
 
@@ -2155,9 +2155,9 @@ Arranges the text in the constraint rectangle.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 | [OH_Drawing_RectSize](capi-drawing-oh-drawing-rectsize.md) constraintsRect | Height and width of the constrained layout. |
-| [OH_Drawing_Array](capi-drawing-oh-drawing-array.md)\*\* fitStrRangeArr | As an output parameter, it contains the character range of the paragraph text that is actually contained. Pointer to array object [OH_Drawing_Array](capi-drawing-oh-drawing-array.md). <br>Releases the memory through [OH_Drawing_ReleaseArrayBuffer](capi-drawing-text-typography-h.md#oh_drawing_releasearraybuffer). |
+| [OH_Drawing_Array](capi-drawing-oh-drawing-array.md)\*\* fitStrRangeArr | As an output parameter, it contains the character range of the paragraph text that is actually contained. Pointer to array object [OH_Drawing_Array](capi-drawing-oh-drawing-array.md). <br>Releases the memory through [OH_Drawing_ReleaseArrayBuffer()](capi-drawing-text-typography-h.md#oh_drawing_releasearraybuffer). |
 | size_t\* fitStrRangeArrayLen | As an output parameter, it indicates the size of the contained string array. |
 
 **Returns**:
@@ -2215,7 +2215,7 @@ Releases the memory occupied by the [OH_Drawing_Array](capi-drawing-oh-drawing-a
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Array](capi-drawing-oh-drawing-array.md)\* array | Pointer to array object [OH_Drawing_Array](capi-drawing-oh-drawing-array.md). <br>Supported array types: <br>Array of full font names, which is obtained through [OH_Drawing_GetSystemFontFullNamesByType](capi-drawing-text-font-descriptor-h.md#oh_drawing_getsystemfontfullnamesbytype). <br>Array of text lines, which is obtained through [OH_Drawing_TypographyGetTextLines](capi-drawing-text-line-h.md#oh_drawing_typographygettextlines). <br>Array of string indexes, which is obtained through [OH_Drawing_GetRunStringIndices](capi-drawing-text-run-h.md#oh_drawing_getrunstringindices). <br>Array of rectangles, which is obtained through [OH_Drawing_RectCreateArray](capi-drawing-rect-h.md#oh_drawing_rectcreatearray). <br>Array of font descriptors, which is obtained through [OH_Drawing_GetFontFullDescriptorsFromStream](capi-drawing-text-font-descriptor-h.md#oh_drawing_getfontfulldescriptorsfromstream) or [OH_Drawing_GetFontFullDescriptorsFromPath](capi-drawing-text-font-descriptor-h.md#oh_drawing_getfontfulldescriptorsfrompath). <br>Array of text ranges, which is obtained through [OH_Drawing_TypographyLayoutWithConstraintsWithBuffer](capi-drawing-text-typography-h.md#oh_drawing_typographylayoutwithconstraintswithbuffer). |
+| [OH_Drawing_Array](capi-drawing-oh-drawing-array.md)\* array | Pointer to array object [OH_Drawing_Array](capi-drawing-oh-drawing-array.md). <br>Supported array types: <br>Array of full font names, which is obtained through [OH_Drawing_GetSystemFontFullNamesByType()](capi-drawing-text-font-descriptor-h.md#oh_drawing_getsystemfontfullnamesbytype). <br>Array of text lines, which is obtained through [OH_Drawing_TypographyGetTextLines()](capi-drawing-text-line-h.md#oh_drawing_typographygettextlines). <br>Array of string indexes, which is obtained through [OH_Drawing_GetRunStringIndices()](capi-drawing-text-run-h.md#oh_drawing_getrunstringindices). <br>Array of rectangles, which is obtained through [OH_Drawing_RectCreateArray()](capi-drawing-rect-h.md#oh_drawing_rectcreatearray). <br>Array of font descriptors, which is obtained through [OH_Drawing_GetFontFullDescriptorsFromStream()](capi-drawing-text-font-descriptor-h.md#oh_drawing_getfontfulldescriptorsfromstream) or [OH_Drawing_GetFontFullDescriptorsFromPath()](capi-drawing-text-font-descriptor-h.md#oh_drawing_getfontfulldescriptorsfrompath). <br>Array of text ranges, which is obtained through [OH_Drawing_TypographyLayoutWithConstraintsWithBuffer()](capi-drawing-text-typography-h.md#oh_drawing_typographylayoutwithconstraintswithbuffer). |
 
 **Returns**:
 
@@ -2231,7 +2231,7 @@ double OH_Drawing_TypographyGetMaxWidth(OH_Drawing_Typography* typography)
 
 **Description**
 
-Obtains the typography width set by the user. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called.
+Obtains the typography width set by the user. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called.
 
 <!--Device-double OH_Drawing_TypographyGetMaxWidth(OH_Drawing_Typography* typography)--><!--Device-double OH_Drawing_TypographyGetMaxWidth(OH_Drawing_Typography* typography)-End-->
 
@@ -2243,7 +2243,7 @@ Obtains the typography width set by the user. This function must be called after
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 
 **Returns**:
 
@@ -2259,7 +2259,7 @@ double OH_Drawing_TypographyGetHeight(OH_Drawing_Typography* typography)
 
 **Description**
 
-Obtains the overall height of a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called.
+Obtains the overall height of a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called.
 
 <!--Device-double OH_Drawing_TypographyGetHeight(OH_Drawing_Typography* typography)--><!--Device-double OH_Drawing_TypographyGetHeight(OH_Drawing_Typography* typography)-End-->
 
@@ -2271,7 +2271,7 @@ Obtains the overall height of a typography object. This function must be called 
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 
 **Returns**:
 
@@ -2287,7 +2287,7 @@ double OH_Drawing_TypographyGetLongestLine(OH_Drawing_Typography* typography)
 
 **Description**
 
-Obtains the width of the longest line in a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. You are advised to round up the return value. If the text content is empty, **0.0** is returned.
+Obtains the width of the longest line in a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. You are advised to round up the return value. If the text content is empty, **0.0** is returned.
 
 <!--Device-double OH_Drawing_TypographyGetLongestLine(OH_Drawing_Typography* typography)--><!--Device-double OH_Drawing_TypographyGetLongestLine(OH_Drawing_Typography* typography)-End-->
 
@@ -2299,7 +2299,7 @@ Obtains the width of the longest line in a typography object. This function must
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 
 **Returns**:
 
@@ -2315,7 +2315,7 @@ double OH_Drawing_TypographyGetLongestLineWithIndent(OH_Drawing_Typography* typo
 
 **Description**
 
-Obtains the width of the longest line of a typography object, including its indentation. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. You are advised to round up the return value. If the text content is empty, **0.0** is returned.
+Obtains the width of the longest line of a typography object, including its indentation. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. You are advised to round up the return value. If the text content is empty, **0.0** is returned.
 
 <!--Device-double OH_Drawing_TypographyGetLongestLineWithIndent(OH_Drawing_Typography* typography)--><!--Device-double OH_Drawing_TypographyGetLongestLineWithIndent(OH_Drawing_Typography* typography)-End-->
 
@@ -2327,7 +2327,7 @@ Obtains the width of the longest line of a typography object, including its inde
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 
 **Returns**:
 
@@ -2343,7 +2343,7 @@ double OH_Drawing_TypographyGetMinIntrinsicWidth(OH_Drawing_Typography* typograp
 
 **Description**
 
-Obtains the minimum intrinsic width in a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called.
+Obtains the minimum intrinsic width in a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called.
 
 <!--Device-double OH_Drawing_TypographyGetMinIntrinsicWidth(OH_Drawing_Typography* typography)--><!--Device-double OH_Drawing_TypographyGetMinIntrinsicWidth(OH_Drawing_Typography* typography)-End-->
 
@@ -2355,7 +2355,7 @@ Obtains the minimum intrinsic width in a typography object. This function must b
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 
 **Returns**:
 
@@ -2371,7 +2371,7 @@ double OH_Drawing_TypographyGetMaxIntrinsicWidth(OH_Drawing_Typography* typograp
 
 **Description**
 
-Obtains the maximum intrinsic width in a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called.
+Obtains the maximum intrinsic width in a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called.
 
 <!--Device-double OH_Drawing_TypographyGetMaxIntrinsicWidth(OH_Drawing_Typography* typography)--><!--Device-double OH_Drawing_TypographyGetMaxIntrinsicWidth(OH_Drawing_Typography* typography)-End-->
 
@@ -2383,7 +2383,7 @@ Obtains the maximum intrinsic width in a typography object. This function must b
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 
 **Returns**:
 
@@ -2399,7 +2399,7 @@ double OH_Drawing_TypographyGetAlphabeticBaseline(OH_Drawing_Typography* typogra
 
 **Description**
 
-Obtains the alphabetic baseline position of the typography object. This API must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called.
+Obtains the alphabetic baseline position of the typography object. This API must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called.
 
 <!--Device-double OH_Drawing_TypographyGetAlphabeticBaseline(OH_Drawing_Typography* typography)--><!--Device-double OH_Drawing_TypographyGetAlphabeticBaseline(OH_Drawing_Typography* typography)-End-->
 
@@ -2411,7 +2411,7 @@ Obtains the alphabetic baseline position of the typography object. This API must
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 
 **Returns**:
 
@@ -2427,7 +2427,7 @@ double OH_Drawing_TypographyGetIdeographicBaseline(OH_Drawing_Typography* typogr
 
 **Description**
 
-Obtains the ideographic baseline position of the typography object. This API must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called.
+Obtains the ideographic baseline position of the typography object. This API must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called.
 
 <!--Device-double OH_Drawing_TypographyGetIdeographicBaseline(OH_Drawing_Typography* typography)--><!--Device-double OH_Drawing_TypographyGetIdeographicBaseline(OH_Drawing_Typography* typography)-End-->
 
@@ -2439,7 +2439,7 @@ Obtains the ideographic baseline position of the typography object. This API mus
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 
 **Returns**:
 
@@ -2467,7 +2467,7 @@ Adds a placeholder.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | Pointer to the [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md) object, which is obtained from [OH_Drawing_CreateTypographyHandler](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler). |
+| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | Pointer to the [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md) object, which is obtained from [OH_Drawing_CreateTypographyHandler()](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler). |
 | [OH_Drawing_PlaceholderSpan](capi-drawing-oh-drawing-placeholderspan.md)\* span | Pointer to the [OH_Drawing_PlaceholderSpan](capi-drawing-oh-drawing-placeholderspan.md) object. |
 
 ### OH_Drawing_TypographyDidExceedMaxLines()
@@ -2478,7 +2478,7 @@ bool OH_Drawing_TypographyDidExceedMaxLines(OH_Drawing_Typography* typography)
 
 **Description**
 
-Checks whether the text in the typography object exceeds the line limit. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. It returns **false** if the line limit is not set using [OH_Drawing_SetTypographyTextMaxLines](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines).
+Checks whether the text in the typography object exceeds the line limit. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. It returns **false** if the line limit is not set using [OH_Drawing_SetTypographyTextMaxLines()](capi-drawing-text-typography-h.md#oh_drawing_settypographytextmaxlines).
 
 <!--Device-bool OH_Drawing_TypographyDidExceedMaxLines(OH_Drawing_Typography* typography)--><!--Device-bool OH_Drawing_TypographyDidExceedMaxLines(OH_Drawing_Typography* typography)-End-->
 
@@ -2490,7 +2490,7 @@ Checks whether the text in the typography object exceeds the line limit. This fu
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 
 **Returns**:
 
@@ -2506,7 +2506,7 @@ OH_Drawing_TextBox* OH_Drawing_TypographyGetRectsForRange(OH_Drawing_Typography*
 
 **Description**
 
-Obtains text boxes in a given range of a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. Release this pointer by calling [OH_Drawing_TypographyDestroyTextBox](capi-drawing-text-typography-h.md#oh_drawing_typographydestroytextbox) when this object is no longer needed.
+Obtains text boxes in a given range of a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. Release this pointer by calling [OH_Drawing_TypographyDestroyTextBox()](capi-drawing-text-typography-h.md#oh_drawing_typographydestroytextbox) when this object is no longer needed.
 
 <!--Device-OH_Drawing_TextBox* OH_Drawing_TypographyGetRectsForRange(OH_Drawing_Typography* typography, size_t start, size_t end, OH_Drawing_RectHeightStyle heightStyle, OH_Drawing_RectWidthStyle widthStyle)--><!--Device-OH_Drawing_TextBox* OH_Drawing_TypographyGetRectsForRange(OH_Drawing_Typography* typography, size_t start, size_t end, OH_Drawing_RectHeightStyle heightStyle, OH_Drawing_RectWidthStyle widthStyle)-End-->
 
@@ -2518,7 +2518,7 @@ Obtains text boxes in a given range of a typography object. This function must b
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 | size_t start | Start position. The value ranges from 0 to the text length, counted in UTF-16 code units. Must be less than end; otherwise, an empty result is returned. |
 | size_t end | End position. The value ranges from 0 to the text length, counted in UTF-16 code units. If the value exceeds the text length, the text length is used. If the value is 0, an empty result is returned. |
 | [OH_Drawing_RectHeightStyle](capi-drawing-text-typography-h.md#oh_drawing_rectheightstyle) heightStyle | Height style. For details about the available options, see [OH_Drawing_RectHeightStyle](capi-drawing-text-typography-h.md#oh_drawing_rectheightstyle). |
@@ -2538,7 +2538,7 @@ OH_Drawing_TextBox* OH_Drawing_TypographyGetRectsForPlaceholders(OH_Drawing_Typo
 
 **Description**
 
-Obtains text boxes for placeholders in a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. Release this pointer by calling [OH_Drawing_TypographyDestroyTextBox](capi-drawing-text-typography-h.md#oh_drawing_typographydestroytextbox) when this object is no longer needed.
+Obtains text boxes for placeholders in a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. Release this pointer by calling [OH_Drawing_TypographyDestroyTextBox()](capi-drawing-text-typography-h.md#oh_drawing_typographydestroytextbox) when this object is no longer needed.
 
 <!--Device-OH_Drawing_TextBox* OH_Drawing_TypographyGetRectsForPlaceholders(OH_Drawing_Typography* typography)--><!--Device-OH_Drawing_TextBox* OH_Drawing_TypographyGetRectsForPlaceholders(OH_Drawing_Typography* typography)-End-->
 
@@ -2550,7 +2550,7 @@ Obtains text boxes for placeholders in a typography object. This function must b
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 
 **Returns**:
 
@@ -2578,8 +2578,8 @@ Obtains the left position of a text box.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textbox | Pointer to the **OH_Drawing_TextBox** object, which is obtained from [OH_Drawing_TypographyGetRectsForRange](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange) or [OH_Drawing_TypographyGetRectsForPlaceholders](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders). |
-| int index | Index of the text box. The value ranges from 0 to the number of text boxes minus 1. The number of text boxes can be obtained through [OH_Drawing_GetSizeOfTextBox](capi-drawing-text-typography-h.md#oh_drawing_getsizeoftextbox). 0.0 is returned when the index is out of range. |
+| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textbox | Pointer to the **OH_Drawing_TextBox** object, which is obtained from [OH_Drawing_TypographyGetRectsForRange()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange) or [OH_Drawing_TypographyGetRectsForPlaceholders()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders). |
+| int index | Index of the text box. The value ranges from 0 to the number of text boxes minus 1. The number of text boxes can be obtained through [OH_Drawing_GetSizeOfTextBox()](capi-drawing-text-typography-h.md#oh_drawing_getsizeoftextbox). 0.0 is returned when the index is out of range. |
 
 **Returns**:
 
@@ -2607,8 +2607,8 @@ Obtains the right position of a text box.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textbox | Pointer to the **OH_Drawing_TextBox** object, which is obtained from [OH_Drawing_TypographyGetRectsForRange](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange) or [OH_Drawing_TypographyGetRectsForPlaceholders](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders). |
-| int index | Index of the text box. The value ranges from 0 to the number of text boxes minus 1. The number of text boxes can be obtained through [OH_Drawing_GetSizeOfTextBox](capi-drawing-text-typography-h.md#oh_drawing_getsizeoftextbox). 0.0 is returned when the value is out of range. |
+| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textbox | Pointer to the **OH_Drawing_TextBox** object, which is obtained from [OH_Drawing_TypographyGetRectsForRange()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange) or [OH_Drawing_TypographyGetRectsForPlaceholders()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders). |
+| int index | Index of the text box. The value ranges from 0 to the number of text boxes minus 1. The number of text boxes can be obtained through [OH_Drawing_GetSizeOfTextBox()](capi-drawing-text-typography-h.md#oh_drawing_getsizeoftextbox). 0.0 is returned when the value is out of range. |
 
 **Returns**:
 
@@ -2636,8 +2636,8 @@ Obtains the top position of a text box.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textbox | Pointer to the **OH_Drawing_TextBox** object, which is obtained from [OH_Drawing_TypographyGetRectsForRange](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange) or [OH_Drawing_TypographyGetRectsForPlaceholders](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders). |
-| int index | Index of the text box. The value ranges from 0 to the number of text boxes minus 1. The number of text boxes can be obtained through [OH_Drawing_GetSizeOfTextBox](capi-drawing-text-typography-h.md#oh_drawing_getsizeoftextbox). 0.0 is returned when the value is out of range. |
+| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textbox | Pointer to the **OH_Drawing_TextBox** object, which is obtained from [OH_Drawing_TypographyGetRectsForRange()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange) or [OH_Drawing_TypographyGetRectsForPlaceholders()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders). |
+| int index | Index of the text box. The value ranges from 0 to the number of text boxes minus 1. The number of text boxes can be obtained through [OH_Drawing_GetSizeOfTextBox()](capi-drawing-text-typography-h.md#oh_drawing_getsizeoftextbox). 0.0 is returned when the value is out of range. |
 
 **Returns**:
 
@@ -2665,8 +2665,8 @@ Obtains the bottom position of a text box.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textbox | Pointer to the **OH_Drawing_TextBox** object, which is obtained from [OH_Drawing_TypographyGetRectsForRange](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange) or [OH_Drawing_TypographyGetRectsForPlaceholders](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders). |
-| int index | Index of the text box. The value ranges from 0 to the number of text boxes minus 1. The number of text boxes can be obtained through [OH_Drawing_GetSizeOfTextBox](capi-drawing-text-typography-h.md#oh_drawing_getsizeoftextbox). 0.0 is returned when the value is out of range. |
+| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textbox | Pointer to the **OH_Drawing_TextBox** object, which is obtained from [OH_Drawing_TypographyGetRectsForRange()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange) or [OH_Drawing_TypographyGetRectsForPlaceholders()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders). |
+| int index | Index of the text box. The value ranges from 0 to the number of text boxes minus 1. The number of text boxes can be obtained through [OH_Drawing_GetSizeOfTextBox()](capi-drawing-text-typography-h.md#oh_drawing_getsizeoftextbox). 0.0 is returned when the value is out of range. |
 
 **Returns**:
 
@@ -2694,8 +2694,8 @@ Obtains the text direction of a text box.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textbox | Pointer to the [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md) object, which is obtained from [OH_Drawing_TypographyGetRectsForRange](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange) or [OH_Drawing_TypographyGetRectsForPlaceholders](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders). |
-| int index | Index of the text box. The value ranges from 0 to the number of text boxes minus 1. The number of text boxes can be obtained through [OH_Drawing_GetSizeOfTextBox](capi-drawing-text-typography-h.md#oh_drawing_getsizeoftextbox). If the index is out of range, 0 is returned. |
+| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textbox | Pointer to the [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md) object, which is obtained from [OH_Drawing_TypographyGetRectsForRange()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange) or [OH_Drawing_TypographyGetRectsForPlaceholders()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders). |
+| int index | Index of the text box. The value ranges from 0 to the number of text boxes minus 1. The number of text boxes can be obtained through [OH_Drawing_GetSizeOfTextBox()](capi-drawing-text-typography-h.md#oh_drawing_getsizeoftextbox). If the index is out of range, 0 is returned. |
 
 **Returns**:
 
@@ -2723,7 +2723,7 @@ Obtains the number of text boxes.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textBox | Pointer to the **OH_Drawing_TextBox** object, which is obtained from [OH_Drawing_TypographyGetRectsForRange](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange) or [OH_Drawing_TypographyGetRectsForPlaceholders](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders). |
+| [OH_Drawing_TextBox](capi-drawing-oh-drawing-textbox.md)\* textBox | Pointer to the **OH_Drawing_TextBox** object, which is obtained from [OH_Drawing_TypographyGetRectsForRange()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforrange) or [OH_Drawing_TypographyGetRectsForPlaceholders()](capi-drawing-text-typography-h.md#oh_drawing_typographygetrectsforplaceholders). |
 
 **Returns**:
 
@@ -2755,7 +2755,7 @@ Obtains the position and affinity of the glyph at the given coordinates.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 | double dx | X coordinate. |
 | double dy | Y coordinate. |
 
@@ -2773,7 +2773,7 @@ OH_Drawing_PositionAndAffinity* OH_Drawing_TypographyGetGlyphPositionAtCoordinat
 
 **Description**
 
-Obtains the index position and affinity of the character cluster to which the text at the coordinate belongs. A character cluster refers to a group of one or more characters. When the [OH_Drawing_PositionAndAffinity](capi-drawing-oh-drawing-positionandaffinity.md) is no longer needed, use [OH_Drawing_DestroyPositionAndAffinity](capi-drawing-text-typography-h.md#oh_drawing_destroypositionandaffinity) to release the pointer to the object.
+Obtains the index position and affinity of the character cluster to which the text at the coordinate belongs. A character cluster refers to a group of one or more characters. When the [OH_Drawing_PositionAndAffinity](capi-drawing-oh-drawing-positionandaffinity.md) is no longer needed, use [OH_Drawing_DestroyPositionAndAffinity()](capi-drawing-text-typography-h.md#oh_drawing_destroypositionandaffinity) to release the pointer to the object.
 
 <!--Device-OH_Drawing_PositionAndAffinity* OH_Drawing_TypographyGetGlyphPositionAtCoordinateWithCluster(OH_Drawing_Typography* typography, double dx, double dy)--><!--Device-OH_Drawing_PositionAndAffinity* OH_Drawing_TypographyGetGlyphPositionAtCoordinateWithCluster(OH_Drawing_Typography* typography, double dx, double dy)-End-->
 
@@ -2785,7 +2785,7 @@ Obtains the index position and affinity of the character cluster to which the te
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 | double dx | X coordinate of the cursor, in px. |
 | double dy | Y coordinate of the cursor, in px. |
 
@@ -2815,7 +2815,7 @@ Obtains the position attribute of an **OH_Drawing_PositionAndAffinity** object.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_PositionAndAffinity](capi-drawing-oh-drawing-positionandaffinity.md)\* positionAndAffinity | Pointer to the OH_Drawing_PositionAndAffinity object, obtained by [OH_Drawing_TypographyGetGlyphPositionAtCoordinateWithCluster](capi-drawing-text-typography-h.md#oh_drawing_typographygetglyphpositionatcoordinatewithcluster). |
+| [OH_Drawing_PositionAndAffinity](capi-drawing-oh-drawing-positionandaffinity.md)\* positionAndAffinity | Pointer to the OH_Drawing_PositionAndAffinity object, obtained by [OH_Drawing_TypographyGetGlyphPositionAtCoordinateWithCluster()](capi-drawing-text-typography-h.md#oh_drawing_typographygetglyphpositionatcoordinatewithcluster). |
 
 **Returns**:
 
@@ -2843,7 +2843,7 @@ Obtains the affinity attribute of an **OH_Drawing_PositionAndAffinity** object. 
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_PositionAndAffinity](capi-drawing-oh-drawing-positionandaffinity.md)\* positionAndAffinity | Pointer to the OH_Drawing_PositionAndAffinity object, obtained by [OH_Drawing_TypographyGetGlyphPositionAtCoordinateWithCluster](capi-drawing-text-typography-h.md#oh_drawing_typographygetglyphpositionatcoordinatewithcluster). |
+| [OH_Drawing_PositionAndAffinity](capi-drawing-oh-drawing-positionandaffinity.md)\* positionAndAffinity | Pointer to the OH_Drawing_PositionAndAffinity object, obtained by [OH_Drawing_TypographyGetGlyphPositionAtCoordinateWithCluster()](capi-drawing-text-typography-h.md#oh_drawing_typographygetglyphpositionatcoordinatewithcluster). |
 
 **Returns**:
 
@@ -2859,7 +2859,7 @@ OH_Drawing_Range* OH_Drawing_TypographyGetWordBoundary(OH_Drawing_Typography* ty
 
 **Description**
 
-Obtains the word boundary in the typography object. When the [OH_Drawing_Range](capi-drawing-oh-drawing-range.md) is no longer needed, use [OH_Drawing_ReleaseRangeBuffer](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer) to release the pointer to the object.
+Obtains the word boundary in the typography object. When the [OH_Drawing_Range](capi-drawing-oh-drawing-range.md) is no longer needed, use [OH_Drawing_ReleaseRangeBuffer()](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer) to release the pointer to the object.
 
 <!--Device-OH_Drawing_Range* OH_Drawing_TypographyGetWordBoundary(OH_Drawing_Typography* typography, size_t offset)--><!--Device-OH_Drawing_Range* OH_Drawing_TypographyGetWordBoundary(OH_Drawing_Typography* typography, size_t offset)-End-->
 
@@ -2871,7 +2871,7 @@ Obtains the word boundary in the typography object. When the [OH_Drawing_Range](
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 | size_t offset | Word index. The value ranges from 0 to n-1, where n is the text length. If the value is out of range, the default value is returned or an exception is thrown. |
 
 **Returns**:
@@ -2900,7 +2900,7 @@ Obtains the start position of an **OH_Drawing_Range** object.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Range](capi-drawing-oh-drawing-range.md)\* range | Pointer to the **OH_Drawing_Range** object, which is obtained from [OH_Drawing_TypographyGetWordBoundary](capi-drawing-text-typography-h.md#oh_drawing_typographygetwordboundary). |
+| [OH_Drawing_Range](capi-drawing-oh-drawing-range.md)\* range | Pointer to the **OH_Drawing_Range** object, which is obtained from [OH_Drawing_TypographyGetWordBoundary()](capi-drawing-text-typography-h.md#oh_drawing_typographygetwordboundary). |
 
 **Returns**:
 
@@ -2928,7 +2928,7 @@ Obtains the end position of an **OH_Drawing_Range** object.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Range](capi-drawing-oh-drawing-range.md)\* range | Pointer to the **OH_Drawing_Range** object, which is obtained from [OH_Drawing_TypographyGetWordBoundary](capi-drawing-text-typography-h.md#oh_drawing_typographygetwordboundary). |
+| [OH_Drawing_Range](capi-drawing-oh-drawing-range.md)\* range | Pointer to the **OH_Drawing_Range** object, which is obtained from [OH_Drawing_TypographyGetWordBoundary()](capi-drawing-text-typography-h.md#oh_drawing_typographygetwordboundary). |
 
 **Returns**:
 
@@ -2944,7 +2944,7 @@ size_t OH_Drawing_TypographyGetLineCount(OH_Drawing_Typography* typography)
 
 **Description**
 
-Obtains the number of lines in a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called.
+Obtains the number of lines in a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called.
 
 <!--Device-size_t OH_Drawing_TypographyGetLineCount(OH_Drawing_Typography* typography)--><!--Device-size_t OH_Drawing_TypographyGetLineCount(OH_Drawing_Typography* typography)-End-->
 
@@ -2956,7 +2956,7 @@ Obtains the number of lines in a typography object. This function must be called
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 
 **Returns**:
 
@@ -2984,7 +2984,7 @@ Sets the decoration style for a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | int decorationStyle | Text decoration style. For details about the available options, see [OH_Drawing_TextDecorationStyle](capi-drawing-text-typography-h.md#oh_drawing_textdecorationstyle). |
 
 ### OH_Drawing_SetTextStyleDecorationThicknessScale()
@@ -3007,7 +3007,7 @@ Sets the thickness scale factor for the decoration style of a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | double decorationThicknessScale | Thickness scaling ratio. The default value is **1**. If the value is less than or equal to 0, no decoration line is drawn. |
 
 ### OH_Drawing_SetTextStyleLetterSpacing()
@@ -3030,7 +3030,7 @@ Sets the letter spacing for a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | double letterSpacing | Letter spacing value. A positive value increases the spacing, a negative value decreases it. The default value is **0**, in px. |
 
 ### OH_Drawing_SetTextStyleWordSpacing()
@@ -3053,7 +3053,7 @@ Sets the word spacing for a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | double wordSpacing | Spacing size. A positive value increases the spacing, and a negative value decreases the spacing. The default value is **0**, in px. |
 
 ### OH_Drawing_SetTextStyleHalfLeading()
@@ -3076,7 +3076,7 @@ Sets whether to enable half leading for a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | bool halfLeading | Whether the half leading takes effect. **true** means yes; **false** otherwise. |
 
 ### OH_Drawing_SetTextStyleEllipsis()
@@ -3103,7 +3103,7 @@ Sets the ellipsis content for a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | const char\* ellipsis | Pointer to the ellipsis content. The data type is a pointer pointing to char. |
 
 ### OH_Drawing_SetTextStyleEllipsisModal()
@@ -3130,7 +3130,7 @@ Sets the ellipsis style for a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | int ellipsisModal | Ellipsis style. For details about the available options, see [OH_Drawing_EllipsisModal](capi-drawing-text-typography-h.md#oh_drawing_ellipsismodal). |
 
 ### OH_Drawing_SetTypographyTextBreakStrategy()
@@ -3153,7 +3153,7 @@ Sets the text break strategy.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | int breakStrategy | Break strategy. For details about the available options, see [OH_Drawing_BreakStrategy](capi-drawing-text-typography-h.md#oh_drawing_breakstrategy). |
 
 ### OH_Drawing_SetTypographyTextWordBreakType()
@@ -3176,7 +3176,7 @@ Sets the word break type.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | int wordBreakType | Word break type. For details about the available options, see [OH_Drawing_WordBreakType](capi-drawing-text-typography-h.md#oh_drawing_wordbreaktype). |
 
 ### OH_Drawing_SetTypographyTextEllipsisModal()
@@ -3199,7 +3199,7 @@ Sets the ellipsis style for a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the **OH_Drawing_TypographyStyle** object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the **OH_Drawing_TypographyStyle** object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | int ellipsisModal | Ellipsis style. For details about the available options, see [OH_Drawing_EllipsisModal](capi-drawing-text-typography-h.md#oh_drawing_ellipsismodal). |
 
 ### OH_Drawing_TypographyGetLineHeight()
@@ -3210,7 +3210,7 @@ double OH_Drawing_TypographyGetLineHeight(OH_Drawing_Typography* typography, int
 
 **Description**
 
-Obtains the line height in a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called.
+Obtains the line height in a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called.
 
 <!--Device-double OH_Drawing_TypographyGetLineHeight(OH_Drawing_Typography* typography, int lineNumber)--><!--Device-double OH_Drawing_TypographyGetLineHeight(OH_Drawing_Typography* typography, int lineNumber)-End-->
 
@@ -3222,8 +3222,8 @@ Obtains the line height in a typography object. This function must be called aft
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
-| int lineNumber | Index of the line number to obtain, starting from 0, with a maximum value of [OH_Drawing_TypographyGetLineCount](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) - 1. 0.0 is returned when the index is out of range. |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| int lineNumber | Index of the line number to obtain, starting from 0, with a maximum value of [OH_Drawing_TypographyGetLineCount()](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) - 1. 0.0 is returned when the index is out of range. |
 
 **Returns**:
 
@@ -3239,7 +3239,7 @@ double OH_Drawing_TypographyGetLineWidth(OH_Drawing_Typography* typography, int 
 
 **Description**
 
-Obtains the line width of a specified line. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called.
+Obtains the line width of a specified line. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called.
 
 <!--Device-double OH_Drawing_TypographyGetLineWidth(OH_Drawing_Typography* typography, int lineNumber)--><!--Device-double OH_Drawing_TypographyGetLineWidth(OH_Drawing_Typography* typography, int lineNumber)-End-->
 
@@ -3251,8 +3251,8 @@ Obtains the line width of a specified line. This function must be called after [
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
-| int lineNumber | Index of the line to obtain, starting from 0. The maximum value is [OH_Drawing_TypographyGetLineCount](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) - 1. Returns 0.0 when the index is out of range. |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| int lineNumber | Index of the line to obtain, starting from 0. The maximum value is [OH_Drawing_TypographyGetLineCount()](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) - 1. Returns 0.0 when the index is out of range. |
 
 **Returns**:
 
@@ -3268,7 +3268,7 @@ OH_Drawing_Range* OH_Drawing_TypographyGetLineTextRange(OH_Drawing_Typography* t
 
 **Description**
 
-Obtains the line bounds in a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. This function can only be used to obtain the bounds of existing lines. That is, the line index must start from 0, and the maximum index is [OH_Drawing_TypographyGetLineCount](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) – 1.
+Obtains the line bounds in a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. This function can only be used to obtain the bounds of existing lines. That is, the line index must start from 0, and the maximum index is [OH_Drawing_TypographyGetLineCount()](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) – 1.
 
 <!--Device-OH_Drawing_Range* OH_Drawing_TypographyGetLineTextRange(OH_Drawing_Typography* typography, int lineNumber, bool includeSpaces)--><!--Device-OH_Drawing_Range* OH_Drawing_TypographyGetLineTextRange(OH_Drawing_Typography* typography, int lineNumber, bool includeSpaces)-End-->
 
@@ -3280,7 +3280,7 @@ Obtains the line bounds in a typography object. This function must be called aft
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 | int lineNumber | Row index. |
 | bool includeSpaces | Whether the returned bounds contain spaces. The value **true** means that the bounds contain spaces, and **false** means the opposite. |
 
@@ -3298,7 +3298,7 @@ OH_Drawing_FontDescriptor* OH_Drawing_CreateFontDescriptor(void)
 
 **Description**
 
-Constructs a font descriptor object for describing detailed information about a system font. When the [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md) is no longer needed, use [OH_Drawing_DestroyFontDescriptor](capi-drawing-text-typography-h.md#oh_drawing_destroyfontdescriptor) to release the pointer to the object.
+Constructs a font descriptor object for describing detailed information about a system font. When the [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md) is no longer needed, use [OH_Drawing_DestroyFontDescriptor()](capi-drawing-text-typography-h.md#oh_drawing_destroyfontdescriptor) to release the pointer to the object.
 
 <!--Device-OH_Drawing_FontDescriptor* OH_Drawing_CreateFontDescriptor(void)--><!--Device-OH_Drawing_FontDescriptor* OH_Drawing_CreateFontDescriptor(void)-End-->
 
@@ -3332,7 +3332,7 @@ Destroys an **OH_Drawing_FontDescriptor** object and reclaims the memory occupie
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md)\* descriptor | Pointer to the [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md) object, which is obtained from [OH_Drawing_CreateFontDescriptor](capi-drawing-text-typography-h.md#oh_drawing_createfontdescriptor). |
+| [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md)\* descriptor | Pointer to the [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md) object, which is obtained from [OH_Drawing_CreateFontDescriptor()](capi-drawing-text-typography-h.md#oh_drawing_createfontdescriptor). |
 
 ### OH_Drawing_CreateFontParser()
 
@@ -3342,7 +3342,7 @@ OH_Drawing_FontParser* OH_Drawing_CreateFontParser(void)
 
 **Description**
 
-Constructs a font parser object for parsing system fonts. When the [OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md) is no longer needed, use [OH_Drawing_DestroyFontParser](capi-drawing-text-typography-h.md#oh_drawing_destroyfontparser) to release the pointer to the object.
+Constructs a font parser object for parsing system fonts. When the [OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md) is no longer needed, use [OH_Drawing_DestroyFontParser()](capi-drawing-text-typography-h.md#oh_drawing_destroyfontparser) to release the pointer to the object.
 
 <!--Device-OH_Drawing_FontParser* OH_Drawing_CreateFontParser(void)--><!--Device-OH_Drawing_FontParser* OH_Drawing_CreateFontParser(void)-End-->
 
@@ -3376,7 +3376,7 @@ Destroys an **OH_Drawing_FontParser** object and reclaims the memory occupied by
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md)\* parser | Pointer to the [OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md) object, which is obtained from [OH_Drawing_CreateFontParser](capi-drawing-text-typography-h.md#oh_drawing_createfontparser). |
+| [OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md)\* parser | Pointer to the [OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md) object, which is obtained from [OH_Drawing_CreateFontParser()](capi-drawing-text-typography-h.md#oh_drawing_createfontparser). |
 
 ### OH_Drawing_FontParserGetSystemFontList()
 
@@ -3386,7 +3386,7 @@ char** OH_Drawing_FontParserGetSystemFontList(OH_Drawing_FontParser* fontParser,
 
 **Description**
 
-Obtains the list of system font names. When the list is no longer needed, use [OH_Drawing_DestroySystemFontList](capi-drawing-text-typography-h.md#oh_drawing_destroysystemfontlist) to release the memory. This API is supported only on phones and PC/2-in-1 devices.
+Obtains the list of system font names. When the list is no longer needed, use [OH_Drawing_DestroySystemFontList()](capi-drawing-text-typography-h.md#oh_drawing_destroysystemfontlist) to release the memory. This API is supported only on phones and PC/2-in-1 devices.
 
 <!--Device-char** OH_Drawing_FontParserGetSystemFontList(OH_Drawing_FontParser* fontParser, size_t* num)--><!--Device-char** OH_Drawing_FontParserGetSystemFontList(OH_Drawing_FontParser* fontParser, size_t* num)-End-->
 
@@ -3398,7 +3398,7 @@ Obtains the list of system font names. When the list is no longer needed, use [O
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md)\* fontParser | Pointer to the [OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md) object, which is obtained from [OH_Drawing_CreateFontParser](capi-drawing-text-typography-h.md#oh_drawing_createfontparser). |
+| [OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md)\* fontParser | Pointer to the [OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md) object, which is obtained from [OH_Drawing_CreateFontParser()](capi-drawing-text-typography-h.md#oh_drawing_createfontparser). |
 | size_t\* num | Pointer to the number of system font names. |
 
 **Returns**:
@@ -3450,14 +3450,14 @@ Obtains the information about a system font based on the given system font name.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md)\* fontParser | Pointer to the [OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md) object, which is obtained from [OH_Drawing_CreateFontParser](capi-drawing-text-typography-h.md#oh_drawing_createfontparser). |
-| const char\* name | Name of the system font. For details about valid system font names, see [OH_Drawing_FontParserGetSystemFontList](capi-drawing-text-typography-h.md#oh_drawing_fontparsergetsystemfontlist). |
+| [OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md)\* fontParser | Pointer to the [OH_Drawing_FontParser](capi-drawing-oh-drawing-fontparser.md) object, which is obtained from [OH_Drawing_CreateFontParser()](capi-drawing-text-typography-h.md#oh_drawing_createfontparser). |
+| const char\* name | Name of the system font. For details about valid system font names, see [OH_Drawing_FontParserGetSystemFontList()](capi-drawing-text-typography-h.md#oh_drawing_fontparsergetsystemfontlist). |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [OH_Drawing_FontDescriptor\*](capi-drawing-oh-drawing-fontdescriptor.md) | Pointer to the system font descriptor object. When no longer needed, use [OH_Drawing_DestroyFontDescriptor](capi-drawing-text-typography-h.md#oh_drawing_destroyfontdescriptor) to release the pointer. |
+| [OH_Drawing_FontDescriptor\*](capi-drawing-oh-drawing-fontdescriptor.md) | Pointer to the system font descriptor object. When no longer needed, use [OH_Drawing_DestroyFontDescriptor()](capi-drawing-text-typography-h.md#oh_drawing_destroyfontdescriptor) to release the pointer. |
 
 ### OH_Drawing_TypographyGetLineMetrics()
 
@@ -3467,7 +3467,7 @@ OH_Drawing_LineMetrics* OH_Drawing_TypographyGetLineMetrics(OH_Drawing_Typograph
 
 **Description**
 
-Obtains the line metrics in a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. Release this pointer by calling [OH_Drawing_DestroyLineMetrics](capi-drawing-text-typography-h.md#oh_drawing_destroylinemetrics) when this object is no longer needed.
+Obtains the line metrics in a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. Release this pointer by calling [OH_Drawing_DestroyLineMetrics()](capi-drawing-text-typography-h.md#oh_drawing_destroylinemetrics) when this object is no longer needed.
 
 <!--Device-OH_Drawing_LineMetrics* OH_Drawing_TypographyGetLineMetrics(OH_Drawing_Typography* typography)--><!--Device-OH_Drawing_LineMetrics* OH_Drawing_TypographyGetLineMetrics(OH_Drawing_Typography* typography)-End-->
 
@@ -3479,7 +3479,7 @@ Obtains the line metrics in a typography object. This function must be called af
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 
 **Returns**:
 
@@ -3545,7 +3545,7 @@ bool OH_Drawing_TypographyGetLineMetricsAt(OH_Drawing_Typography* typography, in
 
 **Description**
 
-Obtains the position information of a specified line in the typography object. For details, see the [OH_Drawing_LineMetrics](capi-drawing-oh-drawing-linemetrics.md) struct. This API must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called.
+Obtains the position information of a specified line in the typography object. For details, see the [OH_Drawing_LineMetrics](capi-drawing-oh-drawing-linemetrics.md) struct. This API must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called.
 
 <!--Device-bool OH_Drawing_TypographyGetLineMetricsAt(OH_Drawing_Typography* typography, int lineNumber, OH_Drawing_LineMetrics* lineMetric)--><!--Device-bool OH_Drawing_TypographyGetLineMetricsAt(OH_Drawing_Typography* typography, int lineNumber, OH_Drawing_LineMetrics* lineMetric)-End-->
 
@@ -3557,8 +3557,8 @@ Obtains the position information of a specified line in the typography object. F
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
-| int lineNumber | Index of the line to obtain, starting from 0 and up to [OH_Drawing_TypographyGetLineCount](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) - 1. Returns false when the index is out of range. |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| int lineNumber | Index of the line to obtain, starting from 0 and up to [OH_Drawing_TypographyGetLineCount()](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) - 1. Returns false when the index is out of range. |
 | [OH_Drawing_LineMetrics](capi-drawing-oh-drawing-linemetrics.md)\* lineMetric | Pointer to the line metrics object [OH_Drawing_LineMetrics](capi-drawing-oh-drawing-linemetrics.md), used as an output parameter. |
 
 **Returns**:
@@ -3587,7 +3587,7 @@ Sets the ellipsis text for a typography style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | const char\* ellipsis | Ellipsis text. |
 
 ### OH_Drawing_SetTypographyTextLocale()
@@ -3610,7 +3610,7 @@ Sets the locale for a typography style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | const char\* locale | Locale. The data type is a pointer to char. The format follows the BCP 47 language tag standard, for example, 'en' for English, 'zh-Hans' for Simplified Chinese, and 'zh-Hant' for Traditional Chinese. If not specified, the default locale is 'zh-Hans'. |
 
 ### OH_Drawing_SetTypographyTextSplitRatio()
@@ -3633,7 +3633,7 @@ Sets the text division ratio, which is used to determine the cursor position wit
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | float textSplitRatio | Text split ratio. The value range is [0, 1], and the default value is 0.5. When mapping click coordinates to character positions, this is the threshold within a glyph for determining whether the position belongs to the current character or the next character. A larger value favors the current character, and a smaller value favors the next character. |
 
 ### OH_Drawing_TypographyGetTextStyle()
@@ -3656,13 +3656,13 @@ Obtains the default text style of a typography style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle\*](capi-drawing-oh-drawing-textstyle.md) | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object. Release this pointer by calling [OH_Drawing_DestroyTextStyle](capi-drawing-text-typography-h.md#oh_drawing_destroytextstyle) when this object is no longer needed. |
+| [OH_Drawing_TextStyle\*](capi-drawing-oh-drawing-textstyle.md) | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object. Release this pointer by calling [OH_Drawing_DestroyTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_destroytextstyle) when this object is no longer needed. |
 
 ### OH_Drawing_TypographyGetEffectiveAlignment()
 
@@ -3688,7 +3688,7 @@ Obtains the text alignment mode.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 
 **Returns**:
 
@@ -3716,7 +3716,7 @@ Checks whether the maximum number of lines is limited for text.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 
 **Returns**:
 
@@ -3744,7 +3744,7 @@ Checks whether an ellipsis is configured for a typography style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 
 **Returns**:
 
@@ -3772,8 +3772,8 @@ Sets a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* handler | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* handler | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 ### OH_Drawing_TextStyleGetFontMetrics()
 
@@ -3795,8 +3795,8 @@ Obtains the font metrics of a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | [OH_Drawing_Font_Metrics](capi-drawing-oh-drawing-font-metrics.md)\* fontmetrics | Pointer to the [OH_Drawing_Font_Metrics](capi-drawing-oh-drawing-font-metrics.md) object, which is obtained from [OH_Drawing_Font_Metrics](capi-drawing-oh-drawing-font-metrics.md). |
 
 **Returns**:
@@ -3813,7 +3813,7 @@ bool OH_Drawing_TypographyGetLineInfo(OH_Drawing_Typography* typography, int lin
 
 **Description**
 
-Obtains the metrics of a given line or the metrics of the first character in a given line in a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called.
+Obtains the metrics of a given line or the metrics of the first character in a given line in a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called.
 
 <!--Device-bool OH_Drawing_TypographyGetLineInfo(OH_Drawing_Typography* typography, int lineNumber, bool oneLine, bool includeWhitespace, OH_Drawing_LineMetrics* drawingLineMetrics)--><!--Device-bool OH_Drawing_TypographyGetLineInfo(OH_Drawing_Typography* typography, int lineNumber, bool oneLine, bool includeWhitespace, OH_Drawing_LineMetrics* drawingLineMetrics)-End-->
 
@@ -3825,8 +3825,8 @@ Obtains the metrics of a given line or the metrics of the first character in a g
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
-| int lineNumber | Index of the line number to obtain, starting from 0 and up to [OH_Drawing_TypographyGetLineCount](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) - 1. Returns false when out of range. |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| int lineNumber | Index of the line number to obtain, starting from 0 and up to [OH_Drawing_TypographyGetLineCount()](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinecount) - 1. Returns false when out of range. |
 | bool oneLine | Whether to obtain the metrics of the entire line. The value **true** means to obtain the metrics of the entire line, and **false** means to obtain the metrics of the first character in the line. |
 | bool includeWhitespace | Whether the text width includes whitespace. The value true means whitespace is included, and false means whitespace is not included. |
 | [OH_Drawing_LineMetrics](capi-drawing-oh-drawing-linemetrics.md)\* drawingLineMetrics | Pointer to the [OH_Drawing_LineMetrics](capi-drawing-oh-drawing-linemetrics.md) object, which is obtained from [OH_Drawing_LineMetrics](capi-drawing-oh-drawing-linemetrics.md). |
@@ -3857,7 +3857,7 @@ Sets the default font weight of the typography style. Before <!--RP1-->OpenHarmo
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | int weight | Font weight. <br>For details about the available options, see [OH_Drawing_FontWeight](capi-drawing-text-typography-h.md#oh_drawing_fontweight). |
 
 ### OH_Drawing_SetTypographyTextFontStyle()
@@ -3880,7 +3880,7 @@ Sets the default font style for a typography style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | int fontStyle | Font style. The value **1** indicates italic, and **0** or other values indicate non-italic. For details about the available options, see [OH_Drawing_FontStyle](capi-drawing-text-typography-h.md#oh_drawing_fontstyle). |
 
 ### OH_Drawing_SetTypographyTextFontFamily()
@@ -3903,7 +3903,7 @@ Sets the font family name for text.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | const char\* fontFamily | Pointer to the name of the font family. |
 
 ### OH_Drawing_SetTypographyTextFontSize()
@@ -3926,7 +3926,7 @@ Sets the font size for text.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | double fontSize | Font size (greater than 0), in px. |
 
 ### OH_Drawing_SetTypographyTextFontHeight()
@@ -3949,7 +3949,7 @@ Sets the font height for text typography as a multiple of the current font size.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | double fontHeight | Font height, which is a multiple of the current font size. If the value is less than 0, it is treated as 0. |
 
 ### OH_Drawing_SetTypographyTextHalfLeading()
@@ -3972,7 +3972,7 @@ Sets whether to enable half leading for text.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | bool halfLeading | Whether to enable half leading. The value **true** means to enable half leading, and **false**<br>means the opposite. |
 
 ### OH_Drawing_SetTypographyTextUseLineStyle()
@@ -3995,7 +3995,7 @@ Sets whether to enable the text line style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | bool useLineStyle | Whether to enable the line style. The value **true** means to enable the line style, and **false*<br> means the opposite. |
 
 ### OH_Drawing_SetTypographyTextLineStyleFontWeight()
@@ -4018,7 +4018,7 @@ Sets the font weight of the text style in the strut style of the typography styl
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | int weight | Font weight. For details about the available options, see [OH_Drawing_FontWeight](capi-drawing-text-typography-h.md#oh_drawing_fontweight). |
 
 ### OH_Drawing_SetTypographyTextLineStyleFontStyle()
@@ -4041,7 +4041,7 @@ Sets the font style of the strut style in a typography style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | int fontStyle | Font style. For details about the available options, see [OH_Drawing_FontStyle](capi-drawing-text-typography-h.md#oh_drawing_fontstyle). |
 
 ### OH_Drawing_SetTypographyTextLineStyleFontFamilies()
@@ -4064,7 +4064,7 @@ Sets the font family of the line style for text typography.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to a typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to a typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | int fontFamiliesNumber | Number of font family names. Negative values are not allowed. |
 | const char\* fontFamilies[] | Pointer to an array of font family types. |
 
@@ -4088,7 +4088,7 @@ Sets the font size for a text line style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | double lineStyleFontSize | Font size (greater than 0), in physical pixels (px). |
 
 ### OH_Drawing_SetTypographyTextLineStyleFontHeight()
@@ -4111,7 +4111,7 @@ Sets the font height of the line style for text typography as a multiple of the 
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | double lineStyleFontHeight | Font height. The value must be greater than 0. |
 
 ### OH_Drawing_SetTypographyTextLineStyleHalfLeading()
@@ -4134,7 +4134,7 @@ Sets whether to enable half leading for a text line style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | bool lineStyleHalfLeading | Whether the half leading takes effect. **true** means yes; **false** otherwise. |
 
 ### OH_Drawing_SetTypographyTextLineStyleSpacingScale()
@@ -4157,7 +4157,7 @@ Sets the spacing scale factor for a text line style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | double spacingScale | Line style spacing scale for scaling line spacing. A value greater than 1.0 increases the line spacing, a value less than 1.0 decreases it, and 1.0 indicates the original spacing. |
 
 ### OH_Drawing_SetTypographyTextLineStyleOnly()
@@ -4180,7 +4180,7 @@ Sets whether to enable the text line style only.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | bool lineStyleOnly | Whether to enable the line style only. **true** means yes; **false** otherwise. |
 
 ### OH_Drawing_CreateTextShadow()
@@ -4191,7 +4191,7 @@ OH_Drawing_TextShadow* OH_Drawing_CreateTextShadow(void)
 
 **Description**
 
-Creates a pointer to a text shadow object. When the [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md) is no longer needed, use [OH_Drawing_DestroyTextShadow](capi-drawing-text-typography-h.md#oh_drawing_destroytextshadow) to release the pointer to the object.
+Creates a pointer to a text shadow object. When the [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md) is no longer needed, use [OH_Drawing_DestroyTextShadow()](capi-drawing-text-typography-h.md#oh_drawing_destroytextshadow) to release the pointer to the object.
 
 <!--Device-OH_Drawing_TextShadow* OH_Drawing_CreateTextShadow(void)--><!--Device-OH_Drawing_TextShadow* OH_Drawing_CreateTextShadow(void)-End-->
 
@@ -4225,7 +4225,7 @@ Releases the memory occupied by the text shadow object.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)\* shadow | Pointer to the text shadow object [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md), obtained by [OH_Drawing_CreateTextShadow](capi-drawing-text-typography-h.md#oh_drawing_createtextshadow). |
+| [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)\* shadow | Pointer to the text shadow object [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md), obtained by [OH_Drawing_CreateTextShadow()](capi-drawing-text-typography-h.md#oh_drawing_createtextshadow). |
 
 ### OH_Drawing_TextStyleGetShadows()
 
@@ -4235,7 +4235,7 @@ OH_Drawing_TextShadow* OH_Drawing_TextStyleGetShadows(OH_Drawing_TextStyle* styl
 
 **Description**
 
-Obtains the text shadow container. When the [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md) is no longer needed, use [OH_Drawing_DestroyTextShadows](capi-drawing-text-typography-h.md#oh_drawing_destroytextshadows) to release the pointer to the object.
+Obtains the text shadow container. When the [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md) is no longer needed, use [OH_Drawing_DestroyTextShadows()](capi-drawing-text-typography-h.md#oh_drawing_destroytextshadows) to release the pointer to the object.
 
 <!--Device-OH_Drawing_TextShadow* OH_Drawing_TextStyleGetShadows(OH_Drawing_TextStyle* style)--><!--Device-OH_Drawing_TextShadow* OH_Drawing_TextStyleGetShadows(OH_Drawing_TextStyle* style)-End-->
 
@@ -4247,7 +4247,7 @@ Obtains the text shadow container. When the [OH_Drawing_TextShadow](capi-drawing
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 **Returns**:
 
@@ -4275,7 +4275,7 @@ Obtains the size of the text shadow container.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 **Returns**:
 
@@ -4303,8 +4303,8 @@ Adds a text shadow element to the text shadow container.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
-| [const OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)\* shadow | Pointer to the text shadow object [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md), created by [OH_Drawing_CreateTextShadow](capi-drawing-text-typography-h.md#oh_drawing_createtextshadow). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [const OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)\* shadow | Pointer to the text shadow object [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md), created by [OH_Drawing_CreateTextShadow()](capi-drawing-text-typography-h.md#oh_drawing_createtextshadow). |
 
 ### OH_Drawing_TextStyleClearShadows()
 
@@ -4326,7 +4326,7 @@ Clears all elements in the text shadow container.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 ### OH_Drawing_TextStyleGetShadowWithIndex()
 
@@ -4348,8 +4348,8 @@ Obtains the element at the specified index in the text shadow container.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
-| int index | Subscript index, ranging from 0 to the number of shadows minus 1. The number of shadows can be obtained via [OH_Drawing_TextStyleGetShadowCount](capi-drawing-text-typography-h.md#oh_drawing_textstylegetshadowcount). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| int index | Subscript index, ranging from 0 to the number of shadows minus 1. The number of shadows can be obtained via [OH_Drawing_TextStyleGetShadowCount()](capi-drawing-text-typography-h.md#oh_drawing_textstylegetshadowcount). |
 
 **Returns**:
 
@@ -4377,7 +4377,7 @@ Sets indents for typography. If this function is not called, texts will have no 
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 | int indentsNumber | Number of indents. The value must be less than or equal to the length of the indents array to avoid display exceptions caused by access to the out-of-bounds array. |
 | const float indents[] | Pointer to a floating-point array, in which each element indicates an indentation width, in px. Before calling [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) API, you need to declare and initialize the floating-point array. |
 
@@ -4401,7 +4401,7 @@ Obtains indents with a given index in a typography object. The line index starts
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 | int index | Subscript index of the indentation value. Returns 0.0 if index is less than 0. Returns the last indentation value if index is greater than or equal to the number of indentation values. |
 
 **Returns**:
@@ -4430,7 +4430,7 @@ Releases the memory occupied by the vector composed of **OH_Drawing_TextShadow**
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)\* shadow | Pointer to the text shadow object [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md), obtained by [OH_Drawing_CreateTextShadow](capi-drawing-text-typography-h.md#oh_drawing_createtextshadow). |
+| [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)\* shadow | Pointer to the text shadow object [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md), obtained by [OH_Drawing_CreateTextShadow()](capi-drawing-text-typography-h.md#oh_drawing_createtextshadow). |
 
 ### OH_Drawing_TypographyTextSetHeightBehavior()
 
@@ -4452,7 +4452,7 @@ Sets a text height modifier pattern.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | [OH_Drawing_TextHeightBehavior](capi-drawing-text-typography-h.md#oh_drawing_textheightbehavior) heightMode | Text height modifier mode. The value is an enumerated value of the [OH_Drawing_TextHeightBehavior](capi-drawing-text-typography-h.md#oh_drawing_textheightbehavior) type. |
 
 ### OH_Drawing_TypographyTextGetHeightBehavior()
@@ -4475,7 +4475,7 @@ Obtains the text height modifier pattern.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 
 **Returns**:
 
@@ -4503,7 +4503,7 @@ Sets a background rectangle and style ID for a text style. The style ID is valid
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | [const OH_Drawing_RectStyle_Info](capi-drawing-oh-drawing-rectstyle-info.md)\* rectStyleInfo | Pointer to the [OH_Drawing_RectStyle_Info](capi-drawing-oh-drawing-rectstyle-info.md) object. |
 | int styleId | Style ID. The style ID is valid only when the background box is a rounded rectangle. Text processing is divided into multiple segments. Each segment has its own text style. **id** indicates the sequence number of the background box in which the segment is drawn. <br>If the ID of each segment in a row is **0**, all segments are drawn in the same background box. If a row contains segments with IDs **0** and **1**, the segment with ID **0** is drawn in a background box, and the segment with ID **1** is drawn in another background box. Other cases can be deduced in the same way. |
 
@@ -4527,7 +4527,7 @@ Adds the symbol to use in the typography creation process.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | Pointer to the [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md) object, which is obtained from [OH_Drawing_CreateTypographyHandler](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler). |
+| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | Pointer to the [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md) object, which is obtained from [OH_Drawing_CreateTypographyHandler()](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler). |
 | uint32_t symbol | Symbol value. For details, see the Unicode value in the HarmonyOS Symbol library. |
 
 ### OH_Drawing_TextStyleAddFontFeature()
@@ -4550,7 +4550,7 @@ Adds a font feature for a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | const char\* tag | Pointer to the string identified by the keyword in the font feature key-value pair. |
 | int value | Value of the font feature key-value pair. |
 
@@ -4574,7 +4574,7 @@ Adds a font variation. This function takes effect only when the corresponding fo
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | const char\* axis | Pointer to the key in the font variation key-value pair. Currently, only **'wght'** is supported, indicating the font weight. |
 | const float value | Value of the font variation key-value pair. Currently, the value range of **'wght'** for the default font is \[0,900\]. |
 
@@ -4598,7 +4598,7 @@ Adds the normalized variable font attributes. This function takes effect only wh
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | const char\* axis | Pointer to the key in the font variation key-value pair. |
 | const float normalizedValue | Value of the font variation key-value pair. The normalized value range is [-1,1], mapping the range from the minimum value to the maximum value configured in the font file. **0** indicates the default value configured in the font file. |
 
@@ -4622,7 +4622,7 @@ Obtains all the contents in a font feature map container of a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 **Returns**:
 
@@ -4650,7 +4650,7 @@ Reclaims the memory occupied by the struct array that holds all the font feature
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_FontFeature](capi-drawing-oh-drawing-fontfeature.md)\* fontFeature | Pointer to the struct array that holds all the font features, which is obtained from [OH_Drawing_TextStyleGetFontFeatures](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontfeatures). |
+| [OH_Drawing_FontFeature](capi-drawing-oh-drawing-fontfeature.md)\* fontFeature | Pointer to the struct array that holds all the font features, which is obtained from [OH_Drawing_TextStyleGetFontFeatures()](capi-drawing-text-typography-h.md#oh_drawing_textstylegetfontfeatures). |
 | size_t fontFeatureSize | Size of the struct array that holds all the font features. |
 
 ### OH_Drawing_TextStyleGetFontFeatureSize()
@@ -4673,7 +4673,7 @@ Obtains the size of a font feature map container in a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 **Returns**:
 
@@ -4701,7 +4701,7 @@ Clears all the contents in a font feature map container of a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 ### OH_Drawing_TextStyleSetBaselineShift()
 
@@ -4723,7 +4723,7 @@ Sets a baseline drift for a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | double lineShift | Baseline offset of the text. A positive value shifts upward, and a negative value shifts downward, in px. |
 
 ### OH_Drawing_TextStyleGetBaselineShift()
@@ -4746,7 +4746,7 @@ Obtains the baseline drift of a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the **OH_Drawing_TextStyle** object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 **Returns**:
 
@@ -4774,7 +4774,7 @@ Obtains the color of a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 **Returns**:
 
@@ -4802,7 +4802,7 @@ Obtains the decoration style of a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 **Returns**:
 
@@ -4830,7 +4830,7 @@ Obtains the font weight of a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 **Returns**:
 
@@ -4858,7 +4858,7 @@ Obtains the font style of a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 **Returns**:
 
@@ -4886,7 +4886,7 @@ Obtains the baseline of a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 **Returns**:
 
@@ -4914,7 +4914,7 @@ Obtains the font family name list.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | size_t\* num | Pointer to the number of font families. |
 
 **Returns**:
@@ -4966,7 +4966,7 @@ Obtains the font size of a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 **Returns**:
 
@@ -4994,7 +4994,7 @@ Obtains the letter spacing of a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 **Returns**:
 
@@ -5022,7 +5022,7 @@ Obtains the word spacing of a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 **Returns**:
 
@@ -5050,7 +5050,7 @@ Obtains the font height of a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 **Returns**:
 
@@ -5078,7 +5078,7 @@ Checks whether half leading is enabled for a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 **Returns**:
 
@@ -5106,7 +5106,7 @@ Vertical alignment mode of the text.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | [OH_Drawing_TextVerticalAlignment](capi-drawing-text-typography-h.md#oh_drawing_textverticalalignment) align | Vertical alignment mode of the text. The default mode is baseline alignment. For details about other options, see [OH_Drawing_TextVerticalAlignment](capi-drawing-text-typography-h.md#oh_drawing_textverticalalignment). |
 
 ### OH_Drawing_TextStyleGetLocale()
@@ -5129,7 +5129,7 @@ Obtains the locale of a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 **Returns**:
 
@@ -5157,7 +5157,7 @@ Sets whether to enable superscript or subscript for text typography. If this API
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | [OH_Drawing_TextBadgeType](capi-drawing-text-typography-h.md#oh_drawing_textbadgetype) textBadgeType | Whether to enable superscript or subscript in text typography. TEXT_SUPERSCRIPT enables superscript, TEXT_SUBSCRIPT enables subscript, and the default value TEXT_BADGE_NONE disables both. |
 
 ### OH_Drawing_SetTextStyleFontStyleStruct()
@@ -5180,7 +5180,7 @@ Sets the font style, including the font weight, width, and slant, for a text sty
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* drawingTextStyle | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* drawingTextStyle | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 | [OH_Drawing_FontStyleStruct](capi-drawing-oh-drawing-fontstylestruct.md) fontStyle | Font style, including the font weight, width, and slant. |
 
 ### OH_Drawing_TextStyleGetFontStyleStruct()
@@ -5203,7 +5203,7 @@ Obtains the font style, including the font weight, width, and slant, of a text s
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* drawingTextStyle | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* drawingTextStyle | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 **Returns**:
 
@@ -5231,7 +5231,7 @@ Sets the font style, including the font weight, width, and slant, for the defaul
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* drawingStyle | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* drawingStyle | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | [OH_Drawing_FontStyleStruct](capi-drawing-oh-drawing-fontstylestruct.md) fontStyle | Font style, including the font weight, width, and slant. |
 
 ### OH_Drawing_TypographyStyleGetFontStyleStruct()
@@ -5254,7 +5254,7 @@ Obtains the font style, including the font weight, width, and slant, of the defa
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* drawingStyle | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* drawingStyle | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 
 **Returns**:
 
@@ -5370,7 +5370,7 @@ Adds a placeholder.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 ### OH_Drawing_TextStyleIsPlaceholder()
 
@@ -5392,7 +5392,7 @@ Checks whether a placeholder is set for a text style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
+| [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md)\* style | Pointer to the [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object, which is obtained from [OH_Drawing_CreateTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtextstyle). |
 
 **Returns**:
 
@@ -5420,7 +5420,7 @@ Obtains the text alignment mode.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 
 **Returns**:
 
@@ -5448,7 +5448,7 @@ Checks whether font hinting is enabled for a typography style. Font hinting is u
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 
 **Returns**:
 
@@ -5482,7 +5482,7 @@ Obtains the system font configuration.
 
 | Type | Description |
 | -- | -- |
-| [OH_Drawing_FontConfigInfo\*](capi-drawing-oh-drawing-fontconfiginfo.md) | Pointer to the system font configuration. When it is no longer required, call [OH_Drawing_DestroySystemFontConfigInfo](capi-drawing-text-typography-h.md#oh_drawing_destroysystemfontconfiginfo) to release the pointer to the object. |
+| [OH_Drawing_FontConfigInfo\*](capi-drawing-oh-drawing-fontconfiginfo.md) | Pointer to the system font configuration. When it is no longer required, call [OH_Drawing_DestroySystemFontConfigInfo()](capi-drawing-text-typography-h.md#oh_drawing_destroysystemfontconfiginfo) to release the pointer to the object. |
 
 ### OH_Drawing_DestroySystemFontConfigInfo()
 
@@ -5504,7 +5504,7 @@ Reclaims the memory occupied by the system font configuration.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_FontConfigInfo](capi-drawing-oh-drawing-fontconfiginfo.md)\* drawFontCfgInfo | Pointer to the [OH_Drawing_FontConfigInfo](capi-drawing-oh-drawing-fontconfiginfo.md) object, which is obtained from [OH_Drawing_GetSystemFontConfigInfo](capi-drawing-text-typography-h.md#oh_drawing_getsystemfontconfiginfo). |
+| [OH_Drawing_FontConfigInfo](capi-drawing-oh-drawing-fontconfiginfo.md)\* drawFontCfgInfo | Pointer to the [OH_Drawing_FontConfigInfo](capi-drawing-oh-drawing-fontconfiginfo.md) object, which is obtained from [OH_Drawing_GetSystemFontConfigInfo()](capi-drawing-text-typography-h.md#oh_drawing_getsystemfontconfiginfo). |
 
 ### OH_Drawing_SetTypographyStyleTextStrutStyle()
 
@@ -5526,8 +5526,8 @@ Sets the strut style for a typography style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
-| [OH_Drawing_StrutStyle](capi-drawing-oh-drawing-strutstyle.md)\* strutstyle | Pointer to the [OH_Drawing_StrutStyle](capi-drawing-oh-drawing-strutstyle.md) object, which is obtained from [OH_Drawing_TypographyStyleGetStrutStyle](capi-drawing-text-typography-h.md#oh_drawing_typographystylegetstrutstyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_StrutStyle](capi-drawing-oh-drawing-strutstyle.md)\* strutstyle | Pointer to the [OH_Drawing_StrutStyle](capi-drawing-oh-drawing-strutstyle.md) object, which is obtained from [OH_Drawing_TypographyStyleGetStrutStyle()](capi-drawing-text-typography-h.md#oh_drawing_typographystylegetstrutstyle). |
 
 ### OH_Drawing_TypographyStyleDestroyStrutStyle()
 
@@ -5549,7 +5549,7 @@ Reclaims the memory occupied by a strut style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_StrutStyle](capi-drawing-oh-drawing-strutstyle.md)\* strutstyle | Pointer to the [OH_Drawing_StrutStyle](capi-drawing-oh-drawing-strutstyle.md) object, which is obtained from [OH_Drawing_TypographyStyleGetStrutStyle](capi-drawing-text-typography-h.md#oh_drawing_typographystylegetstrutstyle). |
+| [OH_Drawing_StrutStyle](capi-drawing-oh-drawing-strutstyle.md)\* strutstyle | Pointer to the [OH_Drawing_StrutStyle](capi-drawing-oh-drawing-strutstyle.md) object, which is obtained from [OH_Drawing_TypographyStyleGetStrutStyle()](capi-drawing-text-typography-h.md#oh_drawing_typographystylegetstrutstyle). |
 
 ### OH_Drawing_TypographyStyleGetStrutStyle()
 
@@ -5571,7 +5571,7 @@ Obtains the strut style of a typography style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 
 **Returns**:
 
@@ -5622,7 +5622,7 @@ Sets whether to enable font hinting for a typography style. Font hinting is used
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the typography style object [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md), obtained by [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | bool hintsEnabled | Whether to enable font hinting. **true**: enabled; **false**: disabled. |
 
 ### OH_Drawing_TypographyGetLineFontMetrics()
@@ -5633,7 +5633,7 @@ OH_Drawing_Font_Metrics* OH_Drawing_TypographyGetLineFontMetrics(OH_Drawing_Typo
 
 **Description**
 
-Obtains all font metrics from a given line in a typography object. This function must be called after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. Otherwise, a null pointer is returned. Release this pointer by calling [OH_Drawing_TypographyDestroyLineFontMetrics](capi-drawing-text-typography-h.md#oh_drawing_typographydestroylinefontmetrics) when this object is no longer needed.
+Obtains all font metrics from a given line in a typography object. This function must be called after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called. Otherwise, a null pointer is returned. Release this pointer by calling [OH_Drawing_TypographyDestroyLineFontMetrics()](capi-drawing-text-typography-h.md#oh_drawing_typographydestroylinefontmetrics) when this object is no longer needed.
 
 <!--Device-OH_Drawing_Font_Metrics* OH_Drawing_TypographyGetLineFontMetrics(OH_Drawing_Typography* typography, size_t lineNumber, size_t* fontMetricsSize)--><!--Device-OH_Drawing_Font_Metrics* OH_Drawing_TypographyGetLineFontMetrics(OH_Drawing_Typography* typography, size_t lineNumber, size_t* fontMetricsSize)-End-->
 
@@ -5645,7 +5645,7 @@ Obtains all font metrics from a given line in a typography object. This function
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 | size_t lineNumber | Line number, which is an integer. The minimum value is 1, and the maximum value depends on the number of lines parsed by the font engine after text input. If a value greater than the maximum number is passed in, an error value is returned and an error message is printed. |
 | size_t\* fontMetricsSize | Pointer to the size of the struct. |
 
@@ -5697,7 +5697,7 @@ Marks a typography object as dirty data. This function is used to initialize the
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 
 ### OH_Drawing_TypographyGetUnresolvedGlyphsCount()
 
@@ -5707,7 +5707,7 @@ int32_t OH_Drawing_TypographyGetUnresolvedGlyphsCount(OH_Drawing_Typography* typ
 
 **Description**
 
-Obtains the number of unresolved glyphs in a typography object. This function can be called only after [OH_Drawing_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called and applied.
+Obtains the number of unresolved glyphs in a typography object. This function can be called only after [OH_Drawing_TypographyLayout()](capi-drawing-text-typography-h.md#oh_drawing_typographylayout) is called and applied.
 
 <!--Device-int32_t OH_Drawing_TypographyGetUnresolvedGlyphsCount(OH_Drawing_Typography* typography)--><!--Device-int32_t OH_Drawing_TypographyGetUnresolvedGlyphsCount(OH_Drawing_Typography* typography)-End-->
 
@@ -5719,7 +5719,7 @@ Obtains the number of unresolved glyphs in a typography object. This function ca
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 
 **Returns**:
 
@@ -5747,7 +5747,7 @@ Updates the font size in a typography object.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 | size_t from | Reserved field, which is not used. |
 | size_t to | Reserved field, which is not used. |
 | float fontSize | Updated font size. The value must be greater than 0, in px. |
@@ -5760,7 +5760,7 @@ void OH_Drawing_TypographyUpdateFontColor(OH_Drawing_Typography* typography, uin
 
 **Description**
 
-Updates the font color in a typography object. This API call also updates the decoration color if it hasn't been set yet. The updated font color takes effect after you call [OH_Drawing_TypographyPaint](capi-drawing-text-typography-h.md#oh_drawing_typographypaint) to draw the text.
+Updates the font color in a typography object. This API call also updates the decoration color if it hasn't been set yet. The updated font color takes effect after you call [OH_Drawing_TypographyPaint()](capi-drawing-text-typography-h.md#oh_drawing_typographypaint) to draw the text.
 
 <!--Device-void OH_Drawing_TypographyUpdateFontColor(OH_Drawing_Typography* typography, uint32_t color)--><!--Device-void OH_Drawing_TypographyUpdateFontColor(OH_Drawing_Typography* typography, uint32_t color)-End-->
 
@@ -5772,7 +5772,7 @@ Updates the font color in a typography object. This API call also updates the de
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 | uint32_t color | New font color. |
 
 ### OH_Drawing_TypographyUpdateDecoration()
@@ -5783,7 +5783,7 @@ void OH_Drawing_TypographyUpdateDecoration(OH_Drawing_Typography* typography, OH
 
 **Description**
 
-Updates the decoration type of a typography object. The updated decoration type takes effect after you call [OH_Drawing_TypographyPaint](capi-drawing-text-typography-h.md#oh_drawing_typographypaint) to draw the text.
+Updates the decoration type of a typography object. The updated decoration type takes effect after you call [OH_Drawing_TypographyPaint()](capi-drawing-text-typography-h.md#oh_drawing_typographypaint) to draw the text.
 
 <!--Device-void OH_Drawing_TypographyUpdateDecoration(OH_Drawing_Typography* typography, OH_Drawing_TextDecoration decoration)--><!--Device-void OH_Drawing_TypographyUpdateDecoration(OH_Drawing_Typography* typography, OH_Drawing_TextDecoration decoration)-End-->
 
@@ -5795,7 +5795,7 @@ Updates the decoration type of a typography object. The updated decoration type 
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 | [OH_Drawing_TextDecoration](capi-drawing-text-typography-h.md#oh_drawing_textdecoration) decoration | Updated decoration type. For details, see [OH_Drawing_TextDecoration](capi-drawing-text-typography-h.md#oh_drawing_textdecoration). You can set multiple text decoration types at a time via bitwise OR operations. If a decoration type that is not in the [OH_Drawing_TextDecoration](capi-drawing-text-typography-h.md#oh_drawing_textdecoration) enumeration is set, the original decoration is retained. |
 
 ### OH_Drawing_TypographyUpdateDecorationThicknessScale()
@@ -5806,7 +5806,7 @@ void OH_Drawing_TypographyUpdateDecorationThicknessScale(OH_Drawing_Typography* 
 
 **Description**
 
-Updates the decoration thickness scale of a typography object. The updated decoration thickness scale takes effect after you call [OH_Drawing_TypographyPaint](capi-drawing-text-typography-h.md#oh_drawing_typographypaint) to draw the text.
+Updates the decoration thickness scale of a typography object. The updated decoration thickness scale takes effect after you call [OH_Drawing_TypographyPaint()](capi-drawing-text-typography-h.md#oh_drawing_typographypaint) to draw the text.
 
 <!--Device-void OH_Drawing_TypographyUpdateDecorationThicknessScale(OH_Drawing_Typography* typography, double decorationThicknessScale)--><!--Device-void OH_Drawing_TypographyUpdateDecorationThicknessScale(OH_Drawing_Typography* typography, double decorationThicknessScale)-End-->
 
@@ -5818,7 +5818,7 @@ Updates the decoration thickness scale of a typography object. The updated decor
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 | double decorationThicknessScale | Thickness scaling ratio of the updated text decoration line. The thickness of the decoration line increases as the ratio increases. If the value is less than or equal to 0, the decoration line will not be drawn. |
 
 ### OH_Drawing_TypographyUpdateDecorationStyle()
@@ -5829,7 +5829,7 @@ void OH_Drawing_TypographyUpdateDecorationStyle(OH_Drawing_Typography* typograph
 
 **Description**
 
-Updates the decoration style of a typography object. The updated decoration style takes effect after you call [OH_Drawing_TypographyPaint](capi-drawing-text-typography-h.md#oh_drawing_typographypaint) to draw the text.
+Updates the decoration style of a typography object. The updated decoration style takes effect after you call [OH_Drawing_TypographyPaint()](capi-drawing-text-typography-h.md#oh_drawing_typographypaint) to draw the text.
 
 <!--Device-void OH_Drawing_TypographyUpdateDecorationStyle(OH_Drawing_Typography* typography, OH_Drawing_TextDecorationStyle decorationStyle)--><!--Device-void OH_Drawing_TypographyUpdateDecorationStyle(OH_Drawing_Typography* typography, OH_Drawing_TextDecorationStyle decorationStyle)-End-->
 
@@ -5841,7 +5841,7 @@ Updates the decoration style of a typography object. The updated decoration styl
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 | [OH_Drawing_TextDecorationStyle](capi-drawing-text-typography-h.md#oh_drawing_textdecorationstyle) decorationStyle | Updated text decoration style. For details about the available options, see [OH_Drawing_TextDecorationStyle](capi-drawing-text-typography-h.md#oh_drawing_textdecorationstyle). |
 
 ### OH_Drawing_TypographyUpdateDecorationColor()
@@ -5852,7 +5852,7 @@ void OH_Drawing_TypographyUpdateDecorationColor(OH_Drawing_Typography* typograph
 
 **Description**
 
-Updates the decoration color of a typography object. <br> The updated decoration color takes effect after you call [OH_Drawing_TypographyPaint](capi-drawing-text-typography-h.md#oh_drawing_typographypaint) to draw the text.
+Updates the decoration color of a typography object. <br> The updated decoration color takes effect after you call [OH_Drawing_TypographyPaint()](capi-drawing-text-typography-h.md#oh_drawing_typographypaint) to draw the text.
 
 <!--Device-void OH_Drawing_TypographyUpdateDecorationColor(OH_Drawing_Typography* typography, uint32_t color)--><!--Device-void OH_Drawing_TypographyUpdateDecorationColor(OH_Drawing_Typography* typography, uint32_t color)-End-->
 
@@ -5864,7 +5864,7 @@ Updates the decoration color of a typography object. <br> The updated decoration
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md) object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 | uint32_t color | Updated text decoration color. |
 
 ### OH_Drawing_TypographyTextGetLineStyle()
@@ -5887,7 +5887,7 @@ Checks whether the text line style is enabled for a typography style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 
 **Returns**:
 
@@ -5915,7 +5915,7 @@ Obtains the font weight of a text line style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 
 **Returns**:
 
@@ -5943,7 +5943,7 @@ Obtains the font style of the strut style in a typography style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 
 **Returns**:
 
@@ -5971,7 +5971,7 @@ Obtains the font families of a text line style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | size_t\* num | Pointer to the number of font families. |
 
 **Returns**:
@@ -6023,7 +6023,7 @@ Obtains the font size of a text line style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 
 **Returns**:
 
@@ -6051,7 +6051,7 @@ Obtains the height scale factor of a text line style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 
 **Returns**:
 
@@ -6079,7 +6079,7 @@ Checks whether only the font height is used for a text line style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 
 **Returns**:
 
@@ -6107,7 +6107,7 @@ Checks whether half leading is enabled for a text line style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 
 **Returns**:
 
@@ -6135,7 +6135,7 @@ Obtains the spacing scale factor of a text line style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 
 **Returns**:
 
@@ -6163,7 +6163,7 @@ Checks whether only the text line style is enabled for a typography style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 
 **Returns**:
 
@@ -6191,7 +6191,7 @@ Obtains the text alignment mode.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 
 **Returns**:
 
@@ -6219,7 +6219,7 @@ Obtains the text direction of a typography style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 
 **Returns**:
 
@@ -6247,7 +6247,7 @@ Obtains the maximum number of lines.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 
 **Returns**:
 
@@ -6275,7 +6275,7 @@ Obtains the text ellipsis content of a typography style.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to the [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, which is obtained from [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 
 **Returns**:
 
@@ -6376,7 +6376,7 @@ Sets the parameters of the text shadow object.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)\* shadow | Pointer to the text shadow object [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md), obtained by [OH_Drawing_CreateTextShadow](capi-drawing-text-typography-h.md#oh_drawing_createtextshadow). |
+| [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md)\* shadow | Pointer to the text shadow object [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md), obtained by [OH_Drawing_CreateTextShadow()](capi-drawing-text-typography-h.md#oh_drawing_createtextshadow). |
 | uint32_t color | Color of the text shadow. For example, if the input parameter is 0xAABBCCDD, AA represents the alpha value, BB represents the red component, CC represents the green component, and DD represents the blue component. |
 | [OH_Drawing_Point](capi-drawing-oh-drawing-point.md)\* offset | Pointer to the coordinate point object [OH_Drawing_Point](capi-drawing-oh-drawing-point.md), which indicates the offset of the text shadow relative to the current text. |
 | double blurRadius | Blur radius. The value is a floating point number and has no unit. The value **0.0** means that there is no blur effect. |
@@ -6582,7 +6582,7 @@ Adds text encoded in a specified format.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | Pointer to the [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md) object, which is obtained from [OH_Drawing_CreateTypographyHandler](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler). |
+| [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md)\* handler | Pointer to the [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md) object, which is obtained from [OH_Drawing_CreateTypographyHandler()](capi-drawing-text-typography-h.md#oh_drawing_createtypographyhandler). |
 | const void\* text | Pointer to the text content. |
 | size_t byteLength | Length of the text, in bytes. |
 | [OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding) textEncodingType | Text encoding type, which is an enumerated value of [OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding). Only **<br>TEXT_ENCODING_UTF8**, **TEXT_ENCODING_UTF16**, and **TEXT_ENCODING_UTF32** are supported. |
@@ -6607,7 +6607,7 @@ Sets whether to enable auto spacing for text typography. <br>Auto spacing is dis
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to an [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, obtained by [OH_Drawing_CreateTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
+| [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md)\* style | Pointer to an [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object, obtained by [OH_Drawing_CreateTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_createtypographystyle). |
 | bool enableAutoSpace | Whether to enable automatic spacing in text typography. The value `true` means to enable automatic spacing, and `false` means the opposite. The default value is `false`. |
 
 ### OH_Drawing_CopyTypographyStyle()
@@ -6636,7 +6636,7 @@ Creates a copy of an existing paragraph style object.
 
 | Type | Description |
 | -- | -- |
-| [OH_Drawing_TypographyStyle\*](capi-drawing-oh-drawing-typographystyle.md) | Pointer to the copied [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object. If a null pointer is returned, the creation fails. The possible cause is that no memory is available or **style** is a null pointer. Release this pointer by calling [OH_Drawing_DestroyTypographyStyle](capi-drawing-text-typography-h.md#oh_drawing_destroytypographystyle) when this object is no longer needed. |
+| [OH_Drawing_TypographyStyle\*](capi-drawing-oh-drawing-typographystyle.md) | Pointer to the copied [OH_Drawing_TypographyStyle](capi-drawing-oh-drawing-typographystyle.md) object. If a null pointer is returned, the creation fails. The possible cause is that no memory is available or **style** is a null pointer. Release this pointer by calling [OH_Drawing_DestroyTypographyStyle()](capi-drawing-text-typography-h.md#oh_drawing_destroytypographystyle) when this object is no longer needed. |
 
 ### OH_Drawing_CopyTextStyle()
 
@@ -6664,7 +6664,7 @@ Creates a copy of an existing text style object.
 
 | Type | Description |
 | -- | -- |
-| [OH_Drawing_TextStyle\*](capi-drawing-oh-drawing-textstyle.md) | Pointer to the copied [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object. If a null pointer is returned, the creation fails. The possible cause is that no memory is available or **style** is a null pointer. Release this pointer by calling [OH_Drawing_DestroyTextStyle](capi-drawing-text-typography-h.md#oh_drawing_destroytextstyle) when this object is no longer needed. |
+| [OH_Drawing_TextStyle\*](capi-drawing-oh-drawing-textstyle.md) | Pointer to the copied [OH_Drawing_TextStyle](capi-drawing-oh-drawing-textstyle.md) object. If a null pointer is returned, the creation fails. The possible cause is that no memory is available or **style** is a null pointer. Release this pointer by calling [OH_Drawing_DestroyTextStyle()](capi-drawing-text-typography-h.md#oh_drawing_destroytextstyle) when this object is no longer needed. |
 
 ### OH_Drawing_CopyTextShadow()
 
@@ -6692,7 +6692,7 @@ Creates a copy of an existing text shadow object.
 
 | Type | Description |
 | -- | -- |
-| [OH_Drawing_TextShadow\*](capi-drawing-oh-drawing-textshadow.md) | Pointer to the copied [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md) object. If a null pointer is returned, the creation fails. The possible cause is that no memory is available or **shadow** is a null pointer. Release this pointer by calling [OH_Drawing_DestroyTextShadow](capi-drawing-text-typography-h.md#oh_drawing_destroytextshadow) when this object is no longer needed. |
+| [OH_Drawing_TextShadow\*](capi-drawing-oh-drawing-textshadow.md) | Pointer to the copied [OH_Drawing_TextShadow](capi-drawing-oh-drawing-textshadow.md) object. If a null pointer is returned, the creation fails. The possible cause is that no memory is available or **shadow** is a null pointer. Release this pointer by calling [OH_Drawing_DestroyTextShadow()](capi-drawing-text-typography-h.md#oh_drawing_destroytextshadow) when this object is no longer needed. |
 
 ### OH_Drawing_DestroyPositionAndAffinity()
 
@@ -6736,17 +6736,17 @@ Obtains the character range corresponding to the specified glyph range.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 | size_t glyphRangeStart | Start position of the glyph range. |
 | size_t glyphRangeEnd | End position of the glyph range. |
-| [OH_Drawing_Range](capi-drawing-oh-drawing-range.md)\*\* actualGlyphRange | Returns the actual font range, indicating the level-2 pointer to [OH_Drawing_Range](capi-drawing-oh-drawing-range.md). It is used as an output parameter. <br>When the requested glyph range contains only a part of a complex glyph sequence, this parameter returns the corresponding complete glyph range. <br>For example, ligatures and combined emojis may consist of multiple atomic glyphs and must be processed as a whole. <br>If this parameter is NULL, the actual glyph range is not returned, indicating that the caller does not care about the actual glyph range information. <br>After use, release the object through the [OH_Drawing_ReleaseRangeBuffer](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer) API. |
+| [OH_Drawing_Range](capi-drawing-oh-drawing-range.md)\*\* actualGlyphRange | Returns the actual font range, indicating the level-2 pointer to [OH_Drawing_Range](capi-drawing-oh-drawing-range.md). It is used as an output parameter. <br>When the requested glyph range contains only a part of a complex glyph sequence, this parameter returns the corresponding complete glyph range. <br>For example, ligatures and combined emojis may consist of multiple atomic glyphs and must be processed as a whole. <br>If this parameter is NULL, the actual glyph range is not returned, indicating that the caller does not care about the actual glyph range information. <br>After use, release the object through the [OH_Drawing_ReleaseRangeBuffer()](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer) API. |
 | [OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding) textEncodingType | Text encoding type [OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding). <br>Currently, only UTF-8 and UTF-16 encoding types are supported. <br>For UTF-8 encoding, the returned character range indicates the byte range. <br>For UTF-16 encoding, the returned character range indicates the UTF-16 code unit range. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [OH_Drawing_Range\*](capi-drawing-oh-drawing-range.md) | Returns the [OH_Drawing_Range](capi-drawing-oh-drawing-range.md) object pointer that indicates the character range. When the object is no longer needed, use the [OH_Drawing_ReleaseRangeBuffer](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer) API to release it. |
+| [OH_Drawing_Range\*](capi-drawing-oh-drawing-range.md) | Returns the [OH_Drawing_Range](capi-drawing-oh-drawing-range.md) object pointer that indicates the character range. When the object is no longer needed, use the [OH_Drawing_ReleaseRangeBuffer()](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer) API to release it. |
 
 ### OH_Drawing_TypographyGetCharacterPositionAtCoordinateWithBuffer()
 
@@ -6768,7 +6768,7 @@ Obtains the character position information closest to the specified coordinates.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 | double dx | Horizontal coordinate in the text layout area, in physical pixels (px). <br>X offset relative to the top-left corner of the text layout area, with the right direction as positive. <br>Supports floating-point values and accepts negative values, which indicate positions to the left of the text layout area. <br>If the coordinates are beyond the text layout area, the nearest character position is returned. It can be obtained through a touch event or click event. |
 | double dy | Vertical coordinate in the text layout area, in physical pixels (px). <br>Y offset relative to the top-left corner of the text layout area, with the downward direction as positive. <br>Supports floating-point values and accepts negative values, which indicate positions above the text layout area. <br>If the coordinates are beyond the text layout area, the nearest character position is returned. It can be obtained through a touch event or click event. |
 | [OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding) textEncodingType | Text encoding type [OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding). <br>Currently, only UTF-8 and UTF-16 encoding types are supported. <br>For UTF-8 encoding, the returned position indicates the byte offset. For UTF-16 encoding, the returned position indicates the UTF-16 code unit offset. |
@@ -6777,7 +6777,7 @@ Obtains the character position information closest to the specified coordinates.
 
 | Type | Description |
 | -- | -- |
-| [OH_Drawing_PositionAndAffinity\*](capi-drawing-oh-drawing-positionandaffinity.md) | Returns the character index position and affinity at the coordinate. The return type is the [OH_Drawing_PositionAndAffinity](capi-drawing-oh-drawing-positionandaffinity.md) structure. <br>When the object is no longer needed, call [OH_Drawing_DestroyPositionAndAffinity](capi-drawing-text-typography-h.md#oh_drawing_destroypositionandaffinity) to release it. |
+| [OH_Drawing_PositionAndAffinity\*](capi-drawing-oh-drawing-positionandaffinity.md) | Returns the character index position and affinity at the coordinate. The return type is the [OH_Drawing_PositionAndAffinity](capi-drawing-oh-drawing-positionandaffinity.md) structure. <br>When the object is no longer needed, call [OH_Drawing_DestroyPositionAndAffinity()](capi-drawing-text-typography-h.md#oh_drawing_destroypositionandaffinity) to release it. |
 
 ### OH_Drawing_TypographyGetGlyphRangeForCharacterRangeWithBuffer()
 
@@ -6799,17 +6799,17 @@ Obtains the glyph range corresponding to the specified character range.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
+| [OH_Drawing_Typography](capi-drawing-oh-drawing-typography.md)\* typography | Pointer to the **OH_Drawing_Typography** object, which is obtained from [OH_Drawing_CreateTypography()](capi-drawing-text-typography-h.md#oh_drawing_createtypography). |
 | size_t characterRangeStart | Start position of the character range. |
 | size_t characterRangeEnd | End position of the character range. |
-| [OH_Drawing_Range](capi-drawing-oh-drawing-range.md)\*\* actualCharacterRange | Returns the actual character range, indicating the level-2 pointer to [OH_Drawing_Range](capi-drawing-oh-drawing-range.md). It is used as an output parameter. <br>When the requested character range contains only a part of the combined character sequence, this parameter returns the corresponding complete character range. <br>For example, a combined character consisting of a base character and a diacritical mark must be processed as a whole. <br>If this parameter is NULL, the actual character range is not returned, indicating that the caller does not care about the actual character range information. <br>After use, release the object through the [OH_Drawing_ReleaseRangeBuffer](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer) API. |
+| [OH_Drawing_Range](capi-drawing-oh-drawing-range.md)\*\* actualCharacterRange | Returns the actual character range, indicating the level-2 pointer to [OH_Drawing_Range](capi-drawing-oh-drawing-range.md). It is used as an output parameter. <br>When the requested character range contains only a part of the combined character sequence, this parameter returns the corresponding complete character range. <br>For example, a combined character consisting of a base character and a diacritical mark must be processed as a whole. <br>If this parameter is NULL, the actual character range is not returned, indicating that the caller does not care about the actual character range information. <br>After use, release the object through the [OH_Drawing_ReleaseRangeBuffer()](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer) API. |
 | [OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding) textEncodingType | Text encoding type [OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding). <br>Currently, only UTF-8 and UTF-16 encoding types are supported. <br>For UTF-8 encoding, the input character range should be interpreted as a byte range. For UTF-16 encoding, the input character range should be interpreted as a UTF-16 code unit range. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [OH_Drawing_Range\*](capi-drawing-oh-drawing-range.md) | Returns the [OH_Drawing_Range](capi-drawing-oh-drawing-range.md) object pointer that indicates the font range. If the object is no longer needed, use the [OH_Drawing_ReleaseRangeBuffer](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer) API to release it. |
+| [OH_Drawing_Range\*](capi-drawing-oh-drawing-range.md) | Returns the [OH_Drawing_Range](capi-drawing-oh-drawing-range.md) object pointer that indicates the font range. If the object is no longer needed, use the [OH_Drawing_ReleaseRangeBuffer()](capi-drawing-text-typography-h.md#oh_drawing_releaserangebuffer) API to release it. |
 
 ### OH_Drawing_ReleaseRangeBuffer()
 

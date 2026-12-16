@@ -23,12 +23,12 @@ Defines the visual types for the native module.
 | [ArkUI_RotationOptions](capi-arkui-nativemodule-arkui-rotationoptions.md) | ArkUI_RotationOptions | Defines the rotation options for component transition. |
 | [ArkUI_PointF](capi-arkui-nativemodule-arkui-pointf.md) | ArkUI_PointF | Defines a two-dimensional coordinate point, used to describe coordinate information such as the component position or offset. The coordinates are stored as floating-point numbers. |
 | [ArkUI_Matrix4](capi-arkui-nativemodule-arkui-matrix4.md) | ArkUI_Matrix4 | Defines a fourth-order matrix object used to describe matrix transformation operations such as translation, rotation, and scaling of UI components. For details, see ArkUI_NativeModule. |
-| [OH_ArkUI_ShadowOptions](capi-arkui-nativemodule-oh-arkui-shadowoptions.md) | OH_ArkUI_ShadowOptions | Defines shadow options for setting the shadow effect of a component, including attributes such as the shadow color, offset, blur radius, shadow type, and whether to fill.<br> Call [OH_ArkUI_ShadowOptions_Create](capi-native-type-visual-h.md#oh_arkui_shadowoptions_create) to create the corresponding shadow option object.<br> Call [OH_ArkUI_ShadowOptions_Destroy](capi-native-type-visual-h.md#oh_arkui_shadowoptions_destroy) to destroy the shadow option object.<br> After the object is created, call the <b>OH_ArkUI_ShadowOptions_SetXXX</b> series APIs to set the specific styles to take effect, for example, call [OH_ArkUI_ShadowOptions_SetRadius](capi-native-type-visual-h.md#oh_arkui_shadowoptions_setradius) to set the shadow blur radius. If the object fails to be created (a null pointer is returned), calling the <b>SetXXX</b> series APIs will not take effect. |
+| [OH_ArkUI_ShadowOptions](capi-arkui-nativemodule-oh-arkui-shadowoptions.md) | OH_ArkUI_ShadowOptions | Defines shadow options for setting the shadow effect of a component, including attributes such as the shadow color, offset, blur radius, shadow type, and whether to fill.<br> Call [OH_ArkUI_ShadowOptions_Create()](capi-native-type-visual-h.md#oh_arkui_shadowoptions_create) to create the corresponding shadow option object.<br> Call [OH_ArkUI_ShadowOptions_Destroy()](capi-native-type-visual-h.md#oh_arkui_shadowoptions_destroy) to destroy the shadow option object.<br> After the object is created, call the <b>OH_ArkUI_ShadowOptions_SetXXX</b> series APIs to set the specific styles to take effect, for example, call [OH_ArkUI_ShadowOptions_SetRadius()](capi-native-type-visual-h.md#oh_arkui_shadowoptions_setradius) to set the shadow blur radius. If the object fails to be created (a null pointer is returned), calling the <b>SetXXX</b> series APIs will not take effect. |
 | [ArkUI_MotionPathOptions](capi-arkui-nativemodule-arkui-motionpathoptions.md) | ArkUI_MotionPathOptions | Defines the motion path configuration options of path animation, which are used to set the trajectory and related parameters of a component moving along a specified path during animation, so that the component can perform displacement animation along the preset motion path. |
 | [ArkUI_Matrix4ScaleOptions](capi-arkui-nativemodule-arkui-matrix4scaleoptions.md) | ArkUI_Matrix4ScaleOptions | Defines the configuration options for 4 × 4 matrix scaling. For details about the parameters and their value principles, see member variable descriptions. |
 | [ArkUI_Matrix4RotationOptions](capi-arkui-nativemodule-arkui-matrix4rotationoptions.md) | ArkUI_Matrix4RotationOptions | Defines matrix rotation options. |
 | [ArkUI_Matrix4TranslationOptions](capi-arkui-nativemodule-arkui-matrix4translationoptions.md) | ArkUI_Matrix4TranslationOptions | Defines the configuration options for matrix translation. |
-| [OH_ArkUI_LinearGradientBlurOptions](capi-arkui-nativemodule-oh-arkui-lineargradientbluroptions.md) | OH_ArkUI_LinearGradientBlurOptions | Defines the options for the linear gradient blur effect.<br> The options include the blur radius, fraction stops, and direction. When created by [OH_ArkUI_NativeModule_LinearGradientBlurOptions_Create](capi-native-type-visual-h.md#oh_arkui_nativemodule_lineargradientbluroptions_create), the default values are: blurRadius = 0 (no blur), fractionStops = {0.0, 0.0, 0.0, 1.0} (two stops: blur value 0 at position 0 and blur value 0 at position 1, meaning no blur across the entire gradient), direction = [OH_ARKUI_LINEAR_GRADIENT_BLUR_DIRECTION_BOTTOM](capi-native-type-visual-h.md#oh_arkui_lineargradientblurdirection). |
+| [OH_ArkUI_LinearGradientBlurOptions](capi-arkui-nativemodule-oh-arkui-lineargradientbluroptions.md) | OH_ArkUI_LinearGradientBlurOptions | Defines the options for the linear gradient blur effect.<br> The options include the blur radius, fraction stops, and direction. When created by [OH_ArkUI_NativeModule_LinearGradientBlurOptions_Create()](capi-native-type-visual-h.md#oh_arkui_nativemodule_lineargradientbluroptions_create), the default values are: blurRadius = 0 (no blur), fractionStops = {0.0, 0.0, 0.0, 1.0} (two stops: blur value 0 at position 0 and blur value 0 at position 1, meaning no blur across the entire gradient), direction = [OH_ARKUI_LINEAR_GRADIENT_BLUR_DIRECTION_BOTTOM](capi-native-type-visual-h.md#oh_arkui_lineargradientblurdirection). |
 
 ### Enums
 
@@ -48,7 +48,7 @@ Defines the visual types for the native module.
 | [ArkUI_LinearGradientDirection](#arkui_lineargradientdirection) | ArkUI_LinearGradientDirection | Enumerates linear gradient directions. |
 | [ArkUI_TransitionEdge](#arkui_transitionedge) | ArkUI_TransitionEdge | Enumerates the slide-in and slide-out positions of the component from the screen edge during transition. |
 | [ArkUI_BlendApplyType](#arkui_blendapplytype) | ArkUI_BlendApplyType | Defines how the specified blend mode is applied. |
-| [ArkUI_FinishCallbackType](#arkui_finishcallbacktype) | ArkUI_FinishCallbackType | Enumerates the callback types for [OH_ArkUI_AnimatorOption_RegisterOnFinishCallback](capi-native-animate-h.md#oh_arkui_animatoroption_registeronfinishcallback) in an animation. |
+| [ArkUI_FinishCallbackType](#arkui_finishcallbacktype) | ArkUI_FinishCallbackType | Enumerates the callback types for [OH_ArkUI_AnimatorOption_RegisterOnFinishCallback()](capi-native-animate-h.md#oh_arkui_animatoroption_registeronfinishcallback) in an animation. |
 | [ArkUI_RenderFit](#arkui_renderfit) | ArkUI_RenderFit | Enumerates the sizing and positioning behaviors of animated content in its final state. |
 | [ArkUI_AnimationFillMode](#arkui_animationfillmode) | ArkUI_AnimationFillMode | Enumerates the states before and after execution of the frame-by-frame animation. |
 | [ArkUI_AnimationDirection](#arkui_animationdirection) | ArkUI_AnimationDirection | Enumerates animation playback directions. |
@@ -61,7 +61,7 @@ Defines the visual types for the native module.
 
 | Name | Description |
 | -- | -- |
-| [ArkUI_MotionPathOptions\* OH_ArkUI_MotionPathOptions_Create()](#oh_arkui_motionpathoptions_create) | Create a motion path option for path animation. When the object is no longer used, call [OH_ArkUI_MotionPathOptions_Dispose](capi-native-type-visual-h.md#oh_arkui_motionpathoptions_dispose) to dispose of it. |
+| [ArkUI_MotionPathOptions\* OH_ArkUI_MotionPathOptions_Create()](#oh_arkui_motionpathoptions_create) | Create a motion path option for path animation. When the object is no longer used, call [OH_ArkUI_MotionPathOptions_Dispose()](capi-native-type-visual-h.md#oh_arkui_motionpathoptions_dispose) to dispose of it. |
 | [void OH_ArkUI_MotionPathOptions_Dispose(ArkUI_MotionPathOptions\* options)](#oh_arkui_motionpathoptions_dispose) | Disposes of a motion path option of path animation. |
 | [ArkUI_ErrorCode OH_ArkUI_MotionPathOptions_SetPath(ArkUI_MotionPathOptions\* options, const char\* svgPath)](#oh_arkui_motionpathoptions_setpath) | Sets the motion path of path animation. |
 | [ArkUI_ErrorCode OH_ArkUI_MotionPathOptions_GetPath(const ArkUI_MotionPathOptions\* options, char\* svgPathBuffer, const int32_t bufferSize, int32_t\* writeLength)](#oh_arkui_motionpathoptions_getpath) | Obtains the motion path string stored in the motion path configuration item of the path animation. |
@@ -71,7 +71,7 @@ Defines the visual types for the native module.
 | [ArkUI_ErrorCode OH_ArkUI_MotionPathOptions_GetTo(const ArkUI_MotionPathOptions\* options, float\* to)](#oh_arkui_motionpathoptions_getto) | Obtains the end progress of the path animation. |
 | [ArkUI_ErrorCode OH_ArkUI_MotionPathOptions_SetRotatable(ArkUI_MotionPathOptions\* options, const bool rotatable)](#oh_arkui_motionpathoptions_setrotatable) | Sets whether a component rotates along the motion path. |
 | [ArkUI_ErrorCode OH_ArkUI_MotionPathOptions_GetRotatable(const ArkUI_MotionPathOptions\* options, bool\* rotatable)](#oh_arkui_motionpathoptions_getrotatable) | Obtains whether a component rotates along the motion path. |
-| [OH_ArkUI_ShadowOptions\* OH_ArkUI_ShadowOptions_Create()](#oh_arkui_shadowoptions_create) | Creates a shadow option object. In the newly created object, the default value of the blur radius (**radius**) is **0**, the default value of the shadow offset on the x-axis (**offsetX**) is **0**, the default value of the shadow offset on the y-axis (**offsetY**) is **0**, the default value of the shadow color (**color**) is **<br>0xFF000000**, the default value of the shadow type (**type**) is **ARKUI_SHADOW_TYPE_COLOR**, and the default value of whether to fill the component with shadow (**isFill**) is **false**. If the object is no longer used, call [OH_ArkUI_ShadowOptions_Destroy](capi-native-type-visual-h.md#oh_arkui_shadowoptions_destroy) to destroy it. |
+| [OH_ArkUI_ShadowOptions\* OH_ArkUI_ShadowOptions_Create()](#oh_arkui_shadowoptions_create) | Creates a shadow option object. In the newly created object, the default value of the blur radius (**radius**) is **0**, the default value of the shadow offset on the x-axis (**offsetX**) is **0**, the default value of the shadow offset on the y-axis (**offsetY**) is **0**, the default value of the shadow color (**color**) is **<br>0xFF000000**, the default value of the shadow type (**type**) is **ARKUI_SHADOW_TYPE_COLOR**, and the default value of whether to fill the component with shadow (**isFill**) is **false**. If the object is no longer used, call [OH_ArkUI_ShadowOptions_Destroy()](capi-native-type-visual-h.md#oh_arkui_shadowoptions_destroy) to destroy it. |
 | [void OH_ArkUI_ShadowOptions_Destroy(OH_ArkUI_ShadowOptions\* options)](#oh_arkui_shadowoptions_destroy) | Destroys the shadow option object. |
 | [ArkUI_ErrorCode OH_ArkUI_ShadowOptions_SetRadius(OH_ArkUI_ShadowOptions\* options, float radius)](#oh_arkui_shadowoptions_setradius) | Sets the blur radius for the shadow options. |
 | [ArkUI_ErrorCode OH_ArkUI_ShadowOptions_GetRadius(OH_ArkUI_ShadowOptions\* options, float\* radius)](#oh_arkui_shadowoptions_getradius) | Obtains the blur radius for the shadow options. |
@@ -85,7 +85,7 @@ Defines the visual types for the native module.
 | [ArkUI_ErrorCode OH_ArkUI_ShadowOptions_GetOffsetY(OH_ArkUI_ShadowOptions\* options, float\* offsetY)](#oh_arkui_shadowoptions_getoffsety) | Obtains the shadow offset on the y-axis. |
 | [ArkUI_ErrorCode OH_ArkUI_ShadowOptions_SetFill(OH_ArkUI_ShadowOptions\* options, bool isFill)](#oh_arkui_shadowoptions_setfill) | Sets whether to fill a component with a shadow. |
 | [ArkUI_ErrorCode OH_ArkUI_ShadowOptions_GetFill(OH_ArkUI_ShadowOptions\* options, bool\* isFill)](#oh_arkui_shadowoptions_getfill) | Obtains whether a component is filled with a shadow. |
-| [ArkUI_Matrix4ScaleOptions\* OH_ArkUI_Matrix4ScaleOptions_Create()](#oh_arkui_matrix4scaleoptions_create) | Creates a pointer to the scaling parameter object for matrix operations. In the newly created object, the default scaling coefficients in the x, y, and z directions are 1. The default values of **centerX** and **centerY**<br>of the transformation center point are 0. When the object is no longer used, call [OH_ArkUI_Matrix4ScaleOptions_Dispose](capi-native-type-visual-h.md#oh_arkui_matrix4scaleoptions_dispose) to destroy it. |
+| [ArkUI_Matrix4ScaleOptions\* OH_ArkUI_Matrix4ScaleOptions_Create()](#oh_arkui_matrix4scaleoptions_create) | Creates a pointer to the scaling parameter object for matrix operations. In the newly created object, the default scaling coefficients in the x, y, and z directions are 1. The default values of **centerX** and **centerY**<br>of the transformation center point are 0. When the object is no longer used, call [OH_ArkUI_Matrix4ScaleOptions_Dispose()](capi-native-type-visual-h.md#oh_arkui_matrix4scaleoptions_dispose) to destroy it. |
 | [void OH_ArkUI_Matrix4ScaleOptions_Dispose(ArkUI_Matrix4ScaleOptions\* options)](#oh_arkui_matrix4scaleoptions_dispose) | Disposes of the pointer to the scaling parameter object for matrix operations. |
 | [ArkUI_ErrorCode OH_ArkUI_Matrix4ScaleOptions_SetX(ArkUI_Matrix4ScaleOptions\* options, const float scaleX)](#oh_arkui_matrix4scaleoptions_setx) | Sets the scaling factor in the x direction of the scaling parameter object for matrix operations. |
 | [ArkUI_ErrorCode OH_ArkUI_Matrix4ScaleOptions_GetX(const ArkUI_Matrix4ScaleOptions\* options, float\* scaleX)](#oh_arkui_matrix4scaleoptions_getx) | Obtains the scaling factor in the x direction of the scaling parameter object for matrix operations. If the value of **x** is not set, the default value of the scaling factor in the x direction is 1. |
@@ -111,7 +111,7 @@ Defines the visual types for the native module.
 | [ArkUI_ErrorCode OH_ArkUI_Matrix4RotationOptions_GetCenterX(const ArkUI_Matrix4RotationOptions\* options, float\* centerX)](#oh_arkui_matrix4rotationoptions_getcenterx) | Obtains the x-axis offset of a single matrix transformation center point relative to a component transformation center point. |
 | [ArkUI_ErrorCode OH_ArkUI_Matrix4RotationOptions_SetCenterY(ArkUI_Matrix4RotationOptions\* options, const float centerY)](#oh_arkui_matrix4rotationoptions_setcentery) | Sets the y-axis offset of a single matrix transformation center point relative to a component transformation center point. |
 | [ArkUI_ErrorCode OH_ArkUI_Matrix4RotationOptions_GetCenterY(const ArkUI_Matrix4RotationOptions\* options, float\* centerY)](#oh_arkui_matrix4rotationoptions_getcentery) | Obtains the y-axis offset of a single matrix transformation center point relative to a component transformation center point. |
-| [ArkUI_Matrix4TranslationOptions\* OH_ArkUI_Matrix4TranslationOptions_Create()](#oh_arkui_matrix4translationoptions_create) | Creates a pointer to a translation object for matrix operations. In the newly created object, the default translation distances on the x, y, and z axes are 0. When the object is no longer used, call [OH_ArkUI_Matrix4TranslationOptions_Dispose](capi-native-type-visual-h.md#oh_arkui_matrix4translationoptions_dispose) to destroy it. |
+| [ArkUI_Matrix4TranslationOptions\* OH_ArkUI_Matrix4TranslationOptions_Create()](#oh_arkui_matrix4translationoptions_create) | Creates a pointer to a translation object for matrix operations. In the newly created object, the default translation distances on the x, y, and z axes are 0. When the object is no longer used, call [OH_ArkUI_Matrix4TranslationOptions_Dispose()](capi-native-type-visual-h.md#oh_arkui_matrix4translationoptions_dispose) to destroy it. |
 | [void OH_ArkUI_Matrix4TranslationOptions_Dispose(ArkUI_Matrix4TranslationOptions\* options)](#oh_arkui_matrix4translationoptions_dispose) | Disposes of the pointer to the translation object for matrix operations. |
 | [ArkUI_ErrorCode OH_ArkUI_Matrix4TranslationOptions_SetX(ArkUI_Matrix4TranslationOptions\* options, const float x)](#oh_arkui_matrix4translationoptions_setx) | Sets the translation value of a translation object on the x-axis for matrix operations, in px. |
 | [ArkUI_ErrorCode OH_ArkUI_Matrix4TranslationOptions_GetX(const ArkUI_Matrix4TranslationOptions\* options, float\* x)](#oh_arkui_matrix4translationoptions_getx) | Obtains the translation value of a translation object on the x-axis for matrix operations, in px. If the value of **x** has never been set, the default value is **0**. |
@@ -122,7 +122,7 @@ Defines the visual types for the native module.
 | [ArkUI_Matrix4\* OH_ArkUI_Matrix4_CreateIdentity()](#oh_arkui_matrix4_createidentity) | Creates a fourth-order identity matrix object. |
 | [ArkUI_Matrix4\* OH_ArkUI_Matrix4_CreateByElements(const float\* elements)](#oh_arkui_matrix4_createbyelements) | Creates a fourth-order matrix object by specifying each element of the matrix. |
 | [void OH_ArkUI_Matrix4_Dispose(ArkUI_Matrix4\* matrix)](#oh_arkui_matrix4_dispose) | Disposes of the pointer to the matrix object. |
-| [ArkUI_Matrix4\* OH_ArkUI_Matrix4_Copy(const ArkUI_Matrix4\* matrix)](#oh_arkui_matrix4_copy) | Creates a copy of a fourth-order matrix object. By copying the original matrix, you can perform operations on it independently to obtain different matrix transformation results. When the copy object is no longer used, call [OH_ArkUI_Matrix4_Dispose](capi-native-type-visual-h.md#oh_arkui_matrix4_dispose) to dispose of it. |
+| [ArkUI_Matrix4\* OH_ArkUI_Matrix4_Copy(const ArkUI_Matrix4\* matrix)](#oh_arkui_matrix4_copy) | Creates a copy of a fourth-order matrix object. By copying the original matrix, you can perform operations on it independently to obtain different matrix transformation results. When the copy object is no longer used, call [OH_ArkUI_Matrix4_Dispose()](capi-native-type-visual-h.md#oh_arkui_matrix4_dispose) to dispose of it. |
 | [ArkUI_ErrorCode OH_ArkUI_Matrix4_Invert(ArkUI_Matrix4\* matrix)](#oh_arkui_matrix4_invert) | Performs an inverse matrix transformation on the input matrix. The input matrix object will be modified after the transformation. |
 | [ArkUI_ErrorCode OH_ArkUI_Matrix4_Combine(ArkUI_Matrix4\* oriMatrix, const ArkUI_Matrix4\* anotherMatrix)](#oh_arkui_matrix4_combine) | Combines another matrix with the original matrix and stores the result matrix in **oriMatrix**. In this case, the result matrix applies the transformation of **oriMatrix** and then applies the transformation of **anotherMatrix**. This API will modify the **oriMatrix** object. |
 | [ArkUI_ErrorCode OH_ArkUI_Matrix4_Translate(ArkUI_Matrix4\* matrix, const ArkUI_Matrix4TranslationOptions\* translate)](#oh_arkui_matrix4_translate) | Applies translation transformation to the original matrix to obtain the translated matrix. Each translation transformation is accumulated on the previous matrix. The input matrix object will be modified after the transformation. |
@@ -520,7 +520,7 @@ enum ArkUI_FinishCallbackType
 
 **Description**
 
-Enumerates the callback types for [OH_ArkUI_AnimatorOption_RegisterOnFinishCallback](capi-native-animate-h.md#oh_arkui_animatoroption_registeronfinishcallback) in an animation.
+Enumerates the callback types for [OH_ArkUI_AnimatorOption_RegisterOnFinishCallback()](capi-native-animate-h.md#oh_arkui_animatoroption_registeronfinishcallback) in an animation.
 
 <!--Device-enum ArkUI_FinishCallbackType--><!--Device-enum ArkUI_FinishCallbackType-End-->
 
@@ -733,7 +733,7 @@ ArkUI_MotionPathOptions* OH_ArkUI_MotionPathOptions_Create()
 
 **Description**
 
-Create a motion path option for path animation. When the object is no longer used, call [OH_ArkUI_MotionPathOptions_Dispose](capi-native-type-visual-h.md#oh_arkui_motionpathoptions_dispose) to dispose of it.
+Create a motion path option for path animation. When the object is no longer used, call [OH_ArkUI_MotionPathOptions_Dispose()](capi-native-type-visual-h.md#oh_arkui_motionpathoptions_dispose) to dispose of it.
 
 <!--Device-ArkUI_MotionPathOptions* OH_ArkUI_MotionPathOptions_Create()--><!--Device-ArkUI_MotionPathOptions* OH_ArkUI_MotionPathOptions_Create()-End-->
 
@@ -850,7 +850,7 @@ Sets the start progress of the path animation. The progress refers to the ratio 
 | Parameter | Description |
 | -- | -- |
 | [ArkUI_MotionPathOptions](capi-arkui-nativemodule-arkui-motionpathoptions.md)\* options | Pointer to [ArkUI_MotionPathOptions](capi-arkui-nativemodule-arkui-motionpathoptions.md). |
-| const float from | Start progress of the path animation, ranging from 0.0 to 1.0. This value must be less than or equal to the end progress specified by **to**. Otherwise, the error [ARKUI_ERROR_CODE_PARAM_OUT_OF_RANGE](capi-error-code-h.md#arkui_errorcode) will be returned. For details about **to**, see [OH_ArkUI_MotionPathOptions_SetTo](capi-native-type-visual-h.md#oh_arkui_motionpathoptions_setto). |
+| const float from | Start progress of the path animation, ranging from 0.0 to 1.0. This value must be less than or equal to the end progress specified by **to**. Otherwise, the error [ARKUI_ERROR_CODE_PARAM_OUT_OF_RANGE](capi-error-code-h.md#arkui_errorcode) will be returned. For details about **to**, see [OH_ArkUI_MotionPathOptions_SetTo()](capi-native-type-visual-h.md#oh_arkui_motionpathoptions_setto). |
 
 **Returns**:
 
@@ -908,7 +908,7 @@ Sets the end progress of the path animation. The progress refers to the ratio of
 | Parameter | Description |
 | -- | -- |
 | [ArkUI_MotionPathOptions](capi-arkui-nativemodule-arkui-motionpathoptions.md)\* options | Pointer to [ArkUI_MotionPathOptions](capi-arkui-nativemodule-arkui-motionpathoptions.md). |
-| const float to | End progress of the path animation, ranging from 0.0 to 1.0. This value must be greater than or equal to the start progress specified by **from**. Otherwise, the error [ARKUI_ERROR_CODE_PARAM_OUT_OF_RANGE](capi-error-code-h.md#arkui_errorcode) will be returned. For details about the meaning of **from**, see [OH_ArkUI_MotionPathOptions_SetFrom](capi-native-type-visual-h.md#oh_arkui_motionpathoptions_setfrom). |
+| const float to | End progress of the path animation, ranging from 0.0 to 1.0. This value must be greater than or equal to the start progress specified by **from**. Otherwise, the error [ARKUI_ERROR_CODE_PARAM_OUT_OF_RANGE](capi-error-code-h.md#arkui_errorcode) will be returned. For details about the meaning of **from**, see [OH_ArkUI_MotionPathOptions_SetFrom()](capi-native-type-visual-h.md#oh_arkui_motionpathoptions_setfrom). |
 
 **Returns**:
 
@@ -1011,7 +1011,7 @@ OH_ArkUI_ShadowOptions* OH_ArkUI_ShadowOptions_Create()
 
 **Description**
 
-Creates a shadow option object. In the newly created object, the default value of the blur radius (**radius**) is **0**, the default value of the shadow offset on the x-axis (**offsetX**) is **0**, the default value of the shadow offset on the y-axis (**offsetY**) is **0**, the default value of the shadow color (**color**) is **<br>0xFF000000**, the default value of the shadow type (**type**) is **ARKUI_SHADOW_TYPE_COLOR**, and the default value of whether to fill the component with shadow (**isFill**) is **false**. If the object is no longer used, call [OH_ArkUI_ShadowOptions_Destroy](capi-native-type-visual-h.md#oh_arkui_shadowoptions_destroy) to destroy it.
+Creates a shadow option object. In the newly created object, the default value of the blur radius (**radius**) is **0**, the default value of the shadow offset on the x-axis (**offsetX**) is **0**, the default value of the shadow offset on the y-axis (**offsetY**) is **0**, the default value of the shadow color (**color**) is **<br>0xFF000000**, the default value of the shadow type (**type**) is **ARKUI_SHADOW_TYPE_COLOR**, and the default value of whether to fill the component with shadow (**isFill**) is **false**. If the object is no longer used, call [OH_ArkUI_ShadowOptions_Destroy()](capi-native-type-visual-h.md#oh_arkui_shadowoptions_destroy) to destroy it.
 
 <!--Device-OH_ArkUI_ShadowOptions* OH_ArkUI_ShadowOptions_Create()--><!--Device-OH_ArkUI_ShadowOptions* OH_ArkUI_ShadowOptions_Create()-End-->
 
@@ -1403,7 +1403,7 @@ ArkUI_Matrix4ScaleOptions* OH_ArkUI_Matrix4ScaleOptions_Create()
 
 **Description**
 
-Creates a pointer to the scaling parameter object for matrix operations. In the newly created object, the default scaling coefficients in the x, y, and z directions are 1. The default values of **centerX** and **centerY**<br>of the transformation center point are 0. When the object is no longer used, call [OH_ArkUI_Matrix4ScaleOptions_Dispose](capi-native-type-visual-h.md#oh_arkui_matrix4scaleoptions_dispose) to destroy it.
+Creates a pointer to the scaling parameter object for matrix operations. In the newly created object, the default scaling coefficients in the x, y, and z directions are 1. The default values of **centerX** and **centerY**<br>of the transformation center point are 0. When the object is no longer used, call [OH_ArkUI_Matrix4ScaleOptions_Dispose()](capi-native-type-visual-h.md#oh_arkui_matrix4scaleoptions_dispose) to destroy it.
 
 <!--Device-ArkUI_Matrix4ScaleOptions* OH_ArkUI_Matrix4ScaleOptions_Create()--><!--Device-ArkUI_Matrix4ScaleOptions* OH_ArkUI_Matrix4ScaleOptions_Create()-End-->
 
@@ -2129,7 +2129,7 @@ ArkUI_Matrix4TranslationOptions* OH_ArkUI_Matrix4TranslationOptions_Create()
 
 **Description**
 
-Creates a pointer to a translation object for matrix operations. In the newly created object, the default translation distances on the x, y, and z axes are 0. When the object is no longer used, call [OH_ArkUI_Matrix4TranslationOptions_Dispose](capi-native-type-visual-h.md#oh_arkui_matrix4translationoptions_dispose) to destroy it.
+Creates a pointer to a translation object for matrix operations. In the newly created object, the default translation distances on the x, y, and z axes are 0. When the object is no longer used, call [OH_ArkUI_Matrix4TranslationOptions_Dispose()](capi-native-type-visual-h.md#oh_arkui_matrix4translationoptions_dispose) to destroy it.
 
 <!--Device-ArkUI_Matrix4TranslationOptions* OH_ArkUI_Matrix4TranslationOptions_Create()--><!--Device-ArkUI_Matrix4TranslationOptions* OH_ArkUI_Matrix4TranslationOptions_Create()-End-->
 
@@ -2419,7 +2419,7 @@ ArkUI_Matrix4* OH_ArkUI_Matrix4_Copy(const ArkUI_Matrix4* matrix)
 
 **Description**
 
-Creates a copy of a fourth-order matrix object. By copying the original matrix, you can perform operations on it independently to obtain different matrix transformation results. When the copy object is no longer used, call [OH_ArkUI_Matrix4_Dispose](capi-native-type-visual-h.md#oh_arkui_matrix4_dispose) to dispose of it.
+Creates a copy of a fourth-order matrix object. By copying the original matrix, you can perform operations on it independently to obtain different matrix transformation results. When the copy object is no longer used, call [OH_ArkUI_Matrix4_Dispose()](capi-native-type-visual-h.md#oh_arkui_matrix4_dispose) to dispose of it.
 
 <!--Device-ArkUI_Matrix4* OH_ArkUI_Matrix4_Copy(const ArkUI_Matrix4* matrix)--><!--Device-ArkUI_Matrix4* OH_ArkUI_Matrix4_Copy(const ArkUI_Matrix4* matrix)-End-->
 
@@ -2719,13 +2719,13 @@ Creates a linear gradient blur options object.
 
 **Since**: 26.1.0
 
-**Resource release**: [OH_ArkUI_NativeModule_LinearGradientBlurOptions_Destroy](#oh_arkui_nativemodule_lineargradientbluroptions_destroy)
+**Resource release**: [OH_ArkUI_NativeModule_LinearGradientBlurOptions_Destroy()](#oh_arkui_nativemodule_lineargradientbluroptions_destroy)
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [OH_ArkUI_LinearGradientBlurOptions\*](capi-arkui-nativemodule-oh-arkui-lineargradientbluroptions.md) | Returns the pointer to the [OH_ArkUI_LinearGradientBlurOptions](capi-arkui-nativemodule-oh-arkui-lineargradientbluroptions.md) object. The caller owns the returned object and must release it with [OH_ArkUI_NativeModule_LinearGradientBlurOptions_Destroy](capi-native-type-visual-h.md#oh_arkui_nativemodule_lineargradientbluroptions_destroy). |
+| [OH_ArkUI_LinearGradientBlurOptions\*](capi-arkui-nativemodule-oh-arkui-lineargradientbluroptions.md) | Returns the pointer to the [OH_ArkUI_LinearGradientBlurOptions](capi-arkui-nativemodule-oh-arkui-lineargradientbluroptions.md) object. The caller owns the returned object and must release it with [OH_ArkUI_NativeModule_LinearGradientBlurOptions_Destroy()](capi-native-type-visual-h.md#oh_arkui_nativemodule_lineargradientbluroptions_destroy). |
 
 ### OH_ArkUI_NativeModule_LinearGradientBlurOptions_Destroy()
 
@@ -2747,7 +2747,7 @@ Destroys a linear gradient blur options object.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_ArkUI_LinearGradientBlurOptions](capi-arkui-nativemodule-oh-arkui-lineargradientbluroptions.md) \*options | [in] Indicates the pointer to the [OH_ArkUI_LinearGradientBlurOptions](capi-arkui-nativemodule-oh-arkui-lineargradientbluroptions.md) object returned by [OH_ArkUI_NativeModule_LinearGradientBlurOptions_Create](capi-native-type-visual-h.md#oh_arkui_nativemodule_lineargradientbluroptions_create). Passing <b>NULL</b> has no effect. After this function returns for a non-NULL handle, the handle is invalid, is not reference-counted, and must not be used or destroyed again. |
+| [OH_ArkUI_LinearGradientBlurOptions](capi-arkui-nativemodule-oh-arkui-lineargradientbluroptions.md) \*options | [in] Indicates the pointer to the [OH_ArkUI_LinearGradientBlurOptions](capi-arkui-nativemodule-oh-arkui-lineargradientbluroptions.md) object returned by [OH_ArkUI_NativeModule_LinearGradientBlurOptions_Create()](capi-native-type-visual-h.md#oh_arkui_nativemodule_lineargradientbluroptions_create). Passing <b>NULL</b> has no effect. After this function returns for a non-NULL handle, the handle is invalid, is not reference-counted, and must not be used or destroyed again. |
 
 ### OH_ArkUI_NativeModule_LinearGradientBlurOptions_SetBlurRadius()
 

@@ -180,7 +180,7 @@
 | [JSVM_EXTERN JSVM_Status OH_JSVM_StopCpuProfiler(JSVM_VM vm, JSVM_CpuProfiler profiler, JSVM_OutputStream stream, void\* streamData)](#oh_jsvm_stopcpuprofiler) | 停止CPU profiler并将结果输出到流。 |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_TakeHeapSnapshot(JSVM_VM vm, JSVM_OutputStream stream, void\* streamData)](#oh_jsvm_takeheapsnapshot) | 获取当前堆快照并将其输出到流。 |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_TakeRawHeapSnapshot(JSVM_VM vm, JSVM_OutputStream stream, void \*streamData)](#oh_jsvm_takerawheapsnapshot) | 获取当前堆快照并将其以原始堆格式（二进制格式）输出到流。原始堆格式是VM特定的，其布局不保证在不同版本之间稳定。 此操作可能会暂时暂停应用程序，频繁调用可能会生成大型快照文件并增加磁盘使用量，因此调用者应适当管理生成的文件（如果文件写入磁盘）。 流回调在VM运行的线程上同步调用。回调应避免长时间阻塞操作。如果回调返回false，则中止输出流，停止快照生成。 |
-| [JSVM_EXTERN JSVM_Status OH_JSVM_TakeRawHeapSnapshotWithFormat(JSVM_VM vm, JSVM_OutputStream stream, void \*streamData, JSVM_RawHeapSnapshotFormat format)](#oh_jsvm_takerawheapsnapshotwithformat) | 按本次调用指定的格式获取当前堆快照并以原始堆格式（二进制格式）输出到流。 流回调和虚拟机访问要求与[OH_JSVM_TakeRawHeapSnapshot](capi-jsvm-h.md#oh_jsvm_takerawheapsnapshot)一致，后者默认输出v4。使用该接口可显式选择输出v3或v4。 |
+| [JSVM_EXTERN JSVM_Status OH_JSVM_TakeRawHeapSnapshotWithFormat(JSVM_VM vm, JSVM_OutputStream stream, void \*streamData, JSVM_RawHeapSnapshotFormat format)](#oh_jsvm_takerawheapsnapshotwithformat) | 按本次调用指定的格式获取当前堆快照并以原始堆格式（二进制格式）输出到流。 流回调和虚拟机访问要求与[OH_JSVM_TakeRawHeapSnapshot()](capi-jsvm-h.md#oh_jsvm_takerawheapsnapshot)一致，后者默认输出v4。使用该接口可显式选择输出v3或v4。 |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_SetHeapThresholdCallback(JSVM_VM vm, uint64_t threshold, JSVM_HandlerForHeapThreshold callback, void \*data)](#oh_jsvm_setheapthresholdcallback) | 为VM设置堆阈值回调，VM只能有一个堆阈值回调。当不再需要时，应通过OH_JSVM_ClearHeapThresholdCallback清除已注册的回调。 此API不是线程安全的，必须在VM运行的线程上调用。在GC前后检查阈值，当观察到的堆使用量大于或等于阈值时调用回调。 回调在同一线程上同步调用，回调运行期间跳过阈值检查。回调返回后，如果堆使用量仍大于或等于阈值，将在下一次GC前后再次调用回调。 回调返回后无需再次注册。已注册的回调通过（threshold, callback, data）标识。 |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_ClearHeapThresholdCallback(JSVM_VM vm, uint64_t threshold, JSVM_HandlerForHeapThreshold callback, void \*data)](#oh_jsvm_clearheapthresholdcallback) | 清除之前为VM注册的堆阈值回调。此API不是线程安全的，必须在VM运行的线程上调用。已注册的回调通过（threshold, callback, data）标识。 |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_OpenInspector(JSVM_Env env, const char\* host, uint16_t port)](#oh_jsvm_openinspector) | 在指定的主机和端口上激活inspector，将用来调试JS代码。 |
@@ -4861,7 +4861,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_TakeRawHeapSnapshotWithFormat(JSVM_VM vm, JSVM_O
 
 **描述：**
 
-按本次调用指定的格式获取当前堆快照并以原始堆格式（二进制格式）输出到流。 流回调和虚拟机访问要求与[OH_JSVM_TakeRawHeapSnapshot](capi-jsvm-h.md#oh_jsvm_takerawheapsnapshot)一致，后者默认输出v4。使用该接口可显式选择输出v3或v4。
+按本次调用指定的格式获取当前堆快照并以原始堆格式（二进制格式）输出到流。 流回调和虚拟机访问要求与[OH_JSVM_TakeRawHeapSnapshot()](capi-jsvm-h.md#oh_jsvm_takerawheapsnapshot)一致，后者默认输出v4。使用该接口可显式选择输出v3或v4。
 
 <!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_TakeRawHeapSnapshotWithFormat(JSVM_VM vm, JSVM_OutputStream stream, void *streamData, JSVM_RawHeapSnapshotFormat format)--><!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_TakeRawHeapSnapshotWithFormat(JSVM_VM vm, JSVM_OutputStream stream, void *streamData, JSVM_RawHeapSnapshotFormat format)-End-->
 

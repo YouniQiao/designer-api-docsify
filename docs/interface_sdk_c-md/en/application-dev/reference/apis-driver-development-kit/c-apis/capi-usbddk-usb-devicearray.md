@@ -6,7 +6,7 @@ typedef struct Usb_DeviceArray {...} Usb_DeviceArray
 
 ## Overview
 
-Defines the device ID array, which is used to store the device IDs and device quantity obtained using [OH_Usb_GetDevices](capi-usb-ddk-api-h.md#oh_usb_getdevices). After using the structure, you must release the memory allocated for the device ID array. Otherwise, resource leaks may occur.
+Defines the device ID array, which is used to store the device IDs and device quantity obtained using [OH_Usb_GetDevices()](capi-usb-ddk-api-h.md#oh_usb_getdevices). After using the structure, you must release the memory allocated for the device ID array. Otherwise, resource leaks may occur.
 
 <!--Device-struct Usb_DeviceArray {...}--><!--Device-struct Usb_DeviceArray {...}-End-->
 

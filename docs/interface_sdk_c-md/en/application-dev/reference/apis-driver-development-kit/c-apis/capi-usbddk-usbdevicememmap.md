@@ -6,7 +6,7 @@ typedef struct UsbDeviceMemMap {...} UsbDeviceMemMap
 
 ## Overview
 
-Defines the device memory map created by calling [OH_Usb_CreateDeviceMemMap](capi-usb-ddk-api-h.md#oh_usb_createdevicememmap). A buffer using the device memory map can provide better data transfer performance.
+Defines the device memory map created by calling [OH_Usb_CreateDeviceMemMap()](capi-usb-ddk-api-h.md#oh_usb_createdevicememmap). A buffer using the device memory map can provide better data transfer performance.
 
 <!--Device-struct UsbDeviceMemMap {...}--><!--Device-struct UsbDeviceMemMap {...}-End-->
 

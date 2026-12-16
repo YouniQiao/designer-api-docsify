@@ -6,7 +6,7 @@ typedef struct Usb_NonRootHubArray {...} Usb_NonRootHubArray
 
 ## 概述
 
-非根集线器数组，用于存放[OH_Usb_GetNonRootHubs](capi-usb-ddk-api-h.md#oh_usb_getnonroothubs)接口获取到的非根集线器设备ID数组和数量。开发者申请非根集线器ID数组，使用完结构体后需释放申请的内存，否则会造成资源泄漏。
+非根集线器数组，用于存放[OH_Usb_GetNonRootHubs()](capi-usb-ddk-api-h.md#oh_usb_getnonroothubs)接口获取到的非根集线器设备ID数组和数量。开发者申请非根集线器ID数组，使用完结构体后需释放申请的内存，否则会造成资源泄漏。
 
 <!--Device-struct Usb_NonRootHubArray {...}--><!--Device-struct Usb_NonRootHubArray {...}-End-->
 

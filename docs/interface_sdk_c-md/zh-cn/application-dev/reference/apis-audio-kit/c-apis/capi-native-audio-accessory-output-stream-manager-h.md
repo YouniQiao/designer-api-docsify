@@ -25,9 +25,9 @@ Declare audio accessory output stream manager related interfaces.<br> The output
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
 | [typedef bool (\*OH_AudioAccessory_OpenOutputStreamCallback)(OH_AudioAccessory \*accessory, OH_Audio_AccessoryOutputStream \*stream, OH_AudioStreamInfo \*streamInfo)](#oh_audioaccessory_openoutputstreamcallback) | OH_AudioAccessory_OpenOutputStreamCallback | 音频配件打开输出流的回调函数。<br> <b>触发时机：</b>当应用播放路由到该虚拟输出配件的音频时，音频框架调用此回调。 框架传递正在打开的音频流信息，以便配件准备相应的渲染数据通路。<br> <b>使用要求：</b>在此回调中，必须调用 OH_AudioAccessoryOutputStreamManager_RegisterStartCallback、 OH_AudioAccessoryOutputStreamManager_RegisterStopCallback、 OH_AudioAccessoryOutputStreamManager_RegisterReleaseCallback、 OH_AudioAccessoryOutputStreamManager_RegisterLatencyCallback、 OH_AudioAccessoryOutputStreamManager_RegisterFramePositionCallback 和OH_AudioAccessoryOutputStreamManager_RegisterFlushCallback 注册必需的流回调。此回调是唯一允许注册回调的时机。 |
-| [typedef void (\*OH_AudioAccessory_OnOutputAuthorizationCallback)(OH_AudioAccessory \*accessory, void \*userData, OH_Audio_AccessoryOutputAuthorizationState state)](#oh_audioaccessory_onoutputauthorizationcallback) | OH_AudioAccessory_OnOutputAuthorizationCallback | 接收虚拟扬声器（输出配件）用户授权结果的回调函数。<br> <b>触发时机：</b>调用方调用[OH_AudioAccessoryManager_RequestOutputAuthorization](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_requestoutputauthorization)后， 系统异步处理用户授权。当用户授权或拒绝，或发生系统错误时，框架通过此回调返回最终状态。 |
-| [typedef bool (\*OH_Audio_AccessoryOutputStream_StartCallback)(OH_AudioAccessory \*accessory, OH_Audio_AccessoryOutputStream \*stream)](#oh_audio_accessoryoutputstream_startcallback) | OH_Audio_AccessoryOutputStream_StartCallback | 输出流启动事件回调函数。<br> <b>触发时机：</b>流成功启动并准备好读取播放音频数据后触发。 此回调返回后，可以调用[OH_Audio_AccessoryOutputStreamManager_Read](capi-native-audio-accessory-output-stream-manager-h.md#oh_audio_accessoryoutputstreammanager_read)读取播放音频数据。 |
-| [typedef bool (\*OH_Audio_AccessoryOutputStream_StopCallback)(OH_AudioAccessory \*accessory, OH_Audio_AccessoryOutputStream \*stream)](#oh_audio_accessoryoutputstream_stopcallback) | OH_Audio_AccessoryOutputStream_StopCallback | 输出流停止事件回调函数。<br> 触发时机：</b>流停止后触发。 此回调返回后，必须停止调用[OH_Audio_AccessoryOutputStreamManager_Read](capi-native-audio-accessory-output-stream-manager-h.md#oh_audio_accessoryoutputstreammanager_read)。流句柄仍然有效，可以再次启动。 |
+| [typedef void (\*OH_AudioAccessory_OnOutputAuthorizationCallback)(OH_AudioAccessory \*accessory, void \*userData, OH_Audio_AccessoryOutputAuthorizationState state)](#oh_audioaccessory_onoutputauthorizationcallback) | OH_AudioAccessory_OnOutputAuthorizationCallback | 接收虚拟扬声器（输出配件）用户授权结果的回调函数。<br> <b>触发时机：</b>调用方调用[OH_AudioAccessoryManager_RequestOutputAuthorization()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_requestoutputauthorization)后， 系统异步处理用户授权。当用户授权或拒绝，或发生系统错误时，框架通过此回调返回最终状态。 |
+| [typedef bool (\*OH_Audio_AccessoryOutputStream_StartCallback)(OH_AudioAccessory \*accessory, OH_Audio_AccessoryOutputStream \*stream)](#oh_audio_accessoryoutputstream_startcallback) | OH_Audio_AccessoryOutputStream_StartCallback | 输出流启动事件回调函数。<br> <b>触发时机：</b>流成功启动并准备好读取播放音频数据后触发。 此回调返回后，可以调用[OH_Audio_AccessoryOutputStreamManager_Read()](capi-native-audio-accessory-output-stream-manager-h.md#oh_audio_accessoryoutputstreammanager_read)读取播放音频数据。 |
+| [typedef bool (\*OH_Audio_AccessoryOutputStream_StopCallback)(OH_AudioAccessory \*accessory, OH_Audio_AccessoryOutputStream \*stream)](#oh_audio_accessoryoutputstream_stopcallback) | OH_Audio_AccessoryOutputStream_StopCallback | 输出流停止事件回调函数。<br> 触发时机：</b>流停止后触发。 此回调返回后，必须停止调用[OH_Audio_AccessoryOutputStreamManager_Read()](capi-native-audio-accessory-output-stream-manager-h.md#oh_audio_accessoryoutputstreammanager_read)。流句柄仍然有效，可以再次启动。 |
 | [typedef bool (\*OH_Audio_AccessoryOutputStream_ReleaseCallback)(OH_AudioAccessory \*accessory, OH_Audio_AccessoryOutputStream \*stream)](#oh_audio_accessoryoutputstream_releasecallback) | OH_Audio_AccessoryOutputStream_ReleaseCallback | 输出流释放事件回调函数。<br> <b>触发时机：</b>流正在被释放时触发。这是流的最后一个回调。 此回调返回后，流句柄不再有效，不得继续使用。 |
 | [typedef bool (\*OH_Audio_AccessoryOutputStream_GetLatencyCallback)(OH_AudioAccessory \*accessory, OH_Audio_AccessoryOutputStream \*stream, uint32_t \*latency)](#oh_audio_accessoryoutputstream_getlatencycallback) | OH_Audio_AccessoryOutputStream_GetLatencyCallback | 查询输出流当前时延的回调函数。<br> <b>触发时机：</b>当框架需要获取配件流上报的当前时延值时触发。 |
 | [typedef bool (\*OH_Audio_AccessoryOutputStream_GetFramePositionCallback)(OH_AudioAccessory \*accessory, OH_Audio_AccessoryOutputStream \*stream, uint64_t \*frames, int64_t \*timestamp)](#oh_audio_accessoryoutputstream_getframepositioncallback) | OH_Audio_AccessoryOutputStream_GetFramePositionCallback | 查询输出流当前帧位置的回调函数。<br> <b>触发时机：</b>当框架需要获取配件流上报的当前呈现位置时触发。 |
@@ -60,7 +60,7 @@ enum OH_Audio_AccessoryOutputAuthorizationState
 
 | 枚举项 | 描述 |
 | -- | -- |
-| OH_AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_AUTHORIZED = 0 | 用户已授权虚拟扬声器。调用方可调用[OH_AudioAccessoryManager_Connected](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_connected)使配件上线。<br>**起始版本：** 26.1.0<br><!--Device-OH_AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_AUTHORIZED = 0--><!--Device-OH_AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_AUTHORIZED = 0-End--> |
+| OH_AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_AUTHORIZED = 0 | 用户已授权虚拟扬声器。调用方可调用[OH_AudioAccessoryManager_Connected()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_connected)使配件上线。<br>**起始版本：** 26.1.0<br><!--Device-OH_AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_AUTHORIZED = 0--><!--Device-OH_AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_AUTHORIZED = 0-End--> |
 | OH_AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_DENIED = 1 | 用户拒绝授权。配件不得上线。调用方可再次请求授权。<br>**起始版本：** 26.1.0<br><!--Device-OH_AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_DENIED = 1--><!--Device-OH_AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_DENIED = 1-End--> |
 | OH_AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_FAILED = 2 | 因系统内部错误（如音频服务错误）导致授权失败。调用方可重试。<br>**起始版本：** 26.1.0<br><!--Device-OH_AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_FAILED = 2--><!--Device-OH_AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_FAILED = 2-End--> |
 
@@ -99,7 +99,7 @@ typedef bool (*OH_AudioAccessory_OpenOutputStreamCallback)(OH_AudioAccessory *ac
 
 **参考：**
 
-[OH_Audio_AccessoryOutputStreamManager_RegisterStartCallback](capi-native-audio-accessory-output-stream-manager-h.md#oh_audio_accessoryoutputstreammanager_registerstartcallback)
+[OH_Audio_AccessoryOutputStreamManager_RegisterStartCallback()](capi-native-audio-accessory-output-stream-manager-h.md#oh_audio_accessoryoutputstreammanager_registerstartcallback)
 
 
 ### OH_AudioAccessory_OnOutputAuthorizationCallback()
@@ -110,7 +110,7 @@ typedef void (*OH_AudioAccessory_OnOutputAuthorizationCallback)(OH_AudioAccessor
 
 **描述：**
 
-接收虚拟扬声器（输出配件）用户授权结果的回调函数。<br> <b>触发时机：</b>调用方调用[OH_AudioAccessoryManager_RequestOutputAuthorization](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_requestoutputauthorization)后， 系统异步处理用户授权。当用户授权或拒绝，或发生系统错误时，框架通过此回调返回最终状态。
+接收虚拟扬声器（输出配件）用户授权结果的回调函数。<br> <b>触发时机：</b>调用方调用[OH_AudioAccessoryManager_RequestOutputAuthorization()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_requestoutputauthorization)后， 系统异步处理用户授权。当用户授权或拒绝，或发生系统错误时，框架通过此回调返回最终状态。
 
 <!--Device-typedef void (*OH_AudioAccessory_OnOutputAuthorizationCallback)(OH_AudioAccessory *accessory, void *userData, OH_Audio_AccessoryOutputAuthorizationState state)--><!--Device-typedef void (*OH_AudioAccessory_OnOutputAuthorizationCallback)(OH_AudioAccessory *accessory, void *userData, OH_Audio_AccessoryOutputAuthorizationState state)-End-->
 
@@ -123,8 +123,8 @@ typedef void (*OH_AudioAccessory_OnOutputAuthorizationCallback)(OH_AudioAccessor
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_AudioAccessory](capi-ohaudio-oh-audioaccessory.md) \*accessory | [in] 正在授权的音频配件。 |
-| void \*userData | [in] 请求授权时通过[OH_AudioAccessoryManager_RequestOutputAuthorization](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_requestoutputauthorization)传入的用户数据指针。 |
-| [OH_Audio_AccessoryOutputAuthorizationState](capi-native-audio-accessory-output-stream-manager-h.md#oh_audio_accessoryoutputauthorizationstate) state | [in] 最终授权状态。仅当状态为AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_AUTHORIZED时， 调用方才被允许调用[OH_AudioAccessoryManager_Connected](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_connected)。 |
+| void \*userData | [in] 请求授权时通过[OH_AudioAccessoryManager_RequestOutputAuthorization()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_requestoutputauthorization)传入的用户数据指针。 |
+| [OH_Audio_AccessoryOutputAuthorizationState](capi-native-audio-accessory-output-stream-manager-h.md#oh_audio_accessoryoutputauthorizationstate) state | [in] 最终授权状态。仅当状态为AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_AUTHORIZED时， 调用方才被允许调用[OH_AudioAccessoryManager_Connected()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_connected)。 |
 
 ### OH_Audio_AccessoryOutputStream_StartCallback()
 
@@ -134,7 +134,7 @@ typedef bool (*OH_Audio_AccessoryOutputStream_StartCallback)(OH_AudioAccessory *
 
 **描述：**
 
-输出流启动事件回调函数。<br> <b>触发时机：</b>流成功启动并准备好读取播放音频数据后触发。 此回调返回后，可以调用[OH_Audio_AccessoryOutputStreamManager_Read](capi-native-audio-accessory-output-stream-manager-h.md#oh_audio_accessoryoutputstreammanager_read)读取播放音频数据。
+输出流启动事件回调函数。<br> <b>触发时机：</b>流成功启动并准备好读取播放音频数据后触发。 此回调返回后，可以调用[OH_Audio_AccessoryOutputStreamManager_Read()](capi-native-audio-accessory-output-stream-manager-h.md#oh_audio_accessoryoutputstreammanager_read)读取播放音频数据。
 
 <!--Device-typedef bool (*OH_Audio_AccessoryOutputStream_StartCallback)(OH_AudioAccessory *accessory, OH_Audio_AccessoryOutputStream *stream)--><!--Device-typedef bool (*OH_Audio_AccessoryOutputStream_StartCallback)(OH_AudioAccessory *accessory, OH_Audio_AccessoryOutputStream *stream)-End-->
 
@@ -163,7 +163,7 @@ typedef bool (*OH_Audio_AccessoryOutputStream_StopCallback)(OH_AudioAccessory *a
 
 **描述：**
 
-输出流停止事件回调函数。<br> 触发时机：</b>流停止后触发。 此回调返回后，必须停止调用[OH_Audio_AccessoryOutputStreamManager_Read](capi-native-audio-accessory-output-stream-manager-h.md#oh_audio_accessoryoutputstreammanager_read)。流句柄仍然有效，可以再次启动。
+输出流停止事件回调函数。<br> 触发时机：</b>流停止后触发。 此回调返回后，必须停止调用[OH_Audio_AccessoryOutputStreamManager_Read()](capi-native-audio-accessory-output-stream-manager-h.md#oh_audio_accessoryoutputstreammanager_read)。流句柄仍然有效，可以再次启动。
 
 <!--Device-typedef bool (*OH_Audio_AccessoryOutputStream_StopCallback)(OH_AudioAccessory *accessory, OH_Audio_AccessoryOutputStream *stream)--><!--Device-typedef bool (*OH_Audio_AccessoryOutputStream_StopCallback)(OH_AudioAccessory *accessory, OH_Audio_AccessoryOutputStream *stream)-End-->
 

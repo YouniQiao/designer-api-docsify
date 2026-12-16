@@ -49,8 +49,8 @@ The file declares the window management APIs. You can use the APIs to set and ob
 | [int32_t OH_WindowManager_FrameMetrics_GetTotalDuration(const OH_WindowManager_FrameMetrics \*metrics, uint64_t \*duration)](#oh_windowmanager_framemetrics_gettotalduration) | - | Get the total time for this frame took to render and be issued to the display subsystem. |
 | [int32_t OH_WindowManager_FrameMetrics_GetAnimationDuration(const OH_WindowManager_FrameMetrics \*metrics, uint64_t \*duration)](#oh_windowmanager_framemetrics_getanimationduration) | - | Get the time for elapsed issuing animation callbacks in one frame. |
 | [int32_t OH_WindowManager_FrameMetrics_GetIntendedVsyncTimestamp(const OH_WindowManager_FrameMetrics \*metrics, uint64_t \*timestamp)](#oh_windowmanager_framemetrics_getintendedvsynctimestamp) | - | Get the intended start point for the frame. |
-| [int32_t OH_WindowManager_RegisterFrameMetricsMeasuredCallback(int32_t windowId, OH_WindowManager_FrameMetricsMeasuredCallback callback)](#oh_windowmanager_registerframemetricsmeasuredcallback) | - | Registers a callback for window frame metric change events. This API depends on the loading of the window page content. That is, this API can be called only after the **<br>loadContent()** or **setUIContent()** API in ArkTS takes effect. The callback is triggered only when the client UI content is redrawn (for example, page switching, interaction with responsive components, or background color and opacity setting). To cancel the registration, call the [OH_WindowManager_UnregisterFrameMetricsMeasuredCallback](capi-oh-window-h.md#oh_windowmanager_unregisterframemetricsmeasuredcallback) API. |
-| [int32_t OH_WindowManager_UnregisterFrameMetricsMeasuredCallback(int32_t windowId, OH_WindowManager_FrameMetricsMeasuredCallback callback)](#oh_windowmanager_unregisterframemetricsmeasuredcallback) | - | Unregisters the callback for window frame metric change events. This API depends on the loading of the window page content. That is, this API can be called only after the **<br>loadContent()** or **setUIContent()** API in ArkTS takes effect. To register such a callback, call the [OH_WindowManager_RegisterFrameMetricsMeasuredCallback](capi-oh-window-h.md#oh_windowmanager_registerframemetricsmeasuredcallback) API. |
+| [int32_t OH_WindowManager_RegisterFrameMetricsMeasuredCallback(int32_t windowId, OH_WindowManager_FrameMetricsMeasuredCallback callback)](#oh_windowmanager_registerframemetricsmeasuredcallback) | - | Registers a callback for window frame metric change events. This API depends on the loading of the window page content. That is, this API can be called only after the **<br>loadContent()** or **setUIContent()** API in ArkTS takes effect. The callback is triggered only when the client UI content is redrawn (for example, page switching, interaction with responsive components, or background color and opacity setting). To cancel the registration, call the [OH_WindowManager_UnregisterFrameMetricsMeasuredCallback()](capi-oh-window-h.md#oh_windowmanager_unregisterframemetricsmeasuredcallback) API. |
+| [int32_t OH_WindowManager_UnregisterFrameMetricsMeasuredCallback(int32_t windowId, OH_WindowManager_FrameMetricsMeasuredCallback callback)](#oh_windowmanager_unregisterframemetricsmeasuredcallback) | - | Unregisters the callback for window frame metric change events. This API depends on the loading of the window page content. That is, this API can be called only after the **<br>loadContent()** or **setUIContent()** API in ArkTS takes effect. To register such a callback, call the [OH_WindowManager_RegisterFrameMetricsMeasuredCallback()](capi-oh-window-h.md#oh_windowmanager_registerframemetricsmeasuredcallback) API. |
 | [int32_t OH_WindowManager_DensityInfo_GetDefaultDensity(const OH_WindowManager_DensityInfo\* info, float\* density)](#oh_windowmanager_densityinfo_getdefaultdensity) | - | Gets the system default display size scaling factor of the screen where the window is located. |
 | [int32_t OH_WindowManager_DensityInfo_GetSystemDensity(const OH_WindowManager_DensityInfo\* info, float\* density)](#oh_windowmanager_densityinfo_getsystemdensity) | - | Gets the system display size scaling factor of the screen where the window is located. |
 | [int32_t OH_WindowManager_DensityInfo_GetCustomDensity(const OH_WindowManager_DensityInfo\* info, float\* density)](#oh_windowmanager_densityinfo_getcustomdensity) | - | Gets the custom display size scaling factor of the window. |
@@ -463,7 +463,7 @@ Obtains the snapshot of a window.
 | Parameter | Description |
 | -- | -- |
 | int32_t windowId | Window ID. The default value is **0**. The value is an integer. If the window ID is invalid or the window has been destroyed, you cannot obtain the window snapshot. To successfully obtain a snapshot, a valid window ID is required. You can obtain a valid window ID by calling the ArkTS API getWindowProperties() on the window object |
-| [OH_PixelmapNative](../../apis-input-kit/c-apis/capi-input-oh-pixelmapnative.md)\* pixelMap | Pointer to the snapshot. |
+| [OH_PixelmapNative](capi-windowmanager-oh-pixelmapnative.md)\* pixelMap | Pointer to the snapshot. |
 
 **Returns**:
 
@@ -521,7 +521,7 @@ Releases the memory occupied by a window layout information array.
 
 | Parameter | Description |
 | -- | -- |
-| [WindowManager_Rect](capi-windowmanager-windowmanager-rect.md)\* windowLayoutInfoList | Pointer to the layout information array of all windows visible on the display. You can obtain the array pointer by calling [OH_WindowManager_GetAllWindowLayoutInfoList](capi-oh-window-h.md#oh_windowmanager_getallwindowlayoutinfolist). |
+| [WindowManager_Rect](capi-windowmanager-windowmanager-rect.md)\* windowLayoutInfoList | Pointer to the layout information array of all windows visible on the display. You can obtain the array pointer by calling [OH_WindowManager_GetAllWindowLayoutInfoList()](capi-oh-window-h.md#oh_windowmanager_getallwindowlayoutinfolist). |
 
 ### OH_WindowManager_InjectTouchEvent()
 
@@ -627,7 +627,7 @@ Defines the callback used for receiving the main window screenshot list.
 
 | Parameter | Description |
 | -- | -- |
-| [const OH_PixelmapNative](../../apis-input-kit/c-apis/capi-input-oh-pixelmapnative.md)\*\* snapshotPixelMapList | Double pointer to the list of window screenshots. |
+| [const OH_PixelmapNative](capi-windowmanager-oh-pixelmapnative.md)\*\* snapshotPixelMapList | Double pointer to the list of window screenshots. |
 | size_t snapshotListSize | Size of the window screenshot list. |
 
 ### OH_WindowManager_GetMainWindowSnapshot()
@@ -683,7 +683,7 @@ Releases the memory used by the main window screenshot list.
 
 | Parameter | Description |
 | -- | -- |
-| [const OH_PixelmapNative](../../apis-input-kit/c-apis/capi-input-oh-pixelmapnative.md)\* snapshotPixelMapList | Pointer to the list of window screenshots. |
+| [const OH_PixelmapNative](capi-windowmanager-oh-pixelmapnative.md)\* snapshotPixelMapList | Pointer to the list of window screenshots. |
 
 ### OH_WindowManager_LockCursor()
 
@@ -957,7 +957,7 @@ int32_t OH_WindowManager_RegisterFrameMetricsMeasuredCallback(int32_t windowId, 
 
 **Description**
 
-Registers a callback for window frame metric change events. This API depends on the loading of the window page content. That is, this API can be called only after the **<br>loadContent()** or **setUIContent()** API in ArkTS takes effect. The callback is triggered only when the client UI content is redrawn (for example, page switching, interaction with responsive components, or background color and opacity setting). To cancel the registration, call the [OH_WindowManager_UnregisterFrameMetricsMeasuredCallback](capi-oh-window-h.md#oh_windowmanager_unregisterframemetricsmeasuredcallback) API.
+Registers a callback for window frame metric change events. This API depends on the loading of the window page content. That is, this API can be called only after the **<br>loadContent()** or **setUIContent()** API in ArkTS takes effect. The callback is triggered only when the client UI content is redrawn (for example, page switching, interaction with responsive components, or background color and opacity setting). To cancel the registration, call the [OH_WindowManager_UnregisterFrameMetricsMeasuredCallback()](capi-oh-window-h.md#oh_windowmanager_unregisterframemetricsmeasuredcallback) API.
 
 <!--Device-int32_t OH_WindowManager_RegisterFrameMetricsMeasuredCallback(int32_t windowId, OH_WindowManager_FrameMetricsMeasuredCallback callback)--><!--Device-int32_t OH_WindowManager_RegisterFrameMetricsMeasuredCallback(int32_t windowId, OH_WindowManager_FrameMetricsMeasuredCallback callback)-End-->
 
@@ -986,7 +986,7 @@ int32_t OH_WindowManager_UnregisterFrameMetricsMeasuredCallback(int32_t windowId
 
 **Description**
 
-Unregisters the callback for window frame metric change events. This API depends on the loading of the window page content. That is, this API can be called only after the **<br>loadContent()** or **setUIContent()** API in ArkTS takes effect. To register such a callback, call the [OH_WindowManager_RegisterFrameMetricsMeasuredCallback](capi-oh-window-h.md#oh_windowmanager_registerframemetricsmeasuredcallback) API.
+Unregisters the callback for window frame metric change events. This API depends on the loading of the window page content. That is, this API can be called only after the **<br>loadContent()** or **setUIContent()** API in ArkTS takes effect. To register such a callback, call the [OH_WindowManager_RegisterFrameMetricsMeasuredCallback()](capi-oh-window-h.md#oh_windowmanager_registerframemetricsmeasuredcallback) API.
 
 <!--Device-int32_t OH_WindowManager_UnregisterFrameMetricsMeasuredCallback(int32_t windowId, OH_WindowManager_FrameMetricsMeasuredCallback callback)--><!--Device-int32_t OH_WindowManager_UnregisterFrameMetricsMeasuredCallback(int32_t windowId, OH_WindowManager_FrameMetricsMeasuredCallback callback)-End-->
 

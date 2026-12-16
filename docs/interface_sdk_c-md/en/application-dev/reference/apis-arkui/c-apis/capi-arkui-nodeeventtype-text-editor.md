@@ -46,7 +46,7 @@ NODE_TEXT_EDITOR_ON_PASTE
 
 **Description**
 
-Event triggered when the **TextEditor** component pastes content. <br>The system determines whether to intercept the default behavior of the component based on the return value of the callback function. <br>You can use [OH_ArkUI_NodeEvent_SetReturnNumberValue](capi-native-node-h.md#oh_arkui_nodeevent_setreturnnumbervalue) to set the return value. <br>**value.i32**: whether to intercept the default behavior of the component, with the index of **0**. <br>**0**: not intercept. **1**: intercept.
+Event triggered when the **TextEditor** component pastes content. <br>The system determines whether to intercept the default behavior of the component based on the return value of the callback function. <br>You can use [OH_ArkUI_NodeEvent_SetReturnNumberValue()](capi-native-node-h.md#oh_arkui_nodeevent_setreturnnumbervalue) to set the return value. <br>**value.i32**: whether to intercept the default behavior of the component, with the index of **0**. <br>**0**: not intercept. **1**: intercept.
 
 <!--Device-NODE_TEXT_EDITOR_ON_PASTE--><!--Device-NODE_TEXT_EDITOR_ON_PASTE-End-->
 
@@ -88,7 +88,7 @@ NODE_TEXT_EDITOR_ON_CUT
 
 **Description**
 
-Event triggered when the **TextEditor** component cuts content. <br>The system determines whether to intercept the default behavior of the component based on the return value of the callback function. <br>You can use [OH_ArkUI_NodeEvent_SetReturnNumberValue](capi-native-node-h.md#oh_arkui_nodeevent_setreturnnumbervalue) to set the return value. <br>**value.i32**: whether to intercept the default behavior of the component, with the index of **0**. <br>**0**: not intercept. **1**: intercept.
+Event triggered when the **TextEditor** component cuts content. <br>The system determines whether to intercept the default behavior of the component based on the return value of the callback function. <br>You can use [OH_ArkUI_NodeEvent_SetReturnNumberValue()](capi-native-node-h.md#oh_arkui_nodeevent_setreturnnumbervalue) to set the return value. <br>**value.i32**: whether to intercept the default behavior of the component, with the index of **0**. <br>**0**: not intercept. **1**: intercept.
 
 <!--Device-NODE_TEXT_EDITOR_ON_CUT--><!--Device-NODE_TEXT_EDITOR_ON_CUT-End-->
 
@@ -102,7 +102,7 @@ NODE_TEXT_EDITOR_ON_COPY
 
 **Description**
 
-Event triggered when the **TextEditor** component copies content. <br>The system determines whether to intercept the default behavior of the component based on the return value of the callback function. <br>You can use [OH_ArkUI_NodeEvent_SetReturnNumberValue](capi-native-node-h.md#oh_arkui_nodeevent_setreturnnumbervalue) to set the return value. <br>**value.i32**: whether to intercept the default behavior of the component, with the index of **0**. <br>**0**: not intercept. **1**: intercept.
+Event triggered when the **TextEditor** component copies content. <br>The system determines whether to intercept the default behavior of the component based on the return value of the callback function. <br>You can use [OH_ArkUI_NodeEvent_SetReturnNumberValue()](capi-native-node-h.md#oh_arkui_nodeevent_setreturnnumbervalue) to set the return value. <br>**value.i32**: whether to intercept the default behavior of the component, with the index of **0**. <br>**0**: not intercept. **1**: intercept.
 
 <!--Device-NODE_TEXT_EDITOR_ON_COPY--><!--Device-NODE_TEXT_EDITOR_ON_COPY-End-->
 
@@ -116,7 +116,7 @@ NODE_TEXT_EDITOR_ON_WILL_CHANGE
 
 **Description**
 
-Event triggered when the **TextEditor** component is about to change the content. <br>This callback is triggered before any operation that causes a text content change takes effect. You can determine whether to intercept the content change based on the information in the callback event. <br>When the event callback occurs, you can obtain the [OH_ArkUI_TextEditorChangeEvent](capi-arkui-nativemodule-oh-arkui-texteditorchangeevent.md) object from the [ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md) object by calling [OH_ArkUI_NodeEvent_GetTextEditorOnWillChangeEvent](capi-native-node-h.md#oh_arkui_nodeevent_gettexteditoronwillchangeevent). <br>Then, you can use the **OH_ArkUI_TextEditorChangeEvent_***XXX* series APIs to obtain more information from this object. <br>The system determines whether the current content can be changed based on the return value of the callback function. <br>You can use [OH_ArkUI_NodeEvent_SetReturnNumberValue](capi-native-node-h.md#oh_arkui_nodeevent_setreturnnumbervalue) to set the return value. <br>**value.i32** whose **index** is set to **0** indicates whether the current content can be changed. **0**: The content cannot be changed. **1**: The content can be changed.
+Event triggered when the **TextEditor** component is about to change the content. <br>This callback is triggered before any operation that causes a text content change takes effect. You can determine whether to intercept the content change based on the information in the callback event. <br>When the event callback occurs, you can obtain the [OH_ArkUI_TextEditorChangeEvent](capi-arkui-nativemodule-oh-arkui-texteditorchangeevent.md) object from the [ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md) object by calling [OH_ArkUI_NodeEvent_GetTextEditorOnWillChangeEvent()](capi-native-node-h.md#oh_arkui_nodeevent_gettexteditoronwillchangeevent). <br>Then, you can use the **OH_ArkUI_TextEditorChangeEvent_***XXX* series APIs to obtain more information from this object. <br>The system determines whether the current content can be changed based on the return value of the callback function. <br>You can use [OH_ArkUI_NodeEvent_SetReturnNumberValue()](capi-native-node-h.md#oh_arkui_nodeevent_setreturnnumbervalue) to set the return value. <br>**value.i32** whose **index** is set to **0** indicates whether the current content can be changed. **0**: The content cannot be changed. **1**: The content can be changed.
 
 <!--Device-NODE_TEXT_EDITOR_ON_WILL_CHANGE--><!--Device-NODE_TEXT_EDITOR_ON_WILL_CHANGE-End-->
 
@@ -172,7 +172,7 @@ NODE_TEXT_EDITOR_ON_INPUT_FILTER_ERROR = 22011
 
 **Description**
 
-Event triggered when input characters are rejected by the inputFilter regex of the **TextEditor** component. <br>This event is effective only in spanString mode. <br>The event is triggered only when the onInputFilterError callback has been registered and input characters are rejected by the inputFilter regex. <br>When the event callback occurs, you can obtain the rejected characters from the [ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md) object by calling [OH_ArkUI_NodeEvent_GetStringAsyncEvent](capi-native-node-h.md#oh_arkui_nodeevent_getstringasyncevent). <br>The **ArkUI_StringAsyncEvent.pStr** field contains the rejected characters as a UTF-8 string.
+Event triggered when input characters are rejected by the inputFilter regex of the **TextEditor** component. <br>This event is effective only in spanString mode. <br>The event is triggered only when the onInputFilterError callback has been registered and input characters are rejected by the inputFilter regex. <br>When the event callback occurs, you can obtain the rejected characters from the [ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md) object by calling [OH_ArkUI_NodeEvent_GetStringAsyncEvent()](capi-native-node-h.md#oh_arkui_nodeevent_getstringasyncevent). <br>The **ArkUI_StringAsyncEvent.pStr** field contains the rejected characters as a UTF-8 string.
 
 <!--Device-NODE_TEXT_EDITOR_ON_INPUT_FILTER_ERROR = 22011--><!--Device-NODE_TEXT_EDITOR_ON_INPUT_FILTER_ERROR = 22011-End-->
 

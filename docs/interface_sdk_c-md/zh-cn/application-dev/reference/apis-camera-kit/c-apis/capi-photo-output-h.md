@@ -19,7 +19,7 @@
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
 | [PhotoOutput_Callbacks](capi-oh-camera-photooutput-callbacks.md) | PhotoOutput_Callbacks | 拍照输出的回调。 |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md) | Camera_PhotoOutput | 拍照输出对象。<br> 可以使用[OH_CameraManager_CreatePhotoOutput](capi-camera-manager-h.md#oh_cameramanager_createphotooutput)方法创建指针。 |
+| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md) | Camera_PhotoOutput | 拍照输出对象。<br> 可以使用[OH_CameraManager_CreatePhotoOutput()](capi-camera-manager-h.md#oh_cameramanager_createphotooutput)方法创建指针。 |
 | [OH_Camera_PhotoCaptureSettingExt](capi-oh-camera-oh-camera-photocapturesettingext.md) | OH_Camera_PhotoCaptureSettingExt | 扩展拍照设置对象（提供镜像、旋转等基础拍照配置，支持连续调节图片压缩质量）。 |
 | [OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md) | OH_Camera_C2PASignatureConfig | C2PA（Coalition for Content Provenance and Authenticity）签名配置。 |
 
@@ -56,7 +56,7 @@
 | [Camera_ErrorCode OH_PhotoOutput_UnregisterPhotoAvailableCallback(Camera_PhotoOutput\* photoOutput, OH_PhotoOutput_PhotoAvailable callback)](#oh_photooutput_unregisterphotoavailablecallback) | - | 注销输出照片可用回调。 |
 | [Camera_ErrorCode OH_PhotoOutput_RegisterPhotoAssetAvailableCallback(Camera_PhotoOutput\* photoOutput, OH_PhotoOutput_PhotoAssetAvailable callback)](#oh_photooutput_registerphotoassetavailablecallback) | - | 注册输出照片资源可用回调。 |
 | [Camera_ErrorCode OH_PhotoOutput_UnregisterPhotoAssetAvailableCallback(Camera_PhotoOutput\* photoOutput, OH_PhotoOutput_PhotoAssetAvailable callback)](#oh_photooutput_unregisterphotoassetavailablecallback) | - | 注销输出照片资源可用回调。 |
-| [Camera_ErrorCode OH_PhotoOutput_Capture(Camera_PhotoOutput\* photoOutput)](#oh_photooutput_capture) | - | 拍摄照片。 <br>必须在[OH_PreviewOutput_Release](capi-preview-output-h.md#oh_previewoutput_release)之前调用，否则会导致无法拍照。 |
+| [Camera_ErrorCode OH_PhotoOutput_Capture(Camera_PhotoOutput\* photoOutput)](#oh_photooutput_capture) | - | 拍摄照片。 <br>必须在[OH_PreviewOutput_Release()](capi-preview-output-h.md#oh_previewoutput_release)之前调用，否则会导致无法拍照。 |
 | [Camera_ErrorCode OH_PhotoOutput_Capture_WithCaptureSetting(Camera_PhotoOutput\* photoOutput, Camera_PhotoCaptureSetting setting)](#oh_photooutput_capture_withcapturesetting) | - | 使用捕获设置捕获拍照。 |
 | [Camera_ErrorCode OH_PhotoOutput_Release(Camera_PhotoOutput\* photoOutput)](#oh_photooutput_release) | - | 释放拍照输出。 |
 | [Camera_ErrorCode OH_PhotoOutput_IsMirrorSupported(Camera_PhotoOutput\* photoOutput, bool\* isSupported)](#oh_photooutput_ismirrorsupported) | - | 检查是否支持镜像拍照。 |
@@ -79,11 +79,11 @@
 | [Camera_ErrorCode OH_PhotoOutput_IsAutoAuxiliaryPhotoDeliverySupported(const Camera_PhotoOutput\* photoOutput, OH_Camera_AuxiliaryPhotoType auxPhotoType, bool\* isSupported)](#oh_photooutput_isautoauxiliaryphotodeliverysupported) | - | 检查设备是否支持拍照自动输出辅助图。 |
 | [Camera_ErrorCode OH_PhotoOutput_SetAutoAuxiliaryPhotosDeliveryEnabled(Camera_PhotoOutput\* photoOutput, const OH_Camera_AuxiliaryPhotoType\* auxPhotoTypes, uint32_t size, bool enable)](#oh_photooutput_setautoauxiliaryphotosdeliveryenabled) | - | 启用或禁用拍照自动回传指定类型的辅助图。 |
 | [Camera_ErrorCode OH_PhotoOutput_IsC2PASignatureSupported(const Camera_PhotoOutput\* photoOutput, bool\* isSupported)](#oh_photooutput_isc2pasignaturesupported) | - | 检查是否支持C2PA签名。 |
-| [OH_Camera_C2PASignatureConfig\* OH_Camera_C2PASignatureConfig_Create(void)](#oh_camera_c2pasignatureconfig_create) | - | 创建[OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md)实例。 通过调用[OH_Camera_C2PASignatureConfig_Destroy](capi-photo-output-h.md#oh_camera_c2pasignatureconfig_destroy)销毁C2PA签名配置。 |
+| [OH_Camera_C2PASignatureConfig\* OH_Camera_C2PASignatureConfig_Create(void)](#oh_camera_c2pasignatureconfig_create) | - | 创建[OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md)实例。 通过调用[OH_Camera_C2PASignatureConfig_Destroy()](capi-photo-output-h.md#oh_camera_c2pasignatureconfig_destroy)销毁C2PA签名配置。 |
 | [void OH_Camera_C2PASignatureConfig_Destroy(OH_Camera_C2PASignatureConfig\* config)](#oh_camera_c2pasignatureconfig_destroy) | - | 销毁[OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md)实例。 |
 | [Camera_ErrorCode OH_Camera_C2PASignatureConfig_SetAuthorName(OH_Camera_C2PASignatureConfig\* config, const char\* authorName)](#oh_camera_c2pasignatureconfig_setauthorname) | - | 设置C2PA签名配置中的作者名称。 |
 | [Camera_ErrorCode OH_Camera_C2PASignatureConfig_SetAuthorID(OH_Camera_C2PASignatureConfig\* config, const char\* authorID)](#oh_camera_c2pasignatureconfig_setauthorid) | - | 设置C2PA签名配置中的作者ID。 |
-| [Camera_ErrorCode OH_PhotoOutput_ConfigureC2PASignature(Camera_PhotoOutput\* photoOutput, bool enableC2PA, OH_Camera_C2PASignatureConfig\* config)](#oh_photooutput_configurec2pasignature) | - | 配置C2PA签名设置。该函数用于启用或禁用C2PA签名，并可选地设置C2PA签名的作者信息。<br> 调用该函数前，需先通过[OH_PhotoOutput_IsC2PASignatureSupported](capi-photo-output-h.md#oh_photooutput_isc2pasignaturesupported)检查是否支持C2PA签名。 |
+| [Camera_ErrorCode OH_PhotoOutput_ConfigureC2PASignature(Camera_PhotoOutput\* photoOutput, bool enableC2PA, OH_Camera_C2PASignatureConfig\* config)](#oh_photooutput_configurec2pasignature) | - | 配置C2PA签名设置。该函数用于启用或禁用C2PA签名，并可选地设置C2PA签名的作者信息。<br> 调用该函数前，需先通过[OH_PhotoOutput_IsC2PASignatureSupported()](capi-photo-output-h.md#oh_photooutput_isc2pasignaturesupported)检查是否支持C2PA签名。 |
 
 ## 函数说明
 
@@ -874,7 +874,7 @@ Camera_ErrorCode OH_PhotoOutput_Capture(Camera_PhotoOutput* photoOutput)
 
 **描述：**
 
-拍摄照片。 <br>必须在[OH_PreviewOutput_Release](capi-preview-output-h.md#oh_previewoutput_release)之前调用，否则会导致无法拍照。
+拍摄照片。 <br>必须在[OH_PreviewOutput_Release()](capi-preview-output-h.md#oh_previewoutput_release)之前调用，否则会导致无法拍照。
 
 <!--Device-Camera_ErrorCode OH_PhotoOutput_Capture(Camera_PhotoOutput* photoOutput)--><!--Device-Camera_ErrorCode OH_PhotoOutput_Capture(Camera_PhotoOutput* photoOutput)-End-->
 
@@ -1540,7 +1540,7 @@ OH_Camera_C2PASignatureConfig* OH_Camera_C2PASignatureConfig_Create(void)
 
 **描述：**
 
-创建[OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md)实例。 通过调用[OH_Camera_C2PASignatureConfig_Destroy](capi-photo-output-h.md#oh_camera_c2pasignatureconfig_destroy)销毁C2PA签名配置。
+创建[OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md)实例。 通过调用[OH_Camera_C2PASignatureConfig_Destroy()](capi-photo-output-h.md#oh_camera_c2pasignatureconfig_destroy)销毁C2PA签名配置。
 
 <!--Device-OH_Camera_C2PASignatureConfig* OH_Camera_C2PASignatureConfig_Create(void)--><!--Device-OH_Camera_C2PASignatureConfig* OH_Camera_C2PASignatureConfig_Create(void)-End-->
 
@@ -1644,7 +1644,7 @@ Camera_ErrorCode OH_PhotoOutput_ConfigureC2PASignature(Camera_PhotoOutput* photo
 
 **描述：**
 
-配置C2PA签名设置。该函数用于启用或禁用C2PA签名，并可选地设置C2PA签名的作者信息。<br> 调用该函数前，需先通过[OH_PhotoOutput_IsC2PASignatureSupported](capi-photo-output-h.md#oh_photooutput_isc2pasignaturesupported)检查是否支持C2PA签名。
+配置C2PA签名设置。该函数用于启用或禁用C2PA签名，并可选地设置C2PA签名的作者信息。<br> 调用该函数前，需先通过[OH_PhotoOutput_IsC2PASignatureSupported()](capi-photo-output-h.md#oh_photooutput_isc2pasignaturesupported)检查是否支持C2PA签名。
 
 <!--Device-Camera_ErrorCode OH_PhotoOutput_ConfigureC2PASignature(Camera_PhotoOutput* photoOutput, bool enableC2PA, OH_Camera_C2PASignatureConfig* config)--><!--Device-Camera_ErrorCode OH_PhotoOutput_ConfigureC2PASignature(Camera_PhotoOutput* photoOutput, bool enableC2PA, OH_Camera_C2PASignatureConfig* config)-End-->
 

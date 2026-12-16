@@ -1172,3 +1172,83 @@ audioSessionManager.setMediaOutputDevice(audio.DeviceType.SPEAKER).then(() => {
   console.error(`setMediaOutputDevice Fail: ${err}`);
 });
 ```
+
+## setSystemFadeInEnabled
+
+```TypeScript
+setSystemFadeInEnabled(enabled: boolean): void
+```
+
+Enables or disables the system fade-in effect of an application when the system audio focus is paused and the playback resumes.
+
+When the audio stream is paused due to focus preemption and resumes playback after focus is restored, the system fade-in effect causes the volume to gradient from 0 to the target volume.
+
+The default value is true. After the application process is restarted, the status is reset to the default value.
+
+> **Note:** 
+> 
+> - This MPI must be called before [activateAudioSession](#activateaudiosession). This MPI takes effect only for audio streams after the AudioSession is activated.
+> - This interface takes effect only when the app is interrupted. It is used to control the fade-in effect of the app. After the app is disabled, the fade-in effect will not be generated when the app resumes playback.
+> - If [setSystemFadeInEnabled](arkts-audio-audio-audiorenderer-i.md#setsystemfadeinenabled) and this interface are invoked at the same time, the setting of [setSystemFadeInEnabled](arkts-audio-audio-audiorenderer-i.md#setsystemfadeinenabled) takes effect first.
+> - If the application has called [setVolumeWithRamp](arkts-audio-audio-audiorenderer-i.md#setvolumewithramp), the system fade-in effect is automatically disabled regardless of the value of this setting.
+> - Whether the fade-in feature is supported is determined by the system. In scenarios not supported by the system, this feature cannot be enabled even if enabled is set to true.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioSessionManager-setSystemFadeInEnabled(enabled: boolean): void--><!--Device-AudioSessionManager-setSystemFadeInEnabled(enabled: boolean): void-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Core
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| enabled | boolean | Yes | Indicates whether to enable the system fade-in effect. The value true indicates that the function is enabled, and the value false indicates that the function is disabled. The default value is true. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [6800103](../errorcode-audio.md#6800103-unsupported-state) | State error. Operation is not permitted at current state. Possible causes: The internal AudioSession object does not exist. |
+
+## setSystemFadeOutEnabled
+
+```TypeScript
+setSystemFadeOutEnabled(enabled: boolean): void
+```
+
+Enables or disables the system fade-out effect of an application when the system audio focus is interrupted or the audio stream is paused.
+
+When the audio focus is interrupted, the system fades the volume from the current value to 0 before pausing or stopping the audio stream.
+
+The default value is true. After the application process is restarted, the status is reset to the default value.
+
+> **Note:** 
+> 
+> - This MPI must be called before [activateAudioSession](#activateaudiosession). This MPI takes effect only for audio streams after the AudioSession is activated.
+> - This interface takes effect only when the app is the interrupter. It is used to control the fade-out effect of the interrupted party. Even if the interrupted party does not disable the fade effect itself, the fade effect does not occur when it is disabled.
+> - If [setSystemFadeOutEnabled](arkts-audio-audio-audiorenderer-i.md#setsystemfadeoutenabled) and this interface are invoked at the same time, the setting of [setSystemFadeOutEnabled](arkts-audio-audio-audiorenderer-i.md#setsystemfadeoutenabled) takes effect first.
+> - If the application has called [setVolumeWithRamp](arkts-audio-audio-audiorenderer-i.md#setvolumewithramp), the system fade-out effect is automatically disabled regardless of the value of this setting.
+> - Whether the fade-out feature is supported is determined by the system. In scenarios not supported by the system, this feature cannot be enabled even if enabled is set to true.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioSessionManager-setSystemFadeOutEnabled(enabled: boolean): void--><!--Device-AudioSessionManager-setSystemFadeOutEnabled(enabled: boolean): void-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Core
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| enabled | boolean | Yes | Indicates whether to enable the system fade-out effect. The value true indicates that the function is enabled, and the value false indicates that the function is disabled. The default value is true. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [6800103](../errorcode-audio.md#6800103-unsupported-state) | State error. Operation is not permitted at current state. Possible causes: The internal AudioSession object does not exist. |

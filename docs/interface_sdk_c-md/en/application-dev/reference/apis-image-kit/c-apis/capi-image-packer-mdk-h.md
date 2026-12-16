@@ -29,7 +29,7 @@ Declares APIs for encoding image into data or file.<br> The packing image data m
 | [ImagePacker_Native\* OH_ImagePacker_InitNative(napi_env env, napi_value packer)](#oh_imagepacker_initnative) | Parses an [ImagePacker_Native](capi-image-imagepacker-native-.md) object at the native layer from a JavaScript native API <b>ImagePacker</b> object. |
 | [int32_t OH_ImagePacker_PackToData(ImagePacker_Native\* native, napi_value source, ImagePacker_Opts\* opts, uint8_t\* outData, size_t\* size)](#oh_imagepacker_packtodata) | Encoding an <b>ImageSource</b> or a <b>PixelMap</b> into the data with required format |
 | [int32_t OH_ImagePacker_PackToFile(ImagePacker_Native\* native, napi_value source, ImagePacker_Opts\* opts, int fd)](#oh_imagepacker_packtofile) | Encoding an <b>ImageSource</b> or a <b>PixelMap</b> into the a file with fd with required format |
-| [int32_t OH_ImagePacker_Release(ImagePacker_Native\* native)](#oh_imagepacker_release) | Releases an [ImagePacker_Native](capi-image-imagepacker-native-.md) object at the native layer. Note: This API is not used to release a JavaScript native API <b>ImagePacker</b> object. It is used to release the object [ImagePacker_Native](capi-image-imagepacker-native-.md) at the native layer parsed by calling [OH_ImagePacker_InitNative](capi-image-packer-mdk-h.md#oh_imagepacker_initnative). |
+| [int32_t OH_ImagePacker_Release(ImagePacker_Native\* native)](#oh_imagepacker_release) | Releases an [ImagePacker_Native](capi-image-imagepacker-native-.md) object at the native layer. Note: This API is not used to release a JavaScript native API <b>ImagePacker</b> object. It is used to release the object [ImagePacker_Native](capi-image-imagepacker-native-.md) at the native layer parsed by calling [OH_ImagePacker_InitNative()](capi-image-packer-mdk-h.md#oh_imagepacker_initnative). |
 
 ## Function description
 
@@ -93,7 +93,7 @@ Parses an [ImagePacker_Native](capi-image-imagepacker-native-.md) object at the 
 
 **Reference**:
 
-[OH_ImagePacker_Release](capi-image-packer-mdk-h.md#oh_imagepacker_release)
+[OH_ImagePacker_Release()](capi-image-packer-mdk-h.md#oh_imagepacker_release)
 
 
 ### OH_ImagePacker_PackToData()
@@ -130,7 +130,7 @@ Encoding an <b>ImageSource</b> or a <b>PixelMap</b> into the data with required 
 
 **Reference**:
 
-[OH_ImagePacker_PackToFile](capi-image-packer-mdk-h.md#oh_imagepacker_packtofile)
+[OH_ImagePacker_PackToFile()](capi-image-packer-mdk-h.md#oh_imagepacker_packtofile)
 
 
 ### OH_ImagePacker_PackToFile()
@@ -166,7 +166,7 @@ Encoding an <b>ImageSource</b> or a <b>PixelMap</b> into the a file with fd with
 
 **Reference**:
 
-[OH_ImagePacker_PackToData](capi-image-packer-mdk-h.md#oh_imagepacker_packtodata)
+[OH_ImagePacker_PackToData()](capi-image-packer-mdk-h.md#oh_imagepacker_packtodata)
 
 
 ### OH_ImagePacker_Release()
@@ -177,7 +177,7 @@ int32_t OH_ImagePacker_Release(ImagePacker_Native* native)
 
 **Description**
 
-Releases an [ImagePacker_Native](capi-image-imagepacker-native-.md) object at the native layer. Note: This API is not used to release a JavaScript native API <b>ImagePacker</b> object. It is used to release the object [ImagePacker_Native](capi-image-imagepacker-native-.md) at the native layer parsed by calling [OH_ImagePacker_InitNative](capi-image-packer-mdk-h.md#oh_imagepacker_initnative).
+Releases an [ImagePacker_Native](capi-image-imagepacker-native-.md) object at the native layer. Note: This API is not used to release a JavaScript native API <b>ImagePacker</b> object. It is used to release the object [ImagePacker_Native](capi-image-imagepacker-native-.md) at the native layer parsed by calling [OH_ImagePacker_InitNative()](capi-image-packer-mdk-h.md#oh_imagepacker_initnative).
 
 <!--Device-int32_t OH_ImagePacker_Release(ImagePacker_Native* native)--><!--Device-int32_t OH_ImagePacker_Release(ImagePacker_Native* native)-End-->
 
@@ -199,7 +199,7 @@ Releases an [ImagePacker_Native](capi-image-imagepacker-native-.md) object at th
 
 **Reference**:
 
-[OH_ImagePacker_InitNative](capi-image-packer-mdk-h.md#oh_imagepacker_initnative)
+[OH_ImagePacker_InitNative()](capi-image-packer-mdk-h.md#oh_imagepacker_initnative)
 
 
 

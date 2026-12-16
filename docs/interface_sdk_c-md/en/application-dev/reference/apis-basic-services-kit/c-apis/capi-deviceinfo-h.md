@@ -646,7 +646,7 @@ Obtains the ISV distribution OS version.
 
 | Type | Description |
 | -- | -- |
-| const char \* | Returns an ISV distribution OS version. <br>If no ISV is specified, the value of [OH_GetOSFullName](capi-deviceinfo-h.md#oh_getosfullname) is returned. |
+| const char \* | Returns an ISV distribution OS version. <br>If no ISV is specified, the value of [OH_GetOSFullName()](capi-deviceinfo-h.md#oh_getosfullname) is returned. |
 
 ### OH_GetDistributionOSApiVersion()
 
@@ -668,7 +668,7 @@ Obtains the ISV distribution OS API version.
 
 | Type | Description |
 | -- | -- |
-| int | ISV distribution OS API version. <br>If no ISV is specified, the value of [OH_GetSdkApiVersion](capi-deviceinfo-h.md#oh_getsdkapiversion) is returned. |
+| int | ISV distribution OS API version. <br>If no ISV is specified, the value of [OH_GetSdkApiVersion()](capi-deviceinfo-h.md#oh_getsdkapiversion) is returned. |
 
 ### OH_GetDistributionOSReleaseType()
 
@@ -690,7 +690,7 @@ Obtains the ISV distribution OS release type.
 
 | Type | Description |
 | -- | -- |
-| const char \* | ISV distribution OS release type. <br>If no ISV is specified, the value of [OH_GetOsReleaseType](capi-deviceinfo-h.md#oh_getosreleasetype) is returned. |
+| const char \* | ISV distribution OS release type. <br>If no ISV is specified, the value of [OH_GetOsReleaseType()](capi-deviceinfo-h.md#oh_getosreleasetype) is returned. |
 
 ### OH_GetDiskSN()
 

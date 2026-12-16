@@ -144,7 +144,7 @@ Enumerates the seek modes.
 | AV_SEEK_NEXT_SYNC = 0 | sync to keyframes after the time point.<br><!--Device-AV_SEEK_NEXT_SYNC = 0--><!--Device-AV_SEEK_NEXT_SYNC = 0-End--> |
 | AV_SEEK_PREVIOUS_SYNC | sync to keyframes before the time point.<br><!--Device-AV_SEEK_PREVIOUS_SYNC--><!--Device-AV_SEEK_PREVIOUS_SYNC-End--> |
 | AV_SEEK_CLOSEST = 2 | Seeks to the frame closest to the specified position.<br>**Since**: 12<br><!--Device-AV_SEEK_CLOSEST = 2--><!--Device-AV_SEEK_CLOSEST = 2-End--> |
-| AV_SEEK_CONTINUOUS = 3 | Seeks in continuous drag mode. This mode provides a smoother drag experience, but the device must support continuous seeking for the current stream. Before using this mode, check whether continuous seeking is supported. For details, see [OH_AVPlayer_IsSeekContinuousSupported](capi-avplayer-h.md#oh_avplayer_isseekcontinuoussupported).<br>**Since**: 23<br><!--Device-AV_SEEK_CONTINUOUS = 3--><!--Device-AV_SEEK_CONTINUOUS = 3-End--> |
+| AV_SEEK_CONTINUOUS = 3 | Seeks in continuous drag mode. This mode provides a smoother drag experience, but the device must support continuous seeking for the current stream. Before using this mode, check whether continuous seeking is supported. For details, see [OH_AVPlayer_IsSeekContinuousSupported()](capi-avplayer-h.md#oh_avplayer_isseekcontinuoussupported).<br>**Since**: 23<br><!--Device-AV_SEEK_CONTINUOUS = 3--><!--Device-AV_SEEK_CONTINUOUS = 3-End--> |
 
 ### AVPlaybackSpeed
 

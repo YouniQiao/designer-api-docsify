@@ -33,8 +33,8 @@ Declares the APIs that can lock, access, and unlock a pixel map. Need link <b>li
 | Name | Description |
 | -- | -- |
 | [int32_t OH_GetImageInfo(napi_env env, napi_value value, OhosPixelMapInfo \*info)](#oh_getimageinfo) | Obtains the information about a <b>PixelMap</b> object and stores the information to the [OhosPixelMapInfo](capi-image-ohospixelmapinfo.md) struct.(Deprecated) |
-| [int32_t OH_AccessPixels(napi_env env, napi_value value, void\*\* addrPtr)](#oh_accesspixels) | Obtains the memory address of a <b>PixelMap</b> object and locks the memory.<br> After the function is executed successfully, <b>*addrPtr</b> is the memory address to be accessed. After the access operation is complete, you must use [OH_UnAccessPixels](capi-image-pixel-map-napi-h.md#oh_unaccesspixels) to unlock the memory. Otherwise, the resources in the memory cannot be released. After the memory is unlocked, its address cannot be accessed or operated.(Deprecated) |
-| [int32_t OH_UnAccessPixels(napi_env env, napi_value value)](#oh_unaccesspixels) | Unlocks the memory of a <b>PixelMap</b> object. This function is used with [OH_AccessPixels](capi-image-pixel-map-napi-h.md#oh_accesspixels) in pairs.(Deprecated) |
+| [int32_t OH_AccessPixels(napi_env env, napi_value value, void\*\* addrPtr)](#oh_accesspixels) | Obtains the memory address of a <b>PixelMap</b> object and locks the memory.<br> After the function is executed successfully, <b>*addrPtr</b> is the memory address to be accessed. After the access operation is complete, you must use [OH_UnAccessPixels()](capi-image-pixel-map-napi-h.md#oh_unaccesspixels) to unlock the memory. Otherwise, the resources in the memory cannot be released. After the memory is unlocked, its address cannot be accessed or operated.(Deprecated) |
+| [int32_t OH_UnAccessPixels(napi_env env, napi_value value)](#oh_unaccesspixels) | Unlocks the memory of a <b>PixelMap</b> object. This function is used with [OH_AccessPixels()](capi-image-pixel-map-napi-h.md#oh_accesspixels) in pairs.(Deprecated) |
 
 ## Enum type description
 
@@ -154,7 +154,7 @@ int32_t OH_AccessPixels(napi_env env, napi_value value, void** addrPtr)
 
 **Description**
 
-Obtains the memory address of a <b>PixelMap</b> object and locks the memory.<br> After the function is executed successfully, <b>*addrPtr</b> is the memory address to be accessed. After the access operation is complete, you must use [OH_UnAccessPixels](capi-image-pixel-map-napi-h.md#oh_unaccesspixels) to unlock the memory. Otherwise, the resources in the memory cannot be released. After the memory is unlocked, its address cannot be accessed or operated.
+Obtains the memory address of a <b>PixelMap</b> object and locks the memory.<br> After the function is executed successfully, <b>*addrPtr</b> is the memory address to be accessed. After the access operation is complete, you must use [OH_UnAccessPixels()](capi-image-pixel-map-napi-h.md#oh_unaccesspixels) to unlock the memory. Otherwise, the resources in the memory cannot be released. After the memory is unlocked, its address cannot be accessed or operated.
 
 <!--Device-int32_t OH_AccessPixels(napi_env env, napi_value value, void** addrPtr)--><!--Device-int32_t OH_AccessPixels(napi_env env, napi_value value, void** addrPtr)-End-->
 
@@ -191,7 +191,7 @@ int32_t OH_UnAccessPixels(napi_env env, napi_value value)
 
 **Description**
 
-Unlocks the memory of a <b>PixelMap</b> object. This function is used with [OH_AccessPixels](capi-image-pixel-map-napi-h.md#oh_accesspixels) in pairs.
+Unlocks the memory of a <b>PixelMap</b> object. This function is used with [OH_AccessPixels()](capi-image-pixel-map-napi-h.md#oh_accesspixels) in pairs.
 
 <!--Device-int32_t OH_UnAccessPixels(napi_env env, napi_value value)--><!--Device-int32_t OH_UnAccessPixels(napi_env env, napi_value value)-End-->
 

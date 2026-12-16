@@ -6,7 +6,7 @@ struct OhosImageSourceUpdateData {...}
 
 ## Overview
 
-Defines the update data of the image source. It is obtained by calling [OH_ImageSource_UpdateData](capi-image-source-mdk-h.md#oh_imagesource_updatedata).
+Defines the update data of the image source. It is obtained by calling [OH_ImageSource_UpdateData()](capi-image-source-mdk-h.md#oh_imagesource_updatedata).
 
 <!--Device-struct OhosImageSourceUpdateData {...}--><!--Device-struct OhosImageSourceUpdateData {...}-End-->
 

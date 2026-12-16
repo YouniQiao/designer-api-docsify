@@ -51,7 +51,7 @@ Creates a digest context based on the given algorithm name.
 
 **Since**: 12
 
-**Resource release**: [OH_DigestCrypto_Destroy](#oh_digestcrypto_destroy)
+**Resource release**: [OH_DigestCrypto_Destroy()](#oh_digestcrypto_destroy)
 
 **Parameters**:
 
@@ -68,7 +68,7 @@ Creates a digest context based on the given algorithm name.
 
 **Reference**:
 
-[OH_CryptoDigest_Update](capi-crypto-digest-h.md#oh_cryptodigest_update)
+[OH_CryptoDigest_Update()](capi-crypto-digest-h.md#oh_cryptodigest_update)
 
 
 ### OH_CryptoDigest_Update()
@@ -102,7 +102,7 @@ Updates MD data.
 
 **Reference**:
 
-[OH_CryptoDigest_Final](capi-crypto-digest-h.md#oh_cryptodigest_final)
+[OH_CryptoDigest_Final()](capi-crypto-digest-h.md#oh_cryptodigest_final)
 
 
 ### OH_CryptoDigest_Final()
@@ -121,7 +121,7 @@ Finalizes the digest operation and outputs the digest result.
 
 **Since**: 12
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 

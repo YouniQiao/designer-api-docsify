@@ -9,7 +9,7 @@ import { cloudSyncManager } from '@kit.CoreFileKit';
 ## triggerCloudCheck
 
 ```TypeScript
-function triggerCloudCheck(userId: number, bundleName: string): Promise<number>
+function triggerCloudCheck(userId: number, bundleName: string): Promise<void>
 ```
 
 触发指定应用的云文件校验。使用Promise异步回调。
@@ -20,7 +20,7 @@ function triggerCloudCheck(userId: number, bundleName: string): Promise<number>
 
 **Model restriction:** This API can be used only in the stage model.
 
-<!--Device-cloudSyncManager-function triggerCloudCheck(userId: int, bundleName: string): Promise<int>--><!--Device-cloudSyncManager-function triggerCloudCheck(userId: int, bundleName: string): Promise<int>-End-->
+<!--Device-cloudSyncManager-function triggerCloudCheck(userId: int, bundleName: string): Promise<void>--><!--Device-cloudSyncManager-function triggerCloudCheck(userId: int, bundleName: string): Promise<void>-End-->
 
 **System capability:** SystemCapability.FileManagement.DistributedFileService.CloudSyncManager
 
@@ -30,14 +30,14 @@ function triggerCloudCheck(userId: number, bundleName: string): Promise<number>
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| userId | number | Yes | 用户ID。<br>取值限定为整数。 |
+| userId | number | Yes | 用户ID。<br>取值需与当前用户 ID 一致。 |
 | bundleName | string | Yes | 应用包名 |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;number&gt; | Promise对象，返回API调用状态。值为**0**表示请求已接受；其他值为错误码，错误码对应信息见下方。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **Error codes:**
 

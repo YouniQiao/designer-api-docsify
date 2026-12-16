@@ -45,15 +45,15 @@
 | [int32_t OH_PixelMap_GetDensity(const NativePixelMap\* native, int32_t\* density)](#oh_pixelmap_getdensity) | 获取PixelMap对象像素密度。 |
 | [int32_t OH_PixelMap_SetDensity(const NativePixelMap\* native, int32_t density)](#oh_pixelmap_setdensity) | 设置PixelMap对象像素密度。 |
 | [int32_t OH_PixelMap_SetOpacity(const NativePixelMap\* native, float opacity)](#oh_pixelmap_setopacity) | 设置PixelMap对象的透明度。 |
-| [int32_t OH_PixelMap_Scale(const NativePixelMap\* native, float x, float y)](#oh_pixelmap_scale) | 设置PixelMap对象的缩放。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_Scale](capi-pixelmap-native-h.md#oh_pixelmapnative_scale)。 |
-| [int32_t OH_PixelMap_ScaleWithAntiAliasing(const NativePixelMap\* native, float x, float y, OH_PixelMap_AntiAliasingLevel level)](#oh_pixelmap_scalewithantialiasing) | 根据指定的缩放算法和输入的宽高对图片进行缩放。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_ScaleWithAntiAliasing](capi-pixelmap-native-h.md#oh_pixelmapnative_scalewithantialiasing)。 |
-| [int32_t OH_PixelMap_Translate(const NativePixelMap\* native, float x, float y)](#oh_pixelmap_translate) | 设置PixelMap对象的偏移。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_Translate](capi-pixelmap-native-h.md#oh_pixelmapnative_translate)。 |
-| [int32_t OH_PixelMap_Rotate(const NativePixelMap\* native, float angle)](#oh_pixelmap_rotate) | 设置PixelMap对象的旋转。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_Rotate](capi-pixelmap-native-h.md#oh_pixelmapnative_rotate)。 |
-| [int32_t OH_PixelMap_Flip(const NativePixelMap\* native, int32_t x, int32_t y)](#oh_pixelmap_flip) | 设置PixelMap对象的翻转。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_Flip](capi-pixelmap-native-h.md#oh_pixelmapnative_flip)。 |
-| [int32_t OH_PixelMap_Crop(const NativePixelMap\* native, int32_t x, int32_t y, int32_t width, int32_t height)](#oh_pixelmap_crop) | 设置PixelMap对象的裁剪。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_Crop](capi-pixelmap-native-h.md#oh_pixelmapnative_crop)。 |
-| [int32_t OH_PixelMap_GetImageInfo(const NativePixelMap\* native, OhosPixelMapInfos \*info)](#oh_pixelmap_getimageinfo) | 获取PixelMap对象图像信息。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_GetImageInfo](capi-pixelmap-native-h.md#oh_pixelmapnative_getimageinfo)。 |
+| [int32_t OH_PixelMap_Scale(const NativePixelMap\* native, float x, float y)](#oh_pixelmap_scale) | 设置PixelMap对象的缩放。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_Scale()](capi-pixelmap-native-h.md#oh_pixelmapnative_scale)。 |
+| [int32_t OH_PixelMap_ScaleWithAntiAliasing(const NativePixelMap\* native, float x, float y, OH_PixelMap_AntiAliasingLevel level)](#oh_pixelmap_scalewithantialiasing) | 根据指定的缩放算法和输入的宽高对图片进行缩放。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_ScaleWithAntiAliasing()](capi-pixelmap-native-h.md#oh_pixelmapnative_scalewithantialiasing)。 |
+| [int32_t OH_PixelMap_Translate(const NativePixelMap\* native, float x, float y)](#oh_pixelmap_translate) | 设置PixelMap对象的偏移。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_Translate()](capi-pixelmap-native-h.md#oh_pixelmapnative_translate)。 |
+| [int32_t OH_PixelMap_Rotate(const NativePixelMap\* native, float angle)](#oh_pixelmap_rotate) | 设置PixelMap对象的旋转。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_Rotate()](capi-pixelmap-native-h.md#oh_pixelmapnative_rotate)。 |
+| [int32_t OH_PixelMap_Flip(const NativePixelMap\* native, int32_t x, int32_t y)](#oh_pixelmap_flip) | 设置PixelMap对象的翻转。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_Flip()](capi-pixelmap-native-h.md#oh_pixelmapnative_flip)。 |
+| [int32_t OH_PixelMap_Crop(const NativePixelMap\* native, int32_t x, int32_t y, int32_t width, int32_t height)](#oh_pixelmap_crop) | 设置PixelMap对象的裁剪。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_Crop()](capi-pixelmap-native-h.md#oh_pixelmapnative_crop)。 |
+| [int32_t OH_PixelMap_GetImageInfo(const NativePixelMap\* native, OhosPixelMapInfos \*info)](#oh_pixelmap_getimageinfo) | 获取PixelMap对象图像信息。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_GetImageInfo()](capi-pixelmap-native-h.md#oh_pixelmapnative_getimageinfo)。 |
 | [int32_t OH_PixelMap_AccessPixels(const NativePixelMap\* native, void\*\* addr)](#oh_pixelmap_accesspixels) | 获取native PixelMap对象数据的内存地址，并锁定该内存。 |
-| [int32_t OH_PixelMap_UnAccessPixels(const NativePixelMap\* native)](#oh_pixelmap_unaccesspixels) | 释放native PixelMap对象数据的内存锁，用于匹配方法[OH_PixelMap_AccessPixels](capi-image-pixel-map-mdk-h.md#oh_pixelmap_accesspixels)。 |
+| [int32_t OH_PixelMap_UnAccessPixels(const NativePixelMap\* native)](#oh_pixelmap_unaccesspixels) | 释放native PixelMap对象数据的内存锁，用于匹配方法[OH_PixelMap_AccessPixels()](capi-image-pixel-map-mdk-h.md#oh_pixelmap_accesspixels)。 |
 
 ## 枚举类型说明
 
@@ -194,7 +194,7 @@ int32_t OH_PixelMap_CreatePixelMapWithStride(napi_env env, OhosPixelMapCreateOps
 
 **参考：**
 
-[OH_PixelMap_CreatePixelMapWithStride](capi-image-pixel-map-mdk-h.md#oh_pixelmap_createpixelmapwithstride)
+[OH_PixelMap_CreatePixelMapWithStride()](capi-image-pixel-map-mdk-h.md#oh_pixelmap_createpixelmapwithstride)
 
 
 ### OH_PixelMap_CreateAlphaPixelMap()
@@ -467,7 +467,7 @@ int32_t OH_PixelMap_Scale(const NativePixelMap* native, float x, float y)
 
 **描述：**
 
-设置PixelMap对象的缩放。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_Scale](capi-pixelmap-native-h.md#oh_pixelmapnative_scale)。
+设置PixelMap对象的缩放。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_Scale()](capi-pixelmap-native-h.md#oh_pixelmapnative_scale)。
 
 <!--Device-int32_t OH_PixelMap_Scale(const NativePixelMap* native, float x, float y)--><!--Device-int32_t OH_PixelMap_Scale(const NativePixelMap* native, float x, float y)-End-->
 
@@ -497,7 +497,7 @@ int32_t OH_PixelMap_ScaleWithAntiAliasing(const NativePixelMap* native, float x,
 
 **描述：**
 
-根据指定的缩放算法和输入的宽高对图片进行缩放。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_ScaleWithAntiAliasing](capi-pixelmap-native-h.md#oh_pixelmapnative_scalewithantialiasing)。
+根据指定的缩放算法和输入的宽高对图片进行缩放。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_ScaleWithAntiAliasing()](capi-pixelmap-native-h.md#oh_pixelmapnative_scalewithantialiasing)。
 
 <!--Device-int32_t OH_PixelMap_ScaleWithAntiAliasing(const NativePixelMap* native, float x, float y, OH_PixelMap_AntiAliasingLevel level)--><!--Device-int32_t OH_PixelMap_ScaleWithAntiAliasing(const NativePixelMap* native, float x, float y, OH_PixelMap_AntiAliasingLevel level)-End-->
 
@@ -528,7 +528,7 @@ int32_t OH_PixelMap_Translate(const NativePixelMap* native, float x, float y)
 
 **描述：**
 
-设置PixelMap对象的偏移。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_Translate](capi-pixelmap-native-h.md#oh_pixelmapnative_translate)。
+设置PixelMap对象的偏移。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_Translate()](capi-pixelmap-native-h.md#oh_pixelmapnative_translate)。
 
 <!--Device-int32_t OH_PixelMap_Translate(const NativePixelMap* native, float x, float y)--><!--Device-int32_t OH_PixelMap_Translate(const NativePixelMap* native, float x, float y)-End-->
 
@@ -558,7 +558,7 @@ int32_t OH_PixelMap_Rotate(const NativePixelMap* native, float angle)
 
 **描述：**
 
-设置PixelMap对象的旋转。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_Rotate](capi-pixelmap-native-h.md#oh_pixelmapnative_rotate)。
+设置PixelMap对象的旋转。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_Rotate()](capi-pixelmap-native-h.md#oh_pixelmapnative_rotate)。
 
 <!--Device-int32_t OH_PixelMap_Rotate(const NativePixelMap* native, float angle)--><!--Device-int32_t OH_PixelMap_Rotate(const NativePixelMap* native, float angle)-End-->
 
@@ -587,7 +587,7 @@ int32_t OH_PixelMap_Flip(const NativePixelMap* native, int32_t x, int32_t y)
 
 **描述：**
 
-设置PixelMap对象的翻转。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_Flip](capi-pixelmap-native-h.md#oh_pixelmapnative_flip)。
+设置PixelMap对象的翻转。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_Flip()](capi-pixelmap-native-h.md#oh_pixelmapnative_flip)。
 
 <!--Device-int32_t OH_PixelMap_Flip(const NativePixelMap* native, int32_t x, int32_t y)--><!--Device-int32_t OH_PixelMap_Flip(const NativePixelMap* native, int32_t x, int32_t y)-End-->
 
@@ -617,7 +617,7 @@ int32_t OH_PixelMap_Crop(const NativePixelMap* native, int32_t x, int32_t y, int
 
 **描述：**
 
-设置PixelMap对象的裁剪。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_Crop](capi-pixelmap-native-h.md#oh_pixelmapnative_crop)。
+设置PixelMap对象的裁剪。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_Crop()](capi-pixelmap-native-h.md#oh_pixelmapnative_crop)。
 
 <!--Device-int32_t OH_PixelMap_Crop(const NativePixelMap* native, int32_t x, int32_t y, int32_t width, int32_t height)--><!--Device-int32_t OH_PixelMap_Crop(const NativePixelMap* native, int32_t x, int32_t y, int32_t width, int32_t height)-End-->
 
@@ -649,7 +649,7 @@ int32_t OH_PixelMap_GetImageInfo(const NativePixelMap* native, OhosPixelMapInfos
 
 **描述：**
 
-获取PixelMap对象图像信息。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_GetImageInfo](capi-pixelmap-native-h.md#oh_pixelmapnative_getimageinfo)。
+获取PixelMap对象图像信息。<br> 从API 12开始，推荐使用新接口[OH_PixelmapNative_GetImageInfo()](capi-pixelmap-native-h.md#oh_pixelmapnative_getimageinfo)。
 
 <!--Device-int32_t OH_PixelMap_GetImageInfo(const NativePixelMap* native, OhosPixelMapInfos *info)--><!--Device-int32_t OH_PixelMap_GetImageInfo(const NativePixelMap* native, OhosPixelMapInfos *info)-End-->
 
@@ -707,7 +707,7 @@ int32_t OH_PixelMap_UnAccessPixels(const NativePixelMap* native)
 
 **描述：**
 
-释放native PixelMap对象数据的内存锁，用于匹配方法[OH_PixelMap_AccessPixels](capi-image-pixel-map-mdk-h.md#oh_pixelmap_accesspixels)。
+释放native PixelMap对象数据的内存锁，用于匹配方法[OH_PixelMap_AccessPixels()](capi-image-pixel-map-mdk-h.md#oh_pixelmap_accesspixels)。
 
 <!--Device-int32_t OH_PixelMap_UnAccessPixels(const NativePixelMap* native)--><!--Device-int32_t OH_PixelMap_UnAccessPixels(const NativePixelMap* native)-End-->
 

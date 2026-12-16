@@ -57,8 +57,8 @@ Configures the vibrator to vibrate continuously for a given duration. After the 
 
 **Reference**:
 
-[OH_Vibrator_Cancel](capi-vibrator-h.md#oh_vibrator_cancel) Stops the ongoing vibration
-[OH_Vibrator_PlayVibrationCustom](capi-vibrator-h.md#oh_vibrator_playvibrationcustom) Configures the vibrator to vibrate with the custom sequence
+[OH_Vibrator_Cancel()](capi-vibrator-h.md#oh_vibrator_cancel) Stops the ongoing vibration
+[OH_Vibrator_PlayVibrationCustom()](capi-vibrator-h.md#oh_vibrator_playvibrationcustom) Configures the vibrator to vibrate with the custom sequence
 
 
 ### OH_Vibrator_PlayVibrationCustom()
@@ -94,7 +94,7 @@ Configures the vibrator to vibrate with the custom sequence. After the API is su
 
 **Reference**:
 
-[OH_Vibrator_Cancel](capi-vibrator-h.md#oh_vibrator_cancel) Stops the ongoing vibration
+[OH_Vibrator_Cancel()](capi-vibrator-h.md#oh_vibrator_cancel) Stops the ongoing vibration
 
 
 ### OH_Vibrator_Cancel()

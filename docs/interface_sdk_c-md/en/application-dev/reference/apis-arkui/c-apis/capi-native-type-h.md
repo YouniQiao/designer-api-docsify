@@ -71,9 +71,9 @@ Defines the common types for the native module.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [ArkUI_LayoutConstraint\* OH_ArkUI_LayoutConstraint_Create()](#oh_arkui_layoutconstraint_create) | - | Creates layout constraints. After the created layout constraint pointer is used, call [OH_ArkUI_LayoutConstraint_Dispose](capi-native-type-h.md#oh_arkui_layoutconstraint_dispose) to release it. If the pointer is not released, memory leakage may occur. |
-| [ArkUI_LayoutConstraint\* OH_ArkUI_LayoutConstraint_Copy(const ArkUI_LayoutConstraint\* Constraint)](#oh_arkui_layoutconstraint_copy) | - | Performs a deep copy of a layout constraint. The new layout constraint pointer returned by the deep copy is independent of the original pointer. You need to call [OH_ArkUI_LayoutConstraint_Dispose](capi-native-type-h.md#oh_arkui_layoutconstraint_dispose) to release them separately after use. |
-| [void\* OH_ArkUI_LayoutConstraint_Dispose(ArkUI_LayoutConstraint\* Constraint)](#oh_arkui_layoutconstraint_dispose) | - | Disposes of a layout constraint pointer. This API must be used together with [OH_ArkUI_LayoutConstraint_Create](capi-native-type-h.md#oh_arkui_layoutconstraint_create) or [OH_ArkUI_LayoutConstraint_Copy](capi-native-type-h.md#oh_arkui_layoutconstraint_copy). Each layout constraint pointer can be destroyed only once. After being destroyed, the pointer should not be used anymore. |
+| [ArkUI_LayoutConstraint\* OH_ArkUI_LayoutConstraint_Create()](#oh_arkui_layoutconstraint_create) | - | Creates layout constraints. After the created layout constraint pointer is used, call [OH_ArkUI_LayoutConstraint_Dispose()](capi-native-type-h.md#oh_arkui_layoutconstraint_dispose) to release it. If the pointer is not released, memory leakage may occur. |
+| [ArkUI_LayoutConstraint\* OH_ArkUI_LayoutConstraint_Copy(const ArkUI_LayoutConstraint\* Constraint)](#oh_arkui_layoutconstraint_copy) | - | Performs a deep copy of a layout constraint. The new layout constraint pointer returned by the deep copy is independent of the original pointer. You need to call [OH_ArkUI_LayoutConstraint_Dispose()](capi-native-type-h.md#oh_arkui_layoutconstraint_dispose) to release them separately after use. |
+| [void\* OH_ArkUI_LayoutConstraint_Dispose(ArkUI_LayoutConstraint\* Constraint)](#oh_arkui_layoutconstraint_dispose) | - | Disposes of a layout constraint pointer. This API must be used together with [OH_ArkUI_LayoutConstraint_Create()](capi-native-type-h.md#oh_arkui_layoutconstraint_create) or [OH_ArkUI_LayoutConstraint_Copy()](capi-native-type-h.md#oh_arkui_layoutconstraint_copy). Each layout constraint pointer can be destroyed only once. After being destroyed, the pointer should not be used anymore. |
 | [int32_t OH_ArkUI_LayoutConstraint_GetMaxWidth(const ArkUI_LayoutConstraint\* Constraint)](#oh_arkui_layoutconstraint_getmaxwidth) | - | Obtains the maximum width using a layout constraint. |
 | [int32_t OH_ArkUI_LayoutConstraint_GetMinWidth(const ArkUI_LayoutConstraint\* Constraint)](#oh_arkui_layoutconstraint_getminwidth) | - | Obtains the minimum width using a layout constraint. |
 | [int32_t OH_ArkUI_LayoutConstraint_GetMaxHeight(const ArkUI_LayoutConstraint\* Constraint)](#oh_arkui_layoutconstraint_getmaxheight) | - | Obtains the maximum height using a layout constraint. |
@@ -873,7 +873,7 @@ ArkUI_LayoutConstraint* OH_ArkUI_LayoutConstraint_Create()
 
 **Description**
 
-Creates layout constraints. After the created layout constraint pointer is used, call [OH_ArkUI_LayoutConstraint_Dispose](capi-native-type-h.md#oh_arkui_layoutconstraint_dispose) to release it. If the pointer is not released, memory leakage may occur.
+Creates layout constraints. After the created layout constraint pointer is used, call [OH_ArkUI_LayoutConstraint_Dispose()](capi-native-type-h.md#oh_arkui_layoutconstraint_dispose) to release it. If the pointer is not released, memory leakage may occur.
 
 <!--Device-ArkUI_LayoutConstraint* OH_ArkUI_LayoutConstraint_Create()--><!--Device-ArkUI_LayoutConstraint* OH_ArkUI_LayoutConstraint_Create()-End-->
 
@@ -895,7 +895,7 @@ ArkUI_LayoutConstraint* OH_ArkUI_LayoutConstraint_Copy(const ArkUI_LayoutConstra
 
 **Description**
 
-Performs a deep copy of a layout constraint. The new layout constraint pointer returned by the deep copy is independent of the original pointer. You need to call [OH_ArkUI_LayoutConstraint_Dispose](capi-native-type-h.md#oh_arkui_layoutconstraint_dispose) to release them separately after use.
+Performs a deep copy of a layout constraint. The new layout constraint pointer returned by the deep copy is independent of the original pointer. You need to call [OH_ArkUI_LayoutConstraint_Dispose()](capi-native-type-h.md#oh_arkui_layoutconstraint_dispose) to release them separately after use.
 
 <!--Device-ArkUI_LayoutConstraint* OH_ArkUI_LayoutConstraint_Copy(const ArkUI_LayoutConstraint* Constraint)--><!--Device-ArkUI_LayoutConstraint* OH_ArkUI_LayoutConstraint_Copy(const ArkUI_LayoutConstraint* Constraint)-End-->
 
@@ -923,7 +923,7 @@ void* OH_ArkUI_LayoutConstraint_Dispose(ArkUI_LayoutConstraint* Constraint)
 
 **Description**
 
-Disposes of a layout constraint pointer. This API must be used together with [OH_ArkUI_LayoutConstraint_Create](capi-native-type-h.md#oh_arkui_layoutconstraint_create) or [OH_ArkUI_LayoutConstraint_Copy](capi-native-type-h.md#oh_arkui_layoutconstraint_copy). Each layout constraint pointer can be destroyed only once. After being destroyed, the pointer should not be used anymore.
+Disposes of a layout constraint pointer. This API must be used together with [OH_ArkUI_LayoutConstraint_Create()](capi-native-type-h.md#oh_arkui_layoutconstraint_create) or [OH_ArkUI_LayoutConstraint_Copy()](capi-native-type-h.md#oh_arkui_layoutconstraint_copy). Each layout constraint pointer can be destroyed only once. After being destroyed, the pointer should not be used anymore.
 
 <!--Device-void* OH_ArkUI_LayoutConstraint_Dispose(ArkUI_LayoutConstraint* Constraint)--><!--Device-void* OH_ArkUI_LayoutConstraint_Dispose(ArkUI_LayoutConstraint* Constraint)-End-->
 
@@ -7351,7 +7351,7 @@ Defines the color obtaining result callback. This callback is invoked in the mai
 | Parameter | Description |
 | -- | -- |
 | int32_t errCode | [in] Error code. The value is the same as that of ArkUI_ErrorCode. [ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) indicates success. Other values indicate failure. |
-| [const OH_ArkUI_PickedColorInfo](capi-arkui-nativemodule-oh-arkui-pickedcolorinfo.md) \*result | [in] Pointer to the coloring result. This parameter is valid only during the callback execution and cannot be retained after the callback is returned. If errCode is not [ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode), this parameter is a null pointer. Use the getter function of [OH_ArkUI_PickedColorInfo](capi-arkui-nativemodule-oh-arkui-pickedcolorinfo.md) to obtain the color component, for example, [OH_ArkUI_PickedColorInfo_GetAlpha](capi-native-type-h.md#oh_arkui_pickedcolorinfo_getalpha). |
+| [const OH_ArkUI_PickedColorInfo](capi-arkui-nativemodule-oh-arkui-pickedcolorinfo.md) \*result | [in] Pointer to the coloring result. This parameter is valid only during the callback execution and cannot be retained after the callback is returned. If errCode is not [ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode), this parameter is a null pointer. Use the getter function of [OH_ArkUI_PickedColorInfo](capi-arkui-nativemodule-oh-arkui-pickedcolorinfo.md) to obtain the color component, for example, [OH_ArkUI_PickedColorInfo_GetAlpha()](capi-native-type-h.md#oh_arkui_pickedcolorinfo_getalpha). |
 
 ### OH_ArkUI_ColorPickerController_PickForResult()
 

@@ -19,7 +19,7 @@
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
 | [CameraInput_Callbacks](capi-oh-camera-camerainput-callbacks.md) | CameraInput_Callbacks | 相机输入错误事件的回调。 |
-| [Camera_Input](capi-oh-camera-camera-input.md) | Camera_Input | 相机输入对象。可以使用[OH_CameraManager_CreateCameraInput](capi-camera-manager-h.md#oh_cameramanager_createcamerainput)方法创建指针。 |
+| [Camera_Input](capi-oh-camera-camera-input.md) | Camera_Input | 相机输入对象。可以使用[OH_CameraManager_CreateCameraInput()](capi-camera-manager-h.md#oh_cameramanager_createcamerainput)方法创建指针。 |
 
 ### 函数
 
@@ -31,7 +31,7 @@
 | [Camera_ErrorCode OH_CameraInput_Open(Camera_Input\* cameraInput)](#oh_camerainput_open) | - | 打开相机。 |
 | [Camera_ErrorCode OH_CameraInput_OpenSecureCamera(Camera_Input\* cameraInput, uint64_t\* secureSeqId)](#oh_camerainput_opensecurecamera) | - | 打开安全相机。 |
 | [Camera_ErrorCode OH_CameraInput_Close(Camera_Input\* cameraInput)](#oh_camerainput_close) | - | 关闭相机。 |
-| [Camera_ErrorCode OH_CameraInput_Release(Camera_Input\* cameraInput)](#oh_camerainput_release) | - | 释放相机输入实例。 <br>和[OH_CameraInput_Close](capi-camera-input-h.md#oh_camerainput_close)只需要调用其中一个，调用之后无须再调用[OH_CameraInput_Close](capi-camera-input-h.md#oh_camerainput_close)。 |
+| [Camera_ErrorCode OH_CameraInput_Release(Camera_Input\* cameraInput)](#oh_camerainput_release) | - | 释放相机输入实例。 <br>和[OH_CameraInput_Close()](capi-camera-input-h.md#oh_camerainput_close)只需要调用其中一个，调用之后无须再调用[OH_CameraInput_Close()](capi-camera-input-h.md#oh_camerainput_close)。 |
 | [Camera_ErrorCode OH_CameraInput_IsPhysicalCameraOrientationVariable(Camera_Input\* cameraInput, bool\* isVariable)](#oh_camerainput_isphysicalcameraorientationvariable) | - | 查询设备不同折叠状态下，相机物理镜头角度是否可变。 |
 | [Camera_ErrorCode OH_CameraInput_GetPhysicalCameraOrientation(Camera_Input\* cameraInput, uint32_t\* orientation)](#oh_camerainput_getphysicalcameraorientation) | - | 获取设备当前折叠状态下的物理镜头角度。 |
 | [Camera_ErrorCode OH_CameraInput_UsePhysicalCameraOrientation(Camera_Input\* cameraInput, bool isUsed)](#oh_camerainput_usephysicalcameraorientation) | - | 选择是否使用物理镜头角度。 |
@@ -224,7 +224,7 @@ Camera_ErrorCode OH_CameraInput_Release(Camera_Input* cameraInput)
 
 **描述：**
 
-释放相机输入实例。 <br>和[OH_CameraInput_Close](capi-camera-input-h.md#oh_camerainput_close)只需要调用其中一个，调用之后无须再调用[OH_CameraInput_Close](capi-camera-input-h.md#oh_camerainput_close)。
+释放相机输入实例。 <br>和[OH_CameraInput_Close()](capi-camera-input-h.md#oh_camerainput_close)只需要调用其中一个，调用之后无须再调用[OH_CameraInput_Close()](capi-camera-input-h.md#oh_camerainput_close)。
 
 <!--Device-Camera_ErrorCode OH_CameraInput_Release(Camera_Input* cameraInput)--><!--Device-Camera_ErrorCode OH_CameraInput_Release(Camera_Input* cameraInput)-End-->
 

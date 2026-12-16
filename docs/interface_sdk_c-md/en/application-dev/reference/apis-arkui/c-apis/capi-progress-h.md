@@ -32,8 +32,8 @@ Defines enumerations and APIs related to **Progress**, supporting multiple progr
 
 | Name | Description |
 | -- | -- |
-| [ArkUI_ProgressLinearStyleOption\* OH_ArkUI_ProgressLinearStyleOption_Create(void)](#oh_arkui_progresslinearstyleoption_create) | Creates a **ProgressLinearStyleOption** instance. After use, you must call [OH_ArkUI_ProgressLinearStyleOption_Destroy](capi-progress-h.md#oh_arkui_progresslinearstyleoption_destroy) to release resources to avoid memory leaks. |
-| [void OH_ArkUI_ProgressLinearStyleOption_Destroy(ArkUI_ProgressLinearStyleOption\* option)](#oh_arkui_progresslinearstyleoption_destroy) | Destroys a **ProgressLinearStyleOption** instance. This API must be used in pair with [OH_ArkUI_ProgressLinearStyleOption_Create](capi-progress-h.md#oh_arkui_progresslinearstyleoption_create). The **option** parameter should be obtained through **<br>OH_ArkUI_ProgressLinearStyleOption_Create()**, and the object should not be used after **<br>OH_ArkUI_ProgressLinearStyleOption_Destroy()** is called. |
+| [ArkUI_ProgressLinearStyleOption\* OH_ArkUI_ProgressLinearStyleOption_Create(void)](#oh_arkui_progresslinearstyleoption_create) | Creates a **ProgressLinearStyleOption** instance. After use, you must call [OH_ArkUI_ProgressLinearStyleOption_Destroy()](capi-progress-h.md#oh_arkui_progresslinearstyleoption_destroy) to release resources to avoid memory leaks. |
+| [void OH_ArkUI_ProgressLinearStyleOption_Destroy(ArkUI_ProgressLinearStyleOption\* option)](#oh_arkui_progresslinearstyleoption_destroy) | Destroys a **ProgressLinearStyleOption** instance. This API must be used in pair with [OH_ArkUI_ProgressLinearStyleOption_Create()](capi-progress-h.md#oh_arkui_progresslinearstyleoption_create). The **option** parameter should be obtained through **<br>OH_ArkUI_ProgressLinearStyleOption_Create()**, and the object should not be used after **<br>OH_ArkUI_ProgressLinearStyleOption_Destroy()** is called. |
 | [void OH_ArkUI_ProgressLinearStyleOption_SetScanEffectEnabled(ArkUI_ProgressLinearStyleOption\* option, bool enabled)](#oh_arkui_progresslinearstyleoption_setscaneffectenabled) | Sets whether to enable the scan effect. It is suitable for loading scenarios that require enhanced visual feedback of the progress indicator, such as data loading and file upload. The scan effect refers to the dynamic visual effect of a light beam scanning across the progress indicator. |
 | [void OH_ArkUI_ProgressLinearStyleOption_SetSmoothEffectEnabled(ArkUI_ProgressLinearStyleOption\* option, bool enabled)](#oh_arkui_progresslinearstyleoption_setsmootheffectenabled) | Sets whether to enable the smooth effect. |
 | [void OH_ArkUI_ProgressLinearStyleOption_SetStrokeWidth(ArkUI_ProgressLinearStyleOption\* option, float strokeWidth)](#oh_arkui_progresslinearstyleoption_setstrokewidth) | Sets the stroke width for a progress indicator. |
@@ -80,7 +80,7 @@ ArkUI_ProgressLinearStyleOption* OH_ArkUI_ProgressLinearStyleOption_Create(void)
 
 **Description**
 
-Creates a **ProgressLinearStyleOption** instance. After use, you must call [OH_ArkUI_ProgressLinearStyleOption_Destroy](capi-progress-h.md#oh_arkui_progresslinearstyleoption_destroy) to release resources to avoid memory leaks.
+Creates a **ProgressLinearStyleOption** instance. After use, you must call [OH_ArkUI_ProgressLinearStyleOption_Destroy()](capi-progress-h.md#oh_arkui_progresslinearstyleoption_destroy) to release resources to avoid memory leaks.
 
 <!--Device-ArkUI_ProgressLinearStyleOption* OH_ArkUI_ProgressLinearStyleOption_Create(void)--><!--Device-ArkUI_ProgressLinearStyleOption* OH_ArkUI_ProgressLinearStyleOption_Create(void)-End-->
 
@@ -102,7 +102,7 @@ void OH_ArkUI_ProgressLinearStyleOption_Destroy(ArkUI_ProgressLinearStyleOption*
 
 **Description**
 
-Destroys a **ProgressLinearStyleOption** instance. This API must be used in pair with [OH_ArkUI_ProgressLinearStyleOption_Create](capi-progress-h.md#oh_arkui_progresslinearstyleoption_create). The **option** parameter should be obtained through **<br>OH_ArkUI_ProgressLinearStyleOption_Create()**, and the object should not be used after **<br>OH_ArkUI_ProgressLinearStyleOption_Destroy()** is called.
+Destroys a **ProgressLinearStyleOption** instance. This API must be used in pair with [OH_ArkUI_ProgressLinearStyleOption_Create()](capi-progress-h.md#oh_arkui_progresslinearstyleoption_create). The **option** parameter should be obtained through **<br>OH_ArkUI_ProgressLinearStyleOption_Create()**, and the object should not be used after **<br>OH_ArkUI_ProgressLinearStyleOption_Destroy()** is called.
 
 <!--Device-void OH_ArkUI_ProgressLinearStyleOption_Destroy(ArkUI_ProgressLinearStyleOption* option)--><!--Device-void OH_ArkUI_ProgressLinearStyleOption_Destroy(ArkUI_ProgressLinearStyleOption* option)-End-->
 

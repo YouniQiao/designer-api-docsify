@@ -51,7 +51,7 @@ Creates a random number generator context.
 
 **Since**: 20
 
-**Resource release**: [OH_CryptoRand_Destroy](#oh_cryptorand_destroy)
+**Resource release**: [OH_CryptoRand_Destroy()](#oh_cryptorand_destroy)
 
 **Parameters**:
 
@@ -81,7 +81,7 @@ Generates random numbers.
 
 **Since**: 20
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 

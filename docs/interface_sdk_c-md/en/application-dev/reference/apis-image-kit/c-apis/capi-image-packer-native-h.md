@@ -33,7 +33,7 @@ The file declares the APIs for image encoding.
 | Name | Description |
 | -- | -- |
 | [Image_ErrorCode OH_PackingOptions_Create(OH_PackingOptions \*\*options)](#oh_packingoptions_create) | Creates the pointer to an OH_PackingOptions struct. |
-| [Image_ErrorCode OH_PackingOptions_GetMimeType(OH_PackingOptions \*options, Image_MimeType \*format)](#oh_packingoptions_getmimetype) | Gets the MIME type in the encoding parameter. The format.data obtained through this interface does not contain the character string terminator '\ 0'. Exercise caution when running this command. <br>Restriction: Both options and format cannot be null pointers. If the value of format->size is not 0, the value of format->size must be greater than or equal to the length of the current MIME type. When the interface returns a failure, format.data should not be read. <br>Resource management: After the interface is successfully executed, the format.data is allocated by the interface. After the interface is used, the caller should use free() to release the format.data. The format.data returned by this interface does not end with the character string terminator '\ 0'. To process the character string as a C character string, you are advised to use [OH_PackingOptions_GetMimeTypeWithNull](capi-image-packer-native-h.md#oh_packingoptions_getmimetypewithnull). |
+| [Image_ErrorCode OH_PackingOptions_GetMimeType(OH_PackingOptions \*options, Image_MimeType \*format)](#oh_packingoptions_getmimetype) | Gets the MIME type in the encoding parameter. The format.data obtained through this interface does not contain the character string terminator '\ 0'. Exercise caution when running this command. <br>Restriction: Both options and format cannot be null pointers. If the value of format->size is not 0, the value of format->size must be greater than or equal to the length of the current MIME type. When the interface returns a failure, format.data should not be read. <br>Resource management: After the interface is successfully executed, the format.data is allocated by the interface. After the interface is used, the caller should use free() to release the format.data. The format.data returned by this interface does not end with the character string terminator '\ 0'. To process the character string as a C character string, you are advised to use [OH_PackingOptions_GetMimeTypeWithNull()](capi-image-packer-native-h.md#oh_packingoptions_getmimetypewithnull). |
 | [Image_ErrorCode OH_PackingOptions_GetMimeTypeWithNull(OH_PackingOptions \*options, Image_MimeType \*format)](#oh_packingoptions_getmimetypewithnull) | Obtains the MIME type in the packing options. The output **format.data** ends with the string terminator **\0**. |
 | [Image_ErrorCode OH_PackingOptions_SetMimeType(OH_PackingOptions \*options, Image_MimeType \*format)](#oh_packingoptions_setmimetype) | Sets the MIME type. |
 | [Image_ErrorCode OH_PackingOptions_GetQuality(OH_PackingOptions \*options, uint32_t \*quality)](#oh_packingoptions_getquality) | Obtains the encoding quality. |
@@ -107,7 +107,7 @@ Creates the pointer to an OH_PackingOptions struct.
 
 **Since**: 12
 
-**Resource release**: [OH_PackingOptions_Release](#oh_packingoptions_release)
+**Resource release**: [OH_PackingOptions_Release()](#oh_packingoptions_release)
 
 **Parameters**:
 
@@ -129,7 +129,7 @@ Image_ErrorCode OH_PackingOptions_GetMimeType(OH_PackingOptions *options, Image_
 
 **Description**
 
-Gets the MIME type in the encoding parameter. The format.data obtained through this interface does not contain the character string terminator '\ 0'. Exercise caution when running this command. <br>Restriction: Both options and format cannot be null pointers. If the value of format->size is not 0, the value of format->size must be greater than or equal to the length of the current MIME type. When the interface returns a failure, format.data should not be read. <br>Resource management: After the interface is successfully executed, the format.data is allocated by the interface. After the interface is used, the caller should use free() to release the format.data. The format.data returned by this interface does not end with the character string terminator '\ 0'. To process the character string as a C character string, you are advised to use [OH_PackingOptions_GetMimeTypeWithNull](capi-image-packer-native-h.md#oh_packingoptions_getmimetypewithnull).
+Gets the MIME type in the encoding parameter. The format.data obtained through this interface does not contain the character string terminator '\ 0'. Exercise caution when running this command. <br>Restriction: Both options and format cannot be null pointers. If the value of format->size is not 0, the value of format->size must be greater than or equal to the length of the current MIME type. When the interface returns a failure, format.data should not be read. <br>Resource management: After the interface is successfully executed, the format.data is allocated by the interface. After the interface is used, the caller should use free() to release the format.data. The format.data returned by this interface does not end with the character string terminator '\ 0'. To process the character string as a C character string, you are advised to use [OH_PackingOptions_GetMimeTypeWithNull()](capi-image-packer-native-h.md#oh_packingoptions_getmimetypewithnull).
 
 <!--Device-Image_ErrorCode OH_PackingOptions_GetMimeType(OH_PackingOptions *options, Image_MimeType *format)--><!--Device-Image_ErrorCode OH_PackingOptions_GetMimeType(OH_PackingOptions *options, Image_MimeType *format)-End-->
 
@@ -718,7 +718,7 @@ Creates the pointer to an OH_ImagePackerNative struct.
 
 **Since**: 12
 
-**Resource release**: [OH_ImagePackerNative_Release](#oh_imagepackernative_release)
+**Resource release**: [OH_ImagePackerNative_Release()](#oh_imagepackernative_release)
 
 **Parameters**:
 

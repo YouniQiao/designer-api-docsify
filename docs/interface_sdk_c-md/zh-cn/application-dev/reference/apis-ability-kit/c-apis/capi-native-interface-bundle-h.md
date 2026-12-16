@@ -40,7 +40,7 @@
 | [char\* OH_NativeBundle_GetCompatibleDeviceType()](#oh_nativebundle_getcompatibledevicetype) | 获取当前应用适用的设备类型。用于将手机应用分发到平板/2in1设备时，合理适配布局和字体大小。在使用此接口后，为了避免内存泄漏，需要手动释放接口返回的指针。 |
 | [bool OH_NativeBundle_IsDebugMode(bool\* isDebugMode)](#oh_nativebundle_isdebugmode) | 查询当前应用是否处于调试模式。 |
 | [OH_NativeBundle_ModuleMetadata\* OH_NativeBundle_GetModuleMetadata(size_t\* size)](#oh_nativebundle_getmodulemetadata) | 获取当前应用程序的模块元数据数组。在使用该接口之后，为了防止内存泄漏，需要手动释放接口返回的指针。 |
-| [BundleManager_ErrorCode OH_NativeBundle_GetAbilityResourceInfo(char\* fileType, OH_NativeBundle_AbilityResourceInfo\*\* abilityResourceInfo, size_t\* size)](#oh_nativebundle_getabilityresourceinfo) | 获取支持打开特定文件类型的组件资源信息列表。在使用完该接口之后，为了防止内存泄漏，需要调用[OH_AbilityResourceInfo_Destroy](capi-ability-resource-info-h.md#oh_abilityresourceinfo_destroy)进行释放。 |
+| [BundleManager_ErrorCode OH_NativeBundle_GetAbilityResourceInfo(char\* fileType, OH_NativeBundle_AbilityResourceInfo\*\* abilityResourceInfo, size_t\* size)](#oh_nativebundle_getabilityresourceinfo) | 获取支持打开特定文件类型的组件资源信息列表。在使用完该接口之后，为了防止内存泄漏，需要调用[OH_AbilityResourceInfo_Destroy()](capi-ability-resource-info-h.md#oh_abilityresourceinfo_destroy)进行释放。 |
 
 ## 函数说明
 
@@ -218,7 +218,7 @@ BundleManager_ErrorCode OH_NativeBundle_GetAbilityResourceInfo(char* fileType, O
 
 **描述：**
 
-获取支持打开特定文件类型的组件资源信息列表。在使用完该接口之后，为了防止内存泄漏，需要调用[OH_AbilityResourceInfo_Destroy](capi-ability-resource-info-h.md#oh_abilityresourceinfo_destroy)进行释放。
+获取支持打开特定文件类型的组件资源信息列表。在使用完该接口之后，为了防止内存泄漏，需要调用[OH_AbilityResourceInfo_Destroy()](capi-ability-resource-info-h.md#oh_abilityresourceinfo_destroy)进行释放。
 
 <!--Device-BundleManager_ErrorCode OH_NativeBundle_GetAbilityResourceInfo(char* fileType, OH_NativeBundle_AbilityResourceInfo** abilityResourceInfo, size_t* size)--><!--Device-BundleManager_ErrorCode OH_NativeBundle_GetAbilityResourceInfo(char* fileType, OH_NativeBundle_AbilityResourceInfo** abilityResourceInfo, size_t* size)-End-->
 

@@ -27,12 +27,12 @@ The file declares the native APIs used for audio and video multiplexing.
 | Name | Description |
 | -- | -- |
 | [OH_AVMuxer \*OH_AVMuxer_Create(int32_t fd, OH_AVOutputFormat format)](#oh_avmuxer_create) | Creates an OH_AVMuxer instance by using the file descriptor and container format. |
-| [OH_AVErrCode OH_AVMuxer_SetRotation(OH_AVMuxer \*muxer, int32_t rotation)](#oh_avmuxer_setrotation) | Sets the rotation angle (clockwise), which must be 0, 90, 180, or 270, of an output video. This function must be called before [OH_AVMuxer_Start](capi-native-avmuxer-h.md#oh_avmuxer_start). |
+| [OH_AVErrCode OH_AVMuxer_SetRotation(OH_AVMuxer \*muxer, int32_t rotation)](#oh_avmuxer_setrotation) | Sets the rotation angle (clockwise), which must be 0, 90, 180, or 270, of an output video. This function must be called before [OH_AVMuxer_Start()](capi-native-avmuxer-h.md#oh_avmuxer_start). |
 | [OH_AVErrCode OH_AVMuxer_SetFormat(OH_AVMuxer \*muxer, OH_AVFormat \*format)](#oh_avmuxer_setformat) | Set format to the muxer. |
-| [OH_AVErrCode OH_AVMuxer_AddTrack(OH_AVMuxer \*muxer, int32_t \*trackIndex, OH_AVFormat \*trackFormat)](#oh_avmuxer_addtrack) | Adds an audio or video track to a muxer. Each time this function is called, an audio or video track is added to the muxer. This function must be called before [OH_AVMuxer_Start](capi-native-avmuxer-h.md#oh_avmuxer_start). |
-| [OH_AVErrCode OH_AVMuxer_Start(OH_AVMuxer \*muxer)](#oh_avmuxer_start) | Starts a muxer. This function must be called after [OH_AVMuxer_AddTrack](capi-native-avmuxer-h.md#oh_avmuxer_addtrack) and before [OH_AVMuxer_WriteSample](capi-native-avmuxer-h.md#oh_avmuxer_writesample). |
-| [OH_AVErrCode OH_AVMuxer_WriteSample(OH_AVMuxer \*muxer, uint32_t trackIndex, OH_AVMemory \*sample, OH_AVCodecBufferAttr info)](#oh_avmuxer_writesample) | Writes a sample to a muxer. This function must be called after [OH_AVMuxer_Start](capi-native-avmuxer-h.md#oh_avmuxer_start) and before [OH_AVMuxer_Stop](capi-native-avmuxer-h.md#oh_avmuxer_stop). The caller must write the sample to the correct audio or video track based on the timing in **info**.(Deprecated) |
-| [OH_AVErrCode OH_AVMuxer_WriteSampleBuffer(OH_AVMuxer \*muxer, uint32_t trackIndex, const OH_AVBuffer \*sample)](#oh_avmuxer_writesamplebuffer) | Writes a sample to a muxer. This function must be called after [OH_AVMuxer_Start](capi-native-avmuxer-h.md#oh_avmuxer_start) and before [OH_AVMuxer_Stop](capi-native-avmuxer-h.md#oh_avmuxer_stop). The caller must write the sample to the correct audio or video track based on the timing in **sample**. |
+| [OH_AVErrCode OH_AVMuxer_AddTrack(OH_AVMuxer \*muxer, int32_t \*trackIndex, OH_AVFormat \*trackFormat)](#oh_avmuxer_addtrack) | Adds an audio or video track to a muxer. Each time this function is called, an audio or video track is added to the muxer. This function must be called before [OH_AVMuxer_Start()](capi-native-avmuxer-h.md#oh_avmuxer_start). |
+| [OH_AVErrCode OH_AVMuxer_Start(OH_AVMuxer \*muxer)](#oh_avmuxer_start) | Starts a muxer. This function must be called after [OH_AVMuxer_AddTrack()](capi-native-avmuxer-h.md#oh_avmuxer_addtrack) and before [OH_AVMuxer_WriteSample()](capi-native-avmuxer-h.md#oh_avmuxer_writesample). |
+| [OH_AVErrCode OH_AVMuxer_WriteSample(OH_AVMuxer \*muxer, uint32_t trackIndex, OH_AVMemory \*sample, OH_AVCodecBufferAttr info)](#oh_avmuxer_writesample) | Writes a sample to a muxer. This function must be called after [OH_AVMuxer_Start()](capi-native-avmuxer-h.md#oh_avmuxer_start) and before [OH_AVMuxer_Stop()](capi-native-avmuxer-h.md#oh_avmuxer_stop). The caller must write the sample to the correct audio or video track based on the timing in **info**.(Deprecated) |
+| [OH_AVErrCode OH_AVMuxer_WriteSampleBuffer(OH_AVMuxer \*muxer, uint32_t trackIndex, const OH_AVBuffer \*sample)](#oh_avmuxer_writesamplebuffer) | Writes a sample to a muxer. This function must be called after [OH_AVMuxer_Start()](capi-native-avmuxer-h.md#oh_avmuxer_start) and before [OH_AVMuxer_Stop()](capi-native-avmuxer-h.md#oh_avmuxer_stop). The caller must write the sample to the correct audio or video track based on the timing in **sample**. |
 | [OH_AVErrCode OH_AVMuxer_Stop(OH_AVMuxer \*muxer)](#oh_avmuxer_stop) | Stops a muxer. Once the muxer is stopped, it cannot be restarted. |
 | [OH_AVErrCode OH_AVMuxer_Destroy(OH_AVMuxer \*muxer)](#oh_avmuxer_destroy) | Clears internal resources and destroys an OH_AVMuxer instance.<br> Do not repeatedly destroy the instance. Otherwise, the program may crash. |
 
@@ -65,7 +65,7 @@ Creates an OH_AVMuxer instance by using the file descriptor and container format
 
 | Type | Description |
 | -- | -- |
-| [OH_AVMuxer \*](capi-avmuxer-oh-avmuxer.md) | Pointer to the **OH_AVMuxer** instance created. You must call [OH_AVMuxer_Destroy](capi-native-avmuxer-h.md#oh_avmuxer_destroy) to destroy the instance when it is no longer needed. |
+| [OH_AVMuxer \*](capi-avmuxer-oh-avmuxer.md) | Pointer to the **OH_AVMuxer** instance created. You must call [OH_AVMuxer_Destroy()](capi-native-avmuxer-h.md#oh_avmuxer_destroy) to destroy the instance when it is no longer needed. |
 
 ### OH_AVMuxer_SetRotation()
 
@@ -75,7 +75,7 @@ OH_AVErrCode OH_AVMuxer_SetRotation(OH_AVMuxer *muxer, int32_t rotation)
 
 **Description**
 
-Sets the rotation angle (clockwise), which must be 0, 90, 180, or 270, of an output video. This function must be called before [OH_AVMuxer_Start](capi-native-avmuxer-h.md#oh_avmuxer_start).
+Sets the rotation angle (clockwise), which must be 0, 90, 180, or 270, of an output video. This function must be called before [OH_AVMuxer_Start()](capi-native-avmuxer-h.md#oh_avmuxer_start).
 
 <!--Device-OH_AVErrCode OH_AVMuxer_SetRotation(OH_AVMuxer *muxer, int32_t rotation)--><!--Device-OH_AVErrCode OH_AVMuxer_SetRotation(OH_AVMuxer *muxer, int32_t rotation)-End-->
 
@@ -133,7 +133,7 @@ OH_AVErrCode OH_AVMuxer_AddTrack(OH_AVMuxer *muxer, int32_t *trackIndex, OH_AVFo
 
 **Description**
 
-Adds an audio or video track to a muxer. Each time this function is called, an audio or video track is added to the muxer. This function must be called before [OH_AVMuxer_Start](capi-native-avmuxer-h.md#oh_avmuxer_start).
+Adds an audio or video track to a muxer. Each time this function is called, an audio or video track is added to the muxer. This function must be called before [OH_AVMuxer_Start()](capi-native-avmuxer-h.md#oh_avmuxer_start).
 
 <!--Device-OH_AVErrCode OH_AVMuxer_AddTrack(OH_AVMuxer *muxer, int32_t *trackIndex, OH_AVFormat *trackFormat)--><!--Device-OH_AVErrCode OH_AVMuxer_AddTrack(OH_AVMuxer *muxer, int32_t *trackIndex, OH_AVFormat *trackFormat)-End-->
 
@@ -146,7 +146,7 @@ Adds an audio or video track to a muxer. Each time this function is called, an a
 | Parameter | Description |
 | -- | -- |
 | [OH_AVMuxer](capi-avmuxer-oh-avmuxer.md) \*muxer | Pointer to an OH_AVMuxer instance. |
-| int32_t \*trackIndex | Pointer to the index of the media track. The index will be used in the [OH_AVMuxer_WriteSample](capi-native-avmuxer-h.md#oh_avmuxer_writesample) function. If the media track is added, the index value is greater than or equal to 0; otherwise, the value is less than 0. |
+| int32_t \*trackIndex | Pointer to the index of the media track. The index will be used in the [OH_AVMuxer_WriteSample()](capi-native-avmuxer-h.md#oh_avmuxer_writesample) function. If the media track is added, the index value is greater than or equal to 0; otherwise, the value is less than 0. |
 | OH_AVFormat \*trackFormat | Pointer to an OH_AVFormat instance. |
 
 **Returns**:
@@ -163,7 +163,7 @@ OH_AVErrCode OH_AVMuxer_Start(OH_AVMuxer *muxer)
 
 **Description**
 
-Starts a muxer. This function must be called after [OH_AVMuxer_AddTrack](capi-native-avmuxer-h.md#oh_avmuxer_addtrack) and before [OH_AVMuxer_WriteSample](capi-native-avmuxer-h.md#oh_avmuxer_writesample).
+Starts a muxer. This function must be called after [OH_AVMuxer_AddTrack()](capi-native-avmuxer-h.md#oh_avmuxer_addtrack) and before [OH_AVMuxer_WriteSample()](capi-native-avmuxer-h.md#oh_avmuxer_writesample).
 
 <!--Device-OH_AVErrCode OH_AVMuxer_Start(OH_AVMuxer *muxer)--><!--Device-OH_AVErrCode OH_AVMuxer_Start(OH_AVMuxer *muxer)-End-->
 
@@ -191,7 +191,7 @@ OH_AVErrCode OH_AVMuxer_WriteSample(OH_AVMuxer *muxer, uint32_t trackIndex, OH_A
 
 **Description**
 
-Writes a sample to a muxer. This function must be called after [OH_AVMuxer_Start](capi-native-avmuxer-h.md#oh_avmuxer_start) and before [OH_AVMuxer_Stop](capi-native-avmuxer-h.md#oh_avmuxer_stop). The caller must write the sample to the correct audio or video track based on the timing in **info**.
+Writes a sample to a muxer. This function must be called after [OH_AVMuxer_Start()](capi-native-avmuxer-h.md#oh_avmuxer_start) and before [OH_AVMuxer_Stop()](capi-native-avmuxer-h.md#oh_avmuxer_stop). The caller must write the sample to the correct audio or video track based on the timing in **info**.
 
 <!--Device-OH_AVErrCode OH_AVMuxer_WriteSample(OH_AVMuxer *muxer, uint32_t trackIndex, OH_AVMemory *sample, OH_AVCodecBufferAttr info)--><!--Device-OH_AVErrCode OH_AVMuxer_WriteSample(OH_AVMuxer *muxer, uint32_t trackIndex, OH_AVMemory *sample, OH_AVCodecBufferAttr info)-End-->
 
@@ -226,7 +226,7 @@ OH_AVErrCode OH_AVMuxer_WriteSampleBuffer(OH_AVMuxer *muxer, uint32_t trackIndex
 
 **Description**
 
-Writes a sample to a muxer. This function must be called after [OH_AVMuxer_Start](capi-native-avmuxer-h.md#oh_avmuxer_start) and before [OH_AVMuxer_Stop](capi-native-avmuxer-h.md#oh_avmuxer_stop). The caller must write the sample to the correct audio or video track based on the timing in **sample**.
+Writes a sample to a muxer. This function must be called after [OH_AVMuxer_Start()](capi-native-avmuxer-h.md#oh_avmuxer_start) and before [OH_AVMuxer_Stop()](capi-native-avmuxer-h.md#oh_avmuxer_stop). The caller must write the sample to the correct audio or video track based on the timing in **sample**.
 
 <!--Device-OH_AVErrCode OH_AVMuxer_WriteSampleBuffer(OH_AVMuxer *muxer, uint32_t trackIndex, const OH_AVBuffer *sample)--><!--Device-OH_AVErrCode OH_AVMuxer_WriteSampleBuffer(OH_AVMuxer *muxer, uint32_t trackIndex, const OH_AVBuffer *sample)-End-->
 

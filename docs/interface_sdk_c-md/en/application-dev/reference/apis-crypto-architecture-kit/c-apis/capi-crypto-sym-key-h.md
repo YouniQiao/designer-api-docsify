@@ -54,7 +54,7 @@ Creates a symmetric key generator instance based on the given algorithm name. Fo
 
 **Since**: 12
 
-**Resource release**: [OH_CryptoSymKeyGenerator_Destroy](#oh_cryptosymkeygenerator_destroy)
+**Resource release**: [OH_CryptoSymKeyGenerator_Destroy()](#oh_cryptosymkeygenerator_destroy)
 
 **Parameters**:
 
@@ -71,8 +71,8 @@ Creates a symmetric key generator instance based on the given algorithm name. Fo
 
 **Reference**:
 
-[OH_CryptoSymKeyGenerator_Generate](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_generate)
-[OH_CryptoSymKeyGenerator_Convert](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_convert)
+[OH_CryptoSymKeyGenerator_Generate()](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_generate)
+[OH_CryptoSymKeyGenerator_Convert()](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_convert)
 
 
 ### OH_CryptoSymKeyGenerator_Generate()
@@ -91,7 +91,7 @@ Generates a symmetric key randomly.
 
 **Since**: 12
 
-**Resource release**: [OH_CryptoSymKey_Destroy](#oh_cryptosymkey_destroy)
+**Resource release**: [OH_CryptoSymKey_Destroy()](#oh_cryptosymkey_destroy)
 
 **Parameters**:
 
@@ -122,7 +122,7 @@ Converts binary data into a symmetric key.
 
 **Since**: 12
 
-**Resource release**: [OH_CryptoSymKey_Destroy](#oh_cryptosymkey_destroy)
+**Resource release**: [OH_CryptoSymKey_Destroy()](#oh_cryptosymkey_destroy)
 
 **Parameters**:
 
@@ -232,7 +232,7 @@ Obtains the data of a symmetric key.
 
 **Since**: 12
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 

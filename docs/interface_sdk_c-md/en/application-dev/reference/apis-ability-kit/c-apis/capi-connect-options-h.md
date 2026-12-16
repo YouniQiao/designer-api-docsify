@@ -125,7 +125,7 @@ Creates a ConnectOptions object.<br> *
 
 | Type | Description |
 | -- | -- |
-| [OH_AbilityRuntime_ConnectOptions\*](capi-abilityruntime-oh-abilityruntime-connectoptions.md) | Returns a newly created OH_AbilityRuntime_ConnectOptions object. The caller is responsible for destroying the returned object by calling [OH_AbilityRuntime_DestroyConnectOptions](capi-connect-options-h.md#oh_abilityruntime_destroyconnectoptions) to avoid memory leaks. |
+| [OH_AbilityRuntime_ConnectOptions\*](capi-abilityruntime-oh-abilityruntime-connectoptions.md) | Returns a newly created OH_AbilityRuntime_ConnectOptions object. The caller is responsible for destroying the returned object by calling [OH_AbilityRuntime_DestroyConnectOptions()](capi-connect-options-h.md#oh_abilityruntime_destroyconnectoptions) to avoid memory leaks. |
 
 ### OH_AbilityRuntime_DestroyConnectOptions()
 

@@ -21,18 +21,18 @@
 | [OH_MIDIStatusCode OH_MIDIClient_Create(OH_MIDIClient \*\*client, OH_MIDICallbacks callbacks, void \*userData)](#oh_midiclient_create) | 创建MIDI客户端实例。客户端是使用MIDI服务的入口，所有MIDI操作都需要先创建客户端。 |
 | [OH_MIDIStatusCode OH_MIDIClient_Destroy(OH_MIDIClient \*client)](#oh_midiclient_destroy) | 销毁MIDI客户端并释放资源。 |
 | [OH_MIDIStatusCode OH_MIDIClient_GetDeviceCount(const OH_MIDIClient \*client, size_t \*count)](#oh_midiclient_getdevicecount) | 获取连接的MIDI设备数量。此函数用于确定存储设备信息所需的缓冲区大小。 <br>如果应用未获得蓝牙权限（ohos.permission.ACCESS_BLUETOOTH），蓝牙MIDI设备将不计入设备数量。 |
-| [OH_MIDIStatusCode OH_MIDIClient_GetDeviceInfos(const OH_MIDIClient \*client, OH_MIDIDeviceInformation \*infos, size_t capacity, size_t \*actualDeviceCount)](#oh_midiclient_getdeviceinfos) | 获取连接的MIDI设备信息。将设备信息写入infos参数指定的缓冲区。 缓冲区大小应基于[OH_MIDIClient_GetDeviceCount](capi-native-midi-h.md#oh_midiclient_getdevicecount)返回的数量进行分配。 <br>如果应用未获得蓝牙权限（ohos.permission.ACCESS_BLUETOOTH），蓝牙MIDI设备将不会包含在返回的设备信息中。 |
+| [OH_MIDIStatusCode OH_MIDIClient_GetDeviceInfos(const OH_MIDIClient \*client, OH_MIDIDeviceInformation \*infos, size_t capacity, size_t \*actualDeviceCount)](#oh_midiclient_getdeviceinfos) | 获取连接的MIDI设备信息。将设备信息写入infos参数指定的缓冲区。 缓冲区大小应基于[OH_MIDIClient_GetDeviceCount()](capi-native-midi-h.md#oh_midiclient_getdevicecount)返回的数量进行分配。 <br>如果应用未获得蓝牙权限（ohos.permission.ACCESS_BLUETOOTH），蓝牙MIDI设备将不会包含在返回的设备信息中。 |
 | [OH_MIDIStatusCode OH_MIDIClient_OpenDevice(OH_MIDIClient \*client, int64_t deviceId, OH_MIDIDevice \*\*device)](#oh_midiclient_opendevice) | 打开指定ID的MIDI设备。 |
-| [OH_MIDIStatusCode OH_MIDIClient_OpenBLEDevice(OH_MIDIClient \*client, const char \*deviceAddr, OH_MIDIClient_OnDeviceOpened callback, void \*userData)](#oh_midiclient_openbledevice) | 异步打开蓝牙低功耗（BLE）MIDI设备。此函数为异步操作，调用后立即返回状态码（表示请求是否成功发送）， 实际连接结果（成功或失败）将在BLE连接过程完成后通过提供的回调异步传递。使用[OH_MIDIClient_CloseDevice](capi-native-midi-h.md#oh_midiclient_closedevice)释放设备资源。 |
+| [OH_MIDIStatusCode OH_MIDIClient_OpenBLEDevice(OH_MIDIClient \*client, const char \*deviceAddr, OH_MIDIClient_OnDeviceOpened callback, void \*userData)](#oh_midiclient_openbledevice) | 异步打开蓝牙低功耗（BLE）MIDI设备。此函数为异步操作，调用后立即返回状态码（表示请求是否成功发送）， 实际连接结果（成功或失败）将在BLE连接过程完成后通过提供的回调异步传递。使用[OH_MIDIClient_CloseDevice()](capi-native-midi-h.md#oh_midiclient_closedevice)释放设备资源。 |
 | [OH_MIDIStatusCode OH_MIDIClient_CloseDevice(OH_MIDIClient \*client, OH_MIDIDevice \*device)](#oh_midiclient_closedevice) | 关闭MIDI设备。 |
 | [OH_MIDIStatusCode OH_MIDIClient_GetPortCount(const OH_MIDIClient \*client, int64_t deviceId, size_t \*count)](#oh_midiclient_getportcount) | 获取指定MIDI设备的端口数量。此函数用于确定存储端口信息所需的缓冲区大小。 |
-| [OH_MIDIStatusCode OH_MIDIClient_GetPortInfos(const OH_MIDIClient \*client, int64_t deviceId, OH_MIDIPortInformation \*infos, size_t capacity, size_t \*actualPortCount)](#oh_midiclient_getportinfos) | 获取指定MIDI设备的端口信息。将端口信息写入由调用者分配的缓冲区。缓冲区大小应基于[OH_MIDIClient_GetPortCount](capi-native-midi-h.md#oh_midiclient_getportcount)返回的数量进行分配。 |
+| [OH_MIDIStatusCode OH_MIDIClient_GetPortInfos(const OH_MIDIClient \*client, int64_t deviceId, OH_MIDIPortInformation \*infos, size_t capacity, size_t \*actualPortCount)](#oh_midiclient_getportinfos) | 获取指定MIDI设备的端口信息。将端口信息写入由调用者分配的缓冲区。缓冲区大小应基于[OH_MIDIClient_GetPortCount()](capi-native-midi-h.md#oh_midiclient_getportcount)返回的数量进行分配。 |
 | [OH_MIDIStatusCode OH_MIDIDevice_OpenInputPort(OH_MIDIDevice \*device, OH_MIDIPortDescriptor descriptor, OH_MIDIDevice_OnReceived callback, void \*userData)](#oh_mididevice_openinputport) | 打开MIDI输入端口（接收数据）。注册回调函数以接收MIDI数据流。 |
 | [OH_MIDIStatusCode OH_MIDIDevice_OpenOutputPort(OH_MIDIDevice \*device, OH_MIDIPortDescriptor descriptor)](#oh_mididevice_openoutputport) | 打开MIDI输出端口（发送数据）。 |
 | [OH_MIDIStatusCode OH_MIDIDevice_CloseInputPort(OH_MIDIDevice \*device, uint32_t portIndex)](#oh_mididevice_closeinputport) | 关闭MIDI输入端口。 |
 | [OH_MIDIStatusCode OH_MIDIDevice_CloseOutputPort(OH_MIDIDevice \*device, uint32_t portIndex)](#oh_mididevice_closeoutputport) | 关闭MIDI输出端口。 |
-| [OH_MIDIStatusCode OH_MIDIDevice_Send(OH_MIDIDevice \*device, uint32_t portIndex, const OH_MIDIEvent \*events, uint32_t eventCount, uint32_t \*eventsWritten)](#oh_mididevice_send) | 批量发送MIDI消息（非阻塞模式，每条消息具有原子性）。 此函数需要通过[OH_MIDIDevice_OpenOutputPort](capi-native-midi-h.md#oh_mididevice_openoutputport)打开的输出端口发送数据，portIndex应为一个已打开的输出端口索引。 说明，将MIDI事件数组写入共享内存缓冲区。 - 单条消息原子性：每条事件作为不可分割的单元处理，不会出现消息被截断的情况。 - 批量操作非原子性：整个数组不一定全部写入成功。如果缓冲区空间不足，已成功写入的事件不会被回滚。 函数返回[OH_MIDI_STATUS_WOULD_BLOCK](capi-native-midi-base-h.md#oh_midistatuscode)，并通过eventsWritten参数返回已成功写入的事件数量， 开发者可据此从断点处继续发送剩余事件。 |
-| [OH_MIDIStatusCode OH_MIDIDevice_SendSysEx(OH_MIDIDevice \*device, uint32_t portIndex, const uint8_t \*data, uint32_t byteSize)](#oh_mididevice_sendsysex) | 发送超过标准MIDI消息长度的SysEx（System Exclusive，系统独占消息），自动处理分包和阻塞等待。 这是一个实用函数，适用于将SysEx作为原始字节流（MIDI 1.0风格，F0...F7）处理的应用。 此函数需要通过[OH_MIDIDevice_OpenOutputPort](capi-native-midi-h.md#oh_mididevice_openoutputport)打开的输出端口发送数据。 <br>同时适用于[OH_MIDI_PROTOCOL_1_0](capi-native-midi-base-h.md#oh_midiprotocol)和[OH_MIDI_PROTOCOL_2_0](capi-native-midi-base-h.md#oh_midiprotocol)会话。 <br>操作系统MIDI服务会自动将数据转换为设备端口所需的格式。 |
+| [OH_MIDIStatusCode OH_MIDIDevice_Send(OH_MIDIDevice \*device, uint32_t portIndex, const OH_MIDIEvent \*events, uint32_t eventCount, uint32_t \*eventsWritten)](#oh_mididevice_send) | 批量发送MIDI消息（非阻塞模式，每条消息具有原子性）。 此函数需要通过[OH_MIDIDevice_OpenOutputPort()](capi-native-midi-h.md#oh_mididevice_openoutputport)打开的输出端口发送数据，portIndex应为一个已打开的输出端口索引。 说明，将MIDI事件数组写入共享内存缓冲区。 - 单条消息原子性：每条事件作为不可分割的单元处理，不会出现消息被截断的情况。 - 批量操作非原子性：整个数组不一定全部写入成功。如果缓冲区空间不足，已成功写入的事件不会被回滚。 函数返回[OH_MIDI_STATUS_WOULD_BLOCK](capi-native-midi-base-h.md#oh_midistatuscode)，并通过eventsWritten参数返回已成功写入的事件数量， 开发者可据此从断点处继续发送剩余事件。 |
+| [OH_MIDIStatusCode OH_MIDIDevice_SendSysEx(OH_MIDIDevice \*device, uint32_t portIndex, const uint8_t \*data, uint32_t byteSize)](#oh_mididevice_sendsysex) | 发送超过标准MIDI消息长度的SysEx（System Exclusive，系统独占消息），自动处理分包和阻塞等待。 这是一个实用函数，适用于将SysEx作为原始字节流（MIDI 1.0风格，F0...F7）处理的应用。 此函数需要通过[OH_MIDIDevice_OpenOutputPort()](capi-native-midi-h.md#oh_mididevice_openoutputport)打开的输出端口发送数据。 <br>同时适用于[OH_MIDI_PROTOCOL_1_0](capi-native-midi-base-h.md#oh_midiprotocol)和[OH_MIDI_PROTOCOL_2_0](capi-native-midi-base-h.md#oh_midiprotocol)会话。 <br>操作系统MIDI服务会自动将数据转换为设备端口所需的格式。 |
 | [OH_MIDIStatusCode OH_MIDIDevice_FlushOutputPort(OH_MIDIDevice \*device, uint32_t portIndex)](#oh_mididevice_flushoutputport) | 清空输出缓冲区中的待发送消息。立即丢弃指定端口输出缓冲区中等待的所有MIDI事件，包括已入队、计划在未来时间戳发送的事件。 适用于停止播放、切换音色或设备异常时需要取消尚未发送的MIDI事件的场景。 |
 
 ## 函数说明
@@ -49,7 +49,7 @@ OH_MIDIStatusCode OH_MIDIClient_Create(OH_MIDIClient **client, OH_MIDICallbacks 
 
 > **说明：**
 >
-> 资源管理和最佳实践： <br>MIDI是对低延迟有严格要求的系统服务。为确保实时性能和系统稳定性，服务强制执行以下限制： <br>1. 系统级限制：全局允许的活动MIDI客户端最大数量为8个。 <br>2. 每应用限制：每个应用UID允许的MIDI客户端最大数量为2个。建议应用在整个生命周期内维护单个MIDI客户端实例，用于管理多个设备/端口。 <br>在不再需要MIDI功能时，使用[OH_MIDIClient_Destroy](capi-native-midi-h.md#oh_midiclient_destroy)释放客户端及所有关联资源。
+> 资源管理和最佳实践： <br>MIDI是对低延迟有严格要求的系统服务。为确保实时性能和系统稳定性，服务强制执行以下限制： <br>1. 系统级限制：全局允许的活动MIDI客户端最大数量为8个。 <br>2. 每应用限制：每个应用UID允许的MIDI客户端最大数量为2个。建议应用在整个生命周期内维护单个MIDI客户端实例，用于管理多个设备/端口。 <br>在不再需要MIDI功能时，使用[OH_MIDIClient_Destroy()](capi-native-midi-h.md#oh_midiclient_destroy)释放客户端及所有关联资源。
 
 <!--Device-OH_MIDIStatusCode OH_MIDIClient_Create(OH_MIDIClient **client, OH_MIDICallbacks callbacks, void *userData)--><!--Device-OH_MIDIStatusCode OH_MIDIClient_Create(OH_MIDIClient **client, OH_MIDICallbacks callbacks, void *userData)-End-->
 
@@ -95,7 +95,7 @@ OH_MIDIStatusCode OH_MIDIClient_Destroy(OH_MIDIClient *client)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_MIDIClient](capi-ohmidi-oh-midiclientstruct.md) \*client | 目标客户端句柄。传入的client指针必须为[OH_MIDIClient_Create](capi-native-midi-h.md#oh_midiclient_create)创建的实例。 |
+| [OH_MIDIClient](capi-ohmidi-oh-midiclientstruct.md) \*client | 目标客户端句柄。传入的client指针必须为[OH_MIDIClient_Create()](capi-native-midi-h.md#oh_midiclient_create)创建的实例。 |
 
 **返回值：**
 
@@ -123,7 +123,7 @@ OH_MIDIStatusCode OH_MIDIClient_GetDeviceCount(const OH_MIDIClient *client, size
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_MIDIClient](capi-ohmidi-oh-midiclientstruct.md) \*client | MIDI客户端句柄。传入的client指针必须为[OH_MIDIClient_Create](capi-native-midi-h.md#oh_midiclient_create)创建的实例。 |
+| [const OH_MIDIClient](capi-ohmidi-oh-midiclientstruct.md) \*client | MIDI客户端句柄。传入的client指针必须为[OH_MIDIClient_Create()](capi-native-midi-h.md#oh_midiclient_create)创建的实例。 |
 | size_t \*count | 输出参数，用于接收设备数量。 |
 
 **返回值：**
@@ -140,7 +140,7 @@ OH_MIDIStatusCode OH_MIDIClient_GetDeviceInfos(const OH_MIDIClient *client, OH_M
 
 **描述：**
 
-获取连接的MIDI设备信息。将设备信息写入infos参数指定的缓冲区。 缓冲区大小应基于[OH_MIDIClient_GetDeviceCount](capi-native-midi-h.md#oh_midiclient_getdevicecount)返回的数量进行分配。 <br>如果应用未获得蓝牙权限（ohos.permission.ACCESS_BLUETOOTH），蓝牙MIDI设备将不会包含在返回的设备信息中。
+获取连接的MIDI设备信息。将设备信息写入infos参数指定的缓冲区。 缓冲区大小应基于[OH_MIDIClient_GetDeviceCount()](capi-native-midi-h.md#oh_midiclient_getdevicecount)返回的数量进行分配。 <br>如果应用未获得蓝牙权限（ohos.permission.ACCESS_BLUETOOTH），蓝牙MIDI设备将不会包含在返回的设备信息中。
 
 > **说明：**
 >
@@ -156,7 +156,7 @@ OH_MIDIStatusCode OH_MIDIClient_GetDeviceInfos(const OH_MIDIClient *client, OH_M
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_MIDIClient](capi-ohmidi-oh-midiclientstruct.md) \*client | MIDI客户端句柄。传入的client指针必须为[OH_MIDIClient_Create](capi-native-midi-h.md#oh_midiclient_create)创建的实例。 |
+| [const OH_MIDIClient](capi-ohmidi-oh-midiclientstruct.md) \*client | MIDI客户端句柄。传入的client指针必须为[OH_MIDIClient_Create()](capi-native-midi-h.md#oh_midiclient_create)创建的实例。 |
 | [OH_MIDIDeviceInformation](capi-ohmidi-oh-midideviceinformation.md) \*infos | 用户分配的缓冲区，用于存储设备信息。 |
 | size_t capacity | 缓冲区可容纳的最大元素数量。 |
 | size_t \*actualDeviceCount | 输出参数，用于接收实际写入的设备数量。 |
@@ -179,7 +179,7 @@ OH_MIDIStatusCode OH_MIDIClient_OpenDevice(OH_MIDIClient *client, int64_t device
 
 > **说明：**
 >
-> 使用[OH_MIDIClient_CloseDevice](capi-native-midi-h.md#oh_midiclient_closedevice)释放设备资源。
+> 使用[OH_MIDIClient_CloseDevice()](capi-native-midi-h.md#oh_midiclient_closedevice)释放设备资源。
 
 <!--Device-OH_MIDIStatusCode OH_MIDIClient_OpenDevice(OH_MIDIClient *client, int64_t deviceId, OH_MIDIDevice **device)--><!--Device-OH_MIDIStatusCode OH_MIDIClient_OpenDevice(OH_MIDIClient *client, int64_t deviceId, OH_MIDIDevice **device)-End-->
 
@@ -191,8 +191,8 @@ OH_MIDIStatusCode OH_MIDIClient_OpenDevice(OH_MIDIClient *client, int64_t device
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_MIDIClient](capi-ohmidi-oh-midiclientstruct.md) \*client | 目标客户端句柄。传入的client指针必须为[OH_MIDIClient_Create](capi-native-midi-h.md#oh_midiclient_create)创建的实例。 |
-| int64_t deviceId | 设备的唯一标识符，由[OH_MIDIClient_GetDeviceInfos](capi-native-midi-h.md#oh_midiclient_getdeviceinfos)获取。 |
+| [OH_MIDIClient](capi-ohmidi-oh-midiclientstruct.md) \*client | 目标客户端句柄。传入的client指针必须为[OH_MIDIClient_Create()](capi-native-midi-h.md#oh_midiclient_create)创建的实例。 |
+| int64_t deviceId | 设备的唯一标识符，由[OH_MIDIClient_GetDeviceInfos()](capi-native-midi-h.md#oh_midiclient_getdeviceinfos)获取。 |
 | [OH_MIDIDevice](capi-ohmidi-oh-mididevicestruct.md) \*\*device | 指向用于接收设备句柄的指针，由系统分配。 |
 
 **返回值：**
@@ -209,11 +209,11 @@ OH_MIDIStatusCode OH_MIDIClient_OpenBLEDevice(OH_MIDIClient *client, const char 
 
 **描述：**
 
-异步打开蓝牙低功耗（BLE）MIDI设备。此函数为异步操作，调用后立即返回状态码（表示请求是否成功发送）， 实际连接结果（成功或失败）将在BLE连接过程完成后通过提供的回调异步传递。使用[OH_MIDIClient_CloseDevice](capi-native-midi-h.md#oh_midiclient_closedevice)释放设备资源。
+异步打开蓝牙低功耗（BLE）MIDI设备。此函数为异步操作，调用后立即返回状态码（表示请求是否成功发送）， 实际连接结果（成功或失败）将在BLE连接过程完成后通过提供的回调异步传递。使用[OH_MIDIClient_CloseDevice()](capi-native-midi-h.md#oh_midiclient_closedevice)释放设备资源。
 
 > **说明：**
 >
-> 此函数会触发BLE扫描和连接过程，通常需要1-5秒的时间。使用[OH_MIDIClient_CloseDevice](capi-native-midi-h.md#oh_midiclient_closedevice)释放设备资源。
+> 此函数会触发BLE扫描和连接过程，通常需要1-5秒的时间。使用[OH_MIDIClient_CloseDevice()](capi-native-midi-h.md#oh_midiclient_closedevice)释放设备资源。
 
 <!--Device-OH_MIDIStatusCode OH_MIDIClient_OpenBLEDevice(OH_MIDIClient *client, const char *deviceAddr, OH_MIDIClient_OnDeviceOpened callback, void *userData)--><!--Device-OH_MIDIStatusCode OH_MIDIClient_OpenBLEDevice(OH_MIDIClient *client, const char *deviceAddr, OH_MIDIClient_OnDeviceOpened callback, void *userData)-End-->
 
@@ -227,7 +227,7 @@ OH_MIDIStatusCode OH_MIDIClient_OpenBLEDevice(OH_MIDIClient *client, const char 
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_MIDIClient](capi-ohmidi-oh-midiclientstruct.md) \*client | 目标客户端句柄。传入的client指针必须为[OH_MIDIClient_Create](capi-native-midi-h.md#oh_midiclient_create)创建的实例。 |
+| [OH_MIDIClient](capi-ohmidi-oh-midiclientstruct.md) \*client | 目标客户端句柄。传入的client指针必须为[OH_MIDIClient_Create()](capi-native-midi-h.md#oh_midiclient_create)创建的实例。 |
 | const char \*deviceAddr | BLE设备的MAC地址。 <br>格式："XX:XX:XX:XX:XX:XX"，X为十六进制字符0-9、A-F，例如："AA:BB:CC:DD:EE:FF"。 |
 | [OH_MIDIClient_OnDeviceOpened](capi-native-midi-base-h.md#oh_midiclient_ondeviceopened) callback | 连接过程完成时要调用的回调函数。 |
 | void \*userData | 传递给回调的用户自定义数据指针。 |
@@ -250,7 +250,7 @@ OH_MIDIStatusCode OH_MIDIClient_CloseDevice(OH_MIDIClient *client, OH_MIDIDevice
 
 > **说明：**
 >
-> 关闭设备时会同时关闭该设备上所有已打开的端口。 该功能与[OH_MIDIClient_OpenDevice](capi-native-midi-h.md#oh_midiclient_opendevice)或[OH_MIDIClient_OpenBLEDevice](capi-native-midi-h.md#oh_midiclient_openbledevice)配对使用。
+> 关闭设备时会同时关闭该设备上所有已打开的端口。 该功能与[OH_MIDIClient_OpenDevice()](capi-native-midi-h.md#oh_midiclient_opendevice)或[OH_MIDIClient_OpenBLEDevice()](capi-native-midi-h.md#oh_midiclient_openbledevice)配对使用。
 
 <!--Device-OH_MIDIStatusCode OH_MIDIClient_CloseDevice(OH_MIDIClient *client, OH_MIDIDevice *device)--><!--Device-OH_MIDIStatusCode OH_MIDIClient_CloseDevice(OH_MIDIClient *client, OH_MIDIDevice *device)-End-->
 
@@ -262,8 +262,8 @@ OH_MIDIStatusCode OH_MIDIClient_CloseDevice(OH_MIDIClient *client, OH_MIDIDevice
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_MIDIClient](capi-ohmidi-oh-midiclientstruct.md) \*client | 目标客户端句柄。传入的client指针必须为[OH_MIDIClient_Create](capi-native-midi-h.md#oh_midiclient_create)创建的实例。 |
-| [OH_MIDIDevice](capi-ohmidi-oh-mididevicestruct.md) \*device | 目标设备句柄。传入的device指针必须为[OH_MIDIClient_OpenDevice](capi-native-midi-h.md#oh_midiclient_opendevice)或[OH_MIDIClient_OpenBLEDevice](capi-native-midi-h.md#oh_midiclient_openbledevice)返回的实例。 |
+| [OH_MIDIClient](capi-ohmidi-oh-midiclientstruct.md) \*client | 目标客户端句柄。传入的client指针必须为[OH_MIDIClient_Create()](capi-native-midi-h.md#oh_midiclient_create)创建的实例。 |
+| [OH_MIDIDevice](capi-ohmidi-oh-mididevicestruct.md) \*device | 目标设备句柄。传入的device指针必须为[OH_MIDIClient_OpenDevice()](capi-native-midi-h.md#oh_midiclient_opendevice)或[OH_MIDIClient_OpenBLEDevice()](capi-native-midi-h.md#oh_midiclient_openbledevice)返回的实例。 |
 
 **返回值：**
 
@@ -291,8 +291,8 @@ OH_MIDIStatusCode OH_MIDIClient_GetPortCount(const OH_MIDIClient *client, int64_
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_MIDIClient](capi-ohmidi-oh-midiclientstruct.md) \*client | MIDI客户端句柄。传入的client指针必须为[OH_MIDIClient_Create](capi-native-midi-h.md#oh_midiclient_create)创建的实例。 |
-| int64_t deviceId | 目标设备ID，由[OH_MIDIClient_GetDeviceInfos](capi-native-midi-h.md#oh_midiclient_getdeviceinfos)获取。 |
+| [const OH_MIDIClient](capi-ohmidi-oh-midiclientstruct.md) \*client | MIDI客户端句柄。传入的client指针必须为[OH_MIDIClient_Create()](capi-native-midi-h.md#oh_midiclient_create)创建的实例。 |
+| int64_t deviceId | 目标设备ID，由[OH_MIDIClient_GetDeviceInfos()](capi-native-midi-h.md#oh_midiclient_getdeviceinfos)获取。 |
 | size_t \*count | 输出参数，用于接收端口数量。 |
 
 **返回值：**
@@ -309,7 +309,7 @@ OH_MIDIStatusCode OH_MIDIClient_GetPortInfos(const OH_MIDIClient *client, int64_
 
 **描述：**
 
-获取指定MIDI设备的端口信息。将端口信息写入由调用者分配的缓冲区。缓冲区大小应基于[OH_MIDIClient_GetPortCount](capi-native-midi-h.md#oh_midiclient_getportcount)返回的数量进行分配。
+获取指定MIDI设备的端口信息。将端口信息写入由调用者分配的缓冲区。缓冲区大小应基于[OH_MIDIClient_GetPortCount()](capi-native-midi-h.md#oh_midiclient_getportcount)返回的数量进行分配。
 
 > **说明：**
 >
@@ -325,8 +325,8 @@ OH_MIDIStatusCode OH_MIDIClient_GetPortInfos(const OH_MIDIClient *client, int64_
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_MIDIClient](capi-ohmidi-oh-midiclientstruct.md) \*client | MIDI客户端句柄。传入的client指针必须为[OH_MIDIClient_Create](capi-native-midi-h.md#oh_midiclient_create)创建的实例。 |
-| int64_t deviceId | 目标设备ID，由[OH_MIDIClient_GetDeviceInfos](capi-native-midi-h.md#oh_midiclient_getdeviceinfos)获取。 |
+| [const OH_MIDIClient](capi-ohmidi-oh-midiclientstruct.md) \*client | MIDI客户端句柄。传入的client指针必须为[OH_MIDIClient_Create()](capi-native-midi-h.md#oh_midiclient_create)创建的实例。 |
+| int64_t deviceId | 目标设备ID，由[OH_MIDIClient_GetDeviceInfos()](capi-native-midi-h.md#oh_midiclient_getdeviceinfos)获取。 |
 | [OH_MIDIPortInformation](capi-ohmidi-oh-midiportinformation.md) \*infos | 用户分配的缓冲区，用于存储端口信息。 |
 | size_t capacity | infos缓冲区可容纳的最大元素数量。 |
 | size_t \*actualPortCount | 输出参数，用于接收实际写入的端口数量。 |
@@ -349,7 +349,7 @@ OH_MIDIStatusCode OH_MIDIDevice_OpenInputPort(OH_MIDIDevice *device, OH_MIDIPort
 
 > **说明：**
 >
-> 使用[OH_MIDIDevice_CloseInputPort](capi-native-midi-h.md#oh_mididevice_closeinputport)关闭输入端口。
+> 使用[OH_MIDIDevice_CloseInputPort()](capi-native-midi-h.md#oh_mididevice_closeinputport)关闭输入端口。
 
 <!--Device-OH_MIDIStatusCode OH_MIDIDevice_OpenInputPort(OH_MIDIDevice *device, OH_MIDIPortDescriptor descriptor, OH_MIDIDevice_OnReceived callback, void *userData)--><!--Device-OH_MIDIStatusCode OH_MIDIDevice_OpenInputPort(OH_MIDIDevice *device, OH_MIDIPortDescriptor descriptor, OH_MIDIDevice_OnReceived callback, void *userData)-End-->
 
@@ -361,7 +361,7 @@ OH_MIDIStatusCode OH_MIDIDevice_OpenInputPort(OH_MIDIDevice *device, OH_MIDIPort
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_MIDIDevice](capi-ohmidi-oh-mididevicestruct.md) \*device | 目标设备句柄。传入的device指针必须为 [OH_MIDIClient_OpenDevice](capi-native-midi-h.md#oh_midiclient_opendevice)或[OH_MIDIClient_OpenBLEDevice](capi-native-midi-h.md#oh_midiclient_openbledevice)返回的实例。 |
+| [OH_MIDIDevice](capi-ohmidi-oh-mididevicestruct.md) \*device | 目标设备句柄。传入的device指针必须为 [OH_MIDIClient_OpenDevice()](capi-native-midi-h.md#oh_midiclient_opendevice)或[OH_MIDIClient_OpenBLEDevice()](capi-native-midi-h.md#oh_midiclient_openbledevice)返回的实例。 |
 | [OH_MIDIPortDescriptor](capi-ohmidi-oh-midiportdescriptor.md) descriptor | 端口索引和协议配置。 |
 | [OH_MIDIDevice_OnReceived](capi-native-midi-base-h.md#oh_mididevice_onreceived) callback | 有数据可用时调用的回调函数。 |
 | void \*userData | 传递给回调的用户自定义数据指针。 |
@@ -384,7 +384,7 @@ OH_MIDIStatusCode OH_MIDIDevice_OpenOutputPort(OH_MIDIDevice *device, OH_MIDIPor
 
 > **说明：**
 >
-> 使用[OH_MIDIDevice_CloseOutputPort](capi-native-midi-h.md#oh_mididevice_closeoutputport)关闭输出端口。
+> 使用[OH_MIDIDevice_CloseOutputPort()](capi-native-midi-h.md#oh_mididevice_closeoutputport)关闭输出端口。
 
 <!--Device-OH_MIDIStatusCode OH_MIDIDevice_OpenOutputPort(OH_MIDIDevice *device, OH_MIDIPortDescriptor descriptor)--><!--Device-OH_MIDIStatusCode OH_MIDIDevice_OpenOutputPort(OH_MIDIDevice *device, OH_MIDIPortDescriptor descriptor)-End-->
 
@@ -396,7 +396,7 @@ OH_MIDIStatusCode OH_MIDIDevice_OpenOutputPort(OH_MIDIDevice *device, OH_MIDIPor
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_MIDIDevice](capi-ohmidi-oh-mididevicestruct.md) \*device | 目标设备句柄。传入的device指针必须为 [OH_MIDIClient_OpenDevice](capi-native-midi-h.md#oh_midiclient_opendevice)或[OH_MIDIClient_OpenBLEDevice](capi-native-midi-h.md#oh_midiclient_openbledevice)返回的实例。 |
+| [OH_MIDIDevice](capi-ohmidi-oh-mididevicestruct.md) \*device | 目标设备句柄。传入的device指针必须为 [OH_MIDIClient_OpenDevice()](capi-native-midi-h.md#oh_midiclient_opendevice)或[OH_MIDIClient_OpenBLEDevice()](capi-native-midi-h.md#oh_midiclient_openbledevice)返回的实例。 |
 | [OH_MIDIPortDescriptor](capi-ohmidi-oh-midiportdescriptor.md) descriptor | 端口索引和协议配置。 |
 
 **返回值：**
@@ -417,7 +417,7 @@ OH_MIDIStatusCode OH_MIDIDevice_CloseInputPort(OH_MIDIDevice *device, uint32_t p
 
 > **说明：**
 >
-> 与[OH_MIDIDevice_OpenInputPort](capi-native-midi-h.md#oh_mididevice_openinputport)配对使用。
+> 与[OH_MIDIDevice_OpenInputPort()](capi-native-midi-h.md#oh_mididevice_openinputport)配对使用。
 
 <!--Device-OH_MIDIStatusCode OH_MIDIDevice_CloseInputPort(OH_MIDIDevice *device, uint32_t portIndex)--><!--Device-OH_MIDIStatusCode OH_MIDIDevice_CloseInputPort(OH_MIDIDevice *device, uint32_t portIndex)-End-->
 
@@ -429,8 +429,8 @@ OH_MIDIStatusCode OH_MIDIDevice_CloseInputPort(OH_MIDIDevice *device, uint32_t p
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_MIDIDevice](capi-ohmidi-oh-mididevicestruct.md) \*device | 目标设备句柄。传入的device指针必须为[OH_MIDIClient_OpenDevice](capi-native-midi-h.md#oh_midiclient_opendevice)或[OH_MIDIClient_OpenBLEDevice](capi-native-midi-h.md#oh_midiclient_openbledevice)返回的实例。 |
-| uint32_t portIndex | 要关闭的输入端口索引，须为已通过[OH_MIDIDevice_OpenInputPort](capi-native-midi-h.md#oh_mididevice_openinputport)打开的输入端口索引。 |
+| [OH_MIDIDevice](capi-ohmidi-oh-mididevicestruct.md) \*device | 目标设备句柄。传入的device指针必须为[OH_MIDIClient_OpenDevice()](capi-native-midi-h.md#oh_midiclient_opendevice)或[OH_MIDIClient_OpenBLEDevice()](capi-native-midi-h.md#oh_midiclient_openbledevice)返回的实例。 |
+| uint32_t portIndex | 要关闭的输入端口索引，须为已通过[OH_MIDIDevice_OpenInputPort()](capi-native-midi-h.md#oh_mididevice_openinputport)打开的输入端口索引。 |
 
 **返回值：**
 
@@ -450,7 +450,7 @@ OH_MIDIStatusCode OH_MIDIDevice_CloseOutputPort(OH_MIDIDevice *device, uint32_t 
 
 > **说明：**
 >
-> 与[OH_MIDIDevice_OpenOutputPort](capi-native-midi-h.md#oh_mididevice_openoutputport)配对使用。
+> 与[OH_MIDIDevice_OpenOutputPort()](capi-native-midi-h.md#oh_mididevice_openoutputport)配对使用。
 
 <!--Device-OH_MIDIStatusCode OH_MIDIDevice_CloseOutputPort(OH_MIDIDevice *device, uint32_t portIndex)--><!--Device-OH_MIDIStatusCode OH_MIDIDevice_CloseOutputPort(OH_MIDIDevice *device, uint32_t portIndex)-End-->
 
@@ -462,8 +462,8 @@ OH_MIDIStatusCode OH_MIDIDevice_CloseOutputPort(OH_MIDIDevice *device, uint32_t 
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_MIDIDevice](capi-ohmidi-oh-mididevicestruct.md) \*device | 目标设备句柄。传入的device指针必须为 [OH_MIDIClient_OpenDevice](capi-native-midi-h.md#oh_midiclient_opendevice)或[OH_MIDIClient_OpenBLEDevice](capi-native-midi-h.md#oh_midiclient_openbledevice)返回的实例。 |
-| uint32_t portIndex | 要关闭的输出端口索引，须为已通过[OH_MIDIDevice_OpenOutputPort](capi-native-midi-h.md#oh_mididevice_openoutputport)打开的端口索引。 |
+| [OH_MIDIDevice](capi-ohmidi-oh-mididevicestruct.md) \*device | 目标设备句柄。传入的device指针必须为 [OH_MIDIClient_OpenDevice()](capi-native-midi-h.md#oh_midiclient_opendevice)或[OH_MIDIClient_OpenBLEDevice()](capi-native-midi-h.md#oh_midiclient_openbledevice)返回的实例。 |
+| uint32_t portIndex | 要关闭的输出端口索引，须为已通过[OH_MIDIDevice_OpenOutputPort()](capi-native-midi-h.md#oh_mididevice_openoutputport)打开的端口索引。 |
 
 **返回值：**
 
@@ -479,7 +479,7 @@ OH_MIDIStatusCode OH_MIDIDevice_Send(OH_MIDIDevice *device, uint32_t portIndex, 
 
 **描述：**
 
-批量发送MIDI消息（非阻塞模式，每条消息具有原子性）。 此函数需要通过[OH_MIDIDevice_OpenOutputPort](capi-native-midi-h.md#oh_mididevice_openoutputport)打开的输出端口发送数据，portIndex应为一个已打开的输出端口索引。 说明，将MIDI事件数组写入共享内存缓冲区。
+批量发送MIDI消息（非阻塞模式，每条消息具有原子性）。 此函数需要通过[OH_MIDIDevice_OpenOutputPort()](capi-native-midi-h.md#oh_mididevice_openoutputport)打开的输出端口发送数据，portIndex应为一个已打开的输出端口索引。 说明，将MIDI事件数组写入共享内存缓冲区。
 
 - 单条消息原子性：每条事件作为不可分割的单元处理，不会出现消息被截断的情况。
 - 批量操作非原子性：整个数组不一定全部写入成功。如果缓冲区空间不足，已成功写入的事件不会被回滚。 函数返回[OH_MIDI_STATUS_WOULD_BLOCK](capi-native-midi-base-h.md#oh_midistatuscode)，并通过eventsWritten参数返回已成功写入的事件数量， 开发者可据此从断点处继续发送剩余事件。
@@ -494,8 +494,8 @@ OH_MIDIStatusCode OH_MIDIDevice_Send(OH_MIDIDevice *device, uint32_t portIndex, 
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_MIDIDevice](capi-ohmidi-oh-mididevicestruct.md) \*device | 目标设备句柄。传入的device指针必须为 [OH_MIDIClient_OpenDevice](capi-native-midi-h.md#oh_midiclient_opendevice)或[OH_MIDIClient_OpenBLEDevice](capi-native-midi-h.md#oh_midiclient_openbledevice)返回的实例。 |
-| uint32_t portIndex | 目标端口索引，须为已通过[OH_MIDIDevice_OpenOutputPort](capi-native-midi-h.md#oh_mididevice_openoutputport)打开的输出端口索引。 |
+| [OH_MIDIDevice](capi-ohmidi-oh-mididevicestruct.md) \*device | 目标设备句柄。传入的device指针必须为 [OH_MIDIClient_OpenDevice()](capi-native-midi-h.md#oh_midiclient_opendevice)或[OH_MIDIClient_OpenBLEDevice()](capi-native-midi-h.md#oh_midiclient_openbledevice)返回的实例。 |
+| uint32_t portIndex | 目标端口索引，须为已通过[OH_MIDIDevice_OpenOutputPort()](capi-native-midi-h.md#oh_mididevice_openoutputport)打开的输出端口索引。 |
 | [const OH_MIDIEvent](capi-ohmidi-oh-midievent.md) \*events | 指向要发送的事件数组的指针，内存空间需要由开发者分配。 |
 | uint32_t eventCount | 数组中的事件数量。 |
 | uint32_t \*eventsWritten | 输出参数，用于接收成功发送的事件数量。 当返回OH_MIDI_STATUS_WOULD_BLOCK时，可用于从断点处继续发送剩余事件。 |
@@ -514,7 +514,7 @@ OH_MIDIStatusCode OH_MIDIDevice_SendSysEx(OH_MIDIDevice *device, uint32_t portIn
 
 **描述：**
 
-发送超过标准MIDI消息长度的SysEx（System Exclusive，系统独占消息），自动处理分包和阻塞等待。 这是一个实用函数，适用于将SysEx作为原始字节流（MIDI 1.0风格，F0...F7）处理的应用。 此函数需要通过[OH_MIDIDevice_OpenOutputPort](capi-native-midi-h.md#oh_mididevice_openoutputport)打开的输出端口发送数据。 <br>同时适用于[OH_MIDI_PROTOCOL_1_0](capi-native-midi-base-h.md#oh_midiprotocol)和[OH_MIDI_PROTOCOL_2_0](capi-native-midi-base-h.md#oh_midiprotocol)会话。 <br>操作系统MIDI服务会自动将数据转换为设备端口所需的格式。
+发送超过标准MIDI消息长度的SysEx（System Exclusive，系统独占消息），自动处理分包和阻塞等待。 这是一个实用函数，适用于将SysEx作为原始字节流（MIDI 1.0风格，F0...F7）处理的应用。 此函数需要通过[OH_MIDIDevice_OpenOutputPort()](capi-native-midi-h.md#oh_mididevice_openoutputport)打开的输出端口发送数据。 <br>同时适用于[OH_MIDI_PROTOCOL_1_0](capi-native-midi-base-h.md#oh_midiprotocol)和[OH_MIDI_PROTOCOL_2_0](capi-native-midi-base-h.md#oh_midiprotocol)会话。 <br>操作系统MIDI服务会自动将数据转换为设备端口所需的格式。
 
 > **警告：**
 >
@@ -530,8 +530,8 @@ OH_MIDIStatusCode OH_MIDIDevice_SendSysEx(OH_MIDIDevice *device, uint32_t portIn
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_MIDIDevice](capi-ohmidi-oh-mididevicestruct.md) \*device | 目标设备句柄。传入的device指针必须为 [OH_MIDIClient_OpenDevice](capi-native-midi-h.md#oh_midiclient_opendevice)或[OH_MIDIClient_OpenBLEDevice](capi-native-midi-h.md#oh_midiclient_openbledevice)返回的实例。 |
-| uint32_t portIndex | 目标端口索引，须为已通过[OH_MIDIDevice_OpenOutputPort](capi-native-midi-h.md#oh_mididevice_openoutputport)打开的输出端口索引。 |
+| [OH_MIDIDevice](capi-ohmidi-oh-mididevicestruct.md) \*device | 目标设备句柄。传入的device指针必须为 [OH_MIDIClient_OpenDevice()](capi-native-midi-h.md#oh_midiclient_opendevice)或[OH_MIDIClient_OpenBLEDevice()](capi-native-midi-h.md#oh_midiclient_openbledevice)返回的实例。 |
+| uint32_t portIndex | 目标端口索引，须为已通过[OH_MIDIDevice_OpenOutputPort()](capi-native-midi-h.md#oh_mididevice_openoutputport)打开的输出端口索引。 |
 | const uint8_t \*data | 指向要发送的字节数据流的指针，内存空间需要由开发者分配。 |
 | uint32_t byteSize | 数据的字节大小。 |
 
@@ -539,7 +539,7 @@ OH_MIDIStatusCode OH_MIDIDevice_SendSysEx(OH_MIDIDevice *device, uint32_t portIn
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_MIDIStatusCode](capi-native-midi-base-h.md#oh_midistatuscode) | OH_MIDI_STATUS_OK：所有数据均已成功处理并写入。<br>OH_MIDI_STATUS_INVALID_DEVICE_HANDLE：设备句柄无效。<br>OH_MIDI_STATUS_INVALID_PORT：端口索引无效，或未打开。<br>OH_MIDI_STATUS_TIMEOUT：操作超时，无法在系统规定的超时时间内完成写入，可使用[OH_MIDIDevice_FlushOutputPort](capi-native-midi-h.md#oh_mididevice_flushoutputport)重置输出端口后重试。<br>OH_MIDI_STATUS_GENERIC_INVALID_ARGUMENT：参数data为nullptr，或byteSize为0。<br>OH_MIDI_STATUS_GENERIC_IPC_FAILURE：连接系统服务失败。 |
+| [OH_MIDIStatusCode](capi-native-midi-base-h.md#oh_midistatuscode) | OH_MIDI_STATUS_OK：所有数据均已成功处理并写入。<br>OH_MIDI_STATUS_INVALID_DEVICE_HANDLE：设备句柄无效。<br>OH_MIDI_STATUS_INVALID_PORT：端口索引无效，或未打开。<br>OH_MIDI_STATUS_TIMEOUT：操作超时，无法在系统规定的超时时间内完成写入，可使用[OH_MIDIDevice_FlushOutputPort()](capi-native-midi-h.md#oh_mididevice_flushoutputport)重置输出端口后重试。<br>OH_MIDI_STATUS_GENERIC_INVALID_ARGUMENT：参数data为nullptr，或byteSize为0。<br>OH_MIDI_STATUS_GENERIC_IPC_FAILURE：连接系统服务失败。 |
 
 ### OH_MIDIDevice_FlushOutputPort()
 
@@ -565,8 +565,8 @@ OH_MIDIStatusCode OH_MIDIDevice_FlushOutputPort(OH_MIDIDevice *device, uint32_t 
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_MIDIDevice](capi-ohmidi-oh-mididevicestruct.md) \*device | 目标设备句柄。传入的device指针必须为 [OH_MIDIClient_OpenDevice](capi-native-midi-h.md#oh_midiclient_opendevice)或[OH_MIDIClient_OpenBLEDevice](capi-native-midi-h.md#oh_midiclient_openbledevice)返回的实例。 |
-| uint32_t portIndex | 目标端口索引，须为已通过[OH_MIDIDevice_OpenOutputPort](capi-native-midi-h.md#oh_mididevice_openoutputport)打开的输出端口索引。 |
+| [OH_MIDIDevice](capi-ohmidi-oh-mididevicestruct.md) \*device | 目标设备句柄。传入的device指针必须为 [OH_MIDIClient_OpenDevice()](capi-native-midi-h.md#oh_midiclient_opendevice)或[OH_MIDIClient_OpenBLEDevice()](capi-native-midi-h.md#oh_midiclient_openbledevice)返回的实例。 |
+| uint32_t portIndex | 目标端口索引，须为已通过[OH_MIDIDevice_OpenOutputPort()](capi-native-midi-h.md#oh_mididevice_openoutputport)打开的输出端口索引。 |
 
 **返回值：**
 

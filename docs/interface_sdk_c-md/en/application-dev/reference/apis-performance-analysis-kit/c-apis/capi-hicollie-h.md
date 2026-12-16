@@ -41,10 +41,10 @@ Defines the interface of the HiCollie module.
 | [HiCollie_ErrorCode OH_HiCollie_Init_JankDetection(OH_HiCollie_BeginFunc\* beginFunc, OH_HiCollie_EndFunc\* endFunc, HiCollie_DetectionParam param)](#oh_hicollie_init_jankdetection) | - | Registers a callback used to detect service thread jank events. To monitor service thread jank events, you can implement two callbacks as instrumentation functions, placing them before and after the service thread event. |
 | [HiCollie_ErrorCode OH_HiCollie_Report(bool\* isSixSecond)](#oh_hicollie_report) | - | Reports a service thread stuck event and generates logs to help locate application stuck issues. Call **OH_HiCollie_Init_StuckDetection()** or **OH_HiCollie_Init_StuckDetectionWithTimeout()** to initialize the detection task. If the task times out, call **OH_HiCollie_Report()** to report the stuck event based on the service logic. |
 | [HiCollie_ErrorCode OH_HiCollie_ReportInputBlock()](#oh_hicollie_reportinputblock) | - | Reports an application input unresponsive event and generates logs to help locate application freeze issues. On a PC or tablet, a dialog box is displayed, prompting the user to wait or close the application. On other devices, no dialog box is displayed. You are advised to use this API in either of the following ways: Method 1 (recommended): Use this API together with **OH_HiCollie_Report**, **OH_HiCollie_Init_StuckDetection**, or **<br>OH_HiCollie_Init_StuckDetectionWithTimeout**. The service thread periodically checks whether it is frozen through the preceding APIs. When the service thread is frozen and an input event (such as screen tapping, mouse clicking, or keyboard input) occurs, the service thread calls **OH_HiCollie_ReportInputBlock**. Method 2: If the service thread can detect its own freeze without using the **OH_HiCollie_Report**, **<br>OH_HiCollie_Init_StuckDetection**, or **OH_HiCollie_Init_StuckDetectionWithTimeout** API, the application calls the *<br>*OH_HiCollie_ReportInputBlock** API based on the service thread freeze and input event. |
-| [typedef void (\*OH_HiCollie_Callback)(void\*)](#oh_hicollie_callback) | OH_HiCollie_Callback | Triggered when [OH_HiCollie_CancelTimer](capi-hicollie-h.md#oh_hicollie_canceltimer) is not called within the custom task timeout period after [OH_HiCollie_SetTimer](capi-hicollie-h.md#oh_hicollie_settimer) is called. |
+| [typedef void (\*OH_HiCollie_Callback)(void\*)](#oh_hicollie_callback) | OH_HiCollie_Callback | Triggered when [OH_HiCollie_CancelTimer()](capi-hicollie-h.md#oh_hicollie_canceltimer) is not called within the custom task timeout period after [OH_HiCollie_SetTimer()](capi-hicollie-h.md#oh_hicollie_settimer) is called. |
 | [HiCollie_ErrorCode OH_HiCollie_SetTimer(HiCollie_SetTimerParam param, int \*id)](#oh_hicollie_settimer) | - | Registers a timer to check whether the execution time of a function or code block exceeds the custom time. This API is used together with the **OH_HiCollie_CancelTimer** API. |
 | [void OH_HiCollie_CancelTimer(int id)](#oh_hicollie_canceltimer) | - | Cancels a timer based on the ID. This API is used together with the **OH_HiCollie_SetTimer** API. It must be used after the function or code block is executed. If a timer is not canceled within the custom time, a callback function is executed to generate fault logs for the specified timeout event. |
-| [typedef size_t (\*OH_HiCollie_FreezeCallback)(OH_HiCollie_Freeze_Type type, void\* buffer, size_t size)](#oh_hicollie_freezecallback) | OH_HiCollie_FreezeCallback | the freeze callback used in [OH_HiCollie_SetFreezeCallback](capi-hicollie-h.md#oh_hicollie_setfreezecallback) |
+| [typedef size_t (\*OH_HiCollie_FreezeCallback)(OH_HiCollie_Freeze_Type type, void\* buffer, size_t size)](#oh_hicollie_freezecallback) | OH_HiCollie_FreezeCallback | the freeze callback used in [OH_HiCollie_SetFreezeCallback()](capi-hicollie-h.md#oh_hicollie_setfreezecallback) |
 | [void\* OH_HiCollie_SetFreezeCallback(OH_HiCollie_FreezeCallback callback)](#oh_hicollie_setfreezecallback) | - | Sets the freeze event callback in the system. The system calls this function when a freeze event occurs. |
 | [HiCollie_ErrorCode OH_HiCollie_AssociateProcessReport(bool isFreezeEvent)](#oh_hicollie_associateprocessreport) | - | Reports a freeze event of a process. In this case, a **HiAppEvent** event of the **APP_HICOLLIE** type is generated. |
 
@@ -124,9 +124,9 @@ Enumerates the freeze event types returned by **FreezeCallback**.
 | OH_LIFECYCLE_HALF_TIMEOUT | The ability lifecycle times out for one period.<br>**Since**: 24<br><!--Device-OH_LIFECYCLE_HALF_TIMEOUT--><!--Device-OH_LIFECYCLE_HALF_TIMEOUT-End--> |
 | OH_LIFECYCLE_TIMEOUT | The ability lifecycle times out for two periods.<br>**Since**: 24<br><!--Device-OH_LIFECYCLE_TIMEOUT--><!--Device-OH_LIFECYCLE_TIMEOUT-End--> |
 | OH_APP_INPUT_BLOCK | Input event processing timeout.<br>**Since**: 24<br><!--Device-OH_APP_INPUT_BLOCK--><!--Device-OH_APP_INPUT_BLOCK-End--> |
-| OH_BUSINESS_THREAD_BLOCK_3S | A 3s freeze event is reported through [OH_HiCollie_Report](capi-hicollie-h.md#oh_hicollie_report).<br>**Since**: 24<br><!--Device-OH_BUSINESS_THREAD_BLOCK_3S--><!--Device-OH_BUSINESS_THREAD_BLOCK_3S-End--> |
-| OH_BUSINESS_THREAD_BLOCK_6S | A 6s freeze event is reported through [OH_HiCollie_Report](capi-hicollie-h.md#oh_hicollie_report).<br>**Since**: 24<br><!--Device-OH_BUSINESS_THREAD_BLOCK_6S--><!--Device-OH_BUSINESS_THREAD_BLOCK_6S-End--> |
-| OH_BUSINESS_INPUT_BLOCK | A freeze event is reported through [OH_HiCollie_ReportInputBlock](capi-hicollie-h.md#oh_hicollie_reportinputblock).<br>**Since**: 24<br><!--Device-OH_BUSINESS_INPUT_BLOCK--><!--Device-OH_BUSINESS_INPUT_BLOCK-End--> |
+| OH_BUSINESS_THREAD_BLOCK_3S | A 3s freeze event is reported through [OH_HiCollie_Report()](capi-hicollie-h.md#oh_hicollie_report).<br>**Since**: 24<br><!--Device-OH_BUSINESS_THREAD_BLOCK_3S--><!--Device-OH_BUSINESS_THREAD_BLOCK_3S-End--> |
+| OH_BUSINESS_THREAD_BLOCK_6S | A 6s freeze event is reported through [OH_HiCollie_Report()](capi-hicollie-h.md#oh_hicollie_report).<br>**Since**: 24<br><!--Device-OH_BUSINESS_THREAD_BLOCK_6S--><!--Device-OH_BUSINESS_THREAD_BLOCK_6S-End--> |
+| OH_BUSINESS_INPUT_BLOCK | A freeze event is reported through [OH_HiCollie_ReportInputBlock()](capi-hicollie-h.md#oh_hicollie_reportinputblock).<br>**Since**: 24<br><!--Device-OH_BUSINESS_INPUT_BLOCK--><!--Device-OH_BUSINESS_INPUT_BLOCK-End--> |
 
 
 ## Function description
@@ -336,7 +336,7 @@ typedef void (*OH_HiCollie_Callback)(void*)
 
 **Description**
 
-Triggered when [OH_HiCollie_CancelTimer](capi-hicollie-h.md#oh_hicollie_canceltimer) is not called within the custom task timeout period after [OH_HiCollie_SetTimer](capi-hicollie-h.md#oh_hicollie_settimer) is called.
+Triggered when [OH_HiCollie_CancelTimer()](capi-hicollie-h.md#oh_hicollie_canceltimer) is not called within the custom task timeout period after [OH_HiCollie_SetTimer()](capi-hicollie-h.md#oh_hicollie_settimer) is called.
 
 <!--Device-typedef void (*OH_HiCollie_Callback)(void*)--><!--Device-typedef void (*OH_HiCollie_Callback)(void*)-End-->
 
@@ -393,7 +393,7 @@ Cancels a timer based on the ID. This API is used together with the **OH_HiColli
 
 | Parameter | Description |
 | -- | -- |
-| int id | Timer ID updated after the [OH_HiCollie_SetTimer](capi-hicollie-h.md#oh_hicollie_settimer) function is executed. |
+| int id | Timer ID updated after the [OH_HiCollie_SetTimer()](capi-hicollie-h.md#oh_hicollie_settimer) function is executed. |
 
 ### OH_HiCollie_FreezeCallback()
 
@@ -403,7 +403,7 @@ typedef size_t (*OH_HiCollie_FreezeCallback)(OH_HiCollie_Freeze_Type type, void*
 
 **Description**
 
-the freeze callback used in [OH_HiCollie_SetFreezeCallback](capi-hicollie-h.md#oh_hicollie_setfreezecallback)
+the freeze callback used in [OH_HiCollie_SetFreezeCallback()](capi-hicollie-h.md#oh_hicollie_setfreezecallback)
 
 <!--Device-typedef size_t (*OH_HiCollie_FreezeCallback)(OH_HiCollie_Freeze_Type type, void* buffer, size_t size)--><!--Device-typedef size_t (*OH_HiCollie_FreezeCallback)(OH_HiCollie_Freeze_Type type, void* buffer, size_t size)-End-->
 

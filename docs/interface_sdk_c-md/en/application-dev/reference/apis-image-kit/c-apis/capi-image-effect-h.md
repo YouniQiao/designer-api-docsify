@@ -24,7 +24,7 @@ Declares the functions for rendering image.
 
 | Name | Description |
 | -- | -- |
-| [OH_ImageEffect \*OH_ImageEffect_Create(const char \*name)](#oh_imageeffect_create) | Create an OH_ImageEffect instance. It should be noted that the life cycle of the OH_ImageEffect instance pointed to by the return value * needs to be manually released by [OH_ImageEffect_Release](capi-image-effect-h.md#oh_imageeffect_release) |
+| [OH_ImageEffect \*OH_ImageEffect_Create(const char \*name)](#oh_imageeffect_create) | Create an OH_ImageEffect instance. It should be noted that the life cycle of the OH_ImageEffect instance pointed to by the return value * needs to be manually released by [OH_ImageEffect_Release()](capi-image-effect-h.md#oh_imageeffect_release) |
 | [OH_EffectFilter \*OH_ImageEffect_AddFilter(OH_ImageEffect \*imageEffect, const char \*filterName)](#oh_imageeffect_addfilter) | Create and add the OH_EffectFilter to the OH_ImageEffect |
 | [ImageEffect_ErrorCode OH_ImageEffect_AddFilterByFilter(OH_ImageEffect \*imageEffect, OH_EffectFilter \*filter)](#oh_imageeffect_addfilterbyfilter) | Add the OH_EffectFilter to the OH_ImageEffect by the OH_EffectFilter instance pointer |
 | [OH_EffectFilter \*OH_ImageEffect_InsertFilter(OH_ImageEffect \*imageEffect, uint32_t index, const char \*filterName)](#oh_imageeffect_insertfilter) | Create and add the OH_EffectFilter to the OH_ImageEffect by specified position |
@@ -64,7 +64,7 @@ OH_ImageEffect *OH_ImageEffect_Create(const char *name)
 
 **Description**
 
-Create an OH_ImageEffect instance. It should be noted that the life cycle of the OH_ImageEffect instance pointed to by the return value * needs to be manually released by [OH_ImageEffect_Release](capi-image-effect-h.md#oh_imageeffect_release)
+Create an OH_ImageEffect instance. It should be noted that the life cycle of the OH_ImageEffect instance pointed to by the return value * needs to be manually released by [OH_ImageEffect_Release()](capi-image-effect-h.md#oh_imageeffect_release)
 
 <!--Device-OH_ImageEffect *OH_ImageEffect_Create(const char *name)--><!--Device-OH_ImageEffect *OH_ImageEffect_Create(const char *name)-End-->
 

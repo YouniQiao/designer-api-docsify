@@ -143,7 +143,7 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIEventInjectCompositeCommand(ArkUI_Contex
 | -- | -- |
 | [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) uiContext | [in] UI实例指针，不能为NULL。调用方必须在该实例的UI线程上调用； 检测到线程违规时，将触发致命错误并终止进程。uniqueId必须能够解析为此实例内的节点。 uiContext需在本函数调用期间保持有效。 |
 | uint32_t uniqueId | [in] 目标节点的唯一Id。框架在uiContext实例中将此Id解析为对应的节点。 |
-| [const OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md) \*command | [in] 命令数据，不能为NULL，由[OH_ArkUI_NativeModule_UIJsonWrapperCreate](capi-ui-json-wrapper-h.md#oh_arkui_nativemodule_uijsonwrappercreate)创建的 [OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md)对象承载。命令内容的顶层结构为： {"schemaVersion": 1, "cmd": {"type": "<命令类型>", "action_info": { ... }}} 支持的命令类型、action_info 字段约束及示例，请参见接口开发指南。 函数返回前会在内部复制JSON数据；调用方拥有的command可在本函数返回后销毁。 |
+| [const OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md) \*command | [in] 命令数据，不能为NULL，由[OH_ArkUI_NativeModule_UIJsonWrapperCreate()](capi-ui-json-wrapper-h.md#oh_arkui_nativemodule_uijsonwrappercreate)创建的 [OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md)对象承载。命令内容的顶层结构为： {"schemaVersion": 1, "cmd": {"type": "<命令类型>", "action_info": { ... }}} 支持的命令类型、action_info 字段约束及示例，请参见接口开发指南。 函数返回前会在内部复制JSON数据；调用方拥有的command可在本函数返回后销毁。 |
 | [OH_ArkUI_NativeModule_UIEventInjectionCallback](capi-ui-event-injection-h.md#oh_arkui_nativemodule_uieventinjectioncallback) callback | [in] 完成回调，不能为NULL；请求受理后，须保持可调用直至回调返回， 即使调用方等待超时也不能提前释放回调资源。 |
 | void \*userData | [in] 传递给回调的自定义用户数据指针，可以为NULL。 用户数据由调用方管理。请求受理后，非NULL数据须保持有效直至回调返回，即使调用方等待超时也不能提前释放。 |
 

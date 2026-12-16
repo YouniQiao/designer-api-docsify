@@ -61,7 +61,7 @@ Creates an OH_AVMemory instance.
 
 | Type | Description |
 | -- | -- |
-| [OH_AVMemory \*](capi-core-oh-avmemory.md) | Pointer to the OH_AVMemory instance created. If the operation fails, NULL is returned. <br>The instance must be released by calling [OH_AVMemory_Destroy](capi-native-avmemory-h.md#oh_avmemory_destroy) when it is no longer required. <br>The possible causes of an operation failure are as follows: <br>1. The value of **size** is less than or equal to **0**. <br>2. The OH_AVMemory instance fails to be created. <br>3. Memory allocation fails. |
+| [OH_AVMemory \*](capi-core-oh-avmemory.md) | Pointer to the OH_AVMemory instance created. If the operation fails, NULL is returned. <br>The instance must be released by calling [OH_AVMemory_Destroy()](capi-native-avmemory-h.md#oh_avmemory_destroy) when it is no longer required. <br>The possible causes of an operation failure are as follows: <br>1. The value of **size** is less than or equal to **0**. <br>2. The OH_AVMemory instance fails to be created. <br>3. Memory allocation fails. |
 
 ### OH_AVMemory_GetAddr()
 

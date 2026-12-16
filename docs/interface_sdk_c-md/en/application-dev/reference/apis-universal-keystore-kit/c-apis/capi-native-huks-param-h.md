@@ -20,10 +20,10 @@ Provides APIs for constructing, using, and destroying a parameter set.
 
 | Name | Description |
 | -- | -- |
-| [struct OH_Huks_Result OH_Huks_InitParamSet(struct OH_Huks_ParamSet \*\*paramSet)](#oh_huks_initparamset) | Initializes a parameter set and allocates the default available memory space. The initialized parameter set needs to be released by using [OH_Huks_FreeParamSet](capi-native-huks-param-h.md#oh_huks_freeparamset). To add parameters to a parameter set, you need to use [OH_Huks_AddParams](capi-native-huks-param-h.md#oh_huks_addparams) to add parameters and use [OH_Huks_BuildParamSet](capi-native-huks-param-h.md#oh_huks_buildparamset) to construct the parameter set. |
-| [struct OH_Huks_Result OH_Huks_AddParams(struct OH_Huks_ParamSet \*paramSet, const struct OH_Huks_Param \*params, uint32_t paramCnt)](#oh_huks_addparams) | Adds parameters to a parameter set. After the parameters are added, use [OH_Huks_BuildParamSet](capi-native-huks-param-h.md#oh_huks_buildparamset) to construct a parameter set. |
-| [struct OH_Huks_Result OH_Huks_BuildParamSet(struct OH_Huks_ParamSet \*\*paramSet)](#oh_huks_buildparamset) | Constructs a parameter set. After [OH_Huks_InitParamSet](capi-native-huks-param-h.md#oh_huks_initparamset) is called to initialize the parameter set and [OH_Huks_AddParams](capi-native-huks-param-h.md#oh_huks_addparams) is called to add parameters, serialize the parameter set and copy the data of the BLOB type to the adjacent memory area at the end of the **paramSet** structure. |
-| [void OH_Huks_FreeParamSet(struct OH_Huks_ParamSet \*\*paramSet)](#oh_huks_freeparamset) | Frees a parameter set. This function frees the memory allocated by [OH_Huks_InitParamSet](capi-native-huks-param-h.md#oh_huks_initparamset). |
+| [struct OH_Huks_Result OH_Huks_InitParamSet(struct OH_Huks_ParamSet \*\*paramSet)](#oh_huks_initparamset) | Initializes a parameter set and allocates the default available memory space. The initialized parameter set needs to be released by using [OH_Huks_FreeParamSet()](capi-native-huks-param-h.md#oh_huks_freeparamset). To add parameters to a parameter set, you need to use [OH_Huks_AddParams()](capi-native-huks-param-h.md#oh_huks_addparams) to add parameters and use [OH_Huks_BuildParamSet()](capi-native-huks-param-h.md#oh_huks_buildparamset) to construct the parameter set. |
+| [struct OH_Huks_Result OH_Huks_AddParams(struct OH_Huks_ParamSet \*paramSet, const struct OH_Huks_Param \*params, uint32_t paramCnt)](#oh_huks_addparams) | Adds parameters to a parameter set. After the parameters are added, use [OH_Huks_BuildParamSet()](capi-native-huks-param-h.md#oh_huks_buildparamset) to construct a parameter set. |
+| [struct OH_Huks_Result OH_Huks_BuildParamSet(struct OH_Huks_ParamSet \*\*paramSet)](#oh_huks_buildparamset) | Constructs a parameter set. After [OH_Huks_InitParamSet()](capi-native-huks-param-h.md#oh_huks_initparamset) is called to initialize the parameter set and [OH_Huks_AddParams()](capi-native-huks-param-h.md#oh_huks_addparams) is called to add parameters, serialize the parameter set and copy the data of the BLOB type to the adjacent memory area at the end of the **paramSet** structure. |
+| [void OH_Huks_FreeParamSet(struct OH_Huks_ParamSet \*\*paramSet)](#oh_huks_freeparamset) | Frees a parameter set. This function frees the memory allocated by [OH_Huks_InitParamSet()](capi-native-huks-param-h.md#oh_huks_initparamset). |
 | [struct OH_Huks_Result OH_Huks_CopyParamSet(const struct OH_Huks_ParamSet \*fromParamSet, uint32_t fromParamSetSize, struct OH_Huks_ParamSet \*\*paramSet)](#oh_huks_copyparamset) | Copies a parameter set (deep copy). |
 | [struct OH_Huks_Result OH_Huks_GetParam(const struct OH_Huks_ParamSet \*paramSet, uint32_t tag, struct OH_Huks_Param \*\*param)](#oh_huks_getparam) | Obtains a parameter from a parameter set. |
 | [struct OH_Huks_Result OH_Huks_FreshParamSet(struct OH_Huks_ParamSet \*paramSet, bool isCopy)](#oh_huks_freshparamset) | Refreshes data of the [OH_Huks_Blob](capi-hukstypeapi-oh-huks-blob.md) type in a parameter set. |
@@ -42,7 +42,7 @@ struct OH_Huks_Result OH_Huks_InitParamSet(struct OH_Huks_ParamSet **paramSet)
 
 **Description**
 
-Initializes a parameter set and allocates the default available memory space. The initialized parameter set needs to be released by using [OH_Huks_FreeParamSet](capi-native-huks-param-h.md#oh_huks_freeparamset). To add parameters to a parameter set, you need to use [OH_Huks_AddParams](capi-native-huks-param-h.md#oh_huks_addparams) to add parameters and use [OH_Huks_BuildParamSet](capi-native-huks-param-h.md#oh_huks_buildparamset) to construct the parameter set.
+Initializes a parameter set and allocates the default available memory space. The initialized parameter set needs to be released by using [OH_Huks_FreeParamSet()](capi-native-huks-param-h.md#oh_huks_freeparamset). To add parameters to a parameter set, you need to use [OH_Huks_AddParams()](capi-native-huks-param-h.md#oh_huks_addparams) to add parameters and use [OH_Huks_BuildParamSet()](capi-native-huks-param-h.md#oh_huks_buildparamset) to construct the parameter set.
 
 <!--Device-struct OH_Huks_Result OH_Huks_InitParamSet(struct OH_Huks_ParamSet **paramSet)--><!--Device-struct OH_Huks_Result OH_Huks_InitParamSet(struct OH_Huks_ParamSet **paramSet)-End-->
 
@@ -70,7 +70,7 @@ struct OH_Huks_Result OH_Huks_AddParams(struct OH_Huks_ParamSet *paramSet, const
 
 **Description**
 
-Adds parameters to a parameter set. After the parameters are added, use [OH_Huks_BuildParamSet](capi-native-huks-param-h.md#oh_huks_buildparamset) to construct a parameter set.
+Adds parameters to a parameter set. After the parameters are added, use [OH_Huks_BuildParamSet()](capi-native-huks-param-h.md#oh_huks_buildparamset) to construct a parameter set.
 
 <!--Device-struct OH_Huks_Result OH_Huks_AddParams(struct OH_Huks_ParamSet *paramSet, const struct OH_Huks_Param *params, uint32_t paramCnt)--><!--Device-struct OH_Huks_Result OH_Huks_AddParams(struct OH_Huks_ParamSet *paramSet, const struct OH_Huks_Param *params, uint32_t paramCnt)-End-->
 
@@ -82,7 +82,7 @@ Adds parameters to a parameter set. After the parameters are added, use [OH_Huks
 
 | Parameter | Description |
 | -- | -- |
-| [struct OH_Huks_ParamSet](capi-hukstypeapi-oh-huks-paramset.md) \*paramSet | [in,out] Pointer to the parameter set to which parameters are to be added. The parameter set must be initialized using [OH_Huks_InitParamSet](capi-native-huks-param-h.md#oh_huks_initparamset). The value cannot be null. |
+| [struct OH_Huks_ParamSet](capi-hukstypeapi-oh-huks-paramset.md) \*paramSet | [in,out] Pointer to the parameter set to which parameters are to be added. The parameter set must be initialized using [OH_Huks_InitParamSet()](capi-native-huks-param-h.md#oh_huks_initparamset). The value cannot be null. |
 | [const struct OH_Huks_Param](capi-hukstypeapi-oh-huks-param.md) \*params | [in] Pointer to the array of parameters to add. The value cannot be null. |
 | uint32_t paramCnt | [in] Number of parameters to add. |
 
@@ -100,7 +100,7 @@ struct OH_Huks_Result OH_Huks_BuildParamSet(struct OH_Huks_ParamSet **paramSet)
 
 **Description**
 
-Constructs a parameter set. After [OH_Huks_InitParamSet](capi-native-huks-param-h.md#oh_huks_initparamset) is called to initialize the parameter set and [OH_Huks_AddParams](capi-native-huks-param-h.md#oh_huks_addparams) is called to add parameters, serialize the parameter set and copy the data of the BLOB type to the adjacent memory area at the end of the **paramSet** structure.
+Constructs a parameter set. After [OH_Huks_InitParamSet()](capi-native-huks-param-h.md#oh_huks_initparamset) is called to initialize the parameter set and [OH_Huks_AddParams()](capi-native-huks-param-h.md#oh_huks_addparams) is called to add parameters, serialize the parameter set and copy the data of the BLOB type to the adjacent memory area at the end of the **paramSet** structure.
 
 <!--Device-struct OH_Huks_Result OH_Huks_BuildParamSet(struct OH_Huks_ParamSet **paramSet)--><!--Device-struct OH_Huks_Result OH_Huks_BuildParamSet(struct OH_Huks_ParamSet **paramSet)-End-->
 
@@ -128,7 +128,7 @@ void OH_Huks_FreeParamSet(struct OH_Huks_ParamSet **paramSet)
 
 **Description**
 
-Frees a parameter set. This function frees the memory allocated by [OH_Huks_InitParamSet](capi-native-huks-param-h.md#oh_huks_initparamset).
+Frees a parameter set. This function frees the memory allocated by [OH_Huks_InitParamSet()](capi-native-huks-param-h.md#oh_huks_initparamset).
 
 <!--Device-void OH_Huks_FreeParamSet(struct OH_Huks_ParamSet **paramSet)--><!--Device-void OH_Huks_FreeParamSet(struct OH_Huks_ParamSet **paramSet)-End-->
 

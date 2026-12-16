@@ -22,10 +22,10 @@ Defines enumerations and APIs related to **Text** for configuring text styles, c
 | -- | -- | -- |
 | [OH_ArkUI_TextDataDetectorConfig](capi-arkui-nativemodule-oh-arkui-textdatadetectorconfig.md) | OH_ArkUI_TextDataDetectorConfig | Defines the configuration for text entity detection. By setting the entity types to be detected (such as phone numbers, URLs, emails, addresses, and dates), the corresponding entity detection feature is enabled in the text component, and the detected entities are presented in an interactive format. This applies to scenarios such as automatically recognizing contact information in chat messages and extracting links from documents. |
 | [ArkUI_TextMarqueeOptions](capi-arkui-nativemodule-arkui-textmarqueeoptions.md) | ArkUI_TextMarqueeOptions | Defines text marquee mode options, which are used to configure the display parameters of the text marquee effect. It is suitable for scenarios where long text content needs to be displayed cyclically in limited space, such as scrolling notification messages and scrolling titles, effectively solving the display problem when text exceeds the display area. |
-| [OH_ArkUI_TextController](capi-arkui-nativemodule-oh-arkui-textcontroller.md) | OH_ArkUI_TextController | Defines a text component controller, which is used to control and interact with the text component on the native side. You can create a controller object through [OH_ArkUI_TextController_Create](capi-text-h.md#oh_arkui_textcontroller_create). When the object is created, you must call [OH_ArkUI_TextController_Destroy](capi-text-h.md#oh_arkui_textcontroller_destroy) to destroy it and release resources after use. The two must be used in pairs; otherwise, memory leaks will occur. After the controller is created, you can use APIs such as [OH_ArkUI_TextController_SetStyledString](capi-native-type-h.md#oh_arkui_textcontroller_setstyledstring) to set the styled string of the text component, implementing dynamic management and style control of the text content. This is applicable to scenarios where the text component needs to be operated at the native layer. |
-| [OH_ArkUI_FontWeightConfigs](capi-arkui-nativemodule-oh-arkui-fontweightconfigs.md) | OH_ArkUI_FontWeightConfigs | Defines the font weight configurations of text. It is suitable for scenarios that require precise control over text font weight or where the text font weight needs to follow device font setting changes. You can create a text font weight configuration object through [OH_ArkUI_FontWeightConfigs_Create](capi-text-h.md#oh_arkui_fontweightconfigs_create), and must call [OH_ArkUI_FontWeightConfigs_Destroy](capi-text-h.md#oh_arkui_fontweightconfigs_destroy) to destroy the object and release resources after use to avoid memory leaks. After the configuration object is created, you can set and query the information through the following APIs: use [OH_ArkUI_FontWeightConfigs_SetEnableVariableFontWeight](capi-text-h.md#oh_arkui_fontweightconfigs_setenablevariablefontweight) to set whether to enable variable font weight adjustment, use [OH_ArkUI_FontWeightConfigs_GetEnableVariableFontWeight](capi-text-h.md#oh_arkui_fontweightconfigs_getenablevariablefontweight) to check whether variable font weight adjustment is enabled, use [OH_ArkUI_FontWeightConfigs_SetEnableDeviceFontWeightCategory](capi-text-h.md#oh_arkui_fontweightconfigs_setenabledevicefontweightcategory) to set whether the text font weight is updated with the font weight level of the device, and use [OH_ArkUI_FontWeightConfigs_GetEnableDeviceFontWeightCategory](capi-text-h.md#oh_arkui_fontweightconfigs_getenabledevicefontweightcategory) to check whether the text font weight is updated with the font weight level of the device. When this configuration object is used and is not a null pointer, if the user does not explicitly make the configuration through the APIs, each configuration item uses its default value (variable font weight adjustment is disabled by default, and text font weight is updated with the font weight level of the device by default). When this configuration object is a null pointer, the default values are not used, and the text font weight behavior is the same as that of the parent component. |
-| [OH_ArkUI_FontConfigs](capi-arkui-nativemodule-oh-arkui-fontconfigs.md) | OH_ArkUI_FontConfigs | Defines the font configurations of text. Currently, it supports setting and obtaining the font weight configuration through related APIs, and is applicable to scenarios that require custom font weight display effects. You can create a font configuration object through the [OH_ArkUI_FontConfigs_Create](capi-text-h.md#oh_arkui_fontconfigs_create) API and destroy it through the [OH_ArkUI_FontConfigs_Destroy](capi-text-h.md#oh_arkui_fontconfigs_destroy) API. After the configurations are created, you can set and query them through the following APIs: set the font weight configuration through the [OH_ArkUI_FontConfigs_SetFontWeightConfigs](capi-text-h.md#oh_arkui_fontconfigs_setfontweightconfigs) API, and obtain the font weight configuration through the [OH_ArkUI_FontConfigs_GetFontWeightConfigs](capi-text-h.md#oh_arkui_fontconfigs_getfontweightconfigs) API. |
-| [OH_ArkUI_NativeModule_LineSpacingOptions](capi-arkui-nativemodule-oh-arkui-nativemodule-linespacingoptions.md) | OH_ArkUI_NativeModule_LineSpacingOptions | Defines a text line spacing option object, which is used to set whether the text line spacing takes effect only between lines. You can create a line spacing option object by calling [OH_ArkUI_NativeModule_LineSpacingOptions_Create](capi-text-h.md#oh_arkui_nativemodule_linespacingoptions_create). After the object is used, you must call [OH_ArkUI_NativeModule_LineSpacingOptions_Destroy](capi-text-h.md#oh_arkui_nativemodule_linespacingoptions_destroy) to destroy it and release resources. The two APIs must be used in pairs; otherwise, a memory leak occurs. After the object is created, you can call [OH_ArkUI_NativeModule_LineSpacingOptions_SetOnlyBetweenLines](capi-text-h.md#oh_arkui_nativemodule_linespacingoptions_setonlybetweenlines) to set whether the line spacing takes effect only between lines, and call [OH_ArkUI_NativeModule_LineSpacingOptions_GetOnlyBetweenLines](capi-text-h.md#oh_arkui_nativemodule_linespacingoptions_getonlybetweenlines) to obtain the line spacing configuration. This struct is applicable to scenarios that require precise control over the display effect of text line spacing, such as text display where no line spacing is added to the first and last lines. |
+| [OH_ArkUI_TextController](capi-arkui-nativemodule-oh-arkui-textcontroller.md) | OH_ArkUI_TextController | Defines a text component controller, which is used to control and interact with the text component on the native side. You can create a controller object through [OH_ArkUI_TextController_Create()](capi-text-h.md#oh_arkui_textcontroller_create). When the object is created, you must call [OH_ArkUI_TextController_Destroy()](capi-text-h.md#oh_arkui_textcontroller_destroy) to destroy it and release resources after use. The two must be used in pairs; otherwise, memory leaks will occur. After the controller is created, you can use APIs such as [OH_ArkUI_TextController_SetStyledString()](capi-native-type-h.md#oh_arkui_textcontroller_setstyledstring) to set the styled string of the text component, implementing dynamic management and style control of the text content. This is applicable to scenarios where the text component needs to be operated at the native layer. |
+| [OH_ArkUI_FontWeightConfigs](capi-arkui-nativemodule-oh-arkui-fontweightconfigs.md) | OH_ArkUI_FontWeightConfigs | Defines the font weight configurations of text. It is suitable for scenarios that require precise control over text font weight or where the text font weight needs to follow device font setting changes. You can create a text font weight configuration object through [OH_ArkUI_FontWeightConfigs_Create()](capi-text-h.md#oh_arkui_fontweightconfigs_create), and must call [OH_ArkUI_FontWeightConfigs_Destroy()](capi-text-h.md#oh_arkui_fontweightconfigs_destroy) to destroy the object and release resources after use to avoid memory leaks. After the configuration object is created, you can set and query the information through the following APIs: use [OH_ArkUI_FontWeightConfigs_SetEnableVariableFontWeight()](capi-text-h.md#oh_arkui_fontweightconfigs_setenablevariablefontweight) to set whether to enable variable font weight adjustment, use [OH_ArkUI_FontWeightConfigs_GetEnableVariableFontWeight()](capi-text-h.md#oh_arkui_fontweightconfigs_getenablevariablefontweight) to check whether variable font weight adjustment is enabled, use [OH_ArkUI_FontWeightConfigs_SetEnableDeviceFontWeightCategory()](capi-text-h.md#oh_arkui_fontweightconfigs_setenabledevicefontweightcategory) to set whether the text font weight is updated with the font weight level of the device, and use [OH_ArkUI_FontWeightConfigs_GetEnableDeviceFontWeightCategory()](capi-text-h.md#oh_arkui_fontweightconfigs_getenabledevicefontweightcategory) to check whether the text font weight is updated with the font weight level of the device. When this configuration object is used and is not a null pointer, if the user does not explicitly make the configuration through the APIs, each configuration item uses its default value (variable font weight adjustment is disabled by default, and text font weight is updated with the font weight level of the device by default). When this configuration object is a null pointer, the default values are not used, and the text font weight behavior is the same as that of the parent component. |
+| [OH_ArkUI_FontConfigs](capi-arkui-nativemodule-oh-arkui-fontconfigs.md) | OH_ArkUI_FontConfigs | Defines the font configurations of text. Currently, it supports setting and obtaining the font weight configuration through related APIs, and is applicable to scenarios that require custom font weight display effects. You can create a font configuration object through the [OH_ArkUI_FontConfigs_Create()](capi-text-h.md#oh_arkui_fontconfigs_create) API and destroy it through the [OH_ArkUI_FontConfigs_Destroy()](capi-text-h.md#oh_arkui_fontconfigs_destroy) API. After the configurations are created, you can set and query them through the following APIs: set the font weight configuration through the [OH_ArkUI_FontConfigs_SetFontWeightConfigs()](capi-text-h.md#oh_arkui_fontconfigs_setfontweightconfigs) API, and obtain the font weight configuration through the [OH_ArkUI_FontConfigs_GetFontWeightConfigs()](capi-text-h.md#oh_arkui_fontconfigs_getfontweightconfigs) API. |
+| [OH_ArkUI_NativeModule_LineSpacingOptions](capi-arkui-nativemodule-oh-arkui-nativemodule-linespacingoptions.md) | OH_ArkUI_NativeModule_LineSpacingOptions | Defines a text line spacing option object, which is used to set whether the text line spacing takes effect only between lines. You can create a line spacing option object by calling [OH_ArkUI_NativeModule_LineSpacingOptions_Create()](capi-text-h.md#oh_arkui_nativemodule_linespacingoptions_create). After the object is used, you must call [OH_ArkUI_NativeModule_LineSpacingOptions_Destroy()](capi-text-h.md#oh_arkui_nativemodule_linespacingoptions_destroy) to destroy it and release resources. The two APIs must be used in pairs; otherwise, a memory leak occurs. After the object is created, you can call [OH_ArkUI_NativeModule_LineSpacingOptions_SetOnlyBetweenLines()](capi-text-h.md#oh_arkui_nativemodule_linespacingoptions_setonlybetweenlines) to set whether the line spacing takes effect only between lines, and call [OH_ArkUI_NativeModule_LineSpacingOptions_GetOnlyBetweenLines()](capi-text-h.md#oh_arkui_nativemodule_linespacingoptions_getonlybetweenlines) to obtain the line spacing configuration. This struct is applicable to scenarios that require precise control over the display effect of text line spacing, such as text display where no line spacing is added to the first and last lines. |
 
 ### Enums
 
@@ -42,8 +42,8 @@ Defines enumerations and APIs related to **Text** for configuring text styles, c
 
 | Name | Description |
 | -- | -- |
-| [ArkUI_TextMarqueeOptions\* OH_ArkUI_TextMarqueeOptions_Create()](#oh_arkui_textmarqueeoptions_create) | Creates a text marquee option object. When the object is no longer used, call [OH_ArkUI_TextMarqueeOptions_Dispose](capi-text-h.md#oh_arkui_textmarqueeoptions_dispose) to dispose of it and release resources to avoid memory leaks. |
-| [void OH_ArkUI_TextMarqueeOptions_Dispose(ArkUI_TextMarqueeOptions\* option)](#oh_arkui_textmarqueeoptions_dispose) | Disposes of the text marquee option object. This API must be used in pair with [OH_ArkUI_TextMarqueeOptions_Create](capi-text-h.md#oh_arkui_textmarqueeoptions_create); otherwise, memory leaks will occur. |
+| [ArkUI_TextMarqueeOptions\* OH_ArkUI_TextMarqueeOptions_Create()](#oh_arkui_textmarqueeoptions_create) | Creates a text marquee option object. When the object is no longer used, call [OH_ArkUI_TextMarqueeOptions_Dispose()](capi-text-h.md#oh_arkui_textmarqueeoptions_dispose) to dispose of it and release resources to avoid memory leaks. |
+| [void OH_ArkUI_TextMarqueeOptions_Dispose(ArkUI_TextMarqueeOptions\* option)](#oh_arkui_textmarqueeoptions_dispose) | Disposes of the text marquee option object. This API must be used in pair with [OH_ArkUI_TextMarqueeOptions_Create()](capi-text-h.md#oh_arkui_textmarqueeoptions_create); otherwise, memory leaks will occur. |
 | [void OH_ArkUI_TextMarqueeOptions_SetStart(ArkUI_TextMarqueeOptions\* option, bool start)](#oh_arkui_textmarqueeoptions_setstart) | Sets whether to play the text marquee option. |
 | [bool OH_ArkUI_TextMarqueeOptions_GetStart(ArkUI_TextMarqueeOptions\* option)](#oh_arkui_textmarqueeoptions_getstart) | Obtains whether the text marquee option is played. |
 | [void OH_ArkUI_TextMarqueeOptions_SetStep(ArkUI_TextMarqueeOptions\* option, float step)](#oh_arkui_textmarqueeoptions_setstep) | Sets the step of the text marquee option. |
@@ -62,21 +62,21 @@ Defines enumerations and APIs related to **Text** for configuring text styles, c
 | [ArkUI_MarqueeStartPolicy OH_ArkUI_TextMarqueeOptions_GetStartPolicy(ArkUI_TextMarqueeOptions\* option)](#oh_arkui_textmarqueeoptions_getstartpolicy) | Obtains the startup policy of the text marquee option. |
 | [void OH_ArkUI_TextMarqueeOptions_SetUpdatePolicy(ArkUI_TextMarqueeOptions\* option, ArkUI_MarqueeUpdatePolicy updatePolicy)](#oh_arkui_textmarqueeoptions_setupdatepolicy) | Sets the update policy of the text marquee option. |
 | [ArkUI_MarqueeUpdatePolicy OH_ArkUI_TextMarqueeOptions_GetUpdatePolicy(ArkUI_TextMarqueeOptions\* option)](#oh_arkui_textmarqueeoptions_getupdatepolicy) | Obtains the update policy of the text marquee option. |
-| [OH_ArkUI_TextDataDetectorConfig\* OH_ArkUI_TextDataDetectorConfig_Create()](#oh_arkui_textdatadetectorconfig_create) | Creates a text entity recognition configuration object. When the object is no longer used, call [OH_ArkUI_TextDataDetectorConfig_Destroy](capi-text-h.md#oh_arkui_textdatadetectorconfig_destroy) to destroy it and release resources to avoid memory leaks. |
+| [OH_ArkUI_TextDataDetectorConfig\* OH_ArkUI_TextDataDetectorConfig_Create()](#oh_arkui_textdatadetectorconfig_create) | Creates a text entity recognition configuration object. When the object is no longer used, call [OH_ArkUI_TextDataDetectorConfig_Destroy()](capi-text-h.md#oh_arkui_textdatadetectorconfig_destroy) to destroy it and release resources to avoid memory leaks. |
 | [void OH_ArkUI_TextDataDetectorConfig_Destroy(OH_ArkUI_TextDataDetectorConfig\* config)](#oh_arkui_textdatadetectorconfig_destroy) | Destroys the text entity recognition configuration object. |
-| [OH_ArkUI_TextController\* OH_ArkUI_TextController_Create()](#oh_arkui_textcontroller_create) | Creates a text controller object. When the object is no longer used, call [OH_ArkUI_TextController_Destroy](capi-text-h.md#oh_arkui_textcontroller_destroy) to destroy it and release resources to avoid memory leaks. |
-| [void OH_ArkUI_TextController_Destroy(OH_ArkUI_TextController\* controller)](#oh_arkui_textcontroller_destroy) | Destroys the text controller object. This API must be used in pair with [OH_ArkUI_TextController_Create](capi-text-h.md#oh_arkui_textcontroller_create); otherwise, memory leaks will occur. |
-| [OH_ArkUI_FontWeightConfigs\* OH_ArkUI_FontWeightConfigs_Create()](#oh_arkui_fontweightconfigs_create) | Creates a text font weight configuration object. When the object is no longer used, call [OH_ArkUI_FontWeightConfigs_Destroy](capi-text-h.md#oh_arkui_fontweightconfigs_destroy) to destroy it and release resources to avoid memory leaks. |
-| [void OH_ArkUI_FontWeightConfigs_Destroy(OH_ArkUI_FontWeightConfigs\* option)](#oh_arkui_fontweightconfigs_destroy) | Destroys the text font weight configuration object. This API must be used in pair with [OH_ArkUI_FontWeightConfigs_Create](capi-text-h.md#oh_arkui_fontweightconfigs_create); otherwise, memory leaks will occur. |
+| [OH_ArkUI_TextController\* OH_ArkUI_TextController_Create()](#oh_arkui_textcontroller_create) | Creates a text controller object. When the object is no longer used, call [OH_ArkUI_TextController_Destroy()](capi-text-h.md#oh_arkui_textcontroller_destroy) to destroy it and release resources to avoid memory leaks. |
+| [void OH_ArkUI_TextController_Destroy(OH_ArkUI_TextController\* controller)](#oh_arkui_textcontroller_destroy) | Destroys the text controller object. This API must be used in pair with [OH_ArkUI_TextController_Create()](capi-text-h.md#oh_arkui_textcontroller_create); otherwise, memory leaks will occur. |
+| [OH_ArkUI_FontWeightConfigs\* OH_ArkUI_FontWeightConfigs_Create()](#oh_arkui_fontweightconfigs_create) | Creates a text font weight configuration object. When the object is no longer used, call [OH_ArkUI_FontWeightConfigs_Destroy()](capi-text-h.md#oh_arkui_fontweightconfigs_destroy) to destroy it and release resources to avoid memory leaks. |
+| [void OH_ArkUI_FontWeightConfigs_Destroy(OH_ArkUI_FontWeightConfigs\* option)](#oh_arkui_fontweightconfigs_destroy) | Destroys the text font weight configuration object. This API must be used in pair with [OH_ArkUI_FontWeightConfigs_Create()](capi-text-h.md#oh_arkui_fontweightconfigs_create); otherwise, memory leaks will occur. |
 | [void OH_ArkUI_FontWeightConfigs_SetEnableVariableFontWeight(OH_ArkUI_FontWeightConfigs\* option, bool enable)](#oh_arkui_fontweightconfigs_setenablevariablefontweight) | Sets whether to enable variable font weight adjustment. Variable font weight adjustment allows the font to display weight at any integer value from 100 to 900, enabling finer control over font weight. |
 | [bool OH_ArkUI_FontWeightConfigs_GetEnableVariableFontWeight(OH_ArkUI_FontWeightConfigs\* option)](#oh_arkui_fontweightconfigs_getenablevariablefontweight) | Obtains whether variable font weight adjustment is enabled for the text font weight configuration object. |
 | [void OH_ArkUI_FontWeightConfigs_SetEnableDeviceFontWeightCategory(OH_ArkUI_FontWeightConfigs\* option, bool enable)](#oh_arkui_fontweightconfigs_setenabledevicefontweightcategory) | Sets whether to automatically update the text font weight when the font weight level of the device changes. The font weight level of the device refers to the global font weight configuration in system settings, which users can adjust in system settings. |
 | [bool OH_ArkUI_FontWeightConfigs_GetEnableDeviceFontWeightCategory(OH_ArkUI_FontWeightConfigs\* option)](#oh_arkui_fontweightconfigs_getenabledevicefontweightcategory) | Obtains whether the text font weight is updated along with the font weight level of the device. |
-| [OH_ArkUI_FontConfigs\* OH_ArkUI_FontConfigs_Create()](#oh_arkui_fontconfigs_create) | Creates a text font configuration object. When the object is no longer used, call [OH_ArkUI_FontConfigs_Destroy](capi-text-h.md#oh_arkui_fontconfigs_destroy) to destroy it and release resources to avoid memory leaks. |
-| [void OH_ArkUI_FontConfigs_Destroy(OH_ArkUI_FontConfigs\* option)](#oh_arkui_fontconfigs_destroy) | Destroys the text font configuration object. This API must be used in pair with [OH_ArkUI_FontConfigs_Create](capi-text-h.md#oh_arkui_fontconfigs_create); otherwise, memory leaks will occur. |
+| [OH_ArkUI_FontConfigs\* OH_ArkUI_FontConfigs_Create()](#oh_arkui_fontconfigs_create) | Creates a text font configuration object. When the object is no longer used, call [OH_ArkUI_FontConfigs_Destroy()](capi-text-h.md#oh_arkui_fontconfigs_destroy) to destroy it and release resources to avoid memory leaks. |
+| [void OH_ArkUI_FontConfigs_Destroy(OH_ArkUI_FontConfigs\* option)](#oh_arkui_fontconfigs_destroy) | Destroys the text font configuration object. This API must be used in pair with [OH_ArkUI_FontConfigs_Create()](capi-text-h.md#oh_arkui_fontconfigs_create); otherwise, memory leaks will occur. |
 | [void OH_ArkUI_FontConfigs_SetFontWeightConfigs(OH_ArkUI_FontConfigs\* option, OH_ArkUI_FontWeightConfigs\* fontWeightConfigs)](#oh_arkui_fontconfigs_setfontweightconfigs) | Sets the text font weight configurations for the text font configuration object. |
 | [OH_ArkUI_FontWeightConfigs\* OH_ArkUI_FontConfigs_GetFontWeightConfigs(OH_ArkUI_FontConfigs\* option)](#oh_arkui_fontconfigs_getfontweightconfigs) | Obtains the text font weight configurations of the text font configuration object. |
-| [OH_ArkUI_NativeModule_LineSpacingOptions \*OH_ArkUI_NativeModule_LineSpacingOptions_Create()](#oh_arkui_nativemodule_linespacingoptions_create) | Creates a text line spacing option object. After use, call [OH_ArkUI_NativeModule_LineSpacingOptions_Destroy](capi-text-h.md#oh_arkui_nativemodule_linespacingoptions_destroy) to destroy the object. |
+| [OH_ArkUI_NativeModule_LineSpacingOptions \*OH_ArkUI_NativeModule_LineSpacingOptions_Create()](#oh_arkui_nativemodule_linespacingoptions_create) | Creates a text line spacing option object. After use, call [OH_ArkUI_NativeModule_LineSpacingOptions_Destroy()](capi-text-h.md#oh_arkui_nativemodule_linespacingoptions_destroy) to destroy the object. |
 | [void OH_ArkUI_NativeModule_LineSpacingOptions_Destroy(OH_ArkUI_NativeModule_LineSpacingOptions \*options)](#oh_arkui_nativemodule_linespacingoptions_destroy) | Destroys a text line spacing option object. |
 | [ArkUI_ErrorCode OH_ArkUI_NativeModule_LineSpacingOptions_SetOnlyBetweenLines(OH_ArkUI_NativeModule_LineSpacingOptions \*options, bool onlyBetweenLines)](#oh_arkui_nativemodule_linespacingoptions_setonlybetweenlines) | Sets the **onlyBetweenLines** parameter of the text line spacing options. When set to **true**, the line spacing is applied only between lines, with no extra line spacing above the first line or below the last line. When set to **false**, line spacing also exists above the first line and below the last line. |
 | [ArkUI_ErrorCode OH_ArkUI_NativeModule_LineSpacingOptions_GetOnlyBetweenLines(const OH_ArkUI_NativeModule_LineSpacingOptions \*options, bool \*onlyBetweenLines)](#oh_arkui_nativemodule_linespacingoptions_getonlybetweenlines) | Obtains the **onlyBetweenLines** parameter of the text line spacing options. |
@@ -236,7 +236,7 @@ ArkUI_TextMarqueeOptions* OH_ArkUI_TextMarqueeOptions_Create()
 
 **Description**
 
-Creates a text marquee option object. When the object is no longer used, call [OH_ArkUI_TextMarqueeOptions_Dispose](capi-text-h.md#oh_arkui_textmarqueeoptions_dispose) to dispose of it and release resources to avoid memory leaks.
+Creates a text marquee option object. When the object is no longer used, call [OH_ArkUI_TextMarqueeOptions_Dispose()](capi-text-h.md#oh_arkui_textmarqueeoptions_dispose) to dispose of it and release resources to avoid memory leaks.
 
 <!--Device-ArkUI_TextMarqueeOptions* OH_ArkUI_TextMarqueeOptions_Create()--><!--Device-ArkUI_TextMarqueeOptions* OH_ArkUI_TextMarqueeOptions_Create()-End-->
 
@@ -248,7 +248,7 @@ Creates a text marquee option object. When the object is no longer used, call [O
 
 | Type | Description |
 | -- | -- |
-| [ArkUI_TextMarqueeOptions\*](capi-arkui-nativemodule-arkui-textmarqueeoptions.md) | Pointer to the text marquee option object. If creation fails, a null pointer is returned. You need to call [OH_ArkUI_TextMarqueeOptions_Dispose](capi-text-h.md#oh_arkui_textmarqueeoptions_dispose) to dispose of it after use. |
+| [ArkUI_TextMarqueeOptions\*](capi-arkui-nativemodule-arkui-textmarqueeoptions.md) | Pointer to the text marquee option object. If creation fails, a null pointer is returned. You need to call [OH_ArkUI_TextMarqueeOptions_Dispose()](capi-text-h.md#oh_arkui_textmarqueeoptions_dispose) to dispose of it after use. |
 
 ### OH_ArkUI_TextMarqueeOptions_Dispose()
 
@@ -258,7 +258,7 @@ void OH_ArkUI_TextMarqueeOptions_Dispose(ArkUI_TextMarqueeOptions* option)
 
 **Description**
 
-Disposes of the text marquee option object. This API must be used in pair with [OH_ArkUI_TextMarqueeOptions_Create](capi-text-h.md#oh_arkui_textmarqueeoptions_create); otherwise, memory leaks will occur.
+Disposes of the text marquee option object. This API must be used in pair with [OH_ArkUI_TextMarqueeOptions_Create()](capi-text-h.md#oh_arkui_textmarqueeoptions_create); otherwise, memory leaks will occur.
 
 <!--Device-void OH_ArkUI_TextMarqueeOptions_Dispose(ArkUI_TextMarqueeOptions* option)--><!--Device-void OH_ArkUI_TextMarqueeOptions_Dispose(ArkUI_TextMarqueeOptions* option)-End-->
 
@@ -739,7 +739,7 @@ OH_ArkUI_TextDataDetectorConfig* OH_ArkUI_TextDataDetectorConfig_Create()
 
 **Description**
 
-Creates a text entity recognition configuration object. When the object is no longer used, call [OH_ArkUI_TextDataDetectorConfig_Destroy](capi-text-h.md#oh_arkui_textdatadetectorconfig_destroy) to destroy it and release resources to avoid memory leaks.
+Creates a text entity recognition configuration object. When the object is no longer used, call [OH_ArkUI_TextDataDetectorConfig_Destroy()](capi-text-h.md#oh_arkui_textdatadetectorconfig_destroy) to destroy it and release resources to avoid memory leaks.
 
 <!--Device-OH_ArkUI_TextDataDetectorConfig* OH_ArkUI_TextDataDetectorConfig_Create()--><!--Device-OH_ArkUI_TextDataDetectorConfig* OH_ArkUI_TextDataDetectorConfig_Create()-End-->
 
@@ -751,7 +751,7 @@ Creates a text entity recognition configuration object. When the object is no lo
 
 | Type | Description |
 | -- | -- |
-| [OH_ArkUI_TextDataDetectorConfig\*](capi-arkui-nativemodule-oh-arkui-textdatadetectorconfig.md) | Pointer to the [OH_ArkUI_TextDataDetectorConfig](capi-arkui-nativemodule-oh-arkui-textdatadetectorconfig.md) object.<br> If creation fails, a null pointer is returned.<br> This object must be destroyed by calling [OH_ArkUI_TextDataDetectorConfig_Destroy](capi-text-h.md#oh_arkui_textdatadetectorconfig_destroy) after use. |
+| [OH_ArkUI_TextDataDetectorConfig\*](capi-arkui-nativemodule-oh-arkui-textdatadetectorconfig.md) | Pointer to the [OH_ArkUI_TextDataDetectorConfig](capi-arkui-nativemodule-oh-arkui-textdatadetectorconfig.md) object.<br> If creation fails, a null pointer is returned.<br> This object must be destroyed by calling [OH_ArkUI_TextDataDetectorConfig_Destroy()](capi-text-h.md#oh_arkui_textdatadetectorconfig_destroy) after use. |
 
 ### OH_ArkUI_TextDataDetectorConfig_Destroy()
 
@@ -783,7 +783,7 @@ OH_ArkUI_TextController* OH_ArkUI_TextController_Create()
 
 **Description**
 
-Creates a text controller object. When the object is no longer used, call [OH_ArkUI_TextController_Destroy](capi-text-h.md#oh_arkui_textcontroller_destroy) to destroy it and release resources to avoid memory leaks.
+Creates a text controller object. When the object is no longer used, call [OH_ArkUI_TextController_Destroy()](capi-text-h.md#oh_arkui_textcontroller_destroy) to destroy it and release resources to avoid memory leaks.
 
 <!--Device-OH_ArkUI_TextController* OH_ArkUI_TextController_Create()--><!--Device-OH_ArkUI_TextController* OH_ArkUI_TextController_Create()-End-->
 
@@ -795,7 +795,7 @@ Creates a text controller object. When the object is no longer used, call [OH_Ar
 
 | Type | Description |
 | -- | -- |
-| [OH_ArkUI_TextController\*](capi-arkui-nativemodule-oh-arkui-textcontroller.md) | Pointer to the text controller object. If creation fails, a null pointer is returned. After use, call [OH_ArkUI_TextController_Destroy](capi-text-h.md#oh_arkui_textcontroller_destroy) to destroy it. |
+| [OH_ArkUI_TextController\*](capi-arkui-nativemodule-oh-arkui-textcontroller.md) | Pointer to the text controller object. If creation fails, a null pointer is returned. After use, call [OH_ArkUI_TextController_Destroy()](capi-text-h.md#oh_arkui_textcontroller_destroy) to destroy it. |
 
 ### OH_ArkUI_TextController_Destroy()
 
@@ -805,7 +805,7 @@ void OH_ArkUI_TextController_Destroy(OH_ArkUI_TextController* controller)
 
 **Description**
 
-Destroys the text controller object. This API must be used in pair with [OH_ArkUI_TextController_Create](capi-text-h.md#oh_arkui_textcontroller_create); otherwise, memory leaks will occur.
+Destroys the text controller object. This API must be used in pair with [OH_ArkUI_TextController_Create()](capi-text-h.md#oh_arkui_textcontroller_create); otherwise, memory leaks will occur.
 
 <!--Device-void OH_ArkUI_TextController_Destroy(OH_ArkUI_TextController* controller)--><!--Device-void OH_ArkUI_TextController_Destroy(OH_ArkUI_TextController* controller)-End-->
 
@@ -827,7 +827,7 @@ OH_ArkUI_FontWeightConfigs* OH_ArkUI_FontWeightConfigs_Create()
 
 **Description**
 
-Creates a text font weight configuration object. When the object is no longer used, call [OH_ArkUI_FontWeightConfigs_Destroy](capi-text-h.md#oh_arkui_fontweightconfigs_destroy) to destroy it and release resources to avoid memory leaks.
+Creates a text font weight configuration object. When the object is no longer used, call [OH_ArkUI_FontWeightConfigs_Destroy()](capi-text-h.md#oh_arkui_fontweightconfigs_destroy) to destroy it and release resources to avoid memory leaks.
 
 <!--Device-OH_ArkUI_FontWeightConfigs* OH_ArkUI_FontWeightConfigs_Create()--><!--Device-OH_ArkUI_FontWeightConfigs* OH_ArkUI_FontWeightConfigs_Create()-End-->
 
@@ -839,7 +839,7 @@ Creates a text font weight configuration object. When the object is no longer us
 
 | Type | Description |
 | -- | -- |
-| [OH_ArkUI_FontWeightConfigs\*](capi-arkui-nativemodule-oh-arkui-fontweightconfigs.md) | Pointer to the text font weight configuration object. If creation fails, a null pointer is returned. You need to call [OH_ArkUI_FontWeightConfigs_Destroy](capi-text-h.md#oh_arkui_fontweightconfigs_destroy) to destroy it after use. When the configuration object is a null pointer, no default value is applied, and the text font weight behavior remains consistent with that of the parent component. |
+| [OH_ArkUI_FontWeightConfigs\*](capi-arkui-nativemodule-oh-arkui-fontweightconfigs.md) | Pointer to the text font weight configuration object. If creation fails, a null pointer is returned. You need to call [OH_ArkUI_FontWeightConfigs_Destroy()](capi-text-h.md#oh_arkui_fontweightconfigs_destroy) to destroy it after use. When the configuration object is a null pointer, no default value is applied, and the text font weight behavior remains consistent with that of the parent component. |
 
 ### OH_ArkUI_FontWeightConfigs_Destroy()
 
@@ -849,7 +849,7 @@ void OH_ArkUI_FontWeightConfigs_Destroy(OH_ArkUI_FontWeightConfigs* option)
 
 **Description**
 
-Destroys the text font weight configuration object. This API must be used in pair with [OH_ArkUI_FontWeightConfigs_Create](capi-text-h.md#oh_arkui_fontweightconfigs_create); otherwise, memory leaks will occur.
+Destroys the text font weight configuration object. This API must be used in pair with [OH_ArkUI_FontWeightConfigs_Create()](capi-text-h.md#oh_arkui_fontweightconfigs_create); otherwise, memory leaks will occur.
 
 <!--Device-void OH_ArkUI_FontWeightConfigs_Destroy(OH_ArkUI_FontWeightConfigs* option)--><!--Device-void OH_ArkUI_FontWeightConfigs_Destroy(OH_ArkUI_FontWeightConfigs* option)-End-->
 
@@ -973,7 +973,7 @@ OH_ArkUI_FontConfigs* OH_ArkUI_FontConfigs_Create()
 
 **Description**
 
-Creates a text font configuration object. When the object is no longer used, call [OH_ArkUI_FontConfigs_Destroy](capi-text-h.md#oh_arkui_fontconfigs_destroy) to destroy it and release resources to avoid memory leaks.
+Creates a text font configuration object. When the object is no longer used, call [OH_ArkUI_FontConfigs_Destroy()](capi-text-h.md#oh_arkui_fontconfigs_destroy) to destroy it and release resources to avoid memory leaks.
 
 <!--Device-OH_ArkUI_FontConfigs* OH_ArkUI_FontConfigs_Create()--><!--Device-OH_ArkUI_FontConfigs* OH_ArkUI_FontConfigs_Create()-End-->
 
@@ -985,7 +985,7 @@ Creates a text font configuration object. When the object is no longer used, cal
 
 | Type | Description |
 | -- | -- |
-| [OH_ArkUI_FontConfigs\*](capi-arkui-nativemodule-oh-arkui-fontconfigs.md) | Pointer to the text font configuration object. If creation fails, a null pointer is returned. After use, call [OH_ArkUI_FontConfigs_Destroy](capi-text-h.md#oh_arkui_fontconfigs_destroy) to destroy it. |
+| [OH_ArkUI_FontConfigs\*](capi-arkui-nativemodule-oh-arkui-fontconfigs.md) | Pointer to the text font configuration object. If creation fails, a null pointer is returned. After use, call [OH_ArkUI_FontConfigs_Destroy()](capi-text-h.md#oh_arkui_fontconfigs_destroy) to destroy it. |
 
 ### OH_ArkUI_FontConfigs_Destroy()
 
@@ -995,7 +995,7 @@ void OH_ArkUI_FontConfigs_Destroy(OH_ArkUI_FontConfigs* option)
 
 **Description**
 
-Destroys the text font configuration object. This API must be used in pair with [OH_ArkUI_FontConfigs_Create](capi-text-h.md#oh_arkui_fontconfigs_create); otherwise, memory leaks will occur.
+Destroys the text font configuration object. This API must be used in pair with [OH_ArkUI_FontConfigs_Create()](capi-text-h.md#oh_arkui_fontconfigs_create); otherwise, memory leaks will occur.
 
 <!--Device-void OH_ArkUI_FontConfigs_Destroy(OH_ArkUI_FontConfigs* option)--><!--Device-void OH_ArkUI_FontConfigs_Destroy(OH_ArkUI_FontConfigs* option)-End-->
 
@@ -1068,7 +1068,7 @@ OH_ArkUI_NativeModule_LineSpacingOptions *OH_ArkUI_NativeModule_LineSpacingOptio
 
 **Description**
 
-Creates a text line spacing option object. After use, call [OH_ArkUI_NativeModule_LineSpacingOptions_Destroy](capi-text-h.md#oh_arkui_nativemodule_linespacingoptions_destroy) to destroy the object.
+Creates a text line spacing option object. After use, call [OH_ArkUI_NativeModule_LineSpacingOptions_Destroy()](capi-text-h.md#oh_arkui_nativemodule_linespacingoptions_destroy) to destroy the object.
 
 <!--Device-OH_ArkUI_NativeModule_LineSpacingOptions *OH_ArkUI_NativeModule_LineSpacingOptions_Create()--><!--Device-OH_ArkUI_NativeModule_LineSpacingOptions *OH_ArkUI_NativeModule_LineSpacingOptions_Create()-End-->
 
@@ -1076,7 +1076,7 @@ Creates a text line spacing option object. After use, call [OH_ArkUI_NativeModul
 
 **Since**: 26.0.1
 
-**Resource release**: [OH_ArkUI_NativeModule_LineSpacingOptions_Destroy](#oh_arkui_nativemodule_linespacingoptions_destroy)
+**Resource release**: [OH_ArkUI_NativeModule_LineSpacingOptions_Destroy()](#oh_arkui_nativemodule_linespacingoptions_destroy)
 
 **Returns**:
 

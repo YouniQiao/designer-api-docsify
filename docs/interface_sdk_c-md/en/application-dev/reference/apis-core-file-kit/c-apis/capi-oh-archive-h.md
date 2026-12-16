@@ -260,7 +260,7 @@ Opens an archive file for reading.
 
 **Since**: 26.0.0
 
-**Resource release**: [OH_Archive_Reader_Close](#oh_archive_reader_close)
+**Resource release**: [OH_Archive_Reader_Close()](#oh_archive_reader_close)
 
 **Parameters**:
 
@@ -381,7 +381,7 @@ Creates and opens an archive file.
 
 **Since**: 26.0.0
 
-**Resource release**: [OH_Archive_Writer_Close](#oh_archive_writer_close)
+**Resource release**: [OH_Archive_Writer_Close()](#oh_archive_writer_close)
 
 **Parameters**:
 
@@ -625,7 +625,7 @@ Creates a compression instance.
 
 **Since**: 26.0.0
 
-**Resource release**: [OH_Archive_StreamWrite_Destroy](#oh_archive_streamwrite_destroy)
+**Resource release**: [OH_Archive_StreamWrite_Destroy()](#oh_archive_streamwrite_destroy)
 
 **Parameters**:
 
@@ -823,7 +823,7 @@ Create a decompression instance
 
 **Since**: 26.0.0
 
-**Resource release**: [OH_Archive_StreamRead_Destroy](#oh_archive_streamread_destroy)
+**Resource release**: [OH_Archive_StreamRead_Destroy()](#oh_archive_streamread_destroy)
 
 **Parameters**:
 

@@ -921,7 +921,7 @@ Registers a callback table for hydration and dehydrate requests.
 
 **Reference**:
 
-[OH_CloudDisk_UnregisterCallbackTable](capi-oh-cloud-disk-manager-h.md#oh_clouddisk_unregistercallbacktable)
+[OH_CloudDisk_UnregisterCallbackTable()](capi-oh-cloud-disk-manager-h.md#oh_clouddisk_unregistercallbacktable)
 
 
 ### OH_CloudDisk_UnregisterCallbackTable()

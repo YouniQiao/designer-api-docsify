@@ -968,7 +968,7 @@ Converts <b>src</b> into a representation suitable for doing fast modular multip
 | TEE_BigIntFMM \*dest | Indicates the pointer to an initialized <b>TEE_BigIntFMM</b> memory area. |
 | const TEE_BigInt \*src | Indicates the pointer to the <b>TEE_BigInt</b> to convert. |
 | const TEE_BigInt \*n | Indicates the pointer to the modulus. |
-| const TEE_BigIntFMMContext \*context | Indicates the pointer to the context that is previously initialized using [TEE_BigIntInitFMMContext1](capi-tee-arith-api-h.md#tee_bigintinitfmmcontext1). |
+| const TEE_BigIntFMMContext \*context | Indicates the pointer to the context that is previously initialized using [TEE_BigIntInitFMMContext1()](capi-tee-arith-api-h.md#tee_bigintinitfmmcontext1). |
 
 ### TEE_BigIntConvertFromFMM()
 
@@ -993,7 +993,7 @@ Converts <b>src</b> in the fast modular multiplication representation back to a 
 | TEE_BigInt \*dest | Indicates the pointer to an initialized <b>TEE_BigIntFMM</b> memory area to store the converted result. |
 | const TEE_BigIntFMM \*src | Indicates the pointer to a <b>TEE_BigIntFMM</b> holding the value in the fast modular multiplication representation. |
 | const TEE_BigInt \*n | Indicates the pointer to the modulus. |
-| const TEE_BigIntFMMContext \*context | Indicates the pointer to the context that is previously initialized using [TEE_BigIntInitFMMContext1](capi-tee-arith-api-h.md#tee_bigintinitfmmcontext1). |
+| const TEE_BigIntFMMContext \*context | Indicates the pointer to the context that is previously initialized using [TEE_BigIntInitFMMContext1()](capi-tee-arith-api-h.md#tee_bigintinitfmmcontext1). |
 
 ### TEE_BigIntComputeFMM()
 
@@ -1019,7 +1019,7 @@ Computes dest = op1* op2 in the fast modular multiplication representation.
 | const TEE_BigIntFMM \*op1 | Indicates the pointer to the first operand. |
 | const TEE_BigIntFMM \*op2 | Indicates the pointer to the second operand. |
 | const TEE_BigInt \*n | Indicates the pointer to the modulus. |
-| const TEE_BigIntFMMContext \*context | Indicates the pointer to the context that is previously initialized using [TEE_BigIntInitFMMContext1](capi-tee-arith-api-h.md#tee_bigintinitfmmcontext1). |
+| const TEE_BigIntFMMContext \*context | Indicates the pointer to the context that is previously initialized using [TEE_BigIntInitFMMContext1()](capi-tee-arith-api-h.md#tee_bigintinitfmmcontext1). |
 
 ### TEE_BigIntExpMod()
 
@@ -1045,7 +1045,7 @@ Computes dest = (op1 ^ op2)(mod n).
 | TEE_BigInt \*op1 | Indicates the pointer to the first operand. |
 | const TEE_BigInt \*op2 | Indicates the pointer to the second operand. |
 | const TEE_BigInt \*n | Indicates the pointer to the modulus. |
-| TEE_BigIntFMMContext \*context | Indicates the pointer to the context that is previously initialized using [TEE_BigIntInitFMMContext1](capi-tee-arith-api-h.md#tee_bigintinitfmmcontext1) or initialized to null. |
+| TEE_BigIntFMMContext \*context | Indicates the pointer to the context that is previously initialized using [TEE_BigIntInitFMMContext1()](capi-tee-arith-api-h.md#tee_bigintinitfmmcontext1) or initialized to null. |
 
 **Returns**:
 

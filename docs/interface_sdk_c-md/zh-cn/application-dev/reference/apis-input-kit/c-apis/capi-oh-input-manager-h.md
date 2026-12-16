@@ -76,16 +76,16 @@
 | [typedef void (\*Input_DeviceRemovedCallback)(int32_t deviceId)](#input_deviceremovedcallback) | Input_DeviceRemovedCallback | 回调函数，用于接收输入设备的热拔事件。 |
 | [typedef void (\*Input_InjectAuthorizeCallback)(Input_InjectionStatus authorizedStatus)](#input_injectauthorizecallback) | Input_InjectAuthorizeCallback | 回调函数，用于获取注入权限状态。 |
 | [Input_Result OH_Input_GetKeyState(struct Input_KeyState\* keyState)](#oh_input_getkeystate) | - | 查询按键状态的结构体对象。 |
-| [struct Input_KeyState\* OH_Input_CreateKeyState()](#oh_input_createkeystate) | - | 创建按键状态的结构体对象。通过调用[OH_Input_DestroyKeyState](capi-oh-input-manager-h.md#oh_input_destroykeystate)销毁按键状态的结构体对象。 |
+| [struct Input_KeyState\* OH_Input_CreateKeyState()](#oh_input_createkeystate) | - | 创建按键状态的结构体对象。通过调用[OH_Input_DestroyKeyState()](capi-oh-input-manager-h.md#oh_input_destroykeystate)销毁按键状态的结构体对象。 |
 | [void OH_Input_DestroyKeyState(struct Input_KeyState\*\* keyState)](#oh_input_destroykeystate) | - | 销毁按键状态的结构体对象。 |
 | [void OH_Input_SetKeyCode(struct Input_KeyState\* keyState, int32_t keyCode)](#oh_input_setkeycode) | - | 设置按键状态对象的键值。 |
 | [int32_t OH_Input_GetKeyCode(const struct Input_KeyState\* keyState)](#oh_input_getkeycode) | - | 获取按键状态对象的键值。 |
 | [void OH_Input_SetKeyPressed(struct Input_KeyState\* keyState, int32_t keyAction)](#oh_input_setkeypressed) | - | 设置按键状态对象的按键是否按下。 |
 | [int32_t OH_Input_GetKeyPressed(const struct Input_KeyState\* keyState)](#oh_input_getkeypressed) | - | 获取按键状态对象的按键是否按下。 |
 | [void OH_Input_SetKeySwitch(struct Input_KeyState\* keyState, int32_t keySwitch)](#oh_input_setkeyswitch) | - | 设置按键状态对象的按键开关。 |
-| [int32_t OH_Input_InjectKeyEvent(const struct Input_KeyEvent\* keyEvent)](#oh_input_injectkeyevent) | - | 注入按键事件。 <br>如果当前处于用户未授权状态，且调用方未持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限，调用该接口注入事件不生效。 <br>从API version 20开始，建议先使用[OH_Input_RequestInjection](capi-oh-input-manager-h.md#oh_input_requestinjection)请求授权。然后通过[OH_Input_QueryAuthorizedStatus](capi-oh-input-manager-h.md#oh_input_queryauthorizedstatus)查询授权状态， 当授权状态为[AUTHORIZED](capi-oh-input-manager-h.md#input_injectionstatus)时，再使用该接口。 <br>从API version 22开始，如果注入了修饰键（KEYCODE_META_LEFT、KEYCODE_META_RIGHT、KEYCODE_CTRL_LEFT、 KEYCODE_CTRL_RIGHT、KEYCODE_ALT_LEFT、KEYCODE_ALT_RIGHT、KEYCODE_SHIFT_LEFT、KEYCODE_SHIFT_RIGHT、 KEYCODE_CAPS_LOCK、KEYCODE_SCROLL_LOCK、KEYCODE_NUM_LOCK）的按压事件（KEY_ACTION_DOWN）时，请及时注入该按键的抬起事件 （KEY_ACTION_UP），以避免该按键长时间处于按压状态。 <br>从API版本26.0.0开始，持有ohos.permission.CONTROL_DEVICE权限的调用方也可以直接使用本接口。 <br>从API版本26.1.0开始，持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的调用方可以直接使用本接口。 |
+| [int32_t OH_Input_InjectKeyEvent(const struct Input_KeyEvent\* keyEvent)](#oh_input_injectkeyevent) | - | 注入按键事件。 <br>如果当前处于用户未授权状态，且调用方未持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限，调用该接口注入事件不生效。 <br>从API version 20开始，建议先使用[OH_Input_RequestInjection()](capi-oh-input-manager-h.md#oh_input_requestinjection)请求授权。然后通过[OH_Input_QueryAuthorizedStatus()](capi-oh-input-manager-h.md#oh_input_queryauthorizedstatus)查询授权状态， 当授权状态为[AUTHORIZED](capi-oh-input-manager-h.md#input_injectionstatus)时，再使用该接口。 <br>从API version 22开始，如果注入了修饰键（KEYCODE_META_LEFT、KEYCODE_META_RIGHT、KEYCODE_CTRL_LEFT、 KEYCODE_CTRL_RIGHT、KEYCODE_ALT_LEFT、KEYCODE_ALT_RIGHT、KEYCODE_SHIFT_LEFT、KEYCODE_SHIFT_RIGHT、 KEYCODE_CAPS_LOCK、KEYCODE_SCROLL_LOCK、KEYCODE_NUM_LOCK）的按压事件（KEY_ACTION_DOWN）时，请及时注入该按键的抬起事件 （KEY_ACTION_UP），以避免该按键长时间处于按压状态。 <br>从API版本26.0.0开始，持有ohos.permission.CONTROL_DEVICE权限的调用方也可以直接使用本接口。 <br>从API版本26.1.0开始，持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的调用方可以直接使用本接口。 |
 | [int32_t OH_Input_GetKeySwitch(const struct Input_KeyState\* keyState)](#oh_input_getkeyswitch) | - | 获取按键状态对象的按键开关。 |
-| [struct Input_KeyEvent\* OH_Input_CreateKeyEvent()](#oh_input_createkeyevent) | - | 创建按键事件对象。通过调用[OH_Input_DestroyKeyEvent](capi-oh-input-manager-h.md#oh_input_destroykeyevent)销毁按键事件对象。 |
+| [struct Input_KeyEvent\* OH_Input_CreateKeyEvent()](#oh_input_createkeyevent) | - | 创建按键事件对象。通过调用[OH_Input_DestroyKeyEvent()](capi-oh-input-manager-h.md#oh_input_destroykeyevent)销毁按键事件对象。 |
 | [void OH_Input_DestroyKeyEvent(struct Input_KeyEvent\*\* keyEvent)](#oh_input_destroykeyevent) | - | 销毁按键事件对象。 |
 | [void OH_Input_SetKeyEventAction(struct Input_KeyEvent\* keyEvent, int32_t action)](#oh_input_setkeyeventaction) | - | 设置按键事件类型。 |
 | [int32_t OH_Input_GetKeyEventAction(const struct Input_KeyEvent\* keyEvent)](#oh_input_getkeyeventaction) | - | 获取按键事件类型。 |
@@ -98,12 +98,12 @@
 | [void OH_Input_SetKeyEventDisplayId(struct Input_KeyEvent\* keyEvent, int32_t displayId)](#oh_input_setkeyeventdisplayid) | - | 设置按键事件的屏幕ID。 |
 | [int32_t OH_Input_GetKeyEventDisplayId(const struct Input_KeyEvent\* keyEvent)](#oh_input_getkeyeventdisplayid) | - | 获取按键事件的屏幕ID。 |
 | [Input_Result OH_Input_GetKeyEventId(const struct Input_KeyEvent\* keyEvent, int32_t\* eventId)](#oh_input_getkeyeventid) | - | 获取按键事件的ID。 |
-| [Input_Result OH_Input_AddKeyEventHook(Input_KeyEventCallback callback)](#oh_input_addkeyeventhook) | - | 添加一个按键事件拦截钩子函数。 <br>添加后可以通过[OH_Input_RemoveKeyEventHook](capi-oh-input-manager-h.md#oh_input_removekeyeventhook)接口移除。一个进程仅支持设置一个钩子，一个应用支持多个钩子函数，后添加的生效优先级更高。 |
-| [Input_Result OH_Input_RemoveKeyEventHook(Input_KeyEventCallback callback)](#oh_input_removekeyeventhook) | - | 移除按键事件拦截钩子函数。 <br>通常与[OH_Input_AddKeyEventHook](capi-oh-input-manager-h.md#oh_input_addkeyeventhook)接口配合使用。 |
+| [Input_Result OH_Input_AddKeyEventHook(Input_KeyEventCallback callback)](#oh_input_addkeyeventhook) | - | 添加一个按键事件拦截钩子函数。 <br>添加后可以通过[OH_Input_RemoveKeyEventHook()](capi-oh-input-manager-h.md#oh_input_removekeyeventhook)接口移除。一个进程仅支持设置一个钩子，一个应用支持多个钩子函数，后添加的生效优先级更高。 |
+| [Input_Result OH_Input_RemoveKeyEventHook(Input_KeyEventCallback callback)](#oh_input_removekeyeventhook) | - | 移除按键事件拦截钩子函数。 <br>通常与[OH_Input_AddKeyEventHook()](capi-oh-input-manager-h.md#oh_input_addkeyeventhook)接口配合使用。 |
 | [Input_Result OH_Input_DispatchToNextHandler(int32_t eventId)](#oh_input_dispatchtonexthandler) | - | 重新分发按键事件。 <br>只有被钩子拦截的按键事件才能被重新分发，重新分发的事件必须保持原有优先级顺序。 <br>调用该接口后，按键事件可在3秒内重新分发。如果超过3秒，将返回[INPUT_PARAMETER_ERROR](capi-oh-input-manager-h.md#input_result)。 <br>重新分发的事件需要保证配对关系。如果重新分发了一个或多个按键按下事件[KEY_ACTION_DOWN](capi-oh-input-manager-h.md#input_keyeventaction)，再重新分发按键抬起事件[KEY_ACTION_UP](capi-oh-input-manager-h.md#input_keyeventaction)或按键动作取消事件 [KEY_ACTION_CANCEL](capi-oh-input-manager-h.md#input_keyeventaction)可以成功。 <br>如果仅分发[KEY_ACTION_UP](capi-oh-input-manager-h.md#input_keyeventaction)或[KEY_ACTION_CANCEL](capi-oh-input-manager-h.md#input_keyeventaction)按键事件，接口可以调用成功，但不会执行实际的分发动作。 <br>如果分发的事件未被钩子拦截，函数调用会成功，但不会执行实际的分发动作。 |
-| [int32_t OH_Input_InjectMouseEvent(const struct Input_MouseEvent\* mouseEvent)](#oh_input_injectmouseevent) | - | 使用以指定屏幕左上角为原点的相对坐标系的坐标注入鼠标事件。 <br>如果当前处于用户未授权状态，且调用方未持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限，调用该接口注入事件不生效。 <br>从API version 20开始，建议先使用[OH_Input_RequestInjection](capi-oh-input-manager-h.md#oh_input_requestinjection)请求授权。然后通过[OH_Input_QueryAuthorizedStatus](capi-oh-input-manager-h.md#oh_input_queryauthorizedstatus)查询授权状态， 当授权状态为[AUTHORIZED](capi-oh-input-manager-h.md#input_injectionstatus)时，再使用该接口。 <br>从API版本26.0.0开始，持有ohos.permission.CONTROL_DEVICE权限的调用方也可以直接使用本接口。 <br>从API版本26.1.0开始，持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的调用方可以直接使用本接口。 |
-| [int32_t OH_Input_InjectMouseEventGlobal(const struct Input_MouseEvent\* mouseEvent)](#oh_input_injectmouseeventglobal) | - | 使用以主屏左上角为原点的全局坐标系的坐标注入鼠标事件。 <br>如果当前处于用户未授权状态，且调用方未持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限，调用该接口注入事件不生效。 <br>从API version 20开始，建议先使用[OH_Input_RequestInjection](capi-oh-input-manager-h.md#oh_input_requestinjection)请求授权。然后通过[OH_Input_QueryAuthorizedStatus](capi-oh-input-manager-h.md#oh_input_queryauthorizedstatus)查询授权状态， 当授权状态为[AUTHORIZED](capi-oh-input-manager-h.md#input_injectionstatus)时，再使用该接口。 <br>从API版本26.0.0开始，持有ohos.permission.CONTROL_DEVICE权限的调用方也可以直接使用本接口。 <br>从API版本26.1.0开始，持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的调用方可以直接使用本接口。 |
-| [struct Input_MouseEvent\* OH_Input_CreateMouseEvent()](#oh_input_createmouseevent) | - | 创建鼠标事件对象。通过调用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)销毁鼠标事件对象。 |
+| [int32_t OH_Input_InjectMouseEvent(const struct Input_MouseEvent\* mouseEvent)](#oh_input_injectmouseevent) | - | 使用以指定屏幕左上角为原点的相对坐标系的坐标注入鼠标事件。 <br>如果当前处于用户未授权状态，且调用方未持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限，调用该接口注入事件不生效。 <br>从API version 20开始，建议先使用[OH_Input_RequestInjection()](capi-oh-input-manager-h.md#oh_input_requestinjection)请求授权。然后通过[OH_Input_QueryAuthorizedStatus()](capi-oh-input-manager-h.md#oh_input_queryauthorizedstatus)查询授权状态， 当授权状态为[AUTHORIZED](capi-oh-input-manager-h.md#input_injectionstatus)时，再使用该接口。 <br>从API版本26.0.0开始，持有ohos.permission.CONTROL_DEVICE权限的调用方也可以直接使用本接口。 <br>从API版本26.1.0开始，持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的调用方可以直接使用本接口。 |
+| [int32_t OH_Input_InjectMouseEventGlobal(const struct Input_MouseEvent\* mouseEvent)](#oh_input_injectmouseeventglobal) | - | 使用以主屏左上角为原点的全局坐标系的坐标注入鼠标事件。 <br>如果当前处于用户未授权状态，且调用方未持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限，调用该接口注入事件不生效。 <br>从API version 20开始，建议先使用[OH_Input_RequestInjection()](capi-oh-input-manager-h.md#oh_input_requestinjection)请求授权。然后通过[OH_Input_QueryAuthorizedStatus()](capi-oh-input-manager-h.md#oh_input_queryauthorizedstatus)查询授权状态， 当授权状态为[AUTHORIZED](capi-oh-input-manager-h.md#input_injectionstatus)时，再使用该接口。 <br>从API版本26.0.0开始，持有ohos.permission.CONTROL_DEVICE权限的调用方也可以直接使用本接口。 <br>从API版本26.1.0开始，持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的调用方可以直接使用本接口。 |
+| [struct Input_MouseEvent\* OH_Input_CreateMouseEvent()](#oh_input_createmouseevent) | - | 创建鼠标事件对象。通过调用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)销毁鼠标事件对象。 |
 | [void OH_Input_DestroyMouseEvent(struct Input_MouseEvent\*\* mouseEvent)](#oh_input_destroymouseevent) | - | 销毁鼠标事件对象。 |
 | [void OH_Input_SetMouseEventAction(struct Input_MouseEvent\* mouseEvent, int32_t action)](#oh_input_setmouseeventaction) | - | 设置鼠标事件的动作。 |
 | [int32_t OH_Input_GetMouseEventAction(const struct Input_MouseEvent\* mouseEvent)](#oh_input_getmouseeventaction) | - | 获取鼠标事件的动作。 |
@@ -127,9 +127,9 @@
 | [int32_t OH_Input_GetMouseEventGlobalX(const struct Input_MouseEvent\* mouseEvent)](#oh_input_getmouseeventglobalx) | - | 获取鼠标事件以主屏左上角为原点的全局坐标系的X坐标。 |
 | [void OH_Input_SetMouseEventGlobalY(struct Input_MouseEvent\* mouseEvent, int32_t globalY)](#oh_input_setmouseeventglobaly) | - | 设置鼠标事件以主屏左上角为原点的全局坐标系的Y坐标。 |
 | [int32_t OH_Input_GetMouseEventGlobalY(const struct Input_MouseEvent\* mouseEvent)](#oh_input_getmouseeventglobaly) | - | 获取鼠标事件以主屏左上角为原点的全局坐标系的Y坐标。 |
-| [int32_t OH_Input_InjectTouchEvent(const struct Input_TouchEvent\* touchEvent)](#oh_input_injecttouchevent) | - | 使用以指定屏幕左上角为原点的相对坐标系的坐标注入触屏输入事件。 <br>如果当前处于用户未授权状态，且调用方未持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限，调用该接口注入事件不生效。 <br>从API version 20开始，建议先使用[OH_Input_RequestInjection](capi-oh-input-manager-h.md#oh_input_requestinjection)请求授权。然后通过[OH_Input_QueryAuthorizedStatus](capi-oh-input-manager-h.md#oh_input_queryauthorizedstatus)查询授权状态， 当授权状态为[AUTHORIZED](capi-oh-input-manager-h.md#input_injectionstatus)时，再使用该接口。 <br>从API版本26.0.0开始，持有ohos.permission.CONTROL_DEVICE权限的调用方也可以直接使用本接口。 <br>从API版本26.1.0开始，持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的调用方可以直接使用本接口。 |
-| [int32_t OH_Input_InjectTouchEventGlobal(const struct Input_TouchEvent\* touchEvent)](#oh_input_injecttoucheventglobal) | - | 使用以主屏左上角为原点的全局坐标系的坐标注入触屏输入事件。 <br>如果当前处于用户未授权状态，且调用方未持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限，调用该接口注入事件不生效。 <br>从API version 20开始，建议先使用[OH_Input_RequestInjection](capi-oh-input-manager-h.md#oh_input_requestinjection)请求授权。然后通过[OH_Input_QueryAuthorizedStatus](capi-oh-input-manager-h.md#oh_input_queryauthorizedstatus)查询授权状态， 当授权状态为[AUTHORIZED](capi-oh-input-manager-h.md#input_injectionstatus)时，再使用该接口。 <br>从API版本26.0.0开始，持有ohos.permission.CONTROL_DEVICE权限的调用方也可以直接使用本接口。 <br>从API版本26.1.0开始，持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的调用方可以直接使用本接口。 |
-| [struct Input_TouchEvent\* OH_Input_CreateTouchEvent()](#oh_input_createtouchevent) | - | 创建触屏输入事件对象。通过调用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)销毁触屏输入事件对象。 |
+| [int32_t OH_Input_InjectTouchEvent(const struct Input_TouchEvent\* touchEvent)](#oh_input_injecttouchevent) | - | 使用以指定屏幕左上角为原点的相对坐标系的坐标注入触屏输入事件。 <br>如果当前处于用户未授权状态，且调用方未持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限，调用该接口注入事件不生效。 <br>从API version 20开始，建议先使用[OH_Input_RequestInjection()](capi-oh-input-manager-h.md#oh_input_requestinjection)请求授权。然后通过[OH_Input_QueryAuthorizedStatus()](capi-oh-input-manager-h.md#oh_input_queryauthorizedstatus)查询授权状态， 当授权状态为[AUTHORIZED](capi-oh-input-manager-h.md#input_injectionstatus)时，再使用该接口。 <br>从API版本26.0.0开始，持有ohos.permission.CONTROL_DEVICE权限的调用方也可以直接使用本接口。 <br>从API版本26.1.0开始，持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的调用方可以直接使用本接口。 |
+| [int32_t OH_Input_InjectTouchEventGlobal(const struct Input_TouchEvent\* touchEvent)](#oh_input_injecttoucheventglobal) | - | 使用以主屏左上角为原点的全局坐标系的坐标注入触屏输入事件。 <br>如果当前处于用户未授权状态，且调用方未持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限，调用该接口注入事件不生效。 <br>从API version 20开始，建议先使用[OH_Input_RequestInjection()](capi-oh-input-manager-h.md#oh_input_requestinjection)请求授权。然后通过[OH_Input_QueryAuthorizedStatus()](capi-oh-input-manager-h.md#oh_input_queryauthorizedstatus)查询授权状态， 当授权状态为[AUTHORIZED](capi-oh-input-manager-h.md#input_injectionstatus)时，再使用该接口。 <br>从API版本26.0.0开始，持有ohos.permission.CONTROL_DEVICE权限的调用方也可以直接使用本接口。 <br>从API版本26.1.0开始，持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的调用方可以直接使用本接口。 |
+| [struct Input_TouchEvent\* OH_Input_CreateTouchEvent()](#oh_input_createtouchevent) | - | 创建触屏输入事件对象。通过调用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)销毁触屏输入事件对象。 |
 | [void OH_Input_DestroyTouchEvent(struct Input_TouchEvent\*\* touchEvent)](#oh_input_destroytouchevent) | - | 销毁触屏输入事件对象。 |
 | [void OH_Input_SetTouchEventAction(struct Input_TouchEvent\* touchEvent, int32_t action)](#oh_input_settoucheventaction) | - | 设置触屏输入事件的动作。 |
 | [int32_t OH_Input_GetTouchEventAction(const struct Input_TouchEvent\* touchEvent)](#oh_input_gettoucheventaction) | - | 获取触屏输入事件的动作。 |
@@ -159,10 +159,10 @@
 | [int64_t OH_Input_GetTouchEventDownTime(const struct Input_TouchEvent\* touchEvent)](#oh_input_gettoucheventdowntime) | - | 获取当前触屏事件对应手指/其他触屏外设最近一次按下事件发生的时间。 |
 | [Input_Result OH_Input_SetTouchEventToolType(struct Input_TouchEvent\* touchEvent, Input_TouchEventToolType toolType)](#oh_input_settoucheventtooltype) | - | 设置触屏输入事件的工具类型。如果未设置toolType，默认值是Input_TouchEventToolType.TOOL_TYPE_FINGER。 |
 | [Input_TouchEventToolType OH_Input_GetTouchEventToolType(const struct Input_TouchEvent\* touchEvent)](#oh_input_gettoucheventtooltype) | - | 获取触屏输入事件的工具类型。 |
-| [Input_Result OH_Input_RequestInjection(Input_InjectAuthorizeCallback callback)](#oh_input_requestinjection) | - | 当前应用申请注入权限，包括申请注入按键事件[OH_Input_InjectKeyEvent](capi-oh-input-manager-h.md#oh_input_injectkeyevent)、注入触屏输入事件[OH_Input_InjectTouchEvent](capi-oh-input-manager-h.md#oh_input_injecttouchevent)、注入鼠标事件 [OH_Input_InjectMouseEvent](capi-oh-input-manager-h.md#oh_input_injectmouseevent)等注入操作的权限。 <br>从API版本26.0.0开始，在已授予ohos.permission.CONTROL_DEVICE权限的情况下，无需再申请注入授权。本接口的行为与ohos.permission.CONTROL_DEVICE权限无关。 <br>从API版本26.1.0开始，在已授予ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的情况下，无需再申请注入授权。本接口的行为与上述权限无关。 |
+| [Input_Result OH_Input_RequestInjection(Input_InjectAuthorizeCallback callback)](#oh_input_requestinjection) | - | 当前应用申请注入权限，包括申请注入按键事件[OH_Input_InjectKeyEvent()](capi-oh-input-manager-h.md#oh_input_injectkeyevent)、注入触屏输入事件[OH_Input_InjectTouchEvent()](capi-oh-input-manager-h.md#oh_input_injecttouchevent)、注入鼠标事件 [OH_Input_InjectMouseEvent()](capi-oh-input-manager-h.md#oh_input_injectmouseevent)等注入操作的权限。 <br>从API版本26.0.0开始，在已授予ohos.permission.CONTROL_DEVICE权限的情况下，无需再申请注入授权。本接口的行为与ohos.permission.CONTROL_DEVICE权限无关。 <br>从API版本26.1.0开始，在已授予ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的情况下，无需再申请注入授权。本接口的行为与上述权限无关。 |
 | [void OH_Input_CancelInjection()](#oh_input_cancelinjection) | - | 取消事件注入并撤销授权。 |
 | [Input_Result OH_Input_QueryAuthorizedStatus(Input_InjectionStatus\* status)](#oh_input_queryauthorizedstatus) | - | 查询当前应用注入的权限状态。 <br>从API版本26.0.0开始，本接口仅返回弹窗授权状态，不表示调用方是否因持有ohos.permission.CONTROL_DEVICE权限而具备注入能力。 <br>从API版本26.1.0开始，本接口仅返回弹窗授权状态，不表示调用方是否因持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限而具备注入能力。 |
-| [Input_AxisEvent\* OH_Input_CreateAxisEvent(void)](#oh_input_createaxisevent) | - | 创建轴事件对象。通过调用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)销毁轴事件对象。 |
+| [Input_AxisEvent\* OH_Input_CreateAxisEvent(void)](#oh_input_createaxisevent) | - | 创建轴事件对象。通过调用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)销毁轴事件对象。 |
 | [Input_Result OH_Input_DestroyAxisEvent(Input_AxisEvent\*\* axisEvent)](#oh_input_destroyaxisevent) | - | 销毁轴事件对象。 |
 | [Input_Result OH_Input_SetAxisEventAction(Input_AxisEvent\* axisEvent, InputEvent_AxisAction action)](#oh_input_setaxiseventaction) | - | 设置轴事件的动作。 |
 | [Input_Result OH_Input_GetAxisEventAction(const Input_AxisEvent\* axisEvent, InputEvent_AxisAction \*action)](#oh_input_getaxiseventaction) | - | 获取轴事件的动作。 |
@@ -201,13 +201,13 @@
 | [Input_Result OH_Input_RemoveKeyEventInterceptor(void)](#oh_input_removekeyeventinterceptor) | - | 移除按键事件拦截。 |
 | [Input_Result OH_Input_RemoveInputEventInterceptor(void)](#oh_input_removeinputeventinterceptor) | - | 移除输入事件拦截，包括鼠标、触屏和轴事件。 |
 | [Input_Result OH_Input_GetIntervalSinceLastInput(int64_t \*timeInterval)](#oh_input_getintervalsincelastinput) | - | 获取距离上次系统输入事件的时间间隔。 |
-| [Input_Hotkey \*OH_Input_CreateHotkey(void)](#oh_input_createhotkey) | - | 创建快捷键对象。通过调用[OH_Input_DestroyHotkey](capi-oh-input-manager-h.md#oh_input_destroyhotkey)销毁快捷键对象。 |
+| [Input_Hotkey \*OH_Input_CreateHotkey(void)](#oh_input_createhotkey) | - | 创建快捷键对象。通过调用[OH_Input_DestroyHotkey()](capi-oh-input-manager-h.md#oh_input_destroyhotkey)销毁快捷键对象。 |
 | [void OH_Input_DestroyHotkey(Input_Hotkey \*\*hotkey)](#oh_input_destroyhotkey) | - | 销毁快捷键对象。 |
 | [void OH_Input_SetPreKeys(Input_Hotkey \*hotkey, int32_t \*preKeys, int32_t size)](#oh_input_setprekeys) | - | 设置修饰键。 |
 | [Input_Result OH_Input_GetPreKeys(const Input_Hotkey \*hotkey, int32_t \*\*preKeys, int32_t \*preKeyCount)](#oh_input_getprekeys) | - | 获取修饰键。 |
 | [void OH_Input_SetFinalKey(Input_Hotkey \*hotkey, int32_t finalKey)](#oh_input_setfinalkey) | - | 设置被修饰键。 |
 | [Input_Result OH_Input_GetFinalKey(const Input_Hotkey \*hotkey, int32_t \*finalKeyCode)](#oh_input_getfinalkey) | - | 获取被修饰键。 |
-| [Input_Hotkey \*\*OH_Input_CreateAllSystemHotkeys(int32_t count)](#oh_input_createallsystemhotkeys) | - | 创建[Input_Hotkey](capi-input-input-hotkey.md)类型实例的数组。通过调用[OH_Input_GetAllSystemHotkeys](capi-oh-input-manager-h.md#oh_input_getallsystemhotkeys)获取有效的count参数。通过调用 [OH_Input_DestroyAllSystemHotkeys](capi-oh-input-manager-h.md#oh_input_destroyallsystemhotkeys)销毁[Input_Hotkey](capi-input-input-hotkey.md)实例数组并回收内存。 |
+| [Input_Hotkey \*\*OH_Input_CreateAllSystemHotkeys(int32_t count)](#oh_input_createallsystemhotkeys) | - | 创建[Input_Hotkey](capi-input-input-hotkey.md)类型实例的数组。通过调用[OH_Input_GetAllSystemHotkeys()](capi-oh-input-manager-h.md#oh_input_getallsystemhotkeys)获取有效的count参数。通过调用 [OH_Input_DestroyAllSystemHotkeys()](capi-oh-input-manager-h.md#oh_input_destroyallsystemhotkeys)销毁[Input_Hotkey](capi-input-input-hotkey.md)实例数组并回收内存。 |
 | [void OH_Input_DestroyAllSystemHotkeys(Input_Hotkey \*\*hotkeys, int32_t count)](#oh_input_destroyallsystemhotkeys) | - | 销毁[Input_Hotkey](capi-input-input-hotkey.md)实例数组并回收内存。 |
 | [Input_Result OH_Input_GetAllSystemHotkeys(Input_Hotkey \*\*hotkey, int32_t \*count)](#oh_input_getallsystemhotkeys) | - | 获取设置的所有快捷键。 |
 | [void OH_Input_SetRepeat(Input_Hotkey\* hotkey, bool isRepeat)](#oh_input_setrepeat) | - | 设置是否上报重复key事件。 |
@@ -216,7 +216,7 @@
 | [Input_Result OH_Input_RemoveHotkeyMonitor(const Input_Hotkey\* hotkey, Input_HotkeyCallback callback)](#oh_input_removehotkeymonitor) | - | 取消订阅快捷键。 |
 | [Input_Result OH_Input_GetDeviceIds(int32_t \*deviceIds, int32_t inSize, int32_t \*outSize)](#oh_input_getdeviceids) | - | 获取所有输入设备的ID列表。 |
 | [Input_Result OH_Input_GetDevice(int32_t deviceId, Input_DeviceInfo \*\*deviceInfo)](#oh_input_getdevice) | - | 获取输入设备信息。 |
-| [Input_DeviceInfo\* OH_Input_CreateDeviceInfo(void)](#oh_input_createdeviceinfo) | - | 创建输入设备信息的对象。通过调用[OH_Input_DestroyDeviceInfo](capi-oh-input-manager-h.md#oh_input_destroydeviceinfo)销毁输入设备信息的对象。 |
+| [Input_DeviceInfo\* OH_Input_CreateDeviceInfo(void)](#oh_input_createdeviceinfo) | - | 创建输入设备信息的对象。通过调用[OH_Input_DestroyDeviceInfo()](capi-oh-input-manager-h.md#oh_input_destroydeviceinfo)销毁输入设备信息的对象。 |
 | [void OH_Input_DestroyDeviceInfo(Input_DeviceInfo \*\*deviceInfo)](#oh_input_destroydeviceinfo) | - | 销毁输入设备信息的对象。 |
 | [Input_Result OH_Input_GetKeyboardType(int32_t deviceId, int32_t \*keyboardType)](#oh_input_getkeyboardtype) | - | 获取输入设备的键盘类型。 |
 | [Input_Result OH_Input_GetDeviceId(Input_DeviceInfo \*deviceInfo, int32_t \*id)](#oh_input_getdeviceid) | - | 获取输入设备的ID。 |
@@ -232,7 +232,7 @@
 | [Input_Result OH_Input_GetFunctionKeyState(int32_t keyCode, int32_t \*state)](#oh_input_getfunctionkeystate) | - | 获取功能键状态。 |
 | [Input_Result OH_Input_QueryMaxTouchPoints(int32_t \*count)](#oh_input_querymaxtouchpoints) | - | 查询设备支持的最大触屏报点数。 |
 | [Input_Result OH_Input_GetPointerLocation(int32_t \*displayId, double \*displayX, double \*displayY)](#oh_input_getpointerlocation) | - | 获取当前屏幕上鼠标的坐标点。 <br>从API版本26.0.0开始，非焦点应用持有ohos.permission.INPUT_DEVICE_CONFIGURATOR权限，可调用该接口。 <br>从API版本26.1.0开始，在PC设备上，应用不再有焦点或权限要求。 |
-| [struct Input_CursorInfo\* OH_Input_CursorInfo_Create()](#oh_input_cursorinfo_create) | - | 创建鼠标光标信息对象。通过调用[OH_Input_CursorInfo_Destroy](capi-oh-input-manager-h.md#oh_input_cursorinfo_destroy)销毁鼠标光标信息对象。 |
+| [struct Input_CursorInfo\* OH_Input_CursorInfo_Create()](#oh_input_cursorinfo_create) | - | 创建鼠标光标信息对象。通过调用[OH_Input_CursorInfo_Destroy()](capi-oh-input-manager-h.md#oh_input_cursorinfo_destroy)销毁鼠标光标信息对象。 |
 | [void OH_Input_CursorInfo_Destroy(Input_CursorInfo\*\* cursorInfo)](#oh_input_cursorinfo_destroy) | - | 销毁鼠标光标信息对象。 |
 | [Input_Result OH_Input_CursorInfo_IsVisible(Input_CursorInfo\* cursorInfo, bool\* visible)](#oh_input_cursorinfo_isvisible) | - | 获取指定鼠标光标信息对象对应的光标显示状态。 |
 | [Input_Result OH_Input_CursorInfo_GetStyle(Input_CursorInfo\* cursorInfo, Input_PointerStyle\* style)](#oh_input_cursorinfo_getstyle) | - | 获取指定鼠标光标信息对象对应的光标样式。 |
@@ -243,11 +243,11 @@
 | [Input_Result OH_Input_SetPointerVisible(bool visible)](#oh_input_setpointervisible) | - | 设置当前窗口的鼠标光标的显示或隐藏状态。 |
 | [Input_Result OH_Input_GetPointerStyle(int32_t windowId, int32_t \*pointerStyle)](#oh_input_getpointerstyle) | - | 获取指定窗口的鼠标光标样式。此接口仅支持获取本应用进程内窗口的鼠标光标样式。 |
 | [Input_Result OH_Input_SetPointerStyle(int32_t windowId, int32_t pointerStyle)](#oh_input_setpointerstyle) | - | 设置指定窗口的鼠标光标样式。此接口仅支持设置本应用进程内窗口的鼠标光标样式。 |
-| [Input_CustomCursor\* OH_Input_CustomCursor_Create(OH_PixelmapNative\* pixelMap, int32_t anchorX, int32_t anchorY)](#oh_input_customcursor_create) | - | 创建自定义鼠标光标资源对象。通过调用[OH_Input_CustomCursor_Destroy](capi-oh-input-manager-h.md#oh_input_customcursor_destroy)销毁自定义鼠标光标资源对象。 |
+| [Input_CustomCursor\* OH_Input_CustomCursor_Create(OH_PixelmapNative\* pixelMap, int32_t anchorX, int32_t anchorY)](#oh_input_customcursor_create) | - | 创建自定义鼠标光标资源对象。通过调用[OH_Input_CustomCursor_Destroy()](capi-oh-input-manager-h.md#oh_input_customcursor_destroy)销毁自定义鼠标光标资源对象。 |
 | [void OH_Input_CustomCursor_Destroy(Input_CustomCursor\*\* customCursor)](#oh_input_customcursor_destroy) | - | 销毁自定义鼠标光标资源对象。 |
 | [Input_Result OH_Input_CustomCursor_GetPixelMap(Input_CustomCursor\* customCursor, OH_PixelmapNative\*\* pixelMap)](#oh_input_customcursor_getpixelmap) | - | 获取指定自定义鼠标光标资源的自定义鼠标光标像素图。 |
 | [Input_Result OH_Input_CustomCursor_GetAnchor(Input_CustomCursor\* customCursor, int32_t\* anchorX, int32_t\* anchorY)](#oh_input_customcursor_getanchor) | - | 获取指定自定义鼠标光标资源的焦点坐标。 |
-| [Input_CursorConfig\* OH_Input_CursorConfig_Create(bool followSystem)](#oh_input_cursorconfig_create) | - | 创建自定义鼠标光标配置对象。通过调用[OH_Input_CursorConfig_Destroy](capi-oh-input-manager-h.md#oh_input_cursorconfig_destroy)销毁自定义鼠标光标配置对象。 |
+| [Input_CursorConfig\* OH_Input_CursorConfig_Create(bool followSystem)](#oh_input_cursorconfig_create) | - | 创建自定义鼠标光标配置对象。通过调用[OH_Input_CursorConfig_Destroy()](capi-oh-input-manager-h.md#oh_input_cursorconfig_destroy)销毁自定义鼠标光标配置对象。 |
 | [void OH_Input_CursorConfig_Destroy(Input_CursorConfig\*\* cursorConfig)](#oh_input_cursorconfig_destroy) | - | 销毁自定义鼠标光标配置对象。 |
 | [Input_Result OH_Input_CursorConfig_IsFollowSystem(Input_CursorConfig \*cursorConfig, bool \*followSystem)](#oh_input_cursorconfig_isfollowsystem) | - | 查询自定义鼠标光标配置是否跟随系统设置调整光标大小。 |
 | [Input_Result OH_Input_SetCustomCursor(int32_t windowId, Input_CustomCursor\* customCursor, Input_CursorConfig\* cursorConfig)](#oh_input_setcustomcursor) | - | 设置自定义鼠标光标样式。 <br>应用窗口布局改变、热区切换、页面跳转、光标移出再回到窗口、光标在窗口不同区域移动，以上场景可能导致光标切换回系统样式，需要开发者重新设置光标样式。此接口仅支持设置本应用进程内窗口的自定义鼠标光标样式。 |
@@ -260,10 +260,10 @@
 | [Input_Result OH_Input_EventHandler_IsEnabled(const OH_Input_EventHandler\* handler, bool\* enabled)](#oh_input_eventhandler_isenabled) | - | 查询是否启用了handler。 |
 | [Input_Result OH_Input_EventHandler_GetMask(const OH_Input_EventHandler\* handler, OH_Input_EventTypeMask\* mask)](#oh_input_eventhandler_getmask) | - | 查询输入事件handler的事件类型掩码。 |
 | [Input_Result OH_Input_Event_GetType(const OH_Input_Event\* event, OH_Input_EventType\* type)](#oh_input_event_gettype) | - | 获取输入事件的类型。 |
-| [Input_Result OH_Input_Event_AsKeyEvent(const OH_Input_Event\* event, const Input_KeyEvent\*\* keyEvent)](#oh_input_event_askeyevent) | - | 从输入事件中获取只读的[Input_KeyEvent](capi-input-input-keyevent.md)。 仅在事件类型为[OH_INPUT_EVENT_KEY](capi-oh-input-manager-h.md#oh_input_eventtype)时有效。 返回的指针是一个不拥有所有权的只读指针，其生命周期依附于 event。 仅在当前调用期间（即 event有效期间）有效。 请勿使用[OH_Input_DestroyKeyEvent](capi-oh-input-manager-h.md#oh_input_destroykeyevent)释放该指针，请勿对其调用 Set* 类函数。 请使用现有的Get*访问器（例如[OH_Input_GetKeyEventKeyCode](capi-oh-input-manager-h.md#oh_input_getkeyeventkeycode)）读取按键事件字段。 |
-| [Input_Result OH_Input_Event_AsMouseEvent(const OH_Input_Event\* event, const Input_MouseEvent\*\* mouseEvent)](#oh_input_event_asmouseevent) | - | 从输入事件中获取只读的[Input_MouseEvent](capi-input-input-mouseevent.md)。 仅在事件类型为[OH_INPUT_EVENT_MOUSE](capi-oh-input-manager-h.md#oh_input_eventtype)时有效。 返回的指针是一个不拥有所有权的只读指针，其生命周期依附于 event。 仅在当前调用期间（即 event有效期间）有效。 请勿使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)释放该指针，请勿对其调用 Set* 类函数。 请使用现有的Get*访问器（例如[OH_Input_GetMouseEventAction](capi-oh-input-manager-h.md#oh_input_getmouseeventaction)）读取鼠标事件字段。 |
-| [Input_Result OH_Input_Event_AsTouchEvent(const OH_Input_Event\* event, const Input_TouchEvent\*\* touchEvent)](#oh_input_event_astouchevent) | - | 从输入事件中获取只读的[Input_TouchEvent](capi-input-input-touchevent.md)。 仅在事件类型为[OH_INPUT_EVENT_TOUCH](capi-oh-input-manager-h.md#oh_input_eventtype)时有效。 返回的指针是一个不拥有所有权的只读指针，其生命周期依附于 event。 仅在当前调用期间（即 event有效期间）有效。 请勿使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)释放该指针，请勿对其调用 Set* 类函数。 请使用现有的Get*访问器（例如[OH_Input_GetTouchEventAction](capi-oh-input-manager-h.md#oh_input_gettoucheventaction)）读取触摸事件字段。 |
-| [Input_Result OH_Input_Event_AsAxisEvent(const OH_Input_Event\* event, const Input_AxisEvent\*\* axisEvent)](#oh_input_event_asaxisevent) | - | 从输入事件中获取只读的[Input_AxisEvent](capi-input-input-axisevent.md)。 仅在事件类型为[OH_INPUT_EVENT_AXIS](capi-oh-input-manager-h.md#oh_input_eventtype)时有效。 返回的指针是一个不拥有所有权的只读指针，其生命周期依附于 event。 仅在当前调用期间（即 event有效期间）有效。 请勿使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)释放该指针，请勿对其调用 Set* 类函数。 请使用现有的Get*访问器（例如[OH_Input_GetAxisEventAction](capi-oh-input-manager-h.md#oh_input_getaxiseventaction)）读取轴事件字段。 |
+| [Input_Result OH_Input_Event_AsKeyEvent(const OH_Input_Event\* event, const Input_KeyEvent\*\* keyEvent)](#oh_input_event_askeyevent) | - | 从输入事件中获取只读的[Input_KeyEvent](capi-input-input-keyevent.md)。 仅在事件类型为[OH_INPUT_EVENT_KEY](capi-oh-input-manager-h.md#oh_input_eventtype)时有效。 返回的指针是一个不拥有所有权的只读指针，其生命周期依附于 event。 仅在当前调用期间（即 event有效期间）有效。 请勿使用[OH_Input_DestroyKeyEvent()](capi-oh-input-manager-h.md#oh_input_destroykeyevent)释放该指针，请勿对其调用 Set* 类函数。 请使用现有的Get*访问器（例如[OH_Input_GetKeyEventKeyCode()](capi-oh-input-manager-h.md#oh_input_getkeyeventkeycode)）读取按键事件字段。 |
+| [Input_Result OH_Input_Event_AsMouseEvent(const OH_Input_Event\* event, const Input_MouseEvent\*\* mouseEvent)](#oh_input_event_asmouseevent) | - | 从输入事件中获取只读的[Input_MouseEvent](capi-input-input-mouseevent.md)。 仅在事件类型为[OH_INPUT_EVENT_MOUSE](capi-oh-input-manager-h.md#oh_input_eventtype)时有效。 返回的指针是一个不拥有所有权的只读指针，其生命周期依附于 event。 仅在当前调用期间（即 event有效期间）有效。 请勿使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)释放该指针，请勿对其调用 Set* 类函数。 请使用现有的Get*访问器（例如[OH_Input_GetMouseEventAction()](capi-oh-input-manager-h.md#oh_input_getmouseeventaction)）读取鼠标事件字段。 |
+| [Input_Result OH_Input_Event_AsTouchEvent(const OH_Input_Event\* event, const Input_TouchEvent\*\* touchEvent)](#oh_input_event_astouchevent) | - | 从输入事件中获取只读的[Input_TouchEvent](capi-input-input-touchevent.md)。 仅在事件类型为[OH_INPUT_EVENT_TOUCH](capi-oh-input-manager-h.md#oh_input_eventtype)时有效。 返回的指针是一个不拥有所有权的只读指针，其生命周期依附于 event。 仅在当前调用期间（即 event有效期间）有效。 请勿使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)释放该指针，请勿对其调用 Set* 类函数。 请使用现有的Get*访问器（例如[OH_Input_GetTouchEventAction()](capi-oh-input-manager-h.md#oh_input_gettoucheventaction)）读取触摸事件字段。 |
+| [Input_Result OH_Input_Event_AsAxisEvent(const OH_Input_Event\* event, const Input_AxisEvent\*\* axisEvent)](#oh_input_event_asaxisevent) | - | 从输入事件中获取只读的[Input_AxisEvent](capi-input-input-axisevent.md)。 仅在事件类型为[OH_INPUT_EVENT_AXIS](capi-oh-input-manager-h.md#oh_input_eventtype)时有效。 返回的指针是一个不拥有所有权的只读指针，其生命周期依附于 event。 仅在当前调用期间（即 event有效期间）有效。 请勿使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)释放该指针，请勿对其调用 Set* 类函数。 请使用现有的Get*访问器（例如[OH_Input_GetAxisEventAction()](capi-oh-input-manager-h.md#oh_input_getaxiseventaction)）读取轴事件字段。 |
 
 ### 变量
 
@@ -615,7 +615,7 @@ typedef void (*Input_KeyEventCallback)(const Input_KeyEvent* keyEvent)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
+| [const Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent()](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent()](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
 
 ### Input_MouseEventCallback()
 
@@ -637,7 +637,7 @@ typedef void (*Input_MouseEventCallback)(const Input_MouseEvent* mouseEvent)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [const Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 
 ### Input_TouchEventCallback()
 
@@ -659,7 +659,7 @@ typedef void (*Input_TouchEventCallback)(const Input_TouchEvent* touchEvent)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [const Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 
 ### Input_AxisEventCallback()
 
@@ -681,7 +681,7 @@ typedef void (*Input_AxisEventCallback)(const Input_AxisEvent* axisEvent)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
+| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent()](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
 
 ### Input_DeviceAddedCallback()
 
@@ -785,7 +785,7 @@ struct Input_KeyState* OH_Input_CreateKeyState()
 
 **描述：**
 
-创建按键状态的结构体对象。通过调用[OH_Input_DestroyKeyState](capi-oh-input-manager-h.md#oh_input_destroykeystate)销毁按键状态的结构体对象。
+创建按键状态的结构体对象。通过调用[OH_Input_DestroyKeyState()](capi-oh-input-manager-h.md#oh_input_destroykeystate)销毁按键状态的结构体对象。
 
 <!--Device-struct Input_KeyState* OH_Input_CreateKeyState()--><!--Device-struct Input_KeyState* OH_Input_CreateKeyState()-End-->
 
@@ -793,7 +793,7 @@ struct Input_KeyState* OH_Input_CreateKeyState()
 
 **起始版本：** 12
 
-**资源释放：** [OH_Input_DestroyKeyState](#oh_input_destroykeystate)
+**资源释放：** [OH_Input_DestroyKeyState()](#oh_input_destroykeystate)
 
 **返回值：**
 
@@ -956,7 +956,7 @@ int32_t OH_Input_InjectKeyEvent(const struct Input_KeyEvent* keyEvent)
 
 **描述：**
 
-注入按键事件。 <br>如果当前处于用户未授权状态，且调用方未持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限，调用该接口注入事件不生效。 <br>从API version 20开始，建议先使用[OH_Input_RequestInjection](capi-oh-input-manager-h.md#oh_input_requestinjection)请求授权。然后通过[OH_Input_QueryAuthorizedStatus](capi-oh-input-manager-h.md#oh_input_queryauthorizedstatus)查询授权状态， 当授权状态为[AUTHORIZED](capi-oh-input-manager-h.md#input_injectionstatus)时，再使用该接口。 <br>从API version 22开始，如果注入了修饰键（KEYCODE_META_LEFT、KEYCODE_META_RIGHT、KEYCODE_CTRL_LEFT、 KEYCODE_CTRL_RIGHT、KEYCODE_ALT_LEFT、KEYCODE_ALT_RIGHT、KEYCODE_SHIFT_LEFT、KEYCODE_SHIFT_RIGHT、 KEYCODE_CAPS_LOCK、KEYCODE_SCROLL_LOCK、KEYCODE_NUM_LOCK）的按压事件（KEY_ACTION_DOWN）时，请及时注入该按键的抬起事件 （KEY_ACTION_UP），以避免该按键长时间处于按压状态。 <br>从API版本26.0.0开始，持有ohos.permission.CONTROL_DEVICE权限的调用方也可以直接使用本接口。 <br>从API版本26.1.0开始，持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的调用方可以直接使用本接口。
+注入按键事件。 <br>如果当前处于用户未授权状态，且调用方未持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限，调用该接口注入事件不生效。 <br>从API version 20开始，建议先使用[OH_Input_RequestInjection()](capi-oh-input-manager-h.md#oh_input_requestinjection)请求授权。然后通过[OH_Input_QueryAuthorizedStatus()](capi-oh-input-manager-h.md#oh_input_queryauthorizedstatus)查询授权状态， 当授权状态为[AUTHORIZED](capi-oh-input-manager-h.md#input_injectionstatus)时，再使用该接口。 <br>从API version 22开始，如果注入了修饰键（KEYCODE_META_LEFT、KEYCODE_META_RIGHT、KEYCODE_CTRL_LEFT、 KEYCODE_CTRL_RIGHT、KEYCODE_ALT_LEFT、KEYCODE_ALT_RIGHT、KEYCODE_SHIFT_LEFT、KEYCODE_SHIFT_RIGHT、 KEYCODE_CAPS_LOCK、KEYCODE_SCROLL_LOCK、KEYCODE_NUM_LOCK）的按压事件（KEY_ACTION_DOWN）时，请及时注入该按键的抬起事件 （KEY_ACTION_UP），以避免该按键长时间处于按压状态。 <br>从API版本26.0.0开始，持有ohos.permission.CONTROL_DEVICE权限的调用方也可以直接使用本接口。 <br>从API版本26.1.0开始，持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的调用方可以直接使用本接口。
 
 <!--Device-int32_t OH_Input_InjectKeyEvent(const struct Input_KeyEvent* keyEvent)--><!--Device-int32_t OH_Input_InjectKeyEvent(const struct Input_KeyEvent* keyEvent)-End-->
 
@@ -970,7 +970,7 @@ int32_t OH_Input_InjectKeyEvent(const struct Input_KeyEvent* keyEvent)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。并通过[OH_Input_SetKeyEventKeyCode](capi-oh-input-manager-h.md#oh_input_setkeyeventkeycode)、 [OH_Input_SetKeyEventAction](capi-oh-input-manager-h.md#oh_input_setkeyeventaction)接口可以设置按键事件的键值和按键事件的类型。 <br>使用完需使用[OH_Input_DestroyKeyEvent](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
+| [const struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent()](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。并通过[OH_Input_SetKeyEventKeyCode()](capi-oh-input-manager-h.md#oh_input_setkeyeventkeycode)、 [OH_Input_SetKeyEventAction()](capi-oh-input-manager-h.md#oh_input_setkeyeventaction)接口可以设置按键事件的键值和按键事件的类型。 <br>使用完需使用[OH_Input_DestroyKeyEvent()](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
 
 **返回值：**
 
@@ -1014,7 +1014,7 @@ struct Input_KeyEvent* OH_Input_CreateKeyEvent()
 
 **描述：**
 
-创建按键事件对象。通过调用[OH_Input_DestroyKeyEvent](capi-oh-input-manager-h.md#oh_input_destroykeyevent)销毁按键事件对象。
+创建按键事件对象。通过调用[OH_Input_DestroyKeyEvent()](capi-oh-input-manager-h.md#oh_input_destroykeyevent)销毁按键事件对象。
 
 <!--Device-struct Input_KeyEvent* OH_Input_CreateKeyEvent()--><!--Device-struct Input_KeyEvent* OH_Input_CreateKeyEvent()-End-->
 
@@ -1070,7 +1070,7 @@ void OH_Input_SetKeyEventAction(struct Input_KeyEvent* keyEvent, int32_t action)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
+| [struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent()](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent()](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
 | int32_t action | [in] 按键事件类型。相关取值可参考[Input_KeyEventAction](capi-oh-input-manager-h.md#input_keyeventaction)。 |
 
 ### OH_Input_GetKeyEventAction()
@@ -1093,7 +1093,7 @@ int32_t OH_Input_GetKeyEventAction(const struct Input_KeyEvent* keyEvent)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
+| [const struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent()](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent()](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
 
 **返回值：**
 
@@ -1121,7 +1121,7 @@ void OH_Input_SetKeyEventKeyCode(struct Input_KeyEvent* keyEvent, int32_t keyCod
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
+| [struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent()](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent()](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
 | int32_t keyCode | [in] 按键键值，具体请参考[Input_KeyCode](capi-oh-key-code-h.md#input_keycode)。 |
 
 ### OH_Input_GetKeyEventKeyCode()
@@ -1144,7 +1144,7 @@ int32_t OH_Input_GetKeyEventKeyCode(const struct Input_KeyEvent* keyEvent)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
+| [const struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent()](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent()](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
 
 **返回值：**
 
@@ -1172,7 +1172,7 @@ void OH_Input_SetKeyEventActionTime(struct Input_KeyEvent* keyEvent, int64_t act
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
+| [struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent()](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent()](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
 | int64_t actionTime | [in] 按键事件发生的时间，表示系统启动运行至今逝去的微秒数，单位为微秒（μs）。 |
 
 ### OH_Input_GetKeyEventActionTime()
@@ -1195,7 +1195,7 @@ int64_t OH_Input_GetKeyEventActionTime(const struct Input_KeyEvent* keyEvent)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
+| [const struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent()](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent()](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
 
 **返回值：**
 
@@ -1223,7 +1223,7 @@ void OH_Input_SetKeyEventWindowId(struct Input_KeyEvent* keyEvent, int32_t windo
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
+| [struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent()](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent()](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
 | int32_t windowId | [in] 按键事件对应的窗口ID。 |
 
 ### OH_Input_GetKeyEventWindowId()
@@ -1246,7 +1246,7 @@ int32_t OH_Input_GetKeyEventWindowId(const struct Input_KeyEvent* keyEvent)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
+| [const struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent()](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent()](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
 
 **返回值：**
 
@@ -1274,7 +1274,7 @@ void OH_Input_SetKeyEventDisplayId(struct Input_KeyEvent* keyEvent, int32_t disp
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
+| [struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent()](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent()](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
 | int32_t displayId | [in] 按键事件对应的屏幕ID。 |
 
 ### OH_Input_GetKeyEventDisplayId()
@@ -1297,7 +1297,7 @@ int32_t OH_Input_GetKeyEventDisplayId(const struct Input_KeyEvent* keyEvent)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
+| [const struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent()](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent()](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
 
 **返回值：**
 
@@ -1325,7 +1325,7 @@ Input_Result OH_Input_GetKeyEventId(const struct Input_KeyEvent* keyEvent, int32
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
+| [const struct Input_KeyEvent](capi-input-input-keyevent.md)\* keyEvent | [in] 按键事件对象，通过[OH_Input_CreateKeyEvent()](capi-oh-input-manager-h.md#oh_input_createkeyevent)接口可以创建按键事件对象。 <br>使用完需使用[OH_Input_DestroyKeyEvent()](capi-oh-input-manager-h.md#oh_input_destroykeyevent)接口销毁按键事件对象。 |
 | int32_t\* eventId | [out] 按键事件的ID。 |
 
 **返回值：**
@@ -1342,7 +1342,7 @@ Input_Result OH_Input_AddKeyEventHook(Input_KeyEventCallback callback)
 
 **描述：**
 
-添加一个按键事件拦截钩子函数。 <br>添加后可以通过[OH_Input_RemoveKeyEventHook](capi-oh-input-manager-h.md#oh_input_removekeyeventhook)接口移除。一个进程仅支持设置一个钩子，一个应用支持多个钩子函数，后添加的生效优先级更高。
+添加一个按键事件拦截钩子函数。 <br>添加后可以通过[OH_Input_RemoveKeyEventHook()](capi-oh-input-manager-h.md#oh_input_removekeyeventhook)接口移除。一个进程仅支持设置一个钩子，一个应用支持多个钩子函数，后添加的生效优先级更高。
 
 <!--Device-Input_Result OH_Input_AddKeyEventHook(Input_KeyEventCallback callback)--><!--Device-Input_Result OH_Input_AddKeyEventHook(Input_KeyEventCallback callback)-End-->
 
@@ -1372,7 +1372,7 @@ Input_Result OH_Input_RemoveKeyEventHook(Input_KeyEventCallback callback)
 
 **描述：**
 
-移除按键事件拦截钩子函数。 <br>通常与[OH_Input_AddKeyEventHook](capi-oh-input-manager-h.md#oh_input_addkeyeventhook)接口配合使用。
+移除按键事件拦截钩子函数。 <br>通常与[OH_Input_AddKeyEventHook()](capi-oh-input-manager-h.md#oh_input_addkeyeventhook)接口配合使用。
 
 <!--Device-Input_Result OH_Input_RemoveKeyEventHook(Input_KeyEventCallback callback)--><!--Device-Input_Result OH_Input_RemoveKeyEventHook(Input_KeyEventCallback callback)-End-->
 
@@ -1412,13 +1412,13 @@ Input_Result OH_Input_DispatchToNextHandler(int32_t eventId)
 
 | 参数项 | 描述 |
 | -- | -- |
-| int32_t eventId | [in] 按键事件的ID。可以通过[OH_Input_GetKeyEventId](capi-oh-input-manager-h.md#oh_input_getkeyeventid)接口获取。 |
+| int32_t eventId | [in] 按键事件的ID。可以通过[OH_Input_GetKeyEventId()](capi-oh-input-manager-h.md#oh_input_getkeyeventid)接口获取。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| [Input_Result](capi-oh-input-manager-h.md#input_result) | OH_Input_DispatchToNextHandler 函数返回值：<br>[INPUT_SUCCESS](capi-oh-input-manager-h.md#input_result) 表示操作成功。<br>[INPUT_PARAMETER_ERROR](capi-oh-input-manager-h.md#input_result) 表示参数检查失败。可通过[OH_Input_GetKeyEventId](capi-oh-input-manager-h.md#oh_input_getkeyeventid)查看传入的eventId是否准确。<br>[INPUT_SERVICE_EXCEPTION](capi-oh-input-manager-h.md#input_result) 表示服务异常，请重试。 |
+| [Input_Result](capi-oh-input-manager-h.md#input_result) | OH_Input_DispatchToNextHandler 函数返回值：<br>[INPUT_SUCCESS](capi-oh-input-manager-h.md#input_result) 表示操作成功。<br>[INPUT_PARAMETER_ERROR](capi-oh-input-manager-h.md#input_result) 表示参数检查失败。可通过[OH_Input_GetKeyEventId()](capi-oh-input-manager-h.md#oh_input_getkeyeventid)查看传入的eventId是否准确。<br>[INPUT_SERVICE_EXCEPTION](capi-oh-input-manager-h.md#input_result) 表示服务异常，请重试。 |
 
 ### OH_Input_InjectMouseEvent()
 
@@ -1428,7 +1428,7 @@ int32_t OH_Input_InjectMouseEvent(const struct Input_MouseEvent* mouseEvent)
 
 **描述：**
 
-使用以指定屏幕左上角为原点的相对坐标系的坐标注入鼠标事件。 <br>如果当前处于用户未授权状态，且调用方未持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限，调用该接口注入事件不生效。 <br>从API version 20开始，建议先使用[OH_Input_RequestInjection](capi-oh-input-manager-h.md#oh_input_requestinjection)请求授权。然后通过[OH_Input_QueryAuthorizedStatus](capi-oh-input-manager-h.md#oh_input_queryauthorizedstatus)查询授权状态， 当授权状态为[AUTHORIZED](capi-oh-input-manager-h.md#input_injectionstatus)时，再使用该接口。 <br>从API版本26.0.0开始，持有ohos.permission.CONTROL_DEVICE权限的调用方也可以直接使用本接口。 <br>从API版本26.1.0开始，持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的调用方可以直接使用本接口。
+使用以指定屏幕左上角为原点的相对坐标系的坐标注入鼠标事件。 <br>如果当前处于用户未授权状态，且调用方未持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限，调用该接口注入事件不生效。 <br>从API version 20开始，建议先使用[OH_Input_RequestInjection()](capi-oh-input-manager-h.md#oh_input_requestinjection)请求授权。然后通过[OH_Input_QueryAuthorizedStatus()](capi-oh-input-manager-h.md#oh_input_queryauthorizedstatus)查询授权状态， 当授权状态为[AUTHORIZED](capi-oh-input-manager-h.md#input_injectionstatus)时，再使用该接口。 <br>从API版本26.0.0开始，持有ohos.permission.CONTROL_DEVICE权限的调用方也可以直接使用本接口。 <br>从API版本26.1.0开始，持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的调用方可以直接使用本接口。
 
 <!--Device-int32_t OH_Input_InjectMouseEvent(const struct Input_MouseEvent* mouseEvent)--><!--Device-int32_t OH_Input_InjectMouseEvent(const struct Input_MouseEvent* mouseEvent)-End-->
 
@@ -1442,7 +1442,7 @@ int32_t OH_Input_InjectMouseEvent(const struct Input_MouseEvent* mouseEvent)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 
 **返回值：**
 
@@ -1458,7 +1458,7 @@ int32_t OH_Input_InjectMouseEventGlobal(const struct Input_MouseEvent* mouseEven
 
 **描述：**
 
-使用以主屏左上角为原点的全局坐标系的坐标注入鼠标事件。 <br>如果当前处于用户未授权状态，且调用方未持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限，调用该接口注入事件不生效。 <br>从API version 20开始，建议先使用[OH_Input_RequestInjection](capi-oh-input-manager-h.md#oh_input_requestinjection)请求授权。然后通过[OH_Input_QueryAuthorizedStatus](capi-oh-input-manager-h.md#oh_input_queryauthorizedstatus)查询授权状态， 当授权状态为[AUTHORIZED](capi-oh-input-manager-h.md#input_injectionstatus)时，再使用该接口。 <br>从API版本26.0.0开始，持有ohos.permission.CONTROL_DEVICE权限的调用方也可以直接使用本接口。 <br>从API版本26.1.0开始，持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的调用方可以直接使用本接口。
+使用以主屏左上角为原点的全局坐标系的坐标注入鼠标事件。 <br>如果当前处于用户未授权状态，且调用方未持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限，调用该接口注入事件不生效。 <br>从API version 20开始，建议先使用[OH_Input_RequestInjection()](capi-oh-input-manager-h.md#oh_input_requestinjection)请求授权。然后通过[OH_Input_QueryAuthorizedStatus()](capi-oh-input-manager-h.md#oh_input_queryauthorizedstatus)查询授权状态， 当授权状态为[AUTHORIZED](capi-oh-input-manager-h.md#input_injectionstatus)时，再使用该接口。 <br>从API版本26.0.0开始，持有ohos.permission.CONTROL_DEVICE权限的调用方也可以直接使用本接口。 <br>从API版本26.1.0开始，持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的调用方可以直接使用本接口。
 
 <!--Device-int32_t OH_Input_InjectMouseEventGlobal(const struct Input_MouseEvent* mouseEvent)--><!--Device-int32_t OH_Input_InjectMouseEventGlobal(const struct Input_MouseEvent* mouseEvent)-End-->
 
@@ -1472,7 +1472,7 @@ int32_t OH_Input_InjectMouseEventGlobal(const struct Input_MouseEvent* mouseEven
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 
 **返回值：**
 
@@ -1488,7 +1488,7 @@ struct Input_MouseEvent* OH_Input_CreateMouseEvent()
 
 **描述：**
 
-创建鼠标事件对象。通过调用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)销毁鼠标事件对象。
+创建鼠标事件对象。通过调用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)销毁鼠标事件对象。
 
 <!--Device-struct Input_MouseEvent* OH_Input_CreateMouseEvent()--><!--Device-struct Input_MouseEvent* OH_Input_CreateMouseEvent()-End-->
 
@@ -1544,7 +1544,7 @@ void OH_Input_SetMouseEventAction(struct Input_MouseEvent* mouseEvent, int32_t a
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 | int32_t action | [in] 鼠标的动作。相关取值可参考[Input_MouseEventAction](capi-oh-input-manager-h.md#input_mouseeventaction)。 |
 
 ### OH_Input_GetMouseEventAction()
@@ -1567,7 +1567,7 @@ int32_t OH_Input_GetMouseEventAction(const struct Input_MouseEvent* mouseEvent)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 
 **返回值：**
 
@@ -1595,7 +1595,7 @@ void OH_Input_SetMouseEventDisplayX(struct Input_MouseEvent* mouseEvent, int32_t
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 | int32_t displayX | [in] 鼠标事件以指定屏幕左上角为原点的相对坐标系的X坐标，单位为像素（px）。 |
 
 ### OH_Input_GetMouseEventDisplayX()
@@ -1618,7 +1618,7 @@ int32_t OH_Input_GetMouseEventDisplayX(const struct Input_MouseEvent* mouseEvent
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 
 **返回值：**
 
@@ -1646,7 +1646,7 @@ void OH_Input_SetMouseEventDisplayY(struct Input_MouseEvent* mouseEvent, int32_t
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 | int32_t displayY | [in] 鼠标事件以指定屏幕左上角为原点的相对坐标系的Y坐标，单位为像素（px）。 |
 
 ### OH_Input_GetMouseEventDisplayY()
@@ -1669,7 +1669,7 @@ int32_t OH_Input_GetMouseEventDisplayY(const struct Input_MouseEvent* mouseEvent
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 
 **返回值：**
 
@@ -1697,7 +1697,7 @@ void OH_Input_SetMouseEventButton(struct Input_MouseEvent* mouseEvent, int32_t b
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 | int32_t button | [in] 鼠标按键。相关取值可参考[Input_MouseEventButton](capi-oh-input-manager-h.md#input_mouseeventbutton)。 |
 
 ### OH_Input_GetMouseEventButton()
@@ -1720,7 +1720,7 @@ int32_t OH_Input_GetMouseEventButton(const struct Input_MouseEvent* mouseEvent)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 
 **返回值：**
 
@@ -1748,7 +1748,7 @@ void OH_Input_SetMouseEventAxisType(struct Input_MouseEvent* mouseEvent, int32_t
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 | int32_t axisType | [in] 鼠标轴类型，比如垂直轴、水平轴。相关取值可参考[InputEvent_MouseAxis](capi-oh-input-manager-h.md#inputevent_mouseaxis)。 |
 
 ### OH_Input_GetMouseEventAxisType()
@@ -1771,7 +1771,7 @@ int32_t OH_Input_GetMouseEventAxisType(const struct Input_MouseEvent* mouseEvent
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 
 **返回值：**
 
@@ -1799,7 +1799,7 @@ void OH_Input_SetMouseEventAxisValue(struct Input_MouseEvent* mouseEvent, float 
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 | float axisValue | [in] 轴事件的值，正数向前滚动（例如，1.0表示向前滚动一个单位），负数向后滚动（例如，-1.0表示向后滚动一个单位），零表示没有滚动。 |
 
 ### OH_Input_GetMouseEventAxisValue()
@@ -1822,7 +1822,7 @@ float OH_Input_GetMouseEventAxisValue(const struct Input_MouseEvent* mouseEvent)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 
 **返回值：**
 
@@ -1850,7 +1850,7 @@ void OH_Input_SetMouseEventActionTime(struct Input_MouseEvent* mouseEvent, int64
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 | int64_t actionTime | [in] 鼠标事件发生的时间，表示系统启动运行至今逝去的微秒数，单位为微秒（μs）。 |
 
 ### OH_Input_GetMouseEventActionTime()
@@ -1873,7 +1873,7 @@ int64_t OH_Input_GetMouseEventActionTime(const struct Input_MouseEvent* mouseEve
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 
 **返回值：**
 
@@ -1901,7 +1901,7 @@ void OH_Input_SetMouseEventWindowId(struct Input_MouseEvent* mouseEvent, int32_t
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 | int32_t windowId | [in] 鼠标事件的窗口ID。 |
 
 ### OH_Input_GetMouseEventWindowId()
@@ -1924,7 +1924,7 @@ int32_t OH_Input_GetMouseEventWindowId(const struct Input_MouseEvent* mouseEvent
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 
 **返回值：**
 
@@ -1952,7 +1952,7 @@ void OH_Input_SetMouseEventDisplayId(struct Input_MouseEvent* mouseEvent, int32_
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 | int32_t displayId | [in] 鼠标事件的屏幕ID。 |
 
 ### OH_Input_GetMouseEventDisplayId()
@@ -1975,7 +1975,7 @@ int32_t OH_Input_GetMouseEventDisplayId(const struct Input_MouseEvent* mouseEven
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 
 **返回值：**
 
@@ -2003,7 +2003,7 @@ void OH_Input_SetMouseEventGlobalX(struct Input_MouseEvent* mouseEvent, int32_t 
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 | int32_t globalX | [in] 鼠标事件以主屏左上角为原点的全局坐标系的X坐标，单位为像素（px）。 |
 
 ### OH_Input_GetMouseEventGlobalX()
@@ -2026,7 +2026,7 @@ int32_t OH_Input_GetMouseEventGlobalX(const struct Input_MouseEvent* mouseEvent)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 
 **返回值：**
 
@@ -2054,7 +2054,7 @@ void OH_Input_SetMouseEventGlobalY(struct Input_MouseEvent* mouseEvent, int32_t 
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 | int32_t globalY | [in] 鼠标事件以主屏左上角为原点的全局坐标系的Y坐标，单位为像素（px）。 |
 
 ### OH_Input_GetMouseEventGlobalY()
@@ -2077,7 +2077,7 @@ int32_t OH_Input_GetMouseEventGlobalY(const struct Input_MouseEvent* mouseEvent)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
+| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象，通过[OH_Input_CreateMouseEvent()](capi-oh-input-manager-h.md#oh_input_createmouseevent)接口可以创建鼠标事件对象。 <br>使用完需使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)接口销毁鼠标事件对象。 |
 
 **返回值：**
 
@@ -2093,7 +2093,7 @@ int32_t OH_Input_InjectTouchEvent(const struct Input_TouchEvent* touchEvent)
 
 **描述：**
 
-使用以指定屏幕左上角为原点的相对坐标系的坐标注入触屏输入事件。 <br>如果当前处于用户未授权状态，且调用方未持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限，调用该接口注入事件不生效。 <br>从API version 20开始，建议先使用[OH_Input_RequestInjection](capi-oh-input-manager-h.md#oh_input_requestinjection)请求授权。然后通过[OH_Input_QueryAuthorizedStatus](capi-oh-input-manager-h.md#oh_input_queryauthorizedstatus)查询授权状态， 当授权状态为[AUTHORIZED](capi-oh-input-manager-h.md#input_injectionstatus)时，再使用该接口。 <br>从API版本26.0.0开始，持有ohos.permission.CONTROL_DEVICE权限的调用方也可以直接使用本接口。 <br>从API版本26.1.0开始，持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的调用方可以直接使用本接口。
+使用以指定屏幕左上角为原点的相对坐标系的坐标注入触屏输入事件。 <br>如果当前处于用户未授权状态，且调用方未持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限，调用该接口注入事件不生效。 <br>从API version 20开始，建议先使用[OH_Input_RequestInjection()](capi-oh-input-manager-h.md#oh_input_requestinjection)请求授权。然后通过[OH_Input_QueryAuthorizedStatus()](capi-oh-input-manager-h.md#oh_input_queryauthorizedstatus)查询授权状态， 当授权状态为[AUTHORIZED](capi-oh-input-manager-h.md#input_injectionstatus)时，再使用该接口。 <br>从API版本26.0.0开始，持有ohos.permission.CONTROL_DEVICE权限的调用方也可以直接使用本接口。 <br>从API版本26.1.0开始，持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的调用方可以直接使用本接口。
 
 <!--Device-int32_t OH_Input_InjectTouchEvent(const struct Input_TouchEvent* touchEvent)--><!--Device-int32_t OH_Input_InjectTouchEvent(const struct Input_TouchEvent* touchEvent)-End-->
 
@@ -2107,7 +2107,7 @@ int32_t OH_Input_InjectTouchEvent(const struct Input_TouchEvent* touchEvent)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 
 **返回值：**
 
@@ -2123,7 +2123,7 @@ int32_t OH_Input_InjectTouchEventGlobal(const struct Input_TouchEvent* touchEven
 
 **描述：**
 
-使用以主屏左上角为原点的全局坐标系的坐标注入触屏输入事件。 <br>如果当前处于用户未授权状态，且调用方未持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限，调用该接口注入事件不生效。 <br>从API version 20开始，建议先使用[OH_Input_RequestInjection](capi-oh-input-manager-h.md#oh_input_requestinjection)请求授权。然后通过[OH_Input_QueryAuthorizedStatus](capi-oh-input-manager-h.md#oh_input_queryauthorizedstatus)查询授权状态， 当授权状态为[AUTHORIZED](capi-oh-input-manager-h.md#input_injectionstatus)时，再使用该接口。 <br>从API版本26.0.0开始，持有ohos.permission.CONTROL_DEVICE权限的调用方也可以直接使用本接口。 <br>从API版本26.1.0开始，持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的调用方可以直接使用本接口。
+使用以主屏左上角为原点的全局坐标系的坐标注入触屏输入事件。 <br>如果当前处于用户未授权状态，且调用方未持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限，调用该接口注入事件不生效。 <br>从API version 20开始，建议先使用[OH_Input_RequestInjection()](capi-oh-input-manager-h.md#oh_input_requestinjection)请求授权。然后通过[OH_Input_QueryAuthorizedStatus()](capi-oh-input-manager-h.md#oh_input_queryauthorizedstatus)查询授权状态， 当授权状态为[AUTHORIZED](capi-oh-input-manager-h.md#input_injectionstatus)时，再使用该接口。 <br>从API版本26.0.0开始，持有ohos.permission.CONTROL_DEVICE权限的调用方也可以直接使用本接口。 <br>从API版本26.1.0开始，持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的调用方可以直接使用本接口。
 
 <!--Device-int32_t OH_Input_InjectTouchEventGlobal(const struct Input_TouchEvent* touchEvent)--><!--Device-int32_t OH_Input_InjectTouchEventGlobal(const struct Input_TouchEvent* touchEvent)-End-->
 
@@ -2137,7 +2137,7 @@ int32_t OH_Input_InjectTouchEventGlobal(const struct Input_TouchEvent* touchEven
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 
 **返回值：**
 
@@ -2153,7 +2153,7 @@ struct Input_TouchEvent* OH_Input_CreateTouchEvent()
 
 **描述：**
 
-创建触屏输入事件对象。通过调用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)销毁触屏输入事件对象。
+创建触屏输入事件对象。通过调用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)销毁触屏输入事件对象。
 
 <!--Device-struct Input_TouchEvent* OH_Input_CreateTouchEvent()--><!--Device-struct Input_TouchEvent* OH_Input_CreateTouchEvent()-End-->
 
@@ -2209,7 +2209,7 @@ void OH_Input_SetTouchEventAction(struct Input_TouchEvent* touchEvent, int32_t a
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 | int32_t action | [in] 触屏的动作。相关取值可参考[Input_TouchEventAction](capi-oh-input-manager-h.md#input_toucheventaction)。 |
 
 ### OH_Input_GetTouchEventAction()
@@ -2232,7 +2232,7 @@ int32_t OH_Input_GetTouchEventAction(const struct Input_TouchEvent* touchEvent)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 
 **返回值：**
 
@@ -2260,7 +2260,7 @@ void OH_Input_SetTouchEventFingerId(struct Input_TouchEvent* touchEvent, int32_t
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 | int32_t id | [in] 触屏的手指ID。第一个手指碰到屏幕，ID就是0，第二个手指碰到屏幕，ID就是1，依次累加。 |
 
 ### OH_Input_GetTouchEventFingerId()
@@ -2283,7 +2283,7 @@ int32_t OH_Input_GetTouchEventFingerId(const struct Input_TouchEvent* touchEvent
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 
 **返回值：**
 
@@ -2311,7 +2311,7 @@ void OH_Input_SetTouchEventDisplayX(struct Input_TouchEvent* touchEvent, int32_t
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 | int32_t displayX | [in] 触屏输入事件以指定屏幕左上角为原点的相对坐标系的X坐标，单位为像素（px）。 |
 
 ### OH_Input_GetTouchEventDisplayX()
@@ -2334,7 +2334,7 @@ int32_t OH_Input_GetTouchEventDisplayX(const struct Input_TouchEvent* touchEvent
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 
 **返回值：**
 
@@ -2362,7 +2362,7 @@ void OH_Input_SetTouchEventDisplayY(struct Input_TouchEvent* touchEvent, int32_t
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 | int32_t displayY | [in] 触屏输入事件以指定屏幕左上角为原点的相对坐标系的Y坐标，单位为像素（px）。 |
 
 ### OH_Input_GetTouchEventDisplayY()
@@ -2385,7 +2385,7 @@ int32_t OH_Input_GetTouchEventDisplayY(const struct Input_TouchEvent* touchEvent
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 
 **返回值：**
 
@@ -2413,7 +2413,7 @@ void OH_Input_SetTouchEventActionTime(struct Input_TouchEvent* touchEvent, int64
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 | int64_t actionTime | [in] 触屏输入事件发生的时间，表示系统启动运行至今逝去的微秒数，单位为微秒（μs）。 |
 
 ### OH_Input_GetTouchEventActionTime()
@@ -2436,7 +2436,7 @@ int64_t OH_Input_GetTouchEventActionTime(const struct Input_TouchEvent* touchEve
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 
 **返回值：**
 
@@ -2464,7 +2464,7 @@ void OH_Input_SetTouchEventWindowId(struct Input_TouchEvent* touchEvent, int32_t
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 | int32_t windowId | [in] 触屏输入事件的窗口ID。 |
 
 ### OH_Input_GetTouchEventWindowId()
@@ -2487,7 +2487,7 @@ int32_t OH_Input_GetTouchEventWindowId(const struct Input_TouchEvent* touchEvent
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 
 **返回值：**
 
@@ -2515,7 +2515,7 @@ void OH_Input_SetTouchEventDisplayId(struct Input_TouchEvent* touchEvent, int32_
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 | int32_t displayId | [in] 触屏输入事件的屏幕ID。 |
 
 ### OH_Input_GetTouchEventDisplayId()
@@ -2538,7 +2538,7 @@ int32_t OH_Input_GetTouchEventDisplayId(const struct Input_TouchEvent* touchEven
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 
 **返回值：**
 
@@ -2566,7 +2566,7 @@ void OH_Input_SetTouchEventGlobalX(struct Input_TouchEvent* touchEvent, int32_t 
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 | int32_t globalX | [in] 触屏输入事件以主屏左上角为原点的全局坐标系的X坐标，单位为像素（px）。 |
 
 ### OH_Input_GetTouchEventGlobalX()
@@ -2589,7 +2589,7 @@ int32_t OH_Input_GetTouchEventGlobalX(const struct Input_TouchEvent* touchEvent)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 
 **返回值：**
 
@@ -2617,7 +2617,7 @@ void OH_Input_SetTouchEventGlobalY(struct Input_TouchEvent* touchEvent, int32_t 
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 | int32_t globalY | [in] 触屏输入事件以主屏左上角为原点的全局坐标系的Y坐标，单位为像素（px）。 |
 
 ### OH_Input_GetTouchEventGlobalY()
@@ -2640,7 +2640,7 @@ int32_t OH_Input_GetTouchEventGlobalY(const struct Input_TouchEvent* touchEvent)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 
 **返回值：**
 
@@ -2668,7 +2668,7 @@ Input_Result OH_Input_SetTouchEventPressure(struct Input_TouchEvent* touchEvent,
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 | double pressure | [in] 压力值，范围[0.0, 1.0]，当前触屏可感知的最小压力程度为0.0，最大压力程度为1.0，无单位。 |
 
 **返回值：**
@@ -2697,7 +2697,7 @@ double OH_Input_GetTouchEventPressure(const struct Input_TouchEvent* touchEvent)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 
 **返回值：**
 
@@ -2725,7 +2725,7 @@ void OH_Input_SetTouchEventWindowX(struct Input_TouchEvent* touchEvent, int32_t 
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 | int32_t windowX | [in] 指定窗口左上角为原点的相对坐标系的X坐标，单位为像素（px）。 |
 
 ### OH_Input_GetTouchEventWindowX()
@@ -2748,7 +2748,7 @@ int32_t OH_Input_GetTouchEventWindowX(const struct Input_TouchEvent* touchEvent)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 
 **返回值：**
 
@@ -2776,7 +2776,7 @@ void OH_Input_SetTouchEventWindowY(struct Input_TouchEvent* touchEvent, int32_t 
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 | int32_t windowY | [in] 指定窗口左上角为原点的相对坐标系的Y坐标，单位为像素（px）。 |
 
 ### OH_Input_GetTouchEventWindowY()
@@ -2799,7 +2799,7 @@ int32_t OH_Input_GetTouchEventWindowY(const struct Input_TouchEvent* touchEvent)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 
 **返回值：**
 
@@ -2827,7 +2827,7 @@ void OH_Input_SetTouchEventDownTime(struct Input_TouchEvent* touchEvent, int64_t
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 | int64_t downTime | [in] 当前触屏事件对应手指/其他触屏外设最近一次按下事件发生的时间，表示系统启动运行至今逝去的微秒数，单位为微秒（μs）。 |
 
 ### OH_Input_GetTouchEventDownTime()
@@ -2850,7 +2850,7 @@ int64_t OH_Input_GetTouchEventDownTime(const struct Input_TouchEvent* touchEvent
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 
 **返回值：**
 
@@ -2878,7 +2878,7 @@ Input_Result OH_Input_SetTouchEventToolType(struct Input_TouchEvent* touchEvent,
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 | [Input_TouchEventToolType](capi-oh-input-manager-h.md#input_toucheventtooltype) toolType | [in] 工具类型。 |
 
 **返回值：**
@@ -2907,7 +2907,7 @@ Input_TouchEventToolType OH_Input_GetTouchEventToolType(const struct Input_Touch
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
+| [const struct Input_TouchEvent](capi-input-input-touchevent.md)\* touchEvent | [in] 触屏输入事件对象，通过[OH_Input_CreateTouchEvent()](capi-oh-input-manager-h.md#oh_input_createtouchevent)接口可以创建触屏输入事件对象。 <br>使用完需使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)接口销毁触屏输入事件对象。 |
 
 **返回值：**
 
@@ -2923,7 +2923,7 @@ Input_Result OH_Input_RequestInjection(Input_InjectAuthorizeCallback callback)
 
 **描述：**
 
-当前应用申请注入权限，包括申请注入按键事件[OH_Input_InjectKeyEvent](capi-oh-input-manager-h.md#oh_input_injectkeyevent)、注入触屏输入事件[OH_Input_InjectTouchEvent](capi-oh-input-manager-h.md#oh_input_injecttouchevent)、注入鼠标事件 [OH_Input_InjectMouseEvent](capi-oh-input-manager-h.md#oh_input_injectmouseevent)等注入操作的权限。 <br>从API版本26.0.0开始，在已授予ohos.permission.CONTROL_DEVICE权限的情况下，无需再申请注入授权。本接口的行为与ohos.permission.CONTROL_DEVICE权限无关。 <br>从API版本26.1.0开始，在已授予ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的情况下，无需再申请注入授权。本接口的行为与上述权限无关。
+当前应用申请注入权限，包括申请注入按键事件[OH_Input_InjectKeyEvent()](capi-oh-input-manager-h.md#oh_input_injectkeyevent)、注入触屏输入事件[OH_Input_InjectTouchEvent()](capi-oh-input-manager-h.md#oh_input_injecttouchevent)、注入鼠标事件 [OH_Input_InjectMouseEvent()](capi-oh-input-manager-h.md#oh_input_injectmouseevent)等注入操作的权限。 <br>从API版本26.0.0开始，在已授予ohos.permission.CONTROL_DEVICE权限的情况下，无需再申请注入授权。本接口的行为与ohos.permission.CONTROL_DEVICE权限无关。 <br>从API版本26.1.0开始，在已授予ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的情况下，无需再申请注入授权。本接口的行为与上述权限无关。
 
 <!--Device-Input_Result OH_Input_RequestInjection(Input_InjectAuthorizeCallback callback)--><!--Device-Input_Result OH_Input_RequestInjection(Input_InjectAuthorizeCallback callback)-End-->
 
@@ -2995,7 +2995,7 @@ Input_AxisEvent* OH_Input_CreateAxisEvent(void)
 
 **描述：**
 
-创建轴事件对象。通过调用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)销毁轴事件对象。
+创建轴事件对象。通过调用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)销毁轴事件对象。
 
 <!--Device-Input_AxisEvent* OH_Input_CreateAxisEvent(void)--><!--Device-Input_AxisEvent* OH_Input_CreateAxisEvent(void)-End-->
 
@@ -3057,7 +3057,7 @@ Input_Result OH_Input_SetAxisEventAction(Input_AxisEvent* axisEvent, InputEvent_
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
+| [Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent()](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
 | [InputEvent_AxisAction](capi-oh-axis-type-h.md#inputevent_axisaction) action | [in] 轴事件动作，具体请参考[InputEvent_AxisAction](capi-oh-axis-type-h.md#inputevent_axisaction)。 |
 
 **返回值：**
@@ -3086,7 +3086,7 @@ Input_Result OH_Input_GetAxisEventAction(const Input_AxisEvent* axisEvent, Input
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
+| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent()](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
 | [InputEvent_AxisAction](capi-oh-axis-type-h.md#inputevent_axisaction) \*action | [out] 出参，返回轴事件动作，具体请参考[InputEvent_AxisAction](capi-oh-axis-type-h.md#inputevent_axisaction)。 |
 
 **返回值：**
@@ -3115,7 +3115,7 @@ Input_Result OH_Input_SetAxisEventDisplayX(Input_AxisEvent* axisEvent, float dis
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
+| [Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent()](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
 | float displayX | [in] 轴事件以指定屏幕左上角为原点的相对坐标系的X坐标，单位为像素（px）。 |
 
 **返回值：**
@@ -3144,7 +3144,7 @@ Input_Result OH_Input_GetAxisEventDisplayX(const Input_AxisEvent* axisEvent, flo
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
+| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent()](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
 | float\* displayX | [out] 出参，返回轴事件以指定屏幕左上角为原点的相对坐标系的X坐标，单位为像素（px）。 |
 
 **返回值：**
@@ -3173,7 +3173,7 @@ Input_Result OH_Input_SetAxisEventDisplayY(Input_AxisEvent* axisEvent, float dis
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
+| [Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent()](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
 | float displayY | [in] 轴事件以指定屏幕左上角为原点的相对坐标系的Y坐标，单位为像素（px）。 |
 
 **返回值：**
@@ -3202,7 +3202,7 @@ Input_Result OH_Input_GetAxisEventDisplayY(const Input_AxisEvent* axisEvent, flo
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
+| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent()](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
 | float\* displayY | [out] 出参，返回轴事件以指定屏幕左上角为原点的相对坐标系的Y坐标，单位为像素（px）。 |
 
 **返回值：**
@@ -3231,7 +3231,7 @@ Input_Result OH_Input_SetAxisEventAxisValue(Input_AxisEvent* axisEvent, InputEve
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
+| [Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent()](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
 | [InputEvent_AxisType](capi-oh-axis-type-h.md#inputevent_axistype) axisType | [in] 轴类型，具体请参考[InputEvent_AxisType](capi-oh-axis-type-h.md#inputevent_axistype)。 |
 | double axisValue | [in] 轴事件的值，正数向前滚动（例如，1.0表示向前滚动一个单位），负数向后滚动（例如，-1.0表示向后滚动一个单位），零表示没有滚动。 |
 
@@ -3261,7 +3261,7 @@ Input_Result OH_Input_GetAxisEventAxisValue(const Input_AxisEvent* axisEvent, In
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
+| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent()](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
 | [InputEvent_AxisType](capi-oh-axis-type-h.md#inputevent_axistype) axisType | [in] 轴类型，具体请参考[InputEvent_AxisType](capi-oh-axis-type-h.md#inputevent_axistype)。 |
 | double\* axisValue | [out] 出参，返回轴事件的值，正数向前滚动（例如，1.0表示向前滚动一个单位），负数向后滚动（例如，-1.0表示向后滚动一个单位），零表示没有滚动。 |
 
@@ -3291,7 +3291,7 @@ Input_Result OH_Input_SetAxisEventActionTime(Input_AxisEvent* axisEvent, int64_t
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
+| [Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent()](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
 | int64_t actionTime | [in] 轴事件发生的时间，表示系统启动运行至今逝去的微秒数，单位为微秒（μs）。 |
 
 **返回值：**
@@ -3320,7 +3320,7 @@ Input_Result OH_Input_GetAxisEventActionTime(const Input_AxisEvent* axisEvent, i
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
+| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent()](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
 | int64_t\* actionTime | [out] 出参，返回轴事件发生的时间，表示系统启动运行至今逝去的微秒数，单位为微秒（μs）。 |
 
 **返回值：**
@@ -3349,7 +3349,7 @@ Input_Result OH_Input_SetAxisEventType(Input_AxisEvent* axisEvent, InputEvent_Ax
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
+| [Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent()](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
 | [InputEvent_AxisEventType](capi-oh-axis-type-h.md#inputevent_axiseventtype) axisEventType | [in] 轴事件类型，具体请参考[InputEvent_AxisEventType](capi-oh-axis-type-h.md#inputevent_axiseventtype)。 |
 
 **返回值：**
@@ -3378,7 +3378,7 @@ Input_Result OH_Input_GetAxisEventType(const Input_AxisEvent* axisEvent, InputEv
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
+| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent()](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
 | [InputEvent_AxisEventType](capi-oh-axis-type-h.md#inputevent_axiseventtype)\* axisEventType | [out] 出参，返回轴事件类型，具体请参考[InputEvent_AxisEventType](capi-oh-axis-type-h.md#inputevent_axiseventtype)。 |
 
 **返回值：**
@@ -3407,7 +3407,7 @@ Input_Result OH_Input_SetAxisEventSourceType(Input_AxisEvent* axisEvent, InputEv
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
+| [Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent()](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
 | [InputEvent_SourceType](capi-oh-input-manager-h.md#inputevent_sourcetype) sourceType | [in] 轴事件源类型，具体请参考[InputEvent_SourceType](capi-oh-input-manager-h.md#inputevent_sourcetype)。 |
 
 **返回值：**
@@ -3436,7 +3436,7 @@ Input_Result OH_Input_GetAxisEventSourceType(const Input_AxisEvent* axisEvent, I
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
+| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent()](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
 | [InputEvent_SourceType](capi-oh-input-manager-h.md#inputevent_sourcetype)\* sourceType | [out] 出参，返回轴事件源类型，具体请参考[InputEvent_SourceType](capi-oh-input-manager-h.md#inputevent_sourcetype)。 |
 
 **返回值：**
@@ -3465,7 +3465,7 @@ Input_Result OH_Input_SetAxisEventWindowId(Input_AxisEvent* axisEvent, int32_t w
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
+| [Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent()](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
 | int32_t windowId | [in] 轴事件窗口ID。 |
 
 **返回值：**
@@ -3494,7 +3494,7 @@ Input_Result OH_Input_GetAxisEventWindowId(const Input_AxisEvent* axisEvent, int
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
+| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent()](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
 | int32_t\* windowId | [out] 出参，返回轴事件窗口ID。 |
 
 **返回值：**
@@ -3523,7 +3523,7 @@ Input_Result OH_Input_SetAxisEventDisplayId(Input_AxisEvent* axisEvent, int32_t 
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
+| [Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent()](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
 | int32_t displayId | [in] 轴事件屏幕ID。 |
 
 **返回值：**
@@ -3552,7 +3552,7 @@ Input_Result OH_Input_GetAxisEventDisplayId(const Input_AxisEvent* axisEvent, in
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
+| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent()](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
 | int32_t\* displayId | [out] 出参，返回轴事件屏幕ID。 |
 
 **返回值：**
@@ -3581,7 +3581,7 @@ Input_Result OH_Input_SetAxisEventGlobalX(struct Input_AxisEvent* axisEvent, int
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
+| [struct Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent()](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
 | int32_t globalX | [in] 轴事件以主屏左上角为原点的全局坐标系的X坐标，单位为像素（px）。 |
 
 **返回值：**
@@ -3610,7 +3610,7 @@ Input_Result OH_Input_GetAxisEventGlobalX(const Input_AxisEvent* axisEvent, int3
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
+| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent()](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
 | int32_t\* globalX | [out] 轴事件以主屏左上角为原点的全局坐标系的X坐标，单位为像素（px）。 |
 
 **返回值：**
@@ -3639,7 +3639,7 @@ Input_Result OH_Input_SetAxisEventGlobalY(struct Input_AxisEvent* axisEvent, int
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
+| [struct Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent()](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
 | int32_t globalY | [in] 轴事件以主屏左上角为原点的全局坐标系的Y坐标，单位为像素（px）。 |
 
 **返回值：**
@@ -3668,7 +3668,7 @@ Input_Result OH_Input_GetAxisEventGlobalY(const Input_AxisEvent* axisEvent, int3
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
+| [const Input_AxisEvent](capi-input-input-axisevent.md)\* axisEvent | [in] 轴事件对象，通过[OH_Input_CreateAxisEvent()](capi-oh-input-manager-h.md#oh_input_createaxisevent)接口可以创建轴事件对象。 <br>使用完需使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)接口销毁轴事件对象。 |
 | int32_t\* globalY | [out] 轴事件以主屏左上角为原点的全局坐标系的Y坐标，单位为像素（px）。 |
 
 **返回值：**
@@ -4125,7 +4125,7 @@ Input_Hotkey *OH_Input_CreateHotkey(void)
 
 **描述：**
 
-创建快捷键对象。通过调用[OH_Input_DestroyHotkey](capi-oh-input-manager-h.md#oh_input_destroyhotkey)销毁快捷键对象。
+创建快捷键对象。通过调用[OH_Input_DestroyHotkey()](capi-oh-input-manager-h.md#oh_input_destroyhotkey)销毁快捷键对象。
 
 <!--Device-Input_Hotkey *OH_Input_CreateHotkey(void)--><!--Device-Input_Hotkey *OH_Input_CreateHotkey(void)-End-->
 
@@ -4275,7 +4275,7 @@ Input_Hotkey **OH_Input_CreateAllSystemHotkeys(int32_t count)
 
 **描述：**
 
-创建[Input_Hotkey](capi-input-input-hotkey.md)类型实例的数组。通过调用[OH_Input_GetAllSystemHotkeys](capi-oh-input-manager-h.md#oh_input_getallsystemhotkeys)获取有效的count参数。通过调用 [OH_Input_DestroyAllSystemHotkeys](capi-oh-input-manager-h.md#oh_input_destroyallsystemhotkeys)销毁[Input_Hotkey](capi-input-input-hotkey.md)实例数组并回收内存。
+创建[Input_Hotkey](capi-input-input-hotkey.md)类型实例的数组。通过调用[OH_Input_GetAllSystemHotkeys()](capi-oh-input-manager-h.md#oh_input_getallsystemhotkeys)获取有效的count参数。通过调用 [OH_Input_DestroyAllSystemHotkeys()](capi-oh-input-manager-h.md#oh_input_destroyallsystemhotkeys)销毁[Input_Hotkey](capi-input-input-hotkey.md)实例数组并回收内存。
 
 <!--Device-Input_Hotkey **OH_Input_CreateAllSystemHotkeys(int32_t count)--><!--Device-Input_Hotkey **OH_Input_CreateAllSystemHotkeys(int32_t count)-End-->
 
@@ -4283,7 +4283,7 @@ Input_Hotkey **OH_Input_CreateAllSystemHotkeys(int32_t count)
 
 **起始版本：** 14
 
-**资源释放：** [OH_Input_DestroyAllSystemHotkeys](#oh_input_destroyallsystemhotkeys)
+**资源释放：** [OH_Input_DestroyAllSystemHotkeys()](#oh_input_destroyallsystemhotkeys)
 
 **参数：**
 
@@ -4428,7 +4428,7 @@ Input_Result OH_Input_AddHotkeyMonitor(const Input_Hotkey* hotkey, Input_HotkeyC
 
 | 类型 | 说明 |
 | -- | -- |
-| [Input_Result](capi-oh-input-manager-h.md#input_result) | OH_Input_AddHotkeyMonitor 函数返回值。<br>[INPUT_SUCCESS](capi-oh-input-manager-h.md#input_result) 表示订阅组合按键成功。<br>[INPUT_PARAMETER_ERROR](capi-oh-input-manager-h.md#input_result) 参数检查失败。<br>[INPUT_OCCUPIED_BY_SYSTEM](capi-oh-input-manager-h.md#input_result) 该快捷键已被系统占用，可以通过接口[OH_Input_GetAllSystemHotkeys](capi-oh-input-manager-h.md#oh_input_getallsystemhotkeys)查询所有的系统快捷键。<br>[INPUT_OCCUPIED_BY_OTHER](capi-oh-input-manager-h.md#input_result) 已被抢占订阅。<br>[INPUT_DEVICE_NOT_SUPPORTED](capi-oh-input-manager-h.md#input_result) 表示不支持该功能。 |
+| [Input_Result](capi-oh-input-manager-h.md#input_result) | OH_Input_AddHotkeyMonitor 函数返回值。<br>[INPUT_SUCCESS](capi-oh-input-manager-h.md#input_result) 表示订阅组合按键成功。<br>[INPUT_PARAMETER_ERROR](capi-oh-input-manager-h.md#input_result) 参数检查失败。<br>[INPUT_OCCUPIED_BY_SYSTEM](capi-oh-input-manager-h.md#input_result) 该快捷键已被系统占用，可以通过接口[OH_Input_GetAllSystemHotkeys()](capi-oh-input-manager-h.md#oh_input_getallsystemhotkeys)查询所有的系统快捷键。<br>[INPUT_OCCUPIED_BY_OTHER](capi-oh-input-manager-h.md#input_result) 已被抢占订阅。<br>[INPUT_DEVICE_NOT_SUPPORTED](capi-oh-input-manager-h.md#input_result) 表示不支持该功能。 |
 
 ### OH_Input_RemoveHotkeyMonitor()
 
@@ -4509,7 +4509,7 @@ Input_Result OH_Input_GetDevice(int32_t deviceId, Input_DeviceInfo **deviceInfo)
 
 | 参数项 | 描述 |
 | -- | -- |
-| int32_t deviceId | [in] 输入设备的唯一标识，同一个物理设备反复插拔或重启，设备ID可能会发生变化。可以通过 [OH_Input_GetDeviceIds](capi-oh-input-manager-h.md#oh_input_getdeviceids)接口查询系统支持的设备ID。 |
+| int32_t deviceId | [in] 输入设备的唯一标识，同一个物理设备反复插拔或重启，设备ID可能会发生变化。可以通过 [OH_Input_GetDeviceIds()](capi-oh-input-manager-h.md#oh_input_getdeviceids)接口查询系统支持的设备ID。 |
 | [Input_DeviceInfo](capi-input-input-deviceinfo.md) \*\*deviceInfo | [out] deviceInfo 指向输入设备信息[Input_DeviceInfo](capi-input-input-deviceinfo.md)的指针。 |
 
 **返回值：**
@@ -4526,7 +4526,7 @@ Input_DeviceInfo* OH_Input_CreateDeviceInfo(void)
 
 **描述：**
 
-创建输入设备信息的对象。通过调用[OH_Input_DestroyDeviceInfo](capi-oh-input-manager-h.md#oh_input_destroydeviceinfo)销毁输入设备信息的对象。
+创建输入设备信息的对象。通过调用[OH_Input_DestroyDeviceInfo()](capi-oh-input-manager-h.md#oh_input_destroydeviceinfo)销毁输入设备信息的对象。
 
 <!--Device-Input_DeviceInfo* OH_Input_CreateDeviceInfo(void)--><!--Device-Input_DeviceInfo* OH_Input_CreateDeviceInfo(void)-End-->
 
@@ -4967,7 +4967,7 @@ struct Input_CursorInfo* OH_Input_CursorInfo_Create()
 
 **描述：**
 
-创建鼠标光标信息对象。通过调用[OH_Input_CursorInfo_Destroy](capi-oh-input-manager-h.md#oh_input_cursorinfo_destroy)销毁鼠标光标信息对象。
+创建鼠标光标信息对象。通过调用[OH_Input_CursorInfo_Destroy()](capi-oh-input-manager-h.md#oh_input_cursorinfo_destroy)销毁鼠标光标信息对象。
 
 <!--Device-struct Input_CursorInfo* OH_Input_CursorInfo_Create()--><!--Device-struct Input_CursorInfo* OH_Input_CursorInfo_Create()-End-->
 
@@ -5023,7 +5023,7 @@ Input_Result OH_Input_CursorInfo_IsVisible(Input_CursorInfo* cursorInfo, bool* v
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Input_CursorInfo](capi-input-input-cursorinfo.md)\* cursorInfo | [in] 指定鼠标光标信息对象。可以通过[OH_Input_GetMouseEventCursorInfo](capi-oh-input-manager-h.md#oh_input_getmouseeventcursorinfo)查询指定鼠标事件的鼠标光标信息、或通过 [OH_Input_GetCursorInfo](capi-oh-input-manager-h.md#oh_input_getcursorinfo)接口查询当前的鼠标光标信息。 |
+| [Input_CursorInfo](capi-input-input-cursorinfo.md)\* cursorInfo | [in] 指定鼠标光标信息对象。可以通过[OH_Input_GetMouseEventCursorInfo()](capi-oh-input-manager-h.md#oh_input_getmouseeventcursorinfo)查询指定鼠标事件的鼠标光标信息、或通过 [OH_Input_GetCursorInfo()](capi-oh-input-manager-h.md#oh_input_getcursorinfo)接口查询当前的鼠标光标信息。 |
 | bool\* visible | [in] 鼠标光标显示或隐藏状态。true代表显示状态，false代表隐藏状态。 |
 
 **返回值：**
@@ -5052,7 +5052,7 @@ Input_Result OH_Input_CursorInfo_GetStyle(Input_CursorInfo* cursorInfo, Input_Po
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Input_CursorInfo](capi-input-input-cursorinfo.md)\* cursorInfo | [in] 指定鼠标光标信息对象。可以通过[OH_Input_GetMouseEventCursorInfo](capi-oh-input-manager-h.md#oh_input_getmouseeventcursorinfo)查询指定鼠标事件的鼠标光标信息、或通过 [OH_Input_GetCursorInfo](capi-oh-input-manager-h.md#oh_input_getcursorinfo)接口查询当前的鼠标光标信息。 |
+| [Input_CursorInfo](capi-input-input-cursorinfo.md)\* cursorInfo | [in] 指定鼠标光标信息对象。可以通过[OH_Input_GetMouseEventCursorInfo()](capi-oh-input-manager-h.md#oh_input_getmouseeventcursorinfo)查询指定鼠标事件的鼠标光标信息、或通过 [OH_Input_GetCursorInfo()](capi-oh-input-manager-h.md#oh_input_getcursorinfo)接口查询当前的鼠标光标信息。 |
 | [Input_PointerStyle](capi-oh-pointer-style-h.md#input_pointerstyle)\* style | [in] 鼠标光标信息的光标样式枚举，具体请参考[Input_PointerStyle](capi-oh-pointer-style-h.md#input_pointerstyle)。 |
 
 **返回值：**
@@ -5081,7 +5081,7 @@ Input_Result OH_Input_CursorInfo_GetSizeLevel(Input_CursorInfo* cursorInfo, int3
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Input_CursorInfo](capi-input-input-cursorinfo.md)\* cursorInfo | [in] 指定鼠标光标信息对象。可以通过[OH_Input_GetMouseEventCursorInfo](capi-oh-input-manager-h.md#oh_input_getmouseeventcursorinfo)查询指定鼠标事件的鼠标光标信息、或通过 [OH_Input_GetCursorInfo](capi-oh-input-manager-h.md#oh_input_getcursorinfo)接口查询当前的鼠标光标信息。 |
+| [Input_CursorInfo](capi-input-input-cursorinfo.md)\* cursorInfo | [in] 指定鼠标光标信息对象。可以通过[OH_Input_GetMouseEventCursorInfo()](capi-oh-input-manager-h.md#oh_input_getmouseeventcursorinfo)查询指定鼠标事件的鼠标光标信息、或通过 [OH_Input_GetCursorInfo()](capi-oh-input-manager-h.md#oh_input_getcursorinfo)接口查询当前的鼠标光标信息。 |
 | int32_t\* sizeLevel | [in] 鼠标光标信息的光标大小档位。取值范围为整数[1, 7]，数值越大则光标越大。应用自定义光标 [DEVELOPER_DEFINED_ICON](capi-oh-pointer-style-h.md#input_pointerstyle)请以实际位图大小为准。 |
 
 **返回值：**
@@ -5110,7 +5110,7 @@ Input_Result OH_Input_CursorInfo_GetColor(Input_CursorInfo* cursorInfo, uint32_t
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Input_CursorInfo](capi-input-input-cursorinfo.md)\* cursorInfo | [in] 指定鼠标光标信息对象。可以通过[OH_Input_GetMouseEventCursorInfo](capi-oh-input-manager-h.md#oh_input_getmouseeventcursorinfo)查询指定鼠标事件的鼠标光标信息、或通过 [OH_Input_GetCursorInfo](capi-oh-input-manager-h.md#oh_input_getcursorinfo)接口查询当前的鼠标光标信息。 |
+| [Input_CursorInfo](capi-input-input-cursorinfo.md)\* cursorInfo | [in] 指定鼠标光标信息对象。可以通过[OH_Input_GetMouseEventCursorInfo()](capi-oh-input-manager-h.md#oh_input_getmouseeventcursorinfo)查询指定鼠标事件的鼠标光标信息、或通过 [OH_Input_GetCursorInfo()](capi-oh-input-manager-h.md#oh_input_getcursorinfo)接口查询当前的鼠标光标信息。 |
 | uint32_t\* color | [in] 鼠标光标信息的光标颜色，使用32位ARGB整数表示。应用自定义光标[DEVELOPER_DEFINED_ICON](capi-oh-pointer-style-h.md#input_pointerstyle)请以实际位图颜色为准。 |
 
 **返回值：**
@@ -5139,8 +5139,8 @@ Input_Result OH_Input_GetMouseEventCursorInfo(const struct Input_MouseEvent* mou
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象。可以通过[OH_Input_AddMouseEventMonitor](capi-oh-input-manager-h.md#oh_input_addmouseeventmonitor)或者 [OH_Input_AddInputEventInterceptor](capi-oh-input-manager-h.md#oh_input_addinputeventinterceptor)接口的回调函数中获取鼠标事件对象。 |
-| [Input_CursorInfo](capi-input-input-cursorinfo.md)\* cursorInfo | [out] 鼠标光标信息对象，可以通过[OH_Input_CursorInfo_Create](capi-oh-input-manager-h.md#oh_input_cursorinfo_create)接口创建鼠标光标信息对象。 |
+| [const struct Input_MouseEvent](capi-input-input-mouseevent.md)\* mouseEvent | [in] 鼠标事件对象。可以通过[OH_Input_AddMouseEventMonitor()](capi-oh-input-manager-h.md#oh_input_addmouseeventmonitor)或者 [OH_Input_AddInputEventInterceptor()](capi-oh-input-manager-h.md#oh_input_addinputeventinterceptor)接口的回调函数中获取鼠标事件对象。 |
+| [Input_CursorInfo](capi-input-input-cursorinfo.md)\* cursorInfo | [out] 鼠标光标信息对象，可以通过[OH_Input_CursorInfo_Create()](capi-oh-input-manager-h.md#oh_input_cursorinfo_create)接口创建鼠标光标信息对象。 |
 
 **返回值：**
 
@@ -5168,8 +5168,8 @@ Input_Result OH_Input_GetCursorInfo(Input_CursorInfo* cursorInfo, OH_PixelmapNat
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Input_CursorInfo](capi-input-input-cursorinfo.md)\* cursorInfo | [out] 鼠标光标信息对象，可以通过[OH_Input_CursorInfo_Create](capi-oh-input-manager-h.md#oh_input_cursorinfo_create)接口创建鼠标光标信息对象。 |
-| [OH_PixelmapNative](capi-input-oh-pixelmapnative.md)\*\* pixelmap | [out] PixelMap位图对象，如果该参数非空且光标为应用自定义，则会返回光标的PixelMap位图对象，否则不返回PixelMap位图对象。首先通过 [OH_PixelmapInitializationOptions_Create](../../apis-image-kit/c-apis/capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_create)接口创建OH_PixelmapInitializationOptions对象，然后调用 [OH_PixelmapInitializationOptions_SetWidth](../../apis-image-kit/c-apis/capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_setwidth)接口设置大于0的宽度，调用 [OH_PixelmapInitializationOptions_SetHeight](../../apis-image-kit/c-apis/capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_setheight)接口设置大于0的高度，最后以该 OH_PixelmapInitializationOptions对象作为入参调用 [OH_PixelmapNative_CreateEmptyPixelmap](../../apis-image-kit/c-apis/capi-pixelmap-native-h.md#oh_pixelmapnative_createemptypixelmap) 接口创建PixelMap位图对象。 <br>使用完需要先调用[OH_PixelmapNative_Release](../../apis-image-kit/c-apis/capi-pixelmap-native-h.md#oh_pixelmapnative_release)接口释放PixelMap位图对象，然后调用 [OH_PixelmapNative_Destroy](../../apis-image-kit/c-apis/capi-pixelmap-native-h.md#oh_pixelmapnative_destroy) 接口销毁PixelMap位图对象。 |
+| [Input_CursorInfo](capi-input-input-cursorinfo.md)\* cursorInfo | [out] 鼠标光标信息对象，可以通过[OH_Input_CursorInfo_Create()](capi-oh-input-manager-h.md#oh_input_cursorinfo_create)接口创建鼠标光标信息对象。 |
+| [OH_PixelmapNative](capi-input-oh-pixelmapnative.md)\*\* pixelmap | [out] PixelMap位图对象，如果该参数非空且光标为应用自定义，则会返回光标的PixelMap位图对象，否则不返回PixelMap位图对象。首先通过 [OH_PixelmapInitializationOptions_Create()](../../apis-image-kit/c-apis/capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_create)接口创建OH_PixelmapInitializationOptions对象，然后调用 [OH_PixelmapInitializationOptions_SetWidth()](../../apis-image-kit/c-apis/capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_setwidth)接口设置大于0的宽度，调用 [OH_PixelmapInitializationOptions_SetHeight()](../../apis-image-kit/c-apis/capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_setheight)接口设置大于0的高度，最后以该 OH_PixelmapInitializationOptions对象作为入参调用 [OH_PixelmapNative_CreateEmptyPixelmap()](../../apis-image-kit/c-apis/capi-pixelmap-native-h.md#oh_pixelmapnative_createemptypixelmap) 接口创建PixelMap位图对象。 <br>使用完需要先调用[OH_PixelmapNative_Release()](../../apis-image-kit/c-apis/capi-pixelmap-native-h.md#oh_pixelmapnative_release)接口释放PixelMap位图对象，然后调用 [OH_PixelmapNative_Destroy()](../../apis-image-kit/c-apis/capi-pixelmap-native-h.md#oh_pixelmapnative_destroy) 接口销毁PixelMap位图对象。 |
 
 **返回值：**
 
@@ -5271,7 +5271,7 @@ Input_CustomCursor* OH_Input_CustomCursor_Create(OH_PixelmapNative* pixelMap, in
 
 **描述：**
 
-创建自定义鼠标光标资源对象。通过调用[OH_Input_CustomCursor_Destroy](capi-oh-input-manager-h.md#oh_input_customcursor_destroy)销毁自定义鼠标光标资源对象。
+创建自定义鼠标光标资源对象。通过调用[OH_Input_CustomCursor_Destroy()](capi-oh-input-manager-h.md#oh_input_customcursor_destroy)销毁自定义鼠标光标资源对象。
 
 <!--Device-Input_CustomCursor* OH_Input_CustomCursor_Create(OH_PixelmapNative* pixelMap, int32_t anchorX, int32_t anchorY)--><!--Device-Input_CustomCursor* OH_Input_CustomCursor_Create(OH_PixelmapNative* pixelMap, int32_t anchorX, int32_t anchorY)-End-->
 
@@ -5279,7 +5279,7 @@ Input_CustomCursor* OH_Input_CustomCursor_Create(OH_PixelmapNative* pixelMap, in
 
 **起始版本：** 22
 
-**资源释放：** [OH_Input_CustomCursor_Destroy](#oh_input_customcursor_destroy)
+**资源释放：** [OH_Input_CustomCursor_Destroy()](#oh_input_customcursor_destroy)
 
 **参数：**
 
@@ -5384,7 +5384,7 @@ Input_CursorConfig* OH_Input_CursorConfig_Create(bool followSystem)
 
 **描述：**
 
-创建自定义鼠标光标配置对象。通过调用[OH_Input_CursorConfig_Destroy](capi-oh-input-manager-h.md#oh_input_cursorconfig_destroy)销毁自定义鼠标光标配置对象。
+创建自定义鼠标光标配置对象。通过调用[OH_Input_CursorConfig_Destroy()](capi-oh-input-manager-h.md#oh_input_cursorconfig_destroy)销毁自定义鼠标光标配置对象。
 
 <!--Device-Input_CursorConfig* OH_Input_CursorConfig_Create(bool followSystem)--><!--Device-Input_CursorConfig* OH_Input_CursorConfig_Create(bool followSystem)-End-->
 
@@ -5392,7 +5392,7 @@ Input_CursorConfig* OH_Input_CursorConfig_Create(bool followSystem)
 
 **起始版本：** 22
 
-**资源释放：** [OH_Input_CursorConfig_Destroy](#oh_input_cursorconfig_destroy)
+**资源释放：** [OH_Input_CursorConfig_Destroy()](#oh_input_cursorconfig_destroy)
 
 **参数：**
 
@@ -5587,7 +5587,7 @@ Input_Result OH_Input_EventHandler_Create(OH_Input_EventTypeMask mask, OH_Input_
 
 **起始版本：** 26.1.0
 
-**资源释放：** [OH_Input_EventHandler_Destroy](#oh_input_eventhandler_destroy)
+**资源释放：** [OH_Input_EventHandler_Destroy()](#oh_input_eventhandler_destroy)
 
 **参数：**
 
@@ -5707,7 +5707,7 @@ Input_Result OH_Input_EventHandler_GetMask(const OH_Input_EventHandler* handler,
 | 参数项 | 描述 |
 | -- | -- |
 | [const OH_Input_EventHandler](capi-input-oh-input-eventhandler.md)\* handler | [in] [OH_Input_EventHandler](capi-input-oh-input-eventhandler.md)对象。 |
-| OH_Input_EventTypeMask\* mask | [out] 指向事件类型掩码的指针。成功时，其值为传入 [OH_Input_EventHandler_Create](capi-oh-input-manager-h.md#oh_input_eventhandler_create)的值，参考OH_Input_EventTypeMask。 |
+| OH_Input_EventTypeMask\* mask | [out] 指向事件类型掩码的指针。成功时，其值为传入 [OH_Input_EventHandler_Create()](capi-oh-input-manager-h.md#oh_input_eventhandler_create)的值，参考OH_Input_EventTypeMask。 |
 
 **返回值：**
 
@@ -5752,7 +5752,7 @@ Input_Result OH_Input_Event_AsKeyEvent(const OH_Input_Event* event, const Input_
 
 **描述：**
 
-从输入事件中获取只读的[Input_KeyEvent](capi-input-input-keyevent.md)。 仅在事件类型为[OH_INPUT_EVENT_KEY](capi-oh-input-manager-h.md#oh_input_eventtype)时有效。 返回的指针是一个不拥有所有权的只读指针，其生命周期依附于 event。 仅在当前调用期间（即 event有效期间）有效。 请勿使用[OH_Input_DestroyKeyEvent](capi-oh-input-manager-h.md#oh_input_destroykeyevent)释放该指针，请勿对其调用 Set* 类函数。 请使用现有的Get*访问器（例如[OH_Input_GetKeyEventKeyCode](capi-oh-input-manager-h.md#oh_input_getkeyeventkeycode)）读取按键事件字段。
+从输入事件中获取只读的[Input_KeyEvent](capi-input-input-keyevent.md)。 仅在事件类型为[OH_INPUT_EVENT_KEY](capi-oh-input-manager-h.md#oh_input_eventtype)时有效。 返回的指针是一个不拥有所有权的只读指针，其生命周期依附于 event。 仅在当前调用期间（即 event有效期间）有效。 请勿使用[OH_Input_DestroyKeyEvent()](capi-oh-input-manager-h.md#oh_input_destroykeyevent)释放该指针，请勿对其调用 Set* 类函数。 请使用现有的Get*访问器（例如[OH_Input_GetKeyEventKeyCode()](capi-oh-input-manager-h.md#oh_input_getkeyeventkeycode)）读取按键事件字段。
 
 <!--Device-Input_Result OH_Input_Event_AsKeyEvent(const OH_Input_Event* event, const Input_KeyEvent** keyEvent)--><!--Device-Input_Result OH_Input_Event_AsKeyEvent(const OH_Input_Event* event, const Input_KeyEvent** keyEvent)-End-->
 
@@ -5781,7 +5781,7 @@ Input_Result OH_Input_Event_AsMouseEvent(const OH_Input_Event* event, const Inpu
 
 **描述：**
 
-从输入事件中获取只读的[Input_MouseEvent](capi-input-input-mouseevent.md)。 仅在事件类型为[OH_INPUT_EVENT_MOUSE](capi-oh-input-manager-h.md#oh_input_eventtype)时有效。 返回的指针是一个不拥有所有权的只读指针，其生命周期依附于 event。 仅在当前调用期间（即 event有效期间）有效。 请勿使用[OH_Input_DestroyMouseEvent](capi-oh-input-manager-h.md#oh_input_destroymouseevent)释放该指针，请勿对其调用 Set* 类函数。 请使用现有的Get*访问器（例如[OH_Input_GetMouseEventAction](capi-oh-input-manager-h.md#oh_input_getmouseeventaction)）读取鼠标事件字段。
+从输入事件中获取只读的[Input_MouseEvent](capi-input-input-mouseevent.md)。 仅在事件类型为[OH_INPUT_EVENT_MOUSE](capi-oh-input-manager-h.md#oh_input_eventtype)时有效。 返回的指针是一个不拥有所有权的只读指针，其生命周期依附于 event。 仅在当前调用期间（即 event有效期间）有效。 请勿使用[OH_Input_DestroyMouseEvent()](capi-oh-input-manager-h.md#oh_input_destroymouseevent)释放该指针，请勿对其调用 Set* 类函数。 请使用现有的Get*访问器（例如[OH_Input_GetMouseEventAction()](capi-oh-input-manager-h.md#oh_input_getmouseeventaction)）读取鼠标事件字段。
 
 <!--Device-Input_Result OH_Input_Event_AsMouseEvent(const OH_Input_Event* event, const Input_MouseEvent** mouseEvent)--><!--Device-Input_Result OH_Input_Event_AsMouseEvent(const OH_Input_Event* event, const Input_MouseEvent** mouseEvent)-End-->
 
@@ -5810,7 +5810,7 @@ Input_Result OH_Input_Event_AsTouchEvent(const OH_Input_Event* event, const Inpu
 
 **描述：**
 
-从输入事件中获取只读的[Input_TouchEvent](capi-input-input-touchevent.md)。 仅在事件类型为[OH_INPUT_EVENT_TOUCH](capi-oh-input-manager-h.md#oh_input_eventtype)时有效。 返回的指针是一个不拥有所有权的只读指针，其生命周期依附于 event。 仅在当前调用期间（即 event有效期间）有效。 请勿使用[OH_Input_DestroyTouchEvent](capi-oh-input-manager-h.md#oh_input_destroytouchevent)释放该指针，请勿对其调用 Set* 类函数。 请使用现有的Get*访问器（例如[OH_Input_GetTouchEventAction](capi-oh-input-manager-h.md#oh_input_gettoucheventaction)）读取触摸事件字段。
+从输入事件中获取只读的[Input_TouchEvent](capi-input-input-touchevent.md)。 仅在事件类型为[OH_INPUT_EVENT_TOUCH](capi-oh-input-manager-h.md#oh_input_eventtype)时有效。 返回的指针是一个不拥有所有权的只读指针，其生命周期依附于 event。 仅在当前调用期间（即 event有效期间）有效。 请勿使用[OH_Input_DestroyTouchEvent()](capi-oh-input-manager-h.md#oh_input_destroytouchevent)释放该指针，请勿对其调用 Set* 类函数。 请使用现有的Get*访问器（例如[OH_Input_GetTouchEventAction()](capi-oh-input-manager-h.md#oh_input_gettoucheventaction)）读取触摸事件字段。
 
 <!--Device-Input_Result OH_Input_Event_AsTouchEvent(const OH_Input_Event* event, const Input_TouchEvent** touchEvent)--><!--Device-Input_Result OH_Input_Event_AsTouchEvent(const OH_Input_Event* event, const Input_TouchEvent** touchEvent)-End-->
 
@@ -5839,7 +5839,7 @@ Input_Result OH_Input_Event_AsAxisEvent(const OH_Input_Event* event, const Input
 
 **描述：**
 
-从输入事件中获取只读的[Input_AxisEvent](capi-input-input-axisevent.md)。 仅在事件类型为[OH_INPUT_EVENT_AXIS](capi-oh-input-manager-h.md#oh_input_eventtype)时有效。 返回的指针是一个不拥有所有权的只读指针，其生命周期依附于 event。 仅在当前调用期间（即 event有效期间）有效。 请勿使用[OH_Input_DestroyAxisEvent](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)释放该指针，请勿对其调用 Set* 类函数。 请使用现有的Get*访问器（例如[OH_Input_GetAxisEventAction](capi-oh-input-manager-h.md#oh_input_getaxiseventaction)）读取轴事件字段。
+从输入事件中获取只读的[Input_AxisEvent](capi-input-input-axisevent.md)。 仅在事件类型为[OH_INPUT_EVENT_AXIS](capi-oh-input-manager-h.md#oh_input_eventtype)时有效。 返回的指针是一个不拥有所有权的只读指针，其生命周期依附于 event。 仅在当前调用期间（即 event有效期间）有效。 请勿使用[OH_Input_DestroyAxisEvent()](capi-oh-input-manager-h.md#oh_input_destroyaxisevent)释放该指针，请勿对其调用 Set* 类函数。 请使用现有的Get*访问器（例如[OH_Input_GetAxisEventAction()](capi-oh-input-manager-h.md#oh_input_getaxiseventaction)）读取轴事件字段。
 
 <!--Device-Input_Result OH_Input_Event_AsAxisEvent(const OH_Input_Event* event, const Input_AxisEvent** axisEvent)--><!--Device-Input_Result OH_Input_Event_AsAxisEvent(const OH_Input_Event* event, const Input_AxisEvent** axisEvent)-End-->
 

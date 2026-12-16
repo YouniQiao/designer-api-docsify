@@ -59,24 +59,24 @@
 | [typedef void (\*ArkUI_TextCreateMenuCallback)(ArkUI_TextMenuItemArray\* items, void\* userData)](#arkui_textcreatemenucallback) | ArkUI_TextCreateMenuCallback | 文本菜单创建事件回调函数，在文本菜单创建时会触发此回调函数，开发者可在此函数中设置菜单数据。 |
 | [typedef void (\*ArkUI_TextPrepareMenuCallback)(ArkUI_TextMenuItemArray\* items, void\* userData)](#arkui_textpreparemenucallback) | ArkUI_TextPrepareMenuCallback | 文本菜单准备事件回调函数，当文本选择区域变化后显示菜单之前会触发此回调函数，开发者可在此函数中配置菜单数据。 |
 | [typedef bool (\*ArkUI_TextMenuItemClickCallback)(const ArkUI_TextMenuItem\* item, int32_t start, int32_t end, void\* userData)](#arkui_textmenuitemclickcallback) | ArkUI_TextMenuItemClickCallback | 文本菜单项点击事件回调函数，在菜单项被点击时触发此回调函数，开发者可在此函数中对系统默认处理行为进行拦截。 |
-| [ArkUI_ShowCounterConfig\* OH_ArkUI_ShowCounterConfig_Create()](#oh_arkui_showcounterconfig_create) | - | 创建文本输入框计数器的配置对象。当该对象不再使用时，请调用[OH_ArkUI_ShowCounterConfig_Dispose](capi-text-common-h.md#oh_arkui_showcounterconfig_dispose)销毁。 |
-| [void OH_ArkUI_ShowCounterConfig_Dispose(ArkUI_ShowCounterConfig\* config)](#oh_arkui_showcounterconfig_dispose) | - | 销毁由[OH_ArkUI_ShowCounterConfig_Create](capi-text-common-h.md#oh_arkui_showcounterconfig_create)创建的文本输入框计数器的配置对象。 |
+| [ArkUI_ShowCounterConfig\* OH_ArkUI_ShowCounterConfig_Create()](#oh_arkui_showcounterconfig_create) | - | 创建文本输入框计数器的配置对象。当该对象不再使用时，请调用[OH_ArkUI_ShowCounterConfig_Dispose()](capi-text-common-h.md#oh_arkui_showcounterconfig_dispose)销毁。 |
+| [void OH_ArkUI_ShowCounterConfig_Dispose(ArkUI_ShowCounterConfig\* config)](#oh_arkui_showcounterconfig_dispose) | - | 销毁由[OH_ArkUI_ShowCounterConfig_Create()](capi-text-common-h.md#oh_arkui_showcounterconfig_create)创建的文本输入框计数器的配置对象。 |
 | [void OH_ArkUI_ShowCounterConfig_SetCounterTextColor(ArkUI_ShowCounterConfig\* config, uint32_t color)](#oh_arkui_showcounterconfig_setcountertextcolor) | - | 设置文本输入框未达到最大字符数时计数器的颜色。未通过该接口设置时，默认颜色为0x66182431，显示为灰色。 |
 | [void OH_ArkUI_ShowCounterConfig_SetCounterTextOverflowColor(ArkUI_ShowCounterConfig\* config, uint32_t color)](#oh_arkui_showcounterconfig_setcountertextoverflowcolor) | - | 设置文本输入框超出最大字符数时计数器的颜色。未通过该接口设置时，默认颜色为0x99FA2A2D，显示为红色。 |
 | [uint32_t OH_ArkUI_ShowCounterConfig_GetCounterTextColor(ArkUI_ShowCounterConfig\* config)](#oh_arkui_showcounterconfig_getcountertextcolor) | - | 获取文本输入框未达到最大字符数时计数器的颜色。 |
 | [uint32_t OH_ArkUI_ShowCounterConfig_GetCounterTextOverflowColor(ArkUI_ShowCounterConfig\* config)](#oh_arkui_showcounterconfig_getcountertextoverflowcolor) | - | 获取文本输入框超出最大字符数时计数器的颜色。 |
-| [ArkUI_TextMenuItem\* OH_ArkUI_TextMenuItem_Create()](#oh_arkui_textmenuitem_create) | - | 创建文本菜单项对象，用于自定义文本选择菜单或扩展系统菜单。适用于需要添加自定义菜单项（如分享到特定平台、自定义编辑操作等）的场景。当该对象不再使用时，请调用 [OH_ArkUI_TextMenuItem_Dispose](capi-text-common-h.md#oh_arkui_textmenuitem_dispose)销毁。 |
-| [void OH_ArkUI_TextMenuItem_Dispose(ArkUI_TextMenuItem\* textMenuItem)](#oh_arkui_textmenuitem_dispose) | - | 销毁由[OH_ArkUI_TextMenuItem_Create](capi-text-common-h.md#oh_arkui_textmenuitem_create)创建的文本菜单项对象。 |
-| [ArkUI_TextEditMenuOptions\* OH_ArkUI_TextEditMenuOptions_Create()](#oh_arkui_texteditmenuoptions_create) | - | 创建文本菜单扩展项对象，用于扩展文本编辑菜单功能。适用于需要为文本编辑组件添加自定义菜单项（如插入特殊字符、快速格式化等）的场景。当该对象不再使用时，请调用 [OH_ArkUI_TextEditMenuOptions_Dispose](capi-text-common-h.md#oh_arkui_texteditmenuoptions_dispose)销毁。 |
-| [void OH_ArkUI_TextEditMenuOptions_Dispose(ArkUI_TextEditMenuOptions\* editMenuOptions)](#oh_arkui_texteditmenuoptions_dispose) | - | 销毁由[OH_ArkUI_TextEditMenuOptions_Create](capi-text-common-h.md#oh_arkui_texteditmenuoptions_create)创建的文本菜单扩展项对象。 |
-| [ArkUI_TextSelectionMenuOptions\* OH_ArkUI_TextSelectionMenuOptions_Create()](#oh_arkui_textselectionmenuoptions_create) | - | 创建自定义文本选择菜单对象，用于配置文本选择菜单的内容和行为。适用于需要完全自定义文本选择菜单（如替换默认菜单、添加应用专属操作）的场景。当该对象不再使用时，请调用 [OH_ArkUI_TextSelectionMenuOptions_Dispose](capi-text-common-h.md#oh_arkui_textselectionmenuoptions_dispose)销毁。 |
-| [void OH_ArkUI_TextSelectionMenuOptions_Dispose(ArkUI_TextSelectionMenuOptions\* selectionMenuOptions)](#oh_arkui_textselectionmenuoptions_dispose) | - | 销毁由[OH_ArkUI_TextSelectionMenuOptions_Create](capi-text-common-h.md#oh_arkui_textselectionmenuoptions_create)创建的自定义文本选择菜单对象。 |
-| [ArkUI_TextContentBaseController\* OH_ArkUI_TextContentBaseController_Create()](#oh_arkui_textcontentbasecontroller_create) | - | 创建文本内容基础控制器对象。当该对象不再使用时，请调用[OH_ArkUI_TextContentBaseController_Dispose](capi-text-common-h.md#oh_arkui_textcontentbasecontroller_dispose)销毁。 |
-| [void OH_ArkUI_TextContentBaseController_Dispose(ArkUI_TextContentBaseController\* controller)](#oh_arkui_textcontentbasecontroller_dispose) | - | 销毁由[OH_ArkUI_TextContentBaseController_Create](capi-text-common-h.md#oh_arkui_textcontentbasecontroller_create)创建的文本内容基础控制器对象。 |
+| [ArkUI_TextMenuItem\* OH_ArkUI_TextMenuItem_Create()](#oh_arkui_textmenuitem_create) | - | 创建文本菜单项对象，用于自定义文本选择菜单或扩展系统菜单。适用于需要添加自定义菜单项（如分享到特定平台、自定义编辑操作等）的场景。当该对象不再使用时，请调用 [OH_ArkUI_TextMenuItem_Dispose()](capi-text-common-h.md#oh_arkui_textmenuitem_dispose)销毁。 |
+| [void OH_ArkUI_TextMenuItem_Dispose(ArkUI_TextMenuItem\* textMenuItem)](#oh_arkui_textmenuitem_dispose) | - | 销毁由[OH_ArkUI_TextMenuItem_Create()](capi-text-common-h.md#oh_arkui_textmenuitem_create)创建的文本菜单项对象。 |
+| [ArkUI_TextEditMenuOptions\* OH_ArkUI_TextEditMenuOptions_Create()](#oh_arkui_texteditmenuoptions_create) | - | 创建文本菜单扩展项对象，用于扩展文本编辑菜单功能。适用于需要为文本编辑组件添加自定义菜单项（如插入特殊字符、快速格式化等）的场景。当该对象不再使用时，请调用 [OH_ArkUI_TextEditMenuOptions_Dispose()](capi-text-common-h.md#oh_arkui_texteditmenuoptions_dispose)销毁。 |
+| [void OH_ArkUI_TextEditMenuOptions_Dispose(ArkUI_TextEditMenuOptions\* editMenuOptions)](#oh_arkui_texteditmenuoptions_dispose) | - | 销毁由[OH_ArkUI_TextEditMenuOptions_Create()](capi-text-common-h.md#oh_arkui_texteditmenuoptions_create)创建的文本菜单扩展项对象。 |
+| [ArkUI_TextSelectionMenuOptions\* OH_ArkUI_TextSelectionMenuOptions_Create()](#oh_arkui_textselectionmenuoptions_create) | - | 创建自定义文本选择菜单对象，用于配置文本选择菜单的内容和行为。适用于需要完全自定义文本选择菜单（如替换默认菜单、添加应用专属操作）的场景。当该对象不再使用时，请调用 [OH_ArkUI_TextSelectionMenuOptions_Dispose()](capi-text-common-h.md#oh_arkui_textselectionmenuoptions_dispose)销毁。 |
+| [void OH_ArkUI_TextSelectionMenuOptions_Dispose(ArkUI_TextSelectionMenuOptions\* selectionMenuOptions)](#oh_arkui_textselectionmenuoptions_dispose) | - | 销毁由[OH_ArkUI_TextSelectionMenuOptions_Create()](capi-text-common-h.md#oh_arkui_textselectionmenuoptions_create)创建的自定义文本选择菜单对象。 |
+| [ArkUI_TextContentBaseController\* OH_ArkUI_TextContentBaseController_Create()](#oh_arkui_textcontentbasecontroller_create) | - | 创建文本内容基础控制器对象。当该对象不再使用时，请调用[OH_ArkUI_TextContentBaseController_Dispose()](capi-text-common-h.md#oh_arkui_textcontentbasecontroller_dispose)销毁。 |
+| [void OH_ArkUI_TextContentBaseController_Dispose(ArkUI_TextContentBaseController\* controller)](#oh_arkui_textcontentbasecontroller_dispose) | - | 销毁由[OH_ArkUI_TextContentBaseController_Create()](capi-text-common-h.md#oh_arkui_textcontentbasecontroller_create)创建的文本内容基础控制器对象。 |
 | [void OH_ArkUI_TextContentBaseController_DeleteBackward(ArkUI_TextContentBaseController\* controller)](#oh_arkui_textcontentbasecontroller_deletebackward) | - | 在编辑态时删除光标前字符。其他状态删除输入框组件的最后一个字符。 |
 | [void OH_ArkUI_TextContentBaseController_ScrollToVisible(ArkUI_TextContentBaseController \*controller, int32_t start, int32_t end)](#oh_arkui_textcontentbasecontroller_scrolltovisible) | - | 将起始索引与结束索引传递给与其绑定的输入框组件，并将此范围内的文字滚动到可视区域。 |
-| [OH_ArkUI_DecorationStyleOptions\* OH_ArkUI_DecorationStyleOptions_Create()](#oh_arkui_decorationstyleoptions_create) | - | 创建一个装饰线样式对象，用于设置文本装饰线的类型、样式和颜色。适用于需要为文本添加下划线、删除线等装饰效果的场景，如富文本编辑器、超链接文本、价格标记等。当该对象不再使用时，请调用 [OH_ArkUI_DecorationStyleOptions_Destroy](capi-text-common-h.md#oh_arkui_decorationstyleoptions_destroy)销毁。 |
-| [void OH_ArkUI_DecorationStyleOptions_Destroy(OH_ArkUI_DecorationStyleOptions\* options)](#oh_arkui_decorationstyleoptions_destroy) | - | 销毁由[OH_ArkUI_DecorationStyleOptions_Create](capi-text-common-h.md#oh_arkui_decorationstyleoptions_create)创建的装饰线样式对象。 |
+| [OH_ArkUI_DecorationStyleOptions\* OH_ArkUI_DecorationStyleOptions_Create()](#oh_arkui_decorationstyleoptions_create) | - | 创建一个装饰线样式对象，用于设置文本装饰线的类型、样式和颜色。适用于需要为文本添加下划线、删除线等装饰效果的场景，如富文本编辑器、超链接文本、价格标记等。当该对象不再使用时，请调用 [OH_ArkUI_DecorationStyleOptions_Destroy()](capi-text-common-h.md#oh_arkui_decorationstyleoptions_destroy)销毁。 |
+| [void OH_ArkUI_DecorationStyleOptions_Destroy(OH_ArkUI_DecorationStyleOptions\* options)](#oh_arkui_decorationstyleoptions_destroy) | - | 销毁由[OH_ArkUI_DecorationStyleOptions_Create()](capi-text-common-h.md#oh_arkui_decorationstyleoptions_create)创建的装饰线样式对象。 |
 
 ## 枚举类型说明
 
@@ -537,7 +537,7 @@ typedef void (*ArkUI_TextCreateMenuCallback)(ArkUI_TextMenuItemArray* items, voi
 
 | 参数项 | 描述 |
 | -- | -- |
-| [ArkUI_TextMenuItemArray](capi-arkui-nativemodule-arkui-textmenuitemarray.md)\* items | 指向ArkUI_TextMenuItemArray对象的指针，该数组对象由系统内部创建并释放，在回调函数中开发者可以调用[OH_ArkUI_TextMenuItemArray_Insert](capi-native-type-h.md#oh_arkui_textmenuitemarray_insert)， [OH_ArkUI_TextMenuItemArray_Erase](capi-native-type-h.md#oh_arkui_textmenuitemarray_erase)进行数组修改。 |
+| [ArkUI_TextMenuItemArray](capi-arkui-nativemodule-arkui-textmenuitemarray.md)\* items | 指向ArkUI_TextMenuItemArray对象的指针，该数组对象由系统内部创建并释放，在回调函数中开发者可以调用[OH_ArkUI_TextMenuItemArray_Insert()](capi-native-type-h.md#oh_arkui_textmenuitemarray_insert)， [OH_ArkUI_TextMenuItemArray_Erase()](capi-native-type-h.md#oh_arkui_textmenuitemarray_erase)进行数组修改。 |
 | void\* userData | 用户自定义数据指针，由开发者在注册回调时传入，在回调触发时原样回传给开发者，用于在回调函数中获取上下文数据。传参为null表示不传递自定义数据。 |
 
 ### ArkUI_TextPrepareMenuCallback()
@@ -560,7 +560,7 @@ typedef void (*ArkUI_TextPrepareMenuCallback)(ArkUI_TextMenuItemArray* items, vo
 
 | 参数项 | 描述 |
 | -- | -- |
-| [ArkUI_TextMenuItemArray](capi-arkui-nativemodule-arkui-textmenuitemarray.md)\* items | 指向ArkUI_TextMenuItemArray对象的指针，该数组对象由系统内部创建并释放，在回调函数中开发者可以调用[OH_ArkUI_TextMenuItemArray_Insert](capi-native-type-h.md#oh_arkui_textmenuitemarray_insert)， [OH_ArkUI_TextMenuItemArray_Erase](capi-native-type-h.md#oh_arkui_textmenuitemarray_erase)进行数组修改。 |
+| [ArkUI_TextMenuItemArray](capi-arkui-nativemodule-arkui-textmenuitemarray.md)\* items | 指向ArkUI_TextMenuItemArray对象的指针，该数组对象由系统内部创建并释放，在回调函数中开发者可以调用[OH_ArkUI_TextMenuItemArray_Insert()](capi-native-type-h.md#oh_arkui_textmenuitemarray_insert)， [OH_ArkUI_TextMenuItemArray_Erase()](capi-native-type-h.md#oh_arkui_textmenuitemarray_erase)进行数组修改。 |
 | void\* userData | 用户自定义数据指针，由开发者在注册回调时传入，在回调触发时原样回传给开发者，用于在回调函数中获取上下文数据。传参为null表示不传递自定义数据。 |
 
 ### ArkUI_TextMenuItemClickCallback()
@@ -602,7 +602,7 @@ ArkUI_ShowCounterConfig* OH_ArkUI_ShowCounterConfig_Create()
 
 **描述：**
 
-创建文本输入框计数器的配置对象。当该对象不再使用时，请调用[OH_ArkUI_ShowCounterConfig_Dispose](capi-text-common-h.md#oh_arkui_showcounterconfig_dispose)销毁。
+创建文本输入框计数器的配置对象。当该对象不再使用时，请调用[OH_ArkUI_ShowCounterConfig_Dispose()](capi-text-common-h.md#oh_arkui_showcounterconfig_dispose)销毁。
 
 <!--Device-ArkUI_ShowCounterConfig* OH_ArkUI_ShowCounterConfig_Create()--><!--Device-ArkUI_ShowCounterConfig* OH_ArkUI_ShowCounterConfig_Create()-End-->
 
@@ -624,7 +624,7 @@ void OH_ArkUI_ShowCounterConfig_Dispose(ArkUI_ShowCounterConfig* config)
 
 **描述：**
 
-销毁由[OH_ArkUI_ShowCounterConfig_Create](capi-text-common-h.md#oh_arkui_showcounterconfig_create)创建的文本输入框计数器的配置对象。
+销毁由[OH_ArkUI_ShowCounterConfig_Create()](capi-text-common-h.md#oh_arkui_showcounterconfig_create)创建的文本输入框计数器的配置对象。
 
 <!--Device-void OH_ArkUI_ShowCounterConfig_Dispose(ArkUI_ShowCounterConfig* config)--><!--Device-void OH_ArkUI_ShowCounterConfig_Dispose(ArkUI_ShowCounterConfig* config)-End-->
 
@@ -710,7 +710,7 @@ uint32_t OH_ArkUI_ShowCounterConfig_GetCounterTextColor(ArkUI_ShowCounterConfig*
 
 | 类型 | 说明 |
 | -- | -- |
-| uint32_t | 返回文本输入框未达到最大字符数时计数器的颜色，格式为0xARGB，如果未通过[OH_ArkUI_ShowCounterConfig_SetCounterTextColor](capi-text-common-h.md#oh_arkui_showcounterconfig_setcountertextcolor)接口设置计数器颜色，则返回0；否则返回已设置的颜色值。 |
+| uint32_t | 返回文本输入框未达到最大字符数时计数器的颜色，格式为0xARGB，如果未通过[OH_ArkUI_ShowCounterConfig_SetCounterTextColor()](capi-text-common-h.md#oh_arkui_showcounterconfig_setcountertextcolor)接口设置计数器颜色，则返回0；否则返回已设置的颜色值。 |
 
 ### OH_ArkUI_ShowCounterConfig_GetCounterTextOverflowColor()
 
@@ -738,7 +738,7 @@ uint32_t OH_ArkUI_ShowCounterConfig_GetCounterTextOverflowColor(ArkUI_ShowCounte
 
 | 类型 | 说明 |
 | -- | -- |
-| uint32_t | 返回文本输入框超出最大字符数时计数器的颜色，格式为0xARGB，如果未通过[OH_ArkUI_ShowCounterConfig_SetCounterTextOverflowColor](capi-text-common-h.md#oh_arkui_showcounterconfig_setcountertextoverflowcolor)接口设置计数器颜色，则返回0；否则返回已设置的颜色值。 |
+| uint32_t | 返回文本输入框超出最大字符数时计数器的颜色，格式为0xARGB，如果未通过[OH_ArkUI_ShowCounterConfig_SetCounterTextOverflowColor()](capi-text-common-h.md#oh_arkui_showcounterconfig_setcountertextoverflowcolor)接口设置计数器颜色，则返回0；否则返回已设置的颜色值。 |
 
 ### OH_ArkUI_TextMenuItem_Create()
 
@@ -748,7 +748,7 @@ ArkUI_TextMenuItem* OH_ArkUI_TextMenuItem_Create()
 
 **描述：**
 
-创建文本菜单项对象，用于自定义文本选择菜单或扩展系统菜单。适用于需要添加自定义菜单项（如分享到特定平台、自定义编辑操作等）的场景。当该对象不再使用时，请调用 [OH_ArkUI_TextMenuItem_Dispose](capi-text-common-h.md#oh_arkui_textmenuitem_dispose)销毁。
+创建文本菜单项对象，用于自定义文本选择菜单或扩展系统菜单。适用于需要添加自定义菜单项（如分享到特定平台、自定义编辑操作等）的场景。当该对象不再使用时，请调用 [OH_ArkUI_TextMenuItem_Dispose()](capi-text-common-h.md#oh_arkui_textmenuitem_dispose)销毁。
 
 <!--Device-ArkUI_TextMenuItem* OH_ArkUI_TextMenuItem_Create()--><!--Device-ArkUI_TextMenuItem* OH_ArkUI_TextMenuItem_Create()-End-->
 
@@ -770,7 +770,7 @@ void OH_ArkUI_TextMenuItem_Dispose(ArkUI_TextMenuItem* textMenuItem)
 
 **描述：**
 
-销毁由[OH_ArkUI_TextMenuItem_Create](capi-text-common-h.md#oh_arkui_textmenuitem_create)创建的文本菜单项对象。
+销毁由[OH_ArkUI_TextMenuItem_Create()](capi-text-common-h.md#oh_arkui_textmenuitem_create)创建的文本菜单项对象。
 
 <!--Device-void OH_ArkUI_TextMenuItem_Dispose(ArkUI_TextMenuItem* textMenuItem)--><!--Device-void OH_ArkUI_TextMenuItem_Dispose(ArkUI_TextMenuItem* textMenuItem)-End-->
 
@@ -792,7 +792,7 @@ ArkUI_TextEditMenuOptions* OH_ArkUI_TextEditMenuOptions_Create()
 
 **描述：**
 
-创建文本菜单扩展项对象，用于扩展文本编辑菜单功能。适用于需要为文本编辑组件添加自定义菜单项（如插入特殊字符、快速格式化等）的场景。当该对象不再使用时，请调用 [OH_ArkUI_TextEditMenuOptions_Dispose](capi-text-common-h.md#oh_arkui_texteditmenuoptions_dispose)销毁。
+创建文本菜单扩展项对象，用于扩展文本编辑菜单功能。适用于需要为文本编辑组件添加自定义菜单项（如插入特殊字符、快速格式化等）的场景。当该对象不再使用时，请调用 [OH_ArkUI_TextEditMenuOptions_Dispose()](capi-text-common-h.md#oh_arkui_texteditmenuoptions_dispose)销毁。
 
 <!--Device-ArkUI_TextEditMenuOptions* OH_ArkUI_TextEditMenuOptions_Create()--><!--Device-ArkUI_TextEditMenuOptions* OH_ArkUI_TextEditMenuOptions_Create()-End-->
 
@@ -814,7 +814,7 @@ void OH_ArkUI_TextEditMenuOptions_Dispose(ArkUI_TextEditMenuOptions* editMenuOpt
 
 **描述：**
 
-销毁由[OH_ArkUI_TextEditMenuOptions_Create](capi-text-common-h.md#oh_arkui_texteditmenuoptions_create)创建的文本菜单扩展项对象。
+销毁由[OH_ArkUI_TextEditMenuOptions_Create()](capi-text-common-h.md#oh_arkui_texteditmenuoptions_create)创建的文本菜单扩展项对象。
 
 <!--Device-void OH_ArkUI_TextEditMenuOptions_Dispose(ArkUI_TextEditMenuOptions* editMenuOptions)--><!--Device-void OH_ArkUI_TextEditMenuOptions_Dispose(ArkUI_TextEditMenuOptions* editMenuOptions)-End-->
 
@@ -836,7 +836,7 @@ ArkUI_TextSelectionMenuOptions* OH_ArkUI_TextSelectionMenuOptions_Create()
 
 **描述：**
 
-创建自定义文本选择菜单对象，用于配置文本选择菜单的内容和行为。适用于需要完全自定义文本选择菜单（如替换默认菜单、添加应用专属操作）的场景。当该对象不再使用时，请调用 [OH_ArkUI_TextSelectionMenuOptions_Dispose](capi-text-common-h.md#oh_arkui_textselectionmenuoptions_dispose)销毁。
+创建自定义文本选择菜单对象，用于配置文本选择菜单的内容和行为。适用于需要完全自定义文本选择菜单（如替换默认菜单、添加应用专属操作）的场景。当该对象不再使用时，请调用 [OH_ArkUI_TextSelectionMenuOptions_Dispose()](capi-text-common-h.md#oh_arkui_textselectionmenuoptions_dispose)销毁。
 
 <!--Device-ArkUI_TextSelectionMenuOptions* OH_ArkUI_TextSelectionMenuOptions_Create()--><!--Device-ArkUI_TextSelectionMenuOptions* OH_ArkUI_TextSelectionMenuOptions_Create()-End-->
 
@@ -858,7 +858,7 @@ void OH_ArkUI_TextSelectionMenuOptions_Dispose(ArkUI_TextSelectionMenuOptions* s
 
 **描述：**
 
-销毁由[OH_ArkUI_TextSelectionMenuOptions_Create](capi-text-common-h.md#oh_arkui_textselectionmenuoptions_create)创建的自定义文本选择菜单对象。
+销毁由[OH_ArkUI_TextSelectionMenuOptions_Create()](capi-text-common-h.md#oh_arkui_textselectionmenuoptions_create)创建的自定义文本选择菜单对象。
 
 <!--Device-void OH_ArkUI_TextSelectionMenuOptions_Dispose(ArkUI_TextSelectionMenuOptions* selectionMenuOptions)--><!--Device-void OH_ArkUI_TextSelectionMenuOptions_Dispose(ArkUI_TextSelectionMenuOptions* selectionMenuOptions)-End-->
 
@@ -880,7 +880,7 @@ ArkUI_TextContentBaseController* OH_ArkUI_TextContentBaseController_Create()
 
 **描述：**
 
-创建文本内容基础控制器对象。当该对象不再使用时，请调用[OH_ArkUI_TextContentBaseController_Dispose](capi-text-common-h.md#oh_arkui_textcontentbasecontroller_dispose)销毁。
+创建文本内容基础控制器对象。当该对象不再使用时，请调用[OH_ArkUI_TextContentBaseController_Dispose()](capi-text-common-h.md#oh_arkui_textcontentbasecontroller_dispose)销毁。
 
 <!--Device-ArkUI_TextContentBaseController* OH_ArkUI_TextContentBaseController_Create()--><!--Device-ArkUI_TextContentBaseController* OH_ArkUI_TextContentBaseController_Create()-End-->
 
@@ -902,7 +902,7 @@ void OH_ArkUI_TextContentBaseController_Dispose(ArkUI_TextContentBaseController*
 
 **描述：**
 
-销毁由[OH_ArkUI_TextContentBaseController_Create](capi-text-common-h.md#oh_arkui_textcontentbasecontroller_create)创建的文本内容基础控制器对象。
+销毁由[OH_ArkUI_TextContentBaseController_Create()](capi-text-common-h.md#oh_arkui_textcontentbasecontroller_create)创建的文本内容基础控制器对象。
 
 <!--Device-void OH_ArkUI_TextContentBaseController_Dispose(ArkUI_TextContentBaseController* controller)--><!--Device-void OH_ArkUI_TextContentBaseController_Dispose(ArkUI_TextContentBaseController* controller)-End-->
 
@@ -970,7 +970,7 @@ OH_ArkUI_DecorationStyleOptions* OH_ArkUI_DecorationStyleOptions_Create()
 
 **描述：**
 
-创建一个装饰线样式对象，用于设置文本装饰线的类型、样式和颜色。适用于需要为文本添加下划线、删除线等装饰效果的场景，如富文本编辑器、超链接文本、价格标记等。当该对象不再使用时，请调用 [OH_ArkUI_DecorationStyleOptions_Destroy](capi-text-common-h.md#oh_arkui_decorationstyleoptions_destroy)销毁。
+创建一个装饰线样式对象，用于设置文本装饰线的类型、样式和颜色。适用于需要为文本添加下划线、删除线等装饰效果的场景，如富文本编辑器、超链接文本、价格标记等。当该对象不再使用时，请调用 [OH_ArkUI_DecorationStyleOptions_Destroy()](capi-text-common-h.md#oh_arkui_decorationstyleoptions_destroy)销毁。
 
 <!--Device-OH_ArkUI_DecorationStyleOptions* OH_ArkUI_DecorationStyleOptions_Create()--><!--Device-OH_ArkUI_DecorationStyleOptions* OH_ArkUI_DecorationStyleOptions_Create()-End-->
 
@@ -992,7 +992,7 @@ void OH_ArkUI_DecorationStyleOptions_Destroy(OH_ArkUI_DecorationStyleOptions* op
 
 **描述：**
 
-销毁由[OH_ArkUI_DecorationStyleOptions_Create](capi-text-common-h.md#oh_arkui_decorationstyleoptions_create)创建的装饰线样式对象。
+销毁由[OH_ArkUI_DecorationStyleOptions_Create()](capi-text-common-h.md#oh_arkui_decorationstyleoptions_create)创建的装饰线样式对象。
 
 <!--Device-void OH_ArkUI_DecorationStyleOptions_Destroy(OH_ArkUI_DecorationStyleOptions* options)--><!--Device-void OH_ArkUI_DecorationStyleOptions_Destroy(OH_ArkUI_DecorationStyleOptions* options)-End-->
 

@@ -44,23 +44,23 @@ Defines the APIs for debugging.
 | [HiDebug_ErrorCode OH_HiDebug_GetGraphicsMemory(uint32_t \*value)](#oh_hidebug_getgraphicsmemory) | - | Obtains the size of the GPU memory. Note that this API involves multiple cross-process communications and may take more than 1 second. Therefore, you are advised not to call this API in the main thread. |
 | [HiDebug_ErrorCode OH_HiDebug_GetGraphicsMemorySummary(uint32_t interval, HiDebug_GraphicsMemorySummary \*summary)](#oh_hidebug_getgraphicsmemorysummary) | - | Obtains the detailed GPU memory usage of an application. |
 | [HiDebug_ErrorCode OH_HiDebug_SetMallocDispatchTable(struct HiDebug_MallocDispatch \*dispatchTable)](#oh_hidebug_setmallocdispatchtable) | - | Sets the **MallocDispatch** table in the basic C library to temporarily replace the original memory operation functions (such as **malloc**, **free**, **calloc**, **realloc**, **mmap**, and **munmap**) with the custom memory operation functions. The **MallocDispatch** table is a struct that encapsulates memory operation functions such as **<br>malloc**, **calloc**, **realloc**, and **free** in the basic C library. **HiDebug_MallocDispatch** is only a part of the **MallocDispatch** struct. |
-| [HiDebug_MallocDispatch\* OH_HiDebug_GetDefaultMallocDispatchTable(void)](#oh_hidebug_getdefaultmallocdispatchtable) | - | Obtains the default MallocDispatch table of the system C library. You can call [OH_HiDebug_RestoreMallocDispatchTable](capi-hidebug-h.md#oh_hidebug_restoremallocdispatchtable) to restore the table. |
+| [HiDebug_MallocDispatch\* OH_HiDebug_GetDefaultMallocDispatchTable(void)](#oh_hidebug_getdefaultmallocdispatchtable) | - | Obtains the default MallocDispatch table of the system C library. You can call [OH_HiDebug_RestoreMallocDispatchTable()](capi-hidebug-h.md#oh_hidebug_restoremallocdispatchtable) to restore the table. |
 | [void OH_HiDebug_RestoreMallocDispatchTable(void)](#oh_hidebug_restoremallocdispatchtable) | - | Restores the MallocDispatch table of the system C library. |
 | [int OH_HiDebug_BacktraceFromFp(HiDebug_Backtrace_Object object, void\* startFp, void\*\* pcArray, int size)](#oh_hidebug_backtracefromfp) | - | Performs stack back-tracing based on the given fp address. This function is async-signal-safe. |
-| [typedef void (\*OH_HiDebug_SymbolicAddressCallback)(void\* pc, void\* arg, const HiDebug_StackFrame\* frame)](#oh_hidebug_symbolicaddresscallback) | OH_HiDebug_SymbolicAddressCallback | If the [OH_HiDebug_SymbolicAddress](capi-hidebug-h.md#oh_hidebug_symbolicaddress) API is successfully called, the parsed stack information is returned to the caller through this function. Note: This API involves multiple I/O operations and takes a long time. Therefore, you are advised not to call this API in the main thread. |
+| [typedef void (\*OH_HiDebug_SymbolicAddressCallback)(void\* pc, void\* arg, const HiDebug_StackFrame\* frame)](#oh_hidebug_symbolicaddresscallback) | OH_HiDebug_SymbolicAddressCallback | If the [OH_HiDebug_SymbolicAddress()](capi-hidebug-h.md#oh_hidebug_symbolicaddress) API is successfully called, the parsed stack information is returned to the caller through this function. Note: This API involves multiple I/O operations and takes a long time. Therefore, you are advised not to call this API in the main thread. |
 | [HiDebug_ErrorCode OH_HiDebug_SymbolicAddress(HiDebug_Backtrace_Object object, void\* pc, void\* arg, OH_HiDebug_SymbolicAddressCallback callback)](#oh_hidebug_symbolicaddress) | - | Obtains detailed symbol information based on the specified PC address. This function is not asyn-signal-safe. |
 | [HiDebug_Backtrace_Object OH_HiDebug_CreateBacktraceObject(void)](#oh_hidebug_createbacktraceobject) | - | Creates an object for stack backtracing and parsing. This function is not asyn-signal-safe. |
-| [void OH_HiDebug_DestroyBacktraceObject(HiDebug_Backtrace_Object object)](#oh_hidebug_destroybacktraceobject) | - | Destroys the object created by [OH_HiDebug_CreateBacktraceObject](capi-hidebug-h.md#oh_hidebug_createbacktraceobject) to release the resources applied for during stack backtracing and parsing. This function is not asyn-signal-safe. |
-| [uint64_t OH_HiDebug_SetCrashObj(HiDebug_CrashObjType type, void\* addr)](#oh_hidebug_setcrashobj) | - | Adds debugging information to the crash logs. This function is used together with [OH_HiDebug_ResetCrashObj](capi-hidebug-h.md#oh_hidebug_resetcrashobj). If a program crashes between **OH_HiDebug_SetCrashObj** and **<br>OH_HiDebug_ResetCrashObj**, the debugging information set by **OH_HiDebug_SetCrashObj** is added to the crash logs. |
+| [void OH_HiDebug_DestroyBacktraceObject(HiDebug_Backtrace_Object object)](#oh_hidebug_destroybacktraceobject) | - | Destroys the object created by [OH_HiDebug_CreateBacktraceObject()](capi-hidebug-h.md#oh_hidebug_createbacktraceobject) to release the resources applied for during stack backtracing and parsing. This function is not asyn-signal-safe. |
+| [uint64_t OH_HiDebug_SetCrashObj(HiDebug_CrashObjType type, void\* addr)](#oh_hidebug_setcrashobj) | - | Adds debugging information to the crash logs. This function is used together with [OH_HiDebug_ResetCrashObj()](capi-hidebug-h.md#oh_hidebug_resetcrashobj). If a program crashes between **OH_HiDebug_SetCrashObj** and **<br>OH_HiDebug_ResetCrashObj**, the debugging information set by **OH_HiDebug_SetCrashObj** is added to the crash logs. |
 | [void OH_HiDebug_ResetCrashObj(uint64_t crashObj)](#oh_hidebug_resetcrashobj) | - | Resets the debugging information object to the state before **OH_HiDebug_SetCrashObj** is used. |
 | [typedef void (\*OH_HiDebug_ThreadLiteSamplingCallback)(const char\* stacks)](#oh_hidebug_threadlitesamplingcallback) | OH_HiDebug_ThreadLiteSamplingCallback | Triggered for the lightweight Perf sampling stack content. Note: The sampling data is valid only during the execution of this callback. If you need to use the data outside the function, deep copy the sampling stack content. |
 | [HiDebug_ErrorCode OH_HiDebug_RequestThreadLiteSampling(HiDebug_ProcessSamplerConfig\* config, OH_HiDebug_ThreadLiteSamplingCallback stacksCallback)](#oh_hidebug_requestthreadlitesampling) | - | Performs Perf sampling on the specified threads and returns the sampling stack content after the call is complete. Note: After this function is called, the current thread is blocked until the sampling process ends. The system strictly limits the number of times that this API is called. If the number of times that this API is called exceeds the upper limit, the error code [HIDEBUG_RESOURCE_UNAVAILABLE](capi-hidebug-type-h.md#hidebug_errorcode) is returned. |
 | [HiDebug_ErrorCode OH_HiDebug_StartProfiler(OH_HiDebug_ResourceType type, OH_HiDebug_ResProfilerConfig\* config, OH_HiDebug_ProfilingCallback callback)](#oh_hidebug_startprofiler) | - | Asynchronously starts the resource profiler for the current process. <br>The callback function is called only when the collection is stopped (including when the system automatically stops the collection). It carries the resource type and file path to be collected. <br>If the collection is abnormal, the file path is **NULL**. |
-| [HiDebug_ErrorCode OH_HiDebug_StopProfiler(void)](#oh_hidebug_stopprofiler) | - | Stops resource profiler for the current process. This API can be called after the [OH_HiDebug_StartProfiler](capi-hidebug-h.md#oh_hidebug_startprofiler) API and the call duration must be within the maximum duration. |
+| [HiDebug_ErrorCode OH_HiDebug_StopProfiler(void)](#oh_hidebug_stopprofiler) | - | Stops resource profiler for the current process. This API can be called after the [OH_HiDebug_StartProfiler()](capi-hidebug-h.md#oh_hidebug_startprofiler) API and the call duration must be within the maximum duration. |
 | [typedef bool (\*OH_HiDebug_MemDumpListener)(int32_t fd, OH_HiDebug_MemListenerType tag, bool mayReportToOEM, const char\* arg)](#oh_hidebug_memdumplistener) | OH_HiDebug_MemDumpListener | Callback triggered for listening. You can use FDs to write memory data in your app so that you can export the data using the hidumper command. |
-| [HiDebug_ErrorCode OH_HiDebug_RegisterMemDumpListener(const char\* name, OH_HiDebug_MemDumpListener listener)](#oh_hidebug_registermemdumplistener) | - | Registers a memory dump listener. When the memory usage of an application is high or the memory information is exported using the hidumper command, the system automatically calls the registered callback function. <br>The third-party application framework or developer can use this function to dump the internal memory information of the application to hidumper or upload the information to the OEM vendor through commercial grayscale release. <br>You can use [OH_HiDebug_UnregisterMemDumpListener](capi-hidebug-h.md#oh_hidebug_unregistermemdumplistener) to unregister the listener. |
+| [HiDebug_ErrorCode OH_HiDebug_RegisterMemDumpListener(const char\* name, OH_HiDebug_MemDumpListener listener)](#oh_hidebug_registermemdumplistener) | - | Registers a memory dump listener. When the memory usage of an application is high or the memory information is exported using the hidumper command, the system automatically calls the registered callback function. <br>The third-party application framework or developer can use this function to dump the internal memory information of the application to hidumper or upload the information to the OEM vendor through commercial grayscale release. <br>You can use [OH_HiDebug_UnregisterMemDumpListener()](capi-hidebug-h.md#oh_hidebug_unregistermemdumplistener) to unregister the listener. |
 | [HiDebug_ErrorCode OH_HiDebug_UnregisterMemDumpListener(const char\* name)](#oh_hidebug_unregistermemdumplistener) | - | Unregisters a memory dump listener that has been successfully registered. |
-| [uint64_t OH_HiDebug_AcquireAsyncContext()](#oh_hidebug_acquireasynccontext) | - | Obtains an **AsyncContext** for subsequent use. This API is an auxiliary API of the profiler. You can use [OH_HiDebug_ReleaseAsyncContext](capi-hidebug-h.md#oh_hidebug_releaseasynccontext) to release the context. |
+| [uint64_t OH_HiDebug_AcquireAsyncContext()](#oh_hidebug_acquireasynccontext) | - | Obtains an **AsyncContext** for subsequent use. This API is an auxiliary API of the profiler. You can use [OH_HiDebug_ReleaseAsyncContext()](capi-hidebug-h.md#oh_hidebug_releaseasynccontext) to release the context. |
 | [void OH_HiDebug_PushAsyncContext(uint64_t ctx)](#oh_hidebug_pushasynccontext) | - | Pushes an **AsyncContext** into the running context stack. This API is an auxiliary API of the profiler. |
 | [void OH_HiDebug_PopAsyncContext(uint64_t ctx)](#oh_hidebug_popasynccontext) | - | Pops an **AsyncContext** from the running context stack. This API is an auxiliary API of the profiler. |
 | [void OH_HiDebug_ReleaseAsyncContext(uint64_t ctx)](#oh_hidebug_releaseasynccontext) | - | Releases an **AsyncContext** to the system. This API is an auxiliary API of the profiler. |
@@ -431,7 +431,7 @@ HiDebug_MallocDispatch* OH_HiDebug_GetDefaultMallocDispatchTable(void)
 
 **Description**
 
-Obtains the default MallocDispatch table of the system C library. You can call [OH_HiDebug_RestoreMallocDispatchTable](capi-hidebug-h.md#oh_hidebug_restoremallocdispatchtable) to restore the table.
+Obtains the default MallocDispatch table of the system C library. You can call [OH_HiDebug_RestoreMallocDispatchTable()](capi-hidebug-h.md#oh_hidebug_restoremallocdispatchtable) to restore the table.
 
 <!--Device-HiDebug_MallocDispatch* OH_HiDebug_GetDefaultMallocDispatchTable(void)--><!--Device-HiDebug_MallocDispatch* OH_HiDebug_GetDefaultMallocDispatchTable(void)-End-->
 
@@ -481,7 +481,7 @@ Performs stack back-tracing based on the given fp address. This function is asyn
 
 | Parameter | Description |
 | -- | -- |
-| [HiDebug_Backtrace_Object](capi-hidebug-hidebug-backtrace-object--8h.md) object | Object obtained by the [OH_HiDebug_CreateBacktraceObject](capi-hidebug-h.md#oh_hidebug_createbacktraceobject) API for stack backtracing. |
+| [HiDebug_Backtrace_Object](capi-hidebug-hidebug-backtrace-object--8h.md) object | Object obtained by the [OH_HiDebug_CreateBacktraceObject()](capi-hidebug-h.md#oh_hidebug_createbacktraceobject) API for stack backtracing. |
 | void\* startFp | Start frame pointer for stack backtracing. |
 | void\*\* pcArray | Array of PC addresses obtained from stack backtracing. |
 | int size | Length of the PC address array obtained by stack backtracing. |
@@ -500,7 +500,7 @@ typedef void (*OH_HiDebug_SymbolicAddressCallback)(void* pc, void* arg, const Hi
 
 **Description**
 
-If the [OH_HiDebug_SymbolicAddress](capi-hidebug-h.md#oh_hidebug_symbolicaddress) API is successfully called, the parsed stack information is returned to the caller through this function. Note: This API involves multiple I/O operations and takes a long time. Therefore, you are advised not to call this API in the main thread.
+If the [OH_HiDebug_SymbolicAddress()](capi-hidebug-h.md#oh_hidebug_symbolicaddress) API is successfully called, the parsed stack information is returned to the caller through this function. Note: This API involves multiple I/O operations and takes a long time. Therefore, you are advised not to call this API in the main thread.
 
 <!--Device-typedef void (*OH_HiDebug_SymbolicAddressCallback)(void* pc, void* arg, const HiDebug_StackFrame* frame)--><!--Device-typedef void (*OH_HiDebug_SymbolicAddressCallback)(void* pc, void* arg, const HiDebug_StackFrame* frame)-End-->
 
@@ -512,9 +512,9 @@ If the [OH_HiDebug_SymbolicAddress](capi-hidebug-h.md#oh_hidebug_symbolicaddress
 
 | Parameter | Description |
 | -- | -- |
-| void\* pc | PC address transferred to the [OH_HiDebug_SymbolicAddress](capi-hidebug-h.md#oh_hidebug_symbolicaddress) API for parsing. |
-| void\* arg | arg value of the [OH_HiDebug_SymbolicAddress](capi-hidebug-h.md#oh_hidebug_symbolicaddress) API. |
-| [const HiDebug_StackFrame](capi-hidebug-hidebug-stackframe.md)\* frame | Pointer to [HiDebug_StackFrame](capi-hidebug-hidebug-stackframe.md), which is obtained by parsing the PC address passed to the [OH_HiDebug_SymbolicAddress](capi-hidebug-h.md#oh_hidebug_symbolicaddress) API. What the pointer points to is valid only in the function scope. |
+| void\* pc | PC address transferred to the [OH_HiDebug_SymbolicAddress()](capi-hidebug-h.md#oh_hidebug_symbolicaddress) API for parsing. |
+| void\* arg | arg value of the [OH_HiDebug_SymbolicAddress()](capi-hidebug-h.md#oh_hidebug_symbolicaddress) API. |
+| [const HiDebug_StackFrame](capi-hidebug-hidebug-stackframe.md)\* frame | Pointer to [HiDebug_StackFrame](capi-hidebug-hidebug-stackframe.md), which is obtained by parsing the PC address passed to the [OH_HiDebug_SymbolicAddress()](capi-hidebug-h.md#oh_hidebug_symbolicaddress) API. What the pointer points to is valid only in the function scope. |
 
 ### OH_HiDebug_SymbolicAddress()
 
@@ -536,8 +536,8 @@ Obtains detailed symbol information based on the specified PC address. This func
 
 | Parameter | Description |
 | -- | -- |
-| [HiDebug_Backtrace_Object](capi-hidebug-hidebug-backtrace-object--8h.md) object | Object created by the [OH_HiDebug_CreateBacktraceObject](capi-hidebug-h.md#oh_hidebug_createbacktraceobject) API. |
-| void\* pc | PC address obtained through the [OH_HiDebug_BacktraceFromFp](capi-hidebug-h.md#oh_hidebug_backtracefromfp) API. |
+| [HiDebug_Backtrace_Object](capi-hidebug-hidebug-backtrace-object--8h.md) object | Object created by the [OH_HiDebug_CreateBacktraceObject()](capi-hidebug-h.md#oh_hidebug_createbacktraceobject) API. |
+| void\* pc | PC address obtained through the [OH_HiDebug_BacktraceFromFp()](capi-hidebug-h.md#oh_hidebug_backtracefromfp) API. |
 | void\* arg | Reserved custom parameter. After the symbol is successfully parsed, this parameter is passed to [OH_HiDebug_SymbolicAddressCallback](capi-hidebug-h.md#oh_hidebug_symbolicaddresscallback). |
 | [OH_HiDebug_SymbolicAddressCallback](capi-hidebug-h.md#oh_hidebug_symbolicaddresscallback) callback | Callback used to return the parsed stack information. |
 
@@ -577,7 +577,7 @@ void OH_HiDebug_DestroyBacktraceObject(HiDebug_Backtrace_Object object)
 
 **Description**
 
-Destroys the object created by [OH_HiDebug_CreateBacktraceObject](capi-hidebug-h.md#oh_hidebug_createbacktraceobject) to release the resources applied for during stack backtracing and parsing. This function is not asyn-signal-safe.
+Destroys the object created by [OH_HiDebug_CreateBacktraceObject()](capi-hidebug-h.md#oh_hidebug_createbacktraceobject) to release the resources applied for during stack backtracing and parsing. This function is not asyn-signal-safe.
 
 <!--Device-void OH_HiDebug_DestroyBacktraceObject(HiDebug_Backtrace_Object object)--><!--Device-void OH_HiDebug_DestroyBacktraceObject(HiDebug_Backtrace_Object object)-End-->
 
@@ -599,7 +599,7 @@ uint64_t OH_HiDebug_SetCrashObj(HiDebug_CrashObjType type, void* addr)
 
 **Description**
 
-Adds debugging information to the crash logs. This function is used together with [OH_HiDebug_ResetCrashObj](capi-hidebug-h.md#oh_hidebug_resetcrashobj). If a program crashes between **OH_HiDebug_SetCrashObj** and **<br>OH_HiDebug_ResetCrashObj**, the debugging information set by **OH_HiDebug_SetCrashObj** is added to the crash logs.
+Adds debugging information to the crash logs. This function is used together with [OH_HiDebug_ResetCrashObj()](capi-hidebug-h.md#oh_hidebug_resetcrashobj). If a program crashes between **OH_HiDebug_SetCrashObj** and **<br>OH_HiDebug_ResetCrashObj**, the debugging information set by **OH_HiDebug_SetCrashObj** is added to the crash logs.
 
 <!--Device-uint64_t OH_HiDebug_SetCrashObj(HiDebug_CrashObjType type, void* addr)--><!--Device-uint64_t OH_HiDebug_SetCrashObj(HiDebug_CrashObjType type, void* addr)-End-->
 
@@ -731,7 +731,7 @@ HiDebug_ErrorCode OH_HiDebug_StopProfiler(void)
 
 **Description**
 
-Stops resource profiler for the current process. This API can be called after the [OH_HiDebug_StartProfiler](capi-hidebug-h.md#oh_hidebug_startprofiler) API and the call duration must be within the maximum duration.
+Stops resource profiler for the current process. This API can be called after the [OH_HiDebug_StartProfiler()](capi-hidebug-h.md#oh_hidebug_startprofiler) API and the call duration must be within the maximum duration.
 
 <!--Device-HiDebug_ErrorCode OH_HiDebug_StopProfiler(void)--><!--Device-HiDebug_ErrorCode OH_HiDebug_StopProfiler(void)-End-->
 
@@ -784,7 +784,7 @@ HiDebug_ErrorCode OH_HiDebug_RegisterMemDumpListener(const char* name, OH_HiDebu
 
 **Description**
 
-Registers a memory dump listener. When the memory usage of an application is high or the memory information is exported using the hidumper command, the system automatically calls the registered callback function. <br>The third-party application framework or developer can use this function to dump the internal memory information of the application to hidumper or upload the information to the OEM vendor through commercial grayscale release. <br>You can use [OH_HiDebug_UnregisterMemDumpListener](capi-hidebug-h.md#oh_hidebug_unregistermemdumplistener) to unregister the listener.
+Registers a memory dump listener. When the memory usage of an application is high or the memory information is exported using the hidumper command, the system automatically calls the registered callback function. <br>The third-party application framework or developer can use this function to dump the internal memory information of the application to hidumper or upload the information to the OEM vendor through commercial grayscale release. <br>You can use [OH_HiDebug_UnregisterMemDumpListener()](capi-hidebug-h.md#oh_hidebug_unregistermemdumplistener) to unregister the listener.
 
 <!--Device-HiDebug_ErrorCode OH_HiDebug_RegisterMemDumpListener(const char* name, OH_HiDebug_MemDumpListener listener)--><!--Device-HiDebug_ErrorCode OH_HiDebug_RegisterMemDumpListener(const char* name, OH_HiDebug_MemDumpListener listener)-End-->
 
@@ -841,7 +841,7 @@ uint64_t OH_HiDebug_AcquireAsyncContext()
 
 **Description**
 
-Obtains an **AsyncContext** for subsequent use. This API is an auxiliary API of the profiler. You can use [OH_HiDebug_ReleaseAsyncContext](capi-hidebug-h.md#oh_hidebug_releaseasynccontext) to release the context.
+Obtains an **AsyncContext** for subsequent use. This API is an auxiliary API of the profiler. You can use [OH_HiDebug_ReleaseAsyncContext()](capi-hidebug-h.md#oh_hidebug_releaseasynccontext) to release the context.
 
 <!--Device-uint64_t OH_HiDebug_AcquireAsyncContext()--><!--Device-uint64_t OH_HiDebug_AcquireAsyncContext()-End-->
 
@@ -937,7 +937,7 @@ Create Profiler Options.
 
 **Since**: 26.0.1
 
-**Resource release**: [OH_HiDebug_DestroyProfilerOptions](#oh_hidebug_destroyprofileroptions)
+**Resource release**: [OH_HiDebug_DestroyProfilerOptions()](#oh_hidebug_destroyprofileroptions)
 
 **Returns**:
 

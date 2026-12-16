@@ -19,21 +19,21 @@ This file declares the functions related to the rectangle in the drawing module.
 | Name | Description |
 | -- | -- |
 | [OH_Drawing_Rect\* OH_Drawing_RectCreate(float left, float top, float right, float bottom)](#oh_drawing_rectcreate) | Creates an **OH_Drawing_Rect** object, without sorting the coordinates passed in. This means that the coordinates of the upper left corner of the rectangle can be greater than those of the lower right corner. |
-| [bool OH_Drawing_RectIntersect(OH_Drawing_Rect\* rect, const OH_Drawing_Rect\* other)](#oh_drawing_rectintersect) | Checks whether two rectangles intersect and if yes, sets **rect** to the area of intersection. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **rect** or **other** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [bool OH_Drawing_RectJoin(OH_Drawing_Rect\* rect, const OH_Drawing_Rect\* other)](#oh_drawing_rectjoin) | Obtains the union of two rectangles. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **rect** or **other** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [void OH_Drawing_RectSetLeft(OH_Drawing_Rect\* rect, float left)](#oh_drawing_rectsetleft) | Sets the horizontal coordinate of the upper left corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [void OH_Drawing_RectSetTop(OH_Drawing_Rect\* rect, float top)](#oh_drawing_rectsettop) | Sets the vertical coordinate of the upper left corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [void OH_Drawing_RectSetRight(OH_Drawing_Rect\* rect, float right)](#oh_drawing_rectsetright) | Sets the horizontal coordinate of the lower right corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [void OH_Drawing_RectSetBottom(OH_Drawing_Rect\* rect, float bottom)](#oh_drawing_rectsetbottom) | Sets the vertical coordinate of the lower right corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [float OH_Drawing_RectGetLeft(OH_Drawing_Rect\* rect)](#oh_drawing_rectgetleft) | Obtains the X coordinate of the upper left corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [float OH_Drawing_RectGetTop(OH_Drawing_Rect\* rect)](#oh_drawing_rectgettop) | Obtains the Y coordinate of the upper left corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [float OH_Drawing_RectGetRight(OH_Drawing_Rect\* rect)](#oh_drawing_rectgetright) | Obtains the X coordinate of the lower right corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [float OH_Drawing_RectGetBottom(OH_Drawing_Rect\* rect)](#oh_drawing_rectgetbottom) | Obtains the Y coordinate of the lower right corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [float OH_Drawing_RectGetHeight(OH_Drawing_Rect\* rect)](#oh_drawing_rectgetheight) | Obtains the height of a rectangle. The height is calculated by using the Y coordinate of the lower right corner of the rectangle minus the Y coordinate of the upper left corner. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [float OH_Drawing_RectGetWidth(OH_Drawing_Rect\* rect)](#oh_drawing_rectgetwidth) | Obtains the width of a rectangle. The width is calculated by using the X coordinate of the lower right corner of the rectangle minus the X coordinate of the upper left corner. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [void OH_Drawing_RectCopy(OH_Drawing_Rect\* src, OH_Drawing_Rect\* dst)](#oh_drawing_rectcopy) | Copies a source rectangle to create a new one. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **src** or **dst** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [bool OH_Drawing_RectIntersect(OH_Drawing_Rect\* rect, const OH_Drawing_Rect\* other)](#oh_drawing_rectintersect) | Checks whether two rectangles intersect and if yes, sets **rect** to the area of intersection. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **rect** or **other** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [bool OH_Drawing_RectJoin(OH_Drawing_Rect\* rect, const OH_Drawing_Rect\* other)](#oh_drawing_rectjoin) | Obtains the union of two rectangles. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **rect** or **other** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [void OH_Drawing_RectSetLeft(OH_Drawing_Rect\* rect, float left)](#oh_drawing_rectsetleft) | Sets the horizontal coordinate of the upper left corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [void OH_Drawing_RectSetTop(OH_Drawing_Rect\* rect, float top)](#oh_drawing_rectsettop) | Sets the vertical coordinate of the upper left corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [void OH_Drawing_RectSetRight(OH_Drawing_Rect\* rect, float right)](#oh_drawing_rectsetright) | Sets the horizontal coordinate of the lower right corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [void OH_Drawing_RectSetBottom(OH_Drawing_Rect\* rect, float bottom)](#oh_drawing_rectsetbottom) | Sets the vertical coordinate of the lower right corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [float OH_Drawing_RectGetLeft(OH_Drawing_Rect\* rect)](#oh_drawing_rectgetleft) | Obtains the X coordinate of the upper left corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [float OH_Drawing_RectGetTop(OH_Drawing_Rect\* rect)](#oh_drawing_rectgettop) | Obtains the Y coordinate of the upper left corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [float OH_Drawing_RectGetRight(OH_Drawing_Rect\* rect)](#oh_drawing_rectgetright) | Obtains the X coordinate of the lower right corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [float OH_Drawing_RectGetBottom(OH_Drawing_Rect\* rect)](#oh_drawing_rectgetbottom) | Obtains the Y coordinate of the lower right corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [float OH_Drawing_RectGetHeight(OH_Drawing_Rect\* rect)](#oh_drawing_rectgetheight) | Obtains the height of a rectangle. The height is calculated by using the Y coordinate of the lower right corner of the rectangle minus the Y coordinate of the upper left corner. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [float OH_Drawing_RectGetWidth(OH_Drawing_Rect\* rect)](#oh_drawing_rectgetwidth) | Obtains the width of a rectangle. The width is calculated by using the X coordinate of the lower right corner of the rectangle minus the X coordinate of the upper left corner. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [void OH_Drawing_RectCopy(OH_Drawing_Rect\* src, OH_Drawing_Rect\* dst)](#oh_drawing_rectcopy) | Copies a source rectangle to create a new one. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **src** or **dst** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
 | [void OH_Drawing_RectDestroy(OH_Drawing_Rect\* rect)](#oh_drawing_rectdestroy) | Destroys an **OH_Drawing_Rect** object and reclaims the memory occupied by the object. |
-| [OH_Drawing_Array\* OH_Drawing_RectCreateArray(size_t size)](#oh_drawing_rectcreatearray) | Creates a rectangle array object to store multiple rectangle objects. Release this pointer by calling [OH_Drawing_RectDestroyArray](capi-drawing-rect-h.md#oh_drawing_rectdestroyarray) when this object is no longer needed. |
+| [OH_Drawing_Array\* OH_Drawing_RectCreateArray(size_t size)](#oh_drawing_rectcreatearray) | Creates a rectangle array object to store multiple rectangle objects. Release this pointer by calling [OH_Drawing_RectDestroyArray()](capi-drawing-rect-h.md#oh_drawing_rectdestroyarray) when this object is no longer needed. |
 | [OH_Drawing_ErrorCode OH_Drawing_RectGetArraySize(OH_Drawing_Array\* rectArray, size_t\* pSize)](#oh_drawing_rectgetarraysize) | Obtains the size of an [OH_Drawing_Array](capi-drawing-oh-drawing-array.md) object. |
 | [OH_Drawing_ErrorCode OH_Drawing_RectGetArrayElement(OH_Drawing_Array\* rectArray, size_t index, OH_Drawing_Rect\*\* rect)](#oh_drawing_rectgetarrayelement) | Obtains the rectangle with the specified index in a rectangle array. |
 | [OH_Drawing_ErrorCode OH_Drawing_RectDestroyArray(OH_Drawing_Array\* rectArray)](#oh_drawing_rectdestroyarray) | Destroys an **OH_Drawing_Array** object and reclaims the memory occupied by the object. |
@@ -87,7 +87,7 @@ bool OH_Drawing_RectIntersect(OH_Drawing_Rect* rect, const OH_Drawing_Rect* othe
 
 **Description**
 
-Checks whether two rectangles intersect and if yes, sets **rect** to the area of intersection. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **rect** or **other** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Checks whether two rectangles intersect and if yes, sets **rect** to the area of intersection. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **rect** or **other** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-bool OH_Drawing_RectIntersect(OH_Drawing_Rect* rect, const OH_Drawing_Rect* other)--><!--Device-bool OH_Drawing_RectIntersect(OH_Drawing_Rect* rect, const OH_Drawing_Rect* other)-End-->
 
@@ -116,7 +116,7 @@ bool OH_Drawing_RectJoin(OH_Drawing_Rect* rect, const OH_Drawing_Rect* other)
 
 **Description**
 
-Obtains the union of two rectangles. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **rect** or **other** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Obtains the union of two rectangles. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **rect** or **other** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-bool OH_Drawing_RectJoin(OH_Drawing_Rect* rect, const OH_Drawing_Rect* other)--><!--Device-bool OH_Drawing_RectJoin(OH_Drawing_Rect* rect, const OH_Drawing_Rect* other)-End-->
 
@@ -145,7 +145,7 @@ void OH_Drawing_RectSetLeft(OH_Drawing_Rect* rect, float left)
 
 **Description**
 
-Sets the horizontal coordinate of the upper left corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Sets the horizontal coordinate of the upper left corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-void OH_Drawing_RectSetLeft(OH_Drawing_Rect* rect, float left)--><!--Device-void OH_Drawing_RectSetLeft(OH_Drawing_Rect* rect, float left)-End-->
 
@@ -168,7 +168,7 @@ void OH_Drawing_RectSetTop(OH_Drawing_Rect* rect, float top)
 
 **Description**
 
-Sets the vertical coordinate of the upper left corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Sets the vertical coordinate of the upper left corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-void OH_Drawing_RectSetTop(OH_Drawing_Rect* rect, float top)--><!--Device-void OH_Drawing_RectSetTop(OH_Drawing_Rect* rect, float top)-End-->
 
@@ -191,7 +191,7 @@ void OH_Drawing_RectSetRight(OH_Drawing_Rect* rect, float right)
 
 **Description**
 
-Sets the horizontal coordinate of the lower right corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Sets the horizontal coordinate of the lower right corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-void OH_Drawing_RectSetRight(OH_Drawing_Rect* rect, float right)--><!--Device-void OH_Drawing_RectSetRight(OH_Drawing_Rect* rect, float right)-End-->
 
@@ -214,7 +214,7 @@ void OH_Drawing_RectSetBottom(OH_Drawing_Rect* rect, float bottom)
 
 **Description**
 
-Sets the vertical coordinate of the lower right corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Sets the vertical coordinate of the lower right corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-void OH_Drawing_RectSetBottom(OH_Drawing_Rect* rect, float bottom)--><!--Device-void OH_Drawing_RectSetBottom(OH_Drawing_Rect* rect, float bottom)-End-->
 
@@ -237,7 +237,7 @@ float OH_Drawing_RectGetLeft(OH_Drawing_Rect* rect)
 
 **Description**
 
-Obtains the X coordinate of the upper left corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Obtains the X coordinate of the upper left corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-float OH_Drawing_RectGetLeft(OH_Drawing_Rect* rect)--><!--Device-float OH_Drawing_RectGetLeft(OH_Drawing_Rect* rect)-End-->
 
@@ -265,7 +265,7 @@ float OH_Drawing_RectGetTop(OH_Drawing_Rect* rect)
 
 **Description**
 
-Obtains the Y coordinate of the upper left corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Obtains the Y coordinate of the upper left corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-float OH_Drawing_RectGetTop(OH_Drawing_Rect* rect)--><!--Device-float OH_Drawing_RectGetTop(OH_Drawing_Rect* rect)-End-->
 
@@ -293,7 +293,7 @@ float OH_Drawing_RectGetRight(OH_Drawing_Rect* rect)
 
 **Description**
 
-Obtains the X coordinate of the lower right corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Obtains the X coordinate of the lower right corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-float OH_Drawing_RectGetRight(OH_Drawing_Rect* rect)--><!--Device-float OH_Drawing_RectGetRight(OH_Drawing_Rect* rect)-End-->
 
@@ -321,7 +321,7 @@ float OH_Drawing_RectGetBottom(OH_Drawing_Rect* rect)
 
 **Description**
 
-Obtains the Y coordinate of the lower right corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Obtains the Y coordinate of the lower right corner of a rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-float OH_Drawing_RectGetBottom(OH_Drawing_Rect* rect)--><!--Device-float OH_Drawing_RectGetBottom(OH_Drawing_Rect* rect)-End-->
 
@@ -349,7 +349,7 @@ float OH_Drawing_RectGetHeight(OH_Drawing_Rect* rect)
 
 **Description**
 
-Obtains the height of a rectangle. The height is calculated by using the Y coordinate of the lower right corner of the rectangle minus the Y coordinate of the upper left corner. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Obtains the height of a rectangle. The height is calculated by using the Y coordinate of the lower right corner of the rectangle minus the Y coordinate of the upper left corner. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-float OH_Drawing_RectGetHeight(OH_Drawing_Rect* rect)--><!--Device-float OH_Drawing_RectGetHeight(OH_Drawing_Rect* rect)-End-->
 
@@ -377,7 +377,7 @@ float OH_Drawing_RectGetWidth(OH_Drawing_Rect* rect)
 
 **Description**
 
-Obtains the width of a rectangle. The width is calculated by using the X coordinate of the lower right corner of the rectangle minus the X coordinate of the upper left corner. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Obtains the width of a rectangle. The width is calculated by using the X coordinate of the lower right corner of the rectangle minus the X coordinate of the upper left corner. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-float OH_Drawing_RectGetWidth(OH_Drawing_Rect* rect)--><!--Device-float OH_Drawing_RectGetWidth(OH_Drawing_Rect* rect)-End-->
 
@@ -405,7 +405,7 @@ void OH_Drawing_RectCopy(OH_Drawing_Rect* src, OH_Drawing_Rect* dst)
 
 **Description**
 
-Copies a source rectangle to create a new one. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **src** or **dst** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Copies a source rectangle to create a new one. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **src** or **dst** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-void OH_Drawing_RectCopy(OH_Drawing_Rect* src, OH_Drawing_Rect* dst)--><!--Device-void OH_Drawing_RectCopy(OH_Drawing_Rect* src, OH_Drawing_Rect* dst)-End-->
 
@@ -450,7 +450,7 @@ OH_Drawing_Array* OH_Drawing_RectCreateArray(size_t size)
 
 **Description**
 
-Creates a rectangle array object to store multiple rectangle objects. Release this pointer by calling [OH_Drawing_RectDestroyArray](capi-drawing-rect-h.md#oh_drawing_rectdestroyarray) when this object is no longer needed.
+Creates a rectangle array object to store multiple rectangle objects. Release this pointer by calling [OH_Drawing_RectDestroyArray()](capi-drawing-rect-h.md#oh_drawing_rectdestroyarray) when this object is no longer needed.
 
 <!--Device-OH_Drawing_Array* OH_Drawing_RectCreateArray(size_t size)--><!--Device-OH_Drawing_Array* OH_Drawing_RectCreateArray(size_t size)-End-->
 

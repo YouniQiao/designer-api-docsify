@@ -20,10 +20,10 @@
 
 | 名称 | 描述 |
 | -- | -- |
-| [struct OH_Huks_Result OH_Huks_InitParamSet(struct OH_Huks_ParamSet \*\*paramSet)](#oh_huks_initparamset) | 初始化参数集，分配默认可用内存空间。初始化后的参数集需要通过[OH_Huks_FreeParamSet](capi-native-huks-param-h.md#oh_huks_freeparamset)释放。 添加参数的参数集需要使用[OH_Huks_AddParams](capi-native-huks-param-h.md#oh_huks_addparams)添加参数并且必须使用[OH_Huks_BuildParamSet](capi-native-huks-param-h.md#oh_huks_buildparamset)构造参数集。 |
-| [struct OH_Huks_Result OH_Huks_AddParams(struct OH_Huks_ParamSet \*paramSet, const struct OH_Huks_Param \*params, uint32_t paramCnt)](#oh_huks_addparams) | 添加参数到参数集中。添加完成后需要使用[OH_Huks_BuildParamSet](capi-native-huks-param-h.md#oh_huks_buildparamset)构造参数集。 |
-| [struct OH_Huks_Result OH_Huks_BuildParamSet(struct OH_Huks_ParamSet \*\*paramSet)](#oh_huks_buildparamset) | 构造参数集，在调用[OH_Huks_InitParamSet](capi-native-huks-param-h.md#oh_huks_initparamset)初始化参数集和[OH_Huks_AddParams](capi-native-huks-param-h.md#oh_huks_addparams)添加参数操作之后，序列化参数集， 将blob类型的数据拷贝到paramSet结构尾部相邻内存区域。 |
-| [void OH_Huks_FreeParamSet(struct OH_Huks_ParamSet \*\*paramSet)](#oh_huks_freeparamset) | 销毁参数集。销毁由[OH_Huks_InitParamSet](capi-native-huks-param-h.md#oh_huks_initparamset)分配的内存空间。 |
+| [struct OH_Huks_Result OH_Huks_InitParamSet(struct OH_Huks_ParamSet \*\*paramSet)](#oh_huks_initparamset) | 初始化参数集，分配默认可用内存空间。初始化后的参数集需要通过[OH_Huks_FreeParamSet()](capi-native-huks-param-h.md#oh_huks_freeparamset)释放。 添加参数的参数集需要使用[OH_Huks_AddParams()](capi-native-huks-param-h.md#oh_huks_addparams)添加参数并且必须使用[OH_Huks_BuildParamSet()](capi-native-huks-param-h.md#oh_huks_buildparamset)构造参数集。 |
+| [struct OH_Huks_Result OH_Huks_AddParams(struct OH_Huks_ParamSet \*paramSet, const struct OH_Huks_Param \*params, uint32_t paramCnt)](#oh_huks_addparams) | 添加参数到参数集中。添加完成后需要使用[OH_Huks_BuildParamSet()](capi-native-huks-param-h.md#oh_huks_buildparamset)构造参数集。 |
+| [struct OH_Huks_Result OH_Huks_BuildParamSet(struct OH_Huks_ParamSet \*\*paramSet)](#oh_huks_buildparamset) | 构造参数集，在调用[OH_Huks_InitParamSet()](capi-native-huks-param-h.md#oh_huks_initparamset)初始化参数集和[OH_Huks_AddParams()](capi-native-huks-param-h.md#oh_huks_addparams)添加参数操作之后，序列化参数集， 将blob类型的数据拷贝到paramSet结构尾部相邻内存区域。 |
+| [void OH_Huks_FreeParamSet(struct OH_Huks_ParamSet \*\*paramSet)](#oh_huks_freeparamset) | 销毁参数集。销毁由[OH_Huks_InitParamSet()](capi-native-huks-param-h.md#oh_huks_initparamset)分配的内存空间。 |
 | [struct OH_Huks_Result OH_Huks_CopyParamSet(const struct OH_Huks_ParamSet \*fromParamSet, uint32_t fromParamSetSize, struct OH_Huks_ParamSet \*\*paramSet)](#oh_huks_copyparamset) | 复制参数集（深拷贝）。 |
 | [struct OH_Huks_Result OH_Huks_GetParam(const struct OH_Huks_ParamSet \*paramSet, uint32_t tag, struct OH_Huks_Param \*\*param)](#oh_huks_getparam) | 从参数集中获取参数。 |
 | [struct OH_Huks_Result OH_Huks_FreshParamSet(struct OH_Huks_ParamSet \*paramSet, bool isCopy)](#oh_huks_freshparamset) | 刷新参数集内[OH_Huks_Blob](capi-hukstypeapi-oh-huks-blob.md)类型的数据。 |
@@ -42,7 +42,7 @@ struct OH_Huks_Result OH_Huks_InitParamSet(struct OH_Huks_ParamSet **paramSet)
 
 **描述：**
 
-初始化参数集，分配默认可用内存空间。初始化后的参数集需要通过[OH_Huks_FreeParamSet](capi-native-huks-param-h.md#oh_huks_freeparamset)释放。 添加参数的参数集需要使用[OH_Huks_AddParams](capi-native-huks-param-h.md#oh_huks_addparams)添加参数并且必须使用[OH_Huks_BuildParamSet](capi-native-huks-param-h.md#oh_huks_buildparamset)构造参数集。
+初始化参数集，分配默认可用内存空间。初始化后的参数集需要通过[OH_Huks_FreeParamSet()](capi-native-huks-param-h.md#oh_huks_freeparamset)释放。 添加参数的参数集需要使用[OH_Huks_AddParams()](capi-native-huks-param-h.md#oh_huks_addparams)添加参数并且必须使用[OH_Huks_BuildParamSet()](capi-native-huks-param-h.md#oh_huks_buildparamset)构造参数集。
 
 <!--Device-struct OH_Huks_Result OH_Huks_InitParamSet(struct OH_Huks_ParamSet **paramSet)--><!--Device-struct OH_Huks_Result OH_Huks_InitParamSet(struct OH_Huks_ParamSet **paramSet)-End-->
 
@@ -70,7 +70,7 @@ struct OH_Huks_Result OH_Huks_AddParams(struct OH_Huks_ParamSet *paramSet, const
 
 **描述：**
 
-添加参数到参数集中。添加完成后需要使用[OH_Huks_BuildParamSet](capi-native-huks-param-h.md#oh_huks_buildparamset)构造参数集。
+添加参数到参数集中。添加完成后需要使用[OH_Huks_BuildParamSet()](capi-native-huks-param-h.md#oh_huks_buildparamset)构造参数集。
 
 <!--Device-struct OH_Huks_Result OH_Huks_AddParams(struct OH_Huks_ParamSet *paramSet, const struct OH_Huks_Param *params, uint32_t paramCnt)--><!--Device-struct OH_Huks_Result OH_Huks_AddParams(struct OH_Huks_ParamSet *paramSet, const struct OH_Huks_Param *params, uint32_t paramCnt)-End-->
 
@@ -82,7 +82,7 @@ struct OH_Huks_Result OH_Huks_AddParams(struct OH_Huks_ParamSet *paramSet, const
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct OH_Huks_ParamSet](capi-hukstypeapi-oh-huks-paramset.md) \*paramSet | [in,out] 指向要被添加参数的参数集的指针，需要通过[OH_Huks_InitParamSet](capi-native-huks-param-h.md#oh_huks_initparamset)初始化。不能为NULL。 |
+| [struct OH_Huks_ParamSet](capi-hukstypeapi-oh-huks-paramset.md) \*paramSet | [in,out] 指向要被添加参数的参数集的指针，需要通过[OH_Huks_InitParamSet()](capi-native-huks-param-h.md#oh_huks_initparamset)初始化。不能为NULL。 |
 | [const struct OH_Huks_Param](capi-hukstypeapi-oh-huks-param.md) \*params | [in] 指向要添加的参数数组的指针。不能为NULL。 |
 | uint32_t paramCnt | [in] 待添加参数数组的参数个数。 |
 
@@ -100,7 +100,7 @@ struct OH_Huks_Result OH_Huks_BuildParamSet(struct OH_Huks_ParamSet **paramSet)
 
 **描述：**
 
-构造参数集，在调用[OH_Huks_InitParamSet](capi-native-huks-param-h.md#oh_huks_initparamset)初始化参数集和[OH_Huks_AddParams](capi-native-huks-param-h.md#oh_huks_addparams)添加参数操作之后，序列化参数集， 将blob类型的数据拷贝到paramSet结构尾部相邻内存区域。
+构造参数集，在调用[OH_Huks_InitParamSet()](capi-native-huks-param-h.md#oh_huks_initparamset)初始化参数集和[OH_Huks_AddParams()](capi-native-huks-param-h.md#oh_huks_addparams)添加参数操作之后，序列化参数集， 将blob类型的数据拷贝到paramSet结构尾部相邻内存区域。
 
 <!--Device-struct OH_Huks_Result OH_Huks_BuildParamSet(struct OH_Huks_ParamSet **paramSet)--><!--Device-struct OH_Huks_Result OH_Huks_BuildParamSet(struct OH_Huks_ParamSet **paramSet)-End-->
 
@@ -128,7 +128,7 @@ void OH_Huks_FreeParamSet(struct OH_Huks_ParamSet **paramSet)
 
 **描述：**
 
-销毁参数集。销毁由[OH_Huks_InitParamSet](capi-native-huks-param-h.md#oh_huks_initparamset)分配的内存空间。
+销毁参数集。销毁由[OH_Huks_InitParamSet()](capi-native-huks-param-h.md#oh_huks_initparamset)分配的内存空间。
 
 <!--Device-void OH_Huks_FreeParamSet(struct OH_Huks_ParamSet **paramSet)--><!--Device-void OH_Huks_FreeParamSet(struct OH_Huks_ParamSet **paramSet)-End-->
 

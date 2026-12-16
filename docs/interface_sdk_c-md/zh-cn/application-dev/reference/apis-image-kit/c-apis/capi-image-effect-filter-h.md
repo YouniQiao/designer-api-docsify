@@ -44,7 +44,7 @@
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [OH_EffectFilterInfo \*OH_EffectFilterInfo_Create()](#oh_effectfilterinfo_create) | - | 创建OH_EffectFilterInfo实例，调用[OH_EffectFilterInfo_Release](capi-image-effect-filter-h.md#oh_effectfilterinfo_release)进行资源释放。 |
+| [OH_EffectFilterInfo \*OH_EffectFilterInfo_Create()](#oh_effectfilterinfo_create) | - | 创建OH_EffectFilterInfo实例，调用[OH_EffectFilterInfo_Release()](capi-image-effect-filter-h.md#oh_effectfilterinfo_release)进行资源释放。 |
 | [ImageEffect_ErrorCode OH_EffectFilterInfo_SetFilterName(OH_EffectFilterInfo \*info, const char \*name)](#oh_effectfilterinfo_setfiltername) | - | 设置滤镜名。 |
 | [ImageEffect_ErrorCode OH_EffectFilterInfo_GetFilterName(OH_EffectFilterInfo \*info, char \*\*name)](#oh_effectfilterinfo_getfiltername) | - | 获取滤镜名。 |
 | [ImageEffect_ErrorCode OH_EffectFilterInfo_SetSupportedBufferTypes(OH_EffectFilterInfo \*info, uint32_t size, ImageEffect_BufferType \*bufferTypeArray)](#oh_effectfilterinfo_setsupportedbuffertypes) | - | 设置滤镜所支持的内存类型。 |
@@ -52,7 +52,7 @@
 | [ImageEffect_ErrorCode OH_EffectFilterInfo_SetSupportedFormats(OH_EffectFilterInfo \*info, uint32_t size, ImageEffect_Format \*formatArray)](#oh_effectfilterinfo_setsupportedformats) | - | 设置滤镜所支持的像素格式。 |
 | [ImageEffect_ErrorCode OH_EffectFilterInfo_GetSupportedFormats(OH_EffectFilterInfo \*info, uint32_t \*size, ImageEffect_Format \*\*formatArray)](#oh_effectfilterinfo_getsupportedformats) | - | 获取滤镜所支持的像素格式。 |
 | [ImageEffect_ErrorCode OH_EffectFilterInfo_Release(OH_EffectFilterInfo \*info)](#oh_effectfilterinfo_release) | - | 销毁OH_EffectFilterInfo实例。 |
-| [OH_EffectBufferInfo \*OH_EffectBufferInfo_Create()](#oh_effectbufferinfo_create) | - | 创建OH_EffectBufferInfo实例，调用[OH_EffectBufferInfo_Release](capi-image-effect-filter-h.md#oh_effectbufferinfo_release)进行资源释放。 |
+| [OH_EffectBufferInfo \*OH_EffectBufferInfo_Create()](#oh_effectbufferinfo_create) | - | 创建OH_EffectBufferInfo实例，调用[OH_EffectBufferInfo_Release()](capi-image-effect-filter-h.md#oh_effectbufferinfo_release)进行资源释放。 |
 | [ImageEffect_ErrorCode OH_EffectBufferInfo_SetAddr(OH_EffectBufferInfo \*info, void \*addr)](#oh_effectbufferinfo_setaddr) | - | 设置图像内存地址。 |
 | [ImageEffect_ErrorCode OH_EffectBufferInfo_GetAddr(OH_EffectBufferInfo \*info, void \*\*addr)](#oh_effectbufferinfo_getaddr) | - | 获取图像内存地址。 |
 | [ImageEffect_ErrorCode OH_EffectBufferInfo_SetWidth(OH_EffectBufferInfo \*info, int32_t width)](#oh_effectbufferinfo_setwidth) | - | 设置图像宽度。 |
@@ -71,7 +71,7 @@
 | [typedef bool (\*OH_EffectFilterDelegate_Render)(OH_EffectFilter \*filter, OH_EffectBufferInfo \*info, OH_EffectFilterDelegate_PushData pushData)](#oh_effectfilterdelegate_render) | OH_EffectFilterDelegate_Render | 自定义滤镜渲染图像的回调函数。 |
 | [typedef bool (\*OH_EffectFilterDelegate_Save)(OH_EffectFilter \*filter, char \*\*info)](#oh_effectfilterdelegate_save) | OH_EffectFilterDelegate_Save | 自定义滤镜序列化的回调函数，按照JSON格式进行滤镜序列化处理。 |
 | [typedef OH_EffectFilter \*(\*OH_EffectFilterDelegate_Restore)(const char \*info)](#oh_effectfilterdelegate_restore) | OH_EffectFilterDelegate_Restore | 自定义滤镜反序列化的回调函数。 |
-| [OH_EffectFilter \*OH_EffectFilter_Create(const char \*name)](#oh_effectfilter_create) | - | 创建OH_EffectFilter实例，调用[OH_EffectFilter_Release](capi-image-effect-filter-h.md#oh_effectfilter_release)进行资源释放。 |
+| [OH_EffectFilter \*OH_EffectFilter_Create(const char \*name)](#oh_effectfilter_create) | - | 创建OH_EffectFilter实例，调用[OH_EffectFilter_Release()](capi-image-effect-filter-h.md#oh_effectfilter_release)进行资源释放。 |
 | [ImageEffect_ErrorCode OH_EffectFilter_SetValue(OH_EffectFilter \*filter, const char \*key, const ImageEffect_Any \*value)](#oh_effectfilter_setvalue) | - | 设置滤镜参数。 |
 | [ImageEffect_ErrorCode OH_EffectFilter_GetValue(OH_EffectFilter \*filter, const char \*key, ImageEffect_Any \*value)](#oh_effectfilter_getvalue) | - | 获取滤镜参数。 |
 | [ImageEffect_ErrorCode OH_EffectFilter_Register(const OH_EffectFilterInfo \*info, const ImageEffect_FilterDelegate \*delegate)](#oh_effectfilter_register) | - | 注册自定义滤镜。 |
@@ -172,7 +172,7 @@ OH_EffectFilterInfo *OH_EffectFilterInfo_Create()
 
 **描述：**
 
-创建OH_EffectFilterInfo实例，调用[OH_EffectFilterInfo_Release](capi-image-effect-filter-h.md#oh_effectfilterinfo_release)进行资源释放。
+创建OH_EffectFilterInfo实例，调用[OH_EffectFilterInfo_Release()](capi-image-effect-filter-h.md#oh_effectfilterinfo_release)进行资源释放。
 
 <!--Device-OH_EffectFilterInfo *OH_EffectFilterInfo_Create()--><!--Device-OH_EffectFilterInfo *OH_EffectFilterInfo_Create()-End-->
 
@@ -400,7 +400,7 @@ OH_EffectBufferInfo *OH_EffectBufferInfo_Create()
 
 **描述：**
 
-创建OH_EffectBufferInfo实例，调用[OH_EffectBufferInfo_Release](capi-image-effect-filter-h.md#oh_effectbufferinfo_release)进行资源释放。
+创建OH_EffectBufferInfo实例，调用[OH_EffectBufferInfo_Release()](capi-image-effect-filter-h.md#oh_effectbufferinfo_release)进行资源释放。
 
 <!--Device-OH_EffectBufferInfo *OH_EffectBufferInfo_Create()--><!--Device-OH_EffectBufferInfo *OH_EffectBufferInfo_Create()-End-->
 
@@ -938,7 +938,7 @@ OH_EffectFilter *OH_EffectFilter_Create(const char *name)
 
 **描述：**
 
-创建OH_EffectFilter实例，调用[OH_EffectFilter_Release](capi-image-effect-filter-h.md#oh_effectfilter_release)进行资源释放。
+创建OH_EffectFilter实例，调用[OH_EffectFilter_Release()](capi-image-effect-filter-h.md#oh_effectfilter_release)进行资源释放。
 
 <!--Device-OH_EffectFilter *OH_EffectFilter_Create(const char *name)--><!--Device-OH_EffectFilter *OH_EffectFilter_Create(const char *name)-End-->
 

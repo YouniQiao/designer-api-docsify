@@ -2661,6 +2661,85 @@ setSpeed(speed: number): void
 audioRenderer.setSpeed(1.5);
 ```
 
+## setSystemFadeInEnabled
+
+```TypeScript
+setSystemFadeInEnabled(enabled: boolean): void
+```
+
+在系统音频焦点被暂停后恢复播放场景下，用于启用或禁用音频流的系统淡入效果。
+
+当音频流因焦点被抢占而暂停、焦点恢复后继续播放时，系统淡入效果会使音量从0渐变至目标音量。
+
+默认值为true（启用）。应用进程重启后，状态重置为默认值。
+
+> **说明：** 
+> 
+> - 必须在[start](#start)之前调用此接口。
+> - 本接口仅在本音频流作为被打断方时调用才生效，用于控制本音频流自身的淡入效果，禁用后本音频流恢复播放时不会产生淡入效果。
+> - 如果同时调用了本接口和[setSystemFadeInEnabled](arkts-audio-audio-audiosessionmanager-i.md#setsystemfadeinenabled)，则本接口的设置优先生效。
+> - 如果应用已调用[setVolumeWithRamp](#setvolumewithramp)，则无论此设置为何值，系统淡入效果均自动禁用。
+> - 是否支持淡入特性由系统决定。对于系统不支持的场景，即使将enabled设为true也无法启用该特性。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-AudioRenderer-setSystemFadeInEnabled(enabled: boolean): void--><!--Device-AudioRenderer-setSystemFadeInEnabled(enabled: boolean): void-End-->
+
+**系统能力：** SystemCapability.Multimedia.Audio.Renderer
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| enabled | boolean | 是 | 表示是否启用系统淡入效果。true表示启用，false表示禁用，默认为true。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [6800103](../errorcode-audio.md#6800103-状态不支持) | State error. Operation is not permitted at current state. Possible causes: <br>1. The current audio stream is running; <br>2. The current stream type does not support the fade-in effect. |
+
+## setSystemFadeOutEnabled
+
+```TypeScript
+setSystemFadeOutEnabled(enabled: boolean): void
+```
+
+在系统音频焦点被打断、音频流暂停等场景下，用于启用或禁用音频流的系统淡出效果。
+
+当音频焦点被打断时，系统淡出效果会使音量从当前值渐变到0。
+
+默认值为true（启用）。应用进程重启后，状态重置为默认值。
+
+> **说明：** 
+> - 必须在[start](#start)之前调用此接口。
+> - 本接口仅在本音频流作为打断方时调用才生效，用于控制被打断方的淡出效果，禁用后被打断方不会产生淡出效果。
+> - 如果同时调用了本接口和[setSystemFadeOutEnabled](arkts-audio-audio-audiosessionmanager-i.md#setsystemfadeoutenabled)，则本接口的设置优先生效。
+> - 如果应用已调用[setVolumeWithRamp](#setvolumewithramp)，则无论此设置为何值，系统淡出效果均自动禁用。
+> - 是否支持淡出特性由系统决定。对于系统不支持的场景，即使将enabled设为true也无法启用该特性。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-AudioRenderer-setSystemFadeOutEnabled(enabled: boolean): void--><!--Device-AudioRenderer-setSystemFadeOutEnabled(enabled: boolean): void-End-->
+
+**系统能力：** SystemCapability.Multimedia.Audio.Renderer
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| enabled | boolean | 是 | 表示是否启用系统淡出效果。true表示启用，false表示禁用，默认为true。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [6800103](../errorcode-audio.md#6800103-状态不支持) | State error. Operation is not permitted at current state. Possible causes: <br>1. The current audio stream is running; <br>2. The current stream type does not support the fade-out effect. |
+
 ## setVolume
 
 ```TypeScript

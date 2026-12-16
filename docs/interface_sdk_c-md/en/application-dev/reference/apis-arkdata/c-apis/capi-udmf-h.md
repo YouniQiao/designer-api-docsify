@@ -112,9 +112,9 @@ Defines the APIs, data structs, and enums for accessing the UDMF. If the paramet
 | [int OH_UdmfOptions_SetVisibility(OH_UdmfOptions\* pThis, Udmf_Visibility visibility)](#oh_udmfoptions_setvisibility) | - | Set visibility value to [OH_UdmfOptions](capi-udmf-oh-udmfoptions.md). |
 | [OH_UDMF_Summary \*OH_UDMF_CreateSummary(void)](#oh_udmf_createsummary) | - | Creates an [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md) instance. |
 | [void OH_UDMF_DestroySummary(OH_UDMF_Summary \*summary)](#oh_udmf_destroysummary) | - | Destroy the heap memory pointed to by the pointer of [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md). Note that this function cannot be called repeatedly for the same pointer. |
-| [int OH_UDMF_GetSummaryOverviewTypes(const OH_UDMF_Summary \*summary, const char \*const \*\*types, int64_t \*count)](#oh_udmf_getsummaryoverviewtypes) | - | Gets all data types in the overview of an [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md) instance.<br> The returned array and strings are owned by summary. The caller must not modify or free them. They remain valid until summary is destroyed by [OH_UDMF_DestroySummary](capi-udmf-h.md#oh_udmf_destroysummary). Each returned data type is a non-empty NUL-terminated UTF-8 string. The order of the returned data types is unspecified. If the overview is empty, *types is nullptr and *count is 0. |
+| [int OH_UDMF_GetSummaryOverviewTypes(const OH_UDMF_Summary \*summary, const char \*const \*\*types, int64_t \*count)](#oh_udmf_getsummaryoverviewtypes) | - | Gets all data types in the overview of an [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md) instance.<br> The returned array and strings are owned by summary. The caller must not modify or free them. They remain valid until summary is destroyed by [OH_UDMF_DestroySummary()](capi-udmf-h.md#oh_udmf_destroysummary). Each returned data type is a non-empty NUL-terminated UTF-8 string. The order of the returned data types is unspecified. If the overview is empty, *types is nullptr and *count is 0. |
 | [int OH_UDMF_GetSummaryOverviewSize(const OH_UDMF_Summary \*summary, const char \*type, int64_t \*dataSize)](#oh_udmf_getsummaryoverviewsize) | - | Gets the data size associated with a data type in the overview of an [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md) instance. |
-| [int OH_UDMF_GetSummaryFilenameExtensions(const OH_UDMF_Summary \*summary, const char \*const \*\*filenameExtensions, int64_t \*count)](#oh_udmf_getsummaryfilenameextensions) | - | Gets all file name extensions in an [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md) instance.<br> Each returned extension includes the leading period and uses lowercase ASCII letters, and is a non-empty NUL-terminated string. The returned array and strings are owned by summary. The caller must not modify or free them. They remain valid until summary is destroyed by [OH_UDMF_DestroySummary](capi-udmf-h.md#oh_udmf_destroysummary) or until the summary is populated again successfully. If no valid file name extension is available, *filenameExtensions is nullptr and *count is 0. |
+| [int OH_UDMF_GetSummaryFilenameExtensions(const OH_UDMF_Summary \*summary, const char \*const \*\*filenameExtensions, int64_t \*count)](#oh_udmf_getsummaryfilenameextensions) | - | Gets all file name extensions in an [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md) instance.<br> Each returned extension includes the leading period and uses lowercase ASCII letters, and is a non-empty NUL-terminated string. The returned array and strings are owned by summary. The caller must not modify or free them. They remain valid until summary is destroyed by [OH_UDMF_DestroySummary()](capi-udmf-h.md#oh_udmf_destroysummary) or until the summary is populated again successfully. If no valid file name extension is available, *filenameExtensions is nullptr and *count is 0. |
 | [int OH_Udmf_GetUnifiedData(const char\* key, Udmf_Intention intention, OH_UdmfData\* unifiedData)](#oh_udmf_getunifieddata) | - | Get [OH_UdmfData](capi-udmf-oh-udmfdata.md) data from udmf database. |
 | [int OH_Udmf_GetUnifiedDataByOptions(OH_UdmfOptions\* options, OH_UdmfData\*\* dataArray, unsigned int\* dataSize)](#oh_udmf_getunifieddatabyoptions) | - | Get [OH_UdmfData](capi-udmf-oh-udmfdata.md) data array from udmf database by intention. |
 | [int OH_Udmf_SetUnifiedData(Udmf_Intention intention, OH_UdmfData\* unifiedData, char\* key, unsigned int keyLen)](#oh_udmf_setunifieddata) | - | Set [OH_UdmfData](capi-udmf-oh-udmfdata.md) data to database. |
@@ -601,7 +601,7 @@ Defines a callback function used to obtain data by type.
 
 | Parameter | Description |
 | -- | -- |
-| void\* context | Pointer to the context set by [OH_UdmfRecordProvider_SetData](capi-udmf-h.md#oh_udmfrecordprovider_setdata). |
+| void\* context | Pointer to the context set by [OH_UdmfRecordProvider_SetData()](capi-udmf-h.md#oh_udmfrecordprovider_setdata). |
 | const char\* type | Pointer to the type of data to obtain. For details, see [udmf_meta.h](capi-udmf-meta-h.md). |
 
 **Returns**:
@@ -2260,18 +2260,18 @@ Creates an [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md) instance.
 
 **Since**: 26.0.1
 
-**Resource release**: [OH_UDMF_DestroySummary](#oh_udmf_destroysummary)
+**Resource release**: [OH_UDMF_DestroySummary()](#oh_udmf_destroysummary)
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [OH_UDMF_Summary \*](capi-udmf-oh-udmf-summary.md) | Returns a pointer to the [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md) instance created if the operation is successful. The caller owns the returned instance and must release it by calling [OH_UDMF_DestroySummary](capi-udmf-h.md#oh_udmf_destroysummary) when it is no longer needed. <br>Returns nullptr if the memory is insufficient. |
+| [OH_UDMF_Summary \*](capi-udmf-oh-udmf-summary.md) | Returns a pointer to the [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md) instance created if the operation is successful. The caller owns the returned instance and must release it by calling [OH_UDMF_DestroySummary()](capi-udmf-h.md#oh_udmf_destroysummary) when it is no longer needed. <br>Returns nullptr if the memory is insufficient. |
 
 **Reference**:
 
 [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md)
-[OH_UDMF_DestroySummary](capi-udmf-h.md#oh_udmf_destroysummary)
+[OH_UDMF_DestroySummary()](capi-udmf-h.md#oh_udmf_destroysummary)
 
 
 ### OH_UDMF_DestroySummary()
@@ -2294,12 +2294,12 @@ Destroy the heap memory pointed to by the pointer of [OH_UDMF_Summary](capi-udmf
 
 | Parameter | Description |
 | -- | -- |
-| [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md) \*summary | [in] Represents a pointer to an instance of [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md). This instance must be a valid instance created by [OH_UDMF_CreateSummary](capi-udmf-h.md#oh_udmf_createsummary). The pointer must not be NULL. |
+| [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md) \*summary | [in] Represents a pointer to an instance of [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md). This instance must be a valid instance created by [OH_UDMF_CreateSummary()](capi-udmf-h.md#oh_udmf_createsummary). The pointer must not be NULL. |
 
 **Reference**:
 
 [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md)
-[OH_UDMF_CreateSummary](capi-udmf-h.md#oh_udmf_createsummary)
+[OH_UDMF_CreateSummary()](capi-udmf-h.md#oh_udmf_createsummary)
 
 
 ### OH_UDMF_GetSummaryOverviewTypes()
@@ -2310,7 +2310,7 @@ int OH_UDMF_GetSummaryOverviewTypes(const OH_UDMF_Summary *summary, const char *
 
 **Description**
 
-Gets all data types in the overview of an [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md) instance.<br> The returned array and strings are owned by summary. The caller must not modify or free them. They remain valid until summary is destroyed by [OH_UDMF_DestroySummary](capi-udmf-h.md#oh_udmf_destroysummary). Each returned data type is a non-empty NUL-terminated UTF-8 string. The order of the returned data types is unspecified. If the overview is empty, *types is nullptr and *count is 0.
+Gets all data types in the overview of an [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md) instance.<br> The returned array and strings are owned by summary. The caller must not modify or free them. They remain valid until summary is destroyed by [OH_UDMF_DestroySummary()](capi-udmf-h.md#oh_udmf_destroysummary). Each returned data type is a non-empty NUL-terminated UTF-8 string. The order of the returned data types is unspecified. If the overview is empty, *types is nullptr and *count is 0.
 
 <!--Device-int OH_UDMF_GetSummaryOverviewTypes(const OH_UDMF_Summary *summary, const char *const **types, int64_t *count)--><!--Device-int OH_UDMF_GetSummaryOverviewTypes(const OH_UDMF_Summary *summary, const char *const **types, int64_t *count)-End-->
 
@@ -2323,7 +2323,7 @@ Gets all data types in the overview of an [OH_UDMF_Summary](capi-udmf-oh-udmf-su
 | Parameter | Description |
 | -- | -- |
 | [const OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md) \*summary | [in] Represents a pointer to an [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md) instance. The pointer must not be NULL. |
-| const char \*const \*\*types | [out] Represents the output array of data types. Each element is a non-empty NUL-terminated UTF-8 string. This parameter becomes invalid after the [OH_UDMF_DestroySummary](capi-udmf-h.md#oh_udmf_destroysummary) method is called. The pointer must not be NULL. If this function returns any value other than [UDMF_E_OK](capi-udmf-err-code-h.md#udmf_errcode), *types is unchanged. |
+| const char \*const \*\*types | [out] Represents the output array of data types. Each element is a non-empty NUL-terminated UTF-8 string. This parameter becomes invalid after the [OH_UDMF_DestroySummary()](capi-udmf-h.md#oh_udmf_destroysummary) method is called. The pointer must not be NULL. If this function returns any value other than [UDMF_E_OK](capi-udmf-err-code-h.md#udmf_errcode), *types is unchanged. |
 | int64_t \*count | [out] Represents the number of data types in the output array. The value is a non-negative integer within the range of int64_t and is 0 when the overview is empty. The pointer must not be NULL. If this function returns any value other than [UDMF_E_OK](capi-udmf-err-code-h.md#udmf_errcode), *count is unchanged. |
 
 **Returns**:
@@ -2335,7 +2335,7 @@ Gets all data types in the overview of an [OH_UDMF_Summary](capi-udmf-oh-udmf-su
 **Reference**:
 
 [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md)
-[OH_UDMF_GetSummaryOverviewSize](capi-udmf-h.md#oh_udmf_getsummaryoverviewsize)
+[OH_UDMF_GetSummaryOverviewSize()](capi-udmf-h.md#oh_udmf_getsummaryoverviewsize)
 [Udmf_ErrCode](capi-udmf-err-code-h.md#udmf_errcode)
 
 
@@ -2372,7 +2372,7 @@ Gets the data size associated with a data type in the overview of an [OH_UDMF_Su
 **Reference**:
 
 [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md)
-[OH_UDMF_GetSummaryOverviewTypes](capi-udmf-h.md#oh_udmf_getsummaryoverviewtypes)
+[OH_UDMF_GetSummaryOverviewTypes()](capi-udmf-h.md#oh_udmf_getsummaryoverviewtypes)
 [Udmf_ErrCode](capi-udmf-err-code-h.md#udmf_errcode)
 
 
@@ -2384,7 +2384,7 @@ int OH_UDMF_GetSummaryFilenameExtensions(const OH_UDMF_Summary *summary, const c
 
 **Description**
 
-Gets all file name extensions in an [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md) instance.<br> Each returned extension includes the leading period and uses lowercase ASCII letters, and is a non-empty NUL-terminated string. The returned array and strings are owned by summary. The caller must not modify or free them. They remain valid until summary is destroyed by [OH_UDMF_DestroySummary](capi-udmf-h.md#oh_udmf_destroysummary) or until the summary is populated again successfully. If no valid file name extension is available, *filenameExtensions is nullptr and *count is 0.
+Gets all file name extensions in an [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md) instance.<br> Each returned extension includes the leading period and uses lowercase ASCII letters, and is a non-empty NUL-terminated string. The returned array and strings are owned by summary. The caller must not modify or free them. They remain valid until summary is destroyed by [OH_UDMF_DestroySummary()](capi-udmf-h.md#oh_udmf_destroysummary) or until the summary is populated again successfully. If no valid file name extension is available, *filenameExtensions is nullptr and *count is 0.
 
 <!--Device-int OH_UDMF_GetSummaryFilenameExtensions(const OH_UDMF_Summary *summary, const char *const **filenameExtensions, int64_t *count)--><!--Device-int OH_UDMF_GetSummaryFilenameExtensions(const OH_UDMF_Summary *summary, const char *const **filenameExtensions, int64_t *count)-End-->
 
@@ -2397,7 +2397,7 @@ Gets all file name extensions in an [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.
 | Parameter | Description |
 | -- | -- |
 | [const OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md) \*summary | [in] Represents a pointer to an [OH_UDMF_Summary](capi-udmf-oh-udmf-summary.md) instance. The pointer must not be NULL. |
-| const char \*const \*\*filenameExtensions | [out] Represents the output array of file name extensions. Each element is a non-empty NUL-terminated ASCII string. This parameter becomes invalid after the [OH_UDMF_DestroySummary](capi-udmf-h.md#oh_udmf_destroysummary) method is called. The pointer must not be NULL. If this function returns any value other than [UDMF_E_OK](capi-udmf-err-code-h.md#udmf_errcode), *filenameExtensions is unchanged. |
+| const char \*const \*\*filenameExtensions | [out] Represents the output array of file name extensions. Each element is a non-empty NUL-terminated ASCII string. This parameter becomes invalid after the [OH_UDMF_DestroySummary()](capi-udmf-h.md#oh_udmf_destroysummary) method is called. The pointer must not be NULL. If this function returns any value other than [UDMF_E_OK](capi-udmf-err-code-h.md#udmf_errcode), *filenameExtensions is unchanged. |
 | int64_t \*count | [out] Represents the number of file name extensions in the output array. The value is a non-negative integer within the range of int64_t and is 0 when no file name extension is available. The pointer must not be NULL. If this function returns any value other than [UDMF_E_OK](capi-udmf-err-code-h.md#udmf_errcode), *count is unchanged. |
 
 **Returns**:
@@ -2468,7 +2468,7 @@ Get [OH_UdmfData](capi-udmf-oh-udmfdata.md) data array from udmf database by int
 | Parameter | Description |
 | -- | -- |
 | [OH_UdmfOptions](capi-udmf-oh-udmfoptions.md)\* options | Represents a pointer to an instance of [OH_UdmfOptions](capi-udmf-oh-udmfoptions.md). |
-| [OH_UdmfData](capi-udmf-oh-udmfdata.md)\*\* dataArray | Represents output params of [OH_UdmfData](capi-udmf-oh-udmfdata.md). It should be accessed using [OH_UDMF_GetDataElementAt](capi-udmf-h.md#oh_udmf_getdataelementat) to retrieve elements by index. This pointer needs to be released using the [OH_Udmf_DestroyDataArray](capi-udmf-h.md#oh_udmf_destroydataarray) function. |
+| [OH_UdmfData](capi-udmf-oh-udmfdata.md)\*\* dataArray | Represents output params of [OH_UdmfData](capi-udmf-oh-udmfdata.md). It should be accessed using [OH_UDMF_GetDataElementAt()](capi-udmf-h.md#oh_udmf_getdataelementat) to retrieve elements by index. This pointer needs to be released using the [OH_Udmf_DestroyDataArray()](capi-udmf-h.md#oh_udmf_destroydataarray) function. |
 | unsigned int\* dataSize | Represents the data count of output params. |
 
 **Returns**:
@@ -2609,7 +2609,7 @@ Delete [OH_UdmfData](capi-udmf-oh-udmfdata.md) data of database with options.
 | Parameter | Description |
 | -- | -- |
 | [OH_UdmfOptions](capi-udmf-oh-udmfoptions.md)\* options | Represents a pointer to an instance of [OH_UdmfOptions](capi-udmf-oh-udmfoptions.md). |
-| [OH_UdmfData](capi-udmf-oh-udmfdata.md)\*\* dataArray | Represents output params of [OH_UdmfData](capi-udmf-oh-udmfdata.md). It should be accessed using [OH_UDMF_GetDataElementAt](capi-udmf-h.md#oh_udmf_getdataelementat) to retrieve elements by index. This pointer needs to be released using the [OH_Udmf_DestroyDataArray](capi-udmf-h.md#oh_udmf_destroydataarray) function. |
+| [OH_UdmfData](capi-udmf-oh-udmfdata.md)\*\* dataArray | Represents output params of [OH_UdmfData](capi-udmf-oh-udmfdata.md). It should be accessed using [OH_UDMF_GetDataElementAt()](capi-udmf-h.md#oh_udmf_getdataelementat) to retrieve elements by index. This pointer needs to be released using the [OH_Udmf_DestroyDataArray()](capi-udmf-h.md#oh_udmf_destroydataarray) function. |
 | unsigned int\* dataSize | Represents the data count of output params. |
 
 **Returns**:

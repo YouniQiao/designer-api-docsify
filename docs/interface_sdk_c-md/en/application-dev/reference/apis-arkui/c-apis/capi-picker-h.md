@@ -52,8 +52,8 @@ Defines **Picker** node types for **NativeNode** APIs, which support various pic
 | [void OH_ArkUI_TextCascadePickerRangeContentArray_Destroy(ArkUI_TextCascadePickerRangeContentArray\* handle)](#oh_arkui_textcascadepickerrangecontentarray_destroy) | Destroys the **ArkUI_TextCascadePickerRangeContentArray** array object. This API must be used in pair with **<br>OH_ArkUI_TextCascadePickerRangeContentArray_Create** to release the created array object resources. |
 | [ArkUI_PickerIndicatorStyle\* OH_ArkUI_PickerIndicatorStyle_Create(ArkUI_PickerIndicatorType type)](#oh_arkui_pickerindicatorstyle_create) | Creates a style instance of the selected item indicator, which is used to highlight the option currently selected by the user and improve the user interaction experience. After creation, you must call **<br>OH_ArkUI_PickerIndicatorStyle_Dispose** to release resources after use; otherwise, a memory leak occurs. |
 | [void OH_ArkUI_PickerIndicatorStyle_Dispose(ArkUI_PickerIndicatorStyle\* style)](#oh_arkui_pickerindicatorstyle_dispose) | Disposes of the style instance of the selected item indicator. This API must be used in pair with **<br>OH_ArkUI_PickerIndicatorStyle_Create** to release the created style instance resources. |
-| [ArkUI_PickerComponentTextStyle\* OH_ArkUI_PickerComponentTextStyle_Create(void)](#oh_arkui_pickercomponenttextstyle_create) | Creates a text style instance of the Selector component. Destroy the instance by calling [OH_ArkUI_PickerComponentTextStyle_Dispose](capi-picker-h.md#oh_arkui_pickercomponenttextstyle_dispose). |
-| [void OH_ArkUI_PickerComponentTextStyle_Dispose(ArkUI_PickerComponentTextStyle\* style)](#oh_arkui_pickercomponenttextstyle_dispose) | Destroys a text style instance of the selector component. This parameter must be used in pairs with [OH_ArkUI_PickerComponentTextStyle_Create](capi-picker-h.md#oh_arkui_pickercomponenttextstyle_create). Otherwise, memory leakage may occur. |
+| [ArkUI_PickerComponentTextStyle\* OH_ArkUI_PickerComponentTextStyle_Create(void)](#oh_arkui_pickercomponenttextstyle_create) | Creates a text style instance of the Selector component. Destroy the instance by calling [OH_ArkUI_PickerComponentTextStyle_Dispose()](capi-picker-h.md#oh_arkui_pickercomponenttextstyle_dispose). |
+| [void OH_ArkUI_PickerComponentTextStyle_Dispose(ArkUI_PickerComponentTextStyle\* style)](#oh_arkui_pickercomponenttextstyle_dispose) | Destroys a text style instance of the selector component. This parameter must be used in pairs with [OH_ArkUI_PickerComponentTextStyle_Create()](capi-picker-h.md#oh_arkui_pickercomponenttextstyle_create). Otherwise, memory leakage may occur. |
 | [ArkUI_ErrorCode OH_ArkUI_PickerComponentTextStyle_SetColor(ArkUI_PickerComponentTextStyle\* style, uint32_t color)](#oh_arkui_pickercomponenttextstyle_setcolor) | Sets the font color for the Selector component text style. |
 | [ArkUI_ErrorCode OH_ArkUI_PickerComponentTextStyle_SetFontSize(ArkUI_PickerComponentTextStyle\* style, float fontSize)](#oh_arkui_pickercomponenttextstyle_setfontsize) | Sets the font size for the Selector component text style. |
 | [ArkUI_ErrorCode OH_ArkUI_PickerComponentTextStyle_SetFontWeight(ArkUI_PickerComponentTextStyle\* style, ArkUI_FontWeight fontWeight)](#oh_arkui_pickercomponenttextstyle_setfontweight) | Sets the font weight for the Selector component text style. |
@@ -170,7 +170,7 @@ Creates an **ArkUI_TextPickerRangeContentArray** array object, which is used to 
 
 **Since**: 19
 
-**Resource release**: [OH_ArkUI_TextPickerRangeContentArray_Destroy](#oh_arkui_textpickerrangecontentarray_destroy)
+**Resource release**: [OH_ArkUI_TextPickerRangeContentArray_Destroy()](#oh_arkui_textpickerrangecontentarray_destroy)
 
 **Parameters**:
 
@@ -252,7 +252,7 @@ Destroys the **ArkUI_TextPickerRangeContentArray** array object. This API must b
 
 | Parameter | Description |
 | -- | -- |
-| [ArkUI_TextPickerRangeContentArray](capi-arkui-nativemodule-arkui-textpickerrangecontentarray.md)\* handle | Pointer to the **ArkUI_TextPickerRangeContentArray** array. After this call, <b>handle</b> must not be used. Do not pass pointers that were not returned by [OH_ArkUI_TextPickerRangeContentArray_Create](capi-picker-h.md#oh_arkui_textpickerrangecontentarray_create). |
+| [ArkUI_TextPickerRangeContentArray](capi-arkui-nativemodule-arkui-textpickerrangecontentarray.md)\* handle | Pointer to the **ArkUI_TextPickerRangeContentArray** array. After this call, <b>handle</b> must not be used. Do not pass pointers that were not returned by [OH_ArkUI_TextPickerRangeContentArray_Create()](capi-picker-h.md#oh_arkui_textpickerrangecontentarray_create). |
 
 ### OH_ArkUI_TextCascadePickerRangeContentArray_Create()
 
@@ -270,7 +270,7 @@ Creates an **ArkUI_TextCascadePickerRangeContentArray** array object, which is u
 
 **Since**: 19
 
-**Resource release**: [OH_ArkUI_TextCascadePickerRangeContentArray_Destroy](#oh_arkui_textcascadepickerrangecontentarray_destroy)
+**Resource release**: [OH_ArkUI_TextCascadePickerRangeContentArray_Destroy()](#oh_arkui_textcascadepickerrangecontentarray_destroy)
 
 **Parameters**:
 
@@ -352,7 +352,7 @@ Destroys the **ArkUI_TextCascadePickerRangeContentArray** array object. This API
 
 | Parameter | Description |
 | -- | -- |
-| [ArkUI_TextCascadePickerRangeContentArray](capi-arkui-nativemodule-arkui-textcascadepickerrangecontentarray.md)\* handle | Pointer to the  **ArkUI_TextCascadePickerRangeContentArray** array. After this call, <b>handle</b> must not be used. Do not pass pointers that were not returned by [OH_ArkUI_TextCascadePickerRangeContentArray_Create](capi-picker-h.md#oh_arkui_textcascadepickerrangecontentarray_create). Do not call [OH_ArkUI_TextCascadePickerRangeContentArray_Destroy](capi-picker-h.md#oh_arkui_textcascadepickerrangecontentarray_destroy) on a <b>child</b> while it is still stored in a parent's {@code children}. |
+| [ArkUI_TextCascadePickerRangeContentArray](capi-arkui-nativemodule-arkui-textcascadepickerrangecontentarray.md)\* handle | Pointer to the  **ArkUI_TextCascadePickerRangeContentArray** array. After this call, <b>handle</b> must not be used. Do not pass pointers that were not returned by [OH_ArkUI_TextCascadePickerRangeContentArray_Create()](capi-picker-h.md#oh_arkui_textcascadepickerrangecontentarray_create). Do not call [OH_ArkUI_TextCascadePickerRangeContentArray_Destroy()](capi-picker-h.md#oh_arkui_textcascadepickerrangecontentarray_destroy) on a <b>child</b> while it is still stored in a parent's {@code children}. |
 
 ### OH_ArkUI_PickerIndicatorStyle_Create()
 
@@ -412,7 +412,7 @@ ArkUI_PickerComponentTextStyle* OH_ArkUI_PickerComponentTextStyle_Create(void)
 
 **Description**
 
-Creates a text style instance of the Selector component. Destroy the instance by calling [OH_ArkUI_PickerComponentTextStyle_Dispose](capi-picker-h.md#oh_arkui_pickercomponenttextstyle_dispose).
+Creates a text style instance of the Selector component. Destroy the instance by calling [OH_ArkUI_PickerComponentTextStyle_Dispose()](capi-picker-h.md#oh_arkui_pickercomponenttextstyle_dispose).
 
 <!--Device-ArkUI_PickerComponentTextStyle* OH_ArkUI_PickerComponentTextStyle_Create(void)--><!--Device-ArkUI_PickerComponentTextStyle* OH_ArkUI_PickerComponentTextStyle_Create(void)-End-->
 
@@ -420,7 +420,7 @@ Creates a text style instance of the Selector component. Destroy the instance by
 
 **Since**: 26.1.0
 
-**Resource release**: [OH_ArkUI_PickerComponentTextStyle_Dispose](#oh_arkui_pickercomponenttextstyle_dispose)
+**Resource release**: [OH_ArkUI_PickerComponentTextStyle_Dispose()](#oh_arkui_pickercomponenttextstyle_dispose)
 
 **Returns**:
 
@@ -436,7 +436,7 @@ void OH_ArkUI_PickerComponentTextStyle_Dispose(ArkUI_PickerComponentTextStyle* s
 
 **Description**
 
-Destroys a text style instance of the selector component. This parameter must be used in pairs with [OH_ArkUI_PickerComponentTextStyle_Create](capi-picker-h.md#oh_arkui_pickercomponenttextstyle_create). Otherwise, memory leakage may occur.
+Destroys a text style instance of the selector component. This parameter must be used in pairs with [OH_ArkUI_PickerComponentTextStyle_Create()](capi-picker-h.md#oh_arkui_pickercomponenttextstyle_create). Otherwise, memory leakage may occur.
 
 <!--Device-void OH_ArkUI_PickerComponentTextStyle_Dispose(ArkUI_PickerComponentTextStyle* style)--><!--Device-void OH_ArkUI_PickerComponentTextStyle_Dispose(ArkUI_PickerComponentTextStyle* style)-End-->
 

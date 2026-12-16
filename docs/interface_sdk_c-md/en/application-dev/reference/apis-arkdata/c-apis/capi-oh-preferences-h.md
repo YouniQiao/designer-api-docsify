@@ -25,7 +25,7 @@ Provides APIs and structs for accessing the **Preferences** object.
 | Name | typedef keyword | Description |
 | -- | -- | -- |
 | [typedef void (\*OH_PreferencesDataObserver)(void \*context, const OH_PreferencesPair \*pairs, uint32_t count)](#oh_preferencesdataobserver) | OH_PreferencesDataObserver | Defines a struct for the callback for data changes. |
-| [OH_Preferences \*OH_Preferences_Open(OH_PreferencesOption \*option, int \*errCode)](#oh_preferences_open) | - | Opens a **Preferences** instance and creates a pointer to it. If this pointer is no longer required, use [OH_Preferences_Close](capi-oh-preferences-h.md#oh_preferences_close) to close the instance. |
+| [OH_Preferences \*OH_Preferences_Open(OH_PreferencesOption \*option, int \*errCode)](#oh_preferences_open) | - | Opens a **Preferences** instance and creates a pointer to it. If this pointer is no longer required, use [OH_Preferences_Close()](capi-oh-preferences-h.md#oh_preferences_close) to close the instance. |
 | [int OH_Preferences_Close(OH_Preferences \*preference)](#oh_preferences_close) | - | Closes a **Preferences** instance. |
 | [int OH_Preferences_DeletePreferences(OH_PreferencesOption \*option)](#oh_preferences_deletepreferences) | - | Deletes the specified **Preferences** object. |
 | [int OH_Preferences_GetInt(OH_Preferences \*preference, const char \*key, int \*value)](#oh_preferences_getint) | - | Obtains an integer corresponding to the specified key in a **Preferences** instance. |
@@ -87,7 +87,7 @@ OH_Preferences *OH_Preferences_Open(OH_PreferencesOption *option, int *errCode)
 
 **Description**
 
-Opens a **Preferences** instance and creates a pointer to it. If this pointer is no longer required, use [OH_Preferences_Close](capi-oh-preferences-h.md#oh_preferences_close) to close the instance.
+Opens a **Preferences** instance and creates a pointer to it. If this pointer is no longer required, use [OH_Preferences_Close()](capi-oh-preferences-h.md#oh_preferences_close) to close the instance.
 
 <!--Device-OH_Preferences *OH_Preferences_Open(OH_PreferencesOption *option, int *errCode)--><!--Device-OH_Preferences *OH_Preferences_Open(OH_PreferencesOption *option, int *errCode)-End-->
 
@@ -271,7 +271,7 @@ Obtains a string corresponding to the specified key in a **Preferences** instanc
 | -- | -- |
 | [OH_Preferences](capi-preferences-oh-preferences.md) \*preference | Pointer to the [OH_Preferences](capi-preferences-oh-preferences.md) instance. |
 | const char \*key | Pointer to the key of the value to obtain. |
-| char \*\*value | Double pointer to the string obtained. If the string is not required, you can use [OH_Preferences_FreeString](capi-oh-preferences-h.md#oh_preferences_freestring) to free the string (release the memory occupied by the string). |
+| char \*\*value | Double pointer to the string obtained. If the string is not required, you can use [OH_Preferences_FreeString()](capi-oh-preferences-h.md#oh_preferences_freestring) to free the string (release the memory occupied by the string). |
 | uint32_t \*valueLen | Pointer to the length of the string obtained. |
 
 **Returns**:
@@ -645,7 +645,7 @@ Obtains all the values from the **Preferences** object.
 | Parameter | Description |
 | -- | -- |
 | [OH_Preferences](capi-preferences-oh-preferences.md) \*preference | Pointer to the target [OH_Preferences](capi-preferences-oh-preferences.md) instance. |
-| [OH_PreferencesPair](capi-preferences-oh-preferencespair.md) \*\*pairs | Pointer to the KV data to obtain. When the KV data is no longer needed, call [OH_Preferences_FreeString](capi-oh-preferences-h.md#oh_preferences_freestring) to free the memory. |
+| [OH_PreferencesPair](capi-preferences-oh-preferencespair.md) \*\*pairs | Pointer to the KV data to obtain. When the KV data is no longer needed, call [OH_Preferences_FreeString()](capi-oh-preferences-h.md#oh_preferences_freestring) to free the memory. |
 | uint32_t \*count | Pointer to the count of all obtained values. |
 
 **Returns**:

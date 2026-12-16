@@ -34,10 +34,10 @@ Declare audio routing manager related interfaces.<br> This file interface is use
 | [OH_AudioCommon_Result OH_AudioRoutingManager_GetPreferredInputDevice(OH_AudioRoutingManager \*audioRoutingManager, OH_AudioStream_SourceType sourceType, OH_AudioDeviceDescriptorArray \*\*audioDeviceDescriptorArray)](#oh_audioroutingmanager_getpreferredinputdevice) | - | Get preferred input devices by audio source type. |
 | [OH_AudioCommon_Result OH_AudioRoutingManager_RegisterDeviceChangeCallback(OH_AudioRoutingManager \*audioRoutingManager, OH_AudioDevice_Flag deviceFlag, OH_AudioRoutingManager_OnDeviceChangedCallback callback)](#oh_audioroutingmanager_registerdevicechangecallback) | - | Register the device change callback of the audio routing manager. |
 | [OH_AudioCommon_Result OH_AudioRoutingManager_UnregisterDeviceChangeCallback(OH_AudioRoutingManager \*audioRoutingManager, OH_AudioRoutingManager_OnDeviceChangedCallback callback)](#oh_audioroutingmanager_unregisterdevicechangecallback) | - | Unregister the device change callback of the audio routing manager. |
-| [OH_AudioCommon_Result OH_AudioRoutingManager_RegisterPreferredOutputDevicesChangeCallback(OH_AudioRoutingManager \*audioRoutingManager, OH_AudioStream_Usage streamUsage, OH_AudioRoutingManager_OnPreferredOutputDeviceChangedCallback callback)](#oh_audioroutingmanager_registerpreferredoutputdeviceschangecallback) | - | Subscribes to preferred output device change events. When the preferred output device for the target audio stream usage changes, registered clients will receive the callback. To avoid resource waste or other abnormal situations, when your application no longer needs this callback, you must release it by calling [OH_AudioRoutingManager_UnregisterPreferredOutputDevicesChangeCallback](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_unregisterpreferredoutputdeviceschangecallback). |
-| [OH_AudioCommon_Result OH_AudioRoutingManager_UnregisterPreferredOutputDevicesChangeCallback(OH_AudioRoutingManager \*audioRoutingManager, OH_AudioRoutingManager_OnPreferredOutputDeviceChangedCallback callback)](#oh_audioroutingmanager_unregisterpreferredoutputdeviceschangecallback) | - | Unsubscribes from the preferred output device change events that were registered via [OH_AudioRoutingManager_RegisterPreferredOutputDevicesChangeCallback](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_registerpreferredoutputdeviceschangecallback). |
-| [OH_AudioCommon_Result OH_AudioRoutingManager_RegisterPreferredInputDevicesChangeCallback(OH_AudioRoutingManager \*audioRoutingManager, OH_AudioStream_SourceType sourceType, OH_AudioRoutingManager_OnPreferredInputDeviceChangedCallback callback)](#oh_audioroutingmanager_registerpreferredinputdeviceschangecallback) | - | Subscribes to preferred input device change events. When preferred input device for target audio stream source type changes, registered clients will receive the callback. To avoid resource waste or other abnormal situations, when your application no longer needs this callback, you must release it by calling [OH_AudioRoutingManager_UnregisterPreferredInputDevicesChangeCallback](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_unregisterpreferredinputdeviceschangecallback). |
-| [OH_AudioCommon_Result OH_AudioRoutingManager_UnregisterPreferredInputDevicesChangeCallback(OH_AudioRoutingManager \*audioRoutingManager, OH_AudioRoutingManager_OnPreferredInputDeviceChangedCallback callback)](#oh_audioroutingmanager_unregisterpreferredinputdeviceschangecallback) | - | Unsubscribes from the preferred input device change events that were registered via [OH_AudioRoutingManager_RegisterPreferredInputDevicesChangeCallback](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_registerpreferredinputdeviceschangecallback). |
+| [OH_AudioCommon_Result OH_AudioRoutingManager_RegisterPreferredOutputDevicesChangeCallback(OH_AudioRoutingManager \*audioRoutingManager, OH_AudioStream_Usage streamUsage, OH_AudioRoutingManager_OnPreferredOutputDeviceChangedCallback callback)](#oh_audioroutingmanager_registerpreferredoutputdeviceschangecallback) | - | Subscribes to preferred output device change events. When the preferred output device for the target audio stream usage changes, registered clients will receive the callback. To avoid resource waste or other abnormal situations, when your application no longer needs this callback, you must release it by calling [OH_AudioRoutingManager_UnregisterPreferredOutputDevicesChangeCallback()](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_unregisterpreferredoutputdeviceschangecallback). |
+| [OH_AudioCommon_Result OH_AudioRoutingManager_UnregisterPreferredOutputDevicesChangeCallback(OH_AudioRoutingManager \*audioRoutingManager, OH_AudioRoutingManager_OnPreferredOutputDeviceChangedCallback callback)](#oh_audioroutingmanager_unregisterpreferredoutputdeviceschangecallback) | - | Unsubscribes from the preferred output device change events that were registered via [OH_AudioRoutingManager_RegisterPreferredOutputDevicesChangeCallback()](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_registerpreferredoutputdeviceschangecallback). |
+| [OH_AudioCommon_Result OH_AudioRoutingManager_RegisterPreferredInputDevicesChangeCallback(OH_AudioRoutingManager \*audioRoutingManager, OH_AudioStream_SourceType sourceType, OH_AudioRoutingManager_OnPreferredInputDeviceChangedCallback callback)](#oh_audioroutingmanager_registerpreferredinputdeviceschangecallback) | - | Subscribes to preferred input device change events. When preferred input device for target audio stream source type changes, registered clients will receive the callback. To avoid resource waste or other abnormal situations, when your application no longer needs this callback, you must release it by calling [OH_AudioRoutingManager_UnregisterPreferredInputDevicesChangeCallback()](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_unregisterpreferredinputdeviceschangecallback). |
+| [OH_AudioCommon_Result OH_AudioRoutingManager_UnregisterPreferredInputDevicesChangeCallback(OH_AudioRoutingManager \*audioRoutingManager, OH_AudioRoutingManager_OnPreferredInputDeviceChangedCallback callback)](#oh_audioroutingmanager_unregisterpreferredinputdeviceschangecallback) | - | Unsubscribes from the preferred input device change events that were registered via [OH_AudioRoutingManager_RegisterPreferredInputDevicesChangeCallback()](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_registerpreferredinputdeviceschangecallback). |
 | [OH_AudioCommon_Result OH_AudioRoutingManager_ReleaseDevices(OH_AudioRoutingManager \*audioRoutingManager, OH_AudioDeviceDescriptorArray \*audioDeviceDescriptorArray)](#oh_audioroutingmanager_releasedevices) | - | Release the audio device descriptor array object. |
 | [typedef void (\*OH_AudioRoutingManager_OnDeviceBlockStatusCallback)(OH_AudioDeviceDescriptorArray \*audioDeviceDescriptorArray, OH_AudioDevice_BlockStatus status, void \*userData)](#oh_audioroutingmanager_ondeviceblockstatuscallback) | OH_AudioRoutingManager_OnDeviceBlockStatusCallback | This type defines the callback function that is used to receive the audio devices' block status. |
 | [OH_AudioCommon_Result OH_AudioRoutingManager_IsMicBlockDetectionSupported(OH_AudioRoutingManager \*audioRoutingManager, bool \*supported)](#oh_audioroutingmanager_ismicblockdetectionsupported) | - | Query whether microphone block detection is supported on current device. |
@@ -66,7 +66,7 @@ This function pointer will point to the callback function that is used to return
 | Parameter | Description |
 | -- | -- |
 | [OH_AudioDevice_ChangeType](capi-native-audio-device-base-h.md#oh_audiodevice_changetype) type | the [OH_AudioDevice_ChangeType](capi-native-audio-device-base-h.md#oh_audiodevice_changetype) is connect or disconnect. |
-| [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) \*audioDeviceDescriptorArray | the [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) pointer variable which will be set the audio device descriptors value. Do not release the audioDeviceDescriptorArray pointer separately instead call [OH_AudioRoutingManager_ReleaseDevices](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_releasedevices) to release the DeviceDescriptor array when it is no use anymore. |
+| [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) \*audioDeviceDescriptorArray | the [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) pointer variable which will be set the audio device descriptors value. Do not release the audioDeviceDescriptorArray pointer separately instead call [OH_AudioRoutingManager_ReleaseDevices()](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_releasedevices) to release the DeviceDescriptor array when it is no use anymore. |
 
 ### OH_AudioRoutingManager_OnPreferredOutputDeviceChangedCallback()
 
@@ -88,7 +88,7 @@ This callback function pointer is used to return the preferred audio output devi
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) \*audioDeviceDescriptorArray | a pointer to [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) that will be populated with the audio output device descriptor values. Do not release this pointer separately; instead, call [OH_AudioRoutingManager_ReleaseDevices](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_releasedevices) to release the device descriptor array when it is no longer needed. |
+| [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) \*audioDeviceDescriptorArray | a pointer to [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) that will be populated with the audio output device descriptor values. Do not release this pointer separately; instead, call [OH_AudioRoutingManager_ReleaseDevices()](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_releasedevices) to release the device descriptor array when it is no longer needed. |
 
 ### OH_AudioRoutingManager_OnPreferredInputDeviceChangedCallback()
 
@@ -110,7 +110,7 @@ This callback function pointer is used to return the preferred audio input devic
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) \*audioDeviceDescriptorArray | pointer to [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) that will be populated with the audio input device descriptor values. Do not release this pointer separately; instead, call [OH_AudioRoutingManager_ReleaseDevices](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_releasedevices) to release the device descriptor array when it is no longer needed. |
+| [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) \*audioDeviceDescriptorArray | pointer to [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) that will be populated with the audio input device descriptor values. Do not release this pointer separately; instead, call [OH_AudioRoutingManager_ReleaseDevices()](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_releasedevices) to release the device descriptor array when it is no longer needed. |
 
 ### OH_AudioManager_GetAudioRoutingManager()
 
@@ -132,7 +132,7 @@ Query the audio routing manager handle. which should be set as the first paramet
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*\*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
+| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*\*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager()](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
 
 **Returns**:
 
@@ -160,9 +160,9 @@ Query the available devices according to the input deviceFlag.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
+| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager()](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
 | [OH_AudioDevice_Flag](capi-native-audio-device-base-h.md#oh_audiodevice_flag) deviceFlag | the OH_AudioDevice_DeviceFlag which is used as the filter parameter for selecting the target devices. |
-| [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) \*\*audioDeviceDescriptorArray | the [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) pointer variable which will be set the audio device descriptors value Do not release the audioDeviceDescriptorArray pointer separately instead call [OH_AudioRoutingManager_ReleaseDevices](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_releasedevices) to release the DeviceDescriptor array when it is no use anymore. |
+| [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) \*\*audioDeviceDescriptorArray | the [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) pointer variable which will be set the audio device descriptors value Do not release the audioDeviceDescriptorArray pointer separately instead call [OH_AudioRoutingManager_ReleaseDevices()](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_releasedevices) to release the DeviceDescriptor array when it is no use anymore. |
 
 **Returns**:
 
@@ -190,9 +190,9 @@ Get available devices by device usage.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
+| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager()](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
 | [OH_AudioDevice_Usage](capi-native-audio-device-base-h.md#oh_audiodevice_usage) deviceUsage | the [OH_AudioDevice_Usage](capi-native-audio-device-base-h.md#oh_audiodevice_usage). |
-| [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) \*\*audioDeviceDescriptorArray | the [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) pointer variable which will be set the audio device descriptors value Do not release the audioDeviceDescriptorArray pointer separately instead call [OH_AudioRoutingManager_ReleaseDevices](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_releasedevices) to release the DeviceDescriptor array when it is no use anymore. |
+| [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) \*\*audioDeviceDescriptorArray | the [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) pointer variable which will be set the audio device descriptors value Do not release the audioDeviceDescriptorArray pointer separately instead call [OH_AudioRoutingManager_ReleaseDevices()](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_releasedevices) to release the DeviceDescriptor array when it is no use anymore. |
 
 **Returns**:
 
@@ -220,9 +220,9 @@ Get preferred output devices by audio usage.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
+| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager()](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
 | OH_AudioStream_Usage streamUsage | the [OH_AudioStream_Usage](capi-native-audiostream-base-h.md#oh_audiostream_usage). |
-| [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) \*\*audioDeviceDescriptorArray | the [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) pointer variable which will be set the audio device descriptors value Do not release the audioDeviceDescriptorArray pointer separately instead call [OH_AudioRoutingManager_ReleaseDevices](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_releasedevices) to release the DeviceDescriptor array when it is no use anymore. |
+| [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) \*\*audioDeviceDescriptorArray | the [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) pointer variable which will be set the audio device descriptors value Do not release the audioDeviceDescriptorArray pointer separately instead call [OH_AudioRoutingManager_ReleaseDevices()](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_releasedevices) to release the DeviceDescriptor array when it is no use anymore. |
 
 **Returns**:
 
@@ -250,9 +250,9 @@ Get preferred input devices by audio source type.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
+| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager()](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
 | OH_AudioStream_SourceType sourceType | the [OH_AudioStream_SourceType](capi-native-audiostream-base-h.md#oh_audiostream_sourcetype). |
-| [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) \*\*audioDeviceDescriptorArray | the [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) pointer variable which will be set the audio device descriptors value Do not release the audioDeviceDescriptorArray pointer separately instead call [OH_AudioRoutingManager_ReleaseDevices](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_releasedevices) to release the DeviceDescriptor array when it is no use anymore. |
+| [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) \*\*audioDeviceDescriptorArray | the [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) pointer variable which will be set the audio device descriptors value Do not release the audioDeviceDescriptorArray pointer separately instead call [OH_AudioRoutingManager_ReleaseDevices()](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_releasedevices) to release the DeviceDescriptor array when it is no use anymore. |
 
 **Returns**:
 
@@ -280,7 +280,7 @@ Register the device change callback of the audio routing manager.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
+| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager()](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
 | [OH_AudioDevice_Flag](capi-native-audio-device-base-h.md#oh_audiodevice_flag) deviceFlag | the OH_AudioDevice_DeviceFlag which is used to register callback. |
 | [OH_AudioRoutingManager_OnDeviceChangedCallback](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_ondevicechangedcallback) callback | the [OH_AudioRoutingManager_OnDeviceChangedCallback](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_ondevicechangedcallback) Callback function which will be called when devices changed. |
 
@@ -310,7 +310,7 @@ Unregister the device change callback of the audio routing manager.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
+| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager()](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
 | [OH_AudioRoutingManager_OnDeviceChangedCallback](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_ondevicechangedcallback) callback | the [OH_AudioRoutingManager_OnDeviceChangedCallback](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_ondevicechangedcallback) Callback function which will be called when devices changed. |
 
 **Returns**:
@@ -327,7 +327,7 @@ OH_AudioCommon_Result OH_AudioRoutingManager_RegisterPreferredOutputDevicesChang
 
 **Description**
 
-Subscribes to preferred output device change events. When the preferred output device for the target audio stream usage changes, registered clients will receive the callback. To avoid resource waste or other abnormal situations, when your application no longer needs this callback, you must release it by calling [OH_AudioRoutingManager_UnregisterPreferredOutputDevicesChangeCallback](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_unregisterpreferredoutputdeviceschangecallback).
+Subscribes to preferred output device change events. When the preferred output device for the target audio stream usage changes, registered clients will receive the callback. To avoid resource waste or other abnormal situations, when your application no longer needs this callback, you must release it by calling [OH_AudioRoutingManager_UnregisterPreferredOutputDevicesChangeCallback()](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_unregisterpreferredoutputdeviceschangecallback).
 
 <!--Device-OH_AudioCommon_Result OH_AudioRoutingManager_RegisterPreferredOutputDevicesChangeCallback(OH_AudioRoutingManager *audioRoutingManager, OH_AudioStream_Usage streamUsage, OH_AudioRoutingManager_OnPreferredOutputDeviceChangedCallback callback)--><!--Device-OH_AudioCommon_Result OH_AudioRoutingManager_RegisterPreferredOutputDevicesChangeCallback(OH_AudioRoutingManager *audioRoutingManager, OH_AudioStream_Usage streamUsage, OH_AudioRoutingManager_OnPreferredOutputDeviceChangedCallback callback)-End-->
 
@@ -339,7 +339,7 @@ Subscribes to preferred output device change events. When the preferred output d
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
+| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager()](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
 | OH_AudioStream_Usage streamUsage | the [OH_AudioStream_Usage](capi-native-audiostream-base-h.md#oh_audiostream_usage) which is used as the filter parameter for registering the preferred output device change event. |
 | [OH_AudioRoutingManager_OnPreferredOutputDeviceChangedCallback](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_onpreferredoutputdevicechangedcallback) callback | the [OH_AudioRoutingManager_OnPreferredOutputDeviceChangedCallback](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_onpreferredoutputdevicechangedcallback) which is used to receive preferred output device change events. |
 
@@ -357,7 +357,7 @@ OH_AudioCommon_Result OH_AudioRoutingManager_UnregisterPreferredOutputDevicesCha
 
 **Description**
 
-Unsubscribes from the preferred output device change events that were registered via [OH_AudioRoutingManager_RegisterPreferredOutputDevicesChangeCallback](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_registerpreferredoutputdeviceschangecallback).
+Unsubscribes from the preferred output device change events that were registered via [OH_AudioRoutingManager_RegisterPreferredOutputDevicesChangeCallback()](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_registerpreferredoutputdeviceschangecallback).
 
 <!--Device-OH_AudioCommon_Result OH_AudioRoutingManager_UnregisterPreferredOutputDevicesChangeCallback(OH_AudioRoutingManager *audioRoutingManager, OH_AudioRoutingManager_OnPreferredOutputDeviceChangedCallback callback)--><!--Device-OH_AudioCommon_Result OH_AudioRoutingManager_UnregisterPreferredOutputDevicesChangeCallback(OH_AudioRoutingManager *audioRoutingManager, OH_AudioRoutingManager_OnPreferredOutputDeviceChangedCallback callback)-End-->
 
@@ -369,7 +369,7 @@ Unsubscribes from the preferred output device change events that were registered
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
+| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager()](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
 | [OH_AudioRoutingManager_OnPreferredOutputDeviceChangedCallback](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_onpreferredoutputdevicechangedcallback) callback | the [OH_AudioRoutingManager_OnPreferredOutputDeviceChangedCallback](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_onpreferredoutputdevicechangedcallback) which is used to receive preferred output device change event. When nullptr is passed, the system will unregister all previously registered preferred output device change callbacks. |
 
 **Returns**:
@@ -386,7 +386,7 @@ OH_AudioCommon_Result OH_AudioRoutingManager_RegisterPreferredInputDevicesChange
 
 **Description**
 
-Subscribes to preferred input device change events. When preferred input device for target audio stream source type changes, registered clients will receive the callback. To avoid resource waste or other abnormal situations, when your application no longer needs this callback, you must release it by calling [OH_AudioRoutingManager_UnregisterPreferredInputDevicesChangeCallback](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_unregisterpreferredinputdeviceschangecallback).
+Subscribes to preferred input device change events. When preferred input device for target audio stream source type changes, registered clients will receive the callback. To avoid resource waste or other abnormal situations, when your application no longer needs this callback, you must release it by calling [OH_AudioRoutingManager_UnregisterPreferredInputDevicesChangeCallback()](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_unregisterpreferredinputdeviceschangecallback).
 
 <!--Device-OH_AudioCommon_Result OH_AudioRoutingManager_RegisterPreferredInputDevicesChangeCallback(OH_AudioRoutingManager *audioRoutingManager, OH_AudioStream_SourceType sourceType, OH_AudioRoutingManager_OnPreferredInputDeviceChangedCallback callback)--><!--Device-OH_AudioCommon_Result OH_AudioRoutingManager_RegisterPreferredInputDevicesChangeCallback(OH_AudioRoutingManager *audioRoutingManager, OH_AudioStream_SourceType sourceType, OH_AudioRoutingManager_OnPreferredInputDeviceChangedCallback callback)-End-->
 
@@ -398,7 +398,7 @@ Subscribes to preferred input device change events. When preferred input device 
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
+| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager()](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
 | OH_AudioStream_SourceType sourceType | the [OH_AudioStream_SourceType](capi-native-audiostream-base-h.md#oh_audiostream_sourcetype) which is used as the filter parameter for registering the preferred input devices change event. |
 | [OH_AudioRoutingManager_OnPreferredInputDeviceChangedCallback](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_onpreferredinputdevicechangedcallback) callback | the [OH_AudioRoutingManager_OnPreferredInputDeviceChangedCallback](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_onpreferredinputdevicechangedcallback) which is used to receive preferred input device change event. |
 
@@ -416,7 +416,7 @@ OH_AudioCommon_Result OH_AudioRoutingManager_UnregisterPreferredInputDevicesChan
 
 **Description**
 
-Unsubscribes from the preferred input device change events that were registered via [OH_AudioRoutingManager_RegisterPreferredInputDevicesChangeCallback](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_registerpreferredinputdeviceschangecallback).
+Unsubscribes from the preferred input device change events that were registered via [OH_AudioRoutingManager_RegisterPreferredInputDevicesChangeCallback()](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_registerpreferredinputdeviceschangecallback).
 
 <!--Device-OH_AudioCommon_Result OH_AudioRoutingManager_UnregisterPreferredInputDevicesChangeCallback(OH_AudioRoutingManager *audioRoutingManager, OH_AudioRoutingManager_OnPreferredInputDeviceChangedCallback callback)--><!--Device-OH_AudioCommon_Result OH_AudioRoutingManager_UnregisterPreferredInputDevicesChangeCallback(OH_AudioRoutingManager *audioRoutingManager, OH_AudioRoutingManager_OnPreferredInputDeviceChangedCallback callback)-End-->
 
@@ -428,7 +428,7 @@ Unsubscribes from the preferred input device change events that were registered 
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
+| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager()](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
 | [OH_AudioRoutingManager_OnPreferredInputDeviceChangedCallback](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_onpreferredinputdevicechangedcallback) callback | the [OH_AudioRoutingManager_OnPreferredInputDeviceChangedCallback](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_onpreferredinputdevicechangedcallback) which is used to receive preferred input device change events. If nullptr is passed, the system will unregister all previously registered preferred input device change callbacks. |
 
 **Returns**:
@@ -457,8 +457,8 @@ Release the audio device descriptor array object.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
-| [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) \*audioDeviceDescriptorArray | Audio device descriptors should be released. and get from [OH_AudioRoutingManager_GetDevices](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_getdevices) |
+| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager()](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
+| [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) \*audioDeviceDescriptorArray | Audio device descriptors should be released. and get from [OH_AudioRoutingManager_GetDevices()](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_getdevices) |
 
 **Returns**:
 
@@ -486,7 +486,7 @@ This type defines the callback function that is used to receive the audio device
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) \*audioDeviceDescriptorArray | The [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) pointer variable which will be set the audio device descriptors value. Do not release the audioDeviceDescriptorArray pointer separately instead of calling [OH_AudioRoutingManager_ReleaseDevices](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_releasedevices) to release the DeviceDescriptor array when it is no use anymore. |
+| [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) \*audioDeviceDescriptorArray | The [OH_AudioDeviceDescriptorArray](capi-ohaudio-oh-audiodevicedescriptorarray.md) pointer variable which will be set the audio device descriptors value. Do not release the audioDeviceDescriptorArray pointer separately instead of calling [OH_AudioRoutingManager_ReleaseDevices()](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_releasedevices) to release the DeviceDescriptor array when it is no use anymore. |
 | [OH_AudioDevice_BlockStatus](capi-native-audio-device-base-h.md#oh_audiodevice_blockstatus) status | The [OH_AudioDevice_BlockStatus](capi-native-audio-device-base-h.md#oh_audiodevice_blockstatus) is the block status. |
 | void \*userData | User data which is passed by user. |
 
@@ -510,7 +510,7 @@ Query whether microphone block detection is supported on current device.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
+| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | the [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager()](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
 | bool \*supported | query result. |
 
 **Returns**:
@@ -539,7 +539,7 @@ Set the microphone block status callback. Before using this function, users shou
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | The [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
+| [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) \*audioRoutingManager | The [OH_AudioRoutingManager](capi-ohaudio-oh-audioroutingmanager.md) handle returned by [OH_AudioManager_GetAudioRoutingManager()](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
 | [OH_AudioRoutingManager_OnDeviceBlockStatusCallback](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_ondeviceblockstatuscallback) callback | The function pointer will point to the callback function that is used to receive the block status. |
 | void \*userData | User data which is passed by user. |
 

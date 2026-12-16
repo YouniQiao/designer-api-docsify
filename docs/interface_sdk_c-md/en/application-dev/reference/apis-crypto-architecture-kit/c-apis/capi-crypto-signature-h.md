@@ -103,7 +103,7 @@ Creates a signature verification context based on the given algorithm name.
 
 **Since**: 12
 
-**Resource release**: [OH_CryptoVerify_Destroy](#oh_cryptoverify_destroy)
+**Resource release**: [OH_CryptoVerify_Destroy()](#oh_cryptoverify_destroy)
 
 **Parameters**:
 
@@ -120,7 +120,7 @@ Creates a signature verification context based on the given algorithm name.
 
 **Reference**:
 
-[OH_CryptoVerify_Init](capi-crypto-signature-h.md#oh_cryptoverify_init)
+[OH_CryptoVerify_Init()](capi-crypto-signature-h.md#oh_cryptoverify_init)
 
 
 ### OH_CryptoVerify_Init()
@@ -154,9 +154,9 @@ Initializes the signature verification context using the given public key.
 
 **Reference**:
 
-[OH_CryptoVerify_Update](capi-crypto-signature-h.md#oh_cryptoverify_update)
-[OH_CryptoVerify_Final](capi-crypto-signature-h.md#oh_cryptoverify_final)
-[OH_CryptoVerify_Recover](capi-crypto-signature-h.md#oh_cryptoverify_recover)
+[OH_CryptoVerify_Update()](capi-crypto-signature-h.md#oh_cryptoverify_update)
+[OH_CryptoVerify_Final()](capi-crypto-signature-h.md#oh_cryptoverify_final)
+[OH_CryptoVerify_Recover()](capi-crypto-signature-h.md#oh_cryptoverify_recover)
 
 
 ### OH_CryptoVerify_Update()
@@ -190,7 +190,7 @@ Updates the message data to be verified.
 
 **Reference**:
 
-[OH_CryptoVerify_Final](capi-crypto-signature-h.md#oh_cryptoverify_final)
+[OH_CryptoVerify_Final()](capi-crypto-signature-h.md#oh_cryptoverify_final)
 
 
 ### OH_CryptoVerify_Final()
@@ -214,7 +214,7 @@ Verifies message data.
 | Parameter | Description |
 | -- | -- |
 | [OH_CryptoVerify](capi-cryptosignatureapi-oh-cryptoverify.md) \*ctx | [in] Verification context. Cannot be NULL. |
-| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*in | [in] Data to be verified. Can be NULL if all data has been updated via [OH_CryptoVerify_Update](capi-crypto-signature-h.md#oh_cryptoverify_update). |
+| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*in | [in] Data to be verified. Can be NULL if all data has been updated via [OH_CryptoVerify_Update()](capi-crypto-signature-h.md#oh_cryptoverify_update). |
 | [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*signData | [in] Signature data. Cannot be NULL. |
 
 **Returns**:
@@ -239,7 +239,7 @@ Recovers the raw signature data. Only the RSA algorithm is supported.
 
 **Since**: 12
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 
@@ -329,7 +329,7 @@ Obtains parameters of a signature verification context.
 
 **Since**: 12
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 
@@ -383,7 +383,7 @@ Creates a signing context based on the given algorithm name.
 
 **Since**: 20
 
-**Resource release**: [OH_CryptoSign_Destroy](#oh_cryptosign_destroy)
+**Resource release**: [OH_CryptoSign_Destroy()](#oh_cryptosign_destroy)
 
 **Parameters**:
 
@@ -400,7 +400,7 @@ Creates a signing context based on the given algorithm name.
 
 **Reference**:
 
-[OH_CryptoSign_Init](capi-crypto-signature-h.md#oh_cryptosign_init)
+[OH_CryptoSign_Init()](capi-crypto-signature-h.md#oh_cryptosign_init)
 
 
 ### OH_CryptoSign_Init()
@@ -434,8 +434,8 @@ Initializes the signing context.
 
 **Reference**:
 
-[OH_CryptoSign_Update](capi-crypto-signature-h.md#oh_cryptosign_update)
-[OH_CryptoSign_Final](capi-crypto-signature-h.md#oh_cryptosign_final)
+[OH_CryptoSign_Update()](capi-crypto-signature-h.md#oh_cryptosign_update)
+[OH_CryptoSign_Final()](capi-crypto-signature-h.md#oh_cryptosign_final)
 
 
 ### OH_CryptoSign_Update()
@@ -469,7 +469,7 @@ Updates data to be signed.
 
 **Reference**:
 
-[OH_CryptoSign_Final](capi-crypto-signature-h.md#oh_cryptosign_final)
+[OH_CryptoSign_Final()](capi-crypto-signature-h.md#oh_cryptosign_final)
 
 
 ### OH_CryptoSign_Final()
@@ -488,14 +488,14 @@ Finalizes the signing operation.
 
 **Since**: 20
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 
 | Parameter | Description |
 | -- | -- |
 | [OH_CryptoSign](capi-cryptosignatureapi-oh-cryptosign.md) \*ctx | [in] Signing context. Cannot be NULL. |
-| [const Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*in | [in] Data to be signed. Can be NULL if all data has been updated via [OH_CryptoSign_Update](capi-crypto-signature-h.md#oh_cryptosign_update). |
+| [const Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*in | [in] Data to be signed. Can be NULL if all data has been updated via [OH_CryptoSign_Update()](capi-crypto-signature-h.md#oh_cryptosign_update). |
 | [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*out | [out] Pointer to the Crypto_DataBlob structure for storing the signature result. Cannot be NULL. Initialize out to {0} before calling. Do not pre-allocate out->data. |
 
 **Returns**:
@@ -578,7 +578,7 @@ Obtains parameters of a signing context.
 
 **Since**: 20
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 
@@ -632,7 +632,7 @@ Creates ECC signing specifications. The specifications also support SM2 signing.
 
 **Since**: 20
 
-**Resource release**: [OH_CryptoEccSignatureSpec_Destroy](#oh_cryptoeccsignaturespec_destroy)
+**Resource release**: [OH_CryptoEccSignatureSpec_Destroy()](#oh_cryptoeccsignaturespec_destroy)
 
 **Parameters**:
 
@@ -649,8 +649,8 @@ Creates ECC signing specifications. The specifications also support SM2 signing.
 
 **Reference**:
 
-[OH_CryptoEccSignatureSpec_GetRAndS](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_getrands)
-[OH_CryptoEccSignatureSpec_SetRAndS](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_setrands)
+[OH_CryptoEccSignatureSpec_GetRAndS()](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_getrands)
+[OH_CryptoEccSignatureSpec_SetRAndS()](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_setrands)
 
 
 ### OH_CryptoEccSignatureSpec_GetRAndS()
@@ -669,7 +669,7 @@ Obtains the **r** and **s** values in ECC signing specifications.
 
 **Since**: 20
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 
@@ -717,7 +717,7 @@ Sets the **r** and **s** values in ECC signing specifications.
 
 **Reference**:
 
-[OH_CryptoEccSignatureSpec_Encode](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_encode)
+[OH_CryptoEccSignatureSpec_Encode()](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_encode)
 
 
 ### OH_CryptoEccSignatureSpec_Encode()
@@ -736,7 +736,7 @@ Encodes ECC signing specifications into signing data in DER format.
 
 **Since**: 20
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 
@@ -749,7 +749,7 @@ Encodes ECC signing specifications into signing data in DER format.
 
 | Type | Description |
 | -- | -- |
-| [OH_Crypto_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | <ul> <li>[CRYPTO_SUCCESS](capi-crypto-common-h.md#oh_crypto_errcode) if the operation succeeds.</li> <li>[CRYPTO_PARAMETER_CHECK_FAILED](capi-crypto-common-h.md#oh_crypto_errcode) if spec or out is NULL, or r and s values have not been set via [OH_CryptoEccSignatureSpec_SetRAndS](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_setrands).</li> <li>[CRYPTO_NOT_SUPPORTED](capi-crypto-common-h.md#oh_crypto_errcode) if unsupported operation or algorithm.</li> <li>[CRYPTO_MEMORY_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if memory allocation fails.</li> <li>[CRYPTO_OPERTION_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if encoding fails.</li> </ul> |
+| [OH_Crypto_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | <ul> <li>[CRYPTO_SUCCESS](capi-crypto-common-h.md#oh_crypto_errcode) if the operation succeeds.</li> <li>[CRYPTO_PARAMETER_CHECK_FAILED](capi-crypto-common-h.md#oh_crypto_errcode) if spec or out is NULL, or r and s values have not been set via [OH_CryptoEccSignatureSpec_SetRAndS()](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_setrands).</li> <li>[CRYPTO_NOT_SUPPORTED](capi-crypto-common-h.md#oh_crypto_errcode) if unsupported operation or algorithm.</li> <li>[CRYPTO_MEMORY_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if memory allocation fails.</li> <li>[CRYPTO_OPERTION_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) if encoding fails.</li> </ul> |
 
 ### OH_CryptoEccSignatureSpec_Destroy()
 

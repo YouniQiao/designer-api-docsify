@@ -31,7 +31,7 @@ The file declares the camera input concepts.
 | [Camera_ErrorCode OH_CameraInput_Open(Camera_Input\* cameraInput)](#oh_camerainput_open) | - | Opens a camera. |
 | [Camera_ErrorCode OH_CameraInput_OpenSecureCamera(Camera_Input\* cameraInput, uint64_t\* secureSeqId)](#oh_camerainput_opensecurecamera) | - | Opens a camera in secure mode. |
 | [Camera_ErrorCode OH_CameraInput_Close(Camera_Input\* cameraInput)](#oh_camerainput_close) | - | Closes a camera. |
-| [Camera_ErrorCode OH_CameraInput_Release(Camera_Input\* cameraInput)](#oh_camerainput_release) | - | Releases a Camera_Input instance. Either this function or [OH_CameraInput_Close](capi-camera-input-h.md#oh_camerainput_close) needs to be called. |
+| [Camera_ErrorCode OH_CameraInput_Release(Camera_Input\* cameraInput)](#oh_camerainput_release) | - | Releases a Camera_Input instance. Either this function or [OH_CameraInput_Close()](capi-camera-input-h.md#oh_camerainput_close) needs to be called. |
 | [Camera_ErrorCode OH_CameraInput_IsPhysicalCameraOrientationVariable(Camera_Input\* cameraInput, bool\* isVariable)](#oh_camerainput_isphysicalcameraorientationvariable) | - | Checks whether the physical camera orientation is adjustable in different fold states of the device. |
 | [Camera_ErrorCode OH_CameraInput_GetPhysicalCameraOrientation(Camera_Input\* cameraInput, uint32_t\* orientation)](#oh_camerainput_getphysicalcameraorientation) | - | Obtains the physical camera orientation in the current fold state of the device. |
 | [Camera_ErrorCode OH_CameraInput_UsePhysicalCameraOrientation(Camera_Input\* cameraInput, bool isUsed)](#oh_camerainput_usephysicalcameraorientation) | - | Enables or disables the use of the physical camera orientation. |
@@ -224,7 +224,7 @@ Camera_ErrorCode OH_CameraInput_Release(Camera_Input* cameraInput)
 
 **Description**
 
-Releases a Camera_Input instance. Either this function or [OH_CameraInput_Close](capi-camera-input-h.md#oh_camerainput_close) needs to be called.
+Releases a Camera_Input instance. Either this function or [OH_CameraInput_Close()](capi-camera-input-h.md#oh_camerainput_close) needs to be called.
 
 <!--Device-Camera_ErrorCode OH_CameraInput_Release(Camera_Input* cameraInput)--><!--Device-Camera_ErrorCode OH_CameraInput_Release(Camera_Input* cameraInput)-End-->
 

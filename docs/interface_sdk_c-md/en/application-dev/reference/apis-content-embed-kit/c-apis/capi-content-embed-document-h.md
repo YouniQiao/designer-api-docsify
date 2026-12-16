@@ -20,8 +20,8 @@ Provides the data structures and corresponding operation APIs related to the emb
 | -- | -- | -- |
 | [ContentEmbed_Document](capi-contentembed-contentembed-document.md) | ContentEmbed_Document | Declares the structure type of an OE document. Encapsulates the metadata, content, and storage structure of the embedded document. |
 | [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md) | ContentEmbed_Storage | Declares the storage structure type of an OE document. Similar to a directory in a file system, the parent object of a storage object must be another storage object or the root storage object. |
-| [ContentEmbed_StorageElement](capi-contentembed-contentembed-storageelement.md) | ContentEmbed_StorageElement | Defines the structure type of a storage element in an OE document. Use [OH_ContentEmbed_StorageElement_GetName](capi-content-embed-document-h.md#oh_contentembed_storageelement_getname) to get the name, [OH_ContentEmbed_StorageElement_GetCTime](capi-content-embed-document-h.md#oh_contentembed_storageelement_getctime) to get the creation time, and [OH_ContentEmbed_StorageElement_GetMTime](capi-content-embed-document-h.md#oh_contentembed_storageelement_getmtime) to get the modification time. Use [OH_ContentEmbed_StorageElement_IsStorage](capi-content-embed-document-h.md#oh_contentembed_storageelement_isstorage) to determine if the current object is an encapsulation of [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md), and [OH_ContentEmbed_StorageElement_IsStream](capi-content-embed-document-h.md#oh_contentembed_storageelement_isstream) to determine if it is an encapsulation of [ContentEmbed_Stream](capi-contentembed-contentembed-stream.md). |
-| [ContentEmbed_StorageElements](capi-contentembed-contentembed-storageelements.md) | ContentEmbed_StorageElements | Declares the ContentEmbed_StorageElements structure. Use [OH_ContentEmbed_Storage_GetElements](capi-content-embed-document-h.md#oh_contentembed_storage_getelements) to retrieve the collection of all [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md) and [ContentEmbed_Stream](capi-contentembed-contentembed-stream.md) objects under a specific [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md) object, with each object encapsulated as a [ContentEmbed_StorageElement](capi-contentembed-contentembed-storageelement.md) struct. Use [OH_ContentEmbed_StorageElements_GetCount](capi-content-embed-document-h.md#oh_contentembed_storageelements_getcount) to get the number of elements in the current query, and [OH_ContentEmbed_StorageElements_GetElement](capi-content-embed-document-h.md#oh_contentembed_storageelements_getelement) to obtain the [ContentEmbed_StorageElement](capi-contentembed-contentembed-storageelement.md) instance object at a specified index position. |
+| [ContentEmbed_StorageElement](capi-contentembed-contentembed-storageelement.md) | ContentEmbed_StorageElement | Defines the structure type of a storage element in an OE document. Use [OH_ContentEmbed_StorageElement_GetName()](capi-content-embed-document-h.md#oh_contentembed_storageelement_getname) to get the name, [OH_ContentEmbed_StorageElement_GetCTime()](capi-content-embed-document-h.md#oh_contentembed_storageelement_getctime) to get the creation time, and [OH_ContentEmbed_StorageElement_GetMTime()](capi-content-embed-document-h.md#oh_contentembed_storageelement_getmtime) to get the modification time. Use [OH_ContentEmbed_StorageElement_IsStorage()](capi-content-embed-document-h.md#oh_contentembed_storageelement_isstorage) to determine if the current object is an encapsulation of [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md), and [OH_ContentEmbed_StorageElement_IsStream()](capi-content-embed-document-h.md#oh_contentembed_storageelement_isstream) to determine if it is an encapsulation of [ContentEmbed_Stream](capi-contentembed-contentembed-stream.md). |
+| [ContentEmbed_StorageElements](capi-contentembed-contentembed-storageelements.md) | ContentEmbed_StorageElements | Declares the ContentEmbed_StorageElements structure. Use [OH_ContentEmbed_Storage_GetElements()](capi-content-embed-document-h.md#oh_contentembed_storage_getelements) to retrieve the collection of all [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md) and [ContentEmbed_Stream](capi-contentembed-contentembed-stream.md) objects under a specific [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md) object, with each object encapsulated as a [ContentEmbed_StorageElement](capi-contentembed-contentembed-storageelement.md) struct. Use [OH_ContentEmbed_StorageElements_GetCount()](capi-content-embed-document-h.md#oh_contentembed_storageelements_getcount) to get the number of elements in the current query, and [OH_ContentEmbed_StorageElements_GetElement()](capi-content-embed-document-h.md#oh_contentembed_storageelements_getelement) to obtain the [ContentEmbed_StorageElement](capi-contentembed-contentembed-storageelement.md) instance object at a specified index position. |
 | [ContentEmbed_Stream](capi-contentembed-contentembed-stream.md) | ContentEmbed_Stream | Declares the stream structure type of an OE document. Similar to a file in the file system, a stream can be read or written. A stream object can exist only in the storage object. |
 
 ### Macros
@@ -34,19 +34,19 @@ Provides the data structures and corresponding operation APIs related to the emb
 
 | Name | Description |
 | -- | -- |
-| [ContentEmbed_ErrorCode OH_ContentEmbed_CreateDocumentByOEid(const char \*oeid, ContentEmbed_Document \*\*document)](#oh_contentembed_createdocumentbyoeid) | Creates a new [ContentEmbed_Document](capi-contentembed-contentembed-document.md) instance using the provided identifier OEID. <br>You can destroy the instance using [OH_ContentEmbed_DestroyDocument](capi-content-embed-document-h.md#oh_contentembed_destroydocument) to avoid memory leaks. |
-| [ContentEmbed_ErrorCode OH_ContentEmbed_CreateDocumentByFile(const char \*srcFilePath, size_t length, bool isLinking, ContentEmbed_Document \*\*document)](#oh_contentembed_createdocumentbyfile) | Creates a new [ContentEmbed_Document](capi-contentembed-contentembed-document.md) instance from a source file. <br>You can destroy the instance using [OH_ContentEmbed_DestroyDocument](capi-content-embed-document-h.md#oh_contentembed_destroydocument) to avoid memory leakage. |
-| [ContentEmbed_ErrorCode OH_ContentEmbed_LoadDocumentFromFile(const char \*srcFilePath, size_t length, ContentEmbed_Document \*\*document)](#oh_contentembed_loaddocumentfromfile) | Loads an [ContentEmbed_Document](capi-contentembed-contentembed-document.md) instance using an existing file in the OE format. <br>You can destroy the instance using [OH_ContentEmbed_DestroyDocument](capi-content-embed-document-h.md#oh_contentembed_destroydocument) to avoid memory leaks. |
+| [ContentEmbed_ErrorCode OH_ContentEmbed_CreateDocumentByOEid(const char \*oeid, ContentEmbed_Document \*\*document)](#oh_contentembed_createdocumentbyoeid) | Creates a new [ContentEmbed_Document](capi-contentembed-contentembed-document.md) instance using the provided identifier OEID. <br>You can destroy the instance using [OH_ContentEmbed_DestroyDocument()](capi-content-embed-document-h.md#oh_contentembed_destroydocument) to avoid memory leaks. |
+| [ContentEmbed_ErrorCode OH_ContentEmbed_CreateDocumentByFile(const char \*srcFilePath, size_t length, bool isLinking, ContentEmbed_Document \*\*document)](#oh_contentembed_createdocumentbyfile) | Creates a new [ContentEmbed_Document](capi-contentembed-contentembed-document.md) instance from a source file. <br>You can destroy the instance using [OH_ContentEmbed_DestroyDocument()](capi-content-embed-document-h.md#oh_contentembed_destroydocument) to avoid memory leakage. |
+| [ContentEmbed_ErrorCode OH_ContentEmbed_LoadDocumentFromFile(const char \*srcFilePath, size_t length, ContentEmbed_Document \*\*document)](#oh_contentembed_loaddocumentfromfile) | Loads an [ContentEmbed_Document](capi-contentembed-contentembed-document.md) instance using an existing file in the OE format. <br>You can destroy the instance using [OH_ContentEmbed_DestroyDocument()](capi-content-embed-document-h.md#oh_contentembed_destroydocument) to avoid memory leaks. |
 | [ContentEmbed_ErrorCode OH_ContentEmbed_Document_Read(uint8_t \*buffer, size_t length, ContentEmbed_Document \*document, size_t offset, size_t \*readSize)](#oh_contentembed_document_read) | Reads the original binary data from the specified offset position of the OE document object to the buffer. |
 | [ContentEmbed_ErrorCode OH_ContentEmbed_Document_GetOEid(const ContentEmbed_Document \*document, char \*oeid)](#oh_contentembed_document_getoeid) | Obtains the identifier OEID from the OE document object. |
 | [ContentEmbed_ErrorCode OH_ContentEmbed_Document_IsLinking(const ContentEmbed_Document \*document, bool \*isLinking)](#oh_contentembed_document_islinking) | Checks whether an OE document is created in link mode. |
 | [ContentEmbed_ErrorCode OH_ContentEmbed_Document_GetNativeFilePath(const ContentEmbed_Document \*document, char \*nativeFilePath)](#oh_contentembed_document_getnativefilepath) | Obtains the embedded source file path stored in the client sandbox directory from the OE document. |
-| [ContentEmbed_ErrorCode OH_ContentEmbed_Document_GetRootStorage(ContentEmbed_Document \*document, ContentEmbed_Storage \*\*storage)](#oh_contentembed_document_getrootstorage) | Obtains the root [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md) object from an OE document object. <br>You can destroy the instance using [OH_ContentEmbed_DestroyStorage](capi-content-embed-document-h.md#oh_contentembed_destroystorage) to avoid memory leaks. |
+| [ContentEmbed_ErrorCode OH_ContentEmbed_Document_GetRootStorage(ContentEmbed_Document \*document, ContentEmbed_Storage \*\*storage)](#oh_contentembed_document_getrootstorage) | Obtains the root [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md) object from an OE document object. <br>You can destroy the instance using [OH_ContentEmbed_DestroyStorage()](capi-content-embed-document-h.md#oh_contentembed_destroystorage) to avoid memory leaks. |
 | [ContentEmbed_ErrorCode OH_ContentEmbed_Document_Flush(const ContentEmbed_Document \*document)](#oh_contentembed_document_flush) | Flushes data in an OE document to an OE format file. |
-| [ContentEmbed_ErrorCode OH_ContentEmbed_Storage_CreateStorage(const ContentEmbed_Storage \*parentStorage, const char \*name, ContentEmbed_Storage \*\*childStorage)](#oh_contentembed_storage_createstorage) | Creates a child [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md) object based on the parent storage object and name of the OE document. <br>You can destroy the instance using [OH_ContentEmbed_DestroyStorage](capi-content-embed-document-h.md#oh_contentembed_destroystorage) to avoid memory leaks. |
-| [ContentEmbed_ErrorCode OH_ContentEmbed_Storage_GetStorage(const ContentEmbed_Storage \*parentStorage, const char \*name, ContentEmbed_Storage \*\*childStorage)](#oh_contentembed_storage_getstorage) | Obtains the child [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md) object from the parent Storage object and name of the OE document. <br>You can destroy the instance by calling [OH_ContentEmbed_DestroyStorage](capi-content-embed-document-h.md#oh_contentembed_destroystorage) to avoid memory leaks. |
-| [ContentEmbed_ErrorCode OH_ContentEmbed_Storage_CreateStream(ContentEmbed_Storage \*parentStorage, const char \*name, ContentEmbed_Stream \*\*childStream)](#oh_contentembed_storage_createstream) | Creates a [ContentEmbed_Stream](capi-contentembed-contentembed-stream.md) object for the parent storage object and name of an OE document. <br>You can destroy the instance using [OH_ContentEmbed_DestroyStream](capi-content-embed-document-h.md#oh_contentembed_destroystream) to avoid memory leaks. |
-| [ContentEmbed_ErrorCode OH_ContentEmbed_Storage_GetStream(ContentEmbed_Storage \*parentStorage, const char \*name, ContentEmbed_Stream \*\*childStream)](#oh_contentembed_storage_getstream) | Obtains the child [ContentEmbed_Stream](capi-contentembed-contentembed-stream.md) object from the parent storage object and name of the OE document. <br>You can destroy the instance using [OH_ContentEmbed_DestroyStream](capi-content-embed-document-h.md#oh_contentembed_destroystream) to avoid memory leaks. |
+| [ContentEmbed_ErrorCode OH_ContentEmbed_Storage_CreateStorage(const ContentEmbed_Storage \*parentStorage, const char \*name, ContentEmbed_Storage \*\*childStorage)](#oh_contentembed_storage_createstorage) | Creates a child [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md) object based on the parent storage object and name of the OE document. <br>You can destroy the instance using [OH_ContentEmbed_DestroyStorage()](capi-content-embed-document-h.md#oh_contentembed_destroystorage) to avoid memory leaks. |
+| [ContentEmbed_ErrorCode OH_ContentEmbed_Storage_GetStorage(const ContentEmbed_Storage \*parentStorage, const char \*name, ContentEmbed_Storage \*\*childStorage)](#oh_contentembed_storage_getstorage) | Obtains the child [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md) object from the parent Storage object and name of the OE document. <br>You can destroy the instance by calling [OH_ContentEmbed_DestroyStorage()](capi-content-embed-document-h.md#oh_contentembed_destroystorage) to avoid memory leaks. |
+| [ContentEmbed_ErrorCode OH_ContentEmbed_Storage_CreateStream(ContentEmbed_Storage \*parentStorage, const char \*name, ContentEmbed_Stream \*\*childStream)](#oh_contentembed_storage_createstream) | Creates a [ContentEmbed_Stream](capi-contentembed-contentembed-stream.md) object for the parent storage object and name of an OE document. <br>You can destroy the instance using [OH_ContentEmbed_DestroyStream()](capi-content-embed-document-h.md#oh_contentembed_destroystream) to avoid memory leaks. |
+| [ContentEmbed_ErrorCode OH_ContentEmbed_Storage_GetStream(ContentEmbed_Storage \*parentStorage, const char \*name, ContentEmbed_Stream \*\*childStream)](#oh_contentembed_storage_getstream) | Obtains the child [ContentEmbed_Stream](capi-contentembed-contentembed-stream.md) object from the parent storage object and name of the OE document. <br>You can destroy the instance using [OH_ContentEmbed_DestroyStream()](capi-content-embed-document-h.md#oh_contentembed_destroystream) to avoid memory leaks. |
 | [ContentEmbed_ErrorCode OH_ContentEmbed_Storage_DeleteEntry(ContentEmbed_Storage \*parentStorage, const char \*name)](#oh_contentembed_storage_deleteentry) | Deletes a child storage object or stream object with a specified name from the parent storage object of the OE document. |
 | [ContentEmbed_ErrorCode OH_ContentEmbed_Storage_DeleteAllEntry(ContentEmbed_Storage \*storage)](#oh_contentembed_storage_deleteallentry) | Deletes all entries from the storage object of an OE document, including the sub-storage objects and sub-stream objects. |
 | [ContentEmbed_ErrorCode OH_ContentEmbed_DestroyStorage(ContentEmbed_Storage \*storage)](#oh_contentembed_destroystorage) | Destroys the [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md) object instance of an OE document and reclaims the memory. |
@@ -59,7 +59,7 @@ Provides the data structures and corresponding operation APIs related to the emb
 | [ContentEmbed_ErrorCode OH_ContentEmbed_DestroyDocument(ContentEmbed_Document \*document)](#oh_contentembed_destroydocument) | Destroys the [ContentEmbed_Document](capi-contentembed-contentembed-document.md) object instance and reclaims the memory. |
 | [ContentEmbed_ErrorCode OH_ContentEmbed_Storage_GetOEid(ContentEmbed_Storage \*storage, char \*oeid, size_t oeidSize)](#oh_contentembed_storage_getoeid) | Obtains the identifier (OEID) of the storage object of an OE document. |
 | [ContentEmbed_ErrorCode OH_ContentEmbed_Storage_SetOEid(ContentEmbed_Storage \*storage, char \*oeid, size_t oeidSize)](#oh_contentembed_storage_setoeid) | Sets the identifier of the storage object in an OE document. |
-| [ContentEmbed_ErrorCode OH_ContentEmbed_StorageElements_Create(ContentEmbed_StorageElements \*\*storageElements)](#oh_contentembed_storageelements_create) | Creates and initializes a [ContentEmbed_StorageElements](capi-contentembed-contentembed-storageelements.md) instance. <br>You can destroy the instance using [OH_ContentEmbed_StorageElements_Destroy](capi-content-embed-document-h.md#oh_contentembed_storageelements_destroy) to avoid memory leaks. |
+| [ContentEmbed_ErrorCode OH_ContentEmbed_StorageElements_Create(ContentEmbed_StorageElements \*\*storageElements)](#oh_contentembed_storageelements_create) | Creates and initializes a [ContentEmbed_StorageElements](capi-contentembed-contentembed-storageelements.md) instance. <br>You can destroy the instance using [OH_ContentEmbed_StorageElements_Destroy()](capi-content-embed-document-h.md#oh_contentembed_storageelements_destroy) to avoid memory leaks. |
 | [ContentEmbed_ErrorCode OH_ContentEmbed_StorageElements_Destroy(ContentEmbed_StorageElements \*storageElements)](#oh_contentembed_storageelements_destroy) | Destroys a [ContentEmbed_StorageElements](capi-contentembed-contentembed-storageelements.md) instance and reclaims the memory occupied by it. |
 | [ContentEmbed_ErrorCode OH_ContentEmbed_Storage_GetElements(const ContentEmbed_Storage \*storage, ContentEmbed_StorageElements \*storageElements)](#oh_contentembed_storage_getelements) | Obtains the element list in the storage object of an OE document. |
 | [ContentEmbed_ErrorCode OH_ContentEmbed_StorageElements_GetCount(const ContentEmbed_StorageElements \*storageElements, size_t \*count)](#oh_contentembed_storageelements_getcount) | Obtains the number of elements in a [ContentEmbed_StorageElements](capi-contentembed-contentembed-storageelements.md) instance. |
@@ -81,7 +81,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_CreateDocumentByOEid(const char *oeid, Co
 
 **Description**
 
-Creates a new [ContentEmbed_Document](capi-contentembed-contentembed-document.md) instance using the provided identifier OEID. <br>You can destroy the instance using [OH_ContentEmbed_DestroyDocument](capi-content-embed-document-h.md#oh_contentembed_destroydocument) to avoid memory leaks.
+Creates a new [ContentEmbed_Document](capi-contentembed-contentembed-document.md) instance using the provided identifier OEID. <br>You can destroy the instance using [OH_ContentEmbed_DestroyDocument()](capi-content-embed-document-h.md#oh_contentembed_destroydocument) to avoid memory leaks.
 
 <!--Device-ContentEmbed_ErrorCode OH_ContentEmbed_CreateDocumentByOEid(const char *oeid, ContentEmbed_Document **document)--><!--Device-ContentEmbed_ErrorCode OH_ContentEmbed_CreateDocumentByOEid(const char *oeid, ContentEmbed_Document **document)-End-->
 
@@ -89,7 +89,7 @@ Creates a new [ContentEmbed_Document](capi-contentembed-contentembed-document.md
 
 **Since**: 24
 
-**Resource release**: [OH_ContentEmbed_DestroyDocument](#oh_contentembed_destroydocument)
+**Resource release**: [OH_ContentEmbed_DestroyDocument()](#oh_contentembed_destroydocument)
 
 **Parameters**:
 
@@ -112,7 +112,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_CreateDocumentByFile(const char *srcFileP
 
 **Description**
 
-Creates a new [ContentEmbed_Document](capi-contentembed-contentembed-document.md) instance from a source file. <br>You can destroy the instance using [OH_ContentEmbed_DestroyDocument](capi-content-embed-document-h.md#oh_contentembed_destroydocument) to avoid memory leakage.
+Creates a new [ContentEmbed_Document](capi-contentembed-contentembed-document.md) instance from a source file. <br>You can destroy the instance using [OH_ContentEmbed_DestroyDocument()](capi-content-embed-document-h.md#oh_contentembed_destroydocument) to avoid memory leakage.
 
 <!--Device-ContentEmbed_ErrorCode OH_ContentEmbed_CreateDocumentByFile(const char *srcFilePath, size_t length, bool isLinking, ContentEmbed_Document **document)--><!--Device-ContentEmbed_ErrorCode OH_ContentEmbed_CreateDocumentByFile(const char *srcFilePath, size_t length, bool isLinking, ContentEmbed_Document **document)-End-->
 
@@ -120,7 +120,7 @@ Creates a new [ContentEmbed_Document](capi-contentembed-contentembed-document.md
 
 **Since**: 24
 
-**Resource release**: [OH_ContentEmbed_DestroyDocument](#oh_contentembed_destroydocument)
+**Resource release**: [OH_ContentEmbed_DestroyDocument()](#oh_contentembed_destroydocument)
 
 **Parameters**:
 
@@ -145,7 +145,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_LoadDocumentFromFile(const char *srcFileP
 
 **Description**
 
-Loads an [ContentEmbed_Document](capi-contentembed-contentembed-document.md) instance using an existing file in the OE format. <br>You can destroy the instance using [OH_ContentEmbed_DestroyDocument](capi-content-embed-document-h.md#oh_contentembed_destroydocument) to avoid memory leaks.
+Loads an [ContentEmbed_Document](capi-contentembed-contentembed-document.md) instance using an existing file in the OE format. <br>You can destroy the instance using [OH_ContentEmbed_DestroyDocument()](capi-content-embed-document-h.md#oh_contentembed_destroydocument) to avoid memory leaks.
 
 <!--Device-ContentEmbed_ErrorCode OH_ContentEmbed_LoadDocumentFromFile(const char *srcFilePath, size_t length, ContentEmbed_Document **document)--><!--Device-ContentEmbed_ErrorCode OH_ContentEmbed_LoadDocumentFromFile(const char *srcFilePath, size_t length, ContentEmbed_Document **document)-End-->
 
@@ -153,7 +153,7 @@ Loads an [ContentEmbed_Document](capi-contentembed-contentembed-document.md) ins
 
 **Since**: 24
 
-**Resource release**: [OH_ContentEmbed_DestroyDocument](#oh_contentembed_destroydocument)
+**Resource release**: [OH_ContentEmbed_DestroyDocument()](#oh_contentembed_destroydocument)
 
 **Parameters**:
 
@@ -296,7 +296,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Document_GetRootStorage(ContentEmbed_Docu
 
 **Description**
 
-Obtains the root [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md) object from an OE document object. <br>You can destroy the instance using [OH_ContentEmbed_DestroyStorage](capi-content-embed-document-h.md#oh_contentembed_destroystorage) to avoid memory leaks.
+Obtains the root [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md) object from an OE document object. <br>You can destroy the instance using [OH_ContentEmbed_DestroyStorage()](capi-content-embed-document-h.md#oh_contentembed_destroystorage) to avoid memory leaks.
 
 <!--Device-ContentEmbed_ErrorCode OH_ContentEmbed_Document_GetRootStorage(ContentEmbed_Document *document, ContentEmbed_Storage **storage)--><!--Device-ContentEmbed_ErrorCode OH_ContentEmbed_Document_GetRootStorage(ContentEmbed_Document *document, ContentEmbed_Storage **storage)-End-->
 
@@ -304,7 +304,7 @@ Obtains the root [ContentEmbed_Storage](capi-contentembed-contentembed-storage.m
 
 **Since**: 24
 
-**Resource release**: [OH_ContentEmbed_DestroyStorage](#oh_contentembed_destroystorage)
+**Resource release**: [OH_ContentEmbed_DestroyStorage()](#oh_contentembed_destroystorage)
 
 **Parameters**:
 
@@ -355,7 +355,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Storage_CreateStorage(const ContentEmbed_
 
 **Description**
 
-Creates a child [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md) object based on the parent storage object and name of the OE document. <br>You can destroy the instance using [OH_ContentEmbed_DestroyStorage](capi-content-embed-document-h.md#oh_contentembed_destroystorage) to avoid memory leaks.
+Creates a child [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md) object based on the parent storage object and name of the OE document. <br>You can destroy the instance using [OH_ContentEmbed_DestroyStorage()](capi-content-embed-document-h.md#oh_contentembed_destroystorage) to avoid memory leaks.
 
 <!--Device-ContentEmbed_ErrorCode OH_ContentEmbed_Storage_CreateStorage(const ContentEmbed_Storage *parentStorage, const char *name, ContentEmbed_Storage **childStorage)--><!--Device-ContentEmbed_ErrorCode OH_ContentEmbed_Storage_CreateStorage(const ContentEmbed_Storage *parentStorage, const char *name, ContentEmbed_Storage **childStorage)-End-->
 
@@ -363,13 +363,13 @@ Creates a child [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md
 
 **Since**: 24
 
-**Resource release**: [OH_ContentEmbed_DestroyStorage](#oh_contentembed_destroystorage)
+**Resource release**: [OH_ContentEmbed_DestroyStorage()](#oh_contentembed_destroystorage)
 
 **Parameters**:
 
 | Parameter | Description |
 | -- | -- |
-| [const ContentEmbed_Storage](capi-contentembed-contentembed-storage.md) \*parentStorage | Pointer to the parent storage object of the OE document. <br>To delete a specified child storage object from the parent storage object, call [OH_ContentEmbed_Storage_DeleteEntry](capi-content-embed-document-h.md#oh_contentembed_storage_deleteentry). <br>To delete all child storage objects from the parent storage object, call [OH_ContentEmbed_Storage_DeleteAllEntry](capi-content-embed-document-h.md#oh_contentembed_storage_deleteallentry). |
+| [const ContentEmbed_Storage](capi-contentembed-contentembed-storage.md) \*parentStorage | Pointer to the parent storage object of the OE document. <br>To delete a specified child storage object from the parent storage object, call [OH_ContentEmbed_Storage_DeleteEntry()](capi-content-embed-document-h.md#oh_contentembed_storage_deleteentry). <br>To delete all child storage objects from the parent storage object, call [OH_ContentEmbed_Storage_DeleteAllEntry()](capi-content-embed-document-h.md#oh_contentembed_storage_deleteallentry). |
 | const char \*name | Name of the child storage object to be created. The value cannot be an empty string. It can contain a maximum of 31 characters and cannot contain invalid characters, such as '/', '\', ':', and '!'. |
 | [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md) \*\*childStorage | Output parameter. After the function is successfully called, the pointer points to the newly created child storage object of the OE document. |
 
@@ -387,7 +387,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Storage_GetStorage(const ContentEmbed_Sto
 
 **Description**
 
-Obtains the child [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md) object from the parent Storage object and name of the OE document. <br>You can destroy the instance by calling [OH_ContentEmbed_DestroyStorage](capi-content-embed-document-h.md#oh_contentembed_destroystorage) to avoid memory leaks.
+Obtains the child [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md) object from the parent Storage object and name of the OE document. <br>You can destroy the instance by calling [OH_ContentEmbed_DestroyStorage()](capi-content-embed-document-h.md#oh_contentembed_destroystorage) to avoid memory leaks.
 
 <!--Device-ContentEmbed_ErrorCode OH_ContentEmbed_Storage_GetStorage(const ContentEmbed_Storage *parentStorage, const char *name, ContentEmbed_Storage **childStorage)--><!--Device-ContentEmbed_ErrorCode OH_ContentEmbed_Storage_GetStorage(const ContentEmbed_Storage *parentStorage, const char *name, ContentEmbed_Storage **childStorage)-End-->
 
@@ -395,7 +395,7 @@ Obtains the child [ContentEmbed_Storage](capi-contentembed-contentembed-storage.
 
 **Since**: 24
 
-**Resource release**: [OH_ContentEmbed_DestroyStorage](#oh_contentembed_destroystorage)
+**Resource release**: [OH_ContentEmbed_DestroyStorage()](#oh_contentembed_destroystorage)
 
 **Parameters**:
 
@@ -419,7 +419,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Storage_CreateStream(ContentEmbed_Storage
 
 **Description**
 
-Creates a [ContentEmbed_Stream](capi-contentembed-contentembed-stream.md) object for the parent storage object and name of an OE document. <br>You can destroy the instance using [OH_ContentEmbed_DestroyStream](capi-content-embed-document-h.md#oh_contentembed_destroystream) to avoid memory leaks.
+Creates a [ContentEmbed_Stream](capi-contentembed-contentembed-stream.md) object for the parent storage object and name of an OE document. <br>You can destroy the instance using [OH_ContentEmbed_DestroyStream()](capi-content-embed-document-h.md#oh_contentembed_destroystream) to avoid memory leaks.
 
 <!--Device-ContentEmbed_ErrorCode OH_ContentEmbed_Storage_CreateStream(ContentEmbed_Storage *parentStorage, const char *name, ContentEmbed_Stream **childStream)--><!--Device-ContentEmbed_ErrorCode OH_ContentEmbed_Storage_CreateStream(ContentEmbed_Storage *parentStorage, const char *name, ContentEmbed_Stream **childStream)-End-->
 
@@ -427,13 +427,13 @@ Creates a [ContentEmbed_Stream](capi-contentembed-contentembed-stream.md) object
 
 **Since**: 24
 
-**Resource release**: [OH_ContentEmbed_DestroyStream](#oh_contentembed_destroystream)
+**Resource release**: [OH_ContentEmbed_DestroyStream()](#oh_contentembed_destroystream)
 
 **Parameters**:
 
 | Parameter | Description |
 | -- | -- |
-| [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md) \*parentStorage | Pointer to the parent storage object of an OE document. <br>You can call [OH_ContentEmbed_Storage_DeleteEntry](capi-content-embed-document-h.md#oh_contentembed_storage_deleteentry) to delete a specified child stream object from the parent storage object. <br>You can call [OH_ContentEmbed_Storage_DeleteAllEntry](capi-content-embed-document-h.md#oh_contentembed_storage_deleteallentry) to delete all child stream objects from the parent storage object. |
+| [ContentEmbed_Storage](capi-contentembed-contentembed-storage.md) \*parentStorage | Pointer to the parent storage object of an OE document. <br>You can call [OH_ContentEmbed_Storage_DeleteEntry()](capi-content-embed-document-h.md#oh_contentembed_storage_deleteentry) to delete a specified child stream object from the parent storage object. <br>You can call [OH_ContentEmbed_Storage_DeleteAllEntry()](capi-content-embed-document-h.md#oh_contentembed_storage_deleteallentry) to delete all child stream objects from the parent storage object. |
 | const char \*name | Name of the stream to be created, which is used to identify and search for the stream. The value cannot be an empty string. It can contain a maximum of 31 characters and cannot contain invalid characters, such as '/', '\', ':', and '!'. |
 | [ContentEmbed_Stream](capi-contentembed-contentembed-stream.md) \*\*childStream | Output parameter. After the call is successful, the pointer points to the newly created stream object of the OE document. |
 
@@ -451,7 +451,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Storage_GetStream(ContentEmbed_Storage *p
 
 **Description**
 
-Obtains the child [ContentEmbed_Stream](capi-contentembed-contentembed-stream.md) object from the parent storage object and name of the OE document. <br>You can destroy the instance using [OH_ContentEmbed_DestroyStream](capi-content-embed-document-h.md#oh_contentembed_destroystream) to avoid memory leaks.
+Obtains the child [ContentEmbed_Stream](capi-contentembed-contentembed-stream.md) object from the parent storage object and name of the OE document. <br>You can destroy the instance using [OH_ContentEmbed_DestroyStream()](capi-content-embed-document-h.md#oh_contentembed_destroystream) to avoid memory leaks.
 
 <!--Device-ContentEmbed_ErrorCode OH_ContentEmbed_Storage_GetStream(ContentEmbed_Storage *parentStorage, const char *name, ContentEmbed_Stream **childStream)--><!--Device-ContentEmbed_ErrorCode OH_ContentEmbed_Storage_GetStream(ContentEmbed_Storage *parentStorage, const char *name, ContentEmbed_Stream **childStream)-End-->
 
@@ -459,7 +459,7 @@ Obtains the child [ContentEmbed_Stream](capi-contentembed-contentembed-stream.md
 
 **Since**: 24
 
-**Resource release**: [OH_ContentEmbed_DestroyStream](#oh_contentembed_destroystream)
+**Resource release**: [OH_ContentEmbed_DestroyStream()](#oh_contentembed_destroystream)
 
 **Parameters**:
 
@@ -833,7 +833,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_StorageElements_Create(ContentEmbed_Stora
 
 **Description**
 
-Creates and initializes a [ContentEmbed_StorageElements](capi-contentembed-contentembed-storageelements.md) instance. <br>You can destroy the instance using [OH_ContentEmbed_StorageElements_Destroy](capi-content-embed-document-h.md#oh_contentembed_storageelements_destroy) to avoid memory leaks.
+Creates and initializes a [ContentEmbed_StorageElements](capi-contentembed-contentembed-storageelements.md) instance. <br>You can destroy the instance using [OH_ContentEmbed_StorageElements_Destroy()](capi-content-embed-document-h.md#oh_contentembed_storageelements_destroy) to avoid memory leaks.
 
 <!--Device-ContentEmbed_ErrorCode OH_ContentEmbed_StorageElements_Create(ContentEmbed_StorageElements **storageElements)--><!--Device-ContentEmbed_ErrorCode OH_ContentEmbed_StorageElements_Create(ContentEmbed_StorageElements **storageElements)-End-->
 
@@ -841,7 +841,7 @@ Creates and initializes a [ContentEmbed_StorageElements](capi-contentembed-conte
 
 **Since**: 24
 
-**Resource release**: [OH_ContentEmbed_StorageElements_Destroy](#oh_contentembed_storageelements_destroy)
+**Resource release**: [OH_ContentEmbed_StorageElements_Destroy()](#oh_contentembed_storageelements_destroy)
 
 **Parameters**:
 

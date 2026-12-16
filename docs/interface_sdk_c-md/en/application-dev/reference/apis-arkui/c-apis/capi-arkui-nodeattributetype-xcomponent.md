@@ -32,7 +32,7 @@ NODE_XCOMPONENT_TYPE
 
 **Description**
 
-Specifies the type of the <b>XComponent</b> component. This attribute is read-only. The type of the <b>XComponent</b> component must be explicitly set during creation using[ARKUI_NODE_XCOMPONENT](capi-native-node-h.md#arkui_nodetype) or [ARKUI_NODE_XCOMPONENT_TEXTURE](capi-native-node-h.md#arkui_nodetype), and cannot be modified afterward. Attempting to change the type through [setAttribute](capi-arkui-nativemodule-arkui-nativenodeapi-1.md#setattribute) will cause rendering exceptions.<br> **Format of the return value [ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md):** <ul> <li>.value[0].i32: type [ArkUI_XComponentType](capi-xcomponent-h.md#arkui_xcomponenttype).</li> </ul>
+Specifies the type of the <b>XComponent</b> component. This attribute is read-only. The type of the <b>XComponent</b> component must be explicitly set during creation using[ARKUI_NODE_XCOMPONENT](capi-native-node-h.md#arkui_nodetype) or [ARKUI_NODE_XCOMPONENT_TEXTURE](capi-native-node-h.md#arkui_nodetype), and cannot be modified afterward. Attempting to change the type through [setAttribute()](capi-arkui-nativemodule-arkui-nativenodeapi-1.md#setattribute) will cause rendering exceptions.<br> **Format of the return value [ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md):** <ul> <li>.value[0].i32: type [ArkUI_XComponentType](capi-xcomponent-h.md#arkui_xcomponenttype).</li> </ul>
 
 <!--Device-NODE_XCOMPONENT_TYPE--><!--Device-NODE_XCOMPONENT_TYPE-End-->
 
@@ -46,7 +46,7 @@ NODE_XCOMPONENT_SURFACE_SIZE
 
 **Description**
 
-Size of the surface held by the **XComponent** component. This attribute can only be obtained through APIs. If you attempt to modify the size of the surface by using the [setAttribute](capi-arkui-nativemodule-arkui-nativenodeapi-1.md#setattribute) API, the setting does not take effect.<br> **Format of the return value [ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md):** <ul> <li>.value[0].u32: Width, in px.</li> <li>.value[1].u32: Height, in px.</li> </ul>
+Size of the surface held by the **XComponent** component. This attribute can only be obtained through APIs. If you attempt to modify the size of the surface by using the [setAttribute()](capi-arkui-nativemodule-arkui-nativenodeapi-1.md#setattribute) API, the setting does not take effect.<br> **Format of the return value [ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md):** <ul> <li>.value[0].u32: Width, in px.</li> <li>.value[1].u32: Height, in px.</li> </ul>
 
 <!--Device-NODE_XCOMPONENT_SURFACE_SIZE--><!--Device-NODE_XCOMPONENT_SURFACE_SIZE-End-->
 

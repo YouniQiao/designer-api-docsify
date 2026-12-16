@@ -6,7 +6,7 @@ typedef struct ScsiPeripheral_DeviceMemMap {...} ScsiPeripheral_DeviceMemMap
 
 ## Overview
 
-Represents the device memory mapping created by calling [OH_ScsiPeripheral_CreateDeviceMemMap](capi-scsi-peripheral-api-h.md#oh_scsiperipheral_createdevicememmap). The buffer that uses the device memory mapping can provide better performance.
+Represents the device memory mapping created by calling [OH_ScsiPeripheral_CreateDeviceMemMap()](capi-scsi-peripheral-api-h.md#oh_scsiperipheral_createdevicememmap). The buffer that uses the device memory mapping can provide better performance.
 
 <!--Device-struct ScsiPeripheral_DeviceMemMap {...}--><!--Device-struct ScsiPeripheral_DeviceMemMap {...}-End-->
 

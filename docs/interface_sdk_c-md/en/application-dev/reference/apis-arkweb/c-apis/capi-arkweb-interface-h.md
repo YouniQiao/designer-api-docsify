@@ -2,7 +2,7 @@
 
 ## Overview
 
-`arkweb_interface.h` is the core entry header file of ArkWeb on the native side (C/C++): it defines the basic Native API type [ArkWeb_AnyNativeAPI](capi-web-arkweb-anynativeapi.md) and the API type enum [ArkWeb_NativeAPIVariantKind](capi-arkweb-interface-h.md#arkweb_nativeapivariantkind), provides the [OH_ArkWeb_GetNativeAPI](capi-arkweb-interface-h.md#oh_arkweb_getnativeapi) interface for obtaining specific Native API structs such as Controller, Component, and CookieManager on demand, and also provides [OH_ArkWeb_RegisterScrollCallback](capi-arkweb-interface-h.md#oh_arkweb_registerscrollcallback) for registering scroll event callbacks of the Web component. When developers need to control Web component behavior in native code (such as executing JavaScript, managing cookies, monitoring component lifecycle or scroll events), they should first obtain the corresponding Native API through this header file, while capabilities such as page rendering and display still need to be provided by the Web component on the ArkTS side.
+`arkweb_interface.h` is the core entry header file of ArkWeb on the native side (C/C++): it defines the basic Native API type [ArkWeb_AnyNativeAPI](capi-web-arkweb-anynativeapi.md) and the API type enum [ArkWeb_NativeAPIVariantKind](capi-arkweb-interface-h.md#arkweb_nativeapivariantkind), provides the [OH_ArkWeb_GetNativeAPI()](capi-arkweb-interface-h.md#oh_arkweb_getnativeapi) interface for obtaining specific Native API structs such as Controller, Component, and CookieManager on demand, and also provides [OH_ArkWeb_RegisterScrollCallback()](capi-arkweb-interface-h.md#oh_arkweb_registerscrollcallback) for registering scroll event callbacks of the Web component. When developers need to control Web component behavior in native code (such as executing JavaScript, managing cookies, monitoring component lifecycle or scroll events), they should first obtain the corresponding Native API through this header file, while capabilities such as page rendering and display still need to be provided by the Web component on the ArkTS side.
 
 **Library**: libohweb.so
 
@@ -18,7 +18,7 @@
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [ArkWeb_AnyNativeAPI](capi-web-arkweb-anynativeapi.md) | ArkWeb_AnyNativeAPI | ArkWeb_AnyNativeAPI is the basic struct type of ArkWeb Native API, used to uniformly represent pointers to various Native API structs obtained through the [OH_ArkWeb_GetNativeAPI](capi-arkweb-interface-h.md#oh_arkweb_getnativeapi) API. This struct contains a size member of the size_t type, which records the size of the current struct. |
+| [ArkWeb_AnyNativeAPI](capi-web-arkweb-anynativeapi.md) | ArkWeb_AnyNativeAPI | ArkWeb_AnyNativeAPI is the basic struct type of ArkWeb Native API, used to uniformly represent pointers to various Native API structs obtained through the [OH_ArkWeb_GetNativeAPI()](capi-arkweb-interface-h.md#oh_arkweb_getnativeapi) API. This struct contains a size member of the size_t type, which records the size of the current struct. |
 
 ### Enums
 

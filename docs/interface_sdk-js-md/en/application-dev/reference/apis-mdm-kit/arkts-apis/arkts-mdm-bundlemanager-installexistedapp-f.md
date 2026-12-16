@@ -50,3 +50,5 @@ Install an existing app for a specified user.
 | [9200016](../errorcode-enterpriseDeviceManager.md#9200016-service-timeout) | Service timeout. |
 | [9201002](../errorcode-enterpriseDeviceManager.md#9201002-failed-to-install-the-enterprise-application) | Failed to install the application. |
 | [9201023](../errorcode-enterpriseDeviceManager.md#9201023-application-installation-failure-due-to-prohibition-by-enterprise-device-management) | Failed to install the HAP because enterprise device management disallows the installation. |
+| 9201083 | Failed to verify the installation package distribution type. |
+| 9201085 | Failed to install the HAP duo to target account constraints. |

@@ -55,7 +55,7 @@ Creates an OH_AuxiliaryPictureNative object with a specified memory type. By def
 
 **Since**: 26.0.0
 
-**Resource release**: [OH_AuxiliaryPictureNative_Release](capi-picture-native-h.md#oh_auxiliarypicturenative_release)
+**Resource release**: [OH_AuxiliaryPictureNative_Release()](capi-picture-native-h.md#oh_auxiliarypicturenative_release)
 
 **System API:** This is a system API.
 
@@ -91,7 +91,7 @@ Creates an OH_DecomposeOptions object.
 
 **Since**: 26.0.0
 
-**Resource release**: [OH_DecomposeOptions_Release](#oh_decomposeoptions_release)
+**Resource release**: [OH_DecomposeOptions_Release()](#oh_decomposeoptions_release)
 
 **System API:** This is a system API.
 
@@ -277,7 +277,7 @@ Decomposes an HDR pixel map into a Picture object which contains an SDR pixel ma
 
 **Since**: 26.0.0
 
-**Resource release**: [OH_PictureNative_Release](capi-picture-native-h.md#oh_picturenative_release)
+**Resource release**: [OH_PictureNative_Release()](capi-picture-native-h.md#oh_picturenative_release)
 
 **System API:** This is a system API.
 
@@ -343,7 +343,7 @@ Converts an ArkTS <b>Picture</b> object represented by a napi_value to an [OH_Pi
 
 **Since**: 26.0.1
 
-**Resource release**: [OH_PictureNative_Release](capi-picture-native-h.md#oh_picturenative_release)
+**Resource release**: [OH_PictureNative_Release()](capi-picture-native-h.md#oh_picturenative_release)
 
 **System API:** This is a system API.
 
@@ -353,7 +353,7 @@ Converts an ArkTS <b>Picture</b> object represented by a napi_value to an [OH_Pi
 | -- | -- |
 | napi_env env | [in] The N-API environment to which pictureNapi belongs. This parameter must not be nullptr. This function must be called on the thread associated with env. |
 | napi_value pictureNapi | [in] A valid napi_value handle to the ArkTS Picture object to convert. The object must belong to env and must not have been explicitly released. This function does not release or take ownership of the input ArkTS Picture object. |
-| [OH_PictureNative](capi-image-nativemodule-oh-picturenative.md) \*\*outOwnedPictureNative | [out] Pointer to an OH_PictureNative pointer variable that receives the newly created native object. The pointer must not be nullptr. The output variable is left unchanged on failure. The caller owns the OH_PictureNative object and must release it by calling [OH_PictureNative_Release](capi-picture-native-h.md#oh_picturenative_release) when it is no longer needed. Explicit release or garbage collection of the input ArkTS Picture object after a successful conversion does not invalidate the created OH_PictureNative object. |
+| [OH_PictureNative](capi-image-nativemodule-oh-picturenative.md) \*\*outOwnedPictureNative | [out] Pointer to an OH_PictureNative pointer variable that receives the newly created native object. The pointer must not be nullptr. The output variable is left unchanged on failure. The caller owns the OH_PictureNative object and must release it by calling [OH_PictureNative_Release()](capi-picture-native-h.md#oh_picturenative_release) when it is no longer needed. Explicit release or garbage collection of the input ArkTS Picture object after a successful conversion does not invalidate the created OH_PictureNative object. |
 
 **Returns**:
 

@@ -26,10 +26,10 @@ This file declares the functions related to the region in the drawing module, in
 | -- | -- |
 | [OH_Drawing_Region\* OH_Drawing_RegionCreate(void)](#oh_drawing_regioncreate) | Creates an **OH_Drawing_Region** object for more accurate graphical control. |
 | [OH_Drawing_Region\* OH_Drawing_RegionCopy(const OH_Drawing_Region\* region)](#oh_drawing_regioncopy) | Creates a copy of a region object. |
-| [bool OH_Drawing_RegionContains(OH_Drawing_Region\* region, int32_t x, int32_t y)](#oh_drawing_regioncontains) | Checks whether a region contains the specified point. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **region** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [bool OH_Drawing_RegionOp(OH_Drawing_Region\* region, const OH_Drawing_Region\* other, OH_Drawing_RegionOpMode op)](#oh_drawing_regionop) | Merges two regions based on the specified region operation type. <br>This API generates an error code, which can be obtained through [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). <br>Returns OH_DRAWING_ERROR_INVALID_PARAMETER if either region or other is NULL. <br>Returns OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE if op is not within the enum range. |
-| [bool OH_Drawing_RegionSetRect(OH_Drawing_Region\* region, const OH_Drawing_Rect\* rect)](#oh_drawing_regionsetrect) | Sets the boundary for an **OH_Drawing_Region** object. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **region** or **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [bool OH_Drawing_RegionSetPath(OH_Drawing_Region\* region, const OH_Drawing_Path\* path, const OH_Drawing_Region\* clip)](#oh_drawing_regionsetpath) | Sets a region to the area described by the path. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **region**, **path**, or **clip** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [bool OH_Drawing_RegionContains(OH_Drawing_Region\* region, int32_t x, int32_t y)](#oh_drawing_regioncontains) | Checks whether a region contains the specified point. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **region** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [bool OH_Drawing_RegionOp(OH_Drawing_Region\* region, const OH_Drawing_Region\* other, OH_Drawing_RegionOpMode op)](#oh_drawing_regionop) | Merges two regions based on the specified region operation type. <br>This API generates an error code, which can be obtained through [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). <br>Returns OH_DRAWING_ERROR_INVALID_PARAMETER if either region or other is NULL. <br>Returns OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE if op is not within the enum range. |
+| [bool OH_Drawing_RegionSetRect(OH_Drawing_Region\* region, const OH_Drawing_Rect\* rect)](#oh_drawing_regionsetrect) | Sets the boundary for an **OH_Drawing_Region** object. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **region** or **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [bool OH_Drawing_RegionSetPath(OH_Drawing_Region\* region, const OH_Drawing_Path\* path, const OH_Drawing_Region\* clip)](#oh_drawing_regionsetpath) | Sets a region to the area described by the path. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **region**, **path**, or **clip** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
 | [void OH_Drawing_RegionDestroy(OH_Drawing_Region\* region)](#oh_drawing_regiondestroy) | Destroys an **OH_Drawing_Region** object and reclaims the memory occupied by the object. |
 | [OH_Drawing_ErrorCode OH_Drawing_RegionEmpty(OH_Drawing_Region\* region)](#oh_drawing_regionempty) | Sets the existing region to empty. |
 | [OH_Drawing_ErrorCode OH_Drawing_RegionGetBoundaryPath(const OH_Drawing_Region\* region, OH_Drawing_Path\* path)](#oh_drawing_regiongetboundarypath) | Sets the path as the boundary of the region. If the region is empty, the path is also empty. |
@@ -129,7 +129,7 @@ bool OH_Drawing_RegionContains(OH_Drawing_Region* region, int32_t x, int32_t y)
 
 **Description**
 
-Checks whether a region contains the specified point. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **region** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Checks whether a region contains the specified point. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **region** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-bool OH_Drawing_RegionContains(OH_Drawing_Region* region, int32_t x, int32_t y)--><!--Device-bool OH_Drawing_RegionContains(OH_Drawing_Region* region, int32_t x, int32_t y)-End-->
 
@@ -159,7 +159,7 @@ bool OH_Drawing_RegionOp(OH_Drawing_Region* region, const OH_Drawing_Region* oth
 
 **Description**
 
-Merges two regions based on the specified region operation type. <br>This API generates an error code, which can be obtained through [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). <br>Returns OH_DRAWING_ERROR_INVALID_PARAMETER if either region or other is NULL. <br>Returns OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE if op is not within the enum range.
+Merges two regions based on the specified region operation type. <br>This API generates an error code, which can be obtained through [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). <br>Returns OH_DRAWING_ERROR_INVALID_PARAMETER if either region or other is NULL. <br>Returns OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE if op is not within the enum range.
 
 <!--Device-bool OH_Drawing_RegionOp(OH_Drawing_Region* region, const OH_Drawing_Region* other, OH_Drawing_RegionOpMode op)--><!--Device-bool OH_Drawing_RegionOp(OH_Drawing_Region* region, const OH_Drawing_Region* other, OH_Drawing_RegionOpMode op)-End-->
 
@@ -189,7 +189,7 @@ bool OH_Drawing_RegionSetRect(OH_Drawing_Region* region, const OH_Drawing_Rect* 
 
 **Description**
 
-Sets the boundary for an **OH_Drawing_Region** object. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **region** or **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Sets the boundary for an **OH_Drawing_Region** object. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **region** or **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-bool OH_Drawing_RegionSetRect(OH_Drawing_Region* region, const OH_Drawing_Rect* rect)--><!--Device-bool OH_Drawing_RegionSetRect(OH_Drawing_Region* region, const OH_Drawing_Rect* rect)-End-->
 
@@ -218,7 +218,7 @@ bool OH_Drawing_RegionSetPath(OH_Drawing_Region* region, const OH_Drawing_Path* 
 
 **Description**
 
-Sets a region to the area described by the path. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **region**, **path**, or **clip** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Sets a region to the area described by the path. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **region**, **path**, or **clip** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-bool OH_Drawing_RegionSetPath(OH_Drawing_Region* region, const OH_Drawing_Path* path, const OH_Drawing_Region* clip)--><!--Device-bool OH_Drawing_RegionSetPath(OH_Drawing_Region* region, const OH_Drawing_Path* path, const OH_Drawing_Region* clip)-End-->
 

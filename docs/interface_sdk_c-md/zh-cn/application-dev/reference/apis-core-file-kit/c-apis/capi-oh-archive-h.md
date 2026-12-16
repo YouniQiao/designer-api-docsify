@@ -262,7 +262,7 @@ OH_Archive_Reader_Ctx OH_Archive_Reader_OpenFile(const char *infile)
 
 **起始版本：** 26.0.0
 
-**资源释放：** [OH_Archive_Reader_Close](#oh_archive_reader_close)
+**资源释放：** [OH_Archive_Reader_Close()](#oh_archive_reader_close)
 
 **参数：**
 
@@ -383,7 +383,7 @@ OH_Archive_Writer_Ctx OH_Archive_Writer_OpenFile(const char *outfile, OH_Archive
 
 **起始版本：** 26.0.0
 
-**资源释放：** [OH_Archive_Writer_Close](#oh_archive_writer_close)
+**资源释放：** [OH_Archive_Writer_Close()](#oh_archive_writer_close)
 
 **参数：**
 
@@ -627,7 +627,7 @@ OH_Archive_StreamWrite_Ctx OH_Archive_StreamWrite_Create(OH_Archive_Stream_Confi
 
 **起始版本：** 26.0.0
 
-**资源释放：** [OH_Archive_StreamWrite_Destroy](#oh_archive_streamwrite_destroy)
+**资源释放：** [OH_Archive_StreamWrite_Destroy()](#oh_archive_streamwrite_destroy)
 
 **参数：**
 
@@ -663,7 +663,7 @@ OH_Archive_ErrCode OH_Archive_StreamWrite_Start(OH_Archive_StreamWrite_Ctx ctx, 
 | -- | -- |
 | OH_Archive_StreamWrite_Ctx ctx | 流式压缩的上下文结构体。 |
 | [OH_Archive_Stream_OutputHandler](capi-oh-archive-h.md#oh_archive_stream_outputhandler) outputHandler | 用户自定义的压缩数据回调函数。 |
-| void\* userData | 用户自定义上下文，将在回调中传回。userData由调用方持有，在[OH_Archive_StreamWrite_End](capi-oh-archive-h.md#oh_archive_streamwrite_end)完成前必须保持有效。 |
+| void\* userData | 用户自定义上下文，将在回调中传回。userData由调用方持有，在[OH_Archive_StreamWrite_End()](capi-oh-archive-h.md#oh_archive_streamwrite_end)完成前必须保持有效。 |
 
 **返回值：**
 
@@ -825,7 +825,7 @@ OH_Archive_StreamRead_Ctx OH_Archive_StreamRead_Create(OH_Archive_Stream_Config 
 
 **起始版本：** 26.0.0
 
-**资源释放：** [OH_Archive_StreamRead_Destroy](#oh_archive_streamread_destroy)
+**资源释放：** [OH_Archive_StreamRead_Destroy()](#oh_archive_streamread_destroy)
 
 **参数：**
 
@@ -861,7 +861,7 @@ OH_Archive_ErrCode OH_Archive_StreamRead_Start(OH_Archive_StreamRead_Ctx ctx, OH
 | -- | -- |
 | OH_Archive_StreamRead_Ctx ctx | 流式解压缩的上下文结构体。 |
 | [OH_Archive_Stream_OutputHandler](capi-oh-archive-h.md#oh_archive_stream_outputhandler) outputHandler | 用户自定义的解压缩数据回调函数。 |
-| void\* userData | 用户自定义上下文，将在回调中传回。userData由调用方持有，在[OH_Archive_StreamRead_End](capi-oh-archive-h.md#oh_archive_streamread_end)完成前必须保持有效。 |
+| void\* userData | 用户自定义上下文，将在回调中传回。userData由调用方持有，在[OH_Archive_StreamRead_End()](capi-oh-archive-h.md#oh_archive_streamread_end)完成前必须保持有效。 |
 
 **返回值：**
 

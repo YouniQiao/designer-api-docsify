@@ -88,7 +88,7 @@ Creates KDF parameters.
 
 **Since**: 20
 
-**Resource release**: [OH_CryptoKdfParams_Destroy](#oh_cryptokdfparams_destroy)
+**Resource release**: [OH_CryptoKdfParams_Destroy()](#oh_cryptokdfparams_destroy)
 
 **Parameters**:
 
@@ -105,7 +105,7 @@ Creates KDF parameters.
 
 **Reference**:
 
-[OH_CryptoKdfParams_SetParam](capi-crypto-kdf-h.md#oh_cryptokdfparams_setparam)
+[OH_CryptoKdfParams_SetParam()](capi-crypto-kdf-h.md#oh_cryptokdfparams_setparam)
 
 
 ### OH_CryptoKdfParams_SetParam()
@@ -176,7 +176,7 @@ Creates a KDF context based on the given algorithm name.
 
 **Since**: 20
 
-**Resource release**: [OH_CryptoKdf_Destroy](#oh_cryptokdf_destroy)
+**Resource release**: [OH_CryptoKdf_Destroy()](#oh_cryptokdf_destroy)
 
 **Parameters**:
 
@@ -193,7 +193,7 @@ Creates a KDF context based on the given algorithm name.
 
 **Reference**:
 
-[OH_CryptoKdf_Derive](capi-crypto-kdf-h.md#oh_cryptokdf_derive)
+[OH_CryptoKdf_Derive()](capi-crypto-kdf-h.md#oh_cryptokdf_derive)
 
 
 ### OH_CryptoKdf_Derive()
@@ -212,7 +212,7 @@ Derives a key.
 
 **Since**: 20
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 

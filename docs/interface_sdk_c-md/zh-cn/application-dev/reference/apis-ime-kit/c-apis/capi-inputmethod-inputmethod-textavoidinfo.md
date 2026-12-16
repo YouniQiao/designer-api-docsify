@@ -10,13 +10,13 @@ typedef struct InputMethod_TextAvoidInfo InputMethod_TextAvoidInfo
 
 | 函数 | 说明 |
 | --- | --- |
-| [OH_TextAvoidInfo_Create](capi-inputmethod-text-avoid-info-capi-h.md#oh_textavoidinfo_create) |创建 InputMethod_TextAvoidInfo实例 |
-| [OH_TextAvoidInfo_Destroy](capi-inputmethod-text-avoid-info-capi-h.md#oh_textavoidinfo_destroy) |销毁 InputMethod_TextAvoidInfo实例 |
-| [OH_TextAvoidInfo_SetPositionY](capi-inputmethod-text-avoid-info-capi-h.md#oh_textavoidinfo_setpositiony) | 设置Y坐标值 |
-| [OH_TextAvoidInfo_SetHeight](capi-inputmethod-text-avoid-info-capi-h.md#oh_textavoidinfo_setheight) | 设置高度值 |
-| [OH_TextAvoidInfo_GetPositionY](capi-inputmethod-text-avoid-info-capi-h.md#oh_textavoidinfo_getpositiony) | 获取Y坐标值 |
-| [OH_TextAvoidInfo_GetHeight](capi-inputmethod-text-avoid-info-capi-h.md#oh_textavoidinfo_getheight) | 获取高度值 |
-| [OH_TextConfig_GetTextAvoidInfo](capi-inputmethod-text-config-capi-h.md#oh_textconfig_gettextavoidinfo) | 从TextConfig中获取TextAvoidInfo |
+| [OH_TextAvoidInfo_Create()](capi-inputmethod-text-avoid-info-capi-h.md#oh_textavoidinfo_create) |创建 InputMethod_TextAvoidInfo实例 |
+| [OH_TextAvoidInfo_Destroy()](capi-inputmethod-text-avoid-info-capi-h.md#oh_textavoidinfo_destroy) |销毁 InputMethod_TextAvoidInfo实例 |
+| [OH_TextAvoidInfo_SetPositionY()](capi-inputmethod-text-avoid-info-capi-h.md#oh_textavoidinfo_setpositiony) | 设置Y坐标值 |
+| [OH_TextAvoidInfo_SetHeight()](capi-inputmethod-text-avoid-info-capi-h.md#oh_textavoidinfo_setheight) | 设置高度值 |
+| [OH_TextAvoidInfo_GetPositionY()](capi-inputmethod-text-avoid-info-capi-h.md#oh_textavoidinfo_getpositiony) | 获取Y坐标值 |
+| [OH_TextAvoidInfo_GetHeight()](capi-inputmethod-text-avoid-info-capi-h.md#oh_textavoidinfo_getheight) | 获取高度值 |
+| [OH_TextConfig_GetTextAvoidInfo()](capi-inputmethod-text-config-capi-h.md#oh_textconfig_gettextavoidinfo) | 从TextConfig中获取TextAvoidInfo |
 
 <br> <br>相关结构体：<br>
 

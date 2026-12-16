@@ -20,9 +20,9 @@ This file declares the capabilities for obtaining the character position in a te
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [OH_Drawing_Array\* OH_Drawing_TypographyGetTextLines(OH_Drawing_Typography\* typography)](#oh_drawing_typographygettextlines) | - | Obtains the array of text lines in a typography object. This array contains one or more text line objects. Release this pointer by calling [OH_Drawing_DestroyTextLines](capi-drawing-text-line-h.md#oh_drawing_destroytextlines) when this object is no longer needed. |
+| [OH_Drawing_Array\* OH_Drawing_TypographyGetTextLines(OH_Drawing_Typography\* typography)](#oh_drawing_typographygettextlines) | - | Obtains the array of text lines in a typography object. This array contains one or more text line objects. Release this pointer by calling [OH_Drawing_DestroyTextLines()](capi-drawing-text-line-h.md#oh_drawing_destroytextlines) when this object is no longer needed. |
 | [void OH_Drawing_DestroyTextLines(OH_Drawing_Array\* lines)](#oh_drawing_destroytextlines) | - | Releases the memory occupied by a text line array. |
-| [void OH_Drawing_DestroyTextLine(OH_Drawing_TextLine\* line)](#oh_drawing_destroytextline) | - | Releases the memory of a single text line object. Only the memory of a text line object that is independently allocated can be released. The memory of a text line object obtained from a line array through [OH_Drawing_GetTextLineByIndex](capi-drawing-text-line-h.md#oh_drawing_gettextlinebyindex) cannot be released. |
+| [void OH_Drawing_DestroyTextLine(OH_Drawing_TextLine\* line)](#oh_drawing_destroytextline) | - | Releases the memory of a single text line object. Only the memory of a text line object that is independently allocated can be released. The memory of a text line object obtained from a line array through [OH_Drawing_GetTextLineByIndex()](capi-drawing-text-line-h.md#oh_drawing_gettextlinebyindex) cannot be released. |
 | [OH_Drawing_TextLine\* OH_Drawing_GetTextLineByIndex(OH_Drawing_Array\* lines, size_t index)](#oh_drawing_gettextlinebyindex) | - | Obtains the text line object with the specified index in a text line array. |
 | [double OH_Drawing_TextLineGetGlyphCount(OH_Drawing_TextLine\* line)](#oh_drawing_textlinegetglyphcount) | - | Obtains the number of glyphs in a text line object. |
 | [void OH_Drawing_TextLineGetTextRange(OH_Drawing_TextLine\* line, size_t\* start, size_t\* end)](#oh_drawing_textlinegettextrange) | - | Obtains the range of the text in a text line object in the entire paragraph. |
@@ -50,7 +50,7 @@ OH_Drawing_Array* OH_Drawing_TypographyGetTextLines(OH_Drawing_Typography* typog
 
 **Description**
 
-Obtains the array of text lines in a typography object. This array contains one or more text line objects. Release this pointer by calling [OH_Drawing_DestroyTextLines](capi-drawing-text-line-h.md#oh_drawing_destroytextlines) when this object is no longer needed.
+Obtains the array of text lines in a typography object. This array contains one or more text line objects. Release this pointer by calling [OH_Drawing_DestroyTextLines()](capi-drawing-text-line-h.md#oh_drawing_destroytextlines) when this object is no longer needed.
 
 <!--Device-OH_Drawing_Array* OH_Drawing_TypographyGetTextLines(OH_Drawing_Typography* typography)--><!--Device-OH_Drawing_Array* OH_Drawing_TypographyGetTextLines(OH_Drawing_Typography* typography)-End-->
 
@@ -100,7 +100,7 @@ void OH_Drawing_DestroyTextLine(OH_Drawing_TextLine* line)
 
 **Description**
 
-Releases the memory of a single text line object. Only the memory of a text line object that is independently allocated can be released. The memory of a text line object obtained from a line array through [OH_Drawing_GetTextLineByIndex](capi-drawing-text-line-h.md#oh_drawing_gettextlinebyindex) cannot be released.
+Releases the memory of a single text line object. Only the memory of a text line object that is independently allocated can be released. The memory of a text line object obtained from a line array through [OH_Drawing_GetTextLineByIndex()](capi-drawing-text-line-h.md#oh_drawing_gettextlinebyindex) cannot be released.
 
 <!--Device-void OH_Drawing_DestroyTextLine(OH_Drawing_TextLine* line)--><!--Device-void OH_Drawing_DestroyTextLine(OH_Drawing_TextLine* line)-End-->
 
@@ -221,7 +221,7 @@ Obtains the array of text rendering units [OH_Drawing_Run](capi-drawing-oh-drawi
 
 | Type | Description |
 | -- | -- |
-| [OH_Drawing_Array\*](capi-drawing-oh-drawing-array.md) | Pointer to the [OH_Drawing_Array](capi-drawing-oh-drawing-array.md) array of text rendering units [OH_Drawing_Run](capi-drawing-oh-drawing-run.md). When the [OH_Drawing_Array](capi-drawing-oh-drawing-array.md) is no longer needed, please use the [OH_Drawing_DestroyRuns](capi-drawing-text-line-h.md#oh_drawing_destroyruns) API to release the pointer of the object. |
+| [OH_Drawing_Array\*](capi-drawing-oh-drawing-array.md) | Pointer to the [OH_Drawing_Array](capi-drawing-oh-drawing-array.md) array of text rendering units [OH_Drawing_Run](capi-drawing-oh-drawing-run.md). When the [OH_Drawing_Array](capi-drawing-oh-drawing-array.md) is no longer needed, please use the [OH_Drawing_DestroyRuns()](capi-drawing-text-line-h.md#oh_drawing_destroyruns) API to release the pointer of the object. |
 
 ### OH_Drawing_DestroyRuns()
 
@@ -328,7 +328,7 @@ Creates a truncated text line object. Truncates the original text line based on 
 
 | Type | Description |
 | -- | -- |
-| [OH_Drawing_TextLine\*](capi-drawing-oh-drawing-textline.md) | Pointer to the truncated text line object [OH_Drawing_TextLine](capi-drawing-oh-drawing-textline.md). <br>NULL is returned when line or ellipsis is NULL. <br>Please use [OH_Drawing_DestroyTextLine](capi-drawing-text-line-h.md#oh_drawing_destroytextline) to release the object's memory when it is no longer needed. |
+| [OH_Drawing_TextLine\*](capi-drawing-oh-drawing-textline.md) | Pointer to the truncated text line object [OH_Drawing_TextLine](capi-drawing-oh-drawing-textline.md). <br>NULL is returned when line or ellipsis is NULL. <br>Please use [OH_Drawing_DestroyTextLine()](capi-drawing-text-line-h.md#oh_drawing_destroytextline) to release the object's memory when it is no longer needed. |
 
 ### OH_Drawing_TextLineGetTypographicBounds()
 
@@ -387,7 +387,7 @@ Obtains the image bounds of the text line object. The image bounds of a text lin
 
 | Type | Description |
 | -- | -- |
-| [OH_Drawing_Rect\*](capi-drawing-oh-drawing-rect.md) | Pointer to the image bounds [OH_Drawing_Rect](capi-drawing-oh-drawing-rect.md) of the text line object. <br>Returns NULL when the passed-in line is NULL. <br>When the [OH_Drawing_Rect](capi-drawing-oh-drawing-rect.md) is no longer needed, please use the [OH_Drawing_RectDestroy](capi-drawing-rect-h.md#oh_drawing_rectdestroy) API to release the pointer of the object. |
+| [OH_Drawing_Rect\*](capi-drawing-oh-drawing-rect.md) | Pointer to the image bounds [OH_Drawing_Rect](capi-drawing-oh-drawing-rect.md) of the text line object. <br>Returns NULL when the passed-in line is NULL. <br>When the [OH_Drawing_Rect](capi-drawing-oh-drawing-rect.md) is no longer needed, please use the [OH_Drawing_RectDestroy()](capi-drawing-rect-h.md#oh_drawing_rectdestroy) API to release the pointer of the object. |
 
 ### OH_Drawing_TextLineGetTrailingSpaceWidth()
 

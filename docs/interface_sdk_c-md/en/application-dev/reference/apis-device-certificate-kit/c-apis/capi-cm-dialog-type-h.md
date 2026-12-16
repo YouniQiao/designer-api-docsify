@@ -34,7 +34,7 @@ Defines the macros, enumeration values, data structures, and error codes used by
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [typedef void (\*OH_CertManager_UkeyAuthDialogResultCallback)(int32_t resultCode, void \*callerContext)](#oh_certmanager_ukeyauthdialogresultcallback) | OH_CertManager_UkeyAuthDialogResultCallback | Defines the callback function for USB key PIN authentication. The resultCode parameter indicates the error code of certificate management. For details, see the error code definition of the [OH_CertManager_OpenAuthDialogForUkeyProvider](capi-cm-dialog-api-h.md#oh_certmanager_openauthdialogforukeyprovider) function. The callerContext parameter is the context information of the caller, which is specified by the [OH_CertManager_OpenAuthDialogForUkeyProvider](capi-cm-dialog-api-h.md#oh_certmanager_openauthdialogforukeyprovider) function. |
+| [typedef void (\*OH_CertManager_UkeyAuthDialogResultCallback)(int32_t resultCode, void \*callerContext)](#oh_certmanager_ukeyauthdialogresultcallback) | OH_CertManager_UkeyAuthDialogResultCallback | Defines the callback function for USB key PIN authentication. The resultCode parameter indicates the error code of certificate management. For details, see the error code definition of the [OH_CertManager_OpenAuthDialogForUkeyProvider()](capi-cm-dialog-api-h.md#oh_certmanager_openauthdialogforukeyprovider) function. The callerContext parameter is the context information of the caller, which is specified by the [OH_CertManager_OpenAuthDialogForUkeyProvider()](capi-cm-dialog-api-h.md#oh_certmanager_openauthdialogforukeyprovider) function. |
 
 ## Enum type description
 
@@ -101,7 +101,7 @@ typedef void (*OH_CertManager_UkeyAuthDialogResultCallback)(int32_t resultCode, 
 
 **Description**
 
-Defines the callback function for USB key PIN authentication. The resultCode parameter indicates the error code of certificate management. For details, see the error code definition of the [OH_CertManager_OpenAuthDialogForUkeyProvider](capi-cm-dialog-api-h.md#oh_certmanager_openauthdialogforukeyprovider) function. The callerContext parameter is the context information of the caller, which is specified by the [OH_CertManager_OpenAuthDialogForUkeyProvider](capi-cm-dialog-api-h.md#oh_certmanager_openauthdialogforukeyprovider) function.
+Defines the callback function for USB key PIN authentication. The resultCode parameter indicates the error code of certificate management. For details, see the error code definition of the [OH_CertManager_OpenAuthDialogForUkeyProvider()](capi-cm-dialog-api-h.md#oh_certmanager_openauthdialogforukeyprovider) function. The callerContext parameter is the context information of the caller, which is specified by the [OH_CertManager_OpenAuthDialogForUkeyProvider()](capi-cm-dialog-api-h.md#oh_certmanager_openauthdialogforukeyprovider) function.
 
 <!--Device-typedef void (*OH_CertManager_UkeyAuthDialogResultCallback)(int32_t resultCode, void *callerContext)--><!--Device-typedef void (*OH_CertManager_UkeyAuthDialogResultCallback)(int32_t resultCode, void *callerContext)-End-->
 

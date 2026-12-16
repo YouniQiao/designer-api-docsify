@@ -51,7 +51,7 @@ OH_Crypto_ErrCode OH_CryptoRand_Create(OH_CryptoRand **ctx)
 
 **起始版本：** 20
 
-**资源释放：** [OH_CryptoRand_Destroy](#oh_cryptorand_destroy)
+**资源释放：** [OH_CryptoRand_Destroy()](#oh_cryptorand_destroy)
 
 **参数：**
 
@@ -81,7 +81,7 @@ OH_Crypto_ErrCode OH_CryptoRand_GenerateRandom(OH_CryptoRand *ctx, int len, Cryp
 
 **起始版本：** 20
 
-**资源释放：** [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**资源释放：** [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **参数：**
 

@@ -60,8 +60,8 @@ enum CryptoMac_ParamType
 
 | 枚举项 | 描述 |
 | -- | -- |
-| CRYPTO_MAC_DIGEST_NAME_STR = 0 | HMAC的消息摘要算法名称，通过[OH_CryptoMac_SetParam](capi-crypto-mac-h.md#oh_cryptomac_setparam)设置。 取值："SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"、"SM3"、"MD5"。 从API版本26.0.0开始支持"SHA3-256"、"SHA3-384"、"SHA3-512"。<br>**起始版本：** 20<br><!--Device-CRYPTO_MAC_DIGEST_NAME_STR = 0--><!--Device-CRYPTO_MAC_DIGEST_NAME_STR = 0-End--> |
-| CRYPTO_MAC_CIPHER_NAME_STR = 1 | CMAC的对称加密算法名称，通过[OH_CryptoMac_SetParam](capi-crypto-mac-h.md#oh_cryptomac_setparam)设置。 取值："AES128"、"AES256"。<br>**起始版本：** 20<br><!--Device-CRYPTO_MAC_CIPHER_NAME_STR = 1--><!--Device-CRYPTO_MAC_CIPHER_NAME_STR = 1-End--> |
+| CRYPTO_MAC_DIGEST_NAME_STR = 0 | HMAC的消息摘要算法名称，通过[OH_CryptoMac_SetParam()](capi-crypto-mac-h.md#oh_cryptomac_setparam)设置。 取值："SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"、"SM3"、"MD5"。 从API版本26.0.0开始支持"SHA3-256"、"SHA3-384"、"SHA3-512"。<br>**起始版本：** 20<br><!--Device-CRYPTO_MAC_DIGEST_NAME_STR = 0--><!--Device-CRYPTO_MAC_DIGEST_NAME_STR = 0-End--> |
+| CRYPTO_MAC_CIPHER_NAME_STR = 1 | CMAC的对称加密算法名称，通过[OH_CryptoMac_SetParam()](capi-crypto-mac-h.md#oh_cryptomac_setparam)设置。 取值："AES128"、"AES256"。<br>**起始版本：** 20<br><!--Device-CRYPTO_MAC_CIPHER_NAME_STR = 1--><!--Device-CRYPTO_MAC_CIPHER_NAME_STR = 1-End--> |
 
 
 ## 函数说明
@@ -82,7 +82,7 @@ OH_Crypto_ErrCode OH_CryptoMac_Create(const char *algoName, OH_CryptoMac **ctx)
 
 **起始版本：** 20
 
-**资源释放：** [OH_CryptoMac_Destroy](#oh_cryptomac_destroy)
+**资源释放：** [OH_CryptoMac_Destroy()](#oh_cryptomac_destroy)
 
 **参数：**
 
@@ -99,7 +99,7 @@ OH_Crypto_ErrCode OH_CryptoMac_Create(const char *algoName, OH_CryptoMac **ctx)
 
 **参考：**
 
-[OH_CryptoMac_SetParam](capi-crypto-mac-h.md#oh_cryptomac_setparam)
+[OH_CryptoMac_SetParam()](capi-crypto-mac-h.md#oh_cryptomac_setparam)
 
 
 ### OH_CryptoMac_SetParam()
@@ -134,7 +134,7 @@ OH_Crypto_ErrCode OH_CryptoMac_SetParam(OH_CryptoMac *ctx, CryptoMac_ParamType t
 
 **参考：**
 
-[OH_CryptoMac_Init](capi-crypto-mac-h.md#oh_cryptomac_init)
+[OH_CryptoMac_Init()](capi-crypto-mac-h.md#oh_cryptomac_init)
 
 
 ### OH_CryptoMac_Init()
@@ -168,7 +168,7 @@ OH_Crypto_ErrCode OH_CryptoMac_Init(OH_CryptoMac *ctx, const OH_CryptoSymKey *ke
 
 **参考：**
 
-[OH_CryptoMac_Update](capi-crypto-mac-h.md#oh_cryptomac_update)
+[OH_CryptoMac_Update()](capi-crypto-mac-h.md#oh_cryptomac_update)
 
 
 ### OH_CryptoMac_Update()
@@ -202,7 +202,7 @@ OH_Crypto_ErrCode OH_CryptoMac_Update(OH_CryptoMac *ctx, const Crypto_DataBlob *
 
 **参考：**
 
-[OH_CryptoMac_Final](capi-crypto-mac-h.md#oh_cryptomac_final)
+[OH_CryptoMac_Final()](capi-crypto-mac-h.md#oh_cryptomac_final)
 
 
 ### OH_CryptoMac_Final()
@@ -221,7 +221,7 @@ OH_Crypto_ErrCode OH_CryptoMac_Final(OH_CryptoMac *ctx, Crypto_DataBlob *out)
 
 **起始版本：** 20
 
-**资源释放：** [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**资源释放：** [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **参数：**
 

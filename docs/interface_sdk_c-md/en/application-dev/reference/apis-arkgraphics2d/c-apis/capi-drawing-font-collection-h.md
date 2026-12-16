@@ -46,7 +46,7 @@ Creates an [OH_Drawing_FontCollection](capi-drawing-oh-drawing-fontcollection.md
 
 **Since**: 8
 
-**Resource release**: [OH_Drawing_DestroyFontCollection](#oh_drawing_destroyfontcollection)
+**Resource release**: [OH_Drawing_DestroyFontCollection()](#oh_drawing_destroyfontcollection)
 
 **Deprecated**: 26.0.1
 
@@ -56,7 +56,7 @@ Creates an [OH_Drawing_FontCollection](capi-drawing-oh-drawing-fontcollection.md
 
 | Type | Description |
 | -- | -- |
-| [OH_Drawing_FontCollection\*](capi-drawing-oh-drawing-fontcollection.md) | Pointer to the created font collection object. The font collection pointer object created by this function can only be used by one [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md) object and does not support shared use among multiple OH_Drawing_TypographyCreate objects. To share the same OH_Drawing_FontCollection among multiple OH_Drawing_TypographyCreate objects, use the [OH_Drawing_CreateSharedFontCollection](capi-drawing-font-collection-h.md#oh_drawing_createsharedfontcollection) function to create the OH_Drawing_FontCollection object. |
+| [OH_Drawing_FontCollection\*](capi-drawing-oh-drawing-fontcollection.md) | Pointer to the created font collection object. The font collection pointer object created by this function can only be used by one [OH_Drawing_TypographyCreate](capi-drawing-oh-drawing-typographycreate.md) object and does not support shared use among multiple OH_Drawing_TypographyCreate objects. To share the same OH_Drawing_FontCollection among multiple OH_Drawing_TypographyCreate objects, use the [OH_Drawing_CreateSharedFontCollection()](capi-drawing-font-collection-h.md#oh_drawing_createsharedfontcollection) function to create the OH_Drawing_FontCollection object. |
 
 ### OH_Drawing_DestroyFontCollection()
 
@@ -144,7 +144,7 @@ Creates a shareable [OH_Drawing_FontCollection](capi-drawing-oh-drawing-fontcoll
 
 **Since**: 12
 
-**Resource release**: [OH_Drawing_DestroyFontCollection](#oh_drawing_destroyfontcollection)
+**Resource release**: [OH_Drawing_DestroyFontCollection()](#oh_drawing_destroyfontcollection)
 
 **Returns**:
 

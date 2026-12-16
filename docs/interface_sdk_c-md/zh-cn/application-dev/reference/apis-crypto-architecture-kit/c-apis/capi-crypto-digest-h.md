@@ -51,7 +51,7 @@ OH_Crypto_ErrCode OH_CryptoDigest_Create(const char *algoName, OH_CryptoDigest *
 
 **起始版本：** 12
 
-**资源释放：** [OH_DigestCrypto_Destroy](#oh_digestcrypto_destroy)
+**资源释放：** [OH_DigestCrypto_Destroy()](#oh_digestcrypto_destroy)
 
 **参数：**
 
@@ -68,7 +68,7 @@ OH_Crypto_ErrCode OH_CryptoDigest_Create(const char *algoName, OH_CryptoDigest *
 
 **参考：**
 
-[OH_CryptoDigest_Update](capi-crypto-digest-h.md#oh_cryptodigest_update)
+[OH_CryptoDigest_Update()](capi-crypto-digest-h.md#oh_cryptodigest_update)
 
 
 ### OH_CryptoDigest_Update()
@@ -102,7 +102,7 @@ OH_Crypto_ErrCode OH_CryptoDigest_Update(OH_CryptoDigest *ctx, Crypto_DataBlob *
 
 **参考：**
 
-[OH_CryptoDigest_Final](capi-crypto-digest-h.md#oh_cryptodigest_final)
+[OH_CryptoDigest_Final()](capi-crypto-digest-h.md#oh_cryptodigest_final)
 
 
 ### OH_CryptoDigest_Final()
@@ -121,7 +121,7 @@ OH_Crypto_ErrCode OH_CryptoDigest_Final(OH_CryptoDigest *ctx, Crypto_DataBlob *o
 
 **起始版本：** 12
 
-**资源释放：** [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**资源释放：** [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **参数：**
 

@@ -30,10 +30,10 @@ The **avplayer.h** file declares the AVPlayer APIs. You can use the native AVPla
 | [OH_AVErrCode OH_AVPlayer_SetFDSource(OH_AVPlayer \*player, int32_t fd, int64_t offset, int64_t size)](#oh_avplayer_setfdsource) | - | Sets the file descriptor of a media source to be played by an AVPlayer. |
 | [OH_AVErrCode OH_AVPlayer_SetDataSource(OH_AVPlayer \*player, OH_AVDataSourceExt\* datasrc, void\* userData)](#oh_avplayer_setdatasource) | - | Sets the media source of the AVPlayer. The data of this media source is provided by the application. |
 | [OH_AVErrCode OH_AVPlayer_Prepare(OH_AVPlayer \*player)](#oh_avplayer_prepare) | - | Prepares the playback environment and buffers media data. This function must be called after **SetSource**. |
-| [OH_AVErrCode OH_AVPlayer_Play(OH_AVPlayer \*player)](#oh_avplayer_play) | - | Starts playback. This function must be called after [OH_AVPlayer_Prepare](capi-avplayer-h.md#oh_avplayer_prepare). In other words, you can call this function when the AVPlayer is in the prepared state. |
+| [OH_AVErrCode OH_AVPlayer_Play(OH_AVPlayer \*player)](#oh_avplayer_play) | - | Starts playback. This function must be called after [OH_AVPlayer_Prepare()](capi-avplayer-h.md#oh_avplayer_prepare). In other words, you can call this function when the AVPlayer is in the prepared state. |
 | [OH_AVErrCode OH_AVPlayer_Pause(OH_AVPlayer \*player)](#oh_avplayer_pause) | - | Pauses playback. |
 | [OH_AVErrCode OH_AVPlayer_Stop(OH_AVPlayer \*player)](#oh_avplayer_stop) | - | Stops playback. |
-| [OH_AVErrCode OH_AVPlayer_Reset(OH_AVPlayer \*player)](#oh_avplayer_reset) | - | Restores the AVPlayer to the initial state. After the function is called, you can call **SetSource** to set the media source to play, and then call [OH_AVPlayer_Prepare](capi-avplayer-h.md#oh_avplayer_prepare) and [OH_AVPlayer_Play](capi-avplayer-h.md#oh_avplayer_play) in sequence. |
+| [OH_AVErrCode OH_AVPlayer_Reset(OH_AVPlayer \*player)](#oh_avplayer_reset) | - | Restores the AVPlayer to the initial state. After the function is called, you can call **SetSource** to set the media source to play, and then call [OH_AVPlayer_Prepare()](capi-avplayer-h.md#oh_avplayer_prepare) and [OH_AVPlayer_Play()](capi-avplayer-h.md#oh_avplayer_play) in sequence. |
 | [OH_AVErrCode OH_AVPlayer_Release(OH_AVPlayer \*player)](#oh_avplayer_release) | - | Asynchronously releases an OH_AVPlayer instance. The asynchronous function improves performance, but cannot ensure that the surface buffer of the playback window is released. You must ensure the lifecycle of the playback window. |
 | [OH_AVErrCode OH_AVPlayer_ReleaseSync(OH_AVPlayer \*player)](#oh_avplayer_releasesync) | - | Synchronously releases an OH_AVPlayer instance. The synchronous function ensures that the display buffer of the playback window is released, with a long time. Therefore, you need to design an asynchronous mechanism. |
 | [OH_AVFormat \*OH_AVPlayer_GetMediaDescription(OH_AVPlayer \*player)](#oh_avplayer_getmediadescription) | - | Obtains the media source information for the AVPlayer. This function can be called when the playback resource is configured and the AVPlayer is in the initialized, prepared, playing, paused, completed, or stopped state. You must manually release the returned OH_AVFormat pointer object when it is no longer needed. |
@@ -56,7 +56,7 @@ The **avplayer.h** file declares the AVPlayer APIs. You can use the native AVPla
 | [bool OH_AVPlayer_IsPlaying(OH_AVPlayer \*player)](#oh_avplayer_isplaying) | - | Checks whether an AVPlayer is playing. |
 | [bool OH_AVPlayer_IsLooping(OH_AVPlayer \*player)](#oh_avplayer_islooping) | - | Checks whether an AVPlayer is looping. |
 | [OH_AVErrCode OH_AVPlayer_SetLooping(OH_AVPlayer \*player, bool loop)](#oh_avplayer_setlooping) | - | Enables loop playback. |
-| [OH_AVErrCode OH_AVPlayer_SetPlayerCallback(OH_AVPlayer \*player, AVPlayerCallback callback)](#oh_avplayer_setplayercallback) | - | Sets an AVPlayer callback. The callbacks [OH_AVPlayerOnInfo](capi-avplayer-base-h.md#oh_avplayeroninfo) and [OH_AVPlayerOnError](capi-avplayer-base-h.md#oh_avplayeronerror) set by using this function can transfer limited information. In addition, it is inconvenient for the application to distinguish between multiple AVPlayer instances. Starting from API version 12, [OH_AVPlayer_SetOnInfoCallback](capi-avplayer-h.md#oh_avplayer_setoninfocallback) and [OH_AVPlayer_SetOnErrorCallback](capi-avplayer-h.md#oh_avplayer_setonerrorcallback) are provided to set the callbacks [OH_AVPlayerOnInfoCallback](capi-avplayer-base-h.md#oh_avplayeroninfocallback) and [OH_AVPlayerOnErrorCallback](capi-avplayer-base-h.md#oh_avplayeronerrorcallback), respectively.(Deprecated) |
+| [OH_AVErrCode OH_AVPlayer_SetPlayerCallback(OH_AVPlayer \*player, AVPlayerCallback callback)](#oh_avplayer_setplayercallback) | - | Sets an AVPlayer callback. The callbacks [OH_AVPlayerOnInfo](capi-avplayer-base-h.md#oh_avplayeroninfo) and [OH_AVPlayerOnError](capi-avplayer-base-h.md#oh_avplayeronerror) set by using this function can transfer limited information. In addition, it is inconvenient for the application to distinguish between multiple AVPlayer instances. Starting from API version 12, [OH_AVPlayer_SetOnInfoCallback()](capi-avplayer-h.md#oh_avplayer_setoninfocallback) and [OH_AVPlayer_SetOnErrorCallback()](capi-avplayer-h.md#oh_avplayer_setonerrorcallback) are provided to set the callbacks [OH_AVPlayerOnInfoCallback](capi-avplayer-base-h.md#oh_avplayeroninfocallback) and [OH_AVPlayerOnErrorCallback](capi-avplayer-base-h.md#oh_avplayeronerrorcallback), respectively.(Deprecated) |
 | [OH_AVErrCode OH_AVPlayer_SelectTrack(OH_AVPlayer \*player, int32_t index)](#oh_avplayer_selecttrack) | - | Selects an audio or subtitle track. By default, the first audio track with data is played, and the subtitle track is not played. After the setting takes effect, the original track becomes invalid. Set the subtitle track to the prepared, playing, paused, or completed state, and set the audio track to the prepared state. |
 | [OH_AVErrCode OH_AVPlayer_DeselectTrack(OH_AVPlayer \*player, int32_t index)](#oh_avplayer_deselecttrack) | - | Deselects an audio or subtitle track. |
 | [OH_AVErrCode OH_AVPlayer_GetCurrentTrack(OH_AVPlayer \*player, int32_t trackType, int32_t \*index)](#oh_avplayer_getcurrenttrack) | - | Obtains the currently valid track. You can set the track to the prepared, playing, paused, or completed state. |
@@ -268,7 +268,7 @@ OH_AVErrCode OH_AVPlayer_Play(OH_AVPlayer *player)
 
 **Description**
 
-Starts playback. This function must be called after [OH_AVPlayer_Prepare](capi-avplayer-h.md#oh_avplayer_prepare). In other words, you can call this function when the AVPlayer is in the prepared state.
+Starts playback. This function must be called after [OH_AVPlayer_Prepare()](capi-avplayer-h.md#oh_avplayer_prepare). In other words, you can call this function when the AVPlayer is in the prepared state.
 
 <!--Device-OH_AVErrCode OH_AVPlayer_Play(OH_AVPlayer *player)--><!--Device-OH_AVErrCode OH_AVPlayer_Play(OH_AVPlayer *player)-End-->
 
@@ -346,7 +346,7 @@ OH_AVErrCode OH_AVPlayer_Reset(OH_AVPlayer *player)
 
 **Description**
 
-Restores the AVPlayer to the initial state. After the function is called, you can call **SetSource** to set the media source to play, and then call [OH_AVPlayer_Prepare](capi-avplayer-h.md#oh_avplayer_prepare) and [OH_AVPlayer_Play](capi-avplayer-h.md#oh_avplayer_play) in sequence.
+Restores the AVPlayer to the initial state. After the function is called, you can call **SetSource** to set the media source to play, and then call [OH_AVPlayer_Prepare()](capi-avplayer-h.md#oh_avplayer_prepare) and [OH_AVPlayer_Play()](capi-avplayer-h.md#oh_avplayer_play) in sequence.
 
 <!--Device-OH_AVErrCode OH_AVPlayer_Reset(OH_AVPlayer *player)--><!--Device-OH_AVErrCode OH_AVPlayer_Reset(OH_AVPlayer *player)-End-->
 
@@ -814,7 +814,7 @@ Sets a playback window. This function must be called after **SetSource** and bef
 | Parameter | Description |
 | -- | -- |
 | [OH_AVPlayer](capi-avplayer-oh-avplayer.md) \*player | Pointer to the OH_AVPlayer instance. |
-| [OHNativeWindow](../../apis-arkgraphics2d/c-apis/capi-nativewindow-nativewindow.md) \*window | Pointer to the OHNativeWindow instance. |
+| [OHNativeWindow](../../apis-avcodec-kit/c-apis/capi-codecbase-nativewindow.md) \*window | Pointer to the OHNativeWindow instance. |
 
 **Returns**:
 
@@ -963,7 +963,7 @@ OH_AVErrCode OH_AVPlayer_SetPlayerCallback(OH_AVPlayer *player, AVPlayerCallback
 
 **Description**
 
-Sets an AVPlayer callback. The callbacks [OH_AVPlayerOnInfo](capi-avplayer-base-h.md#oh_avplayeroninfo) and [OH_AVPlayerOnError](capi-avplayer-base-h.md#oh_avplayeronerror) set by using this function can transfer limited information. In addition, it is inconvenient for the application to distinguish between multiple AVPlayer instances. Starting from API version 12, [OH_AVPlayer_SetOnInfoCallback](capi-avplayer-h.md#oh_avplayer_setoninfocallback) and [OH_AVPlayer_SetOnErrorCallback](capi-avplayer-h.md#oh_avplayer_setonerrorcallback) are provided to set the callbacks [OH_AVPlayerOnInfoCallback](capi-avplayer-base-h.md#oh_avplayeroninfocallback) and [OH_AVPlayerOnErrorCallback](capi-avplayer-base-h.md#oh_avplayeronerrorcallback), respectively.
+Sets an AVPlayer callback. The callbacks [OH_AVPlayerOnInfo](capi-avplayer-base-h.md#oh_avplayeroninfo) and [OH_AVPlayerOnError](capi-avplayer-base-h.md#oh_avplayeronerror) set by using this function can transfer limited information. In addition, it is inconvenient for the application to distinguish between multiple AVPlayer instances. Starting from API version 12, [OH_AVPlayer_SetOnInfoCallback()](capi-avplayer-h.md#oh_avplayer_setoninfocallback) and [OH_AVPlayer_SetOnErrorCallback()](capi-avplayer-h.md#oh_avplayer_setonerrorcallback) are provided to set the callbacks [OH_AVPlayerOnInfoCallback](capi-avplayer-base-h.md#oh_avplayeroninfocallback) and [OH_AVPlayerOnErrorCallback](capi-avplayer-base-h.md#oh_avplayeronerrorcallback), respectively.
 
 <!--Device-OH_AVErrCode OH_AVPlayer_SetPlayerCallback(OH_AVPlayer *player, AVPlayerCallback callback)--><!--Device-OH_AVErrCode OH_AVPlayer_SetPlayerCallback(OH_AVPlayer *player, AVPlayerCallback callback)-End-->
 
@@ -971,7 +971,7 @@ Sets an AVPlayer callback. The callbacks [OH_AVPlayerOnInfo](capi-avplayer-base-
 
 **Deprecated**: 12
 
-**Replaced by**: [OH_AVPlayer_SetOnInfoCallback](capi-avplayer-h.md#oh_avplayer_setoninfocallback) [OH_AVPlayer_SetOnErrorCallback](capi-avplayer-h.md#oh_avplayer_setonerrorcallback)
+**Replaced by**: [OH_AVPlayer_SetOnInfoCallback()](capi-avplayer-h.md#oh_avplayer_setoninfocallback) [OH_AVPlayer_SetOnErrorCallback()](capi-avplayer-h.md#oh_avplayer_setonerrorcallback)
 
 **Parameters**:
 
@@ -2222,7 +2222,7 @@ Method to set video decoded frame output callback. This API can be called only w
 | Parameter | Description |
 | -- | -- |
 | [OH_AVPlayer](capi-avplayer-oh-avplayer.md) \*player | Pointer to an OH_AVPlayer instance. |
-| [OHNativeWindow](../../apis-arkgraphics2d/c-apis/capi-nativewindow-nativewindow.md) \*window | A pointer to a OHNativeWindow instance, see [OHNativeWindow](../../apis-avcodec-kit/c-apis/capi-codecbase-nativewindow.md) |
+| [OHNativeWindow](../../apis-avcodec-kit/c-apis/capi-codecbase-nativewindow.md) \*window | A pointer to a OHNativeWindow instance, see [OHNativeWindow](../../apis-avcodec-kit/c-apis/capi-codecbase-nativewindow.md) |
 
 **Returns**:
 

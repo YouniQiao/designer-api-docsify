@@ -30,7 +30,7 @@ Want is a carrier for information transfer between objects (application componen
 | [AbilityBase_ErrorCode OH_AbilityBase_SetWantElement(AbilityBase_Want\* want, AbilityBase_Element element)](#oh_abilitybase_setwantelement) | Sets the Element struct, which consists of **bundleName**, **moduleName**, and **abilityName** in Want. |
 | [AbilityBase_ErrorCode OH_AbilityBase_GetWantElement(AbilityBase_Want\* want, AbilityBase_Element\* element)](#oh_abilitybase_getwantelement) | Obtains the Element struct, which consists of **bundleName**, **moduleName**, and **abilityName** in Want. |
 | [AbilityBase_ErrorCode OH_AbilityBase_SetWantCharParam(AbilityBase_Want\* want, const char\* key, const char\* value)](#oh_abilitybase_setwantcharparam) | Sets **Param** in Want. For details about **Param**, see parameters in Want. |
-| [AbilityBase_ErrorCode OH_AbilityBase_GetWantCharParam(AbilityBase_Want\* want, const char\* key, char\* value, size_t valueSize)](#oh_abilitybase_getwantcharparam) | Obtains **Param** set by [OH_AbilityBase_SetWantCharParam](capi-want-h.md#oh_abilitybase_setwantcharparam) in Want. |
+| [AbilityBase_ErrorCode OH_AbilityBase_GetWantCharParam(AbilityBase_Want\* want, const char\* key, char\* value, size_t valueSize)](#oh_abilitybase_getwantcharparam) | Obtains **Param** set by [OH_AbilityBase_SetWantCharParam()](capi-want-h.md#oh_abilitybase_setwantcharparam) in Want. |
 | [AbilityBase_ErrorCode OH_AbilityBase_AddWantFd(AbilityBase_Want\* want, const char\* key, int32_t fd)](#oh_abilitybase_addwantfd) | Adds a Want file descriptor. The file descriptor can be obtained through fs.open. |
 | [AbilityBase_ErrorCode OH_AbilityBase_GetWantFd(AbilityBase_Want\* want, const char\* key, int32_t\* fd)](#oh_abilitybase_getwantfd) | Obtains a Want file descriptor. |
 | [AbilityBase_ErrorCode OH_AbilityBase_SetWantUri(AbilityBase_Want\* want, const char\* uri)](#oh_abilitybase_setwanturi) | Sets **uri** in Want. For details about the URI, see uri in Want. |
@@ -196,7 +196,7 @@ AbilityBase_ErrorCode OH_AbilityBase_GetWantCharParam(AbilityBase_Want* want, co
 
 **Description**
 
-Obtains **Param** set by [OH_AbilityBase_SetWantCharParam](capi-want-h.md#oh_abilitybase_setwantcharparam) in Want.
+Obtains **Param** set by [OH_AbilityBase_SetWantCharParam()](capi-want-h.md#oh_abilitybase_setwantcharparam) in Want.
 
 <!--Device-AbilityBase_ErrorCode OH_AbilityBase_GetWantCharParam(AbilityBase_Want* want, const char* key, char* value, size_t valueSize)--><!--Device-AbilityBase_ErrorCode OH_AbilityBase_GetWantCharParam(AbilityBase_Want* want, const char* key, char* value, size_t valueSize)-End-->
 

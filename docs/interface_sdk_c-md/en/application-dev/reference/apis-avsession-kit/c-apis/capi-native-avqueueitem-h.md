@@ -26,7 +26,7 @@ Declare avqueueitem related interfaces.
 
 | Name | Description |
 | -- | -- |
-| [AVQueueItem_Result OH_AVSession_AVMediaDescriptionBuilder_Create(OH_AVSession_AVMediaDescriptionBuilder\*\* builder)](#oh_avsession_avmediadescriptionbuilder_create) | Creates an OH_AVSession_AVMediaDescriptionBuilder instance. Call [OH_AVSession_AVMediaDescriptionBuilder_Destroy](capi-native-avqueueitem-h.md#oh_avsession_avmediadescriptionbuilder_destroy) to release the builder object when it is not used anymore. |
+| [AVQueueItem_Result OH_AVSession_AVMediaDescriptionBuilder_Create(OH_AVSession_AVMediaDescriptionBuilder\*\* builder)](#oh_avsession_avmediadescriptionbuilder_create) | Creates an OH_AVSession_AVMediaDescriptionBuilder instance. Call [OH_AVSession_AVMediaDescriptionBuilder_Destroy()](capi-native-avqueueitem-h.md#oh_avsession_avmediadescriptionbuilder_destroy) to release the builder object when it is not used anymore. |
 | [AVQueueItem_Result OH_AVSession_AVMediaDescriptionBuilder_Destroy(OH_AVSession_AVMediaDescriptionBuilder\* builder)](#oh_avsession_avmediadescriptionbuilder_destroy) | Destroys a builder. |
 | [AVQueueItem_Result OH_AVSession_AVMediaDescriptionBuilder_SetAssetId(OH_AVSession_AVMediaDescriptionBuilder\* builder, const char\* assetId)](#oh_avsession_avmediadescriptionbuilder_setassetid) | Set current asset id of the resource |
 | [AVQueueItem_Result OH_AVSession_AVMediaDescriptionBuilder_SetTitle(OH_AVSession_AVMediaDescriptionBuilder\* builder, const char\* title)](#oh_avsession_avmediadescriptionbuilder_settitle) | Set the title of the resource |
@@ -54,7 +54,7 @@ Declare avqueueitem related interfaces.
 | [AVQueueItem_Result OH_AVSession_AVMediaDescription_GetMediaSize(OH_AVSession_AVMediaDescription\* description, int32_t\* mediaSize)](#oh_avsession_avmediadescription_getmediasize) | Get media size of the resource |
 | [AVQueueItem_Result OH_AVSession_AVMediaDescription_GetAlbumTitle(OH_AVSession_AVMediaDescription\* description, char\*\* albumTitle)](#oh_avsession_avmediadescription_getalbumtitle) | Get the album title of the resource |
 | [AVQueueItem_Result OH_AVSession_AVMediaDescription_GetAppName(OH_AVSession_AVMediaDescription\* description, char\*\* appName)](#oh_avsession_avmediadescription_getappname) | Get the app name of the resource |
-| [AVQueueItem_Result OH_AVSession_AVMediaDescriptionBuilder_GenerateAVMediaDescription(OH_AVSession_AVMediaDescriptionBuilder\* builder, OH_AVSession_AVMediaDescription\*\* avMediaDescription)](#oh_avsession_avmediadescriptionbuilder_generateavmediadescription) | Create the avMediaDescription. Call [OH_AVSession_AVMediaDescription_Destroy](capi-native-avqueueitem-h.md#oh_avsession_avmediadescription_destroy) to release the avMediaDescription object when it is not used anymore. |
+| [AVQueueItem_Result OH_AVSession_AVMediaDescriptionBuilder_GenerateAVMediaDescription(OH_AVSession_AVMediaDescriptionBuilder\* builder, OH_AVSession_AVMediaDescription\*\* avMediaDescription)](#oh_avsession_avmediadescriptionbuilder_generateavmediadescription) | Create the avMediaDescription. Call [OH_AVSession_AVMediaDescription_Destroy()](capi-native-avqueueitem-h.md#oh_avsession_avmediadescription_destroy) to release the avMediaDescription object when it is not used anymore. |
 | [AVQueueItem_Result OH_AVSession_AVMediaDescription_Destroy(OH_AVSession_AVMediaDescription\* avMediaDescription)](#oh_avsession_avmediadescription_destroy) | Request to release the avMediaDescription. |
 
 ## Function description
@@ -67,7 +67,7 @@ AVQueueItem_Result OH_AVSession_AVMediaDescriptionBuilder_Create(OH_AVSession_AV
 
 **Description**
 
-Creates an OH_AVSession_AVMediaDescriptionBuilder instance. Call [OH_AVSession_AVMediaDescriptionBuilder_Destroy](capi-native-avqueueitem-h.md#oh_avsession_avmediadescriptionbuilder_destroy) to release the builder object when it is not used anymore.
+Creates an OH_AVSession_AVMediaDescriptionBuilder instance. Call [OH_AVSession_AVMediaDescriptionBuilder_Destroy()](capi-native-avqueueitem-h.md#oh_avsession_avmediadescriptionbuilder_destroy) to release the builder object when it is not used anymore.
 
 <!--Device-AVQueueItem_Result OH_AVSession_AVMediaDescriptionBuilder_Create(OH_AVSession_AVMediaDescriptionBuilder** builder)--><!--Device-AVQueueItem_Result OH_AVSession_AVMediaDescriptionBuilder_Create(OH_AVSession_AVMediaDescriptionBuilder** builder)-End-->
 
@@ -877,7 +877,7 @@ AVQueueItem_Result OH_AVSession_AVMediaDescriptionBuilder_GenerateAVMediaDescrip
 
 **Description**
 
-Create the avMediaDescription. Call [OH_AVSession_AVMediaDescription_Destroy](capi-native-avqueueitem-h.md#oh_avsession_avmediadescription_destroy) to release the avMediaDescription object when it is not used anymore.
+Create the avMediaDescription. Call [OH_AVSession_AVMediaDescription_Destroy()](capi-native-avqueueitem-h.md#oh_avsession_avmediadescription_destroy) to release the avMediaDescription object when it is not used anymore.
 
 <!--Device-AVQueueItem_Result OH_AVSession_AVMediaDescriptionBuilder_GenerateAVMediaDescription(OH_AVSession_AVMediaDescriptionBuilder* builder, OH_AVSession_AVMediaDescription** avMediaDescription)--><!--Device-AVQueueItem_Result OH_AVSession_AVMediaDescriptionBuilder_GenerateAVMediaDescription(OH_AVSession_AVMediaDescriptionBuilder* builder, OH_AVSession_AVMediaDescription** avMediaDescription)-End-->
 

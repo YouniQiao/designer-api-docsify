@@ -22,7 +22,7 @@ HiLog模块日志接口定义，通过这些接口实现日志打印相关功能
 | -- | -- | -- |
 | [LogType](#logtype) | LogType | 日志类型。该枚举类型用于定义应用开发者可以使用的日志类型。当前有应用日志LOG_APP。 |
 | [LogLevel](#loglevel) | LogLevel | 日志级别。该枚举类型用于定义日志级别。各级别建议使用方式： <br>DEBUG：比INFO级别更详细的流程记录，通过该级别的日志可以更详细地分析业务流程和定位分析问题。DEBUG级别的日志在正式发布版本中默认不会被打印，只有在调试版本或打开调试开关的情况下才会打印。 <br>INFO：用来记录业务关键流程节点，可以还原业务的主要运行过程；用来记录非正常情况信息，但这些情况都是可以预期的（如无网络信号、登录失败等）。这些日志都应该由该业务内处于支配地位的模块来记录， 避免在多个被调用的模块或低级函数中重复记录。 <br>WARN：发生了较为严重的非预期情况，但是对用户影响不大，程序可以自动恢复或通过简单的操作就可以恢复的问题。 <br>ERROR：程序或功能发生了错误，该错误会影响功能的正常运行或用户的正常使用，可以恢复但恢复代价较高，如重置数据等。 <br>FATAL：重大致命异常，表明程序或功能即将崩溃，故障无法恢复。 |
-| [PreferStrategy](#preferstrategy) | PreferStrategy | 偏好策略。在[OH_LOG_SetLogLevel](capi-log-h.md#oh_log_setloglevel)中使用。不同策略，实际生效的最低日志级别也不同。 |
+| [PreferStrategy](#preferstrategy) | PreferStrategy | 偏好策略。在[OH_LOG_SetLogLevel()](capi-log-h.md#oh_log_setloglevel)中使用。不同策略，实际生效的最低日志级别也不同。 |
 
 ### 宏定义
 
@@ -102,7 +102,7 @@ enum PreferStrategy
 
 **描述：**
 
-偏好策略。在[OH_LOG_SetLogLevel](capi-log-h.md#oh_log_setloglevel)中使用。不同策略，实际生效的最低日志级别也不同。
+偏好策略。在[OH_LOG_SetLogLevel()](capi-log-h.md#oh_log_setloglevel)中使用。不同策略，实际生效的最低日志级别也不同。
 
 <!--Device-enum PreferStrategy--><!--Device-enum PreferStrategy-End-->
 

@@ -86,7 +86,7 @@ OH_AudioCommon_Result OH_AudioStreamManager_GetDirectPlaybackSupport(OH_AudioStr
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*audioStreamManager | [in] 通过 [OH_AudioManager_GetAudioStreamManager](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager)获取的音频流管理器实例。 |
+| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*audioStreamManager | [in] 通过 [OH_AudioManager_GetAudioStreamManager()](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager)获取的音频流管理器实例。 |
 | [OH_AudioStreamInfo](capi-ohaudio-oh-audiostreaminfo.md) \*streamInfo | [in] 音频播放流基础格式信息指针。 |
 | [OH_AudioStream_Usage](capi-native-audiostream-base-h.md#oh_audiostream_usage) usage | [in] 音频播放流使用场景。 |
 | [OH_AudioStream_DirectPlaybackMode](capi-native-audiostream-base-h.md#oh_audiostream_directplaybackmode) \*directPlaybackMode | [out] 用于获取支持的直通通路播放模式。 |
@@ -117,7 +117,7 @@ OH_AudioCommon_Result OH_AudioStreamManager_IsAcousticEchoCancelerSupported(OH_A
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [in] 通过 [OH_AudioManager_GetAudioStreamManager](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager)获取的音频流管理器实例。 |
+| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [in] 通过 [OH_AudioManager_GetAudioStreamManager()](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager)获取的音频流管理器实例。 |
 | [OH_AudioStream_SourceType](capi-native-audiostream-base-h.md#oh_audiostream_sourcetype) sourceType | [in] 音频录制流使用场景。 |
 | bool \*supported | [out] 用于获取是否支持回声消除的结果。true表示支持，false表示不支持。 |
 
@@ -147,7 +147,7 @@ bool OH_AudioStreamManager_IsFastPlaybackSupported(OH_AudioStreamManager *stream
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [in] 通过 [OH_AudioManager_GetAudioStreamManager](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager)获取的音频流管理器实例。 |
+| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [in] 通过 [OH_AudioManager_GetAudioStreamManager()](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager)获取的音频流管理器实例。 |
 | [OH_AudioStreamInfo](capi-ohaudio-oh-audiostreaminfo.md) \*streamInfo | [in] 音频播放流基础格式信息指针。 |
 | [OH_AudioStream_Usage](capi-native-audiostream-base-h.md#oh_audiostream_usage) usage | [in] 音频播放流使用场景。 |
 
@@ -177,7 +177,7 @@ bool OH_AudioStreamManager_IsFastRecordingSupported(OH_AudioStreamManager *strea
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [in] 通过 [OH_AudioManager_GetAudioStreamManager](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager)获取的音频流管理器实例。 |
+| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [in] 通过 [OH_AudioManager_GetAudioStreamManager()](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager)获取的音频流管理器实例。 |
 | [OH_AudioStreamInfo](capi-ohaudio-oh-audiostreaminfo.md) \*streamInfo | [in] 音频录制流基础格式信息指针。 |
 | [OH_AudioStream_SourceType](capi-native-audiostream-base-h.md#oh_audiostream_sourcetype) source | [in] 音频录制流使用场景。 |
 
@@ -207,7 +207,7 @@ OH_AudioCommon_Result OH_AudioStreamManager_IsUltraFastPlaybackSupported(OH_Audi
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [in] 音频流管理器句柄。通过[OH_AudioManager_GetAudioStreamManager](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager)获取句柄。 |
+| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [in] 音频流管理器句柄。通过[OH_AudioManager_GetAudioStreamManager()](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager)获取句柄。 |
 | [OH_AudioStreamInfo](capi-ohaudio-oh-audiostreaminfo.md) \*streamInfo | [in] 音频流信息指针。 |
 | [OH_AudioStream_Usage](capi-native-audiostream-base-h.md#oh_audiostream_usage) usage | [in] 音频流使用场景。 |
 | bool \*supported | [out] 指向接收是否支持超低时延播放结果的变量。仅当函数返回 [AUDIOCOMMON_RESULT_SUCCESS](capi-native-audio-common-h.md#oh_audiocommon_result)时，该值有效，true表示支持，false表示不支持。 |
@@ -238,7 +238,7 @@ OH_AudioCommon_Result OH_AudioStreamManager_IsUltraFastRecordingSupported(OH_Aud
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [in] 音频流管理器句柄。通过[OH_AudioManager_GetAudioStreamManager](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager)获取句柄。 |
+| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [in] 音频流管理器句柄。通过[OH_AudioManager_GetAudioStreamManager()](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager)获取句柄。 |
 | [OH_AudioStreamInfo](capi-ohaudio-oh-audiostreaminfo.md) \*streamInfo | [in] 音频流信息指针。 |
 | [OH_AudioStream_SourceType](capi-native-audiostream-base-h.md#oh_audiostream_sourcetype) source | [in] 音频流使用场景。 |
 | bool \*supported | [out] 指向接收是否支持超低时延录音结果的变量。仅当函数返回 [AUDIOCOMMON_RESULT_SUCCESS](capi-native-audio-common-h.md#oh_audiocommon_result)时，该值有效，true表示支持，false表示不支持。 |
@@ -269,7 +269,7 @@ bool OH_AudioStreamManager_IsIntelligentNoiseReductionEnabledForCurrentDevice(OH
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [in] 通过 [OH_AudioManager_GetAudioStreamManager](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager)获取的音频流管理器实例。 |
+| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [in] 通过 [OH_AudioManager_GetAudioStreamManager()](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager)获取的音频流管理器实例。 |
 | [OH_AudioStream_SourceType](capi-native-audiostream-base-h.md#oh_audiostream_sourcetype) source | [in] 音频录制流使用场景。 |
 
 **返回值：**
@@ -298,7 +298,7 @@ bool OH_AudioStreamManager_IsMultichannelPlaybackSupported(OH_AudioStreamManager
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [in] 通过 [OH_AudioManager_GetAudioStreamManager](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager)获取的音频流管理器实例。 |
+| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [in] 通过 [OH_AudioManager_GetAudioStreamManager()](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager)获取的音频流管理器实例。 |
 | [OH_AudioStreamInfo](capi-ohaudio-oh-audiostreaminfo.md) \*streamInfo | [in] 音频播放流基础格式信息指针。 |
 | [OH_AudioStream_Usage](capi-native-audiostream-base-h.md#oh_audiostream_usage) usage | [in] 音频播放流使用场景。 |
 
@@ -328,7 +328,7 @@ bool OH_AudioStreamManager_IsDirectPlaybackSupported(OH_AudioStreamManager *stre
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [in] 通过 [OH_AudioManager_GetAudioStreamManager](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager)获取的音频流管理器实例。 |
+| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [in] 通过 [OH_AudioManager_GetAudioStreamManager()](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager)获取的音频流管理器实例。 |
 | [OH_AudioStreamInfo](capi-ohaudio-oh-audiostreaminfo.md) \*streamInfo | [in] 音频播放流基础格式信息指针。 |
 | [OH_AudioStream_Usage](capi-native-audiostream-base-h.md#oh_audiostream_usage) usage | [in] 音频播放流使用场景。 |
 
@@ -358,7 +358,7 @@ bool OH_AudioStreamManager_IsOffloadPlaybackSupported(OH_AudioStreamManager *str
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [in] 通过 [OH_AudioManager_GetAudioStreamManager](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager)获取的音频流管理器实例。 |
+| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [in] 通过 [OH_AudioManager_GetAudioStreamManager()](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager)获取的音频流管理器实例。 |
 | [OH_AudioStreamInfo](capi-ohaudio-oh-audiostreaminfo.md) \*streamInfo | [in] 音频播放流基础格式信息指针。 |
 | [OH_AudioStream_Usage](capi-native-audiostream-base-h.md#oh_audiostream_usage) usage | [in] 音频播放流使用场景。 |
 

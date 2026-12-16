@@ -397,7 +397,7 @@ Enumerates the exposure modes.
 | -- | -- |
 | EXPOSURE_MODE_UNSPECIFIED = -1 | Unspecified exposure.<br>**Since**: 24<br><!--Device-EXPOSURE_MODE_UNSPECIFIED = -1--><!--Device-EXPOSURE_MODE_UNSPECIFIED = -1-End--> |
 | EXPOSURE_MODE_LOCKED = 0 | Exposure locked. The metering point cannot be set.<br>After this mode is used, the exposure will be locked by default for each photo capture.<br><!--Device-EXPOSURE_MODE_LOCKED = 0--><!--Device-EXPOSURE_MODE_LOCKED = 0-End--> |
-| EXPOSURE_MODE_AUTO = 1 | Auto exposure. The metering point can be set by calling [OH_CaptureSession_SetMeteringPoint](capi-capture-session-h.md#oh_capturesession_setmeteringpoint). * After this mode is used, it takes effect only for the first photo capture.<br><!--Device-EXPOSURE_MODE_AUTO = 1--><!--Device-EXPOSURE_MODE_AUTO = 1-End--> |
+| EXPOSURE_MODE_AUTO = 1 | Auto exposure. The metering point can be set by calling [OH_CaptureSession_SetMeteringPoint()](capi-capture-session-h.md#oh_capturesession_setmeteringpoint). * After this mode is used, it takes effect only for the first photo capture.<br><!--Device-EXPOSURE_MODE_AUTO = 1--><!--Device-EXPOSURE_MODE_AUTO = 1-End--> |
 | EXPOSURE_MODE_CONTINUOUS_AUTO = 2 | Continuous auto exposure.<br>After this mode is used, the camera system automatically adjusts the exposure based on the environment changes each time.<br><!--Device-EXPOSURE_MODE_CONTINUOUS_AUTO = 2--><!--Device-EXPOSURE_MODE_CONTINUOUS_AUTO = 2-End--> |
 | EXPOSURE_MODE_MANUAL = 3 | Manual exposure mode.<br>**Since**: 24<br><!--Device-EXPOSURE_MODE_MANUAL = 3--><!--Device-EXPOSURE_MODE_MANUAL = 3-End--> |
 

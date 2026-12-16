@@ -2,7 +2,7 @@
 
 ## Overview
 
-Declares the [ffrt_usleep](capi-sleep-h.md#ffrt_usleep) and [ffrt_yield](capi-sleep-h.md#ffrt_yield) interfaces in C.
+Declares the [ffrt_usleep()](capi-sleep-h.md#ffrt_usleep) and [ffrt_yield()](capi-sleep-h.md#ffrt_yield) interfaces in C.
 
 **Library**: libffrt.z.so
 

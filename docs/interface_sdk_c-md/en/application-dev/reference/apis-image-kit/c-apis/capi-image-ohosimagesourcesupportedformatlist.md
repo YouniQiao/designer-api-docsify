@@ -6,7 +6,7 @@ struct OhosImageSourceSupportedFormatList {...}
 
 ## Overview
 
-Defines the format string list supported by the image source. It is obtained by calling [OH_ImageSource_GetSupportedFormats](capi-image-source-mdk-h.md#oh_imagesource_getsupportedformats).
+Defines the format string list supported by the image source. It is obtained by calling [OH_ImageSource_GetSupportedFormats()](capi-image-source-mdk-h.md#oh_imagesource_getsupportedformats).
 
 <!--Device-struct OhosImageSourceSupportedFormatList {...}--><!--Device-struct OhosImageSourceSupportedFormatList {...}-End-->
 

@@ -60,8 +60,8 @@ Defines the parameter type for the MAC algorithm.
 
 | Enum item | Description |
 | -- | -- |
-| CRYPTO_MAC_DIGEST_NAME_STR = 0 | Algorithm name of the message digest function for HMAC, set via [OH_CryptoMac_SetParam](capi-crypto-mac-h.md#oh_cryptomac_setparam). Values: "SHA1", "SHA224", "SHA256", "SHA384", "SHA512", "SM3", "MD5". "SHA3-256", "SHA3-384", "SHA3-512" are supported since API version 26.0.0.<br>**Since**: 20<br><!--Device-CRYPTO_MAC_DIGEST_NAME_STR = 0--><!--Device-CRYPTO_MAC_DIGEST_NAME_STR = 0-End--> |
-| CRYPTO_MAC_CIPHER_NAME_STR = 1 | Algorithm name of the symmetric cipher function for CMAC, set via [OH_CryptoMac_SetParam](capi-crypto-mac-h.md#oh_cryptomac_setparam). Values: "AES128", "AES256".<br>**Since**: 20<br><!--Device-CRYPTO_MAC_CIPHER_NAME_STR = 1--><!--Device-CRYPTO_MAC_CIPHER_NAME_STR = 1-End--> |
+| CRYPTO_MAC_DIGEST_NAME_STR = 0 | Algorithm name of the message digest function for HMAC, set via [OH_CryptoMac_SetParam()](capi-crypto-mac-h.md#oh_cryptomac_setparam). Values: "SHA1", "SHA224", "SHA256", "SHA384", "SHA512", "SM3", "MD5". "SHA3-256", "SHA3-384", "SHA3-512" are supported since API version 26.0.0.<br>**Since**: 20<br><!--Device-CRYPTO_MAC_DIGEST_NAME_STR = 0--><!--Device-CRYPTO_MAC_DIGEST_NAME_STR = 0-End--> |
+| CRYPTO_MAC_CIPHER_NAME_STR = 1 | Algorithm name of the symmetric cipher function for CMAC, set via [OH_CryptoMac_SetParam()](capi-crypto-mac-h.md#oh_cryptomac_setparam). Values: "AES128", "AES256".<br>**Since**: 20<br><!--Device-CRYPTO_MAC_CIPHER_NAME_STR = 1--><!--Device-CRYPTO_MAC_CIPHER_NAME_STR = 1-End--> |
 
 
 ## Function description
@@ -82,7 +82,7 @@ Creates a MAC context based on the given algorithm name.
 
 **Since**: 20
 
-**Resource release**: [OH_CryptoMac_Destroy](#oh_cryptomac_destroy)
+**Resource release**: [OH_CryptoMac_Destroy()](#oh_cryptomac_destroy)
 
 **Parameters**:
 
@@ -99,7 +99,7 @@ Creates a MAC context based on the given algorithm name.
 
 **Reference**:
 
-[OH_CryptoMac_SetParam](capi-crypto-mac-h.md#oh_cryptomac_setparam)
+[OH_CryptoMac_SetParam()](capi-crypto-mac-h.md#oh_cryptomac_setparam)
 
 
 ### OH_CryptoMac_SetParam()
@@ -134,7 +134,7 @@ Sets parameters of a MAC context.
 
 **Reference**:
 
-[OH_CryptoMac_Init](capi-crypto-mac-h.md#oh_cryptomac_init)
+[OH_CryptoMac_Init()](capi-crypto-mac-h.md#oh_cryptomac_init)
 
 
 ### OH_CryptoMac_Init()
@@ -168,7 +168,7 @@ Initializes the MAC context using a symmetric key.
 
 **Reference**:
 
-[OH_CryptoMac_Update](capi-crypto-mac-h.md#oh_cryptomac_update)
+[OH_CryptoMac_Update()](capi-crypto-mac-h.md#oh_cryptomac_update)
 
 
 ### OH_CryptoMac_Update()
@@ -202,7 +202,7 @@ Updates the MAC data.
 
 **Reference**:
 
-[OH_CryptoMac_Final](capi-crypto-mac-h.md#oh_cryptomac_final)
+[OH_CryptoMac_Final()](capi-crypto-mac-h.md#oh_cryptomac_final)
 
 
 ### OH_CryptoMac_Final()
@@ -221,7 +221,7 @@ Finalizes the MAC operation.
 
 **Since**: 20
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 

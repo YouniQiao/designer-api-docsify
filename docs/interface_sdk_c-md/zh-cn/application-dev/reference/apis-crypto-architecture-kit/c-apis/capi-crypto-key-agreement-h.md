@@ -48,7 +48,7 @@ OH_Crypto_ErrCode OH_CryptoKeyAgreement_Create(const char *algoName, OH_CryptoKe
 
 **起始版本：** 20
 
-**资源释放：** [OH_CryptoKeyAgreement_Destroy](#oh_cryptokeyagreement_destroy)
+**资源释放：** [OH_CryptoKeyAgreement_Destroy()](#oh_cryptokeyagreement_destroy)
 
 **参数：**
 
@@ -65,7 +65,7 @@ OH_Crypto_ErrCode OH_CryptoKeyAgreement_Create(const char *algoName, OH_CryptoKe
 
 **参考：**
 
-[OH_CryptoKeyAgreement_GenerateSecret](capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_generatesecret)
+[OH_CryptoKeyAgreement_GenerateSecret()](capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_generatesecret)
 
 
 ### OH_CryptoKeyAgreement_GenerateSecret()
@@ -84,7 +84,7 @@ OH_Crypto_ErrCode OH_CryptoKeyAgreement_GenerateSecret(OH_CryptoKeyAgreement *ct
 
 **起始版本：** 20
 
-**资源释放：** [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**资源释放：** [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **参数：**
 

@@ -142,7 +142,7 @@ Performs preprocessing for the asset query. This API is used when user authentic
 | -- | -- |
 | [const Asset_Attr](capi-assettype-asset-attr.md) \*query | Attributes of the asset to query. |
 | uint32_t queryCnt | Number of attributes. |
-| [Asset_Blob](capi-assettype-asset-blob.md) \*challenge | Challenge value, which is used when [OH_Asset_Query](capi-asset-api-h.md#oh_asset_query) is called. |
+| [Asset_Blob](capi-assettype-asset-blob.md) \*challenge | Challenge value, which is used when [OH_Asset_Query()](capi-asset-api-h.md#oh_asset_query) is called. |
 
 **Returns**:
 
@@ -200,7 +200,7 @@ Performs postprocessing for the asset query. This API is used when user authenti
 
 | Parameter | Description |
 | -- | -- |
-| [const Asset_Attr](capi-assettype-asset-attr.md) \*handle | Handle of the query operation, including the challenge value returned by [OH_Asset_PreQuery](capi-asset-api-h.md#oh_asset_prequery). |
+| [const Asset_Attr](capi-assettype-asset-attr.md) \*handle | Handle of the query operation, including the challenge value returned by [OH_Asset_PreQuery()](capi-asset-api-h.md#oh_asset_prequery). |
 | uint32_t handleCnt | Number of elements in the handle attribute set. |
 
 **Returns**:
@@ -259,7 +259,7 @@ Parses the query result and obtains the specified attribute.
 
 | Parameter | Description |
 | -- | -- |
-| [const Asset_Result](capi-assettype-asset-result.md) \*result | Query result returned by [OH_Asset_Query](capi-asset-api-h.md#oh_asset_query). |
+| [const Asset_Result](capi-assettype-asset-result.md) \*result | Query result returned by [OH_Asset_Query()](capi-asset-api-h.md#oh_asset_query). |
 | [Asset_Tag](capi-asset-type-h.md#asset_tag) tag | Key of the attribute to obtain. |
 
 **Returns**:
@@ -288,7 +288,7 @@ Releases the memory occupied by the challenge value.
 
 | Parameter | Description |
 | -- | -- |
-| [Asset_Blob](capi-assettype-asset-blob.md) \*blob | Challenge value returned by [OH_Asset_PreQuery](capi-asset-api-h.md#oh_asset_prequery). |
+| [Asset_Blob](capi-assettype-asset-blob.md) \*blob | Challenge value returned by [OH_Asset_PreQuery()](capi-asset-api-h.md#oh_asset_prequery). |
 
 ### OH_Asset_FreeResultSet()
 
@@ -310,6 +310,6 @@ Releases the memory occupied by the query result.
 
 | Parameter | Description |
 | -- | -- |
-| [Asset_ResultSet](capi-assettype-asset-resultset.md) \*resultSet | Query result returned by [OH_Asset_Query](capi-asset-api-h.md#oh_asset_query). |
+| [Asset_ResultSet](capi-assettype-asset-resultset.md) \*resultSet | Query result returned by [OH_Asset_Query()](capi-asset-api-h.md#oh_asset_query). |
 
 

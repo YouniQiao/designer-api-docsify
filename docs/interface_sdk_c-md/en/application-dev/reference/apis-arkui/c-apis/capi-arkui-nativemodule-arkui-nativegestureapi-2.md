@@ -6,7 +6,7 @@ typedef struct ArkUI_NativeGestureAPI_2 {...} ArkUI_NativeGestureAPI_2
 
 ## Overview
 
-Defines a collection of gesture APIs. Based on [ArkUI_NativeGestureAPI_1](capi-arkui-nativemodule-arkui-nativegestureapi-1.md), the capability of setting a gesture interruption event callback function is extended, which is used to continue or interrupt a gesture based on the callback result during gesture recognition. You can access basic gesture APIs through **gestureApi1** and use [setGestureInterrupterToNode](capi-arkui-nativemodule-arkui-nativegestureapi-1.md#setgestureinterruptertonode) to handle gesture interruption.
+Defines a collection of gesture APIs. Based on [ArkUI_NativeGestureAPI_1](capi-arkui-nativemodule-arkui-nativegestureapi-1.md), the capability of setting a gesture interruption event callback function is extended, which is used to continue or interrupt a gesture based on the callback result during gesture recognition. You can access basic gesture APIs through **gestureApi1** and use [setGestureInterrupterToNode()](capi-arkui-nativemodule-arkui-nativegestureapi-1.md#setgestureinterruptertonode) to handle gesture interruption.
 
 <!--Device-typedef struct ArkUI_NativeGestureAPI_2 {...} ArkUI_NativeGestureAPI_2--><!--Device-typedef struct ArkUI_NativeGestureAPI_2 {...} ArkUI_NativeGestureAPI_2-End-->
 

@@ -25,8 +25,8 @@
 | [Drm_ErrCode OH_MediaKeySystem_SetCallback(MediaKeySystem \*mediaKeySystem, OH_MediaKeySystem_Callback callback)](#oh_mediakeysystem_setcallback) | - | 设置MediaKeySystem事件回调。 |
 | [Drm_ErrCode OH_MediaKeySystem_GetMediaKeySystems(DRM_MediaKeySystemDescription \*descs, uint32_t \*count)](#oh_mediakeysystem_getmediakeysystems) | - | 获取设备支持的DRM解决方案的名称和唯一标识的列表。 |
 | [bool OH_MediaKeySystem_IsSupported(const char \*name)](#oh_mediakeysystem_issupported) | - | 查询设备是否支持对应的DRM解决方案。 |
-| [bool OH_MediaKeySystem_IsSupported2(const char \*name, const char \*mimeType)](#oh_mediakeysystem_issupported2) | - | 查询设备是否支持对应的DRM解决方案名称及媒体类型。可通过[OH_MediaKeySystem_IsSupported](capi-native-mediakeysystem-h.md#oh_mediakeysystem_issupported)接口先确认name参数对应的DRM解决方案是否是设备支持的。 |
-| [bool OH_MediaKeySystem_IsSupported3(const char \*name, const char \*mimeType, DRM_ContentProtectionLevel contentProtectionLevel)](#oh_mediakeysystem_issupported3) | - | 查询设备是否支持对应的DRM解决方案、媒体类型、内容保护级别。可通过[OH_MediaKeySystem_IsSupported2](capi-native-mediakeysystem-h.md#oh_mediakeysystem_issupported2)接口先判断mimeType是否支持。 |
+| [bool OH_MediaKeySystem_IsSupported2(const char \*name, const char \*mimeType)](#oh_mediakeysystem_issupported2) | - | 查询设备是否支持对应的DRM解决方案名称及媒体类型。可通过[OH_MediaKeySystem_IsSupported()](capi-native-mediakeysystem-h.md#oh_mediakeysystem_issupported)接口先确认name参数对应的DRM解决方案是否是设备支持的。 |
+| [bool OH_MediaKeySystem_IsSupported3(const char \*name, const char \*mimeType, DRM_ContentProtectionLevel contentProtectionLevel)](#oh_mediakeysystem_issupported3) | - | 查询设备是否支持对应的DRM解决方案、媒体类型、内容保护级别。可通过[OH_MediaKeySystem_IsSupported2()](capi-native-mediakeysystem-h.md#oh_mediakeysystem_issupported2)接口先判断mimeType是否支持。 |
 | [Drm_ErrCode OH_MediaKeySystem_Create(const char \*name, MediaKeySystem \*\*mediaKeySystem)](#oh_mediakeysystem_create) | - | 创建MediaKeySystem实例。 |
 | [Drm_ErrCode OH_MediaKeySystem_SetConfigurationString(MediaKeySystem \*mediaKeySystem, const char \*configName, const char \*value)](#oh_mediakeysystem_setconfigurationstring) | - | 设置字符串类型的配置属性。 |
 | [Drm_ErrCode OH_MediaKeySystem_GetConfigurationString(MediaKeySystem \*mediaKeySystem, const char \*configName, char \*value, int32_t valueLen)](#oh_mediakeysystem_getconfigurationstring) | - | 获取字符串类型配置属性值。 |
@@ -187,7 +187,7 @@ bool OH_MediaKeySystem_IsSupported(const char *name)
 
 | 参数项 | 描述 |
 | -- | -- |
-| const char \*name | 输入参数，DRM解决方案名称。可通过[OH_MediaKeySystem_GetMediaKeySystems](capi-native-mediakeysystem-h.md#oh_mediakeysystem_getmediakeysystems)接口获取设备支持的DRM解决方案名称。示例："com.clearplay.drm"。 |
+| const char \*name | 输入参数，DRM解决方案名称。可通过[OH_MediaKeySystem_GetMediaKeySystems()](capi-native-mediakeysystem-h.md#oh_mediakeysystem_getmediakeysystems)接口获取设备支持的DRM解决方案名称。示例："com.clearplay.drm"。 |
 
 **返回值：**
 
@@ -203,7 +203,7 @@ bool OH_MediaKeySystem_IsSupported2(const char *name, const char *mimeType)
 
 **描述：**
 
-查询设备是否支持对应的DRM解决方案名称及媒体类型。可通过[OH_MediaKeySystem_IsSupported](capi-native-mediakeysystem-h.md#oh_mediakeysystem_issupported)接口先确认name参数对应的DRM解决方案是否是设备支持的。
+查询设备是否支持对应的DRM解决方案名称及媒体类型。可通过[OH_MediaKeySystem_IsSupported()](capi-native-mediakeysystem-h.md#oh_mediakeysystem_issupported)接口先确认name参数对应的DRM解决方案是否是设备支持的。
 
 <!--Device-bool OH_MediaKeySystem_IsSupported2(const char *name, const char *mimeType)--><!--Device-bool OH_MediaKeySystem_IsSupported2(const char *name, const char *mimeType)-End-->
 
@@ -215,7 +215,7 @@ bool OH_MediaKeySystem_IsSupported2(const char *name, const char *mimeType)
 
 | 参数项 | 描述 |
 | -- | -- |
-| const char \*name | 输入参数，DRM解决方案名称。可通过[OH_MediaKeySystem_GetMediaKeySystems](capi-native-mediakeysystem-h.md#oh_mediakeysystem_getmediakeysystems)接口获取设备支持的DRM解决方案名称。 |
+| const char \*name | 输入参数，DRM解决方案名称。可通过[OH_MediaKeySystem_GetMediaKeySystems()](capi-native-mediakeysystem-h.md#oh_mediakeysystem_getmediakeysystems)接口获取设备支持的DRM解决方案名称。 |
 | const char \*mimeType | 输入参数，媒体类型，支持的媒体类型取决于DRM解决方案，如：video/avc、video/hevc。 |
 
 **返回值：**
@@ -232,7 +232,7 @@ bool OH_MediaKeySystem_IsSupported3(const char *name, const char *mimeType, DRM_
 
 **描述：**
 
-查询设备是否支持对应的DRM解决方案、媒体类型、内容保护级别。可通过[OH_MediaKeySystem_IsSupported2](capi-native-mediakeysystem-h.md#oh_mediakeysystem_issupported2)接口先判断mimeType是否支持。
+查询设备是否支持对应的DRM解决方案、媒体类型、内容保护级别。可通过[OH_MediaKeySystem_IsSupported2()](capi-native-mediakeysystem-h.md#oh_mediakeysystem_issupported2)接口先判断mimeType是否支持。
 
 <!--Device-bool OH_MediaKeySystem_IsSupported3(const char *name, const char *mimeType, DRM_ContentProtectionLevel contentProtectionLevel)--><!--Device-bool OH_MediaKeySystem_IsSupported3(const char *name, const char *mimeType, DRM_ContentProtectionLevel contentProtectionLevel)-End-->
 
@@ -244,7 +244,7 @@ bool OH_MediaKeySystem_IsSupported3(const char *name, const char *mimeType, DRM_
 
 | 参数项 | 描述 |
 | -- | -- |
-| const char \*name | 输入参数，DRM解决方案名称。可通过[OH_MediaKeySystem_GetMediaKeySystems](capi-native-mediakeysystem-h.md#oh_mediakeysystem_getmediakeysystems)接口获取设备支持的DRM解决方案名称。 |
+| const char \*name | 输入参数，DRM解决方案名称。可通过[OH_MediaKeySystem_GetMediaKeySystems()](capi-native-mediakeysystem-h.md#oh_mediakeysystem_getmediakeysystems)接口获取设备支持的DRM解决方案名称。 |
 | const char \*mimeType | 输入参数，媒体类型，支持的媒体类型取决于DRM解决方案，如：video/avc、video/hevc。 |
 | [DRM_ContentProtectionLevel](capi-native-drm-common-h.md#drm_contentprotectionlevel) contentProtectionLevel | 输入参数，内容保护级别。 |
 
@@ -514,7 +514,7 @@ Drm_ErrCode OH_MediaKeySystem_CreateMediaKeySession(MediaKeySystem *mediaKeySyst
 | 参数项 | 描述 |
 | -- | -- |
 | [MediaKeySystem](capi-drm-mediakeysystem.md) \*mediaKeySystem | MediaKeySystem实例。 |
-| [DRM_ContentProtectionLevel](capi-native-drm-common-h.md#drm_contentprotectionlevel) \*level | 内容保护级别。可通过[OH_MediaKeySystem_GetMaxContentProtectionLevel](capi-native-mediakeysystem-h.md#oh_mediakeysystem_getmaxcontentprotectionlevel)接口先获取设备支持的最大内容保护级别。 |
+| [DRM_ContentProtectionLevel](capi-native-drm-common-h.md#drm_contentprotectionlevel) \*level | 内容保护级别。可通过[OH_MediaKeySystem_GetMaxContentProtectionLevel()](capi-native-mediakeysystem-h.md#oh_mediakeysystem_getmaxcontentprotectionlevel)接口先获取设备支持的最大内容保护级别。 |
 | [MediaKeySession](capi-drm-mediakeysession.md) \*\*mediaKeySession | MediaKeySession实例。 |
 
 **返回值：**

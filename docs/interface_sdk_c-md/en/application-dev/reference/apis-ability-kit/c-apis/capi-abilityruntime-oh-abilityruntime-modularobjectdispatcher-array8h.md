@@ -6,7 +6,7 @@ typedef struct OH_AbilityRuntime_ModularObjectDispatcher_Array* OH_AbilityRuntim
 
 ## Overview
 
-Array handle. This handle points to a fixed-size ordered collection of elements of the same type. It supports setting and obtaining elements by index and querying the array size. It can be created by [OH_AbilityRuntime_ModObjDispatcher_ArrayCreate](capi-modular-object-dispatcher-h.md#oh_abilityruntime_modobjdispatcher_arraycreate) and must be released by [OH_AbilityRuntime_ModObjDispatcher_ArrayRelease](capi-modular-object-dispatcher-h.md#oh_abilityruntime_modobjdispatcher_arrayrelease) after use.
+Array handle. This handle points to a fixed-size ordered collection of elements of the same type. It supports setting and obtaining elements by index and querying the array size. It can be created by [OH_AbilityRuntime_ModObjDispatcher_ArrayCreate()](capi-modular-object-dispatcher-h.md#oh_abilityruntime_modobjdispatcher_arraycreate) and must be released by [OH_AbilityRuntime_ModObjDispatcher_ArrayRelease()](capi-modular-object-dispatcher-h.md#oh_abilityruntime_modobjdispatcher_arrayrelease) after use.
 
 <!--Device-typedef struct OH_AbilityRuntime_ModularObjectDispatcher_Array* OH_AbilityRuntime_ModObjDispatcher_ArrayHandle--><!--Device-typedef struct OH_AbilityRuntime_ModularObjectDispatcher_Array* OH_AbilityRuntime_ModObjDispatcher_ArrayHandle-End-->
 

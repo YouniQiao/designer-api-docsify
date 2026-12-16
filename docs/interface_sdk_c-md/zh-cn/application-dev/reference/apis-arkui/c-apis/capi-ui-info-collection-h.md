@@ -28,7 +28,7 @@
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [OH_ArkUI_NativeModule_UIInfoCollection_InteractionEventType](#oh_arkui_nativemodule_uiinfocollection_interactioneventtype) | OH_ArkUI_NativeModule_UIInfoCollection_InteractionEventType | 定义可监听的UI交互事件类型。<br> 各枚举值均为位标志，用于构造传给 [OH_ArkUI_NativeModule_UIInfoCollectionRegisterInteractionObserver](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiinfocollectionregisterinteractionobserver)的eventMask。 |
+| [OH_ArkUI_NativeModule_UIInfoCollection_InteractionEventType](#oh_arkui_nativemodule_uiinfocollection_interactioneventtype) | OH_ArkUI_NativeModule_UIInfoCollection_InteractionEventType | 定义可监听的UI交互事件类型。<br> 各枚举值均为位标志，用于构造传给 [OH_ArkUI_NativeModule_UIInfoCollectionRegisterInteractionObserver()](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiinfocollectionregisterinteractionobserver)的eventMask。 |
 | [OH_ArkUI_NativeModule_UIAgentTreeType](#oh_arkui_nativemodule_uiagenttreetype) | OH_ArkUI_NativeModule_UIAgentTreeType | 定义UI树采集类型的枚举。 |
 | [OH_ArkUI_NativeModule_UIContentChangeEventCategory](#oh_arkui_nativemodule_uicontentchangeeventcategory) | OH_ArkUI_NativeModule_UIContentChangeEventCategory | 定义UI内容变化事件类别的枚举。 |
 | [OH_ArkUI_NativeModule_UIContentChangeIgnoreType](#oh_arkui_nativemodule_uicontentchangeignoretype) | OH_ArkUI_NativeModule_UIContentChangeIgnoreType | 定义可忽略的UI内容变化事件类型。 |
@@ -39,14 +39,14 @@
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
 | [typedef void (\*OH_ArkUI_NativeModule_UIInfoCollectionInteractionJsonCallback)(const OH_ArkUI_NativeModule_UIJsonWrapper \*json, void \*userData)](#oh_arkui_nativemodule_uiinfocollectioninteractionjsoncallback) | OH_ArkUI_NativeModule_UIInfoCollectionInteractionJsonCallback | 定义接收感知到的交互事件的回调类型。<br> 回调通过借用的[OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md)对象接收事件数据， 不取得该对象的所有权。对象仅在本次回调执行期间有效，回调不得保留或销毁该对象。 事件数据中的所有位置坐标均相对于屏幕（显示器），单位为物理像素（px）。 事件数据顶层始终包含schemaVersion字段。 顶层结构为{ "schemaVersion": 1, "type": "<event type>", ... }。<br> 各事件类型对应的字段见下方列表。 - 点击手势或点击事件：id、point、count、fingers。 - 长按手势：id、point、actualDuration（毫秒）、action（"end"）。 - 拖动手势：id、point、direction、action（"start" \| "end" \| "cancel"）。 - 捏合手势：id、point（由[x, y]组成的数组）、fingers、action（"start" \| "end" \| "cancel"）； 仅在"end"时包含scale字段。 - 旋转手势：id、point（由[x, y]组成的数组）、fingers、action（"start" \| "end" \| "cancel"）； 仅在"end"时包含angle字段，单位为度。 - 滑动手势：id、downPoint（由[x, y]组成的数组）、upPoint（由[x, y]组成的数组）、 direction、speed、actualSpeed。 - 拖拽事件：action（"start" \| "end"）；"start"时包含id、point、hostName、actualDuration； "end"时包含point、dropResult（"success" \| "fail"）、id（目标节点ID，仅在成功时包含）、hostName。 - 触摸事件：action（"down" \| "up"）、fingerId、point；"down"时还包含id（命中节点ID）。 |
-| [ArkUI_ErrorCode OH_ArkUI_NativeModule_UIInfoCollectionRegisterInteractionObserver(ArkUI_ContextHandle uiContext, uint32_t eventMask, uint32_t \*registerID, OH_ArkUI_NativeModule_UIInfoCollectionInteractionJsonCallback callback, void \*userData)](#oh_arkui_nativemodule_uiinfocollectionregisterinteractionobserver) | - | 注册UI交互事件观察者。<br> 观察者仅接收eventMask指定类型的事件回调。同一个UI实例可以注册多个观察者。 使用相同的callback和userData组合重复注册，会创建一个新的独立观察者，并分配新的注册ID。<br> 不再使用观察者时，必须调用[OH_ArkUI_NativeModule_UIInfoCollectionUnregisterInteractionObserver](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiinfocollectionunregisterinteractionobserver) 注销回调。 |
+| [ArkUI_ErrorCode OH_ArkUI_NativeModule_UIInfoCollectionRegisterInteractionObserver(ArkUI_ContextHandle uiContext, uint32_t eventMask, uint32_t \*registerID, OH_ArkUI_NativeModule_UIInfoCollectionInteractionJsonCallback callback, void \*userData)](#oh_arkui_nativemodule_uiinfocollectionregisterinteractionobserver) | - | 注册UI交互事件观察者。<br> 观察者仅接收eventMask指定类型的事件回调。同一个UI实例可以注册多个观察者。 使用相同的callback和userData组合重复注册，会创建一个新的独立观察者，并分配新的注册ID。<br> 不再使用观察者时，必须调用[OH_ArkUI_NativeModule_UIInfoCollectionUnregisterInteractionObserver()](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiinfocollectionunregisterinteractionobserver) 注销回调。 |
 | [ArkUI_ErrorCode OH_ArkUI_NativeModule_UIInfoCollectionUnregisterInteractionObserver(uint32_t registerID)](#oh_arkui_nativemodule_uiinfocollectionunregisterinteractionobserver) | - | 注销交互事件观察者。<br> 本次调用完成后，不再调用对应的回调函数。<br> 该函数不是线程安全的，不能在非主线程中调用。 |
 | [typedef void (\*OH_ArkUI_NativeModule_UIAgentJsonCallback)(ArkUI_ContextHandle context, uint64_t requestId, ArkUI_ErrorCode errorCode, OH_ArkUI_NativeModule_UIJsonWrapper \*json, void \*userData)](#oh_arkui_nativemodule_uiagentjsoncallback) | OH_ArkUI_NativeModule_UIAgentJsonCallback | 定义异步JSON树采集请求完成时调用的回调函数类型。<br> 每个被接受的请求均在UI线程上触发且仅触发一次回调。 仅当errorCode为ARKUI_ERROR_CODE_NO_ERROR时，回调才会接收非NULL的JSON对象并取得其所有权。 调用方必须调用OH_ArkUI_NativeModule_UIJsonWrapperDestroy释放该对象。 |
 | [ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestCreate(OH_ArkUI_NativeModule_UIAgentTreeType treeType, OH_ArkUI_NativeModule_UIAgentTreeRequest \*\*request)](#oh_arkui_nativemodule_uiagenttreerequestcreate) | - | 创建UI树采集请求。 |
 | [void OH_ArkUI_NativeModule_UIAgentTreeRequestDestroy(OH_ArkUI_NativeModule_UIAgentTreeRequest \*request)](#oh_arkui_nativemodule_uiagenttreerequestdestroy) | - | 销毁UI树采集请求对象。<br> 传入NULL时不执行任何操作。 |
 | [ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestSetFilterPureLayoutNodes(OH_ArkUI_NativeModule_UIAgentTreeRequest \*request, bool enabled)](#oh_arkui_nativemodule_uiagenttreerequestsetfilterpurelayoutnodes) | - | 设置是否从返回的UI树中过滤纯布局节点。<br> 默认不启用过滤。启用后，被过滤节点下仍需保留的后代节点会挂载到最近的、仍被保留的祖先节点， 并保持原有的相对顺序。 |
-| [ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestSetFilterOccludedNodes(OH_ArkUI_NativeModule_UIAgentTreeRequest \*request, bool enabled)](#oh_arkui_nativemodule_uiagenttreerequestsetfilteroccludednodes) | - | 设置是否从返回的UI树中过滤被完全遮挡的节点。<br> 默认不启用过滤，且仅可对可见树采集请求启用此选项。开启遮挡过滤可能给采集带来较大的额外计算量，请根据界面复杂程度酌情使用。 关闭此选项不会关闭可见性过滤、裁剪过滤、离屏节点过滤或完全透明节点过滤。<br> 作为遮挡方的节点所需满足的不透明度阈值由 [OH_ArkUI_NativeModule_UIAgentTreeRequestSetOcclusionOpacityThreshold](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiagenttreerequestsetocclusionopacitythreshold)单独配置。 修改此选项不会改变该阈值。 |
-| [ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestSetOcclusionOpacityThreshold(OH_ArkUI_NativeModule_UIAgentTreeRequest \*request, float threshold)](#oh_arkui_nativemodule_uiagenttreerequestsetocclusionopacitythreshold) | - | 设置节点作为遮挡方参与遮挡判断时，其最终不透明度必须达到的最小值。<br> 默认值为1.0，仅可见树采集请求支持此选项。 只有满足阈值条件的遮挡节点的区域并集完全覆盖目标节点的有效可见区域时，才会移除目标节点。<br> 如果未通过[OH_ArkUI_NativeModule_UIAgentTreeRequestSetFilterOccludedNodes](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiagenttreerequestsetfilteroccludednodes)启用遮挡过滤， 此阈值不会生效。 |
+| [ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestSetFilterOccludedNodes(OH_ArkUI_NativeModule_UIAgentTreeRequest \*request, bool enabled)](#oh_arkui_nativemodule_uiagenttreerequestsetfilteroccludednodes) | - | 设置是否从返回的UI树中过滤被完全遮挡的节点。<br> 默认不启用过滤，且仅可对可见树采集请求启用此选项。开启遮挡过滤可能给采集带来较大的额外计算量，请根据界面复杂程度酌情使用。 关闭此选项不会关闭可见性过滤、裁剪过滤、离屏节点过滤或完全透明节点过滤。<br> 作为遮挡方的节点所需满足的不透明度阈值由 [OH_ArkUI_NativeModule_UIAgentTreeRequestSetOcclusionOpacityThreshold()](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiagenttreerequestsetocclusionopacitythreshold)单独配置。 修改此选项不会改变该阈值。 |
+| [ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestSetOcclusionOpacityThreshold(OH_ArkUI_NativeModule_UIAgentTreeRequest \*request, float threshold)](#oh_arkui_nativemodule_uiagenttreerequestsetocclusionopacitythreshold) | - | 设置节点作为遮挡方参与遮挡判断时，其最终不透明度必须达到的最小值。<br> 默认值为1.0，仅可见树采集请求支持此选项。 只有满足阈值条件的遮挡节点的区域并集完全覆盖目标节点的有效可见区域时，才会移除目标节点。<br> 如果未通过[OH_ArkUI_NativeModule_UIAgentTreeRequestSetFilterOccludedNodes()](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiagenttreerequestsetfilteroccludednodes)启用遮挡过滤， 此阈值不会生效。 |
 | [ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestSetInteractionInfo(OH_ArkUI_NativeModule_UIAgentTreeRequest \*request, bool enabled)](#oh_arkui_nativemodule_uiagenttreerequestsetinteractioninfo) | - | 设置是否采集额外的交互信息。<br> 默认不启用采集。启用后，结果中会包含受支持的交互信息，例如节点是否可点击、可获焦或可编辑。 此选项不会注册事件观察者，也不会改变任何节点的交互行为。<br> 关闭此选项不会移除默认精简结果中已有的字段。 高级属性采集不会隐式启用此选项，也不会采集此选项专属的字段。 |
 | [ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestSetAccessibilityInfo(OH_ArkUI_NativeModule_UIAgentTreeRequest \*request, bool enabled)](#oh_arkui_nativemodule_uiagenttreerequestsetaccessibilityinfo) | - | 设置是否采集额外的无障碍信息。<br> 默认不启用采集。启用后，结果中会包含受支持的无障碍信息，例如无障碍内容。 此选项不会启用无障碍服务，也不会改变节点行为。<br> 关闭此选项不会移除默认精简结果中已有的字段。 高级属性采集不会隐式启用此选项，也不会采集此选项专属的字段。 |
 | [ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestSetCollectVisualProperties(OH_ArkUI_NativeModule_UIAgentTreeRequest \*request, bool enabled)](#oh_arkui_nativemodule_uiagenttreerequestsetcollectvisualproperties) | - | 设置是否采集高级视觉属性。<br> 默认不启用采集。启用后，结果中会额外包含受支持的、用于描述可直接感知的外观的属性， 例如视觉样式和显示状态。<br> 默认精简结果中已有的属性不会重复采集。无论交互信息和无障碍信息采集选项是否启用， 这两类信息的专属字段均不属于本组属性。内部诊断属性始终不会包含在内。<br> 此选项独立于高级功能属性采集选项，不会改变UI树中保留的节点。 |
@@ -76,7 +76,7 @@ enum OH_ArkUI_NativeModule_UIInfoCollection_InteractionEventType
 
 **描述：**
 
-定义可监听的UI交互事件类型。<br> 各枚举值均为位标志，用于构造传给 [OH_ArkUI_NativeModule_UIInfoCollectionRegisterInteractionObserver](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiinfocollectionregisterinteractionobserver)的eventMask。
+定义可监听的UI交互事件类型。<br> 各枚举值均为位标志，用于构造传给 [OH_ArkUI_NativeModule_UIInfoCollectionRegisterInteractionObserver()](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiinfocollectionregisterinteractionobserver)的eventMask。
 
 <!--Device-enum OH_ArkUI_NativeModule_UIInfoCollection_InteractionEventType--><!--Device-enum OH_ArkUI_NativeModule_UIInfoCollection_InteractionEventType-End-->
 
@@ -237,7 +237,7 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIInfoCollectionRegisterInteractionObserve
 
 **描述：**
 
-注册UI交互事件观察者。<br> 观察者仅接收eventMask指定类型的事件回调。同一个UI实例可以注册多个观察者。 使用相同的callback和userData组合重复注册，会创建一个新的独立观察者，并分配新的注册ID。<br> 不再使用观察者时，必须调用[OH_ArkUI_NativeModule_UIInfoCollectionUnregisterInteractionObserver](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiinfocollectionunregisterinteractionobserver) 注销回调。
+注册UI交互事件观察者。<br> 观察者仅接收eventMask指定类型的事件回调。同一个UI实例可以注册多个观察者。 使用相同的callback和userData组合重复注册，会创建一个新的独立观察者，并分配新的注册ID。<br> 不再使用观察者时，必须调用[OH_ArkUI_NativeModule_UIInfoCollectionUnregisterInteractionObserver()](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiinfocollectionunregisterinteractionobserver) 注销回调。
 
 <!--Device-ArkUI_ErrorCode OH_ArkUI_NativeModule_UIInfoCollectionRegisterInteractionObserver(ArkUI_ContextHandle uiContext, uint32_t eventMask, uint32_t *registerID, OH_ArkUI_NativeModule_UIInfoCollectionInteractionJsonCallback callback, void *userData)--><!--Device-ArkUI_ErrorCode OH_ArkUI_NativeModule_UIInfoCollectionRegisterInteractionObserver(ArkUI_ContextHandle uiContext, uint32_t eventMask, uint32_t *registerID, OH_ArkUI_NativeModule_UIInfoCollectionInteractionJsonCallback callback, void *userData)-End-->
 
@@ -333,14 +333,14 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestCreate(OH_ArkUI_NativeMo
 
 **起始版本：** 26.1.0
 
-**资源释放：** [OH_ArkUI_NativeModule_UIAgentTreeRequestDestroy](#oh_arkui_nativemodule_uiagenttreerequestdestroy)
+**资源释放：** [OH_ArkUI_NativeModule_UIAgentTreeRequestDestroy()](#oh_arkui_nativemodule_uiagenttreerequestdestroy)
 
 **参数：**
 
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_ArkUI_NativeModule_UIAgentTreeType](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiagenttreetype) treeType | [入参] UI树类型，必须为OH_ArkUI_NativeModule_UIAgentTreeType中的枚举值。 |
-| [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*\*request | [出参] 用于接收创建的请求对象的指针的地址，不能为NULL。创建成功时，request解引用为非NULL指针，并指向一个有效的 [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) 对象，调用方拥有该对象的所有权，使用完成后必须调用 [OH_ArkUI_NativeModule_UIAgentTreeRequestDestroy](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiagenttreerequestdestroy)释放该对象。 创建失败时，request解引用为NULL，调用方无需释放。 |
+| [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*\*request | [出参] 用于接收创建的请求对象的指针的地址，不能为NULL。创建成功时，request解引用为非NULL指针，并指向一个有效的 [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) 对象，调用方拥有该对象的所有权，使用完成后必须调用 [OH_ArkUI_NativeModule_UIAgentTreeRequestDestroy()](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiagenttreerequestdestroy)释放该对象。 创建失败时，request解引用为NULL，调用方无需释放。 |
 
 **返回值：**
 
@@ -407,7 +407,7 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestSetFilterOccludedNodes(O
 
 **描述：**
 
-设置是否从返回的UI树中过滤被完全遮挡的节点。<br> 默认不启用过滤，且仅可对可见树采集请求启用此选项。开启遮挡过滤可能给采集带来较大的额外计算量，请根据界面复杂程度酌情使用。 关闭此选项不会关闭可见性过滤、裁剪过滤、离屏节点过滤或完全透明节点过滤。<br> 作为遮挡方的节点所需满足的不透明度阈值由 [OH_ArkUI_NativeModule_UIAgentTreeRequestSetOcclusionOpacityThreshold](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiagenttreerequestsetocclusionopacitythreshold)单独配置。 修改此选项不会改变该阈值。
+设置是否从返回的UI树中过滤被完全遮挡的节点。<br> 默认不启用过滤，且仅可对可见树采集请求启用此选项。开启遮挡过滤可能给采集带来较大的额外计算量，请根据界面复杂程度酌情使用。 关闭此选项不会关闭可见性过滤、裁剪过滤、离屏节点过滤或完全透明节点过滤。<br> 作为遮挡方的节点所需满足的不透明度阈值由 [OH_ArkUI_NativeModule_UIAgentTreeRequestSetOcclusionOpacityThreshold()](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiagenttreerequestsetocclusionopacitythreshold)单独配置。 修改此选项不会改变该阈值。
 
 <!--Device-ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestSetFilterOccludedNodes(OH_ArkUI_NativeModule_UIAgentTreeRequest *request, bool enabled)--><!--Device-ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestSetFilterOccludedNodes(OH_ArkUI_NativeModule_UIAgentTreeRequest *request, bool enabled)-End-->
 
@@ -436,7 +436,7 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestSetOcclusionOpacityThres
 
 **描述：**
 
-设置节点作为遮挡方参与遮挡判断时，其最终不透明度必须达到的最小值。<br> 默认值为1.0，仅可见树采集请求支持此选项。 只有满足阈值条件的遮挡节点的区域并集完全覆盖目标节点的有效可见区域时，才会移除目标节点。<br> 如果未通过[OH_ArkUI_NativeModule_UIAgentTreeRequestSetFilterOccludedNodes](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiagenttreerequestsetfilteroccludednodes)启用遮挡过滤， 此阈值不会生效。
+设置节点作为遮挡方参与遮挡判断时，其最终不透明度必须达到的最小值。<br> 默认值为1.0，仅可见树采集请求支持此选项。 只有满足阈值条件的遮挡节点的区域并集完全覆盖目标节点的有效可见区域时，才会移除目标节点。<br> 如果未通过[OH_ArkUI_NativeModule_UIAgentTreeRequestSetFilterOccludedNodes()](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiagenttreerequestsetfilteroccludednodes)启用遮挡过滤， 此阈值不会生效。
 
 <!--Device-ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestSetOcclusionOpacityThreshold(OH_ArkUI_NativeModule_UIAgentTreeRequest *request, float threshold)--><!--Device-ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestSetOcclusionOpacityThreshold(OH_ArkUI_NativeModule_UIAgentTreeRequest *request, float threshold)-End-->
 
@@ -589,7 +589,7 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentGetTreeJson(ArkUI_ContextHandle con
 
 **起始版本：** 26.1.0
 
-**资源释放：** [OH_ArkUI_NativeModule_UIJsonWrapperDestroy](capi-ui-json-wrapper-h.md#oh_arkui_nativemodule_uijsonwrapperdestroy)
+**资源释放：** [OH_ArkUI_NativeModule_UIJsonWrapperDestroy()](capi-ui-json-wrapper-h.md#oh_arkui_nativemodule_uijsonwrapperdestroy)
 
 **参数：**
 
@@ -598,7 +598,7 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentGetTreeJson(ArkUI_ContextHandle con
 | [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) context | [入参] 待采集UI树所属的UI上下文。 |
 | [const OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*request | [入参] 采集请求。 |
 | [OH_ArkUI_NativeModule_UIJsonFormat](capi-ui-json-wrapper-h.md#oh_arkui_nativemodule_uijsonformat) format | [入参] JSON输出格式。 |
-| [OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md) \*\*json | [出参] 用于接收不可变JSON结果对象的输出参数，不能为NULL， 且必须指向在整个调用期间有效的可写存储空间。调用方无需预先初始化*json。 成功时，*json为非NULL，结果对象顶层包含schemaVersion字段。调用方拥有结果对象的所有权， 必须调用[OH_ArkUI_NativeModule_UIJsonWrapperDestroy](capi-ui-json-wrapper-h.md#oh_arkui_nativemodule_uijsonwrapperdestroy)释放该对象。 任何失败时，只要json指向有效的可写存储空间，*json均置为NULL，调用方无需释放结果对象。 |
+| [OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md) \*\*json | [出参] 用于接收不可变JSON结果对象的输出参数，不能为NULL， 且必须指向在整个调用期间有效的可写存储空间。调用方无需预先初始化*json。 成功时，*json为非NULL，结果对象顶层包含schemaVersion字段。调用方拥有结果对象的所有权， 必须调用[OH_ArkUI_NativeModule_UIJsonWrapperDestroy()](capi-ui-json-wrapper-h.md#oh_arkui_nativemodule_uijsonwrapperdestroy)释放该对象。 任何失败时，只要json指向有效的可写存储空间，*json均置为NULL，调用方无需释放结果对象。 |
 
 **返回值：**
 
@@ -655,14 +655,14 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentGetPageText(ArkUI_ContextHandle uiC
 
 **起始版本：** 26.1.0
 
-**资源释放：** [OH_ArkUI_NativeModule_UIJsonWrapperDestroy](capi-ui-json-wrapper-h.md#oh_arkui_nativemodule_uijsonwrapperdestroy)
+**资源释放：** [OH_ArkUI_NativeModule_UIJsonWrapperDestroy()](capi-ui-json-wrapper-h.md#oh_arkui_nativemodule_uijsonwrapperdestroy)
 
 **参数：**
 
 | 参数项 | 描述 |
 | -- | -- |
 | [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) uiContext | [入参] 要采集文本的目标UI实例的上下文。 |
-| [OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md)\*\* pageText | [出参] 用于接收结果对象的输出指针地址，不能为NULL，调用方应将其指向的指针初始化为NULL。 调用成功时，输出指针指向的地址为一个[OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md)有效对象，JSON对象顶层包含 schemaVersion字段可用于做兼容性判断。调用方在使用完成后必须调用[OH_ArkUI_NativeModule_UIJsonWrapperDestroy](capi-ui-json-wrapper-h.md#oh_arkui_nativemodule_uijsonwrapperdestroy)释放 该对象。调用失败时，则其指向的对象指针为NULL。 |
+| [OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md)\*\* pageText | [出参] 用于接收结果对象的输出指针地址，不能为NULL，调用方应将其指向的指针初始化为NULL。 调用成功时，输出指针指向的地址为一个[OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md)有效对象，JSON对象顶层包含 schemaVersion字段可用于做兼容性判断。调用方在使用完成后必须调用[OH_ArkUI_NativeModule_UIJsonWrapperDestroy()](capi-ui-json-wrapper-h.md#oh_arkui_nativemodule_uijsonwrapperdestroy)释放 该对象。调用失败时，则其指向的对象指针为NULL。 |
 
 **返回值：**
 
@@ -888,7 +888,7 @@ typedef void (*OH_ArkUI_NativeModule_ImageCollectionCallback)(ArkUI_ErrorCode er
 
 **起始版本：** 26.1.0
 
-**资源释放：** [OH_ArkUI_NativeModule_ImageCollectionDestroy](#oh_arkui_nativemodule_imagecollectiondestroy)
+**资源释放：** [OH_ArkUI_NativeModule_ImageCollectionDestroy()](#oh_arkui_nativemodule_imagecollectiondestroy)
 
 **参数：**
 
@@ -946,7 +946,7 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_ImageCollectionTakeItemByNodeId(OH_ArkUI_N
 
 **起始版本：** 26.1.0
 
-**资源释放：** [OH_PixelmapNative_Destroy](../../apis-image-kit/c-apis/capi-pixelmap-native-h.md#oh_pixelmapnative_destroy)
+**资源释放：** [OH_PixelmapNative_Destroy()](../../apis-image-kit/c-apis/capi-pixelmap-native-h.md#oh_pixelmapnative_destroy)
 
 **参数：**
 

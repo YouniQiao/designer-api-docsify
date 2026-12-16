@@ -77,7 +77,7 @@ int32_t OH_BackgroundTaskManager_GetRemainingDelayTime(int32_t requestId, int32_
 
 | 参数项 | 描述 |
 | -- | -- |
-| int32_t requestId | 短时任务的请求ID。 为[OH_BackgroundTaskManager_RequestSuspendDelay][OH_BackgroundTaskManager_RequestSuspendDelay](capi-transient-task-api-h.md#oh_backgroundtaskmanager_requestsuspenddelay)成功返回的requestId。 |
+| int32_t requestId | 短时任务的请求ID。 为[OH_BackgroundTaskManager_RequestSuspendDelay][OH_BackgroundTaskManager_RequestSuspendDelay()](capi-transient-task-api-h.md#oh_backgroundtaskmanager_requestsuspenddelay)成功返回的requestId。 |
 | int32_t \*delayTime | 短时任务的剩余时间，单位：ms。 |
 
 **返回值：**
@@ -106,7 +106,7 @@ int32_t OH_BackgroundTaskManager_CancelSuspendDelay(int32_t requestId)
 
 | 参数项 | 描述 |
 | -- | -- |
-| int32_t requestId | 短时任务的请求ID。 为[OH_BackgroundTaskManager_RequestSuspendDelay][OH_BackgroundTaskManager_RequestSuspendDelay](capi-transient-task-api-h.md#oh_backgroundtaskmanager_requestsuspenddelay)成功返回的requestId。 |
+| int32_t requestId | 短时任务的请求ID。 为[OH_BackgroundTaskManager_RequestSuspendDelay][OH_BackgroundTaskManager_RequestSuspendDelay()](capi-transient-task-api-h.md#oh_backgroundtaskmanager_requestsuspenddelay)成功返回的requestId。 |
 
 **返回值：**
 

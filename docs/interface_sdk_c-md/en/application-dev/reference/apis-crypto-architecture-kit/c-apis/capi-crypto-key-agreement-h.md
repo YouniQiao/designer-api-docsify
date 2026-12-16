@@ -48,7 +48,7 @@ Creates a key agreement context based on the given algorithm name.
 
 **Since**: 20
 
-**Resource release**: [OH_CryptoKeyAgreement_Destroy](#oh_cryptokeyagreement_destroy)
+**Resource release**: [OH_CryptoKeyAgreement_Destroy()](#oh_cryptokeyagreement_destroy)
 
 **Parameters**:
 
@@ -65,7 +65,7 @@ Creates a key agreement context based on the given algorithm name.
 
 **Reference**:
 
-[OH_CryptoKeyAgreement_GenerateSecret](capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_generatesecret)
+[OH_CryptoKeyAgreement_GenerateSecret()](capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_generatesecret)
 
 
 ### OH_CryptoKeyAgreement_GenerateSecret()
@@ -84,7 +84,7 @@ Generates a shared secret value.
 
 **Since**: 20
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 

@@ -44,7 +44,7 @@ Defines the enumerations and APIs of the **Swiper** component for implementing s
 | [float OH_ArkUI_SwiperIndicator_GetTopPosition(ArkUI_SwiperIndicator\* indicator)](#oh_arkui_swiperindicator_gettopposition) | Obtains the distance between the navigation indicator and the top edge of the **Swiper** component. |
 | [void OH_ArkUI_SwiperIndicator_SetEndPosition(ArkUI_SwiperIndicator\* indicator, float value)](#oh_arkui_swiperindicator_setendposition) | Sets the distance between the navigation indicator and the right edge of the **Swiper** component. In the language mode displayed from right to left, use this API to set its distance from the left side of the **Swiper**<br>component. |
 | [float OH_ArkUI_SwiperIndicator_GetEndPosition(ArkUI_SwiperIndicator\* indicator)](#oh_arkui_swiperindicator_getendposition) | Obtains the distance from the navigation indicator to the right edge of the **Swiper** component. In the language mode displayed from right to left, use this API to obtain its distance to the left side of the **Swiper**<br>component. |
-| [void OH_ArkUI_SwiperIndicator_SetBottomPosition(ArkUI_SwiperIndicator\* indicator, float value)](#oh_arkui_swiperindicator_setbottomposition) | Sets the distance between a navigation indicator and the bottom edge of the **Swiper** component. You can use [OH_ArkUI_SwiperIndicator_SetIgnoreSizeOfBottom](capi-swiper-h.md#oh_arkui_swiperindicator_setignoresizeofbottom) to set whether to ignore the navigation indicator size. |
+| [void OH_ArkUI_SwiperIndicator_SetBottomPosition(ArkUI_SwiperIndicator\* indicator, float value)](#oh_arkui_swiperindicator_setbottomposition) | Sets the distance between a navigation indicator and the bottom edge of the **Swiper** component. You can use [OH_ArkUI_SwiperIndicator_SetIgnoreSizeOfBottom()](capi-swiper-h.md#oh_arkui_swiperindicator_setignoresizeofbottom) to set whether to ignore the navigation indicator size. |
 | [float OH_ArkUI_SwiperIndicator_GetBottomPosition(ArkUI_SwiperIndicator\* indicator)](#oh_arkui_swiperindicator_getbottomposition) | Obtains the distance between the navigation indicator and the bottom edge of the **Swiper** component. |
 | [void OH_ArkUI_SwiperIndicator_SetItemWidth(ArkUI_SwiperIndicator\* indicator, float value)](#oh_arkui_swiperindicator_setitemwidth) | Sets the width of a dot-style navigation indicator for the **Swiper** component. |
 | [float OH_ArkUI_SwiperIndicator_GetItemWidth(ArkUI_SwiperIndicator\* indicator)](#oh_arkui_swiperindicator_getitemwidth) | Obtains the width of the dot-style navigation indicator of the **Swiper** component. |
@@ -73,7 +73,7 @@ Defines the enumerations and APIs of the **Swiper** component for implementing s
 | [float OH_ArkUI_SwiperDigitIndicator_GetTopPosition(ArkUI_SwiperDigitIndicator\* indicator)](#oh_arkui_swiperdigitindicator_gettopposition) | Obtains the distance from the digit-style navigation indicator to the top edge of the **Swiper** component. |
 | [void OH_ArkUI_SwiperDigitIndicator_SetEndPosition(ArkUI_SwiperDigitIndicator\* indicator, float value)](#oh_arkui_swiperdigitindicator_setendposition) | Sets the end position of a digit-style navigation indicator for the **Swiper** component. This determines the distance from the right edge of the **Swiper** component. For right-to-left scripts, this determines the distance from the left edge of the **Swiper** component. |
 | [float OH_ArkUI_SwiperDigitIndicator_GetEndPosition(ArkUI_SwiperDigitIndicator\* indicator)](#oh_arkui_swiperdigitindicator_getendposition) | Obtains the end position of the digit-style navigation indicator for the **Swiper** component. This indicates the distance from the right edge of the **Swiper** component. For right-to-left scripts, this indicates the distance from the left edge of the **Swiper** component. |
-| [void OH_ArkUI_SwiperDigitIndicator_SetBottomPosition(ArkUI_SwiperDigitIndicator\* indicator, float value)](#oh_arkui_swiperdigitindicator_setbottomposition) | Sets the distance from a digit-style navigation indicator to the bottom edge of the **Swiper** component. You can use [OH_ArkUI_SwiperDigitIndicator_SetIgnoreSizeOfBottom](capi-swiper-h.md#oh_arkui_swiperdigitindicator_setignoresizeofbottom) to set whether to ignore the navigation indicator size. |
+| [void OH_ArkUI_SwiperDigitIndicator_SetBottomPosition(ArkUI_SwiperDigitIndicator\* indicator, float value)](#oh_arkui_swiperdigitindicator_setbottomposition) | Sets the distance from a digit-style navigation indicator to the bottom edge of the **Swiper** component. You can use [OH_ArkUI_SwiperDigitIndicator_SetIgnoreSizeOfBottom()](capi-swiper-h.md#oh_arkui_swiperdigitindicator_setignoresizeofbottom) to set whether to ignore the navigation indicator size. |
 | [float OH_ArkUI_SwiperDigitIndicator_GetBottomPosition(ArkUI_SwiperDigitIndicator\* indicator)](#oh_arkui_swiperdigitindicator_getbottomposition) | Obtains the distance from the digit-style navigation indicator to the bottom edge of the **Swiper** component. |
 | [void OH_ArkUI_SwiperDigitIndicator_SetFontColor(ArkUI_SwiperDigitIndicator\* indicator, uint32_t color)](#oh_arkui_swiperdigitindicator_setfontcolor) | Sets the font color of a digit-style navigation indicator for the **Swiper** component. |
 | [uint32_t OH_ArkUI_SwiperDigitIndicator_GetFontColor(ArkUI_SwiperDigitIndicator\* indicator)](#oh_arkui_swiperdigitindicator_getfontcolor) | Obtains the font color of the digit-style navigation indicator for the **Swiper** component. |
@@ -91,7 +91,7 @@ Defines the enumerations and APIs of the **Swiper** component for implementing s
 | [int32_t OH_ArkUI_SwiperArrowStyle_GetShowBackground(ArkUI_SwiperArrowStyle\* arrowStyle)](#oh_arkui_swiperarrowstyle_getshowbackground) | Obtains whether the background of the navigation arrow is displayed for the **Swiper** component. |
 | [void OH_ArkUI_SwiperArrowStyle_SetShowSidebarMiddle(ArkUI_SwiperArrowStyle\* arrowStyle, int32_t showSidebarMiddle)](#oh_arkui_swiperarrowstyle_setshowsidebarmiddle) | Sets the position of a navigation arrow for the **Swiper** component. The mode on both sides of the navigation indicator is suitable for scenarios where navigation areas are used for centralized interaction, and the mode on both sides of the **Swiper** component is suitable for scenarios where pages need to be turned quickly within a large area. |
 | [int32_t OH_ArkUI_SwiperArrowStyle_GetShowSidebarMiddle(ArkUI_SwiperArrowStyle\* arrowStyle)](#oh_arkui_swiperarrowstyle_getshowsidebarmiddle) | Obtains the position of the navigation arrow for the **Swiper** component. |
-| [void OH_ArkUI_SwiperArrowStyle_SetBackgroundSize(ArkUI_SwiperArrowStyle\* arrowStyle, float backgroundSize)](#oh_arkui_swiperarrowstyle_setbackgroundsize) | Sets the background size for a navigation arrow of the **Swiper** component. When the navigation arrow background is displayed (set through [OH_ArkUI_SwiperArrowStyle_SetShowBackground](capi-swiper-h.md#oh_arkui_swiperarrowstyle_setshowbackground)), the value of **arrowSize**<br>will be fixed to 3/4 of the value of **backgroundSize**. |
+| [void OH_ArkUI_SwiperArrowStyle_SetBackgroundSize(ArkUI_SwiperArrowStyle\* arrowStyle, float backgroundSize)](#oh_arkui_swiperarrowstyle_setbackgroundsize) | Sets the background size for a navigation arrow of the **Swiper** component. When the navigation arrow background is displayed (set through [OH_ArkUI_SwiperArrowStyle_SetShowBackground()](capi-swiper-h.md#oh_arkui_swiperarrowstyle_setshowbackground)), the value of **arrowSize**<br>will be fixed to 3/4 of the value of **backgroundSize**. |
 | [float OH_ArkUI_SwiperArrowStyle_GetBackgroundSize(ArkUI_SwiperArrowStyle \*arrowStyle)](#oh_arkui_swiperarrowstyle_getbackgroundsize) | Obtains the background size of the navigation arrow of the **Swiper** component. |
 | [void OH_ArkUI_SwiperArrowStyle_Destroy(ArkUI_SwiperArrowStyle \*arrowStyle)](#oh_arkui_swiperarrowstyle_destroy) | Destroys the navigation arrow pointer of the **Swiper** component. |
 | [void OH_ArkUI_SwiperArrowStyle_SetBackgroundColor(ArkUI_SwiperArrowStyle \*arrowStyle, uint32_t backgroundColor)](#oh_arkui_swiperarrowstyle_setbackgroundcolor) | Sets the background color for a navigation arrow of the **Swiper** component. |
@@ -424,7 +424,7 @@ void OH_ArkUI_SwiperIndicator_SetBottomPosition(ArkUI_SwiperIndicator* indicator
 
 **Description**
 
-Sets the distance between a navigation indicator and the bottom edge of the **Swiper** component. You can use [OH_ArkUI_SwiperIndicator_SetIgnoreSizeOfBottom](capi-swiper-h.md#oh_arkui_swiperindicator_setignoresizeofbottom) to set whether to ignore the navigation indicator size.
+Sets the distance between a navigation indicator and the bottom edge of the **Swiper** component. You can use [OH_ArkUI_SwiperIndicator_SetIgnoreSizeOfBottom()](capi-swiper-h.md#oh_arkui_swiperindicator_setignoresizeofbottom) to set whether to ignore the navigation indicator size.
 
 <!--Device-void OH_ArkUI_SwiperIndicator_SetBottomPosition(ArkUI_SwiperIndicator* indicator, float value)--><!--Device-void OH_ArkUI_SwiperIndicator_SetBottomPosition(ArkUI_SwiperIndicator* indicator, float value)-End-->
 
@@ -437,7 +437,7 @@ Sets the distance between a navigation indicator and the bottom edge of the **Sw
 | Parameter | Description |
 | -- | -- |
 | [ArkUI_SwiperIndicator](capi-arkui-nativemodule-arkui-swiperindicator.md)\* indicator | Pointer to the navigation indicator object. |
-| float value | Distance between the navigation indicator and the bottom edge of the **Swiper** component, in vp. Default value: **0**. When [OH_ArkUI_SwiperIndicator_SetIgnoreSizeOfBottom](capi-swiper-h.md#oh_arkui_swiperindicator_setignoresizeofbottom) is set to **1**, the navigation indicator size is ignored when the distance from the bottom edge is calculated. |
+| float value | Distance between the navigation indicator and the bottom edge of the **Swiper** component, in vp. Default value: **0**. When [OH_ArkUI_SwiperIndicator_SetIgnoreSizeOfBottom()](capi-swiper-h.md#oh_arkui_swiperindicator_setignoresizeofbottom) is set to **1**, the navigation indicator size is ignored when the distance from the bottom edge is calculated. |
 
 ### OH_ArkUI_SwiperIndicator_GetBottomPosition()
 
@@ -902,7 +902,7 @@ Sets whether the **OH_ArkUI_SwiperIndicator_SetBottomPosition** API ignores the 
 | Parameter | Description |
 | -- | -- |
 | [ArkUI_SwiperIndicator](capi-arkui-nativemodule-arkui-swiperindicator.md)\* indicator | Pointer to the navigation indicator object. |
-| int32_t ignoreSize | Whether to ignore the navigation indicator size. The value **1** indicates to ignore the navigation indicator size, in which case the bottom distance calculation of [OH_ArkUI_SwiperIndicator_SetBottomPosition](capi-swiper-h.md#oh_arkui_swiperindicator_setbottomposition) will ignore the navigation indicator size; the value **0**<br>indicates not to ignore. The default value is **0**. |
+| int32_t ignoreSize | Whether to ignore the navigation indicator size. The value **1** indicates to ignore the navigation indicator size, in which case the bottom distance calculation of [OH_ArkUI_SwiperIndicator_SetBottomPosition()](capi-swiper-h.md#oh_arkui_swiperindicator_setbottomposition) will ignore the navigation indicator size; the value **0**<br>indicates not to ignore. The default value is **0**. |
 
 ### OH_ArkUI_SwiperIndicator_GetIgnoreSizeOfBottom()
 
@@ -1166,7 +1166,7 @@ void OH_ArkUI_SwiperDigitIndicator_SetBottomPosition(ArkUI_SwiperDigitIndicator*
 
 **Description**
 
-Sets the distance from a digit-style navigation indicator to the bottom edge of the **Swiper** component. You can use [OH_ArkUI_SwiperDigitIndicator_SetIgnoreSizeOfBottom](capi-swiper-h.md#oh_arkui_swiperdigitindicator_setignoresizeofbottom) to set whether to ignore the navigation indicator size.
+Sets the distance from a digit-style navigation indicator to the bottom edge of the **Swiper** component. You can use [OH_ArkUI_SwiperDigitIndicator_SetIgnoreSizeOfBottom()](capi-swiper-h.md#oh_arkui_swiperdigitindicator_setignoresizeofbottom) to set whether to ignore the navigation indicator size.
 
 <!--Device-void OH_ArkUI_SwiperDigitIndicator_SetBottomPosition(ArkUI_SwiperDigitIndicator* indicator, float value)--><!--Device-void OH_ArkUI_SwiperDigitIndicator_SetBottomPosition(ArkUI_SwiperDigitIndicator* indicator, float value)-End-->
 
@@ -1179,7 +1179,7 @@ Sets the distance from a digit-style navigation indicator to the bottom edge of 
 | Parameter | Description |
 | -- | -- |
 | [ArkUI_SwiperDigitIndicator](capi-arkui-nativemodule-arkui-swiperdigitindicator.md)\* indicator | Pointer to the digit-style navigation indicator object. |
-| float value | Distance from the digit-style navigation indicator to the bottom of the **Swiper** component. Default value: **0**, in vp. When [OH_ArkUI_SwiperDigitIndicator_SetIgnoreSizeOfBottom](capi-swiper-h.md#oh_arkui_swiperdigitindicator_setignoresizeofbottom) is set to **1**, the navigation indicator size is ignored when the distance from the bottom is calculated. |
+| float value | Distance from the digit-style navigation indicator to the bottom of the **Swiper** component. Default value: **0**, in vp. When [OH_ArkUI_SwiperDigitIndicator_SetIgnoreSizeOfBottom()](capi-swiper-h.md#oh_arkui_swiperdigitindicator_setignoresizeofbottom) is set to **1**, the navigation indicator size is ignored when the distance from the bottom is calculated. |
 
 ### OH_ArkUI_SwiperDigitIndicator_GetBottomPosition()
 
@@ -1456,7 +1456,7 @@ Sets whether the **OH_ArkUI_SwiperDigitIndicator_SetBottomPosition** API ignores
 | Parameter | Description |
 | -- | -- |
 | [ArkUI_SwiperDigitIndicator](capi-arkui-nativemodule-arkui-swiperdigitindicator.md)\* indicator | Pointer to the navigation indicator object. |
-| int32_t ignoreSize | Whether to ignore the navigation indicator size. The value **1** indicates to ignore the navigation indicator size, in which case the bottom distance calculation of [OH_ArkUI_SwiperDigitIndicator_SetBottomPosition](capi-swiper-h.md#oh_arkui_swiperdigitindicator_setbottomposition) will ignore the navigation indicator size; **0**<br>indicates not to ignore. The default value is **0**. |
+| int32_t ignoreSize | Whether to ignore the navigation indicator size. The value **1** indicates to ignore the navigation indicator size, in which case the bottom distance calculation of [OH_ArkUI_SwiperDigitIndicator_SetBottomPosition()](capi-swiper-h.md#oh_arkui_swiperdigitindicator_setbottomposition) will ignore the navigation indicator size; **0**<br>indicates not to ignore. The default value is **0**. |
 
 ### OH_ArkUI_SwiperDigitIndicator_GetIgnoreSizeOfBottom()
 
@@ -1618,7 +1618,7 @@ void OH_ArkUI_SwiperArrowStyle_SetBackgroundSize(ArkUI_SwiperArrowStyle* arrowSt
 
 **Description**
 
-Sets the background size for a navigation arrow of the **Swiper** component. When the navigation arrow background is displayed (set through [OH_ArkUI_SwiperArrowStyle_SetShowBackground](capi-swiper-h.md#oh_arkui_swiperarrowstyle_setshowbackground)), the value of **arrowSize**<br>will be fixed to 3/4 of the value of **backgroundSize**.
+Sets the background size for a navigation arrow of the **Swiper** component. When the navigation arrow background is displayed (set through [OH_ArkUI_SwiperArrowStyle_SetShowBackground()](capi-swiper-h.md#oh_arkui_swiperarrowstyle_setshowbackground)), the value of **arrowSize**<br>will be fixed to 3/4 of the value of **backgroundSize**.
 
 <!--Device-void OH_ArkUI_SwiperArrowStyle_SetBackgroundSize(ArkUI_SwiperArrowStyle* arrowStyle, float backgroundSize)--><!--Device-void OH_ArkUI_SwiperArrowStyle_SetBackgroundSize(ArkUI_SwiperArrowStyle* arrowStyle, float backgroundSize)-End-->
 
@@ -1631,7 +1631,7 @@ Sets the background size for a navigation arrow of the **Swiper** component. Whe
 | Parameter | Description |
 | -- | -- |
 | [ArkUI_SwiperArrowStyle](capi-arkui-nativemodule-arkui-swiperarrowstyle.md)\* arrowStyle | Pointer to the navigation arrow object. |
-| float backgroundSize | Background size of the navigation arrow, in vp. Default value: 24 vp on both sides of the navigation indicator, and 32 vp on both sides of the **Swiper** component. When the background display is enabled through [OH_ArkUI_SwiperArrowStyle_SetShowBackground](capi-swiper-h.md#oh_arkui_swiperarrowstyle_setshowbackground), the value of **arrowSize** will be fixed to 3/4 of the value of **backgroundSize**. |
+| float backgroundSize | Background size of the navigation arrow, in vp. Default value: 24 vp on both sides of the navigation indicator, and 32 vp on both sides of the **Swiper** component. When the background display is enabled through [OH_ArkUI_SwiperArrowStyle_SetShowBackground()](capi-swiper-h.md#oh_arkui_swiperarrowstyle_setshowbackground), the value of **arrowSize** will be fixed to 3/4 of the value of **backgroundSize**. |
 
 ### OH_ArkUI_SwiperArrowStyle_GetBackgroundSize()
 

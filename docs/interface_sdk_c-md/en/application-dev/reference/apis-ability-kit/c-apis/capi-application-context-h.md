@@ -627,7 +627,7 @@ Acquires UIAbility child process infos of the current application.<br> Includes 
 
 **Since**: 26.0.1
 
-**Resource release**: [OH_AbilityRuntime_ReleaseChildProcessInfos](capi-child-process-info-h.md#oh_abilityruntime_releasechildprocessinfos)
+**Resource release**: [OH_AbilityRuntime_ReleaseChildProcessInfos()](capi-child-process-info-h.md#oh_abilityruntime_releasechildprocessinfos)
 
 **Parameters**:
 

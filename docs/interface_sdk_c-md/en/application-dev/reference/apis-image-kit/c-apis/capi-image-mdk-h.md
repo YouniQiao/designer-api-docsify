@@ -38,7 +38,7 @@ Declares functions that access the image rectangle, size, format, and component 
 | [int32_t OH_Image_Size(const ImageNative\* native, struct OhosImageSize\* size)](#oh_image_size) | Obtains [OhosImageSize](capi-image-ohosimagesize.md) of an [ImageNative](capi-image-imagenative-.md) object at the native layer. |
 | [int32_t OH_Image_Format(const ImageNative\* native, int32_t\* format)](#oh_image_format) | Obtains the image format of an [ImageNative](capi-image-imagenative-.md) object at the native layer. |
 | [int32_t OH_Image_GetComponent(const ImageNative\* native, int32_t componentType, struct OhosImageComponent\* componentNative)](#oh_image_getcomponent) | Obtains [OhosImageComponent](capi-image-ohosimagecomponent.md) of an [ImageNative](capi-image-imagenative-.md) object at the native layer. |
-| [int32_t OH_Image_Release(ImageNative\* native)](#oh_image_release) | Releases an [ImageNative](capi-image-imagenative-.md) object at the native layer. Note: This API is not used to release a JavaScript native API <b>Image</b> object. It is used to release the object [ImageNative](capi-image-imagenative-.md) at the native layer parsed by calling [OH_Image_InitImageNative](capi-image-mdk-h.md#oh_image_initimagenative). |
+| [int32_t OH_Image_Release(ImageNative\* native)](#oh_image_release) | Releases an [ImageNative](capi-image-imagenative-.md) object at the native layer. Note: This API is not used to release a JavaScript native API <b>Image</b> object. It is used to release the object [ImageNative](capi-image-imagenative-.md) at the native layer parsed by calling [OH_Image_InitImageNative()](capi-image-mdk-h.md#oh_image_initimagenative). |
 
 ## Enum type description
 
@@ -268,7 +268,7 @@ int32_t OH_Image_Release(ImageNative* native)
 
 **Description**
 
-Releases an [ImageNative](capi-image-imagenative-.md) object at the native layer. Note: This API is not used to release a JavaScript native API <b>Image</b> object. It is used to release the object [ImageNative](capi-image-imagenative-.md) at the native layer parsed by calling [OH_Image_InitImageNative](capi-image-mdk-h.md#oh_image_initimagenative).
+Releases an [ImageNative](capi-image-imagenative-.md) object at the native layer. Note: This API is not used to release a JavaScript native API <b>Image</b> object. It is used to release the object [ImageNative](capi-image-imagenative-.md) at the native layer parsed by calling [OH_Image_InitImageNative()](capi-image-mdk-h.md#oh_image_initimagenative).
 
 <!--Device-int32_t OH_Image_Release(ImageNative* native)--><!--Device-int32_t OH_Image_Release(ImageNative* native)-End-->
 

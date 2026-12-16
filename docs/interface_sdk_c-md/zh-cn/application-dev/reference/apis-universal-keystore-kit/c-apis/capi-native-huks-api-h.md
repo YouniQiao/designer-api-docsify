@@ -33,10 +33,10 @@
 | [struct OH_Huks_Result OH_Huks_AnonAttestKeyItemOffline(const struct OH_Huks_Blob \*keyAlias, const struct OH_Huks_ParamSet \*paramSet, struct OH_Huks_CertChain \*certChain)](#oh_huks_anonattestkeyitemoffline) | - | 离线获取匿名密钥证书。离线密钥证明依赖于网络，用户需要定期连接网络使用该接口更新离线证书。 离线匿名密钥证明要求本地时间准确。否则，可能导致对端验证证书过期无法正常工作。 |
 | [typedef void (\*OH_Huks_AsyncAnonAttestCallback)(void \*outOwnedCtxData, int32_t result, const struct OH_Huks_CertChain \*outBorrowedCertChain)](#oh_huks_asyncanonattestcallback) | OH_Huks_AsyncAnonAttestCallback | 接收异步匿名证明结果的回调函数指针。 |
 | [struct OH_Huks_Result OH_Huks_AsyncAnonAttestKeyItem(const struct OH_Huks_Blob \*keyAlias, const struct OH_Huks_ParamSet \*paramSet, const OH_Huks_AsyncAnonAttestCallback callback, void \*ctxData)](#oh_huks_asyncanonattestkeyitem) | - | 获取密钥的证书链。本接口对指定密钥异步执行匿名证明。这是一个涉及网络的耗时接口。 |
-| [struct OH_Huks_Result OH_Huks_InitSession(const struct OH_Huks_Blob \*keyAlias, const struct OH_Huks_ParamSet \*paramSet, struct OH_Huks_Blob \*handle, struct OH_Huks_Blob \*token)](#oh_huks_initsession) | - | 初始化密钥会话接口，并获取一个句柄（必选）和挑战值（可选）。需配合[OH_Huks_UpdateSession](capi-native-huks-api-h.md#oh_huks_updatesession)、 [OH_Huks_FinishSession](capi-native-huks-api-h.md#oh_huks_finishsession)接口使用，如果操作失败则调用[OH_Huks_AbortSession](capi-native-huks-api-h.md#oh_huks_abortsession)接口中止会话。 |
-| [struct OH_Huks_Result OH_Huks_UpdateSession(const struct OH_Huks_Blob \*handle, const struct OH_Huks_ParamSet \*paramSet, const struct OH_Huks_Blob \*inData, struct OH_Huks_Blob \*outData)](#oh_huks_updatesession) | - | 分段添加密钥操作的数据并进行相应的密钥操作，输出处理数据。需要使用[OH_Huks_InitSession](capi-native-huks-api-h.md#oh_huks_initsession)接口生成的句柄来标识会话，操作完成需要调用 [OH_Huks_FinishSession](capi-native-huks-api-h.md#oh_huks_finishsession)接口结束会话，如果操作失败则调用[OH_Huks_AbortSession](capi-native-huks-api-h.md#oh_huks_abortsession)接口中止会话。 |
-| [struct OH_Huks_Result OH_Huks_FinishSession(const struct OH_Huks_Blob \*handle, const struct OH_Huks_ParamSet \*paramSet, const struct OH_Huks_Blob \*inData, struct OH_Huks_Blob \*outData)](#oh_huks_finishsession) | - | 结束密钥会话并进行相应的密钥操作，输出处理数据。需要使用[OH_Huks_InitSession](capi-native-huks-api-h.md#oh_huks_initsession)接口生成的句柄来标识会话，如果操作失败则调用 [OH_Huks_AbortSession](capi-native-huks-api-h.md#oh_huks_abortsession)接口中止会话。 |
-| [struct OH_Huks_Result OH_Huks_AbortSession(const struct OH_Huks_Blob \*handle, const struct OH_Huks_ParamSet \*paramSet)](#oh_huks_abortsession) | - | 取消密钥会话。需要使用[OH_Huks_InitSession](capi-native-huks-api-h.md#oh_huks_initsession)接口生成的句柄来标识会话，当[OH_Huks_InitSession](capi-native-huks-api-h.md#oh_huks_initsession)、 [OH_Huks_UpdateSession](capi-native-huks-api-h.md#oh_huks_updatesession)、[OH_Huks_FinishSession](capi-native-huks-api-h.md#oh_huks_finishsession)接口操作失败时，需要调用该接口中止会话。 |
+| [struct OH_Huks_Result OH_Huks_InitSession(const struct OH_Huks_Blob \*keyAlias, const struct OH_Huks_ParamSet \*paramSet, struct OH_Huks_Blob \*handle, struct OH_Huks_Blob \*token)](#oh_huks_initsession) | - | 初始化密钥会话接口，并获取一个句柄（必选）和挑战值（可选）。需配合[OH_Huks_UpdateSession()](capi-native-huks-api-h.md#oh_huks_updatesession)、 [OH_Huks_FinishSession()](capi-native-huks-api-h.md#oh_huks_finishsession)接口使用，如果操作失败则调用[OH_Huks_AbortSession()](capi-native-huks-api-h.md#oh_huks_abortsession)接口中止会话。 |
+| [struct OH_Huks_Result OH_Huks_UpdateSession(const struct OH_Huks_Blob \*handle, const struct OH_Huks_ParamSet \*paramSet, const struct OH_Huks_Blob \*inData, struct OH_Huks_Blob \*outData)](#oh_huks_updatesession) | - | 分段添加密钥操作的数据并进行相应的密钥操作，输出处理数据。需要使用[OH_Huks_InitSession()](capi-native-huks-api-h.md#oh_huks_initsession)接口生成的句柄来标识会话，操作完成需要调用 [OH_Huks_FinishSession()](capi-native-huks-api-h.md#oh_huks_finishsession)接口结束会话，如果操作失败则调用[OH_Huks_AbortSession()](capi-native-huks-api-h.md#oh_huks_abortsession)接口中止会话。 |
+| [struct OH_Huks_Result OH_Huks_FinishSession(const struct OH_Huks_Blob \*handle, const struct OH_Huks_ParamSet \*paramSet, const struct OH_Huks_Blob \*inData, struct OH_Huks_Blob \*outData)](#oh_huks_finishsession) | - | 结束密钥会话并进行相应的密钥操作，输出处理数据。需要使用[OH_Huks_InitSession()](capi-native-huks-api-h.md#oh_huks_initsession)接口生成的句柄来标识会话，如果操作失败则调用 [OH_Huks_AbortSession()](capi-native-huks-api-h.md#oh_huks_abortsession)接口中止会话。 |
+| [struct OH_Huks_Result OH_Huks_AbortSession(const struct OH_Huks_Blob \*handle, const struct OH_Huks_ParamSet \*paramSet)](#oh_huks_abortsession) | - | 取消密钥会话。需要使用[OH_Huks_InitSession()](capi-native-huks-api-h.md#oh_huks_initsession)接口生成的句柄来标识会话，当[OH_Huks_InitSession()](capi-native-huks-api-h.md#oh_huks_initsession)、 [OH_Huks_UpdateSession()](capi-native-huks-api-h.md#oh_huks_updatesession)、[OH_Huks_FinishSession()](capi-native-huks-api-h.md#oh_huks_finishsession)接口操作失败时，需要调用该接口中止会话。 |
 | [struct OH_Huks_Result OH_Huks_ListAliases(const struct OH_Huks_ParamSet \*paramSet, struct OH_Huks_KeyAliasSet \*\*outData)](#oh_huks_listaliases) | - | 获取密钥别名集。 |
 | [struct OH_Huks_Result OH_Huks_WrapKey(const struct OH_Huks_Blob \*keyAlias, const struct OH_Huks_ParamSet \*paramSet, struct OH_Huks_Blob \*wrappedKey)](#oh_huks_wrapkey) | - | 导出由特定密钥加密的封装密钥。 |
 | [struct OH_Huks_Result OH_Huks_UnwrapKey(const struct OH_Huks_Blob \*keyAlias, const struct OH_Huks_ParamSet \*paramSet, struct OH_Huks_Blob \*wrappedKey)](#oh_huks_unwrapkey) | - | 导入由特定密钥加密的封装密钥。 |
@@ -393,7 +393,7 @@ typedef void (*OH_Huks_AsyncAnonAttestCallback)(void *outOwnedCtxData, int32_t r
 | 参数项 | 描述 |
 | -- | -- |
 | void \*outOwnedCtxData | [in] 指向调用方持有的用户自定义上下文数据的指针。HUKS把注册回调时传入的同一指针原样传给回调。该数据在回调触发前必须保持有效。若注册时传入NULL，该值也为NULL。 |
-| int32_t result | [in] 表示异步操作执行结果的状态码，取值与[OH_Huks_AsyncAnonAttestKeyItem](capi-native-huks-api-h.md#oh_huks_asyncanonattestkeyitem)返回值的说明相同。 |
+| int32_t result | [in] 表示异步操作执行结果的状态码，取值与[OH_Huks_AsyncAnonAttestKeyItem()](capi-native-huks-api-h.md#oh_huks_asyncanonattestkeyitem)返回值的说明相同。 |
 | [const struct OH_Huks_CertChain](capi-hukstypeapi-oh-huks-certchain.md) \*outBorrowedCertChain | [in] 指向异步生成的证书链结构的指针。该结构由HUKS持有，仅在回调执行期间有效，回调不得持有、修改或释放其指向的内容。证明失败时该值可以为NULL。 |
 
 ### OH_Huks_AsyncAnonAttestKeyItem()
@@ -435,7 +435,7 @@ struct OH_Huks_Result OH_Huks_InitSession(const struct OH_Huks_Blob *keyAlias, c
 
 **描述：**
 
-初始化密钥会话接口，并获取一个句柄（必选）和挑战值（可选）。需配合[OH_Huks_UpdateSession](capi-native-huks-api-h.md#oh_huks_updatesession)、 [OH_Huks_FinishSession](capi-native-huks-api-h.md#oh_huks_finishsession)接口使用，如果操作失败则调用[OH_Huks_AbortSession](capi-native-huks-api-h.md#oh_huks_abortsession)接口中止会话。
+初始化密钥会话接口，并获取一个句柄（必选）和挑战值（可选）。需配合[OH_Huks_UpdateSession()](capi-native-huks-api-h.md#oh_huks_updatesession)、 [OH_Huks_FinishSession()](capi-native-huks-api-h.md#oh_huks_finishsession)接口使用，如果操作失败则调用[OH_Huks_AbortSession()](capi-native-huks-api-h.md#oh_huks_abortsession)接口中止会话。
 
 <!--Device-struct OH_Huks_Result OH_Huks_InitSession(const struct OH_Huks_Blob *keyAlias, const struct OH_Huks_ParamSet *paramSet, struct OH_Huks_Blob *handle, struct OH_Huks_Blob *token)--><!--Device-struct OH_Huks_Result OH_Huks_InitSession(const struct OH_Huks_Blob *keyAlias, const struct OH_Huks_ParamSet *paramSet, struct OH_Huks_Blob *handle, struct OH_Huks_Blob *token)-End-->
 
@@ -449,7 +449,7 @@ struct OH_Huks_Result OH_Huks_InitSession(const struct OH_Huks_Blob *keyAlias, c
 | -- | -- |
 | [const struct OH_Huks_Blob](capi-hukstypeapi-oh-huks-blob.md) \*keyAlias | [in] 操作的密钥的别名。不能为NULL。 |
 | [const struct OH_Huks_ParamSet](capi-hukstypeapi-oh-huks-paramset.md) \*paramSet | [in] 初始化操作的密钥参数集合。不能为NULL。 |
-| [struct OH_Huks_Blob](capi-hukstypeapi-oh-huks-blob.md) \*handle | [out] 密钥会话的句柄，后续其他操作时传入该句柄，包括[OH_Huks_UpdateSession](capi-native-huks-api-h.md#oh_huks_updatesession)， [OH_Huks_FinishSession](capi-native-huks-api-h.md#oh_huks_finishsession)，[OH_Huks_AbortSession](capi-native-huks-api-h.md#oh_huks_abortsession)。不能为NULL。 |
+| [struct OH_Huks_Blob](capi-hukstypeapi-oh-huks-blob.md) \*handle | [out] 密钥会话的句柄，后续其他操作时传入该句柄，包括[OH_Huks_UpdateSession()](capi-native-huks-api-h.md#oh_huks_updatesession)， [OH_Huks_FinishSession()](capi-native-huks-api-h.md#oh_huks_finishsession)，[OH_Huks_AbortSession()](capi-native-huks-api-h.md#oh_huks_abortsession)。不能为NULL。 |
 | [struct OH_Huks_Blob](capi-hukstypeapi-oh-huks-blob.md) \*token | [out] 存放安全访问控制时传回的token。可以为NULL。 |
 
 **返回值：**
@@ -460,9 +460,9 @@ struct OH_Huks_Result OH_Huks_InitSession(const struct OH_Huks_Blob *keyAlias, c
 
 **参考：**
 
-[OH_Huks_UpdateSession](capi-native-huks-api-h.md#oh_huks_updatesession)
-[OH_Huks_FinishSession](capi-native-huks-api-h.md#oh_huks_finishsession)
-[OH_Huks_AbortSession](capi-native-huks-api-h.md#oh_huks_abortsession)
+[OH_Huks_UpdateSession()](capi-native-huks-api-h.md#oh_huks_updatesession)
+[OH_Huks_FinishSession()](capi-native-huks-api-h.md#oh_huks_finishsession)
+[OH_Huks_AbortSession()](capi-native-huks-api-h.md#oh_huks_abortsession)
 
 
 ### OH_Huks_UpdateSession()
@@ -473,7 +473,7 @@ struct OH_Huks_Result OH_Huks_UpdateSession(const struct OH_Huks_Blob *handle, c
 
 **描述：**
 
-分段添加密钥操作的数据并进行相应的密钥操作，输出处理数据。需要使用[OH_Huks_InitSession](capi-native-huks-api-h.md#oh_huks_initsession)接口生成的句柄来标识会话，操作完成需要调用 [OH_Huks_FinishSession](capi-native-huks-api-h.md#oh_huks_finishsession)接口结束会话，如果操作失败则调用[OH_Huks_AbortSession](capi-native-huks-api-h.md#oh_huks_abortsession)接口中止会话。
+分段添加密钥操作的数据并进行相应的密钥操作，输出处理数据。需要使用[OH_Huks_InitSession()](capi-native-huks-api-h.md#oh_huks_initsession)接口生成的句柄来标识会话，操作完成需要调用 [OH_Huks_FinishSession()](capi-native-huks-api-h.md#oh_huks_finishsession)接口结束会话，如果操作失败则调用[OH_Huks_AbortSession()](capi-native-huks-api-h.md#oh_huks_abortsession)接口中止会话。
 
 <!--Device-struct OH_Huks_Result OH_Huks_UpdateSession(const struct OH_Huks_Blob *handle, const struct OH_Huks_ParamSet *paramSet, const struct OH_Huks_Blob *inData, struct OH_Huks_Blob *outData)--><!--Device-struct OH_Huks_Result OH_Huks_UpdateSession(const struct OH_Huks_Blob *handle, const struct OH_Huks_ParamSet *paramSet, const struct OH_Huks_Blob *inData, struct OH_Huks_Blob *outData)-End-->
 
@@ -485,7 +485,7 @@ struct OH_Huks_Result OH_Huks_UpdateSession(const struct OH_Huks_Blob *handle, c
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct OH_Huks_Blob](capi-hukstypeapi-oh-huks-blob.md) \*handle | [in] 密钥会话句柄，通过[OH_Huks_InitSession](capi-native-huks-api-h.md#oh_huks_initsession)接口生成。不能为NULL。 |
+| [const struct OH_Huks_Blob](capi-hukstypeapi-oh-huks-blob.md) \*handle | [in] 密钥会话句柄，通过[OH_Huks_InitSession()](capi-native-huks-api-h.md#oh_huks_initsession)接口生成。不能为NULL。 |
 | [const struct OH_Huks_ParamSet](capi-hukstypeapi-oh-huks-paramset.md) \*paramSet | [in] 密钥操作对应的输入参数集。不能为NULL。 |
 | [const struct OH_Huks_Blob](capi-hukstypeapi-oh-huks-blob.md) \*inData | [in] 要处理的输入数据，如果数据过大，可分片多次调用。不能为NULL。 |
 | [struct OH_Huks_Blob](capi-hukstypeapi-oh-huks-blob.md) \*outData | [out] 经过对应的密钥操作后输出的数据。不能为NULL。 |
@@ -498,9 +498,9 @@ struct OH_Huks_Result OH_Huks_UpdateSession(const struct OH_Huks_Blob *handle, c
 
 **参考：**
 
-[OH_Huks_InitSession](capi-native-huks-api-h.md#oh_huks_initsession)
-[OH_Huks_FinishSession](capi-native-huks-api-h.md#oh_huks_finishsession)
-[OH_Huks_AbortSession](capi-native-huks-api-h.md#oh_huks_abortsession)
+[OH_Huks_InitSession()](capi-native-huks-api-h.md#oh_huks_initsession)
+[OH_Huks_FinishSession()](capi-native-huks-api-h.md#oh_huks_finishsession)
+[OH_Huks_AbortSession()](capi-native-huks-api-h.md#oh_huks_abortsession)
 
 
 ### OH_Huks_FinishSession()
@@ -511,7 +511,7 @@ struct OH_Huks_Result OH_Huks_FinishSession(const struct OH_Huks_Blob *handle, c
 
 **描述：**
 
-结束密钥会话并进行相应的密钥操作，输出处理数据。需要使用[OH_Huks_InitSession](capi-native-huks-api-h.md#oh_huks_initsession)接口生成的句柄来标识会话，如果操作失败则调用 [OH_Huks_AbortSession](capi-native-huks-api-h.md#oh_huks_abortsession)接口中止会话。
+结束密钥会话并进行相应的密钥操作，输出处理数据。需要使用[OH_Huks_InitSession()](capi-native-huks-api-h.md#oh_huks_initsession)接口生成的句柄来标识会话，如果操作失败则调用 [OH_Huks_AbortSession()](capi-native-huks-api-h.md#oh_huks_abortsession)接口中止会话。
 
 <!--Device-struct OH_Huks_Result OH_Huks_FinishSession(const struct OH_Huks_Blob *handle, const struct OH_Huks_ParamSet *paramSet, const struct OH_Huks_Blob *inData, struct OH_Huks_Blob *outData)--><!--Device-struct OH_Huks_Result OH_Huks_FinishSession(const struct OH_Huks_Blob *handle, const struct OH_Huks_ParamSet *paramSet, const struct OH_Huks_Blob *inData, struct OH_Huks_Blob *outData)-End-->
 
@@ -523,7 +523,7 @@ struct OH_Huks_Result OH_Huks_FinishSession(const struct OH_Huks_Blob *handle, c
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct OH_Huks_Blob](capi-hukstypeapi-oh-huks-blob.md) \*handle | [in] 密钥会话句柄，通过[OH_Huks_InitSession](capi-native-huks-api-h.md#oh_huks_initsession)接口生成。不能为NULL。 |
+| [const struct OH_Huks_Blob](capi-hukstypeapi-oh-huks-blob.md) \*handle | [in] 密钥会话句柄，通过[OH_Huks_InitSession()](capi-native-huks-api-h.md#oh_huks_initsession)接口生成。不能为NULL。 |
 | [const struct OH_Huks_ParamSet](capi-hukstypeapi-oh-huks-paramset.md) \*paramSet | [in] 密钥操作对应的输入参数集。不能为NULL。 |
 | [const struct OH_Huks_Blob](capi-hukstypeapi-oh-huks-blob.md) \*inData | [in] 要处理的输入数据。不能为NULL。 |
 | [struct OH_Huks_Blob](capi-hukstypeapi-oh-huks-blob.md) \*outData | [out] 经过对应的密钥操作后输出的数据。不能为NULL。 |
@@ -536,9 +536,9 @@ struct OH_Huks_Result OH_Huks_FinishSession(const struct OH_Huks_Blob *handle, c
 
 **参考：**
 
-[OH_Huks_InitSession](capi-native-huks-api-h.md#oh_huks_initsession)
-[OH_Huks_UpdateSession](capi-native-huks-api-h.md#oh_huks_updatesession)
-[OH_Huks_AbortSession](capi-native-huks-api-h.md#oh_huks_abortsession)
+[OH_Huks_InitSession()](capi-native-huks-api-h.md#oh_huks_initsession)
+[OH_Huks_UpdateSession()](capi-native-huks-api-h.md#oh_huks_updatesession)
+[OH_Huks_AbortSession()](capi-native-huks-api-h.md#oh_huks_abortsession)
 
 
 ### OH_Huks_AbortSession()
@@ -549,7 +549,7 @@ struct OH_Huks_Result OH_Huks_AbortSession(const struct OH_Huks_Blob *handle, co
 
 **描述：**
 
-取消密钥会话。需要使用[OH_Huks_InitSession](capi-native-huks-api-h.md#oh_huks_initsession)接口生成的句柄来标识会话，当[OH_Huks_InitSession](capi-native-huks-api-h.md#oh_huks_initsession)、 [OH_Huks_UpdateSession](capi-native-huks-api-h.md#oh_huks_updatesession)、[OH_Huks_FinishSession](capi-native-huks-api-h.md#oh_huks_finishsession)接口操作失败时，需要调用该接口中止会话。
+取消密钥会话。需要使用[OH_Huks_InitSession()](capi-native-huks-api-h.md#oh_huks_initsession)接口生成的句柄来标识会话，当[OH_Huks_InitSession()](capi-native-huks-api-h.md#oh_huks_initsession)、 [OH_Huks_UpdateSession()](capi-native-huks-api-h.md#oh_huks_updatesession)、[OH_Huks_FinishSession()](capi-native-huks-api-h.md#oh_huks_finishsession)接口操作失败时，需要调用该接口中止会话。
 
 <!--Device-struct OH_Huks_Result OH_Huks_AbortSession(const struct OH_Huks_Blob *handle, const struct OH_Huks_ParamSet *paramSet)--><!--Device-struct OH_Huks_Result OH_Huks_AbortSession(const struct OH_Huks_Blob *handle, const struct OH_Huks_ParamSet *paramSet)-End-->
 
@@ -561,7 +561,7 @@ struct OH_Huks_Result OH_Huks_AbortSession(const struct OH_Huks_Blob *handle, co
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const struct OH_Huks_Blob](capi-hukstypeapi-oh-huks-blob.md) \*handle | [in] 密钥会话句柄，通过[OH_Huks_InitSession](capi-native-huks-api-h.md#oh_huks_initsession)接口生成。不能为NULL。 |
+| [const struct OH_Huks_Blob](capi-hukstypeapi-oh-huks-blob.md) \*handle | [in] 密钥会话句柄，通过[OH_Huks_InitSession()](capi-native-huks-api-h.md#oh_huks_initsession)接口生成。不能为NULL。 |
 | [const struct OH_Huks_ParamSet](capi-hukstypeapi-oh-huks-paramset.md) \*paramSet | [in] 取消密钥会话需要的输入参数集。不能为NULL。 |
 
 **返回值：**
@@ -572,9 +572,9 @@ struct OH_Huks_Result OH_Huks_AbortSession(const struct OH_Huks_Blob *handle, co
 
 **参考：**
 
-[OH_Huks_InitSession](capi-native-huks-api-h.md#oh_huks_initsession)
-[OH_Huks_UpdateSession](capi-native-huks-api-h.md#oh_huks_updatesession)
-[OH_Huks_FinishSession](capi-native-huks-api-h.md#oh_huks_finishsession)
+[OH_Huks_InitSession()](capi-native-huks-api-h.md#oh_huks_initsession)
+[OH_Huks_UpdateSession()](capi-native-huks-api-h.md#oh_huks_updatesession)
+[OH_Huks_FinishSession()](capi-native-huks-api-h.md#oh_huks_finishsession)
 
 
 ### OH_Huks_ListAliases()
@@ -598,7 +598,7 @@ struct OH_Huks_Result OH_Huks_ListAliases(const struct OH_Huks_ParamSet *paramSe
 | 参数项 | 描述 |
 | -- | -- |
 | [const struct OH_Huks_ParamSet](capi-hukstypeapi-oh-huks-paramset.md) \*paramSet | [in] 获取密钥别名集需要的输入参数集。不能为NULL。 |
-| [struct OH_Huks_KeyAliasSet](capi-hukstypeapi-oh-huks-keyaliasset.md) \*\*outData | [out] 获取的密钥别名集，使用之后需要使用[OH_Huks_FreeKeyAliasSet](capi-native-huks-param-h.md#oh_huks_freekeyaliasset)释放系统分配的内存。不能为NULL。 |
+| [struct OH_Huks_KeyAliasSet](capi-hukstypeapi-oh-huks-keyaliasset.md) \*\*outData | [out] 获取的密钥别名集，使用之后需要使用[OH_Huks_FreeKeyAliasSet()](capi-native-huks-param-h.md#oh_huks_freekeyaliasset)释放系统分配的内存。不能为NULL。 |
 
 **返回值：**
 

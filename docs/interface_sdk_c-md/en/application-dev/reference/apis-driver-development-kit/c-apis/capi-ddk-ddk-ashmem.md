@@ -6,7 +6,7 @@ typedef struct DDK_Ashmem {...} DDK_Ashmem
 
 ## Overview
 
-Defines the shared memory created by calling [OH_DDK_CreateAshmem](capi-ddk-api-h.md#oh_ddk_createashmem). The buffer of the shared memory provides better performance and is applicable to scenarios that require high-performance data sharing, such as efficient sharing of a large amount of data between multiple modules and fast data exchange between drivers and apps.
+Defines the shared memory created by calling [OH_DDK_CreateAshmem()](capi-ddk-api-h.md#oh_ddk_createashmem). The buffer of the shared memory provides better performance and is applicable to scenarios that require high-performance data sharing, such as efficient sharing of a large amount of data between multiple modules and fast data exchange between drivers and apps.
 
 <!--Device-struct DDK_Ashmem {...}--><!--Device-struct DDK_Ashmem {...}-End-->
 

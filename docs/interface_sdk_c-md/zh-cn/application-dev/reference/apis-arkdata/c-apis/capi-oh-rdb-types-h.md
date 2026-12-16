@@ -89,7 +89,7 @@ OH_RDB_ReturningContext *OH_RDB_CreateReturningContext(void)
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_RDB_ReturningContext \*](capi-rdb-oh-rdb-returningcontext.md) | 执行成功时返回指向[OH_RDB_ReturningContext](capi-rdb-oh-rdb-returningcontext.md)实例的指针。<br>否则返回nullptr。使用完成后必须通过[OH_RDB_DestroyReturningContext](capi-oh-rdb-types-h.md#oh_rdb_destroyreturningcontext)接口释放内存。 |
+| [OH_RDB_ReturningContext \*](capi-rdb-oh-rdb-returningcontext.md) | 执行成功时返回指向[OH_RDB_ReturningContext](capi-rdb-oh-rdb-returningcontext.md)实例的指针。<br>否则返回nullptr。使用完成后必须通过[OH_RDB_DestroyReturningContext()](capi-oh-rdb-types-h.md#oh_rdb_destroyreturningcontext)接口释放内存。 |
 
 **参考：**
 
@@ -203,7 +203,7 @@ OH_Cursor *OH_RDB_GetReturningValues(OH_RDB_ReturningContext *context)
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_Cursor \*](capi-rdb-oh-cursor.md) | 返回指向[OH_Cursor](capi-rdb-oh-cursor.md)结构体实例的指针。<br>如果获取游标失败，则返回nullptr。使用[OH_RDB_DestroyReturningContext](capi-oh-rdb-types-h.md#oh_rdb_destroyreturningcontext)接口释放内存时会销毁游标，无需单独释放。 |
+| [OH_Cursor \*](capi-rdb-oh-cursor.md) | 返回指向[OH_Cursor](capi-rdb-oh-cursor.md)结构体实例的指针。<br>如果获取游标失败，则返回nullptr。使用[OH_RDB_DestroyReturningContext()](capi-oh-rdb-types-h.md#oh_rdb_destroyreturningcontext)接口释放内存时会销毁游标，无需单独释放。 |
 
 ### OH_RDB_GetChangedCount()
 

@@ -18,13 +18,13 @@
 
 | 名称 | 描述 |
 | -- | -- |
-| [OH_Drawing_Point\* OH_Drawing_PointCreate(float x, float y)](#oh_drawing_pointcreate) | 创建一个坐标点对象。当此坐标点对象不再需要时，必须调用[OH_Drawing_PointDestroy](capi-drawing-point-h.md#oh_drawing_pointdestroy)销毁并回收内存。 |
+| [OH_Drawing_Point\* OH_Drawing_PointCreate(float x, float y)](#oh_drawing_pointcreate) | 创建一个坐标点对象。当此坐标点对象不再需要时，必须调用[OH_Drawing_PointDestroy()](capi-drawing-point-h.md#oh_drawing_pointdestroy)销毁并回收内存。 |
 | [OH_Drawing_ErrorCode OH_Drawing_PointGetX(const OH_Drawing_Point\* point, float\* x)](#oh_drawing_pointgetx) | 获取坐标点的x轴坐标值。 |
 | [OH_Drawing_ErrorCode OH_Drawing_PointGetY(const OH_Drawing_Point\* point, float\* y)](#oh_drawing_pointgety) | 获取坐标点的y轴坐标值。 |
 | [OH_Drawing_ErrorCode OH_Drawing_PointSet(OH_Drawing_Point\* point, float x, float y)](#oh_drawing_pointset) | 设置坐标点的x轴和y轴坐标。 |
 | [OH_Drawing_ErrorCode OH_Drawing_PointNegate(OH_Drawing_Point\* point)](#oh_drawing_pointnegate) | 对坐标点的x轴和y轴坐标取反。 |
 | [OH_Drawing_ErrorCode OH_Drawing_PointOffset(OH_Drawing_Point\* point, float dx, float dy)](#oh_drawing_pointoffset) | 将坐标点沿x轴和y轴方向偏移指定距离。 |
-| [void OH_Drawing_PointDestroy(OH_Drawing_Point\* point)](#oh_drawing_pointdestroy) | 销毁坐标点对象并回收该对象占用的内存。需在[OH_Drawing_PointCreate](capi-drawing-point-h.md#oh_drawing_pointcreate)创建对象后且该对象不再使用时调用。 |
+| [void OH_Drawing_PointDestroy(OH_Drawing_Point\* point)](#oh_drawing_pointdestroy) | 销毁坐标点对象并回收该对象占用的内存。需在[OH_Drawing_PointCreate()](capi-drawing-point-h.md#oh_drawing_pointcreate)创建对象后且该对象不再使用时调用。 |
 
 ## 函数说明
 
@@ -36,7 +36,7 @@ OH_Drawing_Point* OH_Drawing_PointCreate(float x, float y)
 
 **描述：**
 
-创建一个坐标点对象。当此坐标点对象不再需要时，必须调用[OH_Drawing_PointDestroy](capi-drawing-point-h.md#oh_drawing_pointdestroy)销毁并回收内存。
+创建一个坐标点对象。当此坐标点对象不再需要时，必须调用[OH_Drawing_PointDestroy()](capi-drawing-point-h.md#oh_drawing_pointdestroy)销毁并回收内存。
 
 <!--Device-OH_Drawing_Point* OH_Drawing_PointCreate(float x, float y)--><!--Device-OH_Drawing_Point* OH_Drawing_PointCreate(float x, float y)-End-->
 
@@ -211,7 +211,7 @@ void OH_Drawing_PointDestroy(OH_Drawing_Point* point)
 
 **描述：**
 
-销毁坐标点对象并回收该对象占用的内存。需在[OH_Drawing_PointCreate](capi-drawing-point-h.md#oh_drawing_pointcreate)创建对象后且该对象不再使用时调用。
+销毁坐标点对象并回收该对象占用的内存。需在[OH_Drawing_PointCreate()](capi-drawing-point-h.md#oh_drawing_pointcreate)创建对象后且该对象不再使用时调用。
 
 <!--Device-void OH_Drawing_PointDestroy(OH_Drawing_Point* point)--><!--Device-void OH_Drawing_PointDestroy(OH_Drawing_Point* point)-End-->
 

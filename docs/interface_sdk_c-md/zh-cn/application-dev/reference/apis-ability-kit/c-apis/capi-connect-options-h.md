@@ -125,7 +125,7 @@ OH_AbilityRuntime_ConnectOptions* OH_AbilityRuntime_CreateConnectOptions()
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_AbilityRuntime_ConnectOptions\*](capi-abilityruntime-oh-abilityruntime-connectoptions.md) | 返回新创建的OH_AbilityRuntime_ConnectOptions对象。<br>调用方需调用[OH_AbilityRuntime_DestroyConnectOptions](capi-connect-options-h.md#oh_abilityruntime_destroyconnectoptions)销毁返回的对象，避免内存泄漏。 |
+| [OH_AbilityRuntime_ConnectOptions\*](capi-abilityruntime-oh-abilityruntime-connectoptions.md) | 返回新创建的OH_AbilityRuntime_ConnectOptions对象。<br>调用方需调用[OH_AbilityRuntime_DestroyConnectOptions()](capi-connect-options-h.md#oh_abilityruntime_destroyconnectoptions)销毁返回的对象，避免内存泄漏。 |
 
 ### OH_AbilityRuntime_DestroyConnectOptions()
 

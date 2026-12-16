@@ -41,10 +41,10 @@
 | [OH_AVErrCode OH_AudioVividMetaBuilder_GetMetaLen(const OH_AudioVividMetaBuilder \*builder, bool withStaticMeta, int32_t \*len)](#oh_audiovividmetabuilder_getmetalen) | 获取元数据长度。 |
 | [OH_AVErrCode OH_AudioVividMetaBuilder_GetMeta(const OH_AudioVividMetaBuilder \*builder, bool withStaticMeta, uint8_t \*buffer, int32_t len)](#oh_audiovividmetabuilder_getmeta) | 获取元数据缓冲区。 |
 | [OH_AVErrCode OH_AudioVividMetaBuilder_Destroy(OH_AudioVividMetaBuilder \*builder)](#oh_audiovividmetabuilder_destroy) | 销毁Audio Vivid元数据构建器并释放资源。 |
-| [OH_AVErrCode OH_AudioVividMetaBuilder_CreateEmptyBuilder(OH_AudioVividMetaBuilder \*\*builder)](#oh_audiovividmetabuilder_createemptybuilder) | 创建一个空的Audio Vivid元数据构建器。<br> 该函数用于合并Audio Vivid元数据的场景。在创建一个空的元数据构造器后， 用户可以通过调用[OH_AudioVividMetaBuilder_UpdateBaseMeta](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updatebasemeta)接口来增加、修改或者删除音频对象。 |
+| [OH_AVErrCode OH_AudioVividMetaBuilder_CreateEmptyBuilder(OH_AudioVividMetaBuilder \*\*builder)](#oh_audiovividmetabuilder_createemptybuilder) | 创建一个空的Audio Vivid元数据构建器。<br> 该函数用于合并Audio Vivid元数据的场景。在创建一个空的元数据构造器后， 用户可以通过调用[OH_AudioVividMetaBuilder_UpdateBaseMeta()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updatebasemeta)接口来增加、修改或者删除音频对象。 |
 | [OH_AVErrCode OH_AudioVividMetaBuilder_UpdateBaseMeta(OH_AudioVividMetaBuilder \*builder, const uint8_t \*buffer, int32_t len)](#oh_audiovividmetabuilder_updatebasemeta) | 更新Audio Vivid元数据构造器的基础元数据。<br> buffer需要包含完整的Audio Vivid元数据。 构造器会将元数据里的音频声床和音频对象信息保留下来。 |
-| [OH_AVErrCode OH_AudioVividMetaBuilder_AddObject(OH_AudioVividMetaBuilder \*builder, int32_t \*objectIndex)](#oh_audiovividmetabuilder_addobject) | Audio Vivid元数据构造器内添加一个音频对象。<br> 添加音频对象后，可以通过[OH_AudioVividMetaBuilder_UpdateObjectPos](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updateobjectpos)和[OH_AudioVividMetaBuilder_UpdateObjectGain](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updateobjectgain)接口， 更新该对象的位置和对象渲染的线性增益。 |
-| [OH_AVErrCode OH_AudioVividMetaBuilder_RemoveObject(OH_AudioVividMetaBuilder \*builder, int32_t objectIndex)](#oh_audiovividmetabuilder_removeobject) | 从Audio Vivid元数据构造器内删除一个音频对象。<br> 只有通过[OH_AudioVividMetaBuilder_AddObject](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_addobject)函数创建的音频对象可以被删除。 通过[OH_AudioVividMetaBuilder_Destroy](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_destroy)函数新增的音频对象无法删除。 删除音频对象后，其他音频对象的索引保持不变。 |
+| [OH_AVErrCode OH_AudioVividMetaBuilder_AddObject(OH_AudioVividMetaBuilder \*builder, int32_t \*objectIndex)](#oh_audiovividmetabuilder_addobject) | Audio Vivid元数据构造器内添加一个音频对象。<br> 添加音频对象后，可以通过[OH_AudioVividMetaBuilder_UpdateObjectPos()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updateobjectpos)和[OH_AudioVividMetaBuilder_UpdateObjectGain()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updateobjectgain)接口， 更新该对象的位置和对象渲染的线性增益。 |
+| [OH_AVErrCode OH_AudioVividMetaBuilder_RemoveObject(OH_AudioVividMetaBuilder \*builder, int32_t objectIndex)](#oh_audiovividmetabuilder_removeobject) | 从Audio Vivid元数据构造器内删除一个音频对象。<br> 只有通过[OH_AudioVividMetaBuilder_AddObject()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_addobject)函数创建的音频对象可以被删除。 通过[OH_AudioVividMetaBuilder_Destroy()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_destroy)函数新增的音频对象无法删除。 删除音频对象后，其他音频对象的索引保持不变。 |
 
 ## 枚举类型说明
 
@@ -69,7 +69,7 @@ Audio Vivid编码器信号格式枚举。
 | OH_AUDIO_VIVID_SIGNAL_FORMAT_MONO = 0 | Audio Vivid信号格式为单声道，编码器接收单声道数据，内部标记声道布局为[OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_MONO。<br>**起始版本：** 26.0.0<br><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_MONO = 0--><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_MONO = 0-End--> |
 | OH_AUDIO_VIVID_SIGNAL_FORMAT_STEREO = 1 | Audio Vivid信号格式为立体声，编码器接收双声道数据，内部标记声道布局为[OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_STEREO。<br>**起始版本：** 26.0.0<br><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_STEREO = 1--><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_STEREO = 1-End--> |
 | OH_AUDIO_VIVID_SIGNAL_FORMAT_MC = 2 | Audio Vivid信号格式为多声道，编码器支持声道布局[OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_5POINT1、[OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout). CH_LAYOUT_5POINT1POINT2、[OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_5POINT1POINT4、[OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout). CH_LAYOUT_7POINT1、[OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_7POINT1POINT2。<br>**起始版本：** 26.0.0<br><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_MC = 2--><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_MC = 2-End--> |
-| OH_AUDIO_VIVID_SIGNAL_FORMAT_HOA = 3 | Audio Vivid编码HOA类型标识。 该编码模式编码要配置声道类型，支持的声道类型如下： [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_AMB_ORDER1_ACN_N3D、 [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_AMB_ORDER1_ACN_SN3D、 [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_AMB_ORDER2_ACN_N3D、 [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_AMB_ORDER2_ACN_SN3D。 配置阶段生效 [OH_AudioCodec_Configure](capi-native-avcodec-audiocodec-h.md#oh_audiocodec_configure)。 如果配置不支持的声道类型，则返回[AV_ERR_INVALID_VAL](capi-native-averrors-h.md#oh_averrcode)。<br>**起始版本：** 26.0.1<br><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_HOA = 3--><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_HOA = 3-End--> |
+| OH_AUDIO_VIVID_SIGNAL_FORMAT_HOA = 3 | Audio Vivid编码HOA类型标识。 该编码模式编码要配置声道类型，支持的声道类型如下： [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_AMB_ORDER1_ACN_N3D、 [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_AMB_ORDER1_ACN_SN3D、 [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_AMB_ORDER2_ACN_N3D、 [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_AMB_ORDER2_ACN_SN3D。 配置阶段生效 [OH_AudioCodec_Configure()](capi-native-avcodec-audiocodec-h.md#oh_audiocodec_configure)。 如果配置不支持的声道类型，则返回[AV_ERR_INVALID_VAL](capi-native-averrors-h.md#oh_averrcode)。<br>**起始版本：** 26.0.1<br><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_HOA = 3--><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_HOA = 3-End--> |
 | OH_AUDIO_VIVID_SIGNAL_FORMAT_MIX = 4 | Audio Vivid信号格式为混合模式，包含声床（Bed）和对象（object）。声床的声道布局支持[OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_STEREO、 [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_5POINT1、[OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_5POINT1POINT2、 [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_5POINT1POINT4、[OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_7POINT1、 [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_7POINT1POINT2。<br>**起始版本：** 26.0.0<br><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_MIX = 4--><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_MIX = 4-End--> |
 
 
@@ -87,7 +87,7 @@ OH_AVErrCode OH_AudioVividMetaBuilder_Create(OH_AudioVividMetaBuilder **builder,
 
 > **说明：**
 >
-> 生命周期管理：**<br> 通过本函数创建的实例不再使用时，必须调用[OH_AudioVividMetaBuilder_Destroy](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_destroy)手动释放，以避免内存泄漏。
+> 生命周期管理：**<br> 通过本函数创建的实例不再使用时，必须调用[OH_AudioVividMetaBuilder_Destroy()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_destroy)手动释放，以避免内存泄漏。
 
 <!--Device-OH_AVErrCode OH_AudioVividMetaBuilder_Create(OH_AudioVividMetaBuilder **builder, const OH_AVFormat *format)--><!--Device-OH_AVErrCode OH_AudioVividMetaBuilder_Create(OH_AudioVividMetaBuilder **builder, const OH_AVFormat *format)-End-->
 
@@ -129,7 +129,7 @@ OH_AVErrCode OH_AudioVividMetaBuilder_UpdateObjectPos(OH_AudioVividMetaBuilder *
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_AudioVividMetaBuilder](capi-core-oh-audiovividmetabuilderstruct.md) \*builder | 指向OH_AudioVividMetaBuilder的指针。 |
-| int32_t objectIndex | 要更新的音频对象索引，从0开始，不超过在[OH_AudioVividMetaBuilder_Create](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_create)创建builder时入参format 设置的[OH_MD_KEY_AUDIO_OBJECT_NUMBER](capi-native-avcodec-base-h.md#变量)对应的值。 |
+| int32_t objectIndex | 要更新的音频对象索引，从0开始，不超过在[OH_AudioVividMetaBuilder_Create()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_create)创建builder时入参format 设置的[OH_MD_KEY_AUDIO_OBJECT_NUMBER](capi-native-avcodec-base-h.md#变量)对应的值。 |
 | [OH_AudioObjectPosition](capi-core-oh-audioobjectposition.md) pos | 音频对象声源的新位置。 |
 
 **返回值：**
@@ -159,7 +159,7 @@ OH_AVErrCode OH_AudioVividMetaBuilder_UpdateObjectGain(OH_AudioVividMetaBuilder 
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_AudioVividMetaBuilder](capi-core-oh-audiovividmetabuilderstruct.md) \*builder | 指向OH_AudioVividMetaBuilder的指针。 |
-| int32_t objectIndex | 要更新的音频对象索引，从0开始，不超过在[OH_AudioVividMetaBuilder_Create](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_create)创建builder时入参format 设置的[OH_MD_KEY_AUDIO_OBJECT_NUMBER](capi-native-avcodec-base-h.md#变量)对应的值。 |
+| int32_t objectIndex | 要更新的音频对象索引，从0开始，不超过在[OH_AudioVividMetaBuilder_Create()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_create)创建builder时入参format 设置的[OH_MD_KEY_AUDIO_OBJECT_NUMBER](capi-native-avcodec-base-h.md#变量)对应的值。 |
 | float gain | 对象渲染时应用的线性增益值，范围为[0.0, 6.0]，线性增益0.0为静音，1.0为不变。此参数可选，如未设置则不应用增益。 |
 
 **返回值：**
@@ -265,11 +265,11 @@ OH_AVErrCode OH_AudioVividMetaBuilder_CreateEmptyBuilder(OH_AudioVividMetaBuilde
 
 **描述：**
 
-创建一个空的Audio Vivid元数据构建器。<br> 该函数用于合并Audio Vivid元数据的场景。在创建一个空的元数据构造器后， 用户可以通过调用[OH_AudioVividMetaBuilder_UpdateBaseMeta](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updatebasemeta)接口来增加、修改或者删除音频对象。
+创建一个空的Audio Vivid元数据构建器。<br> 该函数用于合并Audio Vivid元数据的场景。在创建一个空的元数据构造器后， 用户可以通过调用[OH_AudioVividMetaBuilder_UpdateBaseMeta()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updatebasemeta)接口来增加、修改或者删除音频对象。
 
 > **说明：**
 >
-> 生命周期管理： 通过本函数创建的实例不再使用时，必须调用[OH_AudioVividMetaBuilder_Destroy](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_destroy)手动释放，以避免内存泄漏。
+> 生命周期管理： 通过本函数创建的实例不再使用时，必须调用[OH_AudioVividMetaBuilder_Destroy()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_destroy)手动释放，以避免内存泄漏。
 
 <!--Device-OH_AVErrCode OH_AudioVividMetaBuilder_CreateEmptyBuilder(OH_AudioVividMetaBuilder **builder)--><!--Device-OH_AVErrCode OH_AudioVividMetaBuilder_CreateEmptyBuilder(OH_AudioVividMetaBuilder **builder)-End-->
 
@@ -331,7 +331,7 @@ OH_AVErrCode OH_AudioVividMetaBuilder_AddObject(OH_AudioVividMetaBuilder *builde
 
 **描述：**
 
-Audio Vivid元数据构造器内添加一个音频对象。<br> 添加音频对象后，可以通过[OH_AudioVividMetaBuilder_UpdateObjectPos](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updateobjectpos)和[OH_AudioVividMetaBuilder_UpdateObjectGain](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updateobjectgain)接口， 更新该对象的位置和对象渲染的线性增益。
+Audio Vivid元数据构造器内添加一个音频对象。<br> 添加音频对象后，可以通过[OH_AudioVividMetaBuilder_UpdateObjectPos()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updateobjectpos)和[OH_AudioVividMetaBuilder_UpdateObjectGain()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updateobjectgain)接口， 更新该对象的位置和对象渲染的线性增益。
 
 > **说明：**
 >
@@ -364,7 +364,7 @@ OH_AVErrCode OH_AudioVividMetaBuilder_RemoveObject(OH_AudioVividMetaBuilder *bui
 
 **描述：**
 
-从Audio Vivid元数据构造器内删除一个音频对象。<br> 只有通过[OH_AudioVividMetaBuilder_AddObject](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_addobject)函数创建的音频对象可以被删除。 通过[OH_AudioVividMetaBuilder_Destroy](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_destroy)函数新增的音频对象无法删除。 删除音频对象后，其他音频对象的索引保持不变。
+从Audio Vivid元数据构造器内删除一个音频对象。<br> 只有通过[OH_AudioVividMetaBuilder_AddObject()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_addobject)函数创建的音频对象可以被删除。 通过[OH_AudioVividMetaBuilder_Destroy()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_destroy)函数新增的音频对象无法删除。 删除音频对象后，其他音频对象的索引保持不变。
 
 <!--Device-OH_AVErrCode OH_AudioVividMetaBuilder_RemoveObject(OH_AudioVividMetaBuilder *builder, int32_t objectIndex)--><!--Device-OH_AVErrCode OH_AudioVividMetaBuilder_RemoveObject(OH_AudioVividMetaBuilder *builder, int32_t objectIndex)-End-->
 

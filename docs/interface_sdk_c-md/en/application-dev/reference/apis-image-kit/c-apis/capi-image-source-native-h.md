@@ -20,9 +20,9 @@ The file declares the APIs for image decoding.
 | -- | -- | -- |
 | [OH_ImageSourceNative](capi-image-nativemodule-oh-imagesourcenative.md) | - | The struct describes the image source, which is encapsulated at the native layer and is used to create image data. The struct cannot be directly operated. Instead, functions must be called to create and release the struct and operate the fields in the struct. |
 | [OH_ImageSource_Info](capi-image-nativemodule-oh-imagesource-info.md) | - | The OH_ImageSource_Info struct describes the image source information encapsulated at the native layer. The struct cannot be directly operated. Instead, functions must be called to create and release the struct and operate the fields in the struct. |
-| [OH_DecodingOptionsForPicture](capi-image-nativemodule-oh-decodingoptionsforpicture.md) | OH_DecodingOptionsForPicture | The struct describes the decoding options for pictures. It is obtained by calling [OH_DecodingOptionsForPicture_Create](capi-image-source-native-h.md#oh_decodingoptionsforpicture_create). |
-| [OH_DecodingOptions](capi-image-nativemodule-oh-decodingoptions.md) | - | The OH_DecodingOptions struct describes the decoding options encapsulated at the native layer. The struct is used to set decoding options and is passed in as an input parameter for creating a PixelMap. For details, see [OH_ImageSourceNative_CreatePixelmap](capi-image-source-native-h.md#oh_imagesourcenative_createpixelmap). |
-| [OH_ImageRawData](capi-image-nativemodule-oh-imagerawdata.md) | OH_ImageRawData | Defines raw data in an image. It is used in [OH_ImageSourceNative_CreateImageRawData](capi-image-source-native-h.md#oh_imagesourcenative_createimagerawdata). |
+| [OH_DecodingOptionsForPicture](capi-image-nativemodule-oh-decodingoptionsforpicture.md) | OH_DecodingOptionsForPicture | The struct describes the decoding options for pictures. It is obtained by calling [OH_DecodingOptionsForPicture_Create()](capi-image-source-native-h.md#oh_decodingoptionsforpicture_create). |
+| [OH_DecodingOptions](capi-image-nativemodule-oh-decodingoptions.md) | - | The OH_DecodingOptions struct describes the decoding options encapsulated at the native layer. The struct is used to set decoding options and is passed in as an input parameter for creating a PixelMap. For details, see [OH_ImageSourceNative_CreatePixelmap()](capi-image-source-native-h.md#oh_imagesourcenative_createpixelmap). |
+| [OH_ImageRawData](capi-image-nativemodule-oh-imagerawdata.md) | OH_ImageRawData | Defines raw data in an image. It is used in [OH_ImageSourceNative_CreateImageRawData()](capi-image-source-native-h.md#oh_imagesourcenative_createimagerawdata). |
 
 ### Enums
 
@@ -52,8 +52,8 @@ The file declares the APIs for image decoding.
 | [Image_ErrorCode OH_DecodingOptions_SetRotate(OH_DecodingOptions \*options, float rotate)](#oh_decodingoptions_setrotate) | Sets the rotation angle. |
 | [Image_ErrorCode OH_DecodingOptions_GetDesiredSize(OH_DecodingOptions \*options, Image_Size \*desiredSize)](#oh_decodingoptions_getdesiredsize) | Obtains the desired output size. |
 | [Image_ErrorCode OH_DecodingOptions_SetDesiredSize(OH_DecodingOptions \*options, Image_Size \*desiredSize)](#oh_decodingoptions_setdesiredsize) | Sets the desired output size. |
-| [Image_ErrorCode OH_DecodingOptions_GetDesiredRegion(OH_DecodingOptions \*options, Image_Region \*desiredRegion)](#oh_decodingoptions_getdesiredregion) | Obtains the region to decode. Since the corresponding **SetDesiredRegion** function cannot meet the regional decoding requirements, starting from API version 19, you are advised to use [OH_DecodingOptions_GetCropRegion](capi-image-source-native-h.md#oh_decodingoptions_getcropregion) instead. |
-| [Image_ErrorCode OH_DecodingOptions_SetDesiredRegion(OH_DecodingOptions \*options, Image_Region \*desiredRegion)](#oh_decodingoptions_setdesiredregion) | Sets the region to decode. The actual decoding will process the entire original image, without any regional decoding effect. Starting from API version 19, you are advised to use [OH_DecodingOptions_SetCropRegion](capi-image-source-native-h.md#oh_decodingoptions_setcropregion) instead. |
+| [Image_ErrorCode OH_DecodingOptions_GetDesiredRegion(OH_DecodingOptions \*options, Image_Region \*desiredRegion)](#oh_decodingoptions_getdesiredregion) | Obtains the region to decode. Since the corresponding **SetDesiredRegion** function cannot meet the regional decoding requirements, starting from API version 19, you are advised to use [OH_DecodingOptions_GetCropRegion()](capi-image-source-native-h.md#oh_decodingoptions_getcropregion) instead. |
+| [Image_ErrorCode OH_DecodingOptions_SetDesiredRegion(OH_DecodingOptions \*options, Image_Region \*desiredRegion)](#oh_decodingoptions_setdesiredregion) | Sets the region to decode. The actual decoding will process the entire original image, without any regional decoding effect. Starting from API version 19, you are advised to use [OH_DecodingOptions_SetCropRegion()](capi-image-source-native-h.md#oh_decodingoptions_setcropregion) instead. |
 | [Image_ErrorCode OH_DecodingOptions_GetDesiredDynamicRange(OH_DecodingOptions \*options, int32_t \*desiredDynamicRange)](#oh_decodingoptions_getdesireddynamicrange) | Obtains the desired dynamic range configured during decoding. |
 | [Image_ErrorCode OH_DecodingOptions_SetDesiredDynamicRange(OH_DecodingOptions \*options, int32_t desiredDynamicRange)](#oh_decodingoptions_setdesireddynamicrange) | Sets the desired dynamic range during decoding. |
 | [Image_ErrorCode OH_DecodingOptions_GetCropAndScaleStrategy(OH_DecodingOptions \*options, int32_t \*cropAndScaleStrategy)](#oh_decodingoptions_getcropandscalestrategy) | Obtains the cropping and scaling strategy used during decoding. |
@@ -67,7 +67,7 @@ The file declares the APIs for image decoding.
 | [Image_ErrorCode OH_DecodingOptions_Release(OH_DecodingOptions \*options)](#oh_decodingoptions_release) | Releases the pointer to an OH_DecodingOptions object. |
 | [Image_ErrorCode OH_ImageSourceNative_CreateFromUri(char \*uri, size_t uriSize, OH_ImageSourceNative \*\*res)](#oh_imagesourcenative_createfromuri) | Creates the pointer to an OH_ImageSourceNative object based on a URI. |
 | [Image_ErrorCode OH_ImageSourceNative_CreateFromFd(int32_t fd, OH_ImageSourceNative \*\*res)](#oh_imagesourcenative_createfromfd) | Creates the pointer to an OH_ImageSourceNative object based on a file descriptor. |
-| [Image_ErrorCode OH_ImageSourceNative_CreateFromData(uint8_t \*data, size_t dataSize, OH_ImageSourceNative \*\*res)](#oh_imagesourcenative_createfromdata) | Creates the pointer to an OH_ImageSourceNative object based on buffer data. The buffer data must be undecoded. Do not pass the pixel buffer data such as RBGA and YUV. If you want to create a PixelMap based on the pixel buffer data, call [OH_PixelmapNative_CreatePixelmap](capi-pixelmap-native-h.md#oh_pixelmapnative_createpixelmap). |
+| [Image_ErrorCode OH_ImageSourceNative_CreateFromData(uint8_t \*data, size_t dataSize, OH_ImageSourceNative \*\*res)](#oh_imagesourcenative_createfromdata) | Creates the pointer to an OH_ImageSourceNative object based on buffer data. The buffer data must be undecoded. Do not pass the pixel buffer data such as RBGA and YUV. If you want to create a PixelMap based on the pixel buffer data, call [OH_PixelmapNative_CreatePixelmap()](capi-pixelmap-native-h.md#oh_pixelmapnative_createpixelmap). |
 | [Image_ErrorCode OH_ImageSourceNative_CreateFromDataWithUserBuffer(uint8_t \*data, size_t datalength, OH_ImageSourceNative \*\*imageSource)](#oh_imagesourcenative_createfromdatawithuserbuffer) | Creates an image source from data buffer. The data buffer is directly accessed by the image source object, and therefore the data buffer must remain accessible within the lifecycle of the image source object. |
 | [Image_ErrorCode OH_ImageSourceNative_CreateFromRawFile(RawFileDescriptor \*rawFile, OH_ImageSourceNative \*\*res)](#oh_imagesourcenative_createfromrawfile) | Creates the pointer to an OH_ImageSourceNative object by using the raw file descriptor of an image resource file. |
 | [Image_ErrorCode OH_ImageSourceNative_CreatePixelmap(OH_ImageSourceNative \*source, OH_DecodingOptions \*options, OH_PixelmapNative \*\*pixelmap)](#oh_imagesourcenative_createpixelmap) | Creates the pointer to an OH_PixelmapNative object based on decoding options. |
@@ -101,7 +101,7 @@ The file declares the APIs for image decoding.
 | [Image_ErrorCode OH_ImageSourceNative_ModifyImagePropertyIntArray(OH_ImageSourceNative \*source, Image_String \*key, int32_t \*value, size_t size)](#oh_imagesourcenative_modifyimagepropertyintarray) | Modify the value of an image property as int array. |
 | [Image_ErrorCode OH_ImageSourceNative_ModifyImagePropertyDoubleArray(OH_ImageSourceNative \*source, Image_String \*key, double \*value, size_t size)](#oh_imagesourcenative_modifyimagepropertydoublearray) | Modify the value of an image property as double array. |
 | [Image_ErrorCode OH_ImageSourceNative_ModifyImagePropertyBlob(OH_ImageSourceNative \*source, Image_String \*key, void \*value, size_t size)](#oh_imagesourcenative_modifyimagepropertyblob) | Modify the value of an image property as blob. |
-| [Image_ErrorCode OH_ImageSourceNative_CreateImageRawData(const OH_ImageSourceNative \*source, OH_ImageRawData \*\*rawData)](#oh_imagesourcenative_createimagerawdata) | Obtains rawData object from an image. The rawData object usually occupies a large amount of memory because it contains raw data from the camera. When the rawData object and the data it contains are not used, call the [OH_ImageSourceNative_DestroyImageRawData](capi-image-source-native-h.md#oh_imagesourcenative_destroyimagerawdata) method to destroy them in a timely manner. |
+| [Image_ErrorCode OH_ImageSourceNative_CreateImageRawData(const OH_ImageSourceNative \*source, OH_ImageRawData \*\*rawData)](#oh_imagesourcenative_createimagerawdata) | Obtains rawData object from an image. The rawData object usually occupies a large amount of memory because it contains raw data from the camera. When the rawData object and the data it contains are not used, call the [OH_ImageSourceNative_DestroyImageRawData()](capi-image-source-native-h.md#oh_imagesourcenative_destroyimagerawdata) method to destroy them in a timely manner. |
 | [Image_ErrorCode OH_ImageSourceNative_GetBufferFromRawData(const OH_ImageRawData \*rawData, uint8_t \*\*data, size_t \*length)](#oh_imagesourcenative_getbufferfromrawdata) | Gets binary data from the rawData object. |
 | [Image_ErrorCode OH_ImageSourceNative_GetBitsPerPixelFromRawData(const OH_ImageRawData \*rawData, uint8_t \*bitsPerPixel)](#oh_imagesourcenative_getbitsperpixelfromrawdata) | Gets number of bits that each pixel actually occupies in the buffer data. |
 | [Image_ErrorCode OH_ImageSourceNative_DestroyImageRawData(OH_ImageRawData \*rawData)](#oh_imagesourcenative_destroyimagerawdata) | Destroys the rawData object. |
@@ -213,7 +213,7 @@ Creates the pointer to an OH_ImageSource_Info object.
 
 **Since**: 12
 
-**Resource release**: [OH_ImageSourceInfo_Release](#oh_imagesourceinfo_release)
+**Resource release**: [OH_ImageSourceInfo_Release()](#oh_imagesourceinfo_release)
 
 **Parameters**:
 
@@ -387,7 +387,7 @@ Creates the pointer to an OH_DecodingOptions object.
 
 **Since**: 12
 
-**Resource release**: [OH_DecodingOptions_Release](#oh_decodingoptions_release)
+**Resource release**: [OH_DecodingOptions_Release()](#oh_decodingoptions_release)
 
 **Parameters**:
 
@@ -641,7 +641,7 @@ Image_ErrorCode OH_DecodingOptions_GetDesiredRegion(OH_DecodingOptions *options,
 
 **Description**
 
-Obtains the region to decode. Since the corresponding **SetDesiredRegion** function cannot meet the regional decoding requirements, starting from API version 19, you are advised to use [OH_DecodingOptions_GetCropRegion](capi-image-source-native-h.md#oh_decodingoptions_getcropregion) instead.
+Obtains the region to decode. Since the corresponding **SetDesiredRegion** function cannot meet the regional decoding requirements, starting from API version 19, you are advised to use [OH_DecodingOptions_GetCropRegion()](capi-image-source-native-h.md#oh_decodingoptions_getcropregion) instead.
 
 <!--Device-Image_ErrorCode OH_DecodingOptions_GetDesiredRegion(OH_DecodingOptions *options, Image_Region *desiredRegion)--><!--Device-Image_ErrorCode OH_DecodingOptions_GetDesiredRegion(OH_DecodingOptions *options, Image_Region *desiredRegion)-End-->
 
@@ -670,7 +670,7 @@ Image_ErrorCode OH_DecodingOptions_SetDesiredRegion(OH_DecodingOptions *options,
 
 **Description**
 
-Sets the region to decode. The actual decoding will process the entire original image, without any regional decoding effect. Starting from API version 19, you are advised to use [OH_DecodingOptions_SetCropRegion](capi-image-source-native-h.md#oh_decodingoptions_setcropregion) instead.
+Sets the region to decode. The actual decoding will process the entire original image, without any regional decoding effect. Starting from API version 19, you are advised to use [OH_DecodingOptions_SetCropRegion()](capi-image-source-native-h.md#oh_decodingoptions_setcropregion) instead.
 
 <!--Device-Image_ErrorCode OH_DecodingOptions_SetDesiredRegion(OH_DecodingOptions *options, Image_Region *desiredRegion)--><!--Device-Image_ErrorCode OH_DecodingOptions_SetDesiredRegion(OH_DecodingOptions *options, Image_Region *desiredRegion)-End-->
 
@@ -1076,7 +1076,7 @@ Image_ErrorCode OH_ImageSourceNative_CreateFromData(uint8_t *data, size_t dataSi
 
 **Description**
 
-Creates the pointer to an OH_ImageSourceNative object based on buffer data. The buffer data must be undecoded. Do not pass the pixel buffer data such as RBGA and YUV. If you want to create a PixelMap based on the pixel buffer data, call [OH_PixelmapNative_CreatePixelmap](capi-pixelmap-native-h.md#oh_pixelmapnative_createpixelmap).
+Creates the pointer to an OH_ImageSourceNative object based on buffer data. The buffer data must be undecoded. Do not pass the pixel buffer data such as RBGA and YUV. If you want to create a PixelMap based on the pixel buffer data, call [OH_PixelmapNative_CreatePixelmap()](capi-pixelmap-native-h.md#oh_pixelmapnative_createpixelmap).
 
 <!--Device-Image_ErrorCode OH_ImageSourceNative_CreateFromData(uint8_t *data, size_t dataSize, OH_ImageSourceNative **res)--><!--Device-Image_ErrorCode OH_ImageSourceNative_CreateFromData(uint8_t *data, size_t dataSize, OH_ImageSourceNative **res)-End-->
 
@@ -1241,7 +1241,7 @@ Creates an array of OH_PixelmapNative objects based on decoding options. This fu
 | [OH_ImageSourceNative](capi-image-nativemodule-oh-imagesourcenative.md) \*source | Pointer to an OH_ImageSourceNative object. |
 | [OH_DecodingOptions](capi-image-nativemodule-oh-decodingoptions.md) \*options | Pointer to the decoding options. |
 | [OH_PixelmapNative](capi-image-nativemodule-oh-pixelmapnative.md) \*resVecPixMap[] | Indicates a pointer array to the <b>Pixelmap</b> objects obtained at the C++ native layer. It cannot be a null pointer. |
-| size_t size | Size of the array. You can use [OH_ImageSourceNative_GetFrameCount](capi-image-source-native-h.md#oh_imagesourcenative_getframecount) to obtain the size. |
+| size_t size | Size of the array. You can use [OH_ImageSourceNative_GetFrameCount()](capi-image-source-native-h.md#oh_imagesourcenative_getframecount) to obtain the size. |
 
 **Returns**:
 
@@ -1331,7 +1331,7 @@ Obtains the image delay time list.
 | -- | -- |
 | [OH_ImageSourceNative](capi-image-nativemodule-oh-imagesourcenative.md) \*source | Pointer to an OH_ImageSourceNative object. |
 | int32_t \*delayTimeList | Pointer to the delay time list obtained. It cannot be a null pointer. |
-| size_t size | Size of the delay time list. You can use [OH_ImageSourceNative_GetFrameCount](capi-image-source-native-h.md#oh_imagesourcenative_getframecount) to obtain the size. |
+| size_t size | Size of the delay time list. You can use [OH_ImageSourceNative_GetFrameCount()](capi-image-source-native-h.md#oh_imagesourcenative_getframecount) to obtain the size. |
 
 **Returns**:
 
@@ -1390,7 +1390,7 @@ Obtains the value of an image property.
 | Parameter | Description |
 | -- | -- |
 | [OH_ImageSourceNative](capi-image-nativemodule-oh-imagesourcenative.md) \*source | Pointer to an OH_ImageSourceNative object. |
-| [Image_String](capi-image-nativemodule-image-string.md) \*key | Pointer to the property key. For details, see [Image_String](capi-image-nativemodule-image-string.md). For details about the value range of **key**, see the definition of OHOS_IMAGE_PROPERTY_XXX . The memory must be released after the image source is used. For details, see [OH_ImageSourceNative_Release](capi-image-source-native-h.md#oh_imagesourcenative_release). |
+| [Image_String](capi-image-nativemodule-image-string.md) \*key | Pointer to the property key. For details, see [Image_String](capi-image-nativemodule-image-string.md). For details about the value range of **key**, see the definition of OHOS_IMAGE_PROPERTY_XXX . The memory must be released after the image source is used. For details, see [OH_ImageSourceNative_Release()](capi-image-source-native-h.md#oh_imagesourcenative_release). |
 | [Image_String](capi-image-nativemodule-image-string.md) \*value | Pointer to the value obtained. You can pass in a null pointer with the size set to zero. In this case, the system will allocate memory, but you must release the memory after use. |
 
 **Returns**:
@@ -2096,7 +2096,7 @@ Image_ErrorCode OH_ImageSourceNative_CreateImageRawData(const OH_ImageSourceNati
 
 **Description**
 
-Obtains rawData object from an image. The rawData object usually occupies a large amount of memory because it contains raw data from the camera. When the rawData object and the data it contains are not used, call the [OH_ImageSourceNative_DestroyImageRawData](capi-image-source-native-h.md#oh_imagesourcenative_destroyimagerawdata) method to destroy them in a timely manner.
+Obtains rawData object from an image. The rawData object usually occupies a large amount of memory because it contains raw data from the camera. When the rawData object and the data it contains are not used, call the [OH_ImageSourceNative_DestroyImageRawData()](capi-image-source-native-h.md#oh_imagesourcenative_destroyimagerawdata) method to destroy them in a timely manner.
 
 <!--Device-Image_ErrorCode OH_ImageSourceNative_CreateImageRawData(const OH_ImageSourceNative *source, OH_ImageRawData **rawData)--><!--Device-Image_ErrorCode OH_ImageSourceNative_CreateImageRawData(const OH_ImageSourceNative *source, OH_ImageRawData **rawData)-End-->
 

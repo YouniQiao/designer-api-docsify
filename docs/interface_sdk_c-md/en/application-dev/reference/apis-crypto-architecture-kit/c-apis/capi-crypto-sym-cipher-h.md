@@ -86,7 +86,7 @@ Creates symmetric cipher parameters.
 
 **Since**: 12
 
-**Resource release**: [OH_CryptoSymCipherParams_Destroy](#oh_cryptosymcipherparams_destroy)
+**Resource release**: [OH_CryptoSymCipherParams_Destroy()](#oh_cryptosymcipherparams_destroy)
 
 **Parameters**:
 
@@ -102,7 +102,7 @@ Creates symmetric cipher parameters.
 
 **Reference**:
 
-[OH_CryptoSymCipherParams_SetParam](capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_setparam)
+[OH_CryptoSymCipherParams_SetParam()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_setparam)
 
 
 ### OH_CryptoSymCipherParams_SetParam()
@@ -127,7 +127,7 @@ Sets cipher parameters.
 | -- | -- |
 | [OH_CryptoSymCipherParams](capi-cryptosymcipherapi-oh-cryptosymcipherparams.md) \*params | [in] Cipher parameters. Cannot be NULL. |
 | [CryptoSymCipher_ParamsType](capi-crypto-sym-cipher-h.md#cryptosymcipher_paramstype) paramsType | [in] Cipher parameter type to set. |
-| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*value | [in] Parameter value. This API performs a shallow copy and does not copy the data in **value**. The caller must ensure that the memory to which **value** points remains valid until the [OH_CryptoSymCipher_Init](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init) call completes. Cannot be NULL. |
+| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*value | [in] Parameter value. This API performs a shallow copy and does not copy the data in **value**. The caller must ensure that the memory to which **value** points remains valid until the [OH_CryptoSymCipher_Init()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init) call completes. Cannot be NULL. |
 
 **Returns**:
 
@@ -173,7 +173,7 @@ Creates a symmetric key cipher context based on the given algorithm name.
 
 **Since**: 12
 
-**Resource release**: [OH_CryptoSymCipher_Destroy](#oh_cryptosymcipher_destroy)
+**Resource release**: [OH_CryptoSymCipher_Destroy()](#oh_cryptosymcipher_destroy)
 
 **Parameters**:
 
@@ -190,7 +190,7 @@ Creates a symmetric key cipher context based on the given algorithm name.
 
 **Reference**:
 
-[OH_CryptoSymCipher_Init](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init)
+[OH_CryptoSymCipher_Init()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init)
 
 
 ### OH_CryptoSymCipher_Init()
@@ -226,8 +226,8 @@ Initializes the encryption or decryption operation using the given cipher mode, 
 
 **Reference**:
 
-[OH_CryptoSymCipher_Update](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update)
-[OH_CryptoSymCipher_Final](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final)
+[OH_CryptoSymCipher_Update()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update)
+[OH_CryptoSymCipher_Final()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final)
 
 
 ### OH_CryptoSymCipher_Update()
@@ -246,7 +246,7 @@ Updates the encryption or decryption data and outputs the encrypted or decrypted
 
 **Since**: 12
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 
@@ -264,7 +264,7 @@ Updates the encryption or decryption data and outputs the encrypted or decrypted
 
 **Reference**:
 
-[OH_CryptoSymCipher_Final](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final)
+[OH_CryptoSymCipher_Final()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final)
 
 
 ### OH_CryptoSymCipher_Final()
@@ -283,14 +283,14 @@ Finalizes the cipher operation and outputs the final result.
 
 **Since**: 12
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 
 | Parameter | Description |
 | -- | -- |
 | [OH_CryptoSymCipher](capi-cryptosymcipherapi-oh-cryptosymcipher.md) \*ctx | [in] Symmetric cipher context. Cannot be NULL. |
-| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*in | [in] Data to be encrypted or decrypted. Can be NULL if all data has been updated via [OH_CryptoSymCipher_Update](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update). |
+| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*in | [in] Data to be encrypted or decrypted. Can be NULL if all data has been updated via [OH_CryptoSymCipher_Update()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update). |
 | [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*out | [out] Pointer to the Crypto_DataBlob structure for storing the final result. Cannot be NULL. Initialize out to {0} before calling. Do not pre-allocate out->data. |
 
 **Returns**:

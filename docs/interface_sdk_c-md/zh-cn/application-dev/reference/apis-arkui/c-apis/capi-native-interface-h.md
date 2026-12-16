@@ -19,7 +19,7 @@
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
 | [ArkUI_NativeAPIVariantKind](#arkui_nativeapivariantkind) | ArkUI_NativeAPIVariantKind | 定义Native接口集合类型。 |
-| [OH_ArkUI_NativeModule_RuntimeCheckType](#oh_arkui_nativemodule_runtimechecktype) | OH_ArkUI_NativeModule_RuntimeCheckType | ArkUI C API的运行时检查类型枚举。<br> 每种检查类型对应一种ArkUI C API的不当使用场景，用于在运行时检测开发者 对C API的误用行为（如跨线程调用、访问已销毁对象等）。 可通过[OH_ArkUI_NativeModule_SetRuntimeCheckMode](capi-native-interface-h.md#oh_arkui_nativemodule_setruntimecheckmode)为每种检查类型 独立配置运行时检查模式，检查失败时的行为由所配置的运行时检查模式决定，模式取值见[OH_ArkUI_NativeModule_RuntimeCheckMode](capi-native-interface-h.md#oh_arkui_nativemodule_runtimecheckmode)。 |
+| [OH_ArkUI_NativeModule_RuntimeCheckType](#oh_arkui_nativemodule_runtimechecktype) | OH_ArkUI_NativeModule_RuntimeCheckType | ArkUI C API的运行时检查类型枚举。<br> 每种检查类型对应一种ArkUI C API的不当使用场景，用于在运行时检测开发者 对C API的误用行为（如跨线程调用、访问已销毁对象等）。 可通过[OH_ArkUI_NativeModule_SetRuntimeCheckMode()](capi-native-interface-h.md#oh_arkui_nativemodule_setruntimecheckmode)为每种检查类型 独立配置运行时检查模式，检查失败时的行为由所配置的运行时检查模式决定，模式取值见[OH_ArkUI_NativeModule_RuntimeCheckMode](capi-native-interface-h.md#oh_arkui_nativemodule_runtimecheckmode)。 |
 | [OH_ArkUI_NativeModule_RuntimeCheckMode](#oh_arkui_nativemodule_runtimecheckmode) | OH_ArkUI_NativeModule_RuntimeCheckMode | ArkUI C API运行时检查的模式枚举。<br> 所有C API的运行时检查类型均使用本枚举中定义的相同模式集合（DISABLED、LOG、CRASH）设置检查失败时的行为， 即每种检查类型都可以独立设置为以下三种模式之一。 默认模式取决于应用程序的构建类型： 以debug模式编译的应用（DevEco Studio中Debug构建，用于开发调试） 默认为[OH_ARKUI_NATIVEMODULE_CHECK_MODE_CRASH](capi-native-interface-h.md#oh_arkui_nativemodule_runtimecheckmode)， 以release模式编译的应用（DevEco Studio中Release构建，用于正式发布） 默认为[OH_ARKUI_NATIVEMODULE_CHECK_MODE_DISABLED](capi-native-interface-h.md#oh_arkui_nativemodule_runtimecheckmode)。 |
 
 ### 宏定义
@@ -70,7 +70,7 @@ enum OH_ArkUI_NativeModule_RuntimeCheckType
 
 **描述：**
 
-ArkUI C API的运行时检查类型枚举。<br> 每种检查类型对应一种ArkUI C API的不当使用场景，用于在运行时检测开发者 对C API的误用行为（如跨线程调用、访问已销毁对象等）。 可通过[OH_ArkUI_NativeModule_SetRuntimeCheckMode](capi-native-interface-h.md#oh_arkui_nativemodule_setruntimecheckmode)为每种检查类型 独立配置运行时检查模式，检查失败时的行为由所配置的运行时检查模式决定，模式取值见[OH_ArkUI_NativeModule_RuntimeCheckMode](capi-native-interface-h.md#oh_arkui_nativemodule_runtimecheckmode)。
+ArkUI C API的运行时检查类型枚举。<br> 每种检查类型对应一种ArkUI C API的不当使用场景，用于在运行时检测开发者 对C API的误用行为（如跨线程调用、访问已销毁对象等）。 可通过[OH_ArkUI_NativeModule_SetRuntimeCheckMode()](capi-native-interface-h.md#oh_arkui_nativemodule_setruntimecheckmode)为每种检查类型 独立配置运行时检查模式，检查失败时的行为由所配置的运行时检查模式决定，模式取值见[OH_ArkUI_NativeModule_RuntimeCheckMode](capi-native-interface-h.md#oh_arkui_nativemodule_runtimecheckmode)。
 
 <!--Device-enum OH_ArkUI_NativeModule_RuntimeCheckType--><!--Device-enum OH_ArkUI_NativeModule_RuntimeCheckType-End-->
 

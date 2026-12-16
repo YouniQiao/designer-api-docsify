@@ -18,16 +18,16 @@ Declares the C APIs for network traffic filtering and redirection. This header f
 
 | Name | Description |
 | -- | -- |
-| [int32_t OH_TrafficFilter_CreateRedirector(uint32_t group_id, uint32_t priority, OH_TrafficFilter_Redirector\*\* redirector)](#oh_trafficfilter_createredirector) | Creates a traffic redirection instance for redirecting TCP traffic to a proxy server. [OH_TrafficFilter_DestroyRedirector](capi-net-trafficfilter-h.md#oh_trafficfilter_destroyredirector) must be called to release resources. If this function fails, no valid redirector is returned. |
+| [int32_t OH_TrafficFilter_CreateRedirector(uint32_t group_id, uint32_t priority, OH_TrafficFilter_Redirector\*\* redirector)](#oh_trafficfilter_createredirector) | Creates a traffic redirection instance for redirecting TCP traffic to a proxy server. [OH_TrafficFilter_DestroyRedirector()](capi-net-trafficfilter-h.md#oh_trafficfilter_destroyredirector) must be called to release resources. If this function fails, no valid redirector is returned. |
 | [int32_t OH_TrafficFilter_DestroyRedirector(OH_TrafficFilter_Redirector\* redirector)](#oh_trafficfilter_destroyredirector) | Destroys the redirection instance and releases related resources (including rules). The handle becomes invalid after the function is called. |
-| [int32_t OH_TrafficFilter_AddRedirectRule(OH_TrafficFilter_Redirector\* redirector, const OH_TrafficFilter_RedirectRule\* rule)](#oh_trafficfilter_addredirectrule) | Adds a TCP traffic redirection rule to redirect matching traffic to the specified proxy server. To delete a redirection rule, call [OH_TrafficFilter_ClearRedirectRule](capi-net-trafficfilter-h.md#oh_trafficfilter_clearredirectrule). |
+| [int32_t OH_TrafficFilter_AddRedirectRule(OH_TrafficFilter_Redirector\* redirector, const OH_TrafficFilter_RedirectRule\* rule)](#oh_trafficfilter_addredirectrule) | Adds a TCP traffic redirection rule to redirect matching traffic to the specified proxy server. To delete a redirection rule, call [OH_TrafficFilter_ClearRedirectRule()](capi-net-trafficfilter-h.md#oh_trafficfilter_clearredirectrule). |
 | [int32_t OH_TrafficFilter_ClearRedirectRule(OH_TrafficFilter_Redirector\* redirector)](#oh_trafficfilter_clearredirectrule) | Clears all redirection rules. |
 | [int32_t OH_TrafficFilter_QueryProcess(const OH_TrafficFilter_ConnectionInfo\* connection_info, OH_TrafficFilter_ProcessInfo\* process_info)](#oh_trafficfilter_queryprocess) | Queries the process information based on network connection. This function queries the process that starts the connection using the five-tuple connection information, including the source IP address, destination IP address, source port number, destination port number, and protocol type. |
-| [int32_t OH_TrafficFilter_AddPacketRule(OH_TrafficFilter_PacketController\* controller, const OH_TrafficFilter_FilterRule\* rule)](#oh_trafficfilter_addpacketrule) | Adds a packet filter rule. The conditions within a single [OH_TrafficFilter_FilterRule](capi-trafficfilter-oh-trafficfilter-filterrule.md) struct are in a logical AND relationship. Multiple rules added to the same [OH_TrafficFilter_PacketController](capi-trafficfilter-oh-trafficfilter-packetcontroller.md) are in a logical OR relationship. To clear the filter rules, call [OH_TrafficFilter_ClearPacketRule](capi-net-trafficfilter-h.md#oh_trafficfilter_clearpacketrule). |
+| [int32_t OH_TrafficFilter_AddPacketRule(OH_TrafficFilter_PacketController\* controller, const OH_TrafficFilter_FilterRule\* rule)](#oh_trafficfilter_addpacketrule) | Adds a packet filter rule. The conditions within a single [OH_TrafficFilter_FilterRule](capi-trafficfilter-oh-trafficfilter-filterrule.md) struct are in a logical AND relationship. Multiple rules added to the same [OH_TrafficFilter_PacketController](capi-trafficfilter-oh-trafficfilter-packetcontroller.md) are in a logical OR relationship. To clear the filter rules, call [OH_TrafficFilter_ClearPacketRule()](capi-net-trafficfilter-h.md#oh_trafficfilter_clearpacketrule). |
 | [int32_t OH_TrafficFilter_ClearPacketRule(OH_TrafficFilter_PacketController\* controller)](#oh_trafficfilter_clearpacketrule) | Clears packet filter rules (clears all packet filter rules added to the controller handle). |
-| [int32_t OH_TrafficFilter_CreatePacketController(uint32_t groupId, uint32_t priority, const OH_TrafficFilter_Config\* config, OH_TrafficFilter_PacketController\*\* controller)](#oh_trafficfilter_createpacketcontroller) | Creates a packet controller instance. Creates a packet controller for intercepting and filtering network packets Resource Management: This instance occupies system resources. You must call [OH_TrafficFilter_DestroyPacketController](capi-net-trafficfilter-h.md#oh_trafficfilter_destroypacketcontroller) to release resources. If this function fails, no valid controller is returned. |
+| [int32_t OH_TrafficFilter_CreatePacketController(uint32_t groupId, uint32_t priority, const OH_TrafficFilter_Config\* config, OH_TrafficFilter_PacketController\*\* controller)](#oh_trafficfilter_createpacketcontroller) | Creates a packet controller instance. Creates a packet controller for intercepting and filtering network packets Resource Management: This instance occupies system resources. You must call [OH_TrafficFilter_DestroyPacketController()](capi-net-trafficfilter-h.md#oh_trafficfilter_destroypacketcontroller) to release resources. If this function fails, no valid controller is returned. |
 | [int32_t OH_TrafficFilter_DestroyPacketController(OH_TrafficFilter_PacketController\* controller)](#oh_trafficfilter_destroypacketcontroller) | Destroys a packet controller instance. Destroys the controller instance and releases related resources (including rules). After the call, the handle becomes invalid. |
-| [int32_t OH_TrafficFilter_RegisterPacketCallback(OH_TrafficFilter_PacketController\* controller, OH_TrafficFilter_PacketCallback callback, void\* userData)](#oh_trafficfilter_registerpacketcallback) | Registers a packet callback function. Registers a callback function to process intercepted packets. When a packet matches a filter rule, the callback is triggered. To release the callback, call [OH_TrafficFilter_UnregisterPacketCallback](capi-net-trafficfilter-h.md#oh_trafficfilter_unregisterpacketcallback). |
+| [int32_t OH_TrafficFilter_RegisterPacketCallback(OH_TrafficFilter_PacketController\* controller, OH_TrafficFilter_PacketCallback callback, void\* userData)](#oh_trafficfilter_registerpacketcallback) | Registers a packet callback function. Registers a callback function to process intercepted packets. When a packet matches a filter rule, the callback is triggered. To release the callback, call [OH_TrafficFilter_UnregisterPacketCallback()](capi-net-trafficfilter-h.md#oh_trafficfilter_unregisterpacketcallback). |
 | [int32_t OH_TrafficFilter_UnregisterPacketCallback(OH_TrafficFilter_PacketController\* controller)](#oh_trafficfilter_unregisterpacketcallback) | Unregisters the packet callback function. |
 
 ## Function description
@@ -40,7 +40,7 @@ int32_t OH_TrafficFilter_CreateRedirector(uint32_t group_id, uint32_t priority, 
 
 **Description**
 
-Creates a traffic redirection instance for redirecting TCP traffic to a proxy server. [OH_TrafficFilter_DestroyRedirector](capi-net-trafficfilter-h.md#oh_trafficfilter_destroyredirector) must be called to release resources. If this function fails, no valid redirector is returned.
+Creates a traffic redirection instance for redirecting TCP traffic to a proxy server. [OH_TrafficFilter_DestroyRedirector()](capi-net-trafficfilter-h.md#oh_trafficfilter_destroyredirector) must be called to release resources. If this function fails, no valid redirector is returned.
 
 <!--Device-int32_t OH_TrafficFilter_CreateRedirector(uint32_t group_id, uint32_t priority, OH_TrafficFilter_Redirector** redirector)--><!--Device-int32_t OH_TrafficFilter_CreateRedirector(uint32_t group_id, uint32_t priority, OH_TrafficFilter_Redirector** redirector)-End-->
 
@@ -50,7 +50,7 @@ Creates a traffic redirection instance for redirecting TCP traffic to a proxy se
 
 **Since**: 26.0.0
 
-**Resource release**: [OH_TrafficFilter_DestroyRedirector](#oh_trafficfilter_destroyredirector)
+**Resource release**: [OH_TrafficFilter_DestroyRedirector()](#oh_trafficfilter_destroyredirector)
 
 **Parameters**:
 
@@ -104,7 +104,7 @@ int32_t OH_TrafficFilter_AddRedirectRule(OH_TrafficFilter_Redirector* redirector
 
 **Description**
 
-Adds a TCP traffic redirection rule to redirect matching traffic to the specified proxy server. To delete a redirection rule, call [OH_TrafficFilter_ClearRedirectRule](capi-net-trafficfilter-h.md#oh_trafficfilter_clearredirectrule).
+Adds a TCP traffic redirection rule to redirect matching traffic to the specified proxy server. To delete a redirection rule, call [OH_TrafficFilter_ClearRedirectRule()](capi-net-trafficfilter-h.md#oh_trafficfilter_clearredirectrule).
 
 <!--Device-int32_t OH_TrafficFilter_AddRedirectRule(OH_TrafficFilter_Redirector* redirector, const OH_TrafficFilter_RedirectRule* rule)--><!--Device-int32_t OH_TrafficFilter_AddRedirectRule(OH_TrafficFilter_Redirector* redirector, const OH_TrafficFilter_RedirectRule* rule)-End-->
 
@@ -196,7 +196,7 @@ int32_t OH_TrafficFilter_AddPacketRule(OH_TrafficFilter_PacketController* contro
 
 **Description**
 
-Adds a packet filter rule. The conditions within a single [OH_TrafficFilter_FilterRule](capi-trafficfilter-oh-trafficfilter-filterrule.md) struct are in a logical AND relationship. Multiple rules added to the same [OH_TrafficFilter_PacketController](capi-trafficfilter-oh-trafficfilter-packetcontroller.md) are in a logical OR relationship. To clear the filter rules, call [OH_TrafficFilter_ClearPacketRule](capi-net-trafficfilter-h.md#oh_trafficfilter_clearpacketrule).
+Adds a packet filter rule. The conditions within a single [OH_TrafficFilter_FilterRule](capi-trafficfilter-oh-trafficfilter-filterrule.md) struct are in a logical AND relationship. Multiple rules added to the same [OH_TrafficFilter_PacketController](capi-trafficfilter-oh-trafficfilter-packetcontroller.md) are in a logical OR relationship. To clear the filter rules, call [OH_TrafficFilter_ClearPacketRule()](capi-net-trafficfilter-h.md#oh_trafficfilter_clearpacketrule).
 
 <!--Device-int32_t OH_TrafficFilter_AddPacketRule(OH_TrafficFilter_PacketController* controller, const OH_TrafficFilter_FilterRule* rule)--><!--Device-int32_t OH_TrafficFilter_AddPacketRule(OH_TrafficFilter_PacketController* controller, const OH_TrafficFilter_FilterRule* rule)-End-->
 
@@ -257,7 +257,7 @@ int32_t OH_TrafficFilter_CreatePacketController(uint32_t groupId, uint32_t prior
 
 **Description**
 
-Creates a packet controller instance. Creates a packet controller for intercepting and filtering network packets Resource Management: This instance occupies system resources. You must call [OH_TrafficFilter_DestroyPacketController](capi-net-trafficfilter-h.md#oh_trafficfilter_destroypacketcontroller) to release resources. If this function fails, no valid controller is returned.
+Creates a packet controller instance. Creates a packet controller for intercepting and filtering network packets Resource Management: This instance occupies system resources. You must call [OH_TrafficFilter_DestroyPacketController()](capi-net-trafficfilter-h.md#oh_trafficfilter_destroypacketcontroller) to release resources. If this function fails, no valid controller is returned.
 
 <!--Device-int32_t OH_TrafficFilter_CreatePacketController(uint32_t groupId, uint32_t priority, const OH_TrafficFilter_Config* config, OH_TrafficFilter_PacketController** controller)--><!--Device-int32_t OH_TrafficFilter_CreatePacketController(uint32_t groupId, uint32_t priority, const OH_TrafficFilter_Config* config, OH_TrafficFilter_PacketController** controller)-End-->
 
@@ -267,7 +267,7 @@ Creates a packet controller instance. Creates a packet controller for intercepti
 
 **Since**: 26.0.1
 
-**Resource release**: [OH_TrafficFilter_DestroyPacketController](#oh_trafficfilter_destroypacketcontroller)
+**Resource release**: [OH_TrafficFilter_DestroyPacketController()](#oh_trafficfilter_destroypacketcontroller)
 
 **Parameters**:
 
@@ -322,7 +322,7 @@ int32_t OH_TrafficFilter_RegisterPacketCallback(OH_TrafficFilter_PacketControlle
 
 **Description**
 
-Registers a packet callback function. Registers a callback function to process intercepted packets. When a packet matches a filter rule, the callback is triggered. To release the callback, call [OH_TrafficFilter_UnregisterPacketCallback](capi-net-trafficfilter-h.md#oh_trafficfilter_unregisterpacketcallback).
+Registers a packet callback function. Registers a callback function to process intercepted packets. When a packet matches a filter rule, the callback is triggered. To release the callback, call [OH_TrafficFilter_UnregisterPacketCallback()](capi-net-trafficfilter-h.md#oh_trafficfilter_unregisterpacketcallback).
 
 <!--Device-int32_t OH_TrafficFilter_RegisterPacketCallback(OH_TrafficFilter_PacketController* controller, OH_TrafficFilter_PacketCallback callback, void* userData)--><!--Device-int32_t OH_TrafficFilter_RegisterPacketCallback(OH_TrafficFilter_PacketController* controller, OH_TrafficFilter_PacketCallback callback, void* userData)-End-->
 

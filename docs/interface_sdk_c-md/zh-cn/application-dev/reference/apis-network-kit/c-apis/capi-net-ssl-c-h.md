@@ -20,7 +20,7 @@
 | -- | -- |
 | [uint32_t OH_NetStack_CertVerification(const struct NetStack_CertBlob \*cert, const struct NetStack_CertBlob \*caCert)](#oh_netstack_certverification) | 对外暴露的证书链校验接口。 |
 | [uint32_t OH_NetStack_CreateAndVerifySortedCertChain(const struct NetStack_CertBlob \*cert, size_t certCount, const struct NetStack_CertBlob \*caCert, const char \*hostname, struct NetStack_CertBlob \*\*outSortedChain, size_t \*outSortedCount)](#oh_netstack_createandverifysortedcertchain) | 传入证书链数组进行校验，并构建从叶子节点到根节点的排序证书链。 |
-| [void OH_NetStack_FreeCertChain(struct NetStack_CertBlob \*certChain, size_t certCount)](#oh_netstack_freecertchain) | 释放由[OH_NetStack_CreateAndVerifySortedCertChain](capi-net-ssl-c-h.md#oh_netstack_createandverifysortedcertchain)分配的证书链内存。 |
+| [void OH_NetStack_FreeCertChain(struct NetStack_CertBlob \*certChain, size_t certCount)](#oh_netstack_freecertchain) | 释放由[OH_NetStack_CreateAndVerifySortedCertChain()](capi-net-ssl-c-h.md#oh_netstack_createandverifysortedcertchain)分配的证书链内存。 |
 | [int32_t OH_NetStack_GetPinSetForHostName(const char \*hostname, NetStack_CertificatePinning \*pin)](#oh_netstack_getpinsetforhostname) | 获取证书锁定信息。 |
 | [int32_t OH_NetStack_GetCertificatesForHostName(const char \*hostname, NetStack_Certificates \*certs)](#oh_netstack_getcertificatesforhostname) | 获取证书信息。 |
 | [void OH_Netstack_DestroyCertificatesContent(NetStack_Certificates \*certs)](#oh_netstack_destroycertificatescontent) | 释放证书内容。 |
@@ -83,7 +83,7 @@ uint32_t OH_NetStack_CreateAndVerifySortedCertChain(const struct NetStack_CertBl
 | size_t certCount | 待校验证书数组cert的实际大小。 |
 | [const struct NetStack_CertBlob](capi-netstack-netstack-certblob.md) \*caCert | 用户指定的CA证书，传入NULL则使用系统预置证书进行校验。 |
 | const char \*hostname | 需要验证的主机名，传入NULL则跳过主机名验证。 |
-| [struct NetStack_CertBlob](capi-netstack-netstack-certblob.md) \*\*outSortedChain | 输出参数，排序后的证书链（从叶子节点到根节点）。调用者需要使用[OH_NetStack_FreeCertChain](capi-net-ssl-c-h.md#oh_netstack_freecertchain)释放，否则会导致内存泄漏。 |
+| [struct NetStack_CertBlob](capi-netstack-netstack-certblob.md) \*\*outSortedChain | 输出参数，排序后的证书链（从叶子节点到根节点）。调用者需要使用[OH_NetStack_FreeCertChain()](capi-net-ssl-c-h.md#oh_netstack_freecertchain)释放，否则会导致内存泄漏。 |
 | size_t \*outSortedCount | 输出参数，排序后证书链outSortedChain的实际大小。 |
 
 **返回值：**
@@ -100,7 +100,7 @@ void OH_NetStack_FreeCertChain(struct NetStack_CertBlob *certChain, size_t certC
 
 **描述：**
 
-释放由[OH_NetStack_CreateAndVerifySortedCertChain](capi-net-ssl-c-h.md#oh_netstack_createandverifysortedcertchain)分配的证书链内存。
+释放由[OH_NetStack_CreateAndVerifySortedCertChain()](capi-net-ssl-c-h.md#oh_netstack_createandverifysortedcertchain)分配的证书链内存。
 
 <!--Device-void OH_NetStack_FreeCertChain(struct NetStack_CertBlob *certChain, size_t certCount)--><!--Device-void OH_NetStack_FreeCertChain(struct NetStack_CertBlob *certChain, size_t certCount)-End-->
 
@@ -112,7 +112,7 @@ void OH_NetStack_FreeCertChain(struct NetStack_CertBlob *certChain, size_t certC
 
 | 参数项 | 描述 |
 | -- | -- |
-| [struct NetStack_CertBlob](capi-netstack-netstack-certblob.md) \*certChain | 由[OH_NetStack_CreateAndVerifySortedCertChain](capi-net-ssl-c-h.md#oh_netstack_createandverifysortedcertchain)返回的证书链。 |
+| [struct NetStack_CertBlob](capi-netstack-netstack-certblob.md) \*certChain | 由[OH_NetStack_CreateAndVerifySortedCertChain()](capi-net-ssl-c-h.md#oh_netstack_createandverifysortedcertchain)返回的证书链。 |
 | size_t certCount | 证书链certChain的实际大小。 |
 
 ### OH_NetStack_GetPinSetForHostName()

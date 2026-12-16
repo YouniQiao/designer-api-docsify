@@ -328,7 +328,7 @@ GameController_ErrorCode OH_GamePad_PressedButtons_GetButtonInfo(const struct Ga
 
 **参考：**
 
-[OH_GamePad_DestroyPressedButton](capi-game-pad-event-h.md#oh_gamepad_destroypressedbutton) 销毁按下的按键实例。
+[OH_GamePad_DestroyPressedButton()](capi-game-pad-event-h.md#oh_gamepad_destroypressedbutton) 销毁按下的按键实例。
 
 
 ### OH_GamePad_DestroyPressedButton()

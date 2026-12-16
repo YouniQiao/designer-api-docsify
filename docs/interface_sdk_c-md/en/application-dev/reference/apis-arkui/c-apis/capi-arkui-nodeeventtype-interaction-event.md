@@ -326,7 +326,7 @@ NODE_ON_COASTING_AXIS_EVENT = 31
 
 **Description**
 
-Coasting axis event. When a user slides two fingers on the touchpad for a certain distance and quickly lifts the fingers, the system continuously constructs the event based on the speed at which the fingers are lifted and a certain attenuation curve. You can listen to this type of events to handle the fling effect after the normal scrolling axis event. When the event callback occurs, the [ArkUI_UIInputEvent](capi-arkui-eventmodule-arkui-uiinputevent.md) object can be obtained from the [ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md) object through [OH_ArkUI_NodeEvent_GetInputEvent](capi-native-node-h.md#oh_arkui_nodeevent_getinputevent). And the [ArkUI_CoastingAxisEvent](capi-arkui-eventmodule-arkui-coastingaxisevent.md) object can be obtained from the [ArkUI_UIInputEvent](capi-arkui-eventmodule-arkui-uiinputevent.md) object through [OH_ArkUI_UIInputEvent_GetCoastingAxisEvent](capi-ui-input-event-h.md#oh_arkui_uiinputevent_getcoastingaxisevent).
+Coasting axis event. When a user slides two fingers on the touchpad for a certain distance and quickly lifts the fingers, the system continuously constructs the event based on the speed at which the fingers are lifted and a certain attenuation curve. You can listen to this type of events to handle the fling effect after the normal scrolling axis event. When the event callback occurs, the [ArkUI_UIInputEvent](capi-arkui-eventmodule-arkui-uiinputevent.md) object can be obtained from the [ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md) object through [OH_ArkUI_NodeEvent_GetInputEvent()](capi-native-node-h.md#oh_arkui_nodeevent_getinputevent). And the [ArkUI_CoastingAxisEvent](capi-arkui-eventmodule-arkui-coastingaxisevent.md) object can be obtained from the [ArkUI_UIInputEvent](capi-arkui-eventmodule-arkui-uiinputevent.md) object through [OH_ArkUI_UIInputEvent_GetCoastingAxisEvent()](capi-ui-input-event-h.md#oh_arkui_uiinputevent_getcoastingaxisevent).
 
 <!--Device-NODE_ON_COASTING_AXIS_EVENT = 31--><!--Device-NODE_ON_COASTING_AXIS_EVENT = 31-End-->
 
@@ -340,7 +340,7 @@ NODE_ON_CHILD_TOUCH_TEST = 32
 
 **Description**
 
-Pre-touch test event of a child component. This event is called to specify how to perform a touch test on the child component of the current component. This event is triggered when the component is touched. When the event callback occurs, you can obtain the [ArkUI_TouchTestInfo](capi-arkui-eventmodule-arkui-touchtestinfo.md) object from the [ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md) object by calling [OH_ArkUI_NodeEvent_GetTouchTestInfo](capi-native-node-h.md#oh_arkui_nodeevent_gettouchtestinfo).
+Pre-touch test event of a child component. This event is called to specify how to perform a touch test on the child component of the current component. This event is triggered when the component is touched. When the event callback occurs, you can obtain the [ArkUI_TouchTestInfo](capi-arkui-eventmodule-arkui-touchtestinfo.md) object from the [ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md) object by calling [OH_ArkUI_NodeEvent_GetTouchTestInfo()](capi-native-node-h.md#oh_arkui_nodeevent_gettouchtestinfo).
 
 <!--Device-NODE_ON_CHILD_TOUCH_TEST = 32--><!--Device-NODE_ON_CHILD_TOUCH_TEST = 32-End-->
 
@@ -382,7 +382,7 @@ NODE_ON_TOUCH_PAD_EVENT = 38
 
 **Description**
 
-Defines the event triggered when a raw touchpad event is reported.<br> When the event callback occurs, the [ArkUI_UIInputEvent](capi-arkui-eventmodule-arkui-uiinputevent.md) object can be obtained from the [ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md) object through [OH_ArkUI_NodeEvent_GetInputEvent](capi-native-node-h.md#oh_arkui_nodeevent_getinputevent). The input event type is [ARKUI_UIINPUTEVENT_TYPE_TOUCHPAD](capi-ui-input-event-h.md#arkui_uiinputevent_type).
+Defines the event triggered when a raw touchpad event is reported.<br> When the event callback occurs, the [ArkUI_UIInputEvent](capi-arkui-eventmodule-arkui-uiinputevent.md) object can be obtained from the [ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md) object through [OH_ArkUI_NodeEvent_GetInputEvent()](capi-native-node-h.md#oh_arkui_nodeevent_getinputevent). The input event type is [ARKUI_UIINPUTEVENT_TYPE_TOUCHPAD](capi-ui-input-event-h.md#arkui_uiinputevent_type).
 
 <!--Device-NODE_ON_TOUCH_PAD_EVENT = 38--><!--Device-NODE_ON_TOUCH_PAD_EVENT = 38-End-->
 
@@ -396,7 +396,7 @@ NODE_ON_TOUCH_PAD_EVENT_INTERCEPT = 39
 
 **Description**
 
-Defines the interception event for touchpad event hit testing.<br> When the event callback occurs, the [ArkUI_UIInputEvent](capi-arkui-eventmodule-arkui-uiinputevent.md) object can be obtained from the [ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md) object through [OH_ArkUI_NodeEvent_GetInputEvent](capi-native-node-h.md#oh_arkui_nodeevent_getinputevent). The input event type is [ARKUI_UIINPUTEVENT_TYPE_TOUCHPAD](capi-ui-input-event-h.md#arkui_uiinputevent_type). Call [OH_ArkUI_PointerEvent_SetInterceptHitTestMode](capi-ui-input-event-h.md#oh_arkui_pointerevent_setintercepthittestmode) with the obtained input event to set the hit test mode. The specified mode determines the hit test behavior of the component for the current touchpad event chain and does not affect touch, mouse, axis, or system gesture event chains.
+Defines the interception event for touchpad event hit testing.<br> When the event callback occurs, the [ArkUI_UIInputEvent](capi-arkui-eventmodule-arkui-uiinputevent.md) object can be obtained from the [ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md) object through [OH_ArkUI_NodeEvent_GetInputEvent()](capi-native-node-h.md#oh_arkui_nodeevent_getinputevent). The input event type is [ARKUI_UIINPUTEVENT_TYPE_TOUCHPAD](capi-ui-input-event-h.md#arkui_uiinputevent_type). Call [OH_ArkUI_PointerEvent_SetInterceptHitTestMode()](capi-ui-input-event-h.md#oh_arkui_pointerevent_setintercepthittestmode) with the obtained input event to set the hit test mode. The specified mode determines the hit test behavior of the component for the current touchpad event chain and does not affect touch, mouse, axis, or system gesture event chains.
 
 <!--Device-NODE_ON_TOUCH_PAD_EVENT_INTERCEPT = 39--><!--Device-NODE_ON_TOUCH_PAD_EVENT_INTERCEPT = 39-End-->
 

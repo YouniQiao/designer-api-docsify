@@ -24,7 +24,7 @@
 
 | 名称 | 描述 |
 | -- | -- |
-| [OH_ImageEffect \*OH_ImageEffect_Create(const char \*name)](#oh_imageeffect_create) | 创建OH_ImageEffect实例，调用[OH_ImageEffect_Release](capi-image-effect-h.md#oh_imageeffect_release)进行资源释放。 |
+| [OH_ImageEffect \*OH_ImageEffect_Create(const char \*name)](#oh_imageeffect_create) | 创建OH_ImageEffect实例，调用[OH_ImageEffect_Release()](capi-image-effect-h.md#oh_imageeffect_release)进行资源释放。 |
 | [OH_EffectFilter \*OH_ImageEffect_AddFilter(OH_ImageEffect \*imageEffect, const char \*filterName)](#oh_imageeffect_addfilter) | 添加滤镜。 |
 | [ImageEffect_ErrorCode OH_ImageEffect_AddFilterByFilter(OH_ImageEffect \*imageEffect, OH_EffectFilter \*filter)](#oh_imageeffect_addfilterbyfilter) | 添加指定滤镜。 |
 | [OH_EffectFilter \*OH_ImageEffect_InsertFilter(OH_ImageEffect \*imageEffect, uint32_t index, const char \*filterName)](#oh_imageeffect_insertfilter) | 插入滤镜。 |
@@ -64,7 +64,7 @@ OH_ImageEffect *OH_ImageEffect_Create(const char *name)
 
 **描述：**
 
-创建OH_ImageEffect实例，调用[OH_ImageEffect_Release](capi-image-effect-h.md#oh_imageeffect_release)进行资源释放。
+创建OH_ImageEffect实例，调用[OH_ImageEffect_Release()](capi-image-effect-h.md#oh_imageeffect_release)进行资源释放。
 
 <!--Device-OH_ImageEffect *OH_ImageEffect_Create(const char *name)--><!--Device-OH_ImageEffect *OH_ImageEffect_Create(const char *name)-End-->
 

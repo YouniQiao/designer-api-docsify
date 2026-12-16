@@ -81,7 +81,7 @@ OH_AudioCommon_Result OH_AudioDeviceEnhanceManager_IsEnhancedRoutingSupported(OH
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_AudioDeviceEnhanceManager](capi-ohaudio-oh-audiodeviceenhancemanager.md) \*audioDeviceEnhanceManager | [in] 通过[OH_AudioManager_GetAudioDeviceEnhanceManager](capi-native-audio-device-enhance-manager-h.md#oh_audiomanager_getaudiodeviceenhancemanager) 获取的音频设备增强管理器实例。 |
+| [OH_AudioDeviceEnhanceManager](capi-ohaudio-oh-audiodeviceenhancemanager.md) \*audioDeviceEnhanceManager | [in] 通过[OH_AudioManager_GetAudioDeviceEnhanceManager()](capi-native-audio-device-enhance-manager-h.md#oh_audiomanager_getaudiodeviceenhancemanager) 获取的音频设备增强管理器实例。 |
 | bool \*supported | [out] 查询结果，即系统是否支持音频设备增强管理功能。true表示支持，false表示不支持。 |
 
 **返回值：**
@@ -110,8 +110,8 @@ OH_AudioCommon_Result OH_AudioDeviceEnhanceManager_SelectOutputDevice(OH_AudioDe
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_AudioDeviceEnhanceManager](capi-ohaudio-oh-audiodeviceenhancemanager.md) \*audioDeviceEnhanceManager | [in] 通过[OH_AudioManager_GetAudioDeviceEnhanceManager](capi-native-audio-device-enhance-manager-h.md#oh_audiomanager_getaudiodeviceenhancemanager) 获取的音频设备增强管理器实例。 |
-| [OH_AudioDeviceDescriptor](capi-ohaudio-oh-audiodevicedescriptor.md) \*deviceDescriptor | [in] 选择的音频输出设备。可用设备需从[OH_AudioRoutingManager_GetAvailableDevices](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_getavailabledevices) 返回的设备列表中获取。传入空指针时，系统会清除上一次选择，并为应用恢复默认输出设备。 |
+| [OH_AudioDeviceEnhanceManager](capi-ohaudio-oh-audiodeviceenhancemanager.md) \*audioDeviceEnhanceManager | [in] 通过[OH_AudioManager_GetAudioDeviceEnhanceManager()](capi-native-audio-device-enhance-manager-h.md#oh_audiomanager_getaudiodeviceenhancemanager) 获取的音频设备增强管理器实例。 |
+| [OH_AudioDeviceDescriptor](capi-ohaudio-oh-audiodevicedescriptor.md) \*deviceDescriptor | [in] 选择的音频输出设备。可用设备需从[OH_AudioRoutingManager_GetAvailableDevices()](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_getavailabledevices) 返回的设备列表中获取。传入空指针时，系统会清除上一次选择，并为应用恢复默认输出设备。 |
 
 **返回值：**
 
@@ -139,8 +139,8 @@ OH_AudioCommon_Result OH_AudioDeviceEnhanceManager_SelectInputDevice(OH_AudioDev
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_AudioDeviceEnhanceManager](capi-ohaudio-oh-audiodeviceenhancemanager.md) \*audioDeviceEnhanceManager | [in] 通过[OH_AudioManager_GetAudioDeviceEnhanceManager](capi-native-audio-device-enhance-manager-h.md#oh_audiomanager_getaudiodeviceenhancemanager) 获取的音频设备增强管理器实例。 |
-| [OH_AudioDeviceDescriptor](capi-ohaudio-oh-audiodevicedescriptor.md) \*deviceDescriptor | [in] 选择的音频输入设备。可用设备需从[OH_AudioRoutingManager_GetAvailableDevices](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_getavailabledevices) 返回的设备列表中获取。传入空指针时，系统会清除上一次选择，并为应用恢复默认输入设备。 |
+| [OH_AudioDeviceEnhanceManager](capi-ohaudio-oh-audiodeviceenhancemanager.md) \*audioDeviceEnhanceManager | [in] 通过[OH_AudioManager_GetAudioDeviceEnhanceManager()](capi-native-audio-device-enhance-manager-h.md#oh_audiomanager_getaudiodeviceenhancemanager) 获取的音频设备增强管理器实例。 |
+| [OH_AudioDeviceDescriptor](capi-ohaudio-oh-audiodevicedescriptor.md) \*deviceDescriptor | [in] 选择的音频输入设备。可用设备需从[OH_AudioRoutingManager_GetAvailableDevices()](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_getavailabledevices) 返回的设备列表中获取。传入空指针时，系统会清除上一次选择，并为应用恢复默认输入设备。 |
 
 **返回值：**
 
@@ -168,9 +168,9 @@ OH_AudioCommon_Result OH_AudioDeviceEnhanceManager_SelectOutputDeviceForAudioRen
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_AudioDeviceEnhanceManager](capi-ohaudio-oh-audiodeviceenhancemanager.md) \*audioDeviceEnhanceManager | [in] 通过[OH_AudioManager_GetAudioDeviceEnhanceManager](capi-native-audio-device-enhance-manager-h.md#oh_audiomanager_getaudiodeviceenhancemanager) 获取的音频设备增强管理器实例。 |
-| OH_AudioRenderer \*renderer | [in] 目标音频播放流，是通过[OH_AudioStreamBuilder_GenerateRenderer](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_generaterenderer)创建的音频播放流实例。 |
-| [OH_AudioDeviceDescriptor](capi-ohaudio-oh-audiodevicedescriptor.md) \*deviceDescriptor | [in] 选择的音频输出设备。可用设备需从[OH_AudioRoutingManager_GetAvailableDevices](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_getavailabledevices) 返回的设备列表中获取。传入空指针时， 系统会清除上一次选择，并为该音频播放流恢复默认输出设备。 |
+| [OH_AudioDeviceEnhanceManager](capi-ohaudio-oh-audiodeviceenhancemanager.md) \*audioDeviceEnhanceManager | [in] 通过[OH_AudioManager_GetAudioDeviceEnhanceManager()](capi-native-audio-device-enhance-manager-h.md#oh_audiomanager_getaudiodeviceenhancemanager) 获取的音频设备增强管理器实例。 |
+| OH_AudioRenderer \*renderer | [in] 目标音频播放流，是通过[OH_AudioStreamBuilder_GenerateRenderer()](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_generaterenderer)创建的音频播放流实例。 |
+| [OH_AudioDeviceDescriptor](capi-ohaudio-oh-audiodevicedescriptor.md) \*deviceDescriptor | [in] 选择的音频输出设备。可用设备需从[OH_AudioRoutingManager_GetAvailableDevices()](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_getavailabledevices) 返回的设备列表中获取。传入空指针时， 系统会清除上一次选择，并为该音频播放流恢复默认输出设备。 |
 
 **返回值：**
 
@@ -198,9 +198,9 @@ OH_AudioCommon_Result OH_AudioDeviceEnhanceManager_SelectInputDeviceForAudioCapt
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_AudioDeviceEnhanceManager](capi-ohaudio-oh-audiodeviceenhancemanager.md) \*audioDeviceEnhanceManager | [in] 通过[OH_AudioManager_GetAudioDeviceEnhanceManager](capi-native-audio-device-enhance-manager-h.md#oh_audiomanager_getaudiodeviceenhancemanager) 获取的音频设备增强管理器实例。 |
-| OH_AudioCapturer \*capturer | [in] 目标音频录制流，是通过[OH_AudioStreamBuilder_GenerateCapturer](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_generatecapturer)创建的音频录制流实例。 |
-| [OH_AudioDeviceDescriptor](capi-ohaudio-oh-audiodevicedescriptor.md) \*deviceDescriptor | [in] 选择的音频输入设备。可用设备需从[OH_AudioRoutingManager_GetAvailableDevices](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_getavailabledevices) 返回的设备列表中获取。传入空指针时， 系统会清除上一次选择，并为该音频录制流恢复默认输入设备。 |
+| [OH_AudioDeviceEnhanceManager](capi-ohaudio-oh-audiodeviceenhancemanager.md) \*audioDeviceEnhanceManager | [in] 通过[OH_AudioManager_GetAudioDeviceEnhanceManager()](capi-native-audio-device-enhance-manager-h.md#oh_audiomanager_getaudiodeviceenhancemanager) 获取的音频设备增强管理器实例。 |
+| OH_AudioCapturer \*capturer | [in] 目标音频录制流，是通过[OH_AudioStreamBuilder_GenerateCapturer()](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_generatecapturer)创建的音频录制流实例。 |
+| [OH_AudioDeviceDescriptor](capi-ohaudio-oh-audiodevicedescriptor.md) \*deviceDescriptor | [in] 选择的音频输入设备。可用设备需从[OH_AudioRoutingManager_GetAvailableDevices()](capi-native-audio-routing-manager-h.md#oh_audioroutingmanager_getavailabledevices) 返回的设备列表中获取。传入空指针时， 系统会清除上一次选择，并为该音频录制流恢复默认输入设备。 |
 
 **返回值：**
 

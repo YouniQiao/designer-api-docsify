@@ -103,7 +103,7 @@ OH_Crypto_ErrCode OH_CryptoVerify_Create(const char *algoName, OH_CryptoVerify *
 
 **起始版本：** 12
 
-**资源释放：** [OH_CryptoVerify_Destroy](#oh_cryptoverify_destroy)
+**资源释放：** [OH_CryptoVerify_Destroy()](#oh_cryptoverify_destroy)
 
 **参数：**
 
@@ -120,7 +120,7 @@ OH_Crypto_ErrCode OH_CryptoVerify_Create(const char *algoName, OH_CryptoVerify *
 
 **参考：**
 
-[OH_CryptoVerify_Init](capi-crypto-signature-h.md#oh_cryptoverify_init)
+[OH_CryptoVerify_Init()](capi-crypto-signature-h.md#oh_cryptoverify_init)
 
 
 ### OH_CryptoVerify_Init()
@@ -154,9 +154,9 @@ OH_Crypto_ErrCode OH_CryptoVerify_Init(OH_CryptoVerify *ctx, OH_CryptoPubKey *pu
 
 **参考：**
 
-[OH_CryptoVerify_Update](capi-crypto-signature-h.md#oh_cryptoverify_update)
-[OH_CryptoVerify_Final](capi-crypto-signature-h.md#oh_cryptoverify_final)
-[OH_CryptoVerify_Recover](capi-crypto-signature-h.md#oh_cryptoverify_recover)
+[OH_CryptoVerify_Update()](capi-crypto-signature-h.md#oh_cryptoverify_update)
+[OH_CryptoVerify_Final()](capi-crypto-signature-h.md#oh_cryptoverify_final)
+[OH_CryptoVerify_Recover()](capi-crypto-signature-h.md#oh_cryptoverify_recover)
 
 
 ### OH_CryptoVerify_Update()
@@ -190,7 +190,7 @@ OH_Crypto_ErrCode OH_CryptoVerify_Update(OH_CryptoVerify *ctx, Crypto_DataBlob *
 
 **参考：**
 
-[OH_CryptoVerify_Final](capi-crypto-signature-h.md#oh_cryptoverify_final)
+[OH_CryptoVerify_Final()](capi-crypto-signature-h.md#oh_cryptoverify_final)
 
 
 ### OH_CryptoVerify_Final()
@@ -214,7 +214,7 @@ bool OH_CryptoVerify_Final(OH_CryptoVerify *ctx, Crypto_DataBlob *in, Crypto_Dat
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_CryptoVerify](capi-cryptosignatureapi-oh-cryptoverify.md) \*ctx | [in] 验签上下文。不能为NULL。 |
-| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*in | [in] 待验签的数据。如果数据已通过[OH_CryptoVerify_Update](capi-crypto-signature-h.md#oh_cryptoverify_update)接口更新了所有数据，此参数可以为NULL。 |
+| [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*in | [in] 待验签的数据。如果数据已通过[OH_CryptoVerify_Update()](capi-crypto-signature-h.md#oh_cryptoverify_update)接口更新了所有数据，此参数可以为NULL。 |
 | [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*signData | [in] 签名数据。不能为NULL。 |
 
 **返回值：**
@@ -239,7 +239,7 @@ OH_Crypto_ErrCode OH_CryptoVerify_Recover(OH_CryptoVerify *ctx, Crypto_DataBlob 
 
 **起始版本：** 12
 
-**资源释放：** [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**资源释放：** [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **参数：**
 
@@ -329,7 +329,7 @@ OH_Crypto_ErrCode OH_CryptoVerify_GetParam(OH_CryptoVerify *ctx, CryptoSignature
 
 **起始版本：** 12
 
-**资源释放：** [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**资源释放：** [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **参数：**
 
@@ -383,7 +383,7 @@ OH_Crypto_ErrCode OH_CryptoSign_Create(const char *algoName, OH_CryptoSign **sig
 
 **起始版本：** 20
 
-**资源释放：** [OH_CryptoSign_Destroy](#oh_cryptosign_destroy)
+**资源释放：** [OH_CryptoSign_Destroy()](#oh_cryptosign_destroy)
 
 **参数：**
 
@@ -400,7 +400,7 @@ OH_Crypto_ErrCode OH_CryptoSign_Create(const char *algoName, OH_CryptoSign **sig
 
 **参考：**
 
-[OH_CryptoSign_Init](capi-crypto-signature-h.md#oh_cryptosign_init)
+[OH_CryptoSign_Init()](capi-crypto-signature-h.md#oh_cryptosign_init)
 
 
 ### OH_CryptoSign_Init()
@@ -434,8 +434,8 @@ OH_Crypto_ErrCode OH_CryptoSign_Init(OH_CryptoSign *ctx, OH_CryptoPrivKey *privK
 
 **参考：**
 
-[OH_CryptoSign_Update](capi-crypto-signature-h.md#oh_cryptosign_update)
-[OH_CryptoSign_Final](capi-crypto-signature-h.md#oh_cryptosign_final)
+[OH_CryptoSign_Update()](capi-crypto-signature-h.md#oh_cryptosign_update)
+[OH_CryptoSign_Final()](capi-crypto-signature-h.md#oh_cryptosign_final)
 
 
 ### OH_CryptoSign_Update()
@@ -469,7 +469,7 @@ OH_Crypto_ErrCode OH_CryptoSign_Update(OH_CryptoSign *ctx, const Crypto_DataBlob
 
 **参考：**
 
-[OH_CryptoSign_Final](capi-crypto-signature-h.md#oh_cryptosign_final)
+[OH_CryptoSign_Final()](capi-crypto-signature-h.md#oh_cryptosign_final)
 
 
 ### OH_CryptoSign_Final()
@@ -488,14 +488,14 @@ OH_Crypto_ErrCode OH_CryptoSign_Final(OH_CryptoSign *ctx, const Crypto_DataBlob 
 
 **起始版本：** 20
 
-**资源释放：** [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**资源释放：** [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **参数：**
 
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_CryptoSign](capi-cryptosignatureapi-oh-cryptosign.md) \*ctx | [in] 签名上下文。不能为NULL。 |
-| [const Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*in | [in] 待签名的数据。如果数据已通过[OH_CryptoSign_Update](capi-crypto-signature-h.md#oh_cryptosign_update)接口更新了所有数据，此参数可以为NULL。 |
+| [const Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*in | [in] 待签名的数据。如果数据已通过[OH_CryptoSign_Update()](capi-crypto-signature-h.md#oh_cryptosign_update)接口更新了所有数据，此参数可以为NULL。 |
 | [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*out | [out] 指向用于存储签名结果的Crypto_DataBlob结构体的指针。不能为NULL。调用前需将out初始化为{0}，不要预分配out->data内存。 |
 
 **返回值：**
@@ -578,7 +578,7 @@ OH_Crypto_ErrCode OH_CryptoSign_GetParam(OH_CryptoSign *ctx, CryptoSignature_Par
 
 **起始版本：** 20
 
-**资源释放：** [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**资源释放：** [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **参数：**
 
@@ -632,7 +632,7 @@ OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Create(Crypto_DataBlob *eccSignature
 
 **起始版本：** 20
 
-**资源释放：** [OH_CryptoEccSignatureSpec_Destroy](#oh_cryptoeccsignaturespec_destroy)
+**资源释放：** [OH_CryptoEccSignatureSpec_Destroy()](#oh_cryptoeccsignaturespec_destroy)
 
 **参数：**
 
@@ -649,8 +649,8 @@ OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Create(Crypto_DataBlob *eccSignature
 
 **参考：**
 
-[OH_CryptoEccSignatureSpec_GetRAndS](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_getrands)
-[OH_CryptoEccSignatureSpec_SetRAndS](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_setrands)
+[OH_CryptoEccSignatureSpec_GetRAndS()](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_getrands)
+[OH_CryptoEccSignatureSpec_SetRAndS()](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_setrands)
 
 
 ### OH_CryptoEccSignatureSpec_GetRAndS()
@@ -669,7 +669,7 @@ OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_GetRAndS(OH_CryptoEccSignatureSpec *
 
 **起始版本：** 20
 
-**资源释放：** [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**资源释放：** [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **参数：**
 
@@ -717,7 +717,7 @@ OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_SetRAndS(OH_CryptoEccSignatureSpec *
 
 **参考：**
 
-[OH_CryptoEccSignatureSpec_Encode](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_encode)
+[OH_CryptoEccSignatureSpec_Encode()](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_encode)
 
 
 ### OH_CryptoEccSignatureSpec_Encode()
@@ -736,7 +736,7 @@ OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Encode(OH_CryptoEccSignatureSpec *sp
 
 **起始版本：** 20
 
-**资源释放：** [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**资源释放：** [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **参数：**
 
@@ -749,7 +749,7 @@ OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Encode(OH_CryptoEccSignatureSpec *sp
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_Crypto_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | <ul> <li>[CRYPTO_SUCCESS](capi-crypto-common-h.md#oh_crypto_errcode) 操作成功。</li> <li>[CRYPTO_PARAMETER_CHECK_FAILED](capi-crypto-common-h.md#oh_crypto_errcode) spec或out为NULL，或尚未通过[OH_CryptoEccSignatureSpec_SetRAndS](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_setrands)设置r和s值。</li> <li>[CRYPTO_NOT_SUPPORTED](capi-crypto-common-h.md#oh_crypto_errcode) 不支持的操作或算法。</li> <li>[CRYPTO_MEMORY_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) 内存分配失败。</li> <li>[CRYPTO_OPERTION_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) 编码失败。</li> </ul> |
+| [OH_Crypto_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | <ul> <li>[CRYPTO_SUCCESS](capi-crypto-common-h.md#oh_crypto_errcode) 操作成功。</li> <li>[CRYPTO_PARAMETER_CHECK_FAILED](capi-crypto-common-h.md#oh_crypto_errcode) spec或out为NULL，或尚未通过[OH_CryptoEccSignatureSpec_SetRAndS()](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_setrands)设置r和s值。</li> <li>[CRYPTO_NOT_SUPPORTED](capi-crypto-common-h.md#oh_crypto_errcode) 不支持的操作或算法。</li> <li>[CRYPTO_MEMORY_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) 内存分配失败。</li> <li>[CRYPTO_OPERTION_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) 编码失败。</li> </ul> |
 
 ### OH_CryptoEccSignatureSpec_Destroy()
 

@@ -42,7 +42,7 @@ Provides the capability of obtaining resources in the resource management native
 | [ResourceManager_ErrorCode OH_ResourceManager_GetLocalesData(const NativeResourceManager \*mgr, char \*\*\*resultValue, uint32_t \*resultLen, bool includeSystem)](#oh_resourcemanager_getlocalesdata) | Obtains the list of languages supported by an application. |
 | [ResourceManager_ErrorCode OH_ResourceManager_GetConfiguration(const NativeResourceManager \*mgr, ResourceManager_Configuration \*configuration)](#oh_resourcemanager_getconfiguration) | Obtains the configuration information of a device, such as the screen orientation, language and region, device type, screen density, and color mode.(Deprecated) |
 | [ResourceManager_ErrorCode OH_ResourceManager_GetResourceConfiguration(const NativeResourceManager \*mgr, ResourceManager_Configuration \*configuration)](#oh_resourcemanager_getresourceconfiguration) | Obtains the configuration information of a device, such as the screen orientation, language and region, device type, screen density, and color mode. |
-| [ResourceManager_ErrorCode OH_ResourceManager_ReleaseConfiguration(ResourceManager_Configuration \*configuration)](#oh_resourcemanager_releaseconfiguration) | Releases the memory requested through the [OH_ResourceManager_GetConfiguration](capi-ohresmgr-h.md#oh_resourcemanager_getconfiguration) or [OH_ResourceManager_GetResourceConfiguration](capi-ohresmgr-h.md#oh_resourcemanager_getresourceconfiguration) function. |
+| [ResourceManager_ErrorCode OH_ResourceManager_ReleaseConfiguration(ResourceManager_Configuration \*configuration)](#oh_resourcemanager_releaseconfiguration) | Releases the memory requested through the [OH_ResourceManager_GetConfiguration()](capi-ohresmgr-h.md#oh_resourcemanager_getconfiguration) or [OH_ResourceManager_GetResourceConfiguration()](capi-ohresmgr-h.md#oh_resourcemanager_getresourceconfiguration) function. |
 | [ResourceManager_ErrorCode OH_ResourceManager_GetString(const NativeResourceManager \*mgr, uint32_t resId, char \*\*resultValue, ...)](#oh_resourcemanager_getstring) | Obtains a plain or formatted string based on the specified resource ID. |
 | [ResourceManager_ErrorCode OH_ResourceManager_GetStringByName(const NativeResourceManager \*mgr, const char \*resName, char \*\*resultValue, ...)](#oh_resourcemanager_getstringbyname) | Obtains a plain or formatted string based on the specified resource name. |
 | [ResourceManager_ErrorCode OH_ResourceManager_GetStringArray(const NativeResourceManager \*mgr, uint32_t resId, char \*\*\*resultValue, uint32_t \*resultLen)](#oh_resourcemanager_getstringarray) | Obtains the string array based on the specified resource ID. |
@@ -89,7 +89,7 @@ Obtains the Base64-encoded string of the media resource by the specified resourc
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | uint32_t resId | Input parameter. Resource ID. |
 | char \*\*resultValue | Output parameter. Pointer to the Base64-encoded string, which is allocated by **malloc()** and must be released via **free()** after use. |
 | uint64_t \*resultLen | Output parameter. Length of the Base64 string, in bytes. |
@@ -121,7 +121,7 @@ Obtains the Base64-encoded string of the media resource by the specified resourc
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | uint32_t resId | Input parameter. Resource ID. |
 | char \*\*resultValue | Output parameter. Pointer to the Base64-encoded string, which is allocated by **malloc()** and must be released via **free()** after use. |
 | uint64_t \*resultLen | Output parameter. Length of the Base64 string, in bytes. |
@@ -155,7 +155,7 @@ Obtains the Base64-encoded string of the media resource by the specified resourc
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | const char \*resName | Input parameter. Resource name. |
 | char \*\*resultValue | Output parameter. Pointer to the Base64-encoded string, which is allocated by **malloc()** and must be released via **free()** after use. |
 | uint64_t \*resultLen | Output parameter. Length of the Base64 string, in bytes. |
@@ -187,7 +187,7 @@ Obtains the Base64-encoded string of the media resource by the specified resourc
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | const char \*resName | Input parameter. Resource name. |
 | char \*\*resultValue | Output parameter. Pointer to the Base64-encoded string, which is allocated by **malloc()** and must be released via **free()** after use. |
 | uint64_t \*resultLen | Output parameter. Length of the Base64 string, in bytes. |
@@ -221,7 +221,7 @@ Obtains the binary data of the media resource by the specified resource ID and s
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | uint32_t resId | Input parameter. Resource ID. |
 | uint8_t \*\*resultValue | Output parameter. Pointer to the media data, which is allocated by **malloc()** and must be released via **free()** after use. |
 | uint64_t \*resultLen | Output parameter. Data length, in bytes. |
@@ -253,7 +253,7 @@ Obtains the binary data of the media resource by the specified resource ID and s
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | uint32_t resId | Input parameter. Resource ID. |
 | uint8_t \*\*resultValue | Output parameter. Pointer to the media data, which is allocated by **malloc()** and must be released via **free()** after use. |
 | uint64_t \*resultLen | Output parameter. Data length, in bytes. |
@@ -287,7 +287,7 @@ Obtains the binary data of the media resource by the specified resource name and
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | const char \*resName | Input parameter. Resource name. |
 | uint8_t \*\*resultValue | Output parameter. Pointer to the media data, which is allocated by **malloc()** and must be released via **free()** after use. |
 | uint64_t \*resultLen | Output parameter. Data length, in bytes. |
@@ -319,7 +319,7 @@ Obtains the binary data of the media resource by the specified resource name and
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | const char \*resName | Input parameter. Resource name. |
 | uint8_t \*\*resultValue | Output parameter. Pointer to the media data, which is allocated by **malloc()** and must be released via **free()** after use. |
 | uint64_t \*resultLen | Output parameter. Data length, in bytes. |
@@ -353,7 +353,7 @@ Obtains the DrawableDescriptor object of the icon resource by the specified reso
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | uint32_t resId | Input parameter. Resource ID. |
 | [ArkUI_DrawableDescriptor](../../apis-arkui/c-apis/capi-arkui-nativemodule-arkui-drawabledescriptor.md) \*\*drawableDescriptor | Output parameter. Pointer to the DrawableDescriptor object. |
 | uint32_t type = 0 | Input parameter, which is optional. Screen density. For details about the value range, see [ScreenDensity](capi-resmgr-common-h.md#screendensity). The default value is **0**, indicating that the current system screen density is used. |
@@ -385,7 +385,7 @@ Obtains the DrawableDescriptor object of the icon resource by the specified reso
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | uint32_t resId | Input parameter. Resource ID. |
 | [ArkUI_DrawableDescriptor](../../apis-arkui/c-apis/capi-arkui-nativemodule-arkui-drawabledescriptor.md) \*\*drawableDescriptor | Output parameter. Pointer to the DrawableDescriptor object. |
 | uint32_t density | Input parameter. Screen density. For details about the value range, see [ScreenDensity](capi-resmgr-common-h.md#screendensity). The value **0** indicates that the current system screen density is used. If no specific density is required, set this parameter to **0**. |
@@ -419,7 +419,7 @@ Obtains the DrawableDescriptor object of the icon resource by the specified reso
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | const char \*resName | Input parameter. Resource name. |
 | [ArkUI_DrawableDescriptor](../../apis-arkui/c-apis/capi-arkui-nativemodule-arkui-drawabledescriptor.md) \*\*drawableDescriptor | Output parameter. Pointer to the DrawableDescriptor object. |
 | uint32_t type = 0 | Input parameter, which is optional. Screen density. For details about the value range, see [ScreenDensity](capi-resmgr-common-h.md#screendensity). The default value is **0**, indicating that the current system screen density is used. |
@@ -451,7 +451,7 @@ Obtains the DrawableDescriptor object of the icon resource by the specified reso
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | const char \*resName | Input parameter. Resource name. |
 | [ArkUI_DrawableDescriptor](../../apis-arkui/c-apis/capi-arkui-nativemodule-arkui-drawabledescriptor.md) \*\*drawableDescriptor | Output parameter. Pointer to the DrawableDescriptor object. |
 | uint32_t density | Input parameter. Screen density. For details about the value range, see [ScreenDensity](capi-resmgr-common-h.md#screendensity). The value **0** indicates that the current system screen density is used. If no specific density is required, set this parameter to **0**. |
@@ -483,7 +483,7 @@ Obtains the Unicode encoding of the symbol icon corresponding to the specified r
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | uint32_t resId | Input parameter. Resource ID. |
 | uint32_t \*resultValue | Output parameter. Unicode encoding of the symbol icon. |
 
@@ -513,7 +513,7 @@ Obtains the Unicode encoding of the symbol icon corresponding to the specified r
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | const char \*resName | Input parameter. Resource name. |
 | uint32_t \*resultValue | Output parameter. Unicode encoding of the symbol icon. |
 
@@ -545,8 +545,8 @@ Obtains the list of languages supported by an application.
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
-| char \*\*\*resultValue | Output parameter. Pointer to the language list array. The memory is allocated by this function and must be released through [OH_ResourceManager_ReleaseStringArray](capi-ohresmgr-h.md#oh_resourcemanager_releasestringarray) after use. |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| char \*\*\*resultValue | Output parameter. Pointer to the language list array. The memory is allocated by this function and must be released through [OH_ResourceManager_ReleaseStringArray()](capi-ohresmgr-h.md#oh_resourcemanager_releasestringarray) after use. |
 | uint32_t \*resultLen | Output parameter. Length of the language list. |
 | bool includeSystem = false | Input parameter, which is optional.This parameter indicates whether to include system resources. The value **true** indicates yes, and the value **false** indicates no. The default value is **false**. <br>When the system resource manager object is used to obtain the language list, the system resource language list is returned. |
 
@@ -576,8 +576,8 @@ Obtains the list of languages supported by an application.
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
-| char \*\*\*resultValue | Output parameter. Pointer to the language list array. The memory is allocated by this function and must be released through [OH_ResourceManager_ReleaseStringArray](capi-ohresmgr-h.md#oh_resourcemanager_releasestringarray) after use. |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| char \*\*\*resultValue | Output parameter. Pointer to the language list array. The memory is allocated by this function and must be released through [OH_ResourceManager_ReleaseStringArray()](capi-ohresmgr-h.md#oh_resourcemanager_releasestringarray) after use. |
 | uint32_t \*resultLen | Output parameter. Length of the language list. |
 | bool includeSystem | Input parameter. This parameter indicates whether to include system resources. The value **true** indicates yes, and the value **false** indicates no. <br>When the system resource manager object is used to obtain the language list, the system resource language list is returned. |
 
@@ -605,14 +605,14 @@ Obtains the configuration information of a device, such as the screen orientatio
 
 **Deprecated**: 20
 
-**Replaced by**: [OH_ResourceManager_GetResourceConfiguration](capi-ohresmgr-h.md#oh_resourcemanager_getresourceconfiguration)
+**Replaced by**: [OH_ResourceManager_GetResourceConfiguration()](capi-ohresmgr-h.md#oh_resourcemanager_getresourceconfiguration)
 
 **Parameters**:
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
-| [ResourceManager_Configuration](capi-resourcemanager-resourcemanager-configuration.md) \*configuration | Output parameter. Device configuration information, where **screenDensity** is the device screen density (in dpi) divided by 160 and rounded to an integer. <br>The memory for the locale string in **configuration** is allocated by this function, and must be released through [OH_ResourceManager_ReleaseConfiguration](capi-ohresmgr-h.md#oh_resourcemanager_releaseconfiguration) after use. If the memory for **configuration** is allocated by **malloc()**, it must be released via **free()**. |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [ResourceManager_Configuration](capi-resourcemanager-resourcemanager-configuration.md) \*configuration | Output parameter. Device configuration information, where **screenDensity** is the device screen density (in dpi) divided by 160 and rounded to an integer. <br>The memory for the locale string in **configuration** is allocated by this function, and must be released through [OH_ResourceManager_ReleaseConfiguration()](capi-ohresmgr-h.md#oh_resourcemanager_releaseconfiguration) after use. If the memory for **configuration** is allocated by **malloc()**, it must be released via **free()**. |
 
 **Returns**:
 
@@ -640,7 +640,7 @@ Obtains the configuration information of a device, such as the screen orientatio
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Indicates the pointer to [NativeResourceManager](capi-rawfile-nativeresourcemanager.md) [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Indicates the pointer to [NativeResourceManager](capi-rawfile-nativeresourcemanager.md) [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | [ResourceManager_Configuration](capi-resourcemanager-resourcemanager-configuration.md) \*configuration | the result write to ResourceManager_Configuration. |
 
 **Returns**:
@@ -657,7 +657,7 @@ ResourceManager_ErrorCode OH_ResourceManager_ReleaseConfiguration(ResourceManage
 
 **Description**
 
-Releases the memory requested through the [OH_ResourceManager_GetConfiguration](capi-ohresmgr-h.md#oh_resourcemanager_getconfiguration) or [OH_ResourceManager_GetResourceConfiguration](capi-ohresmgr-h.md#oh_resourcemanager_getresourceconfiguration) function.
+Releases the memory requested through the [OH_ResourceManager_GetConfiguration()](capi-ohresmgr-h.md#oh_resourcemanager_getconfiguration) or [OH_ResourceManager_GetResourceConfiguration()](capi-ohresmgr-h.md#oh_resourcemanager_getresourceconfiguration) function.
 
 <!--Device-ResourceManager_ErrorCode OH_ResourceManager_ReleaseConfiguration(ResourceManager_Configuration *configuration)--><!--Device-ResourceManager_ErrorCode OH_ResourceManager_ReleaseConfiguration(ResourceManager_Configuration *configuration)-End-->
 
@@ -697,7 +697,7 @@ Obtains a plain or formatted string based on the specified resource ID.
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | uint32_t resId | Input parameter. Resource ID. |
 | char \*\*resultValue | Output parameter. Pointer to the string, which is allocated by **malloc()** and must be released via **free()** after use. |
 | [](capi-ohresmgr-h.md#).[](capi-ohresmgr-h.md#).[](capi-ohresmgr-h.md#).[](capi-ohresmgr-h.md#) | Input parameter, which is optional. Variable parameter list, which is used for string formatting. The following types are supported: const char*, int, and float. <br>You do not need to set this parameter when obtaining a plain string. This parameter is mandatory to obtain a formatted string. The variable parameters must be passed in the order corresponding to the placeholders in the string. The number and types of the parameters must match the placeholders in the string. For example, if the string contains three placeholders %d, %s, and %f, the API should be called as follows: **OH_ResourceManager_GetString(mgr, resId, resultValue, 10, "format", 10.10)**. |
@@ -728,7 +728,7 @@ Obtains a plain or formatted string based on the specified resource name.
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | const char \*resName | Input parameter. Resource name. |
 | char \*\*resultValue | Output parameter. Pointer to the string, which is allocated by **malloc()** and must be released via **free()** after use. |
 | [](capi-ohresmgr-h.md#).[](capi-ohresmgr-h.md#).[](capi-ohresmgr-h.md#).[](capi-ohresmgr-h.md#) | Input parameter, which is optional. Variable parameter list, which is used for string formatting. The following types are supported: const char*, int, and float. <br>You do not need to set this parameter when obtaining a plain string. This parameter is mandatory to obtain a formatted string. The variable parameters must be passed in the order corresponding to the placeholders in the string. The number and types of the parameters must match the placeholders in the string. For example, if the string contains three placeholders %d, %s, and %f, the API should be called as follows: **OH_ResourceManager_GetStringByName(mgr, resName, resultValue, 10, "format", 10.10)**. |
@@ -759,9 +759,9 @@ Obtains the string array based on the specified resource ID.
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | uint32_t resId | Input parameter. Resource ID. |
-| char \*\*\*resultValue | Output parameter. Pointer to the string array. The memory is allocated by this function and must be released through [OH_ResourceManager_ReleaseStringArray](capi-ohresmgr-h.md#oh_resourcemanager_releasestringarray) after use. |
+| char \*\*\*resultValue | Output parameter. Pointer to the string array. The memory is allocated by this function and must be released through [OH_ResourceManager_ReleaseStringArray()](capi-ohresmgr-h.md#oh_resourcemanager_releasestringarray) after use. |
 | uint32_t \*resultLen | Output parameter. Length of the string array. |
 
 **Returns**:
@@ -790,9 +790,9 @@ Obtains the string array based on the specified resource name.
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | const char \*resName | Input parameter. Resource name. |
-| char \*\*\*resultValue | Output parameter. Pointer to the string array. The memory is allocated by this function and must be released through [OH_ResourceManager_ReleaseStringArray](capi-ohresmgr-h.md#oh_resourcemanager_releasestringarray) after use. |
+| char \*\*\*resultValue | Output parameter. Pointer to the string array. The memory is allocated by this function and must be released through [OH_ResourceManager_ReleaseStringArray()](capi-ohresmgr-h.md#oh_resourcemanager_releasestringarray) after use. |
 | uint32_t \*resultLen | Output parameter. Length of the string array. |
 
 **Returns**:
@@ -848,13 +848,13 @@ Obtains the plural string based on the specified resource ID. <br>The Chinese la
 
 **Deprecated**: 16
 
-**Replaced by**: [OH_ResourceManager_GetIntPluralString](capi-ohresmgr-h.md#oh_resourcemanager_getintpluralstring)
+**Replaced by**: [OH_ResourceManager_GetIntPluralString()](capi-ohresmgr-h.md#oh_resourcemanager_getintpluralstring)
 
 **Parameters**:
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | uint32_t resId | Input parameter. Resource ID. |
 | uint32_t num | Input parameter. Quantity value, which is used to obtain the corresponding plural string based on the plural rules of the current language. |
 | char \*\*resultValue | Output parameter. Pointer to the string. The memory is allocated by **malloc()**, and must be released via **free()**. |
@@ -883,13 +883,13 @@ Obtains the plural string based on the specified resource name. <br>The Chinese 
 
 **Deprecated**: 16
 
-**Replaced by**: [OH_ResourceManager_GetIntPluralStringByName](capi-ohresmgr-h.md#oh_resourcemanager_getintpluralstringbyname)
+**Replaced by**: [OH_ResourceManager_GetIntPluralStringByName()](capi-ohresmgr-h.md#oh_resourcemanager_getintpluralstringbyname)
 
 **Parameters**:
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | const char \*resName | Input parameter. Resource name. |
 | uint32_t num | Input parameter. Quantity value, which is used to obtain the corresponding plural string based on the plural rules of the current language. |
 | char \*\*resultValue | Output parameter. Pointer to the string. The memory is allocated by **malloc()**, and must be released via **free()**. |
@@ -920,7 +920,7 @@ Obtains the corresponding plural string and formats it based on the specified re
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | uint32_t resId | Input parameter. Resource ID. |
 | uint32_t num | Input parameter. Quantity value (integer), which is used to obtain the corresponding plural string based on the plural rules of the current language. |
 | char \*\*resultValue | Output parameter. Pointer to the string. The memory is allocated by **malloc()**, and must be released via **free()**. |
@@ -952,7 +952,7 @@ Obtains the corresponding plural string and formats it based on the specified re
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | const char \*resName | Input parameter. Resource name. |
 | uint32_t num | Input parameter. Quantity value (integer), which is used to obtain the corresponding plural string based on the plural rules of the current language. |
 | char \*\*resultValue | Output parameter. Pointer to the string. The memory is allocated by **malloc()**, and must be released via **free()**. |
@@ -984,7 +984,7 @@ Obtains the corresponding plural string and formats it based on the specified re
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | uint32_t resId | Input parameter. Resource ID. |
 | double num | Input parameter. Quantity value (floating-point), which is used to obtain the corresponding plural string based on the plural rules of the current language. |
 | char \*\*resultValue | Output parameter. Pointer to the string. The memory is allocated by **malloc()**, and must be released via **free()**. |
@@ -1016,7 +1016,7 @@ Obtains the corresponding plural string and formats it based on the specified re
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | const char \*resName | Input parameter. Resource name. |
 | double num | Input parameter. Quantity value (floating-point), which is used to obtain the corresponding plural string based on the plural rules of the current language. |
 | char \*\*resultValue | Output parameter. Pointer to the string. The memory is allocated by **malloc()**, and must be released via **free()**. |
@@ -1048,7 +1048,7 @@ Obtains the color resource value based on the specified resource ID.
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | uint32_t resId | Input parameter. Resource ID. |
 | uint32_t \*resultValue | Output parameter. Color resource value. |
 
@@ -1078,7 +1078,7 @@ Obtains the color resource value based on the specified resource name.
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | const char \*resName | Input parameter. Resource name. |
 | uint32_t \*resultValue | Output parameter. Color resource value. |
 
@@ -1108,7 +1108,7 @@ Obtains the integer resource value based on the specified resource ID.
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | uint32_t resId | Input parameter. Resource ID. |
 | int \*resultValue | Output parameter. Integer resource value. |
 
@@ -1138,7 +1138,7 @@ Obtains the integer resource value based on the specified resource name.
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | const char \*resName | Input parameter. Resource name. |
 | int \*resultValue | Output parameter. Integer resource value. |
 
@@ -1168,7 +1168,7 @@ Obtains the floating-point resource value based on the specified resource ID.
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | uint32_t resId | Input parameter. Resource ID. |
 | float \*resultValue | Output parameter. Floating-point resource value. |
 
@@ -1198,7 +1198,7 @@ Obtains the floating-point resource value based on the specified resource name.
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | const char \*resName | Input parameter. Resource name. |
 | float \*resultValue | Output parameter. Floating-point resource value. |
 
@@ -1228,7 +1228,7 @@ Obtains the Boolean resource value based on the specified resource ID.
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | uint32_t resId | Input parameter. Resource ID. |
 | bool \*resultValue | Output parameter. Boolean resource value. |
 
@@ -1258,7 +1258,7 @@ Obtains the Boolean resource value based on the specified resource name.
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | const char \*resName | Input parameter. Resource name. |
 | bool \*resultValue | Output parameter. Boolean resource value. |
 
@@ -1288,7 +1288,7 @@ Dynamically loads overlay resources during application runtime to implement them
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | const char \*path | Input parameter. Absolute path of the HSP or HAP resource package to be loaded. |
 
 **Returns**:
@@ -1317,7 +1317,7 @@ Removes the specified overlay resource during application runtime and restores t
 
 | Parameter | Description |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | Input parameter. Pointer to the NativeResourceManager object. The pointer is obtained through [OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager). |
 | const char \*path | Input parameter. Absolute path of the HSP or HAP resource package to be removed. |
 
 **Returns**:

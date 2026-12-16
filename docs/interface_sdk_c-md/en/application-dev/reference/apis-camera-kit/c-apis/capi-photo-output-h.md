@@ -56,7 +56,7 @@ The file declares the photo output concepts.
 | [Camera_ErrorCode OH_PhotoOutput_UnregisterPhotoAvailableCallback(Camera_PhotoOutput\* photoOutput, OH_PhotoOutput_PhotoAvailable callback)](#oh_photooutput_unregisterphotoavailablecallback) | - | Unregisters the callback used to listen for photo availability events. |
 | [Camera_ErrorCode OH_PhotoOutput_RegisterPhotoAssetAvailableCallback(Camera_PhotoOutput\* photoOutput, OH_PhotoOutput_PhotoAssetAvailable callback)](#oh_photooutput_registerphotoassetavailablecallback) | - | Registers a callback to listen for photo asset availability events. |
 | [Camera_ErrorCode OH_PhotoOutput_UnregisterPhotoAssetAvailableCallback(Camera_PhotoOutput\* photoOutput, OH_PhotoOutput_PhotoAssetAvailable callback)](#oh_photooutput_unregisterphotoassetavailablecallback) | - | Unregisters the callback used to listen for photo asset availability events. |
-| [Camera_ErrorCode OH_PhotoOutput_Capture(Camera_PhotoOutput\* photoOutput)](#oh_photooutput_capture) | - | Captures a photo. This function must be called in prior to [OH_PreviewOutput_Release](capi-preview-output-h.md#oh_previewoutput_release). Otherwise, photo capture fails. |
+| [Camera_ErrorCode OH_PhotoOutput_Capture(Camera_PhotoOutput\* photoOutput)](#oh_photooutput_capture) | - | Captures a photo. This function must be called in prior to [OH_PreviewOutput_Release()](capi-preview-output-h.md#oh_previewoutput_release). Otherwise, photo capture fails. |
 | [Camera_ErrorCode OH_PhotoOutput_Capture_WithCaptureSetting(Camera_PhotoOutput\* photoOutput, Camera_PhotoCaptureSetting setting)](#oh_photooutput_capture_withcapturesetting) | - | Captures a photo with photographing parameters. |
 | [Camera_ErrorCode OH_PhotoOutput_Release(Camera_PhotoOutput\* photoOutput)](#oh_photooutput_release) | - | Releases a PhotoOutput instance. |
 | [Camera_ErrorCode OH_PhotoOutput_IsMirrorSupported(Camera_PhotoOutput\* photoOutput, bool\* isSupported)](#oh_photooutput_ismirrorsupported) | - | Checks whether mirroring is supported. |
@@ -68,7 +68,7 @@ The file declares the photo output concepts.
 | [Camera_ErrorCode OH_PhotoOutput_IsPhotoQualityPrioritizationSupported(Camera_PhotoOutput\* photoOutput, Camera_PhotoQualityPrioritization qualityPrioritization, bool\* isSupported)](#oh_photooutput_isphotoqualityprioritizationsupported) | - | Checks whether the specified photo quality prioritization strategy is supported. |
 | [Camera_ErrorCode OH_PhotoOutput_SetPhotoQualityPrioritization(Camera_PhotoOutput\* photoOutput, Camera_PhotoQualityPrioritization qualityPrioritization)](#oh_photooutput_setphotoqualityprioritization) | - | Sets the photo quality prioritization strategy. |
 | [Camera_ErrorCode OH_PhotoOutput_Capture_WithCaptureSettingExt(Camera_PhotoOutput\* photoOutput, OH_Camera_PhotoCaptureSettingExt\* setting)](#oh_photooutput_capture_withcapturesettingext) | - | Captures a photo with photo capture setting extension. |
-| [Camera_ErrorCode OH_PhotoOutput_CreatePhotoCaptureSettingExt(Camera_PhotoOutput\* photoOutput, OH_Camera_PhotoCaptureSettingExt\*\* setting)](#oh_photooutput_createphotocapturesettingext) | - | Creates a **OH_Camera_PhotoCaptureSettingExt** instance. Release the photo capture setting ext memory by calling [OH_PhotoOutput_DestroyPhotoCaptureSettingExt](capi-photo-output-h.md#oh_photooutput_destroyphotocapturesettingext). |
+| [Camera_ErrorCode OH_PhotoOutput_CreatePhotoCaptureSettingExt(Camera_PhotoOutput\* photoOutput, OH_Camera_PhotoCaptureSettingExt\*\* setting)](#oh_photooutput_createphotocapturesettingext) | - | Creates a **OH_Camera_PhotoCaptureSettingExt** instance. Release the photo capture setting ext memory by calling [OH_PhotoOutput_DestroyPhotoCaptureSettingExt()](capi-photo-output-h.md#oh_photooutput_destroyphotocapturesettingext). |
 | [Camera_ErrorCode OH_PhotoCaptureSettingExt_SetCompressionQuality(OH_Camera_PhotoCaptureSettingExt\* photoCaptureSettingExt, uint8_t compressionQuality)](#oh_photocapturesettingext_setcompressionquality) | - | Sets the image compression quality for the photo capture extension configuration. |
 | [Camera_ErrorCode OH_PhotoCaptureSettingExt_SetImageRotation(OH_Camera_PhotoCaptureSettingExt\* photoCaptureSettingExt, Camera_ImageRotation rotation)](#oh_photocapturesettingext_setimagerotation) | - | Sets the image rotation for the photo capture extension configuration. |
 | [Camera_ErrorCode OH_PhotoCaptureSettingExt_SetMirror(OH_Camera_PhotoCaptureSettingExt\* photoCaptureSettingExt, bool mirror)](#oh_photocapturesettingext_setmirror) | - | Sets the image mirror for the photo capture extension configuration. |
@@ -79,11 +79,11 @@ The file declares the photo output concepts.
 | [Camera_ErrorCode OH_PhotoOutput_IsAutoAuxiliaryPhotoDeliverySupported(const Camera_PhotoOutput\* photoOutput, OH_Camera_AuxiliaryPhotoType auxPhotoType, bool\* isSupported)](#oh_photooutput_isautoauxiliaryphotodeliverysupported) | - | Check if the automatic auxiliary photo delivery is supported. |
 | [Camera_ErrorCode OH_PhotoOutput_SetAutoAuxiliaryPhotosDeliveryEnabled(Camera_PhotoOutput\* photoOutput, const OH_Camera_AuxiliaryPhotoType\* auxPhotoTypes, uint32_t size, bool enable)](#oh_photooutput_setautoauxiliaryphotosdeliveryenabled) | - | Enable or disable auto auxiliary photo delivery. |
 | [Camera_ErrorCode OH_PhotoOutput_IsC2PASignatureSupported(const Camera_PhotoOutput\* photoOutput, bool\* isSupported)](#oh_photooutput_isc2pasignaturesupported) | - | Checks whether C2PA signature is supported. |
-| [OH_Camera_C2PASignatureConfig\* OH_Camera_C2PASignatureConfig_Create(void)](#oh_camera_c2pasignatureconfig_create) | - | Creates an [OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md) instance. Release the C2PA signature configuration by calling [OH_Camera_C2PASignatureConfig_Destroy](capi-photo-output-h.md#oh_camera_c2pasignatureconfig_destroy). |
+| [OH_Camera_C2PASignatureConfig\* OH_Camera_C2PASignatureConfig_Create(void)](#oh_camera_c2pasignatureconfig_create) | - | Creates an [OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md) instance. Release the C2PA signature configuration by calling [OH_Camera_C2PASignatureConfig_Destroy()](capi-photo-output-h.md#oh_camera_c2pasignatureconfig_destroy). |
 | [void OH_Camera_C2PASignatureConfig_Destroy(OH_Camera_C2PASignatureConfig\* config)](#oh_camera_c2pasignatureconfig_destroy) | - | Destroys an [OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md) instance. |
 | [Camera_ErrorCode OH_Camera_C2PASignatureConfig_SetAuthorName(OH_Camera_C2PASignatureConfig\* config, const char\* authorName)](#oh_camera_c2pasignatureconfig_setauthorname) | - | Sets the author name for the C2PA signature configuration. |
 | [Camera_ErrorCode OH_Camera_C2PASignatureConfig_SetAuthorID(OH_Camera_C2PASignatureConfig\* config, const char\* authorID)](#oh_camera_c2pasignatureconfig_setauthorid) | - | Sets the author ID for the C2PA signature configuration. |
-| [Camera_ErrorCode OH_PhotoOutput_ConfigureC2PASignature(Camera_PhotoOutput\* photoOutput, bool enableC2PA, OH_Camera_C2PASignatureConfig\* config)](#oh_photooutput_configurec2pasignature) | - | Configures the C2PA signature settings. This function enables or disables C2PA signature and optionally sets the author information for the C2PA signature.<br> Before calling this function, check whether C2PA signature is supported by calling [OH_PhotoOutput_IsC2PASignatureSupported](capi-photo-output-h.md#oh_photooutput_isc2pasignaturesupported). |
+| [Camera_ErrorCode OH_PhotoOutput_ConfigureC2PASignature(Camera_PhotoOutput\* photoOutput, bool enableC2PA, OH_Camera_C2PASignatureConfig\* config)](#oh_photooutput_configurec2pasignature) | - | Configures the C2PA signature settings. This function enables or disables C2PA signature and optionally sets the author information for the C2PA signature.<br> Before calling this function, check whether C2PA signature is supported by calling [OH_PhotoOutput_IsC2PASignatureSupported()](capi-photo-output-h.md#oh_photooutput_isc2pasignaturesupported). |
 
 ## Function description
 
@@ -874,7 +874,7 @@ Camera_ErrorCode OH_PhotoOutput_Capture(Camera_PhotoOutput* photoOutput)
 
 **Description**
 
-Captures a photo. This function must be called in prior to [OH_PreviewOutput_Release](capi-preview-output-h.md#oh_previewoutput_release). Otherwise, photo capture fails.
+Captures a photo. This function must be called in prior to [OH_PreviewOutput_Release()](capi-preview-output-h.md#oh_previewoutput_release). Otherwise, photo capture fails.
 
 <!--Device-Camera_ErrorCode OH_PhotoOutput_Capture(Camera_PhotoOutput* photoOutput)--><!--Device-Camera_ErrorCode OH_PhotoOutput_Capture(Camera_PhotoOutput* photoOutput)-End-->
 
@@ -1220,7 +1220,7 @@ Camera_ErrorCode OH_PhotoOutput_CreatePhotoCaptureSettingExt(Camera_PhotoOutput*
 
 **Description**
 
-Creates a **OH_Camera_PhotoCaptureSettingExt** instance. Release the photo capture setting ext memory by calling [OH_PhotoOutput_DestroyPhotoCaptureSettingExt](capi-photo-output-h.md#oh_photooutput_destroyphotocapturesettingext).
+Creates a **OH_Camera_PhotoCaptureSettingExt** instance. Release the photo capture setting ext memory by calling [OH_PhotoOutput_DestroyPhotoCaptureSettingExt()](capi-photo-output-h.md#oh_photooutput_destroyphotocapturesettingext).
 
 <!--Device-Camera_ErrorCode OH_PhotoOutput_CreatePhotoCaptureSettingExt(Camera_PhotoOutput* photoOutput, OH_Camera_PhotoCaptureSettingExt** setting)--><!--Device-Camera_ErrorCode OH_PhotoOutput_CreatePhotoCaptureSettingExt(Camera_PhotoOutput* photoOutput, OH_Camera_PhotoCaptureSettingExt** setting)-End-->
 
@@ -1540,7 +1540,7 @@ OH_Camera_C2PASignatureConfig* OH_Camera_C2PASignatureConfig_Create(void)
 
 **Description**
 
-Creates an [OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md) instance. Release the C2PA signature configuration by calling [OH_Camera_C2PASignatureConfig_Destroy](capi-photo-output-h.md#oh_camera_c2pasignatureconfig_destroy).
+Creates an [OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md) instance. Release the C2PA signature configuration by calling [OH_Camera_C2PASignatureConfig_Destroy()](capi-photo-output-h.md#oh_camera_c2pasignatureconfig_destroy).
 
 <!--Device-OH_Camera_C2PASignatureConfig* OH_Camera_C2PASignatureConfig_Create(void)--><!--Device-OH_Camera_C2PASignatureConfig* OH_Camera_C2PASignatureConfig_Create(void)-End-->
 
@@ -1644,7 +1644,7 @@ Camera_ErrorCode OH_PhotoOutput_ConfigureC2PASignature(Camera_PhotoOutput* photo
 
 **Description**
 
-Configures the C2PA signature settings. This function enables or disables C2PA signature and optionally sets the author information for the C2PA signature.<br> Before calling this function, check whether C2PA signature is supported by calling [OH_PhotoOutput_IsC2PASignatureSupported](capi-photo-output-h.md#oh_photooutput_isc2pasignaturesupported).
+Configures the C2PA signature settings. This function enables or disables C2PA signature and optionally sets the author information for the C2PA signature.<br> Before calling this function, check whether C2PA signature is supported by calling [OH_PhotoOutput_IsC2PASignatureSupported()](capi-photo-output-h.md#oh_photooutput_isc2pasignaturesupported).
 
 <!--Device-Camera_ErrorCode OH_PhotoOutput_ConfigureC2PASignature(Camera_PhotoOutput* photoOutput, bool enableC2PA, OH_Camera_C2PASignatureConfig* config)--><!--Device-Camera_ErrorCode OH_PhotoOutput_ConfigureC2PASignature(Camera_PhotoOutput* photoOutput, bool enableC2PA, OH_Camera_C2PASignatureConfig* config)-End-->
 

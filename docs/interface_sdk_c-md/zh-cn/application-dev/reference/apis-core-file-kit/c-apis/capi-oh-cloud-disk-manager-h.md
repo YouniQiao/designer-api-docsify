@@ -771,7 +771,7 @@ CloudDisk_ErrorCode OH_CloudDisk_RegisterCallbackTable(const CloudDisk_SyncFolde
 
 **参考：**
 
-[OH_CloudDisk_UnregisterCallbackTable](capi-oh-cloud-disk-manager-h.md#oh_clouddisk_unregistercallbacktable)
+[OH_CloudDisk_UnregisterCallbackTable()](capi-oh-cloud-disk-manager-h.md#oh_clouddisk_unregistercallbacktable)
 
 
 ### OH_CloudDisk_UnregisterCallbackTable()

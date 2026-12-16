@@ -57,8 +57,8 @@ int32_t OH_Vibrator_PlayVibration(int32_t duration, Vibrator_Attribute attribute
 
 **参考：**
 
-[OH_Vibrator_Cancel](capi-vibrator-h.md#oh_vibrator_cancel) 停止当前正在进行的振动。
-[OH_Vibrator_PlayVibrationCustom](capi-vibrator-h.md#oh_vibrator_playvibrationcustom) 播放自定义振动序列。
+[OH_Vibrator_Cancel()](capi-vibrator-h.md#oh_vibrator_cancel) 停止当前正在进行的振动。
+[OH_Vibrator_PlayVibrationCustom()](capi-vibrator-h.md#oh_vibrator_playvibrationcustom) 播放自定义振动序列。
 
 
 ### OH_Vibrator_PlayVibrationCustom()
@@ -94,7 +94,7 @@ int32_t OH_Vibrator_PlayVibrationCustom(Vibrator_FileDescription fileDescription
 
 **参考：**
 
-[OH_Vibrator_Cancel](capi-vibrator-h.md#oh_vibrator_cancel) 停止当前正在进行的振动。
+[OH_Vibrator_Cancel()](capi-vibrator-h.md#oh_vibrator_cancel) 停止当前正在进行的振动。
 
 
 ### OH_Vibrator_Cancel()

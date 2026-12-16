@@ -21,19 +21,19 @@
 | 名称 | 描述 |
 | -- | -- |
 | [OH_LowPowerVideoSink\* OH_LowPowerVideoSink_CreateByMime(const char\* mime)](#oh_lowpowervideosink_createbymime) | 创建LowPowerVideoSink。 |
-| [OH_AVErrCode OH_LowPowerVideoSink_Configure(OH_LowPowerVideoSink\* sink, const OH_AVFormat\* format)](#oh_lowpowervideosink_configure) | 配置LowPowerVideoSink，需要在[OH_LowPowerVideoSink_Prepare](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare)前完成。 |
-| [OH_AVErrCode OH_LowPowerVideoSink_SetParameter(OH_LowPowerVideoSink\* sink, const OH_AVFormat\* format)](#oh_lowpowervideosink_setparameter) | 为LowPowerVideoSink设置参数，支持[OH_LowPowerVideoSink_Prepare](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare)后动态设置。 |
+| [OH_AVErrCode OH_LowPowerVideoSink_Configure(OH_LowPowerVideoSink\* sink, const OH_AVFormat\* format)](#oh_lowpowervideosink_configure) | 配置LowPowerVideoSink，需要在[OH_LowPowerVideoSink_Prepare()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare)前完成。 |
+| [OH_AVErrCode OH_LowPowerVideoSink_SetParameter(OH_LowPowerVideoSink\* sink, const OH_AVFormat\* format)](#oh_lowpowervideosink_setparameter) | 为LowPowerVideoSink设置参数，支持[OH_LowPowerVideoSink_Prepare()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare)后动态设置。 |
 | [OH_AVErrCode OH_LowPowerVideoSink_GetParameter(OH_LowPowerVideoSink\* sink, OH_AVFormat\* format)](#oh_lowpowervideosink_getparameter) | 获取LowPowerVideoSink的相关参数。 |
-| [OH_AVErrCode OH_LowPowerVideoSink_SetVideoSurface(OH_LowPowerVideoSink\* sink, const OHNativeWindow\* surface)](#oh_lowpowervideosink_setvideosurface) | 为LowPowerVideoSink设置渲染画面窗口。 需要在[OH_LowPowerVideoSink_Prepare](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare)前完成。 |
-| [OH_AVErrCode OH_LowPowerVideoSink_Prepare(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_prepare) | 开始LowPowerVideoSink准备，需要在[OH_LowPowerVideoSink_SetSyncAudioSink](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_setsyncaudiosink)之后调用。 |
-| [OH_AVErrCode OH_LowPowerVideoSink_StartDecoder(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_startdecoder) | 开始LowPowerVideoSink解码，在[OH_LowPowerVideoSink_Prepare](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare)后或非播放中[OH_LowPowerVideoSink_SetTargetStartFrame](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_settargetstartframe) 后调用。 启动成功后，LowPowerVideoSink将开始上报[OH_LowPowerVideoSink_OnDataNeeded](capi-lowpower-video-sink-base-h.md#oh_lowpowervideosink_ondataneeded)事件。 |
-| [OH_AVErrCode OH_LowPowerVideoSink_RenderFirstFrame(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_renderfirstframe) | 渲染LowPowerVideoSink解码出的第一帧，在[OH_LowPowerVideoSink_StartDecoder](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startdecoder)之后调用。 |
-| [OH_AVErrCode OH_LowPowerVideoSink_StartRenderer(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_startrenderer) | 开始LowPowerVideoSink渲染，在[OH_LowPowerVideoSink_StartDecoder](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startdecoder)之后调用。 |
-| [OH_AVErrCode OH_LowPowerVideoSink_Pause(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_pause) | 暂停LowPowerVideoSink，在[OH_LowPowerVideoSink_StartRenderer](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startrenderer)或[OH_LowPowerVideoSink_Resume](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_resume)后调用。 暂停成功后，LowPowerVideoSink将暂停[OH_LowPowerVideoSink_OnDataNeeded](capi-lowpower-video-sink-base-h.md#oh_lowpowervideosink_ondataneeded)事件的上报。 |
-| [OH_AVErrCode OH_LowPowerVideoSink_Resume(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_resume) | 恢复LowPowerVideoSink，在[OH_LowPowerVideoSink_Pause](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_pause)后调用。 恢复成功后，LowPowerVideoSink将恢复[OH_LowPowerVideoSink_OnDataNeeded](capi-lowpower-video-sink-base-h.md#oh_lowpowervideosink_ondataneeded)事件的上报。 |
-| [OH_AVErrCode OH_LowPowerVideoSink_Flush(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_flush) | 清除LowPowerVideoSink中所有解码器和渲染缓存的输入输出数据。 此接口不建议在[OH_LowPowerVideoSink_StartRenderer](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startrenderer)或[OH_LowPowerVideoSink_Resume](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_resume)之后调用。 需要注意的是，如果编解码器之前已输入数据，则需要重新输入编解码器数据。 |
+| [OH_AVErrCode OH_LowPowerVideoSink_SetVideoSurface(OH_LowPowerVideoSink\* sink, const OHNativeWindow\* surface)](#oh_lowpowervideosink_setvideosurface) | 为LowPowerVideoSink设置渲染画面窗口。 需要在[OH_LowPowerVideoSink_Prepare()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare)前完成。 |
+| [OH_AVErrCode OH_LowPowerVideoSink_Prepare(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_prepare) | 开始LowPowerVideoSink准备，需要在[OH_LowPowerVideoSink_SetSyncAudioSink()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_setsyncaudiosink)之后调用。 |
+| [OH_AVErrCode OH_LowPowerVideoSink_StartDecoder(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_startdecoder) | 开始LowPowerVideoSink解码，在[OH_LowPowerVideoSink_Prepare()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare)后或非播放中[OH_LowPowerVideoSink_SetTargetStartFrame()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_settargetstartframe) 后调用。 启动成功后，LowPowerVideoSink将开始上报[OH_LowPowerVideoSink_OnDataNeeded](capi-lowpower-video-sink-base-h.md#oh_lowpowervideosink_ondataneeded)事件。 |
+| [OH_AVErrCode OH_LowPowerVideoSink_RenderFirstFrame(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_renderfirstframe) | 渲染LowPowerVideoSink解码出的第一帧，在[OH_LowPowerVideoSink_StartDecoder()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startdecoder)之后调用。 |
+| [OH_AVErrCode OH_LowPowerVideoSink_StartRenderer(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_startrenderer) | 开始LowPowerVideoSink渲染，在[OH_LowPowerVideoSink_StartDecoder()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startdecoder)之后调用。 |
+| [OH_AVErrCode OH_LowPowerVideoSink_Pause(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_pause) | 暂停LowPowerVideoSink，在[OH_LowPowerVideoSink_StartRenderer()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startrenderer)或[OH_LowPowerVideoSink_Resume()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_resume)后调用。 暂停成功后，LowPowerVideoSink将暂停[OH_LowPowerVideoSink_OnDataNeeded](capi-lowpower-video-sink-base-h.md#oh_lowpowervideosink_ondataneeded)事件的上报。 |
+| [OH_AVErrCode OH_LowPowerVideoSink_Resume(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_resume) | 恢复LowPowerVideoSink，在[OH_LowPowerVideoSink_Pause()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_pause)后调用。 恢复成功后，LowPowerVideoSink将恢复[OH_LowPowerVideoSink_OnDataNeeded](capi-lowpower-video-sink-base-h.md#oh_lowpowervideosink_ondataneeded)事件的上报。 |
+| [OH_AVErrCode OH_LowPowerVideoSink_Flush(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_flush) | 清除LowPowerVideoSink中所有解码器和渲染缓存的输入输出数据。 此接口不建议在[OH_LowPowerVideoSink_StartRenderer()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startrenderer)或[OH_LowPowerVideoSink_Resume()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_resume)之后调用。 需要注意的是，如果编解码器之前已输入数据，则需要重新输入编解码器数据。 |
 | [OH_AVErrCode OH_LowPowerVideoSink_Stop(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_stop) | 停止LowPowerVideoSink。 |
-| [OH_AVErrCode OH_LowPowerVideoSink_Reset(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_reset) | 重置LowPowerVideoSink。 如果要重新使用该实例，需要调用[OH_LowPowerVideoSink_Configure](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_configure)完成配置。 |
+| [OH_AVErrCode OH_LowPowerVideoSink_Reset(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_reset) | 重置LowPowerVideoSink。 如果要重新使用该实例，需要调用[OH_LowPowerVideoSink_Configure()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_configure)完成配置。 |
 | [OH_AVErrCode OH_LowPowerVideoSink_Destroy(OH_LowPowerVideoSink\* sink)](#oh_lowpowervideosink_destroy) | 清理解码器内部资源，销毁LowPowerVideoSink实例。不能重复销毁。 |
 | [OH_AVErrCode OH_LowPowerVideoSink_SetSyncAudioSink(OH_LowPowerVideoSink\* videoSink, OH_LowPowerAudioSink\* audioSink)](#oh_lowpowervideosink_setsyncaudiosink) | LowPowerVideoSink设置用于音画同步的OH_LowPowerAudioSink。 |
 | [OH_AVErrCode OH_LowPowerVideoSink_SetTargetStartFrame(OH_LowPowerVideoSink\* sink, const int64_t framePts, OH_LowPowerVideoSink_OnTargetArrived onTargetArrived, const int64_t timeoutMs, void\* userData)](#oh_lowpowervideosink_settargetstartframe) | 为LowPowerVideoSink设置目标渲染帧。 |
@@ -88,7 +88,7 @@ OH_AVErrCode OH_LowPowerVideoSink_Configure(OH_LowPowerVideoSink* sink, const OH
 
 **描述：**
 
-配置LowPowerVideoSink，需要在[OH_LowPowerVideoSink_Prepare](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare)前完成。
+配置LowPowerVideoSink，需要在[OH_LowPowerVideoSink_Prepare()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare)前完成。
 
 <!--Device-OH_AVErrCode OH_LowPowerVideoSink_Configure(OH_LowPowerVideoSink* sink, const OH_AVFormat* format)--><!--Device-OH_AVErrCode OH_LowPowerVideoSink_Configure(OH_LowPowerVideoSink* sink, const OH_AVFormat* format)-End-->
 
@@ -117,7 +117,7 @@ OH_AVErrCode OH_LowPowerVideoSink_SetParameter(OH_LowPowerVideoSink* sink, const
 
 **描述：**
 
-为LowPowerVideoSink设置参数，支持[OH_LowPowerVideoSink_Prepare](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare)后动态设置。
+为LowPowerVideoSink设置参数，支持[OH_LowPowerVideoSink_Prepare()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare)后动态设置。
 
 <!--Device-OH_AVErrCode OH_LowPowerVideoSink_SetParameter(OH_LowPowerVideoSink* sink, const OH_AVFormat* format)--><!--Device-OH_AVErrCode OH_LowPowerVideoSink_SetParameter(OH_LowPowerVideoSink* sink, const OH_AVFormat* format)-End-->
 
@@ -175,7 +175,7 @@ OH_AVErrCode OH_LowPowerVideoSink_SetVideoSurface(OH_LowPowerVideoSink* sink, co
 
 **描述：**
 
-为LowPowerVideoSink设置渲染画面窗口。 需要在[OH_LowPowerVideoSink_Prepare](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare)前完成。
+为LowPowerVideoSink设置渲染画面窗口。 需要在[OH_LowPowerVideoSink_Prepare()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare)前完成。
 
 <!--Device-OH_AVErrCode OH_LowPowerVideoSink_SetVideoSurface(OH_LowPowerVideoSink* sink, const OHNativeWindow* surface)--><!--Device-OH_AVErrCode OH_LowPowerVideoSink_SetVideoSurface(OH_LowPowerVideoSink* sink, const OHNativeWindow* surface)-End-->
 
@@ -204,7 +204,7 @@ OH_AVErrCode OH_LowPowerVideoSink_Prepare(OH_LowPowerVideoSink* sink)
 
 **描述：**
 
-开始LowPowerVideoSink准备，需要在[OH_LowPowerVideoSink_SetSyncAudioSink](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_setsyncaudiosink)之后调用。
+开始LowPowerVideoSink准备，需要在[OH_LowPowerVideoSink_SetSyncAudioSink()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_setsyncaudiosink)之后调用。
 
 <!--Device-OH_AVErrCode OH_LowPowerVideoSink_Prepare(OH_LowPowerVideoSink* sink)--><!--Device-OH_AVErrCode OH_LowPowerVideoSink_Prepare(OH_LowPowerVideoSink* sink)-End-->
 
@@ -232,7 +232,7 @@ OH_AVErrCode OH_LowPowerVideoSink_StartDecoder(OH_LowPowerVideoSink* sink)
 
 **描述：**
 
-开始LowPowerVideoSink解码，在[OH_LowPowerVideoSink_Prepare](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare)后或非播放中[OH_LowPowerVideoSink_SetTargetStartFrame](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_settargetstartframe) 后调用。 启动成功后，LowPowerVideoSink将开始上报[OH_LowPowerVideoSink_OnDataNeeded](capi-lowpower-video-sink-base-h.md#oh_lowpowervideosink_ondataneeded)事件。
+开始LowPowerVideoSink解码，在[OH_LowPowerVideoSink_Prepare()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_prepare)后或非播放中[OH_LowPowerVideoSink_SetTargetStartFrame()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_settargetstartframe) 后调用。 启动成功后，LowPowerVideoSink将开始上报[OH_LowPowerVideoSink_OnDataNeeded](capi-lowpower-video-sink-base-h.md#oh_lowpowervideosink_ondataneeded)事件。
 
 <!--Device-OH_AVErrCode OH_LowPowerVideoSink_StartDecoder(OH_LowPowerVideoSink* sink)--><!--Device-OH_AVErrCode OH_LowPowerVideoSink_StartDecoder(OH_LowPowerVideoSink* sink)-End-->
 
@@ -260,7 +260,7 @@ OH_AVErrCode OH_LowPowerVideoSink_RenderFirstFrame(OH_LowPowerVideoSink* sink)
 
 **描述：**
 
-渲染LowPowerVideoSink解码出的第一帧，在[OH_LowPowerVideoSink_StartDecoder](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startdecoder)之后调用。
+渲染LowPowerVideoSink解码出的第一帧，在[OH_LowPowerVideoSink_StartDecoder()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startdecoder)之后调用。
 
 <!--Device-OH_AVErrCode OH_LowPowerVideoSink_RenderFirstFrame(OH_LowPowerVideoSink* sink)--><!--Device-OH_AVErrCode OH_LowPowerVideoSink_RenderFirstFrame(OH_LowPowerVideoSink* sink)-End-->
 
@@ -288,7 +288,7 @@ OH_AVErrCode OH_LowPowerVideoSink_StartRenderer(OH_LowPowerVideoSink* sink)
 
 **描述：**
 
-开始LowPowerVideoSink渲染，在[OH_LowPowerVideoSink_StartDecoder](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startdecoder)之后调用。
+开始LowPowerVideoSink渲染，在[OH_LowPowerVideoSink_StartDecoder()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startdecoder)之后调用。
 
 <!--Device-OH_AVErrCode OH_LowPowerVideoSink_StartRenderer(OH_LowPowerVideoSink* sink)--><!--Device-OH_AVErrCode OH_LowPowerVideoSink_StartRenderer(OH_LowPowerVideoSink* sink)-End-->
 
@@ -316,7 +316,7 @@ OH_AVErrCode OH_LowPowerVideoSink_Pause(OH_LowPowerVideoSink* sink)
 
 **描述：**
 
-暂停LowPowerVideoSink，在[OH_LowPowerVideoSink_StartRenderer](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startrenderer)或[OH_LowPowerVideoSink_Resume](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_resume)后调用。 暂停成功后，LowPowerVideoSink将暂停[OH_LowPowerVideoSink_OnDataNeeded](capi-lowpower-video-sink-base-h.md#oh_lowpowervideosink_ondataneeded)事件的上报。
+暂停LowPowerVideoSink，在[OH_LowPowerVideoSink_StartRenderer()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startrenderer)或[OH_LowPowerVideoSink_Resume()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_resume)后调用。 暂停成功后，LowPowerVideoSink将暂停[OH_LowPowerVideoSink_OnDataNeeded](capi-lowpower-video-sink-base-h.md#oh_lowpowervideosink_ondataneeded)事件的上报。
 
 <!--Device-OH_AVErrCode OH_LowPowerVideoSink_Pause(OH_LowPowerVideoSink* sink)--><!--Device-OH_AVErrCode OH_LowPowerVideoSink_Pause(OH_LowPowerVideoSink* sink)-End-->
 
@@ -344,7 +344,7 @@ OH_AVErrCode OH_LowPowerVideoSink_Resume(OH_LowPowerVideoSink* sink)
 
 **描述：**
 
-恢复LowPowerVideoSink，在[OH_LowPowerVideoSink_Pause](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_pause)后调用。 恢复成功后，LowPowerVideoSink将恢复[OH_LowPowerVideoSink_OnDataNeeded](capi-lowpower-video-sink-base-h.md#oh_lowpowervideosink_ondataneeded)事件的上报。
+恢复LowPowerVideoSink，在[OH_LowPowerVideoSink_Pause()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_pause)后调用。 恢复成功后，LowPowerVideoSink将恢复[OH_LowPowerVideoSink_OnDataNeeded](capi-lowpower-video-sink-base-h.md#oh_lowpowervideosink_ondataneeded)事件的上报。
 
 <!--Device-OH_AVErrCode OH_LowPowerVideoSink_Resume(OH_LowPowerVideoSink* sink)--><!--Device-OH_AVErrCode OH_LowPowerVideoSink_Resume(OH_LowPowerVideoSink* sink)-End-->
 
@@ -372,7 +372,7 @@ OH_AVErrCode OH_LowPowerVideoSink_Flush(OH_LowPowerVideoSink* sink)
 
 **描述：**
 
-清除LowPowerVideoSink中所有解码器和渲染缓存的输入输出数据。 此接口不建议在[OH_LowPowerVideoSink_StartRenderer](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startrenderer)或[OH_LowPowerVideoSink_Resume](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_resume)之后调用。 需要注意的是，如果编解码器之前已输入数据，则需要重新输入编解码器数据。
+清除LowPowerVideoSink中所有解码器和渲染缓存的输入输出数据。 此接口不建议在[OH_LowPowerVideoSink_StartRenderer()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_startrenderer)或[OH_LowPowerVideoSink_Resume()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_resume)之后调用。 需要注意的是，如果编解码器之前已输入数据，则需要重新输入编解码器数据。
 
 <!--Device-OH_AVErrCode OH_LowPowerVideoSink_Flush(OH_LowPowerVideoSink* sink)--><!--Device-OH_AVErrCode OH_LowPowerVideoSink_Flush(OH_LowPowerVideoSink* sink)-End-->
 
@@ -428,7 +428,7 @@ OH_AVErrCode OH_LowPowerVideoSink_Reset(OH_LowPowerVideoSink* sink)
 
 **描述：**
 
-重置LowPowerVideoSink。 如果要重新使用该实例，需要调用[OH_LowPowerVideoSink_Configure](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_configure)完成配置。
+重置LowPowerVideoSink。 如果要重新使用该实例，需要调用[OH_LowPowerVideoSink_Configure()](capi-lowpower-video-sink-h.md#oh_lowpowervideosink_configure)完成配置。
 
 <!--Device-OH_AVErrCode OH_LowPowerVideoSink_Reset(OH_LowPowerVideoSink* sink)--><!--Device-OH_AVErrCode OH_LowPowerVideoSink_Reset(OH_LowPowerVideoSink* sink)-End-->
 

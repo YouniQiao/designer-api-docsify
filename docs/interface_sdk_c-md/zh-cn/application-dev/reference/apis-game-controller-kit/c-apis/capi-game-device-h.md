@@ -18,7 +18,7 @@
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [GameDevice_AllDeviceInfos](capi-gamecontroller-gamedevice-alldeviceinfos.md) | GameDevice_AllDeviceInfos | 定义[OH_GameDevice_GetAllDeviceInfos](capi-game-device-h.md#oh_gamedevice_getalldeviceinfos)接口的调用结果。 |
+| [GameDevice_AllDeviceInfos](capi-gamecontroller-gamedevice-alldeviceinfos.md) | GameDevice_AllDeviceInfos | 定义[OH_GameDevice_GetAllDeviceInfos()](capi-game-device-h.md#oh_gamedevice_getalldeviceinfos)接口的调用结果。 |
 
 ### 函数
 
@@ -63,7 +63,7 @@ GameController_ErrorCode OH_GameDevice_GetAllDeviceInfos(GameDevice_AllDeviceInf
 
 **参考：**
 
-[OH_GameDevice_DestroyAllDeviceInfos](capi-game-device-h.md#oh_gamedevice_destroyalldeviceinfos) 销毁所有设备信息实例。
+[OH_GameDevice_DestroyAllDeviceInfos()](capi-game-device-h.md#oh_gamedevice_destroyalldeviceinfos) 销毁所有设备信息实例。
 
 
 ### OH_GameDevice_RegisterDeviceMonitor()
@@ -96,7 +96,7 @@ GameController_ErrorCode OH_GameDevice_RegisterDeviceMonitor(GameDevice_DeviceMo
 
 **参考：**
 
-[OH_GameDevice_UnregisterDeviceMonitor](capi-game-device-h.md#oh_gamedevice_unregisterdevicemonitor) 取消注册设备状态变化事件的监听回调。
+[OH_GameDevice_UnregisterDeviceMonitor()](capi-game-device-h.md#oh_gamedevice_unregisterdevicemonitor) 取消注册设备状态变化事件的监听回调。
 
 
 ### OH_GameDevice_UnregisterDeviceMonitor()

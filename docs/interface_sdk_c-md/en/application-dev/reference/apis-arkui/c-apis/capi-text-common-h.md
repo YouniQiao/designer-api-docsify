@@ -59,24 +59,24 @@ Defines common text enumerations and APIs, covering text alignment, decoration l
 | [typedef void (\*ArkUI_TextCreateMenuCallback)(ArkUI_TextMenuItemArray\* items, void\* userData)](#arkui_textcreatemenucallback) | ArkUI_TextCreateMenuCallback | Callback for the text menu creation event. This callback is triggered when a text menu is created, allowing you to set menu data in it. |
 | [typedef void (\*ArkUI_TextPrepareMenuCallback)(ArkUI_TextMenuItemArray\* items, void\* userData)](#arkui_textpreparemenucallback) | ArkUI_TextPrepareMenuCallback | Callback for the text menu preparation event. This callback is called when the text selection area changes and before the menu is displayed, allowing you to set menu data in it. |
 | [typedef bool (\*ArkUI_TextMenuItemClickCallback)(const ArkUI_TextMenuItem\* item, int32_t start, int32_t end, void\* userData)](#arkui_textmenuitemclickcallback) | ArkUI_TextMenuItemClickCallback | The text menu item click callback function. |
-| [ArkUI_ShowCounterConfig\* OH_ArkUI_ShowCounterConfig_Create()](#oh_arkui_showcounterconfig_create) | - | Creates a text input counter configuration object. When this object is no longer used, call [OH_ArkUI_ShowCounterConfig_Dispose](capi-text-common-h.md#oh_arkui_showcounterconfig_dispose) to dispose of it. |
-| [void OH_ArkUI_ShowCounterConfig_Dispose(ArkUI_ShowCounterConfig\* config)](#oh_arkui_showcounterconfig_dispose) | - | Disposes of the text input counter configuration object created by [OH_ArkUI_ShowCounterConfig_Create](capi-text-common-h.md#oh_arkui_showcounterconfig_create). |
+| [ArkUI_ShowCounterConfig\* OH_ArkUI_ShowCounterConfig_Create()](#oh_arkui_showcounterconfig_create) | - | Creates a text input counter configuration object. When this object is no longer used, call [OH_ArkUI_ShowCounterConfig_Dispose()](capi-text-common-h.md#oh_arkui_showcounterconfig_dispose) to dispose of it. |
+| [void OH_ArkUI_ShowCounterConfig_Dispose(ArkUI_ShowCounterConfig\* config)](#oh_arkui_showcounterconfig_dispose) | - | Disposes of the text input counter configuration object created by [OH_ArkUI_ShowCounterConfig_Create()](capi-text-common-h.md#oh_arkui_showcounterconfig_create). |
 | [void OH_ArkUI_ShowCounterConfig_SetCounterTextColor(ArkUI_ShowCounterConfig\* config, uint32_t color)](#oh_arkui_showcounterconfig_setcountertextcolor) | - | Sets the text color of the counter when the text input has not reached the maximum character limit. If this API is not called, the default color is **0x66182431**, displayed as gray. |
 | [void OH_ArkUI_ShowCounterConfig_SetCounterTextOverflowColor(ArkUI_ShowCounterConfig\* config, uint32_t color)](#oh_arkui_showcounterconfig_setcountertextoverflowcolor) | - | Sets the text color of the counter when the text input exceeds the maximum character limit. If this API is not called, the default color is **0x99FA2A2D**, displayed as red. |
 | [uint32_t OH_ArkUI_ShowCounterConfig_GetCounterTextColor(ArkUI_ShowCounterConfig\* config)](#oh_arkui_showcounterconfig_getcountertextcolor) | - | Obtains the text color of the counter when the text input has not reached the maximum character limit. |
 | [uint32_t OH_ArkUI_ShowCounterConfig_GetCounterTextOverflowColor(ArkUI_ShowCounterConfig\* config)](#oh_arkui_showcounterconfig_getcountertextoverflowcolor) | - | Obtains the text color of the counter when the text input exceeds the maximum character limit. |
-| [ArkUI_TextMenuItem\* OH_ArkUI_TextMenuItem_Create()](#oh_arkui_textmenuitem_create) | - | Creates a text menu item object for customizing the text selection menu or extending the system menu. It is applicable when custom menu items need to be added, such as sharing to a specific platform or performing custom editing operations. When this object is no longer used, call [OH_ArkUI_TextMenuItem_Dispose](capi-text-common-h.md#oh_arkui_textmenuitem_dispose) to dispose of it. |
-| [void OH_ArkUI_TextMenuItem_Dispose(ArkUI_TextMenuItem\* textMenuItem)](#oh_arkui_textmenuitem_dispose) | - | Disposes of the text menu item object created by [OH_ArkUI_TextMenuItem_Create](capi-text-common-h.md#oh_arkui_textmenuitem_create). |
-| [ArkUI_TextEditMenuOptions\* OH_ArkUI_TextEditMenuOptions_Create()](#oh_arkui_texteditmenuoptions_create) | - | Creates a text menu extension object for extending the text editing menu functionality. It is applicable when custom menu items need to be added to the text editing component, such as inserting special characters or performing quick formatting. When this object is no longer used, call [OH_ArkUI_TextEditMenuOptions_Dispose](capi-text-common-h.md#oh_arkui_texteditmenuoptions_dispose) to dispose of it. |
-| [void OH_ArkUI_TextEditMenuOptions_Dispose(ArkUI_TextEditMenuOptions\* editMenuOptions)](#oh_arkui_texteditmenuoptions_dispose) | - | Disposes of the text menu extension object created by [OH_ArkUI_TextEditMenuOptions_Create](capi-text-common-h.md#oh_arkui_texteditmenuoptions_create). |
-| [ArkUI_TextSelectionMenuOptions\* OH_ArkUI_TextSelectionMenuOptions_Create()](#oh_arkui_textselectionmenuoptions_create) | - | Creates a custom text selection menu object for configuring the content and behavior of the text selection menu. It is applicable when the text selection menu needs to be fully customized, such as replacing the default menu and adding application-specific operations. When this object is no longer used, call [OH_ArkUI_TextSelectionMenuOptions_Dispose](capi-text-common-h.md#oh_arkui_textselectionmenuoptions_dispose) to dispose of it. |
-| [void OH_ArkUI_TextSelectionMenuOptions_Dispose(ArkUI_TextSelectionMenuOptions\* selectionMenuOptions)](#oh_arkui_textselectionmenuoptions_dispose) | - | Disposes of the custom text selection menu object created by [OH_ArkUI_TextSelectionMenuOptions_Create](capi-text-common-h.md#oh_arkui_textselectionmenuoptions_create). |
-| [ArkUI_TextContentBaseController\* OH_ArkUI_TextContentBaseController_Create()](#oh_arkui_textcontentbasecontroller_create) | - | Creates a text content base controller object. When this object is no longer used, call [OH_ArkUI_TextContentBaseController_Dispose](capi-text-common-h.md#oh_arkui_textcontentbasecontroller_dispose) to dispose of it. |
-| [void OH_ArkUI_TextContentBaseController_Dispose(ArkUI_TextContentBaseController\* controller)](#oh_arkui_textcontentbasecontroller_dispose) | - | Disposes of the text content base controller object created by [OH_ArkUI_TextContentBaseController_Create](capi-text-common-h.md#oh_arkui_textcontentbasecontroller_create). |
+| [ArkUI_TextMenuItem\* OH_ArkUI_TextMenuItem_Create()](#oh_arkui_textmenuitem_create) | - | Creates a text menu item object for customizing the text selection menu or extending the system menu. It is applicable when custom menu items need to be added, such as sharing to a specific platform or performing custom editing operations. When this object is no longer used, call [OH_ArkUI_TextMenuItem_Dispose()](capi-text-common-h.md#oh_arkui_textmenuitem_dispose) to dispose of it. |
+| [void OH_ArkUI_TextMenuItem_Dispose(ArkUI_TextMenuItem\* textMenuItem)](#oh_arkui_textmenuitem_dispose) | - | Disposes of the text menu item object created by [OH_ArkUI_TextMenuItem_Create()](capi-text-common-h.md#oh_arkui_textmenuitem_create). |
+| [ArkUI_TextEditMenuOptions\* OH_ArkUI_TextEditMenuOptions_Create()](#oh_arkui_texteditmenuoptions_create) | - | Creates a text menu extension object for extending the text editing menu functionality. It is applicable when custom menu items need to be added to the text editing component, such as inserting special characters or performing quick formatting. When this object is no longer used, call [OH_ArkUI_TextEditMenuOptions_Dispose()](capi-text-common-h.md#oh_arkui_texteditmenuoptions_dispose) to dispose of it. |
+| [void OH_ArkUI_TextEditMenuOptions_Dispose(ArkUI_TextEditMenuOptions\* editMenuOptions)](#oh_arkui_texteditmenuoptions_dispose) | - | Disposes of the text menu extension object created by [OH_ArkUI_TextEditMenuOptions_Create()](capi-text-common-h.md#oh_arkui_texteditmenuoptions_create). |
+| [ArkUI_TextSelectionMenuOptions\* OH_ArkUI_TextSelectionMenuOptions_Create()](#oh_arkui_textselectionmenuoptions_create) | - | Creates a custom text selection menu object for configuring the content and behavior of the text selection menu. It is applicable when the text selection menu needs to be fully customized, such as replacing the default menu and adding application-specific operations. When this object is no longer used, call [OH_ArkUI_TextSelectionMenuOptions_Dispose()](capi-text-common-h.md#oh_arkui_textselectionmenuoptions_dispose) to dispose of it. |
+| [void OH_ArkUI_TextSelectionMenuOptions_Dispose(ArkUI_TextSelectionMenuOptions\* selectionMenuOptions)](#oh_arkui_textselectionmenuoptions_dispose) | - | Disposes of the custom text selection menu object created by [OH_ArkUI_TextSelectionMenuOptions_Create()](capi-text-common-h.md#oh_arkui_textselectionmenuoptions_create). |
+| [ArkUI_TextContentBaseController\* OH_ArkUI_TextContentBaseController_Create()](#oh_arkui_textcontentbasecontroller_create) | - | Creates a text content base controller object. When this object is no longer used, call [OH_ArkUI_TextContentBaseController_Dispose()](capi-text-common-h.md#oh_arkui_textcontentbasecontroller_dispose) to dispose of it. |
+| [void OH_ArkUI_TextContentBaseController_Dispose(ArkUI_TextContentBaseController\* controller)](#oh_arkui_textcontentbasecontroller_dispose) | - | Disposes of the text content base controller object created by [OH_ArkUI_TextContentBaseController_Create()](capi-text-common-h.md#oh_arkui_textcontentbasecontroller_create). |
 | [void OH_ArkUI_TextContentBaseController_DeleteBackward(ArkUI_TextContentBaseController\* controller)](#oh_arkui_textcontentbasecontroller_deletebackward) | - | Deletes the character before the cursor in editing state; deletes the last character of the text box component in other states. |
 | [void OH_ArkUI_TextContentBaseController_ScrollToVisible(ArkUI_TextContentBaseController \*controller, int32_t start, int32_t end)](#oh_arkui_textcontentbasecontroller_scrolltovisible) | - | Passes the start and end indexes to the bound text box component, and scrolls the text within the range to the visible area. |
-| [OH_ArkUI_DecorationStyleOptions\* OH_ArkUI_DecorationStyleOptions_Create()](#oh_arkui_decorationstyleoptions_create) | - | Creates a decoration style object for setting the type, style, and color of text decorative lines. It is applicable when decoration effects such as underlines or strikethroughs need to be added to text, for example, in rich text editors, hyperlink text, or price tags. When this object is no longer used, call [OH_ArkUI_DecorationStyleOptions_Destroy](capi-text-common-h.md#oh_arkui_decorationstyleoptions_destroy) to destroy it. |
-| [void OH_ArkUI_DecorationStyleOptions_Destroy(OH_ArkUI_DecorationStyleOptions\* options)](#oh_arkui_decorationstyleoptions_destroy) | - | Destroys the decoration style object created by [OH_ArkUI_DecorationStyleOptions_Create](capi-text-common-h.md#oh_arkui_decorationstyleoptions_create). |
+| [OH_ArkUI_DecorationStyleOptions\* OH_ArkUI_DecorationStyleOptions_Create()](#oh_arkui_decorationstyleoptions_create) | - | Creates a decoration style object for setting the type, style, and color of text decorative lines. It is applicable when decoration effects such as underlines or strikethroughs need to be added to text, for example, in rich text editors, hyperlink text, or price tags. When this object is no longer used, call [OH_ArkUI_DecorationStyleOptions_Destroy()](capi-text-common-h.md#oh_arkui_decorationstyleoptions_destroy) to destroy it. |
+| [void OH_ArkUI_DecorationStyleOptions_Destroy(OH_ArkUI_DecorationStyleOptions\* options)](#oh_arkui_decorationstyleoptions_destroy) | - | Destroys the decoration style object created by [OH_ArkUI_DecorationStyleOptions_Create()](capi-text-common-h.md#oh_arkui_decorationstyleoptions_create). |
 
 ## Enum type description
 
@@ -537,7 +537,7 @@ Callback for the text menu creation event. This callback is triggered when a tex
 
 | Parameter | Description |
 | -- | -- |
-| [ArkUI_TextMenuItemArray](capi-arkui-nativemodule-arkui-textmenuitemarray.md)\* items | Pointer to the **ArkUI_TextMenuItemArray** object, which is created and released by the system. You can call [OH_ArkUI_TextMenuItemArray_Insert](capi-native-type-h.md#oh_arkui_textmenuitemarray_insert) and [OH_ArkUI_TextMenuItemArray_Erase](capi-native-type-h.md#oh_arkui_textmenuitemarray_erase) to modify the array in the callback. |
+| [ArkUI_TextMenuItemArray](capi-arkui-nativemodule-arkui-textmenuitemarray.md)\* items | Pointer to the **ArkUI_TextMenuItemArray** object, which is created and released by the system. You can call [OH_ArkUI_TextMenuItemArray_Insert()](capi-native-type-h.md#oh_arkui_textmenuitemarray_insert) and [OH_ArkUI_TextMenuItemArray_Erase()](capi-native-type-h.md#oh_arkui_textmenuitemarray_erase) to modify the array in the callback. |
 | void\* userData | Pointer to the user-defined data, which is passed by you when registering the callback and returned as-is when the callback is triggered. It is used to obtain context data in the callback. The value **null**<br>indicates that no custom data is passed. |
 
 ### ArkUI_TextPrepareMenuCallback()
@@ -560,7 +560,7 @@ Callback for the text menu preparation event. This callback is called when the t
 
 | Parameter | Description |
 | -- | -- |
-| [ArkUI_TextMenuItemArray](capi-arkui-nativemodule-arkui-textmenuitemarray.md)\* items | Pointer to the **ArkUI_TextMenuItemArray** object, which is created and released by the system. You can call [OH_ArkUI_TextMenuItemArray_Insert](capi-native-type-h.md#oh_arkui_textmenuitemarray_insert) and [OH_ArkUI_TextMenuItemArray_Erase](capi-native-type-h.md#oh_arkui_textmenuitemarray_erase) to modify the array in the callback. |
+| [ArkUI_TextMenuItemArray](capi-arkui-nativemodule-arkui-textmenuitemarray.md)\* items | Pointer to the **ArkUI_TextMenuItemArray** object, which is created and released by the system. You can call [OH_ArkUI_TextMenuItemArray_Insert()](capi-native-type-h.md#oh_arkui_textmenuitemarray_insert) and [OH_ArkUI_TextMenuItemArray_Erase()](capi-native-type-h.md#oh_arkui_textmenuitemarray_erase) to modify the array in the callback. |
 | void\* userData | Pointer to the user-defined data, which is passed by you when registering the callback and returned as-is when the callback is triggered. It is used to obtain context data in the callback. The value **null**<br>means no custom data is passed. |
 
 ### ArkUI_TextMenuItemClickCallback()
@@ -602,7 +602,7 @@ ArkUI_ShowCounterConfig* OH_ArkUI_ShowCounterConfig_Create()
 
 **Description**
 
-Creates a text input counter configuration object. When this object is no longer used, call [OH_ArkUI_ShowCounterConfig_Dispose](capi-text-common-h.md#oh_arkui_showcounterconfig_dispose) to dispose of it.
+Creates a text input counter configuration object. When this object is no longer used, call [OH_ArkUI_ShowCounterConfig_Dispose()](capi-text-common-h.md#oh_arkui_showcounterconfig_dispose) to dispose of it.
 
 <!--Device-ArkUI_ShowCounterConfig* OH_ArkUI_ShowCounterConfig_Create()--><!--Device-ArkUI_ShowCounterConfig* OH_ArkUI_ShowCounterConfig_Create()-End-->
 
@@ -624,7 +624,7 @@ void OH_ArkUI_ShowCounterConfig_Dispose(ArkUI_ShowCounterConfig* config)
 
 **Description**
 
-Disposes of the text input counter configuration object created by [OH_ArkUI_ShowCounterConfig_Create](capi-text-common-h.md#oh_arkui_showcounterconfig_create).
+Disposes of the text input counter configuration object created by [OH_ArkUI_ShowCounterConfig_Create()](capi-text-common-h.md#oh_arkui_showcounterconfig_create).
 
 <!--Device-void OH_ArkUI_ShowCounterConfig_Dispose(ArkUI_ShowCounterConfig* config)--><!--Device-void OH_ArkUI_ShowCounterConfig_Dispose(ArkUI_ShowCounterConfig* config)-End-->
 
@@ -710,7 +710,7 @@ Obtains the text color of the counter when the text input has not reached the ma
 
 | Type | Description |
 | -- | -- |
-| uint32_t | Text color of the counter when the text input has not reached the maximum character limit, in 0xARGB format. **0** is returned if the color is not set using [OH_ArkUI_ShowCounterConfig_SetCounterTextColor](capi-text-common-h.md#oh_arkui_showcounterconfig_setcountertextcolor); otherwise, the set color value is returned. |
+| uint32_t | Text color of the counter when the text input has not reached the maximum character limit, in 0xARGB format. **0** is returned if the color is not set using [OH_ArkUI_ShowCounterConfig_SetCounterTextColor()](capi-text-common-h.md#oh_arkui_showcounterconfig_setcountertextcolor); otherwise, the set color value is returned. |
 
 ### OH_ArkUI_ShowCounterConfig_GetCounterTextOverflowColor()
 
@@ -738,7 +738,7 @@ Obtains the text color of the counter when the text input exceeds the maximum ch
 
 | Type | Description |
 | -- | -- |
-| uint32_t | Text color of the counter when the text input exceeds the maximum character limit, in 0xARGB format. **0** is returned if the color is not set using [OH_ArkUI_ShowCounterConfig_SetCounterTextOverflowColor](capi-text-common-h.md#oh_arkui_showcounterconfig_setcountertextoverflowcolor); otherwise, the set color value is returned. |
+| uint32_t | Text color of the counter when the text input exceeds the maximum character limit, in 0xARGB format. **0** is returned if the color is not set using [OH_ArkUI_ShowCounterConfig_SetCounterTextOverflowColor()](capi-text-common-h.md#oh_arkui_showcounterconfig_setcountertextoverflowcolor); otherwise, the set color value is returned. |
 
 ### OH_ArkUI_TextMenuItem_Create()
 
@@ -748,7 +748,7 @@ ArkUI_TextMenuItem* OH_ArkUI_TextMenuItem_Create()
 
 **Description**
 
-Creates a text menu item object for customizing the text selection menu or extending the system menu. It is applicable when custom menu items need to be added, such as sharing to a specific platform or performing custom editing operations. When this object is no longer used, call [OH_ArkUI_TextMenuItem_Dispose](capi-text-common-h.md#oh_arkui_textmenuitem_dispose) to dispose of it.
+Creates a text menu item object for customizing the text selection menu or extending the system menu. It is applicable when custom menu items need to be added, such as sharing to a specific platform or performing custom editing operations. When this object is no longer used, call [OH_ArkUI_TextMenuItem_Dispose()](capi-text-common-h.md#oh_arkui_textmenuitem_dispose) to dispose of it.
 
 <!--Device-ArkUI_TextMenuItem* OH_ArkUI_TextMenuItem_Create()--><!--Device-ArkUI_TextMenuItem* OH_ArkUI_TextMenuItem_Create()-End-->
 
@@ -770,7 +770,7 @@ void OH_ArkUI_TextMenuItem_Dispose(ArkUI_TextMenuItem* textMenuItem)
 
 **Description**
 
-Disposes of the text menu item object created by [OH_ArkUI_TextMenuItem_Create](capi-text-common-h.md#oh_arkui_textmenuitem_create).
+Disposes of the text menu item object created by [OH_ArkUI_TextMenuItem_Create()](capi-text-common-h.md#oh_arkui_textmenuitem_create).
 
 <!--Device-void OH_ArkUI_TextMenuItem_Dispose(ArkUI_TextMenuItem* textMenuItem)--><!--Device-void OH_ArkUI_TextMenuItem_Dispose(ArkUI_TextMenuItem* textMenuItem)-End-->
 
@@ -792,7 +792,7 @@ ArkUI_TextEditMenuOptions* OH_ArkUI_TextEditMenuOptions_Create()
 
 **Description**
 
-Creates a text menu extension object for extending the text editing menu functionality. It is applicable when custom menu items need to be added to the text editing component, such as inserting special characters or performing quick formatting. When this object is no longer used, call [OH_ArkUI_TextEditMenuOptions_Dispose](capi-text-common-h.md#oh_arkui_texteditmenuoptions_dispose) to dispose of it.
+Creates a text menu extension object for extending the text editing menu functionality. It is applicable when custom menu items need to be added to the text editing component, such as inserting special characters or performing quick formatting. When this object is no longer used, call [OH_ArkUI_TextEditMenuOptions_Dispose()](capi-text-common-h.md#oh_arkui_texteditmenuoptions_dispose) to dispose of it.
 
 <!--Device-ArkUI_TextEditMenuOptions* OH_ArkUI_TextEditMenuOptions_Create()--><!--Device-ArkUI_TextEditMenuOptions* OH_ArkUI_TextEditMenuOptions_Create()-End-->
 
@@ -814,7 +814,7 @@ void OH_ArkUI_TextEditMenuOptions_Dispose(ArkUI_TextEditMenuOptions* editMenuOpt
 
 **Description**
 
-Disposes of the text menu extension object created by [OH_ArkUI_TextEditMenuOptions_Create](capi-text-common-h.md#oh_arkui_texteditmenuoptions_create).
+Disposes of the text menu extension object created by [OH_ArkUI_TextEditMenuOptions_Create()](capi-text-common-h.md#oh_arkui_texteditmenuoptions_create).
 
 <!--Device-void OH_ArkUI_TextEditMenuOptions_Dispose(ArkUI_TextEditMenuOptions* editMenuOptions)--><!--Device-void OH_ArkUI_TextEditMenuOptions_Dispose(ArkUI_TextEditMenuOptions* editMenuOptions)-End-->
 
@@ -836,7 +836,7 @@ ArkUI_TextSelectionMenuOptions* OH_ArkUI_TextSelectionMenuOptions_Create()
 
 **Description**
 
-Creates a custom text selection menu object for configuring the content and behavior of the text selection menu. It is applicable when the text selection menu needs to be fully customized, such as replacing the default menu and adding application-specific operations. When this object is no longer used, call [OH_ArkUI_TextSelectionMenuOptions_Dispose](capi-text-common-h.md#oh_arkui_textselectionmenuoptions_dispose) to dispose of it.
+Creates a custom text selection menu object for configuring the content and behavior of the text selection menu. It is applicable when the text selection menu needs to be fully customized, such as replacing the default menu and adding application-specific operations. When this object is no longer used, call [OH_ArkUI_TextSelectionMenuOptions_Dispose()](capi-text-common-h.md#oh_arkui_textselectionmenuoptions_dispose) to dispose of it.
 
 <!--Device-ArkUI_TextSelectionMenuOptions* OH_ArkUI_TextSelectionMenuOptions_Create()--><!--Device-ArkUI_TextSelectionMenuOptions* OH_ArkUI_TextSelectionMenuOptions_Create()-End-->
 
@@ -858,7 +858,7 @@ void OH_ArkUI_TextSelectionMenuOptions_Dispose(ArkUI_TextSelectionMenuOptions* s
 
 **Description**
 
-Disposes of the custom text selection menu object created by [OH_ArkUI_TextSelectionMenuOptions_Create](capi-text-common-h.md#oh_arkui_textselectionmenuoptions_create).
+Disposes of the custom text selection menu object created by [OH_ArkUI_TextSelectionMenuOptions_Create()](capi-text-common-h.md#oh_arkui_textselectionmenuoptions_create).
 
 <!--Device-void OH_ArkUI_TextSelectionMenuOptions_Dispose(ArkUI_TextSelectionMenuOptions* selectionMenuOptions)--><!--Device-void OH_ArkUI_TextSelectionMenuOptions_Dispose(ArkUI_TextSelectionMenuOptions* selectionMenuOptions)-End-->
 
@@ -880,7 +880,7 @@ ArkUI_TextContentBaseController* OH_ArkUI_TextContentBaseController_Create()
 
 **Description**
 
-Creates a text content base controller object. When this object is no longer used, call [OH_ArkUI_TextContentBaseController_Dispose](capi-text-common-h.md#oh_arkui_textcontentbasecontroller_dispose) to dispose of it.
+Creates a text content base controller object. When this object is no longer used, call [OH_ArkUI_TextContentBaseController_Dispose()](capi-text-common-h.md#oh_arkui_textcontentbasecontroller_dispose) to dispose of it.
 
 <!--Device-ArkUI_TextContentBaseController* OH_ArkUI_TextContentBaseController_Create()--><!--Device-ArkUI_TextContentBaseController* OH_ArkUI_TextContentBaseController_Create()-End-->
 
@@ -902,7 +902,7 @@ void OH_ArkUI_TextContentBaseController_Dispose(ArkUI_TextContentBaseController*
 
 **Description**
 
-Disposes of the text content base controller object created by [OH_ArkUI_TextContentBaseController_Create](capi-text-common-h.md#oh_arkui_textcontentbasecontroller_create).
+Disposes of the text content base controller object created by [OH_ArkUI_TextContentBaseController_Create()](capi-text-common-h.md#oh_arkui_textcontentbasecontroller_create).
 
 <!--Device-void OH_ArkUI_TextContentBaseController_Dispose(ArkUI_TextContentBaseController* controller)--><!--Device-void OH_ArkUI_TextContentBaseController_Dispose(ArkUI_TextContentBaseController* controller)-End-->
 
@@ -970,7 +970,7 @@ OH_ArkUI_DecorationStyleOptions* OH_ArkUI_DecorationStyleOptions_Create()
 
 **Description**
 
-Creates a decoration style object for setting the type, style, and color of text decorative lines. It is applicable when decoration effects such as underlines or strikethroughs need to be added to text, for example, in rich text editors, hyperlink text, or price tags. When this object is no longer used, call [OH_ArkUI_DecorationStyleOptions_Destroy](capi-text-common-h.md#oh_arkui_decorationstyleoptions_destroy) to destroy it.
+Creates a decoration style object for setting the type, style, and color of text decorative lines. It is applicable when decoration effects such as underlines or strikethroughs need to be added to text, for example, in rich text editors, hyperlink text, or price tags. When this object is no longer used, call [OH_ArkUI_DecorationStyleOptions_Destroy()](capi-text-common-h.md#oh_arkui_decorationstyleoptions_destroy) to destroy it.
 
 <!--Device-OH_ArkUI_DecorationStyleOptions* OH_ArkUI_DecorationStyleOptions_Create()--><!--Device-OH_ArkUI_DecorationStyleOptions* OH_ArkUI_DecorationStyleOptions_Create()-End-->
 
@@ -992,7 +992,7 @@ void OH_ArkUI_DecorationStyleOptions_Destroy(OH_ArkUI_DecorationStyleOptions* op
 
 **Description**
 
-Destroys the decoration style object created by [OH_ArkUI_DecorationStyleOptions_Create](capi-text-common-h.md#oh_arkui_decorationstyleoptions_create).
+Destroys the decoration style object created by [OH_ArkUI_DecorationStyleOptions_Create()](capi-text-common-h.md#oh_arkui_decorationstyleoptions_create).
 
 <!--Device-void OH_ArkUI_DecorationStyleOptions_Destroy(OH_ArkUI_DecorationStyleOptions* options)--><!--Device-void OH_ArkUI_DecorationStyleOptions_Destroy(OH_ArkUI_DecorationStyleOptions* options)-End-->
 

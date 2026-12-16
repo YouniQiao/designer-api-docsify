@@ -103,10 +103,10 @@ arkweb_scheme_handler.h是ArkWeb中用于拦截和自定义网络请求的完整
 | [int32_t OH_ArkWebResourceHandler_DidReceiveData(const ArkWeb_ResourceHandler\* resourceHandler, const uint8_t\* buffer, int64_t bufLen)](#oh_arkwebresourcehandler_didreceivedata) | - | 将构造的响应体传递给被拦截的请求。在设置响应头后调用，用于发送响应数据。可以多次调用来分块传输数据，在传输完成后需调用OH_ArkWebResourceHandler_DidFinish通知请求结束。 |
 | [int32_t OH_ArkWebResourceHandler_DidFinish(const ArkWeb_ResourceHandler\* resourceHandler)](#oh_arkwebresourcehandler_didfinish) | - | 通知ArkWeb内核被拦截的请求已经完成，并且没有更多的数据可用。该函数向内核发送完成信号，内核将结束该请求的处理，并清理相关的内部资源。调用此函数后，不能再对该请求调用其他处理函数。如果请求过程中发生错误， 应使用OH_ArkWebResourceHandler_DidFailWithError通知内核。 |
 | [int32_t OH_ArkWebResourceHandler_DidFailWithError(const ArkWeb_ResourceHandler\* resourceHandler, ArkWeb_NetError errorCode)](#oh_arkwebresourcehandler_didfailwitherror) | - | 通知ArkWeb内核，被拦截的请求应该失败。在权限验证失败、资源不存在、网络错误等场景下调用，用于标记请求失败并通过错误码告知客户端具体失败原因。 |
-| [int32_t OH_ArkWebResourceHandler_DidFailWithErrorV2(const ArkWeb_ResourceHandler\* resourceHandler, ArkWeb_NetError errorCode, bool completeIfNoResponse)](#oh_arkwebresourcehandler_didfailwitherrorv2) | - | 通知ArkWeb内核，被拦截的请求应该失败。对比[OH_ArkWebResourceHandler_DidFailWithError](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didfailwitherror)接口，新增参数completeIfNoResponse，值为true时， 若之前未调用过[OH_ArkWebResourceHandler_DidReceiveResponse](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didreceiveresponse)，则会自动生成一个response以完成此次网络请求，网络错误码为-104；值为false时，将等待应用调用 [OH_ArkWebResourceHandler_DidReceiveResponse](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didreceiveresponse)并传入response，不会直接完成此次网络请求。 |
+| [int32_t OH_ArkWebResourceHandler_DidFailWithErrorV2(const ArkWeb_ResourceHandler\* resourceHandler, ArkWeb_NetError errorCode, bool completeIfNoResponse)](#oh_arkwebresourcehandler_didfailwitherrorv2) | - | 通知ArkWeb内核，被拦截的请求应该失败。对比[OH_ArkWebResourceHandler_DidFailWithError()](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didfailwitherror)接口，新增参数completeIfNoResponse，值为true时， 若之前未调用过[OH_ArkWebResourceHandler_DidReceiveResponse()](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didreceiveresponse)，则会自动生成一个response以完成此次网络请求，网络错误码为-104；值为false时，将等待应用调用 [OH_ArkWebResourceHandler_DidReceiveResponse()](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didreceiveresponse)并传入response，不会直接完成此次网络请求。 |
 | [void OH_ArkWeb_CreateErrorInfo(ArkWeb_ErrorInfo\*\* errorInfo)](#oh_arkweb_createerrorinfo) | - | 创建一个ArkWeb_ErrorInfo对象。 如果errorInfo为空，则不做任何操作。 如果创建成功，则*errorInfo指向新创建的对象。当不再需要时，必须使用OH_ArkWeb_DestroyErrorInfo进行销毁。 如果创建失败，*errorInfo将被设置为NULL。 |
 | [void OH_ArkWeb_DestroyErrorInfo(ArkWeb_ErrorInfo\* errorInfo)](#oh_arkweb_destroyerrorinfo) | - | 销毁ArkWeb_ErrorInfo。 |
-| [int32_t OH_ArkWebErrorInfo_SetCompleteIfNoResponse(ArkWeb_ErrorInfo\* errorInfo, bool completeIfNoResponse)](#oh_arkweberrorinfo_setcompleteifnoresponse) | - | 设置是否在未收到响应时自动生成响应。如果completeIfNoResponse设置为true，当调用[OH_ArkWebResourceHandler_DidFailWithErrorInfo](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didfailwitherrorinfo)时， 若之前未调用过[OH_ArkWebResourceHandler_DidReceiveResponse](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didreceiveresponse)，则会自动构造一个响应来完成请求。 |
+| [int32_t OH_ArkWebErrorInfo_SetCompleteIfNoResponse(ArkWeb_ErrorInfo\* errorInfo, bool completeIfNoResponse)](#oh_arkweberrorinfo_setcompleteifnoresponse) | - | 设置是否在未收到响应时自动生成响应。如果completeIfNoResponse设置为true，当调用[OH_ArkWebResourceHandler_DidFailWithErrorInfo()](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didfailwitherrorinfo)时， 若之前未调用过[OH_ArkWebResourceHandler_DidReceiveResponse()](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didreceiveresponse)，则会自动构造一个响应来完成请求。 |
 | [bool OH_ArkWebErrorInfo_GetCompleteIfNoResponse(const ArkWeb_ErrorInfo\* errorInfo)](#oh_arkweberrorinfo_getcompleteifnoresponse) | - | 获取是否在未收到响应时自动生成响应。 |
 | [int32_t OH_ArkWebErrorInfo_SetCustomErrorCode(ArkWeb_ErrorInfo\* errorInfo, int32_t errorCode)](#oh_arkweberrorinfo_setcustomerrorcode) | - | 设置自定义错误码。web引擎将通过onErrorReceive将自定义错误代码直接传递给应用程序。 |
 | [int32_t OH_ArkWebErrorInfo_GetCustomErrorCode(const ArkWeb_ErrorInfo\* errorInfo)](#oh_arkweberrorinfo_getcustomerrorcode) | - | 获取之前设置的自定义错误码。 |
@@ -114,7 +114,7 @@ arkweb_scheme_handler.h是ArkWeb中用于拦截和自定义网络请求的完整
 | [ArkWeb_NetError OH_ArkWebErrorInfo_GetErrorCode(const ArkWeb_ErrorInfo\* errorInfo)](#oh_arkweberrorinfo_geterrorcode) | - | 获取之前设置的错误码。 |
 | [int32_t OH_ArkWebResponse_SetErrorInfo(ArkWeb_Response\* response, ArkWeb_ErrorInfo\* errorInfo)](#oh_arkwebresponse_seterrorinfo) | - | 为ArkWeb_Response设置错误信息。所有权不会转移，调用方必须确保errorInfo在[ArkWeb_OnRequestStop](capi-arkweb-scheme-handler-h.md#arkweb_onrequeststop)触发之前保持有效。 |
 | [ArkWeb_ErrorInfo\* OH_ArkWebResponse_GetErrorInfo(const ArkWeb_Response\* response)](#oh_arkwebresponse_geterrorinfo) | - | 获取先前设置的ArkWeb_ErrorInfo。 |
-| [int32_t OH_ArkWebResourceHandler_DidFailWithErrorInfo(const ArkWeb_ResourceHandler\* resourceHandler, const ArkWeb_ErrorInfo\* errorInfo)](#oh_arkwebresourcehandler_didfailwitherrorinfo) | - | 通知Web引擎该请求应携带错误信息而失败。与[OH_ArkWebResourceHandler_DidFailWithErrorV2](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didfailwitherrorv2)相比，此接口使用ArkWeb_ErrorInfo对象 来携带错误码、自定义错误码和completeIfNoResponse设置。 |
+| [int32_t OH_ArkWebResourceHandler_DidFailWithErrorInfo(const ArkWeb_ResourceHandler\* resourceHandler, const ArkWeb_ErrorInfo\* errorInfo)](#oh_arkwebresourcehandler_didfailwitherrorinfo) | - | 通知Web引擎该请求应携带错误信息而失败。与[OH_ArkWebResourceHandler_DidFailWithErrorV2()](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didfailwitherrorv2)相比，此接口使用ArkWeb_ErrorInfo对象 来携带错误码、自定义错误码和completeIfNoResponse设置。 |
 | [void OH_ArkWeb_ReleaseString(char\* string)](#oh_arkweb_releasestring) | - | 释放由NDK接口创建的字符串。 |
 | [void OH_ArkWeb_ReleaseByteArray(uint8_t\* byteArray)](#oh_arkweb_releasebytearray) | - | 释放由NDK接口创建的字节数组。 |
 
@@ -443,7 +443,7 @@ void* OH_ArkWebResourceRequest_GetUserData(const ArkWeb_ResourceRequest* resourc
 
 | 类型 | 说明 |
 | -- | -- |
-| void\* | 指向用户数据的指针。该指针由开发者通过[OH_ArkWebResourceRequest_SetUserData](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcerequest_setuserdata)设置，可用于在回调中传递自定义上下文信息。 |
+| void\* | 指向用户数据的指针。该指针由开发者通过[OH_ArkWebResourceRequest_SetUserData()](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcerequest_setuserdata)设置，可用于在回调中传递自定义上下文信息。 |
 
 ### OH_ArkWebResourceRequest_GetMethod()
 
@@ -1243,7 +1243,7 @@ void OH_ArkWeb_CreateSchemeHandler(ArkWeb_SchemeHandler** schemeHandler)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [ArkWeb_SchemeHandler](capi-web-arkweb-schemehandler-.md)\*\* schemeHandler | 返回创建的ArkWeb_SchemeHandler。在不需要时使用[OH_ArkWeb_DestroySchemeHandler](capi-arkweb-scheme-handler-h.md#oh_arkweb_destroyschemehandler)销毁它。 |
+| [ArkWeb_SchemeHandler](capi-web-arkweb-schemehandler-.md)\*\* schemeHandler | 返回创建的ArkWeb_SchemeHandler。在不需要时使用[OH_ArkWeb_DestroySchemeHandler()](capi-arkweb-scheme-handler-h.md#oh_arkweb_destroyschemehandler)销毁它。 |
 
 ### OH_ArkWeb_DestroySchemeHandler()
 
@@ -1955,7 +1955,7 @@ int32_t OH_ArkWebResourceHandler_DidFailWithErrorV2(const ArkWeb_ResourceHandler
 
 **描述：**
 
-通知ArkWeb内核，被拦截的请求应该失败。对比[OH_ArkWebResourceHandler_DidFailWithError](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didfailwitherror)接口，新增参数completeIfNoResponse，值为true时， 若之前未调用过[OH_ArkWebResourceHandler_DidReceiveResponse](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didreceiveresponse)，则会自动生成一个response以完成此次网络请求，网络错误码为-104；值为false时，将等待应用调用 [OH_ArkWebResourceHandler_DidReceiveResponse](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didreceiveresponse)并传入response，不会直接完成此次网络请求。
+通知ArkWeb内核，被拦截的请求应该失败。对比[OH_ArkWebResourceHandler_DidFailWithError()](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didfailwitherror)接口，新增参数completeIfNoResponse，值为true时， 若之前未调用过[OH_ArkWebResourceHandler_DidReceiveResponse()](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didreceiveresponse)，则会自动生成一个response以完成此次网络请求，网络错误码为-104；值为false时，将等待应用调用 [OH_ArkWebResourceHandler_DidReceiveResponse()](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didreceiveresponse)并传入response，不会直接完成此次网络请求。
 
 <!--Device-int32_t OH_ArkWebResourceHandler_DidFailWithErrorV2(const ArkWeb_ResourceHandler* resourceHandler, ArkWeb_NetError errorCode, bool completeIfNoResponse)--><!--Device-int32_t OH_ArkWebResourceHandler_DidFailWithErrorV2(const ArkWeb_ResourceHandler* resourceHandler, ArkWeb_NetError errorCode, bool completeIfNoResponse)-End-->
 
@@ -1969,7 +1969,7 @@ int32_t OH_ArkWebResourceHandler_DidFailWithErrorV2(const ArkWeb_ResourceHandler
 | -- | -- |
 | [const ArkWeb_ResourceHandler](capi-web-arkweb-resourcehandler-.md)\* resourceHandler | 用于被拦截的URL请求。可以通过ArkWeb_ResourceHandler发送自定义响应头以及自定义响应体。 |
 | [ArkWeb_NetError](capi-arkweb-net-error-list-h.md#arkweb_neterror) errorCode | 该请求的错误码。请参考[arkweb_net_error_list.h](capi-arkweb-net-error-list-h.md)。 |
-| bool completeIfNoResponse | 若之前未调用过[OH_ArkWebResourceHandler_DidReceiveResponse](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didreceiveresponse)，调用 [OH_ArkWebResourceHandler_DidFailWithErrorV2](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didfailwitherrorv2)时，此次网络请求是否完成；值为true时，若之前未调用过 [OH_ArkWebResourceHandler_DidReceiveResponse](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didreceiveresponse)，则会自动生成一个response以完成此次网络请求，网络错误码为-104；值为false时，将等待应用调用 [OH_ArkWebResourceHandler_DidReceiveResponse](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didreceiveresponse)并传入response，不会直接完成此次网络请求。 |
+| bool completeIfNoResponse | 若之前未调用过[OH_ArkWebResourceHandler_DidReceiveResponse()](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didreceiveresponse)，调用 [OH_ArkWebResourceHandler_DidFailWithErrorV2()](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didfailwitherrorv2)时，此次网络请求是否完成；值为true时，若之前未调用过 [OH_ArkWebResourceHandler_DidReceiveResponse()](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didreceiveresponse)，则会自动生成一个response以完成此次网络请求，网络错误码为-104；值为false时，将等待应用调用 [OH_ArkWebResourceHandler_DidReceiveResponse()](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didreceiveresponse)并传入response，不会直接完成此次网络请求。 |
 
 **返回值：**
 
@@ -2029,7 +2029,7 @@ int32_t OH_ArkWebErrorInfo_SetCompleteIfNoResponse(ArkWeb_ErrorInfo* errorInfo, 
 
 **描述：**
 
-设置是否在未收到响应时自动生成响应。如果completeIfNoResponse设置为true，当调用[OH_ArkWebResourceHandler_DidFailWithErrorInfo](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didfailwitherrorinfo)时， 若之前未调用过[OH_ArkWebResourceHandler_DidReceiveResponse](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didreceiveresponse)，则会自动构造一个响应来完成请求。
+设置是否在未收到响应时自动生成响应。如果completeIfNoResponse设置为true，当调用[OH_ArkWebResourceHandler_DidFailWithErrorInfo()](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didfailwitherrorinfo)时， 若之前未调用过[OH_ArkWebResourceHandler_DidReceiveResponse()](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didreceiveresponse)，则会自动构造一个响应来完成请求。
 
 <!--Device-int32_t OH_ArkWebErrorInfo_SetCompleteIfNoResponse(ArkWeb_ErrorInfo* errorInfo, bool completeIfNoResponse)--><!--Device-int32_t OH_ArkWebErrorInfo_SetCompleteIfNoResponse(ArkWeb_ErrorInfo* errorInfo, bool completeIfNoResponse)-End-->
 
@@ -2257,7 +2257,7 @@ int32_t OH_ArkWebResourceHandler_DidFailWithErrorInfo(const ArkWeb_ResourceHandl
 
 **描述：**
 
-通知Web引擎该请求应携带错误信息而失败。与[OH_ArkWebResourceHandler_DidFailWithErrorV2](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didfailwitherrorv2)相比，此接口使用ArkWeb_ErrorInfo对象 来携带错误码、自定义错误码和completeIfNoResponse设置。
+通知Web引擎该请求应携带错误信息而失败。与[OH_ArkWebResourceHandler_DidFailWithErrorV2()](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcehandler_didfailwitherrorv2)相比，此接口使用ArkWeb_ErrorInfo对象 来携带错误码、自定义错误码和completeIfNoResponse设置。
 
 <!--Device-int32_t OH_ArkWebResourceHandler_DidFailWithErrorInfo(const ArkWeb_ResourceHandler* resourceHandler, const ArkWeb_ErrorInfo* errorInfo)--><!--Device-int32_t OH_ArkWebResourceHandler_DidFailWithErrorInfo(const ArkWeb_ResourceHandler* resourceHandler, const ArkWeb_ErrorInfo* errorInfo)-End-->
 

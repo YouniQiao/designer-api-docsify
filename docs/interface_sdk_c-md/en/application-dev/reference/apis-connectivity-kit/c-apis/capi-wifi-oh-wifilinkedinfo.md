@@ -6,7 +6,7 @@ typedef struct OH_WifiLinkedInfo {...} OH_WifiLinkedInfo
 
 ## Overview
 
-Represents the Wi-Fi connection information.<br> This structure describes the hotspot information of the current station connection. The information can be obtained by calling [OH_Wifi_GetLinkedInfo](capi-oh-wifi-h.md#oh_wifi_getlinkedinfo).
+Represents the Wi-Fi connection information.<br> This structure describes the hotspot information of the current station connection. The information can be obtained by calling [OH_Wifi_GetLinkedInfo()](capi-oh-wifi-h.md#oh_wifi_getlinkedinfo).
 
 <!--Device-typedef struct OH_WifiLinkedInfo {...} OH_WifiLinkedInfo--><!--Device-typedef struct OH_WifiLinkedInfo {...} OH_WifiLinkedInfo-End-->
 

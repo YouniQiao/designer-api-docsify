@@ -25,15 +25,15 @@ The file declares the functions of the media struct AVBuffer.
 
 | Name | Description |
 | -- | -- |
-| [OH_AVBuffer \*OH_AVBuffer_Create(int32_t capacity)](#oh_avbuffer_create) | Creates an OH_AVBuffer instance. You must call [OH_AVBuffer_Destroy](capi-native-avbuffer-h.md#oh_avbuffer_destroy) to manually release the OH_AVBuffer instance returned. |
+| [OH_AVBuffer \*OH_AVBuffer_Create(int32_t capacity)](#oh_avbuffer_create) | Creates an OH_AVBuffer instance. You must call [OH_AVBuffer_Destroy()](capi-native-avbuffer-h.md#oh_avbuffer_destroy) to manually release the OH_AVBuffer instance returned. |
 | [OH_AVErrCode OH_AVBuffer_Destroy(OH_AVBuffer \*buffer)](#oh_avbuffer_destroy) | Releases an OH_AVBuffer instance. A buffer cannot be destroyed repeatedly. |
 | [OH_AVErrCode OH_AVBuffer_GetBufferAttr(OH_AVBuffer \*buffer, OH_AVCodecBufferAttr \*attr)](#oh_avbuffer_getbufferattr) | Obtains the basic attributes, including **pts**, **size**, **offset**, and **flags**, of a buffer. |
 | [OH_AVErrCode OH_AVBuffer_SetBufferAttr(OH_AVBuffer \*buffer, const OH_AVCodecBufferAttr \*attr)](#oh_avbuffer_setbufferattr) | Sets the basic attributes, including **pts**, **size**, **offset**, and **flags**, of a buffer. |
-| [OH_AVFormat \*OH_AVBuffer_GetParameter(OH_AVBuffer \*buffer)](#oh_avbuffer_getparameter) | Obtains parameters except basic attributes of a buffer. The information is carried in an OH_AVFormat instance. You must call [OH_AVFormat_Destroy](capi-native-avformat-h.md#oh_avformat_destroy) to manually release the OH_AVFormat instance returned. |
+| [OH_AVFormat \*OH_AVBuffer_GetParameter(OH_AVBuffer \*buffer)](#oh_avbuffer_getparameter) | Obtains parameters except basic attributes of a buffer. The information is carried in an OH_AVFormat instance. You must call [OH_AVFormat_Destroy()](capi-native-avformat-h.md#oh_avformat_destroy) to manually release the OH_AVFormat instance returned. |
 | [OH_AVErrCode OH_AVBuffer_SetParameter(OH_AVBuffer \*buffer, const OH_AVFormat \*format)](#oh_avbuffer_setparameter) | Sets parameters except basic attributes of a buffer. The information is carried in an OH_AVFormat instance. |
 | [uint8_t \*OH_AVBuffer_GetAddr(OH_AVBuffer \*buffer)](#oh_avbuffer_getaddr) | Obtains the virtual address of a data buffer. |
 | [int32_t OH_AVBuffer_GetCapacity(OH_AVBuffer \*buffer)](#oh_avbuffer_getcapacity) | Obtains the capacity (in bytes) of a buffer. |
-| [OH_NativeBuffer \*OH_AVBuffer_GetNativeBuffer(OH_AVBuffer \*buffer)](#oh_avbuffer_getnativebuffer) | Obtains the pointer to an OH_NativeBuffer instance. You must call [OH_NativeBuffer_Unreference](../../apis-arkgraphics2d/c-apis/capi-native-buffer-h.md#oh_nativebuffer_unreference) to manually release the OH_NativeBuffer instance returned. |
+| [OH_NativeBuffer \*OH_AVBuffer_GetNativeBuffer(OH_AVBuffer \*buffer)](#oh_avbuffer_getnativebuffer) | Obtains the pointer to an OH_NativeBuffer instance. You must call [OH_NativeBuffer_Unreference()](../../apis-arkgraphics2d/c-apis/capi-native-buffer-h.md#oh_nativebuffer_unreference) to manually release the OH_NativeBuffer instance returned. |
 
 ## Function description
 
@@ -45,7 +45,7 @@ OH_AVBuffer *OH_AVBuffer_Create(int32_t capacity)
 
 **Description**
 
-Creates an OH_AVBuffer instance. You must call [OH_AVBuffer_Destroy](capi-native-avbuffer-h.md#oh_avbuffer_destroy) to manually release the OH_AVBuffer instance returned.
+Creates an OH_AVBuffer instance. You must call [OH_AVBuffer_Destroy()](capi-native-avbuffer-h.md#oh_avbuffer_destroy) to manually release the OH_AVBuffer instance returned.
 
 <!--Device-OH_AVBuffer *OH_AVBuffer_Create(int32_t capacity)--><!--Device-OH_AVBuffer *OH_AVBuffer_Create(int32_t capacity)-End-->
 
@@ -159,7 +159,7 @@ OH_AVFormat *OH_AVBuffer_GetParameter(OH_AVBuffer *buffer)
 
 **Description**
 
-Obtains parameters except basic attributes of a buffer. The information is carried in an OH_AVFormat instance. You must call [OH_AVFormat_Destroy](capi-native-avformat-h.md#oh_avformat_destroy) to manually release the OH_AVFormat instance returned.
+Obtains parameters except basic attributes of a buffer. The information is carried in an OH_AVFormat instance. You must call [OH_AVFormat_Destroy()](capi-native-avformat-h.md#oh_avformat_destroy) to manually release the OH_AVFormat instance returned.
 
 <!--Device-OH_AVFormat *OH_AVBuffer_GetParameter(OH_AVBuffer *buffer)--><!--Device-OH_AVFormat *OH_AVBuffer_GetParameter(OH_AVBuffer *buffer)-End-->
 
@@ -272,7 +272,7 @@ OH_NativeBuffer *OH_AVBuffer_GetNativeBuffer(OH_AVBuffer *buffer)
 
 **Description**
 
-Obtains the pointer to an OH_NativeBuffer instance. You must call [OH_NativeBuffer_Unreference](../../apis-arkgraphics2d/c-apis/capi-native-buffer-h.md#oh_nativebuffer_unreference) to manually release the OH_NativeBuffer instance returned.
+Obtains the pointer to an OH_NativeBuffer instance. You must call [OH_NativeBuffer_Unreference()](../../apis-arkgraphics2d/c-apis/capi-native-buffer-h.md#oh_nativebuffer_unreference) to manually release the OH_NativeBuffer instance returned.
 
 <!--Device-OH_NativeBuffer *OH_AVBuffer_GetNativeBuffer(OH_AVBuffer *buffer)--><!--Device-OH_NativeBuffer *OH_AVBuffer_GetNativeBuffer(OH_AVBuffer *buffer)-End-->
 

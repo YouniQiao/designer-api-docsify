@@ -27,30 +27,30 @@ This file declares the functions related to the matrix in the drawing module.
 | [OH_Drawing_Matrix\* OH_Drawing_MatrixCreate(void)](#oh_drawing_matrixcreate) | Creates an **OH_Drawing_Matrix** object. |
 | [OH_Drawing_Matrix\* OH_Drawing_MatrixCopy(const OH_Drawing_Matrix\* matrix)](#oh_drawing_matrixcopy) | Creates a copy of a matrix object. |
 | [OH_Drawing_Matrix\* OH_Drawing_MatrixCreateRotation(float deg, float x, float y)](#oh_drawing_matrixcreaterotation) | Creates an **OH_Drawing_Matrix** with the rotation attribute. The matrix is obtained by rotating an identity matrix by a given degree around the rotation point (x, y). |
-| [OH_Drawing_Matrix\* OH_Drawing_MatrixCreateScale(float sx, float sy, float px, float py)](#oh_drawing_matrixcreatescale) | Creates a matrix object with scale attributes. <br>The matrix object is obtained by scaling the identity matrix around the scale center (px, py) with sx and sy as the scale factors. After using the matrix object created by this function, you must call [OH_Drawing_MatrixDestroy](capi-drawing-matrix-h.md#oh_drawing_matrixdestroy) to release the memory occupied by the object. |
+| [OH_Drawing_Matrix\* OH_Drawing_MatrixCreateScale(float sx, float sy, float px, float py)](#oh_drawing_matrixcreatescale) | Creates a matrix object with scale attributes. <br>The matrix object is obtained by scaling the identity matrix around the scale center (px, py) with sx and sy as the scale factors. After using the matrix object created by this function, you must call [OH_Drawing_MatrixDestroy()](capi-drawing-matrix-h.md#oh_drawing_matrixdestroy) to release the memory occupied by the object. |
 | [OH_Drawing_Matrix\* OH_Drawing_MatrixCreateTranslation(float dx, float dy)](#oh_drawing_matrixcreatetranslation) | Creates an **OH_Drawing_Matrix** with the translation attribute. The matrix is obtained by translating the identity matrix by the distance (dx, dy). |
-| [void OH_Drawing_MatrixSetMatrix(OH_Drawing_Matrix\* matrix, float scaleX, float skewX, float transX, float skewY, float scaleY, float transY, float persp0, float persp1, float persp2)](#oh_drawing_matrixsetmatrix) | Sets matrix parameters for an **OH_Drawing_Matrix** object. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **OH_Drawing_Matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [bool OH_Drawing_MatrixSetRectToRect(OH_Drawing_Matrix\* matrix, const OH_Drawing_Rect\* src, const OH_Drawing_Rect\* dst, OH_Drawing_ScaleToFit stf)](#oh_drawing_matrixsetrecttorect) | Scales a matrix to map a source rectangle to a destination rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **matrix**, **src**, and **dst** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [void OH_Drawing_MatrixPreRotate(OH_Drawing_Matrix\* matrix, float degree, float px, float py)](#oh_drawing_matrixprerotate) | Premultiplies this matrix by a matrix that is derived from an identity matrix after it has been rotated by a given degree around the rotation point (px, py). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [void OH_Drawing_MatrixPreScale(OH_Drawing_Matrix\* matrix, float sx, float sy, float px, float py)](#oh_drawing_matrixprescale) | Premultiplies this matrix by a matrix that is derived from an identity matrix after it has been scaled by the factors (sx, sy) around the scale point (px, py). <br>This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). <br>If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [void OH_Drawing_MatrixPreTranslate(OH_Drawing_Matrix\* matrix, float dx, float dy)](#oh_drawing_matrixpretranslate) | Premultiplies this matrix by a matrix that is derived from an identity matrix after it has been translated by a given distance (dx, dy). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [void OH_Drawing_MatrixPostRotate(OH_Drawing_Matrix\* matrix, float degree, float px, float py)](#oh_drawing_matrixpostrotate) | Post multiplies this matrix by a matrix that is derived from an identity matrix after it has been rotated by a given degree around the rotation point (px, py). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [void OH_Drawing_MatrixPostScale(OH_Drawing_Matrix\* matrix, float sx, float sy, float px, float py)](#oh_drawing_matrixpostscale) | Post multiplies this matrix by a matrix that is derived from an identity matrix after it has been scaled by the factors (sx, sy) around the scale point (px, py). <br>This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). <br>If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [void OH_Drawing_MatrixPostTranslate(OH_Drawing_Matrix\* matrix, float dx, float dy)](#oh_drawing_matrixposttranslate) | Post multiplies this matrix by a matrix that is derived from an identity matrix after it has been translated by a given distance (dx, dy). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [void OH_Drawing_MatrixReset(OH_Drawing_Matrix\* matrix)](#oh_drawing_matrixreset) | Resets a matrix to an identity matrix. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [void OH_Drawing_MatrixConcat(OH_Drawing_Matrix\* total, const OH_Drawing_Matrix\* a, const OH_Drawing_Matrix\* b)](#oh_drawing_matrixconcat) | Multiplies two matrices to produce a new matrix. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **total**, **a**, and **b** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [void OH_Drawing_MatrixSetMatrix(OH_Drawing_Matrix\* matrix, float scaleX, float skewX, float transX, float skewY, float scaleY, float transY, float persp0, float persp1, float persp2)](#oh_drawing_matrixsetmatrix) | Sets matrix parameters for an **OH_Drawing_Matrix** object. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **OH_Drawing_Matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [bool OH_Drawing_MatrixSetRectToRect(OH_Drawing_Matrix\* matrix, const OH_Drawing_Rect\* src, const OH_Drawing_Rect\* dst, OH_Drawing_ScaleToFit stf)](#oh_drawing_matrixsetrecttorect) | Scales a matrix to map a source rectangle to a destination rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **matrix**, **src**, and **dst** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [void OH_Drawing_MatrixPreRotate(OH_Drawing_Matrix\* matrix, float degree, float px, float py)](#oh_drawing_matrixprerotate) | Premultiplies this matrix by a matrix that is derived from an identity matrix after it has been rotated by a given degree around the rotation point (px, py). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [void OH_Drawing_MatrixPreScale(OH_Drawing_Matrix\* matrix, float sx, float sy, float px, float py)](#oh_drawing_matrixprescale) | Premultiplies this matrix by a matrix that is derived from an identity matrix after it has been scaled by the factors (sx, sy) around the scale point (px, py). <br>This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). <br>If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [void OH_Drawing_MatrixPreTranslate(OH_Drawing_Matrix\* matrix, float dx, float dy)](#oh_drawing_matrixpretranslate) | Premultiplies this matrix by a matrix that is derived from an identity matrix after it has been translated by a given distance (dx, dy). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [void OH_Drawing_MatrixPostRotate(OH_Drawing_Matrix\* matrix, float degree, float px, float py)](#oh_drawing_matrixpostrotate) | Post multiplies this matrix by a matrix that is derived from an identity matrix after it has been rotated by a given degree around the rotation point (px, py). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [void OH_Drawing_MatrixPostScale(OH_Drawing_Matrix\* matrix, float sx, float sy, float px, float py)](#oh_drawing_matrixpostscale) | Post multiplies this matrix by a matrix that is derived from an identity matrix after it has been scaled by the factors (sx, sy) around the scale point (px, py). <br>This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). <br>If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [void OH_Drawing_MatrixPostTranslate(OH_Drawing_Matrix\* matrix, float dx, float dy)](#oh_drawing_matrixposttranslate) | Post multiplies this matrix by a matrix that is derived from an identity matrix after it has been translated by a given distance (dx, dy). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [void OH_Drawing_MatrixReset(OH_Drawing_Matrix\* matrix)](#oh_drawing_matrixreset) | Resets a matrix to an identity matrix. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [void OH_Drawing_MatrixConcat(OH_Drawing_Matrix\* total, const OH_Drawing_Matrix\* a, const OH_Drawing_Matrix\* b)](#oh_drawing_matrixconcat) | Multiplies two matrices to produce a new matrix. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **total**, **a**, and **b** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
 | [OH_Drawing_ErrorCode OH_Drawing_MatrixGetAll(OH_Drawing_Matrix\* matrix, float value[9])](#oh_drawing_matrixgetall) | Obtains all element values of a matrix. |
 | [OH_Drawing_ErrorCode OH_Drawing_MatrixPreConcat(OH_Drawing_Matrix\* a, OH_Drawing_Matrix\* b)](#oh_drawing_matrixpreconcat) | Left-multiplies matrix a by matrix b. |
-| [float OH_Drawing_MatrixGetValue(OH_Drawing_Matrix\* matrix, int index)](#oh_drawing_matrixgetvalue) | Obtains a matrix value of a given index, which ranges from 0 to 8. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. If **index** is less than 0 or greater than 8, **OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE** is returned. |
-| [void OH_Drawing_MatrixRotate(OH_Drawing_Matrix\* matrix, float degree, float px, float py)](#oh_drawing_matrixrotate) | Sets this matrix as an identity matrix and rotates it by a given degree around the rotation point (px, py). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [void OH_Drawing_MatrixTranslate(OH_Drawing_Matrix\* matrix, float dx, float dy)](#oh_drawing_matrixtranslate) | Sets a matrix as an identity matrix and translates it by a given distance (dx, dy). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [void OH_Drawing_MatrixScale(OH_Drawing_Matrix\* matrix, float sx, float sy, float px, float py)](#oh_drawing_matrixscale) | Sets this matrix as an identity matrix and scales it with the factors (sx, sy) at the scale point (px, py). <br>This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). <br>If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [bool OH_Drawing_MatrixInvert(OH_Drawing_Matrix\* matrix, OH_Drawing_Matrix\* inverse)](#oh_drawing_matrixinvert) | Inverts a matrix and returns the result. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **matrix** or **inverse** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [bool OH_Drawing_MatrixSetPolyToPoly(OH_Drawing_Matrix\* matrix, const OH_Drawing_Point2D\* src, const OH_Drawing_Point2D\* dst, uint32_t count)](#oh_drawing_matrixsetpolytopoly) | Generates a transformation matrix by setting source points and destination points. Both the number of source points and that of destination points must be in the range [0, 4]. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. If **count** is less than 0 or greater than 4, **OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE** is returned. |
-| [void OH_Drawing_MatrixMapPoints(const OH_Drawing_Matrix\* matrix, const OH_Drawing_Point2D\* src, OH_Drawing_Point2D\* dst, int count)](#oh_drawing_matrixmappoints) | Maps a source point array to a destination point array by means of matrix transformation. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **matrix**, **src**, and **dst** is NULL or **count** is less than or equal to 0, **<br>OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [bool OH_Drawing_MatrixMapRect(const OH_Drawing_Matrix\* matrix, const OH_Drawing_Rect\* src, OH_Drawing_Rect\* dst)](#oh_drawing_matrixmaprect) | Maps a rectangle to the smallest rectangle that can enclose the vertices to which the four source vertices are mapped by means of matrix transformation. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **matrix**, **src**, and **dst** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [bool OH_Drawing_MatrixIsEqual(OH_Drawing_Matrix\* matrix, OH_Drawing_Matrix\* other)](#oh_drawing_matrixisequal) | Checks whether two **OH_Drawing_Matrix** objects are equal. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **matrix** or **other** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [bool OH_Drawing_MatrixIsIdentity(OH_Drawing_Matrix\* matrix)](#oh_drawing_matrixisidentity) | Checks whether an **OH_Drawing_Matrix** object is an identity matrix. An identity matrix is as follows: \| 1 0 0 \|\| 0 1 0 \|\| 0 0 1 \|. This API may return an error code. For details, see [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget) . If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [float OH_Drawing_MatrixGetValue(OH_Drawing_Matrix\* matrix, int index)](#oh_drawing_matrixgetvalue) | Obtains a matrix value of a given index, which ranges from 0 to 8. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. If **index** is less than 0 or greater than 8, **OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE** is returned. |
+| [void OH_Drawing_MatrixRotate(OH_Drawing_Matrix\* matrix, float degree, float px, float py)](#oh_drawing_matrixrotate) | Sets this matrix as an identity matrix and rotates it by a given degree around the rotation point (px, py). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [void OH_Drawing_MatrixTranslate(OH_Drawing_Matrix\* matrix, float dx, float dy)](#oh_drawing_matrixtranslate) | Sets a matrix as an identity matrix and translates it by a given distance (dx, dy). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [void OH_Drawing_MatrixScale(OH_Drawing_Matrix\* matrix, float sx, float sy, float px, float py)](#oh_drawing_matrixscale) | Sets this matrix as an identity matrix and scales it with the factors (sx, sy) at the scale point (px, py). <br>This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). <br>If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [bool OH_Drawing_MatrixInvert(OH_Drawing_Matrix\* matrix, OH_Drawing_Matrix\* inverse)](#oh_drawing_matrixinvert) | Inverts a matrix and returns the result. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **matrix** or **inverse** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [bool OH_Drawing_MatrixSetPolyToPoly(OH_Drawing_Matrix\* matrix, const OH_Drawing_Point2D\* src, const OH_Drawing_Point2D\* dst, uint32_t count)](#oh_drawing_matrixsetpolytopoly) | Generates a transformation matrix by setting source points and destination points. Both the number of source points and that of destination points must be in the range [0, 4]. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. If **count** is less than 0 or greater than 4, **OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE** is returned. |
+| [void OH_Drawing_MatrixMapPoints(const OH_Drawing_Matrix\* matrix, const OH_Drawing_Point2D\* src, OH_Drawing_Point2D\* dst, int count)](#oh_drawing_matrixmappoints) | Maps a source point array to a destination point array by means of matrix transformation. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **matrix**, **src**, and **dst** is NULL or **count** is less than or equal to 0, **<br>OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [bool OH_Drawing_MatrixMapRect(const OH_Drawing_Matrix\* matrix, const OH_Drawing_Rect\* src, OH_Drawing_Rect\* dst)](#oh_drawing_matrixmaprect) | Maps a rectangle to the smallest rectangle that can enclose the vertices to which the four source vertices are mapped by means of matrix transformation. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **matrix**, **src**, and **dst** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [bool OH_Drawing_MatrixIsEqual(OH_Drawing_Matrix\* matrix, OH_Drawing_Matrix\* other)](#oh_drawing_matrixisequal) | Checks whether two **OH_Drawing_Matrix** objects are equal. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **matrix** or **other** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [bool OH_Drawing_MatrixIsIdentity(OH_Drawing_Matrix\* matrix)](#oh_drawing_matrixisidentity) | Checks whether an **OH_Drawing_Matrix** object is an identity matrix. An identity matrix is as follows: \| 1 0 0 \|\| 0 1 0 \|\| 0 0 1 \|. This API may return an error code. For details, see [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget) . If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
 | [OH_Drawing_ErrorCode OH_Drawing_MatrixIsAffine(const OH_Drawing_Matrix\* matrix, bool\* isAffine)](#oh_drawing_matrixisaffine) | Checks whether the existing matrix is an affine matrix, which includes transformations such as translation, rotation, and scaling. |
 | [OH_Drawing_ErrorCode OH_Drawing_MatrixPreSkew(OH_Drawing_Matrix\* matrix, float kx, float ky, float px, float py)](#oh_drawing_matrixpreskew) | Left multiplies the current matrix by a matrix constructed based on (px, py) and (kx, ky). |
 | [OH_Drawing_ErrorCode OH_Drawing_MatrixRectStaysRect(const OH_Drawing_Matrix\* matrix, bool\* isRectStaysRect)](#oh_drawing_matrixrectstaysrect) | Checks whether the rectangle remains rectangular after being mapped by the current matrix. This condition is met when the matrix is an identity matrix or contains only affine transformations such as translation, scaling, and rotation by 90 degrees. |
@@ -173,7 +173,7 @@ OH_Drawing_Matrix* OH_Drawing_MatrixCreateScale(float sx, float sy, float px, fl
 
 **Description**
 
-Creates a matrix object with scale attributes. <br>The matrix object is obtained by scaling the identity matrix around the scale center (px, py) with sx and sy as the scale factors. After using the matrix object created by this function, you must call [OH_Drawing_MatrixDestroy](capi-drawing-matrix-h.md#oh_drawing_matrixdestroy) to release the memory occupied by the object.
+Creates a matrix object with scale attributes. <br>The matrix object is obtained by scaling the identity matrix around the scale center (px, py) with sx and sy as the scale factors. After using the matrix object created by this function, you must call [OH_Drawing_MatrixDestroy()](capi-drawing-matrix-h.md#oh_drawing_matrixdestroy) to release the memory occupied by the object.
 
 <!--Device-OH_Drawing_Matrix* OH_Drawing_MatrixCreateScale(float sx, float sy, float px, float py)--><!--Device-OH_Drawing_Matrix* OH_Drawing_MatrixCreateScale(float sx, float sy, float px, float py)-End-->
 
@@ -233,7 +233,7 @@ void OH_Drawing_MatrixSetMatrix(OH_Drawing_Matrix* matrix, float scaleX, float s
 
 **Description**
 
-Sets matrix parameters for an **OH_Drawing_Matrix** object. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **OH_Drawing_Matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Sets matrix parameters for an **OH_Drawing_Matrix** object. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **OH_Drawing_Matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-void OH_Drawing_MatrixSetMatrix(OH_Drawing_Matrix* matrix, float scaleX, float skewX, float transX, float skewY, float scaleY, float transY, float persp0, float persp1, float persp2)--><!--Device-void OH_Drawing_MatrixSetMatrix(OH_Drawing_Matrix* matrix, float scaleX, float skewX, float transX, float skewY, float scaleY, float transY, float persp0, float persp1, float persp2)-End-->
 
@@ -264,7 +264,7 @@ bool OH_Drawing_MatrixSetRectToRect(OH_Drawing_Matrix* matrix, const OH_Drawing_
 
 **Description**
 
-Scales a matrix to map a source rectangle to a destination rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **matrix**, **src**, and **dst** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Scales a matrix to map a source rectangle to a destination rectangle. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **matrix**, **src**, and **dst** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-bool OH_Drawing_MatrixSetRectToRect(OH_Drawing_Matrix* matrix, const OH_Drawing_Rect* src, const OH_Drawing_Rect* dst, OH_Drawing_ScaleToFit stf)--><!--Device-bool OH_Drawing_MatrixSetRectToRect(OH_Drawing_Matrix* matrix, const OH_Drawing_Rect* src, const OH_Drawing_Rect* dst, OH_Drawing_ScaleToFit stf)-End-->
 
@@ -295,7 +295,7 @@ void OH_Drawing_MatrixPreRotate(OH_Drawing_Matrix* matrix, float degree, float p
 
 **Description**
 
-Premultiplies this matrix by a matrix that is derived from an identity matrix after it has been rotated by a given degree around the rotation point (px, py). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Premultiplies this matrix by a matrix that is derived from an identity matrix after it has been rotated by a given degree around the rotation point (px, py). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-void OH_Drawing_MatrixPreRotate(OH_Drawing_Matrix* matrix, float degree, float px, float py)--><!--Device-void OH_Drawing_MatrixPreRotate(OH_Drawing_Matrix* matrix, float degree, float px, float py)-End-->
 
@@ -320,7 +320,7 @@ void OH_Drawing_MatrixPreScale(OH_Drawing_Matrix* matrix, float sx, float sy, fl
 
 **Description**
 
-Premultiplies this matrix by a matrix that is derived from an identity matrix after it has been scaled by the factors (sx, sy) around the scale point (px, py). <br>This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). <br>If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Premultiplies this matrix by a matrix that is derived from an identity matrix after it has been scaled by the factors (sx, sy) around the scale point (px, py). <br>This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). <br>If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-void OH_Drawing_MatrixPreScale(OH_Drawing_Matrix* matrix, float sx, float sy, float px, float py)--><!--Device-void OH_Drawing_MatrixPreScale(OH_Drawing_Matrix* matrix, float sx, float sy, float px, float py)-End-->
 
@@ -346,7 +346,7 @@ void OH_Drawing_MatrixPreTranslate(OH_Drawing_Matrix* matrix, float dx, float dy
 
 **Description**
 
-Premultiplies this matrix by a matrix that is derived from an identity matrix after it has been translated by a given distance (dx, dy). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Premultiplies this matrix by a matrix that is derived from an identity matrix after it has been translated by a given distance (dx, dy). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-void OH_Drawing_MatrixPreTranslate(OH_Drawing_Matrix* matrix, float dx, float dy)--><!--Device-void OH_Drawing_MatrixPreTranslate(OH_Drawing_Matrix* matrix, float dx, float dy)-End-->
 
@@ -370,7 +370,7 @@ void OH_Drawing_MatrixPostRotate(OH_Drawing_Matrix* matrix, float degree, float 
 
 **Description**
 
-Post multiplies this matrix by a matrix that is derived from an identity matrix after it has been rotated by a given degree around the rotation point (px, py). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Post multiplies this matrix by a matrix that is derived from an identity matrix after it has been rotated by a given degree around the rotation point (px, py). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-void OH_Drawing_MatrixPostRotate(OH_Drawing_Matrix* matrix, float degree, float px, float py)--><!--Device-void OH_Drawing_MatrixPostRotate(OH_Drawing_Matrix* matrix, float degree, float px, float py)-End-->
 
@@ -395,7 +395,7 @@ void OH_Drawing_MatrixPostScale(OH_Drawing_Matrix* matrix, float sx, float sy, f
 
 **Description**
 
-Post multiplies this matrix by a matrix that is derived from an identity matrix after it has been scaled by the factors (sx, sy) around the scale point (px, py). <br>This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). <br>If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Post multiplies this matrix by a matrix that is derived from an identity matrix after it has been scaled by the factors (sx, sy) around the scale point (px, py). <br>This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). <br>If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-void OH_Drawing_MatrixPostScale(OH_Drawing_Matrix* matrix, float sx, float sy, float px, float py)--><!--Device-void OH_Drawing_MatrixPostScale(OH_Drawing_Matrix* matrix, float sx, float sy, float px, float py)-End-->
 
@@ -421,7 +421,7 @@ void OH_Drawing_MatrixPostTranslate(OH_Drawing_Matrix* matrix, float dx, float d
 
 **Description**
 
-Post multiplies this matrix by a matrix that is derived from an identity matrix after it has been translated by a given distance (dx, dy). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Post multiplies this matrix by a matrix that is derived from an identity matrix after it has been translated by a given distance (dx, dy). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-void OH_Drawing_MatrixPostTranslate(OH_Drawing_Matrix* matrix, float dx, float dy)--><!--Device-void OH_Drawing_MatrixPostTranslate(OH_Drawing_Matrix* matrix, float dx, float dy)-End-->
 
@@ -445,7 +445,7 @@ void OH_Drawing_MatrixReset(OH_Drawing_Matrix* matrix)
 
 **Description**
 
-Resets a matrix to an identity matrix. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Resets a matrix to an identity matrix. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-void OH_Drawing_MatrixReset(OH_Drawing_Matrix* matrix)--><!--Device-void OH_Drawing_MatrixReset(OH_Drawing_Matrix* matrix)-End-->
 
@@ -467,7 +467,7 @@ void OH_Drawing_MatrixConcat(OH_Drawing_Matrix* total, const OH_Drawing_Matrix* 
 
 **Description**
 
-Multiplies two matrices to produce a new matrix. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **total**, **a**, and **b** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Multiplies two matrices to produce a new matrix. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **total**, **a**, and **b** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-void OH_Drawing_MatrixConcat(OH_Drawing_Matrix* total, const OH_Drawing_Matrix* a, const OH_Drawing_Matrix* b)--><!--Device-void OH_Drawing_MatrixConcat(OH_Drawing_Matrix* total, const OH_Drawing_Matrix* a, const OH_Drawing_Matrix* b)-End-->
 
@@ -549,7 +549,7 @@ float OH_Drawing_MatrixGetValue(OH_Drawing_Matrix* matrix, int index)
 
 **Description**
 
-Obtains a matrix value of a given index, which ranges from 0 to 8. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. If **index** is less than 0 or greater than 8, **OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE** is returned.
+Obtains a matrix value of a given index, which ranges from 0 to 8. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. If **index** is less than 0 or greater than 8, **OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE** is returned.
 
 <!--Device-float OH_Drawing_MatrixGetValue(OH_Drawing_Matrix* matrix, int index)--><!--Device-float OH_Drawing_MatrixGetValue(OH_Drawing_Matrix* matrix, int index)-End-->
 
@@ -578,7 +578,7 @@ void OH_Drawing_MatrixRotate(OH_Drawing_Matrix* matrix, float degree, float px, 
 
 **Description**
 
-Sets this matrix as an identity matrix and rotates it by a given degree around the rotation point (px, py). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Sets this matrix as an identity matrix and rotates it by a given degree around the rotation point (px, py). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-void OH_Drawing_MatrixRotate(OH_Drawing_Matrix* matrix, float degree, float px, float py)--><!--Device-void OH_Drawing_MatrixRotate(OH_Drawing_Matrix* matrix, float degree, float px, float py)-End-->
 
@@ -603,7 +603,7 @@ void OH_Drawing_MatrixTranslate(OH_Drawing_Matrix* matrix, float dx, float dy)
 
 **Description**
 
-Sets a matrix as an identity matrix and translates it by a given distance (dx, dy). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Sets a matrix as an identity matrix and translates it by a given distance (dx, dy). This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-void OH_Drawing_MatrixTranslate(OH_Drawing_Matrix* matrix, float dx, float dy)--><!--Device-void OH_Drawing_MatrixTranslate(OH_Drawing_Matrix* matrix, float dx, float dy)-End-->
 
@@ -627,7 +627,7 @@ void OH_Drawing_MatrixScale(OH_Drawing_Matrix* matrix, float sx, float sy, float
 
 **Description**
 
-Sets this matrix as an identity matrix and scales it with the factors (sx, sy) at the scale point (px, py). <br>This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). <br>If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Sets this matrix as an identity matrix and scales it with the factors (sx, sy) at the scale point (px, py). <br>This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). <br>If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-void OH_Drawing_MatrixScale(OH_Drawing_Matrix* matrix, float sx, float sy, float px, float py)--><!--Device-void OH_Drawing_MatrixScale(OH_Drawing_Matrix* matrix, float sx, float sy, float px, float py)-End-->
 
@@ -653,7 +653,7 @@ bool OH_Drawing_MatrixInvert(OH_Drawing_Matrix* matrix, OH_Drawing_Matrix* inver
 
 **Description**
 
-Inverts a matrix and returns the result. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **matrix** or **inverse** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Inverts a matrix and returns the result. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **matrix** or **inverse** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-bool OH_Drawing_MatrixInvert(OH_Drawing_Matrix* matrix, OH_Drawing_Matrix* inverse)--><!--Device-bool OH_Drawing_MatrixInvert(OH_Drawing_Matrix* matrix, OH_Drawing_Matrix* inverse)-End-->
 
@@ -666,7 +666,7 @@ Inverts a matrix and returns the result. This API may return an error code. For 
 | Parameter | Description |
 | -- | -- |
 | [OH_Drawing_Matrix](capi-drawing-oh-drawing-matrix.md)\* matrix | Pointer to the [OH_Drawing_Matrix](capi-drawing-oh-drawing-matrix.md) object. |
-| [OH_Drawing_Matrix](capi-drawing-oh-drawing-matrix.md)\* inverse | Pointer to the inverse [OH_Drawing_Matrix](capi-drawing-oh-drawing-matrix.md) object. You can call [OH_Drawing_MatrixCreate](capi-drawing-matrix-h.md#oh_drawing_matrixcreate) to create an inverse matrix object. |
+| [OH_Drawing_Matrix](capi-drawing-oh-drawing-matrix.md)\* inverse | Pointer to the inverse [OH_Drawing_Matrix](capi-drawing-oh-drawing-matrix.md) object. You can call [OH_Drawing_MatrixCreate()](capi-drawing-matrix-h.md#oh_drawing_matrixcreate) to create an inverse matrix object. |
 
 **Returns**:
 
@@ -682,7 +682,7 @@ bool OH_Drawing_MatrixSetPolyToPoly(OH_Drawing_Matrix* matrix, const OH_Drawing_
 
 **Description**
 
-Generates a transformation matrix by setting source points and destination points. Both the number of source points and that of destination points must be in the range [0, 4]. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. If **count** is less than 0 or greater than 4, **OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE** is returned.
+Generates a transformation matrix by setting source points and destination points. Both the number of source points and that of destination points must be in the range [0, 4]. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. If **count** is less than 0 or greater than 4, **OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE** is returned.
 
 <!--Device-bool OH_Drawing_MatrixSetPolyToPoly(OH_Drawing_Matrix* matrix, const OH_Drawing_Point2D* src, const OH_Drawing_Point2D* dst, uint32_t count)--><!--Device-bool OH_Drawing_MatrixSetPolyToPoly(OH_Drawing_Matrix* matrix, const OH_Drawing_Point2D* src, const OH_Drawing_Point2D* dst, uint32_t count)-End-->
 
@@ -713,7 +713,7 @@ void OH_Drawing_MatrixMapPoints(const OH_Drawing_Matrix* matrix, const OH_Drawin
 
 **Description**
 
-Maps a source point array to a destination point array by means of matrix transformation. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **matrix**, **src**, and **dst** is NULL or **count** is less than or equal to 0, **<br>OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Maps a source point array to a destination point array by means of matrix transformation. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **matrix**, **src**, and **dst** is NULL or **count** is less than or equal to 0, **<br>OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-void OH_Drawing_MatrixMapPoints(const OH_Drawing_Matrix* matrix, const OH_Drawing_Point2D* src, OH_Drawing_Point2D* dst, int count)--><!--Device-void OH_Drawing_MatrixMapPoints(const OH_Drawing_Matrix* matrix, const OH_Drawing_Point2D* src, OH_Drawing_Point2D* dst, int count)-End-->
 
@@ -738,7 +738,7 @@ bool OH_Drawing_MatrixMapRect(const OH_Drawing_Matrix* matrix, const OH_Drawing_
 
 **Description**
 
-Maps a rectangle to the smallest rectangle that can enclose the vertices to which the four source vertices are mapped by means of matrix transformation. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **matrix**, **src**, and **dst** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Maps a rectangle to the smallest rectangle that can enclose the vertices to which the four source vertices are mapped by means of matrix transformation. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **matrix**, **src**, and **dst** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-bool OH_Drawing_MatrixMapRect(const OH_Drawing_Matrix* matrix, const OH_Drawing_Rect* src, OH_Drawing_Rect* dst)--><!--Device-bool OH_Drawing_MatrixMapRect(const OH_Drawing_Matrix* matrix, const OH_Drawing_Rect* src, OH_Drawing_Rect* dst)-End-->
 
@@ -768,7 +768,7 @@ bool OH_Drawing_MatrixIsEqual(OH_Drawing_Matrix* matrix, OH_Drawing_Matrix* othe
 
 **Description**
 
-Checks whether two **OH_Drawing_Matrix** objects are equal. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **matrix** or **other** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Checks whether two **OH_Drawing_Matrix** objects are equal. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **matrix** or **other** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-bool OH_Drawing_MatrixIsEqual(OH_Drawing_Matrix* matrix, OH_Drawing_Matrix* other)--><!--Device-bool OH_Drawing_MatrixIsEqual(OH_Drawing_Matrix* matrix, OH_Drawing_Matrix* other)-End-->
 
@@ -797,7 +797,7 @@ bool OH_Drawing_MatrixIsIdentity(OH_Drawing_Matrix* matrix)
 
 **Description**
 
-Checks whether an **OH_Drawing_Matrix** object is an identity matrix. An identity matrix is as follows: | 1 0 0 || 0 1 0 || 0 0 1 |. This API may return an error code. For details, see [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget) . If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Checks whether an **OH_Drawing_Matrix** object is an identity matrix. An identity matrix is as follows: | 1 0 0 || 0 1 0 || 0 0 1 |. This API may return an error code. For details, see [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget) . If **matrix** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-bool OH_Drawing_MatrixIsIdentity(OH_Drawing_Matrix* matrix)--><!--Device-bool OH_Drawing_MatrixIsIdentity(OH_Drawing_Matrix* matrix)-End-->
 

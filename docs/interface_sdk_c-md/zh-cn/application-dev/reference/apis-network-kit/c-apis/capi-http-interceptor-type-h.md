@@ -18,11 +18,11 @@
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [OH_Http_PerformanceTimingInfo](capi-netstack-oh-http-performancetiminginfo.md) | OH_Http_PerformanceTimingInfo | 定义HTTP响应各阶段的性能时间信息，时间单位为毫秒（ms）。可通过[OH_Http_GetResponsePerformanceTimingInfo](capi-http-interceptor-h.md#oh_http_getresponseperformancetiminginfo)接口在拦截器处理函数回调中获取。 <br>取值范围：所有成员变量的类型均为double，时间单位为毫秒（ms），取值范围为大于等于0的实数，实际取值取决于请求耗时。 |
+| [OH_Http_PerformanceTimingInfo](capi-netstack-oh-http-performancetiminginfo.md) | OH_Http_PerformanceTimingInfo | 定义HTTP响应各阶段的性能时间信息，时间单位为毫秒（ms）。可通过[OH_Http_GetResponsePerformanceTimingInfo()](capi-http-interceptor-h.md#oh_http_getresponseperformancetiminginfo)接口在拦截器处理函数回调中获取。 <br>取值范围：所有成员变量的类型均为double，时间单位为毫秒（ms），取值范围为大于等于0的实数，实际取值取决于请求耗时。 |
 | [OH_Http_Interceptor_Headers](capi-netstack-oh-http-interceptor-headers.md) | OH_Http_Interceptor_Headers | 定义拦截器的请求/响应头信息。 |
 | [OH_Http_Interceptor_Request](capi-netstack-oh-http-interceptor-request.md) | OH_Http_Interceptor_Request | 定义拦截器的HTTP请求数据包结构。 |
 | [OH_Http_Interceptor_Response](capi-netstack-oh-http-interceptor-response.md) | OH_Http_Interceptor_Response | 定义拦截器的HTTP响应数据包结构。 |
-| [OH_Http_ConnectionExtraInfo](capi-netstack-oh-http-connectionextrainfo.md) | OH_Http_ConnectionExtraInfo | 定义HTTP响应的扩展连接信息，包括网络协议、TLS版本、加密套件、IP地址和端口、连接复用、代理及重定向等信息。 <br>可通过[OH_Http_GetResponseConnectionExtraInfo](capi-http-interceptor-h.md#oh_http_getresponseconnectionextrainfo)接口在拦截器处理函数回调中获取。发生重定向时，上述连接信息为最终一跳连接的信息。 |
+| [OH_Http_ConnectionExtraInfo](capi-netstack-oh-http-connectionextrainfo.md) | OH_Http_ConnectionExtraInfo | 定义HTTP响应的扩展连接信息，包括网络协议、TLS版本、加密套件、IP地址和端口、连接复用、代理及重定向等信息。 <br>可通过[OH_Http_GetResponseConnectionExtraInfo()](capi-http-interceptor-h.md#oh_http_getresponseconnectionextrainfo)接口在拦截器处理函数回调中获取。发生重定向时，上述连接信息为最终一跳连接的信息。 |
 | [OH_Http_Interceptor](capi-netstack-oh-http-interceptor.md) | OH_Http_Interceptor | 定义HTTP全局拦截器的配置信息。 |
 
 ### 枚举

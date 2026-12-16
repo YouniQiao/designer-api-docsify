@@ -328,7 +328,7 @@ Obtains the button information at a specified index from a button event.
 
 **Reference**:
 
-[OH_GamePad_DestroyPressedButton](capi-game-pad-event-h.md#oh_gamepad_destroypressedbutton) destroys a pressed button instance
+[OH_GamePad_DestroyPressedButton()](capi-game-pad-event-h.md#oh_gamepad_destroypressedbutton) destroys a pressed button instance
 
 
 ### OH_GamePad_DestroyPressedButton()

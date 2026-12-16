@@ -28,7 +28,7 @@
 | [Print_PageSize](capi-print-print-pagesize.md) | Print_PageSize | Print_PageSize用于表示打印任务中的纸张尺寸信息，包含纸张ID、名称、宽度与高度等关键属性，适用于需要在打印配置流程中指定或查询纸张规格的场景。 |
 | [Print_PrinterCapability](capi-print-print-printercapability.md) | Print_PrinterCapability | 表示打印机能力，包含支持的色彩模式、双面打印模式、纸张尺寸、介质类型、打印质量、纸张来源、份数、分辨率、打印方向模式及高级能力等属性，适用于需要查询或匹配打印机能力的场景，帮助开发者根据打印机能力进行打印任务配置和适配。 |
 | [Print_DefaultValue](capi-print-print-defaultvalue.md) | Print_DefaultValue | 表示打印机的默认属性值，包含色彩模式、双面模式、介质类型、纸张尺寸、边距、纸张来源、打印质量、份数、分辨率、方向等默认打印参数。 |
-| [Print_PrinterInfo](capi-print-print-printerinfo.md) | Print_PrinterInfo | Print_PrinterInfo表示打印机信息，包含打印机的状态、能力、默认属性以及标识信息（如打印机ID、名称、描述、位置、品牌型号、URI等），适用于应用在打印场景中获取和展示打印机详细信息的场景， 帮助开发者根据打印机能力与属性选择合适的打印设备。可通过 [OH_Print_StartPrinterDiscovery](capi-ohprint-h.md#oh_print_startprinterdiscovery) 或 [OH_Print_QueryPrinterInfo](capi-ohprint-h.md#oh_print_queryprinterinfo) 获取。 |
+| [Print_PrinterInfo](capi-print-print-printerinfo.md) | Print_PrinterInfo | Print_PrinterInfo表示打印机信息，包含打印机的状态、能力、默认属性以及标识信息（如打印机ID、名称、描述、位置、品牌型号、URI等），适用于应用在打印场景中获取和展示打印机详细信息的场景， 帮助开发者根据打印机能力与属性选择合适的打印设备。可通过 [OH_Print_StartPrinterDiscovery()](capi-ohprint-h.md#oh_print_startprinterdiscovery) 或 [OH_Print_QueryPrinterInfo()](capi-ohprint-h.md#oh_print_queryprinterinfo) 获取。 |
 | [Print_PrintJob](capi-print-print-printjob.md) | Print_PrintJob | 表示打印任务结构体，用于配置打印任务的各项属性参数（如打印份数、纸张来源、色彩模式、双面模式、分辨率、边距、方向模式、打印质量、文档格式及高级选项等）。开发者通过填充该结构体并向打印模块接口提交以发起打印任务。 |
 | [Print_Range](capi-print-print-range.md) | Print_Range | 表示打印范围结构体，用于指定打印任务中的页码范围。可通过startPage和endPage指定连续页码范围，或通过pagesArray和pagesArrayLen指定不连续的打印页码数组。 |
 | [Print_PrintAttributes](capi-print-print-printattributes.md) | Print_PrintAttributes | 表示打印属性结构体，用于配置打印任务的各项属性（如打印范围、纸张尺寸、边距、份数、双面模式、色彩模式、打印方向及打印选项等），适用于需要对打印输出进行精细化控制的场景。 |

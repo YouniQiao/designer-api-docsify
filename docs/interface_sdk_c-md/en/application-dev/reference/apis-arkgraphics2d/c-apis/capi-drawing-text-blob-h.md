@@ -25,16 +25,16 @@ This file declares the functions related to the text blob in the drawing module.
 | Name | Description |
 | -- | -- |
 | [OH_Drawing_TextBlobBuilder\* OH_Drawing_TextBlobBuilderCreate(void)](#oh_drawing_textblobbuildercreate) | Creates an **OH_Drawing_TextBlobBuilder** object. |
-| [OH_Drawing_TextBlob\* OH_Drawing_TextBlobCreateFromText(const void\* text, size_t byteLength, const OH_Drawing_Font\* font, OH_Drawing_TextEncoding textEncoding)](#oh_drawing_textblobcreatefromtext) | Creates an **OH_Drawing_TextBlob** object from the text. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **text** or **font** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. If **textEncoding** is not set to one of the enumerated values, **OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE** is returned. |
+| [OH_Drawing_TextBlob\* OH_Drawing_TextBlobCreateFromText(const void\* text, size_t byteLength, const OH_Drawing_Font\* font, OH_Drawing_TextEncoding textEncoding)](#oh_drawing_textblobcreatefromtext) | Creates an **OH_Drawing_TextBlob** object from the text. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **text** or **font** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. If **textEncoding** is not set to one of the enumerated values, **OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE** is returned. |
 | [OH_Drawing_ErrorCode OH_Drawing_TextBlobCreateFromTextWithFallback(const void \*text, uint32_t byteLength, const OH_Drawing_Font \*font, OH_Drawing_TextEncoding textEncoding, OH_Drawing_TextBlob \*\*\*textBlobs, uint32_t \*textBlobsCount)](#oh_drawing_textblobcreatefromtextwithfallback) | Creates a sequence of `OH_Drawing_TextBlob` objects from the text with font fallback support. When the typeface of the current font does not support certain characters, it automatically finds fallback typefaces from the system. One text blob is created per run of consecutive codepoints that share the same typeface. All blobs share the coordinate system of the whole string: each blob's glyph positions already include the advance of preceding runs, so every blob should be drawn at the same origin. |
-| [OH_Drawing_TextBlob\* OH_Drawing_TextBlobCreateFromPosText(const void\* text, size_t byteLength, OH_Drawing_Point2D\* point2D, const OH_Drawing_Font\* font, OH_Drawing_TextEncoding textEncoding)](#oh_drawing_textblobcreatefrompostext) | Creates an **OH_Drawing_TextBlob** object from the text. The coordinates of each character in the **<br>OH_Drawing_TextBlob** object are determined by the coordinate information in the **OH_Drawing_Point2D** array. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **text**, **point2D**, and **font** is NULL or **byteLength** is **0**, **<br>OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. If **textEncoding** is not set to one of the enumerated values, **OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE** is returned. |
+| [OH_Drawing_TextBlob\* OH_Drawing_TextBlobCreateFromPosText(const void\* text, size_t byteLength, OH_Drawing_Point2D\* point2D, const OH_Drawing_Font\* font, OH_Drawing_TextEncoding textEncoding)](#oh_drawing_textblobcreatefrompostext) | Creates an **OH_Drawing_TextBlob** object from the text. The coordinates of each character in the **<br>OH_Drawing_TextBlob** object are determined by the coordinate information in the **OH_Drawing_Point2D** array. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **text**, **point2D**, and **font** is NULL or **byteLength** is **0**, **<br>OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. If **textEncoding** is not set to one of the enumerated values, **OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE** is returned. |
 | [OH_Drawing_ErrorCode OH_Drawing_TextBlobCreateFromPosTextWithFallback(const void \*text, uint32_t byteLength, OH_Drawing_Point2D \*point2D, const OH_Drawing_Font \*font, OH_Drawing_TextEncoding textEncoding, OH_Drawing_TextBlob \*\*\*textBlobs, uint32_t \*textBlobsCount)](#oh_drawing_textblobcreatefrompostextwithfallback) | Creates a sequence of `OH_Drawing_TextBlob` objects from text with font fallback support. When the typeface of the current font does not support certain characters, it automatically finds fallback typefaces from the system. If no fallback typeface is found, the typeface of the current font is still used. One text blob is created per run of consecutive codepoints that share the same typeface. The coordinates of each character in the `OH_Drawing_TextBlob` object are determined by the coordinate information in the `OH_Drawing_Point2D` array. |
-| [OH_Drawing_TextBlob\* OH_Drawing_TextBlobCreateFromString(const char\* str, const OH_Drawing_Font\* font, OH_Drawing_TextEncoding textEncoding)](#oh_drawing_textblobcreatefromstring) | Creates an **OH_Drawing_TextBlob** object from a string. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **str** or **font** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. If **textEncoding** is not set to one of the enumerated values, **OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE** is returned. |
+| [OH_Drawing_TextBlob\* OH_Drawing_TextBlobCreateFromString(const char\* str, const OH_Drawing_Font\* font, OH_Drawing_TextEncoding textEncoding)](#oh_drawing_textblobcreatefromstring) | Creates an **OH_Drawing_TextBlob** object from a string. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **str** or **font** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. If **textEncoding** is not set to one of the enumerated values, **OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE** is returned. |
 | [OH_Drawing_ErrorCode OH_Drawing_TextBlobCreateFromStringWithFallback(const char \*str, const OH_Drawing_Font \*font, OH_Drawing_TextEncoding textEncoding, OH_Drawing_TextBlob \*\*\*textBlobs, uint32_t \*textBlobsCount)](#oh_drawing_textblobcreatefromstringwithfallback) | Creates a sequence of `OH_Drawing_TextBlob` objects from a string with font fallback support. When the typeface of the current font does not support certain characters, it automatically finds fallback typefaces from the system. One text blob is created per run of consecutive codepoints that share the same typeface. All blobs share the coordinate system of the whole string: each blob's glyph positions already include the advance of preceding runs, so every blob should be drawn at the same origin. |
-| [void OH_Drawing_TextBlobGetBounds(OH_Drawing_TextBlob\* textBlob, OH_Drawing_Rect\* rect)](#oh_drawing_textblobgetbounds) | Obtains the bounds of an **OH_Drawing_TextBlob** object. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **textBlob** or **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [uint32_t OH_Drawing_TextBlobUniqueID(const OH_Drawing_TextBlob\* textBlob)](#oh_drawing_textblobuniqueid) | Obtains the unique identifier of a text blob. The identifier is a non-zero value. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **textBlob** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [const OH_Drawing_RunBuffer\* OH_Drawing_TextBlobBuilderAllocRunPos(OH_Drawing_TextBlobBuilder\* textBlobBuilder, const OH_Drawing_Font\* font, int32_t count, const OH_Drawing_Rect\* rect)](#oh_drawing_textblobbuilderallocrunpos) | Allocates a run to store glyphs and positions. The pointer returned does not need to be managed by the caller. It can no longer be used after [OH_Drawing_TextBlobBuilderMake](capi-drawing-text-blob-h.md#oh_drawing_textblobbuildermake) is called. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **textBlobBuilder** or **font** is NULL or **count** is less than or equal to 0, **<br>OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
-| [OH_Drawing_TextBlob\* OH_Drawing_TextBlobBuilderMake(OH_Drawing_TextBlobBuilder\* textBlobBuilder)](#oh_drawing_textblobbuildermake) | Makes an **OH_Drawing_TextBlob** object from an **OH_Drawing_TextBlobBuilder**. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **textBlobBuilder** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [void OH_Drawing_TextBlobGetBounds(OH_Drawing_TextBlob\* textBlob, OH_Drawing_Rect\* rect)](#oh_drawing_textblobgetbounds) | Obtains the bounds of an **OH_Drawing_TextBlob** object. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **textBlob** or **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [uint32_t OH_Drawing_TextBlobUniqueID(const OH_Drawing_TextBlob\* textBlob)](#oh_drawing_textblobuniqueid) | Obtains the unique identifier of a text blob. The identifier is a non-zero value. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **textBlob** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [const OH_Drawing_RunBuffer\* OH_Drawing_TextBlobBuilderAllocRunPos(OH_Drawing_TextBlobBuilder\* textBlobBuilder, const OH_Drawing_Font\* font, int32_t count, const OH_Drawing_Rect\* rect)](#oh_drawing_textblobbuilderallocrunpos) | Allocates a run to store glyphs and positions. The pointer returned does not need to be managed by the caller. It can no longer be used after [OH_Drawing_TextBlobBuilderMake()](capi-drawing-text-blob-h.md#oh_drawing_textblobbuildermake) is called. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **textBlobBuilder** or **font** is NULL or **count** is less than or equal to 0, **<br>OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [OH_Drawing_TextBlob\* OH_Drawing_TextBlobBuilderMake(OH_Drawing_TextBlobBuilder\* textBlobBuilder)](#oh_drawing_textblobbuildermake) | Makes an **OH_Drawing_TextBlob** object from an **OH_Drawing_TextBlobBuilder**. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **textBlobBuilder** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
 | [void OH_Drawing_TextBlobDestroy(OH_Drawing_TextBlob\* textBlob)](#oh_drawing_textblobdestroy) | Destroys an **OH_Drawing_TextBlob** object and reclaims the memory occupied by the object. |
 | [void OH_Drawing_TextBlobBuilderDestroy(OH_Drawing_TextBlobBuilder\* textBlobBuilder)](#oh_drawing_textblobbuilderdestroy) | Destroys an **OH_Drawing_TextBlobBuilder** object and reclaims the memory occupied by the object. |
 | [OH_Drawing_ErrorCode OH_Drawing_TextBlobsArrayDestroy(OH_Drawing_TextBlob \*\*textBlobs, uint32_t count)](#oh_drawing_textblobsarraydestroy) | Destroys an array of `OH_Drawing_TextBlob` objects and reclaims the memory occupied by the array. This function destroys every text blob in the array that is still alive and releases the array itself. <b>count</b> must be exactly the number reported when the array was created; passing any other value results in undefined behavior. |
@@ -71,7 +71,7 @@ OH_Drawing_TextBlob* OH_Drawing_TextBlobCreateFromText(const void* text, size_t 
 
 **Description**
 
-Creates an **OH_Drawing_TextBlob** object from the text. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **text** or **font** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. If **textEncoding** is not set to one of the enumerated values, **OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE** is returned.
+Creates an **OH_Drawing_TextBlob** object from the text. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **text** or **font** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. If **textEncoding** is not set to one of the enumerated values, **OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE** is returned.
 
 <!--Device-OH_Drawing_TextBlob* OH_Drawing_TextBlobCreateFromText(const void* text, size_t byteLength, const OH_Drawing_Font* font, OH_Drawing_TextEncoding textEncoding)--><!--Device-OH_Drawing_TextBlob* OH_Drawing_TextBlobCreateFromText(const void* text, size_t byteLength, const OH_Drawing_Font* font, OH_Drawing_TextEncoding textEncoding)-End-->
 
@@ -110,7 +110,7 @@ Creates a sequence of `OH_Drawing_TextBlob` objects from the text with font fall
 
 **Since**: 26.0.1
 
-**Resource release**: [OH_Drawing_TextBlobsArrayDestroy](#oh_drawing_textblobsarraydestroy)
+**Resource release**: [OH_Drawing_TextBlobsArrayDestroy()](#oh_drawing_textblobsarraydestroy)
 
 **Parameters**:
 
@@ -120,7 +120,7 @@ Creates a sequence of `OH_Drawing_TextBlob` objects from the text with font fall
 | uint32_t byteLength | [in] Length of the text, in bytes. |
 | [const OH_Drawing_Font](capi-drawing-oh-drawing-font.md) \*font | [in] Pointer to the [OH_Drawing_Font](capi-drawing-oh-drawing-font.md) object. |
 | [OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding) textEncoding | [in] Text encoding type [OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding). |
-| [OH_Drawing_TextBlob](capi-drawing-oh-drawing-textblob.md) \*\*\*textBlobs | [out] Pointer to an array of `OH_Drawing_TextBlob` objects. It is used as an output parameter. Uses [OH_Drawing_TextBlobsArrayDestroy](capi-drawing-text-blob-h.md#oh_drawing_textblobsarraydestroy) to release the array when it is no longer needed. |
+| [OH_Drawing_TextBlob](capi-drawing-oh-drawing-textblob.md) \*\*\*textBlobs | [out] Pointer to an array of `OH_Drawing_TextBlob` objects. It is used as an output parameter. Uses [OH_Drawing_TextBlobsArrayDestroy()](capi-drawing-text-blob-h.md#oh_drawing_textblobsarraydestroy) to release the array when it is no longer needed. |
 | uint32_t \*textBlobsCount | [out] Pointer to the count of TextBlob in the array. It is used as an output parameter. |
 
 **Returns**:
@@ -137,7 +137,7 @@ OH_Drawing_TextBlob* OH_Drawing_TextBlobCreateFromPosText(const void* text, size
 
 **Description**
 
-Creates an **OH_Drawing_TextBlob** object from the text. The coordinates of each character in the **<br>OH_Drawing_TextBlob** object are determined by the coordinate information in the **OH_Drawing_Point2D** array. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **text**, **point2D**, and **font** is NULL or **byteLength** is **0**, **<br>OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. If **textEncoding** is not set to one of the enumerated values, **OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE** is returned.
+Creates an **OH_Drawing_TextBlob** object from the text. The coordinates of each character in the **<br>OH_Drawing_TextBlob** object are determined by the coordinate information in the **OH_Drawing_Point2D** array. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **text**, **point2D**, and **font** is NULL or **byteLength** is **0**, **<br>OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. If **textEncoding** is not set to one of the enumerated values, **OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE** is returned.
 
 <!--Device-OH_Drawing_TextBlob* OH_Drawing_TextBlobCreateFromPosText(const void* text, size_t byteLength, OH_Drawing_Point2D* point2D, const OH_Drawing_Font* font, OH_Drawing_TextEncoding textEncoding)--><!--Device-OH_Drawing_TextBlob* OH_Drawing_TextBlobCreateFromPosText(const void* text, size_t byteLength, OH_Drawing_Point2D* point2D, const OH_Drawing_Font* font, OH_Drawing_TextEncoding textEncoding)-End-->
 
@@ -151,7 +151,7 @@ Creates an **OH_Drawing_TextBlob** object from the text. The coordinates of each
 | -- | -- |
 | const void\* text | Pointer to the text. |
 | size_t byteLength | Length of the text, in bytes. |
-| [OH_Drawing_Point2D](capi-drawing-oh-drawing-point2d.md)\* point2D | Pointer to the start address of the  [OH_Drawing_Point2D](capi-drawing-oh-drawing-point2d.md) array. The number of entries in the array is determined by  [OH_Drawing_FontCountText](capi-drawing-font-h.md#oh_drawing_fontcounttext) . |
+| [OH_Drawing_Point2D](capi-drawing-oh-drawing-point2d.md)\* point2D | Pointer to the start address of the  [OH_Drawing_Point2D](capi-drawing-oh-drawing-point2d.md) array. The number of entries in the array is determined by  [OH_Drawing_FontCountText()](capi-drawing-font-h.md#oh_drawing_fontcounttext) . |
 | [const OH_Drawing_Font](capi-drawing-oh-drawing-font.md)\* font | Pointer to the [OH_Drawing_Font](capi-drawing-oh-drawing-font.md) object. |
 | [OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding) textEncoding | Text encoding type [OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding). |
 
@@ -177,7 +177,7 @@ Creates a sequence of `OH_Drawing_TextBlob` objects from text with font fallback
 
 **Since**: 26.0.1
 
-**Resource release**: [OH_Drawing_TextBlobsArrayDestroy](#oh_drawing_textblobsarraydestroy)
+**Resource release**: [OH_Drawing_TextBlobsArrayDestroy()](#oh_drawing_textblobsarraydestroy)
 
 **Parameters**:
 
@@ -185,10 +185,10 @@ Creates a sequence of `OH_Drawing_TextBlob` objects from text with font fallback
 | -- | -- |
 | const void \*text | [in] Pointer to the text. |
 | uint32_t byteLength | [in] Length of the text, in bytes. |
-| [OH_Drawing_Point2D](capi-drawing-oh-drawing-point2d.md) \*point2D | [in] Pointer to the start address of the [OH_Drawing_Point2D](capi-drawing-oh-drawing-point2d.md) array. The number of elements in the array is determined by [OH_Drawing_FontCountText](capi-drawing-font-h.md#oh_drawing_fontcounttext). |
+| [OH_Drawing_Point2D](capi-drawing-oh-drawing-point2d.md) \*point2D | [in] Pointer to the start address of the [OH_Drawing_Point2D](capi-drawing-oh-drawing-point2d.md) array. The number of elements in the array is determined by [OH_Drawing_FontCountText()](capi-drawing-font-h.md#oh_drawing_fontcounttext). |
 | [const OH_Drawing_Font](capi-drawing-oh-drawing-font.md) \*font | [in] Pointer to the [OH_Drawing_Font](capi-drawing-oh-drawing-font.md) object. |
 | [OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding) textEncoding | [in] Text encoding type [OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding). |
-| [OH_Drawing_TextBlob](capi-drawing-oh-drawing-textblob.md) \*\*\*textBlobs | [out] Pointer to an array of <b>OH_Drawing_TextBlob</b> objects. It is used as an output parameter. Uses [OH_Drawing_TextBlobsArrayDestroy](capi-drawing-text-blob-h.md#oh_drawing_textblobsarraydestroy) to release the array when it is no longer needed. |
+| [OH_Drawing_TextBlob](capi-drawing-oh-drawing-textblob.md) \*\*\*textBlobs | [out] Pointer to an array of <b>OH_Drawing_TextBlob</b> objects. It is used as an output parameter. Uses [OH_Drawing_TextBlobsArrayDestroy()](capi-drawing-text-blob-h.md#oh_drawing_textblobsarraydestroy) to release the array when it is no longer needed. |
 | uint32_t \*textBlobsCount | [out] Pointer to the count of TextBlob in the array. It is used as an output parameter. |
 
 **Returns**:
@@ -205,7 +205,7 @@ OH_Drawing_TextBlob* OH_Drawing_TextBlobCreateFromString(const char* str, const 
 
 **Description**
 
-Creates an **OH_Drawing_TextBlob** object from a string. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **str** or **font** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. If **textEncoding** is not set to one of the enumerated values, **OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE** is returned.
+Creates an **OH_Drawing_TextBlob** object from a string. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **str** or **font** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. If **textEncoding** is not set to one of the enumerated values, **OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE** is returned.
 
 <!--Device-OH_Drawing_TextBlob* OH_Drawing_TextBlobCreateFromString(const char* str, const OH_Drawing_Font* font, OH_Drawing_TextEncoding textEncoding)--><!--Device-OH_Drawing_TextBlob* OH_Drawing_TextBlobCreateFromString(const char* str, const OH_Drawing_Font* font, OH_Drawing_TextEncoding textEncoding)-End-->
 
@@ -243,7 +243,7 @@ Creates a sequence of `OH_Drawing_TextBlob` objects from a string with font fall
 
 **Since**: 26.0.1
 
-**Resource release**: [OH_Drawing_TextBlobsArrayDestroy](#oh_drawing_textblobsarraydestroy)
+**Resource release**: [OH_Drawing_TextBlobsArrayDestroy()](#oh_drawing_textblobsarraydestroy)
 
 **Parameters**:
 
@@ -252,7 +252,7 @@ Creates a sequence of `OH_Drawing_TextBlob` objects from a string with font fall
 | const char \*str | [in] Pointer to a string. |
 | [const OH_Drawing_Font](capi-drawing-oh-drawing-font.md) \*font | [in] Pointer to the [OH_Drawing_Font](capi-drawing-oh-drawing-font.md) object. |
 | [OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding) textEncoding | [in] Text encoding type [OH_Drawing_TextEncoding](capi-drawing-types-h.md#oh_drawing_textencoding). |
-| [OH_Drawing_TextBlob](capi-drawing-oh-drawing-textblob.md) \*\*\*textBlobs | [out] Pointer to an array of `OH_Drawing_TextBlob` objects. It is used as an output parameter. Uses [OH_Drawing_TextBlobsArrayDestroy](capi-drawing-text-blob-h.md#oh_drawing_textblobsarraydestroy) to release the array when it is no longer needed. |
+| [OH_Drawing_TextBlob](capi-drawing-oh-drawing-textblob.md) \*\*\*textBlobs | [out] Pointer to an array of `OH_Drawing_TextBlob` objects. It is used as an output parameter. Uses [OH_Drawing_TextBlobsArrayDestroy()](capi-drawing-text-blob-h.md#oh_drawing_textblobsarraydestroy) to release the array when it is no longer needed. |
 | uint32_t \*textBlobsCount | [out] Pointer to the count of TextBlob in the array. It is used as an output parameter. |
 
 **Returns**:
@@ -269,7 +269,7 @@ void OH_Drawing_TextBlobGetBounds(OH_Drawing_TextBlob* textBlob, OH_Drawing_Rect
 
 **Description**
 
-Obtains the bounds of an **OH_Drawing_TextBlob** object. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **textBlob** or **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Obtains the bounds of an **OH_Drawing_TextBlob** object. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **textBlob** or **rect** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-void OH_Drawing_TextBlobGetBounds(OH_Drawing_TextBlob* textBlob, OH_Drawing_Rect* rect)--><!--Device-void OH_Drawing_TextBlobGetBounds(OH_Drawing_TextBlob* textBlob, OH_Drawing_Rect* rect)-End-->
 
@@ -292,7 +292,7 @@ uint32_t OH_Drawing_TextBlobUniqueID(const OH_Drawing_TextBlob* textBlob)
 
 **Description**
 
-Obtains the unique identifier of a text blob. The identifier is a non-zero value. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **textBlob** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Obtains the unique identifier of a text blob. The identifier is a non-zero value. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **textBlob** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-uint32_t OH_Drawing_TextBlobUniqueID(const OH_Drawing_TextBlob* textBlob)--><!--Device-uint32_t OH_Drawing_TextBlobUniqueID(const OH_Drawing_TextBlob* textBlob)-End-->
 
@@ -320,7 +320,7 @@ const OH_Drawing_RunBuffer* OH_Drawing_TextBlobBuilderAllocRunPos(OH_Drawing_Tex
 
 **Description**
 
-Allocates a run to store glyphs and positions. The pointer returned does not need to be managed by the caller. It can no longer be used after [OH_Drawing_TextBlobBuilderMake](capi-drawing-text-blob-h.md#oh_drawing_textblobbuildermake) is called. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **textBlobBuilder** or **font** is NULL or **count** is less than or equal to 0, **<br>OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Allocates a run to store glyphs and positions. The pointer returned does not need to be managed by the caller. It can no longer be used after [OH_Drawing_TextBlobBuilderMake()](capi-drawing-text-blob-h.md#oh_drawing_textblobbuildermake) is called. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **textBlobBuilder** or **font** is NULL or **count** is less than or equal to 0, **<br>OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-const OH_Drawing_RunBuffer* OH_Drawing_TextBlobBuilderAllocRunPos(OH_Drawing_TextBlobBuilder* textBlobBuilder, const OH_Drawing_Font* font, int32_t count, const OH_Drawing_Rect* rect)--><!--Device-const OH_Drawing_RunBuffer* OH_Drawing_TextBlobBuilderAllocRunPos(OH_Drawing_TextBlobBuilder* textBlobBuilder, const OH_Drawing_Font* font, int32_t count, const OH_Drawing_Rect* rect)-End-->
 
@@ -351,7 +351,7 @@ OH_Drawing_TextBlob* OH_Drawing_TextBlobBuilderMake(OH_Drawing_TextBlobBuilder* 
 
 **Description**
 
-Makes an **OH_Drawing_TextBlob** object from an **OH_Drawing_TextBlobBuilder**. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **textBlobBuilder** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
+Makes an **OH_Drawing_TextBlob** object from an **OH_Drawing_TextBlobBuilder**. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **textBlobBuilder** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-OH_Drawing_TextBlob* OH_Drawing_TextBlobBuilderMake(OH_Drawing_TextBlobBuilder* textBlobBuilder)--><!--Device-OH_Drawing_TextBlob* OH_Drawing_TextBlobBuilderMake(OH_Drawing_TextBlobBuilder* textBlobBuilder)-End-->
 

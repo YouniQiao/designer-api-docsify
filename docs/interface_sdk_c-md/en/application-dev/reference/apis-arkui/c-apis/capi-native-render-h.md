@@ -34,8 +34,8 @@ Declares the APIs of **NativeRender**. For details, see Building a Rendering Nod
 | [ArkUI_CircleShape](capi-arkui-rendernodeutils-arkui-circleshape.md) | ArkUI_CircleShapeOption | Defines a circle shape option, which is used to create a circle shape in ArkUI_RenderNodeUtils and configure the center coordinates and radius, serving as a mask or clip shape for a RenderNode. |
 | [ArkUI_RoundRectShape](capi-arkui-rendernodeutils-arkui-roundrectshape.md) | ArkUI_RoundRectShapeOption | Defines a rounded rectangle shape option, which can be used to create a mask or clipping for a render node. |
 | [ArkUI_CommandPath](capi-arkui-rendernodeutils-arkui-commandpath.md) | ArkUI_CommandPathOption | Defines a custom path option, used to create path-based mask or clip effects for render nodes. |
-| [ArkUI_RenderNodeMaskOption](capi-arkui-rendernodeutils-arkui-rendernodemaskoption.md) | ArkUI_RenderNodeMaskOption | Defines a render node mask option. It is used to describe the mask area of a render node through a rectangle, rounded rectangle, circle, ellipse, or custom path, and serves as the input parameter of [OH_ArkUI_RenderNodeUtils_SetMask](capi-native-render-h.md#oh_arkui_rendernodeutils_setmask) to apply a mask to the render node. |
-| [ArkUI_RenderNodeClipOption](capi-arkui-rendernodeutils-arkui-rendernodeclipoption.md) | ArkUI_RenderNodeClipOption | Defines a clipping option for a render node. It is used to describe the clipping area of a render node through a rectangle, rounded rectangle, circle, ellipse, or custom path, and serves as the input parameter of [OH_ArkUI_RenderNodeUtils_SetClip](capi-native-render-h.md#oh_arkui_rendernodeutils_setclip) to apply clipping to the render node. |
+| [ArkUI_RenderNodeMaskOption](capi-arkui-rendernodeutils-arkui-rendernodemaskoption.md) | ArkUI_RenderNodeMaskOption | Defines a render node mask option. It is used to describe the mask area of a render node through a rectangle, rounded rectangle, circle, ellipse, or custom path, and serves as the input parameter of [OH_ArkUI_RenderNodeUtils_SetMask()](capi-native-render-h.md#oh_arkui_rendernodeutils_setmask) to apply a mask to the render node. |
+| [ArkUI_RenderNodeClipOption](capi-arkui-rendernodeutils-arkui-rendernodeclipoption.md) | ArkUI_RenderNodeClipOption | Defines a clipping option for a render node. It is used to describe the clipping area of a render node through a rectangle, rounded rectangle, circle, ellipse, or custom path, and serves as the input parameter of [OH_ArkUI_RenderNodeUtils_SetClip()](capi-native-render-h.md#oh_arkui_rendernodeutils_setclip) to apply clipping to the render node. |
 | [ArkUI_RenderBlurStyleOption](capi-arkui-rendernodeutils-arkui-renderblurstyleoption.md) | ArkUI_RenderBlurStyleOption | Defines a blur style. |
 
 ### Enums
@@ -48,7 +48,7 @@ Declares the APIs of **NativeRender**. For details, see Building a Rendering Nod
 
 | Name | Description |
 | -- | -- |
-| [ArkUI_RenderBlurStyleOption\* OH_ArkUI_RenderNodeUtils_CreateBlurStyleOption()](#oh_arkui_rendernodeutils_createblurstyleoption) | Creates a blur style object.<br> After using the object, call [OH_ArkUI_RenderNodeUtils_DisposeBlurStyleOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposeblurstyleoption) to destroy it and release resources. |
+| [ArkUI_RenderBlurStyleOption\* OH_ArkUI_RenderNodeUtils_CreateBlurStyleOption()](#oh_arkui_rendernodeutils_createblurstyleoption) | Creates a blur style object.<br> After using the object, call [OH_ArkUI_RenderNodeUtils_DisposeBlurStyleOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposeblurstyleoption) to destroy it and release resources. |
 | [void OH_ArkUI_RenderNodeUtils_DisposeBlurStyleOption(ArkUI_RenderBlurStyleOption\* option)](#oh_arkui_rendernodeutils_disposeblurstyleoption) | Dispose of a blur style object. |
 | [int32_t OH_ArkUI_RenderNodeUtils_SetBlurStyleOptionRadius(ArkUI_RenderBlurStyleOption\* option, float radius)](#oh_arkui_rendernodeutils_setblurstyleoptionradius) | Sets a blur radius for a target blur style.<br> The blur radius is used to control the blur density. A larger radius indicates a higher blur density. If the radius is set to 0, no blur processing is performed. For background blur, a radius of 80 px can achieve a good frosted glass effect. Avoid using a blur radius greater than 200 px, as this may cause performance degradation. |
 | [int32_t OH_ArkUI_RenderNodeUtils_SetBackgroundBlurOption(ArkUI_RenderNodeHandle node, ArkUI_RenderBlurStyleOption\* option)](#oh_arkui_rendernodeutils_setbackgroundbluroption) | Sets a background blur style for a render node. This API is applicable to scenarios where the background content of the node needs to be blurred. |
@@ -57,11 +57,11 @@ Declares the APIs of **NativeRender**. For details, see Building a Rendering Nod
 | [int32_t OH_ArkUI_RenderNodeUtils_ResetForegroundBlurOption(ArkUI_RenderNodeHandle node)](#oh_arkui_rendernodeutils_resetforegroundbluroption) | Resets a foreground blur style for a render node.<br> After the reset, there is no foreground blur style. |
 | [int32_t OH_ArkUI_RenderNodeUtils_SetContentBlurOption(ArkUI_RenderNodeHandle node, ArkUI_RenderBlurStyleOption\* option)](#oh_arkui_rendernodeutils_setcontentbluroption) | Sets a content blur style for a render node. This API is applicable to scenarios where the content drawn by the node needs to be blurred. |
 | [int32_t OH_ArkUI_RenderNodeUtils_ResetContentBlurOption(ArkUI_RenderNodeHandle node)](#oh_arkui_rendernodeutils_resetcontentbluroption) | Resets a content blur style for a render node.<br> After the reset, there is no content blur style. |
-| [int32_t OH_ArkUI_RenderNodeUtils_AddRenderNode(ArkUI_NodeHandle node, ArkUI_RenderNodeHandle child)](#oh_arkui_rendernodeutils_addrendernode) | Adds a child render node to the parent custom node.<br> The parent node supports only the nodes of the **ARKUI_NODE_CUSTOM** type in [ArkUI_NodeType](capi-native-node-h.md#arkui_nodetype). By default, when the [OH_ARKUI_NODE_MOUNT_POLICY_SINGLE_IF_RENDER_NODE](capi-native-type-h.md#oh_arkui_nodemountpolicy) mount policy is used, a custom node can mount only one child render node and cannot mount child nodes of other types at the same time. Since API version 26.0.0, you can set the mount policy to **OH_ARKUI_NODE_MOUNT_POLICY_MIXED** using [OH_ArkUI_NativeModule_SetChildMountPolicy](capi-native-node-h.md#oh_arkui_nativemodule_setchildmountpolicy) to support mixed mounting of multiple child nodes. |
+| [int32_t OH_ArkUI_RenderNodeUtils_AddRenderNode(ArkUI_NodeHandle node, ArkUI_RenderNodeHandle child)](#oh_arkui_rendernodeutils_addrendernode) | Adds a child render node to the parent custom node.<br> The parent node supports only the nodes of the **ARKUI_NODE_CUSTOM** type in [ArkUI_NodeType](capi-native-node-h.md#arkui_nodetype). By default, when the [OH_ARKUI_NODE_MOUNT_POLICY_SINGLE_IF_RENDER_NODE](capi-native-type-h.md#oh_arkui_nodemountpolicy) mount policy is used, a custom node can mount only one child render node and cannot mount child nodes of other types at the same time. Since API version 26.0.0, you can set the mount policy to **OH_ARKUI_NODE_MOUNT_POLICY_MIXED** using [OH_ArkUI_NativeModule_SetChildMountPolicy()](capi-native-node-h.md#oh_arkui_nativemodule_setchildmountpolicy) to support mixed mounting of multiple child nodes. |
 | [int32_t OH_ArkUI_RenderNodeUtils_RemoveRenderNode(ArkUI_NodeHandle node, ArkUI_RenderNodeHandle child)](#oh_arkui_rendernodeutils_removerendernode) | Removes the specified child render node from the parent node.<br> The parent node supports only the nodes of the **ARKUI_NODE_CUSTOM** type in [ArkUI_NodeType](capi-native-node-h.md#arkui_nodetype). |
 | [int32_t OH_ArkUI_RenderNodeUtils_ClearRenderNodeChildren(ArkUI_NodeHandle node)](#oh_arkui_rendernodeutils_clearrendernodechildren) | Clears child render nodes in the parent node.<br> The parent node supports only the nodes of the **ARKUI_NODE_CUSTOM** type in [ArkUI_NodeType](capi-native-node-h.md#arkui_nodetype). |
 | [int32_t OH_ArkUI_RenderNodeUtils_Invalidate(ArkUI_NodeHandle node)](#oh_arkui_rendernodeutils_invalidate) | Marks the target node, triggering its lifecycle and child nodes to re-render. |
-| [ArkUI_RenderNodeHandle OH_ArkUI_RenderNodeUtils_CreateNode()](#oh_arkui_rendernodeutils_createnode) | Creates a render node.<br> After using the render node, call [OH_ArkUI_RenderNodeUtils_DisposeNode](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenode) to destroy it and release the resources. |
+| [ArkUI_RenderNodeHandle OH_ArkUI_RenderNodeUtils_CreateNode()](#oh_arkui_rendernodeutils_createnode) | Creates a render node.<br> After using the render node, call [OH_ArkUI_RenderNodeUtils_DisposeNode()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenode) to destroy it and release the resources. |
 | [int32_t OH_ArkUI_RenderNodeUtils_DisposeNode(ArkUI_RenderNodeHandle node)](#oh_arkui_rendernodeutils_disposenode) | Destroys the render node. |
 | [int32_t OH_ArkUI_RenderNodeUtils_AddChild(ArkUI_RenderNodeHandle node, ArkUI_RenderNodeHandle child)](#oh_arkui_rendernodeutils_addchild) | Adds a child node to the target parent render node. |
 | [int32_t OH_ArkUI_RenderNodeUtils_InsertChildAfter(ArkUI_RenderNodeHandle node, ArkUI_RenderNodeHandle child, ArkUI_RenderNodeHandle sibling)](#oh_arkui_rendernodeutils_insertchildafter) | Adds a child node after the target child node of the parent node. |
@@ -77,7 +77,7 @@ Declares the APIs of **NativeRender**. For details, see Building a Rendering Nod
 | [int32_t OH_ArkUI_RenderNodeUtils_GetChildrenCount(ArkUI_RenderNodeHandle node, int32_t\* count)](#oh_arkui_rendernodeutils_getchildrencount) | Obtains the number of child render nodes of the specified render node. |
 | [int32_t OH_ArkUI_RenderNodeUtils_SetBackgroundColor(ArkUI_RenderNodeHandle node, uint32_t color)](#oh_arkui_rendernodeutils_setbackgroundcolor) | Sets the background color for the render node. |
 | [int32_t OH_ArkUI_RenderNodeUtils_GetBackgroundColor(ArkUI_RenderNodeHandle node, uint32_t\* color)](#oh_arkui_rendernodeutils_getbackgroundcolor) | Obtains the background color of the render node. |
-| [int32_t OH_ArkUI_RenderNodeUtils_SetClipToFrame(ArkUI_RenderNodeHandle node, int32_t clipToFrame)](#oh_arkui_rendernodeutils_setcliptoframe) | Sets whether to clip the render node based on the frame area.<br> The frame area is determined by the node size and position. Different from [OH_ArkUI_RenderNodeUtils_SetClipToBounds](capi-native-render-h.md#oh_arkui_rendernodeutils_setcliptobounds), which clips the render node based on the node bounds (rounded corner bounds are used when rounded corners are configured), this API always uses the frame rectangle. To clip the render node based on a custom shape, use [OH_ArkUI_RenderNodeUtils_SetClip](capi-native-render-h.md#oh_arkui_rendernodeutils_setclip). If this parameter is set to **1**, the content that exceeds the clipping area will be clipped. |
+| [int32_t OH_ArkUI_RenderNodeUtils_SetClipToFrame(ArkUI_RenderNodeHandle node, int32_t clipToFrame)](#oh_arkui_rendernodeutils_setcliptoframe) | Sets whether to clip the render node based on the frame area.<br> The frame area is determined by the node size and position. Different from [OH_ArkUI_RenderNodeUtils_SetClipToBounds()](capi-native-render-h.md#oh_arkui_rendernodeutils_setcliptobounds), which clips the render node based on the node bounds (rounded corner bounds are used when rounded corners are configured), this API always uses the frame rectangle. To clip the render node based on a custom shape, use [OH_ArkUI_RenderNodeUtils_SetClip()](capi-native-render-h.md#oh_arkui_rendernodeutils_setclip). If this parameter is set to **1**, the content that exceeds the clipping area will be clipped. |
 | [int32_t OH_ArkUI_RenderNodeUtils_GetClipToFrame(ArkUI_RenderNodeHandle node, int32_t\* clipToFrame)](#oh_arkui_rendernodeutils_getcliptoframe) | Obtains whether the render node is clipped based on the frame area. |
 | [int32_t OH_ArkUI_RenderNodeUtils_SetClipToBounds(ArkUI_RenderNodeHandle node, int32_t clipToBounds)](#oh_arkui_rendernodeutils_setcliptobounds) | Sets whether to clip the render node based on its bounds.<br> When rounded corners are configured for a node, the rounded corner bounds are used. When this parameter is set to **1**, the content that exceeds the clipping area will be clipped. |
 | [int32_t OH_ArkUI_RenderNodeUtils_GetClipToBounds(ArkUI_RenderNodeHandle node, int32_t\* clipToBounds)](#oh_arkui_rendernodeutils_getcliptobounds) | Obtains whether the render node is clipped based on its bounds.<br> When rounded corners are configured for a node, the rounded corner bounds are used. |
@@ -114,14 +114,14 @@ Declares the APIs of **NativeRender**. For details, see Building a Rendering Nod
 | [int32_t OH_ArkUI_RenderNodeUtils_GetBorderColor(ArkUI_RenderNodeHandle node, ArkUI_NodeBorderColorOption\*\* borderColor)](#oh_arkui_rendernodeutils_getbordercolor) | Obtains the border color of the render node. |
 | [int32_t OH_ArkUI_RenderNodeUtils_SetBorderRadius(ArkUI_RenderNodeHandle node, ArkUI_NodeBorderRadiusOption\* borderRadius)](#oh_arkui_rendernodeutils_setborderradius) | Sets the border corner radius for the render node. |
 | [int32_t OH_ArkUI_RenderNodeUtils_GetBorderRadius(ArkUI_RenderNodeHandle node, ArkUI_NodeBorderRadiusOption\*\* borderRadius)](#oh_arkui_rendernodeutils_getborderradius) | Obtains the border corner radius of the render node. |
-| [int32_t OH_ArkUI_RenderNodeUtils_SetMask(ArkUI_RenderNodeHandle node, ArkUI_RenderNodeMaskOption\* mask)](#oh_arkui_rendernodeutils_setmask) | Applies a mask to the render node using the mask configuration.<br> The mask layer range is determined by the node boundary. The part of the mask shape that exceeds the node boundary is not displayed. Calling [OH_ArkUI_RenderNodeUtils_SetDrawRegion](capi-native-render-h.md#oh_arkui_rendernodeutils_setdrawregion) will not expand the mask layer range.<br> The mask is created as follows: 1. Add brightness and a linear color filter to the mask layer. 2. Draw the mask graphic under this filter. 3. Use the original node image as the source color and the mask graphic as the target color, and blend them into a mask image using the [BlendMode.SRC_IN](../apis-arkgraphics2d/arkts-apis-graphics-drawing-e.md#blendmode) API. |
-| [int32_t OH_ArkUI_RenderNodeUtils_SetClip(ArkUI_RenderNodeHandle node, ArkUI_RenderNodeClipOption\* clip)](#oh_arkui_rendernodeutils_setclip) | Applies clipping to the render node using the clipping configuration.<br> The clipping shape can exceed the node boundary. To display the drawing content outside the node boundary, call [OH_ArkUI_RenderNodeUtils_SetDrawRegion](capi-native-render-h.md#oh_arkui_rendernodeutils_setdrawregion) to set the drawing area that covers the content. The final display is still affected by other clipping conditions. |
+| [int32_t OH_ArkUI_RenderNodeUtils_SetMask(ArkUI_RenderNodeHandle node, ArkUI_RenderNodeMaskOption\* mask)](#oh_arkui_rendernodeutils_setmask) | Applies a mask to the render node using the mask configuration.<br> The mask layer range is determined by the node boundary. The part of the mask shape that exceeds the node boundary is not displayed. Calling [OH_ArkUI_RenderNodeUtils_SetDrawRegion()](capi-native-render-h.md#oh_arkui_rendernodeutils_setdrawregion) will not expand the mask layer range.<br> The mask is created as follows: 1. Add brightness and a linear color filter to the mask layer. 2. Draw the mask graphic under this filter. 3. Use the original node image as the source color and the mask graphic as the target color, and blend them into a mask image using the [BlendMode.SRC_IN](../apis-arkgraphics2d/arkts-apis-graphics-drawing-e.md#blendmode) API. |
+| [int32_t OH_ArkUI_RenderNodeUtils_SetClip(ArkUI_RenderNodeHandle node, ArkUI_RenderNodeClipOption\* clip)](#oh_arkui_rendernodeutils_setclip) | Applies clipping to the render node using the clipping configuration.<br> The clipping shape can exceed the node boundary. To display the drawing content outside the node boundary, call [OH_ArkUI_RenderNodeUtils_SetDrawRegion()](capi-native-render-h.md#oh_arkui_rendernodeutils_setdrawregion) to set the drawing area that covers the content. The final display is still affected by other clipping conditions. |
 | [int32_t OH_ArkUI_RenderNodeUtils_SetMarkNodeGroup(ArkUI_RenderNodeHandle node, bool markNodeGroup)](#oh_arkui_rendernodeutils_setmarknodegroup) | Sets whether to form a render group with the target node and its subtree.<br> If the **markNodeGroup** parameter is set to **true**, the system generates an offscreen cache that contains the node and its subtree to reuse the drawing result. This is applicable to scenarios where the subtree content is fixed and only the overall application animation is required. When this API is used together with screenshot, blur, brightness adjustment, or blending operations, display exceptions or performance deterioration may occur. |
 | [int32_t OH_ArkUI_RenderNodeUtils_SetBounds(ArkUI_RenderNodeHandle node, int32_t x, int32_t y, int32_t width, int32_t height)](#oh_arkui_rendernodeutils_setbounds) | Sets the bounds for the render node. |
 | [int32_t OH_ArkUI_RenderNodeUtils_GetBounds(ArkUI_RenderNodeHandle node, int32_t\* x, int32_t\* y, int32_t\* width, int32_t\* height)](#oh_arkui_rendernodeutils_getbounds) | Obtains the bounds of the render node. |
 | [int32_t OH_ArkUI_RenderNodeUtils_SetDrawRegion(ArkUI_RenderNodeHandle node, float x, float y, float w, float h)](#oh_arkui_rendernodeutils_setdrawregion) | Sets the drawing region for the render node.<br> The drawing area is defined by the x, y, w, and h coordinates in the local coordinate system of the node. This area is combined with the node's own range and is used to calculate the node's drawing range and dirty regions. If the drawing content exceeds the node's boundary, the area should cover the entire overflow. This API does not change the node's boundary or expand the mask layer's range. |
 | [int32_t OH_ArkUI_RenderNodeUtils_AttachContentModifier(ArkUI_RenderNodeHandle node, ArkUI_RenderContentModifierHandle modifier)](#oh_arkui_rendernodeutils_attachcontentmodifier) | Attaches a content modifier to the render node.<br> This API is used to extend the custom drawing content of a node through the **onDraw** callback. |
-| [ArkUI_RenderContentModifierHandle OH_ArkUI_RenderNodeUtils_CreateContentModifier()](#oh_arkui_rendernodeutils_createcontentmodifier) | Creates a content modifier.<br> This API is used to save the drawing attributes, set the **onDraw** callback, and attach the content modifier to the render node. After using the content modifier, call [OH_ArkUI_RenderNodeUtils_DisposeContentModifier](capi-native-render-h.md#oh_arkui_rendernodeutils_disposecontentmodifier) to release it. |
+| [ArkUI_RenderContentModifierHandle OH_ArkUI_RenderNodeUtils_CreateContentModifier()](#oh_arkui_rendernodeutils_createcontentmodifier) | Creates a content modifier.<br> This API is used to save the drawing attributes, set the **onDraw** callback, and attach the content modifier to the render node. After using the content modifier, call [OH_ArkUI_RenderNodeUtils_DisposeContentModifier()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposecontentmodifier) to release it. |
 | [void OH_ArkUI_RenderNodeUtils_DisposeContentModifier(ArkUI_RenderContentModifierHandle modifier)](#oh_arkui_rendernodeutils_disposecontentmodifier) | Disposes of the content modifier. |
 | [int32_t OH_ArkUI_RenderNodeUtils_AttachFloatProperty(ArkUI_RenderContentModifierHandle modifier, ArkUI_FloatPropertyHandle property)](#oh_arkui_rendernodeutils_attachfloatproperty) | Attaches a float property to the target content modifier.<br> This API is used to pass or update floating-point drawing parameters in the drawing callback. |
 | [int32_t OH_ArkUI_RenderNodeUtils_AttachVector2Property(ArkUI_RenderContentModifierHandle modifier, ArkUI_Vector2PropertyHandle property)](#oh_arkui_rendernodeutils_attachvector2property) | Attaches a 2D vector property to the target content modifier.<br> This API is used to pass or update drawing parameters such as 2D coordinates and offsets in the drawing callback. |
@@ -129,79 +129,79 @@ Declares the APIs of **NativeRender**. For details, see Building a Rendering Nod
 | [int32_t OH_ArkUI_RenderNodeUtils_AttachFloatAnimatableProperty(ArkUI_RenderContentModifierHandle modifier, ArkUI_FloatAnimatablePropertyHandle property)](#oh_arkui_rendernodeutils_attachfloatanimatableproperty) | Attaches an animatable float property to the target content modifier.<br> This API is used to set floating-point drawing parameters that change with the animation in the drawing callback. |
 | [int32_t OH_ArkUI_RenderNodeUtils_AttachVector2AnimatableProperty(ArkUI_RenderContentModifierHandle modifier, ArkUI_Vector2AnimatablePropertyHandle property)](#oh_arkui_rendernodeutils_attachvector2animatableproperty) | Attaches an animatable 2D vector property to the target content modifier.<br> This API is used to set drawing parameters such as 2D coordinates and offsets that change with the animation in the drawing callback. |
 | [int32_t OH_ArkUI_RenderNodeUtils_AttachColorAnimatableProperty(ArkUI_RenderContentModifierHandle modifier, ArkUI_ColorAnimatablePropertyHandle property)](#oh_arkui_rendernodeutils_attachcoloranimatableproperty) | Attaches an animatable color property to the target content modifier.<br> This API is used to set color drawing parameters that change with the animation in the drawing callback. |
-| [ArkUI_FloatPropertyHandle OH_ArkUI_RenderNodeUtils_CreateFloatProperty(float value)](#oh_arkui_rendernodeutils_createfloatproperty) | Creates a float property.<br> After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeFloatProperty](capi-native-render-h.md#oh_arkui_rendernodeutils_disposefloatproperty) to release it. |
+| [ArkUI_FloatPropertyHandle OH_ArkUI_RenderNodeUtils_CreateFloatProperty(float value)](#oh_arkui_rendernodeutils_createfloatproperty) | Creates a float property.<br> After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeFloatProperty()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposefloatproperty) to release it. |
 | [int32_t OH_ArkUI_RenderNodeUtils_SetFloatPropertyValue(ArkUI_FloatPropertyHandle property, float value)](#oh_arkui_rendernodeutils_setfloatpropertyvalue) | Sets the value of the float property. |
 | [int32_t OH_ArkUI_RenderNodeUtils_GetFloatPropertyValue(ArkUI_FloatPropertyHandle property, float\* value)](#oh_arkui_rendernodeutils_getfloatpropertyvalue) | Obtains the value of the float property. |
 | [void OH_ArkUI_RenderNodeUtils_DisposeFloatProperty(ArkUI_FloatPropertyHandle property)](#oh_arkui_rendernodeutils_disposefloatproperty) | Disposes of the float property. |
-| [ArkUI_Vector2PropertyHandle OH_ArkUI_RenderNodeUtils_CreateVector2Property(float x, float y)](#oh_arkui_rendernodeutils_createvector2property) | Creates a 2D vector property.<br> After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeVector2Property](capi-native-render-h.md#oh_arkui_rendernodeutils_disposevector2property) to release it. |
+| [ArkUI_Vector2PropertyHandle OH_ArkUI_RenderNodeUtils_CreateVector2Property(float x, float y)](#oh_arkui_rendernodeutils_createvector2property) | Creates a 2D vector property.<br> After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeVector2Property()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposevector2property) to release it. |
 | [int32_t OH_ArkUI_RenderNodeUtils_SetVector2PropertyValue(ArkUI_Vector2PropertyHandle property, float x, float y)](#oh_arkui_rendernodeutils_setvector2propertyvalue) | Sets the value of the 2D vector property. |
 | [int32_t OH_ArkUI_RenderNodeUtils_GetVector2PropertyValue(ArkUI_Vector2PropertyHandle property, float\* x, float\* y)](#oh_arkui_rendernodeutils_getvector2propertyvalue) | Obtains the value of the 2D vector property. |
 | [void OH_ArkUI_RenderNodeUtils_DisposeVector2Property(ArkUI_Vector2PropertyHandle property)](#oh_arkui_rendernodeutils_disposevector2property) | Disposes of the 2D vector property. |
-| [ArkUI_ColorPropertyHandle OH_ArkUI_RenderNodeUtils_CreateColorProperty(uint32_t value)](#oh_arkui_rendernodeutils_createcolorproperty) | Creates a color property.<br> After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeColorProperty](capi-native-render-h.md#oh_arkui_rendernodeutils_disposecolorproperty) to release it. |
+| [ArkUI_ColorPropertyHandle OH_ArkUI_RenderNodeUtils_CreateColorProperty(uint32_t value)](#oh_arkui_rendernodeutils_createcolorproperty) | Creates a color property.<br> After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeColorProperty()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposecolorproperty) to release it. |
 | [int32_t OH_ArkUI_RenderNodeUtils_SetColorPropertyValue(ArkUI_ColorPropertyHandle property, uint32_t value)](#oh_arkui_rendernodeutils_setcolorpropertyvalue) | Sets the value of the color property. |
 | [int32_t OH_ArkUI_RenderNodeUtils_GetColorPropertyValue(ArkUI_ColorPropertyHandle property, uint32_t\* value)](#oh_arkui_rendernodeutils_getcolorpropertyvalue) | Obtains the value of the color property. |
 | [void OH_ArkUI_RenderNodeUtils_DisposeColorProperty(ArkUI_ColorPropertyHandle property)](#oh_arkui_rendernodeutils_disposecolorproperty) | Disposes of the color property. |
-| [ArkUI_FloatAnimatablePropertyHandle OH_ArkUI_RenderNodeUtils_CreateFloatAnimatableProperty(float value)](#oh_arkui_rendernodeutils_createfloatanimatableproperty) | Creates an animatable float property.<br> This API is used to save the float drawing parameters that can change with the animation. After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeFloatAnimatableProperty](capi-native-render-h.md#oh_arkui_rendernodeutils_disposefloatanimatableproperty) to release it. |
+| [ArkUI_FloatAnimatablePropertyHandle OH_ArkUI_RenderNodeUtils_CreateFloatAnimatableProperty(float value)](#oh_arkui_rendernodeutils_createfloatanimatableproperty) | Creates an animatable float property.<br> This API is used to save the float drawing parameters that can change with the animation. After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeFloatAnimatableProperty()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposefloatanimatableproperty) to release it. |
 | [int32_t OH_ArkUI_RenderNodeUtils_SetFloatAnimatablePropertyValue(ArkUI_FloatAnimatablePropertyHandle property, float value)](#oh_arkui_rendernodeutils_setfloatanimatablepropertyvalue) | Sets the value of the animatable float property. |
 | [int32_t OH_ArkUI_RenderNodeUtils_GetFloatAnimatablePropertyValue(ArkUI_FloatAnimatablePropertyHandle property, float\* value)](#oh_arkui_rendernodeutils_getfloatanimatablepropertyvalue) | Obtains the value of the animatable float property. |
 | [void OH_ArkUI_RenderNodeUtils_DisposeFloatAnimatableProperty(ArkUI_FloatAnimatablePropertyHandle property)](#oh_arkui_rendernodeutils_disposefloatanimatableproperty) | Disposes of the animatable float property. |
-| [ArkUI_Vector2AnimatablePropertyHandle OH_ArkUI_RenderNodeUtils_CreateVector2AnimatableProperty(float x, float y)](#oh_arkui_rendernodeutils_createvector2animatableproperty) | Creates an animatable 2D vector property.<br> This API is used to save the drawing parameters such as 2D coordinates and offsets that can change with animation. After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeVector2AnimatableProperty](capi-native-render-h.md#oh_arkui_rendernodeutils_disposevector2animatableproperty) to release it. |
+| [ArkUI_Vector2AnimatablePropertyHandle OH_ArkUI_RenderNodeUtils_CreateVector2AnimatableProperty(float x, float y)](#oh_arkui_rendernodeutils_createvector2animatableproperty) | Creates an animatable 2D vector property.<br> This API is used to save the drawing parameters such as 2D coordinates and offsets that can change with animation. After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeVector2AnimatableProperty()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposevector2animatableproperty) to release it. |
 | [int32_t OH_ArkUI_RenderNodeUtils_SetVector2AnimatablePropertyValue(ArkUI_Vector2AnimatablePropertyHandle property, float x, float y)](#oh_arkui_rendernodeutils_setvector2animatablepropertyvalue) | Sets the value of the animatable 2D vector property. |
 | [int32_t OH_ArkUI_RenderNodeUtils_GetVector2AnimatablePropertyValue(ArkUI_Vector2AnimatablePropertyHandle property, float\* x, float\* y)](#oh_arkui_rendernodeutils_getvector2animatablepropertyvalue) | Obtains the value of the animatable 2D vector property. |
 | [void OH_ArkUI_RenderNodeUtils_DisposeVector2AnimatableProperty(ArkUI_Vector2AnimatablePropertyHandle property)](#oh_arkui_rendernodeutils_disposevector2animatableproperty) | Disposes of the animatable 2D vector property. |
-| [ArkUI_ColorAnimatablePropertyHandle OH_ArkUI_RenderNodeUtils_CreateColorAnimatableProperty(uint32_t value)](#oh_arkui_rendernodeutils_createcoloranimatableproperty) | Creates an animatable color property.<br> This API is used to save the color drawing parameters that can change with the animation. After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeColorAnimatableProperty](capi-native-render-h.md#oh_arkui_rendernodeutils_disposecoloranimatableproperty) to release it. |
+| [ArkUI_ColorAnimatablePropertyHandle OH_ArkUI_RenderNodeUtils_CreateColorAnimatableProperty(uint32_t value)](#oh_arkui_rendernodeutils_createcoloranimatableproperty) | Creates an animatable color property.<br> This API is used to save the color drawing parameters that can change with the animation. After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeColorAnimatableProperty()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposecoloranimatableproperty) to release it. |
 | [int32_t OH_ArkUI_RenderNodeUtils_SetColorAnimatablePropertyValue(ArkUI_ColorAnimatablePropertyHandle property, uint32_t value)](#oh_arkui_rendernodeutils_setcoloranimatablepropertyvalue) | Sets the value of the animatable color property. |
 | [int32_t OH_ArkUI_RenderNodeUtils_GetColorAnimatablePropertyValue(ArkUI_ColorAnimatablePropertyHandle property, uint32_t\* value)](#oh_arkui_rendernodeutils_getcoloranimatablepropertyvalue) | Obtains the value of the animatable color property. |
 | [void OH_ArkUI_RenderNodeUtils_DisposeColorAnimatableProperty(ArkUI_ColorAnimatablePropertyHandle property)](#oh_arkui_rendernodeutils_disposecoloranimatableproperty) | Disposes of the animatable color property. |
 | [int32_t OH_ArkUI_RenderNodeUtils_SetContentModifierOnDraw(ArkUI_RenderContentModifierHandle modifier, void\* userData, void (\*callback)(ArkUI_DrawContext\* context, void\* userData))](#oh_arkui_rendernodeutils_setcontentmodifierondraw) | Sets the **onDraw** callback of the content modifier.<br> This callback is used to execute the custom drawing logic during the drawing phase of the content modifier. |
-| [ArkUI_RectShapeOption\* OH_ArkUI_RenderNodeUtils_CreateRectShapeOption()](#oh_arkui_rendernodeutils_createrectshapeoption) | Creates a rectangle shape option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRectShapeOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerectshapeoption) to release it. |
+| [ArkUI_RectShapeOption\* OH_ArkUI_RenderNodeUtils_CreateRectShapeOption()](#oh_arkui_rendernodeutils_createrectshapeoption) | Creates a rectangle shape option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRectShapeOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerectshapeoption) to release it. |
 | [void OH_ArkUI_RenderNodeUtils_DisposeRectShapeOption(ArkUI_RectShapeOption\* option)](#oh_arkui_rendernodeutils_disposerectshapeoption) | Disposes of the rectangle shape option. |
-| [void OH_ArkUI_RenderNodeUtils_SetRectShapeOptionEdgeValue(ArkUI_RectShapeOption\* option, float edgeValue, ArkUI_EdgeDirection direction)](#oh_arkui_rendernodeutils_setrectshapeoptionedgevalue) | Sets the edge value for the rectangle shape option.<br> The left or top edge can be a negative value, indicating that the corresponding edge is on the left or above the node origin. When the shape is used for masking, the part that exceeds the node boundary is not displayed. When the shape is used for clipping and the content outside the node boundary needs to be displayed, you need to use [OH_ArkUI_RenderNodeUtils_SetDrawRegion](capi-native-render-h.md#oh_arkui_rendernodeutils_setdrawregion) to set the drawing area that covers the content. |
-| [ArkUI_NodeBorderStyleOption\* OH_ArkUI_RenderNodeUtils_CreateNodeBorderStyleOption()](#oh_arkui_rendernodeutils_createnodeborderstyleoption) | Creates a node border style option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeNodeBorderStyleOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenodeborderstyleoption) to release it. |
+| [void OH_ArkUI_RenderNodeUtils_SetRectShapeOptionEdgeValue(ArkUI_RectShapeOption\* option, float edgeValue, ArkUI_EdgeDirection direction)](#oh_arkui_rendernodeutils_setrectshapeoptionedgevalue) | Sets the edge value for the rectangle shape option.<br> The left or top edge can be a negative value, indicating that the corresponding edge is on the left or above the node origin. When the shape is used for masking, the part that exceeds the node boundary is not displayed. When the shape is used for clipping and the content outside the node boundary needs to be displayed, you need to use [OH_ArkUI_RenderNodeUtils_SetDrawRegion()](capi-native-render-h.md#oh_arkui_rendernodeutils_setdrawregion) to set the drawing area that covers the content. |
+| [ArkUI_NodeBorderStyleOption\* OH_ArkUI_RenderNodeUtils_CreateNodeBorderStyleOption()](#oh_arkui_rendernodeutils_createnodeborderstyleoption) | Creates a node border style option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeNodeBorderStyleOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenodeborderstyleoption) to release it. |
 | [void OH_ArkUI_RenderNodeUtils_DisposeNodeBorderStyleOption(ArkUI_NodeBorderStyleOption\* option)](#oh_arkui_rendernodeutils_disposenodeborderstyleoption) | Disposes of the node border style option. |
 | [void OH_ArkUI_RenderNodeUtils_SetNodeBorderStyleOptionEdgeStyle(ArkUI_NodeBorderStyleOption\* option, ArkUI_BorderStyle edgeStyle, ArkUI_EdgeDirection direction)](#oh_arkui_rendernodeutils_setnodeborderstyleoptionedgestyle) | Sets the edge style of the node border. |
-| [ArkUI_NodeBorderWidthOption\* OH_ArkUI_RenderNodeUtils_CreateNodeBorderWidthOption()](#oh_arkui_rendernodeutils_createnodeborderwidthoption) | Creates a node border width option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeNodeBorderWidthOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenodeborderwidthoption) to release it. |
+| [ArkUI_NodeBorderWidthOption\* OH_ArkUI_RenderNodeUtils_CreateNodeBorderWidthOption()](#oh_arkui_rendernodeutils_createnodeborderwidthoption) | Creates a node border width option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeNodeBorderWidthOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenodeborderwidthoption) to release it. |
 | [void OH_ArkUI_RenderNodeUtils_DisposeNodeBorderWidthOption(ArkUI_NodeBorderWidthOption\* option)](#oh_arkui_rendernodeutils_disposenodeborderwidthoption) | Disposes of the node border width option. |
 | [void OH_ArkUI_RenderNodeUtils_SetNodeBorderWidthOptionEdgeWidth(ArkUI_NodeBorderWidthOption\* option, float edgeWidth, ArkUI_EdgeDirection direction)](#oh_arkui_rendernodeutils_setnodeborderwidthoptionedgewidth) | Sets the edge width of the node border. |
-| [ArkUI_NodeBorderColorOption\* OH_ArkUI_RenderNodeUtils_CreateNodeBorderColorOption()](#oh_arkui_rendernodeutils_createnodebordercoloroption) | Creates a node border color option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeNodeBorderColorOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenodebordercoloroption) to release it. |
+| [ArkUI_NodeBorderColorOption\* OH_ArkUI_RenderNodeUtils_CreateNodeBorderColorOption()](#oh_arkui_rendernodeutils_createnodebordercoloroption) | Creates a node border color option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeNodeBorderColorOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenodebordercoloroption) to release it. |
 | [void OH_ArkUI_RenderNodeUtils_DisposeNodeBorderColorOption(ArkUI_NodeBorderColorOption\* option)](#oh_arkui_rendernodeutils_disposenodebordercoloroption) | Disposes of the node border color option. |
 | [void OH_ArkUI_RenderNodeUtils_SetNodeBorderColorOptionEdgeColor(ArkUI_NodeBorderColorOption\* option, uint32_t edgeColor, ArkUI_EdgeDirection direction)](#oh_arkui_rendernodeutils_setnodebordercoloroptionedgecolor) | Sets the edge color of the node border. |
-| [ArkUI_NodeBorderRadiusOption\* OH_ArkUI_RenderNodeUtils_CreateNodeBorderRadiusOption()](#oh_arkui_rendernodeutils_createnodeborderradiusoption) | Creates a node border radius option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeNodeBorderRadiusOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenodeborderradiusoption) to release it. |
+| [ArkUI_NodeBorderRadiusOption\* OH_ArkUI_RenderNodeUtils_CreateNodeBorderRadiusOption()](#oh_arkui_rendernodeutils_createnodeborderradiusoption) | Creates a node border radius option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeNodeBorderRadiusOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenodeborderradiusoption) to release it. |
 | [void OH_ArkUI_RenderNodeUtils_DisposeNodeBorderRadiusOption(ArkUI_NodeBorderRadiusOption\* option)](#oh_arkui_rendernodeutils_disposenodeborderradiusoption) | Disposes of the node border radius option. |
 | [void OH_ArkUI_RenderNodeUtils_SetNodeBorderRadiusOptionCornerRadius(ArkUI_NodeBorderRadiusOption\* option, uint32_t cornerRadius, ArkUI_CornerDirection direction)](#oh_arkui_rendernodeutils_setnodeborderradiusoptioncornerradius) | Sets the border radius of a specified corner of a node. |
-| [ArkUI_CircleShapeOption\* OH_ArkUI_RenderNodeUtils_CreateCircleShapeOption()](#oh_arkui_rendernodeutils_createcircleshapeoption) | Creates a circle shape option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeCircleShapeOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposecircleshapeoption) to release it. |
+| [ArkUI_CircleShapeOption\* OH_ArkUI_RenderNodeUtils_CreateCircleShapeOption()](#oh_arkui_rendernodeutils_createcircleshapeoption) | Creates a circle shape option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeCircleShapeOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposecircleshapeoption) to release it. |
 | [void OH_ArkUI_RenderNodeUtils_DisposeCircleShapeOption(ArkUI_CircleShapeOption\* option)](#oh_arkui_rendernodeutils_disposecircleshapeoption) | Disposes of the circle shape option. |
 | [void OH_ArkUI_RenderNodeUtils_SetCircleShapeOptionCenterX(ArkUI_CircleShapeOption\* option, float centerX)](#oh_arkui_rendernodeutils_setcircleshapeoptioncenterx) | Sets the X-coordinate of the center for the circle shape option. |
 | [void OH_ArkUI_RenderNodeUtils_SetCircleShapeOptionCenterY(ArkUI_CircleShapeOption\* option, float centerY)](#oh_arkui_rendernodeutils_setcircleshapeoptioncentery) | Sets the Y-coordinate of the center for the circle shape option. |
 | [void OH_ArkUI_RenderNodeUtils_SetCircleShapeOptionRadius(ArkUI_CircleShapeOption\* option, float radius)](#oh_arkui_rendernodeutils_setcircleshapeoptionradius) | Sets the radius value for the circle shape option. |
-| [ArkUI_RoundRectShapeOption\* OH_ArkUI_RenderNodeUtils_CreateRoundRectShapeOption()](#oh_arkui_rendernodeutils_createroundrectshapeoption) | Creates a rounded rectangle shape option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRoundRectShapeOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposeroundrectshapeoption) to release it. |
+| [ArkUI_RoundRectShapeOption\* OH_ArkUI_RenderNodeUtils_CreateRoundRectShapeOption()](#oh_arkui_rendernodeutils_createroundrectshapeoption) | Creates a rounded rectangle shape option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRoundRectShapeOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposeroundrectshapeoption) to release it. |
 | [void OH_ArkUI_RenderNodeUtils_DisposeRoundRectShapeOption(ArkUI_RoundRectShapeOption\* option)](#oh_arkui_rendernodeutils_disposeroundrectshapeoption) | Disposes of the rounded rectangle shape option. |
-| [void OH_ArkUI_RenderNodeUtils_SetRoundRectShapeOptionEdgeValue(ArkUI_RoundRectShapeOption\* option, float edgeValue, ArkUI_EdgeDirection direction)](#oh_arkui_rendernodeutils_setroundrectshapeoptionedgevalue) | Sets the edge value for the rounded rectangle shape option.<br> The left or top edge can be a negative value, indicating that the corresponding edge is on the left or above the node origin. When the shape is used for masking, the part that exceeds the node boundary is not displayed. When the shape is used for clipping and the content outside the node boundary needs to be displayed, you need to use [OH_ArkUI_RenderNodeUtils_SetDrawRegion](capi-native-render-h.md#oh_arkui_rendernodeutils_setdrawregion) to set the drawing area that covers the content. |
+| [void OH_ArkUI_RenderNodeUtils_SetRoundRectShapeOptionEdgeValue(ArkUI_RoundRectShapeOption\* option, float edgeValue, ArkUI_EdgeDirection direction)](#oh_arkui_rendernodeutils_setroundrectshapeoptionedgevalue) | Sets the edge value for the rounded rectangle shape option.<br> The left or top edge can be a negative value, indicating that the corresponding edge is on the left or above the node origin. When the shape is used for masking, the part that exceeds the node boundary is not displayed. When the shape is used for clipping and the content outside the node boundary needs to be displayed, you need to use [OH_ArkUI_RenderNodeUtils_SetDrawRegion()](capi-native-render-h.md#oh_arkui_rendernodeutils_setdrawregion) to set the drawing area that covers the content. |
 | [void OH_ArkUI_RenderNodeUtils_SetRoundRectShapeOptionCornerXY(ArkUI_RoundRectShapeOption\* option, float x, float y, ArkUI_CornerDirection direction)](#oh_arkui_rendernodeutils_setroundrectshapeoptioncornerxy) | Sets the corner radius for the X and Y axes of a specified corner. |
-| [ArkUI_CommandPathOption\* OH_ArkUI_RenderNodeUtils_CreateCommandPathOption()](#oh_arkui_rendernodeutils_createcommandpathoption) | Creates a custom drawing path option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeCommandPathOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposecommandpathoption) to release it. |
+| [ArkUI_CommandPathOption\* OH_ArkUI_RenderNodeUtils_CreateCommandPathOption()](#oh_arkui_rendernodeutils_createcommandpathoption) | Creates a custom drawing path option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeCommandPathOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposecommandpathoption) to release it. |
 | [void OH_ArkUI_RenderNodeUtils_DisposeCommandPathOption(ArkUI_CommandPathOption\* option)](#oh_arkui_rendernodeutils_disposecommandpathoption) | Disposes of the custom drawing path option. |
 | [void OH_ArkUI_RenderNodeUtils_SetCommandPathOptionCommands(ArkUI_CommandPathOption\* option, char\* commands)](#oh_arkui_rendernodeutils_setcommandpathoptioncommands) | Sets the command values for the custom drawing path option. |
-| [ArkUI_RenderNodeMaskOption\* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionFromRectShape(ArkUI_RectShapeOption\* shape)](#oh_arkui_rendernodeutils_createrendernodemaskoptionfromrectshape) | Creates a mask from a rectangle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeMaskOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodemaskoption) to release it. |
-| [ArkUI_RenderNodeMaskOption\* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionFromRoundRectShape(ArkUI_RoundRectShapeOption\* shape)](#oh_arkui_rendernodeutils_createrendernodemaskoptionfromroundrectshape) | Creates a mask from a rounded rectangle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeMaskOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodemaskoption) to release it. |
-| [ArkUI_RenderNodeMaskOption\* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionFromCircleShape(ArkUI_CircleShapeOption\* shape)](#oh_arkui_rendernodeutils_createrendernodemaskoptionfromcircleshape) | Creates a mask from a circle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeMaskOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodemaskoption) to release it. |
-| [ArkUI_RenderNodeMaskOption\* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionFromOvalShape(ArkUI_RectShapeOption\* shape)](#oh_arkui_rendernodeutils_createrendernodemaskoptionfromovalshape) | Creates a mask from an oval shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeMaskOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodemaskoption) to release it. |
-| [ArkUI_RenderNodeMaskOption\* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionFromCommandPath(ArkUI_CommandPathOption\* path)](#oh_arkui_rendernodeutils_createrendernodemaskoptionfromcommandpath) | Creates a mask from a custom drawing path.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeMaskOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodemaskoption) to release it. |
+| [ArkUI_RenderNodeMaskOption\* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionFromRectShape(ArkUI_RectShapeOption\* shape)](#oh_arkui_rendernodeutils_createrendernodemaskoptionfromrectshape) | Creates a mask from a rectangle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeMaskOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodemaskoption) to release it. |
+| [ArkUI_RenderNodeMaskOption\* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionFromRoundRectShape(ArkUI_RoundRectShapeOption\* shape)](#oh_arkui_rendernodeutils_createrendernodemaskoptionfromroundrectshape) | Creates a mask from a rounded rectangle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeMaskOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodemaskoption) to release it. |
+| [ArkUI_RenderNodeMaskOption\* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionFromCircleShape(ArkUI_CircleShapeOption\* shape)](#oh_arkui_rendernodeutils_createrendernodemaskoptionfromcircleshape) | Creates a mask from a circle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeMaskOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodemaskoption) to release it. |
+| [ArkUI_RenderNodeMaskOption\* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionFromOvalShape(ArkUI_RectShapeOption\* shape)](#oh_arkui_rendernodeutils_createrendernodemaskoptionfromovalshape) | Creates a mask from an oval shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeMaskOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodemaskoption) to release it. |
+| [ArkUI_RenderNodeMaskOption\* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionFromCommandPath(ArkUI_CommandPathOption\* path)](#oh_arkui_rendernodeutils_createrendernodemaskoptionfromcommandpath) | Creates a mask from a custom drawing path.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeMaskOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodemaskoption) to release it. |
 | [void OH_ArkUI_RenderNodeUtils_DisposeRenderNodeMaskOption(ArkUI_RenderNodeMaskOption\* option)](#oh_arkui_rendernodeutils_disposerendernodemaskoption) | Disposes of the render node mask option. |
 | [void OH_ArkUI_RenderNodeUtils_SetRenderNodeMaskOptionFillColor(ArkUI_RenderNodeMaskOption\* mask, uint32_t fillColor)](#oh_arkui_rendernodeutils_setrendernodemaskoptionfillcolor) | Sets the fill color for the render node mask option. |
 | [void OH_ArkUI_RenderNodeUtils_SetRenderNodeMaskOptionStrokeColor(ArkUI_RenderNodeMaskOption\* mask, uint32_t strokeColor)](#oh_arkui_rendernodeutils_setrendernodemaskoptionstrokecolor) | Sets the stroke color for the render node mask option. |
 | [void OH_ArkUI_RenderNodeUtils_SetRenderNodeMaskOptionStrokeWidth(ArkUI_RenderNodeMaskOption\* mask, float strokeWidth)](#oh_arkui_rendernodeutils_setrendernodemaskoptionstrokewidth) | Sets the stroke width for the render node mask option.<br> Drawing with the corresponding width is performed centered on the border path. |
-| [ArkUI_RenderNodeClipOption\* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionFromRectShape(ArkUI_RectShapeOption\* shape)](#oh_arkui_rendernodeutils_createrendernodeclipoptionfromrectshape) | Creates a render node clip option from a rectangle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeClipOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodeclipoption) to release it. |
-| [ArkUI_RenderNodeClipOption\* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionFromRoundRectShape(ArkUI_RoundRectShapeOption\* shape)](#oh_arkui_rendernodeutils_createrendernodeclipoptionfromroundrectshape) | Creates a render node clip option from a rounded rectangle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeClipOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodeclipoption) to release it. |
-| [ArkUI_RenderNodeClipOption\* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionFromCircleShape(ArkUI_CircleShapeOption\* shape)](#oh_arkui_rendernodeutils_createrendernodeclipoptionfromcircleshape) | Creates a render node clip option from a circle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeClipOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodeclipoption) to release it. |
-| [ArkUI_RenderNodeClipOption\* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionFromOvalShape(ArkUI_RectShapeOption\* shape)](#oh_arkui_rendernodeutils_createrendernodeclipoptionfromovalshape) | Creates a render node clip option from an oval shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeClipOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodeclipoption) to release it. |
-| [ArkUI_RenderNodeClipOption\* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionFromCommandPath(ArkUI_CommandPathOption\* path)](#oh_arkui_rendernodeutils_createrendernodeclipoptionfromcommandpath) | Creates a render node clip option from a custom drawing path.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeClipOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodeclipoption) to release it. |
+| [ArkUI_RenderNodeClipOption\* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionFromRectShape(ArkUI_RectShapeOption\* shape)](#oh_arkui_rendernodeutils_createrendernodeclipoptionfromrectshape) | Creates a render node clip option from a rectangle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeClipOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodeclipoption) to release it. |
+| [ArkUI_RenderNodeClipOption\* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionFromRoundRectShape(ArkUI_RoundRectShapeOption\* shape)](#oh_arkui_rendernodeutils_createrendernodeclipoptionfromroundrectshape) | Creates a render node clip option from a rounded rectangle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeClipOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodeclipoption) to release it. |
+| [ArkUI_RenderNodeClipOption\* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionFromCircleShape(ArkUI_CircleShapeOption\* shape)](#oh_arkui_rendernodeutils_createrendernodeclipoptionfromcircleshape) | Creates a render node clip option from a circle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeClipOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodeclipoption) to release it. |
+| [ArkUI_RenderNodeClipOption\* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionFromOvalShape(ArkUI_RectShapeOption\* shape)](#oh_arkui_rendernodeutils_createrendernodeclipoptionfromovalshape) | Creates a render node clip option from an oval shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeClipOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodeclipoption) to release it. |
+| [ArkUI_RenderNodeClipOption\* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionFromCommandPath(ArkUI_CommandPathOption\* path)](#oh_arkui_rendernodeutils_createrendernodeclipoptionfromcommandpath) | Creates a render node clip option from a custom drawing path.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeClipOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodeclipoption) to release it. |
 | [void OH_ArkUI_RenderNodeUtils_DisposeRenderNodeClipOption(ArkUI_RenderNodeClipOption\* option)](#oh_arkui_rendernodeutils_disposerendernodeclipoption) | Disposes of the render node clip option. |
-| [int32_t OH_ArkUI_RenderNodeUtils_GetRenderNode(ArkUI_NodeHandle node, ArkUI_RenderNodeHandle\* renderNode)](#oh_arkui_rendernodeutils_getrendernode) | Obtains the RenderNode of the target node that has been accepted as a child node. If a RenderNode is obtained through this API, when the [disposeNode](capi-arkui-nativemodule-arkui-nativenodeapi-1.md#disposenode) API of [ArkUI_NativeNodeAPI_1](capi-arkui-nativemodule-arkui-nativenodeapi-1.md) is invoked to destroy the FrameNode, the [OH_ArkUI_RenderNodeUtils_DisposeNode](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenode) API needs to be invoked additionally to release the RenderNode. |
+| [int32_t OH_ArkUI_RenderNodeUtils_GetRenderNode(ArkUI_NodeHandle node, ArkUI_RenderNodeHandle\* renderNode)](#oh_arkui_rendernodeutils_getrendernode) | Obtains the RenderNode of the target node that has been accepted as a child node. If a RenderNode is obtained through this API, when the [disposeNode()](capi-arkui-nativemodule-arkui-nativenodeapi-1.md#disposenode) API of [ArkUI_NativeNodeAPI_1](capi-arkui-nativemodule-arkui-nativenodeapi-1.md) is invoked to destroy the FrameNode, the [OH_ArkUI_RenderNodeUtils_DisposeNode()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenode) API needs to be invoked additionally to release the RenderNode. |
 | [void OH_ArkUI_RenderNodeUtils_SetRoundRectShapeOptionValue(ArkUI_RoundRectShapeOption\* option, float x, float y, float width, float height)](#oh_arkui_rendernodeutils_setroundrectshapeoptionvalue) | Sets the border range for a rounded rectangle shape option. |
 | [void OH_ArkUI_RenderNodeUtils_SetRectShapeOptionValue(ArkUI_RectShapeOption\* option, float x, float y, float width, float height)](#oh_arkui_rendernodeutils_setrectshapeoptionvalue) | Sets the border range for a rectangle shape option. |
-| [ArkUI_ErrorCode OH_ArkUI_RenderNodeUtils_InsertRenderNodeAt(ArkUI_NodeHandle node, ArkUI_RenderNodeHandle child, int32_t position)](#oh_arkui_rendernodeutils_insertrendernodeat) | Inserts a child render node at a specified position under a parent custom node.<br> By default, the [OH_ARKUI_NODE_MOUNT_POLICY_SINGLE_IF_RENDER_NODE](capi-native-type-h.md#oh_arkui_nodemountpolicy) mount policy is used. The child render node to be inserted must be the only child node of the parent element. You can use [OH_ArkUI_NativeModule_SetChildMountPolicy](capi-native-node-h.md#oh_arkui_nativemodule_setchildmountpolicy) to set the mount policy to **OH_ARKUI_NODE_MOUNT_POLICY_MIXED** to mount multiple child nodes. |
-| [ArkUI_ErrorCode OH_ArkUI_RenderNodeUtils_GetRenderNodeChildrenCount(ArkUI_NodeHandle node, int32_t\* count)](#oh_arkui_rendernodeutils_getrendernodechildrencount) | Obtains the number of all child nodes of a parent custom node in the mixed mount order.<br> The count includes both common nodes and render nodes. The parent node must be of the **ARKUI_NODE_CUSTOM** type and the **OH_ARKUI_NODE_MOUNT_POLICY_MIXED** policy must have been set using [OH_ArkUI_NativeModule_SetChildMountPolicy](capi-native-node-h.md#oh_arkui_nativemodule_setchildmountpolicy). Otherwise, [ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) is returned. |
-| [ArkUI_ErrorCode OH_ArkUI_RenderNodeUtils_GetRenderNodeAt(ArkUI_NodeHandle node, int32_t position, ArkUI_RenderNodeHandle\* child)](#oh_arkui_rendernodeutils_getrendernodeat) | Obtains the render node handle corresponding to the child node at a specified position of a parent custom node in the mixed mount order.<br> The parent node must be of the **ARKUI_NODE_CUSTOM** type and the **OH_ARKUI_NODE_MOUNT_POLICY_MIXED** policy must have been set using [OH_ArkUI_NativeModule_SetChildMountPolicy](capi-native-node-h.md#oh_arkui_nativemodule_setchildmountpolicy). Otherwise, [ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) is returned. |
+| [ArkUI_ErrorCode OH_ArkUI_RenderNodeUtils_InsertRenderNodeAt(ArkUI_NodeHandle node, ArkUI_RenderNodeHandle child, int32_t position)](#oh_arkui_rendernodeutils_insertrendernodeat) | Inserts a child render node at a specified position under a parent custom node.<br> By default, the [OH_ARKUI_NODE_MOUNT_POLICY_SINGLE_IF_RENDER_NODE](capi-native-type-h.md#oh_arkui_nodemountpolicy) mount policy is used. The child render node to be inserted must be the only child node of the parent element. You can use [OH_ArkUI_NativeModule_SetChildMountPolicy()](capi-native-node-h.md#oh_arkui_nativemodule_setchildmountpolicy) to set the mount policy to **OH_ARKUI_NODE_MOUNT_POLICY_MIXED** to mount multiple child nodes. |
+| [ArkUI_ErrorCode OH_ArkUI_RenderNodeUtils_GetRenderNodeChildrenCount(ArkUI_NodeHandle node, int32_t\* count)](#oh_arkui_rendernodeutils_getrendernodechildrencount) | Obtains the number of all child nodes of a parent custom node in the mixed mount order.<br> The count includes both common nodes and render nodes. The parent node must be of the **ARKUI_NODE_CUSTOM** type and the **OH_ARKUI_NODE_MOUNT_POLICY_MIXED** policy must have been set using [OH_ArkUI_NativeModule_SetChildMountPolicy()](capi-native-node-h.md#oh_arkui_nativemodule_setchildmountpolicy). Otherwise, [ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) is returned. |
+| [ArkUI_ErrorCode OH_ArkUI_RenderNodeUtils_GetRenderNodeAt(ArkUI_NodeHandle node, int32_t position, ArkUI_RenderNodeHandle\* child)](#oh_arkui_rendernodeutils_getrendernodeat) | Obtains the render node handle corresponding to the child node at a specified position of a parent custom node in the mixed mount order.<br> The parent node must be of the **ARKUI_NODE_CUSTOM** type and the **OH_ARKUI_NODE_MOUNT_POLICY_MIXED** policy must have been set using [OH_ArkUI_NativeModule_SetChildMountPolicy()](capi-native-node-h.md#oh_arkui_nativemodule_setchildmountpolicy). Otherwise, [ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) is returned. |
 
 ## Enum type description
 
@@ -237,7 +237,7 @@ ArkUI_RenderBlurStyleOption* OH_ArkUI_RenderNodeUtils_CreateBlurStyleOption()
 
 **Description**
 
-Creates a blur style object.<br> After using the object, call [OH_ArkUI_RenderNodeUtils_DisposeBlurStyleOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposeblurstyleoption) to destroy it and release resources.
+Creates a blur style object.<br> After using the object, call [OH_ArkUI_RenderNodeUtils_DisposeBlurStyleOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposeblurstyleoption) to destroy it and release resources.
 
 <!--Device-ArkUI_RenderBlurStyleOption* OH_ArkUI_RenderNodeUtils_CreateBlurStyleOption()--><!--Device-ArkUI_RenderBlurStyleOption* OH_ArkUI_RenderNodeUtils_CreateBlurStyleOption()-End-->
 
@@ -481,7 +481,7 @@ int32_t OH_ArkUI_RenderNodeUtils_AddRenderNode(ArkUI_NodeHandle node, ArkUI_Rend
 
 **Description**
 
-Adds a child render node to the parent custom node.<br> The parent node supports only the nodes of the **ARKUI_NODE_CUSTOM** type in [ArkUI_NodeType](capi-native-node-h.md#arkui_nodetype). By default, when the [OH_ARKUI_NODE_MOUNT_POLICY_SINGLE_IF_RENDER_NODE](capi-native-type-h.md#oh_arkui_nodemountpolicy) mount policy is used, a custom node can mount only one child render node and cannot mount child nodes of other types at the same time. Since API version 26.0.0, you can set the mount policy to **OH_ARKUI_NODE_MOUNT_POLICY_MIXED** using [OH_ArkUI_NativeModule_SetChildMountPolicy](capi-native-node-h.md#oh_arkui_nativemodule_setchildmountpolicy) to support mixed mounting of multiple child nodes.
+Adds a child render node to the parent custom node.<br> The parent node supports only the nodes of the **ARKUI_NODE_CUSTOM** type in [ArkUI_NodeType](capi-native-node-h.md#arkui_nodetype). By default, when the [OH_ARKUI_NODE_MOUNT_POLICY_SINGLE_IF_RENDER_NODE](capi-native-type-h.md#oh_arkui_nodemountpolicy) mount policy is used, a custom node can mount only one child render node and cannot mount child nodes of other types at the same time. Since API version 26.0.0, you can set the mount policy to **OH_ARKUI_NODE_MOUNT_POLICY_MIXED** using [OH_ArkUI_NativeModule_SetChildMountPolicy()](capi-native-node-h.md#oh_arkui_nativemodule_setchildmountpolicy) to support mixed mounting of multiple child nodes.
 
 <!--Device-int32_t OH_ArkUI_RenderNodeUtils_AddRenderNode(ArkUI_NodeHandle node, ArkUI_RenderNodeHandle child)--><!--Device-int32_t OH_ArkUI_RenderNodeUtils_AddRenderNode(ArkUI_NodeHandle node, ArkUI_RenderNodeHandle child)-End-->
 
@@ -595,7 +595,7 @@ ArkUI_RenderNodeHandle OH_ArkUI_RenderNodeUtils_CreateNode()
 
 **Description**
 
-Creates a render node.<br> After using the render node, call [OH_ArkUI_RenderNodeUtils_DisposeNode](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenode) to destroy it and release the resources.
+Creates a render node.<br> After using the render node, call [OH_ArkUI_RenderNodeUtils_DisposeNode()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenode) to destroy it and release the resources.
 
 <!--Device-ArkUI_RenderNodeHandle OH_ArkUI_RenderNodeUtils_CreateNode()--><!--Device-ArkUI_RenderNodeHandle OH_ArkUI_RenderNodeUtils_CreateNode()-End-->
 
@@ -1056,7 +1056,7 @@ int32_t OH_ArkUI_RenderNodeUtils_SetClipToFrame(ArkUI_RenderNodeHandle node, int
 
 **Description**
 
-Sets whether to clip the render node based on the frame area.<br> The frame area is determined by the node size and position. Different from [OH_ArkUI_RenderNodeUtils_SetClipToBounds](capi-native-render-h.md#oh_arkui_rendernodeutils_setcliptobounds), which clips the render node based on the node bounds (rounded corner bounds are used when rounded corners are configured), this API always uses the frame rectangle. To clip the render node based on a custom shape, use [OH_ArkUI_RenderNodeUtils_SetClip](capi-native-render-h.md#oh_arkui_rendernodeutils_setclip). If this parameter is set to **1**, the content that exceeds the clipping area will be clipped.
+Sets whether to clip the render node based on the frame area.<br> The frame area is determined by the node size and position. Different from [OH_ArkUI_RenderNodeUtils_SetClipToBounds()](capi-native-render-h.md#oh_arkui_rendernodeutils_setcliptobounds), which clips the render node based on the node bounds (rounded corner bounds are used when rounded corners are configured), this API always uses the frame rectangle. To clip the render node based on a custom shape, use [OH_ArkUI_RenderNodeUtils_SetClip()](capi-native-render-h.md#oh_arkui_rendernodeutils_setclip). If this parameter is set to **1**, the content that exceeds the clipping area will be clipped.
 
 <!--Device-int32_t OH_ArkUI_RenderNodeUtils_SetClipToFrame(ArkUI_RenderNodeHandle node, int32_t clipToFrame)--><!--Device-int32_t OH_ArkUI_RenderNodeUtils_SetClipToFrame(ArkUI_RenderNodeHandle node, int32_t clipToFrame)-End-->
 
@@ -2145,7 +2145,7 @@ int32_t OH_ArkUI_RenderNodeUtils_SetMask(ArkUI_RenderNodeHandle node, ArkUI_Rend
 
 **Description**
 
-Applies a mask to the render node using the mask configuration.<br> The mask layer range is determined by the node boundary. The part of the mask shape that exceeds the node boundary is not displayed. Calling [OH_ArkUI_RenderNodeUtils_SetDrawRegion](capi-native-render-h.md#oh_arkui_rendernodeutils_setdrawregion) will not expand the mask layer range.<br> The mask is created as follows:
+Applies a mask to the render node using the mask configuration.<br> The mask layer range is determined by the node boundary. The part of the mask shape that exceeds the node boundary is not displayed. Calling [OH_ArkUI_RenderNodeUtils_SetDrawRegion()](capi-native-render-h.md#oh_arkui_rendernodeutils_setdrawregion) will not expand the mask layer range.<br> The mask is created as follows:
 1. Add brightness and a linear color filter to the mask layer.
 2. Draw the mask graphic under this filter.
 3. Use the original node image as the source color and the mask graphic as the target color, and blend them into a mask image using the [BlendMode.SRC_IN](../apis-arkgraphics2d/arkts-apis-graphics-drawing-e.md#blendmode) API.
@@ -2177,7 +2177,7 @@ int32_t OH_ArkUI_RenderNodeUtils_SetClip(ArkUI_RenderNodeHandle node, ArkUI_Rend
 
 **Description**
 
-Applies clipping to the render node using the clipping configuration.<br> The clipping shape can exceed the node boundary. To display the drawing content outside the node boundary, call [OH_ArkUI_RenderNodeUtils_SetDrawRegion](capi-native-render-h.md#oh_arkui_rendernodeutils_setdrawregion) to set the drawing area that covers the content. The final display is still affected by other clipping conditions.
+Applies clipping to the render node using the clipping configuration.<br> The clipping shape can exceed the node boundary. To display the drawing content outside the node boundary, call [OH_ArkUI_RenderNodeUtils_SetDrawRegion()](capi-native-render-h.md#oh_arkui_rendernodeutils_setdrawregion) to set the drawing area that covers the content. The final display is still affected by other clipping conditions.
 
 <!--Device-int32_t OH_ArkUI_RenderNodeUtils_SetClip(ArkUI_RenderNodeHandle node, ArkUI_RenderNodeClipOption* clip)--><!--Device-int32_t OH_ArkUI_RenderNodeUtils_SetClip(ArkUI_RenderNodeHandle node, ArkUI_RenderNodeClipOption* clip)-End-->
 
@@ -2360,7 +2360,7 @@ ArkUI_RenderContentModifierHandle OH_ArkUI_RenderNodeUtils_CreateContentModifier
 
 **Description**
 
-Creates a content modifier.<br> This API is used to save the drawing attributes, set the **onDraw** callback, and attach the content modifier to the render node. After using the content modifier, call [OH_ArkUI_RenderNodeUtils_DisposeContentModifier](capi-native-render-h.md#oh_arkui_rendernodeutils_disposecontentmodifier) to release it.
+Creates a content modifier.<br> This API is used to save the drawing attributes, set the **onDraw** callback, and attach the content modifier to the render node. After using the content modifier, call [OH_ArkUI_RenderNodeUtils_DisposeContentModifier()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposecontentmodifier) to release it.
 
 <!--Device-ArkUI_RenderContentModifierHandle OH_ArkUI_RenderNodeUtils_CreateContentModifier()--><!--Device-ArkUI_RenderContentModifierHandle OH_ArkUI_RenderNodeUtils_CreateContentModifier()-End-->
 
@@ -2578,7 +2578,7 @@ ArkUI_FloatPropertyHandle OH_ArkUI_RenderNodeUtils_CreateFloatProperty(float val
 
 **Description**
 
-Creates a float property.<br> After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeFloatProperty](capi-native-render-h.md#oh_arkui_rendernodeutils_disposefloatproperty) to release it.
+Creates a float property.<br> After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeFloatProperty()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposefloatproperty) to release it.
 
 <!--Device-ArkUI_FloatPropertyHandle OH_ArkUI_RenderNodeUtils_CreateFloatProperty(float value)--><!--Device-ArkUI_FloatPropertyHandle OH_ArkUI_RenderNodeUtils_CreateFloatProperty(float value)-End-->
 
@@ -2686,7 +2686,7 @@ ArkUI_Vector2PropertyHandle OH_ArkUI_RenderNodeUtils_CreateVector2Property(float
 
 **Description**
 
-Creates a 2D vector property.<br> After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeVector2Property](capi-native-render-h.md#oh_arkui_rendernodeutils_disposevector2property) to release it.
+Creates a 2D vector property.<br> After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeVector2Property()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposevector2property) to release it.
 
 <!--Device-ArkUI_Vector2PropertyHandle OH_ArkUI_RenderNodeUtils_CreateVector2Property(float x, float y)--><!--Device-ArkUI_Vector2PropertyHandle OH_ArkUI_RenderNodeUtils_CreateVector2Property(float x, float y)-End-->
 
@@ -2797,7 +2797,7 @@ ArkUI_ColorPropertyHandle OH_ArkUI_RenderNodeUtils_CreateColorProperty(uint32_t 
 
 **Description**
 
-Creates a color property.<br> After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeColorProperty](capi-native-render-h.md#oh_arkui_rendernodeutils_disposecolorproperty) to release it.
+Creates a color property.<br> After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeColorProperty()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposecolorproperty) to release it.
 
 <!--Device-ArkUI_ColorPropertyHandle OH_ArkUI_RenderNodeUtils_CreateColorProperty(uint32_t value)--><!--Device-ArkUI_ColorPropertyHandle OH_ArkUI_RenderNodeUtils_CreateColorProperty(uint32_t value)-End-->
 
@@ -2905,7 +2905,7 @@ ArkUI_FloatAnimatablePropertyHandle OH_ArkUI_RenderNodeUtils_CreateFloatAnimatab
 
 **Description**
 
-Creates an animatable float property.<br> This API is used to save the float drawing parameters that can change with the animation. After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeFloatAnimatableProperty](capi-native-render-h.md#oh_arkui_rendernodeutils_disposefloatanimatableproperty) to release it.
+Creates an animatable float property.<br> This API is used to save the float drawing parameters that can change with the animation. After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeFloatAnimatableProperty()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposefloatanimatableproperty) to release it.
 
 <!--Device-ArkUI_FloatAnimatablePropertyHandle OH_ArkUI_RenderNodeUtils_CreateFloatAnimatableProperty(float value)--><!--Device-ArkUI_FloatAnimatablePropertyHandle OH_ArkUI_RenderNodeUtils_CreateFloatAnimatableProperty(float value)-End-->
 
@@ -3013,7 +3013,7 @@ ArkUI_Vector2AnimatablePropertyHandle OH_ArkUI_RenderNodeUtils_CreateVector2Anim
 
 **Description**
 
-Creates an animatable 2D vector property.<br> This API is used to save the drawing parameters such as 2D coordinates and offsets that can change with animation. After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeVector2AnimatableProperty](capi-native-render-h.md#oh_arkui_rendernodeutils_disposevector2animatableproperty) to release it.
+Creates an animatable 2D vector property.<br> This API is used to save the drawing parameters such as 2D coordinates and offsets that can change with animation. After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeVector2AnimatableProperty()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposevector2animatableproperty) to release it.
 
 <!--Device-ArkUI_Vector2AnimatablePropertyHandle OH_ArkUI_RenderNodeUtils_CreateVector2AnimatableProperty(float x, float y)--><!--Device-ArkUI_Vector2AnimatablePropertyHandle OH_ArkUI_RenderNodeUtils_CreateVector2AnimatableProperty(float x, float y)-End-->
 
@@ -3124,7 +3124,7 @@ ArkUI_ColorAnimatablePropertyHandle OH_ArkUI_RenderNodeUtils_CreateColorAnimatab
 
 **Description**
 
-Creates an animatable color property.<br> This API is used to save the color drawing parameters that can change with the animation. After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeColorAnimatableProperty](capi-native-render-h.md#oh_arkui_rendernodeutils_disposecoloranimatableproperty) to release it.
+Creates an animatable color property.<br> This API is used to save the color drawing parameters that can change with the animation. After using the property, call [OH_ArkUI_RenderNodeUtils_DisposeColorAnimatableProperty()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposecoloranimatableproperty) to release it.
 
 <!--Device-ArkUI_ColorAnimatablePropertyHandle OH_ArkUI_RenderNodeUtils_CreateColorAnimatableProperty(uint32_t value)--><!--Device-ArkUI_ColorAnimatablePropertyHandle OH_ArkUI_RenderNodeUtils_CreateColorAnimatableProperty(uint32_t value)-End-->
 
@@ -3262,7 +3262,7 @@ ArkUI_RectShapeOption* OH_ArkUI_RenderNodeUtils_CreateRectShapeOption()
 
 **Description**
 
-Creates a rectangle shape option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRectShapeOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerectshapeoption) to release it.
+Creates a rectangle shape option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRectShapeOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerectshapeoption) to release it.
 
 <!--Device-ArkUI_RectShapeOption* OH_ArkUI_RenderNodeUtils_CreateRectShapeOption()--><!--Device-ArkUI_RectShapeOption* OH_ArkUI_RenderNodeUtils_CreateRectShapeOption()-End-->
 
@@ -3306,7 +3306,7 @@ void OH_ArkUI_RenderNodeUtils_SetRectShapeOptionEdgeValue(ArkUI_RectShapeOption*
 
 **Description**
 
-Sets the edge value for the rectangle shape option.<br> The left or top edge can be a negative value, indicating that the corresponding edge is on the left or above the node origin. When the shape is used for masking, the part that exceeds the node boundary is not displayed. When the shape is used for clipping and the content outside the node boundary needs to be displayed, you need to use [OH_ArkUI_RenderNodeUtils_SetDrawRegion](capi-native-render-h.md#oh_arkui_rendernodeutils_setdrawregion) to set the drawing area that covers the content.
+Sets the edge value for the rectangle shape option.<br> The left or top edge can be a negative value, indicating that the corresponding edge is on the left or above the node origin. When the shape is used for masking, the part that exceeds the node boundary is not displayed. When the shape is used for clipping and the content outside the node boundary needs to be displayed, you need to use [OH_ArkUI_RenderNodeUtils_SetDrawRegion()](capi-native-render-h.md#oh_arkui_rendernodeutils_setdrawregion) to set the drawing area that covers the content.
 
 <!--Device-void OH_ArkUI_RenderNodeUtils_SetRectShapeOptionEdgeValue(ArkUI_RectShapeOption* option, float edgeValue, ArkUI_EdgeDirection direction)--><!--Device-void OH_ArkUI_RenderNodeUtils_SetRectShapeOptionEdgeValue(ArkUI_RectShapeOption* option, float edgeValue, ArkUI_EdgeDirection direction)-End-->
 
@@ -3330,7 +3330,7 @@ ArkUI_NodeBorderStyleOption* OH_ArkUI_RenderNodeUtils_CreateNodeBorderStyleOptio
 
 **Description**
 
-Creates a node border style option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeNodeBorderStyleOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenodeborderstyleoption) to release it.
+Creates a node border style option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeNodeBorderStyleOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenodeborderstyleoption) to release it.
 
 <!--Device-ArkUI_NodeBorderStyleOption* OH_ArkUI_RenderNodeUtils_CreateNodeBorderStyleOption()--><!--Device-ArkUI_NodeBorderStyleOption* OH_ArkUI_RenderNodeUtils_CreateNodeBorderStyleOption()-End-->
 
@@ -3398,7 +3398,7 @@ ArkUI_NodeBorderWidthOption* OH_ArkUI_RenderNodeUtils_CreateNodeBorderWidthOptio
 
 **Description**
 
-Creates a node border width option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeNodeBorderWidthOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenodeborderwidthoption) to release it.
+Creates a node border width option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeNodeBorderWidthOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenodeborderwidthoption) to release it.
 
 <!--Device-ArkUI_NodeBorderWidthOption* OH_ArkUI_RenderNodeUtils_CreateNodeBorderWidthOption()--><!--Device-ArkUI_NodeBorderWidthOption* OH_ArkUI_RenderNodeUtils_CreateNodeBorderWidthOption()-End-->
 
@@ -3466,7 +3466,7 @@ ArkUI_NodeBorderColorOption* OH_ArkUI_RenderNodeUtils_CreateNodeBorderColorOptio
 
 **Description**
 
-Creates a node border color option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeNodeBorderColorOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenodebordercoloroption) to release it.
+Creates a node border color option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeNodeBorderColorOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenodebordercoloroption) to release it.
 
 <!--Device-ArkUI_NodeBorderColorOption* OH_ArkUI_RenderNodeUtils_CreateNodeBorderColorOption()--><!--Device-ArkUI_NodeBorderColorOption* OH_ArkUI_RenderNodeUtils_CreateNodeBorderColorOption()-End-->
 
@@ -3534,7 +3534,7 @@ ArkUI_NodeBorderRadiusOption* OH_ArkUI_RenderNodeUtils_CreateNodeBorderRadiusOpt
 
 **Description**
 
-Creates a node border radius option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeNodeBorderRadiusOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenodeborderradiusoption) to release it.
+Creates a node border radius option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeNodeBorderRadiusOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenodeborderradiusoption) to release it.
 
 <!--Device-ArkUI_NodeBorderRadiusOption* OH_ArkUI_RenderNodeUtils_CreateNodeBorderRadiusOption()--><!--Device-ArkUI_NodeBorderRadiusOption* OH_ArkUI_RenderNodeUtils_CreateNodeBorderRadiusOption()-End-->
 
@@ -3602,7 +3602,7 @@ ArkUI_CircleShapeOption* OH_ArkUI_RenderNodeUtils_CreateCircleShapeOption()
 
 **Description**
 
-Creates a circle shape option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeCircleShapeOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposecircleshapeoption) to release it.
+Creates a circle shape option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeCircleShapeOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposecircleshapeoption) to release it.
 
 <!--Device-ArkUI_CircleShapeOption* OH_ArkUI_RenderNodeUtils_CreateCircleShapeOption()--><!--Device-ArkUI_CircleShapeOption* OH_ArkUI_RenderNodeUtils_CreateCircleShapeOption()-End-->
 
@@ -3715,7 +3715,7 @@ ArkUI_RoundRectShapeOption* OH_ArkUI_RenderNodeUtils_CreateRoundRectShapeOption(
 
 **Description**
 
-Creates a rounded rectangle shape option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRoundRectShapeOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposeroundrectshapeoption) to release it.
+Creates a rounded rectangle shape option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRoundRectShapeOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposeroundrectshapeoption) to release it.
 
 <!--Device-ArkUI_RoundRectShapeOption* OH_ArkUI_RenderNodeUtils_CreateRoundRectShapeOption()--><!--Device-ArkUI_RoundRectShapeOption* OH_ArkUI_RenderNodeUtils_CreateRoundRectShapeOption()-End-->
 
@@ -3759,7 +3759,7 @@ void OH_ArkUI_RenderNodeUtils_SetRoundRectShapeOptionEdgeValue(ArkUI_RoundRectSh
 
 **Description**
 
-Sets the edge value for the rounded rectangle shape option.<br> The left or top edge can be a negative value, indicating that the corresponding edge is on the left or above the node origin. When the shape is used for masking, the part that exceeds the node boundary is not displayed. When the shape is used for clipping and the content outside the node boundary needs to be displayed, you need to use [OH_ArkUI_RenderNodeUtils_SetDrawRegion](capi-native-render-h.md#oh_arkui_rendernodeutils_setdrawregion) to set the drawing area that covers the content.
+Sets the edge value for the rounded rectangle shape option.<br> The left or top edge can be a negative value, indicating that the corresponding edge is on the left or above the node origin. When the shape is used for masking, the part that exceeds the node boundary is not displayed. When the shape is used for clipping and the content outside the node boundary needs to be displayed, you need to use [OH_ArkUI_RenderNodeUtils_SetDrawRegion()](capi-native-render-h.md#oh_arkui_rendernodeutils_setdrawregion) to set the drawing area that covers the content.
 
 <!--Device-void OH_ArkUI_RenderNodeUtils_SetRoundRectShapeOptionEdgeValue(ArkUI_RoundRectShapeOption* option, float edgeValue, ArkUI_EdgeDirection direction)--><!--Device-void OH_ArkUI_RenderNodeUtils_SetRoundRectShapeOptionEdgeValue(ArkUI_RoundRectShapeOption* option, float edgeValue, ArkUI_EdgeDirection direction)-End-->
 
@@ -3808,7 +3808,7 @@ ArkUI_CommandPathOption* OH_ArkUI_RenderNodeUtils_CreateCommandPathOption()
 
 **Description**
 
-Creates a custom drawing path option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeCommandPathOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposecommandpathoption) to release it.
+Creates a custom drawing path option.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeCommandPathOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposecommandpathoption) to release it.
 
 <!--Device-ArkUI_CommandPathOption* OH_ArkUI_RenderNodeUtils_CreateCommandPathOption()--><!--Device-ArkUI_CommandPathOption* OH_ArkUI_RenderNodeUtils_CreateCommandPathOption()-End-->
 
@@ -3875,7 +3875,7 @@ ArkUI_RenderNodeMaskOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionF
 
 **Description**
 
-Creates a mask from a rectangle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeMaskOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodemaskoption) to release it.
+Creates a mask from a rectangle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeMaskOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodemaskoption) to release it.
 
 <!--Device-ArkUI_RenderNodeMaskOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionFromRectShape(ArkUI_RectShapeOption* shape)--><!--Device-ArkUI_RenderNodeMaskOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionFromRectShape(ArkUI_RectShapeOption* shape)-End-->
 
@@ -3903,7 +3903,7 @@ ArkUI_RenderNodeMaskOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionF
 
 **Description**
 
-Creates a mask from a rounded rectangle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeMaskOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodemaskoption) to release it.
+Creates a mask from a rounded rectangle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeMaskOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodemaskoption) to release it.
 
 <!--Device-ArkUI_RenderNodeMaskOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionFromRoundRectShape(ArkUI_RoundRectShapeOption* shape)--><!--Device-ArkUI_RenderNodeMaskOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionFromRoundRectShape(ArkUI_RoundRectShapeOption* shape)-End-->
 
@@ -3931,7 +3931,7 @@ ArkUI_RenderNodeMaskOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionF
 
 **Description**
 
-Creates a mask from a circle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeMaskOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodemaskoption) to release it.
+Creates a mask from a circle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeMaskOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodemaskoption) to release it.
 
 <!--Device-ArkUI_RenderNodeMaskOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionFromCircleShape(ArkUI_CircleShapeOption* shape)--><!--Device-ArkUI_RenderNodeMaskOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionFromCircleShape(ArkUI_CircleShapeOption* shape)-End-->
 
@@ -3959,7 +3959,7 @@ ArkUI_RenderNodeMaskOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionF
 
 **Description**
 
-Creates a mask from an oval shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeMaskOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodemaskoption) to release it.
+Creates a mask from an oval shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeMaskOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodemaskoption) to release it.
 
 <!--Device-ArkUI_RenderNodeMaskOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionFromOvalShape(ArkUI_RectShapeOption* shape)--><!--Device-ArkUI_RenderNodeMaskOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionFromOvalShape(ArkUI_RectShapeOption* shape)-End-->
 
@@ -3987,7 +3987,7 @@ ArkUI_RenderNodeMaskOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionF
 
 **Description**
 
-Creates a mask from a custom drawing path.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeMaskOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodemaskoption) to release it.
+Creates a mask from a custom drawing path.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeMaskOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodemaskoption) to release it.
 
 <!--Device-ArkUI_RenderNodeMaskOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionFromCommandPath(ArkUI_CommandPathOption* path)--><!--Device-ArkUI_RenderNodeMaskOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeMaskOptionFromCommandPath(ArkUI_CommandPathOption* path)-End-->
 
@@ -4106,7 +4106,7 @@ ArkUI_RenderNodeClipOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionF
 
 **Description**
 
-Creates a render node clip option from a rectangle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeClipOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodeclipoption) to release it.
+Creates a render node clip option from a rectangle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeClipOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodeclipoption) to release it.
 
 <!--Device-ArkUI_RenderNodeClipOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionFromRectShape(ArkUI_RectShapeOption* shape)--><!--Device-ArkUI_RenderNodeClipOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionFromRectShape(ArkUI_RectShapeOption* shape)-End-->
 
@@ -4134,7 +4134,7 @@ ArkUI_RenderNodeClipOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionF
 
 **Description**
 
-Creates a render node clip option from a rounded rectangle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeClipOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodeclipoption) to release it.
+Creates a render node clip option from a rounded rectangle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeClipOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodeclipoption) to release it.
 
 <!--Device-ArkUI_RenderNodeClipOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionFromRoundRectShape(ArkUI_RoundRectShapeOption* shape)--><!--Device-ArkUI_RenderNodeClipOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionFromRoundRectShape(ArkUI_RoundRectShapeOption* shape)-End-->
 
@@ -4162,7 +4162,7 @@ ArkUI_RenderNodeClipOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionF
 
 **Description**
 
-Creates a render node clip option from a circle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeClipOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodeclipoption) to release it.
+Creates a render node clip option from a circle shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeClipOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodeclipoption) to release it.
 
 <!--Device-ArkUI_RenderNodeClipOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionFromCircleShape(ArkUI_CircleShapeOption* shape)--><!--Device-ArkUI_RenderNodeClipOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionFromCircleShape(ArkUI_CircleShapeOption* shape)-End-->
 
@@ -4190,7 +4190,7 @@ ArkUI_RenderNodeClipOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionF
 
 **Description**
 
-Creates a render node clip option from an oval shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeClipOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodeclipoption) to release it.
+Creates a render node clip option from an oval shape.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeClipOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodeclipoption) to release it.
 
 <!--Device-ArkUI_RenderNodeClipOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionFromOvalShape(ArkUI_RectShapeOption* shape)--><!--Device-ArkUI_RenderNodeClipOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionFromOvalShape(ArkUI_RectShapeOption* shape)-End-->
 
@@ -4218,7 +4218,7 @@ ArkUI_RenderNodeClipOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionF
 
 **Description**
 
-Creates a render node clip option from a custom drawing path.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeClipOption](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodeclipoption) to release it.
+Creates a render node clip option from a custom drawing path.<br> After using the option, call [OH_ArkUI_RenderNodeUtils_DisposeRenderNodeClipOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodeclipoption) to release it.
 
 <!--Device-ArkUI_RenderNodeClipOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionFromCommandPath(ArkUI_CommandPathOption* path)--><!--Device-ArkUI_RenderNodeClipOption* OH_ArkUI_RenderNodeUtils_CreateRenderNodeClipOptionFromCommandPath(ArkUI_CommandPathOption* path)-End-->
 
@@ -4268,7 +4268,7 @@ int32_t OH_ArkUI_RenderNodeUtils_GetRenderNode(ArkUI_NodeHandle node, ArkUI_Rend
 
 **Description**
 
-Obtains the RenderNode of the target node that has been accepted as a child node. If a RenderNode is obtained through this API, when the [disposeNode](capi-arkui-nativemodule-arkui-nativenodeapi-1.md#disposenode) API of [ArkUI_NativeNodeAPI_1](capi-arkui-nativemodule-arkui-nativenodeapi-1.md) is invoked to destroy the FrameNode, the [OH_ArkUI_RenderNodeUtils_DisposeNode](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenode) API needs to be invoked additionally to release the RenderNode.
+Obtains the RenderNode of the target node that has been accepted as a child node. If a RenderNode is obtained through this API, when the [disposeNode()](capi-arkui-nativemodule-arkui-nativenodeapi-1.md#disposenode) API of [ArkUI_NativeNodeAPI_1](capi-arkui-nativemodule-arkui-nativenodeapi-1.md) is invoked to destroy the FrameNode, the [OH_ArkUI_RenderNodeUtils_DisposeNode()](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenode) API needs to be invoked additionally to release the RenderNode.
 
 <!--Device-int32_t OH_ArkUI_RenderNodeUtils_GetRenderNode(ArkUI_NodeHandle node, ArkUI_RenderNodeHandle* renderNode)--><!--Device-int32_t OH_ArkUI_RenderNodeUtils_GetRenderNode(ArkUI_NodeHandle node, ArkUI_RenderNodeHandle* renderNode)-End-->
 
@@ -4349,7 +4349,7 @@ ArkUI_ErrorCode OH_ArkUI_RenderNodeUtils_InsertRenderNodeAt(ArkUI_NodeHandle nod
 
 **Description**
 
-Inserts a child render node at a specified position under a parent custom node.<br> By default, the [OH_ARKUI_NODE_MOUNT_POLICY_SINGLE_IF_RENDER_NODE](capi-native-type-h.md#oh_arkui_nodemountpolicy) mount policy is used. The child render node to be inserted must be the only child node of the parent element. You can use [OH_ArkUI_NativeModule_SetChildMountPolicy](capi-native-node-h.md#oh_arkui_nativemodule_setchildmountpolicy) to set the mount policy to **OH_ARKUI_NODE_MOUNT_POLICY_MIXED** to mount multiple child nodes.
+Inserts a child render node at a specified position under a parent custom node.<br> By default, the [OH_ARKUI_NODE_MOUNT_POLICY_SINGLE_IF_RENDER_NODE](capi-native-type-h.md#oh_arkui_nodemountpolicy) mount policy is used. The child render node to be inserted must be the only child node of the parent element. You can use [OH_ArkUI_NativeModule_SetChildMountPolicy()](capi-native-node-h.md#oh_arkui_nativemodule_setchildmountpolicy) to set the mount policy to **OH_ARKUI_NODE_MOUNT_POLICY_MIXED** to mount multiple child nodes.
 
 <!--Device-ArkUI_ErrorCode OH_ArkUI_RenderNodeUtils_InsertRenderNodeAt(ArkUI_NodeHandle node, ArkUI_RenderNodeHandle child, int32_t position)--><!--Device-ArkUI_ErrorCode OH_ArkUI_RenderNodeUtils_InsertRenderNodeAt(ArkUI_NodeHandle node, ArkUI_RenderNodeHandle child, int32_t position)-End-->
 
@@ -4379,7 +4379,7 @@ ArkUI_ErrorCode OH_ArkUI_RenderNodeUtils_GetRenderNodeChildrenCount(ArkUI_NodeHa
 
 **Description**
 
-Obtains the number of all child nodes of a parent custom node in the mixed mount order.<br> The count includes both common nodes and render nodes. The parent node must be of the **ARKUI_NODE_CUSTOM** type and the **OH_ARKUI_NODE_MOUNT_POLICY_MIXED** policy must have been set using [OH_ArkUI_NativeModule_SetChildMountPolicy](capi-native-node-h.md#oh_arkui_nativemodule_setchildmountpolicy). Otherwise, [ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) is returned.
+Obtains the number of all child nodes of a parent custom node in the mixed mount order.<br> The count includes both common nodes and render nodes. The parent node must be of the **ARKUI_NODE_CUSTOM** type and the **OH_ARKUI_NODE_MOUNT_POLICY_MIXED** policy must have been set using [OH_ArkUI_NativeModule_SetChildMountPolicy()](capi-native-node-h.md#oh_arkui_nativemodule_setchildmountpolicy). Otherwise, [ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) is returned.
 
 <!--Device-ArkUI_ErrorCode OH_ArkUI_RenderNodeUtils_GetRenderNodeChildrenCount(ArkUI_NodeHandle node, int32_t* count)--><!--Device-ArkUI_ErrorCode OH_ArkUI_RenderNodeUtils_GetRenderNodeChildrenCount(ArkUI_NodeHandle node, int32_t* count)-End-->
 
@@ -4408,7 +4408,7 @@ ArkUI_ErrorCode OH_ArkUI_RenderNodeUtils_GetRenderNodeAt(ArkUI_NodeHandle node, 
 
 **Description**
 
-Obtains the render node handle corresponding to the child node at a specified position of a parent custom node in the mixed mount order.<br> The parent node must be of the **ARKUI_NODE_CUSTOM** type and the **OH_ARKUI_NODE_MOUNT_POLICY_MIXED** policy must have been set using [OH_ArkUI_NativeModule_SetChildMountPolicy](capi-native-node-h.md#oh_arkui_nativemodule_setchildmountpolicy). Otherwise, [ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) is returned.
+Obtains the render node handle corresponding to the child node at a specified position of a parent custom node in the mixed mount order.<br> The parent node must be of the **ARKUI_NODE_CUSTOM** type and the **OH_ARKUI_NODE_MOUNT_POLICY_MIXED** policy must have been set using [OH_ArkUI_NativeModule_SetChildMountPolicy()](capi-native-node-h.md#oh_arkui_nativemodule_setchildmountpolicy). Otherwise, [ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) is returned.
 
 <!--Device-ArkUI_ErrorCode OH_ArkUI_RenderNodeUtils_GetRenderNodeAt(ArkUI_NodeHandle node, int32_t position, ArkUI_RenderNodeHandle* child)--><!--Device-ArkUI_ErrorCode OH_ArkUI_RenderNodeUtils_GetRenderNodeAt(ArkUI_NodeHandle node, int32_t position, ArkUI_RenderNodeHandle* child)-End-->
 

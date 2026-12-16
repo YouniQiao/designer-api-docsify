@@ -23,12 +23,12 @@
 | [ArkUI_RotationOptions](capi-arkui-nativemodule-arkui-rotationoptions.md) | ArkUI_RotationOptions | 定义组件转场时的旋转配置选项。 |
 | [ArkUI_PointF](capi-arkui-nativemodule-arkui-pointf.md) | ArkUI_PointF | 定义一个二维坐标点结构体，用于描述组件位置或偏移等坐标信息，坐标以浮点类型存储。 |
 | [ArkUI_Matrix4](capi-arkui-nativemodule-arkui-matrix4.md) | ArkUI_Matrix4 | 四阶矩阵对象，用于描述UI组件的平移、旋转、缩放等矩阵变换操作，详细使用说明请参见ArkUI_NativeModule。 |
-| [OH_ArkUI_ShadowOptions](capi-arkui-nativemodule-oh-arkui-shadowoptions.md) | OH_ArkUI_ShadowOptions | 定义阴影选项，用于设置组件的阴影效果，包括阴影颜色、偏移量、模糊半径、阴影类型、是否填充等属性。 调用[OH_ArkUI_ShadowOptions_Create](capi-native-type-visual-h.md#oh_arkui_shadowoptions_create)接口创建对应的阴影选项对象。 调用[OH_ArkUI_ShadowOptions_Destroy](capi-native-type-visual-h.md#oh_arkui_shadowoptions_destroy)接口销毁阴影选项对象。 对象创建后，调用OH_ArkUI_ShadowOptions_SetXXX系列接口设置生效的具体样式。 例如调用[OH_ArkUI_ShadowOptions_SetRadius](capi-native-type-visual-h.md#oh_arkui_shadowoptions_setradius)设置阴影模糊半径。若创建对象失败（返回空指针），调用SetXXX系列接口将不会生效。 |
+| [OH_ArkUI_ShadowOptions](capi-arkui-nativemodule-oh-arkui-shadowoptions.md) | OH_ArkUI_ShadowOptions | 定义阴影选项，用于设置组件的阴影效果，包括阴影颜色、偏移量、模糊半径、阴影类型、是否填充等属性。 调用[OH_ArkUI_ShadowOptions_Create()](capi-native-type-visual-h.md#oh_arkui_shadowoptions_create)接口创建对应的阴影选项对象。 调用[OH_ArkUI_ShadowOptions_Destroy()](capi-native-type-visual-h.md#oh_arkui_shadowoptions_destroy)接口销毁阴影选项对象。 对象创建后，调用OH_ArkUI_ShadowOptions_SetXXX系列接口设置生效的具体样式。 例如调用[OH_ArkUI_ShadowOptions_SetRadius()](capi-native-type-visual-h.md#oh_arkui_shadowoptions_setradius)设置阴影模糊半径。若创建对象失败（返回空指针），调用SetXXX系列接口将不会生效。 |
 | [ArkUI_MotionPathOptions](capi-arkui-nativemodule-arkui-motionpathoptions.md) | ArkUI_MotionPathOptions | 定义路径动画的运动路径配置项，用于配置组件在动画过程中沿指定路径运动的轨迹及相关参数，使组件能够按照预设的运动路径进行位移动画。 |
 | [ArkUI_Matrix4ScaleOptions](capi-arkui-nativemodule-arkui-matrix4scaleoptions.md) | ArkUI_Matrix4ScaleOptions | 定义4×4矩阵缩放变换的参数配置对象，各参数及其取值原则详见成员变量说明。 |
 | [ArkUI_Matrix4RotationOptions](capi-arkui-nativemodule-arkui-matrix4rotationoptions.md) | ArkUI_Matrix4RotationOptions | 定义矩阵旋转变换的参数配置对象。 |
 | [ArkUI_Matrix4TranslationOptions](capi-arkui-nativemodule-arkui-matrix4translationoptions.md) | ArkUI_Matrix4TranslationOptions | 定义矩阵平移变换的参数配置对象。 |
-| [OH_ArkUI_LinearGradientBlurOptions](capi-arkui-nativemodule-oh-arkui-lineargradientbluroptions.md) | OH_ArkUI_LinearGradientBlurOptions | 定义线性渐变模糊效果的选项。<br> 选项包括模糊半径、渐变停止点和方向。通过[OH_ArkUI_NativeModule_LinearGradientBlurOptions_Create](capi-native-type-visual-h.md#oh_arkui_nativemodule_lineargradientbluroptions_create)创建时， 默认值为：blurRadius = 0（不模糊），fractionStops = {0.0, 0.0, 0.0, 1.0}（两个停止点：位置0处模糊值为0， 位置1处模糊值为0，表示整个渐变方向上无模糊），direction = [OH_ARKUI_LINEAR_GRADIENT_BLUR_DIRECTION_BOTTOM](capi-native-type-visual-h.md#oh_arkui_lineargradientblurdirection)。 |
+| [OH_ArkUI_LinearGradientBlurOptions](capi-arkui-nativemodule-oh-arkui-lineargradientbluroptions.md) | OH_ArkUI_LinearGradientBlurOptions | 定义线性渐变模糊效果的选项。<br> 选项包括模糊半径、渐变停止点和方向。通过[OH_ArkUI_NativeModule_LinearGradientBlurOptions_Create()](capi-native-type-visual-h.md#oh_arkui_nativemodule_lineargradientbluroptions_create)创建时， 默认值为：blurRadius = 0（不模糊），fractionStops = {0.0, 0.0, 0.0, 1.0}（两个停止点：位置0处模糊值为0， 位置1处模糊值为0，表示整个渐变方向上无模糊），direction = [OH_ARKUI_LINEAR_GRADIENT_BLUR_DIRECTION_BOTTOM](capi-native-type-visual-h.md#oh_arkui_lineargradientblurdirection)。 |
 
 ### 枚举
 
@@ -48,7 +48,7 @@
 | [ArkUI_LinearGradientDirection](#arkui_lineargradientdirection) | ArkUI_LinearGradientDirection | 定义线性渐变方向枚举。 |
 | [ArkUI_TransitionEdge](#arkui_transitionedge) | ArkUI_TransitionEdge | 定义转场从边缘滑入和滑出的效果。 |
 | [ArkUI_BlendApplyType](#arkui_blendapplytype) | ArkUI_BlendApplyType | 指定的混合模式应用于视图的内容选项。 |
-| [ArkUI_FinishCallbackType](#arkui_finishcallbacktype) | ArkUI_FinishCallbackType | 在动画中定义[OH_ArkUI_AnimatorOption_RegisterOnFinishCallback](capi-native-animate-h.md#oh_arkui_animatoroption_registeronfinishcallback)回调的类型。 |
+| [ArkUI_FinishCallbackType](#arkui_finishcallbacktype) | ArkUI_FinishCallbackType | 在动画中定义[OH_ArkUI_AnimatorOption_RegisterOnFinishCallback()](capi-native-animate-h.md#oh_arkui_animatoroption_registeronfinishcallback)回调的类型。 |
 | [ArkUI_RenderFit](#arkui_renderfit) | ArkUI_RenderFit | 定义动画终态内容大小与位置的枚举值。 |
 | [ArkUI_AnimationFillMode](#arkui_animationfillmode) | ArkUI_AnimationFillMode | 定义帧动画组件在动画开始前和结束后的状态。 |
 | [ArkUI_AnimationDirection](#arkui_animationdirection) | ArkUI_AnimationDirection | 动画播放方向。 |
@@ -61,7 +61,7 @@
 
 | 名称 | 描述 |
 | -- | -- |
-| [ArkUI_MotionPathOptions\* OH_ArkUI_MotionPathOptions_Create()](#oh_arkui_motionpathoptions_create) | 创建路径动画的运动路径配置项。当该对象不再使用时，请调用[OH_ArkUI_MotionPathOptions_Dispose](capi-native-type-visual-h.md#oh_arkui_motionpathoptions_dispose)销毁。 |
+| [ArkUI_MotionPathOptions\* OH_ArkUI_MotionPathOptions_Create()](#oh_arkui_motionpathoptions_create) | 创建路径动画的运动路径配置项。当该对象不再使用时，请调用[OH_ArkUI_MotionPathOptions_Dispose()](capi-native-type-visual-h.md#oh_arkui_motionpathoptions_dispose)销毁。 |
 | [void OH_ArkUI_MotionPathOptions_Dispose(ArkUI_MotionPathOptions\* options)](#oh_arkui_motionpathoptions_dispose) | 销毁路径动画的运动路径配置项。 |
 | [ArkUI_ErrorCode OH_ArkUI_MotionPathOptions_SetPath(ArkUI_MotionPathOptions\* options, const char\* svgPath)](#oh_arkui_motionpathoptions_setpath) | 设置路径动画的运动路径。 |
 | [ArkUI_ErrorCode OH_ArkUI_MotionPathOptions_GetPath(const ArkUI_MotionPathOptions\* options, char\* svgPathBuffer, const int32_t bufferSize, int32_t\* writeLength)](#oh_arkui_motionpathoptions_getpath) | 获取路径动画的运动路径配置项中存储的运动路径字符串。 |
@@ -71,7 +71,7 @@
 | [ArkUI_ErrorCode OH_ArkUI_MotionPathOptions_GetTo(const ArkUI_MotionPathOptions\* options, float\* to)](#oh_arkui_motionpathoptions_getto) | 获取路径动画的运动路径配置项中的路径动画终点进度。 |
 | [ArkUI_ErrorCode OH_ArkUI_MotionPathOptions_SetRotatable(ArkUI_MotionPathOptions\* options, const bool rotatable)](#oh_arkui_motionpathoptions_setrotatable) | 设置组件是否沿运动路径旋转。 |
 | [ArkUI_ErrorCode OH_ArkUI_MotionPathOptions_GetRotatable(const ArkUI_MotionPathOptions\* options, bool\* rotatable)](#oh_arkui_motionpathoptions_getrotatable) | 获取组件是否沿运动路径旋转。 |
-| [OH_ArkUI_ShadowOptions\* OH_ArkUI_ShadowOptions_Create()](#oh_arkui_shadowoptions_create) | 创建一个阴影选项对象。在新创建的对象中，模糊半径radius的默认值为0，阴影在x轴上的偏移量offsetX的默认值为0，阴影在y轴上的偏移量offsetY的默认值为0，阴影颜色color的默认值为0xFF000000， 阴影类型type的默认值为ARKUI_SHADOW_TYPE_COLOR，是否用阴影填充组件内部isFill的默认值为false。当该对象不再使用时，请调用[OH_ArkUI_ShadowOptions_Destroy](capi-native-type-visual-h.md#oh_arkui_shadowoptions_destroy) 销毁。 |
+| [OH_ArkUI_ShadowOptions\* OH_ArkUI_ShadowOptions_Create()](#oh_arkui_shadowoptions_create) | 创建一个阴影选项对象。在新创建的对象中，模糊半径radius的默认值为0，阴影在x轴上的偏移量offsetX的默认值为0，阴影在y轴上的偏移量offsetY的默认值为0，阴影颜色color的默认值为0xFF000000， 阴影类型type的默认值为ARKUI_SHADOW_TYPE_COLOR，是否用阴影填充组件内部isFill的默认值为false。当该对象不再使用时，请调用[OH_ArkUI_ShadowOptions_Destroy()](capi-native-type-visual-h.md#oh_arkui_shadowoptions_destroy) 销毁。 |
 | [void OH_ArkUI_ShadowOptions_Destroy(OH_ArkUI_ShadowOptions\* options)](#oh_arkui_shadowoptions_destroy) | 销毁阴影选项对象。 |
 | [ArkUI_ErrorCode OH_ArkUI_ShadowOptions_SetRadius(OH_ArkUI_ShadowOptions\* options, float radius)](#oh_arkui_shadowoptions_setradius) | 设置阴影选项的模糊半径。 |
 | [ArkUI_ErrorCode OH_ArkUI_ShadowOptions_GetRadius(OH_ArkUI_ShadowOptions\* options, float\* radius)](#oh_arkui_shadowoptions_getradius) | 获取阴影选项的模糊半径。 |
@@ -85,7 +85,7 @@
 | [ArkUI_ErrorCode OH_ArkUI_ShadowOptions_GetOffsetY(OH_ArkUI_ShadowOptions\* options, float\* offsetY)](#oh_arkui_shadowoptions_getoffsety) | 获取阴影在y轴上的偏移量。 |
 | [ArkUI_ErrorCode OH_ArkUI_ShadowOptions_SetFill(OH_ArkUI_ShadowOptions\* options, bool isFill)](#oh_arkui_shadowoptions_setfill) | 设置是否用阴影填充组件内部。 |
 | [ArkUI_ErrorCode OH_ArkUI_ShadowOptions_GetFill(OH_ArkUI_ShadowOptions\* options, bool\* isFill)](#oh_arkui_shadowoptions_getfill) | 获取是否用阴影填充组件内部。 |
-| [ArkUI_Matrix4ScaleOptions\* OH_ArkUI_Matrix4ScaleOptions_Create()](#oh_arkui_matrix4scaleoptions_create) | 创建指向矩阵运算的缩放参数对象的指针。在新创建的对象中，x、y和z轴方向的缩放系数默认值为1。变换中心点的x轴坐标centerX、变换中心点的y轴坐标centerY默认值为0。当该对象不再使用时，请调用 [OH_ArkUI_Matrix4ScaleOptions_Dispose](capi-native-type-visual-h.md#oh_arkui_matrix4scaleoptions_dispose)销毁。 |
+| [ArkUI_Matrix4ScaleOptions\* OH_ArkUI_Matrix4ScaleOptions_Create()](#oh_arkui_matrix4scaleoptions_create) | 创建指向矩阵运算的缩放参数对象的指针。在新创建的对象中，x、y和z轴方向的缩放系数默认值为1。变换中心点的x轴坐标centerX、变换中心点的y轴坐标centerY默认值为0。当该对象不再使用时，请调用 [OH_ArkUI_Matrix4ScaleOptions_Dispose()](capi-native-type-visual-h.md#oh_arkui_matrix4scaleoptions_dispose)销毁。 |
 | [void OH_ArkUI_Matrix4ScaleOptions_Dispose(ArkUI_Matrix4ScaleOptions\* options)](#oh_arkui_matrix4scaleoptions_dispose) | 销毁指向矩阵运算的缩放参数对象的指针。 |
 | [ArkUI_ErrorCode OH_ArkUI_Matrix4ScaleOptions_SetX(ArkUI_Matrix4ScaleOptions\* options, const float scaleX)](#oh_arkui_matrix4scaleoptions_setx) | 设置矩阵运算的缩放参数对象x方向的缩放因子。 |
 | [ArkUI_ErrorCode OH_ArkUI_Matrix4ScaleOptions_GetX(const ArkUI_Matrix4ScaleOptions\* options, float\* scaleX)](#oh_arkui_matrix4scaleoptions_getx) | 获取矩阵运算的缩放参数对象x方向的缩放因子。如果从未设置x的值，则x方向的缩放因子默认值为1。 |
@@ -111,7 +111,7 @@
 | [ArkUI_ErrorCode OH_ArkUI_Matrix4RotationOptions_GetCenterX(const ArkUI_Matrix4RotationOptions\* options, float\* centerX)](#oh_arkui_matrix4rotationoptions_getcenterx) | 获取单次矩阵变换中心点相对于组件变换中心点的x轴偏移值。 |
 | [ArkUI_ErrorCode OH_ArkUI_Matrix4RotationOptions_SetCenterY(ArkUI_Matrix4RotationOptions\* options, const float centerY)](#oh_arkui_matrix4rotationoptions_setcentery) | 设置单次矩阵变换中心点相对于组件变换中心点的y轴偏移值。 |
 | [ArkUI_ErrorCode OH_ArkUI_Matrix4RotationOptions_GetCenterY(const ArkUI_Matrix4RotationOptions\* options, float\* centerY)](#oh_arkui_matrix4rotationoptions_getcentery) | 获取单次矩阵变换中心点相对于组件变换中心点的y轴偏移值。 |
-| [ArkUI_Matrix4TranslationOptions\* OH_ArkUI_Matrix4TranslationOptions_Create()](#oh_arkui_matrix4translationoptions_create) | 创建指向矩阵运算的平移对象的指针。在新创建的对象中，x轴的平移距离x、y轴的平移距离y和z轴的平移距离z的默认值为0。当该对象不再使用时，请调用 [OH_ArkUI_Matrix4TranslationOptions_Dispose](capi-native-type-visual-h.md#oh_arkui_matrix4translationoptions_dispose)销毁。 |
+| [ArkUI_Matrix4TranslationOptions\* OH_ArkUI_Matrix4TranslationOptions_Create()](#oh_arkui_matrix4translationoptions_create) | 创建指向矩阵运算的平移对象的指针。在新创建的对象中，x轴的平移距离x、y轴的平移距离y和z轴的平移距离z的默认值为0。当该对象不再使用时，请调用 [OH_ArkUI_Matrix4TranslationOptions_Dispose()](capi-native-type-visual-h.md#oh_arkui_matrix4translationoptions_dispose)销毁。 |
 | [void OH_ArkUI_Matrix4TranslationOptions_Dispose(ArkUI_Matrix4TranslationOptions\* options)](#oh_arkui_matrix4translationoptions_dispose) | 销毁指向矩阵运算的平移对象的指针。 |
 | [ArkUI_ErrorCode OH_ArkUI_Matrix4TranslationOptions_SetX(ArkUI_Matrix4TranslationOptions\* options, const float x)](#oh_arkui_matrix4translationoptions_setx) | 设置矩阵运算的平移对象x轴方向的平移值，单位为px。 |
 | [ArkUI_ErrorCode OH_ArkUI_Matrix4TranslationOptions_GetX(const ArkUI_Matrix4TranslationOptions\* options, float\* x)](#oh_arkui_matrix4translationoptions_getx) | 获取矩阵运算的平移对象x轴方向的平移值，单位为px。如果从未设置x的值，其默认值为0。 |
@@ -122,7 +122,7 @@
 | [ArkUI_Matrix4\* OH_ArkUI_Matrix4_CreateIdentity()](#oh_arkui_matrix4_createidentity) | 创建一个单位四阶矩阵对象。 |
 | [ArkUI_Matrix4\* OH_ArkUI_Matrix4_CreateByElements(const float\* elements)](#oh_arkui_matrix4_createbyelements) | 通过指定矩阵的每个元素来创建一个四阶矩阵对象。 |
 | [void OH_ArkUI_Matrix4_Dispose(ArkUI_Matrix4\* matrix)](#oh_arkui_matrix4_dispose) | 销毁矩阵对象的指针。 |
-| [ArkUI_Matrix4\* OH_ArkUI_Matrix4_Copy(const ArkUI_Matrix4\* matrix)](#oh_arkui_matrix4_copy) | 创建四阶矩阵对象的副本。通过复制原始矩阵，可以对其进行独立操作以获取不同矩阵变换结果。当该副本对象不再使用时，请调用[OH_ArkUI_Matrix4_Dispose](capi-native-type-visual-h.md#oh_arkui_matrix4_dispose)销毁。 |
+| [ArkUI_Matrix4\* OH_ArkUI_Matrix4_Copy(const ArkUI_Matrix4\* matrix)](#oh_arkui_matrix4_copy) | 创建四阶矩阵对象的副本。通过复制原始矩阵，可以对其进行独立操作以获取不同矩阵变换结果。当该副本对象不再使用时，请调用[OH_ArkUI_Matrix4_Dispose()](capi-native-type-visual-h.md#oh_arkui_matrix4_dispose)销毁。 |
 | [ArkUI_ErrorCode OH_ArkUI_Matrix4_Invert(ArkUI_Matrix4\* matrix)](#oh_arkui_matrix4_invert) | 对输入矩阵执行逆矩阵变换，变换后将修改输入的矩阵对象。 |
 | [ArkUI_ErrorCode OH_ArkUI_Matrix4_Combine(ArkUI_Matrix4\* oriMatrix, const ArkUI_Matrix4\* anotherMatrix)](#oh_arkui_matrix4_combine) | 将另一个矩阵与原始矩阵合并，并将结果矩阵存储在oriMatrix中。结果矩阵相当于先应用oriMatrix的变换，然后再应用anotherMatrix的变换。此函数将修改oriMatrix对象。 |
 | [ArkUI_ErrorCode OH_ArkUI_Matrix4_Translate(ArkUI_Matrix4\* matrix, const ArkUI_Matrix4TranslationOptions\* translate)](#oh_arkui_matrix4_translate) | 对原始矩阵应用平移变换以获取平移后的矩阵。每次平移变换都是在先前的矩阵上累积的。变换后将修改输入的矩阵对象。 |
@@ -520,7 +520,7 @@ enum ArkUI_FinishCallbackType
 
 **描述：**
 
-在动画中定义[OH_ArkUI_AnimatorOption_RegisterOnFinishCallback](capi-native-animate-h.md#oh_arkui_animatoroption_registeronfinishcallback)回调的类型。
+在动画中定义[OH_ArkUI_AnimatorOption_RegisterOnFinishCallback()](capi-native-animate-h.md#oh_arkui_animatoroption_registeronfinishcallback)回调的类型。
 
 <!--Device-enum ArkUI_FinishCallbackType--><!--Device-enum ArkUI_FinishCallbackType-End-->
 
@@ -733,7 +733,7 @@ ArkUI_MotionPathOptions* OH_ArkUI_MotionPathOptions_Create()
 
 **描述：**
 
-创建路径动画的运动路径配置项。当该对象不再使用时，请调用[OH_ArkUI_MotionPathOptions_Dispose](capi-native-type-visual-h.md#oh_arkui_motionpathoptions_dispose)销毁。
+创建路径动画的运动路径配置项。当该对象不再使用时，请调用[OH_ArkUI_MotionPathOptions_Dispose()](capi-native-type-visual-h.md#oh_arkui_motionpathoptions_dispose)销毁。
 
 <!--Device-ArkUI_MotionPathOptions* OH_ArkUI_MotionPathOptions_Create()--><!--Device-ArkUI_MotionPathOptions* OH_ArkUI_MotionPathOptions_Create()-End-->
 
@@ -850,7 +850,7 @@ ArkUI_ErrorCode OH_ArkUI_MotionPathOptions_SetFrom(ArkUI_MotionPathOptions* opti
 | 参数项 | 描述 |
 | -- | -- |
 | [ArkUI_MotionPathOptions](capi-arkui-nativemodule-arkui-motionpathoptions.md)\* options | 指向路径动画的运动路径配置项[ArkUI_MotionPathOptions](capi-arkui-nativemodule-arkui-motionpathoptions.md)的指针。 |
-| const float from | 路径动画的起点进度，取值范围为[0.0, 1.0]，且需满足from小于或等于终点进度to，否则将返回[ARKUI_ERROR_CODE_PARAM_OUT_OF_RANGE](capi-error-code-h.md#arkui_errorcode)错误码。 <br>to的含义参考[OH_ArkUI_MotionPathOptions_SetTo](capi-native-type-visual-h.md#oh_arkui_motionpathoptions_setto)。 |
+| const float from | 路径动画的起点进度，取值范围为[0.0, 1.0]，且需满足from小于或等于终点进度to，否则将返回[ARKUI_ERROR_CODE_PARAM_OUT_OF_RANGE](capi-error-code-h.md#arkui_errorcode)错误码。 <br>to的含义参考[OH_ArkUI_MotionPathOptions_SetTo()](capi-native-type-visual-h.md#oh_arkui_motionpathoptions_setto)。 |
 
 **返回值：**
 
@@ -908,7 +908,7 @@ ArkUI_ErrorCode OH_ArkUI_MotionPathOptions_SetTo(ArkUI_MotionPathOptions* option
 | 参数项 | 描述 |
 | -- | -- |
 | [ArkUI_MotionPathOptions](capi-arkui-nativemodule-arkui-motionpathoptions.md)\* options | 指向路径动画的运动路径配置项[ArkUI_MotionPathOptions](capi-arkui-nativemodule-arkui-motionpathoptions.md)的指针。 |
-| const float to | 路径动画的终点进度，取值范围为[0.0, 1.0]，且需满足to大于或等于起点进度from；否则将返回[ARKUI_ERROR_CODE_PARAM_OUT_OF_RANGE](capi-error-code-h.md#arkui_errorcode)错误码。 <br>from的含义参考[OH_ArkUI_MotionPathOptions_SetFrom](capi-native-type-visual-h.md#oh_arkui_motionpathoptions_setfrom)。 |
+| const float to | 路径动画的终点进度，取值范围为[0.0, 1.0]，且需满足to大于或等于起点进度from；否则将返回[ARKUI_ERROR_CODE_PARAM_OUT_OF_RANGE](capi-error-code-h.md#arkui_errorcode)错误码。 <br>from的含义参考[OH_ArkUI_MotionPathOptions_SetFrom()](capi-native-type-visual-h.md#oh_arkui_motionpathoptions_setfrom)。 |
 
 **返回值：**
 
@@ -1011,7 +1011,7 @@ OH_ArkUI_ShadowOptions* OH_ArkUI_ShadowOptions_Create()
 
 **描述：**
 
-创建一个阴影选项对象。在新创建的对象中，模糊半径radius的默认值为0，阴影在x轴上的偏移量offsetX的默认值为0，阴影在y轴上的偏移量offsetY的默认值为0，阴影颜色color的默认值为0xFF000000， 阴影类型type的默认值为ARKUI_SHADOW_TYPE_COLOR，是否用阴影填充组件内部isFill的默认值为false。当该对象不再使用时，请调用[OH_ArkUI_ShadowOptions_Destroy](capi-native-type-visual-h.md#oh_arkui_shadowoptions_destroy) 销毁。
+创建一个阴影选项对象。在新创建的对象中，模糊半径radius的默认值为0，阴影在x轴上的偏移量offsetX的默认值为0，阴影在y轴上的偏移量offsetY的默认值为0，阴影颜色color的默认值为0xFF000000， 阴影类型type的默认值为ARKUI_SHADOW_TYPE_COLOR，是否用阴影填充组件内部isFill的默认值为false。当该对象不再使用时，请调用[OH_ArkUI_ShadowOptions_Destroy()](capi-native-type-visual-h.md#oh_arkui_shadowoptions_destroy) 销毁。
 
 <!--Device-OH_ArkUI_ShadowOptions* OH_ArkUI_ShadowOptions_Create()--><!--Device-OH_ArkUI_ShadowOptions* OH_ArkUI_ShadowOptions_Create()-End-->
 
@@ -1403,7 +1403,7 @@ ArkUI_Matrix4ScaleOptions* OH_ArkUI_Matrix4ScaleOptions_Create()
 
 **描述：**
 
-创建指向矩阵运算的缩放参数对象的指针。在新创建的对象中，x、y和z轴方向的缩放系数默认值为1。变换中心点的x轴坐标centerX、变换中心点的y轴坐标centerY默认值为0。当该对象不再使用时，请调用 [OH_ArkUI_Matrix4ScaleOptions_Dispose](capi-native-type-visual-h.md#oh_arkui_matrix4scaleoptions_dispose)销毁。
+创建指向矩阵运算的缩放参数对象的指针。在新创建的对象中，x、y和z轴方向的缩放系数默认值为1。变换中心点的x轴坐标centerX、变换中心点的y轴坐标centerY默认值为0。当该对象不再使用时，请调用 [OH_ArkUI_Matrix4ScaleOptions_Dispose()](capi-native-type-visual-h.md#oh_arkui_matrix4scaleoptions_dispose)销毁。
 
 <!--Device-ArkUI_Matrix4ScaleOptions* OH_ArkUI_Matrix4ScaleOptions_Create()--><!--Device-ArkUI_Matrix4ScaleOptions* OH_ArkUI_Matrix4ScaleOptions_Create()-End-->
 
@@ -2129,7 +2129,7 @@ ArkUI_Matrix4TranslationOptions* OH_ArkUI_Matrix4TranslationOptions_Create()
 
 **描述：**
 
-创建指向矩阵运算的平移对象的指针。在新创建的对象中，x轴的平移距离x、y轴的平移距离y和z轴的平移距离z的默认值为0。当该对象不再使用时，请调用 [OH_ArkUI_Matrix4TranslationOptions_Dispose](capi-native-type-visual-h.md#oh_arkui_matrix4translationoptions_dispose)销毁。
+创建指向矩阵运算的平移对象的指针。在新创建的对象中，x轴的平移距离x、y轴的平移距离y和z轴的平移距离z的默认值为0。当该对象不再使用时，请调用 [OH_ArkUI_Matrix4TranslationOptions_Dispose()](capi-native-type-visual-h.md#oh_arkui_matrix4translationoptions_dispose)销毁。
 
 <!--Device-ArkUI_Matrix4TranslationOptions* OH_ArkUI_Matrix4TranslationOptions_Create()--><!--Device-ArkUI_Matrix4TranslationOptions* OH_ArkUI_Matrix4TranslationOptions_Create()-End-->
 
@@ -2419,7 +2419,7 @@ ArkUI_Matrix4* OH_ArkUI_Matrix4_Copy(const ArkUI_Matrix4* matrix)
 
 **描述：**
 
-创建四阶矩阵对象的副本。通过复制原始矩阵，可以对其进行独立操作以获取不同矩阵变换结果。当该副本对象不再使用时，请调用[OH_ArkUI_Matrix4_Dispose](capi-native-type-visual-h.md#oh_arkui_matrix4_dispose)销毁。
+创建四阶矩阵对象的副本。通过复制原始矩阵，可以对其进行独立操作以获取不同矩阵变换结果。当该副本对象不再使用时，请调用[OH_ArkUI_Matrix4_Dispose()](capi-native-type-visual-h.md#oh_arkui_matrix4_dispose)销毁。
 
 <!--Device-ArkUI_Matrix4* OH_ArkUI_Matrix4_Copy(const ArkUI_Matrix4* matrix)--><!--Device-ArkUI_Matrix4* OH_ArkUI_Matrix4_Copy(const ArkUI_Matrix4* matrix)-End-->
 
@@ -2719,13 +2719,13 @@ OH_ArkUI_LinearGradientBlurOptions* OH_ArkUI_NativeModule_LinearGradientBlurOpti
 
 **起始版本：** 26.1.0
 
-**资源释放：** 调用者不再使用该对象时，需要调用[OH_ArkUI_NativeModule_LinearGradientBlurOptions_Destroy](capi-native-type-visual-h.md#oh_arkui_nativemodule_lineargradientbluroptions_destroy)释放该对象。
+**资源释放：** 调用者不再使用该对象时，需要调用[OH_ArkUI_NativeModule_LinearGradientBlurOptions_Destroy()](capi-native-type-visual-h.md#oh_arkui_nativemodule_lineargradientbluroptions_destroy)释放该对象。
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_ArkUI_LinearGradientBlurOptions\*](capi-arkui-nativemodule-oh-arkui-lineargradientbluroptions.md) | 返回指向[OH_ArkUI_LinearGradientBlurOptions](capi-arkui-nativemodule-oh-arkui-lineargradientbluroptions.md)对象的指针。调用者拥有返回的对象，不再使用时需要调用[OH_ArkUI_NativeModule_LinearGradientBlurOptions_Destroy](capi-native-type-visual-h.md#oh_arkui_nativemodule_lineargradientbluroptions_destroy)释放该对象。 |
+| [OH_ArkUI_LinearGradientBlurOptions\*](capi-arkui-nativemodule-oh-arkui-lineargradientbluroptions.md) | 返回指向[OH_ArkUI_LinearGradientBlurOptions](capi-arkui-nativemodule-oh-arkui-lineargradientbluroptions.md)对象的指针。调用者拥有返回的对象，不再使用时需要调用[OH_ArkUI_NativeModule_LinearGradientBlurOptions_Destroy()](capi-native-type-visual-h.md#oh_arkui_nativemodule_lineargradientbluroptions_destroy)释放该对象。 |
 
 ### OH_ArkUI_NativeModule_LinearGradientBlurOptions_Destroy()
 
@@ -2747,7 +2747,7 @@ void OH_ArkUI_NativeModule_LinearGradientBlurOptions_Destroy(OH_ArkUI_LinearGrad
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_ArkUI_LinearGradientBlurOptions](capi-arkui-nativemodule-oh-arkui-lineargradientbluroptions.md) \*options | [in] 表示由[OH_ArkUI_NativeModule_LinearGradientBlurOptions_Create](capi-native-type-visual-h.md#oh_arkui_nativemodule_lineargradientbluroptions_create)返回的 [OH_ArkUI_LinearGradientBlurOptions](capi-arkui-nativemodule-oh-arkui-lineargradientbluroptions.md)对象指针。传入<b>NULL</b>无效果。 该函数对非NULL句柄返回后，句柄即失效，不得再次使用或销毁。 |
+| [OH_ArkUI_LinearGradientBlurOptions](capi-arkui-nativemodule-oh-arkui-lineargradientbluroptions.md) \*options | [in] 表示由[OH_ArkUI_NativeModule_LinearGradientBlurOptions_Create()](capi-native-type-visual-h.md#oh_arkui_nativemodule_lineargradientbluroptions_create)返回的 [OH_ArkUI_LinearGradientBlurOptions](capi-arkui-nativemodule-oh-arkui-lineargradientbluroptions.md)对象指针。传入<b>NULL</b>无效果。 该函数对非NULL句柄返回后，句柄即失效，不得再次使用或销毁。 |
 
 ### OH_ArkUI_NativeModule_LinearGradientBlurOptions_SetBlurRadius()
 

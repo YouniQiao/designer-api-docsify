@@ -34,14 +34,14 @@ Declares APIs for discovering and connecting to scanners, scanning images, obtai
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [typedef void (\*Scan_ScannerDiscoveryCallback)(Scan_ScannerDevice\*\* devices, int32_t deviceCount)](#scan_scannerdiscoverycallback) | Scan_ScannerDiscoveryCallback | Callback for scanner discovery, which is registered using [OH_Scan_StartScannerDiscovery](capi-ohscan-h.md#oh_scan_startscannerdiscovery). |
-| [int32_t OH_Scan_Init()](#oh_scan_init) | - | Initiates the scan service, initializes the scan client, and connects the client to the scan service. Call this API to initialize the scan service before calling other scan APIs. After using the service, call [OH_Scan_Exit](capi-ohscan-h.md#oh_scan_exit) to release resources. |
-| [int32_t OH_Scan_StartScannerDiscovery(Scan_ScannerDiscoveryCallback callback)](#oh_scan_startscannerdiscovery) | - | Starts scanner discovery and registers a callback used to process the discovered scanners. Call [OH_Scan_Exit](capi-ohscan-h.md#oh_scan_exit) to unregister the callback. |
-| [int32_t OH_Scan_OpenScanner(const char\* scannerId)](#oh_scan_openscanner) | - | Opens a scanner. After using the scanner, call [OH_Scan_CloseScanner](capi-ohscan-h.md#oh_scan_closescanner) to close it. |
+| [typedef void (\*Scan_ScannerDiscoveryCallback)(Scan_ScannerDevice\*\* devices, int32_t deviceCount)](#scan_scannerdiscoverycallback) | Scan_ScannerDiscoveryCallback | Callback for scanner discovery, which is registered using [OH_Scan_StartScannerDiscovery()](capi-ohscan-h.md#oh_scan_startscannerdiscovery). |
+| [int32_t OH_Scan_Init()](#oh_scan_init) | - | Initiates the scan service, initializes the scan client, and connects the client to the scan service. Call this API to initialize the scan service before calling other scan APIs. After using the service, call [OH_Scan_Exit()](capi-ohscan-h.md#oh_scan_exit) to release resources. |
+| [int32_t OH_Scan_StartScannerDiscovery(Scan_ScannerDiscoveryCallback callback)](#oh_scan_startscannerdiscovery) | - | Starts scanner discovery and registers a callback used to process the discovered scanners. Call [OH_Scan_Exit()](capi-ohscan-h.md#oh_scan_exit) to unregister the callback. |
+| [int32_t OH_Scan_OpenScanner(const char\* scannerId)](#oh_scan_openscanner) | - | Opens a scanner. After using the scanner, call [OH_Scan_CloseScanner()](capi-ohscan-h.md#oh_scan_closescanner) to close it. |
 | [int32_t OH_Scan_CloseScanner(const char\* scannerId)](#oh_scan_closescanner) | - | Closes a connected scanner. Generally, this API is called to disconnect the scanner after it is used. |
-| [Scan_ScannerOptions\* OH_Scan_GetScannerParameter(const char\* scannerId, int32_t\* errorCode)](#oh_scan_getscannerparameter) | - | Obtains scanner settings. The memory to which the returned struct pointer points is automatically released when [OH_Scan_Exit](capi-ohscan-h.md#oh_scan_exit) is called. Only one copy of each scanner model is stored in the memory. |
-| [int32_t OH_Scan_SetScannerParameter(const char\* scannerId, const int32_t option, const char\* value)](#oh_scan_setscannerparameter) | - | Sets the option parameters of the scanner. The input options and values are obtained from [OH_Scan_GetScannerParameter](capi-ohscan-h.md#oh_scan_getscannerparameter). |
-| [int32_t OH_Scan_StartScan(const char\* scannerId, bool batchMode)](#oh_scan_startscan) | - | Starts a scanning task of the scanner. After the scanning service is successfully initialized and parameters have been set after the scanner is connected, you can call this API to start scanning. During scanning, you can call [OH_Scan_GetPictureScanProgress](capi-ohscan-h.md#oh_scan_getpicturescanprogress) to obtain the scanning progress and call [OH_Scan_CancelScan](capi-ohscan-h.md#oh_scan_cancelscan) to cancel the scanning. |
+| [Scan_ScannerOptions\* OH_Scan_GetScannerParameter(const char\* scannerId, int32_t\* errorCode)](#oh_scan_getscannerparameter) | - | Obtains scanner settings. The memory to which the returned struct pointer points is automatically released when [OH_Scan_Exit()](capi-ohscan-h.md#oh_scan_exit) is called. Only one copy of each scanner model is stored in the memory. |
+| [int32_t OH_Scan_SetScannerParameter(const char\* scannerId, const int32_t option, const char\* value)](#oh_scan_setscannerparameter) | - | Sets the option parameters of the scanner. The input options and values are obtained from [OH_Scan_GetScannerParameter()](capi-ohscan-h.md#oh_scan_getscannerparameter). |
+| [int32_t OH_Scan_StartScan(const char\* scannerId, bool batchMode)](#oh_scan_startscan) | - | Starts a scanning task of the scanner. After the scanning service is successfully initialized and parameters have been set after the scanner is connected, you can call this API to start scanning. During scanning, you can call [OH_Scan_GetPictureScanProgress()](capi-ohscan-h.md#oh_scan_getpicturescanprogress) to obtain the scanning progress and call [OH_Scan_CancelScan()](capi-ohscan-h.md#oh_scan_cancelscan) to cancel the scanning. |
 | [int32_t OH_Scan_CancelScan(const char\* scannerId)](#oh_scan_cancelscan) | - | Cancels an ongoing scanning task of the scanner. |
 | [int32_t OH_Scan_GetPictureScanProgress(const char\* scannerId, Scan_PictureScanProgress\* prog)](#oh_scan_getpicturescanprogress) | - | Obtains the progress of scanning a picture by the scanner. |
 | [int32_t OH_Scan_Exit()](#oh_scan_exit) | - | Exits the scan service, releases the memory of the scan framework, and deregisters the scanner discovery callback. After the scan service exits, other scan APIs cannot be called. |
@@ -93,7 +93,7 @@ typedef void (*Scan_ScannerDiscoveryCallback)(Scan_ScannerDevice** devices, int3
 
 **Description**
 
-Callback for scanner discovery, which is registered using [OH_Scan_StartScannerDiscovery](capi-ohscan-h.md#oh_scan_startscannerdiscovery).
+Callback for scanner discovery, which is registered using [OH_Scan_StartScannerDiscovery()](capi-ohscan-h.md#oh_scan_startscannerdiscovery).
 
 <!--Device-typedef void (*Scan_ScannerDiscoveryCallback)(Scan_ScannerDevice** devices, int32_t deviceCount)--><!--Device-typedef void (*Scan_ScannerDiscoveryCallback)(Scan_ScannerDevice** devices, int32_t deviceCount)-End-->
 
@@ -116,7 +116,7 @@ int32_t OH_Scan_Init()
 
 **Description**
 
-Initiates the scan service, initializes the scan client, and connects the client to the scan service. Call this API to initialize the scan service before calling other scan APIs. After using the service, call [OH_Scan_Exit](capi-ohscan-h.md#oh_scan_exit) to release resources.
+Initiates the scan service, initializes the scan client, and connects the client to the scan service. Call this API to initialize the scan service before calling other scan APIs. After using the service, call [OH_Scan_Exit()](capi-ohscan-h.md#oh_scan_exit) to release resources.
 
 <!--Device-int32_t OH_Scan_Init()--><!--Device-int32_t OH_Scan_Init()-End-->
 
@@ -140,7 +140,7 @@ int32_t OH_Scan_StartScannerDiscovery(Scan_ScannerDiscoveryCallback callback)
 
 **Description**
 
-Starts scanner discovery and registers a callback used to process the discovered scanners. Call [OH_Scan_Exit](capi-ohscan-h.md#oh_scan_exit) to unregister the callback.
+Starts scanner discovery and registers a callback used to process the discovered scanners. Call [OH_Scan_Exit()](capi-ohscan-h.md#oh_scan_exit) to unregister the callback.
 
 <!--Device-int32_t OH_Scan_StartScannerDiscovery(Scan_ScannerDiscoveryCallback callback)--><!--Device-int32_t OH_Scan_StartScannerDiscovery(Scan_ScannerDiscoveryCallback callback)-End-->
 
@@ -170,7 +170,7 @@ int32_t OH_Scan_OpenScanner(const char* scannerId)
 
 **Description**
 
-Opens a scanner. After using the scanner, call [OH_Scan_CloseScanner](capi-ohscan-h.md#oh_scan_closescanner) to close it.
+Opens a scanner. After using the scanner, call [OH_Scan_CloseScanner()](capi-ohscan-h.md#oh_scan_closescanner) to close it.
 
 <!--Device-int32_t OH_Scan_OpenScanner(const char* scannerId)--><!--Device-int32_t OH_Scan_OpenScanner(const char* scannerId)-End-->
 
@@ -230,7 +230,7 @@ Scan_ScannerOptions* OH_Scan_GetScannerParameter(const char* scannerId, int32_t*
 
 **Description**
 
-Obtains scanner settings. The memory to which the returned struct pointer points is automatically released when [OH_Scan_Exit](capi-ohscan-h.md#oh_scan_exit) is called. Only one copy of each scanner model is stored in the memory.
+Obtains scanner settings. The memory to which the returned struct pointer points is automatically released when [OH_Scan_Exit()](capi-ohscan-h.md#oh_scan_exit) is called. Only one copy of each scanner model is stored in the memory.
 
 <!--Device-Scan_ScannerOptions* OH_Scan_GetScannerParameter(const char* scannerId, int32_t* errorCode)--><!--Device-Scan_ScannerOptions* OH_Scan_GetScannerParameter(const char* scannerId, int32_t* errorCode)-End-->
 
@@ -261,7 +261,7 @@ int32_t OH_Scan_SetScannerParameter(const char* scannerId, const int32_t option,
 
 **Description**
 
-Sets the option parameters of the scanner. The input options and values are obtained from [OH_Scan_GetScannerParameter](capi-ohscan-h.md#oh_scan_getscannerparameter).
+Sets the option parameters of the scanner. The input options and values are obtained from [OH_Scan_GetScannerParameter()](capi-ohscan-h.md#oh_scan_getscannerparameter).
 
 <!--Device-int32_t OH_Scan_SetScannerParameter(const char* scannerId, const int32_t option, const char* value)--><!--Device-int32_t OH_Scan_SetScannerParameter(const char* scannerId, const int32_t option, const char* value)-End-->
 
@@ -293,7 +293,7 @@ int32_t OH_Scan_StartScan(const char* scannerId, bool batchMode)
 
 **Description**
 
-Starts a scanning task of the scanner. After the scanning service is successfully initialized and parameters have been set after the scanner is connected, you can call this API to start scanning. During scanning, you can call [OH_Scan_GetPictureScanProgress](capi-ohscan-h.md#oh_scan_getpicturescanprogress) to obtain the scanning progress and call [OH_Scan_CancelScan](capi-ohscan-h.md#oh_scan_cancelscan) to cancel the scanning.
+Starts a scanning task of the scanner. After the scanning service is successfully initialized and parameters have been set after the scanner is connected, you can call this API to start scanning. During scanning, you can call [OH_Scan_GetPictureScanProgress()](capi-ohscan-h.md#oh_scan_getpicturescanprogress) to obtain the scanning progress and call [OH_Scan_CancelScan()](capi-ohscan-h.md#oh_scan_cancelscan) to cancel the scanning.
 
 <!--Device-int32_t OH_Scan_StartScan(const char* scannerId, bool batchMode)--><!--Device-int32_t OH_Scan_StartScan(const char* scannerId, bool batchMode)-End-->
 

@@ -18,7 +18,7 @@
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [OH_AVCastController](capi-ohavsession-oh-avcastcontroller.md) | OH_AVCastController | 声明投播控制器对象。<br> 该对象可以使用[OH_AVSession_CreateAVCastController](capi-native-avsession-h.md#oh_avsession_createavcastcontroller)函数创建。 |
+| [OH_AVCastController](capi-ohavsession-oh-avcastcontroller.md) | OH_AVCastController | 声明投播控制器对象。<br> 该对象可以使用[OH_AVSession_CreateAVCastController()](capi-native-avsession-h.md#oh_avsession_createavcastcontroller)函数创建。 |
 
 ### 函数
 
@@ -32,7 +32,7 @@
 | [typedef AVSessionCallback_Result(\*OH_AVCastControllerCallback_EndOfStream)(OH_AVCastController\* avcastcontroller, void\* userData)](#oh_avcastcontrollercallback_endofstream) | OH_AVCastControllerCallback_EndOfStream | 播放流结束的回调函数。 |
 | [typedef AVSessionCallback_Result(\*OH_AVCastControllerCallback_Error)(OH_AVCastController\* avcastcontroller, void\* userData, AVSession_ErrCode error)](#oh_avcastcontrollercallback_error) | OH_AVCastControllerCallback_Error | 播放错误的回调函数。 |
 | [AVSession_ErrCode OH_AVCastController_Destroy(OH_AVCastController\* avcastcontroller)](#oh_avcastcontroller_destroy) | - | 请求销毁播控控制器对象。 |
-| [AVSession_ErrCode OH_AVCastController_GetPlaybackState(OH_AVCastController\* avcastcontroller, OH_AVSession_AVPlaybackState\*\* playbackState)](#oh_avcastcontroller_getplaybackstate) | - | 获取当前播放器的播放状态。<br> 不要单独释放playbackState指针。 当[OH_AVCastController_Destroy](capi-native-avcastcontroller-h.md#oh_avcastcontroller_destroy)被调用时，该指针将随播控控制器一同销毁。 |
+| [AVSession_ErrCode OH_AVCastController_GetPlaybackState(OH_AVCastController\* avcastcontroller, OH_AVSession_AVPlaybackState\*\* playbackState)](#oh_avcastcontroller_getplaybackstate) | - | 获取当前播放器的播放状态。<br> 不要单独释放playbackState指针。 当[OH_AVCastController_Destroy()](capi-native-avcastcontroller-h.md#oh_avcastcontroller_destroy)被调用时，该指针将随播控控制器一同销毁。 |
 | [AVSession_ErrCode OH_AVCastController_RegisterPlaybackStateChangedCallback(OH_AVCastController\* avcastcontroller, int32_t filter, OH_AVCastControllerCallback_PlaybackStateChanged callback, void\* userData)](#oh_avcastcontroller_registerplaybackstatechangedcallback) | - | 请求注册播放状态改变的回调函数。 |
 | [AVSession_ErrCode OH_AVCastController_UnregisterPlaybackStateChangedCallback(OH_AVCastController\* avcastcontroller, OH_AVCastControllerCallback_PlaybackStateChanged callback)](#oh_avcastcontroller_unregisterplaybackstatechangedcallback) | - | 请求取消注册播放状态改变的回调函数。 |
 | [AVSession_ErrCode OH_AVCastController_RegisterMediaItemChangedCallback(OH_AVCastController\* avcastcontroller, OH_AVCastControllerCallback_MediaItemChange callback, void\* userData)](#oh_avcastcontroller_registermediaitemchangedcallback) | - | 请求注册当前播放的媒体资源发生改变的回调函数。 |
@@ -259,7 +259,7 @@ AVSession_ErrCode OH_AVCastController_GetPlaybackState(OH_AVCastController* avca
 
 **描述：**
 
-获取当前播放器的播放状态。<br> 不要单独释放playbackState指针。 当[OH_AVCastController_Destroy](capi-native-avcastcontroller-h.md#oh_avcastcontroller_destroy)被调用时，该指针将随播控控制器一同销毁。
+获取当前播放器的播放状态。<br> 不要单独释放playbackState指针。 当[OH_AVCastController_Destroy()](capi-native-avcastcontroller-h.md#oh_avcastcontroller_destroy)被调用时，该指针将随播控控制器一同销毁。
 
 <!--Device-AVSession_ErrCode OH_AVCastController_GetPlaybackState(OH_AVCastController* avcastcontroller, OH_AVSession_AVPlaybackState** playbackState)--><!--Device-AVSession_ErrCode OH_AVCastController_GetPlaybackState(OH_AVCastController* avcastcontroller, OH_AVSession_AVPlaybackState** playbackState)-End-->
 

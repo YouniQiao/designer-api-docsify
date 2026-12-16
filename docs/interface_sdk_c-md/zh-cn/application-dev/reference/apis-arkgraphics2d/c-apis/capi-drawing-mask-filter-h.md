@@ -24,7 +24,7 @@
 
 | 名称 | 描述 |
 | -- | -- |
-| [OH_Drawing_MaskFilter\* OH_Drawing_MaskFilterCreateBlur(OH_Drawing_BlurType blurType, float sigma, bool respectCTM)](#oh_drawing_maskfiltercreateblur) | 创建具有模糊效果的蒙版滤波器。常用于为图形、文本等绘制内容添加模糊视觉效果。创建的蒙版滤波器对象使用完毕后， 必须调用[OH_Drawing_MaskFilterDestroy](capi-drawing-mask-filter-h.md#oh_drawing_maskfilterdestroy)销毁并释放内存。 |
+| [OH_Drawing_MaskFilter\* OH_Drawing_MaskFilterCreateBlur(OH_Drawing_BlurType blurType, float sigma, bool respectCTM)](#oh_drawing_maskfiltercreateblur) | 创建具有模糊效果的蒙版滤波器。常用于为图形、文本等绘制内容添加模糊视觉效果。创建的蒙版滤波器对象使用完毕后， 必须调用[OH_Drawing_MaskFilterDestroy()](capi-drawing-mask-filter-h.md#oh_drawing_maskfilterdestroy)销毁并释放内存。 |
 | [void OH_Drawing_MaskFilterDestroy(OH_Drawing_MaskFilter\* maskFilter)](#oh_drawing_maskfilterdestroy) | 销毁蒙版滤波器对象，并回收该对象占用的内存。 |
 
 ## 枚举类型说明
@@ -63,7 +63,7 @@ OH_Drawing_MaskFilter* OH_Drawing_MaskFilterCreateBlur(OH_Drawing_BlurType blurT
 
 **描述：**
 
-创建具有模糊效果的蒙版滤波器。常用于为图形、文本等绘制内容添加模糊视觉效果。创建的蒙版滤波器对象使用完毕后， 必须调用[OH_Drawing_MaskFilterDestroy](capi-drawing-mask-filter-h.md#oh_drawing_maskfilterdestroy)销毁并释放内存。
+创建具有模糊效果的蒙版滤波器。常用于为图形、文本等绘制内容添加模糊视觉效果。创建的蒙版滤波器对象使用完毕后， 必须调用[OH_Drawing_MaskFilterDestroy()](capi-drawing-mask-filter-h.md#oh_drawing_maskfilterdestroy)销毁并释放内存。
 
 <!--Device-OH_Drawing_MaskFilter* OH_Drawing_MaskFilterCreateBlur(OH_Drawing_BlurType blurType, float sigma, bool respectCTM)--><!--Device-OH_Drawing_MaskFilter* OH_Drawing_MaskFilterCreateBlur(OH_Drawing_BlurType blurType, float sigma, bool respectCTM)-End-->
 

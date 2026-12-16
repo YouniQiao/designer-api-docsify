@@ -71,7 +71,7 @@ Obtains an array of character indices of glyphs within a specified range of a ru
 
 | Type | Description |
 | -- | -- |
-| [OH_Drawing_Array\*](capi-drawing-oh-drawing-array.md) | Returns the character index array of the glyph. Call [OH_Drawing_DestroyRunStringIndices](capi-drawing-text-run-h.md#oh_drawing_destroyrunstringindices) to release this pointer when the object is no longer needed. |
+| [OH_Drawing_Array\*](capi-drawing-oh-drawing-array.md) | Returns the character index array of the glyph. Call [OH_Drawing_DestroyRunStringIndices()](capi-drawing-text-run-h.md#oh_drawing_destroyrunstringindices) to release this pointer when the object is no longer needed. |
 
 ### OH_Drawing_GetRunStringIndicesByIndex()
 
@@ -230,7 +230,7 @@ Obtains the image boundary of a run. The image boundary is related to characters
 
 | Type | Description |
 | -- | -- |
-| [OH_Drawing_Rect\*](capi-drawing-oh-drawing-rect.md) | Returns the pointer to an [OH_Drawing_Rect](capi-drawing-oh-drawing-rect.md) object. Call [OH_Drawing_DestroyRunImageBounds](capi-drawing-text-run-h.md#oh_drawing_destroyrunimagebounds) to release this pointer when the object is no longer needed. |
+| [OH_Drawing_Rect\*](capi-drawing-oh-drawing-rect.md) | Returns the pointer to an [OH_Drawing_Rect](capi-drawing-oh-drawing-rect.md) object. Call [OH_Drawing_DestroyRunImageBounds()](capi-drawing-text-run-h.md#oh_drawing_destroyrunimagebounds) to release this pointer when the object is no longer needed. |
 
 ### OH_Drawing_DestroyRunImageBounds()
 
@@ -282,7 +282,7 @@ Obtains an array of glyphs within the specified range of a run.
 
 | Type | Description |
 | -- | -- |
-| [OH_Drawing_Array\*](capi-drawing-oh-drawing-array.md) | Returns the pointer to an [OH_Drawing_Array](capi-drawing-oh-drawing-array.md) object of a glyph array in a run. Call [OH_Drawing_DestroyRunGlyphs](capi-drawing-text-run-h.md#oh_drawing_destroyrunglyphs) to release this pointer when the object is no longer needed. |
+| [OH_Drawing_Array\*](capi-drawing-oh-drawing-array.md) | Returns the pointer to an [OH_Drawing_Array](capi-drawing-oh-drawing-array.md) object of a glyph array in a run. Call [OH_Drawing_DestroyRunGlyphs()](capi-drawing-text-run-h.md#oh_drawing_destroyrunglyphs) to release this pointer when the object is no longer needed. |
 
 ### OH_Drawing_GetRunGlyphsByIndex()
 
@@ -363,7 +363,7 @@ Obtains the positions of glyphs within the specified range of a run.
 
 | Type | Description |
 | -- | -- |
-| [OH_Drawing_Array\*](capi-drawing-oh-drawing-array.md) | Returns the pointer to an [OH_Drawing_Array](capi-drawing-oh-drawing-array.md) object of a glyph position array in a run. Call [OH_Drawing_DestroyRunPositions](capi-drawing-text-run-h.md#oh_drawing_destroyrunpositions) to release this pointer when the object is no longer needed. |
+| [OH_Drawing_Array\*](capi-drawing-oh-drawing-array.md) | Returns the pointer to an [OH_Drawing_Array](capi-drawing-oh-drawing-array.md) object of a glyph position array in a run. Call [OH_Drawing_DestroyRunPositions()](capi-drawing-text-run-h.md#oh_drawing_destroyrunpositions) to release this pointer when the object is no longer needed. |
 
 ### OH_Drawing_GetRunPositionsByIndex()
 
@@ -470,7 +470,7 @@ Obtains the font object of a run.
 
 | Type | Description |
 | -- | -- |
-| [OH_Drawing_Font\*](capi-drawing-oh-drawing-font.md) | Returns the pointer to an [OH_Drawing_Font](capi-drawing-oh-drawing-font.md) object in a run. Call [OH_Drawing_FontDestroy](capi-drawing-font-h.md#oh_drawing_fontdestroy) to release this pointer when the object is no longer needed. |
+| [OH_Drawing_Font\*](capi-drawing-oh-drawing-font.md) | Returns the pointer to an [OH_Drawing_Font](capi-drawing-oh-drawing-font.md) object in a run. Call [OH_Drawing_FontDestroy()](capi-drawing-font-h.md#oh_drawing_fontdestroy) to release this pointer when the object is no longer needed. |
 
 ### OH_Drawing_GetRunTextDirection()
 
@@ -528,7 +528,7 @@ Obtains the glyph advance array of a run.
 
 | Type | Description |
 | -- | -- |
-| [OH_Drawing_Array\*](capi-drawing-oh-drawing-array.md) | Returns the pointer to an [OH_Drawing_Array](capi-drawing-oh-drawing-array.md) object of a glyph advance array in a run. Call [OH_Drawing_DestroyRunGlyphAdvances](capi-drawing-text-run-h.md#oh_drawing_destroyrunglyphadvances) to release this pointer when the object is no longer needed. |
+| [OH_Drawing_Array\*](capi-drawing-oh-drawing-array.md) | Returns the pointer to an [OH_Drawing_Array](capi-drawing-oh-drawing-array.md) object of a glyph advance array in a run. Call [OH_Drawing_DestroyRunGlyphAdvances()](capi-drawing-text-run-h.md#oh_drawing_destroyrunglyphadvances) to release this pointer when the object is no longer needed. |
 
 ### OH_Drawing_GetRunGlyphAdvanceByIndex()
 

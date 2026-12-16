@@ -19,13 +19,13 @@ The file declares the native APIs provided by the OH_LowPowerAudioSink instance.
 | Name | Description |
 | -- | -- |
 | [OH_LowPowerAudioSink\* OH_LowPowerAudioSink_CreateByMime(const char\* mime)](#oh_lowpoweraudiosink_createbymime) | Creates an OH_LowPowerAudioSink instance. |
-| [OH_AVErrCode OH_LowPowerAudioSink_Configure(OH_LowPowerAudioSink\* sink, const OH_AVFormat\* format)](#oh_lowpoweraudiosink_configure) | Configures an OH_LowPowerAudioSink instance. This function must be called before [OH_LowPowerAudioSink_Prepare](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_prepare). |
-| [OH_AVErrCode OH_LowPowerAudioSink_SetParameter(OH_LowPowerAudioSink\* sink, const OH_AVFormat\* format)](#oh_lowpoweraudiosink_setparameter) | Sets parameters for an OH_LowPowerAudioSink instance. The parameters can be dynamically set after [OH_LowPowerAudioSink_Prepare](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_prepare). |
+| [OH_AVErrCode OH_LowPowerAudioSink_Configure(OH_LowPowerAudioSink\* sink, const OH_AVFormat\* format)](#oh_lowpoweraudiosink_configure) | Configures an OH_LowPowerAudioSink instance. This function must be called before [OH_LowPowerAudioSink_Prepare()](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_prepare). |
+| [OH_AVErrCode OH_LowPowerAudioSink_SetParameter(OH_LowPowerAudioSink\* sink, const OH_AVFormat\* format)](#oh_lowpoweraudiosink_setparameter) | Sets parameters for an OH_LowPowerAudioSink instance. The parameters can be dynamically set after [OH_LowPowerAudioSink_Prepare()](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_prepare). |
 | [OH_AVErrCode OH_LowPowerAudioSink_GetParameter(OH_LowPowerAudioSink\* sink, OH_AVFormat\* format)](#oh_lowpoweraudiosink_getparameter) | Obtains the parameters of an OH_LowPowerAudioSink instance. |
-| [OH_AVErrCode OH_LowPowerAudioSink_Prepare(OH_LowPowerAudioSink\* sink)](#oh_lowpoweraudiosink_prepare) | Prepares an OH_LowPowerAudioSink instance for decoding and rendering. This function must be called after [OH_LowPowerAudioSink_Configure](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_configure). |
-| [OH_AVErrCode OH_LowPowerAudioSink_Start(OH_LowPowerAudioSink\* sink)](#oh_lowpoweraudiosink_start) | Starts an OH_LowPowerAudioSink instance. This function must be called after a successful call to [OH_LowPowerAudioSink_Prepare](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_prepare). |
-| [OH_AVErrCode OH_LowPowerAudioSink_Pause(OH_LowPowerAudioSink\* sink)](#oh_lowpoweraudiosink_pause) | Pauses an OH_LowPowerAudioSink instance. This function must be called after [OH_LowPowerAudioSink_Start](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_start) or [OH_LowPowerAudioSink_Resume](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_resume). |
-| [OH_AVErrCode OH_LowPowerAudioSink_Resume(OH_LowPowerAudioSink\* sink)](#oh_lowpoweraudiosink_resume) | Resumes an OH_LowPowerAudioSink instance. This function must be called after [OH_LowPowerAudioSink_Pause](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_pause). |
+| [OH_AVErrCode OH_LowPowerAudioSink_Prepare(OH_LowPowerAudioSink\* sink)](#oh_lowpoweraudiosink_prepare) | Prepares an OH_LowPowerAudioSink instance for decoding and rendering. This function must be called after [OH_LowPowerAudioSink_Configure()](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_configure). |
+| [OH_AVErrCode OH_LowPowerAudioSink_Start(OH_LowPowerAudioSink\* sink)](#oh_lowpoweraudiosink_start) | Starts an OH_LowPowerAudioSink instance. This function must be called after a successful call to [OH_LowPowerAudioSink_Prepare()](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_prepare). |
+| [OH_AVErrCode OH_LowPowerAudioSink_Pause(OH_LowPowerAudioSink\* sink)](#oh_lowpoweraudiosink_pause) | Pauses an OH_LowPowerAudioSink instance. This function must be called after [OH_LowPowerAudioSink_Start()](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_start) or [OH_LowPowerAudioSink_Resume()](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_resume). |
+| [OH_AVErrCode OH_LowPowerAudioSink_Resume(OH_LowPowerAudioSink\* sink)](#oh_lowpoweraudiosink_resume) | Resumes an OH_LowPowerAudioSink instance. This function must be called after [OH_LowPowerAudioSink_Pause()](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_pause). |
 | [OH_AVErrCode OH_LowPowerAudioSink_Flush(OH_LowPowerAudioSink\* sink)](#oh_lowpoweraudiosink_flush) | Clears all input and output data from the decoders and render buffers of an OH_LowPowerAudioSink instance. |
 | [OH_AVErrCode OH_LowPowerAudioSink_Stop(OH_LowPowerAudioSink\* sink)](#oh_lowpoweraudiosink_stop) | Stops an OH_LowPowerAudioSink instance. |
 | [OH_AVErrCode OH_LowPowerAudioSink_Reset(OH_LowPowerAudioSink\* sink)](#oh_lowpoweraudiosink_reset) | Resets an OH_LowPowerAudioSink instance. |
@@ -82,7 +82,7 @@ OH_AVErrCode OH_LowPowerAudioSink_Configure(OH_LowPowerAudioSink* sink, const OH
 
 **Description**
 
-Configures an OH_LowPowerAudioSink instance. This function must be called before [OH_LowPowerAudioSink_Prepare](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_prepare).
+Configures an OH_LowPowerAudioSink instance. This function must be called before [OH_LowPowerAudioSink_Prepare()](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_prepare).
 
 <!--Device-OH_AVErrCode OH_LowPowerAudioSink_Configure(OH_LowPowerAudioSink* sink, const OH_AVFormat* format)--><!--Device-OH_AVErrCode OH_LowPowerAudioSink_Configure(OH_LowPowerAudioSink* sink, const OH_AVFormat* format)-End-->
 
@@ -111,7 +111,7 @@ OH_AVErrCode OH_LowPowerAudioSink_SetParameter(OH_LowPowerAudioSink* sink, const
 
 **Description**
 
-Sets parameters for an OH_LowPowerAudioSink instance. The parameters can be dynamically set after [OH_LowPowerAudioSink_Prepare](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_prepare).
+Sets parameters for an OH_LowPowerAudioSink instance. The parameters can be dynamically set after [OH_LowPowerAudioSink_Prepare()](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_prepare).
 
 <!--Device-OH_AVErrCode OH_LowPowerAudioSink_SetParameter(OH_LowPowerAudioSink* sink, const OH_AVFormat* format)--><!--Device-OH_AVErrCode OH_LowPowerAudioSink_SetParameter(OH_LowPowerAudioSink* sink, const OH_AVFormat* format)-End-->
 
@@ -169,7 +169,7 @@ OH_AVErrCode OH_LowPowerAudioSink_Prepare(OH_LowPowerAudioSink* sink)
 
 **Description**
 
-Prepares an OH_LowPowerAudioSink instance for decoding and rendering. This function must be called after [OH_LowPowerAudioSink_Configure](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_configure).
+Prepares an OH_LowPowerAudioSink instance for decoding and rendering. This function must be called after [OH_LowPowerAudioSink_Configure()](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_configure).
 
 <!--Device-OH_AVErrCode OH_LowPowerAudioSink_Prepare(OH_LowPowerAudioSink* sink)--><!--Device-OH_AVErrCode OH_LowPowerAudioSink_Prepare(OH_LowPowerAudioSink* sink)-End-->
 
@@ -197,7 +197,7 @@ OH_AVErrCode OH_LowPowerAudioSink_Start(OH_LowPowerAudioSink* sink)
 
 **Description**
 
-Starts an OH_LowPowerAudioSink instance. This function must be called after a successful call to [OH_LowPowerAudioSink_Prepare](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_prepare).
+Starts an OH_LowPowerAudioSink instance. This function must be called after a successful call to [OH_LowPowerAudioSink_Prepare()](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_prepare).
 
 <!--Device-OH_AVErrCode OH_LowPowerAudioSink_Start(OH_LowPowerAudioSink* sink)--><!--Device-OH_AVErrCode OH_LowPowerAudioSink_Start(OH_LowPowerAudioSink* sink)-End-->
 
@@ -225,7 +225,7 @@ OH_AVErrCode OH_LowPowerAudioSink_Pause(OH_LowPowerAudioSink* sink)
 
 **Description**
 
-Pauses an OH_LowPowerAudioSink instance. This function must be called after [OH_LowPowerAudioSink_Start](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_start) or [OH_LowPowerAudioSink_Resume](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_resume).
+Pauses an OH_LowPowerAudioSink instance. This function must be called after [OH_LowPowerAudioSink_Start()](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_start) or [OH_LowPowerAudioSink_Resume()](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_resume).
 
 <!--Device-OH_AVErrCode OH_LowPowerAudioSink_Pause(OH_LowPowerAudioSink* sink)--><!--Device-OH_AVErrCode OH_LowPowerAudioSink_Pause(OH_LowPowerAudioSink* sink)-End-->
 
@@ -253,7 +253,7 @@ OH_AVErrCode OH_LowPowerAudioSink_Resume(OH_LowPowerAudioSink* sink)
 
 **Description**
 
-Resumes an OH_LowPowerAudioSink instance. This function must be called after [OH_LowPowerAudioSink_Pause](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_pause).
+Resumes an OH_LowPowerAudioSink instance. This function must be called after [OH_LowPowerAudioSink_Pause()](capi-lowpower-audio-sink-h.md#oh_lowpoweraudiosink_pause).
 
 <!--Device-OH_AVErrCode OH_LowPowerAudioSink_Resume(OH_LowPowerAudioSink* sink)--><!--Device-OH_AVErrCode OH_LowPowerAudioSink_Resume(OH_LowPowerAudioSink* sink)-End-->
 

@@ -53,7 +53,7 @@ Declares the APIs that can lock, access, and unlock a pixel map.
 | [int32_t OH_PixelMap_Crop(const NativePixelMap\* native, int32_t x, int32_t y, int32_t width, int32_t height)](#oh_pixelmap_crop) | Crops a NativePixelMap object. |
 | [int32_t OH_PixelMap_GetImageInfo(const NativePixelMap\* native, OhosPixelMapInfos \*info)](#oh_pixelmap_getimageinfo) | Obtains the image information of a NativePixelMap object. |
 | [int32_t OH_PixelMap_AccessPixels(const NativePixelMap\* native, void\*\* addr)](#oh_pixelmap_accesspixels) | Obtains the memory address of a NativePixelMap object and locks the memory. |
-| [int32_t OH_PixelMap_UnAccessPixels(const NativePixelMap\* native)](#oh_pixelmap_unaccesspixels) | Unlocks the memory of a NativePixelMap object. This function is used with [OH_PixelMap_AccessPixels](capi-image-pixel-map-mdk-h.md#oh_pixelmap_accesspixels) in pairs. |
+| [int32_t OH_PixelMap_UnAccessPixels(const NativePixelMap\* native)](#oh_pixelmap_unaccesspixels) | Unlocks the memory of a NativePixelMap object. This function is used with [OH_PixelMap_AccessPixels()](capi-image-pixel-map-mdk-h.md#oh_pixelmap_accesspixels) in pairs. |
 
 ## Enum type description
 
@@ -199,7 +199,7 @@ Creates a PixelMap object.
 
 **Reference**:
 
-[OH_PixelMap_CreatePixelMapWithStride](capi-image-pixel-map-mdk-h.md#oh_pixelmap_createpixelmapwithstride)
+[OH_PixelMap_CreatePixelMapWithStride()](capi-image-pixel-map-mdk-h.md#oh_pixelmap_createpixelmapwithstride)
 
 
 ### OH_PixelMap_CreateAlphaPixelMap()
@@ -797,7 +797,7 @@ int32_t OH_PixelMap_UnAccessPixels(const NativePixelMap* native)
 
 **Description**
 
-Unlocks the memory of a NativePixelMap object. This function is used with [OH_PixelMap_AccessPixels](capi-image-pixel-map-mdk-h.md#oh_pixelmap_accesspixels) in pairs.
+Unlocks the memory of a NativePixelMap object. This function is used with [OH_PixelMap_AccessPixels()](capi-image-pixel-map-mdk-h.md#oh_pixelmap_accesspixels) in pairs.
 
 <!--Device-int32_t OH_PixelMap_UnAccessPixels(const NativePixelMap* native)--><!--Device-int32_t OH_PixelMap_UnAccessPixels(const NativePixelMap* native)-End-->
 

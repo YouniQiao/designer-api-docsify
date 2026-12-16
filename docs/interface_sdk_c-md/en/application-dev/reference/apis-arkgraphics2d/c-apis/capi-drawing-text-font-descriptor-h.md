@@ -27,7 +27,7 @@ Defines APIs related to font information, such as obtaining font information, fi
 | Name | typedef keyword | Description |
 | -- | -- | -- |
 | [OH_Drawing_SystemFontType](#oh_drawing_systemfonttype) | OH_Drawing_SystemFontType | Defines an enum for the system font types. |
-| [OH_Drawing_FontFullDescriptorAttributeId](#oh_drawing_fontfulldescriptorattributeid) | OH_Drawing_FontFullDescriptorAttributeId | Enumerates font descriptor attributes. You can use the corresponding APIs to obtain the attributes of different font descriptor types. For example, if **FULL_DESCRIPTOR_ATTR_I_WEIGHT** is of the int type, use the [OH_Drawing_GetFontFullDescriptorAttributeInt](capi-drawing-text-font-descriptor-h.md#oh_drawing_getfontfulldescriptorattributeint) API to obtain its attribute value. |
+| [OH_Drawing_FontFullDescriptorAttributeId](#oh_drawing_fontfulldescriptorattributeid) | OH_Drawing_FontFullDescriptorAttributeId | Enumerates font descriptor attributes. You can use the corresponding APIs to obtain the attributes of different font descriptor types. For example, if **FULL_DESCRIPTOR_ATTR_I_WEIGHT** is of the int type, use the [OH_Drawing_GetFontFullDescriptorAttributeInt()](capi-drawing-text-font-descriptor-h.md#oh_drawing_getfontfulldescriptorattributeint) API to obtain its attribute value. |
 | [OH_Drawing_FontVariationAxisAttributeId](#oh_drawing_fontvariationaxisattributeid) | OH_Drawing_FontVariationAxisAttributeId | Enumerates font variable axis attributes. |
 | [OH_Drawing_FontVariationInstanceAttributeId](#oh_drawing_fontvariationinstanceattributeid) | OH_Drawing_FontVariationInstanceAttributeId | Enumerates font variable instance attributes. |
 
@@ -35,7 +35,7 @@ Defines APIs related to font information, such as obtaining font information, fi
 
 | Name | Description |
 | -- | -- |
-| [OH_Drawing_FontDescriptor\* OH_Drawing_MatchFontDescriptors(OH_Drawing_FontDescriptor\* desc, size_t\* num)](#oh_drawing_matchfontdescriptors) | Obtains all system font descriptors that match a font descriptor. In the [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md) struct, the **path** field is not used for matching, and other fields are valid only when they are not set to their default values. <br>If all fields in **desc** are set to their default values, all system font descriptors are returned. <br>If no matching is found, NULL is returned. Call [OH_Drawing_DestroyFontDescriptors](capi-drawing-text-font-descriptor-h.md#oh_drawing_destroyfontdescriptors) to release this pointer when the object is no longer needed. |
+| [OH_Drawing_FontDescriptor\* OH_Drawing_MatchFontDescriptors(OH_Drawing_FontDescriptor\* desc, size_t\* num)](#oh_drawing_matchfontdescriptors) | Obtains all system font descriptors that match a font descriptor. In the [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md) struct, the **path** field is not used for matching, and other fields are valid only when they are not set to their default values. <br>If all fields in **desc** are set to their default values, all system font descriptors are returned. <br>If no matching is found, NULL is returned. Call [OH_Drawing_DestroyFontDescriptors()](capi-drawing-text-font-descriptor-h.md#oh_drawing_destroyfontdescriptors) to release this pointer when the object is no longer needed. |
 | [void OH_Drawing_DestroyFontDescriptors(OH_Drawing_FontDescriptor\* descriptors, size_t num)](#oh_drawing_destroyfontdescriptors) | Releases an array of [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md) objects. |
 | [OH_Drawing_FontDescriptor\* OH_Drawing_GetFontDescriptorByFullName(const OH_Drawing_String\* fullName, OH_Drawing_SystemFontType fontType)](#oh_drawing_getfontdescriptorbyfullname) | Obtains the specified font descriptor based on the font name and font type. This API supports system fonts, style fonts, and user-installed fonts. If the acquisition fails, NULL is returned. <br>A font descriptor is a data structure that describes font characteristics. It contains detailed information that defines the appearance and properties of a font. |
 | [OH_Drawing_Array\* OH_Drawing_GetSystemFontFullNamesByType(OH_Drawing_SystemFontType fontType)](#oh_drawing_getsystemfontfullnamesbytype) | Obtains an array of font names by font type. |
@@ -45,7 +45,7 @@ Defines APIs related to font information, such as obtaining font information, fi
 | [OH_Drawing_Array\* OH_Drawing_GetFontFullDescriptorsFromPath(const char\* path)](#oh_drawing_getfontfulldescriptorsfrompath) | Obtains an array of font descriptors based on the font file path. |
 | [const OH_Drawing_FontFullDescriptor\* OH_Drawing_GetFontFullDescriptorByIndex(OH_Drawing_Array\* descriptorArray, size_t index)](#oh_drawing_getfontfulldescriptorbyindex) | Obtains the font descriptor from the font descriptor array based on the index. |
 | [void OH_Drawing_DestroyFontFullDescriptors(OH_Drawing_Array\* descriptorArray)](#oh_drawing_destroyfontfulldescriptors) | Releases the memory occupied by the font descriptor array. |
-| [void OH_Drawing_DestroyFontFullDescriptor(const OH_Drawing_FontFullDescriptor\* descriptor)](#oh_drawing_destroyfontfulldescriptor) | Releases the memory occupied by the font descriptor pointer. This function can be used to release the font descriptor pointer obtained by the [OH_Drawing_GetFontFullDescriptorByFullName](capi-drawing-text-font-descriptor-h.md#oh_drawing_getfontfulldescriptorbyfullname) API. |
+| [void OH_Drawing_DestroyFontFullDescriptor(const OH_Drawing_FontFullDescriptor\* descriptor)](#oh_drawing_destroyfontfulldescriptor) | Releases the memory occupied by the font descriptor pointer. This function can be used to release the font descriptor pointer obtained by the [OH_Drawing_GetFontFullDescriptorByFullName()](capi-drawing-text-font-descriptor-h.md#oh_drawing_getfontfulldescriptorbyfullname) API. |
 | [OH_Drawing_ErrorCode OH_Drawing_GetFontUnicodeArrayFromFile(const char\* fontSrc, uint32_t index, int32_t\*\* unicodeArray, int32_t\* arrayLength)](#oh_drawing_getfontunicodearrayfromfile) | Obtains the Unicode code array from a font file. |
 | [OH_Drawing_ErrorCode OH_Drawing_GetFontUnicodeArrayFromBuffer(uint8_t\* fontBuffer, size_t length, uint32_t index, int32_t\*\* unicodeArray, int32_t\* arrayLength)](#oh_drawing_getfontunicodearrayfrombuffer) | Obtains the Unicode code array from a font byte stream buffer. |
 | [OH_Drawing_ErrorCode OH_Drawing_GetFontFullDescriptorAttributeInt(const OH_Drawing_FontFullDescriptor\* descriptor, OH_Drawing_FontFullDescriptorAttributeId id, int\* value)](#oh_drawing_getfontfulldescriptorattributeint) | Obtains the attributes of a font descriptor of the int type. |
@@ -105,7 +105,7 @@ enum OH_Drawing_FontFullDescriptorAttributeId
 
 **Description**
 
-Enumerates font descriptor attributes. You can use the corresponding APIs to obtain the attributes of different font descriptor types. For example, if **FULL_DESCRIPTOR_ATTR_I_WEIGHT** is of the int type, use the [OH_Drawing_GetFontFullDescriptorAttributeInt](capi-drawing-text-font-descriptor-h.md#oh_drawing_getfontfulldescriptorattributeint) API to obtain its attribute value.
+Enumerates font descriptor attributes. You can use the corresponding APIs to obtain the attributes of different font descriptor types. For example, if **FULL_DESCRIPTOR_ATTR_I_WEIGHT** is of the int type, use the [OH_Drawing_GetFontFullDescriptorAttributeInt()](capi-drawing-text-font-descriptor-h.md#oh_drawing_getfontfulldescriptorattributeint) API to obtain its attribute value.
 
 <!--Device-enum OH_Drawing_FontFullDescriptorAttributeId--><!--Device-enum OH_Drawing_FontFullDescriptorAttributeId-End-->
 
@@ -196,7 +196,7 @@ OH_Drawing_FontDescriptor* OH_Drawing_MatchFontDescriptors(OH_Drawing_FontDescri
 
 **Description**
 
-Obtains all system font descriptors that match a font descriptor. In the [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md) struct, the **path** field is not used for matching, and other fields are valid only when they are not set to their default values. <br>If all fields in **desc** are set to their default values, all system font descriptors are returned. <br>If no matching is found, NULL is returned. Call [OH_Drawing_DestroyFontDescriptors](capi-drawing-text-font-descriptor-h.md#oh_drawing_destroyfontdescriptors) to release this pointer when the object is no longer needed.
+Obtains all system font descriptors that match a font descriptor. In the [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md) struct, the **path** field is not used for matching, and other fields are valid only when they are not set to their default values. <br>If all fields in **desc** are set to their default values, all system font descriptors are returned. <br>If no matching is found, NULL is returned. Call [OH_Drawing_DestroyFontDescriptors()](capi-drawing-text-font-descriptor-h.md#oh_drawing_destroyfontdescriptors) to release this pointer when the object is no longer needed.
 
 <!--Device-OH_Drawing_FontDescriptor* OH_Drawing_MatchFontDescriptors(OH_Drawing_FontDescriptor* desc, size_t* num)--><!--Device-OH_Drawing_FontDescriptor* OH_Drawing_MatchFontDescriptors(OH_Drawing_FontDescriptor* desc, size_t* num)-End-->
 
@@ -208,14 +208,14 @@ Obtains all system font descriptors that match a font descriptor. In the [OH_Dra
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md)\* desc | Pointer to the [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md) object. <br>It is recommended to use [OH_Drawing_CreateFontDescriptor](capi-drawing-text-typography-h.md#oh_drawing_createfontdescriptor) to obtain a valid [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md) instance. <br>If you create a [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md) instance yourself, ensure that the fields not used for matching are set to default values. |
+| [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md)\* desc | Pointer to the [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md) object. <br>It is recommended to use [OH_Drawing_CreateFontDescriptor()](capi-drawing-text-typography-h.md#oh_drawing_createfontdescriptor) to obtain a valid [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md) instance. <br>If you create a [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md) instance yourself, ensure that the fields not used for matching are set to default values. |
 | size_t\* num | Output parameter. Used to receive the number of members in the returned array. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [OH_Drawing_FontDescriptor\*](capi-drawing-oh-drawing-fontdescriptor.md) | An array of [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md) objects. Use [OH_Drawing_DestroyFontDescriptors](capi-drawing-text-font-descriptor-h.md#oh_drawing_destroyfontdescriptors) to release the array. |
+| [OH_Drawing_FontDescriptor\*](capi-drawing-oh-drawing-fontdescriptor.md) | An array of [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md) objects. Use [OH_Drawing_DestroyFontDescriptors()](capi-drawing-text-font-descriptor-h.md#oh_drawing_destroyfontdescriptors) to release the array. |
 
 ### OH_Drawing_DestroyFontDescriptors()
 
@@ -267,7 +267,7 @@ Obtains the specified font descriptor based on the font name and font type. This
 
 | Type | Description |
 | -- | -- |
-| [OH_Drawing_FontDescriptor\*](capi-drawing-oh-drawing-fontdescriptor.md) | Pointer to an [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md) object. Call [OH_Drawing_DestroyFontDescriptor](capi-drawing-text-typography-h.md#oh_drawing_destroyfontdescriptor) to release this pointer when the object is no longer needed. |
+| [OH_Drawing_FontDescriptor\*](capi-drawing-oh-drawing-fontdescriptor.md) | Pointer to an [OH_Drawing_FontDescriptor](capi-drawing-oh-drawing-fontdescriptor.md) object. Call [OH_Drawing_DestroyFontDescriptor()](capi-drawing-text-typography-h.md#oh_drawing_destroyfontdescriptor) to release this pointer when the object is no longer needed. |
 
 ### OH_Drawing_GetSystemFontFullNamesByType()
 
@@ -295,7 +295,7 @@ Obtains an array of font names by font type.
 
 | Type | Description |
 | -- | -- |
-| OH_Drawing_Array\* | Returns the pointer to the [OH_Drawing_Array](capi-drawing-oh-drawing-array.md) object of the corresponding font type. Call [OH_Drawing_DestroySystemFontFullNames](capi-drawing-text-font-descriptor-h.md#oh_drawing_destroysystemfontfullnames) to release this pointer when the object is no longer needed. |
+| OH_Drawing_Array\* | Returns the pointer to the [OH_Drawing_Array](capi-drawing-oh-drawing-array.md) object of the corresponding font type. Call [OH_Drawing_DestroySystemFontFullNames()](capi-drawing-text-font-descriptor-h.md#oh_drawing_destroysystemfontfullnames) to release this pointer when the object is no longer needed. |
 
 ### OH_Drawing_GetSystemFontFullNameByIndex()
 
@@ -375,7 +375,7 @@ Obtains the font descriptor array based on the original binary data.
 
 | Type | Description |
 | -- | -- |
-| OH_Drawing_Array\* | Returns the pointer to the [OH_Drawing_Array](capi-drawing-oh-drawing-array.md) array of the font descriptor corresponding to the font file. Call [OH_Drawing_DestroyFontFullDescriptors](capi-drawing-text-font-descriptor-h.md#oh_drawing_destroyfontfulldescriptors) to release the pointer when the **OH_Drawing_Array** object is no longer needed. <br>Returns NULL if the operation fails due to an invalid data format or parsing error. |
+| OH_Drawing_Array\* | Returns the pointer to the [OH_Drawing_Array](capi-drawing-oh-drawing-array.md) array of the font descriptor corresponding to the font file. Call [OH_Drawing_DestroyFontFullDescriptors()](capi-drawing-text-font-descriptor-h.md#oh_drawing_destroyfontfulldescriptors) to release the pointer when the **OH_Drawing_Array** object is no longer needed. <br>Returns NULL if the operation fails due to an invalid data format or parsing error. |
 
 ### OH_Drawing_GetFontFullDescriptorsFromPath()
 
@@ -403,7 +403,7 @@ Obtains an array of font descriptors based on the font file path.
 
 | Type | Description |
 | -- | -- |
-| OH_Drawing_Array\* | Returns the pointer to the [OH_Drawing_Array](capi-drawing-oh-drawing-array.md) array of the font descriptor corresponding to the font file. Call [OH_Drawing_DestroyFontFullDescriptors](capi-drawing-text-font-descriptor-h.md#oh_drawing_destroyfontfulldescriptors) to release the pointer when the **OH_Drawing_Array** object is no longer needed. <br>Returns NULL if the font file is not found, the font file path is invalid, the font file does not have the required permission, or the file is not in the font format. |
+| OH_Drawing_Array\* | Returns the pointer to the [OH_Drawing_Array](capi-drawing-oh-drawing-array.md) array of the font descriptor corresponding to the font file. Call [OH_Drawing_DestroyFontFullDescriptors()](capi-drawing-text-font-descriptor-h.md#oh_drawing_destroyfontfulldescriptors) to release the pointer when the **OH_Drawing_Array** object is no longer needed. <br>Returns NULL if the font file is not found, the font file path is invalid, the font file does not have the required permission, or the file is not in the font format. |
 
 ### OH_Drawing_GetFontFullDescriptorByIndex()
 
@@ -464,7 +464,7 @@ void OH_Drawing_DestroyFontFullDescriptor(const OH_Drawing_FontFullDescriptor* d
 
 **Description**
 
-Releases the memory occupied by the font descriptor pointer. This function can be used to release the font descriptor pointer obtained by the [OH_Drawing_GetFontFullDescriptorByFullName](capi-drawing-text-font-descriptor-h.md#oh_drawing_getfontfulldescriptorbyfullname) API.
+Releases the memory occupied by the font descriptor pointer. This function can be used to release the font descriptor pointer obtained by the [OH_Drawing_GetFontFullDescriptorByFullName()](capi-drawing-text-font-descriptor-h.md#oh_drawing_getfontfulldescriptorbyfullname) API.
 
 <!--Device-void OH_Drawing_DestroyFontFullDescriptor(const OH_Drawing_FontFullDescriptor* descriptor)--><!--Device-void OH_Drawing_DestroyFontFullDescriptor(const OH_Drawing_FontFullDescriptor* descriptor)-End-->
 
@@ -662,7 +662,7 @@ Obtains the object array attributes of the font descriptor.
 
 | Type | Description |
 | -- | -- |
-| OH_Drawing_Array\* | Array of objects returned, or NULL if the retrieval fails. When id is FULL_DESCRIPTOR_ATTR_O_VARIATION_AXIS, use the [OH_Drawing_DestroyFontVariationAxis](capi-drawing-text-font-descriptor-h.md#oh_drawing_destroyfontvariationaxis) API to release it when it is no longer needed. When id is FULL_DESCRIPTOR_ATTR_O_VARIATION_INSTANCE, use the [OH_Drawing_DestroyFontVariationInstance](capi-drawing-text-font-descriptor-h.md#oh_drawing_destroyfontvariationinstance) API to release it when it is no longer needed. |
+| OH_Drawing_Array\* | Array of objects returned, or NULL if the retrieval fails. When id is FULL_DESCRIPTOR_ATTR_O_VARIATION_AXIS, use the [OH_Drawing_DestroyFontVariationAxis()](capi-drawing-text-font-descriptor-h.md#oh_drawing_destroyfontvariationaxis) API to release it when it is no longer needed. When id is FULL_DESCRIPTOR_ATTR_O_VARIATION_INSTANCE, use the [OH_Drawing_DestroyFontVariationInstance()](capi-drawing-text-font-descriptor-h.md#oh_drawing_destroyfontvariationinstance) API to release it when it is no longer needed. |
 
 ### OH_Drawing_GetFontVariationAxisByIndex()
 
@@ -684,7 +684,7 @@ Obtains the corresponding font variable axis from the font variable axis array b
 
 | Parameter | Description |
 | -- | -- |
-| OH_Drawing_Array\* array | Pointer to the font variation axis array [OH_Drawing_Array](capi-drawing-oh-drawing-array.md), obtained through [OH_Drawing_GetFontFullDescriptorAttributeArray](capi-drawing-text-font-descriptor-h.md#oh_drawing_getfontfulldescriptorattributearray). |
+| OH_Drawing_Array\* array | Pointer to the font variation axis array [OH_Drawing_Array](capi-drawing-oh-drawing-array.md), obtained through [OH_Drawing_GetFontFullDescriptorAttributeArray()](capi-drawing-text-font-descriptor-h.md#oh_drawing_getfontfulldescriptorattributearray). |
 | size_t index | Index of the array, starting from 0. |
 
 **Returns**:
@@ -829,7 +829,7 @@ Obtains the corresponding font variable instance from the font variable instance
 
 | Parameter | Description |
 | -- | -- |
-| OH_Drawing_Array\* array | Pointer to the font variation instance array [OH_Drawing_Array](capi-drawing-oh-drawing-array.md). Obtained through [OH_Drawing_GetFontFullDescriptorAttributeArray](capi-drawing-text-font-descriptor-h.md#oh_drawing_getfontfulldescriptorattributearray). |
+| OH_Drawing_Array\* array | Pointer to the font variation instance array [OH_Drawing_Array](capi-drawing-oh-drawing-array.md). Obtained through [OH_Drawing_GetFontFullDescriptorAttributeArray()](capi-drawing-text-font-descriptor-h.md#oh_drawing_getfontfulldescriptorattributearray). |
 | size_t index | Index of the array, starting from 0. |
 
 **Returns**:
@@ -950,7 +950,7 @@ Obtains the complete font descriptor object based on the font name and type.
 
 | Type | Description |
 | -- | -- |
-| [const OH_Drawing_FontFullDescriptor\*](capi-drawing-oh-drawing-fontfulldescriptor.md) | Returns the pointer to the complete font descriptor object [OH_Drawing_FontFullDescriptor](capi-drawing-oh-drawing-fontfulldescriptor.md). If OH_Drawing_FontFullDescriptor is not required, use the [OH_Drawing_DestroyFontFullDescriptor](capi-drawing-text-font-descriptor-h.md#oh_drawing_destroyfontfulldescriptor) API to release the pointer of the object. |
+| [const OH_Drawing_FontFullDescriptor\*](capi-drawing-oh-drawing-fontfulldescriptor.md) | Returns the pointer to the complete font descriptor object [OH_Drawing_FontFullDescriptor](capi-drawing-oh-drawing-fontfulldescriptor.md). If OH_Drawing_FontFullDescriptor is not required, use the [OH_Drawing_DestroyFontFullDescriptor()](capi-drawing-text-font-descriptor-h.md#oh_drawing_destroyfontfulldescriptor) API to release the pointer of the object. |
 
 ### OH_Drawing_GetFontCountFromFile()
 
@@ -1054,13 +1054,13 @@ Copies the content of the font family mapping table.
 
 **Since**: 26.1.0
 
-**Resource release**: [OH_Drawing_FreeFontFamilyMappings](#oh_drawing_freefontfamilymappings)
+**Resource release**: [OH_Drawing_FreeFontFamilyMappings()](#oh_drawing_freefontfamilymappings)
 
 **Parameters**:
 
 | Parameter | Description |
 | -- | -- |
-| [const OH_Drawing_FontFamilyMapping](capi-drawing-oh-drawing-fontfamilymapping.md) \*\*\*outCopiedMappings | [out] Content of the font family mapping table, populated on success. Call [OH_Drawing_FreeFontFamilyMappings](capi-drawing-text-font-descriptor-h.md#oh_drawing_freefontfamilymappings) to free the memory after use. |
+| [const OH_Drawing_FontFamilyMapping](capi-drawing-oh-drawing-fontfamilymapping.md) \*\*\*outCopiedMappings | [out] Content of the font family mapping table, populated on success. Call [OH_Drawing_FreeFontFamilyMappings()](capi-drawing-text-font-descriptor-h.md#oh_drawing_freefontfamilymappings) to free the memory after use. |
 | uint32_t \*outBorrowedCount | [out] Number of entries in the font family mapping table, populated on success. |
 
 **Returns**:
@@ -1170,7 +1170,7 @@ Obtains the target font family name from a specified font family mapping object 
 | Parameter | Description |
 | -- | -- |
 | [const OH_Drawing_FontFamilyMapping](capi-drawing-oh-drawing-fontfamilymapping.md) \*mapping | [in] Pointer to a single font family mapping object. The pointer cannot be null and must remain valid during the call. The callee does not retain this reference, so the caller does not need to release it after the call. |
-| uint32_t index | [in] Index of the target font family name. The value range is [0, **targetCount** – 1]. You can obtain **targetCount** by calling [OH_Drawing_GetTargetCountFromMapping](capi-drawing-text-font-descriptor-h.md#oh_drawing_gettargetcountfrommapping). |
+| uint32_t index | [in] Index of the target font family name. The value range is [0, **targetCount** – 1]. You can obtain **targetCount** by calling [OH_Drawing_GetTargetCountFromMapping()](capi-drawing-text-font-descriptor-h.md#oh_drawing_gettargetcountfrommapping). |
 | const char \*\*outBorrowedTargetFamily | [out] Target font family name encoded in UTF-8, populated on success. The value of this parameter remains unchanged if the call fails. This parameter cannot be left empty and does not need to be initialized before the call. The string is owned by the **mapping** object and must not be released by the caller. It becomes invalid after the **mapping** object is modified or destroyed. |
 
 **Returns**:

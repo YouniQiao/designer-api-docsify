@@ -52,7 +52,7 @@ Defines APIs for asymmetric key operations.
 | [OH_CryptoPrivKey \*OH_CryptoKeyPair_GetPrivKey(OH_CryptoKeyPair \*keyCtx)](#oh_cryptokeypair_getprivkey) | Obtains the private key from the key pair. |
 | [OH_Crypto_ErrCode OH_CryptoPubKey_Encode(OH_CryptoPubKey \*key, Crypto_EncodingType type, const char \*encodingStandard, Crypto_DataBlob \*out)](#oh_cryptopubkey_encode) | Encodes the public key. |
 | [OH_Crypto_ErrCode OH_CryptoPubKey_GetParam(OH_CryptoPubKey \*key, CryptoAsymKey_ParamType item, Crypto_DataBlob \*value)](#oh_cryptopubkey_getparam) | Obtains the specified parameter of the public key. |
-| [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerator \*ctx, const unsigned char \*password, uint32_t passwordLen)](#oh_cryptoasymkeygenerator_setpassword) | Sets the password of the asymmetric key generator. If you need to use [OH_CryptoAsymKeyGenerator_Convert](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert) to convert the encrypted private key data into a key pair, call this method to set the password. |
+| [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerator \*ctx, const unsigned char \*password, uint32_t passwordLen)](#oh_cryptoasymkeygenerator_setpassword) | Sets the password of the asymmetric key generator. If you need to use [OH_CryptoAsymKeyGenerator_Convert()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert) to convert the encrypted private key data into a key pair, call this method to set the password. |
 | [OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_Create(OH_CryptoPrivKeyEncodingParams \*\*ctx)](#oh_cryptoprivkeyencodingparams_create) | Creates private key encoding parameters. |
 | [OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_SetParam(OH_CryptoPrivKeyEncodingParams \*ctx, CryptoPrivKeyEncoding_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoprivkeyencodingparams_setparam) | Sets private key encoding parameters. |
 | [void OH_CryptoPrivKeyEncodingParams_Destroy(OH_CryptoPrivKeyEncodingParams \*ctx)](#oh_cryptoprivkeyencodingparams_destroy) | Destroys private key encoding parameters. |
@@ -165,7 +165,7 @@ Defines the parameter type for private key encoding.
 | Enum item | Description |
 | -- | -- |
 | CRYPTO_PRIVATE_KEY_ENCODING_PASSWORD_STR = 0 | Password string.<br>**Since**: 20<br><!--Device-CRYPTO_PRIVATE_KEY_ENCODING_PASSWORD_STR = 0--><!--Device-CRYPTO_PRIVATE_KEY_ENCODING_PASSWORD_STR = 0-End--> |
-| CRYPTO_PRIVATE_KEY_ENCODING_SYMMETRIC_CIPHER_STR = 1 | Name of the symmetric encryption algorithm, which is set using [OH_CryptoPrivKeyEncodingParams_SetParam](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_setparam). The options include **DES-EDE3-CBC**, **AES-128-CBC**, **AES-192-CBC**, or **AES-256-CBC**.<br>**Since**: 20<br><!--Device-CRYPTO_PRIVATE_KEY_ENCODING_SYMMETRIC_CIPHER_STR = 1--><!--Device-CRYPTO_PRIVATE_KEY_ENCODING_SYMMETRIC_CIPHER_STR = 1-End--> |
+| CRYPTO_PRIVATE_KEY_ENCODING_SYMMETRIC_CIPHER_STR = 1 | Name of the symmetric encryption algorithm, which is set using [OH_CryptoPrivKeyEncodingParams_SetParam()](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_setparam). The options include **DES-EDE3-CBC**, **AES-128-CBC**, **AES-192-CBC**, or **AES-256-CBC**.<br>**Since**: 20<br><!--Device-CRYPTO_PRIVATE_KEY_ENCODING_SYMMETRIC_CIPHER_STR = 1--><!--Device-CRYPTO_PRIVATE_KEY_ENCODING_SYMMETRIC_CIPHER_STR = 1-End--> |
 
 ### CryptoAsymKeySpec_Type
 
@@ -209,7 +209,7 @@ Creates an asymmetric key generator based on the given algorithm name.
 
 **Since**: 12
 
-**Resource release**: [OH_CryptoAsymKeyGenerator_Destroy](#oh_cryptoasymkeygenerator_destroy)
+**Resource release**: [OH_CryptoAsymKeyGenerator_Destroy()](#oh_cryptoasymkeygenerator_destroy)
 
 **Parameters**:
 
@@ -226,8 +226,8 @@ Creates an asymmetric key generator based on the given algorithm name.
 
 **Reference**:
 
-[OH_CryptoAsymKeyGenerator_Generate](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_generate)
-[OH_CryptoAsymKeyGenerator_Convert](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)
+[OH_CryptoAsymKeyGenerator_Generate()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_generate)
+[OH_CryptoAsymKeyGenerator_Convert()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)
 
 
 ### OH_CryptoAsymKeyGenerator_Generate()
@@ -246,7 +246,7 @@ Generates an asymmetric key pair.
 
 **Since**: 12
 
-**Resource release**: [OH_CryptoKeyPair_Destroy](#oh_cryptokeypair_destroy)
+**Resource release**: [OH_CryptoKeyPair_Destroy()](#oh_cryptokeypair_destroy)
 
 **Parameters**:
 
@@ -277,7 +277,7 @@ Converts asymmetric key data to a key pair.
 
 **Since**: 12
 
-**Resource release**: [OH_CryptoKeyPair_Destroy](#oh_cryptokeypair_destroy)
+**Resource release**: [OH_CryptoKeyPair_Destroy()](#oh_cryptokeypair_destroy)
 
 **Parameters**:
 
@@ -439,7 +439,7 @@ Encodes the public key.
 
 **Since**: 12
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 
@@ -472,7 +472,7 @@ Obtains the specified parameter of the public key.
 
 **Since**: 12
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 
@@ -496,7 +496,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerato
 
 **Description**
 
-Sets the password of the asymmetric key generator. If you need to use [OH_CryptoAsymKeyGenerator_Convert](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert) to convert the encrypted private key data into a key pair, call this method to set the password.
+Sets the password of the asymmetric key generator. If you need to use [OH_CryptoAsymKeyGenerator_Convert()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert) to convert the encrypted private key data into a key pair, call this method to set the password.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerator *ctx, const unsigned char *password, uint32_t passwordLen)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerator *ctx, const unsigned char *password, uint32_t passwordLen)-End-->
 
@@ -534,7 +534,7 @@ Creates private key encoding parameters.
 
 **Since**: 20
 
-**Resource release**: [OH_CryptoPrivKeyEncodingParams_Destroy](#oh_cryptoprivkeyencodingparams_destroy)
+**Resource release**: [OH_CryptoPrivKeyEncodingParams_Destroy()](#oh_cryptoprivkeyencodingparams_destroy)
 
 **Parameters**:
 
@@ -550,7 +550,7 @@ Creates private key encoding parameters.
 
 **Reference**:
 
-[OH_CryptoPrivKeyEncodingParams_SetParam](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_setparam)
+[OH_CryptoPrivKeyEncodingParams_SetParam()](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_setparam)
 
 
 ### OH_CryptoPrivKeyEncodingParams_SetParam()
@@ -621,7 +621,7 @@ Encodes the private key.
 
 **Since**: 20
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 
@@ -655,7 +655,7 @@ Obtains the specified parameter of the private key.
 
 **Since**: 20
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 
@@ -687,7 +687,7 @@ Generates EC common parameter specifications.
 
 **Since**: 20
 
-**Resource release**: [OH_CryptoAsymKeySpec_Destroy](#oh_cryptoasymkeyspec_destroy)
+**Resource release**: [OH_CryptoAsymKeySpec_Destroy()](#oh_cryptoasymkeyspec_destroy)
 
 **Parameters**:
 
@@ -718,7 +718,7 @@ Generates DH common parameter specifications.
 
 **Since**: 20
 
-**Resource release**: [OH_CryptoAsymKeySpec_Destroy](#oh_cryptoasymkeyspec_destroy)
+**Resource release**: [OH_CryptoAsymKeySpec_Destroy()](#oh_cryptoasymkeyspec_destroy)
 
 **Parameters**:
 
@@ -750,7 +750,7 @@ Creates an asymmetric key specification based on the given algorithm name and sp
 
 **Since**: 20
 
-**Resource release**: [OH_CryptoAsymKeySpec_Destroy](#oh_cryptoasymkeyspec_destroy)
+**Resource release**: [OH_CryptoAsymKeySpec_Destroy()](#oh_cryptoasymkeyspec_destroy)
 
 **Parameters**:
 
@@ -841,7 +841,7 @@ Obtains the specified parameter of the asymmetric key specification.
 
 **Since**: 20
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 
@@ -895,7 +895,7 @@ Creates a key generator based on the asymmetric key specification.
 
 **Since**: 20
 
-**Resource release**: [OH_CryptoAsymKeyGeneratorWithSpec_Destroy](#oh_cryptoasymkeygeneratorwithspec_destroy)
+**Resource release**: [OH_CryptoAsymKeyGeneratorWithSpec_Destroy()](#oh_cryptoasymkeygeneratorwithspec_destroy)
 
 **Parameters**:
 
@@ -912,7 +912,7 @@ Creates a key generator based on the asymmetric key specification.
 
 **Reference**:
 
-[OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair](capi-crypto-asym-key-h.md#oh_cryptoasymkeygeneratorwithspec_genkeypair)
+[OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygeneratorwithspec_genkeypair)
 
 
 ### OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair()
@@ -931,7 +931,7 @@ Generates a key pair based on the asymmetric key specification.
 
 **Since**: 20
 
-**Resource release**: [OH_CryptoKeyPair_Destroy](#oh_cryptokeypair_destroy)
+**Resource release**: [OH_CryptoKeyPair_Destroy()](#oh_cryptokeypair_destroy)
 
 **Parameters**:
 
@@ -984,7 +984,7 @@ Creates an elliptic curve point.
 
 **Since**: 20
 
-**Resource release**: [OH_CryptoEcPoint_Destroy](#oh_cryptoecpoint_destroy)
+**Resource release**: [OH_CryptoEcPoint_Destroy()](#oh_cryptoecpoint_destroy)
 
 **Parameters**:
 
@@ -1002,8 +1002,8 @@ Creates an elliptic curve point.
 
 **Reference**:
 
-[OH_CryptoEcPoint_GetCoordinate](capi-crypto-asym-key-h.md#oh_cryptoecpoint_getcoordinate)
-[OH_CryptoEcPoint_SetCoordinate](capi-crypto-asym-key-h.md#oh_cryptoecpoint_setcoordinate)
+[OH_CryptoEcPoint_GetCoordinate()](capi-crypto-asym-key-h.md#oh_cryptoecpoint_getcoordinate)
+[OH_CryptoEcPoint_SetCoordinate()](capi-crypto-asym-key-h.md#oh_cryptoecpoint_setcoordinate)
 
 
 ### OH_CryptoEcPoint_GetCoordinate()
@@ -1022,7 +1022,7 @@ Obtains the X and Y coordinates of an elliptic curve point.
 
 **Since**: 20
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 
@@ -1070,7 +1070,7 @@ Sets the x and y coordinates of the elliptic curve point.
 
 **Reference**:
 
-[OH_CryptoEcPoint_Encode](capi-crypto-asym-key-h.md#oh_cryptoecpoint_encode)
+[OH_CryptoEcPoint_Encode()](capi-crypto-asym-key-h.md#oh_cryptoecpoint_encode)
 
 
 ### OH_CryptoEcPoint_Encode()
@@ -1089,7 +1089,7 @@ Encodes the elliptic curve point to the specified format.
 
 **Since**: 20
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 

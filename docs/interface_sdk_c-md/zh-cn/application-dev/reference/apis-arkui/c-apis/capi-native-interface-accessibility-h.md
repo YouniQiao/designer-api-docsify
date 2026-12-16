@@ -2225,7 +2225,7 @@ int32_t OH_ArkUI_Accessibility_BindExportTree(ArkUI_NodeHandle owner, int64_t bi
 
 **参考：**
 
-[OH_ArkUI_Accessibility_UnbindExportTree](capi-native-interface-accessibility-h.md#oh_arkui_accessibility_unbindexporttree)
+[OH_ArkUI_Accessibility_UnbindExportTree()](capi-native-interface-accessibility-h.md#oh_arkui_accessibility_unbindexporttree)
 
 
 ### OH_ArkUI_Accessibility_UnbindExportTree()
@@ -2289,7 +2289,7 @@ int32_t OH_ArkUI_Accessibility_RegisterAccessibilityHoverEventHandler(ArkUI_Node
 
 **参考：**
 
-[OH_ArkUI_Accessibility_UnregisterAccessibilityHoverEventHandler](capi-native-interface-accessibility-h.md#oh_arkui_accessibility_unregisteraccessibilityhovereventhandler)
+[OH_ArkUI_Accessibility_UnregisterAccessibilityHoverEventHandler()](capi-native-interface-accessibility-h.md#oh_arkui_accessibility_unregisteraccessibilityhovereventhandler)
 
 
 ### OH_ArkUI_Accessibility_UnregisterAccessibilityHoverEventHandler()
@@ -2322,7 +2322,7 @@ int32_t OH_ArkUI_Accessibility_UnregisterAccessibilityHoverEventHandler(ArkUI_No
 
 **参考：**
 
-[OH_ArkUI_Accessibility_RegisterAccessibilityHoverEventHandler](capi-native-interface-accessibility-h.md#oh_arkui_accessibility_registeraccessibilityhovereventhandler)
+[OH_ArkUI_Accessibility_RegisterAccessibilityHoverEventHandler()](capi-native-interface-accessibility-h.md#oh_arkui_accessibility_registeraccessibilityhovereventhandler)
 
 
 

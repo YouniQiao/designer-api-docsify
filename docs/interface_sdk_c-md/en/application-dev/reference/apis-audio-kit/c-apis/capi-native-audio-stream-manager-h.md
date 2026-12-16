@@ -86,7 +86,7 @@ Gets the mode of direct playback available for a given audio format with current
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*audioStreamManager | the [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) handle provided by [OH_AudioManager_GetAudioStreamManager](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager). |
+| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*audioStreamManager | the [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) handle provided by [OH_AudioManager_GetAudioStreamManager()](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager). |
 | [OH_AudioStreamInfo](capi-ohaudio-oh-audiostreaminfo.md) \*streamInfo | the [OH_AudioStreamInfo](capi-ohaudio-oh-audiostreaminfo.md). |
 | [OH_AudioStream_Usage](capi-native-audiostream-base-h.md#oh_audiostream_usage) usage | the [OH_AudioStream_Usage](capi-native-audiostream-base-h.md#oh_audiostream_usage). |
 | [OH_AudioStream_DirectPlaybackMode](capi-native-audiostream-base-h.md#oh_audiostream_directplaybackmode) \*directPlaybackMode | the [OH_AudioStream_DirectPlaybackMode](capi-native-audiostream-base-h.md#oh_audiostream_directplaybackmode) pointer to a variable which receives the result. |
@@ -117,7 +117,7 @@ Query whether acoustic echo canceler is supported by input source.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | The [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) handle provided by [OH_AudioManager_GetAudioStreamManager](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager). |
+| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | The [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) handle provided by [OH_AudioManager_GetAudioStreamManager()](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager). |
 | [OH_AudioStream_SourceType](capi-native-audiostream-base-h.md#oh_audiostream_sourcetype) sourceType | Related source type. |
 | bool \*supported | Pointer to get the result. |
 
@@ -147,7 +147,7 @@ Return if fast playback is supported for the specific audio stream info and usag
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) handle provided by [OH_AudioManager_GetAudioStreamManager](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager). |
+| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) handle provided by [OH_AudioManager_GetAudioStreamManager()](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager). |
 | [OH_AudioStreamInfo](capi-ohaudio-oh-audiostreaminfo.md) \*streamInfo | reference of stream info structure to describe basic audio format. |
 | [OH_AudioStream_Usage](capi-native-audiostream-base-h.md#oh_audiostream_usage) usage | stream usage type used to decide the audio device and pipe type selection result. |
 
@@ -177,7 +177,7 @@ Return if fast recording is supported for the specific audio stream info and sou
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) handle provided by [OH_AudioManager_GetAudioStreamManager](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager). |
+| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) handle provided by [OH_AudioManager_GetAudioStreamManager()](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager). |
 | [OH_AudioStreamInfo](capi-ohaudio-oh-audiostreaminfo.md) \*streamInfo | reference of stream info structure to describe basic audio format. |
 | [OH_AudioStream_SourceType](capi-native-audiostream-base-h.md#oh_audiostream_sourcetype) source | stream source type used to decide the audio device and pipe type selection result. |
 
@@ -207,7 +207,7 @@ This API is used to query whether the current device supports ultra-low latency 
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [in] Handle of the audio stream manager. Obtain the handle through [OH_AudioManager_GetAudioStreamManager](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager). |
+| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [in] Handle of the audio stream manager. Obtain the handle through [OH_AudioManager_GetAudioStreamManager()](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager). |
 | [OH_AudioStreamInfo](capi-ohaudio-oh-audiostreaminfo.md) \*streamInfo | [in] Pointer to audio stream information. |
 | [OH_AudioStream_Usage](capi-native-audiostream-base-h.md#oh_audiostream_usage) usage | [in] Audio stream usage scenario. |
 | bool \*supported | [out] indicates the variable indicating whether the ultra-low latency playback result is supported. Only if the function returns [AUDIOCOMMON_RESULT_SUCCESS](capi-native-audio-common-h.md#oh_audiocommon_result): This parameter is valid. The value true indicates that this parameter is supported, and the value false indicates that this parameter is not supported. |
@@ -238,7 +238,7 @@ This API is used to query whether the current device supports ultra-low latency 
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [in] Handle of the audio stream manager. Obtain the handle through [OH_AudioManager_GetAudioStreamManager](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager). |
+| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [in] Handle of the audio stream manager. Obtain the handle through [OH_AudioManager_GetAudioStreamManager()](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager). |
 | [OH_AudioStreamInfo](capi-ohaudio-oh-audiostreaminfo.md) \*streamInfo | [in] Pointer to audio stream information. |
 | [OH_AudioStream_SourceType](capi-native-audiostream-base-h.md#oh_audiostream_sourcetype) source | [in] Audio stream usage scenario. |
 | bool \*supported | [out] indicates whether to receive the result of ultra-low-latency recording. Only if the function returns [AUDIOCOMMON_RESULT_SUCCESS](capi-native-audio-common-h.md#oh_audiocommon_result): This parameter is valid. The value true indicates that this parameter is supported, and the value false indicates that this parameter is not supported. |
@@ -269,7 +269,7 @@ Return if the system recording enables intelligent noise reduction for current d
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) handle provided by [OH_AudioManager_GetAudioStreamManager](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager). |
+| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) handle provided by [OH_AudioManager_GetAudioStreamManager()](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager). |
 | [OH_AudioStream_SourceType](capi-native-audiostream-base-h.md#oh_audiostream_sourcetype) source | stream source type used to decide the audio device and pipe type selection result. |
 
 **Returns**:
@@ -298,7 +298,7 @@ Returns if multichannel playback is supported for the specific audio stream info
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) handle provided by [OH_AudioManager_GetAudioStreamManager](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager). |
+| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) handle provided by [OH_AudioManager_GetAudioStreamManager()](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager). |
 | [OH_AudioStreamInfo](capi-ohaudio-oh-audiostreaminfo.md) \*streamInfo | reference of stream info structure to describe basic audio format. |
 | [OH_AudioStream_Usage](capi-native-audiostream-base-h.md#oh_audiostream_usage) usage | stream usage type used to decide the audio device and pipe type selection result. |
 
@@ -328,7 +328,7 @@ Returns if direct playback is supported for the specific audio stream info and u
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) handle provided by [OH_AudioManager_GetAudioStreamManager](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager). |
+| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) handle provided by [OH_AudioManager_GetAudioStreamManager()](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager). |
 | [OH_AudioStreamInfo](capi-ohaudio-oh-audiostreaminfo.md) \*streamInfo | reference of stream info structure to describe basic audio format. |
 | [OH_AudioStream_Usage](capi-native-audiostream-base-h.md#oh_audiostream_usage) usage | stream usage type used to decide the audio device and pipe type selection result. |
 
@@ -358,7 +358,7 @@ Returns if offload playback is supported for the specific audio stream info and 
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) handle provided by [OH_AudioManager_GetAudioStreamManager](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager). |
+| [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) \*streamManager | [OH_AudioStreamManager](capi-ohaudio-oh-audiostreammanager.md) handle provided by [OH_AudioManager_GetAudioStreamManager()](capi-native-audio-stream-manager-h.md#oh_audiomanager_getaudiostreammanager). |
 | [OH_AudioStreamInfo](capi-ohaudio-oh-audiostreaminfo.md) \*streamInfo | reference of stream info structure to describe basic audio format. |
 | [OH_AudioStream_Usage](capi-native-audiostream-base-h.md#oh_audiostream_usage) usage | stream usage type used to decide the audio device and pipe type selection result. |
 

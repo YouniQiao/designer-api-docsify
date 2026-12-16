@@ -30,24 +30,24 @@ Declares the queue interfaces in C.
 
 | Name | Description |
 | -- | -- |
-| [FFRT_C_API int ffrt_queue_attr_init(ffrt_queue_attr_t\* attr)](#ffrt_queue_attr_init) | Initializes a queue attribute.<br> The queue attribute must later be destroyed by [ffrt_queue_attr_destroy](capi-queue-h.md#ffrt_queue_attr_destroy). |
-| [FFRT_C_API void ffrt_queue_attr_destroy(ffrt_queue_attr_t\* attr)](#ffrt_queue_attr_destroy) | Destroys a queue attribute.<br> The queue attribute must have been initialized by [ffrt_queue_attr_init](capi-queue-h.md#ffrt_queue_attr_init). |
+| [FFRT_C_API int ffrt_queue_attr_init(ffrt_queue_attr_t\* attr)](#ffrt_queue_attr_init) | Initializes a queue attribute.<br> The queue attribute must later be destroyed by [ffrt_queue_attr_destroy()](capi-queue-h.md#ffrt_queue_attr_destroy). |
+| [FFRT_C_API void ffrt_queue_attr_destroy(ffrt_queue_attr_t\* attr)](#ffrt_queue_attr_destroy) | Destroys a queue attribute.<br> The queue attribute must have been initialized by [ffrt_queue_attr_init()](capi-queue-h.md#ffrt_queue_attr_init). |
 | [FFRT_C_API void ffrt_queue_attr_set_qos(ffrt_queue_attr_t\* attr, ffrt_qos_t qos)](#ffrt_queue_attr_set_qos) | Sets the QoS for a queue attribute. |
 | [FFRT_C_API ffrt_qos_t ffrt_queue_attr_get_qos(const ffrt_queue_attr_t\* attr)](#ffrt_queue_attr_get_qos) | Gets the QoS of a queue attribute. |
 | [FFRT_C_API void ffrt_queue_attr_set_timeout(ffrt_queue_attr_t\* attr, uint64_t timeout_us)](#ffrt_queue_attr_set_timeout) | Sets the execution timeout of a queue attribute. |
 | [FFRT_C_API uint64_t ffrt_queue_attr_get_timeout(const ffrt_queue_attr_t\* attr)](#ffrt_queue_attr_get_timeout) | Gets the execution timeout of a queue attribute. |
-| [FFRT_C_API void ffrt_queue_attr_set_callback(ffrt_queue_attr_t\* attr, ffrt_function_header_t\* f)](#ffrt_queue_attr_set_callback) | Sets the timeout callback of a queue attribute.<br> The callback is triggered when a task in the queue runs longer than the timeout duration set by [ffrt_queue_attr_set_timeout](capi-queue-h.md#ffrt_queue_attr_set_timeout). |
+| [FFRT_C_API void ffrt_queue_attr_set_callback(ffrt_queue_attr_t\* attr, ffrt_function_header_t\* f)](#ffrt_queue_attr_set_callback) | Sets the timeout callback of a queue attribute.<br> The callback is triggered when a task in the queue runs longer than the timeout duration set by [ffrt_queue_attr_set_timeout()](capi-queue-h.md#ffrt_queue_attr_set_timeout). |
 | [FFRT_C_API ffrt_function_header_t\* ffrt_queue_attr_get_callback(const ffrt_queue_attr_t\* attr)](#ffrt_queue_attr_get_callback) | Gets the timeout callback of a queue attribute. |
 | [FFRT_C_API void ffrt_queue_attr_set_max_concurrency(ffrt_queue_attr_t\* attr, const int max_concurrency)](#ffrt_queue_attr_set_max_concurrency) | Sets the max concurrency of a concurrent queue attribute. |
 | [FFRT_C_API int ffrt_queue_attr_get_max_concurrency(const ffrt_queue_attr_t\* attr)](#ffrt_queue_attr_get_max_concurrency) | Gets the max concurrency of a concurrent queue attribute. |
 | [FFRT_C_API void ffrt_queue_attr_set_thread_mode(ffrt_queue_attr_t\* attr, bool mode)](#ffrt_queue_attr_set_thread_mode) | Sets the execution mode of a queue attribute.<br> This interface specifies whether tasks in the queue are executed in coroutine mode or thread mode. By default, tasks are executed in coroutine mode. Set mode to `true` to enable thread-based execution. |
 | [FFRT_C_API bool ffrt_queue_attr_get_thread_mode(const ffrt_queue_attr_t\* attr)](#ffrt_queue_attr_get_thread_mode) | Gets the execution mode of a queue attribute. |
-| [FFRT_C_API ffrt_queue_t ffrt_queue_create(ffrt_queue_type_t type, const char\* name, const ffrt_queue_attr_t\* attr)](#ffrt_queue_create) | Creates a queue.<br> The queue must later be destroyed by [ffrt_queue_destroy](capi-queue-h.md#ffrt_queue_destroy) when no longer needed. |
-| [FFRT_C_API void ffrt_queue_destroy(ffrt_queue_t queue)](#ffrt_queue_destroy) | Destroys a queue.<br> The queue must have been created by [ffrt_queue_create](capi-queue-h.md#ffrt_queue_create). Destruction cancels tasks that have not yet started and blocks until any currently executing tasks complete. |
+| [FFRT_C_API ffrt_queue_t ffrt_queue_create(ffrt_queue_type_t type, const char\* name, const ffrt_queue_attr_t\* attr)](#ffrt_queue_create) | Creates a queue.<br> The queue must later be destroyed by [ffrt_queue_destroy()](capi-queue-h.md#ffrt_queue_destroy) when no longer needed. |
+| [FFRT_C_API void ffrt_queue_destroy(ffrt_queue_t queue)](#ffrt_queue_destroy) | Destroys a queue.<br> The queue must have been created by [ffrt_queue_create()](capi-queue-h.md#ffrt_queue_create). Destruction cancels tasks that have not yet started and blocks until any currently executing tasks complete. |
 | [FFRT_C_API void ffrt_queue_submit(ffrt_queue_t queue, ffrt_function_header_t\* f, const ffrt_task_attr_t\* attr)](#ffrt_queue_submit) | Submits a task to a queue. |
 | [FFRT_C_API ffrt_task_handle_t ffrt_queue_submit_h(ffrt_queue_t queue, ffrt_function_header_t\* f, const ffrt_task_attr_t\* attr)](#ffrt_queue_submit_h) | Submits a task to the queue, and obtains a task handle. |
-| [FFRT_C_API void ffrt_queue_submit_f(ffrt_queue_t queue, ffrt_function_t func, void\* arg, const ffrt_task_attr_t\* attr)](#ffrt_queue_submit_f) | Submits a task to a queue, simplified from the [ffrt_queue_submit](capi-queue-h.md#ffrt_queue_submit) interface.<br> This interface wraps the provided task function and its argument into a task wrapper designed for queue submission (`ffrt_function_kind_queue`). During wrapper creation, the task destroy callback (after_func), which is intended to handle any post-execution cleanup, is set to NULL, thus omitting any additional cleanup actions. The resulting task wrapper is then submitted to the specified queue via the [ffrt_queue_submit](capi-queue-h.md#ffrt_queue_submit) interface. |
-| [FFRT_C_API ffrt_task_handle_t ffrt_queue_submit_h_f(ffrt_queue_t queue, ffrt_function_t func, void\* arg, const ffrt_task_attr_t\* attr)](#ffrt_queue_submit_h_f) | Submits a task to a queue, and obtains a handle, simplified from the [ffrt_queue_submit_h](capi-queue-h.md#ffrt_queue_submit_h) interface.<br> This interface wraps the provided task function and its argument into a task wrapper designed for queue submission (`ffrt_function_kind_queue`). During wrapper creation, the task destroy callback (after_func), which is intended to handle any post-execution cleanup, is set to NULL, thus omitting any additional cleanup actions. The resulting task wrapper is then submitted to the specified queue via the [ffrt_queue_submit_h](capi-queue-h.md#ffrt_queue_submit_h) interface. |
+| [FFRT_C_API void ffrt_queue_submit_f(ffrt_queue_t queue, ffrt_function_t func, void\* arg, const ffrt_task_attr_t\* attr)](#ffrt_queue_submit_f) | Submits a task to a queue, simplified from the [ffrt_queue_submit()](capi-queue-h.md#ffrt_queue_submit) interface.<br> This interface wraps the provided task function and its argument into a task wrapper designed for queue submission (`ffrt_function_kind_queue`). During wrapper creation, the task destroy callback (after_func), which is intended to handle any post-execution cleanup, is set to NULL, thus omitting any additional cleanup actions. The resulting task wrapper is then submitted to the specified queue via the [ffrt_queue_submit()](capi-queue-h.md#ffrt_queue_submit) interface. |
+| [FFRT_C_API ffrt_task_handle_t ffrt_queue_submit_h_f(ffrt_queue_t queue, ffrt_function_t func, void\* arg, const ffrt_task_attr_t\* attr)](#ffrt_queue_submit_h_f) | Submits a task to a queue, and obtains a handle, simplified from the [ffrt_queue_submit_h()](capi-queue-h.md#ffrt_queue_submit_h) interface.<br> This interface wraps the provided task function and its argument into a task wrapper designed for queue submission (`ffrt_function_kind_queue`). During wrapper creation, the task destroy callback (after_func), which is intended to handle any post-execution cleanup, is set to NULL, thus omitting any additional cleanup actions. The resulting task wrapper is then submitted to the specified queue via the [ffrt_queue_submit_h()](capi-queue-h.md#ffrt_queue_submit_h) interface. |
 | [FFRT_C_API void ffrt_queue_wait(ffrt_task_handle_t handle)](#ffrt_queue_wait) | Waits until a task in the queue is complete. |
 | [FFRT_C_API int ffrt_queue_cancel(ffrt_task_handle_t handle)](#ffrt_queue_cancel) | Cancels a task in the queue.<br> Tasks that have already started executing cannot be canceled. |
 | [FFRT_C_API ffrt_queue_t ffrt_get_main_queue(void)](#ffrt_get_main_queue) | Gets the application main thread queue. |
@@ -94,7 +94,7 @@ FFRT_C_API int ffrt_queue_attr_init(ffrt_queue_attr_t* attr)
 
 **Description**
 
-Initializes a queue attribute.<br> The queue attribute must later be destroyed by [ffrt_queue_attr_destroy](capi-queue-h.md#ffrt_queue_attr_destroy).
+Initializes a queue attribute.<br> The queue attribute must later be destroyed by [ffrt_queue_attr_destroy()](capi-queue-h.md#ffrt_queue_attr_destroy).
 
 <!--Device-FFRT_C_API int ffrt_queue_attr_init(ffrt_queue_attr_t* attr)--><!--Device-FFRT_C_API int ffrt_queue_attr_init(ffrt_queue_attr_t* attr)-End-->
 
@@ -122,7 +122,7 @@ FFRT_C_API void ffrt_queue_attr_destroy(ffrt_queue_attr_t* attr)
 
 **Description**
 
-Destroys a queue attribute.<br> The queue attribute must have been initialized by [ffrt_queue_attr_init](capi-queue-h.md#ffrt_queue_attr_init).
+Destroys a queue attribute.<br> The queue attribute must have been initialized by [ffrt_queue_attr_init()](capi-queue-h.md#ffrt_queue_attr_init).
 
 <!--Device-FFRT_C_API void ffrt_queue_attr_destroy(ffrt_queue_attr_t* attr)--><!--Device-FFRT_C_API void ffrt_queue_attr_destroy(ffrt_queue_attr_t* attr)-End-->
 
@@ -246,7 +246,7 @@ FFRT_C_API void ffrt_queue_attr_set_callback(ffrt_queue_attr_t* attr, ffrt_funct
 
 **Description**
 
-Sets the timeout callback of a queue attribute.<br> The callback is triggered when a task in the queue runs longer than the timeout duration set by [ffrt_queue_attr_set_timeout](capi-queue-h.md#ffrt_queue_attr_set_timeout).
+Sets the timeout callback of a queue attribute.<br> The callback is triggered when a task in the queue runs longer than the timeout duration set by [ffrt_queue_attr_set_timeout()](capi-queue-h.md#ffrt_queue_attr_set_timeout).
 
 <!--Device-FFRT_C_API void ffrt_queue_attr_set_callback(ffrt_queue_attr_t* attr, ffrt_function_header_t* f)--><!--Device-FFRT_C_API void ffrt_queue_attr_set_callback(ffrt_queue_attr_t* attr, ffrt_function_header_t* f)-End-->
 
@@ -399,7 +399,7 @@ FFRT_C_API ffrt_queue_t ffrt_queue_create(ffrt_queue_type_t type, const char* na
 
 **Description**
 
-Creates a queue.<br> The queue must later be destroyed by [ffrt_queue_destroy](capi-queue-h.md#ffrt_queue_destroy) when no longer needed.
+Creates a queue.<br> The queue must later be destroyed by [ffrt_queue_destroy()](capi-queue-h.md#ffrt_queue_destroy) when no longer needed.
 
 <!--Device-FFRT_C_API ffrt_queue_t ffrt_queue_create(ffrt_queue_type_t type, const char* name, const ffrt_queue_attr_t* attr)--><!--Device-FFRT_C_API ffrt_queue_t ffrt_queue_create(ffrt_queue_type_t type, const char* name, const ffrt_queue_attr_t* attr)-End-->
 
@@ -429,7 +429,7 @@ FFRT_C_API void ffrt_queue_destroy(ffrt_queue_t queue)
 
 **Description**
 
-Destroys a queue.<br> The queue must have been created by [ffrt_queue_create](capi-queue-h.md#ffrt_queue_create). Destruction cancels tasks that have not yet started and blocks until any currently executing tasks complete.
+Destroys a queue.<br> The queue must have been created by [ffrt_queue_create()](capi-queue-h.md#ffrt_queue_create). Destruction cancels tasks that have not yet started and blocks until any currently executing tasks complete.
 
 <!--Device-FFRT_C_API void ffrt_queue_destroy(ffrt_queue_t queue)--><!--Device-FFRT_C_API void ffrt_queue_destroy(ffrt_queue_t queue)-End-->
 
@@ -469,7 +469,7 @@ Submits a task to a queue.
 
 **Reference**:
 
-[ffrt_queue_submit_h](capi-queue-h.md#ffrt_queue_submit_h)
+[ffrt_queue_submit_h()](capi-queue-h.md#ffrt_queue_submit_h)
 
 
 ### ffrt_queue_submit_h()
@@ -504,7 +504,7 @@ Submits a task to the queue, and obtains a task handle.
 
 **Reference**:
 
-[ffrt_queue_submit](capi-queue-h.md#ffrt_queue_submit)
+[ffrt_queue_submit()](capi-queue-h.md#ffrt_queue_submit)
 
 
 ### ffrt_queue_submit_f()
@@ -515,7 +515,7 @@ FFRT_C_API void ffrt_queue_submit_f(ffrt_queue_t queue, ffrt_function_t func, vo
 
 **Description**
 
-Submits a task to a queue, simplified from the [ffrt_queue_submit](capi-queue-h.md#ffrt_queue_submit) interface.<br> This interface wraps the provided task function and its argument into a task wrapper designed for queue submission (`ffrt_function_kind_queue`). During wrapper creation, the task destroy callback (after_func), which is intended to handle any post-execution cleanup, is set to NULL, thus omitting any additional cleanup actions. The resulting task wrapper is then submitted to the specified queue via the [ffrt_queue_submit](capi-queue-h.md#ffrt_queue_submit) interface.
+Submits a task to a queue, simplified from the [ffrt_queue_submit()](capi-queue-h.md#ffrt_queue_submit) interface.<br> This interface wraps the provided task function and its argument into a task wrapper designed for queue submission (`ffrt_function_kind_queue`). During wrapper creation, the task destroy callback (after_func), which is intended to handle any post-execution cleanup, is set to NULL, thus omitting any additional cleanup actions. The resulting task wrapper is then submitted to the specified queue via the [ffrt_queue_submit()](capi-queue-h.md#ffrt_queue_submit) interface.
 
 <!--Device-FFRT_C_API void ffrt_queue_submit_f(ffrt_queue_t queue, ffrt_function_t func, void* arg, const ffrt_task_attr_t* attr)--><!--Device-FFRT_C_API void ffrt_queue_submit_f(ffrt_queue_t queue, ffrt_function_t func, void* arg, const ffrt_task_attr_t* attr)-End-->
 
@@ -534,7 +534,7 @@ Submits a task to a queue, simplified from the [ffrt_queue_submit](capi-queue-h.
 
 **Reference**:
 
-[ffrt_queue_submit](capi-queue-h.md#ffrt_queue_submit)
+[ffrt_queue_submit()](capi-queue-h.md#ffrt_queue_submit)
 
 
 ### ffrt_queue_submit_h_f()
@@ -545,7 +545,7 @@ FFRT_C_API ffrt_task_handle_t ffrt_queue_submit_h_f(ffrt_queue_t queue, ffrt_fun
 
 **Description**
 
-Submits a task to a queue, and obtains a handle, simplified from the [ffrt_queue_submit_h](capi-queue-h.md#ffrt_queue_submit_h) interface.<br> This interface wraps the provided task function and its argument into a task wrapper designed for queue submission (`ffrt_function_kind_queue`). During wrapper creation, the task destroy callback (after_func), which is intended to handle any post-execution cleanup, is set to NULL, thus omitting any additional cleanup actions. The resulting task wrapper is then submitted to the specified queue via the [ffrt_queue_submit_h](capi-queue-h.md#ffrt_queue_submit_h) interface.
+Submits a task to a queue, and obtains a handle, simplified from the [ffrt_queue_submit_h()](capi-queue-h.md#ffrt_queue_submit_h) interface.<br> This interface wraps the provided task function and its argument into a task wrapper designed for queue submission (`ffrt_function_kind_queue`). During wrapper creation, the task destroy callback (after_func), which is intended to handle any post-execution cleanup, is set to NULL, thus omitting any additional cleanup actions. The resulting task wrapper is then submitted to the specified queue via the [ffrt_queue_submit_h()](capi-queue-h.md#ffrt_queue_submit_h) interface.
 
 <!--Device-FFRT_C_API ffrt_task_handle_t ffrt_queue_submit_h_f(ffrt_queue_t queue, ffrt_function_t func, void* arg, const ffrt_task_attr_t* attr)--><!--Device-FFRT_C_API ffrt_task_handle_t ffrt_queue_submit_h_f(ffrt_queue_t queue, ffrt_function_t func, void* arg, const ffrt_task_attr_t* attr)-End-->
 
@@ -570,7 +570,7 @@ Submits a task to a queue, and obtains a handle, simplified from the [ffrt_queue
 
 **Reference**:
 
-[ffrt_queue_submit_h](capi-queue-h.md#ffrt_queue_submit_h)
+[ffrt_queue_submit_h()](capi-queue-h.md#ffrt_queue_submit_h)
 
 
 ### ffrt_queue_wait()

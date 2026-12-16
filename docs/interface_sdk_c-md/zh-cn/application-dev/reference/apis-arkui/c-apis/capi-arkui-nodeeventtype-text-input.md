@@ -144,7 +144,7 @@ NODE_TEXT_INPUT_ON_WILL_INSERT = 7009
 
 **描述：**
 
-定义在将要输入时，触发回调的枚举值。<br> 事件回调发生时，事件参数为[ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md)。 通过[OH_ArkUI_NodeEvent_GetNumberValue](capi-native-node-h.md#oh_arkui_nodeevent_getnumbervalue)获取到index为0的value.f32：插入的值的位置信息。 通过[OH_ArkUI_NodeEvent_GetStringValue](capi-native-node-h.md#oh_arkui_nodeevent_getstringvalue)获取到index为0的buffer字符串：插入的值。
+定义在将要输入时，触发回调的枚举值。<br> 事件回调发生时，事件参数为[ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md)。 通过[OH_ArkUI_NodeEvent_GetNumberValue()](capi-native-node-h.md#oh_arkui_nodeevent_getnumbervalue)获取到index为0的value.f32：插入的值的位置信息。 通过[OH_ArkUI_NodeEvent_GetStringValue()](capi-native-node-h.md#oh_arkui_nodeevent_getstringvalue)获取到index为0的buffer字符串：插入的值。
 
 <!--Device-NODE_TEXT_INPUT_ON_WILL_INSERT = 7009--><!--Device-NODE_TEXT_INPUT_ON_WILL_INSERT = 7009-End-->
 
@@ -158,7 +158,7 @@ NODE_TEXT_INPUT_ON_DID_INSERT = 7010
 
 **描述：**
 
-定义在输入完成时，触发回调的枚举值。<br> 事件回调发生时，事件参数为[ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md)。 通过[OH_ArkUI_NodeEvent_GetNumberValue](capi-native-node-h.md#oh_arkui_nodeevent_getnumbervalue)获取到index为0的value.f32：插入的值的位置信息。 通过[OH_ArkUI_NodeEvent_GetStringValue](capi-native-node-h.md#oh_arkui_nodeevent_getstringvalue)获取到index为0的buffer字符串：插入的值。
+定义在输入完成时，触发回调的枚举值。<br> 事件回调发生时，事件参数为[ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md)。 通过[OH_ArkUI_NodeEvent_GetNumberValue()](capi-native-node-h.md#oh_arkui_nodeevent_getnumbervalue)获取到index为0的value.f32：插入的值的位置信息。 通过[OH_ArkUI_NodeEvent_GetStringValue()](capi-native-node-h.md#oh_arkui_nodeevent_getstringvalue)获取到index为0的buffer字符串：插入的值。
 
 <!--Device-NODE_TEXT_INPUT_ON_DID_INSERT = 7010--><!--Device-NODE_TEXT_INPUT_ON_DID_INSERT = 7010-End-->
 
@@ -172,7 +172,7 @@ NODE_TEXT_INPUT_ON_WILL_DELETE = 7011
 
 **描述：**
 
-定义在将要删除时，触发回调的枚举值。<br> 事件回调发生时，事件参数为[ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md)。 通过[OH_ArkUI_NodeEvent_GetNumberValue](capi-native-node-h.md#oh_arkui_nodeevent_getnumbervalue)获取到index为0的value.f32：删除的值的位置信息。 通过[OH_ArkUI_NodeEvent_GetNumberValue](capi-native-node-h.md#oh_arkui_nodeevent_getnumbervalue)获取到index为1的value.i32：删除值的方向，0为向后删除，1为向前删除。 通过[OH_ArkUI_NodeEvent_GetStringValue](capi-native-node-h.md#oh_arkui_nodeevent_getstringvalue)获取到index为0的buffer字符串：删除的值。
+定义在将要删除时，触发回调的枚举值。<br> 事件回调发生时，事件参数为[ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md)。 通过[OH_ArkUI_NodeEvent_GetNumberValue()](capi-native-node-h.md#oh_arkui_nodeevent_getnumbervalue)获取到index为0的value.f32：删除的值的位置信息。 通过[OH_ArkUI_NodeEvent_GetNumberValue()](capi-native-node-h.md#oh_arkui_nodeevent_getnumbervalue)获取到index为1的value.i32：删除值的方向，0为向后删除，1为向前删除。 通过[OH_ArkUI_NodeEvent_GetStringValue()](capi-native-node-h.md#oh_arkui_nodeevent_getstringvalue)获取到index为0的buffer字符串：删除的值。
 
 <!--Device-NODE_TEXT_INPUT_ON_WILL_DELETE = 7011--><!--Device-NODE_TEXT_INPUT_ON_WILL_DELETE = 7011-End-->
 
@@ -186,7 +186,7 @@ NODE_TEXT_INPUT_ON_DID_DELETE = 7012
 
 **描述：**
 
-定义在删除完成时，触发回调的枚举值。<br> 事件回调发生时，事件参数为[ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md)。 通过[OH_ArkUI_NodeEvent_GetNumberValue](capi-native-node-h.md#oh_arkui_nodeevent_getnumbervalue)获取到index为0的value.f32：删除的值的位置信息。 通过[OH_ArkUI_NodeEvent_GetNumberValue](capi-native-node-h.md#oh_arkui_nodeevent_getnumbervalue)获取到index为1的value.i32：删除值的方向，0为向后删除，1为向前删除。 通过[OH_ArkUI_NodeEvent_GetStringValue](capi-native-node-h.md#oh_arkui_nodeevent_getstringvalue)获取到index为0的buffer字符串：删除的值。
+定义在删除完成时，触发回调的枚举值。<br> 事件回调发生时，事件参数为[ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md)。 通过[OH_ArkUI_NodeEvent_GetNumberValue()](capi-native-node-h.md#oh_arkui_nodeevent_getnumbervalue)获取到index为0的value.f32：删除的值的位置信息。 通过[OH_ArkUI_NodeEvent_GetNumberValue()](capi-native-node-h.md#oh_arkui_nodeevent_getnumbervalue)获取到index为1的value.i32：删除值的方向，0为向后删除，1为向前删除。 通过[OH_ArkUI_NodeEvent_GetStringValue()](capi-native-node-h.md#oh_arkui_nodeevent_getstringvalue)获取到index为0的buffer字符串：删除的值。
 
 <!--Device-NODE_TEXT_INPUT_ON_DID_DELETE = 7012--><!--Device-NODE_TEXT_INPUT_ON_DID_DELETE = 7012-End-->
 
@@ -382,7 +382,7 @@ NODE_TEXT_AREA_ON_WILL_INSERT = 8008
 
 **描述：**
 
-定义在将要输入时，触发回调的枚举值。<br> 事件回调发生时，事件参数为[ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md)。 通过[OH_ArkUI_NodeEvent_GetNumberValue](capi-native-node-h.md#oh_arkui_nodeevent_getnumbervalue)获取到index为0的value.f32：插入的值的位置信息。 通过[OH_ArkUI_NodeEvent_GetStringValue](capi-native-node-h.md#oh_arkui_nodeevent_getstringvalue)获取到index为0的buffer字符串：插入的值。
+定义在将要输入时，触发回调的枚举值。<br> 事件回调发生时，事件参数为[ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md)。 通过[OH_ArkUI_NodeEvent_GetNumberValue()](capi-native-node-h.md#oh_arkui_nodeevent_getnumbervalue)获取到index为0的value.f32：插入的值的位置信息。 通过[OH_ArkUI_NodeEvent_GetStringValue()](capi-native-node-h.md#oh_arkui_nodeevent_getstringvalue)获取到index为0的buffer字符串：插入的值。
 
 <!--Device-NODE_TEXT_AREA_ON_WILL_INSERT = 8008--><!--Device-NODE_TEXT_AREA_ON_WILL_INSERT = 8008-End-->
 
@@ -396,7 +396,7 @@ NODE_TEXT_AREA_ON_DID_INSERT = 8009
 
 **描述：**
 
-定义在输入完成时，触发回调的枚举值。<br> 事件回调发生时，事件参数为[ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md)。 通过[OH_ArkUI_NodeEvent_GetNumberValue](capi-native-node-h.md#oh_arkui_nodeevent_getnumbervalue)获取到index为0的value.f32：插入的值的位置信息。 通过[OH_ArkUI_NodeEvent_GetStringValue](capi-native-node-h.md#oh_arkui_nodeevent_getstringvalue)获取到index为0的buffer字符串：插入的值。
+定义在输入完成时，触发回调的枚举值。<br> 事件回调发生时，事件参数为[ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md)。 通过[OH_ArkUI_NodeEvent_GetNumberValue()](capi-native-node-h.md#oh_arkui_nodeevent_getnumbervalue)获取到index为0的value.f32：插入的值的位置信息。 通过[OH_ArkUI_NodeEvent_GetStringValue()](capi-native-node-h.md#oh_arkui_nodeevent_getstringvalue)获取到index为0的buffer字符串：插入的值。
 
 <!--Device-NODE_TEXT_AREA_ON_DID_INSERT = 8009--><!--Device-NODE_TEXT_AREA_ON_DID_INSERT = 8009-End-->
 
@@ -410,7 +410,7 @@ NODE_TEXT_AREA_ON_WILL_DELETE = 8010
 
 **描述：**
 
-定义在将要删除时，触发回调的枚举值。<br> 事件回调发生时，事件参数为[ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md)。 通过[OH_ArkUI_NodeEvent_GetNumberValue](capi-native-node-h.md#oh_arkui_nodeevent_getnumbervalue)获取到index为0的value.f32：删除的值的位置信息。 通过[OH_ArkUI_NodeEvent_GetNumberValue](capi-native-node-h.md#oh_arkui_nodeevent_getnumbervalue)获取到index为1的value.i32：删除值的方向，0为向后删除，1为向前删除。 通过[OH_ArkUI_NodeEvent_GetStringValue](capi-native-node-h.md#oh_arkui_nodeevent_getstringvalue)获取到index为0的buffer字符串：删除的值。
+定义在将要删除时，触发回调的枚举值。<br> 事件回调发生时，事件参数为[ArkUI_NodeEvent](capi-arkui-nativemodule-arkui-nodeevent.md)。 通过[OH_ArkUI_NodeEvent_GetNumberValue()](capi-native-node-h.md#oh_arkui_nodeevent_getnumbervalue)获取到index为0的value.f32：删除的值的位置信息。 通过[OH_ArkUI_NodeEvent_GetNumberValue()](capi-native-node-h.md#oh_arkui_nodeevent_getnumbervalue)获取到index为1的value.i32：删除值的方向，0为向后删除，1为向前删除。 通过[OH_ArkUI_NodeEvent_GetStringValue()](capi-native-node-h.md#oh_arkui_nodeevent_getstringvalue)获取到index为0的buffer字符串：删除的值。
 
 <!--Device-NODE_TEXT_AREA_ON_WILL_DELETE = 8010--><!--Device-NODE_TEXT_AREA_ON_WILL_DELETE = 8010-End-->
 

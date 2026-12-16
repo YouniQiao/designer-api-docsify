@@ -30,7 +30,7 @@ Provides APIs and structs for accessing the **PreferencesOption** object.
 
 | Name | Description |
 | -- | -- |
-| [OH_PreferencesOption \*OH_PreferencesOption_Create(void)](#oh_preferencesoption_create) | Creates a [OH_PreferencesOption](capi-preferences-oh-preferencesoption.md) instance and a pointer to it. If this pointer is no longer required, use [OH_PreferencesOption_Destroy](capi-oh-preferences-option-h.md#oh_preferencesoption_destroy) to destroy it. Otherwise, memory leaks may occur. |
+| [OH_PreferencesOption \*OH_PreferencesOption_Create(void)](#oh_preferencesoption_create) | Creates a [OH_PreferencesOption](capi-preferences-oh-preferencesoption.md) instance and a pointer to it. If this pointer is no longer required, use [OH_PreferencesOption_Destroy()](capi-oh-preferences-option-h.md#oh_preferencesoption_destroy) to destroy it. Otherwise, memory leaks may occur. |
 | [int OH_PreferencesOption_SetFileName(OH_PreferencesOption \*option, const char \*fileName)](#oh_preferencesoption_setfilename) | Sets the file name for an [OH_PreferencesOption](capi-preferences-oh-preferencesoption.md) instance. |
 | [int OH_PreferencesOption_SetBundleName(OH_PreferencesOption \*option, const char \*bundleName)](#oh_preferencesoption_setbundlename) | Sets the bundle name for an [OH_PreferencesOption](capi-preferences-oh-preferencesoption.md) instance. |
 | [int OH_PreferencesOption_SetDataGroupId(OH_PreferencesOption \*option, const char \*dataGroupId)](#oh_preferencesoption_setdatagroupid) | Sets the application group ID for an [OH_PreferencesOption](capi-preferences-oh-preferencesoption.md) instance. After the application group ID is set, the **Preferences** instance will be created in the sandbox directory of the application group ID. The application group ID must be obtained from AppGallery. This parameter is not supported currently. If the application group ID is an empty string, the **Preferences** instance will be created in the sandbox directory of the current application. |
@@ -59,7 +59,7 @@ Enumerates the preferences storage types.
 
 | Enum item | Description |
 | -- | -- |
-| PREFERENCES_STORAGE_XML = 0 | XML. In this type is used, data operations are performed in the memory and data is persisted after [OH_Preferences_Close](capi-oh-preferences-h.md#oh_preferences_close) is called. This type does not multi-processes operations.<br><!--Device-PREFERENCES_STORAGE_XML = 0--><!--Device-PREFERENCES_STORAGE_XML = 0-End--> |
+| PREFERENCES_STORAGE_XML = 0 | XML. In this type is used, data operations are performed in the memory and data is persisted after [OH_Preferences_Close()](capi-oh-preferences-h.md#oh_preferences_close) is called. This type does not multi-processes operations.<br><!--Device-PREFERENCES_STORAGE_XML = 0--><!--Device-PREFERENCES_STORAGE_XML = 0-End--> |
 | PREFERENCES_STORAGE_GSKV | CLKV. If this type is used, data operations are flushed on a real-time basis. This type supports multi-process operations.<br><!--Device-PREFERENCES_STORAGE_GSKV--><!--Device-PREFERENCES_STORAGE_GSKV-End--> |
 
 
@@ -73,7 +73,7 @@ OH_PreferencesOption *OH_PreferencesOption_Create(void)
 
 **Description**
 
-Creates a [OH_PreferencesOption](capi-preferences-oh-preferencesoption.md) instance and a pointer to it. If this pointer is no longer required, use [OH_PreferencesOption_Destroy](capi-oh-preferences-option-h.md#oh_preferencesoption_destroy) to destroy it. Otherwise, memory leaks may occur.
+Creates a [OH_PreferencesOption](capi-preferences-oh-preferencesoption.md) instance and a pointer to it. If this pointer is no longer required, use [OH_PreferencesOption_Destroy()](capi-oh-preferences-option-h.md#oh_preferencesoption_destroy) to destroy it. Otherwise, memory leaks may occur.
 
 <!--Device-OH_PreferencesOption *OH_PreferencesOption_Create(void)--><!--Device-OH_PreferencesOption *OH_PreferencesOption_Create(void)-End-->
 

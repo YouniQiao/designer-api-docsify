@@ -88,7 +88,7 @@ OH_Crypto_ErrCode OH_CryptoKdfParams_Create(const char *algoName, OH_CryptoKdfPa
 
 **起始版本：** 20
 
-**资源释放：** [OH_CryptoKdfParams_Destroy](#oh_cryptokdfparams_destroy)
+**资源释放：** [OH_CryptoKdfParams_Destroy()](#oh_cryptokdfparams_destroy)
 
 **参数：**
 
@@ -105,7 +105,7 @@ OH_Crypto_ErrCode OH_CryptoKdfParams_Create(const char *algoName, OH_CryptoKdfPa
 
 **参考：**
 
-[OH_CryptoKdfParams_SetParam](capi-crypto-kdf-h.md#oh_cryptokdfparams_setparam)
+[OH_CryptoKdfParams_SetParam()](capi-crypto-kdf-h.md#oh_cryptokdfparams_setparam)
 
 
 ### OH_CryptoKdfParams_SetParam()
@@ -176,7 +176,7 @@ OH_Crypto_ErrCode OH_CryptoKdf_Create(const char *algoName, OH_CryptoKdf **ctx)
 
 **起始版本：** 20
 
-**资源释放：** [OH_CryptoKdf_Destroy](#oh_cryptokdf_destroy)
+**资源释放：** [OH_CryptoKdf_Destroy()](#oh_cryptokdf_destroy)
 
 **参数：**
 
@@ -193,7 +193,7 @@ OH_Crypto_ErrCode OH_CryptoKdf_Create(const char *algoName, OH_CryptoKdf **ctx)
 
 **参考：**
 
-[OH_CryptoKdf_Derive](capi-crypto-kdf-h.md#oh_cryptokdf_derive)
+[OH_CryptoKdf_Derive()](capi-crypto-kdf-h.md#oh_cryptokdf_derive)
 
 
 ### OH_CryptoKdf_Derive()
@@ -212,7 +212,7 @@ OH_Crypto_ErrCode OH_CryptoKdf_Derive(OH_CryptoKdf *ctx, const OH_CryptoKdfParam
 
 **起始版本：** 20
 
-**资源释放：** [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**资源释放：** [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **参数：**
 

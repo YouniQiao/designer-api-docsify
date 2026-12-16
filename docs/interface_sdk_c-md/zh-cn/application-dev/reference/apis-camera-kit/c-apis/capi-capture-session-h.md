@@ -19,7 +19,7 @@
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
 | [CaptureSession_Callbacks](capi-oh-camera-capturesession-callbacks.md) | CaptureSession_Callbacks | 捕获会话的回调。 |
-| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) | Camera_CaptureSession | 捕获会话对象。<br> 可以使用[OH_CameraManager_CreateCaptureSession](capi-camera-manager-h.md#oh_cameramanager_createcapturesession)方法创建指针。 |
+| [Camera_CaptureSession](capi-oh-camera-camera-capturesession.md) | Camera_CaptureSession | 捕获会话对象。<br> 可以使用[OH_CameraManager_CreateCaptureSession()](capi-camera-manager-h.md#oh_cameramanager_createcapturesession)方法创建指针。 |
 
 ### 函数
 
@@ -34,7 +34,7 @@
 | [Camera_ErrorCode OH_CaptureSession_UnregisterCallback(Camera_CaptureSession\* session, CaptureSession_Callbacks\* callback)](#oh_capturesession_unregistercallback) | - | 注销捕获会话事件回调。 |
 | [Camera_ErrorCode OH_CaptureSession_RegisterSmoothZoomInfoCallback(Camera_CaptureSession\* session, OH_CaptureSession_OnSmoothZoomInfo smoothZoomInfoCallback)](#oh_capturesession_registersmoothzoominfocallback) | - | 注册平滑变焦信息事件回调。 |
 | [Camera_ErrorCode OH_CaptureSession_UnregisterSmoothZoomInfoCallback(Camera_CaptureSession\* session, OH_CaptureSession_OnSmoothZoomInfo smoothZoomInfoCallback)](#oh_capturesession_unregistersmoothzoominfocallback) | - | 注销平滑变焦信息事件回调。 |
-| [Camera_ErrorCode OH_CaptureSession_SetSessionMode(Camera_CaptureSession\* session, Camera_SceneMode sceneMode)](#oh_capturesession_setsessionmode) | - | 设置会话模式。 <br>此接口不能在[OH_CaptureSession_BeginConfig](capi-capture-session-h.md#oh_capturesession_beginconfig)之后使用。 <br>建议在使用[OH_CameraManager_CreateCaptureSession](capi-camera-manager-h.md#oh_cameramanager_createcapturesession)后立即使用此接口。 |
+| [Camera_ErrorCode OH_CaptureSession_SetSessionMode(Camera_CaptureSession\* session, Camera_SceneMode sceneMode)](#oh_capturesession_setsessionmode) | - | 设置会话模式。 <br>此接口不能在[OH_CaptureSession_BeginConfig()](capi-capture-session-h.md#oh_capturesession_beginconfig)之后使用。 <br>建议在使用[OH_CameraManager_CreateCaptureSession()](capi-camera-manager-h.md#oh_cameramanager_createcapturesession)后立即使用此接口。 |
 | [Camera_ErrorCode OH_CaptureSession_AddSecureOutput(Camera_CaptureSession\* session, Camera_PreviewOutput\* previewOutput)](#oh_capturesession_addsecureoutput) | - | 把其中一条PreviewOutput标记成安全输出。 |
 | [Camera_ErrorCode OH_CaptureSession_BeginConfig(Camera_CaptureSession\* session)](#oh_capturesession_beginconfig) | - | 开始捕获会话配置。 |
 | [Camera_ErrorCode OH_CaptureSession_CommitConfig(Camera_CaptureSession\* session)](#oh_capturesession_commitconfig) | - | 提交捕获会话配置。 |
@@ -62,16 +62,16 @@
 | [Camera_ErrorCode OH_CaptureSession_RegisterExposureStateChangeCallback(const Camera_CaptureSession\* session, void\* context, OH_CaptureSession_OnExposureStateChange callback)](#oh_capturesession_registerexposurestatechangecallback) | - | 注册曝光状态变化的回调。注册此回调后，当捕获会话中的曝光状态发生变化时，将调用该回调。 |
 | [Camera_ErrorCode OH_CaptureSession_UnregisterExposureStateChangeCallback(const Camera_CaptureSession\* session, void\* context, OH_CaptureSession_OnExposureStateChange callback)](#oh_capturesession_unregisterexposurestatechangecallback) | - | 注销曝光状态变更时的回调函数。 |
 | [Camera_ErrorCode OH_CaptureSession_IsExposureModeSupported(Camera_CaptureSession\* session, Camera_ExposureMode exposureMode, bool\* isSupported)](#oh_capturesession_isexposuremodesupported) | - | 检查是否支持指定的曝光模式。 |
-| [Camera_ErrorCode OH_CaptureSession_GetExposureMode(Camera_CaptureSession\* session, Camera_ExposureMode\* exposureMode)](#oh_capturesession_getexposuremode) | - | 获取当前曝光模式。如果未通过[OH_CaptureSession_SetExposureMode](capi-capture-session-h.md#oh_capturesession_setexposuremode)接口进行设置，则直接调用该接口查询当前曝光模式，会返回无效值。 |
+| [Camera_ErrorCode OH_CaptureSession_GetExposureMode(Camera_CaptureSession\* session, Camera_ExposureMode\* exposureMode)](#oh_capturesession_getexposuremode) | - | 获取当前曝光模式。如果未通过[OH_CaptureSession_SetExposureMode()](capi-capture-session-h.md#oh_capturesession_setexposuremode)接口进行设置，则直接调用该接口查询当前曝光模式，会返回无效值。 |
 | [Camera_ErrorCode OH_CaptureSession_IsWhiteBalanceModeSupported(Camera_CaptureSession\* session, Camera_WhiteBalanceMode whiteBalanceMode, bool\* isSupported)](#oh_capturesession_iswhitebalancemodesupported) | - | 检查是否支持指定的白平衡模式。 |
 | [Camera_ErrorCode OH_CaptureSession_GetWhiteBalanceMode(Camera_CaptureSession\* session, Camera_WhiteBalanceMode\* whiteBalanceMode)](#oh_capturesession_getwhitebalancemode) | - | 获取当前的白平衡模式。 |
 | [Camera_ErrorCode OH_CaptureSession_SetWhiteBalanceMode(Camera_CaptureSession\* session, Camera_WhiteBalanceMode whiteBalanceMode)](#oh_capturesession_setwhitebalancemode) | - | 设置白平衡模式。 |
 | [Camera_ErrorCode OH_CaptureSession_GetWhiteBalanceRange(Camera_CaptureSession\* session, int32_t \*minColorTemperature, int32_t \*maxColorTemperature)](#oh_capturesession_getwhitebalancerange) | - | 获取支持配置的白平衡色温范围。 |
 | [Camera_ErrorCode OH_CaptureSession_GetWhiteBalance(Camera_CaptureSession\* session, int32_t \*colorTemperature)](#oh_capturesession_getwhitebalance) | - | 获取当前白平衡色温值。 |
-| [Camera_ErrorCode OH_CaptureSession_SetWhiteBalance(Camera_CaptureSession\* session, int32_t colorTemperature)](#oh_capturesession_setwhitebalance) | - | 设置白平衡的色温。 <br>设置前，建议通过[OH_CaptureSession_GetWhiteBalanceRange](capi-capture-session-h.md#oh_capturesession_getwhitebalancerange)获取支持配置的白平衡色温范围。 |
+| [Camera_ErrorCode OH_CaptureSession_SetWhiteBalance(Camera_CaptureSession\* session, int32_t colorTemperature)](#oh_capturesession_setwhitebalance) | - | 设置白平衡的色温。 <br>设置前，建议通过[OH_CaptureSession_GetWhiteBalanceRange()](capi-capture-session-h.md#oh_capturesession_getwhitebalancerange)获取支持配置的白平衡色温范围。 |
 | [Camera_ErrorCode OH_CaptureSession_GetColorTintRange(const Camera_CaptureSession\* session, int32_t \*minColorTint, int32_t \*maxColorTint)](#oh_capturesession_getcolortintrange) | - | 获取支持配置的白平衡色调调节范围。 |
 | [Camera_ErrorCode OH_CaptureSession_GetColorTint(const Camera_CaptureSession\* session, int32_t \*colorTint)](#oh_capturesession_getcolortint) | - | 获取当前白平衡的色调调节值。 |
-| [Camera_ErrorCode OH_CaptureSession_SetColorTint(Camera_CaptureSession\* session, int32_t colorTint)](#oh_capturesession_setcolortint) | - | 设置白平衡的色调调节值。设置前，建议通过[OH_CaptureSession_GetColorTintRange](capi-capture-session-h.md#oh_capturesession_getcolortintrange)获取支持配置的白平衡色调调节范围。 |
+| [Camera_ErrorCode OH_CaptureSession_SetColorTint(Camera_CaptureSession\* session, int32_t colorTint)](#oh_capturesession_setcolortint) | - | 设置白平衡的色调调节值。设置前，建议通过[OH_CaptureSession_GetColorTintRange()](capi-capture-session-h.md#oh_capturesession_getcolortintrange)获取支持配置的白平衡色调调节范围。 |
 | [Camera_ErrorCode OH_CaptureSession_SetExposureMode(Camera_CaptureSession\* session, Camera_ExposureMode exposureMode)](#oh_capturesession_setexposuremode) | - | 设置曝光模式。 |
 | [Camera_ErrorCode OH_CaptureSession_GetMeteringPoint(Camera_CaptureSession\* session, Camera_Point\* point)](#oh_capturesession_getmeteringpoint) | - | 获取当前测量点。 |
 | [Camera_ErrorCode OH_CaptureSession_SetMeteringPoint(Camera_CaptureSession\* session, Camera_Point point)](#oh_capturesession_setmeteringpoint) | - | 设置计量区域的中心点。 |
@@ -80,11 +80,11 @@
 | [Camera_ErrorCode OH_CaptureSession_SetExposureMeteringMode(const Camera_CaptureSession\* session, OH_Camera_ExposureMeteringMode exposureMeteringMode)](#oh_capturesession_setexposuremeteringmode) | - | 设置曝光测光模式。 |
 | [Camera_ErrorCode OH_CaptureSession_GetSupportedISORange(const Camera_CaptureSession\* session, int32_t \*minIsoValue, int32_t \*maxIsoValue)](#oh_capturesession_getsupportedisorange) | - | 查询ISO感光度范围。 |
 | [Camera_ErrorCode OH_CaptureSession_GetIso(const Camera_CaptureSession\* session, int32_t\* isoValue)](#oh_capturesession_getiso) | - | 获取当前ISO感光度值（遵循ISO 12232:2006标准）。 |
-| [Camera_ErrorCode OH_CaptureSession_SetIso(const Camera_CaptureSession\* session, int32_t isoValue)](#oh_capturesession_setiso) | - | 设置ISO感光度值。设置的值需在[OH_CaptureSession_GetSupportedISORange](capi-capture-session-h.md#oh_capturesession_getsupportedisorange)范围内。当曝光锁定模式ExposureMode 为EXPOSURE_MODE_LOCKED时，不支持设置ISO感光度值。 |
+| [Camera_ErrorCode OH_CaptureSession_SetIso(const Camera_CaptureSession\* session, int32_t isoValue)](#oh_capturesession_setiso) | - | 设置ISO感光度值。设置的值需在[OH_CaptureSession_GetSupportedISORange()](capi-capture-session-h.md#oh_capturesession_getsupportedisorange)范围内。当曝光锁定模式ExposureMode 为EXPOSURE_MODE_LOCKED时，不支持设置ISO感光度值。 |
 | [typedef void (\*OH_CaptureSession_OnIsoChange)(Camera_CaptureSession\* session, int32_t isoValue)](#oh_capturesession_onisochange) | OH_CaptureSession_OnIsoChange | 用于在相机会话中监听感光度（ISO）变化的回调函数。 |
 | [Camera_ErrorCode OH_CaptureSession_RegisterIsoChangeCallback(Camera_CaptureSession\* session, OH_CaptureSession_OnIsoChange isoChange)](#oh_capturesession_registerisochangecallback) | - | 注册监听感光度（ISO）改变的事件回调。 |
 | [Camera_ErrorCode OH_CaptureSession_UnregisterIsoChangeCallback(Camera_CaptureSession\* session, OH_CaptureSession_OnIsoChange isoChange)](#oh_capturesession_unregisterisochangecallback) | - | 取消注册监听感光度（ISO）改变的事件回调。 |
-| [Camera_ErrorCode OH_CaptureSession_GetSupportedPhysicalApertures(const Camera_CaptureSession\* session, OH_Camera_PhysicalAperture\*\* apertures, uint32_t\* size)](#oh_capturesession_getsupportedphysicalapertures) | - | 获取支持的物理光圈列表。调用[OH_CaptureSession_DeletePhysicalApertures](capi-capture-session-h.md#oh_capturesession_deletephysicalapertures)删除支持的物理光圈列表。 |
+| [Camera_ErrorCode OH_CaptureSession_GetSupportedPhysicalApertures(const Camera_CaptureSession\* session, OH_Camera_PhysicalAperture\*\* apertures, uint32_t\* size)](#oh_capturesession_getsupportedphysicalapertures) | - | 获取支持的物理光圈列表。调用[OH_CaptureSession_DeletePhysicalApertures()](capi-capture-session-h.md#oh_capturesession_deletephysicalapertures)删除支持的物理光圈列表。 |
 | [Camera_ErrorCode OH_CaptureSession_GetPhysicalAperture(const Camera_CaptureSession\* session, double\* aperture)](#oh_capturesession_getphysicalaperture) | - | 获取当前物理光圈值。 |
 | [Camera_ErrorCode OH_CaptureSession_DeletePhysicalApertures(const Camera_CaptureSession\* session, OH_Camera_PhysicalAperture\* apertures, uint32_t size)](#oh_capturesession_deletephysicalapertures) | - | 删除支持的物理光圈列表。 |
 | [Camera_ErrorCode OH_CaptureSession_SetPhysicalAperture(const Camera_CaptureSession\* session, double aperture)](#oh_capturesession_setphysicalaperture) | - | 设置物理光圈值。 |
@@ -130,7 +130,7 @@
 | [Camera_ErrorCode OH_CaptureSession_UnregisterAutoDeviceSwitchStatusCallback(Camera_CaptureSession\* session, OH_CaptureSession_OnAutoDeviceSwitchStatusChange autoDeviceSwitchStatusChange)](#oh_capturesession_unregisterautodeviceswitchstatuscallback) | - | 注销设备切换事件回调。 |
 | [Camera_ErrorCode OH_CaptureSession_IsAutoDeviceSwitchSupported(Camera_CaptureSession\* session, bool\* isSupported)](#oh_capturesession_isautodeviceswitchsupported) | - | 检查是否支持自动设备切换。 |
 | [Camera_ErrorCode OH_CaptureSession_EnableAutoDeviceSwitch(Camera_CaptureSession\* session, bool enabled)](#oh_capturesession_enableautodeviceswitch) | - | 是否启用相机设备的自动切换。 |
-| [Camera_ErrorCode OH_CaptureSession_SetQualityPrioritization(Camera_CaptureSession\* session, Camera_QualityPrioritization qualityPrioritization)](#oh_capturesession_setqualityprioritization) | - | 设置录像质量优先级。 <br>默认为高录像质量，设置为功耗平衡将降低录像质量以减少功耗。实际功耗收益因平台而异。建议该接口在[OH_CaptureSession_CommitConfig](capi-capture-session-h.md#oh_capturesession_commitconfig)和 [OH_CaptureSession_Start](capi-capture-session-h.md#oh_capturesession_start)之间调用。 |
+| [Camera_ErrorCode OH_CaptureSession_SetQualityPrioritization(Camera_CaptureSession\* session, Camera_QualityPrioritization qualityPrioritization)](#oh_capturesession_setqualityprioritization) | - | 设置录像质量优先级。 <br>默认为高录像质量，设置为功耗平衡将降低录像质量以减少功耗。实际功耗收益因平台而异。建议该接口在[OH_CaptureSession_CommitConfig()](capi-capture-session-h.md#oh_capturesession_commitconfig)和 [OH_CaptureSession_Start()](capi-capture-session-h.md#oh_capturesession_start)之间调用。 |
 | [Camera_ErrorCode OH_CaptureSession_IsMacroSupported(Camera_CaptureSession\* session, bool\* isSupported)](#oh_capturesession_ismacrosupported) | - | 检查是否支持微距能力。 |
 | [Camera_ErrorCode OH_CaptureSession_EnableMacro(Camera_CaptureSession\* session, bool enabled)](#oh_capturesession_enablemacro) | - | 是否启用相机设备的微距能力。 |
 | [typedef void (\*OH_CaptureSession_OnMacroStatusChange)(Camera_CaptureSession\* session, bool isMacroDetected)](#oh_capturesession_onmacrostatuschange) | OH_CaptureSession_OnMacroStatusChange | 相机会话微距状态改变回调。 |
@@ -152,10 +152,10 @@
 | [Camera_ErrorCode OH_CaptureSession_GetCurrentCustomOISBias(const Camera_CaptureSession\* session, float\* pitchBias, float\* yawBias)](#oh_capturesession_getcurrentcustomoisbias) | - | 获取所有光学防抖轴当前的自定义偏移值。 |
 | [Camera_ErrorCode OH_CaptureSession_SetOISMode(const Camera_CaptureSession\* session, OH_Camera_OISMode oisMode)](#oh_capturesession_setoismode) | - | 设置光学防抖（OIS）模式。 |
 | [Camera_ErrorCode OH_CaptureSession_SetOISModeCustom(const Camera_CaptureSession\* session, float pitchBias, float yawBias)](#oh_capturesession_setoismodecustom) | - | 为对应轴设置自定义光学防抖偏移值。 |
-| [Camera_ErrorCode OH_CaptureSession_GetZoomPointInfos(const Camera_CaptureSession\* session, uint32_t\* size, OH_Camera_ZoomPointInfo\*\* zoomPointInfo)](#oh_capturesession_getzoompointinfos) | - | 获取变焦点信息。 <br>需要通过调用[OH_CaptureSession_DeleteZoomPointInfos](capi-capture-session-h.md#oh_capturesession_deletezoompointinfos)来释放变焦点信息的内存。 |
+| [Camera_ErrorCode OH_CaptureSession_GetZoomPointInfos(const Camera_CaptureSession\* session, uint32_t\* size, OH_Camera_ZoomPointInfo\*\* zoomPointInfo)](#oh_capturesession_getzoompointinfos) | - | 获取变焦点信息。 <br>需要通过调用[OH_CaptureSession_DeleteZoomPointInfos()](capi-capture-session-h.md#oh_capturesession_deletezoompointinfos)来释放变焦点信息的内存。 |
 | [Camera_ErrorCode OH_CaptureSession_DeleteZoomPointInfos(const Camera_CaptureSession\* session, OH_Camera_ZoomPointInfo\* zoomPointInfo)](#oh_capturesession_deletezoompointinfos) | - | 删除变焦点信息。 |
 | [bool OH_CaptureSession_IsLockFocusTrackingSupported(const Camera_CaptureSession\* session)](#oh_capturesession_islockfocustrackingsupported) | - | 查询是否支持锁定焦点跟踪。 |
-| [Camera_ErrorCode OH_CaptureSession_LockFocusTracking(Camera_CaptureSession\* session, Camera_Point focusPoint)](#oh_capturesession_lockfocustracking) | - | 锁定焦点跟踪，可通过[OH_CaptureSession_UnlockFocusTracking](capi-capture-session-h.md#oh_capturesession_unlockfocustracking)解锁。 |
+| [Camera_ErrorCode OH_CaptureSession_LockFocusTracking(Camera_CaptureSession\* session, Camera_Point focusPoint)](#oh_capturesession_lockfocustracking) | - | 锁定焦点跟踪，可通过[OH_CaptureSession_UnlockFocusTracking()](capi-capture-session-h.md#oh_capturesession_unlockfocustracking)解锁。 |
 | [Camera_ErrorCode OH_CaptureSession_UnlockFocusTracking(Camera_CaptureSession\* session)](#oh_capturesession_unlockfocustracking) | - | 解锁焦点跟踪。 |
 | [typedef void (\*OH_CaptureSession_OnCameraDeviceSwitchRequest)(void \*userContext, Camera_CaptureSession \*userSession, Camera_Device \*userDevice)](#oh_capturesession_oncameradeviceswitchrequest) | OH_CaptureSession_OnCameraDeviceSwitchRequest | 定义一个回调函数，当发生相机设备切换请求时调用。 |
 | [Camera_ErrorCode OH_CaptureSession_RegisterCameraDeviceSwitchRequestCallback(const Camera_CaptureSession \*session, void \*context, OH_CaptureSession_OnCameraDeviceSwitchRequest callback)](#oh_capturesession_registercameradeviceswitchrequestcallback) | - | 注册相机设备切换请求回调。<br> 注册此回调后，当相机设备切换请求发生在 捕获会话。 |
@@ -407,7 +407,7 @@ Camera_ErrorCode OH_CaptureSession_SetSessionMode(Camera_CaptureSession* session
 
 **描述：**
 
-设置会话模式。 <br>此接口不能在[OH_CaptureSession_BeginConfig](capi-capture-session-h.md#oh_capturesession_beginconfig)之后使用。 <br>建议在使用[OH_CameraManager_CreateCaptureSession](capi-camera-manager-h.md#oh_cameramanager_createcapturesession)后立即使用此接口。
+设置会话模式。 <br>此接口不能在[OH_CaptureSession_BeginConfig()](capi-capture-session-h.md#oh_capturesession_beginconfig)之后使用。 <br>建议在使用[OH_CameraManager_CreateCaptureSession()](capi-camera-manager-h.md#oh_cameramanager_createcapturesession)后立即使用此接口。
 
 <!--Device-Camera_ErrorCode OH_CaptureSession_SetSessionMode(Camera_CaptureSession* session, Camera_SceneMode sceneMode)--><!--Device-Camera_ErrorCode OH_CaptureSession_SetSessionMode(Camera_CaptureSession* session, Camera_SceneMode sceneMode)-End-->
 
@@ -1206,7 +1206,7 @@ Camera_ErrorCode OH_CaptureSession_GetExposureMode(Camera_CaptureSession* sessio
 
 **描述：**
 
-获取当前曝光模式。如果未通过[OH_CaptureSession_SetExposureMode](capi-capture-session-h.md#oh_capturesession_setexposuremode)接口进行设置，则直接调用该接口查询当前曝光模式，会返回无效值。
+获取当前曝光模式。如果未通过[OH_CaptureSession_SetExposureMode()](capi-capture-session-h.md#oh_capturesession_setexposuremode)接口进行设置，则直接调用该接口查询当前曝光模式，会返回无效值。
 
 <!--Device-Camera_ErrorCode OH_CaptureSession_GetExposureMode(Camera_CaptureSession* session, Camera_ExposureMode* exposureMode)--><!--Device-Camera_ErrorCode OH_CaptureSession_GetExposureMode(Camera_CaptureSession* session, Camera_ExposureMode* exposureMode)-End-->
 
@@ -1382,7 +1382,7 @@ Camera_ErrorCode OH_CaptureSession_SetWhiteBalance(Camera_CaptureSession* sessio
 
 **描述：**
 
-设置白平衡的色温。 <br>设置前，建议通过[OH_CaptureSession_GetWhiteBalanceRange](capi-capture-session-h.md#oh_capturesession_getwhitebalancerange)获取支持配置的白平衡色温范围。
+设置白平衡的色温。 <br>设置前，建议通过[OH_CaptureSession_GetWhiteBalanceRange()](capi-capture-session-h.md#oh_capturesession_getwhitebalancerange)获取支持配置的白平衡色温范围。
 
 <!--Device-Camera_ErrorCode OH_CaptureSession_SetWhiteBalance(Camera_CaptureSession* session, int32_t colorTemperature)--><!--Device-Camera_ErrorCode OH_CaptureSession_SetWhiteBalance(Camera_CaptureSession* session, int32_t colorTemperature)-End-->
 
@@ -1470,7 +1470,7 @@ Camera_ErrorCode OH_CaptureSession_SetColorTint(Camera_CaptureSession* session, 
 
 **描述：**
 
-设置白平衡的色调调节值。设置前，建议通过[OH_CaptureSession_GetColorTintRange](capi-capture-session-h.md#oh_capturesession_getcolortintrange)获取支持配置的白平衡色调调节范围。
+设置白平衡的色调调节值。设置前，建议通过[OH_CaptureSession_GetColorTintRange()](capi-capture-session-h.md#oh_capturesession_getcolortintrange)获取支持配置的白平衡色调调节范围。
 
 <!--Device-Camera_ErrorCode OH_CaptureSession_SetColorTint(Camera_CaptureSession* session, int32_t colorTint)--><!--Device-Camera_ErrorCode OH_CaptureSession_SetColorTint(Camera_CaptureSession* session, int32_t colorTint)-End-->
 
@@ -1733,7 +1733,7 @@ Camera_ErrorCode OH_CaptureSession_SetIso(const Camera_CaptureSession* session, 
 
 **描述：**
 
-设置ISO感光度值。设置的值需在[OH_CaptureSession_GetSupportedISORange](capi-capture-session-h.md#oh_capturesession_getsupportedisorange)范围内。当曝光锁定模式ExposureMode 为EXPOSURE_MODE_LOCKED时，不支持设置ISO感光度值。
+设置ISO感光度值。设置的值需在[OH_CaptureSession_GetSupportedISORange()](capi-capture-session-h.md#oh_capturesession_getsupportedisorange)范围内。当曝光锁定模式ExposureMode 为EXPOSURE_MODE_LOCKED时，不支持设置ISO感光度值。
 
 <!--Device-Camera_ErrorCode OH_CaptureSession_SetIso(const Camera_CaptureSession* session, int32_t isoValue)--><!--Device-Camera_ErrorCode OH_CaptureSession_SetIso(const Camera_CaptureSession* session, int32_t isoValue)-End-->
 
@@ -1843,7 +1843,7 @@ Camera_ErrorCode OH_CaptureSession_GetSupportedPhysicalApertures(const Camera_Ca
 
 **描述：**
 
-获取支持的物理光圈列表。调用[OH_CaptureSession_DeletePhysicalApertures](capi-capture-session-h.md#oh_capturesession_deletephysicalapertures)删除支持的物理光圈列表。
+获取支持的物理光圈列表。调用[OH_CaptureSession_DeletePhysicalApertures()](capi-capture-session-h.md#oh_capturesession_deletephysicalapertures)删除支持的物理光圈列表。
 
 <!--Device-Camera_ErrorCode OH_CaptureSession_GetSupportedPhysicalApertures(const Camera_CaptureSession* session, OH_Camera_PhysicalAperture** apertures, uint32_t* size)--><!--Device-Camera_ErrorCode OH_CaptureSession_GetSupportedPhysicalApertures(const Camera_CaptureSession* session, OH_Camera_PhysicalAperture** apertures, uint32_t* size)-End-->
 
@@ -3189,7 +3189,7 @@ Camera_ErrorCode OH_CaptureSession_SetQualityPrioritization(Camera_CaptureSessio
 
 **描述：**
 
-设置录像质量优先级。 <br>默认为高录像质量，设置为功耗平衡将降低录像质量以减少功耗。实际功耗收益因平台而异。建议该接口在[OH_CaptureSession_CommitConfig](capi-capture-session-h.md#oh_capturesession_commitconfig)和 [OH_CaptureSession_Start](capi-capture-session-h.md#oh_capturesession_start)之间调用。
+设置录像质量优先级。 <br>默认为高录像质量，设置为功耗平衡将降低录像质量以减少功耗。实际功耗收益因平台而异。建议该接口在[OH_CaptureSession_CommitConfig()](capi-capture-session-h.md#oh_capturesession_commitconfig)和 [OH_CaptureSession_Start()](capi-capture-session-h.md#oh_capturesession_start)之间调用。
 
 <!--Device-Camera_ErrorCode OH_CaptureSession_SetQualityPrioritization(Camera_CaptureSession* session, Camera_QualityPrioritization qualityPrioritization)--><!--Device-Camera_ErrorCode OH_CaptureSession_SetQualityPrioritization(Camera_CaptureSession* session, Camera_QualityPrioritization qualityPrioritization)-End-->
 
@@ -3824,7 +3824,7 @@ Camera_ErrorCode OH_CaptureSession_GetZoomPointInfos(const Camera_CaptureSession
 
 **描述：**
 
-获取变焦点信息。 <br>需要通过调用[OH_CaptureSession_DeleteZoomPointInfos](capi-capture-session-h.md#oh_capturesession_deletezoompointinfos)来释放变焦点信息的内存。
+获取变焦点信息。 <br>需要通过调用[OH_CaptureSession_DeleteZoomPointInfos()](capi-capture-session-h.md#oh_capturesession_deletezoompointinfos)来释放变焦点信息的内存。
 
 <!--Device-Camera_ErrorCode OH_CaptureSession_GetZoomPointInfos(const Camera_CaptureSession* session, uint32_t* size, OH_Camera_ZoomPointInfo** zoomPointInfo)--><!--Device-Camera_ErrorCode OH_CaptureSession_GetZoomPointInfos(const Camera_CaptureSession* session, uint32_t* size, OH_Camera_ZoomPointInfo** zoomPointInfo)-End-->
 
@@ -3911,7 +3911,7 @@ Camera_ErrorCode OH_CaptureSession_LockFocusTracking(Camera_CaptureSession* sess
 
 **描述：**
 
-锁定焦点跟踪，可通过[OH_CaptureSession_UnlockFocusTracking](capi-capture-session-h.md#oh_capturesession_unlockfocustracking)解锁。
+锁定焦点跟踪，可通过[OH_CaptureSession_UnlockFocusTracking()](capi-capture-session-h.md#oh_capturesession_unlockfocustracking)解锁。
 
 <!--Device-Camera_ErrorCode OH_CaptureSession_LockFocusTracking(Camera_CaptureSession* session, Camera_Point focusPoint)--><!--Device-Camera_ErrorCode OH_CaptureSession_LockFocusTracking(Camera_CaptureSession* session, Camera_Point focusPoint)-End-->
 

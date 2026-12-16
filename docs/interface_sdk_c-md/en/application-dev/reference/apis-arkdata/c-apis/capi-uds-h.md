@@ -41,7 +41,7 @@ Defines the APIs and structs related to the uniform data structs. If the paramet
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [typedef OH_UDMF_VirtualItem\* (\*OH_UDMF_VirtualFileOnStat)(void\* context, const char\* id)](#oh_udmf_virtualfileonstat) | OH_UDMF_VirtualFileOnStat | This interface is invoked when virtual file metadata needs to be obtained.<br> The returned node must be created by [OH_UDMF_CreateVirtualFileItem](capi-uds-h.md#oh_udmf_createvirtualfileitem), its ownership is transferred to UDMF, and the node cannot be destroyed after the callback returns. |
+| [typedef OH_UDMF_VirtualItem\* (\*OH_UDMF_VirtualFileOnStat)(void\* context, const char\* id)](#oh_udmf_virtualfileonstat) | OH_UDMF_VirtualFileOnStat | This interface is invoked when virtual file metadata needs to be obtained.<br> The returned node must be created by [OH_UDMF_CreateVirtualFileItem()](capi-uds-h.md#oh_udmf_createvirtualfileitem), its ownership is transferred to UDMF, and the node cannot be destroyed after the callback returns. |
 | [typedef int (\*OH_UDMF_VirtualFileOnRead)(void\* context, const char\* id, int64_t offset, uint32_t length, uint8_t\* data, uint32_t\* bytesRead)](#oh_udmf_virtualfileonread) | OH_UDMF_VirtualFileOnRead | This function is invoked when virtual file data needs to be read.<br> A maximum of <code>length</code> bytes can be written to <code>data</code> and the actual number of written bytes can be returned through <code>bytesRead</code>. The actual number of bytes can be less than <code>length</code> or zero. |
 | [typedef int (\*OH_UDMF_VirtualFileOnCancel)(void\* context, const char\* const \*idList, uint32_t count)](#oh_udmf_virtualfileoncancel) | OH_UDMF_VirtualFileOnCancel | Called when a virtual file operation is canceled. |
 | [typedef void (\*OH_UDMF_VirtualFileFinalize)(void\* context)](#oh_udmf_virtualfilefinalize) | OH_UDMF_VirtualFileFinalize | Releases the user contexts held by the UDMF.<br> This callback is executed only once after all virtual file objects referencing the context are freed. The callback may be executed on any thread. |
@@ -100,7 +100,7 @@ Defines the APIs and structs related to the uniform data structs. If the paramet
 | [int OH_UdsFileUri_SetFileType(OH_UdsFileUri\* pThis, const char\* fileType)](#oh_udsfileuri_setfiletype) | - | Set file type to the [OH_UdsFileUri](capi-udmf-oh-udsfileuri.md). |
 | [int OH_UdsFileUri_SetDetails(OH_UdsFileUri\* pThis, const OH_UdsDetails\* details)](#oh_udsfileuri_setdetails) | - | Set details to the [OH_UdsFileUri](capi-udmf-oh-udsfileuri.md). |
 | [int OH_UdsFileUri_SetAuthPolicy(OH_UdsFileUri\* pThis, uint32_t authPolicy)](#oh_udsfileuri_setauthpolicy) | - | Set the authorization policy to [OH_UdsFileUri](capi-udmf-oh-udsfileuri.md). |
-| [OH_UDMF_VirtualItem\* OH_UDMF_CreateVirtualFileItem(const char\* name, const char\* id, int64_t modifyTime)](#oh_udmf_createvirtualfileitem) | - | Create a virtual file node that must explicitly set the file size.<br> Before adding a node to a directory or creating virtual file information, you must call [OH_UDMF_SetVirtualFileSize](capi-uds-h.md#oh_udmf_setvirtualfilesize) to set the file size. A size of zero indicates an empty file, and the file size will not be inferred by other means when the size is not set. |
+| [OH_UDMF_VirtualItem\* OH_UDMF_CreateVirtualFileItem(const char\* name, const char\* id, int64_t modifyTime)](#oh_udmf_createvirtualfileitem) | - | Create a virtual file node that must explicitly set the file size.<br> Before adding a node to a directory or creating virtual file information, you must call [OH_UDMF_SetVirtualFileSize()](capi-uds-h.md#oh_udmf_setvirtualfilesize) to set the file size. A size of zero indicates an empty file, and the file size will not be inferred by other means when the size is not set. |
 | [OH_UDMF_VirtualItem\* OH_UDMF_CreateVirtualDirectoryItem(const char\* name, int64_t modifyTime)](#oh_udmf_createvirtualdirectoryitem) | - | Create a virtual directory node. |
 | [void OH_UDMF_DestroyVirtualItem(OH_UDMF_VirtualItem\* item)](#oh_udmf_destroyvirtualitem) | - | Destroy a virtual node. |
 | [int OH_UDMF_SetVirtualFileSize(OH_UDMF_VirtualItem\* item, int64_t size)](#oh_udmf_setvirtualfilesize) | - | Set the file size of a virtual file node. |
@@ -197,7 +197,7 @@ typedef OH_UDMF_VirtualItem* (*OH_UDMF_VirtualFileOnStat)(void* context, const c
 
 **Description**
 
-This interface is invoked when virtual file metadata needs to be obtained.<br> The returned node must be created by [OH_UDMF_CreateVirtualFileItem](capi-uds-h.md#oh_udmf_createvirtualfileitem), its ownership is transferred to UDMF, and the node cannot be destroyed after the callback returns.
+This interface is invoked when virtual file metadata needs to be obtained.<br> The returned node must be created by [OH_UDMF_CreateVirtualFileItem()](capi-uds-h.md#oh_udmf_createvirtualfileitem), its ownership is transferred to UDMF, and the node cannot be destroyed after the callback returns.
 
 <!--Device-typedef OH_UDMF_VirtualItem* (*OH_UDMF_VirtualFileOnStat)(void* context, const char* id)--><!--Device-typedef OH_UDMF_VirtualItem* (*OH_UDMF_VirtualFileOnStat)(void* context, const char* id)-End-->
 
@@ -209,7 +209,7 @@ This interface is invoked when virtual file metadata needs to be obtained.<br> T
 
 | Parameter | Description |
 | -- | -- |
-| void\* context | [in] User context transferred through [OH_UDMF_CreateVirtualFileInfo](capi-uds-h.md#oh_udmf_createvirtualfileinfo). |
+| void\* context | [in] User context transferred through [OH_UDMF_CreateVirtualFileInfo()](capi-uds-h.md#oh_udmf_createvirtualfileinfo). |
 | const char\* id | [in] ID of the requested virtual file. |
 
 **Returns**:
@@ -238,7 +238,7 @@ This function is invoked when virtual file data needs to be read.<br> A maximum 
 
 | Parameter | Description |
 | -- | -- |
-| void\* context | [in] User context transferred through [OH_UDMF_CreateVirtualFileInfo](capi-uds-h.md#oh_udmf_createvirtualfileinfo). |
+| void\* context | [in] User context transferred through [OH_UDMF_CreateVirtualFileInfo()](capi-uds-h.md#oh_udmf_createvirtualfileinfo). |
 | const char\* id | [in] ID of the requested virtual file. |
 | int64_t offset | [in] Read offset, in bytes. |
 | uint32_t length | [in] Maximum read length. |
@@ -276,7 +276,7 @@ Called when a virtual file operation is canceled.
 
 | Parameter | Description |
 | -- | -- |
-| void\* context | [in] User context transferred through [OH_UDMF_CreateVirtualFileInfo](capi-uds-h.md#oh_udmf_createvirtualfileinfo). |
+| void\* context | [in] User context transferred through [OH_UDMF_CreateVirtualFileInfo()](capi-uds-h.md#oh_udmf_createvirtualfileinfo). |
 | const char\* const \*idList | [in] ID list of canceled virtual files. This array and the strings in it are valid only during the execution of the callback. |
 | uint32_t count | [in] Number of identifiers in <code>idList</code>. |
 
@@ -2102,7 +2102,7 @@ OH_UDMF_VirtualItem* OH_UDMF_CreateVirtualFileItem(const char* name, const char*
 
 **Description**
 
-Create a virtual file node that must explicitly set the file size.<br> Before adding a node to a directory or creating virtual file information, you must call [OH_UDMF_SetVirtualFileSize](capi-uds-h.md#oh_udmf_setvirtualfilesize) to set the file size. A size of zero indicates an empty file, and the file size will not be inferred by other means when the size is not set.
+Create a virtual file node that must explicitly set the file size.<br> Before adding a node to a directory or creating virtual file information, you must call [OH_UDMF_SetVirtualFileSize()](capi-uds-h.md#oh_udmf_setvirtualfilesize) to set the file size. A size of zero indicates an empty file, and the file size will not be inferred by other means when the size is not set.
 
 <!--Device-OH_UDMF_VirtualItem* OH_UDMF_CreateVirtualFileItem(const char* name, const char* id, int64_t modifyTime)--><!--Device-OH_UDMF_VirtualItem* OH_UDMF_CreateVirtualFileItem(const char* name, const char* id, int64_t modifyTime)-End-->
 
@@ -2110,7 +2110,7 @@ Create a virtual file node that must explicitly set the file size.<br> Before ad
 
 **Since**: 26.1.0
 
-**Resource release**: [OH_UDMF_DestroyVirtualItem](#oh_udmf_destroyvirtualitem)
+**Resource release**: [OH_UDMF_DestroyVirtualItem()](#oh_udmf_destroyvirtualitem)
 
 **Parameters**:
 
@@ -2142,7 +2142,7 @@ Create a virtual directory node.
 
 **Since**: 26.1.0
 
-**Resource release**: [OH_UDMF_DestroyVirtualItem](#oh_udmf_destroyvirtualitem)
+**Resource release**: [OH_UDMF_DestroyVirtualItem()](#oh_udmf_destroyvirtualitem)
 
 **Parameters**:
 
@@ -2263,7 +2263,7 @@ Create virtual file information.<br> This interface copies the node tree and cal
 
 **Since**: 26.1.0
 
-**Resource release**: [OH_UDMF_DestroyVirtualFileInfo](#oh_udmf_destroyvirtualfileinfo)
+**Resource release**: [OH_UDMF_DestroyVirtualFileInfo()](#oh_udmf_destroyvirtualfileinfo)
 
 **Parameters**:
 
@@ -3462,7 +3462,7 @@ Get the all keys from the [OH_UdsDetails](capi-udmf-oh-udsdetails.md).
 
 | Type | Description |
 | -- | -- |
-| char\*\* | Returns a double pointer to the result set if the operation is successful; <br>returns nullptr otherwise. <br>When [OH_UdsDetails_Destroy](capi-uds-h.md#oh_udsdetails_destroy) is used to destroy the [OH_UdsDetails](capi-udmf-oh-udsdetails.md) instance, the return value is also released. |
+| char\*\* | Returns a double pointer to the result set if the operation is successful; <br>returns nullptr otherwise. <br>When [OH_UdsDetails_Destroy()](capi-uds-h.md#oh_udsdetails_destroy) is used to destroy the [OH_UdsDetails](capi-udmf-oh-udsdetails.md) instance, the return value is also released. |
 
 **Reference**:
 

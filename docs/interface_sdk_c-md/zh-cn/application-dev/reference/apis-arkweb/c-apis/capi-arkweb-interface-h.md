@@ -2,7 +2,7 @@
 
 ## 概述
 
-`arkweb_interface.h`是ArkWeb在Native侧（C/C++）的核心入口头文件：它定义了基础Native API类型[ArkWeb_AnyNativeAPI](capi-web-arkweb-anynativeapi.md)与API类型枚举 [ArkWeb_NativeAPIVariantKind](capi-arkweb-interface-h.md#arkweb_nativeapivariantkind)，并提供[OH_ArkWeb_GetNativeAPI](capi-arkweb-interface-h.md#oh_arkweb_getnativeapi)接口用于按需获取Controller、Component、 CookieManager等具体Native API结构体，同时提供[OH_ArkWeb_RegisterScrollCallback](capi-arkweb-interface-h.md#oh_arkweb_registerscrollcallback)用于注册Web组件滚动事件回调；当开发者需要在Native代码中控制Web组件行为（ 如执行JavaScript、管理Cookie、监听组件生命周期或滚动事件）时，应首先通过本头文件获取对应的Native API，而页面渲染显示等能力仍需由ArkTS侧的Web组件提供。
+`arkweb_interface.h`是ArkWeb在Native侧（C/C++）的核心入口头文件：它定义了基础Native API类型[ArkWeb_AnyNativeAPI](capi-web-arkweb-anynativeapi.md)与API类型枚举 [ArkWeb_NativeAPIVariantKind](capi-arkweb-interface-h.md#arkweb_nativeapivariantkind)，并提供[OH_ArkWeb_GetNativeAPI()](capi-arkweb-interface-h.md#oh_arkweb_getnativeapi)接口用于按需获取Controller、Component、 CookieManager等具体Native API结构体，同时提供[OH_ArkWeb_RegisterScrollCallback()](capi-arkweb-interface-h.md#oh_arkweb_registerscrollcallback)用于注册Web组件滚动事件回调；当开发者需要在Native代码中控制Web组件行为（ 如执行JavaScript、管理Cookie、监听组件生命周期或滚动事件）时，应首先通过本头文件获取对应的Native API，而页面渲染显示等能力仍需由ArkTS侧的Web组件提供。
 
 **库：** libohweb.so
 
@@ -18,7 +18,7 @@
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [ArkWeb_AnyNativeAPI](capi-web-arkweb-anynativeapi.md) | ArkWeb_AnyNativeAPI | ArkWeb_AnyNativeAPI是ArkWeb Native API的基础结构体类型，用于统一表示通过[OH_ArkWeb_GetNativeAPI](capi-arkweb-interface-h.md#oh_arkweb_getnativeapi)接口获取到的各类Native API结构体指针。 该结构体包含一个size_t类型的size成员，用于记录当前结构体的大小。 |
+| [ArkWeb_AnyNativeAPI](capi-web-arkweb-anynativeapi.md) | ArkWeb_AnyNativeAPI | ArkWeb_AnyNativeAPI是ArkWeb Native API的基础结构体类型，用于统一表示通过[OH_ArkWeb_GetNativeAPI()](capi-arkweb-interface-h.md#oh_arkweb_getnativeapi)接口获取到的各类Native API结构体指针。 该结构体包含一个size_t类型的size成员，用于记录当前结构体的大小。 |
 
 ### 枚举
 

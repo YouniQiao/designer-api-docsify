@@ -646,7 +646,7 @@ const char *OH_GetDistributionOSVersion(void)
 
 | 类型 | 说明 |
 | -- | -- |
-| const char \* | ISV发行版系统版本号。<br>如果没有指定ISV，它将返回与[OH_GetOSFullName](capi-deviceinfo-h.md#oh_getosfullname)相同的值。 |
+| const char \* | ISV发行版系统版本号。<br>如果没有指定ISV，它将返回与[OH_GetOSFullName()](capi-deviceinfo-h.md#oh_getosfullname)相同的值。 |
 
 ### OH_GetDistributionOSApiVersion()
 
@@ -668,7 +668,7 @@ int OH_GetDistributionOSApiVersion(void)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | ISV发行版系统API版本。<br>如果没有指定ISV，它将返回与[OH_GetSdkApiVersion](capi-deviceinfo-h.md#oh_getsdkapiversion)相同的值。 |
+| int | ISV发行版系统API版本。<br>如果没有指定ISV，它将返回与[OH_GetSdkApiVersion()](capi-deviceinfo-h.md#oh_getsdkapiversion)相同的值。 |
 
 ### OH_GetDistributionOSReleaseType()
 
@@ -690,7 +690,7 @@ const char *OH_GetDistributionOSReleaseType(void)
 
 | 类型 | 说明 |
 | -- | -- |
-| const char \* | ISV发行版系统类型。<br>如果没有指定ISV，它将返回与[OH_GetOsReleaseType](capi-deviceinfo-h.md#oh_getosreleasetype)相同的值。 |
+| const char \* | ISV发行版系统类型。<br>如果没有指定ISV，它将返回与[OH_GetOsReleaseType()](capi-deviceinfo-h.md#oh_getosreleasetype)相同的值。 |
 
 ### OH_GetDiskSN()
 

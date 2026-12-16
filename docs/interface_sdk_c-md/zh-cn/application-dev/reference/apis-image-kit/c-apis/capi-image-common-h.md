@@ -35,15 +35,15 @@
 
 | 名称 | 描述 |
 | -- | -- |
-| [Image_ErrorCode OH_PictureMetadata_Create(Image_MetadataType metadataType, OH_PictureMetadata \*\*metadata)](#oh_picturemetadata_create) | 创建OH_PictureMetadata指针。 <br>使用约束：metadata不能为空指针。接口返回失败时，输出参数内容不应使用。 <br>资源管理：接口成功返回的OH_PictureMetadata对象由调用方管理，使用完成后应调用[OH_PictureMetadata_Release](capi-image-common-h.md#oh_picturemetadata_release)释放。 |
-| [Image_ErrorCode OH_PictureMetadata_GetProperty(OH_PictureMetadata \*metadata, Image_String \*key, Image_String \*value)](#oh_picturemetadata_getproperty) | 根据key获取Metadata的单条属性。该接口获取到的value.data缺少字符串结束符'\0'，请谨慎使用。 <br>使用约束：metadata、key、key->data和value均不能为空指针，key->size必须大于0。接口返回失败时，不应读取value.data。 <br>资源管理：接口执行成功后，value.data由接口分配，调用方使用完成后应使用delete[]释放。该接口返回的value.data不以字符串结束符'\0'结尾，如需按C字符串处理，建议使用 [OH_PictureMetadata_GetPropertyWithNull](capi-image-common-h.md#oh_picturemetadata_getpropertywithnull)。 |
-| [Image_ErrorCode OH_PictureMetadata_GetPropertyWithNull(OH_PictureMetadata \*metadata, Image_String \*key, Image_String \*value)](#oh_picturemetadata_getpropertywithnull) | 获取图片元数据的属性值。输出的value.data以字符串结束符'\0'结尾。 <br>使用场景：适用于读取字符串形式的元数据属性值。与[OH_PictureMetadata_GetProperty](capi-image-common-h.md#oh_picturemetadata_getproperty)相比，本接口返回的value.data以'\0'结尾，更适合直接按C字符串处理。 <br>使用约束：metadata、key、key->data和value均不能为空指针，key->size必须大于0。接口返回失败时，不应读取value.data。 <br>资源管理：接口执行成功后，value.data由接口分配，调用方使用完成后应使用delete[]释放。 |
+| [Image_ErrorCode OH_PictureMetadata_Create(Image_MetadataType metadataType, OH_PictureMetadata \*\*metadata)](#oh_picturemetadata_create) | 创建OH_PictureMetadata指针。 <br>使用约束：metadata不能为空指针。接口返回失败时，输出参数内容不应使用。 <br>资源管理：接口成功返回的OH_PictureMetadata对象由调用方管理，使用完成后应调用[OH_PictureMetadata_Release()](capi-image-common-h.md#oh_picturemetadata_release)释放。 |
+| [Image_ErrorCode OH_PictureMetadata_GetProperty(OH_PictureMetadata \*metadata, Image_String \*key, Image_String \*value)](#oh_picturemetadata_getproperty) | 根据key获取Metadata的单条属性。该接口获取到的value.data缺少字符串结束符'\0'，请谨慎使用。 <br>使用约束：metadata、key、key->data和value均不能为空指针，key->size必须大于0。接口返回失败时，不应读取value.data。 <br>资源管理：接口执行成功后，value.data由接口分配，调用方使用完成后应使用delete[]释放。该接口返回的value.data不以字符串结束符'\0'结尾，如需按C字符串处理，建议使用 [OH_PictureMetadata_GetPropertyWithNull()](capi-image-common-h.md#oh_picturemetadata_getpropertywithnull)。 |
+| [Image_ErrorCode OH_PictureMetadata_GetPropertyWithNull(OH_PictureMetadata \*metadata, Image_String \*key, Image_String \*value)](#oh_picturemetadata_getpropertywithnull) | 获取图片元数据的属性值。输出的value.data以字符串结束符'\0'结尾。 <br>使用场景：适用于读取字符串形式的元数据属性值。与[OH_PictureMetadata_GetProperty()](capi-image-common-h.md#oh_picturemetadata_getproperty)相比，本接口返回的value.data以'\0'结尾，更适合直接按C字符串处理。 <br>使用约束：metadata、key、key->data和value均不能为空指针，key->size必须大于0。接口返回失败时，不应读取value.data。 <br>资源管理：接口执行成功后，value.data由接口分配，调用方使用完成后应使用delete[]释放。 |
 | [Image_ErrorCode OH_PictureMetadata_SetProperty(OH_PictureMetadata \*metadata, Image_String \*key, Image_String \*value)](#oh_picturemetadata_setproperty) | 根据key修改Metadata的单条属性。 <br>使用约束：metadata、key、key->data、value和value->data均不能为空指针，key->size和value->size必须大于0。 <br>资源管理：接口会读取传入的key和value内容，不持有调用方传入的Image_String指针。接口返回后，调用方仍需自行管理key和value的生命周期。 |
 | [Image_ErrorCode OH_PictureMetadata_SetBlobData(OH_PictureMetadata \*metadata, uint8_t \*blob, uint32_t blobSize)](#oh_picturemetadata_setblobdata) | 使用二进制数据替换当前元数据。 |
 | [Image_ErrorCode OH_PictureMetadata_GetBlobDataSize(OH_PictureMetadata \*metadata, uint32_t \*blobSize)](#oh_picturemetadata_getblobdatasize) | 获取元数据中blob数据的大小。 |
 | [Image_ErrorCode OH_PictureMetadata_GetBlobData(OH_PictureMetadata \*metadata, uint8_t \*blob, uint32_t blobSize)](#oh_picturemetadata_getblobdata) | 以二进制数据的形式获取元数据。 |
 | [Image_ErrorCode OH_PictureMetadata_Release(OH_PictureMetadata \*metadata)](#oh_picturemetadata_release) | 释放OH_PictureMetadata指针。 <br>使用约束：metadata不能为空指针。 <br>资源管理：调用该接口后，metadata指向的OH_PictureMetadata对象会被释放，不应继续使用。 |
-| [Image_ErrorCode OH_PictureMetadata_Clone(OH_PictureMetadata \*oldMetadata, OH_PictureMetadata \*\*newMetadata)](#oh_picturemetadata_clone) | 拷贝元数据。 <br>使用约束：oldMetadata和newMetadata均不能为空指针；接口返回失败时，输出参数内容不应使用。 <br>资源管理：接口成功返回的newMetadata由调用方管理，使用完成后应调用[OH_PictureMetadata_Release](capi-image-common-h.md#oh_picturemetadata_release)释放。 |
+| [Image_ErrorCode OH_PictureMetadata_Clone(OH_PictureMetadata \*oldMetadata, OH_PictureMetadata \*\*newMetadata)](#oh_picturemetadata_clone) | 拷贝元数据。 <br>使用约束：oldMetadata和newMetadata均不能为空指针；接口返回失败时，输出参数内容不应使用。 <br>资源管理：接口成功返回的newMetadata由调用方管理，使用完成后应调用[OH_PictureMetadata_Release()](capi-image-common-h.md#oh_picturemetadata_release)释放。 |
 
 ## 枚举类型说明
 
@@ -162,7 +162,7 @@ Image_ErrorCode OH_PictureMetadata_Create(Image_MetadataType metadataType, OH_Pi
 
 **描述：**
 
-创建OH_PictureMetadata指针。 <br>使用约束：metadata不能为空指针。接口返回失败时，输出参数内容不应使用。 <br>资源管理：接口成功返回的OH_PictureMetadata对象由调用方管理，使用完成后应调用[OH_PictureMetadata_Release](capi-image-common-h.md#oh_picturemetadata_release)释放。
+创建OH_PictureMetadata指针。 <br>使用约束：metadata不能为空指针。接口返回失败时，输出参数内容不应使用。 <br>资源管理：接口成功返回的OH_PictureMetadata对象由调用方管理，使用完成后应调用[OH_PictureMetadata_Release()](capi-image-common-h.md#oh_picturemetadata_release)释放。
 
 <!--Device-Image_ErrorCode OH_PictureMetadata_Create(Image_MetadataType metadataType, OH_PictureMetadata **metadata)--><!--Device-Image_ErrorCode OH_PictureMetadata_Create(Image_MetadataType metadataType, OH_PictureMetadata **metadata)-End-->
 
@@ -191,7 +191,7 @@ Image_ErrorCode OH_PictureMetadata_GetProperty(OH_PictureMetadata *metadata, Ima
 
 **描述：**
 
-根据key获取Metadata的单条属性。该接口获取到的value.data缺少字符串结束符'\0'，请谨慎使用。 <br>使用约束：metadata、key、key->data和value均不能为空指针，key->size必须大于0。接口返回失败时，不应读取value.data。 <br>资源管理：接口执行成功后，value.data由接口分配，调用方使用完成后应使用delete[]释放。该接口返回的value.data不以字符串结束符'\0'结尾，如需按C字符串处理，建议使用 [OH_PictureMetadata_GetPropertyWithNull](capi-image-common-h.md#oh_picturemetadata_getpropertywithnull)。
+根据key获取Metadata的单条属性。该接口获取到的value.data缺少字符串结束符'\0'，请谨慎使用。 <br>使用约束：metadata、key、key->data和value均不能为空指针，key->size必须大于0。接口返回失败时，不应读取value.data。 <br>资源管理：接口执行成功后，value.data由接口分配，调用方使用完成后应使用delete[]释放。该接口返回的value.data不以字符串结束符'\0'结尾，如需按C字符串处理，建议使用 [OH_PictureMetadata_GetPropertyWithNull()](capi-image-common-h.md#oh_picturemetadata_getpropertywithnull)。
 
 <!--Device-Image_ErrorCode OH_PictureMetadata_GetProperty(OH_PictureMetadata *metadata, Image_String *key, Image_String *value)--><!--Device-Image_ErrorCode OH_PictureMetadata_GetProperty(OH_PictureMetadata *metadata, Image_String *key, Image_String *value)-End-->
 
@@ -221,7 +221,7 @@ Image_ErrorCode OH_PictureMetadata_GetPropertyWithNull(OH_PictureMetadata *metad
 
 **描述：**
 
-获取图片元数据的属性值。输出的value.data以字符串结束符'\0'结尾。 <br>使用场景：适用于读取字符串形式的元数据属性值。与[OH_PictureMetadata_GetProperty](capi-image-common-h.md#oh_picturemetadata_getproperty)相比，本接口返回的value.data以'\0'结尾，更适合直接按C字符串处理。 <br>使用约束：metadata、key、key->data和value均不能为空指针，key->size必须大于0。接口返回失败时，不应读取value.data。 <br>资源管理：接口执行成功后，value.data由接口分配，调用方使用完成后应使用delete[]释放。
+获取图片元数据的属性值。输出的value.data以字符串结束符'\0'结尾。 <br>使用场景：适用于读取字符串形式的元数据属性值。与[OH_PictureMetadata_GetProperty()](capi-image-common-h.md#oh_picturemetadata_getproperty)相比，本接口返回的value.data以'\0'结尾，更适合直接按C字符串处理。 <br>使用约束：metadata、key、key->data和value均不能为空指针，key->size必须大于0。接口返回失败时，不应读取value.data。 <br>资源管理：接口执行成功后，value.data由接口分配，调用方使用完成后应使用delete[]释放。
 
 <!--Device-Image_ErrorCode OH_PictureMetadata_GetPropertyWithNull(OH_PictureMetadata *metadata, Image_String *key, Image_String *value)--><!--Device-Image_ErrorCode OH_PictureMetadata_GetPropertyWithNull(OH_PictureMetadata *metadata, Image_String *key, Image_String *value)-End-->
 
@@ -398,7 +398,7 @@ Image_ErrorCode OH_PictureMetadata_Clone(OH_PictureMetadata *oldMetadata, OH_Pic
 
 **描述：**
 
-拷贝元数据。 <br>使用约束：oldMetadata和newMetadata均不能为空指针；接口返回失败时，输出参数内容不应使用。 <br>资源管理：接口成功返回的newMetadata由调用方管理，使用完成后应调用[OH_PictureMetadata_Release](capi-image-common-h.md#oh_picturemetadata_release)释放。
+拷贝元数据。 <br>使用约束：oldMetadata和newMetadata均不能为空指针；接口返回失败时，输出参数内容不应使用。 <br>资源管理：接口成功返回的newMetadata由调用方管理，使用完成后应调用[OH_PictureMetadata_Release()](capi-image-common-h.md#oh_picturemetadata_release)释放。
 
 <!--Device-Image_ErrorCode OH_PictureMetadata_Clone(OH_PictureMetadata *oldMetadata, OH_PictureMetadata **newMetadata)--><!--Device-Image_ErrorCode OH_PictureMetadata_Clone(OH_PictureMetadata *oldMetadata, OH_PictureMetadata **newMetadata)-End-->
 

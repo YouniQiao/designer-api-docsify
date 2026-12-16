@@ -2,7 +2,7 @@
 
 ## 概述
 
-声明滤镜效果的接口。用于创建和管理多种滤镜效果，包括毛玻璃模糊、亮度调节、灰度转换、颜色反转等， 支持通过自定义矩阵实现丰富的图像处理效果，适用于图像编辑、照片美化、视觉特效等场景。<br> 必须成对调用[OH_Filter_CreateEffect](capi-effect-filter-h.md#oh_filter_createeffect)和[OH_Filter_Release](capi-effect-filter-h.md#oh_filter_release)，确保资源正确释放。 <br>本文件接口均不支持多线程调用。
+声明滤镜效果的接口。用于创建和管理多种滤镜效果，包括毛玻璃模糊、亮度调节、灰度转换、颜色反转等， 支持通过自定义矩阵实现丰富的图像处理效果，适用于图像编辑、照片美化、视觉特效等场景。<br> 必须成对调用[OH_Filter_CreateEffect()](capi-effect-filter-h.md#oh_filter_createeffect)和[OH_Filter_Release()](capi-effect-filter-h.md#oh_filter_release)，确保资源正确释放。 <br>本文件接口均不支持多线程调用。
 
 **引用文件：** <native_effect/effect_filter.h>
 
@@ -48,7 +48,7 @@ EffectErrorCode OH_Filter_CreateEffect(OH_PixelmapNative* pixelmap, OH_Filter** 
 
 **起始版本：** 12
 
-**资源释放：** [OH_Filter_Release](#oh_filter_release)
+**资源释放：** [OH_Filter_Release()](#oh_filter_release)
 
 **参数：**
 

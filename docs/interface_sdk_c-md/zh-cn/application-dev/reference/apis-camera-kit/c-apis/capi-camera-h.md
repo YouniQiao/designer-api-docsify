@@ -46,7 +46,7 @@
 | [OH_Camera_PhysicalAperture](capi-oh-camera-oh-camera-physicalaperture.md) | OH_Camera_PhysicalAperture | 物理光圈配置。 |
 | [OH_Camera_ZoomPointInfo](capi-oh-camera-oh-camera-zoompointinfo.md) | OH_Camera_ZoomPointInfo | 描述变焦点信息。 |
 | [OH_Camera_Rect_Ext](capi-oh-camera-oh-camera-rect-ext.md) | OH_Camera_Rect_Ext | 矩形定义。<br> 检测点应在0-1坐标系内，该坐标系左上角为(0，0)，右下角为(1，1)。<br> 此坐标系以设备充电口在右侧时的横向设备方向为基准。<br> 例如应用的预览界面布局以设备充电口在下侧时的竖向方向为基准，布局宽高为(w，h)，返回点为(x，y)，则转换后的坐标点为(1-y，x)。 |
-| [Camera_Manager](capi-oh-camera-camera-manager.md) | Camera_Manager | 相机管理器对象。<br> 可以使用[OH_Camera_GetCameraManager](capi-camera-h.md#oh_camera_getcameramanager)方法创建指针。 |
+| [Camera_Manager](capi-oh-camera-camera-manager.md) | Camera_Manager | 相机管理器对象。<br> 可以使用[OH_Camera_GetCameraManager()](capi-camera-h.md#oh_camera_getcameramanager)方法创建指针。 |
 
 ### 枚举
 
@@ -395,9 +395,9 @@ enum Camera_ExposureMode
 | -- | -- |
 | EXPOSURE_MODE_UNSPECIFIED = -1 | 曝光模式未指定。<br>**起始版本：** 24<br><!--Device-EXPOSURE_MODE_UNSPECIFIED = -1--><!--Device-EXPOSURE_MODE_UNSPECIFIED = -1-End--> |
 | EXPOSURE_MODE_LOCKED = 0 | 锁定曝光模式。 不支持曝光区域中心点设置。<br>设置该模式后，每次拍照时曝光都会默认锁定。<br><!--Device-EXPOSURE_MODE_LOCKED = 0--><!--Device-EXPOSURE_MODE_LOCKED = 0-End--> |
-| EXPOSURE_MODE_AUTO = 1 | 自动曝光模式。支持曝光区域中心点设置，可以使用[OH_CaptureSession_SetMeteringPoint](capi-capture-session-h.md#oh_capturesession_setmeteringpoint)接口设置曝光区域中心点。<br>设置该模式后，仅设置后的首次拍照生效。<br><!--Device-EXPOSURE_MODE_AUTO = 1--><!--Device-EXPOSURE_MODE_AUTO = 1-End--> |
+| EXPOSURE_MODE_AUTO = 1 | 自动曝光模式。支持曝光区域中心点设置，可以使用[OH_CaptureSession_SetMeteringPoint()](capi-capture-session-h.md#oh_capturesession_setmeteringpoint)接口设置曝光区域中心点。<br>设置该模式后，仅设置后的首次拍照生效。<br><!--Device-EXPOSURE_MODE_AUTO = 1--><!--Device-EXPOSURE_MODE_AUTO = 1-End--> |
 | EXPOSURE_MODE_CONTINUOUS_AUTO = 2 | 连续自动曝光。<br>设置该模式后，拍照系统会根据每次的环境变化自动调整曝光。<br><!--Device-EXPOSURE_MODE_CONTINUOUS_AUTO = 2--><!--Device-EXPOSURE_MODE_CONTINUOUS_AUTO = 2-End--> |
-| EXPOSURE_MODE_MANUAL = 3 | 手动曝光模式。可以使用[OH_CaptureSession_SetExposureDuration](capi-capture-session-h.md#oh_capturesession_setexposureduration)接口设置曝光时长。<br>**起始版本：** 24<br><!--Device-EXPOSURE_MODE_MANUAL = 3--><!--Device-EXPOSURE_MODE_MANUAL = 3-End--> |
+| EXPOSURE_MODE_MANUAL = 3 | 手动曝光模式。可以使用[OH_CaptureSession_SetExposureDuration()](capi-capture-session-h.md#oh_capturesession_setexposureduration)接口设置曝光时长。<br>**起始版本：** 24<br><!--Device-EXPOSURE_MODE_MANUAL = 3--><!--Device-EXPOSURE_MODE_MANUAL = 3-End--> |
 
 ### OH_Camera_ExposureMeteringMode
 

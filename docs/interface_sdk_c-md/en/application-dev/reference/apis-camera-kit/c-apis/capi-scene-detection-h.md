@@ -86,7 +86,7 @@ Defines the callback function of the scene detection feature (such as dark light
 
 | Parameter | Description |
 | -- | -- |
-| void \*context | [in] Context transferred by the user through [OH_Camera_SceneDetection_RegisterSceneFeatureDetectionResultCallback](capi-scene-detection-h.md#oh_camera_scenedetection_registerscenefeaturedetectionresultcallback). |
+| void \*context | [in] Context transferred by the user through [OH_Camera_SceneDetection_RegisterSceneFeatureDetectionResultCallback()](capi-scene-detection-h.md#oh_camera_scenedetection_registerscenefeaturedetectionresultcallback). |
 | [OH_Camera_SceneFeatureDetectionResult](capi-camera-oh-camera-scenefeaturedetectionresult.md) \*detectionResult | [in] Pointer to [OH_Camera_SceneFeatureDetectionResult](capi-camera-oh-camera-scenefeaturedetectionresult.md) returned by the callback. This parameter is valid only during the callback. |
 
 ### OH_Camera_SceneFeatureDetectionResult_GetFeatureType()

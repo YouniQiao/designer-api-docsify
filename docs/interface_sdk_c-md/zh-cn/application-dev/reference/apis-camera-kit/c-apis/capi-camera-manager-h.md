@@ -45,7 +45,7 @@
 | [Camera_ErrorCode OH_CameraManager_CreateCameraInput_WithPositionAndType(Camera_Manager\* cameraManager, Camera_Position position, Camera_Type type, Camera_Input\*\* cameraInput)](#oh_cameramanager_createcamerainput_withpositionandtype) | - | 创建具有位置和类型的相机输入实例。 |
 | [Camera_ErrorCode OH_CameraManager_CreatePreviewOutput(Camera_Manager\* cameraManager, const Camera_Profile\* profile, const char\* surfaceId, Camera_PreviewOutput\*\* previewOutput)](#oh_cameramanager_createpreviewoutput) | - | 创建预览输出实例。 |
 | [Camera_ErrorCode OH_CameraManager_CreatePreviewOutputUsedInPreconfig(Camera_Manager\* cameraManager, const char\* surfaceId, Camera_PreviewOutput\*\* previewOutput)](#oh_cameramanager_createpreviewoutputusedinpreconfig) | - | 创建在预配置流中使用的预览输出实例。 |
-| [Camera_ErrorCode OH_CameraManager_CreateDeferredPreviewOutput(const Camera_Manager\* cameraManager, const Camera_Profile\* profile, Camera_PreviewOutput\*\* previewOutput)](#oh_cameramanager_createdeferredpreviewoutput) | - | 创建延迟预览输出实例。使用结束后，必须调用[OH_PreviewOutput_Release](capi-preview-output-h.md#oh_previewoutput_release)释放预览输出实例。 |
+| [Camera_ErrorCode OH_CameraManager_CreateDeferredPreviewOutput(const Camera_Manager\* cameraManager, const Camera_Profile\* profile, Camera_PreviewOutput\*\* previewOutput)](#oh_cameramanager_createdeferredpreviewoutput) | - | 创建延迟预览输出实例。使用结束后，必须调用[OH_PreviewOutput_Release()](capi-preview-output-h.md#oh_previewoutput_release)释放预览输出实例。 |
 | [Camera_ErrorCode OH_CameraManager_CreatePhotoOutput(Camera_Manager\* cameraManager, const Camera_Profile\* profile, const char\* surfaceId, Camera_PhotoOutput\*\* photoOutput)](#oh_cameramanager_createphotooutput) | - | 创建一个拍照输出实例。该接口只支持创建JPEG格式的拍照输出对象。 |
 | [Camera_ErrorCode OH_CameraManager_CreatePhotoOutputUsedInPreconfig(Camera_Manager\* cameraManager, const char\* surfaceId, Camera_PhotoOutput\*\* photoOutput)](#oh_cameramanager_createphotooutputusedinpreconfig) | - | 创建在预配置流中使用的照片输出实例。 |
 | [Camera_ErrorCode OH_CameraManager_CreatePhotoOutputWithoutSurface(Camera_Manager \*cameraManager, const Camera_Profile \*profile, Camera_PhotoOutput \*\*photoOutput)](#oh_cameramanager_createphotooutputwithoutsurface) | - | 创建照片输出实例，调用此函数不需要surfaceId。 |
@@ -683,7 +683,7 @@ Camera_ErrorCode OH_CameraManager_CreateDeferredPreviewOutput(const Camera_Manag
 
 **描述：**
 
-创建延迟预览输出实例。使用结束后，必须调用[OH_PreviewOutput_Release](capi-preview-output-h.md#oh_previewoutput_release)释放预览输出实例。
+创建延迟预览输出实例。使用结束后，必须调用[OH_PreviewOutput_Release()](capi-preview-output-h.md#oh_previewoutput_release)释放预览输出实例。
 
 <!--Device-Camera_ErrorCode OH_CameraManager_CreateDeferredPreviewOutput(const Camera_Manager* cameraManager, const Camera_Profile* profile, Camera_PreviewOutput** previewOutput)--><!--Device-Camera_ErrorCode OH_CameraManager_CreateDeferredPreviewOutput(const Camera_Manager* cameraManager, const Camera_Profile* profile, Camera_PreviewOutput** previewOutput)-End-->
 
@@ -1235,7 +1235,7 @@ Camera_ErrorCode OH_CameraManager_GetCameraConcurrentInfos(Camera_Manager* camer
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_Manager](capi-oh-camera-camera-manager.md)\* cameraManager | 相机管理器实例。 |
-| [const Camera_Device](capi-oh-camera-camera-device.md)\* camera | 用于查询的Camera_Device相机设备列表，推荐设置为包含[OH_CameraManager_GetCameraDevice](capi-camera-manager-h.md#oh_cameramanager_getcameradevice)获取的前置与后置两个相机设备的相机设备列表。 |
+| [const Camera_Device](capi-oh-camera-camera-device.md)\* camera | 用于查询的Camera_Device相机设备列表，推荐设置为包含[OH_CameraManager_GetCameraDevice()](capi-camera-manager-h.md#oh_cameramanager_getcameradevice)获取的前置与后置两个相机设备的相机设备列表。 |
 | uint32_t deviceSize | 用于查询的相机设备列表长度, 必须设置为2（表示前置与后置两个用于并发的相机设备）。 |
 | [Camera_ConcurrentInfo](capi-oh-camera-camera-concurrentinfo.md)\*\* cameraConcurrentInfo | 查询到的相机并发能力数组Camera_ConcurrentInfo，作为入参应当默认设置为空。 <br>如果相机支持并发，cameraConcurrentInfo会被赋值为查询到的相机并发能力数组Camera_ConcurrentInfo。 <br>如果相机不支持并发，不会对cameraConcurrentInfo进行更改，并且返回错误码[Camera_ErrorCode](capi-camera-h.md#camera_errorcode).CAMERA_SERVICE_FATAL_ERROR。 |
 | uint32_t\* infoSize | 查询到的相机并发能力数组长度，作为入参应当默认设置为0。 <br>如果相机支持并发，infoSize会被赋值为查询到的相机并发能力数组长度。 <br>如果相机不支持并发，不会对infoSize进行更改，并且返回错误码[Camera_ErrorCode](capi-camera-h.md#camera_errorcode).CAMERA_SERVICE_FATAL_ERROR。 |

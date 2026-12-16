@@ -18,15 +18,15 @@
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [OH_Pixelmap_HdrStaticMetadata](capi-image-nativemodule-oh-pixelmap-hdrstaticmetadata.md) | OH_Pixelmap_HdrStaticMetadata | 表示HDR_STATIC_METADATA关键字对应的静态元数据值，用于描述HDR显示设备的能力信息及内容亮度特征 （如三基色坐标、白点坐标、最值亮度、内容最大亮度等），在调用[OH_PixelmapNative_SetMetadata](capi-pixelmap-native-h.md#oh_pixelmapnative_setmetadata)和 [OH_PixelmapNative_GetMetadata](capi-pixelmap-native-h.md#oh_pixelmapnative_getmetadata)时作为[OH_Pixelmap_HdrMetadataValue](capi-image-nativemodule-oh-pixelmap-hdrmetadatavalue.md)的成员使用。 |
-| [OH_Pixelmap_HdrDynamicMetadata](capi-image-nativemodule-oh-pixelmap-hdrdynamicmetadata.md) | OH_Pixelmap_HdrDynamicMetadata | 表示HDR_DYNAMIC_METADATA关键字对应的动态元数据值，用于存储HDR图像的动态元数据。 HDR动态元数据可用于在显示过程中动态调整HDR图像的显示参数，以适配不同显示设备的能力，获得更准确的HDR显示效果。 在调用[OH_PixelmapNative_SetMetadata](capi-pixelmap-native-h.md#oh_pixelmapnative_setmetadata)和[OH_PixelmapNative_GetMetadata](capi-pixelmap-native-h.md#oh_pixelmapnative_getmetadata)时作为 [OH_Pixelmap_HdrMetadataValue](capi-image-nativemodule-oh-pixelmap-hdrmetadatavalue.md)的成员使用。 |
-| [OH_Pixelmap_HdrGainmapMetadata](capi-image-nativemodule-oh-pixelmap-hdrgainmapmetadata.md) | OH_Pixelmap_HdrGainmapMetadata | 表示HDR_GAINMAP_METADATA关键字对应的增益图相关元数据值，参考ISO 21496-1。 用于描述HDR增益图的版本、通道数、提亮比、偏移量及各通道增益曲线等参数，在调用[OH_PixelmapNative_SetMetadata](capi-pixelmap-native-h.md#oh_pixelmapnative_setmetadata)和 [OH_PixelmapNative_GetMetadata](capi-pixelmap-native-h.md#oh_pixelmapnative_getmetadata)时作为[OH_Pixelmap_HdrMetadataValue](capi-image-nativemodule-oh-pixelmap-hdrmetadatavalue.md)的成员使用， 适用于HDR图像增益映射元数据的设置与获取场景。 |
-| [OH_Pixelmap_HdrMetadataValue](capi-image-nativemodule-oh-pixelmap-hdrmetadatavalue.md) | OH_Pixelmap_HdrMetadataValue | Pixelmap使用的HDR元数据值，和OH_Pixelmap_HdrMetadataKey相对应。当传入相应的[OH_Pixelmap_HdrMetadataKey](capi-pixelmap-native-h.md#oh_pixelmap_hdrmetadatakey)中的关键字作为入参时， 可通过本结构体设置或获取对应类型的元数据值。该结构体用于[OH_PixelmapNative_SetMetadata](capi-pixelmap-native-h.md#oh_pixelmapnative_setmetadata)及[OH_PixelmapNative_GetMetadata](capi-pixelmap-native-h.md#oh_pixelmapnative_getmetadata)接口， 适用于需要对HDR图像进行元数据管理与渲染处理的场景，帮助应用正确设置和获取HDR元数据以实现HDR图像的高动态范围显示效果。 |
-| [OH_PixelmapNative](capi-image-nativemodule-oh-pixelmapnative.md) | - | OH_PixelmapNative是Native层封装的图像解码后无压缩的位图格式结构体，支持像素数据读写、不透明度设置、缩放、平移、旋转、 翻转、裁剪等操作，适用于需要在Native层对Pixelmap进行像素级处理与变换的场景。 <br>创建OH_PixelmapNative需要使用[OH_PixelmapNative_CreatePixelmap](capi-pixelmap-native-h.md#oh_pixelmapnative_createpixelmap)系列函数，该函数在未指定源像素格式时， 会默认按BGRA_8888格式解析源像素数据。使用完毕后，必须调用[OH_PixelmapNative_Release](capi-pixelmap-native-h.md#oh_pixelmapnative_release)函数释放资源，两者需配对使用， 否则会导致内存泄漏。 |
+| [OH_Pixelmap_HdrStaticMetadata](capi-image-nativemodule-oh-pixelmap-hdrstaticmetadata.md) | OH_Pixelmap_HdrStaticMetadata | 表示HDR_STATIC_METADATA关键字对应的静态元数据值，用于描述HDR显示设备的能力信息及内容亮度特征 （如三基色坐标、白点坐标、最值亮度、内容最大亮度等），在调用[OH_PixelmapNative_SetMetadata()](capi-pixelmap-native-h.md#oh_pixelmapnative_setmetadata)和 [OH_PixelmapNative_GetMetadata()](capi-pixelmap-native-h.md#oh_pixelmapnative_getmetadata)时作为[OH_Pixelmap_HdrMetadataValue](capi-image-nativemodule-oh-pixelmap-hdrmetadatavalue.md)的成员使用。 |
+| [OH_Pixelmap_HdrDynamicMetadata](capi-image-nativemodule-oh-pixelmap-hdrdynamicmetadata.md) | OH_Pixelmap_HdrDynamicMetadata | 表示HDR_DYNAMIC_METADATA关键字对应的动态元数据值，用于存储HDR图像的动态元数据。 HDR动态元数据可用于在显示过程中动态调整HDR图像的显示参数，以适配不同显示设备的能力，获得更准确的HDR显示效果。 在调用[OH_PixelmapNative_SetMetadata()](capi-pixelmap-native-h.md#oh_pixelmapnative_setmetadata)和[OH_PixelmapNative_GetMetadata()](capi-pixelmap-native-h.md#oh_pixelmapnative_getmetadata)时作为 [OH_Pixelmap_HdrMetadataValue](capi-image-nativemodule-oh-pixelmap-hdrmetadatavalue.md)的成员使用。 |
+| [OH_Pixelmap_HdrGainmapMetadata](capi-image-nativemodule-oh-pixelmap-hdrgainmapmetadata.md) | OH_Pixelmap_HdrGainmapMetadata | 表示HDR_GAINMAP_METADATA关键字对应的增益图相关元数据值，参考ISO 21496-1。 用于描述HDR增益图的版本、通道数、提亮比、偏移量及各通道增益曲线等参数，在调用[OH_PixelmapNative_SetMetadata()](capi-pixelmap-native-h.md#oh_pixelmapnative_setmetadata)和 [OH_PixelmapNative_GetMetadata()](capi-pixelmap-native-h.md#oh_pixelmapnative_getmetadata)时作为[OH_Pixelmap_HdrMetadataValue](capi-image-nativemodule-oh-pixelmap-hdrmetadatavalue.md)的成员使用， 适用于HDR图像增益映射元数据的设置与获取场景。 |
+| [OH_Pixelmap_HdrMetadataValue](capi-image-nativemodule-oh-pixelmap-hdrmetadatavalue.md) | OH_Pixelmap_HdrMetadataValue | Pixelmap使用的HDR元数据值，和OH_Pixelmap_HdrMetadataKey相对应。当传入相应的[OH_Pixelmap_HdrMetadataKey](capi-pixelmap-native-h.md#oh_pixelmap_hdrmetadatakey)中的关键字作为入参时， 可通过本结构体设置或获取对应类型的元数据值。该结构体用于[OH_PixelmapNative_SetMetadata()](capi-pixelmap-native-h.md#oh_pixelmapnative_setmetadata)及[OH_PixelmapNative_GetMetadata()](capi-pixelmap-native-h.md#oh_pixelmapnative_getmetadata)接口， 适用于需要对HDR图像进行元数据管理与渲染处理的场景，帮助应用正确设置和获取HDR元数据以实现HDR图像的高动态范围显示效果。 |
+| [OH_PixelmapNative](capi-image-nativemodule-oh-pixelmapnative.md) | - | OH_PixelmapNative是Native层封装的图像解码后无压缩的位图格式结构体，支持像素数据读写、不透明度设置、缩放、平移、旋转、 翻转、裁剪等操作，适用于需要在Native层对Pixelmap进行像素级处理与变换的场景。 <br>创建OH_PixelmapNative需要使用[OH_PixelmapNative_CreatePixelmap()](capi-pixelmap-native-h.md#oh_pixelmapnative_createpixelmap)系列函数，该函数在未指定源像素格式时， 会默认按BGRA_8888格式解析源像素数据。使用完毕后，必须调用[OH_PixelmapNative_Release()](capi-pixelmap-native-h.md#oh_pixelmapnative_release)函数释放资源，两者需配对使用， 否则会导致内存泄漏。 |
 | [OH_NativeBuffer](capi-image-nativemodule-oh-nativebuffer.md) | - | NativeBuffer结构体类型，用于执行NativeBuffer相关操作。 |
 | [OH_NativeColorSpaceManager](capi-image-nativemodule-oh-nativecolorspacemanager.md) | OH_NativeColorSpaceManager | NativeColorSpaceManager结构体类型，用于执行NativeColorSpaceManager相关操作。 |
-| [OH_Pixelmap_InitializationOptions](capi-image-nativemodule-oh-pixelmap-initializationoptions.md) | - | OH_Pixelmap_InitializationOptions是Native层封装的初始化选项结构体，用于在创建Pixelmap时指定其属性， 可配置图片宽高、像素格式、透明度类型等参数，适用于需要在Native层创建Pixelmap并自定义其初始化属性的场景。 <br>使用[OH_PixelmapInitializationOptions_Create](capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_create)函数创建OH_Pixelmap_InitializationOptions对象； 使用完成后需调用[OH_PixelmapInitializationOptions_Release](capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_release)函数释放资源，两者需配对使用，否则会导致内存泄漏。 |
-| [OH_Pixelmap_ImageInfo](capi-image-nativemodule-oh-pixelmap-imageinfo.md) | - | OH_Pixelmap_ImageInfo是Native层封装的图像像素信息结构体，保存图像像素的宽高、行跨距、像素格式、透明度类型、 是否为HDR等信息，适用于在Native层查询Pixelmap属性的场景。 <br>创建OH_Pixelmap_ImageInfo对象使用[OH_PixelmapImageInfo_Create](capi-pixelmap-native-h.md#oh_pixelmapimageinfo_create)函数， 使用完成后需调用[OH_PixelmapImageInfo_Release](capi-pixelmap-native-h.md#oh_pixelmapimageinfo_release)函数释放资源，两者需配对使用，否则会导致内存泄漏。 |
+| [OH_Pixelmap_InitializationOptions](capi-image-nativemodule-oh-pixelmap-initializationoptions.md) | - | OH_Pixelmap_InitializationOptions是Native层封装的初始化选项结构体，用于在创建Pixelmap时指定其属性， 可配置图片宽高、像素格式、透明度类型等参数，适用于需要在Native层创建Pixelmap并自定义其初始化属性的场景。 <br>使用[OH_PixelmapInitializationOptions_Create()](capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_create)函数创建OH_Pixelmap_InitializationOptions对象； 使用完成后需调用[OH_PixelmapInitializationOptions_Release()](capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_release)函数释放资源，两者需配对使用，否则会导致内存泄漏。 |
+| [OH_Pixelmap_ImageInfo](capi-image-nativemodule-oh-pixelmap-imageinfo.md) | - | OH_Pixelmap_ImageInfo是Native层封装的图像像素信息结构体，保存图像像素的宽高、行跨距、像素格式、透明度类型、 是否为HDR等信息，适用于在Native层查询Pixelmap属性的场景。 <br>创建OH_Pixelmap_ImageInfo对象使用[OH_PixelmapImageInfo_Create()](capi-pixelmap-native-h.md#oh_pixelmapimageinfo_create)函数， 使用完成后需调用[OH_PixelmapImageInfo_Release()](capi-pixelmap-native-h.md#oh_pixelmapimageinfo_release)函数释放资源，两者需配对使用，否则会导致内存泄漏。 |
 
 ### 枚举
 
@@ -35,7 +35,7 @@
 | [PIXELMAP_ALPHA_TYPE](#pixelmap_alpha_type) | PIXELMAP_ALPHA_TYPE | Pixelmap透明度类型。 |
 | [PIXEL_FORMAT](#pixel_format) | PIXEL_FORMAT | 图像的像素格式，包含像素数据的颜色通道排列和位深信息。 |
 | [OH_PixelmapNative_AntiAliasingLevel](#oh_pixelmapnative_antialiasinglevel) | OH_PixelmapNative_AntiAliasingLevel | Pixelmap缩放时采用的缩放算法。 |
-| [OH_Pixelmap_HdrMetadataKey](#oh_pixelmap_hdrmetadatakey) | OH_Pixelmap_HdrMetadataKey | Pixelmap使用的HDR相关元数据信息的关键字，用于[OH_PixelmapNative_SetMetadata](capi-pixelmap-native-h.md#oh_pixelmapnative_setmetadata)及[OH_PixelmapNative_GetMetadata](capi-pixelmap-native-h.md#oh_pixelmapnative_getmetadata)。 |
+| [OH_Pixelmap_HdrMetadataKey](#oh_pixelmap_hdrmetadatakey) | OH_Pixelmap_HdrMetadataKey | Pixelmap使用的HDR相关元数据信息的关键字，用于[OH_PixelmapNative_SetMetadata()](capi-pixelmap-native-h.md#oh_pixelmapnative_setmetadata)及[OH_PixelmapNative_GetMetadata()](capi-pixelmap-native-h.md#oh_pixelmapnative_getmetadata)。 |
 | [OH_Pixelmap_HdrMetadataType](#oh_pixelmap_hdrmetadatatype) | OH_Pixelmap_HdrMetadataType | HDR_METADATA_TYPE关键字对应的值。 |
 
 ### 函数
@@ -64,11 +64,11 @@
 | [Image_ErrorCode OH_PixelmapImageInfo_GetAlphaMode(OH_Pixelmap_ImageInfo \*info, int32_t \*alphaMode)](#oh_pixelmapimageinfo_getalphamode) | 获取图片透明通道类型。 |
 | [Image_ErrorCode OH_PixelmapImageInfo_GetRowStride(OH_Pixelmap_ImageInfo \*info, uint32_t \*rowStride)](#oh_pixelmapimageinfo_getrowstride) | 获取行跨距。 <br>跨距，图像每行像素占用的真实内存大小。单位：字节（Byte）。 跨距 = 图像宽度 × 每像素字节数 + 填充（padding），填充是每行像素的末尾为内存对齐所增加的空白区域。 |
 | [Image_ErrorCode OH_PixelmapImageInfo_GetPixelFormat(OH_Pixelmap_ImageInfo \*info, int32_t \*pixelFormat)](#oh_pixelmapimageinfo_getpixelformat) | 获取像素格式。 |
-| [Image_ErrorCode OH_PixelmapImageInfo_GetAlphaType(OH_Pixelmap_ImageInfo \*info, int32_t \*alphaType)](#oh_pixelmapimageinfo_getalphatype) | 获取OH_PixelmapImageInfo默认的透明度类型。若要获取图片当前透明度类型，请使用[OH_PixelmapImageInfo_GetAlphaMode](capi-pixelmap-native-h.md#oh_pixelmapimageinfo_getalphamode)。 |
+| [Image_ErrorCode OH_PixelmapImageInfo_GetAlphaType(OH_Pixelmap_ImageInfo \*info, int32_t \*alphaType)](#oh_pixelmapimageinfo_getalphatype) | 获取OH_PixelmapImageInfo默认的透明度类型。若要获取图片当前透明度类型，请使用[OH_PixelmapImageInfo_GetAlphaMode()](capi-pixelmap-native-h.md#oh_pixelmapimageinfo_getalphamode)。 |
 | [Image_ErrorCode OH_PixelmapImageInfo_GetDynamicRange(OH_Pixelmap_ImageInfo \*info, bool \*isHdr)](#oh_pixelmapimageinfo_getdynamicrange) | 获取Pixelmap是否为高动态范围的信息。 |
 | [Image_ErrorCode OH_PixelmapImageInfo_Release(OH_Pixelmap_ImageInfo \*info)](#oh_pixelmapimageinfo_release) | 释放OH_Pixelmap_ImageInfo指针。 |
 | [Image_ErrorCode OH_PixelmapNative_CreatePixelmap(uint8_t \*data, size_t dataLength, OH_Pixelmap_InitializationOptions \*options, OH_PixelmapNative \*\*pixelmap)](#oh_pixelmapnative_createpixelmap) | 通过像素数据和图像属性创建Pixelmap。 <br>此接口不支持创建以下像素格式的Pixelmap：PIXEL_FORMAT_RGBA_1010102、PIXEL_FORMAT_YCBCR_P010和PIXEL_FORMAT_YCRCB_P010。 |
-| [Image_ErrorCode OH_PixelmapNative_CreatePixelmapUsingAllocator(uint8_t \*data, size_t dataLength, OH_Pixelmap_InitializationOptions \*options, IMAGE_ALLOCATOR_MODE allocator, OH_PixelmapNative \*\*pixelmap)](#oh_pixelmapnative_createpixelmapusingallocator) | 通过像素数据和图像属性创建Pixelmap，可以通过allocator指定内存类型。 <br>此接口不支持创建以下像素格式的Pixelmap：PIXEL_FORMAT_YCBCR_P010和PIXEL_FORMAT_YCRCB_P010。 <br>在处理此接口返回的像素图时，需要考虑行跨距的影响。行跨距即图像每行占用的真实内存大小，可能因内存对齐而大于图像宽度乘以单位像素字节数， 请参考[OH_PixelmapInitializationOptions_GetRowStride](capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_getrowstride)获取详细说明。 |
+| [Image_ErrorCode OH_PixelmapNative_CreatePixelmapUsingAllocator(uint8_t \*data, size_t dataLength, OH_Pixelmap_InitializationOptions \*options, IMAGE_ALLOCATOR_MODE allocator, OH_PixelmapNative \*\*pixelmap)](#oh_pixelmapnative_createpixelmapusingallocator) | 通过像素数据和图像属性创建Pixelmap，可以通过allocator指定内存类型。 <br>此接口不支持创建以下像素格式的Pixelmap：PIXEL_FORMAT_YCBCR_P010和PIXEL_FORMAT_YCRCB_P010。 <br>在处理此接口返回的像素图时，需要考虑行跨距的影响。行跨距即图像每行占用的真实内存大小，可能因内存对齐而大于图像宽度乘以单位像素字节数， 请参考[OH_PixelmapInitializationOptions_GetRowStride()](capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_getrowstride)获取详细说明。 |
 | [Image_ErrorCode OH_PixelmapNative_ConvertPixelmapNativeToNapi(napi_env env, OH_PixelmapNative \*pixelmapNative, napi_value \*pixelmapNapi)](#oh_pixelmapnative_convertpixelmapnativetonapi) | 将OH_PixelmapNative对象转换为PixelmapNapi对象。 |
 | [Image_ErrorCode OH_PixelmapNative_ConvertPixelmapNativeFromNapi(napi_env env, napi_value pixelmapNapi, OH_PixelmapNative \*\*pixelmapNative)](#oh_pixelmapnative_convertpixelmapnativefromnapi) | 将PixelmapNapi对象转换为OH_PixelmapNative对象。 |
 | [Image_ErrorCode OH_PixelmapNative_ReadPixels(OH_PixelmapNative \*pixelmap, uint8_t \*destination, size_t \*bufferSize)](#oh_pixelmapnative_readpixels) | 读取图像像素数据，并按照Pixelmap的像素格式存入缓冲区中。 |
@@ -81,31 +81,31 @@
 | [Image_ErrorCode OH_PixelmapNative_ToSdr(OH_PixelmapNative \*pixelmap)](#oh_pixelmapnative_tosdr) | 将HDR的图像内容转换为SDR的图像内容。 |
 | [Image_ErrorCode OH_PixelmapNative_GetImageInfo(OH_PixelmapNative \*pixelmap, OH_Pixelmap_ImageInfo \*imageInfo)](#oh_pixelmapnative_getimageinfo) | 获取图像像素信息。 |
 | [Image_ErrorCode OH_PixelmapNative_SetOpacity(OH_PixelmapNative \*pixelmap, float value)](#oh_pixelmapnative_setopacity) | 设置Pixelmap的不透明度。指定的不透明度值将被应用于所有像素。 |
-| [Image_ErrorCode OH_PixelmapNative_Opacity(OH_PixelmapNative \*pixelmap, float rate)](#oh_pixelmapnative_opacity) | 设置Pixelmap的不透明度。指定的不透明度值将被应用于所有像素。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_SetOpacity](capi-pixelmap-native-h.md#oh_pixelmapnative_setopacity)代替，以获得更完善的异常报错信息。 |
+| [Image_ErrorCode OH_PixelmapNative_Opacity(OH_PixelmapNative \*pixelmap, float rate)](#oh_pixelmapnative_opacity) | 设置Pixelmap的不透明度。指定的不透明度值将被应用于所有像素。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_SetOpacity()](capi-pixelmap-native-h.md#oh_pixelmapnative_setopacity)代替，以获得更完善的异常报错信息。 |
 | [Image_ErrorCode OH_PixelmapNative_ApplyScale(OH_PixelmapNative \*pixelmap, float scaleX, float scaleY)](#oh_pixelmapnative_applyscale) | 根据指定的宽高缩放倍数对Pixelmap进行水平或垂直方向的缩放。 |
-| [Image_ErrorCode OH_PixelmapNative_Scale(OH_PixelmapNative \*pixelmap, float scaleX, float scaleY)](#oh_pixelmapnative_scale) | 根据输入的缩放比例对Pixelmap进行缩放。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyScale](capi-pixelmap-native-h.md#oh_pixelmapnative_applyscale)代替，以获得更完善的异常报错信息。 |
+| [Image_ErrorCode OH_PixelmapNative_Scale(OH_PixelmapNative \*pixelmap, float scaleX, float scaleY)](#oh_pixelmapnative_scale) | 根据输入的缩放比例对Pixelmap进行缩放。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyScale()](capi-pixelmap-native-h.md#oh_pixelmapnative_applyscale)代替，以获得更完善的异常报错信息。 |
 | [Image_ErrorCode OH_PixelmapNative_ApplyScaleWithAntiAliasing(OH_PixelmapNative \*pixelmap, float scaleX, float scaleY, OH_PixelmapNative_AntiAliasingLevel level)](#oh_pixelmapnative_applyscalewithantialiasing) | 根据指定的宽高缩放倍数和缩放算法对Pixelmap进行水平或垂直方向的缩放。 |
-| [Image_ErrorCode OH_PixelmapNative_ScaleWithAntiAliasing(OH_PixelmapNative \*pixelmap, float scaleX, float scaleY, OH_PixelmapNative_AntiAliasingLevel level)](#oh_pixelmapnative_scalewithantialiasing) | 根据指定的缩放算法和输入的缩放比例对图片进行缩放。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyScaleWithAntiAliasing](capi-pixelmap-native-h.md#oh_pixelmapnative_applyscalewithantialiasing)代替，以获得更完善的异常报错信息。 |
+| [Image_ErrorCode OH_PixelmapNative_ScaleWithAntiAliasing(OH_PixelmapNative \*pixelmap, float scaleX, float scaleY, OH_PixelmapNative_AntiAliasingLevel level)](#oh_pixelmapnative_scalewithantialiasing) | 根据指定的缩放算法和输入的缩放比例对图片进行缩放。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyScaleWithAntiAliasing()](capi-pixelmap-native-h.md#oh_pixelmapnative_applyscalewithantialiasing)代替，以获得更完善的异常报错信息。 |
 | [Image_ErrorCode OH_PixelmapNative_CreateScaledPixelMap(OH_PixelmapNative \*srcPixelmap, OH_PixelmapNative \*\*dstPixelmap, float scaleX, float scaleY)](#oh_pixelmapnative_createscaledpixelmap) | 根据输入的宽高的缩放比例，创建一个新的缩放后的图像，生成的新Pixelmap不可编辑。该接口不会拷贝原图像的HDR元数据和EXIF信息。 |
 | [Image_ErrorCode OH_PixelmapNative_CreateScaledPixelMapWithAntiAliasing(OH_PixelmapNative \*srcPixelmap, OH_PixelmapNative \*\*dstPixelmap, float scaleX, float scaleY, OH_PixelmapNative_AntiAliasingLevel level)](#oh_pixelmapnative_createscaledpixelmapwithantialiasing) | 根据指定的缩放算法和输入的宽高的缩放比例，创建一个新的缩放后的图像，生成的新Pixelmap不可编辑。 该接口不会拷贝原图像的HDR元数据和EXIF信息。 |
 | [Image_ErrorCode OH_PixelmapNative_CreateAlphaPixelmap(OH_PixelmapNative \*srcPixelmap, OH_PixelmapNative \*\*dstPixelmap)](#oh_pixelmapnative_createalphapixelmap) | 从源Pixelmap创建一个仅包含Alpha通道的ALPHA_8格式的Pixelmap，生成的新Pixelmap不可编辑。 <br>如果源Pixelmap的格式是ALPHA_F16，则新生成的Pixelmap将维持ALPHA_F16格式。 |
 | [Image_ErrorCode OH_PixelmapNative_Clone(OH_PixelmapNative \*srcPixelmap, OH_PixelmapNative \*\*dstPixelmap)](#oh_pixelmapnative_clone) | 对源Pixelmap进行拷贝，生成一个新的Pixelmap。该接口不会拷贝原图像的EXIF信息。 |
 | [Image_ErrorCode OH_PixelmapNative_CreateCroppedAndScaledPixelMap(OH_PixelmapNative \*srcPixelmap, Image_Region \*region, Image_Scale \*scale, OH_PixelmapNative_AntiAliasingLevel level, OH_PixelmapNative \*\*dstPixelmap)](#oh_pixelmapnative_createcroppedandscaledpixelmap) | 基于源Pixelmap创建一个裁剪并缩放的新Pixelmap。该接口不会拷贝原图像的EXIF信息。 |
 | [Image_ErrorCode OH_PixelmapNative_ApplyTranslate(OH_PixelmapNative \*pixelmap, float x, float y)](#oh_pixelmapnative_applytranslate) | 根据指定的横向和纵向距离对Pixelmap进行水平或垂直方向的平移。 <br>平移后的图像尺寸将变为：宽度 = 原宽度 + x，高度 = 原高度 + y。 <br>如果平移造成图像尺寸扩大，新增的区域（原图范围之外）以空白填充： 非[YUV](../../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式填充为透明黑色（所有分量为0）， YUV格式填充为白色（Y分量为255、UV分量为128）。 |
-| [Image_ErrorCode OH_PixelmapNative_Translate(OH_PixelmapNative \*pixelmap, float x, float y)](#oh_pixelmapnative_translate) | 根据输入的平移距离对图片进行位置变换。 <br>平移后的图像尺寸将变为：宽度 = 原宽度 + x，高度 = 原高度 + y。 <br>如果平移造成图像尺寸扩大，新增的区域（原图范围之外）以空白填充： 非[YUV](../../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式填充为透明黑色（所有分量为0）， YUV格式填充为白色（Y分量为255、UV分量为128）。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyTranslate](capi-pixelmap-native-h.md#oh_pixelmapnative_applytranslate)代替，以获得更完善的异常报错信息。 |
+| [Image_ErrorCode OH_PixelmapNative_Translate(OH_PixelmapNative \*pixelmap, float x, float y)](#oh_pixelmapnative_translate) | 根据输入的平移距离对图片进行位置变换。 <br>平移后的图像尺寸将变为：宽度 = 原宽度 + x，高度 = 原高度 + y。 <br>如果平移造成图像尺寸扩大，新增的区域（原图范围之外）以空白填充： 非[YUV](../../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式填充为透明黑色（所有分量为0）， YUV格式填充为白色（Y分量为255、UV分量为128）。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyTranslate()](capi-pixelmap-native-h.md#oh_pixelmapnative_applytranslate)代替，以获得更完善的异常报错信息。 |
 | [Image_ErrorCode OH_PixelmapNative_ApplyRotate(OH_PixelmapNative \*pixelmap, float angle)](#oh_pixelmapnative_applyrotate) | 根据指定的角度对Pixelmap进行旋转。 <br>旋转角度入参无限制，超出[0, 360]时将根据圆周360°自动矫正（例如，-100°与260°效果相同）； [YUV](../../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式仅支持90°倍数的旋转角。 |
-| [Image_ErrorCode OH_PixelmapNative_Rotate(OH_PixelmapNative \*pixelmap, float angle)](#oh_pixelmapnative_rotate) | 根据输入的角度对图片进行旋转。 <br>旋转角度入参无限制，超出[0, 360]时将根据圆周360°自动矫正（例如，-100°与260°效果相同）； [YUV](../../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式仅支持90°倍数的旋转角。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyRotate](capi-pixelmap-native-h.md#oh_pixelmapnative_applyrotate)代替，以获得更完善的异常报错信息。 |
+| [Image_ErrorCode OH_PixelmapNative_Rotate(OH_PixelmapNative \*pixelmap, float angle)](#oh_pixelmapnative_rotate) | 根据输入的角度对图片进行旋转。 <br>旋转角度入参无限制，超出[0, 360]时将根据圆周360°自动矫正（例如，-100°与260°效果相同）； [YUV](../../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式仅支持90°倍数的旋转角。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyRotate()](capi-pixelmap-native-h.md#oh_pixelmapnative_applyrotate)代替，以获得更完善的异常报错信息。 |
 | [Image_ErrorCode OH_PixelmapNative_ApplyFlip(OH_PixelmapNative \*pixelmap, bool shouldFlipHorizontally, bool shouldFlipVertically)](#oh_pixelmapnative_applyflip) | 根据指定的水平或垂直翻转条件对Pixelmap进行翻转。 |
-| [Image_ErrorCode OH_PixelmapNative_Flip(OH_PixelmapNative \*pixelmap, bool shouldFlipHorizontally, bool shouldFlipVertically)](#oh_pixelmapnative_flip) | 根据输入的条件对图片进行翻转。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyFlip](capi-pixelmap-native-h.md#oh_pixelmapnative_applyflip)代替，以获得更完善的异常报错信息。 |
+| [Image_ErrorCode OH_PixelmapNative_Flip(OH_PixelmapNative \*pixelmap, bool shouldFlipHorizontally, bool shouldFlipVertically)](#oh_pixelmapnative_flip) | 根据输入的条件对图片进行翻转。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyFlip()](capi-pixelmap-native-h.md#oh_pixelmapnative_applyflip)代替，以获得更完善的异常报错信息。 |
 | [Image_ErrorCode OH_PixelmapNative_ApplyCrop(OH_PixelmapNative \*pixelmap, Image_Region \*region)](#oh_pixelmapnative_applycrop) | 根据指定的区域信息对Pixelmap进行裁剪。 |
-| [Image_ErrorCode OH_PixelmapNative_Crop(OH_PixelmapNative \*pixelmap, Image_Region \*region)](#oh_pixelmapnative_crop) | 根据输入的区域信息对图片进行裁剪。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyCrop](capi-pixelmap-native-h.md#oh_pixelmapnative_applycrop)代替，以获得更完善的异常报错信息。 |
-| [Image_ErrorCode OH_PixelmapNative_Release(OH_PixelmapNative \*pixelmap)](#oh_pixelmapnative_release) | 释放OH_PixelmapNative指针（当内存被[OH_PixelmapNative_AccessPixels](capi-pixelmap-native-h.md#oh_pixelmapnative_accesspixels)锁定时无法释放）。 <br>推荐使用[OH_PixelmapNative_Destroy](capi-pixelmap-native-h.md#oh_pixelmapnative_destroy)。 |
-| [Image_ErrorCode OH_PixelmapNative_Destroy(OH_PixelmapNative \*\*pixelmap)](#oh_pixelmapnative_destroy) | 释放OH_PixelmapNative指针，不受[OH_PixelmapNative_AccessPixels](capi-pixelmap-native-h.md#oh_pixelmapnative_accesspixels)锁定内存的影响。 |
+| [Image_ErrorCode OH_PixelmapNative_Crop(OH_PixelmapNative \*pixelmap, Image_Region \*region)](#oh_pixelmapnative_crop) | 根据输入的区域信息对图片进行裁剪。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyCrop()](capi-pixelmap-native-h.md#oh_pixelmapnative_applycrop)代替，以获得更完善的异常报错信息。 |
+| [Image_ErrorCode OH_PixelmapNative_Release(OH_PixelmapNative \*pixelmap)](#oh_pixelmapnative_release) | 释放OH_PixelmapNative指针（当内存被[OH_PixelmapNative_AccessPixels()](capi-pixelmap-native-h.md#oh_pixelmapnative_accesspixels)锁定时无法释放）。 <br>推荐使用[OH_PixelmapNative_Destroy()](capi-pixelmap-native-h.md#oh_pixelmapnative_destroy)。 |
+| [Image_ErrorCode OH_PixelmapNative_Destroy(OH_PixelmapNative \*\*pixelmap)](#oh_pixelmapnative_destroy) | 释放OH_PixelmapNative指针，不受[OH_PixelmapNative_AccessPixels()](capi-pixelmap-native-h.md#oh_pixelmapnative_accesspixels)锁定内存的影响。 |
 | [Image_ErrorCode OH_PixelmapNative_ConvertAlphaType(OH_PixelmapNative \*srcPixelmap, OH_PixelmapNative \*dstPixelmap, const bool toPremul)](#oh_pixelmapnative_convertalphatype) | 将Pixelmap像素数据的透明度类型在预乘模式（[PIXELMAP_ALPHA_TYPE_PREMULTIPLIED](capi-pixelmap-native-h.md#pixelmap_alpha_type)）和非预乘模式 （[PIXELMAP_ALPHA_TYPE_UNPREMULTIPLIED](capi-pixelmap-native-h.md#pixelmap_alpha_type)）之间转换。该转换仅支持除RGBA_F16和ASTC_4x4之外其他包含Alpha通道的像素格式。 <br>像素格式的列表请参考[PIXEL_FORMAT](capi-pixelmap-native-h.md#pixel_format)。 |
-| [Image_ErrorCode OH_PixelmapNative_ConvertAlphaFormat(OH_PixelmapNative\* srcpixelmap, OH_PixelmapNative\* dstpixelmap, const bool isPremul)](#oh_pixelmapnative_convertalphaformat) | 将Pixelmap像素数据的透明度类型在预乘模式和非预乘模式之间转换。该转换仅支持除RGBA_F16和ASTC_4x4之外其他包含Alpha通道的像素格式。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ConvertAlphaType](capi-pixelmap-native-h.md#oh_pixelmapnative_convertalphatype)代替，以获得更完善的异常报错信息。 |
+| [Image_ErrorCode OH_PixelmapNative_ConvertAlphaFormat(OH_PixelmapNative\* srcpixelmap, OH_PixelmapNative\* dstpixelmap, const bool isPremul)](#oh_pixelmapnative_convertalphaformat) | 将Pixelmap像素数据的透明度类型在预乘模式和非预乘模式之间转换。该转换仅支持除RGBA_F16和ASTC_4x4之外其他包含Alpha通道的像素格式。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ConvertAlphaType()](capi-pixelmap-native-h.md#oh_pixelmapnative_convertalphatype)代替，以获得更完善的异常报错信息。 |
 | [Image_ErrorCode OH_PixelmapNative_CreateEmptyPixelmap(OH_Pixelmap_InitializationOptions \*options, OH_PixelmapNative \*\*pixelmap)](#oh_pixelmapnative_createemptypixelmap) | 利用OH_Pixelmap_InitializationOptions创建空的Pixelmap对象，内存数据为0。 |
-| [Image_ErrorCode OH_PixelmapNative_CreateEmptyPixelmapUsingAllocator(OH_Pixelmap_InitializationOptions \*options, IMAGE_ALLOCATOR_MODE allocator, OH_PixelmapNative \*\*pixelmap)](#oh_pixelmapnative_createemptypixelmapusingallocator) | 根据入参options创建空的Pixelmap，Pixelmap使用的内存类型可以通过allocator指定。 <br>在处理此接口返回的像素图时，需要考虑行跨距的影响。行跨距即图像每行占用的真实内存大小，可能因内存对齐而大于图像宽度乘以单位像素字节数， 请参考[OH_PixelmapInitializationOptions_GetRowStride](capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_getrowstride)获取详细说明。 |
-| [Image_ErrorCode OH_PixelmapNative_CreatePixelmapFromSurface(const char \*surfaceId, size_t length, OH_PixelmapNative \*\*pixelmap)](#oh_pixelmapnative_createpixelmapfromsurface) | 通过Surface的ID创建一个Pixelmap。如果Surface携带旋转或翻转的变换信息且需要校正方向， 请使用[OH_PixelmapNative_CreatePixelmapFromSurfaceWithTransformation](capi-pixelmap-native-h.md#oh_pixelmapnative_createpixelmapfromsurfacewithtransformation)。 |
+| [Image_ErrorCode OH_PixelmapNative_CreateEmptyPixelmapUsingAllocator(OH_Pixelmap_InitializationOptions \*options, IMAGE_ALLOCATOR_MODE allocator, OH_PixelmapNative \*\*pixelmap)](#oh_pixelmapnative_createemptypixelmapusingallocator) | 根据入参options创建空的Pixelmap，Pixelmap使用的内存类型可以通过allocator指定。 <br>在处理此接口返回的像素图时，需要考虑行跨距的影响。行跨距即图像每行占用的真实内存大小，可能因内存对齐而大于图像宽度乘以单位像素字节数， 请参考[OH_PixelmapInitializationOptions_GetRowStride()](capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_getrowstride)获取详细说明。 |
+| [Image_ErrorCode OH_PixelmapNative_CreatePixelmapFromSurface(const char \*surfaceId, size_t length, OH_PixelmapNative \*\*pixelmap)](#oh_pixelmapnative_createpixelmapfromsurface) | 通过Surface的ID创建一个Pixelmap。如果Surface携带旋转或翻转的变换信息且需要校正方向， 请使用[OH_PixelmapNative_CreatePixelmapFromSurfaceWithTransformation()](capi-pixelmap-native-h.md#oh_pixelmapnative_createpixelmapfromsurfacewithtransformation)。 |
 | [Image_ErrorCode OH_PixelmapNative_CreatePixelmapFromSurfaceWithTransformation(const char \*surfaceId, size_t length, bool transformEnabled, OH_PixelmapNative \*\*pixelmap)](#oh_pixelmapnative_createpixelmapfromsurfacewithtransformation) | 通过Surface的ID创建一个预览流画面的Pixelmap对象。该Surface可能携带旋转或翻转的变换信息。 |
 | [Image_ErrorCode OH_PixelmapNative_CreatePixelmapFromNativeBuffer(OH_NativeBuffer \*nativeBuffer, OH_PixelmapNative \*\*pixelmap)](#oh_pixelmapnative_createpixelmapfromnativebuffer) | 通过NativeBuffer创建一个Pixelmap。 <br>如果NativeBuffer的用途未配置CPU访问权限（详情请参考[OH_NativeBuffer_Usage](../../apis-arkgraphics2d/c-apis/capi-native-buffer-h.md#oh_nativebuffer_usage)），则不支持创建。 <br>支持创建的像素格式为RGBA_8888、NV21、NV12、YCBCR_P010、YCRCB_P010。 |
 | [Image_ErrorCode OH_PixelmapNative_GetNativeBuffer(OH_PixelmapNative \*pixelmap, OH_NativeBuffer \*\*nativeBuffer)](#oh_pixelmapnative_getnativebuffer) | 从DMA内存的Pixelmap中，获取NativeBuffer对象。<br> > **注意**<br>> > - 获取到的OH_NativeBuffer与Pixelmap底层的SurfaceBuffer对应同一对象，其内存映射由SurfaceBuffer统一管理。 不可对该对象调用OH_NativeBuffer_Unmap()提前解除映射，否则可能导致Pixelmap中保存的像素地址失效，影响后续像素访问。 > - 本接口会增加OH_NativeBuffer的引用计数，使用完毕后需调用OH_NativeBuffer_Unreference()释放本次获取的引用。 |
@@ -116,12 +116,12 @@
 | [Image_ErrorCode OH_PixelmapNative_SetMemoryName(OH_PixelmapNative \*pixelmap, char \*name, size_t \*size)](#oh_pixelmapnative_setmemoryname) | 设置Pixelmap的内存标识符，便于在内存调试或问题定位时识别该内存。 <br>仅支持DMA和SHARE_MEMORY内存类型的Pixelmap设置内存标识符。 |
 | [Image_ErrorCode OH_PixelmapNative_GetByteCount(OH_PixelmapNative \*pixelmap, uint32_t \*byteCount)](#oh_pixelmapnative_getbytecount) | 获取Pixelmap中所有像素所占用的总字节数，不包含内存对齐填充字节。 |
 | [Image_ErrorCode OH_PixelmapNative_GetAllocationByteCount(OH_PixelmapNative \*pixelmap, uint32_t \*allocationByteCount)](#oh_pixelmapnative_getallocationbytecount) | 获取Pixelmap实际分配的用于存储像素数据的内存字节数，包含内存对齐填充字节。 与[OH_PixelmapNative_GetByteCount()](capi-pixelmap-native-h.md#oh_pixelmapnative_getbytecount)（不包含内存填充）不同，本接口返回的是系统为Pixelmap分配的真实内存大小。 |
-| [Image_ErrorCode OH_PixelmapNative_AccessPixels(OH_PixelmapNative \*pixelmap, void \*\*addr)](#oh_pixelmapnative_accesspixels) | 获取Pixelmap像素数据的内存地址，并锁定这块内存。 <br>当该内存被锁定时，任何修改或释放该Pixelmap的像素数据的操作均会失败或无效。 <br>使用完毕后，必须调用[OH_PixelmapNative_UnaccessPixels](capi-pixelmap-native-h.md#oh_pixelmapnative_unaccesspixels)释放内存锁，两者需配对使用。 |
-| [Image_ErrorCode OH_PixelmapNative_UnaccessPixels(OH_PixelmapNative \*pixelmap)](#oh_pixelmapnative_unaccesspixels) | 释放Pixelmap像素数据的内存锁。 <br>该函数需要与[OH_PixelmapNative_AccessPixels](capi-pixelmap-native-h.md#oh_pixelmapnative_accesspixels)匹配使用。 |
-| [Image_ErrorCode OH_PixelmapNative_PinPurgeableMemory(OH_PixelmapNative \*pixelmap)](#oh_pixelmapnative_pinpurgeablememory) | 对PixelMap关联的可回收内存（purgeable memory）执行Pin操作，使PixelMap内容在Pin计数降为0之前不会被系统回收。 如果PixelMap内容已被系统回收，则先同步重建；调用成功后，PixelMap内容可正常访问。解码时的关联条件见[OH_DecodingOptions_SetPurgeableMode](capi-image-source-native-h.md#oh_decodingoptions_setpurgeablemode)。<br> 每次成功调用使Pin计数加1，使用结束后应调用一次[OH_PixelmapNative_UnpinPurgeableMemory](capi-pixelmap-native-h.md#oh_pixelmapnative_unpinpurgeablememory)释放本次增加的Pin引用。 Pin/Unpin不提供PixelMap访问互斥锁，也不能替代[OH_PixelmapNative_Release](capi-pixelmap-native-h.md#oh_pixelmapnative_release)。<br> 此接口同步执行，重建可能阻塞UI线程。<br> PixelMap未关联可回收内存、可回收内存功能未启用，或在重建回调中同一线程对正在重建的PixelMap调用本接口时，返回IMAGE_UNSUPPORTED_OPERATION。<br> 内容保护或重建失败时，返回IMAGE_PURGEABLE_PIN_FAILED；此时不得访问未受保护的PixelMap内容。 |
+| [Image_ErrorCode OH_PixelmapNative_AccessPixels(OH_PixelmapNative \*pixelmap, void \*\*addr)](#oh_pixelmapnative_accesspixels) | 获取Pixelmap像素数据的内存地址，并锁定这块内存。 <br>当该内存被锁定时，任何修改或释放该Pixelmap的像素数据的操作均会失败或无效。 <br>使用完毕后，必须调用[OH_PixelmapNative_UnaccessPixels()](capi-pixelmap-native-h.md#oh_pixelmapnative_unaccesspixels)释放内存锁，两者需配对使用。 |
+| [Image_ErrorCode OH_PixelmapNative_UnaccessPixels(OH_PixelmapNative \*pixelmap)](#oh_pixelmapnative_unaccesspixels) | 释放Pixelmap像素数据的内存锁。 <br>该函数需要与[OH_PixelmapNative_AccessPixels()](capi-pixelmap-native-h.md#oh_pixelmapnative_accesspixels)匹配使用。 |
+| [Image_ErrorCode OH_PixelmapNative_PinPurgeableMemory(OH_PixelmapNative \*pixelmap)](#oh_pixelmapnative_pinpurgeablememory) | 对PixelMap关联的可回收内存（purgeable memory）执行Pin操作，使PixelMap内容在Pin计数降为0之前不会被系统回收。 如果PixelMap内容已被系统回收，则先同步重建；调用成功后，PixelMap内容可正常访问。解码时的关联条件见[OH_DecodingOptions_SetPurgeableMode()](capi-image-source-native-h.md#oh_decodingoptions_setpurgeablemode)。<br> 每次成功调用使Pin计数加1，使用结束后应调用一次[OH_PixelmapNative_UnpinPurgeableMemory()](capi-pixelmap-native-h.md#oh_pixelmapnative_unpinpurgeablememory)释放本次增加的Pin引用。 Pin/Unpin不提供PixelMap访问互斥锁，也不能替代[OH_PixelmapNative_Release()](capi-pixelmap-native-h.md#oh_pixelmapnative_release)。<br> 此接口同步执行，重建可能阻塞UI线程。<br> PixelMap未关联可回收内存、可回收内存功能未启用，或在重建回调中同一线程对正在重建的PixelMap调用本接口时，返回IMAGE_UNSUPPORTED_OPERATION。<br> 内容保护或重建失败时，返回IMAGE_PURGEABLE_PIN_FAILED；此时不得访问未受保护的PixelMap内容。 |
 | [Image_ErrorCode OH_PixelmapNative_UnpinPurgeableMemory(OH_PixelmapNative \*pixelmap)](#oh_pixelmapnative_unpinpurgeablememory) | 对PixelMap的可回收内存（purgeable memory）执行Unpin操作，使Pin计数减1。 计数降为0后，系统可以在内存压力下回收PixelMap内存，但不表示会立即回收。<br> 应在停止读写PixelMap内容后调用。解码后的首次Unpin可以直接释放初始引用，无需先额外调用Pin。 此操作不释放PixelMap对象；计数降为0后不得读写未受保护的PixelMap内容。<br> 此接口同步执行。<br> Pin计数已经为0时，返回IMAGE_PURGEABLE_UNPIN_FAILED（7600308），计数不变。 PixelMap未关联可回收内存、可回收内存功能未启用，或在重建回调中同一线程对正在重建的PixelMap调用本接口时，返回IMAGE_UNSUPPORTED_OPERATION。 |
 | [Image_ErrorCode OH_PixelmapNative_IsPurgeable(OH_PixelmapNative \*pixelmap, bool \*isPurgeable)](#oh_pixelmapnative_ispurgeable) | 查询PixelMap是否关联可回收内存（purgeable memory），结果通过isPurgeable输出。 已关联可回收内存或正在重建时输出true，与Pin计数以及PixelMap内容是否被回收无关；未关联可回收内存时输出false。 此接口不执行Pin或重建，也不判断PixelMap内容是否被回收。查询结果仅表示查询时刻的关联状态，不能替代Pin操作。<br> 查询关联状态失败时，返回IMAGE_PURGEABLE_QUERY_FAILED。 |
-| [Image_ErrorCode OH_PixelmapNative_DisablePurgeable(OH_PixelmapNative \*pixelmap)](#oh_pixelmapnative_disablepurgeable) | 取消PixelMap与可回收内存（purgeable memory）的关联，将PixelMap内存转换为非可回收内存，并释放用于重建的资源。 取消关联时会按需恢复PixelMap内容。成功后，[OH_PixelmapNative_IsPurgeable](capi-pixelmap-native-h.md#oh_pixelmapnative_ispurgeable)查询输出false， 该PixelMap不能再次关联可回收内存，Pin/Unpin返回IMAGE_UNSUPPORTED_OPERATION。<br> 调用方无需先调用Pin，也无需先将Pin计数减至0；成功后无需再调用Unpin。 此操作保留PixelMap对象及其内存，不替代[OH_PixelmapNative_Release](capi-pixelmap-native-h.md#oh_pixelmapnative_release)。 对未关联可回收内存的PixelMap调用本接口，返回IMAGE_SUCCESS。<br> 此接口同步执行，恢复内容可能阻塞UI线程。<br> 在重建回调中，同一线程对正在重建的PixelMap调用本接口时，返回IMAGE_UNSUPPORTED_OPERATION。 取消关联过程中，系统Pin或PixelMap内容恢复失败时，返回IMAGE_PURGEABLE_PIN_FAILED（7600307）； 此时保留可回收内存的关联及重建资源，调用方可以重试。 |
+| [Image_ErrorCode OH_PixelmapNative_DisablePurgeable(OH_PixelmapNative \*pixelmap)](#oh_pixelmapnative_disablepurgeable) | 取消PixelMap与可回收内存（purgeable memory）的关联，将PixelMap内存转换为非可回收内存，并释放用于重建的资源。 取消关联时会按需恢复PixelMap内容。成功后，[OH_PixelmapNative_IsPurgeable()](capi-pixelmap-native-h.md#oh_pixelmapnative_ispurgeable)查询输出false， 该PixelMap不能再次关联可回收内存，Pin/Unpin返回IMAGE_UNSUPPORTED_OPERATION。<br> 调用方无需先调用Pin，也无需先将Pin计数减至0；成功后无需再调用Unpin。 此操作保留PixelMap对象及其内存，不替代[OH_PixelmapNative_Release()](capi-pixelmap-native-h.md#oh_pixelmapnative_release)。 对未关联可回收内存的PixelMap调用本接口，返回IMAGE_SUCCESS。<br> 此接口同步执行，恢复内容可能阻塞UI线程。<br> 在重建回调中，同一线程对正在重建的PixelMap调用本接口时，返回IMAGE_UNSUPPORTED_OPERATION。 取消关联过程中，系统Pin或PixelMap内容恢复失败时，返回IMAGE_PURGEABLE_PIN_FAILED（7600307）； 此时保留可回收内存的关联及重建资源，调用方可以重试。 |
 | [Image_ErrorCode OH_PixelmapNative_GetUniqueId(OH_PixelmapNative \*pixelmap, uint32_t \*uniqueId)](#oh_pixelmapnative_getuniqueid) | 获取Pixelmap的唯一ID。 |
 | [Image_ErrorCode OH_PixelmapNative_IsReleased(OH_PixelmapNative \*pixelmap, bool \*released)](#oh_pixelmapnative_isreleased) | 检测Pixelmap是否已被释放。如果已被释放，则任何访问该对象内部数据的方法调用将会失效。 |
 
@@ -214,7 +214,7 @@ enum OH_Pixelmap_HdrMetadataKey
 
 **描述：**
 
-Pixelmap使用的HDR相关元数据信息的关键字，用于[OH_PixelmapNative_SetMetadata](capi-pixelmap-native-h.md#oh_pixelmapnative_setmetadata)及[OH_PixelmapNative_GetMetadata](capi-pixelmap-native-h.md#oh_pixelmapnative_getmetadata)。
+Pixelmap使用的HDR相关元数据信息的关键字，用于[OH_PixelmapNative_SetMetadata()](capi-pixelmap-native-h.md#oh_pixelmapnative_setmetadata)及[OH_PixelmapNative_GetMetadata()](capi-pixelmap-native-h.md#oh_pixelmapnative_getmetadata)。
 
 <!--Device-enum OH_Pixelmap_HdrMetadataKey--><!--Device-enum OH_Pixelmap_HdrMetadataKey-End-->
 
@@ -898,7 +898,7 @@ Image_ErrorCode OH_PixelmapImageInfo_GetAlphaType(OH_Pixelmap_ImageInfo *info, i
 
 **描述：**
 
-获取OH_PixelmapImageInfo默认的透明度类型。若要获取图片当前透明度类型，请使用[OH_PixelmapImageInfo_GetAlphaMode](capi-pixelmap-native-h.md#oh_pixelmapimageinfo_getalphamode)。
+获取OH_PixelmapImageInfo默认的透明度类型。若要获取图片当前透明度类型，请使用[OH_PixelmapImageInfo_GetAlphaMode()](capi-pixelmap-native-h.md#oh_pixelmapimageinfo_getalphamode)。
 
 <!--Device-Image_ErrorCode OH_PixelmapImageInfo_GetAlphaType(OH_Pixelmap_ImageInfo *info, int32_t *alphaType)--><!--Device-Image_ErrorCode OH_PixelmapImageInfo_GetAlphaType(OH_Pixelmap_ImageInfo *info, int32_t *alphaType)-End-->
 
@@ -996,7 +996,7 @@ Image_ErrorCode OH_PixelmapNative_CreatePixelmap(uint8_t *data, size_t dataLengt
 
 | 参数项 | 描述 |
 | -- | -- |
-| uint8_t \*data | 像素数据的数组。 <br>传入的像素数据默认按BGRA_8888格式解析，如果需要设置为其他格式，请参考[OH_PixelmapInitializationOptions_SetSrcPixelFormat](capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_setsrcpixelformat)。 <br>如果像素数据中含有用于内存对齐的行末填充字节，则必须使用[OH_PixelmapInitializationOptions_SetRowStride](capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_setrowstride)设置行跨距。 |
+| uint8_t \*data | 像素数据的数组。 <br>传入的像素数据默认按BGRA_8888格式解析，如果需要设置为其他格式，请参考[OH_PixelmapInitializationOptions_SetSrcPixelFormat()](capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_setsrcpixelformat)。 <br>如果像素数据中含有用于内存对齐的行末填充字节，则必须使用[OH_PixelmapInitializationOptions_SetRowStride()](capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_setrowstride)设置行跨距。 |
 | size_t dataLength | 像素数组的长度。单位：字节（Byte）。 |
 | [OH_Pixelmap_InitializationOptions](capi-image-nativemodule-oh-pixelmap-initializationoptions.md) \*options | 创建图像的初始化属性。 |
 | [OH_PixelmapNative](capi-image-nativemodule-oh-pixelmapnative.md) \*\*pixelmap | 被创建的OH_PixelmapNative对象指针。 |
@@ -1015,7 +1015,7 @@ Image_ErrorCode OH_PixelmapNative_CreatePixelmapUsingAllocator(uint8_t *data, si
 
 **描述：**
 
-通过像素数据和图像属性创建Pixelmap，可以通过allocator指定内存类型。 <br>此接口不支持创建以下像素格式的Pixelmap：PIXEL_FORMAT_YCBCR_P010和PIXEL_FORMAT_YCRCB_P010。 <br>在处理此接口返回的像素图时，需要考虑行跨距的影响。行跨距即图像每行占用的真实内存大小，可能因内存对齐而大于图像宽度乘以单位像素字节数， 请参考[OH_PixelmapInitializationOptions_GetRowStride](capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_getrowstride)获取详细说明。
+通过像素数据和图像属性创建Pixelmap，可以通过allocator指定内存类型。 <br>此接口不支持创建以下像素格式的Pixelmap：PIXEL_FORMAT_YCBCR_P010和PIXEL_FORMAT_YCRCB_P010。 <br>在处理此接口返回的像素图时，需要考虑行跨距的影响。行跨距即图像每行占用的真实内存大小，可能因内存对齐而大于图像宽度乘以单位像素字节数， 请参考[OH_PixelmapInitializationOptions_GetRowStride()](capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_getrowstride)获取详细说明。
 
 <!--Device-Image_ErrorCode OH_PixelmapNative_CreatePixelmapUsingAllocator(uint8_t *data, size_t dataLength, OH_Pixelmap_InitializationOptions *options, IMAGE_ALLOCATOR_MODE allocator, OH_PixelmapNative **pixelmap)--><!--Device-Image_ErrorCode OH_PixelmapNative_CreatePixelmapUsingAllocator(uint8_t *data, size_t dataLength, OH_Pixelmap_InitializationOptions *options, IMAGE_ALLOCATOR_MODE allocator, OH_PixelmapNative **pixelmap)-End-->
 
@@ -1027,7 +1027,7 @@ Image_ErrorCode OH_PixelmapNative_CreatePixelmapUsingAllocator(uint8_t *data, si
 
 | 参数项 | 描述 |
 | -- | -- |
-| uint8_t \*data | 像素数据的数组。 <br>传入的像素数据默认按BGRA_8888格式解析，如果需要设置为其他格式，请参考[OH_PixelmapInitializationOptions_SetSrcPixelFormat](capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_setsrcpixelformat)。 <br>如果像素数据中含有用于内存对齐的行末填充字节，则必须使用[OH_PixelmapInitializationOptions_SetRowStride](capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_setrowstride)设置行跨距。 |
+| uint8_t \*data | 像素数据的数组。 <br>传入的像素数据默认按BGRA_8888格式解析，如果需要设置为其他格式，请参考[OH_PixelmapInitializationOptions_SetSrcPixelFormat()](capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_setsrcpixelformat)。 <br>如果像素数据中含有用于内存对齐的行末填充字节，则必须使用[OH_PixelmapInitializationOptions_SetRowStride()](capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_setrowstride)设置行跨距。 |
 | size_t dataLength | 像素数组的长度。单位：字节（Byte）。 |
 | [OH_Pixelmap_InitializationOptions](capi-image-nativemodule-oh-pixelmap-initializationoptions.md) \*options | 创建图像的初始化属性。 |
 | [IMAGE_ALLOCATOR_MODE](capi-image-common-h.md#image_allocator_mode) allocator | 决定Pixelmap内存分配的类型。 <br>1. IMAGE_ALLOCATOR_MODE_AUTO：不支持该内存类型的格式有PIXEL_FORMAT_UNKNOWN、 PIXEL_FORMAT_YCBCR_P010和PIXEL_FORMAT_YCRCB_P010。 <br>PIXEL_FORMAT_RGBA_1010102默认申请DMA内存。 <br>PIXEL_FORMAT_RGB_565、PIXEL_FORMAT_RGBA_8888、PIXEL_FORMAT_BGRA_8888、 PIXEL_FORMAT_RGBA_F16和PIXEL_FORMAT_ALPHA_F16（从API版本26.0.0开始支持）尺寸大于等于512*512像素时默认申请DMA内存，否则申请共享内存。 <br>其余格式默认申请共享内存。 <br>2. IMAGE_ALLOCATOR_MODE_DMA：PIXEL_FORMAT_RGBA_1010102、PIXEL_FORMAT_RGB_565、PIXEL_FORMAT_RGBA_8888、 PIXEL_FORMAT_BGRA_8888、PIXEL_FORMAT_RGBA_F16和PIXEL_FORMAT_ALPHA_F16支持DMA内存类型，其余格式不支持。 <br>3. IMAGE_ALLOCATOR_MODE_SHARED_MEMORY：PIXEL_FORMAT_UNKNOWN、PIXEL_FORMAT_RGBA_1010102、 PIXEL_FORMAT_YCBCR_P010和PIXEL_FORMAT_YCRCB_P010不支持共享内存，其余格式支持。 |
@@ -1447,7 +1447,7 @@ Image_ErrorCode OH_PixelmapNative_Opacity(OH_PixelmapNative *pixelmap, float rat
 
 **描述：**
 
-设置Pixelmap的不透明度。指定的不透明度值将被应用于所有像素。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_SetOpacity](capi-pixelmap-native-h.md#oh_pixelmapnative_setopacity)代替，以获得更完善的异常报错信息。
+设置Pixelmap的不透明度。指定的不透明度值将被应用于所有像素。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_SetOpacity()](capi-pixelmap-native-h.md#oh_pixelmapnative_setopacity)代替，以获得更完善的异常报错信息。
 
 <!--Device-Image_ErrorCode OH_PixelmapNative_Opacity(OH_PixelmapNative *pixelmap, float rate)--><!--Device-Image_ErrorCode OH_PixelmapNative_Opacity(OH_PixelmapNative *pixelmap, float rate)-End-->
 
@@ -1506,7 +1506,7 @@ Image_ErrorCode OH_PixelmapNative_Scale(OH_PixelmapNative *pixelmap, float scale
 
 **描述：**
 
-根据输入的缩放比例对Pixelmap进行缩放。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyScale](capi-pixelmap-native-h.md#oh_pixelmapnative_applyscale)代替，以获得更完善的异常报错信息。
+根据输入的缩放比例对Pixelmap进行缩放。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyScale()](capi-pixelmap-native-h.md#oh_pixelmapnative_applyscale)代替，以获得更完善的异常报错信息。
 
 <!--Device-Image_ErrorCode OH_PixelmapNative_Scale(OH_PixelmapNative *pixelmap, float scaleX, float scaleY)--><!--Device-Image_ErrorCode OH_PixelmapNative_Scale(OH_PixelmapNative *pixelmap, float scaleX, float scaleY)-End-->
 
@@ -1567,7 +1567,7 @@ Image_ErrorCode OH_PixelmapNative_ScaleWithAntiAliasing(OH_PixelmapNative *pixel
 
 **描述：**
 
-根据指定的缩放算法和输入的缩放比例对图片进行缩放。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyScaleWithAntiAliasing](capi-pixelmap-native-h.md#oh_pixelmapnative_applyscalewithantialiasing)代替，以获得更完善的异常报错信息。
+根据指定的缩放算法和输入的缩放比例对图片进行缩放。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyScaleWithAntiAliasing()](capi-pixelmap-native-h.md#oh_pixelmapnative_applyscalewithantialiasing)代替，以获得更完善的异常报错信息。
 
 <!--Device-Image_ErrorCode OH_PixelmapNative_ScaleWithAntiAliasing(OH_PixelmapNative *pixelmap, float scaleX, float scaleY, OH_PixelmapNative_AntiAliasingLevel level)--><!--Device-Image_ErrorCode OH_PixelmapNative_ScaleWithAntiAliasing(OH_PixelmapNative *pixelmap, float scaleX, float scaleY, OH_PixelmapNative_AntiAliasingLevel level)-End-->
 
@@ -1781,7 +1781,7 @@ Image_ErrorCode OH_PixelmapNative_Translate(OH_PixelmapNative *pixelmap, float x
 
 **描述：**
 
-根据输入的平移距离对图片进行位置变换。 <br>平移后的图像尺寸将变为：宽度 = 原宽度 + x，高度 = 原高度 + y。 <br>如果平移造成图像尺寸扩大，新增的区域（原图范围之外）以空白填充： 非[YUV](../../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式填充为透明黑色（所有分量为0）， YUV格式填充为白色（Y分量为255、UV分量为128）。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyTranslate](capi-pixelmap-native-h.md#oh_pixelmapnative_applytranslate)代替，以获得更完善的异常报错信息。
+根据输入的平移距离对图片进行位置变换。 <br>平移后的图像尺寸将变为：宽度 = 原宽度 + x，高度 = 原高度 + y。 <br>如果平移造成图像尺寸扩大，新增的区域（原图范围之外）以空白填充： 非[YUV](../../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式填充为透明黑色（所有分量为0）， YUV格式填充为白色（Y分量为255、UV分量为128）。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyTranslate()](capi-pixelmap-native-h.md#oh_pixelmapnative_applytranslate)代替，以获得更完善的异常报错信息。
 
 <!--Device-Image_ErrorCode OH_PixelmapNative_Translate(OH_PixelmapNative *pixelmap, float x, float y)--><!--Device-Image_ErrorCode OH_PixelmapNative_Translate(OH_PixelmapNative *pixelmap, float x, float y)-End-->
 
@@ -1840,7 +1840,7 @@ Image_ErrorCode OH_PixelmapNative_Rotate(OH_PixelmapNative *pixelmap, float angl
 
 **描述：**
 
-根据输入的角度对图片进行旋转。 <br>旋转角度入参无限制，超出[0, 360]时将根据圆周360°自动矫正（例如，-100°与260°效果相同）； [YUV](../../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式仅支持90°倍数的旋转角。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyRotate](capi-pixelmap-native-h.md#oh_pixelmapnative_applyrotate)代替，以获得更完善的异常报错信息。
+根据输入的角度对图片进行旋转。 <br>旋转角度入参无限制，超出[0, 360]时将根据圆周360°自动矫正（例如，-100°与260°效果相同）； [YUV](../../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式仅支持90°倍数的旋转角。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyRotate()](capi-pixelmap-native-h.md#oh_pixelmapnative_applyrotate)代替，以获得更完善的异常报错信息。
 
 <!--Device-Image_ErrorCode OH_PixelmapNative_Rotate(OH_PixelmapNative *pixelmap, float angle)--><!--Device-Image_ErrorCode OH_PixelmapNative_Rotate(OH_PixelmapNative *pixelmap, float angle)-End-->
 
@@ -1899,7 +1899,7 @@ Image_ErrorCode OH_PixelmapNative_Flip(OH_PixelmapNative *pixelmap, bool shouldF
 
 **描述：**
 
-根据输入的条件对图片进行翻转。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyFlip](capi-pixelmap-native-h.md#oh_pixelmapnative_applyflip)代替，以获得更完善的异常报错信息。
+根据输入的条件对图片进行翻转。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyFlip()](capi-pixelmap-native-h.md#oh_pixelmapnative_applyflip)代替，以获得更完善的异常报错信息。
 
 <!--Device-Image_ErrorCode OH_PixelmapNative_Flip(OH_PixelmapNative *pixelmap, bool shouldFlipHorizontally, bool shouldFlipVertically)--><!--Device-Image_ErrorCode OH_PixelmapNative_Flip(OH_PixelmapNative *pixelmap, bool shouldFlipHorizontally, bool shouldFlipVertically)-End-->
 
@@ -1958,7 +1958,7 @@ Image_ErrorCode OH_PixelmapNative_Crop(OH_PixelmapNative *pixelmap, Image_Region
 
 **描述：**
 
-根据输入的区域信息对图片进行裁剪。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyCrop](capi-pixelmap-native-h.md#oh_pixelmapnative_applycrop)代替，以获得更完善的异常报错信息。
+根据输入的区域信息对图片进行裁剪。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ApplyCrop()](capi-pixelmap-native-h.md#oh_pixelmapnative_applycrop)代替，以获得更完善的异常报错信息。
 
 <!--Device-Image_ErrorCode OH_PixelmapNative_Crop(OH_PixelmapNative *pixelmap, Image_Region *region)--><!--Device-Image_ErrorCode OH_PixelmapNative_Crop(OH_PixelmapNative *pixelmap, Image_Region *region)-End-->
 
@@ -1987,7 +1987,7 @@ Image_ErrorCode OH_PixelmapNative_Release(OH_PixelmapNative *pixelmap)
 
 **描述：**
 
-释放OH_PixelmapNative指针（当内存被[OH_PixelmapNative_AccessPixels](capi-pixelmap-native-h.md#oh_pixelmapnative_accesspixels)锁定时无法释放）。 <br>推荐使用[OH_PixelmapNative_Destroy](capi-pixelmap-native-h.md#oh_pixelmapnative_destroy)。
+释放OH_PixelmapNative指针（当内存被[OH_PixelmapNative_AccessPixels()](capi-pixelmap-native-h.md#oh_pixelmapnative_accesspixels)锁定时无法释放）。 <br>推荐使用[OH_PixelmapNative_Destroy()](capi-pixelmap-native-h.md#oh_pixelmapnative_destroy)。
 
 <!--Device-Image_ErrorCode OH_PixelmapNative_Release(OH_PixelmapNative *pixelmap)--><!--Device-Image_ErrorCode OH_PixelmapNative_Release(OH_PixelmapNative *pixelmap)-End-->
 
@@ -2015,7 +2015,7 @@ Image_ErrorCode OH_PixelmapNative_Destroy(OH_PixelmapNative **pixelmap)
 
 **描述：**
 
-释放OH_PixelmapNative指针，不受[OH_PixelmapNative_AccessPixels](capi-pixelmap-native-h.md#oh_pixelmapnative_accesspixels)锁定内存的影响。
+释放OH_PixelmapNative指针，不受[OH_PixelmapNative_AccessPixels()](capi-pixelmap-native-h.md#oh_pixelmapnative_accesspixels)锁定内存的影响。
 
 <!--Device-Image_ErrorCode OH_PixelmapNative_Destroy(OH_PixelmapNative **pixelmap)--><!--Device-Image_ErrorCode OH_PixelmapNative_Destroy(OH_PixelmapNative **pixelmap)-End-->
 
@@ -2073,7 +2073,7 @@ Image_ErrorCode OH_PixelmapNative_ConvertAlphaFormat(OH_PixelmapNative* srcpixel
 
 **描述：**
 
-将Pixelmap像素数据的透明度类型在预乘模式和非预乘模式之间转换。该转换仅支持除RGBA_F16和ASTC_4x4之外其他包含Alpha通道的像素格式。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ConvertAlphaType](capi-pixelmap-native-h.md#oh_pixelmapnative_convertalphatype)代替，以获得更完善的异常报错信息。
+将Pixelmap像素数据的透明度类型在预乘模式和非预乘模式之间转换。该转换仅支持除RGBA_F16和ASTC_4x4之外其他包含Alpha通道的像素格式。 <br>从API版本26.0.0开始，建议使用[OH_PixelmapNative_ConvertAlphaType()](capi-pixelmap-native-h.md#oh_pixelmapnative_convertalphatype)代替，以获得更完善的异常报错信息。
 
 <!--Device-Image_ErrorCode OH_PixelmapNative_ConvertAlphaFormat(OH_PixelmapNative* srcpixelmap, OH_PixelmapNative* dstpixelmap, const bool isPremul)--><!--Device-Image_ErrorCode OH_PixelmapNative_ConvertAlphaFormat(OH_PixelmapNative* srcpixelmap, OH_PixelmapNative* dstpixelmap, const bool isPremul)-End-->
 
@@ -2132,7 +2132,7 @@ Image_ErrorCode OH_PixelmapNative_CreateEmptyPixelmapUsingAllocator(OH_Pixelmap_
 
 **描述：**
 
-根据入参options创建空的Pixelmap，Pixelmap使用的内存类型可以通过allocator指定。 <br>在处理此接口返回的像素图时，需要考虑行跨距的影响。行跨距即图像每行占用的真实内存大小，可能因内存对齐而大于图像宽度乘以单位像素字节数， 请参考[OH_PixelmapInitializationOptions_GetRowStride](capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_getrowstride)获取详细说明。
+根据入参options创建空的Pixelmap，Pixelmap使用的内存类型可以通过allocator指定。 <br>在处理此接口返回的像素图时，需要考虑行跨距的影响。行跨距即图像每行占用的真实内存大小，可能因内存对齐而大于图像宽度乘以单位像素字节数， 请参考[OH_PixelmapInitializationOptions_GetRowStride()](capi-pixelmap-native-h.md#oh_pixelmapinitializationoptions_getrowstride)获取详细说明。
 
 <!--Device-Image_ErrorCode OH_PixelmapNative_CreateEmptyPixelmapUsingAllocator(OH_Pixelmap_InitializationOptions *options, IMAGE_ALLOCATOR_MODE allocator, OH_PixelmapNative **pixelmap)--><!--Device-Image_ErrorCode OH_PixelmapNative_CreateEmptyPixelmapUsingAllocator(OH_Pixelmap_InitializationOptions *options, IMAGE_ALLOCATOR_MODE allocator, OH_PixelmapNative **pixelmap)-End-->
 
@@ -2162,7 +2162,7 @@ Image_ErrorCode OH_PixelmapNative_CreatePixelmapFromSurface(const char *surfaceI
 
 **描述：**
 
-通过Surface的ID创建一个Pixelmap。如果Surface携带旋转或翻转的变换信息且需要校正方向， 请使用[OH_PixelmapNative_CreatePixelmapFromSurfaceWithTransformation](capi-pixelmap-native-h.md#oh_pixelmapnative_createpixelmapfromsurfacewithtransformation)。
+通过Surface的ID创建一个Pixelmap。如果Surface携带旋转或翻转的变换信息且需要校正方向， 请使用[OH_PixelmapNative_CreatePixelmapFromSurfaceWithTransformation()](capi-pixelmap-native-h.md#oh_pixelmapnative_createpixelmapfromsurfacewithtransformation)。
 
 <!--Device-Image_ErrorCode OH_PixelmapNative_CreatePixelmapFromSurface(const char *surfaceId, size_t length, OH_PixelmapNative **pixelmap)--><!--Device-Image_ErrorCode OH_PixelmapNative_CreatePixelmapFromSurface(const char *surfaceId, size_t length, OH_PixelmapNative **pixelmap)-End-->
 
@@ -2497,7 +2497,7 @@ Image_ErrorCode OH_PixelmapNative_AccessPixels(OH_PixelmapNative *pixelmap, void
 
 **描述：**
 
-获取Pixelmap像素数据的内存地址，并锁定这块内存。 <br>当该内存被锁定时，任何修改或释放该Pixelmap的像素数据的操作均会失败或无效。 <br>使用完毕后，必须调用[OH_PixelmapNative_UnaccessPixels](capi-pixelmap-native-h.md#oh_pixelmapnative_unaccesspixels)释放内存锁，两者需配对使用。
+获取Pixelmap像素数据的内存地址，并锁定这块内存。 <br>当该内存被锁定时，任何修改或释放该Pixelmap的像素数据的操作均会失败或无效。 <br>使用完毕后，必须调用[OH_PixelmapNative_UnaccessPixels()](capi-pixelmap-native-h.md#oh_pixelmapnative_unaccesspixels)释放内存锁，两者需配对使用。
 
 <!--Device-Image_ErrorCode OH_PixelmapNative_AccessPixels(OH_PixelmapNative *pixelmap, void **addr)--><!--Device-Image_ErrorCode OH_PixelmapNative_AccessPixels(OH_PixelmapNative *pixelmap, void **addr)-End-->
 
@@ -2526,7 +2526,7 @@ Image_ErrorCode OH_PixelmapNative_UnaccessPixels(OH_PixelmapNative *pixelmap)
 
 **描述：**
 
-释放Pixelmap像素数据的内存锁。 <br>该函数需要与[OH_PixelmapNative_AccessPixels](capi-pixelmap-native-h.md#oh_pixelmapnative_accesspixels)匹配使用。
+释放Pixelmap像素数据的内存锁。 <br>该函数需要与[OH_PixelmapNative_AccessPixels()](capi-pixelmap-native-h.md#oh_pixelmapnative_accesspixels)匹配使用。
 
 <!--Device-Image_ErrorCode OH_PixelmapNative_UnaccessPixels(OH_PixelmapNative *pixelmap)--><!--Device-Image_ErrorCode OH_PixelmapNative_UnaccessPixels(OH_PixelmapNative *pixelmap)-End-->
 
@@ -2554,7 +2554,7 @@ Image_ErrorCode OH_PixelmapNative_PinPurgeableMemory(OH_PixelmapNative *pixelmap
 
 **描述：**
 
-对PixelMap关联的可回收内存（purgeable memory）执行Pin操作，使PixelMap内容在Pin计数降为0之前不会被系统回收。 如果PixelMap内容已被系统回收，则先同步重建；调用成功后，PixelMap内容可正常访问。解码时的关联条件见[OH_DecodingOptions_SetPurgeableMode](capi-image-source-native-h.md#oh_decodingoptions_setpurgeablemode)。<br> 每次成功调用使Pin计数加1，使用结束后应调用一次[OH_PixelmapNative_UnpinPurgeableMemory](capi-pixelmap-native-h.md#oh_pixelmapnative_unpinpurgeablememory)释放本次增加的Pin引用。 Pin/Unpin不提供PixelMap访问互斥锁，也不能替代[OH_PixelmapNative_Release](capi-pixelmap-native-h.md#oh_pixelmapnative_release)。<br> 此接口同步执行，重建可能阻塞UI线程。<br> PixelMap未关联可回收内存、可回收内存功能未启用，或在重建回调中同一线程对正在重建的PixelMap调用本接口时，返回IMAGE_UNSUPPORTED_OPERATION。<br> 内容保护或重建失败时，返回IMAGE_PURGEABLE_PIN_FAILED；此时不得访问未受保护的PixelMap内容。
+对PixelMap关联的可回收内存（purgeable memory）执行Pin操作，使PixelMap内容在Pin计数降为0之前不会被系统回收。 如果PixelMap内容已被系统回收，则先同步重建；调用成功后，PixelMap内容可正常访问。解码时的关联条件见[OH_DecodingOptions_SetPurgeableMode()](capi-image-source-native-h.md#oh_decodingoptions_setpurgeablemode)。<br> 每次成功调用使Pin计数加1，使用结束后应调用一次[OH_PixelmapNative_UnpinPurgeableMemory()](capi-pixelmap-native-h.md#oh_pixelmapnative_unpinpurgeablememory)释放本次增加的Pin引用。 Pin/Unpin不提供PixelMap访问互斥锁，也不能替代[OH_PixelmapNative_Release()](capi-pixelmap-native-h.md#oh_pixelmapnative_release)。<br> 此接口同步执行，重建可能阻塞UI线程。<br> PixelMap未关联可回收内存、可回收内存功能未启用，或在重建回调中同一线程对正在重建的PixelMap调用本接口时，返回IMAGE_UNSUPPORTED_OPERATION。<br> 内容保护或重建失败时，返回IMAGE_PURGEABLE_PIN_FAILED；此时不得访问未受保护的PixelMap内容。
 
 <!--Device-Image_ErrorCode OH_PixelmapNative_PinPurgeableMemory(OH_PixelmapNative *pixelmap)--><!--Device-Image_ErrorCode OH_PixelmapNative_PinPurgeableMemory(OH_PixelmapNative *pixelmap)-End-->
 
@@ -2639,7 +2639,7 @@ Image_ErrorCode OH_PixelmapNative_DisablePurgeable(OH_PixelmapNative *pixelmap)
 
 **描述：**
 
-取消PixelMap与可回收内存（purgeable memory）的关联，将PixelMap内存转换为非可回收内存，并释放用于重建的资源。 取消关联时会按需恢复PixelMap内容。成功后，[OH_PixelmapNative_IsPurgeable](capi-pixelmap-native-h.md#oh_pixelmapnative_ispurgeable)查询输出false， 该PixelMap不能再次关联可回收内存，Pin/Unpin返回IMAGE_UNSUPPORTED_OPERATION。<br> 调用方无需先调用Pin，也无需先将Pin计数减至0；成功后无需再调用Unpin。 此操作保留PixelMap对象及其内存，不替代[OH_PixelmapNative_Release](capi-pixelmap-native-h.md#oh_pixelmapnative_release)。 对未关联可回收内存的PixelMap调用本接口，返回IMAGE_SUCCESS。<br> 此接口同步执行，恢复内容可能阻塞UI线程。<br> 在重建回调中，同一线程对正在重建的PixelMap调用本接口时，返回IMAGE_UNSUPPORTED_OPERATION。 取消关联过程中，系统Pin或PixelMap内容恢复失败时，返回IMAGE_PURGEABLE_PIN_FAILED（7600307）； 此时保留可回收内存的关联及重建资源，调用方可以重试。
+取消PixelMap与可回收内存（purgeable memory）的关联，将PixelMap内存转换为非可回收内存，并释放用于重建的资源。 取消关联时会按需恢复PixelMap内容。成功后，[OH_PixelmapNative_IsPurgeable()](capi-pixelmap-native-h.md#oh_pixelmapnative_ispurgeable)查询输出false， 该PixelMap不能再次关联可回收内存，Pin/Unpin返回IMAGE_UNSUPPORTED_OPERATION。<br> 调用方无需先调用Pin，也无需先将Pin计数减至0；成功后无需再调用Unpin。 此操作保留PixelMap对象及其内存，不替代[OH_PixelmapNative_Release()](capi-pixelmap-native-h.md#oh_pixelmapnative_release)。 对未关联可回收内存的PixelMap调用本接口，返回IMAGE_SUCCESS。<br> 此接口同步执行，恢复内容可能阻塞UI线程。<br> 在重建回调中，同一线程对正在重建的PixelMap调用本接口时，返回IMAGE_UNSUPPORTED_OPERATION。 取消关联过程中，系统Pin或PixelMap内容恢复失败时，返回IMAGE_PURGEABLE_PIN_FAILED（7600307）； 此时保留可回收内存的关联及重建资源，调用方可以重试。
 
 <!--Device-Image_ErrorCode OH_PixelmapNative_DisablePurgeable(OH_PixelmapNative *pixelmap)--><!--Device-Image_ErrorCode OH_PixelmapNative_DisablePurgeable(OH_PixelmapNative *pixelmap)-End-->
 

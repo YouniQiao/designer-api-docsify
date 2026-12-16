@@ -74,7 +74,7 @@ Location_ResultCode OH_Location_StartLocating(const Location_RequestConfig* requ
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const Location_RequestConfig](capi-location-location-requestconfig.md)\* requestConfig | - 指向定位请求参数的指针，该参数用于指定发起定位的场景信息和位置上报间隔。 详细定义请参考[Location_RequestConfig](capi-location-location-requestconfig.md)，可以使用[OH_Location_CreateRequestConfig](capi-oh-location-type-h.md#oh_location_createrequestconfig)创建。 |
+| [const Location_RequestConfig](capi-location-location-requestconfig.md)\* requestConfig | - 指向定位请求参数的指针，该参数用于指定发起定位的场景信息和位置上报间隔。 详细定义请参考[Location_RequestConfig](capi-location-location-requestconfig.md)，可以使用[OH_Location_CreateRequestConfig()](capi-oh-location-type-h.md#oh_location_createrequestconfig)创建。 |
 
 **返回值：**
 
@@ -104,12 +104,12 @@ Location_ResultCode OH_Location_StopLocating(const Location_RequestConfig* reque
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const Location_RequestConfig](capi-location-location-requestconfig.md)\* requestConfig | - 指向定位请求参数的指针。详细定义参见[Location_RequestConfig](capi-location-location-requestconfig.md)。 该参数需要与[OH_Location_StartLocating](capi-oh-location-h.md#oh_location_startlocating)中的requestConfig是同一个指针。需要传入非空指针，否则会返回错误。 |
+| [const Location_RequestConfig](capi-location-location-requestconfig.md)\* requestConfig | - 指向定位请求参数的指针。详细定义参见[Location_RequestConfig](capi-location-location-requestconfig.md)。 该参数需要与[OH_Location_StartLocating()](capi-oh-location-h.md#oh_location_startlocating)中的requestConfig是同一个指针。需要传入非空指针，否则会返回错误。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| [Location_ResultCode](capi-oh-location-type-h.md#location_resultcode) | 返回操作结果。详细定义参见[Location_ResultCode](capi-oh-location-type-h.md#location_resultcode)。LOCAION_SUCCESS停止定位成功。[LOCATION_INVALID_PARAM](capi-oh-location-type-h.md#location_resultcode) 1.入参为空指针。2.入参与[OH_Location_StartLocating](capi-oh-location-h.md#oh_location_startlocating)的requestConfig指针不同。[LOCATION_PERMISSION_DENIED](capi-oh-location-type-h.md#location_resultcode) 权限校验失败。[LOCATION_NOT_SUPPORTED](capi-oh-location-type-h.md#location_resultcode) 当前设备不支持该功能。[LOCATION_SERVICE_UNAVAILABLE](capi-oh-location-type-h.md#location_resultcode) 位置服务运行异常。[LOCATION_SWITCH_OFF](capi-oh-location-type-h.md#location_resultcode) 位置开关未打开。 |
+| [Location_ResultCode](capi-oh-location-type-h.md#location_resultcode) | 返回操作结果。详细定义参见[Location_ResultCode](capi-oh-location-type-h.md#location_resultcode)。LOCAION_SUCCESS停止定位成功。[LOCATION_INVALID_PARAM](capi-oh-location-type-h.md#location_resultcode) 1.入参为空指针。2.入参与[OH_Location_StartLocating()](capi-oh-location-h.md#oh_location_startlocating)的requestConfig指针不同。[LOCATION_PERMISSION_DENIED](capi-oh-location-type-h.md#location_resultcode) 权限校验失败。[LOCATION_NOT_SUPPORTED](capi-oh-location-type-h.md#location_resultcode) 当前设备不支持该功能。[LOCATION_SERVICE_UNAVAILABLE](capi-oh-location-type-h.md#location_resultcode) 位置服务运行异常。[LOCATION_SWITCH_OFF](capi-oh-location-type-h.md#location_resultcode) 位置开关未打开。 |
 
 

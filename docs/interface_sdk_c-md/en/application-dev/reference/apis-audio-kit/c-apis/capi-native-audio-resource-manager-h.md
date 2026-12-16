@@ -83,7 +83,7 @@ Create a workgroup for audio data processing threads in application. System mana
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioResourceManager](capi-ohaudio-oh-audioresourcemanager.md) \*resourceManager | [OH_AudioResourceManager](capi-ohaudio-oh-audioresourcemanager.md) handle provided by [OH_AudioManager_GetAudioRoutingManager](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
+| [OH_AudioResourceManager](capi-ohaudio-oh-audioresourcemanager.md) \*resourceManager | [OH_AudioResourceManager](capi-ohaudio-oh-audioresourcemanager.md) handle provided by [OH_AudioManager_GetAudioRoutingManager()](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
 | const char \*name | workgroup name |
 | [OH_AudioWorkgroup](capi-ohaudio-oh-audioworkgroup.md) \*\*group | [OH_AudioWorkgroup](capi-ohaudio-oh-audioworkgroup.md) handle for managing audio data processing threads. |
 
@@ -113,8 +113,8 @@ Release the workgroup created before.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioResourceManager](capi-ohaudio-oh-audioresourcemanager.md) \*resourceManager | [OH_AudioResourceManager](capi-ohaudio-oh-audioresourcemanager.md) handle provided by [OH_AudioManager_GetAudioRoutingManager](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
-| [OH_AudioWorkgroup](capi-ohaudio-oh-audioworkgroup.md) \*group | [OH_AudioWorkgroup](capi-ohaudio-oh-audioworkgroup.md) handle provided by [OH_AudioResourceManager_CreateWorkgroup](capi-native-audio-resource-manager-h.md#oh_audioresourcemanager_createworkgroup). |
+| [OH_AudioResourceManager](capi-ohaudio-oh-audioresourcemanager.md) \*resourceManager | [OH_AudioResourceManager](capi-ohaudio-oh-audioresourcemanager.md) handle provided by [OH_AudioManager_GetAudioRoutingManager()](capi-native-audio-routing-manager-h.md#oh_audiomanager_getaudioroutingmanager). |
+| [OH_AudioWorkgroup](capi-ohaudio-oh-audioworkgroup.md) \*group | [OH_AudioWorkgroup](capi-ohaudio-oh-audioworkgroup.md) handle provided by [OH_AudioResourceManager_CreateWorkgroup()](capi-native-audio-resource-manager-h.md#oh_audioresourcemanager_createworkgroup). |
 
 **Returns**:
 
@@ -142,7 +142,7 @@ Add current thread into a specified audio workgroup as audio data processing thr
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioWorkgroup](capi-ohaudio-oh-audioworkgroup.md) \*group | [OH_AudioWorkgroup](capi-ohaudio-oh-audioworkgroup.md) handle provided by [OH_AudioResourceManager_CreateWorkgroup](capi-native-audio-resource-manager-h.md#oh_audioresourcemanager_createworkgroup). |
+| [OH_AudioWorkgroup](capi-ohaudio-oh-audioworkgroup.md) \*group | [OH_AudioWorkgroup](capi-ohaudio-oh-audioworkgroup.md) handle provided by [OH_AudioResourceManager_CreateWorkgroup()](capi-native-audio-resource-manager-h.md#oh_audioresourcemanager_createworkgroup). |
 | int32_t \*tokenId | a token id that represent the thread added. |
 
 **Returns**:
@@ -171,7 +171,7 @@ Remove the thread from a specified audio workgroup.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioWorkgroup](capi-ohaudio-oh-audioworkgroup.md) \*group | [OH_AudioWorkgroup](capi-ohaudio-oh-audioworkgroup.md) handle provided by [OH_AudioResourceManager_CreateWorkgroup](capi-native-audio-resource-manager-h.md#oh_audioresourcemanager_createworkgroup). |
+| [OH_AudioWorkgroup](capi-ohaudio-oh-audioworkgroup.md) \*group | [OH_AudioWorkgroup](capi-ohaudio-oh-audioworkgroup.md) handle provided by [OH_AudioResourceManager_CreateWorkgroup()](capi-native-audio-resource-manager-h.md#oh_audioresourcemanager_createworkgroup). |
 | int32_t tokenId | id for thread returned by {link OH_AudioWorkgroup_AddCurrentThread} |
 
 **Returns**:
@@ -200,7 +200,7 @@ Notify system the audio workgroup start working. Call this function before proce
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioWorkgroup](capi-ohaudio-oh-audioworkgroup.md) \*group | [OH_AudioWorkgroup](capi-ohaudio-oh-audioworkgroup.md) handle provided by [OH_AudioResourceManager_CreateWorkgroup](capi-native-audio-resource-manager-h.md#oh_audioresourcemanager_createworkgroup). |
+| [OH_AudioWorkgroup](capi-ohaudio-oh-audioworkgroup.md) \*group | [OH_AudioWorkgroup](capi-ohaudio-oh-audioworkgroup.md) handle provided by [OH_AudioResourceManager_CreateWorkgroup()](capi-native-audio-resource-manager-h.md#oh_audioresourcemanager_createworkgroup). |
 | uint64_t startTime | the time when audio thread start working, using system time. The unit of time is milliseconds. |
 | uint64_t deadlineTime | the time before which audio work should be finished, otherwise underrun may happens. The unit of time is milliseconds. |
 
@@ -230,7 +230,7 @@ Notify system the audio workgroup stop working. Call this function after the aud
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioWorkgroup](capi-ohaudio-oh-audioworkgroup.md) \*group | [OH_AudioWorkgroup](capi-ohaudio-oh-audioworkgroup.md) handle provided by [OH_AudioResourceManager_CreateWorkgroup](capi-native-audio-resource-manager-h.md#oh_audioresourcemanager_createworkgroup). |
+| [OH_AudioWorkgroup](capi-ohaudio-oh-audioworkgroup.md) \*group | [OH_AudioWorkgroup](capi-ohaudio-oh-audioworkgroup.md) handle provided by [OH_AudioResourceManager_CreateWorkgroup()](capi-native-audio-resource-manager-h.md#oh_audioresourcemanager_createworkgroup). |
 
 **Returns**:
 

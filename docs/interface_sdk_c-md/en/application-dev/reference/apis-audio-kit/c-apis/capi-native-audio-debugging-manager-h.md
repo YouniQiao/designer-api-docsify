@@ -80,7 +80,7 @@ Prints full audio runtime snapshot for current app process. The snapshot will co
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioDebuggingManager](capi-ohaudio-oh-audiodebuggingmanager.md) \*manager | [OH_AudioDebuggingManager](capi-ohaudio-oh-audiodebuggingmanager.md) handle provided by [OH_AudioManager_GetAudioDebuggingManager](capi-native-audio-debugging-manager-h.md#oh_audiomanager_getaudiodebuggingmanager). |
+| [OH_AudioDebuggingManager](capi-ohaudio-oh-audiodebuggingmanager.md) \*manager | [OH_AudioDebuggingManager](capi-ohaudio-oh-audiodebuggingmanager.md) handle provided by [OH_AudioManager_GetAudioDebuggingManager()](capi-native-audio-debugging-manager-h.md#oh_audiomanager_getaudiodebuggingmanager). |
 | int32_t fd | is a file descriptor, indicates the location that the snapshot information will be written to. If the fd is less than 0 or no writable, the snapshot information will be printed into the running log, otherwise the snapshot will be written into the file. |
 
 **Returns**:
@@ -109,7 +109,7 @@ Prints full audio runtime snapshot for target audio renderer instance. The snaps
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioDebuggingManager](capi-ohaudio-oh-audiodebuggingmanager.md) \*manager | [OH_AudioDebuggingManager](capi-ohaudio-oh-audiodebuggingmanager.md) handle provided by [OH_AudioManager_GetAudioDebuggingManager](capi-native-audio-debugging-manager-h.md#oh_audiomanager_getaudiodebuggingmanager). |
+| [OH_AudioDebuggingManager](capi-ohaudio-oh-audiodebuggingmanager.md) \*manager | [OH_AudioDebuggingManager](capi-ohaudio-oh-audiodebuggingmanager.md) handle provided by [OH_AudioManager_GetAudioDebuggingManager()](capi-native-audio-debugging-manager-h.md#oh_audiomanager_getaudiodebuggingmanager). |
 | [OH_AudioRenderer](capi-ohaudio-oh-audiorendererstruct.md) \*renderer | Pointer to the target audio renderer instance to print snapshot. |
 | int32_t fd | is a file descriptor, indicates the location that the snapshot information will be written to. If the fd is less than 0 or no writable, the snapshot information will be printed into the running log, otherwise the snapshot will be written into the file. |
 
@@ -139,7 +139,7 @@ Prints full audio runtime snapshot for target audio capturer instance. The snaps
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioDebuggingManager](capi-ohaudio-oh-audiodebuggingmanager.md) \*manager | [OH_AudioDebuggingManager](capi-ohaudio-oh-audiodebuggingmanager.md) handle provided by [OH_AudioManager_GetAudioDebuggingManager](capi-native-audio-debugging-manager-h.md#oh_audiomanager_getaudiodebuggingmanager). |
+| [OH_AudioDebuggingManager](capi-ohaudio-oh-audiodebuggingmanager.md) \*manager | [OH_AudioDebuggingManager](capi-ohaudio-oh-audiodebuggingmanager.md) handle provided by [OH_AudioManager_GetAudioDebuggingManager()](capi-native-audio-debugging-manager-h.md#oh_audiomanager_getaudiodebuggingmanager). |
 | [OH_AudioCapturer](capi-ohaudio-oh-audiocapturerstruct.md) \*capturer | Pointer to the target audio capturer instance to print snapshot. |
 | int32_t fd | is a file descriptor, indicates the location that the snapshot information will be written to. If the fd is less than 0 or no writable, the snapshot information will be printed into the running log, otherwise the snapshot will be written into the file. |
 
@@ -169,7 +169,7 @@ Prints full audio runtime snapshot for target audio session manager instance. Th
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioDebuggingManager](capi-ohaudio-oh-audiodebuggingmanager.md) \*manager | [OH_AudioDebuggingManager](capi-ohaudio-oh-audiodebuggingmanager.md) handle provided by [OH_AudioManager_GetAudioDebuggingManager](capi-native-audio-debugging-manager-h.md#oh_audiomanager_getaudiodebuggingmanager). |
+| [OH_AudioDebuggingManager](capi-ohaudio-oh-audiodebuggingmanager.md) \*manager | [OH_AudioDebuggingManager](capi-ohaudio-oh-audiodebuggingmanager.md) handle provided by [OH_AudioManager_GetAudioDebuggingManager()](capi-native-audio-debugging-manager-h.md#oh_audiomanager_getaudiodebuggingmanager). |
 | [OH_AudioSessionManager](capi-ohaudio-oh-audiosessionmanager.md) \*session | Pointer to the target audio session manager instance to print snapshot. |
 | int32_t fd | is a file descriptor, indicates the location that the snapshot information will be written to. If the fd is less than 0 or no writable, the snapshot information will be printed into the running log, otherwise the snapshot will be written into the file. |
 

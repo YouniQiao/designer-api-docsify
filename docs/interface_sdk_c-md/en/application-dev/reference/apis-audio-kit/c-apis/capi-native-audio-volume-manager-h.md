@@ -24,8 +24,8 @@ Declare audio volume manager related interfaces.<br> This file interfaces are us
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [typedef void (\*OH_AudioVolumeManager_OnStreamVolumeChangeCallback)(void \*userData, OH_AudioStream_Usage usage, int32_t volumeLevel, bool updateUi)](#oh_audiovolumemanager_onstreamvolumechangecallback) | OH_AudioVolumeManager_OnStreamVolumeChangeCallback | Prototype for the volume change function that is passed to [OH_AudioVolumeManager_RegisterStreamVolumeChangeCallback](capi-native-audio-volume-manager-h.md#oh_audiovolumemanager_registerstreamvolumechangecallback). |
-| [typedef void (\*OH_AudioVolumeManager_OnRingerModeChangeCallback)(void \*userData, OH_AudioRingerMode ringerMode)](#oh_audiovolumemanager_onringermodechangecallback) | OH_AudioVolumeManager_OnRingerModeChangeCallback | Prototype for the volume change function that is passed to [OH_AudioVolumeManager_RegisterStreamVolumeChangeCallback](capi-native-audio-volume-manager-h.md#oh_audiovolumemanager_registerstreamvolumechangecallback). |
+| [typedef void (\*OH_AudioVolumeManager_OnStreamVolumeChangeCallback)(void \*userData, OH_AudioStream_Usage usage, int32_t volumeLevel, bool updateUi)](#oh_audiovolumemanager_onstreamvolumechangecallback) | OH_AudioVolumeManager_OnStreamVolumeChangeCallback | Prototype for the volume change function that is passed to [OH_AudioVolumeManager_RegisterStreamVolumeChangeCallback()](capi-native-audio-volume-manager-h.md#oh_audiovolumemanager_registerstreamvolumechangecallback). |
+| [typedef void (\*OH_AudioVolumeManager_OnRingerModeChangeCallback)(void \*userData, OH_AudioRingerMode ringerMode)](#oh_audiovolumemanager_onringermodechangecallback) | OH_AudioVolumeManager_OnRingerModeChangeCallback | Prototype for the volume change function that is passed to [OH_AudioVolumeManager_RegisterStreamVolumeChangeCallback()](capi-native-audio-volume-manager-h.md#oh_audiovolumemanager_registerstreamvolumechangecallback). |
 | [OH_AudioCommon_Result OH_AudioManager_GetAudioVolumeManager(OH_AudioVolumeManager \*\*volumeManager)](#oh_audiomanager_getaudiovolumemanager) | - | Fetch the audio volume manager handle, which is a singleton. |
 | [OH_AudioCommon_Result OH_AudioVolumeManager_GetMaxVolumeByUsage(OH_AudioVolumeManager \*volumeManager, OH_AudioStream_Usage usage, int32_t \*maxVolumeLevel)](#oh_audiovolumemanager_getmaxvolumebyusage) | - | Obtains the maximum volume level for a specific stream usage type. |
 | [OH_AudioCommon_Result OH_AudioVolumeManager_GetMinVolumeByUsage(OH_AudioVolumeManager \*volumeManager, OH_AudioStream_Usage usage, int32_t \*minVolumeLevel)](#oh_audiovolumemanager_getminvolumebyusage) | - | Obtains the minimum volume level for a specific stream usage type. |
@@ -47,7 +47,7 @@ typedef void (*OH_AudioVolumeManager_OnStreamVolumeChangeCallback)(void *userDat
 
 **Description**
 
-Prototype for the volume change function that is passed to [OH_AudioVolumeManager_RegisterStreamVolumeChangeCallback](capi-native-audio-volume-manager-h.md#oh_audiovolumemanager_registerstreamvolumechangecallback).
+Prototype for the volume change function that is passed to [OH_AudioVolumeManager_RegisterStreamVolumeChangeCallback()](capi-native-audio-volume-manager-h.md#oh_audiovolumemanager_registerstreamvolumechangecallback).
 
 <!--Device-typedef void (*OH_AudioVolumeManager_OnStreamVolumeChangeCallback)(void *userData, OH_AudioStream_Usage usage, int32_t volumeLevel, bool updateUi)--><!--Device-typedef void (*OH_AudioVolumeManager_OnStreamVolumeChangeCallback)(void *userData, OH_AudioStream_Usage usage, int32_t volumeLevel, bool updateUi)-End-->
 
@@ -72,7 +72,7 @@ typedef void (*OH_AudioVolumeManager_OnRingerModeChangeCallback)(void *userData,
 
 **Description**
 
-Prototype for the volume change function that is passed to [OH_AudioVolumeManager_RegisterStreamVolumeChangeCallback](capi-native-audio-volume-manager-h.md#oh_audiovolumemanager_registerstreamvolumechangecallback).
+Prototype for the volume change function that is passed to [OH_AudioVolumeManager_RegisterStreamVolumeChangeCallback()](capi-native-audio-volume-manager-h.md#oh_audiovolumemanager_registerstreamvolumechangecallback).
 
 <!--Device-typedef void (*OH_AudioVolumeManager_OnRingerModeChangeCallback)(void *userData, OH_AudioRingerMode ringerMode)--><!--Device-typedef void (*OH_AudioVolumeManager_OnRingerModeChangeCallback)(void *userData, OH_AudioRingerMode ringerMode)-End-->
 
@@ -135,7 +135,7 @@ Obtains the maximum volume level for a specific stream usage type.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) \*volumeManager | [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) handle provided by [OH_AudioManager_GetAudioVolumeManager](capi-native-audio-volume-manager-h.md#oh_audiomanager_getaudiovolumemanager). |
+| [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) \*volumeManager | [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) handle provided by [OH_AudioManager_GetAudioVolumeManager()](capi-native-audio-volume-manager-h.md#oh_audiomanager_getaudiovolumemanager). |
 | [OH_AudioStream_Usage](capi-native-audiostream-base-h.md#oh_audiostream_usage) usage | the stream usage type used to map a specific volume type. |
 | int32_t \*maxVolumeLevel | output parameter to get maximum volume level. |
 
@@ -165,7 +165,7 @@ Obtains the minimum volume level for a specific stream usage type.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) \*volumeManager | [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) handle provided by [OH_AudioManager_GetAudioVolumeManager](capi-native-audio-volume-manager-h.md#oh_audiomanager_getaudiovolumemanager). |
+| [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) \*volumeManager | [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) handle provided by [OH_AudioManager_GetAudioVolumeManager()](capi-native-audio-volume-manager-h.md#oh_audiomanager_getaudiovolumemanager). |
 | [OH_AudioStream_Usage](capi-native-audiostream-base-h.md#oh_audiostream_usage) usage | the stream usage type used to map a specific volume type. |
 | int32_t \*minVolumeLevel | output parameter to get minimum volume level. |
 
@@ -195,7 +195,7 @@ Obtains the system volume level for a specific stream usage type.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) \*volumeManager | [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) handle provided by [OH_AudioManager_GetAudioVolumeManager](capi-native-audio-volume-manager-h.md#oh_audiomanager_getaudiovolumemanager). |
+| [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) \*volumeManager | [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) handle provided by [OH_AudioManager_GetAudioVolumeManager()](capi-native-audio-volume-manager-h.md#oh_audiomanager_getaudiovolumemanager). |
 | [OH_AudioStream_Usage](capi-native-audiostream-base-h.md#oh_audiostream_usage) usage | the stream usage type used to map a specific volume type. |
 | int32_t \*volumeLevel | output parameter to get system volume level. |
 
@@ -225,7 +225,7 @@ Checks whether a stream is muted for a specific stream usage type.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) \*volumeManager | [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) handle provided by [OH_AudioManager_GetAudioVolumeManager](capi-native-audio-volume-manager-h.md#oh_audiomanager_getaudiovolumemanager). |
+| [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) \*volumeManager | [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) handle provided by [OH_AudioManager_GetAudioVolumeManager()](capi-native-audio-volume-manager-h.md#oh_audiomanager_getaudiovolumemanager). |
 | [OH_AudioStream_Usage](capi-native-audiostream-base-h.md#oh_audiostream_usage) usage | the stream usage type used to map a specific volume type. |
 | bool \*muted | output parameter to get whether the stream of this usage is muted. |
 
@@ -255,7 +255,7 @@ Register callback to receive stream volume changed events.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) \*volumeManager | [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) handle provided by [OH_AudioManager_GetAudioVolumeManager](capi-native-audio-volume-manager-h.md#oh_audiomanager_getaudiovolumemanager). |
+| [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) \*volumeManager | [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) handle provided by [OH_AudioManager_GetAudioVolumeManager()](capi-native-audio-volume-manager-h.md#oh_audiomanager_getaudiovolumemanager). |
 | [OH_AudioStream_Usage](capi-native-audiostream-base-h.md#oh_audiostream_usage) usage | the stream usage type used to map a specific volume type which caller want to listen. |
 | [OH_AudioVolumeManager_OnStreamVolumeChangeCallback](capi-native-audio-volume-manager-h.md#oh_audiovolumemanager_onstreamvolumechangecallback) callback | callback function which will be called when stream volume changed. |
 | void \*userData | pointer to a data structure that will be passed to the callback functions. |
@@ -286,8 +286,8 @@ Unregister stream volume change callback.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) \*volumeManager | [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) handle provided by [OH_AudioManager_GetAudioVolumeManager](capi-native-audio-volume-manager-h.md#oh_audiomanager_getaudiovolumemanager). |
-| [OH_AudioVolumeManager_OnStreamVolumeChangeCallback](capi-native-audio-volume-manager-h.md#oh_audiovolumemanager_onstreamvolumechangecallback) callback | callback function which registered in [OH_AudioVolumeManager_RegisterStreamVolumeChangeCallback](capi-native-audio-volume-manager-h.md#oh_audiovolumemanager_registerstreamvolumechangecallback). |
+| [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) \*volumeManager | [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) handle provided by [OH_AudioManager_GetAudioVolumeManager()](capi-native-audio-volume-manager-h.md#oh_audiomanager_getaudiovolumemanager). |
+| [OH_AudioVolumeManager_OnStreamVolumeChangeCallback](capi-native-audio-volume-manager-h.md#oh_audiovolumemanager_onstreamvolumechangecallback) callback | callback function which registered in [OH_AudioVolumeManager_RegisterStreamVolumeChangeCallback()](capi-native-audio-volume-manager-h.md#oh_audiovolumemanager_registerstreamvolumechangecallback). |
 
 **Returns**:
 
@@ -315,7 +315,7 @@ Get current ringer mode.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) \*volumeManager | [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) handle provided by [OH_AudioManager_GetAudioVolumeManager](capi-native-audio-volume-manager-h.md#oh_audiomanager_getaudiovolumemanager). |
+| [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) \*volumeManager | [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) handle provided by [OH_AudioManager_GetAudioVolumeManager()](capi-native-audio-volume-manager-h.md#oh_audiomanager_getaudiovolumemanager). |
 | [OH_AudioRingerMode](capi-native-audio-common-h.md#oh_audioringermode) \*ringerMode | output parameter to get the ringer mode. |
 
 **Returns**:
@@ -344,7 +344,7 @@ Register callback to receive ringer mode changed events.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) \*volumeManager | [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) handle provided by [OH_AudioManager_GetAudioVolumeManager](capi-native-audio-volume-manager-h.md#oh_audiomanager_getaudiovolumemanager). |
+| [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) \*volumeManager | [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) handle provided by [OH_AudioManager_GetAudioVolumeManager()](capi-native-audio-volume-manager-h.md#oh_audiomanager_getaudiovolumemanager). |
 | [OH_AudioVolumeManager_OnRingerModeChangeCallback](capi-native-audio-volume-manager-h.md#oh_audiovolumemanager_onringermodechangecallback) callback | callback function which will be called when ringer mode changed. |
 | void \*userData | pointer to a data structure that will be passed to the callback functions. |
 
@@ -374,8 +374,8 @@ Unregister ringer mode change callback.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) \*volumeManager | [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) handle provided by [OH_AudioManager_GetAudioVolumeManager](capi-native-audio-volume-manager-h.md#oh_audiomanager_getaudiovolumemanager). |
-| [OH_AudioVolumeManager_OnRingerModeChangeCallback](capi-native-audio-volume-manager-h.md#oh_audiovolumemanager_onringermodechangecallback) callback | callback function which registered in [OH_AudioVolumeManager_RegisterRingerModeChangeCallback](capi-native-audio-volume-manager-h.md#oh_audiovolumemanager_registerringermodechangecallback). |
+| [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) \*volumeManager | [OH_AudioVolumeManager](capi-ohaudio-oh-audiovolumemanager.md) handle provided by [OH_AudioManager_GetAudioVolumeManager()](capi-native-audio-volume-manager-h.md#oh_audiomanager_getaudiovolumemanager). |
+| [OH_AudioVolumeManager_OnRingerModeChangeCallback](capi-native-audio-volume-manager-h.md#oh_audiovolumemanager_onringermodechangecallback) callback | callback function which registered in [OH_AudioVolumeManager_RegisterRingerModeChangeCallback()](capi-native-audio-volume-manager-h.md#oh_audiovolumemanager_registerringermodechangecallback). |
 
 **Returns**:
 

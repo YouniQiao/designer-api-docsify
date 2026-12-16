@@ -87,7 +87,7 @@ OH_Crypto_ErrCode OH_CryptoAsymCipher_Create(const char *algoName, OH_CryptoAsym
 
 **起始版本：** 20
 
-**资源释放：** [OH_CryptoAsymCipher_Destroy](#oh_cryptoasymcipher_destroy)
+**资源释放：** [OH_CryptoAsymCipher_Destroy()](#oh_cryptoasymcipher_destroy)
 
 **参数：**
 
@@ -104,7 +104,7 @@ OH_Crypto_ErrCode OH_CryptoAsymCipher_Create(const char *algoName, OH_CryptoAsym
 
 **参考：**
 
-[OH_CryptoAsymCipher_Init](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_init)
+[OH_CryptoAsymCipher_Init()](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_init)
 
 
 ### OH_CryptoAsymCipher_Init()
@@ -139,7 +139,7 @@ OH_Crypto_ErrCode OH_CryptoAsymCipher_Init(OH_CryptoAsymCipher *ctx, Crypto_Ciph
 
 **参考：**
 
-[OH_CryptoAsymCipher_Final](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_final)
+[OH_CryptoAsymCipher_Final()](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_final)
 
 
 ### OH_CryptoAsymCipher_Final()
@@ -158,7 +158,7 @@ OH_Crypto_ErrCode OH_CryptoAsymCipher_Final(OH_CryptoAsymCipher *ctx, const Cryp
 
 **起始版本：** 20
 
-**资源释放：** [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**资源释放：** [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **参数：**
 
@@ -212,7 +212,7 @@ OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Create(Crypto_DataBlob *sm2Cipherte
 
 **起始版本：** 20
 
-**资源释放：** [OH_CryptoSm2CiphertextSpec_Destroy](#oh_cryptosm2ciphertextspec_destroy)
+**资源释放：** [OH_CryptoSm2CiphertextSpec_Destroy()](#oh_cryptosm2ciphertextspec_destroy)
 
 **参数：**
 
@@ -229,8 +229,8 @@ OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Create(Crypto_DataBlob *sm2Cipherte
 
 **参考：**
 
-[OH_CryptoSm2CiphertextSpec_GetItem](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_getitem)
-[OH_CryptoSm2CiphertextSpec_SetItem](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_setitem)
+[OH_CryptoSm2CiphertextSpec_GetItem()](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_getitem)
+[OH_CryptoSm2CiphertextSpec_SetItem()](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_setitem)
 
 
 ### OH_CryptoSm2CiphertextSpec_GetItem()
@@ -249,7 +249,7 @@ OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_GetItem(OH_CryptoSm2CiphertextSpec 
 
 **起始版本：** 20
 
-**资源释放：** [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**资源释放：** [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **参数：**
 
@@ -297,7 +297,7 @@ OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_SetItem(OH_CryptoSm2CiphertextSpec 
 
 **参考：**
 
-[OH_CryptoSm2CiphertextSpec_Encode](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_encode)
+[OH_CryptoSm2CiphertextSpec_Encode()](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_encode)
 
 
 ### OH_CryptoSm2CiphertextSpec_Encode()
@@ -316,7 +316,7 @@ OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Encode(OH_CryptoSm2CiphertextSpec *
 
 **起始版本：** 20
 
-**资源释放：** [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**资源释放：** [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **参数：**
 

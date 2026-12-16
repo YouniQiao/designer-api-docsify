@@ -20,7 +20,7 @@
 
 | 名称 | 描述 |
 | -- | -- |
-| [int32_t OH_DeviceManager_GetLocalDeviceName(char \*\*localDeviceName, unsigned int &len)](#oh_devicemanager_getlocaldevicename) | 获取本地设备显示名。 设备显示名称涉及用户的隐私数据，需要应用提供相关隐私声明，声明设备显示名的用途。 该接口仅支持C++调用，C工程请使用[OH_DeviceManager_GetLocalDeviceNameC](capi-oh-device-manager-h.md#oh_devicemanager_getlocaldevicenamec)； 迁移时len参数由引用改为传地址（&len -> *len）。(已废弃) |
+| [int32_t OH_DeviceManager_GetLocalDeviceName(char \*\*localDeviceName, unsigned int &len)](#oh_devicemanager_getlocaldevicename) | 获取本地设备显示名。 设备显示名称涉及用户的隐私数据，需要应用提供相关隐私声明，声明设备显示名的用途。 该接口仅支持C++调用，C工程请使用[OH_DeviceManager_GetLocalDeviceNameC()](capi-oh-device-manager-h.md#oh_devicemanager_getlocaldevicenamec)； 迁移时len参数由引用改为传地址（&len -> *len）。(已废弃) |
 | [int32_t OH_DeviceManager_GetLocalDeviceNameC(char \*\*localDeviceName, unsigned int \*len)](#oh_devicemanager_getlocaldevicenamec) | 获取本地设备显示名。 设备显示名称涉及用户的隐私数据，需要应用提供相关隐私声明，声明设备显示名的用途。 |
 
 ## 函数说明
@@ -33,7 +33,7 @@ int32_t OH_DeviceManager_GetLocalDeviceName(char **localDeviceName, unsigned int
 
 **描述：**
 
-获取本地设备显示名。 设备显示名称涉及用户的隐私数据，需要应用提供相关隐私声明，声明设备显示名的用途。 该接口仅支持C++调用，C工程请使用[OH_DeviceManager_GetLocalDeviceNameC](capi-oh-device-manager-h.md#oh_devicemanager_getlocaldevicenamec)； 迁移时len参数由引用改为传地址（&len -> *len）。
+获取本地设备显示名。 设备显示名称涉及用户的隐私数据，需要应用提供相关隐私声明，声明设备显示名的用途。 该接口仅支持C++调用，C工程请使用[OH_DeviceManager_GetLocalDeviceNameC()](capi-oh-device-manager-h.md#oh_devicemanager_getlocaldevicenamec)； 迁移时len参数由引用改为传地址（&len -> *len）。
 
 <!--Device-int32_t OH_DeviceManager_GetLocalDeviceName(char **localDeviceName, unsigned int &len)--><!--Device-int32_t OH_DeviceManager_GetLocalDeviceName(char **localDeviceName, unsigned int &len)-End-->
 

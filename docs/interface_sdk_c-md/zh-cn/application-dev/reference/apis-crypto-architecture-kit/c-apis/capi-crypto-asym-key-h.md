@@ -52,7 +52,7 @@
 | [OH_CryptoPrivKey \*OH_CryptoKeyPair_GetPrivKey(OH_CryptoKeyPair \*keyCtx)](#oh_cryptokeypair_getprivkey) | 获取密钥对中的私钥。 |
 | [OH_Crypto_ErrCode OH_CryptoPubKey_Encode(OH_CryptoPubKey \*key, Crypto_EncodingType type, const char \*encodingStandard, Crypto_DataBlob \*out)](#oh_cryptopubkey_encode) | 对公钥进行编码。 |
 | [OH_Crypto_ErrCode OH_CryptoPubKey_GetParam(OH_CryptoPubKey \*key, CryptoAsymKey_ParamType item, Crypto_DataBlob \*value)](#oh_cryptopubkey_getparam) | 获取公钥的指定参数。 |
-| [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerator \*ctx, const unsigned char \*password, uint32_t passwordLen)](#oh_cryptoasymkeygenerator_setpassword) | 设置非对称密钥生成器的密码。如果需要使用[OH_CryptoAsymKeyGenerator_Convert](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)将加密的私钥数据转换为密钥对，请调用此方法 设置密码。 |
+| [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerator \*ctx, const unsigned char \*password, uint32_t passwordLen)](#oh_cryptoasymkeygenerator_setpassword) | 设置非对称密钥生成器的密码。如果需要使用[OH_CryptoAsymKeyGenerator_Convert()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)将加密的私钥数据转换为密钥对，请调用此方法 设置密码。 |
 | [OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_Create(OH_CryptoPrivKeyEncodingParams \*\*ctx)](#oh_cryptoprivkeyencodingparams_create) | 创建私钥编码参数。 |
 | [OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_SetParam(OH_CryptoPrivKeyEncodingParams \*ctx, CryptoPrivKeyEncoding_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoprivkeyencodingparams_setparam) | 设置私钥编码参数。 |
 | [void OH_CryptoPrivKeyEncodingParams_Destroy(OH_CryptoPrivKeyEncodingParams \*ctx)](#oh_cryptoprivkeyencodingparams_destroy) | 销毁私钥编码参数。 |
@@ -165,7 +165,7 @@ enum CryptoPrivKeyEncoding_ParamType
 | 枚举项 | 描述 |
 | -- | -- |
 | CRYPTO_PRIVATE_KEY_ENCODING_PASSWORD_STR = 0 | 表示密码字符串。<br>**起始版本：** 20<br><!--Device-CRYPTO_PRIVATE_KEY_ENCODING_PASSWORD_STR = 0--><!--Device-CRYPTO_PRIVATE_KEY_ENCODING_PASSWORD_STR = 0-End--> |
-| CRYPTO_PRIVATE_KEY_ENCODING_SYMMETRIC_CIPHER_STR = 1 | 对称加密算法名称，通过[OH_CryptoPrivKeyEncodingParams_SetParam](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_setparam)设置。 取值："DES-EDE3-CBC"、"AES-128-CBC"、"AES-192-CBC"、"AES-256-CBC"。<br>**起始版本：** 20<br><!--Device-CRYPTO_PRIVATE_KEY_ENCODING_SYMMETRIC_CIPHER_STR = 1--><!--Device-CRYPTO_PRIVATE_KEY_ENCODING_SYMMETRIC_CIPHER_STR = 1-End--> |
+| CRYPTO_PRIVATE_KEY_ENCODING_SYMMETRIC_CIPHER_STR = 1 | 对称加密算法名称，通过[OH_CryptoPrivKeyEncodingParams_SetParam()](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_setparam)设置。 取值："DES-EDE3-CBC"、"AES-128-CBC"、"AES-192-CBC"、"AES-256-CBC"。<br>**起始版本：** 20<br><!--Device-CRYPTO_PRIVATE_KEY_ENCODING_SYMMETRIC_CIPHER_STR = 1--><!--Device-CRYPTO_PRIVATE_KEY_ENCODING_SYMMETRIC_CIPHER_STR = 1-End--> |
 
 ### CryptoAsymKeySpec_Type
 
@@ -209,7 +209,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Create(const char *algoName, OH_Cryp
 
 **起始版本：** 12
 
-**资源释放：** [OH_CryptoAsymKeyGenerator_Destroy](#oh_cryptoasymkeygenerator_destroy)
+**资源释放：** [OH_CryptoAsymKeyGenerator_Destroy()](#oh_cryptoasymkeygenerator_destroy)
 
 **参数：**
 
@@ -226,8 +226,8 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Create(const char *algoName, OH_Cryp
 
 **参考：**
 
-[OH_CryptoAsymKeyGenerator_Generate](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_generate)
-[OH_CryptoAsymKeyGenerator_Convert](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)
+[OH_CryptoAsymKeyGenerator_Generate()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_generate)
+[OH_CryptoAsymKeyGenerator_Convert()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)
 
 
 ### OH_CryptoAsymKeyGenerator_Generate()
@@ -246,7 +246,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Generate(OH_CryptoAsymKeyGenerator *
 
 **起始版本：** 12
 
-**资源释放：** [OH_CryptoKeyPair_Destroy](#oh_cryptokeypair_destroy)
+**资源释放：** [OH_CryptoKeyPair_Destroy()](#oh_cryptokeypair_destroy)
 
 **参数：**
 
@@ -277,7 +277,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Convert(OH_CryptoAsymKeyGenerator *c
 
 **起始版本：** 12
 
-**资源释放：** [OH_CryptoKeyPair_Destroy](#oh_cryptokeypair_destroy)
+**资源释放：** [OH_CryptoKeyPair_Destroy()](#oh_cryptokeypair_destroy)
 
 **参数：**
 
@@ -439,7 +439,7 @@ OH_Crypto_ErrCode OH_CryptoPubKey_Encode(OH_CryptoPubKey *key, Crypto_EncodingTy
 
 **起始版本：** 12
 
-**资源释放：** [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**资源释放：** [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **参数：**
 
@@ -472,7 +472,7 @@ OH_Crypto_ErrCode OH_CryptoPubKey_GetParam(OH_CryptoPubKey *key, CryptoAsymKey_P
 
 **起始版本：** 12
 
-**资源释放：** [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**资源释放：** [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **参数：**
 
@@ -496,7 +496,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerato
 
 **描述：**
 
-设置非对称密钥生成器的密码。如果需要使用[OH_CryptoAsymKeyGenerator_Convert](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)将加密的私钥数据转换为密钥对，请调用此方法 设置密码。
+设置非对称密钥生成器的密码。如果需要使用[OH_CryptoAsymKeyGenerator_Convert()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)将加密的私钥数据转换为密钥对，请调用此方法 设置密码。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerator *ctx, const unsigned char *password, uint32_t passwordLen)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerator *ctx, const unsigned char *password, uint32_t passwordLen)-End-->
 
@@ -534,7 +534,7 @@ OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_Create(OH_CryptoPrivKeyEncoding
 
 **起始版本：** 20
 
-**资源释放：** [OH_CryptoPrivKeyEncodingParams_Destroy](#oh_cryptoprivkeyencodingparams_destroy)
+**资源释放：** [OH_CryptoPrivKeyEncodingParams_Destroy()](#oh_cryptoprivkeyencodingparams_destroy)
 
 **参数：**
 
@@ -550,7 +550,7 @@ OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_Create(OH_CryptoPrivKeyEncoding
 
 **参考：**
 
-[OH_CryptoPrivKeyEncodingParams_SetParam](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_setparam)
+[OH_CryptoPrivKeyEncodingParams_SetParam()](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_setparam)
 
 
 ### OH_CryptoPrivKeyEncodingParams_SetParam()
@@ -621,7 +621,7 @@ OH_Crypto_ErrCode OH_CryptoPrivKey_Encode(OH_CryptoPrivKey *key, Crypto_Encoding
 
 **起始版本：** 20
 
-**资源释放：** [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**资源释放：** [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **参数：**
 
@@ -655,7 +655,7 @@ OH_Crypto_ErrCode OH_CryptoPrivKey_GetParam(OH_CryptoPrivKey *key, CryptoAsymKey
 
 **起始版本：** 20
 
-**资源释放：** [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**资源释放：** [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **参数：**
 
@@ -687,7 +687,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GenEcCommonParamsSpec(const char *curveNa
 
 **起始版本：** 20
 
-**资源释放：** [OH_CryptoAsymKeySpec_Destroy](#oh_cryptoasymkeyspec_destroy)
+**资源释放：** [OH_CryptoAsymKeySpec_Destroy()](#oh_cryptoasymkeyspec_destroy)
 
 **参数：**
 
@@ -718,7 +718,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GenDhCommonParamsSpec(int pLen, int skLen
 
 **起始版本：** 20
 
-**资源释放：** [OH_CryptoAsymKeySpec_Destroy](#oh_cryptoasymkeyspec_destroy)
+**资源释放：** [OH_CryptoAsymKeySpec_Destroy()](#oh_cryptoasymkeyspec_destroy)
 
 **参数：**
 
@@ -750,7 +750,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeySpec_Create(const char *algoName, CryptoAsymKe
 
 **起始版本：** 20
 
-**资源释放：** [OH_CryptoAsymKeySpec_Destroy](#oh_cryptoasymkeyspec_destroy)
+**资源释放：** [OH_CryptoAsymKeySpec_Destroy()](#oh_cryptoasymkeyspec_destroy)
 
 **参数：**
 
@@ -841,7 +841,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GetParam(OH_CryptoAsymKeySpec *spec, Cryp
 
 **起始版本：** 20
 
-**资源释放：** [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**资源释放：** [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **参数：**
 
@@ -895,7 +895,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_Create(OH_CryptoAsymKeySpec 
 
 **起始版本：** 20
 
-**资源释放：** [OH_CryptoAsymKeyGeneratorWithSpec_Destroy](#oh_cryptoasymkeygeneratorwithspec_destroy)
+**资源释放：** [OH_CryptoAsymKeyGeneratorWithSpec_Destroy()](#oh_cryptoasymkeygeneratorwithspec_destroy)
 
 **参数：**
 
@@ -912,7 +912,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_Create(OH_CryptoAsymKeySpec 
 
 **参考：**
 
-[OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair](capi-crypto-asym-key-h.md#oh_cryptoasymkeygeneratorwithspec_genkeypair)
+[OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygeneratorwithspec_genkeypair)
 
 
 ### OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair()
@@ -931,7 +931,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair(OH_CryptoAsymKeyG
 
 **起始版本：** 20
 
-**资源释放：** [OH_CryptoKeyPair_Destroy](#oh_cryptokeypair_destroy)
+**资源释放：** [OH_CryptoKeyPair_Destroy()](#oh_cryptokeypair_destroy)
 
 **参数：**
 
@@ -984,7 +984,7 @@ OH_Crypto_ErrCode OH_CryptoEcPoint_Create(const char *curveName, Crypto_DataBlob
 
 **起始版本：** 20
 
-**资源释放：** [OH_CryptoEcPoint_Destroy](#oh_cryptoecpoint_destroy)
+**资源释放：** [OH_CryptoEcPoint_Destroy()](#oh_cryptoecpoint_destroy)
 
 **参数：**
 
@@ -1002,8 +1002,8 @@ OH_Crypto_ErrCode OH_CryptoEcPoint_Create(const char *curveName, Crypto_DataBlob
 
 **参考：**
 
-[OH_CryptoEcPoint_GetCoordinate](capi-crypto-asym-key-h.md#oh_cryptoecpoint_getcoordinate)
-[OH_CryptoEcPoint_SetCoordinate](capi-crypto-asym-key-h.md#oh_cryptoecpoint_setcoordinate)
+[OH_CryptoEcPoint_GetCoordinate()](capi-crypto-asym-key-h.md#oh_cryptoecpoint_getcoordinate)
+[OH_CryptoEcPoint_SetCoordinate()](capi-crypto-asym-key-h.md#oh_cryptoecpoint_setcoordinate)
 
 
 ### OH_CryptoEcPoint_GetCoordinate()
@@ -1022,7 +1022,7 @@ OH_Crypto_ErrCode OH_CryptoEcPoint_GetCoordinate(OH_CryptoEcPoint *point, Crypto
 
 **起始版本：** 20
 
-**资源释放：** [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**资源释放：** [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **参数：**
 
@@ -1070,7 +1070,7 @@ OH_Crypto_ErrCode OH_CryptoEcPoint_SetCoordinate(OH_CryptoEcPoint *point, Crypto
 
 **参考：**
 
-[OH_CryptoEcPoint_Encode](capi-crypto-asym-key-h.md#oh_cryptoecpoint_encode)
+[OH_CryptoEcPoint_Encode()](capi-crypto-asym-key-h.md#oh_cryptoecpoint_encode)
 
 
 ### OH_CryptoEcPoint_Encode()
@@ -1089,7 +1089,7 @@ OH_Crypto_ErrCode OH_CryptoEcPoint_Encode(OH_CryptoEcPoint *point, const char *f
 
 **起始版本：** 20
 
-**资源释放：** [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**资源释放：** [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **参数：**
 

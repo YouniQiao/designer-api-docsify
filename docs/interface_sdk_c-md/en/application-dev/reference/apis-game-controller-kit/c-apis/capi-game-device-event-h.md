@@ -32,7 +32,7 @@ Defines APIs for game device events.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [typedef void(\* GameDevice_DeviceMonitorCallback)(const struct GameDevice_DeviceEvent\* deviceEvent)](#gamedevice_devicemonitorcallback) | GameDevice_DeviceMonitorCallback | Defines the callback function used in [OH_GameDevice_RegisterDeviceMonitor](capi-game-device-h.md#oh_gamedevice_registerdevicemonitor). Called when the device goes online or offline. |
+| [typedef void(\* GameDevice_DeviceMonitorCallback)(const struct GameDevice_DeviceEvent\* deviceEvent)](#gamedevice_devicemonitorcallback) | GameDevice_DeviceMonitorCallback | Defines the callback function used in [OH_GameDevice_RegisterDeviceMonitor()](capi-game-device-h.md#oh_gamedevice_registerdevicemonitor). Called when the device goes online or offline. |
 | [GameController_ErrorCode OH_GameDevice_DeviceEvent_GetChangedType(const struct GameDevice_DeviceEvent\* deviceEvent, GameDevice_StatusChangedType\* statusChangedType)](#oh_gamedevice_deviceevent_getchangedtype) | - | Obtains the status change type from a device status change event. |
 | [GameController_ErrorCode OH_GameDevice_DeviceEvent_GetDeviceInfo(const struct GameDevice_DeviceEvent\* deviceEvent, GameDevice_DeviceInfo\*\* deviceInfo)](#oh_gamedevice_deviceevent_getdeviceinfo) | - | Obtains the device information from a device status change event. |
 | [GameController_ErrorCode OH_GameDevice_DestroyDeviceInfo(GameDevice_DeviceInfo\*\* deviceInfo)](#oh_gamedevice_destroydeviceinfo) | - | Destroys a device information instance. |
@@ -99,7 +99,7 @@ typedef void(* GameDevice_DeviceMonitorCallback)(const struct GameDevice_DeviceE
 
 **Description**
 
-Defines the callback function used in [OH_GameDevice_RegisterDeviceMonitor](capi-game-device-h.md#oh_gamedevice_registerdevicemonitor). Called when the device goes online or offline.
+Defines the callback function used in [OH_GameDevice_RegisterDeviceMonitor()](capi-game-device-h.md#oh_gamedevice_registerdevicemonitor). Called when the device goes online or offline.
 
 <!--Device-typedef void(* GameDevice_DeviceMonitorCallback)(const struct GameDevice_DeviceEvent* deviceEvent)--><!--Device-typedef void(* GameDevice_DeviceMonitorCallback)(const struct GameDevice_DeviceEvent* deviceEvent)-End-->
 
@@ -173,7 +173,7 @@ Obtains the device information from a device status change event.
 
 **Reference**:
 
-[OH_GameDevice_DestroyDeviceInfo](capi-game-device-event-h.md#oh_gamedevice_destroydeviceinfo) destroys a device information instance
+[OH_GameDevice_DestroyDeviceInfo()](capi-game-device-event-h.md#oh_gamedevice_destroydeviceinfo) destroys a device information instance
 
 
 ### OH_GameDevice_DestroyDeviceInfo()

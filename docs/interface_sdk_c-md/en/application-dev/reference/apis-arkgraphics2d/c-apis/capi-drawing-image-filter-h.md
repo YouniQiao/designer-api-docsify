@@ -20,7 +20,7 @@ This file declares the functions related to the image filter in the drawing modu
 | -- | -- |
 | [OH_Drawing_ImageFilter\* OH_Drawing_ImageFilterCreateBlur(float sigmaX, float sigmaY, OH_Drawing_TileMode tileMode, OH_Drawing_ImageFilter\* imageFilter)](#oh_drawing_imagefiltercreateblur) | Creates an image filter with a given blur effect. |
 | [OH_Drawing_ImageFilter\* OH_Drawing_ImageFilterCreateBlurWithCrop(float sigmaX, float sigmaY, OH_Drawing_TileMode tileMode, OH_Drawing_ImageFilter\* input, const OH_Drawing_Rect\* rect)](#oh_drawing_imagefiltercreateblurwithcrop) | Creates an image filter with a given blur effect. |
-| [OH_Drawing_ImageFilter\* OH_Drawing_ImageFilterCreateFromColorFilter(OH_Drawing_ColorFilter\* colorFilter, OH_Drawing_ImageFilter\* imageFilter)](#oh_drawing_imagefiltercreatefromcolorfilter) | Creates an **OH_Drawing_ImageFilter** object with a color filter effect. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **colorFilter** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER**<br>is returned. |
+| [OH_Drawing_ImageFilter\* OH_Drawing_ImageFilterCreateFromColorFilter(OH_Drawing_ColorFilter\* colorFilter, OH_Drawing_ImageFilter\* imageFilter)](#oh_drawing_imagefiltercreatefromcolorfilter) | Creates an **OH_Drawing_ImageFilter** object with a color filter effect. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **colorFilter** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER**<br>is returned. |
 | [OH_Drawing_ImageFilter\* OH_Drawing_ImageFilterCreateOffset(float x, float y, OH_Drawing_ImageFilter\* imageFilter)](#oh_drawing_imagefiltercreateoffset) | Creates an offset filter to translate the input filter based on the specified vector. |
 | [OH_Drawing_ImageFilter\* OH_Drawing_ImageFilterCreateFromShaderEffect(OH_Drawing_ShaderEffect\* shaderEffect)](#oh_drawing_imagefiltercreatefromshadereffect) | Creates an **ImageFilter** object based on a shader. |
 | [void OH_Drawing_ImageFilterDestroy(OH_Drawing_ImageFilter\* imageFilter)](#oh_drawing_imagefilterdestroy) | Destroys an **OH_Drawing_ImageFilter** object and reclaims the memory occupied by the object. |
@@ -98,7 +98,7 @@ OH_Drawing_ImageFilter* OH_Drawing_ImageFilterCreateFromColorFilter(OH_Drawing_C
 
 **Description**
 
-Creates an **OH_Drawing_ImageFilter** object with a color filter effect. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **colorFilter** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER**<br>is returned.
+Creates an **OH_Drawing_ImageFilter** object with a color filter effect. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **colorFilter** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER**<br>is returned.
 
 <!--Device-OH_Drawing_ImageFilter* OH_Drawing_ImageFilterCreateFromColorFilter(OH_Drawing_ColorFilter* colorFilter, OH_Drawing_ImageFilter* imageFilter)--><!--Device-OH_Drawing_ImageFilter* OH_Drawing_ImageFilterCreateFromColorFilter(OH_Drawing_ColorFilter* colorFilter, OH_Drawing_ImageFilter* imageFilter)-End-->
 

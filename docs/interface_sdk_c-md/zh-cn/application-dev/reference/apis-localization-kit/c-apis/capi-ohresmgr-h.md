@@ -42,7 +42,7 @@
 | [ResourceManager_ErrorCode OH_ResourceManager_GetLocalesData(const NativeResourceManager \*mgr, char \*\*\*resultValue, uint32_t \*resultLen, bool includeSystem)](#oh_resourcemanager_getlocalesdata) | 获取应用支持的语言列表。 |
 | [ResourceManager_ErrorCode OH_ResourceManager_GetConfiguration(const NativeResourceManager \*mgr, ResourceManager_Configuration \*configuration)](#oh_resourcemanager_getconfiguration) | 获取设备的屏幕方向、语言区域、设备类型、屏幕密度、颜色模式等配置信息。(已废弃) |
 | [ResourceManager_ErrorCode OH_ResourceManager_GetResourceConfiguration(const NativeResourceManager \*mgr, ResourceManager_Configuration \*configuration)](#oh_resourcemanager_getresourceconfiguration) | 获取设备的屏幕方向、语言区域、设备类型、屏幕密度、颜色模式等配置信息。 |
-| [ResourceManager_ErrorCode OH_ResourceManager_ReleaseConfiguration(ResourceManager_Configuration \*configuration)](#oh_resourcemanager_releaseconfiguration) | 释放[OH_ResourceManager_GetConfiguration](capi-ohresmgr-h.md#oh_resourcemanager_getconfiguration)或[OH_ResourceManager_GetResourceConfiguration](capi-ohresmgr-h.md#oh_resourcemanager_getresourceconfiguration)函数申请的内存。 |
+| [ResourceManager_ErrorCode OH_ResourceManager_ReleaseConfiguration(ResourceManager_Configuration \*configuration)](#oh_resourcemanager_releaseconfiguration) | 释放[OH_ResourceManager_GetConfiguration()](capi-ohresmgr-h.md#oh_resourcemanager_getconfiguration)或[OH_ResourceManager_GetResourceConfiguration()](capi-ohresmgr-h.md#oh_resourcemanager_getresourceconfiguration)函数申请的内存。 |
 | [ResourceManager_ErrorCode OH_ResourceManager_GetString(const NativeResourceManager \*mgr, uint32_t resId, char \*\*resultValue, ...)](#oh_resourcemanager_getstring) | 获取指定资源ID对应的普通字符串或格式化字符串。 |
 | [ResourceManager_ErrorCode OH_ResourceManager_GetStringByName(const NativeResourceManager \*mgr, const char \*resName, char \*\*resultValue, ...)](#oh_resourcemanager_getstringbyname) | 获取指定资源名称对应的普通字符串或格式化字符串。 |
 | [ResourceManager_ErrorCode OH_ResourceManager_GetStringArray(const NativeResourceManager \*mgr, uint32_t resId, char \*\*\*resultValue, uint32_t \*resultLen)](#oh_resourcemanager_getstringarray) | 获取指定资源ID对应的字符串数组。 |
@@ -89,7 +89,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetMediaBase64(const NativeResource
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | uint32_t resId | 输入参数。资源ID。 |
 | char \*\*resultValue | 输出参数。返回Base64编码字符串指针，由malloc()分配内存，使用完后须通过free()释放。 |
 | uint64_t \*resultLen | 输出参数。返回Base64字符串长度，单位为Byte。 |
@@ -121,7 +121,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetMediaBase64Data(const NativeReso
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | uint32_t resId | 输入参数。资源ID。 |
 | char \*\*resultValue | 输出参数。返回Base64编码字符串指针，由malloc()分配内存，使用完后须通过free()释放。 |
 | uint64_t \*resultLen | 输出参数。返回Base64字符串长度，单位为Byte。 |
@@ -155,7 +155,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetMediaBase64ByName(const NativeRe
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | const char \*resName | 输入参数。资源名称。 |
 | char \*\*resultValue | 输出参数。返回Base64编码字符串指针，由malloc()分配内存，使用完后须通过free()释放。 |
 | uint64_t \*resultLen | 输出参数。返回Base64字符串长度，单位为Byte。 |
@@ -187,7 +187,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetMediaBase64DataByName(const Nati
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | const char \*resName | 输入参数。资源名称。 |
 | char \*\*resultValue | 输出参数。返回Base64编码字符串指针，由malloc()分配内存，使用完后须通过free()释放。 |
 | uint64_t \*resultLen | 输出参数。返回Base64字符串长度，单位为Byte。 |
@@ -221,7 +221,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetMedia(const NativeResourceManage
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | uint32_t resId | 输入参数。资源ID。 |
 | uint8_t \*\*resultValue | 输出参数。返回媒体数据指针，由malloc()分配内存，使用完后须通过free()释放。 |
 | uint64_t \*resultLen | 输出参数。返回数据长度，单位为Byte。 |
@@ -253,7 +253,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetMediaData(const NativeResourceMa
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | uint32_t resId | 输入参数。资源ID。 |
 | uint8_t \*\*resultValue | 输出参数。返回媒体数据指针，由malloc()分配内存，使用完后须通过free()释放。 |
 | uint64_t \*resultLen | 输出参数。返回数据长度，单位为Byte。 |
@@ -287,7 +287,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetMediaByName(const NativeResource
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | const char \*resName | 输入参数。资源名称。 |
 | uint8_t \*\*resultValue | 输出参数。返回媒体数据指针，由malloc()分配内存，使用完后须通过free()释放。 |
 | uint64_t \*resultLen | 输出参数。返回数据长度，单位为Byte。 |
@@ -319,7 +319,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetMediaDataByName(const NativeReso
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | const char \*resName | 输入参数。资源名称。 |
 | uint8_t \*\*resultValue | 输出参数。返回媒体数据指针，由malloc()分配内存，使用完后须通过free()释放。 |
 | uint64_t \*resultLen | 输出参数。返回数据长度，单位为Byte。 |
@@ -353,7 +353,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetDrawableDescriptor(const NativeR
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | uint32_t resId | 输入参数。资源ID。 |
 | [ArkUI_DrawableDescriptor](../../apis-arkui/c-apis/capi-arkui-nativemodule-arkui-drawabledescriptor.md) \*\*drawableDescriptor | 输出参数。返回指向DrawableDescriptor对象的指针。 |
 | uint32_t type = 0 | 输入参数，可选。屏幕密度，取值范围请参考[ScreenDensity](capi-resmgr-common-h.md#screendensity)。默认值为0，表示使用当前系统屏幕密度。 |
@@ -385,7 +385,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetDrawableDescriptorData(const Nat
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | uint32_t resId | 输入参数。资源ID。 |
 | [ArkUI_DrawableDescriptor](../../apis-arkui/c-apis/capi-arkui-nativemodule-arkui-drawabledescriptor.md) \*\*drawableDescriptor | 输出参数。返回指向DrawableDescriptor对象的指针。 |
 | uint32_t density | 输入参数。屏幕密度，取值范围请参考[ScreenDensity](capi-resmgr-common-h.md#screendensity)。值为0表示使用当前系统屏幕密度。若不需要特定密度，请将此参数设置为0。 |
@@ -419,7 +419,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetDrawableDescriptorByName(const N
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | const char \*resName | 输入参数。资源名称。 |
 | [ArkUI_DrawableDescriptor](../../apis-arkui/c-apis/capi-arkui-nativemodule-arkui-drawabledescriptor.md) \*\*drawableDescriptor | 输出参数。返回指向DrawableDescriptor对象的指针。 |
 | uint32_t type = 0 | 输入参数，可选。屏幕密度，取值范围请参考[ScreenDensity](capi-resmgr-common-h.md#screendensity)。默认值为0，表示使用当前系统屏幕密度。 |
@@ -451,7 +451,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetDrawableDescriptorDataByName(con
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | const char \*resName | 输入参数。资源名称。 |
 | [ArkUI_DrawableDescriptor](../../apis-arkui/c-apis/capi-arkui-nativemodule-arkui-drawabledescriptor.md) \*\*drawableDescriptor | 输出参数。返回指向DrawableDescriptor对象的指针。 |
 | uint32_t density | 输入参数，屏幕密度，取值范围请参考[ScreenDensity](capi-resmgr-common-h.md#screendensity)。值为0表示使用当前系统屏幕密度。若不需要特定密度，请将此参数设置为0。 |
@@ -483,7 +483,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetSymbol(const NativeResourceManag
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | uint32_t resId | 输入参数。资源ID。 |
 | uint32_t \*resultValue | 输出参数。返回Symbol图标的Unicode编码。 |
 
@@ -513,7 +513,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetSymbolByName(const NativeResourc
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | const char \*resName | 输入参数。资源名称。 |
 | uint32_t \*resultValue | 输出参数。返回Symbol图标的Unicode编码。 |
 
@@ -545,8 +545,8 @@ ResourceManager_ErrorCode OH_ResourceManager_GetLocales(const NativeResourceMana
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
-| char \*\*\*resultValue | 输出参数。返回指向语言列表数组的指针，由此函数分配内存，使用完后须通过[OH_ResourceManager_ReleaseStringArray](capi-ohresmgr-h.md#oh_resourcemanager_releasestringarray)释放。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| char \*\*\*resultValue | 输出参数。返回指向语言列表数组的指针，由此函数分配内存，使用完后须通过[OH_ResourceManager_ReleaseStringArray()](capi-ohresmgr-h.md#oh_resourcemanager_releasestringarray)释放。 |
 | uint32_t \*resultLen | 输出参数。返回语言列表长度。 |
 | bool includeSystem = false | 输入参数，可选。表示是否包含系统资源，true表示包含系统资源，false表示不包含系统资源。默认值为false。 <br>当使用系统资源管理对象获取语言列表时，始终返回系统资源语言列表。 |
 
@@ -576,8 +576,8 @@ ResourceManager_ErrorCode OH_ResourceManager_GetLocalesData(const NativeResource
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
-| char \*\*\*resultValue | 输出参数。返回指向语言列表数组的指针，由此函数分配内存，使用完后须通过[OH_ResourceManager_ReleaseStringArray](capi-ohresmgr-h.md#oh_resourcemanager_releasestringarray)释放。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| char \*\*\*resultValue | 输出参数。返回指向语言列表数组的指针，由此函数分配内存，使用完后须通过[OH_ResourceManager_ReleaseStringArray()](capi-ohresmgr-h.md#oh_resourcemanager_releasestringarray)释放。 |
 | uint32_t \*resultLen | 输出参数。返回语言列表长度。 |
 | bool includeSystem | 输入参数。表示是否包含系统资源，true表示包含系统资源，false表示不包含系统资源。 <br>当使用系统资源管理对象获取语言列表时，始终返回系统资源语言列表。 |
 
@@ -605,14 +605,14 @@ ResourceManager_ErrorCode OH_ResourceManager_GetConfiguration(const NativeResour
 
 **废弃版本：** 20
 
-**替代接口：** [OH_ResourceManager_GetResourceConfiguration](capi-ohresmgr-h.md#oh_resourcemanager_getresourceconfiguration)
+**替代接口：** [OH_ResourceManager_GetResourceConfiguration()](capi-ohresmgr-h.md#oh_resourcemanager_getresourceconfiguration)
 
 **参数：**
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
-| [ResourceManager_Configuration](capi-resourcemanager-resourcemanager-configuration.md) \*configuration | 输出参数。返回设备配置信息，其中screenDensity为设备屏幕密度（dpi）除以160取整后的值。 <br>configuration中的locale字符串由此函数分配内存，使用完后需通过[OH_ResourceManager_ReleaseConfiguration](capi-ohresmgr-h.md#oh_resourcemanager_releaseconfiguration)释放locale。 若configuration指针由malloc()分配内存，使用完后须通过free()释放。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [ResourceManager_Configuration](capi-resourcemanager-resourcemanager-configuration.md) \*configuration | 输出参数。返回设备配置信息，其中screenDensity为设备屏幕密度（dpi）除以160取整后的值。 <br>configuration中的locale字符串由此函数分配内存，使用完后需通过[OH_ResourceManager_ReleaseConfiguration()](capi-ohresmgr-h.md#oh_resourcemanager_releaseconfiguration)释放locale。 若configuration指针由malloc()分配内存，使用完后须通过free()释放。 |
 
 **返回值：**
 
@@ -640,8 +640,8 @@ ResourceManager_ErrorCode OH_ResourceManager_GetResourceConfiguration(const Nati
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
-| [ResourceManager_Configuration](capi-resourcemanager-resourcemanager-configuration.md) \*configuration | 输出参数。返回设备配置信息，其中screenDensity的值为设备屏幕密度（dpi）。 <br>configuration中的locale字符串由此函数分配内存，使用完后需通过[OH_ResourceManager_ReleaseConfiguration](capi-ohresmgr-h.md#oh_resourcemanager_releaseconfiguration)释放locale。 若configuration指针由malloc()分配内存，使用完后须通过free()释放。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [ResourceManager_Configuration](capi-resourcemanager-resourcemanager-configuration.md) \*configuration | 输出参数。返回设备配置信息，其中screenDensity的值为设备屏幕密度（dpi）。 <br>configuration中的locale字符串由此函数分配内存，使用完后需通过[OH_ResourceManager_ReleaseConfiguration()](capi-ohresmgr-h.md#oh_resourcemanager_releaseconfiguration)释放locale。 若configuration指针由malloc()分配内存，使用完后须通过free()释放。 |
 
 **返回值：**
 
@@ -657,7 +657,7 @@ ResourceManager_ErrorCode OH_ResourceManager_ReleaseConfiguration(ResourceManage
 
 **描述：**
 
-释放[OH_ResourceManager_GetConfiguration](capi-ohresmgr-h.md#oh_resourcemanager_getconfiguration)或[OH_ResourceManager_GetResourceConfiguration](capi-ohresmgr-h.md#oh_resourcemanager_getresourceconfiguration)函数申请的内存。
+释放[OH_ResourceManager_GetConfiguration()](capi-ohresmgr-h.md#oh_resourcemanager_getconfiguration)或[OH_ResourceManager_GetResourceConfiguration()](capi-ohresmgr-h.md#oh_resourcemanager_getresourceconfiguration)函数申请的内存。
 
 <!--Device-ResourceManager_ErrorCode OH_ResourceManager_ReleaseConfiguration(ResourceManager_Configuration *configuration)--><!--Device-ResourceManager_ErrorCode OH_ResourceManager_ReleaseConfiguration(ResourceManager_Configuration *configuration)-End-->
 
@@ -697,7 +697,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetString(const NativeResourceManag
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | uint32_t resId | 输入参数。资源ID。 |
 | char \*\*resultValue | 输出参数。返回字符串指针，由malloc()分配内存，使用完后须通过free()释放。 |
 | [](capi-ohresmgr-h.md#).[](capi-ohresmgr-h.md#).[](capi-ohresmgr-h.md#).[](capi-ohresmgr-h.md#) | 输入参数，可选。表示可变参数列表，用于格式化字符串，支持const char*、int、float三种类型。 <br>获取普通字符串时，无需填写；获取格式化字符串时，必填，须按字符串中的占位符顺序依次传入对应类型的可变参数，参数数量、类型与字符串的 占位符保持一致，如字符串包含%d、%s、%f三个占位符，调用方式为 OH_ResourceManager_GetString(mgr, resId, resultValue, 10, "format", 10.10)。 |
@@ -728,7 +728,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetStringByName(const NativeResourc
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | const char \*resName | 输入参数。资源名称。 |
 | char \*\*resultValue | 输出参数。返回字符串指针，由malloc()分配内存，使用完后须通过free()释放。 |
 | [](capi-ohresmgr-h.md#).[](capi-ohresmgr-h.md#).[](capi-ohresmgr-h.md#).[](capi-ohresmgr-h.md#) | 输入参数，可选。表示可变参数列表，用于格式化字符串，支持const char*、int、float三种类型。 <br>获取普通字符串时，无需填写；获取格式化字符串时，必填，须按字符串中的占位符顺序依次传入对应类型的可变参数，参数数量、类型与字符串的 占位符保持一致，如字符串包含%d、%s、%f三个占位符，调用方式为 OH_ResourceManager_GetStringByName(mgr, resName, resultValue, 10, "format", 10.10)。 |
@@ -759,9 +759,9 @@ ResourceManager_ErrorCode OH_ResourceManager_GetStringArray(const NativeResource
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | uint32_t resId | 输入参数。资源ID。 |
-| char \*\*\*resultValue | 输出参数。返回字符串数组指针。由此函数分配内存，使用完后须通过[OH_ResourceManager_ReleaseStringArray](capi-ohresmgr-h.md#oh_resourcemanager_releasestringarray)释放。 |
+| char \*\*\*resultValue | 输出参数。返回字符串数组指针。由此函数分配内存，使用完后须通过[OH_ResourceManager_ReleaseStringArray()](capi-ohresmgr-h.md#oh_resourcemanager_releasestringarray)释放。 |
 | uint32_t \*resultLen | 输出参数。返回字符串数组长度。 |
 
 **返回值：**
@@ -790,9 +790,9 @@ ResourceManager_ErrorCode OH_ResourceManager_GetStringArrayByName(const NativeRe
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | const char \*resName | 输入参数。资源名称。 |
-| char \*\*\*resultValue | 输出参数。返回字符串数组指针。由此函数分配内存，使用完后须通过[OH_ResourceManager_ReleaseStringArray](capi-ohresmgr-h.md#oh_resourcemanager_releasestringarray)释放。 |
+| char \*\*\*resultValue | 输出参数。返回字符串数组指针。由此函数分配内存，使用完后须通过[OH_ResourceManager_ReleaseStringArray()](capi-ohresmgr-h.md#oh_resourcemanager_releasestringarray)释放。 |
 | uint32_t \*resultLen | 输出参数。返回字符串数组长度。 |
 
 **返回值：**
@@ -848,13 +848,13 @@ ResourceManager_ErrorCode OH_ResourceManager_GetPluralString(const NativeResourc
 
 **废弃版本：** 16
 
-**替代接口：** [OH_ResourceManager_GetIntPluralString](capi-ohresmgr-h.md#oh_resourcemanager_getintpluralstring)
+**替代接口：** [OH_ResourceManager_GetIntPluralString()](capi-ohresmgr-h.md#oh_resourcemanager_getintpluralstring)
 
 **参数：**
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | uint32_t resId | 输入参数。资源ID。 |
 | uint32_t num | 输入参数。数量值，用于根据当前语言的复数规则获取对应的复数字符串。 |
 | char \*\*resultValue | 输出参数。返回字符串指针。由malloc()分配内存，使用完后须通过free()释放。 |
@@ -883,13 +883,13 @@ ResourceManager_ErrorCode OH_ResourceManager_GetPluralStringByName(const NativeR
 
 **废弃版本：** 16
 
-**替代接口：** [OH_ResourceManager_GetIntPluralStringByName](capi-ohresmgr-h.md#oh_resourcemanager_getintpluralstringbyname)
+**替代接口：** [OH_ResourceManager_GetIntPluralStringByName()](capi-ohresmgr-h.md#oh_resourcemanager_getintpluralstringbyname)
 
 **参数：**
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | const char \*resName | 输入参数。资源名称。 |
 | uint32_t num | 输入参数。数量值，用于根据当前语言的复数规则获取对应的复数字符串。 |
 | char \*\*resultValue | 输出参数。返回字符串指针。由malloc()分配内存，使用完后须通过free()释放。 |
@@ -920,7 +920,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetIntPluralString(const NativeReso
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | uint32_t resId | 输入参数。资源ID。 |
 | uint32_t num | 输入参数。数量值（整数），用于根据当前语言的复数规则获取对应的复数字符串。 |
 | char \*\*resultValue | 输出参数。返回字符串指针。由malloc()分配内存，使用完后须通过free()释放。 |
@@ -952,7 +952,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetIntPluralStringByName(const Nati
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | const char \*resName | 输入参数。资源名称。 |
 | uint32_t num | 输入参数。数量值（整数），用于根据当前语言的复数规则获取对应的复数字符串。 |
 | char \*\*resultValue | 输出参数。返回字符串指针。由malloc()分配内存，使用完后须通过free()释放。 |
@@ -984,7 +984,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetDoublePluralString(const NativeR
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | uint32_t resId | 输入参数。资源ID。 |
 | double num | 输入参数。数量值（浮点数），用于根据当前语言的复数规则获取对应的复数字符串。 |
 | char \*\*resultValue | 输出参数。返回字符串指针。由malloc()分配内存，使用完后须通过free()释放。 |
@@ -1016,7 +1016,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetDoublePluralStringByName(const N
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | const char \*resName | 输入参数。资源名称。 |
 | double num | 输入参数。数量值（浮点数），用于根据当前语言的复数规则获取对应的复数字符串。 |
 | char \*\*resultValue | 输出参数。返回字符串指针。由malloc()分配内存，使用完后须通过free()释放。 |
@@ -1048,7 +1048,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetColor(const NativeResourceManage
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | uint32_t resId | 输入参数。资源ID。 |
 | uint32_t \*resultValue | 输出参数。返回颜色资源值。 |
 
@@ -1078,7 +1078,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetColorByName(const NativeResource
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | const char \*resName | 输入参数。资源名称。 |
 | uint32_t \*resultValue | 输出参数。返回颜色资源值。 |
 
@@ -1108,7 +1108,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetInt(const NativeResourceManager 
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | uint32_t resId | 输入参数。资源ID。 |
 | int \*resultValue | 输出参数。返回整数资源值。 |
 
@@ -1138,7 +1138,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetIntByName(const NativeResourceMa
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | const char \*resName | 输入参数。资源名称。 |
 | int \*resultValue | 输出参数。返回整数资源值。 |
 
@@ -1168,7 +1168,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetFloat(const NativeResourceManage
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | uint32_t resId | 输入参数。资源ID。 |
 | float \*resultValue | 输出参数。返回浮点数资源值。 |
 
@@ -1198,7 +1198,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetFloatByName(const NativeResource
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | const char \*resName | 输入参数。资源名称。 |
 | float \*resultValue | 输出参数。返回浮点数资源值。 |
 
@@ -1228,7 +1228,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetBool(const NativeResourceManager
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | uint32_t resId | 输入参数。资源ID。 |
 | bool \*resultValue | 输出参数。返回布尔资源值。 |
 
@@ -1258,7 +1258,7 @@ ResourceManager_ErrorCode OH_ResourceManager_GetBoolByName(const NativeResourceM
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | const char \*resName | 输入参数。资源名称。 |
 | bool \*resultValue | 输出参数。返回布尔资源值。 |
 
@@ -1288,7 +1288,7 @@ ResourceManager_ErrorCode OH_ResourceManager_AddResource(const NativeResourceMan
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | const char \*path | 输入参数。待加载的HSP或HAP资源包的绝对路径。 |
 
 **返回值：**
@@ -1317,7 +1317,7 @@ ResourceManager_ErrorCode OH_ResourceManager_RemoveResource(const NativeResource
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
+| [const NativeResourceManager](capi-rawfile-nativeresourcemanager.md) \*mgr | 输入参数。指向NativeResourceManager对象的指针，此指针通过[OH_ResourceManager_InitNativeResourceManager()](capi-raw-file-manager-h.md#oh_resourcemanager_initnativeresourcemanager)函数获取。 |
 | const char \*path | 输入参数。待移除的HSP或HAP资源包的绝对路径。 |
 
 **返回值：**

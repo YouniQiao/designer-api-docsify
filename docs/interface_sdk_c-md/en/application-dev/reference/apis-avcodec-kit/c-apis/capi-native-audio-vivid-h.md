@@ -41,10 +41,10 @@ The file declares the functions and enums related to Audio Vivid.
 | [OH_AVErrCode OH_AudioVividMetaBuilder_GetMetaLen(const OH_AudioVividMetaBuilder \*builder, bool withStaticMeta, int32_t \*len)](#oh_audiovividmetabuilder_getmetalen) | Obtains the length of metadata. |
 | [OH_AVErrCode OH_AudioVividMetaBuilder_GetMeta(const OH_AudioVividMetaBuilder \*builder, bool withStaticMeta, uint8_t \*buffer, int32_t len)](#oh_audiovividmetabuilder_getmeta) | Obtains the metadata buffer. |
 | [OH_AVErrCode OH_AudioVividMetaBuilder_Destroy(OH_AudioVividMetaBuilder \*builder)](#oh_audiovividmetabuilder_destroy) | Destroys an Audio Vivid metadata builder and releases resources. |
-| [OH_AVErrCode OH_AudioVividMetaBuilder_CreateEmptyBuilder(OH_AudioVividMetaBuilder \*\*builder)](#oh_audiovividmetabuilder_createemptybuilder) | Creates an empty Audio Vivid metadata builder.<br> This function is used for merging metadata scenarios. After creating an empty builder, you can update base metadata by calling [OH_AudioVividMetaBuilder_UpdateBaseMeta](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updatebasemeta), then add, modify, or remove objects. |
+| [OH_AVErrCode OH_AudioVividMetaBuilder_CreateEmptyBuilder(OH_AudioVividMetaBuilder \*\*builder)](#oh_audiovividmetabuilder_createemptybuilder) | Creates an empty Audio Vivid metadata builder.<br> This function is used for merging metadata scenarios. After creating an empty builder, you can update base metadata by calling [OH_AudioVividMetaBuilder_UpdateBaseMeta()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updatebasemeta), then add, modify, or remove objects. |
 | [OH_AVErrCode OH_AudioVividMetaBuilder_UpdateBaseMeta(OH_AudioVividMetaBuilder \*builder, const uint8_t \*buffer, int32_t len)](#oh_audiovividmetabuilder_updatebasemeta) | Updates the base metadata of the builder.<br> The buffer contains complete Audio Vivid metadata, which may include static metadata and/or dynamic metadata. The builder will retain the soundbed and object information from the base metadata. |
-| [OH_AVErrCode OH_AudioVividMetaBuilder_AddObject(OH_AudioVividMetaBuilder \*builder, int32_t \*objectIndex)](#oh_audiovividmetabuilder_addobject) | Adds a new audio object to the builder.<br> After adding an object, you can update its position and gain using [OH_AudioVividMetaBuilder_UpdateObjectPos](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updateobjectpos) and [OH_AudioVividMetaBuilder_UpdateObjectGain](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updateobjectgain). |
-| [OH_AVErrCode OH_AudioVividMetaBuilder_RemoveObject(OH_AudioVividMetaBuilder \*builder, int32_t objectIndex)](#oh_audiovividmetabuilder_removeobject) | Removes an audio object from the builder.<br> Only objects added by [OH_AudioVividMetaBuilder_AddObject](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_addobject) can be removed. Base objects from the base metadata cannot be removed. After removal, the indices of remaining objects remain unchanged. |
+| [OH_AVErrCode OH_AudioVividMetaBuilder_AddObject(OH_AudioVividMetaBuilder \*builder, int32_t \*objectIndex)](#oh_audiovividmetabuilder_addobject) | Adds a new audio object to the builder.<br> After adding an object, you can update its position and gain using [OH_AudioVividMetaBuilder_UpdateObjectPos()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updateobjectpos) and [OH_AudioVividMetaBuilder_UpdateObjectGain()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updateobjectgain). |
+| [OH_AVErrCode OH_AudioVividMetaBuilder_RemoveObject(OH_AudioVividMetaBuilder \*builder, int32_t objectIndex)](#oh_audiovividmetabuilder_removeobject) | Removes an audio object from the builder.<br> Only objects added by [OH_AudioVividMetaBuilder_AddObject()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_addobject) can be removed. Base objects from the base metadata cannot be removed. After removal, the indices of remaining objects remain unchanged. |
 
 ## Enum type description
 
@@ -69,7 +69,7 @@ Enumerates the signal formats of the Audio Vivid encoder.
 | OH_AUDIO_VIVID_SIGNAL_FORMAT_MONO = 0 | Mono. The encoder accepts mono data and internally sets the channel layout to [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_MONO.<br>**Since**: 26.0.0<br><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_MONO = 0--><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_MONO = 0-End--> |
 | OH_AUDIO_VIVID_SIGNAL_FORMAT_STEREO = 1 | Stereo. The encoder accepts stereo data and internally sets the channel layout to [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_STEREO.<br>**Since**: 26.0.0<br><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_STEREO = 1--><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_STEREO = 1-End--> |
 | OH_AUDIO_VIVID_SIGNAL_FORMAT_MC = 2 | Multi-channel audio. The encoder supports the following channel layouts: [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_5POINT1, [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_5POINT1POINT2, [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_5POINT1POINT4, [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_7POINT1, [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_7POINT1POINT2.<br>**Since**: 26.0.0<br><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_MC = 2--><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_MC = 2-End--> |
-| OH_AUDIO_VIVID_SIGNAL_FORMAT_HOA = 3 | Audio Vivid encoding HOA type ID. In this encoding mode, the audio channel type needs to be configured. The supported audio channel types are as follows: [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_AMB_ORDER1_ACN_N3D, [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_AMB_ORDER1_ACN_SN3D, [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_AMB_ORDER2_ACN_N3D, [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_AMB_ORDER2_ACN_SN3D. [OH_AudioCodec_Configure](capi-native-avcodec-audiocodec-h.md#oh_audiocodec_configure) takes effect in the configuration phase. If an unsupported audio channel type is configured, [AV_ERR_INVALID_VAL](capi-native-averrors-h.md#oh_averrcode) is returned.<br>**Since**: 26.0.1<br><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_HOA = 3--><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_HOA = 3-End--> |
+| OH_AUDIO_VIVID_SIGNAL_FORMAT_HOA = 3 | Audio Vivid encoding HOA type ID. In this encoding mode, the audio channel type needs to be configured. The supported audio channel types are as follows: [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_AMB_ORDER1_ACN_N3D, [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_AMB_ORDER1_ACN_SN3D, [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_AMB_ORDER2_ACN_N3D, [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_AMB_ORDER2_ACN_SN3D. [OH_AudioCodec_Configure()](capi-native-avcodec-audiocodec-h.md#oh_audiocodec_configure) takes effect in the configuration phase. If an unsupported audio channel type is configured, [AV_ERR_INVALID_VAL](capi-native-averrors-h.md#oh_averrcode) is returned.<br>**Since**: 26.0.1<br><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_HOA = 3--><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_HOA = 3-End--> |
 | OH_AUDIO_VIVID_SIGNAL_FORMAT_MIX = 4 | Hybrid mode, including a bed and an object. The bed supports the following channel layouts: [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_STEREO, [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_5POINT1, [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_5POINT1POINT2, [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_5POINT1POINT4, [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_7POINT1, [OH_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH_LAYOUT_7POINT1POINT2.<br>**Since**: 26.0.0<br><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_MIX = 4--><!--Device-OH_AUDIO_VIVID_SIGNAL_FORMAT_MIX = 4-End--> |
 
 
@@ -87,7 +87,7 @@ Creates an Audio Vivid metadata builder.
 
 > **Note**:
 >
-> Lifecycle Management:* *     The instance created by this function must be manually released by calling [OH_AudioVividMetaBuilder_Destroy](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_destroy) when it is no longer needed to prevent memory leaks.
+> Lifecycle Management:* *     The instance created by this function must be manually released by calling [OH_AudioVividMetaBuilder_Destroy()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_destroy) when it is no longer needed to prevent memory leaks.
 
 <!--Device-OH_AVErrCode OH_AudioVividMetaBuilder_Create(OH_AudioVividMetaBuilder **builder, const OH_AVFormat *format)--><!--Device-OH_AVErrCode OH_AudioVividMetaBuilder_Create(OH_AudioVividMetaBuilder **builder, const OH_AVFormat *format)-End-->
 
@@ -129,7 +129,7 @@ Updates the position of the audio object when the Audio Vivid signal format is [
 | Parameter | Description |
 | -- | -- |
 | [OH_AudioVividMetaBuilder](capi-core-oh-audiovividmetabuilderstruct.md) \*builder | Pointer to **OH_AudioVividMetaBuilder**. |
-| int32_t objectIndex | Index of the audio object to be updated, starting from 0. The value cannot be greater than [OH_MD_KEY_AUDIO_OBJECT_NUMBER](capi-native-avcodec-base-h.md#variables) set in the **format** parameter passed to [OH_AudioVividMetaBuilder_Create](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_create) for creating the builder. |
+| int32_t objectIndex | Index of the audio object to be updated, starting from 0. The value cannot be greater than [OH_MD_KEY_AUDIO_OBJECT_NUMBER](capi-native-avcodec-base-h.md#variables) set in the **format** parameter passed to [OH_AudioVividMetaBuilder_Create()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_create) for creating the builder. |
 | [OH_AudioObjectPosition](capi-core-oh-audioobjectposition.md) pos | New position of the audio object source. |
 
 **Returns**:
@@ -159,7 +159,7 @@ Updates the linear gain of audio object rendering when the Audio Vivid signal fo
 | Parameter | Description |
 | -- | -- |
 | [OH_AudioVividMetaBuilder](capi-core-oh-audiovividmetabuilderstruct.md) \*builder | Pointer to **OH_AudioVividMetaBuilder**. |
-| int32_t objectIndex | Index of the audio object to be updated, starting from 0. The value cannot be greater than [OH_MD_KEY_AUDIO_OBJECT_NUMBER](capi-native-avcodec-base-h.md#variables) set in the **format** parameter passed to [OH_AudioVividMetaBuilder_Create](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_create) for creating the builder. |
+| int32_t objectIndex | Index of the audio object to be updated, starting from 0. The value cannot be greater than [OH_MD_KEY_AUDIO_OBJECT_NUMBER](capi-native-avcodec-base-h.md#variables) set in the **format** parameter passed to [OH_AudioVividMetaBuilder_Create()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_create) for creating the builder. |
 | float gain | Linear gain applied during object rendering. The value range is [0.0, 6.0], where **0.0** indicates silence, and **1.0** indicates no change. This parameter is optional. If it is not set, no gain is applied. |
 
 **Returns**:
@@ -265,11 +265,11 @@ OH_AVErrCode OH_AudioVividMetaBuilder_CreateEmptyBuilder(OH_AudioVividMetaBuilde
 
 **Description**
 
-Creates an empty Audio Vivid metadata builder.<br> This function is used for merging metadata scenarios. After creating an empty builder, you can update base metadata by calling [OH_AudioVividMetaBuilder_UpdateBaseMeta](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updatebasemeta), then add, modify, or remove objects.
+Creates an empty Audio Vivid metadata builder.<br> This function is used for merging metadata scenarios. After creating an empty builder, you can update base metadata by calling [OH_AudioVividMetaBuilder_UpdateBaseMeta()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updatebasemeta), then add, modify, or remove objects.
 
 > **Note**:
 >
-> Lifecycle Management:* *      The instance created by this function must be manually released by calling [OH_AudioVividMetaBuilder_Destroy](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_destroy) when it is no longer needed to prevent memory leaks.
+> Lifecycle Management:* *      The instance created by this function must be manually released by calling [OH_AudioVividMetaBuilder_Destroy()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_destroy) when it is no longer needed to prevent memory leaks.
 
 <!--Device-OH_AVErrCode OH_AudioVividMetaBuilder_CreateEmptyBuilder(OH_AudioVividMetaBuilder **builder)--><!--Device-OH_AVErrCode OH_AudioVividMetaBuilder_CreateEmptyBuilder(OH_AudioVividMetaBuilder **builder)-End-->
 
@@ -331,7 +331,7 @@ OH_AVErrCode OH_AudioVividMetaBuilder_AddObject(OH_AudioVividMetaBuilder *builde
 
 **Description**
 
-Adds a new audio object to the builder.<br> After adding an object, you can update its position and gain using [OH_AudioVividMetaBuilder_UpdateObjectPos](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updateobjectpos) and [OH_AudioVividMetaBuilder_UpdateObjectGain](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updateobjectgain).
+Adds a new audio object to the builder.<br> After adding an object, you can update its position and gain using [OH_AudioVividMetaBuilder_UpdateObjectPos()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updateobjectpos) and [OH_AudioVividMetaBuilder_UpdateObjectGain()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_updateobjectgain).
 
 > **Note**:
 >
@@ -364,7 +364,7 @@ OH_AVErrCode OH_AudioVividMetaBuilder_RemoveObject(OH_AudioVividMetaBuilder *bui
 
 **Description**
 
-Removes an audio object from the builder.<br> Only objects added by [OH_AudioVividMetaBuilder_AddObject](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_addobject) can be removed. Base objects from the base metadata cannot be removed. After removal, the indices of remaining objects remain unchanged.
+Removes an audio object from the builder.<br> Only objects added by [OH_AudioVividMetaBuilder_AddObject()](capi-native-audio-vivid-h.md#oh_audiovividmetabuilder_addobject) can be removed. Base objects from the base metadata cannot be removed. After removal, the indices of remaining objects remain unchanged.
 
 <!--Device-OH_AVErrCode OH_AudioVividMetaBuilder_RemoveObject(OH_AudioVividMetaBuilder *builder, int32_t objectIndex)--><!--Device-OH_AVErrCode OH_AudioVividMetaBuilder_RemoveObject(OH_AudioVividMetaBuilder *builder, int32_t objectIndex)-End-->
 

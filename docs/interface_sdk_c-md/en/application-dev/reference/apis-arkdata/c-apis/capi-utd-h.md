@@ -69,7 +69,7 @@ Creates a pointer to the instance of the [OH_Utd](capi-udmf-oh-utd.md).
 
 | Type | Description |
 | -- | -- |
-| [OH_Utd\*](capi-udmf-oh-utd.md) | Returns a pointer to the [OH_Utd](capi-udmf-oh-utd.md)instance created if the operation is successful; returns nullptr otherwise. If this pointer is no longer required, use [OH_Utd_Destroy](capi-utd-h.md#oh_utd_destroy) to destroy it. Otherwise, memory leaks may occur. |
+| [OH_Utd\*](capi-udmf-oh-utd.md) | Returns a pointer to the [OH_Utd](capi-udmf-oh-utd.md)instance created if the operation is successful; returns nullptr otherwise. If this pointer is no longer required, use [OH_Utd_Destroy()](capi-utd-h.md#oh_utd_destroy) to destroy it. Otherwise, memory leaks may occur. |
 
 **Reference**:
 
@@ -364,7 +364,7 @@ Obtains the UTDs based on the file name extensions.
 
 | Type | Description |
 | -- | -- |
-| const char\*\* | Returns string list of types. Must be destroyed with [OH_Utd_DestroyStringList](capi-utd-h.md#oh_utd_destroystringlist) when not needed. |
+| const char\*\* | Returns string list of types. Must be destroyed with [OH_Utd_DestroyStringList()](capi-utd-h.md#oh_utd_destroystringlist) when not needed. |
 
 ### OH_Utd_GetTypesByMimeType()
 
@@ -393,7 +393,7 @@ Obtains the UTDs based on the MIME types.
 
 | Type | Description |
 | -- | -- |
-| const char\*\* | Returns string list of types. Must be destroyed with [OH_Utd_DestroyStringList](capi-utd-h.md#oh_utd_destroystringlist) when not needed. |
+| const char\*\* | Returns string list of types. Must be destroyed with [OH_Utd_DestroyStringList()](capi-utd-h.md#oh_utd_destroystringlist) when not needed. |
 
 ### OH_Utd_BelongsTo()
 

@@ -26,10 +26,10 @@
 | -- | -- |
 | [OH_Drawing_Region\* OH_Drawing_RegionCreate(void)](#oh_drawing_regioncreate) | 用于创建一个区域对象，实现更精确的图形控制。 |
 | [OH_Drawing_Region\* OH_Drawing_RegionCopy(const OH_Drawing_Region\* region)](#oh_drawing_regioncopy) | 用于创建一个区域对象的拷贝。 |
-| [bool OH_Drawing_RegionContains(OH_Drawing_Region\* region, int32_t x, int32_t y)](#oh_drawing_regioncontains) | 判断区域是否包含指定坐标点。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>region为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
-| [bool OH_Drawing_RegionOp(OH_Drawing_Region\* region, const OH_Drawing_Region\* other, OH_Drawing_RegionOpMode op)](#oh_drawing_regionop) | 将两个区域按照指定的区域操作类型合并。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>region、other任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER； <br>op不在枚举范围内时返回OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE。 |
-| [bool OH_Drawing_RegionSetRect(OH_Drawing_Region\* region, const OH_Drawing_Rect\* rect)](#oh_drawing_regionsetrect) | 用于尝试给区域对象设置矩形边界。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>region、rect任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
-| [bool OH_Drawing_RegionSetPath(OH_Drawing_Region\* region, const OH_Drawing_Path\* path, const OH_Drawing_Region\* clip)](#oh_drawing_regionsetpath) | 将区域对象设置为指定区域内路径表示的范围。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>region、path、clip任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
+| [bool OH_Drawing_RegionContains(OH_Drawing_Region\* region, int32_t x, int32_t y)](#oh_drawing_regioncontains) | 判断区域是否包含指定坐标点。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>region为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
+| [bool OH_Drawing_RegionOp(OH_Drawing_Region\* region, const OH_Drawing_Region\* other, OH_Drawing_RegionOpMode op)](#oh_drawing_regionop) | 将两个区域按照指定的区域操作类型合并。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>region、other任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER； <br>op不在枚举范围内时返回OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE。 |
+| [bool OH_Drawing_RegionSetRect(OH_Drawing_Region\* region, const OH_Drawing_Rect\* rect)](#oh_drawing_regionsetrect) | 用于尝试给区域对象设置矩形边界。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>region、rect任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
+| [bool OH_Drawing_RegionSetPath(OH_Drawing_Region\* region, const OH_Drawing_Path\* path, const OH_Drawing_Region\* clip)](#oh_drawing_regionsetpath) | 将区域对象设置为指定区域内路径表示的范围。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>region、path、clip任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
 | [void OH_Drawing_RegionDestroy(OH_Drawing_Region\* region)](#oh_drawing_regiondestroy) | 用于销毁区域对象并回收该对象占用的内存。 |
 | [OH_Drawing_ErrorCode OH_Drawing_RegionEmpty(OH_Drawing_Region\* region)](#oh_drawing_regionempty) | 设置当前区域为空。 |
 | [OH_Drawing_ErrorCode OH_Drawing_RegionGetBoundaryPath(const OH_Drawing_Region\* region, OH_Drawing_Path\* path)](#oh_drawing_regiongetboundarypath) | 设置路径为区域的边界。如果区域为空，则路径也将为空。 |
@@ -129,7 +129,7 @@ bool OH_Drawing_RegionContains(OH_Drawing_Region* region, int32_t x, int32_t y)
 
 **描述：**
 
-判断区域是否包含指定坐标点。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>region为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
+判断区域是否包含指定坐标点。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>region为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
 
 <!--Device-bool OH_Drawing_RegionContains(OH_Drawing_Region* region, int32_t x, int32_t y)--><!--Device-bool OH_Drawing_RegionContains(OH_Drawing_Region* region, int32_t x, int32_t y)-End-->
 
@@ -159,7 +159,7 @@ bool OH_Drawing_RegionOp(OH_Drawing_Region* region, const OH_Drawing_Region* oth
 
 **描述：**
 
-将两个区域按照指定的区域操作类型合并。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>region、other任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER； <br>op不在枚举范围内时返回OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE。
+将两个区域按照指定的区域操作类型合并。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>region、other任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER； <br>op不在枚举范围内时返回OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE。
 
 <!--Device-bool OH_Drawing_RegionOp(OH_Drawing_Region* region, const OH_Drawing_Region* other, OH_Drawing_RegionOpMode op)--><!--Device-bool OH_Drawing_RegionOp(OH_Drawing_Region* region, const OH_Drawing_Region* other, OH_Drawing_RegionOpMode op)-End-->
 
@@ -189,7 +189,7 @@ bool OH_Drawing_RegionSetRect(OH_Drawing_Region* region, const OH_Drawing_Rect* 
 
 **描述：**
 
-用于尝试给区域对象设置矩形边界。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>region、rect任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
+用于尝试给区域对象设置矩形边界。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>region、rect任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
 
 <!--Device-bool OH_Drawing_RegionSetRect(OH_Drawing_Region* region, const OH_Drawing_Rect* rect)--><!--Device-bool OH_Drawing_RegionSetRect(OH_Drawing_Region* region, const OH_Drawing_Rect* rect)-End-->
 
@@ -218,7 +218,7 @@ bool OH_Drawing_RegionSetPath(OH_Drawing_Region* region, const OH_Drawing_Path* 
 
 **描述：**
 
-将区域对象设置为指定区域内路径表示的范围。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>region、path、clip任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
+将区域对象设置为指定区域内路径表示的范围。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>region、path、clip任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
 
 <!--Device-bool OH_Drawing_RegionSetPath(OH_Drawing_Region* region, const OH_Drawing_Path* path, const OH_Drawing_Region* clip)--><!--Device-bool OH_Drawing_RegionSetPath(OH_Drawing_Region* region, const OH_Drawing_Path* path, const OH_Drawing_Region* clip)-End-->
 

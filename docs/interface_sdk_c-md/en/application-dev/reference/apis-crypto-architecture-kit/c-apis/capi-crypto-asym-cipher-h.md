@@ -87,7 +87,7 @@ Creates an asymmetric cipher context based on the given algorithm name.
 
 **Since**: 20
 
-**Resource release**: [OH_CryptoAsymCipher_Destroy](#oh_cryptoasymcipher_destroy)
+**Resource release**: [OH_CryptoAsymCipher_Destroy()](#oh_cryptoasymcipher_destroy)
 
 **Parameters**:
 
@@ -104,7 +104,7 @@ Creates an asymmetric cipher context based on the given algorithm name.
 
 **Reference**:
 
-[OH_CryptoAsymCipher_Init](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_init)
+[OH_CryptoAsymCipher_Init()](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_init)
 
 
 ### OH_CryptoAsymCipher_Init()
@@ -139,7 +139,7 @@ Initializes the asymmetric cipher context using the given cipher mode and key.
 
 **Reference**:
 
-[OH_CryptoAsymCipher_Final](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_final)
+[OH_CryptoAsymCipher_Final()](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_final)
 
 
 ### OH_CryptoAsymCipher_Final()
@@ -158,7 +158,7 @@ Finalizes the cipher operation.
 
 **Since**: 20
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 
@@ -212,7 +212,7 @@ Creates SM2 ciphertext specifications.
 
 **Since**: 20
 
-**Resource release**: [OH_CryptoSm2CiphertextSpec_Destroy](#oh_cryptosm2ciphertextspec_destroy)
+**Resource release**: [OH_CryptoSm2CiphertextSpec_Destroy()](#oh_cryptosm2ciphertextspec_destroy)
 
 **Parameters**:
 
@@ -229,8 +229,8 @@ Creates SM2 ciphertext specifications.
 
 **Reference**:
 
-[OH_CryptoSm2CiphertextSpec_GetItem](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_getitem)
-[OH_CryptoSm2CiphertextSpec_SetItem](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_setitem)
+[OH_CryptoSm2CiphertextSpec_GetItem()](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_getitem)
+[OH_CryptoSm2CiphertextSpec_SetItem()](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_setitem)
 
 
 ### OH_CryptoSm2CiphertextSpec_GetItem()
@@ -249,7 +249,7 @@ Obtains a specified item in SM2 ciphertext specifications.
 
 **Since**: 20
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 
@@ -297,7 +297,7 @@ Sets a specified item in the SM2 ciphertext specifications.
 
 **Reference**:
 
-[OH_CryptoSm2CiphertextSpec_Encode](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_encode)
+[OH_CryptoSm2CiphertextSpec_Encode()](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_encode)
 
 
 ### OH_CryptoSm2CiphertextSpec_Encode()
@@ -316,7 +316,7 @@ Encodes the SM2 ciphertext specifications into DER-format ciphertext.
 
 **Since**: 20
 
-**Resource release**: [OH_Crypto_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)
+**Resource release**: [OH_Crypto_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)
 
 **Parameters**:
 

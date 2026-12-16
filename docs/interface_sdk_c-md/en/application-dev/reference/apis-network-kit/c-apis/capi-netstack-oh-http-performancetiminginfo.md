@@ -6,7 +6,7 @@ typedef struct OH_Http_PerformanceTimingInfo {...} OH_Http_PerformanceTimingInfo
 
 ## Overview
 
-Defines the performance time of each HTTP response phase, in milliseconds. You can use the [OH_Http_GetResponsePerformanceTimingInfo](capi-http-interceptor-h.md#oh_http_getresponseperformancetiminginfo) interface to obtain the value from the interceptor processing function callback. <br>Value range: The type of all member variables is double. The time unit is ms. The value range is a real number greater than or equal to 0. The actual value depends on the request duration.<br>*
+Defines the performance time of each HTTP response phase, in milliseconds. You can use the [OH_Http_GetResponsePerformanceTimingInfo()](capi-http-interceptor-h.md#oh_http_getresponseperformancetiminginfo) interface to obtain the value from the interceptor processing function callback. <br>Value range: The type of all member variables is double. The time unit is ms. The value range is a real number greater than or equal to 0. The actual value depends on the request duration.<br>*
 
 <!--Device-struct OH_Http_PerformanceTimingInfo {...}--><!--Device-struct OH_Http_PerformanceTimingInfo {...}-End-->
 

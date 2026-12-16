@@ -5854,7 +5854,7 @@ Creates a microtask scope in the current ArkTS runtime. Within this scope, micro
 
 > **Note**:
 >
-> This API must be called before [napi_close_microtask_scope](capi-native-api-h.md#napi_close_microtask_scope). Each call to this API must be paired with a call to [napi_close_microtask_scope](capi-native-api-h.md#napi_close_microtask_scope).
+> This API must be called before [napi_close_microtask_scope()](capi-native-api-h.md#napi_close_microtask_scope). Each call to this API must be paired with a call to [napi_close_microtask_scope()](capi-native-api-h.md#napi_close_microtask_scope).
 
 <!--Device-NAPI_EXTERN napi_status napi_open_microtask_scope(napi_env env, napi_microtask_scope* scope)--><!--Device-NAPI_EXTERN napi_status napi_open_microtask_scope(napi_env env, napi_microtask_scope* scope)-End-->
 
@@ -5887,7 +5887,7 @@ To destroy the microtask scope in current ArkTS runtime. After the scope is dest
 
 > **Note**:
 >
-> This API must be called after [napi_open_microtask_scope](capi-native-api-h.md#napi_open_microtask_scope).
+> This API must be called after [napi_open_microtask_scope()](capi-native-api-h.md#napi_open_microtask_scope).
 
 <!--Device-NAPI_EXTERN napi_status napi_close_microtask_scope(napi_env env, napi_microtask_scope scope)--><!--Device-NAPI_EXTERN napi_status napi_close_microtask_scope(napi_env env, napi_microtask_scope scope)-End-->
 

@@ -23,7 +23,7 @@ Defines the APIs for the websocket client module.
 | [int OH_WebSocketClient_Connect(struct WebSocket \*client, const char \*url, struct WebSocket_RequestOptions options)](#oh_websocketclient_connect) | Connects the WebSocket client to the server. |
 | [int OH_WebSocketClient_Send(struct WebSocket \*client, char \*data, size_t length)](#oh_websocketclient_send) | Sends data from the WebSocket client to the server. |
 | [int OH_WebSocketClient_Close(struct WebSocket \*client, struct WebSocket_CloseOption options)](#oh_websocketclient_close) | Closes the connection on the WebSocket client. |
-| [int OH_WebSocketClient_Destroy(struct WebSocket \*client)](#oh_websocketclient_destroy) | Releases the WebSocket connection context and resources.<br> Usage: 1. Call [WebSocket_OnCloseCallback](capi-net-websocket-type-h.md#websocket_onclosecallback) to subscribe to the WebSocket connection close event, and call the [OH_WebSocketClient_Destroy](capi-net-websocket-h.md#oh_websocketclient_destroy) method in the callback. 2. Call [OH_WebSocketClient_Close](capi-net-websocket-h.md#oh_websocketclient_close) to close the WebSocket connection.<br> > **NOTE**<br>> > Ensure that this API is called after the [WebSocket_OnCloseCallback](capi-net-websocket-type-h.md#websocket_onclosecallback) callback is triggered. Otherwise, > socket leaks may occur and the connection may not be closed after the system memory resources are released. |
+| [int OH_WebSocketClient_Destroy(struct WebSocket \*client)](#oh_websocketclient_destroy) | Releases the WebSocket connection context and resources.<br> Usage: 1. Call [WebSocket_OnCloseCallback](capi-net-websocket-type-h.md#websocket_onclosecallback) to subscribe to the WebSocket connection close event, and call the [OH_WebSocketClient_Destroy()](capi-net-websocket-h.md#oh_websocketclient_destroy) method in the callback. 2. Call [OH_WebSocketClient_Close()](capi-net-websocket-h.md#oh_websocketclient_close) to close the WebSocket connection.<br> > **NOTE**<br>> > Ensure that this API is called after the [WebSocket_OnCloseCallback](capi-net-websocket-type-h.md#websocket_onclosecallback) callback is triggered. Otherwise, > socket leaks may occur and the connection may not be closed after the system memory resources are released. |
 
 ## Function description
 
@@ -191,8 +191,8 @@ int OH_WebSocketClient_Destroy(struct WebSocket *client)
 **Description**
 
 Releases the WebSocket connection context and resources.<br> Usage:
-1. Call [WebSocket_OnCloseCallback](capi-net-websocket-type-h.md#websocket_onclosecallback) to subscribe to the WebSocket connection close event, and call the [OH_WebSocketClient_Destroy](capi-net-websocket-h.md#oh_websocketclient_destroy) method in the callback.
-2. Call [OH_WebSocketClient_Close](capi-net-websocket-h.md#oh_websocketclient_close) to close the WebSocket connection.<br>
+1. Call [WebSocket_OnCloseCallback](capi-net-websocket-type-h.md#websocket_onclosecallback) to subscribe to the WebSocket connection close event, and call the [OH_WebSocketClient_Destroy()](capi-net-websocket-h.md#oh_websocketclient_destroy) method in the callback.
+2. Call [OH_WebSocketClient_Close()](capi-net-websocket-h.md#oh_websocketclient_close) to close the WebSocket connection.<br>
 
 > **NOTE**
 >

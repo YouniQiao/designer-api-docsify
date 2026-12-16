@@ -19,21 +19,21 @@
 | 名称 | 描述 |
 | -- | -- |
 | [OH_Drawing_Rect\* OH_Drawing_RectCreate(float left, float top, float right, float bottom)](#oh_drawing_rectcreate) | 用于创建一个矩形对象，不会对设置的坐标排序，即允许矩形设置的左上角坐标大于对应的矩形右下角坐标。 |
-| [bool OH_Drawing_RectIntersect(OH_Drawing_Rect\* rect, const OH_Drawing_Rect\* other)](#oh_drawing_rectintersect) | 用于判断两个矩形是否相交，若相交，将rect设置为两个矩形的交集。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect、other任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
-| [bool OH_Drawing_RectJoin(OH_Drawing_Rect\* rect, const OH_Drawing_Rect\* other)](#oh_drawing_rectjoin) | 将rect设置为两个矩形的并集。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect、other任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
-| [void OH_Drawing_RectSetLeft(OH_Drawing_Rect\* rect, float left)](#oh_drawing_rectsetleft) | 用于设置矩形左上角的横坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
-| [void OH_Drawing_RectSetTop(OH_Drawing_Rect\* rect, float top)](#oh_drawing_rectsettop) | 用于设置矩形左上角的纵坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
-| [void OH_Drawing_RectSetRight(OH_Drawing_Rect\* rect, float right)](#oh_drawing_rectsetright) | 用于设置矩形右下角的横坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
-| [void OH_Drawing_RectSetBottom(OH_Drawing_Rect\* rect, float bottom)](#oh_drawing_rectsetbottom) | 用于设置矩形右下角的纵坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
-| [float OH_Drawing_RectGetLeft(OH_Drawing_Rect\* rect)](#oh_drawing_rectgetleft) | 用于获取给矩形设置的左上角的横坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
-| [float OH_Drawing_RectGetTop(OH_Drawing_Rect\* rect)](#oh_drawing_rectgettop) | 用于获取给矩形设置的左上角的纵坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
-| [float OH_Drawing_RectGetRight(OH_Drawing_Rect\* rect)](#oh_drawing_rectgetright) | 用于获取给矩形设置的右下角的横坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
-| [float OH_Drawing_RectGetBottom(OH_Drawing_Rect\* rect)](#oh_drawing_rectgetbottom) | 用于获取给矩形设置的右下角的纵坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
-| [float OH_Drawing_RectGetHeight(OH_Drawing_Rect\* rect)](#oh_drawing_rectgetheight) | 用于获取矩形对象的高度，计算方式为设置的矩形的右下角纵坐标减去左上角纵坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
-| [float OH_Drawing_RectGetWidth(OH_Drawing_Rect\* rect)](#oh_drawing_rectgetwidth) | 用于获取矩形对象的宽度，计算方式为设置的矩形的右下角横坐标减去左上角横坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
-| [void OH_Drawing_RectCopy(OH_Drawing_Rect\* src, OH_Drawing_Rect\* dst)](#oh_drawing_rectcopy) | 用于将源矩形对象复制到目标矩形对象。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>src、dst任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
+| [bool OH_Drawing_RectIntersect(OH_Drawing_Rect\* rect, const OH_Drawing_Rect\* other)](#oh_drawing_rectintersect) | 用于判断两个矩形是否相交，若相交，将rect设置为两个矩形的交集。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect、other任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
+| [bool OH_Drawing_RectJoin(OH_Drawing_Rect\* rect, const OH_Drawing_Rect\* other)](#oh_drawing_rectjoin) | 将rect设置为两个矩形的并集。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect、other任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
+| [void OH_Drawing_RectSetLeft(OH_Drawing_Rect\* rect, float left)](#oh_drawing_rectsetleft) | 用于设置矩形左上角的横坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
+| [void OH_Drawing_RectSetTop(OH_Drawing_Rect\* rect, float top)](#oh_drawing_rectsettop) | 用于设置矩形左上角的纵坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
+| [void OH_Drawing_RectSetRight(OH_Drawing_Rect\* rect, float right)](#oh_drawing_rectsetright) | 用于设置矩形右下角的横坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
+| [void OH_Drawing_RectSetBottom(OH_Drawing_Rect\* rect, float bottom)](#oh_drawing_rectsetbottom) | 用于设置矩形右下角的纵坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
+| [float OH_Drawing_RectGetLeft(OH_Drawing_Rect\* rect)](#oh_drawing_rectgetleft) | 用于获取给矩形设置的左上角的横坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
+| [float OH_Drawing_RectGetTop(OH_Drawing_Rect\* rect)](#oh_drawing_rectgettop) | 用于获取给矩形设置的左上角的纵坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
+| [float OH_Drawing_RectGetRight(OH_Drawing_Rect\* rect)](#oh_drawing_rectgetright) | 用于获取给矩形设置的右下角的横坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
+| [float OH_Drawing_RectGetBottom(OH_Drawing_Rect\* rect)](#oh_drawing_rectgetbottom) | 用于获取给矩形设置的右下角的纵坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
+| [float OH_Drawing_RectGetHeight(OH_Drawing_Rect\* rect)](#oh_drawing_rectgetheight) | 用于获取矩形对象的高度，计算方式为设置的矩形的右下角纵坐标减去左上角纵坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
+| [float OH_Drawing_RectGetWidth(OH_Drawing_Rect\* rect)](#oh_drawing_rectgetwidth) | 用于获取矩形对象的宽度，计算方式为设置的矩形的右下角横坐标减去左上角横坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
+| [void OH_Drawing_RectCopy(OH_Drawing_Rect\* src, OH_Drawing_Rect\* dst)](#oh_drawing_rectcopy) | 用于将源矩形对象复制到目标矩形对象。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>src、dst任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
 | [void OH_Drawing_RectDestroy(OH_Drawing_Rect\* rect)](#oh_drawing_rectdestroy) | 用于销毁矩形对象并回收该对象占用的内存。 |
-| [OH_Drawing_Array\* OH_Drawing_RectCreateArray(size_t size)](#oh_drawing_rectcreatearray) | 用于创建一个矩形数组对象，以存储多个矩形对象。不再需要[OH_Drawing_Array](capi-drawing-oh-drawing-array.md)时， 请使用[OH_Drawing_RectDestroyArray](capi-drawing-rect-h.md#oh_drawing_rectdestroyarray)接口释放该对象的指针。 |
+| [OH_Drawing_Array\* OH_Drawing_RectCreateArray(size_t size)](#oh_drawing_rectcreatearray) | 用于创建一个矩形数组对象，以存储多个矩形对象。不再需要[OH_Drawing_Array](capi-drawing-oh-drawing-array.md)时， 请使用[OH_Drawing_RectDestroyArray()](capi-drawing-rect-h.md#oh_drawing_rectdestroyarray)接口释放该对象的指针。 |
 | [OH_Drawing_ErrorCode OH_Drawing_RectGetArraySize(OH_Drawing_Array\* rectArray, size_t\* pSize)](#oh_drawing_rectgetarraysize) | 用于获取矩形数组对象[OH_Drawing_Array](capi-drawing-oh-drawing-array.md)的大小。 |
 | [OH_Drawing_ErrorCode OH_Drawing_RectGetArrayElement(OH_Drawing_Array\* rectArray, size_t index, OH_Drawing_Rect\*\* rect)](#oh_drawing_rectgetarrayelement) | 用于获取矩形数组对象中指定索引的矩形对象。 |
 | [OH_Drawing_ErrorCode OH_Drawing_RectDestroyArray(OH_Drawing_Array\* rectArray)](#oh_drawing_rectdestroyarray) | 用于销毁矩形数组对象并回收该对象占用的内存。 |
@@ -87,7 +87,7 @@ bool OH_Drawing_RectIntersect(OH_Drawing_Rect* rect, const OH_Drawing_Rect* othe
 
 **描述：**
 
-用于判断两个矩形是否相交，若相交，将rect设置为两个矩形的交集。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect、other任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
+用于判断两个矩形是否相交，若相交，将rect设置为两个矩形的交集。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect、other任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
 
 <!--Device-bool OH_Drawing_RectIntersect(OH_Drawing_Rect* rect, const OH_Drawing_Rect* other)--><!--Device-bool OH_Drawing_RectIntersect(OH_Drawing_Rect* rect, const OH_Drawing_Rect* other)-End-->
 
@@ -116,7 +116,7 @@ bool OH_Drawing_RectJoin(OH_Drawing_Rect* rect, const OH_Drawing_Rect* other)
 
 **描述：**
 
-将rect设置为两个矩形的并集。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect、other任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
+将rect设置为两个矩形的并集。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect、other任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
 
 <!--Device-bool OH_Drawing_RectJoin(OH_Drawing_Rect* rect, const OH_Drawing_Rect* other)--><!--Device-bool OH_Drawing_RectJoin(OH_Drawing_Rect* rect, const OH_Drawing_Rect* other)-End-->
 
@@ -145,7 +145,7 @@ void OH_Drawing_RectSetLeft(OH_Drawing_Rect* rect, float left)
 
 **描述：**
 
-用于设置矩形左上角的横坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
+用于设置矩形左上角的横坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
 
 <!--Device-void OH_Drawing_RectSetLeft(OH_Drawing_Rect* rect, float left)--><!--Device-void OH_Drawing_RectSetLeft(OH_Drawing_Rect* rect, float left)-End-->
 
@@ -168,7 +168,7 @@ void OH_Drawing_RectSetTop(OH_Drawing_Rect* rect, float top)
 
 **描述：**
 
-用于设置矩形左上角的纵坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
+用于设置矩形左上角的纵坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
 
 <!--Device-void OH_Drawing_RectSetTop(OH_Drawing_Rect* rect, float top)--><!--Device-void OH_Drawing_RectSetTop(OH_Drawing_Rect* rect, float top)-End-->
 
@@ -191,7 +191,7 @@ void OH_Drawing_RectSetRight(OH_Drawing_Rect* rect, float right)
 
 **描述：**
 
-用于设置矩形右下角的横坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
+用于设置矩形右下角的横坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
 
 <!--Device-void OH_Drawing_RectSetRight(OH_Drawing_Rect* rect, float right)--><!--Device-void OH_Drawing_RectSetRight(OH_Drawing_Rect* rect, float right)-End-->
 
@@ -214,7 +214,7 @@ void OH_Drawing_RectSetBottom(OH_Drawing_Rect* rect, float bottom)
 
 **描述：**
 
-用于设置矩形右下角的纵坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
+用于设置矩形右下角的纵坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
 
 <!--Device-void OH_Drawing_RectSetBottom(OH_Drawing_Rect* rect, float bottom)--><!--Device-void OH_Drawing_RectSetBottom(OH_Drawing_Rect* rect, float bottom)-End-->
 
@@ -237,7 +237,7 @@ float OH_Drawing_RectGetLeft(OH_Drawing_Rect* rect)
 
 **描述：**
 
-用于获取给矩形设置的左上角的横坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
+用于获取给矩形设置的左上角的横坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
 
 <!--Device-float OH_Drawing_RectGetLeft(OH_Drawing_Rect* rect)--><!--Device-float OH_Drawing_RectGetLeft(OH_Drawing_Rect* rect)-End-->
 
@@ -265,7 +265,7 @@ float OH_Drawing_RectGetTop(OH_Drawing_Rect* rect)
 
 **描述：**
 
-用于获取给矩形设置的左上角的纵坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
+用于获取给矩形设置的左上角的纵坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
 
 <!--Device-float OH_Drawing_RectGetTop(OH_Drawing_Rect* rect)--><!--Device-float OH_Drawing_RectGetTop(OH_Drawing_Rect* rect)-End-->
 
@@ -293,7 +293,7 @@ float OH_Drawing_RectGetRight(OH_Drawing_Rect* rect)
 
 **描述：**
 
-用于获取给矩形设置的右下角的横坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
+用于获取给矩形设置的右下角的横坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
 
 <!--Device-float OH_Drawing_RectGetRight(OH_Drawing_Rect* rect)--><!--Device-float OH_Drawing_RectGetRight(OH_Drawing_Rect* rect)-End-->
 
@@ -321,7 +321,7 @@ float OH_Drawing_RectGetBottom(OH_Drawing_Rect* rect)
 
 **描述：**
 
-用于获取给矩形设置的右下角的纵坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
+用于获取给矩形设置的右下角的纵坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
 
 <!--Device-float OH_Drawing_RectGetBottom(OH_Drawing_Rect* rect)--><!--Device-float OH_Drawing_RectGetBottom(OH_Drawing_Rect* rect)-End-->
 
@@ -349,7 +349,7 @@ float OH_Drawing_RectGetHeight(OH_Drawing_Rect* rect)
 
 **描述：**
 
-用于获取矩形对象的高度，计算方式为设置的矩形的右下角纵坐标减去左上角纵坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
+用于获取矩形对象的高度，计算方式为设置的矩形的右下角纵坐标减去左上角纵坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
 
 <!--Device-float OH_Drawing_RectGetHeight(OH_Drawing_Rect* rect)--><!--Device-float OH_Drawing_RectGetHeight(OH_Drawing_Rect* rect)-End-->
 
@@ -377,7 +377,7 @@ float OH_Drawing_RectGetWidth(OH_Drawing_Rect* rect)
 
 **描述：**
 
-用于获取矩形对象的宽度，计算方式为设置的矩形的右下角横坐标减去左上角横坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
+用于获取矩形对象的宽度，计算方式为设置的矩形的右下角横坐标减去左上角横坐标。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>rect为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
 
 <!--Device-float OH_Drawing_RectGetWidth(OH_Drawing_Rect* rect)--><!--Device-float OH_Drawing_RectGetWidth(OH_Drawing_Rect* rect)-End-->
 
@@ -405,7 +405,7 @@ void OH_Drawing_RectCopy(OH_Drawing_Rect* src, OH_Drawing_Rect* dst)
 
 **描述：**
 
-用于将源矩形对象复制到目标矩形对象。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>src、dst任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
+用于将源矩形对象复制到目标矩形对象。 <br>本接口会产生错误码，可以通过[OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget)查看错误码的取值。 <br>src、dst任意一个为NULL时返回OH_DRAWING_ERROR_INVALID_PARAMETER。
 
 <!--Device-void OH_Drawing_RectCopy(OH_Drawing_Rect* src, OH_Drawing_Rect* dst)--><!--Device-void OH_Drawing_RectCopy(OH_Drawing_Rect* src, OH_Drawing_Rect* dst)-End-->
 
@@ -450,7 +450,7 @@ OH_Drawing_Array* OH_Drawing_RectCreateArray(size_t size)
 
 **描述：**
 
-用于创建一个矩形数组对象，以存储多个矩形对象。不再需要[OH_Drawing_Array](capi-drawing-oh-drawing-array.md)时， 请使用[OH_Drawing_RectDestroyArray](capi-drawing-rect-h.md#oh_drawing_rectdestroyarray)接口释放该对象的指针。
+用于创建一个矩形数组对象，以存储多个矩形对象。不再需要[OH_Drawing_Array](capi-drawing-oh-drawing-array.md)时， 请使用[OH_Drawing_RectDestroyArray()](capi-drawing-rect-h.md#oh_drawing_rectdestroyarray)接口释放该对象的指针。
 
 <!--Device-OH_Drawing_Array* OH_Drawing_RectCreateArray(size_t size)--><!--Device-OH_Drawing_Array* OH_Drawing_RectCreateArray(size_t size)-End-->
 

@@ -680,7 +680,7 @@ Creates a deep copy of a PictureNative object with specified auxiliary pictures 
 
 **Since**: 26.0.0
 
-**Resource release**: [OH_PictureNative_Release](#oh_picturenative_release)
+**Resource release**: [OH_PictureNative_Release()](#oh_picturenative_release)
 
 **Parameters**:
 
@@ -983,7 +983,7 @@ Obtains the OH_PixelmapNative object of an auxiliary picture.
 
 **Since**: 26.0.0
 
-**Resource release**: [OH_PixelmapNative_Destroy](capi-pixelmap-native-h.md#oh_pixelmapnative_destroy)
+**Resource release**: [OH_PixelmapNative_Destroy()](capi-pixelmap-native-h.md#oh_pixelmapnative_destroy)
 
 **Parameters**:
 
