@@ -2,7 +2,7 @@
 
 ## 概述
 
-arkweb_scheme_handler.h是ArkWeb中用于拦截和自定义网络请求的完整C API头文件。该模块定义了注册自定义Scheme拦截器的ArkWeb_SchemeHandler、 发送自定义响应的ArkWeb_ResourceHandler、构建HTTP响应的ArkWeb_Response、检查请求详情的ArkWeb_ResourceRequest， 以及用于读取上传数据的ArkWeb_HttpBodyStream和访问请求头的ArkWeb_RequestHeaderList。该API配合ArkWeb_NativeAPIVariantKind系统使用， 通过OH_ArkWeb_SetSchemeHandler或OH_ArkWebServiceWorker_SetSchemeHandler注册。开发者可以实现自定义协议的资源加载和响应，适用于本地资源替换、数据加密传输、离线缓存等场景， 通过拦截和自定义网络请求，帮助开发者解决标准协议无法满足的特殊业务需求，提升应用的安全性和数据控制能力，优化网络资源加载效率。
+arkweb_scheme_handler.h是ArkWeb中用于拦截和自定义网络请求的完整C API头文件。该模块定义了注册自定义Scheme拦截器的ArkWeb_SchemeHandler、 发送自定义响应的ArkWeb_ResourceHandler、构建HTTP响应的ArkWeb_Response、检查请求详情的ArkWeb_ResourceRequest，用于读取上传数据的ArkWeb_HttpBodyStream， 访问请求头的ArkWeb_RequestHeaderList，以及设置响应错误详情的ArkWeb_ErrorInfo。该API配合ArkWeb_NativeAPIVariantKind系统使用， 通过OH_ArkWeb_SetSchemeHandler或OH_ArkWebServiceWorker_SetSchemeHandler注册。开发者可以实现自定义协议的资源加载和响应，适用于本地资源替换、数据加密传输、离线缓存等场景， 通过拦截和自定义网络请求，帮助开发者解决标准协议无法满足的特殊业务需求，提升应用的安全性和数据控制能力，优化网络资源加载效率。
 
 **库：** libohweb.so
 
@@ -59,7 +59,7 @@ arkweb_scheme_handler.h是ArkWeb中用于拦截和自定义网络请求的完整
 | [int32_t OH_ArkWebHttpBodyStream_SetAsyncReadCallback(ArkWeb_HttpBodyStream\* httpBodyStream, ArkWeb_HttpBodyStreamAsyncReadCallback readCallback)](#oh_arkwebhttpbodystream_setasyncreadcallback) | - | 为OH_ArkWebHttpBodyStream_AsyncRead设置回调函数。OH_ArkWebHttpBodyStream_AsyncRead的结果将通过readCallback通知给开发者。 <br>该回调函数会在ArkWeb工作线程中运行。 |
 | [int32_t OH_ArkWebHttpBodyStream_Init(ArkWeb_HttpBodyStream\* httpBodyStream, ArkWeb_HttpBodyStreamInitCallback initCallback)](#oh_arkwebhttpbodystream_init) | - | 初始化ArkWeb_HttpBodyStream。该函数负责建立httpBodyStream的内部数据结构和连接，为后续的读取操作做准备。初始化过程中会分配必要的资源、建立与工作线程的通信机制。在调用任何其他函数之前， 必须调用此函数，否则其他操作将无法正常执行。该接口需要在IO线程调用，以确保线程安全和正确的初始化顺序。 |
 | [void OH_ArkWebHttpBodyStream_Read(const ArkWeb_HttpBodyStream\* httpBodyStream, uint8_t\* buffer, int bufLen)](#oh_arkwebhttpbodystream_read) | - | 将请求的上传数据读取到buffer。该函数采用异步读取机制，将读取任务提交到工作线程执行，通过回调函数返回读取结果。buffer的大小必须大于或等于bufLen，以确保能够容纳读取的数据。 我们将从工作线程读取数据到buffer，因此在回调函数返回之前，不应在其他线程中使用buffer，以避免并发问题。读取操作完成后，将通过之前设置的回调函数通知调用者，并返回实际读取的字节数。 |
-| [void OH_ArkWebHttpBodyStream_AsyncRead(const ArkWeb_HttpBodyStream\* httpBodyStream, uint8_t\* buffer, int bufLen)](#oh_arkwebhttpbodystream_asyncread) | - | 将请求的上传数据读取至buffer，buffer的大小必须超过bufLen。数据将由工作线程读取至buffer，因此在回调函数返回前，不应在其他线程中使用缓冲区，以避免并发问题。 |
+| [void OH_ArkWebHttpBodyStream_AsyncRead(const ArkWeb_HttpBodyStream\* httpBodyStream, uint8_t\* buffer, int bufLen)](#oh_arkwebhttpbodystream_asyncread) | - | 将请求的上传数据读取至buffer，buffer的大小必须大于或等于bufLen。数据将由工作线程读取至buffer，因此在回调函数返回前，不应在其他线程中使用缓冲区，以避免并发问题。 |
 | [uint64_t OH_ArkWebHttpBodyStream_GetSize(const ArkWeb_HttpBodyStream\* httpBodyStream)](#oh_arkwebhttpbodystream_getsize) | - | 获取httpBodyStream的大小。当数据以分块的形式传输或httpBodyStream无效时，始终返回0。 |
 | [uint64_t OH_ArkWebHttpBodyStream_GetPosition(const ArkWeb_HttpBodyStream\* httpBodyStream)](#oh_arkwebhttpbodystream_getposition) | - | 获取httpBodyStream当前的读取位置。 |
 | [bool OH_ArkWebHttpBodyStream_IsChunked(const ArkWeb_HttpBodyStream\* httpBodyStream)](#oh_arkwebhttpbodystream_ischunked) | - | 获取httpBodyStream是否采用分块传输。 |
@@ -752,7 +752,7 @@ void OH_ArkWebHttpBodyStream_Read(const ArkWeb_HttpBodyStream* httpBodyStream, u
 | 参数项 | 描述 |
 | -- | -- |
 | [const ArkWeb_HttpBodyStream](capi-web-arkweb-httpbodystream-.md)\* httpBodyStream | ArkWeb_HttpBodyStream。 |
-| uint8_t\* buffer | 接收数据的buffer。buffer的大小必须大于bufLen。 |
+| uint8_t\* buffer | 接收数据的buffer。buffer的大小必须大于或等于bufLen。 |
 | int bufLen | 要读取的字节数。取值范围必须为正整数，传入负数时行为未定义。 |
 
 ### OH_ArkWebHttpBodyStream_AsyncRead()
@@ -763,7 +763,7 @@ void OH_ArkWebHttpBodyStream_AsyncRead(const ArkWeb_HttpBodyStream* httpBodyStre
 
 **描述：**
 
-将请求的上传数据读取至buffer，buffer的大小必须超过bufLen。数据将由工作线程读取至buffer，因此在回调函数返回前，不应在其他线程中使用缓冲区，以避免并发问题。
+将请求的上传数据读取至buffer，buffer的大小必须大于或等于bufLen。数据将由工作线程读取至buffer，因此在回调函数返回前，不应在其他线程中使用缓冲区，以避免并发问题。
 
 <!--Device-void OH_ArkWebHttpBodyStream_AsyncRead(const ArkWeb_HttpBodyStream* httpBodyStream, uint8_t* buffer, int bufLen)--><!--Device-void OH_ArkWebHttpBodyStream_AsyncRead(const ArkWeb_HttpBodyStream* httpBodyStream, uint8_t* buffer, int bufLen)-End-->
 
@@ -776,7 +776,7 @@ void OH_ArkWebHttpBodyStream_AsyncRead(const ArkWeb_HttpBodyStream* httpBodyStre
 | 参数项 | 描述 |
 | -- | -- |
 | [const ArkWeb_HttpBodyStream](capi-web-arkweb-httpbodystream-.md)\* httpBodyStream | ArkWeb_HttpBodyStream。 |
-| uint8_t\* buffer | 接收数据的缓冲区。 |
+| uint8_t\* buffer | 接收数据的缓冲区。buffer的大小必须大于或等于bufLen。 |
 | int bufLen | 要读取的字节数。 |
 
 ### OH_ArkWebHttpBodyStream_GetSize()

@@ -2,7 +2,7 @@
 
 ## 概述
 
-声明用于查询终端设备信息的API。 该模块提供了获取设备类型、制造商、品牌、型号、版本信息等设备基础信息的能力， 适用于需要根据设备特性进行适配、统计设备信息或进行设备管理的场景。 这些API通过读取系统属性获取设备信息，返回值为指向常量字符串的指针。 该指针指向系统内部存储的数据，调用者无需释放内存。
+声明用于查询终端设备信息的API。 该模块提供了获取设备类型、品牌、型号、系统版本、安全补丁级别、设备唯一标识等设备基础信息的能力， 适用于需要根据设备特性进行适配、统计设备信息或进行设备管理的场景。 这些API通过读取系统属性获取设备信息，返回值为指向常量字符串的指针。 该指针指向系统内部存储的数据，调用者无需释放内存。
 
 **引用文件：** <deviceinfo.h>
 
@@ -29,7 +29,7 @@
 | [const char \*OH_GetSoftwareModel(void)](#oh_getsoftwaremodel) | 获取内部软件子型号，当多个硬件型号共用同一软件版本时，该字段用于区分不同的软件分支。 |
 | [const char \*OH_GetHardwareModel(void)](#oh_gethardwaremodel) | 获取硬件版本号。 |
 | [const char \*OH_GetBootloaderVersion(void)](#oh_getbootloaderversion) | 获取Bootloader版本号。 |
-| [const char \*OH_GetAbiList(void)](#oh_getabilist) | 获取应用二进制接口（Abi）。 |
+| [const char \*OH_GetAbiList(void)](#oh_getabilist) | 获取应用二进制接口（ABI）。 |
 | [const char \*OH_GetSecurityPatchTag(void)](#oh_getsecuritypatchtag) | 获取安全补丁级别。 |
 | [const char \*OH_GetDisplayVersion(void)](#oh_getdisplayversion) | 获取产品版本。 |
 | [const char \*OH_GetIncrementalVersion(void)](#oh_getincrementalversion) | 获取差异版本。 |
@@ -260,7 +260,7 @@ const char *OH_GetAbiList(void)
 
 **描述：**
 
-获取应用二进制接口（Abi）。
+获取应用二进制接口（ABI）。
 
 <!--Device-const char *OH_GetAbiList(void)--><!--Device-const char *OH_GetAbiList(void)-End-->
 
@@ -272,7 +272,7 @@ const char *OH_GetAbiList(void)
 
 | 类型 | 说明 |
 | -- | -- |
-| const char \* | 字符串类型的应用二进制接口（Abi）。返回支持的ABI列表，多个取值以英文逗号分隔。常见的取值包括："arm64-v8a"等。 |
+| const char \* | 字符串类型的应用二进制接口（ABI）。返回支持的ABI列表，多个取值以英文逗号分隔。常见的取值包括："arm64-v8a"等。 |
 
 ### OH_GetSecurityPatchTag()
 

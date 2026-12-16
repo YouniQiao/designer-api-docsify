@@ -353,7 +353,7 @@ Templates whose subscriber ID is not in the valid subscriber ID list will be rem
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [15700013](../errorcode-datashare.md#15700013-datasharehelper-instance-closed) | The DataShareHelper instance is already closed. |
-| 15700016 | Parameter error.Possible causes: <br>1. The array parameter exceeds the allowed length. <br>2. The array parameter is empty. |
+| [15700016](../errorcode-datashare.md#15700016-subscriber-list-parameter-error) | Parameter error.Possible causes: <br>1. The array parameter exceeds the allowed length. <br>2. The array parameter is empty. |
 
 ## close
 

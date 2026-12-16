@@ -126,7 +126,7 @@ getFaceId(): Promise<string>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;string&gt; | Promise对象，人像相册返回tag_id，合影相册返回group_tag，未找到返回空字符串。<br>API版本26.1.0开始，宠物相册返回tag_id，人和宠物合影相册、宠物和宠物合影相册返回group_tag。 |
+| Promise&lt;string&gt; | Promise对象，人像相册返回group_tag，合影相册返回group_tag，未找到返回空字符串。<br>API版本26.1.0开始，宠物相册返回group_tag，人和宠物合影相册、宠物和宠物合影相册返回group_tag。 |
 
 **错误码：**
 

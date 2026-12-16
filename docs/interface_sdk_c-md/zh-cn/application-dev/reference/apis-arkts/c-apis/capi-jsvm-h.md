@@ -257,6 +257,14 @@
 | [JSVM_EXTERN JSVM_Status OH_JSVM_GetReferenceData(JSVM_Env env, JSVM_Ref ref, JSVM_Data\* result)](#oh_jsvm_getreferencedata) | 如果引用仍然有效，通过 result 参数返回对应的 JSVM_Data， 表示与 JSVM_Ref 关联的 JavaScript 值。否则结果将为空。 |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_BackgroundDeserialize(JSVM_VM vm, JSVM_CodeCache cacheData, JSVM_DeserializeResult\* result)](#oh_jsvm_backgrounddeserialize) | 在线程池中反序列化JSVM_CodeCache，通过OH_JSVM_ReleaseDeserializeResult接口释放JSVM_DeserializeResult。 JSVM_DeserializeResult。 |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_ReleaseDeserializeResult(JSVM_DeserializeResult result)](#oh_jsvm_releasedeserializeresult) | 当 JSVM_DeserializeResult 不再被使用时进行释放。 |
+| [JSVM_EXTERN JSVM_Status OH_JSVM_CreateSharedArrayBuffer(JSVM_Env env, size_t byteLength, void\*\* data, JSVM_Value\* result)](#oh_jsvm_createsharedarraybuffer) | 创建一个由引擎管理的JavaScript SharedArrayBuffer。 |
+| [JSVM_EXTERN JSVM_Status OH_JSVM_IsSharedArrayBuffer(JSVM_Env env, JSVM_Value value, bool\* result)](#oh_jsvm_issharedarraybuffer) | 判断某个值是否为JavaScript SharedArrayBuffer。 |
+| [JSVM_EXTERN JSVM_Status OH_JSVM_GetSharedArrayBufferInfo(JSVM_Env env, JSVM_Value sharedArrayBuffer, void\*\* data, size_t\* byteLength, size_t\* maxByteLength)](#oh_jsvm_getsharedarraybufferinfo) | 获取JavaScript SharedArrayBuffer的信息。<br> 所有输出参数均为可选。 |
+| [JSVM_EXTERN JSVM_Status OH_JSVM_GetSharedArrayBufferBackingStore(JSVM_Env env, JSVM_Value sharedArrayBuffer, JSVM_BackingStore\* result)](#oh_jsvm_getsharedarraybufferbackingstore) | 获取SharedArrayBuffer的BackingStore。<br> 返回的句柄持有一个共享引用，即使源SharedArrayBuffer或其JSVM实例被销毁后仍然有效。 通过OH_JSVM_ReleaseBackingStore释放该句柄。 |
+| [JSVM_EXTERN JSVM_Status OH_JSVM_RetainBackingStore(JSVM_BackingStore backingStore, JSVM_BackingStore\* result)](#oh_jsvm_retainbackingstore) | 创建一个独立的原生句柄，共享同一个BackingStore的所有权。 |
+| [JSVM_EXTERN JSVM_Status OH_JSVM_ReleaseBackingStore(JSVM_BackingStore backingStore)](#oh_jsvm_releasebackingstore) | 释放一个原生BackingStore句柄。<br> 引用同一个BackingStore的JavaScript ArrayBuffer对象及其他原生句柄仍然有效。 |
+| [JSVM_EXTERN JSVM_Status OH_JSVM_GetBackingStoreInfo(JSVM_BackingStore backingStore, void\*\* data, size_t\* byteLength, size_t\* maxByteLength, bool\* isShared, bool\* isResizable)](#oh_jsvm_getbackingstoreinfo) | 直接从与VM无关的BackingStore句柄获取信息。<br> 所有输出参数均为可选。 |
+| [JSVM_EXTERN JSVM_Status OH_JSVM_CreateSharedArrayBufferFromBackingStore(JSVM_Env env, JSVM_BackingStore backingStore, JSVM_Value\* result)](#oh_jsvm_createsharedarraybufferfrombackingstore) | 在某个环境中使用现有的共享BackingStore创建一个SharedArrayBuffer。<br> 新的SharedArrayBuffer与backingStore共享同一块内存的所有权。 该接口不会消耗backingStore。 |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_CreateArrayBufferFromExternalMemory(JSVM_Env env, void\* externalData, size_t byteLength, JSVM_FinalizeArrayBuffer finalizeCb, void\* finalizeHint, bool\* copied, JSVM_Value\* result)](#oh_jsvm_createarraybufferfromexternalmemory) | 创建一个 JavaScript ArrayBuffer，其内容从用户提供的外部内存初始化。根据引擎实现， 可能直接引用外部内存（零拷贝），也可能将数据拷贝到引擎内部管理的缓冲区。<br> 当使用零拷贝时，ArrayBuffer 直接引用外部内存，调用方在 finalize 回调被调用之前不得释放该内存。<br> 当发生数据拷贝时，数据将被拷贝到引擎管理的内存中，copied 输出参数会被设置为 true，以通知调用方 其内存不再被引用。此时通过 OH_JSVM_GetArraybufferInfo 获取的 ArrayBuffer 数据指针将与 externalData 不同。 |
 
 ## 函数说明
@@ -7172,6 +7180,249 @@ JSVM_EXTERN JSVM_Status OH_JSVM_ReleaseDeserializeResult(JSVM_DeserializeResult 
 | 类型 | 说明 |
 | -- | -- |
 | JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | 返回执行状态码 JSVM_Status。[JSVM_OK](capi-jsvm-types-h.md#jsvm_status) 表示执行成功。\n [JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) 表示传入参数不合法。\n |
+
+### OH_JSVM_CreateSharedArrayBuffer()
+
+```c
+JSVM_EXTERN JSVM_Status OH_JSVM_CreateSharedArrayBuffer(JSVM_Env env, size_t byteLength, void** data, JSVM_Value* result)
+```
+
+**描述：**
+
+创建一个由引擎管理的JavaScript SharedArrayBuffer。
+
+<!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_CreateSharedArrayBuffer(JSVM_Env env, size_t byteLength, void** data, JSVM_Value* result)--><!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_CreateSharedArrayBuffer(JSVM_Env env, size_t byteLength, void** data, JSVM_Value* result)-End-->
+
+**系统能力：** SystemCapability.ArkCompiler.JSVM
+
+**起始版本：** 26.1.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| [JSVM_Env](capi-jsvm-jsvm-env--8h.md) env | [in] 调用JSVM-API的环境。 |
+| size_t byteLength | [in] 共享缓冲区的大小（以字节为单位）。 |
+| void\*\* data | [out] 用于接收BackingStore数据地址的可选输出。 |
+| [JSVM_Value](capi-jsvm-jsvm-value--8h.md)\* result | [out] 代表所创建SharedArrayBuffer的JSVM_Value。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| -- | -- |
+| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | 返回JSVM函数执行结果码。[JSVM_OK](capi-jsvm-types-h.md#jsvm_status) 表示执行成功。<br> [JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) 表示传入参数不合法。<br> [JSVM_GENERIC_FAILURE](capi-jsvm-types-h.md#jsvm_status) 表示内存分配失败。 |
+
+### OH_JSVM_IsSharedArrayBuffer()
+
+```c
+JSVM_EXTERN JSVM_Status OH_JSVM_IsSharedArrayBuffer(JSVM_Env env, JSVM_Value value, bool* result)
+```
+
+**描述：**
+
+判断某个值是否为JavaScript SharedArrayBuffer。
+
+<!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_IsSharedArrayBuffer(JSVM_Env env, JSVM_Value value, bool* result)--><!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_IsSharedArrayBuffer(JSVM_Env env, JSVM_Value value, bool* result)-End-->
+
+**系统能力：** SystemCapability.ArkCompiler.JSVM
+
+**起始版本：** 26.1.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| [JSVM_Env](capi-jsvm-jsvm-env--8h.md) env | [in] 调用JSVM-API的环境。 |
+| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) value | [in] 待判断的JavaScript值。 |
+| bool\* result | [out] 当value是SharedArrayBuffer时，接收true。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| -- | -- |
+| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | 返回JSVM函数执行结果码。[JSVM_OK](capi-jsvm-types-h.md#jsvm_status) 表示执行成功。<br> [JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) 表示传入参数不合法。 |
+
+### OH_JSVM_GetSharedArrayBufferInfo()
+
+```c
+JSVM_EXTERN JSVM_Status OH_JSVM_GetSharedArrayBufferInfo(JSVM_Env env, JSVM_Value sharedArrayBuffer, void** data, size_t* byteLength, size_t* maxByteLength)
+```
+
+**描述：**
+
+获取JavaScript SharedArrayBuffer的信息。<br> 所有输出参数均为可选。
+
+<!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_GetSharedArrayBufferInfo(JSVM_Env env, JSVM_Value sharedArrayBuffer, void** data, size_t* byteLength, size_t* maxByteLength)--><!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_GetSharedArrayBufferInfo(JSVM_Env env, JSVM_Value sharedArrayBuffer, void** data, size_t* byteLength, size_t* maxByteLength)-End-->
+
+**系统能力：** SystemCapability.ArkCompiler.JSVM
+
+**起始版本：** 26.1.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| [JSVM_Env](capi-jsvm-jsvm-env--8h.md) env | [in] 调用JSVM-API的环境。 |
+| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) sharedArrayBuffer | [in] 待查询的SharedArrayBuffer。 |
+| void\*\* data | [out] 用于接收BackingStore数据地址的可选输出。 |
+| size_t\* byteLength | [out] 用于接收当前长度（以字节为单位）的可选输出。 |
+| size_t\* maxByteLength | [out] 用于接收最大长度（以字节为单位）的可选输出。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| -- | -- |
+| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | 返回JSVM函数执行结果码。[JSVM_OK](capi-jsvm-types-h.md#jsvm_status) 表示执行成功。<br> [JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) 表示value不是SharedArrayBuffer或参数不合法。 |
+
+### OH_JSVM_GetSharedArrayBufferBackingStore()
+
+```c
+JSVM_EXTERN JSVM_Status OH_JSVM_GetSharedArrayBufferBackingStore(JSVM_Env env, JSVM_Value sharedArrayBuffer, JSVM_BackingStore* result)
+```
+
+**描述：**
+
+获取SharedArrayBuffer的BackingStore。<br> 返回的句柄持有一个共享引用，即使源SharedArrayBuffer或其JSVM实例被销毁后仍然有效。 通过OH_JSVM_ReleaseBackingStore释放该句柄。
+
+<!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_GetSharedArrayBufferBackingStore(JSVM_Env env, JSVM_Value sharedArrayBuffer, JSVM_BackingStore* result)--><!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_GetSharedArrayBufferBackingStore(JSVM_Env env, JSVM_Value sharedArrayBuffer, JSVM_BackingStore* result)-End-->
+
+**系统能力：** SystemCapability.ArkCompiler.JSVM
+
+**起始版本：** 26.1.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| [JSVM_Env](capi-jsvm-jsvm-env--8h.md) env | [in] 持有sharedArrayBuffer的环境。 |
+| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) sharedArrayBuffer | [in] 要获取其BackingStore的SharedArrayBuffer。 |
+| [JSVM_BackingStore](capi-jsvm-jsvm-backingstore--8h.md)\* result | [out] 接收一个新的、与VM无关的BackingStore句柄。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| -- | -- |
+| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | 返回JSVM函数执行结果码。[JSVM_OK](capi-jsvm-types-h.md#jsvm_status) 表示执行成功。<br> [JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) 表示传入参数不合法。<br> [JSVM_GENERIC_FAILURE](capi-jsvm-types-h.md#jsvm_status) 表示句柄分配失败。 |
+
+### OH_JSVM_RetainBackingStore()
+
+```c
+JSVM_EXTERN JSVM_Status OH_JSVM_RetainBackingStore(JSVM_BackingStore backingStore, JSVM_BackingStore* result)
+```
+
+**描述：**
+
+创建一个独立的原生句柄，共享同一个BackingStore的所有权。
+
+<!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_RetainBackingStore(JSVM_BackingStore backingStore, JSVM_BackingStore* result)--><!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_RetainBackingStore(JSVM_BackingStore backingStore, JSVM_BackingStore* result)-End-->
+
+**系统能力：** SystemCapability.ArkCompiler.JSVM
+
+**起始版本：** 26.1.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| [JSVM_BackingStore](capi-jsvm-jsvm-backingstore--8h.md) backingStore | [in] 需要保留的BackingStore句柄。 |
+| [JSVM_BackingStore](capi-jsvm-jsvm-backingstore--8h.md)\* result | [out] 接收一个新的句柄，该句柄必须独立释放。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| -- | -- |
+| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | 返回JSVM函数执行结果码。[JSVM_OK](capi-jsvm-types-h.md#jsvm_status) 表示执行成功。<br> [JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) 表示传入参数不合法。<br> [JSVM_GENERIC_FAILURE](capi-jsvm-types-h.md#jsvm_status) 表示句柄分配失败。 |
+
+### OH_JSVM_ReleaseBackingStore()
+
+```c
+JSVM_EXTERN JSVM_Status OH_JSVM_ReleaseBackingStore(JSVM_BackingStore backingStore)
+```
+
+**描述：**
+
+释放一个原生BackingStore句柄。<br> 引用同一个BackingStore的JavaScript ArrayBuffer对象及其他原生句柄仍然有效。
+
+<!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_ReleaseBackingStore(JSVM_BackingStore backingStore)--><!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_ReleaseBackingStore(JSVM_BackingStore backingStore)-End-->
+
+**系统能力：** SystemCapability.ArkCompiler.JSVM
+
+**起始版本：** 26.1.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| [JSVM_BackingStore](capi-jsvm-jsvm-backingstore--8h.md) backingStore | [in] 需要释放的句柄。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| -- | -- |
+| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | 返回JSVM函数执行结果码。[JSVM_OK](capi-jsvm-types-h.md#jsvm_status) 表示执行成功。<br> [JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) 表示backingStore为NULL。 |
+
+### OH_JSVM_GetBackingStoreInfo()
+
+```c
+JSVM_EXTERN JSVM_Status OH_JSVM_GetBackingStoreInfo(JSVM_BackingStore backingStore, void** data, size_t* byteLength, size_t* maxByteLength, bool* isShared, bool* isResizable)
+```
+
+**描述：**
+
+直接从与VM无关的BackingStore句柄获取信息。<br> 所有输出参数均为可选。
+
+<!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_GetBackingStoreInfo(JSVM_BackingStore backingStore, void** data, size_t* byteLength, size_t* maxByteLength, bool* isShared, bool* isResizable)--><!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_GetBackingStoreInfo(JSVM_BackingStore backingStore, void** data, size_t* byteLength, size_t* maxByteLength, bool* isShared, bool* isResizable)-End-->
+
+**系统能力：** SystemCapability.ArkCompiler.JSVM
+
+**起始版本：** 26.1.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| [JSVM_BackingStore](capi-jsvm-jsvm-backingstore--8h.md) backingStore | [in] 待查询的BackingStore。 |
+| void\*\* data | [out] 用于接收数据地址的可选输出。 |
+| size_t\* byteLength | [out] 用于接收当前长度（以字节为单位）的可选输出。 |
+| size_t\* maxByteLength | [out] 用于接收最大长度（以字节为单位）的可选输出。 |
+| bool\* isShared | [out] 用于指示是否为共享存储的可选输出。 |
+| bool\* isResizable | [out] 用于指示JavaScript是否可以调整大小或增长的可选输出。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| -- | -- |
+| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | 返回JSVM函数执行结果码。[JSVM_OK](capi-jsvm-types-h.md#jsvm_status) 表示执行成功。<br> [JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) 表示句柄无效。 |
+
+### OH_JSVM_CreateSharedArrayBufferFromBackingStore()
+
+```c
+JSVM_EXTERN JSVM_Status OH_JSVM_CreateSharedArrayBufferFromBackingStore(JSVM_Env env, JSVM_BackingStore backingStore, JSVM_Value* result)
+```
+
+**描述：**
+
+在某个环境中使用现有的共享BackingStore创建一个SharedArrayBuffer。<br> 新的SharedArrayBuffer与backingStore共享同一块内存的所有权。 该接口不会消耗backingStore。
+
+<!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_CreateSharedArrayBufferFromBackingStore(JSVM_Env env, JSVM_BackingStore backingStore, JSVM_Value* result)--><!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_CreateSharedArrayBufferFromBackingStore(JSVM_Env env, JSVM_BackingStore backingStore, JSVM_Value* result)-End-->
+
+**系统能力：** SystemCapability.ArkCompiler.JSVM
+
+**起始版本：** 26.1.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| [JSVM_Env](capi-jsvm-jsvm-env--8h.md) env | [in] 目标环境。 |
+| [JSVM_BackingStore](capi-jsvm-jsvm-backingstore--8h.md) backingStore | [in] isShared为true的BackingStore。 |
+| [JSVM_Value](capi-jsvm-jsvm-value--8h.md)\* result | [out] 接收新的SharedArrayBuffer。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| -- | -- |
+| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | 返回JSVM函数执行结果码。[JSVM_OK](capi-jsvm-types-h.md#jsvm_status) 表示执行成功。<br> [JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) 表示参数不合法或backingStore不是共享存储。 |
 
 ### OH_JSVM_CreateArrayBufferFromExternalMemory()
 

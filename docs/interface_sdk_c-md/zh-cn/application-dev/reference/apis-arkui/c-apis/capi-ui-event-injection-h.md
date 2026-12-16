@@ -27,7 +27,7 @@
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
 | [typedef void (\*OH_ArkUI_NativeModule_UIEventInjectionCallback)(OH_ArkUI_NativeModule_UIEventInjection_ResultCode result, void \*userData)](#oh_arkui_nativemodule_uieventinjectioncallback) | OH_ArkUI_NativeModule_UIEventInjectionCallback | 注入完成回调。<br> 用于通知命令的派发结果和组件对命令的即时处理结果，不等待组件延迟效果或渲染完成。 每个已受理请求在注入函数返回后，在原UI线程恰好回调一次。不同UI线程上的回调不保证全局串行执行。 |
-| [ArkUI_ErrorCode OH_ArkUI_NativeModule_UIEventInjectRelaxedInteraction(ArkUI_ContextHandle uiContext, const OH_ArkUI_NativeModule_UIJsonWrapper \*command, OH_ArkUI_NativeModule_UIEventInjectionCallback callback, void \*userData)](#oh_arkui_nativemodule_uieventinjectrelaxedinteraction) | - | 异步向UI注入宽松的交互命令。<br> 该命令表达了一个高层次的交互意图(点击、content_switch、scroll、backpress、 或关键)，而不针对特定的组件；系统根据 模式。<br> 该命令由使用创建的{@链接OH_ArkUI_NativeModule_UIJsonWrapper}对象携带 {@链接OH_ArkUI_NativeModule_UIJsonWrapper_Create}。命令负载的顶层结构是：<br> { "schemaVersion": 1, "cmd": { "type": "<命令类型>","mode":"<执行模式>","action_info":{...}}}<br> 命令特定的参数如下；除非标记为必需，否则action_info字段 可选： -单击：模式（可选，默认为“auto”）;action_info.坐标与x1和y1（都是必需的）。 - content_switch: mode必须为“target”；action_info.count必须为正整数(可选， default 1); action_info.direct（"前向"\|"后向"，可选，默认"前向"）； 带有x和y的action_info.codices.pos（必需）。 - scroll：模式（可选，默认为“auto”）;action_info.direct(“向前”\|“向后”\|“向左”<br>\| "right" \| "up" \| "down"，可选，默认"forward";action_info.mote，非负 物理像素值（可选，默认为窗口高度的三分之一）;action_info.坐标 其中x1和y1是必需的，x2和y2是可选的。 - backpress：无参数。 - key: action_info.code，密钥的虚拟密钥代码，必须是有效的密钥代码 （必填项）。<br> 所有位置坐标都是相对于窗口的，以物理像素（px）为单位。如果需要 字段缺失或值超出其有效范围， 返回RKUI_ERROR_CODE_PARAM_INVALID。<br> 这个函数是线程安全的，可以从任何线程调用，不会阻塞调用者，并且是 而不是async-signal-safe。 |
+| [ArkUI_ErrorCode OH_ArkUI_NativeModule_UIEventInjectRelaxedInteraction(ArkUI_ContextHandle uiContext, const OH_ArkUI_NativeModule_UIJsonWrapper \*command, OH_ArkUI_NativeModule_UIEventInjectionCallback callback, void \*userData)](#oh_arkui_nativemodule_uieventinjectrelaxedinteraction) | - | 异步向UI注入宽松的交互命令。<br> 该命令表达了一个高层次的交互意图(点击、content_switch、scroll、backpress、 或关键)，而不针对特定的组件；系统根据 模式。<br> 该命令由使用创建的{@链接OH_ArkUI_NativeModule_UIJsonWrapper}对象携带 {@链接OH_ArkUI_NativeModule_UIJsonWrapper_Create}。命令负载的顶层结构是：<br> { "schemaVersion": 1, "cmd": { "type": "<命令类型>","mode":"<执行模式>","action_info":{...}}}<br> 命令特定的参数如下；除非标记为必需，否则action_info字段 可选： -单击：模式（可选，默认为“auto”）;action_info.坐标与x1和y1（都是必需的）。 - content_switch: mode必须为“target”；action_info.count必须为正整数(可选， default 1); action_info.direct（"前向"\|"后向"，可选，默认"前向"）； 带有x和y的action_info.codices.pos（必需）。 - scroll：模式（可选，默认为“auto”）;action_info.direct(“向前”\|“向后”\|“向左”<br>\| "right" \| "up" \| "down"，可选，默认"forward";action_info.mote，非负 物理像素值（可选，默认为窗口高度的三分之一）;action_info.坐标 其中x1和y1是必需的，x2和y2是可选的。 - backpress：无参数。 - key: action_info.code，密钥的虚拟密钥代码，必须是有效的密钥代码 （必填项）。<br> 所有位置坐标都是相对于窗口的，以物理像素（px）为单位。如果需要 字段缺失或值超出其有效范围， 返回RKUI_ERROR_CODE_PARAM_INVALID。<br> 这个函数是线程安全的，可以从任何线程调用，不会阻塞调用方，并且是 而不是async-signal-safe。 |
 | [ArkUI_ErrorCode OH_ArkUI_NativeModule_UIEventInjectCompositeCommand(ArkUI_ContextHandle uiContext, uint32_t uniqueId, const OH_ArkUI_NativeModule_UIJsonWrapper \*command, OH_ArkUI_NativeModule_UIEventInjectionCallback callback, void \*userData)](#oh_arkui_nativemodule_uieventinjectcompositecommand) | - | 向目标UI节点异步注入控制命令。<br> 本接口不提供取消操作或固定的完成超时，完成依赖UI线程的任务处理。 调用方等待超时不会取消已受理请求。 实例销毁不会取消已受理请求的完成回调。 |
 
 ## 枚举类型说明
@@ -98,7 +98,7 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIEventInjectRelaxedInteraction(ArkUI_Cont
 "down"，可选，默认"forward";action_info.mote，非负 物理像素值（可选，默认为窗口高度的三分之一）;action_info.坐标 其中x1和y1是必需的，x2和y2是可选的。
 
 - backpress：无参数。
-- key: action_info.code，密钥的虚拟密钥代码，必须是有效的密钥代码 （必填项）。<br> 所有位置坐标都是相对于窗口的，以物理像素（px）为单位。如果需要 字段缺失或值超出其有效范围， 返回RKUI_ERROR_CODE_PARAM_INVALID。<br> 这个函数是线程安全的，可以从任何线程调用，不会阻塞调用者，并且是 而不是async-signal-safe。
+- key: action_info.code，密钥的虚拟密钥代码，必须是有效的密钥代码 （必填项）。<br> 所有位置坐标都是相对于窗口的，以物理像素（px）为单位。如果需要 字段缺失或值超出其有效范围， 返回RKUI_ERROR_CODE_PARAM_INVALID。<br> 这个函数是线程安全的，可以从任何线程调用，不会阻塞调用方，并且是 而不是async-signal-safe。
 
 <!--Device-ArkUI_ErrorCode OH_ArkUI_NativeModule_UIEventInjectRelaxedInteraction(ArkUI_ContextHandle uiContext, const OH_ArkUI_NativeModule_UIJsonWrapper *command, OH_ArkUI_NativeModule_UIEventInjectionCallback callback, void *userData)--><!--Device-ArkUI_ErrorCode OH_ArkUI_NativeModule_UIEventInjectRelaxedInteraction(ArkUI_ContextHandle uiContext, const OH_ArkUI_NativeModule_UIJsonWrapper *command, OH_ArkUI_NativeModule_UIEventInjectionCallback callback, void *userData)-End-->
 
@@ -110,10 +110,10 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIEventInjectRelaxedInteraction(ArkUI_Cont
 
 | 参数项 | 描述 |
 | -- | -- |
-| [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) uiContext | 【in】指向UI实例的指针。不能为空。 |
-| [const OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md) \*command | 【in】配置的JSON命令。它不能为空，并且必须对 呼叫的持续时间。被调用方不保留。 |
-| [OH_ArkUI_NativeModule_UIEventInjectionCallback](capi-ui-event-injection-h.md#oh_arkui_nativemodule_uieventinjectioncallback) callback | 【in】可选回调，当注入的命令执行完成时调用一次。 可以为空。 |
-| void \*userData | 【in】传递给回调的自定义用户数据。可以为空。框架做了 而不是取得它的所有权；调用者必须保持它有效，直到回调完成。 |
+| [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) uiContext | 【in】指向UI实例的指针。不能为NULL。 |
+| [const OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md) \*command | 【in】配置的JSON命令。它不能为NULL，并且必须对 呼叫的持续时间。被调用方不保留。 |
+| [OH_ArkUI_NativeModule_UIEventInjectionCallback](capi-ui-event-injection-h.md#oh_arkui_nativemodule_uieventinjectioncallback) callback | 【in】可选回调，当注入的命令执行完成时调用一次。 可以为NULL。 |
+| void \*userData | 【in】传递给回调的自定义用户数据。可以为NULL。框架做了 而不是取得它的所有权；调用方必须保持它有效，直到回调完成。 |
 
 **返回值：**
 

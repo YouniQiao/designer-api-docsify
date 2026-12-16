@@ -33,8 +33,8 @@ ArkUI提供的Native侧Node类型接口集合。<br> Node模块相关接口需�
 | -- | -- |
 | [ArkUI_NodeHandle (\*createNode)(ArkUI_NodeType type)](#createnode) | 基于[ArkUI_NodeType](capi-native-node-h.md#arkui_nodetype)生成对应的组件并返回组件对象指针。 |
 | [void (\*disposeNode)(ArkUI_NodeHandle node)](#disposenode) | 销毁组件指针指向的组件对象。在非主线程调用时需要注意待销毁组件对象的生命周期，生命周期管理不当有可能导致应用崩溃，因此不建议在非主线程上调用本接口。 |
-| [int32_t (\*addChild)(ArkUI_NodeHandle parent, ArkUI_NodeHandle child)](#addchild) | 将组件挂载到某个父节点之下。本接口属于节点操作接口，不建议在非主线程上调用。 |
-| [int32_t (\*removeChild)(ArkUI_NodeHandle parent, ArkUI_NodeHandle child)](#removechild) | 将组件从父节点中移除。本接口属于节点操作接口，不建议在非主线程上调用。 |
+| [int32_t (\*addChild)(ArkUI_NodeHandle parent, ArkUI_NodeHandle child)](#addchild) | 将组件挂载到某个父节点之下。本接口属于节点操作接口，不建议在非主线程上调用。如果组件在调用接口前已有父节点，本接口会将组件再次挂载到新父节点下，导致节点树混乱，不建议在此场景下使用此接口。 |
+| [int32_t (\*removeChild)(ArkUI_NodeHandle parent, ArkUI_NodeHandle child)](#removechild) | 将组件从父节点中移除。本接口属于节点操作接口，不建议在非主线程上调用。如果组件并不是父节点的子节点，调用本接口不会生效，不建议在此场景下使用此接口。 |
 | [int32_t (\*insertChildAfter)(ArkUI_NodeHandle parent, ArkUI_NodeHandle child, ArkUI_NodeHandle sibling)](#insertchildafter) | 将组件挂载到某个父节点之下，挂载位置在<b>sibling</b>节点之后。本接口属于节点操作接口，不建议在非主线程上调用。 |
 | [int32_t (\*insertChildBefore)(ArkUI_NodeHandle parent, ArkUI_NodeHandle child, ArkUI_NodeHandle sibling)](#insertchildbefore) | 将组件挂载到某个父节点之下，挂载位置在<b>sibling</b>节点之前。本接口属于节点操作接口，不建议在非主线程上调用。 |
 | [int32_t (\*insertChildAt)(ArkUI_NodeHandle parent, ArkUI_NodeHandle child, int32_t position)](#insertchildat) | 将组件挂载到某个父节点之下，挂载位置由<b>position</b>指定。本接口属于节点操作接口，不建议在非主线程上调用。 |
@@ -128,7 +128,7 @@ int32_t (*addChild)(ArkUI_NodeHandle parent, ArkUI_NodeHandle child)
 
 **描述：**
 
-将组件挂载到某个父节点之下。本接口属于节点操作接口，不建议在非主线程上调用。
+将组件挂载到某个父节点之下。本接口属于节点操作接口，不建议在非主线程上调用。如果组件在调用接口前已有父节点，本接口会将组件再次挂载到新父节点下，导致节点树混乱，不建议在此场景下使用此接口。
 
 <!--Device-int32_t (*addChild)(ArkUI_NodeHandle parent, ArkUI_NodeHandle child)--><!--Device-int32_t (*addChild)(ArkUI_NodeHandle parent, ArkUI_NodeHandle child)-End-->
 
@@ -155,7 +155,7 @@ int32_t (*removeChild)(ArkUI_NodeHandle parent, ArkUI_NodeHandle child)
 
 **描述：**
 
-将组件从父节点中移除。本接口属于节点操作接口，不建议在非主线程上调用。
+将组件从父节点中移除。本接口属于节点操作接口，不建议在非主线程上调用。如果组件并不是父节点的子节点，调用本接口不会生效，不建议在此场景下使用此接口。
 
 <!--Device-int32_t (*removeChild)(ArkUI_NodeHandle parent, ArkUI_NodeHandle child)--><!--Device-int32_t (*removeChild)(ArkUI_NodeHandle parent, ArkUI_NodeHandle child)-End-->
 

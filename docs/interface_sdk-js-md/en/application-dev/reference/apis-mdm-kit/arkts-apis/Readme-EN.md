@@ -632,6 +632,7 @@
   - [addDisallowedUninstallApps](arkts-mdm-virtualmanager-adddisalloweduninstallapps-f.md)
   - [getDisallowedRunningApps](arkts-mdm-virtualmanager-getdisallowedrunningapps-f.md)
   - [getDisallowedUninstallApps](arkts-mdm-virtualmanager-getdisalloweduninstallapps-f.md)
+  - [installVirtualApp](arkts-mdm-virtualmanager-installvirtualapp-f.md)
   - [removeDisallowedRunningApps](arkts-mdm-virtualmanager-removedisallowedrunningapps-f.md)
   - [removeDisallowedUninstallApps](arkts-mdm-virtualmanager-removedisalloweduninstallapps-f.md)
 - [@ohos.enterprise.wifiManager(Wi-Fi Management)](arkts-mdm-enterprise-wifimanager.md)

@@ -45,4 +45,4 @@ function uninstallFont(fullName: string): Promise<void>
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-设备管理器权限不够) | The administrator application does not have permission to manage the device. |
 | [9200012](../errorcode-enterpriseDeviceManager.md#9200012-参数校验失败) | Parameter verification failed. |
 | [9200016](../errorcode-enterpriseDeviceManager.md#9200016-服务超时) | Service timeout. |
-| 9201064 | Font to uninstall does not exist. |
+| [9201064](../errorcode-enterpriseDeviceManager.md#9201064-卸载的字体不存在) | Font to uninstall does not exist. |

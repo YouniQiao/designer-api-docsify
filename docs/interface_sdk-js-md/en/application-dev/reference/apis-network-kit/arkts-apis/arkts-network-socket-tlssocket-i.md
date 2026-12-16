@@ -281,9 +281,9 @@ Sets up a **TLSSocket** connection, and creates and initializes a TLS session af
 | [2301211](../errorcode-net-socket.md#2301211-failed-to-receive-messages-via-socks5) | Socks5 failed to receive the message.<br>**Applicable version:** 18 and later |
 | [2301212](../errorcode-net-socket.md#2301212-failed-to-serialize-messages-for-socks5) | Socks5 serialization error.<br>**Applicable version:** 18 and later |
 | [2301213](../errorcode-net-socket.md#2301213-failed-to-deserialize-messages-for-socks5) | Socks5 deserialization error.<br>**Applicable version:** 18 and later |
-| 2303604 | Certificate alias not found or the certificate is unavailable.<br>**Applicable version:** 26.1.0 and later |
-| 2303605 | Certificate manager service error.<br>**Applicable version:** 26.1.0 and later |
-| 2303606 | Access to the private key of the alias is denied.<br>**Applicable version:** 26.1.0 and later |
+| [2303604](../errorcode-net-socket.md#2303604-certificate-key-alias-does-not-exist-or-certificate-unavailable) | Certificate alias not found or the certificate is unavailable.<br>**Applicable version:** 26.1.0 and later |
+| [2303605](../errorcode-net-socket.md#2303605-certificate-management-service-exception) | Certificate manager service error.<br>**Applicable version:** 26.1.0 and later |
+| [2303606](../errorcode-net-socket.md#2303606-no-permission-to-use-the-private-key-corresponding-to-the-alias) | Access to the private key of the alias is denied.<br>**Applicable version:** 26.1.0 and later |
 
 **Examples**
 
@@ -498,9 +498,9 @@ Sets up a **TLSSocket** connection, and creates and initializes a TLS session af
 | [2301211](../errorcode-net-socket.md#2301211-failed-to-receive-messages-via-socks5) | Socks5 failed to receive the message.<br>**Applicable version:** 18 and later |
 | [2301212](../errorcode-net-socket.md#2301212-failed-to-serialize-messages-for-socks5) | Socks5 serialization error.<br>**Applicable version:** 18 and later |
 | [2301213](../errorcode-net-socket.md#2301213-failed-to-deserialize-messages-for-socks5) | Socks5 deserialization error.<br>**Applicable version:** 18 and later |
-| 2303604 | Certificate alias not found or the certificate is unavailable.<br>**Applicable version:** 26.1.0 and later |
-| 2303605 | Certificate manager service error.<br>**Applicable version:** 26.1.0 and later |
-| 2303606 | Access to the private key of the alias is denied.<br>**Applicable version:** 26.1.0 and later |
+| [2303604](../errorcode-net-socket.md#2303604-certificate-key-alias-does-not-exist-or-certificate-unavailable) | Certificate alias not found or the certificate is unavailable.<br>**Applicable version:** 26.1.0 and later |
+| [2303605](../errorcode-net-socket.md#2303605-certificate-management-service-exception) | Certificate manager service error.<br>**Applicable version:** 26.1.0 and later |
+| [2303606](../errorcode-net-socket.md#2303606-no-permission-to-use-the-private-key-corresponding-to-the-alias) | Access to the private key of the alias is denied.<br>**Applicable version:** 26.1.0 and later |
 
 **Examples**
 

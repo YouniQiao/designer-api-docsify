@@ -68,7 +68,7 @@ Provides type definitions for <b>NativeNode</b> APIs.
 | [int32_t OH_ArkUI_NodeEvent_SetReturnNumberValue(ArkUI_NodeEvent\* event, ArkUI_NumberValue\* value, int32_t size)](#oh_arkui_nodeevent_setreturnnumbervalue) | - | 设置组件回调事件的返回值。 |
 | [ArkUI_TouchTestInfo\* OH_ArkUI_NodeEvent_GetTouchTestInfo(ArkUI_NodeEvent\* nodeEvent)](#oh_arkui_nodeevent_gettouchtestinfo) | - | 获取组件事件中的触摸测试信息。 |
 | [OH_ArkUI_TextEditorChangeEvent\* OH_ArkUI_NodeEvent_GetTextEditorOnWillChangeEvent(ArkUI_NodeEvent\* event)](#oh_arkui_nodeevent_gettexteditoronwillchangeevent) | - | 获取组件事件中的TextEditor组件文本内容变化数据。 |
-| [ArkUI_NodeAdapterHandle OH_ArkUI_NodeAdapter_Create()](#oh_arkui_nodeadapter_create) | - | Creates a component adapter. |
+| [ArkUI_NodeAdapterHandle OH_ArkUI_NodeAdapter_Create(void)](#oh_arkui_nodeadapter_create) | - | Creates a component adapter. |
 | [void OH_ArkUI_NodeAdapter_Dispose(ArkUI_NodeAdapterHandle handle)](#oh_arkui_nodeadapter_dispose) | - | Destroys a component adapter. |
 | [int32_t OH_ArkUI_NodeAdapter_SetTotalNodeCount(ArkUI_NodeAdapterHandle handle, uint32_t size)](#oh_arkui_nodeadapter_settotalnodecount) | - | 设置Adapter中的元素总数。 |
 | [uint32_t OH_ArkUI_NodeAdapter_GetTotalNodeCount(ArkUI_NodeAdapterHandle handle)](#oh_arkui_nodeadapter_gettotalnodecount) | - | Obtains the total number of elements in the specified adapter. |
@@ -761,14 +761,14 @@ OH_ArkUI_TextEditorChangeEvent* OH_ArkUI_NodeEvent_GetTextEditorOnWillChangeEven
 ### OH_ArkUI_NodeAdapter_Create()
 
 ```c
-ArkUI_NodeAdapterHandle OH_ArkUI_NodeAdapter_Create()
+ArkUI_NodeAdapterHandle OH_ArkUI_NodeAdapter_Create(void)
 ```
 
 **描述：**
 
 Creates a component adapter.
 
-<!--Device-ArkUI_NodeAdapterHandle OH_ArkUI_NodeAdapter_Create()--><!--Device-ArkUI_NodeAdapterHandle OH_ArkUI_NodeAdapter_Create()-End-->
+<!--Device-ArkUI_NodeAdapterHandle OH_ArkUI_NodeAdapter_Create(void)--><!--Device-ArkUI_NodeAdapterHandle OH_ArkUI_NodeAdapter_Create(void)-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 

@@ -557,10 +557,10 @@ Starts the WebSocketServer service based on the specified **config**. This API u
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [2302002](../errorcode-net-webSocket.md#2302002-websocket-certificate-does-not-exist) | Websocket certificate file does not exist. |
-| [2302004](../errorcode-net-webSocket.md#2302004-listening-failed-on-the-specified-nic) | Can't listen on the given NIC. |
-| [2302005](../errorcode-net-webSocket.md#2302005-listening-failed-on-the-specified-port) | Can't listen on the given Port. |
+| [2302004](../errorcode-net-webSocket.md#2302004-websocketserver-listening-failed-on-the-specified-nic) | Can't listen on the given NIC. |
+| [2302005](../errorcode-net-webSocket.md#2302005-websocketserver-listening-failed-on-the-specified-port) | Can't listen on the given Port. |
 | [2302999](../errorcode-net-webSocket.md#2302999-internal-error) | Websocket other unknown error. |
-| [2302007](../errorcode-net-webSocket.md#2302007-listening-port-already-occupied) | Websocket port already occupied.<br>**Applicable version:** 24 and later |
+| [2302007](../errorcode-net-webSocket.md#2302007-websocketserver-listening-port-has-been-occupied) | Websocket port already occupied.<br>**Applicable version:** 24 and later |
 
 **Examples**
 

@@ -1349,6 +1349,30 @@ Callback for USB device added events. Called when a USB device is added to the d
 | --- | --- | --- | --- |
 | usbDeviceInfo | [common.UsbDeviceInfo](arkts-mdm-common-usbdeviceinfo-i.md) | Yes | USB device information, including bus number, device address, serial number, vendor ID, product ID, and other device attributes. |
 
+## onVirtualAppInstallResult
+
+```TypeScript
+onVirtualAppInstallResult(bundleName: string, accountId: number, result: common.InstallationResult): void
+```
+
+Callback of the result of installing an application on a virtual device by using the [virtualManager.installVirtualApp](arkts-mdm-virtualmanager-installvirtualapp-f.md) interface. The callback contains the application package name, installation user, and installation result.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-EnterpriseAdminExtensionAbility-onVirtualAppInstallResult(bundleName: string, accountId: number, result: common.InstallationResult): void--><!--Device-EnterpriseAdminExtensionAbility-onVirtualAppInstallResult(bundleName: string, accountId: number, result: common.InstallationResult): void-End-->
+
+**System capability:** SystemCapability.Customization.EnterpriseDeviceManager
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| bundleName | string | Yes | Application package name. |
+| accountId | number | Yes | Application installation user. |
+| result | [common.InstallationResult](arkts-mdm-common-installationresult-i.md) | Yes | Installation result: indicates the installation status of the application, including the installation success or failure. |
+
 ## context
 
 ```TypeScript

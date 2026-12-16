@@ -126,7 +126,7 @@ This interface is used to obtain the face identifier on the cover of a portrait 
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;string&gt; | Promise object. Tag_id is returned for portrait albums, group_tag is returned for photo albums, and an empty character string is returned for photo albums. <br>From API version 26.1.0, tag_id is returned for pet albums, and group_tag is returned for person and pet photo albums and pet and pet photo albums. |
+| Promise&lt;string&gt; | Promise object. Group_tag is returned for portrait albums and photo albums. If group_tag is not found, an empty character string is returned. <br>From API version 26.1.0, group_tag is returned for pet albums, group_tag is returned for person and pet photo albums, and group_tag is returned for pet and pet photo albums. |
 
 **Error codes:**
 

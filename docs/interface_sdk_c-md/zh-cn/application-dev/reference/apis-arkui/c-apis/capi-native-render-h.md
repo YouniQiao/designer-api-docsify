@@ -36,7 +36,7 @@
 | [ArkUI_CommandPath](capi-arkui-rendernodeutils-arkui-commandpath.md) | ArkUI_CommandPathOption | 定义自定义绘制路径配置项，用于为渲染节点创建基于路径的遮罩或裁剪效果。 |
 | [ArkUI_RenderNodeMaskOption](capi-arkui-rendernodeutils-arkui-rendernodemaskoption.md) | ArkUI_RenderNodeMaskOption | 定义节点遮罩配置项。 |
 | [ArkUI_RenderNodeClipOption](capi-arkui-rendernodeutils-arkui-rendernodeclipoption.md) | ArkUI_RenderNodeClipOption | 定义节点裁剪配置项。 |
-| [ArkUI_RenderBlurStyleOption](capi-arkui-rendernodeutils-arkui-renderblurstyleoption.md) | ArkUI_RenderBlurStyleOption | 定义模糊样式结构体。 |
+| [ArkUI_RenderBlurStyleOption](capi-arkui-rendernodeutils-arkui-renderblurstyleoption.md) | ArkUI_RenderBlurStyleOption | 定义模糊样式配置项。 |
 
 ### 函数
 
@@ -65,7 +65,7 @@
 | [int32_t OH_ArkUI_RenderNodeUtils_GetFirstChild(ArkUI_RenderNodeHandle node, ArkUI_RenderNodeHandle\* child)](#oh_arkui_rendernodeutils_getfirstchild) | 获取指定渲染节点的第一个子节点。 |
 | [int32_t OH_ArkUI_RenderNodeUtils_GetNextSibling(ArkUI_RenderNodeHandle node, ArkUI_RenderNodeHandle\* sibling)](#oh_arkui_rendernodeutils_getnextsibling) | 获取指定节点的下一个兄弟节点。 |
 | [int32_t OH_ArkUI_RenderNodeUtils_GetPreviousSibling(ArkUI_RenderNodeHandle node, ArkUI_RenderNodeHandle\* sibling)](#oh_arkui_rendernodeutils_getprevioussibling) | 获取指定节点的上一个兄弟节点。 |
-| [int32_t OH_ArkUI_RenderNodeUtils_GetChildren(ArkUI_RenderNodeHandle node, ArkUI_RenderNodeHandle\*\* children, int32_t\* count)](#oh_arkui_rendernodeutils_getchildren) | 获取父渲染节点的所有子渲染节点，调用者负责释放返回的子节点数组。 |
+| [int32_t OH_ArkUI_RenderNodeUtils_GetChildren(ArkUI_RenderNodeHandle node, ArkUI_RenderNodeHandle\*\* children, int32_t\* count)](#oh_arkui_rendernodeutils_getchildren) | 获取父渲染节点的所有子渲染节点，调用方负责释放返回的子节点数组。 |
 | [int32_t OH_ArkUI_RenderNodeUtils_GetChildrenCount(ArkUI_RenderNodeHandle node, int32_t\* count)](#oh_arkui_rendernodeutils_getchildrencount) | 获取指定渲染节点的子渲染节点数量。 |
 | [int32_t OH_ArkUI_RenderNodeUtils_SetBackgroundColor(ArkUI_RenderNodeHandle node, uint32_t color)](#oh_arkui_rendernodeutils_setbackgroundcolor) | 为渲染节点设置背景颜色。 |
 | [int32_t OH_ArkUI_RenderNodeUtils_GetBackgroundColor(ArkUI_RenderNodeHandle node, uint32_t\* color)](#oh_arkui_rendernodeutils_getbackgroundcolor) | 获取渲染节点的背景颜色。 |
@@ -846,7 +846,7 @@ int32_t OH_ArkUI_RenderNodeUtils_GetChildren(ArkUI_RenderNodeHandle node, ArkUI_
 
 **描述：**
 
-获取父渲染节点的所有子渲染节点，调用者负责释放返回的子节点数组。
+获取父渲染节点的所有子渲染节点，调用方负责释放返回的子节点数组。
 
 <!--Device-int32_t OH_ArkUI_RenderNodeUtils_GetChildren(ArkUI_RenderNodeHandle node, ArkUI_RenderNodeHandle** children, int32_t* count)--><!--Device-int32_t OH_ArkUI_RenderNodeUtils_GetChildren(ArkUI_RenderNodeHandle node, ArkUI_RenderNodeHandle** children, int32_t* count)-End-->
 

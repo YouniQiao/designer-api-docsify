@@ -100,7 +100,7 @@ rotation?: number
 url: string
 ```
 
-视频输出URL：fd://xx&nbsp;(fd&nbsp;number)<br>![](../../../reference/apis-media-kit/figures/image_url.png)
+视频输出URL：fd://xx&nbsp;(fd&nbsp;number)<br>![](../../../reference/apis-media-kit/figures/image-url.png)
 
 **类型：** string
 

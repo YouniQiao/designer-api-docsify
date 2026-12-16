@@ -12,7 +12,7 @@ import { linkEnhance } from '@kit.DistributedServiceKit';
 function createConnection(deviceId: string, name: string): Connection
 ```
 
-Creates a **Connection** object on the device that functions as the client. After the **Connection** object is created, subscribe to **on('connectResult')** and call **connect()** to initiate a connection request to the server. After the connection is successful, call **sendData()** to send data. If the connection is not required, call **close()** to destroy the **Connection** object to release resources.
+Creates a **Connection** object on the device that functions as the client. After the **Connection** object is created, subscribe to the **connectResult** event and call **connect()** to initiate a connection request to the server. After the connection is successful, call **sendData()** to send data. If the connection is not required, call **close()** to destroy the **Connection** object to release resources.
 
 **Since:** 20
 

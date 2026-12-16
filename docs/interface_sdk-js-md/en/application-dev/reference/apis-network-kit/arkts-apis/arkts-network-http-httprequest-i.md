@@ -915,7 +915,7 @@ Initiates an HTTP network request to a given URL. This API uses an asynchronous 
 | [2300999](../errorcode-net-http.md#2300999-internal-error) | Internal error. |
 | [2300998](../errorcode-net-http.md#2300998-domain-access-denied) | It is not allowed to access this domain.<br>**Applicable version:** 12 and later |
 | [2300997](../errorcode-net-http.md#2300997-plaintext-http-access-intercepted) | Cleartext traffic not permitted.<br>**Applicable version:** 18 and later |
-| 2300996 | The request was intercepted by the HTTP global interceptor.<br>**Applicable version:** 26.0.0 and later |
+| [2300996](../errorcode-net-http.md#2300996-request-intercepted-by-the-global-http-interceptor) | The request was intercepted by the HTTP global interceptor.<br>**Applicable version:** 26.0.0 and later |
 
 **Examples**
 
@@ -1035,7 +1035,7 @@ Initiates an HTTP network request to a given URL with the specified options. Thi
 | [2300999](../errorcode-net-http.md#2300999-internal-error) | Internal error. |
 | [2300998](../errorcode-net-http.md#2300998-domain-access-denied) | It is not allowed to access this domain.<br>**Applicable version:** 12 and later |
 | [2300997](../errorcode-net-http.md#2300997-plaintext-http-access-intercepted) | Cleartext traffic not permitted.<br>**Applicable version:** 18 and later |
-| 2300996 | The request was intercepted by the HTTP global interceptor.<br>**Applicable version:** 26.0.0 and later |
+| [2300996](../errorcode-net-http.md#2300996-request-intercepted-by-the-global-http-interceptor) | The request was intercepted by the HTTP global interceptor.<br>**Applicable version:** 26.0.0 and later |
 
 **Examples**
 
@@ -1185,7 +1185,7 @@ Initiates an HTTP network request to a given URL. This API uses a promise to ret
 | [2300999](../errorcode-net-http.md#2300999-internal-error) | Internal error. |
 | [2300998](../errorcode-net-http.md#2300998-domain-access-denied) | It is not allowed to access this domain.<br>**Applicable version:** 12 and later |
 | [2300997](../errorcode-net-http.md#2300997-plaintext-http-access-intercepted) | Cleartext traffic not permitted.<br>**Applicable version:** 18 and later |
-| 2300996 | The request was intercepted by the HTTP global interceptor.<br>**Applicable version:** 26.0.0 and later |
+| [2300996](../errorcode-net-http.md#2300996-request-intercepted-by-the-global-http-interceptor) | The request was intercepted by the HTTP global interceptor.<br>**Applicable version:** 26.0.0 and later |
 
 **Examples**
 
@@ -1306,7 +1306,7 @@ Initiates an HTTP network request to a given URL and returns a streaming respons
 | [2300999](../errorcode-net-http.md#2300999-internal-error) | Internal error. |
 | [2300998](../errorcode-net-http.md#2300998-domain-access-denied) | It is not allowed to access this domain.<br>**Applicable version:** 12 and later |
 | [2300997](../errorcode-net-http.md#2300997-plaintext-http-access-intercepted) | Cleartext traffic not permitted.<br>**Applicable version:** 18 and later |
-| 2300996 | The request was intercepted by the HTTP global interceptor.<br>**Applicable version:** 26.0.0 and later |
+| [2300996](../errorcode-net-http.md#2300996-request-intercepted-by-the-global-http-interceptor) | The request was intercepted by the HTTP global interceptor.<br>**Applicable version:** 26.0.0 and later |
 
 **Examples**
 
@@ -1405,7 +1405,7 @@ Initiates an HTTP network request to a given URL with the specified options and 
 | [2300999](../errorcode-net-http.md#2300999-internal-error) | Internal error. |
 | [2300998](../errorcode-net-http.md#2300998-domain-access-denied) | It is not allowed to access this domain.<br>**Applicable version:** 12 and later |
 | [2300997](../errorcode-net-http.md#2300997-plaintext-http-access-intercepted) | Cleartext traffic not permitted.<br>**Applicable version:** 18 and later |
-| 2300996 | The request was intercepted by the HTTP global interceptor.<br>**Applicable version:** 26.0.0 and later |
+| [2300996](../errorcode-net-http.md#2300996-request-intercepted-by-the-global-http-interceptor) | The request was intercepted by the HTTP global interceptor.<br>**Applicable version:** 26.0.0 and later |
 
 **Examples**
 
@@ -1531,7 +1531,7 @@ Initiates an HTTP network request to a given URL and returns a streaming respons
 | [2300999](../errorcode-net-http.md#2300999-internal-error) | Internal error. |
 | [2300998](../errorcode-net-http.md#2300998-domain-access-denied) | It is not allowed to access this domain.<br>**Applicable version:** 12 and later |
 | [2300997](../errorcode-net-http.md#2300997-plaintext-http-access-intercepted) | Cleartext traffic not permitted.<br>**Applicable version:** 18 and later |
-| 2300996 | The request was intercepted by the HTTP global interceptor.<br>**Applicable version:** 26.0.0 and later |
+| [2300996](../errorcode-net-http.md#2300996-request-intercepted-by-the-global-http-interceptor) | The request was intercepted by the HTTP global interceptor.<br>**Applicable version:** 26.0.0 and later |
 
 **Examples**
 
@@ -1656,7 +1656,7 @@ Initiates an HTTP network request based on the URL and related configuration opt
 | [2300077](../errorcode-net-http.md#2300077-no-ssl-ca-certificate-or-access-permission) | The SSL CA certificate does not exist or is inaccessible. |
 | [2300078](../errorcode-net-http.md#2300078-url-requested-file-not-found) | Remote file not found. |
 | [2300094](../errorcode-net-http.md#2300094-identity-verification-failed) | Authentication error. |
-| 2300996 | The request was intercepted by the HTTP global interceptor. |
+| [2300996](../errorcode-net-http.md#2300996-request-intercepted-by-the-global-http-interceptor) | The request was intercepted by the HTTP global interceptor. |
 | [2300997](../errorcode-net-http.md#2300997-plaintext-http-access-intercepted) | Cleartext traffic not permitted. |
 | [2300998](../errorcode-net-http.md#2300998-domain-access-denied) | It is not allowed to access this domain. |
 | [2300999](../errorcode-net-http.md#2300999-internal-error) | Internal error. |

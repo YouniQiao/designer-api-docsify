@@ -27,7 +27,7 @@ import { UiComponent, UiDriver, BY, By } from '@kit.TestKit';
 once(type: 'toastShow', callback: Callback<UIElementInfo>): void
 ```
 
-开始监听toast控件出现的事件，使用callback的形式返回结果。
+开始监听toast控件出现的事件，首次监听到toast控件出现事件时触发一次callback回调。
 
 **起始版本：** 10
 
@@ -43,8 +43,8 @@ once(type: 'toastShow', callback: Callback<UIElementInfo>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'toastShow' | 是 | 订阅的事件类型，取值为'toastShow'。 |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[UIElementInfo](arkts-test-uitest-uielementinfo-i.md)&gt; | 是 | 事件发生时执行的回调函数。 |
+| type | 'toastShow' | 是 | 订阅的事件类型，支持的事件为'toastShow'。当监听到toast控件出现时，触发该事件。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[UIElementInfo](arkts-test-uitest-uielementinfo-i.md)&gt; | 是 | 事件发生时执行的回调函数，返回事件的相关信息。 |
 
 **错误码：**
 
@@ -80,7 +80,7 @@ async function demo() {
 once(type: 'dialogShow', callback: Callback<UIElementInfo>): void
 ```
 
-开始监听dialog控件出现的事件，使用callback的形式返回结果。
+开始监听dialog控件出现的事件，首次监听到dialog控件出现事件时触发一次callback回调。
 
 **起始版本：** 10
 
@@ -96,8 +96,8 @@ once(type: 'dialogShow', callback: Callback<UIElementInfo>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'dialogShow' | 是 | 订阅的事件类型，取值为'dialogShow'。 |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[UIElementInfo](arkts-test-uitest-uielementinfo-i.md)&gt; | 是 | 事件发生时执行的回调函数。 |
+| type | 'dialogShow' | 是 | 订阅的事件类型，支持的事件为'dialogShow'。当监听到dialog控件出现时，触发该事件。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[UIElementInfo](arkts-test-uitest-uielementinfo-i.md)&gt; | 是 | 事件发生时执行的回调函数，返回事件的相关信息。 |
 
 **错误码：**
 

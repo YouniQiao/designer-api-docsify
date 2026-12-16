@@ -31,7 +31,7 @@ ArkWeb_WebMessageAPI是Web消息相关Native API结构体。该结构体提供�
 
 | 名称 | 描述 |
 | -- | -- |
-| [ArkWeb_WebMessagePtr (\*createWebMessage)()](#createwebmessage) | 创建消息。用于在Native代码与HTML页面之间进行postMessage通信前，创建待发送的消息对象。调用createWebMessage()后，必须在使用完毕后调用destroyWebMessage() 释放消息资源，未调用destroyWebMessage()会导致消息资源泄漏，影响系统内存管理。<br> @return 创建的消息结构体指针。 |
+| [ArkWeb_WebMessagePtr (\*createWebMessage)()](#createwebmessage) | 创建消息。用于在Native代码与HTML页面之间进行postMessage通信前，创建待发送的消息对象。调用createWebMessage()后，必须在使用完毕后调用destroyWebMessage() 释放消息资源，未调用destroyWebMessage()会导致消息资源泄漏，影响系统内存管理。 |
 | [void (\*destroyWebMessage)(ArkWeb_WebMessagePtr\* webMessage)](#destroywebmessage) | 销毁消息，并释放消息对象占用的内存。必须与createWebMessage()成对使用，在使用完消息后调用此方法释放资源。调用后webMessage指针将变为无效，不应再被使用。 |
 | [void (\*setType)(ArkWeb_WebMessagePtr webMessage, ArkWeb_WebMessageType type)](#settype) | 设置消息类型。 |
 | [ArkWeb_WebMessageType (\*getType)(ArkWeb_WebMessagePtr webMessage)](#gettype) | 获取消息类型。用于区分不同类型的通信消息，如文本消息、JSON消息、二进制消息等。 |
@@ -48,7 +48,7 @@ ArkWeb_WebMessagePtr (*createWebMessage)()
 
 **描述：**
 
-创建消息。用于在Native代码与HTML页面之间进行postMessage通信前，创建待发送的消息对象。调用createWebMessage()后，必须在使用完毕后调用destroyWebMessage() 释放消息资源，未调用destroyWebMessage()会导致消息资源泄漏，影响系统内存管理。<br> @return 创建的消息结构体指针。
+创建消息。用于在Native代码与HTML页面之间进行postMessage通信前，创建待发送的消息对象。调用createWebMessage()后，必须在使用完毕后调用destroyWebMessage() 释放消息资源，未调用destroyWebMessage()会导致消息资源泄漏，影响系统内存管理。
 
 <!--Device-ArkWeb_WebMessagePtr (*createWebMessage)()--><!--Device-ArkWeb_WebMessagePtr (*createWebMessage)()-End-->
 
@@ -93,7 +93,7 @@ void (*setType)(ArkWeb_WebMessagePtr webMessage, ArkWeb_WebMessageType type)
 | 参数项 | 描述 |
 | -- | -- |
 | [ArkWeb_WebMessagePtr](capi-web-arkweb-webmessage8h.md) webMessage | 消息结构体指针。 |
-| 消息的类型。 |  |
+| [ArkWeb_WebMessageType](capi-arkweb-type-h.md#arkweb_webmessagetype) type | 消息的类型。 |
 
 ### getType()
 

@@ -1354,6 +1354,30 @@ USB设备插入事件回调。当USB设备插入且系统已识别时触发此�
 | --- | --- | --- | --- |
 | usbDeviceInfo | [common.UsbDeviceInfo](arkts-mdm-common-usbdeviceinfo-i.md) | 是 | USB设备信息，包括总线编号、设备地址、序列号、厂商ID、产品ID及其他设备属性。 |
 
+## onVirtualAppInstallResult
+
+```TypeScript
+onVirtualAppInstallResult(bundleName: string, accountId: number, result: common.InstallationResult): void
+```
+
+使用接口[virtualManager.installVirtualApp](arkts-mdm-virtualmanager-installvirtualapp-f.md)在虚拟设备上安装应用的结果回调，回调中包含应用包名、应用安装所在用户和安装结果。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-EnterpriseAdminExtensionAbility-onVirtualAppInstallResult(bundleName: string, accountId: number, result: common.InstallationResult): void--><!--Device-EnterpriseAdminExtensionAbility-onVirtualAppInstallResult(bundleName: string, accountId: number, result: common.InstallationResult): void-End-->
+
+**系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| bundleName | string | 是 | 应用包名。 |
+| accountId | number | 是 | 应用安装所在用户。 |
+| result | [common.InstallationResult](arkts-mdm-common-installationresult-i.md) | 是 | 安装结果，表示应用的安装状态，包含安装成功或失败的状态信息。 |
+
 ## context
 
 ```TypeScript

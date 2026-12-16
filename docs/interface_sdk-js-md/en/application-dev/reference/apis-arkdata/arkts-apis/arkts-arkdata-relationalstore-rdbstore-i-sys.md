@@ -64,7 +64,7 @@ Cleans dirty data deleted in the cross-device sync. If a cursor is specified, da
 | [14800015](../errorcode-data-rdb.md#14800015-rdb-store-not-respond) | The database does not respond. |
 | [14800021](../errorcode-data-rdb.md#14800021-sqlite-generic-error) | SQLite: Generic error. |
 | [14800024](../errorcode-data-rdb.md#14800024-sqlite-database-file-locked) | SQLite: The database file is locked. |
-| 14800043 | The database does not support this scenario. Possible causes: 1. The database type is not supported;2. The table type is not supported;         3. This is a read-only database. |
+| [14800043](../errorcode-data-rdb.md#14800043-the-database-does-not-support-this-scenario) | The database does not support this scenario. Possible causes: 1. The database type is not supported;2. The table type is not supported;         3. This is a read-only database. |
 
 ## cloudSync
 
@@ -596,7 +596,7 @@ Requests full data donation for specified distributed tables.
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [14800001](../errorcode-data-rdb.md#14800001-invalid-parameter) | Invalid arguments. Parameter out of range or empty table list. |
 | [14800014](../errorcode-data-rdb.md#14800014-target-instance-closed) | The target instance is already closed. |
-| 14800043 | The database does not support this scenario. |
+| [14800043](../errorcode-data-rdb.md#14800043-the-database-does-not-support-this-scenario) | The database does not support this scenario. |
 
 ## restore
 
@@ -685,8 +685,8 @@ Remove distributed table remote data.
 | [14800014](../errorcode-data-rdb.md#14800014-target-instance-closed) | The target instance is already closed. |
 | [14800021](../errorcode-data-rdb.md#14800021-sqlite-generic-error) | SQLite: Generic error. |
 | [14800024](../errorcode-data-rdb.md#14800024-sqlite-database-file-locked) | SQLite: The database file is locked. |
-| 14800042 | The database does not exist. Possible causes: 1. The database is deleted; <br>2. The database is not created. |
-| 14800043 | The database does not support this scenario. Possible causes: 1. The database type is not supported;2. The table type is not supported;         3. This is a read-only database. |
+| [14800042](../errorcode-data-rdb.md#14800042-database-does-not-exist) | The database does not exist. Possible causes: 1. The database is deleted; <br>2. The database is not created. |
+| [14800043](../errorcode-data-rdb.md#14800043-the-database-does-not-support-this-scenario) | The database does not support this scenario. Possible causes: 1. The database type is not supported;2. The table type is not supported;         3. This is a read-only database. |
 
 ## unlockCloudContainer
 
@@ -874,4 +874,4 @@ Update distributed table log.
 | [14800015](../errorcode-data-rdb.md#14800015-rdb-store-not-respond) | The database does not respond. |
 | [14800021](../errorcode-data-rdb.md#14800021-sqlite-generic-error) | SQLite: Generic error. |
 | [14800024](../errorcode-data-rdb.md#14800024-sqlite-database-file-locked) | SQLite: The database file is locked. |
-| 14800043 | The database does not support this scenario. Possible causes: 1. The database type is not supported;2. The table type is not supported;         3. This is a read-only database. |
+| [14800043](../errorcode-data-rdb.md#14800043-the-database-does-not-support-this-scenario) | The database does not support this scenario. Possible causes: 1. The database type is not supported;2. The table type is not supported;         3. This is a read-only database. |

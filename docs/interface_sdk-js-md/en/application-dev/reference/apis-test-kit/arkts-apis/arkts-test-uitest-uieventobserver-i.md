@@ -27,7 +27,7 @@ import { UiComponent, UiDriver, BY, By } from '@kit.TestKit';
 once(type: 'toastShow', callback: Callback<UIElementInfo>): void
 ```
 
-Subscribes to events of the toast component. This API uses a callback to return the result.
+Starts listening for a toast show event. This API triggers a callback only once when the first toast show event is detected.
 
 **Since:** 10
 
@@ -43,8 +43,8 @@ Subscribes to events of the toast component. This API uses a callback to return 
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'toastShow' | Yes | Event type. The value is fixed at **'toastShow'**. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[UIElementInfo](arkts-test-uitest-uielementinfo-i.md)&gt; | Yes | Callback used to return the result. |
+| type | 'toastShow' | Yes | Type of the event to subscribe to, which can be **toastShow**. This event is triggered when a toast is displayed. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[UIElementInfo](arkts-test-uitest-uielementinfo-i.md)&gt; | Yes | Callback triggered to return event information when an event occurs. |
 
 **Error codes:**
 
@@ -80,7 +80,7 @@ async function demo() {
 once(type: 'dialogShow', callback: Callback<UIElementInfo>): void
 ```
 
-Subscribes to events of the dialog component. This API uses a callback to return the result.
+Starts listening for a dialog show event. This API triggers a callback only once when the first dialog show event is detected.
 
 **Since:** 10
 
@@ -96,8 +96,8 @@ Subscribes to events of the dialog component. This API uses a callback to return
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'dialogShow' | Yes | Event type. The value is fixed at **'dialogShow'**. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[UIElementInfo](arkts-test-uitest-uielementinfo-i.md)&gt; | Yes | Callback used to return the result. |
+| type | 'dialogShow' | Yes | Type of the event to subscribe to, which can be **dialogShow**. This event is triggered when a dialog is displayed. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[UIElementInfo](arkts-test-uitest-uielementinfo-i.md)&gt; | Yes | Callback triggered to return event information when an event occurs. |
 
 **Error codes:**
 

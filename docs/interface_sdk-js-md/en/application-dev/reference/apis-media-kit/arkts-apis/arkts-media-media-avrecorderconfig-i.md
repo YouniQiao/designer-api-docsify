@@ -110,7 +110,7 @@ Recording profile. This parameter is mandatory.<br>**Atomic service API**: This 
 url: string
 ```
 
-Recording output URL: fd://xx (fd number) ![](../../../reference/apis-media-kit/figures/image_url.png) This parameter is mandatory.
+Recording output URL: fd://xx (fd number) ![](../../../reference/apis-media-kit/figures/image-url.png) This parameter is mandatory.
 
 **Type:** string
 

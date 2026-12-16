@@ -284,7 +284,7 @@ Obtains the query statement of the **Query** object.
 
 | Type | Description |
 | --- | --- |
-| string | Query statement string constructed by the **Query** object, which can be used to view and debug the current query conditions. |
+| string | Query statement string constructed by the **Query** object, which can be used to view and debug the current query conditions. If the query statement exceeds 5120 bytes (Byte) in length, an empty string is returned. |
 
 **Examples**
 
