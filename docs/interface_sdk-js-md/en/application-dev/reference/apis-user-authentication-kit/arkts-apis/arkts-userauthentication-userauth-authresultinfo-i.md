@@ -88,7 +88,7 @@ Authentication result.
 token?: Uint8Array
 ```
 
-Token that has passed the user identity authentication.
+Indicates the credential that passes user identity authentication.
 
 **Type:** Uint8Array
 

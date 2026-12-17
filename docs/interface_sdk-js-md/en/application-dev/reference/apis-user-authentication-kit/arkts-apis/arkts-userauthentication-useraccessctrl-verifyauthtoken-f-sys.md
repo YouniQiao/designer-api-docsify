@@ -12,9 +12,7 @@ import { userAccessCtrl } from '@kit.UserAuthenticationKit';
 function verifyAuthToken(authToken: Uint8Array, allowableDuration: number): Promise<AuthToken>
 ```
 
-Verifies an authentication token. This API is used to verify the validity of an **AuthToken**, including the integrity and validity check. After the verification is successful, the detailed information about the parsed **AuthToken** is returned. This API uses a promise to return the result.
-
-The integrity check verifies the digital signature of the **AuthToken** to ensure that the token has not been tampered with. The validity check compares the issuance time of the **AuthToken** with the current time and determines whether the token is within the validity period based on the **allowableDuration** parameter.
+Verify the integrity and validity of the authentication token. Use Promise asynchronous callbacks. The system checks whether the token is tampered with by verifying the digital signature and determines whether the duration since the token was issued exceeds the limit based on allowableDuration. For timing authentication tokens, the system subtracts the wall clock time from the wall clock time during verification to obtain the duration since the issuance. Changing only the device time zone does not affect the duration, but changing the system time changes the calculated duration. For real-time authentication tokens, the system uses a monotonous clock from the time when the tokens are issued. Adjusting the system time does not affect the duration.
 
 **Since:** 18
 
@@ -30,8 +28,8 @@ The integrity check verifies the digital signature of the **AuthToken** to ensur
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| authToken | Uint8Array | Yes | Authentication token to be verified. The value contains a maximum of 1024 bytes and is returned after the user is authenticated. The token contains the credentials information for user authentication, which is used for subsequent security operation verification. |
-| allowableDuration | number | Yes | Authentication validity period. It indicates the maximum time interval for using the token from the time when the token is issued. The unit is millisecond. The value must be greater than 0 and less than or equal to 86400000 (24 hours). It is used to verify the validity of a token to prevent expired tokens from being used. |
+| authToken | Uint8Array | Yes | Authentication token to be verified. The maximum length is 1024 bytes, which is returned after the user is authenticated. The token contains credential information for user identity authentication, which is used for subsequent security operation verification. |
+| allowableDuration | number | Yes | Maximum interval between token issuance and verification, in milliseconds. Valid values are - 1 or an integer between 1 and 86400000(24 hours), inclusive. If this parameter is set to -1, the current verification is not restricted by the maximum duration. |
 
 **Return value:**
 

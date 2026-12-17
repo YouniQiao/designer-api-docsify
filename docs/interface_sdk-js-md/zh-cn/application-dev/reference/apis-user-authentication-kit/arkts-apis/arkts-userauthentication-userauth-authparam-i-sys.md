@@ -82,7 +82,7 @@ credentialIdList?: Uint8Array[]
 remoteAuthOptions?: RemoteAuthOptions
 ```
 
-远程认证选项，默认为undefined。不能与scheduledAuthTokenOptions同时指定。该参数仅系统认证支持（例如[getSystemUserAuthInstance](arkts-userauthentication-userauth-getsystemuserauthinstance-f-sys.md)）；在[getUserAuthInstance](arkts-userauthentication-userauth-getuserauthinstance-f.md)中指定会导致参数错误。
+远程认证选项，默认为undefined。不能与tokenRedemptionSchedules同时指定。该参数仅系统认证支持（例如[getSystemUserAuthInstance()](arkts-userauthentication-userauth-getsystemuserauthinstance-f-sys.md)）；在[getUserAuthInstance()](arkts-userauthentication-userauth-getuserauthinstance-f.md)中指定会导致参数错误。
 
 **类型：** [RemoteAuthOptions](arkts-userauthentication-userauth-remoteauthoptions-i-sys.md)
 
@@ -94,21 +94,21 @@ remoteAuthOptions?: RemoteAuthOptions
 
 **系统接口：** 此接口为系统接口。
 
-## scheduledAuthTokenOptions
+## tokenRedemptionSchedules
 
 ```TypeScript
-scheduledAuthTokenOptions?: TokenRedemptionSchedule[]
+tokenRedemptionSchedules?: RedemptionSchedule[]
 ```
 
-签发定时认证令牌的选项，默认为undefined。不指定时签发普通认证令牌。不能与remoteAuthOptions同时指定。该参数仅系统认证支持（例如[getSystemUserAuthInstance](arkts-userauthentication-userauth-getsystemuserauthinstance-f-sys.md)）；在[getUserAuthInstance](arkts-userauthentication-userauth-getuserauthinstance-f.md)中指定会导致参数错误。
+待签发定时认证令牌的兑换计划列表。指定时须包含 1 至 5 个计划，省略时签发实时认证令牌。不能与remoteAuthOptions同时指定。该参数仅系统认证支持（例如[getSystemUserAuthInstance()](arkts-userauthentication-userauth-getsystemuserauthinstance-f-sys.md)）；在[getUserAuthInstance()](arkts-userauthentication-userauth-getuserauthinstance-f.md)中指定会导致参数错误。
 
-**类型：** [TokenRedemptionSchedule](arkts-userauthentication-userauth-tokenredemptionschedule-i-sys.md)[]
+**类型：** [RedemptionSchedule](arkts-userauthentication-userauth-redemptionschedule-i-sys.md)[]
 
 **起始版本：** 26.1.0
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-<!--Device-AuthParam-scheduledAuthTokenOptions?: TokenRedemptionSchedule[]--><!--Device-AuthParam-scheduledAuthTokenOptions?: TokenRedemptionSchedule[]-End-->
+<!--Device-AuthParam-tokenRedemptionSchedules?: RedemptionSchedule[]--><!--Device-AuthParam-tokenRedemptionSchedules?: RedemptionSchedule[]-End-->
 
 **系统能力：** SystemCapability.UserIAM.UserAuth.Core
 

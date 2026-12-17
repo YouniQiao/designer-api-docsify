@@ -45,7 +45,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 | [getSystemUserAuthInstance](arkts-userauthentication-userauth-getsystemuserauthinstance-f-sys.md#getsystemuserauthinstance-1) | 获取[SystemUserAuthInstance](arkts-userauthentication-userauth-systemuserauthinstance-i-sys.md)对象，执行系统用户身份认证。该接口面向不控制认证界面的系统服务：不涉及控件配置，认证弹窗由系统托管并采用默认样式。 |
 | [getUserAuthWidgetMgr](arkts-userauthentication-userauth-getuserauthwidgetmgr-f-sys.md#getuserauthwidgetmgr-1) | 获取身份认证组件管理器对象。用于获取UserAuthWidgetMgr实例，通过该实例可将自定义身份认证控件注册到系统进行统一管理。 |
 | [queryReusableAuthResult](arkts-userauthentication-userauth-queryreusableauthresult-f-sys.md#queryreusableauthresult-1) | 查询是否有可复用的身份认证结果。该接口用于在发起认证前查询是否存在满足复用条件的认证结果，若存在则直接返回可复用的AuthToken，无需用户再次进行认证交互。 |
-| [registerRemoteAuthCallback](arkts-userauthentication-userauth-registerremoteauthcallback-f-sys.md#registerremoteauthcallback-1) | 注册远程认证回调。该接口用于在远程认证场景下注册回调接口，注册后系统可通过回调获取远程认证所需的页面参数，并在认证完成后接收认证结果。不允许重复注册，在不使用时应调用[unregisterRemoteAuthCallback](arkts-userauthentication-userauth-unregisterremoteauthcallback-f-sys.md)取消注册，避免回调无法释放。 |
+| [registerRemoteAuthCallback](arkts-userauthentication-userauth-registerremoteauthcallback-f-sys.md#registerremoteauthcallback-1) | 注册远程认证回调。该接口用于在远程认证场景下注册回调接口，注册后系统可通过回调获取远程认证所需的页面参数，并在认证完成后接收认证结果。不允许重复注册，在不使用时应调用[unregisterRemoteAuthCallback()](arkts-userauthentication-userauth-unregisterremoteauthcallback-f-sys.md)取消注册，避免回调无法释放。 |
 | [sendNotice](arkts-userauthentication-userauth-sendnotice-f-sys.md#sendnotice-1) | 发送来自身份认证组件的通知。在使用统一身份认证控件进行用户身份认证时，该接口用于接收来自统一身份认证组件的通知，并将通知发送给用户认证框架。 |
 | [unregisterRemoteAuthCallback](arkts-userauthentication-userauth-unregisterremoteauthcallback-f-sys.md#unregisterremoteauthcallback-1) | 注销远程认证回调。该接口用于注销已注册的远程认证回调，注销后系统不再接收远程认证的页面参数请求和认证结果通知。 |
 <!--DelEnd-->
@@ -63,12 +63,12 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 | [AuthLockState](arkts-userauthentication-userauth-authlockstate-i.md) | 认证类型的身份认证冻结状态。该接口用于查询指定认证类型（如人脸、指纹、PIN）当前的冻结状态，包括是否被冻结、剩余尝试次数和冻结时长等信息。当用户多次认证不通过后，认证器可能进入临时冻结或永久冻结状态，应用可根据冻结信息提示用户。 |
 | [AuthParam](arkts-userauthentication-userauth-authparam-i.md) | 用户认证相关参数。该接口用于配置用户认证的各项参数，包括挑战值、认证类型列表、认证信任等级、认证结果复用配置等。通过合理配置这些参数，可以满足不同业务场景下的认证需求。 |
 | [AuthTipInfo](arkts-userauthentication-userauth-authtipinfo-i.md) | 用户认证中间状态。该接口用于描述认证过程中产生的各种中间状态信息，包括状态对应的认证类型和具体的状态码。应用可通过[AuthTipCallback](arkts-userauthentication-userauth-authtipcallback-t.md)获取这些中间状态，以便在认证过程中提供更精细的用户反馈和状态感知。 |
-| [EnrolledState](arkts-userauthentication-userauth-enrolledstate-i.md) | 用户注册凭据的状态。该接口用于描述用户已注册的认证凭据（如人脸、指纹、伴随设备）的当前状态，包括凭据摘要和数量。应用可通过[getEnrolledState](arkts-userauthentication-userauth-getenrolledstate-f.md)接口查询凭据状态，用于检测用户凭据是否发生变化（如新增或删除指纹/人脸/伴随设备），以便做出相应的业务处理。 |
-| [IAuthCallback](arkts-userauthentication-userauth-iauthcallback-i.md) | 返回认证结果的回调对象。该接口定义了认证结果的回调方法，用于在认证完成后获取认证结果。应用通过实现onResult方法，可以在认证通过时获取认证令牌，在认证不通过时获取错误码和相关信息。 |
+| [EnrolledState](arkts-userauthentication-userauth-enrolledstate-i.md) | 用户注册凭据的状态。该接口用于描述用户已注册的认证凭据（如人脸、指纹、伴随设备）的当前状态，包括凭据摘要和数量。应用可通过[getEnrolledState()](arkts-userauthentication-userauth-getenrolledstate-f.md)接口查询凭据状态，用于检测用户凭据是否发生变化（如新增或删除指纹/人脸/伴随设备），以便做出相应的业务处理。 |
+| [IAuthCallback](arkts-userauthentication-userauth-iauthcallback-i.md) | 返回认证结果的回调对象。该接口定义了认证结果的回调方法，用于在认证完成后获取认证结果。应用通过实现onResult()方法，可以在认证通过时获取认证令牌，在认证不通过时获取错误码和相关信息。 |
 | [ReuseUnlockResult](arkts-userauthentication-userauth-reuseunlockresult-i.md) | 复用解锁认证结果。该接口用于配置认证结果复用的相关参数，包括复用模式和有效时长。通过合理配置认证结果复用，可以在保证安全性的前提下提升用户体验，避免用户频繁重复认证。 |
 | [UserAuthInstance](arkts-userauthentication-userauth-userauthinstance-i.md) | 用于执行用户身份认证，并支持使用统一用户身份认证控件。该接口提供了完整的用户认证能力，包括订阅认证结果、订阅认证中间状态、启动认证和取消认证等操作。通过统一认证控件，可以为用户提供标准化的认证界面和一致的认证体验。 |
-| [UserAuthResult](arkts-userauthentication-userauth-userauthresult-i.md) | 用户认证结果。认证通过时，返回认证类型和认证通过的令牌信息；认证不通过时，返回相应的错误码。该接口用于描述认证完成后的结果信息，应用可通过[IAuthCallback](arkts-userauthentication-userauth-iauthcallback-i.md)的onResult回调获取此结果。 |
-| [UserRecognitionMgr](arkts-userauthentication-userauth-userrecognitionmgr-i.md) | 提供查询和订阅用户识别结果的接口。通过[getUserRecognitionMgr](arkts-userauthentication-userauth-getuserrecognitionmgr-f.md)获取实例。 |
+| [UserAuthResult](arkts-userauthentication-userauth-userauthresult-i.md) | 用户认证结果。认证通过时，返回认证类型和认证通过的令牌信息；认证不通过时，返回相应的错误码。该接口用于描述认证完成后的结果信息，应用可通过[IAuthCallback](arkts-userauthentication-userauth-iauthcallback-i.md)的onResult()回调获取此结果。 |
+| [UserRecognitionMgr](arkts-userauthentication-userauth-userrecognitionmgr-i.md) | 提供查询和订阅用户识别结果的接口。通过[getUserRecognitionMgr()](arkts-userauthentication-userauth-getuserrecognitionmgr-f.md)获取实例。 |
 | [UserRecognitionResult](arkts-userauthentication-userauth-userrecognitionresult-i.md) | 用户识别结果。 |
 | [WidgetParam](arkts-userauthentication-userauth-widgetparam-i.md) | 用户认证界面配置相关参数。该接口用于配置认证界面的显示样式和交互方式，包括标题、导航按钮文本、窗口模式等。通过合理配置这些参数，可以为用户提供清晰的认证引导和良好的交互体验。 |
 | [Authenticator](arkts-userauthentication-userauth-authenticator-i.md) | 认证器对象。 |
@@ -88,11 +88,11 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 | [AuthTipInfo](arkts-userauthentication-userauth-authtipinfo-i-sys.md) | 用户认证中间状态。该接口用于描述认证过程中产生的各种中间状态信息，包括状态对应的认证类型和具体的状态码。应用可通过[AuthTipCallback](arkts-userauthentication-userauth-authtipcallback-t.md)获取这些中间状态，以便在认证过程中提供更精细的用户反馈和状态感知。 |
 | [IAuthWidgetCallback](arkts-userauthentication-userauth-iauthwidgetcallback-i-sys.md) | 身份认证组件回调接口。认证组件通过该回调接口获取用户认证框架发送的命令，并根据命令内容执行相应的认证操作。 |
 | [IRemoteAuthCallback](arkts-userauthentication-userauth-iremoteauthcallback-i-sys.md) | 远程认证回调接口。该接口用于远程认证场景，提供获取远程认证页面参数和返回认证结果的回调能力。 |
-| [RedemptionWindow](arkts-userauthentication-userauth-redemptionwindow-i-sys.md) | 表示定时认证令牌可兑换的周期性窗口。TokenRedemptionSchedule的validStartTime为第一个窗口的锚点，每个窗口在validEndTime处截断。 |
+| [RedemptionRecurrence](arkts-userauthentication-userauth-redemptionrecurrence-i-sys.md) | 兑换窗口的重复规则。每个后续窗口在上一窗口开始后经过一个interval时开放。 |
+| [RedemptionSchedule](arkts-userauthentication-userauth-redemptionschedule-i-sys.md) | 表示定时认证令牌的可兑换时间段。每个兑换窗口包含开始时刻，不包含结束时刻。 |
 | [RemoteAuthOptions](arkts-userauthentication-userauth-remoteauthoptions-i-sys.md) | 表示远程认证的可选参数集合。 |
 | [SystemUserAuthInstance](arkts-userauthentication-userauth-systemuserauthinstance-i-sys.md) | 表示系统用户身份认证实例，供系统服务在无控件配置的情况下执行用户身份认证。认证弹窗由系统托管并采用默认样式。 |
-| [TokenRedemptionSchedule](arkts-userauthentication-userauth-tokenredemptionschedule-i-sys.md) | 表示定时认证令牌的兑换计划。整体有效期为[S, E)，其中S为validStartTime的值，E为validEndTime的值。不指定validStartTime时，计划从令牌签发时刻开始；不指定validEndTime时，计划无时间限制。不指定windowConfig时，整个[S, E)为一个可兑换窗口；指定windowConfig时，令牌仅在起点为S + n * windowConfig.repeatInterval（n为非负整数）、长度为windowConfig.windowDuration的窗口内可兑换，每个窗口在E处截断。 |
-| [UserAuthResult](arkts-userauthentication-userauth-userauthresult-i-sys.md) | 用户认证结果。认证通过时，返回认证类型和认证通过的令牌信息；认证不通过时，返回相应的错误码。该接口用于描述认证完成后的结果信息，应用可通过[IAuthCallback](arkts-userauthentication-userauth-iauthcallback-i.md)的onResult回调获取此结果。 |
+| [UserAuthResult](arkts-userauthentication-userauth-userauthresult-i-sys.md) | 用户认证结果。认证通过时，返回认证类型和认证通过的令牌信息；认证不通过时，返回相应的错误码。该接口用于描述认证完成后的结果信息，应用可通过[IAuthCallback](arkts-userauthentication-userauth-iauthcallback-i.md)的onResult()回调获取此结果。 |
 | [UserAuthWidgetMgr](arkts-userauthentication-userauth-userauthwidgetmgr-i-sys.md) | 身份认证组件管理器。用于将自定义身份认证控件注册到UserAuthWidgetMgr中进行统一管理和调度。自定义身份认证控件可接收来自用户认证框架的命令并执行相应操作。 |
 | [WidgetParam](arkts-userauthentication-userauth-widgetparam-i-sys.md) | 用户认证界面配置相关参数。该接口用于配置认证界面的显示样式和交互方式，包括标题、导航按钮文本、窗口模式等。通过合理配置这些参数，可以为用户提供清晰的认证引导和良好的交互体验。 |
 <!--DelEnd-->

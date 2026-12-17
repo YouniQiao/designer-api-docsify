@@ -41,7 +41,7 @@ Unsubscribes from command events from the user authentication framework. The aut
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | type | 'command' | Yes | Event type to subscribe to. The value **'command'** indicates that the event that the user authentication framework sends commands to the identity authentication widget is unsubscribed. |
-| callback | [IAuthWidgetCallback](arkts-userauthentication-userauth-iauthwidgetcallback-i-sys.md) | No | Callback function. Callback to be unregistered, which must be the same as that passed to the **on** method. If this parameter is not passed, all registered callbacks are unregistered. Before using this method, ensure that the corresponding callback has been registered using the [on](#oncommand) method. |
+| callback | [IAuthWidgetCallback](arkts-userauthentication-userauth-iauthwidgetcallback-i-sys.md) | No | Callback function. Specifies the callback function to be deregistered. The callback function must be the same as the callback function transferred when the on('command') method is registered. If this parameter is not transferred, all registered callbacks are canceled. Before using this function, ensure that the corresponding callback has been registered using the [on('command')](#oncommand) method. |
 
 **Error codes:**
 

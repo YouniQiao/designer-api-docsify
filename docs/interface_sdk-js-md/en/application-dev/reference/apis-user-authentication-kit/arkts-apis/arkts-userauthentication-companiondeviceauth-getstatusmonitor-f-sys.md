@@ -38,7 +38,7 @@ Lifecycle: Subscriptions are maintained per user on the system service side. Cal
 
 | Type | Description |
 | --- | --- |
-| [StatusMonitor](arkts-userauthentication-companiondeviceauth-statusmonitor-i-sys.md) | Status monitor object. It can be used to query the template status ([getTemplateStatus](arkts-userauthentication-companiondeviceauth-statusmonitor-i-sys.md#gettemplatestatus)), subscribe to template changes ([onTemplateChange](arkts-userauthentication-companiondeviceauth-statusmonitor-i-sys.md#ontemplatechange)), subscribe to available device status changes ([onAvailableDeviceChange](arkts-userauthentication-companiondeviceauth-statusmonitor-i-sys.md#onavailabledevicechange)), and subscribe to continuous authentication status changes ([onContinuousAuthChange](arkts-userauthentication-companiondeviceauth-statusmonitor-i-sys.md#oncontinuousauthchange)). |
+| [StatusMonitor](arkts-userauthentication-companiondeviceauth-statusmonitor-i-sys.md) | Status listener object. This command can be used to query the template status([getTemplateStatus()](arkts-userauthentication-companiondeviceauth-statusmonitor-i-sys.md#gettemplatestatus)), subscribe to the template change([onTemplateChange()](arkts-userauthentication-companiondeviceauth-statusmonitor-i-sys.md#ontemplatechange)), subscribe to the device change([onAvailableDeviceChange()](arkts-userauthentication-companiondeviceauth-statusmonitor-i-sys.md#onavailabledevicechange)), and subscribe to the continuous authentication status([onContinuousAuthChange()](arkts-userauthentication-companiondeviceauth-statusmonitor-i-sys.md#oncontinuousauthchange)). |
 
 **Error codes:**
 

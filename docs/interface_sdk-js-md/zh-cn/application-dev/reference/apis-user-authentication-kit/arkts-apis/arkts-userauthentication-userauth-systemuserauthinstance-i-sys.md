@@ -74,7 +74,7 @@ offAcquireInfo(callback?: AuthTipCallback): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [AuthTipCallback](arkts-userauthentication-userauth-authtipcallback-t.md) | 否 | 需要取消订阅的回调函数。不传该参数时，取消通过[onAcquireInfo](#onacquireinfo)注册的所有回调。 |
+| callback | [AuthTipCallback](arkts-userauthentication-userauth-authtipcallback-t.md) | 否 | 需要取消订阅的回调函数。不传该参数时，取消通过[onAcquireInfo()](#onacquireinfo)注册的所有回调。 |
 
 **错误码：**
 
@@ -106,7 +106,7 @@ offResult(callback?: AuthCallbackOnResultFunc): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [AuthCallbackOnResultFunc](arkts-userauthentication-userauth-authcallbackonresultfunc-t.md) | 否 | 需要取消订阅的回调函数。不传该参数时，取消通过[onResult](#onresult)注册的所有回调。 |
+| callback | [AuthCallbackOnResultFunc](arkts-userauthentication-userauth-authcallbackonresultfunc-t.md) | 否 | 需要取消订阅的回调函数。不传该参数时，取消通过[onResult()](#onresult)注册的所有回调。 |
 
 **错误码：**
 
@@ -148,7 +148,7 @@ onAcquireInfo(callback: AuthTipCallback): void
 onResult(callback: AuthCallbackOnResultFunc): void
 ```
 
-订阅用户身份认证结果。仅最终的认证结果（成功或失败）会通过该回调返回。如需感知认证中间信息，请使用[onAcquireInfo](#onacquireinfo)。
+订阅用户身份认证结果。仅最终的认证结果（成功或失败）会通过该回调返回。如需感知认证中间信息，请使用[onAcquireInfo()](#onacquireinfo)。
 
 **起始版本：** 26.1.0
 

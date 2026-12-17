@@ -38,7 +38,7 @@ function getSystemUserAuthInstance(authParam: AuthParam): SystemUserAuthInstance
 
 | 类型 | 说明 |
 | --- | --- |
-| [SystemUserAuthInstance](arkts-userauthentication-userauth-systemuserauthinstance-i-sys.md) | SystemUserAuthInstance对象。获取实例后，需调用[onResult](arkts-userauthentication-userauth-systemuserauthinstance-i-sys.md#onresult)订阅认证结果，再调用[start](arkts-userauthentication-userauth-systemuserauthinstance-i-sys.md#start)启动认证。 |
+| [SystemUserAuthInstance](arkts-userauthentication-userauth-systemuserauthinstance-i-sys.md) | SystemUserAuthInstance对象。获取实例后，需调用[onResult()](arkts-userauthentication-userauth-systemuserauthinstance-i-sys.md#onresult)订阅认证结果，再调用[start()](arkts-userauthentication-userauth-systemuserauthinstance-i-sys.md#start)启动认证。 |
 
 **错误码：**
 

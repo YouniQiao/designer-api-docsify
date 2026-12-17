@@ -4,7 +4,7 @@
 interface UserAuthResult
 ```
 
-Represents the user authentication result. If the authentication is successful, the authentication type and token information are returned. If the authentication fails, the corresponding error code is returned. This API is used to describe the result information after the authentication is complete. The application can obtain the result through the **onResult** callback of [IAuthCallback](arkts-userauthentication-userauth-iauthcallback-i.md).
+User authentication result. If the authentication succeeds, the authentication type and token information is returned. If the authentication fails, the corresponding error code is returned. This API is used to describe the authentication result. The application can obtain the result by calling onResult() of [IAuthCallback](arkts-userauthentication-userauth-iauthcallback-i.md).
 
 **Since:** 10
 
@@ -87,7 +87,7 @@ For details about the complete error code list, see [UserAuthResultCode](arkts-u
 token?: Uint8Array
 ```
 
-Token information returned when the authentication is successful. The token contains the credentials for user authentication and can be used for subsequent security operation verification (such as payment confirmation and sensitive data access). The maximum length of a token is 1024 bytes. The token contains the challenge value used during authentication. The service can verify the challenge value to prevent replay attacks.
+If the authentication is successful, the token information is returned. The maximum length of the token is 1024 bytes. The token contains credentials for user identity authentication and can be used for subsequent security operation verification, such as payment confirmation and sensitive data access. The token contains the challenge value during authentication. The service can verify the challenge value to prevent replay attacks.
 
 **Type:** Uint8Array
 

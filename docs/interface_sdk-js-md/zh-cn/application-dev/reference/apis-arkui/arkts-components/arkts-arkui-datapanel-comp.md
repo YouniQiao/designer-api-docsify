@@ -4,8 +4,6 @@
 
 > **说明：** 
 > 
-> - 该组件从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-> 
 > - 该组件从API版本26.0.0开始支持[WithTheme](arkts-arkui-withtheme-comp.md)。
 
 ## 子组件
@@ -43,7 +41,7 @@ DataPanel(options: DataPanelOptions)
 | 名称 | 说明 |
 | --- | --- |
 | [DataPanelAttribute](arkts-arkui-datapanel-comp-attribute.md) | 除支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)外，还支持以下属性： |
-| [LinearGradient](arkts-arkui-datapanel-comp-lineargradient-c.md) | 线性渐变颜色类。 |
+| [LinearGradient](arkts-arkui-datapanel-comp-lineargradient-c.md) | 线性渐变。 |
 
 ### 接口
 

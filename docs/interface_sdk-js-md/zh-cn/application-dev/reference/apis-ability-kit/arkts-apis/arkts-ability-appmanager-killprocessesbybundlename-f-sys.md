@@ -12,7 +12,7 @@ import { appManager } from '@kit.AbilityKit';
 function killProcessesByBundleName(bundleName: string): Promise<void>
 ```
 
-通过Bundle名称终止进程。使用Promise异步回调。
+通过Bundle名称终止所有用户下的进程。使用Promise异步回调。
 
 **起始版本：** 9
 
@@ -78,7 +78,7 @@ try {
 function killProcessesByBundleName(bundleName: string, callback: AsyncCallback<void>): void
 ```
 
-通过Bundle名称终止进程。使用callback异步回调。
+通过Bundle名称终止所有用户下的进程。使用callback异步回调。
 
 **起始版本：** 9
 

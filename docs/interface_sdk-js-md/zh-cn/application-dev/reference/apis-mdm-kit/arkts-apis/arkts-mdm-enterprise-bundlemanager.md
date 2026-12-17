@@ -30,7 +30,7 @@ import { bundleManager } from '@kit.MDMKit';
 | [addInstallationAllowedAppDistributionTypes](arkts-mdm-bundlemanager-addinstallationallowedappdistributiontypes-f.md#addinstallationallowedappdistributiontypes-1) | 添加可安装应用的分发类型。添加成功后，当前设备可以安装对应分发类型的应用，但无法安装[AppDistributionType](arkts-mdm-bundlemanager-appdistributiontype-e.md)中未添加的分发类型的应用。 |
 | [getAllowedInstallBundlesSync](arkts-mdm-bundlemanager-getallowedinstallbundlessync-f.md#getallowedinstallbundlessync-1) | 获取当前/指定用户下的应用程序包安装允许名单。 |
 | [getAllowedInstallBundlesSync](arkts-mdm-bundlemanager-getallowedinstallbundlessync-f.md#getallowedinstallbundlessync-2) | 获取当前/指定用户下的应用程序包安装允许名单。 |
-| [getDefaultApplicationBundleName](arkts-mdm-bundlemanager-getdefaultapplicationbundlename-f.md#getdefaultapplicationbundlename-1) |  |
+| [getDefaultApplicationBundleName](arkts-mdm-bundlemanager-getdefaultapplicationbundlename-f.md#getdefaultapplicationbundlename-1) | 获取指定类型的默认应用的包名。 |
 | [getDisallowedInstallBundlesSync](arkts-mdm-bundlemanager-getdisallowedinstallbundlessync-f.md#getdisallowedinstallbundlessync-1) | 获取当前/指定用户下的应用程序包安装禁止名单。 |
 | [getDisallowedInstallBundlesSync](arkts-mdm-bundlemanager-getdisallowedinstallbundlessync-f.md#getdisallowedinstallbundlessync-2) | 获取当前/指定用户下的应用程序包安装禁止名单。 |
 | [getDisallowedUninstallBundlesSync](arkts-mdm-bundlemanager-getdisalloweduninstallbundlessync-f.md#getdisalloweduninstallbundlessync-1) | 获取当前/指定用户下包卸载禁止名单。 |
@@ -43,12 +43,13 @@ import { bundleManager } from '@kit.MDMKit';
 | [install](arkts-mdm-bundlemanager-install-f.md#install-1) | 安装指定路径下的应用包。使用Promise异步回调。 |
 | [installExistedApp](arkts-mdm-bundlemanager-installexistedapp-f.md#installexistedapp-1) | 为指定用户安装已存在的应用。 |
 | [installForResult](arkts-mdm-bundlemanager-installforresult-f.md#installforresult-1) | 安装指定路径下的应用包，并返回安装结果。使用Promise异步回调。 |
+| [installInhouseApp](arkts-mdm-bundlemanager-installinhouseapp-f.md#installinhouseapp-1) | 为指定用户安装In-house应用。使用Promise异步回调。 |
 | [installMarketApps](arkts-mdm-bundlemanager-installmarketapps-f.md#installmarketapps-1) | 下载并安装应用市场应用。 |
 | [removeAllowedInstallBundlesSync](arkts-mdm-bundlemanager-removeallowedinstallbundlessync-f.md#removeallowedinstallbundlessync-1) | 在应用程序包安装允许名单中移除应用，在允许名单存在的情况下，不在应用程序包安装允许名单中的应用不允许在当前/指定用户下安装。 |
 | [removeDisallowedInstallBundlesSync](arkts-mdm-bundlemanager-removedisallowedinstallbundlessync-f.md#removedisallowedinstallbundlessync-1) | 在应用程序包安装禁止名单中移除应用，在禁止名单存在的情况下，在应用程序包安装禁止名单中的应用不允许在当前/指定用户下安装。 |
 | [removeDisallowedUninstallBundlesSync](arkts-mdm-bundlemanager-removedisalloweduninstallbundlessync-f.md#removedisalloweduninstallbundlessync-1) | 在包卸载禁止名单中移除应用。在禁止名单存在的情况下，在包卸载禁止名单中的应用不允许在当前/指定用户下卸载。 |
 | [removeInstallationAllowedAppDistributionTypes](arkts-mdm-bundlemanager-removeinstallationallowedappdistributiontypes-f.md#removeinstallationallowedappdistributiontypes-1) | 移除应用的分发类型。若只移除了数组中部分的分发类型，则当前设备可以安装数组中剩下的分发类型的应用，但无法安装[AppDistributionType](arkts-mdm-bundlemanager-appdistributiontype-e.md)中未添加的分发类型的应用。 |
-| [setDefaultApplication](arkts-mdm-bundlemanager-setdefaultapplication-f.md#setdefaultapplication-1) |  |
+| [setDefaultApplication](arkts-mdm-bundlemanager-setdefaultapplication-f.md#setdefaultapplication-1) | 设置指定类型的默认应用程序。 |
 | [uninstall](arkts-mdm-bundlemanager-uninstall-f.md#uninstall-1) | 卸载当前/指定用户下的指定包，选择是否保留包数据（由isKeepData指定）。使用Promise异步回调。调用成功后，应用被卸载，数据根据isKeepData参数保留或删除。 |
 
 <!--Del-->
@@ -98,6 +99,8 @@ import { bundleManager } from '@kit.MDMKit';
 | [ApplicationInfo](arkts-mdm-bundlemanager-applicationinfo-i.md) | 应用程序信息。 |
 | [BundleInfo](arkts-mdm-bundlemanager-bundleinfo-i.md) | 描述应用包信息。 |
 | [BundleStorageStats](arkts-mdm-bundlemanager-bundlestoragestats-i.md) | 应用的存储占用信息。 |
+| [InhouseAppInfo](arkts-mdm-bundlemanager-inhouseappinfo-i.md) | In-house应用的安装信息。 |
+| [InhouseModuleInfo](arkts-mdm-bundlemanager-inhousemoduleinfo-i.md) | In-house应用的模块信息。 |
 | [InstallParam](arkts-mdm-bundlemanager-installparam-i.md) | 应用包安装需指定的参数信息。 |
 | [Resource](arkts-mdm-bundlemanager-resource-i.md) | 资源相关信息，包括应用包名、应用模块名、资源id。 |
 | [SignatureInfo](arkts-mdm-bundlemanager-signatureinfo-i.md) | 描述应用包的签名信息。 |
@@ -108,4 +111,4 @@ import { bundleManager } from '@kit.MDMKit';
 | --- | --- |
 | [AppDistributionType](arkts-mdm-bundlemanager-appdistributiontype-e.md) | 应用程序签名证书的分发类型。详细介绍请参见[ApplicationInfo](../../apis-ability-kit/arkts-apis/arkts-ability-applicationinfo-i.md)的appDistributionType属性。 |
 | [BundleInfoGetFlag](arkts-mdm-bundlemanager-bundleinfogetflag-e.md) | 包信息获取标志，指示需要获取的包信息的内容。 |
-| [DefaultApplicationType](arkts-mdm-bundlemanager-defaultapplicationtype-e.md) |  |
+| [DefaultApplicationType](arkts-mdm-bundlemanager-defaultapplicationtype-e.md) | 默认应用的类型。 |

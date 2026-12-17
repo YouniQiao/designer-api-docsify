@@ -12,9 +12,9 @@ import { userAccessCtrl } from '@kit.UserAuthenticationKit';
 function verifyAuthToken(authToken: Uint8Array, allowableDuration: number): Promise<AuthToken>
 ```
 
-验证认证令牌。该接口用于校验AuthToken的有效性，包括完整性校验和时效性校验，校验通过后返回解析后的AuthToken详细信息。使用Promise异步回调。
+校验认证令牌的完整性和时效性。使用Promise异步回调。
 
-完整性校验通过验证AuthToken的数字签名确保令牌未被篡改；时效性校验通过比对AuthToken的签发时间与当前时间，并结合allowableDuration参数判断令牌是否在有效期内。
+系统通过验证数字签名检查令牌是否被篡改，并根据allowableDuration判断自令牌签发以来经过的时长是否超出限制。对于定时认证令牌，系统用校验时的墙钟时间减去签发时的墙钟时间，得到自签发以来经过的时长。 仅更改设备时区不会影响该时长，但调整系统时间会改变计算出的时长。对于实时认证令牌，系统从签发时刻起使用单调时钟计时。调整系统时间不会影响该时长。
 
 **起始版本：** 18
 
@@ -31,7 +31,7 @@ function verifyAuthToken(authToken: Uint8Array, allowableDuration: number): Prom
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | authToken | Uint8Array | 是 | 待验证的认证令牌。最大长度为1024字节，由用户认证通过后返回。令牌中包含用户身份认证的凭证信息，用于后续的安全操作验证。 |
-| allowableDuration | number | 是 | 允许的认证有效时长。从AuthToken签发起允许使用的最大时间间隔，单位为毫秒。值需大于0且小于等于86400000（24小时）。用于校验令牌的时效性，防止过期令牌被使用。 |
+| allowableDuration | number | 是 | 令牌签发至校验之间允许的最大时长，单位为毫秒。有效值为 -1 或 1 至 86400000（24 小时）之间的整数（含两端）。设为 -1 时，本次校验不受最大时长限制。 |
 
 **返回值：**
 

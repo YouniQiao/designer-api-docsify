@@ -71,7 +71,7 @@
   <!--Del-->
   - [SensorId(system api)](arkts-sensorservice-sensor-sensorid-e-sys.md)<!--DelEnd-->
   - [SensorType](arkts-sensorservice-sensor-sensortype-e.md)
-- [@ohos.vibrator(Vibration control module)](arkts-sensorservice-vibrator.md)
+- [@ohos.vibrator(Vibrator)](arkts-sensorservice-vibrator.md)
   - [getEffectInfoSync](arkts-sensorservice-vibrator-geteffectinfosync-f.md)
   - [getVibratorInfoSync](arkts-sensorservice-vibrator-getvibratorinfosync-f.md)
   - [isHdHapticSupported](arkts-sensorservice-vibrator-ishdhapticsupported-f.md)

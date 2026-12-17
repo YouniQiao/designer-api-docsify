@@ -113,18 +113,18 @@ enrolledId?: bigint
 ## schedules
 
 ```TypeScript
-schedules?: userAuth.TokenRedemptionSchedule[]
+schedules?: userAuth.RedemptionSchedule[]
 ```
 
-定时认证令牌声明的兑换计划。
+定时认证令牌声明的兑换计划列表。
 
-**类型：** [userAuth.TokenRedemptionSchedule](arkts-userauthentication-userauth-tokenredemptionschedule-i-sys.md)[]
+**类型：** [userAuth.RedemptionSchedule](arkts-userauthentication-userauth-redemptionschedule-i-sys.md)[]
 
 **起始版本：** 26.1.0
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-<!--Device-AuthToken-schedules?: userAuth.TokenRedemptionSchedule[]--><!--Device-AuthToken-schedules?: userAuth.TokenRedemptionSchedule[]-End-->
+<!--Device-AuthToken-schedules?: userAuth.RedemptionSchedule[]--><!--Device-AuthToken-schedules?: userAuth.RedemptionSchedule[]-End-->
 
 **系统能力：** SystemCapability.UserIAM.UserAuth.Core
 

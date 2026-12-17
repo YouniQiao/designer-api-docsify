@@ -12,7 +12,7 @@ import { vibrator } from '@kit.SensorServiceKit';
 function off(type: 'vibratorStateChange', callback?: Callback<VibratorStatusEvent>): void
 ```
 
-Disables listening for vibrator status changes.
+Disables listening for vibrator status changes. Use this API to unregister the callback when you no longer need to listen for vibrator status changes. If a **callback** value is passed, the specified callback is unregistered. If no **callback** value is passed, all registered callbacks of the specified type are unregistered. After the callback is unregistered, the corresponding callback function will not be triggered. If the passed **callback** has not been registered, the unregistration operation is invalid but no error is reported. The callback can be unregistered only after being registered using vibrator.on. If the same callback is repeatedly registered for the same type, the callback will not be overwritten. You need to call **vibrator.off** first, and then **vibrator.on**.
 
 **Since:** 19
 
@@ -24,8 +24,8 @@ Disables listening for vibrator status changes.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'vibratorStateChange' | Yes | Event type. The value **vibratorStateChange** indicates a vibrator online/ offline event. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[VibratorStatusEvent](arkts-sensorservice-vibrator-vibratorstatusevent-i.md)&gt; | No | Callback used to return the vibrator status change event. If this parameter is not specified, all callbacks of vibrator status change events will be unregistered. |
+| type | 'vibratorStateChange' | Yes | Event type. The value is fixed at **vibratorStateChange**, indicating the vibrator status change event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[VibratorStatusEvent](arkts-sensorservice-vibrator-vibratorstatusevent-i.md)&gt; | No | Callback to be unregistered. If this parameter is not passed, all callbacks of the **vibratorStateChange** type are unregistered. Use scenarios: If only a specific callback needs to be unregistered, pass the corresponding **callback**. If all callbacks need to be unregistered, do not pass this parameter. |
 
 **Error codes:**
 

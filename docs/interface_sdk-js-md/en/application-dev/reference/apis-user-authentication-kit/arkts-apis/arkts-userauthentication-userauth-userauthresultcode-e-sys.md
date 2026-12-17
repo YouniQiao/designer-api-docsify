@@ -18,7 +18,7 @@ Enumerates the authentication result codes. They include all success codes and e
 AUTH_TOKEN_CALLER_MISMATCH = 12500020
 ```
 
-The redemption caller is different from the caller for authentication. redeemScheduledAuthToken system interface error code, indicating that the redemption operation is not triggered by the application that initiates authentication to obtain the customized authentication token.
+The redemption caller is different from the authentication caller. redeemScheduledAuthToken() system interface error code, indicating that the redemption operation is not triggered by the application that initiates authentication to obtain the customized authentication token.
 
 **Since:** 26.1.0
 
@@ -36,7 +36,7 @@ The redemption caller is different from the caller for authentication. redeemSch
 AUTH_TOKEN_CHECK_FAILED = 12500015
 ```
 
-Failed to verify the AuthToken. VerifyAuthToken and redeemScheduledAuthToken system interface error codes, indicating that the token integrity verification fails and the token may be tampered with or damaged.
+Failed to verify the AuthToken. VerifyAuthToken() and redeemScheduledAuthToken() system interface error codes, indicating that token integrity verification fails and the token may be tampered with or damaged.
 
 **Since:** 18
 
@@ -52,7 +52,7 @@ Failed to verify the AuthToken. VerifyAuthToken and redeemScheduledAuthToken sys
 AUTH_TOKEN_CREDENTIAL_INVALID = 12500019
 ```
 
-The credentials bound to the timing authentication token have been deleted or changed. VerifyAuthToken and redeemScheduledAuthToken system interface error codes, indicating that the credential bound to the token does not match the entered credential.
+The credentials bound to the timing authentication token have been deleted or changed. verifyAuthToken() and redeemScheduledAuthToken() system interface error codes, indicating that the credential bound to the token does not match the entered credential.
 
 **Since:** 26.1.0
 
@@ -68,7 +68,7 @@ The credentials bound to the timing authentication token have been deleted or ch
 AUTH_TOKEN_EXPIRED = 12500016
 ```
 
-The AuthToken has expired. VerifyAuthToken and redeemScheduledAuthToken system interface error codes. For verifyAuthToken, the interval between the time when the AuthToken is issued and the time when the authentication is initiated exceeds the maximum validity period(allowableDuration), or the current time is not within the overall validity period of the timed authentication token. For redeemScheduledAuthToken, the current time is not within the overall validity period of the token declaration.
+The AuthToken has expired. VerifyAuthToken() and redeemScheduledAuthToken() system interface error codes. For verifyAuthToken(), this error is also returned when the time between token issuance and verification exceeds allowableDuration.
 
 **Since:** 18
 
@@ -84,7 +84,7 @@ The AuthToken has expired. VerifyAuthToken and redeemScheduledAuthToken system i
 AUTH_TOKEN_NOT_IN_WINDOW = 12500018
 ```
 
-The current time is not within the redemption window of the timed authentication token. redeemScheduledAuthToken system interface error code, indicating that the redemption operation occurs outside the redemption window declared by the token.
+The current time is not within any redemption window claimed by the timed authentication token. redeemScheduledAuthToken() system interface error code.
 
 **Since:** 26.1.0
 
@@ -100,7 +100,7 @@ The current time is not within the redemption window of the timed authentication
 REUSE_AUTH_RESULT_FAILED = 12500017
 ```
 
-Failed to reuse the authentication result. It is an error code of the system API **queryReusableAuthResult**, indicating that the reusable authentication result fails to be queried. The possible causes are as follows: No authentication result that meets the reuse conditions exists, the authentication result has expired, or the credential has been changed.
+Failed to reuse the authentication result. queryReusableAuthResult() System interface error code, indicating that querying the identity authentication result that can be reused fails. The possible causes are as follows: The authentication result does not meet the reuse condition, the authentication result is invalid, or the credential has been changed.
 
 **Since:** 20
 

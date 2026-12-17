@@ -12,6 +12,8 @@ import { bundleManager } from '@kit.MDMKit';
 function setDefaultApplication(type: DefaultApplicationType, bundleName: string, abilityName: string, accountId: number): void
 ```
 
+设置指定类型的默认应用程序。
+
 **起始版本：** 26.1.0
 
 **需要权限：** [ohos.permission.ENTERPRISE_INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_install_bundle)

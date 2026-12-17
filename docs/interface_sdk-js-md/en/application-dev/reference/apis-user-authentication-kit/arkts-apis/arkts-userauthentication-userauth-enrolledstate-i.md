@@ -4,7 +4,7 @@
 interface EnrolledState
 ```
 
-Represents the state of a credential enrolled. This API is used to describe the current state of enrolled authentication credentials (such as face, fingerprint, and companion device), including the credential digest and quantity. The application can call the [getEnrolledState](arkts-userauthentication-userauth-getenrolledstate-f.md) API to query the credential status, and check whether the user's credentials have changed (for example, whether a fingerprint, face, or companion device is added or deleted) to perform corresponding service processing.
+Status of the user's registration credentials. This API is used to describe the current status of registered authentication credentials(such as faces, fingerprints, and accompanying devices), including the credential digest and quantity. The app can call the [getEnrolledState()](arkts-userauthentication-userauth-getenrolledstate-f.md) interface to query the credential status to check whether the user credential has changed.(e.g. adding or deleting fingerprints/faces/accompanying devices) to perform corresponding service processing.
 
 **Since:** 12
 

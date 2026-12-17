@@ -457,7 +457,7 @@ enableSelectedDataDetector(enable: boolean | undefined)
 
 设置是否对选中文本进行实体识别。该接口依赖设备底层应具有文本识别能力，否则设置不会生效。未通过该接口设置时，默认对选中文本进行实体识别。
 
-启用后可识别选区中的邮件、电话、网址、日期、地址等，并在文本选择菜单中展示对应的AI菜单项。默认启用AI菜单功能。
+启用后可识别选区中的邮箱、电话号码、网址、日期、地址等，并在文本选择菜单中展示对应的AI菜单项。默认启用AI菜单功能。
 
 AI菜单功能启用时，在组件中选中文本后，文本选择菜单能够展示对应的AI菜单项，包括[TextMenuItemId](../arkts-apis/arkts-arkui-textmenuitemid-c.md)中的url（打开链接）、email（新建邮件）、phoneNumber（呼叫）、address（导航前往）、dateTime（新建日程）。
 
@@ -651,7 +651,7 @@ fontFeature(value: string)
 > 当多个Text组件在Row容器内布局且没有设置具体的布局分配信息时，Text会以Row的最大尺寸进行布局。如果需要子组件主轴累加的尺寸不超过Row容器主轴的尺寸，可以设置
 > [layoutWeight](arkts-arkui-common-comp-commonmethod-c.md#layoutweight)或者是以[Flex](arkts-arkui-common-comp-commonmethod-c.md)布局来约束子组件的主轴尺寸。
 > 
-> 系统默认字体支持的liga连字：Th fb ff fb ffb ffh ffi ffk ffl fh fi fk fl rf rt rv rx ry。常导致Span、属性字符串的效果不符合预期，关闭liga连字特性可以规避。
+> 系统默认字体支持的liga连字：Th fb ff ffb ffh ffi ffk ffl fh fi fk fl rf rt rv rx ry。常导致Span、属性字符串的效果不符合预期，关闭liga连字特性可以规避。
 > 
 > 文字特性效果与使用的字体文件密切相关。例如，8标点挤压功能需要字体文件中字符支持"ss08"特性，否则无法压缩，在当前系统默认字体中右侧标点符号及感叹号、顿号、问号均不生效。
 
@@ -814,7 +814,7 @@ fontWeight(weight: number | FontWeight | ResourceStr, options?: FontSettingOptio
 halfLeading(halfLeading: boolean)
 ```
 
-设置文本是否垂直居中。未通过该接口设置时，默认文本不平分至行的顶部与底部。
+设置文本是否垂直居中。未通过该接口设置时，默认不将行间距平分至行的顶部与底部。
 
 > **说明：** 
 > 
@@ -1027,7 +1027,7 @@ lineHeightMultiple(value: number | undefined)
 
 > **说明：** 
 > 
-> 当lineHeightMultiple使用有效值和[lineHeight](#lineheight)或
+> 当lineHeightMultiple使用有效值，且与[lineHeight](#lineheight)或
 > [lineSpacing](#linespacing)同时设置时，仅lineHeightMultiple生效。
 > lineHeightMultiple小于0时，lineHeightMultiple不生效，使用[lineHeight](#lineheight)和
 > [lineSpacing](#linespacing)设置行高和行间距。
@@ -1363,7 +1363,7 @@ minLines(minLines: Optional<number>)
 onCopy(callback: (value: string) => void)
 ```
 
-长按文本内部区域弹出剪贴板后，点击剪贴板复制按钮，触发该回调。目前只有文本可以复制。
+长按文本内部区域弹出剪贴板后，单击剪贴板复制按钮，触发该回调。目前只有文本可以复制。
 
 **起始版本：** 11
 
@@ -1475,9 +1475,9 @@ optimizeTrailingSpace(optimize: Optional<boolean>)
 
 * 多行、单行、图文混排等多种情况下均会优化行尾空格（TextAlign.Center或TextAlign.End时，优化效果明显）； 
 * 纯空格文本时，修饰线、阴影、背景色跟随空格文本显示； 
-* 行首空格不在优化范围内，行尾文本强制换行，每行行尾空格根据组件宽度优化行尾空格。
+* 行首空格不在优化范围内。文本强制换行时，根据组件宽度优化每行行尾空格。
 
-当纯空格文本设置优化行尾空格[optimizeTrailingSpace](#optimizetrailingspace)为true时，不允许同时设置文本背景色[backgroundColor](arkts-arkui-common-comp-commonmethod-c.md#backgroundcolor-1)、空格装饰线[decoration](#decoration)和对齐[textAlign](#textalign)三个属性。
+当纯空格文本设置优化行尾空格[optimizeTrailingSpace](#optimizetrailingspace)为true时，不允许同时设置文本背景色[backgroundColor](arkts-arkui-common-comp-commonmethod-c.md#backgroundcolor-1)、装饰线[decoration](#decoration)和对齐[textAlign](#textalign)三个属性。
 
 **起始版本：** 20
 
@@ -1575,7 +1575,7 @@ punctuationOverflow(enabled: Optional<boolean>)
 selectedBackgroundColor(color: ResourceColor)
 ```
 
-设置文本选中高亮颜色。如果未设置不透明度或设置为完全不透明，默认使用20%不透明度。未通过该接口设置时，默认文本选中高亮颜色为'#007DFF'（蓝色）。
+设置文本选中高亮颜色。如果未设置不透明度或设置为完全不透明，系统默认应用20%不透明度。未通过该接口设置时，默认文本选中高亮颜色为'#007DFF'（蓝色）。
 
 **起始版本：** 14
 
@@ -1736,7 +1736,7 @@ strokeJoinStyle(strokeJoinStyle: StrokeJoinStyle | undefined)
 strokeWidth(width: Optional<LengthMetrics>)
 ```
 
-设置文本描边的宽度。
+设置文本描边的宽度。未通过该接口设置时，默认值为0，无描边效果。
 
 **起始版本：** 26.1.0
 
@@ -1754,7 +1754,7 @@ strokeWidth(width: Optional<LengthMetrics>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| width | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md)&gt; | 是 | 文本描边的宽度。LengthMetrics的unit值是px时：<br>设置值小于0，显示实心字。<br>设置值大于0，显示空心字。<br>默认值：0，表示无描边效果。 |
+| width | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md)&gt; | 是 | 文本描边的宽度。如果LengthMetrics的unit值是PERCENT，当前设置不生效，按默认值处理。<br>若设置值小于0，显示实心字；若大于0，显示空心字。 |
 
 ## tailIndents
 
@@ -2031,7 +2031,7 @@ textVerticalAlign(textVerticalAlign: Optional<TextVerticalAlign>)
 > 
 > - 与[halfLeading](#halfleading)同时配置时，halfLeading不生效。
 > 
-> - 一个段落下使用同一字号必须同时设置行高[lineHeight](#lineheight)或者同一个段落不同字号文本混排时才有效果差异，否则设置了该属性任意枚举值和未设置该属性都是一样的排版效果。属性字符串TextStyle中的SuperscriptStyle上下角标样式仅在TextVerticalAlign属性值为TextVerticalAlign.BASELINE时生效，其余垂直对齐方式下上下角标文本和普通文本表现一致，无上下角标效果。
+> - 同一段落中使用同一字号时，需同时设置行高[lineHeight](#lineheight)才会产生垂直对齐效果差异；或同一段落中不同字号文本混排时也会产生效果差异。否则，设置该属性的任意枚举值与不设置该属性的排版效果相同。属性字符串TextStyle中的SuperscriptStyle上下角标样式仅在TextVerticalAlign属性值为TextVerticalAlign.BASELINE时生效，其余垂直对齐方式下上下角标文本和普通文本表现一致，无上下角标效果。
 
 **起始版本：** 20
 

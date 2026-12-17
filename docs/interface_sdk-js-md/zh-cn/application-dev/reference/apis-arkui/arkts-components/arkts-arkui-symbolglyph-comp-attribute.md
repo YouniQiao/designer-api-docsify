@@ -342,6 +342,10 @@ symbolEffect(symbolEffect: SymbolEffect, triggerValue?: number)
 
 设置SymbolGlyph组件动效策略及播放触发器。未通过该接口设置时，默认动效为SymbolEffect对象，默认触发器值为-1。
 
+> **说明：** 
+> 
+> 动效属性，仅支持使用effectStrategy属性或单个symbolEffect属性，不支持多种动效属性混合使用。
+
 **起始版本：** 12
 
 **模型约束：** 此接口仅可在Stage模型下使用。

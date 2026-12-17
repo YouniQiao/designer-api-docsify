@@ -90,20 +90,20 @@ hashCode: string
 
 **系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
 
-## slotType
+## notificationType
 
 ```TypeScript
-slotType: SlotType
+notificationType: NotificationType
 ```
 
 通知类型。
 
-**类型：** [SlotType](arkts-mdm-common-slottype-e.md)
+**类型：** [NotificationType](arkts-mdm-common-notificationtype-e.md)
 
 **起始版本：** 26.1.0
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-<!--Device-NotificationInfo-slotType: SlotType--><!--Device-NotificationInfo-slotType: SlotType-End-->
+<!--Device-NotificationInfo-notificationType: NotificationType--><!--Device-NotificationInfo-notificationType: NotificationType-End-->
 
 **系统能力：** SystemCapability.Customization.EnterpriseDeviceManager

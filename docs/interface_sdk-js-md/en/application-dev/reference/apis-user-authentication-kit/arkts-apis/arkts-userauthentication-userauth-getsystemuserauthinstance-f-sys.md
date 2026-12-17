@@ -40,7 +40,7 @@ Obtain the [SystemUserAuthInstance](arkts-userauthentication-userauth-systemuser
 
 | Type | Description |
 | --- | --- |
-| [SystemUserAuthInstance](arkts-userauthentication-userauth-systemuserauthinstance-i-sys.md) | SystemUserAuthInstance object. After obtaining the instance, call [onResult](arkts-userauthentication-userauth-systemuserauthinstance-i-sys.md#onresult) to subscribe to the authentication result, and then call [start]__LINK__1_ to start authentication. |
+| [SystemUserAuthInstance](arkts-userauthentication-userauth-systemuserauthinstance-i-sys.md) | SystemUserAuthInstance object. After obtaining the instance, call [onResult()](arkts-userauthentication-userauth-systemuserauthinstance-i-sys.md#onresult) to subscribe to the authentication result, and then call [start()](arkts-userauthentication-userauth-systemuserauthinstance-i-sys.md#start) to start authentication. |
 
 **Error codes:**
 

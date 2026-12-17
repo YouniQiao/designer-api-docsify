@@ -4,7 +4,7 @@
 enum VibratorStopMode
 ```
 
-Enumerates vibration stop modes. This type is used to specify the vibration stop mode when the [vibrator.stopVibration<sup>9+</sup>](arkts-sensorservice-vibrator-stopvibration-f.md#stopvibration-2) or [vibrator.stopVibration<sup>9+</sup>](arkts-sensorservice-vibrator-stopvibration-f.md#stopvibration-1) API is called. The stop mode must match that delivered in [VibrateEffect<sup>9+</sup>](arkts-sensorservice-vibrator-vibrateeffect-t.md).
+Enumerates vibration stop modes. This type is used to specify the vibration stop mode when [vibrator.stopVibration<sup>9+</sup>](arkts-sensorservice-vibrator-stopvibration-f.md#stopvibration-2) or [vibrator.stopVibration<sup>9+</sup>](arkts-sensorservice-vibrator-stopvibration-f.md#stopvibration-1) is called. The stop mode must correspond to the mode delivered in [VibrateEffect<sup>9+</sup>](arkts-sensorservice-vibrator-vibrateeffect-t.md). **VIBRATOR_STOP_MODE_TIME** corresponds to the **VibrateTime** type, and **VIBRATOR_STOP_MODE_PRESET** corresponds to the **VibratePreset** type.
 
 **Since:** 8
 
@@ -18,7 +18,7 @@ Enumerates vibration stop modes. This type is used to specify the vibration stop
 VIBRATOR_STOP_MODE_PRESET = 'preset'
 ```
 
-The vibration to stop is in **EffectId** mode.
+Vibration of the [VibratePreset](arkts-sensorservice-vibrator-vibratepreset-i.md) type (preset **EffectId** mode). The value must correspond to the **VibratePreset** type used in **startVibration**.
 
 **Since:** 8
 
@@ -32,7 +32,7 @@ The vibration to stop is in **EffectId** mode.
 VIBRATOR_STOP_MODE_TIME = 'time'
 ```
 
-The vibration to stop is in **duration** mode.
+Vibration of the [VibrateTime](arkts-sensorservice-vibrator-vibratetime-i.md) type (duration mode). The value must correspond to the **VibrateTime** type used in **startVibration**.
 
 **Since:** 8
 

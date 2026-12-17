@@ -35,6 +35,8 @@ getFontByName(fontName: string): font.FontInfo
 
 根据传入的系统字体名称获取系统字体的相关信息。
 
+推荐使用[getFontDescriptorByFullName()](../../apis-arkgraphics2d/arkts-apis/arkts-arkgraphics2d-text-getfontdescriptorbyfullname-f.md)接口获取指定字体类型的字体相关信息。
+
 **起始版本：** 10
 
 **模型约束：** 此接口仅可在Stage模型下使用。

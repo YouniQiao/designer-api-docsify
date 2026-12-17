@@ -12,9 +12,7 @@ import { vibrator } from '@kit.SensorServiceKit';
 function stopVibrationSync(): void
 ```
 
-Stops any form of vibration.
-
-**Atomic service API**: This API can be used in atomic services since API version 12.
+Stops any form of vibrator vibration. If the API is called successfully, the vibrator stops vibrating. This API is a synchronous API. It blocks the main thread until the vibration stops, which may affect UI interaction. Exercise caution when using this API. Use this API when you need to stop all types of vibration immediately and do not care about the asynchronous callback result. This API is suitable for scenarios that require high real-time performance (for example, emergency vibration interruption). After the API is called successfully, all ongoing vibrator vibration on the device stops immediately. If the call fails, an exception will be thrown. You need to use **try catch** to catch the exception. Compared with the asynchronous version [vibrator.stopVibration](arkts-sensorservice-vibrator-stopvibration-f.md), this API is a synchronous API that directly returns the result without a callback, but it will block the main thread. You are advised to use this API in a non-UI thread or preferentially use the asynchronous version in the UI thread to avoid affecting interaction response.
 
 **Since:** 12
 

@@ -4,7 +4,7 @@
 interface ContinuousParam
 ```
 
-Defines the parameters for continuous vibration.
+Defines the parameters for continuous vibration. This API defines the **options** parameter used in [VibratorPatternBuilder.addContinuousEvent](arkts-sensorservice-vibrator-vibratorpatternbuilder-c.md#addcontinuousevent), which specifies the vibration intensity, frequency, vibration adjustment curve, and channel ID of a long vibration event.
 
 **Since:** 18
 
@@ -24,7 +24,7 @@ import { vibrator } from '@kit.SensorServiceKit';
 frequency?: number
 ```
 
-Vibration frequency. This parameter is optional. The value range is [0,100]. If this parameter is left empty, the default value is **50**.
+Vibration frequency. This is an optional parameter. The value must be an integer within the range of [0,100]. The default value is **50**. If this parameter is not specified, the medium frequency is used by default.
 
 **Type:** number
 
@@ -40,7 +40,7 @@ Vibration frequency. This parameter is optional. The value range is [0,100]. If 
 index?: number
 ```
 
-Channel number. This parameter is optional. The value range is [0,2]. If this parameter is left empty, the default value is **0**.
+Vibrator channel ID. This is an optional parameter. The value must be an integer within the range of [0,2]. The default value is **0**. Use scenarios: Different channels correspond to different vibrator components. This parameter is applicable to fine-grained control of multi-vibrator devices. If this parameter is not specified, channel 0 is used by default.
 
 **Type:** number
 
@@ -56,7 +56,7 @@ Channel number. This parameter is optional. The value range is [0,2]. If this pa
 intensity?: number
 ```
 
-Vibration intensity. This parameter is optional. The value range is [0,100]. If this parameter is left empty, the default value is **100**.
+Vibration intensity. This is an optional parameter. The value must be an integer within the range of [0,100]. The default value is **100**. If this parameter is not specified, the maximum intensity is used by default.
 
 **Type:** number
 
@@ -72,7 +72,7 @@ Vibration intensity. This parameter is optional. The value range is [0,100]. If 
 points?: VibratorCurvePoint[]
 ```
 
-Adjustment points of the vibration curve.
+Adjustment points of the vibration curve. Use scenarios: This method is applicable to interaction feedback scenarios where fine-grained control over the vibration intensity and frequency change trend is required. The array must contain four to 16 elements.
 
 **Type:** [VibratorCurvePoint](arkts-sensorservice-vibrator-vibratorcurvepoint-i.md)[]
 

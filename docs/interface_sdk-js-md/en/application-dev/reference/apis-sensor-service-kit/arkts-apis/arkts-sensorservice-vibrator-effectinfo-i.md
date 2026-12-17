@@ -4,7 +4,7 @@
 interface EffectInfo
 ```
 
-Defines the preset effect.
+Defines the preset effect. This object is returned through [vibrator.getEffectInfoSync](arkts-sensorservice-vibrator-geteffectinfosync-f.md), which is used to determine whether the preset vibration effect is supported by the specified vibrator of the specified device.
 
 **Since:** 19
 
@@ -24,7 +24,7 @@ import { vibrator } from '@kit.SensorServiceKit';
 isEffectSupported: boolean
 ```
 
-Whether the preset effect is supported. The value **true** indicates that the preset effect is supported, and the value **false** indicates the opposite.
+Whether a preset effect is supported. If the value is **true**, the preset effect is supported and can be used in [startVibration](arkts-sensorservice-vibrator-startvibration-f.md#startvibration-1). If the value is **false**, the effect is not supported and using the effect ID to trigger vibration may result in poor effect.
 
 **Type:** boolean
 

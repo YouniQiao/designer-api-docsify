@@ -88,7 +88,7 @@ result: number
 token?: Uint8Array
 ```
 
-用户身份认证通过的凭证。
+用户身份认证通过的凭据。
 
 **类型：** Uint8Array
 

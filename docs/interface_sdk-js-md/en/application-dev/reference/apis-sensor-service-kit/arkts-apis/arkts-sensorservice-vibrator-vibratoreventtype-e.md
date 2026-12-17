@@ -4,7 +4,7 @@
 enum VibratorEventType
 ```
 
-Enumerates vibration event types.
+Enumerates vibration event types. This parameter is used to specify the type of a vibration event in the **eventType** field of [VibratorEvent](arkts-sensorservice-vibrator-vibratorevent-i.md).
 
 **Since:** 18
 
@@ -18,7 +18,7 @@ Enumerates vibration event types.
 CONTINUOUS = 0
 ```
 
-Long vibration.
+Long vibration. This method is applicable to scenarios where continuous vibration feedback is required, such as engine vibration and haptic vibration.
 
 **Since:** 18
 
@@ -32,7 +32,7 @@ Long vibration.
 TRANSIENT = 1
 ```
 
-Short vibration.
+Short vibration. This method is applicable to scenarios where short vibration feedback is required, such as tapping and key feedback.
 
 **Since:** 18
 

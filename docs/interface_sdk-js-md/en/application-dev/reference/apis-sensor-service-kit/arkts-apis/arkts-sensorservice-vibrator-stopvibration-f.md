@@ -12,7 +12,7 @@ import { vibrator } from '@kit.SensorServiceKit';
 function stopVibration(stopMode: VibratorStopMode): Promise<void>
 ```
 
-Stops vibration in the specified mode. This API uses a promise to return the result.
+Stops vibration in the specified mode. If the API is called successfully, the vibrator stops vibrating in the specified mode. This API returns the result asynchronously through a promise. Stops the vibration of the specified duration triggered by **VibrateTime** or the preset vibration triggered by **VibratePreset**. If the API is called successfully, the promise returns a value through **resolve**. If the API fails to be called, an error object is returned. If no vibration is in progress, a success message is returned. To stop custom vibration (**VibrateFromFile** and **VibrateFromPattern**, use **vibrator.stopVibration** (**#vibratorstopvibration10-1**). The value of **stopMode** must match the type of **VibrateEffect** used to start the vibration. Otherwise, the vibration cannot be stopped. **VibrateTime** corresponds to **VIBRATOR_STOP_MODE_TIME**, and **VibratePreset** corresponds to **VIBRATOR_STOP_MODE_PRESET**.
 
 **Since:** 9
 
@@ -26,13 +26,13 @@ Stops vibration in the specified mode. This API uses a promise to return the res
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| stopMode | [VibratorStopMode](arkts-sensorservice-vibrator-vibratorstopmode-e.md) | Yes | Vibration stop mode:<br>- **VIBRATOR_STOP_MODE_TIME**: used to stop vibration of the specified duration.<br>- **VIBRATOR_STOP_MODE_PRESET**: used to stop vibration of the preset effect.<br>To stop custom vibration, use [vibrator.stopVibration<sup>10+</sup>](arkts-sensorservice-vibrator-stopvibration-f.md). |
+| stopMode | [VibratorStopMode](arkts-sensorservice-vibrator-vibratorstopmode-e.md) | Yes | Specified vibration stop mode, which is used to stop vibration in the specified mode. The following modes are supported:<br>**VIBRATOR_STOP_MODE_TIME**: used to stop vibration of the [VibrateTime](arkts-sensorservice-vibrator-vibratetime-i.md) type with the specified duration.<br>**VIBRATOR_STOP_MODE_PRESET**: used to stop vibration of the [VibratePreset](arkts-sensorservice-vibrator-vibratepreset-i.md) type with the preset effect. <br>To stop custom vibration ([VibrateFromFile](arkts-sensorservice-vibrator-vibratefromfile-i.md) and [VibrateFromPattern](arkts-sensorservice-vibrator-vibratefrompattern-i.md)), use [vibrator.stopVibration<sup>10+</sup>](arkts-sensorservice-vibrator-stopvibration-f.md). The value of **stopMode** must match the **VibrateEffect** type used to start vibration. Otherwise, the stop operation may fail. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Promise that returns the result. |
+| Promise&lt;void&gt; | Promise used to return the result. If the API is called successfully, the promise returns a value through **resolve**, indicating that the vibration is stopped successfully. If the call fails, the promise returns an error object through **reject**. The error object contains the error code and error message, which can be used to locate the cause of the vibration stop failure. |
 
 **Error codes:**
 
@@ -126,7 +126,7 @@ try {
 function stopVibration(stopMode: VibratorStopMode, callback: AsyncCallback<void>): void
 ```
 
-Stops vibration in the specified mode. This API uses an asynchronous callback to return the result.
+Stops vibration in the specified mode. If the API is called successfully, the vibrator stops vibrating in the specified mode. This API uses an asynchronous callback to return the result. The value of **stopMode** must match the **VibrateEffect** type used to start vibration. **VIBRATOR_STOP_MODE_TIME** is used to stop vibration of the **VibrateTime** type, and **VIBRATOR_STOP_MODE_PRESET** is used to stop vibration of the **VibratePreset** type. Otherwise, the stop operation may be invalid. If the API is called successfully, the vibration in the specified mode stops. If no vibration is in progress, a success message is returned. This API cannot stop custom vibration (**VibrateFromFile** and **VibrateFromPattern**). To stop custom vibration or vibration in all modes, use **vibrator.stopVibration** (**#vibratorstopvibration10**).
 
 **Since:** 9
 
@@ -140,8 +140,8 @@ Stops vibration in the specified mode. This API uses an asynchronous callback to
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| stopMode | [VibratorStopMode](arkts-sensorservice-vibrator-vibratorstopmode-e.md) | Yes | Mode to stop the vibration. The options are as follows:<br>- **VIBRATOR_STOP_MODE_TIME**: used to stop vibration of the specified duration.<br>- **VIBRATOR_STOP_MODE_PRESET**: used to stop vibration of the preset effect.<br>To stop custom vibration, use [vibrator.stopVibration<sup>10+</sup>](#stopvibration-3). |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. If the vibration stops, **err** is **undefined**; otherwise, **err** is an error object. |
+| stopMode | [VibratorStopMode](arkts-sensorservice-vibrator-vibratorstopmode-e.md) | Yes | Specified vibration stop mode, which is used to stop vibration in the specified mode. The following modes are supported:<br>**VIBRATOR_STOP_MODE_TIME**: used to stop vibration of the [VibrateTime](arkts-sensorservice-vibrator-vibratetime-i.md) type with the fixed duration.<br>**VIBRATOR_STOP_MODE_PRESET**: used to stop vibration of the [VibratePreset](arkts-sensorservice-vibrator-vibratepreset-i.md) type with the preset effect. <br>To stop custom vibration ([VibrateFromFile](arkts-sensorservice-vibrator-vibratefromfile-i.md) and [VibrateFromPattern](arkts-sensorservice-vibrator-vibratefrompattern-i.md)), use [vibrator.stopVibration<sup>10+</sup>](#stopvibration-3). The value of **stopMode** must match the **VibrateEffect** type used to start vibration. Otherwise, the stop operation may fail. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. If the vibration stops, **err** is **undefined**; otherwise, **err** is an error object. The callback result can be used to check whether the vibration is stopped successfully. |
 
 **Error codes:**
 
@@ -243,9 +243,7 @@ try {
 function stopVibration(callback: AsyncCallback<void>): void
 ```
 
-Stops vibration in all modes. This API uses an asynchronous callback to return the result.
-
-**Atomic service API**: This API can be used in atomic services since API version 11.
+Stops vibration in all modes. If the API is called successfully, the vibrator stops vibrating. This API uses an asynchronous callback to return the result. This method is used to stop all types of vibration on the device (including **VibrateTime**, **VibratePreset**, **VibrateFromFile**, and **VibrateFromPattern**). This API is applicable to scenarios where all types of vibration need to be stopped immediately, such as when an app exits or a page is switched. Unlike **vibrator.stopVibration** (**#vibratorstopvibration9**) which requires the stop mode to be specified, this method does not require the stop mode to be specified and can stop all types of vibration, including custom vibration.
 
 **Since:** 10
 
@@ -261,7 +259,7 @@ Stops vibration in all modes. This API uses an asynchronous callback to return t
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. If the vibration stops, **err** is **undefined**; otherwise, **err** is an error object. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | Yes | Callback used to return the result. If the vibrator stops vibration successfully, **err** is **undefined**; otherwise, **err** is an error object, which contains the error code and error information. The callback result can be used to check whether all types of vibration are stopped successfully. |
 
 **Error codes:**
 
@@ -298,9 +296,7 @@ try {
 function stopVibration(): Promise<void>
 ```
 
-Stops vibration in all modes. This API uses a promise to return the result.
-
-**Atomic service API**: This API can be used in atomic services since API version 11.
+Stops vibration in all modes. If the API is called successfully, the vibrator stops vibrating. This API returns the result asynchronously through a promise. This method is used to stop all types of vibration on the device (including **VibrateTime**, **VibratePreset**, **VibrateFromFile**, and **VibrateFromPattern**). This API is applicable to scenarios where all types of vibration need to be stopped immediately, such as when an app exits or a page is switched. If the API is called successfully, the promise returns a value through **resolve**. If the operation fails, an error object is returned. Unlike **vibrator.stopVibration** (**#vibratorstopvibration9-1**) which requires the stop mode to be specified, this method does not require the stop mode to be specified and can stop all types of vibration, including custom vibration.
 
 **Since:** 10
 
@@ -316,7 +312,7 @@ Stops vibration in all modes. This API uses a promise to return the result.
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Promise that returns the result. |
+| Promise&lt;void&gt; | Promise used to return the result. If the API is called successfully, the promise returns a value through **resolve**, indicating that all types of vibration are stopped successfully. If the call fails, the promise returns an error object through **reject**. The error object contains the error code and error message, which can be used to locate the cause of the vibration stop failure. |
 
 **Error codes:**
 
@@ -351,7 +347,7 @@ try {
 function stopVibration(param?: VibratorInfoParam): Promise<void>
 ```
 
-Stops vibration based on the specified vibrator parameters. If no parameters are passed, this API stops all vibrators of the local device by default. This API uses a promise to return the result.
+Stops vibration of a specified device. If no parameters are passed, this API stops all vibrators of the local device by default. This API returns the result asynchronously through a promise. This method is used to stop vibration of a specified device or vibrator in a multi-device and multi-vibrator scenario. If no parameter is passed, this API stops all vibrators of the local device by default. If **VibratorInfoParam** is passed, a specific vibrator of a remote device can be specified. If the API is called successfully, the promise returns a value through **resolve**. If the operation fails, an error object is returned. Compared with **vibrator.stopVibration** (**#vibratorstopvibration10-1**) with no parameters passed, this API adds the optional parameter **VibratorInfoParam** to specify the vibrator to stop. **vibrator.stopVibration** stops all vibrators of the local device.
 
 **Since:** 19
 
@@ -365,13 +361,13 @@ Stops vibration based on the specified vibrator parameters. If no parameters are
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| param | [VibratorInfoParam](arkts-sensorservice-vibrator-vibratorinfoparam-i.md) | No | Vibrator parameters, such as the specified device and vibrator. If this parameter is left unspecified, this API applies to all vibrators of the local device by default. |
+| param | [VibratorInfoParam](arkts-sensorservice-vibrator-vibratorinfoparam-i.md) | No | Information about the device and vibrator whose vibration needs to be stopped. If no parameter is passed, all types of vibration on the local device is stopped by default. The default value of **deviceId** is **-1** (local device), and the default value of **vibratorId** is **0** (all vibrators on the device). You can obtain the values of **deviceId** and **vibratorId** by calling [vibrator.getVibratorInfoSync](arkts-sensorservice-vibrator-getvibratorinfosync-f.md) or vibrator.on. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Promise that returns the result. |
+| Promise&lt;void&gt; | Promise used to return the result. If the API is called successfully, the promise returns a value through **resolve**, indicating that the vibration of a specified device is stopped successfully. If the call fails, the promise returns an error object through **reject**. The error object contains the error code and error message, which can be used to locate the cause of the vibration stop failure. |
 
 **Error codes:**
 

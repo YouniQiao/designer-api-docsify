@@ -44,6 +44,7 @@ import { bundleManager } from '@kit.MDMKit';
 | [install](arkts-mdm-bundlemanager-install-f.md#install-1) | Installs specified applications. This API uses a promise to return the result. |
 | [installExistedApp](arkts-mdm-bundlemanager-installexistedapp-f.md#installexistedapp-1) | Install an existing app for a specified user. |
 | [installForResult](arkts-mdm-bundlemanager-installforresult-f.md#installforresult-1) | Installs the application bundle in the specified path and returns the installation result. This API uses a promise to return the result. |
+| [installInhouseApp](arkts-mdm-bundlemanager-installinhouseapp-f.md#installinhouseapp-1) | Installs an in-house application for a specified user. This API uses a promise to return the result. |
 | [installMarketApps](arkts-mdm-bundlemanager-installmarketapps-f.md#installmarketapps-1) | Downloads and installs an application from AppGallery. |
 | [removeAllowedInstallBundlesSync](arkts-mdm-bundlemanager-removeallowedinstallbundlessync-f.md#removeallowedinstallbundlessync-1) | Removes the applications that can be installed by the current or specified user. |
 | [removeDisallowedInstallBundlesSync](arkts-mdm-bundlemanager-removedisallowedinstallbundlessync-f.md#removedisallowedinstallbundlessync-1) | Removes the applications that cannot be installed by the current or specified user. |
@@ -99,6 +100,8 @@ import { bundleManager } from '@kit.MDMKit';
 | [ApplicationInfo](arkts-mdm-bundlemanager-applicationinfo-i.md) | Defines the application information. |
 | [BundleInfo](arkts-mdm-bundlemanager-bundleinfo-i.md) | Describes the application bundle information. |
 | [BundleStorageStats](arkts-mdm-bundlemanager-bundlestoragestats-i.md) | Storage usage information of the application. |
+| [InhouseAppInfo](arkts-mdm-bundlemanager-inhouseappinfo-i.md) | Installation information of an in-house application. |
+| [InhouseModuleInfo](arkts-mdm-bundlemanager-inhousemoduleinfo-i.md) | Information about a module of an in-house application. |
 | [InstallParam](arkts-mdm-bundlemanager-installparam-i.md) | Defines the parameters for application installation. |
 | [Resource](arkts-mdm-bundlemanager-resource-i.md) | Describes application resource information, including the bundle name, module name, and resource ID. |
 | [SignatureInfo](arkts-mdm-bundlemanager-signatureinfo-i.md) | Describes the signature information of the bundle. |

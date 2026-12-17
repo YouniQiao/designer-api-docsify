@@ -12,7 +12,7 @@ import { appManager } from '@kit.AbilityKit';
 function killProcessesByBundleName(bundleName: string, clearPageStack: boolean, appIndex?: number): Promise<void>
 ```
 
-终止指定应用包名的应用进程。使用Promise异步回调。
+终止所有用户下指定应用包名的应用进程。使用Promise异步回调。
 
 **起始版本：** 14
 

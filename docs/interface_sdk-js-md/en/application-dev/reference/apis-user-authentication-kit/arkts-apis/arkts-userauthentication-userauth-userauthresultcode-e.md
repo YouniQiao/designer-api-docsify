@@ -114,7 +114,7 @@ The parameter verification fails. It indicates that the passed parameters do not
 LOCKED = 12500009
 ```
 
-The authenticator is locked. It indicates that the authenticator enters the freeze state because authentication fails for multiple consecutive times. The user needs to wait until the freeze is removed or use the PIN to unlock before continuing authentication. You can call [getAuthLockState](arkts-userauthentication-userauth-getauthlockstate-f.md) to query the specific freeze state.
+Authenticator locked. Indicates that the authenticator enters the frozen state due to multiple consecutive authentication failures. The user can continue authentication only after the freezing is unblocked or the user uses the PIN to unlock the authenticator. You can run the [getAuthLockState()](arkts-userauthentication-userauth-getauthlockstate-f.md) command to query the freezing status.
 
 **Since:** 9
 

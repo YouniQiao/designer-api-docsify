@@ -4,14 +4,14 @@
 interface UserAuthInstance
 ```
 
-Provides APIs for user authentication. The user authentication widget is supported. This API provides complete user authentication capabilities, including subscribing to authentication results and intermediate states, and starting and canceling authentication. The unified authentication widget provides users with a standardized authentication UI and consistent authentication experience.
+Used to perform user authentication and support the use of unified user authentication controls. This interface provides complete user authentication capabilities, including subscribing to authentication results, subscribing to authentication status, starting authentication, and canceling authentication. The unified authentication control provides a standard authentication interface and consistent authentication experience for users.
 
-Before using the APIs of **UserAuthInstance**, you must obtain a **UserAuthInstance** instance by using [getUserAuthInstance](arkts-userauthentication-userauth-getuserauthinstance-f.md).
+Before using the following APIs, use the [getUserAuthInstance()](arkts-userauthentication-userauth-getuserauthinstance-f.md) method to obtain the UserAuthInstance object.
 
-> **NOTE:** 
-
-> Each **UserAuthInstance** can be used for only one authentication process. To perform authentication again, you
-> must obtain a new **UserAuthInstance** instance.
+> **Note:** 
+> 
+> Each UserAuthInstance instance can only be used for one authentication process. If re-authentication is required,
+> the UserAuthInstance instance must be obtained again.
 
 **Since:** 10
 

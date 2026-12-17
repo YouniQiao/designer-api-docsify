@@ -18,7 +18,7 @@ Define the background style of span.
 borderColor?: ResourceColor
 ```
 
-Text background border color. Default value: **Color.Transparent**.
+Text background border color. The default value follows the font color.
 
 **Type:** [ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)
 

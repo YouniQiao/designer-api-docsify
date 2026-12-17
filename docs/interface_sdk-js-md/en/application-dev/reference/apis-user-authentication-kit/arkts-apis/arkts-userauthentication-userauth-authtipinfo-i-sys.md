@@ -24,7 +24,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 extraInfo?: Uint8Array
 ```
 
-Extended information corresponding to the intermediate state. This field is returned only through [SystemUserAuthInstance.onAcquireInfo](arkts-userauthentication-userauth-systemuserauthinstance-i-sys.md#onacquireinfo). For the authentication prompt callback of UserAuthInstance, this field is undefined. If the authentication executor does not provide extended information, an empty Uint8Array is returned.
+Extended information corresponding to the intermediate state. This field is returned only through [SystemUserAuthInstance.onAcquireInfo()](arkts-userauthentication-userauth-systemuserauthinstance-i-sys.md#onacquireinfo). For the authentication prompt callback of UserAuthInstance, this field is undefined. If the authentication executor does not provide extended information, an empty Uint8Array is returned.
 
 **Type:** Uint8Array
 

@@ -53,7 +53,7 @@ let faceAuthManager = new faceAuth.FaceAuthManager();
 setSurfaceId(surfaceId: string): void
 ```
 
-Sets the **SurfaceId** of the face preview page during face enrollment. This API must be used together with [addCredential](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-osaccount-useridentitymanager-c-sys.md#addcredential). Use the [getXComponentSurfaceId](../../apis-arkui/arkts-components/arkts-arkui-xcomponent-comp-xcomponentcontroller-c.md#getxcomponentsurfaceid) method to obtain the **SurfaceId** of the **XComponent** component to display the face preview page.
+This parameter is used to set the surface ID on the face preview page during face recording. This API must be used together with [addCredential()](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-osaccount-useridentitymanager-c-sys.md#addcredential). The [getXComponentSurfaceId()](../../apis-arkui/arkts-components/arkts-arkui-xcomponent-comp-xcomponentcontroller-c.md#getxcomponentsurfaceid) method is used to obtain the surface ID of the XComponent component to display the face preview image.
 
 **Since:** 9
 
@@ -69,7 +69,7 @@ Sets the **SurfaceId** of the face preview page during face enrollment. This API
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| surfaceId | string | Yes | ID of the surface held by [XComponent](../../apis-arkui/arkts-components/arkts-arkui-xcomponent-comp.md). This ID is used to display the face preview page during face enrollment. <br>**Note:** A valid **surfaceId** must be obtained through the [getXComponentSurfaceId](../../apis-arkui/arkts-components/arkts-arkui-xcomponent-comp-xcomponentcontroller-c.md#getxcomponentsurfaceid) method after **XComponent** initialization. An invalid **surfaceId** may cause the preview page to fail to display or the API call to fail. |
+| surfaceId | string | Yes | [XComponent](../../apis-arkui/arkts-components/arkts-arkui-xcomponent-comp.md)The ID of the held surface. Used to display face images during face recording. Face preview image. <br>**Note:** After the XComponent is initialized, The [getXComponentSurfaceId()](../../apis-arkui/arkts-components/arkts-arkui-xcomponent-comp-xcomponentcontroller-c.md#getxcomponentsurfaceid) method obtains a valid surface ID. If an invalid surface ID is transferred, SurfaceId may cause preview image display failure or interface invoking failure. |
 
 **Error codes:**
 

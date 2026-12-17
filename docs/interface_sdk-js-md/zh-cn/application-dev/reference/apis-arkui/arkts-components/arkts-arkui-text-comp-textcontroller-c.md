@@ -68,6 +68,18 @@ setStyledString(value: StyledString): void
 
 触发绑定或更新属性字符串。
 
+> **说明：** 
+> 
+> 多次调用setStyledString，会用新的入参覆盖已绑定的属性字符串，而不是叠加新的入参。
+> 
+> 属性字符串通过controller绑定时，需要等待布局完成后，绑定生效。当measure和setStyledString同时使用，开发者需要通过@ohos.arkui.inspector (布局回调)判断布局完成，再绑定属性字符串。
+> 
+> 在API version 14及以下版本，开发者调用TextController的setStyledString接口设置属性字符串，如果调用时TextController还未绑定对应的Text，则此次设置无效。
+> 
+> 从API version 15开始，TextController会保存设置的属性字符串。当TextController已经和Text绑定，则Text会自动设置属性字符串，显示对应的样式。
+> 
+> 这一区别体现在aboutToAppear中设置属性字符串，API 14及以下版本不生效，API 15及以上版本生效，推荐用法请参考创建并应用StyledString和MutableStyledString。
+
 **起始版本：** 12
 
 **模型约束：** 此接口仅可在Stage模型下使用。

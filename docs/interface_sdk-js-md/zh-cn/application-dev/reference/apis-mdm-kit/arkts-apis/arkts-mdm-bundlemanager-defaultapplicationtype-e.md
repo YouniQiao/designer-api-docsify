@@ -4,6 +4,8 @@
 enum DefaultApplicationType
 ```
 
+默认应用的类型。
+
 **起始版本：** 26.1.0
 
 <!--Device-bundleManager-enum DefaultApplicationType--><!--Device-bundleManager-enum DefaultApplicationType-End-->
@@ -15,6 +17,8 @@ enum DefaultApplicationType
 ```TypeScript
 AUDIO = 2
 ```
+
+音频播放应用。
 
 **起始版本：** 26.1.0
 
@@ -30,6 +34,8 @@ AUDIO = 2
 BROWSER = 0
 ```
 
+浏览器应用。
+
 **起始版本：** 26.1.0
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -43,6 +49,8 @@ BROWSER = 0
 ```TypeScript
 EMAIL = 8
 ```
+
+电子邮件应用。
 
 **起始版本：** 26.1.0
 
@@ -58,6 +66,8 @@ EMAIL = 8
 EXCEL = 6
 ```
 
+Excel文档查看应用。
+
 **起始版本：** 26.1.0
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -71,6 +81,8 @@ EXCEL = 6
 ```TypeScript
 IMAGE = 1
 ```
+
+图片查看应用。
 
 **起始版本：** 26.1.0
 
@@ -86,6 +98,8 @@ IMAGE = 1
 PDF = 4
 ```
 
+PDF查看应用。
+
 **起始版本：** 26.1.0
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -99,6 +113,8 @@ PDF = 4
 ```TypeScript
 PPT = 7
 ```
+
+PPT文档查看应用。
 
 **起始版本：** 26.1.0
 
@@ -114,6 +130,8 @@ PPT = 7
 VIDEO = 3
 ```
 
+视频播放应用。
+
 **起始版本：** 26.1.0
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -127,6 +145,8 @@ VIDEO = 3
 ```TypeScript
 WORD = 5
 ```
+
+Word文档查看应用。
 
 **起始版本：** 26.1.0
 

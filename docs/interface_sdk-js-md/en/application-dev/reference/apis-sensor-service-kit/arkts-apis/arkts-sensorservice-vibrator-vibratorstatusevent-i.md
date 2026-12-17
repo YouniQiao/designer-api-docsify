@@ -4,7 +4,7 @@
 interface VibratorStatusEvent
 ```
 
-Defines the vibrator status change event.
+Defines the vibrator status change event. This object is passed through the [vibrator.on callback when a vibrator goes online or offline.
 
 **Since:** 19
 
@@ -24,7 +24,7 @@ import { vibrator } from '@kit.SensorServiceKit';
 deviceId: number
 ```
 
-Device ID.
+Device ID. It can be used in APIs such as [startVibration](arkts-sensorservice-vibrator-startvibration-f.md#startvibration-1). and [stopVibration](arkts-sensorservice-vibrator-stopvibration-f.md#stopvibration-5) to specify the target device.
 
 **Type:** number
 
@@ -40,7 +40,7 @@ Device ID.
 isVibratorOnline: boolean
 ```
 
-Vibrator status. The value **true** indicates that the device is online, and the value **false** indicates the opposite.
+Whether a vibrator is online. The value **true** indicates that the vibrator is online and can be used to trigger vibration. The value **false** indicates that the vibrator is offline and cannot be used.
 
 **Type:** boolean
 
@@ -56,7 +56,7 @@ Vibrator status. The value **true** indicates that the device is online, and the
 timestamp: number
 ```
 
-Timestamp when the event is reported, in milliseconds.
+Event timestamp, in ms.
 
 **Type:** number
 

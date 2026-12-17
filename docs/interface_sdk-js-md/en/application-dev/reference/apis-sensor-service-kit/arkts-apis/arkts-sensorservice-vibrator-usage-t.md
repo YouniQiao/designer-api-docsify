@@ -4,9 +4,7 @@
 type Usage = 'unknown' | 'alarm' | 'ring' | 'notification' | 'communication' | 'touch' | 'media' | 'physicalFeedback' | 'simulateReality'
 ```
 
-Enumerates the vibration scenarios.
-
-**Atomic service API**: This API can be used in atomic services since API version 11.
+Enumerates the vibration scenarios. Different **usage** values correspond to different system vibration control rules. You need to select a proper **usage** value based on the actual service scenario.
 
 <!--RP1End-->
 
@@ -20,12 +18,12 @@ Enumerates the vibration scenarios.
 
 | Type | Description |
 | --- | --- |
-| 'unknown' | Unknown scenario, with the lowest priority. This parameter has a fixed value of **unknown**. |
-| 'alarm' | Vibration for alarms. This parameter has a fixed value of **alarm**. |
-| 'ring' | Vibration for ringing. This parameter has a fixed value of **ring**. |
-| 'notification' | Vibration for notification. This parameter has a fixed value of **notification**. |
-| 'communication' | Vibration for communication. This parameter has a fixed value of **communication**. |
-| 'touch' | Vibration for touch. This parameter has a fixed value of **touch**. |
-| 'media' | Vibration for media. This parameter has a fixed value of **media**. |
-| 'physicalFeedback' | Vibration for physical feedback. This parameter has a fixed value of **physicalFeedback**. |
-| 'simulateReality' | Vibration for simulated reality. This parameter has a fixed value of **simulateReality**. |
+| 'unknown' | Unknown vibration scenario, lowest priority. This parameter has a fixed value of **unknown**. It is not controlled by any specific vibration switch. |
+| 'alarm' | Alarm vibration scenario. This parameter has a fixed value of **alarm**. It is controlled by the alarm vibration switch. |
+| 'ring' | Ringing vibration scenario. This parameter has a fixed value of **ring**. It is controlled by the ring vibration switch. |
+| 'notification' | Notification vibration scenario. This parameter has a fixed value of **notification**. It is controlled by the notification vibration switch. |
+| 'communication' | Communication vibration scenario. This parameter has a fixed value of **communication**. It is controlled by the communication vibration switch. |
+| 'touch' | Touch vibration scenario. This parameter has a fixed value of **touch**. It is controlled by the haptic vibration switch. |
+| 'media' | Multimedia vibration scenario. This parameter has a fixed value of **media**. It is controlled by the media vibration switch. |
+| 'physicalFeedback' | Physical feedback vibration scenario. This parameter has a fixed value of **physicalFeedback**. It is controlled by the physical feedback vibration switch. |
+| 'simulateReality' | Simulated reality vibration scenario. This parameter has a fixed value of **simulateReality**. It is controlled by the simulated reality vibration switch. |

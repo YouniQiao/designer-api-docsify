@@ -1,14 +1,6 @@
 # @ohos.userIAM.companionDeviceAuth(Companion Device Authentication)
 
-The **companionDeviceAuth** module is an important part of the OpenHarmony user identity and access management (UserIAM) system. It is dedicated to companion device authentication management. This module provides the system application with capabilities such as querying and subscribing to companion devices, and managing the business scope.
-
-This module applies to the following scenarios:
-
-- Managing the authentication relationship between a companion device and the primary device. 
-- Querying and subscribing to the status changes of a companion device. 
-- Managing the business scope supported by a companion device. 
-- Implementing continuous authentication. 
-- Processing device selection and registration.
+The **companionDeviceAuth** module is an important part of the OpenHarmony User Identity Authentication System(UserIAM) and is dedicated to accompanying device authentication management. This module provides capabilities such as device query, subscription, and service scope management for system applications. Design logic: Accompanying device authentication adopts the mode in which the host cooperates with the companion device. The primary device adds another device as a companion device through the binding process. During the binding process, the two ends complete key negotiation and distribute the initial authentication token. The authentication mode includes token authentication and delegated authentication. Token authentication calculates the message authentication code(MAC) based on the token issued by the master device to the companion device to complete identity verification. Delegated authentication: The master device entrusts the companion device to perform local authentication and return the result. The token issued by the master device carries the authentication trust level. The life cycle of the token includes issuing, timeout, revocation, and offline of the associated device. The authentication state of the companion device is determined by the token life cycle and the authentication hold state(such as the wearing state and the connected state). An application subscribes to the template status, available device changes, and continuous authentication status through the status listener. The system proactively notifies the changes through callback. This module is mainly used in the following scenarios: - Manage the authentication relationship between the associated equipment and the main equipment. - Query and subscribe to status changes of associated devices. - Manage the scope of services supported by the companion equipment. - Implement continuous authentication. - Handles device selection and registration.
 
 **Since:** 23
 
@@ -49,7 +41,7 @@ import { companionDeviceAuth } from '@kit.UserAuthenticationKit';
 | [DeviceSelectResult](arkts-userauthentication-companiondeviceauth-deviceselectresult-i-sys.md) | Returns the result of companion device selection. It is used to return the device information and extended context selected by the user in the device selection callback. |
 | [DeviceStatus](arkts-userauthentication-companiondeviceauth-devicestatus-i-sys.md) | Defines the device status information. It is used to describe the current status of a companion device, including the device service identifier, user name, model information, device name, online status, list of supported business IDs, and device sub-identity credential name. |
 | [PasscodePromptParams](arkts-userauthentication-companiondeviceauth-passcodepromptparams-i-sys.md) | Defines the parameters of a passcode input request, used to pass context information such as the challenge value. |
-| [StatusMonitor](arkts-userauthentication-companiondeviceauth-statusmonitor-i-sys.md) | Status monitor object. It is used to listen for or obtain information such as the template status, continuous authentication status, and available device status. This object can be obtained by calling [getStatusMonitor](arkts-userauthentication-companiondeviceauth-getstatusmonitor-f-sys.md). |
+| [StatusMonitor](arkts-userauthentication-companiondeviceauth-statusmonitor-i-sys.md) | Status listener object. Monitors or obtains information such as the template status, continuous authentication status, and device status. Get this object through [getStatusMonitor()](arkts-userauthentication-companiondeviceauth-getstatusmonitor-f-sys.md). |
 | [TemplateStatus](arkts-userauthentication-companiondeviceauth-templatestatus-i-sys.md) | Describes the complete status information about a registered companion device authentication template, including the template ID, data confirmation status, validity, user ID, time when the template is added, supported services, and associated device status. |
 <!--DelEnd-->
 

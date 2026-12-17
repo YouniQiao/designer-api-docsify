@@ -54,7 +54,7 @@ EFFECT_IME_STRENGTH1 = 'haptic.grade.normal.strength1'
 EFFECT_IME_STRENGTH2 = 'haptic.grade.normal.strength2'
 ```
 
-输入法键盘的振动效果。强度为2。
+输入法键盘的振动效果，强度为2。
 
 **起始版本：** 26.1.0
 

@@ -4,7 +4,7 @@
 export const enum TextSelectionClearPolicy
 ```
 
-TextSelectionClearPolicy的枚举
+文本选择清除策略枚举。
 
 **起始版本：** 26.0.0
 

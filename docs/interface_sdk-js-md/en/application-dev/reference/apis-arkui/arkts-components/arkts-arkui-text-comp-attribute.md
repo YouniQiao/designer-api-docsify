@@ -471,7 +471,7 @@ When the AI menu feature is enabled, selecting text in the component allows the 
 
 When the AI menu is active, the corresponding menu item is displayed only if the selected range contains exactly one complete AI entity. This menu item does not appear at the same time as the **askAI** menu item in [TextMenuItemId](../arkts-apis/arkts-arkui-textmenuitemid-c.md).
 
-This feature is only effective when CopyOptions is set to **CopyOptions.LocalDevice** or **CopyOptions.CrossDevice**.
+This feature is only effective when CopyOptions is set to **CopyOptions.LocalDevice** or **CopyOptions.CROSS_DEVICE**.
 
 This attribute is invalid in the cross-node selection scenario of [SelectionContainer](arkts-arkui-selectioncontainer-comp.md). The corresponding AI menu item is not displayed in the text selection menu.
 
@@ -654,7 +654,7 @@ For example, the input format for monospaced clock fonts is "ss01" on.
 > sure the sum of the components' main axis sizes does not exceed the main axis size of the container, you can set
 > [layoutWeight](arkts-arkui-common-comp-commonmethod-c.md#layoutweight) or use the [flex layout](arkts-arkui-common-comp-commonmethod-c.md).
 > 
-> The system's default font supports the following ligatures: Th, fb, ff, fb, ffb, ffh, ffi, ffk, ffl, fh, fi, fk,
+> The system's default font supports the following ligatures: Th, fb, ff, ffb, ffh, ffi, ffk, ffl, fh, fi, fk,
 > fl, rf, rt, rv, rx, ry. These ligatures may cause unexpected effects of spans and styled strings. Disabling the
 > ligature feature can avoid this issue.
 > 
@@ -1739,7 +1739,7 @@ Sets the join style of the text stroke.
 strokeWidth(width: Optional<LengthMetrics>)
 ```
 
-Sets the text stroke width.
+Sets the text stroke width.If this API is not called, the default value 0 is used, and no stroke is applied.
 
 **Since:** 26.1.0
 
@@ -1757,7 +1757,7 @@ Sets the text stroke width.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| width | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md)&gt; | Yes | Text stroke width. When the unit of **LengthMetrics** is **px**:<br>Values &lt; 0: solid text.<br>Values &gt; 0: outlined text. <br>Default value: **0** (no stroke). |
+| width | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md)&gt; | Yes | Text stroke width.When the unit attribute of the LengthMetrics object is LengthUnit.PERCENT, the current setting does not take effect and the default value is used. <br>Values &lt; 0: solid text.<br>Values &gt; 0: outlined text. |
 
 ## tailIndents
 

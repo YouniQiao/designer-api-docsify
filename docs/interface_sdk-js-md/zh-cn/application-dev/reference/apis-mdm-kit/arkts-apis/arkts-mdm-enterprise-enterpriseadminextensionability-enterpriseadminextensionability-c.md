@@ -774,6 +774,30 @@ export default class EnterpriseAdminAbility extends EnterpriseAdminExtensionAbil
 }
 ```
 
+## onInhouseAppInstallResult
+
+```TypeScript
+onInhouseAppInstallResult(bundleName: string, accountId: number, installationResult: common.InstallationResult): void
+```
+
+In-house应用静默安装结果回调，由[bundleManager.installInhouseApp](arkts-mdm-bundlemanager-installinhouseapp-f.md)创建的安装任务执行结束时回调，回调中包含应用包名、账号ID和安装结果。与上报应用市场应用安装结果的[onMarketAppInstallResult](#onmarketappinstallresult)不同，本回调专门上报In-house应用的安装结果，两者按安装类型分别触发。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-EnterpriseAdminExtensionAbility-onInhouseAppInstallResult(bundleName: string, accountId: number, installationResult: common.InstallationResult): void--><!--Device-EnterpriseAdminExtensionAbility-onInhouseAppInstallResult(bundleName: string, accountId: number, installationResult: common.InstallationResult): void-End-->
+
+**系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| bundleName | string | 是 | 已安装应用的包名，取自安装清单中的app.bundleName字段。 |
+| accountId | number | 是 | 本次安装结果回调携带的账号ID。取值范围：大于等于0。 |
+| installationResult | [common.InstallationResult](arkts-mdm-common-installationresult-i.md) | 是 | In-house应用的安装结果。其中result为安装任务上报的状态原值，0表示应用安装成功，非0表示安装失败；message为安装结果消息。 |
+
 ## onKeyEvent
 
 ```TypeScript

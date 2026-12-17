@@ -12,7 +12,7 @@ import { vibrator } from '@kit.SensorServiceKit';
 function isHdHapticSupported(): boolean
 ```
 
-Checks whether HD vibration is supported.
+Checks whether the device supports HD vibration. This method is used to check whether the device supports HD vibration before triggering it, preventing poor vibration effects or error code 801 when **VibrateFromFile** or **VibrateFromPattern** is called on a device that does not support HD vibration. If **true** is returned, the device supports HD vibration, and you can use **VibrateFromFile** or **VibrateFromPattern** to trigger vibration. If **false** is returned, the device does not support HD vibration, and using a custom vibration type will return error code 801 or result in poor vibration effects.
 
 **Since:** 12
 
@@ -24,7 +24,7 @@ Checks whether HD vibration is supported.
 
 | Type | Description |
 | --- | --- |
-| boolean | Whether HD vibration is supported. The value **true** indicates that HD vibration is supported, and the value **false** indicates the opposite. |
+| boolean | Whether HD vibration is supported. The value **true** indicates that HD vibration is supported, and the **VibrateFromFile** and **VibrateFromPattern** types can be used. **false** indicates that HD vibration is not supported. If a custom vibration type is used, error code 801 may be returned or the effect may be poor. |
 
 **Error codes:**
 

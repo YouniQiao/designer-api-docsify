@@ -4,9 +4,7 @@
 interface VibrateTime
 ```
 
-Represents vibration of the specified duration.
-
-**Atomic service API**: This API can be used in atomic services since API version 11.
+Represents vibration of the specified duration. This API provides basic control over the start and stop of vibration, but does not support customization of vibration intensity, frequency, or other parameters.
 
 **Since:** 9
 
@@ -26,7 +24,7 @@ import { vibrator } from '@kit.SensorServiceKit';
 duration: number
 ```
 
-Vibration duration, in ms. The value range is (0,1800000]. The maximum vibration duration varies with devices due to different component protection design specifications of drivers provided by different vendors. It is recommended that a single vibration duration be less than or equal to 10s to maximize user experience.
+Continuous vibration duration of the vibrator, in ms. The value must be an integer within the range of (0,1800000]. The maximum vibration duration varies with devices due to different component protection design specifications of drivers provided by different vendors. It is recommended that a single vibration duration be less than or equal to 10,000 ms (10s) to maximize user experience.
 
 **Type:** number
 
@@ -44,7 +42,7 @@ Vibration duration, in ms. The value range is (0,1800000]. The maximum vibration
 type: 'time'
 ```
 
-The value is **time**, indicating vibration of the specified duration.
+The value is **'time'**, indicating vibration of the specified duration. The value is fixed and cannot be changed.
 
 **Type:** 'time'
 

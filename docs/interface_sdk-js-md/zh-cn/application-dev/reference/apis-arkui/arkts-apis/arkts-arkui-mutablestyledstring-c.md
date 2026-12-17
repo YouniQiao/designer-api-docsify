@@ -6,11 +6,13 @@ declare class MutableStyledString extends StyledString
 
 继承于[StyledString](arkts-arkui-styledstring-c.md)类。
 
-> **以下接口异常入参处理统一说明：**
+> **说明：** 
 > 
-> 当start和length越界或者必填传入undefined时，会抛出异常；
+> 以下接口异常入参统一处理：
 > 
-> 当styledKey和styledValue传入异常值或者两者对应关系不匹配时，会抛出异常。
+> - 当start和length越界或者必填传入undefined时，会抛出异常；
+> 
+> - 当styledKey和styledValue传入异常值或者两者对应关系不匹配时，会抛出异常。
 
 **继承/实现关系：** MutableStyledString extends [StyledString](arkts-arkui-styledstring-c.md)
 
@@ -331,6 +333,10 @@ setStyle(spanStyle: SpanStyle): void
 ```
 
 为指定范围内容设置指定类型新样式。
+
+> **说明：** 
+> 
+> 样式的最小颗粒度是StyledStringValue，如果设置了多个相同的StyledStringValue，只有最后一次设置会生效。如设置两个属性不同的TextStyle，则只有第二次设置的TextStyle生效。
 
 **起始版本：** 12
 

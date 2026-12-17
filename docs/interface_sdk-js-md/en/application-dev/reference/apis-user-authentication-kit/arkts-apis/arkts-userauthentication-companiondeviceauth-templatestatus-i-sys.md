@@ -46,7 +46,7 @@ Time when the template is added, of the **Date** object type.
 authTrustLevel?: UserAuth.AuthTrustLevel
 ```
 
-Indicates the highest authentication trust level that the associated device can achieve. Values are ATL1 (10000), ATL2 (20000), ATL3 (30000), or ATL4 (40000). The higher the level, the stronger the authentication security.
+Indicates the highest authentication trust level that can be achieved by the associated device. The value can be ATL1(10000), ATL2(20000), ATL3(30000), or ATL4(40000). The higher the level, the higher the authentication security.
 
 **Type:** [UserAuth.AuthTrustLevel](arkts-userauthentication-userauth-authtrustlevel-e.md)
 
@@ -86,7 +86,7 @@ Device status information. It specifies the current status of the companion devi
 enabledBusinessIds: number[]
 ```
 
-List of supported business IDs. It specifies the business scenarios where the template is enabled. You can update the business scenarios by calling the [updateEnabledBusinessIds](arkts-userauthentication-companiondeviceauth-updateenabledbusinessids-f-sys.md) API.
+List of supported service IDs. Service scenario scope that has been enabled in the template, which can be updated through the [updateEnabledBusinessIds()](arkts-userauthentication-companiondeviceauth-updateenabledbusinessids-f-sys.md) interface.
 
 **Type:** number[]
 

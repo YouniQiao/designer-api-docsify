@@ -93,7 +93,7 @@ readonly appProvisionType: string
 ## appUid
 
 ```TypeScript
-readonly appUid: number
+readonly appUid?: number
 ```
 
 应用的 UID.
@@ -104,7 +104,7 @@ readonly appUid: number
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-<!--Device-ApplicationInfo-readonly appUid: number--><!--Device-ApplicationInfo-readonly appUid: number-End-->
+<!--Device-ApplicationInfo-readonly appUid?: number--><!--Device-ApplicationInfo-readonly appUid?: number-End-->
 
 **系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
 

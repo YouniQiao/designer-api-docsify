@@ -4,7 +4,7 @@
 interface VibrateFromPattern
 ```
 
-Defines the custom vibration effect.
+Defines the custom vibration effect. This mode is suitable for interactive feedback scenarios that require flexible combination of vibration events (such as realistic effects triggered by emoji packs, or feedback for in-game actions/mechanics). Compared with **VibrateFromFile**, which is designed for effects pre-defined in files and transfers vibration events as file descriptors, **VibrateFromPattern** offers more flexible arrangement and combination of vibration events, transferring them as an array of vibration events.
 
 **Since:** 18
 
@@ -24,7 +24,7 @@ import { vibrator } from '@kit.SensorServiceKit';
 pattern: VibratorPattern
 ```
 
-Array of vibration events.
+A [VibratorPattern](arkts-sensorservice-vibrator-vibratorpattern-i.md) object returned by the [build](arkts-sensorservice-vibrator-vibratorpatternbuilder-c.md#build) method. You need to add vibration events using [VibratorPatternBuilder](arkts-sensorservice-vibrator-vibratorpatternbuilder-c.md) before calling the **build** method to generate a **VibratorPattern** object.
 
 **Type:** [VibratorPattern](arkts-sensorservice-vibrator-vibratorpattern-i.md)
 
@@ -40,7 +40,7 @@ Array of vibration events.
 type: 'pattern'
 ```
 
-If the value is **pattern**, the vibrator vibrates based on the specified pattern.
+If the value is **'pattern'**, the vibrator vibrates based on the specified pattern. The value is fixed and cannot be changed.
 
 **Type:** 'pattern'
 

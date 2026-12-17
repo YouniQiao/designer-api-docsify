@@ -4,7 +4,7 @@
 declare interface MultiShadowOptions
 ```
 
-投影样式参数。
+投影样式。
 
 **起始版本：** 10
 

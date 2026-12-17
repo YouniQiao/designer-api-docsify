@@ -196,6 +196,7 @@
   - [getInstalledBundleStorageStats](arkts-mdm-bundlemanager-getinstalledbundlestoragestats-f.md)
   - [installExistedApp](arkts-mdm-bundlemanager-installexistedapp-f.md)
   - [installForResult](arkts-mdm-bundlemanager-installforresult-f.md)
+  - [installInhouseApp](arkts-mdm-bundlemanager-installinhouseapp-f.md)
   - [installMarketApps](arkts-mdm-bundlemanager-installmarketapps-f.md)
   - [removeAllowedInstallBundlesSync](arkts-mdm-bundlemanager-removeallowedinstallbundlessync-f.md)
   - [removeDisallowedInstallBundlesSync](arkts-mdm-bundlemanager-removedisallowedinstallbundlessync-f.md)
@@ -229,6 +230,8 @@
   - [ApplicationInfo](arkts-mdm-bundlemanager-applicationinfo-i.md)
   - [BundleInfo](arkts-mdm-bundlemanager-bundleinfo-i.md)
   - [BundleStorageStats](arkts-mdm-bundlemanager-bundlestoragestats-i.md)
+  - [InhouseAppInfo](arkts-mdm-bundlemanager-inhouseappinfo-i.md)
+  - [InhouseModuleInfo](arkts-mdm-bundlemanager-inhousemoduleinfo-i.md)
   - [InstallParam](arkts-mdm-bundlemanager-installparam-i.md)
   - [Resource](arkts-mdm-bundlemanager-resource-i.md)
   - [SignatureInfo](arkts-mdm-bundlemanager-signatureinfo-i.md)
@@ -252,9 +255,9 @@
   - [ManagedFeature](arkts-mdm-common-managedfeature-e.md)
   - [ManagedPolicy](arkts-mdm-common-managedpolicy-e.md)
   - [NetworkInterfaceState](arkts-mdm-common-networkinterfacestate-e.md)
+  - [NotificationType](arkts-mdm-common-notificationtype-e.md)
   - [QueryPolicy](arkts-mdm-common-querypolicy-e.md)
   - [Result](arkts-mdm-common-result-e.md)
-  - [SlotType](arkts-mdm-common-slottype-e.md)
   - [StartupScene](arkts-mdm-common-startupscene-e.md)
 <!--Del-->
 - [@ohos.enterprise.dateTimeManager（系统时间管理）](arkts-mdm-enterprise-datetimemanager.md)<!--DelEnd-->

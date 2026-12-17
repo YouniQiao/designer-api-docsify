@@ -29,7 +29,7 @@ import { appManager } from '@kit.AbilityKit';
 | [isRamConstrainedDevice](arkts-ability-appmanager-isramconstraineddevice-f.md#isramconstraineddevice-2) | 查询当前设备是否为RAM受限设备（内存资源严重受限的设备）。使用callback异步回调。 |
 | [isRunningInStabilityTest](arkts-ability-appmanager-isrunninginstabilitytest-f.md#isrunninginstabilitytest-1) | 查询当前系统是否处于稳定性测试场景。使用callback异步回调。 |
 | [isRunningInStabilityTest](arkts-ability-appmanager-isrunninginstabilitytest-f.md#isrunninginstabilitytest-2) | 查询当前系统是否处于稳定性测试场景。使用Promise异步回调。 |
-| [killProcessesByBundleName](arkts-ability-appmanager-killprocessesbybundlename-f.md#killprocessesbybundlename-1) | 终止指定应用包名的应用进程。使用Promise异步回调。 |
+| [killProcessesByBundleName](arkts-ability-appmanager-killprocessesbybundlename-f.md#killprocessesbybundlename-1) | 终止所有用户下指定应用包名的应用进程。使用Promise异步回调。 |
 | [off('applicationState')](arkts-ability-appmanager-off-f.md#offapplicationstate) | 注销应用状态监听器。使用callback异步回调。 |
 | [off('applicationState')](arkts-ability-appmanager-off-f.md#offapplicationstate) | 注销应用状态监听器。使用Promise异步回调。 |
 | [offFocusedApplicationChanged](arkts-ability-appmanager-offfocusedapplicationchanged-f.md#offfocusedapplicationchanged-1) | 注销用于监听获焦应用变化的观察者。 |
@@ -62,8 +62,8 @@ import { appManager } from '@kit.AbilityKit';
 | [isApplicationRunning](arkts-ability-appmanager-isapplicationrunning-f-sys.md#isapplicationrunning-2) | 查询所有用户下指定包名的应用是否正在运行。使用callback异步回调。 |
 | [isSharedBundleRunning](arkts-ability-appmanager-issharedbundlerunning-f-sys.md#issharedbundlerunning-1) | 检查共享库是否正在使用。使用Promise异步回调。 |
 | [isSharedBundleRunning](arkts-ability-appmanager-issharedbundlerunning-f-sys.md#issharedbundlerunning-2) | 检查共享库是否正在使用。使用callback异步回调。 |
-| [killProcessesByBundleName](arkts-ability-appmanager-killprocessesbybundlename-f-sys.md#killprocessesbybundlename-1) | 通过Bundle名称终止进程。使用Promise异步回调。 |
-| [killProcessesByBundleName](arkts-ability-appmanager-killprocessesbybundlename-f-sys.md#killprocessesbybundlename-2) | 通过Bundle名称终止进程。使用callback异步回调。 |
+| [killProcessesByBundleName](arkts-ability-appmanager-killprocessesbybundlename-f-sys.md#killprocessesbybundlename-1) | 通过Bundle名称终止所有用户下的进程。使用Promise异步回调。 |
+| [killProcessesByBundleName](arkts-ability-appmanager-killprocessesbybundlename-f-sys.md#killprocessesbybundlename-2) | 通过Bundle名称终止所有用户下的进程。使用callback异步回调。 |
 | [killProcessesInBatch](arkts-ability-appmanager-killprocessesinbatch-f-sys.md#killprocessesinbatch-1) | 批量终止进程。使用Promise异步回调。该接口在PC/2in1中可正常调用，在其他设备类型中返回801错误码。 |
 | [killProcessWithAccount](arkts-ability-appmanager-killprocesswithaccount-f-sys.md#killprocesswithaccount-1) | 终止指定系统账号下的应用进程。使用Promise异步回调。 |
 | [killProcessWithAccount](arkts-ability-appmanager-killprocesswithaccount-f-sys.md#killprocesswithaccount-2) | 终止指定系统账号下的应用进程。使用Promise异步回调。 |

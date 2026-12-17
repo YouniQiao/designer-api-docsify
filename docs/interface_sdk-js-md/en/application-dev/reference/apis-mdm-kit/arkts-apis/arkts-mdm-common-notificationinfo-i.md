@@ -90,20 +90,20 @@ Unique identifier.
 
 **System capability:** SystemCapability.Customization.EnterpriseDeviceManager
 
-## slotType
+## notificationType
 
 ```TypeScript
-slotType: SlotType
+notificationType: NotificationType
 ```
 
 Notification type.
 
-**Type:** [SlotType](arkts-mdm-common-slottype-e.md)
+**Type:** [NotificationType](arkts-mdm-common-notificationtype-e.md)
 
 **Since:** 26.1.0
 
 **Model restriction:** This API can be used only in the stage model.
 
-<!--Device-NotificationInfo-slotType: SlotType--><!--Device-NotificationInfo-slotType: SlotType-End-->
+<!--Device-NotificationInfo-notificationType: NotificationType--><!--Device-NotificationInfo-notificationType: NotificationType-End-->
 
 **System capability:** SystemCapability.Customization.EnterpriseDeviceManager

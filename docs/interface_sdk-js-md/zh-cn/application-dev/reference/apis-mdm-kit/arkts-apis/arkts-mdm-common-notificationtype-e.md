@@ -1,14 +1,14 @@
-# SlotType
+# NotificationType
 
 ```TypeScript
-export enum SlotType
+export enum NotificationType
 ```
 
 通知类型。
 
 **起始版本：** 26.1.0
 
-<!--Device-common-export enum SlotType--><!--Device-common-export enum SlotType-End-->
+<!--Device-common-export enum NotificationType--><!--Device-common-export enum NotificationType-End-->
 
 **系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
 
@@ -24,7 +24,7 @@ LIVE_VIEW = 1
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-<!--Device-SlotType-LIVE_VIEW = 1--><!--Device-SlotType-LIVE_VIEW = 1-End-->
+<!--Device-NotificationType-LIVE_VIEW = 1--><!--Device-NotificationType-LIVE_VIEW = 1-End-->
 
 **系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
 
@@ -40,6 +40,6 @@ NORMAL = 0
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-<!--Device-SlotType-NORMAL = 0--><!--Device-SlotType-NORMAL = 0-End-->
+<!--Device-NotificationType-NORMAL = 0--><!--Device-NotificationType-NORMAL = 0-End-->
 
 **系统能力：** SystemCapability.Customization.EnterpriseDeviceManager

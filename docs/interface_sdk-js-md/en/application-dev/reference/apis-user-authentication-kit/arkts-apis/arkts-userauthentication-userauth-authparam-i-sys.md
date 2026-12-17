@@ -82,7 +82,7 @@ Credential ID list, which is used to specify the credentials to be authenticated
 remoteAuthOptions?: RemoteAuthOptions
 ```
 
-Remote authentication option. The default value is undefined. This parameter cannot be specified together with scheduledAuthTokenOptions. This parameter is supported only by system authentication(for example, [getSystemUserAuthInstance](arkts-userauthentication-userauth-getsystemuserauthinstance-f-sys.md)). Specifying in [getUserAuthInstance](arkts-userauthentication-userauth-getuserauthinstance-f.md) results in parameter errors.
+Remote authentication option. The default value is undefined. This parameter cannot be specified together with tokenRedemptionSchedules. This parameter is supported only by system authentication(for example, [getSystemUserAuthInstance()](arkts-userauthentication-userauth-getsystemuserauthinstance-f-sys.md)). Specifying in [getUserAuthInstance()](arkts-userauthentication-userauth-getuserauthinstance-f.md) results in parameter errors.
 
 **Type:** [RemoteAuthOptions](arkts-userauthentication-userauth-remoteauthoptions-i-sys.md)
 
@@ -94,21 +94,21 @@ Remote authentication option. The default value is undefined. This parameter can
 
 **System API:** This is a system API.
 
-## scheduledAuthTokenOptions
+## tokenRedemptionSchedules
 
 ```TypeScript
-scheduledAuthTokenOptions?: TokenRedemptionSchedule[]
+tokenRedemptionSchedules?: RedemptionSchedule[]
 ```
 
-Indicates the option for issuing a timed authentication token. The default value is undefined. If this parameter is not specified, a common authentication token is issued. This parameter cannot be specified together with remoteAuthOptions. This parameter is supported only by system authentication(for example, [getSystemUserAuthInstance](arkts-userauthentication-userauth-getsystemuserauthinstance-f-sys.md)). Specifying in [getUserAuthInstance](arkts-userauthentication-userauth-getuserauthinstance-f.md) results in parameter errors.
+List of redemption plans for which scheduled authentication tokens are to be issued. Include 1 to 5 schedules when specified, issue a real-time authentication token when omitted. This parameter cannot be specified together with remoteAuthOptions. This parameter is supported only by system authentication(for example, [getSystemUserAuthInstance()](arkts-userauthentication-userauth-getsystemuserauthinstance-f-sys.md)). Specifying in [getUserAuthInstance()](arkts-userauthentication-userauth-getuserauthinstance-f.md) results in parameter errors.
 
-**Type:** [TokenRedemptionSchedule](arkts-userauthentication-userauth-tokenredemptionschedule-i-sys.md)[]
+**Type:** [RedemptionSchedule](arkts-userauthentication-userauth-redemptionschedule-i-sys.md)[]
 
 **Since:** 26.1.0
 
 **Model restriction:** This API can be used only in the stage model.
 
-<!--Device-AuthParam-scheduledAuthTokenOptions?: TokenRedemptionSchedule[]--><!--Device-AuthParam-scheduledAuthTokenOptions?: TokenRedemptionSchedule[]-End-->
+<!--Device-AuthParam-tokenRedemptionSchedules?: RedemptionSchedule[]--><!--Device-AuthParam-tokenRedemptionSchedules?: RedemptionSchedule[]-End-->
 
 **System capability:** SystemCapability.UserIAM.UserAuth.Core
 

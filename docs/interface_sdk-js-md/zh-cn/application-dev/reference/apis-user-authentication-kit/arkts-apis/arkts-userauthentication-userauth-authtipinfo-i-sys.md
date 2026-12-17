@@ -24,7 +24,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 extraInfo?: Uint8Array
 ```
 
-中间状态对应的扩展信息。该字段仅通过[SystemUserAuthInstance.onAcquireInfo](arkts-userauthentication-userauth-systemuserauthinstance-i-sys.md#onacquireinfo)返回；对于UserAuthInstance的认证提示回调，该字段为undefined。认证执行器未提供扩展信息时，返回空的Uint8Array。
+中间状态对应的扩展信息。该字段仅通过[SystemUserAuthInstance.onAcquireInfo()](arkts-userauthentication-userauth-systemuserauthinstance-i-sys.md#onacquireinfo)返回；对于UserAuthInstance的认证提示回调，该字段为undefined。认证执行器未提供扩展信息时，返回空的Uint8Array。
 
 **类型：** Uint8Array
 

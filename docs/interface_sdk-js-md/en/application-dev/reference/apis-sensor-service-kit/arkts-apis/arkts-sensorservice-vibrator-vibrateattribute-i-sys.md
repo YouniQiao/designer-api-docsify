@@ -4,9 +4,7 @@
 interface VibrateAttribute
 ```
 
-Describes the vibration attribute.
-
-**Atomic service API**: This API can be used in atomic services since API version 11.
+Describes the vibration attribute. This parameter is used as the **attribute** parameter in the [startVibration](arkts-sensorservice-vibrator-startvibration-f.md#startvibration-1) API to specify the vibrator ID, device ID, and vibration use scenario.
 
 **Since:** 9
 

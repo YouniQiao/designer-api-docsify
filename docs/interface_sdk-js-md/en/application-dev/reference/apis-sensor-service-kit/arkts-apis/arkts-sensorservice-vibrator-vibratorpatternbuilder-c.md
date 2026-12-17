@@ -4,7 +4,7 @@
 class VibratorPatternBuilder
 ```
 
-Provides methods for adding continuous and transient vibration events and generating a **VibratorPattern** object.
+Provides methods for adding continuous and transient vibration events and generating a **VibratorPattern** object. Use process: Call [addContinuousEvent](#addcontinuousevent) or [addTransientEvent](#addtransientevent) to add vibration events, call [build](#build) to generate a **VibratorPattern** object, and then pass the object as the **pattern parameter** of [VibrateFromPattern](arkts-sensorservice-vibrator-vibratefrompattern-i.md) to [vibrator.startVibration](arkts-sensorservice-vibrator-startvibration-f.md#startvibration-1) to trigger vibration. This API is used when you need to flexibly combine vibration events (long vibration and short vibration) to create a custom vibration pattern. This API is applicable to interactive feedback scenarios that require dynamic arrangement of vibration events (such as realistic effects of emoji packs, or feedback for in-game actions). Compared with **VibrateFromFile**, which transfers vibration events using file descriptors, **VibratorPatternBuilder** transfers vibration events using vibration event arrays, supporting more flexible arrangement and combination of vibration events.
 
 **Since:** 18
 
@@ -24,7 +24,7 @@ import { vibrator } from '@kit.SensorServiceKit';
 addContinuousEvent(time: number, duration: number, options?: ContinuousParam): VibratorPatternBuilder
 ```
 
-Adds a continuous vibration event. After the event is added, use the [build](#build) method to generate a [VibratorPattern](arkts-sensorservice-vibrator-vibratorpattern-i.md) object.
+Adds a long vibration event. After adding the event, use the build (#build18) method to generate a **VibratorPattern** (**#vibratorpattern18**) object. Adds a continuous vibration event to a custom vibration pattern. This method is applicable to scenarios where continuous vibration feedback is required, such as engine vibration and haptic vibration. This API returns a **VibratorPatternBuilder** object, which allows you to call **addContinuousEvent** or **addTransientEvent** to add more vibration events.
 
 **Since:** 18
 
@@ -36,15 +36,15 @@ Adds a continuous vibration event. After the event is added, use the [build](#bu
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| time | number | Yes | Start time of the long vibration event, in ms. The value range is [0, 1800000]. |
-| duration | number | Yes | Duration of the long vibration event, in ms. The value range is (0,5000]. |
-| options | [ContinuousParam](arkts-sensorservice-vibrator-continuousparam-i.md) | No | Optional parameters. |
+| time | number | Yes | Start time of the long vibration event, in ms. The value must be an integer within the range of (0,1800000]. Use scenarios: Specify the start time of a long vibration event in the vibration sequence. The time values of multiple events cannot overlap. |
+| duration | number | Yes | Duration of the long vibration event, in ms. The value must be an integer within the range of (0,5000]. |
+| options | [ContinuousParam](arkts-sensorservice-vibrator-continuousparam-i.md) | No | Optional parameters used to specify the vibration intensity, frequency, vibration adjustment curve, and channel ID of a long vibration event. If this parameter is left empty, the default values of the parameters are used (**100** for **intensity**, **50** for **frequency**, and **0** for **index**). |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| [VibratorPatternBuilder](arkts-sensorservice-vibrator-vibratorpatternbuilder-c.md) | **VibratorPatternBuilder** object representing a long vibration event. |
+| [VibratorPatternBuilder](arkts-sensorservice-vibrator-vibratorpatternbuilder-c.md) | **VibratorPatternBuilder** object representing a long vibration event. You can continue to chain call **addContinuousEvent** or **addTransientEvent** to add more vibration events, and then call [build](#build) to generate a **VibratorPattern** object. |
 
 **Error codes:**
 
@@ -94,7 +94,7 @@ try {
 addTransientEvent(time: number, options?: TransientParam): VibratorPatternBuilder
 ```
 
-Adds a transient vibration event. After the event is added, use the [build](#build) method to generate a [VibratorPattern](arkts-sensorservice-vibrator-vibratorpattern-i.md) object.
+Adds a transient vibration event. After the event is added, use the [build](#build) method to generate a [VibratorPattern](arkts-sensorservice-vibrator-vibratorpattern-i.md) object. This method is applicable to scenarios where short vibration feedback is required, such as clicks and key presses. It returns a **VibratorPatternBuilder** object, which supports chain calls to add more vibration events.
 
 **Since:** 18
 
@@ -106,14 +106,14 @@ Adds a transient vibration event. After the event is added, use the [build](#bui
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| time | number | Yes | Start time of the short vibration event, in ms. The value range is [0, 1800000]. |
-| options | [TransientParam](arkts-sensorservice-vibrator-transientparam-i.md) | No | Optional parameters. |
+| time | number | Yes | Start time of the short vibration event, in ms. The value must be an integer within the range of (0,1800000]. Use scenarios: Specify the start time of a short vibration event in the vibration sequence. The time values of multiple events cannot overlap. |
+| options | [TransientParam](arkts-sensorservice-vibrator-transientparam-i.md) | No | Optional parameters used to specify the vibration intensity, frequency, and channel ID of a short vibration event. If this parameter is left empty, the default values of the parameters are used (**100** for **intensity**, **50** for **frequency**, and **0** for **index**). |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| [VibratorPatternBuilder](arkts-sensorservice-vibrator-vibratorpatternbuilder-c.md) | **VibratorPatternBuilder** object representing a short vibration event. |
+| [VibratorPatternBuilder](arkts-sensorservice-vibrator-vibratorpatternbuilder-c.md) | **VibratorPatternBuilder** object representing a short vibration event. You can continue to chain call **addContinuousEvent** or **addTransientEvent** to add more vibration events, and then call [build](#build) to generate a **VibratorPattern** object. |
 
 **Error codes:**
 
@@ -149,7 +149,7 @@ try {
 build(): VibratorPattern
 ```
 
-Constructor used to create a **VibratorPattern** object, which determines the vibration sequence of short or long events.
+Constructor used to create a **VibratorPattern** object, which determines the vibration sequence of short or long events. This method is applicable to scenarios where custom vibration events need to be combined into a vibration sequence and then vibration is triggered by calling [VibrateFromPattern](arkts-sensorservice-vibrator-vibratefrompattern-i.md). You need to add vibration events by calling [addContinuousEvent](#addcontinuousevent) or [addTransientEvent](#addtransientevent) before calling this method to generate a **VibratorPattern** object. A **VibratorPattern** object is returned, which contains the start time of the vibration sequence and the array of vibration events. This object can be passed as the **pattern** parameter of **VibrateFromPattern** and passed to [startVibration](arkts-sensorservice-vibrator-startvibration-f.md#startvibration-1) to trigger vibration. You need to add at least one vibration event by calling [addContinuousEvent](#addcontinuousevent) or [addTransientEvent](#addtransientevent) before calling this method. Otherwise, the generated **VibratorPattern** object is an empty sequence.
 
 **Since:** 18
 
@@ -161,7 +161,7 @@ Constructor used to create a **VibratorPattern** object, which determines the vi
 
 | Type | Description |
 | --- | --- |
-| [VibratorPattern](arkts-sensorservice-vibrator-vibratorpattern-i.md) | **VibratorPattern** object. |
+| [VibratorPattern](arkts-sensorservice-vibrator-vibratorpattern-i.md) | Vibration pattern object. It contains the start time of the vibration pattern and the vibration event array. It can be passed as the **pattern** parameter of [VibrateFromPattern](arkts-sensorservice-vibrator-vibratefrompattern-i.md) to [startVibration](arkts-sensorservice-vibrator-startvibration-f.md#startvibration-1) to trigger vibration. |
 
 **Examples**
 

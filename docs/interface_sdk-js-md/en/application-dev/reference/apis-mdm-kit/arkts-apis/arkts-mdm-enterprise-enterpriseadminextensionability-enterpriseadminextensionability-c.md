@@ -775,6 +775,30 @@ export default class EnterpriseAdminAbility extends EnterpriseAdminExtensionAbil
 }
 ```
 
+## onInhouseAppInstallResult
+
+```TypeScript
+onInhouseAppInstallResult(bundleName: string, accountId: number, installationResult: common.InstallationResult): void
+```
+
+Called when the installation of an in-house application triggered by the [bundleManager.installInhouseApp](arkts-mdm-bundlemanager-installinhouseapp-f.md) API is complete. This callback contains the application bundle name, the account ID, and the installation result. Different from [onMarketAppInstallResult](#onmarketappinstallresult), which reports the installation result of the applications published on an application market, this callback reports the installation result of in-house applications. The two callbacks are triggered separately according to the installation type.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-EnterpriseAdminExtensionAbility-onInhouseAppInstallResult(bundleName: string, accountId: number, installationResult: common.InstallationResult): void--><!--Device-EnterpriseAdminExtensionAbility-onInhouseAppInstallResult(bundleName: string, accountId: number, installationResult: common.InstallationResult): void-End-->
+
+**System capability:** SystemCapability.Customization.EnterpriseDeviceManager
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| bundleName | string | Yes | Bundle name of the installed application, which is the **app.bundleName** field of the installation manifest. |
+| accountId | number | Yes | ID of the user carried by this installation result callback, which must be greater than or equal to 0. |
+| installationResult | [common.InstallationResult](arkts-mdm-common-installationresult-i.md) | Yes | Installation result of the in-house application. The **result** field carries the status reported by the installation task, where **0** indicates that the application is installed successfully and a non-zero value indicates the opposite. The **message** field carries the installation result message. |
+
 ## onKeyEvent
 
 ```TypeScript

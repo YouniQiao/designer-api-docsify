@@ -4,11 +4,11 @@
 interface UserRecognitionMgr
 ```
 
-提供查询和订阅用户识别结果的接口。通过[getUserRecognitionMgr](arkts-userauthentication-userauth-getuserrecognitionmgr-f.md)获取实例。
+提供查询和订阅用户识别结果的接口。通过[getUserRecognitionMgr()](arkts-userauthentication-userauth-getuserrecognitionmgr-f.md)获取实例。
 
 > **说明：** 
 > 
-> 每次调用getUserRecognitionMgr返回新的UserRecognitionMgr实例。on和off需使用同一实例。
+> 每次调用getUserRecognitionMgr()返回新的UserRecognitionMgr实例。onUserRecognitionChange()和offUserRecognitionChange()需使用同一实例。
 
 **起始版本：** 26.0.1
 
@@ -94,7 +94,7 @@ offUserRecognitionChange(callback?: UserRecognitionResultCallback): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [UserRecognitionResultCallback](arkts-userauthentication-userauth-userrecognitionresultcallback-t.md) | 否 |  |
+| callback | [UserRecognitionResultCallback](arkts-userauthentication-userauth-userrecognitionresultcallback-t.md) | 否 | 要取消的回调。仅可取消通过本实例[onUserRecognitionChange()](#onuserrecognitionchange)订阅的回调；不指定则取消本实例下所有已注册的回调。 |
 
 **错误码：**
 

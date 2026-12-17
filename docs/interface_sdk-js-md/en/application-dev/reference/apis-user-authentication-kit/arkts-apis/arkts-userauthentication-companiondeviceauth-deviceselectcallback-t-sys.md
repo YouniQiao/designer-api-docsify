@@ -20,7 +20,7 @@ Defines the callback triggered for the companion device selection. When the syst
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| selectPurpose | number | Yes | Selection purpose. Used to identify the intent of the current device selection. For the values, see [SelectPurpose](arkts-userauthentication-companiondeviceauth-selectpurpose-e-sys.md). **SELECT_ADD_DEVICE(1)** indicates selecting a device for adding a template, and **SELECT_AUTH_DEVICE(2)** indicates selecting an authentication device. Vendors can define extended values (greater than or equal to 10000). The application should return a **DeviceSelectResult** containing the corresponding device information based on **selectPurpose**. |
+| selectPurpose | number | Yes | Selection purpose, which is used to identify the current device selection intention. For details about the value, see [SelectPurpose](arkts-userauthentication-companiondeviceauth-selectpurpose-e-sys.md). SELECT_ADD_DEVICE(1) indicates that the device to be added is selected, and SELECT_AUTH_DEVICE(2) indicates that the device to be authenticated is selected. The vendor can customize the extended value(greater than or equal to 10000). The application should return DeviceSelectResult that contains the corresponding device information based on selectPurpose. |
 
 **Return value:**
 

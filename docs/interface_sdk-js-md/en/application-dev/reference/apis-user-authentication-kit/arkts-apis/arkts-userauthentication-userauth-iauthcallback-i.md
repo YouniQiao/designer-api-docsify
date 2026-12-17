@@ -4,7 +4,7 @@
 interface IAuthCallback
 ```
 
-Provides callbacks to return the authentication result. This API defines the authentication result callback method, which is used to obtain the authentication result after the authentication is complete. By implementing the **onResult** method, the application can obtain the authentication token when the authentication is successful, or obtain the error code and related information when the authentication fails.
+Callback object that returns the authentication result. This API defines the callback method of the authentication result, which is used to obtain the authentication result after the authentication is complete. By implementing the onResult() method, an application can obtain an authentication token when the authentication is successful and obtain an error code and related information when the authentication fails.
 
 **Since:** 10
 

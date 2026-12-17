@@ -93,7 +93,7 @@ Type of the application signing certificate file. The options are **debug** and 
 ## appUid
 
 ```TypeScript
-readonly appUid: number
+readonly appUid?: number
 ```
 
 Application UID.
@@ -104,7 +104,7 @@ Application UID.
 
 **Model restriction:** This API can be used only in the stage model.
 
-<!--Device-ApplicationInfo-readonly appUid: number--><!--Device-ApplicationInfo-readonly appUid: number-End-->
+<!--Device-ApplicationInfo-readonly appUid?: number--><!--Device-ApplicationInfo-readonly appUid?: number-End-->
 
 **System capability:** SystemCapability.Customization.EnterpriseDeviceManager
 

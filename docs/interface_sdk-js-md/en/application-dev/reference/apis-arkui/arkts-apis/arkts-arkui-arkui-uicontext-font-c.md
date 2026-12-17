@@ -35,6 +35,8 @@ getFontByName(fontName: string): font.FontInfo
 
 Obtains information about a system font based on the font name.
 
+You are advised to use the [getFontDescriptorByFullName()](../../apis-arkgraphics2d/arkts-apis/arkts-arkgraphics2d-text-getfontdescriptorbyfullname-f.md) to obtain information about a font of a specified font type.
+
 **Since:** 10
 
 **Model restriction:** This API can be used only in the stage model.

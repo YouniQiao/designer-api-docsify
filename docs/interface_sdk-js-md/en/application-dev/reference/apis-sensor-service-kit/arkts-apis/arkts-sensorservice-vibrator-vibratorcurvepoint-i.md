@@ -4,7 +4,7 @@
 interface VibratorCurvePoint
 ```
 
-Defines the gain relative to the vibration intensity.
+Defines the gain relative to the vibration intensity. This parameter is used in the **points** field of [ContinuousParam](arkts-sensorservice-vibrator-continuousparam-i.md) and [VibratorEvent](arkts-sensorservice-vibrator-vibratorevent-i.md) to precisely control the change trend of vibration intensity and frequency.
 
 **Since:** 18
 
@@ -24,7 +24,7 @@ import { vibrator } from '@kit.SensorServiceKit';
 frequency?: number
 ```
 
-Change relative to the vibration frequency. This parameter is optional. The value range is [-100,100]. If this parameter is left empty, the default value is **0**.
+Change relative to the vibration frequency. This is an optional parameter. The value must be an integer within the range of [-100,100]. The default value is **0**. Use scenarios: This parameter is used for fine-tuning the vibration frequency in interactive feedback scenarios. A positive value indicates an increase in frequency, while a negative value indicates a decrease. If this parameter is not specified, the frequency remains unchanged by default.
 
 **Type:** number
 
@@ -40,7 +40,7 @@ Change relative to the vibration frequency. This parameter is optional. The valu
 intensity?: number
 ```
 
-Gain relative to the vibration intensity. This parameter is optional. The value range is [0,100%]. If this parameter is left empty, the default value is **1**.
+Gain relative to the vibration intensity. This is an optional parameter. The value range is [0,1]. The default value is **1**. Use scenarios: This parameter is used for fine-tuning the vibration intensity in interactive feedback scenarios. A larger value indicates stronger vibration. If this parameter is not set, the maximum gain is used by default.
 
 **Type:** number
 
@@ -56,7 +56,7 @@ Gain relative to the vibration intensity. This parameter is optional. The value 
 time: number
 ```
 
-Start time offset, in milliseconds.
+Start time offset, in ms. This parameter indicates the time position of the adjustment point in the vibration adjustment curve.
 
 **Type:** number
 

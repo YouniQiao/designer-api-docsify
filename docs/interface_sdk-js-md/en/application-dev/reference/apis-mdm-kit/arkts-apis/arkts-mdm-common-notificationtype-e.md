@@ -1,14 +1,14 @@
-# SlotType
+# NotificationType
 
 ```TypeScript
-export enum SlotType
+export enum NotificationType
 ```
 
 Notification type.
 
 **Since:** 26.1.0
 
-<!--Device-common-export enum SlotType--><!--Device-common-export enum SlotType-End-->
+<!--Device-common-export enum NotificationType--><!--Device-common-export enum NotificationType-End-->
 
 **System capability:** SystemCapability.Customization.EnterpriseDeviceManager
 
@@ -24,7 +24,7 @@ Live view notification.
 
 **Model restriction:** This API can be used only in the stage model.
 
-<!--Device-SlotType-LIVE_VIEW = 1--><!--Device-SlotType-LIVE_VIEW = 1-End-->
+<!--Device-NotificationType-LIVE_VIEW = 1--><!--Device-NotificationType-LIVE_VIEW = 1-End-->
 
 **System capability:** SystemCapability.Customization.EnterpriseDeviceManager
 
@@ -40,6 +40,6 @@ Normal notification. Notifications that are not live view notifications use this
 
 **Model restriction:** This API can be used only in the stage model.
 
-<!--Device-SlotType-NORMAL = 0--><!--Device-SlotType-NORMAL = 0-End-->
+<!--Device-NotificationType-NORMAL = 0--><!--Device-NotificationType-NORMAL = 0-End-->
 
 **System capability:** SystemCapability.Customization.EnterpriseDeviceManager

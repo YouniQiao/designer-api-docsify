@@ -76,7 +76,7 @@ Unsubscribe from standardized certification intermediate information.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [AuthTipCallback](arkts-userauthentication-userauth-authtipcallback-t.md) | No | Callback function that needs to be unsubscribed from. If this parameter is not transferred, all callbacks registered through [onAcquireInfo](#onacquireinfo) are canceled. |
+| callback | [AuthTipCallback](arkts-userauthentication-userauth-authtipcallback-t.md) | No | Callback function whose subscription needs to be canceled. If this parameter is not transferred, all callbacks registered through [onAcquireInfo()](#onacquireinfo) are canceled. |
 
 **Error codes:**
 
@@ -109,7 +109,7 @@ Unsubscribe from the user identity authentication result.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [AuthCallbackOnResultFunc](arkts-userauthentication-userauth-authcallbackonresultfunc-t.md) | No | Callback function whose subscription needs to be canceled. If this parameter is not transferred, all callbacks registered through [onResult](#onresult) are canceled. |
+| callback | [AuthCallbackOnResultFunc](arkts-userauthentication-userauth-authcallbackonresultfunc-t.md) | No | Callback function whose subscription needs to be canceled. If this parameter is not transferred, all callbacks registered through [onResult()](#onresult) are canceled. |
 
 **Error codes:**
 
@@ -151,7 +151,7 @@ Subscribe to standardized certification intermediate information. Only informati
 onResult(callback: AuthCallbackOnResultFunc): void
 ```
 
-Subscribe to the user identity authentication result. Only the final authentication result(success or failure) is returned through this callback. To detect intermediate authentication information, use [onAcquireInfo](#onacquireinfo).
+Subscribe to the user identity authentication result. Only the final authentication result(success or failure) is returned through this callback. To sense authentication intermediate information, use [onAcquireInfo()](#onacquireinfo).
 
 **Since:** 26.1.0
 

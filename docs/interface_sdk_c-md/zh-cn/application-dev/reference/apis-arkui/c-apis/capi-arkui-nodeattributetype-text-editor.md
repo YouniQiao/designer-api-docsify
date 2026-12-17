@@ -682,4 +682,18 @@ NODE_TEXT_EDITOR_INPUT_FILTER = 22048
 
 **起始版本：** 26.1.0
 
+### NODE_TEXT_EDITOR_SHOW_KEYBOARD_ON_FOCUS
+
+```c
+NODE_TEXT_EDITOR_SHOW_KEYBOARD_ON_FOCUS = 22049
+```
+
+**描述：**
+
+设置TextEditor组件获取焦点时是否弹出软键盘，支持属性设置、属性重置和属性获取接口。<br> **属性设置方法参数[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul> <li>.value[0].i32：获取焦点时是否弹出键盘。 1表示弹出键盘，0表示不弹出键盘。 默认值1。</li> </ul> **属性获取方法返回值[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul> <li>.value[0].i32：获取焦点时是否弹出键盘。1表示弹出键盘，0表示不弹出键盘。</li> </ul>
+
+<!--Device-NODE_TEXT_EDITOR_SHOW_KEYBOARD_ON_FOCUS = 22049--><!--Device-NODE_TEXT_EDITOR_SHOW_KEYBOARD_ON_FOCUS = 22049-End-->
+
+**起始版本：** 26.1.0
+
 

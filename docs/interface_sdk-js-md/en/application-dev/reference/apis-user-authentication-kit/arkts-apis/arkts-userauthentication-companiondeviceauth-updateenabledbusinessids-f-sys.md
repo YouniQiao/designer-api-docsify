@@ -32,8 +32,8 @@ Effective mechanism: The update takes effect immediately. The next authenticatio
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| templateId | Uint8Array | Yes | ID of the target template. Unique ID of the template whose business scope is to be updated, which can be obtained through [getTemplateStatus](arkts-userauthentication-companiondeviceauth-statusmonitor-i-sys.md#gettemplatestatus). |
-| enabledBusinessIds | number[] | Yes | Set of business IDs supported by the template. That is, list of business scenarios to enable, for example, **[BusinessId.DEFAULT]**. Different business IDs correspond to different authentication scenarios, and applications can configure them based on business requirements (vendor-defined business IDs must be ≥ 10000). |
+| templateId | Uint8Array | Yes | ID of a target template. Unique ID of the template whose business scope is to be updated, which can be obtained through [getTemplateStatus()](arkts-userauthentication-companiondeviceauth-statusmonitor-i-sys.md#gettemplatestatus). |
+| enabledBusinessIds | number[] | Yes | Set of service IDs supported by the template. List of business scenarios to be enabled, for example, [BusinessId.DEFAULT]. Different service IDs correspond to different authentication scenarios and can be configured based on service requirements.(The value of vendor-defined service IDs must be greater than or equal to 10,000.) |
 
 **Return value:**
 

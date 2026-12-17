@@ -4,7 +4,7 @@
 interface StatusMonitor
 ```
 
-状态监听器对象。用于监听或获取模板状态、持续认证状态、可添加设备状态等信息。通过[getStatusMonitor](arkts-userauthentication-companiondeviceauth-getstatusmonitor-f-sys.md)获取此对象。
+状态监听器对象。用于监听或获取模板状态、持续认证状态、可添加设备状态等信息。通过[getStatusMonitor()](arkts-userauthentication-companiondeviceauth-getstatusmonitor-f-sys.md)获取此对象。
 
 **起始版本：** 23
 
@@ -30,7 +30,7 @@ getTemplateStatus(): Promise<TemplateStatus[]>
 
 数据来源：返回系统服务（UserIAM）维护的模板状态内存快照，非实时跨设备查询。
 
-与onTemplateChange的区别：getTemplateStatus用于一次性获取当前模板状态快照，适合主动查询；onTemplateChange用于持续订阅模板状态变化，适合实时响应。仅需获取一次状态时使用getTemplateStatus，需要持续监听变化时使用onTemplateChange。
+与onTemplateChange()的区别：getTemplateStatus()用于一次性获取当前模板状态快照，适合主动查询；onTemplateChange()用于持续订阅模板状态变化，适合实时响应。仅需获取一次状态时使用getTemplateStatus()，需要持续监听变化时使用onTemplateChange()。
 
 **起始版本：** 23
 
@@ -80,7 +80,7 @@ offAvailableDeviceChange(callback?: AvailableDeviceStatusCallback): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [AvailableDeviceStatusCallback](arkts-userauthentication-companiondeviceauth-availabledevicestatuscallback-t-sys.md) | 否 | 此前通过onAvailableDeviceChange注册的回调函数。指定该参数时，仅取消指定的这一个回调；省略该参数时，取消全部已注册的回调。 |
+| callback | [AvailableDeviceStatusCallback](arkts-userauthentication-companiondeviceauth-availabledevicestatuscallback-t-sys.md) | 否 | 此前通过onAvailableDeviceChange()注册的回调函数。指定该参数时，仅取消指定的这一个回调；省略该参数时，取消全部已注册的回调。 |
 
 **错误码：**
 
@@ -112,7 +112,7 @@ offContinuousAuthChange(callback?: ContinuousAuthStatusCallback): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [ContinuousAuthStatusCallback](arkts-userauthentication-companiondeviceauth-continuousauthstatuscallback-t-sys.md) | 否 | 此前通过onContinuousAuthChange注册的回调函数。指定该参数时，仅取消指定的这一个回调；省略该参数时，取消全部已注册的回调。 |
+| callback | [ContinuousAuthStatusCallback](arkts-userauthentication-companiondeviceauth-continuousauthstatuscallback-t-sys.md) | 否 | 此前通过onContinuousAuthChange()注册的回调函数。指定该参数时，仅取消指定的这一个回调时；省略该参数时，取消全部已注册的回调。 |
 
 **错误码：**
 

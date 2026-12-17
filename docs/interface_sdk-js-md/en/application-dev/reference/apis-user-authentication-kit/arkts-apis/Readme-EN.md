@@ -127,14 +127,14 @@
   <!--Del-->
   - [IRemoteAuthCallback(system api)](arkts-userauthentication-userauth-iremoteauthcallback-i-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [RedemptionWindow(system api)](arkts-userauthentication-userauth-redemptionwindow-i-sys.md)<!--DelEnd-->
+  - [RedemptionRecurrence(system api)](arkts-userauthentication-userauth-redemptionrecurrence-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [RedemptionSchedule(system api)](arkts-userauthentication-userauth-redemptionschedule-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [RemoteAuthOptions(system api)](arkts-userauthentication-userauth-remoteauthoptions-i-sys.md)<!--DelEnd-->
   - [ReuseUnlockResult](arkts-userauthentication-userauth-reuseunlockresult-i.md)
   <!--Del-->
   - [SystemUserAuthInstance(system api)](arkts-userauthentication-userauth-systemuserauthinstance-i-sys.md)<!--DelEnd-->
-  <!--Del-->
-  - [TokenRedemptionSchedule(system api)](arkts-userauthentication-userauth-tokenredemptionschedule-i-sys.md)<!--DelEnd-->
   - [UserAuthInstance](arkts-userauthentication-userauth-userauthinstance-i.md)
   - [UserAuthResult](arkts-userauthentication-userauth-userauthresult-i.md)
   <!--Del-->

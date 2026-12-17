@@ -12,12 +12,12 @@ import { vibrator } from '@kit.SensorServiceKit';
 function stop(stopMode: VibratorStopMode): Promise<void>
 ```
 
-Stops vibration in the specified mode. This API uses a promise to return the result.
+Stops vibration in the specified mode.
 
 > **NOTE:** 
 > 
 > This API is supported since API version 8 and deprecated since API version 9. You are advised to use
-> [vibrator.stopVibration](arkts-sensorservice-vibrator-stopvibration-f.md#stopvibration-1)<sup>9+</sup> instead.
+> [vibrator.stopVibration](arkts-sensorservice-vibrator-stopvibration-f.md#stopvibration-1) instead.
 
 **Since:** 8
 
@@ -35,13 +35,13 @@ Stops vibration in the specified mode. This API uses a promise to return the res
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| stopMode | [VibratorStopMode](arkts-sensorservice-vibrator-vibratorstopmode-e.md) | Yes | Mode to stop the vibration. |
+| stopMode | [VibratorStopMode](arkts-sensorservice-vibrator-vibratorstopmode-e.md) | Yes | Mode to stop the vibration. The mode must correspond to the mode used to start the vibration. **VIBRATOR_STOP_MODE_TIME** is used to stop duration-based vibration, and **VIBRATOR_STOP_MODE_PRESET** is used to stop preset vibration. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Promise that returns the result. |
+| Promise&lt;void&gt; | Promise used to return the result. If the API is called successfully, the promise returns a value through **resolve**, indicating that the vibration is stopped successfully. If the call fails, the promise returns an error object through **reject**. The error object contains the error code and error message. |
 
 **Examples**
 
@@ -72,13 +72,13 @@ vibrator.stop(vibrator.VibratorStopMode.VIBRATOR_STOP_MODE_PRESET).then(() => {
 function stop(stopMode: VibratorStopMode, callback?: AsyncCallback<void>): void
 ```
 
-Stops vibration in the specified mode. This API uses an asynchronous callback to return the result.
+Stops vibration in the specified mode.
 
 > **NOTE:** 
 > 
 > This API is supported since API version 8 and deprecated since API version 9. You are advised to use
 > [vibrator.stopVibration](arkts-sensorservice-vibrator-stopvibration-f.md#stopvibration-2)
-> <sup>9+</sup> instead.
+> instead.
 
 **Since:** 8
 
@@ -96,8 +96,8 @@ Stops vibration in the specified mode. This API uses an asynchronous callback to
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| stopMode | [VibratorStopMode](arkts-sensorservice-vibrator-vibratorstopmode-e.md) | Yes | Mode to stop the vibration. |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | No | Callback used to return the result. If the vibration stops, **err** is **undefined**; otherwise, **err** is an error object. |
+| stopMode | [VibratorStopMode](arkts-sensorservice-vibrator-vibratorstopmode-e.md) | Yes | Mode to stop the vibration. The mode must correspond to the mode used to start the vibration. **VIBRATOR_STOP_MODE_TIME** is used to stop duration-based vibration, and **VIBRATOR_STOP_MODE_PRESET** is used to stop preset vibration. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | No | Callback used to return the result. If the vibration stops, **err** is **undefined**; otherwise, **err** is an error object. Use scenarios: If this parameter is not specified, only the vibration is stopped and the callback result is not obtained. |
 
 **Examples**
 

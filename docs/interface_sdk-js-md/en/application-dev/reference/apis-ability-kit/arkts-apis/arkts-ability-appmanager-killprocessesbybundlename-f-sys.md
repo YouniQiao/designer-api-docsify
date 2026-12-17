@@ -12,7 +12,7 @@ import { appManager } from '@kit.AbilityKit';
 function killProcessesByBundleName(bundleName: string): Promise<void>
 ```
 
-Kills a process by bundle name. This API uses a promise to return the result.
+Kills the processes of the application with the specified bundle name across all users. This API uses a promise to return the result.
 
 **Since:** 9
 
@@ -78,7 +78,7 @@ try {
 function killProcessesByBundleName(bundleName: string, callback: AsyncCallback<void>): void
 ```
 
-Kills a process by bundle name. This API uses an asynchronous callback to return the result.
+Kills the processes of the application with the specified bundle name across all users. This API uses an asynchronous callback to return the result.
 
 **Since:** 9
 

@@ -4,7 +4,7 @@
 export const enum TextSelectionClearPolicy
 ```
 
-Enum of TextSelectionClearPolicy
+Enum of the text selection clear policy.
 
 **Since:** 26.0.0
 

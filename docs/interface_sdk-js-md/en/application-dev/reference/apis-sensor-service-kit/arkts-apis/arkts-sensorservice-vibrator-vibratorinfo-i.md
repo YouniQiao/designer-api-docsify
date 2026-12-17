@@ -4,7 +4,7 @@
 interface VibratorInfo
 ```
 
-Defines the vibrator information.
+Defines the vibrator information. This object is returned through [vibrator.getVibratorInfoSync](arkts-sensorservice-vibrator-getvibratorinfosync-f.md), which is to obtain the vibrator capabilities of the device and select a proper vibrator to trigger vibration.
 
 **Since:** 19
 
@@ -24,7 +24,7 @@ import { vibrator } from '@kit.SensorServiceKit';
 deviceId: number
 ```
 
-Device ID.
+Device ID. It can be used in APIs such as [startVibration](arkts-sensorservice-vibrator-startvibration-f.md#startvibration-1) and [stopVibration](arkts-sensorservice-vibrator-stopvibration-f.md#stopvibration-5) to specify the target device.
 
 **Type:** number
 
@@ -56,7 +56,7 @@ Device name.
 isHdHapticSupported: boolean
 ```
 
-Whether HD vibration is supported. The value **true** indicates that HD vibration is supported, and the value **false** indicates the opposite.
+Whether HD vibration is supported. The value **true** indicates that HD vibration is supported and can be triggered by **VibrateFromFile** and **VibrateFromPattern**. The value **false** indicates that HD vibration is not supported, and using a custom vibration type may result in poor effect.
 
 **Type:** boolean
 
@@ -72,7 +72,7 @@ Whether HD vibration is supported. The value **true** indicates that HD vibratio
 isLocalVibrator: boolean
 ```
 
-Whether the device is a local device. The value **true** indicates that the device is a local device, and the value **false** indicates the opposite.
+Whether the device is a local device. The value **true** indicates that the device is a local device, which can directly trigger vibration. The value **false** indicates that the device a remote device, which needs to be used in distributed scenarios.
 
 **Type:** boolean
 
@@ -88,7 +88,7 @@ Whether the device is a local device. The value **true** indicates that the devi
 isSupportIntensity?: boolean
 ```
 
-Indicates whether vibration intensity adjustment is supported. The value **true** indicates that vibration intensity adjustment is supported, and the value **false** indicates that vibration intensity adjustment is not supported. Default value: false.
+Whether vibration intensity adjustment is supported. The value **true** indicates that vibration intensity adjustment is supported, and the value **false** indicates that it is not supported. Default value: **false**.
 
 **Type:** boolean
 
@@ -106,7 +106,7 @@ Indicates whether vibration intensity adjustment is supported. The value **true*
 vibratorId: number
 ```
 
-Vibrator ID.
+Vibrator ID. It can be used in APIs such as [startVibration](arkts-sensorservice-vibrator-startvibration-f.md#startvibration-1) and [stopVibration](arkts-sensorservice-vibrator-stopvibration-f.md#stopvibration-5) to specify the target vibrator.
 
 **Type:** number
 

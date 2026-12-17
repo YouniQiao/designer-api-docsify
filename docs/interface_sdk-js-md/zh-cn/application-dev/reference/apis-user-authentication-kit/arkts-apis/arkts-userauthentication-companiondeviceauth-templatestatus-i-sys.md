@@ -46,8 +46,7 @@ addedTime: Date
 authTrustLevel?: UserAuth.AuthTrustLevel
 ```
 
-伴随设备当前能达到的最高认证可信等级。值为ATL1（10000）、ATL2（20000）、ATL3（30000）或ATL4 
-* （40000），等级越高表示认证安全性越强。
+伴随设备当前能达到的最高认证可信等级。值为ATL1（10000）、ATL2（20000）、ATL3（30000）或ATL4（40000），等级越高表示认证安全性越强。
 
 **类型：** [UserAuth.AuthTrustLevel](arkts-userauthentication-userauth-authtrustlevel-e.md)
 
@@ -87,7 +86,7 @@ deviceStatus: DeviceStatus
 enabledBusinessIds: number[]
 ```
 
-支持的业务ID列表。该模板已启用的业务场景范围，可通过[updateEnabledBusinessIds](arkts-userauthentication-companiondeviceauth-updateenabledbusinessids-f-sys.md)接口更新。
+支持的业务ID列表。该模板已启用的业务场景范围，可通过[updateEnabledBusinessIds()](arkts-userauthentication-companiondeviceauth-updateenabledbusinessids-f-sys.md)接口更新。
 
 **类型：** number[]
 

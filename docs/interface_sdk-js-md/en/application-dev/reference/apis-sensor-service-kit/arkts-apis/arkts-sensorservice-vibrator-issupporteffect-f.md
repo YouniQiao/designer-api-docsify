@@ -12,7 +12,7 @@ import { vibrator } from '@kit.SensorServiceKit';
 function isSupportEffect(effectId: string, callback: AsyncCallback<boolean>): void
 ```
 
-Checks whether an effect ID is supported. This API uses an asynchronous callback to return the result.
+Checks whether the current device supports the preset vibration effect specified by the effect ID. This API uses an asynchronous callback to return the result. This API is used when you need to check whether the current device supports the specified preset vibration effect before triggering the effect. Different devices may have different preset vibration effects. Therefore, you are advised to call this API to query the preset vibration effect before using the **VibratePreset** type of [vibrator.startVibration](arkts-sensorservice-vibrator-startvibration-f.md#startvibration-1) to avoid poor vibration effect on unsupported devices. After the API is successfully called, a boolean value is returned through the callback. If **true** is returned, the device supports the effect ID and can directly use it in **startVibration**. If **false** is returned, the device does not support the effect ID. In this case, using the effect ID to trigger vibration may result in poor effect or no vibration.
 
 **Since:** 10
 
@@ -24,8 +24,8 @@ Checks whether an effect ID is supported. This API uses an asynchronous callback
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| effectId | string | Yes | Effect ID. The value is a string of a maximum of 64 characters. If the length exceeds 64 characters, the first 64 characters are used. |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;boolean&gt; | Yes | Callback used to return the result. The value **true** means that the effect ID is supported, and the value **false** means the opposite. |
+| effectId | string | Yes | ID of the preset vibration effect to be confirmed. The value can contain a maximum of 64 characters. If the length exceeds 64 characters, the first 64 characters are used. Use scenarios: The preset vibration effects may vary depending on the device. You need to pass the specific effect ID to check whether the effect is supported. For details about the values, see [EffectId](arkts-sensorservice-vibrator-effectid-e.md) and [HapticFeedback](arkts-sensorservice-vibrator-hapticfeedback-e.md). |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;boolean&gt; | Yes | Callback used to return the result. If **true** is returned, the device supports the effect ID and the effect ID can be used in [startVibration](arkts-sensorservice-vibrator-startvibration-f.md#startvibration-1). If **false** is returned, the device does not support the effect ID, and using the effect ID to trigger vibration may result in poor effect. |
 
 **Error codes:**
 
@@ -84,7 +84,7 @@ try {
 function isSupportEffect(effectId: string): Promise<boolean>
 ```
 
-Checks whether an effect ID is supported. This API uses a promise to return the result.
+Checks whether the current device supports the preset vibration effect specified by the effect ID. This API returns the result asynchronously through a promise. This API is used when you need to check whether the current device supports the specified preset vibration effect before triggering the effect. The functionality is the same as the callback version. You can choose either based on your preference for the asynchronous callback style. If the API is called successfully, the promise returns a boolean value through **resolve**. The value **true** indicates that the device supports the specified effect ID, while the value **false** indicates the opposite. In this case, using the effect ID to trigger vibration may result in poor effect or no vibration.
 
 **Since:** 10
 
@@ -96,13 +96,13 @@ Checks whether an effect ID is supported. This API uses a promise to return the 
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| effectId | string | Yes | Effect ID. The value is a string of a maximum of 64 characters. If the length exceeds 64 characters, the first 64 characters are used. |
+| effectId | string | Yes | ID of the preset vibration effect to be confirmed. The value can contain a maximum of 64 characters. If the length exceeds 64 characters, the first 64 characters are used. Use scenarios: The preset vibration effects may vary depending on the device. You need to pass the specific effect ID to check whether the effect is supported. For details about the values, see [EffectId](arkts-sensorservice-vibrator-effectid-e.md) and [HapticFeedback](arkts-sensorservice-vibrator-hapticfeedback-e.md). |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;boolean&gt; | Promise that returns the result. The value **true** means that the effect ID is supported, and the value **false** means the opposite. |
+| Promise&lt;boolean&gt; | Promise used to return the result. If **true** is returned, the device supports the effect ID and the effect ID can be used in [startVibration](arkts-sensorservice-vibrator-startvibration-f.md#startvibration-2). If **false** is returned, the device does not support the effect ID, and using the effect ID to trigger vibration may result in poor effect. |
 
 **Error codes:**
 

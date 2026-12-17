@@ -12,6 +12,8 @@ import { bundleManager } from '@kit.MDMKit';
 function getDefaultApplicationBundleName(type: DefaultApplicationType, accountId: number): string
 ```
 
+获取指定类型的默认应用的包名。
+
 **起始版本：** 26.1.0
 
 **需要权限：** [ohos.permission.ENTERPRISE_INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_install_bundle)

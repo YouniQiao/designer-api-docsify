@@ -4,7 +4,13 @@
 enum HapticFeedback
 ```
 
-Defines the vibration effect. The frequency of the same vibration effect may vary depending on the vibrator, but the frequency trend remains consistent. These vibration effects are specific values of the **EffectId** parameter. For details about how to use them, see the sample code for delivering the [VibratePreset](arkts-sensorservice-vibrator-vibratepreset-i.md) vibration effect using the [vibrator.startVibration<sup>9+</sup>](arkts-sensorservice-vibrator-startvibration-f.md#startvibration-1) or [vibrator.stopVibration<sup>9+</sup>](arkts-sensorservice-vibrator-stopvibration-f.md#stopvibration-1) API.
+Defines the vibration effect. The frequency of the same vibration effect may vary depending on the vibrator, but the frequency trend remains consistent. These vibration effects are specific values of the **EffectId** parameter. For details about how to use them, see the sample code for delivering the [VibratePreset](arkts-sensorservice-vibrator-vibratepreset-i.md) vibration effect using [vibrator.startVibration<sup>9+</sup>](arkts-sensorservice-vibrator-startvibration-f.md#startvibration-1) or [vibrator.stopVibration<sup>9+</sup>](arkts-sensorservice-vibrator-stopvibration-f.md#stopvibration-1).
+
+> **NOTE:** 
+> 
+> Preset effects vary according to devices. You are advised to call
+> [vibrator.isSupportEffect<sup>10+</sup>](arkts-sensorservice-vibrator-issupporteffect-f.md#issupporteffect-1)
+> or [vibrator.isSupportEffectSync](arkts-sensorservice-vibrator-issupporteffectsync-f.md) to check whether the device supports the preset effect before use.
 
 **Since:** 12
 
@@ -18,7 +24,7 @@ Defines the vibration effect. The frequency of the same vibration effect may var
 EFFECT_HARD = 'haptic.effect.hard'
 ```
 
-Hard vibration, medium frequency.
+Hard vibration, medium frequency. This effect is applicable to firm haptic feedback scenarios.
 
 **Since:** 12
 
@@ -32,7 +38,7 @@ Hard vibration, medium frequency.
 EFFECT_IME_STRENGTH1 = 'haptic.grade.normal.strength1'
 ```
 
-Vibration effect of the input method keyboard. The strength is 1 (minimum strength).
+Vibration effect of the input method keyboard. The intensity is 1 (minimum intensity).
 
 **Since:** 26.1.0
 
@@ -48,7 +54,7 @@ Vibration effect of the input method keyboard. The strength is 1 (minimum streng
 EFFECT_IME_STRENGTH2 = 'haptic.grade.normal.strength2'
 ```
 
-Vibration effect of the input method keyboard. The strength is 2.
+Vibration effect of the input method keyboard. The intensity is 2.
 
 **Since:** 26.1.0
 
@@ -64,7 +70,7 @@ Vibration effect of the input method keyboard. The strength is 2.
 EFFECT_IME_STRENGTH3 = 'haptic.grade.normal.strength3'
 ```
 
-Vibration effect of the input method keyboard. The strength is 3 (medium strength).
+Vibration effect of the input method keyboard. The intensity is 3 (medium intensity).
 
 **Since:** 26.1.0
 
@@ -80,7 +86,7 @@ Vibration effect of the input method keyboard. The strength is 3 (medium strengt
 EFFECT_IME_STRENGTH4 = 'haptic.grade.normal.strength4'
 ```
 
-Vibration effect of the input method keyboard. The strength is 4.
+Vibration effect of the input method keyboard. The intensity is 4.
 
 **Since:** 26.1.0
 
@@ -96,7 +102,7 @@ Vibration effect of the input method keyboard. The strength is 4.
 EFFECT_IME_STRENGTH5 = 'haptic.grade.normal.strength5'
 ```
 
-Vibration effect of the input method keyboard. The strength is 5 (maximum strength).
+Vibration effect of the input method keyboard. The intensity is 5 (maximum intensity).
 
 **Since:** 26.1.0
 
@@ -112,7 +118,7 @@ Vibration effect of the input method keyboard. The strength is 5 (maximum streng
 EFFECT_NOTICE_FAILURE = 'haptic.notice.fail'
 ```
 
-Vibration for a failure notification.
+Vibration for a failure notification. This effect is applicable to operation failure notification scenarios.
 
 **Since:** 18
 
@@ -126,7 +132,7 @@ Vibration for a failure notification.
 EFFECT_NOTICE_SUCCESS = 'haptic.notice.success'
 ```
 
-Vibration for a success notification.
+Vibration for a success notification. This effect is applicable to operation success notification scenarios.
 
 **Since:** 18
 
@@ -140,7 +146,7 @@ Vibration for a success notification.
 EFFECT_NOTICE_WARNING = 'haptic.notice.warning'
 ```
 
-Vibration for an alert.
+Vibration for an alert. This effect is applicable to risk warning notification scenarios.
 
 **Since:** 18
 
@@ -154,7 +160,7 @@ Vibration for an alert.
 EFFECT_SHARP = 'haptic.effect.sharp'
 ```
 
-Sharp vibration, high frequency.
+Sharp vibration, high frequency. This effect is applicable to warning haptic feedback scenarios.
 
 **Since:** 12
 
@@ -168,7 +174,7 @@ Sharp vibration, high frequency.
 EFFECT_SOFT = 'haptic.effect.soft'
 ```
 
-Soft vibration, low frequency.
+Soft vibration, low frequency. This effect is applicable to soft haptic feedback scenarios.
 
 **Since:** 12
 

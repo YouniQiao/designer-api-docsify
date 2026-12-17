@@ -4,12 +4,12 @@
 interface UserRecognitionMgr
 ```
 
-Provides the APIs for querying and subscribing to user recognition results. You can obtain an instance through [getUserRecognitionMgr](arkts-userauthentication-userauth-getuserrecognitionmgr-f.md).
+Provides interfaces for querying and subscribing to user identification results. Obtain the instance using [getUserRecognitionMgr()](arkts-userauthentication-userauth-getuserrecognitionmgr-f.md).
 
-> **NOTE:** 
+> **Note:** 
 > 
-> Each call to **getUserRecognitionMgr** returns a new **UserRecognitionMgr** instance. The same instance must be
-> used for **on** and **off**.
+> Each time getUserRecognitionMgr() is called, a new UserRecognitionMgr instance is returned.
+> OnUserRecognitionChange() and offUserRecognitionChange() need to use the same instance.
 
 **Since:** 26.0.1
 
@@ -95,7 +95,7 @@ Unsubscribes from the user recognition result change event.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [UserRecognitionResultCallback](arkts-userauthentication-userauth-userrecognitionresultcallback-t.md) | No |  |
+| callback | [UserRecognitionResultCallback](arkts-userauthentication-userauth-userrecognitionresultcallback-t.md) | No | The callback to cancel. Only the callbacks subscribed through the [onUserRecognitionChange()](#onuserrecognitionchange) of the current instance can be canceled. If this parameter is not specified, all registered callbacks in the instance are canceled. |
 
 **Error codes:**
 

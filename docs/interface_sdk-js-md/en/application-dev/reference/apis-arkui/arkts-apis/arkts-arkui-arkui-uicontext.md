@@ -115,4 +115,4 @@ import { BackPressActionProposal, BaseGestureHandlingProposal, ClickActionPropos
 | [NodeSensitiveInputEventType](arkts-arkui-arkui-uicontext-nodesensitiveinputeventtype-e.md) | Defines the types of input events that can be reported through the node sensitive input listener. The event object is carried by the member field of [NodeSensitiveInputInfo](arkts-arkui-arkui-uicontext-nodesensitiveinputinfo-i.md) that matches this type; for example, when the value is **TOUCH**, the event object is carried by **touchEvent**. |
 | [ResolveStrategy](arkts-arkui-arkui-uicontext-resolvestrategy-e.md) | Enumerates resolution strategies for **UIContext** objects. |
 | [SwiperDynamicSyncSceneType](arkts-arkui-arkui-uicontext-swiperdynamicsyncscenetype-e.md) | Enum of SwiperDynamicSyncSceneType |
-| [TextSelectionClearPolicy](arkts-arkui-arkui-uicontext-textselectionclearpolicy-e.md) | Enum of TextSelectionClearPolicy |
+| [TextSelectionClearPolicy](arkts-arkui-arkui-uicontext-textselectionclearpolicy-e.md) | Enum of the text selection clear policy. |

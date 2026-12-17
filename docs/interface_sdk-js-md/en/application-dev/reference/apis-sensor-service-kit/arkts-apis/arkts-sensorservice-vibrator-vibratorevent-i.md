@@ -4,7 +4,7 @@
 interface VibratorEvent
 ```
 
-Enumerates vibration events.
+Enumerates vibration events. This API defines specific vibration events in the **events** array of [VibratorPattern](arkts-sensorservice-vibrator-vibratorpattern-i.md).
 
 **Since:** 18
 
@@ -24,7 +24,7 @@ import { vibrator } from '@kit.SensorServiceKit';
 duration?: number
 ```
 
-Vibration duration, in ms. This parameter is optional. The value is an integer in the range (0, 5000]. The default value is **48** for short vibration and **1000** for long vibration.
+Vibration duration, in ms. This is an optional parameter. in ms. The value must be an integer within the range of (0,5000]. The default value is **48** for short vibration and **1000** for long vibration. Use scenarios: This parameter is used for interactive feedback of long and short vibration. If this parameter is not specified, the default duration of the corresponding type is used.
 
 **Type:** number
 
@@ -40,7 +40,7 @@ Vibration duration, in ms. This parameter is optional. The value is an integer i
 eventType: VibratorEventType
 ```
 
-Vibration event type.
+Enumerates vibration event types. **CONTINUOUS (0)** indicates long vibration, and **TRANSIENT (1)** indicates short vibration.
 
 **Type:** [VibratorEventType](arkts-sensorservice-vibrator-vibratoreventtype-e.md)
 
@@ -56,7 +56,7 @@ Vibration event type.
 frequency?: number
 ```
 
-Vibration frequency. This parameter is optional. The value range is [0,100]. If this parameter is left empty, the default value is **50**.
+Vibration frequency. This is an optional parameter. The value must be an integer within the range of [0,100]. The default value is **50**. If this parameter is not specified, the medium frequency is used by default.
 
 **Type:** number
 
@@ -72,7 +72,7 @@ Vibration frequency. This parameter is optional. The value range is [0,100]. If 
 index?: number
 ```
 
-Channel number. This parameter is optional. The value range is [0,2]. If this parameter is left empty, the default value is **0**.
+Vibrator channel ID. This is an optional parameter. The value must be an integer within the range of [0,2]. The default value is **0**. Use scenarios: Different channels correspond to different vibrator components. This parameter is applicable to fine-grained control of multi-vibrator devices. If this parameter is not specified, channel 0 is used by default.
 
 **Type:** number
 
@@ -88,7 +88,7 @@ Channel number. This parameter is optional. The value range is [0,2]. If this pa
 intensity?: number
 ```
 
-Vibration intensity. This parameter is optional. The value range is [0,100]. If this parameter is left empty, the default value is **100**.
+Vibration intensity. This is an optional parameter. The value must be an integer within the range of [0,100]. The default value is **100**. If this parameter is not specified, the maximum intensity is used by default.
 
 **Type:** number
 
@@ -104,7 +104,7 @@ Vibration intensity. This parameter is optional. The value range is [0,100]. If 
 points?: Array<VibratorCurvePoint>
 ```
 
-Adjustment points of the vibration curve.
+Adjustment points of the vibration curve. Use scenarios: This method is applicable to interaction feedback scenarios where fine-grained control over the vibration intensity and frequency change trend is required. The array must contain four to 16 elements.
 
 **Type:** Array&lt;[VibratorCurvePoint](arkts-sensorservice-vibrator-vibratorcurvepoint-i.md)&gt;
 
@@ -120,7 +120,7 @@ Adjustment points of the vibration curve.
 time: number
 ```
 
-Vibration start time, in ms. The value range is [0,1800000].
+Vibration start time, in ms. The value must be an integer within the range of (0,1800000]. This parameter is used to specify the start time of a vibration event in the sequence. The time values of multiple events cannot overlap.
 
 **Type:** number
 

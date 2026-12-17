@@ -12,7 +12,7 @@ import { appManager } from '@kit.AbilityKit';
 function killProcessesByBundleName(bundleName: string, clearPageStack: boolean, appIndex?: number): Promise<void>
 ```
 
-Kills a process by bundle name. This API uses a promise to return the result.
+Kills the processes of the application with the specified bundle name across all users. This API uses a promise to return the result.
 
 **Since:** 14
 

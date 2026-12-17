@@ -12,7 +12,7 @@ import { vibrator } from '@kit.SensorServiceKit';
 function vibrate(duration: number, callback?: AsyncCallback<void>): void
 ```
 
-Triggers vibration based on a specified duration. This API uses an asynchronous callback to return the result.
+Starts vibration with the specified effect and attribute.
 
 > **NOTE:** 
 > 
@@ -36,8 +36,8 @@ Triggers vibration based on a specified duration. This API uses an asynchronous 
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| duration | number | Yes | Vibration duration, in ms. The value range is (0,1800000]. The maximum vibration duration varies with devices due to different component protection design specifications of drivers provided by different vendors. It is recommended that a single vibration duration be less than or equal to 10s to maximize user experience. |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | No | Callback used to return the result. If the vibration starts, **err** is **undefined**; otherwise, **err** is an error object. |
+| duration | number | Yes | Vibration duration, in ms. The value must be an integer within the range of (0,1800000]. The maximum vibration duration varies with devices due to different component protection design specifications of drivers provided by different vendors. It is recommended that a single vibration duration be less than or equal to 10,000 ms (10s) to maximize user experience. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | No | Callback used to return the result. If the vibration starts, **err** is **undefined**; otherwise, **err** is an error object. Use scenarios: If this parameter is not specified, only the vibration is triggered and the callback result is not obtained. |
 
 **Examples**
 
@@ -61,13 +61,12 @@ vibrator.vibrate(1000, (error: BusinessError) => {
 function vibrate(duration: number): Promise<void>
 ```
 
-Triggers vibration based on a specified duration. This API uses a promise to return the result.
+Starts vibration with the specified effect and attribute.
 
 > **NOTE:** 
 > 
 > This API is supported since API version 8 and deprecated since API version 9. You are advised to use
-> [vibrator.startVibration](arkts-sensorservice-vibrator-startvibration-f.md#startvibration-2)
-> instead.
+> [vibrator.startVibration](arkts-sensorservice-vibrator-startvibration-f.md#startvibration-2) instead.
 
 **Since:** 8
 
@@ -85,13 +84,13 @@ Triggers vibration based on a specified duration. This API uses a promise to ret
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| duration | number | Yes | Vibration duration, in ms. The value range is (0,1800000]. The maximum vibration duration varies with devices due to different component protection design specifications of drivers provided by different vendors. It is recommended that a single vibration duration be less than or equal to 10s to maximize user experience. |
+| duration | number | Yes | Vibration duration, in ms. The value must be an integer within the range of (0,1800000]. The maximum vibration duration varies with devices due to different component protection design specifications of drivers provided by different vendors. It is recommended that a single vibration duration be less than or equal to 10,000 ms (10s) to maximize user experience. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Promise that returns the result. |
+| Promise&lt;void&gt; | Promise used to return the result. If the API is called successfully, the promise returns a value through **resolve**, indicating that the vibration is started successfully. If the call fails, the promise returns an error object through **reject**. The error object contains the error code and error message. |
 
 **Examples**
 
@@ -113,13 +112,12 @@ vibrator.vibrate(1000).then(() => {
 function vibrate(effectId: EffectId): Promise<void>
 ```
 
-Triggers vibration based on a specified effect. This API uses a promise to return the result.
+Starts vibration with the preset effect and attribute.
 
 > **NOTE:** 
 > 
 > This API is supported since API version 8 and deprecated since API version 9. You are advised to use
-> [vibrator.startVibration](arkts-sensorservice-vibrator-startvibration-f.md#startvibration-2)
-> instead.
+> [vibrator.startVibration](arkts-sensorservice-vibrator-startvibration-f.md#startvibration-2) instead.
 
 **Since:** 8
 
@@ -137,13 +135,13 @@ Triggers vibration based on a specified effect. This API uses a promise to retur
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| effectId | [EffectId](arkts-sensorservice-vibrator-effectid-e.md) | Yes | Effect ID. The value is a string of a maximum of 64 characters. If the length exceeds 64 characters, the first 64 characters are used. You are advised to check whether the effect ID is supported. |
+| effectId | [EffectId](arkts-sensorservice-vibrator-effectid-e.md) | Yes | Preset vibration effect ID. The value can contain a maximum of 64 characters. If the length exceeds 64 characters, the first 64 characters are used. You are advised to use [vibrator.isSupportEffect](arkts-sensorservice-vibrator-issupporteffect-f.md#issupporteffect-1) or [vibrator.isSupportEffectSync](arkts-sensorservice-vibrator-issupporteffectsync-f.md) to check whether the effect is supported. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Promise that returns the result. |
+| Promise&lt;void&gt; | Promise used to return the result. If the API is called successfully, the promise returns a value through **resolve**, indicating that the vibration is started successfully. If the call fails, the promise returns an error object through **reject**. The error object contains the error code and error message. |
 
 **Examples**
 
@@ -165,7 +163,7 @@ vibrator.vibrate(vibrator.EffectId.EFFECT_CLOCK_TIMER).then(() => {
 function vibrate(effectId: EffectId, callback?: AsyncCallback<void>): void
 ```
 
-Triggers vibration based on a specified effect. This API uses an asynchronous callback to return the result.
+Starts vibration with the specified effect and attribute.
 
 > **NOTE:** 
 > 
@@ -189,8 +187,8 @@ Triggers vibration based on a specified effect. This API uses an asynchronous ca
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| effectId | [EffectId](arkts-sensorservice-vibrator-effectid-e.md) | Yes | Effect ID. The value is a string of a maximum of 64 characters. If the length exceeds 64 characters, the first 64 characters are used. You are advised to check whether the effect ID is supported. |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | No | Callback used to return the result. If the vibration starts, **err** is **undefined**; otherwise, **err** is an error object. |
+| effectId | [EffectId](arkts-sensorservice-vibrator-effectid-e.md) | Yes | Preset vibration effect ID. The value can contain a maximum of 64 characters. If the length exceeds 64 characters, the first 64 characters are used. You are advised to use [vibrator.isSupportEffect](arkts-sensorservice-vibrator-issupporteffect-f.md#issupporteffect-1) or [vibrator.isSupportEffectSync](arkts-sensorservice-vibrator-issupporteffectsync-f.md) to check whether the effect is supported. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;void&gt; | No | Callback used to return the result. If the vibration starts, **err** is **undefined**; otherwise, **err** is an error object. Use scenarios: If this parameter is not specified, only the vibration is triggered and the callback result is not obtained. |
 
 **Examples**
 

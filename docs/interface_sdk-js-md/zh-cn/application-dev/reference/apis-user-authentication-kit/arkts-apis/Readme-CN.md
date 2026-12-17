@@ -127,14 +127,14 @@
   <!--Del-->
   - [IRemoteAuthCallback（系统接口）](arkts-userauthentication-userauth-iremoteauthcallback-i-sys.md)<!--DelEnd-->
   <!--Del-->
-  - [RedemptionWindow（系统接口）](arkts-userauthentication-userauth-redemptionwindow-i-sys.md)<!--DelEnd-->
+  - [RedemptionRecurrence（系统接口）](arkts-userauthentication-userauth-redemptionrecurrence-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [RedemptionSchedule（系统接口）](arkts-userauthentication-userauth-redemptionschedule-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [RemoteAuthOptions（系统接口）](arkts-userauthentication-userauth-remoteauthoptions-i-sys.md)<!--DelEnd-->
   - [ReuseUnlockResult](arkts-userauthentication-userauth-reuseunlockresult-i.md)
   <!--Del-->
   - [SystemUserAuthInstance（系统接口）](arkts-userauthentication-userauth-systemuserauthinstance-i-sys.md)<!--DelEnd-->
-  <!--Del-->
-  - [TokenRedemptionSchedule（系统接口）](arkts-userauthentication-userauth-tokenredemptionschedule-i-sys.md)<!--DelEnd-->
   - [UserAuthInstance](arkts-userauthentication-userauth-userauthinstance-i.md)
   - [UserAuthResult](arkts-userauthentication-userauth-userauthresult-i.md)
   <!--Del-->

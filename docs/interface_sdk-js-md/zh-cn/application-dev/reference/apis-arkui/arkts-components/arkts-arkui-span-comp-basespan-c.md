@@ -20,7 +20,7 @@ declare class BaseSpan<T> extends CommonMethod<T>
 baselineOffset(value: LengthMetrics): T
 ```
 
-设置Span基线的偏移量，适用于上下标排版、混合字号文本对齐微调等场景。此属性与父组件的baselineOffset是共存的。未通过该接口设置时，默认偏移量为0。
+设置Span基线的偏移量，适用于上下标排版、混合字号文本对齐微调等场景。此属性与父组件的baselineOffset属性同时生效，互不影响。未通过该接口设置时，默认偏移量为0。
 
 **起始版本：** 12
 

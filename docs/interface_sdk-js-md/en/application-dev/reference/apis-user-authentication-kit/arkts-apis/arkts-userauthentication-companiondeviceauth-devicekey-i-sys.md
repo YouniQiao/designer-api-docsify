@@ -46,7 +46,7 @@ Device ID. It is a string that uniquely identifies a device. The format is deter
 deviceIdType: number
 ```
 
-Device ID type. It is used to specify the type of the device business ID and can be extended based on [DeviceIdType](arkts-userauthentication-companiondeviceauth-deviceidtype-e-sys.md). For example, you can use **UNIFIED_DEVICE_ID(1)** to indicate the unified device ID or use the vendor-defined value (≥ 10000).
+Device ID type. This parameter specifies the type of a device service ID. The value can be extended based on [DeviceIdType](arkts-userauthentication-companiondeviceauth-deviceidtype-e-sys.md). For example, UNIFIED_DEVICE_ID(1) is used to indicate a unified device ID, or a vendor-defined value(≥ 10000) is used.
 
 **Type:** number
 

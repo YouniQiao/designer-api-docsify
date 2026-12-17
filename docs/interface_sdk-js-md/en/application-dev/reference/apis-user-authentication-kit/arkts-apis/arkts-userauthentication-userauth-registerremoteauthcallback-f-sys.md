@@ -12,7 +12,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 function registerRemoteAuthCallback(callback: IRemoteAuthCallback): void
 ```
 
-Registers a remote authentication callback. This API is used to register a callback in remote authentication scenarios. After the callback is registered, the system can obtain the page parameters required for remote authentication through the callback and receive the authentication result after the authentication is complete. Repeated registration is not allowed. If the callback is not used, call [unregisterRemoteAuthCallback](arkts-userauthentication-userauth-unregisterremoteauthcallback-f-sys.md) to unregister it to avoid callback release failures.
+Register remote authentication callback. This API is used to register a callback API in remote authentication scenarios. After registration, the system can obtain page parameters required for remote authentication through callback and receive authentication results after authentication is complete. Repeated registration is not allowed. If the registration is not used, call [unregisterRemoteAuthCallback()](arkts-userauthentication-userauth-unregisterremoteauthcallback-f-sys.md) to cancel the registration to avoid callback release failure.
 
 **Since:** 26.0.0
 
