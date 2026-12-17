@@ -16,7 +16,7 @@ Obtains the historical traffic information of the specified application. This AP
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.GET_NETWORK_STATS
+**Required permissions:** [ohos.permission.GET_NETWORK_STATS](../../../security/AccessToken/restricted-permissions.md#ohospermissionget_network_stats)
 
 <!--Device-statistics-function getTrafficStatsByUid(uidInfo: UidInfo, callback: AsyncCallback<NetStatsInfo>): void--><!--Device-statistics-function getTrafficStatsByUid(uidInfo: UidInfo, callback: AsyncCallback<NetStatsInfo>): void-End-->
 
@@ -99,7 +99,7 @@ Obtains the historical traffic information of the specified application. This AP
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.GET_NETWORK_STATS
+**Required permissions:** [ohos.permission.GET_NETWORK_STATS](../../../security/AccessToken/restricted-permissions.md#ohospermissionget_network_stats)
 
 <!--Device-statistics-function getTrafficStatsByUid(uidInfo: UidInfo): Promise<NetStatsInfo>--><!--Device-statistics-function getTrafficStatsByUid(uidInfo: UidInfo): Promise<NetStatsInfo>-End-->
 

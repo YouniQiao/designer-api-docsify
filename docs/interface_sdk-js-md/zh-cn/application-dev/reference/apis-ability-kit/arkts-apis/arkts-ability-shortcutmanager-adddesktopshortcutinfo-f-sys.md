@@ -20,7 +20,7 @@ function addDesktopShortcutInfo(shortcutInfo: ShortcutInfo, userId: number): Pro
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.MANAGE_SHORTCUTS
+**需要权限：** ohos.permission.MANAGE_SHORTCUTS(仅面向系统应用开放)
 
 <!--Device-shortcutManager-function addDesktopShortcutInfo(shortcutInfo: ShortcutInfo, userId: int): Promise<void>--><!--Device-shortcutManager-function addDesktopShortcutInfo(shortcutInfo: ShortcutInfo, userId: int): Promise<void>-End-->
 

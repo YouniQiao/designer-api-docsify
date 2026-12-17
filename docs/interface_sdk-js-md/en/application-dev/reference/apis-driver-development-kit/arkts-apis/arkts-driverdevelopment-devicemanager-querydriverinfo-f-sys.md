@@ -16,7 +16,7 @@ Obtains the list of detailed information about peripheral drivers. If the device
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.ACCESS_EXTENSIONAL_DEVICE_DRIVER
+**Required permissions:** [ohos.permission.ACCESS_EXTENSIONAL_DEVICE_DRIVER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_extensional_device_driver)
 
 <!--Device-deviceManager-function queryDriverInfo(driverUid?: string): Array<Readonly<DriverInfo>>--><!--Device-deviceManager-function queryDriverInfo(driverUid?: string): Array<Readonly<DriverInfo>>-End-->
 

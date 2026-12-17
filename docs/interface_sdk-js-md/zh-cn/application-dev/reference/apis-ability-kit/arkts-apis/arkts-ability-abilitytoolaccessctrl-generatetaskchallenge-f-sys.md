@@ -16,7 +16,7 @@ export function generateTaskChallenge(taskIdentityInfo: TaskIdentityInfo): Promi
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.QUERY_TOOL_PERMISSIONS
+**需要权限：** [ohos.permission.QUERY_TOOL_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionquery_tool_permissions)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 

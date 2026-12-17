@@ -16,7 +16,7 @@ Obtains disallowed Wi-Fi networks.
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_WIFI
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_WIFI](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_wifi)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -55,7 +55,7 @@ Obtains disallowed Wi-Fi networks.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_WIFI
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_WIFI](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_wifi)
 
 **Model restriction:** This API can be used only in the stage model.
 

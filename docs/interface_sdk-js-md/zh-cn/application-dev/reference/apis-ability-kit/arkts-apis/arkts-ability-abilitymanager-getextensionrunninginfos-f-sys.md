@@ -16,7 +16,7 @@ function getExtensionRunningInfos(upperLimit: number): Promise<Array<ExtensionRu
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_RUNNING_INFO
+**需要权限：** [ohos.permission.GET_RUNNING_INFO](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_running_info)
 
 <!--Device-abilityManager-function getExtensionRunningInfos(upperLimit: int): Promise<Array<ExtensionRunningInfo>>--><!--Device-abilityManager-function getExtensionRunningInfos(upperLimit: int): Promise<Array<ExtensionRunningInfo>>-End-->
 
@@ -41,7 +41,7 @@ function getExtensionRunningInfos(upperLimit: number): Promise<Array<ExtensionRu
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000050](../errorcode-ability.md#16000050-内部错误) | Internal error. |
 
 
@@ -55,7 +55,7 @@ function getExtensionRunningInfos(upperLimit: number, callback: AsyncCallback<Ar
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_RUNNING_INFO
+**需要权限：** [ohos.permission.GET_RUNNING_INFO](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_running_info)
 
 <!--Device-abilityManager-function getExtensionRunningInfos(upperLimit: int, callback: AsyncCallback<Array<ExtensionRunningInfo>>): void--><!--Device-abilityManager-function getExtensionRunningInfos(upperLimit: int, callback: AsyncCallback<Array<ExtensionRunningInfo>>): void-End-->
 
@@ -75,5 +75,5 @@ function getExtensionRunningInfos(upperLimit: number, callback: AsyncCallback<Ar
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000050](../errorcode-ability.md#16000050-内部错误) | Internal error. |

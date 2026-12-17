@@ -16,7 +16,7 @@ Starts scanner discovery. The discovered scanner information is returned through
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.PRINT
+**Required permissions:** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-scan-function startScannerDiscovery(): Promise<void>--><!--Device-scan-function startScannerDiscovery(): Promise<void>-End-->
 

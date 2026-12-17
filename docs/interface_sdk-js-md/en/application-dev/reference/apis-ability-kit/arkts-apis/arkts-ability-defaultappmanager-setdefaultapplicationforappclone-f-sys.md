@@ -16,7 +16,7 @@ Sets an application clone as the default application of the specified type. This
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.SET_DEFAULT_APPLICATION or (ohos.permission.SET_DEFAULT_APPLICATION and ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS)
+**Required permissions:** [ohos.permission.SET_DEFAULT_APPLICATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_default_application) or ([ohos.permission.SET_DEFAULT_APPLICATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_default_application) and [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts))
 
 <!--Device-defaultAppManager-function setDefaultApplicationForAppClone(type: string, elementName: ElementName, appIndex: int, userId?: int): void--><!--Device-defaultAppManager-function setDefaultApplicationForAppClone(type: string, elementName: ElementName, appIndex: int, userId?: int): void-End-->
 

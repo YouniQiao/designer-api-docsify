@@ -20,7 +20,7 @@ export function addPreferredLanguage(language: string, index?: number): boolean
 
 **替代接口：** [addPreferredLanguage](arkts-localization-i18n-system-c-sys.md#addpreferredlanguage)
 
-**需要权限：** ohos.permission.UPDATE_CONFIGURATION
+**需要权限：** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-i18n-export function addPreferredLanguage(language: string, index?: int): boolean--><!--Device-i18n-export function addPreferredLanguage(language: string, index?: int): boolean-End-->
 

@@ -25,7 +25,7 @@ Binds an application to the network specified by **netHandle**, so that the appl
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-connection-function setAppNet(netHandle: NetHandle, callback: AsyncCallback<void>): void--><!--Device-connection-function setAppNet(netHandle: NetHandle, callback: AsyncCallback<void>): void-End-->
 
@@ -119,7 +119,7 @@ Binds an application to the network specified by **netHandle**, so that the appl
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-connection-function setAppNet(netHandle: NetHandle): Promise<void>--><!--Device-connection-function setAppNet(netHandle: NetHandle): Promise<void>-End-->
 

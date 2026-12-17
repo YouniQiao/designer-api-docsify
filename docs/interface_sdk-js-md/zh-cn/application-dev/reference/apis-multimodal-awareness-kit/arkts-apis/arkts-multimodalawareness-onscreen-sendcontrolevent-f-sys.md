@@ -16,7 +16,7 @@ function sendControlEvent(event: ControlEvent): Promise<void>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.SIMULATE_USER_INPUT
+**需要权限：** [ohos.permission.SIMULATE_USER_INPUT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionsimulate_user_input)
 
 <!--Device-onScreen-function sendControlEvent(event: ControlEvent): Promise<void>--><!--Device-onScreen-function sendControlEvent(event: ControlEvent): Promise<void>-End-->
 

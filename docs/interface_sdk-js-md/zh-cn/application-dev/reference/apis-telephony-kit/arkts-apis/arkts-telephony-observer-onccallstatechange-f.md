@@ -16,7 +16,7 @@ function onCCallStateChange(callback: Callback<CCallStateInfo>, options?: Observ
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.MANAGE_CALL_FOR_DEVICES
+**需要权限：** [ohos.permission.MANAGE_CALL_FOR_DEVICES](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_call_for_devices)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 

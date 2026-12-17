@@ -20,7 +20,7 @@ Obtains the permission details by permission name. This API uses an asynchronous
 
 **Substitutes:** null
 
-**Required permissions:** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
+**Required permissions:** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged)
 
 <!--Device-bundle-function getPermissionDef(permissionName: string, callback: AsyncCallback<PermissionDef>): void--><!--Device-bundle-function getPermissionDef(permissionName: string, callback: AsyncCallback<PermissionDef>): void-End-->
 
@@ -50,7 +50,7 @@ Obtains the permission details by permission name. This API uses a promise to re
 
 **Substitutes:** null
 
-**Required permissions:** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
+**Required permissions:** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged)
 
 <!--Device-bundle-function getPermissionDef(permissionName: string): Promise<PermissionDef>--><!--Device-bundle-function getPermissionDef(permissionName: string): Promise<PermissionDef>-End-->
 

@@ -16,7 +16,7 @@ Checks whether the application is forbidden to cancel the keep-alive status.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_APPLICATION
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_APPLICATION](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_application)
 
 **Model restriction:** This API can be used only in the stage model.
 

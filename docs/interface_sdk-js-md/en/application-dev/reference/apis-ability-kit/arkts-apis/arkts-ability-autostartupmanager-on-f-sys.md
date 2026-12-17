@@ -16,7 +16,7 @@ Registers a callback to listen for auto-startup status changes of an application
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.MANAGE_APP_BOOT
+**Required permissions:** ohos.permission.MANAGE_APP_BOOT(only available for system applications)
 
 **Model restriction:** This API can be used only in the stage model.
 

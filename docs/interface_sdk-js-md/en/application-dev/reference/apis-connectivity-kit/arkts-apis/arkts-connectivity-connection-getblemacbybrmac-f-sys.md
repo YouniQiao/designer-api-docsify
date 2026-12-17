@@ -18,7 +18,7 @@ This API is used to identify the BR entry and the BLE entry of the same dual-mod
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **Model restriction:** This API can be used only in the stage model.
 

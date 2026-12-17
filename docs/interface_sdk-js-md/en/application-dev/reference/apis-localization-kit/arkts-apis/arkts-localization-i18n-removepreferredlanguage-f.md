@@ -18,7 +18,7 @@ Removes a preferred language from the specified position on the preferred langua
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+**Required permissions:** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-i18n-export function removePreferredLanguage(index: int): boolean--><!--Device-i18n-export function removePreferredLanguage(index: int): boolean-End-->
 

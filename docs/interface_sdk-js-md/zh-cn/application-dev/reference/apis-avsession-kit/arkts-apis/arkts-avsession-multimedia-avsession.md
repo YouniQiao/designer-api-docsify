@@ -20,8 +20,8 @@ import { avSession } from '@kit.AVSessionKit';
 | --- | --- |
 | [createAVSession](arkts-avsession-avsession-createavsession-f.md#createavsession-1) | 创建会话对象，一个应用程序仅允许存在一个会话，重复创建会失败，结果通过callback异步回调方式返回。 |
 | [createAVSession](arkts-avsession-avsession-createavsession-f.md#createavsession-2) | 创建会话对象，一个应用进程仅允许存在一个会话，重复创建会失败，结果通过Promise异步回调方式返回。 |
-| [createController](arkts-avsession-avsession-createcontroller-f.md#createcontroller-2) | 根据会话ID创建会话控制器。使用Promise异步回调。 |
-| [getAllSessionDescriptors](arkts-avsession-avsession-getallsessiondescriptors-f.md#getallsessiondescriptors-2) | 获取所有设置过媒体信息且注册过控制回调的会话的描述符信息。结果通过Promise异步回调方式返回。 |
+| [createController](arkts-avsession-avsession-createcontroller-f.md#createcontroller-1) | 根据会话ID创建会话控制器。使用Promise异步回调。 |
+| [getAllSessionDescriptors](arkts-avsession-avsession-getallsessiondescriptors-f.md#getallsessiondescriptors-1) | 获取所有设置过媒体信息且注册过控制回调的会话的描述符信息。结果通过Promise异步回调方式返回。 |
 | [getAVSession](arkts-avsession-avsession-getavsession-f.md#getavsession-1) | 获取会话对象。使用Promise异步回调。 |
 | [isDesktopLyricSupported](arkts-avsession-avsession-isdesktoplyricsupported-f.md#isdesktoplyricsupported-1) | 设备是否支持桌面歌词功能。使用Promise异步回调。 |
 | [offSessionCreate](arkts-avsession-avsession-offsessioncreate-f.md#offsessioncreate-1) | Unregister session create callback |
@@ -47,7 +47,7 @@ import { avSession } from '@kit.AVSessionKit';
 | [createController](arkts-avsession-avsession-createcontroller-f-sys.md#createcontroller-1) | 根据会话ID创建会话控制器。使用callback异步回调。 |
 | [getAllSessionDescriptors](arkts-avsession-avsession-getallsessiondescriptors-f-sys.md#getallsessiondescriptors-1) | 获取所有设置过媒体信息且注册过控制回调的会话的描述符信息。使用callback异步回调。 |
 | [getAVCastController](arkts-avsession-avsession-getavcastcontroller-f-sys.md#getavcastcontroller-1) | 设备建立连接后，获取投播控制器。结果通过callback异步回调方式返回。 |
-| [getAVCastController](arkts-avsession-avsession-getavcastcontroller-f-sys.md#getavcastcontroller-3) | 设备建立连接后，获取投播控制器。结果通过Promise方式返回。 |
+| [getAVCastController](arkts-avsession-avsession-getavcastcontroller-f-sys.md#getavcastcontroller-2) | 设备建立连接后，获取投播控制器。结果通过Promise方式返回。 |
 | [getDistributedSessionController](arkts-avsession-avsession-getdistributedsessioncontroller-f-sys.md#getdistributedsessioncontroller-1) | 根据远端会话类型，获取远端分布式会话控制器。结果通过Promise异步回调方式返回。 |
 | [getHistoricalAVQueueInfos](arkts-avsession-avsession-gethistoricalavqueueinfos-f-sys.md#gethistoricalavqueueinfos-1) | 获取全部的历史播放歌单。结果通过callback异步回调方式返回。 |
 | [getHistoricalAVQueueInfos](arkts-avsession-avsession-gethistoricalavqueueinfos-f-sys.md#gethistoricalavqueueinfos-2) | 获取全部的历史播放歌单。结果通过Promise异步回调方式返回。 |

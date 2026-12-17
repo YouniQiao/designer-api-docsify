@@ -16,7 +16,7 @@ Sets live wallpaper of the specified type based on the uri path of the MP4 file.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.SET_WALLPAPER
+**Required permissions:** [ohos.permission.SET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_wallpaper)
 
 <!--Device-wallpaper-function setVideo(source: string, wallpaperType: WallpaperType, callback: AsyncCallback<void>): void--><!--Device-wallpaper-function setVideo(source: string, wallpaperType: WallpaperType, callback: AsyncCallback<void>): void-End-->
 
@@ -73,7 +73,7 @@ Sets live wallpaper of the specified type based on the uri path of the MP4 file.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.SET_WALLPAPER
+**Required permissions:** [ohos.permission.SET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_wallpaper)
 
 <!--Device-wallpaper-function setVideo(source: string, wallpaperType: WallpaperType): Promise<void>--><!--Device-wallpaper-function setVideo(source: string, wallpaperType: WallpaperType): Promise<void>-End-->
 

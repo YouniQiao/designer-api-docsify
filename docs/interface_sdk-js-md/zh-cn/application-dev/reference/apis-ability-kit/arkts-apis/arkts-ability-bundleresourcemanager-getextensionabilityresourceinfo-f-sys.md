@@ -16,7 +16,7 @@ function getExtensionAbilityResourceInfo(bundleName: string, extensionAbilityTyp
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.GET_BUNDLE_RESOURCES
+**需要权限：** [ohos.permission.GET_BUNDLE_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_bundle_resources)
 
 <!--Device-bundleResourceManager-function getExtensionAbilityResourceInfo(bundleName: string, extensionAbilityType: bundleManager.ExtensionAbilityType, resourceFlags: int, appIndex?: int): Array<LauncherAbilityResourceInfo>--><!--Device-bundleResourceManager-function getExtensionAbilityResourceInfo(bundleName: string, extensionAbilityType: bundleManager.ExtensionAbilityType, resourceFlags: int, appIndex?: int): Array<LauncherAbilityResourceInfo>-End-->
 

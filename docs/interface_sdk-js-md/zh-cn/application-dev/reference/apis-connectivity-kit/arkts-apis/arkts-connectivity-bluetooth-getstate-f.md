@@ -22,7 +22,7 @@ function getState(): BluetoothState
 
 **替代接口：** [getState](arkts-connectivity-bluetoothmanager-getstate-f.md)
 
-**需要权限：** ohos.permission.USE_BLUETOOTH
+**需要权限：** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-bluetooth-function getState(): BluetoothState--><!--Device-bluetooth-function getState(): BluetoothState-End-->
 

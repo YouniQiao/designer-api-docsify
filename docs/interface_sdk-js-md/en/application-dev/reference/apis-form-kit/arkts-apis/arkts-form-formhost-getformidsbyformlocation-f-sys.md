@@ -16,7 +16,7 @@ Obtains the list of widget IDs at a specified location on the device. This API u
 
 **Since:** 24
 
-**Required permissions:** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
+**Required permissions:** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged)
 
 **Model restriction:** This API can be used only in the stage model.
 

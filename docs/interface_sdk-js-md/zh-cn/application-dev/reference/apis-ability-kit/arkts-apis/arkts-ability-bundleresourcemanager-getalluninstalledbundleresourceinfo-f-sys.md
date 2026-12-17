@@ -16,7 +16,7 @@ function getAllUninstalledBundleResourceInfo(resourceFlags: number): Promise<Arr
 
 **起始版本：** 21
 
-**需要权限：** ohos.permission.GET_BUNDLE_RESOURCES
+**需要权限：** [ohos.permission.GET_BUNDLE_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_bundle_resources)
 
 <!--Device-bundleResourceManager-function getAllUninstalledBundleResourceInfo(resourceFlags: int): Promise<Array<BundleResourceInfo>>--><!--Device-bundleResourceManager-function getAllUninstalledBundleResourceInfo(resourceFlags: int): Promise<Array<BundleResourceInfo>>-End-->
 

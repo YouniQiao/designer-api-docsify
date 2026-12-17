@@ -20,7 +20,7 @@ function getAbilityRunningInfos(): Promise<Array<AbilityRunningInfo>>
 
 **替代接口：** [getAbilityRunningInfos](arkts-ability-abilitymanager-getabilityrunninginfos-f.md)
 
-**需要权限：** ohos.permission.GET_RUNNING_INFO
+**需要权限：** [ohos.permission.GET_RUNNING_INFO](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_running_info)
 
 <!--Device-abilityManager-function getAbilityRunningInfos(): Promise<Array<AbilityRunningInfo>>--><!--Device-abilityManager-function getAbilityRunningInfos(): Promise<Array<AbilityRunningInfo>>-End-->
 
@@ -49,7 +49,7 @@ function getAbilityRunningInfos(callback: AsyncCallback<Array<AbilityRunningInfo
 
 **替代接口：** [getAbilityRunningInfos](arkts-ability-abilitymanager-getabilityrunninginfos-f.md)
 
-**需要权限：** ohos.permission.GET_RUNNING_INFO
+**需要权限：** [ohos.permission.GET_RUNNING_INFO](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_running_info)
 
 <!--Device-abilityManager-function getAbilityRunningInfos(callback: AsyncCallback<Array<AbilityRunningInfo>>): void--><!--Device-abilityManager-function getAbilityRunningInfos(callback: AsyncCallback<Array<AbilityRunningInfo>>): void-End-->
 

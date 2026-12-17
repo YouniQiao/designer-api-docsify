@@ -24,6 +24,12 @@ Callback used to return the application badge number changes.
 
 **Type:** (data: BadgeNumberCallbackData) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | [BadgeNumberCallbackData](arkts-notification-notificationsubscriber-badgenumbercallbackdata-i-sys.md) | Yes |  |
+
 **Since:** 10
 
 <!--Device-NotificationSubscriber-onBadgeChanged?:(data: BadgeNumberCallbackData) => void--><!--Device-NotificationSubscriber-onBadgeChanged?:(data: BadgeNumberCallbackData) => void-End-->
@@ -83,6 +89,12 @@ Notification information of batch deletion.
 
 **Type:** (data: Array&lt;[SubscribeCallbackData](arkts-notification-notificationsubscriber-subscribecallbackdata-i-sys.md)&gt;) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | Array&lt;[SubscribeCallbackData](arkts-notification-notificationsubscriber-subscribecallbackdata-i-sys.md)&gt; | Yes |  |
+
 **Since:** 11
 
 <!--Device-NotificationSubscriber-onBatchCancel?: (data: Array<SubscribeCallbackData>) => void--><!--Device-NotificationSubscriber-onBatchCancel?: (data: Array<SubscribeCallbackData>) => void-End-->
@@ -125,6 +137,12 @@ onCancel?:(data: SubscribeCallbackData) => void
 Information about the notification to cancel.
 
 **Type:** (data: SubscribeCallbackData) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | [SubscribeCallbackData](arkts-notification-notificationsubscriber-subscribecallbackdata-i-sys.md) | Yes |  |
 
 **Since:** 7
 
@@ -209,6 +227,12 @@ onConsume?:(data: SubscribeCallbackData) => void
 Information about the notification received.
 
 **Type:** (data: SubscribeCallbackData) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | [SubscribeCallbackData](arkts-notification-notificationsubscriber-subscribecallbackdata-i-sys.md) | Yes |  |
 
 **Since:** 7
 
@@ -350,6 +374,12 @@ Callback that returns the change of the DND time settings.
 
 **Type:** (mode: notificationManager.DoNotDisturbDate) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| mode | [notificationManager.DoNotDisturbDate](arkts-notification-notificationmanager-donotdisturbdate-i-sys.md) | Yes |  |
+
 **Since:** 11
 
 <!--Device-NotificationSubscriber-onDoNotDisturbChanged?: (mode: notificationManager.DoNotDisturbDate) => void--><!--Device-NotificationSubscriber-onDoNotDisturbChanged?: (mode: notificationManager.DoNotDisturbDate) => void-End-->
@@ -391,6 +421,12 @@ onEnabledNotificationChanged?:(callbackData: EnabledNotificationCallbackData) =>
 Callback used to return the subscribed application information.
 
 **Type:** (callbackData: EnabledNotificationCallbackData) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| callbackData | [EnabledNotificationCallbackData](arkts-notification-notificationsubscriber-enablednotificationcallbackdata-i-sys.md) | Yes |  |
 
 **Since:** 8
 
@@ -435,6 +471,12 @@ Callback used to return the result.
 
 **Type:** (callbackData: EnabledPriorityNotificationByBundleCallbackData) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| callbackData | [EnabledPriorityNotificationByBundleCallbackData](arkts-notification-notificationsubscriber-enabledprioritynotificationbybundlecallbackdata-i-sys.md) | Yes |  |
+
 **Since:** 23
 
 <!--Device-NotificationSubscriber-onEnabledPriorityByBundleChanged?: (callbackData: EnabledPriorityNotificationByBundleCallbackData) => void--><!--Device-NotificationSubscriber-onEnabledPriorityByBundleChanged?: (callbackData: EnabledPriorityNotificationByBundleCallbackData) => void-End-->
@@ -472,6 +514,12 @@ onEnabledPriorityChanged?: (callbackData: EnabledPriorityNotificationCallbackDat
 Callback used to return the result.
 
 **Type:** (callbackData: EnabledPriorityNotificationCallbackData) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| callbackData | [EnabledPriorityNotificationCallbackData](arkts-notification-notificationsubscriber-enabledprioritynotificationcallbackdata-i-sys.md) | Yes |  |
 
 **Since:** 23
 
@@ -571,6 +619,12 @@ Latest notification sorting list.
 
 **Type:** (data: NotificationSortingMap) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | [NotificationSortingMap](arkts-notification-notificationsortingmap-i-sys.md) | Yes |  |
+
 **Since:** 7
 
 <!--Device-NotificationSubscriber-onUpdate?:(data: NotificationSortingMap) => void--><!--Device-NotificationSubscriber-onUpdate?:(data: NotificationSortingMap) => void-End-->
@@ -609,6 +663,12 @@ onDoNotDisturbDateChange?: (mode: notification.DoNotDisturbDate) => void
 Callback that returns the change of the DND time settings.
 
 **Type:** (mode: notification.DoNotDisturbDate) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| mode | [notification.DoNotDisturbDate](arkts-notification-notification-depr-donotdisturbdate-i-sys.md) | Yes |  |
 
 **Since:** 8
 

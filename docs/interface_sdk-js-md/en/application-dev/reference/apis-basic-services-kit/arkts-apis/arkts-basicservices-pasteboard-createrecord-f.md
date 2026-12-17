@@ -14,9 +14,9 @@ function createRecord(mimeType: string, value: ValueType): PasteDataRecord
 
 Creates a data record of the specified type and encapsulates the data record into a **PasteDataRecord** object. After this API is called, the system encapsulates data of the specified MIME type and returns records that can be added to the **PasteData** object. The value of **mimeType** contains a maximum of 1024 bytes. The value type must match the MIME type. For example, if the MIME type is **MIMETYPE_TEXT_PLAIN**, the value must be of the string type. The parameter cannot be empty.
 
-- The created record takes effect only after being added to the [PasteData](arkts-basicservices-pasteboard-pastedata-i.md) object  
-using [addRecord](arkts-basicservices-pasteboard-pastedata-i.md#addrecord-1).  
-- The typical process is as follows: Use [createData](arkts-basicservices-pasteboard-createdata-f.md) to create a **PasteData**  
+- The created record takes effect only after being added to the [PasteData](arkts-basicservices-pasteboard-pastedata-i.md) object 
+using [addRecord](arkts-basicservices-pasteboard-pastedata-i.md#addrecord-1). 
+- The typical process is as follows: Use [createData](arkts-basicservices-pasteboard-createdata-f.md) to create a **PasteData** 
 object, use **createRecord** to create a record, and then use **addRecord** to add the record.
 
 On API 26.1.0 and above, it can also support creating a URI-type data record with a value of [VirtualFileInfo](arkts-basicservices-pasteboard-virtualfileinfo-c.md).
@@ -46,4 +46,4 @@ On API 26.1.0 and above, it can also support creating a URI-type data record wit
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types;  3. Parameter verification failed. |

@@ -16,7 +16,7 @@ function queryContactsCount(context: Context): Promise<number>
 
 **起始版本：** 22
 
-**需要权限：** ohos.permission.READ_CONTACTS
+**需要权限：** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 **原子化服务API：** 从API版本22开始，该接口支持在原子化服务中使用。
 

@@ -34,7 +34,7 @@ When a DLP application needs to access a DLP file using a standard file API, it 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_DLP_FILE
+**Required permissions:** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-addDLPLinkFile(linkFileName: string): Promise<void>--><!--Device-DLPFile-addDLPLinkFile(linkFileName: string): Promise<void>-End-->
 
@@ -60,7 +60,7 @@ When a DLP application needs to access a DLP file using a standard file API, it 
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported because car not support DLP feature.<br>**Applicable version:** 26.0.1 and later |
 | [19100001](../errorcode-dlp.md#19100001-invalid-parameter) | Invalid parameter value. |
 | [19100009](../errorcode-dlp.md#19100009-failed-to-operate-the-dlp-file) | Failed to operate the DLP file. |
@@ -115,7 +115,7 @@ This API is called when a DLP application needs to access a DLP file using a sta
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_DLP_FILE
+**Required permissions:** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-addDLPLinkFile(linkFileName: string, callback: AsyncCallback<void>): void--><!--Device-DLPFile-addDLPLinkFile(linkFileName: string, callback: AsyncCallback<void>): void-End-->
 
@@ -136,7 +136,7 @@ This API is called when a DLP application needs to access a DLP file using a sta
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported because car not support DLP feature.<br>**Applicable version:** 26.0.1 and later |
 | [19100001](../errorcode-dlp.md#19100001-invalid-parameter) | Invalid parameter value. |
 | [19100009](../errorcode-dlp.md#19100009-failed-to-operate-the-dlp-file) | Failed to operate the DLP file. |
@@ -198,7 +198,7 @@ This API is used when the file owner decides to close a DLP file.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_DLP_FILE
+**Required permissions:** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-closeDLPFile(): Promise<void>--><!--Device-DLPFile-closeDLPFile(): Promise<void>-End-->
 
@@ -275,7 +275,7 @@ This API is used when the file owner decides to close a DLP file.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_DLP_FILE
+**Required permissions:** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-closeDLPFile(callback: AsyncCallback<void>): void--><!--Device-DLPFile-closeDLPFile(callback: AsyncCallback<void>): void-End-->
 
@@ -352,7 +352,7 @@ This API is used to clear the link file mapping after DLP file access is complet
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_DLP_FILE
+**Required permissions:** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-deleteDLPLinkFile(linkFileName: string): Promise<void>--><!--Device-DLPFile-deleteDLPLinkFile(linkFileName: string): Promise<void>-End-->
 
@@ -378,7 +378,7 @@ This API is used to clear the link file mapping after DLP file access is complet
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported because car not support DLP feature.<br>**Applicable version:** 26.0.1 and later |
 | [19100001](../errorcode-dlp.md#19100001-invalid-parameter) | Invalid parameter value. |
 | [19100009](../errorcode-dlp.md#19100009-failed-to-operate-the-dlp-file) | Failed to operate the DLP file. |
@@ -434,7 +434,7 @@ This API is used to clear the link file mapping after DLP file access is complet
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_DLP_FILE
+**Required permissions:** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-deleteDLPLinkFile(linkFileName: string, callback: AsyncCallback<void>): void--><!--Device-DLPFile-deleteDLPLinkFile(linkFileName: string, callback: AsyncCallback<void>): void-End-->
 
@@ -455,7 +455,7 @@ This API is used to clear the link file mapping after DLP file access is complet
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported because car not support DLP feature.<br>**Applicable version:** 26.0.1 and later |
 | [19100001](../errorcode-dlp.md#19100001-invalid-parameter) | Invalid parameter value. |
 | [19100009](../errorcode-dlp.md#19100009-failed-to-operate-the-dlp-file) | Failed to operate the DLP file. |
@@ -512,7 +512,7 @@ This API is used when the file owner decides to disable the DLP protection for a
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_DLP_FILE
+**Required permissions:** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-recoverDLPFile(plaintextFd: number): Promise<void>--><!--Device-DLPFile-recoverDLPFile(plaintextFd: number): Promise<void>-End-->
 
@@ -538,7 +538,7 @@ This API is used when the file owner decides to disable the DLP protection for a
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported because car not support DLP feature.<br>**Applicable version:** 26.0.1 and later |
 | [19100001](../errorcode-dlp.md#19100001-invalid-parameter) | Invalid parameter value. |
 | [19100002](../errorcode-dlp.md#19100002-encryption-and-decryption-error) | Credential service busy due to too many tasks or duplicate tasks. |
@@ -601,7 +601,7 @@ This API is used when the file owner decides to disable the DLP protection for a
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_DLP_FILE
+**Required permissions:** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-recoverDLPFile(plaintextFd: number, callback: AsyncCallback<void>): void--><!--Device-DLPFile-recoverDLPFile(plaintextFd: number, callback: AsyncCallback<void>): void-End-->
 
@@ -622,7 +622,7 @@ This API is used when the file owner decides to disable the DLP protection for a
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported because car not support DLP feature.<br>**Applicable version:** 26.0.1 and later |
 | [19100001](../errorcode-dlp.md#19100001-invalid-parameter) | Invalid parameter value. |
 | [19100002](../errorcode-dlp.md#19100002-encryption-and-decryption-error) | Credential service busy due to too many tasks or duplicate tasks. |
@@ -687,7 +687,7 @@ When you need to access a different DLP file, you can replace the link file to c
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_DLP_FILE
+**Required permissions:** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-replaceDLPLinkFile(linkFileName: string): Promise<void>--><!--Device-DLPFile-replaceDLPLinkFile(linkFileName: string): Promise<void>-End-->
 
@@ -713,7 +713,7 @@ When you need to access a different DLP file, you can replace the link file to c
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported because car not support DLP feature.<br>**Applicable version:** 26.0.1 and later |
 | [19100001](../errorcode-dlp.md#19100001-invalid-parameter) | Invalid parameter value. |
 | [19100009](../errorcode-dlp.md#19100009-failed-to-operate-the-dlp-file) | Failed to operate the DLP file. |
@@ -769,7 +769,7 @@ When you need to access a different DLP file, you can replace the link file. Bef
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_DLP_FILE
+**Required permissions:** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-replaceDLPLinkFile(linkFileName: string, callback: AsyncCallback<void>): void--><!--Device-DLPFile-replaceDLPLinkFile(linkFileName: string, callback: AsyncCallback<void>): void-End-->
 
@@ -790,7 +790,7 @@ When you need to access a different DLP file, you can replace the link file. Bef
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported because car not support DLP feature.<br>**Applicable version:** 26.0.1 and later |
 | [19100001](../errorcode-dlp.md#19100001-invalid-parameter) | Invalid parameter value. |
 | [19100009](../errorcode-dlp.md#19100009-failed-to-operate-the-dlp-file) | Failed to operate the DLP file. |
@@ -851,7 +851,7 @@ After the link file is replaced, the read and write need to be resumed for norma
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_DLP_FILE
+**Required permissions:** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-resumeFuseLink(): Promise<void>--><!--Device-DLPFile-resumeFuseLink(): Promise<void>-End-->
 
@@ -927,7 +927,7 @@ After the link file is replaced, the read and write need to be resumed.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_DLP_FILE
+**Required permissions:** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-resumeFuseLink(callback: AsyncCallback<void>): void--><!--Device-DLPFile-resumeFuseLink(callback: AsyncCallback<void>): void-End-->
 
@@ -1007,7 +1007,7 @@ Before deleting a link file, stop the read and write to ensure secure file opera
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_DLP_FILE
+**Required permissions:** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-stopFuseLink(): Promise<void>--><!--Device-DLPFile-stopFuseLink(): Promise<void>-End-->
 
@@ -1081,7 +1081,7 @@ Before deleting a link file, stop the read and write.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_DLP_FILE
+**Required permissions:** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-stopFuseLink(callback: AsyncCallback<void>): void--><!--Device-DLPFile-stopFuseLink(callback: AsyncCallback<void>): void-End-->
 

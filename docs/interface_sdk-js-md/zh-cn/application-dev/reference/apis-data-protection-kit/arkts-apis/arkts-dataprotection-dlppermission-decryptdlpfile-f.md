@@ -22,7 +22,7 @@ function decryptDlpFile(dlpFd: number, plaintextFd: number): Promise<void>
 
 **起始版本：** 21
 
-**需要权限：** ohos.permission.ENTERPRISE_ACCESS_DLP_FILE
+**需要权限：** [ohos.permission.ENTERPRISE_ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_access_dlp_file)
 
 <!--Device-dlpPermission-function decryptDlpFile(dlpFd: number, plaintextFd: number): Promise<void>--><!--Device-dlpPermission-function decryptDlpFile(dlpFd: number, plaintextFd: number): Promise<void>-End-->
 

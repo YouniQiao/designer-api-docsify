@@ -28,7 +28,7 @@ applyChanges(mediaChangeRequest: MediaChangeRequest): Promise<void>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -131,7 +131,7 @@ createAsset(photoType: PhotoType, extension: string, options: CreateOptions, cal
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -193,7 +193,7 @@ createAsset(photoType: PhotoType, extension: string, callback: AsyncCallback<str
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -251,7 +251,7 @@ createAsset(photoType: PhotoType, extension: string, options?: CreateOptions): P
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -317,7 +317,7 @@ createAssetWithShortTermPermission(photoCreationConfig: PhotoCreationConfig): Pr
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.SHORT_TERM_WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.SHORT_TERM_WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionshort_term_write_imagevideo)
 
 <!--Device-PhotoAccessHelper-createAssetWithShortTermPermission(photoCreationConfig: PhotoCreationConfig): Promise<string>--><!--Device-PhotoAccessHelper-createAssetWithShortTermPermission(photoCreationConfig: PhotoCreationConfig): Promise<string>-End-->
 
@@ -401,7 +401,7 @@ createAssetWithShortTermPermissionEx(creationSetting: CreationSetting): Promise<
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.SHORT_TERM_WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.SHORT_TERM_WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionshort_term_write_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -440,7 +440,7 @@ createPhotoAsset(photoType: PhotoType, extension: string, title?: string): Promi
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -568,7 +568,7 @@ getAlbums(
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAccessHelper-getAlbums(      type: AlbumType,      subtype: AlbumSubtype,      options: FetchOptions,      callback: AsyncCallback<FetchResult<Album>>    ): void--><!--Device-PhotoAccessHelper-getAlbums(      type: AlbumType,      subtype: AlbumSubtype,      options: FetchOptions,      callback: AsyncCallback<FetchResult<Album>>    ): void-End-->
 
@@ -637,7 +637,7 @@ getAlbums(type: AlbumType, subtype: AlbumSubtype, callback: AsyncCallback<FetchR
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAccessHelper-getAlbums(type: AlbumType, subtype: AlbumSubtype, callback: AsyncCallback<FetchResult<Album>>): void--><!--Device-PhotoAccessHelper-getAlbums(type: AlbumType, subtype: AlbumSubtype, callback: AsyncCallback<FetchResult<Album>>): void-End-->
 
@@ -697,7 +697,7 @@ getAlbums(type: AlbumType, subtype: AlbumSubtype, options?: FetchOptions): Promi
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAccessHelper-getAlbums(type: AlbumType, subtype: AlbumSubtype, options?: FetchOptions): Promise<FetchResult<Album>>--><!--Device-PhotoAccessHelper-getAlbums(type: AlbumType, subtype: AlbumSubtype, options?: FetchOptions): Promise<FetchResult<Album>>-End-->
 
@@ -768,7 +768,7 @@ getAssets(options: FetchOptions, callback: AsyncCallback<FetchResult<PhotoAsset>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAccessHelper-getAssets(options: FetchOptions, callback: AsyncCallback<FetchResult<PhotoAsset>>): void--><!--Device-PhotoAccessHelper-getAssets(options: FetchOptions, callback: AsyncCallback<FetchResult<PhotoAsset>>): void-End-->
 
@@ -834,7 +834,7 @@ getAssets(options: FetchOptions): Promise<FetchResult<PhotoAsset>>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 **原子化服务API：** 从API版本20开始，该接口支持在原子化服务中使用。
 
@@ -902,7 +902,7 @@ getBurstAssets(burstKey: string, options: FetchOptions): Promise<FetchResult<Pho
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 **原子化服务API：** 从API版本20开始，该接口支持在原子化服务中使用。
 
@@ -1133,7 +1133,7 @@ off(type: 'photoChange', callback?: Callback<PhotoAssetChangeInfos>): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAccessHelper-off(type: 'photoChange', callback?: Callback<PhotoAssetChangeInfos>): void--><!--Device-PhotoAccessHelper-off(type: 'photoChange', callback?: Callback<PhotoAssetChangeInfos>): void-End-->
 
@@ -1198,7 +1198,7 @@ off(type: 'photoAlbumChange', callback?: Callback<AlbumChangeInfos>): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAccessHelper-off(type: 'photoAlbumChange', callback?: Callback<AlbumChangeInfos>): void--><!--Device-PhotoAccessHelper-off(type: 'photoAlbumChange', callback?: Callback<AlbumChangeInfos>): void-End-->
 
@@ -1263,7 +1263,7 @@ offMediaLibraryAvailability(callback? : Callback<MediaLibraryAvailability>):void
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1496,7 +1496,7 @@ on(type: 'photoChange', callback: Callback<PhotoAssetChangeInfos>): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAccessHelper-on(type: 'photoChange', callback: Callback<PhotoAssetChangeInfos>): void--><!--Device-PhotoAccessHelper-on(type: 'photoChange', callback: Callback<PhotoAssetChangeInfos>): void-End-->
 
@@ -1558,7 +1558,7 @@ on(type: 'photoAlbumChange', callback: Callback<AlbumChangeInfos>): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAccessHelper-on(type: 'photoAlbumChange', callback: Callback<AlbumChangeInfos>): void--><!--Device-PhotoAccessHelper-on(type: 'photoAlbumChange', callback: Callback<AlbumChangeInfos>): void-End-->
 
@@ -1620,7 +1620,7 @@ onMediaLibraryAvailability(callback: Callback<MediaLibraryAvailability>): void
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1686,7 +1686,7 @@ onSinglePhotoAlbumChange(album: Album, callback: Callback<AlbumChangeInfos>): vo
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAccessHelper-onSinglePhotoAlbumChange(album: Album, callback: Callback<AlbumChangeInfos>): void--><!--Device-PhotoAccessHelper-onSinglePhotoAlbumChange(album: Album, callback: Callback<AlbumChangeInfos>): void-End-->
 
@@ -1759,7 +1759,7 @@ onSinglePhotoChange(asset: PhotoAsset, callback: Callback<PhotoAssetChangeInfos>
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAccessHelper-onSinglePhotoChange(asset: PhotoAsset, callback: Callback<PhotoAssetChangeInfos>): void--><!--Device-PhotoAccessHelper-onSinglePhotoChange(asset: PhotoAsset, callback: Callback<PhotoAssetChangeInfos>): void-End-->
 
@@ -2491,7 +2491,7 @@ createDeleteRequest(uriList: Array<string>, callback: AsyncCallback<void>): void
 
 **替代接口：** [deleteAssets](arkts-medialibrary-photoaccesshelper-mediaassetchangerequest-c.md#deleteassets)
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-PhotoAccessHelper-createDeleteRequest(uriList: Array<string>, callback: AsyncCallback<void>): void--><!--Device-PhotoAccessHelper-createDeleteRequest(uriList: Array<string>, callback: AsyncCallback<void>): void-End-->
 
@@ -2569,7 +2569,7 @@ createDeleteRequest(uriList: Array<string>): Promise<void>
 
 **替代接口：** [deleteAssets](arkts-medialibrary-photoaccesshelper-mediaassetchangerequest-c.md#deleteassets)
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-PhotoAccessHelper-createDeleteRequest(uriList: Array<string>): Promise<void>--><!--Device-PhotoAccessHelper-createDeleteRequest(uriList: Array<string>): Promise<void>-End-->
 

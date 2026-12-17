@@ -16,7 +16,7 @@ Open the view of forms belonging to the specified bundle. Client to communicatio
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.PUBLISH_FORM_CROSS_BUNDLE
+**Required permissions:** [ohos.permission.PUBLISH_FORM_CROSS_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpublish_form_cross_bundle)
 
 <!--Device-formProvider-function openFormManagerCrossBundle(want: Want): void--><!--Device-formProvider-function openFormManagerCrossBundle(want: Want): void-End-->
 

@@ -6,7 +6,7 @@ export type ExtensionContext = _ExtensionContext.default
 
 Defines the context environment for the [ExtensionAbility](arkts-ability-app-ability-extensionability-extensionability-c.md). It inherits from Context.
 
-**Type:** _ExtensionContext.default
+**Type:** [_ExtensionContext.default](../../apis-ability-kit/arkts-apis/arkts-ability-application/extensioncontext.md)
 
 **Since:** 9
 

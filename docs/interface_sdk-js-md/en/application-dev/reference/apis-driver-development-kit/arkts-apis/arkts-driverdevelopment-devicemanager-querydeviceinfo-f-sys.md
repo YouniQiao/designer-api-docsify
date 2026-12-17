@@ -16,7 +16,7 @@ Obtains the list of detailed information about peripherals. If the device has no
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.ACCESS_EXTENSIONAL_DEVICE_DRIVER
+**Required permissions:** [ohos.permission.ACCESS_EXTENSIONAL_DEVICE_DRIVER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_extensional_device_driver)
 
 <!--Device-deviceManager-function queryDeviceInfo(deviceId?: long): Array<Readonly<DeviceInfo>>--><!--Device-deviceManager-function queryDeviceInfo(deviceId?: long): Array<Readonly<DeviceInfo>>-End-->
 

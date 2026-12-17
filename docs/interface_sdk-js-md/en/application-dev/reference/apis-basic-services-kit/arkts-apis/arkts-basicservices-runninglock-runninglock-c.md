@@ -28,7 +28,7 @@ Lock and hold RunningLock. This mode is applicable to scenarios where the system
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.RUNNING_LOCK
+**Required permissions:** [ohos.permission.RUNNING_LOCK](../../../security/AccessToken/permissions-for-all.md#ohospermissionrunning_lock)
 
 <!--Device-RunningLock-hold(timeout: int): void--><!--Device-RunningLock-hold(timeout: int): void-End-->
 
@@ -38,14 +38,14 @@ Lock and hold RunningLock. This mode is applicable to scenarios where the system
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| timeout | number | Yes | Duration for locking and holding the **RunningLock** object, in ms.<br>The value must be a number:<br>**-1**: The lock is permanently held and needs to be released automatically.<br>**0**: The lock is released 3 seconds after the timer expires by default.<br>   > 0: The lock is released based on the input value after the timer expires. |
+| timeout | number | Yes | Duration for locking and holding the **RunningLock** object, in ms.<br>The value must be a number:<br>**-1**: The lock is permanently held and needs to be released automatically.<br>**0**: The lock is released 3 seconds after the timer expires by default.<br>  > 0: The lock is released based on the input value after the timer expires. |
 
 **Error codes:**
 
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API.Possible causes: 1. Incorrect parameter types; 2. Parameter verification failed. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Incorrect parameter types;         2. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Incorrect parameter types;  2. Parameter verification failed. |
 
 **Examples**
 
@@ -139,7 +139,7 @@ Release the RunningLock lock. This method is used in conjunction with hold() to 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.RUNNING_LOCK
+**Required permissions:** [ohos.permission.RUNNING_LOCK](../../../security/AccessToken/permissions-for-all.md#ohospermissionrunning_lock)
 
 <!--Device-RunningLock-unhold(): void--><!--Device-RunningLock-unhold(): void-End-->
 
@@ -237,7 +237,7 @@ Locks and holds a **RunningLock** object.
 
 **Substitutes:** [hold](#hold)
 
-**Required permissions:** ohos.permission.RUNNING_LOCK
+**Required permissions:** [ohos.permission.RUNNING_LOCK](../../../security/AccessToken/permissions-for-all.md#ohospermissionrunning_lock)
 
 <!--Device-RunningLock-lock(timeout: number): void--><!--Device-RunningLock-lock(timeout: number): void-End-->
 
@@ -276,7 +276,7 @@ Releases this running lock.
 
 **Substitutes:** [unhold](#unhold)
 
-**Required permissions:** ohos.permission.RUNNING_LOCK
+**Required permissions:** [ohos.permission.RUNNING_LOCK](../../../security/AccessToken/permissions-for-all.md#ohospermissionrunning_lock)
 
 <!--Device-RunningLock-unlock(): void--><!--Device-RunningLock-unlock(): void-End-->
 

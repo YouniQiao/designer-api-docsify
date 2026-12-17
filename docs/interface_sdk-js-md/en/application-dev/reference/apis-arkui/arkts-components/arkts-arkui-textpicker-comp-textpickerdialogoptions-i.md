@@ -132,7 +132,7 @@ Default value: **Color.Transparent**
 
 **NOTE:** 
 
-1. If you set **backgroundColor** to a non-transparent color, set **backgroundBlurStyle** to  
+1. If you set **backgroundColor** to a non-transparent color, set **backgroundBlurStyle** to 
 **BlurStyle.NONE.** Do not set **backgroundBlurStyle** to a value other than **NONE**. Otherwise, the displayed color will not meet the expected effect.
 2. Since API version 26.0.0, this attribute does not take effect after **systemMaterial** is set.
 
@@ -209,7 +209,7 @@ canLoop?: boolean
 
 Whether to enable loop scrolling.
 
-- **true**: Enable loop scrolling.  
+- **true**: Enable loop scrolling. 
 - **false**: Disable loop scrolling.
 
 Default value: **true**.
@@ -285,7 +285,7 @@ disableTextStyleAnimation?: boolean
 
 Whether to disable the animation effect of text style changes during scrolling.
 
-- **true**: Disable the animation effect of text style changes.  
+- **true**: Disable the animation effect of text style changes. 
 - **false**: Do not disable the animation effect of text style changes.
 
 Default value: **false**.
@@ -354,7 +354,7 @@ enableHapticFeedback?: boolean
 
 Whether to enable haptic feedback.
 
-- **true**: Enable haptic feedback.  
+- **true**: Enable haptic feedback. 
 - **false**: Disable haptic feedback.
 
 Default value: **true**.
@@ -362,7 +362,7 @@ Default value: **true**.
 **NOTE:** 
 
 1. Whether this parameter takes effect after being set to **true** depends on hardware support.
-2. To enable haptic feedback, you must declare the following permission under **requestPermissions** in  
+2. To enable haptic feedback, you must declare the following permission under **requestPermissions** in 
 **module** in **src/main/module.json5** of the project.
 
 "requestPermissions": [{"name": "ohos.permission.VIBRATE"}]
@@ -389,8 +389,8 @@ enableHoverMode?: boolean
 
 Whether to respond when the device is in semi-folded mode.
 
-- **true**: Respond when the device is in semi-folded mode (applicable to interaction scenarios such as the hover  
-mode on foldable devices).  
+- **true**: Respond when the device is in semi-folded mode (applicable to interaction scenarios such as the hover 
+mode on foldable devices). 
 - **false**: Do not respond when the device is in semi-folded mode.
 
 Default value: **false**.
@@ -493,6 +493,12 @@ Triggered when the OK button in the dialog box is clicked.
 
 **Type:** (value: TextPickerResult) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| value | [TextPickerResult](arkts-arkui-textpicker-comp-textpickerresult-i.md) | Yes |  |
+
 **Since:** 8
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
@@ -532,6 +538,12 @@ Callback Triggered when the text picker in the dialog box snaps to the selected 
 This callback is triggered only after the scroll animation completes. To obtain real-time index changes, use **onEnterSelectedArea** instead.
 
 **Type:** (value: TextPickerResult) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| value | [TextPickerResult](arkts-arkui-textpicker-comp-textpickerresult-i.md) | Yes |  |
 
 **Since:** 8
 
@@ -681,7 +693,7 @@ Event callback when the dialog box is about to disappear.
 
 1. The normal timing sequence is as follows: onWillAppear &gt; onDidAppear &gt;
 (onAccept/onCancel/onChange/onScrollStop) &gt; onWillDisappear &gt; onDidDisappear.
-2. If the user closes the dialog box immediately after it appears, **onWillDisappear** is invoked before  
+2. If the user closes the dialog box immediately after it appears, **onWillDisappear** is invoked before 
 **onDidAppear**.
 
 **Type:** () =&gt; void

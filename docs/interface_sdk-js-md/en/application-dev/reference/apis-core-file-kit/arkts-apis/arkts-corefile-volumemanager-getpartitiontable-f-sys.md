@@ -16,7 +16,7 @@ Obtains partition table information based on the disk ID. This API uses a promis
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.MOUNT_FORMAT_MANAGER
+**Required permissions:** [ohos.permission.MOUNT_FORMAT_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmount_format_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -24,7 +24,7 @@ function createMicInAudioCapturer(config: AudioCapturerMicInConfig): Promise<Aud
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.MICROPHONE
+**需要权限：** [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -20,7 +20,7 @@ Subscribe the event reported when a remote Bluetooth device is discovered.
 
 **Substitutes:** bluetoothDeviceFind
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-bluetooth-function on(type: 'bluetoothDeviceFind', callback: Callback<Array<string>>): void--><!--Device-bluetooth-function on(type: 'bluetoothDeviceFind', callback: Callback<Array<string>>): void-End-->
 
@@ -57,7 +57,7 @@ Subscribe the event reported when a remote Bluetooth device is bonded.
 
 **Substitutes:** bondStateChange
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-bluetooth-function on(type: 'bondStateChange', callback: Callback<BondStateParam>): void--><!--Device-bluetooth-function on(type: 'bondStateChange', callback: Callback<BondStateParam>): void-End-->
 
@@ -94,7 +94,7 @@ Subscribe the event of a pairing request from a remote Bluetooth device.
 
 **Substitutes:** pinRequired
 
-**Required permissions:** ohos.permission.DISCOVER_BLUETOOTH
+**Required permissions:** [ohos.permission.DISCOVER_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissiondiscover_bluetooth)
 
 <!--Device-bluetooth-function on(type: 'pinRequired', callback: Callback<PinRequiredParam>): void--><!--Device-bluetooth-function on(type: 'pinRequired', callback: Callback<PinRequiredParam>): void-End-->
 
@@ -131,7 +131,7 @@ Subscribe the event reported when the Bluetooth state changes.
 
 **Substitutes:** stateChange
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-bluetooth-function on(type: 'stateChange', callback: Callback<BluetoothState>): void--><!--Device-bluetooth-function on(type: 'stateChange', callback: Callback<BluetoothState>): void-End-->
 

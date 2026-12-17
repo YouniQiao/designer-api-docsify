@@ -16,7 +16,7 @@ function getApplicationQuickFixInfo(bundleName: string, callback: AsyncCallback<
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
+**需要权限：** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged)
 
 <!--Device-quickFixManager-function getApplicationQuickFixInfo(bundleName: string, callback: AsyncCallback<ApplicationQuickFixInfo>): void--><!--Device-quickFixManager-function getApplicationQuickFixInfo(bundleName: string, callback: AsyncCallback<ApplicationQuickFixInfo>): void-End-->
 
@@ -37,7 +37,7 @@ function getApplicationQuickFixInfo(bundleName: string, callback: AsyncCallback<
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not system application. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [18500001](../errorcode-ability.md#18500001-指定的包名无效) | The bundle does not exist or no patch has been applied. |
 | [18500008](../errorcode-ability.md#18500008-快速修复内部错误) | Internal error. |
 
@@ -75,7 +75,7 @@ function getApplicationQuickFixInfo(bundleName: string): Promise<ApplicationQuic
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
+**需要权限：** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged)
 
 <!--Device-quickFixManager-function getApplicationQuickFixInfo(bundleName: string): Promise<ApplicationQuickFixInfo>--><!--Device-quickFixManager-function getApplicationQuickFixInfo(bundleName: string): Promise<ApplicationQuickFixInfo>-End-->
 
@@ -101,7 +101,7 @@ function getApplicationQuickFixInfo(bundleName: string): Promise<ApplicationQuic
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not system application. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [18500001](../errorcode-ability.md#18500001-指定的包名无效) | The bundle does not exist or no patch has been applied. |
 | [18500008](../errorcode-ability.md#18500008-快速修复内部错误) | Internal error. |
 

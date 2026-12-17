@@ -1864,7 +1864,7 @@ getLength(): string
 
 Obtains the number of pages in the current stack.
 
-> **NOTE:** 
+> **NOTE:**
 
 **Since:** 10
 

@@ -12,7 +12,6 @@ import { i18n } from '@kit.LocalizationKit';
 export function getSystemLocale(): string
 ```
 
-
 > [System.getSystemLocale](arkts-localization-i18n-system-c.md#getsystemlocaleinstance)代替。
 > 获取系统区域ID。
 

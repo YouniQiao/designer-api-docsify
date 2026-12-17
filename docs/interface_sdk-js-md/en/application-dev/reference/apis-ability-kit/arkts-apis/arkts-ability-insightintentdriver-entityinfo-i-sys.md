@@ -86,8 +86,8 @@ ID of the intent entity.
 readonly isQueryable?: boolean
 ```
 
-Whether the intent entity class decorated by [@InsightIntentEntity](arkts-ability-app-ability-insightintentdecorator-insightintententity-d.md#insightintententity) supports query. Only intent entities inherited from the [insightIntent.AppIntentEntity](arkts-ability-insightintent-appintententity-c.md) class support query.  
-- true: query is supported.  
+Whether the intent entity class decorated by [@InsightIntentEntity](arkts-ability-app-ability-insightintentdecorator-insightintententity-d.md#insightintententity) supports query. Only intent entities inherited from the [insightIntent.AppIntentEntity](arkts-ability-insightintent-appintententity-c.md) class support query. 
+- true: query is supported. 
 - false: query is not supported.
 
 **Type:** boolean

@@ -20,7 +20,7 @@ Sets the firewall policy for a system user ID, including the firewall switch sta
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.MANAGE_NET_FIREWALL
+**Required permissions:** [ohos.permission.MANAGE_NET_FIREWALL](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_net_firewall)
 
 <!--Device-netFirewall-function setNetFirewallPolicy(userId: int, policy: NetFirewallPolicy): Promise<void>--><!--Device-netFirewall-function setNetFirewallPolicy(userId: int, policy: NetFirewallPolicy): Promise<void>-End-->
 

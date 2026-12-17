@@ -16,7 +16,7 @@ Obtains the BSSID of the connected Wi-Fi hotspot.
 
 **Since:** 14
 
-**Required permissions:** ohos.permission.LOCATION and ohos.permission.APPROXIMATELY_LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-geoLocationManager-function getCurrentWifiBssidForLocating(): string--><!--Device-geoLocationManager-function getCurrentWifiBssidForLocating(): string-End-->
 

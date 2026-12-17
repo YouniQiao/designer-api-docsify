@@ -20,7 +20,7 @@ Converts a temporary widget to a normal one. This API uses an asynchronous callb
 
 **Substitutes:** castTempForm
 
-**Required permissions:** ohos.permission.REQUIRE_FORM
+**Required permissions:** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function castTempForm(formId: string, callback: AsyncCallback<void>): void--><!--Device-formHost-function castTempForm(formId: string, callback: AsyncCallback<void>): void-End-->
 
@@ -66,7 +66,7 @@ Converts a temporary widget to a normal one. This API uses a promise to return t
 
 **Substitutes:** castTempForm
 
-**Required permissions:** ohos.permission.REQUIRE_FORM
+**Required permissions:** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function castTempForm(formId: string): Promise<void>--><!--Device-formHost-function castTempForm(formId: string): Promise<void>-End-->
 

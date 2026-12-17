@@ -16,7 +16,7 @@ function query(queryArg: QueryArg, rules: QueryRule[], querier: Querier): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.READ_DFX_SYSEVENT
+**需要权限：** [ohos.permission.READ_DFX_SYSEVENT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionread_dfx_sysevent)
 
 <!--Device-hiSysEvent-function query(queryArg: QueryArg, rules: QueryRule[], querier: Querier): void--><!--Device-hiSysEvent-function query(queryArg: QueryArg, rules: QueryRule[], querier: Querier): void-End-->
 
@@ -38,7 +38,7 @@ function query(queryArg: QueryArg, rules: QueryRule[], querier: Querier): void
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. An attempt was made to read system event forbidden by permission: ohos.permission.READ_DFX_SYSEVENT. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | System API is not allowed called by Non-system application. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified.         2. Incorrect parameter types.         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified.  2. Incorrect parameter types.  3. Parameter verification failed. |
 | [11200301](../errorcode-hisysevent-sys.md#11200301-查询规则的数量超过限制) | The number of query rules exceeds the limit. |
 | [11200302](../errorcode-hisysevent-sys.md#11200302-非法的查询规则) | Invalid query rule. |
 | [11200303](../errorcode-hisysevent-sys.md#11200303-并发查询的数量超过限制) | The number of concurrent queriers exceeds the limit. |

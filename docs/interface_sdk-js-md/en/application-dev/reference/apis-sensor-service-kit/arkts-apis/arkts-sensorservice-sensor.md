@@ -31,14 +31,14 @@ required.
 4. Use **sensor.off** to cancel the subscription. Ensure that **on** and **off** are called in pairs.
 Differences between **sensor.on** and **sensor.once** are as follows:
 
-- **sensor.on** continuously subscribes to sensor data and repeatedly reports the data through the callback. It is  
-suitable for scenarios that require real-time monitoring.  
-- **sensor.once** obtains sensor data only once. The callback is triggered only once, and the subscription is  
-automatically canceled. It is suitable for scenarios where data needs to be collected only once. Note:  
-- Before subscribing to a sensor, you are advised to use **getSingleSensor** to check whether the device supports the  
-sensor.  
-- The **on** API for subscription and the **off** API for cancellation must be used in pairs to avoid resource leak.  
-- For sensors that require permissions (such as the accelerometer, gyroscope, heart rate sensor, and pedometer), you  
+- **sensor.on** continuously subscribes to sensor data and repeatedly reports the data through the callback. It is 
+suitable for scenarios that require real-time monitoring. 
+- **sensor.once** obtains sensor data only once. The callback is triggered only once, and the subscription is 
+automatically canceled. It is suitable for scenarios where data needs to be collected only once. Note: 
+- Before subscribing to a sensor, you are advised to use **getSingleSensor** to check whether the device supports the 
+sensor. 
+- The **on** API for subscription and the **off** API for cancellation must be used in pairs to avoid resource leak. 
+- For sensors that require permissions (such as the accelerometer, gyroscope, heart rate sensor, and pedometer), you 
 must request the corresponding permissions first.
 
 **Since:** 8

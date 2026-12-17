@@ -30,7 +30,7 @@ Append new bundles and restoreInfos to be restore up during the restore.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-SessionRestore-appendBundles(remoteCapabilitiesFd: int, bundlesToBackup: string[], infos?: string[]): Promise<void>--><!--Device-SessionRestore-appendBundles(remoteCapabilitiesFd: int, bundlesToBackup: string[], infos?: string[]): Promise<void>-End-->
 
@@ -170,7 +170,7 @@ Append new bundles to be restore up during the restore.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-SessionRestore-appendBundles(remoteCapabilitiesFd: int, bundlesToBackup: string[], callback: AsyncCallback<void>): void--><!--Device-SessionRestore-appendBundles(remoteCapabilitiesFd: int, bundlesToBackup: string[], callback: AsyncCallback<void>): void-End-->
 
@@ -284,7 +284,7 @@ cancel the application being restore.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-SessionRestore-cancel(bundleName: string): int--><!--Device-SessionRestore-cancel(bundleName: string): int-End-->
 
@@ -385,7 +385,7 @@ Provides an interface for the tool to clear temporary directories
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-SessionRestore-cleanBundleTempDir(bundleName: string): Promise<boolean>--><!--Device-SessionRestore-cleanBundleTempDir(bundleName: string): Promise<boolean>-End-->
 
@@ -491,7 +491,7 @@ Constructor for obtaining the instance of the SessionBackup class.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-SessionRestore-constructor(callbacks: GeneralCallbacks)--><!--Device-SessionRestore-constructor(callbacks: GeneralCallbacks)-End-->
 
@@ -567,7 +567,7 @@ Get the file handle of an APK file.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -610,7 +610,7 @@ Provides an interface for the tool to get compatibility info.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-SessionRestore-getCompatibilityInfo(bundleName: string, extInfo: string): Promise<string>--><!--Device-SessionRestore-getCompatibilityInfo(bundleName: string, extInfo: string): Promise<string>-End-->
 
@@ -716,7 +716,7 @@ Request to get a shared file from the service. This interface is part of the zer
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-SessionRestore-getFileHandle(fileMeta: FileMeta): Promise<void>--><!--Device-SessionRestore-getFileHandle(fileMeta: FileMeta): Promise<void>-End-->
 
@@ -820,7 +820,7 @@ Request to get a shared file from the service. This interface is part of the zer
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-SessionRestore-getFileHandle(fileMeta: FileMeta, callback: AsyncCallback<void>): void--><!--Device-SessionRestore-getFileHandle(fileMeta: FileMeta, callback: AsyncCallback<void>): void-End-->
 
@@ -916,7 +916,7 @@ Request to get shared files from the service. This interface is part of the zero
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -958,7 +958,7 @@ Obtain a Json file that describes local capabilities.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-SessionRestore-getLocalCapabilities(): Promise<FileData>--><!--Device-SessionRestore-getLocalCapabilities(): Promise<FileData>-End-->
 
@@ -1123,7 +1123,7 @@ Migrate file from source path to destination path.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -1166,7 +1166,7 @@ Publish the file handle to the backup service to make the service aware that the
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-SessionRestore-publishFile(fileMeta: FileMeta): Promise<void>--><!--Device-SessionRestore-publishFile(fileMeta: FileMeta): Promise<void>-End-->
 
@@ -1282,7 +1282,7 @@ Publish the file handle to the backup service to make the service aware that the
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-SessionRestore-publishFile(fileMeta: FileMeta, callback: AsyncCallback<void>): void--><!--Device-SessionRestore-publishFile(fileMeta: FileMeta, callback: AsyncCallback<void>): void-End-->
 
@@ -1395,7 +1395,7 @@ End restore process
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-SessionRestore-release(): Promise<void>--><!--Device-SessionRestore-release(): Promise<void>-End-->
 

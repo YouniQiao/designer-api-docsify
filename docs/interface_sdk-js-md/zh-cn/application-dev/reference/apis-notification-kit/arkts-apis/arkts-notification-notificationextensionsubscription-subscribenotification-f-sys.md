@@ -16,7 +16,7 @@ Subscribes to notifications based on the priority strategy. This API uses a prom
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.NOTIFICATION_SYSTEM_SUBSCRIBER
+**需要权限：** [ohos.permission.NOTIFICATION_SYSTEM_SUBSCRIBER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_system_subscriber)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

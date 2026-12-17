@@ -16,7 +16,7 @@ function getCallWaitingStatus(slotId: number, callback: AsyncCallback<CallWaitin
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.GET_TELEPHONY_STATE
+**需要权限：** [ohos.permission.GET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_telephony_state)
 
 <!--Device-call-function getCallWaitingStatus(slotId: int, callback: AsyncCallback<CallWaitingStatus>): void--><!--Device-call-function getCallWaitingStatus(slotId: int, callback: AsyncCallback<CallWaitingStatus>): void-End-->
 
@@ -37,7 +37,7 @@ function getCallWaitingStatus(slotId: number, callback: AsyncCallback<CallWaitin
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1.Mandatory parameters are left unspecified;         2. Incorrect parameters types; |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1.Mandatory parameters are left unspecified;  2. Incorrect parameters types; |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. |
 | [8300001](../errorcode-telephony.md#8300001-输入参数不在处理范围内) | Invalid parameter value. |
 | [8300002](../errorcode-telephony.md#8300002-服务连接失败) | Operation failed. Cannot connect to service. |
@@ -71,7 +71,7 @@ function getCallWaitingStatus(slotId: number): Promise<CallWaitingStatus>
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.GET_TELEPHONY_STATE
+**需要权限：** [ohos.permission.GET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_telephony_state)
 
 <!--Device-call-function getCallWaitingStatus(slotId: int): Promise<CallWaitingStatus>--><!--Device-call-function getCallWaitingStatus(slotId: int): Promise<CallWaitingStatus>-End-->
 
@@ -97,7 +97,7 @@ function getCallWaitingStatus(slotId: number): Promise<CallWaitingStatus>
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1.Mandatory parameters are left unspecified;         2. Incorrect parameters types; |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1.Mandatory parameters are left unspecified;  2. Incorrect parameters types; |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. |
 | [8300001](../errorcode-telephony.md#8300001-输入参数不在处理范围内) | Invalid parameter value. |
 | [8300002](../errorcode-telephony.md#8300002-服务连接失败) | Operation failed. Cannot connect to service. |

@@ -20,7 +20,7 @@ function create(context: BaseContext, config: Config, callback: AsyncCallback<Ta
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -62,7 +62,7 @@ function create(context: BaseContext, config: Config): Promise<Task>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 

@@ -16,7 +16,7 @@ function queryDeviceInfo(deviceId?: number): Array<Readonly<DeviceInfo>>
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.ACCESS_EXTENSIONAL_DEVICE_DRIVER
+**需要权限：** [ohos.permission.ACCESS_EXTENSIONAL_DEVICE_DRIVER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_extensional_device_driver)
 
 <!--Device-deviceManager-function queryDeviceInfo(deviceId?: long): Array<Readonly<DeviceInfo>>--><!--Device-deviceManager-function queryDeviceInfo(deviceId?: long): Array<Readonly<DeviceInfo>>-End-->
 

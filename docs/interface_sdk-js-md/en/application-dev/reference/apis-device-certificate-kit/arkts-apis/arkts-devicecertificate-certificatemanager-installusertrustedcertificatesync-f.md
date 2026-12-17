@@ -16,7 +16,7 @@ Installs a user CA certificate.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.ACCESS_ENTERPRISE_USER_TRUSTED_CERT or ohos.permission.ACCESS_USER_TRUSTED_CERT
+**Required permissions:** [ohos.permission.ACCESS_ENTERPRISE_USER_TRUSTED_CERT](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionaccess_enterprise_user_trusted_cert) or [ohos.permission.ACCESS_USER_TRUSTED_CERT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_trusted_cert)
 
 <!--Device-certificateManager-function installUserTrustedCertificateSync(cert: Uint8Array, certScope: CertScope): CMResult--><!--Device-certificateManager-function installUserTrustedCertificateSync(cert: Uint8Array, certScope: CertScope): CMResult-End-->
 

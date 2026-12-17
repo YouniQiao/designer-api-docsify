@@ -46,7 +46,7 @@ isCloud : boolean
 
 Whether to obtain the device list from the cloud in real time.
 
-- **false**: Obtain the device list from the device.  
+- **false**: Obtain the device list from the device. 
 - **true**: Obtain the device list from the cloud.
 
 **Type:** boolean

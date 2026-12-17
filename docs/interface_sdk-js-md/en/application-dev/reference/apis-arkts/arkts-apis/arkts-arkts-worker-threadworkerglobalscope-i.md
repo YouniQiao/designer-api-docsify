@@ -374,6 +374,13 @@ Called when the Worker thread receives a message sent by the host thread through
 
 **Type:** (this: ThreadWorkerGlobalScope, ev: MessageEvents) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| this | [ThreadWorkerGlobalScope](arkts-arkts-worker-threadworkerglobalscope-i.md) | Yes |  |
+| ev | [MessageEvents](arkts-arkts-worker-messageevents-i.md) | Yes |  |
+
 **Since:** 9
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
@@ -398,6 +405,13 @@ onmessageerror?: (this: ThreadWorkerGlobalScope, ev: MessageEvents) => void
 Called when the Worker thread receives a message that cannot be deserialized. The event handler is executed in the Worker thread. In the callback function, this indicates the caller's ThreadWorkerGlobalScope, and the ev type is MessageEvents, indicating the received message data.
 
 **Type:** (this: ThreadWorkerGlobalScope, ev: MessageEvents) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| this | [ThreadWorkerGlobalScope](arkts-arkts-worker-threadworkerglobalscope-i.md) | Yes |  |
+| ev | [MessageEvents](arkts-arkts-worker-messageevents-i.md) | Yes |  |
 
 **Since:** 9
 

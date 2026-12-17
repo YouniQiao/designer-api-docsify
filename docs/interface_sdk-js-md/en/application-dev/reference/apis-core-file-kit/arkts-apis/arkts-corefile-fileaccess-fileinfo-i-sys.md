@@ -36,7 +36,7 @@ Obtains a **FileIterator** object that lists the next-level files or directories
 
 **Substitutes:** listFile
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -144,7 +144,7 @@ Obtains a **FileIterator** object that recursively retrieves the files matching 
 
 **Deprecated since:** 23
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -254,7 +254,7 @@ Name of the file or directory.
 
 **Deprecated since:** 23
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -278,7 +278,7 @@ Multipurpose Internet Mail Extensions (MIME) type of the file or directory.
 
 **Deprecated since:** 23
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -302,7 +302,7 @@ Permissions on the file or directory.
 
 **Deprecated since:** 23
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -326,7 +326,7 @@ Time when the file or directory was last modified. <br>Unit: ms.
 
 **Deprecated since:** 23
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -350,7 +350,7 @@ Relative path of the file or directory.
 
 **Deprecated since:** 23
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -374,7 +374,7 @@ Size of the file or directory. <br>Unit: Byte.
 
 **Deprecated since:** 23
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -398,7 +398,7 @@ URI of the file or directory.
 
 **Deprecated since:** 23
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 

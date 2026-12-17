@@ -40,7 +40,7 @@ readonly enable: boolean
 
 Whether the application notification is enabled.
 
-- **true**: enabled.  
+- **true**: enabled. 
 - **false**: disabled.
 
 **Type:** boolean

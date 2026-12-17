@@ -23,8 +23,8 @@ function getLocalName(): string
 **替代接口：** [getLocalName](arkts-connectivity-connection-getlocalname-f.md)
 
 **需要权限：** 
-- API版本10+：ohos.permission.ACCESS_BLUETOOTH
-- API版本9：ohos.permission.USE_BLUETOOTH
+- API版本10+：[ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
+- API版本9：[ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-bluetoothManager-function getLocalName(): string--><!--Device-bluetoothManager-function getLocalName(): string-End-->
 

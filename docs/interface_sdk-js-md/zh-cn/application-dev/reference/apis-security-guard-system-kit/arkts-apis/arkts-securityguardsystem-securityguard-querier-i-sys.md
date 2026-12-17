@@ -48,6 +48,12 @@ Triggered when error.
 
 **类型：** (message: string) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| message | string | 是 |  |
+
 **起始版本：** 12
 
 <!--Device-Querier-onError: (message: string) => void--><!--Device-Querier-onError: (message: string) => void-End-->
@@ -65,6 +71,12 @@ onQuery: (events: Array<SecurityEvent>) => void
 Triggered when data is returned.
 
 **类型：** (events: Array&lt;[SecurityEvent](arkts-securityguardsystem-securityguard-securityevent-i-sys.md)&gt;) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| events | Array&lt;[SecurityEvent](arkts-securityguardsystem-securityguard-securityevent-i-sys.md)&gt; | 是 |  |
 
 **起始版本：** 12
 

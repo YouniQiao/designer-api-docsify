@@ -17,7 +17,7 @@ Sets the control panel quick toggle list (1*1 area) whitelist for a specified ac
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_SETTINGS
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_SETTINGS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_settings)
 
 **Model restriction:** This API can be used only in the stage model.
 

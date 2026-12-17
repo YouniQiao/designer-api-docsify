@@ -16,7 +16,7 @@ Uninitializes the active tag resources.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 <!--Device-connectedTag-function uninitialize(): void--><!--Device-connectedTag-function uninitialize(): void-End-->
 

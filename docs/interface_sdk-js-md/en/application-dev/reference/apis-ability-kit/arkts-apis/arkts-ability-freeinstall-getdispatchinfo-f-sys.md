@@ -16,7 +16,7 @@ Obtains the dispatch information. This API uses an asynchronous callback to retu
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
+**Required permissions:** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged)
 
 <!--Device-freeInstall-function getDispatchInfo(callback: AsyncCallback<DispatchInfo>): void--><!--Device-freeInstall-function getDispatchInfo(callback: AsyncCallback<DispatchInfo>): void-End-->
 
@@ -49,7 +49,7 @@ Obtains the dispatch information. This API uses a promise to return the result.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
+**Required permissions:** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged)
 
 <!--Device-freeInstall-function getDispatchInfo(): Promise<DispatchInfo>--><!--Device-freeInstall-function getDispatchInfo(): Promise<DispatchInfo>-End-->
 

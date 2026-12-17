@@ -16,7 +16,7 @@ Obtains the intent information on the current device based on the bundle name, m
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
+**Required permissions:** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -47,4 +47,4 @@ Obtains the intent information on the current device based on the bundle name, m
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Not system application. |
-| [16000050](../errorcode-ability.md#16000050-internal-error) | Internal error. Possible causes: 1. Failed to connect to the system service;         2. The system service fails to communicate with the dependency module. |
+| [16000050](../errorcode-ability.md#16000050-internal-error) | Internal error. Possible causes: 1. Failed to connect to the system service;  2. The system service fails to communicate with the dependency module. |

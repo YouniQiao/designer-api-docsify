@@ -3099,7 +3099,7 @@ Starts cross-device data sync manually. The sync result can be obtained by subsc
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -3196,7 +3196,7 @@ Starts cross-device data sync manually. Data can be filtered by query conditions
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **Model restriction:** This API can be used only in the stage model.
 

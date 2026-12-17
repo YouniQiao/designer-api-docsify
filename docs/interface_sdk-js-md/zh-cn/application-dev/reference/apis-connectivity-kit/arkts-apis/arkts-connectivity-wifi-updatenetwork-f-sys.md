@@ -20,7 +20,7 @@ function updateNetwork(config: WifiDeviceConfig): number
 
 **替代接口：** updateDeviceConfig
 
-**需要权限：** ohos.permission.SET_WIFI_INFO and ohos.permission.SET_WIFI_CONFIG
+**需要权限：** [ohos.permission.SET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_wifi_info) and [ohos.permission.SET_WIFI_CONFIG](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionset_wifi_config)
 
 <!--Device-wifi-function updateNetwork(config: WifiDeviceConfig): number--><!--Device-wifi-function updateNetwork(config: WifiDeviceConfig): number-End-->
 

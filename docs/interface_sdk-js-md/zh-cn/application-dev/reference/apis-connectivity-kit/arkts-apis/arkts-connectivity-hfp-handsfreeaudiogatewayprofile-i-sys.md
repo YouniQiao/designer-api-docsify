@@ -34,7 +34,7 @@ connect(deviceId: string): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_BLUETOOTH
+**需要权限：** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 <!--Device-HandsFreeAudioGatewayProfile-connect(deviceId: string): void--><!--Device-HandsFreeAudioGatewayProfile-connect(deviceId: string): void-End-->
 
@@ -88,7 +88,7 @@ disconnect(deviceId: string): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_BLUETOOTH
+**需要权限：** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 <!--Device-HandsFreeAudioGatewayProfile-disconnect(deviceId: string): void--><!--Device-HandsFreeAudioGatewayProfile-disconnect(deviceId: string): void-End-->
 

@@ -16,7 +16,7 @@ function off(type: 'wifiStateChange', callback?: Callback<number>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_WIFI_INFO
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 
@@ -36,7 +36,7 @@ function off(type: 'wifiStateChange', callback?: Callback<number>): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. |
 | [2501000](../errorcode-wifi.md#2501000-sta内部异常) | Operation failed. |
 
@@ -67,7 +67,7 @@ function off(type: 'wifiConnectionChange', callback?: Callback<number>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_WIFI_INFO
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 
@@ -87,7 +87,7 @@ function off(type: 'wifiConnectionChange', callback?: Callback<number>): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. |
 | [2501000](../errorcode-wifi.md#2501000-sta内部异常) | Operation failed. |
 
@@ -118,7 +118,7 @@ function off(type: 'wifiScanStateChange', callback?: Callback<number>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_WIFI_INFO
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 
@@ -138,7 +138,7 @@ function off(type: 'wifiScanStateChange', callback?: Callback<number>): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. |
 | [2501000](../errorcode-wifi.md#2501000-sta内部异常) | Operation failed. |
 
@@ -169,7 +169,7 @@ function off(type: 'wifiRssiChange', callback?: Callback<number>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_WIFI_INFO
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifiManager-function off(type: 'wifiRssiChange', callback?: Callback<number>): void--><!--Device-wifiManager-function off(type: 'wifiRssiChange', callback?: Callback<number>): void-End-->
 
@@ -187,7 +187,7 @@ function off(type: 'wifiRssiChange', callback?: Callback<number>): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. |
 | [2501000](../errorcode-wifi.md#2501000-sta内部异常) | Operation failed. |
 
@@ -218,7 +218,7 @@ function off(type: 'hotspotStateChange', callback?: Callback<number>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_WIFI_INFO
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifiManager-function off(type: 'hotspotStateChange', callback?: Callback<number>): void--><!--Device-wifiManager-function off(type: 'hotspotStateChange', callback?: Callback<number>): void-End-->
 
@@ -236,7 +236,7 @@ function off(type: 'hotspotStateChange', callback?: Callback<number>): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. |
 | [2601000](../errorcode-wifi.md#2601000-hotspot模块异常) | Operation failed. |
 
@@ -267,7 +267,7 @@ function off(type: 'p2pStateChange', callback?: Callback<number>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_WIFI_INFO
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifiManager-function off(type: 'p2pStateChange', callback?: Callback<number>): void--><!--Device-wifiManager-function off(type: 'p2pStateChange', callback?: Callback<number>): void-End-->
 
@@ -285,7 +285,7 @@ function off(type: 'p2pStateChange', callback?: Callback<number>): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. |
 | [2801000](../errorcode-wifi.md#2801000-p2p模块异常) | Operation failed. |
 
@@ -316,7 +316,7 @@ function off(type: 'p2pConnectionChange', callback?: Callback<WifiP2pLinkedInfo>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_WIFI_INFO
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifiManager-function off(type: 'p2pConnectionChange', callback?: Callback<WifiP2pLinkedInfo>): void--><!--Device-wifiManager-function off(type: 'p2pConnectionChange', callback?: Callback<WifiP2pLinkedInfo>): void-End-->
 
@@ -334,7 +334,7 @@ function off(type: 'p2pConnectionChange', callback?: Callback<WifiP2pLinkedInfo>
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Invalid parameters. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Invalid parameters. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. |
 | [2801000](../errorcode-wifi.md#2801000-p2p模块异常) | Operation failed. |
 
@@ -367,7 +367,7 @@ function off(type: 'p2pDeviceChange', callback?: Callback<WifiP2pDevice>): void
 
 **需要权限：** 
 - API版本10+：N/A
-- API版本9：ohos.permission.LOCATION and ohos.permission.APPROXIMATELY_LOCATION
+- API版本9：[ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-wifiManager-function off(type: 'p2pDeviceChange', callback?: Callback<WifiP2pDevice>): void--><!--Device-wifiManager-function off(type: 'p2pDeviceChange', callback?: Callback<WifiP2pDevice>): void-End-->
 
@@ -385,7 +385,7 @@ function off(type: 'p2pDeviceChange', callback?: Callback<WifiP2pDevice>): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Invalid parameters. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Invalid parameters. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. |
 | [2801000](../errorcode-wifi.md#2801000-p2p模块异常) | Operation failed. |
 
@@ -418,7 +418,7 @@ function off(type: 'p2pPeerDeviceChange', callback?: Callback<WifiP2pDevice[]>):
 
 **需要权限：** 
 - API版本10+：N/A
-- API版本9：ohos.permission.LOCATION and ohos.permission.APPROXIMATELY_LOCATION
+- API版本9：[ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-wifiManager-function off(type: 'p2pPeerDeviceChange', callback?: Callback<WifiP2pDevice[]>): void--><!--Device-wifiManager-function off(type: 'p2pPeerDeviceChange', callback?: Callback<WifiP2pDevice[]>): void-End-->
 
@@ -436,7 +436,7 @@ function off(type: 'p2pPeerDeviceChange', callback?: Callback<WifiP2pDevice[]>):
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Invalid parameters. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Invalid parameters. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. |
 | [2801000](../errorcode-wifi.md#2801000-p2p模块异常) | Operation failed. |
 
@@ -467,7 +467,7 @@ function off(type: 'p2pPersistentGroupChange', callback?: Callback<void>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_WIFI_INFO
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifiManager-function off(type: 'p2pPersistentGroupChange', callback?: Callback<void>): void--><!--Device-wifiManager-function off(type: 'p2pPersistentGroupChange', callback?: Callback<void>): void-End-->
 
@@ -485,7 +485,7 @@ function off(type: 'p2pPersistentGroupChange', callback?: Callback<void>): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Invalid parameters. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Invalid parameters. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. |
 | [2801000](../errorcode-wifi.md#2801000-p2p模块异常) | Operation failed. |
 
@@ -516,7 +516,7 @@ function off(type: 'p2pDiscoveryChange', callback?: Callback<number>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_WIFI_INFO
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifiManager-function off(type: 'p2pDiscoveryChange', callback?: Callback<number>): void--><!--Device-wifiManager-function off(type: 'p2pDiscoveryChange', callback?: Callback<number>): void-End-->
 
@@ -534,7 +534,7 @@ function off(type: 'p2pDiscoveryChange', callback?: Callback<number>): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. |
 | [2801000](../errorcode-wifi.md#2801000-p2p模块异常) | Operation failed. |
 

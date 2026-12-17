@@ -16,7 +16,7 @@ Obtains all applications that have the [ohos.permission.SUBSCRIBE_NOTIFICATION](
 
 **Since:** 22
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notificationExtensionSubscription-function getAllSubscriptionBundles(): Promise<BundleOption[]>--><!--Device-notificationExtensionSubscription-function getAllSubscriptionBundles(): Promise<BundleOption[]>-End-->
 

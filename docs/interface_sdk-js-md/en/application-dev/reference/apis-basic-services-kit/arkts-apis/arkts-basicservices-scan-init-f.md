@@ -16,7 +16,7 @@ Initializes the scan service. This API must be called before other scanning APIs
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.PRINT
+**Required permissions:** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-scan-function init(): Promise<void>--><!--Device-scan-function init(): Promise<void>-End-->
 

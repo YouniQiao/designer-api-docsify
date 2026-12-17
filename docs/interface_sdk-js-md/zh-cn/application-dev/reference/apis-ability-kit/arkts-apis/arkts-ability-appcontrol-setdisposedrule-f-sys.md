@@ -16,7 +16,7 @@ function setDisposedRule(appId: string, rule: DisposedRule, appIndex?: number): 
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.MANAGE_DISPOSED_APP_STATUS
+**需要权限：** [ohos.permission.MANAGE_DISPOSED_APP_STATUS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_disposed_app_status)
 
 <!--Device-appControl-function setDisposedRule(appId: string, rule: DisposedRule, appIndex?: int): void--><!--Device-appControl-function setDisposedRule(appId: string, rule: DisposedRule, appIndex?: int): void-End-->
 

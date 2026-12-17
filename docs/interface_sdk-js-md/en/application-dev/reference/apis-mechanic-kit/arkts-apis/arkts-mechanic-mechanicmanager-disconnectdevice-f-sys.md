@@ -16,7 +16,7 @@ Disconnect a device with mechanic id.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.CONNECT_MECHANIC_HARDWARE
+**Required permissions:** [ohos.permission.CONNECT_MECHANIC_HARDWARE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_mechanic_hardware)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -18,7 +18,7 @@ Obtains the sandbox path of the pre-authorized **Document** directory.
 
 **Required permissions:** 
 - API version 12 and later: N/A
-- API version 11: ohos.permission.READ_WRITE_DOCUMENTS_DIRECTORY
+- API version 11: [ohos.permission.READ_WRITE_DOCUMENTS_DIRECTORY](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_write_documents_directory)
 
 <!--Device-Environment-function getUserDocumentDir(): string--><!--Device-Environment-function getUserDocumentDir(): string-End-->
 

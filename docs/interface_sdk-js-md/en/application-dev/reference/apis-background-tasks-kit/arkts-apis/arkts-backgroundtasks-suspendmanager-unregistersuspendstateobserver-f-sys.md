@@ -16,7 +16,7 @@ Unregisters a previously registered suspend state observer.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.GET_SUSPEND_STATE
+**Required permissions:** [ohos.permission.GET_SUSPEND_STATE](../../../security/AccessToken/permissions-for-system-apps-no-acl.md#ohospermissionget_suspend_state)
 
 **Model restriction:** This API can be used only in the stage model.
 

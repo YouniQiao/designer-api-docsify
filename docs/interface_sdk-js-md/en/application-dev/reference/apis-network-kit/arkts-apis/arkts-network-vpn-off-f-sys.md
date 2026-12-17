@@ -16,7 +16,7 @@ Unsubscribes from vpn connect state changes.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MANAGE_VPN
+**Required permissions:** [ohos.permission.MANAGE_VPN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_vpn)
 
 <!--Device-vpn-function off(type: 'connect', callback?: Callback<VpnConnectState>): void--><!--Device-vpn-function off(type: 'connect', callback?: Callback<VpnConnectState>): void-End-->
 
@@ -53,7 +53,7 @@ Unsubscribes from vpn connect state changes.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.MANAGE_VPN
+**Required permissions:** [ohos.permission.MANAGE_VPN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_vpn)
 
 <!--Device-vpn-function off(type: 'connectMulti', callback?: Callback<MultiVpnConnectState>): void--><!--Device-vpn-function off(type: 'connectMulti', callback?: Callback<MultiVpnConnectState>): void-End-->
 

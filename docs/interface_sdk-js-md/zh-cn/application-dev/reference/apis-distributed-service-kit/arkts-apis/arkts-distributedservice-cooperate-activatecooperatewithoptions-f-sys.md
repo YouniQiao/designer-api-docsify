@@ -18,7 +18,7 @@ function activateCooperateWithOptions(targetNetworkId: string, inputDeviceId: nu
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.COOPERATE_MANAGER
+**需要权限：** [ohos.permission.COOPERATE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncooperate_manager)
 
 <!--Device-cooperate-function activateCooperateWithOptions(targetNetworkId: string, inputDeviceId: int,    cooperateOptions?: CooperateOptions  ): Promise<void>--><!--Device-cooperate-function activateCooperateWithOptions(targetNetworkId: string, inputDeviceId: int,    cooperateOptions?: CooperateOptions  ): Promise<void>-End-->
 

@@ -16,7 +16,7 @@ function resetPolicies(simId: string, callback: AsyncCallback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_NET_STRATEGY
+**需要权限：** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function resetPolicies(simId: string, callback: AsyncCallback<void>): void--><!--Device-policy-function resetPolicies(simId: string, callback: AsyncCallback<void>): void-End-->
 
@@ -66,7 +66,7 @@ function resetPolicies(simId: string): Promise<void>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_NET_STRATEGY
+**需要权限：** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function resetPolicies(simId: string): Promise<void>--><!--Device-policy-function resetPolicies(simId: string): Promise<void>-End-->
 

@@ -18,7 +18,7 @@ Disables BLE advertising based on the specified **advertisingId**. This API uses
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -131,7 +131,7 @@ Disables BLE advertising based on the specified **advertisingId**. This API uses
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **Model restriction:** This API can be used only in the stage model.
 

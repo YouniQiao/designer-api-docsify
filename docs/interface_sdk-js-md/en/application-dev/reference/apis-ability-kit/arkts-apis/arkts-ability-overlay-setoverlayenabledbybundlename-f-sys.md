@@ -18,7 +18,7 @@ No permission is required when the specified application is the caller itself.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CHANGE_OVERLAY_ENABLED_STATE
+**Required permissions:** [ohos.permission.CHANGE_OVERLAY_ENABLED_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionchange_overlay_enabled_state)
 
 <!--Device-overlay-function setOverlayEnabledByBundleName(bundleName:string, moduleName:string, isEnabled: boolean, callback: AsyncCallback<void>): void--><!--Device-overlay-function setOverlayEnabledByBundleName(bundleName:string, moduleName:string, isEnabled: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -89,7 +89,7 @@ No permission is required when the specified application is the caller itself. I
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CHANGE_OVERLAY_ENABLED_STATE
+**Required permissions:** [ohos.permission.CHANGE_OVERLAY_ENABLED_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionchange_overlay_enabled_state)
 
 <!--Device-overlay-function setOverlayEnabledByBundleName(bundleName:string, moduleName:string, isEnabled: boolean): Promise<void>--><!--Device-overlay-function setOverlayEnabledByBundleName(bundleName:string, moduleName:string, isEnabled: boolean): Promise<void>-End-->
 

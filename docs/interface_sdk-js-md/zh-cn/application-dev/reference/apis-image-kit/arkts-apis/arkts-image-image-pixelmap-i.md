@@ -2223,7 +2223,7 @@ marshalling(sequence: rpc.MessageSequence): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [62980115](../errorcode-image.md#62980115-图片无效参数) | Invalid image parameter. |
-| [62980097](../errorcode-image.md#62980097-pixelmap序列化传输失败) | IPC error. Possible cause: 1.IPC communication failed. 2. Image upload exception.         3. Decode process exception. 4. Insufficient memory. |
+| [62980097](../errorcode-image.md#62980097-pixelmap序列化传输失败) | IPC error. Possible cause: 1.IPC communication failed. 2. Image upload exception.  3. Decode process exception. 4. Insufficient memory. |
 
 **示例**
 
@@ -2590,19 +2590,19 @@ readPixels(area: PositionArea): Promise<void>
 
 所需的最小缓冲区大小，单位为字节（Byte），计算公式如下：
 
-- [RGB](../../../media/image/image-glossary.md#rgb-pixel-formatrgb像素格式)格式：  
-`offset + (height - 1) × stride + width × 每像素字节数`（其中`stride ≥ width × 每像素字节数`且`stride`为每像素字节数的整数倍，当`stride`等于`width × 每像素字节数`（无行末填充）时，该公式可化简为`offset + width × height × 每像素字节数`）  
-- [YUV](../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式：  
+- [RGB](../../../media/image/image-glossary.md#rgb-pixel-formatrgb像素格式)格式： 
+`offset + (height - 1) × stride + width × 每像素字节数`（其中`stride ≥ width × 每像素字节数`且`stride`为每像素字节数的整数倍，当`stride`等于`width × 每像素字节数`（无行末填充）时，该公式可化简为`offset + width × height × 每像素字节数`） 
+- [YUV](../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式： 
 `offset + width × height × 每像素字节数`（此类格式不使用`stride`）
 
 公式中各符号的含义如下：
 
-| 符号 | 含义 | 对应字段 |  
-| --- | --- | --- |  
-| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` |  
-| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` |  
-| `width` | 读取区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` |  
-| `height` | 读取区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` |  
+| 符号 | 含义 | 对应字段 | 
+| --- | --- | --- | 
+| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` | 
+| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` | 
+| `width` | 读取区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` | 
+| `height` | 读取区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` | 
 | 每像素字节数 | 各格式的每像素占用字节数请参见[PixelMapFormat](arkts-image-image-pixelmapformat-e.md)。 | - |
 
 **起始版本：** 7
@@ -2677,19 +2677,19 @@ readPixels(area: PositionArea, callback: AsyncCallback<void>): void
 
 所需的最小缓冲区大小，单位为字节（Byte），计算公式如下：
 
-- [RGB](../../../media/image/image-glossary.md#rgb-pixel-formatrgb像素格式)格式：  
-`offset + (height - 1) × stride + width × 每像素字节数`（其中`stride ≥ width × 每像素字节数`且`stride`为每像素字节数的整数倍，当`stride`等于`width × 每像素字节数`（无行末填充）时，该公式可化简为`offset + width × height × 每像素字节数`）  
-- [YUV](../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式：  
+- [RGB](../../../media/image/image-glossary.md#rgb-pixel-formatrgb像素格式)格式： 
+`offset + (height - 1) × stride + width × 每像素字节数`（其中`stride ≥ width × 每像素字节数`且`stride`为每像素字节数的整数倍，当`stride`等于`width × 每像素字节数`（无行末填充）时，该公式可化简为`offset + width × height × 每像素字节数`） 
+- [YUV](../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式： 
 `offset + width × height × 每像素字节数`（此类格式不使用`stride`）
 
 公式中各符号的含义如下：
 
-| 符号 | 含义 | 对应字段 |  
-| --- | --- | --- |  
-| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` |  
-| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` |  
-| `width` | 读取区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` |  
-| `height` | 读取区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` |  
+| 符号 | 含义 | 对应字段 | 
+| --- | --- | --- | 
+| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` | 
+| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` | 
+| `width` | 读取区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` | 
+| `height` | 读取区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` | 
 | 每像素字节数 | 各格式的每像素占用字节数请参见[PixelMapFormat](arkts-image-image-pixelmapformat-e.md)。 | - |
 
 **起始版本：** 7
@@ -2763,19 +2763,19 @@ readPixelsSync(area: PositionArea): void
 
 所需的最小缓冲区大小，单位为字节（Byte），计算公式如下：
 
-- [RGB](../../../media/image/image-glossary.md#rgb-pixel-formatrgb像素格式)格式：  
-`offset + (height - 1) × stride + width × 每像素字节数`（其中`stride ≥ width × 每像素字节数`且`stride`为每像素字节数的整数倍，当`stride`等于`width × 每像素字节数`（无行末填充）时，该公式可化简为`offset + width × height × 每像素字节数`）  
-- [YUV](../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式：  
+- [RGB](../../../media/image/image-glossary.md#rgb-pixel-formatrgb像素格式)格式： 
+`offset + (height - 1) × stride + width × 每像素字节数`（其中`stride ≥ width × 每像素字节数`且`stride`为每像素字节数的整数倍，当`stride`等于`width × 每像素字节数`（无行末填充）时，该公式可化简为`offset + width × height × 每像素字节数`） 
+- [YUV](../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式： 
 `offset + width × height × 每像素字节数`（此类格式不使用`stride`）
 
 公式中各符号的含义如下：
 
-| 符号 | 含义 | 对应字段 |  
-| --- | --- | --- |  
-| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` |  
-| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` |  
-| `width` | 读取区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` |  
-| `height` | 读取区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` |  
+| 符号 | 含义 | 对应字段 | 
+| --- | --- | --- | 
+| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` | 
+| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` | 
+| `width` | 读取区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` | 
+| `height` | 读取区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` | 
 | 每像素字节数 | 各格式的每像素占用字节数请参见[PixelMapFormat](arkts-image-image-pixelmapformat-e.md)。 | - |
 
 **起始版本：** 12
@@ -2831,19 +2831,19 @@ readPixelsToArea(area: PositionArea): Promise<void>
 
 所需的最小缓冲区大小，单位为字节（Byte），计算公式如下：
 
-- [RGB](../../../media/image/image-glossary.md#rgb-pixel-formatrgb像素格式)格式：  
-`offset + (height - 1) × stride + width × 每像素字节数`（其中`stride ≥ width × 每像素字节数`且`stride`为每像素字节数的整数倍，当`stride`等于`width × 每像素字节数`（无行末填充）时，该公式可化简为`offset + width × height × 每像素字节数`）  
-- [YUV](../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式：  
+- [RGB](../../../media/image/image-glossary.md#rgb-pixel-formatrgb像素格式)格式： 
+`offset + (height - 1) × stride + width × 每像素字节数`（其中`stride ≥ width × 每像素字节数`且`stride`为每像素字节数的整数倍，当`stride`等于`width × 每像素字节数`（无行末填充）时，该公式可化简为`offset + width × height × 每像素字节数`） 
+- [YUV](../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式： 
 `offset + width × height × 每像素字节数`（此类格式不使用`stride`）
 
 公式中各符号的含义如下：
 
-| 符号 | 含义 | 对应字段 |  
-| --- | --- | --- |  
-| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` |  
-| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` |  
-| `width` | 读取区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` |  
-| `height` | 读取区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` |  
+| 符号 | 含义 | 对应字段 | 
+| --- | --- | --- | 
+| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` | 
+| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` | 
+| `width` | 读取区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` | 
+| `height` | 读取区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` | 
 | 每像素字节数 | 各格式的每像素占用字节数请参见[PixelMapFormat](arkts-image-image-pixelmapformat-e.md)。 | - |
 
 **起始版本：** 26.0.0
@@ -2940,19 +2940,19 @@ readPixelsToAreaSync(area: PositionArea): void
 
 所需的最小缓冲区大小，单位为字节（Byte），计算公式如下：
 
-- [RGB](../../../media/image/image-glossary.md#rgb-pixel-formatrgb像素格式)格式：  
-`offset + (height - 1) × stride + width × 每像素字节数`（其中`stride ≥ width × 每像素字节数`且`stride`为每像素字节数的整数倍，当`stride`等于`width × 每像素字节数`（无行末填充）时，该公式可化简为`offset + width × height × 每像素字节数`）  
-- [YUV](../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式：  
+- [RGB](../../../media/image/image-glossary.md#rgb-pixel-formatrgb像素格式)格式： 
+`offset + (height - 1) × stride + width × 每像素字节数`（其中`stride ≥ width × 每像素字节数`且`stride`为每像素字节数的整数倍，当`stride`等于`width × 每像素字节数`（无行末填充）时，该公式可化简为`offset + width × height × 每像素字节数`） 
+- [YUV](../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式： 
 `offset + width × height × 每像素字节数`（此类格式不使用`stride`）
 
 公式中各符号的含义如下：
 
-| 符号 | 含义 | 对应字段 |  
-| --- | --- | --- |  
-| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` |  
-| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` |  
-| `width` | 读取区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` |  
-| `height` | 读取区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` |  
+| 符号 | 含义 | 对应字段 | 
+| --- | --- | --- | 
+| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` | 
+| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` | 
+| `width` | 读取区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` | 
+| `height` | 读取区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` | 
 | 每像素字节数 | 各格式的每像素占用字节数请参见[PixelMapFormat](arkts-image-image-pixelmapformat-e.md)。 | - |
 
 **起始版本：** 26.0.0
@@ -4294,8 +4294,8 @@ unmarshalling(sequence: rpc.MessageSequence): Promise<PixelMap>
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [62980115](../errorcode-image.md#62980115-图片无效参数) | Invalid image parameter. |
-| [62980097](../errorcode-image.md#62980097-pixelmap序列化传输失败) | IPC error. Possible cause: 1.IPC communication failed. 2. Image upload exception.         3. Decode process exception. 4. Insufficient memory. |
-| [62980096](../errorcode-image.md#62980096-操作失败) | The operation failed. Possible cause: 1.Image upload exception.         2. Decoding process exception. 3. Insufficient memory. |
+| [62980097](../errorcode-image.md#62980097-pixelmap序列化传输失败) | IPC error. Possible cause: 1.IPC communication failed. 2. Image upload exception.  3. Decode process exception. 4. Insufficient memory. |
+| [62980096](../errorcode-image.md#62980096-操作失败) | The operation failed. Possible cause: 1.Image upload exception.  2. Decoding process exception. 3. Insufficient memory. |
 
 **示例**
 
@@ -4795,19 +4795,19 @@ writePixels(area: PositionArea): Promise<void>
 
 所需的最小缓冲区大小，单位为字节（Byte），计算公式如下：
 
-- [RGB](../../../media/image/image-glossary.md#rgb-pixel-formatrgb像素格式)格式：  
-`offset + (height - 1) × stride + width × 每像素字节数`（其中`stride ≥ width × 每像素字节数`且`stride`为每像素字节数的整数倍，当`stride`等于`width × 每像素字节数`（无行末填充）时，该公式可化简为`offset + width × height × 每像素字节数`）  
-- [YUV](../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式：  
+- [RGB](../../../media/image/image-glossary.md#rgb-pixel-formatrgb像素格式)格式： 
+`offset + (height - 1) × stride + width × 每像素字节数`（其中`stride ≥ width × 每像素字节数`且`stride`为每像素字节数的整数倍，当`stride`等于`width × 每像素字节数`（无行末填充）时，该公式可化简为`offset + width × height × 每像素字节数`） 
+- [YUV](../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式： 
 `offset + width × height × 每像素字节数`（此类格式不使用`stride`）
 
 公式中各符号的含义如下：
 
-| 符号 | 含义 | 对应字段 |  
-| --- | --- | --- |  
-| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` |  
-| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` |  
-| `width` | 写入区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` |  
-| `height` | 写入区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` |  
+| 符号 | 含义 | 对应字段 | 
+| --- | --- | --- | 
+| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` | 
+| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` | 
+| `width` | 写入区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` | 
+| `height` | 写入区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` | 
 | 每像素字节数 | 各格式的每像素占用字节数请参见[PixelMapFormat](arkts-image-image-pixelmapformat-e.md)。 | - |
 
 **起始版本：** 7
@@ -4888,19 +4888,19 @@ writePixels(area: PositionArea, callback: AsyncCallback<void>): void
 
 所需的最小缓冲区大小，单位为字节（Byte），计算公式如下：
 
-- [RGB](../../../media/image/image-glossary.md#rgb-pixel-formatrgb像素格式)格式：  
-`offset + (height - 1) × stride + width × 每像素字节数`（其中`stride ≥ width × 每像素字节数`且`stride`为每像素字节数的整数倍，当`stride`等于`width × 每像素字节数`（无行末填充）时，该公式可化简为`offset + width × height × 每像素字节数`）  
-- [YUV](../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式：  
+- [RGB](../../../media/image/image-glossary.md#rgb-pixel-formatrgb像素格式)格式： 
+`offset + (height - 1) × stride + width × 每像素字节数`（其中`stride ≥ width × 每像素字节数`且`stride`为每像素字节数的整数倍，当`stride`等于`width × 每像素字节数`（无行末填充）时，该公式可化简为`offset + width × height × 每像素字节数`） 
+- [YUV](../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式： 
 `offset + width × height × 每像素字节数`（此类格式不使用`stride`）
 
 公式中各符号的含义如下：
 
-| 符号 | 含义 | 对应字段 |  
-| --- | --- | --- |  
-| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` |  
-| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` |  
-| `width` | 写入区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` |  
-| `height` | 写入区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` |  
+| 符号 | 含义 | 对应字段 | 
+| --- | --- | --- | 
+| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` | 
+| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` | 
+| `width` | 写入区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` | 
+| `height` | 写入区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` | 
 | 每像素字节数 | 各格式的每像素占用字节数请参见[PixelMapFormat](arkts-image-image-pixelmapformat-e.md)。 | - |
 
 **起始版本：** 7
@@ -4980,19 +4980,19 @@ writePixelsFromArea(area: PositionArea): Promise<void>
 
 所需的最小缓冲区大小，单位为字节（Byte），计算公式如下：
 
-- [RGB](../../../media/image/image-glossary.md#rgb-pixel-formatrgb像素格式)格式：  
-`offset + (height - 1) × stride + width × 每像素字节数`（其中`stride ≥ width × 每像素字节数`且`stride`为每像素字节数的整数倍，当`stride`等于`width × 每像素字节数`（无行末填充）时，该公式可化简为`offset + width × height × 每像素字节数`）  
-- [YUV](../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式：  
+- [RGB](../../../media/image/image-glossary.md#rgb-pixel-formatrgb像素格式)格式： 
+`offset + (height - 1) × stride + width × 每像素字节数`（其中`stride ≥ width × 每像素字节数`且`stride`为每像素字节数的整数倍，当`stride`等于`width × 每像素字节数`（无行末填充）时，该公式可化简为`offset + width × height × 每像素字节数`） 
+- [YUV](../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式： 
 `offset + width × height × 每像素字节数`（此类格式不使用`stride`）
 
 公式中各符号的含义如下：
 
-| 符号 | 含义 | 对应字段 |  
-| --- | --- | --- |  
-| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` |  
-| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` |  
-| `width` | 写入区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` |  
-| `height` | 写入区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` |  
+| 符号 | 含义 | 对应字段 | 
+| --- | --- | --- | 
+| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` | 
+| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` | 
+| `width` | 写入区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` | 
+| `height` | 写入区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` | 
 | 每像素字节数 | 各格式的每像素占用字节数请参见[PixelMapFormat](arkts-image-image-pixelmapformat-e.md)。 | - |
 
 **起始版本：** 26.0.0
@@ -5113,12 +5113,12 @@ writePixelsFromArea(area: PositionArea, sourcePixelFormat: PixelMapFormat): Prom
 
 公式中各符号的含义如下：
 
-| 符号 | 含义 | 对应字段 |  
-| --- | --- | --- |  
-| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` |  
-| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` |  
-| `width` | 写入区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` |  
-| `height` | 写入区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` |  
+| 符号 | 含义 | 对应字段 | 
+| --- | --- | --- | 
+| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` | 
+| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` | 
+| `width` | 写入区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` | 
+| `height` | 写入区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` | 
 | 每像素字节数 | 取决于sourcePixelFormat，各格式的每像素占用字节数请参见[PixelMapFormat](arkts-image-image-pixelmapformat-e.md) | - |
 
 **起始版本：** 26.1.0
@@ -5151,7 +5151,7 @@ writePixelsFromArea(area: PositionArea, sourcePixelFormat: PixelMapFormat): Prom
 | [7600106](../errorcode-image.md#7600106-pixelmap已被传递至另一个线程) | The PixelMap has been passed to another thread. |
 | [7600201](../errorcode-image.md#7600201-不支持的操作) | Unsupported operation because the PixelMap is not editable or is locked. |
 | [7600203](../errorcode-image.md#7600203-不支持的转换) | Unsupported conversion. Possible cause: Conversion between the source pixel format and the PixelMap pixel format is not supported. |
-| [7600206](../errorcode-image.md#7600206-无效参数) | Invalid parameter. Possible causes: 1. PositionArea.pixels is too small. 2. PositionArea.region is out of range.         3. PositionArea.offset or PositionArea.stride is invalid. 4. sourcePixelFormat is not supported. |
+| [7600206](../errorcode-image.md#7600206-无效参数) | Invalid parameter. Possible causes: 1. PositionArea.pixels is too small. 2. PositionArea.region is out of range.  3. PositionArea.offset or PositionArea.stride is invalid. 4. sourcePixelFormat is not supported. |
 | [7600302](../errorcode-image.md#7600302-内存拷贝失败) | Failed to copy or convert the pixel data. |
 
 ## writePixelsFromAreaSync
@@ -5168,19 +5168,19 @@ writePixelsFromAreaSync(area: PositionArea): void
 
 所需的最小缓冲区大小，单位为字节（Byte），计算公式如下：
 
-- [RGB](../../../media/image/image-glossary.md#rgb-pixel-formatrgb像素格式)格式：  
-`offset + (height - 1) × stride + width × 每像素字节数`（其中`stride ≥ width × 每像素字节数`且`stride`为每像素字节数的整数倍，当`stride`等于`width × 每像素字节数`（无行末填充）时，该公式可化简为`offset + width × height × 每像素字节数`）  
-- [YUV](../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式：  
+- [RGB](../../../media/image/image-glossary.md#rgb-pixel-formatrgb像素格式)格式： 
+`offset + (height - 1) × stride + width × 每像素字节数`（其中`stride ≥ width × 每像素字节数`且`stride`为每像素字节数的整数倍，当`stride`等于`width × 每像素字节数`（无行末填充）时，该公式可化简为`offset + width × height × 每像素字节数`） 
+- [YUV](../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式： 
 `offset + width × height × 每像素字节数`（此类格式不使用`stride`）
 
 公式中各符号的含义如下：
 
-| 符号 | 含义 | 对应字段 |  
-| --- | --- | --- |  
-| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` |  
-| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` |  
-| `width` | 写入区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` |  
-| `height` | 写入区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` |  
+| 符号 | 含义 | 对应字段 | 
+| --- | --- | --- | 
+| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` | 
+| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` | 
+| `width` | 写入区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` | 
+| `height` | 写入区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` | 
 | 每像素字节数 | 各格式的每像素占用字节数请参见[PixelMapFormat](arkts-image-image-pixelmapformat-e.md)。 | - |
 
 **起始版本：** 26.0.0
@@ -5295,12 +5295,12 @@ writePixelsFromAreaSync(area: PositionArea, sourcePixelFormat: PixelMapFormat): 
 
 公式中各符号的含义如下：
 
-| 符号 | 含义 | 对应字段 |  
-| --- | --- | --- |  
-| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` |  
-| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` |  
-| `width` | 写入区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` |  
-| `height` | 写入区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` |  
+| 符号 | 含义 | 对应字段 | 
+| --- | --- | --- | 
+| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` | 
+| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` | 
+| `width` | 写入区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` | 
+| `height` | 写入区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` | 
 | 每像素字节数 | 取决于sourcePixelFormat，各格式的每像素占用字节数请参见[PixelMapFormat](arkts-image-image-pixelmapformat-e.md) | - |
 
 **起始版本：** 26.1.0
@@ -5327,7 +5327,7 @@ writePixelsFromAreaSync(area: PositionArea, sourcePixelFormat: PixelMapFormat): 
 | [7600106](../errorcode-image.md#7600106-pixelmap已被传递至另一个线程) | The PixelMap has been passed to another thread. |
 | [7600201](../errorcode-image.md#7600201-不支持的操作) | Unsupported operation because the PixelMap is not editable or is locked. |
 | [7600203](../errorcode-image.md#7600203-不支持的转换) | Unsupported conversion. Possible cause: Conversion between the source pixel format and the PixelMap pixel format is not supported. |
-| [7600206](../errorcode-image.md#7600206-无效参数) | Invalid parameter. Possible causes: 1. PositionArea.pixels is too small. 2. PositionArea.region is out of range.         3. PositionArea.offset or PositionArea.stride is invalid. 4. sourcePixelFormat is not supported. |
+| [7600206](../errorcode-image.md#7600206-无效参数) | Invalid parameter. Possible causes: 1. PositionArea.pixels is too small. 2. PositionArea.region is out of range.  3. PositionArea.offset or PositionArea.stride is invalid. 4. sourcePixelFormat is not supported. |
 | [7600302](../errorcode-image.md#7600302-内存拷贝失败) | Failed to copy or convert the pixel data. |
 
 ## writePixelsSync
@@ -5344,19 +5344,19 @@ writePixelsSync(area: PositionArea): void
 
 所需的最小缓冲区大小，单位为字节（Byte），计算公式如下：
 
-- [RGB](../../../media/image/image-glossary.md#rgb-pixel-formatrgb像素格式)格式：  
-`offset + (height - 1) × stride + width × 每像素字节数`（其中`stride ≥ width × 每像素字节数`且`stride`为每像素字节数的整数倍，当`stride`等于`width × 每像素字节数`（无行末填充）时，该公式可化简为`offset + width × height × 每像素字节数`）  
-- [YUV](../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式：  
+- [RGB](../../../media/image/image-glossary.md#rgb-pixel-formatrgb像素格式)格式： 
+`offset + (height - 1) × stride + width × 每像素字节数`（其中`stride ≥ width × 每像素字节数`且`stride`为每像素字节数的整数倍，当`stride`等于`width × 每像素字节数`（无行末填充）时，该公式可化简为`offset + width × height × 每像素字节数`） 
+- [YUV](../../../media/image/image-glossary.md#yuv-pixel-formatyuv像素格式)格式： 
 `offset + width × height × 每像素字节数`（此类格式不使用`stride`）
 
 公式中各符号的含义如下：
 
-| 符号 | 含义 | 对应字段 |  
-| --- | --- | --- |  
-| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` |  
-| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` |  
-| `width` | 写入区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` |  
-| `height` | 写入区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` |  
+| 符号 | 含义 | 对应字段 | 
+| --- | --- | --- | 
+| `offset` | 缓冲区内第一个像素的字节偏移量。 | `PositionArea.offset` | 
+| `stride` | 内存中每行像素（含行末填充字节）所占的字节数。 | `PositionArea.stride` | 
+| `width` | 写入区域的宽度，单位为像素（px）。 | `PositionArea.region.size.width` | 
+| `height` | 写入区域的高度，单位为像素（px）。 | `PositionArea.region.size.height` | 
 | 每像素字节数 | 各格式的每像素占用字节数请参见[PixelMapFormat](arkts-image-image-pixelmapformat-e.md)。 | - |
 
 **起始版本：** 12

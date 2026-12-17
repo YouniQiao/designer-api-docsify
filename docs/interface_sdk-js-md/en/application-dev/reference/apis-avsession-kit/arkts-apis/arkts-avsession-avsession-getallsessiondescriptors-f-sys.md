@@ -16,7 +16,7 @@ Get all avsession descriptors of the system
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_MEDIA_RESOURCES
+**Required permissions:** [ohos.permission.MANAGE_MEDIA_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_media_resources)
 
 <!--Device-avSession-function getAllSessionDescriptors(callback: AsyncCallback<Array<Readonly<AVSessionDescriptor>>>): void--><!--Device-avSession-function getAllSessionDescriptors(callback: AsyncCallback<Array<Readonly<AVSessionDescriptor>>>): void-End-->
 

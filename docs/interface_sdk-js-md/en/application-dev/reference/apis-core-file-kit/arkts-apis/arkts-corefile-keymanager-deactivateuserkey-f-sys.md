@@ -16,7 +16,7 @@ When the screen is locked, the specified user key is uninstalled synchronously. 
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.STORAGE_MANAGER_CRYPT
+**Required permissions:** [ohos.permission.STORAGE_MANAGER_CRYPT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager_crypt)
 
 <!--Device-keyManager-function deactivateUserKey(userId: long):void--><!--Device-keyManager-function deactivateUserKey(userId: long):void-End-->
 

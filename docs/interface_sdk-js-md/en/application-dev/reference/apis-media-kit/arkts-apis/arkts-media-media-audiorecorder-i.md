@@ -104,7 +104,7 @@ Prepares for recording. This method can be used to initialize recording resource
 
 **Substitutes:** [prepare](arkts-media-media-avrecorder-i.md#prepare-1)(config: AVRecorderConfig, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.MICROPHONE
+**Required permissions:** [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 <!--Device-AudioRecorder-prepare(config: AudioRecorderConfig): void--><!--Device-AudioRecorder-prepare(config: AudioRecorderConfig): void-End-->
 

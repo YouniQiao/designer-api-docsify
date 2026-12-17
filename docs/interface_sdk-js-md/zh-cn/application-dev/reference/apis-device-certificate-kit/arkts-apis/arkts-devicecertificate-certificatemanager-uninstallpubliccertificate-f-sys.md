@@ -16,7 +16,7 @@ function uninstallPublicCertificate(keyUri: string) : Promise<void>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_CERT_MANAGER and ohos.permission.ACCESS_CERT_MANAGER_INTERNAL
+**需要权限：** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager) and [ohos.permission.ACCESS_CERT_MANAGER_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_cert_manager_internal)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

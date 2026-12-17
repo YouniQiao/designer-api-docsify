@@ -26,7 +26,7 @@ accountId?: number
 
 Account ID.
 
-- **0**: card slot 1.  
+- **0**: card slot 1. 
 - **1**: card slot 2.&lt;br
 
 **Type:** number

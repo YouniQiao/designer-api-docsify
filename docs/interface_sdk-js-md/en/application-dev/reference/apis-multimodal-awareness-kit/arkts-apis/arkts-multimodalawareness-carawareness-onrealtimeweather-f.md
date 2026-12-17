@@ -16,7 +16,7 @@ Subscribes to real-time weather awareness results. If the device does not suppor
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.vehicle.MMA_WEATHER
+**Required permissions:** [ohos.permission.vehicle.MMA_WEATHER](../../../security/AccessToken/restricted-permissions.md#ohospermissionvehiclemma_weather)
 
 **Model restriction:** This API can be used only in the stage model.
 

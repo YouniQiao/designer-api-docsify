@@ -20,7 +20,7 @@ function getAllActiveNotifications(callback: AsyncCallback<Array<NotificationReq
 
 **替代接口：** [getAllActiveNotifications](arkts-notification-notificationmanager-getallactivenotifications-f-sys.md#getallactivenotifications-1)(callback: AsyncCallback&lt;Array&lt;NotificationRequest&gt;&gt;)
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function getAllActiveNotifications(callback: AsyncCallback<Array<NotificationRequest>>): void--><!--Device-notification-function getAllActiveNotifications(callback: AsyncCallback<Array<NotificationRequest>>): void-End-->
 
@@ -69,7 +69,7 @@ function getAllActiveNotifications(): Promise<Array<NotificationRequest>>
 
 **替代接口：** [getAllActiveNotifications](arkts-notification-notificationmanager-getallactivenotifications-f-sys.md)()
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function getAllActiveNotifications(): Promise<Array<NotificationRequest>>--><!--Device-notification-function getAllActiveNotifications(): Promise<Array<NotificationRequest>>-End-->
 

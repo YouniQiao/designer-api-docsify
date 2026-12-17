@@ -16,7 +16,7 @@ function hasMatchedCallLog(context: Context, phoneNumber: string, minDuration: n
 
 **起始版本：** 24
 
-**需要权限：** ohos.permission.CHECK_CALL_LOG
+**需要权限：** [ohos.permission.CHECK_CALL_LOG](../../../security/AccessToken/restricted-permissions.md#ohospermissioncheck_call_log)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -80,7 +80,7 @@ function hasMatchedCallLog(context: Context, phoneNumber: string, minDuration: n
 
 **起始版本：** 24
 
-**需要权限：** ohos.permission.CHECK_CALL_LOG
+**需要权限：** [ohos.permission.CHECK_CALL_LOG](../../../security/AccessToken/restricted-permissions.md#ohospermissioncheck_call_log)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

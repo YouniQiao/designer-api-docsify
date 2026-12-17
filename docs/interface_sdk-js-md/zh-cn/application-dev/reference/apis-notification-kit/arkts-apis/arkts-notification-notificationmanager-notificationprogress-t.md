@@ -6,7 +6,7 @@ export type NotificationProgress = _NotificationProgress
 
 [通知进度](../../../notification/notification-glossary.md#notification-progress通知进度)。
 
-**类型：** _NotificationProgress
+**类型：** [_NotificationProgress](../../apis-notification-kit/arkts-apis/arkts-notification-notification/notificationcontent.md)
 
 **起始版本：** 11
 

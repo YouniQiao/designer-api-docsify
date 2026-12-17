@@ -21,8 +21,8 @@ Connects to a remote device over the socket. On API 10 and above, the permission
 **Substitutes:** [sppConnect](arkts-connectivity-socket-sppconnect-f.md)
 
 **Required permissions:** 
-- API version 10 and later: ohos.permission.ACCESS_BLUETOOTH
-- API version 9: ohos.permission.USE_BLUETOOTH
+- API version 10 and later: [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
+- API version 9: [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-bluetoothManager-function sppConnect(device: string, option: SppOption, callback: AsyncCallback<number>): void--><!--Device-bluetoothManager-function sppConnect(device: string, option: SppOption, callback: AsyncCallback<number>): void-End-->
 
@@ -41,7 +41,7 @@ Connects to a remote device over the socket. On API 10 and above, the permission
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Invalid parameter. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Invalid parameter. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. |
 | 2900001 | Service stopped. |
 | 2900003 | Bluetooth disabled. |

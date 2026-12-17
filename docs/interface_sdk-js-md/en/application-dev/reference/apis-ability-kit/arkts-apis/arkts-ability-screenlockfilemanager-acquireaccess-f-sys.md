@@ -18,7 +18,7 @@ Before calling this API, ensure that the app has enabled the sensitive data prot
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.ACCESS_SCREEN_LOCK_MEDIA_DATA or ohos.permission.ACCESS_SCREEN_LOCK_ALL_DATA
+**Required permissions:** [ohos.permission.ACCESS_SCREEN_LOCK_MEDIA_DATA](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_screen_lock_media_data) or [ohos.permission.ACCESS_SCREEN_LOCK_ALL_DATA](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_screen_lock_all_data)
 
 <!--Device-screenLockFileManager-function acquireAccess(dataType: DataType): AccessStatus--><!--Device-screenLockFileManager-function acquireAccess(dataType: DataType): AccessStatus-End-->
 

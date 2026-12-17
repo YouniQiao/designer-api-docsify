@@ -16,7 +16,7 @@ Obtains an [WakeupIntelligentVoiceEngine](arkts-basicservices-intelligentvoice-w
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-intelligentVoice-function createWakeupIntelligentVoiceEngine(descriptor: WakeupIntelligentVoiceEngineDescriptor, callback: AsyncCallback<WakeupIntelligentVoiceEngine>): void--><!--Device-intelligentVoice-function createWakeupIntelligentVoiceEngine(descriptor: WakeupIntelligentVoiceEngineDescriptor, callback: AsyncCallback<WakeupIntelligentVoiceEngine>): void-End-->
 
@@ -75,7 +75,7 @@ Obtains an [WakeupIntelligentVoiceEngine](arkts-basicservices-intelligentvoice-w
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-intelligentVoice-function createWakeupIntelligentVoiceEngine(descriptor: WakeupIntelligentVoiceEngineDescriptor): Promise<WakeupIntelligentVoiceEngine>--><!--Device-intelligentVoice-function createWakeupIntelligentVoiceEngine(descriptor: WakeupIntelligentVoiceEngineDescriptor): Promise<WakeupIntelligentVoiceEngine>-End-->
 

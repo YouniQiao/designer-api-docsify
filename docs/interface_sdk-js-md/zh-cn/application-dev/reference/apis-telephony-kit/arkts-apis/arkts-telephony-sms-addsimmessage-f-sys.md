@@ -16,7 +16,7 @@ function addSimMessage(options: SimMessageOptions, callback: AsyncCallback<void>
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.RECEIVE_SMS and ohos.permission.SEND_MESSAGES
+**需要权限：** [ohos.permission.RECEIVE_SMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_sms) and [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 <!--Device-sms-function addSimMessage(options: SimMessageOptions, callback: AsyncCallback<void>): void--><!--Device-sms-function addSimMessage(options: SimMessageOptions, callback: AsyncCallback<void>): void-End-->
 
@@ -74,7 +74,7 @@ function addSimMessage(options: SimMessageOptions): Promise<void>
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.RECEIVE_SMS and ohos.permission.SEND_MESSAGES
+**需要权限：** [ohos.permission.RECEIVE_SMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_sms) and [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 <!--Device-sms-function addSimMessage(options: SimMessageOptions): Promise<void>--><!--Device-sms-function addSimMessage(options: SimMessageOptions): Promise<void>-End-->
 

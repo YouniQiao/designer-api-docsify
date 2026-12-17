@@ -18,19 +18,19 @@ Enumerates atomic permissions for DLP files, including user operation and applic
 ATOMIC_APP_PERMISSION = 0x20
 ```
 
-Atomic permission to allow sandbox applications to access system services that are otherwise restricted. When accessing a DLP file, the system creates an isolated sandbox clone of the application that inherits data, configuration, and permissions from the original application. This flag enables the sandbox to access system services within the inherited permissions. For example, if the original application does not have the use Bluetooth permission, the sandbox application cannot call Bluetooth-related APIs even with this flag enabled. Specifically, the following permissions are covered:  
-- access Internet, set Wi-Fi configuration, set Wi-Fi information, and manage Wi-Fi hotspot permissions.  
-- use Bluetooth, manage Bluetooth, access Bluetooth, and discover Bluetooth permissions.  
-- access NearLink and manage NearLink permissions.  
-- use cloud common service, use cloud backup service, use cloud drive service, cloud file sync, and  
-cloud file sync manager permissions.  
-- send messages, receive SMS, receive MMS, and receive WAP message permissions.  
-- write audio, write document, write image/video, and write media permissions.  
-- read/write download directory, read/write desktop directory, and read/write documents directory permissions.  
-- write whole calendar permission.  
-- proxy authorization URI permission.  
-- file access manager permission.  
-- distributed data sync permission.  
+Atomic permission to allow sandbox applications to access system services that are otherwise restricted. When accessing a DLP file, the system creates an isolated sandbox clone of the application that inherits data, configuration, and permissions from the original application. This flag enables the sandbox to access system services within the inherited permissions. For example, if the original application does not have the use Bluetooth permission, the sandbox application cannot call Bluetooth-related APIs even with this flag enabled. Specifically, the following permissions are covered: 
+- access Internet, set Wi-Fi configuration, set Wi-Fi information, and manage Wi-Fi hotspot permissions. 
+- use Bluetooth, manage Bluetooth, access Bluetooth, and discover Bluetooth permissions. 
+- access NearLink and manage NearLink permissions. 
+- use cloud common service, use cloud backup service, use cloud drive service, cloud file sync, and 
+cloud file sync manager permissions. 
+- send messages, receive SMS, receive MMS, and receive WAP message permissions. 
+- write audio, write document, write image/video, and write media permissions. 
+- read/write download directory, read/write desktop directory, and read/write documents directory permissions. 
+- write whole calendar permission. 
+- proxy authorization URI permission. 
+- file access manager permission. 
+- distributed data sync permission. 
 - NFC tag permission.
 
 This permission can be combined with other atomic permissions using bitwise OR operation. see [DLP Service Development](../../../security/DataProtectionKit/dlp-guidelines.md)

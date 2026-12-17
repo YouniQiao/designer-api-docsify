@@ -6,7 +6,7 @@ export type AbilityResult = _AbilityResult
 
 定义Ability被拉起并退出后返回的结果码和数据。
 
-**类型：** _AbilityResult
+**类型：** [_AbilityResult](../../apis-ability-kit/arkts-apis/arkts-ability-ability/abilityresult.md)
 
 **起始版本：** 9
 

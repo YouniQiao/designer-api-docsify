@@ -16,7 +16,7 @@ Obtain the execution authentication ticket for CLI tools. This function retrieve
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.EXEC_PUBLIC_CLI_TOOL
+**Required permissions:** [ohos.permission.EXEC_PUBLIC_CLI_TOOL](../../../security/AccessToken/permissions-for-all.md#ohospermissionexec_public_cli_tool)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 

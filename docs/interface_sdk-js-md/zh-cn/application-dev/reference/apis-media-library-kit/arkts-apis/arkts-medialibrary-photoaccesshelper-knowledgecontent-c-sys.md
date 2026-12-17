@@ -30,7 +30,7 @@ static getRelatedEntity (topic: string, context: ContextMap, option?: Options): 
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -73,7 +73,7 @@ static getSearchResult(query: SearchQuery): Promise<SearchResult>
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -114,7 +114,7 @@ static getSearchSuggestion( searchSuggestionTypes: Array<SearchSuggestionType>):
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

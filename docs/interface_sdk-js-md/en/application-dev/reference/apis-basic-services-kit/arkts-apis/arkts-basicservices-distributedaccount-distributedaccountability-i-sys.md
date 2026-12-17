@@ -29,8 +29,8 @@ Obtains the distributed account information about an OS account. This API uses a
 **Since:** 10
 
 **Required permissions:** 
-- API version 20 and later: ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS or (ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS and ohos.permission.GET_DISTRIBUTED_ACCOUNTS)
-- API versions 10 to 19: ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS or ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
+- API version 20 and later: [ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_distributed_accounts) or ([ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts) and [ohos.permission.GET_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_distributed_accounts))
+- API versions 10 to 19: [ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_distributed_accounts) or [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
 
 <!--Device-DistributedAccountAbility-getOsAccountDistributedInfoByLocalId(localId: int, callback: AsyncCallback<DistributedInfo>): void--><!--Device-DistributedAccountAbility-getOsAccountDistributedInfoByLocalId(localId: int, callback: AsyncCallback<DistributedInfo>): void-End-->
 
@@ -90,8 +90,8 @@ Obtains the distributed account information about an OS account. This API uses a
 **Since:** 10
 
 **Required permissions:** 
-- API version 20 and later: ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS or (ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS and ohos.permission.GET_DISTRIBUTED_ACCOUNTS)
-- API versions 10 to 19: ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS or ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
+- API version 20 and later: [ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_distributed_accounts) or ([ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts) and [ohos.permission.GET_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_distributed_accounts))
+- API versions 10 to 19: [ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_distributed_accounts) or [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
 
 <!--Device-DistributedAccountAbility-getOsAccountDistributedInfoByLocalId(localId: int): Promise<DistributedInfo>--><!--Device-DistributedAccountAbility-getOsAccountDistributedInfoByLocalId(localId: int): Promise<DistributedInfo>-End-->
 
@@ -153,7 +153,7 @@ Sets the distributed account information about an OS account. This API uses an a
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS
+**Required permissions:** [ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_distributed_accounts)
 
 <!--Device-DistributedAccountAbility-setOsAccountDistributedInfoByLocalId(localId: int, distributedInfo: DistributedInfo, callback: AsyncCallback<void>): void--><!--Device-DistributedAccountAbility-setOsAccountDistributedInfoByLocalId(localId: int, distributedInfo: DistributedInfo, callback: AsyncCallback<void>): void-End-->
 
@@ -217,7 +217,7 @@ Sets the distributed account information about an OS account. This API uses a pr
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS
+**Required permissions:** [ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_distributed_accounts)
 
 <!--Device-DistributedAccountAbility-setOsAccountDistributedInfoByLocalId(localId: int, distributedInfo: DistributedInfo): Promise<void>--><!--Device-DistributedAccountAbility-setOsAccountDistributedInfoByLocalId(localId: int, distributedInfo: DistributedInfo): Promise<void>-End-->
 

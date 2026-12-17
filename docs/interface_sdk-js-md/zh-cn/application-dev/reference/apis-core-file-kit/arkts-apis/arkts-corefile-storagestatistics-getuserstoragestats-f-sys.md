@@ -16,7 +16,7 @@ function getUserStorageStats(): Promise<StorageStats>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.STORAGE_MANAGER
+**需要权限：** [ohos.permission.STORAGE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager)
 
 <!--Device-storageStatistics-function getUserStorageStats(): Promise<StorageStats>--><!--Device-storageStatistics-function getUserStorageStats(): Promise<StorageStats>-End-->
 
@@ -65,7 +65,7 @@ function getUserStorageStats(callback: AsyncCallback<StorageStats>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.STORAGE_MANAGER
+**需要权限：** [ohos.permission.STORAGE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager)
 
 <!--Device-storageStatistics-function getUserStorageStats(callback: AsyncCallback<StorageStats>): void--><!--Device-storageStatistics-function getUserStorageStats(callback: AsyncCallback<StorageStats>): void-End-->
 
@@ -117,7 +117,7 @@ function getUserStorageStats(userId: number): Promise<StorageStats>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.STORAGE_MANAGER
+**需要权限：** [ohos.permission.STORAGE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager)
 
 <!--Device-storageStatistics-function getUserStorageStats(userId: long): Promise<StorageStats>--><!--Device-storageStatistics-function getUserStorageStats(userId: long): Promise<StorageStats>-End-->
 
@@ -174,7 +174,7 @@ function getUserStorageStats(userId: number, callback: AsyncCallback<StorageStat
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.STORAGE_MANAGER
+**需要权限：** [ohos.permission.STORAGE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager)
 
 <!--Device-storageStatistics-function getUserStorageStats(userId: long, callback: AsyncCallback<StorageStats>): void--><!--Device-storageStatistics-function getUserStorageStats(userId: long, callback: AsyncCallback<StorageStats>): void-End-->
 

@@ -2,9 +2,9 @@
 
 音频管理提供基础的音频控制能力，包括音量调节、设备管理、数据采集及渲染。本模块提供以下音频相关的常用功能：
 
-- [AudioManager](arkts-audio-audio-audiomanager-i.md)：音频管理器。  
-- [AudioDeviceEnhanceManager](arkts-audio-audio-audiodeviceenhancemanager-i.md)：音频设备增强管理器。  
-- [AudioRenderer](arkts-audio-audio-audiorenderer-i.md)：音频渲染器，用于播放PCM（Pulse Code Modulation）音频数据。  
+- [AudioManager](arkts-audio-audio-audiomanager-i.md)：音频管理器。 
+- [AudioDeviceEnhanceManager](arkts-audio-audio-audiodeviceenhancemanager-i.md)：音频设备增强管理器。 
+- [AudioRenderer](arkts-audio-audio-audiorenderer-i.md)：音频渲染器，用于播放PCM（Pulse Code Modulation）音频数据。 
 - [AudioCapturer](arkts-audio-audio-audiocapturer-i.md)：音频采集器，用于录制PCM音频数据。
 
 **起始版本：** 7
@@ -27,10 +27,10 @@ import { audio } from '@kit.AudioKit';
 | 名称 | 说明 |
 | --- | --- |
 | [createAudioCapturer](arkts-audio-audio-createaudiocapturer-f.md#createaudiocapturer-1) | 创建音频采集器。使用callback异步回调。 |
-| [createAudioCapturer](arkts-audio-audio-createaudiocapturer-f.md#createaudiocapturer-3) | 创建音频采集器。使用Promise异步回调。 |
+| [createAudioCapturer](arkts-audio-audio-createaudiocapturer-f.md#createaudiocapturer-2) | 创建音频采集器。使用Promise异步回调。 |
 | [createAudioLoopback](arkts-audio-audio-createaudioloopback-f.md#createaudioloopback-1) | 创建音频返听器。使用Promise异步回调。 |
 | [createAudioRenderer](arkts-audio-audio-createaudiorenderer-f.md#createaudiorenderer-1) | 创建音频渲染器。使用callback异步回调。 |
-| [createAudioRenderer](arkts-audio-audio-createaudiorenderer-f.md#createaudiorenderer-3) | 创建音频渲染器。使用Promise异步回调。 |
+| [createAudioRenderer](arkts-audio-audio-createaudiorenderer-f.md#createaudiorenderer-2) | 创建音频渲染器。使用Promise异步回调。 |
 | [getAudioManager](arkts-audio-audio-getaudiomanager-f.md#getaudiomanager-1) | 获取音频管理器。 |
 
 <!--Del-->
@@ -43,7 +43,7 @@ import { audio } from '@kit.AudioKit';
 | [createGlobalAudioLoopback](arkts-audio-audio-createglobalaudioloopback-f-sys.md#createglobalaudioloopback-1) | 创建一个全局音频回环实例，该实例提供低延迟的入耳监听功能。 |
 | [createMicInAudioCapturer](arkts-audio-audio-createmicinaudiocapturer-f-sys.md#createmicinaudiocapturer-1) | 创建音频采集器。使用Promise异步回调。 |
 | [createTonePlayer](arkts-audio-audio-createtoneplayer-f-sys.md#createtoneplayer-1) | 创建DTMF播放器。使用callback异步回调。 |
-| [createTonePlayer](arkts-audio-audio-createtoneplayer-f-sys.md#createtoneplayer-3) | 创建DTMF播放器。使用Promise异步回调。 |
+| [createTonePlayer](arkts-audio-audio-createtoneplayer-f-sys.md#createtoneplayer-2) | 创建DTMF播放器。使用Promise异步回调。 |
 <!--DelEnd-->
 
 ### 接口

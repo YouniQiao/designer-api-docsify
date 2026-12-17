@@ -30,7 +30,7 @@ Commits the modification on the file metadata to the database. This API uses a p
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -209,7 +209,7 @@ Obtains the file thumbnail of the given size. This API uses a promise to return 
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAsset-getThumbnail(size?: image.Size): Promise<image.PixelMap>--><!--Device-PhotoAsset-getThumbnail(size?: image.Size): Promise<image.PixelMap>-End-->
 

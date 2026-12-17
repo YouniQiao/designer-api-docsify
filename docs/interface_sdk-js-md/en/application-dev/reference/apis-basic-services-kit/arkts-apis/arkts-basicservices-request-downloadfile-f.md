@@ -22,7 +22,7 @@ Downloads a file. This API uses an asynchronous callback to return the result. H
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-request-function downloadFile(context: BaseContext, config: DownloadConfig, callback: AsyncCallback<DownloadTask>): void--><!--Device-request-function downloadFile(context: BaseContext, config: DownloadConfig, callback: AsyncCallback<DownloadTask>): void-End-->
 
@@ -87,7 +87,7 @@ Downloads a file. This API uses a promise to return the result. HTTP is supporte
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-request-function downloadFile(context: BaseContext, config: DownloadConfig): Promise<DownloadTask>--><!--Device-request-function downloadFile(context: BaseContext, config: DownloadConfig): Promise<DownloadTask>-End-->
 

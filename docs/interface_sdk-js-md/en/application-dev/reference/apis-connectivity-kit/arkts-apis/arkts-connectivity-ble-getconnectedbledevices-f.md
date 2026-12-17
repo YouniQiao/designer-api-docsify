@@ -18,7 +18,7 @@ Obtains the BLE devices that have been connected to the local device via GATT.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -65,7 +65,7 @@ Obtains the BLE devices that have been connected to the local device via GATT ac
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **Model restriction:** This API can be used only in the stage model.
 

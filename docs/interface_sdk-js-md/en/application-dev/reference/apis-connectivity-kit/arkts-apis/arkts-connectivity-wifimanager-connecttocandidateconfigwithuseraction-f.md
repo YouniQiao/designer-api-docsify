@@ -16,7 +16,7 @@ Connect to a specified candidate hotspot by networkId, and wait for user respond
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.SET_WIFI_INFO
+**Required permissions:** [ohos.permission.SET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_wifi_info)
 
 **Atomic service API:** This API can be used in atomic services since API version 20.
 

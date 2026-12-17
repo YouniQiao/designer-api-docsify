@@ -16,8 +16,8 @@ function addAllowedUsbDevices(admin: Want, usbDeviceIds: Array<UsbDeviceId>): vo
 
 **使用场景**：
 
-- 企业安全管理场景，需要限制只有特定的USB设备可以接入设备  
-- 设备管理员需要精确控制哪些USB设备能够被识别和使用  
+- 企业安全管理场景，需要限制只有特定的USB设备可以接入设备 
+- 设备管理员需要精确控制哪些USB设备能够被识别和使用 
 - 配合[removeAllowedUsbDevices](arkts-mdm-usbmanager-removeallowedusbdevices-f.md)接口实现USB设备的动态管理
 
 以下情况下，调用本接口会报策略冲突：
@@ -29,7 +29,7 @@ function addAllowedUsbDevices(admin: Want, usbDeviceIds: Array<UsbDeviceId>): vo
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_USB
+**需要权限：** [ohos.permission.ENTERPRISE_MANAGE_USB](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_usb)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -53,7 +53,7 @@ function addAllowedUsbDevices(admin: Want, usbDeviceIds: Array<UsbDeviceId>): vo
 | [9200007](../errorcode-enterpriseDeviceManager.md#9200007-系统服务工作异常) | The system ability works abnormally. |
 | [9200010](../errorcode-enterpriseDeviceManager.md#9200010-策略冲突) | A conflict policy has been configured. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 **示例**
 

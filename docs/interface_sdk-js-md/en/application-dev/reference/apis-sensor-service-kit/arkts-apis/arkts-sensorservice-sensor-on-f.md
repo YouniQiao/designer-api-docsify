@@ -19,7 +19,7 @@ Subscribes to data of the acceleration sensor. This API uses an asynchronous cal
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.ACCELEROMETER
+**Required permissions:** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -79,7 +79,7 @@ Subscribes to data of the uncalibrated acceleration sensor. This API uses an asy
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.ACCELEROMETER
+**Required permissions:** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 <!--Device-sensor-function on(type: SensorId.ACCELEROMETER_UNCALIBRATED, callback: Callback<AccelerometerUncalibratedResponse>,    options?: Options): void--><!--Device-sensor-function on(type: SensorId.ACCELEROMETER_UNCALIBRATED, callback: Callback<AccelerometerUncalibratedResponse>,    options?: Options): void-End-->
 
@@ -356,7 +356,7 @@ Subscribes to data of the gyroscope sensor. This API uses an asynchronous callba
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.GYROSCOPE
+**Required permissions:** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -416,7 +416,7 @@ Subscribes to data of the uncalibrated gyroscope sensor. This API uses an asynch
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.GYROSCOPE
+**Required permissions:** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 <!--Device-sensor-function on(type: SensorId.GYROSCOPE_UNCALIBRATED, callback: Callback<GyroscopeUncalibratedResponse>,    options?: Options): void--><!--Device-sensor-function on(type: SensorId.GYROSCOPE_UNCALIBRATED, callback: Callback<GyroscopeUncalibratedResponse>,    options?: Options): void-End-->
 
@@ -529,7 +529,7 @@ Subscribes to data of the heart rate sensor. This API uses an asynchronous callb
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.READ_HEALTH_DATA
+**Required permissions:** [ohos.permission.READ_HEALTH_DATA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_health_data)
 
 <!--Device-sensor-function on(type: SensorId.HEART_RATE, callback: Callback<HeartRateResponse>,    options?: Options): void--><!--Device-sensor-function on(type: SensorId.HEART_RATE, callback: Callback<HeartRateResponse>,    options?: Options): void-End-->
 
@@ -638,7 +638,7 @@ Subscribes to data of the linear acceleration sensor. This API uses an asynchron
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.ACCELEROMETER
+**Required permissions:** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 <!--Device-sensor-function on(type: SensorId.LINEAR_ACCELEROMETER, callback: Callback<LinearAccelerometerResponse>,    options?: Options): void--><!--Device-sensor-function on(type: SensorId.LINEAR_ACCELEROMETER, callback: Callback<LinearAccelerometerResponse>,    options?: Options): void-End-->
 
@@ -878,7 +878,7 @@ Subscribes to data of the pedometer sensor. This API uses an asynchronous callba
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.ACTIVITY_MOTION
+**Required permissions:** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 <!--Device-sensor-function on(type: SensorId.PEDOMETER, callback: Callback<PedometerResponse>, options?: Options): void--><!--Device-sensor-function on(type: SensorId.PEDOMETER, callback: Callback<PedometerResponse>, options?: Options): void-End-->
 
@@ -934,7 +934,7 @@ Subscribes to data of the pedometer detection sensor. This API uses an asynchron
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.ACTIVITY_MOTION
+**Required permissions:** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 <!--Device-sensor-function on(type: SensorId.PEDOMETER_DETECTION, callback: Callback<PedometerDetectionResponse>,    options?: Options): void--><!--Device-sensor-function on(type: SensorId.PEDOMETER_DETECTION, callback: Callback<PedometerDetectionResponse>,    options?: Options): void-End-->
 
@@ -1261,7 +1261,7 @@ Subscribes to data changes of the acceleration sensor. This API uses an asynchro
 
 **Substitutes:** [on](#onsensoridaccelerometer)(type: SensorId.ACCELEROMETER, callback: Callback&lt;AccelerometerResponse&gt;, options?: Options)
 
-**Required permissions:** ohos.permission.ACCELEROMETER
+**Required permissions:** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 <!--Device-sensor-function on(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER, callback: Callback<AccelerometerResponse>,    options?: Options): void--><!--Device-sensor-function on(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER, callback: Callback<AccelerometerResponse>,    options?: Options): void-End-->
 
@@ -1311,7 +1311,7 @@ Subscribes to data changes of the uncalibrated acceleration sensor. This API use
 
 **Substitutes:** [on](#onsensoridaccelerometer_uncalibrated)(type: SensorId.ACCELEROMETER_UNCALIBRATED, callback: Callback&lt;AccelerometerUncalibratedResponse&gt;, options?: Options)
 
-**Required permissions:** ohos.permission.ACCELEROMETER
+**Required permissions:** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 <!--Device-sensor-function on(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER_UNCALIBRATED, callback: Callback<AccelerometerUncalibratedResponse>,    options?: Options): void--><!--Device-sensor-function on(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER_UNCALIBRATED, callback: Callback<AccelerometerUncalibratedResponse>,    options?: Options): void-End-->
 
@@ -1550,7 +1550,7 @@ Subscribes to data changes of the gyroscope sensor. This API uses an asynchronou
 
 **Substitutes:** [on](#onsensoridgyroscope)(type: SensorId.GYROSCOPE, callback: Callback&lt;GyroscopeResponse&gt;, options?: Options)
 
-**Required permissions:** ohos.permission.GYROSCOPE
+**Required permissions:** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 <!--Device-sensor-function on(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE, callback: Callback<GyroscopeResponse>,    options?: Options): void--><!--Device-sensor-function on(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE, callback: Callback<GyroscopeResponse>,    options?: Options): void-End-->
 
@@ -1600,7 +1600,7 @@ Subscribes to data changes of the uncalibrated gyroscope sensor. This API uses a
 
 **Substitutes:** [on](#onsensoridgyroscope_uncalibrated)(type: SensorId.GYROSCOPE_UNCALIBRATED, callback: Callback&lt;GyroscopeUncalibratedResponse&gt;, options?: Options)
 
-**Required permissions:** ohos.permission.GYROSCOPE
+**Required permissions:** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 <!--Device-sensor-function on(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE_UNCALIBRATED, callback: Callback<GyroscopeUncalibratedResponse>,    options?: Options): void--><!--Device-sensor-function on(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE_UNCALIBRATED, callback: Callback<GyroscopeUncalibratedResponse>,    options?: Options): void-End-->
 
@@ -1781,7 +1781,7 @@ Subscribes to data changes of the linear acceleration sensor. This API uses an a
 
 **Substitutes:** [on](#onsensoridlinear_accelerometer)(type: SensorId.LINEAR_ACCELEROMETER, callback: Callback&lt;LinearAccelerometerResponse&gt;, options?: Options)
 
-**Required permissions:** ohos.permission.ACCELEROMETER
+**Required permissions:** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 <!--Device-sensor-function on(type: SensorType.SENSOR_TYPE_ID_LINEAR_ACCELERATION, callback: Callback<LinearAccelerometerResponse>,    options?: Options): void--><!--Device-sensor-function on(type: SensorType.SENSOR_TYPE_ID_LINEAR_ACCELERATION, callback: Callback<LinearAccelerometerResponse>,    options?: Options): void-End-->
 
@@ -1964,7 +1964,7 @@ Subscribes to data changes of the pedometer sensor. This API uses an asynchronou
 
 **Substitutes:** [on](#onsensoridpedometer)(type: SensorId.PEDOMETER, callback: Callback&lt;PedometerResponse&gt;, options?: Options)
 
-**Required permissions:** ohos.permission.ACTIVITY_MOTION
+**Required permissions:** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 <!--Device-sensor-function on(type: SensorType.SENSOR_TYPE_ID_PEDOMETER, callback: Callback<PedometerResponse>,    options?: Options): void--><!--Device-sensor-function on(type: SensorType.SENSOR_TYPE_ID_PEDOMETER, callback: Callback<PedometerResponse>,    options?: Options): void-End-->
 
@@ -2012,7 +2012,7 @@ Subscribes to data changes of the pedometer detection sensor. This API uses an a
 
 **Substitutes:** [on](#onsensoridpedometer_detection)(type: SensorId.PEDOMETER_DETECTION, callback: Callback&lt;PedometerDetectionResponse&gt;, options?: Options)
 
-**Required permissions:** ohos.permission.ACTIVITY_MOTION
+**Required permissions:** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 <!--Device-sensor-function on(type: SensorType.SENSOR_TYPE_ID_PEDOMETER_DETECTION, callback: Callback<PedometerDetectionResponse>,    options?: Options): void--><!--Device-sensor-function on(type: SensorType.SENSOR_TYPE_ID_PEDOMETER_DETECTION, callback: Callback<PedometerDetectionResponse>,    options?: Options): void-End-->
 

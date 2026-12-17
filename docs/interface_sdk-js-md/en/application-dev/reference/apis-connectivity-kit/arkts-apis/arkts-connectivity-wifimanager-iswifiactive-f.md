@@ -18,7 +18,7 @@ Query the Wi-Fi status
 
 **Required permissions:** 
 - API version 13 and later: N/A
-- API versions 9 to 12: ohos.permission.GET_WIFI_INFO
+- API versions 9 to 12: [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 

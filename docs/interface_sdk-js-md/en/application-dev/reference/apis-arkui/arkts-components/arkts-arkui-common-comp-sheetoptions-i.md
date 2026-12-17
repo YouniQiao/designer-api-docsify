@@ -536,7 +536,7 @@ Default value: SheetMode.OVERLAY
 
 1. During the display of the sheet, the mode attribute does not support dynamic switching. The display layers of the two modes are completely different, and the same sheet cannot be transformed from one layer to another during display. It is recommended to fix the mode value based on the requirement.
 
-  2. When SheetMode.EMBEDDED is set, setting the UIContext attribute is not supported, because the display layer effects of the two conflict with each other.
+ 2. When SheetMode.EMBEDDED is set, setting the UIContext attribute is not supported, because the display layer effects of the two conflict with each other.
 3. When a sheet is started using [openBindSheet](../arkts-apis/arkts-arkui-arkui-uicontext-uicontext-c.md#openbindsheet), if no valid targetId is passed, setting SheetMode.EMBEDDED is not supported, and the default is SheetMode.OVERLAY.
 
 **Type:** [SheetMode](arkts-arkui-common-comp-sheetmode-e.md)
@@ -960,6 +960,12 @@ It is recommended to use this in the [secondary confirmation](../../../ui/arkts-
 
 **Type:** (sheetDismiss: SheetDismiss) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| sheetDismiss | [SheetDismiss](arkts-arkui-common-comp-sheetdismiss-i.md) | Yes |  |
+
 **Since:** 11
 
 **Model restriction:** This API can be used only in the stage model.
@@ -1094,10 +1100,10 @@ The full-screen modal style (CONTENT_COVER) does not support displaying the titl
 titleBarHoverMode?: SheetTitleBarHoverMode
 ```
 
-Title bar hover mode.  
-- STANDARD: The title bar and content are arranged vertically without overlapping.  
-- STACK: The title bar overlays on top of the content. Developers need to add padding to avoid occlusion.  
-- SAFE_AREA_PADDING: The title bar is placed in the safe area padding region. The content expands  
+Title bar hover mode. 
+- STANDARD: The title bar and content are arranged vertically without overlapping. 
+- STACK: The title bar overlays on top of the content. Developers need to add padding to avoid occlusion. 
+- SAFE_AREA_PADDING: The title bar is placed in the safe area padding region. The content expands 
 into the safe area, and the scroll content is clipped to the safe area. The default value is **SheetTitleBarHoverMode.STANDARD**. After [BIND_SHEET_EXPAND_SAFE_AREA](../arkts-apis/arkts-arkui-immersivestrategy-e.md#bind_sheet_expand_safe_area) is successfully set via [applyDefaultImmersiveStrategy](../arkts-apis/arkts-arkui-arkui-uicontext-uicontext-c.md#applydefaultimmersivestrategy), the default value is **SheetTitleBarHoverMode.SAFE_AREA_PADDING**.
 
 **Type:** [SheetTitleBarHoverMode](arkts-arkui-common-comp-sheettitlebarhovermode-e.md)

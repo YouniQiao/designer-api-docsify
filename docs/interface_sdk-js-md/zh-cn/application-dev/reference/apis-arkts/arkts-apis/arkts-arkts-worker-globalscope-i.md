@@ -48,6 +48,12 @@ Worker在执行过程中发生异常被调用的回调函数，该回调函数�
 
 **类型：** (ev: ErrorEvent) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| ev | [ErrorEvent](arkts-arkts-worker-errorevent-i.md) | 是 |  |
+
 **起始版本：** 9
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。

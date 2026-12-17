@@ -16,7 +16,7 @@ Obtains the resource information based on the given file path and resource flags
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.GET_BUNDLE_RESOURCES
+**Required permissions:** [ohos.permission.GET_BUNDLE_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_bundle_resources)
 
 **Model restriction:** This API can be used only in the stage model.
 

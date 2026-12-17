@@ -42,7 +42,7 @@ lg?: number
 
 Number of grid columns of the grid container on a large-width device. The value is a positive integer.
 
-- Before API version 20: the default value is **12**.  
+- Before API version 20: the default value is **12**. 
 - Since API version 20: the default value is **12**.
 
 If an invalid value is set, the default value is used.
@@ -67,7 +67,7 @@ md?: number
 
 Number of grid columns of the grid container on a medium-width device. The value is a positive integer.
 
-- Before API version 20: the default value is **12**.  
+- Before API version 20: the default value is **12**. 
 - Since API version 20: the default value is **8**.
 
 If an invalid value is set, the default value is used.
@@ -92,7 +92,7 @@ sm?: number
 
 Number of grid columns of the grid container on a small-width device. The value is a positive integer.
 
-- Before API version 20: the default value is **12**.  
+- Before API version 20: the default value is **12**. 
 - Since API version 20: the default value is **4**.
 
 If an invalid value is set, the default value is used.
@@ -117,7 +117,7 @@ xl?: number
 
 Number of grid columns of the grid container on an extra-large-width device. The value is a positive integer.
 
-- Before API version 20: the default value is **12**.  
+- Before API version 20: the default value is **12**. 
 - Since API version 20: the default value is **12**.
 
 If an invalid value is set, the default value is used.
@@ -142,7 +142,7 @@ xs?: number
 
 Number of grid columns of the grid container on a minimum-width device. The value is a positive integer.
 
-- Before API version 20: the default value is **12**.  
+- Before API version 20: the default value is **12**. 
 - Since API version 20: the default value is **2**.
 
 If an invalid value is set, the default value is used.
@@ -167,7 +167,7 @@ xxl?: number
 
 Number of grid columns of the grid container on an extra-extra-large-width device. The value is a positive integer.
 
-- Before API version 20: the default value is **12**.  
+- Before API version 20: the default value is **12**. 
 - Since API version 20: the default value is **12**.
 
 If an invalid value is set, the default value is used.

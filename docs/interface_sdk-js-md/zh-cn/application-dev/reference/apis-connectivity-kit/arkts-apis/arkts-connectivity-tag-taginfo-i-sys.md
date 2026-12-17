@@ -32,7 +32,7 @@ extrasData: PacMap[]
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.NFC_TAG
+**需要权限：** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 <!--Device-TagInfo-extrasData: PacMap[]--><!--Device-TagInfo-extrasData: PacMap[]-End-->
 
@@ -54,7 +54,7 @@ NFC服务进程的远端对象，用于客户端和服务之间的接口通信�
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.NFC_TAG
+**需要权限：** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 <!--Device-TagInfo-remoteTagService: rpc.RemoteObject--><!--Device-TagInfo-remoteTagService: rpc.RemoteObject-End-->
 
@@ -76,7 +76,7 @@ tagRfDiscId: number
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.NFC_TAG
+**需要权限：** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 <!--Device-TagInfo-tagRfDiscId: int--><!--Device-TagInfo-tagRfDiscId: int-End-->
 

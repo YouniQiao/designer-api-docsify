@@ -1,16 +1,16 @@
 # @ohos.atomicservice.AtomicServiceNavigation(This section describes the interfaces used by AtomicServiceNavigation)
 
-## 子组件
-
-可以包含子组件。
-
-从API version 10开始，推荐使用[NavPathStack](../arkts-components/arkts-arkui-navigation-comp-navpathstack-c.md)进行页面路由。
-
 ## 导入模块
 
 ```TypeScript
 import { AtomicServiceNavigation, NavDestinationBuilder, MixMode, GradientAlpha, BackgroundTheme, TitleBarType, SideBarOptions, TitleOptions, GradientBackground } from '@kit.ArkUI';
 ```
+
+## 子组件
+
+可以包含子组件。
+
+从API version 10开始，推荐使用[NavPathStack](../arkts-components/arkts-arkui-navigation-comp-navpathstack-c.md)进行页面路由。
 
 ## 汇总
 

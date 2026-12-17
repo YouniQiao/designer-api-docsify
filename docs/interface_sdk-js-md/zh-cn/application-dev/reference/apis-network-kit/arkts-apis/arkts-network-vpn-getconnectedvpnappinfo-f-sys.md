@@ -16,7 +16,7 @@ function getConnectedVpnAppInfo(): Promise<Array<string>>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.MANAGE_VPN
+**需要权限：** [ohos.permission.MANAGE_VPN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_vpn)
 
 <!--Device-vpn-function getConnectedVpnAppInfo(): Promise<Array<string>>--><!--Device-vpn-function getConnectedVpnAppInfo(): Promise<Array<string>>-End-->
 

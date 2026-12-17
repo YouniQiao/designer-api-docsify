@@ -20,7 +20,7 @@ Obtains the Bluetooth local name of a device.
 
 **Substitutes:** [getLocalName](arkts-connectivity-bluetoothmanager-getlocalname-f.md)
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-bluetooth-function getLocalName(): string--><!--Device-bluetooth-function getLocalName(): string-End-->
 

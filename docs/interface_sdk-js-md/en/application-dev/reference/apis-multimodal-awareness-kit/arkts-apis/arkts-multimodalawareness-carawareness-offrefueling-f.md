@@ -16,7 +16,7 @@ Unsubscribes from the refueling status result.
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.vehicle.MMA_ENERGYREFILL
+**Required permissions:** [ohos.permission.vehicle.MMA_ENERGYREFILL](../../../security/AccessToken/restricted-permissions.md#ohospermissionvehiclemma_energyrefill)
 
 **Model restriction:** This API can be used only in the stage model.
 

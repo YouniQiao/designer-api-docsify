@@ -14,15 +14,15 @@ The **ChipGroup** component provides chip group capabilities, supporting single-
  > events may fail to take effect or behave as intended. For this reason, avoid using universal attributes and events
  > with the **ChipGroup** component.
 
-## Child Components
-
-None
-
 ## Modules to Import
 
 ```TypeScript
 import { IconOptions, LabelOptions as ChipItemLabelOptions, ChipGroupItemOptions, ChipItemStyle, ChipGroupSpaceOptions, IconItemOptions, IconGroupSuffix, ChipGroup, SuffixImageIconOptions, SymbolItemOptions } from '@kit.ArkUI';
 ```
+
+## Child Components
+
+None
 
 ## Summary
 

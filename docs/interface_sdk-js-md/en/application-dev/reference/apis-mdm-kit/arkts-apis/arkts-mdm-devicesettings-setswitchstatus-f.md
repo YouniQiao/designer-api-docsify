@@ -16,7 +16,7 @@ Sets the state of a switch. This API can enable or disable NearLink, Bluetooth, 
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_SETTINGS or ohos.permission.PERSONAL_MANAGE_RESTRICTIONS
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_SETTINGS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_settings) or [ohos.permission.PERSONAL_MANAGE_RESTRICTIONS](../../../security/AccessToken/restricted-permissions.md#ohospermissionpersonal_manage_restrictions)
 
 **Model restriction:** This API can be used only in the stage model.
 

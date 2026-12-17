@@ -78,6 +78,8 @@ The default value is **false**.
 
 **Since:** 14
 
+**Decorator:** @Link
+
 **Model restriction:** This API can be used only in the stage model.
 
 **Atomic service API:** This API can be used in atomic services since API version 14.

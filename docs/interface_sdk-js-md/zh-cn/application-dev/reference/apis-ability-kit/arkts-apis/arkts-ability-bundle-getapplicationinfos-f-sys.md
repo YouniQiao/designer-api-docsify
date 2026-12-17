@@ -12,7 +12,6 @@ import { bundle } from '@kit.AbilityKit';
 function getApplicationInfos(bundleFlags: number, userId: number, callback: AsyncCallback<Array<ApplicationInfo>>): void
 ```
 
-
 > **说明：** 
 > 
 > 跨用户查询时还需要 ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS。
@@ -23,7 +22,7 @@ function getApplicationInfos(bundleFlags: number, userId: number, callback: Asyn
 
 **替代接口：** [getAllApplicationInfo](arkts-ability-bundlemanager-getallapplicationinfo-f-sys.md)
 
-**需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
+**需要权限：** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged)
 
 <!--Device-bundle-function getApplicationInfos(bundleFlags: number, userId: number, callback: AsyncCallback<Array<ApplicationInfo>>): void--><!--Device-bundle-function getApplicationInfos(bundleFlags: number, userId: number, callback: AsyncCallback<Array<ApplicationInfo>>): void-End-->
 
@@ -72,7 +71,7 @@ function getApplicationInfos(bundleFlags: number, callback: AsyncCallback<Array<
 
 **替代接口：** [getAllApplicationInfo](arkts-ability-bundlemanager-getallapplicationinfo-f-sys.md)
 
-**需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
+**需要权限：** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged)
 
 <!--Device-bundle-function getApplicationInfos(bundleFlags: number, callback: AsyncCallback<Array<ApplicationInfo>>): void--><!--Device-bundle-function getApplicationInfos(bundleFlags: number, callback: AsyncCallback<Array<ApplicationInfo>>): void-End-->
 
@@ -113,7 +112,6 @@ bundle.getApplicationInfos(bundleFlags, (err, data) => {
 function getApplicationInfos(bundleFlags: number, userId?: number): Promise<Array<ApplicationInfo>>
 ```
 
-
 > **说明：** 
 > 
 > 跨用户查询时还需要 ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS。
@@ -124,7 +122,7 @@ function getApplicationInfos(bundleFlags: number, userId?: number): Promise<Arra
 
 **替代接口：** [getAllApplicationInfo](arkts-ability-bundlemanager-getallapplicationinfo-f-sys.md)
 
-**需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
+**需要权限：** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged)
 
 <!--Device-bundle-function getApplicationInfos(bundleFlags: number, userId?: number): Promise<Array<ApplicationInfo>>--><!--Device-bundle-function getApplicationInfos(bundleFlags: number, userId?: number): Promise<Array<ApplicationInfo>>-End-->
 

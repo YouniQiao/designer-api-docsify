@@ -26,7 +26,7 @@ badgeNumberEnabled?: boolean
 
 Whether to enable the numeric display of the [notification badge](../../../notification/notification-glossary.md#notification-badge).
 
-- **true**: enabled.  
+- **true**: enabled. 
 - **false**: disabled.
 
 **Type:** boolean
@@ -47,7 +47,7 @@ bannerEnabled?: boolean
 
 Whether to enable the banner notification.
 
-- **true**: enable.  
+- **true**: enable. 
 - **false**: disable.
 
 **Type:** boolean
@@ -68,7 +68,7 @@ lockScreenEnabled?: boolean
 
 Whether to enable the lock screen notification.
 
-- **true**: enable.  
+- **true**: enable. 
 - **false**: disable.
 
 **Type:** boolean
@@ -89,7 +89,7 @@ notificationEnabled?: boolean
 
 Whether to enable the application notification.
 
-- **true**: enable.  
+- **true**: enable. 
 - **false**: disable.
 
 **Type:** boolean
@@ -110,7 +110,7 @@ soundEnabled: boolean
 
 Whether to enable the sound.
 
-- **true**: enable.  
+- **true**: enable. 
 - **false**: disable.
 
 **Type:** boolean
@@ -129,7 +129,7 @@ vibrationEnabled: boolean
 
 Whether to enable vibration.
 
-- **true**: enable.  
+- **true**: enable. 
 - **false**: disable.
 
 **Type:** boolean

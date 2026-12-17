@@ -18,7 +18,7 @@ Unsubscribe location changed. You are advised to use the [offLocationChange](ark
 
 **Required permissions:** 
 - API version 25 and later: N/A
-- API versions 9 to 24: ohos.permission.APPROXIMATELY_LOCATION
+- API versions 9 to 24: [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -77,7 +77,7 @@ Unsubscribe continuous location error changed.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.APPROXIMATELY_LOCATION
+**Required permissions:** [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -174,7 +174,7 @@ Unsubscribe to cache GNSS locations update messages.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.APPROXIMATELY_LOCATION
+**Required permissions:** [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-geoLocationManager-function off(type: 'cachedGnssLocationsChange', callback?: Callback<Array<Location>>): void--><!--Device-geoLocationManager-function off(type: 'cachedGnssLocationsChange', callback?: Callback<Array<Location>>): void-End-->
 
@@ -229,7 +229,7 @@ Unsubscribe satellite status changed.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.APPROXIMATELY_LOCATION
+**Required permissions:** [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-geoLocationManager-function off(type: 'satelliteStatusChange', callback?: Callback<SatelliteStatusInfo>): void--><!--Device-geoLocationManager-function off(type: 'satelliteStatusChange', callback?: Callback<SatelliteStatusInfo>): void-End-->
 
@@ -279,7 +279,7 @@ Unsubscribe nmea message changed.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.LOCATION and ohos.permission.APPROXIMATELY_LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-geoLocationManager-function off(type: 'nmeaMessage', callback?: Callback<string>): void--><!--Device-geoLocationManager-function off(type: 'nmeaMessage', callback?: Callback<string>): void-End-->
 
@@ -332,7 +332,7 @@ Remove a geofence and unsubscribe geofence status changed.
 
 **Required permissions:** 
 - API version 25 and later: N/A
-- API versions 9 to 24: ohos.permission.APPROXIMATELY_LOCATION
+- API versions 9 to 24: [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-geoLocationManager-function off(type: 'gnssFenceStatusChange', request: GeofenceRequest, want: WantAgent): void--><!--Device-geoLocationManager-function off(type: 'gnssFenceStatusChange', request: GeofenceRequest, want: WantAgent): void-End-->
 
@@ -351,7 +351,7 @@ Remove a geofence and unsubscribe geofence status changed.
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API.<br>**Applicable version:** 9 - 24 |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Failed to call ${geoLocationManager.off('gnssFenceStatusChange')} due to limited device capabilities. |
 | [3301000](../errorcode-geoLocationManager.md#3301000-location-service-unavailable) | The location service is unavailable. |
 | [3301100](../errorcode-geoLocationManager.md#3301100-positioning-failed-because-the-location-switch-is-turned-off) | The location switch is off. |
@@ -450,7 +450,7 @@ Stop bluetooth scanning and unregister to listen to bluetooth scanning result ch
 
 **Since:** 16
 
-**Required permissions:** ohos.permission.LOCATION and ohos.permission.APPROXIMATELY_LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-geoLocationManager-function off(type: 'bluetoothScanResultChange', callback?: Callback<BluetoothScanResult>): void--><!--Device-geoLocationManager-function off(type: 'bluetoothScanResultChange', callback?: Callback<BluetoothScanResult>): void-End-->
 

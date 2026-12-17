@@ -16,7 +16,7 @@ function onPublishFormCrossBundleControl(callback: formInfo.PublishFormCrossBund
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.PUBLISH_FORM_CROSS_BUNDLE_CONTROL
+**需要权限：** [ohos.permission.PUBLISH_FORM_CROSS_BUNDLE_CONTROL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpublish_form_cross_bundle_control)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

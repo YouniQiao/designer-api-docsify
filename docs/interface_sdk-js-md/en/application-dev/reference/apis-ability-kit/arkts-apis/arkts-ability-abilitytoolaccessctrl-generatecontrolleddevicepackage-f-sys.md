@@ -16,7 +16,7 @@ Generate the authorization package of the controlled device. Generate a remote a
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.QUERY_TOOL_PERMISSIONS
+**Required permissions:** [ohos.permission.QUERY_TOOL_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionquery_tool_permissions)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 

@@ -16,7 +16,7 @@ Obtain the IPv6 information of the Wi-Fi connection. The IPv6 information includ
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.GET_WIFI_INFO
+**Required permissions:** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifiManager-function getIpv6Info(): Ipv6Info--><!--Device-wifiManager-function getIpv6Info(): Ipv6Info-End-->
 

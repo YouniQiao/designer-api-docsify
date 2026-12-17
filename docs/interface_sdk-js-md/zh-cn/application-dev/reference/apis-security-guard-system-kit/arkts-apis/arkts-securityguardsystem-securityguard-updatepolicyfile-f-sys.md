@@ -16,7 +16,7 @@ Update the policy file.
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.MANAGE_SECURITY_GUARD_CONFIG
+**需要权限：** [ohos.permission.MANAGE_SECURITY_GUARD_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_security_guard_config)
 
 <!--Device-securityGuard-function updatePolicyFile(policyFile: PolicyFile): Promise<void>--><!--Device-securityGuard-function updatePolicyFile(policyFile: PolicyFile): Promise<void>-End-->
 
@@ -42,4 +42,4 @@ Update the policy file.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | check permission fail. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | non-system application uses the system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | invalid parameters. Possible causes:     1. Mandatory parameters are left unspecified.     2. Incorrect parameter types.     3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | invalid parameters. Possible causes:  1. Mandatory parameters are left unspecified.  2. Incorrect parameter types.  3. Parameter verification failed. |

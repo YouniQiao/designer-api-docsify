@@ -12,7 +12,7 @@ export interface GetLocationOption
 
 **替代接口：** [CurrentLocationRequest](arkts-location-geolocationmanager-currentlocationrequest-i.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-unnamed-export interface GetLocationOption--><!--Device-unnamed-export interface GetLocationOption-End-->
 
@@ -76,6 +76,13 @@ fail?: (data: string, code: number) => void
 
 **类型：** (data: string, code: number) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | string | 是 |  |
+| code | number | 是 |  |
+
 **起始版本：** 3
 
 **废弃版本：** 9
@@ -97,6 +104,12 @@ success?: (data: GeolocationResponse) => void
 接口调用成功的回调函数。
 
 **类型：** (data: GeolocationResponse) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [GeolocationResponse](arkts-location-system-geolocation-geolocationresponse-i.md) | 是 |  |
 
 **起始版本：** 3
 

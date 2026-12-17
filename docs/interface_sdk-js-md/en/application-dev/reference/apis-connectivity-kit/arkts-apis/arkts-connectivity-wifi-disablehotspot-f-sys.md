@@ -22,7 +22,7 @@ Disables a Wi-Fi hotspot.
 
 **Substitutes:** [disableHotspot](arkts-connectivity-wifimanager-disablehotspot-f-sys.md)
 
-**Required permissions:** ohos.permission.MANAGE_WIFI_HOTSPOT
+**Required permissions:** [ohos.permission.MANAGE_WIFI_HOTSPOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_hotspot)
 
 <!--Device-wifi-function disableHotspot(): boolean--><!--Device-wifi-function disableHotspot(): boolean-End-->
 

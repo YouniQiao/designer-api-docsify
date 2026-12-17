@@ -16,7 +16,7 @@ The screen lock app sends the event to the screen lock service.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.ACCESS_SCREEN_LOCK_INNER
+**Required permissions:** [ohos.permission.ACCESS_SCREEN_LOCK_INNER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_screen_lock_inner)
 
 <!--Device-screenLock-function sendScreenLockEvent(event: String, parameter: int, callback: AsyncCallback<boolean>): void--><!--Device-screenLock-function sendScreenLockEvent(event: String, parameter: int, callback: AsyncCallback<boolean>): void-End-->
 
@@ -69,7 +69,7 @@ The screen lock app sends the event to the screen lock service.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.ACCESS_SCREEN_LOCK_INNER
+**Required permissions:** [ohos.permission.ACCESS_SCREEN_LOCK_INNER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_screen_lock_inner)
 
 <!--Device-screenLock-function sendScreenLockEvent(event: String, parameter: int): Promise<boolean>--><!--Device-screenLock-function sendScreenLockEvent(event: String, parameter: int): Promise<boolean>-End-->
 

@@ -16,7 +16,7 @@ function getConnectionPropertiesSync(netHandle: NetHandle): ConnectionProperties
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.GET_NETWORK_INFO
+**需要权限：** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 <!--Device-connection-function getConnectionPropertiesSync(netHandle: NetHandle): ConnectionProperties--><!--Device-connection-function getConnectionPropertiesSync(netHandle: NetHandle): ConnectionProperties-End-->
 

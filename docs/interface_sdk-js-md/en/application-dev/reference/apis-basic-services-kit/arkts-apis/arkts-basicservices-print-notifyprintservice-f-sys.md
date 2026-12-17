@@ -17,7 +17,7 @@ Notifies the print service that the print preview page is closed. This API uses 
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.MANAGE_PRINT_JOB
+**Required permissions:** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job)
 
 <!--Device-print-function notifyPrintService(jobId: string, type: 'spooler_closed_for_cancelled' | 'spooler_closed_for_started',    callback: AsyncCallback<void>): void--><!--Device-print-function notifyPrintService(jobId: string, type: 'spooler_closed_for_cancelled' | 'spooler_closed_for_started',    callback: AsyncCallback<void>): void-End-->
 
@@ -72,7 +72,7 @@ Notifies the print service that the print preview page is closed. This API uses 
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.MANAGE_PRINT_JOB
+**Required permissions:** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job)
 
 <!--Device-print-function notifyPrintService(jobId: string,    type: 'spooler_closed_for_cancelled' | 'spooler_closed_for_started'): Promise<void>--><!--Device-print-function notifyPrintService(jobId: string,    type: 'spooler_closed_for_cancelled' | 'spooler_closed_for_started'): Promise<void>-End-->
 

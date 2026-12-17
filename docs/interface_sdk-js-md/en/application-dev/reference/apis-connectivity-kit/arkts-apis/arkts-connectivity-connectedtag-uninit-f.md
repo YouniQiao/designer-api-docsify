@@ -25,7 +25,7 @@ Uninitializes the active tag resources.
 
 **Substitutes:** [uninitialize](arkts-connectivity-connectedtag-uninitialize-f.md)
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 <!--Device-connectedTag-function uninit(): boolean--><!--Device-connectedTag-function uninit(): boolean-End-->
 

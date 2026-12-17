@@ -16,7 +16,7 @@ function onActiveSessionChanged(callback: Callback<Array<AVSessionDescriptor>>):
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.MANAGE_MEDIA_RESOURCES
+**需要权限：** [ohos.permission.MANAGE_MEDIA_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_media_resources)
 
 <!--Device-avSession-function onActiveSessionChanged(callback: Callback<Array<AVSessionDescriptor>>): void--><!--Device-avSession-function onActiveSessionChanged(callback: Callback<Array<AVSessionDescriptor>>): void-End-->
 

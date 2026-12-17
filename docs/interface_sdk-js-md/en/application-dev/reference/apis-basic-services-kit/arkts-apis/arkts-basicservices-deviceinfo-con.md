@@ -260,7 +260,7 @@ Example: 2502EM400567
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.ACCESS_DISK_PHY_INFO
+**Required permissions:** [ohos.permission.ACCESS_DISK_PHY_INFO](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_disk_phy_info)
 
 <!--Device-deviceInfo-const diskSN: string--><!--Device-deviceInfo-const diskSN: string-End-->
 
@@ -604,10 +604,10 @@ const osReleaseType: string
 
 OS release type. The options are as follows:
 
-- **Canary**: Preliminary release open only to specific developers. This release does not promise API stability  
-and may require tolerance of instability.  
-- **Beta**: Release open to all developers. This release does not promise API stability and may require tolerance  
-of instability.  
+- **Canary**: Preliminary release open only to specific developers. This release does not promise API stability 
+and may require tolerance of instability. 
+- **Beta**: Release open to all developers. This release does not promise API stability and may require tolerance 
+of instability. 
 - **Release**: Official release open to all developers. This release promises that all APIs are stable.
 
 Example: <!--RP9-->Canary/Beta/Release<!--RP9End-->
@@ -818,7 +818,7 @@ Example: The serial number varies with the device.
 
 **Since:** 6
 
-**Required permissions:** ohos.permission.sec.ACCESS_UDID
+**Required permissions:** [ohos.permission.sec.ACCESS_UDID](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionsecaccess_udid)
 
 <!--Device-deviceInfo-const serial: string--><!--Device-deviceInfo-const serial: string-End-->
 
@@ -862,7 +862,7 @@ Example: 9D6AABD147XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXE5536412
 
 **Since:** 7
 
-**Required permissions:** ohos.permission.sec.ACCESS_UDID
+**Required permissions:** [ohos.permission.sec.ACCESS_UDID](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionsecaccess_udid)
 
 <!--Device-deviceInfo-const udid: string--><!--Device-deviceInfo-const udid: string-End-->
 

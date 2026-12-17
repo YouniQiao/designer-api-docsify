@@ -22,7 +22,7 @@ import { call } from '@kit.TelephonyKit';
 
 | Name | Description |
 | --- | --- |
-| [answerCall](arkts-telephony-call-answercall-f.md#answercall-3) | Answers a call. This API uses an asynchronous callback to return the result. |
+| [answerCall](arkts-telephony-call-answercall-f.md#answercall-1) | Answers a call. This API uses an asynchronous callback to return the result. |
 | [formatPhoneNumber](arkts-telephony-call-formatphonenumber-f.md#formatphonenumber-1) | Formats a phone number based on specified formatting options. This API uses an asynchronous callback to return the result. |
 | [formatPhoneNumber](arkts-telephony-call-formatphonenumber-f.md#formatphonenumber-2) | Formats a phone number based on specified formatting options. This API uses a promise to return the result. |
 | [formatPhoneNumber](arkts-telephony-call-formatphonenumber-f.md#formatphonenumber-3) | Formats a phone number. This API uses an asynchronous callback to return the result. |
@@ -32,7 +32,7 @@ import { call } from '@kit.TelephonyKit';
 | [getCallState](arkts-telephony-call-getcallstate-f.md#getcallstate-2) | Obtains the call status. This API uses a promise to return the result. |
 | [getCallStateSync](arkts-telephony-call-getcallstatesync-f.md#getcallstatesync-1) | Obtains the call status. |
 | [getCallTransferInfo](arkts-telephony-call-getcalltransferinfo-f.md#getcalltransferinfo-1) | Obtains call transfer information with the phone number. This API uses a promise to return the result. |
-| [hangUpCall](arkts-telephony-call-hangupcall-f.md#hangupcall-3) | Ends a call. This API uses an asynchronous callback to return the result. |
+| [hangUpCall](arkts-telephony-call-hangupcall-f.md#hangupcall-1) | Ends a call. This API uses an asynchronous callback to return the result. |
 | [hasCall](arkts-telephony-call-hascall-f.md#hascall-1) | Checks whether a call is in progress. This API uses an asynchronous callback to return the result. |
 | [hasCall](arkts-telephony-call-hascall-f.md#hascall-2) | Checks whether a call is in progress. This API uses a promise to return the result. |
 | [hasCallSync](arkts-telephony-call-hascallsync-f.md#hascallsync-1) | Checks whether a call is in progress. |
@@ -46,7 +46,7 @@ import { call } from '@kit.TelephonyKit';
 | [makeCall](arkts-telephony-call-makecall-f.md#makecall-4) | Launches the call screen and displays the dialed number. This API uses a promise to return the result. You need to declare the **ohos.permission.START_ABILITIES_FROM_BACKGROUND** permission if you want to call the API in the background. |
 | [makeCallWithToken](arkts-telephony-call-makecallwithtoken-f.md#makecallwithtoken-1) | Go to the dial screen and the called number is displayed.The authentication challenge value is returned. |
 | [makeDirectCall](arkts-telephony-call-makedirectcall-f.md#makedirectcall-1) | Application make calls with one tap. |
-| [rejectCall](arkts-telephony-call-rejectcall-f.md#rejectcall-4) | Rejects a call. This API uses an asynchronous callback to return the result. |
+| [rejectCall](arkts-telephony-call-rejectcall-f.md#rejectcall-1) | Rejects a call. This API uses an asynchronous callback to return the result. |
 | [dial](arkts-telephony-call-dial-f.md#dial-1) | Initiates a call. You can set call options as needed. This API uses an asynchronous callback to return the result. |
 | [dial](arkts-telephony-call-dial-f.md#dial-2) | Initiates a call. You can set call options as needed. This API uses a promise to return the result. |
 | [dial](arkts-telephony-call-dial-f.md#dial-3) | Initiates a call. This API uses an asynchronous callback to return the result. |
@@ -58,8 +58,8 @@ import { call } from '@kit.TelephonyKit';
 | --- | --- |
 | [answerCall](arkts-telephony-call-answercall-f-sys.md#answercall-1) | Answers a call. This API uses an asynchronous callback to return the result. |
 | [answerCall](arkts-telephony-call-answercall-f-sys.md#answercall-2) | Answers a call. This API uses a promise to return the result. |
-| [answerCall](arkts-telephony-call-answercall-f-sys.md#answercall-4) | Answers a call. This API uses a promise to return the result. |
-| [answerCall](arkts-telephony-call-answercall-f-sys.md#answercall-5) | Answers the incoming rtt |
+| [answerCall](arkts-telephony-call-answercall-f-sys.md#answercall-3) | Answers a call. This API uses a promise to return the result. |
+| [answerCall](arkts-telephony-call-answercall-f-sys.md#answercall-4) | Answers the incoming rtt |
 | [cancelCallUpgrade](arkts-telephony-call-cancelcallupgrade-f-sys.md#cancelcallupgrade-1) | Cancels the upgrade of a video call. This API uses a promise to return the result. |
 | [cancelMuted](arkts-telephony-call-cancelmuted-f-sys.md#cancelmuted-1) | Cancels call muting. This API uses an asynchronous callback to return the result. |
 | [cancelMuted](arkts-telephony-call-cancelmuted-f-sys.md#cancelmuted-2) | Cancels call muting. This API uses a promise to return the result. |
@@ -81,8 +81,8 @@ import { call } from '@kit.TelephonyKit';
 | [getCallIdListForConference](arkts-telephony-call-getcallidlistforconference-f-sys.md#getcallidlistforconference-2) | Obtains the list of call IDs in a conference. This API uses a promise to return the result. |
 | [getCallRestrictionStatus](arkts-telephony-call-getcallrestrictionstatus-f-sys.md#getcallrestrictionstatus-1) | Obtains the call restriction status. This API uses an asynchronous callback to return the result. |
 | [getCallRestrictionStatus](arkts-telephony-call-getcallrestrictionstatus-f-sys.md#getcallrestrictionstatus-2) | Obtains the call restriction status. This API uses a promise to return the result. |
-| [getCallTransferInfo](arkts-telephony-call-getcalltransferinfo-f-sys.md#getcalltransferinfo-2) | Obtains call transfer information. This API uses an asynchronous callback to return the result. |
-| [getCallTransferInfo](arkts-telephony-call-getcalltransferinfo-f-sys.md#getcalltransferinfo-3) | Obtains call transfer information. This API uses a promise to return the result. |
+| [getCallTransferInfo](arkts-telephony-call-getcalltransferinfo-f-sys.md#getcalltransferinfo-1) | Obtains call transfer information. This API uses an asynchronous callback to return the result. |
+| [getCallTransferInfo](arkts-telephony-call-getcalltransferinfo-f-sys.md#getcalltransferinfo-2) | Obtains call transfer information. This API uses a promise to return the result. |
 | [getCallWaitingStatus](arkts-telephony-call-getcallwaitingstatus-f-sys.md#getcallwaitingstatus-1) | Obtains the call waiting status. This API uses an asynchronous callback to return the result. |
 | [getCallWaitingStatus](arkts-telephony-call-getcallwaitingstatus-f-sys.md#getcallwaitingstatus-2) | Obtains the call waiting status. This API uses a promise to return the result. |
 | [getMainCallId](arkts-telephony-call-getmaincallid-f-sys.md#getmaincallid-1) | Obtains the main call ID. This API uses an asynchronous callback to return the result. |
@@ -144,7 +144,7 @@ import { call } from '@kit.TelephonyKit';
 | [rejectCall](arkts-telephony-call-rejectcall-f-sys.md#rejectcall-1) | Rejects a call. This API uses an asynchronous callback to return the result. |
 | [rejectCall](arkts-telephony-call-rejectcall-f-sys.md#rejectcall-2) | Rejects a call. This API uses a promise to return the result. |
 | [rejectCall](arkts-telephony-call-rejectcall-f-sys.md#rejectcall-3) | Rejects a call. This API uses an asynchronous callback to return the result. |
-| [rejectCall](arkts-telephony-call-rejectcall-f-sys.md#rejectcall-5) | Rejects a call. This API uses an asynchronous callback to return the result. |
+| [rejectCall](arkts-telephony-call-rejectcall-f-sys.md#rejectcall-4) | Rejects a call. This API uses an asynchronous callback to return the result. |
 | [removeMissedIncomingCallNotification](arkts-telephony-call-removemissedincomingcallnotification-f-sys.md#removemissedincomingcallnotification-1) | Removes missed call notifications. This API uses an asynchronous callback to return the result. |
 | [removeMissedIncomingCallNotification](arkts-telephony-call-removemissedincomingcallnotification-f-sys.md#removemissedincomingcallnotification-2) | Removes missed call notifications. This API uses a promise to return the result. |
 | [sendCallUiEvent](arkts-telephony-call-sendcalluievent-f-sys.md#sendcalluievent-1) | Sends a call UI event. This API uses a promise to return the result. |

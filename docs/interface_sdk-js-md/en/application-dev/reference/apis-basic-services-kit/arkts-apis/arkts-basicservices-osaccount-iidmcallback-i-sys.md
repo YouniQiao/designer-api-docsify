@@ -30,6 +30,14 @@ Called to acquire IDM information.
 
 **Type:** (module: number, acquire: number, extraInfo: Uint8Array) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| module | number | Yes |  |
+| acquire | number | Yes |  |
+| extraInfo | Uint8Array | Yes |  |
+
 **Since:** 8
 
 <!--Device-IIdmCallback-onAcquireInfo?: (module: int, acquire: int, extraInfo: Uint8Array) => void--><!--Device-IIdmCallback-onAcquireInfo?: (module: int, acquire: int, extraInfo: Uint8Array) => void-End-->
@@ -66,6 +74,13 @@ onResult: (result: number, extraInfo: RequestResult) => void
 Called to return the result code and request result information.
 
 **Type:** (result: number, extraInfo: RequestResult) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| result | number | Yes |  |
+| extraInfo | [RequestResult](arkts-basicservices-osaccount-requestresult-i-sys.md) | Yes |  |
 
 **Since:** 8
 

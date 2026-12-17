@@ -25,7 +25,7 @@ Reads a file text line by line synchronously. Only the files in UTF-8 format are
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | filePath | string | Yes | Application sandbox path of the file. |
-| options | [Options](arkts-corefile-file-fs-options-i.md) | No | Options. The options are as follows:<br>           - <b>encoding</b> (string): format of the string to be encoded. The default value is <b>'utf-8'</b>,   which is the only value supported. |
+| options | [Options](arkts-corefile-file-fs-options-i.md) | No | Options. The options are as follows:<br>   - <b>encoding</b> (string): format of the string to be encoded. The default value is <b>'utf-8'</b>,  which is the only value supported. |
 
 **Return value:**
 

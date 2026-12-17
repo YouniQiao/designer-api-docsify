@@ -20,7 +20,7 @@ function on(type: 'locationChange', request: LocationRequest, callback: Callback
 
 **替代接口：** locationChange
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function on(type: 'locationChange', request: LocationRequest, callback: Callback<Location>): void--><!--Device-geolocation-function on(type: 'locationChange', request: LocationRequest, callback: Callback<Location>): void-End-->
 
@@ -60,7 +60,7 @@ function on(type: 'locationServiceState', callback: Callback<boolean>): void
 
 **替代接口：** locationEnabledChange
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function on(type: 'locationServiceState', callback: Callback<boolean>): void--><!--Device-geolocation-function on(type: 'locationServiceState', callback: Callback<boolean>): void-End-->
 
@@ -98,7 +98,7 @@ function on(type: 'cachedGnssLocationsReporting', request: CachedGnssLocationsRe
 
 **替代接口：** cachedGnssLocationsChange
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function on(type: 'cachedGnssLocationsReporting', request: CachedGnssLocationsRequest, callback: Callback<Array<Location>>): void--><!--Device-geolocation-function on(type: 'cachedGnssLocationsReporting', request: CachedGnssLocationsRequest, callback: Callback<Array<Location>>): void-End-->
 
@@ -138,7 +138,7 @@ function on(type: 'gnssStatusChange', callback: Callback<SatelliteStatusInfo>): 
 
 **替代接口：** satelliteStatusChange
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function on(type: 'gnssStatusChange', callback: Callback<SatelliteStatusInfo>): void--><!--Device-geolocation-function on(type: 'gnssStatusChange', callback: Callback<SatelliteStatusInfo>): void-End-->
 
@@ -176,7 +176,7 @@ function on(type: 'nmeaMessageChange', callback: Callback<string>): void
 
 **替代接口：** nmeaMessage
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function on(type: 'nmeaMessageChange', callback: Callback<string>): void--><!--Device-geolocation-function on(type: 'nmeaMessageChange', callback: Callback<string>): void-End-->
 
@@ -214,7 +214,7 @@ function on(type: 'fenceStatusChange', request: GeofenceRequest, want: WantAgent
 
 **替代接口：** gnssFenceStatusChange
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function on(type: 'fenceStatusChange', request: GeofenceRequest, want: WantAgent): void--><!--Device-geolocation-function on(type: 'fenceStatusChange', request: GeofenceRequest, want: WantAgent): void-End-->
 

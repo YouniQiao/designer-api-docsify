@@ -16,7 +16,7 @@ function off(type: 'receiveData', channelId: number, callback?: Callback<DataInf
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESS_BLUETOOTH
+**需要权限：** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -80,7 +80,7 @@ function off(type: 'channelStateChange', channelId: number, callback?: Callback<
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESS_BLUETOOTH
+**需要权限：** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

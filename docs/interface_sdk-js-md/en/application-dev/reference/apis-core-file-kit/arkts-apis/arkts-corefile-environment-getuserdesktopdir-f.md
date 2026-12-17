@@ -18,7 +18,7 @@ Obtains the sandbox path of the pre-authorized **Desktop** directory.
 
 **Required permissions:** 
 - API version 12 and later: N/A
-- API version 11: ohos.permission.READ_WRITE_DESKTOP_DIRECTORY
+- API version 11: [ohos.permission.READ_WRITE_DESKTOP_DIRECTORY](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_write_desktop_directory)
 
 <!--Device-Environment-function getUserDesktopDir(): string--><!--Device-Environment-function getUserDesktopDir(): string-End-->
 

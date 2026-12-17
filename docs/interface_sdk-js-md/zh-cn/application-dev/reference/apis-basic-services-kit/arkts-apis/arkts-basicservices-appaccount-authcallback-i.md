@@ -60,6 +60,12 @@ onRequestRedirected: (request: Want) => void
 
 **类型：** (request: Want) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| request | [Want](../../apis-ability-kit/arkts-apis/arkts-ability-app-ability-want-want-c.md) | 是 |  |
+
 **起始版本：** 9
 
 <!--Device-AuthCallback-onRequestRedirected: (request: Want) => void--><!--Device-AuthCallback-onRequestRedirected: (request: Want) => void-End-->
@@ -107,6 +113,13 @@ onResult: (code: number, result?: AuthResult) => void
 通知请求结果。
 
 **类型：** (code: number, result?: AuthResult) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| code | number | 是 |  |
+| result | [AuthResult](arkts-basicservices-appaccount-authresult-i.md) | 否 |  |
 
 **起始版本：** 9
 

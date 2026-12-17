@@ -16,7 +16,7 @@ Triggers connection. If the peer device is abnormal, [onStatus](arkts-corefile-f
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-unnamed-declare function connectDfs(networkId: string, listeners: DfsListeners): Promise<void>--><!--Device-unnamed-declare function connectDfs(networkId: string, listeners: DfsListeners): Promise<void>-End-->
 

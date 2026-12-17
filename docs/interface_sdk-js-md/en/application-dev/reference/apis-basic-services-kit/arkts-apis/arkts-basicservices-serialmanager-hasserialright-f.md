@@ -14,7 +14,7 @@ function hasSerialRight(portId: number): boolean
 
 Checks whether the app has the permission to access the serial port device. When an app is restarted after exiting, permission needs to be requested again. Generally, this API is called to check the permission status before a serial port device is opened or a serial port operation is performed.
 
-**Prerequisites**  
+**Prerequisites** 
 - You have called getPortList to obtain the port number.
 
 **Since:** 19

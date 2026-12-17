@@ -16,7 +16,7 @@ Obtains information about all external storage volumes. This API uses a promise 
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.GET_STORAGE_VOLUME_INFO
+**Required permissions:** [ohos.permission.GET_STORAGE_VOLUME_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_storage_volume_info)
 
 **Model restriction:** This API can be used only in the stage model.
 

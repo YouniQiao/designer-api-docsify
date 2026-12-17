@@ -26,7 +26,7 @@ action: number
 
 Subscription type.
 
-**Note:**  Since API version 21, the value of this parameter can be **1** or **2**. The value **1** indicates subscription to only key press events, and the value **2** indicates subscription to both key press and release events.
+**Note:** Since API version 21, the value of this parameter can be **1** or **2**. The value **1** indicates subscription to only key press events, and the value **2** indicates subscription to both key press and release events.
 
 In API version 20 or earlier versions, the value of this parameter can only be set to **1**, indicating subscription to only key press events.
 

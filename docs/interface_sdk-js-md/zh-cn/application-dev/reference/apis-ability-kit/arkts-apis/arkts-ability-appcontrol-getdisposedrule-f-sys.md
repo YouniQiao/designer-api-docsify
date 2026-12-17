@@ -16,7 +16,7 @@ function getDisposedRule(appId: string, appIndex?: number): DisposedRule
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.MANAGE_DISPOSED_APP_STATUS 或 ohos.permission.GET_DISPOSED_APP_STATUS
+**需要权限：** [ohos.permission.MANAGE_DISPOSED_APP_STATUS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_disposed_app_status) 或 [ohos.permission.GET_DISPOSED_APP_STATUS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_disposed_app_status)
 
 <!--Device-appControl-function getDisposedRule(appId: string, appIndex?: int): DisposedRule--><!--Device-appControl-function getDisposedRule(appId: string, appIndex?: int): DisposedRule-End-->
 

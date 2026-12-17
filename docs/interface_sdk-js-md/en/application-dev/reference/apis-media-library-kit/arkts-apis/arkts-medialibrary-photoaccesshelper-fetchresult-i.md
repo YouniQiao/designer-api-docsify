@@ -38,7 +38,7 @@ Closes this FetchResult instance to invalidate it. After this instance is releas
 
 | Error Code ID | Error Message |
 | --- | --- |
-| 13900020 | Invalid argument. Possible causes:         1. Parameter count exceeds the limit. 2. The current object is invalid. |
+| 13900020 | Invalid argument. Possible causes:  1. Parameter count exceeds the limit. 2. The current object is invalid. |
 | 14000011 | MediaLibrary inner fail. Possible causes: <br>System internal error. Possible causes: (1) Database exception. (2) IPC timeout. Please retry and check logs. |
 
 **Examples**

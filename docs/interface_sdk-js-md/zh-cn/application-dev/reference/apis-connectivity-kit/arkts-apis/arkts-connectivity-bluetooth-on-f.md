@@ -22,7 +22,7 @@ function on(type: 'bluetoothDeviceFind', callback: Callback<Array<string>>): voi
 
 **替代接口：** bluetoothDeviceFind
 
-**需要权限：** ohos.permission.USE_BLUETOOTH
+**需要权限：** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-bluetooth-function on(type: 'bluetoothDeviceFind', callback: Callback<Array<string>>): void--><!--Device-bluetooth-function on(type: 'bluetoothDeviceFind', callback: Callback<Array<string>>): void-End-->
 
@@ -61,7 +61,7 @@ function on(type: 'bondStateChange', callback: Callback<BondStateParam>): void
 
 **替代接口：** bondStateChange
 
-**需要权限：** ohos.permission.USE_BLUETOOTH
+**需要权限：** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-bluetooth-function on(type: 'bondStateChange', callback: Callback<BondStateParam>): void--><!--Device-bluetooth-function on(type: 'bondStateChange', callback: Callback<BondStateParam>): void-End-->
 
@@ -100,7 +100,7 @@ function on(type: 'pinRequired', callback: Callback<PinRequiredParam>): void
 
 **替代接口：** pinRequired
 
-**需要权限：** ohos.permission.DISCOVER_BLUETOOTH
+**需要权限：** [ohos.permission.DISCOVER_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissiondiscover_bluetooth)
 
 <!--Device-bluetooth-function on(type: 'pinRequired', callback: Callback<PinRequiredParam>): void--><!--Device-bluetooth-function on(type: 'pinRequired', callback: Callback<PinRequiredParam>): void-End-->
 
@@ -139,7 +139,7 @@ function on(type: 'stateChange', callback: Callback<BluetoothState>): void
 
 **替代接口：** stateChange
 
-**需要权限：** ohos.permission.USE_BLUETOOTH
+**需要权限：** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-bluetooth-function on(type: 'stateChange', callback: Callback<BluetoothState>): void--><!--Device-bluetooth-function on(type: 'stateChange', callback: Callback<BluetoothState>): void-End-->
 

@@ -52,7 +52,7 @@ Reads four pages of data (16 bytes in total) from the tag. This API uses a promi
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -121,7 +121,7 @@ Reads four pages of data (16 bytes in total) from the tag. This API uses an asyn
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -187,7 +187,7 @@ Writes one page (4 bytes) of data to this tag. This API uses a promise to return
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -258,7 +258,7 @@ Writes one page (4 bytes) of data to this tag. This API uses an asynchronous cal
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 

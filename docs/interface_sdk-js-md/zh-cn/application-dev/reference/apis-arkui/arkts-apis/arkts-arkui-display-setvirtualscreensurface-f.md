@@ -16,7 +16,7 @@ function setVirtualScreenSurface(screenId: number, surfaceId: string): Promise<v
 
 **起始版本：** 16
 
-**需要权限：** ohos.permission.ACCESS_VIRTUAL_SCREEN
+**需要权限：** [ohos.permission.ACCESS_VIRTUAL_SCREEN](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_virtual_screen)
 
 <!--Device-display-function setVirtualScreenSurface(screenId: long, surfaceId: string): Promise<void>--><!--Device-display-function setVirtualScreenSurface(screenId: long, surfaceId: string): Promise<void>-End-->
 

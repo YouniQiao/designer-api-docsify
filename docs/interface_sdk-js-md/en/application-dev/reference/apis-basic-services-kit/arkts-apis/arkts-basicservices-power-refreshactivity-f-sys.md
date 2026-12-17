@@ -18,7 +18,7 @@ This API takes effect only when the device is active. For details about the devi
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.REFRESH_USER_ACTION
+**Required permissions:** [ohos.permission.REFRESH_USER_ACTION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrefresh_user_action)
 
 <!--Device-power-function refreshActivity(reason: string): void--><!--Device-power-function refreshActivity(reason: string): void-End-->
 

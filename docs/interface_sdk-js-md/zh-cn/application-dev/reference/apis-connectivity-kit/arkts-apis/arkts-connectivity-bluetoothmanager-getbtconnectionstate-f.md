@@ -23,8 +23,8 @@ function getBtConnectionState(): ProfileConnectionState
 **替代接口：** [getProfileConnectionState](arkts-connectivity-connection-getprofileconnectionstate-f.md)
 
 **需要权限：** 
-- API版本10+：ohos.permission.ACCESS_BLUETOOTH
-- API版本9：ohos.permission.USE_BLUETOOTH
+- API版本10+：[ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
+- API版本9：[ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-bluetoothManager-function getBtConnectionState(): ProfileConnectionState--><!--Device-bluetoothManager-function getBtConnectionState(): ProfileConnectionState-End-->
 

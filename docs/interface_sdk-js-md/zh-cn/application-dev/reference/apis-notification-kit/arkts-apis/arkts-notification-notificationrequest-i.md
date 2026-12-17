@@ -334,7 +334,7 @@ isAlertOnce?: boolean
 
 发布或更新该通知时，是否只进行一次通知提醒，默认为false。
 
-- true：仅首次发布通知时进行提醒，后续更新该通知时，提醒方式变更为[LEVEL_LOW](arkts-notification-notificationmanager-slotlevel-e.md)。  
+- true：仅首次发布通知时进行提醒，后续更新该通知时，提醒方式变更为[LEVEL_LOW](arkts-notification-notificationmanager-slotlevel-e.md)。 
 - false：每次均按照配置的通知提醒方式进行提醒。
 
 **类型：** boolean
@@ -580,8 +580,8 @@ sound?: string
 
 应用通知[自定义铃声](../../../notification/notification-glossary.md#customized-ringtone自定义铃声)资源路径，默认为空。支持两种音频资源来源：
 
-- 资源文件：应用预置的音频文件，资源文件必须放在resources/rawfile目录下，使用时直接传入文件名。  
-- 沙箱文件：网络下载或者用户生成的音频文件，必须放在[沙箱文件目录](../../../file-management/app-sandbox-directory.md#应用文件目录与应用文件路径)EL1区域的files目录或  
+- 资源文件：应用预置的音频文件，资源文件必须放在resources/rawfile目录下，使用时直接传入文件名。 
+- 沙箱文件：网络下载或者用户生成的音频文件，必须放在[沙箱文件目录](../../../file-management/app-sandbox-directory.md#应用文件目录与应用文件路径)EL1区域的files目录或 
 者其子目录下，传入格式为uri::{fileUri}，其中fileUri是通过[getUriFromPath](../../apis-core-file-kit/arkts-apis/arkts-corefile-fileuri-geturifrompath-f.md)获取的路径。例如，应用将下载的音频资源demo.mp3传入沙箱文件目录/data/storage/el1/base/files/，通过getUriFromPath获取的路径为file://{bundleName}/data/storage/el1/ base/files/demo.mp3，使用该路径发布通知即可播放应用下载的音频资源。
 
 支持m4a、aac、mp3、ogg、wav、flac、amr等格式。
@@ -602,7 +602,7 @@ tapDismissed?: boolean
 
 点击通知携带的wantAgent或actionButtons时，该通知是否自动清除。当通知携带wantAgent或actionButtons时该字段生效。默认值为true。
 
-- true：点击通知或按钮后，自动删除当前通知。  
+- true：点击通知或按钮后，自动删除当前通知。 
 - false：点击通知或按钮后，保留当前通知。
 
 **类型：** boolean
@@ -637,7 +637,7 @@ updateOnly?: boolean
 
 是否仅更新通知，默认值为false。
 
-- true：若已存在相同ID的通知，则更新该通知；若不存在相同ID的通知，则更新失败，并且不创建新的通知。  
+- true：若已存在相同ID的通知，则更新该通知；若不存在相同ID的通知，则更新失败，并且不创建新的通知。 
 - false：若已存在相同ID的通知，则更新该通知；若不存在相同ID的通知，则创建新的通知。
 
 **类型：** boolean

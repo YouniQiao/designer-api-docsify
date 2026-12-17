@@ -725,7 +725,7 @@ getSocketFd(): Promise<number>
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-TLSSocketConnection-getSocketFd(): Promise<int>--><!--Device-TLSSocketConnection-getSocketFd(): Promise<int>-End-->
 

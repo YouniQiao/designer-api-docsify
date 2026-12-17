@@ -14,15 +14,15 @@ AlbumPickerComponent是相册选择组件，相册选择组件适用于需要在
  >
  > - 该组件不支持[同层渲染](../../../web/web-same-layer.md)。
 
-## 属性
-
-支持[通用属性](../../apis-arkui/arkts-components/arkts-arkui-common-comp.md)。
-
 ## 导入模块
 
 ```TypeScript
 import { AlbumPickerComponent, AlbumPickerOptions, AlbumInfo, EmptyAreaClickCallback, AlbumPickerController } from '@kit.MediaLibraryKit';
 ```
+
+## 属性
+
+支持[通用属性](../../apis-arkui/arkts-components/arkts-arkui-common-comp.md)。
 
 ## 汇总
 

@@ -22,7 +22,7 @@ Obtains the total downlink traffic (in bytes) of the specified application from 
 **Since:** 10
 
 **Required permissions:** 
-- API version 26 and later: ohos.permission.GET_NETWORK_STATS
+- API version 26 and later: [ohos.permission.GET_NETWORK_STATS](../../../security/AccessToken/restricted-permissions.md#ohospermissionget_network_stats)
 - API versions 10 to 25: N/A
 
 <!--Device-statistics-function getUidRxBytes(uid: int, callback: AsyncCallback<long>): void--><!--Device-statistics-function getUidRxBytes(uid: int, callback: AsyncCallback<long>): void-End-->
@@ -80,7 +80,7 @@ Obtains the total downlink traffic (in bytes) of the specified application from 
 **Since:** 10
 
 **Required permissions:** 
-- API version 26 and later: ohos.permission.GET_NETWORK_STATS
+- API version 26 and later: [ohos.permission.GET_NETWORK_STATS](../../../security/AccessToken/restricted-permissions.md#ohospermissionget_network_stats)
 - API versions 10 to 25: N/A
 
 <!--Device-statistics-function getUidRxBytes(uid: int): Promise<long>--><!--Device-statistics-function getUidRxBytes(uid: int): Promise<long>-End-->

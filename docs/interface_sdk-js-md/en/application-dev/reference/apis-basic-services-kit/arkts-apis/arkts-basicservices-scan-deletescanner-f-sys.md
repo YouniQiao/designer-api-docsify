@@ -16,7 +16,7 @@ Deletes a scanner. This is a system API. This method can be used to remove a sca
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.MANAGE_PRINT_JOB
+**Required permissions:** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job)
 
 <!--Device-scan-function deleteScanner(uniqueId: string, discoveryMode: ScannerDiscoveryMode): Promise<void>--><!--Device-scan-function deleteScanner(uniqueId: string, discoveryMode: ScannerDiscoveryMode): Promise<void>-End-->
 

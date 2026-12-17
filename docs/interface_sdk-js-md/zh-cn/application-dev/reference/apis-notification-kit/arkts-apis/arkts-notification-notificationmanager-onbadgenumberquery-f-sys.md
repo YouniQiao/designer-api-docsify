@@ -16,7 +16,7 @@ function onBadgeNumberQuery(callback: (bundle: BundleOption) => Promise<number>)
 
 **起始版本：** 22
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notificationManager-function onBadgeNumberQuery(callback: (bundle: BundleOption) => Promise<long>): void--><!--Device-notificationManager-function onBadgeNumberQuery(callback: (bundle: BundleOption) => Promise<long>): void-End-->
 

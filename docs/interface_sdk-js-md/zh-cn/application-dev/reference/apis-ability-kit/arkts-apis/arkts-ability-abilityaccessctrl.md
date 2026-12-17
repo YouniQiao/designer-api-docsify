@@ -11,6 +11,12 @@
 
 - 订阅当前应用的权限状态变化事件，在权限状态变化后及时调整业务流程。
 
+## 导入模块
+
+```TypeScript
+import { abilityAccessCtrl, Context, PermissionRequestResult, Permissions } from '@kit.AbilityKit';
+```
+
 ## 核心枚举类型
 
 - **[GrantStatus](arkts-ability-abilityaccessctrl-grantstatus-e.md)：** 权限授权状态枚举，用于表示当前权限的授权状态。
@@ -36,12 +42,6 @@
 - **[AtManager](arkts-ability-abilityaccessctrl-atmanager-i.md)：** 程序访问控制管理类，提供权限校验、权限弹窗申请、设置页授权引导和权限状态监听等能力。
 
 ![image_abilityAccessCtrl](../../../reference/apis-ability-kit/figures/abilityAccessCtrl.png)
-
-## 导入模块
-
-```TypeScript
-import { abilityAccessCtrl, Context, PermissionRequestResult, Permissions } from '@kit.AbilityKit';
-```
 
 ## 汇总
 

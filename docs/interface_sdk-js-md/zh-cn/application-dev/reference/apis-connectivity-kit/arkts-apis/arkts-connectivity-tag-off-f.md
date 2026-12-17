@@ -16,7 +16,7 @@ function off(type: 'readerMode', elementName: ElementName, callback?: AsyncCallb
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.NFC_TAG
+**需要权限：** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 
@@ -53,7 +53,7 @@ function off(type: 'readerModeWithInterval', elementName: ElementName, callback?
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.NFC_TAG
+**需要权限：** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **原子化服务API：** 从API版本23开始，该接口支持在原子化服务中使用。
 

@@ -18,7 +18,7 @@ function startShortcutWithReason(shortcutInfo: ShortcutInfo, startReason: string
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.START_SHORTCUT and ohos.permission.SET_LAUNCH_REASON_MESSAGE
+**需要权限：** [ohos.permission.START_SHORTCUT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstart_shortcut) and [ohos.permission.SET_LAUNCH_REASON_MESSAGE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_launch_reason_message)
 
 <!--Device-launcherBundleManager-function startShortcutWithReason(shortcutInfo: ShortcutInfo, startReason: string, options?: StartOptions): Promise<void>--><!--Device-launcherBundleManager-function startShortcutWithReason(shortcutInfo: ShortcutInfo, startReason: string, options?: StartOptions): Promise<void>-End-->
 

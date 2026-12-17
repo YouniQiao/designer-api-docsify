@@ -20,7 +20,7 @@ function createAudioLoopback(mode: AudioLoopbackMode): Promise<AudioLoopback>
 
 **需要权限：** 
 - API版本25+：N/A
-- API版本20-24：ohos.permission.MICROPHONE
+- API版本20-24：[ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 <!--Device-audio-function createAudioLoopback(mode: AudioLoopbackMode): Promise<AudioLoopback>--><!--Device-audio-function createAudioLoopback(mode: AudioLoopbackMode): Promise<AudioLoopback>-End-->
 

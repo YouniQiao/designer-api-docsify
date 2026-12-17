@@ -20,7 +20,7 @@ function readNdefTag(): Promise<string>
 
 **替代接口：** [read](arkts-connectivity-connectedtag-read-f.md)
 
-**需要权限：** ohos.permission.NFC_TAG
+**需要权限：** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 <!--Device-connectedTag-function readNdefTag(): Promise<string>--><!--Device-connectedTag-function readNdefTag(): Promise<string>-End-->
 
@@ -60,7 +60,7 @@ function readNdefTag(callback: AsyncCallback<string>): void
 
 **替代接口：** [read](arkts-connectivity-connectedtag-read-f.md)
 
-**需要权限：** ohos.permission.NFC_TAG
+**需要权限：** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 <!--Device-connectedTag-function readNdefTag(callback: AsyncCallback<string>): void--><!--Device-connectedTag-function readNdefTag(callback: AsyncCallback<string>): void-End-->
 

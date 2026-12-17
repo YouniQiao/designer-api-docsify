@@ -22,7 +22,7 @@ Obtains the list of all existing Wi-Fi configurations.
 
 **Substitutes:** [getDeviceConfigs](arkts-connectivity-wifimanager-getdeviceconfigs-f.md)
 
-**Required permissions:** ohos.permission.GET_WIFI_INFO and ohos.permission.LOCATION and ohos.permission.GET_WIFI_CONFIG
+**Required permissions:** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info) and [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.GET_WIFI_CONFIG](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_wifi_config)
 
 <!--Device-wifi-function getDeviceConfigs(): Array<WifiDeviceConfig>--><!--Device-wifi-function getDeviceConfigs(): Array<WifiDeviceConfig>-End-->
 

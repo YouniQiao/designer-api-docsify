@@ -17,7 +17,7 @@ function requestPublishFormCrossDevice(peerServiceInfo: formInfo.PeerFormHostSer
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.AGENT_REQUIRE_FORM
+**需要权限：** [ohos.permission.AGENT_REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionagent_require_form)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

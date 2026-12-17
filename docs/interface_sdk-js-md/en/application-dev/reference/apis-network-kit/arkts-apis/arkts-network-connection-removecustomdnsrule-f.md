@@ -24,7 +24,7 @@ Removes the custom DNS rules of the specified host from the current application.
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 15.
 
@@ -82,7 +82,7 @@ Removes the custom DNS rules of the specified host from the current application.
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 15.
 

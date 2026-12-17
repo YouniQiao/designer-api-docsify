@@ -16,7 +16,7 @@ Creates a CDSM client instance. Before calling this API, you may call [isNearLin
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -43,7 +43,7 @@ Creates a CDSM client instance. Before calling this API, you may call [isNearLin
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes:         1. The hardware does not support the capability;         2. The chip does not support the capability;         3. A dependent service feature is not supported. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes:  1. The hardware does not support the capability;  2. The chip does not support the capability;  3. A dependent service feature is not supported. |
 | [36100003](../errorcode-nearlink-service.md#36100003-nearlink-disabled) | NearLink disabled. |
 | [36100041](../errorcode-nearlink-service.md#36100041-invalid-url) | Invalid address. |
 | [36100050](../errorcode-nearlink-service.md#36100050-coordinated-device-set-management-not-supported) | Coordinated Devices Set Management not supported. |

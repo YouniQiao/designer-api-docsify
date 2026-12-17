@@ -16,7 +16,7 @@ function addPrinter(printerName: string, uri: string, ppdName?: string, options?
 
 **起始版本：** 24
 
-**需要权限：** ohos.permission.MANAGE_PRINT_JOB or ohos.permission.PRINTER_DRIVER
+**需要权限：** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job) or [ohos.permission.PRINTER_DRIVER](../../../security/AccessToken/restricted-permissions.md#ohospermissionprinter_driver)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

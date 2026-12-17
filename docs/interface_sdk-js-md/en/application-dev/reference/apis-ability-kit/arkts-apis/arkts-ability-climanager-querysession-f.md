@@ -19,7 +19,7 @@ Use this method to poll the status of a background session, or to retrieve the e
 **Since:** 26.0.1
 
 **Required permissions:** 
-- API version 26 and later: ohos.permission.EXEC_CLI_TOOL or ohos.permission.EXEC_PUBLIC_CLI_TOOL
+- API version 26 and later: ohos.permission.EXEC_CLI_TOOL(only available for system applications) or [ohos.permission.EXEC_PUBLIC_CLI_TOOL](../../../security/AccessToken/permissions-for-all.md#ohospermissionexec_public_cli_tool)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -45,4 +45,4 @@ Use this method to poll the status of a background session, or to retrieve the e
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [35600032](../errorcode-ability.md#35600032-the-specified-session-does-not-exist) | The specified session does not exist. |
-| [35600050](../errorcode-ability.md#35600050-occasional-error) | System Error. 1. Failed to connect to the system service;         2. The system service failed to communicate with the dependent module. |
+| [35600050](../errorcode-ability.md#35600050-occasional-error) | System Error. 1. Failed to connect to the system service;  2. The system service failed to communicate with the dependent module. |

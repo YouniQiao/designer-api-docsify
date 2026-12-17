@@ -20,7 +20,7 @@ Kill processes by bundle name
 
 **Substitutes:** [killProcessesByBundleName](arkts-ability-appmanager-killprocessesbybundlename-f.md)
 
-**Required permissions:** ohos.permission.CLEAN_BACKGROUND_PROCESSES
+**Required permissions:** [ohos.permission.CLEAN_BACKGROUND_PROCESSES](../../../security/AccessToken/permissions-for-all.md#ohospermissionclean_background_processes)
 
 <!--Device-appManager-function killProcessesByBundleName(bundleName: string): Promise<void>--><!--Device-appManager-function killProcessesByBundleName(bundleName: string): Promise<void>-End-->
 
@@ -74,7 +74,7 @@ Kill processes by bundle name
 
 **Substitutes:** [killProcessesByBundleName](arkts-ability-appmanager-killprocessesbybundlename-f.md)
 
-**Required permissions:** ohos.permission.CLEAN_BACKGROUND_PROCESSES
+**Required permissions:** [ohos.permission.CLEAN_BACKGROUND_PROCESSES](../../../security/AccessToken/permissions-for-all.md#ohospermissionclean_background_processes)
 
 <!--Device-appManager-function killProcessesByBundleName(bundleName: string, callback: AsyncCallback<void>)--><!--Device-appManager-function killProcessesByBundleName(bundleName: string, callback: AsyncCallback<void>)-End-->
 

@@ -16,7 +16,7 @@ function startBlinking(mode: BlinkingMode, scenario: BlinkingScenario): BlinkRes
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.WRITE_ACCESSIBILITY_CONFIG
+**需要权限：** [ohos.permission.WRITE_ACCESSIBILITY_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionwrite_accessibility_config)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

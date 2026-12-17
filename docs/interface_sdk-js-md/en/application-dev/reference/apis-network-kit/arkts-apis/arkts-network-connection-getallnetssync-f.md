@@ -16,7 +16,7 @@ Obtains the list of all connected networks. This API returns the result synchron
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.GET_NETWORK_INFO
+**Required permissions:** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 <!--Device-connection-function getAllNetsSync(): Array<NetHandle>--><!--Device-connection-function getAllNetsSync(): Array<NetHandle>-End-->
 

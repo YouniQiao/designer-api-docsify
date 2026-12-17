@@ -16,7 +16,7 @@ Registers a callback to listen for the continuous task change events.
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.GET_BACKGROUND_TASK_INFO
+**Required permissions:** [ohos.permission.GET_BACKGROUND_TASK_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_background_task_info)
 
 **Model restriction:** This API can be used only in the stage model.
 

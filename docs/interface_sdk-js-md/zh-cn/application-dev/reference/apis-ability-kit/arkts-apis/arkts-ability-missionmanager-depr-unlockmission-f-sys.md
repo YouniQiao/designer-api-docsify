@@ -20,7 +20,7 @@ function unlockMission(missionId: number, callback: AsyncCallback<void>): void
 
 **替代接口：** [unlockMission](arkts-ability-missionmanager-unlockmission-f-sys.md)
 
-**需要权限：** ohos.permission.MANAGE_MISSIONS
+**需要权限：** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function unlockMission(missionId: number, callback: AsyncCallback<void>): void--><!--Device-missionManager-function unlockMission(missionId: number, callback: AsyncCallback<void>): void-End-->
 
@@ -75,7 +75,7 @@ function unlockMission(missionId: number): Promise<void>
 
 **替代接口：** [unlockMission](arkts-ability-missionmanager-unlockmission-f-sys.md)
 
-**需要权限：** ohos.permission.MANAGE_MISSIONS
+**需要权限：** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function unlockMission(missionId: number): Promise<void>--><!--Device-missionManager-function unlockMission(missionId: number): Promise<void>-End-->
 

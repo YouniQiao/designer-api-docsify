@@ -16,7 +16,7 @@ Obtains a [UserRecognitionMgr](arkts-userauthentication-userauth-userrecognition
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.ACCESS_USER_PASSIVE_RECOGNITION
+**Required permissions:** [ohos.permission.ACCESS_USER_PASSIVE_RECOGNITION](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_user_passive_recognition)
 
 **Model restriction:** This API can be used only in the stage model.
 

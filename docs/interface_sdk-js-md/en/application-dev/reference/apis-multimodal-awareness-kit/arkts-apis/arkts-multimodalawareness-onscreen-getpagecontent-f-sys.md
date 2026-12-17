@@ -16,7 +16,7 @@ Obtains the onscreen content when a window is displayed on the screen.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.GET_SCREEN_CONTENT
+**Required permissions:** [ohos.permission.GET_SCREEN_CONTENT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_screen_content)
 
 <!--Device-onScreen-function getPageContent(options?: ContentOptions): Promise<PageContent>--><!--Device-onScreen-function getPageContent(options?: ContentOptions): Promise<PageContent>-End-->
 

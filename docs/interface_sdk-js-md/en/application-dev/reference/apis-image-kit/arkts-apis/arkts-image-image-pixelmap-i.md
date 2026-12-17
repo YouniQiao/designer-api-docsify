@@ -2104,7 +2104,7 @@ Marshals this PixelMap object and writes it to a MessageSequence object.
 | Error Code ID | Error Message |
 | --- | --- |
 | [62980115](../errorcode-image.md#62980115-invalid-image-parameter) | Invalid image parameter. |
-| [62980097](../errorcode-image.md#62980097-pixelmap-serialization-transfer-failure) | IPC error. Possible cause: 1.IPC communication failed. 2. Image upload exception.         3. Decode process exception. 4. Insufficient memory. |
+| [62980097](../errorcode-image.md#62980097-pixelmap-serialization-transfer-failure) | IPC error. Possible cause: 1.IPC communication failed. 2. Image upload exception.  3. Decode process exception. 4. Insufficient memory. |
 
 **Examples**
 
@@ -4009,8 +4009,8 @@ Unmarshals a MessageSequence object to obtain a PixelMap object. To create a Pix
 | Error Code ID | Error Message |
 | --- | --- |
 | [62980115](../errorcode-image.md#62980115-invalid-image-parameter) | Invalid image parameter. |
-| [62980097](../errorcode-image.md#62980097-pixelmap-serialization-transfer-failure) | IPC error. Possible cause: 1.IPC communication failed. 2. Image upload exception.         3. Decode process exception. 4. Insufficient memory. |
-| [62980096](../errorcode-image.md#62980096-operation-failed) | The operation failed. Possible cause: 1.Image upload exception.         2. Decoding process exception. 3. Insufficient memory. |
+| [62980097](../errorcode-image.md#62980097-pixelmap-serialization-transfer-failure) | IPC error. Possible cause: 1.IPC communication failed. 2. Image upload exception.  3. Decode process exception. 4. Insufficient memory. |
+| [62980096](../errorcode-image.md#62980096-operation-failed) | The operation failed. Possible cause: 1.Image upload exception.  2. Decoding process exception. 3. Insufficient memory. |
 
 **Examples**
 
@@ -4759,7 +4759,7 @@ The value of PositionArea.stride must be greater than or equal to PositionArea.r
 | [7600106](../errorcode-image.md#7600106-pixelmap-has-been-passed-to-another-thread) | The PixelMap has been passed to another thread. |
 | [7600201](../errorcode-image.md#7600201-unsupported-operation) | Unsupported operation because the PixelMap is not editable or is locked. |
 | [7600203](../errorcode-image.md#7600203-unsupported-conversion) | Unsupported conversion. Possible cause: Conversion between the source pixel format and the PixelMap pixel format is not supported. |
-| [7600206](../errorcode-image.md#7600206-invalid-parameter) | Invalid parameter. Possible causes: 1. PositionArea.pixels is too small. 2. PositionArea.region is out of range.         3. PositionArea.offset or PositionArea.stride is invalid. 4. sourcePixelFormat is not supported. |
+| [7600206](../errorcode-image.md#7600206-invalid-parameter) | Invalid parameter. Possible causes: 1. PositionArea.pixels is too small. 2. PositionArea.region is out of range.  3. PositionArea.offset or PositionArea.stride is invalid. 4. sourcePixelFormat is not supported. |
 | [7600302](../errorcode-image.md#7600302-memory-copy-failure) | Failed to copy or convert the pixel data. |
 
 ## writePixelsFromAreaSync
@@ -4897,7 +4897,7 @@ The value of PositionArea.stride must be greater than or equal to PositionArea.r
 | [7600106](../errorcode-image.md#7600106-pixelmap-has-been-passed-to-another-thread) | The PixelMap has been passed to another thread. |
 | [7600201](../errorcode-image.md#7600201-unsupported-operation) | Unsupported operation because the PixelMap is not editable or is locked. |
 | [7600203](../errorcode-image.md#7600203-unsupported-conversion) | Unsupported conversion. Possible cause: Conversion between the source pixel format and the PixelMap pixel format is not supported. |
-| [7600206](../errorcode-image.md#7600206-invalid-parameter) | Invalid parameter. Possible causes: 1. PositionArea.pixels is too small. 2. PositionArea.region is out of range.         3. PositionArea.offset or PositionArea.stride is invalid. 4. sourcePixelFormat is not supported. |
+| [7600206](../errorcode-image.md#7600206-invalid-parameter) | Invalid parameter. Possible causes: 1. PositionArea.pixels is too small. 2. PositionArea.region is out of range.  3. PositionArea.offset or PositionArea.stride is invalid. 4. sourcePixelFormat is not supported. |
 | [7600302](../errorcode-image.md#7600302-memory-copy-failure) | Failed to copy or convert the pixel data. |
 
 ## writePixelsSync

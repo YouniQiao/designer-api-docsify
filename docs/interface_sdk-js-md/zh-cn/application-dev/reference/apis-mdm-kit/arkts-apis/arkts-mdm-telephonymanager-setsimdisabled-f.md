@@ -16,7 +16,7 @@ function setSimDisabled(admin: Want, slotId: number): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_TELEPHONY
+**需要权限：** [ohos.permission.ENTERPRISE_MANAGE_TELEPHONY](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_telephony)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

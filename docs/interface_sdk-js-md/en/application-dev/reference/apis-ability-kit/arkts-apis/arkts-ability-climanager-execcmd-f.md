@@ -21,7 +21,7 @@ If an event callback is provided in the options, the system automatically subscr
 **Since:** 26.0.1
 
 **Required permissions:** 
-- API version 26 and later: ohos.permission.EXEC_CLI_TOOL or ohos.permission.EXEC_PUBLIC_CLI_TOOL
+- API version 26 and later: ohos.permission.EXEC_CLI_TOOL(only available for system applications) or [ohos.permission.EXEC_PUBLIC_CLI_TOOL](../../../security/AccessToken/permissions-for-all.md#ohospermissionexec_public_cli_tool)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -49,4 +49,4 @@ If an event callback is provided in the options, the system automatically subscr
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: Failed to call the API due to limited device capabilities.<br>**Applicable version:** 26.0.1 and later |
 | [35600031](../errorcode-ability.md#35600031-maximum-number-of-concurrent-tools-reached) | The maximum number of concurrent tool processes has been reached. |
-| [35600050](../errorcode-ability.md#35600050-occasional-error) | System Error. 1. Failed to connect to the system service;         2. The system service failed to communicate with the dependent module. |
+| [35600050](../errorcode-ability.md#35600050-occasional-error) | System Error. 1. Failed to connect to the system service;  2. The system service failed to communicate with the dependent module. |

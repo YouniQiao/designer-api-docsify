@@ -18,7 +18,7 @@ function getRunningFormInfosByFilter(
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.OBSERVE_FORM_RUNNING
+**需要权限：** [ohos.permission.OBSERVE_FORM_RUNNING](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionobserve_form_running)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -46,7 +46,7 @@ function getRunningFormInfosByFilter(
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permissions denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16500050](../errorcode-form.md#16500050-进程间通信失败) | IPC connection error. |
 | [16500100](../errorcode-form.md#16500100-获取卡片配置信息失败) | Failed to obtain the configuration information. |
 | [16501000](../errorcode-form.md#16501000-内部功能错误) | An internal functional error occurred. |
@@ -93,7 +93,7 @@ function getRunningFormInfosByFilter(
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.OBSERVE_FORM_RUNNING
+**需要权限：** [ohos.permission.OBSERVE_FORM_RUNNING](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionobserve_form_running)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -116,7 +116,7 @@ function getRunningFormInfosByFilter(
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permissions denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16500050](../errorcode-form.md#16500050-进程间通信失败) | IPC connection error. |
 | [16500100](../errorcode-form.md#16500100-获取卡片配置信息失败) | Failed to obtain the configuration information. |
 | [16501000](../errorcode-form.md#16501000-内部功能错误) | An internal functional error occurred. |

@@ -38,7 +38,7 @@ Notification type.
 
 **Deprecated since:** 23
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -62,7 +62,7 @@ URIs of the changed files. Currently, only one notification is supported. A coll
 
 **Deprecated since:** 23
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 

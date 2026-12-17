@@ -16,7 +16,7 @@ Sets the policy on whether the application with the specified UID can access the
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MANAGE_NET_STRATEGY
+**Required permissions:** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function setNetworkAccessPolicy(uid: int, policy: NetworkAccessPolicy, isReconfirmed?: boolean): Promise<void>--><!--Device-policy-function setNetworkAccessPolicy(uid: int, policy: NetworkAccessPolicy, isReconfirmed?: boolean): Promise<void>-End-->
 

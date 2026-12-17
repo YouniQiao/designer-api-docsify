@@ -16,7 +16,7 @@ Updates the start/stop status of spatial action awareness.
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.vehicle.MMA_SPATIALACTION
+**Required permissions:** [ohos.permission.vehicle.MMA_SPATIALACTION](../../../security/AccessToken/restricted-permissions.md#ohospermissionvehiclemma_spatialaction)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -17,8 +17,8 @@ Obtains the list of all devices that are currently connected to the hotspot of t
 **Since:** 9
 
 **Required permissions:** 
-- API version 10 and later: ohos.permission.GET_WIFI_INFO and ohos.permission.MANAGE_WIFI_HOTSPOT
-- API version 9: ohos.permission.GET_WIFI_INFO and ohos.permission.LOCATION and ohos.permission.APPROXIMATELY_LOCATION and ohos.permission.MANAGE_WIFI_HOTSPOT
+- API version 10 and later: [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info) and [ohos.permission.MANAGE_WIFI_HOTSPOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_hotspot)
+- API version 9: [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info) and [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location) and [ohos.permission.MANAGE_WIFI_HOTSPOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_hotspot)
 
 <!--Device-wifiManager-function getStations(): Array<StationInfo>--><!--Device-wifiManager-function getStations(): Array<StationInfo>-End-->
 

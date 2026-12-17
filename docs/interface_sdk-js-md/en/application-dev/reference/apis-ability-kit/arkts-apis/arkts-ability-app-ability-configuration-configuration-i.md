@@ -30,8 +30,8 @@ You can [set the dark/light color mode for an application or a component](../../
 
 The options are as follows:
 
-- **COLOR_MODE_NOT_SET**: The color mode is not set.  
-- **COLOR_MODE_LIGHT**: light mode.  
+- **COLOR_MODE_NOT_SET**: The color mode is not set. 
+- **COLOR_MODE_LIGHT**: light mode. 
 - **COLOR_MODE_DARK**: dark mode.
 
 **Type:** [ConfigurationConstant.ColorMode](arkts-ability-configurationconstant-colormode-e.md)
@@ -54,8 +54,8 @@ Screen orientation of the application.
 
 The options are as follows:
 
-- **DIRECTION_NOT_SET**: The screen orientation is not set.  
-- **DIRECTION_HORIZONTAL**: horizontal direction.  
+- **DIRECTION_NOT_SET**: The screen orientation is not set. 
+- **DIRECTION_HORIZONTAL**: horizontal direction. 
 - **DIRECTION_VERTICAL**: vertical direction.
 
 You can subscribe to changes to this environment variable in the [UIAbility](arkts-ability-app-ability-uiability-uiability-c.md) and [UIExtensionAbility](arkts-ability-app-ability-uiextensionability-uiextensionability-c.md), but not in the [ApplicationContext](arkts-ability-applicationcontext-c.md) or [AbilityStage](arkts-ability-app-ability-abilitystage-abilitystage-c.md).
@@ -272,12 +272,12 @@ Screen density.
 
 The options are as follows:
 
-- **SCREEN_DENSITY_NOT_SET**: The pixel density is not set.  
-- **SCREEN_DENSITY_SDPI**: 120.  
-- **SCREEN_DENSITY_MDPI**: 160.  
-- **SCREEN_DENSITY_LDPI**: 240.  
-- **SCREEN_DENSITY_XLDPI**: 320.  
-- **SCREEN_DENSITY_XXLDPI**: 480.  
+- **SCREEN_DENSITY_NOT_SET**: The pixel density is not set. 
+- **SCREEN_DENSITY_SDPI**: 120. 
+- **SCREEN_DENSITY_MDPI**: 160. 
+- **SCREEN_DENSITY_LDPI**: 240. 
+- **SCREEN_DENSITY_XLDPI**: 320. 
+- **SCREEN_DENSITY_XXLDPI**: 480. 
 - **SCREEN_DENSITY_XXXLDPI**: 640.
 
 The font size is positively correlated with the screen pixel density. By monitoring changes in the screen pixel density, you can detect adjustments in the font size. Typically, for the same physical size, the higher the screen pixel density, the larger the font display effect.

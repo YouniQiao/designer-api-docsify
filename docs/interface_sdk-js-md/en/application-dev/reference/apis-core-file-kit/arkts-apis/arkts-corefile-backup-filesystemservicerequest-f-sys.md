@@ -16,7 +16,7 @@ Requests filesystem garbage collection with specified configuration.
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -16,7 +16,7 @@ function once(type: SensorId.ACCELEROMETER, callback: Callback<AccelerometerResp
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.ACCELEROMETER
+**需要权限：** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 <!--Device-sensor-function once(type: SensorId.ACCELEROMETER, callback: Callback<AccelerometerResponse>): void--><!--Device-sensor-function once(type: SensorId.ACCELEROMETER, callback: Callback<AccelerometerResponse>): void-End-->
 
@@ -67,7 +67,7 @@ function once(type: SensorId.ACCELEROMETER_UNCALIBRATED, callback: Callback<Acce
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.ACCELEROMETER
+**需要权限：** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 <!--Device-sensor-function once(type: SensorId.ACCELEROMETER_UNCALIBRATED, callback: Callback<AccelerometerUncalibratedResponse>): void--><!--Device-sensor-function once(type: SensorId.ACCELEROMETER_UNCALIBRATED, callback: Callback<AccelerometerUncalibratedResponse>): void-End-->
 
@@ -307,7 +307,7 @@ function once(type: SensorId.GYROSCOPE, callback: Callback<GyroscopeResponse>): 
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GYROSCOPE
+**需要权限：** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 <!--Device-sensor-function once(type: SensorId.GYROSCOPE, callback: Callback<GyroscopeResponse>): void--><!--Device-sensor-function once(type: SensorId.GYROSCOPE, callback: Callback<GyroscopeResponse>): void-End-->
 
@@ -358,7 +358,7 @@ function once(type: SensorId.GYROSCOPE_UNCALIBRATED, callback: Callback<Gyroscop
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GYROSCOPE
+**需要权限：** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 <!--Device-sensor-function once(type: SensorId.GYROSCOPE_UNCALIBRATED, callback: Callback<GyroscopeUncalibratedResponse>): void--><!--Device-sensor-function once(type: SensorId.GYROSCOPE_UNCALIBRATED, callback: Callback<GyroscopeUncalibratedResponse>): void-End-->
 
@@ -458,7 +458,7 @@ function once(type: SensorId.HEART_RATE, callback: Callback<HeartRateResponse>):
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.READ_HEALTH_DATA
+**需要权限：** [ohos.permission.READ_HEALTH_DATA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_health_data)
 
 <!--Device-sensor-function once(type: SensorId.HEART_RATE, callback: Callback<HeartRateResponse>): void--><!--Device-sensor-function once(type: SensorId.HEART_RATE, callback: Callback<HeartRateResponse>): void-End-->
 
@@ -553,7 +553,7 @@ function once(type: SensorId.LINEAR_ACCELEROMETER, callback: Callback<LinearAcce
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.ACCELEROMETER
+**需要权限：** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 <!--Device-sensor-function once(type: SensorId.LINEAR_ACCELEROMETER, callback: Callback<LinearAccelerometerResponse>): void--><!--Device-sensor-function once(type: SensorId.LINEAR_ACCELEROMETER, callback: Callback<LinearAccelerometerResponse>): void-End-->
 
@@ -755,7 +755,7 @@ function once(type: SensorId.PEDOMETER, callback: Callback<PedometerResponse>): 
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.ACTIVITY_MOTION
+**需要权限：** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 <!--Device-sensor-function once(type: SensorId.PEDOMETER, callback: Callback<PedometerResponse>): void--><!--Device-sensor-function once(type: SensorId.PEDOMETER, callback: Callback<PedometerResponse>): void-End-->
 
@@ -804,7 +804,7 @@ function once(type: SensorId.PEDOMETER_DETECTION, callback: Callback<PedometerDe
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.ACTIVITY_MOTION
+**需要权限：** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 <!--Device-sensor-function once(type: SensorId.PEDOMETER_DETECTION, callback: Callback<PedometerDetectionResponse>): void--><!--Device-sensor-function once(type: SensorId.PEDOMETER_DETECTION, callback: Callback<PedometerDetectionResponse>): void-End-->
 
@@ -1050,7 +1050,7 @@ function once(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER, callback: Callback<
 
 **替代接口：** [once](#oncesensoridaccelerometer)(type: SensorId.ACCELEROMETER, callback: Callback&lt;AccelerometerResponse&gt;)
 
-**需要权限：** ohos.permission.ACCELEROMETER
+**需要权限：** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 <!--Device-sensor-function once(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER, callback: Callback<AccelerometerResponse>): void--><!--Device-sensor-function once(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER, callback: Callback<AccelerometerResponse>): void-End-->
 
@@ -1096,7 +1096,7 @@ function once(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER_UNCALIBRATED, callba
 
 **替代接口：** [once](#oncesensoridaccelerometer_uncalibrated)(type: SensorId.ACCELEROMETER_UNCALIBRATED, callback: Callback&lt;AccelerometerUncalibratedResponse&gt;)
 
-**需要权限：** ohos.permission.ACCELEROMETER
+**需要权限：** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 <!--Device-sensor-function once(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER_UNCALIBRATED, callback: Callback<AccelerometerUncalibratedResponse>): void--><!--Device-sensor-function once(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER_UNCALIBRATED, callback: Callback<AccelerometerUncalibratedResponse>): void-End-->
 
@@ -1315,7 +1315,7 @@ function once(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE, callback: Callback<Gyro
 
 **替代接口：** [once](#oncesensoridgyroscope)(type: SensorId.GYROSCOPE, callback: Callback&lt;GyroscopeResponse&gt;)
 
-**需要权限：** ohos.permission.GYROSCOPE
+**需要权限：** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 <!--Device-sensor-function once(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE, callback: Callback<GyroscopeResponse>): void--><!--Device-sensor-function once(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE, callback: Callback<GyroscopeResponse>): void-End-->
 
@@ -1361,7 +1361,7 @@ function once(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE_UNCALIBRATED, callback: 
 
 **替代接口：** [once](#oncesensoridgyroscope_uncalibrated)(type: SensorId.GYROSCOPE_UNCALIBRATED, callback: Callback&lt;GyroscopeUncalibratedResponse&gt;)
 
-**需要权限：** ohos.permission.GYROSCOPE
+**需要权限：** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 <!--Device-sensor-function once(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE_UNCALIBRATED, callback: Callback<GyroscopeUncalibratedResponse>): void--><!--Device-sensor-function once(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE_UNCALIBRATED, callback: Callback<GyroscopeUncalibratedResponse>): void-End-->
 
@@ -1538,7 +1538,7 @@ function once(type: SensorType.SENSOR_TYPE_ID_LINEAR_ACCELERATION, callback: Cal
 
 **替代接口：** [once](#oncesensoridlinear_accelerometer)(type: SensorId.LINEAR_ACCELEROMETER, callback: Callback&lt;LinearAccelerometerResponse&gt;)
 
-**需要权限：** ohos.permission.ACCELEROMETER
+**需要权限：** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 <!--Device-sensor-function once(type: SensorType.SENSOR_TYPE_ID_LINEAR_ACCELERATION, callback: Callback<LinearAccelerometerResponse>): void--><!--Device-sensor-function once(type: SensorType.SENSOR_TYPE_ID_LINEAR_ACCELERATION, callback: Callback<LinearAccelerometerResponse>): void-End-->
 
@@ -1707,7 +1707,7 @@ function once(type: SensorType.SENSOR_TYPE_ID_PEDOMETER, callback: Callback<Pedo
 
 **替代接口：** [once](#oncesensoridpedometer)(type: SensorId.PEDOMETER, callback: Callback&lt;PedometerResponse&gt;)
 
-**需要权限：** ohos.permission.ACTIVITY_MOTION
+**需要权限：** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 <!--Device-sensor-function once(type: SensorType.SENSOR_TYPE_ID_PEDOMETER, callback: Callback<PedometerResponse>): void--><!--Device-sensor-function once(type: SensorType.SENSOR_TYPE_ID_PEDOMETER, callback: Callback<PedometerResponse>): void-End-->
 
@@ -1751,7 +1751,7 @@ function once(type: SensorType.SENSOR_TYPE_ID_PEDOMETER_DETECTION, callback: Cal
 
 **替代接口：** [once](#oncesensoridpedometer_detection)(type: SensorId.PEDOMETER_DETECTION, callback: Callback&lt;PedometerDetectionResponse&gt;)
 
-**需要权限：** ohos.permission.ACTIVITY_MOTION
+**需要权限：** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 <!--Device-sensor-function once(type: SensorType.SENSOR_TYPE_ID_PEDOMETER_DETECTION, callback: Callback<PedometerDetectionResponse>): void--><!--Device-sensor-function once(type: SensorType.SENSOR_TYPE_ID_PEDOMETER_DETECTION, callback: Callback<PedometerDetectionResponse>): void-End-->
 

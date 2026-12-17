@@ -52,6 +52,13 @@ code:200，表示返回结果中存在无法获得的信息。建议设置此回
 
 **类型：** (data: any, code: number) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | any | 是 |  |
+| code | number | 是 |  |
+
 **起始版本：** 3
 
 **废弃版本：** 6
@@ -71,6 +78,12 @@ success?: (data: DeviceResponse) => void
 接口调用成功的回调函数，在接口调用成功时执行。data 为成功返回的设备信息。不传入时无法获取设备信息，建议设置此回调。
 
 **类型：** (data: DeviceResponse) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [DeviceResponse](arkts-basicservices-system-device-deviceresponse-i.md) | 是 |  |
 
 **起始版本：** 3
 

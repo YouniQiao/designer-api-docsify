@@ -16,7 +16,7 @@ Obtains the authentication policy used to unlock the screen.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_SCREEN_LOCK
+**Required permissions:** [ohos.permission.ACCESS_SCREEN_LOCK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_screen_lock)
 
 **Model restriction:** This API can be used only in the stage model.
 

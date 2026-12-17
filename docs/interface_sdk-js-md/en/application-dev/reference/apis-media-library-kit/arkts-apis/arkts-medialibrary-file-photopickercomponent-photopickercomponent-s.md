@@ -76,6 +76,12 @@ Callback when Deselect photos or videos
 
 **Type:** (uri: string) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| uri | string | Yes |  |
+
 **Since:** 12
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
@@ -93,6 +99,12 @@ onEnterPhotoBrowser?: (photoBrowserInfo: PhotoBrowserInfo) => boolean
 Callback when enter photo browser, will return photoBrowserInfo
 
 **Type:** (photoBrowserInfo: PhotoBrowserInfo) =&gt; boolean
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| photoBrowserInfo | [PhotoBrowserInfo](arkts-medialibrary-file-photopickercomponent-photobrowserinfo-c.md) | Yes |  |
 
 **Since:** 12
 
@@ -150,6 +162,12 @@ Callback when exit photo browser, will return photoBrowserInfo
 
 **Type:** (photoBrowserInfo: PhotoBrowserInfo) =&gt; boolean
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| photoBrowserInfo | [PhotoBrowserInfo](arkts-medialibrary-file-photopickercomponent-photobrowserinfo-c.md) | Yes |  |
+
 **Since:** 12
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
@@ -167,6 +185,13 @@ onItemClicked?: (itemInfo: ItemInfo, clickType: ClickType) => boolean
 Callback when click item. include click camera item and thumbnail item, will return itemInfo
 
 **Type:** (itemInfo: ItemInfo, clickType: ClickType) =&gt; boolean
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| itemInfo | [ItemInfo](arkts-medialibrary-file-photopickercomponent-iteminfo-c.md) | Yes |  |
+| clickType | [ClickType](arkts-medialibrary-file-photopickercomponent-clicktype-e.md) | Yes |  |
 
 **Since:** 12
 
@@ -223,6 +248,12 @@ onPhotoBrowserChanged?: (browserItemInfo: BaseItemInfo) => boolean
 Callback when photo browser change, will return browserItemInfo
 
 **Type:** (browserItemInfo: BaseItemInfo) =&gt; boolean
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| browserItemInfo | [BaseItemInfo](arkts-medialibrary-file-photopickercomponent-baseiteminfo-c.md) | Yes |  |
 
 **Since:** 12
 
@@ -399,6 +430,12 @@ onSelect?: (uri: string) => void
 Callback when select photos or videos
 
 **Type:** (uri: string) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| uri | string | Yes |  |
 
 **Since:** 12
 

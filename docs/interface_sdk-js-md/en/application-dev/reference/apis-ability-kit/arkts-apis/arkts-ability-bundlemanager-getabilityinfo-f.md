@@ -16,7 +16,7 @@ Obtains the ability information based on the given resource identifier and abili
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.GET_ABILITY_INFO
+**Required permissions:** [ohos.permission.GET_ABILITY_INFO](../../../security/AccessToken/restricted-permissions.md#ohospermissionget_ability_info)
 
 **Atomic service API:** This API can be used in atomic services since API version 20.
 

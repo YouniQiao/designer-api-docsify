@@ -16,7 +16,7 @@ function getBackupVersion(): string
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-backup-function getBackupVersion(): string--><!--Device-backup-function getBackupVersion(): string-End-->
 

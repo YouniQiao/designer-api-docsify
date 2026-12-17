@@ -16,11 +16,11 @@ function cancelSerialRight(portId: number): void
 
 **前置条件：**
 
-- 需要先调用[getPortList](arkts-basicservices-serialmanager-getportlist-f.md)获取端口号  
+- 需要先调用[getPortList](arkts-basicservices-serialmanager-getportlist-f.md)获取端口号 
 - 需要先调用[requestSerialRight](arkts-basicservices-serialmanager-requestserialright-f.md)申请访问权限
 
-**相关方法：**  
-- [requestSerialRight](arkts-basicservices-serialmanager-requestserialright-f.md)：申请访问权限  
+**相关方法：** 
+- [requestSerialRight](arkts-basicservices-serialmanager-requestserialright-f.md)：申请访问权限 
 - [hasSerialRight](arkts-basicservices-serialmanager-hasserialright-f.md)：检查是否有访问权限
 
 **起始版本：** 19

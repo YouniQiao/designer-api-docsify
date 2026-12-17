@@ -16,7 +16,7 @@ Task authentication ID of the batch deregistration proxy command. This function 
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.QUERY_TOOL_PERMISSIONS
+**Required permissions:** [ohos.permission.QUERY_TOOL_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionquery_tool_permissions)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 

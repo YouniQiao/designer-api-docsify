@@ -16,7 +16,7 @@ function enableAirplaneMode(callback: AsyncCallback<void>): void
 
 **起始版本：** 8
 
-**需要权限：** ohos.permission.CONNECTIVITY_INTERNAL
+**需要权限：** [ohos.permission.CONNECTIVITY_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnectivity_internal)
 
 <!--Device-connection-function enableAirplaneMode(callback: AsyncCallback<void>): void--><!--Device-connection-function enableAirplaneMode(callback: AsyncCallback<void>): void-End-->
 
@@ -65,7 +65,7 @@ function enableAirplaneMode(): Promise<void>
 
 **起始版本：** 8
 
-**需要权限：** ohos.permission.CONNECTIVITY_INTERNAL
+**需要权限：** [ohos.permission.CONNECTIVITY_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnectivity_internal)
 
 <!--Device-connection-function enableAirplaneMode(): Promise<void>--><!--Device-connection-function enableAirplaneMode(): Promise<void>-End-->
 

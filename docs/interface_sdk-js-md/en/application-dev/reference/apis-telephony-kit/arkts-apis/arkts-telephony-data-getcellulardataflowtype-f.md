@@ -19,7 +19,7 @@ Obtains the data flow type of the cellular network (corresponding to the uplink 
 **Since:** 7
 
 **Required permissions:** 
-- API version 22 and later: ohos.permission.GET_NETWORK_INFO
+- API version 22 and later: [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 - API versions 7 to 21: N/A
 
 <!--Device-data-function getCellularDataFlowType(callback: AsyncCallback<DataFlowType>): void--><!--Device-data-function getCellularDataFlowType(callback: AsyncCallback<DataFlowType>): void-End-->
@@ -67,7 +67,7 @@ Obtains the data flow type of the cellular network (corresponding to the uplink 
 **Since:** 7
 
 **Required permissions:** 
-- API version 22 and later: ohos.permission.GET_NETWORK_INFO
+- API version 22 and later: [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 - API versions 7 to 21: N/A
 
 <!--Device-data-function getCellularDataFlowType(): Promise<DataFlowType>--><!--Device-data-function getCellularDataFlowType(): Promise<DataFlowType>-End-->

@@ -20,7 +20,7 @@ function connectToNetwork(networkId: number): boolean
 
 **替代接口：** [connectToNetwork](arkts-connectivity-wifimanager-connecttonetwork-f.md)
 
-**需要权限：** ohos.permission.MANAGE_WIFI_CONNECTION
+**需要权限：** [ohos.permission.MANAGE_WIFI_CONNECTION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_connection)
 
 <!--Device-wifi-function connectToNetwork(networkId: number): boolean--><!--Device-wifi-function connectToNetwork(networkId: number): boolean-End-->
 

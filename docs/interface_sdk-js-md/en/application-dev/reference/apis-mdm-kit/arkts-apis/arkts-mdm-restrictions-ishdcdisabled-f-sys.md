@@ -20,7 +20,7 @@ Queries whether HDC is disabled. This API uses an asynchronous callback to retur
 
 **Substitutes:** [getDisallowedPolicy](arkts-mdm-restrictions-getdisallowedpolicy-f.md#getdisallowedpolicy-2)(admin: Want | null, feature: FeatureForDevice)
 
-**Required permissions:** ohos.permission.ENTERPRISE_RESTRICT_POLICY
+**Required permissions:** [ohos.permission.ENTERPRISE_RESTRICT_POLICY](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_restrict_policy)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -45,7 +45,7 @@ Queries whether HDC is disabled. This API uses an asynchronous callback to retur
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-permission-denied) | The administrator application does not have permission to manage the device. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -86,7 +86,7 @@ Queries whether HDC is disabled. This API uses a promise to return the result.
 
 **Substitutes:** [getDisallowedPolicy](arkts-mdm-restrictions-getdisallowedpolicy-f.md#getdisallowedpolicy-2)(admin: Want | null, feature: FeatureForDevice)
 
-**Required permissions:** ohos.permission.ENTERPRISE_RESTRICT_POLICY
+**Required permissions:** [ohos.permission.ENTERPRISE_RESTRICT_POLICY](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_restrict_policy)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -116,7 +116,7 @@ Queries whether HDC is disabled. This API uses a promise to return the result.
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-permission-denied) | The administrator application does not have permission to manage the device. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**

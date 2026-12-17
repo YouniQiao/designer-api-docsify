@@ -18,7 +18,7 @@ Sets the system font scale.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+**Required permissions:** ohos.permission.UPDATE_CONFIGURATION(only available for system applications)
 
 <!--Device-uiAppearance-function setFontScale(fontScale: number): Promise<void>--><!--Device-uiAppearance-function setFontScale(fontScale: number): Promise<void>-End-->
 

@@ -20,7 +20,7 @@ function getCurrentLocation(request: CurrentLocationRequest, callback: AsyncCall
 
 **替代接口：** [getCurrentLocation](arkts-location-geolocationmanager-getcurrentlocation-f.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function getCurrentLocation(request: CurrentLocationRequest, callback: AsyncCallback<Location>): void--><!--Device-geolocation-function getCurrentLocation(request: CurrentLocationRequest, callback: AsyncCallback<Location>): void-End-->
 
@@ -65,7 +65,7 @@ function getCurrentLocation(callback: AsyncCallback<Location>): void
 
 **替代接口：** [getCurrentLocation](arkts-location-geolocationmanager-getcurrentlocation-f.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function getCurrentLocation(callback: AsyncCallback<Location>): void--><!--Device-geolocation-function getCurrentLocation(callback: AsyncCallback<Location>): void-End-->
 
@@ -108,7 +108,7 @@ function getCurrentLocation(request?: CurrentLocationRequest): Promise<Location>
 
 **替代接口：** [getCurrentLocation](arkts-location-geolocationmanager-getcurrentlocation-f.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function getCurrentLocation(request?: CurrentLocationRequest): Promise<Location>--><!--Device-geolocation-function getCurrentLocation(request?: CurrentLocationRequest): Promise<Location>-End-->
 

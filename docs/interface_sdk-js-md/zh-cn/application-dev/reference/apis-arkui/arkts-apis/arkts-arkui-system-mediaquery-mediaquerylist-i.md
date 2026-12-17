@@ -136,6 +136,12 @@ onchange?: (matches: boolean) => void
 
 **类型：** (matches: boolean) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| matches | boolean | 是 |  |
+
 **起始版本：** 3
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。

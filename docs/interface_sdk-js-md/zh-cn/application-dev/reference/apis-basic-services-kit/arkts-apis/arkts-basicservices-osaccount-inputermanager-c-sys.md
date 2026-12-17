@@ -30,7 +30,7 @@ static registerInputer(authType: AuthType, inputer: IInputer): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.ACCESS_USER_AUTH_INTERNAL or ohos.permission.MANAGE_USER_IDM
+**需要权限：** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal) or [ohos.permission.MANAGE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_user_idm)
 
 <!--Device-InputerManager-static registerInputer(authType: AuthType, inputer: IInputer): void--><!--Device-InputerManager-static registerInputer(authType: AuthType, inputer: IInputer): void-End-->
 
@@ -90,7 +90,7 @@ static unregisterInputer(authType: AuthType): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.ACCESS_USER_AUTH_INTERNAL or ohos.permission.MANAGE_USER_IDM
+**需要权限：** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal) or [ohos.permission.MANAGE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_user_idm)
 
 <!--Device-InputerManager-static unregisterInputer(authType: AuthType): void--><!--Device-InputerManager-static unregisterInputer(authType: AuthType): void-End-->
 

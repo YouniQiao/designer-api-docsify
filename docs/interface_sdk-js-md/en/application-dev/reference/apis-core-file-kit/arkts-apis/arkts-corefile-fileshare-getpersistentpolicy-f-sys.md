@@ -16,7 +16,7 @@ Get all persistence permissions for the application.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.GET_FILE_ACCESS_PERSIST
+**Required permissions:** [ohos.permission.GET_FILE_ACCESS_PERSIST](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_file_access_persist)
 
 **Model restriction:** This API can be used only in the stage model.
 

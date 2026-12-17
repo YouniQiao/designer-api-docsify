@@ -20,7 +20,7 @@ Obtains the installation package. This API uses an asynchronous callback to retu
 
 **Substitutes:** null
 
-**Required permissions:** ohos.permission.INSTALL_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle)
 
 <!--Device-bundle-function getBundleInstaller(callback: AsyncCallback<BundleInstaller>): void--><!--Device-bundle-function getBundleInstaller(callback: AsyncCallback<BundleInstaller>): void-End-->
 
@@ -49,7 +49,7 @@ Obtains the installation package. This API uses a promise to return the result.
 
 **Substitutes:** null
 
-**Required permissions:** ohos.permission.INSTALL_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle)
 
 <!--Device-bundle-function getBundleInstaller(): Promise<BundleInstaller>--><!--Device-bundle-function getBundleInstaller(): Promise<BundleInstaller>-End-->
 

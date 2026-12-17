@@ -146,6 +146,12 @@ Callback invoked when the swipe state of the list item changes.
 
 **Type:** (state: SwipeActionState) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| state | [SwipeActionState](arkts-arkui-listitem-comp-swipeactionstate-e.md) | Yes |  |
+
 **Since:** 11
 
 **Model restriction:** This API can be used only in the stage model.

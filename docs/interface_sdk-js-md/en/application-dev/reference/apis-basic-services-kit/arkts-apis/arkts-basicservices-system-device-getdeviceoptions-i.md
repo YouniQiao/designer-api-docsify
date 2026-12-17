@@ -50,6 +50,13 @@ Callback invoked when the API call fails. **data** is the error object or error 
 
 **Type:** (data: any, code: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | any | Yes |  |
+| code | number | Yes |  |
+
 **Since:** 3
 
 **Deprecated since:** 6
@@ -69,6 +76,12 @@ success?: (data: DeviceResponse) => void
 Callback invoked when the API call is successful. **data** is the device information returned. If this parameter is not passed, the device information cannot be obtained. You are advised to set this callback.
 
 **Type:** (data: DeviceResponse) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | [DeviceResponse](arkts-basicservices-system-device-deviceresponse-i.md) | Yes |  |
 
 **Since:** 3
 

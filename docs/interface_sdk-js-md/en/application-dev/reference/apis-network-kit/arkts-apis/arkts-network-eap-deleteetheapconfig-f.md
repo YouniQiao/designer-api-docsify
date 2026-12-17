@@ -16,7 +16,7 @@ Deletes the persisted 802.1X EAP configuration and stops any ongoing auto-authen
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_EAP
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_EAP](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionenterprise_manage_eap)
 
 **Model restriction:** This API can be used only in the stage model.
 

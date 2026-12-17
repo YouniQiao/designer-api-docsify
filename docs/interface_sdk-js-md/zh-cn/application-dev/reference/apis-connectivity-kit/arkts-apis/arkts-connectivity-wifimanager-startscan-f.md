@@ -14,14 +14,14 @@ function startScan(): void
 
 启动Wi-Fi扫描。
 
-- 应用程序在前台运行时，两分钟内最多可扫描四次。  
-- 在后台运行时，三十分钟内最多可扫描一次。  
-- 通过[on('wifiScanStateChange')](arkts-connectivity-wifimanager-on-f.md#onwifiscanstatechange)订阅扫描状  
+- 应用程序在前台运行时，两分钟内最多可扫描四次。 
+- 在后台运行时，三十分钟内最多可扫描一次。 
+- 通过[on('wifiScanStateChange')](arkts-connectivity-wifimanager-on-f.md#onwifiscanstatechange)订阅扫描状 
 态变更事件，监听扫描完成通知。
 
 **起始版本：** 21
 
-**需要权限：** ohos.permission.SET_WIFI_INFO
+**需要权限：** [ohos.permission.SET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_wifi_info)
 
 <!--Device-wifiManager-function startScan(): void--><!--Device-wifiManager-function startScan(): void-End-->
 

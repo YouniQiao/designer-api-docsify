@@ -20,7 +20,7 @@ Checks whether DND mode is supported. This API uses an asynchronous callback to 
 
 **Substitutes:** [isSupportDoNotDisturbMode](arkts-notification-notificationmanager-issupportdonotdisturbmode-f-sys.md#issupportdonotdisturbmode-1)(callback: AsyncCallback&lt;boolean&gt;)
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function supportDoNotDisturbMode(callback: AsyncCallback<boolean>): void--><!--Device-notification-function supportDoNotDisturbMode(callback: AsyncCallback<boolean>): void-End-->
 
@@ -68,7 +68,7 @@ Checks whether DND mode is supported. This API uses a promise to return the resu
 
 **Substitutes:** [isSupportDoNotDisturbMode](arkts-notification-notificationmanager-issupportdonotdisturbmode-f-sys.md)()
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function supportDoNotDisturbMode(): Promise<boolean>--><!--Device-notification-function supportDoNotDisturbMode(): Promise<boolean>-End-->
 

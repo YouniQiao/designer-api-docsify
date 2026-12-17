@@ -20,7 +20,7 @@ function getAddressesFromLocationName(request: GeoCodeRequest, callback: AsyncCa
 
 **替代接口：** [getAddressesFromLocationName](arkts-location-geolocationmanager-getaddressesfromlocationname-f.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function getAddressesFromLocationName(request: GeoCodeRequest, callback: AsyncCallback<Array<GeoAddress>>): void--><!--Device-geolocation-function getAddressesFromLocationName(request: GeoCodeRequest, callback: AsyncCallback<Array<GeoAddress>>): void-End-->
 
@@ -63,7 +63,7 @@ function getAddressesFromLocationName(request: GeoCodeRequest): Promise<Array<Ge
 
 **替代接口：** [getAddressesFromLocationName](arkts-location-geolocationmanager-getaddressesfromlocationname-f.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function getAddressesFromLocationName(request: GeoCodeRequest): Promise<Array<GeoAddress>>--><!--Device-geolocation-function getAddressesFromLocationName(request: GeoCodeRequest): Promise<Array<GeoAddress>>-End-->
 

@@ -18,7 +18,7 @@ Starts the device selection module to show the list of available devices on the 
 
 **Deprecated since:** 22
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -80,7 +80,7 @@ Starts the device selection module to show the list of available devices on the 
 
 **Deprecated since:** 22
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -144,7 +144,7 @@ Starts the device selection module to show the list of available devices on the 
 
 **Deprecated since:** 22
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **Model restriction:** This API can be used only in the stage model.
 

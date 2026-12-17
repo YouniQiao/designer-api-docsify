@@ -20,7 +20,7 @@ Instructs the widgets to make themselves visible. This API uses an asynchronous 
 
 **Substitutes:** [notifyFormsVisible](arkts-form-formhost-notifyformsvisible-f-sys.md)
 
-**Required permissions:** ohos.permission.REQUIRE_FORM
+**Required permissions:** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function notifyFormsVisible(formIds: Array<string>, isVisible: boolean, callback: AsyncCallback<void>): void--><!--Device-formHost-function notifyFormsVisible(formIds: Array<string>, isVisible: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -67,7 +67,7 @@ Instructs the widgets to make themselves visible. This API uses a promise to ret
 
 **Substitutes:** [notifyFormsVisible](arkts-form-formhost-notifyformsvisible-f-sys.md)
 
-**Required permissions:** ohos.permission.REQUIRE_FORM
+**Required permissions:** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function notifyFormsVisible(formIds: Array<string>, isVisible: boolean): Promise<void>--><!--Device-formHost-function notifyFormsVisible(formIds: Array<string>, isVisible: boolean): Promise<void>-End-->
 

@@ -2615,7 +2615,7 @@ onNativeEmbedMouseEvent(callback: MouseInfoCallback)
 
 Triggered when the following operations are performed on the same-layer tag:
 
-- Tapping or holding with the left, middle, or right mouse button.  
+- Tapping or holding with the left, middle, or right mouse button. 
 - Tapping or holding the left, middle, or right mouse button using the touchpad.
 
 **Since:** 20

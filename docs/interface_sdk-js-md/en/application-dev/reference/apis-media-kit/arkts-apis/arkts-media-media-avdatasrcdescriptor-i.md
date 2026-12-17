@@ -28,6 +28,14 @@ Callback function implemented by users, which is used to fill data. buffer - The
 
 **Type:** (buffer: ArrayBuffer, length: number, pos?: number) =&gt; number
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| buffer | ArrayBuffer | Yes |  |
+| length | number | Yes |  |
+| pos | number | No |  |
+
 **Since:** 10
 
 **Atomic service API:** This API can be used in atomic services since API version 11.

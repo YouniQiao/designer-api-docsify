@@ -16,7 +16,7 @@ Obtains all the disposed rules set for the current user.
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.MANAGE_DISPOSED_APP_STATUS or ohos.permission.GET_DISPOSED_APP_STATUS
+**Required permissions:** [ohos.permission.MANAGE_DISPOSED_APP_STATUS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_disposed_app_status) or [ohos.permission.GET_DISPOSED_APP_STATUS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_disposed_app_status)
 
 <!--Device-appControl-function getAllDisposedRules(): Array<DisposedRuleConfiguration>--><!--Device-appControl-function getAllDisposedRules(): Array<DisposedRuleConfiguration>-End-->
 

@@ -20,7 +20,7 @@ Obtains the country code.
 
 **Substitutes:** [getCountryCode](arkts-connectivity-wifimanager-getcountrycode-f.md)
 
-**Required permissions:** ohos.permission.GET_WIFI_INFO
+**Required permissions:** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifi-function getCountryCode(): string--><!--Device-wifi-function getCountryCode(): string-End-->
 

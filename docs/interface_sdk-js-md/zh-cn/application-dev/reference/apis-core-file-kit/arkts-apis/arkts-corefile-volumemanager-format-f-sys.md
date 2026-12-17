@@ -16,7 +16,7 @@ function format(volumeId: string, fsType: string, callback: AsyncCallback<void>)
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MOUNT_FORMAT_MANAGER
+**需要权限：** [ohos.permission.MOUNT_FORMAT_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmount_format_manager)
 
 <!--Device-volumeManager-function format(volumeId: string, fsType: string, callback: AsyncCallback<void>): void--><!--Device-volumeManager-function format(volumeId: string, fsType: string, callback: AsyncCallback<void>): void-End-->
 
@@ -75,7 +75,7 @@ function format(volumeId: string, fsType: string): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MOUNT_FORMAT_MANAGER
+**需要权限：** [ohos.permission.MOUNT_FORMAT_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmount_format_manager)
 
 <!--Device-volumeManager-function format(volumeId: string, fsType: string): Promise<void>--><!--Device-volumeManager-function format(volumeId: string, fsType: string): Promise<void>-End-->
 

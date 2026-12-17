@@ -4,7 +4,6 @@
 export interface UploadRequestOptions
 ```
 
-
 > **NOTE:** 
 > 
 > This API has been supported since API version 3 and deprecated since API version 9. You are advised to use
@@ -75,6 +74,13 @@ fail?: (data: any, code: number) => void
 Called when uploading fails.
 
 **Type:** (data: any, code: number) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | any | Yes |  |
+| code | number | Yes |  |
 
 **Since:** 3
 
@@ -155,6 +161,12 @@ success?: (data: UploadResponse) => void
 Called when the files are uploaded successfully.
 
 **Type:** (data: UploadResponse) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | [UploadResponse](arkts-basicservices-system-request-uploadresponse-i.md) | Yes |  |
 
 **Since:** 3
 

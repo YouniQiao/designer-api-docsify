@@ -16,7 +16,7 @@ Adds a device to the list of blocked devices of the hotspot. Devices in the list
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.SET_WIFI_INFO and ohos.permission.MANAGE_WIFI_HOTSPOT
+**Required permissions:** [ohos.permission.SET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_wifi_info) and [ohos.permission.MANAGE_WIFI_HOTSPOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_hotspot)
 
 <!--Device-wifiManager-function addHotspotBlockList(stationInfo: StationInfo): void--><!--Device-wifiManager-function addHotspotBlockList(stationInfo: StationInfo): void-End-->
 

@@ -113,8 +113,8 @@ startAbilityForResultAsCaller(want: Want, options?: StartOptions): Promise<Abili
 
 使用设置的caller信息启动一个Ability，caller信息由want携带，在系统服务层识别，Ability可以在onCreate生命周期的want参数中获取到caller信息。使用该接口启动一个Ability时，want的caller信息不会被当前自身的应用信息覆盖，系统服务层可获取到初始caller的信息。使用Promise异步回调。
 
-- 正常情况下可通过调用[terminateSelfWithResult](arkts-ability-uiabilitycontext-c.md#terminateselfwithresult-1)接口使之终止并且返回结果给调用方。  
-- 异常情况下比如杀死Ability会返回异常信息给调用方，异常信息中resultCode为-1。  
+- 正常情况下可通过调用[terminateSelfWithResult](arkts-ability-uiabilitycontext-c.md#terminateselfwithresult-1)接口使之终止并且返回结果给调用方。 
+- 异常情况下比如杀死Ability会返回异常信息给调用方，异常信息中resultCode为-1。 
 - 如果被启动的Ability模式是单实例模式，不同应用多次调用该接口启动这个Ability，当这个Ability调用[terminateSelfWithResult](arkts-ability-uiabilitycontext-c.md#terminateselfwithresult-1)接口使之终止时，只将正常结果返回给最后一个调用方，其它调用方返回异常信息，异常信息中resultCode为-1。
 
 > **说明：** 
@@ -233,7 +233,7 @@ startServiceExtensionAbilityWithAccount(want: Want, accountId: number): Promise<
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -357,7 +357,7 @@ startUIAbilitiesInSplitWindowMode(primaryWindowId: number, secondaryWant: Want):
 
 **起始版本：** 21
 
-**需要权限：** ohos.permission.START_ABILITIES_FROM_BACKGROUND
+**需要权限：** [ohos.permission.START_ABILITIES_FROM_BACKGROUND](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstart_abilities_from_background)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

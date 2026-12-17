@@ -20,7 +20,7 @@ function downloadFile(context: BaseContext, config: DownloadConfig, callback: As
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-request-function downloadFile(context: BaseContext, config: DownloadConfig, callback: AsyncCallback<DownloadTask>): void--><!--Device-request-function downloadFile(context: BaseContext, config: DownloadConfig, callback: AsyncCallback<DownloadTask>): void-End-->
 
@@ -83,7 +83,7 @@ function downloadFile(context: BaseContext, config: DownloadConfig): Promise<Dow
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-request-function downloadFile(context: BaseContext, config: DownloadConfig): Promise<DownloadTask>--><!--Device-request-function downloadFile(context: BaseContext, config: DownloadConfig): Promise<DownloadTask>-End-->
 

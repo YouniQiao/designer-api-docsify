@@ -24,9 +24,9 @@ import { cert } from '@kit.DeviceCertificateKit';
 allowDownloadIntermediateCa?: boolean
 ```
 
-是否允许从网络下载中间CA证书。默认值为false。  
-- true：当构建证书链缺失中间证书时，尝试使用证书AIA扩展中颁发者地址下载颁发者证书，解决证书链不完整的问题；  
-- false：不允许从网络下载中间的CA证书。  
+是否允许从网络下载中间CA证书。默认值为false。 
+- true：当构建证书链缺失中间证书时，尝试使用证书AIA扩展中颁发者地址下载颁发者证书，解决证书链不完整的问题； 
+- false：不允许从网络下载中间的CA证书。 
 <br>下载地址从证书的AIA扩展中获取，仅支持HTTP。若要使用网络进行下载，需要申请ohos.permission.INTERNET权限。关于权限配置的详细信息，请参见声明权限[Declaring Permissions](../../../security/AccessToken/declare-permissions.md)。
 
 **类型：** boolean
@@ -149,8 +149,8 @@ keyUsage?: Array<KeyUsageType>
 partialChain?: boolean
 ```
 
-是否允许部分链验证。默认值为false。  
-- true：允许使用信任证书中的任意证书作为信任锚，而非必须追溯到根证书；  
+是否允许部分链验证。默认值为false。 
+- true：允许使用信任证书中的任意证书作为信任锚，而非必须追溯到根证书； 
 - false：构建证书链时必须追溯到根证书。
 
 **类型：** boolean
@@ -213,8 +213,8 @@ trustedCerts?: Array<X509Cert>
 trustSystemCa?: boolean
 ```
 
-是否信任系统CA。默认值为false。  
-- true：使用系统预置的CA证书库作为信任锚；  
+是否信任系统CA。默认值为false。 
+- true：使用系统预置的CA证书库作为信任锚； 
 - false：不使用系统预置的CA证书库作为信任锚。
 
 **类型：** boolean

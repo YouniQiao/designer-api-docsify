@@ -20,7 +20,7 @@ Prints files. This API uses an asynchronous callback to return the result. To st
 
 **Substitutes:** [print](#print-3)(files: Array&lt;string&gt;, context: Context, callback: AsyncCallback&lt;PrintTask&gt;)
 
-**Required permissions:** ohos.permission.PRINT
+**Required permissions:** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-print-function print(files: Array<string>, callback: AsyncCallback<PrintTask>): void--><!--Device-print-function print(files: Array<string>, callback: AsyncCallback<PrintTask>): void-End-->
 
@@ -76,7 +76,7 @@ Prints files. This API uses a promise to return the result. To start the system 
 
 **Substitutes:** [print](#print-4)(files: Array&lt;string&gt;, context: Context)
 
-**Required permissions:** ohos.permission.PRINT
+**Required permissions:** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-print-function print(files: Array<string>): Promise<PrintTask>--><!--Device-print-function print(files: Array<string>): Promise<PrintTask>-End-->
 
@@ -131,7 +131,7 @@ Prints files. The system print preview page is started. This API uses an asynchr
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.PRINT
+**Required permissions:** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-print-function print(files: Array<string>, context: Context, callback: AsyncCallback<PrintTask>): void--><!--Device-print-function print(files: Array<string>, context: Context, callback: AsyncCallback<PrintTask>): void-End-->
 
@@ -200,7 +200,7 @@ Prints files. The system print preview page is started. This API uses a promise 
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.PRINT
+**Required permissions:** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-print-function print(files: Array<string>, context: Context): Promise<PrintTask>--><!--Device-print-function print(files: Array<string>, context: Context): Promise<PrintTask>-End-->
 
@@ -273,7 +273,7 @@ Prints a file. This API uses a promise to return the result. Currently, only the
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.PRINT
+**Required permissions:** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-print-function print(jobName: string, printAdapter: PrintDocumentAdapter, printAttributes: PrintAttributes,    context: Context): Promise<PrintTask>--><!--Device-print-function print(jobName: string, printAdapter: PrintDocumentAdapter, printAttributes: PrintAttributes,    context: Context): Promise<PrintTask>-End-->
 

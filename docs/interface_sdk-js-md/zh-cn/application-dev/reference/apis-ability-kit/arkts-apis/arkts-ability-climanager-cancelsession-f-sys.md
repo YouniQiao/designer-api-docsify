@@ -25,7 +25,7 @@ function cancelSession(sessionId: string, signal?: CancellationSignal): Promise<
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.EXEC_CLI_TOOL
+**需要权限：** ohos.permission.EXEC_CLI_TOOL(仅面向系统应用开放)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

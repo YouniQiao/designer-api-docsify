@@ -28,7 +28,7 @@ createCalendar(calendarAccount: CalendarAccount): Promise<Calendar>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.WRITE_CALENDAR or ohos.permission.WRITE_WHOLE_CALENDAR
+**需要权限：** [ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar) or [ohos.permission.WRITE_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_whole_calendar)
 
 <!--Device-CalendarManager-createCalendar(calendarAccount: CalendarAccount): Promise<Calendar>--><!--Device-CalendarManager-createCalendar(calendarAccount: CalendarAccount): Promise<Calendar>-End-->
 
@@ -86,7 +86,7 @@ createCalendar(calendarAccount: CalendarAccount, callback: AsyncCallback<Calenda
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.WRITE_CALENDAR or ohos.permission.WRITE_WHOLE_CALENDAR
+**需要权限：** [ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar) or [ohos.permission.WRITE_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_whole_calendar)
 
 <!--Device-CalendarManager-createCalendar(calendarAccount: CalendarAccount, callback: AsyncCallback<Calendar>): void--><!--Device-CalendarManager-createCalendar(calendarAccount: CalendarAccount, callback: AsyncCallback<Calendar>): void-End-->
 
@@ -144,7 +144,7 @@ deleteCalendar(calendar: Calendar): Promise<void>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.WRITE_CALENDAR or ohos.permission.WRITE_WHOLE_CALENDAR
+**需要权限：** [ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar) or [ohos.permission.WRITE_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_whole_calendar)
 
 <!--Device-CalendarManager-deleteCalendar(calendar: Calendar): Promise<void>--><!--Device-CalendarManager-deleteCalendar(calendar: Calendar): Promise<void>-End-->
 
@@ -213,7 +213,7 @@ deleteCalendar(calendar: Calendar, callback: AsyncCallback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.WRITE_CALENDAR or ohos.permission.WRITE_WHOLE_CALENDAR
+**需要权限：** [ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar) or [ohos.permission.WRITE_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_whole_calendar)
 
 <!--Device-CalendarManager-deleteCalendar(calendar: Calendar, callback: AsyncCallback<void>): void--><!--Device-CalendarManager-deleteCalendar(calendar: Calendar, callback: AsyncCallback<void>): void-End-->
 
@@ -327,7 +327,7 @@ getAllCalendars(): Promise<Calendar[]>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_CALENDAR or ohos.permission.READ_WHOLE_CALENDAR
+**需要权限：** [ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar) or [ohos.permission.READ_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_whole_calendar)
 
 <!--Device-CalendarManager-getAllCalendars(): Promise<Calendar[]>--><!--Device-CalendarManager-getAllCalendars(): Promise<Calendar[]>-End-->
 
@@ -379,7 +379,7 @@ getAllCalendars(callback: AsyncCallback<Calendar[]>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_CALENDAR or ohos.permission.READ_WHOLE_CALENDAR
+**需要权限：** [ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar) or [ohos.permission.READ_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_whole_calendar)
 
 <!--Device-CalendarManager-getAllCalendars(callback: AsyncCallback<Calendar[]>): void--><!--Device-CalendarManager-getAllCalendars(callback: AsyncCallback<Calendar[]>): void-End-->
 
@@ -431,7 +431,7 @@ getCalendar(calendarAccount?: CalendarAccount): Promise<Calendar>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_CALENDAR or ohos.permission.READ_WHOLE_CALENDAR
+**需要权限：** [ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar) or [ohos.permission.READ_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_whole_calendar)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -487,7 +487,7 @@ getCalendar(calendarAccount: CalendarAccount, callback: AsyncCallback<Calendar>)
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_CALENDAR or ohos.permission.READ_WHOLE_CALENDAR
+**需要权限：** [ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar) or [ohos.permission.READ_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_whole_calendar)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -550,7 +550,7 @@ getCalendar(callback: AsyncCallback<Calendar>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_CALENDAR or ohos.permission.READ_WHOLE_CALENDAR
+**需要权限：** [ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar) or [ohos.permission.READ_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_whole_calendar)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 

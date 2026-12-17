@@ -30,7 +30,7 @@ Get Related Entities, Smart Label
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -73,7 +73,7 @@ Searches media assets based on the provided query. This API uses a promise to re
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -114,7 +114,7 @@ Get Search Suggestion.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 **Model restriction:** This API can be used only in the stage model.
 

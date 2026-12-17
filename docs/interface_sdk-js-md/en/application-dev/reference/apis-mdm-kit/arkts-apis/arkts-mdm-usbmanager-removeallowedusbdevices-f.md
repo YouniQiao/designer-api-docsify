@@ -16,13 +16,13 @@ Removes allowed USB devices.
 
 Use cases:
 
-- Revoke access permissions for certain USB devices in enterprise security management scenarios.  
-- Enable device administrators to dynamically adjust the list of allowed USB devices.  
+- Revoke access permissions for certain USB devices in enterprise security management scenarios. 
+- Enable device administrators to dynamically adjust the list of allowed USB devices. 
 - Remove USB devices from the trustlist when they are no longer needed or pose a security risk.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_USB
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_USB](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_usb)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -44,7 +44,7 @@ Use cases:
 | [9200001](../errorcode-enterpriseDeviceManager.md#9200001-deviceadmin-not-enabled) | The application is not an administrator application of the device. |
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-permission-denied) | The administrator application does not have permission to manage the device. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 **Examples**
 

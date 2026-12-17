@@ -16,7 +16,7 @@ function isDefaultNetMetered(callback: AsyncCallback<boolean>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_NETWORK_INFO
+**需要权限：** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 <!--Device-connection-function isDefaultNetMetered(callback: AsyncCallback<boolean>): void--><!--Device-connection-function isDefaultNetMetered(callback: AsyncCallback<boolean>): void-End-->
 
@@ -60,7 +60,7 @@ function isDefaultNetMetered(): Promise<boolean>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_NETWORK_INFO
+**需要权限：** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 <!--Device-connection-function isDefaultNetMetered(): Promise<boolean>--><!--Device-connection-function isDefaultNetMetered(): Promise<boolean>-End-->
 

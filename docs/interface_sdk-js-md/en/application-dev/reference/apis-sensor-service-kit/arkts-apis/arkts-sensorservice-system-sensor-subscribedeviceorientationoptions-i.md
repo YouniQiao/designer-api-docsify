@@ -34,6 +34,13 @@ Callback invoked when an API call fails. The callback parameters are **data** of
 
 **Type:** (data: string, code: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | string | Yes |  |
+| code | number | Yes |  |
+
 **Since:** 6
 
 **Deprecated since:** 8
@@ -58,8 +65,8 @@ Default value: **'normal'**
 
 Possible values:
 
-- **'game'**: called at an interval of 20 ms, which is applicable to gaming scenarios.  
-- **'ui'**: called at an interval of 60 ms, which is applicable to UI updating scenarios.  
+- **'game'**: called at an interval of 20 ms, which is applicable to gaming scenarios. 
+- **'ui'**: called at an interval of 60 ms, which is applicable to UI updating scenarios. 
 - **'normal'**: called at an interval of 200 ms, which is applicable to power-saving scenarios.
 
 **Type:** string
@@ -85,6 +92,12 @@ success: (data: DeviceOrientationResponse) => void
 Callback invoked when the device orientation sensor data changes. The callback parameter is a **DeviceOrientationResponse** object.
 
 **Type:** (data: DeviceOrientationResponse) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | [DeviceOrientationResponse](arkts-sensorservice-system-sensor-deviceorientationresponse-i.md) | Yes |  |
 
 **Since:** 6
 

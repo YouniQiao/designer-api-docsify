@@ -34,7 +34,7 @@ ohos.permission.DISTRIBUTED_DATASYNC
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -184,7 +184,7 @@ Security level of the KV store.
 walStartCheckpointSize?: number
 ```
 
-Size threshold in KB for starting an automatic checkpoint. When the WAL file size reaches this value, a checkpoint is triggered to merge the WAL content back into the main database file. Unit: KB. Value range: [16, 524288]. Default value: 204800. NOTE:  
+Size threshold in KB for starting an automatic checkpoint. When the WAL file size reaches this value, a checkpoint is triggered to merge the WAL content back into the main database file. Unit: KB. Value range: [16, 524288]. Default value: 204800. NOTE: 
 - Larger values reduce the checkpoint frequency but increase the WAL file size and peak memory usage.
 
 **Type:** number

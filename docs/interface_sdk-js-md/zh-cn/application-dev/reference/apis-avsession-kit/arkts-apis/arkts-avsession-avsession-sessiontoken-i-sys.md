@@ -32,7 +32,7 @@ pid?: number
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_MEDIA_RESOURCES
+**需要权限：** [ohos.permission.MANAGE_MEDIA_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_media_resources)
 
 <!--Device-SessionToken-pid?: long--><!--Device-SessionToken-pid?: long-End-->
 
@@ -52,7 +52,7 @@ sessionId: string
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_MEDIA_RESOURCES
+**需要权限：** [ohos.permission.MANAGE_MEDIA_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_media_resources)
 
 <!--Device-SessionToken-sessionId: string--><!--Device-SessionToken-sessionId: string-End-->
 
@@ -72,7 +72,7 @@ uid?: number
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_MEDIA_RESOURCES
+**需要权限：** [ohos.permission.MANAGE_MEDIA_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_media_resources)
 
 <!--Device-SessionToken-uid?: long--><!--Device-SessionToken-uid?: long-End-->
 

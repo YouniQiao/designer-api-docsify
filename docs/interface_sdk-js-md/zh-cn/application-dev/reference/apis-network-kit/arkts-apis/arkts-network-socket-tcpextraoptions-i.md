@@ -60,7 +60,7 @@ socketLinger?: {on: boolean, linger: number}
 
 socket是否继续逗留。
 
-- on：是否逗留（true：逗留；false：不逗留）。  
+- on：是否逗留（true：逗留；false：不逗留）。 
 - linger：逗留时长，单位毫秒（ms），取值范围为0~65535。
 
 当入参on设置为true时，才需要设置。

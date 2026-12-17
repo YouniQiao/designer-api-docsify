@@ -8,31 +8,31 @@ declare interface ContextMenuOptions
 
 **表1：同时设置offset与placement时菜单的偏移位置**
 
-| placement设置的值 | 菜单的偏移量说明 |  
-| ------------------------------------------------------------ | ------------------------------------------------------------ |  
-| Placement.TopLeft、Placement.Top、Placement.TopRight | offset的x为正数，菜单相对组件向右进行偏移，offset的y为正数，菜单相对组件向上进行偏移。 |  
-| Placement.BottomLeft、Placement.Bottom、Placement.BottomRight | offset的x为正数，菜单相对组件向左进行偏移，offset的y为正数，菜单相对组件向下进行偏移。 |  
+| placement设置的值 | 菜单的偏移量说明 | 
+| ------------------------------------------------------------ | ------------------------------------------------------------ | 
+| Placement.TopLeft、Placement.Top、Placement.TopRight | offset的x为正数，菜单相对组件向右进行偏移，offset的y为正数，菜单相对组件向上进行偏移。 | 
+| Placement.BottomLeft、Placement.Bottom、Placement.BottomRight | offset的x为正数，菜单相对组件向左进行偏移，offset的y为正数，菜单相对组件向下进行偏移。 | 
 | Placement.RightTop、Placement.Right、Placement.RightBottom | offset的x为正数，菜单相对组件向右进行偏移，offset的y为正数，菜单相对组件向下进行偏移。 |
 
 **表2：同时设置arrowOffset与placement时菜单箭头的默认位置**
 
-| placement设置的值 | 菜单箭头的位置说明 |  
-| ------------------------------------------- | ------------------------------------------------------------ |  
-| Placement.Top、Placement.Bottom | 箭头显示在水平方向且默认居中，且距离菜单左侧边缘距离为箭头安全距离。 |  
-| Placement.Left、Placement.Right | 箭头显示在垂直方向且默认居中，且距离菜单上侧距离为箭头安全距离。 |  
-| Placement.TopLeft、Placement.BottomLeft | 箭头默认显示在水平方向，且距离菜单左侧边缘距离为箭头安全距离。 |  
-| Placement.TopRight、Placement.BottomRight | 箭头默认显示在水平方向，且距离菜单右侧距离为箭头安全距离。 |  
-| Placement.LeftTop、Placement.RightTop | 箭头默认显示在垂直方向，且距离菜单上侧距离为箭头安全距离。 |  
+| placement设置的值 | 菜单箭头的位置说明 | 
+| ------------------------------------------- | ------------------------------------------------------------ | 
+| Placement.Top、Placement.Bottom | 箭头显示在水平方向且默认居中，且距离菜单左侧边缘距离为箭头安全距离。 | 
+| Placement.Left、Placement.Right | 箭头显示在垂直方向且默认居中，且距离菜单上侧距离为箭头安全距离。 | 
+| Placement.TopLeft、Placement.BottomLeft | 箭头默认显示在水平方向，且距离菜单左侧边缘距离为箭头安全距离。 | 
+| Placement.TopRight、Placement.BottomRight | 箭头默认显示在水平方向，且距离菜单右侧距离为箭头安全距离。 | 
+| Placement.LeftTop、Placement.RightTop | 箭头默认显示在垂直方向，且距离菜单上侧距离为箭头安全距离。 | 
 | Placement.LeftBottom、Placement.RightBottom | 箭头默认显示在垂直方向，且距离菜单下侧距离为箭头安全距离。 |
 
 **表3：enableArrow为true且placement未设置或者值为非法值的菜单默认位置**
 
-| 接口 | 菜单默认位置 |  
-|------|-------------|  
-| [bindMenu](arkts-arkui-common-comp-commonmethod-c.md#bindmenu-1) | Placement.BottomLeft |  
-| [bindMenu<sup>11+</sup>](arkts-arkui-common-comp-commonmethod-c.md#bindmenu-2) | Placement.BottomLeft |  
-| [bindContextMenu<sup>8+</sup>](arkts-arkui-common-comp-commonmethod-c.md#bindcontextmenu-1) | Placement.Top |  
-| [bindContextMenu<sup>12+</sup>](arkts-arkui-common-comp-commonmethod-c.md#bindcontextmenu-2) | Placement.BottomLeft |  
+| 接口 | 菜单默认位置 | 
+|------|-------------| 
+| [bindMenu](arkts-arkui-common-comp-commonmethod-c.md#bindmenu-1) | Placement.BottomLeft | 
+| [bindMenu<sup>11+</sup>](arkts-arkui-common-comp-commonmethod-c.md#bindmenu-2) | Placement.BottomLeft | 
+| [bindContextMenu<sup>8+</sup>](arkts-arkui-common-comp-commonmethod-c.md#bindcontextmenu-1) | Placement.Top | 
+| [bindContextMenu<sup>12+</sup>](arkts-arkui-common-comp-commonmethod-c.md#bindcontextmenu-2) | Placement.BottomLeft | 
 | [bindContextMenuWithResponse<sup>23+</sup>](arkts-arkui-common-comp-commonmethod-c.md#bindcontextmenuwithresponse-1) | Placement.Top |
 
 **起始版本：** 10
@@ -908,8 +908,8 @@ preview?: MenuPreviewMode | CustomBuilder
 
 **说明：** 
 
-- 不支持responseType为ResponseType.RightClick时触发，如果responseType为ResponseType.RightClick，则不会显示预览内容。  
-- 当未设置preview参数或preview参数设置为MenuPreviewMode.NONE时，enableArrow参数生效。  
+- 不支持responseType为ResponseType.RightClick时触发，如果responseType为ResponseType.RightClick，则不会显示预览内容。 
+- 当未设置preview参数或preview参数设置为MenuPreviewMode.NONE时，enableArrow参数生效。 
 - 当preview参数设置为MenuPreviewMode.IMAGE或CustomBuilder时，enableArrow为true时也不显示箭头。
 
 **类型：** [MenuPreviewMode](arkts-arkui-common-comp-menupreviewmode-e.md) &#124; [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md)
@@ -1073,11 +1073,11 @@ targetSpace?: LengthMetrics
 
 **说明：** 
 
-- 同时使用targetSpace与offset时，两者会叠加生效。推荐使用targetSpace设置菜单与目标的间距，使用offset设置菜单弹出位置的偏移量。  
-- 二级菜单会避让targetSpace范围。  
-- 设置为负数或undefined时，菜单与目标组件之间的间距为默认8vp，且子菜单不避让targetSpace。  
-- targetSpace属性在存在默认placement时可直接生效，无默认placement的场景，需配合placement属性使用才可生效。  
-- anchorPosition的优先级要高于targetSpace。  
+- 同时使用targetSpace与offset时，两者会叠加生效。推荐使用targetSpace设置菜单与目标的间距，使用offset设置菜单弹出位置的偏移量。 
+- 二级菜单会避让targetSpace范围。 
+- 设置为负数或undefined时，菜单与目标组件之间的间距为默认8vp，且子菜单不避让targetSpace。 
+- targetSpace属性在存在默认placement时可直接生效，无默认placement的场景，需配合placement属性使用才可生效。 
+- anchorPosition的优先级要高于targetSpace。 
 - 不支持设置百分比。
 
 **类型：** [LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md)

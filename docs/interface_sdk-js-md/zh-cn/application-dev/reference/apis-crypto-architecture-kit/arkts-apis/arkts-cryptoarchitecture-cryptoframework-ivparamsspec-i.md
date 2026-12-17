@@ -37,8 +37,8 @@ iv: DataBlob
 
 加解密参数iv。常见长度如下：
 
-- AES的CBC|CTR|OFB|CFB模式：iv长度为16字节。  
-- 3DES的CBC|OFB|CFB模式：iv长度为8字节。  
+- AES的CBC|CTR|OFB|CFB模式：iv长度为16字节。 
+- 3DES的CBC|OFB|CFB模式：iv长度为8字节。 
 - SM4<sup>10+</sup>的CBC|CTR|OFB|CFB模式：iv长度为16字节。
 
 **类型：** [DataBlob](arkts-cryptoarchitecture-cryptoframework-datablob-i.md)

@@ -20,7 +20,7 @@ Unbinds a peripheral device. You must call **bindDevice** to bind the device fir
 
 **Substitutes:** [unbindDriverWithDeviceId](arkts-driverdevelopment-devicemanager-unbinddriverwithdeviceid-f.md)(deviceId: number)
 
-**Required permissions:** ohos.permission.ACCESS_EXTENSIONAL_DEVICE_DRIVER
+**Required permissions:** [ohos.permission.ACCESS_EXTENSIONAL_DEVICE_DRIVER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_extensional_device_driver)
 
 <!--Device-deviceManager-function unbindDevice(deviceId: number, callback: AsyncCallback<number>): void--><!--Device-deviceManager-function unbindDevice(deviceId: number, callback: AsyncCallback<number>): void-End-->
 
@@ -76,7 +76,7 @@ Unbinds a peripheral device. You must call **bindDevice** to bind the device fir
 
 **Substitutes:** [unbindDriverWithDeviceId](arkts-driverdevelopment-devicemanager-unbinddriverwithdeviceid-f.md)(deviceId: number)
 
-**Required permissions:** ohos.permission.ACCESS_EXTENSIONAL_DEVICE_DRIVER
+**Required permissions:** [ohos.permission.ACCESS_EXTENSIONAL_DEVICE_DRIVER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_extensional_device_driver)
 
 <!--Device-deviceManager-function unbindDevice(deviceId: number): Promise<number>--><!--Device-deviceManager-function unbindDevice(deviceId: number): Promise<number>-End-->
 

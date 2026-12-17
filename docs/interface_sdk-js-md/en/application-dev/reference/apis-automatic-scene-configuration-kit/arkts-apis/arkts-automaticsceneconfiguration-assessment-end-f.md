@@ -16,7 +16,7 @@ Ends an assessment session.
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.ASSESSMENT_CONFIGURATION
+**Required permissions:** [ohos.permission.ASSESSMENT_CONFIGURATION](../../../security/AccessToken/restricted-permissions.md#ohospermissionassessment_configuration)
 
 **Model restriction:** This API can be used only in the stage model.
 

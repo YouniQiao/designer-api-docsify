@@ -229,9 +229,9 @@ canLoop?: boolean
 
 Whether cyclic scrolling is supported.
 
-- **true**: cyclic scrolling is supported. The year is linked and incremented or decremented as the month scrolls  
-cyclically, and the month is linked and incremented or decremented as the day scrolls cyclically.  
-- **false**: cyclic scrolling is not supported. When the year, month, or day reaches the top or bottom of its  
+- **true**: cyclic scrolling is supported. The year is linked and incremented or decremented as the month scrolls 
+cyclically, and the month is linked and incremented or decremented as the day scrolls cyclically. 
+- **false**: cyclic scrolling is not supported. When the year, month, or day reaches the top or bottom of its 
 column, it can no longer be scrolled, and the year, month, and day can no longer be linked and incremented or decremented.
 
 Default value: **true**
@@ -325,8 +325,8 @@ enableHapticFeedback?: boolean
 
 Whether to enable touch feedback.
 
-- **true**: enable touch feedback (select this when you need to provide operation feedback to users).  
-- **false**: disable touch feedback (select this when touch feedback is not needed or the device does not support  
+- **true**: enable touch feedback (select this when you need to provide operation feedback to users). 
+- **false**: disable touch feedback (select this when touch feedback is not needed or the device does not support 
 it).
 
 Default value: **true**
@@ -335,7 +335,7 @@ Default value: **true**
 
 1. After this parameter is set to **true**, whether it takes effect depends on whether the system hardware
 supports it.
-2. To enable touch feedback, configure the **requestPermissions** field in the "module" of the  
+2. To enable touch feedback, configure the **requestPermissions** field in the "module" of the 
 **src/main/module.json5** file of the project to enable the vibration permission. The configuration is as follows:
 
 "requestPermissions": [{"name": "ohos.permission.VIBRATE"}]
@@ -362,7 +362,7 @@ enableHoverMode?: boolean
 
 Whether to respond to the hover state. The hover state refers to the interaction mode when devices such as foldable devices are in the hover folded state, rather than mouse hover.
 
-- true: respond to the hover state.  
+- true: respond to the hover state. 
 - **false**: do not respond to the hover state.
 
 Default value: **false**
@@ -413,7 +413,7 @@ lunar?: boolean
 
 Whether the date is displayed in the lunar calendar.
 
-- **true**: displayed in the lunar calendar.  
+- **true**: displayed in the lunar calendar. 
 - **false**: not displayed in the lunar calendar.
 
 Default value: **false**
@@ -445,7 +445,7 @@ lunarSwitch?: boolean
 
 Whether to display the switch for switching to the lunar calendar.
 
-- **true**: display the switch for switching to the lunar calendar.  
+- **true**: display the switch for switching to the lunar calendar. 
 - **false**: do not display the switch for switching to the lunar calendar.
 
 Default value: **false**
@@ -629,9 +629,9 @@ Event callback after the dialog box is displayed.
 
 **NOTE:** 
 
-1. The normal timing sequence is: **onWillAppear** &gt;  
+1. The normal timing sequence is: **onWillAppear** &gt; 
 > **onDidAppear** &gt;>
-(**onDateAccept**\/**onCancel**\/**onDateChange**) &gt;  
+(**onDateAccept**\/**onCancel**\/**onDateChange**) &gt; 
 > **onWillDisappear** &gt;
 > **onDidDisappear**.
 2. Callback events that change the display effect of the dialog box set in **onDidAppear** take effect the next
@@ -662,7 +662,7 @@ Event callback after the dialog box disappears.
 
 **NOTE:** 
 
-1. The normal timing sequence is: **onWillAppear** &gt;  
+1. The normal timing sequence is: **onWillAppear** &gt; 
 > **onDidAppear** &gt;
 > (onDateAccept/onCancel/onDateChange)
 > 
@@ -694,7 +694,7 @@ Event callback before the dialog box display animation.
 
 **NOTE:** 
 
-1. The normal timing sequence is: **onWillAppear** &gt;  
+1. The normal timing sequence is: **onWillAppear** &gt; 
 > **onDidAppear** &gt;
 > (onDateAccept/onCancel/onDateChange)
 > 
@@ -729,7 +729,7 @@ Event callback before the dialog box exit animation.
 
 **NOTE:** 
 
-1. The normal timing sequence is: **onWillAppear** &gt;  
+1. The normal timing sequence is: **onWillAppear** &gt; 
 > **onDidAppear** &gt;
 > (onDateAccept/onCancel/onDateChange)
 > 
@@ -820,7 +820,7 @@ showTime?: boolean
 
 Whether to display the time picker in the dialog box.
 
-- **true**: display the time picker.  
+- **true**: display the time picker. 
 - **false**: do not display the time picker.
 
 Default value: **false**
@@ -857,8 +857,8 @@ System material of the dialog box.
 
 **NOTE:** 
 
-- The default value is an **ImmersiveMaterial** object whose style of **ImmersiveOptions** is  
-**ImmersiveStyle.ULTRA_THICK**. When set to **undefined**, it is consistent with the default value. Different materials have different effects. For details about **ImmersiveMaterial**, see the [SystemUiMaterial](arkts-arkui-common-comp-systemuimaterial-t.md) type definition.  
+- The default value is an **ImmersiveMaterial** object whose style of **ImmersiveOptions** is 
+**ImmersiveStyle.ULTRA_THICK**. When set to **undefined**, it is consistent with the default value. Different materials have different effects. For details about **ImmersiveMaterial**, see the [SystemUiMaterial](arkts-arkui-common-comp-systemuimaterial-t.md) type definition. 
 - This interface affects the background color [backgroundColor](arkts-arkui-common-comp-commonmethod-c.md#backgroundcolor-1), background blur [backgroundBlurStyle](arkts-arkui-common-comp-commonmethod-c.md#backgroundblurstyle-1), background blur effect [backgroundBlurStyleOptions](arkts-arkui-common-comp-backgroundblurstyleoptions-i.md), background effect [backgroundEffect](arkts-arkui-common-comp-commonmethod-c.md#backgroundeffect-1), border color [borderColor](arkts-arkui-common-comp-commonmethod-c.md#bordercolor), border width [borderWidth](arkts-arkui-common-comp-commonmethod-c.md#borderwidth), and shadow [shadow](arkts-arkui-common-comp-commonmethod-c.md#shadow-1). When the system material is set, the preceding interfaces do not take effect.
 
 **Type:** [SystemUiMaterial](arkts-arkui-common-comp-systemuimaterial-t.md)
@@ -920,7 +920,7 @@ useMilitaryTime?: boolean
 
 Whether the time picker displayed in the dialog box uses the 24-hour format. This parameter takes effect only when **showTime** is **true**.
 
-- true: display the 24-hour format.  
+- true: display the 24-hour format. 
 - false: display the 12-hour format.
 
 Default value: **false**
@@ -958,6 +958,12 @@ Supported since API version 8 and deprecated since API version 10. Use **onDateA
 
 **Type:** (value: DatePickerResult) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| value | [DatePickerResult](arkts-arkui-datepicker-comp-datepickerresult-i.md) | Yes |  |
+
 **Since:** 8
 
 **Deprecated since:** 10
@@ -983,6 +989,12 @@ Triggered when the current selected item changes as the sliding picker in the di
 Supported since API version 8 and deprecated since API version 10. Use onDateChange instead.
 
 **Type:** (value: DatePickerResult) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| value | [DatePickerResult](arkts-arkui-datepicker-comp-datepickerresult-i.md) | Yes |  |
 
 **Since:** 8
 

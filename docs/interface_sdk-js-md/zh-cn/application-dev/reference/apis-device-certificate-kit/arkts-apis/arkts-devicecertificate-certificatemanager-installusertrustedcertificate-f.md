@@ -16,7 +16,7 @@ function installUserTrustedCertificate(certificate: CertBlob) : Promise<CMResult
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_ENTERPRISE_USER_TRUSTED_CERT or ohos.permission.ACCESS_USER_TRUSTED_CERT
+**需要权限：** [ohos.permission.ACCESS_ENTERPRISE_USER_TRUSTED_CERT](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionaccess_enterprise_user_trusted_cert) or [ohos.permission.ACCESS_USER_TRUSTED_CERT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_trusted_cert)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

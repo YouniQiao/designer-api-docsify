@@ -16,7 +16,7 @@ Updates the data for the signing or signature verification operation. It needs t
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.ACCESS_CERT_MANAGER
+**Required permissions:** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager)
 
 <!--Device-certificateManager-function update(handle: Uint8Array, data: Uint8Array, callback: AsyncCallback<void>): void--><!--Device-certificateManager-function update(handle: Uint8Array, data: Uint8Array, callback: AsyncCallback<void>): void-End-->
 
@@ -74,7 +74,7 @@ Updates the data for the signing or signature verification operation. This API u
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.ACCESS_CERT_MANAGER
+**Required permissions:** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager)
 
 <!--Device-certificateManager-function update(handle: Uint8Array, data: Uint8Array): Promise<void>--><!--Device-certificateManager-function update(handle: Uint8Array, data: Uint8Array): Promise<void>-End-->
 

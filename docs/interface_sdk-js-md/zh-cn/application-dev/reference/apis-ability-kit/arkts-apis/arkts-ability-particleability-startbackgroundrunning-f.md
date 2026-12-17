@@ -20,7 +20,7 @@ function startBackgroundRunning(id: number, request: NotificationRequest, callba
 
 **替代接口：** [startBackgroundRunning](../../apis-background-tasks-kit/arkts-apis/arkts-backgroundtasks-backgroundtaskmanager-startbackgroundrunning-f.md)
 
-**需要权限：** ohos.permission.KEEP_BACKGROUND_RUNNING
+**需要权限：** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 
@@ -95,7 +95,7 @@ function startBackgroundRunning(id: number, request: NotificationRequest): Promi
 
 **替代接口：** [startBackgroundRunning](../../apis-background-tasks-kit/arkts-apis/arkts-backgroundtasks-backgroundtaskmanager-startbackgroundrunning-f.md)
 
-**需要权限：** ohos.permission.KEEP_BACKGROUND_RUNNING
+**需要权限：** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 

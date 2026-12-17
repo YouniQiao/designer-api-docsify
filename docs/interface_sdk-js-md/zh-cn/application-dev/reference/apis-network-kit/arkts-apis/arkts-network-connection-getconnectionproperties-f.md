@@ -16,7 +16,7 @@ function getConnectionProperties(netHandle: NetHandle, callback: AsyncCallback<C
 
 **起始版本：** 8
 
-**需要权限：** ohos.permission.GET_NETWORK_INFO
+**需要权限：** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 <!--Device-connection-function getConnectionProperties(netHandle: NetHandle, callback: AsyncCallback<ConnectionProperties>): void--><!--Device-connection-function getConnectionProperties(netHandle: NetHandle, callback: AsyncCallback<ConnectionProperties>): void-End-->
 
@@ -72,7 +72,7 @@ function getConnectionProperties(netHandle: NetHandle): Promise<ConnectionProper
 
 **起始版本：** 8
 
-**需要权限：** ohos.permission.GET_NETWORK_INFO
+**需要权限：** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 <!--Device-connection-function getConnectionProperties(netHandle: NetHandle): Promise<ConnectionProperties>--><!--Device-connection-function getConnectionProperties(netHandle: NetHandle): Promise<ConnectionProperties>-End-->
 

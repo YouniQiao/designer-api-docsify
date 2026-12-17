@@ -16,7 +16,7 @@ Converts the USB function list in the numeric mask format to a string in Device 
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MANAGE_USB_CONFIG
+**Required permissions:** [ohos.permission.MANAGE_USB_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_usb_config)
 
 <!--Device-usbManager-function getStringFromFunctions(funcs: FunctionType): string--><!--Device-usbManager-function getStringFromFunctions(funcs: FunctionType): string-End-->
 

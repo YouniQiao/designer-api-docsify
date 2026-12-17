@@ -18,7 +18,7 @@ function sppConnect(deviceId: string, options: SppOptions, callback: AsyncCallba
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_BLUETOOTH
+**需要权限：** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 <!--Device-socket-function sppConnect(deviceId: string, options: SppOptions, callback: AsyncCallback<int>): void--><!--Device-socket-function sppConnect(deviceId: string, options: SppOptions, callback: AsyncCallback<int>): void-End-->
 

@@ -16,7 +16,7 @@ Obtains the connection information of the data network specified by **NetHandle*
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.GET_NETWORK_INFO
+**Required permissions:** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 <!--Device-connection-function getConnectionProperties(netHandle: NetHandle, callback: AsyncCallback<ConnectionProperties>): void--><!--Device-connection-function getConnectionProperties(netHandle: NetHandle, callback: AsyncCallback<ConnectionProperties>): void-End-->
 
@@ -72,7 +72,7 @@ Obtains the connection information of the data network specified by **NetHandle*
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.GET_NETWORK_INFO
+**Required permissions:** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 <!--Device-connection-function getConnectionProperties(netHandle: NetHandle): Promise<ConnectionProperties>--><!--Device-connection-function getConnectionProperties(netHandle: NetHandle): Promise<ConnectionProperties>-End-->
 

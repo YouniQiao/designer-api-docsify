@@ -66,7 +66,7 @@ Query the upload state of the cloud file list.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -107,7 +107,7 @@ Pause the upload of the cloud file.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -143,7 +143,7 @@ Registers to cloud file upload progress change. This method uses a callback to g
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -178,7 +178,7 @@ Resume the upload of the cloud file.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -214,7 +214,7 @@ Unregisters from cloud file upload progress change.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 **Model restriction:** This API can be used only in the stage model.
 

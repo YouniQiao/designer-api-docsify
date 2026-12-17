@@ -95,7 +95,7 @@ hdrBrightnessRatio(ratio: number): Filter
 **起始版本：** 24
 
 **需要权限：** 
-- API版本24+：ohos.permission.HDR_BRIGHTNESS
+- API版本24+：[ohos.permission.HDR_BRIGHTNESS](../../../security/AccessToken/permissions-for-all.md#ohospermissionhdr_brightness)
 - API版本20-23：N/A
 
 <!--Device-Filter-hdrBrightnessRatio(ratio: double): Filter--><!--Device-Filter-hdrBrightnessRatio(ratio: double): Filter-End-->

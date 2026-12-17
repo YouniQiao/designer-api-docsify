@@ -32,7 +32,7 @@ A constructor used to create an instance of the **DowngradeDownload** class with
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 <!--Device-DowngradeDownload-constructor(bundleName: string)--><!--Device-DowngradeDownload-constructor(bundleName: string)-End-->
 
@@ -82,7 +82,7 @@ Obtains the size and count of files for applications requiring full download, in
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 <!--Device-DowngradeDownload-getCloudFileInfo(): Promise<CloudFileInfo>--><!--Device-DowngradeDownload-getCloudFileInfo(): Promise<CloudFileInfo>-End-->
 
@@ -135,7 +135,7 @@ Repeated triggering of a full download task will throw an error (22400006).
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 <!--Device-DowngradeDownload-startDownload(callback: Callback<DownloadProgress>): Promise<void>--><!--Device-DowngradeDownload-startDownload(callback: Callback<DownloadProgress>): Promise<void>-End-->
 
@@ -202,7 +202,7 @@ Start to migrate the downloaded full data to the specified public directory of f
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -241,7 +241,7 @@ Stops the full download task triggered by [startDownload](#startdownload). This 
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 <!--Device-DowngradeDownload-stopDownload(): Promise<void>--><!--Device-DowngradeDownload-stopDownload(): Promise<void>-End-->
 

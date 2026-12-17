@@ -6,9 +6,9 @@ This module supports multiple biometric authentication methods (face, fingerprin
 
 This module applies to the following scenarios:
 
-- Device unlocking authentication.  
-- Financial payment verification.  
-- Application login protection.  
+- Device unlocking authentication. 
+- Financial payment verification. 
+- Application login protection. 
 - Confirmation for sensitive operations.
 
 **Since:** 6

@@ -14,8 +14,8 @@ export interface LocalUpdater
 
 **实现机制**：
 
-- 校验机制：验证升级包是否为官方发布且未被篡改，检查签名、完整性和版本兼容性。  
-- 安装机制：解压并写入升级包内容到系统分区，准备重启应用新版本。  
+- 校验机制：验证升级包是否为官方发布且未被篡改，检查签名、完整性和版本兼容性。 
+- 安装机制：解压并写入升级包内容到系统分区，准备重启应用新版本。 
 - 安全保证：必须先校验升级包，确保来源可信后方可安装。
 
 **起始版本：** 9
@@ -46,16 +46,16 @@ applyNewVersion(upgradeFiles: Array<UpgradeFile>, callback: AsyncCallback<void>)
 
 调用顺序说明：
 
-- 必须先调用verifyUpgradePackage校验升级包并校验通过后，才能调用本方法安装升级包。  
-- 未校验直接调用本方法可能导致安装失败或系统损坏，必须先调用verifyUpgradePackage校验升级包。  
-- 调用成功后，系统将解压并写入升级包内容到系统分区，准备重启以应用新版本，开发者可通过监听事件跟踪安装进度。  
+- 必须先调用verifyUpgradePackage校验升级包并校验通过后，才能调用本方法安装升级包。 
+- 未校验直接调用本方法可能导致安装失败或系统损坏，必须先调用verifyUpgradePackage校验升级包。 
+- 调用成功后，系统将解压并写入升级包内容到系统分区，准备重启以应用新版本，开发者可通过监听事件跟踪安装进度。 
 - 通过安装升级包可以完成系统版本更新。
 
 使用场景：从本地存储设备(如SD卡)进行系统升级、完成本地升级流程。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-LocalUpdater-applyNewVersion(upgradeFiles: Array<UpgradeFile>, callback: AsyncCallback<void>): void--><!--Device-LocalUpdater-applyNewVersion(upgradeFiles: Array<UpgradeFile>, callback: AsyncCallback<void>): void-End-->
 
@@ -122,16 +122,16 @@ applyNewVersion(upgradeFiles: Array<UpgradeFile>): Promise<void>
 
 调用顺序说明：
 
-- 必须先调用verifyUpgradePackage校验升级包并校验通过后，才能调用本方法安装升级包。  
-- 未校验直接调用本方法可能导致安装失败或系统损坏，必须先调用verifyUpgradePackage校验升级包。  
-- 调用成功后，系统将解压并写入升级包内容到系统分区，准备重启以应用新版本，可通过监听事件跟踪安装进度。  
+- 必须先调用verifyUpgradePackage校验升级包并校验通过后，才能调用本方法安装升级包。 
+- 未校验直接调用本方法可能导致安装失败或系统损坏，必须先调用verifyUpgradePackage校验升级包。 
+- 调用成功后，系统将解压并写入升级包内容到系统分区，准备重启以应用新版本，可通过监听事件跟踪安装进度。 
 - 通过安装升级包可以完成系统版本更新。
 
 使用场景：从本地存储设备(如SD卡)进行系统升级、完成本地升级流程。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-LocalUpdater-applyNewVersion(upgradeFiles: Array<UpgradeFile>): Promise<void>--><!--Device-LocalUpdater-applyNewVersion(upgradeFiles: Array<UpgradeFile>): Promise<void>-End-->
 
@@ -203,8 +203,8 @@ off(eventClassifyInfo: EventClassifyInfo, taskCallback?: UpgradeTaskCallback): v
 
 **配对调用说明**：
 
-- 与on()配对使用，用于取消已注册的事件监听。  
-- 须在已通过on()注册监听后，才能调用本方法取消监听。  
+- 与on()配对使用，用于取消已注册的事件监听。 
+- 须在已通过on()注册监听后，才能调用本方法取消监听。 
 - 建议在升级流程结束后或页面销毁时调用，及时释放资源。
 
 **起始版本：** 9
@@ -269,13 +269,13 @@ on(eventClassifyInfo: EventClassifyInfo, taskCallback: UpgradeTaskCallback): voi
 
 **配对调用**：
 
-- 调用on()注册监听后，必须在不再需要监听时调用off()取消监听。  
-- 未调用off()取消监听会导致内存泄漏，影响系统性能。  
+- 调用on()注册监听后，必须在不再需要监听时调用off()取消监听。 
+- 未调用off()取消监听会导致内存泄漏，影响系统性能。 
 - 建议在升级流程结束后或页面销毁时调用off()。
 
 **使用建议**：
 
-- 在调用applyNewVersion等长时间操作前注册监听。  
+- 在调用applyNewVersion等长时间操作前注册监听。 
 - 在操作完成或收到最终事件后取消监听。
 
 **起始版本：** 9
@@ -340,9 +340,9 @@ verifyUpgradePackage(upgradeFile: UpgradeFile, certsFile: string, callback: Asyn
 
 **调用顺序说明**：
 
-- 升级包必须从设备厂商官网或官方渠道下载，确保来源可信。使用非官方渠道下载的升级包可能存在安全风险。  
-- 必须先调用verifyUpgradePackage校验升级包并校验通过后，才能调用applyNewVersion安装升级包。  
-- 未校验直接调用applyNewVersion会导致安装失败，可能造成系统损坏。  
+- 升级包必须从设备厂商官网或官方渠道下载，确保来源可信。使用非官方渠道下载的升级包可能存在安全风险。 
+- 必须先调用verifyUpgradePackage校验升级包并校验通过后，才能调用applyNewVersion安装升级包。 
+- 未校验直接调用applyNewVersion会导致安装失败，可能造成系统损坏。 
 - 校验通过后的升级包可用于后续安装流程。
 
 **相关方法**：
@@ -351,7 +351,7 @@ verifyUpgradePackage(upgradeFile: UpgradeFile, certsFile: string, callback: Asyn
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-LocalUpdater-verifyUpgradePackage(upgradeFile: UpgradeFile, certsFile: string, callback: AsyncCallback<void>): void--><!--Device-LocalUpdater-verifyUpgradePackage(upgradeFile: UpgradeFile, certsFile: string, callback: AsyncCallback<void>): void-End-->
 
@@ -424,14 +424,14 @@ verifyUpgradePackage(upgradeFile: UpgradeFile, certsFile: string): Promise<void>
 
 **调用顺序说明**：
 
-- 升级包必须从设备厂商官网或官方渠道下载，确保来源可信。使用非官方渠道下载的升级包可能存在安全风险。  
-- 必须先调用verifyUpgradePackage校验升级包并校验通过后，才能调用applyNewVersion安装升级包。  
-- 未校验直接调用applyNewVersion会导致安装失败，可能造成系统损坏。  
+- 升级包必须从设备厂商官网或官方渠道下载，确保来源可信。使用非官方渠道下载的升级包可能存在安全风险。 
+- 必须先调用verifyUpgradePackage校验升级包并校验通过后，才能调用applyNewVersion安装升级包。 
+- 未校验直接调用applyNewVersion会导致安装失败，可能造成系统损坏。 
 - 校验通过后的升级包可用于后续安装流程。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-LocalUpdater-verifyUpgradePackage(upgradeFile: UpgradeFile, certsFile: string): Promise<void>--><!--Device-LocalUpdater-verifyUpgradePackage(upgradeFile: UpgradeFile, certsFile: string): Promise<void>-End-->
 

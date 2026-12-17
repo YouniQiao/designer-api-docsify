@@ -16,7 +16,7 @@ Obtains all SIM card messages. This API uses an asynchronous callback to return 
 
 **Since:** 7
 
-**Required permissions:** ohos.permission.RECEIVE_SMS
+**Required permissions:** [ohos.permission.RECEIVE_SMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_sms)
 
 <!--Device-sms-function getAllSimMessages(slotId: int, callback: AsyncCallback<Array<SimShortMessage>>): void--><!--Device-sms-function getAllSimMessages(slotId: int, callback: AsyncCallback<Array<SimShortMessage>>): void-End-->
 
@@ -69,7 +69,7 @@ Obtains all SIM card messages. This API uses a promise to return the result.
 
 **Since:** 7
 
-**Required permissions:** ohos.permission.RECEIVE_SMS
+**Required permissions:** [ohos.permission.RECEIVE_SMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_sms)
 
 <!--Device-sms-function getAllSimMessages(slotId: int): Promise<Array<SimShortMessage>>--><!--Device-sms-function getAllSimMessages(slotId: int): Promise<Array<SimShortMessage>>-End-->
 

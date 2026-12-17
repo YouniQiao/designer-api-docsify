@@ -16,7 +16,7 @@ Get the configuration of system VPN network by the specified vpnId.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MANAGE_VPN
+**Required permissions:** [ohos.permission.MANAGE_VPN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_vpn)
 
 <!--Device-vpn-function getSysVpnConfig(vpnId: string): Promise<SysVpnConfig>--><!--Device-vpn-function getSysVpnConfig(vpnId: string): Promise<SysVpnConfig>-End-->
 

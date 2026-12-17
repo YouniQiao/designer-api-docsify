@@ -20,7 +20,7 @@ function getSimAccountInfo(slotId: number, callback: AsyncCallback<IccAccountInf
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.GET_TELEPHONY_STATE
+**需要权限：** [ohos.permission.GET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_telephony_state)
 
 <!--Device-sim-function getSimAccountInfo(slotId: int, callback: AsyncCallback<IccAccountInfo>): void--><!--Device-sim-function getSimAccountInfo(slotId: int, callback: AsyncCallback<IccAccountInfo>): void-End-->
 
@@ -38,7 +38,7 @@ function getSimAccountInfo(slotId: number, callback: AsyncCallback<IccAccountInf
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied.<br>**适用版本：** 10 - 22 |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [8300001](../errorcode-telephony.md#8300001-输入参数不在处理范围内) | Invalid parameter value. |
 | [8300002](../errorcode-telephony.md#8300002-服务连接失败) | Service connection failed. |
 | [8300003](../errorcode-telephony.md#8300003-系统内部错误) | System internal error. |
@@ -76,7 +76,7 @@ function getSimAccountInfo(slotId: number): Promise<IccAccountInfo>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.GET_TELEPHONY_STATE
+**需要权限：** [ohos.permission.GET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_telephony_state)
 
 <!--Device-sim-function getSimAccountInfo(slotId: int): Promise<IccAccountInfo>--><!--Device-sim-function getSimAccountInfo(slotId: int): Promise<IccAccountInfo>-End-->
 
@@ -99,7 +99,7 @@ function getSimAccountInfo(slotId: number): Promise<IccAccountInfo>
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied.<br>**适用版本：** 10 - 22 |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [8300001](../errorcode-telephony.md#8300001-输入参数不在处理范围内) | Invalid parameter value. |
 | [8300002](../errorcode-telephony.md#8300002-服务连接失败) | Service connection failed. |
 | [8300003](../errorcode-telephony.md#8300003-系统内部错误) | System internal error. |

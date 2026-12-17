@@ -82,7 +82,7 @@ Adds a data record to this pasteboard, and adds its type to **mimeTypes** in [Pa
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types;  3. Parameter verification failed. |
 | [12900002](../errorcode-pasteboard.md#12900002-maximum-number-of-records-reached) | The number of records exceeds the upper limit.<br>**Applicable version:** 9 |
 
 **Examples**
@@ -402,7 +402,7 @@ Obtains the record with a specific index from the pasteboard.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 | [12900001](../errorcode-pasteboard.md#12900001-index-out-of-range) | The index is out of range. |
 
 **Examples**
@@ -502,7 +502,7 @@ Checks whether the pasteboard contains data of the specified MIME type.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 
 **Examples**
 
@@ -557,10 +557,10 @@ pasteStart(): void
 
 Notifies the pasteboard service to retain the cross-device channel before reading data from the pasteboard. The cross-device link is used to connect to the peer device and transfer files from the peer device to the local device. If this API is not called, the cross-device link will be automatically disconnected 30 seconds later. It is applicable to the cross-device pasting scenario. This API is used when you need to ensure that the cross-device channel for pasteboard data transfer remains connected for subsequent reading of the pasteboard data from the peer device.
 
-- This API must be used with [pasteComplete](#pastecomplete) in pairs.  
-- Calling sequence: Call **pasteStart()** to notify the system to reserve the channel. After data processing is  
-complete, call **pasteComplete()** to notify the system that the processing is complete.  
-- If **pasteComplete()** is not called, the cross-device channel will not be correctly closed, affecting  
+- This API must be used with [pasteComplete](#pastecomplete) in pairs. 
+- Calling sequence: Call **pasteStart()** to notify the system to reserve the channel. After data processing is 
+complete, call **pasteComplete()** to notify the system that the processing is complete. 
+- If **pasteComplete()** is not called, the cross-device channel will not be correctly closed, affecting 
 subsequent cross-device pasteboard operations.
 
 **Since:** 12
@@ -612,7 +612,7 @@ Removes the record with a specific index from the pasteboard.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 | [12900001](../errorcode-pasteboard.md#12900001-index-out-of-range) | The index is out of range. |
 
 **Examples**
@@ -649,7 +649,7 @@ Replaces the record with a specific index from the pasteboard.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 | [12900001](../errorcode-pasteboard.md#12900001-index-out-of-range) | The index is out of range. |
 
 **Examples**
@@ -686,7 +686,7 @@ Sets a [PasteDataProperty](arkts-basicservices-pasteboard-pastedataproperty-i.md
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 
 **Examples**
 
@@ -903,7 +903,7 @@ Obtains the record with a specific index from the pasteboard.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 
 **Examples**
 
@@ -946,7 +946,7 @@ Checks whether the pasteboard contains data of the specified type.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 
 **Examples**
 
@@ -989,7 +989,7 @@ Removes the record with a specific index from the pasteboard.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 
 **Examples**
 

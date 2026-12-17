@@ -80,7 +80,7 @@ import { securityManager } from '@kit.MDMKit';
 
 | 名称 | 说明 |
 | --- | --- |
-| [getPasswordPolicy](arkts-mdm-securitymanager-getpasswordpolicy-f-sys.md#getpasswordpolicy-3) | 获取设备锁屏口令策略。 |
+| [getPasswordPolicy](arkts-mdm-securitymanager-getpasswordpolicy-f-sys.md#getpasswordpolicy-1) | 获取设备锁屏口令策略。 |
 | [getDeviceEncryptionStatus](arkts-mdm-securitymanager-getdeviceencryptionstatus-f-sys.md#getdeviceencryptionstatus-1) | 查询设备文件系统加密状态。 |
 | [getSecurityPatchTag](arkts-mdm-securitymanager-getsecuritypatchtag-f-sys.md#getsecuritypatchtag-1) | 查询设备安全补丁Tag。 |
 <!--DelEnd-->

@@ -36,7 +36,7 @@ Starts user authentication. This API uses an asynchronous callback to return the
 
 **Substitutes:** [start](arkts-userauthentication-userauth-authinstance-i.md#start)
 
-**Required permissions:** ohos.permission.ACCESS_BIOMETRIC
+**Required permissions:** [ohos.permission.ACCESS_BIOMETRIC](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_biometric)
 
 <!--Device-Authenticator-execute(type: AuthType, level: SecureLevel, callback: AsyncCallback<number>): void--><!--Device-Authenticator-execute(type: AuthType, level: SecureLevel, callback: AsyncCallback<number>): void-End-->
 
@@ -79,7 +79,7 @@ Starts user authentication. This API uses a promise to return the result.
 
 **Substitutes:** [start](arkts-userauthentication-userauth-authinstance-i.md#start)
 
-**Required permissions:** ohos.permission.ACCESS_BIOMETRIC
+**Required permissions:** [ohos.permission.ACCESS_BIOMETRIC](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_biometric)
 
 <!--Device-Authenticator-execute(type: AuthType, level: SecureLevel): Promise<number>--><!--Device-Authenticator-execute(type: AuthType, level: SecureLevel): Promise<number>-End-->
 

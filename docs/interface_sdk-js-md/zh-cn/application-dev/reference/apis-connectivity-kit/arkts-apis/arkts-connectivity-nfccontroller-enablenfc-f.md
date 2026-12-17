@@ -16,7 +16,7 @@ function enableNfc(): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_SECURE_SETTINGS
+**需要权限：** [ohos.permission.MANAGE_SECURE_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_secure_settings)
 
 <!--Device-nfcController-function enableNfc(): void--><!--Device-nfcController-function enableNfc(): void-End-->
 

@@ -20,7 +20,7 @@ function enableHotspot(): boolean
 
 **替代接口：** [enableHotspot](arkts-connectivity-wifimanager-enablehotspot-f-sys.md)
 
-**需要权限：** ohos.permission.MANAGE_WIFI_HOTSPOT
+**需要权限：** [ohos.permission.MANAGE_WIFI_HOTSPOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_hotspot)
 
 <!--Device-wifi-function enableHotspot(): boolean--><!--Device-wifi-function enableHotspot(): boolean-End-->
 

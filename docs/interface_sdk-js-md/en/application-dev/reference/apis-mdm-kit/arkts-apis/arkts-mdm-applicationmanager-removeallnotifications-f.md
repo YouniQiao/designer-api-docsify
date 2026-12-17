@@ -16,7 +16,7 @@ Delete all notifications of a specified user.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_NOTIFICATION
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_NOTIFICATION](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_notification)
 
 **Model restriction:** This API can be used only in the stage model.
 

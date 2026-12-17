@@ -16,7 +16,7 @@ Subscribes to notifications. After the subscription, the new message is received
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.NOTIFICATION_SYSTEM_SUBSCRIBER
+**Required permissions:** [ohos.permission.NOTIFICATION_SYSTEM_SUBSCRIBER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_system_subscriber)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -80,7 +80,7 @@ Subscribes to notifications. After the subscription, the new message is received
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.NOTIFICATION_SYSTEM_SUBSCRIBER
+**Required permissions:** [ohos.permission.NOTIFICATION_SYSTEM_SUBSCRIBER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_system_subscriber)
 
 **Model restriction:** This API can be used only in the stage model.
 

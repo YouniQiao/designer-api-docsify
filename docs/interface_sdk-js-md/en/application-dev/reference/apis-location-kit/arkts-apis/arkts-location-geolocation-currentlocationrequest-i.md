@@ -12,7 +12,7 @@ Configuring parameters in current location requests
 
 **Substitutes:** [CurrentLocationRequest](arkts-location-geolocationmanager-currentlocationrequest-i.md)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-export interface CurrentLocationRequest--><!--Device-geolocation-export interface CurrentLocationRequest-End-->
 

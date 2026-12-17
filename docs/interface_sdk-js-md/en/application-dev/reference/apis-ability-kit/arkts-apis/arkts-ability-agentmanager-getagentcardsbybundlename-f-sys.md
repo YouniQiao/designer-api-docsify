@@ -16,7 +16,7 @@ Gets all AgentCards within specified bundleName.
 
 **Since:** 24
 
-**Required permissions:** ohos.permission.GET_AGENT_CARD
+**Required permissions:** [ohos.permission.GET_AGENT_CARD](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_agent_card)
 
 **Model restriction:** This API can be used only in the stage model.
 

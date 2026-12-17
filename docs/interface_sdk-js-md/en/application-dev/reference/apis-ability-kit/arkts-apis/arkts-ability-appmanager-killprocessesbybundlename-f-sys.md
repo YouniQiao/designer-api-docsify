@@ -17,8 +17,8 @@ Kills a process by bundle name. This API uses a promise to return the result.
 **Since:** 9
 
 **Required permissions:** 
-- API version 14 and later: ohos.permission.KILL_APP_PROCESSES or ohos.permission.CLEAN_BACKGROUND_PROCESSES
-- API versions 9 to 13: ohos.permission.CLEAN_BACKGROUND_PROCESSES
+- API version 14 and later: [ohos.permission.KILL_APP_PROCESSES](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionkill_app_processes) or [ohos.permission.CLEAN_BACKGROUND_PROCESSES](../../../security/AccessToken/permissions-for-all.md#ohospermissionclean_background_processes)
+- API versions 9 to 13: [ohos.permission.CLEAN_BACKGROUND_PROCESSES](../../../security/AccessToken/permissions-for-all.md#ohospermissionclean_background_processes)
 
 <!--Device-appManager-function killProcessesByBundleName(bundleName: string): Promise<void>--><!--Device-appManager-function killProcessesByBundleName(bundleName: string): Promise<void>-End-->
 
@@ -44,7 +44,7 @@ Kills a process by bundle name. This API uses a promise to return the result.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000050](../errorcode-ability.md#16000050-internal-error) | Internal error. |
 
 <!--Del-->
@@ -83,8 +83,8 @@ Kills a process by bundle name. This API uses an asynchronous callback to return
 **Since:** 9
 
 **Required permissions:** 
-- API version 14 and later: ohos.permission.KILL_APP_PROCESSES or ohos.permission.CLEAN_BACKGROUND_PROCESSES
-- API versions 9 to 13: ohos.permission.CLEAN_BACKGROUND_PROCESSES
+- API version 14 and later: [ohos.permission.KILL_APP_PROCESSES](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionkill_app_processes) or [ohos.permission.CLEAN_BACKGROUND_PROCESSES](../../../security/AccessToken/permissions-for-all.md#ohospermissionclean_background_processes)
+- API versions 9 to 13: [ohos.permission.CLEAN_BACKGROUND_PROCESSES](../../../security/AccessToken/permissions-for-all.md#ohospermissionclean_background_processes)
 
 <!--Device-appManager-function killProcessesByBundleName(bundleName: string, callback: AsyncCallback<void>): void--><!--Device-appManager-function killProcessesByBundleName(bundleName: string, callback: AsyncCallback<void>): void-End-->
 
@@ -105,7 +105,7 @@ Kills a process by bundle name. This API uses an asynchronous callback to return
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000050](../errorcode-ability.md#16000050-internal-error) | Internal error. |
 
 <!--Del-->

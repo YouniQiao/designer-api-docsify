@@ -18,7 +18,7 @@ function updateBackgroundRunning(context: Context, bgModes: string[]): Promise<C
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.KEEP_BACKGROUND_RUNNING
+**需要权限：** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 
@@ -94,7 +94,7 @@ function updateBackgroundRunning(context: Context, request: ContinuousTaskReques
 
 **起始版本：** 21
 
-**需要权限：** ohos.permission.KEEP_BACKGROUND_RUNNING
+**需要权限：** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **原子化服务API：** 从API版本26.0.0开始，该接口支持在原子化服务中使用。
 

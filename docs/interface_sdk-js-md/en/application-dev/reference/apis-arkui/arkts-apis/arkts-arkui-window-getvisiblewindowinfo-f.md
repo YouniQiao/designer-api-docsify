@@ -17,7 +17,7 @@ Obtains information about visible main windows on the current screen. Visible ma
 **Since:** 18
 
 **Required permissions:** 
-- API version 18 and later: ohos.permission.VISIBLE_WINDOW_INFO
+- API version 18 and later: [ohos.permission.VISIBLE_WINDOW_INFO](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionvisible_window_info)
 - API versions 12 to 17: N/A
 
 <!--Device-window-function getVisibleWindowInfo(): Promise<Array<WindowInfo>>--><!--Device-window-function getVisibleWindowInfo(): Promise<Array<WindowInfo>>-End-->

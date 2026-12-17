@@ -16,7 +16,7 @@ Obtains the provision configuration file information of all applications based i
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.GET_INSTALLED_BUNDLE_LIST or (ohos.permission.GET_INSTALLED_BUNDLE_LIST and ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS)
+**Required permissions:** [ohos.permission.GET_INSTALLED_BUNDLE_LIST](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionget_installed_bundle_list) or ([ohos.permission.GET_INSTALLED_BUNDLE_LIST](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionget_installed_bundle_list) and [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts))
 
 **Model restriction:** This API can be used only in the stage model.
 

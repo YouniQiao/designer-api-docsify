@@ -30,6 +30,12 @@ onEvent: (info: SysEventInfo) => void
 
 **类型：** (info: SysEventInfo) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| info | [SysEventInfo](arkts-performanceanalysis-hisysevent-syseventinfo-i-sys.md) | 是 |  |
+
 **起始版本：** 9
 
 <!--Device-Watcher-onEvent: (info: SysEventInfo) => void--><!--Device-Watcher-onEvent: (info: SysEventInfo) => void-End-->

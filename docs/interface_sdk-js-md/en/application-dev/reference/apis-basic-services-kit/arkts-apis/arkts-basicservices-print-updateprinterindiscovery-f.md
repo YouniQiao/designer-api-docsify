@@ -16,7 +16,7 @@ Updates the printer capabilities to the printer discovery list. This API uses a 
 
 **Since:** 14
 
-**Required permissions:** ohos.permission.PRINT
+**Required permissions:** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-print-function updatePrinterInDiscovery(printerInformation: PrinterInformation): Promise<void>--><!--Device-print-function updatePrinterInDiscovery(printerInformation: PrinterInformation): Promise<void>-End-->
 

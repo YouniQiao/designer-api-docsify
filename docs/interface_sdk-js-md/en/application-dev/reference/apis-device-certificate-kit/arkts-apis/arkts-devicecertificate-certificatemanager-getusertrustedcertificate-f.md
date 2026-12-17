@@ -16,7 +16,7 @@ Obtains the detailed information about a user root CA certificate. This API uses
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.ACCESS_CERT_MANAGER
+**Required permissions:** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager)
 
 <!--Device-certificateManager-function getUserTrustedCertificate(certUri: string): Promise<CMResult>--><!--Device-certificateManager-function getUserTrustedCertificate(certUri: string): Promise<CMResult>-End-->
 

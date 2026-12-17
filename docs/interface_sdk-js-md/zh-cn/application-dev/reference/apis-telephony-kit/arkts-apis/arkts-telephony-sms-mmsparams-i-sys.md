@@ -82,7 +82,7 @@ slotId: number
 
 用于发送短信的SIM卡槽ID：
 
-- 0：卡槽1  
+- 0：卡槽1 
 - 1：卡槽2
 
 **类型：** number

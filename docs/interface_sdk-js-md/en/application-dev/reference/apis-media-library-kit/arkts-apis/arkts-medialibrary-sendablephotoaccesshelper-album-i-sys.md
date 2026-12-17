@@ -30,7 +30,7 @@ Obtains the face identifier on the cover of a portrait album or group photo albu
 
 **Since:** 13
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-Album-getFaceId(): Promise<string>--><!--Device-Album-getFaceId(): Promise<string>-End-->
 

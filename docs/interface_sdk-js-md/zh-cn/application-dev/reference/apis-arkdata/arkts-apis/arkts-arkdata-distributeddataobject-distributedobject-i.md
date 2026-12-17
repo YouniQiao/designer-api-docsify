@@ -4,7 +4,7 @@
 interface DistributedObject
 ```
 
-表示一个分布式数据对象。在使用以下接口前，需调用[createDistributedObject()](arkts-arkdata-distributeddataobject-createdistributedobject-f.md)获取DistributedObject对象。<br>  
+表示一个分布式数据对象。在使用以下接口前，需调用[createDistributedObject()](arkts-arkdata-distributeddataobject-createdistributedobject-f.md)获取DistributedObject对象。<br> 
 > **说明：** 
 > 
 > 从API version 8开始支持，从API version 9开始废弃，暂无替代接口。
@@ -250,7 +250,7 @@ setSessionId(sessionId?: string): boolean
 
 **替代接口：** [setSessionId](arkts-arkdata-distributeddataobject-dataobject-i.md#setsessionid-1)(sessionId: string, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-DistributedObject-setSessionId(sessionId?: string): boolean--><!--Device-DistributedObject-setSessionId(sessionId?: string): boolean-End-->
 

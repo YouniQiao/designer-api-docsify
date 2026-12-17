@@ -16,7 +16,7 @@ Reconnects to the network.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.SET_WIFI_INFO and ohos.permission.MANAGE_WIFI_CONNECTION
+**Required permissions:** [ohos.permission.SET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_wifi_info) and [ohos.permission.MANAGE_WIFI_CONNECTION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_connection)
 
 <!--Device-wifiManager-function reconnect(): void--><!--Device-wifiManager-function reconnect(): void-End-->
 

@@ -16,7 +16,7 @@ function uninstallPrivateCertificate(keyUri: string, callback: AsyncCallback<voi
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.ACCESS_CERT_MANAGER
+**需要权限：** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager)
 
 <!--Device-certificateManager-function uninstallPrivateCertificate(keyUri: string, callback: AsyncCallback<void>): void--><!--Device-certificateManager-function uninstallPrivateCertificate(keyUri: string, callback: AsyncCallback<void>): void-End-->
 
@@ -68,7 +68,7 @@ function uninstallPrivateCertificate(keyUri: string): Promise<void>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.ACCESS_CERT_MANAGER
+**需要权限：** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager)
 
 <!--Device-certificateManager-function uninstallPrivateCertificate(keyUri: string): Promise<void>--><!--Device-certificateManager-function uninstallPrivateCertificate(keyUri: string): Promise<void>-End-->
 

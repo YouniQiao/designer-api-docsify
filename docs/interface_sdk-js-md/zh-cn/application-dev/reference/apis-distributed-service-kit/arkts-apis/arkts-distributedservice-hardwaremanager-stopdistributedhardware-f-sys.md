@@ -16,7 +16,7 @@ function stopDistributedHardware(description: HardwareDescriptor): Promise<void>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.ACCESS_DISTRIBUTED_HARDWARE
+**需要权限：** [ohos.permission.ACCESS_DISTRIBUTED_HARDWARE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_distributed_hardware)
 
 <!--Device-hardwareManager-function stopDistributedHardware(description: HardwareDescriptor): Promise<void>--><!--Device-hardwareManager-function stopDistributedHardware(description: HardwareDescriptor): Promise<void>-End-->
 

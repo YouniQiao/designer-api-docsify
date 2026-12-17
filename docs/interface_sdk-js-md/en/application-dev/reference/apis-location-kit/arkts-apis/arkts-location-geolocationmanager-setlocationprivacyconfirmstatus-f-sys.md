@@ -16,7 +16,7 @@ Set location privacy protocol confirmation status.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_SECURE_SETTINGS
+**Required permissions:** [ohos.permission.MANAGE_SECURE_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_secure_settings)
 
 <!--Device-geoLocationManager-function setLocationPrivacyConfirmStatus(type: LocationPrivacyType, isConfirmed: boolean): void--><!--Device-geoLocationManager-function setLocationPrivacyConfirmStatus(type: LocationPrivacyType, isConfirmed: boolean): void-End-->
 

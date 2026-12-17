@@ -16,7 +16,7 @@ function reportNetDisconnected(netHandle: NetHandle, callback: AsyncCallback<voi
 
 **起始版本：** 8
 
-**需要权限：** ohos.permission.GET_NETWORK_INFO and ohos.permission.INTERNET
+**需要权限：** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info) and [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-connection-function reportNetDisconnected(netHandle: NetHandle, callback: AsyncCallback<void>): void--><!--Device-connection-function reportNetDisconnected(netHandle: NetHandle, callback: AsyncCallback<void>): void-End-->
 
@@ -71,7 +71,7 @@ function reportNetDisconnected(netHandle: NetHandle): Promise<void>
 
 **起始版本：** 8
 
-**需要权限：** ohos.permission.GET_NETWORK_INFO and ohos.permission.INTERNET
+**需要权限：** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info) and [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-connection-function reportNetDisconnected(netHandle: NetHandle): Promise<void>--><!--Device-connection-function reportNetDisconnected(netHandle: NetHandle): Promise<void>-End-->
 

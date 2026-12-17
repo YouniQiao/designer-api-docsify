@@ -16,7 +16,7 @@ function getHotspotConfig(): HotspotConfig
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_WIFI_INFO and ohos.permission.GET_WIFI_CONFIG
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info) and [ohos.permission.GET_WIFI_CONFIG](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_wifi_config)
 
 <!--Device-wifiManager-function getHotspotConfig(): HotspotConfig--><!--Device-wifiManager-function getHotspotConfig(): HotspotConfig-End-->
 

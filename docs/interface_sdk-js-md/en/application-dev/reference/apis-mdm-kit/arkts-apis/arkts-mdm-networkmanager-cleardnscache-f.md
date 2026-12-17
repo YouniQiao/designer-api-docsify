@@ -16,7 +16,7 @@ Clears the DNS cache of the specified network of the current user. After the DNS
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_NETWORK
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_NETWORK](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_network)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -18,7 +18,7 @@ Unsubscribes from data of the acceleration sensor. Call this method to cancel th
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.ACCELEROMETER
+**Required permissions:** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -81,7 +81,7 @@ Unsubscribes from data of the acceleration sensor. Call this method to cancel th
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.ACCELEROMETER
+**Required permissions:** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 **Atomic service API:** This API can be used in atomic services since API version 19.
 
@@ -175,7 +175,7 @@ Unsubscribes from data of the uncalibrated acceleration sensor. Call this method
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.ACCELEROMETER
+**Required permissions:** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 <!--Device-sensor-function off(type: SensorId.ACCELEROMETER_UNCALIBRATED, callback?: Callback<AccelerometerUncalibratedResponse>): void--><!--Device-sensor-function off(type: SensorId.ACCELEROMETER_UNCALIBRATED, callback?: Callback<AccelerometerUncalibratedResponse>): void-End-->
 
@@ -234,7 +234,7 @@ Unsubscribes from data of the uncalibrated acceleration sensor. Call this method
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.ACCELEROMETER
+**Required permissions:** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 <!--Device-sensor-function off(type: SensorId.ACCELEROMETER_UNCALIBRATED, sensorInfoParam?: SensorInfoParam, callback?: Callback<AccelerometerUncalibratedResponse>): void--><!--Device-sensor-function off(type: SensorId.ACCELEROMETER_UNCALIBRATED, sensorInfoParam?: SensorInfoParam, callback?: Callback<AccelerometerUncalibratedResponse>): void-End-->
 
@@ -912,7 +912,7 @@ Unsubscribes from data of the gyroscope sensor. Call this method to cancel the s
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.GYROSCOPE
+**Required permissions:** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -975,7 +975,7 @@ Unsubscribes from data of the gyroscope sensor. This API is called to cancel the
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.GYROSCOPE
+**Required permissions:** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 **Atomic service API:** This API can be used in atomic services since API version 19.
 
@@ -1069,7 +1069,7 @@ Unsubscribes from data of the uncalibrated gyroscope sensor. When the uncalibrat
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.GYROSCOPE
+**Required permissions:** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 <!--Device-sensor-function off(type: SensorId.GYROSCOPE_UNCALIBRATED, callback?: Callback<GyroscopeUncalibratedResponse>): void--><!--Device-sensor-function off(type: SensorId.GYROSCOPE_UNCALIBRATED, callback?: Callback<GyroscopeUncalibratedResponse>): void-End-->
 
@@ -1128,7 +1128,7 @@ Unsubscribes from data of the uncalibrated gyroscope sensor.
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.GYROSCOPE
+**Required permissions:** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 <!--Device-sensor-function off(type: SensorId.GYROSCOPE_UNCALIBRATED, sensorInfoParam?: SensorInfoParam, callback?: Callback<GyroscopeUncalibratedResponse>): void--><!--Device-sensor-function off(type: SensorId.GYROSCOPE_UNCALIBRATED, sensorInfoParam?: SensorInfoParam, callback?: Callback<GyroscopeUncalibratedResponse>): void-End-->
 
@@ -1365,7 +1365,7 @@ Unsubscribes from data of the heart rate sensor. Call this method to cancel the 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.READ_HEALTH_DATA
+**Required permissions:** [ohos.permission.READ_HEALTH_DATA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_health_data)
 
 <!--Device-sensor-function off(type: SensorId.HEART_RATE, callback?: Callback<HeartRateResponse>): void--><!--Device-sensor-function off(type: SensorId.HEART_RATE, callback?: Callback<HeartRateResponse>): void-End-->
 
@@ -1424,7 +1424,7 @@ Unsubscribes from data of the heart rate sensor. Call this method to cancel the 
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.READ_HEALTH_DATA
+**Required permissions:** [ohos.permission.READ_HEALTH_DATA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_health_data)
 
 <!--Device-sensor-function off(type: SensorId.HEART_RATE, sensorInfoParam?: SensorInfoParam, callback?: Callback<HeartRateResponse>): void--><!--Device-sensor-function off(type: SensorId.HEART_RATE, sensorInfoParam?: SensorInfoParam, callback?: Callback<HeartRateResponse>): void-End-->
 
@@ -1661,7 +1661,7 @@ Unsubscribes from data of the linear acceleration sensor. Call this method to ca
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.ACCELEROMETER
+**Required permissions:** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 <!--Device-sensor-function off(type: SensorId.LINEAR_ACCELEROMETER, callback?: Callback<LinearAccelerometerResponse>): void--><!--Device-sensor-function off(type: SensorId.LINEAR_ACCELEROMETER, callback?: Callback<LinearAccelerometerResponse>): void-End-->
 
@@ -1720,7 +1720,7 @@ Unsubscribes from data of the linear acceleration sensor. Call this method to ca
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.ACCELEROMETER
+**Required permissions:** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 <!--Device-sensor-function off(type: SensorId.LINEAR_ACCELEROMETER, sensorInfoParam?: SensorInfoParam, callback?: Callback<LinearAccelerometerResponse>): void--><!--Device-sensor-function off(type: SensorId.LINEAR_ACCELEROMETER, sensorInfoParam?: SensorInfoParam, callback?: Callback<LinearAccelerometerResponse>): void-End-->
 
@@ -2255,7 +2255,7 @@ Unsubscribes from data of the pedometer sensor. Call this method to cancel the s
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.ACTIVITY_MOTION
+**Required permissions:** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 <!--Device-sensor-function off(type: SensorId.PEDOMETER, callback?: Callback<PedometerResponse>): void--><!--Device-sensor-function off(type: SensorId.PEDOMETER, callback?: Callback<PedometerResponse>): void-End-->
 
@@ -2314,7 +2314,7 @@ Unsubscribes from data of the pedometer sensor. When the pedometer sensor data i
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.ACTIVITY_MOTION
+**Required permissions:** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 <!--Device-sensor-function off(type: SensorId.PEDOMETER, sensorInfoParam?: SensorInfoParam, callback?: Callback<PedometerResponse>): void--><!--Device-sensor-function off(type: SensorId.PEDOMETER, sensorInfoParam?: SensorInfoParam, callback?: Callback<PedometerResponse>): void-End-->
 
@@ -2406,7 +2406,7 @@ Unsubscribes from data of the pedometer detection sensor. Call this method when 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.ACTIVITY_MOTION
+**Required permissions:** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 <!--Device-sensor-function off(type: SensorId.PEDOMETER_DETECTION, callback?: Callback<PedometerDetectionResponse>): void--><!--Device-sensor-function off(type: SensorId.PEDOMETER_DETECTION, callback?: Callback<PedometerDetectionResponse>): void-End-->
 
@@ -2465,7 +2465,7 @@ Unsubscribes from data of the pedometer detection sensor. Call this method when 
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.ACTIVITY_MOTION
+**Required permissions:** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 <!--Device-sensor-function off(type: SensorId.PEDOMETER_DETECTION, sensorInfoParam?: SensorInfoParam, callback?: Callback<PedometerDetectionResponse>): void--><!--Device-sensor-function off(type: SensorId.PEDOMETER_DETECTION, sensorInfoParam?: SensorInfoParam, callback?: Callback<PedometerDetectionResponse>): void-End-->
 
@@ -3237,7 +3237,7 @@ Unsubscribes from data of the acceleration sensor. The **off** API for canceling
 
 **Substitutes:** [off](#offsensoridaccelerometer)(type: SensorId.ACCELEROMETER, callback?: Callback&lt;AccelerometerResponse&gt;)
 
-**Required permissions:** ohos.permission.ACCELEROMETER
+**Required permissions:** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 <!--Device-sensor-function off(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER, callback?: Callback<AccelerometerResponse>): void--><!--Device-sensor-function off(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER, callback?: Callback<AccelerometerResponse>): void-End-->
 
@@ -3286,7 +3286,7 @@ Unsubscribes from data of the uncalibrated acceleration sensor. The **off** API 
 
 **Substitutes:** [off](#offsensoridaccelerometer_uncalibrated)(type: SensorId.ACCELEROMETER_UNCALIBRATED, callback?: Callback&lt;AccelerometerUncalibratedResponse&gt;)
 
-**Required permissions:** ohos.permission.ACCELEROMETER
+**Required permissions:** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 <!--Device-sensor-function off(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER_UNCALIBRATED,    callback?: Callback<AccelerometerUncalibratedResponse>): void--><!--Device-sensor-function off(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER_UNCALIBRATED,    callback?: Callback<AccelerometerUncalibratedResponse>): void-End-->
 
@@ -3515,7 +3515,7 @@ Unsubscribes from data of the gyroscope sensor. The **off** API for canceling su
 
 **Substitutes:** [off](#offsensoridgyroscope)(type: SensorId.GYROSCOPE, callback?: Callback&lt;GyroscopeResponse&gt;)
 
-**Required permissions:** ohos.permission.GYROSCOPE
+**Required permissions:** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 <!--Device-sensor-function off(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE, callback?: Callback<GyroscopeResponse>): void--><!--Device-sensor-function off(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE, callback?: Callback<GyroscopeResponse>): void-End-->
 
@@ -3563,7 +3563,7 @@ Unsubscribes from data of the uncalibrated gyroscope sensor. The **off** API for
 
 **Substitutes:** [off](#offsensoridgyroscope_uncalibrated)(type: SensorId.GYROSCOPE_UNCALIBRATED, callback?: Callback&lt;GyroscopeUncalibratedResponse&gt;)
 
-**Required permissions:** ohos.permission.GYROSCOPE
+**Required permissions:** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 <!--Device-sensor-function off(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE_UNCALIBRATED, callback?: Callback<GyroscopeUncalibratedResponse>): void--><!--Device-sensor-function off(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE_UNCALIBRATED, callback?: Callback<GyroscopeUncalibratedResponse>): void-End-->
 
@@ -3745,7 +3745,7 @@ Unsubscribes from data of the linear acceleration sensor. The **off** API for ca
 
 **Substitutes:** [off](#offsensoridlinear_accelerometer)(type: SensorId.LINEAR_ACCELEROMETER, callback?: Callback&lt;LinearAccelerometerResponse&gt;)
 
-**Required permissions:** ohos.permission.ACCELEROMETER
+**Required permissions:** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 <!--Device-sensor-function off(type: SensorType.SENSOR_TYPE_ID_LINEAR_ACCELERATION, callback?: Callback<LinearAccelerometerResponse>): void--><!--Device-sensor-function off(type: SensorType.SENSOR_TYPE_ID_LINEAR_ACCELERATION, callback?: Callback<LinearAccelerometerResponse>): void-End-->
 
@@ -3934,7 +3934,7 @@ Unsubscribes from data of the pedometer sensor. The **off** API for canceling su
 
 **Substitutes:** [off](#offsensoridpedometer)(type: SensorId.PEDOMETER, callback?: Callback&lt;PedometerResponse&gt;)
 
-**Required permissions:** ohos.permission.ACTIVITY_MOTION
+**Required permissions:** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 <!--Device-sensor-function off(type: SensorType.SENSOR_TYPE_ID_PEDOMETER, callback?: Callback<PedometerResponse>): void--><!--Device-sensor-function off(type: SensorType.SENSOR_TYPE_ID_PEDOMETER, callback?: Callback<PedometerResponse>): void-End-->
 
@@ -3980,7 +3980,7 @@ Unsubscribes from data of the pedometer detection sensor. The **off** API for ca
 
 **Substitutes:** [off](#offsensoridpedometer_detection)(type: SensorId.PEDOMETER_DETECTION, callback?: Callback&lt;PedometerDetectionResponse&gt;)
 
-**Required permissions:** ohos.permission.ACTIVITY_MOTION
+**Required permissions:** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 <!--Device-sensor-function off(type: SensorType.SENSOR_TYPE_ID_PEDOMETER_DETECTION, callback?: Callback<PedometerDetectionResponse>): void--><!--Device-sensor-function off(type: SensorType.SENSOR_TYPE_ID_PEDOMETER_DETECTION, callback?: Callback<PedometerDetectionResponse>): void-End-->
 

@@ -24,7 +24,7 @@ function isFeatureSupported(featureId: number): boolean
 
 **替代接口：** [isFeatureSupported](arkts-connectivity-wifimanager-isfeaturesupported-f.md)
 
-**需要权限：** ohos.permission.GET_WIFI_INFO
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifi-function isFeatureSupported(featureId: number): boolean--><!--Device-wifi-function isFeatureSupported(featureId: number): boolean-End-->
 

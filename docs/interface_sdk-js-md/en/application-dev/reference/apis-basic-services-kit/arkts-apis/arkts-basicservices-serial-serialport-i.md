@@ -26,9 +26,9 @@ close(): Promise<void>
 
 Closes a serial port device. This API uses a promise to return the result. This method is used to disconnect from a serial port device, for example, when an application exits, a device is switched, or serial port resources are released after a task is complete. This method must be called after the serial port is opened.
 
-**API called in pairs**  
-- You must call **open()** to open the serial port before calling **close()** to close the serial port.  
-- After **close()** is called, the serial port resources are released. To use the serial port again,  
+**API called in pairs** 
+- You must call **open()** to open the serial port before calling **close()** to close the serial port. 
+- After **close()** is called, the serial port resources are released. To use the serial port again, 
 you need to call **open()** again.
 
 **Since:** 26.0.0
@@ -73,15 +73,15 @@ drain(): Promise<void>
 
 Waits until all write requests are complete. This API uses a promise to return the result. This method must be called after the serial port is opened. This method is used to ensure that the follow-up procedure is performed only after all data is written. For example, the serial port is closed after data transmission is complete, or the hardware response is received after data is sent.
 
-**Calling sequence**  
-- You must call **open()** to open the serial port before calling **drain()**.  
-- Call **drain()** after **write()** to ensure that all written data is sent.  
-- You are advised to call **drain()** before **close()** to ensure that all data is transferred before the  
-serial port is closed.  
+**Calling sequence** 
+- You must call **open()** to open the serial port before calling **drain()**. 
+- Call **drain()** after **write()** to ensure that all written data is sent. 
+- You are advised to call **drain()** before **close()** to ensure that all data is transferred before the 
+serial port is closed. 
 - If **drain()** is called before **open()**, error code 35700005 (Port not open) will be thrown.
 
-The differences between **drain()** and **flush()** are as follows:  
-- **drain()** waits until the data in the write buffer is sent completely, which is suitable for scenarios  
+The differences between **drain()** and **flush()** are as follows: 
+- **drain()** waits until the data in the write buffer is sent completely, which is suitable for scenarios 
 where complete data transmission is required. **flush()** directly discards all data in the buffer, which is suitable for scenarios where the buffer needs to be quickly cleared or invalid data needs to be discarded.
 
 **Since:** 26.0.0
@@ -127,8 +127,8 @@ flush(): Promise<void>
 
 Flushes the serial port buffer, including the read buffer and write buffer. Data in the buffer will be directly discarded and will not be sent or read. This API uses a promise to return the result. This method must be called after the serial port is opened. This method is used to discard invalid or outdated data in the buffer, for example, when the buffer needs to be cleared and data needs to be retransmitted due to a transmission error, or when old data needs to be cleared during a communication protocol switch.
 
-**Calling sequence**  
-- You must call **open()** to open the serial port before calling **flush()** to clear the buffer.  
+**Calling sequence** 
+- You must call **open()** to open the serial port before calling **flush()** to clear the buffer. 
 - If **flush()** is called before **open()**, error code 35700005 (Port not open) will be thrown.
 
 Difference between **flush()** and **drain()**: **flush()** directly discards all data in the buffer and is suitable for scenarios where the buffer needs to be quickly cleared or invalid data needs to be discarded. **drain()** waits until the data in the write buffer is completely sent and is suitable for scenarios where complete data transmission is required.
@@ -176,12 +176,12 @@ getCts(): Promise<boolean>
 
 Obtains the status of the Clear to Send (CTS) signal. This API uses a promise to return the result. This method must be called after the serial port is opened. This method is used to query the CTS signal status for hardware-based flow control to determine whether data can be sent. For example, you can use this method to check the transmission permission when hardware-based flow control via RTS/CTS is enabled or check the status before communicating with a device that supports hardware-based flow control.
 
-**Calling sequence**  
-- You must call **open()** to open the serial port before calling **getCts()** to obtain the CTS signal.  
+**Calling sequence** 
+- You must call **open()** to open the serial port before calling **getCts()** to obtain the CTS signal. 
 - If **getCts()** is called before **open()**, error code 35700005 (Port not open) will be thrown.
 
-The differences between **getCts()** and **getDsr()** are as follows:  
-- **getCts()** queries the CTS signal, and the RTS/CTS signal is used to implement hardware-based flow  
+The differences between **getCts()** and **getDsr()** are as follows: 
+- **getCts()** queries the CTS signal, and the RTS/CTS signal is used to implement hardware-based flow 
 control and determine whether data can be sent. **getDsr()** queries the DSR signal, and the DTR/DSR signal is used to determine whether the communication device is ready.
 
 **Since:** 26.0.0
@@ -270,8 +270,8 @@ offDataRead(callback?: Callback<Uint8Array>): void
 
 Cancels listening for data receiving events on the serial port. This API is used to release resources when listening for data receiving events on the serial port is no longer required, for example, when the application switches to another function or the connection is proactively disconnected.
 
-**API called in pairs**  
-- This API is used in pairs with **onDataRead()** to unregister the listener registered by **onDataRead()**.  
+**API called in pairs** 
+- This API is used in pairs with **onDataRead()** to unregister the listener registered by **onDataRead()**. 
 - You can unregister all listeners or a specified listener.
 
 **Since:** 26.0.0
@@ -317,13 +317,13 @@ offDisconnect(callback?: Callback<void>): void
 
 Unsubscribes from serial port disconnection events. This method must be called after the serial port is opened. This API is used to release resources when listening for serial port disconnection events is no longer required, for example, when the application switches to another function or the connection is proactively disconnected.
 
-**Calling sequence**  
-- You must call **open()** to open the serial port before calling **offDisconnect()** to cancel listening.  
+**Calling sequence** 
+- You must call **open()** to open the serial port before calling **offDisconnect()** to cancel listening. 
 - If **offDisconnect()** is called before **open()**, error code 35700005 (Port not open) will be thrown.
 
-**API called in pairs**  
-- This API is used in pairs with **onDisconnect()** to unregister the listener registered by  
-**onDisconnect()**.  
+**API called in pairs** 
+- This API is used in pairs with **onDisconnect()** to unregister the listener registered by 
+**onDisconnect()**. 
 - You can unregister all listeners or a specified listener.
 
 **Since:** 26.0.0
@@ -369,12 +369,12 @@ onDataRead(callback: Callback<Uint8Array>): void
 
 Listens for data receiving events on the serial port. This API uses an asynchronous callback to return the received data. This API must be called after the serial port is opened. After [close](#close) is called, all callback registrations will be cleared. This API is used to receive data sent by serial port devices in real time, such as sensor data monitoring, device status feedback, and real-time data collection.
 
-**API called in pairs**  
-- This API is used in pairs with **offDataRead()**, which is used to unregister the listener.  
+**API called in pairs** 
+- This API is used in pairs with **offDataRead()**, which is used to unregister the listener. 
 - You are advised to call **offDataRead()** to release resources when the listener is no longer needed.
 
-**Calling sequence**  
-- You must call **open()** to open the serial port before calling **onDataRead()** to listen for data.  
+**Calling sequence** 
+- You must call **open()** to open the serial port before calling **onDataRead()** to listen for data. 
 - If **onDataRead()** is called before **open()**, error code 35700005 (Port not open) will be thrown.
 
 **Since:** 26.0.0
@@ -417,13 +417,13 @@ onDisconnect(callback: Callback<void>): void
 
 Subscribes to serial port disconnection events. This API uses an asynchronous callback to return the result. After **close()** is called, all callbacks will be unregistered. This method subscribes to serial port disconnection events, such as removal of a USB virtual serial port, device power-off, or connection interruption. This allows you to handle exceptions in a timely manner, notify users, or attempt to reconnect.
 
-**API called in pairs**  
-- This API is used in pairs with **offDisconnect()**, which is used to unregister the listener.  
+**API called in pairs** 
+- This API is used in pairs with **offDisconnect()**, which is used to unregister the listener. 
 - You are advised to call **offDisconnect()** to release resources when the listener is no longer needed.
 
-**Calling sequence**  
-- You must call **open()** to open the serial port before calling **onDisconnect()** to listen for the  
-disconnect event.  
+**Calling sequence** 
+- You must call **open()** to open the serial port before calling **onDisconnect()** to listen for the 
+disconnect event. 
 - If **onDisconnect()** is called before **open()**, error code 35700005 (Port not open) will be thrown.
 
 **Since:** 26.0.0
@@ -465,8 +465,8 @@ open(config?: SerialConfigs): Promise<void>
 
 Opens a serial port device. This API uses a promise to return the result. This API is used to establish a communication connection with a serial port device, for example, to collect sensor data, send device control commands, or use a serial port printer.
 
-**API called in pairs**  
-- After calling **open()**, you must call **close()** to release the serial port resources after use.  
+**API called in pairs** 
+- After calling **open()**, you must call **close()** to release the serial port resources after use. 
 - Without doing so, serial port resources will be leaked.
 
 **Since:** 26.0.0
@@ -625,8 +625,8 @@ setRts(enable: boolean): Promise<void>
 
 Sets the status of the Request to Send (RTS) signal. This API uses a promise to return the result. This method must be called after the serial port is opened. This method is used to control the request sending signal for hardware-based flow control, such as the transmission permission when hardware-based flow control via RTS/CTS is enabled or communication with devices that support hardware-based flow control.
 
-**Calling sequence**  
-- You must call **open()** to open the serial port before calling **setRts()** to set the RTS signal.  
+**Calling sequence** 
+- You must call **open()** to open the serial port before calling **setRts()** to set the RTS signal. 
 - If **setRts()** is called before **open()**, error code 35700005 (Port not open) will be thrown.
 
 Difference between **setRts()** and **setDtr()**: **setRts()** controls the RTS/CTS signal, while **setDtr()** controls the DTR/DSR signal. RTS/CTS is mainly used for data flow control, and automatic flow control can be enabled through **SerialConfigs.rtscts**. DTR/DSR is mainly used for device status control and detection, and is used for special protocols or device status management.
@@ -680,8 +680,8 @@ write(data: Uint8Array, timeout?: number): Promise<number>
 
 Writes data to a serial port device. The value range of the data length is (0, 4096]. This API uses a promise to return the result. This API is used to send control commands, data packets, and configuration parameters to a connected serial port device, for example, in industrial control, device debugging, and data collection scenarios. This method must be called after the serial port is opened.
 
-**Calling sequence**  
-- You must call **open()** to open the serial port before calling **write()** to send data.  
+**Calling sequence** 
+- You must call **open()** to open the serial port before calling **write()** to send data. 
 - If **write()** is called before **open()**, error code 35700005 (Port not open) will be thrown.
 
 **Since:** 26.0.0

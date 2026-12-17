@@ -22,7 +22,7 @@ function getApplicationInfoSync(bundleName: string, applicationFlags: number, us
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED or ohos.permission.GET_BUNDLE_INFO
+**需要权限：** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged) or [ohos.permission.GET_BUNDLE_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_bundle_info)
 
 <!--Device-bundleManager-function getApplicationInfoSync(bundleName: string, applicationFlags: int, userId: int) : ApplicationInfo--><!--Device-bundleManager-function getApplicationInfoSync(bundleName: string, applicationFlags: int, userId: int) : ApplicationInfo-End-->
 
@@ -91,7 +91,7 @@ function getApplicationInfoSync(bundleName: string, applicationFlags: number) : 
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED or ohos.permission.GET_BUNDLE_INFO
+**需要权限：** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged) or [ohos.permission.GET_BUNDLE_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_bundle_info)
 
 <!--Device-bundleManager-function getApplicationInfoSync(bundleName: string, applicationFlags: int) : ApplicationInfo--><!--Device-bundleManager-function getApplicationInfoSync(bundleName: string, applicationFlags: int) : ApplicationInfo-End-->
 

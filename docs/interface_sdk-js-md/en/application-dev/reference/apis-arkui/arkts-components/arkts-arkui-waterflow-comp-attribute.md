@@ -441,10 +441,10 @@ This event is triggered when either of the preceding indexes changes.
 
 The **last** parameter can be used to determine whether to continue to load data. For details, see the processing logic of adding data in advance when the bottom is about to be touched in [Example 3](#example-3-using-waterflowsections). When the **WaterFlow** component is empty, the return values of the **onScrollIndex** event vary according to the **WaterFlowOptions** parameter. For details, see the following table.
 
-| layoutMode | sections | first | last |  
-| --- | --- | --- | --- |  
-| ALWAYS_TOP_DOWN | None| 0 | 0 |  
-| ALWAYS_TOP_DOWN | Available| 0 | -1 |  
+| layoutMode | sections | first | last | 
+| --- | --- | --- | --- | 
+| ALWAYS_TOP_DOWN | None| 0 | 0 | 
+| ALWAYS_TOP_DOWN | Available| 0 | -1 | 
 | SLIDING_WINDOW | Optional| 1000000 | -1 |
 
 **Since:** 11
@@ -528,7 +528,7 @@ The provider returns the placeholder description of an item: **id** refers to a 
 <br>**NOTE:** <br>
 1. This attribute is opt-in: if it is not set, the **WaterFlow** component keeps the current
 behavior, including the semantics of **syncLoad**.
-2. The placeholder template must be a global, parameterless  
+2. The placeholder template must be a global, parameterless 
 **@Builder({ isPlaceholder: true })** function that performs read-only static rendering.
 3. After the real item has been created, it is re-laid out under the normal layout constraints of
 the water flow item and replaces the placeholder, keeping the scroll anchor.

@@ -16,7 +16,7 @@ Process the plugin-related commands in the transparent encryption and decryption
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.DLP_POLICY_MANAGER
+**Required permissions:** [ohos.permission.DLP_POLICY_MANAGER](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissiondlp_policy_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -6,7 +6,7 @@ export type NotificationTime = _NotificationTime
 
 Describes the notification timing information.
 
-**Type:** _NotificationTime
+**Type:** [_NotificationTime](../../apis-notification-kit/arkts-apis/arkts-notification-notification/notificationcontent.md)
 
 **Since:** 11
 

@@ -30,7 +30,7 @@ Supported tag technologies. Each number is a constant indicating the supported t
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -50,7 +50,7 @@ Tag unique identifier (UID), which consists of hexadecimal numbers ranging from 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -76,7 +76,7 @@ Note: This parameter is supported since API version 7 and deprecated since API v
 
 **Substitutes:** [technology](#technology)
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 <!--Device-TagInfo-supportedProfiles: number[]--><!--Device-TagInfo-supportedProfiles: number[]-End-->
 

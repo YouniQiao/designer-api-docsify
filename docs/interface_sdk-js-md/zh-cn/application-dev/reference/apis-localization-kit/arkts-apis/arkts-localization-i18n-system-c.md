@@ -707,7 +707,6 @@ try {
 static getSystemLocale(): string
 ```
 
-
 > [System.getSystemLocaleInstance](#getsystemlocaleinstance)代替。
 > 获取系统当前设置的区域。
 

@@ -20,7 +20,7 @@ function setPreferredApn(apnId: number): Promise<boolean>
 
 **起始版本：** 16
 
-**需要权限：** ohos.permission.MANAGE_APN_SETTING
+**需要权限：** [ohos.permission.MANAGE_APN_SETTING](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_apn_setting)
 
 <!--Device-data-function setPreferredApn(apnId: int): Promise<boolean>--><!--Device-data-function setPreferredApn(apnId: int): Promise<boolean>-End-->
 

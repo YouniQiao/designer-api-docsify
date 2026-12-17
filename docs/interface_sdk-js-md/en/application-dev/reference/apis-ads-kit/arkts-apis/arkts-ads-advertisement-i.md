@@ -40,11 +40,11 @@ adType: number
 
 Ad type.
 
-- 1: Splash ad.  
-- 3: Native ad.  
-- 7: Rewarded ad.  
-- 8: Banner ad.  
-- 12: Interstitial ad.  
+- 1: Splash ad. 
+- 3: Native ad. 
+- 7: Rewarded ad. 
+- 8: Banner ad. 
+- 12: Interstitial ad. 
 - 60: Roll ad.
 
 If not filled, the default is native ad type.
@@ -67,7 +67,7 @@ clicked: boolean
 
 Whether the ad is clicked.
 
-- **true**: The ad is clicked.  
+- **true**: The ad is clicked. 
 - **false**: The ad is not clicked.
 
 **Type:** boolean
@@ -88,7 +88,7 @@ rewarded: boolean
 
 Whether users get rewarded for watching or clicking the ad.
 
-- **true**: Users get rewarded.  
+- **true**: Users get rewarded. 
 - **false**: Users do not get rewarded.
 
 **Type:** boolean
@@ -135,7 +135,7 @@ shown: boolean
 
 Whether the ad is shown.
 
-- **true**: The ad is shown.  
+- **true**: The ad is shown. 
 - **false**: The ad is not shown.
 
 **Type:** boolean

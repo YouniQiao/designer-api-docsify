@@ -16,12 +16,12 @@ function registerAgentCard(agentCard: AgentCard): Promise<void>
 
 系统会根据类型对appInfo进行校验：
 
-- APP、LOW_CODE类型：校验bundle和ability是否存在，并验证ability是否为agent类型。  
+- APP、LOW_CODE类型：校验bundle和ability是否存在，并验证ability是否为agent类型。 
 - ATOMIC_SERVICE类型：在原子化服务已安装时，校验ability是否存在，并验证ability是否为agent类型。
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.MODIFY_AGENT_CARD
+**需要权限：** [ohos.permission.MODIFY_AGENT_CARD](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmodify_agent_card)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

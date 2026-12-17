@@ -20,7 +20,7 @@ function registerApplicationStateObserver(observer: ApplicationStateObserver): n
 
 **替代接口：** [on](arkts-ability-appmanager-on-f.md)
 
-**需要权限：** ohos.permission.RUNNING_STATE_OBSERVER
+**需要权限：** [ohos.permission.RUNNING_STATE_OBSERVER](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionrunning_state_observer)
 
 <!--Device-appManager-function registerApplicationStateObserver(observer: ApplicationStateObserver): number--><!--Device-appManager-function registerApplicationStateObserver(observer: ApplicationStateObserver): number-End-->
 

@@ -16,7 +16,7 @@ function downloadMms(context: Context, mmsParams: MmsParams, callback: AsyncCall
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.RECEIVE_MMS
+**需要权限：** [ohos.permission.RECEIVE_MMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_mms)
 
 <!--Device-sms-function downloadMms(context: Context, mmsParams: MmsParams, callback: AsyncCallback<void>): void--><!--Device-sms-function downloadMms(context: Context, mmsParams: MmsParams, callback: AsyncCallback<void>): void-End-->
 
@@ -140,7 +140,7 @@ function downloadMms(context: Context, mmsParams: MmsParams): Promise<void>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.RECEIVE_MMS
+**需要权限：** [ohos.permission.RECEIVE_MMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_mms)
 
 <!--Device-sms-function downloadMms(context: Context, mmsParams: MmsParams): Promise<void>--><!--Device-sms-function downloadMms(context: Context, mmsParams: MmsParams): Promise<void>-End-->
 

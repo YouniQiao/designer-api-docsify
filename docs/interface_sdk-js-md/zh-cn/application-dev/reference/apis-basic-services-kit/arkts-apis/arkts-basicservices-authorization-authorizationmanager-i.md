@@ -64,7 +64,7 @@ requestAuthorization(privilege: Privilege, context: UIAbilityContext): Promise<A
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.REQUEST_LOCAL_ACCOUNT_AUTHORIZATION
+**需要权限：** [ohos.permission.REQUEST_LOCAL_ACCOUNT_AUTHORIZATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionrequest_local_account_authorization)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -106,7 +106,7 @@ requestBatchAuthorization(privileges: Array<Privilege>, context: UIAbilityContex
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.REQUEST_LOCAL_ACCOUNT_AUTHORIZATION
+**需要权限：** [ohos.permission.REQUEST_LOCAL_ACCOUNT_AUTHORIZATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionrequest_local_account_authorization)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

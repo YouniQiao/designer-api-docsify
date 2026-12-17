@@ -20,7 +20,7 @@ Obtains the class of the peer Bluetooth device.
 
 **Required permissions:** 
 - API version 18 and later: N/A
-- API versions 10 to 17: ohos.permission.ACCESS_BLUETOOTH
+- API versions 10 to 17: [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **Model restriction:** This API can be used only in the stage model.
 

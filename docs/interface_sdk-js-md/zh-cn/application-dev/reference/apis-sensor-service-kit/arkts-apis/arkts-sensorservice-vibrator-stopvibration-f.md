@@ -16,7 +16,7 @@ function stopVibration(stopMode: VibratorStopMode): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.VIBRATE
+**需要权限：** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 <!--Device-vibrator-function stopVibration(stopMode: VibratorStopMode): Promise<void>--><!--Device-vibrator-function stopVibration(stopMode: VibratorStopMode): Promise<void>-End-->
 
@@ -130,7 +130,7 @@ function stopVibration(stopMode: VibratorStopMode, callback: AsyncCallback<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.VIBRATE
+**需要权限：** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 <!--Device-vibrator-function stopVibration(stopMode: VibratorStopMode, callback: AsyncCallback<void>): void--><!--Device-vibrator-function stopVibration(stopMode: VibratorStopMode, callback: AsyncCallback<void>): void-End-->
 
@@ -247,7 +247,7 @@ function stopVibration(callback: AsyncCallback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.VIBRATE
+**需要权限：** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -300,7 +300,7 @@ function stopVibration(): Promise<void>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.VIBRATE
+**需要权限：** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -351,7 +351,7 @@ function stopVibration(param?: VibratorInfoParam): Promise<void>
 
 **起始版本：** 19
 
-**需要权限：** ohos.permission.VIBRATE
+**需要权限：** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 <!--Device-vibrator-function stopVibration(param?: VibratorInfoParam): Promise<void>--><!--Device-vibrator-function stopVibration(param?: VibratorInfoParam): Promise<void>-End-->
 

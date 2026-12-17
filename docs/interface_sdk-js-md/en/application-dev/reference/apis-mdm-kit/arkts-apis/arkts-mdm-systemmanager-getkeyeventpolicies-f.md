@@ -16,7 +16,7 @@ Obtains the key event handling policy.
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_SYSTEM
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_SYSTEM](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_system)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -56,7 +56,7 @@ Obtains the key event handling policy. This API is applicable to scenarios where
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_SYSTEM
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_SYSTEM](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_system)
 
 **Model restriction:** This API can be used only in the stage model.
 

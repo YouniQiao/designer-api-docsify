@@ -6,7 +6,7 @@ export type AbilityResult = _AbilityResult
 
 AbilityResult二级模块。
 
-**类型：** _AbilityResult
+**类型：** [_AbilityResult](../../apis-ability-kit/arkts-apis/arkts-ability-ability/abilityresult.md)
 
 **起始版本：** 9
 

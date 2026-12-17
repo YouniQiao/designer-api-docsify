@@ -16,7 +16,7 @@ function splitMessage(content: string, callback: AsyncCallback<Array<string>>): 
 
 **起始版本：** 8
 
-**需要权限：** ohos.permission.SEND_MESSAGES
+**需要权限：** [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 <!--Device-sms-function splitMessage(content: string, callback: AsyncCallback<Array<string>>): void--><!--Device-sms-function splitMessage(content: string, callback: AsyncCallback<Array<string>>): void-End-->
 
@@ -69,7 +69,7 @@ function splitMessage(content: string): Promise<Array<string>>
 
 **起始版本：** 8
 
-**需要权限：** ohos.permission.SEND_MESSAGES
+**需要权限：** [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 <!--Device-sms-function splitMessage(content: string): Promise<Array<string>>--><!--Device-sms-function splitMessage(content: string): Promise<Array<string>>-End-->
 

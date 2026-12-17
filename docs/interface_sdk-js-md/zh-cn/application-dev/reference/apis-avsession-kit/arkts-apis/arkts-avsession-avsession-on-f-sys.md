@@ -392,7 +392,7 @@ function on(type: 'deviceLogEvent', callback: Callback<DeviceLogEventCode>): voi
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not System App. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter check failed. 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter check failed. 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [6600101](../errorcode-avsession.md#6600101-会话服务端异常) | Session service exception. |
 | [6600102](../errorcode-avsession.md#6600102-会话不存在) | The session does not exist. |
 
@@ -418,7 +418,7 @@ function on(type: 'deviceStateChanged', callback: Callback<DeviceState>): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.MANAGE_MEDIA_RESOURCES
+**需要权限：** [ohos.permission.MANAGE_MEDIA_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_media_resources)
 
 <!--Device-avSession-function on(type: 'deviceStateChanged', callback: Callback<DeviceState>): void--><!--Device-avSession-function on(type: 'deviceStateChanged', callback: Callback<DeviceState>): void-End-->
 

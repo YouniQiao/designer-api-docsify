@@ -18,7 +18,7 @@ Subscribes to battery level change events of a peer device. This API uses an asy
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **Model restriction:** This API can be used only in the stage model.
 

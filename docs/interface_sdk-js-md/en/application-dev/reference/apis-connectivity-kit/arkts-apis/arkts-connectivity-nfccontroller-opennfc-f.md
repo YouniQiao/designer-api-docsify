@@ -25,7 +25,7 @@ Opens NFC.
 
 **Substitutes:** [enableNfc](arkts-connectivity-nfccontroller-enablenfc-f.md)
 
-**Required permissions:** ohos.permission.MANAGE_SECURE_SETTINGS
+**Required permissions:** [ohos.permission.MANAGE_SECURE_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_secure_settings)
 
 <!--Device-nfcController-function openNfc(): boolean--><!--Device-nfcController-function openNfc(): boolean-End-->
 

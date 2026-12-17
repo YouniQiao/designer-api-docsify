@@ -16,7 +16,7 @@ Sets the notification switch state. This API uses a promise to return the result
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 **Model restriction:** This API can be used only in the stage model.
 

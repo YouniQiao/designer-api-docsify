@@ -6,7 +6,7 @@ export type NotificationBasicContent = _NotificationBasicContent
 
 Describes the normal text notification.
 
-**Type:** _NotificationBasicContent
+**Type:** [_NotificationBasicContent](../../apis-notification-kit/arkts-apis/arkts-notification-notification/notificationcontent.md)
 
 **Since:** 9
 

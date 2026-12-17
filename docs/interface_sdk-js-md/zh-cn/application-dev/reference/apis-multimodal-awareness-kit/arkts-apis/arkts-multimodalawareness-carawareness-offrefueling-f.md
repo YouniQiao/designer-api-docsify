@@ -16,7 +16,7 @@ function offRefueling(callback?: Callback<RefuelingInfo>): void
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.vehicle.MMA_ENERGYREFILL
+**需要权限：** [ohos.permission.vehicle.MMA_ENERGYREFILL](../../../security/AccessToken/restricted-permissions.md#ohospermissionvehiclemma_energyrefill)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

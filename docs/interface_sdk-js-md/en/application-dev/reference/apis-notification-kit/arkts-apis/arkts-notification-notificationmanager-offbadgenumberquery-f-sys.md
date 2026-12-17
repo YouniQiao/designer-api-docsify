@@ -16,7 +16,7 @@ Unregisters the callback for querying the number of application badges.
 
 **Since:** 22
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notificationManager-function offBadgeNumberQuery(): void--><!--Device-notificationManager-function offBadgeNumberQuery(): void-End-->
 

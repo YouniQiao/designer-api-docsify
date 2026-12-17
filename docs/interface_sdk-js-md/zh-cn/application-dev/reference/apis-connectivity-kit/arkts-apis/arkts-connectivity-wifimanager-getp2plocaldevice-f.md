@@ -17,8 +17,8 @@ function getP2pLocalDevice(): Promise<WifiP2pDevice>
 **起始版本：** 9
 
 **需要权限：** 
-- API版本11+：ohos.permission.GET_WIFI_INFO
-- API版本9-10：ohos.permission.GET_WIFI_INFO and ohos.permission.GET_WIFI_CONFIG
+- API版本11+：[ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
+- API版本9-10：[ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info) and [ohos.permission.GET_WIFI_CONFIG](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_wifi_config)
 
 <!--Device-wifiManager-function getP2pLocalDevice(): Promise<WifiP2pDevice>--><!--Device-wifiManager-function getP2pLocalDevice(): Promise<WifiP2pDevice>-End-->
 
@@ -50,8 +50,8 @@ function getP2pLocalDevice(callback: AsyncCallback<WifiP2pDevice>): void
 **起始版本：** 9
 
 **需要权限：** 
-- API版本11+：ohos.permission.GET_WIFI_INFO
-- API版本9-10：ohos.permission.GET_WIFI_INFO and ohos.permission.GET_WIFI_CONFIG
+- API版本11+：[ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
+- API版本9-10：[ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info) and [ohos.permission.GET_WIFI_CONFIG](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_wifi_config)
 
 <!--Device-wifiManager-function getP2pLocalDevice(callback: AsyncCallback<WifiP2pDevice>): void--><!--Device-wifiManager-function getP2pLocalDevice(callback: AsyncCallback<WifiP2pDevice>): void-End-->
 

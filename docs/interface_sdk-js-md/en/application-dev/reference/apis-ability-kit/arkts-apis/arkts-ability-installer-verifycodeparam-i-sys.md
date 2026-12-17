@@ -4,7 +4,6 @@
 export interface VerifyCodeParam
 ```
 
-
 > Starting from API version 11, the code signature file of an application is integrated into the installation
 > package, rather than being specified by using this field.
 > Defines the information about the code signature file.

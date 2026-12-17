@@ -16,7 +16,7 @@ function setControlledAppLists(appLists: Array<string>, userId?: number): Promis
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.DLP_POLICY_MANAGER
+**需要权限：** [ohos.permission.DLP_POLICY_MANAGER](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissiondlp_policy_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

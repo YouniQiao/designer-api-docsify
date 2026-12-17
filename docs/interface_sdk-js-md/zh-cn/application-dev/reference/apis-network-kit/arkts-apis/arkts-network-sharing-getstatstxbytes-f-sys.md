@@ -16,7 +16,7 @@ function getStatsTxBytes(callback: AsyncCallback<number>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.CONNECTIVITY_INTERNAL
+**需要权限：** [ohos.permission.CONNECTIVITY_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnectivity_internal)
 
 <!--Device-sharing-function getStatsTxBytes(callback: AsyncCallback<int>): void--><!--Device-sharing-function getStatsTxBytes(callback: AsyncCallback<int>): void-End-->
 
@@ -66,7 +66,7 @@ function getStatsTxBytes(): Promise<number>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.CONNECTIVITY_INTERNAL
+**需要权限：** [ohos.permission.CONNECTIVITY_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnectivity_internal)
 
 <!--Device-sharing-function getStatsTxBytes(): Promise<int>--><!--Device-sharing-function getStatsTxBytes(): Promise<int>-End-->
 

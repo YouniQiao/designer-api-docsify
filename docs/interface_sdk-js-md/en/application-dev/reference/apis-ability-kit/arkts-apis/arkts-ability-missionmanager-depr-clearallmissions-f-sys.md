@@ -20,7 +20,7 @@ Clears all unlocked missions. This API uses an asynchronous callback to return t
 
 **Substitutes:** [clearAllMissions](arkts-ability-missionmanager-clearallmissions-f-sys.md)
 
-**Required permissions:** ohos.permission.MANAGE_MISSIONS
+**Required permissions:** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function clearAllMissions(callback: AsyncCallback<void>): void--><!--Device-missionManager-function clearAllMissions(callback: AsyncCallback<void>): void-End-->
 
@@ -73,7 +73,7 @@ Clears all unlocked missions. This API uses a promise to return the result.
 
 **Substitutes:** [clearAllMissions](arkts-ability-missionmanager-clearallmissions-f-sys.md)
 
-**Required permissions:** ohos.permission.MANAGE_MISSIONS
+**Required permissions:** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function clearAllMissions(): Promise<void>--><!--Device-missionManager-function clearAllMissions(): Promise<void>-End-->
 

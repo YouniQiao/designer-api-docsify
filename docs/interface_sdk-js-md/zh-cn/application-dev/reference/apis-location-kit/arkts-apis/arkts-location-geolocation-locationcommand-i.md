@@ -12,7 +12,7 @@ export interface LocationCommand
 
 **替代接口：** [LocationCommand](arkts-location-geolocationmanager-locationcommand-i.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-export interface LocationCommand--><!--Device-geolocation-export interface LocationCommand-End-->
 

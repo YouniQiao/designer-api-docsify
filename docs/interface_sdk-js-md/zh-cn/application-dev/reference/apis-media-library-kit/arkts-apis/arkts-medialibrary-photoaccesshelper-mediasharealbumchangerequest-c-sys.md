@@ -32,7 +32,7 @@ public addShareMember(owner: string, member: string, status: ShareMemberStatus):
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.MANAGE_SHARE_PHOTO and ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.MANAGE_SHARE_PHOTO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_share_photo) and [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -68,7 +68,7 @@ public constructor(album: Album)
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.MANAGE_SHARE_PHOTO
+**需要权限：** [ohos.permission.MANAGE_SHARE_PHOTO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_share_photo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -103,7 +103,7 @@ public static createShareAlbum(context: Context, owner: string, name: string, cl
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.MANAGE_SHARE_PHOTO and ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.MANAGE_SHARE_PHOTO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_share_photo) and [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -135,7 +135,7 @@ public static createShareAlbum(context: Context, owner: string, name: string, cl
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [23800151](../errorcode-medialibrary.md#23800151-场景参数校验不通过) | The scenario parameter verification fails. Possible causes:         1. The context is null.         2. The album name must meet the following requirements: The total length of the album name must be between 1 and 255 characters. It must not contain any invalid characters, which are: . \ / : * ? " ' ` &lt; &gt; &#124; { } [ ]It is case-insensitive.         3. The lpath does not meet the uniqueness requirement. |
+| [23800151](../errorcode-medialibrary.md#23800151-场景参数校验不通过) | The scenario parameter verification fails. Possible causes:  1. The context is null.  2. The album name must meet the following requirements: The total length of the album name must be between 1 and 255 characters. It must not contain any invalid characters, which are: . \ / : * ? " ' ` &lt; &gt; &#124; { } [ ]It is case-insensitive.  3. The lpath does not meet the uniqueness requirement. |
 
 ## deleteMemberShareAlbum
 
@@ -147,7 +147,7 @@ public static deleteMemberShareAlbum(context: Context, owner: string, albums: Al
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.MANAGE_SHARE_PHOTO and ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.MANAGE_SHARE_PHOTO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_share_photo) and [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -190,7 +190,7 @@ public static deleteShareAlbum(context: Context, owner: string, albums: Album[])
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.MANAGE_SHARE_PHOTO and ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.MANAGE_SHARE_PHOTO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_share_photo) and [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -233,7 +233,7 @@ public static deleteShareAssets(context: Context, owner: string, assets: string[
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.MANAGE_SHARE_PHOTO and ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.MANAGE_SHARE_PHOTO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_share_photo) and [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -276,7 +276,7 @@ public deleteShareMember(owner: string, member: string): void
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.MANAGE_SHARE_PHOTO and ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.MANAGE_SHARE_PHOTO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_share_photo) and [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -312,7 +312,7 @@ public static getShareAlbumMemberInfo(context: Context, owner: string,
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.MANAGE_SHARE_PHOTO
+**需要权限：** [ohos.permission.MANAGE_SHARE_PHOTO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_share_photo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -355,7 +355,7 @@ public resetShareCoverUri(owner: string): void
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.MANAGE_SHARE_PHOTO and ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.MANAGE_SHARE_PHOTO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_share_photo) and [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -389,7 +389,7 @@ public setShareAlbumName(owner: string, name: string): void
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.MANAGE_SHARE_PHOTO and ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.MANAGE_SHARE_PHOTO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_share_photo) and [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -424,7 +424,7 @@ public setShareCoverUri(owner: string, coverUri: string): void
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.MANAGE_SHARE_PHOTO and ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.MANAGE_SHARE_PHOTO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_share_photo) and [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -459,7 +459,7 @@ public updateShareMemberStatus(owner: string, member: string, status: ShareMembe
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.MANAGE_SHARE_PHOTO and ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.MANAGE_SHARE_PHOTO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_share_photo) and [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

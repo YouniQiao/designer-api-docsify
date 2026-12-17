@@ -64,7 +64,7 @@ isMicDisabled?: boolean
 
 Whether to disable the microphone.
 
-- **true**: yes.  
+- **true**: yes. 
 - **false**: no.
 
 **Type:** boolean

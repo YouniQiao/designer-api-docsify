@@ -16,7 +16,7 @@ function getActiveApnName(): Promise<string>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.GET_NETWORK_INFO
+**需要权限：** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 <!--Device-data-function getActiveApnName(): Promise<string>--><!--Device-data-function getActiveApnName(): Promise<string>-End-->
 

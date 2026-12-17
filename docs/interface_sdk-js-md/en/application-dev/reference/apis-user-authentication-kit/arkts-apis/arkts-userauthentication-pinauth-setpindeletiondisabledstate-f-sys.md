@@ -16,7 +16,7 @@ Disables the PIN deletion function. After the policy is set, the user cannot del
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.USE_USER_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.USE_USER_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_access_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 

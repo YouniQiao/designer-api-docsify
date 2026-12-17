@@ -17,7 +17,7 @@ Enables or disables the standby module.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.INSTALL_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle)
 
 **Model restriction:** This API can be used only in the stage model.
 

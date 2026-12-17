@@ -60,6 +60,12 @@ Called to redirect a request.
 
 **Type:** (request: Want) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| request | [Want](../../apis-ability-kit/arkts-apis/arkts-ability-app-ability-want-want-c.md) | Yes |  |
+
 **Since:** 9
 
 <!--Device-AuthCallback-onRequestRedirected: (request: Want) => void--><!--Device-AuthCallback-onRequestRedirected: (request: Want) => void-End-->
@@ -107,6 +113,13 @@ onResult: (code: number, result?: AuthResult) => void
 Called to return the result of an authentication request.
 
 **Type:** (code: number, result?: AuthResult) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| code | number | Yes |  |
+| result | [AuthResult](arkts-basicservices-appaccount-authresult-i.md) | No |  |
 
 **Since:** 9
 

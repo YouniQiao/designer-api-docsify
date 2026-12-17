@@ -17,7 +17,7 @@ Clears the control information set by [setAppShareOptions](arkts-arkdata-unified
 **Since:** 14
 
 **Required permissions:** 
-- API version 14 and later: ohos.permission.MANAGE_UDMF_APP_SHARE_OPTION
+- API version 14 and later: [ohos.permission.MANAGE_UDMF_APP_SHARE_OPTION](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_udmf_app_share_option)
 - API versions 12 to 13: N/A
 
 **Model restriction:** This API can be used only in the stage model.

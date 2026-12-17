@@ -22,7 +22,7 @@ Notifies the system of the extensible authentication result.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.MANAGE_ENTERPRISE_WIFI_CONNECTION
+**Required permissions:** [ohos.permission.MANAGE_ENTERPRISE_WIFI_CONNECTION](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_enterprise_wifi_connection)
 
 <!--Device-eap-function replyCustomEapData(result: CustomResult, data: EapData): void--><!--Device-eap-function replyCustomEapData(result: CustomResult, data: EapData): void-End-->
 

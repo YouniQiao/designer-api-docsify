@@ -16,7 +16,7 @@ function checkPermissionInUse(permissionName: Permissions): boolean
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.PERMISSION_USED_STATS
+**需要权限：** [ohos.permission.PERMISSION_USED_STATS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpermission_used_stats)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

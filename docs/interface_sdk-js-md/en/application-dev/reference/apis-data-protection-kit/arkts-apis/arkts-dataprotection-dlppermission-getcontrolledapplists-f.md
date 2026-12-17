@@ -20,7 +20,7 @@ Obtains the list of applications controlled by enterprise DLP for the current us
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.DLP_POLICY_MANAGER
+**Required permissions:** [ohos.permission.DLP_POLICY_MANAGER](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissiondlp_policy_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 

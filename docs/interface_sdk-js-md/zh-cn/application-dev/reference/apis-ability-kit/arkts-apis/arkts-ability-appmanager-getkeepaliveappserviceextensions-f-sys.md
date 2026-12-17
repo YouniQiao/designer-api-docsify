@@ -16,7 +16,7 @@ function getKeepAliveAppServiceExtensions(): Promise<Array<KeepAliveBundleInfo>>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.MANAGE_APP_KEEP_ALIVE
+**需要权限：** [ohos.permission.MANAGE_APP_KEEP_ALIVE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_app_keep_alive)
 
 <!--Device-appManager-function getKeepAliveAppServiceExtensions(): Promise<Array<KeepAliveBundleInfo>>--><!--Device-appManager-function getKeepAliveAppServiceExtensions(): Promise<Array<KeepAliveBundleInfo>>-End-->
 

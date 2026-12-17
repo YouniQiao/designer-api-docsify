@@ -16,7 +16,7 @@ The system application starts downloading after being authorized by the user. Us
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.AUTH_MODEL_DOWNLOAD
+**Required permissions:** [ohos.permission.AUTH_MODEL_DOWNLOAD](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionauth_model_download)
 
 **Model restriction:** This API can be used only in the stage model.
 

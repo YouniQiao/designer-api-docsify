@@ -16,7 +16,7 @@ Checks whether an application is the default application of the specified servic
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.NFC_CARD_EMULATION
+**Required permissions:** [ohos.permission.NFC_CARD_EMULATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_card_emulation)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 

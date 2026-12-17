@@ -16,7 +16,7 @@ Deletes the disposed status for an application. This API uses an asynchronous ca
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_DISPOSED_APP_STATUS
+**Required permissions:** [ohos.permission.MANAGE_DISPOSED_APP_STATUS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_disposed_app_status)
 
 <!--Device-appControl-function deleteDisposedStatus(appId: string, callback: AsyncCallback<void>): void--><!--Device-appControl-function deleteDisposedStatus(appId: string, callback: AsyncCallback<void>): void-End-->
 
@@ -76,7 +76,7 @@ Deletes the disposition status of an application. This API uses a promise to ret
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_DISPOSED_APP_STATUS
+**Required permissions:** [ohos.permission.MANAGE_DISPOSED_APP_STATUS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_disposed_app_status)
 
 <!--Device-appControl-function deleteDisposedStatus(appId: string): Promise<void>--><!--Device-appControl-function deleteDisposedStatus(appId: string): Promise<void>-End-->
 

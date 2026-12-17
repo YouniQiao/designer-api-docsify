@@ -22,7 +22,7 @@ function enableBluetooth(): boolean
 
 **替代接口：** [enableBluetooth](arkts-connectivity-bluetoothmanager-enablebluetooth-f.md)
 
-**需要权限：** ohos.permission.DISCOVER_BLUETOOTH
+**需要权限：** [ohos.permission.DISCOVER_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissiondiscover_bluetooth)
 
 <!--Device-bluetooth-function enableBluetooth(): boolean--><!--Device-bluetooth-function enableBluetooth(): boolean-End-->
 

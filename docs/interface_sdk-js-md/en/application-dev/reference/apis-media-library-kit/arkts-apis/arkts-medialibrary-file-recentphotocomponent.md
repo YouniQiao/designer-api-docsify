@@ -16,15 +16,15 @@ Note that the recent photo component does not support nesting. Additionally, pre
  >
  > - This component does not support [same-layer rendering](../../../web/web-same-layer.md).
 
-## Properties
-
-The [universal properties](../../apis-arkui/arkts-components/arkts-arkui-common-comp.md) are supported.
-
 ## Modules to Import
 
 ```TypeScript
 import { RecentPhotoComponent, RecentPhotoCheckResultCallback, RecentPhotoInfo, RecentPhotoCheckInfoCallback, RecentPhotoClickCallback, RecentPhotoOptions, PhotoSource } from '@kit.MediaLibraryKit';
 ```
+
+## Properties
+
+The [universal properties](../../apis-arkui/arkts-components/arkts-arkui-common-comp.md) are supported.
 
 ## Summary
 

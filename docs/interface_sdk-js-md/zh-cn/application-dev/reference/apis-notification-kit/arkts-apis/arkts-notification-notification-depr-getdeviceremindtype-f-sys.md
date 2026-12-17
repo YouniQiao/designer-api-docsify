@@ -20,7 +20,7 @@ function getDeviceRemindType(callback: AsyncCallback<DeviceRemindType>): void
 
 **替代接口：** [getDeviceRemindType](arkts-notification-notificationmanager-getdeviceremindtype-f-sys.md#getdeviceremindtype-1)(callback: AsyncCallback&lt;DeviceRemindType&gt;)
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function getDeviceRemindType(callback: AsyncCallback<DeviceRemindType>): void--><!--Device-notification-function getDeviceRemindType(callback: AsyncCallback<DeviceRemindType>): void-End-->
 
@@ -68,7 +68,7 @@ function getDeviceRemindType(): Promise<DeviceRemindType>
 
 **替代接口：** [getDeviceRemindType](arkts-notification-notificationmanager-getdeviceremindtype-f-sys.md)()
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function getDeviceRemindType(): Promise<DeviceRemindType>--><!--Device-notification-function getDeviceRemindType(): Promise<DeviceRemindType>-End-->
 

@@ -22,7 +22,7 @@ Obtains the MAC address of a Wi-Fi device. Wi-Fi must be enabled.
 
 **Substitutes:** [getDeviceMacAddress](arkts-connectivity-wifimanager-getdevicemacaddress-f.md)
 
-**Required permissions:** ohos.permission.GET_WIFI_LOCAL_MAC and ohos.permission.GET_WIFI_INFO
+**Required permissions:** [ohos.permission.GET_WIFI_LOCAL_MAC](../../../security/AccessToken/restricted-permissions.md#ohospermissionget_wifi_local_mac) and [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifi-function getDeviceMacAddress(): string[]--><!--Device-wifi-function getDeviceMacAddress(): string[]-End-->
 

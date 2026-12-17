@@ -28,7 +28,7 @@ backToCallerAppWithResult(abilityResult: AbilityResult, requestCode: string): Pr
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.START_ABILITIES_FROM_BACKGROUND
+**需要权限：** [ohos.permission.START_ABILITIES_FROM_BACKGROUND](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstart_abilities_from_background)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -294,7 +294,7 @@ connectUIServiceExtensionAbility(want: Want, callback: UIServiceExtensionConnect
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 | [16000001](../errorcode-ability.md#16000001-指定的ability名称不存在) | The specified ability does not exist. |
 | [16000002](../errorcode-ability.md#16000002-接口调用ability类型错误) | Incorrect ability type. |
@@ -618,7 +618,7 @@ disconnectUIServiceExtensionAbility(proxy: UIServiceProxy): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000011](../errorcode-ability.md#16000011-上下文对象不存在) | The context does not exist. |
 | [16000050](../errorcode-ability.md#16000050-内部错误) | Internal error. |
 
@@ -905,8 +905,8 @@ openAtomicService(appId: string, options?: AtomicServiceOptions): Promise<Abilit
 
 启动一个独立窗口的原子化服务。使用Promise异步回调。仅支持在主线程调用。原子化服务被启动后，有如下情况：
 
-- 正常情况下原子化服务可以通过[terminateSelfWithResult](#terminateselfwithresult-1)接口销毁自身，并且返回结果给调用方。  
-- 异常情况下比如杀死原子化服务会返回异常结果给调用方，异常结果的resultCode为-1。  
+- 正常情况下原子化服务可以通过[terminateSelfWithResult](#terminateselfwithresult-1)接口销毁自身，并且返回结果给调用方。 
+- 异常情况下比如杀死原子化服务会返回异常结果给调用方，异常结果的resultCode为-1。 
 - 如果不同应用多次调用该接口启动同一个原子化服务，当这个原子化服务调用[terminateSelfWithResult](#terminateselfwithresult-1)接口销毁自身时，只将正常结果返回给最后一个调用方, 其它调用方返回异常结果，异常结果中resultCode为-1。
 
 > **说明：** 
@@ -993,9 +993,9 @@ openLink(link: string, options?: OpenLinkOptions, callback?: AsyncCallback<Abili
 
 通过<!--RP1-->[App Linking](../../../application-models/app-linking-startup.md)<!--RP1End-->或[Deep Linking](../../../application-models/deep-linking-startup.md)方式启动UIAbility，并通过回调函数接收被拉起的UIAbility退出时的返回结果。使用Promise异步回调。仅支持在主线程调用。通过在link字段中传入标准格式的URL，基于隐式want匹配规则拉起目标UIAbility。目标方必须同时具备以下过滤器特征，才能处理App Linking链接：
 
-- "actions"列表中包含"ohos.want.action.viewData"。  
-- "entities"列表中包含"entity.system.browsable"。  
-- "uris"列表中包含"scheme"为"https"且"domainVerify"为true的元素。  
+- "actions"列表中包含"ohos.want.action.viewData"。 
+- "entities"列表中包含"entity.system.browsable"。 
+- "uris"列表中包含"scheme"为"https"且"domainVerify"为true的元素。 
 如果希望获取被拉起方终止后的结果，可以设置callback参数，此参数的使用可参照[startAbilityForResult](#startabilityforresult-1)接口。传入的参数不合法时，如未设置必选参数或link字符串不是标准格式的URL，接口会直接抛出异常。参数校验通过，拉起目标方时出现的错误通过promise返回错误信息。
 
 > **说明：** 
@@ -1564,7 +1564,7 @@ setAbilityInstanceInfo(label: string, icon: image.PixelMap): Promise<void>
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.SET_ABILITY_INSTANCE_INFO
+**需要权限：** [ohos.permission.SET_ABILITY_INSTANCE_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_ability_instance_info)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1652,7 +1652,7 @@ setAbilityInstanceInfo(label: string, icon: image.PixelMap, groupId: string): Pr
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.SET_ABILITY_INSTANCE_INFO
+**需要权限：** [ohos.permission.SET_ABILITY_INSTANCE_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_ability_instance_info)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -2688,8 +2688,8 @@ startAbilityByCall(want: Want): Promise<Caller>
 **起始版本：** 9
 
 **需要权限：** 
-- API版本11+：ohos.permission.DISTRIBUTED_DATASYNC
-- API版本9-10：ohos.permission.ABILITY_BACKGROUND_COMMUNICATION
+- API版本11+：[ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
+- API版本9-10：[ohos.permission.ABILITY_BACKGROUND_COMMUNICATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionability_background_communication)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -3015,9 +3015,9 @@ startAbilityForResult(want: Want, callback: AsyncCallback<AbilityResult>): void
 
 启动一个UIAbility，并通过回调函数接收被拉起的UIAbility退出时的返回结果。使用callback异步回调。仅支持在主线程调用。UIAbility被启动后，有如下情况：
 
-- 正常情况下可以通过调用[terminateSelfWithResult](#terminateselfwithresult-1)接口销毁自身，并将结果返回给调用方。  
-- 异常情况下比如杀死UIAbility会将异常结果返回给调用方，异常结果中resultCode为-1。  
-- 如果被启动的UIAbility是[单实例模式](../../../application-models/uiability-launch-type.md#singleton启动模式)，且这个UIAbility被不同应用多次调  
+- 正常情况下可以通过调用[terminateSelfWithResult](#terminateselfwithresult-1)接口销毁自身，并将结果返回给调用方。 
+- 异常情况下比如杀死UIAbility会将异常结果返回给调用方，异常结果中resultCode为-1。 
+- 如果被启动的UIAbility是[单实例模式](../../../application-models/uiability-launch-type.md#singleton启动模式)，且这个UIAbility被不同应用多次调 
 用该接口启动，当这个UIAbility调用[terminateSelfWithResult](#terminateselfwithresult-1)接口销毁自身时，只将正常结果返回给最后一个调用方，其它调用方返回异常结果，异常结果中resultCode为-1。
 
 > **说明：** 
@@ -3116,9 +3116,9 @@ startAbilityForResult(want: Want, options: StartOptions, callback: AsyncCallback
 
 启动一个UIAbility，并通过回调函数接收被拉起的UIAbility退出时的返回结果。使用callback异步回调。仅支持在主线程调用。UIAbility被启动后，有如下情况：
 
-- 正常情况下可以通过调用[terminateSelfWithResult](#terminateselfwithresult-1)接口销毁自身，并将结果返回给调用方。  
-- 异常情况下比如杀死UIAbility会将异常结果返回给调用方，异常结果中resultCode为-1。  
-- 如果被启动的UIAbility是[单实例模式](../../../application-models/uiability-launch-type.md#singleton启动模式)，且这个UIAbility被不同应用多次调  
+- 正常情况下可以通过调用[terminateSelfWithResult](#terminateselfwithresult-1)接口销毁自身，并将结果返回给调用方。 
+- 异常情况下比如杀死UIAbility会将异常结果返回给调用方，异常结果中resultCode为-1。 
+- 如果被启动的UIAbility是[单实例模式](../../../application-models/uiability-launch-type.md#singleton启动模式)，且这个UIAbility被不同应用多次调 
 用该接口启动，当这个UIAbility调用[terminateSelfWithResult](#terminateselfwithresult-1)接口销毁自身时，只将正常结果返回给最后一个调用方，其它调用方返回异常结果，异常结果中resultCode为-1。
 
 > **说明：** 
@@ -3221,9 +3221,9 @@ startAbilityForResult(want: Want, options?: StartOptions): Promise<AbilityResult
 
 启动一个UIAbility，并通过回调函数接收被拉起的UIAbility退出时的返回结果。使用Promise异步回调。仅支持在主线程调用。UIAbility被启动后，有如下情况：
 
-- 正常情况下可以通过调用[terminateSelfWithResult](#terminateselfwithresult-1)接口销毁自身，并将结果返回给调用方。  
-- 异常情况下比如杀死UIAbility会将异常结果返回给调用方，异常结果中resultCode为-1。  
-- 如果被启动的UIAbility是[单实例模式](../../../application-models/uiability-launch-type.md#singleton启动模式)，且这个UIAbility被不同应用多次调  
+- 正常情况下可以通过调用[terminateSelfWithResult](#terminateselfwithresult-1)接口销毁自身，并将结果返回给调用方。 
+- 异常情况下比如杀死UIAbility会将异常结果返回给调用方，异常结果中resultCode为-1。 
+- 如果被启动的UIAbility是[单实例模式](../../../application-models/uiability-launch-type.md#singleton启动模式)，且这个UIAbility被不同应用多次调 
 用该接口启动，当这个UIAbility调用[terminateSelfWithResult](#terminateselfwithresult-1)接口销毁自身时，只将正常结果返回给最后一个调用方，其它调用方返回异常结果，异常结果中resultCode为-1。
 
 > **说明：** 
@@ -3586,7 +3586,7 @@ startSelfUIAbilityInCurrentProcess(want: Want, specifiedFlag: string, options?: 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | want | [Want](arkts-ability-app-ability-want-want-c.md) | 是 | 启动Ability的必要信息。只支持[显式启动](../../../application-models/explicit-implicit-want-mappings.md#显式want匹配原理)，不支持[隐式启动](../../../application-models/explicit-implicit-want-mappings.md#隐式want匹配原理)。 |
-| specifiedFlag | string | 是 | UIAbility的ID。此ID不得与任何已运行的ID重复   - 开发者自定义的UIAbility标识。该标识不能与已启动的UIAbility标识相同，否则将返回错误。 <br>**说明：** <br>当通过该接口拉起启动模式为[specified](../../../application-models/uiability-launch-type.md#specified启动模式)的UIAbility时，将不会触发[onAcceptWant](arkts-ability-app-ability-abilitystage-abilitystage-c.md#onacceptwant)回调。 |
+| specifiedFlag | string | 是 | UIAbility的ID。此ID不得与任何已运行的ID重复  - 开发者自定义的UIAbility标识。该标识不能与已启动的UIAbility标识相同，否则将返回错误。 <br>**说明：** <br>当通过该接口拉起启动模式为[specified](../../../application-models/uiability-launch-type.md#specified启动模式)的UIAbility时，将不会触发[onAcceptWant](arkts-ability-app-ability-abilitystage-abilitystage-c.md#onacceptwant)回调。 |
 | options | [StartOptions](arkts-ability-app-ability-startoptions-startoptions-c.md) | 否 | 启动Ability所携带的参数。 |
 
 **返回值：**
@@ -3684,7 +3684,7 @@ startUIServiceExtensionAbility(want: Want): Promise<void>
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 | [16000001](../errorcode-ability.md#16000001-指定的ability名称不存在) | The specified ability does not exist. |
 | [16000002](../errorcode-ability.md#16000002-接口调用ability类型错误) | Incorrect ability type. |

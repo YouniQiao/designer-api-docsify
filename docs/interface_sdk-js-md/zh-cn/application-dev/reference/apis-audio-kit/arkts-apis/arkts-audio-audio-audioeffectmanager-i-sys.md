@@ -30,7 +30,7 @@ getAudioEffectProperty(): Array<AudioEffectProperty>
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**需要权限：** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioEffectManager-getAudioEffectProperty(): Array<AudioEffectProperty>--><!--Device-AudioEffectManager-getAudioEffectProperty(): Array<AudioEffectProperty>-End-->
 
@@ -139,7 +139,7 @@ getSupportedAudioEffectProperty(): Array<AudioEffectProperty>
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**需要权限：** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioEffectManager-getSupportedAudioEffectProperty(): Array<AudioEffectProperty>--><!--Device-AudioEffectManager-getSupportedAudioEffectProperty(): Array<AudioEffectProperty>-End-->
 
@@ -379,7 +379,7 @@ setAudioEffectProperty(propertyArray: Array<AudioEffectProperty>): void
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**需要权限：** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioEffectManager-setAudioEffectProperty(propertyArray: Array<AudioEffectProperty>): void--><!--Device-AudioEffectManager-setAudioEffectProperty(propertyArray: Array<AudioEffectProperty>): void-End-->
 
@@ -399,7 +399,7 @@ setAudioEffectProperty(propertyArray: Array<AudioEffectProperty>): void
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Caller is not a system application. |
-| [6800101](../errorcode-audio.md#6800101-无效入参) | Parameter verification failed. Possible causes:                                                                 1. More than one effect property name of the same effect property category are in the input array.                                                                 2. The input audioEffectProperties are not supported by the current device.                                                                 3. The name or category of the input audioEffectProperties is incorrect. |
+| [6800101](../errorcode-audio.md#6800101-无效入参) | Parameter verification failed. Possible causes:  1. More than one effect property name of the same effect property category are in the input array.  2. The input audioEffectProperties are not supported by the current device.  3. The name or category of the input audioEffectProperties is incorrect. |
 | [6800301](../errorcode-audio.md#6800301-系统处理异常) | System error. |
 
 <!--Del-->
@@ -436,7 +436,7 @@ setAudioSeparationEffectEnabled(enabled: boolean, uid: number, streamId?: number
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**需要权限：** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -496,7 +496,7 @@ setAudioSeparationEffectVolume(type: AudioSeparationVolumeType, volume: number):
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**需要权限：** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

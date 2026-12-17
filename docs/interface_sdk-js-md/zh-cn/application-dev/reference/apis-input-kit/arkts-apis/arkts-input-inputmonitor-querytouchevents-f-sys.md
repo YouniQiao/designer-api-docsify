@@ -16,7 +16,7 @@ function queryTouchEvents(count: number) : Promise<Array<TouchEvent>>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.INPUT_MONITORING
+**需要权限：** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function queryTouchEvents(count: int) : Promise<Array<TouchEvent>>--><!--Device-inputMonitor-function queryTouchEvents(count: int) : Promise<Array<TouchEvent>>-End-->
 

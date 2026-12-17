@@ -43,7 +43,7 @@ cancel: () => void
 
 **替代接口：** [cancel](arkts-userauthentication-userauth-userauthinstance-i.md#cancel)
 
-**需要权限：** ohos.permission.ACCESS_BIOMETRIC
+**需要权限：** [ohos.permission.ACCESS_BIOMETRIC](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_biometric)
 
 <!--Device-AuthInstance-cancel: () => void--><!--Device-AuthInstance-cancel: () => void-End-->
 
@@ -90,6 +90,12 @@ off: (name: AuthEventKey) => void
 > 需要使用已经成功订阅事件的[AuthInstance](arkts-userauthentication-userauth-authinstance-i.md)对象调用该接口进行取消订阅。
 
 **类型：** (name: AuthEventKey) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| name | [AuthEventKey](arkts-userauthentication-userauth-autheventkey-t.md) | 是 |  |
 
 **起始版本：** 9
 
@@ -141,7 +147,7 @@ on: (name: AuthEventKey, callback: AuthEvent) => void
 
 订阅指定类型的用户认证事件。
 
-- **name**: 表示认证事件类型，取值为"result"时，回调函数返回认证结果；取值为"tip"时，回调函数返回认证过程中的提示信息，类型为[AuthEventKey](arkts-userauthentication-userauth-autheventkey-t.md)。  
+- **name**: 表示认证事件类型，取值为"result"时，回调函数返回认证结果；取值为"tip"时，回调函数返回认证过程中的提示信息，类型为[AuthEventKey](arkts-userauthentication-userauth-autheventkey-t.md)。 
 - **callback**: 认证接口的回调函数，用于返回认证结果或认证过程中的提示信息，类型为[AuthEvent](arkts-userauthentication-userauth-authevent-i.md)。
 
 > **说明：** 
@@ -149,6 +155,13 @@ on: (name: AuthEventKey, callback: AuthEvent) => void
 > 使用获取到的[AuthInstance](arkts-userauthentication-userauth-authinstance-i.md)对象调用该接口进行订阅。
 
 **类型：** (name: AuthEventKey, callback: AuthEvent) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| name | [AuthEventKey](arkts-userauthentication-userauth-autheventkey-t.md) | 是 |  |
+| callback | [AuthEvent](arkts-userauthentication-userauth-authevent-i.md) | 是 |  |
 
 **起始版本：** 9
 
@@ -226,7 +239,7 @@ start: () => void
 
 **替代接口：** [start](arkts-userauthentication-userauth-userauthinstance-i.md#start)
 
-**需要权限：** ohos.permission.ACCESS_BIOMETRIC
+**需要权限：** [ohos.permission.ACCESS_BIOMETRIC](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_biometric)
 
 <!--Device-AuthInstance-start: () => void--><!--Device-AuthInstance-start: () => void-End-->
 

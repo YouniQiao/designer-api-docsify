@@ -34,7 +34,7 @@ Stops listening for events of the **TLSSocketServer** object and releases the po
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-TLSSocketServer-close(): Promise<void>--><!--Device-TLSSocketServer-close(): Promise<void>-End-->
 
@@ -364,7 +364,7 @@ Obtains the file descriptor bound to the TLSSocketServer listening port. This AP
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-TLSSocketServer-getSocketFd(): Promise<int>--><!--Device-TLSSocketServer-getSocketFd(): Promise<int>-End-->
 
@@ -575,7 +575,7 @@ Binds the IP address and port. After the bind operation succeeds on the **TLSSoc
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-TLSSocketServer-listen(options: TLSConnectOptions, callback: AsyncCallback<void>): void--><!--Device-TLSSocketServer-listen(options: TLSConnectOptions, callback: AsyncCallback<void>): void-End-->
 
@@ -647,7 +647,7 @@ Binds the IP address and port. After the bind operation succeeds on the **TLSSoc
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-TLSSocketServer-listen(options: TLSConnectOptions): Promise<void>--><!--Device-TLSSocketServer-listen(options: TLSConnectOptions): Promise<void>-End-->
 

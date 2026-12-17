@@ -18,7 +18,7 @@ function updatePrintJobState(jobId: string, state: PrintJobState, subState: Prin
 **起始版本：** 24
 
 **需要权限：** 
-- API版本24+：ohos.permission.MANAGE_PRINT_JOB or ohos.permission.ENTERPRISE_MANAGE_PRINT
+- API版本24+：ohos.permission.MANAGE_PRINT_JOB(仅面向系统应用开放) or [ohos.permission.ENTERPRISE_MANAGE_PRINT](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionenterprise_manage_print)
 - API版本10-23：N/A
 
 <!--Device-print-function updatePrintJobState(jobId: string, state: PrintJobState, subState: PrintJobSubState,    callback: AsyncCallback<void>): void--><!--Device-print-function updatePrintJobState(jobId: string, state: PrintJobState, subState: PrintJobSubState,    callback: AsyncCallback<void>): void-End-->
@@ -72,7 +72,7 @@ function updatePrintJobState(jobId: string, state: PrintJobState, subState: Prin
 **起始版本：** 24
 
 **需要权限：** 
-- API版本24+：ohos.permission.MANAGE_PRINT_JOB or ohos.permission.ENTERPRISE_MANAGE_PRINT
+- API版本24+：ohos.permission.MANAGE_PRINT_JOB(仅面向系统应用开放) or [ohos.permission.ENTERPRISE_MANAGE_PRINT](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionenterprise_manage_print)
 - API版本10-23：N/A
 
 <!--Device-print-function updatePrintJobState(jobId: string, state: PrintJobState, subState: PrintJobSubState): Promise<void>--><!--Device-print-function updatePrintJobState(jobId: string, state: PrintJobState, subState: PrintJobSubState): Promise<void>-End-->

@@ -16,7 +16,7 @@ Clears a [UIExtensionAbility](arkts-ability-app-ability-uiextensionability-uiext
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.PRELOAD_UI_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.PRELOAD_UI_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpreload_ui_extension_ability)
 
 **Model restriction:** This API can be used only in the stage model.
 

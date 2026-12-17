@@ -21,8 +21,8 @@ Subscribe BLE scan result. On API 10 and above, the permission required by this 
 **Substitutes:** BLEDeviceFind
 
 **Required permissions:** 
-- API version 10 and later: ohos.permission.ACCESS_BLUETOOTH
-- API version 9: ohos.permission.USE_BLUETOOTH
+- API version 10 and later: [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
+- API version 9: [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-BLE-function on(type: 'BLEDeviceFind', callback: Callback<Array<ScanResult>>): void--><!--Device-BLE-function on(type: 'BLEDeviceFind', callback: Callback<Array<ScanResult>>): void-End-->
 
@@ -40,7 +40,7 @@ Subscribe BLE scan result. On API 10 and above, the permission required by this 
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Invalid parameter. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Invalid parameter. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. 3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. |
 | 2900099 | Operation failed. |
 

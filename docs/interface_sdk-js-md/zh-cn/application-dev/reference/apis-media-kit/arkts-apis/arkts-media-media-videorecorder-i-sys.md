@@ -4,7 +4,6 @@
 interface VideoRecorder
 ```
 
-
 > **说明：** 
 > AVRecorder<sup>9+</sup>发布后，VideoRecorder停止维护，建议使用[AVRecorder](arkts-media-media-avrecorder-i.md)替代。
 
@@ -280,7 +279,7 @@ prepare(config: VideoRecorderConfig, callback: AsyncCallback<void>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MICROPHONE
+**需要权限：** [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 <!--Device-VideoRecorder-prepare(config: VideoRecorderConfig, callback: AsyncCallback<void>): void--><!--Device-VideoRecorder-prepare(config: VideoRecorderConfig, callback: AsyncCallback<void>): void-End-->
 
@@ -356,7 +355,7 @@ prepare(config: VideoRecorderConfig): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MICROPHONE
+**需要权限：** [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 <!--Device-VideoRecorder-prepare(config: VideoRecorderConfig): Promise<void>--><!--Device-VideoRecorder-prepare(config: VideoRecorderConfig): Promise<void>-End-->
 

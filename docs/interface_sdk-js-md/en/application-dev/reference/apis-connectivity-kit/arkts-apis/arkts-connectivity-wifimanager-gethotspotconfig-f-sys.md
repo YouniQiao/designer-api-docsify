@@ -16,7 +16,7 @@ Obtains the Wi-Fi hotspot configuration information, including the SSID, encrypt
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.GET_WIFI_INFO and ohos.permission.GET_WIFI_CONFIG
+**Required permissions:** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info) and [ohos.permission.GET_WIFI_CONFIG](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_wifi_config)
 
 <!--Device-wifiManager-function getHotspotConfig(): HotspotConfig--><!--Device-wifiManager-function getHotspotConfig(): HotspotConfig-End-->
 

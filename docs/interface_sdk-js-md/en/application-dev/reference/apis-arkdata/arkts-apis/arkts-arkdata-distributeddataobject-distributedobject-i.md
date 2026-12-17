@@ -247,7 +247,7 @@ Sets a session ID. When multiple devices in a trusted group network are in the c
 
 **Substitutes:** [setSessionId](arkts-arkdata-distributeddataobject-dataobject-i.md#setsessionid-1)(sessionId: string, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-DistributedObject-setSessionId(sessionId?: string): boolean--><!--Device-DistributedObject-setSessionId(sessionId?: string): boolean-End-->
 

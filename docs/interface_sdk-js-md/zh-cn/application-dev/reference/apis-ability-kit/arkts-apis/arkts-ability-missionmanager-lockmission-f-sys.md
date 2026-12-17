@@ -16,7 +16,7 @@ function lockMission(missionId: number, callback: AsyncCallback<void>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_MISSIONS
+**需要权限：** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function lockMission(missionId: int, callback: AsyncCallback<void>): void--><!--Device-missionManager-function lockMission(missionId: int, callback: AsyncCallback<void>): void-End-->
 
@@ -37,7 +37,7 @@ function lockMission(missionId: number, callback: AsyncCallback<void>): void
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16300001](../errorcode-ability.md#16300001-指定的任务不存在) | Mission not found. |
 
 <!--Del-->
@@ -77,7 +77,7 @@ function lockMission(missionId: number): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_MISSIONS
+**需要权限：** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function lockMission(missionId: int): Promise<void>--><!--Device-missionManager-function lockMission(missionId: int): Promise<void>-End-->
 
@@ -103,7 +103,7 @@ function lockMission(missionId: number): Promise<void>
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16300001](../errorcode-ability.md#16300001-指定的任务不存在) | Mission not found. |
 
 <!--Del-->

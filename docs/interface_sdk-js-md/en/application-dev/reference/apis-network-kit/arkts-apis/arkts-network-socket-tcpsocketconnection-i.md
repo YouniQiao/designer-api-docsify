@@ -33,7 +33,7 @@ Closes a TCP socket connection. This API uses an asynchronous callback to return
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-TCPSocketConnection-close(callback: AsyncCallback<void>): void--><!--Device-TCPSocketConnection-close(callback: AsyncCallback<void>): void-End-->
 
@@ -82,7 +82,7 @@ Closes a TCP socket connection. This API uses a promise to return the result.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-TCPSocketConnection-close(): Promise<void>--><!--Device-TCPSocketConnection-close(): Promise<void>-End-->
 
@@ -198,7 +198,7 @@ Obtains the remote address of a socket connection. This API uses an asynchronous
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-TCPSocketConnection-getRemoteAddress(callback: AsyncCallback<NetAddress>): void--><!--Device-TCPSocketConnection-getRemoteAddress(callback: AsyncCallback<NetAddress>): void-End-->
 
@@ -251,7 +251,7 @@ Obtains the remote address of a socket connection. This API uses a promise to re
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-TCPSocketConnection-getRemoteAddress(): Promise<NetAddress>--><!--Device-TCPSocketConnection-getRemoteAddress(): Promise<NetAddress>-End-->
 
@@ -305,7 +305,7 @@ Obtains the file descriptor of a TCPSocketConnection connection. This API uses a
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-TCPSocketConnection-getSocketFd(): Promise<int>--><!--Device-TCPSocketConnection-getSocketFd(): Promise<int>-End-->
 
@@ -638,7 +638,7 @@ Sends data over a **TCPSocketConnection** object. This API uses an asynchronous 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-TCPSocketConnection-send(options: TCPSendOptions, callback: AsyncCallback<void>): void--><!--Device-TCPSocketConnection-send(options: TCPSendOptions, callback: AsyncCallback<void>): void-End-->
 
@@ -690,7 +690,7 @@ Sends data over a **TCPSocketConnection** object. This API uses a promise to ret
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-TCPSocketConnection-send(options: TCPSendOptions): Promise<void>--><!--Device-TCPSocketConnection-send(options: TCPSendOptions): Promise<void>-End-->
 

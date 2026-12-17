@@ -20,7 +20,7 @@ Obtains the current power model. This API uses a promise to return the result.
 
 **Substitutes:** [getPowerMode](arkts-connectivity-wifimanagerext-getpowermode-f.md)
 
-**Required permissions:** ohos.permission.GET_WIFI_INFO
+**Required permissions:** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifiext-function getPowerModel(): Promise<PowerModel>--><!--Device-wifiext-function getPowerModel(): Promise<PowerModel>-End-->
 
@@ -47,7 +47,7 @@ Obtains the current power model. This API uses an asynchronous callback to retur
 
 **Substitutes:** [getPowerMode](arkts-connectivity-wifimanagerext-getpowermode-f.md)
 
-**Required permissions:** ohos.permission.GET_WIFI_INFO
+**Required permissions:** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifiext-function getPowerModel(callback: AsyncCallback<PowerModel>): void--><!--Device-wifiext-function getPowerModel(callback: AsyncCallback<PowerModel>): void-End-->
 

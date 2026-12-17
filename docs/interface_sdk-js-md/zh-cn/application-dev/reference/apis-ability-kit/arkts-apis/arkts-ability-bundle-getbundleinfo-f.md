@@ -23,7 +23,7 @@ function getBundleInfo(bundleName: string,
 
 **替代接口：** null
 
-**需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED or ohos.permission.GET_BUNDLE_INFO
+**需要权限：** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged) or [ohos.permission.GET_BUNDLE_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_bundle_info)
 
 <!--Device-bundle-function getBundleInfo(bundleName: string,    bundleFlags: number, options: BundleOptions, callback: AsyncCallback<BundleInfo>): void--><!--Device-bundle-function getBundleInfo(bundleName: string,    bundleFlags: number, options: BundleOptions, callback: AsyncCallback<BundleInfo>): void-End-->
 
@@ -75,7 +75,7 @@ function getBundleInfo(bundleName: string, bundleFlags: number, callback: AsyncC
 
 **替代接口：** null
 
-**需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED or ohos.permission.GET_BUNDLE_INFO
+**需要权限：** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged) or [ohos.permission.GET_BUNDLE_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_bundle_info)
 
 <!--Device-bundle-function getBundleInfo(bundleName: string, bundleFlags: number, callback: AsyncCallback<BundleInfo>): void--><!--Device-bundle-function getBundleInfo(bundleName: string, bundleFlags: number, callback: AsyncCallback<BundleInfo>): void-End-->
 
@@ -123,7 +123,7 @@ function getBundleInfo(bundleName: string, bundleFlags: number, options?: Bundle
 
 **替代接口：** null
 
-**需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED or ohos.permission.GET_BUNDLE_INFO
+**需要权限：** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged) or [ohos.permission.GET_BUNDLE_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_bundle_info)
 
 <!--Device-bundle-function getBundleInfo(bundleName: string, bundleFlags: number, options?: BundleOptions): Promise<BundleInfo>--><!--Device-bundle-function getBundleInfo(bundleName: string, bundleFlags: number, options?: BundleOptions): Promise<BundleInfo>-End-->
 

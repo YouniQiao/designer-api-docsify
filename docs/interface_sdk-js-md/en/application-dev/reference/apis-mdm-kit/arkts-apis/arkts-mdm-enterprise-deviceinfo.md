@@ -4,9 +4,9 @@ This module provides APIs for enterprise device information management, includin
 
 **Use cases:**
 
-- Device asset management and tracking  
-- Enterprise device compliance check  
-- Device information collection and statistics  
+- Device asset management and tracking 
+- Enterprise device compliance check 
+- Device information collection and statistics 
 - Fault diagnosis and device identification
 
 > **NOTE:** 

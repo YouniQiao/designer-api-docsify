@@ -30,7 +30,7 @@ Gets current audio effect properties.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**Required permissions:** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioEffectManager-getAudioEffectProperty(): Array<AudioEffectProperty>--><!--Device-AudioEffectManager-getAudioEffectProperty(): Array<AudioEffectProperty>-End-->
 
@@ -139,7 +139,7 @@ Gets supported audio effect properties based on current devices.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**Required permissions:** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioEffectManager-getSupportedAudioEffectProperty(): Array<AudioEffectProperty>--><!--Device-AudioEffectManager-getSupportedAudioEffectProperty(): Array<AudioEffectProperty>-End-->
 
@@ -375,7 +375,7 @@ Sets current audio effect properties.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**Required permissions:** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioEffectManager-setAudioEffectProperty(propertyArray: Array<AudioEffectProperty>): void--><!--Device-AudioEffectManager-setAudioEffectProperty(propertyArray: Array<AudioEffectProperty>): void-End-->
 
@@ -395,7 +395,7 @@ Sets current audio effect properties.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Caller is not a system application. |
-| [6800101](../errorcode-audio.md#6800101-invalid-parameter) | Parameter verification failed. Possible causes:         1. More than one effect property name of the same effect property category are in the input array.         2. The input audioEffectProperties are not supported by the current device.         3. The name or category of the input audioEffectProperties is incorrect. |
+| [6800101](../errorcode-audio.md#6800101-invalid-parameter) | Parameter verification failed. Possible causes:  1. More than one effect property name of the same effect property category are in the input array.  2. The input audioEffectProperties are not supported by the current device.  3. The name or category of the input audioEffectProperties is incorrect. |
 | [6800301](../errorcode-audio.md#6800301-system-error) | System error. |
 
 <!--Del-->
@@ -426,7 +426,7 @@ Sets audio separation effect enable or disable for specific application process,
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**Required permissions:** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -486,7 +486,7 @@ Sets audio separation effect volume for specific volume type. This API uses a pr
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**Required permissions:** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 **Model restriction:** This API can be used only in the stage model.
 

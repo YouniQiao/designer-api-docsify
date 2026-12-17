@@ -20,7 +20,7 @@ function setKioskFeatures(admin: Want, features: Array<KioskFeature>): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ENTERPRISE_SET_KIOSK
+**需要权限：** [ohos.permission.ENTERPRISE_SET_KIOSK](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_kiosk)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

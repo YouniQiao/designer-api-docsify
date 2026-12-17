@@ -16,7 +16,7 @@ Updates a SIM message. This API uses an asynchronous callback to return the resu
 
 **Since:** 7
 
-**Required permissions:** ohos.permission.RECEIVE_SMS and ohos.permission.SEND_MESSAGES
+**Required permissions:** [ohos.permission.RECEIVE_SMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_sms) and [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 <!--Device-sms-function updateSimMessage(options: UpdateSimMessageOptions, callback: AsyncCallback<void>): void--><!--Device-sms-function updateSimMessage(options: UpdateSimMessageOptions, callback: AsyncCallback<void>): void-End-->
 
@@ -75,7 +75,7 @@ Updates a SIM message. This API uses a promise to return the result.
 
 **Since:** 7
 
-**Required permissions:** ohos.permission.RECEIVE_SMS and ohos.permission.SEND_MESSAGES
+**Required permissions:** [ohos.permission.RECEIVE_SMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_sms) and [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 <!--Device-sms-function updateSimMessage(options: UpdateSimMessageOptions): Promise<void>--><!--Device-sms-function updateSimMessage(options: UpdateSimMessageOptions): Promise<void>-End-->
 

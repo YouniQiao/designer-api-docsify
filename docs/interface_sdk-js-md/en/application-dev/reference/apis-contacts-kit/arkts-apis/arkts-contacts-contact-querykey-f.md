@@ -20,7 +20,7 @@ Queries the key of a contact based on the specified contact ID. This API uses an
 
 **Substitutes:** [queryKey](#querykey-2)(context: Context, id: number, callback: AsyncCallback&lt;string&gt;)
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryKey(id: number, callback: AsyncCallback<string>): void--><!--Device-contact-function queryKey(id: number, callback: AsyncCallback<string>): void-End-->
 
@@ -59,7 +59,7 @@ Queries the key of a contact based on the specified contact ID. This API uses an
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryKey(context: Context, id: number, callback: AsyncCallback<string>): void--><!--Device-contact-function queryKey(context: Context, id: number, callback: AsyncCallback<string>): void-End-->
 
@@ -117,7 +117,7 @@ Queries the key of a contact based on the specified contact ID and holder. This 
 
 **Substitutes:** [queryKey](#querykey-4)(context: Context, id: number, holder: Holder, callback: AsyncCallback&lt;string&gt;)
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryKey(id: number, holder: Holder, callback: AsyncCallback<string>): void--><!--Device-contact-function queryKey(id: number, holder: Holder, callback: AsyncCallback<string>): void-End-->
 
@@ -161,7 +161,7 @@ Queries the key of a contact based on the specified contact ID and holder. This 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryKey(context: Context, id: number, holder: Holder, callback: AsyncCallback<string>): void--><!--Device-contact-function queryKey(context: Context, id: number, holder: Holder, callback: AsyncCallback<string>): void-End-->
 
@@ -224,7 +224,7 @@ Queries the key of a contact based on the specified contact ID and holder. This 
 
 **Substitutes:** [queryKey](#querykey-6)(context: Context, id: number, holder?: Holder)
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryKey(id: number, holder?: Holder): Promise<string>--><!--Device-contact-function queryKey(id: number, holder?: Holder): Promise<string>-End-->
 
@@ -269,7 +269,7 @@ Queries the key of a contact based on the specified contact ID and holder. This 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryKey(context: Context, id: number, holder?: Holder): Promise<string>--><!--Device-contact-function queryKey(context: Context, id: number, holder?: Holder): Promise<string>-End-->
 

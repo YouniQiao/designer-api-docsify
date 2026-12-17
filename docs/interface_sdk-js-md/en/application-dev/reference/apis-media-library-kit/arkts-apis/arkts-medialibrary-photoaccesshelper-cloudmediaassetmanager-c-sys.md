@@ -30,7 +30,7 @@ Cancels a task that downloads cloud media assets.
 
 **Since:** 14
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 <!--Device-CloudMediaAssetManager-cancelDownloadCloudMedia(): Promise<void>--><!--Device-CloudMediaAssetManager-cancelDownloadCloudMedia(): Promise<void>-End-->
 
@@ -80,7 +80,7 @@ This interface is used to cancel a cloud-based media asset download task. The do
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -120,7 +120,7 @@ Cancels a batch download for the specified cloud media assets. This API uses a p
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-CloudMediaAssetManager-cancelDownloadSpecificCloudMedia(assetUris: string[] | null): Promise<void>--><!--Device-CloudMediaAssetManager-cancelDownloadSpecificCloudMedia(assetUris: string[] | null): Promise<void>-End-->
 
@@ -233,7 +233,7 @@ Obtains the status of a task that downloads cloud media assets.
 
 **Since:** 14
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-CloudMediaAssetManager-getCloudMediaAssetStatus(): Promise<CloudMediaAssetStatus>--><!--Device-CloudMediaAssetManager-getCloudMediaAssetStatus(): Promise<CloudMediaAssetStatus>-End-->
 
@@ -288,7 +288,7 @@ This interface is used to query the status of media asset download tasks on the 
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -328,7 +328,7 @@ Unregisters a callback to monitor changes in the progress of a batch download fo
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-CloudMediaAssetManager-offDownloadProgressChange(callback?: Callback<CloudAssetDownloadProgressInfo>): void--><!--Device-CloudMediaAssetManager-offDownloadProgressChange(callback?: Callback<CloudAssetDownloadProgressInfo>): void-End-->
 
@@ -378,7 +378,7 @@ Registers a callback to monitor changes in the progress of a batch download for 
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-CloudMediaAssetManager-onDownloadProgressChange(callback: Callback<CloudAssetDownloadProgressInfo>): void--><!--Device-CloudMediaAssetManager-onDownloadProgressChange(callback: Callback<CloudAssetDownloadProgressInfo>): void-End-->
 
@@ -432,7 +432,7 @@ Suspends a task that downloads cloud media assets.
 
 **Since:** 14
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 <!--Device-CloudMediaAssetManager-pauseDownloadCloudMedia(): Promise<void>--><!--Device-CloudMediaAssetManager-pauseDownloadCloudMedia(): Promise<void>-End-->
 
@@ -482,7 +482,7 @@ This interface is used to suspend a cloud-based media asset download task. You c
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -522,7 +522,7 @@ Pauses a batch download for the specified cloud media assets. This API uses a pr
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-CloudMediaAssetManager-pauseDownloadSpecificCloudMedia(assetUris: string[] | null): Promise<void>--><!--Device-CloudMediaAssetManager-pauseDownloadSpecificCloudMedia(assetUris: string[] | null): Promise<void>-End-->
 
@@ -581,7 +581,7 @@ Obtains the details of a batch download for cloud media assets. This API uses a 
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-CloudMediaAssetManager-queryDownloadSpecificCloudMediaDetails(predicates: dataSharePredicates.DataSharePredicates): Promise<CloudAssetDownloadStatus>--><!--Device-CloudMediaAssetManager-queryDownloadSpecificCloudMediaDetails(predicates: dataSharePredicates.DataSharePredicates): Promise<CloudAssetDownloadStatus>-End-->
 
@@ -642,7 +642,7 @@ Obtains the number of batch download tasks for cloud media assets. This API uses
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-CloudMediaAssetManager-queryDownloadSpecificCloudMediaTaskCount(predicates: dataSharePredicates.DataSharePredicates): Promise<int>--><!--Device-CloudMediaAssetManager-queryDownloadSpecificCloudMediaTaskCount(predicates: dataSharePredicates.DataSharePredicates): Promise<int>-End-->
 
@@ -703,7 +703,7 @@ Resumes a batch download for the specified cloud media assets. This API uses a p
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-CloudMediaAssetManager-resumeDownloadSpecificCloudMedia(assetUris: string[] | null): Promise<void>--><!--Device-CloudMediaAssetManager-resumeDownloadSpecificCloudMedia(assetUris: string[] | null): Promise<void>-End-->
 
@@ -762,7 +762,7 @@ Deletes local metadata and files of cloud media assets.
 
 **Since:** 14
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 <!--Device-CloudMediaAssetManager-retainCloudMediaAsset(retainType: CloudMediaRetainType): Promise<void>--><!--Device-CloudMediaAssetManager-retainCloudMediaAsset(retainType: CloudMediaRetainType): Promise<void>-End-->
 
@@ -819,7 +819,7 @@ Starts or resumes a task to download cloud media assets.
 
 **Since:** 14
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 <!--Device-CloudMediaAssetManager-startDownloadCloudMedia(downloadType: CloudMediaDownloadType): Promise<void>--><!--Device-CloudMediaAssetManager-startDownloadCloudMedia(downloadType: CloudMediaDownloadType): Promise<void>-End-->
 
@@ -876,7 +876,7 @@ This interface is used to start or resume a cloud media asset download task. You
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -917,7 +917,7 @@ Starts a batch download for the specified cloud media assets. This API uses a pr
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-CloudMediaAssetManager-startDownloadSpecificCloudMedia(assetUris: string[]): Promise<Map<string, CloudAssetDownloadCode>>--><!--Device-CloudMediaAssetManager-startDownloadSpecificCloudMedia(assetUris: string[]): Promise<Map<string, CloudAssetDownloadCode>>-End-->
 

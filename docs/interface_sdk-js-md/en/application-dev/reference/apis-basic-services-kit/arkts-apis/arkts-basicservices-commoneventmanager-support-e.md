@@ -801,6 +801,26 @@ COMMON_EVENT_EXTERNAL_APPLICATIONS_UNAVAILABLE = 'usual.event.EXTERNAL_APPLICATI
 
 **System capability:** SystemCapability.Notification.CommonEvent
 
+## COMMON_EVENT_EXTERNAL_STORAGE_STATE_CHANGE
+
+```TypeScript
+COMMON_EVENT_EXTERNAL_STORAGE_STATE_CHANGE = 'usual.event.data.EXTERNAL_STORAGE_STATE_CHANGE'
+```
+
+Indicates the public event that the status of an external storage device changes.
+
+This public event is sent when the status of an external storage device changes(for example, the external storage device is inserted, removed, mounted, or detached).
+
+To subscribe to this event, your app must have the ohos.permission.GET_STORAGE_VOLUME_INFO permission.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-Support-COMMON_EVENT_EXTERNAL_STORAGE_STATE_CHANGE = 'usual.event.data.EXTERNAL_STORAGE_STATE_CHANGE'--><!--Device-Support-COMMON_EVENT_EXTERNAL_STORAGE_STATE_CHANGE = 'usual.event.data.EXTERNAL_STORAGE_STATE_CHANGE'-End-->
+
+**System capability:** SystemCapability.Notification.CommonEvent
+
 ## COMMON_EVENT_FOUNDATION_READY
 
 ```TypeScript

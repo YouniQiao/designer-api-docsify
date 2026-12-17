@@ -18,7 +18,7 @@ Obtains a file of the wallpaper of the specified type. Returns the file descript
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.GET_WALLPAPER
+**Required permissions:** [ohos.permission.GET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_wallpaper)
 
 <!--Device-wallpaper-function getFile(wallpaperType: WallpaperType, callback: AsyncCallback<number>): void--><!--Device-wallpaper-function getFile(wallpaperType: WallpaperType, callback: AsyncCallback<number>): void-End-->
 
@@ -58,7 +58,7 @@ Obtains a file of the wallpaper of the specified type. Returns the file descript
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.GET_WALLPAPER
+**Required permissions:** [ohos.permission.GET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_wallpaper)
 
 <!--Device-wallpaper-function getFile(wallpaperType: WallpaperType): Promise<number>--><!--Device-wallpaper-function getFile(wallpaperType: WallpaperType): Promise<number>-End-->
 

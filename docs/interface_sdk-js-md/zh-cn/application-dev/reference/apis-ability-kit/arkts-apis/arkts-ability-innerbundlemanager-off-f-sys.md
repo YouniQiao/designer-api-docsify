@@ -20,7 +20,7 @@ function off(type: 'BundleStatusChange', callback: AsyncCallback<string>): void
 
 **替代接口：** [off](arkts-ability-bundlemonitor-off-f-sys.md)
 
-**需要权限：** ohos.permission.LISTEN_BUNDLE_CHANGE
+**需要权限：** [ohos.permission.LISTEN_BUNDLE_CHANGE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionlisten_bundle_change)
 
 <!--Device-innerBundleManager-function off(type: 'BundleStatusChange', callback: AsyncCallback<string>): void--><!--Device-innerBundleManager-function off(type: 'BundleStatusChange', callback: AsyncCallback<string>): void-End-->
 
@@ -50,7 +50,7 @@ function off(type: 'BundleStatusChange'): Promise<string>
 
 **替代接口：** [off](arkts-ability-bundlemonitor-off-f-sys.md)
 
-**需要权限：** ohos.permission.LISTEN_BUNDLE_CHANGE
+**需要权限：** [ohos.permission.LISTEN_BUNDLE_CHANGE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionlisten_bundle_change)
 
 <!--Device-innerBundleManager-function off(type: 'BundleStatusChange'): Promise<string>--><!--Device-innerBundleManager-function off(type: 'BundleStatusChange'): Promise<string>-End-->
 

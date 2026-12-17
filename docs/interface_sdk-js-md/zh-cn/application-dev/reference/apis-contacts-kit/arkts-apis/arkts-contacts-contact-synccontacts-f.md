@@ -18,7 +18,7 @@ function syncContacts(context: Context, mode: ContactSyncMode, progress: Contact
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.WRITE_CONTACTS
+**需要权限：** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

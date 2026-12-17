@@ -32,7 +32,7 @@ bind(address: NetAddress, callback: AsyncCallback<void>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-TLSSocket-bind(address: NetAddress, callback: AsyncCallback<void>): void--><!--Device-TLSSocket-bind(address: NetAddress, callback: AsyncCallback<void>): void-End-->
 
@@ -88,7 +88,7 @@ bind(address: NetAddress): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-TLSSocket-bind(address: NetAddress): Promise<void>--><!--Device-TLSSocket-bind(address: NetAddress): Promise<void>-End-->
 

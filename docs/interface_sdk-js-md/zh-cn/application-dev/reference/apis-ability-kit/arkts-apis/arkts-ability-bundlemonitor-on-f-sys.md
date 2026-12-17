@@ -16,7 +16,7 @@ function on(type: BundleChangedEvent, callback: Callback<BundleChangedInfo>): vo
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.LISTEN_BUNDLE_CHANGE
+**需要权限：** [ohos.permission.LISTEN_BUNDLE_CHANGE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionlisten_bundle_change)
 
 <!--Device-bundleMonitor-function on(type: BundleChangedEvent, callback: Callback<BundleChangedInfo>): void--><!--Device-bundleMonitor-function on(type: BundleChangedEvent, callback: Callback<BundleChangedInfo>): void-End-->
 

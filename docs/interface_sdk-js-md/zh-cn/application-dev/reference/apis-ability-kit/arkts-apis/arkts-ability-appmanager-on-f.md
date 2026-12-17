@@ -16,7 +16,7 @@ function on(type: 'applicationState', observer: ApplicationStateObserver): numbe
 
 **起始版本：** 14
 
-**需要权限：** ohos.permission.RUNNING_STATE_OBSERVER
+**需要权限：** [ohos.permission.RUNNING_STATE_OBSERVER](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionrunning_state_observer)
 
 <!--Device-appManager-function on(type: 'applicationState', observer: ApplicationStateObserver): int--><!--Device-appManager-function on(type: 'applicationState', observer: ApplicationStateObserver): int-End-->
 
@@ -40,7 +40,7 @@ function on(type: 'applicationState', observer: ApplicationStateObserver): numbe
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000050](../errorcode-ability.md#16000050-内部错误) | Internal error. |
 
 **示例**
@@ -94,7 +94,7 @@ function on(type: 'applicationState', observer: ApplicationStateObserver, bundle
 
 **起始版本：** 14
 
-**需要权限：** ohos.permission.RUNNING_STATE_OBSERVER
+**需要权限：** [ohos.permission.RUNNING_STATE_OBSERVER](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionrunning_state_observer)
 
 <!--Device-appManager-function on(type: 'applicationState', observer: ApplicationStateObserver, bundleNameList: Array<string>): int--><!--Device-appManager-function on(type: 'applicationState', observer: ApplicationStateObserver, bundleNameList: Array<string>): int-End-->
 
@@ -119,7 +119,7 @@ function on(type: 'applicationState', observer: ApplicationStateObserver, bundle
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000050](../errorcode-ability.md#16000050-内部错误) | Internal error. |
 
 **示例**

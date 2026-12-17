@@ -16,7 +16,7 @@ Registers a listener for network sharing state changes. This API uses an asynchr
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.CONNECTIVITY_INTERNAL
+**Required permissions:** [ohos.permission.CONNECTIVITY_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnectivity_internal)
 
 <!--Device-sharing-function on(type: 'sharingStateChange', callback: Callback<boolean>): void--><!--Device-sharing-function on(type: 'sharingStateChange', callback: Callback<boolean>): void-End-->
 
@@ -63,7 +63,7 @@ Registers a listener for network sharing state changes of a network interface ca
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.CONNECTIVITY_INTERNAL
+**Required permissions:** [ohos.permission.CONNECTIVITY_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnectivity_internal)
 
 <!--Device-sharing-function on(type: 'interfaceSharingStateChange', callback: Callback<InterfaceSharingStateInfo>): void--><!--Device-sharing-function on(type: 'interfaceSharingStateChange', callback: Callback<InterfaceSharingStateInfo>): void-End-->
 
@@ -111,7 +111,7 @@ Registers a listener for upstream network changes. This API uses an asynchronous
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.CONNECTIVITY_INTERNAL
+**Required permissions:** [ohos.permission.CONNECTIVITY_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnectivity_internal)
 
 <!--Device-sharing-function on(type: 'sharingUpstreamChange', callback: Callback<NetHandle>): void--><!--Device-sharing-function on(type: 'sharingUpstreamChange', callback: Callback<NetHandle>): void-End-->
 

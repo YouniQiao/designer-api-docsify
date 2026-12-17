@@ -20,7 +20,7 @@ Queries a contact based on the specified phone number. This API uses an asynchro
 
 **Substitutes:** [queryContactsByPhoneNumber](#querycontactsbyphonenumber-2)(context: Context, phoneNumber: string, callback: AsyncCallback&lt;Array&lt;Contact&gt;&gt;)
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryContactsByPhoneNumber(phoneNumber: string, callback: AsyncCallback<Array<Contact>>): void--><!--Device-contact-function queryContactsByPhoneNumber(phoneNumber: string, callback: AsyncCallback<Array<Contact>>): void-End-->
 
@@ -60,7 +60,7 @@ Queries a contact based on the specified phone number. This API uses an asynchro
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryContactsByPhoneNumber(context: Context, phoneNumber: string, callback: AsyncCallback<Array<Contact>>): void--><!--Device-contact-function queryContactsByPhoneNumber(context: Context, phoneNumber: string, callback: AsyncCallback<Array<Contact>>): void-End-->
 
@@ -118,7 +118,7 @@ Queries a contact based on the specified phone number and holder. This API uses 
 
 **Substitutes:** [queryContactsByPhoneNumber](#querycontactsbyphonenumber-4)(context: Context, phoneNumber: string, holder: Holder, callback: AsyncCallback&lt;Array&lt;Contact&gt;&gt;)
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryContactsByPhoneNumber(phoneNumber: string, holder: Holder, callback: AsyncCallback<Array<Contact>>): void--><!--Device-contact-function queryContactsByPhoneNumber(phoneNumber: string, holder: Holder, callback: AsyncCallback<Array<Contact>>): void-End-->
 
@@ -163,7 +163,7 @@ Queries a contact based on the specified phone number and holder. This API uses 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryContactsByPhoneNumber(context: Context, phoneNumber: string, holder: Holder, callback: AsyncCallback<Array<Contact>>): void--><!--Device-contact-function queryContactsByPhoneNumber(context: Context, phoneNumber: string, holder: Holder, callback: AsyncCallback<Array<Contact>>): void-End-->
 
@@ -226,7 +226,7 @@ Queries a contact based on the specified phone number and attributes. This API u
 
 **Substitutes:** [queryContactsByPhoneNumber](#querycontactsbyphonenumber-6)(context: Context, phoneNumber: string, attrs: ContactAttributes, callback: AsyncCallback&lt;Array&lt;Contact&gt;&gt;)
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryContactsByPhoneNumber(phoneNumber: string, attrs: ContactAttributes, callback: AsyncCallback<Array<Contact>>): void--><!--Device-contact-function queryContactsByPhoneNumber(phoneNumber: string, attrs: ContactAttributes, callback: AsyncCallback<Array<Contact>>): void-End-->
 
@@ -268,7 +268,7 @@ Queries a contact based on the specified phone number and attributes. This API u
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryContactsByPhoneNumber(context: Context, phoneNumber: string, attrs: ContactAttributes, callback: AsyncCallback<Array<Contact>>): void--><!--Device-contact-function queryContactsByPhoneNumber(context: Context, phoneNumber: string, attrs: ContactAttributes, callback: AsyncCallback<Array<Contact>>): void-End-->
 
@@ -329,7 +329,7 @@ Queries a contact based on the specified phone number, holder, and attributes. T
 
 **Substitutes:** [queryContactsByPhoneNumber](#querycontactsbyphonenumber-8)(context: Context, phoneNumber: string, holder: Holder, attrs: ContactAttributes, callback: AsyncCallback&lt;Array&lt;Contact&gt;&gt;)
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryContactsByPhoneNumber(phoneNumber: string, holder: Holder, attrs: ContactAttributes, callback: AsyncCallback<Array<Contact>>): void--><!--Device-contact-function queryContactsByPhoneNumber(phoneNumber: string, holder: Holder, attrs: ContactAttributes, callback: AsyncCallback<Array<Contact>>): void-End-->
 
@@ -377,7 +377,7 @@ Queries a contact based on the specified phone number, holder, and attributes. T
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryContactsByPhoneNumber(context: Context, phoneNumber: string, holder: Holder, attrs: ContactAttributes,    callback: AsyncCallback<Array<Contact>>): void--><!--Device-contact-function queryContactsByPhoneNumber(context: Context, phoneNumber: string, holder: Holder, attrs: ContactAttributes,    callback: AsyncCallback<Array<Contact>>): void-End-->
 
@@ -443,7 +443,7 @@ Queries a contact based on the specified phone number, holder, and attributes. T
 
 **Substitutes:** [queryContactsByPhoneNumber](#querycontactsbyphonenumber-10)(context: Context, phoneNumber: string, holder?: Holder, attrs?: ContactAttributes)
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryContactsByPhoneNumber(phoneNumber: string, holder?: Holder, attrs?: ContactAttributes): Promise<Array<Contact>>--><!--Device-contact-function queryContactsByPhoneNumber(phoneNumber: string, holder?: Holder, attrs?: ContactAttributes): Promise<Array<Contact>>-End-->
 
@@ -491,7 +491,7 @@ Queries a contact based on the specified phone number, holder, and attributes. T
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryContactsByPhoneNumber(context: Context, phoneNumber: string, holder?: Holder, attrs?: ContactAttributes): Promise<Array<Contact>>--><!--Device-contact-function queryContactsByPhoneNumber(context: Context, phoneNumber: string, holder?: Holder, attrs?: ContactAttributes): Promise<Array<Contact>>-End-->
 

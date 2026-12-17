@@ -20,7 +20,7 @@ Adds the permission to apps for accessing USB accessories. This API can be used 
 
 **Since:** 14
 
-**Required permissions:** ohos.permission.MANAGE_USB_CONFIG
+**Required permissions:** [ohos.permission.MANAGE_USB_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_usb_config)
 
 <!--Device-usbManager-function addAccessoryRight(tokenId: int, accessory: USBAccessory): void--><!--Device-usbManager-function addAccessoryRight(tokenId: int, accessory: USBAccessory): void-End-->
 

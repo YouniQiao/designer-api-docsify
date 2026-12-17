@@ -16,7 +16,7 @@ Unregisters the observer used to listen for focused application changes.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.RUNNING_STATE_OBSERVER
+**Required permissions:** [ohos.permission.RUNNING_STATE_OBSERVER](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionrunning_state_observer)
 
 **Model restriction:** This API can be used only in the stage model.
 

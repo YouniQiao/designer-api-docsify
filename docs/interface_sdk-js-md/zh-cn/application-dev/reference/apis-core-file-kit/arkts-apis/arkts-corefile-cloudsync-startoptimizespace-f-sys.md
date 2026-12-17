@@ -18,7 +18,7 @@ startOptimizeSpace的使用和stopOptimizeSpace方法调用一一对应，重复
 
 **起始版本：** 17
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 <!--Device-cloudSync-function startOptimizeSpace(optimizePara: OptimizeSpaceParam, callback?: Callback<OptimizeSpaceProgress>): Promise<void>--><!--Device-cloudSync-function startOptimizeSpace(optimizePara: OptimizeSpaceParam, callback?: Callback<OptimizeSpaceProgress>): Promise<void>-End-->
 

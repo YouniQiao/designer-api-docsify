@@ -29,8 +29,8 @@ getOsAccountDistributedInfoByLocalId(localId: number, callback: AsyncCallback<Di
 **起始版本：** 10
 
 **需要权限：** 
-- API版本20+：ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS or (ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS and ohos.permission.GET_DISTRIBUTED_ACCOUNTS)
-- API版本10-19：ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS or ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
+- API版本20+：[ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_distributed_accounts) or ([ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts) and [ohos.permission.GET_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_distributed_accounts))
+- API版本10-19：[ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_distributed_accounts) or [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
 
 <!--Device-DistributedAccountAbility-getOsAccountDistributedInfoByLocalId(localId: int, callback: AsyncCallback<DistributedInfo>): void--><!--Device-DistributedAccountAbility-getOsAccountDistributedInfoByLocalId(localId: int, callback: AsyncCallback<DistributedInfo>): void-End-->
 
@@ -90,8 +90,8 @@ getOsAccountDistributedInfoByLocalId(localId: number): Promise<DistributedInfo>
 **起始版本：** 10
 
 **需要权限：** 
-- API版本20+：ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS or (ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS and ohos.permission.GET_DISTRIBUTED_ACCOUNTS)
-- API版本10-19：ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS or ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
+- API版本20+：[ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_distributed_accounts) or ([ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts) and [ohos.permission.GET_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_distributed_accounts))
+- API版本10-19：[ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_distributed_accounts) or [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
 
 <!--Device-DistributedAccountAbility-getOsAccountDistributedInfoByLocalId(localId: int): Promise<DistributedInfo>--><!--Device-DistributedAccountAbility-getOsAccountDistributedInfoByLocalId(localId: int): Promise<DistributedInfo>-End-->
 
@@ -153,7 +153,7 @@ setOsAccountDistributedInfoByLocalId(localId: number, distributedInfo: Distribut
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_distributed_accounts)
 
 <!--Device-DistributedAccountAbility-setOsAccountDistributedInfoByLocalId(localId: int, distributedInfo: DistributedInfo, callback: AsyncCallback<void>): void--><!--Device-DistributedAccountAbility-setOsAccountDistributedInfoByLocalId(localId: int, distributedInfo: DistributedInfo, callback: AsyncCallback<void>): void-End-->
 
@@ -218,7 +218,7 @@ setOsAccountDistributedInfoByLocalId(localId: number, distributedInfo: Distribut
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_distributed_accounts)
 
 <!--Device-DistributedAccountAbility-setOsAccountDistributedInfoByLocalId(localId: int, distributedInfo: DistributedInfo): Promise<void>--><!--Device-DistributedAccountAbility-setOsAccountDistributedInfoByLocalId(localId: int, distributedInfo: DistributedInfo): Promise<void>-End-->
 

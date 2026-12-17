@@ -34,7 +34,7 @@ Obtains the geographic location.
 
 **Substitutes:** [getCurrentLocation](arkts-location-geolocationmanager-getcurrentlocation-f.md)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 **Model restriction:** This API can be used only in the FA model.
 
@@ -110,7 +110,7 @@ Listens to the geographical location. If this method is called multiple times, t
 
 **Substitutes:** locationChange
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 **Model restriction:** This API can be used only in the FA model.
 
@@ -138,7 +138,7 @@ Cancels listening to the geographical location.
 
 **Substitutes:** locationChange
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 **Model restriction:** This API can be used only in the FA model.
 

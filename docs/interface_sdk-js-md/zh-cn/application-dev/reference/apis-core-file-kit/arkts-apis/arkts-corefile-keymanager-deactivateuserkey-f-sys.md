@@ -16,7 +16,7 @@ function deactivateUserKey(userId: number):void
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.STORAGE_MANAGER_CRYPT
+**需要权限：** [ohos.permission.STORAGE_MANAGER_CRYPT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager_crypt)
 
 <!--Device-keyManager-function deactivateUserKey(userId: long):void--><!--Device-keyManager-function deactivateUserKey(userId: long):void-End-->
 

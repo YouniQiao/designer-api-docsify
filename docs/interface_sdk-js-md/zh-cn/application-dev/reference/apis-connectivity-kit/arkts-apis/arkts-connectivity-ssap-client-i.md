@@ -32,7 +32,7 @@ close(): void
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_NEARLINK
+**需要权限：** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -60,7 +60,7 @@ connect(): Promise<void>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_NEARLINK
+**需要权限：** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -96,7 +96,7 @@ disconnect(): Promise<void>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_NEARLINK
+**需要权限：** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -132,7 +132,7 @@ getServices(): Promise<Service[]>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_NEARLINK
+**需要权限：** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -328,7 +328,7 @@ readProperty(property: Property): Promise<Property>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_NEARLINK
+**需要权限：** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -370,7 +370,7 @@ requestMtuSize(mtu: number): Promise<void>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_NEARLINK
+**需要权限：** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -410,7 +410,7 @@ setPropertyNotification(property: Property, enable: boolean): Promise<void>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_NEARLINK
+**需要权限：** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -453,7 +453,7 @@ writeProperty(property: Property, writeType: PropertyWriteType): Promise<void>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_NEARLINK
+**需要权限：** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

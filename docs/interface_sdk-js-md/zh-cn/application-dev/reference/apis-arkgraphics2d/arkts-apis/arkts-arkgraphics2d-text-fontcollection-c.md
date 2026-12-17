@@ -165,7 +165,7 @@ loadFont(name: string, path: string | Resource): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 **示例**
 
@@ -477,8 +477,8 @@ unloadFont(name: string): Promise<void>
 
 所有使用该字体别名的排版对象都应该被销毁重建。
 
-- 卸载不存在的字体别名不会产生任何效果且不会抛出错误。  
-- 此操作仅影响后续字体使用。  
+- 卸载不存在的字体别名不会产生任何效果且不会抛出错误。 
+- 此操作仅影响后续字体使用。 
 - 卸载正在使用的字体可能导致文本渲染异常（如乱码或字形缺失）。
 
 **起始版本：** 20
@@ -547,8 +547,8 @@ unloadFontSync(name: string): void
 
 所有使用该字体别名的排版对象都应该被销毁重建。
 
-- 卸载不存在的字体别名不会产生任何效果且不会抛出错误。  
-- 此操作仅影响后续字体使用。  
+- 卸载不存在的字体别名不会产生任何效果且不会抛出错误。 
+- 此操作仅影响后续字体使用。 
 - 卸载正在使用的字体可能导致文本渲染异常（如乱码或字形缺失）。
 
 **起始版本：** 20

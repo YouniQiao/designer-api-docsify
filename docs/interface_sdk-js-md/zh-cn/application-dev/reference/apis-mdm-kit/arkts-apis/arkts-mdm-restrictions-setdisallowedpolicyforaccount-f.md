@@ -20,7 +20,7 @@ function setDisallowedPolicyForAccount(admin: Want, feature: string, disallow: b
 
 **替代接口：** [setDisallowedPolicyForAccount](#setdisallowedpolicyforaccount-3)(admin: Want, feature: FeatureForAccount, disallow: boolean, accountId: number)
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS
+**需要权限：** [ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_restrictions)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -78,7 +78,7 @@ function setDisallowedPolicyForAccount(feature: FeatureForAccount, disallow: boo
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS
+**需要权限：** [ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_restrictions)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -118,7 +118,7 @@ function setDisallowedPolicyForAccount(admin: Want, feature: FeatureForAccount, 
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS
+**需要权限：** [ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_restrictions)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

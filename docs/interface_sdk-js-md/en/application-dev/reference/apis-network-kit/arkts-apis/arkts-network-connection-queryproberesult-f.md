@@ -21,7 +21,7 @@ Queries network probe results. If an exception (for example, network disconnecti
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Model restriction:** This API can be used only in the stage model.
 

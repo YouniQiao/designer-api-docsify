@@ -16,7 +16,7 @@ Sets the authorization information of a continuous task.
 
 **Since:** 22
 
-**Required permissions:** ohos.permission.SET_BACKGROUND_TASK_STATE
+**Required permissions:** [ohos.permission.SET_BACKGROUND_TASK_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_background_task_state)
 
 **Model restriction:** This API can be used only in the stage model.
 

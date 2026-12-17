@@ -16,7 +16,7 @@ function getCooperateSwitchState(networkId: string, callback: AsyncCallback<bool
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.COOPERATE_MANAGER
+**需要权限：** [ohos.permission.COOPERATE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncooperate_manager)
 
 <!--Device-cooperate-function getCooperateSwitchState(networkId: string, callback: AsyncCallback<boolean>): void--><!--Device-cooperate-function getCooperateSwitchState(networkId: string, callback: AsyncCallback<boolean>): void-End-->
 
@@ -72,7 +72,7 @@ function getCooperateSwitchState(networkId: string): Promise<boolean>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.COOPERATE_MANAGER
+**需要权限：** [ohos.permission.COOPERATE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncooperate_manager)
 
 <!--Device-cooperate-function getCooperateSwitchState(networkId: string): Promise<boolean>--><!--Device-cooperate-function getCooperateSwitchState(networkId: string): Promise<boolean>-End-->
 

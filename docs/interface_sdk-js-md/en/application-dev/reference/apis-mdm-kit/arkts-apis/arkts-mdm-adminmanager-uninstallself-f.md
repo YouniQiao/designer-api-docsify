@@ -16,7 +16,7 @@ Deactivate the current device management application and uninstall itself. Befor
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_DEACTIVATE_DEVICE_ADMIN
+**Required permissions:** [ohos.permission.ENTERPRISE_DEACTIVATE_DEVICE_ADMIN](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_deactivate_device_admin)
 
 **Model restriction:** This API can be used only in the stage model.
 

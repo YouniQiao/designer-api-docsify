@@ -34,7 +34,7 @@ DLP应用需要通过标准文件接口访问加密文件内容时，先添加li
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_DLP_FILE
+**需要权限：** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-addDLPLinkFile(linkFileName: string): Promise<void>--><!--Device-DLPFile-addDLPLinkFile(linkFileName: string): Promise<void>-End-->
 
@@ -60,7 +60,7 @@ DLP应用需要通过标准文件接口访问加密文件内容时，先添加li
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported because car not support DLP feature.<br>**适用版本：** 26.0.1+ |
 | [19100001](../errorcode-dlp.md#19100001-入参错误) | Invalid parameter value. |
 | [19100009](../errorcode-dlp.md#19100009-操作dlp文件失败) | Failed to operate the DLP file. |
@@ -115,7 +115,7 @@ DLP应用需要通过标准文件接口访问加密文件内容时使用此接�
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_DLP_FILE
+**需要权限：** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-addDLPLinkFile(linkFileName: string, callback: AsyncCallback<void>): void--><!--Device-DLPFile-addDLPLinkFile(linkFileName: string, callback: AsyncCallback<void>): void-End-->
 
@@ -136,7 +136,7 @@ DLP应用需要通过标准文件接口访问加密文件内容时使用此接�
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported because car not support DLP feature.<br>**适用版本：** 26.0.1+ |
 | [19100001](../errorcode-dlp.md#19100001-入参错误) | Invalid parameter value. |
 | [19100009](../errorcode-dlp.md#19100009-操作dlp文件失败) | Failed to operate the DLP file. |
@@ -198,7 +198,7 @@ closeDLPFile(): Promise<void>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_DLP_FILE
+**需要权限：** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-closeDLPFile(): Promise<void>--><!--Device-DLPFile-closeDLPFile(): Promise<void>-End-->
 
@@ -275,7 +275,7 @@ closeDLPFile(callback: AsyncCallback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_DLP_FILE
+**需要权限：** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-closeDLPFile(callback: AsyncCallback<void>): void--><!--Device-DLPFile-closeDLPFile(callback: AsyncCallback<void>): void-End-->
 
@@ -352,7 +352,7 @@ DLP文件访问结束后清理link文件映射时使用此接口。
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_DLP_FILE
+**需要权限：** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-deleteDLPLinkFile(linkFileName: string): Promise<void>--><!--Device-DLPFile-deleteDLPLinkFile(linkFileName: string): Promise<void>-End-->
 
@@ -378,7 +378,7 @@ DLP文件访问结束后清理link文件映射时使用此接口。
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported because car not support DLP feature.<br>**适用版本：** 26.0.1+ |
 | [19100001](../errorcode-dlp.md#19100001-入参错误) | Invalid parameter value. |
 | [19100009](../errorcode-dlp.md#19100009-操作dlp文件失败) | Failed to operate the DLP file. |
@@ -434,7 +434,7 @@ DLP文件访问结束后清理link文件映射时使用此接口。
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_DLP_FILE
+**需要权限：** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-deleteDLPLinkFile(linkFileName: string, callback: AsyncCallback<void>): void--><!--Device-DLPFile-deleteDLPLinkFile(linkFileName: string, callback: AsyncCallback<void>): void-End-->
 
@@ -455,7 +455,7 @@ DLP文件访问结束后清理link文件映射时使用此接口。
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported because car not support DLP feature.<br>**适用版本：** 26.0.1+ |
 | [19100001](../errorcode-dlp.md#19100001-入参错误) | Invalid parameter value. |
 | [19100009](../errorcode-dlp.md#19100009-操作dlp文件失败) | Failed to operate the DLP file. |
@@ -512,7 +512,7 @@ recoverDLPFile(plaintextFd: number): Promise<void>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_DLP_FILE
+**需要权限：** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-recoverDLPFile(plaintextFd: number): Promise<void>--><!--Device-DLPFile-recoverDLPFile(plaintextFd: number): Promise<void>-End-->
 
@@ -538,7 +538,7 @@ recoverDLPFile(plaintextFd: number): Promise<void>
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported because car not support DLP feature.<br>**适用版本：** 26.0.1+ |
 | [19100001](../errorcode-dlp.md#19100001-入参错误) | Invalid parameter value. |
 | [19100002](../errorcode-dlp.md#19100002-加解密出错) | Credential service busy due to too many tasks or duplicate tasks. |
@@ -601,7 +601,7 @@ recoverDLPFile(plaintextFd: number, callback: AsyncCallback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_DLP_FILE
+**需要权限：** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-recoverDLPFile(plaintextFd: number, callback: AsyncCallback<void>): void--><!--Device-DLPFile-recoverDLPFile(plaintextFd: number, callback: AsyncCallback<void>): void-End-->
 
@@ -622,7 +622,7 @@ recoverDLPFile(plaintextFd: number, callback: AsyncCallback<void>): void
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported because car not support DLP feature.<br>**适用版本：** 26.0.1+ |
 | [19100001](../errorcode-dlp.md#19100001-入参错误) | Invalid parameter value. |
 | [19100002](../errorcode-dlp.md#19100002-加解密出错) | Credential service busy due to too many tasks or duplicate tasks. |
@@ -687,7 +687,7 @@ replaceDLPLinkFile(linkFileName: string): Promise<void>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_DLP_FILE
+**需要权限：** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-replaceDLPLinkFile(linkFileName: string): Promise<void>--><!--Device-DLPFile-replaceDLPLinkFile(linkFileName: string): Promise<void>-End-->
 
@@ -713,7 +713,7 @@ replaceDLPLinkFile(linkFileName: string): Promise<void>
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported because car not support DLP feature.<br>**适用版本：** 26.0.1+ |
 | [19100001](../errorcode-dlp.md#19100001-入参错误) | Invalid parameter value. |
 | [19100009](../errorcode-dlp.md#19100009-操作dlp文件失败) | Failed to operate the DLP file. |
@@ -769,7 +769,7 @@ replaceDLPLinkFile(linkFileName: string, callback: AsyncCallback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_DLP_FILE
+**需要权限：** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-replaceDLPLinkFile(linkFileName: string, callback: AsyncCallback<void>): void--><!--Device-DLPFile-replaceDLPLinkFile(linkFileName: string, callback: AsyncCallback<void>): void-End-->
 
@@ -790,7 +790,7 @@ replaceDLPLinkFile(linkFileName: string, callback: AsyncCallback<void>): void
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported because car not support DLP feature.<br>**适用版本：** 26.0.1+ |
 | [19100001](../errorcode-dlp.md#19100001-入参错误) | Invalid parameter value. |
 | [19100009](../errorcode-dlp.md#19100009-操作dlp文件失败) | Failed to operate the DLP file. |
@@ -851,7 +851,7 @@ link文件替换完成后，需要恢复读写关联以继续正常的文件访�
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_DLP_FILE
+**需要权限：** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-resumeFuseLink(): Promise<void>--><!--Device-DLPFile-resumeFuseLink(): Promise<void>-End-->
 
@@ -927,7 +927,7 @@ link文件替换完成后需要恢复读写关联。
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_DLP_FILE
+**需要权限：** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-resumeFuseLink(callback: AsyncCallback<void>): void--><!--Device-DLPFile-resumeFuseLink(callback: AsyncCallback<void>): void-End-->
 
@@ -1007,7 +1007,7 @@ stopFuseLink(): Promise<void>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_DLP_FILE
+**需要权限：** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-stopFuseLink(): Promise<void>--><!--Device-DLPFile-stopFuseLink(): Promise<void>-End-->
 
@@ -1081,7 +1081,7 @@ stopFuseLink(callback: AsyncCallback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_DLP_FILE
+**需要权限：** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-DLPFile-stopFuseLink(callback: AsyncCallback<void>): void--><!--Device-DLPFile-stopFuseLink(callback: AsyncCallback<void>): void-End-->
 

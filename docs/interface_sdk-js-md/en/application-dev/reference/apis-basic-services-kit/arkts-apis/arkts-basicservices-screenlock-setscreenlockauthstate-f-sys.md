@@ -16,7 +16,7 @@ Set the screen lock authentication state for os account local userId.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.ACCESS_SCREEN_LOCK_INNER
+**Required permissions:** [ohos.permission.ACCESS_SCREEN_LOCK_INNER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_screen_lock_inner)
 
 <!--Device-screenLock-function setScreenLockAuthState(state: AuthState, userId: int, authToken: Uint8Array): Promise<boolean>--><!--Device-screenLock-function setScreenLockAuthState(state: AuthState, userId: int, authToken: Uint8Array): Promise<boolean>-End-->
 

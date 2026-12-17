@@ -20,7 +20,7 @@ Checks whether a contact is included in my card. This API uses an asynchronous c
 
 **Substitutes:** [isMyCard](#ismycard-2)(context: Context, id: number, callback: AsyncCallback&lt;boolean&gt;)
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function isMyCard(id: number, callback: AsyncCallback<boolean>): void--><!--Device-contact-function isMyCard(id: number, callback: AsyncCallback<boolean>): void-End-->
 
@@ -60,7 +60,7 @@ Checks whether a contact is included in my card. This API uses an asynchronous c
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function isMyCard(context: Context, id: number, callback: AsyncCallback<boolean>): void--><!--Device-contact-function isMyCard(context: Context, id: number, callback: AsyncCallback<boolean>): void-End-->
 
@@ -118,7 +118,7 @@ Checks whether a contact is included in my card. This API uses a promise to retu
 
 **Substitutes:** [isMyCard](#ismycard-4)(context: Context, id: number)
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function isMyCard(id: number): Promise<boolean>--><!--Device-contact-function isMyCard(id: number): Promise<boolean>-End-->
 
@@ -159,7 +159,7 @@ Checks whether a contact is included in my card. This API uses a promise to retu
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function isMyCard(context: Context, id: number): Promise<boolean>--><!--Device-contact-function isMyCard(context: Context, id: number): Promise<boolean>-End-->
 

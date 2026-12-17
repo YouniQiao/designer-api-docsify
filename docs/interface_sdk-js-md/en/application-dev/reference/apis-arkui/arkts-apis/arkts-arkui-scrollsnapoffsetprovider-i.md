@@ -6,8 +6,8 @@ declare interface ScrollSnapOffsetProvider
 
 Used to customize the distance and suction position of the kickout roll. This API applies to the scrollSnapStrategy attribute of the Grid, WaterFlow, and List components, After implementing the API, you can transfer the object to scrollSnapStrategy. For a complete example, refer to [Example 24 (Custom Scroll Adsorption Position)](../../../reference/apis-arkui/arkui-ts/ts-container-grid.md# Example 24 Custom Scroll Adsorption Position).
 
-Custom limit scrolling is divided into two phases: scrolling at the specified distance inertia, and then scrolling to the target adsorption position through the limit animation. The two callbacks are invoked at the start time of the two phases:  
-- calculateApproachOffset: Called once at the beginning of inertial scrolling.  
+Custom limit scrolling is divided into two phases: scrolling at the specified distance inertia, and then scrolling to the target adsorption position through the limit animation. The two callbacks are invoked at the start time of the two phases: 
+- calculateApproachOffset: Called once at the beginning of inertial scrolling. 
 - calculateSnapOffset: Called once before the end of the inertia phase and the start of the limit animation.
 
 > **Note:** 

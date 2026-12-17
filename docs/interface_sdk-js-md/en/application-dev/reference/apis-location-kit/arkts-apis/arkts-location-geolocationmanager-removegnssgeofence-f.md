@@ -18,7 +18,7 @@ Remove a geofence.
 
 **Required permissions:** 
 - API version 25 and later: N/A
-- API versions 12 to 24: ohos.permission.LOCATION and ohos.permission.APPROXIMATELY_LOCATION
+- API versions 12 to 24: [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-geoLocationManager-function removeGnssGeofence(geofenceId: int): Promise<void>--><!--Device-geoLocationManager-function removeGnssGeofence(geofenceId: int): Promise<void>-End-->
 

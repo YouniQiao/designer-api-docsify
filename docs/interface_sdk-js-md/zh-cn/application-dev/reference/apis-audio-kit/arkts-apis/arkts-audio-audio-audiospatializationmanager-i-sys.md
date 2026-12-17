@@ -28,7 +28,7 @@ downloadAudioEffectFile(fd: number, length: number, fileType: AudioEffectFileTyp
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**需要权限：** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -73,7 +73,7 @@ downloadPersonalizedHRTF(hrtfDescriptor: AudioHRTFAnonymousDescriptor): Promise<
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**需要权限：** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1497,7 +1497,7 @@ setAdaptiveSpatialRenderingEnabled(deviceDescriptor: AudioDeviceDescriptor, enab
 
 **起始版本：** 24
 
-**需要权限：** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**需要权限：** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioSpatializationManager-setAdaptiveSpatialRenderingEnabled(deviceDescriptor: AudioDeviceDescriptor, enabled: boolean): Promise<void>--><!--Device-AudioSpatializationManager-setAdaptiveSpatialRenderingEnabled(deviceDescriptor: AudioDeviceDescriptor, enabled: boolean): Promise<void>-End-->
 
@@ -1570,7 +1570,7 @@ setHeadTrackingEnabled(deviceDescriptor: AudioDeviceDescriptor, enabled: boolean
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**需要权限：** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioSpatializationManager-setHeadTrackingEnabled(deviceDescriptor: AudioDeviceDescriptor, enabled: boolean): Promise<void>--><!--Device-AudioSpatializationManager-setHeadTrackingEnabled(deviceDescriptor: AudioDeviceDescriptor, enabled: boolean): Promise<void>-End-->
 
@@ -1651,7 +1651,7 @@ setHeadTrackingEnabled(enable: boolean, callback: AsyncCallback<void>): void
 
 **替代接口：** [setHeadTrackingEnabled](#setheadtrackingenabled)
 
-**需要权限：** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**需要权限：** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioSpatializationManager-setHeadTrackingEnabled(enable: boolean, callback: AsyncCallback<void>): void--><!--Device-AudioSpatializationManager-setHeadTrackingEnabled(enable: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -1714,7 +1714,7 @@ setHeadTrackingEnabled(enable: boolean): Promise<void>
 
 **替代接口：** [setHeadTrackingEnabled](#setheadtrackingenabled)
 
-**需要权限：** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**需要权限：** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioSpatializationManager-setHeadTrackingEnabled(enable: boolean): Promise<void>--><!--Device-AudioSpatializationManager-setHeadTrackingEnabled(enable: boolean): Promise<void>-End-->
 
@@ -1770,7 +1770,7 @@ setPersonalizedSpatializationEnabled(selectedAudioDevice: AudioDeviceDescriptor,
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**需要权限：** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1811,7 +1811,7 @@ setSpatializationEnabled(deviceDescriptor: AudioDeviceDescriptor, enabled: boole
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**需要权限：** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioSpatializationManager-setSpatializationEnabled(deviceDescriptor: AudioDeviceDescriptor, enabled: boolean): Promise<void>--><!--Device-AudioSpatializationManager-setSpatializationEnabled(deviceDescriptor: AudioDeviceDescriptor, enabled: boolean): Promise<void>-End-->
 
@@ -1893,7 +1893,7 @@ setSpatializationEnabled(enable: boolean, callback: AsyncCallback<void>): void
 
 **替代接口：** [setSpatializationEnabled](#setspatializationenabled)
 
-**需要权限：** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**需要权限：** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioSpatializationManager-setSpatializationEnabled(enable: boolean, callback: AsyncCallback<void>): void--><!--Device-AudioSpatializationManager-setSpatializationEnabled(enable: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -1956,7 +1956,7 @@ setSpatializationEnabled(enable: boolean): Promise<void>
 
 **替代接口：** [setSpatializationEnabled](#setspatializationenabled)
 
-**需要权限：** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**需要权限：** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioSpatializationManager-setSpatializationEnabled(enable: boolean): Promise<void>--><!--Device-AudioSpatializationManager-setSpatializationEnabled(enable: boolean): Promise<void>-End-->
 
@@ -2012,7 +2012,7 @@ setSpatializationSceneType(spatializationSceneType: AudioSpatializationSceneType
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**需要权限：** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioSpatializationManager-setSpatializationSceneType(spatializationSceneType: AudioSpatializationSceneType): void--><!--Device-AudioSpatializationManager-setSpatializationSceneType(spatializationSceneType: AudioSpatializationSceneType): void-End-->
 
@@ -2063,7 +2063,7 @@ updateSpatialDeviceState(spatialDeviceState: AudioSpatialDeviceState): void
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**需要权限：** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioSpatializationManager-updateSpatialDeviceState(spatialDeviceState: AudioSpatialDeviceState): void--><!--Device-AudioSpatializationManager-updateSpatialDeviceState(spatialDeviceState: AudioSpatialDeviceState): void-End-->
 

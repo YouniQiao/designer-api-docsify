@@ -22,7 +22,7 @@ Registers a listener to receive data from trusted devices under the same account
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC and ohos.permission.sec.ACCESS_UDID
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync) and [ohos.permission.sec.ACCESS_UDID](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionsecaccess_udid)
 
 **Model restriction:** This API can be used only in the stage model.
 

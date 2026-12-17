@@ -16,7 +16,7 @@ Obtains whether the current application is allowed to access the network in the 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_NET_STRATEGY
+**Required permissions:** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function isBackgroundAllowed(callback: AsyncCallback<boolean>): void--><!--Device-policy-function isBackgroundAllowed(callback: AsyncCallback<boolean>): void-End-->
 
@@ -66,7 +66,7 @@ Obtains whether the current application is allowed to access the network in the 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_NET_STRATEGY
+**Required permissions:** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function isBackgroundAllowed(): Promise<boolean>--><!--Device-policy-function isBackgroundAllowed(): Promise<boolean>-End-->
 

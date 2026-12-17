@@ -38,7 +38,7 @@ ohos.permission.NOTIFICATION_AGENT_CONTROLLER
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.NOTIFICATION_AGENT_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_AGENT_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_agent_controller)
 
 <!--Device-NotificationMultiLineContent-lineWantAgents?: Array<WantAgent>--><!--Device-NotificationMultiLineContent-lineWantAgents?: Array<WantAgent>-End-->
 

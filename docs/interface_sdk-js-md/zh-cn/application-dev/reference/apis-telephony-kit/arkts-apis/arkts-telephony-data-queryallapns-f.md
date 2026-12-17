@@ -16,7 +16,7 @@ function queryAllApns(): Promise<Array<ApnInfo>>
 
 **起始版本：** 16
 
-**需要权限：** ohos.permission.MANAGE_APN_SETTING
+**需要权限：** [ohos.permission.MANAGE_APN_SETTING](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_apn_setting)
 
 <!--Device-data-function queryAllApns(): Promise<Array<ApnInfo>>--><!--Device-data-function queryAllApns(): Promise<Array<ApnInfo>>-End-->
 

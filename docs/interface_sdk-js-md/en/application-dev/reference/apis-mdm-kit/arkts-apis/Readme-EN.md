@@ -302,6 +302,7 @@
   - [setControlPanelTopToggleListForAccount](arkts-mdm-devicesettings-setcontrolpaneltoptogglelistforaccount-f.md)
   - [setEnterpriseDisplayInfo](arkts-mdm-devicesettings-setenterprisedisplayinfo-f.md)
   - [setHomeWallpaper](arkts-mdm-devicesettings-sethomewallpaper-f.md)
+  - [setScreenExtendPolicy](arkts-mdm-devicesettings-setscreenextendpolicy-f.md)
   - [setSwitchStatus](arkts-mdm-devicesettings-setswitchstatus-f.md)
   - [setUnlockWallpaper](arkts-mdm-devicesettings-setunlockwallpaper-f.md)
   - [setValue](arkts-mdm-devicesettings-setvalue-f.md)
@@ -325,6 +326,7 @@
   - [CertBlob(system api)](arkts-mdm-devicesettings-certblob-i-sys.md)<!--DelEnd-->
   - [ControlPanelQuickToggleType](arkts-mdm-devicesettings-controlpanelquicktoggletype-e.md)
   - [ControlPanelTopToggleType](arkts-mdm-devicesettings-controlpaneltoptoggletype-e.md)
+  - [ExtendPolicy](arkts-mdm-devicesettings-extendpolicy-e.md)
   <!--Del-->
   - [PowerPolicyAction(system api)](arkts-mdm-devicesettings-powerpolicyaction-e-sys.md)<!--DelEnd-->
   <!--Del-->

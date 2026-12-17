@@ -16,7 +16,7 @@ function openInstallCertificateDialog(context: common.Context, certType: Certifi
 
 **起始版本：** 14
 
-**需要权限：** ohos.permission.ACCESS_CERT_MANAGER
+**需要权限：** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -95,7 +95,7 @@ function openInstallCertificateDialog(context: common.Context, request: InstallC
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.ACCESS_CERT_MANAGER
+**需要权限：** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

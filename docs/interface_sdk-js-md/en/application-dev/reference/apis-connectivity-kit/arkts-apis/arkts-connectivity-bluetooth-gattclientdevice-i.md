@@ -38,7 +38,7 @@ This method unregisters the device and clears the registered callbacks and handl
 
 **Substitutes:** [close](arkts-connectivity-bluetoothmanager-gattclientdevice-i.md#close)
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-GattClientDevice-close(): boolean--><!--Device-GattClientDevice-close(): boolean-End-->
 
@@ -73,7 +73,7 @@ The 'BLEConnectionStateChange' event is subscribed to return the connection stat
 
 **Substitutes:** [connect](arkts-connectivity-bluetoothmanager-gattclientdevice-i.md#connect)
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-GattClientDevice-connect(): boolean--><!--Device-GattClientDevice-connect(): boolean-End-->
 
@@ -106,7 +106,7 @@ Disconnects from or stops an ongoing connection to a BLE peripheral device.
 
 **Substitutes:** [disconnect](arkts-connectivity-bluetoothmanager-gattclientdevice-i.md#disconnect)
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-GattClientDevice-disconnect(): boolean--><!--Device-GattClientDevice-disconnect(): boolean-End-->
 
@@ -139,7 +139,7 @@ Obtains the name of BLE peripheral device.
 
 **Substitutes:** [getDeviceName](arkts-connectivity-bluetoothmanager-gattclientdevice-i.md#getdevicename)
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-GattClientDevice-getDeviceName(callback: AsyncCallback<string>): void--><!--Device-GattClientDevice-getDeviceName(callback: AsyncCallback<string>): void-End-->
 
@@ -177,7 +177,7 @@ Obtains the name of BLE peripheral device.
 
 **Substitutes:** [getDeviceName](arkts-connectivity-bluetoothmanager-gattclientdevice-i.md#getdevicename)
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-GattClientDevice-getDeviceName(): Promise<string>--><!--Device-GattClientDevice-getDeviceName(): Promise<string>-End-->
 
@@ -213,7 +213,7 @@ Get the RSSI value of this BLE peripheral device.
 
 **Substitutes:** [getRssiValue](arkts-connectivity-bluetoothmanager-gattclientdevice-i.md#getrssivalue)
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-GattClientDevice-getRssiValue(callback: AsyncCallback<number>): void--><!--Device-GattClientDevice-getRssiValue(callback: AsyncCallback<number>): void-End-->
 
@@ -252,7 +252,7 @@ Get the RSSI value of this BLE peripheral device.
 
 **Substitutes:** [getRssiValue](arkts-connectivity-bluetoothmanager-gattclientdevice-i.md#getrssivalue)
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-GattClientDevice-getRssiValue(): Promise<number>--><!--Device-GattClientDevice-getRssiValue(): Promise<number>-End-->
 
@@ -288,7 +288,7 @@ Starts discovering services.
 
 **Substitutes:** [getServices](arkts-connectivity-bluetoothmanager-gattclientdevice-i.md#getservices)
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-GattClientDevice-getServices(callback: AsyncCallback<Array<GattService>>): void--><!--Device-GattClientDevice-getServices(callback: AsyncCallback<Array<GattService>>): void-End-->
 
@@ -335,7 +335,7 @@ Starts discovering services.
 
 **Substitutes:** [getServices](arkts-connectivity-bluetoothmanager-gattclientdevice-i.md#getservices)
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-GattClientDevice-getServices(): Promise<Array<GattService>>--><!--Device-GattClientDevice-getServices(): Promise<Array<GattService>>-End-->
 
@@ -372,7 +372,7 @@ Unsubscribe characteristic value changed event.
 
 **Substitutes:** BLECharacteristicChange
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-GattClientDevice-off(type: 'BLECharacteristicChange', callback?: Callback<BLECharacteristic>): void--><!--Device-GattClientDevice-off(type: 'BLECharacteristicChange', callback?: Callback<BLECharacteristic>): void-End-->
 
@@ -406,7 +406,7 @@ Unsubscribe client connection state changed event.
 
 **Substitutes:** BLEConnectionStateChange
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-GattClientDevice-off(type: 'BLEConnectionStateChange', callback?: Callback<BLEConnectChangedState>): void--><!--Device-GattClientDevice-off(type: 'BLEConnectionStateChange', callback?: Callback<BLEConnectChangedState>): void-End-->
 
@@ -440,7 +440,7 @@ Subscribe characteristic value changed event.
 
 **Substitutes:** BLECharacteristicChange
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-GattClientDevice-on(type: 'BLECharacteristicChange', callback: Callback<BLECharacteristic>): void--><!--Device-GattClientDevice-on(type: 'BLECharacteristicChange', callback: Callback<BLECharacteristic>): void-End-->
 
@@ -479,7 +479,7 @@ Subscribe client connection state changed event.
 
 **Substitutes:** BLEConnectionStateChange
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-GattClientDevice-on(type: 'BLEConnectionStateChange', callback: Callback<BLEConnectChangedState>): void--><!--Device-GattClientDevice-on(type: 'BLEConnectionStateChange', callback: Callback<BLEConnectChangedState>): void-End-->
 
@@ -517,7 +517,7 @@ Reads the characteristic of a BLE peripheral device.
 
 **Substitutes:** [readCharacteristicValue](arkts-connectivity-bluetoothmanager-gattclientdevice-i.md#readcharacteristicvalue)
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-GattClientDevice-readCharacteristicValue(characteristic: BLECharacteristic, callback: AsyncCallback<BLECharacteristic>): void--><!--Device-GattClientDevice-readCharacteristicValue(characteristic: BLECharacteristic, callback: AsyncCallback<BLECharacteristic>): void-End-->
 
@@ -576,7 +576,7 @@ Reads the characteristic of a BLE peripheral device.
 
 **Substitutes:** [readCharacteristicValue](arkts-connectivity-bluetoothmanager-gattclientdevice-i.md#readcharacteristicvalue)
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-GattClientDevice-readCharacteristicValue(characteristic: BLECharacteristic): Promise<BLECharacteristic>--><!--Device-GattClientDevice-readCharacteristicValue(characteristic: BLECharacteristic): Promise<BLECharacteristic>-End-->
 
@@ -631,7 +631,7 @@ Reads the descriptor of a BLE peripheral device.
 
 **Substitutes:** [readDescriptorValue](arkts-connectivity-bluetoothmanager-gattclientdevice-i.md#readdescriptorvalue)
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-GattClientDevice-readDescriptorValue(descriptor: BLEDescriptor, callback: AsyncCallback<BLEDescriptor>): void--><!--Device-GattClientDevice-readDescriptorValue(descriptor: BLEDescriptor, callback: AsyncCallback<BLEDescriptor>): void-End-->
 
@@ -680,7 +680,7 @@ Reads the descriptor of a BLE peripheral device.
 
 **Substitutes:** [readDescriptorValue](arkts-connectivity-bluetoothmanager-gattclientdevice-i.md#readdescriptorvalue)
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-GattClientDevice-readDescriptorValue(descriptor: BLEDescriptor): Promise<BLEDescriptor>--><!--Device-GattClientDevice-readDescriptorValue(descriptor: BLEDescriptor): Promise<BLEDescriptor>-End-->
 
@@ -725,7 +725,7 @@ Set the mtu size of a BLE peripheral device.
 
 **Substitutes:** [setBLEMtuSize](arkts-connectivity-bluetoothmanager-gattclientdevice-i.md#setblemtusize)
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-GattClientDevice-setBLEMtuSize(mtu: number): boolean--><!--Device-GattClientDevice-setBLEMtuSize(mtu: number): boolean-End-->
 
@@ -764,7 +764,7 @@ Enables or disables notification of a characteristic when value changed.
 
 **Substitutes:** [setNotifyCharacteristicChanged](arkts-connectivity-bluetoothmanager-gattclientdevice-i.md#setnotifycharacteristicchanged)
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-GattClientDevice-setNotifyCharacteristicChanged(characteristic: BLECharacteristic, enable: boolean): boolean--><!--Device-GattClientDevice-setNotifyCharacteristicChanged(characteristic: BLECharacteristic, enable: boolean): boolean-End-->
 
@@ -816,7 +816,7 @@ Writes the characteristic of a BLE peripheral device.
 
 **Substitutes:** [writeCharacteristicValue](arkts-connectivity-bluetoothmanager-gattclientdevice-i.md#writecharacteristicvalue)
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-GattClientDevice-writeCharacteristicValue(characteristic: BLECharacteristic): boolean--><!--Device-GattClientDevice-writeCharacteristicValue(characteristic: BLECharacteristic): boolean-End-->
 
@@ -875,7 +875,7 @@ Writes the descriptor of a BLE peripheral device.
 
 **Substitutes:** [writeDescriptorValue](arkts-connectivity-bluetoothmanager-gattclientdevice-i.md#writedescriptorvalue)
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-GattClientDevice-writeDescriptorValue(descriptor: BLEDescriptor): boolean--><!--Device-GattClientDevice-writeDescriptorValue(descriptor: BLEDescriptor): boolean-End-->
 

@@ -83,7 +83,7 @@ static deleteHighlightAlbums(context: Context, albums: Array<Album>): Promise<nu
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-HighlightAlbum-static deleteHighlightAlbums(context: Context, albums: Array<Album>): Promise<int>--><!--Device-HighlightAlbum-static deleteHighlightAlbums(context: Context, albums: Array<Album>): Promise<int>-End-->
 
@@ -155,7 +155,7 @@ getHighlightAlbumInfo(type: HighlightAlbumInfoType): Promise<string>
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-HighlightAlbum-getHighlightAlbumInfo(type: HighlightAlbumInfoType): Promise<string>--><!--Device-HighlightAlbum-getHighlightAlbumInfo(type: HighlightAlbumInfoType): Promise<string>-End-->
 
@@ -236,7 +236,7 @@ static getHighlightAlbumInfos(context: Context, type: HighlightAlbumInfoType, ur
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -279,7 +279,7 @@ getHighlightResource(resourceUri: string): Promise<ArrayBuffer>
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-HighlightAlbum-getHighlightResource(resourceUri: string): Promise<ArrayBuffer>--><!--Device-HighlightAlbum-getHighlightResource(resourceUri: string): Promise<ArrayBuffer>-End-->
 
@@ -348,7 +348,7 @@ setHighlightUserActionData(type: HighlightUserActionType, actionData: number): P
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-HighlightAlbum-setHighlightUserActionData(type: HighlightUserActionType, actionData: int): Promise<void>--><!--Device-HighlightAlbum-setHighlightUserActionData(type: HighlightUserActionType, actionData: int): Promise<void>-End-->
 
@@ -417,7 +417,7 @@ setSubTitle(subTitle: string): Promise<void>
 
 副标题参数规格为：
 
-- 副标题字符串长度为0~255。  
+- 副标题字符串长度为0~255。 
 - 不允许出现的非法英文字符，包括：
 
 . \ / : * ? " ' ` &lt; &gt; | { } [ ]
@@ -426,7 +426,7 @@ setSubTitle(subTitle: string): Promise<void>
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-HighlightAlbum-setSubTitle(subTitle: string): Promise<void>--><!--Device-HighlightAlbum-setSubTitle(subTitle: string): Promise<void>-End-->
 

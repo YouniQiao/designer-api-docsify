@@ -42,9 +42,9 @@ body?: string | Object | ArrayBuffer
 
 HTTP request body. After this field is set, the framework preferentially sends this field as the request body.
 
-- The value can be a string, an object, or an **ArrayBuffer**. A string is sent as the original value, an object  
-is serialized before being sent, and an **ArrayBuffer** is sent in binary format.  
-- If both **body** and **extraData** are configured, **body** takes precedence and **extraData** will be ignored.  
+- The value can be a string, an object, or an **ArrayBuffer**. A string is sent as the original value, an object 
+is serialized before being sent, and an **ArrayBuffer** is sent in binary format. 
+- If both **body** and **extraData** are configured, **body** takes precedence and **extraData** will be ignored. 
 - This field can be used with any request method to explicitly specify the request body.
 
 **Type:** string &#124; Object &#124; ArrayBuffer
@@ -173,11 +173,11 @@ customMethod?: string
 
 Custom request method. For example, when the WebDAV extension protocol is implemented, **customMethod** has a higher priority than **method**.
 
-- The default value is an empty string. The value can contain a maximum of 128 characters. If the value exceeds 1  
-28 characters, the setting does not take effect.  
-- If **customMethod** meets the WebDAV extension protocol request requirements but the server does not support  
-the request, the server response code of the request is usually 405 or 501 (the actual result depends on the server behavior).  
-- If **customMethod** does not meet the WebDAV extension protocol request requirements, the server response code  
+- The default value is an empty string. The value can contain a maximum of 128 characters. If the value exceeds 1 
+28 characters, the setting does not take effect. 
+- If **customMethod** meets the WebDAV extension protocol request requirements but the server does not support 
+the request, the server response code of the request is usually 405 or 501 (the actual result depends on the server behavior). 
+- If **customMethod** does not meet the WebDAV extension protocol request requirements, the server response code 
 of the request is usually 400 or 405 (the actual result depends on the server behavior).
 
 **Type:** string
@@ -214,8 +214,8 @@ dnsServers?: Array<string>
 
 Array of DNS servers used for DNS resolution.
 
-- A maximum of three DNS servers can be set. If there are more than three DNS servers, only the first three DNS  
-servers are used.  
+- A maximum of three DNS servers can be set. If there are more than three DNS servers, only the first three DNS 
+servers are used. 
 - The DNS servers must be expressed as IPv4 or IPv6 addresses.
 
 **Type:** Array&lt;string&gt;
@@ -288,9 +288,9 @@ extraData?: string | Object | ArrayBuffer
 
 Additional data for sending a request. This parameter is not used by default. Since API version 26, you are advised to use the **body** and **queryParams** parameters preferentially.
 
-**Note:**  Do not add this parameter if no extra data is available. If this parameter must be added, set it to **undefined** or **null**. Do not pass the parameter as "".
+**Note:** Do not add this parameter if no extra data is available. If this parameter must be added, set it to **undefined** or **null**. Do not pass the parameter as "".
 
-- If the HTTP request uses a POST, PUT, or DELETE method, this field serves as the content of the HTTP request  
+- If the HTTP request uses a POST, PUT, or DELETE method, this field serves as the content of the HTTP request 
 and is encoded in UTF-8 format.
 
 Example:
@@ -307,7 +307,7 @@ Example:
 
 The preceding information is for reference only and may vary according to the actual situation.
 
-- If the HTTP request uses the GET, OPTIONS, TRACE, or CONNECT method, this parameter serves as a supplement to  
+- If the HTTP request uses the GET, OPTIONS, TRACE, or CONNECT method, this parameter serves as a supplement to 
 HTTP request parameters. Parameters of the string type need to be encoded before being passed to the HTTP request. Parameters of the object type do not need to be precoded and will be directly concatenated to the URL. Parameters of the ArrayBuffer type will not be concatenated to the URL.
 
 **Type:** string &#124; Object &#124; ArrayBuffer
@@ -328,15 +328,15 @@ followRedirectPostToGet?: boolean
 
 Whether to convert POST requests to GET requests when automatically following 301, 302, or 303 redirects. This parameter is valid only for POST requests. Default value: false.
 
-- true: Convert the request to a GET request and discard the request body. When the interceptor is used, the  
-Content-Type and Content-Length request headers are also removed.  
-- false: The request method is not converted and the request body is retained.  
-- When a 307, 308, or other 3xx response is received, the original request method and request body are retained,  
-regardless of the impact of this parameter.  
-- This parameter determines whether a request is a POST request based on the method field. When customMethod is  
-used to customize a POST request, set method to POST.  
-- This parameter is valid only when automatic redirection is enabled.  
-- When maxRedirects is set to 0 (disable automatic redirection) or the number of redirection times reaches the  
+- true: Convert the request to a GET request and discard the request body. When the interceptor is used, the 
+Content-Type and Content-Length request headers are also removed. 
+- false: The request method is not converted and the request body is retained. 
+- When a 307, 308, or other 3xx response is received, the original request method and request body are retained, 
+regardless of the impact of this parameter. 
+- This parameter determines whether a request is a POST request based on the method field. When customMethod is 
+used to customize a POST request, set method to POST. 
+- This parameter is valid only when automatic redirection is enabled. 
+- When maxRedirects is set to 0 (disable automatic redirection) or the number of redirection times reaches the 
 upper limit, the request method is not converted and error code 2300047 is returned when any 3xx response is received.
 
 **Type:** boolean
@@ -379,7 +379,7 @@ inactivityMs?: number
 
 Maximum idle time of a connection in the connection pool. If this value is exceeded, the connection is closed. The unit is ms. The default value is 118s. The system calculates the connection idle time, rounds it down to seconds, and then compares it with the configured value.
 
-- The value range is (0, 2147483647]. If a value less than or equal to 0 is passed, the system uses the default  
+- The value range is (0, 2147483647]. If a value less than or equal to 0 is passed, the system uses the default 
 value 118s. This parameter does not take effect when **reuseConnections** is set to **false**.
 
 **Type:** number
@@ -460,8 +460,8 @@ maxRedirects?: number
 
 The maximum number of redirections can be specified for HttpRequest.
 
-- The default value is 30.  
-- The value range is [0, 2147483647]. If the value is set to **0**, redirection is disabled. If the number of  
+- The default value is 30. 
+- The value range is [0, 2147483647]. If the value is set to **0**, redirection is disabled. If the number of 
 redirections on the server exceeds the maximum number of redirections, error code 2300047 is returned. If the value is out of the range, the default value **30** takes effect.
 
 **Type:** number
@@ -548,10 +548,10 @@ queryParams?: string | QueryParamObject
 
 Request parameters appended to the URL.
 
-- The value can be a string or a **QueryParamObject**. A string is directly appended to the URL (without repeated  
-encoding). A **QueryParamObject** is automatically encoded and serialized by the system.  
-- When a string is used, the leading **?** is not required. Use **&** to separate multiple parameters.  
-- If both **queryParams** and **extraData** are configured, **queryParams** takes precedence, and the URL  
+- The value can be a string or a **QueryParamObject**. A string is directly appended to the URL (without repeated 
+encoding). A **QueryParamObject** is automatically encoded and serialized by the system. 
+- When a string is used, the leading **?** is not required. Use **&** to separate multiple parameters. 
+- If both **queryParams** and **extraData** are configured, **queryParams** takes precedence, and the URL 
 parameter supplementation logic in **extraData** is ignored.
 
 **Type:** string &#124; [QueryParamObject](arkts-network-http-queryparamobject-t.md)
@@ -610,8 +610,8 @@ resumeFrom?: number
 
 Download start position. This field can be used only for the GET method. As stipulated in section 3.1 of RFC 7233, servers are allowed to ignore range requests.
 
-- If the HTTP PUT method is used, do not use this option because it may conflict with other options.  
-- The value ranges from **1** to **4294967296** (4 GB). If the value is out of this range, this field does not  
+- If the HTTP PUT method is used, do not use this option because it may conflict with other options. 
+- The value ranges from **1** to **4294967296** (4 GB). If the value is out of this range, this field does not 
 take effect.
 
 **Type:** number
@@ -630,8 +630,8 @@ resumeTo?: number
 
 Download end position. This field can be used only for the GET method. As stipulated in section 3.1 of RFC 7233, servers are allowed to ignore range requests.
 
-- If the HTTP PUT method is used, do not use this option because it may conflict with other options.  
-- The value ranges from **1** to **4294967296** (4 GB). If the value is out of this range, this field does not  
+- If the HTTP PUT method is used, do not use this option because it may conflict with other options. 
+- The value ranges from **1** to **4294967296** (4 GB). If the value is out of this range, this field does not 
 take effect.
 
 **Type:** number
@@ -650,7 +650,7 @@ reuseConnections?: boolean
 
 Whether to reuse the connection for an HTTP request. The default value is **true**, meaning to reuse the existing connection. The value **false** means the opposite. This field can be used together with the **inactivityMs** field to customize the connection timeout interval.
 
-- Connection reuse means that after an HTTP request is completed, the underlying TCP connection is not  
+- Connection reuse means that after an HTTP request is completed, the underlying TCP connection is not 
 immediately closed. Instead, it remains in the connection pool. If subsequent HTTP requests have the same target address, the connection can be reused, reducing the overhead of TCP and TLS handshakes and improving performance.
 
 **Type:** boolean
@@ -689,7 +689,7 @@ sniHostName?: string
 
 Used to allow the client to declare the target domain name to the server in the TLS handshake phase by configuring the server name indication (SNI). In this way, the server can select the corresponding SSL/TLS certificate based on the domain name for encrypted communication.
 
-- The default value is an empty string. The value of **sniHostName** can contain a maximum of 255 characters. If  
+- The default value is an empty string. The value of **sniHostName** can contain a maximum of 255 characters. If 
 the length limit is exceeded or the value is an empty string, the setting does not take effect.
 
 **Type:** string
@@ -798,11 +798,11 @@ usingProxy?: boolean | HttpProxy
 
 HTTP proxy configuration. If this parameter is not configured, the system proxy is used by default.
 
-- When **usingProxy** is of the boolean type and set to **true**, the default network proxy is used. When set  
-to **false**, no proxy is used.  
-- When **usingProxy** is of the HttpProxy type, the specified network proxy is used. Since API version 22,  
-HttpProxy supports specifying the **username** and **password** fields.  
-- Since API version 26.0.0, when **usingSocks5Proxy** is correctly configured, the **usingProxy** parameter  
+- When **usingProxy** is of the boolean type and set to **true**, the default network proxy is used. When set 
+to **false**, no proxy is used. 
+- When **usingProxy** is of the HttpProxy type, the specified network proxy is used. Since API version 22, 
+HttpProxy supports specifying the **username** and **password** fields. 
+- Since API version 26.0.0, when **usingSocks5Proxy** is correctly configured, the **usingProxy** parameter 
 does not take effect.
 
 **Type:** boolean &#124; [HttpProxy](arkts-network-http-httpproxy-t.md)

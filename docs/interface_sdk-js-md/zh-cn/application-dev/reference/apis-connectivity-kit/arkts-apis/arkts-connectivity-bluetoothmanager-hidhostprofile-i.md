@@ -41,7 +41,7 @@ off(type: 'connectionStateChange', callback?: Callback<StateChangeParam>): void
 **替代接口：** connectionStateChange
 
 **需要权限：** 
-- API版本10+：ohos.permission.ACCESS_BLUETOOTH
+- API版本10+：[ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 - API版本9：N/A
 
 <!--Device-HidHostProfile-off(type: 'connectionStateChange', callback?: Callback<StateChangeParam>): void--><!--Device-HidHostProfile-off(type: 'connectionStateChange', callback?: Callback<StateChangeParam>): void-End-->
@@ -59,7 +59,7 @@ off(type: 'connectionStateChange', callback?: Callback<StateChangeParam>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Invalid parameter. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Invalid parameter. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. 3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. |
 
 ## on('connectionStateChange')
@@ -79,7 +79,7 @@ on(type: 'connectionStateChange', callback: Callback<StateChangeParam>): void
 **替代接口：** connectionStateChange
 
 **需要权限：** 
-- API版本10+：ohos.permission.ACCESS_BLUETOOTH
+- API版本10+：[ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 - API版本9：N/A
 
 <!--Device-HidHostProfile-on(type: 'connectionStateChange', callback: Callback<StateChangeParam>): void--><!--Device-HidHostProfile-on(type: 'connectionStateChange', callback: Callback<StateChangeParam>): void-End-->
@@ -97,5 +97,5 @@ on(type: 'connectionStateChange', callback: Callback<StateChangeParam>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Invalid parameter. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Invalid parameter. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. 3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. |

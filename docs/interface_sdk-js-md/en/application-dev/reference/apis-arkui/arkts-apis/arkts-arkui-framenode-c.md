@@ -4,7 +4,7 @@
 export class FrameNode
 ```
 
-**FrameNode** represents an entity node in the component tree, supporting capabilities such as node tree operations, custom drawing and layout, position query, and animation. It can be used by a NodeController to mount a BuilderNode (that holds the FrameNode) to a [NodeContainer](../arkts-components/arkts-arkui-nodecontainer-comp-attribute.md#nodecontainerattribute) or mount a RenderNode to another FrameNode. It is suitable for scenarios where component node trees need to be dynamically created and managed through code, enabling flexible UI composition and custom rendering requirements that cannot be directly met by declarative components.
+**FrameNode** represents an entity node in the component tree, supporting capabilities such as node tree operations, custom drawing and layout, position query, and animation. It can be used by a [NodeController](arkts-arkui-nodecontroller-c.md) to mount a [BuilderNode](arkts-arkui-buildernode-c.md) (that holds the FrameNode) to a [NodeContainer](../arkts-components/arkts-arkui-nodecontainer-comp-attribute.md#nodecontainerattribute) or mount a [RenderNode](arkts-arkui-rendernode-c.md) to another FrameNode. It is suitable for scenarios where component node trees need to be dynamically created and managed through code, enabling flexible UI composition and custom rendering requirements that cannot be directly met by declarative components.
 
 > **NOTE:** 
 > 
@@ -14,7 +14,7 @@ export class FrameNode
 > 
 > - FrameNode objects do not support JSON serialization.
 > 
-> - When the API of the FrameNode object is invoked in the scenario of [ambiguous UI context](../../../ui/arkts-global-interface.md#ambiguous-ui-context), you are advised to use the [runScopedTask](arkts-arkui-arkui-uicontext-uicontext-c.md#runscopedtask) API of [UIContext](arkts-arkui-arkui-uicontext-uicontext-c.md) to specify the UI context. For details, see [Executing the Closure Bound to a UI Instance](../../../ui/arkts-global-interface.md#executing-the-closure-bound-to-a-ui-instance).
+> - When the API of the [FrameNode](arkts-arkui-framenode-c.md) object is invoked in the scenario of [ambiguous UI context](../../../ui/arkts-global-interface.md#ambiguous-ui-context), you are advised to use the [runScopedTask](arkts-arkui-arkui-uicontext-uicontext-c.md#runscopedtask) API of [UIContext](arkts-arkui-arkui-uicontext-uicontext-c.md) to specify the UI context. For details, see [Executing the Closure Bound to a UI Instance](../../../ui/arkts-global-interface.md#executing-the-closure-bound-to-a-ui-instance).
 > 
 > - In the FrameNode APIs, only the mandatory parameters of the [Optional](../arkts-components/arkts-arkui-common-comp-optional-t.md) type can be set to null or undefined.
 
@@ -143,7 +143,7 @@ Appends a child node to the end of this FrameNode. If this FrameNode is not modi
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| node | [FrameNode](arkts-arkui-framenode-c.md) | Yes | FrameNode to add.<br> The node cannot be a non-modifiable FrameNode (for example, a declarative component node obtained through APIs such as **getFrameNodeById**). Only the FrameNode obtained through the **getFrameNode** API of BuilderNode can be added as a declarative child node. If the child node does not meet the specifications, an exception is thrown.<br> The node cannot have a parent node; otherwise, an exception is thrown. |
+| node | [FrameNode](arkts-arkui-framenode-c.md) | Yes | FrameNode to add.<br> The node cannot be a non-modifiable FrameNode (for example, a declarative component node obtained through APIs such as **getFrameNodeById**). Only the FrameNode obtained through the **getFrameNode** API of [BuilderNode](arkts-arkui-buildernode-c.md) can be added as a declarative child node. If the child node does not meet the specifications, an exception is thrown.<br> The node cannot have a parent node; otherwise, an exception is thrown. |
 
 **Error codes:**
 
@@ -2454,7 +2454,7 @@ See Example of Node Operations.
 getRenderNode(): RenderNode | null
 ```
 
-Obtains the RenderNode held by the FrameNode.
+Obtains the [RenderNode](arkts-arkui-rendernode-c.md) held by the FrameNode.
 
 **Since:** 11
 
@@ -2670,7 +2670,7 @@ Adds a new child node after the specified child node of this FrameNode. If the c
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| child | [FrameNode](arkts-arkui-framenode-c.md) | Yes | Child node to add.<br>The child node cannot be a non-modifiable FrameNode (for example, a declarative component node obtained through APIs such as **getFrameNodeById**). Only the FrameNode obtained by BuilderNode through the **getFrameNode** API can be added as a declarative child node. If the child node does not meet the specifications, an exception is thrown.<br>The child node cannot have a parent node; otherwise, an exception is thrown. |
+| child | [FrameNode](arkts-arkui-framenode-c.md) | Yes | Child node to add.<br>The child node cannot be a non-modifiable FrameNode (for example, a declarative component node obtained through APIs such as **getFrameNodeById**). Only the FrameNode obtained by [BuilderNode](arkts-arkui-buildernode-c.md) through the **getFrameNode** API can be added as a declarative child node. If the child node does not meet the specifications, an exception is thrown.<br>The child node cannot have a parent node; otherwise, an exception is thrown. |
 | sibling | [FrameNode](arkts-arkui-framenode-c.md) &#124; null | Yes | Node after which the new child node will be inserted. If this parameter is left empty, the new node is inserted before the first subnode. |
 
 **Error codes:**
@@ -3708,7 +3708,7 @@ Moves this FrameNode to a specified position within the target FrameNode. If thi
 > operations: [Stack](arkts-arkui-typenode-stack-t.md), [XComponent](arkts-arkui-typenode-xcomponent-t.md). This API does not work for
 > other node types.
 > 
-> This API only supports BuilderNode with root components of these types:
+> This API only supports [BuilderNode](arkts-arkui-buildernode-c.md) with root components of these types:
 > Stack, [XComponent](../arkts-components/arkts-arkui-xcomponent-comp.md),
 > [EmbeddedComponent](../arkts-components/arkts-arkui-embeddedcomponent-comp.md). This API does not work for other
 > component types.
@@ -3749,7 +3749,7 @@ onDraw?(context: DrawContext): void
 
 Implements custom drawing for the FrameNode. This API overrides the default drawing behavior and is invoked during FrameNode content rendering.
 
-Note: The Canvas provided in the DrawContext parameter is a temporary command- recording canvas, not the actual rendering canvas of the node. For usage instructions, see [Adjusting the Transformation Matrix of the Custom Drawing Canvas](../../../ui/arkts-user-defined-arktsNode-frameNode.md#adjusting-the-transformation-matrix-of-the-custom-drawing-canvas).
+Note: The Canvas provided in the [DrawContext](arkts-arkui-graphics-drawcontext-c.md) parameter is a temporary command- recording canvas, not the actual rendering canvas of the node. For usage instructions, see [Adjusting the Transformation Matrix of the Custom Drawing Canvas](../../../ui/arkts-user-defined-arktsNode-frameNode.md#adjusting-the-transformation-matrix-of-the-custom-drawing-canvas).
 
 **Since:** 12
 

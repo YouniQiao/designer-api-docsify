@@ -28,7 +28,7 @@ enableMirror(enabled: boolean): void
 
 启用/关闭镜像录像。
 
-- 调用该接口前，需要通过[isMirrorSupported](#ismirrorsupported)查询是否支录像镜像功能。  
+- 调用该接口前，需要通过[isMirrorSupported](#ismirrorsupported)查询是否支录像镜像功能。 
 - 启用/关闭录像镜像后，需要通过[getVideoRotation](#getvideorotation)获取录像旋转角度以及[updateRotation](../../apis-media-kit/arkts-apis/arkts-media-media-avrecorder-i.md#updaterotation)更新旋转角度。
 
 **起始版本：** 15
@@ -187,7 +187,7 @@ getVideoRotation(deviceDegree?: number): ImageRotation
 
 获取录像旋转角度。
 
-- 设备自然方向：设备默认使用方向。例如，直板机默认使用方向为竖屏（充电口向下）。  
+- 设备自然方向：设备默认使用方向。例如，直板机默认使用方向为竖屏（充电口向下）。 
 - 相机镜头角度：值等于相机图像顺时针旋转到设备自然方向的角度。例如，直板机后置相机传感器是横屏安装的，所以需要顺时针旋转90度到设备自然方向。
 
 **起始版本：** 12
@@ -283,6 +283,33 @@ function getDeviceDegree(): Promise<number> {
   });
 }
 ```
+
+## isAutoVideoFrameRateSupported
+
+```TypeScript
+isAutoVideoFrameRateSupported(): boolean
+```
+
+判断是否支持自动帧率。
+
+**起始版本：** 26.1.0
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-VideoOutput-isAutoVideoFrameRateSupported(): boolean--><!--Device-VideoOutput-isAutoVideoFrameRateSupported(): boolean-End-->
+
+**系统能力：** SystemCapability.Multimedia.Camera.Core
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| boolean | 是否支持自动帧率。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
 
 ## isMirrorSupported
 
@@ -543,6 +570,39 @@ function registerVideoOutputError(videoOutput: camera.VideoOutput): void {
   videoOutput.on('error', callback);
 }
 ```
+
+## setAutoVideoFrameRateEnabled
+
+```TypeScript
+setAutoVideoFrameRateEnabled(enabled: boolean): void
+```
+
+启用或关闭视频动态帧率。
+
+启用后视频帧率会根据环境动态调整，若视频帧率配置为60fps，则帧率在[24,60]间变化，若配置为30fps，则帧率在[24, 30]间变化，单位为fps。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0 dynamic开始，该接口支持在原子化服务中使用。
+
+<!--Device-VideoOutput-setAutoVideoFrameRateEnabled(enabled: boolean): void--><!--Device-VideoOutput-setAutoVideoFrameRateEnabled(enabled: boolean): void-End-->
+
+**系统能力：** SystemCapability.Multimedia.Camera.Core
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| enabled | boolean | 是 | true表明开启指定特性，false表明关闭指定特性。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
+| [7400103](../errorcode-camera.md#7400103-会话未配置) | Session not config. |
 
 ## setFrameRate
 

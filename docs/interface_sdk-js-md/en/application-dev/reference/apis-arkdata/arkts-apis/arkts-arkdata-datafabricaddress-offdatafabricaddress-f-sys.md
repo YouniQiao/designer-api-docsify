@@ -17,7 +17,7 @@ Unsubscribes from address data fabric interface. This method should be called af
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.LOCATION and ohos.permission.APPROXIMATELY_LOCATION and ohos.permission.LOCATION_IN_BACKGROUND
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location) and [ohos.permission.LOCATION_IN_BACKGROUND](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation_in_background)
 
 **Model restriction:** This API can be used only in the stage model.
 

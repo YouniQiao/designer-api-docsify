@@ -14,7 +14,7 @@ function factoryReset(): void
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.SET_WIFI_INFO and ohos.permission.SET_WIFI_CONFIG
+**Required permissions:** [ohos.permission.SET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_wifi_info) and [ohos.permission.SET_WIFI_CONFIG](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionset_wifi_config)
 
 <!--Device-wifiManager-function factoryReset(): void--><!--Device-wifiManager-function factoryReset(): void-End-->
 

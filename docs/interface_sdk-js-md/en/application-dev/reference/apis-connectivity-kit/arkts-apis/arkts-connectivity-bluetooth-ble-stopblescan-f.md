@@ -20,7 +20,7 @@ Stops BLE scanning.
 
 **Substitutes:** [stopBLEScan](arkts-connectivity-bluetoothmanager-ble-stopblescan-f.md)
 
-**Required permissions:** ohos.permission.DISCOVER_BLUETOOTH
+**Required permissions:** [ohos.permission.DISCOVER_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissiondiscover_bluetooth)
 
 <!--Device-BLE-function stopBLEScan(): void--><!--Device-BLE-function stopBLEScan(): void-End-->
 

@@ -24,7 +24,7 @@ function notifyFormsEnableUpdate(
 
 **替代接口：** [notifyFormsEnableUpdate](arkts-form-formhost-notifyformsenableupdate-f-sys.md)
 
-**需要权限：** ohos.permission.REQUIRE_FORM
+**需要权限：** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function notifyFormsEnableUpdate(    formIds: Array<string>,    isEnableUpdate: boolean,    callback: AsyncCallback<void>  ): void--><!--Device-formHost-function notifyFormsEnableUpdate(    formIds: Array<string>,    isEnableUpdate: boolean,    callback: AsyncCallback<void>  ): void-End-->
 
@@ -71,7 +71,7 @@ function notifyFormsEnableUpdate(formIds: Array<string>, isEnableUpdate: boolean
 
 **替代接口：** [notifyFormsEnableUpdate](arkts-form-formhost-notifyformsenableupdate-f-sys.md)
 
-**需要权限：** ohos.permission.REQUIRE_FORM
+**需要权限：** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function notifyFormsEnableUpdate(formIds: Array<string>, isEnableUpdate: boolean): Promise<void>--><!--Device-formHost-function notifyFormsEnableUpdate(formIds: Array<string>, isEnableUpdate: boolean): Promise<void>-End-->
 

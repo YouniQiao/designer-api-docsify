@@ -16,7 +16,7 @@ Obtains the network access policy by app UID. This API uses an asynchronous call
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_NET_STRATEGY
+**Required permissions:** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function getPolicyByUid(uid: int, callback: AsyncCallback<NetUidPolicy>): void--><!--Device-policy-function getPolicyByUid(uid: int, callback: AsyncCallback<NetUidPolicy>): void-End-->
 
@@ -67,7 +67,7 @@ Obtains the network access policy by app UID. This API uses a promise to return 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_NET_STRATEGY
+**Required permissions:** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function getPolicyByUid(uid: int): Promise<NetUidPolicy>--><!--Device-policy-function getPolicyByUid(uid: int): Promise<NetUidPolicy>-End-->
 

@@ -48,7 +48,7 @@ Number of layout columns.
 
 The value must be a positive integer.
 
-- Before API version 20: The default value is **12**.  
+- Before API version 20: The default value is **12**. 
 - Since API version 20: The default value is **{ xs: 2, sm: 4, md: 8, lg: 12, xl: 12, xxl: 12 }**.
 
 Invalid value: The default value is used.

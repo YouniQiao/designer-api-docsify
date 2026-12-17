@@ -16,7 +16,7 @@ Queries the status of a specified type of sensitive data key under the lock scre
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.ACCESS_SCREEN_LOCK_MEDIA_DATA or ohos.permission.ACCESS_SCREEN_LOCK_ALL_DATA
+**Required permissions:** [ohos.permission.ACCESS_SCREEN_LOCK_MEDIA_DATA](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_screen_lock_media_data) or [ohos.permission.ACCESS_SCREEN_LOCK_ALL_DATA](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_screen_lock_all_data)
 
 <!--Device-screenLockFileManager-function queryAppKeyState(dataType: DataType): KeyStatus--><!--Device-screenLockFileManager-function queryAppKeyState(dataType: DataType): KeyStatus-End-->
 

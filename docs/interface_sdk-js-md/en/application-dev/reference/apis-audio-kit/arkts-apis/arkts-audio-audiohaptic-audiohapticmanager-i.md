@@ -28,7 +28,7 @@ Create an audio haptic player. This method uses a promise to return the result. 
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.VIBRATE
+**Required permissions:** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 <!--Device-AudioHapticManager-createPlayer(id: number, options?: AudioHapticPlayerOptions): Promise<AudioHapticPlayer>--><!--Device-AudioHapticManager-createPlayer(id: number, options?: AudioHapticPlayerOptions): Promise<AudioHapticPlayer>-End-->
 

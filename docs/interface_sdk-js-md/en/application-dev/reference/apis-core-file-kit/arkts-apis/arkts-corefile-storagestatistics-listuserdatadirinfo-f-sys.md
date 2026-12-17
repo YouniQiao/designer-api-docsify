@@ -16,7 +16,7 @@ Queries the space usage of the **\/data** directory on the user device. This API
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.STORAGE_MANAGER
+**Required permissions:** [ohos.permission.STORAGE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 

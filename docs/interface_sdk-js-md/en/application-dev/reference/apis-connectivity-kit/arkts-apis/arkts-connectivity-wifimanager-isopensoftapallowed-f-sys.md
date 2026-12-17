@@ -16,7 +16,7 @@ Checks whether Wi-Fi hotspot operations are allowed under certain circumstances.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.GET_WIFI_INFO and ohos.permission.MANAGE_WIFI_HOTSPOT
+**Required permissions:** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info) and [ohos.permission.MANAGE_WIFI_HOTSPOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_hotspot)
 
 <!--Device-wifiManager-function isOpenSoftApAllowed(): boolean--><!--Device-wifiManager-function isOpenSoftApAllowed(): boolean-End-->
 

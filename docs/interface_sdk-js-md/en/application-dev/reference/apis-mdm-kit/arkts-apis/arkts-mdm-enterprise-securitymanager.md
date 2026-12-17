@@ -81,7 +81,7 @@ import { securityManager } from '@kit.MDMKit';
 
 | Name | Description |
 | --- | --- |
-| [getPasswordPolicy](arkts-mdm-securitymanager-getpasswordpolicy-f-sys.md#getpasswordpolicy-3) | Obtains the device screen lock password policy. |
+| [getPasswordPolicy](arkts-mdm-securitymanager-getpasswordpolicy-f-sys.md#getpasswordpolicy-1) | Obtains the device screen lock password policy. |
 | [getDeviceEncryptionStatus](arkts-mdm-securitymanager-getdeviceencryptionstatus-f-sys.md#getdeviceencryptionstatus-1) | Queries the encryption status of the device file system. |
 | [getSecurityPatchTag](arkts-mdm-securitymanager-getsecuritypatchtag-f-sys.md#getsecuritypatchtag-1) | Queries the security patch tag of a device. |
 <!--DelEnd-->

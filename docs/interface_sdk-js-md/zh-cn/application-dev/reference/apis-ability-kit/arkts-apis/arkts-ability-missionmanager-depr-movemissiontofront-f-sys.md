@@ -20,7 +20,7 @@ function moveMissionToFront(missionId: number, callback: AsyncCallback<void>): v
 
 **替代接口：** [moveMissionToFront](arkts-ability-missionmanager-movemissiontofront-f-sys.md)
 
-**需要权限：** ohos.permission.MANAGE_MISSIONS
+**需要权限：** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function moveMissionToFront(missionId: number, callback: AsyncCallback<void>): void--><!--Device-missionManager-function moveMissionToFront(missionId: number, callback: AsyncCallback<void>): void-End-->
 
@@ -75,7 +75,7 @@ function moveMissionToFront(missionId: number, options: StartOptions, callback: 
 
 **替代接口：** [moveMissionToFront](arkts-ability-missionmanager-movemissiontofront-f-sys.md)
 
-**需要权限：** ohos.permission.MANAGE_MISSIONS
+**需要权限：** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function moveMissionToFront(missionId: number, options: StartOptions, callback: AsyncCallback<void>): void--><!--Device-missionManager-function moveMissionToFront(missionId: number, options: StartOptions, callback: AsyncCallback<void>): void-End-->
 
@@ -131,7 +131,7 @@ function moveMissionToFront(missionId: number, options?: StartOptions): Promise<
 
 **替代接口：** [moveMissionToFront](arkts-ability-missionmanager-movemissiontofront-f-sys.md)
 
-**需要权限：** ohos.permission.MANAGE_MISSIONS
+**需要权限：** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function moveMissionToFront(missionId: number, options?: StartOptions): Promise<void>--><!--Device-missionManager-function moveMissionToFront(missionId: number, options?: StartOptions): Promise<void>-End-->
 

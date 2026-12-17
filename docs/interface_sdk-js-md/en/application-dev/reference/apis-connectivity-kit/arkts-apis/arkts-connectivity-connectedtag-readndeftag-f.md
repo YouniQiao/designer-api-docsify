@@ -25,7 +25,7 @@ Reads the content of this active tag. This API uses a promise to return the resu
 
 **Substitutes:** [read](arkts-connectivity-connectedtag-read-f.md)
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 <!--Device-connectedTag-function readNdefTag(): Promise<string>--><!--Device-connectedTag-function readNdefTag(): Promise<string>-End-->
 
@@ -70,7 +70,7 @@ Reads the content of this active tag. This API uses an asynchronous callback to 
 
 **Substitutes:** [read](arkts-connectivity-connectedtag-read-f.md)
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 <!--Device-connectedTag-function readNdefTag(callback: AsyncCallback<string>): void--><!--Device-connectedTag-function readNdefTag(callback: AsyncCallback<string>): void-End-->
 

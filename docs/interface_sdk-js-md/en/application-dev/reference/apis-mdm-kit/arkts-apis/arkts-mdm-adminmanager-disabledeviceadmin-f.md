@@ -16,7 +16,7 @@ Disables a [DA](../../../mdm/mdm-kit-term.md#device-admin-da) application by a [
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_DEVICE_ADMIN
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_DEVICE_ADMIN](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_device_admin)
 
 **Model restriction:** This API can be used only in the stage model.
 

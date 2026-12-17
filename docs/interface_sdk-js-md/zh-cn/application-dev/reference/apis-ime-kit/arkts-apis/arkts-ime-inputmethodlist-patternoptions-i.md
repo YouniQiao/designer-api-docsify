@@ -28,6 +28,12 @@ action: (index: number) => void
 
 **类型：** (index: number) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| index | number | 是 |  |
+
 **起始版本：** 11
 
 <!--Device-PatternOptions-action: (index: int) => void--><!--Device-PatternOptions-action: (index: int) => void-End-->

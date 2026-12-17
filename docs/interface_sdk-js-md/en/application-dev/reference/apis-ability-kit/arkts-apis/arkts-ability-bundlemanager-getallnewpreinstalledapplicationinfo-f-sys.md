@@ -16,7 +16,7 @@ Obtains information about all preinstalled applications added for the current us
 
 **Since:** 24
 
-**Required permissions:** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
+**Required permissions:** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged)
 
 **Model restriction:** This API can be used only in the stage model.
 

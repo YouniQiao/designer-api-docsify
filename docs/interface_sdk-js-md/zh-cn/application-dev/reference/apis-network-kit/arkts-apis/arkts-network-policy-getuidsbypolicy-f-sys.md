@@ -16,7 +16,7 @@ function getUidsByPolicy(policy: NetUidPolicy, callback: AsyncCallback<Array<num
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_NET_STRATEGY
+**需要权限：** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function getUidsByPolicy(policy: NetUidPolicy, callback: AsyncCallback<Array<int>>): void--><!--Device-policy-function getUidsByPolicy(policy: NetUidPolicy, callback: AsyncCallback<Array<int>>): void-End-->
 
@@ -67,7 +67,7 @@ function getUidsByPolicy(policy: NetUidPolicy): Promise<Array<number>>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_NET_STRATEGY
+**需要权限：** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function getUidsByPolicy(policy: NetUidPolicy): Promise<Array<int>>--><!--Device-policy-function getUidsByPolicy(policy: NetUidPolicy): Promise<Array<int>>-End-->
 

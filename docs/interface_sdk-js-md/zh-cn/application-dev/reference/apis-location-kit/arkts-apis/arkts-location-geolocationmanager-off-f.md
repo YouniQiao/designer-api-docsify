@@ -18,7 +18,7 @@ function off(type: 'locationChange', callback?: Callback<Location>): void
 
 **需要权限：** 
 - API版本25+：N/A
-- API版本9-24：ohos.permission.APPROXIMATELY_LOCATION
+- API版本9-24：[ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -77,7 +77,7 @@ function off(type: 'locationError', callback?: Callback<LocationError>): void
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.APPROXIMATELY_LOCATION
+**需要权限：** [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 
@@ -174,7 +174,7 @@ function off(type: 'cachedGnssLocationsChange', callback?: Callback<Array<Locati
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.APPROXIMATELY_LOCATION
+**需要权限：** [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-geoLocationManager-function off(type: 'cachedGnssLocationsChange', callback?: Callback<Array<Location>>): void--><!--Device-geoLocationManager-function off(type: 'cachedGnssLocationsChange', callback?: Callback<Array<Location>>): void-End-->
 
@@ -231,7 +231,7 @@ function off(type: 'satelliteStatusChange', callback?: Callback<SatelliteStatusI
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.APPROXIMATELY_LOCATION
+**需要权限：** [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-geoLocationManager-function off(type: 'satelliteStatusChange', callback?: Callback<SatelliteStatusInfo>): void--><!--Device-geoLocationManager-function off(type: 'satelliteStatusChange', callback?: Callback<SatelliteStatusInfo>): void-End-->
 
@@ -283,7 +283,7 @@ function off(type: 'nmeaMessage', callback?: Callback<string>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.LOCATION and ohos.permission.APPROXIMATELY_LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-geoLocationManager-function off(type: 'nmeaMessage', callback?: Callback<string>): void--><!--Device-geoLocationManager-function off(type: 'nmeaMessage', callback?: Callback<string>): void-End-->
 
@@ -338,7 +338,7 @@ function off(type: 'gnssFenceStatusChange', request: GeofenceRequest, want: Want
 
 **需要权限：** 
 - API版本25+：N/A
-- API版本9-24：ohos.permission.APPROXIMATELY_LOCATION
+- API版本9-24：[ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-geoLocationManager-function off(type: 'gnssFenceStatusChange', request: GeofenceRequest, want: WantAgent): void--><!--Device-geoLocationManager-function off(type: 'gnssFenceStatusChange', request: GeofenceRequest, want: WantAgent): void-End-->
 
@@ -357,7 +357,7 @@ function off(type: 'gnssFenceStatusChange', request: GeofenceRequest, want: Want
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API.<br>**适用版本：** 9 - 24 |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Failed to call ${geoLocationManager.off('gnssFenceStatusChange')} due to limited device capabilities. |
 | [3301000](../errorcode-geoLocationManager.md#3301000-位置服务不可用) | The location service is unavailable. |
 | [3301100](../errorcode-geoLocationManager.md#3301100-位置功能的开关未开启导致功能失败) | The location switch is off. |
@@ -458,7 +458,7 @@ function off(type: 'bluetoothScanResultChange', callback?: Callback<BluetoothSca
 
 **起始版本：** 16
 
-**需要权限：** ohos.permission.LOCATION and ohos.permission.APPROXIMATELY_LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-geoLocationManager-function off(type: 'bluetoothScanResultChange', callback?: Callback<BluetoothScanResult>): void--><!--Device-geoLocationManager-function off(type: 'bluetoothScanResultChange', callback?: Callback<BluetoothScanResult>): void-End-->
 

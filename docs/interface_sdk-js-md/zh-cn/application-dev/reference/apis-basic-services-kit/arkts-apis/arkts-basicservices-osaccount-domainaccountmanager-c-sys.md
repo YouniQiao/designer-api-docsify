@@ -28,7 +28,7 @@ static auth(domainAccountInfo: DomainAccountInfo, credential: Uint8Array, callba
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_USER_AUTH_INTERNAL
+**需要权限：** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-DomainAccountManager-static auth(domainAccountInfo: DomainAccountInfo, credential: Uint8Array, callback: IUserAuthCallback): void--><!--Device-DomainAccountManager-static auth(domainAccountInfo: DomainAccountInfo, credential: Uint8Array, callback: IUserAuthCallback): void-End-->
 
@@ -105,7 +105,7 @@ static auth(
 
 **起始版本：** 24
 
-**需要权限：** ohos.permission.ACCESS_USER_AUTH_INTERNAL
+**需要权限：** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-DomainAccountManager-static auth(      domainAccountInfo: DomainAccountInfo,      credential: Uint8Array,      options: DomainAccountAuthOptions,      callback: IUserAuthCallback): void--><!--Device-DomainAccountManager-static auth(      domainAccountInfo: DomainAccountInfo,      credential: Uint8Array,      options: DomainAccountAuthOptions,      callback: IUserAuthCallback): void-End-->
 
@@ -187,7 +187,7 @@ static authWithPopup(callback: IUserAuthCallback): void
 
 **需要权限：** 
 - API版本11+：N/A
-- API版本10：ohos.permission.ACCESS_USER_AUTH_INTERNAL
+- API版本10：[ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-DomainAccountManager-static authWithPopup(callback: IUserAuthCallback): void--><!--Device-DomainAccountManager-static authWithPopup(callback: IUserAuthCallback): void-End-->
 
@@ -253,7 +253,7 @@ static authWithPopup(localId: number, callback: IUserAuthCallback): void
 
 **需要权限：** 
 - API版本11+：N/A
-- API版本10：ohos.permission.ACCESS_USER_AUTH_INTERNAL
+- API版本10：[ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-DomainAccountManager-static authWithPopup(localId: int, callback: IUserAuthCallback): void--><!--Device-DomainAccountManager-static authWithPopup(localId: int, callback: IUserAuthCallback): void-End-->
 
@@ -454,7 +454,7 @@ static getAccountInfo(options: GetDomainAccountInfoOptions, callback: AsyncCallb
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.GET_DOMAIN_ACCOUNTS
+**需要权限：** [ohos.permission.GET_DOMAIN_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_domain_accounts)
 
 <!--Device-DomainAccountManager-static getAccountInfo(options: GetDomainAccountInfoOptions, callback: AsyncCallback<DomainAccountInfo>): void--><!--Device-DomainAccountManager-static getAccountInfo(options: GetDomainAccountInfoOptions, callback: AsyncCallback<DomainAccountInfo>): void-End-->
 
@@ -522,7 +522,7 @@ static getAccountInfo(options: GetDomainAccountInfoOptions): Promise<DomainAccou
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.GET_DOMAIN_ACCOUNTS
+**需要权限：** [ohos.permission.GET_DOMAIN_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_domain_accounts)
 
 <!--Device-DomainAccountManager-static getAccountInfo(options: GetDomainAccountInfoOptions): Promise<DomainAccountInfo>--><!--Device-DomainAccountManager-static getAccountInfo(options: GetDomainAccountInfoOptions): Promise<DomainAccountInfo>-End-->
 
@@ -593,7 +593,7 @@ static hasAccount(domainAccountInfo: DomainAccountInfo, callback: AsyncCallback<
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-DomainAccountManager-static hasAccount(domainAccountInfo: DomainAccountInfo, callback: AsyncCallback<boolean>): void--><!--Device-DomainAccountManager-static hasAccount(domainAccountInfo: DomainAccountInfo, callback: AsyncCallback<boolean>): void-End-->
 
@@ -660,7 +660,7 @@ static hasAccount(domainAccountInfo: DomainAccountInfo): Promise<boolean>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-DomainAccountManager-static hasAccount(domainAccountInfo: DomainAccountInfo): Promise<boolean>--><!--Device-DomainAccountManager-static hasAccount(domainAccountInfo: DomainAccountInfo): Promise<boolean>-End-->
 
@@ -730,7 +730,7 @@ static isAuthenticationExpired(domainAccountInfo: DomainAccountInfo): Promise<bo
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS or ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts) or [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
 
 <!--Device-DomainAccountManager-static isAuthenticationExpired(domainAccountInfo: DomainAccountInfo): Promise<boolean>--><!--Device-DomainAccountManager-static isAuthenticationExpired(domainAccountInfo: DomainAccountInfo): Promise<boolean>-End-->
 
@@ -793,7 +793,7 @@ static registerPlugin(plugin: DomainPlugin): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-DomainAccountManager-static registerPlugin(plugin: DomainPlugin): void--><!--Device-DomainAccountManager-static registerPlugin(plugin: DomainPlugin): void-End-->
 
@@ -861,7 +861,7 @@ static unregisterPlugin(): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-DomainAccountManager-static unregisterPlugin(): void--><!--Device-DomainAccountManager-static unregisterPlugin(): void-End-->
 
@@ -908,7 +908,7 @@ static updateAccountToken(
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-DomainAccountManager-static updateAccountToken(      domainAccountInfo: DomainAccountInfo,      token: Uint8Array,      callback: AsyncCallback<void>    ): void--><!--Device-DomainAccountManager-static updateAccountToken(      domainAccountInfo: DomainAccountInfo,      token: Uint8Array,      callback: AsyncCallback<void>    ): void-End-->
 
@@ -973,7 +973,7 @@ static updateAccountToken(domainAccountInfo: DomainAccountInfo, token: Uint8Arra
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-DomainAccountManager-static updateAccountToken(domainAccountInfo: DomainAccountInfo, token: Uint8Array): Promise<void>--><!--Device-DomainAccountManager-static updateAccountToken(domainAccountInfo: DomainAccountInfo, token: Uint8Array): Promise<void>-End-->
 

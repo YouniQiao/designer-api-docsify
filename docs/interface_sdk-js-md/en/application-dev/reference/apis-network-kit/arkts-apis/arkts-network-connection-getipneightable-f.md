@@ -23,7 +23,7 @@ Obtains information about entries in the IP neighbor table of the local device, 
 
 **Since:** 22
 
-**Required permissions:** ohos.permission.GET_NETWORK_INFO and ohos.permission.GET_IP_MAC_INFO
+**Required permissions:** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info) and [ohos.permission.GET_IP_MAC_INFO](../../../security/AccessToken/restricted-permissions.md#ohospermissionget_ip_mac_info)
 
 <!--Device-connection-function getIpNeighTable(): Promise<Array<NetIpMacInfo>>--><!--Device-connection-function getIpNeighTable(): Promise<Array<NetIpMacInfo>>-End-->
 

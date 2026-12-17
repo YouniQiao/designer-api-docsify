@@ -46,11 +46,11 @@ reminderFlags: number
 
 Flag bits of the [notification reminder mode](../../../notification/notification-glossary.md#notification-reminder-mode).
 
-- **bit0**: ringtone. **0** indicates disabled, and **1** indicates enabled.  
-- **bit1**: lock screen. **0** indicates disabled, and **1** indicates enabled.  
-- **bit2**: banner. **0** indicates disabled, and **1** indicates enabled.  
-- **bit3**: screen on. **0** indicates disabled, and **1** indicates enabled.  
-- **bit4**: vibration. **0** indicates disabled, and **1** indicates enabled.  
+- **bit0**: ringtone. **0** indicates disabled, and **1** indicates enabled. 
+- **bit1**: lock screen. **0** indicates disabled, and **1** indicates enabled. 
+- **bit2**: banner. **0** indicates disabled, and **1** indicates enabled. 
+- **bit3**: screen on. **0** indicates disabled, and **1** indicates enabled. 
+- **bit4**: vibration. **0** indicates disabled, and **1** indicates enabled. 
 - **bit5**: status bar notification icon. **0** indicates disabled, and **1** indicates enabled.
 
 **Type:** number

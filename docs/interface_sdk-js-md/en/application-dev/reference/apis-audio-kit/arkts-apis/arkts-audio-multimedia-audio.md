@@ -4,9 +4,9 @@ The module provides basic audio control capabilities, including volume adjustmen
 
 This module provides the following common audio-related functions:
 
-- [AudioManager](arkts-audio-multimedia-audio.md): audio manager.  
-- [AudioRenderer](arkts-audio-multimedia-audio.md): audio renderer, used to play Pulse Code Modulation (PCM) audio  
-data.  
+- [AudioManager](arkts-audio-multimedia-audio.md): audio manager. 
+- [AudioRenderer](arkts-audio-multimedia-audio.md): audio renderer, used to play Pulse Code Modulation (PCM) audio 
+data. 
 - [AudioCapturer](arkts-audio-multimedia-audio.md): audio capturer, used to record PCM audio data.
 
 **Since:** 7
@@ -29,10 +29,10 @@ import { audio } from '@kit.AudioKit';
 | Name | Description |
 | --- | --- |
 | [createAudioCapturer](arkts-audio-audio-createaudiocapturer-f.md#createaudiocapturer-1) | Creates an AudioCapturer instance. This API uses an asynchronous callback to return the result. |
-| [createAudioCapturer](arkts-audio-audio-createaudiocapturer-f.md#createaudiocapturer-3) | Creates an AudioCapturer instance. This API uses a promise to return the result. |
+| [createAudioCapturer](arkts-audio-audio-createaudiocapturer-f.md#createaudiocapturer-2) | Creates an AudioCapturer instance. This API uses a promise to return the result. |
 | [createAudioLoopback](arkts-audio-audio-createaudioloopback-f.md#createaudioloopback-1) | Creates an <b>AudioLoopback</b> instance, which provides low-latency in-ear monitoring using a fast capturer and renderer. |
 | [createAudioRenderer](arkts-audio-audio-createaudiorenderer-f.md#createaudiorenderer-1) | Obtains an [AudioRenderer](arkts-audio-audio-audiorenderer-i.md) instance. This method uses a promise to return the renderer instance. |
-| [createAudioRenderer](arkts-audio-audio-createaudiorenderer-f.md#createaudiorenderer-3) | Obtains an [AudioRenderer](arkts-audio-audio-audiorenderer-i.md) instance. This method uses a promise to return the renderer instance. |
+| [createAudioRenderer](arkts-audio-audio-createaudiorenderer-f.md#createaudiorenderer-2) | Obtains an [AudioRenderer](arkts-audio-audio-audiorenderer-i.md) instance. This method uses a promise to return the renderer instance. |
 | [getAudioManager](arkts-audio-audio-getaudiomanager-f.md#getaudiomanager-1) | Obtains an AudioManager instance. |
 
 <!--Del-->
@@ -44,7 +44,7 @@ import { audio } from '@kit.AudioKit';
 | [createGlobalAudioLoopback](arkts-audio-audio-createglobalaudioloopback-f-sys.md#createglobalaudioloopback-1) | Creates a global audio loopback instance, which provides low-latency in-ear monitor function. Hardware audio loopback can only be created in supported platform, application can use [isAudioLoopbackSupported](arkts-audio-audio-audiostreammanager-i.md#isaudioloopbacksupported) to check first. There should be only one main instance that own the global loopback in the system, the others are controllers. A controller can manage the global loopback by sending commands to the main instance, and listen status change from it. |
 | [createMicInAudioCapturer](arkts-audio-audio-createmicinaudiocapturer-f-sys.md#createmicinaudiocapturer-1) | Obtains a special [AudioCapturer](arkts-audio-audio-audiocapturer-i.md) instance. This method uses a promise to return the capturer instance. This capture can be used to record both Mic-In audio data and echo reference signal, for application to process algorithm. Mic-In audio data and echo reference signal will be put in one buffer or multiple buffers according to configuration set by application. Capturer is also not allowed to be created when application is in background. |
 | [createTonePlayer](arkts-audio-audio-createtoneplayer-f-sys.md#createtoneplayer-1) | Obtains a [TonePlayer](arkts-audio-audio-toneplayer-i-sys.md) instance. This method uses an asynchronous callback to return the renderer instance. |
-| [createTonePlayer](arkts-audio-audio-createtoneplayer-f-sys.md#createtoneplayer-3) | Obtains a [TonePlayer](arkts-audio-audio-toneplayer-i-sys.md) instance. This method uses a promise to return the renderer instance. |
+| [createTonePlayer](arkts-audio-audio-createtoneplayer-f-sys.md#createtoneplayer-2) | Obtains a [TonePlayer](arkts-audio-audio-toneplayer-i-sys.md) instance. This method uses a promise to return the renderer instance. |
 <!--DelEnd-->
 
 ### Interfaces

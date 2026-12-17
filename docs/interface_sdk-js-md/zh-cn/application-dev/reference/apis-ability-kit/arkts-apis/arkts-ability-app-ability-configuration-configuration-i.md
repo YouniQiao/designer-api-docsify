@@ -30,8 +30,8 @@ colorMode?: ConfigurationConstant.ColorMode
 
 取值范围：
 
-- COLOR_MODE_NOT_SET：未设置  
-- COLOR_MODE_LIGHT：浅色模式  
+- COLOR_MODE_NOT_SET：未设置 
+- COLOR_MODE_LIGHT：浅色模式 
 - COLOR_MODE_DARK：深色模式
 
 **类型：** [ConfigurationConstant.ColorMode](arkts-ability-configurationconstant-colormode-e.md)
@@ -54,8 +54,8 @@ direction?: ConfigurationConstant.Direction
 
 取值范围：
 
-- DIRECTION_NOT_SET：未设置  
-- DIRECTION_HORIZONTAL：水平方向  
+- DIRECTION_NOT_SET：未设置 
+- DIRECTION_HORIZONTAL：水平方向 
 - DIRECTION_VERTICAL：垂直方向
 
 该环境变量支持在[UIAbility](arkts-ability-app-ability-uiability-uiability-c.md)组件和[UIExtensionAbility](arkts-ability-app-ability-uiextensionability-uiextensionability-c.md)组件中订阅，不支持在[ApplicationContext](arkts-ability-applicationcontext-c.md)和[AbilityStage](arkts-ability-app-ability-abilitystage-abilitystage-c.md)组件容器中订阅。
@@ -272,12 +272,12 @@ screenDensity?: ConfigurationConstant.ScreenDensity
 
 取值范围：
 
-- SCREEN_DENSITY_NOT_SET：未设置  
-- SCREEN_DENSITY_SDPI：120  
-- SCREEN_DENSITY_MDPI：160  
-- SCREEN_DENSITY_LDPI：240  
-- SCREEN_DENSITY_XLDPI：320  
-- SCREEN_DENSITY_XXLDPI：480  
+- SCREEN_DENSITY_NOT_SET：未设置 
+- SCREEN_DENSITY_SDPI：120 
+- SCREEN_DENSITY_MDPI：160 
+- SCREEN_DENSITY_LDPI：240 
+- SCREEN_DENSITY_XLDPI：320 
+- SCREEN_DENSITY_XXLDPI：480 
 - SCREEN_DENSITY_XXXLDPI：640
 
 字体显示大小与屏幕像素密度呈正相关关系。通过监听屏幕像素密度变化，可以感知字体显示大小的调整。通常情况下，对于相同的物理尺寸，屏幕像素密度越高，字体显示效果越大。

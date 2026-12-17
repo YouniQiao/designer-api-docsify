@@ -17,7 +17,7 @@ function setHapModuleUpgradeFlag(bundleName: string,
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.INSTALL_BUNDLE
+**需要权限：** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle)
 
 <!--Device-freeInstall-function setHapModuleUpgradeFlag(bundleName: string,     moduleName: string, upgradeFlag: UpgradeFlag, callback: AsyncCallback<void>): void--><!--Device-freeInstall-function setHapModuleUpgradeFlag(bundleName: string,     moduleName: string, upgradeFlag: UpgradeFlag, callback: AsyncCallback<void>): void-End-->
 
@@ -56,7 +56,7 @@ function setHapModuleUpgradeFlag(bundleName: string, moduleName: string, upgrade
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.INSTALL_BUNDLE
+**需要权限：** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle)
 
 <!--Device-freeInstall-function setHapModuleUpgradeFlag(bundleName: string, moduleName: string, upgradeFlag: UpgradeFlag): Promise<void>--><!--Device-freeInstall-function setHapModuleUpgradeFlag(bundleName: string, moduleName: string, upgradeFlag: UpgradeFlag): Promise<void>-End-->
 

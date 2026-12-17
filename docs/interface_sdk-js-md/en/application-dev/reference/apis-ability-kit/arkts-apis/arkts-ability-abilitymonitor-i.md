@@ -58,6 +58,12 @@ Callback invoked when the UIAbility object transitions to the background.
 
 **Type:** (ability: UIAbility) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| ability | [UIAbility](arkts-ability-app-ability-uiability-uiability-c.md) | Yes |  |
+
 **Since:** 9
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
@@ -75,6 +81,12 @@ onAbilityCreate?: (ability: UIAbility) => void
 Callback invoked when the UIAbility object is created.
 
 **Type:** (ability: UIAbility) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| ability | [UIAbility](arkts-ability-app-ability-uiability-uiability-c.md) | Yes |  |
 
 **Since:** 9
 
@@ -94,6 +106,12 @@ Callback invoked when the UIAbility object is destroyed.
 
 **Type:** (ability: UIAbility) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| ability | [UIAbility](arkts-ability-app-ability-uiability-uiability-c.md) | Yes |  |
+
 **Since:** 9
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
@@ -111,6 +129,12 @@ onAbilityForeground?: (ability: UIAbility) => void
 Callback invoked when the UIAbility object transitions to the foreground.
 
 **Type:** (ability: UIAbility) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| ability | [UIAbility](arkts-ability-app-ability-uiability-uiability-c.md) | Yes |  |
 
 **Since:** 9
 
@@ -130,6 +154,12 @@ Callback invoked when a WindowStage instance is created.
 
 **Type:** (ability: UIAbility) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| ability | [UIAbility](arkts-ability-app-ability-uiability-uiability-c.md) | Yes |  |
+
 **Since:** 9
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
@@ -148,6 +178,12 @@ Callback invoked when the WindowStage instance is destroyed.
 
 **Type:** (ability: UIAbility) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| ability | [UIAbility](arkts-ability-app-ability-uiability-uiability-c.md) | Yes |  |
+
 **Since:** 9
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
@@ -165,6 +201,12 @@ onWindowStageRestore?: (ability: UIAbility) => void
 Callback invoked when the page stack is restored for the target UIAbility during cross-device migration.
 
 **Type:** (ability: UIAbility) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| ability | [UIAbility](arkts-ability-app-ability-uiability-uiability-c.md) | Yes |  |
 
 **Since:** 9
 

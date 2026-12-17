@@ -16,7 +16,7 @@ Obtains all the bundle information in the system based on the given bundle flags
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.GET_INSTALLED_BUNDLE_LIST
+**Required permissions:** [ohos.permission.GET_INSTALLED_BUNDLE_LIST](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionget_installed_bundle_list)
 
 <!--Device-bundleManager-function getAllBundleInfo(bundleFlags: int, callback: AsyncCallback<Array<BundleInfo>>): void--><!--Device-bundleManager-function getAllBundleInfo(bundleFlags: int, callback: AsyncCallback<Array<BundleInfo>>): void-End-->
 
@@ -76,7 +76,7 @@ Obtains all the bundle information in the system based on the given bundle flags
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.GET_INSTALLED_BUNDLE_LIST
+**Required permissions:** [ohos.permission.GET_INSTALLED_BUNDLE_LIST](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionget_installed_bundle_list)
 
 <!--Device-bundleManager-function getAllBundleInfo(bundleFlags: int, userId: int, callback: AsyncCallback<Array<BundleInfo>>): void--><!--Device-bundleManager-function getAllBundleInfo(bundleFlags: int, userId: int, callback: AsyncCallback<Array<BundleInfo>>): void-End-->
 
@@ -139,7 +139,7 @@ Obtains all the bundle information in the system based on the given bundle flags
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.GET_INSTALLED_BUNDLE_LIST
+**Required permissions:** [ohos.permission.GET_INSTALLED_BUNDLE_LIST](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionget_installed_bundle_list)
 
 <!--Device-bundleManager-function getAllBundleInfo(bundleFlags: int, userId?: int): Promise<Array<BundleInfo>>--><!--Device-bundleManager-function getAllBundleInfo(bundleFlags: int, userId?: int): Promise<Array<BundleInfo>>-End-->
 
@@ -166,7 +166,7 @@ Obtains all the bundle information in the system based on the given bundle flags
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission denied, non-system app called system api. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types. |
 | [17700004](../errorcode-bundle.md#17700004-user-id-does-not-exist) | The specified user ID is not found. |
 
 <!--Del-->

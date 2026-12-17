@@ -18,7 +18,7 @@ function queryContactSyncInfo(context: Context): Promise<Array<ContactSyncInfo>>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.READ_CONTACTS
+**需要权限：** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

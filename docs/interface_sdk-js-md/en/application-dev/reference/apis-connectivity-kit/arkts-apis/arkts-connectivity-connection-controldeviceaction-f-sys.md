@@ -16,7 +16,7 @@ Sends a control command to Bluetooth headsets during scanning. This API uses a p
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH and ohos.permission.MANAGE_BLUETOOTH
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth) and [ohos.permission.MANAGE_BLUETOOTH](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_bluetooth)
 
 **Model restriction:** This API can be used only in the stage model.
 

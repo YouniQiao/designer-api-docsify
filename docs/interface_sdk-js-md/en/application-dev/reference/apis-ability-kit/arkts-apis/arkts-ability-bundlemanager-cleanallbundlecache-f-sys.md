@@ -16,7 +16,7 @@ Clears the global cache. This API uses a promise to return the result.
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.REMOVE_CACHE_FILES
+**Required permissions:** [ohos.permission.REMOVE_CACHE_FILES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionremove_cache_files)
 
 <!--Device-bundleManager-function cleanAllBundleCache(): Promise<void>--><!--Device-bundleManager-function cleanAllBundleCache(): Promise<void>-End-->
 

@@ -30,7 +30,7 @@ Append new bundles to incremental backup.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-IncrementalBackupSession-appendBundles(bundlesToBackup: Array<IncrementalBackupData>): Promise<void>--><!--Device-IncrementalBackupSession-appendBundles(bundlesToBackup: Array<IncrementalBackupData>): Promise<void>-End-->
 
@@ -137,7 +137,7 @@ Append new bundles to incremental backup.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-IncrementalBackupSession-appendBundles(bundlesToAppend: Array<IncrementalBackupData>, infos: string[]): Promise<void>--><!--Device-IncrementalBackupSession-appendBundles(bundlesToAppend: Array<IncrementalBackupData>, infos: string[]): Promise<void>-End-->
 
@@ -286,7 +286,7 @@ cancel the application being incrementalBackup.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-IncrementalBackupSession-cancel(bundleName: string): int--><!--Device-IncrementalBackupSession-cancel(bundleName: string): int-End-->
 
@@ -387,7 +387,7 @@ Provides an interface for the tool to clear temporary directories
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-IncrementalBackupSession-cleanBundleTempDir(bundleName: string): Promise<boolean>--><!--Device-IncrementalBackupSession-cleanBundleTempDir(bundleName: string): Promise<boolean>-End-->
 
@@ -493,7 +493,7 @@ Constructor for obtaining the instance of the IncrementalBackupSession class.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-IncrementalBackupSession-constructor(callbacks: GeneralCallbacks)--><!--Device-IncrementalBackupSession-constructor(callbacks: GeneralCallbacks)-End-->
 
@@ -577,7 +577,7 @@ Obtain application data size to be backed up.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-IncrementalBackupSession-getBackupDataSize(isPreciseScan: boolean, dataList: Array<IncrementalBackupTime>): Promise<void>--><!--Device-IncrementalBackupSession-getBackupDataSize(isPreciseScan: boolean, dataList: Array<IncrementalBackupTime>): Promise<void>-End-->
 
@@ -729,7 +729,7 @@ Provides an interface for the tool to get compatibility info.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-IncrementalBackupSession-getCompatibilityInfo(bundleName: string, extInfo: string): Promise<string>--><!--Device-IncrementalBackupSession-getCompatibilityInfo(bundleName: string, extInfo: string): Promise<string>-End-->
 
@@ -835,7 +835,7 @@ Obtain a Json file that describes local capabilities.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-IncrementalBackupSession-getLocalCapabilities(): Promise<FileData>--><!--Device-IncrementalBackupSession-getLocalCapabilities(): Promise<FileData>-End-->
 
@@ -1000,7 +1000,7 @@ End backup process
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-IncrementalBackupSession-release(): Promise<void>--><!--Device-IncrementalBackupSession-release(): Promise<void>-End-->
 

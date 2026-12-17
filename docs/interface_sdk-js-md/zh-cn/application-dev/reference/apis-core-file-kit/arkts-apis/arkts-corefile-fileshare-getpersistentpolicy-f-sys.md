@@ -16,7 +16,7 @@ function getPersistentPolicy(tokenID: number): Promise<Array<PolicyInfo>>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.GET_FILE_ACCESS_PERSIST
+**需要权限：** [ohos.permission.GET_FILE_ACCESS_PERSIST](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_file_access_persist)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

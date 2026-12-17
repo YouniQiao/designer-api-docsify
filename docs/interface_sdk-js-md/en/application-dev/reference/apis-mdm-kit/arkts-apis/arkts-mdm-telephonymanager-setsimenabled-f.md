@@ -12,13 +12,13 @@ import { telephonyManager } from '@kit.MDMKit';
 function setSimEnabled(admin: Want, slotId: number): void
 ```
 
-Enables the SIM card in a specified slot. After it has been disabled with **setSimDisabled**, the card must be turned back on manually in **Settings**  
+Enables the SIM card in a specified slot. After it has been disabled with **setSimDisabled**, the card must be turned back on manually in **Settings** 
 > **Mobile network**
 > **SIM management**, as this **setSimEnabled** API cannot re-enable it directly.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_TELEPHONY
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_TELEPHONY](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_telephony)
 
 **Model restriction:** This API can be used only in the stage model.
 

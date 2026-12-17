@@ -32,7 +32,7 @@ progress: number
 
 **起始版本：** 17
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 <!--Device-OptimizeSpaceProgress-progress: int--><!--Device-OptimizeSpaceProgress-progress: int-End-->
 
@@ -52,7 +52,7 @@ state: OptimizeState
 
 **起始版本：** 17
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 <!--Device-OptimizeSpaceProgress-state: OptimizeState--><!--Device-OptimizeSpaceProgress-state: OptimizeState-End-->
 

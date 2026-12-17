@@ -16,7 +16,7 @@ Obtains the domain account policy. This API is applicable to enterprise manageme
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.ENTERPRISE_SET_ACCOUNT_POLICY
+**Required permissions:** [ohos.permission.ENTERPRISE_SET_ACCOUNT_POLICY](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_account_policy)
 
 **Model restriction:** This API can be used only in the stage model.
 

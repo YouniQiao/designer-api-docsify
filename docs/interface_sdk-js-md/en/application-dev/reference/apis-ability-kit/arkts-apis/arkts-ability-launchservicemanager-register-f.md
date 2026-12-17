@@ -16,7 +16,7 @@ Register the LaunchService. In the module.json5 configuration file, runAtLoad is
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.REGISTER_DAEMON_SERVICE or ohos.permission.ENTERPRISE_REGISTER_DAEMON_SERVICE
+**Required permissions:** [ohos.permission.REGISTER_DAEMON_SERVICE](../../../security/AccessToken/permissions-for-all.md#ohospermissionregister_daemon_service) or [ohos.permission.ENTERPRISE_REGISTER_DAEMON_SERVICE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_register_daemon_service)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -16,7 +16,7 @@ Obtains the active network interfaces. This API uses an asynchronous callback to
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.GET_NETWORK_INFO
+**Required permissions:** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 <!--Device-ethernet-function getAllActiveIfaces(callback: AsyncCallback<Array<string>>): void--><!--Device-ethernet-function getAllActiveIfaces(callback: AsyncCallback<Array<string>>): void-End-->
 
@@ -71,7 +71,7 @@ Obtains the active network interfaces. This API uses a promise to return the res
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.GET_NETWORK_INFO
+**Required permissions:** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 <!--Device-ethernet-function getAllActiveIfaces(): Promise<Array<string>>--><!--Device-ethernet-function getAllActiveIfaces(): Promise<Array<string>>-End-->
 

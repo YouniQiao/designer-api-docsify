@@ -52,7 +52,7 @@ udid: string
 
 **起始版本：** 24
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC and ohos.permission.ACCESS_SERVICE_DM and ohos.permission.sec.ACCESS_UDID
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync) and [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm) and [ohos.permission.sec.ACCESS_UDID](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionsecaccess_udid)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

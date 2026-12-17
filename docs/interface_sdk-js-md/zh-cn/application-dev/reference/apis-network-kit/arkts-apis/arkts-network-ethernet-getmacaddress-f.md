@@ -16,7 +16,7 @@ function getMacAddress(): Promise<Array<MacAddressInfo>>
 
 **起始版本：** 14
 
-**需要权限：** ohos.permission.GET_ETHERNET_LOCAL_MAC
+**需要权限：** [ohos.permission.GET_ETHERNET_LOCAL_MAC](../../../security/AccessToken/restricted-permissions.md#ohospermissionget_ethernet_local_mac)
 
 <!--Device-ethernet-function getMacAddress(): Promise<Array<MacAddressInfo>>--><!--Device-ethernet-function getMacAddress(): Promise<Array<MacAddressInfo>>-End-->
 

@@ -16,7 +16,7 @@ Sets the preferred APN.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_APN
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_APN](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_apn)
 
 **Model restriction:** This API can be used only in the stage model.
 

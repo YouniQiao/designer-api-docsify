@@ -132,6 +132,12 @@ Picker state change callback.
 
 **Type:** (state: AVCastPickerState) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| state | [AVCastPickerState](arkts-avsession-multimedia-avcastpickerparam-avcastpickerstate-e.md) | Yes |  |
+
 **Since:** 11
 
 **Atomic service API:** This API can be used in atomic services since API version 12.

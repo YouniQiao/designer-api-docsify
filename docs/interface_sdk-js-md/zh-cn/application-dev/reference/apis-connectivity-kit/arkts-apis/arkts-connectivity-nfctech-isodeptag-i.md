@@ -94,7 +94,7 @@ isExtendedApduSupported(): Promise<boolean>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.NFC_TAG
+**需要权限：** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 
@@ -155,7 +155,7 @@ isExtendedApduSupported(callback: AsyncCallback<boolean>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.NFC_TAG
+**需要权限：** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 

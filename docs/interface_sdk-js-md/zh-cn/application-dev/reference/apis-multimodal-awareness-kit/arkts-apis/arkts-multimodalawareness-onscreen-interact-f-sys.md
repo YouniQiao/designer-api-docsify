@@ -17,18 +17,18 @@ function interact(capability: OnscreenAwarenessCap,
 
 interact接口支持的capList能力列表，如下：
 
-|capList能力列表|功能说明|  
-| ---- | ------ |  
-|JumpContext|高亮跳转到指定上下文。|  
-|InjectEvent|注入事件。当capList能力列表为InjectEvent时，options字段为必填项，且其内容必须符合InjectEvent选项的规范（详见示例）。若options不符合规范，注入操作将失败，并返回错误码34000001。<br> **起始版本：** 26.0.0|  
+|capList能力列表|功能说明| 
+| ---- | ------ | 
+|JumpContext|高亮跳转到指定上下文。| 
+|InjectEvent|注入事件。当capList能力列表为InjectEvent时，options字段为必填项，且其内容必须符合InjectEvent选项的规范（详见示例）。若options不符合规范，注入操作将失败，并返回错误码34000001。<br> **起始版本：** 26.0.0| 
 |SmartAutoFill|页面输入框内容智能填充。当capList能力列表为SmartAutoFill时，options必须包含autoFillItems数组（详见示例），否则填充操作将失败，并返回错误码34000001。<br> **起始版本：** 26.0.0|
 
 **起始版本：** 23
 
 **需要权限：** 
-- API版本26+：ohos.permission.GET_SCREEN_CONTENT or ohos.permission.ONSCREEN_AWARENESS
+- API版本26+：[ohos.permission.GET_SCREEN_CONTENT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_screen_content) or [ohos.permission.ONSCREEN_AWARENESS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissiononscreen_awareness)
 - API版本25：N/A
-- API版本23-24：ohos.permission.GET_SCREEN_CONTENT
+- API版本23-24：[ohos.permission.GET_SCREEN_CONTENT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_screen_content)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

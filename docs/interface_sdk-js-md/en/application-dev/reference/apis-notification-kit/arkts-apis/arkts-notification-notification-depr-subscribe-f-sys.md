@@ -20,7 +20,7 @@ Subscribes to notifications of all applications under this user. This API uses a
 
 **Substitutes:** [subscribe](arkts-notification-notificationsubscribe-subscribe-f-sys.md#subscribe-1)(subscriber: NotificationSubscriber, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function subscribe(subscriber: NotificationSubscriber, callback: AsyncCallback<void>): void--><!--Device-notification-function subscribe(subscriber: NotificationSubscriber, callback: AsyncCallback<void>): void-End-->
 
@@ -79,7 +79,7 @@ Subscribes to a notification with the subscription information specified. This A
 
 **Substitutes:** [subscribe](arkts-notification-notificationsubscribe-subscribe-f-sys.md#subscribe-2)(subscriber: NotificationSubscriber, info: NotificationSubscribeInfo, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function subscribe(    subscriber: NotificationSubscriber,    info: NotificationSubscribeInfo,    callback: AsyncCallback<void>  ): void--><!--Device-notification-function subscribe(    subscriber: NotificationSubscriber,    info: NotificationSubscribeInfo,    callback: AsyncCallback<void>  ): void-End-->
 
@@ -139,7 +139,7 @@ Subscribes to a notification with the subscription information specified. This A
 
 **Substitutes:** [subscribe](arkts-notification-notificationsubscribe-subscribe-f-sys.md#subscribe-3)(subscriber: NotificationSubscriber, info?: NotificationSubscribeInfo)
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function subscribe(subscriber: NotificationSubscriber, info?: NotificationSubscribeInfo): Promise<void>--><!--Device-notification-function subscribe(subscriber: NotificationSubscriber, info?: NotificationSubscribeInfo): Promise<void>-End-->
 

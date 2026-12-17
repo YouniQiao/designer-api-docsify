@@ -28,7 +28,7 @@ Obtains the device icon. This API uses a promise to return the result.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.ACCESS_SERVICE_DM
+**Required permissions:** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-getDeviceIconInfo(filterOptions: DeviceIconInfoFilterOptions): Promise<DeviceIconInfo>--><!--Device-DeviceManager-getDeviceIconInfo(filterOptions: DeviceIconInfoFilterOptions): Promise<DeviceIconInfo>-End-->
 
@@ -52,7 +52,7 @@ Obtains the device icon. This API uses a promise to return the result.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed; |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed; |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [11600102](../errorcode-device-manager.md#11600102-failed-to-obtain-the-service) | Failed to obtain service. |
@@ -101,7 +101,7 @@ Obtains the list of network devices according to the specified filter options.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.ACCESS_SERVICE_DM
+**Required permissions:** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-getDeviceNetworkIdList(filterOptions: NetworkIdQueryFilter): Promise<Array<string>>--><!--Device-DeviceManager-getDeviceNetworkIdList(filterOptions: NetworkIdQueryFilter): Promise<Array<string>>-End-->
 
@@ -127,7 +127,7 @@ Obtains the list of network devices according to the specified filter options.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Parameter verification failed; |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Parameter verification failed; |
 | [11600102](../errorcode-device-manager.md#11600102-failed-to-obtain-the-service) | Failed to obtain service. |
 | [11600107](../errorcode-device-manager.md#11600107-login-account-required) | A login account is required. |
 
@@ -167,7 +167,7 @@ Obtains the list of devices under the same account. This API uses a promise to r
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.ACCESS_SERVICE_DM
+**Required permissions:** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-getDeviceProfileInfoList(filterOptions: DeviceProfileInfoFilterOptions): Promise<Array<DeviceProfileInfo>>--><!--Device-DeviceManager-getDeviceProfileInfoList(filterOptions: DeviceProfileInfoFilterOptions): Promise<Array<DeviceProfileInfo>>-End-->
 
@@ -191,7 +191,7 @@ Obtains the list of devices under the same account. This API uses a promise to r
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified type is greater than 500. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified type is greater than 500. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [11600102](../errorcode-device-manager.md#11600102-failed-to-obtain-the-service) | Failed to obtain service. |
@@ -230,7 +230,7 @@ Query device identification by device IDs.
 
 **Since:** 24
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC and ohos.permission.ACCESS_SERVICE_DM and ohos.permission.sec.ACCESS_UDID
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync) and [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm) and [ohos.permission.sec.ACCESS_UDID](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionsecaccess_udid)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -258,7 +258,7 @@ Query device identification by device IDs.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 | [11600101](../errorcode-device-manager.md#11600101-service-invoking-exception) | Failed to execute the function. |
 
 <!--Del-->
@@ -301,7 +301,7 @@ Obtains the local device's display name with the specified length. This API uses
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.ACCESS_SERVICE_DM
+**Required permissions:** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-getLocalDisplayDeviceName(maxNameLength: int): Promise<string>--><!--Device-DeviceManager-getLocalDisplayDeviceName(maxNameLength: int): Promise<string>-End-->
 
@@ -325,7 +325,7 @@ Obtains the local device's display name with the specified length. This API uses
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed; |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed; |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [11600102](../errorcode-device-manager.md#11600102-failed-to-obtain-the-service) | Failed to obtain service. |
@@ -363,7 +363,7 @@ Query the device operating system type by device network ID.
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC and ohos.permission.ACCESS_SERVICE_DM
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync) and [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -383,7 +383,7 @@ Query the device operating system type by device network ID.
 
 | Type | Description |
 | --- | --- |
-| number | Returns the device operating system type. Possible return:           1. 10: Operating system based on OpenHarmony         2. 11: Operating system not based on OpenHarmony         3. -1: Unknown |
+| number | Returns the device operating system type. Possible return:   1. 10: Operating system based on OpenHarmony  2. 11: Operating system not based on OpenHarmony  3. -1: Unknown |
 
 **Error codes:**
 
@@ -404,7 +404,7 @@ Unsubscribes from the reply to the UI operation result. This API returns the res
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_SERVICE_DM
+**Required permissions:** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-off(type: 'replyResult', callback?: Callback<{ param: string; }>): void--><!--Device-DeviceManager-off(type: 'replyResult', callback?: Callback<{ param: string; }>): void-End-->
 
@@ -423,7 +423,7 @@ Unsubscribes from the reply to the UI operation result. This API returns the res
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified type is greater than 255. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified type is greater than 255. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 
@@ -455,7 +455,7 @@ Subscribes to the reply to the UI operation result. This API returns the result 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_SERVICE_DM
+**Required permissions:** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-on(type: 'replyResult', callback: Callback<{ param: string; }>): void--><!--Device-DeviceManager-on(type: 'replyResult', callback: Callback<{ param: string; }>): void-End-->
 
@@ -474,7 +474,7 @@ Subscribes to the reply to the UI operation result. This API returns the result 
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified type is greater than 255. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified type is greater than 255. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 
@@ -519,7 +519,7 @@ Updates the device list. This API uses a promise to return the result.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.ACCESS_SERVICE_DM
+**Required permissions:** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-putDeviceProfileInfoList(deviceProfileInfoList: Array<DeviceProfileInfo>): Promise<int>--><!--Device-DeviceManager-putDeviceProfileInfoList(deviceProfileInfoList: Array<DeviceProfileInfo>): Promise<int>-End-->
 
@@ -543,7 +543,7 @@ Updates the device list. This API uses a promise to return the result.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified type is greater than 500. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified type is greater than 500. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [11600102](../errorcode-device-manager.md#11600102-failed-to-obtain-the-service) | Failed to obtain service. |
@@ -581,7 +581,7 @@ Replies to the user's UI operation. This API can be used only by the PIN HAP of 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_SERVICE_DM
+**Required permissions:** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-replyUiAction(action: int, actionResult: string): void--><!--Device-DeviceManager-replyUiAction(action: int, actionResult: string): void-End-->
 
@@ -602,7 +602,7 @@ Replies to the user's UI operation. This API can be used only by the PIN HAP of 
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified actionResult is greater than 255. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified actionResult is greater than 255. |
 
 <!--Del-->
 **Examples**
@@ -641,7 +641,7 @@ Restores the local device name by resetting the network settings.
 
 **Since:** 24
 
-**Required permissions:** ohos.permission.ACCESS_SERVICE_DM
+**Required permissions:** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -687,7 +687,7 @@ Sets the heartbeat broadcast policy.
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.ACCESS_SERVICE_DM
+**Required permissions:** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-setHeartbeatPolicy(policy: StrategyForHeartbeat, delayTime: int): void--><!--Device-DeviceManager-setHeartbeatPolicy(policy: StrategyForHeartbeat, delayTime: int): void-End-->
 
@@ -708,7 +708,7 @@ Sets the heartbeat broadcast policy.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 | [11600102](../errorcode-device-manager.md#11600102-failed-to-obtain-the-service) | Failed to obtain service. |
 
 <!--Del-->
@@ -741,7 +741,7 @@ Sets the local device name. This API uses a promise to return the result.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.ACCESS_SERVICE_DM
+**Required permissions:** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-setLocalDeviceName(deviceName: string): Promise<int>--><!--Device-DeviceManager-setLocalDeviceName(deviceName: string): Promise<int>-End-->
 
@@ -765,7 +765,7 @@ Sets the local device name. This API uses a promise to return the result.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed; |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed; |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [11600102](../errorcode-device-manager.md#11600102-failed-to-obtain-the-service) | Failed to obtain service. |
@@ -806,7 +806,7 @@ Sets the remote device name. This API uses a promise to return the result.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.ACCESS_SERVICE_DM
+**Required permissions:** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-setRemoteDeviceName(deviceId: string, deviceName: string): Promise<int>--><!--Device-DeviceManager-setRemoteDeviceName(deviceId: string, deviceName: string): Promise<int>-End-->
 
@@ -831,7 +831,7 @@ Sets the remote device name. This API uses a promise to return the result.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed; |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed; |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [11600102](../errorcode-device-manager.md#11600102-failed-to-obtain-the-service) | Failed to obtain service. |
@@ -877,7 +877,7 @@ Restores the local device name by resetting the network settings.
 
 **Substitutes:** [restoreLocalDeviceName](#restorelocaldevicename)
 
-**Required permissions:** ohos.permission.ACCESS_SERVICE_DM
+**Required permissions:** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-restoreLocalDeivceName(): void--><!--Device-DeviceManager-restoreLocalDeivceName(): void-End-->
 

@@ -28,7 +28,7 @@ Destroys the **Connection** object to release resources. If the device needs to 
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -78,7 +78,7 @@ Connects to the server on the client after the **Connection** object is successf
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -131,7 +131,7 @@ Disconnects from the peer device. The created **Connection** object remains vali
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -181,7 +181,7 @@ Obtains the device ID of the peer device. This API is called when the connection
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -231,7 +231,7 @@ Unregisters the listener for **connectResult** events.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -289,7 +289,7 @@ Unregisters the listener for **disconnected** events. This API uses an asynchron
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -347,7 +347,7 @@ Unregisters the listener for **dataReceived** events.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -406,7 +406,7 @@ Registers a listener for **connectResult** events. This API uses an asynchronous
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -464,7 +464,7 @@ Registers a listener for **disconnected** events. This API uses an asynchronous 
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -519,7 +519,7 @@ Registers a listener for the **dataReceived** events. This API uses an asynchron
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -576,7 +576,7 @@ Sends data to the server after a connection is established successfully. When th
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **Model restriction:** This API can be used only in the stage model.
 

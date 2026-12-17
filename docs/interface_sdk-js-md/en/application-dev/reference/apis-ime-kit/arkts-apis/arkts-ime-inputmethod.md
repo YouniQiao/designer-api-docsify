@@ -6,19 +6,19 @@
 
 **System capability:** SystemCapability.MiscServices.InputMethodFramework
 
-## Constant
-
-<br><br>Provides the constants.<br>
-
- | Name | Type | Value | Description |  
- | -------- | -------- | -------- | -------- |  
- | MAX_TYPE_NUM<sup>8+</sup> | number | 128 | Maximum number of supported input methods. |
-
 ## Modules to Import
 
 ```TypeScript
 import { inputMethod } from '@kit.IMEKit';
 ```
+
+## Constant
+
+<br><br>Provides the constants.<br>
+
+ | Name | Type | Value | Description | 
+ | -------- | -------- | -------- | -------- | 
+ | MAX_TYPE_NUM<sup>8+</sup> | number | 128 | Maximum number of supported input methods. |
 
 ## Summary
 
@@ -53,11 +53,11 @@ import { inputMethod } from '@kit.IMEKit';
 
 | Name | Description |
 | --- | --- |
-| [getCurrentInputMethod](arkts-ime-inputmethod-getcurrentinputmethod-f-sys.md#getcurrentinputmethod-2) | Obtains the current input method of a specified user. |
-| [getCurrentInputMethodSubtype](arkts-ime-inputmethod-getcurrentinputmethodsubtype-f-sys.md#getcurrentinputmethodsubtype-2) | Obtains the current input method subtype of a specified user. |
-| [getDefaultInputMethod](arkts-ime-inputmethod-getdefaultinputmethod-f-sys.md#getdefaultinputmethod-2) | Obtains the default input method of a specified user. |
-| [getSystemInputMethodConfigAbility](arkts-ime-inputmethod-getsysteminputmethodconfigability-f-sys.md#getsysteminputmethodconfigability-2) | Obtains ability information for the system input method configuration page of a specified user. Used to launch the system input method configuration page. |
-| [switchInputMethod](arkts-ime-inputmethod-switchinputmethod-f-sys.md#switchinputmethod-3) | Switches the input method. This API uses a promise to return the result. |
+| [getCurrentInputMethod](arkts-ime-inputmethod-getcurrentinputmethod-f-sys.md#getcurrentinputmethod-1) | Obtains the current input method of a specified user. |
+| [getCurrentInputMethodSubtype](arkts-ime-inputmethod-getcurrentinputmethodsubtype-f-sys.md#getcurrentinputmethodsubtype-1) | Obtains the current input method subtype of a specified user. |
+| [getDefaultInputMethod](arkts-ime-inputmethod-getdefaultinputmethod-f-sys.md#getdefaultinputmethod-1) | Obtains the default input method of a specified user. |
+| [getSystemInputMethodConfigAbility](arkts-ime-inputmethod-getsysteminputmethodconfigability-f-sys.md#getsysteminputmethodconfigability-1) | Obtains ability information for the system input method configuration page of a specified user. Used to launch the system input method configuration page. |
+| [switchInputMethod](arkts-ime-inputmethod-switchinputmethod-f-sys.md#switchinputmethod-1) | Switches the input method. This API uses a promise to return the result. |
 | [switchInputMethodWithUserId](arkts-ime-inputmethod-switchinputmethodwithuserid-f-sys.md#switchinputmethodwithuserid-1) | Switches the input method. This API uses a promise to return the result. |
 <!--DelEnd-->
 

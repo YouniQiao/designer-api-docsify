@@ -96,7 +96,7 @@ Example: 0123456789ABCDEF.
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.ACCESS_BOARD_INFO
+**Required permissions:** [ohos.permission.ACCESS_BOARD_INFO](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_board_info)
 
 **Model restriction:** This API can be used only in the stage model.
 

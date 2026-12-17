@@ -76,6 +76,13 @@ Callback for when an item is selected in the dropdown menu.
 
 **Type:** (index: number, value?: string) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| index | number | Yes |  index of the selected item. |
+| value | string | No |  value of the selected item. |
+
 **Since:** 10
 
 **Model restriction:** This API can be used only in the stage model.
@@ -144,7 +151,7 @@ Text content of the dropdown button itself.
 
 Default value: empty string.
 
-**Note:**  Text exceeding the column width will be truncated. Since API version 20, the Resource type is supported.
+**Note:** Text exceeding the column width will be truncated. Since API version 20, the Resource type is supported.
 
 **Type:** [ResourceStr](arkts-arkui-resourcestr-t.md)
 

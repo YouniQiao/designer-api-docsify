@@ -27,7 +27,7 @@ Registers a callback to receive bundle status changes. This API uses an asynchro
 
 **Substitutes:** [on](arkts-ability-bundlemonitor-on-f-sys.md)
 
-**Required permissions:** ohos.permission.LISTEN_BUNDLE_CHANGE
+**Required permissions:** [ohos.permission.LISTEN_BUNDLE_CHANGE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionlisten_bundle_change)
 
 <!--Device-innerBundleManager-function on(type: 'BundleStatusChange',    bundleStatusCallback: BundleStatusCallback, callback: AsyncCallback<string>): void--><!--Device-innerBundleManager-function on(type: 'BundleStatusChange',    bundleStatusCallback: BundleStatusCallback, callback: AsyncCallback<string>): void-End-->
 
@@ -64,7 +64,7 @@ Registers a callback to receive bundle status changes. This API uses an asynchro
 
 **Substitutes:** [on](arkts-ability-bundlemonitor-on-f-sys.md)
 
-**Required permissions:** ohos.permission.LISTEN_BUNDLE_CHANGE
+**Required permissions:** [ohos.permission.LISTEN_BUNDLE_CHANGE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionlisten_bundle_change)
 
 <!--Device-innerBundleManager-function on(type: 'BundleStatusChange', bundleStatusCallback: BundleStatusCallback): Promise<string>--><!--Device-innerBundleManager-function on(type: 'BundleStatusChange', bundleStatusCallback: BundleStatusCallback): Promise<string>-End-->
 

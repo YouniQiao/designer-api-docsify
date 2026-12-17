@@ -16,7 +16,7 @@ function getCurrentDistrict(params?: DistrictRequestParams): Promise<DistrictInf
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.APPROXIMATELY_LOCATION
+**需要权限：** [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

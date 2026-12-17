@@ -32,7 +32,7 @@ Source device. If this parameter is not specified, it indicates all source devic
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.ACCESS_DISTRIBUTED_HARDWARE
+**Required permissions:** [ohos.permission.ACCESS_DISTRIBUTED_HARDWARE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_distributed_hardware)
 
 <!--Device-HardwareDescriptor-srcNetworkId?: string--><!--Device-HardwareDescriptor-srcNetworkId?: string-End-->
 
@@ -52,7 +52,7 @@ Type of the distributed hardware.
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.ACCESS_DISTRIBUTED_HARDWARE
+**Required permissions:** [ohos.permission.ACCESS_DISTRIBUTED_HARDWARE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_distributed_hardware)
 
 <!--Device-HardwareDescriptor-type: DistributedHardwareType--><!--Device-HardwareDescriptor-type: DistributedHardwareType-End-->
 

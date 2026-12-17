@@ -32,7 +32,7 @@ Bundle name.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER and ohos.permission.NOTIFICATION_AGENT_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller) and [ohos.permission.NOTIFICATION_AGENT_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_agent_controller)
 
 <!--Device-NotificationCheckInfo-bundleName: string--><!--Device-NotificationCheckInfo-bundleName: string-End-->
 
@@ -52,7 +52,7 @@ Notification type.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER and ohos.permission.NOTIFICATION_AGENT_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller) and [ohos.permission.NOTIFICATION_AGENT_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_agent_controller)
 
 <!--Device-NotificationCheckInfo-contentType: ContentType--><!--Device-NotificationCheckInfo-contentType: ContentType-End-->
 
@@ -72,7 +72,7 @@ User ID of the notification.
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER and ohos.permission.NOTIFICATION_AGENT_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller) and [ohos.permission.NOTIFICATION_AGENT_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_agent_controller)
 
 <!--Device-NotificationCheckInfo-creatorUserId: int--><!--Device-NotificationCheckInfo-creatorUserId: int-End-->
 
@@ -92,7 +92,7 @@ Additional information of the [live view notification](../../../notification/not
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER and ohos.permission.NOTIFICATION_AGENT_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller) and [ohos.permission.NOTIFICATION_AGENT_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_agent_controller)
 
 <!--Device-NotificationCheckInfo-extraInfos?: Record<string, Object>--><!--Device-NotificationCheckInfo-extraInfos?: Record<string, Object>-End-->
 
@@ -112,7 +112,7 @@ Notification label.
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER and ohos.permission.NOTIFICATION_AGENT_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller) and [ohos.permission.NOTIFICATION_AGENT_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_agent_controller)
 
 <!--Device-NotificationCheckInfo-label?: string--><!--Device-NotificationCheckInfo-label?: string-End-->
 
@@ -132,7 +132,7 @@ Notification ID.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER and ohos.permission.NOTIFICATION_AGENT_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller) and [ohos.permission.NOTIFICATION_AGENT_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_agent_controller)
 
 <!--Device-NotificationCheckInfo-notificationId: int--><!--Device-NotificationCheckInfo-notificationId: int-End-->
 
@@ -152,7 +152,7 @@ Notification slot type.
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER and ohos.permission.NOTIFICATION_AGENT_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller) and [ohos.permission.NOTIFICATION_AGENT_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_agent_controller)
 
 <!--Device-NotificationCheckInfo-slotType: SlotType--><!--Device-NotificationCheckInfo-slotType: SlotType-End-->
 

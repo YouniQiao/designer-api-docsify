@@ -197,8 +197,8 @@ Sets whether the component supports copying and pasting text content.
 
 Since API version 20, copied or cut text from the **RichEditor** component includes HTML-formatted content in the pasteboard.
 
-- Only [TextSpan](arkts-arkui-richeditor-comp-richeditortextspanoptions-i.md) and [ImageSpan](arkts-arkui-richeditor-comp-richeditorimagespanoptions-i.md) support adding  
-HTML content to the pasteboard. Other span types, such as [BuilderSpan](arkts-arkui-richeditor-comp-richeditorbuilderspanoptions-i.md), [SymbolSpan](arkts-arkui-richeditor-comp-richeditorsymbolspanoptions-i.md), and [CustomSpan](../arkts-apis/arkts-arkui-customspan-c.md), cannot add HTML content.  
+- Only [TextSpan](arkts-arkui-richeditor-comp-richeditortextspanoptions-i.md) and [ImageSpan](arkts-arkui-richeditor-comp-richeditorimagespanoptions-i.md) support adding 
+HTML content to the pasteboard. Other span types, such as [BuilderSpan](arkts-arkui-richeditor-comp-richeditorbuilderspanoptions-i.md), [SymbolSpan](arkts-arkui-richeditor-comp-richeditorsymbolspanoptions-i.md), and [CustomSpan](../arkts-apis/arkts-arkui-customspan-c.md), cannot add HTML content. 
 - For styled strings, refer to [toHtml](../arkts-apis/arkts-arkui-styledstring-c.md#tohtml) for supported HTML conversion scope.
 
 When **copyOptions** is not set to **CopyOptions.None**, long-pressing the component content brings up the text selection menu. If a custom text selection menu is defined through [bindSelectionMenu](#bindselectionmenu) or other means, the custom menu is displayed instead.

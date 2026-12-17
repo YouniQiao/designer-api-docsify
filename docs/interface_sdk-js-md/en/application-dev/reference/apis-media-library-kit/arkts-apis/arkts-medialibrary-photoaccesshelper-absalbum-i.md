@@ -28,7 +28,7 @@ Obtains image and video assets. This API uses an asynchronous callback to return
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-AbsAlbum-getAssets(options: FetchOptions, callback: AsyncCallback<FetchResult<PhotoAsset>>): void--><!--Device-AbsAlbum-getAssets(options: FetchOptions, callback: AsyncCallback<FetchResult<PhotoAsset>>): void-End-->
 
@@ -91,7 +91,7 @@ Obtains image and video assets. This API uses a promise to return the result.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 **Atomic service API:** This API can be used in atomic services since API version 20.
 
@@ -272,9 +272,9 @@ Virtual path of the album.
 
 Albums and their virtual path values:
 
-- Camera application album: '/DCIM/Camera'  
-- Screenshot application album: '/Pictures/Screenshots'  
-- Screen recording application album: '/Pictures/Screenrecords'  
+- Camera application album: '/DCIM/Camera' 
+- Screenshot application album: '/Pictures/Screenshots' 
+- Screen recording application album: '/Pictures/Screenrecords' 
 - User-created album: '/Pictures/Users/{Custom album name}'
 
 **Type:** string

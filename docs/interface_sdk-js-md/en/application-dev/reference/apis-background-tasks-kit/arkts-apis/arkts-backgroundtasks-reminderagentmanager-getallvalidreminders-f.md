@@ -16,7 +16,7 @@ Obtains all [valid (not yet expired) reminders](../../../task-management/agent-p
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.PUBLISH_AGENT_REMINDER
+**Required permissions:** [ohos.permission.PUBLISH_AGENT_REMINDER](../../../security/AccessToken/permissions-for-all.md#ohospermissionpublish_agent_reminder)
 
 <!--Device-reminderAgentManager-function getAllValidReminders(): Promise<Array<ReminderInfo>>--><!--Device-reminderAgentManager-function getAllValidReminders(): Promise<Array<ReminderInfo>>-End-->
 

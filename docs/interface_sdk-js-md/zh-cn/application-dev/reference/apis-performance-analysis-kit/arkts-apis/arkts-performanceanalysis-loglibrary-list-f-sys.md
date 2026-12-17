@@ -16,7 +16,7 @@ function list(logType: string): LogEntry[]
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_HIVIEW_SYSTEM
+**需要权限：** [ohos.permission.READ_HIVIEW_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionread_hiview_system)
 
 <!--Device-logLibrary-function list(logType: string): LogEntry[]--><!--Device-logLibrary-function list(logType: string): LogEntry[]-End-->
 

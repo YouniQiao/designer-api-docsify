@@ -16,7 +16,7 @@ Moves log files of the specified type to the target application directory. This 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.WRITE_HIVIEW_SYSTEM
+**Required permissions:** [ohos.permission.WRITE_HIVIEW_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionwrite_hiview_system)
 
 <!--Device-logLibrary-function move(logType: string, logName: string, dest: string): Promise<void>--><!--Device-logLibrary-function move(logType: string, logName: string, dest: string): Promise<void>-End-->
 
@@ -86,7 +86,7 @@ Moves log files of the specified type to the target application directory. This 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.WRITE_HIVIEW_SYSTEM
+**Required permissions:** [ohos.permission.WRITE_HIVIEW_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionwrite_hiview_system)
 
 <!--Device-logLibrary-function move(logType: string, logName: string, dest: string, callback: AsyncCallback<void>): void--><!--Device-logLibrary-function move(logType: string, logName: string, dest: string, callback: AsyncCallback<void>): void-End-->
 

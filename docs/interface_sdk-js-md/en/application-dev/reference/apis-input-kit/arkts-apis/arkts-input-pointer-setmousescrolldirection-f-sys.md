@@ -16,7 +16,7 @@ Sets the scroll direction of the mouse wheel. This API uses a promise to return 
 
 **Since:** 24
 
-**Required permissions:** ohos.permission.INPUT_DEVICE_CONTROLLER
+**Required permissions:** [ohos.permission.INPUT_DEVICE_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninput_device_controller)
 
 <!--Device-pointer-function setMouseScrollDirection(inverted: boolean): Promise<void>--><!--Device-pointer-function setMouseScrollDirection(inverted: boolean): Promise<void>-End-->
 

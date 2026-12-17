@@ -16,7 +16,7 @@ Queries the list of peripheral devices. If the device has no peripheral device c
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_EXTENSIONAL_DEVICE_DRIVER
+**Required permissions:** [ohos.permission.ACCESS_EXTENSIONAL_DEVICE_DRIVER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_extensional_device_driver)
 
 <!--Device-deviceManager-function queryDevices(busType?: int): Array<Readonly<Device>>--><!--Device-deviceManager-function queryDevices(busType?: int): Array<Readonly<Device>>-End-->
 

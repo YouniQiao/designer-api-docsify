@@ -207,7 +207,7 @@ canLoop?: boolean
 
 设置是否可循环滚动。
 
-- true：可循环。  
+- true：可循环。 
 - false：不可循环。
 
 默认值：true
@@ -283,7 +283,7 @@ disableTextStyleAnimation?: boolean
 
 设置是否关闭滑动过程中文本样式变化的动效。
 
-- true：关闭文本样式变化动效。  
+- true：关闭文本样式变化动效。 
 - false：不关闭文本样式变化动效。
 
 > 默认值：false
@@ -347,7 +347,7 @@ enableHapticFeedback?: boolean
 
 设置是否开启触控反馈。
 
-- true：开启触控反馈。  
+- true：开启触控反馈。 
 - false：不开启触控反馈。
 
 > 默认值：true
@@ -381,7 +381,7 @@ enableHoverMode?: boolean
 
 是否响应悬停态。
 
-- true：响应悬停态（适用于折叠屏悬停模式等交互场景）。  
+- true：响应悬停态（适用于折叠屏悬停模式等交互场景）。 
 - false：不响应悬停态。
 
 默认值：false
@@ -484,6 +484,12 @@ onAccept?: (value: TextPickerResult) => void
 
 **类型：** (value: TextPickerResult) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| value | [TextPickerResult](arkts-arkui-textpicker-comp-textpickerresult-i.md) | 是 |  |
+
 **起始版本：** 8
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
@@ -523,6 +529,12 @@ onChange?: (value: TextPickerResult) => void
 回调会在滑动动画结束后触发，如果需要快速获取索引值变化，建议使用onEnterSelectedArea接口。
 
 **类型：** (value: TextPickerResult) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| value | [TextPickerResult](arkts-arkui-textpicker-comp-textpickerresult-i.md) | 是 |  |
 
 **起始版本：** 8
 

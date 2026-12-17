@@ -20,7 +20,7 @@ Starts scanning Bluetooth devices.
 
 **Substitutes:** [startBluetoothDiscovery](arkts-connectivity-bluetoothmanager-startbluetoothdiscovery-f.md)
 
-**Required permissions:** ohos.permission.DISCOVER_BLUETOOTH and ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.DISCOVER_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissiondiscover_bluetooth) and [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-bluetooth-function startBluetoothDiscovery(): boolean--><!--Device-bluetooth-function startBluetoothDiscovery(): boolean-End-->
 

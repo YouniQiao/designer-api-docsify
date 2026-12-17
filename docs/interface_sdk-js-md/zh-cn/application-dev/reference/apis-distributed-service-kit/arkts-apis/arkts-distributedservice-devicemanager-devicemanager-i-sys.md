@@ -40,7 +40,7 @@ authenticateDevice(
 
 **替代接口：** [bindTarget](arkts-distributedservice-distributeddevicemanager-devicemanager-i.md#bindtarget)(deviceId: string, bindParam: { [key: string]: Object; }, callback: AsyncCallback&lt;{deviceId: string;}&gt;)
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-authenticateDevice(      deviceInfo: DeviceInfo,      authParam: AuthParam,      callback: AsyncCallback<{ deviceId: string, pinToken?: number }>    ): void--><!--Device-DeviceManager-authenticateDevice(      deviceInfo: DeviceInfo,      authParam: AuthParam,      callback: AsyncCallback<{ deviceId: string, pinToken?: number }>    ): void-End-->
 
@@ -60,7 +60,7 @@ authenticateDevice(
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
 <!--Del-->
@@ -145,7 +145,7 @@ deleteCredential(queryInfo: string, callback: AsyncCallback<{ resultInfo: string
 
 **废弃版本：** 11
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-deleteCredential(queryInfo: string, callback: AsyncCallback<{ resultInfo: string }>): void--><!--Device-DeviceManager-deleteCredential(queryInfo: string, callback: AsyncCallback<{ resultInfo: string }>): void-End-->
 
@@ -164,7 +164,7 @@ deleteCredential(queryInfo: string, callback: AsyncCallback<{ resultInfo: string
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified queryInfo is greater than 5999. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified queryInfo is greater than 5999. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
 <!--Del-->
@@ -222,7 +222,7 @@ getDeviceInfo(networkId: string, callback: AsyncCallback<DeviceInfo>): void
 
 **替代接口：** [getDeviceName](arkts-distributedservice-distributeddevicemanager-devicemanager-i.md#getdevicename)
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-getDeviceInfo(networkId: string, callback: AsyncCallback<DeviceInfo>): void--><!--Device-DeviceManager-getDeviceInfo(networkId: string, callback: AsyncCallback<DeviceInfo>): void-End-->
 
@@ -241,7 +241,7 @@ getDeviceInfo(networkId: string, callback: AsyncCallback<DeviceInfo>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified networkId is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified networkId is greater than 255. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
 <!--Del-->
@@ -285,7 +285,7 @@ getDeviceInfo(networkId: string): Promise<DeviceInfo>
 
 **替代接口：** [getDeviceName](arkts-distributedservice-distributeddevicemanager-devicemanager-i.md#getdevicename)
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-getDeviceInfo(networkId: string): Promise<DeviceInfo>--><!--Device-DeviceManager-getDeviceInfo(networkId: string): Promise<DeviceInfo>-End-->
 
@@ -309,7 +309,7 @@ getDeviceInfo(networkId: string): Promise<DeviceInfo>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified networkId is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified networkId is greater than 255. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
 <!--Del-->
@@ -346,7 +346,7 @@ getLocalDeviceInfo(callback: AsyncCallback<DeviceInfo>): void
 
 **替代接口：** [getLocalDeviceNetworkId](arkts-distributedservice-distributeddevicemanager-devicemanager-i.md#getlocaldevicenetworkid)
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-getLocalDeviceInfo(callback: AsyncCallback<DeviceInfo>): void--><!--Device-DeviceManager-getLocalDeviceInfo(callback: AsyncCallback<DeviceInfo>): void-End-->
 
@@ -364,7 +364,7 @@ getLocalDeviceInfo(callback: AsyncCallback<DeviceInfo>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
 <!--Del-->
@@ -407,7 +407,7 @@ getLocalDeviceInfo(): Promise<DeviceInfo>
 
 **替代接口：** [getLocalDeviceNetworkId](arkts-distributedservice-distributeddevicemanager-devicemanager-i.md#getlocaldevicenetworkid)
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-getLocalDeviceInfo(): Promise<DeviceInfo>--><!--Device-DeviceManager-getLocalDeviceInfo(): Promise<DeviceInfo>-End-->
 
@@ -459,7 +459,7 @@ getLocalDeviceInfoSync(): DeviceInfo
 
 **替代接口：** [getLocalDeviceNetworkId](arkts-distributedservice-distributeddevicemanager-devicemanager-i.md#getlocaldevicenetworkid)
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-getLocalDeviceInfoSync(): DeviceInfo--><!--Device-DeviceManager-getLocalDeviceInfoSync(): DeviceInfo-End-->
 
@@ -514,7 +514,7 @@ getTrustedDeviceList(callback: AsyncCallback<Array<DeviceInfo>>): void
 
 **替代接口：** [getAvailableDeviceList](arkts-distributedservice-distributeddevicemanager-devicemanager-i.md#getavailabledevicelist-1)(callback: AsyncCallback&lt;Array&lt;DeviceBasicInfo&gt;&gt;)
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-getTrustedDeviceList(callback: AsyncCallback<Array<DeviceInfo>>): void--><!--Device-DeviceManager-getTrustedDeviceList(callback: AsyncCallback<Array<DeviceInfo>>): void-End-->
 
@@ -533,7 +533,7 @@ getTrustedDeviceList(callback: AsyncCallback<Array<DeviceInfo>>): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed. |
 
 <!--Del-->
 **示例**
@@ -574,7 +574,7 @@ getTrustedDeviceList(): Promise<Array<DeviceInfo>>
 
 **替代接口：** [getAvailableDeviceList](arkts-distributedservice-distributeddevicemanager-devicemanager-i.md#getavailabledevicelist)()
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-getTrustedDeviceList(): Promise<Array<DeviceInfo>>--><!--Device-DeviceManager-getTrustedDeviceList(): Promise<Array<DeviceInfo>>-End-->
 
@@ -626,7 +626,7 @@ getTrustedDeviceListSync(): Array<DeviceInfo>
 
 **替代接口：** [getAvailableDeviceListSync](arkts-distributedservice-distributeddevicemanager-devicemanager-i.md#getavailabledevicelistsync)
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-getTrustedDeviceListSync(): Array<DeviceInfo>--><!--Device-DeviceManager-getTrustedDeviceListSync(): Array<DeviceInfo>-End-->
 
@@ -679,7 +679,7 @@ getTrustedDeviceListSync(isRefresh: boolean): Array<DeviceInfo>
 
 **废弃版本：** 11
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-getTrustedDeviceListSync(isRefresh: boolean): Array<DeviceInfo>--><!--Device-DeviceManager-getTrustedDeviceListSync(isRefresh: boolean): Array<DeviceInfo>-End-->
 
@@ -705,7 +705,7 @@ getTrustedDeviceListSync(isRefresh: boolean): Array<DeviceInfo>
 | --- | --- |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed. |
 | [11600101](../errorcode-device-manager.md#11600101-服务调用异常) | Failed to execute the function. |
 
 <!--Del-->
@@ -739,7 +739,7 @@ importCredential(credentialInfo: string, callback: AsyncCallback<{ resultInfo: s
 
 **废弃版本：** 11
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-importCredential(credentialInfo: string, callback: AsyncCallback<{ resultInfo: string }>): void--><!--Device-DeviceManager-importCredential(credentialInfo: string, callback: AsyncCallback<{ resultInfo: string }>): void-End-->
 
@@ -758,7 +758,7 @@ importCredential(credentialInfo: string, callback: AsyncCallback<{ resultInfo: s
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified credentialInfo is greater than 5999. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified credentialInfo is greater than 5999. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
 <!--Del-->
@@ -845,7 +845,7 @@ off(type: 'uiStateChange', callback?: Callback<{ param: string }>): void
 
 **替代接口：** off(type: 'replyResult', callback: Callback&lt;{ param: string; }&gt;)
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-off(type: 'uiStateChange', callback?: Callback<{ param: string }>): void--><!--Device-DeviceManager-off(type: 'uiStateChange', callback?: Callback<{ param: string }>): void-End-->
 
@@ -864,7 +864,7 @@ off(type: 'uiStateChange', callback?: Callback<{ param: string }>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified eventType is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified eventType is greater than 255. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
 <!--Del-->
@@ -899,7 +899,7 @@ off(type: 'deviceStateChange', callback?: Callback<{ action: DeviceStateChangeAc
 
 **替代接口：** [off](arkts-distributedservice-distributeddevicemanager-devicemanager-i.md#offdevicestatechange)(type: 'deviceStateChange', callback?: Callback&lt;{ action: DeviceStateChange; device: DeviceBasicInfo; }&gt;)
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-off(type: 'deviceStateChange', callback?: Callback<{ action: DeviceStateChangeAction, device: DeviceInfo }>): void--><!--Device-DeviceManager-off(type: 'deviceStateChange', callback?: Callback<{ action: DeviceStateChangeAction, device: DeviceInfo }>): void-End-->
 
@@ -918,7 +918,7 @@ off(type: 'deviceStateChange', callback?: Callback<{ action: DeviceStateChangeAc
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified eventType is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified eventType is greater than 255. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
 <!--Del-->
@@ -968,7 +968,7 @@ off(type: 'deviceFound', callback?: Callback<{ subscribeId: number, device: Devi
 
 **替代接口：** off(type: 'discoverSuccess', callback: Callback&lt;{ device: DeviceBasicInfo; }&gt;)
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-off(type: 'deviceFound', callback?: Callback<{ subscribeId: number, device: DeviceInfo }>): void--><!--Device-DeviceManager-off(type: 'deviceFound', callback?: Callback<{ subscribeId: number, device: DeviceInfo }>): void-End-->
 
@@ -987,7 +987,7 @@ off(type: 'deviceFound', callback?: Callback<{ subscribeId: number, device: Devi
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified eventType is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified eventType is greater than 255. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
 <!--Del-->
@@ -1037,7 +1037,7 @@ off(type: 'discoverFail', callback?: Callback<{ subscribeId: number, reason: num
 
 **替代接口：** off(type: 'discoverFailure', callback: Callback&lt;{ reason: number; }&gt;)
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-off(type: 'discoverFail', callback?: Callback<{ subscribeId: number, reason: number }>): void--><!--Device-DeviceManager-off(type: 'discoverFail', callback?: Callback<{ subscribeId: number, reason: number }>): void-End-->
 
@@ -1056,7 +1056,7 @@ off(type: 'discoverFail', callback?: Callback<{ subscribeId: number, reason: num
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified eventType is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified eventType is greater than 255. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
 <!--Del-->
@@ -1096,7 +1096,7 @@ off(type: 'publishSuccess', callback?: Callback<{ publishId: number }>): void
 
 **废弃版本：** 11
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-off(type: 'publishSuccess', callback?: Callback<{ publishId: number }>): void--><!--Device-DeviceManager-off(type: 'publishSuccess', callback?: Callback<{ publishId: number }>): void-End-->
 
@@ -1115,7 +1115,7 @@ off(type: 'publishSuccess', callback?: Callback<{ publishId: number }>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified eventType is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified eventType is greater than 255. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
 <!--Del-->
@@ -1154,7 +1154,7 @@ off(type: 'publishFail', callback?: Callback<{ publishId: number, reason: number
 
 **废弃版本：** 11
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-off(type: 'publishFail', callback?: Callback<{ publishId: number, reason: number }>): void--><!--Device-DeviceManager-off(type: 'publishFail', callback?: Callback<{ publishId: number, reason: number }>): void-End-->
 
@@ -1173,7 +1173,7 @@ off(type: 'publishFail', callback?: Callback<{ publishId: number, reason: number
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified eventType is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified eventType is greater than 255. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
 <!--Del-->
@@ -1215,7 +1215,7 @@ off(type: 'serviceDie', callback?: () => void): void
 
 **替代接口：** [off](arkts-distributedservice-distributeddevicemanager-devicemanager-i.md#offservicedie)(type: 'serviceDie', callback?: Callback&lt;{}&gt;)
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-off(type: 'serviceDie', callback?: () => void): void--><!--Device-DeviceManager-off(type: 'serviceDie', callback?: () => void): void-End-->
 
@@ -1234,7 +1234,7 @@ off(type: 'serviceDie', callback?: () => void): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified eventType is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified eventType is greater than 255. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
 <!--Del-->
@@ -1271,7 +1271,7 @@ ui状态变更回调。
 
 **替代接口：** [on](arkts-distributedservice-distributeddevicemanager-devicemanager-i-sys.md#onreplyresult)(type: 'replyResult', callback: Callback&lt;{ param: string; }&gt;)
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-on(type: 'uiStateChange', callback: Callback<{ param: string }>): void--><!--Device-DeviceManager-on(type: 'uiStateChange', callback: Callback<{ param: string }>): void-End-->
 
@@ -1290,7 +1290,7 @@ ui状态变更回调。
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified eventType is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified eventType is greater than 255. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
 <!--Del-->
@@ -1338,7 +1338,7 @@ on(type: 'deviceStateChange', callback: Callback<{ action: DeviceStateChangeActi
 
 **替代接口：** [on](arkts-distributedservice-distributeddevicemanager-devicemanager-i.md#ondevicestatechange)(type: 'deviceStateChange', callback: Callback&lt;{ action: DeviceStateChange; device: DeviceBasicInfo; }&gt;)
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-on(type: 'deviceStateChange', callback: Callback<{ action: DeviceStateChangeAction, device: DeviceInfo }>): void--><!--Device-DeviceManager-on(type: 'deviceStateChange', callback: Callback<{ action: DeviceStateChangeAction, device: DeviceInfo }>): void-End-->
 
@@ -1357,7 +1357,7 @@ on(type: 'deviceStateChange', callback: Callback<{ action: DeviceStateChangeActi
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified eventType is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified eventType is greater than 255. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
 <!--Del-->
@@ -1407,7 +1407,7 @@ on(type: 'deviceFound', callback: Callback<{ subscribeId: number, device: Device
 
 **替代接口：** [on](arkts-distributedservice-distributeddevicemanager-devicemanager-i.md#ondiscoversuccess)(type: 'discoverSuccess', callback: Callback&lt;{ device: DeviceBasicInfo; }&gt;)
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-on(type: 'deviceFound', callback: Callback<{ subscribeId: number, device: DeviceInfo }>): void--><!--Device-DeviceManager-on(type: 'deviceFound', callback: Callback<{ subscribeId: number, device: DeviceInfo }>): void-End-->
 
@@ -1426,7 +1426,7 @@ on(type: 'deviceFound', callback: Callback<{ subscribeId: number, device: Device
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified eventType is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified eventType is greater than 255. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
 <!--Del-->
@@ -1476,7 +1476,7 @@ on(type: 'discoverFail', callback: Callback<{ subscribeId: number, reason: numbe
 
 **替代接口：** on(type: 'discoverFailure', callback: Callback&lt;{ reason: number; }&gt;)
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-on(type: 'discoverFail', callback: Callback<{ subscribeId: number, reason: number }>): void--><!--Device-DeviceManager-on(type: 'discoverFail', callback: Callback<{ subscribeId: number, reason: number }>): void-End-->
 
@@ -1495,7 +1495,7 @@ on(type: 'discoverFail', callback: Callback<{ subscribeId: number, reason: numbe
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified eventType is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified eventType is greater than 255. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
 <!--Del-->
@@ -1535,7 +1535,7 @@ on(type: 'publishSuccess', callback: Callback<{ publishId: number }>): void
 
 **废弃版本：** 11
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-on(type: 'publishSuccess', callback: Callback<{ publishId: number }>): void--><!--Device-DeviceManager-on(type: 'publishSuccess', callback: Callback<{ publishId: number }>): void-End-->
 
@@ -1554,7 +1554,7 @@ on(type: 'publishSuccess', callback: Callback<{ publishId: number }>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified eventType is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified eventType is greater than 255. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
 <!--Del-->
@@ -1593,7 +1593,7 @@ on(type: 'publishFail', callback: Callback<{ publishId: number, reason: number }
 
 **废弃版本：** 11
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-on(type: 'publishFail', callback: Callback<{ publishId: number, reason: number }>): void--><!--Device-DeviceManager-on(type: 'publishFail', callback: Callback<{ publishId: number, reason: number }>): void-End-->
 
@@ -1612,7 +1612,7 @@ on(type: 'publishFail', callback: Callback<{ publishId: number, reason: number }
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified eventType is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified eventType is greater than 255. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
 <!--Del-->
@@ -1654,7 +1654,7 @@ on(type: 'serviceDie', callback: () => void): void
 
 **替代接口：** [on](arkts-distributedservice-distributeddevicemanager-devicemanager-i.md#onservicedie)(type: 'serviceDie', callback?: Callback&lt;{}&gt;)
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-on(type: 'serviceDie', callback: () => void): void--><!--Device-DeviceManager-on(type: 'serviceDie', callback: () => void): void-End-->
 
@@ -1673,7 +1673,7 @@ on(type: 'serviceDie', callback: () => void): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified eventType is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified eventType is greater than 255. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
 <!--Del-->
@@ -1708,7 +1708,7 @@ publishDeviceDiscovery(publishInfo: PublishInfo): void
 
 **废弃版本：** 11
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-publishDeviceDiscovery(publishInfo: PublishInfo): void--><!--Device-DeviceManager-publishDeviceDiscovery(publishInfo: PublishInfo): void-End-->
 
@@ -1726,7 +1726,7 @@ publishDeviceDiscovery(publishInfo: PublishInfo): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [11600105](../errorcode-device-manager.md#11600105-发布业务不可用) | Publish unavailable. |
@@ -1780,7 +1780,7 @@ release(): void
 
 **替代接口：** [releaseDeviceManager](arkts-distributedservice-distributeddevicemanager-releasedevicemanager-f.md)
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-release(): void--><!--Device-DeviceManager-release(): void-End-->
 
@@ -1826,7 +1826,7 @@ requestCredentialRegisterInfo(requestInfo: string, callback: AsyncCallback<{ reg
 
 **废弃版本：** 11
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-requestCredentialRegisterInfo(requestInfo: string, callback: AsyncCallback<{ registerInfo: string }>): void--><!--Device-DeviceManager-requestCredentialRegisterInfo(requestInfo: string, callback: AsyncCallback<{ registerInfo: string }>): void-End-->
 
@@ -1845,7 +1845,7 @@ requestCredentialRegisterInfo(requestInfo: string, callback: AsyncCallback<{ reg
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified requestInfo is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified requestInfo is greater than 255. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
 <!--Del-->
@@ -1900,7 +1900,7 @@ setUserOperation(operateAction: number, params: string): void
 
 **替代接口：** [replyUiAction](arkts-distributedservice-distributeddevicemanager-devicemanager-i-sys.md#replyuiaction)
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-setUserOperation(operateAction: number, params: string): void--><!--Device-DeviceManager-setUserOperation(operateAction: number, params: string): void-End-->
 
@@ -1919,7 +1919,7 @@ setUserOperation(operateAction: number, params: string): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified params is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified params is greater than 255. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 
@@ -1964,7 +1964,7 @@ startDeviceDiscovery(subscribeInfo: SubscribeInfo): void
 
 **替代接口：** [startDiscovering](arkts-distributedservice-distributeddevicemanager-devicemanager-i.md#startdiscovering)(discoverParam: { [key: string]: Object; }, filterOptions?: { [key: string]: Object; })
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-startDeviceDiscovery(subscribeInfo: SubscribeInfo): void--><!--Device-DeviceManager-startDeviceDiscovery(subscribeInfo: SubscribeInfo): void-End-->
 
@@ -1982,7 +1982,7 @@ startDeviceDiscovery(subscribeInfo: SubscribeInfo): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified param is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified param is greater than 255. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [11600104](../errorcode-device-manager.md#11600104-发现业务不可用) | Discovery unavailable. |
@@ -2041,7 +2041,7 @@ startDeviceDiscovery(subscribeInfo: SubscribeInfo, filterOptions?: string): void
 
 **替代接口：** [startDiscovering](arkts-distributedservice-distributeddevicemanager-devicemanager-i.md#startdiscovering)(discoverParam: { [key: string]: Object; }, filterOptions?: { [key: string]: Object; })
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-startDeviceDiscovery(subscribeInfo: SubscribeInfo, filterOptions?: string): void--><!--Device-DeviceManager-startDeviceDiscovery(subscribeInfo: SubscribeInfo, filterOptions?: string): void-End-->
 
@@ -2060,7 +2060,7 @@ startDeviceDiscovery(subscribeInfo: SubscribeInfo, filterOptions?: string): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified param is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified param is greater than 255. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [11600104](../errorcode-device-manager.md#11600104-发现业务不可用) | Discovery unavailable. |
@@ -2141,7 +2141,7 @@ stopDeviceDiscovery(subscribeId: number): void
 
 **替代接口：** [stopDiscovering](arkts-distributedservice-distributeddevicemanager-devicemanager-i.md#stopdiscovering)
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-stopDeviceDiscovery(subscribeId: number): void--><!--Device-DeviceManager-stopDeviceDiscovery(subscribeId: number): void-End-->
 
@@ -2159,7 +2159,7 @@ stopDeviceDiscovery(subscribeId: number): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified param is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified param is greater than 255. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [11600101](../errorcode-device-manager.md#11600101-服务调用异常) | Failed to execute the function. |
@@ -2198,7 +2198,7 @@ unAuthenticateDevice(deviceInfo: DeviceInfo): void
 
 **替代接口：** [unbindTarget](arkts-distributedservice-distributeddevicemanager-devicemanager-i.md#unbindtarget)
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-unAuthenticateDevice(deviceInfo: DeviceInfo): void--><!--Device-DeviceManager-unAuthenticateDevice(deviceInfo: DeviceInfo): void-End-->
 
@@ -2216,7 +2216,7 @@ unAuthenticateDevice(deviceInfo: DeviceInfo): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [11600101](../errorcode-device-manager.md#11600101-服务调用异常) | Failed to execute the function. |
@@ -2267,7 +2267,7 @@ unPublishDeviceDiscovery(publishId: number): void
 
 **废弃版本：** 11
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-unPublishDeviceDiscovery(publishId: number): void--><!--Device-DeviceManager-unPublishDeviceDiscovery(publishId: number): void-End-->
 
@@ -2285,7 +2285,7 @@ unPublishDeviceDiscovery(publishId: number): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [11600101](../errorcode-device-manager.md#11600101-服务调用异常) | Failed to execute the function. |
@@ -2322,7 +2322,7 @@ verifyAuthInfo(authInfo: AuthInfo, callback: AsyncCallback<{ deviceId: string, l
 
 **废弃版本：** 11
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-verifyAuthInfo(authInfo: AuthInfo, callback: AsyncCallback<{ deviceId: string, level: number }>): void--><!--Device-DeviceManager-verifyAuthInfo(authInfo: AuthInfo, callback: AsyncCallback<{ deviceId: string, level: number }>): void-End-->
 
@@ -2341,7 +2341,7 @@ verifyAuthInfo(authInfo: AuthInfo, callback: AsyncCallback<{ deviceId: string, l
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
 <!--Del-->

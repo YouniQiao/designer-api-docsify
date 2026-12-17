@@ -136,6 +136,12 @@ Callback invoked when the match result changes. **matches** indicates whether th
 
 **Type:** (matches: boolean) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| matches | boolean | Yes |  |
+
 **Since:** 3
 
 **Atomic service API:** This API can be used in atomic services since API version 11.

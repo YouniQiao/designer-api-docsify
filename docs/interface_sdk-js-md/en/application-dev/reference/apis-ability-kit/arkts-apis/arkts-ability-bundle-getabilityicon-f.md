@@ -22,7 +22,7 @@ No permission is required for obtaining the caller's own information.
 
 **Substitutes:** null
 
-**Required permissions:** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED or ohos.permission.GET_BUNDLE_INFO
+**Required permissions:** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged) or [ohos.permission.GET_BUNDLE_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_bundle_info)
 
 <!--Device-bundle-function getAbilityIcon(bundleName: string, abilityName: string, callback: AsyncCallback<image.PixelMap>): void--><!--Device-bundle-function getAbilityIcon(bundleName: string, abilityName: string, callback: AsyncCallback<image.PixelMap>): void-End-->
 
@@ -70,7 +70,7 @@ No permission is required for obtaining the caller's own information.
 
 **Substitutes:** null
 
-**Required permissions:** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED or ohos.permission.GET_BUNDLE_INFO
+**Required permissions:** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged) or [ohos.permission.GET_BUNDLE_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_bundle_info)
 
 <!--Device-bundle-function getAbilityIcon(bundleName: string, abilityName: string): Promise<image.PixelMap>--><!--Device-bundle-function getAbilityIcon(bundleName: string, abilityName: string): Promise<image.PixelMap>-End-->
 

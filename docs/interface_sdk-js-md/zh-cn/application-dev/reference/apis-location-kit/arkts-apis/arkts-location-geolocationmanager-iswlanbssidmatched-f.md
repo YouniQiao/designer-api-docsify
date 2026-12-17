@@ -17,7 +17,7 @@ function isWlanBssidMatched(
 
 **起始版本：** 21
 
-**需要权限：** ohos.permission.LOCATION and ohos.permission.APPROXIMATELY_LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 **原子化服务API：** 从API版本21开始，该接口支持在原子化服务中使用。
 

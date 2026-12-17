@@ -20,7 +20,7 @@ Sets whether to enable an application. This API uses an asynchronous callback to
 
 **Substitutes:** null
 
-**Required permissions:** ohos.permission.CHANGE_ABILITY_ENABLED_STATE
+**Required permissions:** [ohos.permission.CHANGE_ABILITY_ENABLED_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionchange_ability_enabled_state)
 
 <!--Device-bundle-function setApplicationEnabled(bundleName: string, isEnable: boolean, callback: AsyncCallback<void>): void--><!--Device-bundle-function setApplicationEnabled(bundleName: string, isEnable: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -51,7 +51,7 @@ Sets whether to enable an application. This API uses a promise to return the res
 
 **Substitutes:** null
 
-**Required permissions:** ohos.permission.CHANGE_ABILITY_ENABLED_STATE
+**Required permissions:** [ohos.permission.CHANGE_ABILITY_ENABLED_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionchange_ability_enabled_state)
 
 <!--Device-bundle-function setApplicationEnabled(bundleName: string, isEnable: boolean): Promise<void>--><!--Device-bundle-function setApplicationEnabled(bundleName: string, isEnable: boolean): Promise<void>-End-->
 

@@ -46,8 +46,8 @@ displayId?: number
 
 屏幕ID，取值为大于等于-1的整数。
 
-- 取值为-1，表示当前屏幕。  
-- 取值为0，表示主屏幕。  
+- 取值为-1，表示当前屏幕。 
+- 取值为0，表示主屏幕。 
 - 取值为正整数，表示指定ID的屏幕。
 
 **说明：** 
@@ -285,8 +285,8 @@ startWindowBackgroundColor?: string
 
 **约束：**
 
-- 启动其他应用的UIAbility时，该字段不生效。  
-- 该功能仅在2in1和Tablet设备上生效。  
+- 启动其他应用的UIAbility时，该字段不生效。 
+- 该功能仅在2in1和Tablet设备上生效。 
 - 仅在[UIAbilityContext.startAbility](arkts-ability-uiabilitycontext-c.md#startability)中生效。
 
 **类型：** string
@@ -309,9 +309,9 @@ startWindowIcon?: image.PixelMap
 
 **约束：**
 
-- 启动其他应用的UIAbility时，该字段不生效。  
-- 该功能仅在2in1和Tablet设备上生效。  
-- 仅在[UIAbilityContext.startAbility](arkts-ability-uiabilitycontext-c.md#startability)中生效。  
+- 启动其他应用的UIAbility时，该字段不生效。 
+- 该功能仅在2in1和Tablet设备上生效。 
+- 仅在[UIAbilityContext.startAbility](arkts-ability-uiabilitycontext-c.md#startability)中生效。 
 - 图片数据大小限制为600MB。
 
 **类型：** [image.PixelMap](../../apis-image-kit/arkts-apis/arkts-image-image-pixelmap-i.md)
@@ -332,9 +332,9 @@ supportWindowModes?: Array<bundleManager.SupportWindowMode>
 
 启动UIAbility时，指定窗口是否显示最大化/窗口化/分屏按键。如果未配置该字段，则默认采用该UIAbility对应的[module.json5配置文件](../../../quick-start/module-configuration-file.md)中[abilities标签](../../../quick-start/module-configuration-file.md#abilities标签)的supportWindowMode字段取值。
 
-- FULL_SCREEN：支持全屏模式。  
-- FLOATING：支持悬浮窗模式。  
-- SPLIT：支持分屏模式。通常需要配合FULL_SCREEN或FLOATING一起使用，不建议只配置SPLIT。当仅配置SPLIT时，2in1设备上的窗口默认为悬浮窗模式，支持进入分屏模式；Tablet设备上的窗口默认为全屏模  
+- FULL_SCREEN：支持全屏模式。 
+- FLOATING：支持悬浮窗模式。 
+- SPLIT：支持分屏模式。通常需要配合FULL_SCREEN或FLOATING一起使用，不建议只配置SPLIT。当仅配置SPLIT时，2in1设备上的窗口默认为悬浮窗模式，支持进入分屏模式；Tablet设备上的窗口默认为全屏模 
 式，支持进入分屏模式。
 
 在[自由窗口](../../../windowmanager/window-terminology.md#自由窗口)状态下同时配置FULL_SCREEN和SPLIT时，如果应用的[targetAPIVersion](../../../quick-start/app-configuration-file.md#配置文件标签)小于15，窗口将以悬浮窗模式启动；如果应用的[targetAPIVersion](../../../quick-start/app-configuration-file.md#配置文件标签)大于等于15，窗口将以全屏模式启动。

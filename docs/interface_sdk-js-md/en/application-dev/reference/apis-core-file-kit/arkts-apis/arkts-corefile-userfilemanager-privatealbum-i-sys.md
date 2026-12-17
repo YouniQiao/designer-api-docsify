@@ -44,7 +44,7 @@ This API will be deprecated. Use [Album.deletePhotoAssets](arkts-corefile-userfi
 
 **Substitutes:** deleteAlbumsWithUri
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO and ohos.permission.WRITE_IMAGEVIDEO or ohos.permission.READ_AUDIO and ohos.permission.WRITE_AUDIO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo) and [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo) or [ohos.permission.READ_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_audio) and [ohos.permission.WRITE_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_audio)
 
 <!--Device-PrivateAlbum-delete(uri: string, callback: AsyncCallback<void>): void--><!--Device-PrivateAlbum-delete(uri: string, callback: AsyncCallback<void>): void-End-->
 
@@ -107,7 +107,7 @@ This API will be deprecated. Use [Album.deletePhotoAssets](arkts-corefile-userfi
 
 **Substitutes:** deleteAlbumsWithUri
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO and ohos.permission.WRITE_IMAGEVIDEO or ohos.permission.READ_AUDIO and ohos.permission.WRITE_AUDIO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo) and [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo) or [ohos.permission.READ_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_audio) and [ohos.permission.WRITE_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_audio)
 
 <!--Device-PrivateAlbum-delete(uri: string): Promise<void>--><!--Device-PrivateAlbum-delete(uri: string): Promise<void>-End-->
 
@@ -174,7 +174,7 @@ This API will be deprecated. Use [Album.recoverPhotoAssets](arkts-corefile-userf
 
 **Substitutes:** recoverAssetsWithUri
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO and ohos.permission.WRITE_IMAGEVIDEO or ohos.permission.READ_AUDIO and ohos.permission.WRITE_AUDIO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo) and [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo) or [ohos.permission.READ_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_audio) and [ohos.permission.WRITE_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_audio)
 
 <!--Device-PrivateAlbum-recover(uri: string, callback: AsyncCallback<void>): void--><!--Device-PrivateAlbum-recover(uri: string, callback: AsyncCallback<void>): void-End-->
 
@@ -245,7 +245,7 @@ This API will be deprecated. Use [Album.recoverPhotoAssets](arkts-corefile-userf
 
 **Substitutes:** recoverAssetsWithUri
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO and ohos.permission.WRITE_IMAGEVIDEO or ohos.permission.READ_AUDIO and ohos.permission.WRITE_AUDIO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo) and [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo) or [ohos.permission.READ_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_audio) and [ohos.permission.WRITE_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_audio)
 
 <!--Device-PrivateAlbum-recover(uri: string): Promise<void>--><!--Device-PrivateAlbum-recover(uri: string): Promise<void>-End-->
 

@@ -20,7 +20,7 @@ function publishReminder(reminderReq: ReminderRequest, callback: AsyncCallback<n
 
 **替代接口：** [publishReminder](arkts-backgroundtasks-reminderagentmanager-publishreminder-f.md)
 
-**需要权限：** ohos.permission.PUBLISH_AGENT_REMINDER
+**需要权限：** [ohos.permission.PUBLISH_AGENT_REMINDER](../../../security/AccessToken/permissions-for-all.md#ohospermissionpublish_agent_reminder)
 
 <!--Device-reminderAgent-function publishReminder(reminderReq: ReminderRequest, callback: AsyncCallback<number>): void--><!--Device-reminderAgent-function publishReminder(reminderReq: ReminderRequest, callback: AsyncCallback<number>): void-End-->
 
@@ -64,7 +64,7 @@ function publishReminder(reminderReq: ReminderRequest): Promise<number>
 
 **替代接口：** [publishReminder](arkts-backgroundtasks-reminderagentmanager-publishreminder-f.md)
 
-**需要权限：** ohos.permission.PUBLISH_AGENT_REMINDER
+**需要权限：** [ohos.permission.PUBLISH_AGENT_REMINDER](../../../security/AccessToken/permissions-for-all.md#ohospermissionpublish_agent_reminder)
 
 <!--Device-reminderAgent-function publishReminder(reminderReq: ReminderRequest): Promise<number>--><!--Device-reminderAgent-function publishReminder(reminderReq: ReminderRequest): Promise<number>-End-->
 

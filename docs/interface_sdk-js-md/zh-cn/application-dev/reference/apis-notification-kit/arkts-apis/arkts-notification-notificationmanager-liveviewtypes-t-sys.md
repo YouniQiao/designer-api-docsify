@@ -6,7 +6,7 @@ export type LiveViewTypes = _LiveViewTypes
 
 描述[实况通知](../../../notification/notification-glossary.md#live-view-notification实况通知)的类型。
 
-**类型：** _LiveViewTypes
+**类型：** [_LiveViewTypes](../../apis-notification-kit/arkts-apis/arkts-notification-notification/notificationcontent.md)
 
 **起始版本：** 18
 

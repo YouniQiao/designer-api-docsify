@@ -6,7 +6,7 @@ export type NotificationContent = _NotificationContent
 
 Defines the [notification content](../../../notification/notification-glossary.md#notification-content).
 
-**Type:** _NotificationContent
+**Type:** [_NotificationContent](../../apis-notification-kit/arkts-apis/arkts-notification-notification/notificationcontent.md)
 
 **Since:** 9
 

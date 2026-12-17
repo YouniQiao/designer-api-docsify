@@ -17,7 +17,7 @@ Check whether the WLAN scan results match the WLAN BSSID list, return informatio
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.LOCATION and ohos.permission.APPROXIMATELY_LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -102,6 +102,12 @@ If the value is **undefined**, the default value is used.
 
 **Type:** (value: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| value | number | Yes |  |
+
 **Since:** 11
 
 **Model restriction:** This API can be used only in the stage model.

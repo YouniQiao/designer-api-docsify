@@ -16,7 +16,7 @@ function isIfaceActive(iface: string, callback: AsyncCallback<number>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_NETWORK_INFO
+**需要权限：** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 <!--Device-ethernet-function isIfaceActive(iface: string, callback: AsyncCallback<int>): void--><!--Device-ethernet-function isIfaceActive(iface: string, callback: AsyncCallback<int>): void-End-->
 
@@ -72,7 +72,7 @@ function isIfaceActive(iface: string): Promise<number>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_NETWORK_INFO
+**需要权限：** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 <!--Device-ethernet-function isIfaceActive(iface: string): Promise<int>--><!--Device-ethernet-function isIfaceActive(iface: string): Promise<int>-End-->
 

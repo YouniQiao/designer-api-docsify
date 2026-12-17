@@ -16,7 +16,7 @@ Turn on Cell BroadCast by list.
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.RECEIVE_SMS
+**Required permissions:** [ohos.permission.RECEIVE_SMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_sms)
 
 <!--Device-sms-function setCBConfigList(configs: CBConfigListConfigs): Promise<void>--><!--Device-sms-function setCBConfigList(configs: CBConfigListConfigs): Promise<void>-End-->
 

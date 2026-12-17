@@ -86,7 +86,7 @@ The order for determining the type and value of a property is as follows:
 [PersistentStorage](../../../ui/state-management/arkts-persiststorage.md) file, the corresponding key is created in AppStorage and initialized with the property value found in PersistentStorage.
 2. If the property with the specified key is not found in the PersistentStorage file, AppStorage is searched for
 the property. If the property is found, it is persisted.
-3. If no matching property is found in AppStorage, it is created in AppStorage, initialized with the value of  
+3. If no matching property is found in AppStorage, it is created in AppStorage, initialized with the value of 
 **defaultValue**, and persisted.
 
 According to the preceding initialization process, if the property exists in AppStorage, its value will overwrite the value in the PersistentStorage file. Since AppStorage stores data in memory, this operation causes the data in the persistent file to be overwritten by the in-memory data, making the persistent data meaningless.
@@ -216,7 +216,7 @@ The order for determining the type and value of a property is as follows:
 [PersistentStorage](../../../ui/state-management/arkts-persiststorage.md) file, the corresponding key is created in AppStorage and initialized with the property value found in PersistentStorage.
 2. If the property with the specified key is not found in the PersistentStorage file, AppStorage is searched for
 the property. If the property is found, it is persisted.
-3. If no matching property is found in AppStorage, it is created in AppStorage, initialized with the value of  
+3. If no matching property is found in AppStorage, it is created in AppStorage, initialized with the value of 
 **defaultValue**, and persisted.
 
 According to the preceding initialization process, if the property exists in AppStorage, its value will overwrite the value in the PersistentStorage file. Since AppStorage stores data in memory, this operation causes the data in the persistent file to be overwritten by the in-memory data, making the persistent data meaningless.

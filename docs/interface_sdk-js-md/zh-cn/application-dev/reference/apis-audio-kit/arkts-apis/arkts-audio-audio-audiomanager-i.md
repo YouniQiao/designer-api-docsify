@@ -1346,7 +1346,7 @@ isMicrophoneMute(callback: AsyncCallback<boolean>): void
 
 **替代接口：** [isMicrophoneMute](arkts-audio-audio-audiovolumegroupmanager-i.md#ismicrophonemute)
 
-**需要权限：** ohos.permission.MICROPHONE
+**需要权限：** [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 <!--Device-AudioManager-isMicrophoneMute(callback: AsyncCallback<boolean>): void--><!--Device-AudioManager-isMicrophoneMute(callback: AsyncCallback<boolean>): void-End-->
 
@@ -1392,7 +1392,7 @@ isMicrophoneMute(): Promise<boolean>
 
 **替代接口：** [isMicrophoneMute](arkts-audio-audio-audiovolumegroupmanager-i.md#ismicrophonemute)
 
-**需要权限：** ohos.permission.MICROPHONE
+**需要权限：** [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 <!--Device-AudioManager-isMicrophoneMute(): Promise<boolean>--><!--Device-AudioManager-isMicrophoneMute(): Promise<boolean>-End-->
 
@@ -1618,7 +1618,7 @@ setAudioParameter(key: string, value: string, callback: AsyncCallback<void>): vo
 
 **废弃版本：** 11
 
-**需要权限：** ohos.permission.MODIFY_AUDIO_SETTINGS
+**需要权限：** [ohos.permission.MODIFY_AUDIO_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmodify_audio_settings)
 
 <!--Device-AudioManager-setAudioParameter(key: string, value: string, callback: AsyncCallback<void>): void--><!--Device-AudioManager-setAudioParameter(key: string, value: string, callback: AsyncCallback<void>): void-End-->
 
@@ -1662,7 +1662,7 @@ setAudioParameter(key: string, value: string): Promise<void>
 
 **废弃版本：** 11
 
-**需要权限：** ohos.permission.MODIFY_AUDIO_SETTINGS
+**需要权限：** [ohos.permission.MODIFY_AUDIO_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmodify_audio_settings)
 
 <!--Device-AudioManager-setAudioParameter(key: string, value: string): Promise<void>--><!--Device-AudioManager-setAudioParameter(key: string, value: string): Promise<void>-End-->
 
@@ -1804,7 +1804,7 @@ setMicrophoneMute(mute: boolean, callback: AsyncCallback<void>): void
 
 **废弃版本：** 9
 
-**需要权限：** ohos.permission.MICROPHONE
+**需要权限：** [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 <!--Device-AudioManager-setMicrophoneMute(mute: boolean, callback: AsyncCallback<void>): void--><!--Device-AudioManager-setMicrophoneMute(mute: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -1847,7 +1847,7 @@ setMicrophoneMute(mute: boolean): Promise<void>
 
 **废弃版本：** 9
 
-**需要权限：** ohos.permission.MICROPHONE
+**需要权限：** [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 <!--Device-AudioManager-setMicrophoneMute(mute: boolean): Promise<void>--><!--Device-AudioManager-setMicrophoneMute(mute: boolean): Promise<void>-End-->
 
@@ -1893,7 +1893,7 @@ setRingerMode(mode: AudioRingMode, callback: AsyncCallback<void>): void
 
 **废弃版本：** 9
 
-**需要权限：** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**需要权限：** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioManager-setRingerMode(mode: AudioRingMode, callback: AsyncCallback<void>): void--><!--Device-AudioManager-setRingerMode(mode: AudioRingMode, callback: AsyncCallback<void>): void-End-->
 
@@ -1936,7 +1936,7 @@ setRingerMode(mode: AudioRingMode): Promise<void>
 
 **废弃版本：** 9
 
-**需要权限：** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**需要权限：** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioManager-setRingerMode(mode: AudioRingMode): Promise<void>--><!--Device-AudioManager-setRingerMode(mode: AudioRingMode): Promise<void>-End-->
 
@@ -1984,7 +1984,7 @@ setVolume(volumeType: AudioVolumeType, volume: number, callback: AsyncCallback<v
 
 **替代接口：** [AVVolumePanel](arkts-audio-multimedia-avvolumepanel-avvolumepanel-s.md)
 
-**需要权限：** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**需要权限：** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioManager-setVolume(volumeType: AudioVolumeType, volume: number, callback: AsyncCallback<void>): void--><!--Device-AudioManager-setVolume(volumeType: AudioVolumeType, volume: number, callback: AsyncCallback<void>): void-End-->
 
@@ -2030,7 +2030,7 @@ setVolume(volumeType: AudioVolumeType, volume: number): Promise<void>
 
 **替代接口：** [AVVolumePanel](arkts-audio-multimedia-avvolumepanel-avvolumepanel-s.md)
 
-**需要权限：** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**需要权限：** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioManager-setVolume(volumeType: AudioVolumeType, volume: number): Promise<void>--><!--Device-AudioManager-setVolume(volumeType: AudioVolumeType, volume: number): Promise<void>-End-->
 

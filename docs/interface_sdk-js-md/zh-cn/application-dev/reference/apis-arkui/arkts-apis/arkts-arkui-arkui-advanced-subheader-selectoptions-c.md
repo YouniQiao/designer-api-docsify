@@ -82,6 +82,13 @@ onSelect?: (index: number, value?: string) => void
 
 **类型：** (index: number, value?: string) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| index | number | 是 |  |
+| value | string | 否 |  |
+
 **起始版本：** 10
 
 **模型约束：** 此接口仅可在Stage模型下使用。

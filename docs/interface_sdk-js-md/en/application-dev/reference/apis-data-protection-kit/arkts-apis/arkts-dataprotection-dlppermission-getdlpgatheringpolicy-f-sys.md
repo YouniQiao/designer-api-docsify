@@ -18,7 +18,7 @@ This API is used to obtain the DLP sandbox gathering policy of the current syste
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_DLP_FILE
+**Required permissions:** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-dlpPermission-function getDLPGatheringPolicy(): Promise<GatheringPolicyType>--><!--Device-dlpPermission-function getDLPGatheringPolicy(): Promise<GatheringPolicyType>-End-->
 
@@ -70,7 +70,7 @@ This API is used to obtain the DLP sandbox gathering policy of the current syste
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_DLP_FILE
+**Required permissions:** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-dlpPermission-function getDLPGatheringPolicy(callback: AsyncCallback<GatheringPolicyType>): void--><!--Device-dlpPermission-function getDLPGatheringPolicy(callback: AsyncCallback<GatheringPolicyType>): void-End-->
 

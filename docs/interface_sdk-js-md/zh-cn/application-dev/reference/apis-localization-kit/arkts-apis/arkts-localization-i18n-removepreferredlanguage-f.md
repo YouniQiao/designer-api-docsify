@@ -20,7 +20,7 @@ export function removePreferredLanguage(index: number): boolean
 
 **替代接口：** [removePreferredLanguage](arkts-localization-i18n-system-c-sys.md#removepreferredlanguage)
 
-**需要权限：** ohos.permission.UPDATE_CONFIGURATION
+**需要权限：** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-i18n-export function removePreferredLanguage(index: int): boolean--><!--Device-i18n-export function removePreferredLanguage(index: int): boolean-End-->
 

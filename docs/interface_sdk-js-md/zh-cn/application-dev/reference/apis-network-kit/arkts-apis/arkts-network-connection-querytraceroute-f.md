@@ -20,7 +20,7 @@ function queryTraceRoute(destination: string, option?: TraceRouteOptions): Promi
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.INTERNET and ohos.permission.ACCESS_NET_TRACE_INFO and ohos.permission.LOCATION and ohos.permission.APPROXIMATELY_LOCATION
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet) and [ohos.permission.ACCESS_NET_TRACE_INFO](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_net_trace_info) and [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

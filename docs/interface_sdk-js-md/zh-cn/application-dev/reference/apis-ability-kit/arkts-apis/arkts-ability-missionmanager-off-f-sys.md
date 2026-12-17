@@ -16,7 +16,7 @@ function off(type: 'mission', listenerId: number, callback: AsyncCallback<void>)
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_MISSIONS
+**需要权限：** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function off(type: 'mission', listenerId: long, callback: AsyncCallback<void>): void--><!--Device-missionManager-function off(type: 'mission', listenerId: long, callback: AsyncCallback<void>): void-End-->
 
@@ -38,7 +38,7 @@ function off(type: 'mission', listenerId: number, callback: AsyncCallback<void>)
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16300002](../errorcode-ability.md#16300002-指定的任务监听器不存在) | The specified mission listener does not exist. |
 
 <!--Del-->
@@ -142,7 +142,7 @@ function off(type: 'mission', listenerId: number): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_MISSIONS
+**需要权限：** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function off(type: 'mission', listenerId: long): Promise<void>--><!--Device-missionManager-function off(type: 'mission', listenerId: long): Promise<void>-End-->
 
@@ -169,7 +169,7 @@ function off(type: 'mission', listenerId: number): Promise<void>
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16300002](../errorcode-ability.md#16300002-指定的任务监听器不存在) | The specified mission listener does not exist. |
 
 <!--Del-->
@@ -271,7 +271,7 @@ function off(type: 'missionEvent', listenerId: number, callback: AsyncCallback<v
 
 **替代接口：** off(type: 'mission', listenerId: number, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.MANAGE_MISSIONS
+**需要权限：** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function off(type: 'missionEvent', listenerId: long, callback: AsyncCallback<void>): void--><!--Device-missionManager-function off(type: 'missionEvent', listenerId: long, callback: AsyncCallback<void>): void-End-->
 
@@ -293,7 +293,7 @@ function off(type: 'missionEvent', listenerId: number, callback: AsyncCallback<v
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not system application. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16300002](../errorcode-ability.md#16300002-指定的任务监听器不存在) | The specified mission listener does not exist. |
 
 <!--Del-->
@@ -398,7 +398,7 @@ function off(type: 'missionEvent', listenerId: number): Promise<void>
 
 **替代接口：** off(type: 'mission', listenerId: number)
 
-**需要权限：** ohos.permission.MANAGE_MISSIONS
+**需要权限：** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function off(type: 'missionEvent', listenerId: long): Promise<void>--><!--Device-missionManager-function off(type: 'missionEvent', listenerId: long): Promise<void>-End-->
 
@@ -425,7 +425,7 @@ function off(type: 'missionEvent', listenerId: number): Promise<void>
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not system application. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16300002](../errorcode-ability.md#16300002-指定的任务监听器不存在) | The specified mission listener does not exist. |
 
 <!--Del-->

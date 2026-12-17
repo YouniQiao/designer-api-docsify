@@ -16,7 +16,7 @@ function applyQuickFix(hapModuleQuickFixFiles: Array<string>, callback: AsyncCal
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.INSTALL_BUNDLE
+**需要权限：** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle)
 
 <!--Device-quickFixManager-function applyQuickFix(hapModuleQuickFixFiles: Array<string>, callback: AsyncCallback<void>): void--><!--Device-quickFixManager-function applyQuickFix(hapModuleQuickFixFiles: Array<string>, callback: AsyncCallback<void>): void-End-->
 
@@ -37,7 +37,7 @@ function applyQuickFix(hapModuleQuickFixFiles: Array<string>, callback: AsyncCal
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not system application. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [18500002](../errorcode-ability.md#18500002-指定的补丁包无效) | Invalid patch package. |
 | [18500008](../errorcode-ability.md#18500008-快速修复内部错误) | Internal error. |
 
@@ -74,7 +74,7 @@ function applyQuickFix(hapModuleQuickFixFiles: Array<string>): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.INSTALL_BUNDLE
+**需要权限：** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle)
 
 <!--Device-quickFixManager-function applyQuickFix(hapModuleQuickFixFiles: Array<string>): Promise<void>--><!--Device-quickFixManager-function applyQuickFix(hapModuleQuickFixFiles: Array<string>): Promise<void>-End-->
 
@@ -100,7 +100,7 @@ function applyQuickFix(hapModuleQuickFixFiles: Array<string>): Promise<void>
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not system application. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [18500002](../errorcode-ability.md#18500002-指定的补丁包无效) | Invalid patch package. |
 | [18500008](../errorcode-ability.md#18500008-快速修复内部错误) | Internal error. |
 

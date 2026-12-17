@@ -16,7 +16,7 @@ function off(type: 'printerStateChange', callback?: Callback<boolean>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_PRINT_JOB
+**需要权限：** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job)
 
 <!--Device-print-function off(type: 'printerStateChange', callback?: Callback<boolean>): void--><!--Device-print-function off(type: 'printerStateChange', callback?: Callback<boolean>): void-End-->
 
@@ -63,7 +63,7 @@ function off(type: 'jobStateChange', callback?: Callback<boolean>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_PRINT_JOB
+**需要权限：** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job)
 
 <!--Device-print-function off(type: 'jobStateChange', callback?: Callback<boolean>): void--><!--Device-print-function off(type: 'jobStateChange', callback?: Callback<boolean>): void-End-->
 
@@ -110,7 +110,7 @@ function off(type: 'extInfoChange', callback?: Callback<boolean>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_PRINT_JOB
+**需要权限：** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job)
 
 <!--Device-print-function off(type: 'extInfoChange', callback?: Callback<boolean>): void--><!--Device-print-function off(type: 'extInfoChange', callback?: Callback<boolean>): void-End-->
 

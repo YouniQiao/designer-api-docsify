@@ -16,7 +16,7 @@ Downloads an MMS message. This API uses an asynchronous callback to return the r
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.RECEIVE_MMS
+**Required permissions:** [ohos.permission.RECEIVE_MMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_mms)
 
 <!--Device-sms-function downloadMms(context: Context, mmsParams: MmsParams, callback: AsyncCallback<void>): void--><!--Device-sms-function downloadMms(context: Context, mmsParams: MmsParams, callback: AsyncCallback<void>): void-End-->
 
@@ -140,7 +140,7 @@ Downloads an MMS message. This API uses a promise to return the result.
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.RECEIVE_MMS
+**Required permissions:** [ohos.permission.RECEIVE_MMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_mms)
 
 <!--Device-sms-function downloadMms(context: Context, mmsParams: MmsParams): Promise<void>--><!--Device-sms-function downloadMms(context: Context, mmsParams: MmsParams): Promise<void>-End-->
 

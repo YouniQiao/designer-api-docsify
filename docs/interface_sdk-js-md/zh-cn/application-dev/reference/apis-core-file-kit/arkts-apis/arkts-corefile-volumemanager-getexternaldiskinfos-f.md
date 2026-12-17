@@ -16,7 +16,7 @@ function getExternalDiskInfos(): Promise<Array<ExternalDiskInfo>>
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.GET_STORAGE_VOLUME_INFO
+**需要权限：** [ohos.permission.GET_STORAGE_VOLUME_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_storage_volume_info)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

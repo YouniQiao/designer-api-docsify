@@ -16,7 +16,7 @@ function unregisterShutdownCallback(callback?: Callback<void>): void
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.REBOOT
+**需要权限：** [ohos.permission.REBOOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionreboot)
 
 <!--Device-power-function unregisterShutdownCallback(callback?: Callback<void>): void--><!--Device-power-function unregisterShutdownCallback(callback?: Callback<void>): void-End-->
 

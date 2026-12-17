@@ -16,7 +16,7 @@ Sends an MMS message. This API uses an asynchronous callback to return the resul
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.SEND_MESSAGES
+**Required permissions:** [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 <!--Device-sms-function sendMms(context: Context, mmsParams: MmsParams, callback: AsyncCallback<void>): void--><!--Device-sms-function sendMms(context: Context, mmsParams: MmsParams, callback: AsyncCallback<void>): void-End-->
 
@@ -134,7 +134,7 @@ Sends an MMS message. This API uses a promise to return the result.
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.SEND_MESSAGES
+**Required permissions:** [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 <!--Device-sms-function sendMms(context: Context, mmsParams: MmsParams): Promise<void>--><!--Device-sms-function sendMms(context: Context, mmsParams: MmsParams): Promise<void>-End-->
 

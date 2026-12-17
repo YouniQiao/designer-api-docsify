@@ -26,7 +26,7 @@ Obtains information about all TCP and UDP ports currently listened by the system
 
 **Since:** 24
 
-**Required permissions:** ohos.permission.GET_IP_MAC_INFO
+**Required permissions:** [ohos.permission.GET_IP_MAC_INFO](../../../security/AccessToken/restricted-permissions.md#ohospermissionget_ip_mac_info)
 
 **Model restriction:** This API can be used only in the stage model.
 

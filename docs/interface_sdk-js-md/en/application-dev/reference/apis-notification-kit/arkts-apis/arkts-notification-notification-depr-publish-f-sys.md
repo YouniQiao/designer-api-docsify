@@ -20,7 +20,7 @@ Publishes a notification to a specified user. This API uses an asynchronous call
 
 **Substitutes:** [publish](arkts-notification-notificationmanager-publish-f.md)(request: NotificationRequest, userId: number, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function publish(request: NotificationRequest, userId: number, callback: AsyncCallback<void>): void--><!--Device-notification-function publish(request: NotificationRequest, userId: number, callback: AsyncCallback<void>): void-End-->
 
@@ -85,7 +85,7 @@ Publishes a notification to a specified user. This API uses a promise to return 
 
 **Substitutes:** [publish](arkts-notification-notificationmanager-publish-f.md)(request: NotificationRequest, userId: number)
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function publish(request: NotificationRequest, userId: number): Promise<void>--><!--Device-notification-function publish(request: NotificationRequest, userId: number): Promise<void>-End-->
 

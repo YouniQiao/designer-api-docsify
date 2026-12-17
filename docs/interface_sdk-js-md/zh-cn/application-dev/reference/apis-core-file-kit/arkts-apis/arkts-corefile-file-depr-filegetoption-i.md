@@ -48,6 +48,13 @@ fail?: (data: string, code: number) => void
 
 **类型：** (data: string, code: number) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | string | 是 |  |
+| code | number | 是 |  |
+
 **起始版本：** 3
 
 **废弃版本：** 10
@@ -83,6 +90,12 @@ success?: (file: FileResponse) => void
 接口调用成功的回调函数。 返回[FileResponse](arkts-corefile-file-depr-fileresponse-i.md)。
 
 **类型：** (file: FileResponse) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| file | [FileResponse](arkts-corefile-file-depr-fileresponse-i.md) | 是 |  |
 
 **起始版本：** 3
 

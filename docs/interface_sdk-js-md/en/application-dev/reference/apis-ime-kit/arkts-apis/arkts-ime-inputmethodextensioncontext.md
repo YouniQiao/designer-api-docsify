@@ -1,8 +1,14 @@
 # @ohos.InputMethodExtensionContext(InputMethodExtensionContext)
 
+## Modules to Import
+
+```TypeScript
+import { InputMethodExtensionContext } from '@kit.IMEKit';
+```
+
 ## Usage
 
-<br><br>Before using the **InputMethodExtensionContext** module, you must define a child class that inherits from  
+<br><br>Before using the **InputMethodExtensionContext** module, you must define a child class that inherits from 
  **InputMethodExtensionAbility**.<br><br>```ts
  <br>import { InputMethodExtensionAbility, InputMethodExtensionContext } from '@kit.IMEKit';
  <br>import { Want } from '@kit.AbilityKit';
@@ -12,12 +18,6 @@
  <br> }
  <br>}
  <br>```
-
-## Modules to Import
-
-```TypeScript
-import { InputMethodExtensionContext } from '@kit.IMEKit';
-```
 
 ## Summary
 

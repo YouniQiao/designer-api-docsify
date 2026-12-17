@@ -16,7 +16,7 @@ Import the VCard file into the contact database. Applies to scenarios such as im
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.WRITE_CONTACTS and ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts) and [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-vcard-function importVCard(context: Context, filePath: string, accountId: int, callback: AsyncCallback<void>): void--><!--Device-vcard-function importVCard(context: Context, filePath: string, accountId: int, callback: AsyncCallback<void>): void-End-->
 
@@ -36,7 +36,7 @@ Import the VCard file into the contact database. Applies to scenarios such as im
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [8300001](../errorcode-telephony.md#8300001-input-parameter-value-out-of-range) | Invalid parameter value. |
 | [8300003](../errorcode-telephony.md#8300003-system-internal-error) | System internal error. |
 | [8300999](../errorcode-telephony.md#8300999-internal-error) | Unknown error. |
@@ -71,7 +71,7 @@ Import the VCard file into the contact database. Applies to scenarios such as im
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.WRITE_CONTACTS and ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts) and [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-vcard-function importVCard(context: Context, filePath: string, accountId?: int): Promise<void>--><!--Device-vcard-function importVCard(context: Context, filePath: string, accountId?: int): Promise<void>-End-->
 
@@ -96,7 +96,7 @@ Import the VCard file into the contact database. Applies to scenarios such as im
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [8300001](../errorcode-telephony.md#8300001-input-parameter-value-out-of-range) | Invalid parameter value. |
 | [8300003](../errorcode-telephony.md#8300003-system-internal-error) | System internal error. |
 | [8300999](../errorcode-telephony.md#8300999-internal-error) | Unknown error. |
@@ -133,7 +133,7 @@ Import the VCard file into the contact database. Applies to scenarios such as im
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.WRITE_CONTACTS and ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts) and [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-vcard-function importVCard(context: Context, filePath: string, callback: AsyncCallback<void>): void--><!--Device-vcard-function importVCard(context: Context, filePath: string, callback: AsyncCallback<void>): void-End-->
 
@@ -152,7 +152,7 @@ Import the VCard file into the contact database. Applies to scenarios such as im
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [8300001](../errorcode-telephony.md#8300001-input-parameter-value-out-of-range) | Invalid parameter value. |
 | [8300003](../errorcode-telephony.md#8300003-system-internal-error) | System internal error. |
 | [8300999](../errorcode-telephony.md#8300999-internal-error) | Unknown error. |

@@ -31,7 +31,7 @@ import { media } from '@kit.MediaKit';
 addWatermark(watermark: image.PixelMap, config: WatermarkConfiguration): Promise<number>
 ```
 
-Adds a custom watermark to a video. This method is applicable to scenarios where watermarks such as brand logos, copyright information, or timestamps need to be embedded into videos. This API uses a promise to return the result.<br>  
+Adds a custom watermark to a video. This method is applicable to scenarios where watermarks such as brand logos, copyright information, or timestamps need to be embedded into videos. This API uses a promise to return the result.<br> 
 > **NOTE:** 
 > - A maximum of five watermarks can be added to an application.
 > - This API must be called before [prepare](#prepare-2).
@@ -937,7 +937,7 @@ Prepares for recording. This method can be used to set audio and video recording
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MICROPHONE
+**Required permissions:** [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 <!--Device-AVRecorder-prepare(config: AVRecorderConfig, callback: AsyncCallback<void>): void--><!--Device-AVRecorder-prepare(config: AVRecorderConfig, callback: AsyncCallback<void>): void-End-->
 
@@ -1008,7 +1008,7 @@ Prepares for recording. This method can be used to set audio and video recording
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MICROPHONE
+**Required permissions:** [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 

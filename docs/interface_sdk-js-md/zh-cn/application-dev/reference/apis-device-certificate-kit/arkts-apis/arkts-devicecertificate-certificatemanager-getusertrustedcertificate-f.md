@@ -16,7 +16,7 @@ function getUserTrustedCertificate(certUri: string): Promise<CMResult>
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.ACCESS_CERT_MANAGER
+**需要权限：** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager)
 
 <!--Device-certificateManager-function getUserTrustedCertificate(certUri: string): Promise<CMResult>--><!--Device-certificateManager-function getUserTrustedCertificate(certUri: string): Promise<CMResult>-End-->
 

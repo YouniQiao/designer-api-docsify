@@ -14,6 +14,12 @@
  > universal events may fail to take effect or behave as intended. For this reason, avoid using universal attributes
  > and events with the **GridObjectSortComponent** component.
 
+## Modules to Import
+
+```TypeScript
+import { GridObjectSortComponentType, GridObjectSortComponentItem, GridObjectSortComponentOptions, GridObjectSortComponent } from '@kit.ArkUI';
+```
+
 ## Child Components
 
 Not supported
@@ -21,12 +27,6 @@ Not supported
 ## Events
 
 The [universal events](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md) are not supported.
-
-## Modules to Import
-
-```TypeScript
-import { GridObjectSortComponentType, GridObjectSortComponentItem, GridObjectSortComponentOptions, GridObjectSortComponent } from '@kit.ArkUI';
-```
 
 ## Summary
 

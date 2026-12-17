@@ -16,7 +16,7 @@ Obtains the added scanners. This is a system API. This API can be used to query 
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.MANAGE_PRINT_JOB
+**Required permissions:** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job)
 
 <!--Device-scan-function getAddedScanners(): Promise<ScannerDevice[]>--><!--Device-scan-function getAddedScanners(): Promise<ScannerDevice[]>-End-->
 

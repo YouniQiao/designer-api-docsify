@@ -14,15 +14,15 @@ A dialog is a modal window that temporarily displays information that requires u
  > intended. For this reason,
  > avoid using universal attributes and events with the **Dialog** component.
 
-## Child Components
-
-Not supported
-
 ## Modules to Import
 
 ```TypeScript
 import { AlertDialog, ButtonOptions, ConfirmDialog, LoadingDialog, SelectDialog, TipsDialog, CustomContentDialog, PopoverDialog, PopoverOptions } from '@kit.ArkUI';
 ```
+
+## Child Components
+
+Not supported
 
 ## Summary
 

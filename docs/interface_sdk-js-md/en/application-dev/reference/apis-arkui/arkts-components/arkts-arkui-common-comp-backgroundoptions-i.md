@@ -20,8 +20,6 @@ align?: Alignment
 
 Set the alignment of the custom background and component.
 
-Anonymous Object Rectification.
-
 **Type:** [Alignment](../arkts-apis/arkts-arkui-alignment-e.md)
 
 **Default:** 

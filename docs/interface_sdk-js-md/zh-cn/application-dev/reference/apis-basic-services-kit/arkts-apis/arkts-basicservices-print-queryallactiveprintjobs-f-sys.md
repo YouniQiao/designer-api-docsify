@@ -16,7 +16,7 @@ function queryAllActivePrintJobs(): Promise<PrintJob[]>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.MANAGE_PRINT_JOB
+**需要权限：** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job)
 
 <!--Device-print-function queryAllActivePrintJobs(): Promise<PrintJob[]>--><!--Device-print-function queryAllActivePrintJobs(): Promise<PrintJob[]>-End-->
 

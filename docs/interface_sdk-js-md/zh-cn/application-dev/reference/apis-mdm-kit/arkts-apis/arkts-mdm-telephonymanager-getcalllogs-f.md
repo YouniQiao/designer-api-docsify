@@ -16,7 +16,7 @@ function getCallLogs(queryConfig: TelephonyQueryConfig): Promise<Array<CallLogIn
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.ENTERPRISE_READ_CALL_LOG
+**需要权限：** [ohos.permission.ENTERPRISE_READ_CALL_LOG](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_read_call_log)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

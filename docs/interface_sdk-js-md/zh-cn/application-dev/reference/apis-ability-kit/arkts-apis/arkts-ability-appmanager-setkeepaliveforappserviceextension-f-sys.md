@@ -20,7 +20,7 @@ function setKeepAliveForAppServiceExtension(bundleName: string, enabled: boolean
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.MANAGE_APP_KEEP_ALIVE
+**需要权限：** [ohos.permission.MANAGE_APP_KEEP_ALIVE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_app_keep_alive)
 
 <!--Device-appManager-function setKeepAliveForAppServiceExtension(bundleName: string, enabled: boolean): Promise<void>--><!--Device-appManager-function setKeepAliveForAppServiceExtension(bundleName: string, enabled: boolean): Promise<void>-End-->
 

@@ -17,7 +17,7 @@ Filters the application list by device mode distribution policies. This API uses
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.SWITCH_MULTI_MODE_BUNDLE
+**Required permissions:** [ohos.permission.SWITCH_MULTI_MODE_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionswitch_multi_mode_bundle)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -16,7 +16,7 @@ function exit(): Promise<void>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.PRINT
+**需要权限：** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-scan-function exit(): Promise<void>--><!--Device-scan-function exit(): Promise<void>-End-->
 

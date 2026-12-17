@@ -16,7 +16,7 @@ Unregisters the NFC field strength state events.
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 <!--Device-connectedTag-function off(type: 'notify', callback?:Callback<number>): void--><!--Device-connectedTag-function off(type: 'notify', callback?:Callback<number>): void-End-->
 

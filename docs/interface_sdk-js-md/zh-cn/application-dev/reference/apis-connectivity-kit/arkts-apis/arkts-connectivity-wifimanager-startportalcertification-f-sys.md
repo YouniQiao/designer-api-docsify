@@ -16,7 +16,7 @@ function startPortalCertification(): void
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.SET_WIFI_INFO and ohos.permission.MANAGE_WIFI_CONNECTION
+**需要权限：** [ohos.permission.SET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_wifi_info) and [ohos.permission.MANAGE_WIFI_CONNECTION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_connection)
 
 <!--Device-wifiManager-function startPortalCertification(): void--><!--Device-wifiManager-function startPortalCertification(): void-End-->
 

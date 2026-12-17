@@ -16,7 +16,7 @@ Obtains the transmitted data size of the shared network. This API uses an asynch
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.CONNECTIVITY_INTERNAL
+**Required permissions:** [ohos.permission.CONNECTIVITY_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnectivity_internal)
 
 <!--Device-sharing-function getStatsTxBytes(callback: AsyncCallback<int>): void--><!--Device-sharing-function getStatsTxBytes(callback: AsyncCallback<int>): void-End-->
 
@@ -66,7 +66,7 @@ Obtains the volume of mobile data traffic sent via network sharing. This API use
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.CONNECTIVITY_INTERNAL
+**Required permissions:** [ohos.permission.CONNECTIVITY_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnectivity_internal)
 
 <!--Device-sharing-function getStatsTxBytes(): Promise<int>--><!--Device-sharing-function getStatsTxBytes(): Promise<int>-End-->
 

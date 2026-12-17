@@ -20,9 +20,9 @@ CERT_REVOCATION_CHECK_ALL_CERT = 3
 
 Revocation status check of all certificates.
 
-- If this flag is set, revocation check is performed on all certificates in the certificate chain  
-(skips self-signed certificates);  
-- If this flag is not set, only the end-entity certificate (the first certificate in the certificate chain) is  
+- If this flag is set, revocation check is performed on all certificates in the certificate chain 
+(skips self-signed certificates); 
+- If this flag is not set, only the end-entity certificate (the first certificate in the certificate chain) is 
 checked.
 
 **Since:** 26.0.0
@@ -87,9 +87,9 @@ CERT_REVOCATION_PREFER_OCSP = 0
 
 OCSP check (preferred). This flag takes effect only when both **CERT_REVOCATION_CRL_CHECK** and **CERT_REVOCATION_OCSP_CHECK** are set.
 
-- After this flag is set, the OCSP check is performed first, and the CRL check is performed if no OCSP response  
-is found or a timeout occurs;  
-- If this flag is not set, the CRL check is performed first, and the OCSP check is performed if no CRL is found  
+- After this flag is set, the OCSP check is performed first, and the CRL check is performed if no OCSP response 
+is found or a timeout occurs; 
+- If this flag is not set, the CRL check is performed first, and the OCSP check is performed if no CRL is found 
 or a timeout occurs.
 
 **Since:** 26.0.0

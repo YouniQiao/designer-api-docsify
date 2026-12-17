@@ -22,7 +22,7 @@ The **Image** component is usually used to display images in applications. It su
 > event. If the value of **ratios** is greater than 0, the component is visible.
 > 
 > - For details about how to resolve white block issues during image loading, see [Solution to White Image Blocks](https://developer.huawei.com/consumer/en/doc/best-practices/bpta-image-white-lump-solution).For details about how to address slow image loading, see [Optimizing Preset Image Loading](https://developer.huawei.com/consumer/en/doc/best-practices/bpta-texture-> compression-improve-performance#section91526132216).
-> 
+>
 
 **Inheritance/Implementation:** ImageAttribute extends CommonMethod&lt;ImageAttribute&gt;
 
@@ -422,7 +422,7 @@ This attribute does not take effect when the parameter type of the component is 
 fillColor(color: ResourceColor | ColorContent | ColorMetrics)
 ```
 
-Fill color to be superimposed on the image. This attribute applies only to SVG images. Once set, the fill color will replace the fill colors of all drawable elements within the SVG image. To set the fill color for a PNG image, use [colorFilter](#colorfilter). To reset the fill color, pass a value of the [ColorContent](arkts-arkui-image-comp-colorcontent-c.md) type. You can set P3 color gamut values by passing in the ColorMetrics type. <!--Del-->Since API version 24, BT.2020 color gamut values are also supported. <!--DelEnd-->This allows for richer color reproduction on devices that support wide color gamut.
+Fill color to be superimposed on the image. This attribute applies only to SVG images. Once set, the fill color will replace the fill colors of all drawable elements within the SVG image. To set the fill color for a PNG image, use [colorFilter](#colorfilter). To reset the fill color, pass a value of the [ColorContent](arkts-arkui-image-comp-colorcontent-c.md) type. You can set P3 color gamut values by passing in the [ColorMetrics](../arkts-apis/arkts-arkui-graphics-colormetrics-c.md) type. <!--Del-->Since API version 24, BT.2020 color gamut values are also supported. <!--DelEnd-->This allows for richer color reproduction on devices that support wide color gamut.
 
 This attribute does not take effect when the parameter type of the component is [AnimatedDrawableDescriptor](../arkts-apis/arkts-arkui-arkui-drawabledescriptor-animateddrawabledescriptor-c.md).
 

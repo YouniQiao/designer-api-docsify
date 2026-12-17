@@ -16,7 +16,7 @@ function off(type: 'enabledAccessibilityExtensionListChange', callback?: Callbac
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.READ_ACCESSIBILITY_CONFIG
+**需要权限：** [ohos.permission.READ_ACCESSIBILITY_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionread_accessibility_config)
 
 <!--Device-config-function off(type: 'enabledAccessibilityExtensionListChange', callback?: Callback<void>): void--><!--Device-config-function off(type: 'enabledAccessibilityExtensionListChange', callback?: Callback<void>): void-End-->
 
@@ -37,7 +37,7 @@ function off(type: 'enabledAccessibilityExtensionListChange', callback?: Callbac
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 
 <!--Del-->
 **示例**
@@ -65,7 +65,7 @@ function off(type: 'installedAccessibilityListChange', callback?: Callback<void>
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.READ_ACCESSIBILITY_CONFIG
+**需要权限：** [ohos.permission.READ_ACCESSIBILITY_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionread_accessibility_config)
 
 <!--Device-config-function off(type: 'installedAccessibilityListChange', callback?: Callback<void>): void--><!--Device-config-function off(type: 'installedAccessibilityListChange', callback?: Callback<void>): void-End-->
 
@@ -86,7 +86,7 @@ function off(type: 'installedAccessibilityListChange', callback?: Callback<void>
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 
 <!--Del-->
 **示例**

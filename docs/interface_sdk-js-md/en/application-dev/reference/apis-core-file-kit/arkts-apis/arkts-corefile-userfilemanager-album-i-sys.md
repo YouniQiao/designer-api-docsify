@@ -40,7 +40,7 @@ Adds image and video assets to an album. Before the operation, ensure that the i
 
 **Substitutes:** [addAssets](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-mediaalbumchangerequest-c.md#addassets)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-Album-addPhotoAssets(assets: Array<FileAsset>, callback: AsyncCallback<void>): void--><!--Device-Album-addPhotoAssets(assets: Array<FileAsset>, callback: AsyncCallback<void>): void-End-->
 
@@ -110,7 +110,7 @@ Adds image and video assets to an album. Before the operation, ensure that the i
 
 **Substitutes:** [addAssets](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-mediaalbumchangerequest-c.md#addassets)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-Album-addPhotoAssets(assets: Array<FileAsset>): Promise<void>--><!--Device-Album-addPhotoAssets(assets: Array<FileAsset>): Promise<void>-End-->
 
@@ -184,7 +184,7 @@ Commits the modification on the album attributes to the database. This API uses 
 
 **Substitutes:** [commitModify](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-album-i.md#commitmodify)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-Album-commitModify(callback: AsyncCallback<void>): void--><!--Device-Album-commitModify(callback: AsyncCallback<void>): void-End-->
 
@@ -241,7 +241,7 @@ Commits the modification on the album attributes to the database. This API uses 
 
 **Substitutes:** [commitModify](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-album-i.md#commitmodify)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-Album-commitModify(): Promise<void>--><!--Device-Album-commitModify(): Promise<void>-End-->
 
@@ -306,7 +306,7 @@ Deletes image or video assets from the recycle bin. Before the operation, ensure
 
 **Substitutes:** [deleteAssets](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-mediaalbumchangerequest-c-sys.md#deleteassets)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-Album-deletePhotoAssets(assets: Array<FileAsset>, callback: AsyncCallback<void>): void--><!--Device-Album-deletePhotoAssets(assets: Array<FileAsset>, callback: AsyncCallback<void>): void-End-->
 
@@ -381,7 +381,7 @@ Deletes image or video assets from the recycle bin. Before the operation, ensure
 
 **Substitutes:** [deleteAssets](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-mediaalbumchangerequest-c-sys.md#deleteassets)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-Album-deletePhotoAssets(assets: Array<FileAsset>): Promise<void>--><!--Device-Album-deletePhotoAssets(assets: Array<FileAsset>): Promise<void>-End-->
 
@@ -455,7 +455,7 @@ Recovers image or video assets from the recycle bin. Before the operation, ensur
 
 **Substitutes:** [recoverAssets](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-album-i-sys.md#recoverassets)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-Album-recoverPhotoAssets(assets: Array<FileAsset>, callback: AsyncCallback<void>): void--><!--Device-Album-recoverPhotoAssets(assets: Array<FileAsset>, callback: AsyncCallback<void>): void-End-->
 
@@ -525,7 +525,7 @@ Recovers image or video assets from the recycle bin. Before the operation, ensur
 
 **Substitutes:** [recoverAssets](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-album-i-sys.md#recoverassets)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-Album-recoverPhotoAssets(assets: Array<FileAsset>): Promise<void>--><!--Device-Album-recoverPhotoAssets(assets: Array<FileAsset>): Promise<void>-End-->
 
@@ -599,7 +599,7 @@ Removes image and video assets from an album. The album and file resources must 
 
 **Substitutes:** [removeAssets](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-mediaalbumchangerequest-c.md#removeassets)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-Album-removePhotoAssets(assets: Array<FileAsset>, callback: AsyncCallback<void>): void--><!--Device-Album-removePhotoAssets(assets: Array<FileAsset>, callback: AsyncCallback<void>): void-End-->
 
@@ -669,7 +669,7 @@ Removes image and video assets from an album. The album and file resources must 
 
 **Substitutes:** [removeAssets](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-mediaalbumchangerequest-c.md#removeassets)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-Album-removePhotoAssets(assets: Array<FileAsset>): Promise<void>--><!--Device-Album-removePhotoAssets(assets: Array<FileAsset>): Promise<void>-End-->
 

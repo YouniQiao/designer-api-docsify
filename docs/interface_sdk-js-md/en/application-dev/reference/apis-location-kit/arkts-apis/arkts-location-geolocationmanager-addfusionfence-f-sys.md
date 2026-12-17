@@ -16,7 +16,7 @@ Add a fusion fence.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 **Model restriction:** This API can be used only in the stage model.
 

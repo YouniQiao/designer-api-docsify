@@ -16,7 +16,7 @@ function offReadingScreenPermissionListener(callback?: Callback<ReadingScreenPer
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.GET_SCREEN_CONTENT
+**需要权限：** [ohos.permission.GET_SCREEN_CONTENT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_screen_content)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

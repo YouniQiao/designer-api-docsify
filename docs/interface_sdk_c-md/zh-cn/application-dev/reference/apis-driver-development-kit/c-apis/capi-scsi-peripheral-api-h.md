@@ -104,6 +104,8 @@ int32_t OH_ScsiPeripheral_Open(uint64_t deviceId, uint8_t interfaceIndex, ScsiPe
 
 **起始版本：** 18
 
+**资源释放：** [OH_ScsiPeripheral_Close()](#oh_scsiperipheral_close)
+
 **参数：**
 
 | 参数项 | 描述 |
@@ -421,6 +423,8 @@ int32_t OH_ScsiPeripheral_CreateDeviceMemMap(ScsiPeripheral_Device *dev, size_t 
 **系统能力：** SystemCapability.Driver.SCSI.Extension
 
 **起始版本：** 18
+
+**资源释放：** [OH_ScsiPeripheral_DestroyDeviceMemMap()](#oh_scsiperipheral_destroydevicememmap)
 
 **参数：**
 

@@ -16,7 +16,7 @@ function setGeofenceEnabled(enabled: boolean): Promise<void>
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notificationManager-function setGeofenceEnabled(enabled: boolean): Promise<void>--><!--Device-notificationManager-function setGeofenceEnabled(enabled: boolean): Promise<void>-End-->
 

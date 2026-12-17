@@ -16,7 +16,7 @@ function getCallTransferInfo(type: CallTransferType, number: string): Promise<Ca
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.GET_CALL_TRANSFER_INFO
+**需要权限：** [ohos.permission.GET_CALL_TRANSFER_INFO](../../../security/AccessToken/restricted-permissions.md#ohospermissionget_call_transfer_info)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 

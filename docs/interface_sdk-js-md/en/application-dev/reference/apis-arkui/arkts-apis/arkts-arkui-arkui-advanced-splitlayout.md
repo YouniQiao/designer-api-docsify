@@ -13,15 +13,15 @@ The **SplitLayout** component provides common page layout styles, mainly used to
  > \_\_Common\_\_ node and attach the universal attributes or universal events to \_\_Common\_\_ instead of directly
  > applying them to **SplitLayout** itself, causing the configured attributes or events to not take effect.
 
-## Child Components
-
-None
-
 ## Modules to Import
 
 ```TypeScript
 import { SplitLayout } from '@kit.ArkUI';
 ```
+
+## Child Components
+
+None
 
 ## Summary
 

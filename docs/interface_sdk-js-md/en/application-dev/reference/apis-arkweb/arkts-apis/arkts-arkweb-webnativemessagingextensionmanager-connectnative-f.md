@@ -16,7 +16,7 @@ Connects the current ability to the specified web native message extension abili
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.WEB_NATIVE_MESSAGING
+**Required permissions:** [ohos.permission.WEB_NATIVE_MESSAGING](../../../security/AccessToken/restricted-permissions.md#ohospermissionweb_native_messaging)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -16,7 +16,7 @@ function getRunningFormInfos(callback: AsyncCallback<Array<formInfo.RunningFormI
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.OBSERVE_FORM_RUNNING
+**需要权限：** [ohos.permission.OBSERVE_FORM_RUNNING](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionobserve_form_running)
 
 <!--Device-formObserver-function getRunningFormInfos(callback: AsyncCallback<Array<formInfo.RunningFormInfo>>, hostBundleName?: string): void--><!--Device-formObserver-function getRunningFormInfos(callback: AsyncCallback<Array<formInfo.RunningFormInfo>>, hostBundleName?: string): void-End-->
 
@@ -37,7 +37,7 @@ function getRunningFormInfos(callback: AsyncCallback<Array<formInfo.RunningFormI
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permissions denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16500050](../errorcode-form.md#16500050-进程间通信失败) | IPC connection error. |
 | [16500060](../errorcode-form.md#16500060-连接服务失败) | Service connection error. |
 
@@ -80,7 +80,7 @@ function getRunningFormInfos(
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.OBSERVE_FORM_RUNNING
+**需要权限：** [ohos.permission.OBSERVE_FORM_RUNNING](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionobserve_form_running)
 
 <!--Device-formObserver-function getRunningFormInfos(    callback: AsyncCallback<Array<formInfo.RunningFormInfo>>,    isUnusedIncluded: boolean,    hostBundleName?: string  ): void--><!--Device-formObserver-function getRunningFormInfos(    callback: AsyncCallback<Array<formInfo.RunningFormInfo>>,    isUnusedIncluded: boolean,    hostBundleName?: string  ): void-End-->
 
@@ -102,7 +102,7 @@ function getRunningFormInfos(
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permissions denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16500050](../errorcode-form.md#16500050-进程间通信失败) | IPC connection error. |
 | [16500060](../errorcode-form.md#16500060-连接服务失败) | Service connection error. |
 
@@ -141,7 +141,7 @@ function getRunningFormInfos(hostBundleName?: string): Promise<Array<formInfo.Ru
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.OBSERVE_FORM_RUNNING
+**需要权限：** [ohos.permission.OBSERVE_FORM_RUNNING](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionobserve_form_running)
 
 <!--Device-formObserver-function getRunningFormInfos(hostBundleName?: string): Promise<Array<formInfo.RunningFormInfo>>--><!--Device-formObserver-function getRunningFormInfos(hostBundleName?: string): Promise<Array<formInfo.RunningFormInfo>>-End-->
 
@@ -167,7 +167,7 @@ function getRunningFormInfos(hostBundleName?: string): Promise<Array<formInfo.Ru
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permissions denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16500050](../errorcode-form.md#16500050-进程间通信失败) | IPC connection error. |
 | [16500060](../errorcode-form.md#16500060-连接服务失败) | Service connection error. |
 
@@ -205,7 +205,7 @@ function getRunningFormInfos(
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.OBSERVE_FORM_RUNNING
+**需要权限：** [ohos.permission.OBSERVE_FORM_RUNNING](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionobserve_form_running)
 
 <!--Device-formObserver-function getRunningFormInfos(    isUnusedIncluded: boolean,    hostBundleName?: string  ): Promise<Array<formInfo.RunningFormInfo>>--><!--Device-formObserver-function getRunningFormInfos(    isUnusedIncluded: boolean,    hostBundleName?: string  ): Promise<Array<formInfo.RunningFormInfo>>-End-->
 
@@ -232,7 +232,7 @@ function getRunningFormInfos(
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permissions denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16500050](../errorcode-form.md#16500050-进程间通信失败) | IPC connection error. |
 | [16500060](../errorcode-form.md#16500060-连接服务失败) | Service connection error. |
 

@@ -32,7 +32,7 @@ isVideoReady(): Promise<boolean>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-MovingPhoto-isVideoReady(): Promise<boolean>--><!--Device-MovingPhoto-isVideoReady(): Promise<boolean>-End-->
 

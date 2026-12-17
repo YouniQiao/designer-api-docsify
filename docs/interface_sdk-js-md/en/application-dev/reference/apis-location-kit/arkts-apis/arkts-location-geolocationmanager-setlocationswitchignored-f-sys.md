@@ -16,7 +16,7 @@ Set the app locating behavior not controlled by the location switch.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.LOCATION_SWITCH_IGNORED
+**Required permissions:** [ohos.permission.LOCATION_SWITCH_IGNORED](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionlocation_switch_ignored)
 
 <!--Device-geoLocationManager-function setLocationSwitchIgnored(isIgnored: boolean): void--><!--Device-geoLocationManager-function setLocationSwitchIgnored(isIgnored: boolean): void-End-->
 

@@ -20,7 +20,7 @@ Clear up application data by bundle name
 
 **Substitutes:** [clearUpApplicationData](arkts-ability-appmanager-clearupapplicationdata-f-sys.md)
 
-**Required permissions:** ohos.permission.CLEAN_APPLICATION_DATA
+**Required permissions:** [ohos.permission.CLEAN_APPLICATION_DATA](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclean_application_data)
 
 <!--Device-appManager-function clearUpApplicationData(bundleName: string): Promise<void>--><!--Device-appManager-function clearUpApplicationData(bundleName: string): Promise<void>-End-->
 
@@ -74,7 +74,7 @@ Clear up application data by bundle name
 
 **Substitutes:** [clearUpApplicationData](arkts-ability-appmanager-clearupapplicationdata-f-sys.md)
 
-**Required permissions:** ohos.permission.CLEAN_APPLICATION_DATA
+**Required permissions:** [ohos.permission.CLEAN_APPLICATION_DATA](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclean_application_data)
 
 <!--Device-appManager-function clearUpApplicationData(bundleName: string, callback: AsyncCallback<void>)--><!--Device-appManager-function clearUpApplicationData(bundleName: string, callback: AsyncCallback<void>)-End-->
 

@@ -21,8 +21,8 @@ Stops BLE scanning. On API 10 and above, the permission required by this interfa
 **Substitutes:** [stopBLEScan](arkts-connectivity-ble-stopblescan-f.md)
 
 **Required permissions:** 
-- API version 10 and later: ohos.permission.ACCESS_BLUETOOTH
-- API version 9: ohos.permission.DISCOVER_BLUETOOTH
+- API version 10 and later: [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
+- API version 9: [ohos.permission.DISCOVER_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissiondiscover_bluetooth)
 
 <!--Device-BLE-function stopBLEScan(): void--><!--Device-BLE-function stopBLEScan(): void-End-->
 

@@ -20,7 +20,7 @@ Sets the APN corresponding to the specified **apnId** as the preferred APN. This
 
 **Since:** 16
 
-**Required permissions:** ohos.permission.MANAGE_APN_SETTING
+**Required permissions:** [ohos.permission.MANAGE_APN_SETTING](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_apn_setting)
 
 <!--Device-data-function setPreferredApn(apnId: int): Promise<boolean>--><!--Device-data-function setPreferredApn(apnId: int): Promise<boolean>-End-->
 

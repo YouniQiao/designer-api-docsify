@@ -18,7 +18,7 @@ Stops the passive ranging broadcast and cleans up associated resources based on 
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 

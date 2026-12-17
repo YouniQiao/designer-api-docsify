@@ -32,7 +32,7 @@ Bundle名称。
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER and ohos.permission.NOTIFICATION_AGENT_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller) and [ohos.permission.NOTIFICATION_AGENT_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_agent_controller)
 
 <!--Device-NotificationCheckInfo-bundleName: string--><!--Device-NotificationCheckInfo-bundleName: string-End-->
 
@@ -52,7 +52,7 @@ contentType: ContentType
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER and ohos.permission.NOTIFICATION_AGENT_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller) and [ohos.permission.NOTIFICATION_AGENT_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_agent_controller)
 
 <!--Device-NotificationCheckInfo-contentType: ContentType--><!--Device-NotificationCheckInfo-contentType: ContentType-End-->
 
@@ -72,7 +72,7 @@ creatorUserId: number
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER and ohos.permission.NOTIFICATION_AGENT_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller) and [ohos.permission.NOTIFICATION_AGENT_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_agent_controller)
 
 <!--Device-NotificationCheckInfo-creatorUserId: int--><!--Device-NotificationCheckInfo-creatorUserId: int-End-->
 
@@ -92,7 +92,7 @@ extraInfos?: Record<string, Object>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER and ohos.permission.NOTIFICATION_AGENT_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller) and [ohos.permission.NOTIFICATION_AGENT_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_agent_controller)
 
 <!--Device-NotificationCheckInfo-extraInfos?: Record<string, Object>--><!--Device-NotificationCheckInfo-extraInfos?: Record<string, Object>-End-->
 
@@ -112,7 +112,7 @@ label?: string
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER and ohos.permission.NOTIFICATION_AGENT_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller) and [ohos.permission.NOTIFICATION_AGENT_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_agent_controller)
 
 <!--Device-NotificationCheckInfo-label?: string--><!--Device-NotificationCheckInfo-label?: string-End-->
 
@@ -132,7 +132,7 @@ notificationId: number
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER and ohos.permission.NOTIFICATION_AGENT_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller) and [ohos.permission.NOTIFICATION_AGENT_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_agent_controller)
 
 <!--Device-NotificationCheckInfo-notificationId: int--><!--Device-NotificationCheckInfo-notificationId: int-End-->
 
@@ -152,7 +152,7 @@ slotType: SlotType
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER and ohos.permission.NOTIFICATION_AGENT_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller) and [ohos.permission.NOTIFICATION_AGENT_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_agent_controller)
 
 <!--Device-NotificationCheckInfo-slotType: SlotType--><!--Device-NotificationCheckInfo-slotType: SlotType-End-->
 

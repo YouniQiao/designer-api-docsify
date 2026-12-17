@@ -16,7 +16,7 @@ Sets whether multiple UIDs are on the trustlist of the sleep firewall. This API 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_NET_STRATEGY
+**Required permissions:** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function setDeviceIdleTrustlist(uids: Array<int>, isAllowed: boolean, callback: AsyncCallback<void>): void--><!--Device-policy-function setDeviceIdleTrustlist(uids: Array<int>, isAllowed: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -67,7 +67,7 @@ Sets whether multiple UIDs are on the trustlist of the sleep firewall. This API 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_NET_STRATEGY
+**Required permissions:** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function setDeviceIdleTrustlist(uids: Array<int>, isAllowed: boolean): Promise<void>--><!--Device-policy-function setDeviceIdleTrustlist(uids: Array<int>, isAllowed: boolean): Promise<void>-End-->
 

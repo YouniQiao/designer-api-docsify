@@ -16,7 +16,7 @@ export function isCleartextPermittedByHostName(hostName: string): boolean
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-networkSecurity-export function isCleartextPermittedByHostName(hostName: string): boolean--><!--Device-networkSecurity-export function isCleartextPermittedByHostName(hostName: string): boolean-End-->
 

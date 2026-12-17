@@ -100,6 +100,12 @@ date：当前显示的日期值。
 
 **类型：** (date: DateData) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| date | [DateData](arkts-arkui-arkui-advanced-counter-datedata-c.md) | 是 |  |
+
 **起始版本：** 11
 
 **模型约束：** 此接口仅可在Stage模型下使用。

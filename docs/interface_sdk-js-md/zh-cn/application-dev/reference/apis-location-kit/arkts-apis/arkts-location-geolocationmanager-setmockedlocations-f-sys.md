@@ -17,7 +17,7 @@ function setMockedLocations(config: LocationMockConfig): void
 **起始版本：** 9
 
 **需要权限：** 
-- API版本20+：ohos.permission.MOCK_LOCATION
+- API版本20+：[ohos.permission.MOCK_LOCATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmock_location)
 - API版本9-19：N/A
 
 <!--Device-geoLocationManager-function setMockedLocations(config: LocationMockConfig): void--><!--Device-geoLocationManager-function setMockedLocations(config: LocationMockConfig): void-End-->

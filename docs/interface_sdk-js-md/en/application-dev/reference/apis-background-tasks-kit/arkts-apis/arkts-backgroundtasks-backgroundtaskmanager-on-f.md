@@ -16,7 +16,7 @@ Subscribes to continuous task cancellation events. This API uses an asynchronous
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.KEEP_BACKGROUND_RUNNING
+**Required permissions:** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 <!--Device-backgroundTaskManager-function on(type: 'continuousTaskCancel', callback: Callback<ContinuousTaskCancelInfo>): void--><!--Device-backgroundTaskManager-function on(type: 'continuousTaskCancel', callback: Callback<ContinuousTaskCancelInfo>): void-End-->
 
@@ -72,7 +72,7 @@ When a continuous task is suspended, the application will be suspended when swit
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.KEEP_BACKGROUND_RUNNING
+**Required permissions:** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 <!--Device-backgroundTaskManager-function on(type: 'continuousTaskSuspend', callback: Callback<ContinuousTaskSuspendInfo>): void--><!--Device-backgroundTaskManager-function on(type: 'continuousTaskSuspend', callback: Callback<ContinuousTaskSuspendInfo>): void-End-->
 
@@ -127,7 +127,7 @@ Registers a listener for continuous task activation. This API uses an asynchrono
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.KEEP_BACKGROUND_RUNNING
+**Required permissions:** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 <!--Device-backgroundTaskManager-function on(type: 'continuousTaskActive', callback: Callback<ContinuousTaskActiveInfo>): void--><!--Device-backgroundTaskManager-function on(type: 'continuousTaskActive', callback: Callback<ContinuousTaskActiveInfo>): void-End-->
 

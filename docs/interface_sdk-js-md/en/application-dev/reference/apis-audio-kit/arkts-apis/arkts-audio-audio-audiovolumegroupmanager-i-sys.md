@@ -34,7 +34,7 @@ Adjusts system volume by step for target volume type. This method uses an asynch
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**Required permissions:** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeGroupManager-adjustSystemVolumeByStep(volumeType: AudioVolumeType, adjustType: VolumeAdjustType, callback: AsyncCallback<void>): void--><!--Device-AudioVolumeGroupManager-adjustSystemVolumeByStep(volumeType: AudioVolumeType, adjustType: VolumeAdjustType, callback: AsyncCallback<void>): void-End-->
 
@@ -86,7 +86,7 @@ Adjusts system volume by step for target volume type. This method uses a promise
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**Required permissions:** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeGroupManager-adjustSystemVolumeByStep(volumeType: AudioVolumeType, adjustType: VolumeAdjustType): Promise<void>--><!--Device-AudioVolumeGroupManager-adjustSystemVolumeByStep(volumeType: AudioVolumeType, adjustType: VolumeAdjustType): Promise<void>-End-->
 
@@ -141,7 +141,7 @@ Adjusts system volume by step, volume type is decided by system. This method use
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**Required permissions:** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeGroupManager-adjustVolumeByStep(adjustType: VolumeAdjustType, callback: AsyncCallback<void>): void--><!--Device-AudioVolumeGroupManager-adjustVolumeByStep(adjustType: VolumeAdjustType, callback: AsyncCallback<void>): void-End-->
 
@@ -193,7 +193,7 @@ Adjusts system volume by step, volume type is decided by system. This method use
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**Required permissions:** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeGroupManager-adjustVolumeByStep(adjustType: VolumeAdjustType): Promise<void>--><!--Device-AudioVolumeGroupManager-adjustVolumeByStep(adjustType: VolumeAdjustType): Promise<void>-End-->
 
@@ -294,7 +294,7 @@ Checks whether the persistent microphone status is muted.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MICROPHONE_CONTROL
+**Required permissions:** [ohos.permission.MICROPHONE_CONTROL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmicrophone_control)
 
 <!--Device-AudioVolumeGroupManager-isPersistentMicMute(): boolean--><!--Device-AudioVolumeGroupManager-isPersistentMicMute(): boolean-End-->
 
@@ -334,7 +334,7 @@ Mutes a stream. This method uses an asynchronous callback to return the result.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**Required permissions:** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeGroupManager-mute(volumeType: AudioVolumeType, mute: boolean, callback: AsyncCallback<void>): void--><!--Device-AudioVolumeGroupManager-mute(volumeType: AudioVolumeType, mute: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -377,7 +377,7 @@ Mutes a stream. This method uses a promise to return the result.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**Required permissions:** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeGroupManager-mute(volumeType: AudioVolumeType, mute: boolean): Promise<void>--><!--Device-AudioVolumeGroupManager-mute(volumeType: AudioVolumeType, mute: boolean): Promise<void>-End-->
 
@@ -419,7 +419,7 @@ Mutes or unmutes the microphone. This method uses a promise to return the result
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.MANAGE_AUDIO_CONFIG
+**Required permissions:** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 <!--Device-AudioVolumeGroupManager-setMicMute(mute: boolean): Promise<void>--><!--Device-AudioVolumeGroupManager-setMicMute(mute: boolean): Promise<void>-End-->
 
@@ -469,7 +469,7 @@ Mutes or unmutes the microphone. This method uses a promise to return the result
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MICROPHONE_CONTROL
+**Required permissions:** [ohos.permission.MICROPHONE_CONTROL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmicrophone_control)
 
 <!--Device-AudioVolumeGroupManager-setMicMutePersistent(mute: boolean, type: PolicyType): Promise<void>--><!--Device-AudioVolumeGroupManager-setMicMutePersistent(mute: boolean, type: PolicyType): Promise<void>-End-->
 
@@ -520,7 +520,7 @@ Sets the ringer mode. This method uses an asynchronous callback to return the re
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**Required permissions:** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeGroupManager-setRingerMode(mode: AudioRingMode, callback: AsyncCallback<void>): void--><!--Device-AudioVolumeGroupManager-setRingerMode(mode: AudioRingMode, callback: AsyncCallback<void>): void-End-->
 
@@ -562,7 +562,7 @@ Sets the ringer mode. This method uses a promise to return the result.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**Required permissions:** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeGroupManager-setRingerMode(mode: AudioRingMode): Promise<void>--><!--Device-AudioVolumeGroupManager-setRingerMode(mode: AudioRingMode): Promise<void>-End-->
 
@@ -603,7 +603,7 @@ Sets the volume for a stream. This method uses an asynchronous callback to retur
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**Required permissions:** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeGroupManager-setVolume(volumeType: AudioVolumeType, volume: int, callback: AsyncCallback<void>): void--><!--Device-AudioVolumeGroupManager-setVolume(volumeType: AudioVolumeType, volume: int, callback: AsyncCallback<void>): void-End-->
 
@@ -646,7 +646,7 @@ Sets the volume for a stream. This method uses a promise to return the result.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**Required permissions:** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeGroupManager-setVolume(volumeType: AudioVolumeType, volume: int): Promise<void>--><!--Device-AudioVolumeGroupManager-setVolume(volumeType: AudioVolumeType, volume: int): Promise<void>-End-->
 
@@ -688,7 +688,7 @@ Sets the volume for a stream. This method uses a promise to return the result.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**Required permissions:** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeGroupManager-setVolumeWithFlag(volumeType: AudioVolumeType, volume: int, flags: int): Promise<void>--><!--Device-AudioVolumeGroupManager-setVolumeWithFlag(volumeType: AudioVolumeType, volume: int, flags: int): Promise<void>-End-->
 

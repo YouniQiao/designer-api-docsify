@@ -19,7 +19,7 @@ function bindDevice(deviceAddress: PartnerDeviceAddress, deviceCapability: Devic
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.ACCESS_BLUETOOTH
+**需要权限：** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

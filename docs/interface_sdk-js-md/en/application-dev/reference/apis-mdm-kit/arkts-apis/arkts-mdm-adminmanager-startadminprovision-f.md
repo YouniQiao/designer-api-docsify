@@ -16,7 +16,7 @@ Enables the device administrator application to open a page for the BYOD adminis
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.START_PROVISIONING_MESSAGE
+**Required permissions:** [ohos.permission.START_PROVISIONING_MESSAGE](../../../security/AccessToken/restricted-permissions.md#ohospermissionstart_provisioning_message)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -38,7 +38,7 @@ Enables the device administrator application to open a page for the BYOD adminis
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 **Examples**
 

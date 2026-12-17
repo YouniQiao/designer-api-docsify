@@ -216,7 +216,7 @@ Triggered when the options are completely settled at the selected position after
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Callback used to return the selected time. The year, month, and day are the selected date; the hour and minute depend on the hour and minute of the current system time; and the second is always 0         0. This is applicable to scenarios where the selected date needs to be obtained, the UI needs to be updated, or service logic needs to be executed after the user confirms the date selection.<br>**Since:** 10 - 17 |
+| callback | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | Yes | Callback used to return the selected time. The year, month, and day are the selected date; the hour and minute depend on the hour and minute of the current system time; and the second is always 0  0. This is applicable to scenarios where the selected date needs to be obtained, the UI needs to be updated, or service logic needs to be executed after the user confirms the date selection.<br>**Since:** 10 - 17 |
 | callback | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;Date&gt; | Yes | Callback used to return the selected time. The year, month, and day are the selected date; the hour and minute depend on the hour and minute of the current system time; and the second is always 00. This is applicable to scenarios where the selected date needs to be obtained, the UI needs to be updated, or service logic needs to be executed after the user confirms the date selection.<br>**Since:** 18 |
 
 ## onDateChange

@@ -66,6 +66,13 @@ Callback invoked when the API call fails. **data** indicates the error informati
 
 **Type:** (data: string, code: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | string | Yes |  |
+| code | number | Yes |  |
+
 **Since:** 3
 
 **Deprecated since:** 10
@@ -119,6 +126,12 @@ success?: (data: FileReadTextResponse) => void
 Callback invoked when the API call is successful. **data** is [FileReadTextResponse](arkts-corefile-file-depr-filereadtextresponse-i.md).
 
 **Type:** (data: FileReadTextResponse) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | [FileReadTextResponse](arkts-corefile-file-depr-filereadtextresponse-i.md) | Yes |  |
 
 **Since:** 3
 

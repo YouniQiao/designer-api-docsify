@@ -16,7 +16,7 @@ function subscribeReminderState(callback: Callback<Array<ReminderState>>): Promi
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.PUBLISH_AGENT_REMINDER
+**需要权限：** [ohos.permission.PUBLISH_AGENT_REMINDER](../../../security/AccessToken/permissions-for-all.md#ohospermissionpublish_agent_reminder)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

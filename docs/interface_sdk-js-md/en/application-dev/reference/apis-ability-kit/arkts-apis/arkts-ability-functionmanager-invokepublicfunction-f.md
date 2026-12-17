@@ -17,7 +17,7 @@ Invoke a public function by functionNamespace and functionName. Third-party appl
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ACCESS_PUBLIC_FUNCTION
+**Required permissions:** [ohos.permission.ACCESS_PUBLIC_FUNCTION](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_public_function)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -45,7 +45,7 @@ Invoke a public function by functionNamespace and functionName. Third-party appl
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [35600050](../errorcode-ability.md#35600050-occasional-error) | System Error. 1. Connect to system service failed;         2. System service failed to communicate with dependency module. |
+| [35600050](../errorcode-ability.md#35600050-occasional-error) | System Error. 1. Connect to system service failed;  2. System service failed to communicate with dependency module. |
 | [35600060](../errorcode-ability.md#35600060-function-does-not-exist) | The function does not exist. |
 | [35600061](../errorcode-ability.md#35600061-function-execution-failed) | The function execute failed. |
 | [35600062](../errorcode-ability.md#35600062-function-execution-timeout) | The function execute timeout. |

@@ -38,7 +38,7 @@ getConnectionDevices(): Array<string>
 
 **替代接口：** [getConnectionDevices](arkts-connectivity-bluetoothmanager-baseprofile-i.md#getconnectiondevices)
 
-**需要权限：** ohos.permission.USE_BLUETOOTH
+**需要权限：** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-BaseProfile-getConnectionDevices(): Array<string>--><!--Device-BaseProfile-getConnectionDevices(): Array<string>-End-->
 
@@ -73,7 +73,7 @@ getDeviceState(device: string): ProfileConnectionState
 
 **替代接口：** [getDeviceState](arkts-connectivity-bluetoothmanager-baseprofile-i.md#getdevicestate)
 
-**需要权限：** ohos.permission.USE_BLUETOOTH
+**需要权限：** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-BaseProfile-getDeviceState(device: string): ProfileConnectionState--><!--Device-BaseProfile-getDeviceState(device: string): ProfileConnectionState-End-->
 

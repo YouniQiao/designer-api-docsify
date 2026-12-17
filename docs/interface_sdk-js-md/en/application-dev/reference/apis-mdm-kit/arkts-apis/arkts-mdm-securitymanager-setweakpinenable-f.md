@@ -16,7 +16,7 @@ Sets the weak PIN enable status.
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_SECURITY
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_SECURITY](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_security)
 
 **Model restriction:** This API can be used only in the stage model.
 

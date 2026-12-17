@@ -16,7 +16,7 @@ Sets the policy for whether the application with the corresponding UID can acces
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_NET_STRATEGY
+**Required permissions:** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function setPolicyByUid(uid: int, policy: NetUidPolicy, callback: AsyncCallback<void>): void--><!--Device-policy-function setPolicyByUid(uid: int, policy: NetUidPolicy, callback: AsyncCallback<void>): void-End-->
 
@@ -67,7 +67,7 @@ Sets whether the application with the corresponding UID can access the metering 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_NET_STRATEGY
+**Required permissions:** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function setPolicyByUid(uid: int, policy: NetUidPolicy): Promise<void>--><!--Device-policy-function setPolicyByUid(uid: int, policy: NetUidPolicy): Promise<void>-End-->
 

@@ -24,7 +24,7 @@ function getLinkedInfo(): Promise<WifiLinkedInfo>
 
 **替代接口：** [getLinkedInfo](arkts-connectivity-wifimanager-getlinkedinfo-f.md)
 
-**需要权限：** ohos.permission.GET_WIFI_INFO
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifi-function getLinkedInfo(): Promise<WifiLinkedInfo>--><!--Device-wifi-function getLinkedInfo(): Promise<WifiLinkedInfo>-End-->
 
@@ -55,7 +55,7 @@ function getLinkedInfo(callback: AsyncCallback<WifiLinkedInfo>): void
 
 **替代接口：** [getLinkedInfo](arkts-connectivity-wifimanager-getlinkedinfo-f.md)
 
-**需要权限：** ohos.permission.GET_WIFI_INFO
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifi-function getLinkedInfo(callback: AsyncCallback<WifiLinkedInfo>): void--><!--Device-wifi-function getLinkedInfo(callback: AsyncCallback<WifiLinkedInfo>): void-End-->
 

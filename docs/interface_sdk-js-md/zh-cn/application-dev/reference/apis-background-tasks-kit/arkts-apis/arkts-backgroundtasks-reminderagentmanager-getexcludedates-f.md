@@ -16,7 +16,7 @@ function getExcludeDates(reminderId: number): Promise<Array<Date>>
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.PUBLISH_AGENT_REMINDER
+**需要权限：** [ohos.permission.PUBLISH_AGENT_REMINDER](../../../security/AccessToken/permissions-for-all.md#ohospermissionpublish_agent_reminder)
 
 <!--Device-reminderAgentManager-function getExcludeDates(reminderId: int): Promise<Array<Date>>--><!--Device-reminderAgentManager-function getExcludeDates(reminderId: int): Promise<Array<Date>>-End-->
 

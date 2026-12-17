@@ -28,7 +28,7 @@ getDeviceIconInfo(filterOptions: DeviceIconInfoFilterOptions): Promise<DeviceIco
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-getDeviceIconInfo(filterOptions: DeviceIconInfoFilterOptions): Promise<DeviceIconInfo>--><!--Device-DeviceManager-getDeviceIconInfo(filterOptions: DeviceIconInfoFilterOptions): Promise<DeviceIconInfo>-End-->
 
@@ -52,7 +52,7 @@ getDeviceIconInfo(filterOptions: DeviceIconInfoFilterOptions): Promise<DeviceIco
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed; |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed; |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [11600102](../errorcode-device-manager.md#11600102-获取服务失败) | Failed to obtain service. |
@@ -101,7 +101,7 @@ getDeviceNetworkIdList(filterOptions: NetworkIdQueryFilter): Promise<Array<strin
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-getDeviceNetworkIdList(filterOptions: NetworkIdQueryFilter): Promise<Array<string>>--><!--Device-DeviceManager-getDeviceNetworkIdList(filterOptions: NetworkIdQueryFilter): Promise<Array<string>>-End-->
 
@@ -127,7 +127,7 @@ getDeviceNetworkIdList(filterOptions: NetworkIdQueryFilter): Promise<Array<strin
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Parameter verification failed; |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Parameter verification failed; |
 | [11600102](../errorcode-device-manager.md#11600102-获取服务失败) | Failed to obtain service. |
 | [11600107](../errorcode-device-manager.md#11600107-需要登录账号) | A login account is required. |
 
@@ -167,7 +167,7 @@ getDeviceProfileInfoList(filterOptions: DeviceProfileInfoFilterOptions): Promise
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-getDeviceProfileInfoList(filterOptions: DeviceProfileInfoFilterOptions): Promise<Array<DeviceProfileInfo>>--><!--Device-DeviceManager-getDeviceProfileInfoList(filterOptions: DeviceProfileInfoFilterOptions): Promise<Array<DeviceProfileInfo>>-End-->
 
@@ -191,7 +191,7 @@ getDeviceProfileInfoList(filterOptions: DeviceProfileInfoFilterOptions): Promise
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified type is greater than 500. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified type is greater than 500. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [11600102](../errorcode-device-manager.md#11600102-获取服务失败) | Failed to obtain service. |
@@ -230,7 +230,7 @@ getIdentificationByDeviceIds(deviceIds: Array<string>): Array<DeviceIdentificati
 
 **起始版本：** 24
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC and ohos.permission.ACCESS_SERVICE_DM and ohos.permission.sec.ACCESS_UDID
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync) and [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm) and [ohos.permission.sec.ACCESS_UDID](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionsecaccess_udid)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -258,7 +258,7 @@ getIdentificationByDeviceIds(deviceIds: Array<string>): Array<DeviceIdentificati
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 | [11600101](../errorcode-device-manager.md#11600101-服务调用异常) | Failed to execute the function. |
 
 <!--Del-->
@@ -289,7 +289,7 @@ getLocalDisplayDeviceName(maxNameLength: number): Promise<string>
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-getLocalDisplayDeviceName(maxNameLength: int): Promise<string>--><!--Device-DeviceManager-getLocalDisplayDeviceName(maxNameLength: int): Promise<string>-End-->
 
@@ -313,7 +313,7 @@ getLocalDisplayDeviceName(maxNameLength: number): Promise<string>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed; |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed; |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [11600102](../errorcode-device-manager.md#11600102-获取服务失败) | Failed to obtain service. |
@@ -351,7 +351,7 @@ getOsTypeByNetworkId(networkId: string): number
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC and ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync) and [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -371,7 +371,7 @@ getOsTypeByNetworkId(networkId: string): number
 
 | 类型 | 说明 |
 | --- | --- |
-| number | 设备操作系统类型。           - 10：基于OpenHarmony的操作系统。           - 11：非基于OpenHarmony的操作系统。           - -1：未知。 |
+| number | 设备操作系统类型。   - 10：基于OpenHarmony的操作系统。   - 11：非基于OpenHarmony的操作系统。   - -1：未知。 |
 
 **错误码：**
 
@@ -412,7 +412,7 @@ off(type: 'replyResult', callback?: Callback<{ param: string; }>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-off(type: 'replyResult', callback?: Callback<{ param: string; }>): void--><!--Device-DeviceManager-off(type: 'replyResult', callback?: Callback<{ param: string; }>): void-End-->
 
@@ -431,7 +431,7 @@ off(type: 'replyResult', callback?: Callback<{ param: string; }>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified type is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified type is greater than 255. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
@@ -463,7 +463,7 @@ on(type: 'replyResult', callback: Callback<{ param: string; }>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-on(type: 'replyResult', callback: Callback<{ param: string; }>): void--><!--Device-DeviceManager-on(type: 'replyResult', callback: Callback<{ param: string; }>): void-End-->
 
@@ -482,7 +482,7 @@ on(type: 'replyResult', callback: Callback<{ param: string; }>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified type is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified type is greater than 255. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 
@@ -527,7 +527,7 @@ putDeviceProfileInfoList(deviceProfileInfoList: Array<DeviceProfileInfo>): Promi
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-putDeviceProfileInfoList(deviceProfileInfoList: Array<DeviceProfileInfo>): Promise<int>--><!--Device-DeviceManager-putDeviceProfileInfoList(deviceProfileInfoList: Array<DeviceProfileInfo>): Promise<int>-End-->
 
@@ -551,7 +551,7 @@ putDeviceProfileInfoList(deviceProfileInfoList: Array<DeviceProfileInfo>): Promi
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified type is greater than 500. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified type is greater than 500. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [11600102](../errorcode-device-manager.md#11600102-获取服务失败) | Failed to obtain service. |
@@ -589,7 +589,7 @@ replyUiAction(action: number, actionResult: string): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-replyUiAction(action: int, actionResult: string): void--><!--Device-DeviceManager-replyUiAction(action: int, actionResult: string): void-End-->
 
@@ -610,7 +610,7 @@ replyUiAction(action: number, actionResult: string): void
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed;         4. The size of specified actionResult is greater than 255. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed;  4. The size of specified actionResult is greater than 255. |
 
 <!--Del-->
 **示例**
@@ -649,7 +649,7 @@ restoreLocalDeviceName(): void
 
 **起始版本：** 24
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -695,7 +695,7 @@ setHeartbeatPolicy(policy: StrategyForHeartbeat, delayTime: number): void
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-setHeartbeatPolicy(policy: StrategyForHeartbeat, delayTime: int): void--><!--Device-DeviceManager-setHeartbeatPolicy(policy: StrategyForHeartbeat, delayTime: int): void-End-->
 
@@ -716,7 +716,7 @@ setHeartbeatPolicy(policy: StrategyForHeartbeat, delayTime: number): void
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 | [11600102](../errorcode-device-manager.md#11600102-获取服务失败) | Failed to obtain service. |
 
 <!--Del-->
@@ -749,7 +749,7 @@ setLocalDeviceName(deviceName: string): Promise<number>
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-setLocalDeviceName(deviceName: string): Promise<int>--><!--Device-DeviceManager-setLocalDeviceName(deviceName: string): Promise<int>-End-->
 
@@ -773,7 +773,7 @@ setLocalDeviceName(deviceName: string): Promise<number>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed; |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed; |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [11600102](../errorcode-device-manager.md#11600102-获取服务失败) | Failed to obtain service. |
@@ -814,7 +814,7 @@ setRemoteDeviceName(deviceId: string, deviceName: string): Promise<number>
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-setRemoteDeviceName(deviceId: string, deviceName: string): Promise<int>--><!--Device-DeviceManager-setRemoteDeviceName(deviceId: string, deviceName: string): Promise<int>-End-->
 
@@ -839,7 +839,7 @@ setRemoteDeviceName(deviceId: string, deviceName: string): Promise<number>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter type;         3. Parameter verification failed; |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed; |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [11600102](../errorcode-device-manager.md#11600102-获取服务失败) | Failed to obtain service. |
@@ -885,7 +885,7 @@ restoreLocalDeivceName(): void
 
 **替代接口：** [restoreLocalDeviceName](#restorelocaldevicename)
 
-**需要权限：** ohos.permission.ACCESS_SERVICE_DM
+**需要权限：** [ohos.permission.ACCESS_SERVICE_DM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_service_dm)
 
 <!--Device-DeviceManager-restoreLocalDeivceName(): void--><!--Device-DeviceManager-restoreLocalDeivceName(): void-End-->
 

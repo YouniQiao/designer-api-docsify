@@ -20,7 +20,7 @@ function getMissionInfo(deviceId: string, missionId: number, callback: AsyncCall
 
 **替代接口：** [getMissionInfo](arkts-ability-missionmanager-getmissioninfo-f-sys.md)
 
-**需要权限：** ohos.permission.MANAGE_MISSIONS
+**需要权限：** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function getMissionInfo(deviceId: string, missionId: number, callback: AsyncCallback<MissionInfo>): void--><!--Device-missionManager-function getMissionInfo(deviceId: string, missionId: number, callback: AsyncCallback<MissionInfo>): void-End-->
 
@@ -77,7 +77,7 @@ function getMissionInfo(deviceId: string, missionId: number): Promise<MissionInf
 
 **替代接口：** [getMissionInfo](arkts-ability-missionmanager-getmissioninfo-f-sys.md)
 
-**需要权限：** ohos.permission.MANAGE_MISSIONS
+**需要权限：** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function getMissionInfo(deviceId: string, missionId: number): Promise<MissionInfo>--><!--Device-missionManager-function getMissionInfo(deviceId: string, missionId: number): Promise<MissionInfo>-End-->
 

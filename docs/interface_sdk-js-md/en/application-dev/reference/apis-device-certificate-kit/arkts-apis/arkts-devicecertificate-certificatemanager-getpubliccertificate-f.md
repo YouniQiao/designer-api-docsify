@@ -16,7 +16,7 @@ Obtains detailed information about a public credential. This API uses a promise 
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.ACCESS_CERT_MANAGER
+**Required permissions:** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager)
 
 <!--Device-certificateManager-function getPublicCertificate(keyUri: string): Promise<CMResult>--><!--Device-certificateManager-function getPublicCertificate(keyUri: string): Promise<CMResult>-End-->
 

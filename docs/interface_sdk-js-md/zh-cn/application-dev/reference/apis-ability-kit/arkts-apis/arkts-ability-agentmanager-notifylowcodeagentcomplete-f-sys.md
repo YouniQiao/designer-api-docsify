@@ -16,7 +16,7 @@ function notifyLowCodeAgentComplete(agentId: string): Promise<void>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.CONNECT_AGENT
+**需要权限：** [ohos.permission.CONNECT_AGENT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_agent)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

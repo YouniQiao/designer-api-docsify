@@ -16,7 +16,7 @@ Performs preprocessing for the asset query in the specified user space. This API
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
+**Required permissions:** [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
 
 <!--Device-asset-function preQueryAsUser(userId: number, query: AssetMap): Promise<Uint8Array>--><!--Device-asset-function preQueryAsUser(userId: number, query: AssetMap): Promise<Uint8Array>-End-->
 
@@ -35,7 +35,7 @@ Performs preprocessing for the asset query in the specified user space. This API
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;Uint8Array&gt; | Promise used to return a challenge value. <br>**NOTE:**  The challenge value is used for subsequent user authentication. |
+| Promise&lt;Uint8Array&gt; | Promise used to return a challenge value. <br>**NOTE:** The challenge value is used for subsequent user authentication. |
 
 **Error codes:**
 
@@ -43,7 +43,7 @@ Performs preprocessing for the asset query in the specified user space. This API
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified.         2. Incorrect parameter types.         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified.  2. Incorrect parameter types.  3. Parameter verification failed. |
 | [24000001](../errorcode-asset.md#24000001-asset-store-service-unavailable) | The ASSET service is unavailable. |
 | [24000002](../errorcode-asset.md#24000002-asset-not-found) | The asset is not found. |
 | [24000005](../errorcode-asset.md#24000005-incorrect-screen-lock-status) | The screen lock status does not match. |

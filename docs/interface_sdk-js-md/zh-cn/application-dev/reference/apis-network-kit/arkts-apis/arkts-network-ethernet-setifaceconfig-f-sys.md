@@ -16,7 +16,7 @@ function setIfaceConfig(iface: string, ic: InterfaceConfiguration, callback: Asy
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.CONNECTIVITY_INTERNAL
+**需要权限：** [ohos.permission.CONNECTIVITY_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnectivity_internal)
 
 <!--Device-ethernet-function setIfaceConfig(iface: string, ic: InterfaceConfiguration, callback: AsyncCallback<void>): void--><!--Device-ethernet-function setIfaceConfig(iface: string, ic: InterfaceConfiguration, callback: AsyncCallback<void>): void-End-->
 
@@ -85,7 +85,7 @@ function setIfaceConfig(iface: string, ic: InterfaceConfiguration): Promise<void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.CONNECTIVITY_INTERNAL
+**需要权限：** [ohos.permission.CONNECTIVITY_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnectivity_internal)
 
 <!--Device-ethernet-function setIfaceConfig(iface: string, ic: InterfaceConfiguration): Promise<void>--><!--Device-ethernet-function setIfaceConfig(iface: string, ic: InterfaceConfiguration): Promise<void>-End-->
 

@@ -21,7 +21,7 @@ function subscribeSession(sessionId: string, callback: ToolEventCallback): Promi
 **起始版本：** 26.0.1
 
 **需要权限：** 
-- API版本26+：ohos.permission.EXEC_CLI_TOOL or ohos.permission.EXEC_PUBLIC_CLI_TOOL
+- API版本26+：ohos.permission.EXEC_CLI_TOOL(仅面向系统应用开放) or [ohos.permission.EXEC_PUBLIC_CLI_TOOL](../../../security/AccessToken/permissions-for-all.md#ohospermissionexec_public_cli_tool)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -48,4 +48,4 @@ function subscribeSession(sessionId: string, callback: ToolEventCallback): Promi
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [35600032](../errorcode-ability.md#35600032-指定的session不存在) | The specified session does not exist. |
-| [35600050](../errorcode-ability.md#35600050-偶发性报错) | System Error. 1. Failed to connect to the system service;         2. The system service failed to communicate with the dependent module. |
+| [35600050](../errorcode-ability.md#35600050-偶发性报错) | System Error. 1. Failed to connect to the system service;  2. The system service failed to communicate with the dependent module. |

@@ -119,7 +119,7 @@ Applicable to scenarios where a pre-permission check is performed before an app 
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [12100001](../errorcode-access-token.md#12100001-invalid-parameters) | Invalid parameter. The tokenID is 0, or the permissionName exceeds 256 characters. |
 
 **Examples**
@@ -309,15 +309,15 @@ on(
 
 Subscribes to permission authorization status change events for a specified permission list of this app, using an asynchronous callback. It can be used in scenarios such as updating the UI or service logic in real time based on permission status, and monitoring user authorization behavior. When monitoring is no longer needed, call off to unsubscribe.
 
-- When this subscription API is called for multiple times, if the subscribed permission lists are the same but  
-the callbacks are different, the subscription is successful.  
-- When this subscription API is called for multiple times, if the subscribed permission lists contain the same  
+- When this subscription API is called for multiple times, if the subscribed permission lists are the same but 
+the callbacks are different, the subscription is successful. 
+- When this subscription API is called for multiple times, if the subscribed permission lists contain the same 
 subset and the callbacks are the same, the subscription fails.
 
 There are two possible scenarios when the permission status changes from "authorized" to "unauthorized":
 
-- User actively revokes: The system will terminate the corresponding app process.  
-- System actively reclaims: The app process will not be terminated. A typical scenario is the one-time  
+- User actively revokes: The system will terminate the corresponding app process. 
+- System actively reclaims: The app process will not be terminated. A typical scenario is the one-time 
 authorization of a security component, which is automatically reclaimed by the system after the authorization period ends.
 
 This API is usually used in conjunction with off. When monitoring is no longer needed, call off to unsubscribe.
@@ -476,7 +476,7 @@ When an app needs to use functions such as the camera, microphone, or location t
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [12100001](../errorcode-access-token.md#12100001-invalid-parameters) | Invalid parameter. Possible causes: 1. The context is invalid because it does not belong to the application itself; 2. The type of global switch is not supported. |
 | [12100009](../errorcode-access-token.md#12100009-internal-service-error) | Common inner error. An error occurs when creating the pop-up window or obtaining user operation result. |
 | [12100013](../errorcode-access-token.md#12100013-global-switch-enabled) | The specific global switch is already open. |
@@ -866,7 +866,7 @@ It is recommended to use [checkAccessTokenSync](#checkaccesstokensync) instead.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [12100001](../errorcode-access-token.md#12100001-invalid-parameters) | Invalid parameter. The tokenID is 0, or the permissionName exceeds 256 characters. |
 
 **Examples**

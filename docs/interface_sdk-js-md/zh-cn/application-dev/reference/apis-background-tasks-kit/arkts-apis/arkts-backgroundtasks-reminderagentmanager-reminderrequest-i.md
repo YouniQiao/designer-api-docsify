@@ -366,7 +366,7 @@ tapDismissed?: boolean
 
 通知是否自动清除，默认值为true，具体请参考[NotificationRequest.tapDismissed](../../apis-notification-kit/arkts-apis/arkts-notification-notificationrequest-i.md#tapdismissed)
 
-- true：点击通知消息或通知按钮后，自动删除当前通知。  
+- true：点击通知消息或通知按钮后，自动删除当前通知。 
 - false：点击通知消息或通知按钮后，保留当前通知。
 
 **类型：** boolean

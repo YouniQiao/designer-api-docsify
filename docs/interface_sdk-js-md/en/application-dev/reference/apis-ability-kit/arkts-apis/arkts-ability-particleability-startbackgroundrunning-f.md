@@ -20,7 +20,7 @@ Requests a continuous task from the system. This API uses an asynchronous callba
 
 **Substitutes:** [startBackgroundRunning](../../apis-background-tasks-kit/arkts-apis/arkts-backgroundtasks-backgroundtaskmanager-startbackgroundrunning-f.md)
 
-**Required permissions:** ohos.permission.KEEP_BACKGROUND_RUNNING
+**Required permissions:** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **Model restriction:** This API can be used only in the FA model.
 
@@ -95,7 +95,7 @@ Requests a continuous task from the system. This API uses a promise to return th
 
 **Substitutes:** [startBackgroundRunning](../../apis-background-tasks-kit/arkts-apis/arkts-backgroundtasks-backgroundtaskmanager-startbackgroundrunning-f.md)
 
-**Required permissions:** ohos.permission.KEEP_BACKGROUND_RUNNING
+**Required permissions:** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **Model restriction:** This API can be used only in the FA model.
 

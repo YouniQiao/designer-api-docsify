@@ -20,7 +20,7 @@ Unregisters a mission status listener. This API uses an asynchronous callback to
 
 **Substitutes:** [off](arkts-ability-missionmanager-off-f-sys.md)
 
-**Required permissions:** ohos.permission.MANAGE_MISSIONS
+**Required permissions:** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function unregisterMissionListener(listenerId: number, callback: AsyncCallback<void>): void--><!--Device-missionManager-function unregisterMissionListener(listenerId: number, callback: AsyncCallback<void>): void-End-->
 
@@ -91,7 +91,7 @@ Unregisters a mission status listener. This API uses a promise to return the res
 
 **Substitutes:** [off](arkts-ability-missionmanager-off-f-sys.md)
 
-**Required permissions:** ohos.permission.MANAGE_MISSIONS
+**Required permissions:** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function unregisterMissionListener(listenerId: number): Promise<void>--><!--Device-missionManager-function unregisterMissionListener(listenerId: number): Promise<void>-End-->
 

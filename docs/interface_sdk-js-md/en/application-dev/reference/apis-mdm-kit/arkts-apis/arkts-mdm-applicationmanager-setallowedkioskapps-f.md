@@ -18,7 +18,7 @@ Kiosk mode is a system-level runtime mode that restricts a device to a single ap
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ENTERPRISE_SET_KIOSK
+**Required permissions:** [ohos.permission.ENTERPRISE_SET_KIOSK](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_kiosk)
 
 **Model restriction:** This API can be used only in the stage model.
 

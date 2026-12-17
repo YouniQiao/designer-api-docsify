@@ -20,7 +20,7 @@ function isLocationEnabled(callback: AsyncCallback<boolean>): void
 
 **替代接口：** [isLocationEnabled](arkts-location-geolocationmanager-islocationenabled-f.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function isLocationEnabled(callback: AsyncCallback<boolean>): void--><!--Device-geolocation-function isLocationEnabled(callback: AsyncCallback<boolean>): void-End-->
 
@@ -61,7 +61,7 @@ function isLocationEnabled(): Promise<boolean>
 
 **替代接口：** [isLocationEnabled](arkts-location-geolocationmanager-islocationenabled-f.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function isLocationEnabled(): Promise<boolean>--><!--Device-geolocation-function isLocationEnabled(): Promise<boolean>-End-->
 

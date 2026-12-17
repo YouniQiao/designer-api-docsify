@@ -18,7 +18,7 @@ function queryBundleStateInfos(begin: number, end: number, callback: AsyncCallba
 
 **废弃版本：** 9
 
-**需要权限：** ohos.permission.BUNDLE_ACTIVE_INFO
+**需要权限：** [ohos.permission.BUNDLE_ACTIVE_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbundle_active_info)
 
 <!--Device-bundleState-function queryBundleStateInfos(begin: number, end: number, callback: AsyncCallback<BundleActiveInfoResponse>): void--><!--Device-bundleState-function queryBundleStateInfos(begin: number, end: number, callback: AsyncCallback<BundleActiveInfoResponse>): void-End-->
 
@@ -67,7 +67,7 @@ function queryBundleStateInfos(begin: number, end: number): Promise<BundleActive
 
 **废弃版本：** 9
 
-**需要权限：** ohos.permission.BUNDLE_ACTIVE_INFO
+**需要权限：** [ohos.permission.BUNDLE_ACTIVE_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbundle_active_info)
 
 <!--Device-bundleState-function queryBundleStateInfos(begin: number, end: number): Promise<BundleActiveInfoResponse>--><!--Device-bundleState-function queryBundleStateInfos(begin: number, end: number): Promise<BundleActiveInfoResponse>-End-->
 

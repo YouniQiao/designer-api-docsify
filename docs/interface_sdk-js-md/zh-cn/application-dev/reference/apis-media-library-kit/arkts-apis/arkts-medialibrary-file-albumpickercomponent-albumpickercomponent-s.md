@@ -68,6 +68,12 @@ onAlbumClick?: (albumInfo: AlbumInfo) => boolean
 
 **类型：** (albumInfo: AlbumInfo) =&gt; boolean
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| albumInfo | [AlbumInfo](arkts-medialibrary-file-albumpickercomponent-albuminfo-c.md) | 是 |  |
+
 **起始版本：** 12
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。

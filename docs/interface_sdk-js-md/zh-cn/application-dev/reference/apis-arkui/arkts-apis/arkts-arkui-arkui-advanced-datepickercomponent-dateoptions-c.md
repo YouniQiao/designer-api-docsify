@@ -28,9 +28,9 @@ import { DatePickerComponent, DatePickerComponentOptions, DisplayMode, DateMode,
 hideYear?: boolean
 ```
 
-是否启用"隐藏年份"选项。  
-- **true**：在[end](arkts-arkui-arkui-advanced-datepickercomponent-commonoptions-c.md)后面追加一个"----"选项。用户可以选择"----"  
-表示不关心具体年份，适用于生日、纪念日等无需具体年份的场景。  
+是否启用"隐藏年份"选项。 
+- **true**：在[end](arkts-arkui-arkui-advanced-datepickercomponent-commonoptions-c.md)后面追加一个"----"选项。用户可以选择"----" 
+表示不关心具体年份，适用于生日、纪念日等无需具体年份的场景。 
 - **false**：不显示"----"选项。年份列仅展示[start](arkts-arkui-arkui-advanced-datepickercomponent-commonoptions-c.md)和[end](arkts-arkui-arkui-advanced-datepickercomponent-commonoptions-c.md)范围内的具体年份。**说明：** 
 1. 该属性仅在[displayMode](arkts-arkui-arkui-advanced-datepickercomponent-datepickercomponentoptions-c.md)为DisplayMode.DATE或
 DisplayMode.DATE_TIME，且[mode](arkts-arkui-arkui-advanced-datepickercomponent-dateoptions-c.md)为DateMode.DATE或DateMode.YEAR_AND_MONTH时生效。
@@ -58,7 +58,7 @@ lunar?: boolean
 
 指定是否显示为农历。
 
-- true：显示为农历，适用于需要传统农历日期的场景，如传统节日、农历生日、农历纪念日等。  
+- true：显示为农历，适用于需要传统农历日期的场景，如传统节日、农历生日、农历纪念日等。 
 - false：不显示为农历，适用于使用公历日期的场景。
 
 > 默认值：false

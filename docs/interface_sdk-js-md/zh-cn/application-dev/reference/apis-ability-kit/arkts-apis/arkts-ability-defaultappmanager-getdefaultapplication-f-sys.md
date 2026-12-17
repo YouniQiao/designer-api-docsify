@@ -20,7 +20,7 @@ function getDefaultApplication(type: string, userId: number, callback: AsyncCall
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_DEFAULT_APPLICATION
+**需要权限：** [ohos.permission.GET_DEFAULT_APPLICATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_default_application)
 
 <!--Device-defaultAppManager-function getDefaultApplication(type: string, userId: int, callback: AsyncCallback<BundleInfo>) : void--><!--Device-defaultAppManager-function getDefaultApplication(type: string, userId: int, callback: AsyncCallback<BundleInfo>) : void-End-->
 
@@ -95,7 +95,7 @@ function getDefaultApplication(type: string, callback: AsyncCallback<BundleInfo>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_DEFAULT_APPLICATION
+**需要权限：** [ohos.permission.GET_DEFAULT_APPLICATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_default_application)
 
 <!--Device-defaultAppManager-function getDefaultApplication(type: string, callback: AsyncCallback<BundleInfo>) : void--><!--Device-defaultAppManager-function getDefaultApplication(type: string, callback: AsyncCallback<BundleInfo>) : void-End-->
 
@@ -171,7 +171,7 @@ function getDefaultApplication(type: string, userId?: number) : Promise<BundleIn
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_DEFAULT_APPLICATION
+**需要权限：** [ohos.permission.GET_DEFAULT_APPLICATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_default_application)
 
 <!--Device-defaultAppManager-function getDefaultApplication(type: string, userId?: int) : Promise<BundleInfo>--><!--Device-defaultAppManager-function getDefaultApplication(type: string, userId?: int) : Promise<BundleInfo>-End-->
 

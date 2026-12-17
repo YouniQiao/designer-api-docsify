@@ -16,7 +16,7 @@ Subscribes to spatial motion awareness results. If the device does not support t
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.vehicle.MMA_SPATIALACTION
+**Required permissions:** [ohos.permission.vehicle.MMA_SPATIALACTION](../../../security/AccessToken/restricted-permissions.md#ohospermissionvehiclemma_spatialaction)
 
 **Model restriction:** This API can be used only in the stage model.
 

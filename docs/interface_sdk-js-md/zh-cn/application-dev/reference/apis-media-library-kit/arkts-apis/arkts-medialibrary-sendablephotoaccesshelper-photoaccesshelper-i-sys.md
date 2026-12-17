@@ -30,8 +30,8 @@ createAsset(displayName: string): Promise<PhotoAsset>
 
 待创建的文件名参数规格为：
 
-- 应包含有效文件主名和图片或视频扩展名。  
-- 文件名字符串长度为1~255。  
+- 应包含有效文件主名和图片或视频扩展名。 
+- 文件名字符串长度为1~255。 
 - 文件主名中不允许出现的非法英文字符。
 
 API18开始，非法字符包括：\ / : * ? " &lt; &gt; |
@@ -40,7 +40,7 @@ API10-17，非法字符包括：. .. \ / : * ? " ' ` &lt; &gt; | { } [ ]
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-PhotoAccessHelper-createAsset(displayName: string): Promise<PhotoAsset>--><!--Device-PhotoAccessHelper-createAsset(displayName: string): Promise<PhotoAsset>-End-->
 
@@ -102,8 +102,8 @@ createAsset(displayName: string, options: photoAccessHelper.PhotoCreateOptions):
 
 待创建的文件名参数规格为：
 
-- 应包含有效文件主名和图片或视频扩展名。  
-- 文件名字符串长度为1~255。  
+- 应包含有效文件主名和图片或视频扩展名。 
+- 文件名字符串长度为1~255。 
 - 文件主名中不允许出现的非法英文字符。
 
 API18开始，非法字符包括： \ / : * ? " &lt; &gt; |
@@ -112,7 +112,7 @@ API10-17，非法字符包括： . .. \ / : * ? " ' ` &lt; &gt; | { } [ ]
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-PhotoAccessHelper-createAsset(displayName: string, options: photoAccessHelper.PhotoCreateOptions): Promise<PhotoAsset>--><!--Device-PhotoAccessHelper-createAsset(displayName: string, options: photoAccessHelper.PhotoCreateOptions): Promise<PhotoAsset>-End-->
 
@@ -181,7 +181,7 @@ getHiddenAlbums(
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO and ohos.permission.MANAGE_PRIVATE_PHOTOS
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo) and [ohos.permission.MANAGE_PRIVATE_PHOTOS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_private_photos)
 
 <!--Device-PhotoAccessHelper-getHiddenAlbums(      mode: photoAccessHelper.HiddenPhotosDisplayMode,      options?: photoAccessHelper.FetchOptions    ): Promise<FetchResult<Album>>--><!--Device-PhotoAccessHelper-getHiddenAlbums(      mode: photoAccessHelper.HiddenPhotosDisplayMode,      options?: photoAccessHelper.FetchOptions    ): Promise<FetchResult<Album>>-End-->
 
@@ -290,7 +290,7 @@ getShareAlbums(options?: photoAccessHelper.FetchOptions): Promise<FetchResult<Al
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.MANAGE_SHARE_PHOTO
+**需要权限：** [ohos.permission.MANAGE_SHARE_PHOTO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_share_photo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -331,7 +331,7 @@ Fetch shared photo assets.
 
 **起始版本：** 14
 
-**需要权限：** ohos.permission.ACCESS_MEDIALIB_THUMB_DB
+**需要权限：** [ohos.permission.ACCESS_MEDIALIB_THUMB_DB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_medialib_thumb_db)
 
 <!--Device-PhotoAccessHelper-getSharedPhotoAssets(options: photoAccessHelper.FetchOptions): Array<SharedPhotoAsset>--><!--Device-PhotoAccessHelper-getSharedPhotoAssets(options: photoAccessHelper.FetchOptions): Array<SharedPhotoAsset>-End-->
 

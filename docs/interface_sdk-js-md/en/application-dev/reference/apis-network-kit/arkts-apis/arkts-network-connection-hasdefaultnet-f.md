@@ -16,7 +16,7 @@ Checks whether there is an available network. This API uses an asynchronous call
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.GET_NETWORK_INFO
+**Required permissions:** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 <!--Device-connection-function hasDefaultNet(callback: AsyncCallback<boolean>): void--><!--Device-connection-function hasDefaultNet(callback: AsyncCallback<boolean>): void-End-->
 
@@ -60,7 +60,7 @@ Checks whether there is an available network. This API uses a promise to return 
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.GET_NETWORK_INFO
+**Required permissions:** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 <!--Device-connection-function hasDefaultNet(): Promise<boolean>--><!--Device-connection-function hasDefaultNet(): Promise<boolean>-End-->
 

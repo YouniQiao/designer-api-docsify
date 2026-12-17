@@ -70,6 +70,13 @@ Called when uploading fails.
 
 **类型：** (data: any, code: number) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | any | 是 |  |
+| code | number | 是 |  |
+
 **起始版本：** 3
 
 **废弃版本：** 9
@@ -149,6 +156,12 @@ success?: (data: UploadResponse) => void
 Called when the files are uploaded successfully.
 
 **类型：** (data: UploadResponse) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [UploadResponse](arkts-basicservices-system-request-uploadresponse-i.md) | 是 |  |
 
 **起始版本：** 3
 

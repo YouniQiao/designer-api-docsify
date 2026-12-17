@@ -16,7 +16,7 @@ Unregisters the callback to be invoked when the device is shut down or rebooted.
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.REBOOT
+**Required permissions:** [ohos.permission.REBOOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionreboot)
 
 <!--Device-power-function unregisterShutdownCallback(callback?: Callback<void>): void--><!--Device-power-function unregisterShutdownCallback(callback?: Callback<void>): void-End-->
 

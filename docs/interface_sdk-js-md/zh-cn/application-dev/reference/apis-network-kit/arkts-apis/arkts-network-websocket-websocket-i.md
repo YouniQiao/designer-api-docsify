@@ -28,7 +28,7 @@ close(callback: AsyncCallback<boolean>): void
 
 **起始版本：** 6
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -75,7 +75,7 @@ close(options: WebSocketCloseOptions, callback: AsyncCallback<boolean>): void
 
 **起始版本：** 6
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -129,7 +129,7 @@ close(options?: WebSocketCloseOptions): Promise<boolean>
 
 **起始版本：** 6
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -194,7 +194,7 @@ connect(url: string, callback: AsyncCallback<boolean>): void
 
 **起始版本：** 6
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -257,7 +257,7 @@ connect(url: string, options: WebSocketRequestOptions, callback: AsyncCallback<b
 
 **起始版本：** 6
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -345,7 +345,7 @@ connect(url: string, options?: WebSocketRequestOptions): Promise<boolean>
 
 **起始版本：** 6
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -930,7 +930,7 @@ send(data: string | ArrayBuffer, callback: AsyncCallback<boolean>): void
 
 **起始版本：** 6
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -997,7 +997,7 @@ send(data: string | ArrayBuffer): Promise<boolean>
 
 **起始版本：** 6
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 

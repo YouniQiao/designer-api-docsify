@@ -16,7 +16,7 @@ function onCommunicationStateChange(callback: Callback<boolean>, options?: Obser
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.GET_NETWORK_INFO
+**需要权限：** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

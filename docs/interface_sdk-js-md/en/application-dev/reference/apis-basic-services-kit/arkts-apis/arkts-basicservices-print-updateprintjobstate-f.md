@@ -18,7 +18,7 @@ Updates the print job state. This API uses an asynchronous callback to return th
 **Since:** 24
 
 **Required permissions:** 
-- API version 24 and later: ohos.permission.MANAGE_PRINT_JOB or ohos.permission.ENTERPRISE_MANAGE_PRINT
+- API version 24 and later: ohos.permission.MANAGE_PRINT_JOB(only available for system applications) or [ohos.permission.ENTERPRISE_MANAGE_PRINT](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionenterprise_manage_print)
 - API versions 10 to 23: N/A
 
 <!--Device-print-function updatePrintJobState(jobId: string, state: PrintJobState, subState: PrintJobSubState,    callback: AsyncCallback<void>): void--><!--Device-print-function updatePrintJobState(jobId: string, state: PrintJobState, subState: PrintJobSubState,    callback: AsyncCallback<void>): void-End-->
@@ -72,7 +72,7 @@ Updates the print job state. This API uses a promise to return the result.
 **Since:** 24
 
 **Required permissions:** 
-- API version 24 and later: ohos.permission.MANAGE_PRINT_JOB or ohos.permission.ENTERPRISE_MANAGE_PRINT
+- API version 24 and later: ohos.permission.MANAGE_PRINT_JOB(only available for system applications) or [ohos.permission.ENTERPRISE_MANAGE_PRINT](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionenterprise_manage_print)
 - API versions 10 to 23: N/A
 
 <!--Device-print-function updatePrintJobState(jobId: string, state: PrintJobState, subState: PrintJobSubState): Promise<void>--><!--Device-print-function updatePrintJobState(jobId: string, state: PrintJobState, subState: PrintJobSubState): Promise<void>-End-->

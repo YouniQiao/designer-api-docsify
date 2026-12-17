@@ -16,7 +16,7 @@ Meaning: deregistration to obtain the visible card area Application scenario: Ca
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
+**Required permissions:** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -18,7 +18,7 @@ Disables listening for Bluetooth status change events of the local device. Since
 
 **Required permissions:** 
 - API version 18 and later: N/A
-- API versions 10 to 17: ohos.permission.ACCESS_BLUETOOTH
+- API versions 10 to 17: [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 

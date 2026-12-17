@@ -6,7 +6,7 @@ export type ServiceExtensionContext = _ServiceExtensionContext.default
 
 Level-2 module ServiceExtensionContext.
 
-**Type:** _ServiceExtensionContext.default
+**Type:** [_ServiceExtensionContext.default](../../apis-ability-kit/arkts-apis/arkts-ability-application/serviceextensioncontext.md)
 
 **Since:** 9
 

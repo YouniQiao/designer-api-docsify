@@ -59,9 +59,9 @@ useMilitaryTime?: boolean
 
 Whether to display time in 24-hour format.
 
-- **true**: The time is displayed in 24-hour format, applicable to international applications and professional  
-scenarios that require precise time expression (such as healthcare, transportation, and military).  
-- **false**: The time is displayed in 12-hour format, applicable to daily application scenarios targeting general  
+- **true**: The time is displayed in 24-hour format, applicable to international applications and professional 
+scenarios that require precise time expression (such as healthcare, transportation, and military). 
+- **false**: The time is displayed in 12-hour format, applicable to daily application scenarios targeting general 
 users, which better aligns with users' everyday reading habits.
 
 Default value: **false**

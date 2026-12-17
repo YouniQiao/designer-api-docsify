@@ -16,7 +16,7 @@ function getUserHomeDir(): string
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-Environment-function getUserHomeDir(): string--><!--Device-Environment-function getUserHomeDir(): string-End-->
 

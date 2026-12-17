@@ -6,7 +6,7 @@ interface WifiEapConfig
 
 可扩展身份验证协议配置信息。
 
-- WifiEapConfig是一个用于配置Wi-Fi网络EAP认证的类型。  
+- WifiEapConfig是一个用于配置Wi-Fi网络EAP认证的类型。 
 - 包含EAP认证方式、第二阶段认证方式、身份信息、密码、证书等配置项。
 
 **起始版本：** 10

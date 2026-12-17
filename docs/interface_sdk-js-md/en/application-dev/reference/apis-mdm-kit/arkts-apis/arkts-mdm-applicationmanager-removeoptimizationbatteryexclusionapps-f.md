@@ -16,7 +16,7 @@ Removes applications from the battery optimization exclusion list. This API uses
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_APPLICATION
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_APPLICATION](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_application)
 
 **Model restriction:** This API can be used only in the stage model.
 

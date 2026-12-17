@@ -20,8 +20,8 @@ import { avSession } from '@kit.AVSessionKit';
 | --- | --- |
 | [createAVSession](arkts-avsession-avsession-createavsession-f.md#createavsession-1) | Create an AVSession instance. An ability can only create one AVSession |
 | [createAVSession](arkts-avsession-avsession-createavsession-f.md#createavsession-2) | Create an AVSession instance. An ability can only create one AVSession |
-| [createController](arkts-avsession-avsession-createcontroller-f.md#createcontroller-2) | Create an avsession controller |
-| [getAllSessionDescriptors](arkts-avsession-avsession-getallsessiondescriptors-f.md#getallsessiondescriptors-2) | Get all avsession descriptors which can be shown on system entrance. |
+| [createController](arkts-avsession-avsession-createcontroller-f.md#createcontroller-1) | Create an avsession controller |
+| [getAllSessionDescriptors](arkts-avsession-avsession-getallsessiondescriptors-f.md#getallsessiondescriptors-1) | Get all avsession descriptors which can be shown on system entrance. |
 | [getAVSession](arkts-avsession-avsession-getavsession-f.md#getavsession-1) | Get an AVSession instance if already created. |
 | [isDesktopLyricSupported](arkts-avsession-avsession-isdesktoplyricsupported-f.md#isdesktoplyricsupported-1) | Whether desktop lyric feature is supported. |
 | [offSessionCreate](arkts-avsession-avsession-offsessioncreate-f.md#offsessioncreate-1) | Unregister session create callback |
@@ -47,7 +47,7 @@ import { avSession } from '@kit.AVSessionKit';
 | [createController](arkts-avsession-avsession-createcontroller-f-sys.md#createcontroller-1) | Create an avsession controller |
 | [getAllSessionDescriptors](arkts-avsession-avsession-getallsessiondescriptors-f-sys.md#getallsessiondescriptors-1) | Get all avsession descriptors of the system |
 | [getAVCastController](arkts-avsession-avsession-getavcastcontroller-f-sys.md#getavcastcontroller-1) | Register a callback to retrieve an avsession cast controller. This function can be used at both side to get the same controller to do the playback control. |
-| [getAVCastController](arkts-avsession-avsession-getavcastcontroller-f-sys.md#getavcastcontroller-3) | Get the current session's remote controller client. If the avsession is not under casting state, the controller will return null. |
+| [getAVCastController](arkts-avsession-avsession-getavcastcontroller-f-sys.md#getavcastcontroller-2) | Get the current session's remote controller client. If the avsession is not under casting state, the controller will return null. |
 | [getDistributedSessionController](arkts-avsession-avsession-getdistributedsessioncontroller-f-sys.md#getdistributedsessioncontroller-1) | Get distributed avsession controller |
 | [getHistoricalAVQueueInfos](arkts-avsession-avsession-gethistoricalavqueueinfos-f-sys.md#gethistoricalavqueueinfos-1) | Get history play list information records. |
 | [getHistoricalAVQueueInfos](arkts-avsession-avsession-gethistoricalavqueueinfos-f-sys.md#gethistoricalavqueueinfos-2) | Get history play list information records. |

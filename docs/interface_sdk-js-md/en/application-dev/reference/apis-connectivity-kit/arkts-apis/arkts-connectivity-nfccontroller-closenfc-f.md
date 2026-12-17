@@ -25,7 +25,7 @@ Closes NFC.
 
 **Substitutes:** [disableNfc](arkts-connectivity-nfccontroller-disablenfc-f.md)
 
-**Required permissions:** ohos.permission.MANAGE_SECURE_SETTINGS
+**Required permissions:** [ohos.permission.MANAGE_SECURE_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_secure_settings)
 
 <!--Device-nfcController-function closeNfc(): boolean--><!--Device-nfcController-function closeNfc(): boolean-End-->
 

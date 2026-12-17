@@ -20,6 +20,12 @@ export declare struct EditableTitleBar
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
+## 导入模块
+
+```TypeScript
+import { EditableLeftIconType, EditableTitleBar, EditableTitleBarMenuItem, EditableTitleBarItem, EditableTitleBarOptions } from '@kit.ArkUI';
+```
+
 ## 子组件
 
 无
@@ -27,12 +33,6 @@ export declare struct EditableTitleBar
 ## EditableTitleBarAttribute
 
 不支持[通用事件](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md)。
-
-## 导入模块
-
-```TypeScript
-import { EditableLeftIconType, EditableTitleBar, EditableTitleBarMenuItem, EditableTitleBarItem, EditableTitleBarOptions } from '@kit.ArkUI';
-```
 
 ## contentMargin
 

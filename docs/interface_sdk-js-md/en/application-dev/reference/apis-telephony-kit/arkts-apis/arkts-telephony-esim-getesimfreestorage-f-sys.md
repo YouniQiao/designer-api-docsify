@@ -16,7 +16,7 @@ obtain remaining storage space of the eUICC hardware. Use Promise asynchronous c
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.GET_TELEPHONY_ESIM_STATE
+**Required permissions:** [ohos.permission.GET_TELEPHONY_ESIM_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_telephony_esim_state)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 

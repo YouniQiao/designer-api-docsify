@@ -10,7 +10,7 @@ export interface GetLocationOption
 
 **Substitutes:** [CurrentLocationRequest](arkts-location-geolocationmanager-currentlocationrequest-i.md)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-unnamed-export interface GetLocationOption--><!--Device-unnamed-export interface GetLocationOption-End-->
 
@@ -74,6 +74,13 @@ Called when the location types fail to be obtained
 
 **Type:** (data: string, code: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | string | Yes |  |
+| code | number | Yes |  |
+
 **Since:** 3
 
 **Deprecated since:** 9
@@ -95,6 +102,12 @@ success?: (data: GeolocationResponse) => void
 Called when the geographic location is obtained.
 
 **Type:** (data: GeolocationResponse) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | [GeolocationResponse](arkts-location-system-geolocation-geolocationresponse-i.md) | Yes |  |
 
 **Since:** 3
 

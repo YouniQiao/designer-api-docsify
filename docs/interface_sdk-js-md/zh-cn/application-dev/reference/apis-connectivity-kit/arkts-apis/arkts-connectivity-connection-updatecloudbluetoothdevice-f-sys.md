@@ -16,7 +16,7 @@ function updateCloudBluetoothDevice(trustedPairedDevices: TrustedPairedDevices):
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.ACCESS_BLUETOOTH and ohos.permission.MANAGE_BLUETOOTH
+**需要权限：** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth) and [ohos.permission.MANAGE_BLUETOOTH](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_bluetooth)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

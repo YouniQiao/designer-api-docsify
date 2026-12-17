@@ -16,7 +16,7 @@ function getLauncherAbilityResourceInfo(bundleName: string, resourceFlags?: numb
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.GET_BUNDLE_RESOURCES
+**需要权限：** [ohos.permission.GET_BUNDLE_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_bundle_resources)
 
 <!--Device-bundleResourceManager-function getLauncherAbilityResourceInfo(bundleName: string, resourceFlags?: int): Array<LauncherAbilityResourceInfo>--><!--Device-bundleResourceManager-function getLauncherAbilityResourceInfo(bundleName: string, resourceFlags?: int): Array<LauncherAbilityResourceInfo>-End-->
 
@@ -57,7 +57,7 @@ function getLauncherAbilityResourceInfo(bundleName: string, resourceFlags?: numb
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.GET_BUNDLE_RESOURCES
+**需要权限：** [ohos.permission.GET_BUNDLE_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_bundle_resources)
 
 <!--Device-bundleResourceManager-function getLauncherAbilityResourceInfo(bundleName: string, resourceFlags?: int, appIndex?: int): Array<LauncherAbilityResourceInfo>--><!--Device-bundleResourceManager-function getLauncherAbilityResourceInfo(bundleName: string, resourceFlags?: int, appIndex?: int): Array<LauncherAbilityResourceInfo>-End-->
 

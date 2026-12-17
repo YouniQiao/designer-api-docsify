@@ -30,6 +30,14 @@ onGetData: (authSubType: AuthSubType, callback: IInputData, options: GetInputDat
 
 **类型：** (authSubType: AuthSubType, callback: IInputData, options: GetInputDataOptions) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| authSubType | [AuthSubType](arkts-basicservices-osaccount-authsubtype-e-sys.md) | 是 |  |
+| callback | [IInputData](arkts-basicservices-osaccount-iinputdata-i-sys.md) | 是 |  |
+| options | [GetInputDataOptions](arkts-basicservices-osaccount-getinputdataoptions-i-sys.md) | 是 |  |
+
 **起始版本：** 8
 
 <!--Device-IInputer-onGetData: (authSubType: AuthSubType, callback: IInputData, options: GetInputDataOptions) => void--><!--Device-IInputer-onGetData: (authSubType: AuthSubType, callback: IInputData, options: GetInputDataOptions) => void-End-->

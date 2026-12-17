@@ -6,7 +6,7 @@ export type ExtensionContext = _ExtensionContext.default
 
 [ExtensionAbility](arkts-ability-app-ability-extensionability-extensionability-c.md)组件上下文，继承自Context。
 
-**类型：** _ExtensionContext.default
+**类型：** [_ExtensionContext.default](../../apis-ability-kit/arkts-apis/arkts-ability-application/extensioncontext.md)
 
 **起始版本：** 9
 

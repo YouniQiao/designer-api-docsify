@@ -836,6 +836,12 @@ onerror?: (err: ErrorEvent) => void
 
 **类型：** (err: ErrorEvent) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| err | [ErrorEvent](arkts-arkts-worker-errorevent-i.md) | 是 |  |
+
 **起始版本：** 9
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
@@ -860,6 +866,12 @@ onexit?: (code: number) => void
 回调函数。表示Worker线程销毁时被调用的事件处理程序，该处理程序在宿主线程中执行。回调函数的code参数类型为number，异常退出时code为1，正常退出时code为0。默认值为undefined。
 
 **类型：** (code: number) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| code | number | 是 |  |
 
 **起始版本：** 9
 
@@ -886,6 +898,12 @@ onmessage?: (event: MessageEvents) => void
 
 **类型：** (event: MessageEvents) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| event | [MessageEvents](arkts-arkts-worker-messageevents-i.md) | 是 |  |
+
 **起始版本：** 9
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
@@ -910,6 +928,12 @@ onmessageerror?: (event: MessageEvents) => void
 回调函数。用于处理Worker对象接收到的无法被序列化的消息。该处理程序在宿主线程中执行，event类型为MessageEvents，表示收到的Worker消息数据。默认值为undefined。
 
 **类型：** (event: MessageEvents) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| event | [MessageEvents](arkts-arkts-worker-messageevents-i.md) | 是 |  |
 
 **起始版本：** 9
 

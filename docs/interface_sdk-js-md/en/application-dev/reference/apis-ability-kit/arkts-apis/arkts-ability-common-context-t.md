@@ -6,7 +6,7 @@ export type Context = _Context.default
 
 Defines the context base class for the [stage model](../../../application-models/ability-terminology.md#stage-model).
 
-**Type:** _Context.default
+**Type:** [_Context.default](../../apis-ability-kit/arkts-apis/arkts-ability-application/context.md)
 
 **Since:** 9
 

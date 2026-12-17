@@ -214,7 +214,7 @@ Obtains the first IP address by using the network specified by **NetHandle** to 
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-NetHandle-getAddressByName(host: string, callback: AsyncCallback<NetAddress>): void--><!--Device-NetHandle-getAddressByName(host: string, callback: AsyncCallback<NetAddress>): void-End-->
 
@@ -269,7 +269,7 @@ Obtains the first IP address by using the network specified by **NetHandle** to 
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-NetHandle-getAddressByName(host: string): Promise<NetAddress>--><!--Device-NetHandle-getAddressByName(host: string): Promise<NetAddress>-End-->
 
@@ -324,7 +324,7 @@ Obtains all IP addresses by using the network specified by **NetHandle** to reso
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 15.
 
@@ -381,7 +381,7 @@ Obtains all IP addresses by using the network specified by **NetHandle** to reso
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 15.
 
@@ -438,7 +438,7 @@ Performs DNS resolution using the network specified by **NetHandle** based on th
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Model restriction:** This API can be used only in the stage model.
 

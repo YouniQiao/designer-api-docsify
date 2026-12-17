@@ -80,7 +80,7 @@ After this API is called, the system reports acceleration data at the specified 
 
 **Substitutes:** [on](arkts-sensorservice-sensor-on-f.md#onsensortypesensor_type_id_accelerometer)(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER, callback: Callback&lt;AccelerometerResponse&gt;, options?: Options)
 
-**Required permissions:** ohos.permission.ACCELEROMETER
+**Required permissions:** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 **Model restriction:** This API can be used only in the FA model.
 
@@ -228,7 +228,7 @@ If this API is called multiple times for the same app, the last call takes effec
 
 **Substitutes:** [on](arkts-sensorservice-sensor-on-f.md#onsensortypesensor_type_id_gyroscope)(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE, callback: Callback&lt;GyroscopeResponse&gt;, options?: Options)
 
-**Required permissions:** ohos.permission.GYROSCOPE
+**Required permissions:** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 **Model restriction:** This API can be used only in the FA model.
 
@@ -266,7 +266,7 @@ After this API is called, the system reports heart rate data every 5 seconds. If
 
 **Substitutes:** [on](arkts-sensorservice-sensor-on-f.md#onsensortypesensor_type_id_heart_rate)(type: SensorType.SENSOR_TYPE_ID_HEART_RATE, callback: Callback&lt;HeartRateResponse&gt;, options?: Options)
 
-**Required permissions:** ohos.permission.READ_HEALTH_DATA
+**Required permissions:** [ohos.permission.READ_HEALTH_DATA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_health_data)
 
 **Model restriction:** This API can be used only in the FA model.
 
@@ -417,7 +417,7 @@ After this API is called, the system reports data when the step count data chang
 
 **Substitutes:** [on](arkts-sensorservice-sensor-on-f.md#onsensortypesensor_type_id_pedometer)(type: SensorType.SENSOR_TYPE_ID_PEDOMETER, callback: Callback&lt;PedometerResponse&gt;, options?: Options)
 
-**Required permissions:** ohos.permission.ACTIVITY_MOTION
+**Required permissions:** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 **Model restriction:** This API can be used only in the FA model.
 
@@ -455,7 +455,7 @@ After this method is called, the callback registered using **subscribeAccelerome
 
 **Substitutes:** [off](arkts-sensorservice-sensor-off-f.md#offsensortypesensor_type_id_accelerometer)(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER, callback?: Callback&lt;AccelerometerResponse&gt;)
 
-**Required permissions:** ohos.permission.ACCELEROMETER
+**Required permissions:** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 **Model restriction:** This API can be used only in the FA model.
 
@@ -579,7 +579,7 @@ After this method is called, the callback function registered using **subscribeG
 
 **Substitutes:** [off](arkts-sensorservice-sensor-off-f.md#offsensortypesensor_type_id_gyroscope)(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE, callback?: Callback&lt;GyroscopeResponse&gt;)
 
-**Required permissions:** ohos.permission.GYROSCOPE
+**Required permissions:** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 **Model restriction:** This API can be used only in the FA model.
 
@@ -611,7 +611,7 @@ After this method is called, the callback function registered using **subscribeH
 
 **Substitutes:** [off](arkts-sensorservice-sensor-off-f.md#offsensortypesensor_type_id_heart_rate)(type: SensorType.SENSOR_TYPE_ID_HEART_RATE, callback?: Callback&lt;HeartRateResponse&gt;)
 
-**Required permissions:** ohos.permission.READ_HEALTH_DATA
+**Required permissions:** [ohos.permission.READ_HEALTH_DATA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_health_data)
 
 **Model restriction:** This API can be used only in the FA model.
 
@@ -737,7 +737,7 @@ After this method is called, the callback registered using **subscribeStepCounte
 
 **Substitutes:** [off](arkts-sensorservice-sensor-off-f.md#offsensortypesensor_type_id_pedometer)(type: SensorType.SENSOR_TYPE_ID_PEDOMETER, callback?: Callback&lt;PedometerResponse&gt;)
 
-**Required permissions:** ohos.permission.ACTIVITY_MOTION
+**Required permissions:** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 **Model restriction:** This API can be used only in the FA model.
 

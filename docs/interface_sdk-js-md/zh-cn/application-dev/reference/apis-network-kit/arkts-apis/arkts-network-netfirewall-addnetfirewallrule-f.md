@@ -72,7 +72,7 @@ function addNetFirewallRule(rule: NetFirewallRule): Promise<number>
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.MANAGE_NET_FIREWALL
+**需要权限：** [ohos.permission.MANAGE_NET_FIREWALL](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_net_firewall)
 
 <!--Device-netFirewall-function addNetFirewallRule(rule: NetFirewallRule): Promise<int>--><!--Device-netFirewall-function addNetFirewallRule(rule: NetFirewallRule): Promise<int>-End-->
 

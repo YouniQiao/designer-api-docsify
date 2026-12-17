@@ -16,7 +16,7 @@ function queryPrintJobById(jobId: string, callback: AsyncCallback<PrintJob>): vo
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.MANAGE_PRINT_JOB
+**需要权限：** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job)
 
 <!--Device-print-function queryPrintJobById(jobId: string, callback: AsyncCallback<PrintJob>): void--><!--Device-print-function queryPrintJobById(jobId: string, callback: AsyncCallback<PrintJob>): void-End-->
 
@@ -69,7 +69,7 @@ function queryPrintJobById(jobId: string): Promise<PrintJob>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.MANAGE_PRINT_JOB
+**需要权限：** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job)
 
 <!--Device-print-function queryPrintJobById(jobId: string): Promise<PrintJob>--><!--Device-print-function queryPrintJobById(jobId: string): Promise<PrintJob>-End-->
 

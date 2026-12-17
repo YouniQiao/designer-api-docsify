@@ -14,9 +14,9 @@ export interface Updater
 
 **实现机制**：
 
-- 版本检查：向升级包管理服务器查询新版本信息。  
-- 下载管理：支持网络类型选择、暂停/恢复下载、断点续传。  
-- 安装机制：升级包下载完成后解压并写入系统分区，准备重启应用。  
+- 版本检查：向升级包管理服务器查询新版本信息。 
+- 下载管理：支持网络类型选择、暂停/恢复下载、断点续传。 
+- 安装机制：升级包下载完成后解压并写入系统分区，准备重启应用。 
 - 状态管理：维护升级任务状态，支持查询任务信息、清除异常状态、终止升级。
 
 **起始版本：** 9
@@ -65,7 +65,7 @@ checkNewVersion(callback: AsyncCallback<CheckResult>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-checkNewVersion(callback: AsyncCallback<CheckResult>): void--><!--Device-Updater-checkNewVersion(callback: AsyncCallback<CheckResult>): void-End-->
 
@@ -153,7 +153,7 @@ checkNewVersion(): Promise<CheckResult>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-checkNewVersion(): Promise<CheckResult>--><!--Device-Updater-checkNewVersion(): Promise<CheckResult>-End-->
 
@@ -224,18 +224,18 @@ clearError(versionDigestInfo: VersionDigestInfo, clearOptions: ClearOptions, cal
 
 **约束条件**：
 
-- 当upgrade方法执行失败（状态为UPGRADE_FAIL）时，必须调用clearError清除异常状态。  
-- 未调用clearError清除异常状态时，无法重新开始升级流程。  
+- 当upgrade方法执行失败（状态为UPGRADE_FAIL）时，必须调用clearError清除异常状态。 
+- 未调用clearError清除异常状态时，无法重新开始升级流程。 
 - 清除异常后，可以从checkNewVersion重新开始升级流程。
 
 **相关方法**：
 
-- upgrade()：安装升级包（失败后需调用clearError）。  
+- upgrade()：安装升级包（失败后需调用clearError）。 
 - checkNewVersion()：重新检查版本（清除异常后调用）。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-clearError(versionDigestInfo: VersionDigestInfo, clearOptions: ClearOptions, callback: AsyncCallback<void>): void--><!--Device-Updater-clearError(versionDigestInfo: VersionDigestInfo, clearOptions: ClearOptions, callback: AsyncCallback<void>): void-End-->
 
@@ -320,18 +320,18 @@ clearError(versionDigestInfo: VersionDigestInfo, clearOptions: ClearOptions): Pr
 
 **约束关系**：
 
-- 当upgrade方法执行失败（状态为UPGRADE_FAIL）时，必须调用clearError清除异常状态。  
-- 未调用clearError清除异常状态时，无法重新开始升级流程。  
+- 当upgrade方法执行失败（状态为UPGRADE_FAIL）时，必须调用clearError清除异常状态。 
+- 未调用clearError清除异常状态时，无法重新开始升级流程。 
 - 清除异常后，可以从checkNewVersion重新开始升级流程。
 
 **相关方法**：
 
-- upgrade()：安装升级包（失败后需调用clearError）。  
+- upgrade()：安装升级包（失败后需调用clearError）。 
 - checkNewVersion()：重新检查版本（清除异常后调用）。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-clearError(versionDigestInfo: VersionDigestInfo, clearOptions: ClearOptions): Promise<void>--><!--Device-Updater-clearError(versionDigestInfo: VersionDigestInfo, clearOptions: ClearOptions): Promise<void>-End-->
 
@@ -423,20 +423,20 @@ download(
 
 **调用顺序说明**：
 
-- 必须先调用checkNewVersion检查是否有新版本，并获取版本摘要信息。  
-- 必须先调用checkNewVersion检查新版本，且仅当isExistNewVersion为true时可调用本方法下载升级包。  
+- 必须先调用checkNewVersion检查是否有新版本，并获取版本摘要信息。 
+- 必须先调用checkNewVersion检查新版本，且仅当isExistNewVersion为true时可调用本方法下载升级包。 
 - 如果isExistNewVersion为false，表示无新版本，调用本方法会返回“已是最新版本”。
 
 **相关方法**：
 
-- checkNewVersion()：检查新版本（前置方法）。  
-- resumeDownload()：恢复下载（暂停后调用）。  
-- pauseDownload()：暂停下载（下载中调用）。  
+- checkNewVersion()：检查新版本（前置方法）。 
+- resumeDownload()：恢复下载（暂停后调用）。 
+- pauseDownload()：暂停下载（下载中调用）。 
 - upgrade()：安装升级包（下载完成后调用）。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-download(      versionDigestInfo: VersionDigestInfo,      downloadOptions: DownloadOptions,      callback: AsyncCallback<void>    ): void--><!--Device-Updater-download(      versionDigestInfo: VersionDigestInfo,      downloadOptions: DownloadOptions,      callback: AsyncCallback<void>    ): void-End-->
 
@@ -526,20 +526,20 @@ download(versionDigestInfo: VersionDigestInfo, downloadOptions: DownloadOptions)
 
 **调用顺序说明**：
 
-- 必须先调用checkNewVersion检查是否有新版本，并获取版本摘要信息。  
-- 只有当checkNewVersion返回isExistNewVersion为true时，才能调用本方法下载升级包。  
+- 必须先调用checkNewVersion检查是否有新版本，并获取版本摘要信息。 
+- 只有当checkNewVersion返回isExistNewVersion为true时，才能调用本方法下载升级包。 
 - 如果isExistNewVersion为false，表示无新版本，调用本方法会返回"已是最新版本"。
 
 **相关方法**：
 
-- checkNewVersion()：检查新版本（前置方法）。  
-- resumeDownload()：恢复下载（暂停后调用）。  
-- pauseDownload()：暂停下载（下载中调用）。  
+- checkNewVersion()：检查新版本（前置方法）。 
+- resumeDownload()：恢复下载（暂停后调用）。 
+- pauseDownload()：暂停下载（下载中调用）。 
 - upgrade()：安装升级包（download方法下载完成后调用）。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-download(versionDigestInfo: VersionDigestInfo, downloadOptions: DownloadOptions): Promise<void>--><!--Device-Updater-download(versionDigestInfo: VersionDigestInfo, downloadOptions: DownloadOptions): Promise<void>-End-->
 
@@ -631,13 +631,13 @@ getCurrentVersionDescription(
 
 **相关方法**：
 
-- getCurrentVersionInfo()：获取当前版本信息(版本号、设备名等)，可独立调用。  
-- getCurrentVersionDescription()：获取当前版本描述信息，适合向用户展示。  
+- getCurrentVersionInfo()：获取当前版本信息(版本号、设备名等)，可独立调用。 
+- getCurrentVersionDescription()：获取当前版本描述信息，适合向用户展示。 
 - 两者可配合使用：先通过getCurrentVersionInfo获取基础信息，再通过本方法获取详细描述进行展示。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getCurrentVersionDescription(      descriptionOptions: DescriptionOptions,      callback: AsyncCallback<Array<ComponentDescription>>    ): void--><!--Device-Updater-getCurrentVersionDescription(      descriptionOptions: DescriptionOptions,      callback: AsyncCallback<Array<ComponentDescription>>    ): void-End-->
 
@@ -714,13 +714,13 @@ getCurrentVersionDescription(descriptionOptions: DescriptionOptions): Promise<Ar
 
 **相关方法**：
 
-- getCurrentVersionInfo()：获取当前版本信息(版本号、设备名等)，可独立调用。  
-- getCurrentVersionDescription()：获取当前版本描述信息，适合向用户展示。  
+- getCurrentVersionInfo()：获取当前版本信息(版本号、设备名等)，可独立调用。 
+- getCurrentVersionDescription()：获取当前版本描述信息，适合向用户展示。 
 - 两者可配合使用：先通过getCurrentVersionInfo获取基础信息，再通过本方法获取详细描述进行展示。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getCurrentVersionDescription(descriptionOptions: DescriptionOptions): Promise<Array<ComponentDescription>>--><!--Device-Updater-getCurrentVersionDescription(descriptionOptions: DescriptionOptions): Promise<Array<ComponentDescription>>-End-->
 
@@ -800,7 +800,7 @@ getCurrentVersionInfo(callback: AsyncCallback<CurrentVersionInfo>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getCurrentVersionInfo(callback: AsyncCallback<CurrentVersionInfo>): void--><!--Device-Updater-getCurrentVersionInfo(callback: AsyncCallback<CurrentVersionInfo>): void-End-->
 
@@ -874,7 +874,7 @@ getCurrentVersionInfo(): Promise<CurrentVersionInfo>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getCurrentVersionInfo(): Promise<CurrentVersionInfo>--><!--Device-Updater-getCurrentVersionInfo(): Promise<CurrentVersionInfo>-End-->
 
@@ -947,12 +947,12 @@ getNewVersionDescription(
 
 **调用说明**：
 
-- 需先调用checkNewVersion检查是否有新版本，并获取版本摘要信息。  
+- 需先调用checkNewVersion检查是否有新版本，并获取版本摘要信息。 
 - versionDigestInfo参数从checkNewVersion返回结果中获取，须先调用checkNewVersion。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getNewVersionDescription(      versionDigestInfo: VersionDigestInfo,      descriptionOptions: DescriptionOptions,      callback: AsyncCallback<Array<ComponentDescription>>    ): void--><!--Device-Updater-getNewVersionDescription(      versionDigestInfo: VersionDigestInfo,      descriptionOptions: DescriptionOptions,      callback: AsyncCallback<Array<ComponentDescription>>    ): void-End-->
 
@@ -1039,12 +1039,12 @@ getNewVersionDescription(
 
 **调用说明**：
 
-- 需先调用checkNewVersion检查是否有新版本，并获取版本摘要信息。  
+- 需先调用checkNewVersion检查是否有新版本，并获取版本摘要信息。 
 - versionDigestInfo参数从checkNewVersion返回结果中获取。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getNewVersionDescription(      versionDigestInfo: VersionDigestInfo,      descriptionOptions: DescriptionOptions    ): Promise<Array<ComponentDescription>>--><!--Device-Updater-getNewVersionDescription(      versionDigestInfo: VersionDigestInfo,      descriptionOptions: DescriptionOptions    ): Promise<Array<ComponentDescription>>-End-->
 
@@ -1136,24 +1136,24 @@ getNewVersionInfo(callback: AsyncCallback<NewVersionInfo>): void
 
 **调用顺序**：
 
-- 必须先调用checkNewVersion检查是否有新版本。  
+- 必须先调用checkNewVersion检查是否有新版本。 
 - 仅当checkNewVersion返回isExistNewVersion为true时可调用。
 
 **相关方法**：
 
-- checkNewVersion()：检查是否有新版本（前置方法）。  
-- getNewVersionInfo()：获取新版本技术信息(版本号、组件详情)，适合版本管理和诊断场景。  
-- getNewVersionDescription()：获取新版本描述文本(版本说明内容)，适合向用户展示更新内容的场景。  
+- checkNewVersion()：检查是否有新版本（前置方法）。 
+- getNewVersionInfo()：获取新版本技术信息(版本号、组件详情)，适合版本管理和诊断场景。 
+- getNewVersionDescription()：获取新版本描述文本(版本说明内容)，适合向用户展示更新内容的场景。 
 - download()：下载升级包（后续方法）。
 
 **约束和限制**：
 
-- 本方法为在线升级功能，依赖设备厂商部署的升级包管理服务器。  
+- 本方法为在线升级功能，依赖设备厂商部署的升级包管理服务器。 
 - 必须先调用checkNewVersion检查是否有新版本，且仅当isExistNewVersion为true时调用。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getNewVersionInfo(callback: AsyncCallback<NewVersionInfo>): void--><!--Device-Updater-getNewVersionInfo(callback: AsyncCallback<NewVersionInfo>): void-End-->
 
@@ -1225,24 +1225,24 @@ getNewVersionInfo(): Promise<NewVersionInfo>
 
 **调用顺序**：
 
-- 必须先调用checkNewVersion检查是否有新版本。  
+- 必须先调用checkNewVersion检查是否有新版本。 
 - 只有当checkNewVersion返回isExistNewVersion为true时，才能调用此方法获取新版本详细信息。
 
 **相关方法**：
 
-- checkNewVersion()：检查是否有新版本（前置方法）。  
-- getNewVersionInfo()：获取新版本技术信息(版本号、组件详情)，适合版本管理和诊断场景。  
-- getNewVersionDescription()：获取新版本描述文本(版本说明内容)，适合向用户展示更新内容的场景。  
+- checkNewVersion()：检查是否有新版本（前置方法）。 
+- getNewVersionInfo()：获取新版本技术信息(版本号、组件详情)，适合版本管理和诊断场景。 
+- getNewVersionDescription()：获取新版本描述文本(版本说明内容)，适合向用户展示更新内容的场景。 
 - download()：下载升级包（后续方法）。
 
 **约束和限制**：
 
-- 本方法为在线升级功能，依赖设备厂商部署的升级包管理服务器。  
+- 本方法为在线升级功能，依赖设备厂商部署的升级包管理服务器。 
 - 必须先调用checkNewVersion检查是否有新版本，且仅当isExistNewVersion为true时调用。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getNewVersionInfo(): Promise<NewVersionInfo>--><!--Device-Updater-getNewVersionInfo(): Promise<NewVersionInfo>-End-->
 
@@ -1310,20 +1310,20 @@ getTaskInfo(callback: AsyncCallback<TaskInfo>): void
 
 **相关方法**：
 
-- download()：下载升级包(可在下载过程中调用getTaskInfo查询下载进度和状态)。  
-- upgrade()：安装升级包(可在安装过程中调用getTaskInfo查询安装进度和状态)。  
-- pauseDownload()：暂停下载(暂停后可调用getTaskInfo查询暂停状态)。  
+- download()：下载升级包(可在下载过程中调用getTaskInfo查询下载进度和状态)。 
+- upgrade()：安装升级包(可在安装过程中调用getTaskInfo查询安装进度和状态)。 
+- pauseDownload()：暂停下载(暂停后可调用getTaskInfo查询暂停状态)。 
 - terminateUpgrade()：终止升级(终止后可调用getTaskInfo查询任务取消状态)。
 
 **调用时机**：
 
-- 推荐在调用download或upgrade开始升级任务后，按需调用getTaskInfo查询任务进度。  
-- 在升级流程中可通过事件监听(on方法)实时获取进度，或通过getTaskInfo主动查询当前状态。  
+- 推荐在调用download或upgrade开始升级任务后，按需调用getTaskInfo查询任务进度。 
+- 在升级流程中可通过事件监听(on方法)实时获取进度，或通过getTaskInfo主动查询当前状态。 
 - 在异常或中断场景下可调用getTaskInfo确认任务状态后决定后续操作。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getTaskInfo(callback: AsyncCallback<TaskInfo>): void--><!--Device-Updater-getTaskInfo(callback: AsyncCallback<TaskInfo>): void-End-->
 
@@ -1394,20 +1394,20 @@ getTaskInfo(): Promise<TaskInfo>
 
 **相关方法**：
 
-- download()：下载升级包(可在下载过程中调用getTaskInfo查询下载进度和状态)。  
-- upgrade()：安装升级包(可在安装过程中调用getTaskInfo查询安装进度和状态)。  
-- pauseDownload()：暂停下载(暂停后可调用getTaskInfo查询暂停状态)。  
+- download()：下载升级包(可在下载过程中调用getTaskInfo查询下载进度和状态)。 
+- upgrade()：安装升级包(可在安装过程中调用getTaskInfo查询安装进度和状态)。 
+- pauseDownload()：暂停下载(暂停后可调用getTaskInfo查询暂停状态)。 
 - terminateUpgrade()：终止升级(终止后可调用getTaskInfo查询任务取消状态)。
 
 **调用时机**：
 
-- 推荐在调用download或upgrade开始升级任务后，定期调用getTaskInfo查询任务进度。  
-- 在升级流程中可通过事件监听(on方法)实时获取进度，或通过getTaskInfo主动查询当前状态。  
+- 推荐在调用download或upgrade开始升级任务后，定期调用getTaskInfo查询任务进度。 
+- 在升级流程中可通过事件监听(on方法)实时获取进度，或通过getTaskInfo主动查询当前状态。 
 - 在异常或中断场景下可调用getTaskInfo确认任务状态后决定后续操作。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getTaskInfo(): Promise<TaskInfo>--><!--Device-Updater-getTaskInfo(): Promise<TaskInfo>-End-->
 
@@ -1476,7 +1476,7 @@ getUpgradePolicy(callback: AsyncCallback<UpgradePolicy>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getUpgradePolicy(callback: AsyncCallback<UpgradePolicy>): void--><!--Device-Updater-getUpgradePolicy(callback: AsyncCallback<UpgradePolicy>): void-End-->
 
@@ -1546,7 +1546,7 @@ getUpgradePolicy(): Promise<UpgradePolicy>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getUpgradePolicy(): Promise<UpgradePolicy>--><!--Device-Updater-getUpgradePolicy(): Promise<UpgradePolicy>-End-->
 
@@ -1614,8 +1614,8 @@ off(eventClassifyInfo: EventClassifyInfo, taskCallback?: UpgradeTaskCallback): v
 
 **配对调用说明**：
 
-- 与on()配对使用，用于取消已注册的事件监听。  
-- 必须在已通过on()注册监听后，才能调用本方法取消监听。  
+- 与on()配对使用，用于取消已注册的事件监听。 
+- 必须在已通过on()注册监听后，才能调用本方法取消监听。 
 - 建议在升级流程结束后或页面销毁时调用，及时释放资源。
 
 **起始版本：** 9
@@ -1685,13 +1685,13 @@ on(eventClassifyInfo: EventClassifyInfo, taskCallback: UpgradeTaskCallback): voi
 
 **配对调用**：
 
-- 调用on()注册监听后，必须在不再需要监听时调用off()取消监听。  
-- 未调用off()取消监听会导致内存泄漏，影响系统性能。  
+- 调用on()注册监听后，必须在不再需要监听时调用off()取消监听。 
+- 未调用off()取消监听会导致内存泄漏，影响系统性能。 
 - 建议在升级流程结束后或页面销毁时调用off()。
 
 **使用建议**：
 
-- 在调用download、upgrade等长时间操作前注册监听。  
+- 在调用download、upgrade等长时间操作前注册监听。 
 - 在操作完成或收到最终事件（如EVENT_DOWNLOAD_SUCCESS、EVENT_UPGRADE_SUCCESS）后取消监听。
 
 **相关方法**：
@@ -1773,13 +1773,13 @@ pauseDownload(
 
 **状态转换说明**：
 
-- 暂停后可调用resumeDownload()恢复下载。  
-- 暂停后可通过getTaskInfo()查询当前任务状态。  
+- 暂停后可调用resumeDownload()恢复下载。 
+- 暂停后可通过getTaskInfo()查询当前任务状态。 
 - 暂停后不能直接调用upgrade()安装，必须先恢复下载并完成后再安装。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-pauseDownload(      versionDigestInfo: VersionDigestInfo,      pauseDownloadOptions: PauseDownloadOptions,      callback: AsyncCallback<void>    ): void--><!--Device-Updater-pauseDownload(      versionDigestInfo: VersionDigestInfo,      pauseDownloadOptions: PauseDownloadOptions,      callback: AsyncCallback<void>    ): void-End-->
 
@@ -1867,13 +1867,13 @@ pauseDownload(versionDigestInfo: VersionDigestInfo, pauseDownloadOptions: PauseD
 
 **状态转换说明**：
 
-- 暂停后可调用resumeDownload()恢复下载。  
-- 暂停后可通过getTaskInfo()查询当前任务状态。  
+- 暂停后可调用resumeDownload()恢复下载。 
+- 暂停后可通过getTaskInfo()查询当前任务状态。 
 - 暂停后不能直接调用upgrade()安装，必须先恢复下载完成后再安装。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-pauseDownload(versionDigestInfo: VersionDigestInfo, pauseDownloadOptions: PauseDownloadOptions): Promise<void>--><!--Device-Updater-pauseDownload(versionDigestInfo: VersionDigestInfo, pauseDownloadOptions: PauseDownloadOptions): Promise<void>-End-->
 
@@ -1964,12 +1964,12 @@ resumeDownload(
 
 **配对调用说明**：
 
-- 与pauseDownload()成对使用，用于控制下载流程的暂停和恢复。  
+- 与pauseDownload()成对使用，用于控制下载流程的暂停和恢复。 
 - 必须在调用pauseDownload()暂停下载后才能调用此方法恢复下载。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-resumeDownload(      versionDigestInfo: VersionDigestInfo,      resumeDownloadOptions: ResumeDownloadOptions,      callback: AsyncCallback<void>    ): void--><!--Device-Updater-resumeDownload(      versionDigestInfo: VersionDigestInfo,      resumeDownloadOptions: ResumeDownloadOptions,      callback: AsyncCallback<void>    ): void-End-->
 
@@ -2053,12 +2053,12 @@ resumeDownload(versionDigestInfo: VersionDigestInfo, resumeDownloadOptions: Resu
 
 **配对调用说明**：
 
-- 与pauseDownload()成对使用，用于控制下载流程的暂停和恢复。  
+- 与pauseDownload()成对使用，用于控制下载流程的暂停和恢复。 
 - 必须在调用pauseDownload()暂停下载后才能调用此方法恢复下载。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-resumeDownload(versionDigestInfo: VersionDigestInfo, resumeDownloadOptions: ResumeDownloadOptions): Promise<void>--><!--Device-Updater-resumeDownload(versionDigestInfo: VersionDigestInfo, resumeDownloadOptions: ResumeDownloadOptions): Promise<void>-End-->
 
@@ -2146,7 +2146,7 @@ setUpgradePolicy(policy: UpgradePolicy, callback: AsyncCallback<void>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-setUpgradePolicy(policy: UpgradePolicy, callback: AsyncCallback<void>): void--><!--Device-Updater-setUpgradePolicy(policy: UpgradePolicy, callback: AsyncCallback<void>): void-End-->
 
@@ -2224,7 +2224,7 @@ setUpgradePolicy(policy: UpgradePolicy): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-setUpgradePolicy(policy: UpgradePolicy): Promise<void>--><!--Device-Updater-setUpgradePolicy(policy: UpgradePolicy): Promise<void>-End-->
 
@@ -2303,20 +2303,20 @@ terminateUpgrade(callback: AsyncCallback<void>): void
 
 **状态转换说明**：
 
-- 仅在下载或安装过程中可以调用此方法终止升级。  
-- 终止后任务状态变更为已取消。  
-- 终止后可通过getTaskInfo查询当前任务状态。  
+- 仅在下载或安装过程中可以调用此方法终止升级。 
+- 终止后任务状态变更为已取消。 
+- 终止后可通过getTaskInfo查询当前任务状态。 
 - 终止后如需重新升级，建议调用clearError清除异常状态后重新开始。
 
 **相关方法**：
 
-- download()/upgrade()：可被终止的方法。  
-- getTaskInfo()：查询任务状态。  
+- download()/upgrade()：可被终止的方法。 
+- getTaskInfo()：查询任务状态。 
 - clearError()：清除异常状态（终止后如需重新升级）。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-terminateUpgrade(callback: AsyncCallback<void>): void--><!--Device-Updater-terminateUpgrade(callback: AsyncCallback<void>): void-End-->
 
@@ -2385,20 +2385,20 @@ terminateUpgrade(): Promise<void>
 
 **状态转换说明**：
 
-- 仅在下载或安装过程中可以调用此方法终止升级。  
-- 终止后任务状态变更为已取消。  
-- 终止后可通过getTaskInfo查询当前任务状态。  
+- 仅在下载或安装过程中可以调用此方法终止升级。 
+- 终止后任务状态变更为已取消。 
+- 终止后可通过getTaskInfo查询当前任务状态。 
 - 终止后如需重新升级，建议调用clearError清除异常状态后重新开始。
 
 **相关方法**：
 
-- download()/upgrade()：可被终止的方法。  
-- getTaskInfo()：查询任务状态。  
+- download()/upgrade()：可被终止的方法。 
+- getTaskInfo()：查询任务状态。 
 - clearError()：清除异常状态（终止后如需重新升级）。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-terminateUpgrade(): Promise<void>--><!--Device-Updater-terminateUpgrade(): Promise<void>-End-->
 
@@ -2473,8 +2473,8 @@ upgrade(versionDigestInfo: VersionDigestInfo, upgradeOptions: UpgradeOptions, ca
 
 **状态转换说明**：
 
-- 应在下载完成后调用此方法安装升级包。  
-- 安装过程中可通过terminateUpgrade()终止升级。  
+- 应在下载完成后调用此方法安装升级包。 
+- 安装过程中可通过terminateUpgrade()终止升级。 
 - 安装完成后设备将重启以应用新版本。
 
 **失败处理**：
@@ -2483,7 +2483,7 @@ upgrade(versionDigestInfo: VersionDigestInfo, upgradeOptions: UpgradeOptions, ca
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-upgrade(versionDigestInfo: VersionDigestInfo, upgradeOptions: UpgradeOptions, callback: AsyncCallback<void>): void--><!--Device-Updater-upgrade(versionDigestInfo: VersionDigestInfo, upgradeOptions: UpgradeOptions, callback: AsyncCallback<void>): void-End-->
 
@@ -2574,8 +2574,8 @@ upgrade(versionDigestInfo: VersionDigestInfo, upgradeOptions: UpgradeOptions): P
 
 **状态转换说明**：
 
-- 应在下载完成后调用此方法安装升级包。  
-- 安装过程中可通过terminateUpgrade()终止升级。  
+- 应在下载完成后调用此方法安装升级包。 
+- 安装过程中可通过terminateUpgrade()终止升级。 
 - 安装完成后设备将重启以应用新版本。
 
 **失败处理**：
@@ -2584,7 +2584,7 @@ upgrade(versionDigestInfo: VersionDigestInfo, upgradeOptions: UpgradeOptions): P
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_SYSTEM
+**需要权限：** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-upgrade(versionDigestInfo: VersionDigestInfo, upgradeOptions: UpgradeOptions): Promise<void>--><!--Device-Updater-upgrade(versionDigestInfo: VersionDigestInfo, upgradeOptions: UpgradeOptions): Promise<void>-End-->
 

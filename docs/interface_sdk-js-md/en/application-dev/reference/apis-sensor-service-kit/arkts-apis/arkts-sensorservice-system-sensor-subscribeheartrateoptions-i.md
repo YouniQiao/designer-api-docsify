@@ -12,7 +12,7 @@ Configures the parameters for subscribing to the heart rate sensor, including th
 
 **Substitutes:** [HEART_RATE](arkts-sensorservice-sensor-sensorid-e.md#heart_rate)
 
-**Required permissions:** ohos.permission.READ_HEALTH_DATA
+**Required permissions:** [ohos.permission.READ_HEALTH_DATA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_health_data)
 
 <!--Device-unnamed-export interface SubscribeHeartRateOptions--><!--Device-unnamed-export interface SubscribeHeartRateOptions-End-->
 
@@ -34,13 +34,20 @@ Callback invoked when an API call fails. The callback parameters are **data** of
 
 **Type:** (data: string, code: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | string | Yes |  |
+| code | number | Yes |  |
+
 **Since:** 3
 
 **Deprecated since:** 8
 
 **Substitutes:** on
 
-**Required permissions:** ohos.permission.READ_HEALTH_DATA
+**Required permissions:** [ohos.permission.READ_HEALTH_DATA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_health_data)
 
 **Model restriction:** This API can be used only in the FA model.
 
@@ -58,13 +65,19 @@ Callback invoked when the heart rate sensor data changes. The callback parameter
 
 **Type:** (data: HeartRateResponse) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | [HeartRateResponse](arkts-sensorservice-system-sensor-heartrateresponse-i.md) | Yes |  |
+
 **Since:** 3
 
 **Deprecated since:** 8
 
 **Substitutes:** on
 
-**Required permissions:** ohos.permission.READ_HEALTH_DATA
+**Required permissions:** [ohos.permission.READ_HEALTH_DATA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_health_data)
 
 **Model restriction:** This API can be used only in the FA model.
 

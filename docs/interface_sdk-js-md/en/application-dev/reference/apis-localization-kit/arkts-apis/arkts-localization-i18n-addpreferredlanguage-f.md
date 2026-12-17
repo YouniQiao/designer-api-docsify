@@ -18,7 +18,7 @@ Adds a preferred language to the specified position on the preferred language li
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+**Required permissions:** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-i18n-export function addPreferredLanguage(language: string, index?: int): boolean--><!--Device-i18n-export function addPreferredLanguage(language: string, index?: int): boolean-End-->
 

@@ -30,7 +30,7 @@ createOsAccountSubProfile(osAccountLocalId: number): Promise<OsAccountSubProfile
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -98,7 +98,7 @@ deleteOsAccountSubProfile(osAccountLocalId: number, subProfileId: number): Promi
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -346,7 +346,7 @@ getOsAccountSubProfile(subProfileId: number): Promise<OsAccountSubProfile>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.GET_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.GET_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_local_accounts)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -411,7 +411,7 @@ getOsAccountSubProfile(osAccountLocalId: number, subProfileId: number): Promise<
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.GET_LOCAL_ACCOUNTS and ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.GET_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_local_accounts) and [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -478,7 +478,7 @@ getOsAccountSubProfileIds(): Promise<number[]>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.GET_LOCAL_ACCOUNT_IDENTIFIERS
+**需要权限：** [ohos.permission.GET_LOCAL_ACCOUNT_IDENTIFIERS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_local_account_identifiers)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -533,7 +533,7 @@ getOsAccountSubProfileIds(osAccountLocalId: number): Promise<number[]>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.GET_LOCAL_ACCOUNT_IDENTIFIERS
+**需要权限：** [ohos.permission.GET_LOCAL_ACCOUNT_IDENTIFIERS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_local_account_identifiers)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -703,7 +703,7 @@ switchOsAccountSubProfile(osAccountLocalId: number, subProfileId: number): Promi
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

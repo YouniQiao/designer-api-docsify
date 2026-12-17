@@ -24,7 +24,7 @@ import { inputMethodEngine } from '@kit.IMEKit';
 getContent(): string
 ```
 
-获取span的内容。<br> <br>  
+获取span的内容。<br> <br> 
 > **注意** <br> <br> &gt;如果span类型为图片，则内容为图片插入ArkUI富文本组件时携带的标签信息。
 
 **起始版本：** 26.1.0

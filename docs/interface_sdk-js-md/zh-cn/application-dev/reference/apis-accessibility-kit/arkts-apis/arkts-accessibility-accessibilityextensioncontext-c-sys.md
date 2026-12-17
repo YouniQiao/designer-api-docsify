@@ -23,9 +23,9 @@ AccessibilityExtensionContext是AccessibilityExtensionAbility上下文环境，�
 ```ts
 import { AccessibilityExtensionAbility } from '@kit.AccessibilityKit';
 class EntryAbility extends AccessibilityExtensionAbility {
-  onConnect(): void {
-    let axContext = this.context; 
-  } 
+ onConnect(): void {
+ let axContext = this.context; 
+ } 
 }
 ```
 
@@ -39,7 +39,7 @@ addAccessibilityVirtualNodes(elementId: number, windowId: number, nodes: Array<A
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -137,7 +137,7 @@ getAccessibilityFocusedElement(): Promise<AccessibilityElement>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionContext-getAccessibilityFocusedElement(): Promise<AccessibilityElement>--><!--Device-AccessibilityExtensionContext-getAccessibilityFocusedElement(): Promise<AccessibilityElement>-End-->
 
@@ -217,7 +217,7 @@ getAccessibilityWindowsSync(displayId?: number): Array<AccessibilityElement>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionContext-getAccessibilityWindowsSync(displayId?: long): Array<AccessibilityElement>--><!--Device-AccessibilityExtensionContext-getAccessibilityWindowsSync(displayId?: long): Array<AccessibilityElement>-End-->
 
@@ -331,7 +331,7 @@ getDefaultFocusedElementIds(windowId: number): Promise<Array<number>>
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 | [9300003](../errorcode-accessibility.md#9300003-不具备执行该操作的无障碍权限) | No accessibility permission to perform the operation. |
 
 <!--Del-->
@@ -416,7 +416,7 @@ getElements(windowId: number, elementId?: number): Promise<Array<AccessibilityEl
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 | [9300003](../errorcode-accessibility.md#9300003-不具备执行该操作的无障碍权限) | No accessibility permission to perform the operation. |
 
 <!--Del-->
@@ -481,7 +481,7 @@ getRootInActiveWindow(windowId?: number): Promise<AccessibilityElement>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionContext-getRootInActiveWindow(windowId?: int): Promise<AccessibilityElement>--><!--Device-AccessibilityExtensionContext-getRootInActiveWindow(windowId?: int): Promise<AccessibilityElement>-End-->
 
@@ -569,7 +569,7 @@ holdRunningLockSync(): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionContext-holdRunningLockSync(): void--><!--Device-AccessibilityExtensionContext-holdRunningLockSync(): void-End-->
 
@@ -641,7 +641,7 @@ notifyDisconnect(): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionContext-notifyDisconnect(): void--><!--Device-AccessibilityExtensionContext-notifyDisconnect(): void-End-->
 
@@ -711,7 +711,7 @@ off(type: 'preDisconnect', callback?: Callback<void>): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionContext-off(type: 'preDisconnect', callback?: Callback<void>): void--><!--Device-AccessibilityExtensionContext-off(type: 'preDisconnect', callback?: Callback<void>): void-End-->
 
@@ -790,7 +790,7 @@ on(type: 'preDisconnect', callback: Callback<void>): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionContext-on(type: 'preDisconnect', callback: Callback<void>): void--><!--Device-AccessibilityExtensionContext-on(type: 'preDisconnect', callback: Callback<void>): void-End-->
 
@@ -869,7 +869,7 @@ removeAccessibilityVirtualNodes(elementId: number, windowId: number): Promise<Op
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -982,7 +982,7 @@ startAbility(want: Want): Promise<void>
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | The application does not have the permission required to call the API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 
 <!--Del-->
 **示例**
@@ -1046,7 +1046,7 @@ unholdRunningLockSync(): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionContext-unholdRunningLockSync(): void--><!--Device-AccessibilityExtensionContext-unholdRunningLockSync(): void-End-->
 
@@ -1116,7 +1116,7 @@ updateAccessibilityElementProperty(elementId: number, windowId: number, node: Ac
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

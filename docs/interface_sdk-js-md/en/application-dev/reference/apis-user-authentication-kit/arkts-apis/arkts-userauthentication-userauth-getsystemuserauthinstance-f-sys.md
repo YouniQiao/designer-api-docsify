@@ -22,7 +22,7 @@ Obtain the [SystemUserAuthInstance](arkts-userauthentication-userauth-systemuser
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ACCESS_USER_AUTH_INTERNAL
+**Required permissions:** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-userAuth-function getSystemUserAuthInstance(authParam: AuthParam): SystemUserAuthInstance--><!--Device-userAuth-function getSystemUserAuthInstance(authParam: AuthParam): SystemUserAuthInstance-End-->
 

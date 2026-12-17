@@ -16,7 +16,7 @@ Resumes the distributed hardware service on the controlled device. This API uses
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.ACCESS_DISTRIBUTED_HARDWARE
+**Required permissions:** [ohos.permission.ACCESS_DISTRIBUTED_HARDWARE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_distributed_hardware)
 
 <!--Device-hardwareManager-function resumeDistributedHardware(description: HardwareDescriptor): Promise<void>--><!--Device-hardwareManager-function resumeDistributedHardware(description: HardwareDescriptor): Promise<void>-End-->
 

@@ -18,7 +18,7 @@ Creates a server listening socket. This API uses an asynchronous callback to ret
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 <!--Device-socket-function sppListen(name: string, options: SppOptions, callback: AsyncCallback<int>): void--><!--Device-socket-function sppListen(name: string, options: SppOptions, callback: AsyncCallback<int>): void-End-->
 

@@ -126,7 +126,7 @@ isMultiSelectionEnabled?: boolean
 
 Whether to enable multi-select clustering during drag operations. **true** to enable, **false** otherwise. This parameter takes effect only for the [grid items](arkts-arkui-griditem-comp.md) and [list items](arkts-arkui-listitem-comp.md) in the [Grid](arkts-arkui-grid-comp.md) and [List](arkts-arkui-list-comp.md) containers.
 
-When this feature is enabled, child components cannot be dragged individually. Preview priority: string in [dragPreview](arkts-arkui-common-comp-commonmethod-c.md#dragpreview-1) &gt; PixelMap in **dragPreview**  
+When this feature is enabled, child components cannot be dragged individually. Preview priority: string in [dragPreview](arkts-arkui-common-comp-commonmethod-c.md#dragpreview-1) &gt; PixelMap in **dragPreview** 
 > component snapshot. Builder previews not supported.
 
 This parameter is incompatible with bindContextMenu](ts-universal-attributes-menu.md#bindcontextmenu12) using **isShown** parameter.

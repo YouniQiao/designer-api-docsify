@@ -16,7 +16,7 @@ Notifies the print service of the print app events. This API uses a promise to r
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MANAGE_PRINT_JOB
+**Required permissions:** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job)
 
 <!--Device-print-function notifyPrintServiceEvent(event: ApplicationEvent): Promise<void>--><!--Device-print-function notifyPrintServiceEvent(event: ApplicationEvent): Promise<void>-End-->
 
@@ -72,7 +72,7 @@ Notifies the print service of the print app events. This API uses a promise to r
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.MANAGE_PRINT_JOB
+**Required permissions:** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job)
 
 <!--Device-print-function notifyPrintServiceEvent(event: ApplicationEvent, jobId: string): Promise<void>--><!--Device-print-function notifyPrintServiceEvent(event: ApplicationEvent, jobId: string): Promise<void>-End-->
 

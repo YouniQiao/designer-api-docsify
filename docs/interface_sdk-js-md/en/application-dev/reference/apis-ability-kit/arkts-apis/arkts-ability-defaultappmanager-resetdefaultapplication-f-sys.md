@@ -16,7 +16,7 @@ Resets the default application for a user based on a system-defined application 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.SET_DEFAULT_APPLICATION
+**Required permissions:** [ohos.permission.SET_DEFAULT_APPLICATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_default_application)
 
 <!--Device-defaultAppManager-function resetDefaultApplication(type: string, userId: int, callback: AsyncCallback<void>) : void--><!--Device-defaultAppManager-function resetDefaultApplication(type: string, userId: int, callback: AsyncCallback<void>) : void-End-->
 
@@ -92,7 +92,7 @@ Resets the default application based on a system-defined application type, a fil
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.SET_DEFAULT_APPLICATION
+**Required permissions:** [ohos.permission.SET_DEFAULT_APPLICATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_default_application)
 
 <!--Device-defaultAppManager-function resetDefaultApplication(type: string, callback: AsyncCallback<void>) : void--><!--Device-defaultAppManager-function resetDefaultApplication(type: string, callback: AsyncCallback<void>) : void-End-->
 
@@ -163,7 +163,7 @@ Resets the default application based on a system-defined application type, a fil
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.SET_DEFAULT_APPLICATION
+**Required permissions:** [ohos.permission.SET_DEFAULT_APPLICATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_default_application)
 
 <!--Device-defaultAppManager-function resetDefaultApplication(type: string, userId?: int) : Promise<void>--><!--Device-defaultAppManager-function resetDefaultApplication(type: string, userId?: int) : Promise<void>-End-->
 

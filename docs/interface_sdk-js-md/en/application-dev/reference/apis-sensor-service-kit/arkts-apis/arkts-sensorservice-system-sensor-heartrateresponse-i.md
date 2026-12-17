@@ -12,7 +12,7 @@ Defines a response object of the callback function after the heart rate sensor d
 
 **Substitutes:** [HeartRateResponse](arkts-sensorservice-sensor-heartrateresponse-i.md)
 
-**Required permissions:** ohos.permission.READ_HEALTH_DATA
+**Required permissions:** [ohos.permission.READ_HEALTH_DATA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_health_data)
 
 <!--Device-unnamed-export interface HeartRateResponse--><!--Device-unnamed-export interface HeartRateResponse-End-->
 
@@ -40,7 +40,7 @@ Heart rate, in bpm. Value range: The value is the actually reported physical qua
 
 **Substitutes:** [heartRate](arkts-sensorservice-sensor-heartrateresponse-i.md#heartrate)
 
-**Required permissions:** ohos.permission.READ_HEALTH_DATA
+**Required permissions:** [ohos.permission.READ_HEALTH_DATA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_health_data)
 
 **Model restriction:** This API can be used only in the FA model.
 

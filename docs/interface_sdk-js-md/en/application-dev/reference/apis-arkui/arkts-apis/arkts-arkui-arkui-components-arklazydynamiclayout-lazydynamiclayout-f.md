@@ -24,10 +24,6 @@ Defines LazyDynamicLayout Component.
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
-### Child Components
-
-Child components are supported.
-
 **Parameters:**
 
 | Name | Type | Mandatory | Description |
@@ -39,3 +35,7 @@ Child components are supported.
 | Type | Description |
 | --- | --- |
 | [LazyDynamicLayoutAttribute](arkts-arkui-arkui-components-arklazydynamiclayout-lazydynamiclayoutattribute-c.md) |  |
+
+### Child Components
+
+Child components are supported.

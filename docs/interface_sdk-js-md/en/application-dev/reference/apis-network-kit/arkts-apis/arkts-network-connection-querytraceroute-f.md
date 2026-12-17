@@ -22,7 +22,7 @@ Queries the network route tracing information. This API uses a promise to return
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.INTERNET and ohos.permission.ACCESS_NET_TRACE_INFO and ohos.permission.LOCATION and ohos.permission.APPROXIMATELY_LOCATION
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet) and [ohos.permission.ACCESS_NET_TRACE_INFO](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_net_trace_info) and [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 **Model restriction:** This API can be used only in the stage model.
 

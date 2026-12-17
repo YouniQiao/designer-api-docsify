@@ -30,7 +30,7 @@ appendBundles(bundlesToBackup: string[], infos?: string[]): Promise<void>
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-SessionBackup-appendBundles(bundlesToBackup: string[], infos?: string[]): Promise<void>--><!--Device-SessionBackup-appendBundles(bundlesToBackup: string[], infos?: string[]): Promise<void>-End-->
 
@@ -181,7 +181,7 @@ appendBundles(bundlesToBackup: string[], callback: AsyncCallback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-SessionBackup-appendBundles(bundlesToBackup: string[], callback: AsyncCallback<void>): void--><!--Device-SessionBackup-appendBundles(bundlesToBackup: string[], callback: AsyncCallback<void>): void-End-->
 
@@ -285,7 +285,7 @@ cancel(bundleName: string): number
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-SessionBackup-cancel(bundleName: string): int--><!--Device-SessionBackup-cancel(bundleName: string): int-End-->
 
@@ -387,7 +387,7 @@ cleanBundleTempDir(bundleName: string): Promise<boolean>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-SessionBackup-cleanBundleTempDir(bundleName: string): Promise<boolean>--><!--Device-SessionBackup-cleanBundleTempDir(bundleName: string): Promise<boolean>-End-->
 
@@ -493,7 +493,7 @@ constructor(callbacks: GeneralCallbacks)
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-SessionBackup-constructor(callbacks: GeneralCallbacks)--><!--Device-SessionBackup-constructor(callbacks: GeneralCallbacks)-End-->
 
@@ -569,7 +569,7 @@ getBackupDataSize(isPreciseScan: boolean, dataList: Array<IncrementalBackupTime>
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-SessionBackup-getBackupDataSize(isPreciseScan: boolean, dataList: Array<IncrementalBackupTime>): Promise<void>--><!--Device-SessionBackup-getBackupDataSize(isPreciseScan: boolean, dataList: Array<IncrementalBackupTime>): Promise<void>-End-->
 
@@ -722,7 +722,7 @@ getCompatibilityInfo(bundleName: string, extInfo: string): Promise<string>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-SessionBackup-getCompatibilityInfo(bundleName: string, extInfo: string): Promise<string>--><!--Device-SessionBackup-getCompatibilityInfo(bundleName: string, extInfo: string): Promise<string>-End-->
 
@@ -828,7 +828,7 @@ getLocalCapabilities(): Promise<FileData>
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-SessionBackup-getLocalCapabilities(): Promise<FileData>--><!--Device-SessionBackup-getLocalCapabilities(): Promise<FileData>-End-->
 
@@ -994,7 +994,7 @@ release(): Promise<void>
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-SessionBackup-release(): Promise<void>--><!--Device-SessionBackup-release(): Promise<void>-End-->
 

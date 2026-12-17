@@ -285,6 +285,12 @@ The onerror attribute of the worker specifies the event handler to be called whe
 
 **Type:** (err: ErrorEvent) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| err | [ErrorEvent](arkts-arkts-worker-errorevent-i.md) | Yes |  |
+
 **Since:** 7
 
 **Deprecated since:** 9
@@ -304,6 +310,12 @@ onexit?: (code: number) => void
 Called when the Worker thread exits. The event handler is executed in the host thread. In the callback function, the code value is of the number type, where the value 1 indicates abnormal exit and 0 indicates normal exit.The default value is undefined.
 
 **Type:** (code: number) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| code | number | Yes |  |
 
 **Since:** 7
 
@@ -325,6 +337,12 @@ The onmessage attribute of the worker specifies the event handler to be called t
 
 **Type:** (event: MessageEvent) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| event | [MessageEvent](arkts-arkts-worker-messageevent-i.md) | Yes |  |
+
 **Since:** 7
 
 **Deprecated since:** 9
@@ -344,6 +362,12 @@ onmessageerror?: (event: MessageEvent) => void
 The onmessage attribute of the worker specifies the event handler when the worker receives a message that cannot be serialized. The event handler is executed in the host thread.
 
 **Type:** (event: MessageEvent) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| event | [MessageEvent](arkts-arkts-worker-messageevent-i.md) | Yes |  |
 
 **Since:** 7
 

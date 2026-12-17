@@ -16,7 +16,7 @@ Unregisters the font service status listener.
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.UPDATE_SCOPE_FONT
+**Required permissions:** [ohos.permission.UPDATE_SCOPE_FONT](../../../security/AccessToken/permissions-for-all.md#ohospermissionupdate_scope_font)
 
 **Model restriction:** This API can be used only in the stage model.
 

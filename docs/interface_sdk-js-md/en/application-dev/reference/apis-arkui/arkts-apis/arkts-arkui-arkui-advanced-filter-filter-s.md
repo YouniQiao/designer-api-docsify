@@ -120,6 +120,12 @@ Callback invoked when the filter criteria are changed. The input parameter is th
 
 **Type:** (filterResults: Array&lt;[FilterResult](arkts-arkui-arkui-advanced-filter-filterresult-c.md)&gt;) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| filterResults | Array&lt;[FilterResult](arkts-arkui-arkui-advanced-filter-filterresult-c.md)&gt; | Yes |  |
+
 **Since:** 10
 
 **Model restriction:** This API can be used only in the stage model.

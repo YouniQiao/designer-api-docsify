@@ -89,7 +89,7 @@ setHighlightAttribute(attribute: HighlightAlbumChangeAttribute, value: string): 
 
 **起始版本：** 21
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-MediaHighlightAlbumChangeRequest-setHighlightAttribute(attribute: HighlightAlbumChangeAttribute, value: string): void--><!--Device-MediaHighlightAlbumChangeRequest-setHighlightAttribute(attribute: HighlightAlbumChangeAttribute, value: string): void-End-->
 

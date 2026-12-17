@@ -22,7 +22,7 @@ function setLocalName(name: string): boolean
 
 **替代接口：** [setLocalName](arkts-connectivity-bluetoothmanager-setlocalname-f.md)
 
-**需要权限：** ohos.permission.DISCOVER_BLUETOOTH
+**需要权限：** [ohos.permission.DISCOVER_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissiondiscover_bluetooth)
 
 <!--Device-bluetooth-function setLocalName(name: string): boolean--><!--Device-bluetooth-function setLocalName(name: string): boolean-End-->
 

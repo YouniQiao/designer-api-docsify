@@ -16,7 +16,7 @@ function makeDirectCall(phoneNumber: string): Promise<void>
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.DIRECT_CALL
+**需要权限：** [ohos.permission.DIRECT_CALL](../../../security/AccessToken/restricted-permissions.md#ohospermissiondirect_call)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

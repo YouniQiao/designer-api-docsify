@@ -16,7 +16,7 @@ function setPrinterPreferences(printerId: string, printerPreferences: PrinterPre
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.MANAGE_PRINT_JOB
+**需要权限：** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job)
 
 <!--Device-print-function setPrinterPreferences(printerId: string, printerPreferences: PrinterPreferences): Promise<void>--><!--Device-print-function setPrinterPreferences(printerId: string, printerPreferences: PrinterPreferences): Promise<void>-End-->
 

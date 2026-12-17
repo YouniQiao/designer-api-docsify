@@ -328,7 +328,7 @@ register(callback: AsyncCallback<void>): void
 
 **起始版本：** 8
 
-**需要权限：** ohos.permission.GET_NETWORK_INFO
+**需要权限：** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 

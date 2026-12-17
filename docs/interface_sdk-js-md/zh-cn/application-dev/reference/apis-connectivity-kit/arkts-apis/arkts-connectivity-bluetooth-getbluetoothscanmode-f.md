@@ -22,7 +22,7 @@ function getBluetoothScanMode(): ScanMode
 
 **替代接口：** [getBluetoothScanMode](arkts-connectivity-bluetoothmanager-getbluetoothscanmode-f.md)
 
-**需要权限：** ohos.permission.USE_BLUETOOTH
+**需要权限：** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-bluetooth-function getBluetoothScanMode(): ScanMode--><!--Device-bluetooth-function getBluetoothScanMode(): ScanMode-End-->
 

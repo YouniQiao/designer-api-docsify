@@ -16,7 +16,7 @@ function clearUpApplicationData(bundleName: string): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.CLEAN_APPLICATION_DATA
+**需要权限：** [ohos.permission.CLEAN_APPLICATION_DATA](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclean_application_data)
 
 <!--Device-appManager-function clearUpApplicationData(bundleName: string): Promise<void>--><!--Device-appManager-function clearUpApplicationData(bundleName: string): Promise<void>-End-->
 
@@ -42,7 +42,7 @@ function clearUpApplicationData(bundleName: string): Promise<void>
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not system application. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000050](../errorcode-ability.md#16000050-内部错误) | Internal error. |
 
 <!--Del-->
@@ -80,7 +80,7 @@ function clearUpApplicationData(bundleName: string, callback: AsyncCallback<void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.CLEAN_APPLICATION_DATA
+**需要权限：** [ohos.permission.CLEAN_APPLICATION_DATA](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclean_application_data)
 
 <!--Device-appManager-function clearUpApplicationData(bundleName: string, callback: AsyncCallback<void>): void--><!--Device-appManager-function clearUpApplicationData(bundleName: string, callback: AsyncCallback<void>): void-End-->
 
@@ -101,7 +101,7 @@ function clearUpApplicationData(bundleName: string, callback: AsyncCallback<void
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not system application. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000050](../errorcode-ability.md#16000050-内部错误) | Internal error. |
 
 <!--Del-->

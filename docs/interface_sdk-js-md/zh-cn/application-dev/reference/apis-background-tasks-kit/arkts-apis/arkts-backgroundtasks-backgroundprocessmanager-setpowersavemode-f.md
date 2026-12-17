@@ -16,13 +16,13 @@ function setPowerSaveMode(pid: number, powerSaveMode: PowerSaveMode): Promise<vo
 
 当应用满足以下条件时，可以设置自身是否进入能效模式：
 
-- 应用未获取系统焦点，未执行音频或界面刷新操作。  
-- 无法通过框架层获取电源锁。  
+- 应用未获取系统焦点，未执行音频或界面刷新操作。 
+- 无法通过框架层获取电源锁。 
 - 应用需要执行压缩、解压缩、编译等耗时较长的计算任务，不希望这些任务受到显著的CPU资源限制（即被迫进入能效模式）。
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.BACKGROUND_MANAGER_POWER_SAVE_MODE
+**需要权限：** [ohos.permission.BACKGROUND_MANAGER_POWER_SAVE_MODE](../../../security/AccessToken/permissions-for-all.md#ohospermissionbackground_manager_power_save_mode)
 
 <!--Device-backgroundProcessManager-function setPowerSaveMode(pid: int, powerSaveMode: PowerSaveMode): Promise<void>--><!--Device-backgroundProcessManager-function setPowerSaveMode(pid: int, powerSaveMode: PowerSaveMode): Promise<void>-End-->
 

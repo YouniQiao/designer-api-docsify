@@ -16,7 +16,7 @@ Clears the global cache. This API uses a promise to return the result.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.REMOVE_CACHE_FILES
+**Required permissions:** [ohos.permission.REMOVE_CACHE_FILES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionremove_cache_files)
 
 **Model restriction:** This API can be used only in the stage model.
 

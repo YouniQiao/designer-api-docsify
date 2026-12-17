@@ -16,7 +16,7 @@ function getUninstallDisposedRule(appIdentifier: string, appIndex?: number): Uni
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.GET_DISPOSED_APP_STATUS 或 ohos.permission.MANAGE_DISPOSED_APP_STATUS
+**需要权限：** [ohos.permission.GET_DISPOSED_APP_STATUS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_disposed_app_status) 或 [ohos.permission.MANAGE_DISPOSED_APP_STATUS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_disposed_app_status)
 
 <!--Device-appControl-function getUninstallDisposedRule(appIdentifier: string, appIndex?: int): UninstallDisposedRule--><!--Device-appControl-function getUninstallDisposedRule(appIdentifier: string, appIndex?: int): UninstallDisposedRule-End-->
 

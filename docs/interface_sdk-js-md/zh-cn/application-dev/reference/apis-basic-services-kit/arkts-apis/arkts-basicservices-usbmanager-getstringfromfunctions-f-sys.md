@@ -16,7 +16,7 @@ function getStringFromFunctions(funcs: FunctionType): string
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.MANAGE_USB_CONFIG
+**需要权限：** [ohos.permission.MANAGE_USB_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_usb_config)
 
 <!--Device-usbManager-function getStringFromFunctions(funcs: FunctionType): string--><!--Device-usbManager-function getStringFromFunctions(funcs: FunctionType): string-End-->
 

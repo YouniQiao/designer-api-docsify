@@ -41,7 +41,7 @@ auth(
 
 **替代接口：** [start](arkts-userauthentication-userauth-authinstance-i.md#start)
 
-**需要权限：** ohos.permission.ACCESS_BIOMETRIC
+**需要权限：** [ohos.permission.ACCESS_BIOMETRIC](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_biometric)
 
 <!--Device-UserAuth-auth(      challenge: Uint8Array,      authType: UserAuthType,      authTrustLevel: AuthTrustLevel,      callback: IUserAuthCallback    ): Uint8Array--><!--Device-UserAuth-auth(      challenge: Uint8Array,      authType: UserAuthType,      authTrustLevel: AuthTrustLevel,      callback: IUserAuthCallback    ): Uint8Array-End-->
 
@@ -99,7 +99,7 @@ cancelAuth(contextID: Uint8Array): number
 
 **替代接口：** [cancel](arkts-userauthentication-userauth-authinstance-i.md#cancel)
 
-**需要权限：** ohos.permission.ACCESS_BIOMETRIC
+**需要权限：** [ohos.permission.ACCESS_BIOMETRIC](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_biometric)
 
 <!--Device-UserAuth-cancelAuth(contextID: Uint8Array): number--><!--Device-UserAuth-cancelAuth(contextID: Uint8Array): number-End-->
 
@@ -173,7 +173,7 @@ getAvailableStatus(authType: UserAuthType, authTrustLevel: AuthTrustLevel): numb
 
 **替代接口：** [getAvailableStatus](arkts-userauthentication-userauth-getavailablestatus-f.md)
 
-**需要权限：** ohos.permission.ACCESS_BIOMETRIC
+**需要权限：** [ohos.permission.ACCESS_BIOMETRIC](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_biometric)
 
 <!--Device-UserAuth-getAvailableStatus(authType: UserAuthType, authTrustLevel: AuthTrustLevel): number--><!--Device-UserAuth-getAvailableStatus(authType: UserAuthType, authTrustLevel: AuthTrustLevel): number-End-->
 
@@ -218,7 +218,7 @@ getVersion(): number
 
 **废弃版本：** 9
 
-**需要权限：** ohos.permission.ACCESS_BIOMETRIC
+**需要权限：** [ohos.permission.ACCESS_BIOMETRIC](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_biometric)
 
 <!--Device-UserAuth-getVersion(): number--><!--Device-UserAuth-getVersion(): number-End-->
 

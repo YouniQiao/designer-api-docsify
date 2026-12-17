@@ -25,7 +25,7 @@ Stops vibration in the specified mode. This API uses a promise to return the res
 
 **Substitutes:** [stopVibration](arkts-sensorservice-vibrator-stopvibration-f.md#stopvibration-1)(stopMode: VibratorStopMode)
 
-**Required permissions:** ohos.permission.VIBRATE
+**Required permissions:** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 <!--Device-vibrator-function stop(stopMode: VibratorStopMode): Promise<void>--><!--Device-vibrator-function stop(stopMode: VibratorStopMode): Promise<void>-End-->
 
@@ -86,7 +86,7 @@ Stops vibration in the specified mode. This API uses an asynchronous callback to
 
 **Substitutes:** [stopVibration](arkts-sensorservice-vibrator-stopvibration-f.md#stopvibration-2)(stopMode: VibratorStopMode, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.VIBRATE
+**Required permissions:** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 <!--Device-vibrator-function stop(stopMode: VibratorStopMode, callback?: AsyncCallback<void>): void--><!--Device-vibrator-function stop(stopMode: VibratorStopMode, callback?: AsyncCallback<void>): void-End-->
 

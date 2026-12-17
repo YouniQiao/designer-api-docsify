@@ -3,6 +3,12 @@
 The **PluginComponentManager** module provides APIs for the **PluginComponent** user to request components and data
  and send component templates and data.
 
+## Modules to Import
+
+```TypeScript
+import { pluginComponentManager, PluginComponentTemplate } from '@kit.ArkUI';
+```
+
 ## About the external.json File
 
 The **external.json** file is created by developers. It stores component names and template paths in key-value pairs.The component name is used as the keyword, and the corresponding template path is used as the value.
@@ -14,12 +20,6 @@ The **external.json** file is created by developers. It stores component names a
   "PluginProviderExample": "ets/pages/PluginProviderExample.js",
   "plugintemplate2": "ets/pages/plugintemplate2.js"
 }
-```
-
-## Modules to Import
-
-```TypeScript
-import { pluginComponentManager, PluginComponentTemplate } from '@kit.ArkUI';
 ```
 
 ## Summary

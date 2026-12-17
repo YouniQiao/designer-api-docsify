@@ -17,7 +17,7 @@ Obtains the screenshots of one or more main windows specified by **windowId**. T
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.CUSTOM_SCREEN_CAPTURE
+**Required permissions:** [ohos.permission.CUSTOM_SCREEN_CAPTURE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissioncustom_screen_capture)
 
 <!--Device-window-function getMainWindowSnapshot(windowId: Array<int>, config: WindowSnapshotConfiguration):    Promise<Array<image.PixelMap | undefined>>--><!--Device-window-function getMainWindowSnapshot(windowId: Array<int>, config: WindowSnapshotConfiguration):    Promise<Array<image.PixelMap | undefined>>-End-->
 

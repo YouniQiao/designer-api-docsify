@@ -16,7 +16,7 @@ Disables this hotspot. This API is an asynchronous interface. The **hotspotState
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_WIFI_HOTSPOT
+**Required permissions:** [ohos.permission.MANAGE_WIFI_HOTSPOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_hotspot)
 
 <!--Device-wifiManager-function disableHotspot(): void--><!--Device-wifiManager-function disableHotspot(): void-End-->
 

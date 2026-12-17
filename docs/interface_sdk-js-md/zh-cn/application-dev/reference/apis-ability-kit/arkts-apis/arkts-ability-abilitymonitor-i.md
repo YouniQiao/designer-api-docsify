@@ -58,6 +58,12 @@ UIAbility对象状态变成后台时，触发该回调函数。
 
 **类型：** (ability: UIAbility) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| ability | [UIAbility](arkts-ability-app-ability-uiability-uiability-c.md) | 是 |  |
+
 **起始版本：** 9
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
@@ -75,6 +81,12 @@ onAbilityCreate?: (ability: UIAbility) => void
 UIAbility对象被创建时，触发该回调函数。
 
 **类型：** (ability: UIAbility) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| ability | [UIAbility](arkts-ability-app-ability-uiability-uiability-c.md) | 是 |  |
 
 **起始版本：** 9
 
@@ -94,6 +106,12 @@ UIAbility对象被销毁前，触发该回调函数。
 
 **类型：** (ability: UIAbility) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| ability | [UIAbility](arkts-ability-app-ability-uiability-uiability-c.md) | 是 |  |
+
 **起始版本：** 9
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
@@ -111,6 +129,12 @@ onAbilityForeground?: (ability: UIAbility) => void
 UIAbility对象状态变成前台时，触发该回调函数。
 
 **类型：** (ability: UIAbility) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| ability | [UIAbility](arkts-ability-app-ability-uiability-uiability-c.md) | 是 |  |
 
 **起始版本：** 9
 
@@ -130,6 +154,12 @@ onWindowStageCreate?: (ability: UIAbility) => void
 
 **类型：** (ability: UIAbility) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| ability | [UIAbility](arkts-ability-app-ability-uiability-uiability-c.md) | 是 |  |
+
 **起始版本：** 9
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
@@ -148,6 +178,12 @@ onWindowStageDestroy?: (ability: UIAbility) => void
 
 **类型：** (ability: UIAbility) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| ability | [UIAbility](arkts-ability-app-ability-uiability-uiability-c.md) | 是 |  |
+
 **起始版本：** 9
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
@@ -165,6 +201,12 @@ onWindowStageRestore?: (ability: UIAbility) => void
 当UIAbility跨端迁移时，目标端UIAbility恢复页面栈时，触发该回调函数。
 
 **类型：** (ability: UIAbility) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| ability | [UIAbility](arkts-ability-app-ability-uiability-uiability-c.md) | 是 |  |
 
 **起始版本：** 9
 

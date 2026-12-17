@@ -16,7 +16,7 @@ function off(type: 'touch', receiver?: TouchEventReceiver): void
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.INPUT_MONITORING
+**需要权限：** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'touch', receiver?: TouchEventReceiver): void--><!--Device-inputMonitor-function off(type: 'touch', receiver?: TouchEventReceiver): void-End-->
 
@@ -36,7 +36,7 @@ function off(type: 'touch', receiver?: TouchEventReceiver): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API.<br>**适用版本：** 12+ |
 
 <!--Del-->
@@ -117,7 +117,7 @@ function off(type: 'mouse', receiver?: Callback<MouseEvent>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.INPUT_MONITORING
+**需要权限：** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'mouse', receiver?: Callback<MouseEvent>): void--><!--Device-inputMonitor-function off(type: 'mouse', receiver?: Callback<MouseEvent>): void-End-->
 
@@ -137,7 +137,7 @@ function off(type: 'mouse', receiver?: Callback<MouseEvent>): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API.<br>**适用版本：** 12+ |
 
 <!--Del-->
@@ -218,7 +218,7 @@ function off(type: 'pinch', receiver?: Callback<Pinch>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.INPUT_MONITORING
+**需要权限：** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'pinch', receiver?: Callback<Pinch>): void--><!--Device-inputMonitor-function off(type: 'pinch', receiver?: Callback<Pinch>): void-End-->
 
@@ -239,7 +239,7 @@ function off(type: 'pinch', receiver?: Callback<Pinch>): void
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **示例**
@@ -319,7 +319,7 @@ function off(type: 'pinch', fingers: number, receiver?: Callback<Pinch>): void
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.INPUT_MONITORING
+**需要权限：** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'pinch', fingers: number, receiver?: Callback<Pinch>): void--><!--Device-inputMonitor-function off(type: 'pinch', fingers: number, receiver?: Callback<Pinch>): void-End-->
 
@@ -341,7 +341,7 @@ function off(type: 'pinch', fingers: number, receiver?: Callback<Pinch>): void
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **示例**
@@ -421,7 +421,7 @@ function off(type: 'rotate', fingers: number, receiver?: Callback<Rotate>): void
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.INPUT_MONITORING
+**需要权限：** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'rotate', fingers: number, receiver?: Callback<Rotate>): void--><!--Device-inputMonitor-function off(type: 'rotate', fingers: number, receiver?: Callback<Rotate>): void-End-->
 
@@ -443,7 +443,7 @@ function off(type: 'rotate', fingers: number, receiver?: Callback<Rotate>): void
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **示例**
@@ -523,7 +523,7 @@ function off(type: 'threeFingersSwipe', receiver?: Callback<ThreeFingersSwipe>):
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.INPUT_MONITORING
+**需要权限：** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'threeFingersSwipe', receiver?: Callback<ThreeFingersSwipe>): void--><!--Device-inputMonitor-function off(type: 'threeFingersSwipe', receiver?: Callback<ThreeFingersSwipe>): void-End-->
 
@@ -544,7 +544,7 @@ function off(type: 'threeFingersSwipe', receiver?: Callback<ThreeFingersSwipe>):
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **示例**
@@ -624,7 +624,7 @@ function off(type: 'fourFingersSwipe', receiver?: Callback<FourFingersSwipe>): v
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.INPUT_MONITORING
+**需要权限：** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'fourFingersSwipe', receiver?: Callback<FourFingersSwipe>): void--><!--Device-inputMonitor-function off(type: 'fourFingersSwipe', receiver?: Callback<FourFingersSwipe>): void-End-->
 
@@ -645,7 +645,7 @@ function off(type: 'fourFingersSwipe', receiver?: Callback<FourFingersSwipe>): v
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **示例**
@@ -725,7 +725,7 @@ function off(type: 'threeFingersTap', receiver?: Callback<ThreeFingersTap>): voi
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.INPUT_MONITORING
+**需要权限：** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'threeFingersTap', receiver?: Callback<ThreeFingersTap>): void--><!--Device-inputMonitor-function off(type: 'threeFingersTap', receiver?: Callback<ThreeFingersTap>): void-End-->
 
@@ -746,7 +746,7 @@ function off(type: 'threeFingersTap', receiver?: Callback<ThreeFingersTap>): voi
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **示例**
@@ -826,7 +826,7 @@ function off(type: 'fingerprint', receiver?: Callback<FingerprintEvent>): void
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.INPUT_MONITORING
+**需要权限：** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'fingerprint', receiver?: Callback<FingerprintEvent>): void--><!--Device-inputMonitor-function off(type: 'fingerprint', receiver?: Callback<FingerprintEvent>): void-End-->
 
@@ -847,7 +847,7 @@ function off(type: 'fingerprint', receiver?: Callback<FingerprintEvent>): void
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **示例**
@@ -927,7 +927,7 @@ function off(type: 'swipeInward', receiver?: Callback<SwipeInward>): void
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.INPUT_MONITORING
+**需要权限：** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'swipeInward', receiver?: Callback<SwipeInward>): void--><!--Device-inputMonitor-function off(type: 'swipeInward', receiver?: Callback<SwipeInward>): void-End-->
 
@@ -948,7 +948,7 @@ function off(type: 'swipeInward', receiver?: Callback<SwipeInward>): void
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **示例**
@@ -1028,7 +1028,7 @@ function off(type: 'touchscreenSwipe', fingers: number, receiver?: Callback<Touc
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.INPUT_MONITORING
+**需要权限：** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'touchscreenSwipe', fingers: number, receiver?: Callback<TouchGestureEvent>): void--><!--Device-inputMonitor-function off(type: 'touchscreenSwipe', fingers: number, receiver?: Callback<TouchGestureEvent>): void-End-->
 
@@ -1050,7 +1050,7 @@ function off(type: 'touchscreenSwipe', fingers: number, receiver?: Callback<Touc
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **示例**
@@ -1127,7 +1127,7 @@ function off(type: 'touchscreenPinch', fingers: number, receiver?: Callback<Touc
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.INPUT_MONITORING
+**需要权限：** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'touchscreenPinch', fingers: number, receiver?: Callback<TouchGestureEvent>): void--><!--Device-inputMonitor-function off(type: 'touchscreenPinch', fingers: number, receiver?: Callback<TouchGestureEvent>): void-End-->
 
@@ -1149,7 +1149,7 @@ function off(type: 'touchscreenPinch', fingers: number, receiver?: Callback<Touc
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **示例**
@@ -1226,7 +1226,7 @@ function off(type: 'keyPressed', receiver?: Callback<KeyEvent>): void
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.INPUT_MONITORING
+**需要权限：** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'keyPressed', receiver?: Callback<KeyEvent>): void--><!--Device-inputMonitor-function off(type: 'keyPressed', receiver?: Callback<KeyEvent>): void-End-->
 
@@ -1247,7 +1247,7 @@ function off(type: 'keyPressed', receiver?: Callback<KeyEvent>): void
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **示例**

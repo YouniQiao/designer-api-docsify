@@ -16,7 +16,7 @@ Queries the firewall policy for a system user ID, including the firewall switch 
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.GET_NET_FIREWALL
+**Required permissions:** [ohos.permission.GET_NET_FIREWALL](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_net_firewall)
 
 <!--Device-netFirewall-function getNetFirewallPolicy(userId: int): Promise<NetFirewallPolicy>--><!--Device-netFirewall-function getNetFirewallPolicy(userId: int): Promise<NetFirewallPolicy>-End-->
 

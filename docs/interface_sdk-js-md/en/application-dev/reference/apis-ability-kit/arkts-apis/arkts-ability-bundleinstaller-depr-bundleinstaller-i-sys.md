@@ -37,7 +37,7 @@ Installs a bundle. Multiple HAP files can be installed. This API uses an asynchr
 
 **Substitutes:** [install](arkts-ability-installer-bundleinstaller-i-sys.md#install)
 
-**Required permissions:** ohos.permission.INSTALL_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle)
 
 <!--Device-BundleInstaller-install(bundleFilePaths: Array<string>, param: InstallParam, callback: AsyncCallback<InstallStatus>): void--><!--Device-BundleInstaller-install(bundleFilePaths: Array<string>, param: InstallParam, callback: AsyncCallback<InstallStatus>): void-End-->
 
@@ -67,7 +67,7 @@ Recovers a bundle. This API uses an asynchronous callback to return the result. 
 
 **Substitutes:** [recover](arkts-ability-installer-bundleinstaller-i-sys.md#recover)
 
-**Required permissions:** ohos.permission.INSTALL_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle)
 
 <!--Device-BundleInstaller-recover(bundleName: string, param: InstallParam, callback: AsyncCallback<InstallStatus>): void--><!--Device-BundleInstaller-recover(bundleName: string, param: InstallParam, callback: AsyncCallback<InstallStatus>): void-End-->
 
@@ -97,7 +97,7 @@ Uninstalls a bundle. This API uses an asynchronous callback to return the result
 
 **Substitutes:** [uninstall](arkts-ability-installer-bundleinstaller-i-sys.md#uninstall)
 
-**Required permissions:** ohos.permission.INSTALL_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle)
 
 <!--Device-BundleInstaller-uninstall(bundleName: string, param: InstallParam, callback: AsyncCallback<InstallStatus>): void--><!--Device-BundleInstaller-uninstall(bundleName: string, param: InstallParam, callback: AsyncCallback<InstallStatus>): void-End-->
 

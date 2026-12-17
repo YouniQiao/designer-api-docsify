@@ -20,7 +20,7 @@ function setAbilityEnabled(info: AbilityInfo, isEnable: boolean, callback: Async
 
 **替代接口：** null
 
-**需要权限：** ohos.permission.CHANGE_ABILITY_ENABLED_STATE
+**需要权限：** [ohos.permission.CHANGE_ABILITY_ENABLED_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionchange_ability_enabled_state)
 
 <!--Device-bundle-function setAbilityEnabled(info: AbilityInfo, isEnable: boolean, callback: AsyncCallback<void>): void--><!--Device-bundle-function setAbilityEnabled(info: AbilityInfo, isEnable: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -51,7 +51,7 @@ function setAbilityEnabled(info: AbilityInfo, isEnable: boolean): Promise<void>
 
 **替代接口：** null
 
-**需要权限：** ohos.permission.CHANGE_ABILITY_ENABLED_STATE
+**需要权限：** [ohos.permission.CHANGE_ABILITY_ENABLED_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionchange_ability_enabled_state)
 
 <!--Device-bundle-function setAbilityEnabled(info: AbilityInfo, isEnable: boolean): Promise<void>--><!--Device-bundle-function setAbilityEnabled(info: AbilityInfo, isEnable: boolean): Promise<void>-End-->
 

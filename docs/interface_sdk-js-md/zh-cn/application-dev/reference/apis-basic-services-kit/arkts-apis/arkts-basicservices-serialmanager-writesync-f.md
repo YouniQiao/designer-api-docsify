@@ -14,9 +14,9 @@ function writeSync(portId: number, buffer: Uint8Array, timeout?: number): number
 
 向串口设备同步写数据，等待目标端口缓冲区可写后写入数据，使用前需先调用[open](arkts-basicservices-serialmanager-open-f.md)打开串口设备。每次写入数据长度不超过4KB，数据过大会导致数据丢失，长数据建议分包写入。会阻塞主线程直到缓冲区可写或超时。适用于需要阻塞式等待写入完成、发送重要指令、或对写入顺序有严格要求的场景。
 
-**前置条件：**  
-- 需要先调用[getPortList](arkts-basicservices-serialmanager-getportlist-f.md)获取端口号  
-- 需要先调用[requestSerialRight](arkts-basicservices-serialmanager-requestserialright-f.md)申请访问权限  
+**前置条件：** 
+- 需要先调用[getPortList](arkts-basicservices-serialmanager-getportlist-f.md)获取端口号 
+- 需要先调用[requestSerialRight](arkts-basicservices-serialmanager-requestserialright-f.md)申请访问权限 
 - 需要先调用[open](arkts-basicservices-serialmanager-open-f.md)打开串口
 
 **起始版本：** 19

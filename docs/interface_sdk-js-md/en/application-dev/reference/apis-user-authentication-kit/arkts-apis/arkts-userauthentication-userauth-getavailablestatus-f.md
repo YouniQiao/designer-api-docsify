@@ -30,7 +30,7 @@ If the screen lock password is a 4-digit PIN, the authentication trust level is 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.ACCESS_BIOMETRIC
+**Required permissions:** [ohos.permission.ACCESS_BIOMETRIC](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_biometric)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 

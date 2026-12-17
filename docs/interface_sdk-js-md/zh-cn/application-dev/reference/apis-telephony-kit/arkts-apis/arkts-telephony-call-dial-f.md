@@ -24,7 +24,7 @@ function dial(phoneNumber: string, options: DialOptions, callback: AsyncCallback
 
 **替代接口：** [dialCall](arkts-telephony-call-dialcall-f-sys.md)
 
-**需要权限：** ohos.permission.PLACE_CALL
+**需要权限：** [ohos.permission.PLACE_CALL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionplace_call)
 
 <!--Device-call-function dial(phoneNumber: string, options: DialOptions, callback: AsyncCallback<boolean>): void--><!--Device-call-function dial(phoneNumber: string, options: DialOptions, callback: AsyncCallback<boolean>): void-End-->
 
@@ -70,7 +70,7 @@ function dial(phoneNumber: string, options?: DialOptions): Promise<boolean>
 
 **替代接口：** [dialCall](arkts-telephony-call-dialcall-f-sys.md)
 
-**需要权限：** ohos.permission.PLACE_CALL
+**需要权限：** [ohos.permission.PLACE_CALL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionplace_call)
 
 <!--Device-call-function dial(phoneNumber: string, options?: DialOptions): Promise<boolean>--><!--Device-call-function dial(phoneNumber: string, options?: DialOptions): Promise<boolean>-End-->
 
@@ -123,7 +123,7 @@ function dial(phoneNumber: string, callback: AsyncCallback<boolean>): void
 
 **替代接口：** [dialCall](arkts-telephony-call-dialcall-f-sys.md)
 
-**需要权限：** ohos.permission.PLACE_CALL
+**需要权限：** [ohos.permission.PLACE_CALL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionplace_call)
 
 <!--Device-call-function dial(phoneNumber: string, callback: AsyncCallback<boolean>): void--><!--Device-call-function dial(phoneNumber: string, callback: AsyncCallback<boolean>): void-End-->
 

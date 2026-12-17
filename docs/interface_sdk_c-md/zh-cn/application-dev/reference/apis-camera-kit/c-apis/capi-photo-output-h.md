@@ -130,7 +130,7 @@ typedef void (*OH_PhotoOutput_OnFrameShutter)(Camera_PhotoOutput* photoOutput, C
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | 传递回调的拍照输出实例。 |
-| [Camera_FrameShutterInfo](capi-oh-camera-camera-frameshutterinfo.md)\* info | 回调传递的帧快门回调信息。 |
+| [Camera_FrameShutterInfo](capi-camera-camera-frameshutterinfo.md)\* info | 回调传递的帧快门回调信息。 |
 
 ### OH_PhotoOutput_OnFrameEnd()
 
@@ -227,7 +227,7 @@ typedef void (*OH_PhotoOutput_CaptureStartWithInfo)(Camera_PhotoOutput* photoOut
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | 传递回调的拍照输出实例。 |
-| [Camera_CaptureStartInfo](capi-oh-camera-camera-capturestartinfo.md)\* Info | the [Camera_CaptureStartInfo](capi-oh-camera-camera-capturestartinfo.md) which is delivered by the callback. |
+| [Camera_CaptureStartInfo](capi-camera-camera-capturestartinfo.md)\* Info | the [Camera_CaptureStartInfo](capi-camera-camera-capturestartinfo.md) which is delivered by the callback. |
 
 ### OH_PhotoOutput_OnFrameShutterEnd()
 
@@ -250,7 +250,7 @@ typedef void (*OH_PhotoOutput_OnFrameShutterEnd)(Camera_PhotoOutput* photoOutput
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | 传递回调的拍照输出实例。 |
-| [Camera_FrameShutterInfo](capi-oh-camera-camera-frameshutterinfo.md)\* Info | the [Camera_CaptureStartInfo](capi-oh-camera-camera-capturestartinfo.md) which is delivered by the callback. |
+| [Camera_FrameShutterInfo](capi-camera-camera-frameshutterinfo.md)\* Info | the [Camera_CaptureStartInfo](capi-camera-camera-capturestartinfo.md) which is delivered by the callback. |
 
 ### OH_PhotoOutput_CaptureReady()
 
@@ -915,7 +915,7 @@ Camera_ErrorCode OH_PhotoOutput_Capture_WithCaptureSetting(Camera_PhotoOutput* p
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | 用于捕获拍照的拍照输出实例。 |
-| [Camera_PhotoCaptureSetting](capi-oh-camera-camera-photocapturesetting.md) setting | 用于捕获拍照的[Camera_PhotoCaptureSetting](capi-oh-camera-camera-photocapturesetting.md)。 |
+| [Camera_PhotoCaptureSetting](capi-camera-camera-photocapturesetting.md) setting | 用于捕获拍照的[Camera_PhotoCaptureSetting](capi-camera-camera-photocapturesetting.md)。 |
 
 **返回值：**
 
@@ -1030,7 +1030,7 @@ Camera_ErrorCode OH_PhotoOutput_GetActiveProfile(Camera_PhotoOutput* photoOutput
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | 传递当前配置文件的拍照输出实例。 |
-| [Camera_Profile](capi-oh-camera-camera-profile.md)\*\* profile | 如果方法调用成功，将记录照片输出配置文件。 |
+| [Camera_Profile](capi-camera-camera-profile.md)\*\* profile | 如果方法调用成功，将记录照片输出配置文件。 |
 
 **返回值：**
 
@@ -1058,7 +1058,7 @@ Camera_ErrorCode OH_PhotoOutput_DeleteProfile(Camera_Profile* profile)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Camera_Profile](capi-oh-camera-camera-profile.md)\* profile | 要被删除的照片配置文件实例。 |
+| [Camera_Profile](capi-camera-camera-profile.md)\* profile | 要被删除的照片配置文件实例。 |
 
 **返回值：**
 
@@ -1377,7 +1377,7 @@ Camera_ErrorCode OH_PhotoCaptureSettingExt_SetLocation(OH_Camera_PhotoCaptureSet
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_Camera_PhotoCaptureSettingExt](capi-oh-camera-oh-camera-photocapturesettingext.md)\* photoCaptureSettingExt | 指向扩展拍照设置实例的指针。 |
-| [Camera_Location](capi-oh-camera-camera-location.md) location | 图片位置，定义在[Camera_Location](capi-oh-camera-camera-location.md)。 |
+| [Camera_Location](capi-camera-camera-location.md) location | 图片位置，定义在[Camera_Location](capi-camera-camera-location.md)。 |
 
 **返回值：**
 

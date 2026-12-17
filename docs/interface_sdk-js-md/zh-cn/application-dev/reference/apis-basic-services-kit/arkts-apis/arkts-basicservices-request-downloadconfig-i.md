@@ -130,8 +130,8 @@ networkType?: number
 
 设置允许下载的网络类型，通过[网络类型常量](../../../reference/apis-basic-services-kit/js-apis-request.md#constants)的位运算方式决定允许的网络类型，支持如下几种设置方式:
 
-- 仅支持蜂窝网络下载，参数为NETWORK_MOBILE或0x00000001  
-- 仅支持WLAN网络下载，参数为NETWORK_WIFI或0x00010000  
+- 仅支持蜂窝网络下载，参数为NETWORK_MOBILE或0x00000001 
+- 仅支持WLAN网络下载，参数为NETWORK_WIFI或0x00010000 
 - 参数默认值，支持蜂窝/WLAN网络下载，参数为NETWORK_MOBILE | NETWORK_WIFI或0x00010001。
 
 当参数为NETWORK_MOBILE | NETWORK_WIFI时，enableMetered和enableRoaming参数不生效。

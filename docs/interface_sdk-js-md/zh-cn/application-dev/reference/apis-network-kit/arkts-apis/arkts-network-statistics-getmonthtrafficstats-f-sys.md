@@ -16,7 +16,7 @@ function getMonthTrafficStats(simId: number): Promise<number>
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.GET_NETWORK_STATS
+**需要权限：** [ohos.permission.GET_NETWORK_STATS](../../../security/AccessToken/restricted-permissions.md#ohospermissionget_network_stats)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -16,7 +16,7 @@ Enables a device administrator application. The super device administrator appli
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_ENTERPRISE_DEVICE_ADMIN
+**Required permissions:** ohos.permission.MANAGE_ENTERPRISE_DEVICE_ADMIN(only available for system applications)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -44,7 +44,7 @@ Enables a device administrator application. The super device administrator appli
 | [9200007](../errorcode-enterpriseDeviceManager.md#9200007-system-ability-error) | The system ability works abnormally. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -86,7 +86,7 @@ Enables a device administrator application for a user (specified by **userId**).
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_ENTERPRISE_DEVICE_ADMIN
+**Required permissions:** ohos.permission.MANAGE_ENTERPRISE_DEVICE_ADMIN(only available for system applications)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -115,7 +115,7 @@ Enables a device administrator application for a user (specified by **userId**).
 | [9200007](../errorcode-enterpriseDeviceManager.md#9200007-system-ability-error) | The system ability works abnormally. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -157,7 +157,7 @@ Enables the device administrator application for the current or specified user. 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_ENTERPRISE_DEVICE_ADMIN
+**Required permissions:** ohos.permission.MANAGE_ENTERPRISE_DEVICE_ADMIN(only available for system applications)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -191,7 +191,7 @@ Enables the device administrator application for the current or specified user. 
 | [9200007](../errorcode-enterpriseDeviceManager.md#9200007-system-ability-error) | The system ability works abnormally. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**

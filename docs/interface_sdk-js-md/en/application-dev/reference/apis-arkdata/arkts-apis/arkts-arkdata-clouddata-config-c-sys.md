@@ -33,7 +33,7 @@ Queries information about the last device-cloud sync in batches.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -63,7 +63,7 @@ Queries information about the last device-cloud sync in batches.
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
-| [14800001](../errorcode-data-rdb.md#14800001-invalid-parameter) | Invalid arguments. Possible causes: 1. the accountId is empty;         2. the bundlename is null; 3. the number of bundleInfos exceeds the upper limit or the number is 0. |
+| [14800001](../errorcode-data-rdb.md#14800001-invalid-parameter) | Invalid arguments. Possible causes: 1. the accountId is empty;  2. the bundlename is null; 3. the number of bundleInfos exceeds the upper limit or the number is 0. |
 
 <!--Del-->
 **Examples**
@@ -106,7 +106,7 @@ Changes the device-cloud synergy setting for an application. This API uses an as
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static changeAppCloudSwitch(      accountId: string,      bundleName: string,      status: boolean,      callback: AsyncCallback<void>    ): void--><!--Device-Config-static changeAppCloudSwitch(      accountId: string,      bundleName: string,      status: boolean,      callback: AsyncCallback<void>    ): void-End-->
 
@@ -129,7 +129,7 @@ Changes the device-cloud synergy setting for an application. This API uses an as
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -166,7 +166,7 @@ Changes the device-cloud synergy setting for an application. This API uses a pro
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static changeAppCloudSwitch(accountId: string, bundleName: string, status: boolean): Promise<void>--><!--Device-Config-static changeAppCloudSwitch(accountId: string, bundleName: string, status: boolean): Promise<void>-End-->
 
@@ -194,7 +194,7 @@ Changes the device-cloud synergy setting for an application. This API uses a pro
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -234,7 +234,7 @@ Changes the device-cloud synergy setting for an application. This API uses a pro
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -314,7 +314,7 @@ Clears the cloud data locally. This API uses an asynchronous callback to return 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static clear(      accountId: string,      appActions: Record<string, ClearAction>,      callback: AsyncCallback<void>    ): void--><!--Device-Config-static clear(      accountId: string,      appActions: Record<string, ClearAction>,      callback: AsyncCallback<void>    ): void-End-->
 
@@ -337,7 +337,7 @@ Clears the cloud data locally. This API uses an asynchronous callback to return 
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -378,7 +378,7 @@ Clears the cloud data locally. This API uses a promise to return the result.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static clear(accountId: string, appActions: Record<string, ClearAction>): Promise<void>--><!--Device-Config-static clear(accountId: string, appActions: Record<string, ClearAction>): Promise<void>-End-->
 
@@ -406,7 +406,7 @@ Clears the cloud data locally. This API uses a promise to return the result.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -449,7 +449,7 @@ Clears the cloud data locally. This API uses a promise to return the result.
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -535,7 +535,7 @@ Synchronizes data of a specified application on the device to the cloud. This AP
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static cloudSync(      bundleName: string,      storeId: string,      mode: relationalStore.SyncMode,      progress: Callback<relationalStore.ProgressDetails>    ): Promise<void>--><!--Device-Config-static cloudSync(      bundleName: string,      storeId: string,      mode: relationalStore.SyncMode,      progress: Callback<relationalStore.ProgressDetails>    ): Promise<void>-End-->
 
@@ -604,7 +604,7 @@ Synchronizes data of a specified application between the device and cloud based 
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -680,7 +680,7 @@ Disables device-cloud synergy. This API uses an asynchronous callback to return 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static disableCloud(accountId: string, callback: AsyncCallback<void>): void--><!--Device-Config-static disableCloud(accountId: string, callback: AsyncCallback<void>): void-End-->
 
@@ -701,7 +701,7 @@ Disables device-cloud synergy. This API uses an asynchronous callback to return 
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -737,7 +737,7 @@ Disables device-cloud synergy. This API uses a promise to return the result.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static disableCloud(accountId: string): Promise<void>--><!--Device-Config-static disableCloud(accountId: string): Promise<void>-End-->
 
@@ -763,7 +763,7 @@ Disables device-cloud synergy. This API uses a promise to return the result.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -801,7 +801,7 @@ Enables device-cloud synergy. This API uses an asynchronous callback to return t
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static enableCloud(      accountId: string,      switches: Record<string, boolean>,      callback: AsyncCallback<void>    ): void--><!--Device-Config-static enableCloud(      accountId: string,      switches: Record<string, boolean>,      callback: AsyncCallback<void>    ): void-End-->
 
@@ -824,7 +824,7 @@ Enables device-cloud synergy. This API uses an asynchronous callback to return t
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -861,7 +861,7 @@ Enables device-cloud synergy. This API uses a promise to return the result.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static enableCloud(accountId: string, switches: Record<string, boolean>): Promise<void>--><!--Device-Config-static enableCloud(accountId: string, switches: Record<string, boolean>): Promise<void>-End-->
 
@@ -889,7 +889,7 @@ Enables device-cloud synergy. This API uses a promise to return the result.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -924,7 +924,7 @@ Notifies the data changes in the cloud. This API uses a promise to return the re
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static notifyDataChange(extInfo: ExtraData, userId?: int): Promise<void>--><!--Device-Config-static notifyDataChange(extInfo: ExtraData, userId?: int): Promise<void>-End-->
 
@@ -951,7 +951,7 @@ Notifies the data changes in the cloud. This API uses a promise to return the re
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -989,7 +989,7 @@ Notifies the data changes in the cloud with the specified information, such as t
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static notifyDataChange(extInfo: ExtraData, callback: AsyncCallback<void>): void--><!--Device-Config-static notifyDataChange(extInfo: ExtraData, callback: AsyncCallback<void>): void-End-->
 
@@ -1010,7 +1010,7 @@ Notifies the data changes in the cloud with the specified information, such as t
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -1049,7 +1049,7 @@ Notifies the data changes of a user in the cloud. This API uses an asynchronous 
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static notifyDataChange(extInfo: ExtraData, userId: int, callback: AsyncCallback<void>): void--><!--Device-Config-static notifyDataChange(extInfo: ExtraData, userId: int, callback: AsyncCallback<void>): void-End-->
 
@@ -1071,7 +1071,7 @@ Notifies the data changes of a user in the cloud. This API uses an asynchronous 
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -1111,7 +1111,7 @@ Notifies the data changes in the cloud. This API uses a promise to return the re
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static notifyDataChange(accountId: string, bundleName: string): Promise<void>--><!--Device-Config-static notifyDataChange(accountId: string, bundleName: string): Promise<void>-End-->
 
@@ -1138,7 +1138,7 @@ Notifies the data changes in the cloud. This API uses a promise to return the re
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -1173,7 +1173,7 @@ Notifies the data changes in the cloud. This API uses an asynchronous callback t
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static notifyDataChange(accountId: string, bundleName: string, callback: AsyncCallback<void>): void--><!--Device-Config-static notifyDataChange(accountId: string, bundleName: string, callback: AsyncCallback<void>): void-End-->
 
@@ -1195,7 +1195,7 @@ Notifies the data changes in the cloud. This API uses an asynchronous callback t
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -1235,7 +1235,7 @@ Unsubscribes from application sync information changes. This API uses an asynchr
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -1316,7 +1316,7 @@ Subscribes to application sync information changes. This API uses an asynchronou
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -1379,7 +1379,7 @@ Queries information about the last device-cloud sync. This API uses a promise to
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static queryLastSyncInfo(        accountId: string,        bundleName: string,        storeId?: string    ): Promise<Record<string, SyncInfo>>--><!--Device-Config-static queryLastSyncInfo(        accountId: string,        bundleName: string,        storeId?: string    ): Promise<Record<string, SyncInfo>>-End-->
 
@@ -1407,7 +1407,7 @@ Queries information about the last device-cloud sync. This API uses a promise to
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -1447,7 +1447,7 @@ Queries device-cloud data statistics, which include the data not synced, data sy
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static queryStatistics(        accountId: string,        bundleName: string,        storeId?: string    ): Promise<Record<string, Array<StatisticInfo>>>--><!--Device-Config-static queryStatistics(        accountId: string,        bundleName: string,        storeId?: string    ): Promise<Record<string, Array<StatisticInfo>>>-End-->
 
@@ -1475,7 +1475,7 @@ Queries device-cloud data statistics, which include the data not synced, data sy
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -1507,7 +1507,7 @@ Sets a global device-cloud sync strategy. This API uses a promise to return the 
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static setGlobalCloudStrategy(strategy: StrategyType, param?: Array<commonType.ValueType>): Promise<void>--><!--Device-Config-static setGlobalCloudStrategy(strategy: StrategyType, param?: Array<commonType.ValueType>): Promise<void>-End-->
 
@@ -1534,7 +1534,7 @@ Sets a global device-cloud sync strategy. This API uses a promise to return the 
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -1562,7 +1562,7 @@ Stops data syncing with the cloud. This API uses a promise to return the result.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.CLOUDDATA_CONFIG
+**Required permissions:** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 **Model restriction:** This API can be used only in the stage model.
 

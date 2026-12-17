@@ -214,7 +214,7 @@ getAddressByName(host: string, callback: AsyncCallback<NetAddress>): void
 
 **起始版本：** 8
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-NetHandle-getAddressByName(host: string, callback: AsyncCallback<NetAddress>): void--><!--Device-NetHandle-getAddressByName(host: string, callback: AsyncCallback<NetAddress>): void-End-->
 
@@ -269,7 +269,7 @@ getAddressByName(host: string): Promise<NetAddress>
 
 **起始版本：** 8
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-NetHandle-getAddressByName(host: string): Promise<NetAddress>--><!--Device-NetHandle-getAddressByName(host: string): Promise<NetAddress>-End-->
 
@@ -324,7 +324,7 @@ getAddressesByName(host: string, callback: AsyncCallback<Array<NetAddress>>): vo
 
 **起始版本：** 8
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **原子化服务API：** 从API版本15开始，该接口支持在原子化服务中使用。
 
@@ -381,7 +381,7 @@ getAddressesByName(host: string): Promise<Array<NetAddress>>
 
 **起始版本：** 8
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **原子化服务API：** 从API版本15开始，该接口支持在原子化服务中使用。
 
@@ -438,7 +438,7 @@ getAddressesByNameWithOptions(host: string, option?: QueryOptions): Promise<Arra
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -16,7 +16,7 @@ Obtain the backupVersion.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-backup-function getBackupVersion(): string--><!--Device-backup-function getBackupVersion(): string-End-->
 

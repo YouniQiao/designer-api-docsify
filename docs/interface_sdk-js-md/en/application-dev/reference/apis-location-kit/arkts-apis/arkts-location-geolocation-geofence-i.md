@@ -12,7 +12,7 @@ Circular fence information.
 
 **Substitutes:** [Geofence](arkts-location-geolocationmanager-geofence-i.md)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-export interface Geofence--><!--Device-geolocation-export interface Geofence-End-->
 

@@ -22,7 +22,7 @@ function sppListen(name: string, option: SppOption, callback: AsyncCallback<numb
 
 **替代接口：** [sppListen](arkts-connectivity-bluetoothmanager-spplisten-f.md)
 
-**需要权限：** ohos.permission.USE_BLUETOOTH
+**需要权限：** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-bluetooth-function sppListen(name: string, option: SppOption, callback: AsyncCallback<number>): void--><!--Device-bluetooth-function sppListen(name: string, option: SppOption, callback: AsyncCallback<number>): void-End-->
 

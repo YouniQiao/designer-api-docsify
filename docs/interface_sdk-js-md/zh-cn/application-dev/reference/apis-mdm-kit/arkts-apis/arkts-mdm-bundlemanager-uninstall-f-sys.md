@@ -23,9 +23,9 @@ function uninstall(admin: Want, bundleName: string, callback: AsyncCallback<void
 
 **废弃版本：** 26.0.0
 
-**替代接口：** [uninstall](arkts-mdm-bundlemanager-uninstall-f.md#uninstall-5)(admin: Want, bundleName: string, userId?: number, isKeepData?: boolean)
+**替代接口：** [uninstall](arkts-mdm-bundlemanager-uninstall-f.md#uninstall-1)(admin: Want, bundleName: string, userId?: number, isKeepData?: boolean)
 
-**需要权限：** ohos.permission.ENTERPRISE_INSTALL_BUNDLE
+**需要权限：** [ohos.permission.ENTERPRISE_INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_install_bundle)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -51,7 +51,7 @@ function uninstall(admin: Want, bundleName: string, callback: AsyncCallback<void
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-设备管理器权限不够) | The administrator application does not have permission to manage the device. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **示例**
@@ -95,9 +95,9 @@ function uninstall(admin: Want, bundleName: string, userId: number, callback: As
 
 **废弃版本：** 26.0.0
 
-**替代接口：** [uninstall](arkts-mdm-bundlemanager-uninstall-f.md#uninstall-5)(admin: Want, bundleName: string, userId?: number, isKeepData?: boolean)
+**替代接口：** [uninstall](arkts-mdm-bundlemanager-uninstall-f.md#uninstall-1)(admin: Want, bundleName: string, userId?: number, isKeepData?: boolean)
 
-**需要权限：** ohos.permission.ENTERPRISE_INSTALL_BUNDLE
+**需要权限：** [ohos.permission.ENTERPRISE_INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_install_bundle)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -124,7 +124,7 @@ function uninstall(admin: Want, bundleName: string, userId: number, callback: As
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-设备管理器权限不够) | The administrator application does not have permission to manage the device. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **示例**
@@ -168,9 +168,9 @@ function uninstall(admin: Want, bundleName: string, isKeepData: boolean, callbac
 
 **废弃版本：** 26.0.0
 
-**替代接口：** [uninstall](arkts-mdm-bundlemanager-uninstall-f.md#uninstall-5)(admin: Want, bundleName: string, userId?: number, isKeepData?: boolean)
+**替代接口：** [uninstall](arkts-mdm-bundlemanager-uninstall-f.md#uninstall-1)(admin: Want, bundleName: string, userId?: number, isKeepData?: boolean)
 
-**需要权限：** ohos.permission.ENTERPRISE_INSTALL_BUNDLE
+**需要权限：** [ohos.permission.ENTERPRISE_INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_install_bundle)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -197,7 +197,7 @@ function uninstall(admin: Want, bundleName: string, isKeepData: boolean, callbac
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-设备管理器权限不够) | The administrator application does not have permission to manage the device. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **示例**
@@ -241,9 +241,9 @@ function uninstall(admin: Want, bundleName: string, userId: number, isKeepData: 
 
 **废弃版本：** 26.0.0
 
-**替代接口：** [uninstall](arkts-mdm-bundlemanager-uninstall-f.md#uninstall-5)(admin: Want, bundleName: string, userId?: number, isKeepData?: boolean)
+**替代接口：** [uninstall](arkts-mdm-bundlemanager-uninstall-f.md#uninstall-1)(admin: Want, bundleName: string, userId?: number, isKeepData?: boolean)
 
-**需要权限：** ohos.permission.ENTERPRISE_INSTALL_BUNDLE
+**需要权限：** [ohos.permission.ENTERPRISE_INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_install_bundle)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -271,7 +271,7 @@ function uninstall(admin: Want, bundleName: string, userId: number, isKeepData: 
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-设备管理器权限不够) | The administrator application does not have permission to manage the device. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **示例**

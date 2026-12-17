@@ -245,7 +245,7 @@ Sets the sequence of assets in the **Analysis** album.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-MediaAnalysisAlbumChangeRequest-setOrderPosition(assets: Array<PhotoAsset>, position: Array<int>): void--><!--Device-MediaAnalysisAlbumChangeRequest-setOrderPosition(assets: Array<PhotoAsset>, position: Array<int>): void-End-->
 
@@ -326,36 +326,36 @@ Sets the relationships of a person in the portrait album.
 
 The supported relationship names include:
 
-| Unique ID | Description |  
-| ---------- | ------- |  
-| me | Me|  
-| son | Son|  
-| daughter | Daughter|  
-| wife | Wife|  
-| husband | Husband|  
-| father | Father|  
-| mother | Mother|  
-| colleague | Colleague|  
-| friend | Friend|  
-| classmate | Classmate|  
-| best_friend_female | Best female friend|  
-| boyfriend | Boyfriend|  
-| girlfriend | Girlfriend|  
-| family | Family|  
-| maternal_grandfather | Maternal grandfather|  
-| maternal_grandmother | Maternal grandmother|  
-| paternal_grandfather | Paternal grandfather|  
-| paternal_grandmother | Paternal grandmother|  
-| older_brother | Older brother|  
-| older_sister | Older sister|  
-| younger_brother | Younger brother|  
-| younger_sister | Younger sister|  
-| relative | Relative|  
+| Unique ID | Description | 
+| ---------- | ------- | 
+| me | Me| 
+| son | Son| 
+| daughter | Daughter| 
+| wife | Wife| 
+| husband | Husband| 
+| father | Father| 
+| mother | Mother| 
+| colleague | Colleague| 
+| friend | Friend| 
+| classmate | Classmate| 
+| best_friend_female | Best female friend| 
+| boyfriend | Boyfriend| 
+| girlfriend | Girlfriend| 
+| family | Family| 
+| maternal_grandfather | Maternal grandfather| 
+| maternal_grandmother | Maternal grandmother| 
+| paternal_grandfather | Paternal grandfather| 
+| paternal_grandmother | Paternal grandmother| 
+| older_brother | Older brother| 
+| older_sister | Older sister| 
+| younger_brother | Younger brother| 
+| younger_sister | Younger sister| 
+| relative | Relative| 
 | other | Other|
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-MediaAnalysisAlbumChangeRequest-setRelationship(relationship: string): Promise<void>--><!--Device-MediaAnalysisAlbumChangeRequest-setRelationship(relationship: string): Promise<void>-End-->
 

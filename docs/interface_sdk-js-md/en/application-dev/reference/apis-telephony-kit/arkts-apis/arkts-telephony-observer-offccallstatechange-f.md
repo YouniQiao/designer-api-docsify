@@ -16,7 +16,7 @@ Cancels the listening on the carrier call status and obtaining of the call numbe
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.MANAGE_CALL_FOR_DEVICES
+**Required permissions:** [ohos.permission.MANAGE_CALL_FOR_DEVICES](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_call_for_devices)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 

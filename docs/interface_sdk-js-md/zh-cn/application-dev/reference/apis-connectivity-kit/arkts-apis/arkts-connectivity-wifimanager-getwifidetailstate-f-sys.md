@@ -16,7 +16,7 @@ function getWifiDetailState(): WifiDetailState
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.GET_WIFI_INFO and ohos.permission.MANAGE_WIFI_CONNECTION
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info) and [ohos.permission.MANAGE_WIFI_CONNECTION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_connection)
 
 <!--Device-wifiManager-function getWifiDetailState(): WifiDetailState--><!--Device-wifiManager-function getWifiDetailState(): WifiDetailState-End-->
 

@@ -22,7 +22,7 @@ Obtains the network proxy for a specified user. This API is suitable for network
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_NETWORK
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_NETWORK](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_network)
 
 **Model restriction:** This API can be used only in the stage model.
 

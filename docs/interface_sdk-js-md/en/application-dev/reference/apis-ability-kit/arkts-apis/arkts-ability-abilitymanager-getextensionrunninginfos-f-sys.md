@@ -16,7 +16,7 @@ Obtains the ExtensionAbility running information. This API uses a promise to ret
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.GET_RUNNING_INFO
+**Required permissions:** [ohos.permission.GET_RUNNING_INFO](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_running_info)
 
 <!--Device-abilityManager-function getExtensionRunningInfos(upperLimit: int): Promise<Array<ExtensionRunningInfo>>--><!--Device-abilityManager-function getExtensionRunningInfos(upperLimit: int): Promise<Array<ExtensionRunningInfo>>-End-->
 
@@ -41,7 +41,7 @@ Obtains the ExtensionAbility running information. This API uses a promise to ret
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000050](../errorcode-ability.md#16000050-internal-error) | Internal error. |
 
 
@@ -55,7 +55,7 @@ Obtains the ExtensionAbility running information. This API uses an asynchronous 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.GET_RUNNING_INFO
+**Required permissions:** [ohos.permission.GET_RUNNING_INFO](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_running_info)
 
 <!--Device-abilityManager-function getExtensionRunningInfos(upperLimit: int, callback: AsyncCallback<Array<ExtensionRunningInfo>>): void--><!--Device-abilityManager-function getExtensionRunningInfos(upperLimit: int, callback: AsyncCallback<Array<ExtensionRunningInfo>>): void-End-->
 
@@ -75,5 +75,5 @@ Obtains the ExtensionAbility running information. This API uses an asynchronous 
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000050](../errorcode-ability.md#16000050-internal-error) | Internal error. |

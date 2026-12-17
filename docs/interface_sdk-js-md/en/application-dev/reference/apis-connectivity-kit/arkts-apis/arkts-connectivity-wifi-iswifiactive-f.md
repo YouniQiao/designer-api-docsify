@@ -20,7 +20,7 @@ Checks whether Wi-Fi is enabled.
 
 **Substitutes:** [isWifiActive](arkts-connectivity-wifimanager-iswifiactive-f.md)
 
-**Required permissions:** ohos.permission.GET_WIFI_INFO
+**Required permissions:** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifi-function isWifiActive(): boolean--><!--Device-wifi-function isWifiActive(): boolean-End-->
 

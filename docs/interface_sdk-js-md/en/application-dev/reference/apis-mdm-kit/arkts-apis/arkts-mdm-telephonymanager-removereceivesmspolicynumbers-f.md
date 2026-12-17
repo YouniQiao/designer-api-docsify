@@ -20,7 +20,7 @@ If the device's SMS capability has been disabled, using this API to remove an in
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_TELEPHONY
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_TELEPHONY](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_telephony)
 
 **Model restriction:** This API can be used only in the stage model.
 

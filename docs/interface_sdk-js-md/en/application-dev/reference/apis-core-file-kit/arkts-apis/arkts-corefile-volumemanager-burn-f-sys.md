@@ -16,7 +16,7 @@ Burns data to a volume. This API uses a promise to return the result.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.MOUNT_UNMOUNT_MANAGER
+**Required permissions:** [ohos.permission.MOUNT_UNMOUNT_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmount_unmount_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 

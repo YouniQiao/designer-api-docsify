@@ -16,7 +16,7 @@ function setCustomWallpaper(source: string, wallpaperType: WallpaperType, callba
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.SET_WALLPAPER
+**需要权限：** [ohos.permission.SET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_wallpaper)
 
 <!--Device-wallpaper-function setCustomWallpaper(source: string, wallpaperType: WallpaperType, callback: AsyncCallback<void>): void--><!--Device-wallpaper-function setCustomWallpaper(source: string, wallpaperType: WallpaperType, callback: AsyncCallback<void>): void-End-->
 
@@ -74,7 +74,7 @@ function setCustomWallpaper(source: string, wallpaperType: WallpaperType): Promi
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.SET_WALLPAPER
+**需要权限：** [ohos.permission.SET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_wallpaper)
 
 <!--Device-wallpaper-function setCustomWallpaper(source: string, wallpaperType: WallpaperType): Promise<void>--><!--Device-wallpaper-function setCustomWallpaper(source: string, wallpaperType: WallpaperType): Promise<void>-End-->
 

@@ -16,7 +16,7 @@ Obtains the list of all physical USB ports. This API can be used to enumerate US
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MANAGE_USB_CONFIG
+**Required permissions:** [ohos.permission.MANAGE_USB_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_usb_config)
 
 <!--Device-usbManager-function getPortList(): Array<USBPort>--><!--Device-usbManager-function getPortList(): Array<USBPort>-End-->
 

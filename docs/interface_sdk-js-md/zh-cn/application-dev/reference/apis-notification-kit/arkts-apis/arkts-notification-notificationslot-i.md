@@ -20,7 +20,7 @@ badgeFlag?: boolean
 
 是否显示角标。默认值为true。
 
-- true：显示角标。  
+- true：显示角标。 
 - false：不显示角标。
 
 **类型：** boolean
@@ -39,7 +39,7 @@ bypassDnd?: boolean
 
 是否在系统中绕过[免打扰模式](../../../notification/notification-glossary.md#do-not-disturb-mode免打扰模式)。默认值为false。
 
-- true：绕过免打扰模式，免打扰模式下仍会提醒。  
+- true：绕过免打扰模式，免打扰模式下仍会提醒。 
 - false：不绕过免打扰模式，免打扰模式下不提醒。
 
 **类型：** boolean
@@ -74,7 +74,7 @@ readonly enabled?: boolean
 
 是否允许发布此[通知渠道](../../../notification/notification-glossary.md#notification-slot通知渠道)类型的通知。
 
-- true：允许发布通知。  
+- true：允许发布通知。 
 - false：禁止发布通知。
 
 **类型：** boolean
@@ -109,7 +109,7 @@ lightEnabled?: boolean
 
 是否闪灯。默认值为false。
 
-- true：闪灯。  
+- true：闪灯。 
 - false：不闪灯。
 
 **类型：** boolean
@@ -192,7 +192,7 @@ vibrationEnabled?: boolean
 
 是否可振动。默认值为false。
 
-- true：可振动。  
+- true：可振动。 
 - false：不可振动。
 
 **类型：** boolean

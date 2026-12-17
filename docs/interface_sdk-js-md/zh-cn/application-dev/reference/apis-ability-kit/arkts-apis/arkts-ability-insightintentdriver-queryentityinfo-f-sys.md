@@ -16,7 +16,7 @@ function queryEntityInfo(param: QueryParam): Promise<Array<Record<string, Object
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.EXECUTE_INSIGHT_INTENT
+**需要权限：** [ohos.permission.EXECUTE_INSIGHT_INTENT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionexecute_insight_intent)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

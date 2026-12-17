@@ -16,7 +16,7 @@ Creates a **Connection** object on the device that functions as the client. Afte
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -83,7 +83,7 @@ Deletes highlight albums.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-HighlightAlbum-static deleteHighlightAlbums(context: Context, albums: Array<Album>): Promise<int>--><!--Device-HighlightAlbum-static deleteHighlightAlbums(context: Context, albums: Array<Album>): Promise<int>-End-->
 
@@ -155,7 +155,7 @@ Obtains specific information about the **Highlights** album.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-HighlightAlbum-getHighlightAlbumInfo(type: HighlightAlbumInfoType): Promise<string>--><!--Device-HighlightAlbum-getHighlightAlbumInfo(type: HighlightAlbumInfoType): Promise<string>-End-->
 
@@ -236,7 +236,7 @@ This interface is used to obtain the cover information of the album list at a sp
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -279,7 +279,7 @@ Obtains the ArrayBuffer for caching the specified asset.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-HighlightAlbum-getHighlightResource(resourceUri: string): Promise<ArrayBuffer>--><!--Device-HighlightAlbum-getHighlightResource(resourceUri: string): Promise<ArrayBuffer>-End-->
 
@@ -348,7 +348,7 @@ Sets the user behavior data for the **Highlights** album.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-HighlightAlbum-setHighlightUserActionData(type: HighlightUserActionType, actionData: int): Promise<void>--><!--Device-HighlightAlbum-setHighlightUserActionData(type: HighlightUserActionType, actionData: int): Promise<void>-End-->
 
@@ -417,7 +417,7 @@ Sets the subtitle for this **Highlights** album instance.
 
 The subtitle must meet the following requirements:
 
-- The total length of the subtitle must be between 0 and 255 characters.  
+- The total length of the subtitle must be between 0 and 255 characters. 
 - It must not contain any invalid characters, which are:
 
 . \ / : * ? " ' ` &lt; &gt; | { } [ ]
@@ -426,7 +426,7 @@ The subtitle must meet the following requirements:
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-HighlightAlbum-setSubTitle(subTitle: string): Promise<void>--><!--Device-HighlightAlbum-setSubTitle(subTitle: string): Promise<void>-End-->
 

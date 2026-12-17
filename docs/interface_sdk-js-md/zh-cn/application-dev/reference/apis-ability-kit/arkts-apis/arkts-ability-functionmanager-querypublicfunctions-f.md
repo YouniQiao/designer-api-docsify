@@ -16,7 +16,7 @@ function queryPublicFunctions(): Promise<Array<FunctionInfo>>
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.ACCESS_PUBLIC_FUNCTION
+**需要权限：** [ohos.permission.ACCESS_PUBLIC_FUNCTION](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_public_function)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

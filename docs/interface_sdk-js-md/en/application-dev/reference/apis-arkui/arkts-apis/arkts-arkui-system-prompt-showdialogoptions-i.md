@@ -48,6 +48,13 @@ Callback invoked when the API call is canceled.
 
 **Type:** (data: string, code: string) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | string | Yes |  |
+| code | string | Yes |  |
+
 **Since:** 3
 
 **Model restriction:** This API can be used in both the stage model and FA model.
@@ -67,6 +74,12 @@ complete?: (data: string) => void
 Called invoked when the API call is complete.
 
 **Type:** (data: string) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | string | Yes |  |
 
 **Since:** 3
 
@@ -107,6 +120,12 @@ success?: (data: ShowDialogSuccessResponse) => void
 Callback invoked upon success.
 
 **Type:** (data: ShowDialogSuccessResponse) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | [ShowDialogSuccessResponse](arkts-arkui-system-prompt-showdialogsuccessresponse-i.md) | Yes |  |
 
 **Since:** 3
 

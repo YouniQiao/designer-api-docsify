@@ -16,7 +16,7 @@ function updateTimer(bundleName: string, timeout: number): boolean
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-backup-function updateTimer(bundleName: string, timeout: int): boolean--><!--Device-backup-function updateTimer(bundleName: string, timeout: int): boolean-End-->
 

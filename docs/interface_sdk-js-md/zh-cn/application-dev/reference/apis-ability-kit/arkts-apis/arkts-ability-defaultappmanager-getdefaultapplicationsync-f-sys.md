@@ -20,7 +20,7 @@ function getDefaultApplicationSync(type: string, userId?: number): BundleInfo
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.GET_DEFAULT_APPLICATION
+**需要权限：** [ohos.permission.GET_DEFAULT_APPLICATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_default_application)
 
 <!--Device-defaultAppManager-function getDefaultApplicationSync(type: string, userId?: int): BundleInfo--><!--Device-defaultAppManager-function getDefaultApplicationSync(type: string, userId?: int): BundleInfo-End-->
 

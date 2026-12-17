@@ -21,7 +21,7 @@ Obtains the authentication widget manager object. It is used to obtain the **Use
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.SUPPORT_USER_AUTH
+**Required permissions:** [ohos.permission.SUPPORT_USER_AUTH](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionsupport_user_auth)
 
 <!--Device-userAuth-function getUserAuthWidgetMgr(version: int): UserAuthWidgetMgr--><!--Device-userAuth-function getUserAuthWidgetMgr(version: int): UserAuthWidgetMgr-End-->
 

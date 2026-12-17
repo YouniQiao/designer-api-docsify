@@ -16,7 +16,7 @@ Destroys the port channel. Before calling this API, you may call [isNearLinkSupp
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -39,7 +39,7 @@ Destroys the port channel. Before calling this API, you may call [isNearLinkSupp
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes:         1. The hardware does not support the capability;         2. The chip does not support the capability;         3. A dependent service feature is not supported. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes:  1. The hardware does not support the capability;  2. The chip does not support the capability;  3. A dependent service feature is not supported. |
 | [36100003](../errorcode-nearlink-service.md#36100003-nearlink-disabled) | NearLink disabled. |
 | [36100022](../errorcode-nearlink-service.md#36100022-port-not-registered) | The UUID is not registered. |
 | [36100043](../errorcode-nearlink-service.md#36100043-invalid-uuid) | Invalid UUID. |

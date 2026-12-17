@@ -20,7 +20,7 @@ function getLastLocation(callback: AsyncCallback<Location>): void
 
 **替代接口：** [getLastLocation](arkts-location-geolocationmanager-getlastlocation-f.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function getLastLocation(callback: AsyncCallback<Location>): void--><!--Device-geolocation-function getLastLocation(callback: AsyncCallback<Location>): void-End-->
 
@@ -61,7 +61,7 @@ function getLastLocation(): Promise<Location>
 
 **替代接口：** [getLastLocation](arkts-location-geolocationmanager-getlastlocation-f.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function getLastLocation(): Promise<Location>--><!--Device-geolocation-function getLastLocation(): Promise<Location>-End-->
 

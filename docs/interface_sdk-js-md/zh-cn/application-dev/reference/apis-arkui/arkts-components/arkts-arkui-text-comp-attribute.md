@@ -177,13 +177,13 @@ copyOption(value: CopyOptions)
 
 从API version 20开始，当Text组件执行复制操作时，会将HTML格式的内容添加到剪贴板中。
 
-- 当Text组件包含子组件时，仅支持[Span](arkts-arkui-span-comp.md)和[ImageSpan](arkts-arkui-imagespan-comp.md)子组件向剪贴板中添加HTML格式的内容。  
+- 当Text组件包含子组件时，仅支持[Span](arkts-arkui-span-comp.md)和[ImageSpan](arkts-arkui-imagespan-comp.md)子组件向剪贴板中添加HTML格式的内容。 
 - 设置Text组件的属性字符串时，请参考属性字符串[toHtml](../arkts-apis/arkts-arkui-styledstring-c.md#tohtml)接口文档，以了解支持转换为HTML的范围。
 
 设置copyOption为CopyOptions.InApp或者CopyOptions.LocalDevice时：
 
-- 长按文本，会弹出文本选择菜单，可选中文本并进行复制、全选操作。  
-- 默认情况下，长按选中文本可拖拽。若要取消此功能，可将 `draggable` 设置为 `false`。  
+- 长按文本，会弹出文本选择菜单，可选中文本并进行复制、全选操作。 
+- 默认情况下，长按选中文本可拖拽。若要取消此功能，可将 `draggable` 设置为 `false`。 
 - 若需要支持Ctrl+C复制，需同时设置[textSelectable](#textselectable)为TextSelectableMode.SELECTABLE_FOCUSABLE。
 
 此时Text会监听onClick事件，手势事件为非冒泡事件，若需要点击Text组件区域响应父组件的点击手势事件，建议在父组件上使用[parallelGesture](arkts-arkui-common-comp-commonmethod-c.md#parallelgesture)绑定手势识别，也可参考[示例7（设置文本识别）](../../../reference/apis-arkui/arkui-ts/ts-basic-components-text.md#示例7设置文本识别)。
@@ -491,7 +491,7 @@ fallbackLineSpacing(enabled: Optional<boolean>)
 
 针对多行文字叠加，支持行高基于文字实际高度自适应。此接口仅当行高小于文字实际高度时生效。不通过该接口设置，默认行高不基于文字实际高度自适应。
 
-从API版本26.1.0开始，该接口与[includeFontPadding](#includefontpadding)支持通过module.json5中配置metadata字段统一开启，两个能力同时生效，不支持单独开启。配置后，[Text](arkts-arkui-text-comp.md#text)、TextArea、TextInput、[RichEditor](arkts-arkui-richeditor-comp.md#richeditor)、Search等文本类组件在未显式设置对应属性时默认按true处理；组件显式设置的值优先于metadata开关；未配置metadata的应用行为不变。配置如下：  
+从API版本26.1.0开始，该接口与[includeFontPadding](#includefontpadding)支持通过module.json5中配置metadata字段统一开启，两个能力同时生效，不支持单独开启。配置后，[Text](arkts-arkui-text-comp.md#text)、TextArea、TextInput、[RichEditor](arkts-arkui-richeditor-comp.md#richeditor)、Search等文本类组件在未显式设置对应属性时默认按true处理；组件显式设置的值优先于metadata开关；未配置metadata的应用行为不变。配置如下： 
 ```json
 "metadata": [
   {
@@ -846,10 +846,10 @@ heightAdaptivePolicy(value: TextHeightAdaptivePolicy)
 
 规则如下：
 
-- MAX_LINES_FIRST模式：优先使用[maxLines](#maxlines)属性来调整文本高度。如果使用maxLines属性的布局大小超过了布局约束，则尝试在[minFontSize](#minfontsize)和[maxFontSize](#maxfontsize)的范围内缩小字体以显示更多文本。  
-- MIN_FONT_SIZE_FIRST模式：优先使用minFontSize属性来调整文本高度。如果使用minFontSize属性可以将文本布局在一行中，则尝试在minFontSize和maxFontSize的范围内增大字体并使  
-用最大限度的字体大小在一行内显示，否则按minFontSize显示。  
-- LAYOUT_CONSTRAINT_FIRST模式：优先使用布局约束来调整文本高度。如果布局大小超过布局约束，则尝试在minFontSize和maxFontSize的范围内缩小字体以满足布局约束。如果将字体大小缩小到  
+- MAX_LINES_FIRST模式：优先使用[maxLines](#maxlines)属性来调整文本高度。如果使用maxLines属性的布局大小超过了布局约束，则尝试在[minFontSize](#minfontsize)和[maxFontSize](#maxfontsize)的范围内缩小字体以显示更多文本。 
+- MIN_FONT_SIZE_FIRST模式：优先使用minFontSize属性来调整文本高度。如果使用minFontSize属性可以将文本布局在一行中，则尝试在minFontSize和maxFontSize的范围内增大字体并使 
+用最大限度的字体大小在一行内显示，否则按minFontSize显示。 
+- LAYOUT_CONSTRAINT_FIRST模式：优先使用布局约束来调整文本高度。如果布局大小超过布局约束，则尝试在minFontSize和maxFontSize的范围内缩小字体以满足布局约束。如果将字体大小缩小到 
 minFontSize后，布局大小仍然超过布局约束，则删除超过布局约束的行。
 
 **起始版本：** 10
@@ -876,7 +876,7 @@ includeFontPadding(include: Optional<boolean>)
 
 设置是否在首行和尾行增加间距以避免文字截断。不通过该接口设置，默认不增加间距。
 
-从API版本26.1.0开始，该接口与[fallbackLineSpacing](#fallbacklinespacing)支持通过module.json5中配置metadata字段统一开启，两个能力同时生效，不支持单独开启。配置后，[Text](arkts-arkui-text-comp.md#text)、TextArea、TextInput、[RichEditor](arkts-arkui-richeditor-comp.md#richeditor)、Search等文本类组件在未显式设置对应属性时默认按true处理；组件显式设置的值优先于metadata开关；未配置metadata的应用行为不变。配置如下：  
+从API版本26.1.0开始，该接口与[fallbackLineSpacing](#fallbacklinespacing)支持通过module.json5中配置metadata字段统一开启，两个能力同时生效，不支持单独开启。配置后，[Text](arkts-arkui-text-comp.md#text)、TextArea、TextInput、[RichEditor](arkts-arkui-richeditor-comp.md#richeditor)、Search等文本类组件在未显式设置对应属性时默认按true处理；组件显式设置的值优先于metadata开关；未配置metadata的应用行为不变。配置如下： 
 ```json
 "metadata": [
   {
@@ -1473,8 +1473,8 @@ optimizeTrailingSpace(optimize: Optional<boolean>)
 
 设置Text.optimizeTrailingSpace为true时：
 
-* 多行、单行、图文混排等多种情况下均会优化行尾空格（TextAlign.Center或TextAlign.End时，优化效果明显）；  
-* 纯空格文本时，修饰线、阴影、背景色跟随空格文本显示；  
+* 多行、单行、图文混排等多种情况下均会优化行尾空格（TextAlign.Center或TextAlign.End时，优化效果明显）； 
+* 纯空格文本时，修饰线、阴影、背景色跟随空格文本显示； 
 * 行首空格不在优化范围内，行尾文本强制换行，每行行尾空格根据组件宽度优化行尾空格。
 
 当纯空格文本设置优化行尾空格[optimizeTrailingSpace](#optimizetrailingspace)为true时，不允许同时设置文本背景色[backgroundColor](arkts-arkui-common-comp-commonmethod-c.md#backgroundcolor-1)、空格装饰线[decoration](#decoration)和对齐[textAlign](#textalign)三个属性。
@@ -1794,8 +1794,8 @@ textAlign(value: TextAlign)
 
 可通过[align](arkts-arkui-common-comp-commonmethod-c.md#align-1)属性控制文本段落在垂直方向上的位置，此组件中不可通过align属性控制文本段落在水平方向上的位置，具体效果如下：
 
-- Alignment.TopStart、Alignment.Top、Alignment.TopEnd：内容顶部对齐。  
-- Alignment.Start、Alignment.Center、Alignment.End：内容垂直居中。  
+- Alignment.TopStart、Alignment.Top、Alignment.TopEnd：内容顶部对齐。 
+- Alignment.Start、Alignment.Center、Alignment.End：内容垂直居中。 
 - Alignment.BottomStart、Alignment.Bottom、Alignment.BottomEnd：内容底部对齐。
 
 当textAlign属性设置为TextAlign.JUSTIFY时，需要根据文本内容设置[wordBreak](#wordbreak)属性，且最后一行文本水平对齐首部，不参与两端对齐。
@@ -1928,22 +1928,22 @@ textOverflow(options: TextOverflowOptions)
 
 当[TextOverflowOptions](arkts-arkui-text-comp-textoverflowoptions-i.md)设置为TextOverflow.None、TextOverflow.Clip或TextOverflow.Ellipsis时：
 
-- 设置为TextOverflow.None、TextOverflow.Clip，文本超长时按最大行截断显示。  
-- 设置为TextOverflow.Ellipsis，文本超长时超出显示区域的文本用省略号代替。  
-- 需配合[maxLines](#maxlines)使用，单独设置不生效。  
-- 断行规则参考[wordBreak](#wordbreak)。默认情况下参考WordBreak.BREAK_WORD的截断方式，文本截断按字进行。例如，英文以单词为最小单位进行截断。若需要以  
-字母为单位进行截断，可设置wordBreak属性为WordBreak.BREAK_ALL。  
-- 折行规则参考[lineBreakStrategy](#linebreakstrategy)。该属性在[wordBreak](#wordbreak)不等  
-于WordBreak.BREAK_ALL的时候生效，不支持连词符。  
+- 设置为TextOverflow.None、TextOverflow.Clip，文本超长时按最大行截断显示。 
+- 设置为TextOverflow.Ellipsis，文本超长时超出显示区域的文本用省略号代替。 
+- 需配合[maxLines](#maxlines)使用，单独设置不生效。 
+- 断行规则参考[wordBreak](#wordbreak)。默认情况下参考WordBreak.BREAK_WORD的截断方式，文本截断按字进行。例如，英文以单词为最小单位进行截断。若需要以 
+字母为单位进行截断，可设置wordBreak属性为WordBreak.BREAK_ALL。 
+- 折行规则参考[lineBreakStrategy](#linebreakstrategy)。该属性在[wordBreak](#wordbreak)不等 
+于WordBreak.BREAK_ALL的时候生效，不支持连词符。 
 - 从API version 11开始，建议优先组合[textOverflow](#textoverflow)和[wordBreak](#wordbreak)属性来设置截断方式，具体详见[示例4（设置文本断行及折行）](../../../reference/apis-arkui/arkui-ts/ts-basic-components-text.md#示例4设置文本断行及折行)<!--RP1--><!--RP1 End-->。
 
 当TextOverflowOptions设置为TextOverflow.MARQUEE时：
 
-- 文本在一行内滚动显示。  
-- 设置[maxLines](#maxlines)、[copyOption](#copyoption)、[selection](#selection)属性均不生效，且不能进行文本特殊实体识别（即[enableDataDetector](#enabledatadetector)设置enable为true时不生效）。  
-- Text组件[clip](arkts-arkui-common-comp-commonmethod-c.md#clip-1)属性默认为true。  
-- 属性字符串的[CustomSpan](../arkts-apis/arkts-arkui-customspan-c.md)不支持跑马灯模式。  
-- [textAlign](#textalign)属性的生效规则：当文本不可滚动时，textAlign属性生效；当文本可滚动时，textAlign属性不生效。  
+- 文本在一行内滚动显示。 
+- 设置[maxLines](#maxlines)、[copyOption](#copyoption)、[selection](#selection)属性均不生效，且不能进行文本特殊实体识别（即[enableDataDetector](#enabledatadetector)设置enable为true时不生效）。 
+- Text组件[clip](arkts-arkui-common-comp-commonmethod-c.md#clip-1)属性默认为true。 
+- 属性字符串的[CustomSpan](../arkts-apis/arkts-arkui-customspan-c.md)不支持跑马灯模式。 
+- [textAlign](#textalign)属性的生效规则：当文本不可滚动时，textAlign属性生效；当文本可滚动时，textAlign属性不生效。 
 - 从API version 12开始，当TextOverflowOptions设置为TextOverflow.MARQUEE时，支持ImageSpan组件，文本和图片可在一行内滚动显示。
 
 **起始版本：** 7

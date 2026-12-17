@@ -16,7 +16,7 @@ function resetExecFrequency(uid: number): void
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.SET_WORK_SCHEDULER_PROPERTY
+**需要权限：** [ohos.permission.SET_WORK_SCHEDULER_PROPERTY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_work_scheduler_property)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

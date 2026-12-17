@@ -16,7 +16,7 @@ Adds contacts in batches. This API uses a promise to return the result.
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.WRITE_CONTACTS
+**Required permissions:** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 **Atomic service API:** This API can be used in atomic services since API version 23.
 

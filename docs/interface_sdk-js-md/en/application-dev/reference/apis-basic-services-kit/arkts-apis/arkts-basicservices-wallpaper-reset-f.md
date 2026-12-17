@@ -18,7 +18,7 @@ Removes a wallpaper of the specified type and restores the default one.
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.SET_WALLPAPER
+**Required permissions:** [ohos.permission.SET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_wallpaper)
 
 <!--Device-wallpaper-function reset(wallpaperType: WallpaperType, callback: AsyncCallback<void>): void--><!--Device-wallpaper-function reset(wallpaperType: WallpaperType, callback: AsyncCallback<void>): void-End-->
 
@@ -58,7 +58,7 @@ Removes a wallpaper of the specified type and restores the default one.
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.SET_WALLPAPER
+**Required permissions:** [ohos.permission.SET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_wallpaper)
 
 <!--Device-wallpaper-function reset(wallpaperType: WallpaperType): Promise<void>--><!--Device-wallpaper-function reset(wallpaperType: WallpaperType): Promise<void>-End-->
 

@@ -27,9 +27,9 @@ Disallows a feature.
 **Substitutes:** [setDisallowedPolicy](#setdisallowedpolicy-2)(admin: Want, feature: FeatureForDevice, disallow: boolean)
 
 **Required permissions:** 
-- API version 20 and later: ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS or ohos.permission.PERSONAL_MANAGE_RESTRICTIONS or ohos.permission.ENTERPRISE_MANAGE_NETWORK
-- API versions 15 to 19: ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS or ohos.permission.PERSONAL_MANAGE_RESTRICTIONS
-- API versions 12 to 14: ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS
+- API version 20 and later: [ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_restrictions) or [ohos.permission.PERSONAL_MANAGE_RESTRICTIONS](../../../security/AccessToken/restricted-permissions.md#ohospermissionpersonal_manage_restrictions) or [ohos.permission.ENTERPRISE_MANAGE_NETWORK](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_network)
+- API versions 15 to 19: [ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_restrictions) or [ohos.permission.PERSONAL_MANAGE_RESTRICTIONS](../../../security/AccessToken/restricted-permissions.md#ohospermissionpersonal_manage_restrictions)
+- API versions 12 to 14: [ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_restrictions)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -86,7 +86,7 @@ Enables or disables a specified device feature. Once disabled, the feature canno
 
 **Since:** 24
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS or ohos.permission.PERSONAL_MANAGE_RESTRICTIONS
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_restrictions) or [ohos.permission.PERSONAL_MANAGE_RESTRICTIONS](../../../security/AccessToken/restricted-permissions.md#ohospermissionpersonal_manage_restrictions)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -144,7 +144,7 @@ Enable or disable the feature of a specified device. After the feature is disabl
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS or ohos.permission.PERSONAL_MANAGE_RESTRICTIONS
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_restrictions) or [ohos.permission.PERSONAL_MANAGE_RESTRICTIONS](../../../security/AccessToken/restricted-permissions.md#ohospermissionpersonal_manage_restrictions)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -156,7 +156,7 @@ Enable or disable the feature of a specified device. After the feature is disabl
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| feature | [FeatureForDevice](arkts-mdm-restrictions-featurefordevice-e.md) | Yes | Specifies the device characteristics to disable or allow. <br> **Note: *           * The application applies for the permission ohos.permission.PERSONAL_MANAGE_RESTRICTIONS and activates it as the [BDA](../../../mdm/mdm-kit-term.md#byod-device-admin-bdabyod device administrator) through the [startAdminProvision](arkts-mdm-adminmanager-startadminprovision-f.md). You can use this interface to set the following features: the status of the features marked with "√" in the BYOD column in [FeatureForDevice](arkts-mdm-restrictions-featurefordevice-e.md). |
+| feature | [FeatureForDevice](arkts-mdm-restrictions-featurefordevice-e.md) | Yes | Specifies the device characteristics to disable or allow. <br> **Note: *   * The application applies for the permission ohos.permission.PERSONAL_MANAGE_RESTRICTIONS and activates it as the [BDA](../../../mdm/mdm-kit-term.md#byod-device-admin-bdabyod device administrator) through the [startAdminProvision](arkts-mdm-adminmanager-startadminprovision-f.md). You can use this interface to set the following features: the status of the features marked with "√" in the BYOD column in [FeatureForDevice](arkts-mdm-restrictions-featurefordevice-e.md). |
 | disallow | boolean | Yes | The value true indicates that the function is forbidden, and the value false indicates that the function is allowed. |
 
 **Error codes:**

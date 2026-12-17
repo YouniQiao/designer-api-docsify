@@ -1,5 +1,11 @@
 # @ohos.atomicservice.AtomicServiceTabs(Provides an advanced struct of tabs for atomic services)
 
+## Modules to Import
+
+```TypeScript
+import { AtomicServiceTabs, TabBarOptions, TabBarPosition, TabContentBuilder, OnContentWillChangeCallback } from '@kit.ArkUI';
+```
+
 ## Child Components
 
 Not supported
@@ -7,12 +13,6 @@ Not supported
 ## Attributes
 
 The [universal attributes](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md) are not supported.
-
-## Modules to Import
-
-```TypeScript
-import { AtomicServiceTabs, TabBarOptions, TabBarPosition, TabContentBuilder, OnContentWillChangeCallback } from '@kit.ArkUI';
-```
 
 ## Summary
 

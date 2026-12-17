@@ -19,7 +19,7 @@ Disconnects the profiles supported by the peer device. This API uses a promise t
 **Since:** 26.0.0
 
 **Required permissions:** 
-- API version 26 and later: ohos.permission.ACCESS_BLUETOOTH
+- API version 26 and later: [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 - API versions 11 to 25: N/A
 
 **Model restriction:** This API can be used only in the stage model.

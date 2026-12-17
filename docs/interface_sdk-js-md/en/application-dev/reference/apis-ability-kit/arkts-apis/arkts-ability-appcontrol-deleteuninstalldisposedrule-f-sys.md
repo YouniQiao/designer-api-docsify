@@ -16,7 +16,7 @@ Deletes an uninstallation disposed rule for an application or an application clo
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.MANAGE_DISPOSED_APP_STATUS
+**Required permissions:** [ohos.permission.MANAGE_DISPOSED_APP_STATUS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_disposed_app_status)
 
 <!--Device-appControl-function deleteUninstallDisposedRule(appIdentifier: string, appIndex?: int): void--><!--Device-appControl-function deleteUninstallDisposedRule(appIdentifier: string, appIndex?: int): void-End-->
 

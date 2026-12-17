@@ -83,9 +83,9 @@ loadModel(): Promise<void>
 
 加载图像嵌入模型。使用Promise异步回调。
 
-**配对调用：**  
-- 调用loadModel()后，必须在使用完毕后调用[releaseModel()](#releasemodel)释放模型资源。  
-- 未调用releaseModel()会导致资源泄漏，影响系统性能。  
+**配对调用：** 
+- 调用loadModel()后，必须在使用完毕后调用[releaseModel()](#releasemodel)释放模型资源。 
+- 未调用releaseModel()会导致资源泄漏，影响系统性能。 
 - 建议将releaseModel()放在finally块中确保资源被正确释放。
 
 **起始版本：** 15

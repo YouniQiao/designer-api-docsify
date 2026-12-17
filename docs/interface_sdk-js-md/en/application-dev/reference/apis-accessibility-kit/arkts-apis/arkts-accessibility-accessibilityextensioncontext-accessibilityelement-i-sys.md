@@ -41,7 +41,7 @@ Enables or disables the screen curtain. When the screen curtain is enabled, the 
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 | [9300003](../errorcode-accessibility.md#9300003-no-accessibility-permission-to-perform-the-operation) | No accessibility permission to perform the operation. |
 
 <!--Del-->
@@ -102,7 +102,7 @@ Performs an action on an accessibility node element based on the action type and
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityElement-executeAction(action: AccessibilityAction, parameters?: Parameter): Promise<void>--><!--Device-AccessibilityElement-executeAction(action: AccessibilityAction, parameters?: Parameter): Promise<void>-End-->
 
@@ -223,7 +223,7 @@ Searches for all node elements based on the accessibility text type configured i
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -280,7 +280,7 @@ This method and [findElementById](#findelementbyid) both find a node element by 
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -312,7 +312,7 @@ Searches for node elements by their content text, and returns all node elements 
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityElement-findElementByContent(condition: string): Promise<Array<AccessibilityElement>>--><!--Device-AccessibilityElement-findElementByContent(condition: string): Promise<Array<AccessibilityElement>>-End-->
 
@@ -384,7 +384,7 @@ Compared with [findElementsByCondition](#findelementsbycondition-1), this method
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityElement-findElementByFocusDirection(condition: FocusDirection): Promise<AccessibilityElement>--><!--Device-AccessibilityElement-findElementByFocusDirection(condition: FocusDirection): Promise<AccessibilityElement>-End-->
 
@@ -457,7 +457,7 @@ Searches for an element based on the focus direction and focus rule type. This A
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -556,7 +556,7 @@ This method is functionally equivalent to [findElement('elementId')](arkts-acces
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityElement-findElementById(condition: long): Promise<AccessibilityElement>--><!--Device-AccessibilityElement-findElementById(condition: long): Promise<AccessibilityElement>-End-->
 
@@ -629,7 +629,7 @@ Searches for elements by hint text, and returns all node elements whose accessib
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityElement-findElementsByAccessibilityHintText(condition: string): Promise<Array<AccessibilityElement>>--><!--Device-AccessibilityElement-findElementsByAccessibilityHintText(condition: string): Promise<Array<AccessibilityElement>>-End-->
 
@@ -706,7 +706,7 @@ Compared with [findElementByFocusDirection](#findelementbyfocusdirection-1), thi
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityElement-findElementsByCondition(rule: FocusRule, condition: FocusCondition): Promise<FocusMoveResult>--><!--Device-AccessibilityElement-findElementsByCondition(rule: FocusRule, condition: FocusCondition): Promise<FocusMoveResult>-End-->
 
@@ -765,7 +765,7 @@ Searches for focusable nodes of the target type based on the rule and query cond
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -862,7 +862,7 @@ Obtains the list of child elements of this element. This API uses a promise to r
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityElement-getChildren(): Promise<Array<AccessibilityElement>>--><!--Device-AccessibilityElement-getChildren(): Promise<Array<AccessibilityElement>>-End-->
 
@@ -993,7 +993,7 @@ Obtains the parent element of an accessibility node. This API uses a promise to 
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityElement-getParent(): Promise<AccessibilityElement>--><!--Device-AccessibilityElement-getParent(): Promise<AccessibilityElement>-End-->
 
@@ -1046,7 +1046,7 @@ Obtains the root element of the active window. This API uses a promise to return
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityElement-getRoot(): Promise<AccessibilityElement>--><!--Device-AccessibilityElement-getRoot(): Promise<AccessibilityElement>-End-->
 

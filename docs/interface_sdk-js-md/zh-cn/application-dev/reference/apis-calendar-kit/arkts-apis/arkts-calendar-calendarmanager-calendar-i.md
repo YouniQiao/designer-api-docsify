@@ -29,8 +29,8 @@ addEvent(event: Event): Promise<number>
 **起始版本：** 10
 
 **需要权限：** 
-- API版本21+：ohos.permission.WRITE_CALENDAR or ohos.permission.WRITE_WHOLE_CALENDAR
-- API版本10-20：ohos.permission.WRITE_CALENDAR
+- API版本21+：[ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar) or [ohos.permission.WRITE_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_whole_calendar)
+- API版本10-20：[ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -100,7 +100,7 @@ addEvent(event: Event, callback: AsyncCallback<number>): void
 **起始版本：** 10
 
 **需要权限：** 
-- API版本23+：ohos.permission.WRITE_CALENDAR or ohos.permission.WRITE_WHOLE_CALENDAR
+- API版本23+：[ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar) or [ohos.permission.WRITE_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_whole_calendar)
 - API版本10-22：N/A
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
@@ -166,7 +166,7 @@ addEvents(events: Event[]): Promise<void>
 **起始版本：** 10
 
 **需要权限：** 
-- API版本23+：ohos.permission.WRITE_CALENDAR or ohos.permission.WRITE_WHOLE_CALENDAR
+- API版本23+：[ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar) or [ohos.permission.WRITE_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_whole_calendar)
 - API版本10-22：N/A
 
 <!--Device-Calendar-addEvents(events: Event[]): Promise<void>--><!--Device-Calendar-addEvents(events: Event[]): Promise<void>-End-->
@@ -242,7 +242,7 @@ addEvents(events: Event[], callback: AsyncCallback<void>): void
 **起始版本：** 10
 
 **需要权限：** 
-- API版本23+：ohos.permission.WRITE_CALENDAR or ohos.permission.WRITE_WHOLE_CALENDAR
+- API版本23+：[ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar) or [ohos.permission.WRITE_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_whole_calendar)
 - API版本10-22：N/A
 
 <!--Device-Calendar-addEvents(events: Event[], callback: AsyncCallback<void>): void--><!--Device-Calendar-addEvents(events: Event[], callback: AsyncCallback<void>): void-End-->
@@ -687,7 +687,7 @@ getEvents(eventFilter?: EventFilter, eventKey?: (keyof Event)[]): Promise<Event[
 **起始版本：** 10
 
 **需要权限：** 
-- API版本23+：ohos.permission.READ_CALENDAR or ohos.permission.READ_WHOLE_CALENDAR
+- API版本23+：[ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar) or [ohos.permission.READ_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_whole_calendar)
 - API版本10-22：N/A
 
 <!--Device-Calendar-getEvents(eventFilter?: EventFilter, eventKey?: (keyof Event)[]): Promise<Event[]>--><!--Device-Calendar-getEvents(eventFilter?: EventFilter, eventKey?: (keyof Event)[]): Promise<Event[]>-End-->
@@ -766,7 +766,7 @@ getEvents(eventFilter: EventFilter, eventKey: (keyof Event)[], callback: AsyncCa
 **起始版本：** 10
 
 **需要权限：** 
-- API版本23+：ohos.permission.READ_CALENDAR or ohos.permission.READ_WHOLE_CALENDAR
+- API版本23+：[ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar) or [ohos.permission.READ_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_whole_calendar)
 - API版本10-22：N/A
 
 <!--Device-Calendar-getEvents(eventFilter: EventFilter, eventKey: (keyof Event)[], callback: AsyncCallback<Event[]>):void--><!--Device-Calendar-getEvents(eventFilter: EventFilter, eventKey: (keyof Event)[], callback: AsyncCallback<Event[]>):void-End-->
@@ -855,7 +855,7 @@ getEvents(callback: AsyncCallback<Event[]>):void
 **起始版本：** 10
 
 **需要权限：** 
-- API版本23+：ohos.permission.READ_CALENDAR or ohos.permission.READ_WHOLE_CALENDAR
+- API版本23+：[ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar) or [ohos.permission.READ_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_whole_calendar)
 - API版本10-22：N/A
 
 <!--Device-Calendar-getEvents(callback: AsyncCallback<Event[]>):void--><!--Device-Calendar-getEvents(callback: AsyncCallback<Event[]>):void-End-->
@@ -1001,7 +1001,7 @@ queryEventInstances(start: number, end: number, ids?: number[], eventKey?: (keyo
 **起始版本：** 18
 
 **需要权限：** 
-- API版本23+：ohos.permission.READ_CALENDAR or ohos.permission.READ_WHOLE_CALENDAR
+- API版本23+：[ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar) or [ohos.permission.READ_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_whole_calendar)
 - API版本18-22：N/A
 
 **原子化服务API：** 从API版本18开始，该接口支持在原子化服务中使用。

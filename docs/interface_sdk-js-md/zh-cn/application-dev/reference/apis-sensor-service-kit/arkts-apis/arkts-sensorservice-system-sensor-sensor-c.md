@@ -66,7 +66,7 @@ static subscribeAccelerometer(options: subscribeAccelerometerOptions): void
 
 **替代接口：** [on](arkts-sensorservice-sensor-on-f.md#onsensortypesensor_type_id_accelerometer)(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER, callback: Callback&lt;AccelerometerResponse&gt;, options?: Options)
 
-**需要权限：** ohos.permission.ACCELEROMETER
+**需要权限：** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 
@@ -198,7 +198,7 @@ static subscribeGyroscope(options: SubscribeGyroscopeOptions): void
 
 **替代接口：** [on](arkts-sensorservice-sensor-on-f.md#onsensortypesensor_type_id_gyroscope)(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE, callback: Callback&lt;GyroscopeResponse&gt;, options?: Options)
 
-**需要权限：** ohos.permission.GYROSCOPE
+**需要权限：** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 
@@ -232,7 +232,7 @@ static subscribeHeartRate(options: SubscribeHeartRateOptions): void
 
 **替代接口：** [on](arkts-sensorservice-sensor-on-f.md#onsensortypesensor_type_id_heart_rate)(type: SensorType.SENSOR_TYPE_ID_HEART_RATE, callback: Callback&lt;HeartRateResponse&gt;, options?: Options)
 
-**需要权限：** ohos.permission.READ_HEALTH_DATA
+**需要权限：** [ohos.permission.READ_HEALTH_DATA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_health_data)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 
@@ -366,7 +366,7 @@ static subscribeStepCounter(options: SubscribeStepCounterOptions): void
 
 **替代接口：** [on](arkts-sensorservice-sensor-on-f.md#onsensortypesensor_type_id_pedometer)(type: SensorType.SENSOR_TYPE_ID_PEDOMETER, callback: Callback&lt;PedometerResponse&gt;, options?: Options)
 
-**需要权限：** ohos.permission.ACTIVITY_MOTION
+**需要权限：** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 
@@ -400,7 +400,7 @@ static unsubscribeAccelerometer(): void
 
 **替代接口：** [off](arkts-sensorservice-sensor-off-f.md#offsensortypesensor_type_id_accelerometer)(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER, callback?: Callback&lt;AccelerometerResponse&gt;)
 
-**需要权限：** ohos.permission.ACCELEROMETER
+**需要权限：** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 
@@ -508,7 +508,7 @@ static unsubscribeGyroscope(): void
 
 **替代接口：** [off](arkts-sensorservice-sensor-off-f.md#offsensortypesensor_type_id_gyroscope)(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE, callback?: Callback&lt;GyroscopeResponse&gt;)
 
-**需要权限：** ohos.permission.GYROSCOPE
+**需要权限：** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 
@@ -536,7 +536,7 @@ static unsubscribeHeartRate(): void
 
 **替代接口：** [off](arkts-sensorservice-sensor-off-f.md#offsensortypesensor_type_id_heart_rate)(type: SensorType.SENSOR_TYPE_ID_HEART_RATE, callback?: Callback&lt;HeartRateResponse&gt;)
 
-**需要权限：** ohos.permission.READ_HEALTH_DATA
+**需要权限：** [ohos.permission.READ_HEALTH_DATA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_health_data)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 
@@ -646,7 +646,7 @@ static unsubscribeStepCounter(): void
 
 **替代接口：** [off](arkts-sensorservice-sensor-off-f.md#offsensortypesensor_type_id_pedometer)(type: SensorType.SENSOR_TYPE_ID_PEDOMETER, callback?: Callback&lt;PedometerResponse&gt;)
 
-**需要权限：** ohos.permission.ACTIVITY_MOTION
+**需要权限：** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 

@@ -190,7 +190,7 @@ isLocalDevice: boolean
 
 Whether the device is a local device.
 
-- **false**: non-local device.  
+- **false**: non-local device. 
 - **true**: local device.
 
 **Type:** boolean

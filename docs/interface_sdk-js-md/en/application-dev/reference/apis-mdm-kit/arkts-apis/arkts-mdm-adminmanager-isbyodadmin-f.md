@@ -16,7 +16,7 @@ Checks whether the current application is activated as a BYOD device administrat
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.START_PROVISIONING_MESSAGE
+**Required permissions:** [ohos.permission.START_PROVISIONING_MESSAGE](../../../security/AccessToken/restricted-permissions.md#ohospermissionstart_provisioning_message)
 
 **Model restriction:** This API can be used only in the stage model.
 

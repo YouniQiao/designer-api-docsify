@@ -16,7 +16,7 @@ Get this month traffic data of the cellular network.
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.GET_NETWORK_STATS
+**Required permissions:** [ohos.permission.GET_NETWORK_STATS](../../../security/AccessToken/restricted-permissions.md#ohospermissionget_network_stats)
 
 **Model restriction:** This API can be used only in the stage model.
 

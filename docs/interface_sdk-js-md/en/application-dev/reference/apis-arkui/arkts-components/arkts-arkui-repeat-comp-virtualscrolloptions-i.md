@@ -22,16 +22,16 @@ onLazyLoading?(index: number): void
 
 The **onLazyLoading** method must be used in lazy loading scenarios. You can implement a custom method to write data to a specified index in the data source. The processing rules for **onLazyLoading** are as follows:
 
-- Before reading the data corresponding to an index in the data source, the **Repeat** component checks whether  
-data exists at the index.  
-- If no data exists but the **onLazyLoading** method is implemented, **Repeat** calls this method.  
-- In the **onLazyLoading** method, you need to write data to the index specified by **Repeat** in the following  
-format: arr[index] =..., where **arr** indicates the array passed to **Repeat**. Array operations except **[]** are not allowed, and elements except the specified index cannot be written. Otherwise, the system throws an exception.  
-- After the **onLazyLoading** method is executed, if no data exists in the specified index, the components  
-corresponding to the current index and subsequent indexes cannot be loaded.  
-- The precise lazy loading capability is an optional configuration item. If **onLazyLoading** is not specified and  
-the return value of **totalCount** or **onTotalCount** is greater than the data source length, **Repeat** does not render the missing subsequent data when the list scrolls to the end of the data source.  
-- Avoid blocking time-consuming operations (such as synchronous network requests and complex computations) in the  
+- Before reading the data corresponding to an index in the data source, the **Repeat** component checks whether 
+data exists at the index. 
+- If no data exists but the **onLazyLoading** method is implemented, **Repeat** calls this method. 
+- In the **onLazyLoading** method, you need to write data to the index specified by **Repeat** in the following 
+format: arr[index] =..., where **arr** indicates the array passed to **Repeat**. Array operations except **[]** are not allowed, and elements except the specified index cannot be written. Otherwise, the system throws an exception. 
+- After the **onLazyLoading** method is executed, if no data exists in the specified index, the components 
+corresponding to the current index and subsequent indexes cannot be loaded. 
+- The precise lazy loading capability is an optional configuration item. If **onLazyLoading** is not specified and 
+the return value of **totalCount** or **onTotalCount** is greater than the data source length, **Repeat** does not render the missing subsequent data when the list scrolls to the end of the data source. 
+- Avoid blocking time-consuming operations (such as synchronous network requests and complex computations) in the 
 **onLazyLoading** method. If data loading may take a long time and affect scrolling smoothness, you are advised to first create a placeholder for the data in the **onLazyLoading** method, and then create an asynchronous task to load the data.
 
 **Since:** 19
@@ -77,11 +77,11 @@ Both the return values of [totalCount](arkts-arkui-repeat-comp-virtualscrollopti
 
 The data loading rules for different return values of **onTotalCount()** are the same as those for **totalCount**. The details are as follows:
 
-- If the return value of **onTotalCount()** is **0**, no data is loaded.  
-- If the return value of **onTotalCount()** is in the range (0, Data source length], only data in the index range [0, Return value – 1] is loaded.  
-- If the return value of **onTotalCount()** is greater than the data source length, the **Repeat** component  
-expects to load data in the index range [0, Return value of onTotalCount() – 1]. The scrollbar style of the container component changes based on the return value of **onTotalCount()**. During the scrolling process of the container component, the application must ensure that subsequent data is requested when the list is about to scroll to the end of the data source. The developer needs to protect against error scenarios of data requests (such as network latency) until the data source is fully loaded. Otherwise, abnormal scrolling effects may occur during list scrolling. It is recommended to use [onLazyLoading](#onlazyloading) to implement data lazy loading.  
-- If the return value of **onTotalCount()** is not a natural number, the data source length will be used as the  
+- If the return value of **onTotalCount()** is **0**, no data is loaded. 
+- If the return value of **onTotalCount()** is in the range (0, Data source length], only data in the index range [0, Return value – 1] is loaded. 
+- If the return value of **onTotalCount()** is greater than the data source length, the **Repeat** component 
+expects to load data in the index range [0, Return value of onTotalCount() – 1]. The scrollbar style of the container component changes based on the return value of **onTotalCount()**. During the scrolling process of the container component, the application must ensure that subsequent data is requested when the list is about to scroll to the end of the data source. The developer needs to protect against error scenarios of data requests (such as network latency) until the data source is fully loaded. Otherwise, abnormal scrolling effects may occur during list scrolling. It is recommended to use [onLazyLoading](#onlazyloading) to implement data lazy loading. 
+- If the return value of **onTotalCount()** is not a natural number, the data source length will be used as the 
 return value.
 
 **Since:** 19

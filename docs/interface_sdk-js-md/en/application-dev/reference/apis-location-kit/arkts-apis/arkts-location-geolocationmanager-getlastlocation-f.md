@@ -16,7 +16,7 @@ Obtain last known location.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.APPROXIMATELY_LOCATION
+**Required permissions:** [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 

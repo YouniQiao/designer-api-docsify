@@ -28,7 +28,7 @@ enableMirror(enabled: boolean): void
 
 Enables or disables mirror recording.
 
-- Before calling this API, check whether mirror recording is supported by using [isMirrorSupported](#ismirrorsupported).  
+- Before calling this API, check whether mirror recording is supported by using [isMirrorSupported](#ismirrorsupported). 
 - After enabling or disabling mirror recording, call [getVideoRotation](#getvideorotation) to obtain the rotation angle and [updateRotation](../../apis-media-kit/arkts-apis/arkts-media-media-avrecorder-i.md#updaterotation) to update the rotation angle.
 
 **Since:** 15
@@ -187,9 +187,9 @@ getVideoRotation(deviceDegree?: number): ImageRotation
 
 Obtains the video rotation angle.
 
-- Device' natural orientation: the default orientation for using a device. For example, the default orientation  
-of the bar-type phone is in portrait mode, with the charging port facing downward.  
-- Camera lens angle: equivalent to the angle at which the camera is rotated clockwise to match the device's  
+- Device' natural orientation: the default orientation for using a device. For example, the default orientation 
+of the bar-type phone is in portrait mode, with the charging port facing downward. 
+- Camera lens angle: equivalent to the angle at which the camera is rotated clockwise to match the device's 
 natural orientation. For example, the rear camera sensor of a bar-type phone is installed in landscape mode. Therefore, it needs to be rotated by 90 degrees clockwise to match the device's natural orientation.
 
 **Since:** 12

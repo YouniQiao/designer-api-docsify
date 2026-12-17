@@ -16,7 +16,7 @@ function getSharableRegexes(type: SharingIfaceType, callback: AsyncCallback<Arra
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.CONNECTIVITY_INTERNAL
+**需要权限：** [ohos.permission.CONNECTIVITY_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnectivity_internal)
 
 <!--Device-sharing-function getSharableRegexes(type: SharingIfaceType, callback: AsyncCallback<Array<string>>): void--><!--Device-sharing-function getSharableRegexes(type: SharingIfaceType, callback: AsyncCallback<Array<string>>): void-End-->
 
@@ -69,7 +69,7 @@ function getSharableRegexes(type: SharingIfaceType): Promise<Array<string>>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.CONNECTIVITY_INTERNAL
+**需要权限：** [ohos.permission.CONNECTIVITY_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnectivity_internal)
 
 <!--Device-sharing-function getSharableRegexes(type: SharingIfaceType): Promise<Array<string>>--><!--Device-sharing-function getSharableRegexes(type: SharingIfaceType): Promise<Array<string>>-End-->
 

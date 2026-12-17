@@ -16,7 +16,7 @@ function getSupportedPkids(slotId: number) : Promise<string>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.GET_TELEPHONY_ESIM_STATE
+**需要权限：** [ohos.permission.GET_TELEPHONY_ESIM_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_telephony_esim_state)
 
 <!--Device-eSIM-function getSupportedPkids(slotId: int) : Promise<string>--><!--Device-eSIM-function getSupportedPkids(slotId: int) : Promise<string>-End-->
 

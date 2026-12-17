@@ -18,7 +18,7 @@ function rebootDevice(reason: string): void
 
 **废弃版本：** 9
 
-**需要权限：** ohos.permission.REBOOT
+**需要权限：** [ohos.permission.REBOOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionreboot)
 
 <!--Device-power-function rebootDevice(reason: string): void--><!--Device-power-function rebootDevice(reason: string): void-End-->
 

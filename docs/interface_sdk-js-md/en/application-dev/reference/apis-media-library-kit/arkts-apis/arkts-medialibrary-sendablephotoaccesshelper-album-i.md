@@ -30,7 +30,7 @@ Commits the modification on the album attributes to the database. This API uses 
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-Album-commitModify(): Promise<void>--><!--Device-Album-commitModify(): Promise<void>-End-->
 

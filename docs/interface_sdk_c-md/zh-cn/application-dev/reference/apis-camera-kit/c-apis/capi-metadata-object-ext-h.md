@@ -117,7 +117,7 @@ Camera_ErrorCode OH_MetadataObjectExt_GetBoundingBox(const OH_Camera_MetadataObj
 | 参数项 | 描述 |
 | -- | -- |
 | [const OH_Camera_MetadataObjectExt](capi-oh-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | OH_Camera_MetadataObjectExt实例的指针。 |
-| [OH_Camera_Rect_Ext](capi-oh-camera-oh-camera-rect-ext.md)\* boundingBox | 元数据对象边界框的指针，是一个OH_Camera_Rect_Ext实例。 |
+| [OH_Camera_Rect_Ext](capi-camera-oh-camera-rect-ext.md)\* boundingBox | 元数据对象边界框的指针，是一个OH_Camera_Rect_Ext实例。 |
 
 **返回值：**
 
@@ -233,7 +233,7 @@ Camera_ErrorCode OH_MetadataObjectExt_GetLeftEyeBoundingBox(const OH_Camera_Meta
 | 参数项 | 描述 |
 | -- | -- |
 | [const OH_Camera_MetadataObjectExt](capi-oh-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | OH_Camera_MetadataObjectExt实例的指针。 |
-| [OH_Camera_Rect_Ext](capi-oh-camera-oh-camera-rect-ext.md)\* boundingBox | 元数据对象边界框的指针，是一个OH_Camera_Rect_Ext实例。 |
+| [OH_Camera_Rect_Ext](capi-camera-oh-camera-rect-ext.md)\* boundingBox | 元数据对象边界框的指针，是一个OH_Camera_Rect_Ext实例。 |
 
 **返回值：**
 
@@ -262,7 +262,7 @@ Camera_ErrorCode OH_MetadataObjectExt_GetRightEyeBoundingBox(const OH_Camera_Met
 | 参数项 | 描述 |
 | -- | -- |
 | [const OH_Camera_MetadataObjectExt](capi-oh-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | OH_Camera_MetadataObjectExt实例的指针。 |
-| [OH_Camera_Rect_Ext](capi-oh-camera-oh-camera-rect-ext.md)\* boundingBox | 元数据对象边界框的指针，是一个OH_Camera_Rect_Ext实例。 |
+| [OH_Camera_Rect_Ext](capi-camera-oh-camera-rect-ext.md)\* boundingBox | 元数据对象边界框的指针，是一个OH_Camera_Rect_Ext实例。 |
 
 **返回值：**
 

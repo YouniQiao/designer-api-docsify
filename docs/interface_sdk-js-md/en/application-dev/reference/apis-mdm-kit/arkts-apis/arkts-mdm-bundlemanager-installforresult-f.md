@@ -23,7 +23,7 @@ This API can be used to install only applications of the **enterprise_mdm** (MDM
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_INSTALL_BUNDLE
+**Required permissions:** [ohos.permission.ENTERPRISE_INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_install_bundle)
 
 **Model restriction:** This API can be used only in the stage model.
 

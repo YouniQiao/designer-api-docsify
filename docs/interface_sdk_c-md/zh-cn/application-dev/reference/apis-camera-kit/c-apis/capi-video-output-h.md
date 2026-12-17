@@ -10,7 +10,7 @@
 
 **起始版本：** 11
 
-**相关模块：** [OH_Camera](capi-camera-kit-oh-camera.md)
+**相关模块：** [Camera](capi-camera-kit-camera.md)
 
 ## 汇总
 
@@ -18,16 +18,16 @@
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [VideoOutput_Callbacks](capi-oh-camera-videooutput-callbacks.md) | VideoOutput_Callbacks | 用于录像输出的回调。 |
-| [Camera_VideoOutput](capi-oh-camera-camera-videooutput.md) | Camera_VideoOutput | 录像输出对象。<br> 可以使用[OH_CameraManager_CreateVideoOutput()](capi-camera-manager-h.md#oh_cameramanager_createvideooutput)方法创建指针。 |
+| [VideoOutput_Callbacks](capi-camera-videooutput-callbacks.md) | VideoOutput_Callbacks | 用于录像输出的回调。 |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md) | Camera_VideoOutput | 录像输出对象。<br> 可以使用[OH_CameraManager_CreateVideoOutput()](capi-camera-manager-h.md#oh_cameramanager_createvideooutput)方法创建指针。 |
 
 ### 函数
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [typedef void (\*OH_VideoOutput_OnFrameStart)(Camera_VideoOutput\* videoOutput)](#oh_videooutput_onframestart) | OH_VideoOutput_OnFrameStart | 在[VideoOutput_Callbacks](capi-oh-camera-videooutput-callbacks.md)中被调用的录像输出帧开始回调。 |
-| [typedef void (\*OH_VideoOutput_OnFrameEnd)(Camera_VideoOutput\* videoOutput, int32_t frameCount)](#oh_videooutput_onframeend) | OH_VideoOutput_OnFrameEnd | 在[VideoOutput_Callbacks](capi-oh-camera-videooutput-callbacks.md)中被调用的录像输出帧结束回调。 |
-| [typedef void (\*OH_VideoOutput_OnError)(Camera_VideoOutput\* videoOutput, Camera_ErrorCode errorCode)](#oh_videooutput_onerror) | OH_VideoOutput_OnError | 在[VideoOutput_Callbacks](capi-oh-camera-videooutput-callbacks.md)中被调用的录像输出错误回调。 |
+| [typedef void (\*OH_VideoOutput_OnFrameStart)(Camera_VideoOutput\* videoOutput)](#oh_videooutput_onframestart) | OH_VideoOutput_OnFrameStart | 在[VideoOutput_Callbacks](capi-camera-videooutput-callbacks.md)中被调用的录像输出帧开始回调。 |
+| [typedef void (\*OH_VideoOutput_OnFrameEnd)(Camera_VideoOutput\* videoOutput, int32_t frameCount)](#oh_videooutput_onframeend) | OH_VideoOutput_OnFrameEnd | 在[VideoOutput_Callbacks](capi-camera-videooutput-callbacks.md)中被调用的录像输出帧结束回调。 |
+| [typedef void (\*OH_VideoOutput_OnError)(Camera_VideoOutput\* videoOutput, Camera_ErrorCode errorCode)](#oh_videooutput_onerror) | OH_VideoOutput_OnError | 在[VideoOutput_Callbacks](capi-camera-videooutput-callbacks.md)中被调用的录像输出错误回调。 |
 | [Camera_ErrorCode OH_VideoOutput_RegisterCallback(Camera_VideoOutput\* videoOutput, VideoOutput_Callbacks\* callback)](#oh_videooutput_registercallback) | - | 注册录像输出更改事件回调。 |
 | [Camera_ErrorCode OH_VideoOutput_UnregisterCallback(Camera_VideoOutput\* videoOutput, VideoOutput_Callbacks\* callback)](#oh_videooutput_unregistercallback) | - | 注销录像输出更改事件回调。 |
 | [Camera_ErrorCode OH_VideoOutput_Start(Camera_VideoOutput\* videoOutput)](#oh_videooutput_start) | - | 开始录像输出。 |
@@ -43,6 +43,8 @@
 | [Camera_ErrorCode OH_VideoOutput_DeleteFrameRates(Camera_VideoOutput\* videoOutput, Camera_FrameRateRange\* frameRateRange)](#oh_videooutput_deleteframerates) | - | 删除帧率列表。 |
 | [Camera_ErrorCode OH_VideoOutput_SetFrameRate(Camera_VideoOutput\* videoOutput, int32_t minFps, int32_t maxFps)](#oh_videooutput_setframerate) | - | 设置视频输出帧率。 |
 | [Camera_ErrorCode OH_VideoOutput_GetActiveFrameRate(Camera_VideoOutput\* videoOutput, Camera_FrameRateRange\* frameRateRange)](#oh_videooutput_getactiveframerate) | - | 获取当前视频输出帧率。 |
+| [bool OH_Camera_VideoOutput_IsAutoVideoFrameRateSupported(const Camera_VideoOutput \*videoOutput)](#oh_camera_videooutput_isautovideoframeratesupported) | - | 查询视频输出是否支持动态帧率。 |
+| [Camera_ErrorCode OH_Camera_VideoOutput_SetAutoVideoFrameRateEnabled(Camera_VideoOutput \*videoOutput, bool enable)](#oh_camera_videooutput_setautovideoframerateenabled) | - | 启用或关闭视频输出的动态帧率。 |
 
 ## 函数说明
 
@@ -54,7 +56,7 @@ typedef void (*OH_VideoOutput_OnFrameStart)(Camera_VideoOutput* videoOutput)
 
 **描述：**
 
-在[VideoOutput_Callbacks](capi-oh-camera-videooutput-callbacks.md)中被调用的录像输出帧开始回调。
+在[VideoOutput_Callbacks](capi-camera-videooutput-callbacks.md)中被调用的录像输出帧开始回调。
 
 <!--Device-typedef void (*OH_VideoOutput_OnFrameStart)(Camera_VideoOutput* videoOutput)--><!--Device-typedef void (*OH_VideoOutput_OnFrameStart)(Camera_VideoOutput* videoOutput)-End-->
 
@@ -66,7 +68,7 @@ typedef void (*OH_VideoOutput_OnFrameStart)(Camera_VideoOutput* videoOutput)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Camera_VideoOutput](capi-oh-camera-camera-videooutput.md)\* videoOutput | 传递回调的录像输出实例。 |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md)\* videoOutput | 传递回调的录像输出实例。 |
 
 ### OH_VideoOutput_OnFrameEnd()
 
@@ -76,7 +78,7 @@ typedef void (*OH_VideoOutput_OnFrameEnd)(Camera_VideoOutput* videoOutput, int32
 
 **描述：**
 
-在[VideoOutput_Callbacks](capi-oh-camera-videooutput-callbacks.md)中被调用的录像输出帧结束回调。
+在[VideoOutput_Callbacks](capi-camera-videooutput-callbacks.md)中被调用的录像输出帧结束回调。
 
 <!--Device-typedef void (*OH_VideoOutput_OnFrameEnd)(Camera_VideoOutput* videoOutput, int32_t frameCount)--><!--Device-typedef void (*OH_VideoOutput_OnFrameEnd)(Camera_VideoOutput* videoOutput, int32_t frameCount)-End-->
 
@@ -88,7 +90,7 @@ typedef void (*OH_VideoOutput_OnFrameEnd)(Camera_VideoOutput* videoOutput, int32
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Camera_VideoOutput](capi-oh-camera-camera-videooutput.md)\* videoOutput | 传递回调的录像输出实例。 |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md)\* videoOutput | 传递回调的录像输出实例。 |
 | int32_t frameCount | 回调传递的帧计数。 |
 
 ### OH_VideoOutput_OnError()
@@ -99,7 +101,7 @@ typedef void (*OH_VideoOutput_OnError)(Camera_VideoOutput* videoOutput, Camera_E
 
 **描述：**
 
-在[VideoOutput_Callbacks](capi-oh-camera-videooutput-callbacks.md)中被调用的录像输出错误回调。
+在[VideoOutput_Callbacks](capi-camera-videooutput-callbacks.md)中被调用的录像输出错误回调。
 
 <!--Device-typedef void (*OH_VideoOutput_OnError)(Camera_VideoOutput* videoOutput, Camera_ErrorCode errorCode)--><!--Device-typedef void (*OH_VideoOutput_OnError)(Camera_VideoOutput* videoOutput, Camera_ErrorCode errorCode)-End-->
 
@@ -111,7 +113,7 @@ typedef void (*OH_VideoOutput_OnError)(Camera_VideoOutput* videoOutput, Camera_E
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Camera_VideoOutput](capi-oh-camera-camera-videooutput.md)\* videoOutput | 传递回调的录像输出实例。 |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md)\* videoOutput | 传递回调的录像输出实例。 |
 | [Camera_ErrorCode](capi-camera-h.md#camera_errorcode) errorCode | 录像输出的错误码。 |
 
 **参考：**
@@ -139,8 +141,8 @@ Camera_ErrorCode OH_VideoOutput_RegisterCallback(Camera_VideoOutput* videoOutput
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Camera_VideoOutput](capi-oh-camera-camera-videooutput.md)\* videoOutput | 录像输出实例。 |
-| [VideoOutput_Callbacks](capi-oh-camera-videooutput-callbacks.md)\* callback | 要注册的录像输出更改事件回调。 |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md)\* videoOutput | 录像输出实例。 |
+| [VideoOutput_Callbacks](capi-camera-videooutput-callbacks.md)\* callback | 要注册的录像输出更改事件回调。 |
 
 **返回值：**
 
@@ -168,8 +170,8 @@ Camera_ErrorCode OH_VideoOutput_UnregisterCallback(Camera_VideoOutput* videoOutp
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Camera_VideoOutput](capi-oh-camera-camera-videooutput.md)\* videoOutput | 录像输出实例。 |
-| [VideoOutput_Callbacks](capi-oh-camera-videooutput-callbacks.md)\* callback | 要注销的录像输出更改事件回调。 |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md)\* videoOutput | 录像输出实例。 |
+| [VideoOutput_Callbacks](capi-camera-videooutput-callbacks.md)\* callback | 要注销的录像输出更改事件回调。 |
 
 **返回值：**
 
@@ -197,7 +199,7 @@ Camera_ErrorCode OH_VideoOutput_Start(Camera_VideoOutput* videoOutput)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Camera_VideoOutput](capi-oh-camera-camera-videooutput.md)\* videoOutput | 要启动的录像输出实例。 |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md)\* videoOutput | 要启动的录像输出实例。 |
 
 **返回值：**
 
@@ -225,7 +227,7 @@ Camera_ErrorCode OH_VideoOutput_Stop(Camera_VideoOutput* videoOutput)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Camera_VideoOutput](capi-oh-camera-camera-videooutput.md)\* videoOutput | 要停止的录像输出实例。 |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md)\* videoOutput | 要停止的录像输出实例。 |
 
 **返回值：**
 
@@ -253,7 +255,7 @@ Camera_ErrorCode OH_VideoOutput_Release(Camera_VideoOutput* videoOutput)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Camera_VideoOutput](capi-oh-camera-camera-videooutput.md)\* videoOutput | 要释放的录像输出实例。 |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md)\* videoOutput | 要释放的录像输出实例。 |
 
 **返回值：**
 
@@ -281,8 +283,8 @@ Camera_ErrorCode OH_VideoOutput_GetActiveProfile(Camera_VideoOutput* videoOutput
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Camera_VideoOutput](capi-oh-camera-camera-videooutput.md)\* videoOutput | 传递当前视频输出配置文件的录像输出实例。 |
-| [Camera_VideoProfile](capi-oh-camera-camera-videoprofile.md)\*\* profile | 如果方法调用成功，将记录当前的视频输出配置文件。 |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md)\* videoOutput | 传递当前视频输出配置文件的录像输出实例。 |
+| [Camera_VideoProfile](capi-camera-camera-videoprofile.md)\*\* profile | 如果方法调用成功，将记录当前的视频输出配置文件。 |
 
 **返回值：**
 
@@ -310,7 +312,7 @@ Camera_ErrorCode OH_VideoOutput_DeleteProfile(Camera_VideoProfile* profile)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Camera_VideoProfile](capi-oh-camera-camera-videoprofile.md)\* profile | 要删除的视频配置文件实例。 |
+| [Camera_VideoProfile](capi-camera-camera-videoprofile.md)\* profile | 要删除的视频配置文件实例。 |
 
 **返回值：**
 
@@ -338,7 +340,7 @@ Camera_ErrorCode OH_VideoOutput_IsMirrorSupported(Camera_VideoOutput* videoOutpu
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Camera_VideoOutput](capi-oh-camera-camera-videooutput.md)\* videoOutput | 传递当前视频输出的录像输出实例。 |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md)\* videoOutput | 传递当前视频输出的录像输出实例。 |
 | bool\* isSupported | 当前视频输出是否支持镜像。true表示当前视频输出支持镜像，false表示不支持。 |
 
 **返回值：**
@@ -367,7 +369,7 @@ Camera_ErrorCode OH_VideoOutput_EnableMirror(Camera_VideoOutput* videoOutput, bo
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Camera_VideoOutput](capi-oh-camera-camera-videooutput.md)\* videoOutput | 传递当前视频输出的录像输出实例。 |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md)\* videoOutput | 传递当前视频输出的录像输出实例。 |
 | bool mirrorMode | 设备是否开启镜像功能。true表示打开镜像功能，false表示关闭镜像功能。 |
 
 **返回值：**
@@ -396,7 +398,7 @@ Camera_ErrorCode OH_VideoOutput_GetVideoRotation(Camera_VideoOutput* videoOutput
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Camera_VideoOutput](capi-oh-camera-camera-videooutput.md)\* videoOutput | 传递当前视频输出的录像输出实例。 |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md)\* videoOutput | 传递当前视频输出的录像输出实例。 |
 | int deviceDegree | 设备目前相对于自然方向（充电口朝下）顺时针的旋转角度。 |
 | [Camera_ImageRotation](capi-camera-h.md#camera_imagerotation)\* imageRotation | 录像旋转角度的结果。 |
 
@@ -426,7 +428,7 @@ Camera_ErrorCode OH_VideoOutput_GetVideoRotationWithoutDeviceDegree(Camera_Video
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Camera_VideoOutput](capi-oh-camera-camera-videooutput.md)\* videoOutput | 传递当前视频输出的录像输出实例。 |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md)\* videoOutput | 传递当前视频输出的录像输出实例。 |
 | [Camera_ImageRotation](capi-camera-h.md#camera_imagerotation)\* imageRotation | 录像旋转角度的结果。 |
 
 **返回值：**
@@ -455,8 +457,8 @@ Camera_ErrorCode OH_VideoOutput_GetSupportedFrameRates(Camera_VideoOutput* video
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Camera_VideoOutput](capi-oh-camera-camera-videooutput.md)\* videoOutput | 传递支持的视频输出帧率列表的录像输出实例。 |
-| [Camera_FrameRateRange](capi-oh-camera-camera-frameraterange.md)\*\* frameRateRange | 如果方法调用成功，将记录支持的视频输出帧率列表。 |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md)\* videoOutput | 传递支持的视频输出帧率列表的录像输出实例。 |
+| [Camera_FrameRateRange](capi-camera-camera-frameraterange.md)\*\* frameRateRange | 如果方法调用成功，将记录支持的视频输出帧率列表。 |
 | uint32_t\* size | 如果方法调用成功，将记录支持的视频输出帧率列表大小。 |
 
 **返回值：**
@@ -485,8 +487,8 @@ Camera_ErrorCode OH_VideoOutput_DeleteFrameRates(Camera_VideoOutput* videoOutput
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Camera_VideoOutput](capi-oh-camera-camera-videooutput.md)\* videoOutput | 录像输出实例。 |
-| [Camera_FrameRateRange](capi-oh-camera-camera-frameraterange.md)\* frameRateRange | 要删除的帧率列表。 |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md)\* videoOutput | 录像输出实例。 |
+| [Camera_FrameRateRange](capi-camera-camera-frameraterange.md)\* frameRateRange | 要删除的帧率列表。 |
 
 **返回值：**
 
@@ -514,7 +516,7 @@ Camera_ErrorCode OH_VideoOutput_SetFrameRate(Camera_VideoOutput* videoOutput, in
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Camera_VideoOutput](capi-oh-camera-camera-videooutput.md)\* videoOutput | 要设置帧率的录像输出实例。 |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md)\* videoOutput | 要设置帧率的录像输出实例。 |
 | int32_t minFps | 设置的最小帧率。 |
 | int32_t maxFps | 设置的最大帧率。 |
 
@@ -544,13 +546,70 @@ Camera_ErrorCode OH_VideoOutput_GetActiveFrameRate(Camera_VideoOutput* videoOutp
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Camera_VideoOutput](capi-oh-camera-camera-videooutput.md)\* videoOutput | 传递当前视频输出帧率的录像输出实例。 |
-| [Camera_FrameRateRange](capi-oh-camera-camera-frameraterange.md)\* frameRateRange | 如果方法调用成功，将记录当前的视频输出帧率。 |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md)\* videoOutput | 传递当前视频输出帧率的录像输出实例。 |
+| [Camera_FrameRateRange](capi-camera-camera-frameraterange.md)\* frameRateRange | 如果方法调用成功，将记录当前的视频输出帧率。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
 | [Camera_ErrorCode](capi-camera-h.md#camera_errorcode) | CAMERA_OK：方法调用成功。<br>CAMERA_INVALID_ARGUMENT：参数丢失或参数类型不正确。<br>CAMERA_SERVICE_FATAL_ERROR：相机服务异常。 |
+
+### OH_Camera_VideoOutput_IsAutoVideoFrameRateSupported()
+
+```c
+bool OH_Camera_VideoOutput_IsAutoVideoFrameRateSupported(const Camera_VideoOutput *videoOutput)
+```
+
+**描述：**
+
+查询视频输出是否支持动态帧率。
+
+<!--Device-bool OH_Camera_VideoOutput_IsAutoVideoFrameRateSupported(const Camera_VideoOutput *videoOutput)--><!--Device-bool OH_Camera_VideoOutput_IsAutoVideoFrameRateSupported(const Camera_VideoOutput *videoOutput)-End-->
+
+**系统能力：** SystemCapability.Multimedia.Camera.Core
+
+**起始版本：** 26.1.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| [const Camera_VideoOutput](capi-camera-camera-videooutput.md) \*videoOutput | [in] 指向视频输出 [Camera_VideoOutput](capi-camera-camera-videooutput.md) 的实例。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| -- | -- |
+| bool | true表示支持动态帧率，false表示不支持。 |
+
+### OH_Camera_VideoOutput_SetAutoVideoFrameRateEnabled()
+
+```c
+Camera_ErrorCode OH_Camera_VideoOutput_SetAutoVideoFrameRateEnabled(Camera_VideoOutput *videoOutput, bool enable)
+```
+
+**描述：**
+
+启用或关闭视频输出的动态帧率。
+
+<!--Device-Camera_ErrorCode OH_Camera_VideoOutput_SetAutoVideoFrameRateEnabled(Camera_VideoOutput *videoOutput, bool enable)--><!--Device-Camera_ErrorCode OH_Camera_VideoOutput_SetAutoVideoFrameRateEnabled(Camera_VideoOutput *videoOutput, bool enable)-End-->
+
+**系统能力：** SystemCapability.Multimedia.Camera.Core
+
+**起始版本：** 26.1.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| [Camera_VideoOutput](capi-camera-camera-videooutput.md) \*videoOutput | [in] 指向视频输出 [Camera_VideoOutput](capi-camera-camera-videooutput.md) 的实例。 |
+| bool enable | [in] true表示启用动态帧率，false表示关闭动态帧率。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| -- | -- |
+| [Camera_ErrorCode](capi-camera-h.md#camera_errorcode) | <ul> <li>[CAMERA_OK](capi-camera-h.md#camera_errorcode): 操作成功。 </li> <li>[CAMERA_INVALID_ARGUMENT](capi-camera-h.md#camera_errorcode): 缺少参数或参数类型不正确。 </li> <li>[CAMERA_ERROR_CAPABILITY_NOT_SUPPORTED](capi-camera-h.md#camera_errorcode): 特性不支持。 </li> <li>[CAMERA_SERVICE_FATAL_ERROR](capi-camera-h.md#camera_errorcode): 相机服务异常。 </li> </ul> |
 
 

@@ -28,7 +28,7 @@ cleanCache(uri: string): void
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 <!--Device-CloudFileCache-cleanCache(uri: string): void--><!--Device-CloudFileCache-cleanCache(uri: string): void-End-->
 
@@ -123,7 +123,7 @@ getDownloadList(uris: Array<string>): Promise<Array<DownloadProgress>>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

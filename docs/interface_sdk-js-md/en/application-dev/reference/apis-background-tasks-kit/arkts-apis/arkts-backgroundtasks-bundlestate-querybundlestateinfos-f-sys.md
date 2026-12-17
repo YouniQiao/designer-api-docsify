@@ -18,7 +18,7 @@ Queries the application usage duration statistics based on the specified start t
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.BUNDLE_ACTIVE_INFO
+**Required permissions:** [ohos.permission.BUNDLE_ACTIVE_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbundle_active_info)
 
 <!--Device-bundleState-function queryBundleStateInfos(begin: number, end: number, callback: AsyncCallback<BundleActiveInfoResponse>): void--><!--Device-bundleState-function queryBundleStateInfos(begin: number, end: number, callback: AsyncCallback<BundleActiveInfoResponse>): void-End-->
 
@@ -67,7 +67,7 @@ Queries the application usage duration statistics based on the specified start t
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.BUNDLE_ACTIVE_INFO
+**Required permissions:** [ohos.permission.BUNDLE_ACTIVE_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbundle_active_info)
 
 <!--Device-bundleState-function queryBundleStateInfos(begin: number, end: number): Promise<BundleActiveInfoResponse>--><!--Device-bundleState-function queryBundleStateInfos(begin: number, end: number): Promise<BundleActiveInfoResponse>-End-->
 

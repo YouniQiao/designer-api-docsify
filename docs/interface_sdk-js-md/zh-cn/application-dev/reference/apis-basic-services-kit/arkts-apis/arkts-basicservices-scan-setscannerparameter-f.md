@@ -16,7 +16,7 @@ function setScannerParameter(scannerId: string, optionIndex: number, value: Scan
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.PRINT
+**需要权限：** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-scan-function setScannerParameter(scannerId: string, optionIndex: int, value: ScannerOptionValue): Promise<void>--><!--Device-scan-function setScannerParameter(scannerId: string, optionIndex: int, value: ScannerOptionValue): Promise<void>-End-->
 

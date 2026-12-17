@@ -16,7 +16,7 @@ function sendShortMessage(options: SendMessageOptions, callback: AsyncCallback<v
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.SEND_MESSAGES
+**需要权限：** [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 <!--Device-sms-function sendShortMessage(options: SendMessageOptions, callback: AsyncCallback<void>): void--><!--Device-sms-function sendShortMessage(options: SendMessageOptions, callback: AsyncCallback<void>): void-End-->
 
@@ -88,7 +88,7 @@ function sendShortMessage(options: SendMessageOptions): Promise<void>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.SEND_MESSAGES
+**需要权限：** [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 <!--Device-sms-function sendShortMessage(options: SendMessageOptions): Promise<void>--><!--Device-sms-function sendShortMessage(options: SendMessageOptions): Promise<void>-End-->
 

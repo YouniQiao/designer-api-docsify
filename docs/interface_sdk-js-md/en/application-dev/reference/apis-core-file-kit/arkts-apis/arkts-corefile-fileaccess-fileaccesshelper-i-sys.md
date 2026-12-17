@@ -36,7 +36,7 @@ Checks whether a file or directory exists. This API uses a promise to return the
 
 **Substitutes:** access(path: string, mode?: AccessModeType)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-access(sourceFileUri: string) : Promise<boolean>--><!--Device-FileAccessHelper-access(sourceFileUri: string) : Promise<boolean>-End-->
 
@@ -139,7 +139,7 @@ Checks whether a file or directory exists. This API uses an asynchronous callbac
 
 **Substitutes:** access(path: string, callback: AsyncCallback&lt;boolean&gt;)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-access(sourceFileUri: string, callback: AsyncCallback<boolean>): void--><!--Device-FileAccessHelper-access(sourceFileUri: string, callback: AsyncCallback<boolean>): void-End-->
 
@@ -239,7 +239,7 @@ Copies a file or directory. This API uses a promise to return the result.
 
 **Substitutes:** copy(srcUri: string, destUri: string, options?: CopyOptions)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-copy(sourceUri: string, destUri: string, force?: boolean): Promise<Array<CopyResult>>--><!--Device-FileAccessHelper-copy(sourceUri: string, destUri: string, force?: boolean): Promise<Array<CopyResult>>-End-->
 
@@ -275,7 +275,7 @@ Copies a file or directory. This API uses an asynchronous callback to return the
 
 **Substitutes:** copy(srcUri: string, destUri: string, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-copy(sourceUri: string, destUri: string, callback: AsyncCallback<Array<CopyResult>>): void--><!--Device-FileAccessHelper-copy(sourceUri: string, destUri: string, callback: AsyncCallback<Array<CopyResult>>): void-End-->
 
@@ -343,7 +343,7 @@ Copies a file or directory. If a file with the same name already exists, you can
 
 **Substitutes:** copy(srcUri: string, destUri: string, options: CopyOptions, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-copy(sourceUri: string, destUri: string, force: boolean, callback: AsyncCallback<Array<CopyResult>>): void--><!--Device-FileAccessHelper-copy(sourceUri: string, destUri: string, force: boolean, callback: AsyncCallback<Array<CopyResult>>): void-End-->
 
@@ -412,7 +412,7 @@ Copies a file with an alternative file name. This API uses a promise to return t
 
 **Substitutes:** copyFile(src: string | number, dest: string | number, mode?: number)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -507,7 +507,7 @@ Copies a file with an alternative file name. This API uses an asynchronous callb
 
 **Substitutes:** copyFile(src: string | number, dest: string | number, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -596,7 +596,7 @@ Creates a file in a directory. This API uses a promise to return the result.
 
 **Substitutes:** createRandomAccessFile(file: string | File, mode?: number, options?: RandomAccessFileOptions)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-createFile(uri: string, displayName: string) : Promise<string>--><!--Device-FileAccessHelper-createFile(uri: string, displayName: string) : Promise<string>-End-->
 
@@ -702,7 +702,7 @@ Creates a file in a directory. This API uses an asynchronous callback to return 
 
 **Substitutes:** createRandomAccessFile(file: string | File, callback: AsyncCallback&lt;RandomAccessFile&gt;)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-createFile(uri: string, displayName: string, callback: AsyncCallback<string>): void--><!--Device-FileAccessHelper-createFile(uri: string, displayName: string, callback: AsyncCallback<string>): void-End-->
 
@@ -800,7 +800,7 @@ Deletes a file or directory. This API uses a promise to return the result.
 
 **Substitutes:** [delete](arkts-corefile-file-fs-atomicfile-c.md#delete)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-delete(uri: string) : Promise<number>--><!--Device-FileAccessHelper-delete(uri: string) : Promise<number>-End-->
 
@@ -900,7 +900,7 @@ Deletes a file or directory. This API uses an asynchronous callback to return th
 
 **Substitutes:** [delete](arkts-corefile-file-fs-atomicfile-c.md#delete)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-delete(uri: string, callback: AsyncCallback<number>): void--><!--Device-FileAccessHelper-delete(uri: string, callback: AsyncCallback<number>): void-End-->
 
@@ -996,7 +996,7 @@ Obtains a **FileInfo** object based on a relative path. This API uses a promise 
 
 **Substitutes:** stat(file: string | number)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-getFileInfoFromRelativePath(relativePath: string) : Promise<FileInfo>--><!--Device-FileAccessHelper-getFileInfoFromRelativePath(relativePath: string) : Promise<FileInfo>-End-->
 
@@ -1054,7 +1054,7 @@ Obtains a **FileInfo** object based on a relative path. This API uses an asynchr
 
 **Substitutes:** stat(file: string | number, callback: AsyncCallback&lt;Stat&gt;)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-getFileInfoFromRelativePath(relativePath: string, callback: AsyncCallback<FileInfo>) : void--><!--Device-FileAccessHelper-getFileInfoFromRelativePath(relativePath: string, callback: AsyncCallback<FileInfo>) : void-End-->
 
@@ -1111,7 +1111,7 @@ Obtains a **FileInfo** object based on a URI. This API uses a promise to return 
 
 **Substitutes:** stat(file: string | number)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-getFileInfoFromUri(uri: string) : Promise<FileInfo>--><!--Device-FileAccessHelper-getFileInfoFromUri(uri: string) : Promise<FileInfo>-End-->
 
@@ -1170,7 +1170,7 @@ Obtains a **FileInfo** object based on a URI. This API uses an asynchronous call
 
 **Substitutes:** stat(file: string | number, callback: AsyncCallback&lt;Stat&gt;)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-getFileInfoFromUri(uri: string, callback: AsyncCallback<FileInfo>) : void--><!--Device-FileAccessHelper-getFileInfoFromUri(uri: string, callback: AsyncCallback<FileInfo>) : void-End-->
 
@@ -1226,7 +1226,7 @@ Obtains information about the device root nodes of the file management services 
 
 **Deprecated since:** 23
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-getRoots(): Promise<RootIterator>--><!--Device-FileAccessHelper-getRoots(): Promise<RootIterator>-End-->
 
@@ -1325,7 +1325,7 @@ Obtains information about the device root nodes of the file management services 
 
 **Deprecated since:** 23
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-getRoots(callback: AsyncCallback<RootIterator>): void--><!--Device-FileAccessHelper-getRoots(callback: AsyncCallback<RootIterator>): void-End-->
 
@@ -1427,7 +1427,7 @@ Creates a directory in a specified directory. This API uses a promise to return 
 
 **Substitutes:** mkdir(path: string)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-mkDir(parentUri: string, displayName: string) : Promise<string>--><!--Device-FileAccessHelper-mkDir(parentUri: string, displayName: string) : Promise<string>-End-->
 
@@ -1533,7 +1533,7 @@ Creates a directory in a specified directory. This API uses an asynchronous call
 
 **Substitutes:** mkdir(path: string, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-mkDir(parentUri: string, displayName: string, callback: AsyncCallback<string>): void--><!--Device-FileAccessHelper-mkDir(parentUri: string, displayName: string, callback: AsyncCallback<string>): void-End-->
 
@@ -1631,7 +1631,7 @@ Moves a file or directory. This API uses a promise to return the result. Current
 
 **Substitutes:** moveFile(src: string, dest: string, mode?: number)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-move(sourceFile: string, destFile: string) : Promise<string>--><!--Device-FileAccessHelper-move(sourceFile: string, destFile: string) : Promise<string>-End-->
 
@@ -1732,7 +1732,7 @@ Moves a file or directory. This API uses an asynchronous callback to return the 
 
 **Substitutes:** moveFile(src: string, dest: string, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-move(sourceFile: string, destFile: string, callback: AsyncCallback<string>): void--><!--Device-FileAccessHelper-move(sourceFile: string, destFile: string, callback: AsyncCallback<string>): void-End-->
 
@@ -1830,7 +1830,7 @@ Moves a file, and renames it if a file with the same name already exists in the 
 
 **Substitutes:** moveFile(src: string, dest: string, mode?: number)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -1925,7 +1925,7 @@ Moves a file, and renames it if a file with the same name already exists in the 
 
 **Substitutes:** moveFile(src: string, dest: string, mode: number, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -2017,7 +2017,7 @@ Moves a file or directory. This API uses a promise to return the result. You can
 
 **Substitutes:** moveFile(src: string, dest: string, mode?: number)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -2084,7 +2084,7 @@ Moves a file or directory. This API uses an asynchronous callback to return the 
 
 **Substitutes:** moveFile(src: string, dest: string, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -2183,7 +2183,7 @@ Moves a file or directory. This API uses an asynchronous callback to return the 
 
 **Substitutes:** moveFile(src: string, dest: string, mode: number, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -2283,7 +2283,7 @@ Opens a file. This API uses a promise to return the result.
 
 **Substitutes:** open(path: string, mode?: number)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-openFile(uri: string, flags: OPENFLAGS) : Promise<number>--><!--Device-FileAccessHelper-openFile(uri: string, flags: OPENFLAGS) : Promise<number>-End-->
 
@@ -2382,7 +2382,7 @@ Opens a file. This API uses an asynchronous callback to return the result.
 
 **Substitutes:** open(path: string, callback: AsyncCallback&lt;File&gt;)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-openFile(uri: string, flags: OPENFLAGS, callback: AsyncCallback<number>): void--><!--Device-FileAccessHelper-openFile(uri: string, flags: OPENFLAGS, callback: AsyncCallback<number>): void-End-->
 
@@ -2479,7 +2479,7 @@ Queries the attribute information about a file or directory based on a URI. This
 
 **Substitutes:** stat(file: string | number)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-query(uri: string, metaJson: string) : Promise<string>--><!--Device-FileAccessHelper-query(uri: string, metaJson: string) : Promise<string>-End-->
 
@@ -2539,7 +2539,7 @@ Queries the attribute information about a file or directory based on a URI. This
 
 **Substitutes:** stat(file: string | number, callback: AsyncCallback&lt;Stat&gt;)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-query(uri: string, metaJson: string, callback: AsyncCallback<string>) : void--><!--Device-FileAccessHelper-query(uri: string, metaJson: string, callback: AsyncCallback<string>) : void-End-->
 
@@ -2599,7 +2599,7 @@ Registers a callback to listen for a URI. URIs and callbacks can be in many-to-m
 
 **Substitutes:** createWatcher
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-registerObserver(uri: string, notifyForDescendants: boolean, callback: Callback<NotifyMessage>): void--><!--Device-FileAccessHelper-registerObserver(uri: string, notifyForDescendants: boolean, callback: Callback<NotifyMessage>): void-End-->
 
@@ -2635,7 +2635,7 @@ Renames a file or directory. This API uses a promise to return the result.
 
 **Substitutes:** rename(oldPath: string, newPath: string)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-rename(uri: string, displayName: string) : Promise<string>--><!--Device-FileAccessHelper-rename(uri: string, displayName: string) : Promise<string>-End-->
 
@@ -2735,7 +2735,7 @@ Renames a file or directory. This API uses an asynchronous callback to return th
 
 **Substitutes:** rename(oldPath: string, newPath: string, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-rename(uri: string, displayName: string, callback: AsyncCallback<string>): void--><!--Device-FileAccessHelper-rename(uri: string, displayName: string, callback: AsyncCallback<string>): void-End-->
 
@@ -2830,7 +2830,7 @@ Unregisters a callback that is used to listen for the specified URI.
 
 **Deprecated since:** 23
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-unregisterObserver(uri: string, callback?: Callback<NotifyMessage>): void--><!--Device-FileAccessHelper-unregisterObserver(uri: string, callback?: Callback<NotifyMessage>): void-End-->
 

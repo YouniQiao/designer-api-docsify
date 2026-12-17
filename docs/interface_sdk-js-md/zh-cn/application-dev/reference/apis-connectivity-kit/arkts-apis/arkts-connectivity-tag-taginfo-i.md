@@ -30,7 +30,7 @@ technology: number[]
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.NFC_TAG
+**需要权限：** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 
@@ -50,7 +50,7 @@ uid: number[]
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.NFC_TAG
+**需要权限：** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 
@@ -76,7 +76,7 @@ supportedProfiles: number[]
 
 **替代接口：** [technology](#technology)
 
-**需要权限：** ohos.permission.NFC_TAG
+**需要权限：** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 <!--Device-TagInfo-supportedProfiles: number[]--><!--Device-TagInfo-supportedProfiles: number[]-End-->
 

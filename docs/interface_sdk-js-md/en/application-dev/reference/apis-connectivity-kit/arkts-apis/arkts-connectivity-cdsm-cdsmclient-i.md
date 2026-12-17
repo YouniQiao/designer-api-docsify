@@ -6,7 +6,7 @@ interface CdsmClient
 
 Defines a CDSM client class, which provides APIs for obtaining the CDSM information of a remote device.
 
-- Before using the methods of this class, call [cdsm.createCdsmClient](arkts-connectivity-cdsm-createcdsmclient-f.md) to construct an  
+- Before using the methods of this class, call [cdsm.createCdsmClient](arkts-connectivity-cdsm-createcdsmclient-f.md) to construct an 
 instance of this class.
 
 This class is applicable to scenarios where you need to obtain the member devices and connection status changes of a group of NearLink devices (CDSM) and perform service coordination accordingly. For example, after a phone is paired with earphones, the phone can use the CDSM to query the left and right earphones and detect their connection status changes.
@@ -35,7 +35,7 @@ Queries information about the coordinated devices set of a remote device.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 

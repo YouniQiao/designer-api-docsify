@@ -366,7 +366,7 @@ tapDismissed?: boolean
 
 Whether the reminder is automatically cleared. The default value is **true**. For details, see [NotificationRequest.tapDismissed](../../apis-notification-kit/arkts-apis/arkts-notification-notificationrequest-i.md#tapdismissed)
 
-- **true** (default): The reminder is automatically cleared after the notification or button is tapped.  
+- **true** (default): The reminder is automatically cleared after the notification or button is tapped. 
 - **false**: The reminder is retained after the notification or button is tapped.
 
 **Type:** boolean

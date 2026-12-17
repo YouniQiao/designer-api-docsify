@@ -90,7 +90,7 @@ FORM_MANAGER_SHOW_SINGLE_FORM = 'ohos.extra.param.key.form_manager_show_single_f
 
 Whether to display only a specified widget on the widget management page.
 
-- **true**: Only one specified widget is displayed.  
+- **true**: Only one specified widget is displayed. 
 - **false**: All widgets are displayed.
 
 **Since:** 23

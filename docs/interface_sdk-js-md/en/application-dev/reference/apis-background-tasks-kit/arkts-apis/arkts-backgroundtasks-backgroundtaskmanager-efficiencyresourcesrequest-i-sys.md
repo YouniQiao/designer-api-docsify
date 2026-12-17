@@ -48,7 +48,7 @@ isApply: boolean
 
 Whether the request is used to apply for resources.
 
-- **true**: The request is used to apply for resources.  
+- **true**: The request is used to apply for resources. 
 - **false**: The request is used to release resources.
 
 **Type:** boolean
@@ -69,7 +69,7 @@ isPersist?: boolean
 
 Whether the resource is permanently held. The default value is **false**.
 
-- **true**: The resource is permanently held.  
+- **true**: The resource is permanently held. 
 - **false**: The resource is held for a limited period of time.
 
 **Type:** boolean
@@ -90,7 +90,7 @@ isProcess?: boolean
 
 Whether the request is initiated by a process. The default value is **false**.
 
-- **true**: The request is initiated by a process.  
+- **true**: The request is initiated by a process. 
 - **false**: The request is initiated by an application.
 
 **Type:** boolean

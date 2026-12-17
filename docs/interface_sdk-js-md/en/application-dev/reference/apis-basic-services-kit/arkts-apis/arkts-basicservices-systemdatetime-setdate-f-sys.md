@@ -20,7 +20,7 @@ Sets the system date. This API uses an asynchronous callback to return the resul
 
 **Substitutes:** [setTime](arkts-basicservices-systemdatetime-settime-f-sys.md)(time: number, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.SET_TIME
+**Required permissions:** [ohos.permission.SET_TIME](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_time)
 
 <!--Device-systemDateTime-function setDate(date: Date, callback: AsyncCallback<void>): void--><!--Device-systemDateTime-function setDate(date: Date, callback: AsyncCallback<void>): void-End-->
 
@@ -81,7 +81,7 @@ Sets the system date. This API uses a promise to return the result.
 
 **Substitutes:** [setTime](arkts-basicservices-systemdatetime-settime-f-sys.md)(time: number, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.SET_TIME
+**Required permissions:** [ohos.permission.SET_TIME](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_time)
 
 <!--Device-systemDateTime-function setDate(date: Date): Promise<void>--><!--Device-systemDateTime-function setDate(date: Date): Promise<void>-End-->
 

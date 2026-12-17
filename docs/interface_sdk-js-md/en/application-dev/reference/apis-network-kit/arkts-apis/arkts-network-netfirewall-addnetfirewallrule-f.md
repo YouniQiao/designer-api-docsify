@@ -72,7 +72,7 @@ Adds a firewall rule for the system user ID. The supported rule types are IP, Do
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.MANAGE_NET_FIREWALL
+**Required permissions:** [ohos.permission.MANAGE_NET_FIREWALL](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_net_firewall)
 
 <!--Device-netFirewall-function addNetFirewallRule(rule: NetFirewallRule): Promise<int>--><!--Device-netFirewall-function addNetFirewallRule(rule: NetFirewallRule): Promise<int>-End-->
 

@@ -55,7 +55,7 @@ Removes the specified callback from the device-cloud download progress.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 <!--Device-Download-off(evt: 'progress', callback: (pg: DownloadProgress) => void): void--><!--Device-Download-off(evt: 'progress', callback: (pg: DownloadProgress) => void): void-End-->
 
@@ -106,7 +106,7 @@ Removes all callbacks from the device-cloud download progress.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 <!--Device-Download-off(evt: 'progress'): void--><!--Device-Download-off(evt: 'progress'): void-End-->
 
@@ -154,7 +154,7 @@ Registers a listener for the download progress of a cloud file.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 <!--Device-Download-on(evt: 'progress', callback: (pg: DownloadProgress) => void): void--><!--Device-Download-on(evt: 'progress', callback: (pg: DownloadProgress) => void): void-End-->
 
@@ -201,7 +201,7 @@ Starts downloading a cloud file. This API uses a promise to return the result.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 <!--Device-Download-start(uri: string): Promise<void>--><!--Device-Download-start(uri: string): Promise<void>-End-->
 
@@ -263,7 +263,7 @@ Starts downloading a cloud file. This API uses an asynchronous callback to retur
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 <!--Device-Download-start(uri: string, callback: AsyncCallback<void>): void--><!--Device-Download-start(uri: string, callback: AsyncCallback<void>): void-End-->
 
@@ -323,7 +323,7 @@ Stops downloading a cloud file. This API uses a promise to return the result.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 <!--Device-Download-stop(uri: string): Promise<void>--><!--Device-Download-stop(uri: string): Promise<void>-End-->
 
@@ -384,7 +384,7 @@ Stops downloading a cloud file. This API uses an asynchronous callback to return
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 <!--Device-Download-stop(uri: string, callback: AsyncCallback<void>): void--><!--Device-Download-stop(uri: string, callback: AsyncCallback<void>): void-End-->
 

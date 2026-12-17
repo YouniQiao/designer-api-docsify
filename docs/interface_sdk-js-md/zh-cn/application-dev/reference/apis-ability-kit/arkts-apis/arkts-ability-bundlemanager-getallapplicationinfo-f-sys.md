@@ -16,7 +16,7 @@ function getAllApplicationInfo(appFlags: number, callback: AsyncCallback<Array<A
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_INSTALLED_BUNDLE_LIST
+**需要权限：** [ohos.permission.GET_INSTALLED_BUNDLE_LIST](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionget_installed_bundle_list)
 
 <!--Device-bundleManager-function getAllApplicationInfo(appFlags: int, callback: AsyncCallback<Array<ApplicationInfo>>): void--><!--Device-bundleManager-function getAllApplicationInfo(appFlags: int, callback: AsyncCallback<Array<ApplicationInfo>>): void-End-->
 
@@ -81,7 +81,7 @@ function getAllApplicationInfo(appFlags: number,
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_INSTALLED_BUNDLE_LIST
+**需要权限：** [ohos.permission.GET_INSTALLED_BUNDLE_LIST](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionget_installed_bundle_list)
 
 <!--Device-bundleManager-function getAllApplicationInfo(appFlags: int,    userId: int, callback: AsyncCallback<Array<ApplicationInfo>>): void--><!--Device-bundleManager-function getAllApplicationInfo(appFlags: int,    userId: int, callback: AsyncCallback<Array<ApplicationInfo>>): void-End-->
 
@@ -148,7 +148,7 @@ function getAllApplicationInfo(appFlags: number, userId?: number): Promise<Array
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_INSTALLED_BUNDLE_LIST
+**需要权限：** [ohos.permission.GET_INSTALLED_BUNDLE_LIST](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionget_installed_bundle_list)
 
 <!--Device-bundleManager-function getAllApplicationInfo(appFlags: int, userId?: int): Promise<Array<ApplicationInfo>>--><!--Device-bundleManager-function getAllApplicationInfo(appFlags: int, userId?: int): Promise<Array<ApplicationInfo>>-End-->
 

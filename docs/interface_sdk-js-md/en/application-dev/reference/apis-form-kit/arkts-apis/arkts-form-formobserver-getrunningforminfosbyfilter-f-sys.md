@@ -18,7 +18,7 @@ Obtains the RunningFormInfo objects by FormProviderFilter.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.OBSERVE_FORM_RUNNING
+**Required permissions:** [ohos.permission.OBSERVE_FORM_RUNNING](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionobserve_form_running)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -46,7 +46,7 @@ Obtains the RunningFormInfo objects by FormProviderFilter.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permissions denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16500050](../errorcode-form.md#16500050-ipc-failure) | IPC connection error. |
 | [16500100](../errorcode-form.md#16500100-failed-to-obtain-widget-configuration-information) | Failed to obtain the configuration information. |
 | [16501000](../errorcode-form.md#16501000-internal-function-error) | An internal functional error occurred. |
@@ -65,7 +65,7 @@ Obtains the RunningFormInfo objects by FormProviderFilter.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.OBSERVE_FORM_RUNNING
+**Required permissions:** [ohos.permission.OBSERVE_FORM_RUNNING](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionobserve_form_running)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -88,7 +88,7 @@ Obtains the RunningFormInfo objects by FormProviderFilter.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permissions denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16500050](../errorcode-form.md#16500050-ipc-failure) | IPC connection error. |
 | [16500100](../errorcode-form.md#16500100-failed-to-obtain-widget-configuration-information) | Failed to obtain the configuration information. |
 | [16501000](../errorcode-form.md#16501000-internal-function-error) | An internal functional error occurred. |

@@ -16,7 +16,7 @@ This method is used to obtain information about a specified LaunchService. If th
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.USE_DAEMON_SERVICE
+**Required permissions:** [ohos.permission.USE_DAEMON_SERVICE](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_daemon_service)
 
 **Model restriction:** This API can be used only in the stage model.
 

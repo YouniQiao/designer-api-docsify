@@ -18,7 +18,7 @@ A policy conflict is reported when this API is called in the following scenarios
 
 1. The device's SMS capability has been disabled. Adding an outgoing SMS trustlist or blocklist returns error code
 
-      203. To resolve the conflict, enable the SMS capability first.
+ 203. To resolve the conflict, enable the SMS capability first.
 2. If an outgoing SMS blocklist has been set via this API, using this API again to add an outgoing SMS trustlist
 returns error code 9200010. To resolve the conflict, remove the previously set blocklist via the [removeSendSmsPolicyNumbers](arkts-mdm-telephonymanager-removesendsmspolicynumbers-f.md) API.
 3. If an outgoing SMS trustlist has been set via this API, using this API again to add an outgoing SMS blocklist
@@ -26,7 +26,7 @@ returns error code 9200010. To resolve the conflict, remove the previously set t
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_TELEPHONY
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_TELEPHONY](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_telephony)
 
 **Model restriction:** This API can be used only in the stage model.
 

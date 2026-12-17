@@ -6,7 +6,7 @@ export type AbilityResult = _AbilityResult
 
 Defines the level-2 module AbilityResult.
 
-**Type:** _AbilityResult
+**Type:** [_AbilityResult](../../apis-ability-kit/arkts-apis/arkts-ability-ability/abilityresult.md)
 
 **Since:** 9
 

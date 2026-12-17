@@ -20,7 +20,7 @@ The session must be created by the caller and be in the RUNNING or SPAWNING stat
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.EXEC_CLI_TOOL
+**Required permissions:** ohos.permission.EXEC_CLI_TOOL(only available for system applications)
 
 **Model restriction:** This API can be used only in the stage model.
 

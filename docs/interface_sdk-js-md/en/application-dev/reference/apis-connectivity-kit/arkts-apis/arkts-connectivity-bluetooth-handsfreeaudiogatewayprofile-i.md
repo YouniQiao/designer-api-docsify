@@ -38,7 +38,7 @@ Connect to device with hfp.
 
 **Substitutes:** [connect](arkts-connectivity-bluetoothmanager-handsfreeaudiogatewayprofile-i.md#connect)
 
-**Required permissions:** ohos.permission.DISCOVER_BLUETOOTH
+**Required permissions:** [ohos.permission.DISCOVER_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissiondiscover_bluetooth)
 
 <!--Device-HandsFreeAudioGatewayProfile-connect(device: string): boolean--><!--Device-HandsFreeAudioGatewayProfile-connect(device: string): boolean-End-->
 
@@ -78,7 +78,7 @@ Disconnect to device with hfp.
 
 **Substitutes:** [disconnect](arkts-connectivity-bluetoothmanager-handsfreeaudiogatewayprofile-i.md#disconnect)
 
-**Required permissions:** ohos.permission.DISCOVER_BLUETOOTH
+**Required permissions:** [ohos.permission.DISCOVER_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissiondiscover_bluetooth)
 
 <!--Device-HandsFreeAudioGatewayProfile-disconnect(device: string): boolean--><!--Device-HandsFreeAudioGatewayProfile-disconnect(device: string): boolean-End-->
 

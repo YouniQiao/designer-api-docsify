@@ -16,7 +16,7 @@ Sets the status of a CA certificate. Currently, only the status of a user's CA c
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_CERT_MANAGER and ohos.permission.ACCESS_USER_TRUSTED_CERT
+**Required permissions:** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager) and [ohos.permission.ACCESS_USER_TRUSTED_CERT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_trusted_cert)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -22,7 +22,7 @@ Obtains the UIAbility running information. This API uses a promise to return the
 
 **Since:** 14
 
-**Required permissions:** ohos.permission.GET_RUNNING_INFO
+**Required permissions:** [ohos.permission.GET_RUNNING_INFO](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_running_info)
 
 <!--Device-abilityManager-function getAbilityRunningInfos(): Promise<Array<AbilityRunningInfo>>--><!--Device-abilityManager-function getAbilityRunningInfos(): Promise<Array<AbilityRunningInfo>>-End-->
 

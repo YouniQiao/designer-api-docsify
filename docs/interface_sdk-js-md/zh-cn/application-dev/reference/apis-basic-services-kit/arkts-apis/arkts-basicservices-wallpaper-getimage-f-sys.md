@@ -16,7 +16,7 @@ function getImage(wallpaperType: WallpaperType, callback: AsyncCallback<image.Pi
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_WALLPAPER
+**需要权限：** [ohos.permission.GET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_wallpaper)
 
 <!--Device-wallpaper-function getImage(wallpaperType: WallpaperType, callback: AsyncCallback<image.PixelMap>): void--><!--Device-wallpaper-function getImage(wallpaperType: WallpaperType, callback: AsyncCallback<image.PixelMap>): void-End-->
 
@@ -68,7 +68,7 @@ function getImage(wallpaperType: WallpaperType): Promise<image.PixelMap>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_WALLPAPER
+**需要权限：** [ohos.permission.GET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_wallpaper)
 
 <!--Device-wallpaper-function getImage(wallpaperType: WallpaperType): Promise<image.PixelMap>--><!--Device-wallpaper-function getImage(wallpaperType: WallpaperType): Promise<image.PixelMap>-End-->
 

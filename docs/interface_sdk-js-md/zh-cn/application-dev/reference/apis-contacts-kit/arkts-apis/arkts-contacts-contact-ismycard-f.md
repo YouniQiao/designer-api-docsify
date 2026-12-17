@@ -20,7 +20,7 @@ function isMyCard(id: number, callback: AsyncCallback<boolean>): void
 
 **替代接口：** [isMyCard](#ismycard-2)(context: Context, id: number, callback: AsyncCallback&lt;boolean&gt;)
 
-**需要权限：** ohos.permission.READ_CONTACTS
+**需要权限：** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function isMyCard(id: number, callback: AsyncCallback<boolean>): void--><!--Device-contact-function isMyCard(id: number, callback: AsyncCallback<boolean>): void-End-->
 
@@ -60,7 +60,7 @@ function isMyCard(context: Context, id: number, callback: AsyncCallback<boolean>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_CONTACTS
+**需要权限：** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function isMyCard(context: Context, id: number, callback: AsyncCallback<boolean>): void--><!--Device-contact-function isMyCard(context: Context, id: number, callback: AsyncCallback<boolean>): void-End-->
 
@@ -118,7 +118,7 @@ function isMyCard(id: number): Promise<boolean>
 
 **替代接口：** [isMyCard](#ismycard-4)(context: Context, id: number)
 
-**需要权限：** ohos.permission.READ_CONTACTS
+**需要权限：** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function isMyCard(id: number): Promise<boolean>--><!--Device-contact-function isMyCard(id: number): Promise<boolean>-End-->
 
@@ -159,7 +159,7 @@ function isMyCard(context: Context, id: number): Promise<boolean>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_CONTACTS
+**需要权限：** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function isMyCard(context: Context, id: number): Promise<boolean>--><!--Device-contact-function isMyCard(context: Context, id: number): Promise<boolean>-End-->
 

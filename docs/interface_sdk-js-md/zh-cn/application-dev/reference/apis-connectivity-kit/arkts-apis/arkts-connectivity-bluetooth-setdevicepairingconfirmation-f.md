@@ -22,7 +22,7 @@ function setDevicePairingConfirmation(device: string, accept: boolean): boolean
 
 **替代接口：** [setDevicePairingConfirmation](arkts-connectivity-bluetoothmanager-setdevicepairingconfirmation-f.md)
 
-**需要权限：** ohos.permission.MANAGE_BLUETOOTH
+**需要权限：** [ohos.permission.MANAGE_BLUETOOTH](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_bluetooth)
 
 <!--Device-bluetooth-function setDevicePairingConfirmation(device: string, accept: boolean): boolean--><!--Device-bluetooth-function setDevicePairingConfirmation(device: string, accept: boolean): boolean-End-->
 

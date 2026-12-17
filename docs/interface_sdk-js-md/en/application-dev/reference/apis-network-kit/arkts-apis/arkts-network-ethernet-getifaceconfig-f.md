@@ -12,11 +12,11 @@ import { ethernet } from '@kit.NetworkKit';
 function getIfaceConfig(iface: string, callback: AsyncCallback<InterfaceConfiguration>): void
 ```
 
-Obtains the configuration of the specified network interface. This API uses an asynchronous callback to return the result.
+This command is used to obtain the configuration information of a specified network adapter. Use callback asynchronous callback.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.GET_NETWORK_INFO
+**Required permissions:** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -29,7 +29,7 @@ Obtains the configuration of the specified network interface. This API uses an a
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | iface | string | Yes | Ethernet NIC name, for example, eth0. You can run the getMacAddress command to obtain the name. Returns 2201005 when a non-Ethernet NIC or name does not exist. |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[InterfaceConfiguration](arkts-network-ethernet-interfaceconfiguration-i.md)&gt; | Yes | Callback used to return the result. Returns information about the specified network interface. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[InterfaceConfiguration](arkts-network-ethernet-interfaceconfiguration-i.md)&gt; | Yes | Callback function. Returns the configuration information for the specified network interface. |
 
 **Error codes:**
 
@@ -69,11 +69,11 @@ ethernet.getIfaceConfig("eth0", (error: BusinessError, value: ethernet.Interface
 function getIfaceConfig(iface: string): Promise<InterfaceConfiguration>
 ```
 
-Obtains the configuration of the specified network interface. This API uses a promise to return the result.
+This command is used to obtain the configuration information of a specified network adapter. Use Promise asynchronous callbacks.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.GET_NETWORK_INFO
+**Required permissions:** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -91,7 +91,7 @@ Obtains the configuration of the specified network interface. This API uses a pr
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;[InterfaceConfiguration](arkts-network-ethernet-interfaceconfiguration-i.md)&gt; | Promise used to return the interface information. |
+| Promise&lt;[InterfaceConfiguration](arkts-network-ethernet-interfaceconfiguration-i.md)&gt; | Promise object that returns the configuration information of the specified network interface. |
 
 **Error codes:**
 

@@ -4,7 +4,6 @@
 export interface CheckPackageHasInstalledOptions
 ```
 
-
 > **NOTE:** 
 > 
 > This API has been supported since API version 3 and deprecated since API version 9.
@@ -70,6 +69,13 @@ Called when API call has failed.
 
 **Type:** (data: any, code: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | any | Yes |  |
+| code | number | Yes |  |
+
 **Since:** 3
 
 **Deprecated since:** 9
@@ -87,6 +93,12 @@ success?: (data: CheckPackageHasInstalledResponse) => void
 Called when API call is successful.
 
 **Type:** (data: CheckPackageHasInstalledResponse) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | [CheckPackageHasInstalledResponse](arkts-ability-system-package-checkpackagehasinstalledresponse-i.md) | Yes |  |
 
 **Since:** 3
 

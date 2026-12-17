@@ -16,7 +16,7 @@ Migrates files from the source path to the destination path. This API uses a pro
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.MIGRATE_DATA
+**Required permissions:** [ohos.permission.MIGRATE_DATA](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmigrate_data)
 
 <!--Device-bundleManager-function migrateData(sourcePaths: Array<string>, destinationPath: string): Promise<void>--><!--Device-bundleManager-function migrateData(sourcePaths: Array<string>, destinationPath: string): Promise<void>-End-->
 

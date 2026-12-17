@@ -16,7 +16,7 @@ export function onModelStatusChange(modelName: string, callback: Callback<ModelS
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.DCAS_OTA_PERMISSION
+**需要权限：** [ohos.permission.DCAS_OTA_PERMISSION](../../../security/AccessToken/permissions-for-all.md#ohospermissiondcas_ota_permission)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

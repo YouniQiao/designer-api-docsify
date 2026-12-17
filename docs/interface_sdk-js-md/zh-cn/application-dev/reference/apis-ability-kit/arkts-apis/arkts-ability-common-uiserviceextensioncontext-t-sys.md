@@ -6,7 +6,7 @@ export type UIServiceExtensionContext = _UIServiceExtensionContext.default
 
 UIServiceExtensionContext二级模块。
 
-**类型：** _UIServiceExtensionContext.default
+**类型：** [_UIServiceExtensionContext.default](../../apis-ability-kit/arkts-apis/arkts-ability-application/uiserviceextensioncontext.md)
 
 **起始版本：** 14
 

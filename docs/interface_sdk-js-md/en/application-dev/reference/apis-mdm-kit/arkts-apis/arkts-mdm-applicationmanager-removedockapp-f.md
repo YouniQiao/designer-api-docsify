@@ -21,7 +21,7 @@ Removes an application from the shortcut bar.
 
 **Since:** 24
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_APPLICATION
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_APPLICATION](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_application)
 
 **Model restriction:** This API can be used only in the stage model.
 

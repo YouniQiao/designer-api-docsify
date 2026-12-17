@@ -16,7 +16,7 @@ Obtains the ExtensionAbility resource information of an application based on the
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.GET_BUNDLE_RESOURCES
+**Required permissions:** [ohos.permission.GET_BUNDLE_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_bundle_resources)
 
 <!--Device-bundleResourceManager-function getExtensionAbilityResourceInfo(bundleName: string, extensionAbilityType: bundleManager.ExtensionAbilityType, resourceFlags: int, appIndex?: int): Array<LauncherAbilityResourceInfo>--><!--Device-bundleResourceManager-function getExtensionAbilityResourceInfo(bundleName: string, extensionAbilityType: bundleManager.ExtensionAbilityType, resourceFlags: int, appIndex?: int): Array<LauncherAbilityResourceInfo>-End-->
 

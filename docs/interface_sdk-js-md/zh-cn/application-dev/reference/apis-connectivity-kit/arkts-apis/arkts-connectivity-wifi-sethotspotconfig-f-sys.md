@@ -20,7 +20,7 @@ function setHotspotConfig(config: HotspotConfig): boolean
 
 **替代接口：** [setHotspotConfig](arkts-connectivity-wifimanager-sethotspotconfig-f-sys.md)
 
-**需要权限：** ohos.permission.SET_WIFI_INFO and ohos.permission.GET_WIFI_CONFIG
+**需要权限：** [ohos.permission.SET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_wifi_info) and [ohos.permission.GET_WIFI_CONFIG](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_wifi_config)
 
 <!--Device-wifi-function setHotspotConfig(config: HotspotConfig): boolean--><!--Device-wifi-function setHotspotConfig(config: HotspotConfig): boolean-End-->
 

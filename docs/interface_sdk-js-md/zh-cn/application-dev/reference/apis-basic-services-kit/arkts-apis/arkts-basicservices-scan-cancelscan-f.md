@@ -16,7 +16,7 @@ function cancelScan(scannerId: string): Promise<void>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.PRINT
+**需要权限：** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-scan-function cancelScan(scannerId: string): Promise<void>--><!--Device-scan-function cancelScan(scannerId: string): Promise<void>-End-->
 

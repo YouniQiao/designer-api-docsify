@@ -16,7 +16,7 @@ Revoke all persistence permissions for the application.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.REVOKE_FILE_ACCESS_PERSIST
+**Required permissions:** [ohos.permission.REVOKE_FILE_ACCESS_PERSIST](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrevoke_file_access_persist)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -82,7 +82,7 @@ Revoke persistence permissions for the URI.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.REVOKE_FILE_ACCESS_PERSIST
+**Required permissions:** [ohos.permission.REVOKE_FILE_ACCESS_PERSIST](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrevoke_file_access_persist)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -19,8 +19,8 @@ function startAdvertising(setting: AdvertiseSetting, advData: AdvertiseData, adv
 **起始版本：** 10
 
 **需要权限：** 
-- API版本23+：ohos.permission.ACCESS_BLUETOOTH or (ohos.permission.ACCESS_BLUETOOTH and ohos.permission.MANAGE_BLUETOOTH_ADVERTISER_NAME)
-- API版本10-22：ohos.permission.ACCESS_BLUETOOTH
+- API版本23+：[ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth) or ([ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth) and [ohos.permission.MANAGE_BLUETOOTH_ADVERTISER_NAME](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_bluetooth_advertiser_name))
+- API版本10-22：[ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -114,8 +114,8 @@ function startAdvertising(advertisingParams: AdvertisingParams, callback: AsyncC
 **起始版本：** 11
 
 **需要权限：** 
-- API版本23+：ohos.permission.ACCESS_BLUETOOTH or (ohos.permission.ACCESS_BLUETOOTH and ohos.permission.MANAGE_BLUETOOTH_ADVERTISER_NAME)
-- API版本11-22：ohos.permission.ACCESS_BLUETOOTH
+- API版本23+：[ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth) or ([ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth) and [ohos.permission.MANAGE_BLUETOOTH_ADVERTISER_NAME](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_bluetooth_advertiser_name))
+- API版本11-22：[ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -220,8 +220,8 @@ function startAdvertising(advertisingParams: AdvertisingParams): Promise<number>
 **起始版本：** 11
 
 **需要权限：** 
-- API版本23+：ohos.permission.ACCESS_BLUETOOTH or (ohos.permission.ACCESS_BLUETOOTH and ohos.permission.MANAGE_BLUETOOTH_ADVERTISER_NAME)
-- API版本11-22：ohos.permission.ACCESS_BLUETOOTH
+- API版本23+：[ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth) or ([ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth) and [ohos.permission.MANAGE_BLUETOOTH_ADVERTISER_NAME](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_bluetooth_advertiser_name))
+- API版本11-22：[ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

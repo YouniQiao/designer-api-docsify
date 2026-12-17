@@ -62,8 +62,8 @@ assetId: string
 
 媒体ID。媒体信息的唯一标识，由应用自定义。
 
-- 该属性发生变化则其他元数据属性都将被刷新。  
-- 若该属性维持不变，且不设置相应的媒体元数据信息，那么将不会更新对应的媒体元数据信息。  
+- 该属性发生变化则其他元数据属性都将被刷新。 
+- 若该属性维持不变，且不设置相应的媒体元数据信息，那么将不会更新对应的媒体元数据信息。 
 - 当该属性设为空值时，调用[setAVMetadata](arkts-avsession-avsession-avsession-i.md#setavmetadata-2)方法将失败，返回错误码6600101。
 
 **类型：** string
@@ -120,7 +120,7 @@ avQueueImage?: image.PixelMap | string
 
 图片的像素数据或者图片路径地址（本地路径或网络路径）。应用通过setAVMetadata设置图片数据。
 
-- 设置的数据类型为PixelMap时，通过getAVMetadata获取的将为PixelMap。  
+- 设置的数据类型为PixelMap时，通过getAVMetadata获取的将为PixelMap。 
 - 设置为url图片路径，获取的为url图片路径。
 
 **类型：** [image.PixelMap](../../apis-image-kit/arkts-apis/arkts-image-image-pixelmap-i.md) &#124; string
@@ -317,7 +317,7 @@ mediaImage?: image.PixelMap | string
 
 图片的像素数据或者图片路径地址（本地路径或网络路径）。应用通过setAVMetadata设置图片数据。
 
-- 设置的数据类型为PixelMap时，通过getAVMetadata获取的将为PixelMap。  
+- 设置的数据类型为PixelMap时，通过getAVMetadata获取的将为PixelMap。 
 - 设置为url图片路径，获取的为url图片路径。
 
 **类型：** [image.PixelMap](../../apis-image-kit/arkts-apis/arkts-image-image-pixelmap-i.md) &#124; string

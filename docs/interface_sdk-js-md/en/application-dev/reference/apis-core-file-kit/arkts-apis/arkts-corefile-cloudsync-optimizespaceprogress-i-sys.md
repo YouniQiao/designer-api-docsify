@@ -32,7 +32,7 @@ Optimization progress percentage. The value range is [0, 100].
 
 **Since:** 17
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 <!--Device-OptimizeSpaceProgress-progress: int--><!--Device-OptimizeSpaceProgress-progress: int-End-->
 
@@ -52,7 +52,7 @@ Enumerates the space optimization states.
 
 **Since:** 17
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 <!--Device-OptimizeSpaceProgress-state: OptimizeState--><!--Device-OptimizeSpaceProgress-state: OptimizeState-End-->
 

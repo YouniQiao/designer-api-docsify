@@ -16,7 +16,7 @@ Enables or disables an ability. This API returns the result synchronously.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CHANGE_ABILITY_ENABLED_STATE
+**Required permissions:** [ohos.permission.CHANGE_ABILITY_ENABLED_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionchange_ability_enabled_state)
 
 <!--Device-bundleManager-function setAbilityEnabledSync(info: AbilityInfo, isEnabled: boolean): void--><!--Device-bundleManager-function setAbilityEnabledSync(info: AbilityInfo, isEnabled: boolean): void-End-->
 

@@ -368,25 +368,25 @@ extraInfo?: string
 
 Extended attribute used to define properties of specific components. The default value is an empty string. It includes:
 
-- CheckboxGroupSelectedStatus: indicates the selection state of the CheckboxGroup component, where **0** indicates  
-selected, **1** indicates partially selected, and **2** indicates unselected.  
-- Row: row information of the focused item in the Grid component, indicating the row number of the item.  
-- Column: column information of the focused item in the Grid component, indicating the column number of the item.  
-- ListItemIndex: row information of the focused item in the List component, indicating the row number of the  
-current item.  
-- SideBarContainerStates: indicates the expanded state of expandable components (SideBarContainer, Select), where  
-**0** indicates collapsed and **1** indicates expanded.  
-- ToggleType: indicates the specific type of the Toggle component, where **0** indicates Checkbox, **1** indicates  
-Switch, and **2** indicates Button.  
-- BindSheet: indicates the display height state of the BindSheet half-modal dialog box component, where **0**  
-indicates large height display state, **1** indicates medium height display state, and **2** indicates small height display state.  
-- hasRegisteredHover: indicates whether the component has registered the onAccessibilityHover event callback. The  
-value **1** indicates that the component has registered the event callback. This field is not used if the callback is not registered.  
-- direction: indicates the layout direction of the List component, where "vertical" indicates vertical and "  
-horizontal" indicates horizontal.  
-- expandedState: indicates the expanded state of a ListItem in the List component, where "expanded" indicates  
-expanded and "collapsed" indicates collapsed.  
-- componentTypeDescription: detailed information about the component type, serving as a supplementary description  
+- CheckboxGroupSelectedStatus: indicates the selection state of the CheckboxGroup component, where **0** indicates 
+selected, **1** indicates partially selected, and **2** indicates unselected. 
+- Row: row information of the focused item in the Grid component, indicating the row number of the item. 
+- Column: column information of the focused item in the Grid component, indicating the column number of the item. 
+- ListItemIndex: row information of the focused item in the List component, indicating the row number of the 
+current item. 
+- SideBarContainerStates: indicates the expanded state of expandable components (SideBarContainer, Select), where 
+**0** indicates collapsed and **1** indicates expanded. 
+- ToggleType: indicates the specific type of the Toggle component, where **0** indicates Checkbox, **1** indicates 
+Switch, and **2** indicates Button. 
+- BindSheet: indicates the display height state of the BindSheet half-modal dialog box component, where **0** 
+indicates large height display state, **1** indicates medium height display state, and **2** indicates small height display state. 
+- hasRegisteredHover: indicates whether the component has registered the onAccessibilityHover event callback. The 
+value **1** indicates that the component has registered the event callback. This field is not used if the callback is not registered. 
+- direction: indicates the layout direction of the List component, where "vertical" indicates vertical and " 
+horizontal" indicates horizontal. 
+- expandedState: indicates the expanded state of a ListItem in the List component, where "expanded" indicates 
+expanded and "collapsed" indicates collapsed. 
+- componentTypeDescription: detailed information about the component type, serving as a supplementary description 
 for componentType.
 
 **Type:** string

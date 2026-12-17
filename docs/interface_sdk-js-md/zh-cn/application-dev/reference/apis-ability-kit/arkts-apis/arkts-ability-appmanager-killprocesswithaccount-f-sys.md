@@ -21,8 +21,8 @@ function killProcessWithAccount(bundleName: string, accountId: number): Promise<
 **起始版本：** 9
 
 **需要权限：** 
-- API版本14+：ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS and ohos.permission.KILL_APP_PROCESSES or ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS and ohos.permission.CLEAN_BACKGROUND_PROCESSES
-- API版本9-13：ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS and ohos.permission.CLEAN_BACKGROUND_PROCESSES
+- API版本14+：[ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts) and [ohos.permission.KILL_APP_PROCESSES](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionkill_app_processes) or [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts) and [ohos.permission.CLEAN_BACKGROUND_PROCESSES](../../../security/AccessToken/permissions-for-all.md#ohospermissionclean_background_processes)
+- API版本9-13：[ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts) and [ohos.permission.CLEAN_BACKGROUND_PROCESSES](../../../security/AccessToken/permissions-for-all.md#ohospermissionclean_background_processes)
 
 <!--Device-appManager-function killProcessWithAccount(bundleName: string, accountId: int): Promise<void>--><!--Device-appManager-function killProcessWithAccount(bundleName: string, accountId: int): Promise<void>-End-->
 
@@ -49,7 +49,7 @@ function killProcessWithAccount(bundleName: string, accountId: number): Promise<
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not system application. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000050](../errorcode-ability.md#16000050-内部错误) | Internal error. |
 
 <!--Del-->
@@ -93,7 +93,7 @@ function killProcessWithAccount(bundleName: string, accountId: number, clearPage
 
 **起始版本：** 14
 
-**需要权限：** ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS and ohos.permission.KILL_APP_PROCESSES or ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS and ohos.permission.CLEAN_BACKGROUND_PROCESSES
+**需要权限：** [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts) and [ohos.permission.KILL_APP_PROCESSES](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionkill_app_processes) or [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts) and [ohos.permission.CLEAN_BACKGROUND_PROCESSES](../../../security/AccessToken/permissions-for-all.md#ohospermissionclean_background_processes)
 
 <!--Device-appManager-function killProcessWithAccount(bundleName: string, accountId: int, clearPageStack: boolean, appIndex?: int):    Promise<void>--><!--Device-appManager-function killProcessWithAccount(bundleName: string, accountId: int, clearPageStack: boolean, appIndex?: int):    Promise<void>-End-->
 
@@ -168,8 +168,8 @@ function killProcessWithAccount(bundleName: string, accountId: number, callback:
 **起始版本：** 9
 
 **需要权限：** 
-- API版本14+：ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS and ohos.permission.KILL_APP_PROCESSES or ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS and ohos.permission.CLEAN_BACKGROUND_PROCESSES
-- API版本9-13：ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS and ohos.permission.CLEAN_BACKGROUND_PROCESSES
+- API版本14+：[ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts) and [ohos.permission.KILL_APP_PROCESSES](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionkill_app_processes) or [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts) and [ohos.permission.CLEAN_BACKGROUND_PROCESSES](../../../security/AccessToken/permissions-for-all.md#ohospermissionclean_background_processes)
+- API版本9-13：[ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts) and [ohos.permission.CLEAN_BACKGROUND_PROCESSES](../../../security/AccessToken/permissions-for-all.md#ohospermissionclean_background_processes)
 
 <!--Device-appManager-function killProcessWithAccount(bundleName: string, accountId: int, callback: AsyncCallback<void>): void--><!--Device-appManager-function killProcessWithAccount(bundleName: string, accountId: int, callback: AsyncCallback<void>): void-End-->
 
@@ -191,7 +191,7 @@ function killProcessWithAccount(bundleName: string, accountId: number, callback:
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not system application. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000050](../errorcode-ability.md#16000050-内部错误) | Internal error. |
 
 <!--Del-->

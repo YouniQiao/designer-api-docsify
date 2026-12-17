@@ -20,7 +20,7 @@ Sets the name of the Wi-Fi P2P device.
 
 **Substitutes:** setP2pDeviceName
 
-**Required permissions:** ohos.permission.SET_WIFI_INFO and ohos.permission.MANAGE_WIFI_CONNECTION
+**Required permissions:** [ohos.permission.SET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_wifi_info) and [ohos.permission.MANAGE_WIFI_CONNECTION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_connection)
 
 <!--Device-wifi-function setDeviceName(devName: string): boolean--><!--Device-wifi-function setDeviceName(devName: string): boolean-End-->
 

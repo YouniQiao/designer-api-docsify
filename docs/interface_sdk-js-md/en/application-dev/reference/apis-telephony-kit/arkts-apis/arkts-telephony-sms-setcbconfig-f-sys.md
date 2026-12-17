@@ -16,7 +16,7 @@ Sets the cell broadcast configuration. This API uses an asynchronous callback to
 
 **Since:** 7
 
-**Required permissions:** ohos.permission.RECEIVE_SMS
+**Required permissions:** [ohos.permission.RECEIVE_SMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_sms)
 
 <!--Device-sms-function setCBConfig(options: CBConfigOptions, callback: AsyncCallback<void>): void--><!--Device-sms-function setCBConfig(options: CBConfigOptions, callback: AsyncCallback<void>): void-End-->
 
@@ -75,7 +75,7 @@ Sets the cell broadcast configuration. This API uses a promise to return the res
 
 **Since:** 7
 
-**Required permissions:** ohos.permission.RECEIVE_SMS
+**Required permissions:** [ohos.permission.RECEIVE_SMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_sms)
 
 <!--Device-sms-function setCBConfig(options: CBConfigOptions): Promise<void>--><!--Device-sms-function setCBConfig(options: CBConfigOptions): Promise<void>-End-->
 

@@ -20,7 +20,7 @@ function registerMissionListener(listener: MissionListener): number
 
 **替代接口：** [on](arkts-ability-missionmanager-on-f-sys.md)
 
-**需要权限：** ohos.permission.MANAGE_MISSIONS
+**需要权限：** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function registerMissionListener(listener: MissionListener): number--><!--Device-missionManager-function registerMissionListener(listener: MissionListener): number-End-->
 

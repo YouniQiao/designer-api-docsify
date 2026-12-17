@@ -96,7 +96,7 @@ The maximum supported brightness boost multiple is calculated as the device's cu
 **Since:** 24
 
 **Required permissions:** 
-- API version 24 and later: ohos.permission.HDR_BRIGHTNESS
+- API version 24 and later: [ohos.permission.HDR_BRIGHTNESS](../../../security/AccessToken/permissions-for-all.md#ohospermissionhdr_brightness)
 - API versions 20 to 23: N/A
 
 <!--Device-Filter-hdrBrightnessRatio(ratio: double): Filter--><!--Device-Filter-hdrBrightnessRatio(ratio: double): Filter-End-->

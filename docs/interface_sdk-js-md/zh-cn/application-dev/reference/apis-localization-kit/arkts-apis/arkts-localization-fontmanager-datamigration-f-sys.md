@@ -16,7 +16,7 @@ function dataMigration(callback: DataMigrationCallback): number
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.UPDATE_FONT
+**需要权限：** [ohos.permission.UPDATE_FONT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_font)
 
 <!--Device-fontManager-function dataMigration(callback: DataMigrationCallback): int--><!--Device-fontManager-function dataMigration(callback: DataMigrationCallback): int-End-->
 

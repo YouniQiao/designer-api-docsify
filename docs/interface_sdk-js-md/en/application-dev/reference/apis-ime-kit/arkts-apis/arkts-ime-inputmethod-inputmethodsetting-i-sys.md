@@ -28,7 +28,7 @@ Enables or disables an input method. This API uses a promise to return the resul
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.CONNECT_IME_ABILITY
+**Required permissions:** [ohos.permission.CONNECT_IME_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_ime_ability)
 
 <!--Device-InputMethodSetting-enableInputMethod(bundleName: string, extensionName: string, enabledState: EnabledState): Promise<void>--><!--Device-InputMethodSetting-enableInputMethod(bundleName: string, extensionName: string, enabledState: EnabledState): Promise<void>-End-->
 
@@ -103,7 +103,7 @@ Modifies the enabled state of the input method for a specified user.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.CONNECT_IME_ABILITY
+**Required permissions:** [ohos.permission.CONNECT_IME_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_ime_ability)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -326,7 +326,7 @@ try {
 getInputMethodsSync(enable: boolean, userId?: number): Array<InputMethodProperty>
 ```
 
-Obtains the list of activated/deactivated input method applications for a specified user. This is a synchronous API. <br> <br>  
+Obtains the list of activated/deactivated input method applications for a specified user. This is a synchronous API. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > An activated input method is an enabled input method application. The default input method is enabled by <br>

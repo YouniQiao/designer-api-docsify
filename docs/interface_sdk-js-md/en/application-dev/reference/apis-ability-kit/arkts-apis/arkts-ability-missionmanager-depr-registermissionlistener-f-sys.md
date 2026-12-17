@@ -20,7 +20,7 @@ Registers a listener to observe the mission status.
 
 **Substitutes:** [on](arkts-ability-missionmanager-on-f-sys.md)
 
-**Required permissions:** ohos.permission.MANAGE_MISSIONS
+**Required permissions:** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function registerMissionListener(listener: MissionListener): number--><!--Device-missionManager-function registerMissionListener(listener: MissionListener): number-End-->
 

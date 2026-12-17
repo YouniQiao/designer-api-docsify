@@ -16,7 +16,7 @@ Verify the authorization package of the controlled device. Verify the remote aut
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.QUERY_TOOL_PERMISSIONS
+**Required permissions:** [ohos.permission.QUERY_TOOL_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionquery_tool_permissions)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 

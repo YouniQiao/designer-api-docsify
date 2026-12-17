@@ -61,7 +61,7 @@ factoryResetVolumeParameters(): Promise<void>
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.MANAGE_AUDIO_CONFIG
+**需要权限：** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -95,7 +95,7 @@ forceVolumeKeyControlType(volumeType: AudioVolumeType, duration: number): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.MODIFY_AUDIO_SETTINGS
+**需要权限：** [ohos.permission.MODIFY_AUDIO_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmodify_audio_settings)
 
 <!--Device-AudioVolumeManager-forceVolumeKeyControlType(volumeType: AudioVolumeType, duration: int): void--><!--Device-AudioVolumeManager-forceVolumeKeyControlType(volumeType: AudioVolumeType, duration: int): void-End-->
 
@@ -182,7 +182,7 @@ getAppVolumePercentageForUid(uid: number): Promise<number>
 
 **起始版本：** 19
 
-**需要权限：** ohos.permission.MANAGE_AUDIO_CONFIG
+**需要权限：** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 <!--Device-AudioVolumeManager-getAppVolumePercentageForUid(uid: int): Promise<int>--><!--Device-AudioVolumeManager-getAppVolumePercentageForUid(uid: int): Promise<int>-End-->
 
@@ -746,7 +746,7 @@ isAppVolumeMutedForUid(uid: number, owned: boolean): Promise<boolean>
 
 **起始版本：** 19
 
-**需要权限：** ohos.permission.MANAGE_AUDIO_CONFIG
+**需要权限：** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 <!--Device-AudioVolumeManager-isAppVolumeMutedForUid(uid: int, owned: boolean): Promise<boolean>--><!--Device-AudioVolumeManager-isAppVolumeMutedForUid(uid: int, owned: boolean): Promise<boolean>-End-->
 
@@ -833,7 +833,7 @@ off(type: 'appVolumeChangeForUid', callback?: Callback<VolumeEvent>): void
 
 **起始版本：** 19
 
-**需要权限：** ohos.permission.MANAGE_AUDIO_CONFIG
+**需要权限：** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 <!--Device-AudioVolumeManager-off(type: 'appVolumeChangeForUid', callback?: Callback<VolumeEvent>): void--><!--Device-AudioVolumeManager-off(type: 'appVolumeChangeForUid', callback?: Callback<VolumeEvent>): void-End-->
 
@@ -1098,7 +1098,7 @@ on(type: 'appVolumeChangeForUid', uid: number, callback: Callback<VolumeEvent>):
 
 **起始版本：** 19
 
-**需要权限：** ohos.permission.MANAGE_AUDIO_CONFIG
+**需要权限：** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 <!--Device-AudioVolumeManager-on(type: 'appVolumeChangeForUid', uid: int, callback: Callback<VolumeEvent>): void--><!--Device-AudioVolumeManager-on(type: 'appVolumeChangeForUid', uid: int, callback: Callback<VolumeEvent>): void-End-->
 
@@ -1335,7 +1335,7 @@ setAppVolumeMutedForUid(uid: number, muted: boolean): Promise<void>
 
 **起始版本：** 19
 
-**需要权限：** ohos.permission.MANAGE_AUDIO_CONFIG
+**需要权限：** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 <!--Device-AudioVolumeManager-setAppVolumeMutedForUid(uid: int, muted: boolean): Promise<void>--><!--Device-AudioVolumeManager-setAppVolumeMutedForUid(uid: int, muted: boolean): Promise<void>-End-->
 
@@ -1388,7 +1388,7 @@ setAppVolumePercentageForUid(uid: number, volume: number): Promise<void>
 
 **起始版本：** 19
 
-**需要权限：** ohos.permission.MANAGE_AUDIO_CONFIG
+**需要权限：** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 <!--Device-AudioVolumeManager-setAppVolumePercentageForUid(uid: int, volume: int): Promise<void>--><!--Device-AudioVolumeManager-setAppVolumePercentageForUid(uid: int, volume: int): Promise<void>-End-->
 
@@ -1442,7 +1442,7 @@ setSystemVolumeByUid(volumeType: AudioVolumeType, volume: number, callingUid: nu
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**需要权限：** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeManager-setSystemVolumeByUid(volumeType: AudioVolumeType, volume: int, callingUid: int): Promise<void>--><!--Device-AudioVolumeManager-setSystemVolumeByUid(volumeType: AudioVolumeType, volume: int, callingUid: int): Promise<void>-End-->
 
@@ -1495,7 +1495,7 @@ setSystemVolumePercentage(volumeType: AudioVolumeType, percentage: number): Prom
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.MANAGE_AUDIO_CONFIG
+**需要权限：** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 <!--Device-AudioVolumeManager-setSystemVolumePercentage(volumeType: AudioVolumeType, percentage: int): Promise<void>--><!--Device-AudioVolumeManager-setSystemVolumePercentage(volumeType: AudioVolumeType, percentage: int): Promise<void>-End-->
 
@@ -1552,7 +1552,7 @@ setVoipCapturerMuteForUid(uid: number, streamId: number, muted: boolean): Promis
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.MUTE_VOIP_CAPTURE
+**需要权限：** [ohos.permission.MUTE_VOIP_CAPTURE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmute_voip_capture)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1619,7 +1619,7 @@ setVoipRendererMuteForUid(uid: number, streamId: number, muted: boolean): Promis
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.MUTE_VOIP_PLAYBACK
+**需要权限：** [ohos.permission.MUTE_VOIP_PLAYBACK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmute_voip_playback)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

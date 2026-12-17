@@ -16,7 +16,7 @@ Aborts the signing or signature verification operation. This method is mutually 
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.ACCESS_CERT_MANAGER
+**Required permissions:** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager)
 
 <!--Device-certificateManager-function abort(handle: Uint8Array, callback: AsyncCallback<void>): void--><!--Device-certificateManager-function abort(handle: Uint8Array, callback: AsyncCallback<void>): void-End-->
 
@@ -70,7 +70,7 @@ Aborts the signing or signature verification operation. This method is mutually 
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.ACCESS_CERT_MANAGER
+**Required permissions:** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager)
 
 <!--Device-certificateManager-function abort(handle: Uint8Array): Promise<void>--><!--Device-certificateManager-function abort(handle: Uint8Array): Promise<void>-End-->
 

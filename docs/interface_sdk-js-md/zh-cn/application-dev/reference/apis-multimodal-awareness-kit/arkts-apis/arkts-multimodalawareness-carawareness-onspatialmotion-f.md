@@ -16,7 +16,7 @@ function onSpatialMotion(callback: Callback<SpatialMotionInfo>): void
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.vehicle.MMA_SPATIALACTION
+**需要权限：** [ohos.permission.vehicle.MMA_SPATIALACTION](../../../security/AccessToken/restricted-permissions.md#ohospermissionvehiclemma_spatialaction)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

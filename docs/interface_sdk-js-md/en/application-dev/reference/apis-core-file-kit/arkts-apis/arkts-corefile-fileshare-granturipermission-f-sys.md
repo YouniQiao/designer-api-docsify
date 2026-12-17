@@ -21,7 +21,7 @@ Provides grant uri permission for app
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.WRITE_MEDIA
+**Required permissions:** [ohos.permission.WRITE_MEDIA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_media)
 
 <!--Device-fileShare-function grantUriPermission(    uri: string,    bundleName: string,    flag: wantConstant.Flags,    callback: AsyncCallback<void>  ): void--><!--Device-fileShare-function grantUriPermission(    uri: string,    bundleName: string,    flag: wantConstant.Flags,    callback: AsyncCallback<void>  ): void-End-->
 
@@ -86,7 +86,7 @@ Provides grant uri permission for app
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.WRITE_MEDIA
+**Required permissions:** [ohos.permission.WRITE_MEDIA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_media)
 
 <!--Device-fileShare-function grantUriPermission(uri: string, bundleName: string, flag: wantConstant.Flags): Promise<void>--><!--Device-fileShare-function grantUriPermission(uri: string, bundleName: string, flag: wantConstant.Flags): Promise<void>-End-->
 
@@ -154,7 +154,7 @@ Grant URI permissions for an application.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-fileShare-function grantUriPermission(policies: Array<PolicyInfo>, targetBundleName: string, appCloneIndex: int): Promise<void>--><!--Device-fileShare-function grantUriPermission(policies: Array<PolicyInfo>, targetBundleName: string, appCloneIndex: int): Promise<void>-End-->
 

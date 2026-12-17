@@ -46,9 +46,9 @@ parameters?: Array<Parameters>
 
 Extended parameters, represented as an array of the Parameters type. The default value is empty. The options of **Parameters.key** are as follows:
 
-- **ohos.bms.param.disableInstallEventReport**: If the value is **true**, the installation event  
-is not sent after the clone is created. If this key is not present or the value is not **true**, the installation event is sent as usual.  
-- **ohos.bms.param.bundleEnableState**: If the value is **false**, the clone is created in disabled state  
+- **ohos.bms.param.disableInstallEventReport**: If the value is **true**, the installation event 
+is not sent after the clone is created. If this key is not present or the value is not **true**, the installation event is sent as usual. 
+- **ohos.bms.param.bundleEnableState**: If the value is **false**, the clone is created in disabled state 
 (enabled is false). If the value is **true** or this key is not present, the clone is created in enabled state (enabled is true, default behavior) .
 
 **Type:** Array&lt;Parameters&gt;

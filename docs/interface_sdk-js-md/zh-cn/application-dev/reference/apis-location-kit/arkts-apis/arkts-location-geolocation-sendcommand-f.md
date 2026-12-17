@@ -20,7 +20,7 @@ function sendCommand(command: LocationCommand, callback: AsyncCallback<boolean>)
 
 **替代接口：** [sendCommand](arkts-location-geolocationmanager-sendcommand-f.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function sendCommand(command: LocationCommand, callback: AsyncCallback<boolean>): void--><!--Device-geolocation-function sendCommand(command: LocationCommand, callback: AsyncCallback<boolean>): void-End-->
 
@@ -63,7 +63,7 @@ function sendCommand(command: LocationCommand): Promise<boolean>
 
 **替代接口：** [sendCommand](arkts-location-geolocationmanager-sendcommand-f.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function sendCommand(command: LocationCommand): Promise<boolean>--><!--Device-geolocation-function sendCommand(command: LocationCommand): Promise<boolean>-End-->
 

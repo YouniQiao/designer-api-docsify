@@ -48,7 +48,7 @@ supportedMimeType?: Array<string>
 
 支持MIME types的类型。
 
-- 配置image/heic表示应用支持heif格式。  
+- 配置image/heic表示应用支持heif格式。 
 - 配置image/jpeg表示应用仅支持jpeg格式不支持heif格式。
 
 **类型：** Array&lt;string&gt;

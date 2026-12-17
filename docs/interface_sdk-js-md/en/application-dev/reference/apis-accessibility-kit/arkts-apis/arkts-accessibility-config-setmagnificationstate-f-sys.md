@@ -16,7 +16,7 @@ Sets the enabled state of the magnification effect. The magnification effect dep
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.WRITE_ACCESSIBILITY_CONFIG
+**Required permissions:** [ohos.permission.WRITE_ACCESSIBILITY_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionwrite_accessibility_config)
 
 <!--Device-config-function setMagnificationState(state: boolean): void--><!--Device-config-function setMagnificationState(state: boolean): void-End-->
 

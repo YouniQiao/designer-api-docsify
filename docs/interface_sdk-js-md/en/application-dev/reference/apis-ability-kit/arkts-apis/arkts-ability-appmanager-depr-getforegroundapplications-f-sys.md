@@ -20,7 +20,7 @@ getForegroundApplications.
 
 **Substitutes:** [getForegroundApplications](arkts-ability-appmanager-getforegroundapplications-f-sys.md)
 
-**Required permissions:** ohos.permission.GET_RUNNING_INFO
+**Required permissions:** [ohos.permission.GET_RUNNING_INFO](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_running_info)
 
 <!--Device-appManager-function getForegroundApplications(callback: AsyncCallback<Array<AppStateData>>): void--><!--Device-appManager-function getForegroundApplications(callback: AsyncCallback<Array<AppStateData>>): void-End-->
 
@@ -66,7 +66,7 @@ getForegroundApplications.
 
 **Substitutes:** [getForegroundApplications](arkts-ability-appmanager-getforegroundapplications-f-sys.md)
 
-**Required permissions:** ohos.permission.GET_RUNNING_INFO
+**Required permissions:** [ohos.permission.GET_RUNNING_INFO](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_running_info)
 
 <!--Device-appManager-function getForegroundApplications(): Promise<Array<AppStateData>>--><!--Device-appManager-function getForegroundApplications(): Promise<Array<AppStateData>>-End-->
 

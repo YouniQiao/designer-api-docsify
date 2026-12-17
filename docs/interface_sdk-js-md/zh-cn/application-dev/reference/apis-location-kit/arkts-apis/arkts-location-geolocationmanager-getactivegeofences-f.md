@@ -16,7 +16,7 @@ function getActiveGeoFences(): Promise<Map<number, Geofence>>
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.LOCATION and ohos.permission.APPROXIMATELY_LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-geoLocationManager-function getActiveGeoFences(): Promise<Map<int, Geofence>>--><!--Device-geoLocationManager-function getActiveGeoFences(): Promise<Map<int, Geofence>>-End-->
 

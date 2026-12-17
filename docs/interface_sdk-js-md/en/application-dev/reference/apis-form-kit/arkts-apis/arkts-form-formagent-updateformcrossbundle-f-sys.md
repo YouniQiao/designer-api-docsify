@@ -16,7 +16,7 @@ Updates a widget by cross bundle. This API uses a promise to return the result.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.UPDATE_FORM_CROSS_BUNDLE
+**Required permissions:** [ohos.permission.UPDATE_FORM_CROSS_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_form_cross_bundle)
 
 **Model restriction:** This API can be used only in the stage model.
 

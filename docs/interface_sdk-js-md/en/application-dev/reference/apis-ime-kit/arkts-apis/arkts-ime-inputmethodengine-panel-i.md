@@ -24,7 +24,7 @@ import { inputMethodEngine } from '@kit.IMEKit';
 adjustPanelRect(flag: PanelFlag, rect: PanelRect): void
 ```
 
-Pre-set the landscape/portrait screen size of the input method application. After the interface invoking is complete, the adjust request has been submitted to the input method framework, but the execution is not complete. <br> <br>  
+Pre-set the landscape/portrait screen size of the input method application. After the interface invoking is complete, the adjust request has been submitted to the input method framework, but the execution is not complete. <br> <br> 
 > **Note:** <br>
 > <br>
 > This parameter is applicable only to panels of the SOFT_KEYBOARD type and the status is FLG_FIXED or FLG_FLOING. <br>
@@ -90,7 +90,7 @@ panel.adjustPanelRect(panelFlag, panelRect);
 adjustPanelRect(flag: PanelFlag, rect: EnhancedPanelRect): void
 ```
 
-Pre-set the landscape/portrait screen size, position, custom avoidance area, and hot area of the input method application. <br> <br>  
+Pre-set the landscape/portrait screen size, position, custom avoidance area, and hot area of the input method application. <br> <br> 
 > **Note:** <br>
 > <br>
 > This parameter is applicable only to panels of the SOFT_KEYBOARD type and the status is FLG_FIXED or FLG_FLOING. This API is compatible with the invoking method of <br>
@@ -165,7 +165,7 @@ panel.adjustPanelRect(panelFlag, panelRect);
 changeFlag(flag: PanelFlag): void
 ```
 
-Change the panel status of the input method application to another [PanelFlag](arkts-ime-inputmethodengine-panelflag-e.md) form, only for [SOFT_KEYBOARD](arkts-ime-inputmethodengine-paneltype-e.md) takes effect. <br> <br>  
+Change the panel status of the input method application to another [PanelFlag](arkts-ime-inputmethodengine-panelflag-e.md) form, only for [SOFT_KEYBOARD](arkts-ime-inputmethodengine-paneltype-e.md) takes effect. <br> <br> 
 > **Note * * <br>
 > <br>&gt;When the target flag is the new flag in version 26.1.0, this interface is invoked only on panels of the SOFT_KEYBOARD type. When this interface is invoked on panels of other types, the error code 12800027 is returned.
 
@@ -300,7 +300,7 @@ Obtains the offset area of the input method soft keyboard relative to the system
 | Error Code ID | Error Message |
 | --- | --- |
 | [12800013](../errorcode-inputmethod-framework.md#12800013-window-manager-service-error) | window manager service error. |
-| [12800017](../errorcode-inputmethod-framework.md#12800017-invalid-panel-type-or-panel-flag) | invalid panel type or panel flag. Possible causes:         1. Current panel's type is not SOFT_KEYBOARD. 2. Panel's flag is not FLG_FIXED, FLG_FLOATING or FLAG_DETACHED. |
+| [12800017](../errorcode-inputmethod-framework.md#12800017-invalid-panel-type-or-panel-flag) | invalid panel type or panel flag. Possible causes:  1. Current panel's type is not SOFT_KEYBOARD. 2. Panel's flag is not FLG_FIXED, FLG_FLOATING or FLAG_DETACHED. |
 | [12800022](../errorcode-inputmethod-framework.md#12800022-invalid-displayid) | invalid displayId. |
 | [12800002](../errorcode-inputmethod-framework.md#12800002-input-method-engine-error) | input method engine error. The panel has been destroyed or is unavailable. |
 
@@ -745,7 +745,7 @@ panel.on('sizeChange', (windowSize: window.Size, keyboardArea: inputMethodEngine
 resize(width: number, height: number, callback: AsyncCallback<void>): void
 ```
 
-Change the size of the current input method panel and use the callback asynchronous callback function. <br> <br>  
+Change the size of the current input method panel and use the callback asynchronous callback function. <br> <br> 
 > **Description** <br>
 > <br>
 > The panel width cannot exceed the screen width, and the panel height cannot be 0.7 times the screen height. <br>
@@ -794,7 +794,7 @@ panel.resize(500, 1000, (err: BusinessError) => {
 resize(width: number, height: number): Promise<void>
 ```
 
-Change the size of the current input method panel and use Promise asynchronous callback. <br> <br>  
+Change the size of the current input method panel and use Promise asynchronous callback. <br> <br> 
 > **Description** <br>
 > <br>
 > The panel width cannot exceed the screen width, and the panel height cannot be 0.7 times the screen height. <br>
@@ -865,9 +865,9 @@ Set the immersive effect of the input method application. <br> <br>- Gradient mo
 | Error Code ID | Error Message |
 | --- | --- |
 | [801](../../errorcode-universal.md#801-api-not-supported) | capability not supported. |
-| [12800002](../errorcode-inputmethod-framework.md#12800002-input-method-engine-error) | input method engine error. Possible causes:                 1. input method panel not created. 2. the input method application does not subscribe to related events. |
+| [12800002](../errorcode-inputmethod-framework.md#12800002-input-method-engine-error) | input method engine error. Possible causes:  1. input method panel not created. 2. the input method application does not subscribe to related events. |
 | [12800013](../errorcode-inputmethod-framework.md#12800013-window-manager-service-error) | window manager service error. |
-| [12800020](../errorcode-inputmethod-framework.md#12800020-immersive-effect-parameter-configuration-error) | invalid immersive effect.                 1. The gradient mode and the fluid light mode can only be used when the immersive mode is enabled.                 2. The fluid light mode can only be used when the gradient mode is enabled.                 3. When the gradient mode is not enabled, the gradient height can only be 0. |
+| [12800020](../errorcode-inputmethod-framework.md#12800020-immersive-effect-parameter-configuration-error) | invalid immersive effect.  1. The gradient mode and the fluid light mode can only be used when the immersive mode is enabled.  2. The fluid light mode can only be used when the gradient mode is enabled.  3. When the gradient mode is not enabled, the gradient height can only be 0. |
 | [12800021](../errorcode-inputmethod-framework.md#12800021-incorrect-call-sequence) | this operation is allowed only after adjustPanelRect or resize is called. |
 
 **Examples**
@@ -975,7 +975,7 @@ Sets the input method panel to privacy mode. In privacy mode, screenshot and scr
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.PRIVACY_WINDOW
+**Required permissions:** [ohos.permission.PRIVACY_WINDOW](../../../security/AccessToken/permissions-for-all.md#ohospermissionprivacy_window)
 
 <!--Device-Panel-setPrivacyMode(isPrivacyMode: boolean): void--><!--Device-Panel-setPrivacyMode(isPrivacyMode: boolean): void-End-->
 
@@ -1357,13 +1357,13 @@ panel.startMoving();
 updatePanelRect(flag: PanelFlag, rect: PanelRect): Promise<void>
 ```
 
-Pre-set the landscape/portrait screen size of the input method application. Use Promise asynchronous callbacks. <br> <br>  
+Pre-set the landscape/portrait screen size of the input method application. Use Promise asynchronous callbacks. <br> <br> 
 > **Note:** <br>
 > <br>
 > This parameter is applicable only to panels of the SOFT_KEYBOARD type and the status is FLG_FIXED or FLG_FLOING. <br>
 > <br>&gt;This interface is an asynchronous interface. If the interface returns a response, it indicates that the system receives the setting request, but does not indicate that the
 
-setting is complete. <br>  
+setting is complete. <br> 
 > <br>
 > If PanelFlag is set to FLG_FLOATED and the panel width ranges from 0 to 288 vp, the function keys at the bottom of the panel are dynamically adjusted based on the panel width. To ensure optimal user experience, it is recommended that the panel width be greater than or equal to 90 vp.
 
@@ -1401,16 +1401,16 @@ setting is complete. <br>
 updatePanelRect(flag: PanelFlag, rect: EnhancedPanelRect): Promise<void>
 ```
 
-Pre-set the landscape/portrait screen size, position, custom avoidance area, and hot area of the input method application. Use Promise asynchronous callbacks. <br> <br>  
+Pre-set the landscape/portrait screen size, position, custom avoidance area, and hot area of the input method application. Use Promise asynchronous callbacks. <br> <br> 
 > **Note:** <br>
 > <br>
 > This parameter is applicable
 
-only to panels of the SOFT_KEYBOARD type and the status is FLG_FIXED or FLG_FLOING. This API is compatible with the invoking method of <br>  
+only to panels of the SOFT_KEYBOARD type and the status is FLG_FIXED or FLG_FLOING. This API is compatible with the invoking method of <br> 
 > [adjustPanelRect](#adjustpanelrect-1). If only the landscapeRect and portraitRect attributes are set for the input parameter rect, <br>
 > [adjustPanelRect](#adjustpanelrect-1) is invoked by
 
-default. <br>  
+default. <br> 
 > <br>
 > This interface is an asynchronous interface. The interface response indicates that the system receives the setting request, but does not indicate that the setting is complete. <br>
 > <br>
@@ -1453,7 +1453,7 @@ default. <br>
 updatePanelRectSync(flag: PanelFlag, rect: PanelRect): void
 ```
 
-Pre-set the landscape/portrait screen size of the input method application. <br> <br>  
+Pre-set the landscape/portrait screen size of the input method application. <br> <br> 
 > **Note:** <br>
 > <br>
 > The synchronization interface blocks the main thread, which may affect UI interaction. Therefore, exercise caution when using this interface. You are advised to use the corresponding asynchronous interface <br>
@@ -1492,12 +1492,12 @@ Pre-set the landscape/portrait screen size of the input method application. <br>
 updatePanelRectSync(flag: PanelFlag, rect: EnhancedPanelRect): void
 ```
 
-Pre-set the landscape/portrait screen size, position, custom avoidance area, and hot area of the input method application. <br> <br>  
+Pre-set the landscape/portrait screen size, position, custom avoidance area, and hot area of the input method application. <br> <br> 
 > **Note:** <br>
 > <br>
 > The synchronization interface blocks the main thread, which may
 
-affect UI interaction. Therefore, exercise caution when using this interface. You are advised to use the corresponding asynchronous interface <br>  
+affect UI interaction. Therefore, exercise caution when using this interface. You are advised to use the corresponding asynchronous interface <br> 
 > [updatePanelRect](#updatepanelrect-1) first. <br>
 > <br>
 > applies only to panels of the SOFT_KEYBOARD type and the status is FLG_FIXED or FLG_FLOING. This API is compatible with the invoking method of <br>
@@ -1538,7 +1538,7 @@ affect UI interaction. Therefore, exercise caution when using this interface. Yo
 updateRegion(inputRegion: Array<window.Rect>): void
 ```
 
-Updates the hot zone on the input method panel in the current state. <br> <br>  
+Updates the hot zone on the input method panel in the current state. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > This API applies only to the panels of the **SOFT_KEYBOARD** type in the **FLG_FIXED**, **FLG_FLOATING**, <br>

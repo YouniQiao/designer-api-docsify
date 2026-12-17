@@ -9,6 +9,12 @@ The segment button component includes tab-style segment buttons and capsule-styl
  mirroring, custom rounded corners, and property animation, making it suitable for scenarios where you need to quickly
  build a segmented selection interface that complies with design specifications.
 
+## Modules to Import
+
+```TypeScript
+import { SegmentButton, SegmentButtonOptions, SegmentButtonItemOptionsArray, TabSegmentButtonOptions, TabSegmentButtonConstructionOptions, CapsuleSegmentButtonOptions, CapsuleSegmentButtonConstructionOptions, SegmentButtonTextItem, SegmentButtonIconItem, SegmentButtonIconTextItem, DimensionNoPercentage, CommonSegmentButtonOptions, SegmentButtonInteractionMode, ItemRestriction, SegmentButtonItemTuple, SegmentButtonItemArray, SegmentButtonItemOptionsConstructorOptions, SegmentButtonItemOptions, BorderRadiusMode } from '@kit.ArkUI';
+```
+
 ## Child Components
 
 None
@@ -20,12 +26,6 @@ The [universal attributes](../arkts-components/arkts-arkui-common-comp-commonmet
 ## Events
 
 The [universal events](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md) are not supported.
-
-## Modules to Import
-
-```TypeScript
-import { SegmentButton, SegmentButtonOptions, SegmentButtonItemOptionsArray, TabSegmentButtonOptions, TabSegmentButtonConstructionOptions, CapsuleSegmentButtonOptions, CapsuleSegmentButtonConstructionOptions, SegmentButtonTextItem, SegmentButtonIconItem, SegmentButtonIconTextItem, DimensionNoPercentage, CommonSegmentButtonOptions, SegmentButtonInteractionMode, ItemRestriction, SegmentButtonItemTuple, SegmentButtonItemArray, SegmentButtonItemOptionsConstructorOptions, SegmentButtonItemOptions, BorderRadiusMode } from '@kit.ArkUI';
-```
 
 ## Summary
 

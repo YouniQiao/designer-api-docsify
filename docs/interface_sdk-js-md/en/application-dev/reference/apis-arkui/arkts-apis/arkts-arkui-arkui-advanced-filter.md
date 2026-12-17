@@ -14,15 +14,15 @@ The advanced filter component allows users to filter data with multiple criteria
  > may fail to take effect or behave as intended. For this reason, avoid using universal attributes
  > and events with the **Filter** component.
 
-## Child Components
-
-Not supported
-
 ## Modules to Import
 
 ```TypeScript
 import { Filter, FilterParams, FilterResult, FilterType } from '@kit.ArkUI';
 ```
+
+## Child Components
+
+Not supported
 
 ## Summary
 

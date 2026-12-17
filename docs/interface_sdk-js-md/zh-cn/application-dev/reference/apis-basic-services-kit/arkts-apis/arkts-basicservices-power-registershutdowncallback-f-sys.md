@@ -16,7 +16,7 @@ function registerShutdownCallback(callback: Callback<boolean>): void
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.REBOOT
+**需要权限：** [ohos.permission.REBOOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionreboot)
 
 <!--Device-power-function registerShutdownCallback(callback: Callback<boolean>): void--><!--Device-power-function registerShutdownCallback(callback: Callback<boolean>): void-End-->
 

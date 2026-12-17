@@ -6,7 +6,7 @@ export type NotificationLiveViewContent = _NotificationLiveViewContent
 
 描述[普通实况通知](../../../notification/notification-glossary.md#normal-live-view普通实况通知)。
 
-**类型：** _NotificationLiveViewContent
+**类型：** [_NotificationLiveViewContent](../../apis-notification-kit/arkts-apis/arkts-notification-notification/notificationcontent.md)
 
 **起始版本：** 11
 

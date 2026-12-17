@@ -28,7 +28,7 @@ isCloud?: boolean
 
 Whether the number mark is from the cloud. The default value is **false**.
 
-- **true**: yes  
+- **true**: yes 
 - **false**: no
 
 **Type:** boolean

@@ -16,7 +16,7 @@ function getSystemSize(callback: AsyncCallback<number>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.STORAGE_MANAGER
+**需要权限：** [ohos.permission.STORAGE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager)
 
 <!--Device-storageStatistics-function getSystemSize(callback: AsyncCallback<long>): void--><!--Device-storageStatistics-function getSystemSize(callback: AsyncCallback<long>): void-End-->
 
@@ -69,7 +69,7 @@ function getSystemSize(): Promise<number>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.STORAGE_MANAGER
+**需要权限：** [ohos.permission.STORAGE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager)
 
 <!--Device-storageStatistics-function getSystemSize(): Promise<long>--><!--Device-storageStatistics-function getSystemSize(): Promise<long>-End-->
 

@@ -16,7 +16,7 @@ Listens to the event of add form. <p>You can use this method to listen to the ev
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.OBSERVE_FORM_RUNNING
+**Required permissions:** [ohos.permission.OBSERVE_FORM_RUNNING](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionobserve_form_running)
 
 <!--Device-formObserver-function on(type: 'formAdd', observerCallback: Callback<formInfo.RunningFormInfo>): void--><!--Device-formObserver-function on(type: 'formAdd', observerCallback: Callback<formInfo.RunningFormInfo>): void-End-->
 
@@ -36,7 +36,7 @@ Listens to the event of add form. <p>You can use this method to listen to the ev
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -64,7 +64,7 @@ Listens to the event of add form. <p>You can use this method to listen to the ev
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.OBSERVE_FORM_RUNNING
+**Required permissions:** [ohos.permission.OBSERVE_FORM_RUNNING](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionobserve_form_running)
 
 <!--Device-formObserver-function on(type: 'formAdd', hostBundleName: string, observerCallback: Callback<formInfo.RunningFormInfo>): void--><!--Device-formObserver-function on(type: 'formAdd', hostBundleName: string, observerCallback: Callback<formInfo.RunningFormInfo>): void-End-->
 
@@ -85,7 +85,7 @@ Listens to the event of add form. <p>You can use this method to listen to the ev
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -115,7 +115,7 @@ Listens to the event of remove form. <p>You can use this method to listen to the
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.OBSERVE_FORM_RUNNING
+**Required permissions:** [ohos.permission.OBSERVE_FORM_RUNNING](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionobserve_form_running)
 
 <!--Device-formObserver-function on(type: 'formRemove', observerCallback: Callback<formInfo.RunningFormInfo>): void--><!--Device-formObserver-function on(type: 'formRemove', observerCallback: Callback<formInfo.RunningFormInfo>): void-End-->
 
@@ -135,7 +135,7 @@ Listens to the event of remove form. <p>You can use this method to listen to the
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -163,7 +163,7 @@ Listens to the event of remove form. <p>You can use this method to listen to the
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.OBSERVE_FORM_RUNNING
+**Required permissions:** [ohos.permission.OBSERVE_FORM_RUNNING](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionobserve_form_running)
 
 <!--Device-formObserver-function on(type: 'formRemove', hostBundleName: string, observerCallback: Callback<formInfo.RunningFormInfo>): void--><!--Device-formObserver-function on(type: 'formRemove', hostBundleName: string, observerCallback: Callback<formInfo.RunningFormInfo>): void-End-->
 
@@ -184,7 +184,7 @@ Listens to the event of remove form. <p>You can use this method to listen to the
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -214,7 +214,7 @@ Listens to the event of notifyVisible type change. <p>You can use this method to
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.OBSERVE_FORM_RUNNING
+**Required permissions:** [ohos.permission.OBSERVE_FORM_RUNNING](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionobserve_form_running)
 
 <!--Device-formObserver-function on(type: 'notifyVisible', observerCallback: Callback<Array<formInfo.RunningFormInfo>>): void--><!--Device-formObserver-function on(type: 'notifyVisible', observerCallback: Callback<Array<formInfo.RunningFormInfo>>): void-End-->
 
@@ -234,7 +234,7 @@ Listens to the event of notifyVisible type change. <p>You can use this method to
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -268,7 +268,7 @@ Listens to the event of notifyVisible type change. <p>You can use this method to
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.OBSERVE_FORM_RUNNING
+**Required permissions:** [ohos.permission.OBSERVE_FORM_RUNNING](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionobserve_form_running)
 
 <!--Device-formObserver-function on(    type: 'notifyVisible',    hostBundleName: string,    observerCallback: Callback<Array<formInfo.RunningFormInfo>>  ): void--><!--Device-formObserver-function on(    type: 'notifyVisible',    hostBundleName: string,    observerCallback: Callback<Array<formInfo.RunningFormInfo>>  ): void-End-->
 
@@ -289,7 +289,7 @@ Listens to the event of notifyVisible type change. <p>You can use this method to
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -321,7 +321,7 @@ Listens to the event of notifyInvisible type change. <p>You can use this method 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.OBSERVE_FORM_RUNNING
+**Required permissions:** [ohos.permission.OBSERVE_FORM_RUNNING](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionobserve_form_running)
 
 <!--Device-formObserver-function on(type: 'notifyInvisible', observerCallback: Callback<Array<formInfo.RunningFormInfo>>): void--><!--Device-formObserver-function on(type: 'notifyInvisible', observerCallback: Callback<Array<formInfo.RunningFormInfo>>): void-End-->
 
@@ -341,7 +341,7 @@ Listens to the event of notifyInvisible type change. <p>You can use this method 
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -375,7 +375,7 @@ Listens to the event of notifyInvisible type change. <p>You can use this method 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.OBSERVE_FORM_RUNNING
+**Required permissions:** [ohos.permission.OBSERVE_FORM_RUNNING](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionobserve_form_running)
 
 <!--Device-formObserver-function on(    type: 'notifyInvisible',    hostBundleName: string,    observerCallback: Callback<Array<formInfo.RunningFormInfo>>,  ): void--><!--Device-formObserver-function on(    type: 'notifyInvisible',    hostBundleName: string,    observerCallback: Callback<Array<formInfo.RunningFormInfo>>,  ): void-End-->
 
@@ -396,7 +396,7 @@ Listens to the event of notifyInvisible type change. <p>You can use this method 
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 
 
 ## on('router')
@@ -409,7 +409,7 @@ Router event listening in registered form. <p>This interface requires permission
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.OBSERVE_FORM_RUNNING
+**Required permissions:** [ohos.permission.OBSERVE_FORM_RUNNING](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionobserve_form_running)
 
 <!--Device-formObserver-function on(type: 'router', observerCallback: Callback<formInfo.RunningFormInfo>): void--><!--Device-formObserver-function on(type: 'router', observerCallback: Callback<formInfo.RunningFormInfo>): void-End-->
 
@@ -429,7 +429,7 @@ Router event listening in registered form. <p>This interface requires permission
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -456,7 +456,7 @@ Router event listening in registered form. <p>This interface requires permission
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.OBSERVE_FORM_RUNNING
+**Required permissions:** [ohos.permission.OBSERVE_FORM_RUNNING](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionobserve_form_running)
 
 <!--Device-formObserver-function on(type: 'router', hostBundleName: string, observerCallback: Callback<formInfo.RunningFormInfo>): void--><!--Device-formObserver-function on(type: 'router', hostBundleName: string, observerCallback: Callback<formInfo.RunningFormInfo>): void-End-->
 
@@ -477,7 +477,7 @@ Router event listening in registered form. <p>This interface requires permission
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -505,7 +505,7 @@ Message event listening in registered form. <p>This interface requires permissio
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.OBSERVE_FORM_RUNNING
+**Required permissions:** [ohos.permission.OBSERVE_FORM_RUNNING](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionobserve_form_running)
 
 <!--Device-formObserver-function on(type: 'message', observerCallback: Callback<formInfo.RunningFormInfo>): void--><!--Device-formObserver-function on(type: 'message', observerCallback: Callback<formInfo.RunningFormInfo>): void-End-->
 
@@ -525,7 +525,7 @@ Message event listening in registered form. <p>This interface requires permissio
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -552,7 +552,7 @@ Message event listening in registered form. <p>This interface requires permissio
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.OBSERVE_FORM_RUNNING
+**Required permissions:** [ohos.permission.OBSERVE_FORM_RUNNING](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionobserve_form_running)
 
 <!--Device-formObserver-function on(type: 'message', hostBundleName: string, observerCallback: Callback<formInfo.RunningFormInfo>): void--><!--Device-formObserver-function on(type: 'message', hostBundleName: string, observerCallback: Callback<formInfo.RunningFormInfo>): void-End-->
 
@@ -573,7 +573,7 @@ Message event listening in registered form. <p>This interface requires permissio
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -601,7 +601,7 @@ Call event listening in registered form. <p>This interface requires permission t
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.OBSERVE_FORM_RUNNING
+**Required permissions:** [ohos.permission.OBSERVE_FORM_RUNNING](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionobserve_form_running)
 
 <!--Device-formObserver-function on(type: 'call', observerCallback: Callback<formInfo.RunningFormInfo>): void--><!--Device-formObserver-function on(type: 'call', observerCallback: Callback<formInfo.RunningFormInfo>): void-End-->
 
@@ -621,7 +621,7 @@ Call event listening in registered form. <p>This interface requires permission t
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -648,7 +648,7 @@ Call event listening in registered form. <p>This interface requires permission t
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.OBSERVE_FORM_RUNNING
+**Required permissions:** [ohos.permission.OBSERVE_FORM_RUNNING](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionobserve_form_running)
 
 <!--Device-formObserver-function on(type: 'call', hostBundleName: string, observerCallback: Callback<formInfo.RunningFormInfo>): void--><!--Device-formObserver-function on(type: 'call', hostBundleName: string, observerCallback: Callback<formInfo.RunningFormInfo>): void-End-->
 
@@ -669,7 +669,7 @@ Call event listening in registered form. <p>This interface requires permission t
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**

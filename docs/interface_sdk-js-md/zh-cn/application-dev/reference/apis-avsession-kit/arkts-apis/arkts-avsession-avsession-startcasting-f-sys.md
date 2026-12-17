@@ -16,7 +16,7 @@ function startCasting(session: SessionToken, device: OutputDeviceInfo, callback:
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_MEDIA_RESOURCES
+**需要权限：** [ohos.permission.MANAGE_MEDIA_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_media_resources)
 
 <!--Device-avSession-function startCasting(session: SessionToken, device: OutputDeviceInfo, callback: AsyncCallback<void>): void--><!--Device-avSession-function startCasting(session: SessionToken, device: OutputDeviceInfo, callback: AsyncCallback<void>): void-End-->
 
@@ -75,7 +75,7 @@ function startCasting(session: SessionToken, device: OutputDeviceInfo): Promise<
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_MEDIA_RESOURCES
+**需要权限：** [ohos.permission.MANAGE_MEDIA_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_media_resources)
 
 <!--Device-avSession-function startCasting(session: SessionToken, device: OutputDeviceInfo): Promise<void>--><!--Device-avSession-function startCasting(session: SessionToken, device: OutputDeviceInfo): Promise<void>-End-->
 
@@ -139,7 +139,7 @@ function startCasting(session: SessionToken, device: OutputDeviceInfo, extraInfo
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.MANAGE_MEDIA_RESOURCES
+**需要权限：** [ohos.permission.MANAGE_MEDIA_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_media_resources)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

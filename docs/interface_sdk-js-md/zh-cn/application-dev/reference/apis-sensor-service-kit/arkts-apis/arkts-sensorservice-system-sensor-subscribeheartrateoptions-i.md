@@ -12,7 +12,7 @@ export interface SubscribeHeartRateOptions
 
 **替代接口：** [HEART_RATE](arkts-sensorservice-sensor-sensorid-e.md#heart_rate)
 
-**需要权限：** ohos.permission.READ_HEALTH_DATA
+**需要权限：** [ohos.permission.READ_HEALTH_DATA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_health_data)
 
 <!--Device-unnamed-export interface SubscribeHeartRateOptions--><!--Device-unnamed-export interface SubscribeHeartRateOptions-End-->
 
@@ -34,13 +34,20 @@ fail?: (data: string, code: number) => void
 
 **类型：** (data: string, code: number) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | string | 是 |  |
+| code | number | 是 |  |
+
 **起始版本：** 3
 
 **废弃版本：** 8
 
 **替代接口：** [on](arkts-sensorservice-sensor-on-f.md#on系统接口)
 
-**需要权限：** ohos.permission.READ_HEALTH_DATA
+**需要权限：** [ohos.permission.READ_HEALTH_DATA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_health_data)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 
@@ -58,13 +65,19 @@ success: (data: HeartRateResponse) => void
 
 **类型：** (data: HeartRateResponse) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [HeartRateResponse](arkts-sensorservice-system-sensor-heartrateresponse-i.md) | 是 |  |
+
 **起始版本：** 3
 
 **废弃版本：** 8
 
 **替代接口：** [on](arkts-sensorservice-sensor-on-f.md#on系统接口)
 
-**需要权限：** ohos.permission.READ_HEALTH_DATA
+**需要权限：** [ohos.permission.READ_HEALTH_DATA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_health_data)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 

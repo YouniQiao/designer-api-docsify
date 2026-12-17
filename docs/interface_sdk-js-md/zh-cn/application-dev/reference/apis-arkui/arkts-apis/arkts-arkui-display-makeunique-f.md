@@ -16,7 +16,7 @@ function makeUnique(screenId: number): Promise<void>
 
 **起始版本：** 16
 
-**需要权限：** ohos.permission.ACCESS_VIRTUAL_SCREEN
+**需要权限：** [ohos.permission.ACCESS_VIRTUAL_SCREEN](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_virtual_screen)
 
 <!--Device-display-function makeUnique(screenId: long): Promise<void>--><!--Device-display-function makeUnique(screenId: long): Promise<void>-End-->
 

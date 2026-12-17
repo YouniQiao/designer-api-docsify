@@ -19,8 +19,8 @@ function capture(options?: CaptureOption): Promise<image.PixelMap>
 **起始版本：** 14
 
 **需要权限：** 
-- API版本22+：ohos.permission.CUSTOM_SCREEN_CAPTURE or ohos.permission.CUSTOM_SCREEN_RECORDING
-- API版本14-21：ohos.permission.CUSTOM_SCREEN_CAPTURE
+- API版本22+：[ohos.permission.CUSTOM_SCREEN_CAPTURE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissioncustom_screen_capture) or [ohos.permission.CUSTOM_SCREEN_RECORDING](../../../security/AccessToken/restricted-permissions.md#ohospermissioncustom_screen_recording)
+- API版本14-21：[ohos.permission.CUSTOM_SCREEN_CAPTURE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissioncustom_screen_capture)
 
 **原子化服务API：** 从API版本14开始，该接口支持在原子化服务中使用。
 

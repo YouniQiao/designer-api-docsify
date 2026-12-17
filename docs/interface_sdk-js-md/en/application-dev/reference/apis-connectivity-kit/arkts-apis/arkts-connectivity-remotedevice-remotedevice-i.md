@@ -28,7 +28,7 @@ Obtains the logical link connection status with a remote device. This method is 
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -62,7 +62,7 @@ Obtains the connection status between the local and remote devices. Unlike [getA
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -96,7 +96,7 @@ Obtains the type of a remote device.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -130,7 +130,7 @@ Obtains the information of a remote device.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -164,7 +164,7 @@ Obtains the name of a remote device.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -198,7 +198,7 @@ Obtains the pairing status with a remote device.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -232,7 +232,7 @@ Initiates pairing with a remote device. This API uses a promise to return the re
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 

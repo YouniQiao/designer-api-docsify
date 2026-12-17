@@ -28,7 +28,7 @@ Updates information of a domain account. This API uses a promise to return the r
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.MANAGE_LOCAL_ACCOUNTS or ohos.permission.MANAGE_DOMAIN_ACCOUNTS
+**Required permissions:** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts) or [ohos.permission.MANAGE_DOMAIN_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_domain_accounts)
 
 <!--Device-DomainAccountManager-static updateAccountInfo(oldAccountInfo: DomainAccountInfo, newAccountInfo: DomainAccountInfo): Promise<void>--><!--Device-DomainAccountManager-static updateAccountInfo(oldAccountInfo: DomainAccountInfo, newAccountInfo: DomainAccountInfo): Promise<void>-End-->
 

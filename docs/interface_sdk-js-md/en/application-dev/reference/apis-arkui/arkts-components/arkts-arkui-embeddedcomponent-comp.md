@@ -4,7 +4,7 @@
 
 It is usually used in modular development scenarios where process isolation is required.
 
-> **NOTE:** 
+> **NOTE:**
 
 ## Constraints
 
@@ -12,10 +12,10 @@ The **EmbeddedComponent** is supported only on devices configured with multi-pro
 
 **EmbeddedComponent** can only be used in a **UIAbility**, and by default, the launched **EmbeddedUIExtensionAbility** must belong to the same app as the **UIAbility**. Since API version 26.0.0, cross-application launching of the **EmbeddedUIExtensionAbility** by the **EmbeddedComponent** is allowed when all of the following conditions are met:
 
-- The app to which the **EmbeddedComponent** belongs has applied for the  
+- The app to which the **EmbeddedComponent** belongs has applied for the 
 **ohos.permission.SUPPORT_CROSS_APP_EMBED_FOR_OA** permission (this permission can only be applied for by enterprise normal apps).
 
-- The appIdentifier of the app is in the allowlist of apps supported by the **EmbeddedUIExtensionAbility** (that is,  
+- The appIdentifier of the app is in the allowlist of apps supported by the **EmbeddedUIExtensionAbility** (that is, 
 the **appIdentifierAllowList** attribute of the extensionAbilities tag).
 
 ## Child Components

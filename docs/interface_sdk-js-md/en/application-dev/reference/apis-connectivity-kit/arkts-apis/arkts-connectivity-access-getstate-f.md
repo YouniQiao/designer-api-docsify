@@ -18,7 +18,7 @@ Obtains the Bluetooth state.
 
 **Required permissions:** 
 - API version 13 and later: N/A
-- API versions 10 to 12: ohos.permission.ACCESS_BLUETOOTH
+- API versions 10 to 12: [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 

@@ -24,7 +24,7 @@ function queryOpenedEnterpriseDlpFiles(options?: DlpFileQueryOptions): Promise<A
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ENTERPRISE_ACCESS_DLP_FILE
+**需要权限：** [ohos.permission.ENTERPRISE_ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_access_dlp_file)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

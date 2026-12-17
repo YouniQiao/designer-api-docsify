@@ -16,7 +16,7 @@ Set the local HOTA domain of the device.
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_SYSTEM
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_SYSTEM](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_system)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -28,7 +28,7 @@ Set the local HOTA domain of the device.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| domain | string | Yes | Indicates the local HOTA domain to set. The value must comply with domain name rules. The validation rules are as follows:         1. The length must not exceed 64 characters.         2. IP addresses and localhost are not supported.         3. The domain requires the full request root address, must start with the https://.         4. The domain must match the folllowing regular expression: ^(?:[a-zA-Z0-9](?:[a-zA-Z0-9.-]*[a-zA-Z0-9])?\\.)+[a-zA-Z]{2,}$         5. Passing an empty string means reverting the domain to its default value. |
+| domain | string | Yes | Indicates the local HOTA domain to set. The value must comply with domain name rules. The validation rules are as follows:  1. The length must not exceed 64 characters.  2. IP addresses and localhost are not supported.  3. The domain requires the full request root address, must start with the https://.  4. The domain must match the folllowing regular expression: ^(?:[a-zA-Z0-9](?:[a-zA-Z0-9.-]*[a-zA-Z0-9])?\\.)+[a-zA-Z]{2,}$  5. Passing an empty string means reverting the domain to its default value. |
 
 **Error codes:**
 

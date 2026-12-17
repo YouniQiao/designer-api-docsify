@@ -16,7 +16,7 @@ Optimizes the resources that have been synced to the cloud from the local Galler
 
 **Since:** 17
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 <!--Device-cloudSync-function optimizeStorage():Promise<void>--><!--Device-cloudSync-function optimizeStorage():Promise<void>-End-->
 

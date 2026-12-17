@@ -26,11 +26,11 @@ Invalid values are handled as the default value.
 
 The options are as follows:
 
-- **Start**: Aligned with the start edge.  
-- **Center**: Center alignment.  
-- **End**: Aligned with the end edge.  
-- **SpaceBetween**: Aligned with both edges, with equal spacing between lines.  
-- **SpaceAround:** Equal spacing on both sides of each line.  
+- **Start**: Aligned with the start edge. 
+- **Center**: Center alignment. 
+- **End**: Aligned with the end edge. 
+- **SpaceBetween**: Aligned with both edges, with equal spacing between lines. 
+- **SpaceAround:** Equal spacing on both sides of each line. 
 - **SpaceEvenly**: Equal spacing between lines and at both ends.
 
 **Type:** [FlexAlign](../arkts-apis/arkts-arkui-flexalign-e.md)
@@ -59,11 +59,11 @@ Invalid values are handled as the default value.
 
 The options are as follows:
 
-- **Auto**: Uses the alignment of the parent container.  
-- **Start**: Aligned with the start edge.  
-- **Center**: Center alignment.  
-- **End**: Aligned with the end edge.  
-- **Stretch**: Stretched to fill the container.  
+- **Auto**: Uses the alignment of the parent container. 
+- **Start**: Aligned with the start edge. 
+- **Center**: Center alignment. 
+- **End**: Aligned with the end edge. 
+- **Stretch**: Stretched to fill the container. 
 - **Baseline**: Aligned with the baseline.
 
 **Type:** [ItemAlign](../arkts-apis/arkts-arkui-itemalign-e.md)
@@ -92,9 +92,9 @@ Invalid values are handled as the default value.
 
 The options are as follows:
 
-- **Row**: The main axis runs horizontally, starting from the left.  
-- **RowReverse**: The main axis runs horizontally, starting from the right.  
-- **Column**: The main axis runs vertically, starting from the top.  
+- **Row**: The main axis runs horizontally, starting from the left. 
+- **RowReverse**: The main axis runs horizontally, starting from the right. 
+- **Column**: The main axis runs vertically, starting from the top. 
 - **ColumnReverse**: The main axis runs vertically, starting from the bottom.
 
 The starting positions of **Row** and **RowReverse** are affected by the **direction** attribute of the container.
@@ -125,11 +125,11 @@ Invalid values are handled as the default value.
 
 The options are as follows:
 
-- **Start**: Aligned with the start edge.  
-- **Center**: Center alignment.  
-- **End**: Aligned with the end edge.  
-- **SpaceBetween**: Aligned with both edges, with equal spacing between child components.  
-- **SpaceAround**: Equal spacing on both sides of each child component.  
+- **Start**: Aligned with the start edge. 
+- **Center**: Center alignment. 
+- **End**: Aligned with the end edge. 
+- **SpaceBetween**: Aligned with both edges, with equal spacing between child components. 
+- **SpaceAround**: Equal spacing on both sides of each child component. 
 - **SpaceEvenly**: Equal spacing between child components and at both ends.
 
 **Note:** When **justifyContent** is set to **SpaceBetween**, **SpaceAround**, or **SpaceEvenly**, the **space** parameter does not take effect.
@@ -186,8 +186,8 @@ Invalid values are handled as the default value.
 
 The options are as follows:
 
-- **NoWrap**: No wrapping. Child components are truncated if their total width exceeds the container width.  
-- **Wrap**: Wrapping is enabled. The first line is at the top.  
+- **NoWrap**: No wrapping. Child components are truncated if their total width exceeds the container width. 
+- **Wrap**: Wrapping is enabled. The first line is at the top. 
 - **WrapReverse**: Wrapping is enabled. The first line is at the bottom.
 
 **Note:** In multi-line layout, the stacking direction of new lines is determined by the cross axis direction.

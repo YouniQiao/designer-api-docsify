@@ -12,8 +12,8 @@ WebDataBase是Web组件提供的数据库管理类，用于管理Web组件中的
 
 ### 基本概念
 
-- **HTTP身份验证凭据**：包含用户名和密码的认证信息，用于访问受保护的HTTP资源。  
-- **主机和认证域**：凭据应用的目标主机和认证域。  
+- **HTTP身份验证凭据**：包含用户名和密码的认证信息，用于访问受保护的HTTP资源。 
+- **主机和认证域**：凭据应用的目标主机和认证域。 
 - **同步方法**：WebDataBase提供的所有方法均为同步方法，调用后立即返回结果。
 
 ### 关键设计
@@ -25,11 +25,11 @@ WebDataBase采用静态类设计：
 
 ### 主要方法
 
-| 方法名 | 说明 |  
-|--------|------|  
-| [getHttpAuthCredentials](#gethttpauthcredentials) | 检索给定主机和域的HTTP身份验证凭据。用于在需要重新登录或验证用户身份时获取已保存的凭据信息，例如应用重启后自动填充登录表单、访问需要身份验证的受保护网页等场景。 |  
-| [saveHttpAuthCredentials](#savehttpauthcredentials) | 保存给定主机和域的HTTP身份验证凭据。用于用户首次成功登录后保存凭据，以便下次访问相同网站时能够自动登录或无需重复输入认证信息，提升用户体验。 |  
-| [existHttpAuthCredentials](#existhttpauthcredentials) | 判断是否存在任何已保存的HTTP身份验证凭据。用于在应用启动时检查是否已保存凭据以决定是否显示登录页面，或在用户访问受保护资源前判断是否需要重新认证。 |  
+| 方法名 | 说明 | 
+|--------|------| 
+| [getHttpAuthCredentials](#gethttpauthcredentials) | 检索给定主机和域的HTTP身份验证凭据。用于在需要重新登录或验证用户身份时获取已保存的凭据信息，例如应用重启后自动填充登录表单、访问需要身份验证的受保护网页等场景。 | 
+| [saveHttpAuthCredentials](#savehttpauthcredentials) | 保存给定主机和域的HTTP身份验证凭据。用于用户首次成功登录后保存凭据，以便下次访问相同网站时能够自动登录或无需重复输入认证信息，提升用户体验。 | 
+| [existHttpAuthCredentials](#existhttpauthcredentials) | 判断是否存在任何已保存的HTTP身份验证凭据。用于在应用启动时检查是否已保存凭据以决定是否显示登录页面，或在用户访问受保护资源前判断是否需要重新认证。 | 
 | [deleteHttpAuthCredentials](#deletehttpauthcredentials) | 清除所有已保存的HTTP身份验证凭据。用于用户退出登录、切换账户或清除应用数据时删除所有凭据信息，保护用户隐私和账户安全。 |
 
 > **说明：** 

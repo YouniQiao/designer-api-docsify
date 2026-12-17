@@ -30,7 +30,7 @@ createCameraInput(camera: CameraDevice): CameraInput
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CAMERA
+**需要权限：** [ohos.permission.CAMERA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissioncamera)
 
 **原子化服务API：** 从API版本19开始，该接口支持在原子化服务中使用。
 
@@ -88,7 +88,7 @@ createCameraInput(position: CameraPosition, type: CameraType): CameraInput
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CAMERA
+**需要权限：** [ohos.permission.CAMERA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissioncamera)
 
 **原子化服务API：** 从API版本19开始，该接口支持在原子化服务中使用。
 
@@ -482,7 +482,7 @@ createSession<T extends Session>(mode: SceneMode): T
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [7400201](../errorcode-camera.md#7400201-相机服务异常) | Camera service fatal error. |
-| [7400101](../errorcode-camera.md#7400101-无效入参) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed.<br>**适用版本：** 19+ |
+| [7400101](../errorcode-camera.md#7400101-无效入参) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed.<br>**适用版本：** 19+ |
 
 **示例**
 
@@ -512,9 +512,9 @@ createVideoOutput(profile: VideoProfile, surfaceId: string): VideoOutput
 
 在录像模式下，使能SDR或HDR_VIVID拍摄效果时，CameraFormat与ColorSpace必须按照下列表格中的对应关系配置，若不满足表格中CameraFormat与ColorSpace配置，会导致预览异常等问题。
 
-| SDR/HDR拍摄 | CameraFormat | ColorSpace |  
-|--------------------|--------------------------|------------------|  
-| SDR | CAMERA_FORMAT_YUV_420_SP | BT709_LIMIT |  
+| SDR/HDR拍摄 | CameraFormat | ColorSpace | 
+|--------------------|--------------------------|------------------| 
+| SDR | CAMERA_FORMAT_YUV_420_SP | BT709_LIMIT | 
 | HDR_VIVID | CAMERA_FORMAT_YCRCB_P010<br>CAMERA_FORMAT_YCBCR_P010 | BT2020_HLG_LIMIT<br>BT2020_HLG_FULL |
 
 **起始版本：** 10

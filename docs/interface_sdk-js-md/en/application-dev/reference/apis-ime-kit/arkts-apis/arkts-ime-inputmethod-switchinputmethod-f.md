@@ -18,7 +18,7 @@ Switches the input method. This API uses an asynchronous callback to return the 
 
 **Required permissions:** 
 - API version 11 and later: N/A
-- API versions 9 to 10: ohos.permission.CONNECT_IME_ABILITY
+- API versions 9 to 10: [ohos.permission.CONNECT_IME_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_ime_ability)
 
 <!--Device-inputMethod-function switchInputMethod(target: InputMethodProperty, callback: AsyncCallback<boolean>): void--><!--Device-inputMethod-function switchInputMethod(target: InputMethodProperty, callback: AsyncCallback<boolean>): void-End-->
 
@@ -72,7 +72,7 @@ Switches the input method. This API uses a promise to return the result. <br> <b
 
 **Required permissions:** 
 - API version 11 and later: N/A
-- API versions 9 to 10: ohos.permission.CONNECT_IME_ABILITY
+- API versions 9 to 10: [ohos.permission.CONNECT_IME_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_ime_ability)
 
 <!--Device-inputMethod-function switchInputMethod(target: InputMethodProperty): Promise<boolean>--><!--Device-inputMethod-function switchInputMethod(target: InputMethodProperty): Promise<boolean>-End-->
 

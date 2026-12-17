@@ -24,7 +24,7 @@ DISTRIBUTED_CLOUD = 1
 
 **需要权限：** 
 - API版本12+：N/A
-- API版本10-11：ohos.permission.DISTRIBUTED_DATASYNC
+- API版本10-11：[ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-DistributedType-DISTRIBUTED_CLOUD = 1--><!--Device-DistributedType-DISTRIBUTED_CLOUD = 1-End-->
 

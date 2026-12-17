@@ -16,7 +16,7 @@ function disableCloud(accountId: string): Promise<void>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 <!--Device-cloudSyncManager-function disableCloud(accountId: string): Promise<void>--><!--Device-cloudSyncManager-function disableCloud(accountId: string): Promise<void>-End-->
 
@@ -71,7 +71,7 @@ function disableCloud(accountId: string, callback: AsyncCallback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 <!--Device-cloudSyncManager-function disableCloud(accountId: string, callback: AsyncCallback<void>): void--><!--Device-cloudSyncManager-function disableCloud(accountId: string, callback: AsyncCallback<void>): void-End-->
 

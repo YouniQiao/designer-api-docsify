@@ -16,7 +16,7 @@ query bundleNames associated with domain.
 
 **Since:** 13
 
-**Required permissions:** ohos.permission.GET_APP_DOMAIN_BUNDLE_INFO
+**Required permissions:** [ohos.permission.GET_APP_DOMAIN_BUNDLE_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_app_domain_bundle_info)
 
 **Model restriction:** This API can be used only in the stage model.
 

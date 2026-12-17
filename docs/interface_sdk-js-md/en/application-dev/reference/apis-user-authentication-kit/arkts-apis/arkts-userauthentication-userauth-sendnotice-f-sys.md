@@ -16,7 +16,7 @@ Sends a notification from the user authentication widget. When the unified authe
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.SUPPORT_USER_AUTH
+**Required permissions:** [ohos.permission.SUPPORT_USER_AUTH](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionsupport_user_auth)
 
 <!--Device-userAuth-function sendNotice(noticeType: NoticeType, eventData: string): void--><!--Device-userAuth-function sendNotice(noticeType: NoticeType, eventData: string): void-End-->
 

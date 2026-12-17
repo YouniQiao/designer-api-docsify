@@ -16,7 +16,7 @@ Add a system VPN network configuration.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MANAGE_VPN
+**Required permissions:** [ohos.permission.MANAGE_VPN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_vpn)
 
 <!--Device-vpn-function addSysVpnConfig(config: SysVpnConfig): Promise<void>--><!--Device-vpn-function addSysVpnConfig(config: SysVpnConfig): Promise<void>-End-->
 

@@ -12,7 +12,7 @@ Sets the parameters for subscribing to the step counter sensor, including the ca
 
 **Substitutes:** PEDOMETER
 
-**Required permissions:** ohos.permission.ACTIVITY_MOTION
+**Required permissions:** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 <!--Device-unnamed-export interface SubscribeStepCounterOptions--><!--Device-unnamed-export interface SubscribeStepCounterOptions-End-->
 
@@ -34,13 +34,20 @@ Callback invoked when an API call fails. The callback parameters are **data** of
 
 **Type:** (data: string, code: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | string | Yes |  |
+| code | number | Yes |  |
+
 **Since:** 3
 
 **Deprecated since:** 8
 
 **Substitutes:** on
 
-**Required permissions:** ohos.permission.ACTIVITY_MOTION
+**Required permissions:** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 **Model restriction:** This API can be used only in the FA model.
 
@@ -58,13 +65,19 @@ Callback function invoked when the step counter sensor data changes. The callbac
 
 **Type:** (data: StepCounterResponse) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | [StepCounterResponse](arkts-sensorservice-system-sensor-stepcounterresponse-i.md) | Yes |  |
+
 **Since:** 3
 
 **Deprecated since:** 8
 
 **Substitutes:** on
 
-**Required permissions:** ohos.permission.ACTIVITY_MOTION
+**Required permissions:** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 **Model restriction:** This API can be used only in the FA model.
 

@@ -16,7 +16,7 @@ Obtains an [EnrollIntelligentVoiceEngine](arkts-basicservices-intelligentvoice-e
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-intelligentVoice-function createEnrollIntelligentVoiceEngine(descriptor: EnrollIntelligentVoiceEngineDescriptor, callback: AsyncCallback<EnrollIntelligentVoiceEngine>): void--><!--Device-intelligentVoice-function createEnrollIntelligentVoiceEngine(descriptor: EnrollIntelligentVoiceEngineDescriptor, callback: AsyncCallback<EnrollIntelligentVoiceEngine>): void-End-->
 
@@ -74,7 +74,7 @@ Obtains an [EnrollIntelligentVoiceEngine](arkts-basicservices-intelligentvoice-e
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-intelligentVoice-function createEnrollIntelligentVoiceEngine(descriptor: EnrollIntelligentVoiceEngineDescriptor): Promise<EnrollIntelligentVoiceEngine>--><!--Device-intelligentVoice-function createEnrollIntelligentVoiceEngine(descriptor: EnrollIntelligentVoiceEngineDescriptor): Promise<EnrollIntelligentVoiceEngine>-End-->
 

@@ -14,9 +14,9 @@ function read(portId: number, buffer: Uint8Array, timeout?: number): Promise<num
 
 Reads data from the serial port device asynchronously. The read data is stored in the **buffer** parameter. Before calling this API, call [open](arkts-basicservices-serialmanager-open-f.md) to open the serial port device first. This API uses a promise to return the length of the data that is actually read. This API can be used to receive data reported by sensors, read response data returned by devices, and receive device status information.
 
-**Prerequisites**  
-- You have called getPortList to obtain the port number.  
-- You have called requestSerialRight to request the access permission.  
+**Prerequisites** 
+- You have called getPortList to obtain the port number. 
+- You have called requestSerialRight to request the access permission. 
 - You have called open to open the serial port.
 
 **Since:** 19

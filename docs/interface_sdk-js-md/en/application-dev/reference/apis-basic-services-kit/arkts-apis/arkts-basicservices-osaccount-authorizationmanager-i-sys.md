@@ -30,7 +30,7 @@ Acquires an authorization for the current process.
 
 **Since:** 24
 
-**Required permissions:** ohos.permission.ACQUIRE_LOCAL_ACCOUNT_AUTHORIZATION
+**Required permissions:** [ohos.permission.ACQUIRE_LOCAL_ACCOUNT_AUTHORIZATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionacquire_local_account_authorization)
 
 **Model restriction:** This API can be used only in the stage model.
 

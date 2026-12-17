@@ -16,7 +16,7 @@ function getCurrentWifiBssidForLocating(): string
 
 **起始版本：** 14
 
-**需要权限：** ohos.permission.LOCATION and ohos.permission.APPROXIMATELY_LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-geoLocationManager-function getCurrentWifiBssidForLocating(): string--><!--Device-geoLocationManager-function getCurrentWifiBssidForLocating(): string-End-->
 

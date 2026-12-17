@@ -20,7 +20,7 @@ Obtains the name of a peer Bluetooth device.
 
 **Substitutes:** [getRemoteDeviceName](arkts-connectivity-bluetoothmanager-getremotedevicename-f.md)
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-bluetooth-function getRemoteDeviceName(deviceId: string): string--><!--Device-bluetooth-function getRemoteDeviceName(deviceId: string): string-End-->
 

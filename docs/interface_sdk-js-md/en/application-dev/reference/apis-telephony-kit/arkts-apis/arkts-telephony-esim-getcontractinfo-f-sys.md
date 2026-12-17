@@ -16,7 +16,7 @@ Obtain the encrypted EID required for enabling the eSIM.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.GET_TELEPHONY_ESIM_STATE
+**Required permissions:** [ohos.permission.GET_TELEPHONY_ESIM_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_telephony_esim_state)
 
 <!--Device-eSIM-function getContractInfo(slotId: int, requestData: ContractRequestData) : Promise<string>--><!--Device-eSIM-function getContractInfo(slotId: int, requestData: ContractRequestData) : Promise<string>-End-->
 

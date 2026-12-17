@@ -30,7 +30,7 @@ connect(deviceId: string): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_BLUETOOTH and ohos.permission.MANAGE_BLUETOOTH
+**需要权限：** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth) and [ohos.permission.MANAGE_BLUETOOTH](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_bluetooth)
 
 <!--Device-HidHostProfile-connect(deviceId: string): void--><!--Device-HidHostProfile-connect(deviceId: string): void-End-->
 
@@ -82,7 +82,7 @@ disconnect(deviceId: string): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_BLUETOOTH and ohos.permission.MANAGE_BLUETOOTH
+**需要权限：** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth) and [ohos.permission.MANAGE_BLUETOOTH](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_bluetooth)
 
 <!--Device-HidHostProfile-disconnect(deviceId: string): void--><!--Device-HidHostProfile-disconnect(deviceId: string): void-End-->
 

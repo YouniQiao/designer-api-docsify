@@ -16,7 +16,7 @@ Releases exemption resources.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.DEVICE_STANDBY_EXEMPTION
+**Required permissions:** [ohos.permission.DEVICE_STANDBY_EXEMPTION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissiondevice_standby_exemption)
 
 <!--Device-deviceStandby-function releaseExemptionResource(request: ResourceRequest): void--><!--Device-deviceStandby-function releaseExemptionResource(request: ResourceRequest): void-End-->
 

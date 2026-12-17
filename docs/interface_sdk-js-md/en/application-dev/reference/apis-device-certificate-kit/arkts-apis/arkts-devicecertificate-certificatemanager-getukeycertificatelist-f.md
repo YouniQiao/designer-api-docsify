@@ -16,7 +16,7 @@ Obtains the list of USB Key credential . This API uses a promise to return the r
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_CERT_MANAGER
+**Required permissions:** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 

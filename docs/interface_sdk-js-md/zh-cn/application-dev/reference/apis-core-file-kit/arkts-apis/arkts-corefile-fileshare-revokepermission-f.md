@@ -16,7 +16,7 @@ function revokePermission(policies: Array<PolicyInfo>): Promise<void>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.FILE_ACCESS_PERSIST
+**需要权限：** [ohos.permission.FILE_ACCESS_PERSIST](../../../security/AccessToken/restricted-permissions.md#ohospermissionfile_access_persist)
 
 <!--Device-fileShare-function revokePermission(policies: Array<PolicyInfo>): Promise<void>--><!--Device-fileShare-function revokePermission(policies: Array<PolicyInfo>): Promise<void>-End-->
 

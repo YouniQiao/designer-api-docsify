@@ -16,7 +16,7 @@ Obtains all the application information in the system based on the given applica
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.GET_INSTALLED_BUNDLE_LIST
+**Required permissions:** [ohos.permission.GET_INSTALLED_BUNDLE_LIST](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionget_installed_bundle_list)
 
 <!--Device-bundleManager-function getAllApplicationInfo(appFlags: int, callback: AsyncCallback<Array<ApplicationInfo>>): void--><!--Device-bundleManager-function getAllApplicationInfo(appFlags: int, callback: AsyncCallback<Array<ApplicationInfo>>): void-End-->
 
@@ -77,7 +77,7 @@ Obtains all the application information in the system based on the given applica
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.GET_INSTALLED_BUNDLE_LIST
+**Required permissions:** [ohos.permission.GET_INSTALLED_BUNDLE_LIST](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionget_installed_bundle_list)
 
 <!--Device-bundleManager-function getAllApplicationInfo(appFlags: int,    userId: int, callback: AsyncCallback<Array<ApplicationInfo>>): void--><!--Device-bundleManager-function getAllApplicationInfo(appFlags: int,    userId: int, callback: AsyncCallback<Array<ApplicationInfo>>): void-End-->
 
@@ -140,7 +140,7 @@ Obtains all the application information in the system based on the given applica
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.GET_INSTALLED_BUNDLE_LIST
+**Required permissions:** [ohos.permission.GET_INSTALLED_BUNDLE_LIST](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionget_installed_bundle_list)
 
 <!--Device-bundleManager-function getAllApplicationInfo(appFlags: int, userId?: int): Promise<Array<ApplicationInfo>>--><!--Device-bundleManager-function getAllApplicationInfo(appFlags: int, userId?: int): Promise<Array<ApplicationInfo>>-End-->
 

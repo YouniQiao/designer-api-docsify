@@ -118,9 +118,9 @@ Obtains the character range and the actual glyph range based on the specified te
 > Take the text "世界Hello" as an example. The correspondence between the glyph index and the character index under
 > UTF-8 encoding is as follows:
 
-| Text | 世 | 界 | H | e | l | l | o |  
-|---|---|---|---|---|---|---|---|  
-| Glyph Index Range | [0, 1] | [1, 2] | [2, 3] | [3, 4] | [4, 5] | [5, 6] | [6, 7] |  
+| Text | 世 | 界 | H | e | l | l | o | 
+|---|---|---|---|---|---|---|---| 
+| Glyph Index Range | [0, 1] | [1, 2] | [2, 3] | [3, 4] | [4, 5] | [5, 6] | [6, 7] | 
 | Character Index Range (UTF-8) | [0, 3] | [3, 6] | [6, 7] | [7, 8] | [8, 9] | [9, 10] | [10, 11] |
 
 Its glyph index range is [0, 7]. Since a Chinese character occupies 3 bytes, its corresponding character index range is [0, 11]. If the specified glyph index range is [0, 11], but there are only 7 glyphs in total, the actual glyph index range is [0, 7].
@@ -164,10 +164,10 @@ Compared with [getCharacterRangeForGlyphRange](#getcharacterrangeforglyphrange-1
 > Take the text "世界Hello" as an example. The correspondence between the glyph index and the character index under
 > different encoding types is as follows:
 
-| Text | 世 | 界 | H | e | l | l | o |  
-|---|---|---|---|---|---|---|---|  
-| Glyph Index Range | [0, 1] | [1, 2] | [2, 3] | [3, 4] | [4, 5] | [5, 6] | [6, 7] |  
-| Character Index Range (UTF-8) | [0, 3] | [3, 6] | [6, 7] | [7, 8] | [8, 9] | [9, 10] | [10, 11] |  
+| Text | 世 | 界 | H | e | l | l | o | 
+|---|---|---|---|---|---|---|---| 
+| Glyph Index Range | [0, 1] | [1, 2] | [2, 3] | [3, 4] | [4, 5] | [5, 6] | [6, 7] | 
+| Character Index Range (UTF-8) | [0, 3] | [3, 6] | [6, 7] | [7, 8] | [8, 9] | [9, 10] | [10, 11] | 
 | Character Index Range (UTF-16) | [0, 1] | [1, 2] | [2, 3] | [3, 4] | [4, 5] | [5, 6] | [6, 7] |
 
 Under UTF-8 encoding, its glyph index range is [0, 7]. Since a Chinese character occupies 3 bytes, the corresponding character index range is [0, 11]. If the specified glyph index range exceeds the actual number of glyphs (for example, [0, 11]), since there are only 7 glyphs in total, the returned actual glyph index range is [0, 7].
@@ -249,9 +249,9 @@ Obtains the glyph range and the actual character range based on the specified te
 > Take the text "世界Hello" as an example. The correspondence between the glyph index and the character index under
 > UTF-8 encoding is as follows:
 
-| Text | 世 | 界 | H | e | l | l | o |  
-|---|---|---|---|---|---|---|---|  
-| Glyph Index Range | [0, 1] | [1, 2] | [2, 3] | [3, 4] | [4, 5] | [5, 6] | [6, 7] |  
+| Text | 世 | 界 | H | e | l | l | o | 
+|---|---|---|---|---|---|---|---| 
+| Glyph Index Range | [0, 1] | [1, 2] | [2, 3] | [3, 4] | [4, 5] | [5, 6] | [6, 7] | 
 | Character Index Range (UTF-8) | [0, 3] | [3, 6] | [6, 7] | [7, 8] | [8, 9] | [9, 10] | [10, 11] |
 
 The glyph index range of the character "世" is [0, 1]. Since a Chinese character occupies 3 bytes, its corresponding character index range is [0, 3]. If the specified character index range is [0, 1], it is impossible to parse one- third of a Chinese character, so the actual character index range is [0, 3].
@@ -295,10 +295,10 @@ Compared with [getGlyphRangeForCharacterRange](#getglyphrangeforcharacterrange-1
 > Take the text "世界Hello" as an example. The correspondence between the glyph index and the character index under
 > different encoding types is as follows:
 
-| Text | 世 | 界 | H | e | l | l | o |  
-|---|---|---|---|---|---|---|---|  
-| Glyph Index Range | [0, 1] | [1, 2] | [2, 3] | [3, 4] | [4, 5] | [5, 6] | [6, 7] |  
-| Character Index Range (UTF-8) | [0, 3] | [3, 6] | [6, 7] | [7, 8] | [8, 9] | [9, 10] | [10, 11] |  
+| Text | 世 | 界 | H | e | l | l | o | 
+|---|---|---|---|---|---|---|---| 
+| Glyph Index Range | [0, 1] | [1, 2] | [2, 3] | [3, 4] | [4, 5] | [5, 6] | [6, 7] | 
+| Character Index Range (UTF-8) | [0, 3] | [3, 6] | [6, 7] | [7, 8] | [8, 9] | [9, 10] | [10, 11] | 
 | Character Index Range (UTF-16) | [0, 1] | [1, 2] | [2, 3] | [3, 4] | [4, 5] | [5, 6] | [6, 7] |
 
 Under UTF-8 encoding, a Chinese character occupies 3 bytes. The glyph index range of "世" is [0, 1], and its corresponding character index range is [0, 3]. If the specified character index range is [0, 1], it is impossible to parse one-third of a Chinese character, so the actual character index range is [0, 3].

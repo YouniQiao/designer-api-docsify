@@ -16,7 +16,7 @@ Queries the number of all contacts. This API uses a promise to return the result
 
 **Since:** 22
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 **Atomic service API:** This API can be used in atomic services since API version 22.
 

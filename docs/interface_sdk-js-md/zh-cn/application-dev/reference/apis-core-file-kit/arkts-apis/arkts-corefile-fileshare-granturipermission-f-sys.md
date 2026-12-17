@@ -21,7 +21,7 @@ function grantUriPermission(
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.WRITE_MEDIA
+**需要权限：** [ohos.permission.WRITE_MEDIA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_media)
 
 <!--Device-fileShare-function grantUriPermission(    uri: string,    bundleName: string,    flag: wantConstant.Flags,    callback: AsyncCallback<void>  ): void--><!--Device-fileShare-function grantUriPermission(    uri: string,    bundleName: string,    flag: wantConstant.Flags,    callback: AsyncCallback<void>  ): void-End-->
 
@@ -86,7 +86,7 @@ function grantUriPermission(uri: string, bundleName: string, flag: wantConstant.
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.WRITE_MEDIA
+**需要权限：** [ohos.permission.WRITE_MEDIA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_media)
 
 <!--Device-fileShare-function grantUriPermission(uri: string, bundleName: string, flag: wantConstant.Flags): Promise<void>--><!--Device-fileShare-function grantUriPermission(uri: string, bundleName: string, flag: wantConstant.Flags): Promise<void>-End-->
 
@@ -154,7 +154,7 @@ function grantUriPermission(policies: Array<PolicyInfo>, targetBundleName: strin
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-fileShare-function grantUriPermission(policies: Array<PolicyInfo>, targetBundleName: string, appCloneIndex: int): Promise<void>--><!--Device-fileShare-function grantUriPermission(policies: Array<PolicyInfo>, targetBundleName: string, appCloneIndex: int): Promise<void>-End-->
 

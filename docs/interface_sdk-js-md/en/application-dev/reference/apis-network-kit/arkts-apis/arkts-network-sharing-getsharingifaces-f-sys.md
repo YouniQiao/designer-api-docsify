@@ -16,7 +16,7 @@ Obtains the list of network interface card names in the specified state. This AP
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.CONNECTIVITY_INTERNAL
+**Required permissions:** [ohos.permission.CONNECTIVITY_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnectivity_internal)
 
 <!--Device-sharing-function getSharingIfaces(state: SharingIfaceState, callback: AsyncCallback<Array<string>>): void--><!--Device-sharing-function getSharingIfaces(state: SharingIfaceState, callback: AsyncCallback<Array<string>>): void-End-->
 
@@ -69,7 +69,7 @@ Obtains the names of NICs in the specified network sharing state. This API uses 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.CONNECTIVITY_INTERNAL
+**Required permissions:** [ohos.permission.CONNECTIVITY_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnectivity_internal)
 
 <!--Device-sharing-function getSharingIfaces(state: SharingIfaceState): Promise<Array<string>>--><!--Device-sharing-function getSharingIfaces(state: SharingIfaceState): Promise<Array<string>>-End-->
 

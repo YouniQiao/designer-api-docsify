@@ -412,6 +412,12 @@ Called when a frame is received.
 
 **Type:** (progress: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| progress | number | Yes |  |
+
 **Since:** 12
 
 **Model restriction:** This API can be used only in the stage model.
@@ -501,6 +507,12 @@ Called when a frame is received.
 Note: This API is supported since API version 6 and deprecated since API version 12. You are advised to use **onFrame** instead.
 
 **Type:** (progress: number) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| progress | number | Yes |  |
 
 **Since:** 6
 

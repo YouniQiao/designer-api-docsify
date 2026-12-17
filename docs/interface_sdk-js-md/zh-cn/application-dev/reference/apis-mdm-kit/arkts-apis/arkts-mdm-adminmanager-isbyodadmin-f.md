@@ -16,7 +16,7 @@ function isByodAdmin(admin: Want): boolean
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.START_PROVISIONING_MESSAGE
+**需要权限：** [ohos.permission.START_PROVISIONING_MESSAGE](../../../security/AccessToken/restricted-permissions.md#ohospermissionstart_provisioning_message)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

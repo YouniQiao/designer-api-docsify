@@ -16,7 +16,7 @@ Uninstalls an installed font file from the system font library by font name. Thi
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.UPDATE_FONT
+**Required permissions:** ohos.permission.UPDATE_FONT(only available for system applications)
 
 <!--Device-fontManager-function uninstallFont(fullName: string): Promise<int>--><!--Device-fontManager-function uninstallFont(fullName: string): Promise<int>-End-->
 

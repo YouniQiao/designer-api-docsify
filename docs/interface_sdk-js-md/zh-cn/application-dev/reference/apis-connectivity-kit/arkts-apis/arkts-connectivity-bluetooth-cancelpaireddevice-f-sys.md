@@ -22,7 +22,7 @@ function cancelPairedDevice(deviceId: string): boolean
 
 **替代接口：** [cancelPairedDevice](arkts-connectivity-bluetoothmanager-cancelpaireddevice-f-sys.md)
 
-**需要权限：** ohos.permission.DISCOVER_BLUETOOTH
+**需要权限：** [ohos.permission.DISCOVER_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissiondiscover_bluetooth)
 
 <!--Device-bluetooth-function cancelPairedDevice(deviceId: string): boolean--><!--Device-bluetooth-function cancelPairedDevice(deviceId: string): boolean-End-->
 

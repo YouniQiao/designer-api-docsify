@@ -14,12 +14,12 @@ function addCandidateConfig(config: WifiDeviceConfig): Promise<number>
 
 添加候选网络配置，使用Promise异步回调，使用前先开启Wi-Fi。
 
-- 通过传入[WifiDeviceConfig](arkts-connectivity-wifimanager-wifideviceconfig-i.md)对象，配置Wi-Fi网络的详细信息，如SSID、密码、安全类型等。  
+- 通过传入[WifiDeviceConfig](arkts-connectivity-wifimanager-wifideviceconfig-i.md)对象，配置Wi-Fi网络的详细信息，如SSID、密码、安全类型等。 
 - 返回一个Promise对象，解析后得到一个数字，表示配置的ID，用于区分和管理不同Wi-Fi配置。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.SET_WIFI_INFO
+**需要权限：** [ohos.permission.SET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_wifi_info)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 
@@ -44,7 +44,7 @@ function addCandidateConfig(config: WifiDeviceConfig): Promise<number>
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Invalid parameters. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. 3.Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Invalid parameters. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. 3.Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. |
 | [2501000](../errorcode-wifi.md#2501000-sta内部异常) | Operation failed. |
 
@@ -78,12 +78,12 @@ function addCandidateConfig(config: WifiDeviceConfig, callback: AsyncCallback<nu
 
 添加候选网络配置，使用callback异步回调。
 
-- 将指定的Wi-Fi设备配置添加为候选网络，添加后的网络在没有连接记录的情况下无法触发自动回连，可以通过[connectToCandidateConfig](arkts-connectivity-wifimanager-connecttocandidateconfig-f.md)或[connectToCandidateConfigWithUserAction](arkts-connectivity-wifimanager-connecttocandidateconfigwithuseraction-f.md)方法实现候选网络连接，页面确认连接成功后，可实现自动回连。  
+- 将指定的Wi-Fi设备配置添加为候选网络，添加后的网络在没有连接记录的情况下无法触发自动回连，可以通过[connectToCandidateConfig](arkts-connectivity-wifimanager-connecttocandidateconfig-f.md)或[connectToCandidateConfigWithUserAction](arkts-connectivity-wifimanager-connecttocandidateconfigwithuseraction-f.md)方法实现候选网络连接，页面确认连接成功后，可实现自动回连。 
 - 候选网络属于应用维度添加的网络配置，和系统网络配置是相互隔离的，在系统Wi-Fi页面不可见。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.SET_WIFI_INFO
+**需要权限：** [ohos.permission.SET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_wifi_info)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 
@@ -103,7 +103,7 @@ function addCandidateConfig(config: WifiDeviceConfig, callback: AsyncCallback<nu
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Invalid parameters. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. 3.Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Invalid parameters. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. 3.Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. |
 | [2501000](../errorcode-wifi.md#2501000-sta内部异常) | Operation failed. |
 

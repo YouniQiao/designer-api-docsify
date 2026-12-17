@@ -16,7 +16,7 @@ Obtains the applications that are allowed to access device notifications for the
 
 **Since:** 22
 
-**Required permissions:** ohos.permission.SUBSCRIBE_NOTIFICATION
+**Required permissions:** [ohos.permission.SUBSCRIBE_NOTIFICATION](../../../security/AccessToken/restricted-permissions.md#ohospermissionsubscribe_notification)
 
 <!--Device-notificationExtensionSubscription-function getUserGrantedEnabledBundles(): Promise<GrantedBundleInfo[]>--><!--Device-notificationExtensionSubscription-function getUserGrantedEnabledBundles(): Promise<GrantedBundleInfo[]>-End-->
 

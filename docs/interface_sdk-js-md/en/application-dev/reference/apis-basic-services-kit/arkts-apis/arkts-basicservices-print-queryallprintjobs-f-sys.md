@@ -20,7 +20,7 @@ Queries all print jobs. This API uses an asynchronous callback to return the res
 
 **Substitutes:** [queryPrintJobList](arkts-basicservices-print-queryprintjoblist-f-sys.md#queryprintjoblist-1)(callback: AsyncCallback&lt;Array&lt;PrintJob&gt;&gt;)
 
-**Required permissions:** ohos.permission.MANAGE_PRINT_JOB
+**Required permissions:** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job)
 
 <!--Device-print-function queryAllPrintJobs(callback: AsyncCallback<void>): void--><!--Device-print-function queryAllPrintJobs(callback: AsyncCallback<void>): void-End-->
 
@@ -56,7 +56,7 @@ Queries all print jobs. This API uses a promise to return the result.
 
 **Substitutes:** [queryPrintJobList](arkts-basicservices-print-queryprintjoblist-f-sys.md)()
 
-**Required permissions:** ohos.permission.MANAGE_PRINT_JOB
+**Required permissions:** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job)
 
 <!--Device-print-function queryAllPrintJobs(): Promise<void>--><!--Device-print-function queryAllPrintJobs(): Promise<void>-End-->
 

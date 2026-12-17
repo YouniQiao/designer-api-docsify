@@ -16,7 +16,7 @@ function onPreloadedUIExtensionAbilityLoaded(callback: PreloadedUIExtensionAbili
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.PRELOAD_UI_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.PRELOAD_UI_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpreload_ui_extension_ability)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

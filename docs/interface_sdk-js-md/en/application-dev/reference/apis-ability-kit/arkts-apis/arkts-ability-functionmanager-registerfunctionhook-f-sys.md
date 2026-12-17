@@ -16,7 +16,7 @@ Register a function hook for intercepting function invocation. Only one function
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.REGISTER_AGENT_HOOK
+**Required permissions:** ohos.permission.REGISTER_AGENT_HOOK(only available for system applications)
 
 **Model restriction:** This API can be used only in the stage model.
 

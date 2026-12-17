@@ -14,10 +14,10 @@ function setWindowPosition(list: Array<WindowPositionParams>): Promise<void>
 
 调整当前应用进程中一个或多个主窗口的z序。使用Promise异步回调。
 
-支持的调整方式如下：  
-- 将一个主窗口置于另一个主窗口下方。  
-- 将一个主窗口置于所有应用窗口的底部。  
-- 将一个主窗口置于所有应用窗口的顶部。  
+支持的调整方式如下： 
+- 将一个主窗口置于另一个主窗口下方。 
+- 将一个主窗口置于所有应用窗口的底部。 
+- 将一个主窗口置于所有应用窗口的顶部。 
 - 将一个主窗口切换为全局置顶状态或取消全局置顶状态。
 
 设置全局置顶状态需要ohos.permission.WINDOW_TOPMOST权限。
@@ -26,7 +26,7 @@ function setWindowPosition(list: Array<WindowPositionParams>): Promise<void>
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.WINDOW_TOPMOST
+**需要权限：** [ohos.permission.WINDOW_TOPMOST](../../../security/AccessToken/permissions-for-all.md#ohospermissionwindow_topmost)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -52,7 +52,7 @@ function setWindowPosition(list: Array<WindowPositionParams>): Promise<void>
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Failed to call the API due to limited device capabilities. |
-| [1300002](../errorcode-window.md#1300002-窗口状态异常) | This window state is abnormal. Possible cause:         1. The window to be adjusted cannot be found: not created, has been destroyed or not belong to current process;         2. The target main window specified by insertAfter cannot be found: not created or has been destroyed. |
+| [1300002](../errorcode-window.md#1300002-窗口状态异常) | This window state is abnormal. Possible cause:  1. The window to be adjusted cannot be found: not created, has been destroyed or not belong to current process;  2. The target main window specified by insertAfter cannot be found: not created or has been destroyed. |
 | [1300003](../errorcode-window.md#1300003-系统服务工作异常) | This window manager service works abnormally. |
 | [1300004](../errorcode-window.md#1300004-无权限操作) | Unauthorized operation. Possible cause: Invalid window type. Only main windows are supported. |
 | [1300008](../errorcode-window.md#1300008-显示设备异常) | The display device is abnormal. Possible cause: The window to be adjusted or the target main window specified by insertAfter is on a virtual screen. |

@@ -16,7 +16,7 @@ Specifies whether to enable the call waiting service. This API uses an asynchron
 
 **Since:** 7
 
-**Required permissions:** ohos.permission.SET_TELEPHONY_STATE
+**Required permissions:** [ohos.permission.SET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_telephony_state)
 
 <!--Device-call-function setCallWaiting(slotId: int, activate: boolean, callback: AsyncCallback<void>): void--><!--Device-call-function setCallWaiting(slotId: int, activate: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -38,7 +38,7 @@ Specifies whether to enable the call waiting service. This API uses an asynchron
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1.Mandatory parameters are left unspecified;         2. Incorrect parameters types; |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1.Mandatory parameters are left unspecified;  2. Incorrect parameters types; |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. |
 | [8300001](../errorcode-telephony.md#8300001-input-parameter-value-out-of-range) | Invalid parameter value. |
 | [8300002](../errorcode-telephony.md#8300002-service-connection-error) | Operation failed. Cannot connect to service. |
@@ -72,7 +72,7 @@ Specifies whether to enable the call waiting service. This API uses a promise to
 
 **Since:** 7
 
-**Required permissions:** ohos.permission.SET_TELEPHONY_STATE
+**Required permissions:** [ohos.permission.SET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_telephony_state)
 
 <!--Device-call-function setCallWaiting(slotId: int, activate: boolean): Promise<void>--><!--Device-call-function setCallWaiting(slotId: int, activate: boolean): Promise<void>-End-->
 
@@ -99,7 +99,7 @@ Specifies whether to enable the call waiting service. This API uses a promise to
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1.Mandatory parameters are left unspecified;         2. Incorrect parameters types; |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1.Mandatory parameters are left unspecified;  2. Incorrect parameters types; |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. |
 | [8300001](../errorcode-telephony.md#8300001-input-parameter-value-out-of-range) | Invalid parameter value. |
 | [8300002](../errorcode-telephony.md#8300002-service-connection-error) | Operation failed. Cannot connect to service. |

@@ -8,8 +8,8 @@ export declare struct InputMethodListDialog
 
 注意事项：
 
-- 前提条件：需先创建[CustomDialogController](../../apis-arkui/arkts-apis/arkts-arkui-customdialogcontroller-c.md)实例并关联InputMethodListDialog，再通过controller的open()方法打开弹  
-窗。  
+- 前提条件：需先创建[CustomDialogController](../../apis-arkui/arkts-apis/arkts-arkui-customdialogcontroller-c.md)实例并关联InputMethodListDialog，再通过controller的open()方法打开弹 
+窗。 
 - 本组件不支持通用属性和通用事件。
 
 **起始版本：** 11

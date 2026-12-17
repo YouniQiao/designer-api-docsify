@@ -4,7 +4,7 @@
 export enum PanelFlag
 ```
 
-Enumerates the input method panel state types. Defines the display form of a panel and determines whether the panel is in fixed, floating, or candidate state. <br> <br>  
+Enumerates the input method panel state types. Defines the display form of a panel and determines whether the panel is in fixed, floating, or candidate state. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > This enumeration applies only to **SOFT_KEYBOARD** panels. Setting **PanelFlag** for a **STATUS_BAR** panel takes <br>

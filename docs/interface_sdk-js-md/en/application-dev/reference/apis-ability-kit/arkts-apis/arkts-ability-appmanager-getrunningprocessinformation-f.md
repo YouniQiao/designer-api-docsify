@@ -24,7 +24,7 @@ Obtain information about application running processes. Use Promise asynchronous
 
 **Required permissions:** 
 - API version 11 and later: N/A
-- API versions 9 to 10: ohos.permission.GET_RUNNING_INFO
+- API versions 9 to 10: [ohos.permission.GET_RUNNING_INFO](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_running_info)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -76,7 +76,7 @@ Obtain information about application running processes. Use callback asynchronou
 
 **Required permissions:** 
 - API version 11 and later: N/A
-- API versions 9 to 10: ohos.permission.GET_RUNNING_INFO
+- API versions 9 to 10: [ohos.permission.GET_RUNNING_INFO](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_running_info)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -94,7 +94,7 @@ Obtain information about application running processes. Use callback asynchronou
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000050](../errorcode-ability.md#16000050-internal-error) | Internal error. |
 
 **Examples**

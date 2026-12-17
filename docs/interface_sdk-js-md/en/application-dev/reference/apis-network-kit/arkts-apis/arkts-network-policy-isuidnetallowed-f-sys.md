@@ -16,7 +16,7 @@ Checks whether the application specified by a given UID can access a metered or 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_NET_STRATEGY
+**Required permissions:** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function isUidNetAllowed(uid: int, isMetered: boolean, callback: AsyncCallback<boolean>): void--><!--Device-policy-function isUidNetAllowed(uid: int, isMetered: boolean, callback: AsyncCallback<boolean>): void-End-->
 
@@ -68,7 +68,7 @@ Checks whether the corresponding UID can access the metered or non-metered netwo
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_NET_STRATEGY
+**Required permissions:** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function isUidNetAllowed(uid: int, isMetered: boolean): Promise<boolean>--><!--Device-policy-function isUidNetAllowed(uid: int, isMetered: boolean): Promise<boolean>-End-->
 
@@ -129,7 +129,7 @@ Obtains whether the network of the specified iface can be accessed by the corres
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_NET_STRATEGY
+**Required permissions:** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function isUidNetAllowed(uid: int, iface: string, callback: AsyncCallback<boolean>): void--><!--Device-policy-function isUidNetAllowed(uid: int, iface: string, callback: AsyncCallback<boolean>): void-End-->
 
@@ -181,7 +181,7 @@ Obtains whether the network of the specified iface can be accessed by the corres
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_NET_STRATEGY
+**Required permissions:** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function isUidNetAllowed(uid: int, iface: string): Promise<boolean>--><!--Device-policy-function isUidNetAllowed(uid: int, iface: string): Promise<boolean>-End-->
 

@@ -18,7 +18,7 @@ API版本26.1.0及以上，第三方应用调用本接口时，删除配对前�
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.ACCESS_BLUETOOTH
+**需要权限：** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -74,7 +74,7 @@ API版本26.1.0及以上，第三方应用调用本接口时，删除配对前�
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.ACCESS_BLUETOOTH
+**需要权限：** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

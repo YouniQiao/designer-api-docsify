@@ -16,7 +16,7 @@ Queries the lockout state of the specified authentication type. This API uses a 
 
 **Since:** 22
 
-**Required permissions:** ohos.permission.ACCESS_BIOMETRIC
+**Required permissions:** [ohos.permission.ACCESS_BIOMETRIC](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_biometric)
 
 **Atomic service API:** This API can be used in atomic services since API version 22.
 

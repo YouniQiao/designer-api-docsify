@@ -20,7 +20,7 @@ function getPermissionManagedState(
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_USER_GRANT_PERMISSION
+**需要权限：** [ohos.permission.ENTERPRISE_MANAGE_USER_GRANT_PERMISSION](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_user_grant_permission)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

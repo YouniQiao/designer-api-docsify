@@ -8,9 +8,9 @@ The **@ohos.InputMethodSubtype** module provides data definitions for input meth
 2. Input method app side (`@ohos.inputMethodEngine` module): Listens for subtype switch events through `InputMethodAbility.on('setSubtype')`.
 The callback parameter is an `InputMethodSubtype` object, based on which the keyboard layout and language can be adjusted. <br> <br>Core open capabilities of this module are provided by the key interface below: <br>
 
-| Name | Description |  
-|---|---|  
-| InputMethodSubtype | Interface for input method subtype properties, which describes a specific language or mode form of an input method.Mandatory properties: `name` (app bundle name), `id` (subtype ID), `locale` (locale), `language` (language). Optional properties: `label` (label), `labelId` (label resource ID), `mode` (uppercase/lowercase mode), `icon` (icon), `iconId` (icon ID), and `extra` (extra information). | <br> <br>This module is a pure data definition module. As subtype description data, `InputMethodSubtype` must be used together with APIs from other modules. Typical usage combinations: query and switch subtypes via `@ohos.inputMethod` module using `InputMethodSetting`; listen for subtype switch events via `InputMethodAbility` in the `@ohos.inputMethodEngine` module. <br> <br>  
+| Name | Description | 
+|---|---| 
+| InputMethodSubtype | Interface for input method subtype properties, which describes a specific language or mode form of an input method.Mandatory properties: `name` (app bundle name), `id` (subtype ID), `locale` (locale), `language` (language). Optional properties: `label` (label), `labelId` (label resource ID), `mode` (uppercase/lowercase mode), `icon` (icon), `iconId` (icon ID), and `extra` (extra information). | <br> <br>This module is a pure data definition module. As subtype description data, `InputMethodSubtype` must be used together with APIs from other modules. Typical usage combinations: query and switch subtypes via `@ohos.inputMethod` module using `InputMethodSetting`; listen for subtype switch events via `InputMethodAbility` in the `@ohos.inputMethodEngine` module. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > `InputMethodSubtype` objects are created and returned by the system framework. You obtain these objects through <br>

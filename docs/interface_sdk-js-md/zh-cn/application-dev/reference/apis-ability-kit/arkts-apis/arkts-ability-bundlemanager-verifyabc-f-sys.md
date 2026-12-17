@@ -16,7 +16,7 @@ function verifyAbc(abcPaths: Array<string>, deleteOriginalFiles: boolean, callba
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.RUN_DYN_CODE
+**需要权限：** [ohos.permission.RUN_DYN_CODE](../../../security/AccessToken/permissions-for-all.md#ohospermissionrun_dyn_code)
 
 <!--Device-bundleManager-function verifyAbc(abcPaths: Array<string>, deleteOriginalFiles: boolean, callback: AsyncCallback<void>): void--><!--Device-bundleManager-function verifyAbc(abcPaths: Array<string>, deleteOriginalFiles: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -78,7 +78,7 @@ function verifyAbc(abcPaths: Array<string>, deleteOriginalFiles: boolean): Promi
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.RUN_DYN_CODE
+**需要权限：** [ohos.permission.RUN_DYN_CODE](../../../security/AccessToken/permissions-for-all.md#ohospermissionrun_dyn_code)
 
 <!--Device-bundleManager-function verifyAbc(abcPaths: Array<string>, deleteOriginalFiles: boolean): Promise<void>--><!--Device-bundleManager-function verifyAbc(abcPaths: Array<string>, deleteOriginalFiles: boolean): Promise<void>-End-->
 

@@ -24,7 +24,7 @@ Creates a normal system account. A maximum of two normal system accounts ([osAcc
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_LOCAL_ACCOUNTS
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_local_accounts)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -55,7 +55,7 @@ Creates a normal system account. A maximum of two normal system accounts ([osAcc
 | [9201003](../errorcode-enterpriseDeviceManager.md#9201003-failed-to-add-an-account) | Failed to add an OS account. |
 | [9201040](../errorcode-enterpriseDeviceManager.md#9201040-system-account-count-has-reached-the-upper-limit) | The number of accounts reaches the upper limit. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [204](../../errorcode-universal.md#204-access-denied-by-user-access-control-policy) | Access denied due to user access control policy. Possible causes:         1. The operation is restricted by the OS-account constraint.         2. The required privilege for the operation has not been granted. |
+| [204](../../errorcode-universal.md#204-access-denied-by-user-access-control-policy) | Access denied due to user access control policy. Possible causes:  1. The operation is restricted by the OS-account constraint.  2. The required privilege for the operation has not been granted. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Failed to call the API due to limited device capabilities. |
 
 **Examples**

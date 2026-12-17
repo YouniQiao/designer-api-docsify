@@ -16,7 +16,7 @@ function copy(logType: string, logName: string, dest: string): Promise<void>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_HIVIEW_SYSTEM
+**需要权限：** [ohos.permission.READ_HIVIEW_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionread_hiview_system)
 
 <!--Device-logLibrary-function copy(logType: string, logName: string, dest: string): Promise<void>--><!--Device-logLibrary-function copy(logType: string, logName: string, dest: string): Promise<void>-End-->
 
@@ -86,7 +86,7 @@ function copy(logType: string, logName: string, dest: string, callback: AsyncCal
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_HIVIEW_SYSTEM
+**需要权限：** [ohos.permission.READ_HIVIEW_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionread_hiview_system)
 
 <!--Device-logLibrary-function copy(logType: string, logName: string, dest: string, callback: AsyncCallback<void>): void--><!--Device-logLibrary-function copy(logType: string, logName: string, dest: string, callback: AsyncCallback<void>): void-End-->
 

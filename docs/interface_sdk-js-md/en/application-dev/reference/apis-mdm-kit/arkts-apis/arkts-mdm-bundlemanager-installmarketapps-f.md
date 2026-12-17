@@ -24,7 +24,7 @@ Downloads and installs an application from AppGallery.
 
 **Since:** 22
 
-**Required permissions:** ohos.permission.ENTERPRISE_INSTALL_BUNDLE
+**Required permissions:** [ohos.permission.ENTERPRISE_INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_install_bundle)
 
 **Model restriction:** This API can be used only in the stage model.
 

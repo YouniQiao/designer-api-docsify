@@ -20,7 +20,7 @@ function clearAllMissions(callback: AsyncCallback<void>): void
 
 **替代接口：** [clearAllMissions](arkts-ability-missionmanager-clearallmissions-f-sys.md)
 
-**需要权限：** ohos.permission.MANAGE_MISSIONS
+**需要权限：** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function clearAllMissions(callback: AsyncCallback<void>): void--><!--Device-missionManager-function clearAllMissions(callback: AsyncCallback<void>): void-End-->
 
@@ -73,7 +73,7 @@ function clearAllMissions(): Promise<void>
 
 **替代接口：** [clearAllMissions](arkts-ability-missionmanager-clearallmissions-f-sys.md)
 
-**需要权限：** ohos.permission.MANAGE_MISSIONS
+**需要权限：** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function clearAllMissions(): Promise<void>--><!--Device-missionManager-function clearAllMissions(): Promise<void>-End-->
 

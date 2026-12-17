@@ -84,7 +84,7 @@ Sets the font color of the **SymbolGlyph** component.
 fontColor(value: Array<ResourceColor | ColorMetrics> | undefined)
 ```
 
-Sets the font color of the **SymbolGlyph** component. Compared with the [fontColor](#fontcolor) API, this API supports passing in a parameter of the ColorMetrics type.
+Sets the font color of the **SymbolGlyph** component. Compared with the [fontColor](#fontcolor) API, this API supports passing in a parameter of the [ColorMetrics](../arkts-apis/arkts-arkui-graphics-colormetrics-c.md) type.
 
 > **NOTE:** 
 > 

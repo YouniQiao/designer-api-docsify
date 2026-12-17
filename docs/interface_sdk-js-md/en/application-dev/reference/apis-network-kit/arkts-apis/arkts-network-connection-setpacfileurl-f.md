@@ -24,7 +24,7 @@ Sets the URL of the Proxy Auto-Configuration Script (PAC) and enables the PAC pr
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.SET_PAC_URL
+**Required permissions:** [ohos.permission.SET_PAC_URL](../../../security/AccessToken/restricted-permissions.md#ohospermissionset_pac_url)
 
 <!--Device-connection-function setPacFileUrl(pacFileUrl: string): void--><!--Device-connection-function setPacFileUrl(pacFileUrl: string): void-End-->
 

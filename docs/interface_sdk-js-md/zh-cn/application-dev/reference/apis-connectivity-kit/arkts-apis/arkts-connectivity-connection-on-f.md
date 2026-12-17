@@ -18,7 +18,7 @@ function on(type: 'bluetoothDeviceFind', callback: Callback<Array<string>>): voi
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_BLUETOOTH
+**需要权限：** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -71,7 +71,7 @@ function on(type: 'discoveryResult', callback: Callback<Array<DiscoveryResult>>)
 **起始版本：** 18
 
 **需要权限：** 
-- API版本18+：ohos.permission.ACCESS_BLUETOOTH
+- API版本18+：[ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 - API版本12-17：N/A
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -120,7 +120,7 @@ function on(type: 'bondStateChange', callback: Callback<BondStateParam>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_BLUETOOTH
+**需要权限：** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -168,7 +168,7 @@ function on(type: 'pinRequired', callback: Callback<PinRequiredParam>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_BLUETOOTH
+**需要权限：** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -216,7 +216,7 @@ function on(type: 'batteryChange', callback: Callback<BatteryInfo>): void
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.ACCESS_BLUETOOTH
+**需要权限：** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

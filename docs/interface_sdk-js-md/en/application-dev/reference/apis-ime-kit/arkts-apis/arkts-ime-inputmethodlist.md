@@ -56,6 +56,12 @@ The **@ohos.inputMethodList** module is a UI control module oriented to system a
  <br>
  <br>
 
+## Modules to Import
+
+```TypeScript
+import { InputMethodListDialog, PatternOptions, Pattern } from '@kit.IMEKit';
+```
+
 ## Attributes
 
 <br><br>The [universal attributes](../../apis-arkui/arkts-components/arkts-arkui-common-comp-commonmethod-c.md) are not supported.<br><br>
@@ -63,12 +69,6 @@ The **@ohos.inputMethodList** module is a UI control module oriented to system a
 ## Events
 
 <br><br>The [universal events](../../apis-arkui/arkts-components/arkts-arkui-common-comp-commonmethod-c.md) are not supported.
-
-## Modules to Import
-
-```TypeScript
-import { InputMethodListDialog, PatternOptions, Pattern } from '@kit.IMEKit';
-```
 
 ## Summary
 

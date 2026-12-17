@@ -18,7 +18,7 @@ function setTextUndefinedGlyphDisplay(noGlyphShow: TextUndefinedGlyphDisplay): v
 
 此配置会影响显示字体中未定义字符的方式：
 
-- 默认使用字体的.notdef字形设计。  
+- 默认使用字体的.notdef字形设计。 
 - 开启后，缺失字形的字符将以豆腐块形式显示。
 
 **起始版本：** 20

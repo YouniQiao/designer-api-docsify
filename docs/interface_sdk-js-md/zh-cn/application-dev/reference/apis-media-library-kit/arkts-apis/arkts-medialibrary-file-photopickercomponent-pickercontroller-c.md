@@ -104,7 +104,7 @@ enterSearchPage(): Promise<void>
 
 **说明：** 
 - 图片选择器组件已完成初始化，即[onPickerControllerReady](arkts-medialibrary-file-photopickercomponent-photopickercomponent-s.md#onpickercontrollerready)
-回调已被触发。  
+回调已被触发。 
 - 图片选择器组件选项isSearchSupported设置为false，即搜索框由应用自绘。
 
 调用成功后，图片选择器组件进入搜索状态并显示搜索推荐页面，同时触发[onPickerStateChanged](arkts-medialibrary-file-photopickercomponent-photopickercomponent-s.md#onpickerstatechanged)回调，参数为[PickerState.SEARCH](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#search)。
@@ -129,7 +129,7 @@ enterSearchPage(): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [23800202](../errorcode-medialibrary.md#23800202-非法场景调用错误) | Invalid call context. Possible causes:<br>         1. The picker is not ready (onPickerControllerReady has not been invoked).<br>         2. The search UI is rendered by the picker itself (that is, `isSearchSupported` is set to `true`).<br>         3. The picker is in the photo browsing view. |
+| [23800202](../errorcode-medialibrary.md#23800202-非法场景调用错误) | Invalid call context. Possible causes:<br>  1. The picker is not ready (onPickerControllerReady has not been invoked).<br>  2. The search UI is rendered by the picker itself (that is, `isSearchSupported` is set to `true`).<br>  3. The picker is in the photo browsing view. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
 
 ## exitPhotoBrowser
@@ -320,7 +320,7 @@ search(searchInfo: SearchInfo): Promise<void>
 
 **说明：** 
 - 图片选择器组件当前处于搜索状态，即[PickerState.SEARCH](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#search)。
-若图片选择器组件处于默认状态，需先调用[enterSearchPage](#entersearchpage)进入搜索状态。  
+若图片选择器组件处于默认状态，需先调用[enterSearchPage](#entersearchpage)进入搜索状态。 
 - 搜索信息[searchInfo](arkts-medialibrary-file-photopickercomponent-searchinfo-c.md)不为空。
 
 **起始版本：** 26.1.0
@@ -434,8 +434,8 @@ setMovingPhotoState(movingPhotoState: photoAccessHelper.MovingPhotoBadgeStateTyp
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [23800151](../errorcode-medialibrary.md#23800151-场景参数校验不通过) | Scene parameters validate failed, possible causes:         1. An invalid enumeration value was passed. Only MOVING_PHOTO_ENABLED and MOVING_PHOTO_DISABLED are supported for configuration. |
-| [23800202](../errorcode-medialibrary.md#23800202-非法场景调用错误) | Invalid call context. Possible causes:         1. The API is called outside the photo browsing scenario.         2. The API is called when isMovingPhotoBadgeShown is already set to true. |
+| [23800151](../errorcode-medialibrary.md#23800151-场景参数校验不通过) | Scene parameters validate failed, possible causes:  1. An invalid enumeration value was passed. Only MOVING_PHOTO_ENABLED and MOVING_PHOTO_DISABLED are supported for configuration. |
+| [23800202](../errorcode-medialibrary.md#23800202-非法场景调用错误) | Invalid call context. Possible causes:  1. The API is called outside the photo browsing scenario.  2. The API is called when isMovingPhotoBadgeShown is already set to true. |
 
 ## setPhotoBrowserItem
 

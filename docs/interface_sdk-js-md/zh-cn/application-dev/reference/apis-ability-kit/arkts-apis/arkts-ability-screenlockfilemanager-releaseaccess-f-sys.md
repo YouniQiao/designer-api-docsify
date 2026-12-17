@@ -14,11 +14,11 @@ function releaseAccess(dataType: DataType): ReleaseStatus
 
 以同步方法释放锁屏下指定类型敏感数据访问权限。释放成功后，敏感数据密钥的引用计数减少，当引用计数归零时，密钥可以在锁屏达到系统配置的时长阈值后被销毁。
 
-调用此接口前，请确保应用已开启锁屏下敏感数据保护功能，并且先调用[acquireAccess](arkts-ability-screenlockfilemanager-acquireaccess-f-sys.md#acquireaccess-2)接口成功申请权限后才能使用。
+调用此接口前，请确保应用已开启锁屏下敏感数据保护功能，并且先调用[acquireAccess](arkts-ability-screenlockfilemanager-acquireaccess-f-sys.md#acquireaccess-1)接口成功申请权限后才能使用。
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.ACCESS_SCREEN_LOCK_MEDIA_DATA or ohos.permission.ACCESS_SCREEN_LOCK_ALL_DATA
+**需要权限：** [ohos.permission.ACCESS_SCREEN_LOCK_MEDIA_DATA](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_screen_lock_media_data) or [ohos.permission.ACCESS_SCREEN_LOCK_ALL_DATA](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_screen_lock_all_data)
 
 <!--Device-screenLockFileManager-function releaseAccess(dataType: DataType): ReleaseStatus--><!--Device-screenLockFileManager-function releaseAccess(dataType: DataType): ReleaseStatus-End-->
 

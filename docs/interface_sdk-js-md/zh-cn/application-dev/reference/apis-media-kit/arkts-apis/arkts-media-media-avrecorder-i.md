@@ -31,7 +31,7 @@ import { media } from '@kit.MediaKit';
 addWatermark(watermark: image.PixelMap, config: WatermarkConfiguration): Promise<number>
 ```
 
-添加自定义水印图像到录制视频中。适用于需要在录制视频中嵌入品牌标识、版权信息或时间戳等水印的场景。使用Promise异步回调。<br>  
+添加自定义水印图像到录制视频中。适用于需要在录制视频中嵌入品牌标识、版权信息或时间戳等水印的场景。使用Promise异步回调。<br> 
 > **说明：** 
 > - 应用最多可添加5个水印。
 > - 必须在[prepare](#prepare-2)之前调用。
@@ -937,7 +937,7 @@ prepare(config: AVRecorderConfig, callback: AsyncCallback<void>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MICROPHONE
+**需要权限：** [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 <!--Device-AVRecorder-prepare(config: AVRecorderConfig, callback: AsyncCallback<void>): void--><!--Device-AVRecorder-prepare(config: AVRecorderConfig, callback: AsyncCallback<void>): void-End-->
 
@@ -1008,7 +1008,7 @@ prepare(config: AVRecorderConfig): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MICROPHONE
+**需要权限：** [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 

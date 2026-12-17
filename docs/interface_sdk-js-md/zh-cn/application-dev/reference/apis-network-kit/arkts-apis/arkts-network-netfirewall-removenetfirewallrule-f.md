@@ -16,7 +16,7 @@ function removeNetFirewallRule(userId: number, ruleId: number): Promise<void>
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.MANAGE_NET_FIREWALL
+**需要权限：** [ohos.permission.MANAGE_NET_FIREWALL](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_net_firewall)
 
 <!--Device-netFirewall-function removeNetFirewallRule(userId: int, ruleId: int): Promise<void>--><!--Device-netFirewall-function removeNetFirewallRule(userId: int, ruleId: int): Promise<void>-End-->
 

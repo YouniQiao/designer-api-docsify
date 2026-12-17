@@ -336,8 +336,8 @@ Configuration of the close icon, including accessibility configuration. Set this
 
 Default values:
 
-- Default size: When **size** is **ChipV2Size.SMALL**, the default value is `$r('sys.float.chip_small_font_size')`.  
-In other cases, the default value is `$r('sys.float.chip_normal_font_size')`.  
+- Default size: When **size** is **ChipV2Size.SMALL**, the default value is `$r('sys.float.chip_small_font_size')`. 
+In other cases, the default value is `$r('sys.float.chip_normal_font_size')`. 
 - Default accessibility: No accessibility description.
 
 **fontSize** does not support percentage setting. If an invalid value is passed, the default value will be used.
@@ -424,9 +424,9 @@ The priority of this **fontSize** is lower than that of the **fontSize** attribu
 
 Default values:
 
-- When **size** is **ChipV2Size.SMALL**, the default text value is `$r('sys.float.chip_small_font_size')`, and the  
-default icon value is `$r('sys.float.chip_small_icon_size')`.  
-- In other cases, the default text value is `$r('sys.float.chip_normal_font_size')`, and the default icon value is  
+- When **size** is **ChipV2Size.SMALL**, the default text value is `$r('sys.float.chip_small_font_size')`, and the 
+default icon value is `$r('sys.float.chip_small_icon_size')`. 
+- In other cases, the default text value is `$r('sys.float.chip_normal_font_size')`, and the default icon value is 
 `$r('sys.float.chip_normal_icon_size')`.
 
 Unit: fp
@@ -591,13 +591,13 @@ Padding of the **ChipV2** component.
 
 Default values:
 
-- When **size** is **ChipV2Size.SMALL** and **activated** is **true**, the default value is:  
-`{ start: LengthMetrics.resource('sys.float.chip_activated_small_text_padding'), end: LengthMetrics.resource('sys.float.chip_activated_small_text_padding'), top: LengthMetrics.vp(4), bottom: LengthMetrics.vp(4)}`.  
-- When **size** is **ChipV2Size.SMALL** and **activated** is **false**, the default value is:  
-`{ start: LengthMetrics.resource('sys.float.chip_small_text_padding'), end: LengthMetrics.resource('sys.float.chip_small_text_padding'), top: LengthMetrics.vp(4), bottom: LengthMetrics.vp(4)}`.  
-- When **size** is not **ChipV2Size.SMALL** and **activated** is **true**, the default value is:  
-`{ start: LengthMetrics.resource('sys.float.chip_activated_normal_text_padding'), end: LengthMetrics.resource('sys.float.chip_activated_normal_text_padding'), top: LengthMetrics.vp(4), bottom: LengthMetrics.vp(4)}`.  
-- When **size** is not **ChipV2Size.SMALL** and **activated** is **false**, the default value is:  
+- When **size** is **ChipV2Size.SMALL** and **activated** is **true**, the default value is: 
+`{ start: LengthMetrics.resource('sys.float.chip_activated_small_text_padding'), end: LengthMetrics.resource('sys.float.chip_activated_small_text_padding'), top: LengthMetrics.vp(4), bottom: LengthMetrics.vp(4)}`. 
+- When **size** is **ChipV2Size.SMALL** and **activated** is **false**, the default value is: 
+`{ start: LengthMetrics.resource('sys.float.chip_small_text_padding'), end: LengthMetrics.resource('sys.float.chip_small_text_padding'), top: LengthMetrics.vp(4), bottom: LengthMetrics.vp(4)}`. 
+- When **size** is not **ChipV2Size.SMALL** and **activated** is **true**, the default value is: 
+`{ start: LengthMetrics.resource('sys.float.chip_activated_normal_text_padding'), end: LengthMetrics.resource('sys.float.chip_activated_normal_text_padding'), top: LengthMetrics.vp(4), bottom: LengthMetrics.vp(4)}`. 
+- When **size** is not **ChipV2Size.SMALL** and **activated** is **false**, the default value is: 
 `{ start: LengthMetrics.resource('sys.float.chip_normal_text_padding'), end: LengthMetrics.resource('sys.float.chip_normal_text_padding'), top: LengthMetrics.vp(4), bottom: LengthMetrics.vp(4)}`.
 
 If the value is **undefined**, the default value is used.

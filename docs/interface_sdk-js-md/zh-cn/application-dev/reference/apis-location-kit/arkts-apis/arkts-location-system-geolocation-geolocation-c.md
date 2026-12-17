@@ -34,7 +34,7 @@ static getLocation(options?: GetLocationOption): void
 
 **替代接口：** [getCurrentLocation](arkts-location-geolocationmanager-getcurrentlocation-f.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 
@@ -110,7 +110,7 @@ static subscribe(options: SubscribeLocationOption): void
 
 **替代接口：** locationChange
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 
@@ -138,7 +138,7 @@ static unsubscribe(): void
 
 **替代接口：** locationChange
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 

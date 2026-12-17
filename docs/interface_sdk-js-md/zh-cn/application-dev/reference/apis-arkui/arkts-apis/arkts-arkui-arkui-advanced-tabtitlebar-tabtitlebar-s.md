@@ -20,6 +20,12 @@ TabTitleBar是页签型标题栏组件，支持页签列表与关联内容的联
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
+## 导入模块
+
+```TypeScript
+import { TabTitleBar, TabTitleBarMenuItem, TabTitleBarTabItem } from '@kit.ArkUI';
+```
+
 ## 子组件
 
 无
@@ -27,12 +33,6 @@ TabTitleBar是页签型标题栏组件，支持页签列表与关联内容的联
 ## TabTitleBarAttribute
 
 不支持[通用事件](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md)。
-
-## 导入模块
-
-```TypeScript
-import { TabTitleBar, TabTitleBarMenuItem, TabTitleBarTabItem } from '@kit.ArkUI';
-```
 
 ## menuItems
 

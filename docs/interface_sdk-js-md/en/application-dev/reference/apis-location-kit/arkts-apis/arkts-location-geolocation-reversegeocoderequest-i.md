@@ -12,7 +12,7 @@ Configuring parameters in reverse geocode requests
 
 **Substitutes:** [ReverseGeoCodeRequest](arkts-location-geolocationmanager-reversegeocoderequest-i.md)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-export interface ReverseGeoCodeRequest--><!--Device-geolocation-export interface ReverseGeoCodeRequest-End-->
 

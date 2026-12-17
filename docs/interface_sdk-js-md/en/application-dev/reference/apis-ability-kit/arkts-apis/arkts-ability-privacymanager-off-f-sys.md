@@ -24,7 +24,7 @@ When unsubscribing, if no callback function is passed in, all callback functions
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.PERMISSION_USED_STATS
+**Required permissions:** [ohos.permission.PERMISSION_USED_STATS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpermission_used_stats)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 

@@ -67,7 +67,7 @@ Restore all volume settings to factory defaults. Use Promise asynchronous callba
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.MANAGE_AUDIO_CONFIG
+**Required permissions:** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -101,7 +101,7 @@ Interface for forcibly setting the volume type by pressing the volume key.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.MODIFY_AUDIO_SETTINGS
+**Required permissions:** [ohos.permission.MODIFY_AUDIO_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmodify_audio_settings)
 
 <!--Device-AudioVolumeManager-forceVolumeKeyControlType(volumeType: AudioVolumeType, duration: int): void--><!--Device-AudioVolumeManager-forceVolumeKeyControlType(volumeType: AudioVolumeType, duration: int): void-End-->
 
@@ -188,7 +188,7 @@ Get the volume for specified app with range from 0 to 100. Applications with sam
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.MANAGE_AUDIO_CONFIG
+**Required permissions:** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 <!--Device-AudioVolumeManager-getAppVolumePercentageForUid(uid: int): Promise<int>--><!--Device-AudioVolumeManager-getAppVolumePercentageForUid(uid: int): Promise<int>-End-->
 
@@ -748,7 +748,7 @@ Checks whether the app volume is muted. If there are multiple callers setting mu
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.MANAGE_AUDIO_CONFIG
+**Required permissions:** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 <!--Device-AudioVolumeManager-isAppVolumeMutedForUid(uid: int, owned: boolean): Promise<boolean>--><!--Device-AudioVolumeManager-isAppVolumeMutedForUid(uid: int, owned: boolean): Promise<boolean>-End-->
 
@@ -835,7 +835,7 @@ Unsubscribes to the app volume change events..
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.MANAGE_AUDIO_CONFIG
+**Required permissions:** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 <!--Device-AudioVolumeManager-off(type: 'appVolumeChangeForUid', callback?: Callback<VolumeEvent>): void--><!--Device-AudioVolumeManager-off(type: 'appVolumeChangeForUid', callback?: Callback<VolumeEvent>): void-End-->
 
@@ -1100,7 +1100,7 @@ Listens for specified app volume change events. The app volume may changed by [s
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.MANAGE_AUDIO_CONFIG
+**Required permissions:** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 <!--Device-AudioVolumeManager-on(type: 'appVolumeChangeForUid', uid: int, callback: Callback<VolumeEvent>): void--><!--Device-AudioVolumeManager-on(type: 'appVolumeChangeForUid', uid: int, callback: Callback<VolumeEvent>): void-End-->
 
@@ -1337,7 +1337,7 @@ Change mute state of specified application volume. If there are multiple callers
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.MANAGE_AUDIO_CONFIG
+**Required permissions:** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 <!--Device-AudioVolumeManager-setAppVolumeMutedForUid(uid: int, muted: boolean): Promise<void>--><!--Device-AudioVolumeManager-setAppVolumeMutedForUid(uid: int, muted: boolean): Promise<void>-End-->
 
@@ -1390,7 +1390,7 @@ Sets the volume for specified app with range from 0 to 100. Applications with sa
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.MANAGE_AUDIO_CONFIG
+**Required permissions:** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 <!--Device-AudioVolumeManager-setAppVolumePercentageForUid(uid: int, volume: int): Promise<void>--><!--Device-AudioVolumeManager-setAppVolumePercentageForUid(uid: int, volume: int): Promise<void>-End-->
 
@@ -1444,7 +1444,7 @@ Sets the volume for specific uid application. This method uses a promise to retu
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**Required permissions:** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeManager-setSystemVolumeByUid(volumeType: AudioVolumeType, volume: int, callingUid: int): Promise<void>--><!--Device-AudioVolumeManager-setSystemVolumeByUid(volumeType: AudioVolumeType, volume: int, callingUid: int): Promise<void>-End-->
 
@@ -1485,7 +1485,7 @@ Sets the system volume percentage, using an integer ranging from minimum system 
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.MANAGE_AUDIO_CONFIG
+**Required permissions:** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 <!--Device-AudioVolumeManager-setSystemVolumePercentage(volumeType: AudioVolumeType, percentage: int): Promise<void>--><!--Device-AudioVolumeManager-setSystemVolumePercentage(volumeType: AudioVolumeType, percentage: int): Promise<void>-End-->
 
@@ -1536,7 +1536,7 @@ Sets the mute state for the VoIP audio capture stream of a specified application
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.MUTE_VOIP_CAPTURE
+**Required permissions:** [ohos.permission.MUTE_VOIP_CAPTURE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmute_voip_capture)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -1579,7 +1579,7 @@ Sets the mute state for the VoIP audio renderer stream of a specified applicatio
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.MUTE_VOIP_PLAYBACK
+**Required permissions:** [ohos.permission.MUTE_VOIP_PLAYBACK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmute_voip_playback)
 
 **Model restriction:** This API can be used only in the stage model.
 

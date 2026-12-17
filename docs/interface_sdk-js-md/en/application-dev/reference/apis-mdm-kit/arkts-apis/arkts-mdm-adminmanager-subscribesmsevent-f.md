@@ -16,7 +16,7 @@ Subscribe to SMS listening events.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_RECEIVE_SMS
+**Required permissions:** [ohos.permission.ENTERPRISE_RECEIVE_SMS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_receive_sms)
 
 **Model restriction:** This API can be used only in the stage model.
 

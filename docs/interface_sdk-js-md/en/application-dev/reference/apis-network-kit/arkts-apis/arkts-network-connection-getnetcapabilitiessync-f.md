@@ -16,7 +16,7 @@ Obtains the network capability information of the data network specified by **Ne
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.GET_NETWORK_INFO
+**Required permissions:** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 

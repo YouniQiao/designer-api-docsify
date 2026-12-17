@@ -20,7 +20,7 @@ Sets whether to enable the notification badge for a specified application. This 
 
 **Substitutes:** [displayBadge](arkts-notification-notificationmanager-displaybadge-f-sys.md#displaybadge-1)(bundle: BundleOption, enable: boolean, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function displayBadge(bundle: BundleOption, enable: boolean, callback: AsyncCallback<void>): void--><!--Device-notification-function displayBadge(bundle: BundleOption, enable: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -72,7 +72,7 @@ Sets whether to enable the notification badge for a specified application. This 
 
 **Substitutes:** [displayBadge](arkts-notification-notificationmanager-displaybadge-f-sys.md#displaybadge-2)(bundle: BundleOption, enable: boolean)
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function displayBadge(bundle: BundleOption, enable: boolean): Promise<void>--><!--Device-notification-function displayBadge(bundle: BundleOption, enable: boolean): Promise<void>-End-->
 

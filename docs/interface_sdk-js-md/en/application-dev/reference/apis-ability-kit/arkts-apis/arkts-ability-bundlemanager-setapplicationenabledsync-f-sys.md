@@ -16,7 +16,7 @@ Enables or disables an application. This API returns the result synchronously.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CHANGE_ABILITY_ENABLED_STATE
+**Required permissions:** [ohos.permission.CHANGE_ABILITY_ENABLED_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionchange_ability_enabled_state)
 
 <!--Device-bundleManager-function setApplicationEnabledSync(bundleName: string, isEnabled: boolean): void--><!--Device-bundleManager-function setApplicationEnabledSync(bundleName: string, isEnabled: boolean): void-End-->
 
@@ -72,7 +72,7 @@ Sets the enabled or disabled state of a specified application or application clo
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.CHANGE_ABILITY_ENABLED_STATE
+**Required permissions:** [ohos.permission.CHANGE_ABILITY_ENABLED_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionchange_ability_enabled_state)
 
 **Model restriction:** This API can be used only in the stage model.
 

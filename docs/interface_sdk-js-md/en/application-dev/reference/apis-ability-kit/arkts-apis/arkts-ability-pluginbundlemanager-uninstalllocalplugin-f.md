@@ -16,7 +16,7 @@ Uninstalls the specified plugin installed by the current app through self-distri
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.kernel.SUPPORT_LOCAL_PLUGIN
+**Required permissions:** [ohos.permission.kernel.SUPPORT_LOCAL_PLUGIN](../../../security/AccessToken/restricted-permissions.md#ohospermissionkernelsupport_local_plugin)
 
 **Model restriction:** This API can be used only in the stage model.
 

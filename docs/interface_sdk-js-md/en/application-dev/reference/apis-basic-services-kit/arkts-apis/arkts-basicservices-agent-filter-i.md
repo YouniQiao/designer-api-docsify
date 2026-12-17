@@ -26,8 +26,8 @@ action?: Action
 
 Task action.
 
-- **UPLOAD**: Upload tasks.  
-- **DOWNLOAD**: Download tasks.  
+- **UPLOAD**: Upload tasks. 
+- **DOWNLOAD**: Download tasks. 
 - If this parameter is not set, all tasks are queried.
 
 **Type:** [Action](arkts-basicservices-agent-action-e.md)
@@ -78,8 +78,8 @@ mode?: Mode
 
 Task mode.
 
-- **FOREGROUND**: foreground task.  
-- **BACKGROUND**: background task.  
+- **FOREGROUND**: foreground task. 
+- **BACKGROUND**: background task. 
 - If this parameter is not set, all tasks are queried.
 
 **Type:** [Mode](arkts-basicservices-agent-mode-e.md)

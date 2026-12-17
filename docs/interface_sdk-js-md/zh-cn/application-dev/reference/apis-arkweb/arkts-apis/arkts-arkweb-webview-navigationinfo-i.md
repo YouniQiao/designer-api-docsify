@@ -6,11 +6,11 @@ interface NavigationInfo
 
 NavigationInfo定义[NavigationThrottle](arkts-arkweb-webview-navigationthrottle-i.md)回调收到的导航信息，仅包含导航元数据（URL、页面跳转值、帧信息、重定向状态、请求方法、HTTP头、错误信息）。各阶段赋值或更新部分字段，其余字段沿用之前阶段的取值，此前未赋值时取表中的默认值。
 
-| 回调阶段 | 本阶段赋值或更新的字段 | 其余字段尚未赋值时的默认值 |  
-| --- | --- | --- |  
-| `willStartRequest` | `url`、`isMainFrame`、`hasUserGesture`、`pageTransition`、`requestMethod`、`isRendererInitiated` | `isRedirect`为`false`，`statusCode`为`0`，`errorCode`为`NET_OK`，`mimeType`、`contentDisposition`和`errorDescription`为空字符串。 |  
-| `willRedirectRequest` | `url`（重定向目标）、`isMainFrame`、`hasUserGesture`、`isRedirect`（`true`）、`pageTransition`、`requestMethod`、`isRendererInitiated`、`statusCode`（3xx值） | `errorCode`为`NET_OK`，`mimeType`、`contentDisposition`和`errorDescription`为空字符串。 |  
-| `willProcessResponse` | `url`、`isMainFrame`、`statusCode`、`mimeType`、`contentDisposition` | `hasUserGesture`、`isRedirect`和`isRendererInitiated`为`false`，`pageTransition`为`0`，`errorCode`为`NET_OK`，`requestMethod`和`errorDescription`为空字符串。 |  
+| 回调阶段 | 本阶段赋值或更新的字段 | 其余字段尚未赋值时的默认值 | 
+| --- | --- | --- | 
+| `willStartRequest` | `url`、`isMainFrame`、`hasUserGesture`、`pageTransition`、`requestMethod`、`isRendererInitiated` | `isRedirect`为`false`，`statusCode`为`0`，`errorCode`为`NET_OK`，`mimeType`、`contentDisposition`和`errorDescription`为空字符串。 | 
+| `willRedirectRequest` | `url`（重定向目标）、`isMainFrame`、`hasUserGesture`、`isRedirect`（`true`）、`pageTransition`、`requestMethod`、`isRendererInitiated`、`statusCode`（3xx值） | `errorCode`为`NET_OK`，`mimeType`、`contentDisposition`和`errorDescription`为空字符串。 | 
+| `willProcessResponse` | `url`、`isMainFrame`、`statusCode`、`mimeType`、`contentDisposition` | `hasUserGesture`、`isRedirect`和`isRendererInitiated`为`false`，`pageTransition`为`0`，`errorCode`为`NET_OK`，`requestMethod`和`errorDescription`为空字符串。 | 
 | `willFailRequest` | `url`、`isMainFrame`、`errorCode`、`errorDescription` | `hasUserGesture`、`isRedirect`和`isRendererInitiated`为`false`，`pageTransition`和`statusCode`为`0`，`requestMethod`、`mimeType`和`contentDisposition`为空字符串。 |
 
 **起始版本：** 26.1.0

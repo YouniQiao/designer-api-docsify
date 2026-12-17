@@ -16,7 +16,7 @@ function off(type: 'continuousTaskCancel', callback?: Callback<ContinuousTaskCan
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.KEEP_BACKGROUND_RUNNING
+**需要权限：** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 <!--Device-backgroundTaskManager-function off(type: 'continuousTaskCancel', callback?: Callback<ContinuousTaskCancelInfo>): void--><!--Device-backgroundTaskManager-function off(type: 'continuousTaskCancel', callback?: Callback<ContinuousTaskCancelInfo>): void-End-->
 
@@ -70,7 +70,7 @@ function off(type: 'continuousTaskSuspend', callback?: Callback<ContinuousTaskSu
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.KEEP_BACKGROUND_RUNNING
+**需要权限：** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 <!--Device-backgroundTaskManager-function off(type: 'continuousTaskSuspend', callback?: Callback<ContinuousTaskSuspendInfo>): void--><!--Device-backgroundTaskManager-function off(type: 'continuousTaskSuspend', callback?: Callback<ContinuousTaskSuspendInfo>): void-End-->
 
@@ -125,7 +125,7 @@ function off(type: 'continuousTaskActive', callback?: Callback<ContinuousTaskAct
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.KEEP_BACKGROUND_RUNNING
+**需要权限：** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 <!--Device-backgroundTaskManager-function off(type: 'continuousTaskActive', callback?: Callback<ContinuousTaskActiveInfo>): void--><!--Device-backgroundTaskManager-function off(type: 'continuousTaskActive', callback?: Callback<ContinuousTaskActiveInfo>): void-End-->
 

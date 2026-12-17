@@ -224,7 +224,7 @@ canLoop?: boolean
 
 设置是否可循环滚动。
 
-- true：可循环。  
+- true：可循环。 
 - false：不可循环。
 
 默认值：true
@@ -299,7 +299,7 @@ disableTextStyleAnimation?: boolean
 
 设置是否关闭滑动过程中文本样式变化的动效。
 
-- true：关闭文本样式变化动效。  
+- true：关闭文本样式变化动效。 
 - false：不关闭文本样式变化动效。
 
 > 默认值：false
@@ -362,7 +362,7 @@ enableHapticFeedback?: boolean
 
 设置是否开启触控反馈。
 
-- true：开启触控反馈。  
+- true：开启触控反馈。 
 - false：不开启触控反馈。
 
 > 默认值：true
@@ -396,7 +396,7 @@ enableHoverMode?: boolean
 
 是否响应悬停态。
 
-- true：响应悬停态。  
+- true：响应悬停态。 
 - false：不响应悬停态。
 
 默认值：false

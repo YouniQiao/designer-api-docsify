@@ -16,7 +16,7 @@ function getPhotoAccessHelper(context: Context, userId: number): PhotoAccessHelp
 
 **起始版本：** 19
 
-**需要权限：** ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

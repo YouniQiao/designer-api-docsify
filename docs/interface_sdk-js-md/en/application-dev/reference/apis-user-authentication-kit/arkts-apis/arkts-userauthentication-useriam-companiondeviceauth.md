@@ -4,10 +4,10 @@ The **companionDeviceAuth** module is an important part of the OpenHarmony user 
 
 This module applies to the following scenarios:
 
-- Managing the authentication relationship between a companion device and the primary device.  
-- Querying and subscribing to the status changes of a companion device.  
-- Managing the business scope supported by a companion device.  
-- Implementing continuous authentication.  
+- Managing the authentication relationship between a companion device and the primary device. 
+- Querying and subscribing to the status changes of a companion device. 
+- Managing the business scope supported by a companion device. 
+- Implementing continuous authentication. 
 - Processing device selection and registration.
 
 **Since:** 23

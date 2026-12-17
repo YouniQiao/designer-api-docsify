@@ -16,7 +16,7 @@ Revoke the URIs permission by user.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.REVOKE_SENSITIVE_PERMISSIONS
+**Required permissions:** [ohos.permission.REVOKE_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrevoke_sensitive_permissions)
 
 **Model restriction:** This API can be used only in the stage model.
 

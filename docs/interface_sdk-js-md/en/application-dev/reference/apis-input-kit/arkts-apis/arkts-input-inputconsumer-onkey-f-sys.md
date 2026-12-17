@@ -14,12 +14,12 @@ function onKey(keyOptions: KeyOptions, callback:KeyCommandCallback): void
 
 Subscribes to key combinations (key command mode). You can specify different trigger modes through triggerType. When a key combination input event that meets the conditions occurs, this API uses an asynchronous callback to return the result.
 
-Differences from the existing API [inputConsumer.on('key')](arkts-input-inputconsumer-on-f-sys.md#onkey):  
-- The keyOptions of this API supports the triggerType parameter, which allows selecting modes such as triggering  
-on key down, triggering on key repeat, or triggering on key repeat and key up.  
-- The callback parameter of this API is of the KeyCommandCallback type, which receives both the KeyOptions and  
-KeyEvent objects.  
-- This API uses an event consumption mechanism, which can prevent key events from being passed backward through  
+Differences from the existing API [inputConsumer.on('key')](arkts-input-inputconsumer-on-f-sys.md#onkey): 
+- The keyOptions of this API supports the triggerType parameter, which allows selecting modes such as triggering 
+on key down, triggering on key repeat, or triggering on key repeat and key up. 
+- The callback parameter of this API is of the KeyCommandCallback type, which receives both the KeyOptions and 
+KeyEvent objects. 
+- This API uses an event consumption mechanism, which can prevent key events from being passed backward through 
 event consumption.
 
 **Since:** 26.0.0
@@ -44,7 +44,7 @@ event consumption.
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**

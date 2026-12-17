@@ -25,7 +25,7 @@ Removes a notification for a specified bundle. This API uses an asynchronous cal
 
 **Substitutes:** [remove](arkts-notification-notificationsubscribe-remove-f-sys.md#remove-1)(bundle: BundleOption, notificationKey: NotificationKey, reason: RemoveReason, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function remove(    bundle: BundleOption,    notificationKey: NotificationKey,    reason: RemoveReason,    callback: AsyncCallback<void>  ): void--><!--Device-notification-function remove(    bundle: BundleOption,    notificationKey: NotificationKey,    reason: RemoveReason,    callback: AsyncCallback<void>  ): void-End-->
 
@@ -83,7 +83,7 @@ Removes a notification for a specified bundle. This API uses a promise to return
 
 **Substitutes:** [remove](arkts-notification-notificationsubscribe-remove-f-sys.md#remove-2)(bundle: BundleOption, notificationKey: NotificationKey, reason: RemoveReason)
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function remove(bundle: BundleOption, notificationKey: NotificationKey, reason: RemoveReason): Promise<void>--><!--Device-notification-function remove(bundle: BundleOption, notificationKey: NotificationKey, reason: RemoveReason): Promise<void>-End-->
 
@@ -143,7 +143,7 @@ Removes a notification for a specified bundle. This API uses an asynchronous cal
 
 **Substitutes:** [remove](arkts-notification-notificationsubscribe-remove-f-sys.md#remove-3)(hashCode: string, reason: RemoveReason, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function remove(hashCode: string, reason: RemoveReason, callback: AsyncCallback<void>): void--><!--Device-notification-function remove(hashCode: string, reason: RemoveReason, callback: AsyncCallback<void>): void-End-->
 
@@ -195,7 +195,7 @@ Removes a notification for a specified bundle. This API uses a promise to return
 
 **Substitutes:** [remove](arkts-notification-notificationsubscribe-remove-f-sys.md#remove-5)(hashCode: string, reason: RemoveReason)
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function remove(hashCode: string, reason: RemoveReason): Promise<void>--><!--Device-notification-function remove(hashCode: string, reason: RemoveReason): Promise<void>-End-->
 

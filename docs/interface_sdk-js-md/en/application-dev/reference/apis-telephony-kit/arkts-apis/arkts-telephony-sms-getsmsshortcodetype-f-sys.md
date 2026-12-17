@@ -16,7 +16,7 @@ Get the SMS short code type of the destination address.
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.SEND_MESSAGES
+**Required permissions:** [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 

@@ -134,14 +134,14 @@ Length of the salt in bytes used with the PSS padding mode in RSA.
 
 <br>According to the FIPS 186-4 standard, sLen should be greater than or equal to 0 and less than or equal to the hash length.
 
-<br>Default values:  
-- For sign, automatically calculate the maximum salt length.  
+<br>Default values: 
+- For sign, automatically calculate the maximum salt length. 
 - For verify, automatically calculate the salt length.
 
-<br>Special values:  
-- For sign, you can also set the value to -1 to use the digest length as the salt length, and -2 or -3 to  
-automatically calculate the maximum salt length. The recommended value is -1.  
-- For verify, you can also set the value to -1 to use the digest length as the salt length, -2 to automatically  
+<br>Special values: 
+- For sign, you can also set the value to -1 to use the digest length as the salt length, and -2 or -3 to 
+automatically calculate the maximum salt length. The recommended value is -1. 
+- For verify, you can also set the value to -1 to use the digest length as the salt length, -2 to automatically 
 calculate the salt length, or -3 to use the maximum salt length. The recommended value is -2.
 
 **Since:** 10

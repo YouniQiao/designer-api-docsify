@@ -20,7 +20,7 @@ function unbindDevice(deviceId: number, callback: AsyncCallback<number>): void
 
 **替代接口：** [unbindDriverWithDeviceId](arkts-driverdevelopment-devicemanager-unbinddriverwithdeviceid-f.md)(deviceId: number)
 
-**需要权限：** ohos.permission.ACCESS_EXTENSIONAL_DEVICE_DRIVER
+**需要权限：** [ohos.permission.ACCESS_EXTENSIONAL_DEVICE_DRIVER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_extensional_device_driver)
 
 <!--Device-deviceManager-function unbindDevice(deviceId: number, callback: AsyncCallback<number>): void--><!--Device-deviceManager-function unbindDevice(deviceId: number, callback: AsyncCallback<number>): void-End-->
 
@@ -76,7 +76,7 @@ function unbindDevice(deviceId: number): Promise<number>
 
 **替代接口：** [unbindDriverWithDeviceId](arkts-driverdevelopment-devicemanager-unbinddriverwithdeviceid-f.md)(deviceId: number)
 
-**需要权限：** ohos.permission.ACCESS_EXTENSIONAL_DEVICE_DRIVER
+**需要权限：** [ohos.permission.ACCESS_EXTENSIONAL_DEVICE_DRIVER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_extensional_device_driver)
 
 <!--Device-deviceManager-function unbindDevice(deviceId: number): Promise<number>--><!--Device-deviceManager-function unbindDevice(deviceId: number): Promise<number>-End-->
 

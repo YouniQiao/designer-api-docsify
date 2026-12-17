@@ -24,7 +24,7 @@ Instructs the widgets to enable or disable updates. This API uses an asynchronou
 
 **Substitutes:** [notifyFormsEnableUpdate](arkts-form-formhost-notifyformsenableupdate-f-sys.md)
 
-**Required permissions:** ohos.permission.REQUIRE_FORM
+**Required permissions:** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function notifyFormsEnableUpdate(    formIds: Array<string>,    isEnableUpdate: boolean,    callback: AsyncCallback<void>  ): void--><!--Device-formHost-function notifyFormsEnableUpdate(    formIds: Array<string>,    isEnableUpdate: boolean,    callback: AsyncCallback<void>  ): void-End-->
 
@@ -71,7 +71,7 @@ Instructs the widgets to enable or disable updates. This API uses a promise to r
 
 **Substitutes:** [notifyFormsEnableUpdate](arkts-form-formhost-notifyformsenableupdate-f-sys.md)
 
-**Required permissions:** ohos.permission.REQUIRE_FORM
+**Required permissions:** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function notifyFormsEnableUpdate(formIds: Array<string>, isEnableUpdate: boolean): Promise<void>--><!--Device-formHost-function notifyFormsEnableUpdate(formIds: Array<string>, isEnableUpdate: boolean): Promise<void>-End-->
 

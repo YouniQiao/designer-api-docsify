@@ -22,7 +22,7 @@ function getRemoteDeviceName(deviceId: string): string
 
 **替代接口：** [getRemoteDeviceName](arkts-connectivity-bluetoothmanager-getremotedevicename-f.md)
 
-**需要权限：** ohos.permission.USE_BLUETOOTH
+**需要权限：** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-bluetooth-function getRemoteDeviceName(deviceId: string): string--><!--Device-bluetooth-function getRemoteDeviceName(deviceId: string): string-End-->
 

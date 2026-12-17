@@ -28,7 +28,7 @@ adjustSystemVolumeByStep(volumeType: AudioVolumeType, adjustType: VolumeAdjustTy
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**需要权限：** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeGroupManager-adjustSystemVolumeByStep(volumeType: AudioVolumeType, adjustType: VolumeAdjustType, callback: AsyncCallback<void>): void--><!--Device-AudioVolumeGroupManager-adjustSystemVolumeByStep(volumeType: AudioVolumeType, adjustType: VolumeAdjustType, callback: AsyncCallback<void>): void-End-->
 
@@ -80,7 +80,7 @@ adjustSystemVolumeByStep(volumeType: AudioVolumeType, adjustType: VolumeAdjustTy
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**需要权限：** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeGroupManager-adjustSystemVolumeByStep(volumeType: AudioVolumeType, adjustType: VolumeAdjustType): Promise<void>--><!--Device-AudioVolumeGroupManager-adjustSystemVolumeByStep(volumeType: AudioVolumeType, adjustType: VolumeAdjustType): Promise<void>-End-->
 
@@ -135,7 +135,7 @@ adjustVolumeByStep(adjustType: VolumeAdjustType, callback: AsyncCallback<void>):
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**需要权限：** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeGroupManager-adjustVolumeByStep(adjustType: VolumeAdjustType, callback: AsyncCallback<void>): void--><!--Device-AudioVolumeGroupManager-adjustVolumeByStep(adjustType: VolumeAdjustType, callback: AsyncCallback<void>): void-End-->
 
@@ -187,7 +187,7 @@ adjustVolumeByStep(adjustType: VolumeAdjustType): Promise<void>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**需要权限：** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeGroupManager-adjustVolumeByStep(adjustType: VolumeAdjustType): Promise<void>--><!--Device-AudioVolumeGroupManager-adjustVolumeByStep(adjustType: VolumeAdjustType): Promise<void>-End-->
 
@@ -288,7 +288,7 @@ isPersistentMicMute(): boolean
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.MICROPHONE_CONTROL
+**需要权限：** [ohos.permission.MICROPHONE_CONTROL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmicrophone_control)
 
 <!--Device-AudioVolumeGroupManager-isPersistentMicMute(): boolean--><!--Device-AudioVolumeGroupManager-isPersistentMicMute(): boolean-End-->
 
@@ -328,7 +328,7 @@ mute(volumeType: AudioVolumeType, mute: boolean, callback: AsyncCallback<void>):
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**需要权限：** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeGroupManager-mute(volumeType: AudioVolumeType, mute: boolean, callback: AsyncCallback<void>): void--><!--Device-AudioVolumeGroupManager-mute(volumeType: AudioVolumeType, mute: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -371,7 +371,7 @@ mute(volumeType: AudioVolumeType, mute: boolean): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**需要权限：** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeGroupManager-mute(volumeType: AudioVolumeType, mute: boolean): Promise<void>--><!--Device-AudioVolumeGroupManager-mute(volumeType: AudioVolumeType, mute: boolean): Promise<void>-End-->
 
@@ -413,7 +413,7 @@ setMicMute(mute: boolean): Promise<void>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.MANAGE_AUDIO_CONFIG
+**需要权限：** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 <!--Device-AudioVolumeGroupManager-setMicMute(mute: boolean): Promise<void>--><!--Device-AudioVolumeGroupManager-setMicMute(mute: boolean): Promise<void>-End-->
 
@@ -463,7 +463,7 @@ setMicMutePersistent(mute: boolean, type: PolicyType): Promise<void>
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.MICROPHONE_CONTROL
+**需要权限：** [ohos.permission.MICROPHONE_CONTROL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmicrophone_control)
 
 <!--Device-AudioVolumeGroupManager-setMicMutePersistent(mute: boolean, type: PolicyType): Promise<void>--><!--Device-AudioVolumeGroupManager-setMicMutePersistent(mute: boolean, type: PolicyType): Promise<void>-End-->
 
@@ -514,7 +514,7 @@ setRingerMode(mode: AudioRingMode, callback: AsyncCallback<void>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**需要权限：** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeGroupManager-setRingerMode(mode: AudioRingMode, callback: AsyncCallback<void>): void--><!--Device-AudioVolumeGroupManager-setRingerMode(mode: AudioRingMode, callback: AsyncCallback<void>): void-End-->
 
@@ -556,7 +556,7 @@ setRingerMode(mode: AudioRingMode): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**需要权限：** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeGroupManager-setRingerMode(mode: AudioRingMode): Promise<void>--><!--Device-AudioVolumeGroupManager-setRingerMode(mode: AudioRingMode): Promise<void>-End-->
 
@@ -597,7 +597,7 @@ setVolume(volumeType: AudioVolumeType, volume: number, callback: AsyncCallback<v
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**需要权限：** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeGroupManager-setVolume(volumeType: AudioVolumeType, volume: int, callback: AsyncCallback<void>): void--><!--Device-AudioVolumeGroupManager-setVolume(volumeType: AudioVolumeType, volume: int, callback: AsyncCallback<void>): void-End-->
 
@@ -640,7 +640,7 @@ setVolume(volumeType: AudioVolumeType, volume: number): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**需要权限：** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeGroupManager-setVolume(volumeType: AudioVolumeType, volume: int): Promise<void>--><!--Device-AudioVolumeGroupManager-setVolume(volumeType: AudioVolumeType, volume: int): Promise<void>-End-->
 
@@ -682,7 +682,7 @@ setVolumeWithFlag(volumeType: AudioVolumeType, volume: number, flags: number): P
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**需要权限：** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioVolumeGroupManager-setVolumeWithFlag(volumeType: AudioVolumeType, volume: int, flags: int): Promise<void>--><!--Device-AudioVolumeGroupManager-setVolumeWithFlag(volumeType: AudioVolumeType, volume: int, flags: int): Promise<void>-End-->
 

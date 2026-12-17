@@ -16,7 +16,7 @@ Returns the information about the specified exempted application.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.DEVICE_STANDBY_EXEMPTION
+**Required permissions:** [ohos.permission.DEVICE_STANDBY_EXEMPTION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissiondevice_standby_exemption)
 
 <!--Device-deviceStandby-function getExemptedApps(resourceTypes: int, callback: AsyncCallback<Array<ExemptedAppInfo>>): void--><!--Device-deviceStandby-function getExemptedApps(resourceTypes: int, callback: AsyncCallback<Array<ExemptedAppInfo>>): void-End-->
 
@@ -77,7 +77,7 @@ Returns the information about the specified exempted application.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.DEVICE_STANDBY_EXEMPTION
+**Required permissions:** [ohos.permission.DEVICE_STANDBY_EXEMPTION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissiondevice_standby_exemption)
 
 <!--Device-deviceStandby-function getExemptedApps(resourceTypes: int): Promise<Array<ExemptedAppInfo>>--><!--Device-deviceStandby-function getExemptedApps(resourceTypes: int): Promise<Array<ExemptedAppInfo>>-End-->
 

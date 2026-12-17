@@ -16,7 +16,7 @@ Unregisters the listener for the NFC tag read event. If the listener is unregist
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 

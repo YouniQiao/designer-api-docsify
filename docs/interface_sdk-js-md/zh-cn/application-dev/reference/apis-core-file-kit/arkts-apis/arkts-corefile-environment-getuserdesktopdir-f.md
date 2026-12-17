@@ -18,7 +18,7 @@ function getUserDesktopDir(): string
 
 **需要权限：** 
 - API版本12+：N/A
-- API版本11：ohos.permission.READ_WRITE_DESKTOP_DIRECTORY
+- API版本11：[ohos.permission.READ_WRITE_DESKTOP_DIRECTORY](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_write_desktop_directory)
 
 <!--Device-Environment-function getUserDesktopDir(): string--><!--Device-Environment-function getUserDesktopDir(): string-End-->
 

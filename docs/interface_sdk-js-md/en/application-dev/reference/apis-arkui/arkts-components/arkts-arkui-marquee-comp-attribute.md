@@ -144,9 +144,9 @@ Scrolling strategy of the **Marquee** component after its attributes are updated
 
 Usage scenarios:
 
-- MarqueeUpdateStrategy.DEFAULT: suitable for scenarios where you want to restart scrolling with the default  
-strategy after the content is updated.  
-- MarqueeUpdateStrategy.PRESERVE_POSITION: suitable for scenarios where you want to keep the current scrolling  
+- MarqueeUpdateStrategy.DEFAULT: suitable for scenarios where you want to restart scrolling with the default 
+strategy after the content is updated. 
+- MarqueeUpdateStrategy.PRESERVE_POSITION: suitable for scenarios where you want to keep the current scrolling 
 position and continue scrolling when the content is dynamically updated, such as real-time clocks, stock prices, and other dynamic content display.
 
 **Since:** 12

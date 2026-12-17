@@ -106,7 +106,7 @@ inputMethod.getSetting().getAllInputMethods().then((data: Array<inputMethod.Inpu
 getAllInputMethodsSync(): Array<InputMethodProperty>
 ```
 
-获取所有输入法应用列表。同步接口。<br> <br>  
+获取所有输入法应用列表。同步接口。<br> <br> 
 > **说明：** <br>
 > <br>
 > 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。
@@ -142,7 +142,7 @@ let imeProperty: Array<inputMethod.InputMethodProperty> = inputMethod.getSetting
 getInputMethods(enable: boolean, callback: AsyncCallback<Array<InputMethodProperty>>): void
 ```
 
-获取已激活/未激活的输入法应用列表。使用callback异步回调。<br> <br>  
+获取已激活/未激活的输入法应用列表。使用callback异步回调。<br> <br> 
 > **说明：** <br>
 > <br>
 > 已激活输入法为使能的输入法应用。默认输入法默认使能，其他输入法可被设置为使能或非使能。<br>
@@ -190,7 +190,7 @@ inputMethod.getSetting().getInputMethods(true, (err: BusinessError, data: Array<
 getInputMethods(enable: boolean): Promise<Array<InputMethodProperty>>
 ```
 
-获取已激活/未激活的输入法应用列表。使用promise异步回调。<br> <br>  
+获取已激活/未激活的输入法应用列表。使用promise异步回调。<br> <br> 
 > **说明：** <br>
 > <br>
 > 已激活输入法为使能的输入法应用。默认输入法默认使能，其他输入法可被设置为使能或非使能。<br>
@@ -241,7 +241,7 @@ inputMethod.getSetting().getInputMethods(true).then((data: Array<inputMethod.Inp
 getInputMethodsSync(enable: boolean): Array<InputMethodProperty>
 ```
 
-获取已激活/未激活的输入法应用列表。同步接口。<br> <br>  
+获取已激活/未激活的输入法应用列表。同步接口。<br> <br> 
 > **说明：** <br>
 > <br>
 > 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。<br>

@@ -28,7 +28,7 @@ close(): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -73,7 +73,7 @@ off(type: 'connectionAccepted', callback?: Callback<Connection>): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -132,7 +132,7 @@ off(type: 'serverStopped', callback?: Callback<number>): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -191,7 +191,7 @@ on(type: 'connectionAccepted', callback: Callback<Connection>): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -250,7 +250,7 @@ on(type: 'serverStopped', callback: Callback<number>): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -309,7 +309,7 @@ start(): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -355,7 +355,7 @@ stop(): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

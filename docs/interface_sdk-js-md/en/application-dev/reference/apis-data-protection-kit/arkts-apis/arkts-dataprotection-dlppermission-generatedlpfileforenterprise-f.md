@@ -24,7 +24,7 @@ This API encrypts a plaintext file to generate a DLP file that can be accessed o
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.ENTERPRISE_ACCESS_DLP_FILE
+**Required permissions:** [ohos.permission.ENTERPRISE_ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_access_dlp_file)
 
 <!--Device-dlpPermission-function generateDlpFileForEnterprise(plaintextFd: number, dlpFd: number, property: DLPProperty, customProperty: CustomProperty): Promise<void>--><!--Device-dlpPermission-function generateDlpFileForEnterprise(plaintextFd: number, dlpFd: number, property: DLPProperty, customProperty: CustomProperty): Promise<void>-End-->
 

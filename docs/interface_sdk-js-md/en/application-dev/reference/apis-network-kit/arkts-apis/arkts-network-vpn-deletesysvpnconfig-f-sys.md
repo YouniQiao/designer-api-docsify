@@ -16,7 +16,7 @@ Delete the configuration of system VPN network by the specified vpnId.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MANAGE_VPN
+**Required permissions:** [ohos.permission.MANAGE_VPN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_vpn)
 
 <!--Device-vpn-function deleteSysVpnConfig(vpnId: string): Promise<void>--><!--Device-vpn-function deleteSysVpnConfig(vpnId: string): Promise<void>-End-->
 

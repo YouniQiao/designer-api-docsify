@@ -18,7 +18,7 @@ function isWifiActive(): boolean
 
 **需要权限：** 
 - API版本13+：N/A
-- API版本9-12：ohos.permission.GET_WIFI_INFO
+- API版本9-12：[ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 

@@ -20,7 +20,7 @@ Requests a widget update. This API uses an asynchronous callback to return the r
 
 **Substitutes:** [requestForm](arkts-form-formhost-requestform-f-sys.md)
 
-**Required permissions:** ohos.permission.REQUIRE_FORM
+**Required permissions:** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function requestForm(formId: string, callback: AsyncCallback<void>): void--><!--Device-formHost-function requestForm(formId: string, callback: AsyncCallback<void>): void-End-->
 
@@ -66,7 +66,7 @@ Requests a widget update. This API uses a promise to return the result.
 
 **Substitutes:** [requestForm](arkts-form-formhost-requestform-f-sys.md)
 
-**Required permissions:** ohos.permission.REQUIRE_FORM
+**Required permissions:** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function requestForm(formId: string): Promise<void>--><!--Device-formHost-function requestForm(formId: string): Promise<void>-End-->
 

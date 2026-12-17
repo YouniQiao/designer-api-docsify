@@ -22,7 +22,7 @@ function switchCurrentInputMethodAndSubtype(
 
 **需要权限：** 
 - API版本11+：N/A
-- API版本9-10：ohos.permission.CONNECT_IME_ABILITY
+- API版本9-10：[ohos.permission.CONNECT_IME_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_ime_ability)
 
 <!--Device-inputMethod-function switchCurrentInputMethodAndSubtype(    inputMethodProperty: InputMethodProperty,    inputMethodSubtype: InputMethodSubtype,    callback: AsyncCallback<boolean>  ): void--><!--Device-inputMethod-function switchCurrentInputMethodAndSubtype(    inputMethodProperty: InputMethodProperty,    inputMethodSubtype: InputMethodSubtype,    callback: AsyncCallback<boolean>  ): void-End-->
 
@@ -82,7 +82,7 @@ function switchCurrentInputMethodAndSubtype(
 
 **需要权限：** 
 - API版本11+：N/A
-- API版本9-10：ohos.permission.CONNECT_IME_ABILITY
+- API版本9-10：[ohos.permission.CONNECT_IME_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_ime_ability)
 
 <!--Device-inputMethod-function switchCurrentInputMethodAndSubtype(    inputMethodProperty: InputMethodProperty,    inputMethodSubtype: InputMethodSubtype  ): Promise<boolean>--><!--Device-inputMethod-function switchCurrentInputMethodAndSubtype(    inputMethodProperty: InputMethodProperty,    inputMethodSubtype: InputMethodSubtype  ): Promise<boolean>-End-->
 

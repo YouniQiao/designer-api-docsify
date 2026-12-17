@@ -20,7 +20,7 @@ function setNetExtAttribute(netHandle: NetHandle, netExtAttribute: string): Prom
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.SET_NET_EXT_ATTRIBUTE
+**需要权限：** [ohos.permission.SET_NET_EXT_ATTRIBUTE](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionset_net_ext_attribute)
 
 <!--Device-connection-function setNetExtAttribute(netHandle: NetHandle, netExtAttribute: string): Promise<void>--><!--Device-connection-function setNetExtAttribute(netHandle: NetHandle, netExtAttribute: string): Promise<void>-End-->
 

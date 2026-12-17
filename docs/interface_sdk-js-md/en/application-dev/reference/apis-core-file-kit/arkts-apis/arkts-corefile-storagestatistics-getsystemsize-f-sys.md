@@ -16,7 +16,7 @@ Get the system size.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.STORAGE_MANAGER
+**Required permissions:** [ohos.permission.STORAGE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager)
 
 <!--Device-storageStatistics-function getSystemSize(callback: AsyncCallback<long>): void--><!--Device-storageStatistics-function getSystemSize(callback: AsyncCallback<long>): void-End-->
 
@@ -68,7 +68,7 @@ Get the system size.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.STORAGE_MANAGER
+**Required permissions:** [ohos.permission.STORAGE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager)
 
 <!--Device-storageStatistics-function getSystemSize(): Promise<long>--><!--Device-storageStatistics-function getSystemSize(): Promise<long>-End-->
 

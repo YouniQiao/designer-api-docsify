@@ -17,7 +17,7 @@ function setAppShareOptions(intention: Intention, shareOptions: ShareOptions): v
 **起始版本：** 14
 
 **需要权限：** 
-- API版本14+：ohos.permission.MANAGE_UDMF_APP_SHARE_OPTION
+- API版本14+：[ohos.permission.MANAGE_UDMF_APP_SHARE_OPTION](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_udmf_app_share_option)
 - API版本12-13：N/A
 
 **模型约束：** 此接口仅可在Stage模型下使用。

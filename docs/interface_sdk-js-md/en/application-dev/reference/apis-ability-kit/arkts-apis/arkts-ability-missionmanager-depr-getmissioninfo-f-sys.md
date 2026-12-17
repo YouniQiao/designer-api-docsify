@@ -20,7 +20,7 @@ Obtains the information about a given mission. This API uses an asynchronous cal
 
 **Substitutes:** [getMissionInfo](arkts-ability-missionmanager-getmissioninfo-f-sys.md)
 
-**Required permissions:** ohos.permission.MANAGE_MISSIONS
+**Required permissions:** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function getMissionInfo(deviceId: string, missionId: number, callback: AsyncCallback<MissionInfo>): void--><!--Device-missionManager-function getMissionInfo(deviceId: string, missionId: number, callback: AsyncCallback<MissionInfo>): void-End-->
 
@@ -77,7 +77,7 @@ Obtains the information about a given mission. This API uses a promise to return
 
 **Substitutes:** [getMissionInfo](arkts-ability-missionmanager-getmissioninfo-f-sys.md)
 
-**Required permissions:** ohos.permission.MANAGE_MISSIONS
+**Required permissions:** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function getMissionInfo(deviceId: string, missionId: number): Promise<MissionInfo>--><!--Device-missionManager-function getMissionInfo(deviceId: string, missionId: number): Promise<MissionInfo>-End-->
 

@@ -16,7 +16,7 @@ Obtains the user certificate of a specified system account. Enterprises can use 
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_CERTIFICATE
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_CERTIFICATE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_certificate)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -58,9 +58,9 @@ import { settings } from '@kit.BasicServicesKit';
 | [openScreenRefreshRateSettingsPage](arkts-basicservices-settings-openscreenrefreshratesettingspage-f.md#openscreenrefreshratesettingspage-1) | Open the screen refresh rate settings page. |
 | [openSoundSettingsPage](arkts-basicservices-settings-opensoundsettingspage-f.md#opensoundsettingspage-1) | Open the sound settings page. |
 | [registerKeyObserver](arkts-basicservices-settings-registerkeyobserver-f.md#registerkeyobserver-1) | Monitor registration key(synchronous method) [USER_SECURE] domain need ohos.permission.MANAGE_SECURE_SETTINGS permission. |
-| [setValue](arkts-basicservices-settings-setvalue-f.md#setvalue-3) | Set settingsdata value. |
-| [setValue](arkts-basicservices-settings-setvalue-f.md#setvalue-4) | Set settingsdata value. |
-| [setValue](arkts-basicservices-settings-setvalue-f.md#setvalue-5) | Set settingsdata value. [DEVICE_SHARED, USER_PROPERTY] domain need ohos.permission.MANAGE_SETTINGS permission. [USER_SECURE] domain need ohos.permission.MANAGE_SECURE_SETTINGS permission. |
+| [setValue](arkts-basicservices-settings-setvalue-f.md#setvalue-1) | Set settingsdata value. |
+| [setValue](arkts-basicservices-settings-setvalue-f.md#setvalue-2) | Set settingsdata value. |
+| [setValue](arkts-basicservices-settings-setvalue-f.md#setvalue-3) | Set settingsdata value. [DEVICE_SHARED, USER_PROPERTY] domain need ohos.permission.MANAGE_SETTINGS permission. [USER_SECURE] domain need ohos.permission.MANAGE_SECURE_SETTINGS permission. |
 | [setValueSync](arkts-basicservices-settings-setvaluesync-f.md#setvaluesync-2) | Set settingsdata value(synchronous method) |
 | [setValueSync](arkts-basicservices-settings-setvaluesync-f.md#setvaluesync-3) | Set settingsdata value(synchronous method). [DEVICE_SHARED, USER_PROPERTY] domain need ohos.permission.MANAGE_SETTINGS permission. [USER_SECURE] domain need ohos.permission.MANAGE_SECURE_SETTINGS permission. |
 | [unregisterKeyObserver](arkts-basicservices-settings-unregisterkeyobserver-f.md#unregisterkeyobserver-1) | Monitor unregister key(synchronous method) [USER_SECURE] domain need ohos.permission.MANAGE_SECURE_SETTINGS permission. |

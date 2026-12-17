@@ -16,7 +16,7 @@ function getAbilityInfo(uri: string, abilityFlags: number): Promise<Array<Abilit
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.GET_ABILITY_INFO
+**需要权限：** [ohos.permission.GET_ABILITY_INFO](../../../security/AccessToken/restricted-permissions.md#ohospermissionget_ability_info)
 
 **原子化服务API：** 从API版本20开始，该接口支持在原子化服务中使用。
 

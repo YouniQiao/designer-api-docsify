@@ -118,28 +118,28 @@ parameters?: Array<Parameters>
 
 Extended parameters, represented as an array of the Parameters type. The default value is empty. The options of **Parameters.key** are as follows:
 
-- **ohos.bms.param.renameInstall**: If the value is **true**, the installation package is moved from the  
-application sandbox to the installation directory using a shared directory. Otherwise, it is copied from the application sandbox to the installation directory using a regular directory.  
-- **ohos.bms.param.enterpriseForAllUser**: If the value is **true**, the enterprise app is installed for all  
-users. This parameter takes effect only for applications whose [distribution type of the application signing certificate](arkts-ability-applicationinfo-i.md) is **enterprise_mdm** or **enterprise_normal**.  
-- **ohos.bms.param.verifyUninstallRule**: If the value is **true**, an uninstallation handling rule is set to  
-block application uninstallation.  
-- **ohos.bms.param.enterpriseManifest**: The value is the sandbox path of the JSON file used to store the  
-application's manifest, including the bundle name. It is used in the scenario of cloning enterprise applications. If this JSON file exists during cloning, the application package from the old device is copied to the new device for installation.  
-- **ohos.bms.param.installBundleName**: The value is the bundle name of the application. It is used in  
-application installation scenarios and supported since API version 23. If this field is passed during installation, the [getBundleInstallStatus](arkts-ability-bundlemanager-getbundleinstallstatus-f.md) API can be called to obtain the installation status of the application.  
-- **ohos.bms.param.installAllowDowngrade**: If the value is **true**, the application can be installed in  
-downgrade mode (supported since API version 23). That is, if a higher version of the application is already installed on the device, a lower version can be installed over it. Only third-party applications with the signing certificate distribution type set to **app_gallery** or the signing certificate type set to **debug** support downgrade installation. To use downgrade installation, you must request the ohos.permission.INSTALL_BUNDLE and ohos.permission.INSTALL_ALLOW_DOWNGRADE permissions.  
-- **ohos.bms.param.originalInstallSource**: Used to specify the original installation source of the application  
-to be installed. The value is the **installSource** field value in [ApplicationInfo](arkts-ability-applicationinfo-i.md). If this parameter is used, the **installSource** of the installed application is set to the specified value. This parameter takes effect only when the application to be installed is not installed on the device. If the value is a bundle name, the specified application must have been installed and must be a system application (supported since API version 23).  
-- **ohos.bms.param.deviceModeDistributionPolicy**: The value is a decimal string of a [DeviceModeDistributionPolicy](arkts-ability-bundlemanager-devicemodedistributionpolicy-e-sys.md) enum value (for example, **"4"**). It specifies the device mode distribution policy for the application being installed (supported since API version 26.0.1). If this key is not present, the policy defaults to **UNSPECIFIED** (0). If the value is invalid (not a decimal string integer or out of range [0, 8]), this key is ignored and the policy defaults to **UNSPECIFIED**.  
-- **ohos.bms.param.disableInstallEventReport**: If the value is **true**, the installation event  
-is not sent after the installation is complete (supported since API version 26.0.1). If this key is not present or the value is not **true**, the installation event is sent as usual.  
-- **ohos.bms.param.bundleEnableState**: If the value is **false**, the application is installed in disabled  
-state (enabled is false). If the value is **true** or this key is not present, the application is installed in enabled state (enabled is true, default behavior) (supported since API version 26.0.1).  
-- **ohos.bms.param.notarizationCredentialStatus**: If the value is "1", it indicates that the application  
-possesses a notarized credential when calling the installation interface. If the value is "0" or the key is not passed in, it indicates that there is no authentication credential when the application calls the installation interface (supported since API version 26.0.1).  
-- **ohos.bms.param.verifyRecoverRule**: If the value is **true**, the recovery disposed rule is checked to  
+- **ohos.bms.param.renameInstall**: If the value is **true**, the installation package is moved from the 
+application sandbox to the installation directory using a shared directory. Otherwise, it is copied from the application sandbox to the installation directory using a regular directory. 
+- **ohos.bms.param.enterpriseForAllUser**: If the value is **true**, the enterprise app is installed for all 
+users. This parameter takes effect only for applications whose [distribution type of the application signing certificate](arkts-ability-applicationinfo-i.md) is **enterprise_mdm** or **enterprise_normal**. 
+- **ohos.bms.param.verifyUninstallRule**: If the value is **true**, an uninstallation handling rule is set to 
+block application uninstallation. 
+- **ohos.bms.param.enterpriseManifest**: The value is the sandbox path of the JSON file used to store the 
+application's manifest, including the bundle name. It is used in the scenario of cloning enterprise applications. If this JSON file exists during cloning, the application package from the old device is copied to the new device for installation. 
+- **ohos.bms.param.installBundleName**: The value is the bundle name of the application. It is used in 
+application installation scenarios and supported since API version 23. If this field is passed during installation, the [getBundleInstallStatus](arkts-ability-bundlemanager-getbundleinstallstatus-f.md) API can be called to obtain the installation status of the application. 
+- **ohos.bms.param.installAllowDowngrade**: If the value is **true**, the application can be installed in 
+downgrade mode (supported since API version 23). That is, if a higher version of the application is already installed on the device, a lower version can be installed over it. Only third-party applications with the signing certificate distribution type set to **app_gallery** or the signing certificate type set to **debug** support downgrade installation. To use downgrade installation, you must request the ohos.permission.INSTALL_BUNDLE and ohos.permission.INSTALL_ALLOW_DOWNGRADE permissions. 
+- **ohos.bms.param.originalInstallSource**: Used to specify the original installation source of the application 
+to be installed. The value is the **installSource** field value in [ApplicationInfo](arkts-ability-applicationinfo-i.md). If this parameter is used, the **installSource** of the installed application is set to the specified value. This parameter takes effect only when the application to be installed is not installed on the device. If the value is a bundle name, the specified application must have been installed and must be a system application (supported since API version 23). 
+- **ohos.bms.param.deviceModeDistributionPolicy**: The value is a decimal string of a [DeviceModeDistributionPolicy](arkts-ability-bundlemanager-devicemodedistributionpolicy-e-sys.md) enum value (for example, **"4"**). It specifies the device mode distribution policy for the application being installed (supported since API version 26.0.1). If this key is not present, the policy defaults to **UNSPECIFIED** (0). If the value is invalid (not a decimal string integer or out of range [0, 8]), this key is ignored and the policy defaults to **UNSPECIFIED**. 
+- **ohos.bms.param.disableInstallEventReport**: If the value is **true**, the installation event 
+is not sent after the installation is complete (supported since API version 26.0.1). If this key is not present or the value is not **true**, the installation event is sent as usual. 
+- **ohos.bms.param.bundleEnableState**: If the value is **false**, the application is installed in disabled 
+state (enabled is false). If the value is **true** or this key is not present, the application is installed in enabled state (enabled is true, default behavior) (supported since API version 26.0.1). 
+- **ohos.bms.param.notarizationCredentialStatus**: If the value is "1", it indicates that the application 
+possesses a notarized credential when calling the installation interface. If the value is "0" or the key is not passed in, it indicates that there is no authentication credential when the application calls the installation interface (supported since API version 26.0.1). 
+- **ohos.bms.param.verifyRecoverRule**: If the value is **true**, the recovery disposed rule is checked to 
 block application recovery. If the value is **false** or this key is not present, the recovery disposed rule is not checked (default behavior) (supported since API version 26.1.0).
 
 **Type:** Array&lt;Parameters&gt;

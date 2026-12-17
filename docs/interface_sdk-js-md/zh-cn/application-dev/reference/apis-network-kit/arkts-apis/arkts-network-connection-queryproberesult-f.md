@@ -20,7 +20,7 @@ function queryProbeResult(destination: string, duration: number): Promise<ProbeR
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

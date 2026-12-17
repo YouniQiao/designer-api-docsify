@@ -18,7 +18,7 @@ Starts vibration based on a specified effect and attribute. This API uses an asy
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.VIBRATE
+**Required permissions:** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -179,7 +179,7 @@ Starts vibration based on a specified effect and attribute. This API uses a prom
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.VIBRATE
+**Required permissions:** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 

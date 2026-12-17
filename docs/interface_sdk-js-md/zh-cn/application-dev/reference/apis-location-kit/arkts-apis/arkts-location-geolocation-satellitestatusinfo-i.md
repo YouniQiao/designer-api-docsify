@@ -12,7 +12,7 @@ export interface SatelliteStatusInfo
 
 **替代接口：** [SatelliteStatusInfo](arkts-location-geolocationmanager-satellitestatusinfo-i.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-export interface SatelliteStatusInfo--><!--Device-geolocation-export interface SatelliteStatusInfo-End-->
 

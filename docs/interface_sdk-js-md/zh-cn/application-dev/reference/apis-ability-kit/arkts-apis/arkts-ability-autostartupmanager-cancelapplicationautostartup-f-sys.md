@@ -16,7 +16,7 @@ function cancelApplicationAutoStartup(info: AutoStartupInfo, callback: AsyncCall
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.MANAGE_APP_BOOT
+**需要权限：** ohos.permission.MANAGE_APP_BOOT(仅面向系统应用开放)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -55,7 +55,7 @@ function cancelApplicationAutoStartup(info: AutoStartupInfo): Promise<void>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.MANAGE_APP_BOOT
+**需要权限：** ohos.permission.MANAGE_APP_BOOT(仅面向系统应用开放)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

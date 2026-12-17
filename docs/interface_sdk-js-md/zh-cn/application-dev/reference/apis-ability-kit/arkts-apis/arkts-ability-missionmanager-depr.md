@@ -8,7 +8,7 @@ missionManager模块提供系统任务管理能力，包括对系统任务执行
 
 **替代接口：** [missionManager/missionManager](arkts-ability-app-ability-missionmanager.md)
 
-**需要权限：** ohos.permission.MANAGE_MISSIONS
+**需要权限：** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-unnamed-declare namespace missionManager--><!--Device-unnamed-declare namespace missionManager-End-->
 

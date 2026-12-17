@@ -228,12 +228,12 @@ host是带括号的IPv6字面量、IPv4字面量或由点分隔的一个或多�
 
 例如：
 
-- example.com host: example.com  
-- https://example.com scheme: https host: example.com  
-- example.com:8888 host: example.com port: 8888  
-- https://example.com:8888 scheme: https host: example.com port: 8888  
-- 192.168.1.1 host: 192.168.1.1  
-- 192.168.1.1:8888 host: 192.168.1.1 port: 8888  
+- example.com host: example.com 
+- https://example.com scheme: https host: example.com 
+- example.com:8888 host: example.com port: 8888 
+- https://example.com:8888 scheme: https host: example.com port: 8888 
+- 192.168.1.1 host: 192.168.1.1 
+- 192.168.1.1:8888 host: 192.168.1.1 port: 8888 
 - [10:20:30:40:50:60:70:80]
 
 **起始版本：** 15

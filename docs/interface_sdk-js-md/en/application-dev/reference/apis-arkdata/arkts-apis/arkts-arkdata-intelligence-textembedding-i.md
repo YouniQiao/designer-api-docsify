@@ -146,11 +146,11 @@ loadModel(): Promise<void>
 
 Loads this text embedding model. This API uses a promise to return the result.
 
-**Paired call**  
-- After calling **loadModel()**, you must call [releaseModel()](#releasemodel) to release the model resources  
-when they are no longer needed.  
-- Failure to call **releaseModel()** causes resource leakage and affects system performance.  
-- It is recommended that **releaseModel()** be placed in a **finally** block to ensure that resources are  
+**Paired call** 
+- After calling **loadModel()**, you must call [releaseModel()](#releasemodel) to release the model resources 
+when they are no longer needed. 
+- Failure to call **releaseModel()** causes resource leakage and affects system performance. 
+- It is recommended that **releaseModel()** be placed in a **finally** block to ensure that resources are 
 properly released.
 
 **Device Behavior:** Before API version 26.0.0, this API can be called normally on PC/2in1 devices and returns error code 801 on other device types. Starting from API version 26.0.0, this API can be called normally on PC/2in1, Phone, and Tablet devices and returns error code 801 on other device types.

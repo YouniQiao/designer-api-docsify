@@ -14,13 +14,13 @@ function close(portId: number): void
 
 Closes the serial port device. Call [requestSerialRight](arkts-basicservices-serialmanager-requestserialright-f.md) to request the permission and then call [open](arkts-basicservices-serialmanager-open-f.md) to open the serial port. Generally, this API is called when the application exits, the device is disconnected, or serial port resources need to be released. Closing the serial port does not remove the access permission. To remove the permission, call **cancelSerialRight**.
 
-**API called in pairs**  
-- This API must be used with open in pairs.  
+**API called in pairs** 
+- This API must be used with open in pairs. 
 - After the serial port is opened, you must call this method to close the serial port and release resources.
 
-**Prerequisites**  
-- You have called getPortList to obtain the port number.  
-- You have called requestSerialRight to request the access permission.  
+**Prerequisites** 
+- You have called getPortList to obtain the port number. 
+- You have called requestSerialRight to request the access permission. 
 - You have called open to open the serial port.
 
 **Since:** 19

@@ -18,7 +18,7 @@ The launched ability can obtain the launch reason through the **launchReasonMess
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.START_SHORTCUT and ohos.permission.SET_LAUNCH_REASON_MESSAGE
+**Required permissions:** [ohos.permission.START_SHORTCUT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstart_shortcut) and [ohos.permission.SET_LAUNCH_REASON_MESSAGE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_launch_reason_message)
 
 <!--Device-launcherBundleManager-function startShortcutWithReason(shortcutInfo: ShortcutInfo, startReason: string, options?: StartOptions): Promise<void>--><!--Device-launcherBundleManager-function startShortcutWithReason(shortcutInfo: ShortcutInfo, startReason: string, options?: StartOptions): Promise<void>-End-->
 

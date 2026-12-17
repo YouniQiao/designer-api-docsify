@@ -22,15 +22,15 @@ Note that the album picker component does not support nesting. Additionally, pre
  >
  > - This component does not support [same-layer rendering](../../../web/web-same-layer.md).
 
-## Attributes
-
-The [universal attributes](../../apis-arkui/arkts-components/arkts-arkui-common-comp.md) are supported.
-
 ## Modules to Import
 
 ```TypeScript
 import { AlbumPickerComponent, AlbumPickerOptions, AlbumInfo, EmptyAreaClickCallback, AlbumPickerController } from '@kit.MediaLibraryKit';
 ```
+
+## Attributes
+
+The [universal attributes](../../apis-arkui/arkts-components/arkts-arkui-common-comp.md) are supported.
 
 ## Summary
 

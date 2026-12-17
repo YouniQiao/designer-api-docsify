@@ -16,7 +16,7 @@ function unbindDriverWithDeviceId(deviceId: number): Promise<number>
 
 **起始版本：** 19
 
-**需要权限：** ohos.permission.ACCESS_DDK_DRIVERS
+**需要权限：** [ohos.permission.ACCESS_DDK_DRIVERS](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_ddk_drivers)
 
 <!--Device-deviceManager-function unbindDriverWithDeviceId(deviceId: long): Promise<int>--><!--Device-deviceManager-function unbindDriverWithDeviceId(deviceId: long): Promise<int>-End-->
 

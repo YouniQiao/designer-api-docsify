@@ -18,7 +18,7 @@ After starting to use a permission, [stopUsingPermission](arkts-ability-privacym
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.PERMISSION_USED_STATS
+**Required permissions:** [ohos.permission.PERMISSION_USED_STATS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpermission_used_stats)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -45,7 +45,7 @@ After starting to use a permission, [stopUsingPermission](arkts-ability-privacym
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. Interface caller does not have permission"ohos.permission.PERMISSION_USED_STATS". |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Not system app. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-invalid-parameters) | Invalid parameter. The tokenID is 0, the permissionName exceeds 256 characters, or the type of the specified tokenID is not of the application type. |
@@ -91,7 +91,7 @@ After starting to use a permission, [stopUsingPermission](arkts-ability-privacym
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.PERMISSION_USED_STATS
+**Required permissions:** [ohos.permission.PERMISSION_USED_STATS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpermission_used_stats)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -120,7 +120,7 @@ After starting to use a permission, [stopUsingPermission](arkts-ability-privacym
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. Interface caller does not have permission"ohos.permission.PERMISSION_USED_STATS". |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Not system app. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-invalid-parameters) | Invalid parameter. The tokenID is 0, the permissionName exceeds 256 characters, the type of the specified tokenID is not of the application type, or usedType is invalid. |
@@ -190,7 +190,7 @@ When a pid is passed in, the pid must be the same as the pid passed into [stopUs
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.PERMISSION_USED_STATS
+**Required permissions:** [ohos.permission.PERMISSION_USED_STATS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpermission_used_stats)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -291,7 +291,7 @@ After starting to use a permission, [stopUsingPermission](arkts-ability-privacym
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.PERMISSION_USED_STATS
+**Required permissions:** [ohos.permission.PERMISSION_USED_STATS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpermission_used_stats)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -313,7 +313,7 @@ After starting to use a permission, [stopUsingPermission](arkts-ability-privacym
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. Interface caller does not have permission"ohos.permission.PERMISSION_USED_STATS". |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Not system app. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-invalid-parameters) | Invalid parameter. The tokenID is 0, the permissionName exceeds 256 characters, or the type of the specified tokenID is not of the application type. |

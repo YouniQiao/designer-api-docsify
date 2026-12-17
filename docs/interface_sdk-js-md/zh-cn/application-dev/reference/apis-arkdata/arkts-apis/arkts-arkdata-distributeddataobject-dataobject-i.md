@@ -44,7 +44,7 @@ bindAssetStore(assetKey: string, bindInfo: BindInfo, callback: AsyncCallback<voi
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 **示例**
@@ -134,7 +134,7 @@ bindAssetStore(assetKey: string, bindInfo: BindInfo): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 **示例**
@@ -216,7 +216,7 @@ off(type: 'change', callback?: (sessionId: string, fields: Array<string>) => voi
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 
 **示例**
 
@@ -262,7 +262,7 @@ off(
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 
 **示例**
 
@@ -457,7 +457,7 @@ on(type: 'change', callback: (sessionId: string, fields: Array<string>) => void 
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 
 **示例**
 
@@ -500,7 +500,7 @@ on(
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 
 **示例**
 
@@ -734,9 +734,9 @@ g_object.revokeSave().then((result: distributedDataObject.RevokeSaveSuccessRespo
 save(deviceId: string, callback: AsyncCallback<SaveSuccessResponse>): void
 ```
 
-保存分布式数据对象。使用callback异步回调。<br> <br>对象数据保存成功后，当应用存在时不会释放对象数据，当应用退出后，重新进入应用时，恢复保存在设备上的数据。<br> <br>有以下几种情况时，保存的数据将会被释放：<br>  
-- 存储时间超过24小时。  
-- 应用卸载。  
+保存分布式数据对象。使用callback异步回调。<br> <br>对象数据保存成功后，当应用存在时不会释放对象数据，当应用退出后，重新进入应用时，恢复保存在设备上的数据。<br> <br>有以下几种情况时，保存的数据将会被释放：<br> 
+- 存储时间超过24小时。 
+- 应用卸载。 
 - 成功恢复数据之后。
 
 **起始版本：** 9
@@ -756,7 +756,7 @@ save(deviceId: string, callback: AsyncCallback<SaveSuccessResponse>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 **示例**
@@ -781,9 +781,9 @@ g_object.save('local', (err: BusinessError, result:distributedDataObject.SaveSuc
 save(deviceId: string): Promise<SaveSuccessResponse>
 ```
 
-保存分布式数据对象。使用Promise异步回调。<br> <br>对象数据保存成功后，当应用存在时不会释放对象数据，当应用退出后，重新进入应用时，恢复保存在设备上的数据。<br> <br>有以下几种情况时，保存的数据将会被释放：<br>  
-- 存储时间超过24小时。  
-- 应用卸载。  
+保存分布式数据对象。使用Promise异步回调。<br> <br>对象数据保存成功后，当应用存在时不会释放对象数据，当应用退出后，重新进入应用时，恢复保存在设备上的数据。<br> <br>有以下几种情况时，保存的数据将会被释放：<br> 
+- 存储时间超过24小时。 
+- 应用卸载。 
 - 成功恢复数据之后。
 
 **起始版本：** 9
@@ -808,7 +808,7 @@ save(deviceId: string): Promise<SaveSuccessResponse>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 **示例**
@@ -831,7 +831,7 @@ g_object.save('local').then((callbackInfo: distributedDataObject.SaveSuccessResp
 setAsset(assetKey: string, uri: string): Promise<void>
 ```
 
-设置分布式数据对象中的单个资产的属性信息，该接口必须在[setSessionId](#setsessionid-3)接口调用前使用。使用Promise异步回调。<br>  
+设置分布式数据对象中的单个资产的属性信息，该接口必须在[setSessionId](#setsessionid-3)接口调用前使用。使用Promise异步回调。<br> 
 > **注意：**
 > 
 > 在设置资产时必须保证assetKey存在且对应文件为资产类型文件，否则无法保证对端能接收到此次设置的资产。
@@ -839,11 +839,11 @@ setAsset(assetKey: string, uri: string): Promise<void>
 > 在设置资产时必须保证uri为正确且真实存在的分布式路径，否则无法保证对端能接收到此次设置的资产。
 > 有以下几种异常场景:
 
-| 触发条件 | 操作结果 |  
-| -------- | -------- |  
-| 调用[setSessionId](#setsessionid-3)接口设置sessionId后再调用[setAsset](#setasset)接口设置资产。 | 设置资产失败，抛出15400003异常。 |  
-| assetKey为无效值，例如：null（不存在）、undefined（未定义）或''（空字符串）。 | 设置资产失败，抛出15400002异常。 |  
-| assetKey存在、对应文件为非资产类型。 | 系统会强制修改该字段对应的文件类型为资产类型且设置资产字段，可能出现真实资产无法同步至对端设备。 |  
+| 触发条件 | 操作结果 | 
+| -------- | -------- | 
+| 调用[setSessionId](#setsessionid-3)接口设置sessionId后再调用[setAsset](#setasset)接口设置资产。 | 设置资产失败，抛出15400003异常。 | 
+| assetKey为无效值，例如：null（不存在）、undefined（未定义）或''（空字符串）。 | 设置资产失败，抛出15400002异常。 | 
+| assetKey存在、对应文件为非资产类型。 | 系统会强制修改该字段对应的文件类型为资产类型且设置资产字段，可能出现真实资产无法同步至对端设备。 | 
 | uri为无效值，例如：null（不存在）、undefined（未定义）或''（空字符串）。 | 设置资产失败，抛出15400002异常。 |
 
 **起始版本：** 20
@@ -869,7 +869,7 @@ setAsset(assetKey: string, uri: string): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [15400002](../errorcode-distributed-dataObject.md#15400002-参数错误) | Parameter error. Possible causes:         1. The assetKey is invalid, such as "";         2. The uri is invalid, such as "". |
+| [15400002](../errorcode-distributed-dataObject.md#15400002-参数错误) | Parameter error. Possible causes:  1. The assetKey is invalid, such as "";  2. The uri is invalid, such as "". |
 | [15400003](../errorcode-distributed-dataObject.md#15400003-已设置分布式对象的sessionid) | The sessionId of the distributed object has been set. |
 
 **示例**
@@ -922,7 +922,7 @@ class EntryAbility extends UIAbility {
 setAssets(assetsKey: string, uris: Array<string>): Promise<void>
 ```
 
-设置分布式数据对象中的多个资产的属性信息，该接口必须在[setSessionId](#setsessionid-3)接口调用前使用。使用Promise异步回调。<br>  
+设置分布式数据对象中的多个资产的属性信息，该接口必须在[setSessionId](#setsessionid-3)接口调用前使用。使用Promise异步回调。<br> 
 > **注意：**
 > 
 > 在设置资产时必须保证assetsKey存在且对应文件为资产类型文件，否则无法保证对端能接收到此次设置的资产。
@@ -930,13 +930,13 @@ setAssets(assetsKey: string, uris: Array<string>): Promise<void>
 > 在设置资产时必须保证uris数组中uri元素的数量在[1, 50]之间，元素uri均为正确且真实存在的分布式路径，否则无法保证对端能接收到此次设置的资产。
 > 有以下几种异常场景:
 
-| 触发条件 | 操作结果 |  
-| -------- | -------- |  
-| 调用[setSessionId](#setsessionid-3)接口设置sessionId后再调用[setAssets](#setassets)接口设置资产。 | 设置资产失败，抛出15400003异常。 |  
-| assetsKey为无效值，例如：null（不存在）、undefined（未定义）或''（空字符串）。 | 设置资产失败，抛出15400002异常。 |  
-| assetsKey存在、对应文件为非资产类型。 | 系统会强制修改该字段对应的文件类型为资产类型且设置资产字段，可能出现真实资产无法同步至对端设备。 |  
-| assetsKey存在、且对应文件为资产类型。 | 设置资产成功、更新uri信息。 |  
-| uris数组中uri元素的数量在[1, 50]之外。 | 设置资产失败，抛出15400002异常。 |  
+| 触发条件 | 操作结果 | 
+| -------- | -------- | 
+| 调用[setSessionId](#setsessionid-3)接口设置sessionId后再调用[setAssets](#setassets)接口设置资产。 | 设置资产失败，抛出15400003异常。 | 
+| assetsKey为无效值，例如：null（不存在）、undefined（未定义）或''（空字符串）。 | 设置资产失败，抛出15400002异常。 | 
+| assetsKey存在、对应文件为非资产类型。 | 系统会强制修改该字段对应的文件类型为资产类型且设置资产字段，可能出现真实资产无法同步至对端设备。 | 
+| assetsKey存在、且对应文件为资产类型。 | 设置资产成功、更新uri信息。 | 
+| uris数组中uri元素的数量在[1, 50]之外。 | 设置资产失败，抛出15400002异常。 | 
 | uris数组中uri元素的数量在[1, 50]之间，存在单个或多个uri无效，例如：null（不存在）、undefined（未定义）或''（空字符串）。| 设置资产失败，抛出15400002异常。 |
 
 **起始版本：** 20
@@ -962,7 +962,7 @@ setAssets(assetsKey: string, uris: Array<string>): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [15400002](../errorcode-distributed-dataObject.md#15400002-参数错误) | Parameter error. Possible causes:         1. The assetsKey is invalid, such as "";         2. The uris is invalid, such as the length of uris is more than 50. |
+| [15400002](../errorcode-distributed-dataObject.md#15400002-参数错误) | Parameter error. Possible causes:  1. The assetsKey is invalid, such as "";  2. The uris is invalid, such as the length of uris is more than 50. |
 | [15400003](../errorcode-distributed-dataObject.md#15400003-已设置分布式对象的sessionid) | The sessionId of the distributed object has been set. |
 
 **示例**
@@ -1019,7 +1019,7 @@ setSessionId(sessionId: string, callback: AsyncCallback<void>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-DataObject-setSessionId(sessionId: string, callback: AsyncCallback<void>): void--><!--Device-DataObject-setSessionId(sessionId: string, callback: AsyncCallback<void>): void-End-->
 
@@ -1037,7 +1037,7 @@ setSessionId(sessionId: string, callback: AsyncCallback<void>): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Incorrect parameter types;         2. The sessionId allows only letters, digits, and underscores(_), and cannot exceed 128 in length. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Incorrect parameter types;  2. The sessionId allows only letters, digits, and underscores(_), and cannot exceed 128 in length. |
 | [15400001](../errorcode-distributed-dataObject.md#15400001-创建内存数据库失败) | Failed to create the in-memory database. |
 
 **示例**
@@ -1065,7 +1065,7 @@ setSessionId(callback: AsyncCallback<void>): void
 
 **需要权限：** 
 - API版本20+：N/A
-- API版本9-19：ohos.permission.DISTRIBUTED_DATASYNC
+- API版本9-19：[ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-DataObject-setSessionId(callback: AsyncCallback<void>): void--><!--Device-DataObject-setSessionId(callback: AsyncCallback<void>): void-End-->
 
@@ -1108,7 +1108,7 @@ setSessionId(sessionId?: string): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-DataObject-setSessionId(sessionId?: string): Promise<void>--><!--Device-DataObject-setSessionId(sessionId?: string): Promise<void>-End-->
 
@@ -1131,7 +1131,7 @@ setSessionId(sessionId?: string): Promise<void>
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Incorrect parameter types;         2. The sessionId allows only letters, digits, and underscores(_), and cannot exceed 128 in length. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Incorrect parameter types;  2. The sessionId allows only letters, digits, and underscores(_), and cannot exceed 128 in length. |
 | [15400001](../errorcode-distributed-dataObject.md#15400001-创建内存数据库失败) | Failed to create the in-memory database. |
 
 **示例**

@@ -20,7 +20,7 @@ function removeBackupBundleData(bundleName: string, userId: number, appIndex: nu
 
 **起始版本：** 21
 
-**需要权限：** ohos.permission.CLEAN_APPLICATION_DATA
+**需要权限：** [ohos.permission.CLEAN_APPLICATION_DATA](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclean_application_data)
 
 <!--Device-bundleManager-function removeBackupBundleData(bundleName: string, userId: int, appIndex: int): Promise<void>--><!--Device-bundleManager-function removeBackupBundleData(bundleName: string, userId: int, appIndex: int): Promise<void>-End-->
 

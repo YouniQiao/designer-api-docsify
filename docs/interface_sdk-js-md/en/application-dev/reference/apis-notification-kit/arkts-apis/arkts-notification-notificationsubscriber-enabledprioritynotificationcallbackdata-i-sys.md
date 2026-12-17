@@ -22,7 +22,7 @@ readonly enable: boolean
 
 Priority enabled state of all notifications.
 
-- **true**: Allow setting as priority notification.  
+- **true**: Allow setting as priority notification. 
 - **false**: Prohibit setting as priority notification.
 
 **Type:** boolean

@@ -27,7 +27,7 @@ Deletes the device logs collected by the current MDM app under the current user.
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.ENTERPRISE_READ_LOG
+**Required permissions:** [ohos.permission.ENTERPRISE_READ_LOG](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_read_log)
 
 **Model restriction:** This API can be used only in the stage model.
 

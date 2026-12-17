@@ -16,7 +16,7 @@ Obtains the device patch information.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_GET_DEVICE_INFO
+**Required permissions:** [ohos.permission.ENTERPRISE_GET_DEVICE_INFO](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_get_device_info)
 
 **Model restriction:** This API can be used only in the stage model.
 

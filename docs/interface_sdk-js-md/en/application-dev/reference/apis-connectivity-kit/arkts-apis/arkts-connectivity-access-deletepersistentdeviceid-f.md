@@ -18,7 +18,7 @@ Deletes the persistently stored virtual MAC address of a Bluetooth device. This 
 
 **Since:** 16
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH and ohos.permission.PERSISTENT_BLUETOOTH_PEERS_MAC
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth) and [ohos.permission.PERSISTENT_BLUETOOTH_PEERS_MAC](../../../security/AccessToken/restricted-permissions.md#ohospermissionpersistent_bluetooth_peers_mac)
 
 **Atomic service API:** This API can be used in atomic services since API version 16.
 

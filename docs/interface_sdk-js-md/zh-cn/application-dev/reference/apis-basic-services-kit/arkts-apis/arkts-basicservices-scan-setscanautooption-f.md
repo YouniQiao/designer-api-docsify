@@ -16,7 +16,7 @@ function setScanAutoOption(scannerId: string, optionIndex: number): Promise<void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.PRINT
+**需要权限：** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-scan-function setScanAutoOption(scannerId: string, optionIndex: int): Promise<void>--><!--Device-scan-function setScanAutoOption(scannerId: string, optionIndex: int): Promise<void>-End-->
 

@@ -28,7 +28,7 @@ onlineStatus : number
 
 Device online status.
 
-- **0**: The device is offline.  
+- **0**: The device is offline. 
 - **1**: The device is online.
 
 **Type:** number

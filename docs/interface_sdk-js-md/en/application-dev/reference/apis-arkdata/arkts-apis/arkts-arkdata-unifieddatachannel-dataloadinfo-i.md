@@ -6,9 +6,9 @@ interface DataLoadInfo
 
 Describes the type and quantity of the data to be loaded.
 
-- Used on the **data sender** side to indicate the range of data that can actually be provided. This field must be  
-set.  
-- Used on the **data receiver** side to indicate the type and quantity of data expected to be loaded. This field  
+- Used on the **data sender** side to indicate the range of data that can actually be provided. This field must be 
+set. 
+- Used on the **data receiver** side to indicate the type and quantity of data expected to be loaded. This field 
 can be set as needed.
 
 **Since:** 20

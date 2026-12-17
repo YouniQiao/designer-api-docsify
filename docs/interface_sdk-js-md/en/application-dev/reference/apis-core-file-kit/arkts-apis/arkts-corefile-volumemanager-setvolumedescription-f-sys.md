@@ -16,7 +16,7 @@ Sets volume description. This API uses an asynchronous callback to return the re
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MOUNT_UNMOUNT_MANAGER
+**Required permissions:** [ohos.permission.MOUNT_UNMOUNT_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmount_unmount_manager)
 
 <!--Device-volumeManager-function setVolumeDescription(uuid: string, description: string, callback: AsyncCallback<void>): void--><!--Device-volumeManager-function setVolumeDescription(uuid: string, description: string, callback: AsyncCallback<void>): void-End-->
 
@@ -70,7 +70,7 @@ Sets volume description. This API uses a promise to return the result.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MOUNT_UNMOUNT_MANAGER
+**Required permissions:** [ohos.permission.MOUNT_UNMOUNT_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmount_unmount_manager)
 
 <!--Device-volumeManager-function setVolumeDescription(uuid: string, description: string): Promise<void>--><!--Device-volumeManager-function setVolumeDescription(uuid: string, description: string): Promise<void>-End-->
 

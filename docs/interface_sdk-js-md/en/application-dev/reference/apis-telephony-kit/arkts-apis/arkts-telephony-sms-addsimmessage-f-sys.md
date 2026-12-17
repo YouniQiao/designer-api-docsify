@@ -16,7 +16,7 @@ Adds a message to the SIM card. If the SIM card is full, an error is reported. T
 
 **Since:** 7
 
-**Required permissions:** ohos.permission.RECEIVE_SMS and ohos.permission.SEND_MESSAGES
+**Required permissions:** [ohos.permission.RECEIVE_SMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_sms) and [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 <!--Device-sms-function addSimMessage(options: SimMessageOptions, callback: AsyncCallback<void>): void--><!--Device-sms-function addSimMessage(options: SimMessageOptions, callback: AsyncCallback<void>): void-End-->
 
@@ -74,7 +74,7 @@ Adds a message to the SIM card. If the SIM card is full, an error is reported. T
 
 **Since:** 7
 
-**Required permissions:** ohos.permission.RECEIVE_SMS and ohos.permission.SEND_MESSAGES
+**Required permissions:** [ohos.permission.RECEIVE_SMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_sms) and [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 <!--Device-sms-function addSimMessage(options: SimMessageOptions): Promise<void>--><!--Device-sms-function addSimMessage(options: SimMessageOptions): Promise<void>-End-->
 

@@ -28,7 +28,7 @@ Closes the WebSocket connection. This API uses an asynchronous callback to retur
 
 **Since:** 6
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -75,7 +75,7 @@ Closes the WebSocket connection based on the options parameter. This API uses an
 
 **Since:** 6
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -129,7 +129,7 @@ Closes a WebSocket connection based on the specified options. This API uses a pr
 
 **Since:** 6
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -198,7 +198,7 @@ Establishes a WebSocket connection based on the URL. This API uses an asynchrono
 
 **Since:** 6
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -265,7 +265,7 @@ Establishes a WebSocket connection based on the URL. This API uses an asynchrono
 
 **Since:** 6
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -357,7 +357,7 @@ Establishes a WebSocket connection to a given URL. This API uses a promise to re
 
 **Since:** 6
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -458,7 +458,7 @@ ws.off('open', callback1);
 off(type: 'openInfo', callback?: AsyncCallback<WebSocketOpenInfo>): void
 ```
 
-Unsubscribes from the open information event of WebSocket. This API uses an asynchronous callback.  
+Unsubscribes from the open information event of WebSocket. This API uses an asynchronous callback. 
 > **NOTE:** 
 > 
 > You can pass the callback of the **on** function to cancel a specific subscription, or you can cancel all
@@ -948,7 +948,7 @@ Sends data through the WebSocket connection. This API uses an asynchronous callb
 
 **Since:** 6
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -1015,7 +1015,7 @@ Sends data through the WebSocket connection. This API uses a promise to return t
 
 **Since:** 6
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 

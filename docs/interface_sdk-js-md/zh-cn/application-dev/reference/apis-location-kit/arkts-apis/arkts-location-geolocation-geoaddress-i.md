@@ -12,7 +12,7 @@ export interface GeoAddress
 
 **替代接口：** [GeoAddress](arkts-location-geolocationmanager-geoaddress-i.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-export interface GeoAddress--><!--Device-geolocation-export interface GeoAddress-End-->
 
@@ -40,7 +40,7 @@ addressUrl?: string
 
 **替代接口：** [addressUrl](arkts-location-geolocationmanager-geoaddress-i.md#addressurl)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-addressUrl?: string--><!--Device-GeoAddress-addressUrl?: string-End-->
 
@@ -62,7 +62,7 @@ administrativeArea?: string
 
 **替代接口：** [administrativeArea](arkts-location-geolocationmanager-geoaddress-i.md#administrativearea)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-administrativeArea?: string--><!--Device-GeoAddress-administrativeArea?: string-End-->
 
@@ -84,7 +84,7 @@ countryCode?: string
 
 **替代接口：** [countryCode](arkts-location-geolocationmanager-geoaddress-i.md#countrycode)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-countryCode?: string--><!--Device-GeoAddress-countryCode?: string-End-->
 
@@ -106,7 +106,7 @@ countryName?: string
 
 **替代接口：** [countryName](arkts-location-geolocationmanager-geoaddress-i.md#countryname)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-countryName?: string--><!--Device-GeoAddress-countryName?: string-End-->
 
@@ -128,7 +128,7 @@ descriptions?: Array<string>
 
 **替代接口：** [descriptions](arkts-location-geolocationmanager-geoaddress-i.md#descriptions)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-descriptions?: Array<string>--><!--Device-GeoAddress-descriptions?: Array<string>-End-->
 
@@ -150,7 +150,7 @@ descriptionsSize?: number
 
 **替代接口：** [descriptionsSize](arkts-location-geolocationmanager-geoaddress-i.md#descriptionssize)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-descriptionsSize?: number--><!--Device-GeoAddress-descriptionsSize?: number-End-->
 
@@ -172,7 +172,7 @@ latitude?: number
 
 **替代接口：** [latitude](arkts-location-geolocationmanager-geoaddress-i.md#latitude)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-latitude?: number--><!--Device-GeoAddress-latitude?: number-End-->
 
@@ -194,7 +194,7 @@ locale?: string
 
 **替代接口：** [locale](arkts-location-geolocationmanager-geoaddress-i.md#locale)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-locale?: string--><!--Device-GeoAddress-locale?: string-End-->
 
@@ -216,7 +216,7 @@ locality?: string
 
 **替代接口：** [locality](arkts-location-geolocationmanager-geoaddress-i.md#locality)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-locality?: string--><!--Device-GeoAddress-locality?: string-End-->
 
@@ -238,7 +238,7 @@ longitude?: number
 
 **替代接口：** [longitude](arkts-location-geolocationmanager-geoaddress-i.md#longitude)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-longitude?: number--><!--Device-GeoAddress-longitude?: number-End-->
 
@@ -260,7 +260,7 @@ phoneNumber?: string
 
 **替代接口：** [phoneNumber](arkts-location-geolocationmanager-geoaddress-i.md#phonenumber)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-phoneNumber?: string--><!--Device-GeoAddress-phoneNumber?: string-End-->
 
@@ -282,7 +282,7 @@ placeName?: string
 
 **替代接口：** [placeName](arkts-location-geolocationmanager-geoaddress-i.md#placename)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-placeName?: string--><!--Device-GeoAddress-placeName?: string-End-->
 
@@ -304,7 +304,7 @@ postalCode?: string
 
 **替代接口：** [postalCode](arkts-location-geolocationmanager-geoaddress-i.md#postalcode)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-postalCode?: string--><!--Device-GeoAddress-postalCode?: string-End-->
 
@@ -326,7 +326,7 @@ premises?: string
 
 **替代接口：** [premises](arkts-location-geolocationmanager-geoaddress-i.md#premises)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-premises?: string--><!--Device-GeoAddress-premises?: string-End-->
 
@@ -348,7 +348,7 @@ roadName?: string
 
 **替代接口：** [roadName](arkts-location-geolocationmanager-geoaddress-i.md#roadname)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-roadName?: string--><!--Device-GeoAddress-roadName?: string-End-->
 
@@ -370,7 +370,7 @@ subAdministrativeArea?: string
 
 **替代接口：** [subAdministrativeArea](arkts-location-geolocationmanager-geoaddress-i.md#subadministrativearea)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-subAdministrativeArea?: string--><!--Device-GeoAddress-subAdministrativeArea?: string-End-->
 
@@ -392,7 +392,7 @@ subLocality?: string
 
 **替代接口：** [subLocality](arkts-location-geolocationmanager-geoaddress-i.md#sublocality)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-subLocality?: string--><!--Device-GeoAddress-subLocality?: string-End-->
 
@@ -414,7 +414,7 @@ subRoadName?: string
 
 **替代接口：** [subRoadName](arkts-location-geolocationmanager-geoaddress-i.md#subroadname)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-subRoadName?: string--><!--Device-GeoAddress-subRoadName?: string-End-->
 

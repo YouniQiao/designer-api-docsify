@@ -16,7 +16,7 @@ function getUserCertificates(admin: Want, accountId: number): Array<string>
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_CERTIFICATE
+**需要权限：** [ohos.permission.ENTERPRISE_MANAGE_CERTIFICATE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_certificate)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -17,7 +17,7 @@ Create an avsession controller
 **Since:** 23
 
 **Required permissions:** 
-- API version 23 and later: ohos.permission.MANAGE_MEDIA_RESOURCES or ohos.permission.MANAGE_MEDIA_RESOURCES_FOR_PUBLIC
+- API version 23 and later: ohos.permission.MANAGE_MEDIA_RESOURCES(only available for system applications) or [ohos.permission.MANAGE_MEDIA_RESOURCES_FOR_PUBLIC](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_media_resources_for_public)
 - API versions 9 to 22: N/A
 
 <!--Device-avSession-function createController(sessionId: string): Promise<AVSessionController>--><!--Device-avSession-function createController(sessionId: string): Promise<AVSessionController>-End-->

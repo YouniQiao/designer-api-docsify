@@ -16,7 +16,7 @@ function startShortcut(shortcutInfo: ShortcutInfo, options?: StartOptions): Prom
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.START_SHORTCUT
+**需要权限：** [ohos.permission.START_SHORTCUT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstart_shortcut)
 
 <!--Device-launcherBundleManager-function startShortcut(shortcutInfo: ShortcutInfo, options?: StartOptions): Promise<void>--><!--Device-launcherBundleManager-function startShortcut(shortcutInfo: ShortcutInfo, options?: StartOptions): Promise<void>-End-->
 

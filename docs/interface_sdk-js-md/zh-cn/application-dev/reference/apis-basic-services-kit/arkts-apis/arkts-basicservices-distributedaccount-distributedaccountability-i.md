@@ -28,7 +28,7 @@ getOsAccountDistributedInfo(callback: AsyncCallback<DistributedInfo>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS or ohos.permission.GET_DISTRIBUTED_ACCOUNTS or ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_distributed_accounts) or [ohos.permission.GET_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_distributed_accounts) or [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-DistributedAccountAbility-getOsAccountDistributedInfo(callback: AsyncCallback<DistributedInfo>): void--><!--Device-DistributedAccountAbility-getOsAccountDistributedInfo(callback: AsyncCallback<DistributedInfo>): void-End-->
 
@@ -80,7 +80,7 @@ getOsAccountDistributedInfo(): Promise<DistributedInfo>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS or ohos.permission.GET_DISTRIBUTED_ACCOUNTS or ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_distributed_accounts) or [ohos.permission.GET_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_distributed_accounts) or [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-DistributedAccountAbility-getOsAccountDistributedInfo(): Promise<DistributedInfo>--><!--Device-DistributedAccountAbility-getOsAccountDistributedInfo(): Promise<DistributedInfo>-End-->
 
@@ -128,7 +128,7 @@ setOsAccountDistributedInfo(accountInfo: DistributedInfo, callback: AsyncCallbac
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_distributed_accounts)
 
 <!--Device-DistributedAccountAbility-setOsAccountDistributedInfo(accountInfo: DistributedInfo, callback: AsyncCallback<void>): void--><!--Device-DistributedAccountAbility-setOsAccountDistributedInfo(accountInfo: DistributedInfo, callback: AsyncCallback<void>): void-End-->
 
@@ -186,7 +186,7 @@ setOsAccountDistributedInfo(accountInfo: DistributedInfo): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_distributed_accounts)
 
 <!--Device-DistributedAccountAbility-setOsAccountDistributedInfo(accountInfo: DistributedInfo): Promise<void>--><!--Device-DistributedAccountAbility-setOsAccountDistributedInfo(accountInfo: DistributedInfo): Promise<void>-End-->
 
@@ -257,7 +257,7 @@ queryOsAccountDistributedInfo(callback: AsyncCallback<DistributedInfo>): void
 
 **替代接口：** [getOsAccountDistributedInfo](#getosaccountdistributedinfo-1)(callback: AsyncCallback&lt;DistributedInfo&gt;)
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS or ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts) or [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-DistributedAccountAbility-queryOsAccountDistributedInfo(callback: AsyncCallback<DistributedInfo>): void--><!--Device-DistributedAccountAbility-queryOsAccountDistributedInfo(callback: AsyncCallback<DistributedInfo>): void-End-->
 
@@ -306,7 +306,7 @@ queryOsAccountDistributedInfo(): Promise<DistributedInfo>
 
 **替代接口：** [getOsAccountDistributedInfo](#getosaccountdistributedinfo)()
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS or ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts) or [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-DistributedAccountAbility-queryOsAccountDistributedInfo(): Promise<DistributedInfo>--><!--Device-DistributedAccountAbility-queryOsAccountDistributedInfo(): Promise<DistributedInfo>-End-->
 
@@ -352,7 +352,7 @@ updateOsAccountDistributedInfo(accountInfo: DistributedInfo, callback: AsyncCall
 
 **替代接口：** [setOsAccountDistributedInfo](#setosaccountdistributedinfo-1)(accountInfo: DistributedInfo, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-DistributedAccountAbility-updateOsAccountDistributedInfo(accountInfo: DistributedInfo, callback: AsyncCallback<void>): void--><!--Device-DistributedAccountAbility-updateOsAccountDistributedInfo(accountInfo: DistributedInfo, callback: AsyncCallback<void>): void-End-->
 
@@ -404,7 +404,7 @@ updateOsAccountDistributedInfo(accountInfo: DistributedInfo): Promise<void>
 
 **替代接口：** [setOsAccountDistributedInfo](#setosaccountdistributedinfo-2)(accountInfo: DistributedInfo)
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-DistributedAccountAbility-updateOsAccountDistributedInfo(accountInfo: DistributedInfo): Promise<void>--><!--Device-DistributedAccountAbility-updateOsAccountDistributedInfo(accountInfo: DistributedInfo): Promise<void>-End-->
 

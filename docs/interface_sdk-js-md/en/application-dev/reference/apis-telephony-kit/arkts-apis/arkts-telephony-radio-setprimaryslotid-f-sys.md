@@ -16,7 +16,7 @@ Set the index number of the main SIM card slot.
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.SET_TELEPHONY_STATE
+**Required permissions:** [ohos.permission.SET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_telephony_state)
 
 <!--Device-radio-function setPrimarySlotId(slotId: int, callback: AsyncCallback<void>): void--><!--Device-radio-function setPrimarySlotId(slotId: int, callback: AsyncCallback<void>): void-End-->
 
@@ -37,7 +37,7 @@ Set the index number of the main SIM card slot.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [8300001](../errorcode-telephony.md#8300001-input-parameter-value-out-of-range) | Invalid parameter value. |
 | [8300002](../errorcode-telephony.md#8300002-service-connection-error) | Service connection failed. |
 | [8300003](../errorcode-telephony.md#8300003-system-internal-error) | System internal error. |
@@ -73,7 +73,7 @@ Set the index number of the main SIM card slot.
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.SET_TELEPHONY_STATE
+**Required permissions:** [ohos.permission.SET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_telephony_state)
 
 <!--Device-radio-function setPrimarySlotId(slotId: int): Promise<void>--><!--Device-radio-function setPrimarySlotId(slotId: int): Promise<void>-End-->
 
@@ -99,7 +99,7 @@ Set the index number of the main SIM card slot.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. |
 | [8300001](../errorcode-telephony.md#8300001-input-parameter-value-out-of-range) | Invalid parameter value. |
 | [8300002](../errorcode-telephony.md#8300002-service-connection-error) | Service connection failed. |
 | [8300003](../errorcode-telephony.md#8300003-system-internal-error) | System internal error. |

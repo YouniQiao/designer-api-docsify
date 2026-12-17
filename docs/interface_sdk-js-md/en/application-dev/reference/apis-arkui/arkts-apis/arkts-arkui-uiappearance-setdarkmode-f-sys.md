@@ -18,7 +18,7 @@ Sets the system color mode. This API uses an asynchronous callback to return the
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+**Required permissions:** ohos.permission.UPDATE_CONFIGURATION(only available for system applications)
 
 <!--Device-uiAppearance-function setDarkMode(mode: DarkMode, callback: AsyncCallback<void>): void--><!--Device-uiAppearance-function setDarkMode(mode: DarkMode, callback: AsyncCallback<void>): void-End-->
 
@@ -77,7 +77,7 @@ Sets the system color mode. This API uses a promise to return the result.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+**Required permissions:** ohos.permission.UPDATE_CONFIGURATION(only available for system applications)
 
 <!--Device-uiAppearance-function setDarkMode(mode: DarkMode): Promise<void>--><!--Device-uiAppearance-function setDarkMode(mode: DarkMode): Promise<void>-End-->
 

@@ -4,11 +4,11 @@
 
 本模块涉及的关键概念：
 
-- [无序公共事件](../../../basic-services/common-event/common-event-glossary.md#unordered-common-event无序公共事件)：CES在转发公共事件时，不  
-考虑订阅者是否接收到该事件，也不保证订阅者接收到该事件的顺序与其订阅顺序一致。  
-- [有序公共事件](../../../basic-services/common-event/common-event-glossary.md#ordered-common-event有序公共事件)：CES在转发公共事件时，根据订  
-阅者设置的优先级等级，优先将公共事件发送给优先级较高的订阅者，等待其成功接收该公共事件之后再将事件发送给优先级较低的订阅者。如果有多个订阅者具有相同的优先级，则他们将随机接收到公共事件。  
-- [粘性公共事件](../../../basic-services/common-event/common-event-glossary.md#sticky-common-event粘性公共事件)：能够让订阅者收到在订阅前已经发送  
+- [无序公共事件](../../../basic-services/common-event/common-event-glossary.md#unordered-common-event无序公共事件)：CES在转发公共事件时，不 
+考虑订阅者是否接收到该事件，也不保证订阅者接收到该事件的顺序与其订阅顺序一致。 
+- [有序公共事件](../../../basic-services/common-event/common-event-glossary.md#ordered-common-event有序公共事件)：CES在转发公共事件时，根据订 
+阅者设置的优先级等级，优先将公共事件发送给优先级较高的订阅者，等待其成功接收该公共事件之后再将事件发送给优先级较低的订阅者。如果有多个订阅者具有相同的优先级，则他们将随机接收到公共事件。 
+- [粘性公共事件](../../../basic-services/common-event/common-event-glossary.md#sticky-common-event粘性公共事件)：能够让订阅者收到在订阅前已经发送 
 的公共事件就是粘性公共事件。普通的公共事件只能在订阅后发送才能收到，而粘性公共事件的特殊性就是可以先发送后订阅，同时也支持先订阅后发送。发送粘性公共事件必须是系统应用或系统服务。
 
 **API 组合使用关系说明：**

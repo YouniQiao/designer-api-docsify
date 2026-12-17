@@ -118,7 +118,7 @@ Whether notifications are forcibly displayed through all-scenario cross-device c
 
 This field takes effect only when the application is in the cross-device collaboration management list and **notDistributed** is set to **false**. Check whether the **collaborationFilter** field in the **notification_config.json** file contains the UID or bundle name of the application. For details about the file configuration path, see the **NOTIFICATION_CONFIG_FILE** property in [notification_config_parse.h] (https://gitcode.com/openharmony/notification_distributed_notification_service/blob/master/services/ans/include/notification_config_parse.h). If yes, the application is on the cross-device collaboration management list.
 
-- **true**: Notifications are displayed on all collaboration devices.  
+- **true**: Notifications are displayed on all collaboration devices. 
 - **false**: Notifications are displayed according to the collaborative management list.
 
 **Type:** boolean
@@ -305,7 +305,7 @@ isRemoveAllowed?: boolean
 
 Whether the notification can be removed. If a notification is not removable, it will not be deleted when the user touches the delete button below the notification, and it also cannot be deleted by swiping left on the notification and touching the delete button. The default value is **true**.
 
-- **true**: The notification can be removed.  
+- **true**: The notification can be removed. 
 - **false**: The notification cannot be removed.
 
 **Type:** boolean
@@ -317,7 +317,7 @@ Whether the notification can be removed. If a notification is not removable, it 
 **Deprecated since:** 26.1.0
 
 **Required permissions:** 
-- API version 11 and later: ohos.permission.SET_UNREMOVABLE_NOTIFICATION
+- API version 11 and later: [ohos.permission.SET_UNREMOVABLE_NOTIFICATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_unremovable_notification)
 - API versions 8 to 10: N/A
 
 <!--Device-NotificationRequest-isRemoveAllowed?: boolean--><!--Device-NotificationRequest-isRemoveAllowed?: boolean-End-->

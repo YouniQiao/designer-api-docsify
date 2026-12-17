@@ -6,7 +6,7 @@ export type NotificationPictureContent = _NotificationPictureContent
 
 Describes the picture-attached notification.
 
-**Type:** _NotificationPictureContent
+**Type:** [_NotificationPictureContent](../../apis-notification-kit/arkts-apis/arkts-notification-notification/notificationcontent.md)
 
 **Since:** 9
 

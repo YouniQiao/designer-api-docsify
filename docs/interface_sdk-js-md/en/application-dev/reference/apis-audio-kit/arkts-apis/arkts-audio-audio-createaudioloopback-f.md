@@ -18,7 +18,7 @@ Creates an <b>AudioLoopback</b> instance, which provides low-latency in-ear moni
 
 **Required permissions:** 
 - API version 25 and later: N/A
-- API versions 20 to 24: ohos.permission.MICROPHONE
+- API versions 20 to 24: [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 <!--Device-audio-function createAudioLoopback(mode: AudioLoopbackMode): Promise<AudioLoopback>--><!--Device-audio-function createAudioLoopback(mode: AudioLoopbackMode): Promise<AudioLoopback>-End-->
 

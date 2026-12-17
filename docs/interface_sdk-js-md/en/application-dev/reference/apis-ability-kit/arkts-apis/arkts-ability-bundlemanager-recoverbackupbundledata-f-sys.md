@@ -16,7 +16,7 @@ Restores the backup data for a specified application or application clone under 
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.RECOVER_BUNDLE
+**Required permissions:** [ohos.permission.RECOVER_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrecover_bundle)
 
 <!--Device-bundleManager-function recoverBackupBundleData(bundleName: string, userId: int, appIndex: int): Promise<void>--><!--Device-bundleManager-function recoverBackupBundleData(bundleName: string, userId: int, appIndex: int): Promise<void>-End-->
 

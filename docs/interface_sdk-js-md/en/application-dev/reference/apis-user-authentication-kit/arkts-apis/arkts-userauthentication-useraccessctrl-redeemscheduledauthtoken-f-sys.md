@@ -16,7 +16,7 @@ Redeem the timed authentication token to obtain the real-time authentication tok
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.USE_USER_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.USE_USER_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_access_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 

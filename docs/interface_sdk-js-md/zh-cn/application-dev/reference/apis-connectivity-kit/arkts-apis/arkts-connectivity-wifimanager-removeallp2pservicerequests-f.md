@@ -16,7 +16,7 @@ function removeAllP2pServiceRequests(): void
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.SET_WIFI_INFO
+**需要权限：** [ohos.permission.SET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_wifi_info)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

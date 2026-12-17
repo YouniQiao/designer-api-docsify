@@ -16,7 +16,7 @@ function disableNfc(): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_SECURE_SETTINGS
+**需要权限：** [ohos.permission.MANAGE_SECURE_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_secure_settings)
 
 <!--Device-nfcController-function disableNfc(): void--><!--Device-nfcController-function disableNfc(): void-End-->
 

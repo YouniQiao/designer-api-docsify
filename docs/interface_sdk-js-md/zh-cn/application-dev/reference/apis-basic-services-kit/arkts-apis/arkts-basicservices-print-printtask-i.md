@@ -28,7 +28,7 @@ off(type: 'block', callback?: Callback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.PRINT
+**需要权限：** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-PrintTask-off(type: 'block', callback?: Callback<void>): void--><!--Device-PrintTask-off(type: 'block', callback?: Callback<void>): void-End-->
 
@@ -93,7 +93,7 @@ off(type: 'succeed', callback?: Callback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.PRINT
+**需要权限：** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-PrintTask-off(type: 'succeed', callback?: Callback<void>): void--><!--Device-PrintTask-off(type: 'succeed', callback?: Callback<void>): void-End-->
 
@@ -158,7 +158,7 @@ off(type: 'fail', callback?: Callback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.PRINT
+**需要权限：** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-PrintTask-off(type: 'fail', callback?: Callback<void>): void--><!--Device-PrintTask-off(type: 'fail', callback?: Callback<void>): void-End-->
 
@@ -223,7 +223,7 @@ off(type: 'cancel', callback?: Callback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.PRINT
+**需要权限：** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-PrintTask-off(type: 'cancel', callback?: Callback<void>): void--><!--Device-PrintTask-off(type: 'cancel', callback?: Callback<void>): void-End-->
 
@@ -288,7 +288,7 @@ on(type: 'block', callback: Callback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.PRINT
+**需要权限：** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-PrintTask-on(type: 'block', callback: Callback<void>): void--><!--Device-PrintTask-on(type: 'block', callback: Callback<void>): void-End-->
 
@@ -353,7 +353,7 @@ on(type: 'succeed', callback: Callback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.PRINT
+**需要权限：** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-PrintTask-on(type: 'succeed', callback: Callback<void>): void--><!--Device-PrintTask-on(type: 'succeed', callback: Callback<void>): void-End-->
 
@@ -418,7 +418,7 @@ on(type: 'fail', callback: Callback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.PRINT
+**需要权限：** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-PrintTask-on(type: 'fail', callback: Callback<void>): void--><!--Device-PrintTask-on(type: 'fail', callback: Callback<void>): void-End-->
 
@@ -483,7 +483,7 @@ on(type: 'cancel', callback: Callback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.PRINT
+**需要权限：** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-PrintTask-on(type: 'cancel', callback: Callback<void>): void--><!--Device-PrintTask-on(type: 'cancel', callback: Callback<void>): void-End-->
 

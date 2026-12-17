@@ -16,7 +16,7 @@ Restores the Bluetooth factory settings. This API uses an asynchronous callback 
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH and ohos.permission.MANAGE_BLUETOOTH
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth) and [ohos.permission.MANAGE_BLUETOOTH](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_bluetooth)
 
 <!--Device-access-function factoryReset(callback: AsyncCallback<void>): void--><!--Device-access-function factoryReset(callback: AsyncCallback<void>): void-End-->
 
@@ -69,7 +69,7 @@ Restores the Bluetooth factory settings. This API uses a promise to return the r
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH and ohos.permission.MANAGE_BLUETOOTH
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth) and [ohos.permission.MANAGE_BLUETOOTH](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_bluetooth)
 
 <!--Device-access-function factoryReset(): Promise<void>--><!--Device-access-function factoryReset(): Promise<void>-End-->
 

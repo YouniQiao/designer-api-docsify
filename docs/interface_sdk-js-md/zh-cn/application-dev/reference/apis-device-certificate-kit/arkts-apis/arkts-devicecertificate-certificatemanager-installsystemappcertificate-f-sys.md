@@ -16,7 +16,7 @@ function installSystemAppCertificate(keystore: Uint8Array, keystorePwd: string):
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_CERT_MANAGER and ohos.permission.ACCESS_SYSTEM_APP_CERT
+**需要权限：** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager) and [ohos.permission.ACCESS_SYSTEM_APP_CERT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_system_app_cert)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

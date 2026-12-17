@@ -16,7 +16,7 @@ Register top session changed callback
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.MANAGE_MEDIA_RESOURCES_FOR_PUBLIC
+**Required permissions:** [ohos.permission.MANAGE_MEDIA_RESOURCES_FOR_PUBLIC](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_media_resources_for_public)
 
 <!--Device-avSession-function onTopSessionChange(callback: Callback<AVSessionDescriptor>): void--><!--Device-avSession-function onTopSessionChange(callback: Callback<AVSessionDescriptor>): void-End-->
 

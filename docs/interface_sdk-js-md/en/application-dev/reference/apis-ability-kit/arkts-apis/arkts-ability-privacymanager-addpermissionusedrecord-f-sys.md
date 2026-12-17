@@ -27,7 +27,7 @@ The permission usage record includes the application identity of the caller, the
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.PERMISSION_USED_STATS
+**Required permissions:** [ohos.permission.PERMISSION_USED_STATS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpermission_used_stats)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -57,7 +57,7 @@ The permission usage record includes the application identity of the caller, the
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. Interface caller does not have permission"ohos.permission.PERMISSION_USED_STATS". |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Not system app. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-invalid-parameters) | Invalid parameter. The tokenID is 0, the permissionName exceeds 256 characters, the count value is invalid, usedType in AddPermissionUsedRecordOptions is invalid, or the enhancedIdentity in AddPermissionUsedRecordOptions exceeds 48 characters. |
@@ -116,7 +116,7 @@ The permission usage record is controlled by the toggle status set by [setPermis
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.PERMISSION_USED_STATS
+**Required permissions:** [ohos.permission.PERMISSION_USED_STATS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpermission_used_stats)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -140,7 +140,7 @@ The permission usage record is controlled by the toggle status set by [setPermis
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. Interface caller does not have permission"ohos.permission.PERMISSION_USED_STATS". |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Not system app. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-invalid-parameters) | Invalid parameter. The tokenID is 0, the permissionName exceeds 256 characters, or the count value is invalid. |

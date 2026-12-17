@@ -16,7 +16,7 @@ function getPaymentServices(): AbilityInfo[]
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.NFC_CARD_EMULATION
+**需要权限：** [ohos.permission.NFC_CARD_EMULATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_card_emulation)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

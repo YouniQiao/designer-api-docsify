@@ -35,7 +35,7 @@ Performs authentication of the current user.
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.ACCESS_USER_AUTH_INTERNAL
+**Required permissions:** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-UserAuth-auth(      challenge: Uint8Array,      authType: AuthType,      authTrustLevel: AuthTrustLevel,      callback: IUserAuthCallback    ): Uint8Array--><!--Device-UserAuth-auth(      challenge: Uint8Array,      authType: AuthType,      authTrustLevel: AuthTrustLevel,      callback: IUserAuthCallback    ): Uint8Array-End-->
 
@@ -126,7 +126,7 @@ Starts user authentication based on the specified challenge value, authenticatio
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.ACCESS_USER_AUTH_INTERNAL
+**Required permissions:** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-UserAuth-auth(      challenge: Uint8Array,      authType: AuthType,      authTrustLevel: AuthTrustLevel,      options: AuthOptions,      callback: IUserAuthCallback    ): Uint8Array--><!--Device-UserAuth-auth(      challenge: Uint8Array,      authType: AuthType,      authTrustLevel: AuthTrustLevel,      options: AuthOptions,      callback: IUserAuthCallback    ): Uint8Array-End-->
 
@@ -222,7 +222,7 @@ Authenticates a specified user. This API uses an asynchronous callback to return
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.ACCESS_USER_AUTH_INTERNAL
+**Required permissions:** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-UserAuth-authUser(      userId: int,      challenge: Uint8Array,      authType: AuthType,      authTrustLevel: AuthTrustLevel,      callback: IUserAuthCallback    ): Uint8Array--><!--Device-UserAuth-authUser(      userId: int,      challenge: Uint8Array,      authType: AuthType,      authTrustLevel: AuthTrustLevel,      callback: IUserAuthCallback    ): Uint8Array-End-->
 
@@ -310,7 +310,7 @@ Cancels an authentication.
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.ACCESS_USER_AUTH_INTERNAL
+**Required permissions:** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-UserAuth-cancelAuth(contextID: Uint8Array): void--><!--Device-UserAuth-cancelAuth(contextID: Uint8Array): void-End-->
 
@@ -399,7 +399,7 @@ Obtains the available status of the authentication capability corresponding to t
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.ACCESS_USER_AUTH_INTERNAL
+**Required permissions:** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-UserAuth-getAvailableStatus(authType: AuthType, authTrustLevel: AuthTrustLevel): int--><!--Device-UserAuth-getAvailableStatus(authType: AuthType, authTrustLevel: AuthTrustLevel): int-End-->
 
@@ -460,7 +460,7 @@ Obtains the executor property based on the request. This API uses an asynchronou
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.ACCESS_USER_AUTH_INTERNAL
+**Required permissions:** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-UserAuth-getProperty(request: GetPropertyRequest, callback: AsyncCallback<ExecutorProperty>): void--><!--Device-UserAuth-getProperty(request: GetPropertyRequest, callback: AsyncCallback<ExecutorProperty>): void-End-->
 
@@ -528,7 +528,7 @@ Obtains the executor property based on the request. This API uses a promise to r
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.ACCESS_USER_AUTH_INTERNAL
+**Required permissions:** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-UserAuth-getProperty(request: GetPropertyRequest): Promise<ExecutorProperty>--><!--Device-UserAuth-getProperty(request: GetPropertyRequest): Promise<ExecutorProperty>-End-->
 
@@ -599,7 +599,7 @@ Obtains the specified property information of the associated executor based on t
 
 **Since:** 14
 
-**Required permissions:** ohos.permission.ACCESS_USER_AUTH_INTERNAL
+**Required permissions:** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-UserAuth-getPropertyByCredentialId(credentialId: Uint8Array, keys: Array<GetPropertyType>): Promise<ExecutorProperty>--><!--Device-UserAuth-getPropertyByCredentialId(credentialId: Uint8Array, keys: Array<GetPropertyType>): Promise<ExecutorProperty>-End-->
 
@@ -722,7 +722,7 @@ Prepares for remote authentication. This API uses a promise to return the result
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.ACCESS_USER_AUTH_INTERNAL
+**Required permissions:** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-UserAuth-prepareRemoteAuth(remoteNetworkId: string): Promise<void>--><!--Device-UserAuth-prepareRemoteAuth(remoteNetworkId: string): Promise<void>-End-->
 
@@ -792,7 +792,7 @@ Sets the property for the initialization algorithm. This API uses an asynchronou
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.ACCESS_USER_AUTH_INTERNAL
+**Required permissions:** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-UserAuth-setProperty(request: SetPropertyRequest, callback: AsyncCallback<void>): void--><!--Device-UserAuth-setProperty(request: SetPropertyRequest, callback: AsyncCallback<void>): void-End-->
 
@@ -854,7 +854,7 @@ Sets the property for the initialization algorithm. This API uses a promise to r
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.ACCESS_USER_AUTH_INTERNAL
+**Required permissions:** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-UserAuth-setProperty(request: SetPropertyRequest): Promise<void>--><!--Device-UserAuth-setProperty(request: SetPropertyRequest): Promise<void>-End-->
 

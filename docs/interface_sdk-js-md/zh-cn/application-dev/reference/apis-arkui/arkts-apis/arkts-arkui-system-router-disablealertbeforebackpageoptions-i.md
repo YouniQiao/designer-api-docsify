@@ -32,6 +32,12 @@ cancel?: (errMsg: string) => void
 
 **类型：** (errMsg: string) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| errMsg | string | 是 |  |
+
 **起始版本：** 6
 
 **废弃版本：** 8
@@ -71,6 +77,12 @@ success?: (errMsg: string) => void
 关闭询问对话框成功时触发，errMsg表示返回信息。
 
 **类型：** (errMsg: string) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| errMsg | string | 是 |  |
 
 **起始版本：** 6
 

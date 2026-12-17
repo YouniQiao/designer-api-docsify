@@ -20,7 +20,7 @@ function queryContact(key: string, callback: AsyncCallback<Contact>): void
 
 **替代接口：** [queryContact](#querycontact-2)(context: Context, key: string, callback: AsyncCallback&lt;Contact&gt;)
 
-**需要权限：** ohos.permission.READ_CONTACTS
+**需要权限：** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryContact(key: string, callback: AsyncCallback<Contact>): void--><!--Device-contact-function queryContact(key: string, callback: AsyncCallback<Contact>): void-End-->
 
@@ -60,7 +60,7 @@ function queryContact(context: Context, key: string, callback: AsyncCallback<Con
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_CONTACTS
+**需要权限：** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryContact(context: Context, key: string, callback: AsyncCallback<Contact>): void--><!--Device-contact-function queryContact(context: Context, key: string, callback: AsyncCallback<Contact>): void-End-->
 
@@ -118,7 +118,7 @@ function queryContact(key: string, holder: Holder, callback: AsyncCallback<Conta
 
 **替代接口：** [queryContact](#querycontact-4)(context: Context, key: string, holder: Holder, callback: AsyncCallback&lt;Contact&gt;)
 
-**需要权限：** ohos.permission.READ_CONTACTS
+**需要权限：** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryContact(key: string, holder: Holder, callback: AsyncCallback<Contact>): void--><!--Device-contact-function queryContact(key: string, holder: Holder, callback: AsyncCallback<Contact>): void-End-->
 
@@ -163,7 +163,7 @@ function queryContact(context: Context, key: string, holder: Holder, callback: A
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_CONTACTS
+**需要权限：** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryContact(context: Context, key: string, holder: Holder, callback: AsyncCallback<Contact>): void--><!--Device-contact-function queryContact(context: Context, key: string, holder: Holder, callback: AsyncCallback<Contact>): void-End-->
 
@@ -226,7 +226,7 @@ function queryContact(key: string, attrs: ContactAttributes, callback: AsyncCall
 
 **替代接口：** [queryContact](#querycontact-6)(context: Context, key: string, attrs: ContactAttributes, callback: AsyncCallback&lt;Contact&gt;)
 
-**需要权限：** ohos.permission.READ_CONTACTS
+**需要权限：** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryContact(key: string, attrs: ContactAttributes, callback: AsyncCallback<Contact>): void--><!--Device-contact-function queryContact(key: string, attrs: ContactAttributes, callback: AsyncCallback<Contact>): void-End-->
 
@@ -269,7 +269,7 @@ function queryContact(context: Context, key: string, attrs: ContactAttributes, c
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_CONTACTS
+**需要权限：** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryContact(context: Context, key: string, attrs: ContactAttributes, callback: AsyncCallback<Contact>): void--><!--Device-contact-function queryContact(context: Context, key: string, attrs: ContactAttributes, callback: AsyncCallback<Contact>): void-End-->
 
@@ -330,7 +330,7 @@ function queryContact(key: string, holder: Holder, attrs: ContactAttributes, cal
 
 **替代接口：** [queryContact](#querycontact-8)(context: Context, key: string, holder: Holder, attrs: ContactAttributes, callback: AsyncCallback&lt;Contact&gt;)
 
-**需要权限：** ohos.permission.READ_CONTACTS
+**需要权限：** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryContact(key: string, holder: Holder, attrs: ContactAttributes, callback: AsyncCallback<Contact>): void--><!--Device-contact-function queryContact(key: string, holder: Holder, attrs: ContactAttributes, callback: AsyncCallback<Contact>): void-End-->
 
@@ -378,7 +378,7 @@ function queryContact(context: Context, key: string, holder: Holder, attrs: Cont
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_CONTACTS
+**需要权限：** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryContact(context: Context, key: string, holder: Holder, attrs: ContactAttributes, callback: AsyncCallback<Contact>): void--><!--Device-contact-function queryContact(context: Context, key: string, holder: Holder, attrs: ContactAttributes, callback: AsyncCallback<Contact>): void-End-->
 
@@ -444,7 +444,7 @@ function queryContact(key: string, holder?: Holder, attrs?: ContactAttributes): 
 
 **替代接口：** [queryContact](#querycontact-10)(context: Context, key: string, holder?: Holder, attrs?: ContactAttributes)
 
-**需要权限：** ohos.permission.READ_CONTACTS
+**需要权限：** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryContact(key: string, holder?: Holder, attrs?: ContactAttributes): Promise<Contact>--><!--Device-contact-function queryContact(key: string, holder?: Holder, attrs?: ContactAttributes): Promise<Contact>-End-->
 
@@ -493,7 +493,7 @@ function queryContact(context: Context, key: string, holder?: Holder, attrs?: Co
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_CONTACTS
+**需要权限：** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryContact(context: Context, key: string, holder?: Holder, attrs?: ContactAttributes): Promise<Contact>--><!--Device-contact-function queryContact(context: Context, key: string, holder?: Holder, attrs?: ContactAttributes): Promise<Contact>-End-->
 

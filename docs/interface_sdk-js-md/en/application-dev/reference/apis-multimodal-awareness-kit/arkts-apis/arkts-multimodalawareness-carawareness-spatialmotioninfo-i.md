@@ -24,8 +24,8 @@ import { carAwareness } from '@kit.MultimodalAwarenessKit';
 event: number
 ```
 
-Gesture event type.  
-- 1: invalid  
+Gesture event type. 
+- 1: invalid 
 0: ready 1: move 2: tap.
 
 **Type:** number

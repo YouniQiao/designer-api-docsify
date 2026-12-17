@@ -16,7 +16,7 @@ Obtains the default application based on a system-defined application type, a fi
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.GET_DEFAULT_APPLICATION
+**Required permissions:** [ohos.permission.GET_DEFAULT_APPLICATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_default_application)
 
 <!--Device-defaultAppManager-function getDefaultApplicationSync(type: string, userId?: int): BundleInfo--><!--Device-defaultAppManager-function getDefaultApplicationSync(type: string, userId?: int): BundleInfo-End-->
 

@@ -24,7 +24,7 @@ SUBSCRIBE_TYPE_CLOUD = 1
 
 **需要权限：** 
 - API版本12+：N/A
-- API版本10-11：ohos.permission.DISTRIBUTED_DATASYNC
+- API版本10-11：[ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-SubscribeType-SUBSCRIBE_TYPE_CLOUD = 1--><!--Device-SubscribeType-SUBSCRIBE_TYPE_CLOUD = 1-End-->
 
@@ -42,7 +42,7 @@ SUBSCRIBE_TYPE_CLOUD_DETAILS = 2
 
 **需要权限：** 
 - API版本12+：N/A
-- API版本10-11：ohos.permission.DISTRIBUTED_DATASYNC
+- API版本10-11：[ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-SubscribeType-SUBSCRIBE_TYPE_CLOUD_DETAILS = 2--><!--Device-SubscribeType-SUBSCRIBE_TYPE_CLOUD_DETAILS = 2-End-->
 

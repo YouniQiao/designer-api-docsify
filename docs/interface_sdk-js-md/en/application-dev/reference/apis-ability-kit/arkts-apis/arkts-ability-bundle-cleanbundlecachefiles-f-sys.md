@@ -20,7 +20,7 @@ Clears the cache data of an application. This API uses an asynchronous callback 
 
 **Substitutes:** null
 
-**Required permissions:** ohos.permission.REMOVE_CACHE_FILES
+**Required permissions:** [ohos.permission.REMOVE_CACHE_FILES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionremove_cache_files)
 
 <!--Device-bundle-function cleanBundleCacheFiles(bundleName: string, callback: AsyncCallback<void>): void--><!--Device-bundle-function cleanBundleCacheFiles(bundleName: string, callback: AsyncCallback<void>): void-End-->
 
@@ -50,7 +50,7 @@ Clears the cache data of an application. This API uses a promise to return the r
 
 **Substitutes:** null
 
-**Required permissions:** ohos.permission.REMOVE_CACHE_FILES
+**Required permissions:** [ohos.permission.REMOVE_CACHE_FILES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionremove_cache_files)
 
 <!--Device-bundle-function cleanBundleCacheFiles(bundleName: string): Promise<void>--><!--Device-bundle-function cleanBundleCacheFiles(bundleName: string): Promise<void>-End-->
 

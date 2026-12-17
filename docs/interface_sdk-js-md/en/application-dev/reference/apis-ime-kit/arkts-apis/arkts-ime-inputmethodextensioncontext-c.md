@@ -8,8 +8,8 @@ The **@ohos.InputMethodExtensionContext** module is the context of **InputMethod
 2. Ability interaction: **startAbility()** is used to start a target ability (such as a settings page) from the input method app,
 extending the interaction between the input method app and other apps. <br> <br>Typical usage process: obtain **this.context** in the **onCreate** callback of **InputMethodExtensionAbility** → call **context.destroy()** when the input method needs to be terminated → call **context.startAbility(want)** when another app needs to be started. <br> Name | Description |
 
-|---|---|  
-| InputMethodExtensionContext | Input method extension context class inherited from **ExtensionContext**, which provides context‑level operation capabilities for **InputMethodExtensionAbility**. Key methods include: **destroy()** for destroying the input method itself (supports both callback‑based and promise‑based asynchronous modes), and **startAbility(want)** for starting a target app (promise‑based, added since API version 12). | <br> <br>The **InputMethodExtensionContext** of this module must be obtained from a child class instance of **InputMethodExtensionAbility**. Its APIs are used in combination with the lifecycle callbacks of **InputMethodExtensionAbility**. <br> <br>  
+|---|---| 
+| InputMethodExtensionContext | Input method extension context class inherited from **ExtensionContext**, which provides context‑level operation capabilities for **InputMethodExtensionAbility**. Key methods include: **destroy()** for destroying the input method itself (supports both callback‑based and promise‑based asynchronous modes), and **startAbility(want)** for starting a target app (promise‑based, added since API version 12). | <br> <br>The **InputMethodExtensionContext** of this module must be obtained from a child class instance of **InputMethodExtensionAbility**. Its APIs are used in combination with the lifecycle callbacks of **InputMethodExtensionAbility**. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > The `InputMethodExtensionContext` instance is obtained through the `this.context` property of an <br>

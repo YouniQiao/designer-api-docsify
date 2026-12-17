@@ -16,7 +16,7 @@ function off(type: 'netStatsChange', callback?: Callback<NetStatsChangeInfo>): v
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.GET_NETWORK_STATS
+**需要权限：** [ohos.permission.GET_NETWORK_STATS](../../../security/AccessToken/restricted-permissions.md#ohospermissionget_network_stats)
 
 <!--Device-statistics-function off(type: 'netStatsChange', callback?: Callback<NetStatsChangeInfo>): void--><!--Device-statistics-function off(type: 'netStatsChange', callback?: Callback<NetStatsChangeInfo>): void-End-->
 

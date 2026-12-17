@@ -16,14 +16,14 @@ Sets the power saving mode for a process. This API uses a promise to return the 
 
 You can set to enter the power saving mode when:
 
-- The application is not focused, and there are no audio operations or UI updates.  
-- The application cannot obtain the power lock through the system framework.  
-- The application needs to perform time-consuming computing tasks, such as compression, decompression, and  
+- The application is not focused, and there are no audio operations or UI updates. 
+- The application cannot obtain the power lock through the system framework. 
+- The application needs to perform time-consuming computing tasks, such as compression, decompression, and 
 compilation, which are significantly restricted by CPU resources. (In this case, the power saving mode will be enabled forcibly.)
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.BACKGROUND_MANAGER_POWER_SAVE_MODE
+**Required permissions:** [ohos.permission.BACKGROUND_MANAGER_POWER_SAVE_MODE](../../../security/AccessToken/permissions-for-all.md#ohospermissionbackground_manager_power_save_mode)
 
 <!--Device-backgroundProcessManager-function setPowerSaveMode(pid: int, powerSaveMode: PowerSaveMode): Promise<void>--><!--Device-backgroundProcessManager-function setPowerSaveMode(pid: int, powerSaveMode: PowerSaveMode): Promise<void>-End-->
 

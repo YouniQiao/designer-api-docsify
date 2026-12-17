@@ -16,7 +16,7 @@ function setMouseScrollDirection(inverted: boolean): Promise<void>
 
 **起始版本：** 24
 
-**需要权限：** ohos.permission.INPUT_DEVICE_CONTROLLER
+**需要权限：** [ohos.permission.INPUT_DEVICE_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninput_device_controller)
 
 <!--Device-pointer-function setMouseScrollDirection(inverted: boolean): Promise<void>--><!--Device-pointer-function setMouseScrollDirection(inverted: boolean): Promise<void>-End-->
 

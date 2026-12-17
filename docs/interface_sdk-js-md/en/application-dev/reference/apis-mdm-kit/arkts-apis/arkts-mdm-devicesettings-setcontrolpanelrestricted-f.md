@@ -18,7 +18,7 @@ This API is a device-level setting. It takes effect for all users and persists a
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_SETTINGS
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_SETTINGS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_settings)
 
 **Model restriction:** This API can be used only in the stage model.
 

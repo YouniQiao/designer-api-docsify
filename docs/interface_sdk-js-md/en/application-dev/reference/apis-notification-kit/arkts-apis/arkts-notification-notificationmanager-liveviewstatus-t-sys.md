@@ -6,7 +6,7 @@ export type LiveViewStatus = _LiveViewStatus
 
 Describes the status of the [normal live view notification](../../../notification/notification-glossary.md#normal-live-view).
 
-**Type:** _LiveViewStatus
+**Type:** [_LiveViewStatus](../../apis-notification-kit/arkts-apis/arkts-notification-notification/notificationcontent.md)
 
 **Since:** 11
 

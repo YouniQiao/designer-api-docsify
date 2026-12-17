@@ -26,7 +26,7 @@ Download a specified model. Use Promise asynchronous callbacks.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.DCAS_OTA_PERMISSION
+**Required permissions:** [ohos.permission.DCAS_OTA_PERMISSION](../../../security/AccessToken/permissions-for-all.md#ohospermissiondcas_ota_permission)
 
 **Model restriction:** This API can be used only in the stage model.
 

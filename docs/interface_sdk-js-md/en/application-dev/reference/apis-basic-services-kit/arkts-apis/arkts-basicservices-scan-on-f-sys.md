@@ -16,7 +16,7 @@ Registers a callback used to listen for the scanner addition event. This is a sy
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.MANAGE_PRINT_JOB
+**Required permissions:** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job)
 
 <!--Device-scan-function on(type: 'scanDeviceAdd', callback: Callback<ScannerDevice>): void--><!--Device-scan-function on(type: 'scanDeviceAdd', callback: Callback<ScannerDevice>): void-End-->
 
@@ -62,7 +62,7 @@ Registers a callback used to listen for the scanner deletion event. This is a sy
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.MANAGE_PRINT_JOB
+**Required permissions:** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job)
 
 <!--Device-scan-function on(type: 'scanDeviceDel', callback: Callback<ScannerDevice>): void--><!--Device-scan-function on(type: 'scanDeviceDel', callback: Callback<ScannerDevice>): void-End-->
 

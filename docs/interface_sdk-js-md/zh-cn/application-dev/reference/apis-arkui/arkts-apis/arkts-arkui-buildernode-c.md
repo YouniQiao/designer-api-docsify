@@ -10,7 +10,7 @@ export class BuilderNode<Args extends Object[]>
 
 > **说明：** 
 > 
-> - 若传入的Builder的根节点为语法节点（[if/else](../../../ui/rendering-control/arkts-rendering-control-ifelse.md)/[ForEach](../../../ui/rendering-control/arkts-rendering-control-foreach.md)/[LazyForEach](../../../ui/rendering-control/arkts-rendering-control-lazyforeach.md)/[ContentSlot](../../../ui/rendering-control/arkts-rendering-control-contentslot.md)…）、[Span](../arkts-components/arkts-arkui-span-comp.md)、[ContainerSpan](../arkts-components/arkts-arkui-containerspan-comp-attribute.md)、[SymbolSpan](../arkts-components/arkts-arkui-symbolspan-comp-attribute.md)或自定义组件，将额外生成一个FrameNode，在节点树中显示为“BuilderProxyNode”，这会导致树结构变化，影响事件传递等测试流程。详情参见[BuilderNode内的BuilderProxyNode导致树结构发生变化](../../../ui/arkts-user-defined-arktsNode-builderNode.md#buildernode内的builderproxynode导致树结构发生变化)。
+> - 若传入的Builder的根节点为语法节点（[if/else](../../../ui/rendering-control/arkts-rendering-control-ifelse.md)/[ForEach](../../../ui/rendering-control/arkts-rendering-control-foreach.md)/[LazyForEach](../../../ui/rendering-control/arkts-rendering-control-lazyforeach.md)/[ContentSlot](../../../ui/rendering-control/arkts-rendering-control-contentslot.md)…）、[Span](../arkts-components/arkts-arkui-span-comp.md)、[ContainerSpan](../arkts-components/arkts-arkui-containerspan-comp-attribute.md)、[SymbolSpan](../arkts-components/arkts-arkui-symbolspan-comp-attribute.md)或自定义组件，将额外生成一个[FrameNode](arkts-arkui-framenode-c.md)，在节点树中显示为“BuilderProxyNode”，这会导致树结构变化，影响事件传递等测试流程。详情参见[BuilderNode内的BuilderProxyNode导致树结构发生变化](../../../ui/arkts-user-defined-arktsNode-builderNode.md#buildernode内的builderproxynode导致树结构发生变化)。
 > 
 > - 如果在跨页面复用BuilderNode时显示异常，可参考[跨页面复用注意事项](../../../ui/arkts-user-defined-arktsNode-builderNode.md#跨页面复用注意事项)。
 > 
@@ -54,7 +54,7 @@ build(builder: WrappedBuilder<Args>, arg?: Object): void
 > 
 > - build的参数是值传递，需要使用[update](#update)接口进行更新。
 > 
-> - 需要操作BuilderNode中的对象时，需要保证其引用不被回收。当BuilderNode对象被虚拟机回收之后，它的FrameNode、RenderNode对象也会与后端节点解引用。即从BuilderNode中获取的FrameNode对象不对应任何一个节点。
+> - 需要操作BuilderNode中的对象时，需要保证其引用不被回收。当BuilderNode对象被虚拟机回收之后，它的[FrameNode](arkts-arkui-framenode-c.md)、[RenderNode](arkts-arkui-rendernode-c.md)对象也会与后端节点解引用。即从BuilderNode中获取的FrameNode对象不对应任何一个节点。
 > 
 > - BuilderNode对象会持有实体节点的引用。如果不需要使用BuilderNode前端对象管理后端节点，可以调用[dispose](#dispose)接口，实现前后端对象的解绑。
 
@@ -95,7 +95,7 @@ build(builder: WrappedBuilder<Args>, arg: Object, options: BuildOptions): void
 > 
 > - build的参数是值传递，需要使用[update](#update)接口进行更新。
 > 
-> - 需要操作BuilderNode中的对象时，需要保证其引用不被回收。当BuilderNode对象被虚拟机回收之后，它的FrameNode、RenderNode对象也会与后端节点解引用。即从BuilderNode中获取的FrameNode对象不对应任何一个节点。
+> - 需要操作BuilderNode中的对象时，需要保证其引用不被回收。当BuilderNode对象被虚拟机回收之后，它的[FrameNode](arkts-arkui-framenode-c.md)、[RenderNode](arkts-arkui-rendernode-c.md)对象也会与后端节点解引用。即从BuilderNode中获取的FrameNode对象不对应任何一个节点。
 > 
 > - BuilderNode对象会持有实体节点的引用。如果不需要使用BuilderNode前端对象管理后端节点，可以调用[dispose](#dispose)接口，实现前后端对象的解绑。
 
@@ -235,7 +235,7 @@ dispose(): void
 getFrameNode(): FrameNode | null
 ```
 
-获取BuilderNode中的FrameNode。在BuilderNode执行build操作之后，才会生成FrameNode。
+获取BuilderNode中的[FrameNode](arkts-arkui-framenode-c.md)。在BuilderNode执行build操作之后，才会生成FrameNode。
 
 **起始版本：** 11
 
@@ -746,7 +746,7 @@ postTouchEvent(event: TouchEvent): boolean
 
 postTouchEvent是从组件树的中间节点往下分发，需要变换到父组件坐标系才能分发成功，参考下图。
 
-offsetA为builderNode相对于父组件的偏移量，可以通过FrameNode中的getPositionToParent获取。offsetB为触点相对于builderNode的偏移量，可以通过TouchEvent获取。offsetC为offsetA与offsetB的和，是传给postTouchEvent的最终结果。
+offsetA为builderNode相对于父组件的偏移量，可以通过FrameNode中的[getPositionToParent](arkts-arkui-framenode-c.md#getpositiontoparent)获取。offsetB为触点相对于builderNode的偏移量，可以通过TouchEvent获取。offsetC为offsetA与offsetB的和，是传给postTouchEvent的最终结果。
 
 ![postTouchEvent](../../../reference/apis-arkui/figures/postTouchEvent.PNG)
 

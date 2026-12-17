@@ -12,7 +12,7 @@ Enum for location priority
 
 **Substitutes:** [LocationRequestPriority](arkts-location-geolocationmanager-locationrequestpriority-e.md)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-export enum LocationRequestPriority--><!--Device-geolocation-export enum LocationRequestPriority-End-->
 

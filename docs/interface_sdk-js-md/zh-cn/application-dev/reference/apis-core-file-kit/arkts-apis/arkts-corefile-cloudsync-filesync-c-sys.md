@@ -66,7 +66,7 @@ getUploadList(uris: Array<string>): Promise<Array<UploadProgress>>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -128,7 +128,7 @@ pauseUpload(uri: string): void
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -186,7 +186,7 @@ registerUploadProgress(callback: Callback<UploadProgress>): void
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -244,7 +244,7 @@ resumeUpload(uri: string): void
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -302,7 +302,7 @@ unregisterUploadProgress(): void
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

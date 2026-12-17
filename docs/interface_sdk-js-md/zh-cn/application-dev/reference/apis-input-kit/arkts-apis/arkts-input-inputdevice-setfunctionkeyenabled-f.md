@@ -16,7 +16,7 @@ function setFunctionKeyEnabled(functionKey: FunctionKey, enabled: boolean): Prom
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.INPUT_KEYBOARD_CONTROLLER
+**需要权限：** [ohos.permission.INPUT_KEYBOARD_CONTROLLER](../../../security/AccessToken/permissions-for-all.md#ohospermissioninput_keyboard_controller)
 
 <!--Device-inputDevice-function setFunctionKeyEnabled(functionKey: FunctionKey, enabled: boolean): Promise<void>--><!--Device-inputDevice-function setFunctionKeyEnabled(functionKey: FunctionKey, enabled: boolean): Promise<void>-End-->
 

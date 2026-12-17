@@ -26,7 +26,7 @@ readonly action: Action
 
 Task action.
 
-- **UPLOAD**: Upload tasks.  
+- **UPLOAD**: Upload tasks. 
 - **DOWNLOAD**: Download tasks.
 
 **Type:** [Action](arkts-basicservices-agent-action-e.md)
@@ -63,7 +63,7 @@ readonly data?: string | Array<FormItem>
 
 Task value.
 
-- Use [request.agent.show](arkts-basicservices-request-agent-show-f.md#show-2)  
+- Use [request.agent.show](arkts-basicservices-request-agent-show-f.md#show-2) 
 and [request.agent.touch](arkts-basicservices-request-agent-touch-f.md#touch-2) to query the value.
 
 **Type:** string &#124; Array&lt;[FormItem](arkts-basicservices-agent-formitem-i.md)&gt;
@@ -130,8 +130,8 @@ readonly gauge: boolean
 
 Whether to send progress notifications. This parameter applies only to background tasks.
 
-- **false**: Progress notifications are not sent. This means that a notification is sent only to indicate the  
-result of the total task.  
+- **false**: Progress notifications are not sent. This means that a notification is sent only to indicate the 
+result of the total task. 
 - **true**: Progress notifications are sent to indicate the result of each file.
 
 **Type:** boolean
@@ -166,7 +166,7 @@ readonly mode: Mode
 
 Task mode.
 
-- **FOREGROUND**: foreground task.  
+- **FOREGROUND**: foreground task. 
 - **BACKGROUND**: background task.
 
 **Type:** [Mode](arkts-basicservices-agent-mode-e.md)
@@ -251,7 +251,7 @@ readonly retry: boolean
 
 Whether automatic retry is enabled for the task. This parameter applies only to background tasks.
 
-- **true**: enabled  
+- **true**: enabled 
 - **false**: The automatic retry is disabled.
 
 **Type:** boolean
@@ -334,7 +334,7 @@ readonly url?: string
 
 Task URL.
 
-- Use [request.agent.show](arkts-basicservices-request-agent-show-f.md#show-2)  
+- Use [request.agent.show](arkts-basicservices-request-agent-show-f.md#show-2) 
 and [request.agent.touch](arkts-basicservices-request-agent-touch-f.md#touch-2) to query the value.
 
 **Type:** string

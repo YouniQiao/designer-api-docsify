@@ -16,7 +16,7 @@ Registers a callback for companion device selection. When the system requires th
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.USE_USER_IDM
+**Required permissions:** [ohos.permission.USE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_idm)
 
 **Model restriction:** This API can be used only in the stage model.
 

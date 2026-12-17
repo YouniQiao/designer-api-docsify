@@ -229,7 +229,7 @@ canLoop?: boolean
 
 设置是否可循环滚动。
 
-- true：可循环，年份随着月份的循环滚动进行联动加减，月份随着日的循环滚动进行联动加减。  
+- true：可循环，年份随着月份的循环滚动进行联动加减，月份随着日的循环滚动进行联动加减。 
 - false：不可循环，年、月、日到达本列的顶部或底部时，无法再进行滚动，年、月、日之间也无法再联动加减。
 
 > 默认值：true
@@ -316,7 +316,7 @@ enableHapticFeedback?: boolean
 
 设置是否开启触控反馈。
 
-- true：开启触控反馈（当需要为用户提供操作反馈时选择）。  
+- true：开启触控反馈（当需要为用户提供操作反馈时选择）。 
 - false：不开启触控反馈（当不需要触控反馈或设备不支持时选择）。
 
 > 默认值：true
@@ -350,7 +350,7 @@ enableHoverMode?: boolean
 
 是否响应悬停态。悬停态指折叠屏等设备处于悬停折叠状态时的交互模式，而非鼠标悬停。
 
-- true：响应悬停态。  
+- true：响应悬停态。 
 - false：不响应悬停态。
 
 默认值：false
@@ -401,7 +401,7 @@ lunar?: boolean
 
 日期是否显示为农历。
 
-- true：显示为农历。  
+- true：显示为农历。 
 - false：不显示为农历。
 
 > 默认值：false
@@ -433,7 +433,7 @@ lunarSwitch?: boolean
 
 是否展示切换农历的开关。
 
-- true：展示切换农历的开关。  
+- true：展示切换农历的开关。 
 - false：不展示切换农历的开关。
 
 > 默认值：false
@@ -783,7 +783,7 @@ showTime?: boolean
 
 是否在弹窗内展示时间选择器。
 
-- true：展示时间选择器。  
+- true：展示时间选择器。 
 - false：不展示时间选择器。
 
 > 默认值：false
@@ -874,7 +874,7 @@ useMilitaryTime?: boolean
 
 弹窗内展示的时间选择器是否为24小时制，仅当showTime为true时生效。
 
-- true：显示24小时制。  
+- true：显示24小时制。 
 - false：显示12小时制。
 
 > 默认值：false
@@ -912,6 +912,12 @@ onAccept?: (value: DatePickerResult) => void
 
 **类型：** (value: DatePickerResult) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| value | [DatePickerResult](arkts-arkui-datepicker-comp-datepickerresult-i.md) | 是 |  |
+
 **起始版本：** 8
 
 **废弃版本：** 10
@@ -937,6 +943,12 @@ onChange?: (value: DatePickerResult) => void
 > 从API version 8开始支持，从API version 10开始废弃。建议使用onDateChange。
 
 **类型：** (value: DatePickerResult) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| value | [DatePickerResult](arkts-arkui-datepicker-comp-datepickerresult-i.md) | 是 |  |
 
 **起始版本：** 8
 

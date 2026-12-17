@@ -34,6 +34,13 @@ fail?: (data: string, code: number) => void
 
 **类型：** (data: string, code: number) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | string | 是 |  |
+| code | number | 是 |  |
+
 **起始版本：** 3
 
 **废弃版本：** 8
@@ -55,6 +62,12 @@ success: (data: ProximityResponse) => void
 距离感应数据改变后调用的回调函数，回调参数为ProximityResponse对象。
 
 **类型：** (data: ProximityResponse) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [ProximityResponse](arkts-sensorservice-system-sensor-proximityresponse-i.md) | 是 |  |
 
 **起始版本：** 3
 

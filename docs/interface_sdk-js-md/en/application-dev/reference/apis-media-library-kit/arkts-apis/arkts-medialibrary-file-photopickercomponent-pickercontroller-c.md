@@ -103,9 +103,9 @@ enterSearchPage(): Promise<void>
 
 Go to the image selector component search recommendation page.
 
-** Note: * *  
-- The picture selector component is already initialized, i.e.[onPickerControllerReady](arkts-medialibrary-file-photopickercomponent-photopickercomponent-s.md#onpickercontrollerready) The callback has been triggered.  
-- The image selector component option isSearchSupported is set to false, that is, the search box is drawn by the  
+** Note: * * 
+- The picture selector component is already initialized, i.e.[onPickerControllerReady](arkts-medialibrary-file-photopickercomponent-photopickercomponent-s.md#onpickercontrollerready) The callback has been triggered. 
+- The image selector component option isSearchSupported is set to false, that is, the search box is drawn by the 
 application.
 
 After the interface is invoked successfully, the image selector component enters the search state and displays the search recommendation page. [onPickerStateChanged](arkts-medialibrary-file-photopickercomponent-photopickercomponent-s.md#onpickerstatechanged)Callback, The parameter is [PickerState.SEARCH](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#search).
@@ -130,7 +130,7 @@ After the interface is invoked successfully, the image selector component enters
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [23800202](../errorcode-medialibrary.md#23800202-invalid-scenario-call) | Invalid call context. Possible causes:<br>         1. The picker is not ready (onPickerControllerReady has not been invoked).<br>         2. The search UI is rendered by the picker itself (that is, `isSearchSupported` is set to `true`).<br>         3. The picker is in the photo browsing view. |
+| [23800202](../errorcode-medialibrary.md#23800202-invalid-scenario-call) | Invalid call context. Possible causes:<br>  1. The picker is not ready (onPickerControllerReady has not been invoked).<br>  2. The search UI is rendered by the picker itself (that is, `isSearchSupported` is set to `true`).<br>  3. The picker is in the photo browsing view. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
 
 ## exitPhotoBrowser
@@ -161,7 +161,7 @@ exitSearchPage(): Promise<void>
 
 Exit the search page. The image selector component returns to the home page.
 
-** Note: * *  
+** Note: * * 
 - The picture selector component is currently searching, i.e.[PickerState.SEARCH](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#search).
 
 After the interface is invoked successfully, the image selector component returns to the home page and triggers the interface. [onPickerStateChanged](arkts-medialibrary-file-photopickercomponent-photopickercomponent-s.md#onpickerstatechanged)Callback, The parameter is [PickerState.DEFAULT](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#default).
@@ -197,7 +197,7 @@ navigateBackInSearchPage(): Promise<void>
 
 Go back to the previous level in the search page. Equivalent to the return operation.
 
-** Note: * *  
+** Note: * * 
 - The picture selector component is currently searching, i.e.[PickerState.SEARCH](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#search).
 
 **Since:** 26.1.0
@@ -320,8 +320,8 @@ search(searchInfo: SearchInfo): Promise<void>
 
 Trigger the image selector component search based on the given search information. The search result page is displayed in the Picker.
 
-** Note: * *  
-- The picture selector component is currently searching, i.e.[PickerState.SEARCH](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#search). If the image selector component is in the default state, call [enterSearchPage](#entersearchpage) first. Enter the search state.  
+** Note: * * 
+- The picture selector component is currently searching, i.e.[PickerState.SEARCH](arkts-medialibrary-file-photopickercomponent-pickerstate-e.md#search). If the image selector component is in the default state, call [enterSearchPage](#entersearchpage) first. Enter the search state. 
 - The search information [searchInfo](arkts-medialibrary-file-photopickercomponent-searchinfo-c.md) is not empty.
 
 **Since:** 26.1.0
@@ -435,8 +435,8 @@ This parameter takes effect only on the photo browser page. **NOT_MOVING_PHOTO**
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [23800151](../errorcode-medialibrary.md#23800151-failed-to-verify-scene-parameters) | Scene parameters validate failed, possible causes:         1. An invalid enumeration value was passed. Only MOVING_PHOTO_ENABLED and MOVING_PHOTO_DISABLED are supported for configuration. |
-| [23800202](../errorcode-medialibrary.md#23800202-invalid-scenario-call) | Invalid call context. Possible causes:         1. The API is called outside the photo browsing scenario.         2. The API is called when isMovingPhotoBadgeShown is already set to true. |
+| [23800151](../errorcode-medialibrary.md#23800151-failed-to-verify-scene-parameters) | Scene parameters validate failed, possible causes:  1. An invalid enumeration value was passed. Only MOVING_PHOTO_ENABLED and MOVING_PHOTO_DISABLED are supported for configuration. |
+| [23800202](../errorcode-medialibrary.md#23800202-invalid-scenario-call) | Invalid call context. Possible causes:  1. The API is called outside the photo browsing scenario.  2. The API is called when isMovingPhotoBadgeShown is already set to true. |
 
 ## setPhotoBrowserItem
 

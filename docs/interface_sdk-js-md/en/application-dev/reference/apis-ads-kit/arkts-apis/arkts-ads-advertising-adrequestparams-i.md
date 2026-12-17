@@ -122,11 +122,11 @@ adType?: number
 
 Requested ad type.
 
-- 1: Splash ad.  
-- 3: Native ad.  
-- 7: Rewarded ad.  
-- 8: Banner ad.  
-- 12: Interstitial ad  
+- 1: Splash ad. 
+- 3: Native ad. 
+- 7: Rewarded ad. 
+- 8: Banner ad. 
+- 12: Interstitial ad 
 - 60: Roll ad.
 
 If not set, the default is the native ad type.

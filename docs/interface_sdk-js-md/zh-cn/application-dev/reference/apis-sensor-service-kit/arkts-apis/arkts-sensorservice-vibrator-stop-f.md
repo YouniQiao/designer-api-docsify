@@ -25,7 +25,7 @@ function stop(stopMode: VibratorStopMode): Promise<void>
 
 **替代接口：** [stopVibration](arkts-sensorservice-vibrator-stopvibration-f.md#stopvibration-1)(stopMode: VibratorStopMode)
 
-**需要权限：** ohos.permission.VIBRATE
+**需要权限：** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 <!--Device-vibrator-function stop(stopMode: VibratorStopMode): Promise<void>--><!--Device-vibrator-function stop(stopMode: VibratorStopMode): Promise<void>-End-->
 
@@ -86,7 +86,7 @@ function stop(stopMode: VibratorStopMode, callback?: AsyncCallback<void>): void
 
 **替代接口：** [stopVibration](arkts-sensorservice-vibrator-stopvibration-f.md#stopvibration-2)(stopMode: VibratorStopMode, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.VIBRATE
+**需要权限：** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 <!--Device-vibrator-function stop(stopMode: VibratorStopMode, callback?: AsyncCallback<void>): void--><!--Device-vibrator-function stop(stopMode: VibratorStopMode, callback?: AsyncCallback<void>): void-End-->
 

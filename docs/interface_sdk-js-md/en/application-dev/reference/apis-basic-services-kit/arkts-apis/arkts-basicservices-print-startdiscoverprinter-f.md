@@ -17,7 +17,7 @@ Discovers printers by specifying the extension list. The discovered printers hav
 **Since:** 20
 
 **Required permissions:** 
-- API version 20 and later: ohos.permission.MANAGE_PRINT_JOB or ohos.permission.PRINT
+- API version 20 and later: ohos.permission.MANAGE_PRINT_JOB(only available for system applications) or [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 - API versions 10 to 19: N/A
 
 <!--Device-print-function startDiscoverPrinter(extensionList: Array<string>, callback: AsyncCallback<void>): void--><!--Device-print-function startDiscoverPrinter(extensionList: Array<string>, callback: AsyncCallback<void>): void-End-->
@@ -68,7 +68,7 @@ Discovers printers by specifying the extension list. The discovered printers hav
 **Since:** 20
 
 **Required permissions:** 
-- API version 20 and later: ohos.permission.MANAGE_PRINT_JOB or ohos.permission.PRINT
+- API version 20 and later: ohos.permission.MANAGE_PRINT_JOB(only available for system applications) or [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 - API versions 10 to 19: N/A
 
 <!--Device-print-function startDiscoverPrinter(extensionList: Array<string>): Promise<void>--><!--Device-print-function startDiscoverPrinter(extensionList: Array<string>): Promise<void>-End-->

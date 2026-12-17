@@ -20,7 +20,7 @@ function isGeoServiceAvailable(callback: AsyncCallback<boolean>): void
 
 **替代接口：** [isGeocoderAvailable](arkts-location-geolocationmanager-isgeocoderavailable-f.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function isGeoServiceAvailable(callback: AsyncCallback<boolean>): void--><!--Device-geolocation-function isGeoServiceAvailable(callback: AsyncCallback<boolean>): void-End-->
 
@@ -61,7 +61,7 @@ function isGeoServiceAvailable(): Promise<boolean>
 
 **替代接口：** [isGeocoderAvailable](arkts-location-geolocationmanager-isgeocoderavailable-f.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function isGeoServiceAvailable(): Promise<boolean>--><!--Device-geolocation-function isGeoServiceAvailable(): Promise<boolean>-End-->
 

@@ -16,12 +16,12 @@ Users can obtain system updates in a timely manner, improving upgrade efficiency
 
 **Implementation mechanism**
 
-- Version check: Query requests about the new version information can be sent to the upgrade package management  
-server.  
-- Download management: Network type selection, pause/resume download, and resumable transfer are supported.  
-- Installation mechanism: After the upgrade package is downloaded, it is unzipped and written to the system  
-partition to prepare for restarting the app.  
-- Status management: Maintain the upgrade task status, including querying task information, clearing abnormal  
+- Version check: Query requests about the new version information can be sent to the upgrade package management 
+server. 
+- Download management: Network type selection, pause/resume download, and resumable transfer are supported. 
+- Installation mechanism: After the upgrade package is downloaded, it is unzipped and written to the system 
+partition to prepare for restarting the app. 
+- Status management: Maintain the upgrade task status, including querying task information, clearing abnormal 
 status, and terminating the upgrade.
 
 **Since:** 9
@@ -66,12 +66,12 @@ The check process is as follows: The developer constructs request parameters. Th
 
 **Constraints**
 
-- This method depends on the upgrade package management server deployed by the vendor. Ensure that the server is  
+- This method depends on the upgrade package management server deployed by the vendor. Ensure that the server is 
 properly deployed and accessible.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-checkNewVersion(callback: AsyncCallback<CheckResult>): void--><!--Device-Updater-checkNewVersion(callback: AsyncCallback<CheckResult>): void-End-->
 
@@ -155,12 +155,12 @@ The check process is as follows: The developer constructs request parameters. Th
 
 **Constraints**
 
-- This method depends on the upgrade package management server deployed by the vendor. Ensure that the server is  
+- This method depends on the upgrade package management server deployed by the vendor. Ensure that the server is 
 properly deployed and accessible.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-checkNewVersion(): Promise<CheckResult>--><!--Device-Updater-checkNewVersion(): Promise<CheckResult>-End-->
 
@@ -231,19 +231,19 @@ The process is as follows: Verify the **clearOptions** parameter, and ensure tha
 
 **Constraints**
 
-- If the **upgrade** method fails (the status is **UPGRADE_FAIL**), you must call **clearError** to clear the  
-abnormal status.  
-- If **clearError** is not called to clear errors, the upgrade process cannot be restarted.  
+- If the **upgrade** method fails (the status is **UPGRADE_FAIL**), you must call **clearError** to clear the 
+abnormal status. 
+- If **clearError** is not called to clear errors, the upgrade process cannot be restarted. 
 - After errors are cleared, you can restart the upgrade process from the step of **checkNewVersion**.
 
 **Related methods**
 
-- **upgrade()**: installs the upgrade package. If the operation fails, call **clearError**.  
+- **upgrade()**: installs the upgrade package. If the operation fails, call **clearError**. 
 - **checkNewVersion()**: checks for a new version again. This API should be called after errors are cleared.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-clearError(versionDigestInfo: VersionDigestInfo, clearOptions: ClearOptions, callback: AsyncCallback<void>): void--><!--Device-Updater-clearError(versionDigestInfo: VersionDigestInfo, clearOptions: ClearOptions, callback: AsyncCallback<void>): void-End-->
 
@@ -328,19 +328,19 @@ The process is as follows: Verify the **clearOptions** parameter, and ensure tha
 
 **Constraints**
 
-- If the **upgrade** method fails (the status is **UPGRADE_FAIL**), you must call **clearError** to clear the  
-abnormal status.  
-- If **clearError** is not called to clear errors, the upgrade process cannot be restarted.  
+- If the **upgrade** method fails (the status is **UPGRADE_FAIL**), you must call **clearError** to clear the 
+abnormal status. 
+- If **clearError** is not called to clear errors, the upgrade process cannot be restarted. 
 - After errors are cleared, you can restart the upgrade process from the step of **checkNewVersion**.
 
 **Related methods**
 
-- **upgrade()**: installs the upgrade package. If the operation fails, call **clearError**.  
+- **upgrade()**: installs the upgrade package. If the operation fails, call **clearError**. 
 - **checkNewVersion()**: checks for a new version again. This API should be called after errors are cleared.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-clearError(versionDigestInfo: VersionDigestInfo, clearOptions: ClearOptions): Promise<void>--><!--Device-Updater-clearError(versionDigestInfo: VersionDigestInfo, clearOptions: ClearOptions): Promise<void>-End-->
 
@@ -432,23 +432,23 @@ Resumable transfer is supported. The number of bytes that have been downloaded a
 
 **Calling sequence**
 
-- You must call **checkNewVersion** to check whether a new version is available and obtain the version digest  
-information.  
-- You must first call **checkNewVersion** to check whether a new version is available. This API can be called to  
-download the upgrade package only when **isExistNewVersion** is **true**.  
-- If the value of **isExistNewVersion** is **false**, no new version is available. If this method is called, a  
+- You must call **checkNewVersion** to check whether a new version is available and obtain the version digest 
+information. 
+- You must first call **checkNewVersion** to check whether a new version is available. This API can be called to 
+download the upgrade package only when **isExistNewVersion** is **true**. 
+- If the value of **isExistNewVersion** is **false**, no new version is available. If this method is called, a 
 message will be returned, indicating that the current version is the latest version.
 
 **Related methods**
 
-- **checkNewVersion()**: checks whether a new version is available (prerequisite method).  
-- **resumeDownload()**: resumes download (called after the download is paused).  
-- **pauseDownload()**: pauses download (called during download).  
+- **checkNewVersion()**: checks whether a new version is available (prerequisite method). 
+- **resumeDownload()**: resumes download (called after the download is paused). 
+- **pauseDownload()**: pauses download (called during download). 
 - **upgrade()**: installs the upgrade package (called after the download is complete).
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-download(      versionDigestInfo: VersionDigestInfo,      downloadOptions: DownloadOptions,      callback: AsyncCallback<void>    ): void--><!--Device-Updater-download(      versionDigestInfo: VersionDigestInfo,      downloadOptions: DownloadOptions,      callback: AsyncCallback<void>    ): void-End-->
 
@@ -538,23 +538,23 @@ Resumable transfer is supported. The number of bytes that have been downloaded a
 
 **Calling sequence**
 
-- You must call **checkNewVersion** to check whether a new version is available and obtain the version digest  
-information.  
-- This method can be called to download the upgrade package only when the value of **isExistNewVersion** is  
-**true** by calling **checkNewVersion**.  
-- If the value of **isExistNewVersion** is **false**, no new version is available. If this method is called, a  
+- You must call **checkNewVersion** to check whether a new version is available and obtain the version digest 
+information. 
+- This method can be called to download the upgrade package only when the value of **isExistNewVersion** is 
+**true** by calling **checkNewVersion**. 
+- If the value of **isExistNewVersion** is **false**, no new version is available. If this method is called, a 
 message will be returned, indicating that the current version is the latest version.
 
 **Related methods**
 
-- **checkNewVersion()**: checks whether a new version is available (prerequisite method).  
-- **resumeDownload()**: resumes download (called after the download is paused).  
-- **pauseDownload()**: pauses download (called during download).  
+- **checkNewVersion()**: checks whether a new version is available (prerequisite method). 
+- **resumeDownload()**: resumes download (called after the download is paused). 
+- **pauseDownload()**: pauses download (called during download). 
 - **upgrade()**: installs the upgrade package (called after the download is complete).
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-download(versionDigestInfo: VersionDigestInfo, downloadOptions: DownloadOptions): Promise<void>--><!--Device-Updater-download(versionDigestInfo: VersionDigestInfo, downloadOptions: DownloadOptions): Promise<void>-End-->
 
@@ -646,16 +646,16 @@ The description includes the function description and version features of each c
 
 **Related methods**
 
-- **getCurrentVersionInfo()**: obtains the current version information such as the version number and device  
-name. This method can be called independently.  
-- **getCurrentVersionDescription()**: obtains the description of the current version, which can be displayed to  
-users.  
-- The two methods can be used together. You can call **getCurrentVersionInfo** to obtain basic information and  
+- **getCurrentVersionInfo()**: obtains the current version information such as the version number and device 
+name. This method can be called independently. 
+- **getCurrentVersionDescription()**: obtains the description of the current version, which can be displayed to 
+users. 
+- The two methods can be used together. You can call **getCurrentVersionInfo** to obtain basic information and 
 then call this method to obtain the detailed description for display.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getCurrentVersionDescription(      descriptionOptions: DescriptionOptions,      callback: AsyncCallback<Array<ComponentDescription>>    ): void--><!--Device-Updater-getCurrentVersionDescription(      descriptionOptions: DescriptionOptions,      callback: AsyncCallback<Array<ComponentDescription>>    ): void-End-->
 
@@ -732,16 +732,16 @@ This API obtains the description of each component of the current version from t
 
 **Related methods**
 
-- **getCurrentVersionInfo()**: obtains the current version information such as the version number and device  
-name. This method can be called independently.  
-- **getCurrentVersionDescription()**: obtains the description of the current version, which can be displayed to  
-users.  
-- The two methods can be used together. You can call **getCurrentVersionInfo** to obtain basic information and  
+- **getCurrentVersionInfo()**: obtains the current version information such as the version number and device 
+name. This method can be called independently. 
+- **getCurrentVersionDescription()**: obtains the description of the current version, which can be displayed to 
+users. 
+- The two methods can be used together. You can call **getCurrentVersionInfo** to obtain basic information and 
 then call this method to obtain the detailed description for display.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getCurrentVersionDescription(descriptionOptions: DescriptionOptions): Promise<Array<ComponentDescription>>--><!--Device-Updater-getCurrentVersionDescription(descriptionOptions: DescriptionOptions): Promise<Array<ComponentDescription>>-End-->
 
@@ -821,7 +821,7 @@ This method reads the current version information from the local system files an
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getCurrentVersionInfo(callback: AsyncCallback<CurrentVersionInfo>): void--><!--Device-Updater-getCurrentVersionInfo(callback: AsyncCallback<CurrentVersionInfo>): void-End-->
 
@@ -895,7 +895,7 @@ This method reads the current version information from the local system files an
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getCurrentVersionInfo(): Promise<CurrentVersionInfo>--><!--Device-Updater-getCurrentVersionInfo(): Promise<CurrentVersionInfo>-End-->
 
@@ -968,14 +968,14 @@ This API sends requests to the upgrade package management server to query the ve
 
 **Calling sequence**
 
-- You need to call **checkNewVersion** to check whether a new version is available and obtain the version digest  
-information.  
-- The value of **versionDigestInfo** is obtained from the result returned by calling **checkNewVersion**.  
+- You need to call **checkNewVersion** to check whether a new version is available and obtain the version digest 
+information. 
+- The value of **versionDigestInfo** is obtained from the result returned by calling **checkNewVersion**. 
 **checkNewVersion** must be called first.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getNewVersionDescription(      versionDigestInfo: VersionDigestInfo,      descriptionOptions: DescriptionOptions,      callback: AsyncCallback<Array<ComponentDescription>>    ): void--><!--Device-Updater-getNewVersionDescription(      versionDigestInfo: VersionDigestInfo,      descriptionOptions: DescriptionOptions,      callback: AsyncCallback<Array<ComponentDescription>>    ): void-End-->
 
@@ -1062,13 +1062,13 @@ This API sends requests to the upgrade package management server to query the ve
 
 **Calling sequence**
 
-- You need to call **checkNewVersion** to check whether a new version is available and obtain the version digest  
-information.  
+- You need to call **checkNewVersion** to check whether a new version is available and obtain the version digest 
+information. 
 - The value of **versionDigestInfo** is obtained from the result returned by calling **checkNewVersion**.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getNewVersionDescription(      versionDigestInfo: VersionDigestInfo,      descriptionOptions: DescriptionOptions    ): Promise<Array<ComponentDescription>>--><!--Device-Updater-getNewVersionDescription(      versionDigestInfo: VersionDigestInfo,      descriptionOptions: DescriptionOptions    ): Promise<Array<ComponentDescription>>-End-->
 
@@ -1160,28 +1160,28 @@ This API sends requests to the upgrade package management server to query the co
 
 **Calling sequence**
 
-- You must first call **checkNewVersion** to check whether a new version is available.  
+- You must first call **checkNewVersion** to check whether a new version is available. 
 - This API can be called only when the value of **isExistNewVersion** is **true**.
 
 **Related methods**
 
-- **checkNewVersion()**: checks whether a new version is available (prerequisite method).  
-- **getNewVersionInfo()**: obtains the technical information (version number and component details) of the new  
-version, which is applicable to version management and diagnosis scenarios.  
-- **getNewVersionDescription()**: obtains the description of the new version, which is used to display the  
-updated content to users.  
+- **checkNewVersion()**: checks whether a new version is available (prerequisite method). 
+- **getNewVersionInfo()**: obtains the technical information (version number and component details) of the new 
+version, which is applicable to version management and diagnosis scenarios. 
+- **getNewVersionDescription()**: obtains the description of the new version, which is used to display the 
+updated content to users. 
 - **download()**: downloads the upgrade package (subsequent method).
 
 **Constraints**
 
-- This method provides the online upgrade function, which depends on the upgrade package management server  
-deployed by the vendor.  
-- You must first call **checkNewVersion** to check whether a new version is available. This API can be called  
+- This method provides the online upgrade function, which depends on the upgrade package management server 
+deployed by the vendor. 
+- You must first call **checkNewVersion** to check whether a new version is available. This API can be called 
 only when **isExistNewVersion** is **true**.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getNewVersionInfo(callback: AsyncCallback<NewVersionInfo>): void--><!--Device-Updater-getNewVersionInfo(callback: AsyncCallback<NewVersionInfo>): void-End-->
 
@@ -1253,29 +1253,29 @@ This API sends requests to the upgrade package management server to query the co
 
 **Calling sequence**
 
-- You must first call **checkNewVersion** to check whether a new version is available.  
-- This API can be called to obtain details about the new version only when the value of **isExistNewVersion** is  
+- You must first call **checkNewVersion** to check whether a new version is available. 
+- This API can be called to obtain details about the new version only when the value of **isExistNewVersion** is 
 **true** by calling **checkNewVersion**.
 
 **Related methods**
 
-- **checkNewVersion()**: checks whether a new version is available (prerequisite method).  
-- **getNewVersionInfo()**: obtains the technical information (version number and component details) of the new  
-version, which is applicable to version management and diagnosis scenarios.  
-- **getNewVersionDescription()**: obtains the description of the new version, which is used to display the  
-updated content to users.  
+- **checkNewVersion()**: checks whether a new version is available (prerequisite method). 
+- **getNewVersionInfo()**: obtains the technical information (version number and component details) of the new 
+version, which is applicable to version management and diagnosis scenarios. 
+- **getNewVersionDescription()**: obtains the description of the new version, which is used to display the 
+updated content to users. 
 - **download()**: downloads the upgrade package (subsequent method).
 
 **Constraints**
 
-- This method provides the online upgrade function, which depends on the upgrade package management server  
-deployed by the vendor.  
-- You must first call **checkNewVersion** to check whether a new version is available. This API can be called  
+- This method provides the online upgrade function, which depends on the upgrade package management server 
+deployed by the vendor. 
+- You must first call **checkNewVersion** to check whether a new version is available. This API can be called 
 only when **isExistNewVersion** is **true**.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getNewVersionInfo(): Promise<NewVersionInfo>--><!--Device-Updater-getNewVersionInfo(): Promise<NewVersionInfo>-End-->
 
@@ -1343,27 +1343,27 @@ This method queries the status of the current upgrade task from the system upgra
 
 **Related methods**
 
-- **download()**: downloads the upgrade package. (You can call **getTaskInfo** to query the download progress and  
-status during download.)  
-- **upgrade()**: installs the upgrade package. (You can call **getTaskInfo** to query the installation progress  
-and status during installation.)  
-- **pauseDownload()**: pauses download. (You can call **getTaskInfo** to query the pause status after download is  
-paused.)  
-- **terminateUpgrade()**: terminates upgrade. (You can call **getTaskInfo** to query the task cancellation status  
+- **download()**: downloads the upgrade package. (You can call **getTaskInfo** to query the download progress and 
+status during download.) 
+- **upgrade()**: installs the upgrade package. (You can call **getTaskInfo** to query the installation progress 
+and status during installation.) 
+- **pauseDownload()**: pauses download. (You can call **getTaskInfo** to query the pause status after download is 
+paused.) 
+- **terminateUpgrade()**: terminates upgrade. (You can call **getTaskInfo** to query the task cancellation status 
 after upgrade is terminated.)
 
 **When to Call:**
 
-- You are advised to call **getTaskInfo** to query the task progress as required after calling **download** or  
-**upgrade** to start the upgrade task.  
-- During upgrade, you can obtain the progress in real time using an event listener registered by **on** or use  
-**getTaskInfo** to query the current status.  
-- In the case of an exception or interruption, you can call **getTaskInfo** to confirm the task status and  
+- You are advised to call **getTaskInfo** to query the task progress as required after calling **download** or 
+**upgrade** to start the upgrade task. 
+- During upgrade, you can obtain the progress in real time using an event listener registered by **on** or use 
+**getTaskInfo** to query the current status. 
+- In the case of an exception or interruption, you can call **getTaskInfo** to confirm the task status and 
 determine the follow-up procedure.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getTaskInfo(callback: AsyncCallback<TaskInfo>): void--><!--Device-Updater-getTaskInfo(callback: AsyncCallback<TaskInfo>): void-End-->
 
@@ -1434,27 +1434,27 @@ This method queries the status of the current upgrade task from the system upgra
 
 **Related methods**
 
-- **download()**: downloads the upgrade package. (You can call **getTaskInfo** to query the download progress and  
-status during download.)  
-- **upgrade()**: installs the upgrade package. (You can call **getTaskInfo** to query the installation progress  
-and status during installation.)  
-- **pauseDownload()**: pauses download. (You can call **getTaskInfo** to query the pause status after download is  
-paused.)  
-- **terminateUpgrade()**: terminates upgrade. (You can call **getTaskInfo** to query the task cancellation status  
+- **download()**: downloads the upgrade package. (You can call **getTaskInfo** to query the download progress and 
+status during download.) 
+- **upgrade()**: installs the upgrade package. (You can call **getTaskInfo** to query the installation progress 
+and status during installation.) 
+- **pauseDownload()**: pauses download. (You can call **getTaskInfo** to query the pause status after download is 
+paused.) 
+- **terminateUpgrade()**: terminates upgrade. (You can call **getTaskInfo** to query the task cancellation status 
 after upgrade is terminated.)
 
 **When to Call:**
 
-- You are advised to call **getTaskInfo** to query the task progress periodically after calling **download** or  
-**upgrade** to start the upgrade task.  
-- During upgrade, you can obtain the progress in real time using an event listener registered by **on** or use  
-**getTaskInfo** to query the current status.  
-- In the case of an exception or interruption, you can call **getTaskInfo** to confirm the task status and  
+- You are advised to call **getTaskInfo** to query the task progress periodically after calling **download** or 
+**upgrade** to start the upgrade task. 
+- During upgrade, you can obtain the progress in real time using an event listener registered by **on** or use 
+**getTaskInfo** to query the current status. 
+- In the case of an exception or interruption, you can call **getTaskInfo** to confirm the task status and 
 determine the follow-up procedure.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getTaskInfo(): Promise<TaskInfo>--><!--Device-Updater-getTaskInfo(): Promise<TaskInfo>-End-->
 
@@ -1523,7 +1523,7 @@ This method queries the upgrade policy configuration from the system upgrade ser
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getUpgradePolicy(callback: AsyncCallback<UpgradePolicy>): void--><!--Device-Updater-getUpgradePolicy(callback: AsyncCallback<UpgradePolicy>): void-End-->
 
@@ -1593,7 +1593,7 @@ This method queries the upgrade policy configuration from the system upgrade ser
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-getUpgradePolicy(): Promise<UpgradePolicy>--><!--Device-Updater-getUpgradePolicy(): Promise<UpgradePolicy>-End-->
 
@@ -1661,9 +1661,9 @@ The process is as follows: Confirm the event type based on **eventClassifyInfo**
 
 **API called in pairs**
 
-- This API must be used in pairs with **on()** to unregister a registered event listener.  
-- This API can be called only after a listener is registered using **on()**.  
-- You are advised to call this method after the upgrade process is complete or when the page is destroyed to  
+- This API must be used in pairs with **on()** to unregister a registered event listener. 
+- This API can be called only after a listener is registered using **on()**. 
+- You are advised to call this method after the upgrade process is complete or when the page is destroyed to 
 release resources in a timely manner.
 
 **Since:** 9
@@ -1733,15 +1733,15 @@ This method registers an upgrade event listener. The process is as follows: Cons
 
 **API called in pairs**
 
-- After a listener is registered by calling **on()**, you are advised to call **off()** to unregister the  
-listener when it is no longer needed.  
-- If **off()** is not called to unregister the listener, memory leak occurs, affecting system performance.  
+- After a listener is registered by calling **on()**, you are advised to call **off()** to unregister the 
+listener when it is no longer needed. 
+- If **off()** is not called to unregister the listener, memory leak occurs, affecting system performance. 
 - You are advised to call **off()** after the upgrade process is complete or when the page is destroyed.
 
 **Suggestions**
 
-- Register a listener before performing long-time operations such as calling **download** or **upgrade**.  
-- Unregister the listener after the operation is complete or the final event (such as **EVENT_DOWNLOAD_SUCCESS**  
+- Register a listener before performing long-time operations such as calling **download** or **upgrade**. 
+- Unregister the listener after the operation is complete or the final event (such as **EVENT_DOWNLOAD_SUCCESS** 
 or **EVENT_UPGRADE_SUCCESS**) is received.
 
 **Related methods**
@@ -1819,19 +1819,19 @@ The process is as follows: Disconnect from the network. Save the progress status
 
 **API called in pairs**
 
-- This API must be used in pairs with **resumeDownload()** to pause and resume the download process. After the  
+- This API must be used in pairs with **resumeDownload()** to pause and resume the download process. After the 
 download is paused, call **resumeDownload()** to resume the download.
 
 **State transition description**
 
-- After the download is paused, you can call **resumeDownload()** to resume the download.  
-- After the download is paused, you can call **getTaskInfo()** to query the current task status.  
-- After the download is paused, you cannot directly call **upgrade()** to install the upgrade package. You must  
+- After the download is paused, you can call **resumeDownload()** to resume the download. 
+- After the download is paused, you can call **getTaskInfo()** to query the current task status. 
+- After the download is paused, you cannot directly call **upgrade()** to install the upgrade package. You must 
 resume the download and complete the installation first.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-pauseDownload(      versionDigestInfo: VersionDigestInfo,      pauseDownloadOptions: PauseDownloadOptions,      callback: AsyncCallback<void>    ): void--><!--Device-Updater-pauseDownload(      versionDigestInfo: VersionDigestInfo,      pauseDownloadOptions: PauseDownloadOptions,      callback: AsyncCallback<void>    ): void-End-->
 
@@ -1915,19 +1915,19 @@ The process is as follows: Disconnect from the network. Save the progress status
 
 **API called in pairs**
 
-- This API must be used in pairs with **resumeDownload()** to pause and resume the download process. After the  
+- This API must be used in pairs with **resumeDownload()** to pause and resume the download process. After the 
 download is paused, call **resumeDownload()** to resume the download.
 
 **State transition description**
 
-- After the download is paused, you can call **resumeDownload()** to resume the download.  
-- After the download is paused, you can call **getTaskInfo()** to query the current task status.  
-- After the download is paused, you cannot directly call **upgrade()** to install the upgrade package. You must  
+- After the download is paused, you can call **resumeDownload()** to resume the download. 
+- After the download is paused, you can call **getTaskInfo()** to query the current task status. 
+- After the download is paused, you cannot directly call **upgrade()** to install the upgrade package. You must 
 resume the download and complete the installation first.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-pauseDownload(versionDigestInfo: VersionDigestInfo, pauseDownloadOptions: PauseDownloadOptions): Promise<void>--><!--Device-Updater-pauseDownload(versionDigestInfo: VersionDigestInfo, pauseDownloadOptions: PauseDownloadOptions): Promise<void>-End-->
 
@@ -2018,12 +2018,12 @@ The process is as follows: Read the progress status saved when the download is p
 
 **API called in pairs**
 
-- This API must be used in pairs with **pauseDownload()** to pause and resume the download process.  
+- This API must be used in pairs with **pauseDownload()** to pause and resume the download process. 
 - This API can be called to resume download only after **pauseDownload()** is called to pause download.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-resumeDownload(      versionDigestInfo: VersionDigestInfo,      resumeDownloadOptions: ResumeDownloadOptions,      callback: AsyncCallback<void>    ): void--><!--Device-Updater-resumeDownload(      versionDigestInfo: VersionDigestInfo,      resumeDownloadOptions: ResumeDownloadOptions,      callback: AsyncCallback<void>    ): void-End-->
 
@@ -2107,12 +2107,12 @@ The process is as follows: Read the progress status saved when the download is p
 
 **API called in pairs**
 
-- This API must be used in pairs with **pauseDownload()** to pause and resume the download process.  
+- This API must be used in pairs with **pauseDownload()** to pause and resume the download process. 
 - This API can be called to resume download only after **pauseDownload()** is called to pause download.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-resumeDownload(versionDigestInfo: VersionDigestInfo, resumeDownloadOptions: ResumeDownloadOptions): Promise<void>--><!--Device-Updater-resumeDownload(versionDigestInfo: VersionDigestInfo, resumeDownloadOptions: ResumeDownloadOptions): Promise<void>-End-->
 
@@ -2200,7 +2200,7 @@ The process is as follows: Verify the validity of the policy parameters. Write t
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-setUpgradePolicy(policy: UpgradePolicy, callback: AsyncCallback<void>): void--><!--Device-Updater-setUpgradePolicy(policy: UpgradePolicy, callback: AsyncCallback<void>): void-End-->
 
@@ -2278,7 +2278,7 @@ The process is as follows: Verify the validity of the policy parameters. Write t
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-setUpgradePolicy(policy: UpgradePolicy): Promise<void>--><!--Device-Updater-setUpgradePolicy(policy: UpgradePolicy): Promise<void>-End-->
 
@@ -2357,21 +2357,21 @@ The process is as follows: Check the current task status, and only download or i
 
 **State transition description**
 
-- This method can be called to terminate the upgrade only during the download or installation process.  
-- After the task is terminated, the task status changes to canceled.  
-- After the task is terminated, you can call **getTaskInfo** to query the current task status.  
-- If you need to perform the upgrade again after the upgrade is terminated, you are advised to call  
+- This method can be called to terminate the upgrade only during the download or installation process. 
+- After the task is terminated, the task status changes to canceled. 
+- After the task is terminated, you can call **getTaskInfo** to query the current task status. 
+- If you need to perform the upgrade again after the upgrade is terminated, you are advised to call 
 **clearError** to clear errors and restart the upgrade.
 
 **Related methods**
 
-- **download()**\/**upgrade()**: method that can be terminated.  
-- **getTaskInfo()**: queries the task status.  
+- **download()**\/**upgrade()**: method that can be terminated. 
+- **getTaskInfo()**: queries the task status. 
 - **clearError()**: clears errors. Call this API if the upgrade needs to be restarted.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-terminateUpgrade(callback: AsyncCallback<void>): void--><!--Device-Updater-terminateUpgrade(callback: AsyncCallback<void>): void-End-->
 
@@ -2440,21 +2440,21 @@ The process is as follows: Check the current task status, and only download or i
 
 **State transition description**
 
-- This method can be called to terminate the upgrade only during the download or installation process.  
-- After the task is terminated, the task status changes to canceled.  
-- After the task is terminated, you can call **getTaskInfo** to query the current task status.  
-- If you need to perform the upgrade again after the upgrade is terminated, you are advised to call  
+- This method can be called to terminate the upgrade only during the download or installation process. 
+- After the task is terminated, the task status changes to canceled. 
+- After the task is terminated, you can call **getTaskInfo** to query the current task status. 
+- If you need to perform the upgrade again after the upgrade is terminated, you are advised to call 
 **clearError** to clear errors and restart the upgrade.
 
 **Related methods**
 
-- **download()**\/**upgrade()**: method that can be terminated.  
-- **getTaskInfo()**: queries the task status.  
+- **download()**\/**upgrade()**: method that can be terminated. 
+- **getTaskInfo()**: queries the task status. 
 - **clearError()**: clears errors. Call this API if the upgrade needs to be restarted.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-terminateUpgrade(): Promise<void>--><!--Device-Updater-terminateUpgrade(): Promise<void>-End-->
 
@@ -2525,13 +2525,13 @@ This method is called in the installation phase of the online upgrade process. T
 
 **Calling sequence**
 
-- Before calling this method to perform upgrade, you must call **checkNewVersion** to check whether a new version  
+- Before calling this method to perform upgrade, you must call **checkNewVersion** to check whether a new version 
 is available first and then call **download** to download the upgrade package.
 
 **State transition description**
 
-- Call this method to install the upgrade package only after the download is complete.  
-- During the installation process, you can call **terminateUpgrade()** to terminate the upgrade.  
+- Call this method to install the upgrade package only after the download is complete. 
+- During the installation process, you can call **terminateUpgrade()** to terminate the upgrade. 
 - After the installation is complete, the device will restart to apply the new version.
 
 **Failure handling**
@@ -2540,7 +2540,7 @@ If the **upgrade** method fails (the status is **UPGRADE_FAIL**), you must call 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-upgrade(versionDigestInfo: VersionDigestInfo, upgradeOptions: UpgradeOptions, callback: AsyncCallback<void>): void--><!--Device-Updater-upgrade(versionDigestInfo: VersionDigestInfo, upgradeOptions: UpgradeOptions, callback: AsyncCallback<void>): void-End-->
 
@@ -2631,8 +2631,8 @@ Before calling this method to perform upgrade, you must call **checkNewVersion**
 
 **State transition description**
 
-- Call this method to install the upgrade package only after the download is complete.  
-- During the installation process, you can call **terminateUpgrade()** to terminate the upgrade.  
+- Call this method to install the upgrade package only after the download is complete. 
+- During the installation process, you can call **terminateUpgrade()** to terminate the upgrade. 
 - After the installation is complete, the device will restart to apply the new version.
 
 **Failure handling**
@@ -2641,7 +2641,7 @@ If the **upgrade** method fails (the status is **UPGRADE_FAIL**), you must call 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_SYSTEM
+**Required permissions:** [ohos.permission.UPDATE_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_system)
 
 <!--Device-Updater-upgrade(versionDigestInfo: VersionDigestInfo, upgradeOptions: UpgradeOptions): Promise<void>--><!--Device-Updater-upgrade(versionDigestInfo: VersionDigestInfo, upgradeOptions: UpgradeOptions): Promise<void>-End-->
 

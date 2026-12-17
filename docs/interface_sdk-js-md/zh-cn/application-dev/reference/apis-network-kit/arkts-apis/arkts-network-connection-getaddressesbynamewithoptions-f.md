@@ -16,7 +16,7 @@ function getAddressesByNameWithOptions(host: string, option?: QueryOptions): Pro
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

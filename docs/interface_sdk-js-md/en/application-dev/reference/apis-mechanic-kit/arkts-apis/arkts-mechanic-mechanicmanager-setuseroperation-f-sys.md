@@ -16,7 +16,7 @@ Sets a user operation.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.CONNECT_MECHANIC_HARDWARE
+**Required permissions:** [ohos.permission.CONNECT_MECHANIC_HARDWARE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_mechanic_hardware)
 
 <!--Device-mechanicManager-function setUserOperation(operation: Operation, mac: string, params: string): void--><!--Device-mechanicManager-function setUserOperation(operation: Operation, mac: string, params: string): void-End-->
 

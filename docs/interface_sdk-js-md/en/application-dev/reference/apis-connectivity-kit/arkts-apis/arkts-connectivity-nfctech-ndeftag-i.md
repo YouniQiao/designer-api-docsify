@@ -30,7 +30,7 @@ Checks whether this NDEF tag can be set to read-only.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -181,7 +181,7 @@ Reads the NDEF message from the NDEF tag. This API uses a promise to return the 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -214,7 +214,7 @@ Reads the NDEF message from the NDEF tag. This API uses an asynchronous callback
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -247,7 +247,7 @@ Sets the NDEF tag to read-only. This API uses a promise to return the result.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -309,7 +309,7 @@ Sets the NDEF tag to read-only. This API uses an asynchronous callback to return
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -373,7 +373,7 @@ Writes a **Message** object to the NDEF tag. This API uses a promise to return t
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -412,7 +412,7 @@ Writes a **Message** object to the NDEF tag. This API uses an asynchronous callb
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 

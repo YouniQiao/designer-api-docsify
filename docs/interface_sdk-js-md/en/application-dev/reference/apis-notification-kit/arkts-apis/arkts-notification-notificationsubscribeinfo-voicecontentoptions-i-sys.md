@@ -22,7 +22,7 @@ enabled?: boolean
 
 Whether to subscribe to the voice broadcast content of a notification.
 
-- **true**: yes.  
+- **true**: yes. 
 - **false**: no. The default value is **false**.
 
 **Type:** boolean

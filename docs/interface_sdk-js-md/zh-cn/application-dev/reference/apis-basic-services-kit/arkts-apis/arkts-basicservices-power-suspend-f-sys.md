@@ -17,7 +17,7 @@ function suspend(isImmediate?: boolean): void
 **起始版本：** 9
 
 **需要权限：** 
-- API版本19+：ohos.permission.POWER_MANAGER
+- API版本19+：[ohos.permission.POWER_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpower_manager)
 - API版本9-18：N/A
 
 <!--Device-power-function suspend(isImmediate?: boolean): void--><!--Device-power-function suspend(isImmediate?: boolean): void-End-->
@@ -65,7 +65,7 @@ function suspend(isImmediate?: boolean, mode?: InvokeMode): void | Promise<void>
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.POWER_MANAGER
+**需要权限：** [ohos.permission.POWER_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpower_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -88,6 +88,6 @@ function suspend(isImmediate?: boolean, mode?: InvokeMode): void | Promise<void>
 | --- | --- |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [4900101](../errorcode-power.md#4900101-连接服务失败) | Failed to connect to the service. |
-| [4900701](../errorcode-power.md#4900701-设备灭屏失败) | Failed to suspend the device. Possible causes:         1. Not allowed to turn off the screen during the exam. |
+| [4900701](../errorcode-power.md#4900701-设备灭屏失败) | Failed to suspend the device. Possible causes:  1. Not allowed to turn off the screen during the exam. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. This API cannot work in car devices. |

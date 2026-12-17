@@ -16,7 +16,7 @@ Obtain the MAC address of a Wi-Fi device. Wi-Fi must be enabled. The MAC address
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.GET_WIFI_LOCAL_MAC and ohos.permission.GET_WIFI_INFO
+**Required permissions:** [ohos.permission.GET_WIFI_LOCAL_MAC](../../../security/AccessToken/restricted-permissions.md#ohospermissionget_wifi_local_mac) and [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 **Atomic service API:** This API can be used in atomic services since API version 26.0.1.
 

@@ -12,7 +12,7 @@ export interface CachedGnssLocationsRequest
 
 **替代接口：** [CachedGnssLocationsRequest](arkts-location-geolocationmanager-cachedgnsslocationsrequest-i.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-export interface CachedGnssLocationsRequest--><!--Device-geolocation-export interface CachedGnssLocationsRequest-End-->
 

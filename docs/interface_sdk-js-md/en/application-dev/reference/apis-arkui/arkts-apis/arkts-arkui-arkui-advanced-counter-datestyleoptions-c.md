@@ -100,6 +100,12 @@ If the value is **undefined**, the default value is used.
 
 **Type:** (date: DateData) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| date | [DateData](arkts-arkui-arkui-advanced-counter-datedata-c.md) | Yes |  |
+
 **Since:** 11
 
 **Model restriction:** This API can be used only in the stage model.

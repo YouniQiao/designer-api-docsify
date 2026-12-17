@@ -14,7 +14,7 @@ function removeStartupTaskResult(startupTask: string): void
 
 删除指定启动任务或so预加载任务的初始化结果。
 
-- 输入为启动任务名时，删除指定启动任务的初始化结果。  
+- 输入为启动任务名时，删除指定启动任务的初始化结果。 
 - 输入为so文件时，将该so文件置为未加载，缓存中已加载的so文件不会被移除。
 
 **起始版本：** 12
@@ -35,7 +35,7 @@ function removeStartupTaskResult(startupTask: string): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 
 **示例**
 

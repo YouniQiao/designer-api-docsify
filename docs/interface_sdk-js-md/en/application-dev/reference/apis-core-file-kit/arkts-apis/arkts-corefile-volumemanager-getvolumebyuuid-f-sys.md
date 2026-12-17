@@ -16,7 +16,7 @@ Obtains information about a volume based on the UUID. This API uses an asynchron
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.STORAGE_MANAGER
+**Required permissions:** [ohos.permission.STORAGE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager)
 
 <!--Device-volumeManager-function getVolumeByUuid(uuid: string, callback: AsyncCallback<Volume>): void--><!--Device-volumeManager-function getVolumeByUuid(uuid: string, callback: AsyncCallback<Volume>): void-End-->
 
@@ -66,7 +66,7 @@ Obtains information about a volume based on the universally unique identifier (U
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.STORAGE_MANAGER
+**Required permissions:** [ohos.permission.STORAGE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager)
 
 <!--Device-volumeManager-function getVolumeByUuid(uuid: string): Promise<Volume>--><!--Device-volumeManager-function getVolumeByUuid(uuid: string): Promise<Volume>-End-->
 

@@ -80,9 +80,9 @@ Icon size. Percentage is not supported. Abnormal values are handled as the defau
 
 Default value:
 
-- When **ChipOptions.size** is **ChipSize.SMALL**, the default value is  
-**{width: $r('sys.float.chip_small_icon_size'), height: $r('sys.float.chip_small_icon_size')}**  
-- When **ChipOptions.size** is **ChipSize.NORMAL**, the default value is  
+- When **ChipOptions.size** is **ChipSize.SMALL**, the default value is 
+**{width: $r('sys.float.chip_small_icon_size'), height: $r('sys.float.chip_small_icon_size')}** 
+- When **ChipOptions.size** is **ChipSize.NORMAL**, the default value is 
 **{width: $r('sys.float.chip_normal_icon_size'), height: $r('sys.float.chip_normal_icon_size')}**
 
 Unit: vp

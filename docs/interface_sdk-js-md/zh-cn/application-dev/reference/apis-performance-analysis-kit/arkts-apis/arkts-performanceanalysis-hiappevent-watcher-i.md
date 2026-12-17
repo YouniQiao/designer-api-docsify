@@ -72,6 +72,13 @@ appEventGroups：回调事件集合。
 
 **类型：** (domain: string, appEventGroups: Array&lt;[AppEventGroup](arkts-performanceanalysis-hiappevent-appeventgroup-i.md)&gt;) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| domain | string | 是 |  |
+| appEventGroups | Array&lt;[AppEventGroup](arkts-performanceanalysis-hiappevent-appeventgroup-i.md)&gt; | 是 |  |
+
 **起始版本：** 11
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
@@ -95,6 +102,14 @@ curSize：在本次回调触发时的订阅事件总大小，单位为byte；
 holder：订阅数据持有者对象，可以通过其对订阅事件进行处理。
 
 **类型：** (curRow: number, curSize: number, holder: AppEventPackageHolder) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| curRow | number | 是 |  |
+| curSize | number | 是 |  |
+| holder | [AppEventPackageHolder](arkts-performanceanalysis-hiappevent-appeventpackageholder-c.md) | 是 |  |
 
 **起始版本：** 9
 

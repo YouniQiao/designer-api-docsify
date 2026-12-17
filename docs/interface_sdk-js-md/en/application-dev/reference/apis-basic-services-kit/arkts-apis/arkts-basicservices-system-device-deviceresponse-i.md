@@ -206,8 +206,8 @@ Screen pixel density, which indicates the number of pixels per inch on the scree
 screenShape: 'rect' | 'circle'
 ```
 
-Screen shape. The options are as follows:  
-- **rect**: rectangular screen  
+Screen shape. The options are as follows: 
+- **rect**: rectangular screen 
 - **circle**: round screen
 
 **Type:** 'rect' &#124; 'circle'

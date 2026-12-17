@@ -18,7 +18,7 @@ Obtains the product ID of a remote Bluetooth device.
 
 **Required permissions:** 
 - API version 16 and later: N/A
-- API versions 11 to 15: ohos.permission.ACCESS_BLUETOOTH and ohos.permission.MANAGE_BLUETOOTH
+- API versions 11 to 15: [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth) and [ohos.permission.MANAGE_BLUETOOTH](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_bluetooth)
 
 **Model restriction:** This API can be used only in the stage model.
 

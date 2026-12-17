@@ -16,7 +16,7 @@ Obtains the authentication data for system update verification. This API uses a 
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_SYSTEM
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_SYSTEM](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_system)
 
 **Model restriction:** This API can be used only in the stage model.
 

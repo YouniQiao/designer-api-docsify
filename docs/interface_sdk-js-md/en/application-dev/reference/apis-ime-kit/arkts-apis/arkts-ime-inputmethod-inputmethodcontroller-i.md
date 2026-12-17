@@ -4,7 +4,7 @@
 interface InputMethodController
 ```
 
-In the following API examples, you need to use [getController]_[getController](arkts-ime-inputmethod-getcontroller-f.md) to obtain the InputMethodController instance and then invoke the corresponding method through the instance. <br> <br>InputMethodController is an input method client controller that provides core capabilities for foreground applications to interact with input methods. After obtaining an instance through `inputMethod.getController()`, you can perform the following operations: <br> <br>- Binding management: Create a binding with the input method through [attach]_[attach](#attach-1). Run the [detach](#detach-1) command to unbind the user. The attach and detach functions must be used in pairs. <br>-Keyboard control: Press [showTextInput](#showtextinput-1) to start the soft keyboard and enter the editing state. Press [hideTextInput](#hidetextinput-1) to hide the soft keyboard and exit the editing state. showTextInput and hideTextInput must be used in pairs. <br>-Synchronize the editing box status: The [updateCursor](#updatecursor-1), [changeSelection](#changeselection) _, and [updateAttribute](#updateattribute-1) interfaces are used to synchronize the editing box status information such as the cursor, selection area, and attribute to the input method. <br>-Event subscription: The on('insertText') and on('deleteLeft') interfaces are used to subscribe to the text operation events sent by the input method application. <br> <br> Typical invoking sequence: `getController()` → `attach()` → `showTextInput()`/`hideTextInput()` → `detach()` <br> <br>  
+In the following API examples, you need to use [getController]_[getController](arkts-ime-inputmethod-getcontroller-f.md) to obtain the InputMethodController instance and then invoke the corresponding method through the instance. <br> <br>InputMethodController is an input method client controller that provides core capabilities for foreground applications to interact with input methods. After obtaining an instance through `inputMethod.getController()`, you can perform the following operations: <br> <br>- Binding management: Create a binding with the input method through [attach]_[attach](#attach-1). Run the [detach](#detach-1) command to unbind the user. The attach and detach functions must be used in pairs. <br>-Keyboard control: Press [showTextInput](#showtextinput-1) to start the soft keyboard and enter the editing state. Press [hideTextInput](#hidetextinput-1) to hide the soft keyboard and exit the editing state. showTextInput and hideTextInput must be used in pairs. <br>-Synchronize the editing box status: The [updateCursor](#updatecursor-1), [changeSelection](#changeselection) _, and [updateAttribute](#updateattribute-1) interfaces are used to synchronize the editing box status information such as the cursor, selection area, and attribute to the input method. <br>-Event subscription: The on('insertText') and on('deleteLeft') interfaces are used to subscribe to the text operation events sent by the input method application. <br> <br> Typical invoking sequence: `getController()` → `attach()` → `showTextInput()`/`hideTextInput()` → `detach()` <br> <br> 
 > ** Note: ** <br>
 > <br>
 > attach and detach must be used together, and showTextInput and hideTextInput must be used together. Otherwise, resource leakage or status inconsistency may occur. In ArkTS dynamic calls, BusinessError 401 is thrown when an invalid event type or callback function is passed in on/off. When registering a listener, callback must be a function. When listening is canceled, if callback is not transferred or null or undefined is transferred, all callbacks of the event are removed. If other values are transferred, the event must be a function.
@@ -27,7 +27,7 @@ import { inputMethod } from '@kit.IMEKit';
 attach(showKeyboard: boolean, textConfig: TextConfig, callback: AsyncCallback<void>): void
 ```
 
-The self-drawn control is bound to the input method. Use the callback asynchronous callback. <br> <br> Meaning/Function: Establishing the binding relationship between the self-drawn control and the input method application is the prerequisite for the self-drawn control to use the input method function. <br> <br>Application scenario: When a self-drawn control(non-native edit box) needs to interact with the input method, this API must be called to bind the control. When the native editing box is focused, the system automatically binds the editing box. You do not need to call this interface. <br> <br>After the binding is successful, the self-drawn control can call showTextInput/hideTextInput to control the keyboard display and hiding, call updateCursor/changeSelection to synchronize the edit box status, and subscribe to input method events. <br> <br>Prerequisites/Pre-operations: The window where the self-drawn control is located must be in the focus state. Otherwise, the binding will fail. <br> <br>Cooperation/restriction relationship between related interfaces: attach and detach must be used together. Interfaces such as showTextInput, hideTextInput, and updateCursor can be called only after attach is called. <br> <br> Differences and selection principles of similar interfaces: <br> <br>- attach: UIContext does not need to be transferred, which is applicable to the scenario of binding self-drawn controls of API version 10 or later. <br>- attachWithUIContext: UIContext needs to be transferred, which is applicable to the stage model scenario of API version 23 and later and supports more binding options. <br>-Selection principle: For stage model applications of API version 23 and later, attachWithUIContext is preferred to obtain more complete binding options. <br> <br>  
+The self-drawn control is bound to the input method. Use the callback asynchronous callback. <br> <br> Meaning/Function: Establishing the binding relationship between the self-drawn control and the input method application is the prerequisite for the self-drawn control to use the input method function. <br> <br>Application scenario: When a self-drawn control(non-native edit box) needs to interact with the input method, this API must be called to bind the control. When the native editing box is focused, the system automatically binds the editing box. You do not need to call this interface. <br> <br>After the binding is successful, the self-drawn control can call showTextInput/hideTextInput to control the keyboard display and hiding, call updateCursor/changeSelection to synchronize the edit box status, and subscribe to input method events. <br> <br>Prerequisites/Pre-operations: The window where the self-drawn control is located must be in the focus state. Otherwise, the binding will fail. <br> <br>Cooperation/restriction relationship between related interfaces: attach and detach must be used together. Interfaces such as showTextInput, hideTextInput, and updateCursor can be called only after attach is called. <br> <br> Differences and selection principles of similar interfaces: <br> <br>- attach: UIContext does not need to be transferred, which is applicable to the scenario of binding self-drawn controls of API version 10 or later. <br>- attachWithUIContext: UIContext needs to be transferred, which is applicable to the stage model scenario of API version 23 and later and supports more binding options. <br>-Selection principle: For stage model applications of API version 23 and later, attachWithUIContext is preferred to obtain more complete binding options. <br> <br> 
 > **Note:** <br>
 > <br>
 > You need to invoke this interface to bind the self-drawn control to the input method before using the following functions: Display/hide the keyboard, update the cursor information, change the selection range of the edit box, save the configuration information, listen to and process the information or commands sent by the input method application, and the like. <br>
@@ -83,7 +83,7 @@ inputMethod.getController().attach(true, textConfig, (err: BusinessError) => {
 attach(showKeyboard: boolean, textConfig: TextConfig): Promise<void>
 ```
 
-The self-drawn control is bound to the input method. Use the promise asynchronous callback. <br> <br>  
+The self-drawn control is bound to the input method. Use the promise asynchronous callback. <br> <br> 
 > **Note:** <br>
 > <br>
 > You need to invoke this interface to bind the self-drawn control to the input method before using the following functions: Display/hide the keyboard, update the cursor information, change the selection range of the edit box, save configuration information, listen to and process information or commands sent by the input method application, and the like. <br>
@@ -143,7 +143,7 @@ inputMethod.getController().attach(true, textConfig).then(() => {
 attach(showKeyboard: boolean, textConfig: TextConfig, requestKeyboardReason: RequestKeyboardReason): Promise<void>
 ```
 
-The self-drawn control is bound to the input method. Use the promise asynchronous callback. <br> <br>  
+The self-drawn control is bound to the input method. Use the promise asynchronous callback. <br> <br> 
 > **Note:** <br>
 > <br>
 > You need to invoke this interface to bind the self-drawn control to the input method before using the following functions: Display/hide the keyboard, update the cursor information, change the selection range of the edit box, save configuration information, listen to and process information or commands sent by the input method application, and the like. <br>
@@ -206,7 +206,7 @@ inputMethod.getController().attach(true, textConfig, requestKeyboardReason).then
 attachWithUIContext(uiContext: UIContext, textConfig: TextConfig, attachOptions?: AttachOptions): Promise<void>
 ```
 
-The self-drawn control is bound to the input method. Use the promise asynchronous callback. <br> <br>  
+The self-drawn control is bound to the input method. Use the promise asynchronous callback. <br> <br> 
 > **Note:** <br>
 > <br>
 > You need to invoke this interface to bind the self-drawn control to the input method before using the following functions: Display/hide the keyboard, update the cursor information, change the selection range of the edit box, save configuration information, listen to and process information or commands sent by the input method application, and the like. In ArkTS dynamic calls, when the action queue is full or the queue times out, the binding is aborted and BusinessError 12800006 is returned via Promise Reject. Wait until the operation is complete before initiating another request. If an asynchronous task fails to be created or a framework report fails to be submitted, use BusinessError 12800008. This error code is used when an operation is canceled if there is no dedicated error code for the operation. If the asynchronous input or result return channel cannot be prepared and there are no pending exceptions, the BusinessError 12800008 is thrown synchronously. When a native layer bind or unbind operation cannot be performed in sequence, the operation is aborted and BusinessError 12800003 is returned. If a native task cannot enter the queue or wait for execution times out, the session status is not changed.
@@ -444,7 +444,7 @@ inputMethod.getController().detach().then(() => {
 discardTypingText(): Promise<void>
 ```
 
-Discards the text that is being typed. This API uses a promise to return the result. <br> <br>  
+Discards the text that is being typed. This API uses a promise to return the result. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > This API can be called after the edit box is attached to an input method.
@@ -487,7 +487,7 @@ inputMethod.getController().discardTypingText().then(() => {
 hideSoftKeyboard(callback: AsyncCallback<void>): void
 ```
 
-Hides the soft keyboard. This API uses an asynchronous callback to return the result. <br> <br>Meaning/Function: Forcibly hides the soft keyboard of the current input method. <br> <br>Usage scenarios: Used when a system application needs to forcibly hide the input method soft keyboard. <br> <br>Use effect: The input method soft keyboard is hidden. <br> <br>Preconditions: This API can be called only when the edit box is attached to the input method. <br> <br>Differences between similar APIs and selection principles: <br> <br>- **hideSoftKeyboard**: for system applications, requires the **ohos.permission.CONNECT_IME_ABILITY** permission, and only hides the keyboard without exiting the editing state. <br>- **hideTextInput**: for self-drawn controls, hides the keyboard and exits the editing state, and can re-enter the editing state by calling **showTextInput** again. <br>- Selection principle: self-drawn controls use **hideTextInput**; system applications with the required permission use **hideSoftKeyboard**. <br> <br>  
+Hides the soft keyboard. This API uses an asynchronous callback to return the result. <br> <br>Meaning/Function: Forcibly hides the soft keyboard of the current input method. <br> <br>Usage scenarios: Used when a system application needs to forcibly hide the input method soft keyboard. <br> <br>Use effect: The input method soft keyboard is hidden. <br> <br>Preconditions: This API can be called only when the edit box is attached to the input method. <br> <br>Differences between similar APIs and selection principles: <br> <br>- **hideSoftKeyboard**: for system applications, requires the **ohos.permission.CONNECT_IME_ABILITY** permission, and only hides the keyboard without exiting the editing state. <br>- **hideTextInput**: for self-drawn controls, hides the keyboard and exits the editing state, and can re-enter the editing state by calling **showTextInput** again. <br>- Selection principle: self-drawn controls use **hideTextInput**; system applications with the required permission use **hideSoftKeyboard**. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > This API can be called only when the text box is attached to the input method. That is, it can be called to <br>
@@ -495,7 +495,7 @@ Hides the soft keyboard. This API uses an asynchronous callback to return the re
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.CONNECT_IME_ABILITY
+**Required permissions:** [ohos.permission.CONNECT_IME_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_ime_ability)
 
 <!--Device-InputMethodController-hideSoftKeyboard(callback: AsyncCallback<void>): void--><!--Device-InputMethodController-hideSoftKeyboard(callback: AsyncCallback<void>): void-End-->
 
@@ -535,7 +535,7 @@ inputMethod.getController().hideSoftKeyboard((err: BusinessError) => {
 hideSoftKeyboard(): Promise<void>
 ```
 
-Hides the soft keyboard. This API uses a promise to return the result. <br> <br>  
+Hides the soft keyboard. This API uses a promise to return the result. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > This API can be called only when the edit box is attached to the input method. That is, it can be called to <br>
@@ -543,7 +543,7 @@ Hides the soft keyboard. This API uses a promise to return the result. <br> <br>
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.CONNECT_IME_ABILITY
+**Required permissions:** [ohos.permission.CONNECT_IME_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_ime_ability)
 
 <!--Device-InputMethodController-hideSoftKeyboard(): Promise<void>--><!--Device-InputMethodController-hideSoftKeyboard(): Promise<void>-End-->
 
@@ -581,7 +581,7 @@ inputMethod.getController().hideSoftKeyboard().then(() => {
 hideTextInput(callback: AsyncCallback<void>): void
 ```
 
-Exits the text editing mode. This API uses an asynchronous callback to return the result. <br> <br>Meaning/Function: Hides the soft keyboard and makes the edit box exit the text editing state. <br> <br>Usage scenarios: Called when a self-drawn control no longer needs input, for example, when the user taps an area outside the edit box or switches to another page. <br> <br>Use effect: The soft keyboard is hidden, and the edit box exits the editing state. Calling this API does not unbind the input method. Calling **showTextInput** again can re-enter the editing state. <br> <br>Preconditions: Call [attach](#attach-1) to complete the attachment first, and call **showTextInput** to enter the editing state. <br> <br>Usage with related APIs: **hideTextInput** and **showTextInput** must be used in pairs. If input is needed again after **hideTextInput** is called, you must call **showTextInput** first to re-enter the editing state; other editing operations cannot be called directly. <br> <br>Differences between similar APIs and selection principles: <br> <br>- **hideTextInput**: For self-drawn controls, exits the editing state without detachment, and can re-enter via **showTextInput**. It is suitable for scenarios where a self-drawn control needs to temporarily hide the keyboard. <br>- **hideSoftKeyboard**: For system applications, requires the **ohos.permission.CONNECT_IME_ABILITY** permission. It only hides the keyboard without changing the editing state. <br>- Selection principle: Self-drawn controls should preferentially use **hideTextInput**; system applications with special requirements should use **hideSoftKeyboard**. <br> <br>  
+Exits the text editing mode. This API uses an asynchronous callback to return the result. <br> <br>Meaning/Function: Hides the soft keyboard and makes the edit box exit the text editing state. <br> <br>Usage scenarios: Called when a self-drawn control no longer needs input, for example, when the user taps an area outside the edit box or switches to another page. <br> <br>Use effect: The soft keyboard is hidden, and the edit box exits the editing state. Calling this API does not unbind the input method. Calling **showTextInput** again can re-enter the editing state. <br> <br>Preconditions: Call [attach](#attach-1) to complete the attachment first, and call **showTextInput** to enter the editing state. <br> <br>Usage with related APIs: **hideTextInput** and **showTextInput** must be used in pairs. If input is needed again after **hideTextInput** is called, you must call **showTextInput** first to re-enter the editing state; other editing operations cannot be called directly. <br> <br>Differences between similar APIs and selection principles: <br> <br>- **hideTextInput**: For self-drawn controls, exits the editing state without detachment, and can re-enter via **showTextInput**. It is suitable for scenarios where a self-drawn control needs to temporarily hide the keyboard. <br>- **hideSoftKeyboard**: For system applications, requires the **ohos.permission.CONNECT_IME_ABILITY** permission. It only hides the keyboard without changing the editing state. <br>- Selection principle: Self-drawn controls should preferentially use **hideTextInput**; system applications with special requirements should use **hideSoftKeyboard**. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > If the soft keyboard is displayed when this API is called, it will be hidden. <br>
@@ -630,7 +630,7 @@ inputMethod.getController().hideTextInput((err: BusinessError) => {
 hideTextInput(): Promise<void>
 ```
 
-Exits the text editing mode. This API uses a promise to return the result. <br> <br>  
+Exits the text editing mode. This API uses a promise to return the result. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > If the soft keyboard is displayed when this API is called, it will be hidden. <br>
@@ -1658,7 +1658,7 @@ inputMethod.getController().on('getTextIndexAtCursor', () => {
 on(type: 'setPreviewText', callback: SetPreviewTextCallback): void
 ```
 
-Subscribes to the event for text preview operations in an input method application. This API uses an asynchronous callback to return the result. <br> <br>  
+Subscribes to the event for text preview operations in an input method application. This API uses an asynchronous callback to return the result. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > To use the text preview function, you need to subscribe to this event before calling <br>
@@ -1715,7 +1715,7 @@ console.info(`All callbacks unsubscribed from setPreviewText`);
 on(type: 'finishTextPreview', callback: Callback<void>): void
 ```
 
-Subscribes to the event of finishing text preview. This API uses an asynchronous callback to return the result. <br> <br>  
+Subscribes to the event of finishing text preview. This API uses an asynchronous callback to return the result. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > To use the text preview function, you need to subscribe to this event before calling <br>
@@ -1795,7 +1795,7 @@ onSetPreviewTextWithStyle(callback: SetPreviewTextWithStyleCallback): void
 recvMessage(msgHandler?: MessageHandler): void
 ```
 
-Registers or unregisters MessageHandler. <br> <br>  
+Registers or unregisters MessageHandler. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > The [MessageHandler](arkts-ime-inputmethod-messagehandler-i.md) object is globally unique. After multiple registrations, <br>
@@ -1886,7 +1886,7 @@ Requests system input capability. This API uses a promise to return the result. 
 sendMessage(msgId: string, msgParam?: ArrayBuffer): Promise<void>
 ```
 
-Send a custom communication to an IME application. Use Promise asynchronous callbacks. <br> <br>  
+Send a custom communication to an IME application. Use Promise asynchronous callbacks. <br> <br> 
 > **Note:** <br>
 > <br>
 > This interface can be invoked only when the edit box is bound to the input method and the input method is in full experience mode. <br>
@@ -1916,7 +1916,7 @@ Send a custom communication to an IME application. Use Promise asynchronous call
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:                 1. Incorrect parameter types. 2. Incorrect parameter length. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Incorrect parameter types. 2. Incorrect parameter length. |
 | [12800003](../errorcode-inputmethod-framework.md#12800003-input-method-client-error) | input method client error. Possible causes: 1.the edit box is not focused. 2.no edit box is bound to current input method application. 3.ipc failed due to the large amount of data transferred or other reasons. |
 | [12800008](../errorcode-inputmethod-framework.md#12800008-input-method-manager-service-error) | input method manager service error. Possible cause: a system error, such as null pointer, IPC exception. |
 | [12800009](../errorcode-inputmethod-framework.md#12800009-input-method-client-detached) | input method client detached. |
@@ -2039,7 +2039,7 @@ inputMethod.getController().setCallingWindow(windowId).then(() => {
 showSoftKeyboard(callback: AsyncCallback<void>): void
 ```
 
-Shows the soft keyboard. This API uses an asynchronous callback to return the result. <br> <br>Meaning/Function: Forcibly displays the soft keyboard of the current input method. <br> <br>Usage scenarios: Used when a system application needs to forcibly display the input method soft keyboard (for example, a Settings application testing an input method). <br> <br>Use effect: The input method soft keyboard is displayed. <br> <br>Preconditions: This API can be called only when the edit box is attached to the input method. <br> <br>Differences between similar APIs and selection principles: <br> <br>- **showSoftKeyboard**: for system applications, requires the **ohos.permission.CONNECT_IME_ABILITY** permission, and only displays the keyboard without changing the editing state. <br>- **showTextInput**: for self-drawn controls, requires attachment first, and pulls up the keyboard and enters the editing state. <br>- Selection principle: use **showTextInput** for self-drawn controls; use **showSoftKeyboard** for system applications with the required permission. <br> <br>  
+Shows the soft keyboard. This API uses an asynchronous callback to return the result. <br> <br>Meaning/Function: Forcibly displays the soft keyboard of the current input method. <br> <br>Usage scenarios: Used when a system application needs to forcibly display the input method soft keyboard (for example, a Settings application testing an input method). <br> <br>Use effect: The input method soft keyboard is displayed. <br> <br>Preconditions: This API can be called only when the edit box is attached to the input method. <br> <br>Differences between similar APIs and selection principles: <br> <br>- **showSoftKeyboard**: for system applications, requires the **ohos.permission.CONNECT_IME_ABILITY** permission, and only displays the keyboard without changing the editing state. <br>- **showTextInput**: for self-drawn controls, requires attachment first, and pulls up the keyboard and enters the editing state. <br>- Selection principle: use **showTextInput** for self-drawn controls; use **showSoftKeyboard** for system applications with the required permission. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > This API can be called only when the text box is bound to the input method. That is, it can be called to show <br>
@@ -2047,7 +2047,7 @@ Shows the soft keyboard. This API uses an asynchronous callback to return the re
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.CONNECT_IME_ABILITY
+**Required permissions:** [ohos.permission.CONNECT_IME_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_ime_ability)
 
 <!--Device-InputMethodController-showSoftKeyboard(callback: AsyncCallback<void>): void--><!--Device-InputMethodController-showSoftKeyboard(callback: AsyncCallback<void>): void-End-->
 
@@ -2087,7 +2087,7 @@ inputMethod.getController().showSoftKeyboard((err: BusinessError) => {
 showSoftKeyboard(): Promise<void>
 ```
 
-Shows the soft keyboard. This API uses a promise to return the result. <br> <br>  
+Shows the soft keyboard. This API uses a promise to return the result. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > This API can be called only when the edit box is attached to the input method. That is, it can be called to <br>
@@ -2095,7 +2095,7 @@ Shows the soft keyboard. This API uses a promise to return the result. <br> <br>
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.CONNECT_IME_ABILITY
+**Required permissions:** [ohos.permission.CONNECT_IME_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_ime_ability)
 
 <!--Device-InputMethodController-showSoftKeyboard(): Promise<void>--><!--Device-InputMethodController-showSoftKeyboard(): Promise<void>-End-->
 
@@ -2133,7 +2133,7 @@ inputMethod.getController().showSoftKeyboard().then(() => {
 showTextInput(callback: AsyncCallback<void>): void
 ```
 
-Enters the text editing mode. This API uses an asynchronous callback to return the result. <br> <br>Meaning/Function: Pulls up the soft keyboard and puts the edit box into the text editing state. <br> <br>Usage scenarios: Called when a self-drawn control needs to display the soft keyboard to start text input after being attached to the input method. <br> <br>Use effect: The soft keyboard is displayed, and the edit box enters the editable text input state. <br> <br>Preconditions: Call [attach](#attach-1) to complete the attachment first. Otherwise, error code 12800009 is reported. <br> <br>Usage with related APIs: **showTextInput** and **hideTextInput** must be used in pairs. After **hideTextInput** is called to exit the editing state, **showTextInput** must be called again to re-enter the editing state. <br> <br>Differences between similar APIs and selection principles: <br> <br>- **showTextInput**: For self-drawn controls. It must be called after **attach** completes the binding. It applies to self-drawn control scenarios and is the standard way to display the keyboard. <br>- **showSoftKeyboard**: For system applications. It requires the **ohos.permission.CONNECT_IME_ABILITY** permission. It applies to scenarios where a system application needs to forcibly display the keyboard. <br>- Selection principle: For self-drawn controls, use **showTextInput** preferentially. Use **showSoftKeyboard** only for system applications with special requirements. <br> <br>  
+Enters the text editing mode. This API uses an asynchronous callback to return the result. <br> <br>Meaning/Function: Pulls up the soft keyboard and puts the edit box into the text editing state. <br> <br>Usage scenarios: Called when a self-drawn control needs to display the soft keyboard to start text input after being attached to the input method. <br> <br>Use effect: The soft keyboard is displayed, and the edit box enters the editable text input state. <br> <br>Preconditions: Call [attach](#attach-1) to complete the attachment first. Otherwise, error code 12800009 is reported. <br> <br>Usage with related APIs: **showTextInput** and **hideTextInput** must be used in pairs. After **hideTextInput** is called to exit the editing state, **showTextInput** must be called again to re-enter the editing state. <br> <br>Differences between similar APIs and selection principles: <br> <br>- **showTextInput**: For self-drawn controls. It must be called after **attach** completes the binding. It applies to self-drawn control scenarios and is the standard way to display the keyboard. <br>- **showSoftKeyboard**: For system applications. It requires the **ohos.permission.CONNECT_IME_ABILITY** permission. It applies to scenarios where a system application needs to forcibly display the keyboard. <br>- Selection principle: For self-drawn controls, use **showTextInput** preferentially. Use **showSoftKeyboard** only for system applications with special requirements. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > After the edit box is attached to an input method, this API can be called to start the soft keyboard and enter <br>
@@ -2179,7 +2179,7 @@ inputMethod.getController().showTextInput((err: BusinessError) => {
 showTextInput(): Promise<void>
 ```
 
-Enters the text editing mode. This API uses a promise to return the result. <br> <br>  
+Enters the text editing mode. This API uses a promise to return the result. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > After the edit box is attached to an input method, this API can be called to start the soft keyboard and enter <br>
@@ -2223,7 +2223,7 @@ inputMethod.getController().showTextInput().then(() => {
 showTextInput(requestKeyboardReason: RequestKeyboardReason): Promise<void>
 ```
 
-Enters the text editing mode. This API uses a promise to return the result. <br> <br>  
+Enters the text editing mode. This API uses a promise to return the result. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > After the edit box is attached to an input method, this API can be called to start the soft keyboard and enter <br>
@@ -2275,7 +2275,7 @@ inputMethod.getController().showTextInput(requestKeyboardReason).then(() => {
 stopInputSession(callback: AsyncCallback<boolean>): void
 ```
 
-Ends this input session. This API uses an asynchronous callback to return the result. <br> <br>Meaning/Function: Ends the current input session and hides the soft keyboard. <br> <br>Usage scenarios: Called when an application needs to proactively end the input session (for example, when the user has completed the input operation). <br> <br>Use effect: The soft keyboard is hidden and the input session ends. <br> <br>Preconditions: This API can be called only when the edit box is attached to the input method, that is, after the edit control is tapped. <br> <br>Usage with related APIs: **stopInputSession** hides the soft keyboard and ends the input session. If the **attach**\/**showTextInput**\/**hideTextInput**\/**detach** flow of a self-drawn control is used, it is recommended that you use **hideTextInput** instead of **stopInputSession**. <br> <br>  
+Ends this input session. This API uses an asynchronous callback to return the result. <br> <br>Meaning/Function: Ends the current input session and hides the soft keyboard. <br> <br>Usage scenarios: Called when an application needs to proactively end the input session (for example, when the user has completed the input operation). <br> <br>Use effect: The soft keyboard is hidden and the input session ends. <br> <br>Preconditions: This API can be called only when the edit box is attached to the input method, that is, after the edit control is tapped. <br> <br>Usage with related APIs: **stopInputSession** hides the soft keyboard and ends the input session. If the **attach**\/**showTextInput**\/**hideTextInput**\/**detach** flow of a self-drawn control is used, it is recommended that you use **hideTextInput** instead of **stopInputSession**. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > This API can be called only when the text box is bound to the input method. That is, it can be called to end <br>
@@ -2324,7 +2324,7 @@ inputMethod.getController().stopInputSession((err: BusinessError, result: boolea
 stopInputSession(): Promise<boolean>
 ```
 
-Ends this input session. This API uses a promise to return the result. <br> <br>  
+Ends this input session. This API uses a promise to return the result. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > This API can be called only when the edit box is attached to the input method. That is, it can be called to end <br>
@@ -2571,7 +2571,7 @@ inputMethod.getController().updateCursor(cursorInfo).then(() => {
 stopInput(callback: AsyncCallback<boolean>): void
 ```
 
-Ends this input session. This API uses an asynchronous callback to return the result. <br> <br>  
+Ends this input session. This API uses an asynchronous callback to return the result. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > This API can be called only when the edit box is attached to the input method. That is, it can be called to end <br>
@@ -2617,7 +2617,7 @@ inputMethod.getController().stopInput((err: BusinessError, result: boolean) => {
 stopInput(): Promise<boolean>
 ```
 
-Ends this input session. This API uses a promise to return the result. <br> <br>  
+Ends this input session. This API uses a promise to return the result. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > This API can be called only when the edit box is attached to the input method. That is, it can be called to end <br>

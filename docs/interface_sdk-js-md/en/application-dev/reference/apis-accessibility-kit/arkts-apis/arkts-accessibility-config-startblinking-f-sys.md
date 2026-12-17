@@ -16,7 +16,7 @@ Enables the flash or screen for blinking reminders.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.WRITE_ACCESSIBILITY_CONFIG
+**Required permissions:** [ohos.permission.WRITE_ACCESSIBILITY_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionwrite_accessibility_config)
 
 **Model restriction:** This API can be used only in the stage model.
 

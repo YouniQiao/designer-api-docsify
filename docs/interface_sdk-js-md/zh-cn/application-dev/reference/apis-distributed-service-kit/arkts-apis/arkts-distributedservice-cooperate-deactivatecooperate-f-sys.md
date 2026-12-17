@@ -16,7 +16,7 @@ function deactivateCooperate(isUnchained: boolean, callback: AsyncCallback<void>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.COOPERATE_MANAGER
+**需要权限：** [ohos.permission.COOPERATE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncooperate_manager)
 
 <!--Device-cooperate-function deactivateCooperate(isUnchained: boolean, callback: AsyncCallback<void>): void--><!--Device-cooperate-function deactivateCooperate(isUnchained: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -71,7 +71,7 @@ function deactivateCooperate(isUnchained: boolean): Promise<void>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.COOPERATE_MANAGER
+**需要权限：** [ohos.permission.COOPERATE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncooperate_manager)
 
 <!--Device-cooperate-function deactivateCooperate(isUnchained: boolean): Promise<void>--><!--Device-cooperate-function deactivateCooperate(isUnchained: boolean): Promise<void>-End-->
 

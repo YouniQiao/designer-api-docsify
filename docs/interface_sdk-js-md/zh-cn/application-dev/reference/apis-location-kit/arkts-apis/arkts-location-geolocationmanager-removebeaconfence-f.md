@@ -18,7 +18,7 @@ function removeBeaconFence(beaconFence?: BeaconFence): Promise<void>
 
 **需要权限：** 
 - API版本25+：N/A
-- API版本20-24：ohos.permission.LOCATION and ohos.permission.APPROXIMATELY_LOCATION
+- API版本20-24：[ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 **原子化服务API：** 从API版本20开始，该接口支持在原子化服务中使用。
 

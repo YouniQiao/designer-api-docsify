@@ -20,7 +20,7 @@ function off(type: 'streamChange', callback?: Callback<number>): void
 
 **替代接口：** streamChange
 
-**需要权限：** ohos.permission.MANAGE_WIFI_CONNECTION
+**需要权限：** [ohos.permission.MANAGE_WIFI_CONNECTION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_connection)
 
 <!--Device-wifi-function off(type: 'streamChange', callback?: Callback<number>): void--><!--Device-wifi-function off(type: 'streamChange', callback?: Callback<number>): void-End-->
 
@@ -69,7 +69,7 @@ function off(type: 'hotspotStaJoin', callback?: Callback<StationInfo>): void
 
 **替代接口：** hotspotStaJoin
 
-**需要权限：** ohos.permission.MANAGE_WIFI_HOTSPOT
+**需要权限：** [ohos.permission.MANAGE_WIFI_HOTSPOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_hotspot)
 
 <!--Device-wifi-function off(type: 'hotspotStaJoin', callback?: Callback<StationInfo>): void--><!--Device-wifi-function off(type: 'hotspotStaJoin', callback?: Callback<StationInfo>): void-End-->
 
@@ -118,7 +118,7 @@ function off(type: 'hotspotStaLeave', callback?: Callback<StationInfo>): void
 
 **替代接口：** hotspotStaLeave
 
-**需要权限：** ohos.permission.MANAGE_WIFI_HOTSPOT
+**需要权限：** [ohos.permission.MANAGE_WIFI_HOTSPOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_hotspot)
 
 <!--Device-wifi-function off(type: 'hotspotStaLeave', callback?: Callback<StationInfo>): void--><!--Device-wifi-function off(type: 'hotspotStaLeave', callback?: Callback<StationInfo>): void-End-->
 

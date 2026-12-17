@@ -16,7 +16,7 @@ Queries specified task details. Creates a group based on GroupConfig
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.DOWNLOAD_SESSION_MANAGER or ohos.permission.UPLOAD_SESSION_MANAGER
+**需要权限：** [ohos.permission.DOWNLOAD_SESSION_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissiondownload_session_manager) or [ohos.permission.UPLOAD_SESSION_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupload_session_manager)
 
 <!--Device-agent-function query(id: string, callback: AsyncCallback<TaskInfo>): void--><!--Device-agent-function query(id: string, callback: AsyncCallback<TaskInfo>): void-End-->
 
@@ -52,7 +52,7 @@ Queries specified task details.
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.DOWNLOAD_SESSION_MANAGER or ohos.permission.UPLOAD_SESSION_MANAGER
+**需要权限：** [ohos.permission.DOWNLOAD_SESSION_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissiondownload_session_manager) or [ohos.permission.UPLOAD_SESSION_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupload_session_manager)
 
 <!--Device-agent-function query(id: string): Promise<TaskInfo>--><!--Device-agent-function query(id: string): Promise<TaskInfo>-End-->
 

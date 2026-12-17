@@ -16,7 +16,7 @@ function openFormManagerCrossBundle(want: Want): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.PUBLISH_FORM_CROSS_BUNDLE
+**需要权限：** [ohos.permission.PUBLISH_FORM_CROSS_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpublish_form_cross_bundle)
 
 <!--Device-formProvider-function openFormManagerCrossBundle(want: Want): void--><!--Device-formProvider-function openFormManagerCrossBundle(want: Want): void-End-->
 

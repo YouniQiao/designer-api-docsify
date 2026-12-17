@@ -20,7 +20,7 @@ Queries all groups of a contact. This API uses an asynchronous callback to retur
 
 **Substitutes:** [queryGroups](#querygroups-2)(context: Context, callback: AsyncCallback&lt;Array&lt;Group&gt;&gt;)
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryGroups(callback: AsyncCallback<Array<Group>>): void--><!--Device-contact-function queryGroups(callback: AsyncCallback<Array<Group>>): void-End-->
 
@@ -58,7 +58,7 @@ Queries all groups of a contact. This API uses an asynchronous callback to retur
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryGroups(context: Context, callback: AsyncCallback<Array<Group>>): void--><!--Device-contact-function queryGroups(context: Context, callback: AsyncCallback<Array<Group>>): void-End-->
 
@@ -115,7 +115,7 @@ Queries all groups of a contact based on the specified holder. This API uses an 
 
 **Substitutes:** [queryGroups](#querygroups-4)(context: Context, holder: Holder, callback: AsyncCallback&lt;Array&lt;Group&gt;&gt;)
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryGroups(holder: Holder, callback: AsyncCallback<Array<Group>>): void--><!--Device-contact-function queryGroups(holder: Holder, callback: AsyncCallback<Array<Group>>): void-End-->
 
@@ -158,7 +158,7 @@ Queries all groups of a contact based on the specified holder. This API uses an 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryGroups(context: Context, holder: Holder, callback: AsyncCallback<Array<Group>>): void--><!--Device-contact-function queryGroups(context: Context, holder: Holder, callback: AsyncCallback<Array<Group>>): void-End-->
 
@@ -220,7 +220,7 @@ Queries all groups of a contact based on the specified holder. This API uses a p
 
 **Substitutes:** [queryGroups](#querygroups-6)(context: Context, holder?: Holder)
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryGroups(holder?: Holder): Promise<Array<Group>>--><!--Device-contact-function queryGroups(holder?: Holder): Promise<Array<Group>>-End-->
 
@@ -264,7 +264,7 @@ Queries all groups of a contact based on the specified holder. This API uses a p
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function queryGroups(context: Context, holder?: Holder): Promise<Array<Group>>--><!--Device-contact-function queryGroups(context: Context, holder?: Holder): Promise<Array<Group>>-End-->
 

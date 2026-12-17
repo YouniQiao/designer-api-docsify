@@ -179,14 +179,14 @@ The features of multiple attributes depend on the settings of **copyOption**, in
 
 Since API version 20, copied text from the **Text** component includes HTML-formatted content in the pasteboard.
 
-- When the **Text** component contains child elements, only [Span](arkts-arkui-span-comp.md) and [ImageSpan](arkts-arkui-imagespan-comp.md) support HTML-formatted pasteboard content.  
+- When the **Text** component contains child elements, only [Span](arkts-arkui-span-comp.md) and [ImageSpan](arkts-arkui-imagespan-comp.md) support HTML-formatted pasteboard content. 
 - For styled strings, refer to [toHtml](../arkts-apis/arkts-arkui-styledstring-c.md#tohtml) for supported HTML conversion scope.
 
 When **copyOption** is set to **CopyOptions.InApp** or **CopyOptions.LocalDevice**:
 
-- A long press on the text will display a menu that offers the copy and select-all options.  
-- By default, selected text is draggable. To disable dragging, set **draggable** to **false**.  
-- To support **Ctrl+C** copying, also set [textSelectable](#textselectable) to  
+- A long press on the text will display a menu that offers the copy and select-all options. 
+- By default, selected text is draggable. To disable dragging, set **draggable** to **false**. 
+- To support **Ctrl+C** copying, also set [textSelectable](#textselectable) to 
 **TextSelectableMode.SELECTABLE_FOCUSABLE**.
 
 The **Text** component listens for **onClick**, which is a non-bubbling event. To allow parent components to respond to clicks within the **Text** area, use [parallelGesture](arkts-arkui-common-comp-commonmethod-c.md#parallelgesture) on the parent. For implementation guidance, see [Example 7: Setting Text Recognition](../../../reference/apis-arkui/arkui-ts/ts-basic-components-text.md#example-7-setting-text-recognition).
@@ -855,11 +855,11 @@ Sets the font size adjustment strategy for adaptive text layout. If this API is 
 
 The available modes are as follows:
 
-- **MAX_LINES_FIRST**: prioritizes using the [maxLines](#maxlines) attribute to control text  
-height. If the **maxLines** setting results in a layout beyond the layout constraints, the text will shrink to a font size between [minFontSize](#minfontsize) and [maxFontSize](#maxfontsize) to allow for more content to be shown.  
-- **MIN_FONT_SIZE_FIRST**: prioritizes using the **minFontSize** attribute to control text height. If the text fits  
-on one line at **minFontSize**, the system attempts to increase the font size between **minFontSize** and **maxFontSize** to fill the line with the largest available font size. If the text cannot fit on a single line even at **minFontSize**, it sticks with **minFontSize**.  
-- **LAYOUT_CONSTRAINT_FIRST**: prioritizes using layout constraints to control text height. If the resultant layout  
+- **MAX_LINES_FIRST**: prioritizes using the [maxLines](#maxlines) attribute to control text 
+height. If the **maxLines** setting results in a layout beyond the layout constraints, the text will shrink to a font size between [minFontSize](#minfontsize) and [maxFontSize](#maxfontsize) to allow for more content to be shown. 
+- **MIN_FONT_SIZE_FIRST**: prioritizes using the **minFontSize** attribute to control text height. If the text fits 
+on one line at **minFontSize**, the system attempts to increase the font size between **minFontSize** and **maxFontSize** to fill the line with the largest available font size. If the text cannot fit on a single line even at **minFontSize**, it sticks with **minFontSize**. 
+- **LAYOUT_CONSTRAINT_FIRST**: prioritizes using layout constraints to control text height. If the resultant layout 
 is beyond the layout constraints, the text will shrink to a font size between **minFontSize** and **maxFontSize** to respect the layout constraints. If the text still extends beyond the layout constraints after shrinking to **minFontSize**, the lines that exceed the constraints are deleted.
 
 **Since:** 10
@@ -1476,8 +1476,8 @@ Sets whether to optimize trailing spaces at line endings during text layout, res
 
 When **Text.optimizeTrailingSpace** is set to **true**:
 
-* Trailing space optimization applies to multi-line text, single-line text, and text and image layouts (particularly noticeable with **TextAlign.Center** or **TextAlign.End**).  
-* For text containing only spaces, decoration lines, shadows, and background colors follow the space text display.  
+* Trailing space optimization applies to multi-line text, single-line text, and text and image layouts (particularly noticeable with **TextAlign.Center** or **TextAlign.End**). 
+* For text containing only spaces, decoration lines, shadows, and background colors follow the space text display. 
 * Leading spaces are not optimized. When text with trailing spaces wraps, trailing spaces on each line are optimized based on component width.
 
 When optimizing pure space text by setting [optimizeTrailingSpace](#optimizetrailingspace) to **true**, you cannot simultaneously set [backgroundColor](arkts-arkui-common-comp-commonmethod-c.md#backgroundcolor-1), [decoration](#decoration), and [textAlign](#textalign) attributes.
@@ -1797,8 +1797,8 @@ The text takes up the full width of the **Text** component.
 
 The vertical position of the text paragraph can be controlled by the [align](arkts-arkui-common-comp-commonmethod-c.md#align-1) attribute, but the horizontal position cannot be controlled by **align** in this component. The specific effects are as follows:
 
-- **Alignment.TopStart**, **Alignment.Top**, **Alignment.TopEnd**: Content aligns to the top.  
-- **Alignment.Start**, **Alignment.Center**, **Alignment.End**: Content is centered vertically.  
+- **Alignment.TopStart**, **Alignment.Top**, **Alignment.TopEnd**: Content aligns to the top. 
+- **Alignment.Start**, **Alignment.Center**, **Alignment.End**: Content is centered vertically. 
 - **Alignment.BottomStart**, **Alignment.Bottom**, **Alignment.BottomEnd:** Content aligns to the bottom.
 
 When **textAlign** is set to **TextAlign.JUSTIFY**, the [wordBreak](#wordbreak) property must be configured according to the text content. The last line of text aligns to the start horizontally and does not participate in justification.
@@ -1933,25 +1933,25 @@ Sets the display mode for overflowing text.
 
 When [TextOverflowOptions](arkts-arkui-text-comp-textoverflowoptions-i.md) is set to **TextOverflow.None**, **TextOverflow.Clip**, or **TextOverflow.Ellipsis**:
 
-- **TextOverflow.None** or **TextOverflow.Clip**: Text is truncated when it exceeds the maximum number of lines.  
-- **TextOverflow.Ellipsis**: An ellipsis (...) is used to represent text overflow.  
-- This must be used with [maxLines](#maxlines) for the settings to take effect.  
-- Line breaking behavior is controlled by [wordBreak](#wordbreak). By default, it uses  
-**WordBreak.BREAK_WORD**, which breaks text by word (for example, English text is broken at word boundaries). To break text by character, set **wordBreak** to **WordBreak.BREAK_ALL**.  
-- Line wrapping behavior is governed by [lineBreakStrategy](#linebreakstrategy) which takes  
-effect only when [wordBreak](#wordbreak) is not **WordBreak.BREAK_ALL**. Hyphens are not supported.  
-- Since API version 11, it is recommended that you configure both [textOverflow](#textoverflow)  
+- **TextOverflow.None** or **TextOverflow.Clip**: Text is truncated when it exceeds the maximum number of lines. 
+- **TextOverflow.Ellipsis**: An ellipsis (...) is used to represent text overflow. 
+- This must be used with [maxLines](#maxlines) for the settings to take effect. 
+- Line breaking behavior is controlled by [wordBreak](#wordbreak). By default, it uses 
+**WordBreak.BREAK_WORD**, which breaks text by word (for example, English text is broken at word boundaries). To break text by character, set **wordBreak** to **WordBreak.BREAK_ALL**. 
+- Line wrapping behavior is governed by [lineBreakStrategy](#linebreakstrategy) which takes 
+effect only when [wordBreak](#wordbreak) is not **WordBreak.BREAK_ALL**. Hyphens are not supported. 
+- Since API version 11, it is recommended that you configure both [textOverflow](#textoverflow) 
 and [wordBreak](#wordbreak) to control truncation behavior. For details, see [Example 4: Setting Text Wrapping and Line Breaking](../../../reference/apis-arkui/arkui-ts/ts-basic-components-text.md#example-4-setting-text-wrapping-and-line-breaking) <!--RP1--><!--RP1End-->.
 
 When **TextOverflowOptions** is set to **TextOverflow.MARQUEE**:
 
-- Text scrolls horizontally within a single line.  
-- The [maxLines](#maxlines), [copyOption](#copyoption), and [selection](#selection) attributes do not take effect, and special text entities cannot be recognized (that is, the attributes do not take effect when **enable** in [enableDataDetector](#enabledatadetector) is set to **true**).  
-- The [clip](arkts-arkui-common-comp-commonmethod-c.md#clip-1) attribute of the **Text** component defaults to **true**.  
-- [CustomSpan](../arkts-apis/arkts-arkui-customspan-c.md) is not supported in marquee mode.  
-- Behavior of [textAlign](#textalign): If the text does not scroll, **textAlign** applies; if  
-the text scrolls, **textAlign** is ignored.  
-- Since API version 12, **TextOverflow.MARQUEE** is available for the **ImageSpan** component, where the text and  
+- Text scrolls horizontally within a single line. 
+- The [maxLines](#maxlines), [copyOption](#copyoption), and [selection](#selection) attributes do not take effect, and special text entities cannot be recognized (that is, the attributes do not take effect when **enable** in [enableDataDetector](#enabledatadetector) is set to **true**). 
+- The [clip](arkts-arkui-common-comp-commonmethod-c.md#clip-1) attribute of the **Text** component defaults to **true**. 
+- [CustomSpan](../arkts-apis/arkts-arkui-customspan-c.md) is not supported in marquee mode. 
+- Behavior of [textAlign](#textalign): If the text does not scroll, **textAlign** applies; if 
+the text scrolls, **textAlign** is ignored. 
+- Since API version 12, **TextOverflow.MARQUEE** is available for the **ImageSpan** component, where the text and 
 images are allowed to scroll within a single line.
 
 **Since:** 7

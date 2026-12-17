@@ -16,7 +16,7 @@ Unsubscribes from Bluetooth device scan result reporting events.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -68,7 +68,7 @@ Unsubscribes from Bluetooth device scan result reporting events.
 **Since:** 18
 
 **Required permissions:** 
-- API version 18 and later: ohos.permission.ACCESS_BLUETOOTH
+- API version 18 and later: [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 - API versions 12 to 17: N/A
 
 **Model restriction:** This API can be used only in the stage model.
@@ -118,7 +118,7 @@ Unsubscribes from the Bluetooth pairing state change event.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -167,7 +167,7 @@ Unsubscribes from the pairing request event.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -216,7 +216,7 @@ Unsubscribes from the battery information change event of the peer device.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **Model restriction:** This API can be used only in the stage model.
 

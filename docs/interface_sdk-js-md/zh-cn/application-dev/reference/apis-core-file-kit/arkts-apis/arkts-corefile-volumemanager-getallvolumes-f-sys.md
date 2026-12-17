@@ -16,7 +16,7 @@ function getAllVolumes(callback: AsyncCallback<Array<Volume>>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.STORAGE_MANAGER
+**需要权限：** [ohos.permission.STORAGE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager)
 
 <!--Device-volumeManager-function getAllVolumes(callback: AsyncCallback<Array<Volume>>): void--><!--Device-volumeManager-function getAllVolumes(callback: AsyncCallback<Array<Volume>>): void-End-->
 
@@ -67,7 +67,7 @@ function getAllVolumes(): Promise<Array<Volume>>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.STORAGE_MANAGER
+**需要权限：** [ohos.permission.STORAGE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager)
 
 <!--Device-volumeManager-function getAllVolumes(): Promise<Array<Volume>>--><!--Device-volumeManager-function getAllVolumes(): Promise<Array<Volume>>-End-->
 

@@ -16,7 +16,7 @@ Disable screen lock showing for os account local userId. This only becomes effec
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.ACCESS_SCREEN_LOCK
+**Required permissions:** [ohos.permission.ACCESS_SCREEN_LOCK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_screen_lock)
 
 <!--Device-screenLock-function setScreenLockDisabled(disable: boolean, userId: int): Promise<boolean>--><!--Device-screenLock-function setScreenLockDisabled(disable: boolean, userId: int): Promise<boolean>-End-->
 

@@ -16,7 +16,7 @@ function switchInputMethod(bundleName: string, subtypeId?: string): Promise<void
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.CONNECT_IME_ABILITY
+**需要权限：** [ohos.permission.CONNECT_IME_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_ime_ability)
 
 <!--Device-inputMethod-function switchInputMethod(bundleName: string, subtypeId?: string): Promise<void>--><!--Device-inputMethod-function switchInputMethod(bundleName: string, subtypeId?: string): Promise<void>-End-->
 

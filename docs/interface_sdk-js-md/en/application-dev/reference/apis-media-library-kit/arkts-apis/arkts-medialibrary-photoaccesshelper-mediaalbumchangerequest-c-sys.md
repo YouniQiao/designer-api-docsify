@@ -32,7 +32,7 @@ The current album must be hidden. The input album must be a source album or a us
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -67,12 +67,12 @@ Creates a MediaAlbumChangeRequest instance.
 
 The album name must meet the following requirements:
 
-- The total length of the album name must be between 1 and 255 characters.  
+- The total length of the album name must be between 1 and 255 characters. 
 - It must not contain any invalid characters, which are:
 
 . .. \ / : * ? " ' ` &lt; &gt; | { } [ ]
 
-- The characters are case insensitive.  
+- The characters are case insensitive. 
 - Duplicate album names are not allowed.
 
 **Since:** 11
@@ -135,7 +135,7 @@ Deletes user albums. This API uses a promise to return the result.
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-MediaAlbumChangeRequest-static deleteAlbums(context: Context, albums: Array<Album>): Promise<void>--><!--Device-MediaAlbumChangeRequest-static deleteAlbums(context: Context, albums: Array<Album>): Promise<void>-End-->
 
@@ -203,7 +203,7 @@ Deletes user albums by URI. This API uses a promise to return the result.
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-MediaAlbumChangeRequest-static deleteAlbumsWithUri(context: Context, albumUris: Array<string>): Promise<void>--><!--Device-MediaAlbumChangeRequest-static deleteAlbumsWithUri(context: Context, albumUris: Array<string>): Promise<void>-End-->
 
@@ -664,8 +664,8 @@ Operates album attribute.
 **Since:** 26.0.0
 
 **Required permissions:** 
-- API version 26: ohos.permission.ACCESS_MEDIALIB_THUMB_DB
-- API version 26 and later: ohos.permission.ACCESS_MEDIALIB_THUMB_DB or ohos.permission.WRITE_IMAGEVIDEO
+- API version 26: [ohos.permission.ACCESS_MEDIALIB_THUMB_DB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_medialib_thumb_db)
+- API version 26 and later: [ohos.permission.ACCESS_MEDIALIB_THUMB_DB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_medialib_thumb_db) or [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -1259,7 +1259,7 @@ Sets whether the albums can be synced to cloud storage or family storage. This A
 
 **Since:** 22
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-MediaAlbumChangeRequest-static setUploadStatus(context: Context, albums: Album[], allowUpload: boolean): Promise<void>--><!--Device-MediaAlbumChangeRequest-static setUploadStatus(context: Context, albums: Album[], allowUpload: boolean): Promise<void>-End-->
 

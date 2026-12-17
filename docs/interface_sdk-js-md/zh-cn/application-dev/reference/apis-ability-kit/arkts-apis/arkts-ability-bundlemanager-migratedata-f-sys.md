@@ -16,7 +16,7 @@ function migrateData(sourcePaths: Array<string>, destinationPath: string): Promi
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.MIGRATE_DATA
+**需要权限：** [ohos.permission.MIGRATE_DATA](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmigrate_data)
 
 <!--Device-bundleManager-function migrateData(sourcePaths: Array<string>, destinationPath: string): Promise<void>--><!--Device-bundleManager-function migrateData(sourcePaths: Array<string>, destinationPath: string): Promise<void>-End-->
 

@@ -23,8 +23,8 @@ function stopBluetoothDiscovery(): void
 **替代接口：** [stopBluetoothDiscovery](arkts-connectivity-connection-stopbluetoothdiscovery-f.md)
 
 **需要权限：** 
-- API版本10+：ohos.permission.ACCESS_BLUETOOTH
-- API版本9：ohos.permission.DISCOVER_BLUETOOTH
+- API版本10+：[ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
+- API版本9：[ohos.permission.DISCOVER_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissiondiscover_bluetooth)
 
 <!--Device-bluetoothManager-function stopBluetoothDiscovery(): void--><!--Device-bluetoothManager-function stopBluetoothDiscovery(): void-End-->
 

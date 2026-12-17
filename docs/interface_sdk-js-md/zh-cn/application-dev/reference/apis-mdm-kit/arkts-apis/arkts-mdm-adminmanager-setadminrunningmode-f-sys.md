@@ -16,7 +16,7 @@ function setAdminRunningMode(admin: Want, mode: RunningMode): void
 
 **起始版本：** 19
 
-**需要权限：** ohos.permission.MANAGE_ENTERPRISE_DEVICE_ADMIN
+**需要权限：** ohos.permission.MANAGE_ENTERPRISE_DEVICE_ADMIN(仅面向系统应用开放)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

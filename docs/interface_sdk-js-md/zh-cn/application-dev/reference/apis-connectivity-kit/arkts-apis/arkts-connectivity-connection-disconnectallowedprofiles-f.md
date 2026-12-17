@@ -19,7 +19,7 @@ function disconnectAllowedProfiles(deviceId: string): Promise<void>
 **起始版本：** 26.0.0
 
 **需要权限：** 
-- API版本26+：ohos.permission.ACCESS_BLUETOOTH
+- API版本26+：[ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 - API版本11-25：N/A
 
 **模型约束：** 此接口仅可在Stage模型下使用。

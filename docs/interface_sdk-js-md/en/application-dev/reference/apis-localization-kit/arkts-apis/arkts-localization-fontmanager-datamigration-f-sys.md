@@ -16,7 +16,7 @@ Data migration API used during device upgrades to start a migration task, provid
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.UPDATE_FONT
+**Required permissions:** ohos.permission.UPDATE_FONT(only available for system applications)
 
 <!--Device-fontManager-function dataMigration(callback: DataMigrationCallback): int--><!--Device-fontManager-function dataMigration(callback: DataMigrationCallback): int-End-->
 

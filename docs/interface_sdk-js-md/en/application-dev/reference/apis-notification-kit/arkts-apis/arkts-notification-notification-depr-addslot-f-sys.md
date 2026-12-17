@@ -20,7 +20,7 @@ Adds a notification slot. This API uses an asynchronous callback to return the r
 
 **Substitutes:** [addSlot](arkts-notification-notificationmanager-addslot-f-sys.md#addslot-1)(slot: NotificationSlot, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function addSlot(slot: NotificationSlot, callback: AsyncCallback<void>): void--><!--Device-notification-function addSlot(slot: NotificationSlot, callback: AsyncCallback<void>): void-End-->
 
@@ -74,7 +74,7 @@ Adds a notification slot. This API uses a promise to return the result.
 
 **Substitutes:** [addSlot](arkts-notification-notificationmanager-addslot-f-sys.md#addslot-2)(slot: NotificationSlot)
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function addSlot(slot: NotificationSlot): Promise<void>--><!--Device-notification-function addSlot(slot: NotificationSlot): Promise<void>-End-->
 

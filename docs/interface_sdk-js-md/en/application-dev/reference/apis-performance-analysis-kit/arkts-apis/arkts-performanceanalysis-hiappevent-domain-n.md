@@ -6,8 +6,8 @@ namespace domain
 
 Provides domain name constants.
 
-| Name| Type | Read Only | Description |  
-| --- | ------ | ------ | ---------- |  
+| Name| Type | Read Only | Description | 
+| --- | ------ | ------ | ---------- | 
 | OS | string | Yes| System domain.|
 
 **Since:** 11

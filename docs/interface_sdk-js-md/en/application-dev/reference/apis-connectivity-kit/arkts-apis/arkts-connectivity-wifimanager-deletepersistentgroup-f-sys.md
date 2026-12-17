@@ -14,12 +14,12 @@ function deletePersistentGroup(netId: number): void
 
 Deletes the permanent Wi-Fi group configuration of a specified network. This API is used to clear the saved Wi-Fi network configuration information so that the WLAN network cannot be automatically connected.
 
-- Deletes the permanent group information previously established with the P2P device according to the network ID,  
+- Deletes the permanent group information previously established with the P2P device according to the network ID, 
 and performs P2P negotiation again when establishing a P2P connection with the P2P device subsequently.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.SET_WIFI_INFO and ohos.permission.MANAGE_WIFI_CONNECTION
+**Required permissions:** [ohos.permission.SET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_wifi_info) and [ohos.permission.MANAGE_WIFI_CONNECTION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_connection)
 
 <!--Device-wifiManager-function deletePersistentGroup(netId: int): void--><!--Device-wifiManager-function deletePersistentGroup(netId: int): void-End-->
 

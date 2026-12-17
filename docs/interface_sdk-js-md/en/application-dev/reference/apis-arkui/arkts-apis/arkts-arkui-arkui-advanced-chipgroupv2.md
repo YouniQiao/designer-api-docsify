@@ -21,15 +21,15 @@ This component is implemented based on
  > events may fail to take effect or behave as intended. For this reason, avoid using universal attributes and events
  > with the **ChipGroupV2** component.
 
-## Child Components
-
-No child component can be set.
-
 ## Modules to Import
 
 ```TypeScript
 import { ChipGroupV2ItemConfig, ChipGroupV2Item, ChipGroupV2Items, ChipGroupV2ItemStyleConfig, ChipGroupV2ItemStyle, ChipGroupV2SpaceConfig, ChipGroupV2Space, ChipGroupV2IconItemConfig, ChipGroupV2SymbolItemConfig, ChipGroupV2PaddingConfig, ChipGroupV2Padding, ChipGroupV2IconGroupSuffix, ChipGroupV2 } from '@kit.ArkUI';
 ```
+
+## Child Components
+
+No child component can be set.
 
 ## Summary
 

@@ -12,7 +12,7 @@ Enum for location scenario
 
 **Substitutes:** [LocationRequestScenario](arkts-location-geolocationmanager-locationrequestscenario-e.md)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-export enum LocationRequestScenario--><!--Device-geolocation-export enum LocationRequestScenario-End-->
 

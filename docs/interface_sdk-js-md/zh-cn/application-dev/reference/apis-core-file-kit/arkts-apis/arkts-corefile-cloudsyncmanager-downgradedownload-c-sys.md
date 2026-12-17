@@ -32,7 +32,7 @@ constructor(bundleName: string)
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 <!--Device-DowngradeDownload-constructor(bundleName: string)--><!--Device-DowngradeDownload-constructor(bundleName: string)-End-->
 
@@ -82,7 +82,7 @@ getCloudFileInfo(): Promise<CloudFileInfo>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 <!--Device-DowngradeDownload-getCloudFileInfo(): Promise<CloudFileInfo>--><!--Device-DowngradeDownload-getCloudFileInfo(): Promise<CloudFileInfo>-End-->
 
@@ -135,7 +135,7 @@ startDownload(callback: Callback<DownloadProgress>): Promise<void>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 <!--Device-DowngradeDownload-startDownload(callback: Callback<DownloadProgress>): Promise<void>--><!--Device-DowngradeDownload-startDownload(callback: Callback<DownloadProgress>): Promise<void>-End-->
 
@@ -204,7 +204,7 @@ startTransfer(targetUri: string, callback: Callback<TransferProgress>): void
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -263,7 +263,7 @@ stopDownload(): Promise<void>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 <!--Device-DowngradeDownload-stopDownload(): Promise<void>--><!--Device-DowngradeDownload-stopDownload(): Promise<void>-End-->
 

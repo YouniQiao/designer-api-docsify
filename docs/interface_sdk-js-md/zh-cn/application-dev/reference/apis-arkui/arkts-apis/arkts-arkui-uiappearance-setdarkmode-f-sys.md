@@ -16,7 +16,7 @@ function setDarkMode(mode: DarkMode, callback: AsyncCallback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.UPDATE_CONFIGURATION
+**需要权限：** ohos.permission.UPDATE_CONFIGURATION(仅面向系统应用开放)
 
 <!--Device-uiAppearance-function setDarkMode(mode: DarkMode, callback: AsyncCallback<void>): void--><!--Device-uiAppearance-function setDarkMode(mode: DarkMode, callback: AsyncCallback<void>): void-End-->
 
@@ -73,7 +73,7 @@ function setDarkMode(mode: DarkMode): Promise<void>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.UPDATE_CONFIGURATION
+**需要权限：** ohos.permission.UPDATE_CONFIGURATION(仅面向系统应用开放)
 
 <!--Device-uiAppearance-function setDarkMode(mode: DarkMode): Promise<void>--><!--Device-uiAppearance-function setDarkMode(mode: DarkMode): Promise<void>-End-->
 

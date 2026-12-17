@@ -16,7 +16,7 @@ function registerWatermarkCallback(callback: WatermarkCallback): void
 
 **起始版本：** 24
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_PRINT
+**需要权限：** [ohos.permission.ENTERPRISE_MANAGE_PRINT](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionenterprise_manage_print)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -16,7 +16,7 @@ function off(type: 'appForegroundState', observer?: AppForegroundStateObserver):
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.RUNNING_STATE_OBSERVER
+**需要权限：** [ohos.permission.RUNNING_STATE_OBSERVER](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionrunning_state_observer)
 
 <!--Device-appManager-function off(type: 'appForegroundState', observer?: AppForegroundStateObserver): void--><!--Device-appManager-function off(type: 'appForegroundState', observer?: AppForegroundStateObserver): void-End-->
 
@@ -37,7 +37,7 @@ function off(type: 'appForegroundState', observer?: AppForegroundStateObserver):
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not system application. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000050](../errorcode-ability.md#16000050-内部错误) | Internal error. |
 
 <!--Del-->
@@ -88,7 +88,7 @@ function off(type: 'abilityFirstFrameState', observer?: AbilityFirstFrameStateOb
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.RUNNING_STATE_OBSERVER
+**需要权限：** [ohos.permission.RUNNING_STATE_OBSERVER](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionrunning_state_observer)
 
 <!--Device-appManager-function off(type: 'abilityFirstFrameState', observer?: AbilityFirstFrameStateObserver): void--><!--Device-appManager-function off(type: 'abilityFirstFrameState', observer?: AbilityFirstFrameStateObserver): void-End-->
 
@@ -109,7 +109,7 @@ function off(type: 'abilityFirstFrameState', observer?: AbilityFirstFrameStateOb
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not system application. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000050](../errorcode-ability.md#16000050-内部错误) | Internal error. |
 
 <!--Del-->

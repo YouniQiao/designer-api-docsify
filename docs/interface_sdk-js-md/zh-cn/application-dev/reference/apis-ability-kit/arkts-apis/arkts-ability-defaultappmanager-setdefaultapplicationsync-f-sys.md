@@ -20,7 +20,7 @@ function setDefaultApplicationSync(type: string, elementName: ElementName, userI
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.SET_DEFAULT_APPLICATION
+**需要权限：** [ohos.permission.SET_DEFAULT_APPLICATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_default_application)
 
 <!--Device-defaultAppManager-function setDefaultApplicationSync(type: string, elementName: ElementName, userId?: int): void--><!--Device-defaultAppManager-function setDefaultApplicationSync(type: string, elementName: ElementName, userId?: int): void-End-->
 

@@ -16,7 +16,7 @@ Obtains the list of applications allowed to run by a specified user.
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_APPLICATION
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_APPLICATION](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_application)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -56,7 +56,7 @@ Obtains the application running trustlist of a specified user.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_APPLICATION
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_APPLICATION](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_application)
 
 **Model restriction:** This API can be used only in the stage model.
 

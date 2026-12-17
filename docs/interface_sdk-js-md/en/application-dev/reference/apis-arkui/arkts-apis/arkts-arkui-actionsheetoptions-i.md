@@ -382,8 +382,8 @@ Height of the dialog box background.
 
 **NOTE:** 
 
-- Default maximum height of the dialog box: 0.9 × (window height - safe area).  
-- Percentage parameter: the reference height of the dialog box is (window height - safe area), and the height can  
+- Default maximum height of the dialog box: 0.9 × (window height - safe area). 
+- Percentage parameter: the reference height of the dialog box is (window height - safe area), and the height can 
 be adjusted smaller or larger based on this.
 
 **Type:** [Dimension](arkts-arkui-dimension-t.md)
@@ -438,7 +438,7 @@ Mask effect of the dialog box within the page.
 
 **NOTE:** 
 
-- Default value: **ImmersiveMode.DEFAULT**  
+- Default value: **ImmersiveMode.DEFAULT** 
 - This attribute takes effect only when **levelMode** is set to **LevelMode.EMBEDDED**.
 
 **Type:** [ImmersiveMode](arkts-arkui-immersivemode-t.md)
@@ -489,9 +489,9 @@ Display level of the dialog box.
 
 **NOTE:** 
 
-- Default value: **LevelMode.OVERLAY**  
-- This attribute takes effect only when **showInSubWindow** is set to false.  
-- When set to **LevelMode.EMBEDDED**, the level of the page-level dialog box can be set through **levelUniqueId**,  
+- Default value: **LevelMode.OVERLAY** 
+- This attribute takes effect only when **showInSubWindow** is set to false. 
+- When set to **LevelMode.EMBEDDED**, the level of the page-level dialog box can be set through **levelUniqueId**, 
 and the mask effect of the dialog box within the page can be set through **immersiveMode**.
 
 **Type:** [LevelMode](arkts-arkui-levelmode-t.md)
@@ -518,7 +518,7 @@ Display order of the dialog box.
 
 **NOTE:** 
 
-- Default value: **LevelOrder.clamp(0)**  
+- Default value: **LevelOrder.clamp(0)** 
 - Dynamic refresh of the order is not supported.
 
 **Type:** [LevelOrder](arkts-arkui-levelorder-t.md)
@@ -647,7 +647,7 @@ Event callback after the dialog box is displayed.
 
 **NOTE:** 
 
-1. The normal sequence is: **onWillAppear** &gt;  
+1. The normal sequence is: **onWillAppear** &gt; 
 > **onDidAppear** &gt;
 > **onWillDisappear** &gt;
 > **onDidDisappear**.
@@ -677,7 +677,7 @@ Event callback after the dialog box disappears.
 
 **NOTE:** 
 
-The normal sequence is: **onWillAppear** &gt;  
+The normal sequence is: **onWillAppear** &gt; 
 > **onDidAppear** &gt;
 > **onWillDisappear** &gt;
 > **onDidDisappear**.
@@ -704,7 +704,7 @@ Event callback before the dialog box display animation.
 
 **NOTE:** 
 
-1. The normal sequence is: **onWillAppear** &gt;  
+1. The normal sequence is: **onWillAppear** &gt; 
 > **onDidAppear** &gt;
 > **onWillDisappear** &gt;
 > **onDidDisappear**.
@@ -732,7 +732,7 @@ Event callback before the dialog box exit animation.
 
 **NOTE:** 
 
-1. The normal sequence is: **onWillAppear** &gt;  
+1. The normal sequence is: **onWillAppear** &gt; 
 > **onDidAppear** &gt;
 > **onWillDisappear** &gt;
 > **onDidDisappear**.
@@ -879,8 +879,8 @@ System material of the dialog box.
 
 **NOTE:** 
 
-- Default value: an ImmersiveMaterial object whose style in [ImmersiveOptions](arkts-arkui-uimaterial-immersiveoptions-i.md)  
-is **ImmersiveStyle.ULTRA_THICK**. When set to **undefined**, the default value is used.  
+- Default value: an ImmersiveMaterial object whose style in [ImmersiveOptions](arkts-arkui-uimaterial-immersiveoptions-i.md) 
+is **ImmersiveStyle.ULTRA_THICK**. When set to **undefined**, the default value is used. 
 - Different materials have different effects. This API affects the background color [backgroundColor](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#backgroundcolor-1), background blur [backgroundBlurStyle](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#backgroundblurstyle-1), background effect [backgroundEffect](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#backgroundeffect-1), border color [borderColor](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#bordercolor), border width [borderWidth](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#borderwidth), and shadow [shadow](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#shadow-1). When the system material is set, the preceding APIs do not take effect.
 
 **Type:** [SystemUiMaterial](../arkts-components/arkts-arkui-common-comp-systemuimaterial-t.md)
@@ -953,8 +953,8 @@ Width of the dialog box background.
 
 **NOTE:** 
 
-- Default maximum width of the dialog box: **400vp**.  
-- Percentage parameter: the reference width of the dialog box is the width of the window where it is located, and  
+- Default maximum width of the dialog box: **400vp**. 
+- Percentage parameter: the reference width of the dialog box is the width of the window where it is located, and 
 the width can be adjusted smaller or larger based on this.
 
 **Type:** [Dimension](arkts-arkui-dimension-t.md)

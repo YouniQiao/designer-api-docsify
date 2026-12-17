@@ -30,7 +30,7 @@ cancel batch operation.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **Model restriction:** This API can be used only in the stage model.
 

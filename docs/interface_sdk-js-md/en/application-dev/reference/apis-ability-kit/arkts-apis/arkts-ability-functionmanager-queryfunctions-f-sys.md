@@ -16,7 +16,7 @@ Query all available functions.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_FUNCTION
+**Required permissions:** ohos.permission.ACCESS_FUNCTION(only available for system applications)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -38,4 +38,4 @@ Query all available functions.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [35600050](../errorcode-ability.md#35600050-occasional-error) | System Error. 1. Connect to system service failed;         2. System service failed to communicate with dependency module. |
+| [35600050](../errorcode-ability.md#35600050-occasional-error) | System Error. 1. Connect to system service failed;  2. System service failed to communicate with dependency module. |

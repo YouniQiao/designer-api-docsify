@@ -20,7 +20,7 @@ function setTime(time: number, callback: AsyncCallback<void>): void
 
 **替代接口：** [setTime](arkts-basicservices-systemdatetime-settime-f-sys.md)
 
-**需要权限：** ohos.permission.SET_TIME
+**需要权限：** [ohos.permission.SET_TIME](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_time)
 
 <!--Device-systemTime-function setTime(time: number, callback: AsyncCallback<void>): void--><!--Device-systemTime-function setTime(time: number, callback: AsyncCallback<void>): void-End-->
 
@@ -75,7 +75,7 @@ function setTime(time: number): Promise<void>
 
 **替代接口：** [setTime](arkts-basicservices-systemdatetime-settime-f-sys.md)
 
-**需要权限：** ohos.permission.SET_TIME
+**需要权限：** [ohos.permission.SET_TIME](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_time)
 
 <!--Device-systemTime-function setTime(time: number): Promise<void>--><!--Device-systemTime-function setTime(time: number): Promise<void>-End-->
 

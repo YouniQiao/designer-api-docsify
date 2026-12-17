@@ -16,7 +16,7 @@ Get Backup information from bundle.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.BACKUP
+**Required permissions:** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-backup-function getBackupInfo(bundleToBackup: string): string--><!--Device-backup-function getBackupInfo(bundleToBackup: string): string-End-->
 

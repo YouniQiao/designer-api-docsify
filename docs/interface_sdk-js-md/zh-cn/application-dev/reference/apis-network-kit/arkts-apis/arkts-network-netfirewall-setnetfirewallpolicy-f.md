@@ -20,7 +20,7 @@ function setNetFirewallPolicy(userId: number, policy: NetFirewallPolicy): Promis
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.MANAGE_NET_FIREWALL
+**需要权限：** [ohos.permission.MANAGE_NET_FIREWALL](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_net_firewall)
 
 <!--Device-netFirewall-function setNetFirewallPolicy(userId: int, policy: NetFirewallPolicy): Promise<void>--><!--Device-netFirewall-function setNetFirewallPolicy(userId: int, policy: NetFirewallPolicy): Promise<void>-End-->
 

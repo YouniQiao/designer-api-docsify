@@ -16,7 +16,7 @@ Reset the specified network management policy.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.CONNECTIVITY_INTERNAL
+**Required permissions:** [ohos.permission.CONNECTIVITY_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnectivity_internal)
 
 **Model restriction:** This API can be used only in the stage model.
 

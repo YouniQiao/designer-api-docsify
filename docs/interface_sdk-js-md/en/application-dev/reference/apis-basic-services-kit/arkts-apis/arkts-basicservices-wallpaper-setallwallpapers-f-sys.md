@@ -16,7 +16,7 @@ Set wallpapers for all forms of devices.
 
 **Since:** 14
 
-**Required permissions:** ohos.permission.SET_WALLPAPER
+**Required permissions:** [ohos.permission.SET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_wallpaper)
 
 <!--Device-wallpaper-function setAllWallpapers(wallpaperInfos: Array<WallpaperInfo>, wallpaperType: WallpaperType): Promise<void>--><!--Device-wallpaper-function setAllWallpapers(wallpaperInfos: Array<WallpaperInfo>, wallpaperType: WallpaperType): Promise<void>-End-->
 

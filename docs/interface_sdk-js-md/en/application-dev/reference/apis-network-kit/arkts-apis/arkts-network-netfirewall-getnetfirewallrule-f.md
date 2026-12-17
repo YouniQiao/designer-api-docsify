@@ -16,7 +16,7 @@ Obtains a firewall rule based on the specified user ID and rule ID. This API use
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.GET_NET_FIREWALL
+**Required permissions:** [ohos.permission.GET_NET_FIREWALL](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_net_firewall)
 
 <!--Device-netFirewall-function getNetFirewallRule(userId: int, ruleId: int): Promise<NetFirewallRule>--><!--Device-netFirewall-function getNetFirewallRule(userId: int, ruleId: int): Promise<NetFirewallRule>-End-->
 

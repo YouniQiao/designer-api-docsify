@@ -12,7 +12,7 @@ export interface Location
 
 **替代接口：** [Location](arkts-location-geolocationmanager-location-i.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-export interface Location--><!--Device-geolocation-export interface Location-End-->
 
@@ -40,7 +40,7 @@ accuracy: number
 
 **替代接口：** [accuracy](arkts-location-geolocationmanager-location-i.md#accuracy)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-Location-accuracy: number--><!--Device-Location-accuracy: number-End-->
 
@@ -62,7 +62,7 @@ additions?: Array<string>
 
 **替代接口：** [additions](arkts-location-geolocationmanager-location-i.md#additions)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-Location-additions?: Array<string>--><!--Device-Location-additions?: Array<string>-End-->
 
@@ -84,7 +84,7 @@ additionSize?: number
 
 **替代接口：** [additionSize](arkts-location-geolocationmanager-location-i.md#additionsize)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-Location-additionSize?: number--><!--Device-Location-additionSize?: number-End-->
 
@@ -106,7 +106,7 @@ altitude: number
 
 **替代接口：** [altitude](arkts-location-geolocationmanager-location-i.md#altitude)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-Location-altitude: number--><!--Device-Location-altitude: number-End-->
 
@@ -128,7 +128,7 @@ direction: number
 
 **替代接口：** [direction](arkts-location-geolocationmanager-location-i.md#direction)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-Location-direction: number--><!--Device-Location-direction: number-End-->
 
@@ -150,7 +150,7 @@ latitude: number
 
 **替代接口：** [latitude](arkts-location-geolocationmanager-location-i.md#latitude)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-Location-latitude: number--><!--Device-Location-latitude: number-End-->
 
@@ -172,7 +172,7 @@ longitude: number
 
 **替代接口：** [longitude](arkts-location-geolocationmanager-location-i.md#longitude)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-Location-longitude: number--><!--Device-Location-longitude: number-End-->
 
@@ -194,7 +194,7 @@ speed: number
 
 **替代接口：** [speed](arkts-location-geolocationmanager-location-i.md#speed)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-Location-speed: number--><!--Device-Location-speed: number-End-->
 
@@ -216,7 +216,7 @@ timeSinceBoot: number
 
 **替代接口：** [timeSinceBoot](arkts-location-geolocationmanager-location-i.md#timesinceboot)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-Location-timeSinceBoot: number--><!--Device-Location-timeSinceBoot: number-End-->
 
@@ -238,7 +238,7 @@ timeStamp: number
 
 **替代接口：** [timeStamp](arkts-location-geolocationmanager-location-i.md#timestamp)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-Location-timeStamp: number--><!--Device-Location-timeStamp: number-End-->
 

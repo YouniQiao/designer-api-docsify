@@ -12,7 +12,7 @@ export interface GeofenceRequest
 
 **替代接口：** [GeofenceRequest](arkts-location-geolocationmanager-geofencerequest-i.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-export interface GeofenceRequest--><!--Device-geolocation-export interface GeofenceRequest-End-->
 

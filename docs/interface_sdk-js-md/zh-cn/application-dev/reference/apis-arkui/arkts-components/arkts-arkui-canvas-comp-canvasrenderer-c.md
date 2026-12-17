@@ -1345,15 +1345,15 @@ filter: string
 
 支持的滤镜效果如下：
 
-- **'none'**: 无滤镜效果。  
-- **'blur(\<length>)'**：给图像设置高斯模糊，取值范围≥0，支持单位px、vp、rem，默认值：blur(0px)。  
-- **'brightness([\<number>\|\<percentage>])'**：给图片应用一种线性乘法，使其看起来更亮或更暗，支持数字和百分比参数，取值范围≥0，默认值：brightness(1)。  
-- **'contrast([\<number>\|\<percentage>])'**：调整图像的对比度，支持数字和百分比参数，取值范围≥0，默认值：contrast(1)。  
-- **'grayscale([\<number>\|\<percentage>])'**：将图像转换为灰度图像，支持数字和百分比参数，取值范围[0, 1]，默认值：grayscale(0)。  
-- **'hue-rotate(\<angle>)'**：给图像应用色相旋转，取值范围0deg-360deg，默认值：hue-rotate(0deg)。  
-- **'invert([\<number>\|\<percentage>])'**：反转输入图像，支持数字和百分比参数，取值范围[0, 1]，默认值：invert(0)。  
-- **'opacity([\<number>\|\<percentage>])'**：调整图像的透明程度，支持数字和百分比参数，取值范围[0, 1]，默认值：opacity(1)。  
-- **'saturate([\<number>\|\<percentage>])'**：转换图像饱和度，支持数字和百分比参数，取值范围≥0，默认值：saturate(1)。  
+- **'none'**: 无滤镜效果。 
+- **'blur(\<length>)'**：给图像设置高斯模糊，取值范围≥0，支持单位px、vp、rem，默认值：blur(0px)。 
+- **'brightness([\<number>\|\<percentage>])'**：给图片应用一种线性乘法，使其看起来更亮或更暗，支持数字和百分比参数，取值范围≥0，默认值：brightness(1)。 
+- **'contrast([\<number>\|\<percentage>])'**：调整图像的对比度，支持数字和百分比参数，取值范围≥0，默认值：contrast(1)。 
+- **'grayscale([\<number>\|\<percentage>])'**：将图像转换为灰度图像，支持数字和百分比参数，取值范围[0, 1]，默认值：grayscale(0)。 
+- **'hue-rotate(\<angle>)'**：给图像应用色相旋转，取值范围0deg-360deg，默认值：hue-rotate(0deg)。 
+- **'invert([\<number>\|\<percentage>])'**：反转输入图像，支持数字和百分比参数，取值范围[0, 1]，默认值：invert(0)。 
+- **'opacity([\<number>\|\<percentage>])'**：调整图像的透明程度，支持数字和百分比参数，取值范围[0, 1]，默认值：opacity(1)。 
+- **'saturate([\<number>\|\<percentage>])'**：转换图像饱和度，支持数字和百分比参数，取值范围≥0，默认值：saturate(1)。 
 - **'sepia([\<number>\|\<percentage>])'**：将图像转换为深褐色，支持数字和百分比参数，取值范围[0, 1]，默认值：sepia(0)。
 
 **类型：** string
@@ -1440,18 +1440,18 @@ globalCompositeOperation: string
 
 类型字段可选值有'source-over'，'source-atop'，'source-in'，'source-out'，'destination-over'，'destination-atop'，'destination-in'，'destination-out'，'lighter'，'copy'，'xor'。
 
-| 名称 | 描述 |  
-| ------ | ------ |  
-| source-over | 在现有绘制内容上显示新绘制内容，属于默认值。 |  
-| source-atop | 在现有绘制内容顶部显示新绘制内容。 |  
-| source-in | 在现有绘制内容中显示新绘制内容。 |  
-| source-out | 在现有绘制内容之外显示新绘制内容。 |  
-| destination-over | 在新绘制内容上方显示现有绘制内容。 |  
-| destination-atop | 在新绘制内容顶部显示现有绘制内容。 |  
-| destination-in | 在新绘制内容中显示现有绘制内容。 |  
-| destination-out | 在新绘制内容外显示现有绘制内容。 |  
-| lighter | 显示新绘制内容和现有绘制内容。 |  
-| copy | 显示新绘制内容而忽略现有绘制内容。 |  
+| 名称 | 描述 | 
+| ------ | ------ | 
+| source-over | 在现有绘制内容上显示新绘制内容，属于默认值。 | 
+| source-atop | 在现有绘制内容顶部显示新绘制内容。 | 
+| source-in | 在现有绘制内容中显示新绘制内容。 | 
+| source-out | 在现有绘制内容之外显示新绘制内容。 | 
+| destination-over | 在新绘制内容上方显示现有绘制内容。 | 
+| destination-atop | 在新绘制内容顶部显示现有绘制内容。 | 
+| destination-in | 在新绘制内容中显示现有绘制内容。 | 
+| destination-out | 在新绘制内容外显示现有绘制内容。 | 
+| lighter | 显示新绘制内容和现有绘制内容。 | 
+| copy | 显示新绘制内容而忽略现有绘制内容。 | 
 | xor | 使用异或操作对新绘制内容与现有绘制内容进行融合。 |
 
 默认值：**'source-over'**

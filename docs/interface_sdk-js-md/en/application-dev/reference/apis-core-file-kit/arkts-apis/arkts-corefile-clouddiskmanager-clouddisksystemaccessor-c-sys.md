@@ -30,7 +30,7 @@ A constructor used to create a **CloudDiskSystemAccessor** instance.
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.ACCESS_CLOUD_DISK_INFO
+**Required permissions:** [ohos.permission.ACCESS_CLOUD_DISK_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_cloud_disk_info)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -58,7 +58,7 @@ Dehydrates a file. This API uses a promise to return the result. The file can ha
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.ACCESS_CLOUD_DISK_INFO
+**Required permissions:** [ohos.permission.ACCESS_CLOUD_DISK_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_cloud_disk_info)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -112,7 +112,7 @@ Hydrates a placeholder file. This API uses a promise to return the result. Hydra
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.ACCESS_CLOUD_DISK_INFO
+**Required permissions:** [ohos.permission.ACCESS_CLOUD_DISK_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_cloud_disk_info)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -169,7 +169,7 @@ Unsubscribes this instance from hydrate progress events without cancelling its h
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.ACCESS_CLOUD_DISK_INFO
+**Required permissions:** [ohos.permission.ACCESS_CLOUD_DISK_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_cloud_disk_info)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -206,7 +206,7 @@ Subscribes to progress events for hydration and cancellation operations invoked 
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.ACCESS_CLOUD_DISK_INFO
+**Required permissions:** [ohos.permission.ACCESS_CLOUD_DISK_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_cloud_disk_info)
 
 **Model restriction:** This API can be used only in the stage model.
 

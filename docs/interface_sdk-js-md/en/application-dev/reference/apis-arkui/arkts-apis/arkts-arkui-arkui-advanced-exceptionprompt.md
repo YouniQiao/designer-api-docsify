@@ -11,15 +11,15 @@ The exception prompt component is used to show an error message when an error ar
  > may fail to take effect or behave as intended. For this reason, avoid using universal attributes
  > and events with the **ExceptionPrompt** component.
 
-## Child Components
-
-Not supported
-
 ## Modules to Import
 
 ```TypeScript
 import { MarginType, PromptOptions, ExceptionPrompt } from '@kit.ArkUI';
 ```
+
+## Child Components
+
+Not supported
 
 ## Summary
 

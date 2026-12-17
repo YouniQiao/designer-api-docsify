@@ -14,9 +14,9 @@ function write(portId: number, buffer: Uint8Array, timeout?: number): Promise<nu
 
 Writes data to the serial port device asynchronously. Before calling this API, call [open](arkts-basicservices-serialmanager-open-f.md) to open the serial port first. The length of data written each time cannot exceed 4 KB; otherwise, data loss may occur. You are advised to write long data in multiple packets. This API uses a promise to return the result. This API is applicable to scenarios such as sending control commands to devices, delivering configuration parameters, and transferring the collected data.
 
-**Prerequisites**  
-- You have called getPortList to obtain the port number.  
-- You have called requestSerialRight to request the access permission.  
+**Prerequisites** 
+- You have called getPortList to obtain the port number. 
+- You have called requestSerialRight to request the access permission. 
 - You have called open to open the serial port.
 
 **Since:** 19

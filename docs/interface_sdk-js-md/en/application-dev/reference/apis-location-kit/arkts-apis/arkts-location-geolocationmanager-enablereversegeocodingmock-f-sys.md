@@ -17,7 +17,7 @@ Enable the reverse geocoding simulation function.
 **Since:** 9
 
 **Required permissions:** 
-- API version 20 and later: ohos.permission.MOCK_LOCATION
+- API version 20 and later: [ohos.permission.MOCK_LOCATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmock_location)
 - API versions 9 to 19: N/A
 
 <!--Device-geoLocationManager-function enableReverseGeocodingMock(): void--><!--Device-geoLocationManager-function enableReverseGeocodingMock(): void-End-->

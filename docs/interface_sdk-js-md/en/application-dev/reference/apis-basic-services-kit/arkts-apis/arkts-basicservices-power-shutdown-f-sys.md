@@ -16,7 +16,7 @@ Shuts down the system.
 
 **Since:** 7
 
-**Required permissions:** ohos.permission.REBOOT
+**Required permissions:** [ohos.permission.REBOOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionreboot)
 
 <!--Device-power-function shutdown(reason: string): void--><!--Device-power-function shutdown(reason: string): void-End-->
 
@@ -63,7 +63,7 @@ Shuts down the system.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.REBOOT
+**Required permissions:** [ohos.permission.REBOOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionreboot)
 
 **Model restriction:** This API can be used only in the stage model.
 

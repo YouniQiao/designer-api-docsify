@@ -62,9 +62,9 @@ orientation: number
 
 Display orientation of the window.
 
-- **0**: portrait.  
-- **1**: reverse landscape.  
-- **2**: reverse portrait.  
+- **0**: portrait. 
+- **1**: reverse landscape. 
+- **2**: reverse portrait. 
 - **3**: landscape.
 
 Note that the orientation here is different from the orientation property of the display object.

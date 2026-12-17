@@ -26,7 +26,7 @@ notifyMissionsChanged是任务监听的callback函数，用于通知任务变化
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_MISSIONS
+**需要权限：** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -48,7 +48,7 @@ notifyNetDisconnect是任务监听的callback函数，用于通知断开连接�
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_MISSIONS
+**需要权限：** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -70,7 +70,7 @@ notifySnapshot是任务监听的callback函数，用于通知任务快照变化�
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_MISSIONS
+**需要权限：** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

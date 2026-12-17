@@ -16,7 +16,7 @@ Sets the role types of a specified port, including **powerRole** (for charging) 
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MANAGE_USB_CONFIG
+**Required permissions:** [ohos.permission.MANAGE_USB_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_usb_config)
 
 <!--Device-usbManager-function setPortRoleTypes(portId: int, powerRole: PowerRoleType, dataRole: DataRoleType): Promise<void>--><!--Device-usbManager-function setPortRoleTypes(portId: int, powerRole: PowerRoleType, dataRole: DataRoleType): Promise<void>-End-->
 

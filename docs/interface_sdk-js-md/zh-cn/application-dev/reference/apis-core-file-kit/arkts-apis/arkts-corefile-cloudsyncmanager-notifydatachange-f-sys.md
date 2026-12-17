@@ -123,7 +123,7 @@ function notifyDataChange(userId: number, extraData: ExtraData): Promise<void>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 <!--Device-cloudSyncManager-function notifyDataChange(userId: int, extraData: ExtraData): Promise<void>--><!--Device-cloudSyncManager-function notifyDataChange(userId: int, extraData: ExtraData): Promise<void>-End-->
 
@@ -181,7 +181,7 @@ function notifyDataChange(userId: number, extraData: ExtraData, callback: AsyncC
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 <!--Device-cloudSyncManager-function notifyDataChange(userId: int, extraData: ExtraData, callback: AsyncCallback<void>): void--><!--Device-cloudSyncManager-function notifyDataChange(userId: int, extraData: ExtraData, callback: AsyncCallback<void>): void-End-->
 

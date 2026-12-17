@@ -16,7 +16,7 @@ function offRealTimeWeather(callback?: Callback<RealTimeWeatherInfo>): void
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.vehicle.MMA_WEATHER
+**需要权限：** [ohos.permission.vehicle.MMA_WEATHER](../../../security/AccessToken/restricted-permissions.md#ohospermissionvehiclemma_weather)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

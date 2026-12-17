@@ -12,7 +12,7 @@ import { inputMethod } from '@kit.IMEKit';
 function injectTextWithWindowIdSync(windowId: number, text: string): void
 ```
 
-将文本注入到指定窗口所属应用程序的当前焦点编辑框中。<br> <br>  
+将文本注入到指定窗口所属应用程序的当前焦点编辑框中。<br> <br> 
 > **注意** <br>
 > <br>
 > 此接口仅在PC设备上支持。<br>
@@ -20,7 +20,7 @@ function injectTextWithWindowIdSync(windowId: number, text: string): void
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.OPERATE_TEXT_ACROSS_APPLICATION or ohos.permission.CONTROL_DEVICE
+**需要权限：** [ohos.permission.OPERATE_TEXT_ACROSS_APPLICATION](../../../security/AccessToken/restricted-permissions.md#ohospermissionoperate_text_across_application) or [ohos.permission.CONTROL_DEVICE](../../../security/AccessToken/restricted-permissions.md#ohospermissioncontrol_device)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

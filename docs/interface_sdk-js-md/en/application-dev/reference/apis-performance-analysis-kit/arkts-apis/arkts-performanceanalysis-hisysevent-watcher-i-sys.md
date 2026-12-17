@@ -30,6 +30,12 @@ Callback for event subscription: (info: [SysEventInfo](arkts-performanceanalysis
 
 **Type:** (info: SysEventInfo) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| info | [SysEventInfo](arkts-performanceanalysis-hisysevent-syseventinfo-i-sys.md) | Yes |  |
+
 **Since:** 9
 
 <!--Device-Watcher-onEvent: (info: SysEventInfo) => void--><!--Device-Watcher-onEvent: (info: SysEventInfo) => void-End-->

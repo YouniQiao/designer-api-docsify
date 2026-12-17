@@ -42,7 +42,7 @@ Sets whether to hide non-secure windows. This API uses a promise to return the r
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.ALLOW_SHOW_NON_SECURE_WINDOWS
+**Required permissions:** [ohos.permission.ALLOW_SHOW_NON_SECURE_WINDOWS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionallow_show_non_secure_windows)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -69,8 +69,8 @@ Sets whether to hide non-secure windows. This API uses a promise to return the r
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified.         2. Incorrect parameters types.         3. Parameter verification failed. |
-| [1300002](../errorcode-window.md#1300002-abnormal-window-state) | Abnormal state. Possible causes:         1. Permission denied. Interface caller does not have permission "ohos.permission.ALLOW_SHOW_NON_SECURE_WINDOWS".         2. The UIExtension window proxy is abnormal. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified.  2. Incorrect parameters types.  3. Parameter verification failed. |
+| [1300002](../errorcode-window.md#1300002-abnormal-window-state) | Abnormal state. Possible causes:  1. Permission denied. Interface caller does not have permission "ohos.permission.ALLOW_SHOW_NON_SECURE_WINDOWS".  2. The UIExtension window proxy is abnormal. |
 | [1300003](../errorcode-window.md#1300003-abnormal-window-manager-service) | This window manager service works abnormally. |
 
 <!--Del-->

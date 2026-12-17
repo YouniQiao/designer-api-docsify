@@ -1,5 +1,11 @@
 # @ohos.arkui.advanced.InnerFullScreenLaunchComponent(System API)
 
+## Modules to Import
+
+```TypeScript
+import { InnerFullScreenLaunchComponent, LaunchController } from '@kit.ArkUI';
+```
+
 ## Child Components
 
 Not supported
@@ -11,12 +17,6 @@ The [universal attributes](../arkts-components/arkts-arkui-common-comp.md) are n
 ## Events
 
 The [universal events](../arkts-components/arkts-arkui-common-comp.md) are not supported.
-
-## Modules to Import
-
-```TypeScript
-import { InnerFullScreenLaunchComponent, LaunchController } from '@kit.ArkUI';
-```
 
 ## Summary
 

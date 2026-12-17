@@ -18,7 +18,7 @@ Queries events of all applications based on the specified start time and end tim
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.BUNDLE_ACTIVE_INFO
+**Required permissions:** [ohos.permission.BUNDLE_ACTIVE_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbundle_active_info)
 
 <!--Device-bundleState-function queryBundleActiveStates(begin: number, end: number, callback: AsyncCallback<Array<BundleActiveState>>): void--><!--Device-bundleState-function queryBundleActiveStates(begin: number, end: number, callback: AsyncCallback<Array<BundleActiveState>>): void-End-->
 
@@ -69,7 +69,7 @@ Queries events of all applications based on the specified start time and end tim
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.BUNDLE_ACTIVE_INFO
+**Required permissions:** [ohos.permission.BUNDLE_ACTIVE_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbundle_active_info)
 
 <!--Device-bundleState-function queryBundleActiveStates(begin: number, end: number): Promise<Array<BundleActiveState>>--><!--Device-bundleState-function queryBundleActiveStates(begin: number, end: number): Promise<Array<BundleActiveState>>-End-->
 

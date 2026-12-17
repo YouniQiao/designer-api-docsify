@@ -20,7 +20,7 @@ function isLocalContact(id: number, callback: AsyncCallback<boolean>): void
 
 **替代接口：** [isLocalContact](#islocalcontact-2)(context: Context, id: number, callback: AsyncCallback&lt;boolean&gt;)
 
-**需要权限：** ohos.permission.READ_CONTACTS
+**需要权限：** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function isLocalContact(id: number, callback: AsyncCallback<boolean>): void--><!--Device-contact-function isLocalContact(id: number, callback: AsyncCallback<boolean>): void-End-->
 
@@ -60,7 +60,7 @@ function isLocalContact(context: Context, id: number, callback: AsyncCallback<bo
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_CONTACTS
+**需要权限：** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function isLocalContact(context: Context, id: number, callback: AsyncCallback<boolean>): void--><!--Device-contact-function isLocalContact(context: Context, id: number, callback: AsyncCallback<boolean>): void-End-->
 
@@ -118,7 +118,7 @@ function isLocalContact(id: number): Promise<boolean>
 
 **替代接口：** [isLocalContact](#islocalcontact-4)(context: Context, id: number)
 
-**需要权限：** ohos.permission.READ_CONTACTS
+**需要权限：** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function isLocalContact(id: number): Promise<boolean>--><!--Device-contact-function isLocalContact(id: number): Promise<boolean>-End-->
 
@@ -159,7 +159,7 @@ function isLocalContact(context: Context, id: number): Promise<boolean>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_CONTACTS
+**需要权限：** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 <!--Device-contact-function isLocalContact(context: Context, id: number): Promise<boolean>--><!--Device-contact-function isLocalContact(context: Context, id: number): Promise<boolean>-End-->
 

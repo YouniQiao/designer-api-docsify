@@ -20,7 +20,7 @@ function getBundleInstaller(callback: AsyncCallback<BundleInstaller>): void
 
 **替代接口：** null
 
-**需要权限：** ohos.permission.INSTALL_BUNDLE
+**需要权限：** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle)
 
 <!--Device-bundle-function getBundleInstaller(callback: AsyncCallback<BundleInstaller>): void--><!--Device-bundle-function getBundleInstaller(callback: AsyncCallback<BundleInstaller>): void-End-->
 
@@ -49,7 +49,7 @@ function getBundleInstaller(): Promise<BundleInstaller>
 
 **替代接口：** null
 
-**需要权限：** ohos.permission.INSTALL_BUNDLE
+**需要权限：** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle)
 
 <!--Device-bundle-function getBundleInstaller(): Promise<BundleInstaller>--><!--Device-bundle-function getBundleInstaller(): Promise<BundleInstaller>-End-->
 

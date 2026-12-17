@@ -16,7 +16,7 @@ Opens the settings screen of notification extension subscription in a semi-modal
 
 **Since:** 22
 
-**Required permissions:** ohos.permission.SUBSCRIBE_NOTIFICATION
+**Required permissions:** [ohos.permission.SUBSCRIBE_NOTIFICATION](../../../security/AccessToken/restricted-permissions.md#ohospermissionsubscribe_notification)
 
 <!--Device-notificationExtensionSubscription-function openSubscriptionSettings(context: UIAbilityContext): Promise<void>--><!--Device-notificationExtensionSubscription-function openSubscriptionSettings(context: UIAbilityContext): Promise<void>-End-->
 

@@ -48,6 +48,12 @@ Called when an exception occurs during worker execution. The event handler is ex
 
 **Type:** (ev: ErrorEvent) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| ev | [ErrorEvent](arkts-arkts-worker-errorevent-i.md) | Yes |  |
+
 **Since:** 9
 
 **Atomic service API:** This API can be used in atomic services since API version 11.

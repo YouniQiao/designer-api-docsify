@@ -14,14 +14,14 @@ function attestKeyItem(keyAlias: string, options: HuksOptions, callback: AsyncCa
 
 获取密钥证书。使用callback异步回调。
 
-<!--RP6-->  
+<!--RP6--> 
 > **说明：** 
 > 
 > 在使用非匿名证书密钥证明时生成的证书链可能包含设备标识符（具体实现需向厂商确认），如包含设备标识符，其使用、留存、销毁由开发者决定，建议开发者在其隐私声明中对其使用目的、留存策略和销毁方式进行说明。 <!--RP6End-->
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.ATTEST_KEY
+**需要权限：** [ohos.permission.ATTEST_KEY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionattest_key)
 
 <!--Device-huks-function attestKeyItem(keyAlias: string, options: HuksOptions, callback: AsyncCallback<HuksReturnResult>): void--><!--Device-huks-function attestKeyItem(keyAlias: string, options: HuksOptions, callback: AsyncCallback<HuksReturnResult>): void-End-->
 
@@ -40,8 +40,8 @@ function attestKeyItem(keyAlias: string, options: HuksOptions, callback: AsyncCa
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed: call the attestKeyItem API, missing Permission: ohos.permission.ATTEST_KEY |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified.         2. Incorrect parameter types.         3. Parameter verification failed. |
-| [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes:         1. The hardware does not support the capability.         2. The chip does not support the capability.         3. A dependent service feature is not supported. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified.  2. Incorrect parameter types.  3. Parameter verification failed. |
+| [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes:  1. The hardware does not support the capability.  2. The chip does not support the capability.  3. A dependent service feature is not supported. |
 | [12000001](../errorcode-huks.md#12000001-该子功能不支持特性) | algorithm mode is not supported |
 | [12000004](../errorcode-huks.md#12000004-文件错误) | operating file failed |
 | [12000005](../errorcode-huks.md#12000005-进程通信错误) | IPC communication failed |
@@ -157,14 +157,14 @@ function attestKeyItem(keyAlias: string, options: HuksOptions): Promise<HuksRetu
 
 获取密钥证书。使用Promise异步回调。
 
-<!--RP6-->  
+<!--RP6--> 
 > **说明：** 
 > 
 > 在使用非匿名证书密钥证明时生成的证书链可能包含设备标识符（具体实现需向厂商确认），如包含设备标识符，其使用、留存、销毁由开发者决定，建议开发者在其隐私声明中对其使用目的、留存策略和销毁方式进行说明。 <!--RP6End-->
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.ATTEST_KEY
+**需要权限：** [ohos.permission.ATTEST_KEY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionattest_key)
 
 <!--Device-huks-function attestKeyItem(keyAlias: string, options: HuksOptions): Promise<HuksReturnResult>--><!--Device-huks-function attestKeyItem(keyAlias: string, options: HuksOptions): Promise<HuksReturnResult>-End-->
 
@@ -188,8 +188,8 @@ function attestKeyItem(keyAlias: string, options: HuksOptions): Promise<HuksRetu
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed: call the attestKeyItem API, missing Permission: ohos.permission.ATTEST_KEY |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified.         2. Incorrect parameter types.         3. Parameter verification failed. |
-| [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes:         1. The hardware does not support the capability.         2. The chip does not support the capability.         3. A dependent service feature is not supported. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified.  2. Incorrect parameter types.  3. Parameter verification failed. |
+| [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes:  1. The hardware does not support the capability.  2. The chip does not support the capability.  3. A dependent service feature is not supported. |
 | [12000001](../errorcode-huks.md#12000001-该子功能不支持特性) | algorithm mode is not supported |
 | [12000004](../errorcode-huks.md#12000004-文件错误) | operating file failed |
 | [12000005](../errorcode-huks.md#12000005-进程通信错误) | IPC communication failed |

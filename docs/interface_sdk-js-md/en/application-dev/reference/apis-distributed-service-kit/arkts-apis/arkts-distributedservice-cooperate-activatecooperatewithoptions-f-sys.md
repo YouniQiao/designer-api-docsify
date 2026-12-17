@@ -18,7 +18,7 @@ Starts screen hopping based on the specified options. This API uses a promise to
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.COOPERATE_MANAGER
+**Required permissions:** [ohos.permission.COOPERATE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncooperate_manager)
 
 <!--Device-cooperate-function activateCooperateWithOptions(targetNetworkId: string, inputDeviceId: int,    cooperateOptions?: CooperateOptions  ): Promise<void>--><!--Device-cooperate-function activateCooperateWithOptions(targetNetworkId: string, inputDeviceId: int,    cooperateOptions?: CooperateOptions  ): Promise<void>-End-->
 

@@ -16,7 +16,7 @@ Adds a list of NearLink protocols that are not allowed to be used for a specifie
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_SYSTEM
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_SYSTEM](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_system)
 
 **Model restriction:** This API can be used only in the stage model.
 

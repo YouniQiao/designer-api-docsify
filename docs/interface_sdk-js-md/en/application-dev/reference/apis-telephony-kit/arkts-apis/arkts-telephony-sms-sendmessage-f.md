@@ -25,7 +25,7 @@ Sends an SMS message.
 
 **Substitutes:** [sendShortMessage](arkts-telephony-sms-sendshortmessage-f.md)
 
-**Required permissions:** ohos.permission.SEND_MESSAGES
+**Required permissions:** [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 <!--Device-sms-function sendMessage(options: SendMessageOptions): void--><!--Device-sms-function sendMessage(options: SendMessageOptions): void-End-->
 

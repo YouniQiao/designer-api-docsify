@@ -4,7 +4,6 @@
 interface InputMethodEngine
 ```
 
-
 > **说明：** <br>
 > <br>
 > 从 API version 8开始支持，从API version 23开始废弃。<br>
@@ -35,7 +34,7 @@ off(
     ): void
 ```
 
-取消订阅输入法绑定成功事件。<br> <br>  
+取消订阅输入法绑定成功事件。<br> <br> 
 > **说明：** <br>
 > <br>
 > 从API version 8开始支持，API version 23开始废弃。
@@ -73,7 +72,7 @@ inputMethodEngine.getInputMethodEngine()
 off(type: 'keyboardShow' | 'keyboardHide', callback?: () => void): void
 ```
 
-取消订阅输入法软键盘显示或隐藏事件。使用callback异步回调。<br> <br>  
+取消订阅输入法软键盘显示或隐藏事件。使用callback异步回调。<br> <br> 
 > **说明：** <br>
 > <br>
 > 从API version 8开始支持，API version 23开始废弃。
@@ -111,7 +110,7 @@ on(
     ): void
 ```
 
-订阅输入法绑定成功事件。使用callback异步回调。<br> <br>  
+订阅输入法绑定成功事件。使用callback异步回调。<br> <br> 
 > **说明：** <br>
 > <br>
 > 从API version 8开始支持，API version 23开始废弃。
@@ -149,7 +148,7 @@ inputMethodEngine.getInputMethodEngine()
 on(type: 'keyboardShow' | 'keyboardHide', callback: () => void): void
 ```
 
-订阅输入法软键盘显示或隐藏事件。使用callback异步回调。<br> <br>  
+订阅输入法软键盘显示或隐藏事件。使用callback异步回调。<br> <br> 
 > **说明：** <br>
 > <br>
 > 从API version 8开始支持，API version 23开始废弃。

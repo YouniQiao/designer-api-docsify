@@ -16,7 +16,7 @@ function isDefaultService(elementName: ElementName, type: CardType): boolean
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.NFC_CARD_EMULATION
+**需要权限：** [ohos.permission.NFC_CARD_EMULATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_card_emulation)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 

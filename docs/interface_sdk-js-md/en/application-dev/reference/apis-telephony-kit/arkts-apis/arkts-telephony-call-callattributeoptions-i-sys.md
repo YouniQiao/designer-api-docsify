@@ -192,7 +192,7 @@ isEcc: boolean
 
 Whether the call is an ECC. The default value is **false**.
 
-- **true**: yes  
+- **true**: yes 
 - **false**: no
 
 **Type:** boolean
@@ -287,7 +287,7 @@ speakerphoneOn: boolean
 
 Whether the speakerphone is used to answer a call. The default value is **false**.
 
-- **true**: yes  
+- **true**: yes 
 - **false**: no
 
 **Type:** boolean

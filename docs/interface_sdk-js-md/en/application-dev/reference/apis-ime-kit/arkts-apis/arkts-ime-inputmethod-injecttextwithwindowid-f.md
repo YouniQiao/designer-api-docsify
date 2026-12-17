@@ -12,7 +12,7 @@ import { inputMethod } from '@kit.IMEKit';
 function injectTextWithWindowId(windowId: number, text: string): Promise<void>
 ```
 
-Inject text into the current focus edit box of the foreground application to which the specified window belongs. use Promise asynchronous callbacks. <br> <br>  
+Inject text into the current focus edit box of the foreground application to which the specified window belongs. use Promise asynchronous callbacks. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > The interface is supported only by PCs; <br>
@@ -21,7 +21,7 @@ Inject text into the current focus edit box of the foreground application to whi
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.OPERATE_TEXT_ACROSS_APPLICATION or ohos.permission.CONTROL_DEVICE
+**Required permissions:** [ohos.permission.OPERATE_TEXT_ACROSS_APPLICATION](../../../security/AccessToken/restricted-permissions.md#ohospermissionoperate_text_across_application) or [ohos.permission.CONTROL_DEVICE](../../../security/AccessToken/restricted-permissions.md#ohospermissioncontrol_device)
 
 **Model restriction:** This API can be used only in the stage model.
 

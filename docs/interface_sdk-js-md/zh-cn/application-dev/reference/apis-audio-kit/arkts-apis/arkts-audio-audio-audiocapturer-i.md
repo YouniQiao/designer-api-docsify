@@ -1150,6 +1150,13 @@ offNoiseReductionModeChanged(callback?: Callback<NoiseReductionModeChangeInfo>):
 | --- | --- | --- | --- |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[NoiseReductionModeChangeInfo](arkts-audio-audio-noisereductionmodechangeinfo-i.md)&gt; | 否 | 回调函数，用于取消订阅。不传入时，表示取消所有已注册的回调。<br>默认值：缺省行为：默认取消所有已注册的降噪模式变更回调。 |
 
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [6800103](../errorcode-audio.md#6800103-状态不支持) | Operation not permit at current state. |
+| [6800301](../errorcode-audio.md#6800301-系统处理异常) | System error. An unexpected error occurred in audio system. |
+
 ## on('markReach')
 
 ```TypeScript
@@ -1487,6 +1494,14 @@ onNoiseReductionModeChanged(callback: Callback<NoiseReductionModeChangeInfo>): v
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[NoiseReductionModeChangeInfo](arkts-audio-audio-noisereductionmodechangeinfo-i.md)&gt; | 是 | 返回降噪模式变更信息的回调。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [6800102](../errorcode-audio.md#6800102-分配内存失败) | Memory allocation failed. |
+| [6800103](../errorcode-audio.md#6800103-状态不支持) | Operation not permit at current state. |
+| [6800301](../errorcode-audio.md#6800301-系统处理异常) | System error. An unexpected error occurred in audio system. |
 
 ## release
 

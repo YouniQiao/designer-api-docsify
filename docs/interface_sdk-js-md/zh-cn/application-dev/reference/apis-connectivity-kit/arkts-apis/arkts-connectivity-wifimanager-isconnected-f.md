@@ -16,7 +16,7 @@ function isConnected(): boolean
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_WIFI_INFO
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 

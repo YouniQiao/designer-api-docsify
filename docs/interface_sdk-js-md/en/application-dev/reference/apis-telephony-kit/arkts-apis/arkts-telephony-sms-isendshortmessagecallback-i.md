@@ -26,7 +26,7 @@ isLastPart: boolean
 
 Whether this SMS message is the last part of a long SMS message. The default value is **false**.
 
-- **true**: yes  
+- **true**: yes 
 - **false**: no
 
 **Type:** boolean

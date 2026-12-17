@@ -16,7 +16,7 @@ Unsubscribes from the notification extension. This API uses a promise to return 
 
 **Since:** 22
 
-**Required permissions:** ohos.permission.SUBSCRIBE_NOTIFICATION
+**Required permissions:** [ohos.permission.SUBSCRIBE_NOTIFICATION](../../../security/AccessToken/restricted-permissions.md#ohospermissionsubscribe_notification)
 
 <!--Device-notificationExtensionSubscription-function unsubscribe(): Promise<void>--><!--Device-notificationExtensionSubscription-function unsubscribe(): Promise<void>-End-->
 

@@ -17,18 +17,18 @@ Proactively triggers screen behavior interaction to identify screen behaviors an
 
 The capList capability list supported by the interact API is as follows:
 
-|capList Capability List|Description|  
-| ---- | ------ |  
-|JumpContext|Highlights and jumps to the specified context.|  
-|InjectEvent|Injects an event. When the capList capability list is **InjectEvent**, the options field is mandatory, and its content must comply with the **InjectEvent** option specification (see the example for details). If options does not comply with the specification, the injection operation fails and error code 34000001 is returned.<br> **Since:** 26.0.0|  
+|capList Capability List|Description| 
+| ---- | ------ | 
+|JumpContext|Highlights and jumps to the specified context.| 
+|InjectEvent|Injects an event. When the capList capability list is **InjectEvent**, the options field is mandatory, and its content must comply with the **InjectEvent** option specification (see the example for details). If options does not comply with the specification, the injection operation fails and error code 34000001 is returned.<br> **Since:** 26.0.0| 
 |SmartAutoFill|Intelligently fills in the page input box content. When the capList capability list is **SmartAutoFill**, options must contain the **autoFillItems** array (see the example for details); otherwise, the fill operation fails and error code 34000001 is returned.<br> **Since:** 26.0.0|
 
 **Since:** 23
 
 **Required permissions:** 
-- API version 26 and later: ohos.permission.GET_SCREEN_CONTENT or ohos.permission.ONSCREEN_AWARENESS
+- API version 26 and later: [ohos.permission.GET_SCREEN_CONTENT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_screen_content) or [ohos.permission.ONSCREEN_AWARENESS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissiononscreen_awareness)
 - API version 25: N/A
-- API versions 23 to 24: ohos.permission.GET_SCREEN_CONTENT
+- API versions 23 to 24: [ohos.permission.GET_SCREEN_CONTENT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_screen_content)
 
 **Model restriction:** This API can be used only in the stage model.
 

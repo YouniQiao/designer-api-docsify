@@ -16,7 +16,7 @@ Obtains the SMSC address. This API uses an asynchronous callback to return the r
 
 **Since:** 7
 
-**Required permissions:** ohos.permission.GET_TELEPHONY_STATE
+**Required permissions:** [ohos.permission.GET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_telephony_state)
 
 <!--Device-sms-function getSmscAddr(slotId: int, callback: AsyncCallback<string>): void--><!--Device-sms-function getSmscAddr(slotId: int, callback: AsyncCallback<string>): void-End-->
 
@@ -69,7 +69,7 @@ Obtains the SMSC address. This API uses a promise to return the result.
 
 **Since:** 7
 
-**Required permissions:** ohos.permission.GET_TELEPHONY_STATE
+**Required permissions:** [ohos.permission.GET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_telephony_state)
 
 <!--Device-sms-function getSmscAddr(slotId: int): Promise<string>--><!--Device-sms-function getSmscAddr(slotId: int): Promise<string>-End-->
 

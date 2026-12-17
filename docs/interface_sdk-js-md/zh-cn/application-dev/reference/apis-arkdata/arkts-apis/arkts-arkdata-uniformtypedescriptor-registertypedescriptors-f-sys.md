@@ -14,12 +14,12 @@ function registerTypeDescriptors(typeDescriptors: Array<TypeDescriptor>): Promis
 
 注册一组标准化数据类型到系统中。使用Promise异步回调。注册成功后，标准化数据类型将被系统管理，可通过UDMF框架在其他应用或设备间共享和识别。
 
-**配对调用：**  
+**配对调用：** 
 - 调用本接口注册类型后，注册的类型会占用系统资源，建议在应用退出或类型不再使用时调用unregisterTypeDescriptors()接口及时注销。
 
 **起始版本：** 22
 
-**需要权限：** ohos.permission.MANAGE_DYNAMIC_UTD_TYPE
+**需要权限：** [ohos.permission.MANAGE_DYNAMIC_UTD_TYPE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_dynamic_utd_type)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -20,7 +20,7 @@ function getProcessRunningInfos(): Promise<Array<ProcessInformation>>
 
 **需要权限：** 
 - API版本11+：N/A
-- API版本9-10：ohos.permission.GET_RUNNING_INFO
+- API版本9-10：[ohos.permission.GET_RUNNING_INFO](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_running_info)
 
 <!--Device-appManager-function getProcessRunningInfos(): Promise<Array<ProcessInformation>>--><!--Device-appManager-function getProcessRunningInfos(): Promise<Array<ProcessInformation>>-End-->
 
@@ -71,7 +71,7 @@ function getProcessRunningInfos(callback: AsyncCallback<Array<ProcessInformation
 
 **需要权限：** 
 - API版本11+：N/A
-- API版本9-10：ohos.permission.GET_RUNNING_INFO
+- API版本9-10：[ohos.permission.GET_RUNNING_INFO](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_running_info)
 
 <!--Device-appManager-function getProcessRunningInfos(callback: AsyncCallback<Array<ProcessInformation>>): void--><!--Device-appManager-function getProcessRunningInfos(callback: AsyncCallback<Array<ProcessInformation>>): void-End-->
 
@@ -89,7 +89,7 @@ function getProcessRunningInfos(callback: AsyncCallback<Array<ProcessInformation
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000050](../errorcode-ability.md#16000050-内部错误) | Internal error. Possible causes: 1. Failed to connect to the system service; |
 
 <!--Del-->

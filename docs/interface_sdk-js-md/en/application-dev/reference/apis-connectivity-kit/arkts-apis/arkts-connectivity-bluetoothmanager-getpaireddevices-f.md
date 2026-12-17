@@ -21,8 +21,8 @@ Obtains the list of Bluetooth devices that have been paired with the current dev
 **Substitutes:** [getPairedDevices](arkts-connectivity-connection-getpaireddevices-f.md)
 
 **Required permissions:** 
-- API version 10 and later: ohos.permission.ACCESS_BLUETOOTH
-- API version 9: ohos.permission.USE_BLUETOOTH
+- API version 10 and later: [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
+- API version 9: [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-bluetoothManager-function getPairedDevices(): Array<string>--><!--Device-bluetoothManager-function getPairedDevices(): Array<string>-End-->
 

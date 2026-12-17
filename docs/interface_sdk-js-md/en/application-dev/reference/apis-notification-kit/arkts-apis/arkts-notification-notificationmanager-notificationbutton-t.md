@@ -6,7 +6,7 @@ export type NotificationButton = _NotificationButton
 
 Defines the [notification button](../../../notification/notification-glossary.md#notification-button).
 
-**Type:** _NotificationButton
+**Type:** [_NotificationButton](../../apis-notification-kit/arkts-apis/arkts-notification-notification/notificationcontent.md)
 
 **Since:** 11
 

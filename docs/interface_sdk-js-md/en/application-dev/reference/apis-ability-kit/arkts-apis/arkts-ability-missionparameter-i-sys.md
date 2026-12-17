@@ -26,7 +26,7 @@ Device ID.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_MISSIONS
+**Required permissions:** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -48,7 +48,7 @@ Whether a version conflict exists. **true** if yes, **false** otherwise.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_MISSIONS
+**Required permissions:** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -70,7 +70,7 @@ Tag of the mission. The value **0** means the default tag.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_MISSIONS
+**Required permissions:** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 **Model restriction:** This API can be used only in the stage model.
 

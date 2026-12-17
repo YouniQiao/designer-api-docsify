@@ -6,7 +6,7 @@ export type NotificationMultiLineContent = _NotificationMultiLineContent
 
 多行文本通知。
 
-**类型：** _NotificationMultiLineContent
+**类型：** [_NotificationMultiLineContent](../../apis-notification-kit/arkts-apis/arkts-notification-notification/notificationcontent.md)
 
 **起始版本：** 9
 

@@ -17,7 +17,7 @@ function setAlternateModuleEnabled(bundleName: string, moduleName: string, versi
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.INSTALL_BUNDLE
+**需要权限：** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -44,7 +44,7 @@ clearData(callback: AsyncCallback<void>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 
 **示例**
 
@@ -160,7 +160,7 @@ detectPatterns(patterns: Array<Pattern>): Promise<Array<Pattern>>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 
 **示例**
 
@@ -234,7 +234,7 @@ getData(callback: AsyncCallback<PasteData>): void
 **起始版本：** 9
 
 **需要权限：** 
-- API版本12+：ohos.permission.READ_PASTEBOARD
+- API版本12+：[ohos.permission.READ_PASTEBOARD](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_pasteboard)
 - API版本9-11：N/A
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
@@ -253,7 +253,7 @@ getData(callback: AsyncCallback<PasteData>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 | [27787277](../errorcode-pasteboard.md#27787277-另外一个复制或粘贴正在进行) | Another copy or paste operation is in progress. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API.<br>**适用版本：** 12+ |
 
@@ -288,7 +288,7 @@ getData(): Promise<PasteData>
 **起始版本：** 9
 
 **需要权限：** 
-- API版本12+：ohos.permission.READ_PASTEBOARD
+- API版本12+：[ohos.permission.READ_PASTEBOARD](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_pasteboard)
 - API版本9-11：N/A
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
@@ -379,7 +379,7 @@ getDataSync(): PasteData
 **起始版本：** 11
 
 **需要权限：** 
-- API版本12+：ohos.permission.READ_PASTEBOARD
+- API版本12+：[ohos.permission.READ_PASTEBOARD](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_pasteboard)
 - API版本11：N/A
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
@@ -425,7 +425,7 @@ getDataWithProgress(params: GetDataParams): Promise<PasteData>
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.READ_PASTEBOARD
+**需要权限：** [ohos.permission.READ_PASTEBOARD](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_pasteboard)
 
 **原子化服务API：** 从API版本15开始，该接口支持在原子化服务中使用。
 
@@ -546,7 +546,7 @@ getUnifiedData(): Promise<unifiedDataChannel.UnifiedData>
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.READ_PASTEBOARD
+**需要权限：** [ohos.permission.READ_PASTEBOARD](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_pasteboard)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 
@@ -599,7 +599,7 @@ getUnifiedDataSync(): unifiedDataChannel.UnifiedData
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.READ_PASTEBOARD
+**需要权限：** [ohos.permission.READ_PASTEBOARD](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_pasteboard)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 
@@ -660,7 +660,7 @@ hasData(callback: AsyncCallback<boolean>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 
 **示例**
 
@@ -784,7 +784,7 @@ hasDataType(mimeType: string): boolean
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 | [12900005](../errorcode-pasteboard.md#12900005-请求超时) | Excessive processing time for internal data. |
 
 **示例**
@@ -878,8 +878,8 @@ off(type: 'update', callback?: () => void): void
 
 取消订阅系统剪贴板内容变化事件。
 
-- 与on('update')方法配合使用，取消订阅的是通过on('update')订阅的事件监听。  
-- 必须在已订阅的情况下才能调用。  
+- 与on('update')方法配合使用，取消订阅的是通过on('update')订阅的事件监听。 
+- 必须在已订阅的情况下才能调用。 
 - 如果callback参数未填，清除本应用的所有监听回调；否则清除指定监听回调。
 
 **起始版本：** 7
@@ -899,7 +899,7 @@ off(type: 'update', callback?: () => void): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 
 **示例**
 
@@ -922,8 +922,8 @@ offRemoteUpdate(callback?: UpdateCallback): void
 
 取消订阅跨设备剪贴板内容变化事件。
 
-- 与onRemoteUpdate()方法配合使用，取消订阅的是通过onRemoteUpdate()订阅的事件监听。  
-- 必须在已订阅的情况下才能调用。  
+- 与onRemoteUpdate()方法配合使用，取消订阅的是通过onRemoteUpdate()订阅的事件监听。 
+- 必须在已订阅的情况下才能调用。 
 - 如果callback参数未填，清除本应用的所有远端监听回调；否则清除指定远端监听回调。
 
 **起始版本：** 22
@@ -956,8 +956,8 @@ on(type: 'update', callback: () => void): void
 
 订阅系统剪贴板内容变化事件，当系统剪贴板中内容变化时触发用户程序的回调。调用此方法后，系统将在剪贴板服务中注册监听器，剪贴板内容被写入、清空或修改时触发回调。可注册多个监听器，需在适当时机调用off取消监听以释放资源。当应用需要实时响应剪贴板内容变化时使用，如自动检测剪贴板中的特定格式数据、实现智能粘贴建议等场景。
 
-- 订阅后必须在不再需要监听时调用[off('update')](#offupdate)取消订阅。  
-- 未取消订阅会导致回调函数持续监听剪贴板变化，可能造成内存泄漏或多次回调触发。  
+- 订阅后必须在不再需要监听时调用[off('update')](#offupdate)取消订阅。 
+- 未取消订阅会导致回调函数持续监听剪贴板变化，可能造成内存泄漏或多次回调触发。 
 - 建议在组件/页面销毁时取消订阅。
 
 **起始版本：** 7
@@ -977,7 +977,7 @@ on(type: 'update', callback: () => void): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 
 **示例**
 
@@ -1000,8 +1000,8 @@ onRemoteUpdate(callback: UpdateCallback): void
 
 订阅跨设备剪贴板内容变化事件，当远端设备系统剪贴板中内容变化时触发用户程序的回调。
 
-- 订阅后必须在不再需要监听时调用[offRemoteUpdate](#offremoteupdate)取消订阅。  
-- 未取消订阅会导致回调函数持续监听远端变化，造成内存泄漏。  
+- 订阅后必须在不再需要监听时调用[offRemoteUpdate](#offremoteupdate)取消订阅。 
+- 未取消订阅会导致回调函数持续监听远端变化，造成内存泄漏。 
 - 建议在组件/页面销毁时取消订阅。
 
 **起始版本：** 22
@@ -1034,14 +1034,14 @@ removeAppShareOptions(): void
 
 删除应用全局的可粘贴的范围。适用于应用需要取消之前设置的粘贴范围限制，恢复剪贴板数据默认粘贴范围的场景。
 
-- 与setAppShareOptions()方法（应用设置本应用剪贴板数据的可粘贴范围）配合使用。  
-- 删除的是通过setAppShareOptions()设置的分享范围。  
+- 与setAppShareOptions()方法（应用设置本应用剪贴板数据的可粘贴范围）配合使用。 
+- 删除的是通过setAppShareOptions()设置的分享范围。 
 - 必须在已设置分享范围的情况下才能调用。
 
 **起始版本：** 14
 
 **需要权限：** 
-- API版本14+：ohos.permission.MANAGE_PASTEBOARD_APP_SHARE_OPTION
+- API版本14+：[ohos.permission.MANAGE_PASTEBOARD_APP_SHARE_OPTION](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_pasteboard_app_share_option)
 - API版本12-13：N/A
 
 <!--Device-SystemPasteboard-removeAppShareOptions(): void--><!--Device-SystemPasteboard-removeAppShareOptions(): void-End-->
@@ -1074,14 +1074,14 @@ setAppShareOptions(shareOptions: ShareOption): void
 
 应用设置本应用剪贴板数据的可粘贴范围。适用于应用需要全局限制本应用产生的剪贴板数据的粘贴范围，如金融类应用需要保护用户敏感信息的场景。
 
-- 与removeAppShareOptions()方法（删除应用全局的可粘贴的范围）配合使用。  
-- 需要删除已设置的分享范围时，调用removeAppShareOptions()。  
+- 与removeAppShareOptions()方法（删除应用全局的可粘贴的范围）配合使用。 
+- 需要删除已设置的分享范围时，调用removeAppShareOptions()。 
 - 在何处设置就在何处删除，确保分享范围设置和删除的一致性。
 
 **起始版本：** 14
 
 **需要权限：** 
-- API版本14+：ohos.permission.MANAGE_PASTEBOARD_APP_SHARE_OPTION
+- API版本14+：[ohos.permission.MANAGE_PASTEBOARD_APP_SHARE_OPTION](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_pasteboard_app_share_option)
 - API版本12-13：N/A
 
 <!--Device-SystemPasteboard-setAppShareOptions(shareOptions: ShareOption): void--><!--Device-SystemPasteboard-setAppShareOptions(shareOptions: ShareOption): void-End-->
@@ -1098,7 +1098,7 @@ setAppShareOptions(shareOptions: ShareOption): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 | [12900006](../errorcode-pasteboard.md#12900006-设置已存在) | Settings already exist. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API.<br>**适用版本：** 14+ |
 
@@ -1141,7 +1141,7 @@ setData(data: PasteData, callback: AsyncCallback<void>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 | [27787277](../errorcode-pasteboard.md#27787277-另外一个复制或粘贴正在进行) | Another copy or paste operation is in progress. |
 | [27787278](../errorcode-pasteboard.md#27787278-禁止复制) | Replication is prohibited. |
 
@@ -1194,7 +1194,7 @@ setData(data: PasteData): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 | [27787277](../errorcode-pasteboard.md#27787277-另外一个复制或粘贴正在进行) | Another copy or paste operation is in progress. |
 | [27787278](../errorcode-pasteboard.md#27787278-禁止复制) | Replication is prohibited. |
 
@@ -1241,7 +1241,7 @@ setDataSync(data: PasteData): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 | [12900005](../errorcode-pasteboard.md#12900005-请求超时) | Excessive processing time for internal data. |
 
 **示例**
@@ -1289,7 +1289,7 @@ setUnifiedData(data: unifiedDataChannel.UnifiedData): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 | [27787277](../errorcode-pasteboard.md#27787277-另外一个复制或粘贴正在进行) | Another copy or paste operation is in progress. |
 | [27787278](../errorcode-pasteboard.md#27787278-禁止复制) | Replication is prohibited. |
 
@@ -1346,7 +1346,7 @@ setUnifiedDataSync(data: unifiedDataChannel.UnifiedData): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 | [12900005](../errorcode-pasteboard.md#12900005-请求超时) | Excessive processing time for internal data. |
 
 **示例**
@@ -1407,7 +1407,7 @@ clear(callback: AsyncCallback<void>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 
 **示例**
 
@@ -1487,7 +1487,7 @@ getPasteData(callback: AsyncCallback<PasteData>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 
 **示例**
 
@@ -1575,7 +1575,7 @@ hasPasteData(callback: AsyncCallback<boolean>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 
 **示例**
 
@@ -1658,7 +1658,7 @@ setPasteData(data: PasteData, callback: AsyncCallback<void>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 
 **示例**
 

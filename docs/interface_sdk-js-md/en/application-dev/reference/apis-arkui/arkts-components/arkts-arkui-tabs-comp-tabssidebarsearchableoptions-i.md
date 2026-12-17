@@ -42,6 +42,12 @@ Callback triggered when the search text changes.
 
 **Type:** (text: string) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| text | string | Yes | The current search text. |
+
 **Since:** 26.0.1
 
 **Model restriction:** This API can be used only in the stage model.

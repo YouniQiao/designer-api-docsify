@@ -55,7 +55,7 @@ off(evt: 'progress', callback: (pg: SyncProgress) => void): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 <!--Device-GallerySync-off(evt: 'progress', callback: (pg: SyncProgress) => void): void--><!--Device-GallerySync-off(evt: 'progress', callback: (pg: SyncProgress) => void): void-End-->
 
@@ -106,7 +106,7 @@ off(evt: 'progress'): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 <!--Device-GallerySync-off(evt: 'progress'): void--><!--Device-GallerySync-off(evt: 'progress'): void-End-->
 
@@ -154,7 +154,7 @@ on(evt: 'progress', callback: (pg: SyncProgress) => void): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 <!--Device-GallerySync-on(evt: 'progress', callback: (pg: SyncProgress) => void): void--><!--Device-GallerySync-on(evt: 'progress', callback: (pg: SyncProgress) => void): void-End-->
 
@@ -201,7 +201,7 @@ start(): Promise<void>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 <!--Device-GallerySync-start(): Promise<void>--><!--Device-GallerySync-start(): Promise<void>-End-->
 
@@ -257,7 +257,7 @@ start(callback: AsyncCallback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 <!--Device-GallerySync-start(callback: AsyncCallback<void>): void--><!--Device-GallerySync-start(callback: AsyncCallback<void>): void-End-->
 
@@ -311,7 +311,7 @@ startWithType(type: SyncType): Promise<void>
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -370,7 +370,7 @@ startWithType(callback: Callback<void>, type: SyncType): void
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -431,7 +431,7 @@ stop(): Promise<void>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 <!--Device-GallerySync-stop(): Promise<void>--><!--Device-GallerySync-stop(): Promise<void>-End-->
 
@@ -484,7 +484,7 @@ stop(callback: AsyncCallback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 <!--Device-GallerySync-stop(callback: AsyncCallback<void>): void--><!--Device-GallerySync-stop(callback: AsyncCallback<void>): void-End-->
 

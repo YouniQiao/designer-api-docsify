@@ -146,8 +146,8 @@ hdrBrightness(brightness: number, type?: HdrType)
 
 Adjusts the brightness when the component displays HDR content.<br> When the parameter **type** is set to a value other than [HdrType](arkts-arkui-xcomponent-comp-hdrtype-e.md).DEFAULT, before calling this API, check whether the **hdrFormats** attribute of [Display](../arkts-apis/arkts-arkui-display-display-i.md) contains the corresponding [HDRFormat](../../apis-arkgraphics2d/arkts-apis/arkts-arkgraphics2d-hdrcapability-hdrformat-e.md).<br>Only when **hdrFormats** contains the corresponding HDRFormat does the current device support the corresponding HDR type and the parameter setting take effect; otherwise, the default value [HdrType](arkts-arkui-xcomponent-comp-hdrtype-e.md).DEFAULT is used.<br> The mapping is as follows:
 
-| Value of type | HDRFormat that hdrFormats must contain |  
-| -------- | -------- |  
+| Value of type | HDRFormat that hdrFormats must contain | 
+| -------- | -------- | 
 | [HdrType](arkts-arkui-xcomponent-comp-hdrtype-e.md).AIHDR | [HDRFormat](../../apis-arkgraphics2d/arkts-apis/arkts-arkgraphics2d-hdrcapability-hdrformat-e.md).VIDEO_AIHDR |
 
 > **NOTE:** 

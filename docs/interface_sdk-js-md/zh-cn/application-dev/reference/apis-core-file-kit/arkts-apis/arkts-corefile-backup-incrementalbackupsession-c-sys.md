@@ -30,7 +30,7 @@ appendBundles(bundlesToBackup: Array<IncrementalBackupData>): Promise<void>
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-IncrementalBackupSession-appendBundles(bundlesToBackup: Array<IncrementalBackupData>): Promise<void>--><!--Device-IncrementalBackupSession-appendBundles(bundlesToBackup: Array<IncrementalBackupData>): Promise<void>-End-->
 
@@ -137,7 +137,7 @@ appendBundles(bundlesToAppend: Array<IncrementalBackupData>, infos: string[]): P
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-IncrementalBackupSession-appendBundles(bundlesToAppend: Array<IncrementalBackupData>, infos: string[]): Promise<void>--><!--Device-IncrementalBackupSession-appendBundles(bundlesToAppend: Array<IncrementalBackupData>, infos: string[]): Promise<void>-End-->
 
@@ -286,7 +286,7 @@ cancel(bundleName: string): number
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-IncrementalBackupSession-cancel(bundleName: string): int--><!--Device-IncrementalBackupSession-cancel(bundleName: string): int-End-->
 
@@ -391,7 +391,7 @@ cleanBundleTempDir(bundleName: string): Promise<boolean>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-IncrementalBackupSession-cleanBundleTempDir(bundleName: string): Promise<boolean>--><!--Device-IncrementalBackupSession-cleanBundleTempDir(bundleName: string): Promise<boolean>-End-->
 
@@ -497,7 +497,7 @@ constructor(callbacks: GeneralCallbacks)
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-IncrementalBackupSession-constructor(callbacks: GeneralCallbacks)--><!--Device-IncrementalBackupSession-constructor(callbacks: GeneralCallbacks)-End-->
 
@@ -581,7 +581,7 @@ getBackupDataSize(isPreciseScan: boolean, dataList: Array<IncrementalBackupTime>
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-IncrementalBackupSession-getBackupDataSize(isPreciseScan: boolean, dataList: Array<IncrementalBackupTime>): Promise<void>--><!--Device-IncrementalBackupSession-getBackupDataSize(isPreciseScan: boolean, dataList: Array<IncrementalBackupTime>): Promise<void>-End-->
 
@@ -735,7 +735,7 @@ getCompatibilityInfo(bundleName: string, extInfo: string): Promise<string>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-IncrementalBackupSession-getCompatibilityInfo(bundleName: string, extInfo: string): Promise<string>--><!--Device-IncrementalBackupSession-getCompatibilityInfo(bundleName: string, extInfo: string): Promise<string>-End-->
 
@@ -841,7 +841,7 @@ getLocalCapabilities(): Promise<FileData>
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-IncrementalBackupSession-getLocalCapabilities(): Promise<FileData>--><!--Device-IncrementalBackupSession-getLocalCapabilities(): Promise<FileData>-End-->
 
@@ -1007,7 +1007,7 @@ release(): Promise<void>
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-IncrementalBackupSession-release(): Promise<void>--><!--Device-IncrementalBackupSession-release(): Promise<void>-End-->
 

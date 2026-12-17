@@ -16,7 +16,7 @@ Sets a recovery disposed rule for current user.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.MANAGE_DISPOSED_APP_STATUS
+**Required permissions:** [ohos.permission.MANAGE_DISPOSED_APP_STATUS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_disposed_app_status)
 
 **Model restriction:** This API can be used only in the stage model.
 

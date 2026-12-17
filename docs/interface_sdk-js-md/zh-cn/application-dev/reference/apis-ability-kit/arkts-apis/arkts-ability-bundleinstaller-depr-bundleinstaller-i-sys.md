@@ -36,7 +36,7 @@ install(bundleFilePaths: Array<string>, param: InstallParam, callback: AsyncCall
 
 **替代接口：** [install](arkts-ability-installer-bundleinstaller-i-sys.md#install)
 
-**需要权限：** ohos.permission.INSTALL_BUNDLE
+**需要权限：** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle)
 
 <!--Device-BundleInstaller-install(bundleFilePaths: Array<string>, param: InstallParam, callback: AsyncCallback<InstallStatus>): void--><!--Device-BundleInstaller-install(bundleFilePaths: Array<string>, param: InstallParam, callback: AsyncCallback<InstallStatus>): void-End-->
 
@@ -66,7 +66,7 @@ recover(bundleName: string, param: InstallParam, callback: AsyncCallback<Install
 
 **替代接口：** [recover](arkts-ability-installer-bundleinstaller-i-sys.md#recover)
 
-**需要权限：** ohos.permission.INSTALL_BUNDLE
+**需要权限：** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle)
 
 <!--Device-BundleInstaller-recover(bundleName: string, param: InstallParam, callback: AsyncCallback<InstallStatus>): void--><!--Device-BundleInstaller-recover(bundleName: string, param: InstallParam, callback: AsyncCallback<InstallStatus>): void-End-->
 
@@ -96,7 +96,7 @@ uninstall(bundleName: string, param: InstallParam, callback: AsyncCallback<Insta
 
 **替代接口：** [uninstall](arkts-ability-installer-bundleinstaller-i-sys.md#uninstall)
 
-**需要权限：** ohos.permission.INSTALL_BUNDLE
+**需要权限：** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle)
 
 <!--Device-BundleInstaller-uninstall(bundleName: string, param: InstallParam, callback: AsyncCallback<InstallStatus>): void--><!--Device-BundleInstaller-uninstall(bundleName: string, param: InstallParam, callback: AsyncCallback<InstallStatus>): void-End-->
 

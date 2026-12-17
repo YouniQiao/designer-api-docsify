@@ -3100,7 +3100,7 @@ sync(deviceIds: string[], mode: SyncMode, delayMs?: number): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -3196,7 +3196,7 @@ sync(deviceIds: string[], query: Query, mode: SyncMode, delayMs?: number): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

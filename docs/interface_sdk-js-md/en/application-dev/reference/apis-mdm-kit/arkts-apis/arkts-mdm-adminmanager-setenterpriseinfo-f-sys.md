@@ -16,7 +16,7 @@ Sets the enterprise information of the device administrator application. This AP
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.SET_ENTERPRISE_INFO
+**Required permissions:** [ohos.permission.SET_ENTERPRISE_INFO](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionset_enterprise_info)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -41,7 +41,7 @@ Sets the enterprise information of the device administrator application. This AP
 | [9200001](../errorcode-enterpriseDeviceManager.md#9200001-deviceadmin-not-enabled) | The application is not an administrator application of the device. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -83,7 +83,7 @@ Sets the enterprise information of the device administrator application. This AP
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.SET_ENTERPRISE_INFO
+**Required permissions:** [ohos.permission.SET_ENTERPRISE_INFO](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionset_enterprise_info)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -113,7 +113,7 @@ Sets the enterprise information of the device administrator application. This AP
 | [9200001](../errorcode-enterpriseDeviceManager.md#9200001-deviceadmin-not-enabled) | The application is not an administrator application of the device. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**

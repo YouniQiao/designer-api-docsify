@@ -16,7 +16,7 @@ Obtains the applications allowed to run in kiosk mode.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ENTERPRISE_SET_KIOSK
+**Required permissions:** [ohos.permission.ENTERPRISE_SET_KIOSK](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_kiosk)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -55,7 +55,7 @@ Obtains the applications allowed to run in kiosk mode.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_SET_KIOSK
+**Required permissions:** [ohos.permission.ENTERPRISE_SET_KIOSK](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_kiosk)
 
 **Model restriction:** This API can be used only in the stage model.
 

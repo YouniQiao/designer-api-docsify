@@ -20,7 +20,7 @@ Sets restrictions on specified user behaviors.
 
 **Substitutes:** [setUserRestrictionForAccount](arkts-mdm-restrictions-setuserrestrictionforaccount-f.md)(admin: Want, settingsItem: SettingsForAccount, accountId: number, restricted: boolean)
 
-**Required permissions:** ohos.permission.ENTERPRISE_SET_USER_RESTRICTION
+**Required permissions:** [ohos.permission.ENTERPRISE_SET_USER_RESTRICTION](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_user_restriction)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -79,7 +79,7 @@ Restricts a specified user from modifying specified setting items.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_SET_USER_RESTRICTION
+**Required permissions:** [ohos.permission.ENTERPRISE_SET_USER_RESTRICTION](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_user_restriction)
 
 **Model restriction:** This API can be used only in the stage model.
 

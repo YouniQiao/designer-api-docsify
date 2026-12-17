@@ -274,7 +274,7 @@ inputFilter?: InputFilterParams
 
 Regular expression for input filtering. Only inputs that comply with the regular expression can be displayed. Other inputs are filtered out. The specified regular expression can match single characters, but not strings. Default value: **undefined**.
 
-- **value**: regular expression.  
+- **value**: regular expression. 
 - **error**: Filtered-out content to return when regular expression matching fails.
 
 **Type:** [InputFilterParams](arkts-arkui-atomicservice-atomicservicesearch-inputfilterparams-i.md)
@@ -637,7 +637,7 @@ searchButton?: SearchButtonParams
 
 Search button located next to the search text box. Clicking the search button triggers both **onSubmit** and **onClick** callbacks.
 
-- **value**: Text on the search button located next to the search text box.  
+- **value**: Text on the search button located next to the search text box. 
 - **option**: Font of the search text box. Default value: **{fontSize: '16fp', fontColor: '#ff3f97e9'}**
 
 **Type:** [SearchButtonParams](arkts-arkui-atomicservice-atomicservicesearch-searchbuttonparams-i.md)

@@ -312,7 +312,7 @@ mimeTypeFilter?: photoAccessHelper.MimeTypeFilter
 
 文件类型的过滤配置，支持指定多个类型过滤。
 
-- 当配置mimeTypeFilter参数时，mimeType的配置自动失效。  
+- 当配置mimeTypeFilter参数时，mimeType的配置自动失效。 
 - 当配置该参数时，仅显示配置过滤类型对应的媒体文件，建议提示用户仅支持选择指定类型的图片/视频。
 
 **类型：** [photoAccessHelper.MimeTypeFilter](arkts-medialibrary-photoaccesshelper-mimetypefilter-c.md)

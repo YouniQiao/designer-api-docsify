@@ -31,8 +31,8 @@ Adds an event, with no event ID, instanceStartTime, and instanceEndTime specifie
 **Since:** 10
 
 **Required permissions:** 
-- API version 21 and later: ohos.permission.WRITE_CALENDAR or ohos.permission.WRITE_WHOLE_CALENDAR
-- API versions 10 to 20: ohos.permission.WRITE_CALENDAR
+- API version 21 and later: [ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar) or [ohos.permission.WRITE_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_whole_calendar)
+- API versions 10 to 20: [ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -103,8 +103,8 @@ Adds an event, with no event ID, instanceStartTime, and instanceEndTime specifie
 **Since:** 10
 
 **Required permissions:** 
-- API version 21 and later: ohos.permission.WRITE_CALENDAR or ohos.permission.WRITE_WHOLE_CALENDAR
-- API versions 10 to 20: ohos.permission.WRITE_CALENDAR
+- API version 21 and later: [ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar) or [ohos.permission.WRITE_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_whole_calendar)
+- API versions 10 to 20: [ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -170,8 +170,8 @@ Adds events in batches, with no event ID, instanceStartTime, and instanceEndTime
 **Since:** 10
 
 **Required permissions:** 
-- API version 21 and later: ohos.permission.WRITE_CALENDAR or ohos.permission.WRITE_WHOLE_CALENDAR
-- API versions 10 to 20: ohos.permission.WRITE_CALENDAR
+- API version 21 and later: [ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar) or [ohos.permission.WRITE_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_whole_calendar)
+- API versions 10 to 20: [ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar)
 
 <!--Device-Calendar-addEvents(events: Event[]): Promise<void>--><!--Device-Calendar-addEvents(events: Event[]): Promise<void>-End-->
 
@@ -248,8 +248,8 @@ Adds events in batches, with no event ID, instanceStartTime, and instanceEndTime
 **Since:** 10
 
 **Required permissions:** 
-- API version 21 and later: ohos.permission.WRITE_CALENDAR or ohos.permission.WRITE_WHOLE_CALENDAR
-- API versions 10 to 20: ohos.permission.WRITE_CALENDAR
+- API version 21 and later: [ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar) or [ohos.permission.WRITE_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_whole_calendar)
+- API versions 10 to 20: [ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar)
 
 <!--Device-Calendar-addEvents(events: Event[], callback: AsyncCallback<void>): void--><!--Device-Calendar-addEvents(events: Event[], callback: AsyncCallback<void>): void-End-->
 
@@ -721,8 +721,8 @@ Obtains all events in a calendar that match the filter criteria. This API uses a
 **Since:** 10
 
 **Required permissions:** 
-- API version 21 and later: ohos.permission.READ_CALENDAR or ohos.permission.READ_WHOLE_CALENDAR
-- API versions 10 to 20: ohos.permission.READ_CALENDAR
+- API version 21 and later: [ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar) or [ohos.permission.READ_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_whole_calendar)
+- API versions 10 to 20: [ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar)
 
 <!--Device-Calendar-getEvents(eventFilter?: EventFilter, eventKey?: (keyof Event)[]): Promise<Event[]>--><!--Device-Calendar-getEvents(eventFilter?: EventFilter, eventKey?: (keyof Event)[]): Promise<Event[]>-End-->
 
@@ -802,8 +802,8 @@ Obtains all events in a calendar that match the filter criteria. This API uses a
 **Since:** 10
 
 **Required permissions:** 
-- API version 21 and later: ohos.permission.READ_CALENDAR or ohos.permission.READ_WHOLE_CALENDAR
-- API versions 10 to 20: ohos.permission.READ_CALENDAR
+- API version 21 and later: [ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar) or [ohos.permission.READ_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_whole_calendar)
+- API versions 10 to 20: [ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar)
 
 <!--Device-Calendar-getEvents(eventFilter: EventFilter, eventKey: (keyof Event)[], callback: AsyncCallback<Event[]>):void--><!--Device-Calendar-getEvents(eventFilter: EventFilter, eventKey: (keyof Event)[], callback: AsyncCallback<Event[]>):void-End-->
 
@@ -893,8 +893,8 @@ For versions earlier than API version 20, the default fields to be obtained incl
 **Since:** 10
 
 **Required permissions:** 
-- API version 21 and later: ohos.permission.READ_CALENDAR or ohos.permission.READ_WHOLE_CALENDAR
-- API versions 10 to 20: ohos.permission.READ_CALENDAR
+- API version 21 and later: [ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar) or [ohos.permission.READ_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_whole_calendar)
+- API versions 10 to 20: [ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar)
 
 <!--Device-Calendar-getEvents(callback: AsyncCallback<Event[]>):void--><!--Device-Calendar-getEvents(callback: AsyncCallback<Event[]>):void-End-->
 
@@ -1043,8 +1043,8 @@ Queries the event instance with a specified event key in a calendar. This API us
 **Since:** 18
 
 **Required permissions:** 
-- API version 21 and later: ohos.permission.READ_CALENDAR or ohos.permission.READ_WHOLE_CALENDAR
-- API versions 18 to 20: ohos.permission.READ_CALENDAR
+- API version 21 and later: [ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar) or [ohos.permission.READ_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_whole_calendar)
+- API versions 18 to 20: [ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar)
 
 **Atomic service API:** This API can be used in atomic services since API version 18.
 

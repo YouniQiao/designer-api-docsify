@@ -20,7 +20,7 @@ Disallows a feature for a specified user.
 
 **Substitutes:** [setDisallowedPolicyForAccount](#setdisallowedpolicyforaccount-3)(admin: Want, feature: FeatureForAccount, disallow: boolean, accountId: number)
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_restrictions)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -78,7 +78,7 @@ Enable or disable a feature for a specified user.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_restrictions)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -118,7 +118,7 @@ Disallows a feature for a specified user.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_restrictions)
 
 **Model restriction:** This API can be used only in the stage model.
 

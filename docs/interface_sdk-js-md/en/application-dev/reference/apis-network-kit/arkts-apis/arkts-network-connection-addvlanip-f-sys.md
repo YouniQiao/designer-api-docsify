@@ -20,7 +20,7 @@ Adds a specified IP address and subnet mask for the VLAN specified by **vlanId**
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.CONNECTIVITY_INTERNAL
+**Required permissions:** [ohos.permission.CONNECTIVITY_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnectivity_internal)
 
 **Model restriction:** This API can be used only in the stage model.
 

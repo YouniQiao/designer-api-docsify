@@ -30,7 +30,7 @@ function getAvailableStatus(authType: UserAuthType, authTrustLevel: AuthTrustLev
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.ACCESS_BIOMETRIC
+**需要权限：** [ohos.permission.ACCESS_BIOMETRIC](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_biometric)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 

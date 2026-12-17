@@ -16,7 +16,7 @@ Queries the dynamic intent entity information of an application based on [QueryP
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.EXECUTE_INSIGHT_INTENT
+**Required permissions:** [ohos.permission.EXECUTE_INSIGHT_INTENT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionexecute_insight_intent)
 
 **Model restriction:** This API can be used only in the stage model.
 

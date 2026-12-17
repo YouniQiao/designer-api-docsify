@@ -16,7 +16,7 @@ Disconnects to an AgentExtensionAbility.
 
 **Since:** 24
 
-**Required permissions:** ohos.permission.CONNECT_AGENT
+**Required permissions:** [ohos.permission.CONNECT_AGENT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_agent)
 
 **Model restriction:** This API can be used only in the stage model.
 

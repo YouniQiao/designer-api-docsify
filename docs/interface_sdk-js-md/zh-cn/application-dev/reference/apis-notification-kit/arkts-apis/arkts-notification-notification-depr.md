@@ -24,8 +24,8 @@ import { notification } from '@ohos.notification';
 
 | 名称 | 说明 |
 | --- | --- |
-| [addSlot](arkts-notification-notification-depr-addslot-f.md#addslot-3) | 创建指定类型的通知通道（callback形式）。 |
-| [addSlot](arkts-notification-notification-depr-addslot-f.md#addslot-4) | 创建指定类型的通知通道（Promise形式）。 |
+| [addSlot](arkts-notification-notification-depr-addslot-f.md#addslot-1) | 创建指定类型的通知通道（callback形式）。 |
+| [addSlot](arkts-notification-notification-depr-addslot-f.md#addslot-2) | 创建指定类型的通知通道（Promise形式）。 |
 | [cancel](arkts-notification-notification-depr-cancel-f.md#cancel-1) | 取消与指定通知ID相匹配的已发布通知（callback形式）。 |
 | [cancel](arkts-notification-notification-depr-cancel-f.md#cancel-2) | 通过通知ID和通知标签取消已发布的通知（callback形式）。 |
 | [cancel](arkts-notification-notification-depr-cancel-f.md#cancel-3) | 取消与指定通知ID相匹配的已发布通知，label可以指定也可以不指定（Promise形式）。 |
@@ -93,8 +93,8 @@ import { notification } from '@ohos.notification';
 | [isNotificationEnabled](arkts-notification-notification-depr-isnotificationenabled-f-sys.md#isnotificationenabled-4) | 获取通知使能状态（Promise形式）。 |
 | [isNotificationEnabled](arkts-notification-notification-depr-isnotificationenabled-f-sys.md#isnotificationenabled-5) | 获取指定用户ID下的通知使能状态。使用callback异步回调。 |
 | [isNotificationEnabled](arkts-notification-notification-depr-isnotificationenabled-f-sys.md#isnotificationenabled-6) | 获取指定用户下的通知使能状态。使用Promise异步回调。 |
-| [publish](arkts-notification-notification-depr-publish-f-sys.md#publish-3) | 发布通知给指定的用户（callback形式）。 |
-| [publish](arkts-notification-notification-depr-publish-f-sys.md#publish-4) | 发布通知给指定的用户（Promise形式）。 |
+| [publish](arkts-notification-notification-depr-publish-f-sys.md#publish-1) | 发布通知给指定的用户（callback形式）。 |
+| [publish](arkts-notification-notification-depr-publish-f-sys.md#publish-2) | 发布通知给指定的用户（Promise形式）。 |
 | [remove](arkts-notification-notification-depr-remove-f-sys.md#remove-1) | 删除指定通知（Callback形式）。 |
 | [remove](arkts-notification-notification-depr-remove-f-sys.md#remove-2) | 删除指定通知（Promise形式）。 |
 | [remove](arkts-notification-notification-depr-remove-f-sys.md#remove-3) | 删除指定通知（Callback形式）。 |

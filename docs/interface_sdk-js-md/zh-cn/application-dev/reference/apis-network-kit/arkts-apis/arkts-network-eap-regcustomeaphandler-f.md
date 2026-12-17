@@ -22,7 +22,7 @@ function regCustomEapHandler(netType: number, eapCode: number, eapType: number, 
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.MANAGE_ENTERPRISE_WIFI_CONNECTION
+**需要权限：** [ohos.permission.MANAGE_ENTERPRISE_WIFI_CONNECTION](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_enterprise_wifi_connection)
 
 <!--Device-eap-function regCustomEapHandler(netType: int, eapCode: int, eapType: int, callback: Callback<EapData>): void--><!--Device-eap-function regCustomEapHandler(netType: int, eapCode: int, eapType: int, callback: Callback<EapData>): void-End-->
 

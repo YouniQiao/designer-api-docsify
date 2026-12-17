@@ -12,7 +12,7 @@ Provides static methods for triggering device vibration.
 
 **Substitutes:** [vibrator/vibrator](arkts-sensorservice-vibrator.md)
 
-**Required permissions:** ohos.permission.VIBRATE
+**Required permissions:** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 <!--Device-unnamed-export default class Vibrator--><!--Device-unnamed-export default class Vibrator-End-->
 
@@ -46,7 +46,7 @@ Use this API to trigger device vibration such as alarm clock vibration, incoming
 
 **Substitutes:** [startVibration](arkts-sensorservice-vibrator-startvibration-f.md#startvibration-1)(effect: VibrateEffect, attribute: VibrateAttribute, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.VIBRATE
+**Required permissions:** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 **Model restriction:** This API can be used only in the FA model.
 

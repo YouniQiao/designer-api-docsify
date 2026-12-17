@@ -20,7 +20,7 @@ Obtains the status of a feature for a specified user.
 
 **Substitutes:** [getDisallowedPolicyForAccount](#getdisallowedpolicyforaccount-3)(admin: Want | null, feature: FeatureForAccount, accountId: number)
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_restrictions)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -83,7 +83,7 @@ Obtain the status of a feature of a specified subscriber.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_restrictions)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -127,7 +127,7 @@ Obtains the status of a feature for a specified user.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_restrictions)
 
 **Model restriction:** This API can be used only in the stage model.
 

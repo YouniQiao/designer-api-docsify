@@ -6,11 +6,11 @@ This module provides APIs for managing the access and communication of serial po
 
 **Use scenarios**
 
-- **Embedded device communication**: exchanges data with various embedded devices, such as sensor data  
-collection and device status monitoring.  
-- **Industrial device debugging**: connects to industrial control devices to perform debugging operations  
-such as parameter configuration, command delivery, and log output.  
-- **Data exchange with serial port peripherals**: communicates with serial port peripherals, such as  
+- **Embedded device communication**: exchanges data with various embedded devices, such as sensor data 
+collection and device status monitoring. 
+- **Industrial device debugging**: connects to industrial control devices to perform debugging operations 
+such as parameter configuration, command delivery, and log output. 
+- **Data exchange with serial port peripherals**: communicates with serial port peripherals, such as 
 printers, scanners, and modems, for data transmission and reception.
 
 **Since:** 19

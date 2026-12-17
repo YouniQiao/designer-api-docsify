@@ -30,7 +30,7 @@ Before calling this API, call [getSupportedCameras](#getsupportedcameras) to obt
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CAMERA
+**Required permissions:** [ohos.permission.CAMERA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissioncamera)
 
 **Atomic service API:** This API can be used in atomic services since API version 19.
 
@@ -88,7 +88,7 @@ Before calling this API, specify the camera position and type based on the usage
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CAMERA
+**Required permissions:** [ohos.permission.CAMERA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissioncamera)
 
 **Atomic service API:** This API can be used in atomic services since API version 19.
 
@@ -480,7 +480,7 @@ Creates a **Session** instance with a given scene mode. This API returns the res
 | Error Code ID | Error Message |
 | --- | --- |
 | [7400201](../errorcode-camera.md#7400201-camera-service-error) | Camera service fatal error. |
-| [7400101](../errorcode-camera.md#7400101-invalid-parameter) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed.<br>**Applicable version:** 19 and later |
+| [7400101](../errorcode-camera.md#7400101-invalid-parameter) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed.<br>**Applicable version:** 19 and later |
 
 **Examples**
 
@@ -510,9 +510,9 @@ Creates a **VideoOutput** instance. This API returns the result synchronously.
 
 In video recording mode, if SDR or HDR VIVID is enabled, the camera format and color space must be configured according to the relationships specified in the table below. Configurations that do not match the table will cause issues such as preview exceptions.
 
-| SDR/HDR Photo Capture | CameraFormat | ColorSpace |  
-|--------------------|--------------------------|------------------|  
-| SDR | CAMERA_FORMAT_YUV_420_SP | BT709_LIMIT |  
+| SDR/HDR Photo Capture | CameraFormat | ColorSpace | 
+|--------------------|--------------------------|------------------| 
+| SDR | CAMERA_FORMAT_YUV_420_SP | BT709_LIMIT | 
 | HDR_VIVID | CAMERA_FORMAT_YCRCB_P010<br>CAMERA_FORMAT_YCBCR_P010 | BT2020_HLG_LIMIT<br>BT2020_HLG_FULL |
 
 **Since:** 10

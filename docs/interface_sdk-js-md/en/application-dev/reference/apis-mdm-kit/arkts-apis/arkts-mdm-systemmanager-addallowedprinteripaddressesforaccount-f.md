@@ -16,7 +16,7 @@ Adds allowed printer IP addresses for current account. The policy takes effect o
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_SYSTEM
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_SYSTEM](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_system)
 
 **Model restriction:** This API can be used only in the stage model.
 

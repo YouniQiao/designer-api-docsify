@@ -16,7 +16,7 @@ Obtains the distribution type of the signing certificate used by applications th
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ENTERPRISE_SET_BUNDLE_INSTALL_POLICY
+**Required permissions:** [ohos.permission.ENTERPRISE_SET_BUNDLE_INSTALL_POLICY](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_bundle_install_policy)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -55,7 +55,7 @@ Obtains the distribution type of the signing certificate used by applications th
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_SET_BUNDLE_INSTALL_POLICY
+**Required permissions:** [ohos.permission.ENTERPRISE_SET_BUNDLE_INSTALL_POLICY](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_bundle_install_policy)
 
 **Model restriction:** This API can be used only in the stage model.
 

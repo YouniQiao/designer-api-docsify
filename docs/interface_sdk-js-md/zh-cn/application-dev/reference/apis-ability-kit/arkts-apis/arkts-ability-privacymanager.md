@@ -6,6 +6,12 @@
 
 **系统能力：** SystemCapability.Security.AccessToken
 
+## 导入模块
+
+```TypeScript
+import { privacyManager } from '@kit.AbilityKit';
+```
+
 ## Core Enum Types
 
 - **[PermissionUsageFlag](arkts-ability-privacymanager-permissionusageflag-e-sys.md):** 权限使用记录查询方式枚举，用于指定查询汇总数据或明细数据。
@@ -61,12 +67,6 @@
 - **privacyManager:** Provides the core class for privacy management.
 
 ![image_privacyManager](../../../reference/apis-ability-kit/figures/privacyManager.png)
-
-## 导入模块
-
-```TypeScript
-import { privacyManager } from '@kit.AbilityKit';
-```
 
 ## 汇总
 

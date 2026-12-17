@@ -18,7 +18,7 @@ Adds the authorization for the app to access the device. System applications are
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MANAGE_USB_CONFIG
+**Required permissions:** [ohos.permission.MANAGE_USB_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_usb_config)
 
 <!--Device-usbManager-function addDeviceAccessRight(tokenId: string, deviceName: string): boolean--><!--Device-usbManager-function addDeviceAccessRight(tokenId: string, deviceName: string): boolean-End-->
 

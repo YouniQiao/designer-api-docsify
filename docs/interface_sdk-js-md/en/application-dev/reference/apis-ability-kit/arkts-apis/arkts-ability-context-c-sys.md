@@ -24,7 +24,7 @@ Creates a resource management object for a module.
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
+**Required permissions:** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -143,7 +143,7 @@ Creates the context based on the bundle name.
 > **NOTE:** 
 > 
 > If there are multiple modules in the stage model, resource ID conflicts may occur. You are advised to use
-> [application.createModuleContext](arkts-ability-application-createmodulecontext-f-sys.md#createmodulecontext-2)
+> [application.createModuleContext](arkts-ability-application-createmodulecontext-f-sys.md#createmodulecontext-1)
 > instead.
 > 
 > This API has been supported since API version 9 and deprecated since API version 12. You are advised to use
@@ -156,7 +156,7 @@ Creates the context based on the bundle name.
 
 **Substitutes:** [createBundleContext](arkts-ability-application-createbundlecontext-f-sys.md)
 
-**Required permissions:** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
+**Required permissions:** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -219,7 +219,7 @@ Creates the context based on the bundle name and module name.
 > **NOTE:** 
 > 
 > This API has been supported since API version 9 and deprecated since API version 12. You are advised to use
-> [application.createModuleContext](arkts-ability-application-createmodulecontext-f-sys.md#createmodulecontext-2)
+> [application.createModuleContext](arkts-ability-application-createmodulecontext-f-sys.md#createmodulecontext-1)
 > instead.
 
 **Since:** 9

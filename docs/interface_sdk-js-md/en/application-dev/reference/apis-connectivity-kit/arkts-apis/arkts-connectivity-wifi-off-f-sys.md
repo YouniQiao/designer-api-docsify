@@ -22,7 +22,7 @@ Unsubscribe Wi-Fi stream change events.
 
 **Substitutes:** streamChange
 
-**Required permissions:** ohos.permission.MANAGE_WIFI_CONNECTION
+**Required permissions:** [ohos.permission.MANAGE_WIFI_CONNECTION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_connection)
 
 <!--Device-wifi-function off(type: 'streamChange', callback?: Callback<number>): void--><!--Device-wifi-function off(type: 'streamChange', callback?: Callback<number>): void-End-->
 
@@ -73,7 +73,7 @@ Unsubscribe Wi-Fi hotspot sta join events.
 
 **Substitutes:** hotspotStaJoin
 
-**Required permissions:** ohos.permission.MANAGE_WIFI_HOTSPOT
+**Required permissions:** [ohos.permission.MANAGE_WIFI_HOTSPOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_hotspot)
 
 <!--Device-wifi-function off(type: 'hotspotStaJoin', callback?: Callback<StationInfo>): void--><!--Device-wifi-function off(type: 'hotspotStaJoin', callback?: Callback<StationInfo>): void-End-->
 
@@ -122,7 +122,7 @@ Unsubscribe Wi-Fi hotspot sta leave events.
 
 **Substitutes:** hotspotStaLeave
 
-**Required permissions:** ohos.permission.MANAGE_WIFI_HOTSPOT
+**Required permissions:** [ohos.permission.MANAGE_WIFI_HOTSPOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_hotspot)
 
 <!--Device-wifi-function off(type: 'hotspotStaLeave', callback?: Callback<StationInfo>): void--><!--Device-wifi-function off(type: 'hotspotStaLeave', callback?: Callback<StationInfo>): void-End-->
 

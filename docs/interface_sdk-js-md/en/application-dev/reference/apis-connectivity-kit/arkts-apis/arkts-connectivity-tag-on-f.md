@@ -16,7 +16,7 @@ Subscribes to the NFC tag read event to implement dispatch of the tag to a foreg
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -58,15 +58,15 @@ function on(
 
 Subscribes to the NFC tag read event so that the tag can be preferentially dispatched to a foreground application. You can also set the interval for detecting whether a card is present. This API uses an asynchronous callback to return the result.
 
-- The device enters the reader mode and disables card emulation.  
-- You can set the supported NFC tag technologies in **discTech** and set the interval for detecting whether a card  
-is present. The callback returns [TagInfo](arkts-connectivity-tag-taginfo-i.md) read.  
-- This API must be used with [tag.off](arkts-connectivity-tag-off-f.md#offreadermodewithinterval) in pairs. If the NFC reader mode is enabled by **tag.on**, [tag.off](arkts-connectivity-tag-off-f.md#offreadermodewithinterval) must be called when the application page exits the foreground or is destroyed.  
+- The device enters the reader mode and disables card emulation. 
+- You can set the supported NFC tag technologies in **discTech** and set the interval for detecting whether a card 
+is present. The callback returns [TagInfo](arkts-connectivity-tag-taginfo-i.md) read. 
+- This API must be used with [tag.off](arkts-connectivity-tag-off-f.md#offreadermodewithinterval) in pairs. If the NFC reader mode is enabled by **tag.on**, [tag.off](arkts-connectivity-tag-off-f.md#offreadermodewithinterval) must be called when the application page exits the foreground or is destroyed. 
 - This API and tag.on are mutually exclusive.
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **Atomic service API:** This API can be used in atomic services since API version 23.
 

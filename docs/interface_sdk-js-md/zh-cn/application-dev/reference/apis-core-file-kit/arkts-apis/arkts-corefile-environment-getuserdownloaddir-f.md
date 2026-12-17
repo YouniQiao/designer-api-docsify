@@ -18,7 +18,7 @@ function getUserDownloadDir(): string
 
 **需要权限：** 
 - API版本12+：N/A
-- API版本11：ohos.permission.READ_WRITE_DOWNLOAD_DIRECTORY
+- API版本11：[ohos.permission.READ_WRITE_DOWNLOAD_DIRECTORY](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_write_download_directory)
 
 <!--Device-Environment-function getUserDownloadDir(): string--><!--Device-Environment-function getUserDownloadDir(): string-End-->
 

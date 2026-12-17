@@ -16,7 +16,7 @@ Queries the senior mode state of an app. This API uses a promise to return the r
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.READ_ACCESSIBILITY_CONFIG
+**Required permissions:** [ohos.permission.READ_ACCESSIBILITY_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionread_accessibility_config)
 
 **Model restriction:** This API can be used only in the stage model.
 

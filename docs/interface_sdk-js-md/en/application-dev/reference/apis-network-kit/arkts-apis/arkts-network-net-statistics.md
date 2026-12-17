@@ -2,13 +2,13 @@
 
 The Traffic Management module provides the capability to obtain device network traffic data. This module supports querying packet traffic usage from multiple dimensions, for example:
 
-- Obtaining the uplink/downlink traffic data of a specified NIC.  
-- Obtaining the total traffic data of all NICs, facilitating the viewing of overall device network usage.  
-- Obtaining the traffic data of a specified application based on the application UID, helping you monitor the network  
-resource consumption of applications.  
-- Obtaining traffic statistics for a specified socket, providing a data foundation for fine-grained network  
-performance analysis.  
-- Obtaining the historical traffic usage of an application within a specified time period, facilitating the analysis  
+- Obtaining the uplink/downlink traffic data of a specified NIC. 
+- Obtaining the total traffic data of all NICs, facilitating the viewing of overall device network usage. 
+- Obtaining the traffic data of a specified application based on the application UID, helping you monitor the network 
+resource consumption of applications. 
+- Obtaining traffic statistics for a specified socket, providing a data foundation for fine-grained network 
+performance analysis. 
+- Obtaining the historical traffic usage of an application within a specified time period, facilitating the analysis 
 of long-term network usage trends of the application.
 
 **Since:** 10

@@ -36,7 +36,7 @@ Exclude output devices. After calling this function successfully, audio will not
 
 **Required permissions:** 
 - API version 23 and later: N/A
-- API versions 18 to 22: ohos.permission.MANAGE_AUDIO_CONFIG
+- API versions 18 to 22: [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 <!--Device-AudioRoutingManager-excludeOutputDevices(usage: DeviceUsage, devices: AudioDeviceDescriptors): Promise<void>--><!--Device-AudioRoutingManager-excludeOutputDevices(usage: DeviceUsage, devices: AudioDeviceDescriptors): Promise<void>-End-->
 
@@ -1137,7 +1137,7 @@ Unexclude output devices. This function will unexclude target output devices bel
 
 **Required permissions:** 
 - API version 23 and later: N/A
-- API versions 18 to 22: ohos.permission.MANAGE_AUDIO_CONFIG
+- API versions 18 to 22: [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 <!--Device-AudioRoutingManager-unexcludeOutputDevices(usage: DeviceUsage, devices: AudioDeviceDescriptors): Promise<void>--><!--Device-AudioRoutingManager-unexcludeOutputDevices(usage: DeviceUsage, devices: AudioDeviceDescriptors): Promise<void>-End-->
 
@@ -1213,7 +1213,7 @@ Unexclude output devices. This function will unexclude all output devices belong
 
 **Required permissions:** 
 - API version 23 and later: N/A
-- API versions 18 to 22: ohos.permission.MANAGE_AUDIO_CONFIG
+- API versions 18 to 22: [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 <!--Device-AudioRoutingManager-unexcludeOutputDevices(usage: DeviceUsage): Promise<void>--><!--Device-AudioRoutingManager-unexcludeOutputDevices(usage: DeviceUsage): Promise<void>-End-->
 

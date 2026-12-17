@@ -386,7 +386,7 @@ fontSize?: Dimension
 
 默认值：
 
-- size为ChipSize.SMALL时，文本：`$r('sys.float.chip_small_font_size')`；图标：`$r('sys.float.chip_small_icon_size')`  
+- size为ChipSize.SMALL时，文本：`$r('sys.float.chip_small_font_size')`；图标：`$r('sys.float.chip_small_icon_size')` 
 - 其他情况下，文本：`$r('sys.float.chip_normal_font_size')`；图标：`$r('sys.float.chip_normal_icon_size')`
 
 单位：fp
@@ -541,16 +541,16 @@ Chip组件的内边距。
 
 默认值：
 
-- size为ChipSize.SMALL并且activated为true时，默认值：  
+- size为ChipSize.SMALL并且activated为true时，默认值： 
 `{ start: LengthMetrics.resource('sys.float.chip_activated_small_text_padding'), end: LengthMetrics.resource('sys.float.chip_activated_small_text_padding'), top: LengthMetrics.vp(4), bottom: LengthMetrics.vp(4)}`
 
-- size为ChipSize.SMALL并且activated为false时，默认值：  
+- size为ChipSize.SMALL并且activated为false时，默认值： 
 `{ start: LengthMetrics.resource('sys.float.chip_small_text_padding'), end: LengthMetrics.resource('sys.float.chip_small_text_padding'), top: LengthMetrics.vp(4), bottom: LengthMetrics.vp(4)}`
 
-- size不为ChipSize.SMALL并且activated为true时，默认值：  
+- size不为ChipSize.SMALL并且activated为true时，默认值： 
 `{ start: LengthMetrics.resource('sys.float.chip_activated_normal_text_padding'), end: LengthMetrics.resource('sys.float.chip_activated_normal_text_padding'), top: LengthMetrics.vp(4), bottom: LengthMetrics.vp(4)}`
 
-- size不为ChipSize.SMALL并且activated为false时，默认值：  
+- size不为ChipSize.SMALL并且activated为false时，默认值： 
 `{ start: LengthMetrics.resource('sys.float.chip_normal_text_padding'), end: LengthMetrics.resource('sys.float.chip_normal_text_padding'), top: LengthMetrics.vp(4), bottom: LengthMetrics.vp(4)}`
 
 值为undefined时，按默认值处理。

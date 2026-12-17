@@ -46,6 +46,12 @@ Number of rows and columns occupied by the grid item with an irregular size. Thi
 
 **Type:** (index: number) =&gt; [number, number]
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| index | number | Yes |  |
+
 **Since:** 10
 
 **Model restriction:** This API can be used only in the stage model.
@@ -65,6 +71,12 @@ onGetRectByIndex?: (index: number) => [number, number, number, number]
 Position and size of the grid item with the specified index, in the format of [rowStart,columnStart,rowSpan,columnSpan], <br>where **rowStart** indicates the row start position, **columnStart** indicates the column start position, <br>**rowSpan** indicates the number of rows occupied by the grid item, and **columnSpan** indicates the number of columns occupied by the grid item. Their values are unitless. <br>The values of **rowStart** and **columnStart** are natural numbers greater than or equal to 0. If a negative value is set, the default value **0** is used. <br>The values of **rowSpan** and **columnSpan** are natural numbers greater than or equal to 1. If a decimal is set, it is rounded down. If the decimal set is less than 1, the value **1** is used. <br>**NOTE:** <br>Case 1: If a grid item finds that the start position specified for it is already occupied, it searches for an available start position from left to right and from top to bottom, starting from position [0,0]. <br>Case 2: If any space other than the start position specified for a grid item is occupied, the grid item is displayed within the available space left.
 
 **Type:** (index: number) =&gt; [number, number, number, number]
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| index | number | Yes |  |
 
 **Since:** 11
 

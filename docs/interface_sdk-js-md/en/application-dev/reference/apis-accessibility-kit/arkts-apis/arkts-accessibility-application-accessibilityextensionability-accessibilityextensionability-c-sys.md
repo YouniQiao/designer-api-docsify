@@ -32,7 +32,7 @@ When the user enables AccessibilityExtensionAbility, the system service calls th
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionAbility-onAccessibilityConnect(): void--><!--Device-AccessibilityExtensionAbility-onAccessibilityConnect(): void-End-->
 
@@ -74,7 +74,7 @@ When the user disables AccessibilityExtensionAbility, the system service calls t
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionAbility-onAccessibilityDisconnect(): void--><!--Device-AccessibilityExtensionAbility-onAccessibilityDisconnect(): void-End-->
 
@@ -114,7 +114,7 @@ When an accessibility event occurs, the system distributes the event to the conn
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionAbility-onAccessibilityEventInfo(event: AccessibilityEventInfo): void--><!--Device-AccessibilityExtensionAbility-onAccessibilityEventInfo(event: AccessibilityEventInfo): void-End-->
 
@@ -163,7 +163,7 @@ Called when a key is pressed. You can determine whether to consume the event bas
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionAbility-onAccessibilityKeyEvent(keyEvent: KeyEvent): boolean--><!--Device-AccessibilityExtensionAbility-onAccessibilityKeyEvent(keyEvent: KeyEvent): boolean-End-->
 

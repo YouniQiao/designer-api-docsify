@@ -18,7 +18,7 @@ Obtains information about how a sensitive permission is used by an application.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.PERMISSION_USED_STATS
+**Required permissions:** [ohos.permission.PERMISSION_USED_STATS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpermission_used_stats)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 

@@ -16,7 +16,7 @@ Deletes a shortcut for the given user. This API uses a promise to return the res
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MANAGE_SHORTCUTS
+**Required permissions:** ohos.permission.MANAGE_SHORTCUTS(only available for system applications)
 
 <!--Device-shortcutManager-function deleteDesktopShortcutInfo(shortcutInfo: ShortcutInfo, userId: int): Promise<void>--><!--Device-shortcutManager-function deleteDesktopShortcutInfo(shortcutInfo: ShortcutInfo, userId: int): Promise<void>-End-->
 

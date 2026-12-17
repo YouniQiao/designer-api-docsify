@@ -16,7 +16,7 @@ function abort(handle: Uint8Array, callback: AsyncCallback<void>): void
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.ACCESS_CERT_MANAGER
+**需要权限：** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager)
 
 <!--Device-certificateManager-function abort(handle: Uint8Array, callback: AsyncCallback<void>): void--><!--Device-certificateManager-function abort(handle: Uint8Array, callback: AsyncCallback<void>): void-End-->
 
@@ -70,7 +70,7 @@ function abort(handle: Uint8Array): Promise<void>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.ACCESS_CERT_MANAGER
+**需要权限：** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager)
 
 <!--Device-certificateManager-function abort(handle: Uint8Array): Promise<void>--><!--Device-certificateManager-function abort(handle: Uint8Array): Promise<void>-End-->
 

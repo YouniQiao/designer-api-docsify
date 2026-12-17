@@ -18,7 +18,7 @@ function on(type: 'stateChange', callback: Callback<BluetoothState>): void
 
 **需要权限：** 
 - API版本18+：N/A
-- API版本10-17：ohos.permission.ACCESS_BLUETOOTH
+- API版本10-17：[ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 

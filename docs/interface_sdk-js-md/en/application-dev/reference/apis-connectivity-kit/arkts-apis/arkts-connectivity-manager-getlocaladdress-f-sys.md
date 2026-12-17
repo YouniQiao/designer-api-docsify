@@ -16,7 +16,7 @@ Queries the MAC address of the local device. Before calling this API, you may ca
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK and ohos.permission.GET_NEARLINK_LOCAL_MAC
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink) and [ohos.permission.GET_NEARLINK_LOCAL_MAC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_nearlink_local_mac)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -40,6 +40,6 @@ Queries the MAC address of the local device. Before calling this API, you may ca
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes:         1. The hardware does not support the capability;         2. The chip does not support the capability;         3. A dependent service feature is not supported. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes:  1. The hardware does not support the capability;  2. The chip does not support the capability;  3. A dependent service feature is not supported. |
 | [36100003](../errorcode-nearlink-service.md#36100003-nearlink-disabled) | NearLink disabled. |
 | [36100099](../errorcode-nearlink-service.md#36100099-operation-failed) | Operation failed. |

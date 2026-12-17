@@ -16,7 +16,7 @@ Registers a group of uniform data types to the system. This API uses a promise t
 
 **Since:** 22
 
-**Required permissions:** ohos.permission.MANAGE_DYNAMIC_UTD_TYPE
+**Required permissions:** [ohos.permission.MANAGE_DYNAMIC_UTD_TYPE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_dynamic_utd_type)
 
 **Model restriction:** This API can be used only in the stage model.
 

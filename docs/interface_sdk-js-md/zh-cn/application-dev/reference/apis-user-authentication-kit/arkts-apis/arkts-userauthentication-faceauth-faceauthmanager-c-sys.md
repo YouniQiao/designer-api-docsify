@@ -57,7 +57,7 @@ setSurfaceId(surfaceId: string): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_USER_IDM
+**需要权限：** [ohos.permission.MANAGE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_user_idm)
 
 <!--Device-FaceAuthManager-setSurfaceId(surfaceId: string): void--><!--Device-FaceAuthManager-setSurfaceId(surfaceId: string): void-End-->
 

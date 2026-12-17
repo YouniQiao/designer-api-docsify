@@ -1290,7 +1290,7 @@ setMicrophoneMute(mute: boolean, callback: AsyncCallback<void>): void
 
 **废弃版本：** 11
 
-**需要权限：** ohos.permission.MANAGE_AUDIO_CONFIG
+**需要权限：** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 <!--Device-AudioVolumeGroupManager-setMicrophoneMute(mute: boolean, callback: AsyncCallback<void>): void--><!--Device-AudioVolumeGroupManager-setMicrophoneMute(mute: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -1333,7 +1333,7 @@ setMicrophoneMute(mute: boolean): Promise<void>
 
 **废弃版本：** 11
 
-**需要权限：** ohos.permission.MANAGE_AUDIO_CONFIG
+**需要权限：** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 <!--Device-AudioVolumeGroupManager-setMicrophoneMute(mute: boolean): Promise<void>--><!--Device-AudioVolumeGroupManager-setMicrophoneMute(mute: boolean): Promise<void>-End-->
 

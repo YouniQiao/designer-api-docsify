@@ -12,7 +12,7 @@ Data struct describes geographic locations.
 
 **Substitutes:** [GeoAddress](arkts-location-geolocationmanager-geoaddress-i.md)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-export interface GeoAddress--><!--Device-geolocation-export interface GeoAddress-End-->
 
@@ -40,7 +40,7 @@ Indicates website URL.
 
 **Substitutes:** [addressUrl](arkts-location-geolocationmanager-geoaddress-i.md#addressurl)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-addressUrl?: string--><!--Device-GeoAddress-addressUrl?: string-End-->
 
@@ -62,7 +62,7 @@ Indicates administrative region name.
 
 **Substitutes:** [administrativeArea](arkts-location-geolocationmanager-geoaddress-i.md#administrativearea)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-administrativeArea?: string--><!--Device-GeoAddress-administrativeArea?: string-End-->
 
@@ -84,7 +84,7 @@ Indicates country code.
 
 **Substitutes:** [countryCode](arkts-location-geolocationmanager-geoaddress-i.md#countrycode)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-countryCode?: string--><!--Device-GeoAddress-countryCode?: string-End-->
 
@@ -106,7 +106,7 @@ Indicates country name.
 
 **Substitutes:** [countryName](arkts-location-geolocationmanager-geoaddress-i.md#countryname)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-countryName?: string--><!--Device-GeoAddress-countryName?: string-End-->
 
@@ -128,7 +128,7 @@ Indicates additional information.
 
 **Substitutes:** [descriptions](arkts-location-geolocationmanager-geoaddress-i.md#descriptions)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-descriptions?: Array<string>--><!--Device-GeoAddress-descriptions?: Array<string>-End-->
 
@@ -150,7 +150,7 @@ Indicates the amount of additional descriptive information.
 
 **Substitutes:** [descriptionsSize](arkts-location-geolocationmanager-geoaddress-i.md#descriptionssize)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-descriptionsSize?: number--><!--Device-GeoAddress-descriptionsSize?: number-End-->
 
@@ -172,7 +172,7 @@ Indicates latitude information. A positive value indicates north latitude, and a
 
 **Substitutes:** [latitude](arkts-location-geolocationmanager-geoaddress-i.md#latitude)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-latitude?: number--><!--Device-GeoAddress-latitude?: number-End-->
 
@@ -194,7 +194,7 @@ Indicates language used for the location description. zh indicates Chinese, and 
 
 **Substitutes:** [locale](arkts-location-geolocationmanager-geoaddress-i.md#locale)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-locale?: string--><!--Device-GeoAddress-locale?: string-End-->
 
@@ -216,7 +216,7 @@ Indicates locality information.
 
 **Substitutes:** [locality](arkts-location-geolocationmanager-geoaddress-i.md#locality)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-locality?: string--><!--Device-GeoAddress-locality?: string-End-->
 
@@ -238,7 +238,7 @@ Indicates longitude information. A positive value indicates east longitude , and
 
 **Substitutes:** [longitude](arkts-location-geolocationmanager-geoaddress-i.md#longitude)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-longitude?: number--><!--Device-GeoAddress-longitude?: number-End-->
 
@@ -260,7 +260,7 @@ Indicates phone number.
 
 **Substitutes:** [phoneNumber](arkts-location-geolocationmanager-geoaddress-i.md#phonenumber)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-phoneNumber?: string--><!--Device-GeoAddress-phoneNumber?: string-End-->
 
@@ -282,7 +282,7 @@ Indicates landmark of the location.
 
 **Substitutes:** [placeName](arkts-location-geolocationmanager-geoaddress-i.md#placename)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-placeName?: string--><!--Device-GeoAddress-placeName?: string-End-->
 
@@ -304,7 +304,7 @@ Indicates postal code.
 
 **Substitutes:** [postalCode](arkts-location-geolocationmanager-geoaddress-i.md#postalcode)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-postalCode?: string--><!--Device-GeoAddress-postalCode?: string-End-->
 
@@ -326,7 +326,7 @@ Indicates house information.
 
 **Substitutes:** [premises](arkts-location-geolocationmanager-geoaddress-i.md#premises)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-premises?: string--><!--Device-GeoAddress-premises?: string-End-->
 
@@ -348,7 +348,7 @@ Indicates road name.
 
 **Substitutes:** [roadName](arkts-location-geolocationmanager-geoaddress-i.md#roadname)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-roadName?: string--><!--Device-GeoAddress-roadName?: string-End-->
 
@@ -370,7 +370,7 @@ Indicates sub-administrative region name.
 
 **Substitutes:** [subAdministrativeArea](arkts-location-geolocationmanager-geoaddress-i.md#subadministrativearea)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-subAdministrativeArea?: string--><!--Device-GeoAddress-subAdministrativeArea?: string-End-->
 
@@ -392,7 +392,7 @@ Indicates sub-locality information.
 
 **Substitutes:** [subLocality](arkts-location-geolocationmanager-geoaddress-i.md#sublocality)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-subLocality?: string--><!--Device-GeoAddress-subLocality?: string-End-->
 
@@ -414,7 +414,7 @@ Indicates auxiliary road information.
 
 **Substitutes:** [subRoadName](arkts-location-geolocationmanager-geoaddress-i.md#subroadname)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoAddress-subRoadName?: string--><!--Device-GeoAddress-subRoadName?: string-End-->
 

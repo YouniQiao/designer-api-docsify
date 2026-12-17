@@ -16,7 +16,7 @@ Registers an AgentCard. If `agentCard.type` is not specified, it defaults to `ag
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.MODIFY_AGENT_CARD
+**Required permissions:** [ohos.permission.MODIFY_AGENT_CARD](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmodify_agent_card)
 
 **Model restriction:** This API can be used only in the stage model.
 

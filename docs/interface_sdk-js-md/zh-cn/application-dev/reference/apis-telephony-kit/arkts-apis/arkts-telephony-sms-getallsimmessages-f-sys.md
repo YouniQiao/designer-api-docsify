@@ -16,7 +16,7 @@ function getAllSimMessages(slotId: number, callback: AsyncCallback<Array<SimShor
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.RECEIVE_SMS
+**需要权限：** [ohos.permission.RECEIVE_SMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_sms)
 
 <!--Device-sms-function getAllSimMessages(slotId: int, callback: AsyncCallback<Array<SimShortMessage>>): void--><!--Device-sms-function getAllSimMessages(slotId: int, callback: AsyncCallback<Array<SimShortMessage>>): void-End-->
 
@@ -69,7 +69,7 @@ function getAllSimMessages(slotId: number): Promise<Array<SimShortMessage>>
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.RECEIVE_SMS
+**需要权限：** [ohos.permission.RECEIVE_SMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_sms)
 
 <!--Device-sms-function getAllSimMessages(slotId: int): Promise<Array<SimShortMessage>>--><!--Device-sms-function getAllSimMessages(slotId: int): Promise<Array<SimShortMessage>>-End-->
 

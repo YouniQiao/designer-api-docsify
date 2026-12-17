@@ -24,7 +24,7 @@ Subscribe to cloud data changes.
 
 **Required permissions:** 
 - API version 12 and later: N/A
-- API versions 10 to 11: ohos.permission.DISTRIBUTED_DATASYNC
+- API versions 10 to 11: [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-SubscribeType-SUBSCRIBE_TYPE_CLOUD = 1--><!--Device-SubscribeType-SUBSCRIBE_TYPE_CLOUD = 1-End-->
 
@@ -42,7 +42,7 @@ Subscribe to detailed information about cloud data changes.
 
 **Required permissions:** 
 - API version 12 and later: N/A
-- API versions 10 to 11: ohos.permission.DISTRIBUTED_DATASYNC
+- API versions 10 to 11: [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-SubscribeType-SUBSCRIBE_TYPE_CLOUD_DETAILS = 2--><!--Device-SubscribeType-SUBSCRIBE_TYPE_CLOUD_DETAILS = 2-End-->
 

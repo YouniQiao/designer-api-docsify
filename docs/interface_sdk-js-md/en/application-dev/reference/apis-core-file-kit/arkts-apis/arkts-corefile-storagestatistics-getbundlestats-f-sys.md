@@ -16,7 +16,7 @@ Obtains the storage space of an application, in bytes. This API uses an asynchro
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.STORAGE_MANAGER
+**Required permissions:** [ohos.permission.STORAGE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager)
 
 <!--Device-storageStatistics-function getBundleStats(packageName: string, callback: AsyncCallback<BundleStats>, index?: int): void--><!--Device-storageStatistics-function getBundleStats(packageName: string, callback: AsyncCallback<BundleStats>, index?: int): void-End-->
 
@@ -87,7 +87,7 @@ Obtains the storage space of an application, in bytes. This API uses a promise t
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.STORAGE_MANAGER
+**Required permissions:** [ohos.permission.STORAGE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager)
 
 <!--Device-storageStatistics-function getBundleStats(packageName: string, index?: int): Promise<BundleStats>--><!--Device-storageStatistics-function getBundleStats(packageName: string, index?: int): Promise<BundleStats>-End-->
 
@@ -161,7 +161,7 @@ Obtains the storage space of an application, in bytes. This API uses a promise t
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.STORAGE_MANAGER
+**Required permissions:** [ohos.permission.STORAGE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 

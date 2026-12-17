@@ -50,6 +50,12 @@ success：转场是否成功。
 
 **类型：** (success: boolean) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| success | boolean | 是 |  |
+
 **起始版本：** 11
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -97,6 +103,12 @@ transition: (transitionProxy: NavigationTransitionProxy) => void
 transitionProxy：自定义转场动画代理对象。
 
 **类型：** (transitionProxy: NavigationTransitionProxy) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| transitionProxy | [NavigationTransitionProxy](arkts-arkui-navigation-comp-navigationtransitionproxy-i.md) | 是 |  |
 
 **起始版本：** 11
 

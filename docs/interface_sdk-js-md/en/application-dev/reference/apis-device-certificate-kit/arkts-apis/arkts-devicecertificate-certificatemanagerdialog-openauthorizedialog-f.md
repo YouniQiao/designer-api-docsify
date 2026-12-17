@@ -16,7 +16,7 @@ Opens the authorization page of the certificate management dialog box to grant a
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESS_CERT_MANAGER
+**Required permissions:** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -80,7 +80,7 @@ Opens the Certificate Credential Authorization page of the Certificate Managemen
 
 **Since:** 22
 
-**Required permissions:** ohos.permission.ACCESS_CERT_MANAGER
+**Required permissions:** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -110,7 +110,7 @@ Opens the Certificate Credential Authorization page of the Certificate Managemen
 | [29700001](../errorcode-certManagerDialog.md#29700001-internal-error) | Internal error. Possible causes: 1. IPC communication failed; <br>2. Memory operation error; 3. File operation error; 4. Call other service failed. Please try again. |
 | [29700002](../errorcode-certManagerDialog.md#29700002-operation-canceled) | The user cancels the authorization. |
 | [29700006](../errorcode-certManagerDialog.md#29700006-failed-to-validate-the-input-parameter) | Indicates that the input parameters validation failed. for example, the parameter format is incorrect or the value range is invalid. |
-| [29700007](../errorcode-certManagerDialog.md#29700007-no-available-authorization-certificate) | No available certificate for authorization. Possible causes:         1. No certificate matches the filter criteria;         2. All certificates have been deleted. |
+| [29700007](../errorcode-certManagerDialog.md#29700007-no-available-authorization-certificate) | No available certificate for authorization. Possible causes:  1. No certificate matches the filter criteria;  2. All certificates have been deleted. |
 
 **Examples**
 

@@ -4,17 +4,15 @@
 interface SceneDetection extends SceneDetectionQuery
 ```
 
-提供场景检测能力。
+相机场景检测是指在识别到对应场景后，可以通过监听接口获取对应的场景信息，由应用按需启用针对该场景的功能增强，比如，在检测到暗光增强场景后，系统将该场景信息返回给应用，应用启用该增强特性后，相机会拉长曝光时长，以提升暗光的拍摄效果。继承[SceneDetectionQuery](arkts-camera-camera-scenedetectionquery-i.md)。
 
-**继承/实现关系：** SceneDetection extends [SceneDetectionQuery](arkts-camera-camera-scenedetectionquery-i-sys.md)
+**继承/实现关系：** SceneDetection extends [SceneDetectionQuery](arkts-camera-camera-scenedetectionquery-i.md)
 
-**起始版本：** 12
+**起始版本：** 26.1.0
 
 <!--Device-camera-interface SceneDetection extends SceneDetectionQuery--><!--Device-camera-interface SceneDetection extends SceneDetectionQuery-End-->
 
 **系统能力：** SystemCapability.Multimedia.Camera.Core
-
-**系统接口：** 此接口为系统接口。
 
 ## 导入模块
 
@@ -28,7 +26,7 @@ import { camera } from '@kit.CameraKit';
 enableSceneFeature(type: SceneFeatureType, enabled: boolean): void
 ```
 
-使能或去使能场景特性。该接口必须在收到对应场景特性的[SceneFeatureDetectionResult](arkts-camera-camera-scenefeaturedetectionresult-i-sys.md) 之后再调用。
+使能或去使能场景特性。该接口必须在收到对应场景特性的[SceneFeatureDetectionResult](arkts-camera-camera-scenefeaturedetectionresult-i.md) 之后再调用。
 
 **起始版本：** 12
 
@@ -42,7 +40,7 @@ enableSceneFeature(type: SceneFeatureType, enabled: boolean): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | [SceneFeatureType](arkts-camera-camera-scenefeaturetype-e-sys.md) | 是 | 场景特性。 |
+| type | [SceneFeatureType](arkts-camera-camera-scenefeaturetype-e.md) | 是 | 场景特性。 |
 | enabled | boolean | 是 | 是否使能场景特性。**true**表示使能，**false**表示去使能。 |
 
 **错误码：**

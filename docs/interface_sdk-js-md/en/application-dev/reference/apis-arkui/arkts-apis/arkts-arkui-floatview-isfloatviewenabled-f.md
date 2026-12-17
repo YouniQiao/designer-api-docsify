@@ -14,8 +14,8 @@ function isFloatViewEnabled(): boolean
 
 Checks whether the device supports the float view.
 
-| Type| Description|  
-|------------|------------|  
+| Type| Description| 
+|------------|------------| 
 | boolean | Whether the device supports the float view. **true** to support; **false** otherwise.|
 
 **Since:** 26.0.0

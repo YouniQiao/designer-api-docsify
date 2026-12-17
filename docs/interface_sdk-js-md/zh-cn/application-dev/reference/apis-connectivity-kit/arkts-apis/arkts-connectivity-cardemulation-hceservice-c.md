@@ -28,7 +28,7 @@ off(type: 'hceCmd', callback?: AsyncCallback<number[]>): void
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.NFC_CARD_EMULATION
+**需要权限：** [ohos.permission.NFC_CARD_EMULATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_card_emulation)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 
@@ -97,7 +97,7 @@ on(type: 'hceCmd', callback: AsyncCallback<number[]>): void
 
 **起始版本：** 8
 
-**需要权限：** ohos.permission.NFC_CARD_EMULATION
+**需要权限：** [ohos.permission.NFC_CARD_EMULATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_card_emulation)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 
@@ -210,7 +210,7 @@ start(elementName: ElementName, aidList: string[]): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.NFC_CARD_EMULATION
+**需要权限：** [ohos.permission.NFC_CARD_EMULATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_card_emulation)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 
@@ -246,7 +246,7 @@ stop(elementName: ElementName): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.NFC_CARD_EMULATION
+**需要权限：** [ohos.permission.NFC_CARD_EMULATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_card_emulation)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 
@@ -281,7 +281,7 @@ transmit(response: number[]): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.NFC_CARD_EMULATION
+**需要权限：** [ohos.permission.NFC_CARD_EMULATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_card_emulation)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 
@@ -356,7 +356,7 @@ transmit(response: number[], callback: AsyncCallback<void>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.NFC_CARD_EMULATION
+**需要权限：** [ohos.permission.NFC_CARD_EMULATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_card_emulation)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 
@@ -436,7 +436,7 @@ sendResponse(responseApdu: number[]): void
 
 **替代接口：** [transmit](#transmit)
 
-**需要权限：** ohos.permission.NFC_CARD_EMULATION
+**需要权限：** [ohos.permission.NFC_CARD_EMULATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_card_emulation)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -535,7 +535,7 @@ startHCE(aidList: string[]): boolean
 
 **替代接口：** [start](#start)
 
-**需要权限：** ohos.permission.NFC_CARD_EMULATION
+**需要权限：** [ohos.permission.NFC_CARD_EMULATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_card_emulation)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -633,7 +633,7 @@ stopHCE(): boolean
 
 **替代接口：** [stop](#stop)
 
-**需要权限：** ohos.permission.NFC_CARD_EMULATION
+**需要权限：** [ohos.permission.NFC_CARD_EMULATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_card_emulation)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

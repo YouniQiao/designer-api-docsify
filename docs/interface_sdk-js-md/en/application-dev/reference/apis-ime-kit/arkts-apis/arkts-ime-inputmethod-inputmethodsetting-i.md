@@ -104,7 +104,7 @@ inputMethod.getSetting().getAllInputMethods().then((data: Array<inputMethod.Inpu
 getAllInputMethodsSync(): Array<InputMethodProperty>
 ```
 
-Obtains a list of all input methods. This API returns the result synchronously. <br> <br>  
+Obtains a list of all input methods. This API returns the result synchronously. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > The synchronous API blocks the main thread and may easily affect UI interaction. Use it with caution.
@@ -140,7 +140,7 @@ let imeProperty: Array<inputMethod.InputMethodProperty> = inputMethod.getSetting
 getInputMethods(enable: boolean, callback: AsyncCallback<Array<InputMethodProperty>>): void
 ```
 
-Obtains a list of activated or deactivated input methods. This API uses an asynchronous callback to return the result. <br> <br>  
+Obtains a list of activated or deactivated input methods. This API uses an asynchronous callback to return the result. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > An activated input method refers to an input method that is enabled. The default input method is enabled by <br>
@@ -190,7 +190,7 @@ inputMethod.getSetting().getInputMethods(true, (err: BusinessError, data: Array<
 getInputMethods(enable: boolean): Promise<Array<InputMethodProperty>>
 ```
 
-Obtains a list of activated or deactivated input methods. This API uses a promise to return the result. <br> <br>  
+Obtains a list of activated or deactivated input methods. This API uses a promise to return the result. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > An activated input method refers to an input method that is enabled. The default input method is enabled by <br>
@@ -243,7 +243,7 @@ inputMethod.getSetting().getInputMethods(true).then((data: Array<inputMethod.Inp
 getInputMethodsSync(enable: boolean): Array<InputMethodProperty>
 ```
 
-Obtains a list of activated or deactivated input methods. This API returns the result synchronously. <br> <br>  
+Obtains a list of activated or deactivated input methods. This API returns the result synchronously. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > The synchronous API blocks the main thread and may easily affect UI interaction. Use it with caution. <br>

@@ -16,7 +16,7 @@ function getBundleResourceInfo(bundleName: string, resourceFlags?: number): Bund
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.GET_BUNDLE_RESOURCES
+**需要权限：** [ohos.permission.GET_BUNDLE_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_bundle_resources)
 
 <!--Device-bundleResourceManager-function getBundleResourceInfo(bundleName: string, resourceFlags?: int): BundleResourceInfo--><!--Device-bundleResourceManager-function getBundleResourceInfo(bundleName: string, resourceFlags?: int): BundleResourceInfo-End-->
 
@@ -57,7 +57,7 @@ function getBundleResourceInfo(bundleName: string, resourceFlags?: number, appIn
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.GET_BUNDLE_RESOURCES
+**需要权限：** [ohos.permission.GET_BUNDLE_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_bundle_resources)
 
 <!--Device-bundleResourceManager-function getBundleResourceInfo(bundleName: string, resourceFlags?: int, appIndex?: int): BundleResourceInfo--><!--Device-bundleResourceManager-function getBundleResourceInfo(bundleName: string, resourceFlags?: int, appIndex?: int): BundleResourceInfo-End-->
 

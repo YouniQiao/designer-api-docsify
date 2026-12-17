@@ -30,7 +30,7 @@ enableInputMethod(bundleName: string, extensionName: string, enabledState: Enabl
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.CONNECT_IME_ABILITY
+**需要权限：** [ohos.permission.CONNECT_IME_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_ime_ability)
 
 <!--Device-InputMethodSetting-enableInputMethod(bundleName: string, extensionName: string, enabledState: EnabledState): Promise<void>--><!--Device-InputMethodSetting-enableInputMethod(bundleName: string, extensionName: string, enabledState: EnabledState): Promise<void>-End-->
 
@@ -105,7 +105,7 @@ enableInputMethod(
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.CONNECT_IME_ABILITY
+**需要权限：** [ohos.permission.CONNECT_IME_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_ime_ability)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -251,7 +251,7 @@ getCursorInfo(userId?: number): CursorInfo
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [12800003](../errorcode-inputmethod-framework.md#12800003-客户端应用异常) | input method client error. Possible causes:         1. No edit box is bound to the current input method application under the specified user. |
+| [12800003](../errorcode-inputmethod-framework.md#12800003-客户端应用异常) | input method client error. Possible causes:  1. No edit box is bound to the current input method application under the specified user. |
 | [12800008](../errorcode-inputmethod-framework.md#12800008-输入法管理服务异常) | input method manager service error. Possible causes: a system error, such as null pointer, IPC exception. |
 | [12800023](../errorcode-inputmethod-framework.md#12800023-指定的用户不存在) | the specified user does not exist. |
 | [12800024](../errorcode-inputmethod-framework.md#12800024-指定的用户未在前台) | the specified user is not in the foreground. |
@@ -328,7 +328,7 @@ try {
 getInputMethodsSync(enable: boolean, userId?: number): Array<InputMethodProperty>
 ```
 
-获取指定用户已激活/未激活的输入法应用列表。同步接口。<br> <br>  
+获取指定用户已激活/未激活的输入法应用列表。同步接口。<br> <br> 
 > **说明：** <br>
 > <br>
 > 已激活输入法为使能的输入法应用。默认输入法默认使能，其他输入法可被设置为使能或非使能。<br>

@@ -16,7 +16,7 @@ Subscribes to notifications based on the priority strategy. This API uses a prom
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.NOTIFICATION_SYSTEM_SUBSCRIBER
+**Required permissions:** [ohos.permission.NOTIFICATION_SYSTEM_SUBSCRIBER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_system_subscriber)
 
 **Model restriction:** This API can be used only in the stage model.
 

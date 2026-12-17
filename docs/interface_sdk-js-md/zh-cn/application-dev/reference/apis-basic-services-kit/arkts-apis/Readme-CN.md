@@ -218,6 +218,20 @@
 <!--Del-->
 - [@ohos.brightness（屏幕亮度）](arkts-basicservices-brightness.md)<!--DelEnd-->
   <!--Del-->
+  - [getAutoModeEnabled（系统接口）](arkts-basicservices-brightness-getautomodeenabled-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [isScreenFlashSupport（系统接口）](arkts-basicservices-brightness-isscreenflashsupport-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [offAutoModeChange（系统接口）](arkts-basicservices-brightness-offautomodechange-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [offAutoModeChangeByDisplayId（系统接口）](arkts-basicservices-brightness-offautomodechangebydisplayid-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [onAutoModeChange（系统接口）](arkts-basicservices-brightness-onautomodechange-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [onAutoModeChangeByDisplayId（系统接口）](arkts-basicservices-brightness-onautomodechangebydisplayid-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [setAutoModeEnabled（系统接口）](arkts-basicservices-brightness-setautomodeenabled-f-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [setValue（系统接口）](arkts-basicservices-brightness-setvalue-f-sys.md)<!--DelEnd-->
 - [@ohos.busManager.serial（串口通信管理）](arkts-basicservices-busmanager-serial.md)
   <!--Del-->

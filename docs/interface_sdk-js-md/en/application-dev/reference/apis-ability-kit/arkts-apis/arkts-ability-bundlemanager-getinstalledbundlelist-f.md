@@ -16,7 +16,7 @@ Obtains all **BundleInfo** objects in the system based on the given bundleFlags.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_GET_INSTALLED_BUNDLE_LIST
+**Required permissions:** [ohos.permission.ENTERPRISE_GET_INSTALLED_BUNDLE_LIST](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionenterprise_get_installed_bundle_list)
 
 **Model restriction:** This API can be used only in the stage model.
 

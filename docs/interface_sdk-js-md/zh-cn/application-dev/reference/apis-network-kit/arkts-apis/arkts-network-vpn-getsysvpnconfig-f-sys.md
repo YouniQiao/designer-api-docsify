@@ -16,7 +16,7 @@ function getSysVpnConfig(vpnId: string): Promise<SysVpnConfig>
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.MANAGE_VPN
+**需要权限：** [ohos.permission.MANAGE_VPN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_vpn)
 
 <!--Device-vpn-function getSysVpnConfig(vpnId: string): Promise<SysVpnConfig>--><!--Device-vpn-function getSysVpnConfig(vpnId: string): Promise<SysVpnConfig>-End-->
 

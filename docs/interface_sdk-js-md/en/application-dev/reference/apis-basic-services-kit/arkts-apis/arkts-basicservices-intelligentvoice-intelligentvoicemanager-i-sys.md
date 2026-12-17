@@ -30,7 +30,7 @@ Obtains capability information.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-IntelligentVoiceManager-getCapabilityInfo(): Array<IntelligentVoiceEngineType>--><!--Device-IntelligentVoiceManager-getCapabilityInfo(): Array<IntelligentVoiceEngineType>-End-->
 
@@ -72,7 +72,7 @@ Unsubscribes service change events.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-IntelligentVoiceManager-off(type: 'serviceChange', callback?: Callback<ServiceChangeType>): void--><!--Device-IntelligentVoiceManager-off(type: 'serviceChange', callback?: Callback<ServiceChangeType>): void-End-->
 
@@ -115,7 +115,7 @@ Subscribes service change events. When the state of intelligent voice service ch
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-IntelligentVoiceManager-on(type: 'serviceChange', callback: Callback<ServiceChangeType>): void--><!--Device-IntelligentVoiceManager-on(type: 'serviceChange', callback: Callback<ServiceChangeType>): void-End-->
 

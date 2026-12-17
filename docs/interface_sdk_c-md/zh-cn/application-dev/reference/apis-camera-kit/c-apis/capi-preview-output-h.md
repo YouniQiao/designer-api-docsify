@@ -286,7 +286,7 @@ Camera_ErrorCode OH_PreviewOutput_GetActiveProfile(Camera_PreviewOutput* preview
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | 提供当前预览输出配置文件的预览输出实例。 |
-| [Camera_Profile](capi-oh-camera-camera-profile.md)\*\* profile | 如果方法调用成功，将记录当前的预览输出配置文件。 |
+| [Camera_Profile](capi-camera-camera-profile.md)\*\* profile | 如果方法调用成功，将记录当前的预览输出配置文件。 |
 
 **返回值：**
 
@@ -314,7 +314,7 @@ Camera_ErrorCode OH_PreviewOutput_DeleteProfile(Camera_Profile* profile)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [Camera_Profile](capi-oh-camera-camera-profile.md)\* profile | 要被删除的预览配置文件实例。 |
+| [Camera_Profile](capi-camera-camera-profile.md)\* profile | 要被删除的预览配置文件实例。 |
 
 **返回值：**
 
@@ -432,7 +432,7 @@ Camera_ErrorCode OH_PreviewOutput_GetSupportedFrameRates(Camera_PreviewOutput* p
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | 传递支持的帧率列表的预览输出实例。 |
-| [Camera_FrameRateRange](capi-oh-camera-camera-frameraterange.md)\*\* frameRateRange | 如果方法调用成功，将记录支持的预览输出帧率列表。 |
+| [Camera_FrameRateRange](capi-camera-camera-frameraterange.md)\*\* frameRateRange | 如果方法调用成功，将记录支持的预览输出帧率列表。 |
 | uint32_t\* size | 如果方法调用成功，将记录支持的预览输出帧率列表大小。 |
 
 **返回值：**
@@ -462,7 +462,7 @@ Camera_ErrorCode OH_PreviewOutput_DeleteFrameRates(Camera_PreviewOutput* preview
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | 预览输出实例。 |
-| [Camera_FrameRateRange](capi-oh-camera-camera-frameraterange.md)\* frameRateRange | 要删除的帧率列表。 |
+| [Camera_FrameRateRange](capi-camera-camera-frameraterange.md)\* frameRateRange | 要删除的帧率列表。 |
 
 **返回值：**
 
@@ -521,7 +521,7 @@ Camera_ErrorCode OH_PreviewOutput_GetActiveFrameRate(Camera_PreviewOutput* previ
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | 传递当前预览输出帧率的预览输出实例。 |
-| [Camera_FrameRateRange](capi-oh-camera-camera-frameraterange.md)\* frameRateRange | 如果方法调用成功，则将记录当前的[Camera_FrameRateRange](capi-oh-camera-camera-frameraterange.md)。 |
+| [Camera_FrameRateRange](capi-camera-camera-frameraterange.md)\* frameRateRange | 如果方法调用成功，则将记录当前的[Camera_FrameRateRange](capi-camera-camera-frameraterange.md)。 |
 
 **返回值：**
 

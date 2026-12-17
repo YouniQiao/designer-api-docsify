@@ -1200,7 +1200,7 @@ Mutes or unmutes the microphone. This method uses an asynchronous callback to re
 
 **Deprecated since:** 11
 
-**Required permissions:** ohos.permission.MANAGE_AUDIO_CONFIG
+**Required permissions:** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 <!--Device-AudioVolumeGroupManager-setMicrophoneMute(mute: boolean, callback: AsyncCallback<void>): void--><!--Device-AudioVolumeGroupManager-setMicrophoneMute(mute: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -1239,7 +1239,7 @@ Mutes or unmutes the microphone. This method uses a promise to return the result
 
 **Deprecated since:** 11
 
-**Required permissions:** ohos.permission.MANAGE_AUDIO_CONFIG
+**Required permissions:** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
 
 <!--Device-AudioVolumeGroupManager-setMicrophoneMute(mute: boolean): Promise<void>--><!--Device-AudioVolumeGroupManager-setMicrophoneMute(mute: boolean): Promise<void>-End-->
 

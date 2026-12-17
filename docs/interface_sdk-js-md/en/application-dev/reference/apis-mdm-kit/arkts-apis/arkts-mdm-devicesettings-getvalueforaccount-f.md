@@ -16,7 +16,7 @@ Obtains the device policy of a specified user. This API allows you to obtain a s
 
 **Since:** 24
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_SETTINGS
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_SETTINGS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_settings)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -83,7 +83,7 @@ The caller must have been enabled as an enterprise administrator in advance. Thi
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_SETTINGS
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_SETTINGS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_settings)
 
 **Model restriction:** This API can be used only in the stage model.
 

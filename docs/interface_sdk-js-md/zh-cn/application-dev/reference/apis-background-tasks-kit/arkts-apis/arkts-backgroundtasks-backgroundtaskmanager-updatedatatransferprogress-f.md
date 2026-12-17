@@ -16,7 +16,7 @@ function updateDataTransferProgress(context: Context, progressInfo: DataTransfer
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.KEEP_BACKGROUND_RUNNING
+**需要权限：** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -16,7 +16,7 @@ function unregisterPasscodePromptCallback(): void
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.ACCESS_USER_AUTH_INTERNAL
+**需要权限：** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

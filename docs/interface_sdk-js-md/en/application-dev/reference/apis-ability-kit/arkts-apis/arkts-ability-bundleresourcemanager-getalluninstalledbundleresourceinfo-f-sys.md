@@ -16,7 +16,7 @@ Obtains the bundle resource information of all uninstalled applications that hav
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.GET_BUNDLE_RESOURCES
+**Required permissions:** [ohos.permission.GET_BUNDLE_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_bundle_resources)
 
 <!--Device-bundleResourceManager-function getAllUninstalledBundleResourceInfo(resourceFlags: int): Promise<Array<BundleResourceInfo>>--><!--Device-bundleResourceManager-function getAllUninstalledBundleResourceInfo(resourceFlags: int): Promise<Array<BundleResourceInfo>>-End-->
 

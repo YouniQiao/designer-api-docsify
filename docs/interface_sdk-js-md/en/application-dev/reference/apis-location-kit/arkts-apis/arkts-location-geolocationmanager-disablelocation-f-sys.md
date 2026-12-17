@@ -17,8 +17,8 @@ Disable location switch.
 **Since:** 9
 
 **Required permissions:** 
-- API version 20 and later: ohos.permission.MANAGE_SECURE_SETTINGS and ohos.permission.CONTROL_LOCATION_SWITCH
-- API versions 9 to 19: ohos.permission.MANAGE_SECURE_SETTINGS
+- API version 20 and later: [ohos.permission.MANAGE_SECURE_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_secure_settings) and [ohos.permission.CONTROL_LOCATION_SWITCH](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncontrol_location_switch)
+- API versions 9 to 19: [ohos.permission.MANAGE_SECURE_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_secure_settings)
 
 <!--Device-geoLocationManager-function disableLocation(): void--><!--Device-geoLocationManager-function disableLocation(): void-End-->
 

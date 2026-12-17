@@ -16,7 +16,7 @@ Queries whether the process is in power saving mode. This API uses a promise to 
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.BACKGROUND_MANAGER_POWER_SAVE_MODE
+**Required permissions:** [ohos.permission.BACKGROUND_MANAGER_POWER_SAVE_MODE](../../../security/AccessToken/permissions-for-all.md#ohospermissionbackground_manager_power_save_mode)
 
 <!--Device-backgroundProcessManager-function isPowerSaveMode(pid: int): Promise<boolean>--><!--Device-backgroundProcessManager-function isPowerSaveMode(pid: int): Promise<boolean>-End-->
 

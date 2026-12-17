@@ -588,7 +588,7 @@ Start playing the system tone. By default, the audio and haptic will not be mute
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.VIBRATE
+**Required permissions:** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 <!--Device-SystemTonePlayer-start(toneOptions?: SystemToneOptions): Promise<int>--><!--Device-SystemTonePlayer-start(toneOptions?: SystemToneOptions): Promise<int>-End-->
 

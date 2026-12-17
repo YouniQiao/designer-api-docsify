@@ -40,7 +40,7 @@ ohos.permission.DISTRIBUTED_DATASYNC
 
 **Substitutes:** [autoSync](arkts-arkdata-distributedkvstore-options-i.md#autosync)
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-Options-autoSync?: boolean--><!--Device-Options-autoSync?: boolean-End-->
 

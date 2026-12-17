@@ -20,7 +20,7 @@ function setUserRestriction(admin: Want, settingsItem: string, restricted: boole
 
 **替代接口：** [setUserRestriction](#setuserrestriction-2)(admin: Want, settingsItem: SettingsForDevice, restricted: boolean)
 
-**需要权限：** ohos.permission.ENTERPRISE_SET_USER_RESTRICTION
+**需要权限：** [ohos.permission.ENTERPRISE_SET_USER_RESTRICTION](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_user_restriction)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -76,7 +76,7 @@ function setUserRestriction(admin: Want, settingsItem: SettingsForDevice, restri
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ENTERPRISE_SET_USER_RESTRICTION
+**需要权限：** [ohos.permission.ENTERPRISE_SET_USER_RESTRICTION](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_user_restriction)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -10,8 +10,8 @@ class Map<K, V>
 > 
 > - 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。本节使用以下标识符来表示泛型的使用：
 
-- K：Key，键。  
-- V：Value，值。  
+- K：Key，键。 
+- V：Value，值。 
 K和V类型都需为[Sendable支持的数据类型](../../../arkts-utils/arkts-sendable.md#sendable支持的数据类型)。**装饰器类型**：\@Sendable
 
 **起始版本：** 12

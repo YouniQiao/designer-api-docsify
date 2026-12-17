@@ -41,9 +41,9 @@ algName: string
 
 指明对称加解密参数的算法模式。可选值如下：
 
-- "IvParamsSpec"：适用于CBC|CTR|OFB|CFB模式。  
-- "GcmParamsSpec"：适用于GCM模式。  
-- "CcmParamsSpec"：适用于CCM模式。  
+- "IvParamsSpec"：适用于CBC|CTR|OFB|CFB模式。 
+- "GcmParamsSpec"：适用于GCM模式。 
+- "CcmParamsSpec"：适用于CCM模式。 
 - "AeadParamsSpec"：适用于AES-GCM，AES-CCM，SM4-GCM和ChaCha20-Poly1305算法。
 
 **类型：** string

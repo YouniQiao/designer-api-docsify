@@ -16,7 +16,7 @@ Sets the default slot ID of the SIM card used to send SMS messages. This API use
 
 **Since:** 7
 
-**Required permissions:** ohos.permission.SET_TELEPHONY_STATE
+**Required permissions:** [ohos.permission.SET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_telephony_state)
 
 <!--Device-sms-function setDefaultSmsSlotId(slotId: int, callback: AsyncCallback<void>): void--><!--Device-sms-function setDefaultSmsSlotId(slotId: int, callback: AsyncCallback<void>): void-End-->
 
@@ -69,7 +69,7 @@ Sets the default slot ID of the SIM card used to send SMS messages. This API use
 
 **Since:** 7
 
-**Required permissions:** ohos.permission.SET_TELEPHONY_STATE
+**Required permissions:** [ohos.permission.SET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_telephony_state)
 
 <!--Device-sms-function setDefaultSmsSlotId(slotId: int): Promise<void>--><!--Device-sms-function setDefaultSmsSlotId(slotId: int): Promise<void>-End-->
 

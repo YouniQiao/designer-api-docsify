@@ -28,7 +28,7 @@ getAutomationControlControllers(targetTokenID: number): Promise<Array<Automation
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.GET_SENSITIVE_PERMISSIONS
+**需要权限：** [ohos.permission.GET_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_sensitive_permissions)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -69,7 +69,7 @@ getAutomationControlTargets(controllerTokenID: number): Promise<Array<Automation
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.GET_SENSITIVE_PERMISSIONS
+**需要权限：** [ohos.permission.GET_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_sensitive_permissions)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -110,7 +110,7 @@ getPermissionFlags(tokenID: number, permissionName: Permissions): Promise<number
 
 **起始版本：** 8
 
-**需要权限：** ohos.permission.GET_SENSITIVE_PERMISSIONS or ohos.permission.GRANT_SENSITIVE_PERMISSIONS or ohos.permission.REVOKE_SENSITIVE_PERMISSIONS
+**需要权限：** [ohos.permission.GET_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_sensitive_permissions) or [ohos.permission.GRANT_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissiongrant_sensitive_permissions) or [ohos.permission.REVOKE_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrevoke_sensitive_permissions)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 
@@ -137,7 +137,7 @@ getPermissionFlags(tokenID: number, permissionName: Permissions): Promise<number
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. Interface caller does not have permission specified below. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not System App. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-入参错误) | Invalid parameter. The tokenID is 0, or the permissionName exceeds 256 characters. |
@@ -174,7 +174,7 @@ getPermissionRequestToggleStatus(permissionName: Permissions): Promise<Permissio
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.GET_SENSITIVE_PERMISSIONS
+**需要权限：** [ohos.permission.GET_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_sensitive_permissions)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 
@@ -200,7 +200,7 @@ getPermissionRequestToggleStatus(permissionName: Permissions): Promise<Permissio
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. Interface caller does not have permission specified below. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not System App. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-入参错误) | Invalid parameter. The permissionName exceeds 256 characters, or the specified permission is not a user_grant permission. |
@@ -243,7 +243,7 @@ getPermissionRequestToggleStatus(
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.GET_SENSITIVE_PERMISSIONS
+**需要权限：** [ohos.permission.GET_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_sensitive_permissions)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -307,7 +307,7 @@ getPermissionsStatus(tokenID: number, permissionList: Array<Permissions>): Promi
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.GET_SENSITIVE_PERMISSIONS
+**需要权限：** [ohos.permission.GET_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_sensitive_permissions)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 
@@ -334,7 +334,7 @@ getPermissionsStatus(tokenID: number, permissionList: Array<Permissions>): Promi
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. Interface caller does not have permission"ohos.permission.GET_SENSITIVE_PERMISSIONS". |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not System App. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-入参错误) | Invalid parameter. The tokenID is 0 or the permissionList is empty or exceeds the size limit. |
@@ -417,7 +417,7 @@ grantPermission(tokenID: number, permissionName: Permissions, permissionFlags: n
 
 **起始版本：** 21
 
-**需要权限：** ohos.permission.GRANT_SENSITIVE_PERMISSIONS
+**需要权限：** [ohos.permission.GRANT_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissiongrant_sensitive_permissions)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 
@@ -485,7 +485,7 @@ grantUserGrantedPermission(tokenID: number, permissionName: Permissions, permiss
 
 **起始版本：** 8
 
-**需要权限：** ohos.permission.GRANT_SENSITIVE_PERMISSIONS
+**需要权限：** [ohos.permission.GRANT_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissiongrant_sensitive_permissions)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 
@@ -513,7 +513,7 @@ grantUserGrantedPermission(tokenID: number, permissionName: Permissions, permiss
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. Interface caller does not have permission"ohos.permission.GRANT_SENSITIVE_PERMISSIONS". |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not System App. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-入参错误) | Invalid parameter. The tokenID is 0, the permissionName exceeds 256 characters or is not declared in the module.json file, or the flags value is invalid. |
@@ -556,7 +556,7 @@ grantUserGrantedPermission(
 
 **起始版本：** 8
 
-**需要权限：** ohos.permission.GRANT_SENSITIVE_PERMISSIONS
+**需要权限：** [ohos.permission.GRANT_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissiongrant_sensitive_permissions)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 
@@ -579,7 +579,7 @@ grantUserGrantedPermission(
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. Interface caller does not have permission"ohos.permission.GRANT_SENSITIVE_PERMISSIONS". |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not System App. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-入参错误) | Invalid parameter. The tokenID is 0, the permissionName exceeds 256 characters or is not declared in the module.json file, or the flags value is invalid. |
@@ -629,7 +629,7 @@ off(
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_SENSITIVE_PERMISSIONS
+**需要权限：** [ohos.permission.GET_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_sensitive_permissions)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 
@@ -652,7 +652,7 @@ off(
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. Interface caller does not have permission"ohos.permission.GET_SENSITIVE_PERMISSIONS". |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not System App. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-入参错误) | Invalid parameter. The tokenIDList or permissionList is not in the listening list. |
@@ -700,7 +700,7 @@ on(
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_SENSITIVE_PERMISSIONS
+**需要权限：** [ohos.permission.GET_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_sensitive_permissions)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 
@@ -723,7 +723,7 @@ on(
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. Interface caller does not have permission"ohos.permission.GET_SENSITIVE_PERMISSIONS". |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not System App. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-入参错误) | Invalid parameter. Possible causes: 1. The tokenIDList or permissionList exceeds the size limit; 2. The tokenIDs or permissionNames in the list are all invalid. |
@@ -767,7 +767,7 @@ queryStatusByPermission(
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.GET_SENSITIVE_PERMISSIONS
+**需要权限：** [ohos.permission.GET_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_sensitive_permissions)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -828,7 +828,7 @@ queryStatusByTokenID(tokenIDList: Array<number>): Promise<Array<PermissionStatus
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.GET_SENSITIVE_PERMISSIONS
+**需要权限：** [ohos.permission.GET_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_sensitive_permissions)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1029,7 +1029,7 @@ revokePermission(
 
 **起始版本：** 21
 
-**需要权限：** ohos.permission.REVOKE_SENSITIVE_PERMISSIONS
+**需要权限：** [ohos.permission.REVOKE_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrevoke_sensitive_permissions)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 
@@ -1107,7 +1107,7 @@ revokeUserGrantedPermission(tokenID: number, permissionName: Permissions, permis
 
 **起始版本：** 8
 
-**需要权限：** ohos.permission.REVOKE_SENSITIVE_PERMISSIONS
+**需要权限：** [ohos.permission.REVOKE_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrevoke_sensitive_permissions)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 
@@ -1135,7 +1135,7 @@ revokeUserGrantedPermission(tokenID: number, permissionName: Permissions, permis
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. Interface caller does not have permission"ohos.permission.REVOKE_SENSITIVE_PERMISSIONS". |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not System App. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-入参错误) | Invalid parameter. The tokenID is 0, the permissionName exceeds 256 characters or is not declared in the module.json file, or the flags value is invalid. |
@@ -1178,7 +1178,7 @@ revokeUserGrantedPermission(
 
 **起始版本：** 8
 
-**需要权限：** ohos.permission.REVOKE_SENSITIVE_PERMISSIONS
+**需要权限：** [ohos.permission.REVOKE_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrevoke_sensitive_permissions)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 
@@ -1201,7 +1201,7 @@ revokeUserGrantedPermission(
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. Interface caller does not have permission"ohos.permission.REVOKE_SENSITIVE_PERMISSIONS". |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not System App. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-入参错误) | Invalid parameter. The tokenID is 0, the permissionName exceeds 256 characters or is not declared in the module.json file, or the flags value is invalid. |
@@ -1244,7 +1244,7 @@ setAutomationControlStatus(
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.GRANT_SENSITIVE_PERMISSIONS
+**需要权限：** [ohos.permission.GRANT_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissiongrant_sensitive_permissions)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1288,7 +1288,7 @@ setPermissionRequestToggleStatus(permissionName: Permissions, status: Permission
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.DISABLE_PERMISSION_DIALOG
+**需要权限：** [ohos.permission.DISABLE_PERMISSION_DIALOG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissiondisable_permission_dialog)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 
@@ -1315,7 +1315,7 @@ setPermissionRequestToggleStatus(permissionName: Permissions, status: Permission
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. Interface caller does not have permission specified below. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not System App. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-入参错误) | Invalid parameter. The permissionName exceeds 256 characters, the specified permission is not a user_grant permission, or the status value is invalid. |
@@ -1356,7 +1356,7 @@ setPermissionRequestToggleStatus(
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.DISABLE_PERMISSION_DIALOG
+**需要权限：** [ohos.permission.DISABLE_PERMISSION_DIALOG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissiondisable_permission_dialog)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

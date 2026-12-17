@@ -20,7 +20,7 @@ Set settingsdata value(synchronous method)
 
 **Substitutes:** [setValueSync](arkts-basicservices-settings-setvaluesync-f.md)
 
-**Required permissions:** ohos.permission.MANAGE_SETTINGS
+**Required permissions:** [ohos.permission.MANAGE_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_settings)
 
 **Model restriction:** This API can be used only in the FA model.
 
@@ -64,7 +64,7 @@ Set settingsdata value(synchronous method)
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_SETTINGS
+**Required permissions:** [ohos.permission.MANAGE_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_settings)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -109,7 +109,7 @@ Set settingsdata value(synchronous method). [DEVICE_SHARED, USER_PROPERTY] domai
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.MANAGE_SECURE_SETTINGS or ohos.permission.MANAGE_SETTINGS
+**Required permissions:** [ohos.permission.MANAGE_SECURE_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_secure_settings) or [ohos.permission.MANAGE_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_settings)
 
 **Model restriction:** This API can be used only in the stage model.
 

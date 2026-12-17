@@ -100,7 +100,7 @@ addResourceForPicker(type: ResourceType, fileUri: string): void
 
 **起始版本：** 22
 
-**需要权限：** ohos.permission.ACCESS_MEDIALIB_THUMB_DB
+**需要权限：** [ohos.permission.ACCESS_MEDIALIB_THUMB_DB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_medialib_thumb_db)
 
 <!--Device-MediaAssetChangeRequest-addResourceForPicker(type: ResourceType, fileUri: string): void--><!--Device-MediaAssetChangeRequest-addResourceForPicker(type: ResourceType, fileUri: string): void-End-->
 
@@ -134,8 +134,8 @@ static createAssetRequest(context: Context, displayName: string, options?: Photo
 
 待创建的文件名参数规格为：
 
-- 应包含有效文件主名和图片或视频扩展名。  
-- 文件名字符串长度为1~255。  
+- 应包含有效文件主名和图片或视频扩展名。 
+- 文件名字符串长度为1~255。 
 - 文件主名中不允许出现的非法英文字符。
 
 API18开始，非法字符包括： \ / : * ? " &lt; &gt; |
@@ -213,7 +213,7 @@ static deleteAssetsPermanentlyWithUri(context: Context, assetUris: string[]): Pr
 
 **起始版本：** 24
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -280,7 +280,7 @@ static deleteCloudAssetsWithUri(context: Context, assetUris: string[]): Promise<
 
 **起始版本：** 22
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-MediaAssetChangeRequest-static deleteCloudAssetsWithUri(context: Context, assetUris: string[]): Promise<void>--><!--Device-MediaAssetChangeRequest-static deleteCloudAssetsWithUri(context: Context, assetUris: string[]): Promise<void>-End-->
 
@@ -344,7 +344,7 @@ static deleteLocalAssetsAndGetUris(context: Context, assetUris: string[]): Promi
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -390,7 +390,7 @@ static deleteLocalAssetsPermanently(context: Context, assets: Array<PhotoAsset>)
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-MediaAssetChangeRequest-static deleteLocalAssetsPermanently(context: Context, assets: Array<PhotoAsset>): Promise<void>--><!--Device-MediaAssetChangeRequest-static deleteLocalAssetsPermanently(context: Context, assets: Array<PhotoAsset>): Promise<void>-End-->
 
@@ -459,7 +459,7 @@ static deleteLocalAssetsPermanentlyWithUri(context: Context, assetUris: Array<st
 
 **起始版本：** 19
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-MediaAssetChangeRequest-static deleteLocalAssetsPermanentlyWithUri(context: Context, assetUris: Array<string>): Promise<void>--><!--Device-MediaAssetChangeRequest-static deleteLocalAssetsPermanentlyWithUri(context: Context, assetUris: Array<string>): Promise<void>-End-->
 
@@ -507,7 +507,7 @@ static deleteLocalAssetsWithUri(context: Context, assetUris: string[]): Promise<
 
 **起始版本：** 22
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-MediaAssetChangeRequest-static deleteLocalAssetsWithUri(context: Context, assetUris: string[]): Promise<void>--><!--Device-MediaAssetChangeRequest-static deleteLocalAssetsWithUri(context: Context, assetUris: string[]): Promise<void>-End-->
 
@@ -565,7 +565,7 @@ operation中参数的含义：attr为属性；type为要执行的操作；values
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -601,7 +601,7 @@ static recoverAssetsAndGetUris(context: Context, assetUris: string[]): Promise<A
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

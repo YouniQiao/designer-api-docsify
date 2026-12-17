@@ -20,8 +20,6 @@ align: VerticalAlign
 
 Vertical alignment mode relative to the anchor component.
 
-Anonymous Object Rectification
-
 **Type:** [VerticalAlign](../arkts-apis/arkts-arkui-verticalalign-e.md)
 
 **Since:** 9
@@ -41,8 +39,6 @@ anchor: string
 ```
 
 ID of the component that serves as the anchor.
-
-Anonymous Object Rectification
 
 **Type:** string
 

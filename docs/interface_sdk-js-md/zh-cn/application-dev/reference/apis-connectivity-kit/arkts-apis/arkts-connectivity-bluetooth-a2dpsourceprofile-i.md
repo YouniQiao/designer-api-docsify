@@ -40,7 +40,7 @@ connect(device: string): boolean
 
 **替代接口：** [connect](arkts-connectivity-bluetoothmanager-a2dpsourceprofile-i.md#connect)
 
-**需要权限：** ohos.permission.DISCOVER_BLUETOOTH
+**需要权限：** [ohos.permission.DISCOVER_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissiondiscover_bluetooth)
 
 <!--Device-A2dpSourceProfile-connect(device: string): boolean--><!--Device-A2dpSourceProfile-connect(device: string): boolean-End-->
 
@@ -81,7 +81,7 @@ disconnect(device: string): boolean
 
 **替代接口：** [disconnect](arkts-connectivity-bluetoothmanager-a2dpsourceprofile-i.md#disconnect)
 
-**需要权限：** ohos.permission.DISCOVER_BLUETOOTH
+**需要权限：** [ohos.permission.DISCOVER_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissiondiscover_bluetooth)
 
 <!--Device-A2dpSourceProfile-disconnect(device: string): boolean--><!--Device-A2dpSourceProfile-disconnect(device: string): boolean-End-->
 

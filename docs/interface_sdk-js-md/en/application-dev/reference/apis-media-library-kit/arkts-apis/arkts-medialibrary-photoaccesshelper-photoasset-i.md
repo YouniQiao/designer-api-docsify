@@ -28,7 +28,7 @@ Clones a media asset. The file name can be set, but the file type cannot be chan
 
 **Since:** 14
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-PhotoAsset-clone(title: string): Promise<PhotoAsset>--><!--Device-PhotoAsset-clone(title: string): Promise<PhotoAsset>-End-->
 
@@ -90,7 +90,7 @@ Commits the modification on the file metadata to the database. This API uses an 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -156,7 +156,7 @@ Commits the modification on the file metadata to the database. This API uses a p
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -286,7 +286,7 @@ Obtains the thumbnail of a file. This API uses an asynchronous callback to retur
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 **Atomic service API:** This API can be used in atomic services since API version 22.
 
@@ -346,7 +346,7 @@ Obtains the file thumbnail of the given size. This API uses an asynchronous call
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 **Atomic service API:** This API can be used in atomic services since API version 22.
 
@@ -413,7 +413,7 @@ Obtains the file thumbnail of the given size. This API uses a promise to return 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 **Atomic service API:** This API can be used in atomic services since API version 22.
 
@@ -670,7 +670,7 @@ The returned FD must be closed when it is not required.
 
 **Substitutes:** open
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAsset-getReadOnlyFd(callback: AsyncCallback<number>): void--><!--Device-PhotoAsset-getReadOnlyFd(callback: AsyncCallback<number>): void-End-->
 
@@ -735,7 +735,7 @@ The returned FD must be closed when it is not required.
 
 **Substitutes:** open
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAsset-getReadOnlyFd(): Promise<number>--><!--Device-PhotoAsset-getReadOnlyFd(): Promise<number>-End-->
 

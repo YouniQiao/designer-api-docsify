@@ -1,5 +1,11 @@
 # @ohos.arkui.advanced.InnerFullScreenLaunchComponent(系统接口)
 
+## 导入模块
+
+```TypeScript
+import { InnerFullScreenLaunchComponent, LaunchController } from '@kit.ArkUI';
+```
+
 ## 子组件
 
 无。
@@ -11,12 +17,6 @@
 ## 事件
 
 不支持[通用事件](../arkts-components/arkts-arkui-common-comp.md)。
-
-## 导入模块
-
-```TypeScript
-import { InnerFullScreenLaunchComponent, LaunchController } from '@kit.ArkUI';
-```
 
 ## 汇总
 

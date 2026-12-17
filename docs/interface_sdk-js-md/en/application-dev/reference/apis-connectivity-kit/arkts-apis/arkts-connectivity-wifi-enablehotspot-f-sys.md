@@ -22,7 +22,7 @@ Enables a Wi-Fi hotspot.
 
 **Substitutes:** [enableHotspot](arkts-connectivity-wifimanager-enablehotspot-f-sys.md)
 
-**Required permissions:** ohos.permission.MANAGE_WIFI_HOTSPOT
+**Required permissions:** [ohos.permission.MANAGE_WIFI_HOTSPOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_hotspot)
 
 <!--Device-wifi-function enableHotspot(): boolean--><!--Device-wifi-function enableHotspot(): boolean-End-->
 

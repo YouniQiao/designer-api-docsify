@@ -6,7 +6,7 @@ declare enum NavRouteMode
 
 Defines the routing policy.
 
-> **NOTE:** 
+> **NOTE:**
 
 **Since:** 10
 

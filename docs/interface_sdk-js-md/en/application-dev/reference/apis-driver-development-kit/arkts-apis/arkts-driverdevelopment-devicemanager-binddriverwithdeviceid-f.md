@@ -18,7 +18,7 @@ You need to use [deviceManager.queryDevices](arkts-driverdevelopment-devicemanag
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.ACCESS_DDK_DRIVERS
+**Required permissions:** [ohos.permission.ACCESS_DDK_DRIVERS](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_ddk_drivers)
 
 <!--Device-deviceManager-function bindDriverWithDeviceId(deviceId: long, onDisconnect: AsyncCallback<long>): Promise<RemoteDeviceDriver>--><!--Device-deviceManager-function bindDriverWithDeviceId(deviceId: long, onDisconnect: AsyncCallback<long>): Promise<RemoteDeviceDriver>-End-->
 

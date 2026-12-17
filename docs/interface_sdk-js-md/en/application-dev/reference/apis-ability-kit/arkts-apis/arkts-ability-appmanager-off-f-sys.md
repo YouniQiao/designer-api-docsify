@@ -16,7 +16,7 @@ Unregisters the observer used to listen for application start or exit events.
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.RUNNING_STATE_OBSERVER
+**Required permissions:** [ohos.permission.RUNNING_STATE_OBSERVER](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionrunning_state_observer)
 
 <!--Device-appManager-function off(type: 'appForegroundState', observer?: AppForegroundStateObserver): void--><!--Device-appManager-function off(type: 'appForegroundState', observer?: AppForegroundStateObserver): void-End-->
 
@@ -37,7 +37,7 @@ Unregisters the observer used to listen for application start or exit events.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000050](../errorcode-ability.md#16000050-internal-error) | Internal error. |
 
 <!--Del-->
@@ -88,7 +88,7 @@ Deregisters the observer used to listen for the complete of the first frame rend
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.RUNNING_STATE_OBSERVER
+**Required permissions:** [ohos.permission.RUNNING_STATE_OBSERVER](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionrunning_state_observer)
 
 <!--Device-appManager-function off(type: 'abilityFirstFrameState', observer?: AbilityFirstFrameStateObserver): void--><!--Device-appManager-function off(type: 'abilityFirstFrameState', observer?: AbilityFirstFrameStateObserver): void-End-->
 
@@ -109,7 +109,7 @@ Deregisters the observer used to listen for the complete of the first frame rend
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000050](../errorcode-ability.md#16000050-internal-error) | Internal error. |
 
 <!--Del-->

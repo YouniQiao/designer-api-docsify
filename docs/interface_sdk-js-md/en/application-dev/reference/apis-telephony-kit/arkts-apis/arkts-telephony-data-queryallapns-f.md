@@ -16,7 +16,7 @@ Obtains the access point name (APN) of the default SIM card used for mobile data
 
 **Since:** 16
 
-**Required permissions:** ohos.permission.MANAGE_APN_SETTING
+**Required permissions:** [ohos.permission.MANAGE_APN_SETTING](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_apn_setting)
 
 <!--Device-data-function queryAllApns(): Promise<Array<ApnInfo>>--><!--Device-data-function queryAllApns(): Promise<Array<ApnInfo>>-End-->
 

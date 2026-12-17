@@ -164,7 +164,7 @@ isCharging?: boolean
 
 是否充电，默认为false。
 
-- true表示充电触发延迟任务回调。  
+- true表示充电触发延迟任务回调。 
 - false表示不充电触发延迟任务回调。
 
 **类型：** boolean
@@ -185,7 +185,7 @@ isDeepIdle?: boolean
 
 是否要求设备进入空闲状态，默认为false。
 
-- true表示需要。  
+- true表示需要。 
 - false表示不需要。
 
 **类型：** boolean
@@ -204,9 +204,9 @@ isDeepIdle?: boolean
 isPerformanceSensitive?: boolean
 ```
 
-是否是性能敏感任务。这个参数限制比较严格，系统会对运行时长、运行频率以及整机总运行时长进行限制。  
-- true表示是性能敏感任务，当该标记置true时，isCharging和isDeepIdle参数必须为true，如果是周期性任务，repeatCycleTime参数需要大于等于24小时；  
-- false表示不是性能敏感任务。  
+是否是性能敏感任务。这个参数限制比较严格，系统会对运行时长、运行频率以及整机总运行时长进行限制。 
+- true表示是性能敏感任务，当该标记置true时，isCharging和isDeepIdle参数必须为true，如果是周期性任务，repeatCycleTime参数需要大于等于24小时； 
+- false表示不是性能敏感任务。 
 默认值：false。
 
 **类型：** boolean
@@ -227,7 +227,7 @@ isPersisted?: boolean
 
 注册的延迟任务是否可保存在系统中，默认为false。
 
-- true表示可保存，即系统重启后，任务可恢复。  
+- true表示可保存，即系统重启后，任务可恢复。 
 - false表示不可保存。
 
 **类型：** boolean
@@ -248,7 +248,7 @@ isRepeat?: boolean
 
 是否循环任务，默认为false。
 
-- true表示循环任务。  
+- true表示循环任务。 
 - false表示非循环任务。
 
 **类型：** boolean

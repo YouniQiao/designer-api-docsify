@@ -17,7 +17,7 @@ Hibernates a device.
 **Since:** 12
 
 **Required permissions:** 
-- API version 19 and later: ohos.permission.POWER_MANAGER
+- API version 19 and later: [ohos.permission.POWER_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpower_manager)
 - API versions 12 to 18: N/A
 
 <!--Device-power-function hibernate(clearMemory: boolean): void--><!--Device-power-function hibernate(clearMemory: boolean): void-End-->

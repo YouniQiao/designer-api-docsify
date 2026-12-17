@@ -16,7 +16,7 @@ start ManualNetworkScan , Real-time report.
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.GET_TELEPHONY_STATE
+**Required permissions:** [ohos.permission.GET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_telephony_state)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 

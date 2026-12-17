@@ -28,7 +28,7 @@ getAssets(options: FetchOptions, callback: AsyncCallback<FetchResult<PhotoAsset>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-AbsAlbum-getAssets(options: FetchOptions, callback: AsyncCallback<FetchResult<PhotoAsset>>): void--><!--Device-AbsAlbum-getAssets(options: FetchOptions, callback: AsyncCallback<FetchResult<PhotoAsset>>): void-End-->
 
@@ -91,7 +91,7 @@ getAssets(options: FetchOptions): Promise<FetchResult<PhotoAsset>>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.READ_IMAGEVIDEO
+**需要权限：** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 **原子化服务API：** 从API版本20开始，该接口支持在原子化服务中使用。
 
@@ -272,9 +272,9 @@ readonly lpath?: string
 
 支持的相册及对应的lpath值：
 
-- 相机应用相册：'/DCIM/Camera'  
-- 截图应用相册：'/Pictures/Screenshots'  
-- 屏幕录制应用相册：'/Pictures/Screenrecords'  
+- 相机应用相册：'/DCIM/Camera' 
+- 截图应用相册：'/Pictures/Screenshots' 
+- 屏幕录制应用相册：'/Pictures/Screenrecords' 
 - 用户创建的相册：'/Pictures/Users/{用户自定义相册名称}'
 
 **类型：** string

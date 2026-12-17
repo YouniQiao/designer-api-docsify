@@ -20,7 +20,7 @@ Unregister application state observer.
 
 **Substitutes:** [off](arkts-ability-appmanager-off-f.md)
 
-**Required permissions:** ohos.permission.RUNNING_STATE_OBSERVER
+**Required permissions:** [ohos.permission.RUNNING_STATE_OBSERVER](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionrunning_state_observer)
 
 <!--Device-appManager-function unregisterApplicationStateObserver(observerId: number, callback: AsyncCallback<void>): void--><!--Device-appManager-function unregisterApplicationStateObserver(observerId: number, callback: AsyncCallback<void>): void-End-->
 
@@ -71,7 +71,7 @@ Unregister application state observer.
 
 **Substitutes:** [off](arkts-ability-appmanager-off-f.md)
 
-**Required permissions:** ohos.permission.RUNNING_STATE_OBSERVER
+**Required permissions:** [ohos.permission.RUNNING_STATE_OBSERVER](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionrunning_state_observer)
 
 <!--Device-appManager-function unregisterApplicationStateObserver(observerId: number): Promise<void>--><!--Device-appManager-function unregisterApplicationStateObserver(observerId: number): Promise<void>-End-->
 

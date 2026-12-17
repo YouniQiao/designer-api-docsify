@@ -16,7 +16,7 @@ function setShortcutsEnabled(shortcutsInfo: Array<ShortcutInfo>, isEnabled: bool
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.MANAGE_SHORTCUTS
+**需要权限：** ohos.permission.MANAGE_SHORTCUTS(仅面向系统应用开放)
 
 <!--Device-shortcutManager-function setShortcutsEnabled(shortcutsInfo: Array<ShortcutInfo>, isEnabled: boolean): Promise<void>--><!--Device-shortcutManager-function setShortcutsEnabled(shortcutsInfo: Array<ShortcutInfo>, isEnabled: boolean): Promise<void>-End-->
 

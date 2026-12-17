@@ -16,7 +16,7 @@ function getSmsShortCodeType(slotId: number, destAddr: string): Promise<SmsShort
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.SEND_MESSAGES
+**需要权限：** [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 

@@ -16,7 +16,7 @@ function offP2pServiceDiscovery(callback?: Callback<P2pServiceDiscoveryInfo>): v
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.GET_WIFI_INFO
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

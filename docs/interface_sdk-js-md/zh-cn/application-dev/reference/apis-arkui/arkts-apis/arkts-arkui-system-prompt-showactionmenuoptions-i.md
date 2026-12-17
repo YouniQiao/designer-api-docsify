@@ -68,6 +68,12 @@ fail?: (errMsg: string) => void
 
 **类型：** (errMsg: string) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| errMsg | string | 是 |  |
+
 **起始版本：** 6
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
@@ -87,6 +93,13 @@ success?: (tapIndex: number, errMsg: string) => void
 弹出对话框时调用。
 
 **类型：** (tapIndex: number, errMsg: string) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| tapIndex | number | 是 |  |
+| errMsg | string | 是 |  |
 
 **起始版本：** 6
 

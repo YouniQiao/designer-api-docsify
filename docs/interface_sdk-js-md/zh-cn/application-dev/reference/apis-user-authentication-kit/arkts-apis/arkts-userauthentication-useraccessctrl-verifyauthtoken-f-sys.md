@@ -18,7 +18,7 @@ function verifyAuthToken(authToken: Uint8Array, allowableDuration: number): Prom
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.USE_USER_ACCESS_MANAGER
+**需要权限：** [ohos.permission.USE_USER_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_access_manager)
 
 <!--Device-userAccessCtrl-function verifyAuthToken(authToken: Uint8Array, allowableDuration: int): Promise<AuthToken>--><!--Device-userAccessCtrl-function verifyAuthToken(authToken: Uint8Array, allowableDuration: int): Promise<AuthToken>-End-->
 

@@ -16,7 +16,7 @@ function stopSharing(type: SharingIfaceType, callback: AsyncCallback<void>): voi
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.CONNECTIVITY_INTERNAL
+**需要权限：** [ohos.permission.CONNECTIVITY_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnectivity_internal)
 
 <!--Device-sharing-function stopSharing(type: SharingIfaceType, callback: AsyncCallback<void>): void--><!--Device-sharing-function stopSharing(type: SharingIfaceType, callback: AsyncCallback<void>): void-End-->
 
@@ -72,7 +72,7 @@ function stopSharing(type: SharingIfaceType): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.CONNECTIVITY_INTERNAL
+**需要权限：** [ohos.permission.CONNECTIVITY_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnectivity_internal)
 
 <!--Device-sharing-function stopSharing(type: SharingIfaceType): Promise<void>--><!--Device-sharing-function stopSharing(type: SharingIfaceType): Promise<void>-End-->
 

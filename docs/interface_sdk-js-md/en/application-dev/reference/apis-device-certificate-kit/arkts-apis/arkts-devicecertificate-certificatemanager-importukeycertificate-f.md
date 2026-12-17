@@ -16,7 +16,7 @@ Import the certificate to the USB Key.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_CERT_MANAGER
+**Required permissions:** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 

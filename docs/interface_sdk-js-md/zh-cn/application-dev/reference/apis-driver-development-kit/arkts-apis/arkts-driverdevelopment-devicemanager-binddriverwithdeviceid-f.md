@@ -18,7 +18,7 @@ function bindDriverWithDeviceId(deviceId: number, onDisconnect: AsyncCallback<nu
 
 **起始版本：** 19
 
-**需要权限：** ohos.permission.ACCESS_DDK_DRIVERS
+**需要权限：** [ohos.permission.ACCESS_DDK_DRIVERS](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_ddk_drivers)
 
 <!--Device-deviceManager-function bindDriverWithDeviceId(deviceId: long, onDisconnect: AsyncCallback<long>): Promise<RemoteDeviceDriver>--><!--Device-deviceManager-function bindDriverWithDeviceId(deviceId: long, onDisconnect: AsyncCallback<long>): Promise<RemoteDeviceDriver>-End-->
 

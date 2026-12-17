@@ -16,7 +16,7 @@ function clean(accountId: string, appActions: Record<string, Action>): Promise<v
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 <!--Device-cloudSyncManager-function clean(accountId: string, appActions: Record<string, Action>): Promise<void>--><!--Device-cloudSyncManager-function clean(accountId: string, appActions: Record<string, Action>): Promise<void>-End-->
 
@@ -76,7 +76,7 @@ function clean(accountId: string, appActions: Record<string, Action>, callback: 
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 <!--Device-cloudSyncManager-function clean(accountId: string, appActions: Record<string, Action>, callback: AsyncCallback<void>): void--><!--Device-cloudSyncManager-function clean(accountId: string, appActions: Record<string, Action>, callback: AsyncCallback<void>): void-End-->
 

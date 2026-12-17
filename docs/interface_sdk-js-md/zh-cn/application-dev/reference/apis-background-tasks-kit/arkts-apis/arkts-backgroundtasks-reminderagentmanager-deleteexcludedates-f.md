@@ -16,7 +16,7 @@ function deleteExcludeDates(reminderId: number): Promise<void>
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.PUBLISH_AGENT_REMINDER
+**需要权限：** [ohos.permission.PUBLISH_AGENT_REMINDER](../../../security/AccessToken/permissions-for-all.md#ohospermissionpublish_agent_reminder)
 
 <!--Device-reminderAgentManager-function deleteExcludeDates(reminderId: int): Promise<void>--><!--Device-reminderAgentManager-function deleteExcludeDates(reminderId: int): Promise<void>-End-->
 

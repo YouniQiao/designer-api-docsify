@@ -22,7 +22,7 @@ Creates an upload or download task and adds it to the queue. This API uses an as
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -66,7 +66,7 @@ Creates an upload or download task and adds it to the queue. This API uses a pro
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 

@@ -16,7 +16,7 @@ Install the user CA certificate. Use Promise asynchronous callback.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_ENTERPRISE_USER_TRUSTED_CERT or ohos.permission.ACCESS_USER_TRUSTED_CERT
+**Required permissions:** [ohos.permission.ACCESS_ENTERPRISE_USER_TRUSTED_CERT](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionaccess_enterprise_user_trusted_cert) or [ohos.permission.ACCESS_USER_TRUSTED_CERT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_trusted_cert)
 
 **Model restriction:** This API can be used only in the stage model.
 

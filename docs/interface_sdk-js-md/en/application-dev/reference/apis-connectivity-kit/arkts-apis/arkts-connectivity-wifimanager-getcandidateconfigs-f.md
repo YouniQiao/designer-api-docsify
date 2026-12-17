@@ -17,8 +17,8 @@ Obtain the list of all existed candidate Wi-Fi configurations which added by our
 **Since:** 9
 
 **Required permissions:** 
-- API version 10 and later: ohos.permission.GET_WIFI_INFO
-- API version 9: ohos.permission.GET_WIFI_INFO and ohos.permission.LOCATION and ohos.permission.APPROXIMATELY_LOCATION
+- API version 10 and later: [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
+- API version 9: [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info) and [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 

@@ -16,7 +16,7 @@ Registers the event of listening on the status change of the Ethernet adapter. T
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.GET_NETWORK_INFO
+**Required permissions:** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 **Model restriction:** This API can be used only in the stage model.
 

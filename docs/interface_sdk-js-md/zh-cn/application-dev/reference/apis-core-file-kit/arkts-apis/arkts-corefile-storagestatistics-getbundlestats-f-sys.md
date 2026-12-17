@@ -16,7 +16,7 @@ function getBundleStats(packageName: string, callback: AsyncCallback<BundleStats
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.STORAGE_MANAGER
+**需要权限：** [ohos.permission.STORAGE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager)
 
 <!--Device-storageStatistics-function getBundleStats(packageName: string, callback: AsyncCallback<BundleStats>, index?: int): void--><!--Device-storageStatistics-function getBundleStats(packageName: string, callback: AsyncCallback<BundleStats>, index?: int): void-End-->
 
@@ -87,7 +87,7 @@ function getBundleStats(packageName: string, index?: number): Promise<BundleStat
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.STORAGE_MANAGER
+**需要权限：** [ohos.permission.STORAGE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager)
 
 <!--Device-storageStatistics-function getBundleStats(packageName: string, index?: int): Promise<BundleStats>--><!--Device-storageStatistics-function getBundleStats(packageName: string, index?: int): Promise<BundleStats>-End-->
 
@@ -161,7 +161,7 @@ function getBundleStats(packageName: string, option?: BundleStatsOptions): Promi
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.STORAGE_MANAGER
+**需要权限：** [ohos.permission.STORAGE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

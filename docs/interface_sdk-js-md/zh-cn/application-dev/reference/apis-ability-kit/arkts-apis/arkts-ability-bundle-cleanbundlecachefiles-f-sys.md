@@ -20,7 +20,7 @@ function cleanBundleCacheFiles(bundleName: string, callback: AsyncCallback<void>
 
 **替代接口：** null
 
-**需要权限：** ohos.permission.REMOVE_CACHE_FILES
+**需要权限：** [ohos.permission.REMOVE_CACHE_FILES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionremove_cache_files)
 
 <!--Device-bundle-function cleanBundleCacheFiles(bundleName: string, callback: AsyncCallback<void>): void--><!--Device-bundle-function cleanBundleCacheFiles(bundleName: string, callback: AsyncCallback<void>): void-End-->
 
@@ -50,7 +50,7 @@ function cleanBundleCacheFiles(bundleName: string): Promise<void>
 
 **替代接口：** null
 
-**需要权限：** ohos.permission.REMOVE_CACHE_FILES
+**需要权限：** [ohos.permission.REMOVE_CACHE_FILES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionremove_cache_files)
 
 <!--Device-bundle-function cleanBundleCacheFiles(bundleName: string): Promise<void>--><!--Device-bundle-function cleanBundleCacheFiles(bundleName: string): Promise<void>-End-->
 

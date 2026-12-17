@@ -6,7 +6,7 @@ export type NotificationTime = _NotificationTime
 
 通知计时信息。
 
-**类型：** _NotificationTime
+**类型：** [_NotificationTime](../../apis-notification-kit/arkts-apis/arkts-notification-notification/notificationcontent.md)
 
 **起始版本：** 11
 

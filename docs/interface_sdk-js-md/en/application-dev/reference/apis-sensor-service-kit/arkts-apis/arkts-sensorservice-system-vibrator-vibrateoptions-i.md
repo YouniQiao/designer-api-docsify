@@ -17,7 +17,7 @@ Defines the configuration parameters for triggering device vibration, including 
 
 **Substitutes:** [VibrateTime](arkts-sensorservice-vibrator-vibratetime-i.md)
 
-**Required permissions:** ohos.permission.VIBRATE
+**Required permissions:** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 <!--Device-unnamed-export interface VibrateOptions--><!--Device-unnamed-export interface VibrateOptions-End-->
 
@@ -45,7 +45,7 @@ Callback function invoked when the vibration API call is complete. Usage scenari
 
 **Substitutes:** [startVibration](arkts-sensorservice-vibrator-startvibration-f.md)
 
-**Required permissions:** ohos.permission.VIBRATE
+**Required permissions:** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 **Model restriction:** This API can be used only in the FA model.
 
@@ -63,13 +63,20 @@ Callback invoked when the vibration fails to be triggered. Use scenarios: This c
 
 **Type:** (data: string, code: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | string | Yes |  |
+| code | number | Yes |  |
+
 **Since:** 3
 
 **Deprecated since:** 8
 
 **Substitutes:** [startVibration](arkts-sensorservice-vibrator-startvibration-f.md)
 
-**Required permissions:** ohos.permission.VIBRATE
+**Required permissions:** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 **Model restriction:** This API can be used only in the FA model.
 
@@ -93,7 +100,7 @@ Vibration mode, which specifies the duration type of device vibration. The optio
 
 **Substitutes:** [VibrateTime](arkts-sensorservice-vibrator-vibratetime-i.md)
 
-**Required permissions:** ohos.permission.VIBRATE
+**Required permissions:** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 **Model restriction:** This API can be used only in the FA model.
 
@@ -117,7 +124,7 @@ Callback invoked when the vibration is successfully triggered. Use scenarios: Th
 
 **Substitutes:** [startVibration](arkts-sensorservice-vibrator-startvibration-f.md)
 
-**Required permissions:** ohos.permission.VIBRATE
+**Required permissions:** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 **Model restriction:** This API can be used only in the FA model.
 

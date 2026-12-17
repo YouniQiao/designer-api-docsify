@@ -12,7 +12,7 @@ export interface HeartRateResponse
 
 **替代接口：** [HeartRateResponse](arkts-sensorservice-sensor-heartrateresponse-i.md)
 
-**需要权限：** ohos.permission.READ_HEALTH_DATA
+**需要权限：** [ohos.permission.READ_HEALTH_DATA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_health_data)
 
 <!--Device-unnamed-export interface HeartRateResponse--><!--Device-unnamed-export interface HeartRateResponse-End-->
 
@@ -40,7 +40,7 @@ heartRate: number
 
 **替代接口：** [heartRate](arkts-sensorservice-sensor-heartrateresponse-i.md#heartrate)
 
-**需要权限：** ohos.permission.READ_HEALTH_DATA
+**需要权限：** [ohos.permission.READ_HEALTH_DATA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_health_data)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 

@@ -4,7 +4,6 @@
 declare class SegmentButtonOptions
 ```
 
-
 > **NOTE:** 
 > 
 > The component does not support custom font type settings.

@@ -16,7 +16,7 @@ Stop the authorized URI that has been enabled
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.FILE_ACCESS_PERSIST
+**Required permissions:** [ohos.permission.FILE_ACCESS_PERSIST](../../../security/AccessToken/restricted-permissions.md#ohospermissionfile_access_persist)
 
 <!--Device-fileShare-function deactivatePermission(policies: Array<PolicyInfo>): Promise<void>--><!--Device-fileShare-function deactivatePermission(policies: Array<PolicyInfo>): Promise<void>-End-->
 

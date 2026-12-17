@@ -16,7 +16,7 @@ Sets the default application based on a system-defined application type, a file 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.SET_DEFAULT_APPLICATION
+**Required permissions:** [ohos.permission.SET_DEFAULT_APPLICATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_default_application)
 
 <!--Device-defaultAppManager-function setDefaultApplicationSync(type: string, elementName: ElementName, userId?: int): void--><!--Device-defaultAppManager-function setDefaultApplicationSync(type: string, elementName: ElementName, userId?: int): void-End-->
 

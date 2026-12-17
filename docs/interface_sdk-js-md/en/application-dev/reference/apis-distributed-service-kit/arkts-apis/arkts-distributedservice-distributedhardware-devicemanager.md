@@ -2,11 +2,11 @@
 
 The APIs of this module are deprecated. You are advised to use [@ohos.distributedDeviceManager](arkts-distributedservice-distributeddevicemanager.md). The **deviceManager** module provides APIs for distributed device management. System applications can call the APIs to do the following:
 
-- Subscribe to or unsubscribe from device state changes.  
-- Discover devices nearby.  
-- Authenticate or deauthenticate a device.  
-- Query the trusted device list.  
-- Query local device information, including the device name, type, and ID.  
+- Subscribe to or unsubscribe from device state changes. 
+- Discover devices nearby. 
+- Authenticate or deauthenticate a device. 
+- Query the trusted device list. 
+- Query local device information, including the device name, type, and ID. 
 - Publishes device information for discovery purposes.
 
 **Since:** 7

@@ -6,7 +6,7 @@ export type Context = _Context
 
 提供Ability或Application的上下文，可用于访问应用程序的资源。
 
-**类型：** _Context
+**类型：** [_Context](../../apis-ability-kit/arkts-apis/arkts-ability-application/context.md)
 
 **起始版本：** 10
 

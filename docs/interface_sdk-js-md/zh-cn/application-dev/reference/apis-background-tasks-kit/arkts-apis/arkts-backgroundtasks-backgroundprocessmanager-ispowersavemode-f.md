@@ -16,7 +16,7 @@ function isPowerSaveMode(pid: number): Promise<boolean>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.BACKGROUND_MANAGER_POWER_SAVE_MODE
+**需要权限：** [ohos.permission.BACKGROUND_MANAGER_POWER_SAVE_MODE](../../../security/AccessToken/permissions-for-all.md#ohospermissionbackground_manager_power_save_mode)
 
 <!--Device-backgroundProcessManager-function isPowerSaveMode(pid: int): Promise<boolean>--><!--Device-backgroundProcessManager-function isPowerSaveMode(pid: int): Promise<boolean>-End-->
 

@@ -16,7 +16,7 @@ Obtains an [WakeupManager](arkts-basicservices-intelligentvoice-wakeupmanager-i-
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-intelligentVoice-function getWakeupManager(): WakeupManager--><!--Device-intelligentVoice-function getWakeupManager(): WakeupManager-End-->
 

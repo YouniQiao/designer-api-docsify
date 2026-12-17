@@ -12,7 +12,6 @@ import { bundle } from '@kit.AbilityKit';
 function getBundleInfos(bundleFlag: BundleFlag, userId: number, callback: AsyncCallback<Array<BundleInfo>>): void
 ```
 
-
 > **说明：** 
 > 
 > 跨用户查询时还需要 ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS。
@@ -23,7 +22,7 @@ function getBundleInfos(bundleFlag: BundleFlag, userId: number, callback: AsyncC
 
 **替代接口：** [getAllBundleInfo](arkts-ability-bundlemanager-getallbundleinfo-f-sys.md)
 
-**需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
+**需要权限：** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged)
 
 <!--Device-bundle-function getBundleInfos(bundleFlag: BundleFlag, userId: number, callback: AsyncCallback<Array<BundleInfo>>): void--><!--Device-bundle-function getBundleInfos(bundleFlag: BundleFlag, userId: number, callback: AsyncCallback<Array<BundleInfo>>): void-End-->
 
@@ -72,7 +71,7 @@ function getBundleInfos(bundleFlag: BundleFlag, callback: AsyncCallback<Array<Bu
 
 **替代接口：** [getAllBundleInfo](arkts-ability-bundlemanager-getallbundleinfo-f-sys.md)
 
-**需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
+**需要权限：** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged)
 
 <!--Device-bundle-function getBundleInfos(bundleFlag: BundleFlag, callback: AsyncCallback<Array<BundleInfo>>): void--><!--Device-bundle-function getBundleInfos(bundleFlag: BundleFlag, callback: AsyncCallback<Array<BundleInfo>>): void-End-->
 
@@ -113,7 +112,6 @@ bundle.getBundleInfos(bundleFlag, (err, data) => {
 function getBundleInfos(bundleFlag: BundleFlag, userId?: number): Promise<Array<BundleInfo>>
 ```
 
-
 > **说明：** 
 > 
 > 跨用户查询时还需要 ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS。
@@ -124,7 +122,7 @@ function getBundleInfos(bundleFlag: BundleFlag, userId?: number): Promise<Array<
 
 **替代接口：** [getAllBundleInfo](arkts-ability-bundlemanager-getallbundleinfo-f-sys.md)
 
-**需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
+**需要权限：** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged)
 
 <!--Device-bundle-function getBundleInfos(bundleFlag: BundleFlag, userId?: number): Promise<Array<BundleInfo>>--><!--Device-bundle-function getBundleInfos(bundleFlag: BundleFlag, userId?: number): Promise<Array<BundleInfo>>-End-->
 

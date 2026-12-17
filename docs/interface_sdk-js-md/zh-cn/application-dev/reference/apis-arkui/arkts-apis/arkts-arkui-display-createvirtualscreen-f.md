@@ -16,7 +16,7 @@ function createVirtualScreen(config: VirtualScreenConfig): Promise<number>
 
 **起始版本：** 16
 
-**需要权限：** ohos.permission.ACCESS_VIRTUAL_SCREEN
+**需要权限：** [ohos.permission.ACCESS_VIRTUAL_SCREEN](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_virtual_screen)
 
 <!--Device-display-function createVirtualScreen(config: VirtualScreenConfig): Promise<long>--><!--Device-display-function createVirtualScreen(config: VirtualScreenConfig): Promise<long>-End-->
 

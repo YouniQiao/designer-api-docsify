@@ -16,7 +16,7 @@ Register session create callback for a specific audio zone.
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.MANAGE_MEDIA_RESOURCES
+**Required permissions:** [ohos.permission.MANAGE_MEDIA_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_media_resources)
 
 **Model restriction:** This API can be used only in the stage model.
 

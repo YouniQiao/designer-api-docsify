@@ -28,7 +28,7 @@ Cancels the ongoing pairing request. This API uses a promise to return the resul
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink) and [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -65,7 +65,7 @@ Initiates a connection request to a remote device. This API uses a promise to re
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink) and [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -102,7 +102,7 @@ Disables the automatic connection function of the remote device. Use Promise asy
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink) and [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -139,7 +139,7 @@ Disconnects from the remote device. This API uses a promise to return the result
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink) and [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -181,7 +181,7 @@ Enables automatic connection of the remote device. Use Promise asynchronous call
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink) and [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -218,7 +218,7 @@ Obtains the alias of a remote device.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink) and [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -289,7 +289,7 @@ Obtains the received signal strength indicator (RSSI) of a remote device. This A
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -326,7 +326,7 @@ Removes a paired device. This API uses a promise to return the result.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink) and [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -363,7 +363,7 @@ Sets the interval for connecting to a remote device.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.MANAGE_NEARLINK
+**Required permissions:** [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -400,7 +400,7 @@ Sets the alias of a remote device.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink) and [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -438,7 +438,7 @@ Sets the pairing confirmation. You can obtain the pairing request of the peer de
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink) and [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -475,7 +475,7 @@ Sets the pairing passcode. This API uses a promise to return the result.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink) and [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -519,7 +519,7 @@ Initiates pairing with a trusted remote device without a dialog box. This API us
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+**Required permissions:** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink) and [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **Model restriction:** This API can be used only in the stage model.
 

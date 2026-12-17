@@ -16,7 +16,7 @@ Updates a firewall rule. This API uses a promise to return the result.
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.MANAGE_NET_FIREWALL
+**Required permissions:** [ohos.permission.MANAGE_NET_FIREWALL](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_net_firewall)
 
 <!--Device-netFirewall-function updateNetFirewallRule(rule: NetFirewallRule): Promise<void>--><!--Device-netFirewall-function updateNetFirewallRule(rule: NetFirewallRule): Promise<void>-End-->
 

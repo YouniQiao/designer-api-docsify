@@ -14,7 +14,6 @@ declare interface CalendarOptions
 
 ## start和end设置规则
 
-
 > 日期异常场景说明：
 > - start日期晚于end日期：start日期、end日期都设置无效，选中日期为默认值
 > - 选中日期早于start日期：选中日期为start日期

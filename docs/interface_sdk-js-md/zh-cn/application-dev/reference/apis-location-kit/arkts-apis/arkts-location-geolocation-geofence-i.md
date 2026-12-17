@@ -12,7 +12,7 @@ GNSS围栏的配置参数。目前只支持圆形围栏。
 
 **替代接口：** [Geofence](arkts-location-geolocationmanager-geofence-i.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-export interface Geofence--><!--Device-geolocation-export interface Geofence-End-->
 

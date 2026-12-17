@@ -16,7 +16,7 @@ This method is used to obtain information about all registered LaunchServices.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.MANAGE_DAEMON_SERVICE
+**Required permissions:** [ohos.permission.MANAGE_DAEMON_SERVICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_daemon_service)
 
 **Model restriction:** This API can be used only in the stage model.
 

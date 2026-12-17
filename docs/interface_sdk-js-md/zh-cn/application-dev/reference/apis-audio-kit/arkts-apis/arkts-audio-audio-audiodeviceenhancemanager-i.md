@@ -30,13 +30,13 @@ getSoundCardInfoList(): Promise<Array<SoundCardInfo>>
 
 获取声卡信息列表，包括板载声卡和USB声卡。使用Promise异步回调返回查询结果。使用场景：应用需要获取设备上所有声卡信息，包括板载声卡和USB声卡，用于资产管理与监控等场景。
 
-使用约束：  
-- 应用必须申请ohos.permission.GET_AUDIO_ADAPTER_INFO权限。  
+使用约束： 
+- 应用必须申请ohos.permission.GET_AUDIO_ADAPTER_INFO权限。 
 -此接口仅支持PC设备。非PC设备调用该接口，返回错误码801。
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.GET_AUDIO_ADAPTER_INFO
+**需要权限：** [ohos.permission.GET_AUDIO_ADAPTER_INFO](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_audio_adapter_info)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

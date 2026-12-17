@@ -20,7 +20,7 @@ function killProcessWithAccount(bundleName: string, accountId: number): Promise<
 
 **替代接口：** [killProcessWithAccount](arkts-ability-appmanager-killprocesswithaccount-f-sys.md)
 
-**需要权限：** ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS, ohos.permission.CLEAN_BACKGROUND_PROCESSES
+**需要权限：** [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts), [ohos.permission.CLEAN_BACKGROUND_PROCESSES](../../../security/AccessToken/permissions-for-all.md#ohospermissionclean_background_processes)
 
 <!--Device-appManager-function killProcessWithAccount(bundleName: string, accountId: number): Promise<void>--><!--Device-appManager-function killProcessWithAccount(bundleName: string, accountId: number): Promise<void>-End-->
 
@@ -76,7 +76,7 @@ function killProcessWithAccount(bundleName: string, accountId: number, callback:
 
 **替代接口：** [killProcessWithAccount](arkts-ability-appmanager-killprocesswithaccount-f-sys.md)
 
-**需要权限：** ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS and ohos.permission.CLEAN_BACKGROUND_PROCESSES
+**需要权限：** [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts) and [ohos.permission.CLEAN_BACKGROUND_PROCESSES](../../../security/AccessToken/permissions-for-all.md#ohospermissionclean_background_processes)
 
 <!--Device-appManager-function killProcessWithAccount(bundleName: string, accountId: number, callback: AsyncCallback<void>): void--><!--Device-appManager-function killProcessWithAccount(bundleName: string, accountId: number, callback: AsyncCallback<void>): void-End-->
 

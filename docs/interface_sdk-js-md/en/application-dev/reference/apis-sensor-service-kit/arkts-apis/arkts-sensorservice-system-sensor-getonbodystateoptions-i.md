@@ -54,6 +54,13 @@ Callback invoked when an API call fails. The callback parameters are **data** of
 
 **Type:** (data: string, code: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | string | Yes |  |
+| code | number | Yes |  |
+
 **Since:** 3
 
 **Deprecated since:** 8
@@ -75,6 +82,12 @@ success: (data: OnBodyStateResponse) => void
 Callback invoked when the API call succeeds. The callback parameter is an **OnBodyStateResponse** object.
 
 **Type:** (data: OnBodyStateResponse) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | [OnBodyStateResponse](arkts-sensorservice-system-sensor-onbodystateresponse-i.md) | Yes |  |
 
 **Since:** 3
 

@@ -22,7 +22,7 @@ function getConnectedBLEDevices(): Array<string>
 
 **替代接口：** [getConnectedBLEDevices](arkts-connectivity-bluetoothmanager-ble-getconnectedbledevices-f.md)
 
-**需要权限：** ohos.permission.USE_BLUETOOTH
+**需要权限：** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-BLE-function getConnectedBLEDevices(): Array<string>--><!--Device-BLE-function getConnectedBLEDevices(): Array<string>-End-->
 

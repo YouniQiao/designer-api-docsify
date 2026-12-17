@@ -475,7 +475,7 @@ ohos.permission.READ_MEDIA or ohos.permission.INTERNET
 
 **Substitutes:** [url](arkts-media-media-avplayer-i.md#url)
 
-**Required permissions:** ohos.permission.READ_MEDIA or ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.READ_MEDIA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_media) or [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-AudioPlayer-src: string--><!--Device-AudioPlayer-src: string-End-->
 

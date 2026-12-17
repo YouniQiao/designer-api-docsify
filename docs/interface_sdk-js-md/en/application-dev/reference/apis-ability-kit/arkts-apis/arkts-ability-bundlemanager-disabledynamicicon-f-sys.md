@@ -16,7 +16,7 @@ Disables the dynamic icon based on the given bundle name. This API uses a promis
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.ACCESS_DYNAMIC_ICON
+**Required permissions:** [ohos.permission.ACCESS_DYNAMIC_ICON](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dynamic_icon)
 
 <!--Device-bundleManager-function disableDynamicIcon(bundleName: string): Promise<void>--><!--Device-bundleManager-function disableDynamicIcon(bundleName: string): Promise<void>-End-->
 
@@ -85,7 +85,7 @@ To disable the dynamic icon for another user, you must request the ohos.permissi
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESS_DYNAMIC_ICON or (ohos.permission.ACCESS_DYNAMIC_ICON and ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS)
+**Required permissions:** [ohos.permission.ACCESS_DYNAMIC_ICON](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dynamic_icon) or ([ohos.permission.ACCESS_DYNAMIC_ICON](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dynamic_icon) and [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts))
 
 <!--Device-bundleManager-function disableDynamicIcon(bundleName: string, option?: BundleOptions): Promise<void>--><!--Device-bundleManager-function disableDynamicIcon(bundleName: string, option?: BundleOptions): Promise<void>-End-->
 

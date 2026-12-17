@@ -38,8 +38,8 @@ bundleName: string
 id: number
 ```
 
-资源ID，取值如下：  
-- 应用资源区间：[0x01000000, 0x06FFFFFF] 和 [0x08000000, 0xFFFFFFFF]，表示应用自身的资源ID。  
+资源ID，取值如下： 
+- 应用资源区间：[0x01000000, 0x06FFFFFF] 和 [0x08000000, 0xFFFFFFFF]，表示应用自身的资源ID。 
 - 系统资源区间：[0x07000000, 0x07FFFFFF]，表示系统预置的资源ID。
 
 **类型：** number
@@ -94,18 +94,18 @@ params?: collections.Array <string | number>
 type?: number
 ```
 
-资源类型，取值如下：  
-- 10001：color  
-- 10002：float  
-- 10003：string  
-- 10004：plural  
-- 10005：boolean  
-- 10006：intarray  
-- 10007：integer  
-- 10008：pattern  
-- 10009：strarray  
-- 20000：media  
-- 30000：rawfile  
+资源类型，取值如下： 
+- 10001：color 
+- 10002：float 
+- 10003：string 
+- 10004：plural 
+- 10005：boolean 
+- 10006：intarray 
+- 10007：integer 
+- 10008：pattern 
+- 10009：strarray 
+- 20000：media 
+- 30000：rawfile 
 - 40000：symbol
 
 **类型：** number

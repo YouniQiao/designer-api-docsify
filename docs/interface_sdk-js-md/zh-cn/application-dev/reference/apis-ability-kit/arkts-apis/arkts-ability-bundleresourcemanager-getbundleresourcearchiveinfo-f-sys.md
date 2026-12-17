@@ -16,7 +16,7 @@ function getBundleResourceArchiveInfo(filePath: string, resourceFlags?: number):
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.GET_BUNDLE_RESOURCES
+**需要权限：** [ohos.permission.GET_BUNDLE_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_bundle_resources)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -34,7 +34,7 @@ getTemplateStatus(): Promise<TemplateStatus[]>
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.USE_USER_IDM
+**需要权限：** [ohos.permission.USE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_idm)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -66,7 +66,7 @@ offAvailableDeviceChange(callback?: AvailableDeviceStatusCallback): void
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.USE_USER_IDM
+**需要权限：** [ohos.permission.USE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_idm)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -98,7 +98,7 @@ offContinuousAuthChange(callback?: ContinuousAuthStatusCallback): void
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.USE_USER_IDM
+**需要权限：** [ohos.permission.USE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_idm)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -130,7 +130,7 @@ offTemplateChange(callback?: TemplateStatusCallback): void
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.USE_USER_IDM
+**需要权限：** [ohos.permission.USE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_idm)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -164,7 +164,7 @@ onAvailableDeviceChange(callback: AvailableDeviceStatusCallback): void
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.USE_USER_IDM
+**需要权限：** [ohos.permission.USE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_idm)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -198,7 +198,7 @@ onContinuousAuthChange(param: ContinuousAuthParam, callback: ContinuousAuthStatu
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.USE_USER_IDM
+**需要权限：** [ohos.permission.USE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_idm)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -234,7 +234,7 @@ onTemplateChange(callback: TemplateStatusCallback): void
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.USE_USER_IDM
+**需要权限：** [ohos.permission.USE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_idm)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

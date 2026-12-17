@@ -86,8 +86,8 @@ readonly entityId: string
 readonly isQueryable?: boolean
 ```
 
-表示[@InsightIntentEntity](arkts-ability-app-ability-insightintentdecorator-insightintententity-d.md#insightintententity)装饰器修饰的意图实体类是否支持查询，只有继承自[insightIntent.AppIntentEntity](arkts-ability-insightintent-appintententity-c.md)类的意图实体支持查询。  
-- true：支持查询。  
+表示[@InsightIntentEntity](arkts-ability-app-ability-insightintentdecorator-insightintententity-d.md#insightintententity)装饰器修饰的意图实体类是否支持查询，只有继承自[insightIntent.AppIntentEntity](arkts-ability-insightintent-appintententity-c.md)类的意图实体支持查询。 
+- true：支持查询。 
 - false：不支持查询。
 
 **类型：** boolean

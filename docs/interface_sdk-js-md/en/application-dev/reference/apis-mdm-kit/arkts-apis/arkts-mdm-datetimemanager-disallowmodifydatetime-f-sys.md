@@ -20,7 +20,7 @@ Disallows the device to modify the system time. This API uses an asynchronous ca
 
 **Substitutes:** [setDisallowedPolicy](arkts-mdm-restrictions-setdisallowedpolicy-f.md#setdisallowedpolicy-2)(admin: Want, feature: FeatureForDevice, disallow: boolean)
 
-**Required permissions:** ohos.permission.ENTERPRISE_SET_DATETIME
+**Required permissions:** [ohos.permission.ENTERPRISE_SET_DATETIME](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_datetime)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -46,7 +46,7 @@ Disallows the device to modify the system time. This API uses an asynchronous ca
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-permission-denied) | The administrator application does not have permission to manage the device. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -87,7 +87,7 @@ Disallows the device to modify the system time. This API uses a promise to retur
 
 **Substitutes:** [setDisallowedPolicy](arkts-mdm-restrictions-setdisallowedpolicy-f.md#setdisallowedpolicy-2)(admin: Want, feature: FeatureForDevice, disallow: boolean)
 
-**Required permissions:** ohos.permission.ENTERPRISE_SET_DATETIME
+**Required permissions:** [ohos.permission.ENTERPRISE_SET_DATETIME](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_datetime)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -118,7 +118,7 @@ Disallows the device to modify the system time. This API uses a promise to retur
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-permission-denied) | The administrator application does not have permission to manage the device. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**

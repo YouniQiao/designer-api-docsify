@@ -16,7 +16,7 @@ Callback used to clear the cloud data locally. This API uses a promise to return
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 <!--Device-cloudSyncManager-function clean(accountId: string, appActions: Record<string, Action>): Promise<void>--><!--Device-cloudSyncManager-function clean(accountId: string, appActions: Record<string, Action>): Promise<void>-End-->
 
@@ -76,7 +76,7 @@ Callback used to clear the cloud data locally. This API uses an asynchronous cal
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 <!--Device-cloudSyncManager-function clean(accountId: string, appActions: Record<string, Action>, callback: AsyncCallback<void>): void--><!--Device-cloudSyncManager-function clean(accountId: string, appActions: Record<string, Action>, callback: AsyncCallback<void>): void-End-->
 

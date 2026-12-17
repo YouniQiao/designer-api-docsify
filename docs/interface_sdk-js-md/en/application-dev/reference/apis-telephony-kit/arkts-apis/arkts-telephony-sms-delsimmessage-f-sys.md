@@ -16,7 +16,7 @@ Deletes a message from the SIM card. If the specified **msgIndex** is invalid, a
 
 **Since:** 7
 
-**Required permissions:** ohos.permission.RECEIVE_SMS and ohos.permission.SEND_MESSAGES
+**Required permissions:** [ohos.permission.RECEIVE_SMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_sms) and [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 <!--Device-sms-function delSimMessage(slotId: int, msgIndex: int, callback: AsyncCallback<void>): void--><!--Device-sms-function delSimMessage(slotId: int, msgIndex: int, callback: AsyncCallback<void>): void-End-->
 
@@ -71,7 +71,7 @@ Deletes a message from the SIM card. If the specified **msgIndex** is invalid, a
 
 **Since:** 7
 
-**Required permissions:** ohos.permission.RECEIVE_SMS and ohos.permission.SEND_MESSAGES
+**Required permissions:** [ohos.permission.RECEIVE_SMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_sms) and [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 <!--Device-sms-function delSimMessage(slotId: int, msgIndex: int): Promise<void>--><!--Device-sms-function delSimMessage(slotId: int, msgIndex: int): Promise<void>-End-->
 

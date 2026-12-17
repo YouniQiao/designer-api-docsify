@@ -28,6 +28,13 @@ Attribute value callback function.
 
 **Type:** (name: string, value: string) =&gt; boolean
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| name | string | Yes |  |
+| value | string | Yes |  |
+
 **Since:** 8
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
@@ -100,6 +107,13 @@ Tag value callback function.
 
 **Type:** (name: string, value: string) =&gt; boolean
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| name | string | Yes |  |
+| value | string | Yes |  |
+
 **Since:** 8
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
@@ -117,6 +131,13 @@ tokenValueCallbackFunction?: (eventType: EventType, value: ParseInfo) => boolean
 Token value callback function.
 
 **Type:** (eventType: EventType, value: ParseInfo) =&gt; boolean
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| eventType | [EventType](arkts-arkts-xml-eventtype-e.md) | Yes |  |
+| value | [ParseInfo](arkts-arkts-xml-parseinfo-i.md) | Yes |  |
 
 **Since:** 8
 

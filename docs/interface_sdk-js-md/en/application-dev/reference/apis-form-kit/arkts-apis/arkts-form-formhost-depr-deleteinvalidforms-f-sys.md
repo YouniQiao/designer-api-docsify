@@ -20,7 +20,7 @@ Deletes invalid widgets from the list. This API uses an asynchronous callback to
 
 **Substitutes:** [deleteInvalidForms](arkts-form-formhost-deleteinvalidforms-f-sys.md)
 
-**Required permissions:** ohos.permission.REQUIRE_FORM
+**Required permissions:** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function deleteInvalidForms(formIds: Array<string>, callback: AsyncCallback<number>): void--><!--Device-formHost-function deleteInvalidForms(formIds: Array<string>, callback: AsyncCallback<number>): void-End-->
 
@@ -68,7 +68,7 @@ Deletes invalid widgets from the list. This API uses a promise to return the res
 
 **Substitutes:** [deleteInvalidForms](arkts-form-formhost-deleteinvalidforms-f-sys.md)
 
-**Required permissions:** ohos.permission.REQUIRE_FORM
+**Required permissions:** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function deleteInvalidForms(formIds: Array<string>): Promise<number>--><!--Device-formHost-function deleteInvalidForms(formIds: Array<string>): Promise<number>-End-->
 

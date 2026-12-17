@@ -16,7 +16,7 @@ Unsubscribes from traffic change events. This API uses an asynchronous callback 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.GET_NETWORK_STATS
+**Required permissions:** [ohos.permission.GET_NETWORK_STATS](../../../security/AccessToken/restricted-permissions.md#ohospermissionget_network_stats)
 
 <!--Device-statistics-function off(type: 'netStatsChange', callback?: Callback<NetStatsChangeInfo>): void--><!--Device-statistics-function off(type: 'netStatsChange', callback?: Callback<NetStatsChangeInfo>): void-End-->
 

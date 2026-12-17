@@ -20,7 +20,7 @@ badgeFlag?: boolean
 
 Whether to display the badge. The default value is **true**.
 
-- **true**: Display the badge.  
+- **true**: Display the badge. 
 - **false**: Do not display the badge.
 
 **Type:** boolean
@@ -39,7 +39,7 @@ bypassDnd?: boolean
 
 Whether to bypass [Do Not Disturb mode](../../../notification/notification-glossary.md#do-not-disturb-mode) in the system. The default value is **false**.
 
-- **true**: bypasses Do Not Disturb mode, and notifications are still reminded in Do Not Disturb mode.  
+- **true**: bypasses Do Not Disturb mode, and notifications are still reminded in Do Not Disturb mode. 
 - **false**: does not bypass Do Not Disturb mode, and notifications are not reminded in Do Not Disturb mode.
 
 **Type:** boolean
@@ -74,7 +74,7 @@ readonly enabled?: boolean
 
 Whether to allow publishing notifications of this [notification slot](../../../notification/notification-glossary.md#notification-slot) type.
 
-- **true**: publishing notifications is allowed.  
+- **true**: publishing notifications is allowed. 
 - **false**: publishing notifications is prohibited.
 
 **Type:** boolean
@@ -109,7 +109,7 @@ lightEnabled?: boolean
 
 Whether to enable the light. The default value is **false**.
 
-- **true**: yes.  
+- **true**: yes. 
 - **false**: no.
 
 **Type:** boolean
@@ -192,7 +192,7 @@ vibrationEnabled?: boolean
 
 Whether to enable vibration. The default value is **false**.
 
-- **true**: yes.  
+- **true**: yes. 
 - **false**: no.
 
 **Type:** boolean

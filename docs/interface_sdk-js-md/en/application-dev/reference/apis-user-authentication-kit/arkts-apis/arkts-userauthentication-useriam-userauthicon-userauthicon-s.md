@@ -8,8 +8,8 @@ The **userAuthIcon** module is a UI component module of the OpenHarmony user ide
 
 This module applies to the following scenarios:
 
-- Quickly integrating the face or fingerprint authentication entry into the application UI.  
-- Displaying biometric authentication icons in a unified style.  
+- Quickly integrating the face or fingerprint authentication entry into the application UI. 
+- Displaying biometric authentication icons in a unified style. 
 - Tapping the icon to trigger the system-level authentication process.
 
 **Since:** 12
@@ -95,6 +95,12 @@ Result callback. This callback is triggered after a user completes authenticatio
 Note:The application must request the **ohos.permission.ACCESS_BIOMETRIC** permission. Otherwise, it will only display the icon and cannot start the authentication component.
 
 **Type:** (result: userAuth.UserAuthResult) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| result | [userAuth.UserAuthResult](arkts-userauthentication-userauth-userauthresult-i.md) | Yes | Authentication result information. |
 
 **Since:** 12
 

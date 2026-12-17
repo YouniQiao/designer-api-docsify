@@ -24,7 +24,7 @@ import { inputMethodEngine } from '@kit.IMEKit';
 getContent(): string
 ```
 
-Obtains the content of the span. <br> <br>  
+Obtains the content of the span. <br> <br> 
 > **NOTE:** <br> <br>
 > If the span type is image, the content is the tag information carried when the image is inserted into the ArkUI rich text component.
 

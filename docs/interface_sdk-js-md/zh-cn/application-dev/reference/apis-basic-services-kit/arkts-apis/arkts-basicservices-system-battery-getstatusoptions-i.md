@@ -50,6 +50,13 @@ fail?: (data: string, code: number) => void
 
 **类型：** (data: string, code: number) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | string | 是 |  |
+| code | number | 是 |  |
+
 **起始版本：** 3
 
 **废弃版本：** 6
@@ -69,6 +76,12 @@ success?: (data: BatteryResponse) => void
 接口调用成功的回调函数，data为[BatteryResponse](arkts-basicservices-system-battery-batteryresponse-i.md)类型的返回值。
 
 **类型：** (data: BatteryResponse) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [BatteryResponse](arkts-basicservices-system-battery-batteryresponse-i.md) | 是 |  |
 
 **起始版本：** 3
 

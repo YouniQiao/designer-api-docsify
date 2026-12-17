@@ -28,7 +28,7 @@ activateOsAccount(localId: number, callback: AsyncCallback<void>): void
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS_EXTENSION
+**需要权限：** [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS_EXTENSION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninteract_across_local_accounts_extension)
 
 <!--Device-AccountManager-activateOsAccount(localId: int, callback: AsyncCallback<void>): void--><!--Device-AccountManager-activateOsAccount(localId: int, callback: AsyncCallback<void>): void-End-->
 
@@ -93,7 +93,7 @@ activateOsAccount(localId: number): Promise<void>
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS_EXTENSION
+**需要权限：** [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS_EXTENSION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninteract_across_local_accounts_extension)
 
 <!--Device-AccountManager-activateOsAccount(localId: int): Promise<void>--><!--Device-AccountManager-activateOsAccount(localId: int): Promise<void>-End-->
 
@@ -161,7 +161,7 @@ activateOsAccount(localId: number, displayId: number): Promise<void>
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS_EXTENSION
+**需要权限：** [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS_EXTENSION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninteract_across_local_accounts_extension)
 
 <!--Device-AccountManager-activateOsAccount(localId: int, displayId: long): Promise<void>--><!--Device-AccountManager-activateOsAccount(localId: int, displayId: long): Promise<void>-End-->
 
@@ -232,7 +232,7 @@ bindDomainAccount(localId: number, domainAccountInfo: DomainAccountInfo): Promis
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-bindDomainAccount(localId: int, domainAccountInfo: DomainAccountInfo): Promise<void>--><!--Device-AccountManager-bindDomainAccount(localId: int, domainAccountInfo: DomainAccountInfo): Promise<void>-End-->
 
@@ -302,7 +302,7 @@ createOsAccount(localName: string, type: OsAccountType, callback: AsyncCallback<
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-createOsAccount(localName: string, type: OsAccountType, callback: AsyncCallback<OsAccountInfo>): void--><!--Device-AccountManager-createOsAccount(localName: string, type: OsAccountType, callback: AsyncCallback<OsAccountInfo>): void-End-->
 
@@ -324,7 +324,7 @@ createOsAccount(localName: string, type: OsAccountType, callback: AsyncCallback<
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not system application. |
-| [204](../../errorcode-universal.md#204-用户访问控制策略拦截访问被拒绝) | Access denied due to user access control policy. Possible causes:         1. The operation is restricted by the OS-account constraint.         2. The required privilege for the operation has not been granted.<br>**适用版本：** 24+ |
+| [204](../../errorcode-universal.md#204-用户访问控制策略拦截访问被拒绝) | Access denied due to user access control policy. Possible causes:  1. The operation is restricted by the OS-account constraint.  2. The required privilege for the operation has not been granted.<br>**适用版本：** 24+ |
 | [12300001](../errorcode-account.md#12300001-系统服务异常) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-无效参数) | Invalid localName or type. |
 | [12300004](../errorcode-account.md#12300004-账号已存在) | Local name already exists.<br>**适用版本：** 12+ |
@@ -367,7 +367,7 @@ createOsAccount(localName: string, type: OsAccountType, options?: CreateOsAccoun
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-createOsAccount(localName: string, type: OsAccountType, options?: CreateOsAccountOptions): Promise<OsAccountInfo>--><!--Device-AccountManager-createOsAccount(localName: string, type: OsAccountType, options?: CreateOsAccountOptions): Promise<OsAccountInfo>-End-->
 
@@ -395,7 +395,7 @@ createOsAccount(localName: string, type: OsAccountType, options?: CreateOsAccoun
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not system application. |
-| [204](../../errorcode-universal.md#204-用户访问控制策略拦截访问被拒绝) | Access denied due to user access control policy. Possible causes:         1. The operation is restricted by the OS-account constraint.         2. The required privilege for the operation has not been granted.<br>**适用版本：** 24+ |
+| [204](../../errorcode-universal.md#204-用户访问控制策略拦截访问被拒绝) | Access denied due to user access control policy. Possible causes:  1. The operation is restricted by the OS-account constraint.  2. The required privilege for the operation has not been granted.<br>**适用版本：** 24+ |
 | [12300001](../errorcode-account.md#12300001-系统服务异常) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-无效参数) | Invalid localName, type or options. |
 | [12300004](../errorcode-account.md#12300004-账号已存在) | Local name already exists.<br>**适用版本：** 12+ |
@@ -447,7 +447,7 @@ createOsAccountForDomain(
 
 **起始版本：** 8
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-createOsAccountForDomain(      type: OsAccountType,      domainInfo: DomainAccountInfo,      callback: AsyncCallback<OsAccountInfo>    ): void--><!--Device-AccountManager-createOsAccountForDomain(      type: OsAccountType,      domainInfo: DomainAccountInfo,      callback: AsyncCallback<OsAccountInfo>    ): void-End-->
 
@@ -469,7 +469,7 @@ createOsAccountForDomain(
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not system application. |
-| [204](../../errorcode-universal.md#204-用户访问控制策略拦截访问被拒绝) | Access denied due to user access control policy. Possible causes:         1. The operation is restricted by the OS-account constraint.         2. The required privilege for the operation has not been granted.<br>**适用版本：** 24+ |
+| [204](../../errorcode-universal.md#204-用户访问控制策略拦截访问被拒绝) | Access denied due to user access control policy. Possible causes:  1. The operation is restricted by the OS-account constraint.  2. The required privilege for the operation has not been granted.<br>**适用版本：** 24+ |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported.<br>**适用版本：** 12+ |
 | [12300001](../errorcode-account.md#12300001-系统服务异常) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-无效参数) | Invalid type or domainInfo. |
@@ -515,7 +515,7 @@ createOsAccountForDomain(type: OsAccountType, domainInfo: DomainAccountInfo, opt
 
 **起始版本：** 8
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-createOsAccountForDomain(type: OsAccountType, domainInfo: DomainAccountInfo, options?: CreateOsAccountForDomainOptions): Promise<OsAccountInfo>--><!--Device-AccountManager-createOsAccountForDomain(type: OsAccountType, domainInfo: DomainAccountInfo, options?: CreateOsAccountForDomainOptions): Promise<OsAccountInfo>-End-->
 
@@ -543,7 +543,7 @@ createOsAccountForDomain(type: OsAccountType, domainInfo: DomainAccountInfo, opt
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not system application. |
-| [204](../../errorcode-universal.md#204-用户访问控制策略拦截访问被拒绝) | Access denied due to user access control policy. Possible causes:         1. The operation is restricted by the OS-account constraint.         2. The required privilege for the operation has not been granted.<br>**适用版本：** 24+ |
+| [204](../../errorcode-universal.md#204-用户访问控制策略拦截访问被拒绝) | Access denied due to user access control policy. Possible causes:  1. The operation is restricted by the OS-account constraint.  2. The required privilege for the operation has not been granted.<br>**适用版本：** 24+ |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported.<br>**适用版本：** 12+ |
 | [12300001](../errorcode-account.md#12300001-系统服务异常) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-无效参数) | Invalid type, domainInfo or options. |
@@ -592,7 +592,7 @@ deactivateOsAccount(localId: number): Promise<void>
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS_EXTENSION
+**需要权限：** [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS_EXTENSION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninteract_across_local_accounts_extension)
 
 <!--Device-AccountManager-deactivateOsAccount(localId: int): Promise<void>--><!--Device-AccountManager-deactivateOsAccount(localId: int): Promise<void>-End-->
 
@@ -829,7 +829,7 @@ getEnabledOsAccountConstraints(localId: number): Promise<Array<string>>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS or ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts) or [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
 
 <!--Device-AccountManager-getEnabledOsAccountConstraints(localId: int): Promise<Array<string>>--><!--Device-AccountManager-getEnabledOsAccountConstraints(localId: int): Promise<Array<string>>-End-->
 
@@ -893,7 +893,7 @@ getForegroundOsAccountDisplayId(localId: number): Promise<number>
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
 
 <!--Device-AccountManager-getForegroundOsAccountDisplayId(localId: int): Promise<long>--><!--Device-AccountManager-getForegroundOsAccountDisplayId(localId: int): Promise<long>-End-->
 
@@ -954,7 +954,7 @@ getForegroundOsAccountLocalId(displayId: number): Promise<number>
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
 
 <!--Device-AccountManager-getForegroundOsAccountLocalId(displayId: long): Promise<int>--><!--Device-AccountManager-getForegroundOsAccountLocalId(displayId: long): Promise<int>-End-->
 
@@ -1015,7 +1015,7 @@ getOsAccountConstraintSourceTypes(localId: number, constraint: string, callback:
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-getOsAccountConstraintSourceTypes(localId: int, constraint: string, callback: AsyncCallback<Array<ConstraintSourceTypeInfo>>): void--><!--Device-AccountManager-getOsAccountConstraintSourceTypes(localId: int, constraint: string, callback: AsyncCallback<Array<ConstraintSourceTypeInfo>>): void-End-->
 
@@ -1076,7 +1076,7 @@ getOsAccountConstraintSourceTypes(localId: number, constraint: string): Promise<
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-getOsAccountConstraintSourceTypes(localId: int, constraint: string): Promise<Array<ConstraintSourceTypeInfo>>--><!--Device-AccountManager-getOsAccountConstraintSourceTypes(localId: int, constraint: string): Promise<Array<ConstraintSourceTypeInfo>>-End-->
 
@@ -1140,7 +1140,7 @@ getOsAccountProfilePhoto(localId: number, callback: AsyncCallback<string>): void
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-getOsAccountProfilePhoto(localId: int, callback: AsyncCallback<string>): void--><!--Device-AccountManager-getOsAccountProfilePhoto(localId: int, callback: AsyncCallback<string>): void-End-->
 
@@ -1202,7 +1202,7 @@ getOsAccountProfilePhoto(localId: number): Promise<string>
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-getOsAccountProfilePhoto(localId: int): Promise<string>--><!--Device-AccountManager-getOsAccountProfilePhoto(localId: int): Promise<string>-End-->
 
@@ -1267,7 +1267,7 @@ getOsAccountType(localId: number): Promise<OsAccountType>
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS or ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts) or [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
 
 <!--Device-AccountManager-getOsAccountType(localId: int): Promise<OsAccountType>--><!--Device-AccountManager-getOsAccountType(localId: int): Promise<OsAccountType>-End-->
 
@@ -1329,7 +1329,7 @@ isMainOsAccount(callback: AsyncCallback<boolean>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-isMainOsAccount(callback: AsyncCallback<boolean>): void--><!--Device-AccountManager-isMainOsAccount(callback: AsyncCallback<boolean>): void-End-->
 
@@ -1385,7 +1385,7 @@ isMainOsAccount(): Promise<boolean>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-isMainOsAccount(): Promise<boolean>--><!--Device-AccountManager-isMainOsAccount(): Promise<boolean>-End-->
 
@@ -1438,7 +1438,7 @@ isOsAccountActivated(localId: number): Promise<boolean>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS or ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts) or [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
 
 <!--Device-AccountManager-isOsAccountActivated(localId: int): Promise<boolean>--><!--Device-AccountManager-isOsAccountActivated(localId: int): Promise<boolean>-End-->
 
@@ -1502,7 +1502,7 @@ isOsAccountConstraintEnabled(localId: number, constraint: string): Promise<boole
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS or ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts) or [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
 
 <!--Device-AccountManager-isOsAccountConstraintEnabled(localId: int, constraint: string): Promise<boolean>--><!--Device-AccountManager-isOsAccountConstraintEnabled(localId: int, constraint: string): Promise<boolean>-End-->
 
@@ -1568,7 +1568,7 @@ isOsAccountUnlocked(localId: number): Promise<boolean>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS or ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts) or [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
 
 <!--Device-AccountManager-isOsAccountUnlocked(localId: int): Promise<boolean>--><!--Device-AccountManager-isOsAccountUnlocked(localId: int): Promise<boolean>-End-->
 
@@ -1630,7 +1630,7 @@ off(type: 'activate' | 'activating', name: string, callback?: Callback<number>):
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS_EXTENSION
+**需要权限：** [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS_EXTENSION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninteract_across_local_accounts_extension)
 
 <!--Device-AccountManager-off(type: 'activate' | 'activating', name: string, callback?: Callback<int>): void--><!--Device-AccountManager-off(type: 'activate' | 'activating', name: string, callback?: Callback<int>): void-End-->
 
@@ -1689,8 +1689,8 @@ off(type: 'switching', callback?: Callback<OsAccountSwitchEventData>): void
 **起始版本：** 12
 
 **需要权限：** 
-- API版本23+：ohos.permission.MANAGE_LOCAL_ACCOUNTS or ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
-- API版本12-22：ohos.permission.MANAGE_LOCAL_ACCOUNTS
+- API版本23+：[ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts) or [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
+- API版本12-22：[ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-off(type: 'switching', callback?: Callback<OsAccountSwitchEventData>): void--><!--Device-AccountManager-off(type: 'switching', callback?: Callback<OsAccountSwitchEventData>): void-End-->
 
@@ -1742,8 +1742,8 @@ off(type: 'switched', callback?: Callback<OsAccountSwitchEventData>): void
 **起始版本：** 12
 
 **需要权限：** 
-- API版本23+：ohos.permission.MANAGE_LOCAL_ACCOUNTS or ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
-- API版本12-22：ohos.permission.MANAGE_LOCAL_ACCOUNTS
+- API版本23+：[ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts) or [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
+- API版本12-22：[ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-off(type: 'switched', callback?: Callback<OsAccountSwitchEventData>): void--><!--Device-AccountManager-off(type: 'switched', callback?: Callback<OsAccountSwitchEventData>): void-End-->
 
@@ -1852,7 +1852,7 @@ on(type: 'activate' | 'activating', name: string, callback: Callback<number>): v
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS_EXTENSION
+**需要权限：** [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS_EXTENSION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninteract_across_local_accounts_extension)
 
 <!--Device-AccountManager-on(type: 'activate' | 'activating', name: string, callback: Callback<int>): void--><!--Device-AccountManager-on(type: 'activate' | 'activating', name: string, callback: Callback<int>): void-End-->
 
@@ -1911,8 +1911,8 @@ on(type: 'switching', callback: Callback<OsAccountSwitchEventData>): void
 **起始版本：** 12
 
 **需要权限：** 
-- API版本23+：ohos.permission.MANAGE_LOCAL_ACCOUNTS or ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
-- API版本12-22：ohos.permission.MANAGE_LOCAL_ACCOUNTS
+- API版本23+：[ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts) or [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
+- API版本12-22：[ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-on(type: 'switching', callback: Callback<OsAccountSwitchEventData>): void--><!--Device-AccountManager-on(type: 'switching', callback: Callback<OsAccountSwitchEventData>): void-End-->
 
@@ -1969,8 +1969,8 @@ on(type: 'switched', callback: Callback<OsAccountSwitchEventData>): void
 **起始版本：** 12
 
 **需要权限：** 
-- API版本23+：ohos.permission.MANAGE_LOCAL_ACCOUNTS or ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
-- API版本12-22：ohos.permission.MANAGE_LOCAL_ACCOUNTS
+- API版本23+：[ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts) or [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
+- API版本12-22：[ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-on(type: 'switched', callback: Callback<OsAccountSwitchEventData>): void--><!--Device-AccountManager-on(type: 'switched', callback: Callback<OsAccountSwitchEventData>): void-End-->
 
@@ -2079,7 +2079,7 @@ queryAllCreatedOsAccounts(callback: AsyncCallback<Array<OsAccountInfo>>): void
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-queryAllCreatedOsAccounts(callback: AsyncCallback<Array<OsAccountInfo>>): void--><!--Device-AccountManager-queryAllCreatedOsAccounts(callback: AsyncCallback<Array<OsAccountInfo>>): void-End-->
 
@@ -2135,7 +2135,7 @@ queryAllCreatedOsAccounts(): Promise<Array<OsAccountInfo>>
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-queryAllCreatedOsAccounts(): Promise<Array<OsAccountInfo>>--><!--Device-AccountManager-queryAllCreatedOsAccounts(): Promise<Array<OsAccountInfo>>-End-->
 
@@ -2341,7 +2341,7 @@ queryOsAccount(): Promise<OsAccountInfo>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS or ohos.permission.GET_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts) or [ohos.permission.GET_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_local_accounts)
 
 <!--Device-AccountManager-queryOsAccount(): Promise<OsAccountInfo>--><!--Device-AccountManager-queryOsAccount(): Promise<OsAccountInfo>-End-->
 
@@ -2394,7 +2394,7 @@ queryOsAccountById(localId: number, callback: AsyncCallback<OsAccountInfo>): voi
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS or ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS_EXTENSION
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts) or [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS_EXTENSION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninteract_across_local_accounts_extension)
 
 <!--Device-AccountManager-queryOsAccountById(localId: int, callback: AsyncCallback<OsAccountInfo>): void--><!--Device-AccountManager-queryOsAccountById(localId: int, callback: AsyncCallback<OsAccountInfo>): void-End-->
 
@@ -2456,7 +2456,7 @@ queryOsAccountById(localId: number): Promise<OsAccountInfo>
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS or ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS_EXTENSION
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts) or [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS_EXTENSION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninteract_across_local_accounts_extension)
 
 <!--Device-AccountManager-queryOsAccountById(localId: int): Promise<OsAccountInfo>--><!--Device-AccountManager-queryOsAccountById(localId: int): Promise<OsAccountInfo>-End-->
 
@@ -2521,7 +2521,7 @@ removeOsAccount(localId: number, callback: AsyncCallback<void>): void
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-removeOsAccount(localId: int, callback: AsyncCallback<void>): void--><!--Device-AccountManager-removeOsAccount(localId: int, callback: AsyncCallback<void>): void-End-->
 
@@ -2542,7 +2542,7 @@ removeOsAccount(localId: number, callback: AsyncCallback<void>): void
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not system application. |
-| [204](../../errorcode-universal.md#204-用户访问控制策略拦截访问被拒绝) | Access denied due to user access control policy. Possible causes:         1. The operation is restricted by the OS-account constraint.         2. The required privilege for the operation has not been granted.<br>**适用版本：** 24+ |
+| [204](../../errorcode-universal.md#204-用户访问控制策略拦截访问被拒绝) | Access denied due to user access control policy. Possible causes:  1. The operation is restricted by the OS-account constraint.  2. The required privilege for the operation has not been granted.<br>**适用版本：** 24+ |
 | [12300001](../errorcode-account.md#12300001-系统服务异常) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-无效参数) | Invalid localId. |
 | [12300003](../errorcode-account.md#12300003-账号不存在) | Account not found. |
@@ -2586,7 +2586,7 @@ removeOsAccount(localId: number): Promise<void>
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-removeOsAccount(localId: int): Promise<void>--><!--Device-AccountManager-removeOsAccount(localId: int): Promise<void>-End-->
 
@@ -2612,7 +2612,7 @@ removeOsAccount(localId: number): Promise<void>
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not system application. |
-| [204](../../errorcode-universal.md#204-用户访问控制策略拦截访问被拒绝) | Access denied due to user access control policy. Possible causes:         1. The operation is restricted by the OS-account constraint.         2. The required privilege for the operation has not been granted.<br>**适用版本：** 24+ |
+| [204](../../errorcode-universal.md#204-用户访问控制策略拦截访问被拒绝) | Access denied due to user access control policy. Possible causes:  1. The operation is restricted by the OS-account constraint.  2. The required privilege for the operation has not been granted.<br>**适用版本：** 24+ |
 | [12300001](../errorcode-account.md#12300001-系统服务异常) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-无效参数) | Invalid localId. |
 | [12300003](../errorcode-account.md#12300003-账号不存在) | Account not found. |
@@ -2654,7 +2654,7 @@ removeOsAccount(localId: number, options: RemoveOsAccountOptions): Promise<void>
 
 **起始版本：** 24
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-removeOsAccount(localId: int, options: RemoveOsAccountOptions): Promise<void>--><!--Device-AccountManager-removeOsAccount(localId: int, options: RemoveOsAccountOptions): Promise<void>-End-->
 
@@ -2681,7 +2681,7 @@ removeOsAccount(localId: number, options: RemoveOsAccountOptions): Promise<void>
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not system application. |
-| [204](../../errorcode-universal.md#204-用户访问控制策略拦截访问被拒绝) | Access denied due to user access control policy. Possible causes:         1. The operation is restricted by the OS-account constraint.         2. The required privilege for the operation has not been granted. |
+| [204](../../errorcode-universal.md#204-用户访问控制策略拦截访问被拒绝) | Access denied due to user access control policy. Possible causes:  1. The operation is restricted by the OS-account constraint.  2. The required privilege for the operation has not been granted. |
 | [12300001](../errorcode-account.md#12300001-系统服务异常) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-无效参数) | Invalid localId or options. |
 | [12300003](../errorcode-account.md#12300003-账号不存在) | Account not found. |
@@ -2727,7 +2727,7 @@ setOsAccountConstraints(localId: number, constraints: Array<string>, enable: boo
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-setOsAccountConstraints(localId: int, constraints: Array<string>, enable: boolean, callback: AsyncCallback<void>): void--><!--Device-AccountManager-setOsAccountConstraints(localId: int, constraints: Array<string>, enable: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -2793,7 +2793,7 @@ setOsAccountConstraints(localId: number, constraints: Array<string>, enable: boo
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-setOsAccountConstraints(localId: int, constraints: Array<string>, enable: boolean): Promise<void>--><!--Device-AccountManager-setOsAccountConstraints(localId: int, constraints: Array<string>, enable: boolean): Promise<void>-End-->
 
@@ -2861,7 +2861,7 @@ setOsAccountName(localId: number, localName: string, callback: AsyncCallback<voi
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-setOsAccountName(localId: int, localName: string, callback: AsyncCallback<void>): void--><!--Device-AccountManager-setOsAccountName(localId: int, localName: string, callback: AsyncCallback<void>): void-End-->
 
@@ -2926,7 +2926,7 @@ setOsAccountName(localId: number, localName: string): Promise<void>
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-setOsAccountName(localId: int, localName: string): Promise<void>--><!--Device-AccountManager-setOsAccountName(localId: int, localName: string): Promise<void>-End-->
 
@@ -2994,7 +2994,7 @@ setOsAccountProfilePhoto(localId: number, photo: string, callback: AsyncCallback
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-setOsAccountProfilePhoto(localId: int, photo: string, callback: AsyncCallback<void>): void--><!--Device-AccountManager-setOsAccountProfilePhoto(localId: int, photo: string, callback: AsyncCallback<void>): void-End-->
 
@@ -3062,7 +3062,7 @@ setOsAccountProfilePhoto(localId: number, photo: string): Promise<void>
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-setOsAccountProfilePhoto(localId: int, photo: string): Promise<void>--><!--Device-AccountManager-setOsAccountProfilePhoto(localId: int, photo: string): Promise<void>-End-->
 
@@ -3133,7 +3133,7 @@ setOsAccountType(localId: number, type: OsAccountType, options?: SetOsAccountTyp
 
 **起始版本：** 24
 
-**需要权限：** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-AccountManager-setOsAccountType(localId: int, type: OsAccountType, options?: SetOsAccountTypeOptions): Promise<void>--><!--Device-AccountManager-setOsAccountType(localId: int, type: OsAccountType, options?: SetOsAccountTypeOptions): Promise<void>-End-->
 
@@ -3161,7 +3161,7 @@ setOsAccountType(localId: number, type: OsAccountType, options?: SetOsAccountTyp
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not system application. |
-| [204](../../errorcode-universal.md#204-用户访问控制策略拦截访问被拒绝) | Access denied due to user access control policy. Possible causes:         1. The operation is restricted by the OS-account constraint.         2. The required privilege for the operation has not been granted. |
+| [204](../../errorcode-universal.md#204-用户访问控制策略拦截访问被拒绝) | Access denied due to user access control policy. Possible causes:  1. The operation is restricted by the OS-account constraint.  2. The required privilege for the operation has not been granted. |
 | [12300001](../errorcode-account.md#12300001-系统服务异常) | The system service works abnormally. |
 | [12300002](../errorcode-account.md#12300002-无效参数) | Invalid type or options. |
 | [12300003](../errorcode-account.md#12300003-账号不存在) | Account not found. |

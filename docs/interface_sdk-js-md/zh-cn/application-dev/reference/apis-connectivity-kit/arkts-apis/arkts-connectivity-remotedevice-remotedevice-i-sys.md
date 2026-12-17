@@ -28,7 +28,7 @@ cancelDevicePairing(): Promise<void>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+**需要权限：** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink) and [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -65,7 +65,7 @@ connect(): Promise<void>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+**需要权限：** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink) and [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -104,7 +104,7 @@ disableAutoConnect(): Promise<void>
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+**需要权限：** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink) and [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -141,7 +141,7 @@ disconnect(): Promise<void>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+**需要权限：** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink) and [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -184,7 +184,7 @@ enableAutoConnect(): Promise<void>
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+**需要权限：** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink) and [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -221,7 +221,7 @@ getDeviceAlias(): string
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+**需要权限：** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink) and [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -292,7 +292,7 @@ getRssiValue(): Promise<number>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_NEARLINK
+**需要权限：** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -329,7 +329,7 @@ removePairedDevice(): Promise<void>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+**需要权限：** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink) and [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -366,7 +366,7 @@ setConnectionInterval(interval: ConnectionInterval): void
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.MANAGE_NEARLINK
+**需要权限：** [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -403,7 +403,7 @@ setDeviceAlias(alias: string): void
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+**需要权限：** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink) and [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -441,7 +441,7 @@ setPairingConfirmation(accept: boolean): void
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+**需要权限：** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink) and [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -478,7 +478,7 @@ setPairingPasscode(passcode: string): Promise<void>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+**需要权限：** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink) and [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -522,7 +522,7 @@ startCrediblePairing(): Promise<void>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_NEARLINK and ohos.permission.MANAGE_NEARLINK
+**需要权限：** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink) and [ohos.permission.MANAGE_NEARLINK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_nearlink)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -16,7 +16,7 @@ function updateVpnAuthorizedState(bundleName: string): boolean
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.MANAGE_VPN
+**需要权限：** [ohos.permission.MANAGE_VPN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_vpn)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

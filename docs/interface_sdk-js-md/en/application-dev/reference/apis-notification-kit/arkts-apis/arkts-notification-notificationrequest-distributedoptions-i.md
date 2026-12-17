@@ -20,7 +20,7 @@ isDistributed?: boolean
 
 Whether cross-device notifications are supported. The default value is **true**.
 
-- **true**: cross-device notifications are supported.  
+- **true**: cross-device notifications are supported. 
 - **false**: cross-device notifications are not supported.
 
 **Type:** boolean

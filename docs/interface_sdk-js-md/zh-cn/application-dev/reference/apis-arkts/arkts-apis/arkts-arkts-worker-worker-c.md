@@ -285,6 +285,12 @@ onerror?: (err: ErrorEvent) => void
 
 **类型：** (err: ErrorEvent) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| err | [ErrorEvent](arkts-arkts-worker-errorevent-i.md) | 是 |  |
+
 **起始版本：** 7
 
 **废弃版本：** 9
@@ -304,6 +310,12 @@ onexit?: (code: number) => void
 回调函数。表示Worker销毁时被调用的事件处理程序，处理程序在宿主线程中执行。其中回调函数中code类型为number，异常退出为1，正常退出为0。默认值为undefined。
 
 **类型：** (code: number) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| code | number | 是 |  |
 
 **起始版本：** 7
 
@@ -325,6 +337,12 @@ onmessage?: (event: MessageEvent) => void
 
 **类型：** (event: MessageEvent) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| event | [MessageEvent](arkts-arkts-worker-messageevent-i.md) | 是 |  |
+
 **起始版本：** 7
 
 **废弃版本：** 9
@@ -344,6 +362,12 @@ onmessageerror?: (event: MessageEvent) => void
 回调函数。表示当Worker对象接收到一条无法被序列化的消息时被调用的事件处理程序，处理程序在宿主线程中执行。其中回调函数中event类型为MessageEvent，表示收到的Worker消息数据。默认值为undefined。
 
 **类型：** (event: MessageEvent) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| event | [MessageEvent](arkts-arkts-worker-messageevent-i.md) | 是 |  |
 
 **起始版本：** 7
 

@@ -197,6 +197,13 @@ onmessage?: (this: DedicatedWorkerGlobalScope, ev: MessageEvent) => void
 
 **类型：** (this: DedicatedWorkerGlobalScope, ev: MessageEvent) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| this | [DedicatedWorkerGlobalScope](arkts-arkts-worker-dedicatedworkerglobalscope-i.md) | 是 |  |
+| ev | [MessageEvent](arkts-arkts-worker-messageevent-i.md) | 是 |  |
+
 **起始版本：** 7
 
 **废弃版本：** 9
@@ -216,6 +223,13 @@ onmessageerror?: (this: DedicatedWorkerGlobalScope, ev: MessageEvent) => void
 回调函数，表示当Worker对象接收到一条无法被反序列化的消息时被调用的事件处理程序，处理程序在Worker线程中执行。其中this指调用者对象本身DedicatedWorkerGlobalScope，ev类型为MessageEvent，表示收到的Worker消息数据。默认值为undefined。
 
 **类型：** (this: DedicatedWorkerGlobalScope, ev: MessageEvent) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| this | [DedicatedWorkerGlobalScope](arkts-arkts-worker-dedicatedworkerglobalscope-i.md) | 是 |  |
+| ev | [MessageEvent](arkts-arkts-worker-messageevent-i.md) | 是 |  |
 
 **起始版本：** 7
 

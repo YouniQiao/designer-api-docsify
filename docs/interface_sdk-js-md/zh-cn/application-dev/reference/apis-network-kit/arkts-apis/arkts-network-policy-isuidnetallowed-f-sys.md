@@ -16,7 +16,7 @@ function isUidNetAllowed(uid: number, isMetered: boolean, callback: AsyncCallbac
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_NET_STRATEGY
+**需要权限：** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function isUidNetAllowed(uid: int, isMetered: boolean, callback: AsyncCallback<boolean>): void--><!--Device-policy-function isUidNetAllowed(uid: int, isMetered: boolean, callback: AsyncCallback<boolean>): void-End-->
 
@@ -68,7 +68,7 @@ function isUidNetAllowed(uid: number, isMetered: boolean): Promise<boolean>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_NET_STRATEGY
+**需要权限：** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function isUidNetAllowed(uid: int, isMetered: boolean): Promise<boolean>--><!--Device-policy-function isUidNetAllowed(uid: int, isMetered: boolean): Promise<boolean>-End-->
 
@@ -129,7 +129,7 @@ function isUidNetAllowed(uid: number, iface: string, callback: AsyncCallback<boo
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_NET_STRATEGY
+**需要权限：** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function isUidNetAllowed(uid: int, iface: string, callback: AsyncCallback<boolean>): void--><!--Device-policy-function isUidNetAllowed(uid: int, iface: string, callback: AsyncCallback<boolean>): void-End-->
 
@@ -181,7 +181,7 @@ function isUidNetAllowed(uid: number, iface: string): Promise<boolean>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_NET_STRATEGY
+**需要权限：** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function isUidNetAllowed(uid: int, iface: string): Promise<boolean>--><!--Device-policy-function isUidNetAllowed(uid: int, iface: string): Promise<boolean>-End-->
 

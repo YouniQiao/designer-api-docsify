@@ -64,6 +64,12 @@ Callback invoked when the location of the list item changes, in vp, when it is s
 
 **Type:** (offset: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| offset | number | Yes |  |
+
 **Since:** 11
 
 **Model restriction:** This API can be used only in the stage model.

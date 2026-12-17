@@ -16,7 +16,7 @@ function sendNotice(noticeType: NoticeType, eventData: string): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.SUPPORT_USER_AUTH
+**需要权限：** [ohos.permission.SUPPORT_USER_AUTH](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionsupport_user_auth)
 
 <!--Device-userAuth-function sendNotice(noticeType: NoticeType, eventData: string): void--><!--Device-userAuth-function sendNotice(noticeType: NoticeType, eventData: string): void-End-->
 

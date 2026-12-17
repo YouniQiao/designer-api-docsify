@@ -6,7 +6,7 @@ export type NotificationLongTextContent = _NotificationLongTextContent
 
 长文本通知。
 
-**类型：** _NotificationLongTextContent
+**类型：** [_NotificationLongTextContent](../../apis-notification-kit/arkts-apis/arkts-notification-notification/notificationcontent.md)
 
 **起始版本：** 9
 

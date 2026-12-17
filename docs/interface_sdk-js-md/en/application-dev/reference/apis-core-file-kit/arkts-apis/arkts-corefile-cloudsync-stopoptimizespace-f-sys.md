@@ -16,7 +16,7 @@ Synchronously stops optimizing cloud resource space. This method is used with **
 
 **Since:** 17
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync)
 
 <!--Device-cloudSync-function stopOptimizeSpace(): void--><!--Device-cloudSync-function stopOptimizeSpace(): void-End-->
 

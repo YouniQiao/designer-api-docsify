@@ -16,7 +16,7 @@ function setImage(source: string | image.PixelMap, wallpaperType: WallpaperType,
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.SET_WALLPAPER
+**需要权限：** [ohos.permission.SET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_wallpaper)
 
 <!--Device-wallpaper-function setImage(source: string | image.PixelMap, wallpaperType: WallpaperType, callback: AsyncCallback<void>): void--><!--Device-wallpaper-function setImage(source: string | image.PixelMap, wallpaperType: WallpaperType, callback: AsyncCallback<void>): void-End-->
 
@@ -91,7 +91,7 @@ function setImage(source: string | image.PixelMap, wallpaperType: WallpaperType)
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.SET_WALLPAPER
+**需要权限：** [ohos.permission.SET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_wallpaper)
 
 <!--Device-wallpaper-function setImage(source: string | image.PixelMap, wallpaperType: WallpaperType): Promise<void>--><!--Device-wallpaper-function setImage(source: string | image.PixelMap, wallpaperType: WallpaperType): Promise<void>-End-->
 

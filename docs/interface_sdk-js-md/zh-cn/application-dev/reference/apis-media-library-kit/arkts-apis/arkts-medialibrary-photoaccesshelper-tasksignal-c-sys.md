@@ -30,7 +30,7 @@ cancel(): void
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

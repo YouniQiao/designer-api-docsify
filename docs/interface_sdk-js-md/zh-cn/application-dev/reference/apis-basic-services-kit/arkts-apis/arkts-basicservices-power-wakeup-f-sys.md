@@ -17,7 +17,7 @@ function wakeup(detail: string): void
 **起始版本：** 9
 
 **需要权限：** 
-- API版本19+：ohos.permission.POWER_MANAGER
+- API版本19+：[ohos.permission.POWER_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpower_manager)
 - API版本9-18：N/A
 
 <!--Device-power-function wakeup(detail: string): void--><!--Device-power-function wakeup(detail: string): void-End-->
@@ -65,7 +65,7 @@ function wakeup(detail: string, mode?: InvokeMode): void | Promise<void>
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.POWER_MANAGER
+**需要权限：** [ohos.permission.POWER_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpower_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

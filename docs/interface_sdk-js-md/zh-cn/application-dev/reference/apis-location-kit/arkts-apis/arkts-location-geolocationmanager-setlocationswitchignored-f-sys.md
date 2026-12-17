@@ -16,7 +16,7 @@ function setLocationSwitchIgnored(isIgnored: boolean): void
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.LOCATION_SWITCH_IGNORED
+**需要权限：** [ohos.permission.LOCATION_SWITCH_IGNORED](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionlocation_switch_ignored)
 
 <!--Device-geoLocationManager-function setLocationSwitchIgnored(isIgnored: boolean): void--><!--Device-geoLocationManager-function setLocationSwitchIgnored(isIgnored: boolean): void-End-->
 

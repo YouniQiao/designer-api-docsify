@@ -26,7 +26,7 @@ onExecuteInServiceExtensionAbility(name: string, param: Record<string, Object>):
 
 Called during the ServiceExtensionAbility lifecycle when the ServiceExtensionAbility that the intent execution depends on is started. Both synchronous calls and asynchronous calls using Promise are supported.
 
-- The ServiceExtensionAbility lifecycle callbacks are triggered in the following sequence during intent execution:  
+- The ServiceExtensionAbility lifecycle callbacks are triggered in the following sequence during intent execution: 
 **onCreate**, **onRequest**, and **onExecuteInServiceExtensionAbility**.
 
 **Since:** 11
@@ -166,9 +166,9 @@ onExecuteInUIAbilityBackgroundMode(name: string, param: Record<string, Object>):
 
 Called during the UIAbility lifecycle when the [UIAbility](arkts-ability-app-ability-uiability-uiability-c.md) that the intent execution depends on is started in the background. Both synchronous calls and asynchronous calls using Promise are supported.
 
-- If the UIAbility is cold started, the UIAbility lifecycle callbacks are triggered in the following sequence  
-during intent execution: [onCreate](arkts-ability-app-ability-uiability-uiability-c.md#oncreate), onExecuteInUIAbilityBackgroundMode, and [onBackground](arkts-ability-app-ability-uiability-uiability-c.md#onbackground).  
-- If the UIAbility is hot started, the UIAbility lifecycle callbacks are triggered in the following sequence during  
+- If the UIAbility is cold started, the UIAbility lifecycle callbacks are triggered in the following sequence 
+during intent execution: [onCreate](arkts-ability-app-ability-uiability-uiability-c.md#oncreate), onExecuteInUIAbilityBackgroundMode, and [onBackground](arkts-ability-app-ability-uiability-uiability-c.md#onbackground). 
+- If the UIAbility is hot started, the UIAbility lifecycle callbacks are triggered in the following sequence during 
 intent execution: onExecuteInUIAbilityBackgroundMode.
 
 **Since:** 11
@@ -296,11 +296,11 @@ onExecuteInUIAbilityForegroundMode(name: string, param: Record<string, Object>, 
 
 Called during the UIAbility lifecycle when the [UIAbility](arkts-ability-app-ability-uiability-uiability-c.md) that the intent execution depends on is started in the foreground. Both synchronous calls and asynchronous calls using Promise are supported.
 
-- If the UIAbility is cold started, the UIAbility lifecycle callbacks are triggered in the following sequence  
-during intent execution: [onCreate](arkts-ability-app-ability-uiability-uiability-c.md#oncreate), [onWindowStageCreate](arkts-ability-app-ability-uiability-uiability-c.md#onwindowstagecreate), onExecuteInUIAbilityForegroundMode, and [onForeground](arkts-ability-app-ability-uiability-uiability-c.md#onforeground).  
-- If the UIAbility is hot started in the background, the UIAbility lifecycle callbacks are triggered in the  
-following sequence during intent execution: [onNewWant](arkts-ability-app-ability-uiability-uiability-c.md#onnewwant), onExecuteInUIAbilityForegroundMode, and [onForeground](arkts-ability-app-ability-uiability-uiability-c.md#onforeground).  
-- If the UIAbility is hot started in the foreground, the UIAbility lifecycle callbacks are triggered in the  
+- If the UIAbility is cold started, the UIAbility lifecycle callbacks are triggered in the following sequence 
+during intent execution: [onCreate](arkts-ability-app-ability-uiability-uiability-c.md#oncreate), [onWindowStageCreate](arkts-ability-app-ability-uiability-uiability-c.md#onwindowstagecreate), onExecuteInUIAbilityForegroundMode, and [onForeground](arkts-ability-app-ability-uiability-uiability-c.md#onforeground). 
+- If the UIAbility is hot started in the background, the UIAbility lifecycle callbacks are triggered in the 
+following sequence during intent execution: [onNewWant](arkts-ability-app-ability-uiability-uiability-c.md#onnewwant), onExecuteInUIAbilityForegroundMode, and [onForeground](arkts-ability-app-ability-uiability-uiability-c.md#onforeground). 
+- If the UIAbility is hot started in the foreground, the UIAbility lifecycle callbacks are triggered in the 
 following sequence during intent execution: onExecuteInUIAbilityForegroundMode.
 
 **Since:** 11

@@ -30,7 +30,7 @@ SyncFolderAccessor的构造函数，用于获取SyncFolderAccessor类的实例�
 
 **起始版本：** 21
 
-**需要权限：** ohos.permission.ACCESS_CLOUD_DISK_INFO
+**需要权限：** [ohos.permission.ACCESS_CLOUD_DISK_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_cloud_disk_info)
 
 <!--Device-SyncFolderAccessor-constructor()--><!--Device-SyncFolderAccessor-constructor()-End-->
 
@@ -83,7 +83,7 @@ getAllSyncFolders(): Promise<Array<SyncFolder>>
 
 **起始版本：** 21
 
-**需要权限：** ohos.permission.ACCESS_CLOUD_DISK_INFO
+**需要权限：** [ohos.permission.ACCESS_CLOUD_DISK_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_cloud_disk_info)
 
 <!--Device-SyncFolderAccessor-getAllSyncFolders(): Promise<Array<SyncFolder>>--><!--Device-SyncFolderAccessor-getAllSyncFolders(): Promise<Array<SyncFolder>>-End-->
 

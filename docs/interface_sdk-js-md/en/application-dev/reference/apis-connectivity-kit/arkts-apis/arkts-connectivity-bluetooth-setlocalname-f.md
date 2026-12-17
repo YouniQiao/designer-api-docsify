@@ -20,7 +20,7 @@ Sets the Bluetooth friendly name of a device.
 
 **Substitutes:** [setLocalName](arkts-connectivity-bluetoothmanager-setlocalname-f.md)
 
-**Required permissions:** ohos.permission.DISCOVER_BLUETOOTH
+**Required permissions:** [ohos.permission.DISCOVER_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissiondiscover_bluetooth)
 
 <!--Device-bluetooth-function setLocalName(name: string): boolean--><!--Device-bluetooth-function setLocalName(name: string): boolean-End-->
 

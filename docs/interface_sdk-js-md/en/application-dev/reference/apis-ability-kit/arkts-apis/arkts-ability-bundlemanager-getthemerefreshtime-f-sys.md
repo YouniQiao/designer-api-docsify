@@ -16,7 +16,7 @@ Obtain the refresh timestamp of the current theme.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.GET_BUNDLE_RESOURCES
+**Required permissions:** [ohos.permission.GET_BUNDLE_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_bundle_resources)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -28,7 +28,7 @@ Authenticates a domain account.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_USER_AUTH_INTERNAL
+**Required permissions:** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-DomainAccountManager-static auth(domainAccountInfo: DomainAccountInfo, credential: Uint8Array, callback: IUserAuthCallback): void--><!--Device-DomainAccountManager-static auth(domainAccountInfo: DomainAccountInfo, credential: Uint8Array, callback: IUserAuthCallback): void-End-->
 
@@ -104,7 +104,7 @@ Authenticates a specified domain account. You can specify authentication options
 
 **Since:** 24
 
-**Required permissions:** ohos.permission.ACCESS_USER_AUTH_INTERNAL
+**Required permissions:** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-DomainAccountManager-static auth(      domainAccountInfo: DomainAccountInfo,      credential: Uint8Array,      options: DomainAccountAuthOptions,      callback: IUserAuthCallback): void--><!--Device-DomainAccountManager-static auth(      domainAccountInfo: DomainAccountInfo,      credential: Uint8Array,      options: DomainAccountAuthOptions,      callback: IUserAuthCallback): void-End-->
 
@@ -186,7 +186,7 @@ Authenticates a domain account in a pop-up window.
 
 **Required permissions:** 
 - API version 11 and later: N/A
-- API version 10: ohos.permission.ACCESS_USER_AUTH_INTERNAL
+- API version 10: [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-DomainAccountManager-static authWithPopup(callback: IUserAuthCallback): void--><!--Device-DomainAccountManager-static authWithPopup(callback: IUserAuthCallback): void-End-->
 
@@ -252,7 +252,7 @@ Authenticates a domain account in a pop-up window.
 
 **Required permissions:** 
 - API version 11 and later: N/A
-- API version 10: ohos.permission.ACCESS_USER_AUTH_INTERNAL
+- API version 10: [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-DomainAccountManager-static authWithPopup(localId: int, callback: IUserAuthCallback): void--><!--Device-DomainAccountManager-static authWithPopup(localId: int, callback: IUserAuthCallback): void-End-->
 
@@ -451,7 +451,7 @@ Obtains information about a specified domain account. This API uses an asynchron
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.GET_DOMAIN_ACCOUNTS
+**Required permissions:** [ohos.permission.GET_DOMAIN_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_domain_accounts)
 
 <!--Device-DomainAccountManager-static getAccountInfo(options: GetDomainAccountInfoOptions, callback: AsyncCallback<DomainAccountInfo>): void--><!--Device-DomainAccountManager-static getAccountInfo(options: GetDomainAccountInfoOptions, callback: AsyncCallback<DomainAccountInfo>): void-End-->
 
@@ -518,7 +518,7 @@ Obtains information about a specified domain account. This API uses a promise to
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.GET_DOMAIN_ACCOUNTS
+**Required permissions:** [ohos.permission.GET_DOMAIN_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_domain_accounts)
 
 <!--Device-DomainAccountManager-static getAccountInfo(options: GetDomainAccountInfoOptions): Promise<DomainAccountInfo>--><!--Device-DomainAccountManager-static getAccountInfo(options: GetDomainAccountInfoOptions): Promise<DomainAccountInfo>-End-->
 
@@ -588,7 +588,7 @@ Checks whether a domain account exists. This API uses an asynchronous callback t
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**Required permissions:** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-DomainAccountManager-static hasAccount(domainAccountInfo: DomainAccountInfo, callback: AsyncCallback<boolean>): void--><!--Device-DomainAccountManager-static hasAccount(domainAccountInfo: DomainAccountInfo, callback: AsyncCallback<boolean>): void-End-->
 
@@ -654,7 +654,7 @@ Checks whether a domain account exists. This API uses a promise to return the re
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**Required permissions:** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-DomainAccountManager-static hasAccount(domainAccountInfo: DomainAccountInfo): Promise<boolean>--><!--Device-DomainAccountManager-static hasAccount(domainAccountInfo: DomainAccountInfo): Promise<boolean>-End-->
 
@@ -723,7 +723,7 @@ Checks whether the authentication of a domain account has expired. This API uses
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MANAGE_LOCAL_ACCOUNTS or ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
+**Required permissions:** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts) or [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
 
 <!--Device-DomainAccountManager-static isAuthenticationExpired(domainAccountInfo: DomainAccountInfo): Promise<boolean>--><!--Device-DomainAccountManager-static isAuthenticationExpired(domainAccountInfo: DomainAccountInfo): Promise<boolean>-End-->
 
@@ -785,7 +785,7 @@ Registers a domain plug-in.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**Required permissions:** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-DomainAccountManager-static registerPlugin(plugin: DomainPlugin): void--><!--Device-DomainAccountManager-static registerPlugin(plugin: DomainPlugin): void-End-->
 
@@ -805,7 +805,7 @@ Registers a domain plug-in.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability;         3. A dependent service feature is not supported.<br>**Applicable version:** 18 and later |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability;  3. A dependent service feature is not supported.<br>**Applicable version:** 18 and later |
 | [12300201](../errorcode-account.md#12300201-domain-plugin-registered) | The domain plugin has been registered. |
 
 <!--Del-->
@@ -853,7 +853,7 @@ Unregisters this domain plug-in.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**Required permissions:** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-DomainAccountManager-static unregisterPlugin(): void--><!--Device-DomainAccountManager-static unregisterPlugin(): void-End-->
 
@@ -867,7 +867,7 @@ Unregisters this domain plug-in.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability;         3. A dependent service feature is not supported.<br>**Applicable version:** 18 and later |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability;  3. A dependent service feature is not supported.<br>**Applicable version:** 18 and later |
 
 <!--Del-->
 **Examples**
@@ -900,7 +900,7 @@ Updates the token of a domain account. An empty token means an invalid token. Th
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**Required permissions:** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-DomainAccountManager-static updateAccountToken(      domainAccountInfo: DomainAccountInfo,      token: Uint8Array,      callback: AsyncCallback<void>    ): void--><!--Device-DomainAccountManager-static updateAccountToken(      domainAccountInfo: DomainAccountInfo,      token: Uint8Array,      callback: AsyncCallback<void>    ): void-End-->
 
@@ -964,7 +964,7 @@ Updates the token of a domain account. An empty token means an invalid token. Th
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**Required permissions:** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-DomainAccountManager-static updateAccountToken(domainAccountInfo: DomainAccountInfo, token: Uint8Array): Promise<void>--><!--Device-DomainAccountManager-static updateAccountToken(domainAccountInfo: DomainAccountInfo, token: Uint8Array): Promise<void>-End-->
 

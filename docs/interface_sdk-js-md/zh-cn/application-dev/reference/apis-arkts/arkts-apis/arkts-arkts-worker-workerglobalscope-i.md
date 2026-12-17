@@ -54,6 +54,12 @@ onerror属性用于指定Worker在执行过程中发生异常被调用的回调�
 
 **类型：** (ev: ErrorEvent) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| ev | [ErrorEvent](arkts-arkts-worker-errorevent-i.md) | 是 |  |
+
 **起始版本：** 7
 
 **废弃版本：** 9

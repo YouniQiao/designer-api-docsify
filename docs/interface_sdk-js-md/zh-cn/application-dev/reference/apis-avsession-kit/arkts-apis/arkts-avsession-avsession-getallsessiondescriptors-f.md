@@ -17,7 +17,7 @@ function getAllSessionDescriptors(): Promise<Array<Readonly<AVSessionDescriptor>
 **起始版本：** 23
 
 **需要权限：** 
-- API版本23+：ohos.permission.MANAGE_MEDIA_RESOURCES or ohos.permission.MANAGE_MEDIA_RESOURCES_FOR_PUBLIC
+- API版本23+：ohos.permission.MANAGE_MEDIA_RESOURCES(仅面向系统应用开放) or [ohos.permission.MANAGE_MEDIA_RESOURCES_FOR_PUBLIC](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_media_resources_for_public)
 - API版本9-22：N/A
 
 <!--Device-avSession-function getAllSessionDescriptors(): Promise<Array<Readonly<AVSessionDescriptor>>>--><!--Device-avSession-function getAllSessionDescriptors(): Promise<Array<Readonly<AVSessionDescriptor>>>-End-->

@@ -30,7 +30,7 @@ Adds extended resources based on the specified bundle name and HSP file path. Th
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.INSTALL_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle)
 
 <!--Device-BundleInstaller-addExtResource(bundleName: string, filePaths: Array<string>): Promise<void>--><!--Device-BundleInstaller-addExtResource(bundleName: string, filePaths: Array<string>): Promise<void>-End-->
 
@@ -98,7 +98,7 @@ Creates an application clone. This API uses a promise to return the result.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.INSTALL_CLONE_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_CLONE_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_clone_bundle)
 
 <!--Device-BundleInstaller-createAppClone(bundleName: string, createAppCloneParam?: CreateAppCloneParam): Promise<int>--><!--Device-BundleInstaller-createAppClone(bundleName: string, createAppCloneParam?: CreateAppCloneParam): Promise<int>-End-->
 
@@ -175,7 +175,7 @@ To destroy app clones or CLI sandbox apps for other local accounts, the permissi
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.UNINSTALL_CLONE_BUNDLE
+**Required permissions:** [ohos.permission.UNINSTALL_CLONE_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuninstall_clone_bundle)
 
 <!--Device-BundleInstaller-destroyAppClone(bundleName: string, appIndex: number, userId?: number): Promise<void>--><!--Device-BundleInstaller-destroyAppClone(bundleName: string, appIndex: number, userId?: number): Promise<void>-End-->
 
@@ -248,7 +248,7 @@ Destroys an app clone or a CLI sandbox app. This API uses a promise to return th
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.UNINSTALL_CLONE_BUNDLE
+**Required permissions:** [ohos.permission.UNINSTALL_CLONE_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuninstall_clone_bundle)
 
 <!--Device-BundleInstaller-destroyAppClone(bundleName: string, appIndex: number, destroyAppCloneParam?: DestroyAppCloneParam): Promise<void>--><!--Device-BundleInstaller-destroyAppClone(bundleName: string, appIndex: number, destroyAppCloneParam?: DestroyAppCloneParam): Promise<void>-End-->
 
@@ -337,11 +337,11 @@ Installs a specified app. This API uses an asynchronous callback to return the r
 **Since:** 9
 
 **Required permissions:** 
-- API version 26 and later: ohos.permission.INSTALL_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE or ohos.permission.INSTALL_INTERNALTESTING_BUNDLE or (ohos.permission.INSTALL_BUNDLE and ohos.permission.INSTALL_ALLOW_DOWNGRADE) or ohos.permission.INSTALL_DEVELOPER_ID_BUNDLE
-- API version 23 and later: ohos.permission.INSTALL_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE or ohos.permission.INSTALL_INTERNALTESTING_BUNDLE or (ohos.permission.INSTALL_BUNDLE and ohos.permission.INSTALL_ALLOW_DOWNGRADE)
-- API versions 13 to 22: ohos.permission.INSTALL_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE or ohos.permission.INSTALL_INTERNALTESTING_BUNDLE
-- API versions 10 to 12: ohos.permission.INSTALL_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE
-- API version 9: ohos.permission.INSTALL_BUNDLE
+- API version 26 and later: [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) or [ohos.permission.INSTALL_ENTERPRISE_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_bundle) or [ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_mdm_bundle) or [ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_normal_bundle) or [ohos.permission.INSTALL_INTERNALTESTING_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_internaltesting_bundle) or ([ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) and [ohos.permission.INSTALL_ALLOW_DOWNGRADE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_allow_downgrade)) or [ohos.permission.INSTALL_DEVELOPER_ID_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_developer_id_bundle)
+- API version 23 and later: [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) or [ohos.permission.INSTALL_ENTERPRISE_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_bundle) or [ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_mdm_bundle) or [ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_normal_bundle) or [ohos.permission.INSTALL_INTERNALTESTING_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_internaltesting_bundle) or ([ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) and [ohos.permission.INSTALL_ALLOW_DOWNGRADE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_allow_downgrade))
+- API versions 13 to 22: [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) or [ohos.permission.INSTALL_ENTERPRISE_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_bundle) or [ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_mdm_bundle) or [ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_normal_bundle) or [ohos.permission.INSTALL_INTERNALTESTING_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_internaltesting_bundle)
+- API versions 10 to 12: [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) or [ohos.permission.INSTALL_ENTERPRISE_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_bundle) or [ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_mdm_bundle) or [ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_normal_bundle)
+- API version 9: [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle)
 
 <!--Device-BundleInstaller-install(hapFilePaths: Array<string>, installParam: InstallParam, callback: AsyncCallback<void>): void--><!--Device-BundleInstaller-install(hapFilePaths: Array<string>, installParam: InstallParam, callback: AsyncCallback<void>): void-End-->
 
@@ -441,11 +441,11 @@ Installs a specified app. This API uses an asynchronous callback to return the r
 **Since:** 9
 
 **Required permissions:** 
-- API version 26 and later: ohos.permission.INSTALL_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE or ohos.permission.INSTALL_INTERNALTESTING_BUNDLE or (ohos.permission.INSTALL_BUNDLE and ohos.permission.INSTALL_ALLOW_DOWNGRADE) or ohos.permission.INSTALL_DEVELOPER_ID_BUNDLE
-- API version 23 and later: ohos.permission.INSTALL_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE or ohos.permission.INSTALL_INTERNALTESTING_BUNDLE or (ohos.permission.INSTALL_BUNDLE and ohos.permission.INSTALL_ALLOW_DOWNGRADE)
-- API versions 13 to 22: ohos.permission.INSTALL_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE or ohos.permission.INSTALL_INTERNALTESTING_BUNDLE
-- API versions 10 to 12: ohos.permission.INSTALL_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE
-- API version 9: ohos.permission.INSTALL_BUNDLE
+- API version 26 and later: [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) or [ohos.permission.INSTALL_ENTERPRISE_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_bundle) or [ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_mdm_bundle) or [ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_normal_bundle) or [ohos.permission.INSTALL_INTERNALTESTING_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_internaltesting_bundle) or ([ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) and [ohos.permission.INSTALL_ALLOW_DOWNGRADE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_allow_downgrade)) or [ohos.permission.INSTALL_DEVELOPER_ID_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_developer_id_bundle)
+- API version 23 and later: [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) or [ohos.permission.INSTALL_ENTERPRISE_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_bundle) or [ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_mdm_bundle) or [ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_normal_bundle) or [ohos.permission.INSTALL_INTERNALTESTING_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_internaltesting_bundle) or ([ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) and [ohos.permission.INSTALL_ALLOW_DOWNGRADE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_allow_downgrade))
+- API versions 13 to 22: [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) or [ohos.permission.INSTALL_ENTERPRISE_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_bundle) or [ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_mdm_bundle) or [ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_normal_bundle) or [ohos.permission.INSTALL_INTERNALTESTING_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_internaltesting_bundle)
+- API versions 10 to 12: [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) or [ohos.permission.INSTALL_ENTERPRISE_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_bundle) or [ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_mdm_bundle) or [ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_normal_bundle)
+- API version 9: [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle)
 
 <!--Device-BundleInstaller-install(hapFilePaths: Array<string>, callback: AsyncCallback<void>): void--><!--Device-BundleInstaller-install(hapFilePaths: Array<string>, callback: AsyncCallback<void>): void-End-->
 
@@ -538,11 +538,11 @@ Installs a specified app. This API uses a promise to return the result. Since AP
 **Since:** 9
 
 **Required permissions:** 
-- API version 26 and later: ohos.permission.INSTALL_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE or ohos.permission.INSTALL_INTERNALTESTING_BUNDLE or (ohos.permission.INSTALL_BUNDLE and ohos.permission.INSTALL_ALLOW_DOWNGRADE) or ohos.permission.INSTALL_DEVELOPER_ID_BUNDLE
-- API version 23 and later: ohos.permission.INSTALL_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE or ohos.permission.INSTALL_INTERNALTESTING_BUNDLE or (ohos.permission.INSTALL_BUNDLE and ohos.permission.INSTALL_ALLOW_DOWNGRADE)
-- API versions 13 to 22: ohos.permission.INSTALL_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE or ohos.permission.INSTALL_INTERNALTESTING_BUNDLE
-- API versions 10 to 12: ohos.permission.INSTALL_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE or ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE
-- API version 9: ohos.permission.INSTALL_BUNDLE
+- API version 26 and later: [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) or [ohos.permission.INSTALL_ENTERPRISE_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_bundle) or [ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_mdm_bundle) or [ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_normal_bundle) or [ohos.permission.INSTALL_INTERNALTESTING_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_internaltesting_bundle) or ([ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) and [ohos.permission.INSTALL_ALLOW_DOWNGRADE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_allow_downgrade)) or [ohos.permission.INSTALL_DEVELOPER_ID_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_developer_id_bundle)
+- API version 23 and later: [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) or [ohos.permission.INSTALL_ENTERPRISE_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_bundle) or [ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_mdm_bundle) or [ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_normal_bundle) or [ohos.permission.INSTALL_INTERNALTESTING_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_internaltesting_bundle) or ([ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) and [ohos.permission.INSTALL_ALLOW_DOWNGRADE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_allow_downgrade))
+- API versions 13 to 22: [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) or [ohos.permission.INSTALL_ENTERPRISE_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_bundle) or [ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_mdm_bundle) or [ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_normal_bundle) or [ohos.permission.INSTALL_INTERNALTESTING_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_internaltesting_bundle)
+- API versions 10 to 12: [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) or [ohos.permission.INSTALL_ENTERPRISE_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_bundle) or [ohos.permission.INSTALL_ENTERPRISE_MDM_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_mdm_bundle) or [ohos.permission.INSTALL_ENTERPRISE_NORMAL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_enterprise_normal_bundle)
+- API version 9: [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle)
 
 <!--Device-BundleInstaller-install(hapFilePaths: Array<string>, installParam?: InstallParam): Promise<void>--><!--Device-BundleInstaller-install(hapFilePaths: Array<string>, installParam?: InstallParam): Promise<void>-End-->
 
@@ -640,7 +640,7 @@ Installs a plugin for an application. This API uses a promise to return the resu
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.INSTALL_PLUGIN_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_PLUGIN_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_plugin_bundle)
 
 <!--Device-BundleInstaller-installPlugin(hostBundleName: string, pluginFilePaths: Array<string>, pluginParam?: PluginParam): Promise<void>--><!--Device-BundleInstaller-installPlugin(hostBundleName: string, pluginFilePaths: Array<string>, pluginParam?: PluginParam): Promise<void>-End-->
 
@@ -735,7 +735,7 @@ To install applications for other local accounts, the permission ohos.permission
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.INSTALL_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle)
 
 <!--Device-BundleInstaller-installPreexistingApp(bundleName: string, userId?: int): Promise<void>--><!--Device-BundleInstaller-installPreexistingApp(bundleName: string, userId?: int): Promise<void>-End-->
 
@@ -807,7 +807,7 @@ Rolls back an application to the initial installation state. This API uses an as
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INSTALL_BUNDLE or ohos.permission.RECOVER_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) or [ohos.permission.RECOVER_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrecover_bundle)
 
 <!--Device-BundleInstaller-recover(bundleName: string, installParam: InstallParam, callback: AsyncCallback<void>): void--><!--Device-BundleInstaller-recover(bundleName: string, installParam: InstallParam, callback: AsyncCallback<void>): void-End-->
 
@@ -880,7 +880,7 @@ Rolls back an application to the initial installation state. This API uses an as
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INSTALL_BUNDLE or ohos.permission.RECOVER_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) or [ohos.permission.RECOVER_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrecover_bundle)
 
 <!--Device-BundleInstaller-recover(bundleName: string, callback: AsyncCallback<void>): void--><!--Device-BundleInstaller-recover(bundleName: string, callback: AsyncCallback<void>): void-End-->
 
@@ -946,7 +946,7 @@ Rolls back an application to the initial installation state. This API uses a pro
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INSTALL_BUNDLE or ohos.permission.RECOVER_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) or [ohos.permission.RECOVER_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrecover_bundle)
 
 <!--Device-BundleInstaller-recover(bundleName: string, installParam?: InstallParam): Promise<void>--><!--Device-BundleInstaller-recover(bundleName: string, installParam?: InstallParam): Promise<void>-End-->
 
@@ -1023,7 +1023,7 @@ Removes extended resources based on the specified bundle name and module names. 
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.INSTALL_BUNDLE or ohos.permission.UNINSTALL_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) or [ohos.permission.UNINSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuninstall_bundle)
 
 <!--Device-BundleInstaller-removeExtResource(bundleName: string, moduleNames: Array<string>): Promise<void>--><!--Device-BundleInstaller-removeExtResource(bundleName: string, moduleNames: Array<string>): Promise<void>-End-->
 
@@ -1091,7 +1091,7 @@ Uninstalls an application. This API uses an asynchronous callback to return the 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INSTALL_BUNDLE or ohos.permission.UNINSTALL_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) or [ohos.permission.UNINSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuninstall_bundle)
 
 <!--Device-BundleInstaller-uninstall(bundleName: string, installParam: InstallParam, callback: AsyncCallback<void>): void--><!--Device-BundleInstaller-uninstall(bundleName: string, installParam: InstallParam, callback: AsyncCallback<void>): void-End-->
 
@@ -1167,7 +1167,7 @@ Uninstalls an application. This API uses an asynchronous callback to return the 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INSTALL_BUNDLE or ohos.permission.UNINSTALL_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) or [ohos.permission.UNINSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuninstall_bundle)
 
 <!--Device-BundleInstaller-uninstall(bundleName: string, callback: AsyncCallback<void>): void--><!--Device-BundleInstaller-uninstall(bundleName: string, callback: AsyncCallback<void>): void-End-->
 
@@ -1235,7 +1235,7 @@ Uninstalls an application. This API uses a promise to return the result.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INSTALL_BUNDLE or ohos.permission.UNINSTALL_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) or [ohos.permission.UNINSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuninstall_bundle)
 
 <!--Device-BundleInstaller-uninstall(bundleName: string, installParam?: InstallParam): Promise<void>--><!--Device-BundleInstaller-uninstall(bundleName: string, installParam?: InstallParam): Promise<void>-End-->
 
@@ -1316,7 +1316,7 @@ Uninstalls a shared package. This API uses an asynchronous callback to return th
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INSTALL_BUNDLE or ohos.permission.UNINSTALL_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) or [ohos.permission.UNINSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuninstall_bundle)
 
 <!--Device-BundleInstaller-uninstall(uninstallParam: UninstallParam, callback: AsyncCallback<void>): void--><!--Device-BundleInstaller-uninstall(uninstallParam: UninstallParam, callback: AsyncCallback<void>): void-End-->
 
@@ -1383,7 +1383,7 @@ Uninstalls a shared package. This API uses a promise to return the result.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INSTALL_BUNDLE or ohos.permission.UNINSTALL_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) or [ohos.permission.UNINSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuninstall_bundle)
 
 <!--Device-BundleInstaller-uninstall(uninstallParam: UninstallParam): Promise<void>--><!--Device-BundleInstaller-uninstall(uninstallParam: UninstallParam): Promise<void>-End-->
 
@@ -1455,7 +1455,7 @@ Uninstalls newly added preinstalled apps in batches. This API uses a promise to 
 
 **Since:** 24
 
-**Required permissions:** ohos.permission.UNINSTALL_BUNDLE
+**Required permissions:** [ohos.permission.UNINSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuninstall_bundle)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -1522,7 +1522,7 @@ Uninstalls a plugin for an application. This API uses a promise to return the re
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.UNINSTALL_PLUGIN_BUNDLE
+**Required permissions:** [ohos.permission.UNINSTALL_PLUGIN_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuninstall_plugin_bundle)
 
 <!--Device-BundleInstaller-uninstallPlugin(hostBundleName: string, pluginBundleName: string, pluginParam?: PluginParam): Promise<void>--><!--Device-BundleInstaller-uninstallPlugin(hostBundleName: string, pluginBundleName: string, pluginParam?: PluginParam): Promise<void>-End-->
 
@@ -1596,7 +1596,7 @@ Uninstalls and updates a preinstalled application and restores it to the initial
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.INSTALL_BUNDLE or ohos.permission.UNINSTALL_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle) or [ohos.permission.UNINSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuninstall_bundle)
 
 <!--Device-BundleInstaller-uninstallUpdates(bundleName: string, installParam?: InstallParam): Promise<void>--><!--Device-BundleInstaller-uninstallUpdates(bundleName: string, installParam?: InstallParam): Promise<void>-End-->
 
@@ -1673,7 +1673,7 @@ Updates the current bundle. This API can be called only by enterprise MDM applic
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INSTALL_SELF_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_SELF_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_self_bundle)
 
 <!--Device-BundleInstaller-updateBundleForSelf(hapFilePaths: Array<string>, installParam: InstallParam, callback: AsyncCallback<void>): void--><!--Device-BundleInstaller-updateBundleForSelf(hapFilePaths: Array<string>, installParam: InstallParam, callback: AsyncCallback<void>): void-End-->
 
@@ -1695,7 +1695,7 @@ Updates the current bundle. This API can be called only by enterprise MDM applic
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Calling interface without permission 'ohos.permission.INSTALL_SELF_BUNDLE'. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter hapFiles is needed for code signature;         4. The size of specifiedDistributionType is greater than 128; 5. The size of additionalInfo is greater than 3 000. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter hapFiles is needed for code signature;  4. The size of specifiedDistributionType is greater than 128; 5. The size of additionalInfo is greater than 3 000. |
 | [17700004](../errorcode-bundle.md#17700004-user-id-does-not-exist) | The specified user ID is not found. |
 | [17700010](../errorcode-bundle.md#17700010-bundle-installation-failure-due-to-file-parsing-failure) | Failed to install the HAP because the HAP fails to be parsed. |
 | [17700011](../errorcode-bundle.md#17700011-bundle-installation-failure-due-to-signature-verification-failure) | Failed to install the HAP because the HAP signature fails to be verified. |
@@ -1759,7 +1759,7 @@ Updates the current bundle. This API can be called only by enterprise MDM applic
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INSTALL_SELF_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_SELF_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_self_bundle)
 
 <!--Device-BundleInstaller-updateBundleForSelf(hapFilePaths: Array<string>, callback: AsyncCallback<void>): void--><!--Device-BundleInstaller-updateBundleForSelf(hapFilePaths: Array<string>, callback: AsyncCallback<void>): void-End-->
 
@@ -1838,7 +1838,7 @@ Updates the current bundle. This API can be called only by enterprise MDM applic
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INSTALL_SELF_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_SELF_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_self_bundle)
 
 <!--Device-BundleInstaller-updateBundleForSelf(hapFilePaths: Array<string>, installParam?: InstallParam): Promise<void>--><!--Device-BundleInstaller-updateBundleForSelf(hapFilePaths: Array<string>, installParam?: InstallParam): Promise<void>-End-->
 
@@ -1865,7 +1865,7 @@ Updates the current bundle. This API can be called only by enterprise MDM applic
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Calling interface without permission 'ohos.permission.INSTALL_SELF_BUNDLE'. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter hapFiles is needed for code signature;         4. The size of specifiedDistributionType is greater than 128; 5. The size of additionalInfo is greater than 3 000. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter hapFiles is needed for code signature;  4. The size of specifiedDistributionType is greater than 128; 5. The size of additionalInfo is greater than 3 000. |
 | [17700004](../errorcode-bundle.md#17700004-user-id-does-not-exist) | The specified user ID is not found. |
 | [17700010](../errorcode-bundle.md#17700010-bundle-installation-failure-due-to-file-parsing-failure) | Failed to install the HAP because the HAP fails to be parsed. |
 | [17700011](../errorcode-bundle.md#17700011-bundle-installation-failure-due-to-signature-verification-failure) | Failed to install the HAP because the HAP signature fails to be verified. |

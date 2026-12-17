@@ -18,7 +18,7 @@ For details about the power key filtering strategy, see [power.PowerKeyFiltering
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.POWER_MANAGER
+**Required permissions:** [ohos.permission.POWER_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpower_manager)
 
 <!--Device-power-function setPowerKeyFilteringStrategy(strategy: PowerKeyFilteringStrategy): void--><!--Device-power-function setPowerKeyFilteringStrategy(strategy: PowerKeyFilteringStrategy): void-End-->
 

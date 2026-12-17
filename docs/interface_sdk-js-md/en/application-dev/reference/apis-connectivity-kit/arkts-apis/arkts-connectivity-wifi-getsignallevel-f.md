@@ -20,7 +20,7 @@ Calculates the Wi-Fi signal level based on the RSSI and frequency band.
 
 **Substitutes:** [getSignalLevel](arkts-connectivity-wifimanager-getsignallevel-f.md)
 
-**Required permissions:** ohos.permission.GET_WIFI_INFO
+**Required permissions:** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifi-function getSignalLevel(rssi: number, band: number): number--><!--Device-wifi-function getSignalLevel(rssi: number, band: number): number-End-->
 

@@ -17,20 +17,20 @@ function apperceive(capability: OnscreenAwarenessCap,
 
 apperceive接口支持的groupId能力列表，如下：
 
-|groupId能力列表|对应子项能力|功能说明|  
-| ---- | ------ | ------|  
-|SmartEdge|Article|获取阅读场景的感知信息。|  
-|SmartEdge|ShortVideo|获取短视频场景的感知信息。|  
-|SmartEdge|Todo|获取待办场景的感知信息。|  
-|SmartEdge|Activity|获取基础服务的感知信息。|  
+|groupId能力列表|对应子项能力|功能说明| 
+| ---- | ------ | ------| 
+|SmartEdge|Article|获取阅读场景的感知信息。| 
+|SmartEdge|ShortVideo|获取短视频场景的感知信息。| 
+|SmartEdge|Todo|获取待办场景的感知信息。| 
+|SmartEdge|Activity|获取基础服务的感知信息。| 
 |CeliaMemory|Article|获取阅读场景的感知信息。|
 
 **起始版本：** 23
 
 **需要权限：** 
-- API版本26+：ohos.permission.GET_SCREEN_CONTENT or ohos.permission.ONSCREEN_AWARENESS
+- API版本26+：[ohos.permission.GET_SCREEN_CONTENT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_screen_content) or [ohos.permission.ONSCREEN_AWARENESS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissiononscreen_awareness)
 - API版本25：N/A
-- API版本23-24：ohos.permission.GET_SCREEN_CONTENT
+- API版本23-24：[ohos.permission.GET_SCREEN_CONTENT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_screen_content)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

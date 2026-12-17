@@ -17,7 +17,7 @@ Sets an upgrade flag for a module. This API uses an asynchronous callback to ret
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INSTALL_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle)
 
 <!--Device-freeInstall-function setHapModuleUpgradeFlag(bundleName: string,     moduleName: string, upgradeFlag: UpgradeFlag, callback: AsyncCallback<void>): void--><!--Device-freeInstall-function setHapModuleUpgradeFlag(bundleName: string,     moduleName: string, upgradeFlag: UpgradeFlag, callback: AsyncCallback<void>): void-End-->
 
@@ -56,7 +56,7 @@ Sets an upgrade flag for a module. This API uses a promise to return the result.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INSTALL_BUNDLE
+**Required permissions:** [ohos.permission.INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninstall_bundle)
 
 <!--Device-freeInstall-function setHapModuleUpgradeFlag(bundleName: string, moduleName: string, upgradeFlag: UpgradeFlag): Promise<void>--><!--Device-freeInstall-function setHapModuleUpgradeFlag(bundleName: string, moduleName: string, upgradeFlag: UpgradeFlag): Promise<void>-End-->
 

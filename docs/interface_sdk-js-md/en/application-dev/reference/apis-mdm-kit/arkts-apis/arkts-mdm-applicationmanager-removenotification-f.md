@@ -16,7 +16,7 @@ Removes a notification. This API can be called only by a super device administra
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_NOTIFICATION
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_NOTIFICATION](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_notification)
 
 **Model restriction:** This API can be used only in the stage model.
 

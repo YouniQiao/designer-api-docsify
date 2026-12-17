@@ -16,7 +16,7 @@ function createPort(uuid: string): void
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_NEARLINK
+**需要权限：** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -37,7 +37,7 @@ function createPort(uuid: string): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
-| [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes:         1. The hardware does not support the capability;         2. The chip does not support the capability;         3. A dependent service feature is not supported. |
+| [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes:  1. The hardware does not support the capability;  2. The chip does not support the capability;  3. A dependent service feature is not supported. |
 | [36100003](../errorcode-nearlink-service.md#36100003-星闪关闭) | NearLink disabled. |
 | [36100020](../errorcode-nearlink-service.md#36100020-端口重复注册) | The UUID is already registered. |
 | [36100021](../errorcode-nearlink-service.md#36100021-端口注册数量超出上限) | Port exceeds the upper limit. |

@@ -32,7 +32,7 @@ srcNetworkId?: string
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.ACCESS_DISTRIBUTED_HARDWARE
+**需要权限：** [ohos.permission.ACCESS_DISTRIBUTED_HARDWARE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_distributed_hardware)
 
 <!--Device-HardwareDescriptor-srcNetworkId?: string--><!--Device-HardwareDescriptor-srcNetworkId?: string-End-->
 
@@ -52,7 +52,7 @@ type: DistributedHardwareType
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.ACCESS_DISTRIBUTED_HARDWARE
+**需要权限：** [ohos.permission.ACCESS_DISTRIBUTED_HARDWARE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_distributed_hardware)
 
 <!--Device-HardwareDescriptor-type: DistributedHardwareType--><!--Device-HardwareDescriptor-type: DistributedHardwareType-End-->
 

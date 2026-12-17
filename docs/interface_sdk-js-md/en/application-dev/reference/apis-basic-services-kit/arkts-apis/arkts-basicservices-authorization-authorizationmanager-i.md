@@ -64,7 +64,7 @@ When the application is in the foreground and there is no valid authorization, t
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.REQUEST_LOCAL_ACCOUNT_AUTHORIZATION
+**Required permissions:** [ohos.permission.REQUEST_LOCAL_ACCOUNT_AUTHORIZATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionrequest_local_account_authorization)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -106,7 +106,7 @@ When the application is in the foreground and there is no valid authorization, t
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.REQUEST_LOCAL_ACCOUNT_AUTHORIZATION
+**Required permissions:** [ohos.permission.REQUEST_LOCAL_ACCOUNT_AUTHORIZATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionrequest_local_account_authorization)
 
 **Model restriction:** This API can be used only in the stage model.
 

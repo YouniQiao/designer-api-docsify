@@ -20,7 +20,7 @@ function init(): boolean
 
 **替代接口：** [initialize](arkts-connectivity-connectedtag-initialize-f.md)
 
-**需要权限：** ohos.permission.NFC_TAG
+**需要权限：** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 <!--Device-connectedTag-function init(): boolean--><!--Device-connectedTag-function init(): boolean-End-->
 

@@ -16,7 +16,7 @@ Deletes an .abc file based on the specified file path. This API uses a promise t
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.RUN_DYN_CODE
+**Required permissions:** [ohos.permission.RUN_DYN_CODE](../../../security/AccessToken/permissions-for-all.md#ohospermissionrun_dyn_code)
 
 <!--Device-bundleManager-function deleteAbc(abcPath: string): Promise<void>--><!--Device-bundleManager-function deleteAbc(abcPath: string): Promise<void>-End-->
 

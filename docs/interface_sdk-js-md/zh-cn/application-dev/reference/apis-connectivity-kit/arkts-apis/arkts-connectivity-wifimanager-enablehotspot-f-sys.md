@@ -16,7 +16,7 @@ function enableHotspot(): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_WIFI_HOTSPOT
+**需要权限：** [ohos.permission.MANAGE_WIFI_HOTSPOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_hotspot)
 
 <!--Device-wifiManager-function enableHotspot(): void--><!--Device-wifiManager-function enableHotspot(): void-End-->
 

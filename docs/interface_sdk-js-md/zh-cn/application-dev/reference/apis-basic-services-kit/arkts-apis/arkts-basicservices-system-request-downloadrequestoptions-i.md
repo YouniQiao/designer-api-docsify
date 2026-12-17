@@ -70,6 +70,13 @@ Called when downloading fails.
 
 **类型：** (data: any, code: number) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | any | 是 |  |
+| code | number | 是 |  |
+
 **起始版本：** 3
 
 **废弃版本：** 9
@@ -129,6 +136,12 @@ success?: (data: DownloadResponse) => void
 Called when the files are successfully downloaded.
 
 **类型：** (data: DownloadResponse) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [DownloadResponse](arkts-basicservices-system-request-downloadresponse-i.md) | 是 |  |
 
 **起始版本：** 3
 

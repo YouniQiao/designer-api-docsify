@@ -16,7 +16,7 @@ Updates the shortcut information of the specified user. This API uses a promise 
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.MANAGE_SHORTCUTS or (ohos.permission.MANAGE_SHORTCUTS and ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS)
+**Required permissions:** ohos.permission.MANAGE_SHORTCUTS(only available for system applications) or (ohos.permission.MANAGE_SHORTCUTS(only available for system applications) and [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts))
 
 **Model restriction:** This API can be used only in the stage model.
 

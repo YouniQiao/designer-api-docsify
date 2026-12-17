@@ -16,7 +16,7 @@ function connectNative(context: UIAbilityContext, want: Want, callback: WebExten
 
 **起始版本：** 21
 
-**需要权限：** ohos.permission.WEB_NATIVE_MESSAGING
+**需要权限：** [ohos.permission.WEB_NATIVE_MESSAGING](../../../security/AccessToken/restricted-permissions.md#ohospermissionweb_native_messaging)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

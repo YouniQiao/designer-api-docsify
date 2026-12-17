@@ -520,7 +520,7 @@ Checks whether data synchronization is enabled for an application account. This 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-AppAccountManager-checkDataSyncEnabled(name: string, callback: AsyncCallback<boolean>): void--><!--Device-AppAccountManager-checkDataSyncEnabled(name: string, callback: AsyncCallback<boolean>): void-End-->
 
@@ -571,7 +571,7 @@ Checks whether data synchronization is enabled for an application account. This 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-AppAccountManager-checkDataSyncEnabled(name: string): Promise<boolean>--><!--Device-AppAccountManager-checkDataSyncEnabled(name: string): Promise<boolean>-End-->
 
@@ -1356,7 +1356,7 @@ Obtains the application accounts that can be accessed by the invoker based on th
 
 **Substitutes:** [getAccountsByOwner](#getaccountsbyowner-1)(owner: string, callback: AsyncCallback&lt;Array&lt;AppAccountInfo&gt;&gt;)
 
-**Required permissions:** ohos.permission.GET_ALL_APP_ACCOUNTS
+**Required permissions:** [ohos.permission.GET_ALL_APP_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps-no-acl.md#ohospermissionget_all_app_accounts)
 
 <!--Device-AppAccountManager-getAllAccounts(owner: string, callback: AsyncCallback<Array<AppAccountInfo>>): void--><!--Device-AppAccountManager-getAllAccounts(owner: string, callback: AsyncCallback<Array<AppAccountInfo>>): void-End-->
 
@@ -1403,7 +1403,7 @@ Obtains the application accounts that can be accessed by the invoker based on th
 
 **Substitutes:** [getAccountsByOwner](#getaccountsbyowner-2)(owner: string)
 
-**Required permissions:** ohos.permission.GET_ALL_APP_ACCOUNTS
+**Required permissions:** [ohos.permission.GET_ALL_APP_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps-no-acl.md#ohospermissionget_all_app_accounts)
 
 <!--Device-AppAccountManager-getAllAccounts(owner: string): Promise<Array<AppAccountInfo>>--><!--Device-AppAccountManager-getAllAccounts(owner: string): Promise<Array<AppAccountInfo>>-End-->
 
@@ -3299,7 +3299,7 @@ Sets data synchronization for an application account. This API uses an asynchron
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-AppAccountManager-setDataSyncEnabled(name: string, isEnabled: boolean, callback: AsyncCallback<void>): void--><!--Device-AppAccountManager-setDataSyncEnabled(name: string, isEnabled: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -3347,7 +3347,7 @@ Sets data synchronization for an application account. This API uses a promise to
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-AppAccountManager-setDataSyncEnabled(name: string, isEnabled: boolean): Promise<void>--><!--Device-AppAccountManager-setDataSyncEnabled(name: string, isEnabled: boolean): Promise<void>-End-->
 
@@ -3818,7 +3818,7 @@ Checks whether data synchronization is enabled for an application account. This 
 
 **Substitutes:** [checkDataSyncEnabled](#checkdatasyncenabled-1)(name: string, callback: AsyncCallback&lt;boolean&gt;)
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-AppAccountManager-checkAppAccountSyncEnable(name: string, callback: AsyncCallback<boolean>): void--><!--Device-AppAccountManager-checkAppAccountSyncEnable(name: string, callback: AsyncCallback<boolean>): void-End-->
 
@@ -3864,7 +3864,7 @@ Checks whether data synchronization is enabled for an application account. This 
 
 **Substitutes:** [checkDataSyncEnabled](#checkdatasyncenabled-2)(name: string)
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-AppAccountManager-checkAppAccountSyncEnable(name: string): Promise<boolean>--><!--Device-AppAccountManager-checkAppAccountSyncEnable(name: string): Promise<boolean>-End-->
 
@@ -4580,7 +4580,7 @@ Obtains information about all accessible application accounts. This API uses an 
 
 **Substitutes:** [getAllAccounts](#getallaccounts-1)(callback: AsyncCallback&lt;Array&lt;AppAccountInfo&gt;&gt;)
 
-**Required permissions:** ohos.permission.GET_ALL_APP_ACCOUNTS
+**Required permissions:** [ohos.permission.GET_ALL_APP_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps-no-acl.md#ohospermissionget_all_app_accounts)
 
 <!--Device-AppAccountManager-getAllAccessibleAccounts(callback: AsyncCallback<Array<AppAccountInfo>>): void--><!--Device-AppAccountManager-getAllAccessibleAccounts(callback: AsyncCallback<Array<AppAccountInfo>>): void-End-->
 
@@ -4625,7 +4625,7 @@ Obtains information about all accessible application accounts. This API uses a p
 
 **Substitutes:** [getAllAccounts](#getallaccounts)()
 
-**Required permissions:** ohos.permission.GET_ALL_APP_ACCOUNTS
+**Required permissions:** [ohos.permission.GET_ALL_APP_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps-no-acl.md#ohospermissionget_all_app_accounts)
 
 <!--Device-AppAccountManager-getAllAccessibleAccounts(): Promise<Array<AppAccountInfo>>--><!--Device-AppAccountManager-getAllAccessibleAccounts(): Promise<Array<AppAccountInfo>>-End-->
 
@@ -5453,7 +5453,7 @@ Sets data synchronization for an application account. This API uses an asynchron
 
 **Substitutes:** [setDataSyncEnabled](#setdatasyncenabled-1)(name: string, isEnabled: boolean, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-AppAccountManager-setAppAccountSyncEnable(name: string, isEnable: boolean, callback: AsyncCallback<void>): void--><!--Device-AppAccountManager-setAppAccountSyncEnable(name: string, isEnable: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -5501,7 +5501,7 @@ Sets data synchronization for an application account. This API uses a promise to
 
 **Substitutes:** [setDataSyncEnabled](#setdatasyncenabled-2)(name: string, isEnabled: boolean)
 
-**Required permissions:** ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-AppAccountManager-setAppAccountSyncEnable(name: string, isEnable: boolean): Promise<void>--><!--Device-AppAccountManager-setAppAccountSyncEnable(name: string, isEnable: boolean): Promise<void>-End-->
 

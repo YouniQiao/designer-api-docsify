@@ -16,7 +16,7 @@ stop the collector.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.QUERY_SECURITY_EVENT
+**Required permissions:** [ohos.permission.QUERY_SECURITY_EVENT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionquery_security_event)
 
 <!--Device-securityGuard-function stopSecurityEventCollector(rule: CollectorRule): void--><!--Device-securityGuard-function stopSecurityEventCollector(rule: CollectorRule): void-End-->
 
@@ -36,4 +36,4 @@ stop the collector.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | check permission fail. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | non-system application uses the system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | invalid parameters. Possible causes:     1. Mandatory parameters are left unspecified.     2. Incorrect parameter types.     3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | invalid parameters. Possible causes:  1. Mandatory parameters are left unspecified.  2. Incorrect parameter types.  3. Parameter verification failed. |

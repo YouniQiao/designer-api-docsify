@@ -224,7 +224,7 @@ canLoop?: boolean
 
 Whether to enable loop scrolling.
 
-- **true**: Enable loop scrolling.  
+- **true**: Enable loop scrolling. 
 - **false**: Disable loop scrolling.
 
 Default value: **true**.
@@ -299,7 +299,7 @@ disableTextStyleAnimation?: boolean
 
 Whether to disable the animation effect of text style changes during scrolling.
 
-- **true**: Disable the animation effect of text style changes.  
+- **true**: Disable the animation effect of text style changes. 
 - **false**: Do not disable the animation effect of text style changes.
 
 Default value: **false**.
@@ -370,7 +370,7 @@ enableHapticFeedback?: boolean
 
 Whether to enable haptic feedback.
 
-- **true**: Enable haptic feedback.  
+- **true**: Enable haptic feedback. 
 - **false**: Disable haptic feedback.
 
 Default value: **true**.
@@ -378,7 +378,7 @@ Default value: **true**.
 **NOTE:** 
 
 1. Whether this parameter takes effect after being set to **true** depends on hardware support.
-2. To enable haptic feedback, you must declare the following permission under **requestPermissions** in  
+2. To enable haptic feedback, you must declare the following permission under **requestPermissions** in 
 **module** in **src/main/module.json5** of the project.
 
 "requestPermissions": [{"name": "ohos.permission.VIBRATE"}]
@@ -405,7 +405,7 @@ enableHoverMode?: boolean
 
 Whether to respond when the device is in semi-folded mode.
 
-- **true**: Respond when the device is in semi-folded mode.  
+- **true**: Respond when the device is in semi-folded mode. 
 - **false**: Do not respond when the device is in semi-folded mode.
 
 Default value: **false**.
@@ -692,7 +692,7 @@ Event callback when the dialog box is about to disappear.
 
 1. The normal timing sequence is as follows: onWillAppear &gt; onDidAppear &gt;
 (onAccept/onCancel/onChange/onScrollStop) &gt; onWillDisappear &gt; onDidDisappear.
-2. If the user closes the dialog box immediately after it appears, **onWillDisappear** is invoked before  
+2. If the user closes the dialog box immediately after it appears, **onWillDisappear** is invoked before 
 **onDidAppear**.
 
 **Type:** [VoidCallback](../arkts-apis/arkts-arkui-voidcallback-t.md)
@@ -813,8 +813,8 @@ System material of the dialog box. Set this parameter when you need to use the p
 
 **NOTE:** 
 
-- The default value is the **ImmersiveMaterial** object whose style is **ImmersiveStyle.ULTRA_THICK** in  
-**ImmersiveOptions**. If this parameter is set to **undefined**, the default value is used. Different materials have different effects.  
+- The default value is the **ImmersiveMaterial** object whose style is **ImmersiveStyle.ULTRA_THICK** in 
+**ImmersiveOptions**. If this parameter is set to **undefined**, the default value is used. Different materials have different effects. 
 - This API affects the background color ([backgroundColor](arkts-arkui-common-comp-commonmethod-c.md#backgroundcolor-1)), background blur ([backgroundBlurStyle](arkts-arkui-common-comp-commonmethod-c.md#backgroundblurstyle-1)), background effect ([backgroundEffect](arkts-arkui-common-comp-commonmethod-c.md#backgroundeffect-1)), border color ([borderColor](arkts-arkui-common-comp-commonmethod-c.md#bordercolor)), border width ([borderWidth](arkts-arkui-common-comp-commonmethod-c.md#borderwidth)), and shadow ([shadow](arkts-arkui-common-comp-commonmethod-c.md#shadow-1)). When the system material is set, the preceding APIs do not take effect.
 
 **Type:** [SystemUiMaterial](arkts-arkui-common-comp-systemuimaterial-t.md)

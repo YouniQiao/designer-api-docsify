@@ -16,7 +16,7 @@ function restore(wallpaperType: WallpaperType, callback: AsyncCallback<void>): v
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.SET_WALLPAPER
+**需要权限：** [ohos.permission.SET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_wallpaper)
 
 <!--Device-wallpaper-function restore(wallpaperType: WallpaperType, callback: AsyncCallback<void>): void--><!--Device-wallpaper-function restore(wallpaperType: WallpaperType, callback: AsyncCallback<void>): void-End-->
 
@@ -67,7 +67,7 @@ function restore(wallpaperType: WallpaperType): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.SET_WALLPAPER
+**需要权限：** [ohos.permission.SET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_wallpaper)
 
 <!--Device-wallpaper-function restore(wallpaperType: WallpaperType): Promise<void>--><!--Device-wallpaper-function restore(wallpaperType: WallpaperType): Promise<void>-End-->
 

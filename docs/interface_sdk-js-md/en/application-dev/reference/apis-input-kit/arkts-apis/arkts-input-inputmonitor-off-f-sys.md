@@ -16,7 +16,7 @@ Cancels listening for global touchscreen input events. This API uses an asynchro
 
 **Since:** 7
 
-**Required permissions:** ohos.permission.INPUT_MONITORING
+**Required permissions:** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'touch', receiver?: TouchEventReceiver): void--><!--Device-inputMonitor-function off(type: 'touch', receiver?: TouchEventReceiver): void-End-->
 
@@ -36,7 +36,7 @@ Cancels listening for global touchscreen input events. This API uses an asynchro
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API.<br>**Applicable version:** 12 and later |
 
 <!--Del-->
@@ -117,7 +117,7 @@ Disables listening for global mouse events. This API uses an asynchronous callba
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INPUT_MONITORING
+**Required permissions:** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'mouse', receiver?: Callback<MouseEvent>): void--><!--Device-inputMonitor-function off(type: 'mouse', receiver?: Callback<MouseEvent>): void-End-->
 
@@ -137,7 +137,7 @@ Disables listening for global mouse events. This API uses an asynchronous callba
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API.<br>**Applicable version:** 12 and later |
 
 <!--Del-->
@@ -218,7 +218,7 @@ Disables listening for global touchpad pinch events. This API uses an asynchrono
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INPUT_MONITORING
+**Required permissions:** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'pinch', receiver?: Callback<Pinch>): void--><!--Device-inputMonitor-function off(type: 'pinch', receiver?: Callback<Pinch>): void-End-->
 
@@ -239,7 +239,7 @@ Disables listening for global touchpad pinch events. This API uses an asynchrono
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -319,7 +319,7 @@ Disables listening for global touchpad pinch events. This API uses an asynchrono
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.INPUT_MONITORING
+**Required permissions:** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'pinch', fingers: number, receiver?: Callback<Pinch>): void--><!--Device-inputMonitor-function off(type: 'pinch', fingers: number, receiver?: Callback<Pinch>): void-End-->
 
@@ -341,7 +341,7 @@ Disables listening for global touchpad pinch events. This API uses an asynchrono
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -421,7 +421,7 @@ Disables listening for rotation events of the touchpad. This API uses an asynchr
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.INPUT_MONITORING
+**Required permissions:** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'rotate', fingers: number, receiver?: Callback<Rotate>): void--><!--Device-inputMonitor-function off(type: 'rotate', fingers: number, receiver?: Callback<Rotate>): void-End-->
 
@@ -443,7 +443,7 @@ Disables listening for rotation events of the touchpad. This API uses an asynchr
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -523,7 +523,7 @@ Disables listening for three-finger swipe events. This API uses an asynchronous 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INPUT_MONITORING
+**Required permissions:** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'threeFingersSwipe', receiver?: Callback<ThreeFingersSwipe>): void--><!--Device-inputMonitor-function off(type: 'threeFingersSwipe', receiver?: Callback<ThreeFingersSwipe>): void-End-->
 
@@ -544,7 +544,7 @@ Disables listening for three-finger swipe events. This API uses an asynchronous 
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -624,7 +624,7 @@ Disables listening for four-finger swipe events. This API uses an asynchronous c
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INPUT_MONITORING
+**Required permissions:** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'fourFingersSwipe', receiver?: Callback<FourFingersSwipe>): void--><!--Device-inputMonitor-function off(type: 'fourFingersSwipe', receiver?: Callback<FourFingersSwipe>): void-End-->
 
@@ -645,7 +645,7 @@ Disables listening for four-finger swipe events. This API uses an asynchronous c
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -725,7 +725,7 @@ Disables listening for three-finger tap events. This API uses an asynchronous ca
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.INPUT_MONITORING
+**Required permissions:** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'threeFingersTap', receiver?: Callback<ThreeFingersTap>): void--><!--Device-inputMonitor-function off(type: 'threeFingersTap', receiver?: Callback<ThreeFingersTap>): void-End-->
 
@@ -746,7 +746,7 @@ Disables listening for three-finger tap events. This API uses an asynchronous ca
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -826,7 +826,7 @@ Disables listening for fingerprint gesture input events. This API uses an asynch
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.INPUT_MONITORING
+**Required permissions:** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'fingerprint', receiver?: Callback<FingerprintEvent>): void--><!--Device-inputMonitor-function off(type: 'fingerprint', receiver?: Callback<FingerprintEvent>): void-End-->
 
@@ -847,7 +847,7 @@ Disables listening for fingerprint gesture input events. This API uses an asynch
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -927,7 +927,7 @@ Cancels listening for inward swipe events. This API uses an asynchronous callbac
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.INPUT_MONITORING
+**Required permissions:** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'swipeInward', receiver?: Callback<SwipeInward>): void--><!--Device-inputMonitor-function off(type: 'swipeInward', receiver?: Callback<SwipeInward>): void-End-->
 
@@ -948,7 +948,7 @@ Cancels listening for inward swipe events. This API uses an asynchronous callbac
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -1028,7 +1028,7 @@ Disables listening for touchscreen swipe events. This API uses an asynchronous c
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.INPUT_MONITORING
+**Required permissions:** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'touchscreenSwipe', fingers: number, receiver?: Callback<TouchGestureEvent>): void--><!--Device-inputMonitor-function off(type: 'touchscreenSwipe', fingers: number, receiver?: Callback<TouchGestureEvent>): void-End-->
 
@@ -1050,7 +1050,7 @@ Disables listening for touchscreen swipe events. This API uses an asynchronous c
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -1127,7 +1127,7 @@ Disables listening for touchscreen pinch events. This API uses an asynchronous c
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.INPUT_MONITORING
+**Required permissions:** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'touchscreenPinch', fingers: number, receiver?: Callback<TouchGestureEvent>): void--><!--Device-inputMonitor-function off(type: 'touchscreenPinch', fingers: number, receiver?: Callback<TouchGestureEvent>): void-End-->
 
@@ -1149,7 +1149,7 @@ Disables listening for touchscreen pinch events. This API uses an asynchronous c
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -1226,7 +1226,7 @@ Cancels listening for the press and release events of the specified key, which c
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.INPUT_MONITORING
+**Required permissions:** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function off(type: 'keyPressed', receiver?: Callback<KeyEvent>): void--><!--Device-inputMonitor-function off(type: 'keyPressed', receiver?: Callback<KeyEvent>): void-End-->
 
@@ -1247,7 +1247,7 @@ Cancels listening for the press and release events of the specified key, which c
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**

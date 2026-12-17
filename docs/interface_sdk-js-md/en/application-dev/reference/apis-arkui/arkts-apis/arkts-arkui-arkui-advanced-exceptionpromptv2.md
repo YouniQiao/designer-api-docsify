@@ -18,15 +18,15 @@ This component is implemented based on
  > This may cause the set universal attributes or universal events to not take effect or behave unexpectedly.
  > Therefore, it is not recommended to set universal attributes and universal events on **ExceptionPromptV2**.
 
-## Child Components
-
-Not supported
-
 ## Modules to Import
 
 ```TypeScript
 import { MarginTypeV2, PromptOptionsV2, PromptOptionsV2Config, ExceptionPromptV2 } from '@kit.ArkUI';
 ```
+
+## Child Components
+
+Not supported
 
 ## Summary
 

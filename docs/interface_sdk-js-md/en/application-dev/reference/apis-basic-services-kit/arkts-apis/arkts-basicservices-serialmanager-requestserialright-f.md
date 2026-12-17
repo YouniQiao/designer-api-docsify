@@ -14,7 +14,7 @@ function requestSerialRight(portId: number): Promise<boolean>
 
 Requests the permission for the app to access the serial port device. After the app exits, the access permission on the serial port device is automatically removed. After the app is restarted, the app needs to request the permission again. This API uses a promise to return the result. Generally, this API is called to request authorization from the user when the application attempts to access the serial port for the first time and detects that it does not have the permission. You can call [cancelSerialRight](arkts-basicservices-serialmanager-cancelserialright-f.md) to remove the permission.
 
-**Prerequisites**  
+**Prerequisites** 
 - You have called getPortList to obtain the port number.
 
 **Since:** 19

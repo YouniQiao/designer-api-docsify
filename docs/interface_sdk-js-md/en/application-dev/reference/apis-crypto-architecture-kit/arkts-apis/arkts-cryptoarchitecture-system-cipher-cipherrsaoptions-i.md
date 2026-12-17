@@ -75,6 +75,13 @@ Called when data fails to be encrypted or decrypted.
 
 **Type:** (data: string, code: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | string | Yes |  |
+| code | number | Yes |  |
+
 **Since:** 3
 
 **Deprecated since:** 11
@@ -114,6 +121,12 @@ success: (data: CipherResponse) => void
 Called when data is encrypted or decrypted successfully.
 
 **Type:** (data: CipherResponse) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | [CipherResponse](arkts-cryptoarchitecture-system-cipher-cipherresponse-i.md) | Yes |  |
 
 **Since:** 3
 

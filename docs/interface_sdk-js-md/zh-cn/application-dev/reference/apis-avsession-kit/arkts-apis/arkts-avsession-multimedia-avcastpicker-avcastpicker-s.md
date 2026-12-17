@@ -56,7 +56,7 @@ colorMode?: AVCastPickerColorMode
 
 显示模式。默认值为AUTO。
 
-- 当colorMode设置为AUTO时，跟随系统的深浅色模式的默认色值。  
+- 当colorMode设置为AUTO时，跟随系统的深浅色模式的默认色值。 
 - 当colorMode设置为DARK、LIGHT时，使用对应模式的系统预设色值。
 
 **类型：** [AVCastPickerColorMode](arkts-avsession-multimedia-avcastpickerparam-avcastpickercolormode-e.md)
@@ -145,6 +145,12 @@ onStateChange?: (state: AVCastPickerState) => void
 
 **类型：** (state: AVCastPickerState) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| state | [AVCastPickerState](arkts-avsession-multimedia-avcastpickerparam-avcastpickerstate-e.md) | 是 |  |
+
 **起始版本：** 11
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
@@ -161,7 +167,7 @@ pickerStyle?: AVCastPickerStyle
 
 投播样式。
 
-- 当sessionType是audio或者video时，默认值为STYLE_PANEL。  
+- 当sessionType是audio或者video时，默认值为STYLE_PANEL。 
 - 当sessionType是voice_call或者video_call时，默认值为STYLE_MENU，且不可修改为STYLE_PANEL。
 
 **类型：** [AVCastPickerStyle](arkts-avsession-multimedia-avcastpickerparam-avcastpickerstyle-e.md)

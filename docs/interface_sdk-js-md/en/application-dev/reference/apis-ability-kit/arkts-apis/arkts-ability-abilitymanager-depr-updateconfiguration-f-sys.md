@@ -20,7 +20,7 @@ Updates the configuration. This API uses an asynchronous callback to return the 
 
 **Substitutes:** [updateConfiguration](arkts-ability-abilitymanager-updateconfiguration-f-sys.md)
 
-**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+**Required permissions:** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-abilityManager-function updateConfiguration(config: Configuration, callback: AsyncCallback<void>): void--><!--Device-abilityManager-function updateConfiguration(config: Configuration, callback: AsyncCallback<void>): void-End-->
 
@@ -50,7 +50,7 @@ Updates the configuration. This API uses a promise to return the result.
 
 **Substitutes:** [updateConfiguration](arkts-ability-abilitymanager-updateconfiguration-f-sys.md)
 
-**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+**Required permissions:** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-abilityManager-function updateConfiguration(config: Configuration): Promise<void>--><!--Device-abilityManager-function updateConfiguration(config: Configuration): Promise<void>-End-->
 

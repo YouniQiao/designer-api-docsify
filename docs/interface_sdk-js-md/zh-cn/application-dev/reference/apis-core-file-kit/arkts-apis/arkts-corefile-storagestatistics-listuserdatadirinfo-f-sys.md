@@ -16,7 +16,7 @@ function listUserdataDirInfo(): Promise<Array<UserdataDirInfo>>
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.STORAGE_MANAGER
+**需要权限：** [ohos.permission.STORAGE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

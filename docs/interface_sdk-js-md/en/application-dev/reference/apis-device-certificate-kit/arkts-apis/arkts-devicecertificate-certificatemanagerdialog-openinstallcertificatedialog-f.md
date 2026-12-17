@@ -16,7 +16,7 @@ Opens the Certificate Management Install Certificate dialog box. After the certi
 
 **Since:** 14
 
-**Required permissions:** ohos.permission.ACCESS_CERT_MANAGER
+**Required permissions:** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -93,7 +93,7 @@ Opens the Certificate Management Install Certificate dialog box. After the certi
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ACCESS_CERT_MANAGER
+**Required permissions:** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 

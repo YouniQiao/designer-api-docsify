@@ -25,7 +25,7 @@ Adds custom DNS rules for the specified host of the current application. This AP
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 15.
 
@@ -86,7 +86,7 @@ Adds custom DNS rules for the specified host of the current application. This AP
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 15.
 

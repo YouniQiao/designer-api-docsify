@@ -16,7 +16,7 @@ Updates the remote grant status. This function enables or disables the remote au
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.MANAGE_TOOL_RUNTIME_PERMISSIONS
+**Required permissions:** [ohos.permission.MANAGE_TOOL_RUNTIME_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_tool_runtime_permissions)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 

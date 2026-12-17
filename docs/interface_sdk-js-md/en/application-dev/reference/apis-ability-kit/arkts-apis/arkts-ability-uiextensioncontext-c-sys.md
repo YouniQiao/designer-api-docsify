@@ -111,9 +111,9 @@ startAbilityForResultAsCaller(want: Want, options?: StartOptions): Promise<Abili
 
 Starts an ability with the caller information specified. The caller information is carried in **want** and identified at the system service layer. The ability can obtain the caller information from the **want** parameter in the **onCreate** lifecycle callback. When this API is used to start an ability, the caller information carried in **want** is not overwritten by the current application information. The system service layer can obtain the initial caller information. This API uses a promise to return the result.
 
-- Normally, you can call [terminateSelfWithResult](arkts-ability-uiabilitycontext-c.md#terminateselfwithresult-1) to terminate the ability. The result is returned to the caller.  
-- If an exception occurs, for example, the ability is killed, an error message, in which **resultCode** is **-1**,  
-is returned to the caller.  
+- Normally, you can call [terminateSelfWithResult](arkts-ability-uiabilitycontext-c.md#terminateselfwithresult-1) to terminate the ability. The result is returned to the caller. 
+- If an exception occurs, for example, the ability is killed, an error message, in which **resultCode** is **-1**, 
+is returned to the caller. 
 - If different applications call this API to start an ability that uses the singleton mode and then call [terminateSelfWithResult](arkts-ability-uiabilitycontext-c.md#terminateselfwithresult-1) to terminate the ability, the normal result is returned to the last caller, and an exception message, in which **resultCode** is **-1**, is returned to others.
 
 > **NOTE:** 
@@ -232,7 +232,7 @@ Starts a ServiceExtensionAbility under a specified system account. This API uses
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
+**Required permissions:** [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -361,7 +361,7 @@ Starts a second UIAbility after the first UIAbility instance is created, and dis
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.START_ABILITIES_FROM_BACKGROUND
+**Required permissions:** [ohos.permission.START_ABILITIES_FROM_BACKGROUND](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstart_abilities_from_background)
 
 **Model restriction:** This API can be used only in the stage model.
 

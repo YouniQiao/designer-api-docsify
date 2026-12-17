@@ -20,7 +20,7 @@ function recoverBackupBundleData(bundleName: string, userId: number, appIndex: n
 
 **起始版本：** 21
 
-**需要权限：** ohos.permission.RECOVER_BUNDLE
+**需要权限：** [ohos.permission.RECOVER_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrecover_bundle)
 
 <!--Device-bundleManager-function recoverBackupBundleData(bundleName: string, userId: int, appIndex: int): Promise<void>--><!--Device-bundleManager-function recoverBackupBundleData(bundleName: string, userId: int, appIndex: int): Promise<void>-End-->
 

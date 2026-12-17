@@ -16,7 +16,7 @@ Obtains the interception records by **userId**. You need to specify the paginati
 
 **Since:** 14
 
-**Required permissions:** ohos.permission.GET_NET_FIREWALL
+**Required permissions:** [ohos.permission.GET_NET_FIREWALL](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_net_firewall)
 
 <!--Device-netFirewall-function getInterceptedRecords(userId: int, requestParam: RequestParam): Promise<InterceptedRecordPage>--><!--Device-netFirewall-function getInterceptedRecords(userId: int, requestParam: RequestParam): Promise<InterceptedRecordPage>-End-->
 

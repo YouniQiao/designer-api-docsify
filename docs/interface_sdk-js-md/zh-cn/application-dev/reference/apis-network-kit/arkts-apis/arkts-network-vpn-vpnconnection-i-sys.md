@@ -30,7 +30,7 @@ destroy(callback: AsyncCallback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_VPN
+**需要权限：** [ohos.permission.MANAGE_VPN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_vpn)
 
 <!--Device-VpnConnection-destroy(callback: AsyncCallback<void>): void--><!--Device-VpnConnection-destroy(callback: AsyncCallback<void>): void-End-->
 
@@ -92,7 +92,7 @@ destroy(): Promise<void>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_VPN
+**需要权限：** [ohos.permission.MANAGE_VPN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_vpn)
 
 <!--Device-VpnConnection-destroy(): Promise<void>--><!--Device-VpnConnection-destroy(): Promise<void>-End-->
 
@@ -156,7 +156,7 @@ protect(socketFd: number, callback: AsyncCallback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_VPN
+**需要权限：** [ohos.permission.MANAGE_VPN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_vpn)
 
 <!--Device-VpnConnection-protect(socketFd: int, callback: AsyncCallback<void>): void--><!--Device-VpnConnection-protect(socketFd: int, callback: AsyncCallback<void>): void-End-->
 
@@ -239,7 +239,7 @@ protect(socketFd: number): Promise<void>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_VPN
+**需要权限：** [ohos.permission.MANAGE_VPN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_vpn)
 
 <!--Device-VpnConnection-protect(socketFd: int): Promise<void>--><!--Device-VpnConnection-protect(socketFd: int): Promise<void>-End-->
 
@@ -329,7 +329,7 @@ setUp(config: VpnConfig, callback: AsyncCallback<number>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_VPN
+**需要权限：** [ohos.permission.MANAGE_VPN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_vpn)
 
 <!--Device-VpnConnection-setUp(config: VpnConfig, callback: AsyncCallback<int>): void--><!--Device-VpnConnection-setUp(config: VpnConfig, callback: AsyncCallback<int>): void-End-->
 
@@ -410,7 +410,7 @@ setUp(config: VpnConfig): Promise<number>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_VPN
+**需要权限：** [ohos.permission.MANAGE_VPN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_vpn)
 
 <!--Device-VpnConnection-setUp(config: VpnConfig): Promise<int>--><!--Device-VpnConnection-setUp(config: VpnConfig): Promise<int>-End-->
 

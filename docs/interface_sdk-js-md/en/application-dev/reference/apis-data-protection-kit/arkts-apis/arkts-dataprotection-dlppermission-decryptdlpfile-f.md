@@ -23,7 +23,7 @@ This API decrypts DLP files into plaintext files, which is applicable to exporti
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.ENTERPRISE_ACCESS_DLP_FILE
+**Required permissions:** [ohos.permission.ENTERPRISE_ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_access_dlp_file)
 
 <!--Device-dlpPermission-function decryptDlpFile(dlpFd: number, plaintextFd: number): Promise<void>--><!--Device-dlpPermission-function decryptDlpFile(dlpFd: number, plaintextFd: number): Promise<void>-End-->
 

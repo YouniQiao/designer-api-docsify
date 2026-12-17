@@ -28,7 +28,7 @@ static addServerConfig(parameters: Record<string, Object>): Promise<DomainServer
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS
+**需要权限：** [ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_domain_account_server_configs)
 
 <!--Device-DomainServerConfigManager-static addServerConfig(parameters: Record<string, Object>): Promise<DomainServerConfig>--><!--Device-DomainServerConfigManager-static addServerConfig(parameters: Record<string, Object>): Promise<DomainServerConfig>-End-->
 
@@ -85,7 +85,7 @@ static getAccountServerConfig(domainAccountInfo: DomainAccountInfo): Promise<Dom
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS
+**需要权限：** [ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_domain_account_server_configs)
 
 <!--Device-DomainServerConfigManager-static getAccountServerConfig(domainAccountInfo: DomainAccountInfo): Promise<DomainServerConfig>--><!--Device-DomainServerConfigManager-static getAccountServerConfig(domainAccountInfo: DomainAccountInfo): Promise<DomainServerConfig>-End-->
 
@@ -139,7 +139,7 @@ static getAllServerConfigs(): Promise<Array<DomainServerConfig>>
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS
+**需要权限：** [ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_domain_account_server_configs)
 
 <!--Device-DomainServerConfigManager-static getAllServerConfigs(): Promise<Array<DomainServerConfig>>--><!--Device-DomainServerConfigManager-static getAllServerConfigs(): Promise<Array<DomainServerConfig>>-End-->
 
@@ -191,7 +191,7 @@ static getServerConfig(configId: string): Promise<DomainServerConfig>
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS
+**需要权限：** [ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_domain_account_server_configs)
 
 <!--Device-DomainServerConfigManager-static getServerConfig(configId: string): Promise<DomainServerConfig>--><!--Device-DomainServerConfigManager-static getServerConfig(configId: string): Promise<DomainServerConfig>-End-->
 
@@ -250,7 +250,7 @@ static removeServerConfig(configId: string): Promise<void>
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS
+**需要权限：** [ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_domain_account_server_configs)
 
 <!--Device-DomainServerConfigManager-static removeServerConfig(configId: string): Promise<void>--><!--Device-DomainServerConfigManager-static removeServerConfig(configId: string): Promise<void>-End-->
 
@@ -307,7 +307,7 @@ static updateServerConfig(configId: string, parameters: Record<string, Object>):
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS
+**需要权限：** [ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_domain_account_server_configs)
 
 <!--Device-DomainServerConfigManager-static updateServerConfig(configId: string, parameters: Record<string, Object>): Promise<DomainServerConfig>--><!--Device-DomainServerConfigManager-static updateServerConfig(configId: string, parameters: Record<string, Object>): Promise<DomainServerConfig>-End-->
 

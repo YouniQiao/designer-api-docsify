@@ -20,7 +20,7 @@ Subscribe BLE scan result.
 
 **Substitutes:** BLEDeviceFind
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-BLE-function on(type: 'BLEDeviceFind', callback: Callback<Array<ScanResult>>): void--><!--Device-BLE-function on(type: 'BLEDeviceFind', callback: Callback<Array<ScanResult>>): void-End-->
 

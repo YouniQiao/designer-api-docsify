@@ -26,7 +26,7 @@ import { connection } from '@kit.ConnectivityKit';
 | [cancelPairingDevice](arkts-connectivity-connection-cancelpairingdevice-f.md#cancelpairingdevice-2) | 取消当前应用发起的与对端设备的配对。使用Promise异步回调。 |
 | [connectAllowedProfiles](arkts-connectivity-connection-connectallowedprofiles-f.md#connectallowedprofiles-1) | 连接对端设备所支持的Profile（包括A2DP、HFP、HID和PAN），蓝牙子系统会识别对端设备支持的Profile类型。使用callback异步回调。 |
 | [connectAllowedProfiles](arkts-connectivity-connection-connectallowedprofiles-f.md#connectallowedprofiles-2) | 连接对端设备所支持的Profile（包括A2DP、HFP、HID和PAN），蓝牙子系统会识别对端设备支持的Profile类型。使用Promise异步回调。 |
-| [disconnectAllowedProfiles](arkts-connectivity-connection-disconnectallowedprofiles-f.md#disconnectallowedprofiles-2) | 断开对端设备支持的Profile。使用Promise异步回调。 |
+| [disconnectAllowedProfiles](arkts-connectivity-connection-disconnectallowedprofiles-f.md#disconnectallowedprofiles-1) | 断开对端设备支持的Profile。使用Promise异步回调。 |
 | [getBluetoothScanMode](arkts-connectivity-connection-getbluetoothscanmode-f.md#getbluetoothscanmode-1) | 获取蓝牙扫描模式。搭配[onScanModeChange](arkts-connectivity-connection-onscanmodechange-f.md#onscanmodechange-1)接口使用，可实时监听蓝牙扫描模式变更事件。 |
 | [getLastConnectionTime](arkts-connectivity-connection-getlastconnectiontime-f.md#getlastconnectiontime-1) | 获取对端蓝牙设备最近一次连接的时间点。使用Promise异步回调。 |
 | [getLocalName](arkts-connectivity-connection-getlocalname-f.md#getlocalname-1) | 获取本机蓝牙设备的名称。 |

@@ -16,7 +16,7 @@ A system application can call this API to obtain the current user's permission u
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.PERMISSION_USED_STATS
+**Required permissions:** [ohos.permission.PERMISSION_USED_STATS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpermission_used_stats)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -74,7 +74,7 @@ A system application can call this API to obtain the permission usage record tog
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.PERMISSION_USED_STATS
+**Required permissions:** [ohos.permission.PERMISSION_USED_STATS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpermission_used_stats)
 
 **Model restriction:** This API can be used only in the stage model.
 

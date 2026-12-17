@@ -16,7 +16,7 @@ Obtains all UIDs that match the policy. This API uses an asynchronous callback t
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_NET_STRATEGY
+**Required permissions:** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function getUidsByPolicy(policy: NetUidPolicy, callback: AsyncCallback<Array<int>>): void--><!--Device-policy-function getUidsByPolicy(policy: NetUidPolicy, callback: AsyncCallback<Array<int>>): void-End-->
 
@@ -67,7 +67,7 @@ Obtains all UIDs that match the policy. This API uses a promise to return the re
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_NET_STRATEGY
+**Required permissions:** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function getUidsByPolicy(policy: NetUidPolicy): Promise<Array<int>>--><!--Device-policy-function getUidsByPolicy(policy: NetUidPolicy): Promise<Array<int>>-End-->
 

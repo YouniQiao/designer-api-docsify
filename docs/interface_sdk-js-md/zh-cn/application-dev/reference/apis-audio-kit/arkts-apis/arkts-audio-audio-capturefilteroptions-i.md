@@ -49,7 +49,7 @@ usages: Array<StreamUsage>
 
 **需要权限：** 
 - API版本11+：N/A
-- API版本10：ohos.permission.CAPTURE_VOICE_DOWNLINK_AUDIO
+- API版本10：[ohos.permission.CAPTURE_VOICE_DOWNLINK_AUDIO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_voice_downlink_audio)
 
 <!--Device-CaptureFilterOptions-usages: Array<StreamUsage>--><!--Device-CaptureFilterOptions-usages: Array<StreamUsage>-End-->
 

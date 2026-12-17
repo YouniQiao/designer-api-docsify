@@ -16,7 +16,7 @@ function registerSuspendStateObserver(observer: SuspendStateObserver, stateList:
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.GET_SUSPEND_STATE
+**需要权限：** [ohos.permission.GET_SUSPEND_STATE](../../../security/AccessToken/permissions-for-system-apps-no-acl.md#ohospermissionget_suspend_state)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

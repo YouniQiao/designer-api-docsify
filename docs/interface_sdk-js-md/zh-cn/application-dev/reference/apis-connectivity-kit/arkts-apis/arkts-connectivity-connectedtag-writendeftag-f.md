@@ -20,7 +20,7 @@ function writeNdefTag(data: string): Promise<void>
 
 **替代接口：** [write](arkts-connectivity-connectedtag-write-f.md)
 
-**需要权限：** ohos.permission.NFC_TAG
+**需要权限：** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 <!--Device-connectedTag-function writeNdefTag(data: string): Promise<void>--><!--Device-connectedTag-function writeNdefTag(data: string): Promise<void>-End-->
 
@@ -67,7 +67,7 @@ function writeNdefTag(data: string, callback: AsyncCallback<void>): void
 
 **替代接口：** [write](arkts-connectivity-connectedtag-write-f.md)
 
-**需要权限：** ohos.permission.NFC_TAG
+**需要权限：** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 <!--Device-connectedTag-function writeNdefTag(data: string, callback: AsyncCallback<void>): void--><!--Device-connectedTag-function writeNdefTag(data: string, callback: AsyncCallback<void>): void-End-->
 

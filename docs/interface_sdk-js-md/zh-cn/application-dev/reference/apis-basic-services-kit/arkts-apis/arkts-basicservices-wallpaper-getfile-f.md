@@ -12,7 +12,7 @@ import { wallpaper } from '@kit.BasicServicesKit';
 function getFile(wallpaperType: WallpaperType, callback: AsyncCallback<number>): void
 ```
 
-获取指定类型的壁纸文件。使用callback异步回调。<br>  
+获取指定类型的壁纸文件。使用callback异步回调。<br> 
 > **说明：** 
 > 
 > 从 API version 8开始支持，从API version 9开始废弃。
@@ -21,7 +21,7 @@ function getFile(wallpaperType: WallpaperType, callback: AsyncCallback<number>):
 
 **废弃版本：** 9
 
-**需要权限：** ohos.permission.GET_WALLPAPER
+**需要权限：** [ohos.permission.GET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_wallpaper)
 
 <!--Device-wallpaper-function getFile(wallpaperType: WallpaperType, callback: AsyncCallback<number>): void--><!--Device-wallpaper-function getFile(wallpaperType: WallpaperType, callback: AsyncCallback<number>): void-End-->
 
@@ -55,7 +55,7 @@ wallpaper.getFile(wallpaper.WallpaperType.WALLPAPER_SYSTEM, (error: BusinessErro
 function getFile(wallpaperType: WallpaperType): Promise<number>
 ```
 
-获取指定类型的壁纸文件。使用Promise异步回调。<br>  
+获取指定类型的壁纸文件。使用Promise异步回调。<br> 
 > **说明：** 
 > 
 > 从 API version 8开始支持，从API version 9开始废弃。
@@ -64,7 +64,7 @@ function getFile(wallpaperType: WallpaperType): Promise<number>
 
 **废弃版本：** 9
 
-**需要权限：** ohos.permission.GET_WALLPAPER
+**需要权限：** [ohos.permission.GET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_wallpaper)
 
 <!--Device-wallpaper-function getFile(wallpaperType: WallpaperType): Promise<number>--><!--Device-wallpaper-function getFile(wallpaperType: WallpaperType): Promise<number>-End-->
 

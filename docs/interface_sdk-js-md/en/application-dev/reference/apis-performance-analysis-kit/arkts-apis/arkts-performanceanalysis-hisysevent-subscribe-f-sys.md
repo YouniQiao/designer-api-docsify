@@ -16,7 +16,7 @@ Subscribes to real-time system events that occur occasionally or occur in a low 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.READ_DFX_SYSEVENT
+**Required permissions:** [ohos.permission.READ_DFX_SYSEVENT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionread_dfx_sysevent)
 
 <!--Device-hiSysEvent-function subscribe(rules: QueryRule[]): long--><!--Device-hiSysEvent-function subscribe(rules: QueryRule[]): long-End-->
 
@@ -42,7 +42,7 @@ Subscribes to real-time system events that occur occasionally or occur in a low 
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. An attempt was made to read system event forbidden by permission: ohos.permission.READ_DFX_SYSEVENT. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | System API is not allowed called by Non-system application. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified.         2. Incorrect parameter types.         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified.  2. Incorrect parameter types.  3. Parameter verification failed. |
 | [11200301](../errorcode-hisysevent-sys.md#11200301-number-of-query-rules-exceeding-the-limit) | The number of query rules exceeds the limit. |
 | [11200302](../errorcode-hisysevent-sys.md#11200302-invalid-query-rule) | Invalid query rule. |
 

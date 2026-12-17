@@ -22,7 +22,7 @@ hidePanel?: boolean
 
 Whether to hide the [notification center](../../../notification/notification-glossary.md#notification-center) when the button is clicked. The default value is false.
 
-- true: yes.  
+- true: yes. 
 - false: no.
 
 **Type:** boolean

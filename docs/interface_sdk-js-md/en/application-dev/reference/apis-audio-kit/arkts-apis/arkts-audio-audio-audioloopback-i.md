@@ -38,7 +38,7 @@ Enable or disable audio loopback. When audio loopback is enabled, the system aut
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.MICROPHONE
+**Required permissions:** [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 <!--Device-AudioLoopback-enable(enable: boolean): Promise<boolean>--><!--Device-AudioLoopback-enable(enable: boolean): Promise<boolean>-End-->
 

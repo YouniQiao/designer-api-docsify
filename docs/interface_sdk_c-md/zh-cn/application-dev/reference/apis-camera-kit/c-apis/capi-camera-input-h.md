@@ -352,7 +352,7 @@ typedef void (*OH_CameraInput_OnOcclusionDetectionCallback)(const Camera_Input* 
 | 参数项 | 描述 |
 | -- | -- |
 | [const Camera_Input](capi-oh-camera-camera-input.md)\* cameraInput | 传递回调的Camera_Input。 |
-| [Camera_OcclusionDetectionResult](capi-oh-camera-camera-occlusiondetectionresult.md) occlusionDetectionResult | 相机镜头遮挡、脏污检测结果。 |
+| [Camera_OcclusionDetectionResult](capi-camera-camera-occlusiondetectionresult.md) occlusionDetectionResult | 相机镜头遮挡、脏污检测结果。 |
 
 ### OH_CameraInput_RegisterOcclusionDetectionCallback()
 

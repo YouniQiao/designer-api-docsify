@@ -23,7 +23,7 @@ function queryBundleStateInfoByInterval(
 
 **废弃版本：** 9
 
-**需要权限：** ohos.permission.BUNDLE_ACTIVE_INFO
+**需要权限：** [ohos.permission.BUNDLE_ACTIVE_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbundle_active_info)
 
 <!--Device-bundleState-function queryBundleStateInfoByInterval(    byInterval: IntervalType,    begin: number,    end: number,    callback: AsyncCallback<Array<BundleStateInfo>>  ): void--><!--Device-bundleState-function queryBundleStateInfoByInterval(    byInterval: IntervalType,    begin: number,    end: number,    callback: AsyncCallback<Array<BundleStateInfo>>  ): void-End-->
 
@@ -79,7 +79,7 @@ function queryBundleStateInfoByInterval(
 
 **废弃版本：** 9
 
-**需要权限：** ohos.permission.BUNDLE_ACTIVE_INFO
+**需要权限：** [ohos.permission.BUNDLE_ACTIVE_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbundle_active_info)
 
 <!--Device-bundleState-function queryBundleStateInfoByInterval(    byInterval: IntervalType,    begin: number,    end: number  ): Promise<Array<BundleStateInfo>>--><!--Device-bundleState-function queryBundleStateInfoByInterval(    byInterval: IntervalType,    begin: number,    end: number  ): Promise<Array<BundleStateInfo>>-End-->
 

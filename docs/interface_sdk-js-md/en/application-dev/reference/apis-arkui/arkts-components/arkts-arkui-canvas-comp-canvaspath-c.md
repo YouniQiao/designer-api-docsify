@@ -199,7 +199,7 @@ Draws a straight line from the current point to the target point.
 moveTo(x: number, y: number): void
 ```
 
-Moves the current coordinate point of the path to the target point, without drawing a line during the movement.  
+Moves the current coordinate point of the path to the target point, without drawing a line during the movement. 
 > **NOTE:** 
 > 
 > In versions earlier than API version 18, if the **moveTo** API is not executed or the **moveTo**

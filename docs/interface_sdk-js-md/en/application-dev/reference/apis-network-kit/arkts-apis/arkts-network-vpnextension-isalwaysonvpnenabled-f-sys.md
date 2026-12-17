@@ -16,7 +16,7 @@ Obtains the status of the **always on** mode. This API uses a promise to return 
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.MANAGE_VPN
+**Required permissions:** [ohos.permission.MANAGE_VPN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_vpn)
 
 **Model restriction:** This API can be used only in the stage model.
 

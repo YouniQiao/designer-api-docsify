@@ -192,9 +192,9 @@ supportOriginPort?: boolean
 
 Origin is an HTTP request header field in the WebSocket handshake request, used to identify the request source, based on which the server can perform source verification. This parameter controls whether the Origin field carries a custom port number. The default value is **false**. When set to **true**:
 
-- After the [connect](arkts-network-websocket-websocket-i.md#connect-3) API is called, if the protocol specified in the first  
-parameter **url** is **ws** and the explicitly specified port number is not 80, the Origin field carries the corresponding port; otherwise, no port number is carried.  
-- After the [connect](arkts-network-websocket-websocket-i.md#connect-3) API is called, if the protocol specified in the first  
+- After the [connect](arkts-network-websocket-websocket-i.md#connect-3) API is called, if the protocol specified in the first 
+parameter **url** is **ws** and the explicitly specified port number is not 80, the Origin field carries the corresponding port; otherwise, no port number is carried. 
+- After the [connect](arkts-network-websocket-websocket-i.md#connect-3) API is called, if the protocol specified in the first 
 parameter **url** is **wss** and the explicitly specified port number is not 443, the Origin field carries the corresponding port number; otherwise, no port number is carried.
 
 When set to **false**, the Origin field does not carry a port number.

@@ -17,10 +17,10 @@ function save(options: ScreenshotOptions, callback: AsyncCallback<image.PixelMap
 **起始版本：** 7
 
 **需要权限：** 
-- API版本26+：ohos.permission.CUSTOM_SCREEN_CAPTURE or ohos.permission.CAPTURE_SCREEN or ohos.permission.CUSTOM_SCREEN_RECORDING
+- API版本26+：[ohos.permission.CUSTOM_SCREEN_CAPTURE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissioncustom_screen_capture) or [ohos.permission.CAPTURE_SCREEN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_screen) or [ohos.permission.CUSTOM_SCREEN_RECORDING](../../../security/AccessToken/restricted-permissions.md#ohospermissioncustom_screen_recording)
 - API版本25：N/A
-- API版本22-24：ohos.permission.CAPTURE_SCREEN or ohos.permission.CUSTOM_SCREEN_RECORDING
-- API版本7-21：ohos.permission.CAPTURE_SCREEN
+- API版本22-24：[ohos.permission.CAPTURE_SCREEN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_screen) or [ohos.permission.CUSTOM_SCREEN_RECORDING](../../../security/AccessToken/restricted-permissions.md#ohospermissioncustom_screen_recording)
+- API版本7-21：[ohos.permission.CAPTURE_SCREEN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_screen)
 
 <!--Device-screenshot-function save(options: ScreenshotOptions, callback: AsyncCallback<image.PixelMap>): void--><!--Device-screenshot-function save(options: ScreenshotOptions, callback: AsyncCallback<image.PixelMap>): void-End-->
 
@@ -89,10 +89,10 @@ function save(callback: AsyncCallback<image.PixelMap>): void
 **起始版本：** 7
 
 **需要权限：** 
-- API版本26+：ohos.permission.CUSTOM_SCREEN_CAPTURE or ohos.permission.CAPTURE_SCREEN or ohos.permission.CUSTOM_SCREEN_RECORDING
+- API版本26+：[ohos.permission.CUSTOM_SCREEN_CAPTURE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissioncustom_screen_capture) or [ohos.permission.CAPTURE_SCREEN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_screen) or [ohos.permission.CUSTOM_SCREEN_RECORDING](../../../security/AccessToken/restricted-permissions.md#ohospermissioncustom_screen_recording)
 - API版本25：N/A
-- API版本22-24：ohos.permission.CAPTURE_SCREEN or ohos.permission.CUSTOM_SCREEN_RECORDING
-- API版本7-21：ohos.permission.CAPTURE_SCREEN
+- API版本22-24：[ohos.permission.CAPTURE_SCREEN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_screen) or [ohos.permission.CUSTOM_SCREEN_RECORDING](../../../security/AccessToken/restricted-permissions.md#ohospermissioncustom_screen_recording)
+- API版本7-21：[ohos.permission.CAPTURE_SCREEN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_screen)
 
 <!--Device-screenshot-function save(callback: AsyncCallback<image.PixelMap>): void--><!--Device-screenshot-function save(callback: AsyncCallback<image.PixelMap>): void-End-->
 
@@ -145,10 +145,10 @@ function save(options?: ScreenshotOptions): Promise<image.PixelMap>
 **起始版本：** 7
 
 **需要权限：** 
-- API版本26+：ohos.permission.CUSTOM_SCREEN_CAPTURE or ohos.permission.CAPTURE_SCREEN or ohos.permission.CUSTOM_SCREEN_RECORDING
+- API版本26+：[ohos.permission.CUSTOM_SCREEN_CAPTURE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissioncustom_screen_capture) or [ohos.permission.CAPTURE_SCREEN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_screen) or [ohos.permission.CUSTOM_SCREEN_RECORDING](../../../security/AccessToken/restricted-permissions.md#ohospermissioncustom_screen_recording)
 - API版本25：N/A
-- API版本22-24：ohos.permission.CAPTURE_SCREEN or ohos.permission.CUSTOM_SCREEN_RECORDING
-- API版本7-21：ohos.permission.CAPTURE_SCREEN
+- API版本22-24：[ohos.permission.CAPTURE_SCREEN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_screen) or [ohos.permission.CUSTOM_SCREEN_RECORDING](../../../security/AccessToken/restricted-permissions.md#ohospermissioncustom_screen_recording)
+- API版本7-21：[ohos.permission.CAPTURE_SCREEN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_screen)
 
 <!--Device-screenshot-function save(options?: ScreenshotOptions): Promise<image.PixelMap>--><!--Device-screenshot-function save(options?: ScreenshotOptions): Promise<image.PixelMap>-End-->
 

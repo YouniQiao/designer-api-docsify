@@ -554,12 +554,12 @@ Sets the number of columns or rows in the **List** component. (When the **List**
 
 The following example describes how to set the number of columns:
 
-- If **value** is a number, the number of columns is specified based on the number.  
-- If **value** is of the **LengthConstrain** type, **minLength** in **LengthConstrain** indicates the minimum  
-column width. The **List** component calculates the maximum number of columns based on its minimum column width. In addition, **LengthConstrain** is passed to the child components of the **List** component as the maximum and minimum layout width constraints. These constraints take effect when the child components do not have a specified width.  
-- Each list item group occupies one row in multi-column mode. Its child list items are arranged based on the  
-**lanes** attribute of the list.  
-- If **value** is of the **LengthConstrain** type, the number of columns in **ListItemGroup** is calculated based  
+- If **value** is a number, the number of columns is specified based on the number. 
+- If **value** is of the **LengthConstrain** type, **minLength** in **LengthConstrain** indicates the minimum 
+column width. The **List** component calculates the maximum number of columns based on its minimum column width. In addition, **LengthConstrain** is passed to the child components of the **List** component as the maximum and minimum layout width constraints. These constraints take effect when the child components do not have a specified width. 
+- Each list item group occupies one row in multi-column mode. Its child list items are arranged based on the 
+**lanes** attribute of the list. 
+- If **value** is of the **LengthConstrain** type, the number of columns in **ListItemGroup** is calculated based 
 on the width of **ListItemGroup**. Therefore, when the width of **ListItemGroup** is different from that of the **List** component, the number of columns in **ListItemGroup** may be different from that in the **List** component.
 
 **Since:** 9
@@ -1142,7 +1142,7 @@ The provider returns the placeholder description of an item: **id** refers to a 
 <br>**NOTE:** <br>
 1. This attribute is opt-in: if it is not set, the **List** component keeps the current behavior,
 including the semantics of **syncLoad**.
-2. The placeholder template must be a global, parameterless  
+2. The placeholder template must be a global, parameterless 
 **@Builder({ isPlaceholder: true })** function that performs read-only static rendering.
 3. After the real item has been created, it is re-laid out under the normal layout constraints of
 [ListItem](arkts-arkui-listitem-comp.md) and replaces the placeholder, keeping the scroll anchor.

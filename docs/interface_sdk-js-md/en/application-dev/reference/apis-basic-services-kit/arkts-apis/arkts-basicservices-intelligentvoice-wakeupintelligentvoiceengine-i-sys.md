@@ -30,7 +30,7 @@ Obtains the value of an intelligent voice parameter. This method uses an asynchr
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-WakeupIntelligentVoiceEngine-getParameter(key: string, callback: AsyncCallback<string>): void--><!--Device-WakeupIntelligentVoiceEngine-getParameter(key: string, callback: AsyncCallback<string>): void-End-->
 
@@ -84,7 +84,7 @@ Obtains the value of an intelligent voice parameter. This method uses a promise 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-WakeupIntelligentVoiceEngine-getParameter(key: string): Promise<string>--><!--Device-WakeupIntelligentVoiceEngine-getParameter(key: string): Promise<string>-End-->
 
@@ -141,7 +141,7 @@ Gets pulse-code modulation audio. This method uses a promise to return the resul
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-WakeupIntelligentVoiceEngine-getPcm(): Promise<ArrayBuffer>--><!--Device-WakeupIntelligentVoiceEngine-getPcm(): Promise<ArrayBuffer>-End-->
 
@@ -192,7 +192,7 @@ Obtains the supported regions, This method uses an asynchronous callback to retu
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-WakeupIntelligentVoiceEngine-getSupportedRegions(callback: AsyncCallback<Array<string>>): void--><!--Device-WakeupIntelligentVoiceEngine-getSupportedRegions(callback: AsyncCallback<Array<string>>): void-End-->
 
@@ -243,7 +243,7 @@ Obtains the supported regions, This method uses a promise to return the query re
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-WakeupIntelligentVoiceEngine-getSupportedRegions(): Promise<Array<string>>--><!--Device-WakeupIntelligentVoiceEngine-getSupportedRegions(): Promise<Array<string>>-End-->
 
@@ -292,7 +292,7 @@ Unsubscribes wakeup intelligent voice events.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-WakeupIntelligentVoiceEngine-off(type: 'wakeupIntelligentVoiceEvent', callback?: Callback<WakeupIntelligentVoiceEngineCallbackInfo>): void--><!--Device-WakeupIntelligentVoiceEngine-off(type: 'wakeupIntelligentVoiceEvent', callback?: Callback<WakeupIntelligentVoiceEngineCallbackInfo>): void-End-->
 
@@ -335,7 +335,7 @@ Subscribes wakeup intelligent voice events. When wakeup intelligent voice events
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-WakeupIntelligentVoiceEngine-on(type: 'wakeupIntelligentVoiceEvent', callback: Callback<WakeupIntelligentVoiceEngineCallbackInfo>): void--><!--Device-WakeupIntelligentVoiceEngine-on(type: 'wakeupIntelligentVoiceEvent', callback: Callback<WakeupIntelligentVoiceEngineCallbackInfo>): void-End-->
 
@@ -382,7 +382,7 @@ Reads the buffer from wakeup engine. This method uses a promise to return the re
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-WakeupIntelligentVoiceEngine-read(): Promise<ArrayBuffer>--><!--Device-WakeupIntelligentVoiceEngine-read(): Promise<ArrayBuffer>-End-->
 
@@ -434,7 +434,7 @@ Releases the engine, This method uses an asynchronous callback to return the res
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-WakeupIntelligentVoiceEngine-release(callback: AsyncCallback<void>): void--><!--Device-WakeupIntelligentVoiceEngine-release(callback: AsyncCallback<void>): void-End-->
 
@@ -484,7 +484,7 @@ Releases the engine, This method uses a promise to return the result.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-WakeupIntelligentVoiceEngine-release(): Promise<void>--><!--Device-WakeupIntelligentVoiceEngine-release(): Promise<void>-End-->
 
@@ -532,7 +532,7 @@ Sets an intelligent voice parameter. This method uses an asynchronous callback t
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-WakeupIntelligentVoiceEngine-setParameter(key: string, value: string, callback: AsyncCallback<void>): void--><!--Device-WakeupIntelligentVoiceEngine-setParameter(key: string, value: string, callback: AsyncCallback<void>): void-End-->
 
@@ -586,7 +586,7 @@ Sets an intelligent voice parameter. This method uses a promise to return the re
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-WakeupIntelligentVoiceEngine-setParameter(key: string, value: string): Promise<void>--><!--Device-WakeupIntelligentVoiceEngine-setParameter(key: string, value: string): Promise<void>-End-->
 
@@ -643,7 +643,7 @@ Sets sensibility, This method uses an asynchronous callback to return the result
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-WakeupIntelligentVoiceEngine-setSensibility(sensibility: SensibilityType, callback: AsyncCallback<void>): void--><!--Device-WakeupIntelligentVoiceEngine-setSensibility(sensibility: SensibilityType, callback: AsyncCallback<void>): void-End-->
 
@@ -696,7 +696,7 @@ Sets sensibility, This method uses a promise to return the result.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-WakeupIntelligentVoiceEngine-setSensibility(sensibility: SensibilityType): Promise<void>--><!--Device-WakeupIntelligentVoiceEngine-setSensibility(sensibility: SensibilityType): Promise<void>-End-->
 
@@ -752,7 +752,7 @@ Sets wakeup hap information, This method uses an asynchronous callback to return
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-WakeupIntelligentVoiceEngine-setWakeupHapInfo(info: WakeupHapInfo, callback: AsyncCallback<void>): void--><!--Device-WakeupIntelligentVoiceEngine-setWakeupHapInfo(info: WakeupHapInfo, callback: AsyncCallback<void>): void-End-->
 
@@ -810,7 +810,7 @@ Sets wakeup hap information, This method uses a promise to return the result.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-WakeupIntelligentVoiceEngine-setWakeupHapInfo(info: WakeupHapInfo): Promise<void>--><!--Device-WakeupIntelligentVoiceEngine-setWakeupHapInfo(info: WakeupHapInfo): Promise<void>-End-->
 
@@ -870,7 +870,7 @@ Starts the capturer. This method uses a promise to return the result.
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE and ohos.permission.MICROPHONE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice) and [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 <!--Device-WakeupIntelligentVoiceEngine-startCapturer(channels: int): Promise<void>--><!--Device-WakeupIntelligentVoiceEngine-startCapturer(channels: int): Promise<void>-End-->
 
@@ -896,7 +896,7 @@ Starts the capturer. This method uses a promise to return the result.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Not system application. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. 3.Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. 3.Parameter verification failed. |
 | [22700102](../errorcode-intelligentVoice.md#22700102-invalid-parameter) | Invalid parameter. |
 | [22700105](../errorcode-intelligentVoice.md#22700105-failed-to-start-the-capturer) | Start capturer failed. |
 | [22700107](../errorcode-intelligentVoice.md#22700107-system-error) | System error. |
@@ -928,7 +928,7 @@ Stops the capturer. This method uses a promise to return the result.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MANAGE_INTELLIGENT_VOICE
+**Required permissions:** [ohos.permission.MANAGE_INTELLIGENT_VOICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_intelligent_voice)
 
 <!--Device-WakeupIntelligentVoiceEngine-stopCapturer(): Promise<void>--><!--Device-WakeupIntelligentVoiceEngine-stopCapturer(): Promise<void>-End-->
 

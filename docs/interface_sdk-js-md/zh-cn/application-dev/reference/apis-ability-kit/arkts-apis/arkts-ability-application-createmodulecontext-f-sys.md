@@ -22,7 +22,7 @@ export function createModuleContext(context: Context, bundleName: string, module
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
+**需要权限：** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -16,7 +16,7 @@ function addAccessoryRight(tokenId: number, accessory: USBAccessory): void
 
 **起始版本：** 14
 
-**需要权限：** ohos.permission.MANAGE_USB_CONFIG
+**需要权限：** [ohos.permission.MANAGE_USB_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_usb_config)
 
 <!--Device-usbManager-function addAccessoryRight(tokenId: int, accessory: USBAccessory): void--><!--Device-usbManager-function addAccessoryRight(tokenId: int, accessory: USBAccessory): void-End-->
 

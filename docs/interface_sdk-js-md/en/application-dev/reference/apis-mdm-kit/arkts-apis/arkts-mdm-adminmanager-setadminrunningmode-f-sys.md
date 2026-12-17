@@ -16,7 +16,7 @@ Sets the running mode of the device administrator application.
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.MANAGE_ENTERPRISE_DEVICE_ADMIN
+**Required permissions:** ohos.permission.MANAGE_ENTERPRISE_DEVICE_ADMIN(only available for system applications)
 
 **Model restriction:** This API can be used only in the stage model.
 

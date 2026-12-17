@@ -12,7 +12,7 @@ export interface StepCounterResponse
 
 **替代接口：** [PedometerResponse](arkts-sensorservice-sensor-pedometerresponse-i.md)
 
-**需要权限：** ohos.permission.ACTIVITY_MOTION
+**需要权限：** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 <!--Device-unnamed-export interface StepCounterResponse--><!--Device-unnamed-export interface StepCounterResponse-End-->
 
@@ -40,7 +40,7 @@ steps: number
 
 **替代接口：** [steps](arkts-sensorservice-sensor-pedometerresponse-i.md#steps)
 
-**需要权限：** ohos.permission.ACTIVITY_MOTION
+**需要权限：** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 

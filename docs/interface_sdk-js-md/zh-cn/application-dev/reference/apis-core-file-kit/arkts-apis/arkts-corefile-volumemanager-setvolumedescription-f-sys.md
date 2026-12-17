@@ -16,7 +16,7 @@ function setVolumeDescription(uuid: string, description: string, callback: Async
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MOUNT_UNMOUNT_MANAGER
+**需要权限：** [ohos.permission.MOUNT_UNMOUNT_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmount_unmount_manager)
 
 <!--Device-volumeManager-function setVolumeDescription(uuid: string, description: string, callback: AsyncCallback<void>): void--><!--Device-volumeManager-function setVolumeDescription(uuid: string, description: string, callback: AsyncCallback<void>): void-End-->
 
@@ -75,7 +75,7 @@ function setVolumeDescription(uuid: string, description: string): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MOUNT_UNMOUNT_MANAGER
+**需要权限：** [ohos.permission.MOUNT_UNMOUNT_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmount_unmount_manager)
 
 <!--Device-volumeManager-function setVolumeDescription(uuid: string, description: string): Promise<void>--><!--Device-volumeManager-function setVolumeDescription(uuid: string, description: string): Promise<void>-End-->
 

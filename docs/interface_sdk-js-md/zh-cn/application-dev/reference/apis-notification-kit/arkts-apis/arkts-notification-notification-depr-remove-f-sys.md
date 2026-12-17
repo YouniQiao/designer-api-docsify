@@ -25,7 +25,7 @@ function remove(
 
 **替代接口：** [remove](arkts-notification-notificationsubscribe-remove-f-sys.md#remove-1)(bundle: BundleOption, notificationKey: NotificationKey, reason: RemoveReason, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function remove(    bundle: BundleOption,    notificationKey: NotificationKey,    reason: RemoveReason,    callback: AsyncCallback<void>  ): void--><!--Device-notification-function remove(    bundle: BundleOption,    notificationKey: NotificationKey,    reason: RemoveReason,    callback: AsyncCallback<void>  ): void-End-->
 
@@ -83,7 +83,7 @@ function remove(bundle: BundleOption, notificationKey: NotificationKey, reason: 
 
 **替代接口：** [remove](arkts-notification-notificationsubscribe-remove-f-sys.md#remove-2)(bundle: BundleOption, notificationKey: NotificationKey, reason: RemoveReason)
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function remove(bundle: BundleOption, notificationKey: NotificationKey, reason: RemoveReason): Promise<void>--><!--Device-notification-function remove(bundle: BundleOption, notificationKey: NotificationKey, reason: RemoveReason): Promise<void>-End-->
 
@@ -143,7 +143,7 @@ function remove(hashCode: string, reason: RemoveReason, callback: AsyncCallback<
 
 **替代接口：** [remove](arkts-notification-notificationsubscribe-remove-f-sys.md#remove-3)(hashCode: string, reason: RemoveReason, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function remove(hashCode: string, reason: RemoveReason, callback: AsyncCallback<void>): void--><!--Device-notification-function remove(hashCode: string, reason: RemoveReason, callback: AsyncCallback<void>): void-End-->
 
@@ -195,7 +195,7 @@ function remove(hashCode: string, reason: RemoveReason): Promise<void>
 
 **替代接口：** [remove](arkts-notification-notificationsubscribe-remove-f-sys.md#remove-5)(hashCode: string, reason: RemoveReason)
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function remove(hashCode: string, reason: RemoveReason): Promise<void>--><!--Device-notification-function remove(hashCode: string, reason: RemoveReason): Promise<void>-End-->
 

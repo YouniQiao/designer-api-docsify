@@ -20,7 +20,7 @@ function createVlanInterface(ifName: string, vlanId: number): Promise<void>
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.CONNECTIVITY_INTERNAL
+**需要权限：** [ohos.permission.CONNECTIVITY_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnectivity_internal)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

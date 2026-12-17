@@ -20,7 +20,7 @@ function getSystemUserAuthInstance(authParam: AuthParam): SystemUserAuthInstance
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.ACCESS_USER_AUTH_INTERNAL
+**需要权限：** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-userAuth-function getSystemUserAuthInstance(authParam: AuthParam): SystemUserAuthInstance--><!--Device-userAuth-function getSystemUserAuthInstance(authParam: AuthParam): SystemUserAuthInstance-End-->
 

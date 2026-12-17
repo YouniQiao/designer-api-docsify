@@ -22,7 +22,7 @@ function generateDlpFileForEnterprise(plaintextFd: number, dlpFd: number, proper
 
 **起始版本：** 21
 
-**需要权限：** ohos.permission.ENTERPRISE_ACCESS_DLP_FILE
+**需要权限：** [ohos.permission.ENTERPRISE_ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_access_dlp_file)
 
 <!--Device-dlpPermission-function generateDlpFileForEnterprise(plaintextFd: number, dlpFd: number, property: DLPProperty, customProperty: CustomProperty): Promise<void>--><!--Device-dlpPermission-function generateDlpFileForEnterprise(plaintextFd: number, dlpFd: number, property: DLPProperty, customProperty: CustomProperty): Promise<void>-End-->
 

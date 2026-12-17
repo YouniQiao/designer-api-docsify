@@ -22,7 +22,7 @@ function getPairedDevices(): Array<string>
 
 **替代接口：** [getPairedDevices](arkts-connectivity-bluetoothmanager-getpaireddevices-f.md)
 
-**需要权限：** ohos.permission.USE_BLUETOOTH
+**需要权限：** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-bluetooth-function getPairedDevices(): Array<string>--><!--Device-bluetooth-function getPairedDevices(): Array<string>-End-->
 

@@ -16,7 +16,7 @@ function setSilentReminderEnabled(bundle: BundleOption, enabled: boolean): Promi
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notificationManager-function setSilentReminderEnabled(bundle: BundleOption, enabled: boolean): Promise<void>--><!--Device-notificationManager-function setSilentReminderEnabled(bundle: BundleOption, enabled: boolean): Promise<void>-End-->
 

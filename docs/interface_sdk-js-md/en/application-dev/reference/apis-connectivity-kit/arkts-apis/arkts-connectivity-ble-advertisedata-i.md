@@ -36,7 +36,7 @@ This parameter cannot be used with **includeDeviceName**.
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.MANAGE_BLUETOOTH_ADVERTISER_NAME
+**Required permissions:** [ohos.permission.MANAGE_BLUETOOTH_ADVERTISER_NAME](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_bluetooth_advertiser_name)
 
 **Model restriction:** This API can be used only in the stage model.
 

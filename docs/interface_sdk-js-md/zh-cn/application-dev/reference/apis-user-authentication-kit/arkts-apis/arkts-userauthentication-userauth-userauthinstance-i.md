@@ -38,7 +38,7 @@ cancel(): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_BIOMETRIC
+**需要权限：** [ohos.permission.ACCESS_BIOMETRIC](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_biometric)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 
@@ -384,8 +384,8 @@ start(): void
 **起始版本：** 10
 
 **需要权限：** 
-- API版本20+：ohos.permission.ACCESS_BIOMETRIC or ohos.permission.USER_AUTH_FROM_BACKGROUND
-- API版本10-19：ohos.permission.ACCESS_BIOMETRIC
+- API版本20+：[ohos.permission.ACCESS_BIOMETRIC](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_biometric) or [ohos.permission.USER_AUTH_FROM_BACKGROUND](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuser_auth_from_background)
+- API版本10-19：[ohos.permission.ACCESS_BIOMETRIC](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_biometric)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 

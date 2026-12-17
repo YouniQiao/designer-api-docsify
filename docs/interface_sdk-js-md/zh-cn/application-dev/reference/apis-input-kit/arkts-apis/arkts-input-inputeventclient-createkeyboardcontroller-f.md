@@ -17,7 +17,7 @@ function createKeyboardController(): Promise<KeyboardController>
 **起始版本：** 26.0.0
 
 **需要权限：** 
-- API版本26+：ohos.permission.CONTROL_DEVICE or ohos.permission.ENTERPRISE_CONTROL_DEVICE
+- API版本26+：[ohos.permission.CONTROL_DEVICE](../../../security/AccessToken/restricted-permissions.md#ohospermissioncontrol_device) or [ohos.permission.ENTERPRISE_CONTROL_DEVICE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_control_device)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

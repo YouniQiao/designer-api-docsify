@@ -6,7 +6,7 @@ export type UIAbilityContext = _UIAbilityContext.default
 
 Defines the context environment for the [UIAbility](arkts-ability-app-ability-uiability-uiability-c.md). It inherits from Context.
 
-**Type:** _UIAbilityContext.default
+**Type:** [_UIAbilityContext.default](../../apis-ability-kit/arkts-apis/arkts-ability-application/uiabilitycontext.md)
 
 **Since:** 9
 

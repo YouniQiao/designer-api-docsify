@@ -20,7 +20,7 @@ function getOAID(callback: AsyncCallback<string>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.APP_TRACKING_CONSENT
+**需要权限：** [ohos.permission.APP_TRACKING_CONSENT](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapp_tracking_consent)
 
 <!--Device-identifier-function getOAID(callback: AsyncCallback<string>): void--><!--Device-identifier-function getOAID(callback: AsyncCallback<string>): void-End-->
 
@@ -68,7 +68,7 @@ function getOAID(): Promise<string>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.APP_TRACKING_CONSENT
+**需要权限：** [ohos.permission.APP_TRACKING_CONSENT](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapp_tracking_consent)
 
 <!--Device-identifier-function getOAID(): Promise<string>--><!--Device-identifier-function getOAID(): Promise<string>-End-->
 

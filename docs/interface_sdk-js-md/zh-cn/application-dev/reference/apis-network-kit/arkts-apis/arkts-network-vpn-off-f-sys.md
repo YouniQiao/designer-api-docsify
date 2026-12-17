@@ -16,7 +16,7 @@ function off(type: 'connect', callback?: Callback<VpnConnectState>): void
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.MANAGE_VPN
+**需要权限：** [ohos.permission.MANAGE_VPN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_vpn)
 
 <!--Device-vpn-function off(type: 'connect', callback?: Callback<VpnConnectState>): void--><!--Device-vpn-function off(type: 'connect', callback?: Callback<VpnConnectState>): void-End-->
 
@@ -53,7 +53,7 @@ function off(type: 'connectMulti', callback?: Callback<MultiVpnConnectState>): v
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.MANAGE_VPN
+**需要权限：** [ohos.permission.MANAGE_VPN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_vpn)
 
 <!--Device-vpn-function off(type: 'connectMulti', callback?: Callback<MultiVpnConnectState>): void--><!--Device-vpn-function off(type: 'connectMulti', callback?: Callback<MultiVpnConnectState>): void-End-->
 

@@ -16,7 +16,7 @@ function getBundlesLocalFilePresentStatus(bundleNames: Array<string>): Promise<A
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 <!--Device-cloudSyncManager-function getBundlesLocalFilePresentStatus(bundleNames: Array<string>): Promise<Array<LocalFilePresentStatus>>--><!--Device-cloudSyncManager-function getBundlesLocalFilePresentStatus(bundleNames: Array<string>): Promise<Array<LocalFilePresentStatus>>-End-->
 

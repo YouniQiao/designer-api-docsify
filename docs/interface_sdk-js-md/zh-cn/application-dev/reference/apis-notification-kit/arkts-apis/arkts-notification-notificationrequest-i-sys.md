@@ -306,7 +306,7 @@ isRemoveAllowed?: boolean
 
 通知是否能被移除（点击通知下方删除按钮无法删除，左滑不出现删除按钮）。默认为true。
 
-- true：是。  
+- true：是。 
 - false：否。
 
 **类型：** boolean
@@ -318,7 +318,7 @@ isRemoveAllowed?: boolean
 **废弃版本：** 26.1.0
 
 **需要权限：** 
-- API版本11+：ohos.permission.SET_UNREMOVABLE_NOTIFICATION
+- API版本11+：[ohos.permission.SET_UNREMOVABLE_NOTIFICATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_unremovable_notification)
 - API版本8-10：N/A
 
 <!--Device-NotificationRequest-isRemoveAllowed?: boolean--><!--Device-NotificationRequest-isRemoveAllowed?: boolean-End-->

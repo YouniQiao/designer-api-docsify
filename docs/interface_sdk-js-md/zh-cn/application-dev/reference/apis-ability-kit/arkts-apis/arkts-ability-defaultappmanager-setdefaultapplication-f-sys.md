@@ -20,7 +20,7 @@ function setDefaultApplication(type: string, elementName: ElementName, userId: n
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.SET_DEFAULT_APPLICATION
+**需要权限：** [ohos.permission.SET_DEFAULT_APPLICATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_default_application)
 
 <!--Device-defaultAppManager-function setDefaultApplication(type: string, elementName: ElementName, userId: int, callback: AsyncCallback<void>) : void--><!--Device-defaultAppManager-function setDefaultApplication(type: string, elementName: ElementName, userId: int, callback: AsyncCallback<void>) : void-End-->
 
@@ -109,7 +109,7 @@ function setDefaultApplication(type: string, elementName: ElementName, callback:
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.SET_DEFAULT_APPLICATION
+**需要权限：** [ohos.permission.SET_DEFAULT_APPLICATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_default_application)
 
 <!--Device-defaultAppManager-function setDefaultApplication(type: string, elementName: ElementName, callback: AsyncCallback<void>) : void--><!--Device-defaultAppManager-function setDefaultApplication(type: string, elementName: ElementName, callback: AsyncCallback<void>) : void-End-->
 
@@ -199,7 +199,7 @@ function setDefaultApplication(type: string, elementName: ElementName, userId?: 
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.SET_DEFAULT_APPLICATION
+**需要权限：** [ohos.permission.SET_DEFAULT_APPLICATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_default_application)
 
 <!--Device-defaultAppManager-function setDefaultApplication(type: string, elementName: ElementName, userId?: int) : Promise<void>--><!--Device-defaultAppManager-function setDefaultApplication(type: string, elementName: ElementName, userId?: int) : Promise<void>-End-->
 

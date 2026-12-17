@@ -16,7 +16,7 @@ function activateCooperate(targetNetworkId: string, inputDeviceId: number, callb
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.COOPERATE_MANAGER
+**需要权限：** [ohos.permission.COOPERATE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncooperate_manager)
 
 <!--Device-cooperate-function activateCooperate(targetNetworkId: string, inputDeviceId: int, callback: AsyncCallback<void>): void--><!--Device-cooperate-function activateCooperate(targetNetworkId: string, inputDeviceId: int, callback: AsyncCallback<void>): void-End-->
 
@@ -75,7 +75,7 @@ function activateCooperate(targetNetworkId: string, inputDeviceId: number): Prom
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.COOPERATE_MANAGER
+**需要权限：** [ohos.permission.COOPERATE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncooperate_manager)
 
 <!--Device-cooperate-function activateCooperate(targetNetworkId: string, inputDeviceId: int): Promise<void>--><!--Device-cooperate-function activateCooperate(targetNetworkId: string, inputDeviceId: int): Promise<void>-End-->
 

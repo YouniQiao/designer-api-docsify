@@ -20,7 +20,7 @@ function notifyInvisibleForms(formIds: Array<string>, callback: AsyncCallback<vo
 
 **替代接口：** [notifyInvisibleForms](arkts-form-formhost-notifyinvisibleforms-f-sys.md)
 
-**需要权限：** ohos.permission.REQUIRE_FORM
+**需要权限：** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function notifyInvisibleForms(formIds: Array<string>, callback: AsyncCallback<void>): void--><!--Device-formHost-function notifyInvisibleForms(formIds: Array<string>, callback: AsyncCallback<void>): void-End-->
 
@@ -66,7 +66,7 @@ function notifyInvisibleForms(formIds: Array<string>): Promise<void>
 
 **替代接口：** [notifyInvisibleForms](arkts-form-formhost-notifyinvisibleforms-f-sys.md)
 
-**需要权限：** ohos.permission.REQUIRE_FORM
+**需要权限：** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function notifyInvisibleForms(formIds: Array<string>): Promise<void>--><!--Device-formHost-function notifyInvisibleForms(formIds: Array<string>): Promise<void>-End-->
 

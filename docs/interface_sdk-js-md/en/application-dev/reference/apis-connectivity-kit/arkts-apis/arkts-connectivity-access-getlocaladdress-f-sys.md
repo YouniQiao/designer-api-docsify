@@ -16,7 +16,7 @@ Obtains the Bluetooth address of the local device.
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH and ohos.permission.GET_BLUETOOTH_LOCAL_MAC
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth) and [ohos.permission.GET_BLUETOOTH_LOCAL_MAC](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_bluetooth_local_mac)
 
 <!--Device-access-function getLocalAddress(): string--><!--Device-access-function getLocalAddress(): string-End-->
 

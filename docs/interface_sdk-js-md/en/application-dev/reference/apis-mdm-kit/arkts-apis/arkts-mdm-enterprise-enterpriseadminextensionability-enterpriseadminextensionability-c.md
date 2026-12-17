@@ -8,11 +8,11 @@ This module provides the [enterprise device management extension ability](../../
 
 **Main functions**:
 
-- Provides lifecycle management capabilities for device administrator applications (enabling, disabling, startup, and  
-so on).  
-- Provides application lifecycle event listening capabilities (installation, uninstallation, startup, stop, update).  
-- Provides system account management event listening capabilities (account addition, switch, removal).  
-- Provides system-level event callbacks for Kiosk mode, key events, log collection, and system updates.  
+- Provides lifecycle management capabilities for device administrator applications (enabling, disabling, startup, and 
+so on). 
+- Provides application lifecycle event listening capabilities (installation, uninstallation, startup, stop, update). 
+- Provides system account management event listening capabilities (account addition, switch, removal). 
+- Provides system-level event callbacks for Kiosk mode, key events, log collection, and system updates. 
 - Provides policy change event listening capabilities.
 
 **Use cases:** Enterprise device administrator application development, enterprise application lifecycle management, device security control, account management, and device O&M monitoring.
@@ -241,9 +241,9 @@ Called when the device administrator application is enabled. After an enterprise
 
 Differences from onDeviceAdminEnabled:
 
-- **onAdminEnabled**: Triggered when the device administrator application itself is enabled, and used for the  
-device administrator application to initialize its own policies.  
-- **onDeviceAdminEnabled**: Triggered when a super device administrator application listens for the enabling of a  
+- **onAdminEnabled**: Triggered when the device administrator application itself is enabled, and used for the 
+device administrator application to initialize its own policies. 
+- **onDeviceAdminEnabled**: Triggered when a super device administrator application listens for the enabling of a 
 normal device administrator application, and used for the super device administrator application to manage normal device administrator applications.
 
 You should choose the appropriate method based on the application type and listening scenario: normal device administrator applications should use **onAdminEnabled**, while super device administrator applications listening for the enabling of other applications should use **onDeviceAdminEnabled**.

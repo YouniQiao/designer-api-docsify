@@ -16,7 +16,7 @@ Callback when the VoIP call state is updated. This callback is invoked when a th
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.MANAGE_CALL_FOR_DEVICES
+**Required permissions:** [ohos.permission.MANAGE_CALL_FOR_DEVICES](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_call_for_devices)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 

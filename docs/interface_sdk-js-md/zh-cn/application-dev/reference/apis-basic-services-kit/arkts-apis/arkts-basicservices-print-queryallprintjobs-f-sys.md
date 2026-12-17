@@ -20,7 +20,7 @@ function queryAllPrintJobs(callback: AsyncCallback<void>): void
 
 **替代接口：** [queryPrintJobList](arkts-basicservices-print-queryprintjoblist-f-sys.md#queryprintjoblist-1)(callback: AsyncCallback&lt;Array&lt;PrintJob&gt;&gt;)
 
-**需要权限：** ohos.permission.MANAGE_PRINT_JOB
+**需要权限：** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job)
 
 <!--Device-print-function queryAllPrintJobs(callback: AsyncCallback<void>): void--><!--Device-print-function queryAllPrintJobs(callback: AsyncCallback<void>): void-End-->
 
@@ -56,7 +56,7 @@ function queryAllPrintJobs(): Promise<void>
 
 **替代接口：** [queryPrintJobList](arkts-basicservices-print-queryprintjoblist-f-sys.md)()
 
-**需要权限：** ohos.permission.MANAGE_PRINT_JOB
+**需要权限：** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job)
 
 <!--Device-print-function queryAllPrintJobs(): Promise<void>--><!--Device-print-function queryAllPrintJobs(): Promise<void>-End-->
 

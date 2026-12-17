@@ -16,7 +16,7 @@ Deletes the disposed status for an application or an application clone. This API
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_DISPOSED_APP_STATUS
+**Required permissions:** [ohos.permission.MANAGE_DISPOSED_APP_STATUS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_disposed_app_status)
 
 <!--Device-appControl-function deleteDisposedStatusSync(appId: string, appIndex?: int): void--><!--Device-appControl-function deleteDisposedStatusSync(appId: string, appIndex?: int): void-End-->
 

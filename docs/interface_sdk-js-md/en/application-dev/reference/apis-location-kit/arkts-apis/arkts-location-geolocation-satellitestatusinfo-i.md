@@ -12,7 +12,7 @@ Satellite status information
 
 **Substitutes:** [SatelliteStatusInfo](arkts-location-geolocationmanager-satellitestatusinfo-i.md)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-export interface SatelliteStatusInfo--><!--Device-geolocation-export interface SatelliteStatusInfo-End-->
 

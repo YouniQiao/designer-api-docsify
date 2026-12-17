@@ -16,7 +16,7 @@ Obtains the names of all Ethernet NICs and the MAC address information of the co
 
 **Since:** 14
 
-**Required permissions:** ohos.permission.GET_ETHERNET_LOCAL_MAC
+**Required permissions:** [ohos.permission.GET_ETHERNET_LOCAL_MAC](../../../security/AccessToken/restricted-permissions.md#ohospermissionget_ethernet_local_mac)
 
 <!--Device-ethernet-function getMacAddress(): Promise<Array<MacAddressInfo>>--><!--Device-ethernet-function getMacAddress(): Promise<Array<MacAddressInfo>>-End-->
 

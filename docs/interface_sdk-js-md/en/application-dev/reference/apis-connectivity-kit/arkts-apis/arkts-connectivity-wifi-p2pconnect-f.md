@@ -20,7 +20,7 @@ Sets up a P2P connection.
 
 **Substitutes:** [p2pConnect](arkts-connectivity-wifimanager-p2pconnect-f.md)
 
-**Required permissions:** ohos.permission.GET_WIFI_INFO and ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info) and [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-wifi-function p2pConnect(config: WifiP2PConfig): boolean--><!--Device-wifi-function p2pConnect(config: WifiP2PConfig): boolean-End-->
 

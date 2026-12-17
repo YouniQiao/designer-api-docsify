@@ -16,7 +16,7 @@ function setMagnificationState(state: boolean): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.WRITE_ACCESSIBILITY_CONFIG
+**需要权限：** [ohos.permission.WRITE_ACCESSIBILITY_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionwrite_accessibility_config)
 
 <!--Device-config-function setMagnificationState(state: boolean): void--><!--Device-config-function setMagnificationState(state: boolean): void-End-->
 

@@ -19,15 +19,15 @@ The childProcessManager module provides the child process management capability.
 
 ## Functional Limitations
 
-- The created child process does not support creating a UI.  
-- The created child process does not support API calls that depend on Context (including the APIs of the Context  
-module itself and APIs that take a Context instance as an input parameter).  
-- Child processes can be created only in the main process. A child process does not support creating child  
+- The created child process does not support creating a UI. 
+- The created child process does not support API calls that depend on Context (including the APIs of the Context 
+module itself and APIs that take a Context instance as an input parameter). 
+- Child processes can be created only in the main process. A child process does not support creating child 
 processes again.
 
 ## Specification Limits
 
-- A maximum of 512 child processes can be started by using the APIs of this module and the APIs defined in  
+- A maximum of 512 child processes can be started by using the APIs of this module and the APIs defined in 
 native_child_process.h(as long as system resources are sufficient). The child processes started by [startChildProcess](arkts-ability-childprocessmanager-startchildprocess-f.md#startchildprocess-1) in SELF_FORK mode are not counted.
 
 ## Modules to Import

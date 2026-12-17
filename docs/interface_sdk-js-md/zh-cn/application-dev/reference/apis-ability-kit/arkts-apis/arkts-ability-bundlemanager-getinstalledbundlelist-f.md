@@ -16,7 +16,7 @@ function getInstalledBundleList(bundleFlags: number): Promise<Array<BundleInfo>>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ENTERPRISE_GET_INSTALLED_BUNDLE_LIST
+**需要权限：** [ohos.permission.ENTERPRISE_GET_INSTALLED_BUNDLE_LIST](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionenterprise_get_installed_bundle_list)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

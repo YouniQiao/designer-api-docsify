@@ -3144,7 +3144,7 @@ setDisplayRotation(rotation: DisplayRotation): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Async] Parameter error. Possible causes: 1.Mandatory parameters are left unspecified;           2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Async] Parameter error. Possible causes: 1.Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [17000002](../errorcode-uitest.md#17000002-接口不支持并发调用) | The API does not support concurrent calls. |
 
 **示例**
@@ -3692,8 +3692,8 @@ triggerPenKey(key: PenKey, mode: PenMode, operation: PenKeyOperation, options?: 
 
 **支持的参数组合：**
 
-- mode取值为[HANDWRITING](arkts-test-uitest-penmode-e.md)时：支持key取值为[HANDWRITING](arkts-test-uitest-penkey-e.md)，operation取值为[CLICK](arkts-test-uitest-penkeyoperation-e.md)或[DOUBLE_CLICK](arkts-test-uitest-penkeyoperation-e.md)。  
-- mode取值为[AIR_MOUSE](arkts-test-uitest-penmode-e.md)时：支持key取值为[AIR_MOUSE](arkts-test-uitest-penkey-e.md)，operation取值为[CLICK](arkts-test-uitest-penkeyoperation-e.md)或[DOUBLE_CLICK](arkts-test-uitest-penkeyoperation-e.md)（需要在options中指定point）；支持key取值为[HANDWRITING](arkts-test-uitest-penkey-e.md)，operation取值为[CLICK](arkts-test-uitest-penkeyoperation-e.md)或[DOUBLE_CLICK](arkts-test-uitest-penkeyoperation-e.md)；支持key取值为[SMART](arkts-test-uitest-penkey-e.md)，operation取值为[CLICK](arkts-test-uitest-penkeyoperation-e.md)。  
+- mode取值为[HANDWRITING](arkts-test-uitest-penmode-e.md)时：支持key取值为[HANDWRITING](arkts-test-uitest-penkey-e.md)，operation取值为[CLICK](arkts-test-uitest-penkeyoperation-e.md)或[DOUBLE_CLICK](arkts-test-uitest-penkeyoperation-e.md)。 
+- mode取值为[AIR_MOUSE](arkts-test-uitest-penmode-e.md)时：支持key取值为[AIR_MOUSE](arkts-test-uitest-penkey-e.md)，operation取值为[CLICK](arkts-test-uitest-penkeyoperation-e.md)或[DOUBLE_CLICK](arkts-test-uitest-penkeyoperation-e.md)（需要在options中指定point）；支持key取值为[HANDWRITING](arkts-test-uitest-penkey-e.md)，operation取值为[CLICK](arkts-test-uitest-penkeyoperation-e.md)或[DOUBLE_CLICK](arkts-test-uitest-penkeyoperation-e.md)；支持key取值为[SMART](arkts-test-uitest-penkey-e.md)，operation取值为[CLICK](arkts-test-uitest-penkeyoperation-e.md)。 
 - 使用其他参数组合将抛出17000007错误码。
 
 **起始版本：** 26.0.0

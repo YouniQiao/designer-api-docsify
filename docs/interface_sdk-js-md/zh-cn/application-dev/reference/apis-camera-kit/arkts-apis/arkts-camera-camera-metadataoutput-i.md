@@ -375,7 +375,7 @@ function removeMetadataObjectTypes(metadataOutput: camera.MetadataOutput, types:
 setInFrameMetadataForEncoderEnabled(enable: boolean): void
 ```
 
-启用或禁用编码器的帧内元数据传递。  
+启用或禁用编码器的帧内元数据传递。 
 > **说明：** 
 > 
 > 调用该方法前，请先通过[isInFrameMetadataForEncoderSupported](#isinframemetadataforencodersupported)检查相机设备是否支持编码器的帧内元数据传递。

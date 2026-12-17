@@ -21,7 +21,7 @@ function postConversationData(
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

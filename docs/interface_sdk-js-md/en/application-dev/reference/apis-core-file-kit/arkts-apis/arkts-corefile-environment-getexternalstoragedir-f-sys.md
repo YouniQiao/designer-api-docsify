@@ -16,7 +16,7 @@ Obtains the sandbox path of the root directory of an external storage card. This
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-Environment-function getExternalStorageDir(): string--><!--Device-Environment-function getExternalStorageDir(): string-End-->
 

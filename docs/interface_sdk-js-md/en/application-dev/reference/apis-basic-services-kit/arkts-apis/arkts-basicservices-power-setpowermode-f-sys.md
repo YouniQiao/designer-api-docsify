@@ -16,7 +16,7 @@ Sets the power mode of a device. This API uses an asynchronous callback to retur
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.POWER_OPTIMIZATION
+**Required permissions:** [ohos.permission.POWER_OPTIMIZATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpower_optimization)
 
 <!--Device-power-function setPowerMode(mode: DevicePowerMode, callback: AsyncCallback<void>): void--><!--Device-power-function setPowerMode(mode: DevicePowerMode, callback: AsyncCallback<void>): void-End-->
 
@@ -67,7 +67,7 @@ Sets the power mode of a device. This API uses a promise to return the result. T
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.POWER_OPTIMIZATION
+**Required permissions:** [ohos.permission.POWER_OPTIMIZATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpower_optimization)
 
 <!--Device-power-function setPowerMode(mode: DevicePowerMode): Promise<void>--><!--Device-power-function setPowerMode(mode: DevicePowerMode): Promise<void>-End-->
 
@@ -123,7 +123,7 @@ Sets the power mode and sub-mode of a device. This API uses a promise to return 
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.POWER_OPTIMIZATION
+**Required permissions:** [ohos.permission.POWER_OPTIMIZATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpower_optimization)
 
 **Model restriction:** This API can be used only in the stage model.
 

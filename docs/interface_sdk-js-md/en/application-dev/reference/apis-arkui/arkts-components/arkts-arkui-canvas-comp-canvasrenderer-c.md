@@ -1322,16 +1322,16 @@ fillStyle: string | number | CanvasGradient | CanvasPattern
 
 Specifies the fill color for drawing. This is a write-only property. You can set its value through an assignment statement, but you cannot obtain its current value through a read operation. If you attempt to read it, **undefined** is returned.
 
-- When the type is string, this property sets the color of the fill area. For details about  
+- When the type is string, this property sets the color of the fill area. For details about 
 the color format, see the string type description in [ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md).
 
-- When the type is number, this property sets the color of the fill area. Fully transparent  
+- When the type is number, this property sets the color of the fill area. Fully transparent 
 colors are not supported. For details about the color format, see the number type description in [ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md).
 
-- When the type is CanvasGradient, this property specifies a gradient object created using  
+- When the type is CanvasGradient, this property specifies a gradient object created using 
 the [createLinearGradient](#createlineargradient) method.
 
-- When the type is CanvasPattern, this property specifies a pattern object created using  
+- When the type is CanvasPattern, this property specifies a pattern object created using 
 the [createPattern](#createpattern) method.
 
 Default value: '#000000' (black)
@@ -1364,24 +1364,24 @@ Sets image filters. Any number of filters can be combined. This is a write-only 
 
 Available values are as follows:
 
-- **'none'**: No filter effect.  
-- **'blur(`<length>`)'**: Applies Gaussian blur to the image. The value range is  
+- **'none'**: No filter effect. 
+- **'blur(`<length>`)'**: Applies Gaussian blur to the image. The value range is 
 > = 0. Supported units: px, vp, rem. Default value: **blur(0px)**.
-- **'brightness([`<number>`\|`<percentage>`])'**: Applies a linear multiplier to the  
-image, making it appear brighter or darker. Supports numeric and percentage parameters. The value range is &gt;= 0. Default value: **brightness(1)**.  
-- **'contrast([`<number>`\|`<percentage>`])'**: Adjusts the contrast of the image. Supports  
-numeric and percentage parameters. The value range is &gt;= 0. Default value: **contrast(1)**.  
-- **'grayscale([`<number>`\|`<percentage>`])'**: Converts the image to grayscale. Supports  
-numeric and percentage parameters. The value range is [0, 1]. Default value: **grayscale(0)**.  
-- **'hue-rotate(`<angle>`)'**: Applies hue rotation to the image. The value range is  
-0deg-360deg. Default value: **hue-rotate(0deg)**.  
-- **'invert([`<number>`\|`<percentage>`])'**: Inverts the input image. Supports numeric and  
-percentage parameters. The value range is [0, 1]. Default value: **invert(0)**.  
-- **'opacity([`<number>`\|`<percentage>`])'**: Adjusts the transparency of the image. Supports  
-numeric and percentage parameters. The value range is [0, 1]. Default value: **opacity(1)**.  
-- **'saturate([`<number>`\|`<percentage>`])'**: Adjusts the saturation of the image. Supports  
-numeric and percentage parameters. The value range is &gt;= 0. Default value: **saturate(1)**.  
-- **'sepia([`<number>`\|`<percentage>`])'**: Converts the image to sepia. Supports numeric and  
+- **'brightness([`<number>`\|`<percentage>`])'**: Applies a linear multiplier to the 
+image, making it appear brighter or darker. Supports numeric and percentage parameters. The value range is &gt;= 0. Default value: **brightness(1)**. 
+- **'contrast([`<number>`\|`<percentage>`])'**: Adjusts the contrast of the image. Supports 
+numeric and percentage parameters. The value range is &gt;= 0. Default value: **contrast(1)**. 
+- **'grayscale([`<number>`\|`<percentage>`])'**: Converts the image to grayscale. Supports 
+numeric and percentage parameters. The value range is [0, 1]. Default value: **grayscale(0)**. 
+- **'hue-rotate(`<angle>`)'**: Applies hue rotation to the image. The value range is 
+0deg-360deg. Default value: **hue-rotate(0deg)**. 
+- **'invert([`<number>`\|`<percentage>`])'**: Inverts the input image. Supports numeric and 
+percentage parameters. The value range is [0, 1]. Default value: **invert(0)**. 
+- **'opacity([`<number>`\|`<percentage>`])'**: Adjusts the transparency of the image. Supports 
+numeric and percentage parameters. The value range is [0, 1]. Default value: **opacity(1)**. 
+- **'saturate([`<number>`\|`<percentage>`])'**: Adjusts the saturation of the image. Supports 
+numeric and percentage parameters. The value range is &gt;= 0. Default value: **saturate(1)**. 
+- **'sepia([`<number>`\|`<percentage>`])'**: Converts the image to sepia. Supports numeric and 
 percentage parameters. The value range is [0, 1]. Default value: **sepia(0)**.
 
 **Type:** string
@@ -1410,16 +1410,16 @@ Sets the font style for text drawing. This property is a write-only property. It
 
 Syntax: ctx.font = 'font-style font-weight font-size font-family'
 
-- (Optional) **font-style**: specifies the font style. The following styles are  
+- (Optional) **font-style**: specifies the font style. The following styles are 
 supported: 'normal' and 'italic'.
 
-- (Optional) **font-weight**: specifies the font weight. The following types are  
+- (Optional) **font-weight**: specifies the font weight. The following types are 
 supported: 'normal', 'bold', 'bolder', 'lighter', 100, 200, 300, 400, 500, 600, 700, 800, 900.
 
-- (Optional) **font-size**: specifies the font size and line height. The unit can be  
+- (Optional) **font-size**: specifies the font size and line height. The unit can be 
 px or vp. A unit must be appended when used.
 
-- (Optional) **font-family**: specifies the font family. The following types are  
+- (Optional) **font-family**: specifies the font family. The following types are 
 supported: 'sans-serif', 'serif', 'monospace'.
 
 Since API version 20, this API can be used to set a registered custom font (only available in the main thread, not supported in worker threads; the DevEco Studio previewer does not support displaying custom fonts). There are two ways to register a custom font. One is through the ArkUI asynchronous API
@@ -1482,18 +1482,18 @@ Sets the composite operation mode. This is a write-only property, which can be s
 
 Available values are as follows:
 
-| Name | Description |  
-| ------ | ------ |  
-| source-over | Displays the new drawing content over the existing drawing content. This is the default value. |  
-| source-atop | Displays the new drawing content on top of the existing drawing content. |  
-| source-in | Displays the new drawing content inside the existing drawing content. |  
-| source-out | Displays the new drawing content outside the existing drawing content. |  
-| destination-over | Displays the existing drawing content over the new drawing content. |  
-| destination-atop | Displays the existing drawing content on top of the new drawing content. |  
-| destination-in | Displays the existing drawing content inside the new drawing content. |  
-| destination-out | Displays the existing drawing content outside the new drawing content. |  
-| lighter | Displays both the new and existing drawing content. |  
-| copy | Displays the new drawing content and ignores the existing drawing content. |  
+| Name | Description | 
+| ------ | ------ | 
+| source-over | Displays the new drawing content over the existing drawing content. This is the default value. | 
+| source-atop | Displays the new drawing content on top of the existing drawing content. | 
+| source-in | Displays the new drawing content inside the existing drawing content. | 
+| source-out | Displays the new drawing content outside the existing drawing content. | 
+| destination-over | Displays the existing drawing content over the new drawing content. | 
+| destination-atop | Displays the existing drawing content on top of the new drawing content. | 
+| destination-in | Displays the existing drawing content inside the new drawing content. | 
+| destination-out | Displays the existing drawing content outside the new drawing content. | 
+| lighter | Displays both the new and existing drawing content. | 
+| copy | Displays the new drawing content and ignores the existing drawing content. | 
 | xor | Blends the new drawing content with the existing drawing content using an XOR operation. |
 
 Default value: 'source-over'
@@ -1890,10 +1890,10 @@ strokeStyle: string | number | CanvasGradient | CanvasPattern
 
 Sets the color of the stroke. This is a write-only property. Its value can be set through an assignment statement, but the current value cannot be obtained through a read operation. If a read is attempted, **undefined** is returned.
 
-- When the type is string, it indicates the color used for the stroke. For details about  
+- When the type is string, it indicates the color used for the stroke. For details about 
 the color format, see the string type description in [ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md).
 
-- When the type is number, it indicates the color used for the stroke. Fully transparent  
+- When the type is number, it indicates the color used for the stroke. Fully transparent 
 colors are not supported. For details about the color format, see the number type description in [ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md).
 
 - When the type is CanvasGradient, it indicates a gradient object created using the [createLinearGradient](#createlineargradient) method.

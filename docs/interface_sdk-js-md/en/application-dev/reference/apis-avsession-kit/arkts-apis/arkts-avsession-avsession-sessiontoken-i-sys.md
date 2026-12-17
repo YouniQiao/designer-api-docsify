@@ -32,7 +32,7 @@ Process id of session
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_MEDIA_RESOURCES
+**Required permissions:** [ohos.permission.MANAGE_MEDIA_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_media_resources)
 
 <!--Device-SessionToken-pid?: long--><!--Device-SessionToken-pid?: long-End-->
 
@@ -52,7 +52,7 @@ The unique session id of the avsession object
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_MEDIA_RESOURCES
+**Required permissions:** [ohos.permission.MANAGE_MEDIA_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_media_resources)
 
 <!--Device-SessionToken-sessionId: string--><!--Device-SessionToken-sessionId: string-End-->
 
@@ -72,7 +72,7 @@ User id
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_MEDIA_RESOURCES
+**Required permissions:** [ohos.permission.MANAGE_MEDIA_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_media_resources)
 
 <!--Device-SessionToken-uid?: long--><!--Device-SessionToken-uid?: long-End-->
 

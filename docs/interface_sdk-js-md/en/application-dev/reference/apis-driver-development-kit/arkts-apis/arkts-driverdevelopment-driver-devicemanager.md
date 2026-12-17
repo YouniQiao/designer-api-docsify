@@ -2,9 +2,9 @@
 
 This module is a collection of device management APIs provided by Driver Development Kit. It allows you to query information about external devices and bind or unbind apps to or from peripheral drivers. The APIs of this module can be used to implement the following functions:
 
-- Queries the list of connected peripherals in the system.  
-- Binds a specified peripheral and obtains the remote driver communication object, so that data can be exchanged with  
-the peripheral driver through inter-process communication (IPC).  
+- Queries the list of connected peripherals in the system. 
+- Binds a specified peripheral and obtains the remote driver communication object, so that data can be exchanged with 
+the peripheral driver through inter-process communication (IPC). 
 - Unbinds the device and releases resources after use.
 
 The peripheral access capability of this module requires the combination of multiple APIs. The typical calling process is as follows: Query the device → Bind the device to obtain the communication object → Interact with the driver through the communication object → Unbind the device to release resources. The lifecycle view of device binding is as follows:

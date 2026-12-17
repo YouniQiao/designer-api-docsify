@@ -95,7 +95,7 @@ function off(type: 'cooperateMessage', callback?: Callback<CooperateMessage>): v
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.COOPERATE_MANAGER
+**需要权限：** [ohos.permission.COOPERATE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncooperate_manager)
 
 <!--Device-cooperate-function off(type: 'cooperateMessage', callback?: Callback<CooperateMessage>): void--><!--Device-cooperate-function off(type: 'cooperateMessage', callback?: Callback<CooperateMessage>): void-End-->
 
@@ -170,7 +170,7 @@ function off(type: 'cooperateMouse', networkId: string, callback?: Callback<Mous
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.COOPERATE_MANAGER
+**需要权限：** [ohos.permission.COOPERATE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncooperate_manager)
 
 <!--Device-cooperate-function off(type: 'cooperateMouse', networkId: string, callback?: Callback<MouseLocation>): void--><!--Device-cooperate-function off(type: 'cooperateMouse', networkId: string, callback?: Callback<MouseLocation>): void-End-->
 

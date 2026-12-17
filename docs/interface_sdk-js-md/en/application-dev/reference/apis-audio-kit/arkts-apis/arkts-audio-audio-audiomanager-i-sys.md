@@ -30,7 +30,7 @@ user disable the safe media volume state.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MODIFY_AUDIO_SETTINGS
+**Required permissions:** [ohos.permission.MODIFY_AUDIO_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmodify_audio_settings)
 
 <!--Device-AudioManager-disableSafeMediaVolume(): Promise<void>--><!--Device-AudioManager-disableSafeMediaVolume(): Promise<void>-End-->
 
@@ -309,7 +309,7 @@ Sets extra audio parameters. This method uses a promise to return the result.
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.MODIFY_AUDIO_SETTINGS
+**Required permissions:** [ohos.permission.MODIFY_AUDIO_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmodify_audio_settings)
 
 <!--Device-AudioManager-setExtraParameters(mainKey: string, kvpairs: Record<string, string>): Promise<void>--><!--Device-AudioManager-setExtraParameters(mainKey: string, kvpairs: Record<string, string>): Promise<void>-End-->
 

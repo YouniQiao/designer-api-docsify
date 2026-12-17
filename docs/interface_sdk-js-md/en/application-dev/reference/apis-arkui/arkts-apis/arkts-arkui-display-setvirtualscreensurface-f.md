@@ -16,7 +16,7 @@ Sets a surface for a virtual screen. This API uses a promise to return the resul
 
 **Since:** 16
 
-**Required permissions:** ohos.permission.ACCESS_VIRTUAL_SCREEN
+**Required permissions:** [ohos.permission.ACCESS_VIRTUAL_SCREEN](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_virtual_screen)
 
 <!--Device-display-function setVirtualScreenSurface(screenId: long, surfaceId: string): Promise<void>--><!--Device-display-function setVirtualScreenSurface(screenId: long, surfaceId: string): Promise<void>-End-->
 

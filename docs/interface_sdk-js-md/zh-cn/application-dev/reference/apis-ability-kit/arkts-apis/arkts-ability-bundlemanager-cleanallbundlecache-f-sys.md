@@ -16,7 +16,7 @@ function cleanAllBundleCache(): Promise<void>
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.REMOVE_CACHE_FILES
+**需要权限：** [ohos.permission.REMOVE_CACHE_FILES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionremove_cache_files)
 
 <!--Device-bundleManager-function cleanAllBundleCache(): Promise<void>--><!--Device-bundleManager-function cleanAllBundleCache(): Promise<void>-End-->
 

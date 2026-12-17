@@ -16,7 +16,7 @@ Obtains the bundle resource information of all applications based on the given r
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.GET_INSTALLED_BUNDLE_LIST and ohos.permission.GET_BUNDLE_RESOURCES
+**Required permissions:** [ohos.permission.GET_INSTALLED_BUNDLE_LIST](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionget_installed_bundle_list) and [ohos.permission.GET_BUNDLE_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_bundle_resources)
 
 <!--Device-bundleResourceManager-function getAllBundleResourceInfo(resourceFlags: int, callback: AsyncCallback<Array<BundleResourceInfo>>): void--><!--Device-bundleResourceManager-function getAllBundleResourceInfo(resourceFlags: int, callback: AsyncCallback<Array<BundleResourceInfo>>): void-End-->
 
@@ -50,7 +50,7 @@ Obtains the bundle resource information of all applications based on the given r
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.GET_INSTALLED_BUNDLE_LIST and ohos.permission.GET_BUNDLE_RESOURCES
+**Required permissions:** [ohos.permission.GET_INSTALLED_BUNDLE_LIST](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionget_installed_bundle_list) and [ohos.permission.GET_BUNDLE_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_bundle_resources)
 
 <!--Device-bundleResourceManager-function getAllBundleResourceInfo(resourceFlags: int): Promise<Array<BundleResourceInfo>>--><!--Device-bundleResourceManager-function getAllBundleResourceInfo(resourceFlags: int): Promise<Array<BundleResourceInfo>>-End-->
 

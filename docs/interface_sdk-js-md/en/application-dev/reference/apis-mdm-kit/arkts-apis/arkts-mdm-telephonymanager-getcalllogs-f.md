@@ -16,7 +16,7 @@ Query call records based on the specified time range and phone number. Enterpris
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_READ_CALL_LOG
+**Required permissions:** [ohos.permission.ENTERPRISE_READ_CALL_LOG](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_read_call_log)
 
 **Model restriction:** This API can be used only in the stage model.
 

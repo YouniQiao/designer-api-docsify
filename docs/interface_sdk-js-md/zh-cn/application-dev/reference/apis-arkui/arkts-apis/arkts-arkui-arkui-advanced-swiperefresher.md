@@ -1,14 +1,14 @@
 # @ohos.arkui.advanced.SwipeRefresher
 
-## 子组件
-
-无
-
 ## 导入模块
 
 ```TypeScript
 import { SwipeRefresher } from '@kit.ArkUI';
 ```
+
+## 子组件
+
+无
 
 ## 汇总
 

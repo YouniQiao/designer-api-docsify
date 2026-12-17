@@ -16,7 +16,7 @@ Partitions a disk. This API uses an asynchronous callback to return the result. 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MOUNT_FORMAT_MANAGER
+**Required permissions:** [ohos.permission.MOUNT_FORMAT_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmount_format_manager)
 
 <!--Device-volumeManager-function partition(diskId: string, type: int, callback: AsyncCallback<void>): void--><!--Device-volumeManager-function partition(diskId: string, type: int, callback: AsyncCallback<void>): void-End-->
 
@@ -68,7 +68,7 @@ Partitions a disk. This API uses a promise to return the result. The system supp
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MOUNT_FORMAT_MANAGER
+**Required permissions:** [ohos.permission.MOUNT_FORMAT_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmount_format_manager)
 
 <!--Device-volumeManager-function partition(diskId: string, type: int): Promise<void>--><!--Device-volumeManager-function partition(diskId: string, type: int): Promise<void>-End-->
 

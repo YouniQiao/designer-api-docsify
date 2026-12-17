@@ -16,7 +16,7 @@ function transmitInfrared(infraredFrequency: number, pattern: Array<number>): vo
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.MANAGE_INPUT_INFRARED_EMITTER
+**需要权限：** [ohos.permission.MANAGE_INPUT_INFRARED_EMITTER](../../../security/AccessToken/permissions-for-all.md#ohospermissionmanage_input_infrared_emitter)
 
 <!--Device-infraredEmitter-function transmitInfrared(infraredFrequency: long, pattern: Array<long>): void--><!--Device-infraredEmitter-function transmitInfrared(infraredFrequency: long, pattern: Array<long>): void-End-->
 
@@ -34,7 +34,7 @@ function transmitInfrared(infraredFrequency: number, pattern: Array<number>): vo
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 **示例**
 

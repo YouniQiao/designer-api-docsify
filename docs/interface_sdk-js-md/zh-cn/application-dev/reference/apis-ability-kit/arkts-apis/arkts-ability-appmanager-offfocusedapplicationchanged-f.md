@@ -16,7 +16,7 @@ function offFocusedApplicationChanged(observerId: number): void
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.RUNNING_STATE_OBSERVER
+**需要权限：** [ohos.permission.RUNNING_STATE_OBSERVER](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionrunning_state_observer)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

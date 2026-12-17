@@ -36,7 +36,7 @@ access(sourceFileUri: string) : Promise<boolean>
 
 **替代接口：** access(path: string, mode?: AccessModeType)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-access(sourceFileUri: string) : Promise<boolean>--><!--Device-FileAccessHelper-access(sourceFileUri: string) : Promise<boolean>-End-->
 
@@ -139,7 +139,7 @@ access(sourceFileUri: string, callback: AsyncCallback<boolean>): void
 
 **替代接口：** access(path: string, callback: AsyncCallback&lt;boolean&gt;)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-access(sourceFileUri: string, callback: AsyncCallback<boolean>): void--><!--Device-FileAccessHelper-access(sourceFileUri: string, callback: AsyncCallback<boolean>): void-End-->
 
@@ -239,7 +239,7 @@ copy(sourceUri: string, destUri: string, force?: boolean): Promise<Array<CopyRes
 
 **替代接口：** copy(srcUri: string, destUri: string, options?: CopyOptions)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-copy(sourceUri: string, destUri: string, force?: boolean): Promise<Array<CopyResult>>--><!--Device-FileAccessHelper-copy(sourceUri: string, destUri: string, force?: boolean): Promise<Array<CopyResult>>-End-->
 
@@ -275,7 +275,7 @@ copy(sourceUri: string, destUri: string, callback: AsyncCallback<Array<CopyResul
 
 **替代接口：** copy(srcUri: string, destUri: string, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-copy(sourceUri: string, destUri: string, callback: AsyncCallback<Array<CopyResult>>): void--><!--Device-FileAccessHelper-copy(sourceUri: string, destUri: string, callback: AsyncCallback<Array<CopyResult>>): void-End-->
 
@@ -343,7 +343,7 @@ copy(sourceUri: string, destUri: string, force: boolean, callback: AsyncCallback
 
 **替代接口：** copy(srcUri: string, destUri: string, options: CopyOptions, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-copy(sourceUri: string, destUri: string, force: boolean, callback: AsyncCallback<Array<CopyResult>>): void--><!--Device-FileAccessHelper-copy(sourceUri: string, destUri: string, force: boolean, callback: AsyncCallback<Array<CopyResult>>): void-End-->
 
@@ -412,7 +412,7 @@ copyFile(sourceUri: string, destUri: string, fileName: string): Promise<string>
 
 **替代接口：** copyFile(src: string | number, dest: string | number, mode?: number)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -479,7 +479,7 @@ copyFile(sourceUri: string, destUri: string, fileName: string, callback: AsyncCa
 
 **替代接口：** copyFile(src: string | number, dest: string | number, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -568,7 +568,7 @@ createFile(uri: string, displayName: string) : Promise<string>
 
 **替代接口：** createRandomAccessFile(file: string | File, mode?: number, options?: RandomAccessFileOptions)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-createFile(uri: string, displayName: string) : Promise<string>--><!--Device-FileAccessHelper-createFile(uri: string, displayName: string) : Promise<string>-End-->
 
@@ -674,7 +674,7 @@ createFile(uri: string, displayName: string, callback: AsyncCallback<string>): v
 
 **替代接口：** createRandomAccessFile(file: string | File, callback: AsyncCallback&lt;RandomAccessFile&gt;)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-createFile(uri: string, displayName: string, callback: AsyncCallback<string>): void--><!--Device-FileAccessHelper-createFile(uri: string, displayName: string, callback: AsyncCallback<string>): void-End-->
 
@@ -772,7 +772,7 @@ delete(uri: string) : Promise<number>
 
 **替代接口：** [delete](arkts-corefile-file-fs-atomicfile-c.md#delete)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-delete(uri: string) : Promise<number>--><!--Device-FileAccessHelper-delete(uri: string) : Promise<number>-End-->
 
@@ -872,7 +872,7 @@ delete(uri: string, callback: AsyncCallback<number>): void
 
 **替代接口：** [delete](arkts-corefile-file-fs-atomicfile-c.md#delete)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-delete(uri: string, callback: AsyncCallback<number>): void--><!--Device-FileAccessHelper-delete(uri: string, callback: AsyncCallback<number>): void-End-->
 
@@ -968,7 +968,7 @@ getFileInfoFromRelativePath(relativePath: string) : Promise<FileInfo>
 
 **替代接口：** stat(file: string | number)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-getFileInfoFromRelativePath(relativePath: string) : Promise<FileInfo>--><!--Device-FileAccessHelper-getFileInfoFromRelativePath(relativePath: string) : Promise<FileInfo>-End-->
 
@@ -1026,7 +1026,7 @@ getFileInfoFromRelativePath(relativePath: string, callback: AsyncCallback<FileIn
 
 **替代接口：** stat(file: string | number, callback: AsyncCallback&lt;Stat&gt;)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-getFileInfoFromRelativePath(relativePath: string, callback: AsyncCallback<FileInfo>) : void--><!--Device-FileAccessHelper-getFileInfoFromRelativePath(relativePath: string, callback: AsyncCallback<FileInfo>) : void-End-->
 
@@ -1083,7 +1083,7 @@ getFileInfoFromUri(uri: string) : Promise<FileInfo>
 
 **替代接口：** stat(file: string | number)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-getFileInfoFromUri(uri: string) : Promise<FileInfo>--><!--Device-FileAccessHelper-getFileInfoFromUri(uri: string) : Promise<FileInfo>-End-->
 
@@ -1142,7 +1142,7 @@ getFileInfoFromUri(uri: string, callback: AsyncCallback<FileInfo>) : void
 
 **替代接口：** stat(file: string | number, callback: AsyncCallback&lt;Stat&gt;)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-getFileInfoFromUri(uri: string, callback: AsyncCallback<FileInfo>) : void--><!--Device-FileAccessHelper-getFileInfoFromUri(uri: string, callback: AsyncCallback<FileInfo>) : void-End-->
 
@@ -1198,7 +1198,7 @@ getRoots(): Promise<RootIterator>
 
 **废弃版本：** 23
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-getRoots(): Promise<RootIterator>--><!--Device-FileAccessHelper-getRoots(): Promise<RootIterator>-End-->
 
@@ -1297,7 +1297,7 @@ getRoots(callback: AsyncCallback<RootIterator>): void
 
 **废弃版本：** 23
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-getRoots(callback: AsyncCallback<RootIterator>): void--><!--Device-FileAccessHelper-getRoots(callback: AsyncCallback<RootIterator>): void-End-->
 
@@ -1399,7 +1399,7 @@ mkDir(parentUri: string, displayName: string) : Promise<string>
 
 **替代接口：** mkdir(path: string)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-mkDir(parentUri: string, displayName: string) : Promise<string>--><!--Device-FileAccessHelper-mkDir(parentUri: string, displayName: string) : Promise<string>-End-->
 
@@ -1505,7 +1505,7 @@ mkDir(parentUri: string, displayName: string, callback: AsyncCallback<string>): 
 
 **替代接口：** mkdir(path: string, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-mkDir(parentUri: string, displayName: string, callback: AsyncCallback<string>): void--><!--Device-FileAccessHelper-mkDir(parentUri: string, displayName: string, callback: AsyncCallback<string>): void-End-->
 
@@ -1603,7 +1603,7 @@ move(sourceFile: string, destFile: string) : Promise<string>
 
 **替代接口：** moveFile(src: string, dest: string, mode?: number)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-move(sourceFile: string, destFile: string) : Promise<string>--><!--Device-FileAccessHelper-move(sourceFile: string, destFile: string) : Promise<string>-End-->
 
@@ -1704,7 +1704,7 @@ move(sourceFile: string, destFile: string, callback: AsyncCallback<string>): voi
 
 **替代接口：** moveFile(src: string, dest: string, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-move(sourceFile: string, destFile: string, callback: AsyncCallback<string>): void--><!--Device-FileAccessHelper-move(sourceFile: string, destFile: string, callback: AsyncCallback<string>): void-End-->
 
@@ -1802,7 +1802,7 @@ moveFile(sourceUri: string, destUri: string, fileName: string): Promise<string>
 
 **替代接口：** moveFile(src: string, dest: string, mode?: number)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1897,7 +1897,7 @@ moveFile(sourceUri: string, destUri: string, fileName: string, callback: AsyncCa
 
 **替代接口：** moveFile(src: string, dest: string, mode: number, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1989,7 +1989,7 @@ moveItem(sourceUri: string, destUri: string, force?: boolean): Promise<Array<Mov
 
 **替代接口：** moveFile(src: string, dest: string, mode?: number)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -2056,7 +2056,7 @@ moveItem(sourceUri: string, destUri: string, callback: AsyncCallback<Array<MoveR
 
 **替代接口：** moveFile(src: string, dest: string, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -2155,7 +2155,7 @@ moveItem(sourceUri: string, destUri: string, force: boolean, callback: AsyncCall
 
 **替代接口：** moveFile(src: string, dest: string, mode: number, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -2255,7 +2255,7 @@ openFile(uri: string, flags: OPENFLAGS) : Promise<number>
 
 **替代接口：** open(path: string, mode?: number)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-openFile(uri: string, flags: OPENFLAGS) : Promise<number>--><!--Device-FileAccessHelper-openFile(uri: string, flags: OPENFLAGS) : Promise<number>-End-->
 
@@ -2354,7 +2354,7 @@ openFile(uri: string, flags: OPENFLAGS, callback: AsyncCallback<number>): void
 
 **替代接口：** open(path: string, callback: AsyncCallback&lt;File&gt;)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-openFile(uri: string, flags: OPENFLAGS, callback: AsyncCallback<number>): void--><!--Device-FileAccessHelper-openFile(uri: string, flags: OPENFLAGS, callback: AsyncCallback<number>): void-End-->
 
@@ -2451,7 +2451,7 @@ query(uri: string, metaJson: string) : Promise<string>
 
 **替代接口：** stat(file: string | number)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-query(uri: string, metaJson: string) : Promise<string>--><!--Device-FileAccessHelper-query(uri: string, metaJson: string) : Promise<string>-End-->
 
@@ -2511,7 +2511,7 @@ query(uri: string, metaJson: string, callback: AsyncCallback<string>) : void
 
 **替代接口：** stat(file: string | number, callback: AsyncCallback&lt;Stat&gt;)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-query(uri: string, metaJson: string, callback: AsyncCallback<string>) : void--><!--Device-FileAccessHelper-query(uri: string, metaJson: string, callback: AsyncCallback<string>) : void-End-->
 
@@ -2571,7 +2571,7 @@ registerObserver(uri: string, notifyForDescendants: boolean, callback: Callback<
 
 **替代接口：** createWatcher
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-registerObserver(uri: string, notifyForDescendants: boolean, callback: Callback<NotifyMessage>): void--><!--Device-FileAccessHelper-registerObserver(uri: string, notifyForDescendants: boolean, callback: Callback<NotifyMessage>): void-End-->
 
@@ -2607,7 +2607,7 @@ rename(uri: string, displayName: string) : Promise<string>
 
 **替代接口：** rename(oldPath: string, newPath: string)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-rename(uri: string, displayName: string) : Promise<string>--><!--Device-FileAccessHelper-rename(uri: string, displayName: string) : Promise<string>-End-->
 
@@ -2707,7 +2707,7 @@ rename(uri: string, displayName: string, callback: AsyncCallback<string>): void
 
 **替代接口：** rename(oldPath: string, newPath: string, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-rename(uri: string, displayName: string, callback: AsyncCallback<string>): void--><!--Device-FileAccessHelper-rename(uri: string, displayName: string, callback: AsyncCallback<string>): void-End-->
 
@@ -2802,7 +2802,7 @@ unregisterObserver(uri: string, callback?: Callback<NotifyMessage>): void
 
 **废弃版本：** 23
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 <!--Device-FileAccessHelper-unregisterObserver(uri: string, callback?: Callback<NotifyMessage>): void--><!--Device-FileAccessHelper-unregisterObserver(uri: string, callback?: Callback<NotifyMessage>): void-End-->
 

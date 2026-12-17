@@ -20,7 +20,7 @@ function addContact(contact: Contact, callback: AsyncCallback<number>): void
 
 **替代接口：** [addContact](#addcontact-2)(context: Context, contact: Contact, callback: AsyncCallback&lt;number&gt;)
 
-**需要权限：** ohos.permission.WRITE_CONTACTS
+**需要权限：** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function addContact(contact: Contact, callback: AsyncCallback<number>): void--><!--Device-contact-function addContact(contact: Contact, callback: AsyncCallback<number>): void-End-->
 
@@ -69,7 +69,7 @@ function addContact(context: Context, contact: Contact, callback: AsyncCallback<
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.WRITE_CONTACTS
+**需要权限：** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 
@@ -136,7 +136,7 @@ function addContact(contact: Contact): Promise<number>
 
 **替代接口：** [addContact](#addcontact-4)(context: Context, contact: Contact)
 
-**需要权限：** ohos.permission.WRITE_CONTACTS
+**需要权限：** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function addContact(contact: Contact): Promise<number>--><!--Device-contact-function addContact(contact: Contact): Promise<number>-End-->
 
@@ -185,7 +185,7 @@ function addContact(context: Context, contact: Contact): Promise<number>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.WRITE_CONTACTS
+**需要权限：** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 

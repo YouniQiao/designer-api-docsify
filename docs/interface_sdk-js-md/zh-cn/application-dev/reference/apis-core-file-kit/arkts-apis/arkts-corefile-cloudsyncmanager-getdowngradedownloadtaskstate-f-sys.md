@@ -18,7 +18,7 @@ function getDowngradeDownloadTaskState(bundleNames: Array<string>): Promise<Arra
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**需要权限：** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

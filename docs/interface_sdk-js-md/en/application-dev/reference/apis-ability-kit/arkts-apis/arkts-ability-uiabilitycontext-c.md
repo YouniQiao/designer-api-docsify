@@ -28,7 +28,7 @@ Returns the startup result to the caller of [startAbilityForResult](#startabilit
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.START_ABILITIES_FROM_BACKGROUND
+**Required permissions:** [ohos.permission.START_ABILITIES_FROM_BACKGROUND](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstart_abilities_from_background)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -294,7 +294,7 @@ Connects to a UIServiceExtensionAbility. This API uses a promise to return the r
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 | [16000001](../errorcode-ability.md#16000001-ability-name-does-not-exist) | The specified ability does not exist. |
 | [16000002](../errorcode-ability.md#16000002-incorrect-ability-type) | Incorrect ability type. |
@@ -618,7 +618,7 @@ Disconnects from a UIServiceExtensionAbility. This API uses a promise to return 
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000011](../errorcode-ability.md#16000011-context-does-not-exist) | The context does not exist. |
 | [16000050](../errorcode-ability.md#16000050-internal-error) | Internal error. |
 
@@ -905,10 +905,10 @@ openAtomicService(appId: string, options?: AtomicServiceOptions): Promise<Abilit
 
 Opens an atomic service in an independent window. This API uses a promise to return the result. It can be called only on the main thread. After an atomic service is started, the following situations may occur:
 
-- Normally, the atomic service can call [terminateSelfWithResult](#terminateselfwithresult-1) to terminate itself. The result is returned to the caller.  
-- If an exception occurs, for example, the atomic service is killed, an exception result, in which **resultCode**  
-is **-1**, is returned to the caller.  
-- If the atomic service is started multiple times by different applications calling this API, when the atomic  
+- Normally, the atomic service can call [terminateSelfWithResult](#terminateselfwithresult-1) to terminate itself. The result is returned to the caller. 
+- If an exception occurs, for example, the atomic service is killed, an exception result, in which **resultCode** 
+is **-1**, is returned to the caller. 
+- If the atomic service is started multiple times by different applications calling this API, when the atomic 
 service calls [terminateSelfWithResult](#terminateselfwithresult-1) to terminate itself, it will only return the normal result to the last caller. All other callers will receive an exception result with **resultCode** set to **-1**.
 
 > **NOTE:** 
@@ -996,9 +996,9 @@ openLink(link: string, options?: OpenLinkOptions, callback?: AsyncCallback<Abili
 
 Starts a UIAbility by using <!--RP1-->[App Linking](../../../application-models/app-linking-startup.md)&lt;!--RP1End- -&gt; or [Deep Linking](../../../application-models/deep-linking-startup.md), and returns the exit result of the launched UIAbility via a callback. This API uses a promise to return the result. It can be called only on the main thread. A URL in the standard format is passed in to the **link** field to start the target UIAbility based on the implicit Want matching rules. The target UIAbility must have the following filter characteristics to process links of App Linking:
 
-- The **actions** field must contain **ohos.want.action.viewData**.  
-- The **entities** field must contain **entity.system.browsable**.  
-- The **uris** field must contain elements whose **scheme** is **https** and **domainVerify** is **true**.  
+- The **actions** field must contain **ohos.want.action.viewData**. 
+- The **entities** field must contain **entity.system.browsable**. 
+- The **uris** field must contain elements whose **scheme** is **https** and **domainVerify** is **true**. 
 If you want to obtain the result after the started UIAbility is terminated, set the **callback** parameter. For details about how to use this parameter, see [startAbilityForResult](#startabilityforresult-1). If an input parameter is invalid, for example, a mandatory parameter is not set or the URL set in **link** is not in the standard format, an exception is thrown. If the parameter verification is successful but an error occurs when starting the target UIAbility, the error information is returned through promise.
 
 > **NOTE:** 
@@ -1572,7 +1572,7 @@ Sets the icon and label for this UIAbility. The icon and label can be displayed 
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.SET_ABILITY_INSTANCE_INFO
+**Required permissions:** [ohos.permission.SET_ABILITY_INSTANCE_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_ability_instance_info)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -1654,7 +1654,7 @@ Sets the icon and label for this UIAbility. The icon and label can be displayed 
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.SET_ABILITY_INSTANCE_INFO
+**Required permissions:** [ohos.permission.SET_ABILITY_INSTANCE_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_ability_instance_info)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -2648,8 +2648,8 @@ Obtains a [Caller](arkts-ability-app-ability-uiability-caller-i.md) object for c
 **Since:** 9
 
 **Required permissions:** 
-- API version 11 and later: ohos.permission.DISTRIBUTED_DATASYNC
-- API versions 9 to 10: ohos.permission.ABILITY_BACKGROUND_COMMUNICATION
+- API version 11 and later: [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
+- API versions 9 to 10: [ohos.permission.ABILITY_BACKGROUND_COMMUNICATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionability_background_communication)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -2975,10 +2975,10 @@ startAbilityForResult(want: Want, callback: AsyncCallback<AbilityResult>): void
 
 Starts a UIAbility and returns the exit result of the launched UIAbility via a callback. This API uses an asynchronous callback to return the result. It can be called only on the main thread. The following situations may be possible for a started UIAbility:
 
-- Normally, you can call [terminateSelfWithResult](#terminateselfwithresult-1) to terminate the UIAbility and return the result to the caller.  
-- If an exception occurs, for example, the UIAbility is killed, an exception result, in which **resultCode** is **-  
-1**, is returned to the caller.  
-- If the UIAbility is in [singleton mode](../../../application-models/uiability-launch-type.md#singleton) and this  
+- Normally, you can call [terminateSelfWithResult](#terminateselfwithresult-1) to terminate the UIAbility and return the result to the caller. 
+- If an exception occurs, for example, the UIAbility is killed, an exception result, in which **resultCode** is **- 
+1**, is returned to the caller. 
+- If the UIAbility is in [singleton mode](../../../application-models/uiability-launch-type.md#singleton) and this 
 UIAbility is started multiple times by different applications calling this API, when the UIAbility calls [terminateSelfWithResult](#terminateselfwithresult-1) to terminate itself, it will only return the normal result to the last caller. All other callers will receive an exception result with **resultCode** set to **-1**.
 
 > **NOTE:** 
@@ -3078,10 +3078,10 @@ startAbilityForResult(want: Want, options: StartOptions, callback: AsyncCallback
 
 Starts a UIAbility and returns the exit result of the launched UIAbility via a callback. This API uses an asynchronous callback to return the result. It can be called only on the main thread. The following situations may be possible for a started UIAbility:
 
-- Normally, you can call [terminateSelfWithResult](#terminateselfwithresult-1) to terminate the UIAbility and return the result to the caller.  
-- If an exception occurs, for example, the UIAbility is killed, an exception result, in which **resultCode** is **-  
-1**, is returned to the caller.  
-- If the UIAbility is in [singleton mode](../../../application-models/uiability-launch-type.md#singleton) and this  
+- Normally, you can call [terminateSelfWithResult](#terminateselfwithresult-1) to terminate the UIAbility and return the result to the caller. 
+- If an exception occurs, for example, the UIAbility is killed, an exception result, in which **resultCode** is **- 
+1**, is returned to the caller. 
+- If the UIAbility is in [singleton mode](../../../application-models/uiability-launch-type.md#singleton) and this 
 UIAbility is started multiple times by different applications calling this API, when the UIAbility calls [terminateSelfWithResult](#terminateselfwithresult-1) to terminate itself, it will only return the normal result to the last caller. All other callers will receive an exception result with **resultCode** set to **-1**.
 
 > **NOTE:** 
@@ -3185,10 +3185,10 @@ startAbilityForResult(want: Want, options?: StartOptions): Promise<AbilityResult
 
 Starts a UIAbility and returns the exit result of the launched UIAbility via a callback. This API uses a promise to return the result. It can be called only on the main thread. The following situations may be possible for a started UIAbility:
 
-- Normally, you can call [terminateSelfWithResult](#terminateselfwithresult-1) to terminate the UIAbility and return the result to the caller.  
-- If an exception occurs, for example, the UIAbility is killed, an exception result, in which **resultCode** is **-  
-1**, is returned to the caller.  
-- If the UIAbility is in [singleton mode](../../../application-models/uiability-launch-type.md#singleton) and this  
+- Normally, you can call [terminateSelfWithResult](#terminateselfwithresult-1) to terminate the UIAbility and return the result to the caller. 
+- If an exception occurs, for example, the UIAbility is killed, an exception result, in which **resultCode** is **- 
+1**, is returned to the caller. 
+- If the UIAbility is in [singleton mode](../../../application-models/uiability-launch-type.md#singleton) and this 
 UIAbility is started multiple times by different applications calling this API, when the UIAbility calls [terminateSelfWithResult](#terminateselfwithresult-1) to terminate itself, it will only return the normal result to the last caller. All other callers will receive an exception result with **resultCode** set to **-1**.
 
 > **NOTE:** 
@@ -3639,7 +3639,7 @@ Starts a UIServiceExtensionAbility. This API uses a promise to return the result
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 | [16000001](../errorcode-ability.md#16000001-ability-name-does-not-exist) | The specified ability does not exist. |
 | [16000002](../errorcode-ability.md#16000002-incorrect-ability-type) | Incorrect ability type. |

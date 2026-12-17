@@ -16,7 +16,7 @@ Registers the control component to simulate the click result callback. After reg
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.CONTROL_DEVICE
+**Required permissions:** [ohos.permission.CONTROL_DEVICE](../../../security/AccessToken/restricted-permissions.md#ohospermissioncontrol_device)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 

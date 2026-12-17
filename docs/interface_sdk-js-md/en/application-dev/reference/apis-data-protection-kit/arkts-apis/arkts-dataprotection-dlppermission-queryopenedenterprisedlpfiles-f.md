@@ -24,7 +24,7 @@ This API is called when the system needs to manage or track enterprise DLP files
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_ACCESS_DLP_FILE
+**Required permissions:** [ohos.permission.ENTERPRISE_ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_access_dlp_file)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -16,7 +16,7 @@ Obtains information about a volume based on the volume ID. This API uses an asyn
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.STORAGE_MANAGER
+**Required permissions:** [ohos.permission.STORAGE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager)
 
 <!--Device-volumeManager-function getVolumeById(volumeId: string, callback: AsyncCallback<Volume>): void--><!--Device-volumeManager-function getVolumeById(volumeId: string, callback: AsyncCallback<Volume>): void-End-->
 
@@ -66,7 +66,7 @@ Obtains information about a volume based on the volume ID. This API uses a promi
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.STORAGE_MANAGER
+**Required permissions:** [ohos.permission.STORAGE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstorage_manager)
 
 <!--Device-volumeManager-function getVolumeById(volumeId: string): Promise<Volume>--><!--Device-volumeManager-function getVolumeById(volumeId: string): Promise<Volume>-End-->
 

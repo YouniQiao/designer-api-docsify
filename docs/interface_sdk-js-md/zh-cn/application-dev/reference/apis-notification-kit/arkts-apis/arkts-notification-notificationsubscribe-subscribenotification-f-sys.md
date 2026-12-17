@@ -16,7 +16,7 @@ function subscribeNotification(subscriber: NotificationSubscriber): Promise<void
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.NOTIFICATION_SYSTEM_SUBSCRIBER
+**需要权限：** [ohos.permission.NOTIFICATION_SYSTEM_SUBSCRIBER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_system_subscriber)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -80,7 +80,7 @@ function subscribeNotification(subscriber: NotificationSubscriber, info: Notific
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.NOTIFICATION_SYSTEM_SUBSCRIBER
+**需要权限：** [ohos.permission.NOTIFICATION_SYSTEM_SUBSCRIBER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_system_subscriber)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

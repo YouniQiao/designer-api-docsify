@@ -246,12 +246,12 @@ Sets the album name.
 
 The album name must meet the following requirements:
 
-- The total length of the album name must be between 1 and 255 characters.  
+- The total length of the album name must be between 1 and 255 characters. 
 - It must not contain any invalid characters, which are:
 
 . \ / : * ? " ' ` &lt; &gt; | { } [ ]
 
-- It is case-insensitive.  
+- It is case-insensitive. 
 - Duplicate album names are not allowed.
 
 **Since:** 11

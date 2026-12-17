@@ -22,7 +22,7 @@ function moveById(windowId: number, x: number, y: number): Promise<void>
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.CONTROL_DEVICE
+**需要权限：** [ohos.permission.CONTROL_DEVICE](../../../security/AccessToken/restricted-permissions.md#ohospermissioncontrol_device)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

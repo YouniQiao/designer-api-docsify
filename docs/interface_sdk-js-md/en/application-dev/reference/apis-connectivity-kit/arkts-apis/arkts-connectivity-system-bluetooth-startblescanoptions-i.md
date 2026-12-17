@@ -44,6 +44,13 @@ StartBLEScanOptions failed
 
 **Type:** (data: string, code: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | string | Yes |  |
+| code | number | Yes |  |
+
 **Since:** 6
 
 **Model restriction:** This API can be used only in the FA model.

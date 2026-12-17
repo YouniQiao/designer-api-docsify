@@ -16,7 +16,7 @@ function setWifiCapability(capability: WifiCapability, enable: boolean): void
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.SET_WIFI_CONFIG
+**需要权限：** [ohos.permission.SET_WIFI_CONFIG](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionset_wifi_config)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

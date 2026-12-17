@@ -16,7 +16,7 @@ function getPowerSaveTrustlist(callback: AsyncCallback<Array<number>>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_NET_STRATEGY
+**需要权限：** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function getPowerSaveTrustlist(callback: AsyncCallback<Array<int>>): void--><!--Device-policy-function getPowerSaveTrustlist(callback: AsyncCallback<Array<int>>): void-End-->
 
@@ -66,7 +66,7 @@ function getPowerSaveTrustlist(): Promise<Array<number>>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_NET_STRATEGY
+**需要权限：** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function getPowerSaveTrustlist(): Promise<Array<int>>--><!--Device-policy-function getPowerSaveTrustlist(): Promise<Array<int>>-End-->
 

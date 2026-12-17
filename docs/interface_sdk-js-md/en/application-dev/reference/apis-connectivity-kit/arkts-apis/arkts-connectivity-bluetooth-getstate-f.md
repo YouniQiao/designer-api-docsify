@@ -20,7 +20,7 @@ Obtains the Bluetooth status of a device.
 
 **Substitutes:** [getState](arkts-connectivity-bluetoothmanager-getstate-f.md)
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-bluetooth-function getState(): BluetoothState--><!--Device-bluetooth-function getState(): BluetoothState-End-->
 

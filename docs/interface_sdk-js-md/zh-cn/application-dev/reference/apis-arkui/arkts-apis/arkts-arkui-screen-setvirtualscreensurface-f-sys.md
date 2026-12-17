@@ -16,7 +16,7 @@ function setVirtualScreenSurface(screenId:number, surfaceId: string, callback: A
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.CAPTURE_SCREEN
+**需要权限：** [ohos.permission.CAPTURE_SCREEN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_screen)
 
 <!--Device-screen-function setVirtualScreenSurface(screenId:long, surfaceId: string, callback: AsyncCallback<void>): void--><!--Device-screen-function setVirtualScreenSurface(screenId:long, surfaceId: string, callback: AsyncCallback<void>): void-End-->
 
@@ -97,7 +97,7 @@ function setVirtualScreenSurface(screenId:number, surfaceId: string): Promise<vo
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.CAPTURE_SCREEN
+**需要权限：** [ohos.permission.CAPTURE_SCREEN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_screen)
 
 <!--Device-screen-function setVirtualScreenSurface(screenId:long, surfaceId: string): Promise<void>--><!--Device-screen-function setVirtualScreenSurface(screenId:long, surfaceId: string): Promise<void>-End-->
 

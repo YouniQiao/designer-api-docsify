@@ -22,15 +22,15 @@ export declare struct SubHeaderV2
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
-## 子组件
-
-无
-
 ## 导入模块
 
 ```TypeScript
 import { SubHeaderV2IconType, SubHeaderV2Title, SubHeaderV2Select, SubHeaderV2, SubHeaderV2OperationType, SubHeaderV2OperationItem, SubHeaderV2OperationItemType } from '@kit.ArkUI';
 ```
+
+## 子组件
+
+无
 
 ## endIcon
 

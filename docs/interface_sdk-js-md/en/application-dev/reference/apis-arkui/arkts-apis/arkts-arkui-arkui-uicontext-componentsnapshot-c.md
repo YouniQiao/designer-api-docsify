@@ -709,7 +709,7 @@ Obtains a screenshot of a loaded component by passing the component's **uniqueId
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| uniqueId | number | Yes | Unique ID of the target component. The unique ID of the **FrameNode** can be obtained via the getUniqueId API.<br>Note: Components that are not attached to the tree are not supported. If the passed **uniqueId** corresponds to a node that is off-screen or cached and not attached to the tree, the system will not capture a screenshot of it. |
+| uniqueId | number | Yes | Unique ID of the target component. The unique ID of the **FrameNode** can be obtained via the [getUniqueId](arkts-arkui-framenode-c.md#getuniqueid) API.<br>Note: Components that are not attached to the tree are not supported. If the passed **uniqueId** corresponds to a node that is off-screen or cached and not attached to the tree, the system will not capture a screenshot of it. |
 | options | [componentSnapshot.SnapshotOptions](arkts-arkui-componentsnapshot-snapshotoptions-i.md) | No | Custom settings of the snapshot. Pass this parameter when you need to customize screenshot settings such as scaling ratio and wait-for-render strategy. If not passed, the system default screenshot configuration is used. |
 
 **Return value:**
@@ -812,7 +812,7 @@ Obtains a screenshot of a loaded component by passing the component's **uniqueId
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| uniqueId | number | Yes | Unique ID of the target component. The unique ID of the **FrameNode** can be obtained via the getUniqueId API.<br>Note: Components that are not attached to the tree are not supported. If the passed **uniqueId** corresponds to a node that is off-screen or cached and not attached to the tree, the system will not capture a screenshot of it. |
+| uniqueId | number | Yes | Unique ID of the target component. The unique ID of the **FrameNode** can be obtained via the [getUniqueId](arkts-arkui-framenode-c.md#getuniqueid) API.<br>Note: Components that are not attached to the tree are not supported. If the passed **uniqueId** corresponds to a node that is off-screen or cached and not attached to the tree, the system will not capture a screenshot of it. |
 | options | [componentSnapshot.SnapshotOptions](arkts-arkui-componentsnapshot-snapshotoptions-i.md) | No | Custom settings of the snapshot. |
 
 **Return value:**

@@ -16,7 +16,7 @@ function subscribe(info: NotificationExtensionSubscriptionInfo[]): Promise<void>
 
 **起始版本：** 22
 
-**需要权限：** ohos.permission.SUBSCRIBE_NOTIFICATION
+**需要权限：** [ohos.permission.SUBSCRIBE_NOTIFICATION](../../../security/AccessToken/restricted-permissions.md#ohospermissionsubscribe_notification)
 
 <!--Device-notificationExtensionSubscription-function subscribe(info: NotificationExtensionSubscriptionInfo[]): Promise<void>--><!--Device-notificationExtensionSubscription-function subscribe(info: NotificationExtensionSubscriptionInfo[]): Promise<void>-End-->
 

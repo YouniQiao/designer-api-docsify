@@ -367,7 +367,7 @@ Enables or disables the feature of taking moving photos.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MICROPHONE
+**Required permissions:** [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 **Atomic service API:** This API can be used in atomic services since API version 19.
 
@@ -459,9 +459,9 @@ getPhotoRotation(deviceDegree?: number): ImageRotation
 
 Obtains the photo rotation angle.
 
-- Device' natural orientation: the default orientation for using a device. For example, the default orientation  
-of the bar-type phone is in portrait mode, with the charging port facing downward.  
-- Camera lens angle: equivalent to the angle at which the camera is rotated clockwise to match the device's  
+- Device' natural orientation: the default orientation for using a device. For example, the default orientation 
+of the bar-type phone is in portrait mode, with the charging port facing downward. 
+- Camera lens angle: equivalent to the angle at which the camera is rotated clockwise to match the device's 
 natural orientation. For example, the rear camera sensor of a bar-type phone is installed in landscape mode. Therefore, it needs to be rotated by 90 degrees clockwise to match the device's natural orientation.
 
 **Since:** 12

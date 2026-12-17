@@ -30,6 +30,13 @@ Callback when the button is touched.
 
 **Type:** (notificationId: number, buttonOptions: ButtonOptions) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| notificationId | number | Yes |  |
+| buttonOptions | [ButtonOptions](arkts-notification-notificationmanager-buttonoptions-i-sys.md) | Yes |  |
+
 **Since:** 11
 
 <!--Device-SystemLiveViewSubscriber-onResponse?: (notificationId: int, buttonOptions: ButtonOptions) => void--><!--Device-SystemLiveViewSubscriber-onResponse?: (notificationId: int, buttonOptions: ButtonOptions) => void-End-->

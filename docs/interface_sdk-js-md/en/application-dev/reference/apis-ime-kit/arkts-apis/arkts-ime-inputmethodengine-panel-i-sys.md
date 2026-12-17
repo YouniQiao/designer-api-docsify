@@ -24,7 +24,7 @@ import { inputMethodEngine } from '@kit.IMEKit';
 off(type: 'sizeUpdate', callback?: SizeUpdateCallback): void
 ```
 
-Disables listening for the panel size change. This API uses an asynchronous callback to return the result. <br> <br>  
+Disables listening for the panel size change. This API uses an asynchronous callback to return the result. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > This API applies only to the panels of the **SOFT_KEYBOARD** type in the **FLG_FIXED** or **FLG_FLOATING** <br>
@@ -68,7 +68,7 @@ panel.off('sizeUpdate', (windowSize: window.Size, keyboardArea: inputMethodEngin
 on(type: 'sizeUpdate', callback: SizeUpdateCallback): void
 ```
 
-Listens for the panel size change. This API uses an asynchronous callback to return the result. <br> <br>  
+Listens for the panel size change. This API uses an asynchronous callback to return the result. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > This API applies only to the panels of the **SOFT_KEYBOARD** type in the **FLG_FIXED** or **FLG_FLOATING** <br>
@@ -113,7 +113,7 @@ panel.on('sizeUpdate', (windowSize: window.Size, keyboardArea: inputMethodEngine
 setShadow(radius: number, color: string, offsetX: number, offsetY: number): void
 ```
 
-Sets the shadow effect of the input method window. <br> <br>  
+Sets the shadow effect of the input method window. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > Panels whose [PanelType](arkts-ime-inputmethodengine-paneltype-e.md) is **SOFT_KEYBOARD** and <br>

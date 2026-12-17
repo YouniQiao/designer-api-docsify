@@ -16,7 +16,7 @@ Checks whether there are call records that meet the specified conditions. By def
 
 **Since:** 24
 
-**Required permissions:** ohos.permission.CHECK_CALL_LOG
+**Required permissions:** [ohos.permission.CHECK_CALL_LOG](../../../security/AccessToken/restricted-permissions.md#ohospermissioncheck_call_log)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -80,7 +80,7 @@ Checks whether there are call records that meet the specified conditions. This A
 
 **Since:** 24
 
-**Required permissions:** ohos.permission.CHECK_CALL_LOG
+**Required permissions:** [ohos.permission.CHECK_CALL_LOG](../../../security/AccessToken/restricted-permissions.md#ohospermissioncheck_call_log)
 
 **Model restriction:** This API can be used only in the stage model.
 

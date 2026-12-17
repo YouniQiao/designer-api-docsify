@@ -16,7 +16,7 @@ Obtains a PhotoAccessHelper instance for the specified user, letting you access 
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
+**Required permissions:** [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
 
 **Model restriction:** This API can be used only in the stage model.
 

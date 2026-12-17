@@ -30,6 +30,12 @@ Callback triggered when the status of the associated client session changes.
 
 **Type:** (clientInfos: AuthClientInfo[]) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| clientInfos | [AuthClientInfo](arkts-securityguardsystem-securityguard-authclientinfo-i-sys.md)[] | Yes | List of all client session information. |
+
 **Since:** 26.1.0
 
 **Model restriction:** This API can be used only in the stage model.

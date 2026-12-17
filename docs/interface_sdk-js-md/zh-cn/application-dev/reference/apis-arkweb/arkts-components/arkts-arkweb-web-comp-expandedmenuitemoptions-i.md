@@ -26,6 +26,12 @@ action: (selectedText: {plainText: string}) => void
 
 **类型：** (selectedText: {plainText: string}) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| selectedText | {plainText: string} | 是 |  |
+
 **起始版本：** 12
 
 **废弃版本：** 20

@@ -22,15 +22,15 @@ The **FoldSplitContainer** component implements split-screen layout, providing r
  > universal events may fail to take effect or behave as intended. For this reason, avoid using universal attributes
  > and events with the **FoldSplitContainer** component.
 
-## Child Components
-
-Not supported
-
 ## Modules to Import
 
 ```TypeScript
 import { ExtraRegionPosition, ExpandedRegionLayoutOptions, HoverModeRegionLayoutOptions, FoldedRegionLayoutOptions, PresetSplitRatio, FoldSplitContainer, HoverModeStatus, OnHoverStatusChangeHandler, } from '@kit.ArkUI';
 ```
+
+## Child Components
+
+Not supported
 
 ## Summary
 

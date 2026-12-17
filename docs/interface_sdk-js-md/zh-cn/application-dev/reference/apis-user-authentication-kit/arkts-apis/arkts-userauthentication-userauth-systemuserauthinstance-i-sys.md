@@ -34,7 +34,7 @@ cancel(): void
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.ACCESS_USER_AUTH_INTERNAL
+**需要权限：** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-SystemUserAuthInstance-cancel(): void--><!--Device-SystemUserAuthInstance-cancel(): void-End-->
 
@@ -184,7 +184,7 @@ start(): void
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.ACCESS_USER_AUTH_INTERNAL
+**需要权限：** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-SystemUserAuthInstance-start(): void--><!--Device-SystemUserAuthInstance-start(): void-End-->
 

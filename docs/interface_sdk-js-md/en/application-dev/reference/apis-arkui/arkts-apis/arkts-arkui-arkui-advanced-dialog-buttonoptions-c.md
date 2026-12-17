@@ -4,7 +4,6 @@
 export declare class ButtonOptions
 ```
 
-
 > **NOTE:** 
 > 
 > The priority of **buttonStyle** and **role** is higher than that of **fontColor** and **background**. If

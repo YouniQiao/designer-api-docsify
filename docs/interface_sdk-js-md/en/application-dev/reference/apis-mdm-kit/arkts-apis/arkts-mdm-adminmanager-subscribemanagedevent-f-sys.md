@@ -20,7 +20,7 @@ Subscribes to system management events. This API uses an asynchronous callback t
 
 **Substitutes:** [subscribeManagedEventSync](arkts-mdm-adminmanager-subscribemanagedeventsync-f.md)
 
-**Required permissions:** ohos.permission.ENTERPRISE_SUBSCRIBE_MANAGED_EVENT
+**Required permissions:** [ohos.permission.ENTERPRISE_SUBSCRIBE_MANAGED_EVENT](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_subscribe_managed_event)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -46,7 +46,7 @@ Subscribes to system management events. This API uses an asynchronous callback t
 | [9200008](../errorcode-enterpriseDeviceManager.md#9200008-invalid-system-subscription-event) | The specified system event is invalid. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -88,7 +88,7 @@ Subscribes to system management events. This API uses a promise to return the re
 
 **Substitutes:** [subscribeManagedEventSync](arkts-mdm-adminmanager-subscribemanagedeventsync-f.md)
 
-**Required permissions:** ohos.permission.ENTERPRISE_SUBSCRIBE_MANAGED_EVENT
+**Required permissions:** [ohos.permission.ENTERPRISE_SUBSCRIBE_MANAGED_EVENT](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_subscribe_managed_event)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -119,7 +119,7 @@ Subscribes to system management events. This API uses a promise to return the re
 | [9200008](../errorcode-enterpriseDeviceManager.md#9200008-invalid-system-subscription-event) | The specified system event is invalid. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**

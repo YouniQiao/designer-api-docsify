@@ -20,7 +20,7 @@ function resetDefaultApplicationSync(type: string, userId?: number): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.SET_DEFAULT_APPLICATION
+**需要权限：** [ohos.permission.SET_DEFAULT_APPLICATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_default_application)
 
 <!--Device-defaultAppManager-function resetDefaultApplicationSync(type: string, userId?: int): void--><!--Device-defaultAppManager-function resetDefaultApplicationSync(type: string, userId?: int): void-End-->
 

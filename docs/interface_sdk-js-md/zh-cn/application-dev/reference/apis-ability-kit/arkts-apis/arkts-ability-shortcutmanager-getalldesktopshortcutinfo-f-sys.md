@@ -20,7 +20,7 @@ function getAllDesktopShortcutInfo(userId: number): Promise<Array<ShortcutInfo>>
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.MANAGE_SHORTCUTS
+**需要权限：** ohos.permission.MANAGE_SHORTCUTS(仅面向系统应用开放)
 
 <!--Device-shortcutManager-function getAllDesktopShortcutInfo(userId: int): Promise<Array<ShortcutInfo>>--><!--Device-shortcutManager-function getAllDesktopShortcutInfo(userId: int): Promise<Array<ShortcutInfo>>-End-->
 

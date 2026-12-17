@@ -16,7 +16,7 @@ function clearPinValidityPeriod(userId?: number): void
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.USE_USER_ACCESS_MANAGER
+**需要权限：** [ohos.permission.USE_USER_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_access_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

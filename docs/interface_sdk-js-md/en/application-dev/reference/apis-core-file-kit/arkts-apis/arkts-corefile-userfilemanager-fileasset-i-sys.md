@@ -162,7 +162,7 @@ Commits the modification on the file metadata to the database. This API uses an 
 
 **Substitutes:** [commitModify](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-photoasset-i.md#commitmodify)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO or ohos.permission.WRITE_AUDIO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo) or [ohos.permission.WRITE_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_audio)
 
 <!--Device-FileAsset-commitModify(callback: AsyncCallback<void>): void--><!--Device-FileAsset-commitModify(callback: AsyncCallback<void>): void-End-->
 
@@ -226,7 +226,7 @@ Commits the modification on the file metadata to the database. This API uses a p
 
 **Substitutes:** [commitModify](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-photoasset-i.md#commitmodify)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO or ohos.permission.WRITE_AUDIO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo) or [ohos.permission.WRITE_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_audio)
 
 <!--Device-FileAsset-commitModify(): Promise<void>--><!--Device-FileAsset-commitModify(): Promise<void>-End-->
 
@@ -289,7 +289,7 @@ Favorites or unfavorites a file. This API uses an asynchronous callback to retur
 
 **Substitutes:** [setFavorite](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-mediaassetchangerequest-c.md#setfavorite)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO or ohos.permission.WRITE_AUDIO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo) or [ohos.permission.WRITE_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_audio)
 
 <!--Device-FileAsset-favorite(isFavorite: boolean, callback: AsyncCallback<void>): void--><!--Device-FileAsset-favorite(isFavorite: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -347,7 +347,7 @@ Favorites or unfavorites this file asset. This API uses a promise to return the 
 
 **Substitutes:** [setFavorite](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-mediaassetchangerequest-c.md#setfavorite)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO or ohos.permission.WRITE_AUDIO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo) or [ohos.permission.WRITE_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_audio)
 
 <!--Device-FileAsset-favorite(isFavorite: boolean): Promise<void>--><!--Device-FileAsset-favorite(isFavorite: boolean): Promise<void>-End-->
 
@@ -466,42 +466,42 @@ Obtains the EXIF data from a JPG image and returns a JSON string. This API uses 
 
 For details about the EXIF tags, see [image.PropertyKey](../../apis-image-kit/arkts-apis/arkts-image-image-propertykey-e.md).
 
-| Key Value | Description |  
-| --------------------------------------- | ----------------- |  
-| BitsPerSample | Number of bits per sample.|  
-| Orientation | Image orientation.|  
-| ImageLength | Image length.|  
-| ImageWidth | Image width.|  
-| GPSLatitude | GPS latitude of the image.|  
-| GPSLongitude | GPS longitude of the image.|  
-| GPSLatitudeRef | Longitude reference, for example, W or E.|  
-| GPSLongitudeRef | Latitude reference, for example, N or S.|  
-| DateTimeOriginal | Shooting time.|  
-| ExposureTime | Exposure time.|  
-| SceneType | Scene type.|  
-| ISOSpeedRatings | ISO sensitivity or speed.|  
-| FNumber | f-number.|  
-| DateTime | Modification time.|  
-| GPSTimeStamp | GPS timestamp.|  
-| GPSDateStamp | GPS date stamp.|  
-| ImageDescription | Image description.|  
-| Make | Manufacturer.|  
-| MakeNote | Manufacturer.|  
-| Model | Model.|  
-| PhotoMode | Photo mode.|  
-| SensitivityType | Sensitivity type.|  
-| StandardOutputSensitivity | Standard output sensitivity.|  
-| RecommendedExposureIndex | Recommended exposure index.|  
-| ApertureValue | Aperture value.|  
-| MeteringMode | Metering mode.|  
-| LightSource | Light source.|  
-| Flash | Flash status.|  
-| FocalLength | Focal length.|  
-| UserComment | User comments.|  
-| PixelXDimension | Pixel X dimension.|  
-| PixelYDimension | Pixel Y dimension.|  
-| WhiteBalance | White balance.|  
-| FocalLengthIn35mmFilm | Focal length in 35 mm film.|  
+| Key Value | Description | 
+| --------------------------------------- | ----------------- | 
+| BitsPerSample | Number of bits per sample.| 
+| Orientation | Image orientation.| 
+| ImageLength | Image length.| 
+| ImageWidth | Image width.| 
+| GPSLatitude | GPS latitude of the image.| 
+| GPSLongitude | GPS longitude of the image.| 
+| GPSLatitudeRef | Longitude reference, for example, W or E.| 
+| GPSLongitudeRef | Latitude reference, for example, N or S.| 
+| DateTimeOriginal | Shooting time.| 
+| ExposureTime | Exposure time.| 
+| SceneType | Scene type.| 
+| ISOSpeedRatings | ISO sensitivity or speed.| 
+| FNumber | f-number.| 
+| DateTime | Modification time.| 
+| GPSTimeStamp | GPS timestamp.| 
+| GPSDateStamp | GPS date stamp.| 
+| ImageDescription | Image description.| 
+| Make | Manufacturer.| 
+| MakeNote | Manufacturer.| 
+| Model | Model.| 
+| PhotoMode | Photo mode.| 
+| SensitivityType | Sensitivity type.| 
+| StandardOutputSensitivity | Standard output sensitivity.| 
+| RecommendedExposureIndex | Recommended exposure index.| 
+| ApertureValue | Aperture value.| 
+| MeteringMode | Metering mode.| 
+| LightSource | Light source.| 
+| Flash | Flash status.| 
+| FocalLength | Focal length.| 
+| UserComment | User comments.| 
+| PixelXDimension | Pixel X dimension.| 
+| PixelYDimension | Pixel Y dimension.| 
+| WhiteBalance | White balance.| 
+| FocalLengthIn35mmFilm | Focal length in 35 mm film.| 
 | ExposureBiasValue | Exposure compensation.|
 
 > **NOTE:** 
@@ -516,7 +516,7 @@ For details about the EXIF tags, see [image.PropertyKey](../../apis-image-kit/ar
 
 **Substitutes:** [getExif](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-photoasset-i-sys.md#getexif)
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-FileAsset-getExif(callback: AsyncCallback<string>): void--><!--Device-FileAsset-getExif(callback: AsyncCallback<string>): void-End-->
 
@@ -589,42 +589,42 @@ Obtains the EXIF data from a JPG image and returns a JSON string. This API uses 
 
 For details about the EXIF tags, see [image.PropertyKey](../../apis-image-kit/arkts-apis/arkts-image-image-propertykey-e.md).
 
-| Key Value | Description |  
-| --------------------------------------- | ----------------- |  
-| BitsPerSample | Number of bits per sample.|  
-| Orientation | Image orientation.|  
-| ImageLength | Image length.|  
-| ImageWidth | Image width.|  
-| GPSLatitude | GPS latitude of the image.|  
-| GPSLongitude | GPS longitude of the image.|  
-| GPSLatitudeRef | Longitude reference, for example, W or E.|  
-| GPSLongitudeRef | Latitude reference, for example, N or S.|  
-| DateTimeOriginal | Shooting time.|  
-| ExposureTime | Exposure time.|  
-| SceneType | Scene type.|  
-| ISOSpeedRatings | ISO sensitivity or speed.|  
-| FNumber | f-number.|  
-| DateTime | Modification time.|  
-| GPSTimeStamp | GPS timestamp.|  
-| GPSDateStamp | GPS date stamp.|  
-| ImageDescription | Image description.|  
-| Make | Manufacturer.|  
-| MakeNote | Manufacturer.|  
-| Model | Model.|  
-| PhotoMode | Photo mode.|  
-| SensitivityType | Sensitivity type.|  
-| StandardOutputSensitivity | Standard output sensitivity.|  
-| RecommendedExposureIndex | Recommended exposure index.|  
-| ApertureValue | Aperture value.|  
-| MeteringMode | Metering mode.|  
-| LightSource | Light source.|  
-| Flash | Flash status.|  
-| FocalLength | Focal length.|  
-| UserComment | User comments.|  
-| PixelXDimension | Pixel X dimension.|  
-| PixelYDimension | Pixel Y dimension.|  
-| WhiteBalance | White balance.|  
-| FocalLengthIn35mmFilm | Focal length in 35 mm film.|  
+| Key Value | Description | 
+| --------------------------------------- | ----------------- | 
+| BitsPerSample | Number of bits per sample.| 
+| Orientation | Image orientation.| 
+| ImageLength | Image length.| 
+| ImageWidth | Image width.| 
+| GPSLatitude | GPS latitude of the image.| 
+| GPSLongitude | GPS longitude of the image.| 
+| GPSLatitudeRef | Longitude reference, for example, W or E.| 
+| GPSLongitudeRef | Latitude reference, for example, N or S.| 
+| DateTimeOriginal | Shooting time.| 
+| ExposureTime | Exposure time.| 
+| SceneType | Scene type.| 
+| ISOSpeedRatings | ISO sensitivity or speed.| 
+| FNumber | f-number.| 
+| DateTime | Modification time.| 
+| GPSTimeStamp | GPS timestamp.| 
+| GPSDateStamp | GPS date stamp.| 
+| ImageDescription | Image description.| 
+| Make | Manufacturer.| 
+| MakeNote | Manufacturer.| 
+| Model | Model.| 
+| PhotoMode | Photo mode.| 
+| SensitivityType | Sensitivity type.| 
+| StandardOutputSensitivity | Standard output sensitivity.| 
+| RecommendedExposureIndex | Recommended exposure index.| 
+| ApertureValue | Aperture value.| 
+| MeteringMode | Metering mode.| 
+| LightSource | Light source.| 
+| Flash | Flash status.| 
+| FocalLength | Focal length.| 
+| UserComment | User comments.| 
+| PixelXDimension | Pixel X dimension.| 
+| PixelYDimension | Pixel Y dimension.| 
+| WhiteBalance | White balance.| 
+| FocalLengthIn35mmFilm | Focal length in 35 mm film.| 
 | ExposureBiasValue | Exposure compensation.|
 
 > **NOTE:** 
@@ -639,7 +639,7 @@ For details about the EXIF tags, see [image.PropertyKey](../../apis-image-kit/ar
 
 **Substitutes:** [getExif](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-photoasset-i-sys.md#getexif)
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-FileAsset-getExif(): Promise<string>--><!--Device-FileAsset-getExif(): Promise<string>-End-->
 
@@ -706,7 +706,7 @@ Obtains the thumbnail of a file. This API uses an asynchronous callback to retur
 
 **Substitutes:** [getThumbnail](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-photoasset-i.md#getthumbnail)
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO or ohos.permission.READ_AUDIO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo) or [ohos.permission.READ_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_audio)
 
 <!--Device-FileAsset-getThumbnail(callback: AsyncCallback<image.PixelMap>): void--><!--Device-FileAsset-getThumbnail(callback: AsyncCallback<image.PixelMap>): void-End-->
 
@@ -764,7 +764,7 @@ Obtains the file thumbnail of the given size. This API uses an asynchronous call
 
 **Substitutes:** [getThumbnail](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-photoasset-i.md#getthumbnail)
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO or ohos.permission.READ_AUDIO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo) or [ohos.permission.READ_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_audio)
 
 <!--Device-FileAsset-getThumbnail(size: image.Size, callback: AsyncCallback<image.PixelMap>): void--><!--Device-FileAsset-getThumbnail(size: image.Size, callback: AsyncCallback<image.PixelMap>): void-End-->
 
@@ -825,7 +825,7 @@ Obtains the file thumbnail of the given size. This API uses a promise to return 
 
 **Substitutes:** [getThumbnail](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-photoasset-i.md#getthumbnail)
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO or ohos.permission.READ_AUDIO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo) or [ohos.permission.READ_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_audio)
 
 <!--Device-FileAsset-getThumbnail(size?: image.Size): Promise<image.PixelMap>--><!--Device-FileAsset-getThumbnail(size?: image.Size): Promise<image.PixelMap>-End-->
 
@@ -895,7 +895,7 @@ Opens this file asset. This API uses an asynchronous callback to return the resu
 
 **Substitutes:** open
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO or ohos.permission.READ_AUDIO or ohos.permission.WRITE_IMAGEVIDEO or ohos.permission.WRITE_AUDIO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo) or [ohos.permission.READ_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_audio) or [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo) or [ohos.permission.WRITE_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_audio)
 
 <!--Device-FileAsset-open(mode: string, callback: AsyncCallback<number>): void--><!--Device-FileAsset-open(mode: string, callback: AsyncCallback<number>): void-End-->
 
@@ -952,7 +952,7 @@ Opens this file asset. This API uses a promise to return the result.
 
 **Substitutes:** open
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO or ohos.permission.READ_AUDIO or ohos.permission.WRITE_IMAGEVIDEO or ohos.permission.WRITE_AUDIO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo) or [ohos.permission.READ_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_audio) or [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo) or [ohos.permission.WRITE_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_audio)
 
 <!--Device-FileAsset-open(mode: string): Promise<number>--><!--Device-FileAsset-open(mode: string): Promise<number>-End-->
 
@@ -1069,7 +1069,7 @@ The private files set to hidden state are located in the private album (in hidde
 
 **Substitutes:** [setHidden](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-mediaassetchangerequest-c-sys.md#sethidden)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-FileAsset-setHidden(hiddenState: boolean, callback: AsyncCallback<void>): void--><!--Device-FileAsset-setHidden(hiddenState: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -1136,7 +1136,7 @@ The private files set to hidden state are located in the private album (in hidde
 
 **Substitutes:** [setHidden](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-mediaassetchangerequest-c-sys.md#sethidden)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-FileAsset-setHidden(hiddenState: boolean): Promise<void>--><!--Device-FileAsset-setHidden(hiddenState: boolean): Promise<void>-End-->
 
@@ -1212,7 +1212,7 @@ Sets user comment information of an image or video. This API uses an asynchronou
 
 **Substitutes:** [setUserComment](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-mediaassetchangerequest-c-sys.md#setusercomment)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-FileAsset-setUserComment(userComment: string, callback: AsyncCallback<void>): void--><!--Device-FileAsset-setUserComment(userComment: string, callback: AsyncCallback<void>): void-End-->
 
@@ -1286,7 +1286,7 @@ Sets user comment information of an image or video. This API uses a promise to r
 
 **Substitutes:** [setUserComment](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-mediaassetchangerequest-c-sys.md#setusercomment)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-FileAsset-setUserComment(userComment: string): Promise<void>--><!--Device-FileAsset-setUserComment(userComment: string): Promise<void>-End-->
 

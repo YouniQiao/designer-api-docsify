@@ -16,7 +16,7 @@ function uninstallLocalPlugin(pluginBundleName: string): Promise<void>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.kernel.SUPPORT_LOCAL_PLUGIN
+**需要权限：** [ohos.permission.kernel.SUPPORT_LOCAL_PLUGIN](../../../security/AccessToken/restricted-permissions.md#ohospermissionkernelsupport_local_plugin)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

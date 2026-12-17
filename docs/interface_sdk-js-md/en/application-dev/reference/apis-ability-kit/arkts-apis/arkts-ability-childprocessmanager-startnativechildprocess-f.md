@@ -14,9 +14,9 @@ function startNativeChildProcess(entryPoint: string, args: ChildProcessArgs, opt
 
 Starts a [native child process](../../../application-models/ability-terminology.md#native-child-process). This API uses a promise to return the result. This API can be properly called on PCs/2-in-1 devices and tablets. If it is called on other devices, error code 801 is returned.
 
-**Usage scenarios**  
-- Requires high-performance C/C++ computing tasks.  
-- Requires integration with existing C/C++ code libraries or third-party libraries.  
+**Usage scenarios** 
+- Requires high-performance C/C++ computing tasks. 
+- Requires integration with existing C/C++ code libraries or third-party libraries. 
 - Requires high-performance data processing, image processing, audio/video encoding and decoding, etc.
 
 > **NOTE:** 

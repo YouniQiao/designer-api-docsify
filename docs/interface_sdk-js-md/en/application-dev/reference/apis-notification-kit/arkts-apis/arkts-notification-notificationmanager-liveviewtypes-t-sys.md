@@ -6,7 +6,7 @@ export type LiveViewTypes = _LiveViewTypes
 
 Describes the type of the [live view notification](../../../notification/notification-glossary.md#live-view-notification).
 
-**Type:** _LiveViewTypes
+**Type:** [_LiveViewTypes](../../apis-notification-kit/arkts-apis/arkts-notification-notification/notificationcontent.md)
 
 **Since:** 18
 

@@ -17,7 +17,7 @@ Subscribe location changed. You are advised to use the [onLocationChange](arkts-
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.APPROXIMATELY_LOCATION
+**Required permissions:** [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -93,7 +93,7 @@ Subscribe continuous location error changed.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.APPROXIMATELY_LOCATION
+**Required permissions:** [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -205,7 +205,7 @@ Subscribe to cache GNSS locations update messages.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.APPROXIMATELY_LOCATION
+**Required permissions:** [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-geoLocationManager-function on(type: 'cachedGnssLocationsChange', request: CachedGnssLocationsRequest,       callback: Callback<Array<Location>>): void--><!--Device-geoLocationManager-function on(type: 'cachedGnssLocationsChange', request: CachedGnssLocationsRequest,       callback: Callback<Array<Location>>): void-End-->
 
@@ -224,7 +224,7 @@ Subscribe to cache GNSS locations update messages.
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Failed to call ${geoLocationManager.on('cachedGnssLocationsChange')} due to limited device capabilities. |
 | [3301000](../errorcode-geoLocationManager.md#3301000-location-service-unavailable) | The location service is unavailable. |
 | [3301100](../errorcode-geoLocationManager.md#3301100-positioning-failed-because-the-location-switch-is-turned-off) | The location switch is off. |
@@ -260,7 +260,7 @@ Subscribe satellite status changed.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.APPROXIMATELY_LOCATION
+**Required permissions:** [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-geoLocationManager-function on(type: 'satelliteStatusChange', callback: Callback<SatelliteStatusInfo>): void--><!--Device-geoLocationManager-function on(type: 'satelliteStatusChange', callback: Callback<SatelliteStatusInfo>): void-End-->
 
@@ -339,7 +339,7 @@ Subscribe nmea message changed.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.LOCATION and ohos.permission.APPROXIMATELY_LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-geoLocationManager-function on(type: 'nmeaMessage', callback: Callback<string>): void--><!--Device-geoLocationManager-function on(type: 'nmeaMessage', callback: Callback<string>): void-End-->
 
@@ -389,7 +389,7 @@ Add a geofence and subscribe geofence status changed.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.APPROXIMATELY_LOCATION
+**Required permissions:** [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-geoLocationManager-function on(type: 'gnssFenceStatusChange', request: GeofenceRequest, want: WantAgent): void--><!--Device-geoLocationManager-function on(type: 'gnssFenceStatusChange', request: GeofenceRequest, want: WantAgent): void-End-->
 
@@ -505,7 +505,7 @@ Registers and listens to bluetooth scanning results for location services.
 
 **Since:** 16
 
-**Required permissions:** ohos.permission.LOCATION and ohos.permission.APPROXIMATELY_LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-geoLocationManager-function on(type: 'bluetoothScanResultChange', callback: Callback<BluetoothScanResult>): void--><!--Device-geoLocationManager-function on(type: 'bluetoothScanResultChange', callback: Callback<BluetoothScanResult>): void-End-->
 

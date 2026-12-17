@@ -24,7 +24,7 @@ import { inputMethodEngine } from '@kit.IMEKit';
 createPanel(ctx: BaseContext, info: PanelInfo, callback: AsyncCallback<Panel>): void
 ```
 
-This interface is used to create an input method panel. The input method can be invoked only by the input method application in the [InputMethodExtensionAbility](arkts-ime-inputmethodextensionability-c.md) class. Use the callback asynchronous callback. <br> <br> Pairing call: <br> <br> - After calling createPanel() to create a panel, you must call [destroyPanel](#destroypanel-1) to destroy the panel after using it to release resources. <br>- If destroyPanel() is not invoked, panel resources are leaked, affecting the use of system resources. <br>- A single input method application allows only one soft keyboard type and one status bar type panel to be created. <br> <br>  
+This interface is used to create an input method panel. The input method can be invoked only by the input method application in the [InputMethodExtensionAbility](arkts-ime-inputmethodextensionability-c.md) class. Use the callback asynchronous callback. <br> <br> Pairing call: <br> <br> - After calling createPanel() to create a panel, you must call [destroyPanel](#destroypanel-1) to destroy the panel after using it to release resources. <br>- If destroyPanel() is not invoked, panel resources are leaked, affecting the use of system resources. <br>- A single input method application allows only one soft keyboard type and one status bar type panel to be created. <br> <br> 
 > **Note:** <br>
 > <br>
 > Only one panel of [soft keyboard type] [PanelType](arkts-ime-inputmethodengine-paneltype-e.md) and [status bar type] [PanelType](arkts-ime-inputmethodengine-paneltype-e.md) can be created for a single input method application. <br>&gt;You are not allowed to create panels of the same type repeatedly. You must reuse existing panels or destroy existing panels before creating panels of the same type. <br> &gt;When a panel fails to be created, the historical error code 1 is used for dynamic implementation, and the error code 12800004 is used for static implementation. Locate the failure cause based on the error information and native logs. <br>
@@ -91,14 +91,14 @@ class InputMethodExt extends InputMethodExtensionAbility {
 createPanel(ctx: BaseContext, info: PanelInfo): Promise<Panel>
 ```
 
-This interface is used to create an input method panel. This interface can be invoked only by the input method application in the [InputMethodExtensionAbility](arkts-ime-inputmethodextensionability-c.md) class. Use the promise asynchronous callback. <br> <br>  
+This interface is used to create an input method panel. This interface can be invoked only by the input method application in the [InputMethodExtensionAbility](arkts-ime-inputmethodextensionability-c.md) class. Use the promise asynchronous callback. <br> <br> 
 > **Note:** <br>
 > <br>
 > Only one panel of [soft keyboard type] [PanelType](arkts-ime-inputmethodengine-paneltype-e.md) and [status bar type] [PanelType](arkts-ime-inputmethodengine-paneltype-e.md) can be created for a single input method application. <br>&gt;You are not allowed to create panels of the same type repeatedly. You must reuse existing panels or destroy existing panels before creating panels of the same type. <br>&gt;When a panel fails to be created, the historical error code 1 is used for dynamic implementation, and the error code 12800004 is used for static implementation. Locate the failure cause based on the error information and native logs. <br>
 > <br>
 > The input method panel does not support creating sub-windows. For example, the window.createWindow
 
-[Setting Application Subwindow](../../../windowmanager/application-window-fa.md# Setting Application Subwindow), <br>  
+[Setting Application Subwindow](../../../windowmanager/application-window-fa.md# Setting Application Subwindow), <br> 
 > [bindContextMenu](../../apis-arkui/arkts-components/arkts-arkui-common-comp-commonmethod-c.md#bindcontextmenu-1) <br> &gt;, and [CustomDialog](../../apis-arkui/arkts-apis/arkts-arkui-customdialogcontroller.md#custom_dialog_controllercustomdialog) interface cannot be used to create subwindow pop-up windows. You are advised to use a non-subwindow alternative, for example, <br>
 > [pop-up] [Dialog](../../apis-arkui/arkts-apis/arkts-arkui-arkui-advanced-dialog.md), <br>
 > [bindMenu](../../apis-arkui/arkts-components/arkts-arkui-common-comp-commonmethod-c.md#bindmenu-1), or set <br>

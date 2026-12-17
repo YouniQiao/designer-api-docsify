@@ -20,7 +20,7 @@ Deletes a VLAN specified by **vlanId** from a specified Ethernet NIC. This API u
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.CONNECTIVITY_INTERNAL
+**Required permissions:** [ohos.permission.CONNECTIVITY_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnectivity_internal)
 
 **Model restriction:** This API can be used only in the stage model.
 

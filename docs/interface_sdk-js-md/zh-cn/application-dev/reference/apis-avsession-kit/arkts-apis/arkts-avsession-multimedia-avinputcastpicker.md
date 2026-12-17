@@ -10,6 +10,12 @@
  >
  > - API版本26.0.0之前，此组件仅支持在PC/2in1上使用；API版本26.0.0及之后，此组件新增支持在手机、平板上使用。<!--DelEnd-->
 
+## 导入模块
+
+```TypeScript
+import { AVInputCastPicker } from '@kit.AVSessionKit';
+```
+
 ## 属性
 
 支持[通用属性](../../apis-arkui/arkts-components/arkts-arkui-common-comp.md)。
@@ -17,12 +23,6 @@
 ## 事件
 
 支持[通用事件](../../apis-arkui/arkts-components/arkts-arkui-common-comp.md)。
-
-## 导入模块
-
-```TypeScript
-import { AVInputCastPicker } from '@kit.AVSessionKit';
-```
 
 ## 汇总
 

@@ -22,7 +22,7 @@ hidePanel?: boolean
 
 点击按钮时，是否隐藏[通知中心](../../../notification/notification-glossary.md#notification-center通知中心)。默认为false。
 
-- true：是。  
+- true：是。 
 - false：否。
 
 **类型：** boolean

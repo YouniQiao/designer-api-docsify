@@ -20,7 +20,7 @@ function openNfc(): boolean
 
 **替代接口：** [enableNfc](arkts-connectivity-nfccontroller-enablenfc-f.md)
 
-**需要权限：** ohos.permission.MANAGE_SECURE_SETTINGS
+**需要权限：** [ohos.permission.MANAGE_SECURE_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_secure_settings)
 
 <!--Device-nfcController-function openNfc(): boolean--><!--Device-nfcController-function openNfc(): boolean-End-->
 

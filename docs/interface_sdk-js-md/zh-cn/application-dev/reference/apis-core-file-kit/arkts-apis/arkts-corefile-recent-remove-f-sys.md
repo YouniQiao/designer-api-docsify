@@ -18,7 +18,7 @@ function remove(uri: string): void
 
 **废弃版本：** 23
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

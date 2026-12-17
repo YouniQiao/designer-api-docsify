@@ -16,7 +16,7 @@ export function updateRemoteGrantStatus(remoteGrantStatus: RemoteGrantStatus): P
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.MANAGE_TOOL_RUNTIME_PERMISSIONS
+**需要权限：** [ohos.permission.MANAGE_TOOL_RUNTIME_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_tool_runtime_permissions)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 

@@ -12,7 +12,7 @@ Configuring parameters in geocode requests
 
 **Substitutes:** [GeoCodeRequest](arkts-location-geolocationmanager-geocoderequest-i.md)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-export interface GeoCodeRequest--><!--Device-geolocation-export interface GeoCodeRequest-End-->
 

@@ -16,7 +16,7 @@ Splits an SMS message into multiple segments. This API uses an asynchronous call
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.SEND_MESSAGES
+**Required permissions:** [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 <!--Device-sms-function splitMessage(content: string, callback: AsyncCallback<Array<string>>): void--><!--Device-sms-function splitMessage(content: string, callback: AsyncCallback<Array<string>>): void-End-->
 
@@ -69,7 +69,7 @@ Splits an SMS message into multiple segments. This API uses a promise to return 
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.SEND_MESSAGES
+**Required permissions:** [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 <!--Device-sms-function splitMessage(content: string): Promise<Array<string>>--><!--Device-sms-function splitMessage(content: string): Promise<Array<string>>-End-->
 

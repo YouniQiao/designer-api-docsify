@@ -10,6 +10,12 @@ The module provides the functionality to create an **AVInputCastPicker** compone
  >
  > - In versions earlier than API version 26.0.0, this component can only be used on PCs and 2-in-1 devices. In API version 26.0.0 and later, this component can also be used on mobile phones and tablets. <!--DelEnd-->
 
+## Modules to Import
+
+```TypeScript
+import { AVInputCastPicker } from '@kit.AVSessionKit';
+```
+
 ## Properties
 
 The [universal properties](../../apis-arkui/arkts-components/arkts-arkui-common-comp.md) are supported.
@@ -17,12 +23,6 @@ The [universal properties](../../apis-arkui/arkts-components/arkts-arkui-common-
 ## Events
 
 The [universal events](../../apis-arkui/arkts-components/arkts-arkui-common-comp.md) are supported.
-
-## Modules to Import
-
-```TypeScript
-import { AVInputCastPicker } from '@kit.AVSessionKit';
-```
 
 ## Summary
 

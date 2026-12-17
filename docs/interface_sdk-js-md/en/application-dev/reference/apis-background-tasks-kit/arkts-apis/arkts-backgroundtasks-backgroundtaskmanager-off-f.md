@@ -16,7 +16,7 @@ Unsubscribes from continuous task cancellation events. This API uses an asynchro
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.KEEP_BACKGROUND_RUNNING
+**Required permissions:** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 <!--Device-backgroundTaskManager-function off(type: 'continuousTaskCancel', callback?: Callback<ContinuousTaskCancelInfo>): void--><!--Device-backgroundTaskManager-function off(type: 'continuousTaskCancel', callback?: Callback<ContinuousTaskCancelInfo>): void-End-->
 
@@ -70,7 +70,7 @@ Unregisters from the listener for continuous task suspension. This API uses an a
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.KEEP_BACKGROUND_RUNNING
+**Required permissions:** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 <!--Device-backgroundTaskManager-function off(type: 'continuousTaskSuspend', callback?: Callback<ContinuousTaskSuspendInfo>): void--><!--Device-backgroundTaskManager-function off(type: 'continuousTaskSuspend', callback?: Callback<ContinuousTaskSuspendInfo>): void-End-->
 
@@ -125,7 +125,7 @@ Unregisters from the listener for continuous task activation. This API uses an a
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.KEEP_BACKGROUND_RUNNING
+**Required permissions:** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 <!--Device-backgroundTaskManager-function off(type: 'continuousTaskActive', callback?: Callback<ContinuousTaskActiveInfo>): void--><!--Device-backgroundTaskManager-function off(type: 'continuousTaskActive', callback?: Callback<ContinuousTaskActiveInfo>): void-End-->
 

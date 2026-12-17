@@ -42,7 +42,7 @@ startAbilityByAdmin(admin: Want, want: Want): Promise<void>
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.ENTERPRISE_START_ABILITIES
+**需要权限：** [ohos.permission.ENTERPRISE_START_ABILITIES](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_start_abilities)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

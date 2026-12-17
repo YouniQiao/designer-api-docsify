@@ -18,7 +18,7 @@ No permission is required when the caller clears its own cache.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.REMOVE_CACHE_FILES
+**Required permissions:** [ohos.permission.REMOVE_CACHE_FILES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionremove_cache_files)
 
 <!--Device-bundleManager-function cleanBundleCacheFiles(bundleName: string, callback: AsyncCallback<void>): void--><!--Device-bundleManager-function cleanBundleCacheFiles(bundleName: string, callback: AsyncCallback<void>): void-End-->
 
@@ -82,7 +82,7 @@ No permission is required when the caller clears its own cache.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.REMOVE_CACHE_FILES
+**Required permissions:** [ohos.permission.REMOVE_CACHE_FILES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionremove_cache_files)
 
 <!--Device-bundleManager-function cleanBundleCacheFiles(bundleName: string): Promise<void>--><!--Device-bundleManager-function cleanBundleCacheFiles(bundleName: string): Promise<void>-End-->
 
@@ -149,7 +149,7 @@ No permission is required when the caller clears its own cache.
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.REMOVE_CACHE_FILES
+**Required permissions:** [ohos.permission.REMOVE_CACHE_FILES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionremove_cache_files)
 
 <!--Device-bundleManager-function cleanBundleCacheFiles(bundleName: string, appIndex: int): Promise<void>--><!--Device-bundleManager-function cleanBundleCacheFiles(bundleName: string, appIndex: int): Promise<void>-End-->
 

@@ -1443,7 +1443,11 @@ struct WebComponent {
 static customizeSchemes(schemes: Array<WebCustomScheme>): void
 ```
 
-对Web内核赋予自定义协议URL的跨域请求与fetch请求的权限。当Web在跨域fetch自定义协议URL时，该fetch请求可被[onInterceptRequest](../arkts-components/arkts-arkweb-web-comp-attribute.md#oninterceptrequest)事件接口所拦截，从而开发者可以进一步处理该请求。建议在任何Web组件初始化之前调用该接口。
+对Web内核赋予自定义协议URL的跨域请求与fetch请求的权限。当Web在跨域fetch自定义协议URL时，该fetch请求可被[onInterceptRequest](../arkts-components/arkts-arkweb-web-comp-attribute.md#oninterceptrequest)事件接口所拦截，从而开发者可以进一步处理该请求。
+
+> **说明：** 
+> 
+> - 必须在任何Web组件初始化之前调用该接口，否则抛出错误码17100020。
 
 **起始版本：** 9
 
@@ -1464,7 +1468,7 @@ static customizeSchemes(schemes: Array<WebCustomScheme>): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. |
-| [17100020](../errorcode-webview.md#17100020-注册自定义协议失败) | Failed to register custom schemes.<br>**适用版本：** 12+ |
+| [17100020](../errorcode-webview.md#17100020-注册自定义协议失败) | Failed to register custom schemes. Custom schemes cannot be registered after the WebView engine has been initialized.<br>**适用版本：** 12+ |
 
 **示例**
 
@@ -1510,7 +1514,11 @@ struct WebComponent {
 static customizeSchemes(schemes: Array<WebCustomScheme>, lazyInitWebEngine: boolean): void
 ```
 
-对Web内核赋予自定义协议URL的跨域请求与fetch请求的权限。当Web在跨域fetch自定义协议URL时，该fetch请求可被[onInterceptRequest](../arkts-components/arkts-arkweb-web-comp-attribute.md#oninterceptrequest)事件接口所拦截，从而开发者可以进一步处理该请求。建议在任何Web组件初始化之前调用该接口。
+对Web内核赋予自定义协议URL的跨域请求与fetch请求的权限。当Web在跨域fetch自定义协议URL时，该fetch请求可被[onInterceptRequest](../arkts-components/arkts-arkweb-web-comp-attribute.md#oninterceptrequest)事件接口所拦截，从而开发者可以进一步处理该请求。
+
+> **说明：** 
+> 
+> - 必须在任何Web组件初始化之前调用该接口，否则抛出错误码17100020。
 
 **起始版本：** 21
 
@@ -1531,8 +1539,8 @@ static customizeSchemes(schemes: Array<WebCustomScheme>, lazyInitWebEngine: bool
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [17100020](../errorcode-webview.md#17100020-注册自定义协议失败) | Failed to register custom schemes. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. The length of the schemes array is greater than 10.         2. The character length of the scheme is greater than 32.         3. The character in the scheme is not within the allowed range of lowercase English letters, numbers, and the symbols ".", "+", "-". |
+| [17100020](../errorcode-webview.md#17100020-注册自定义协议失败) | Failed to register custom schemes. Custom schemes cannot be registered after the WebView engine has been initialized. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. The length of the schemes array is greater than 10.  2. The character length of the scheme is greater than 32.  3. The character in the scheme is not within the allowed range of lowercase English letters, numbers, and the symbols ".", "+", "-". |
 
 **示例**
 
@@ -4621,7 +4629,7 @@ injectOfflineResources(resourceMaps: Array<OfflineResourceMap>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. 3. Parameter verification failed. |
 | [17100001](../errorcode-webview.md#17100001-webviewcontroller没有和具体的web组件关联) | Init error. The WebviewController must be associated with a Web component. |
 | [17100002](../errorcode-webview.md#17100002-url格式错误) | URL error. The webpage corresponding to the URL is invalid, or the URL length exceeds 2*1024*1024.<br>**适用版本：** 22+ |
 
@@ -6540,7 +6548,7 @@ precompileJavaScript(url: string, script: string | Uint8Array, cacheOptions: Cac
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Invalid input parameter. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Invalid input parameter. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. 3. Parameter verification failed. |
 | [17100001](../errorcode-webview.md#17100001-webviewcontroller没有和具体的web组件关联) | Init error. The WebviewController must be associated with a Web component. |
 
 **示例**
@@ -10403,23 +10411,23 @@ setPathAllowingUniversalAccess放开目录的跨域访问限制是一个高风�
 
 1.应用文件目录的子目录（应用文件目录通过Ability Kit中的[Context.filesDir](../../../reference/apis-ability-kit/js-apis-inner-application-context.md#属性)获取），例如：
 
-* /data/storage/el2/base/files/example  
+* /data/storage/el2/base/files/example 
 * /data/storage/el2/base/haps/entry/files/example
 
 2.应用资源目录及其子目录（应用资源目录通过Ability Kit中的[Context.resourceDir](../../../reference/apis-ability-kit/js-apis-inner-application-context.md#属性)获取），例如：
 
-* /data/storage/el1/bundle/entry/resources/resfile  
+* /data/storage/el1/bundle/entry/resources/resfile 
 * /data/storage/el1/bundle/entry/resources/resfile/example
 
 3.从API version 21开始，还包括了应用缓存目录及其子目录（应用缓存目录通过Ability Kit中的[Context.cacheDir](../../../reference/apis-ability-kit/js-apis-inner-application-context.md#属性)获取），例如：
 
-* /data/storage/el2/base/cache  
-* /data/storage/el2/base/haps/entry/cache/example  
+* /data/storage/el2/base/cache 
+* /data/storage/el2/base/haps/entry/cache/example 
 * 设置的目录路径中，不允许包含cache/web，否则会抛出异常码401。如果设置目录路径是cache，cache/web也不允许访问。
 
 4.从API version 21开始，还包括了应用临时目录及其子目录（应用临时目录通过Ability Kit中的[Context.tempDir](../../../reference/apis-ability-kit/js-apis-inner-application-context.md#属性)获取），例如：
 
-* /data/storage/el2/base/temp  
+* /data/storage/el2/base/temp 
 * /data/storage/el2/base/haps/entry/temp/example
 
 当路径列表中有其中一个路径不满足以上条件之一，则会抛出异常码401，并且设置路径列表失败。当设置的路径列表为空，则file协议可访问范围以[fileAccess](../arkts-components/arkts-arkweb-web-comp-attribute.md#fileaccess)的行为为准。
@@ -10870,7 +10878,7 @@ static setSiteIsolationMode(mode: SiteIsolationMode): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [17100001](../errorcode-webview.md#17100001-webviewcontroller没有和具体的web组件关联) | Init error. Possible causes:         1. Site Isolation mode is already set by the developer.         2. Site Isolation mode cannot be strict in single-render-process mode.         3. Site Isolation mode cannot be changed while Secure Shield mode is active. |
+| [17100001](../errorcode-webview.md#17100001-webviewcontroller没有和具体的web组件关联) | Init error. Possible causes:  1. Site Isolation mode is already set by the developer.  2. Site Isolation mode cannot be strict in single-render-process mode.  3. Site Isolation mode cannot be changed while Secure Shield mode is active. |
 
 **示例**
 
@@ -10996,11 +11004,11 @@ setUrlTrustList(urlTrustList: string): void
 
 **白名单json格式参数**
 
-| 字段 | 参数类型 | 必填 | 参数描述 |  
-| ---- | ---- | ---- | ---- |  
-| scheme | string | 否 | 可选参数，不设置即不匹配该项，支持协议：http、https。 |  
-| host | string | 是 | 必选参数，精准匹配，即URL的host字段和规则字段完全一致才会放行，可允许同一host多条规则同时生效。 |  
-| port | number | 否 | 可选字段，不设置即不匹配该项。 |  
+| 字段 | 参数类型 | 必填 | 参数描述 | 
+| ---- | ---- | ---- | ---- | 
+| scheme | string | 否 | 可选参数，不设置即不匹配该项，支持协议：http、https。 | 
+| host | string | 是 | 必选参数，精准匹配，即URL的host字段和规则字段完全一致才会放行，可允许同一host多条规则同时生效。 | 
+| port | number | 否 | 可选字段，不设置即不匹配该项。 | 
 | path | string | 否 | 可选字段，不设置即不匹配该项，匹配方式为前缀匹配，以"pathA/pathB/pathC"为例：pathA/pathB/pathC三级目录下全部允许访问，其中pathC必须是完整的目录名或者文件名，不允许部分匹配。 |
 
 **起始版本：** 12
@@ -11098,11 +11106,11 @@ setUrlTrustList(urlTrustList: string, allowOpaqueOrigin: boolean, supportWildcar
 
 **白名单json格式参数**
 
-| 字段 | 参数类型 | 必填 | 参数描述 |  
-| ---- | ---- | ---- | ---- |  
-| scheme | string | 否 | 可选参数，不设置即不匹配该项，支持协议：http、https。 |  
-| host | string | 是 | 必选参数。<br>当supportWildcard为false时，精准匹配，即URL的host字段和规则字段完全一致才会放行，可允许同一host多条规则同时生效。<br>当supportWildcard为true时，允许使用通配符\*进行任意字符串匹配，匹配规则如下：<br>1. host以“.”进行分段。<br>2. 一个通配符\*只能匹配一个段。例如`www.*.com`只能匹配`www.example.com`，不能匹配`www.example1.example2.com`。<br>3. 可以使用多个通配符匹配多个段。例如`www.*.*`，可以匹配`www.example.com`，不能匹配`www.example1.example2.com`。<br>4. 通配符只能单独使用，不支持连续多个\*或者与其他的字符串一起使用，例如`**.example.com`，或者`*ww.example.com`是不支持的。<br>5. 通配符不能用在IP地址的匹配上。例如`127.0.0.*`无法匹配`127.0.0.1`。<br>6. 如果是非ASCII的host（例如中文域名等），需要提前进行IDN转换。 |  
-| port | number | 否 | 可选字段，不设置即不匹配该项。 |  
+| 字段 | 参数类型 | 必填 | 参数描述 | 
+| ---- | ---- | ---- | ---- | 
+| scheme | string | 否 | 可选参数，不设置即不匹配该项，支持协议：http、https。 | 
+| host | string | 是 | 必选参数。<br>当supportWildcard为false时，精准匹配，即URL的host字段和规则字段完全一致才会放行，可允许同一host多条规则同时生效。<br>当supportWildcard为true时，允许使用通配符\*进行任意字符串匹配，匹配规则如下：<br>1. host以“.”进行分段。<br>2. 一个通配符\*只能匹配一个段。例如`www.*.com`只能匹配`www.example.com`，不能匹配`www.example1.example2.com`。<br>3. 可以使用多个通配符匹配多个段。例如`www.*.*`，可以匹配`www.example.com`，不能匹配`www.example1.example2.com`。<br>4. 通配符只能单独使用，不支持连续多个\*或者与其他的字符串一起使用，例如`**.example.com`，或者`*ww.example.com`是不支持的。<br>5. 通配符不能用在IP地址的匹配上。例如`127.0.0.*`无法匹配`127.0.0.1`。<br>6. 如果是非ASCII的host（例如中文域名等），需要提前进行IDN转换。 | 
+| port | number | 否 | 可选字段，不设置即不匹配该项。 | 
 | path | string | 否 | 可选字段，不设置即不匹配该项。<br>当supportWildcard为false时，匹配方式为前缀匹配，以`pathA/pathB/pathC`为例：`pathA/pathB/pathC`三级目录下全部允许访问，其中pathC必须是完整的目录名或者文件名，不支持部分匹配。<br>当supportWildcard为true时，允许使用通配符\*进行任意字符串匹配，匹配规则如下：<br>1. path以“/”进行分段。<br>2. 如果通配符\*不是最后一段，那只能匹配一个段。例如`pathA/*\/pathD`，只能匹配`pathA/pathB/pathD`，不能匹配`pathA/pathB/pathC/pathD`。<br>3.如果通配符\*是最后一段，则可以匹配后续的多个段。例如`pathA/*`，可以匹配`pathA/pathB`，也可以匹配`pathA/pathB/pathC`；也可以匹配文件类例如`pathA/xxx.txt`。<br>4. 通配符只能单独使用，不支持多个\*或者与其他的字符串一起使用，例如`**\/pathA/pathB`，或者`path*\/pathB/pathC`是不支持的。<br>5.规则中URL部分需要做URL-encoded转换。 |
 
 **起始版本：** 24
@@ -11474,7 +11482,7 @@ static setWebDebuggingAccess(webDebuggingAccess: boolean, port: number): void
 
 设置是否启用无线网页调试功能，默认不开启。
 
-* 当没有指定端口port时，该接口等同于[setWebDebuggingAccess](#setwebdebuggingaccess-1)接口，ArkWeb会启动一个本地domain socket监听。  
+* 当没有指定端口port时，该接口等同于[setWebDebuggingAccess](#setwebdebuggingaccess-1)接口，ArkWeb会启动一个本地domain socket监听。 
 * 当指定了端口port时，ArkWeb会启动一个tcp socket监听。这时可以无线调试网页。详情请参考[无线调试](../../../web/web-debugging-with-devtools.md#无线调试)。
 
 由于小于1024的端口号作为熟知或系统端口，在操作系统上需要特权才能开启，因此port的取值必须大于1024，否则该接口会抛出异常。

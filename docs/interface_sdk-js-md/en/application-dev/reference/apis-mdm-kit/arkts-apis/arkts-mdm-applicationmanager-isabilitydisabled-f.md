@@ -16,7 +16,7 @@ Checks whether the Ability component of a specified application (system applicat
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_APPLICATION
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_APPLICATION](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_application)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -59,7 +59,7 @@ Checks whether the Ability component of a specified application (system applicat
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_APPLICATION
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_APPLICATION](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_application)
 
 **Model restriction:** This API can be used only in the stage model.
 

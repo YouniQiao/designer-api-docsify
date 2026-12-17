@@ -16,7 +16,7 @@ function getAllBundleInstallInfo(): Promise<Array<Record<string, Object>>>
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.GET_INSTALLED_BUNDLE_LIST
+**需要权限：** [ohos.permission.GET_INSTALLED_BUNDLE_LIST](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionget_installed_bundle_list)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

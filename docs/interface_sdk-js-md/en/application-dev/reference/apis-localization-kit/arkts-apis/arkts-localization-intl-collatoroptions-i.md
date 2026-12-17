@@ -148,7 +148,7 @@ numeric?: boolean
 
 Whether numeric sorting is used. The options are as follows:
 
-- **true**: Numeric sorting is used. For example, '1' &lt; '2' &lt; '10' &lt; '11'.  
+- **true**: Numeric sorting is used. For example, '1' &lt; '2' &lt; '10' &lt; '11'. 
 - **false**: Numeric sorting is not used. For example, '1' &lt; '10' &lt; '11' &lt; '2'.
 
 The default value is **false**.
@@ -171,12 +171,12 @@ sensitivity?: string
 
 Differences in the strings that lead to non-zero return values. The options are as follows:
 
-- **base**: Different letters are considered unequal, for example, 'a' ≠ 'b', 'a' = 'á', 'a' = 'A'.  
-- **accent**: Different letters or same letters with different pronunciations are considered unequal, for example  
-, 'a' ≠ 'b', 'a' ≠ 'á', 'a' = 'A'.  
-- **case**: Different letters or same letters with different cases are considered unequal, for example, 'a' ≠ 'b'  
-, 'a' = 'á', 'a' ≠ 'A'.  
-- **variant**: Different letters, pronunciations, other distinguishing marks, or cases are all considered unequal  
+- **base**: Different letters are considered unequal, for example, 'a' ≠ 'b', 'a' = 'á', 'a' = 'A'. 
+- **accent**: Different letters or same letters with different pronunciations are considered unequal, for example 
+, 'a' ≠ 'b', 'a' ≠ 'á', 'a' = 'A'. 
+- **case**: Different letters or same letters with different cases are considered unequal, for example, 'a' ≠ 'b' 
+, 'a' = 'á', 'a' ≠ 'A'. 
+- **variant**: Different letters, pronunciations, other distinguishing marks, or cases are all considered unequal 
 , for example, 'a' ≠ 'b', 'a' ≠ 'á', 'a' ≠ 'A'.
 
 The default value is **variant**.
@@ -199,7 +199,7 @@ usage?: string
 
 Purpose of comparison. The options are as follows:
 
-- **sort**: sorting.  
+- **sort**: sorting. 
 - **search**: search for matched strings.
 
 The default value is **sort**.

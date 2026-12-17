@@ -104,6 +104,8 @@ Opens the SCSI device specified by **deviceId** and **interfaceIndex**. The **de
 
 **Since**: 18
 
+**Resource release**: [OH_ScsiPeripheral_Close()](#oh_scsiperipheral_close)
+
 **Parameters**:
 
 | Parameter | Description |
@@ -421,6 +423,8 @@ Creates a buffer. To avoid memory leakage, use [OH_ScsiPeripheral_DestroyDeviceM
 **System capability**: SystemCapability.Driver.SCSI.Extension
 
 **Since**: 18
+
+**Resource release**: [OH_ScsiPeripheral_DestroyDeviceMemMap()](#oh_scsiperipheral_destroydevicememmap)
 
 **Parameters**:
 

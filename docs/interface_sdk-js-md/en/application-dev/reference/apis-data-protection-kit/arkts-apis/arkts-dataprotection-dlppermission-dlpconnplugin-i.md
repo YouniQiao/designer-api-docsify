@@ -41,9 +41,9 @@ This API can be used in enterprise account authentication and cloud permission v
 **Since:** 21
 
 **Required permissions:** 
-- API version 26 and later: ohos.permission.ENTERPRISE_ACCESS_DLP_FILE or ohos.permission.ACCESS_DLP_SERVICE
+- API version 26 and later: [ohos.permission.ENTERPRISE_ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_access_dlp_file) or [ohos.permission.ACCESS_DLP_SERVICE](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_dlp_service)
 - API version 25: N/A
-- API versions 21 to 24: ohos.permission.ENTERPRISE_ACCESS_DLP_FILE
+- API versions 21 to 24: [ohos.permission.ENTERPRISE_ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_access_dlp_file)
 
 <!--Device-DlpConnPlugin-connectServer(requestId: string, requestData: string, callback: Callback<string>): void--><!--Device-DlpConnPlugin-connectServer(requestId: string, requestData: string, callback: Callback<string>): void-End-->
 

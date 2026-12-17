@@ -16,7 +16,7 @@ function getAgentCardByAgentId(bundleName: string, agentId: string): Promise<Age
 
 **起始版本：** 24
 
-**需要权限：** ohos.permission.GET_AGENT_CARD
+**需要权限：** [ohos.permission.GET_AGENT_CARD](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_agent_card)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

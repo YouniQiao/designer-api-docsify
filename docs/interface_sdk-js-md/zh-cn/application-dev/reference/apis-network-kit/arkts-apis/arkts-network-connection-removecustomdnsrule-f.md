@@ -22,7 +22,7 @@ function removeCustomDnsRule(host: string, callback: AsyncCallback<void>): void
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **原子化服务API：** 从API版本15开始，该接口支持在原子化服务中使用。
 
@@ -79,7 +79,7 @@ function removeCustomDnsRule(host: string): Promise<void>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **原子化服务API：** 从API版本15开始，该接口支持在原子化服务中使用。
 

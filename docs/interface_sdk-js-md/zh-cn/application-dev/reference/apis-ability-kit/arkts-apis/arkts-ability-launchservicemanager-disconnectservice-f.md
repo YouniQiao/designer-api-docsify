@@ -16,7 +16,7 @@ function disconnectService(connectionId: number): Promise<void>
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.USE_DAEMON_SERVICE
+**需要权限：** [ohos.permission.USE_DAEMON_SERVICE](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_daemon_service)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -16,7 +16,7 @@ function getSharedDirectoryInfo(): Promise<Array<SharedDirectoryInfo>>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_SHARED_FILE
+**需要权限：** [ohos.permission.ACCESS_SHARED_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_shared_file)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

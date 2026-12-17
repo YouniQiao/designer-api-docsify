@@ -16,7 +16,7 @@ Notifies the update of the widget lock state. This API uses a promise to return 
 
 **Since:** 22
 
-**Required permissions:** ohos.permission.REQUIRE_FORM
+**Required permissions:** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function updateFormLockedState(formId: string, isLocked: boolean): Promise<void>--><!--Device-formHost-function updateFormLockedState(formId: string, isLocked: boolean): Promise<void>-End-->
 

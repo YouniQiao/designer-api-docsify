@@ -23,7 +23,7 @@ Initiates a call. You can set call options as needed. This API uses an asynchron
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.PLACE_CALL
+**Required permissions:** [ohos.permission.PLACE_CALL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionplace_call)
 
 <!--Device-call-function dial(phoneNumber: string, options: DialOptions, callback: AsyncCallback<boolean>): void--><!--Device-call-function dial(phoneNumber: string, options: DialOptions, callback: AsyncCallback<boolean>): void-End-->
 
@@ -68,7 +68,7 @@ Initiates a call. You can set call options as needed. This API uses a promise to
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.PLACE_CALL
+**Required permissions:** [ohos.permission.PLACE_CALL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionplace_call)
 
 <!--Device-call-function dial(phoneNumber: string, options?: DialOptions): Promise<boolean>--><!--Device-call-function dial(phoneNumber: string, options?: DialOptions): Promise<boolean>-End-->
 
@@ -120,7 +120,7 @@ Initiates a call. This API uses an asynchronous callback to return the result.
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.PLACE_CALL
+**Required permissions:** [ohos.permission.PLACE_CALL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionplace_call)
 
 <!--Device-call-function dial(phoneNumber: string, callback: AsyncCallback<boolean>): void--><!--Device-call-function dial(phoneNumber: string, callback: AsyncCallback<boolean>): void-End-->
 

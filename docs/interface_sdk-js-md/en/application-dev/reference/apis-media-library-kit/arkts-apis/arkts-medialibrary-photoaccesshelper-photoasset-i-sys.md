@@ -28,7 +28,7 @@ Cancels a task for obtaining media thumbnails.
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAsset-cancelPhotoRequest(requestId: string): void--><!--Device-PhotoAsset-cancelPhotoRequest(requestId: string): void-End-->
 
@@ -108,7 +108,7 @@ The edited file is transferred to the media library based on the URI, which is *
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-PhotoAsset-commitEditedAsset(editData: string, uri: string, callback: AsyncCallback<void>): void--><!--Device-PhotoAsset-commitEditedAsset(editData: string, uri: string, callback: AsyncCallback<void>): void-End-->
 
@@ -188,7 +188,7 @@ The edited file is transferred to the media library based on the URI, which is *
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-PhotoAsset-commitEditedAsset(editData: string, uri: string): Promise<void>--><!--Device-PhotoAsset-commitEditedAsset(editData: string, uri: string): Promise<void>-End-->
 
@@ -258,7 +258,7 @@ Duplicates an image within the same album (either user-created or application-sp
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-PhotoAsset-convertImageFormat(title: string, imageFormat: SupportedImageFormat): Promise<PhotoAsset>--><!--Device-PhotoAsset-convertImageFormat(title: string, imageFormat: SupportedImageFormat): Promise<PhotoAsset>-End-->
 
@@ -325,7 +325,7 @@ Creates a JPEG-compatible copy for a third-party application that does not suppo
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-PhotoAsset-createTemporaryCompatibleDuplicate(): Promise<void>--><!--Device-PhotoAsset-createTemporaryCompatibleDuplicate(): Promise<void>-End-->
 
@@ -384,7 +384,7 @@ If a third-party app does not support the HEIF/HEIC image encoding format, high-
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -425,7 +425,7 @@ Used to generate and return the UNIQUE_ID of the asset. This UNIQUE_ID stores th
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -460,7 +460,7 @@ Obtains analysis data. This API uses a promise to return the result.
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAsset-getAnalysisData(analysisType: AnalysisType): Promise<string>--><!--Device-PhotoAsset-getAnalysisData(analysisType: AnalysisType): Promise<string>-End-->
 
@@ -533,7 +533,7 @@ If the asset has never been edited, an empty string is returned.
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAsset-getEditData(): Promise<MediaAssetEditData>--><!--Device-PhotoAsset-getEditData(): Promise<MediaAssetEditData>-End-->
 
@@ -603,7 +603,7 @@ The Exif data obtained are provided by the [image](../../apis-image-kit/arkts-ap
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAsset-getExif(callback: AsyncCallback<string>): void--><!--Device-PhotoAsset-getExif(callback: AsyncCallback<string>): void-End-->
 
@@ -683,7 +683,7 @@ The Exif data obtained are provided by the [image](../../apis-image-kit/arkts-ap
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAsset-getExif(): Promise<string>--><!--Device-PhotoAsset-getExif(): Promise<string>-End-->
 
@@ -748,7 +748,7 @@ Obtains the thumbnail of the specified type for the key frame. This API uses a p
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAsset-getKeyFrameThumbnail(beginFrameTimeMs: long, type: ThumbnailType): Promise<image.PixelMap>--><!--Device-PhotoAsset-getKeyFrameThumbnail(beginFrameTimeMs: long, type: ThumbnailType): Promise<image.PixelMap>-End-->
 
@@ -820,7 +820,7 @@ Open the file and cache it in the gallery sandbox when streaming video from the 
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -843,7 +843,7 @@ Open the file and cache it in the gallery sandbox when streaming video from the 
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [23800151](../errorcode-medialibrary.md#23800151-failed-to-verify-scene-parameters) | Scene parameters validate failed, possible causes: The image and video files corresponding to the photoasset do not exist. Check if the photoasset is valid and the files exist in the gallery. |
-| [23800302](../errorcode-medialibrary.md#23800302-failed-to-open-the-file) | Failed to open the file. Possible causes:         1. Unable to access cloud images due to network connectivity issues.         2. File system malfunction. Please check your network connection and try again. |
+| [23800302](../errorcode-medialibrary.md#23800302-failed-to-open-the-file) | Failed to open the file. Possible causes:  1. Unable to access cloud images due to network connectivity issues.  2. File system malfunction. Please check your network connection and try again. |
 
 ## getThumbnailData
 
@@ -855,7 +855,7 @@ Obtains the ArrayBuffer of a file thumbnail by specifying its type. This API use
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAsset-getThumbnailData(type: ThumbnailType): Promise<ArrayBuffer>--><!--Device-PhotoAsset-getThumbnailData(type: ThumbnailType): Promise<ArrayBuffer>-End-->
 
@@ -921,7 +921,7 @@ Checks whether this image or video asset is edited. This API uses an asynchronou
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAsset-isEdited(callback: AsyncCallback<boolean>): void--><!--Device-PhotoAsset-isEdited(callback: AsyncCallback<boolean>): void-End-->
 
@@ -991,7 +991,7 @@ Checks whether this image or video asset is edited. This API uses a promise to r
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAsset-isEdited(): Promise<boolean>--><!--Device-PhotoAsset-isEdited(): Promise<boolean>-End-->
 
@@ -1058,7 +1058,7 @@ If the asset has never been edited, an empty string is returned.
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAsset-requestEditData(callback: AsyncCallback<string>): void--><!--Device-PhotoAsset-requestEditData(callback: AsyncCallback<string>): void-End-->
 
@@ -1126,7 +1126,7 @@ If the asset has never been edited, an empty string is returned.
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAsset-requestEditData(): Promise<string>--><!--Device-PhotoAsset-requestEditData(): Promise<string>-End-->
 
@@ -1189,7 +1189,7 @@ The size of a quick thumbnail is 128 x 128, and the size of a quality thumbnail 
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAsset-requestPhoto(callback: AsyncCallback<image.PixelMap>): string--><!--Device-PhotoAsset-requestPhoto(callback: AsyncCallback<image.PixelMap>): string-End-->
 
@@ -1262,7 +1262,7 @@ Obtains the thumbnails of an asset based on the specified options. This API uses
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAsset-requestPhoto(options: RequestPhotoOptions, callback: AsyncCallback<image.PixelMap>): string--><!--Device-PhotoAsset-requestPhoto(options: RequestPhotoOptions, callback: AsyncCallback<image.PixelMap>): string-End-->
 
@@ -1342,7 +1342,7 @@ Opens the source file and returns the FD. This API uses an asynchronous callback
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAsset-requestSource(callback: AsyncCallback<int>): void--><!--Device-PhotoAsset-requestSource(callback: AsyncCallback<int>): void-End-->
 
@@ -1408,7 +1408,7 @@ Opens the source file and returns the FD. This API uses a promise to return the 
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-PhotoAsset-requestSource(): Promise<int>--><!--Device-PhotoAsset-requestSource(): Promise<int>-End-->
 
@@ -1474,7 +1474,7 @@ Reverts to the state of the file before being edited. This API uses an asynchron
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-PhotoAsset-revertToOriginal(callback: AsyncCallback<void>): void--><!--Device-PhotoAsset-revertToOriginal(callback: AsyncCallback<void>): void-End-->
 
@@ -1545,7 +1545,7 @@ Reverts to the state of the file before being edited. This API uses a promise to
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-PhotoAsset-revertToOriginal(): Promise<void>--><!--Device-PhotoAsset-revertToOriginal(): Promise<void>-End-->
 
@@ -1617,7 +1617,7 @@ The pending state can be removed only through **setPending(false)**. You can use
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-PhotoAsset-setPending(pendingState: boolean, callback: AsyncCallback<void>): void--><!--Device-PhotoAsset-setPending(pendingState: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -1690,7 +1690,7 @@ The pending state can be removed only through **setPending(false)**. You can use
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-PhotoAsset-setPending(pendingState: boolean): Promise<void>--><!--Device-PhotoAsset-setPending(pendingState: boolean): Promise<void>-End-->
 
@@ -1762,7 +1762,7 @@ The returned FD must be closed when it is not required.
 
 **Substitutes:** open
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO or ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo) or [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-PhotoAsset-open(mode: string, callback: AsyncCallback<number>): void--><!--Device-PhotoAsset-open(mode: string, callback: AsyncCallback<number>): void-End-->
 
@@ -1831,7 +1831,7 @@ The returned FD must be closed when it is not required.
 
 **Substitutes:** open
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO or ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo) or [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-PhotoAsset-open(mode: string): Promise<number>--><!--Device-PhotoAsset-open(mode: string): Promise<number>-End-->
 
@@ -1901,7 +1901,7 @@ Favorites or unfavorites this file asset. This API uses an asynchronous callback
 
 **Substitutes:** [setFavorite](arkts-medialibrary-photoaccesshelper-mediaassetchangerequest-c.md#setfavorite)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-PhotoAsset-setFavorite(favoriteState: boolean, callback: AsyncCallback<void>): void--><!--Device-PhotoAsset-setFavorite(favoriteState: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -1969,7 +1969,7 @@ Favorites or unfavorites this file asset. This API uses a promise to return the 
 
 **Substitutes:** [setFavorite](arkts-medialibrary-photoaccesshelper-mediaassetchangerequest-c.md#setfavorite)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-PhotoAsset-setFavorite(favoriteState: boolean): Promise<void>--><!--Device-PhotoAsset-setFavorite(favoriteState: boolean): Promise<void>-End-->
 
@@ -2047,7 +2047,7 @@ Private files are stored in the private album. After obtaining private files fro
 
 **Substitutes:** [setHidden](arkts-medialibrary-photoaccesshelper-mediaassetchangerequest-c-sys.md#sethidden)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-PhotoAsset-setHidden(hiddenState: boolean, callback: AsyncCallback<void>): void--><!--Device-PhotoAsset-setHidden(hiddenState: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -2117,7 +2117,7 @@ Private files are stored in the private album. After obtaining private files fro
 
 **Substitutes:** [setHidden](arkts-medialibrary-photoaccesshelper-mediaassetchangerequest-c-sys.md#sethidden)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-PhotoAsset-setHidden(hiddenState: boolean): Promise<void>--><!--Device-PhotoAsset-setHidden(hiddenState: boolean): Promise<void>-End-->
 
@@ -2192,7 +2192,7 @@ Sets user comment information of an image or video. This API uses an asynchronou
 
 **Substitutes:** [setUserComment](arkts-medialibrary-photoaccesshelper-mediaassetchangerequest-c-sys.md#setusercomment)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-PhotoAsset-setUserComment(userComment: string, callback: AsyncCallback<void>): void--><!--Device-PhotoAsset-setUserComment(userComment: string, callback: AsyncCallback<void>): void-End-->
 
@@ -2265,7 +2265,7 @@ Sets user comment information of an image or video. This API uses a promise to r
 
 **Substitutes:** [setUserComment](arkts-medialibrary-photoaccesshelper-mediaassetchangerequest-c-sys.md#setusercomment)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-PhotoAsset-setUserComment(userComment: string): Promise<void>--><!--Device-PhotoAsset-setUserComment(userComment: string): Promise<void>-End-->
 

@@ -16,7 +16,7 @@ function partition(diskId: string, type: number, callback: AsyncCallback<void>):
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MOUNT_FORMAT_MANAGER
+**需要权限：** [ohos.permission.MOUNT_FORMAT_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmount_format_manager)
 
 <!--Device-volumeManager-function partition(diskId: string, type: int, callback: AsyncCallback<void>): void--><!--Device-volumeManager-function partition(diskId: string, type: int, callback: AsyncCallback<void>): void-End-->
 
@@ -73,7 +73,7 @@ function partition(diskId: string, type: number): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MOUNT_FORMAT_MANAGER
+**需要权限：** [ohos.permission.MOUNT_FORMAT_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmount_format_manager)
 
 <!--Device-volumeManager-function partition(diskId: string, type: int): Promise<void>--><!--Device-volumeManager-function partition(diskId: string, type: int): Promise<void>-End-->
 

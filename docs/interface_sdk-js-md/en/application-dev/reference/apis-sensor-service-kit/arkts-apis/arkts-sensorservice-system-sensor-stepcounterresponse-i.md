@@ -12,7 +12,7 @@ Defines a response object of the callback function invoked when the step counter
 
 **Substitutes:** [PedometerResponse](arkts-sensorservice-sensor-pedometerresponse-i.md)
 
-**Required permissions:** ohos.permission.ACTIVITY_MOTION
+**Required permissions:** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 <!--Device-unnamed-export interface StepCounterResponse--><!--Device-unnamed-export interface StepCounterResponse-End-->
 
@@ -40,7 +40,7 @@ Number of counted steps after the sensor is restarted. Value range: an integer g
 
 **Substitutes:** [steps](arkts-sensorservice-sensor-pedometerresponse-i.md#steps)
 
-**Required permissions:** ohos.permission.ACTIVITY_MOTION
+**Required permissions:** [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 **Model restriction:** This API can be used only in the FA model.
 

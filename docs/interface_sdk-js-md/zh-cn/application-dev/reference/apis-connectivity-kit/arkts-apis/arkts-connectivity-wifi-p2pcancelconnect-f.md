@@ -24,7 +24,7 @@ function p2pCancelConnect(): boolean
 
 **替代接口：** [p2pCancelConnect](arkts-connectivity-wifimanager-p2pcancelconnect-f.md)
 
-**需要权限：** ohos.permission.GET_WIFI_INFO
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifi-function p2pCancelConnect(): boolean--><!--Device-wifi-function p2pCancelConnect(): boolean-End-->
 

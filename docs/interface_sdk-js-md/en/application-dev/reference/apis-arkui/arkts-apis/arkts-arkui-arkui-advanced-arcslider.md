@@ -8,6 +8,12 @@ The **ArcSlider** component is designed for circular screens on wearables to qui
  > - This component is supported on Phone, PC/2in1, Tablet, TV, and Wearable devices. In API version 22 and earlier,
  > using it on Phone, PC/2in1, Tablet, or TV generates a compilation warning, but the component can run normally.
 
+## Modules to Import
+
+```TypeScript
+import { ArcSlider, ArcSliderPosition, ArcSliderOptions, ArcSliderOptionsConstructorOptions, ArcSliderLayoutOptions, ArcSliderLayoutOptionsConstructorOptions, ArcSliderStyleOptions, ArcSliderStyleOptionsConstructorOptions, ArcSliderValueOptions, ArcSliderValueOptionsConstructorOptions } from '@kit.ArkUI';
+```
+
 ## Child Components
 
 Not supported
@@ -19,12 +25,6 @@ The [universal attributes](../arkts-components/arkts-arkui-common-comp-commonmet
 ## Events
 
 The [universal events](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md) are not supported.
-
-## Modules to Import
-
-```TypeScript
-import { ArcSlider, ArcSliderPosition, ArcSliderOptions, ArcSliderOptionsConstructorOptions, ArcSliderLayoutOptions, ArcSliderLayoutOptionsConstructorOptions, ArcSliderStyleOptions, ArcSliderStyleOptionsConstructorOptions, ArcSliderValueOptions, ArcSliderValueOptionsConstructorOptions } from '@kit.ArkUI';
-```
 
 ## Summary
 

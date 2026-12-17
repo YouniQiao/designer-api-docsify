@@ -39,7 +39,7 @@ Cancels this authentication. This API is commonly used in the following scenario
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_BIOMETRIC
+**Required permissions:** [ohos.permission.ACCESS_BIOMETRIC](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_biometric)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -394,8 +394,8 @@ Start authentication. This interface is used in the following service scenarios:
 **Since:** 10
 
 **Required permissions:** 
-- API version 20 and later: ohos.permission.ACCESS_BIOMETRIC or ohos.permission.USER_AUTH_FROM_BACKGROUND
-- API versions 10 to 19: ohos.permission.ACCESS_BIOMETRIC
+- API version 20 and later: [ohos.permission.ACCESS_BIOMETRIC](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_biometric) or [ohos.permission.USER_AUTH_FROM_BACKGROUND](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuser_auth_from_background)
+- API versions 10 to 19: [ohos.permission.ACCESS_BIOMETRIC](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_biometric)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 

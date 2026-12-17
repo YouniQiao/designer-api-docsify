@@ -20,7 +20,7 @@ function clearUpApplicationData(bundleName: string): Promise<void>
 
 **替代接口：** [clearUpApplicationData](arkts-ability-appmanager-clearupapplicationdata-f-sys.md)
 
-**需要权限：** ohos.permission.CLEAN_APPLICATION_DATA
+**需要权限：** [ohos.permission.CLEAN_APPLICATION_DATA](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclean_application_data)
 
 <!--Device-appManager-function clearUpApplicationData(bundleName: string): Promise<void>--><!--Device-appManager-function clearUpApplicationData(bundleName: string): Promise<void>-End-->
 
@@ -74,7 +74,7 @@ function clearUpApplicationData(bundleName: string, callback: AsyncCallback<void
 
 **替代接口：** [clearUpApplicationData](arkts-ability-appmanager-clearupapplicationdata-f-sys.md)
 
-**需要权限：** ohos.permission.CLEAN_APPLICATION_DATA
+**需要权限：** [ohos.permission.CLEAN_APPLICATION_DATA](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclean_application_data)
 
 <!--Device-appManager-function clearUpApplicationData(bundleName: string, callback: AsyncCallback<void>)--><!--Device-appManager-function clearUpApplicationData(bundleName: string, callback: AsyncCallback<void>)-End-->
 

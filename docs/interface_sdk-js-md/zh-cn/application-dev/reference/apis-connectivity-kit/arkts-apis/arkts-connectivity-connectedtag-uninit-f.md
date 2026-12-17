@@ -20,7 +20,7 @@ function uninit(): boolean
 
 **替代接口：** [uninitialize](arkts-connectivity-connectedtag-uninitialize-f.md)
 
-**需要权限：** ohos.permission.NFC_TAG
+**需要权限：** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 <!--Device-connectedTag-function uninit(): boolean--><!--Device-connectedTag-function uninit(): boolean-End-->
 

@@ -699,7 +699,7 @@ getSyncWithUniqueId(uniqueId: number, options?: componentSnapshot.SnapshotOption
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| uniqueId | number | 是 | 目标组件的uniqueId。FrameNode节点的uniqueId可通过getUniqueId接口获取。<br>**说明：** 不支持未挂树组件，当传入的uniqueId对应离屏或缓存未挂树的节点时，系统不会对其进行截图。 |
+| uniqueId | number | 是 | 目标组件的uniqueId。FrameNode节点的uniqueId可通过[getUniqueId](arkts-arkui-framenode-c.md#getuniqueid)接口获取。<br>**说明：** 不支持未挂树组件，当传入的uniqueId对应离屏或缓存未挂树的节点时，系统不会对其进行截图。 |
 | options | [componentSnapshot.SnapshotOptions](arkts-arkui-componentsnapshot-snapshotoptions-i.md) | 否 | 截图相关的自定义参数。 |
 
 **返回值：**
@@ -804,7 +804,7 @@ getWithUniqueId(uniqueId: number, options?: componentSnapshot.SnapshotOptions): 
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| uniqueId | number | 是 | 目标组件的uniqueId。FrameNode节点的uniqueId可通过getUniqueId接口获取。<br>**说明：** 不支持未挂树组件，当传入的组件uniqueId对应的是离屏或缓存未挂树的节点时，系统不会对其进行截图。 |
+| uniqueId | number | 是 | 目标组件的uniqueId。FrameNode节点的uniqueId可通过[getUniqueId](arkts-arkui-framenode-c.md#getuniqueid)接口获取。<br>**说明：** 不支持未挂树组件，当传入的组件uniqueId对应的是离屏或缓存未挂树的节点时，系统不会对其进行截图。 |
 | options | [componentSnapshot.SnapshotOptions](arkts-arkui-componentsnapshot-snapshotoptions-i.md) | 否 | 截图相关的自定义参数。 |
 
 **返回值：**

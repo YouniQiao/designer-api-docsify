@@ -16,7 +16,7 @@ function setRttCapability(accountId: number, isEnable: boolean): Promise<void>
 
 **起始版本：** 22
 
-**需要权限：** ohos.permission.PLACE_CALL
+**需要权限：** [ohos.permission.PLACE_CALL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionplace_call)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 

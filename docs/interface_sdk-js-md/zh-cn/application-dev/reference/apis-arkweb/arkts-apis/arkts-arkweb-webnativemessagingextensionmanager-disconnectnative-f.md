@@ -16,7 +16,7 @@ function disconnectNative(connectionId: number): Promise<void>
 
 **起始版本：** 21
 
-**需要权限：** ohos.permission.WEB_NATIVE_MESSAGING
+**需要权限：** [ohos.permission.WEB_NATIVE_MESSAGING](../../../security/AccessToken/restricted-permissions.md#ohospermissionweb_native_messaging)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -43,7 +43,7 @@ function disconnectNative(connectionId: number): Promise<void>
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. |
 | [16000011](../../apis-ability-kit/errorcode-ability.md#16000011-上下文对象不存在) | The context does not exist. |
-| [16000050](../../apis-ability-kit/errorcode-ability.md#16000050-内部错误) | Internal error. Possible causes: 1. Failed to connect to the system service;         2. The system service failed to communicate with dependency module. |
+| [16000050](../../apis-ability-kit/errorcode-ability.md#16000050-内部错误) | Internal error. Possible causes: 1. Failed to connect to the system service;  2. The system service failed to communicate with dependency module. |
 
 **示例**
 

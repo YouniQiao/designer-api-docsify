@@ -16,7 +16,7 @@ Application make calls with one tap.
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.DIRECT_CALL
+**Required permissions:** [ohos.permission.DIRECT_CALL](../../../security/AccessToken/restricted-permissions.md#ohospermissiondirect_call)
 
 **Model restriction:** This API can be used only in the stage model.
 

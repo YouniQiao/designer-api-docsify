@@ -14,10 +14,10 @@ function setWindowPosition(list: Array<WindowPositionParams>): Promise<void>
 
 Adjusts the position of one or more main windows in the current application process. This API uses a promise to return the result.
 
-The supported adjustments are as follows:  
-- Place a main window below another main window.  
-- Place a main window at the bottom of all application windows.  
-- Place a main window at the top of all application windows.  
+The supported adjustments are as follows: 
+- Place a main window below another main window. 
+- Place a main window at the bottom of all application windows. 
+- Place a main window at the top of all application windows. 
 - Toggle a main window to the global topmost state or cancel the global topmost state.
 
 Setting the global topmost state requires the ohos.permission.WINDOW_TOPMOST permission.
@@ -26,7 +26,7 @@ Main windows on a virtual screen are not supported. If the window to be adjusted
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.WINDOW_TOPMOST
+**Required permissions:** [ohos.permission.WINDOW_TOPMOST](../../../security/AccessToken/permissions-for-all.md#ohospermissionwindow_topmost)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -52,7 +52,7 @@ Main windows on a virtual screen are not supported. If the window to be adjusted
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Failed to call the API due to limited device capabilities. |
-| [1300002](../errorcode-window.md#1300002-abnormal-window-state) | This window state is abnormal. Possible cause:         1. The window to be adjusted cannot be found: not created, has been destroyed or not belong to current process;         2. The target main window specified by insertAfter cannot be found: not created or has been destroyed. |
+| [1300002](../errorcode-window.md#1300002-abnormal-window-state) | This window state is abnormal. Possible cause:  1. The window to be adjusted cannot be found: not created, has been destroyed or not belong to current process;  2. The target main window specified by insertAfter cannot be found: not created or has been destroyed. |
 | [1300003](../errorcode-window.md#1300003-abnormal-window-manager-service) | This window manager service works abnormally. |
 | [1300004](../errorcode-window.md#1300004-unauthorized-operation) | Unauthorized operation. Possible cause: Invalid window type. Only main windows are supported. |
 | [1300008](../errorcode-window.md#1300008-display-device-exception) | The display device is abnormal. Possible cause: The window to be adjusted or the target main window specified by insertAfter is on a virtual screen. |

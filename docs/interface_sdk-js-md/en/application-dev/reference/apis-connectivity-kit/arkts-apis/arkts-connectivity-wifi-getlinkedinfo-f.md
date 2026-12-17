@@ -20,7 +20,7 @@ Obtains Wi-Fi connection information. This API uses a promise to return the resu
 
 **Substitutes:** [getLinkedInfo](arkts-connectivity-wifimanager-getlinkedinfo-f.md)
 
-**Required permissions:** ohos.permission.GET_WIFI_INFO
+**Required permissions:** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifi-function getLinkedInfo(): Promise<WifiLinkedInfo>--><!--Device-wifi-function getLinkedInfo(): Promise<WifiLinkedInfo>-End-->
 
@@ -47,7 +47,7 @@ Obtains Wi-Fi connection information. This API uses an asynchronous callback to 
 
 **Substitutes:** [getLinkedInfo](arkts-connectivity-wifimanager-getlinkedinfo-f.md)
 
-**Required permissions:** ohos.permission.GET_WIFI_INFO
+**Required permissions:** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifi-function getLinkedInfo(callback: AsyncCallback<WifiLinkedInfo>): void--><!--Device-wifi-function getLinkedInfo(callback: AsyncCallback<WifiLinkedInfo>): void-End-->
 

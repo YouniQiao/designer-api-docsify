@@ -24,6 +24,12 @@ onBadgeChanged?:(data: BadgeNumberCallbackData) => void
 
 **类型：** (data: BadgeNumberCallbackData) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [BadgeNumberCallbackData](arkts-notification-notificationsubscriber-badgenumbercallbackdata-i-sys.md) | 是 |  |
+
 **起始版本：** 10
 
 <!--Device-NotificationSubscriber-onBadgeChanged?:(data: BadgeNumberCallbackData) => void--><!--Device-NotificationSubscriber-onBadgeChanged?:(data: BadgeNumberCallbackData) => void-End-->
@@ -83,6 +89,12 @@ onBatchCancel?: (data: Array<SubscribeCallbackData>) => void
 
 **类型：** (data: Array&lt;[SubscribeCallbackData](arkts-notification-notificationsubscriber-subscribecallbackdata-i-sys.md)&gt;) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | Array&lt;[SubscribeCallbackData](arkts-notification-notificationsubscriber-subscribecallbackdata-i-sys.md)&gt; | 是 |  |
+
 **起始版本：** 11
 
 <!--Device-NotificationSubscriber-onBatchCancel?: (data: Array<SubscribeCallbackData>) => void--><!--Device-NotificationSubscriber-onBatchCancel?: (data: Array<SubscribeCallbackData>) => void-End-->
@@ -125,6 +137,12 @@ onCancel?:(data: SubscribeCallbackData) => void
 需要取消的通知信息。
 
 **类型：** (data: SubscribeCallbackData) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [SubscribeCallbackData](arkts-notification-notificationsubscriber-subscribecallbackdata-i-sys.md) | 是 |  |
 
 **起始版本：** 7
 
@@ -209,6 +227,12 @@ onConsume?:(data: SubscribeCallbackData) => void
 新接收到的通知信息。
 
 **类型：** (data: SubscribeCallbackData) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [SubscribeCallbackData](arkts-notification-notificationsubscriber-subscribecallbackdata-i-sys.md) | 是 |  |
 
 **起始版本：** 7
 
@@ -350,6 +374,12 @@ onDoNotDisturbChanged?: (mode: notificationManager.DoNotDisturbDate) => void
 
 **类型：** (mode: notificationManager.DoNotDisturbDate) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| mode | [notificationManager.DoNotDisturbDate](arkts-notification-notificationmanager-donotdisturbdate-i-sys.md) | 是 |  |
+
 **起始版本：** 11
 
 <!--Device-NotificationSubscriber-onDoNotDisturbChanged?: (mode: notificationManager.DoNotDisturbDate) => void--><!--Device-NotificationSubscriber-onDoNotDisturbChanged?: (mode: notificationManager.DoNotDisturbDate) => void-End-->
@@ -391,6 +421,12 @@ onEnabledNotificationChanged?:(callbackData: EnabledNotificationCallbackData) =>
 回调返回监听到的应用信息。
 
 **类型：** (callbackData: EnabledNotificationCallbackData) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| callbackData | [EnabledNotificationCallbackData](arkts-notification-notificationsubscriber-enablednotificationcallbackdata-i-sys.md) | 是 |  |
 
 **起始版本：** 8
 
@@ -435,6 +471,12 @@ onEnabledPriorityByBundleChanged?: (callbackData: EnabledPriorityNotificationByB
 
 **类型：** (callbackData: EnabledPriorityNotificationByBundleCallbackData) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| callbackData | [EnabledPriorityNotificationByBundleCallbackData](arkts-notification-notificationsubscriber-enabledprioritynotificationbybundlecallbackdata-i-sys.md) | 是 |  |
+
 **起始版本：** 23
 
 <!--Device-NotificationSubscriber-onEnabledPriorityByBundleChanged?: (callbackData: EnabledPriorityNotificationByBundleCallbackData) => void--><!--Device-NotificationSubscriber-onEnabledPriorityByBundleChanged?: (callbackData: EnabledPriorityNotificationByBundleCallbackData) => void-End-->
@@ -472,6 +514,12 @@ onEnabledPriorityChanged?: (callbackData: EnabledPriorityNotificationCallbackDat
 返回通知优先级总开关状态。
 
 **类型：** (callbackData: EnabledPriorityNotificationCallbackData) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| callbackData | [EnabledPriorityNotificationCallbackData](arkts-notification-notificationsubscriber-enabledprioritynotificationcallbackdata-i-sys.md) | 是 |  |
 
 **起始版本：** 23
 
@@ -571,6 +619,12 @@ onUpdate?:(data: NotificationSortingMap) => void
 
 **类型：** (data: NotificationSortingMap) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [NotificationSortingMap](arkts-notification-notificationsortingmap-i-sys.md) | 是 |  |
+
 **起始版本：** 7
 
 <!--Device-NotificationSubscriber-onUpdate?:(data: NotificationSortingMap) => void--><!--Device-NotificationSubscriber-onUpdate?:(data: NotificationSortingMap) => void-End-->
@@ -609,6 +663,12 @@ onDoNotDisturbDateChange?: (mode: notification.DoNotDisturbDate) => void
 回调返回免打扰时间选项变更。
 
 **类型：** (mode: notification.DoNotDisturbDate) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| mode | [notification.DoNotDisturbDate](arkts-notification-notification-depr-donotdisturbdate-i-sys.md) | 是 |  |
 
 **起始版本：** 8
 

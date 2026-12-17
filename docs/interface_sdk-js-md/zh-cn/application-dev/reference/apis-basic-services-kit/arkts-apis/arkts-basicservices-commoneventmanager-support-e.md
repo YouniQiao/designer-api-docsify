@@ -801,6 +801,26 @@ COMMON_EVENT_EXTERNAL_APPLICATIONS_UNAVAILABLE = 'usual.event.EXTERNAL_APPLICATI
 
 **系统能力：** SystemCapability.Notification.CommonEvent
 
+## COMMON_EVENT_EXTERNAL_STORAGE_STATE_CHANGE
+
+```TypeScript
+COMMON_EVENT_EXTERNAL_STORAGE_STATE_CHANGE = 'usual.event.data.EXTERNAL_STORAGE_STATE_CHANGE'
+```
+
+表示外置存储设备状态变更的公共事件。
+
+当外置存储设备状态变更（插入、移除、挂载、卸载等）时，会发送此公共事件。
+
+要订阅此事件，您的应用必须具备ohos.permission.GET_STORAGE_VOLUME_INFO权限。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-Support-COMMON_EVENT_EXTERNAL_STORAGE_STATE_CHANGE = 'usual.event.data.EXTERNAL_STORAGE_STATE_CHANGE'--><!--Device-Support-COMMON_EVENT_EXTERNAL_STORAGE_STATE_CHANGE = 'usual.event.data.EXTERNAL_STORAGE_STATE_CHANGE'-End-->
+
+**系统能力：** SystemCapability.Notification.CommonEvent
+
 ## COMMON_EVENT_FOUNDATION_READY
 
 ```TypeScript

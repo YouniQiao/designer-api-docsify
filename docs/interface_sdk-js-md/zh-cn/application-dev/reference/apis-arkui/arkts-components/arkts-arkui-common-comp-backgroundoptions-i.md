@@ -47,7 +47,7 @@ ignoresLayoutSafeAreaEdges?: Array<LayoutSafeAreaEdge>
 
 默认值：
 
-- CustomBuilder背景：[]，不扩展。  
+- CustomBuilder背景：[]，不扩展。 
 - ResourceColor背景：[LayoutSafeAreaEdge.ALL]，扩展至所有方向。
 
 **类型：** Array&lt;[LayoutSafeAreaEdge](arkts-arkui-common-comp-layoutsafeareaedge-e.md)&gt;

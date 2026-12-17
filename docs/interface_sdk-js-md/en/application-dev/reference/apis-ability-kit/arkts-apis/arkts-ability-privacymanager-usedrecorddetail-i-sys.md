@@ -70,7 +70,7 @@ lockScreenStatus?: number
 
 Lock screen status at the time of access.
 
-- 1: Indicates permission usage in a non-lock-screen scenario.  
+- 1: Indicates permission usage in a non-lock-screen scenario. 
 - 2: Indicates permission usage in a lock-screen scenario.
 
 Default value: 1.

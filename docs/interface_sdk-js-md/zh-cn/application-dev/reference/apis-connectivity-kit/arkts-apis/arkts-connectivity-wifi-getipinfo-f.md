@@ -24,7 +24,7 @@ function getIpInfo(): IpInfo
 
 **替代接口：** [getIpInfo](arkts-connectivity-wifimanager-getipinfo-f.md)
 
-**需要权限：** ohos.permission.GET_WIFI_INFO
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifi-function getIpInfo(): IpInfo--><!--Device-wifi-function getIpInfo(): IpInfo-End-->
 

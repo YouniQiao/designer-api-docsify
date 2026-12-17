@@ -36,7 +36,7 @@ execute(type: AuthType, level: SecureLevel, callback: AsyncCallback<number>): vo
 
 **替代接口：** [start](arkts-userauthentication-userauth-authinstance-i.md#start)
 
-**需要权限：** ohos.permission.ACCESS_BIOMETRIC
+**需要权限：** [ohos.permission.ACCESS_BIOMETRIC](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_biometric)
 
 <!--Device-Authenticator-execute(type: AuthType, level: SecureLevel, callback: AsyncCallback<number>): void--><!--Device-Authenticator-execute(type: AuthType, level: SecureLevel, callback: AsyncCallback<number>): void-End-->
 
@@ -79,7 +79,7 @@ execute(type: AuthType, level: SecureLevel): Promise<number>
 
 **替代接口：** [start](arkts-userauthentication-userauth-authinstance-i.md#start)
 
-**需要权限：** ohos.permission.ACCESS_BIOMETRIC
+**需要权限：** [ohos.permission.ACCESS_BIOMETRIC](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_biometric)
 
 <!--Device-Authenticator-execute(type: AuthType, level: SecureLevel): Promise<number>--><!--Device-Authenticator-execute(type: AuthType, level: SecureLevel): Promise<number>-End-->
 

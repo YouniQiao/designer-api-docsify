@@ -16,7 +16,7 @@ function onGetVisibleFormRect(callback: formInfo.GetFormRectInfoCallback): void
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
+**需要权限：** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

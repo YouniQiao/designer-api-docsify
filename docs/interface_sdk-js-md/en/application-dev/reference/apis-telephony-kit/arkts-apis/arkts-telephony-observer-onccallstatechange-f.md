@@ -16,7 +16,7 @@ Subscribes to the carrier call state changes and obtains the call number. This m
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.MANAGE_CALL_FOR_DEVICES
+**Required permissions:** [ohos.permission.MANAGE_CALL_FOR_DEVICES](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_call_for_devices)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 

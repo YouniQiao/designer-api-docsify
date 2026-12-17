@@ -6,7 +6,7 @@ export type AbilityResult = _AbilityResult
 
 Defines the result code and data returned when a started ability is terminated.
 
-**Type:** _AbilityResult
+**Type:** [_AbilityResult](../../apis-ability-kit/arkts-apis/arkts-ability-ability/abilityresult.md)
 
 **Since:** 9
 

@@ -20,7 +20,7 @@ function removeAll(bundle: BundleOption, callback: AsyncCallback<void>): void
 
 **替代接口：** [removeAll](arkts-notification-notificationsubscribe-removeall-f-sys.md#removeall-1)(bundle: BundleOption, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function removeAll(bundle: BundleOption, callback: AsyncCallback<void>): void--><!--Device-notification-function removeAll(bundle: BundleOption, callback: AsyncCallback<void>): void-End-->
 
@@ -71,7 +71,7 @@ function removeAll(callback: AsyncCallback<void>): void
 
 **替代接口：** [removeAll](arkts-notification-notificationsubscribe-removeall-f-sys.md#removeall-2)(callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function removeAll(callback: AsyncCallback<void>): void--><!--Device-notification-function removeAll(callback: AsyncCallback<void>): void-End-->
 
@@ -119,7 +119,7 @@ function removeAll(userId: number, callback: AsyncCallback<void>): void
 
 **替代接口：** [removeAll](arkts-notification-notificationsubscribe-removeall-f-sys.md)(userId: number, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function removeAll(userId: number, callback: AsyncCallback<void>): void--><!--Device-notification-function removeAll(userId: number, callback: AsyncCallback<void>): void-End-->
 
@@ -169,7 +169,7 @@ function removeAll(userId: number): Promise<void>
 
 **替代接口：** [removeAll](arkts-notification-notificationsubscribe-removeall-f-sys.md)(userId: number)
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function removeAll(userId: number): Promise<void>--><!--Device-notification-function removeAll(userId: number): Promise<void>-End-->
 
@@ -220,7 +220,7 @@ function removeAll(bundle?: BundleOption): Promise<void>
 
 **替代接口：** [removeAll](arkts-notification-notificationsubscribe-removeall-f-sys.md#removeall-5)(bundle?: BundleOption)
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function removeAll(bundle?: BundleOption): Promise<void>--><!--Device-notification-function removeAll(bundle?: BundleOption): Promise<void>-End-->
 

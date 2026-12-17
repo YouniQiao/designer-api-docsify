@@ -16,7 +16,7 @@ Subscribes to agent-powered reminder state changes. This API uses a promise to r
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.PUBLISH_AGENT_REMINDER
+**Required permissions:** [ohos.permission.PUBLISH_AGENT_REMINDER](../../../security/AccessToken/permissions-for-all.md#ohospermissionpublish_agent_reminder)
 
 **Model restriction:** This API can be used only in the stage model.
 

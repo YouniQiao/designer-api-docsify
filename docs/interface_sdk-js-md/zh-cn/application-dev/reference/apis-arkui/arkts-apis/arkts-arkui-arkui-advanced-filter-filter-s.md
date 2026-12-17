@@ -112,6 +112,12 @@ onFilterChanged: (filterResults: Array<FilterResult>) => void
 
 **类型：** (filterResults: Array&lt;[FilterResult](arkts-arkui-arkui-advanced-filter-filterresult-c.md)&gt;) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| filterResults | Array&lt;[FilterResult](arkts-arkui-arkui-advanced-filter-filterresult-c.md)&gt; | 是 |  |
+
 **起始版本：** 10
 
 **模型约束：** 此接口仅可在Stage模型下使用。

@@ -20,7 +20,7 @@ Starts Wi-Fi scanning.
 
 **Substitutes:** [scan](arkts-connectivity-wifimanager-scan-f.md)
 
-**Required permissions:** ohos.permission.SET_WIFI_INFO and ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.SET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_wifi_info) and [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-wifi-function scan(): boolean--><!--Device-wifi-function scan(): boolean-End-->
 

@@ -41,6 +41,12 @@ set?: (value: T) => void
 
 **Type:** (value: T) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| value | T | Yes |  |
+
 ## value
 
 ```TypeScript

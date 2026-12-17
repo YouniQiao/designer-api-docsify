@@ -16,7 +16,7 @@ Authenticate SMB device as registered user and get available printers.
 
 **Since:** 24
 
-**Required permissions:** ohos.permission.MANAGE_PRINT_JOB
+**Required permissions:** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job)
 
 **Model restriction:** This API can be used only in the stage model.
 

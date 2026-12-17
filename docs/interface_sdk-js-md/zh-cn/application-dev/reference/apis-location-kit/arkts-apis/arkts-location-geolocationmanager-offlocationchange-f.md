@@ -20,7 +20,7 @@ function offLocationChange(callback?: Callback<Location>): void
 
 **需要权限：** 
 - API版本25+：N/A
-- API版本23-24：ohos.permission.APPROXIMATELY_LOCATION
+- API版本23-24：[ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-geoLocationManager-function offLocationChange(callback?: Callback<Location>): void--><!--Device-geoLocationManager-function offLocationChange(callback?: Callback<Location>): void-End-->
 

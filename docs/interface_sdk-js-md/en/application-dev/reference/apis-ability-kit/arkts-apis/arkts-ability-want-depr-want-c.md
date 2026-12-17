@@ -156,9 +156,9 @@ Want parameters in the form of custom key-value (KV) pairs. By default, the foll
 
 **ohos.aafwk.param.callerUid**: UID in bundleInfo, that is, the application UID in the bundle information.
 
-- **component.startup.newRules**: whether to enable the new control rule.  
-- **moduleName**: module name of the caller. No matter what this field is set to, the correct module name will be  
-sent to the peer.  
+- **component.startup.newRules**: whether to enable the new control rule. 
+- **moduleName**: module name of the caller. No matter what this field is set to, the correct module name will be 
+sent to the peer. 
 - **ohos.dlp.params.sandbox**: available only for DLP files.
 
 **Type:** { [key: string]: any }

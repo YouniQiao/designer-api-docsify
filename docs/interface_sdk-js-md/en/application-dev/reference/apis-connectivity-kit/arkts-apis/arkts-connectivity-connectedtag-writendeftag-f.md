@@ -25,7 +25,7 @@ Writes data to this active tag. This API uses a promise to return the result.
 
 **Substitutes:** [write](arkts-connectivity-connectedtag-write-f.md)
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 <!--Device-connectedTag-function writeNdefTag(data: string): Promise<void>--><!--Device-connectedTag-function writeNdefTag(data: string): Promise<void>-End-->
 
@@ -77,7 +77,7 @@ Writes data to this active tag. This API uses an asynchronous callback to return
 
 **Substitutes:** [write](arkts-connectivity-connectedtag-write-f.md)
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 <!--Device-connectedTag-function writeNdefTag(data: string, callback: AsyncCallback<void>): void--><!--Device-connectedTag-function writeNdefTag(data: string, callback: AsyncCallback<void>): void-End-->
 

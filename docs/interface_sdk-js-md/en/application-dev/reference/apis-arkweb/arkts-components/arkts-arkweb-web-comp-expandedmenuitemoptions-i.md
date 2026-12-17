@@ -31,6 +31,12 @@ Callback invoked when the user selects a menu extension item. The callback param
 
 **Type:** (selectedText: {plainText: string}) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| selectedText | {plainText: string} | Yes |  |
+
 **Since:** 12
 
 **Deprecated since:** 20

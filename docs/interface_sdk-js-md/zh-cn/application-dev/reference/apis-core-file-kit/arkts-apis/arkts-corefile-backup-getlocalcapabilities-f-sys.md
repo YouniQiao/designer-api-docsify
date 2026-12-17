@@ -16,7 +16,7 @@ function getLocalCapabilities(): Promise<FileData>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-backup-function getLocalCapabilities(): Promise<FileData>--><!--Device-backup-function getLocalCapabilities(): Promise<FileData>-End-->
 
@@ -92,7 +92,7 @@ function getLocalCapabilities(callback: AsyncCallback<FileData>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-backup-function getLocalCapabilities(callback: AsyncCallback<FileData>): void--><!--Device-backup-function getLocalCapabilities(callback: AsyncCallback<FileData>): void-End-->
 
@@ -171,7 +171,7 @@ function getLocalCapabilities(dataList: Array<IncrementalBackupTime>): Promise<F
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 <!--Device-backup-function getLocalCapabilities(dataList: Array<IncrementalBackupTime>): Promise<FileData>--><!--Device-backup-function getLocalCapabilities(dataList: Array<IncrementalBackupTime>): Promise<FileData>-End-->
 

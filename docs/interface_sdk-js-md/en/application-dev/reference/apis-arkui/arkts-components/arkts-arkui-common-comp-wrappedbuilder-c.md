@@ -59,6 +59,12 @@ Global function decorated by `@Builder`, used to generate the corresponding cust
 
 **Type:** (...args: Args) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| args | Args | Yes |  |
+
 **Since:** 11
 
 **Model restriction:** This API can be used only in the stage model.

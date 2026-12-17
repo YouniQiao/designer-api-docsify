@@ -20,7 +20,7 @@ function upload(config: UploadConfig, callback: AsyncCallback<UploadTask>): void
 
 **替代接口：** [uploadFile](arkts-basicservices-request-uploadfile-f.md#uploadfile-2)(context: BaseContext, config: UploadConfig)
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 
@@ -76,7 +76,7 @@ function upload(config: UploadConfig): Promise<UploadTask>
 
 **替代接口：** [uploadFile](arkts-basicservices-request-uploadfile-f.md#uploadfile-2)(context: BaseContext, config: UploadConfig)
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 

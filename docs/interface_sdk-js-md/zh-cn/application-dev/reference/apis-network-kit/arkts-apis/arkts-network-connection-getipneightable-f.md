@@ -22,7 +22,7 @@ function getIpNeighTable(): Promise<Array<NetIpMacInfo>>
 
 **起始版本：** 22
 
-**需要权限：** ohos.permission.GET_NETWORK_INFO and ohos.permission.GET_IP_MAC_INFO
+**需要权限：** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info) and [ohos.permission.GET_IP_MAC_INFO](../../../security/AccessToken/restricted-permissions.md#ohospermissionget_ip_mac_info)
 
 <!--Device-connection-function getIpNeighTable(): Promise<Array<NetIpMacInfo>>--><!--Device-connection-function getIpNeighTable(): Promise<Array<NetIpMacInfo>>-End-->
 

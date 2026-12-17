@@ -43,7 +43,7 @@ Directly starts another component within the [EnterpriseAdminExtensionAbility](a
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.ENTERPRISE_START_ABILITIES
+**Required permissions:** [ohos.permission.ENTERPRISE_START_ABILITIES](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_start_abilities)
 
 **Model restriction:** This API can be used only in the stage model.
 

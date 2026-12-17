@@ -1,0 +1,18 @@
+# Camera
+
+## 概述
+
+为相机模块提供C接口的定义。<br> 开发者可根据实际的开发需求，参考对应的开发指南及样例：<br> - [相机管理](../../../../media/camera/native-camera-device-management.md) - [设备输入](../../../../media/camera/native-camera-device-input.md) - [会话管理](../../../../media/camera/native-camera-session-management.md) - [预览](../../../../media/camera/native-camera-preview.md) - [预览流二次处理](../../../../media/camera/native-camera-preview-imageReceiver.md) - [拍照](../../../../media/camera/native-camera-shooting.md) - [分段式拍照](../../../../media/camera/native-camera-deferred-capture.md) - [录像](../../../../media/camera/native-camera-recording.md) - [元数据](../../../../media/camera/native-camera-metadata.md) - [手电筒使用](../../../../media/camera/native-camera-torch-use.md) - [压力管控](../../../../media/camera/native-camera-system-pressure.md) <!--RP1--><!--RP1End-->
+
+**系统能力：** SystemCapability.Multimedia.Camera.Core
+
+**起始版本：** 11
+
+## 文件汇总
+
+| 名称 | 描述 |
+| -- | -- |
+| [camera.h](capi-camera-h.md) | 定义相机的基本接口和功能。 |
+| [scene_detection.h](capi-scene-detection-h.md) | 本文档提供场景检测相关的接口定义，相机场景检测是指在识别到对应场景后，可以通过监听接口获取对应的场景信息， 由应用按需启用针对该场景的功能增强，比如，在检测到暗光增强场景后，系统将该场景信息返回给应用，应用启用该增强特性后， 相机会拉长曝光时长，以提升暗光的拍摄效果。 |
+| [capture_session.h](capi-capture-session-h.md) | 声明捕获会话概念。 |
+| [video_output.h](capi-video-output-h.md) | 声明录像输出概念。 |

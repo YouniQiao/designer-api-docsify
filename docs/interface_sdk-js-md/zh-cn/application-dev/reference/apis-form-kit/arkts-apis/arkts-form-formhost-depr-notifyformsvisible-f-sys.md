@@ -20,7 +20,7 @@ function notifyFormsVisible(formIds: Array<string>, isVisible: boolean, callback
 
 **替代接口：** [notifyFormsVisible](arkts-form-formhost-notifyformsvisible-f-sys.md)
 
-**需要权限：** ohos.permission.REQUIRE_FORM
+**需要权限：** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function notifyFormsVisible(formIds: Array<string>, isVisible: boolean, callback: AsyncCallback<void>): void--><!--Device-formHost-function notifyFormsVisible(formIds: Array<string>, isVisible: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -67,7 +67,7 @@ function notifyFormsVisible(formIds: Array<string>, isVisible: boolean): Promise
 
 **替代接口：** [notifyFormsVisible](arkts-form-formhost-notifyformsvisible-f-sys.md)
 
-**需要权限：** ohos.permission.REQUIRE_FORM
+**需要权限：** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function notifyFormsVisible(formIds: Array<string>, isVisible: boolean): Promise<void>--><!--Device-formHost-function notifyFormsVisible(formIds: Array<string>, isVisible: boolean): Promise<void>-End-->
 

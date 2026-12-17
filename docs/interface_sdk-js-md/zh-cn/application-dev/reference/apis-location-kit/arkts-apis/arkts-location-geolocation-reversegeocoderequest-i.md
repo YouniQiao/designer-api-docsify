@@ -12,7 +12,7 @@ export interface ReverseGeoCodeRequest
 
 **替代接口：** [ReverseGeoCodeRequest](arkts-location-geolocationmanager-reversegeocoderequest-i.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-export interface ReverseGeoCodeRequest--><!--Device-geolocation-export interface ReverseGeoCodeRequest-End-->
 

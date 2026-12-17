@@ -20,7 +20,7 @@ Obtains the list of devices in the connected status.
 
 **Substitutes:** [getConnectedBLEDevices](arkts-connectivity-bluetoothmanager-ble-getconnectedbledevices-f.md)
 
-**Required permissions:** ohos.permission.USE_BLUETOOTH
+**Required permissions:** [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-BLE-function getConnectedBLEDevices(): Array<string>--><!--Device-BLE-function getConnectedBLEDevices(): Array<string>-End-->
 

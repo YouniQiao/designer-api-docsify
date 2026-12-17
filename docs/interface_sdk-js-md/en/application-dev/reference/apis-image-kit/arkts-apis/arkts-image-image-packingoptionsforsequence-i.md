@@ -46,9 +46,9 @@ disposalTypes?: Array<number>
 
 Array that defines how each image frame transitions. If the array length is less than **frameCount**, the last value in the array will be used for the remaining frames. The values can be:
 
-- **0**: No operation is required.  
-- **1**: Keeps the image unchanged.  
-- **2**: Restores the background color.  
+- **0**: No operation is required. 
+- **1**: Keeps the image unchanged. 
+- **2**: Restores the background color. 
 - **3**: Restores to the previous state.
 
 **Type:** Array&lt;number&gt;

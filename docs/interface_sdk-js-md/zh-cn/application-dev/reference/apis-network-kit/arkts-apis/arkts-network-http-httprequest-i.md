@@ -635,7 +635,7 @@ request(url: string, callback: AsyncCallback<HttpResponse>): void
 
 **起始版本：** 6
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -728,7 +728,7 @@ request(url: string, options: HttpRequestOptions, callback: AsyncCallback<HttpRe
 
 **起始版本：** 6
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -847,7 +847,7 @@ request(url: string, options?: HttpRequestOptions): Promise<HttpResponse>
 
 **起始版本：** 6
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -950,7 +950,7 @@ requestInStream(url: string, callback: AsyncCallback<number>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **原子化服务API：** 从API版本15开始，该接口支持在原子化服务中使用。
 
@@ -1030,7 +1030,7 @@ requestInStream(url: string, options: HttpRequestOptions, callback: AsyncCallbac
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **原子化服务API：** 从API版本15开始，该接口支持在原子化服务中使用。
 
@@ -1133,7 +1133,7 @@ requestInStream(url: string, options?: HttpRequestOptions): Promise<number>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **原子化服务API：** 从API版本15开始，该接口支持在原子化服务中使用。
 
@@ -1240,7 +1240,7 @@ requestSync(url: string, options?: HttpRequestOptions): HttpResponse
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

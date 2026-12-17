@@ -539,7 +539,7 @@ height?: Dimension
 
 **说明：** 
 
-- 弹窗高度默认最大值：0.9 *（窗口高度 - 安全区域）。  
+- 弹窗高度默认最大值：0.9 *（窗口高度 - 安全区域）。 
 - 百分比参数方式：弹窗参考高度为（窗口高度 - 安全区域），在此基础上调小或调大。
 
 **类型：** [Dimension](arkts-arkui-dimension-t.md)
@@ -588,7 +588,7 @@ immersiveMode?: ImmersiveMode
 
 **说明：** 
 
-- 默认值：ImmersiveMode.DEFAULT  
+- 默认值：ImmersiveMode.DEFAULT 
 - 当且仅当levelMode属性设置为LevelMode.EMBEDDED时生效。
 
 **类型：** [ImmersiveMode](arkts-arkui-immersivemode-t.md)
@@ -639,8 +639,8 @@ keyboardAvoidDistance?: LengthMetrics
 
 **说明：** 
 
-- 默认值：16vp。  
-- 默认单位：vp。  
+- 默认值：16vp。 
+- 默认单位：vp。 
 - 当且仅当keyboardAvoidMode属性设置为DEFAULT时生效。
 
 **类型：** [LengthMetrics](arkts-arkui-lengthmetrics-t.md)
@@ -689,7 +689,7 @@ levelMode?: LevelMode
 
 **说明：** 
 
-- 默认值：LevelMode.OVERLAY。  
+- 默认值：LevelMode.OVERLAY。 
 - 当且仅当showInSubWindow属性设置为false时生效。
 
 **类型：** [LevelMode](arkts-arkui-levelmode-t.md)
@@ -716,7 +716,7 @@ levelOrder?: LevelOrder
 
 **说明：** 
 
-- 默认值：LevelOrder.clamp(0)  
+- 默认值：LevelOrder.clamp(0) 
 - 不支持动态刷新顺序。
 
 **类型：** [LevelOrder](arkts-arkui-levelorder-t.md)
@@ -1046,8 +1046,8 @@ systemMaterial?: SystemUiMaterial
 
 **说明：** 
 
-- 默认值：[ImmersiveOptions](arkts-arkui-uimaterial-immersiveoptions-i.md)}的style为  
-ImmersiveStyle.ULTRA_THICK的[ImmersiveMaterial](arkts-arkui-uimaterial-immersivematerial-c.md)对象。设置undefined时与默认值保持一致。  
+- 默认值：[ImmersiveOptions](arkts-arkui-uimaterial-immersiveoptions-i.md)}的style为 
+ImmersiveStyle.ULTRA_THICK的[ImmersiveMaterial](arkts-arkui-uimaterial-immersivematerial-c.md)对象。设置undefined时与默认值保持一致。 
 - 不同的材质具有不同的效果，该接口影响背景色[backgroundColor](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#backgroundcolor-1)、背景模糊[backgroundBlurStyle](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#backgroundblurstyle-1)、背景效果[backgroundEffect](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#backgroundeffect-1)、边框颜色[borderColor](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#bordercolor)、边框宽度[borderWidth](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#borderwidth)、阴影[shadow](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#shadow-1)，不建议与上述接口一起使用。
 
 **类型：** [SystemUiMaterial](../arkts-components/arkts-arkui-common-comp-systemuimaterial-t.md)
@@ -1072,7 +1072,7 @@ width?: Dimension
 
 **说明：** 
 
-- 弹窗宽度默认最大值：400vp。  
+- 弹窗宽度默认最大值：400vp。 
 - 百分比参数方式：弹窗参考宽度为所在窗口的宽度，在此基础上调小或调大。
 
 **类型：** [Dimension](arkts-arkui-dimension-t.md)

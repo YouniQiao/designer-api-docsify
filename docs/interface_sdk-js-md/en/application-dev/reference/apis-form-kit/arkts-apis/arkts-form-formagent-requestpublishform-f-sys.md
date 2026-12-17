@@ -16,7 +16,7 @@ Requests to publish a widget to the widget host. This API uses an asynchronous c
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.AGENT_REQUIRE_FORM
+**Required permissions:** [ohos.permission.AGENT_REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionagent_require_form)
 
 <!--Device-formAgent-function requestPublishForm(want: Want, callback: AsyncCallback<string>): void--><!--Device-formAgent-function requestPublishForm(want: Want, callback: AsyncCallback<string>): void-End-->
 
@@ -36,7 +36,7 @@ Requests to publish a widget to the widget host. This API uses an asynchronous c
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16500050](../errorcode-form.md#16500050-ipc-failure) | IPC connection error. |
 | [16500100](../errorcode-form.md#16500100-failed-to-obtain-widget-configuration-information) | Failed to obtain the configuration information. |
 | [16501000](../errorcode-form.md#16501000-internal-function-error) | An internal functional error occurred. |
@@ -88,7 +88,7 @@ Requests to publish a widget to the widget host. This API uses a promise to retu
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.AGENT_REQUIRE_FORM
+**Required permissions:** [ohos.permission.AGENT_REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionagent_require_form)
 
 <!--Device-formAgent-function requestPublishForm(want: Want): Promise<string>--><!--Device-formAgent-function requestPublishForm(want: Want): Promise<string>-End-->
 
@@ -113,7 +113,7 @@ Requests to publish a widget to the widget host. This API uses a promise to retu
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16500050](../errorcode-form.md#16500050-ipc-failure) | IPC connection error. |
 | [16500100](../errorcode-form.md#16500100-failed-to-obtain-widget-configuration-information) | Failed to obtain the configuration information. |
 | [16501000](../errorcode-form.md#16501000-internal-function-error) | An internal functional error occurred. |

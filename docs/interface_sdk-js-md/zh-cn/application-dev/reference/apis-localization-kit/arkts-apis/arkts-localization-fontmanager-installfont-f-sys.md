@@ -20,7 +20,7 @@ function installFont(path: string): Promise<number>
 
 **起始版本：** 19
 
-**需要权限：** ohos.permission.UPDATE_FONT
+**需要权限：** [ohos.permission.UPDATE_FONT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_font)
 
 <!--Device-fontManager-function installFont(path: string): Promise<int>--><!--Device-fontManager-function installFont(path: string): Promise<int>-End-->
 

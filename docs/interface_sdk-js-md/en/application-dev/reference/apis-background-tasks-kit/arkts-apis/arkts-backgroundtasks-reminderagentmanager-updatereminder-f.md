@@ -16,7 +16,7 @@ Updates the agent-powered reminder with the specified ID. This API uses a promis
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.PUBLISH_AGENT_REMINDER
+**Required permissions:** [ohos.permission.PUBLISH_AGENT_REMINDER](../../../security/AccessToken/permissions-for-all.md#ohospermissionpublish_agent_reminder)
 
 <!--Device-reminderAgentManager-function updateReminder(reminderId: int, reminderReq: ReminderRequest): Promise<void>--><!--Device-reminderAgentManager-function updateReminder(reminderId: int, reminderReq: ReminderRequest): Promise<void>-End-->
 

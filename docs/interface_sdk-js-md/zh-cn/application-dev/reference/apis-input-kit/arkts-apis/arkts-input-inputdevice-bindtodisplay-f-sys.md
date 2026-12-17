@@ -16,7 +16,7 @@ function bindToDisplay(inputDeviceId: number, displayId: number): Promise<void>
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.INPUT_DEVICE_CONTROLLER
+**需要权限：** [ohos.permission.INPUT_DEVICE_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninput_device_controller)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

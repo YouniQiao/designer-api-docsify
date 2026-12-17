@@ -30,7 +30,7 @@ Fetch shared photo assets in an album.
 
 **起始版本：** 14
 
-**需要权限：** ohos.permission.ACCESS_MEDIALIB_THUMB_DB
+**需要权限：** [ohos.permission.ACCESS_MEDIALIB_THUMB_DB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_medialib_thumb_db)
 
 <!--Device-AbsAlbum-getSharedPhotoAssets(options: photoAccessHelper.FetchOptions): Array<SharedPhotoAsset>--><!--Device-AbsAlbum-getSharedPhotoAssets(options: photoAccessHelper.FetchOptions): Array<SharedPhotoAsset>-End-->
 

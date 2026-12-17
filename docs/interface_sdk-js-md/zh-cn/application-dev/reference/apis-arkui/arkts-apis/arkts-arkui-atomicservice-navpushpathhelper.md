@@ -1,5 +1,11 @@
 # @ohos.atomicservice.NavPushPathHelper(Defines provides a push method for the target page in the routing table.)
 
+## 导入模块
+
+```TypeScript
+import { NavPushPathHelper } from '@kit.ArkUI';
+```
+
 ## 子组件
 
 无
@@ -11,12 +17,6 @@
 ## 事件
 
 不支持[通用事件](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md)
-
-## 导入模块
-
-```TypeScript
-import { NavPushPathHelper } from '@kit.ArkUI';
-```
 
 ## 汇总
 

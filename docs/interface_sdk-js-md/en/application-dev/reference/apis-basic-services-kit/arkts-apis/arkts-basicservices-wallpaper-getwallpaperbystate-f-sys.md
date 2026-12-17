@@ -16,7 +16,7 @@ Obtains the default pixel map of a wallpaper of the specified device type. Retur
 
 **Since:** 14
 
-**Required permissions:** ohos.permission.GET_WALLPAPER
+**Required permissions:** [ohos.permission.GET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_wallpaper)
 
 <!--Device-wallpaper-function getWallpaperByState(wallpaperType: WallpaperType, foldState: FoldState, rotateState: RotateState): Promise<image.PixelMap>--><!--Device-wallpaper-function getWallpaperByState(wallpaperType: WallpaperType, foldState: FoldState, rotateState: RotateState): Promise<image.PixelMap>-End-->
 

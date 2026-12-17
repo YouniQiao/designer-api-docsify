@@ -16,7 +16,7 @@ One-tap background app cleanup
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.CLEAR_BACKGROUND_APPS
+**Required permissions:** [ohos.permission.CLEAR_BACKGROUND_APPS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclear_background_apps)
 
 **Model restriction:** This API can be used only in the stage model.
 

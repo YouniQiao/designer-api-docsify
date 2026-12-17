@@ -26,7 +26,7 @@ Called by system when mission changed.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_MISSIONS
+**Required permissions:** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -48,7 +48,7 @@ Called by system when network disconnect.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_MISSIONS
+**Required permissions:** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -70,7 +70,7 @@ Called by the system when a snapshot changes. The snapshot refers to a snapshot 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_MISSIONS
+**Required permissions:** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 **Model restriction:** This API can be used only in the stage model.
 

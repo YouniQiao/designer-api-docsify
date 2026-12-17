@@ -12,7 +12,7 @@ export declare class XComponentNode extends FrameNode
 
 **废弃版本：** 12
 
-**替代接口：** XComponent
+**替代接口：** [XComponent](arkts-arkui-typenode-xcomponent-t.md)
 
 <!--Device-unnamed-export declare class XComponentNode extends FrameNode--><!--Device-unnamed-export declare class XComponentNode extends FrameNode-End-->
 
@@ -30,7 +30,7 @@ changeRenderType(type: NodeRenderType): boolean
 
 **废弃版本：** 12
 
-**替代接口：** appendChild
+**替代接口：** [appendChild](arkts-arkui-framenode-c.md#appendchild)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -63,7 +63,7 @@ XComponentNode的构造函数。
 
 **废弃版本：** 12
 
-**替代接口：** createNode
+**替代接口：** [createNode](arkts-arkui-typenode-createnode-f.md)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

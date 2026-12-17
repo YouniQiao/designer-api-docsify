@@ -40,8 +40,8 @@ import { fileShare } from '@kit.CoreFileKit';
 | [grantUriPermission](arkts-corefile-fileshare-granturipermission-f-sys.md#granturipermission-1) | Provides grant uri permission for app |
 | [grantUriPermission](arkts-corefile-fileshare-granturipermission-f-sys.md#granturipermission-2) | Provides grant uri permission for app |
 | [grantUriPermission](arkts-corefile-fileshare-granturipermission-f-sys.md#granturipermission-3) | Grant URI permissions for an application. |
-| [revokePermission](arkts-corefile-fileshare-revokepermission-f-sys.md#revokepermission-2) | Revoke all persistence permissions for the application. |
-| [revokePermission](arkts-corefile-fileshare-revokepermission-f-sys.md#revokepermission-3) | Revoke persistence permissions for the URI. |
+| [revokePermission](arkts-corefile-fileshare-revokepermission-f-sys.md#revokepermission-1) | Revoke all persistence permissions for the application. |
+| [revokePermission](arkts-corefile-fileshare-revokepermission-f-sys.md#revokepermission-2) | Revoke persistence permissions for the URI. |
 | [revokePermissionByUser](arkts-corefile-fileshare-revokepermissionbyuser-f-sys.md#revokepermissionbyuser-1) | Revoke the URIs permission by user. |
 | [revokeSharedDirectoryPermission](arkts-corefile-fileshare-revokeshareddirectorypermission-f-sys.md#revokeshareddirectorypermission-1) | Revokes permission for application-shared directories |
 <!--DelEnd-->

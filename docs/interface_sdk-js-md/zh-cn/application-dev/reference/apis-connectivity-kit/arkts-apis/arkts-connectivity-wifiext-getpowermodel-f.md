@@ -24,7 +24,7 @@ function getPowerModel(): Promise<PowerModel>
 
 **替代接口：** [getPowerMode](arkts-connectivity-wifimanagerext-getpowermode-f.md)
 
-**需要权限：** ohos.permission.GET_WIFI_INFO
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifiext-function getPowerModel(): Promise<PowerModel>--><!--Device-wifiext-function getPowerModel(): Promise<PowerModel>-End-->
 
@@ -55,7 +55,7 @@ function getPowerModel(callback: AsyncCallback<PowerModel>): void
 
 **替代接口：** [getPowerMode](arkts-connectivity-wifimanagerext-getpowermode-f.md)
 
-**需要权限：** ohos.permission.GET_WIFI_INFO
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifiext-function getPowerModel(callback: AsyncCallback<PowerModel>): void--><!--Device-wifiext-function getPowerModel(callback: AsyncCallback<PowerModel>): void-End-->
 

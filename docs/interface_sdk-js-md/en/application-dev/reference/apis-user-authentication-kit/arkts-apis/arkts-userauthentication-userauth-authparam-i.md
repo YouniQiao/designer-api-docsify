@@ -26,10 +26,10 @@ authTrustLevel: AuthTrustLevel
 
 Authentication trust level. The authentication trust level determines the security strength of authentication. Select a proper level based on the security requirements of the service scenario:
 
-- **ATL1**: Applies to low-security scenarios such as service risk control and common personal data query.  
-- **ATL2**: Applies to medium-security scenarios such as application login and maintaining the screen-unlocked  
-state of a device.  
-- **ATL3**: Applies to high-security scenarios such as device unlocking.  
+- **ATL1**: Applies to low-security scenarios such as service risk control and common personal data query. 
+- **ATL2**: Applies to medium-security scenarios such as application login and maintaining the screen-unlocked 
+state of a device. 
+- **ATL3**: Applies to high-security scenarios such as device unlocking. 
 - **ATL4**: Applies to high-security scenarios such as small-amount payment.
 
 For details, see [Principles for Classifying Biometric Authentication Trust Levels](../../../security/UserAuthenticationKit/user-authentication-overview.md#principles-for-classifying-biometric-authentication-trust-levels).
@@ -106,9 +106,9 @@ skipLockedBiometricAuth?: boolean
 
 Whether to skip the frozen authentication method and automatically switch to another authentication method. If no switchable authentication method is available, the control is closed and the authentication freeze error code is returned.
 
-- true: When biometric authentication is frozen, skip the countdown API and directly switch to another  
-authentication method (for example, switch from the frozen fingerprint to PIN). This applies to scenarios where authentication needs to be completed quickly.  
-- false (default): Do not skip. The user needs to wait for the freeze countdown to end before continuing to try  
+- true: When biometric authentication is frozen, skip the countdown API and directly switch to another 
+authentication method (for example, switch from the frozen fingerprint to PIN). This applies to scenarios where authentication needs to be completed quickly. 
+- false (default): Do not skip. The user needs to wait for the freeze countdown to end before continuing to try 
 this authentication method or manually switching.
 
 **Type:** boolean

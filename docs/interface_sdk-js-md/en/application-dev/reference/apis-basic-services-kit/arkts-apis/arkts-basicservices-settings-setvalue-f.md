@@ -16,7 +16,7 @@ Set settingsdata value.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_SETTINGS
+**Required permissions:** [ohos.permission.MANAGE_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_settings)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -58,7 +58,7 @@ Set settingsdata value.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_SETTINGS
+**Required permissions:** [ohos.permission.MANAGE_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_settings)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -105,7 +105,7 @@ Set settingsdata value. [DEVICE_SHARED, USER_PROPERTY] domain need ohos.permissi
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.MANAGE_SECURE_SETTINGS or ohos.permission.MANAGE_SETTINGS
+**Required permissions:** [ohos.permission.MANAGE_SECURE_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_secure_settings) or [ohos.permission.MANAGE_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_settings)
 
 **Model restriction:** This API can be used only in the stage model.
 

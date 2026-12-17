@@ -16,7 +16,7 @@ Obtains the screen hopping status of the target device. This API uses an asynchr
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.COOPERATE_MANAGER
+**Required permissions:** [ohos.permission.COOPERATE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncooperate_manager)
 
 <!--Device-cooperate-function getCooperateSwitchState(networkId: string, callback: AsyncCallback<boolean>): void--><!--Device-cooperate-function getCooperateSwitchState(networkId: string, callback: AsyncCallback<boolean>): void-End-->
 
@@ -72,7 +72,7 @@ Obtains the screen hopping status of the target device. This API uses a promise 
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.COOPERATE_MANAGER
+**Required permissions:** [ohos.permission.COOPERATE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncooperate_manager)
 
 <!--Device-cooperate-function getCooperateSwitchState(networkId: string): Promise<boolean>--><!--Device-cooperate-function getCooperateSwitchState(networkId: string): Promise<boolean>-End-->
 

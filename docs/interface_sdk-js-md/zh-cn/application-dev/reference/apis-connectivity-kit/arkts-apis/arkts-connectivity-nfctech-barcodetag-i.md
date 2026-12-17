@@ -30,7 +30,7 @@ getBarcode(): Promise<ArrayBuffer>
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.NFC_TAG
+**需要权限：** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **原子化服务API：** 从API版本18开始，该接口支持在原子化服务中使用。
 

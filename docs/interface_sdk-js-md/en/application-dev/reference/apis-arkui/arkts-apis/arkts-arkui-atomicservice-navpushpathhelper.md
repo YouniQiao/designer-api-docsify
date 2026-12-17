@@ -1,5 +1,11 @@
 # @ohos.atomicservice.NavPushPathHelper(Defines provides a push method for the target page in the routing table.)
 
+## Modules to Import
+
+```TypeScript
+import { NavPushPathHelper } from '@kit.ArkUI';
+```
+
 ## Child Components
 
 Not supported
@@ -11,12 +17,6 @@ The [universal attributes](../arkts-components/arkts-arkui-common-comp-commonmet
 ## Events
 
 The [universal events](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md) are not supported.
-
-## Modules to Import
-
-```TypeScript
-import { NavPushPathHelper } from '@kit.ArkUI';
-```
 
 ## Summary
 

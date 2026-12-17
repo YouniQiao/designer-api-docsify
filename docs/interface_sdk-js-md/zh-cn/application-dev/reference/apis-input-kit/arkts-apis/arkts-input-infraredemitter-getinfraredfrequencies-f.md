@@ -16,7 +16,7 @@ function getInfraredFrequencies(): Array<InfraredFrequency>
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.MANAGE_INPUT_INFRARED_EMITTER
+**需要权限：** [ohos.permission.MANAGE_INPUT_INFRARED_EMITTER](../../../security/AccessToken/permissions-for-all.md#ohospermissionmanage_input_infrared_emitter)
 
 <!--Device-infraredEmitter-function getInfraredFrequencies(): Array<InfraredFrequency>--><!--Device-infraredEmitter-function getInfraredFrequencies(): Array<InfraredFrequency>-End-->
 

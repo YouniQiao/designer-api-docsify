@@ -26,7 +26,7 @@ extras?: boolean
 
 根据extras的值判断是否为视频通话，默认为语音通话。
 
-- true：视频通话。  
+- true：视频通话。 
 - false：语音通话。
 
 **类型：** boolean

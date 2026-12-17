@@ -12,7 +12,7 @@ Defines a response object of the callback function after the gyroscope sensor da
 
 **Substitutes:** [GyroscopeResponse](arkts-sensorservice-sensor-gyroscoperesponse-i.md)
 
-**Required permissions:** ohos.permission.GYROSCOPE
+**Required permissions:** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 <!--Device-unnamed-export interface GyroscopeResponse--><!--Device-unnamed-export interface GyroscopeResponse-End-->
 
@@ -40,7 +40,7 @@ Rotation angular velocity of the X axis, in rad/s. Value range: The value is the
 
 **Substitutes:** [x](arkts-sensorservice-sensor-gyroscoperesponse-i.md#x)
 
-**Required permissions:** ohos.permission.GYROSCOPE
+**Required permissions:** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 **Model restriction:** This API can be used only in the FA model.
 
@@ -64,7 +64,7 @@ Rotation angular velocity of the Y axis, in rad/s. Value range: The value is the
 
 **Substitutes:** [y](arkts-sensorservice-sensor-gyroscoperesponse-i.md#y)
 
-**Required permissions:** ohos.permission.GYROSCOPE
+**Required permissions:** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 **Model restriction:** This API can be used only in the FA model.
 
@@ -88,7 +88,7 @@ Rotation angular velocity of the Z axis, in rad/s. Value range: The value is the
 
 **Substitutes:** [z](arkts-sensorservice-sensor-gyroscoperesponse-i.md#z)
 
-**Required permissions:** ohos.permission.GYROSCOPE
+**Required permissions:** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 **Model restriction:** This API can be used only in the FA model.
 

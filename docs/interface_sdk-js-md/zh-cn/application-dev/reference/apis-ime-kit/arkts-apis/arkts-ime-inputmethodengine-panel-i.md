@@ -24,7 +24,7 @@ import { inputMethodEngine } from '@kit.IMEKit';
 adjustPanelRect(flag: PanelFlag, rect: PanelRect): void
 ```
 
-预设置输入法应用横竖屏大小。接口调用完毕表示adjust请求已提交到输入法框架，不表示执行完毕。<br> <br>  
+预设置输入法应用横竖屏大小。接口调用完毕表示adjust请求已提交到输入法框架，不表示执行完毕。<br> <br> 
 > **说明：** <br>
 > <br>
 > 仅用于SOFT_KEYBOARD类型，状态为FLG_FIXED、FLG_FLOATING或FLAG_DETACHED的面板。<br>
@@ -94,7 +94,7 @@ panel.adjustPanelRect(panelFlag, panelRect);
 adjustPanelRect(flag: PanelFlag, rect: EnhancedPanelRect): void
 ```
 
-预设置输入法应用横竖屏大小、位置、自定义避让区域以及热区。<br> <br>  
+预设置输入法应用横竖屏大小、位置、自定义避让区域以及热区。<br> <br> 
 > **说明：** <br>
 > <br>
 > 仅用于SOFT_KEYBOARD类型，状态为FLG_FIXED、FLG_FLOATING或FLAG_DETACHED的面板。此接口兼容<br>
@@ -172,7 +172,7 @@ panel.adjustPanelRect(panelFlag, panelRect);
 changeFlag(flag: PanelFlag): void
 ```
 
-将输入法应用的面板状态改变为其他[PanelFlag](arkts-ime-inputmethodengine-panelflag-e.md)形态，仅对[SOFT_KEYBOARD](arkts-ime-inputmethodengine-paneltype-e.md)生效。<br> <br>  
+将输入法应用的面板状态改变为其他[PanelFlag](arkts-ime-inputmethodengine-panelflag-e.md)形态，仅对[SOFT_KEYBOARD](arkts-ime-inputmethodengine-paneltype-e.md)生效。<br> <br> 
 > **注意** <br>
 > <br>
 > 当目标flag为26.1.0版本新增的FLAG_DETACHED时，仅限SOFT_KEYBOARD类型面板调用，其他类型面板调用时将返回错误码12800027。
@@ -308,7 +308,7 @@ getSystemPanelCurrentInsets(displayId: number): Promise<SystemPanelInsets>
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [12800013](../errorcode-inputmethod-framework.md#12800013-窗口管理服务错误) | window manager service error. |
-| [12800017](../errorcode-inputmethod-framework.md#12800017-无效的面板类型或面板状态) | invalid panel type or panel flag. Possible causes:         1. Current panel's type is not SOFT_KEYBOARD. 2. Panel's flag is not FLG_FIXED, FLG_FLOATING or FLAG_DETACHED. |
+| [12800017](../errorcode-inputmethod-framework.md#12800017-无效的面板类型或面板状态) | invalid panel type or panel flag. Possible causes:  1. Current panel's type is not SOFT_KEYBOARD. 2. Panel's flag is not FLG_FIXED, FLG_FLOATING or FLAG_DETACHED. |
 | [12800022](../errorcode-inputmethod-framework.md#12800022-无效的displayid) | invalid displayId. |
 | [12800002](../errorcode-inputmethod-framework.md#12800002-输入法应用异常) | input method engine error. The panel has been destroyed or is unavailable. |
 
@@ -587,7 +587,7 @@ panel.off('hide');
 off(type: 'sizeChange', callback?: SizeChangeCallback): void
 ```
 
-取消监听当前面板大小变化，使用callback异步回调。<br> <br>  
+取消监听当前面板大小变化，使用callback异步回调。<br> <br> 
 > **说明：** <br>
 > <br>
 > 仅用于SOFT_KEYBOARD类型，状态为FLG_FIXED、FLG_FLOATING或FLAG_DETACHED的面板。输入法通过adjustPanelRect等接口对面板大小进行调节时，系统会根据一定规则校验计算出最终的数值（例如超出屏幕等场景<br>
@@ -702,7 +702,7 @@ panel.on('hide', () => {
 on(type: 'sizeChange', callback: SizeChangeCallback): void
 ```
 
-监听当前面板大小变化，使用callback异步回调。<br> <br>  
+监听当前面板大小变化，使用callback异步回调。<br> <br> 
 > **说明：** <br>
 > <br>
 > 仅用于SOFT_KEYBOARD类型，状态为FLG_FIXED、FLG_FLOATING或FLAG_DETACHED的面板。输入法通过adjustPanelRect等接口对面板大小进行调节时，系统会根据一定规则校验计算出最终的数值（例如超出屏幕等场景<br>
@@ -754,7 +754,7 @@ panel.on('sizeChange', (windowSize: window.Size, keyboardArea: inputMethodEngine
 resize(width: number, height: number, callback: AsyncCallback<void>): void
 ```
 
-改变当前输入法面板的大小，使用callback异步回调。<br> <br>  
+改变当前输入法面板的大小，使用callback异步回调。<br> <br> 
 > **说明：** <br>
 > <br>
 > 面板宽度不超出屏幕宽度，面板高度不高于屏幕高度的0.7倍。<br>
@@ -804,7 +804,7 @@ panel.resize(500, 1000, (err: BusinessError) => {
 resize(width: number, height: number): Promise<void>
 ```
 
-改变当前输入法面板的大小，使用Promise异步回调。<br> <br>  
+改变当前输入法面板的大小，使用Promise异步回调。<br> <br> 
 > **说明：** <br>
 > <br>
 > 面板宽度不超出屏幕宽度，面板高度不高于屏幕高度的0.7倍。<br>
@@ -876,9 +876,9 @@ setImmersiveEffect(effect: ImmersiveEffect): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
-| [12800002](../errorcode-inputmethod-framework.md#12800002-输入法应用异常) | input method engine error. Possible causes:         1. input method panel not created. 2. the input method application does not subscribe to related events. |
+| [12800002](../errorcode-inputmethod-framework.md#12800002-输入法应用异常) | input method engine error. Possible causes:  1. input method panel not created. 2. the input method application does not subscribe to related events. |
 | [12800013](../errorcode-inputmethod-framework.md#12800013-窗口管理服务错误) | window manager service error. |
-| [12800020](../errorcode-inputmethod-framework.md#12800020-沉浸效果参数配置错误) | invalid immersive effect.         1. The gradient mode and the fluid light mode can only be used when the immersive mode is enabled.         2. The fluid light mode can only be used when the gradient mode is enabled.         3. When the gradient mode is not enabled, the gradient height can only be 0. |
+| [12800020](../errorcode-inputmethod-framework.md#12800020-沉浸效果参数配置错误) | invalid immersive effect.  1. The gradient mode and the fluid light mode can only be used when the immersive mode is enabled.  2. The fluid light mode can only be used when the gradient mode is enabled.  3. When the gradient mode is not enabled, the gradient height can only be 0. |
 | [12800021](../errorcode-inputmethod-framework.md#12800021-调用顺序错误) | this operation is allowed only after adjustPanelRect or resize is called. |
 
 **示例**
@@ -931,7 +931,7 @@ panel.setImmersiveMode(inputMethodEngine.ImmersiveMode.LIGHT_IMMERSIVE);
 setKeepScreenOn(isKeepScreenOn: boolean): Promise<void>
 ```
 
-设置屏幕常亮。使用Promise异步回调。<br> <br>  
+设置屏幕常亮。使用Promise异步回调。<br> <br> 
 > **说明：** <br>
 > <br>
 > - 当键盘拉起时设置常亮生效，键盘关闭则自动失效。<br><br>
@@ -984,7 +984,7 @@ setPrivacyMode(isPrivacyMode: boolean): void
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.PRIVACY_WINDOW
+**需要权限：** [ohos.permission.PRIVACY_WINDOW](../../../security/AccessToken/permissions-for-all.md#ohospermissionprivacy_window)
 
 <!--Device-Panel-setPrivacyMode(isPrivacyMode: boolean): void--><!--Device-Panel-setPrivacyMode(isPrivacyMode: boolean): void-End-->
 
@@ -1371,7 +1371,7 @@ panel.startMoving();
 updatePanelRect(flag: PanelFlag, rect: PanelRect): Promise<void>
 ```
 
-预设置输入法应用横竖屏大小。使用Promise异步回调。<br> <br>  
+预设置输入法应用横竖屏大小。使用Promise异步回调。<br> <br> 
 > **说明：** <br>
 > <br>
 > 仅用于SOFT_KEYBOARD类型，状态为FLG_FIXED、FLG_FLOATING或FLAG_DETACHED的面板。<br>
@@ -1443,7 +1443,7 @@ panel.updatePanelRect(panelFlag, panelRect);
 updatePanelRect(flag: PanelFlag, rect: EnhancedPanelRect): Promise<void>
 ```
 
-预设置输入法应用横竖屏大小、位置、自定义避让区域以及热区。使用Promise异步回调。<br> <br>  
+预设置输入法应用横竖屏大小、位置、自定义避让区域以及热区。使用Promise异步回调。<br> <br> 
 > **说明：** <br>
 > <br>
 > 仅用于SOFT_KEYBOARD类型，状态为FLG_FIXED、FLG_FLOATING或FLAG_DETACHED的面板。此接口兼容<br>
@@ -1525,7 +1525,7 @@ panel.updatePanelRect(panelFlag, panelRect);
 updatePanelRectSync(flag: PanelFlag, rect: PanelRect): void
 ```
 
-预设置输入法应用横竖屏大小。<br> <br>  
+预设置输入法应用横竖屏大小。<br> <br> 
 > **说明：** <br>
 > <br>
 > 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口<br>
@@ -1594,7 +1594,7 @@ panel.updatePanelRectSync(panelFlag, panelRect);
 updatePanelRectSync(flag: PanelFlag, rect: EnhancedPanelRect): void
 ```
 
-预设置输入法应用横竖屏大小、位置、自定义避让区域以及热区。<br> <br>  
+预设置输入法应用横竖屏大小、位置、自定义避让区域以及热区。<br> <br> 
 > **说明：** <br>
 > <br>
 > 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口<br>
@@ -1673,7 +1673,7 @@ panel.updatePanelRectSync(panelFlag, panelRect);
 updateRegion(inputRegion: Array<window.Rect>): void
 ```
 
-更新当前状态下输入法面板内的热区。<br> <br>  
+更新当前状态下输入法面板内的热区。<br> <br> 
 > **说明：** <br>
 > <br>
 > 仅用于SOFT_KEYBOARD类型，状态为FLG_FIXED、FLG_FLOATING或FLAG_DETACHED的面板。<br>

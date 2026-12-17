@@ -17,12 +17,12 @@ function getUidTxBytes(uid: number, callback: AsyncCallback<number>): void
 > **说明：** 
 > 
 > 若重启后该应用未产生流量消耗，则会抛出2103005错误码。
-> 
+>
 
 **起始版本：** 10
 
 **需要权限：** 
-- API版本26+：ohos.permission.GET_NETWORK_STATS
+- API版本26+：[ohos.permission.GET_NETWORK_STATS](../../../security/AccessToken/restricted-permissions.md#ohospermissionget_network_stats)
 - API版本10-25：N/A
 
 <!--Device-statistics-function getUidTxBytes(uid: int, callback: AsyncCallback<long>): void--><!--Device-statistics-function getUidTxBytes(uid: int, callback: AsyncCallback<long>): void-End-->
@@ -75,12 +75,12 @@ function getUidTxBytes(uid: number): Promise<number>
 > **说明：** 
 > 
 > 若重启后该应用未产生流量消耗，则会抛出2103005错误码。
-> 
+>
 
 **起始版本：** 10
 
 **需要权限：** 
-- API版本26+：ohos.permission.GET_NETWORK_STATS
+- API版本26+：[ohos.permission.GET_NETWORK_STATS](../../../security/AccessToken/restricted-permissions.md#ohospermissionget_network_stats)
 - API版本10-25：N/A
 
 <!--Device-statistics-function getUidTxBytes(uid: int): Promise<long>--><!--Device-statistics-function getUidTxBytes(uid: int): Promise<long>-End-->

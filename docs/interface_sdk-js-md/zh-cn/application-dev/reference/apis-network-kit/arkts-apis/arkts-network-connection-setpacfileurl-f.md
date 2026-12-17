@@ -23,7 +23,7 @@ function setPacFileUrl(pacFileUrl: string): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.SET_PAC_URL
+**需要权限：** [ohos.permission.SET_PAC_URL](../../../security/AccessToken/restricted-permissions.md#ohospermissionset_pac_url)
 
 <!--Device-connection-function setPacFileUrl(pacFileUrl: string): void--><!--Device-connection-function setPacFileUrl(pacFileUrl: string): void-End-->
 

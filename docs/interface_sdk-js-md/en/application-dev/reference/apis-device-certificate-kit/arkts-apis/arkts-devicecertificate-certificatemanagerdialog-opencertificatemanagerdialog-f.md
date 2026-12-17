@@ -16,7 +16,7 @@ Opens the certificate management dialog box and displays the page of the specifi
 
 **Since:** 13
 
-**Required permissions:** ohos.permission.ACCESS_CERT_MANAGER
+**Required permissions:** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 

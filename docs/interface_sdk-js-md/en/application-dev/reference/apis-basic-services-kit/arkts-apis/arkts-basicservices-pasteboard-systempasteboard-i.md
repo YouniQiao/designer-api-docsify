@@ -46,7 +46,7 @@ Clears the system pasteboard. This API uses an asynchronous callback to return t
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 
 **Examples**
 
@@ -162,7 +162,7 @@ Detects [patterns](arkts-basicservices-pasteboard-pattern-e.md) on the local pas
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 
 **Examples**
 
@@ -242,7 +242,7 @@ To use the custom control to access the pasteboard content, you must [request th
 **Since:** 9
 
 **Required permissions:** 
-- API version 12 and later: ohos.permission.READ_PASTEBOARD
+- API version 12 and later: [ohos.permission.READ_PASTEBOARD](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_pasteboard)
 - API versions 9 to 11: N/A
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
@@ -261,7 +261,7 @@ To use the custom control to access the pasteboard content, you must [request th
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 | [27787277](../errorcode-pasteboard.md#27787277-another-copy-or-paste-operation-in-progress) | Another copy or paste operation is in progress. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API.<br>**Applicable version:** 12 and later |
 
@@ -296,7 +296,7 @@ To use the custom control to access the pasteboard content, you must [request th
 **Since:** 9
 
 **Required permissions:** 
-- API version 12 and later: ohos.permission.READ_PASTEBOARD
+- API version 12 and later: [ohos.permission.READ_PASTEBOARD](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_pasteboard)
 - API versions 9 to 11: N/A
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
@@ -387,7 +387,7 @@ To use the custom control to access the pasteboard content, you must [request th
 **Since:** 11
 
 **Required permissions:** 
-- API version 12 and later: ohos.permission.READ_PASTEBOARD
+- API version 12 and later: [ohos.permission.READ_PASTEBOARD](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_pasteboard)
 - API version 11: N/A
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
@@ -433,7 +433,7 @@ To use the custom control to access the pasteboard content, you must [request th
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.READ_PASTEBOARD
+**Required permissions:** [ohos.permission.READ_PASTEBOARD](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_pasteboard)
 
 **Atomic service API:** This API can be used in atomic services since API version 15.
 
@@ -554,7 +554,7 @@ To use the custom control to access the pasteboard content, you must [request th
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.READ_PASTEBOARD
+**Required permissions:** [ohos.permission.READ_PASTEBOARD](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_pasteboard)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -607,7 +607,7 @@ To use the custom control to access the pasteboard content, you must [request th
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.READ_PASTEBOARD
+**Required permissions:** [ohos.permission.READ_PASTEBOARD](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_pasteboard)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -668,7 +668,7 @@ Checks whether the system pasteboard contains data. This API uses an asynchronou
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 
 **Examples**
 
@@ -792,7 +792,7 @@ Checks whether the pasteboard contains data of the specified type.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 | [12900005](../errorcode-pasteboard.md#12900005-request-timeout) | Excessive processing time for internal data. |
 
 **Examples**
@@ -886,9 +886,9 @@ off(type: 'update', callback?: () => void): void
 
 Unsubscribes from the system pasteboard content change event.
 
-- This API is used to unsubscribe from the event subscribed to by **on('update')**.  
-- This API can be called only after an event has been subscribed to.  
-- If the **callback** parameter is not specified, listening will be disabled for all callbacks registered by the  
+- This API is used to unsubscribe from the event subscribed to by **on('update')**. 
+- This API can be called only after an event has been subscribed to. 
+- If the **callback** parameter is not specified, listening will be disabled for all callbacks registered by the 
 current application.
 
 **Since:** 7
@@ -908,7 +908,7 @@ current application.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 
 **Examples**
 
@@ -931,8 +931,8 @@ offRemoteUpdate(callback?: UpdateCallback): void
 
 Unsubscribes from the content change events of the pasteboard on a remote device.
 
-- This API is used to unsubscribe from the event subscribed to by **onRemoteUpdate()**  
-- This API can be called only after an event has been subscribed to.  
+- This API is used to unsubscribe from the event subscribed to by **onRemoteUpdate()** 
+- This API can be called only after an event has been subscribed to. 
 - If the **callback** parameter is not specified, remote listening will be disabled for all callbacks registered by the current application.
 
 **Since:** 22
@@ -965,10 +965,10 @@ on(type: 'update', callback: () => void): void
 
 Subscribes to the content change event of the system pasteboard. After this method is called, the system registers a listener in the pasteboard service. The callback is triggered when content is written, cleared, or modified in the pasteboard. Multiple listeners can be registered. You need to call **off('update')** to unsubscribe from the content change event at a proper time to release resources. This API is called when an app needs to respond to pasteboard content changes in real time, for example, to automatically detect data in a specific format or to implement intelligent paste suggestions.
 
-- Call [off('update')](#offupdate) to  
-unsubscribe from the content change event of the system pasteboard when it is no longer needed.  
-- If the event is not unsubscribed from, the callback function will continuously listen for pasteboard changes,  
-which may cause memory leaks or the callback being triggered from multiple times.  
+- Call [off('update')](#offupdate) to 
+unsubscribe from the content change event of the system pasteboard when it is no longer needed. 
+- If the event is not unsubscribed from, the callback function will continuously listen for pasteboard changes, 
+which may cause memory leaks or the callback being triggered from multiple times. 
 - You are advised to unsubscribe from the event when the component or page is destroyed.
 
 **Since:** 7
@@ -988,7 +988,7 @@ which may cause memory leaks or the callback being triggered from multiple times
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 
 **Examples**
 
@@ -1011,10 +1011,10 @@ onRemoteUpdate(callback: UpdateCallback): void
 
 Subscribes to the content change events of the pasteboard on a remote device. This callback is triggered when the pasteboard content on the remote device changes.
 
-- Call [offRemoteUpdate](#offremoteupdate)  
-to unsubscribe from the content change event of the pasteboard when it is no longer needed.  
-- If the event is not unsubscribed from, the callback function will continuously listen for remote changes, which  
-may cause memory leaks.  
+- Call [offRemoteUpdate](#offremoteupdate) 
+to unsubscribe from the content change event of the pasteboard when it is no longer needed. 
+- If the event is not unsubscribed from, the callback function will continuously listen for remote changes, which 
+may cause memory leaks. 
 - You are advised to unsubscribe from the event when the component or page is destroyed.
 
 **Since:** 22
@@ -1047,14 +1047,14 @@ removeAppShareOptions(): void
 
 Deletes the global pasteable range of the application. This API can be used to delete the previously set pasteable scope and restore the default pasteable scope for pasteboard data.
 
-- This API must be used together with **setAppShareOptions()**.  
-- The sharing scope set by **setAppShareOptions()** is deleted.  
+- This API must be used together with **setAppShareOptions()**. 
+- The sharing scope set by **setAppShareOptions()** is deleted. 
 - This API can be called only after the sharing scope has been set.
 
 **Since:** 14
 
 **Required permissions:** 
-- API version 14 and later: ohos.permission.MANAGE_PASTEBOARD_APP_SHARE_OPTION
+- API version 14 and later: [ohos.permission.MANAGE_PASTEBOARD_APP_SHARE_OPTION](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_pasteboard_app_share_option)
 - API versions 12 to 13: N/A
 
 <!--Device-SystemPasteboard-removeAppShareOptions(): void--><!--Device-SystemPasteboard-removeAppShareOptions(): void-End-->
@@ -1087,13 +1087,13 @@ setAppShareOptions(shareOptions: ShareOption): void
 
 Sets pasteable range of pasteboard data for applications. This API can be used to globally restrict the pasteable scope of pasteboard data generated by the app. For example, a financial app needs to protect sensitive user information.
 
-- This API is used together with **removeAppShareOptions()**.  
+- This API is used together with **removeAppShareOptions()**. 
 - To delete the configured sharing scope, call **removeAppShareOptions()**.
 
 **Since:** 14
 
 **Required permissions:** 
-- API version 14 and later: ohos.permission.MANAGE_PASTEBOARD_APP_SHARE_OPTION
+- API version 14 and later: [ohos.permission.MANAGE_PASTEBOARD_APP_SHARE_OPTION](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_pasteboard_app_share_option)
 - API versions 12 to 13: N/A
 
 <!--Device-SystemPasteboard-setAppShareOptions(shareOptions: ShareOption): void--><!--Device-SystemPasteboard-setAppShareOptions(shareOptions: ShareOption): void-End-->
@@ -1110,7 +1110,7 @@ Sets pasteable range of pasteboard data for applications. This API can be used t
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 | [12900006](../errorcode-pasteboard.md#12900006-settings-already-exists) | Settings already exist. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API.<br>**Applicable version:** 14 and later |
 
@@ -1153,7 +1153,7 @@ Writes a **PasteData** object to the pasteboard. This API uses an asynchronous c
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 | [27787277](../errorcode-pasteboard.md#27787277-another-copy-or-paste-operation-in-progress) | Another copy or paste operation is in progress. |
 | [27787278](../errorcode-pasteboard.md#27787278-copy-prohibited) | Replication is prohibited. |
 
@@ -1206,7 +1206,7 @@ Writes a **PasteData** object to the pasteboard. This API uses a promise to retu
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 | [27787277](../errorcode-pasteboard.md#27787277-another-copy-or-paste-operation-in-progress) | Another copy or paste operation is in progress. |
 | [27787278](../errorcode-pasteboard.md#27787278-copy-prohibited) | Replication is prohibited. |
 
@@ -1253,7 +1253,7 @@ Writes data to the system pasteboard. This API returns the result synchronously.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 | [12900005](../errorcode-pasteboard.md#12900005-request-timeout) | Excessive processing time for internal data. |
 
 **Examples**
@@ -1301,7 +1301,7 @@ Writes a **PasteData** object to the pasteboard. This API uses a promise to retu
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 | [27787277](../errorcode-pasteboard.md#27787277-another-copy-or-paste-operation-in-progress) | Another copy or paste operation is in progress. |
 | [27787278](../errorcode-pasteboard.md#27787278-copy-prohibited) | Replication is prohibited. |
 
@@ -1358,7 +1358,7 @@ Writes data to the system pasteboard. This API returns the result synchronously.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 | [12900005](../errorcode-pasteboard.md#12900005-request-timeout) | Excessive processing time for internal data. |
 
 **Examples**
@@ -1419,7 +1419,7 @@ Clears the system pasteboard. This API uses an asynchronous callback to return t
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 
 **Examples**
 
@@ -1499,7 +1499,7 @@ Obtains a **PasteData** object from the pasteboard. This API uses an asynchronou
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 
 **Examples**
 
@@ -1587,7 +1587,7 @@ Checks whether the system pasteboard contains data. This API uses an asynchronou
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 
 **Examples**
 
@@ -1670,7 +1670,7 @@ Writes a **PasteData** object to the pasteboard. This API uses an asynchronous c
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameters types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameters types. |
 
 **Examples**
 

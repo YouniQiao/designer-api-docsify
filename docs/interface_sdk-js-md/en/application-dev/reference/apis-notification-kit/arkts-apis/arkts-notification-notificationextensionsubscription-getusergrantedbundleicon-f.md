@@ -16,7 +16,7 @@ Queries the icons of apps whose switch is turned on in the list of obtained loca
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.SUBSCRIBE_NOTIFICATION
+**Required permissions:** [ohos.permission.SUBSCRIBE_NOTIFICATION](../../../security/AccessToken/restricted-permissions.md#ohospermissionsubscribe_notification)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -57,7 +57,7 @@ Sets the **SurfaceId** of the face preview page during face enrollment. This API
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_USER_IDM
+**Required permissions:** [ohos.permission.MANAGE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_user_idm)
 
 <!--Device-FaceAuthManager-setSurfaceId(surfaceId: string): void--><!--Device-FaceAuthManager-setSurfaceId(surfaceId: string): void-End-->
 

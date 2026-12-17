@@ -4,7 +4,7 @@ This module provides system-related and enhanced [i18n](../../../internationaliz
 402. It works with the **i18n** module to provide a complete suite of i18n capabilities. The terms used in the APIs
 are defined as follows:
 
-- Pattern string, which is a string consisting of [Unicode date field symbols](https://www.unicode.org/reports/tr35/tr35-dates.html#Date_Field_Symbol_Table) and custom text enclosed by single quotation marks.  
+- Pattern string, which is a string consisting of [Unicode date field symbols](https://www.unicode.org/reports/tr35/tr35-dates.html#Date_Field_Symbol_Table) and custom text enclosed by single quotation marks. 
 - Skeleton string: a string that consists of [Unicode date field symbols](https://www.unicode.org/reports/tr35/tr35-dates.html#Date_Field_Symbol_Table) and does not support custom text.
 
 > **NOTE:** 

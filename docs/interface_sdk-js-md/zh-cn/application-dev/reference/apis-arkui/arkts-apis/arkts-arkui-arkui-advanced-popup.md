@@ -6,15 +6,15 @@ Popup是用于显示特定样式气泡的组件，支持图标、文本和按钮
  >
  > - 建议结合[Popup控制](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md)中的自定义气泡功能。
 
-## 子组件
-
-无
-
 ## 导入模块
 
 ```TypeScript
 import { Popup, PopupButtonOptions, PopupIconOptions, PopupOptions, PopupTextOptions } from '@kit.ArkUI';
 ```
+
+## 子组件
+
+无
 
 ## 汇总
 

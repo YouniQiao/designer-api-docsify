@@ -16,7 +16,7 @@ function getWallpaperByState(wallpaperType: WallpaperType, foldState: FoldState,
 
 **起始版本：** 14
 
-**需要权限：** ohos.permission.GET_WALLPAPER
+**需要权限：** [ohos.permission.GET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_wallpaper)
 
 <!--Device-wallpaper-function getWallpaperByState(wallpaperType: WallpaperType, foldState: FoldState, rotateState: RotateState): Promise<image.PixelMap>--><!--Device-wallpaper-function getWallpaperByState(wallpaperType: WallpaperType, foldState: FoldState, rotateState: RotateState): Promise<image.PixelMap>-End-->
 

@@ -123,7 +123,7 @@ Notifies the device-cloud service of the cloud data change information of a spec
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 <!--Device-cloudSyncManager-function notifyDataChange(userId: int, extraData: ExtraData): Promise<void>--><!--Device-cloudSyncManager-function notifyDataChange(userId: int, extraData: ExtraData): Promise<void>-End-->
 
@@ -181,7 +181,7 @@ Notifies the device-cloud service of the cloud data change information of a spec
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 <!--Device-cloudSyncManager-function notifyDataChange(userId: int, extraData: ExtraData, callback: AsyncCallback<void>): void--><!--Device-cloudSyncManager-function notifyDataChange(userId: int, extraData: ExtraData, callback: AsyncCallback<void>): void-End-->
 

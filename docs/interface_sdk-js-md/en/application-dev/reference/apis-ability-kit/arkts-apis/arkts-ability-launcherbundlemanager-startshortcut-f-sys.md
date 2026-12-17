@@ -16,7 +16,7 @@ Starts an ability based on the specified [shortcut information](arkts-ability-sh
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.START_SHORTCUT
+**Required permissions:** [ohos.permission.START_SHORTCUT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstart_shortcut)
 
 <!--Device-launcherBundleManager-function startShortcut(shortcutInfo: ShortcutInfo, options?: StartOptions): Promise<void>--><!--Device-launcherBundleManager-function startShortcut(shortcutInfo: ShortcutInfo, options?: StartOptions): Promise<void>-End-->
 

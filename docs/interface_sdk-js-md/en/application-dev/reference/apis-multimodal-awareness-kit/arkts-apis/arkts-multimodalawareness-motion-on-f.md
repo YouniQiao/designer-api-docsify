@@ -19,8 +19,8 @@ If the device does not support this function, error code 801 is returned.
 **Since:** 15
 
 **Required permissions:** 
-- API version 20 and later: ohos.permission.ACTIVITY_MOTION or ohos.permission.DETECT_GESTURE
-- API versions 15 to 19: ohos.permission.ACTIVITY_MOTION
+- API version 20 and later: [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion) or [ohos.permission.DETECT_GESTURE](../../../security/AccessToken/permissions-for-all.md#ohospermissiondetect_gesture)
+- API versions 15 to 19: [ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 <!--Device-motion-function on(type: 'operatingHandChanged', callback: Callback<OperatingHandStatus>): void--><!--Device-motion-function on(type: 'operatingHandChanged', callback: Callback<OperatingHandStatus>): void-End-->
 
@@ -72,7 +72,7 @@ Subscribes to the holding hand status change awareness event. The system uses se
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.DETECT_GESTURE
+**Required permissions:** [ohos.permission.DETECT_GESTURE](../../../security/AccessToken/permissions-for-all.md#ohospermissiondetect_gesture)
 
 <!--Device-motion-function on(type: 'holdingHandChanged', callback: Callback<HoldingHandStatus>): void--><!--Device-motion-function on(type: 'holdingHandChanged', callback: Callback<HoldingHandStatus>): void-End-->
 

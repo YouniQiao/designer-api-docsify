@@ -20,15 +20,15 @@ export declare struct ToolBar
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
-## 子组件
-
-无
-
 ## 导入模块
 
 ```TypeScript
 import { ItemState, ToolBar, ToolBarOption, ToolBarOptions, ToolBarModifier } from '@kit.ArkUI';
 ```
+
+## 子组件
+
+无
 
 ## activateIndex
 

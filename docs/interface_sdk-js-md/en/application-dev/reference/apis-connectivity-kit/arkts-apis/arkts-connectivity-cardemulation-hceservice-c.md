@@ -28,7 +28,7 @@ Unsubscribes from events indicating receiving of APDUs from the peer card reader
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.NFC_CARD_EMULATION
+**Required permissions:** [ohos.permission.NFC_CARD_EMULATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_card_emulation)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -97,7 +97,7 @@ Subscribes to events indicating receiving of APDUs from the peer card reader. Th
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.NFC_CARD_EMULATION
+**Required permissions:** [ohos.permission.NFC_CARD_EMULATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_card_emulation)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -210,7 +210,7 @@ Starts HCE, including enabling this application to run in the foreground prefere
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.NFC_CARD_EMULATION
+**Required permissions:** [ohos.permission.NFC_CARD_EMULATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_card_emulation)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -246,7 +246,7 @@ Stops HCE, including canceling the subscription of APDU data, exiting this appli
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.NFC_CARD_EMULATION
+**Required permissions:** [ohos.permission.NFC_CARD_EMULATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_card_emulation)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -281,7 +281,7 @@ Transmits an APDU to the peer card reader. This API uses a promise to return the
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.NFC_CARD_EMULATION
+**Required permissions:** [ohos.permission.NFC_CARD_EMULATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_card_emulation)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -356,7 +356,7 @@ Sends APDU data to the peer card reader. The application can call this API only 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.NFC_CARD_EMULATION
+**Required permissions:** [ohos.permission.NFC_CARD_EMULATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_card_emulation)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -441,7 +441,7 @@ Sends a response to the peer card reader.
 
 **Substitutes:** [transmit](#transmit)
 
-**Required permissions:** ohos.permission.NFC_CARD_EMULATION
+**Required permissions:** [ohos.permission.NFC_CARD_EMULATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_card_emulation)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -545,7 +545,7 @@ Starts HCE, including enabling this application to run in the foreground prefere
 
 **Substitutes:** [start](#start)
 
-**Required permissions:** ohos.permission.NFC_CARD_EMULATION
+**Required permissions:** [ohos.permission.NFC_CARD_EMULATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_card_emulation)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -648,7 +648,7 @@ Stops HCE, including exiting the current application from the foreground, releas
 
 **Substitutes:** [stop](#stop)
 
-**Required permissions:** ohos.permission.NFC_CARD_EMULATION
+**Required permissions:** [ohos.permission.NFC_CARD_EMULATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_card_emulation)
 
 **Model restriction:** This API can be used only in the stage model.
 

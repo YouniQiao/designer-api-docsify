@@ -33,9 +33,9 @@ constructor()
 **起始版本：** 21
 
 **需要权限：** 
-- API版本26+：ohos.permission.ENTERPRISE_ACCESS_DLP_FILE or ohos.permission.ACCESS_DLP_SERVICE
+- API版本26+：[ohos.permission.ENTERPRISE_ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_access_dlp_file) or [ohos.permission.ACCESS_DLP_SERVICE](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_dlp_service)
 - API版本25：N/A
-- API版本21-24：ohos.permission.ENTERPRISE_ACCESS_DLP_FILE
+- API版本21-24：[ohos.permission.ENTERPRISE_ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_access_dlp_file)
 
 <!--Device-DlpConnManager-constructor()--><!--Device-DlpConnManager-constructor()-End-->
 
@@ -71,9 +71,9 @@ static registerPlugin(plugin: DlpConnPlugin): number
 **起始版本：** 21
 
 **需要权限：** 
-- API版本26+：ohos.permission.ENTERPRISE_ACCESS_DLP_FILE or ohos.permission.ACCESS_DLP_SERVICE
+- API版本26+：[ohos.permission.ENTERPRISE_ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_access_dlp_file) or [ohos.permission.ACCESS_DLP_SERVICE](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_dlp_service)
 - API版本25：N/A
-- API版本21-24：ohos.permission.ENTERPRISE_ACCESS_DLP_FILE
+- API版本21-24：[ohos.permission.ENTERPRISE_ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_access_dlp_file)
 
 <!--Device-DlpConnManager-static registerPlugin(plugin: DlpConnPlugin): number--><!--Device-DlpConnManager-static registerPlugin(plugin: DlpConnPlugin): number-End-->
 
@@ -144,9 +144,9 @@ static unregisterPlugin(): void
 **起始版本：** 21
 
 **需要权限：** 
-- API版本26+：ohos.permission.ENTERPRISE_ACCESS_DLP_FILE or ohos.permission.ACCESS_DLP_SERVICE
+- API版本26+：[ohos.permission.ENTERPRISE_ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_access_dlp_file) or [ohos.permission.ACCESS_DLP_SERVICE](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_dlp_service)
 - API版本25：N/A
-- API版本21-24：ohos.permission.ENTERPRISE_ACCESS_DLP_FILE
+- API版本21-24：[ohos.permission.ENTERPRISE_ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_access_dlp_file)
 
 <!--Device-DlpConnManager-static unregisterPlugin(): void--><!--Device-DlpConnManager-static unregisterPlugin(): void-End-->
 

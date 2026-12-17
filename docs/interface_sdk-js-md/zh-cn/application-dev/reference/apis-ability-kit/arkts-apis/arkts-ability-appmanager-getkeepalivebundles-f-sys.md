@@ -16,7 +16,7 @@ function getKeepAliveBundles(type: KeepAliveAppType, userId?: number): Promise<A
 
 **起始版本：** 14
 
-**需要权限：** ohos.permission.MANAGE_APP_KEEP_ALIVE
+**需要权限：** [ohos.permission.MANAGE_APP_KEEP_ALIVE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_app_keep_alive)
 
 <!--Device-appManager-function getKeepAliveBundles(type: KeepAliveAppType, userId?: int): Promise<Array<KeepAliveBundleInfo>>--><!--Device-appManager-function getKeepAliveBundles(type: KeepAliveAppType, userId?: int): Promise<Array<KeepAliveBundleInfo>>-End-->
 
@@ -43,7 +43,7 @@ function getKeepAliveBundles(type: KeepAliveAppType, userId?: number): Promise<A
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not system application. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. |
 | [16000050](../errorcode-ability.md#16000050-内部错误) | Internal error. |
 

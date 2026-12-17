@@ -17,7 +17,7 @@ Wakes up a device.
 **Since:** 9
 
 **Required permissions:** 
-- API version 19 and later: ohos.permission.POWER_MANAGER
+- API version 19 and later: [ohos.permission.POWER_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpower_manager)
 - API versions 9 to 18: N/A
 
 <!--Device-power-function wakeup(detail: string): void--><!--Device-power-function wakeup(detail: string): void-End-->
@@ -66,7 +66,7 @@ Wakes up a device.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.POWER_MANAGER
+**Required permissions:** [ohos.permission.POWER_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpower_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -16,7 +16,7 @@ Add the list of USB devices that support CD/DVD burning.This API uses a promise 
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_USB
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_USB](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_usb)
 
 **Model restriction:** This API can be used only in the stage model.
 

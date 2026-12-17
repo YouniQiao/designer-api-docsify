@@ -8,14 +8,14 @@ Provides methods related to anonymous shared memory objects, including creating,
 
 The shared memory applies only to cross-process communication within the local device.
 
-- Large data transmission: When transmitting large amounts of data (such as images or files), shared memory can be  
-used to improve efficiency.  
-- Cross-process data sharing: Multiple processes need to share access to the same block of memory data.  
-- Transmission efficiency: Transmitting large data via shared memory avoids serialization overhead and improves  
-transmission efficiency.  
-- Memory reuse: Multiple processes can share access to the same memory, avoiding data duplication.  
-- Improved transmission performance: The shared memory mechanism significantly improves the efficiency of large  
-data transmission.  
+- Large data transmission: When transmitting large amounts of data (such as images or files), shared memory can be 
+used to improve efficiency. 
+- Cross-process data sharing: Multiple processes need to share access to the same block of memory data. 
+- Transmission efficiency: Transmitting large data via shared memory avoids serialization overhead and improves 
+transmission efficiency. 
+- Memory reuse: Multiple processes can share access to the same memory, avoiding data duplication. 
+- Improved transmission performance: The shared memory mechanism significantly improves the efficiency of large 
+data transmission. 
 - Reduced memory usage: Avoiding multiple data copies helps save memory resources.
 
 **Since:** 8

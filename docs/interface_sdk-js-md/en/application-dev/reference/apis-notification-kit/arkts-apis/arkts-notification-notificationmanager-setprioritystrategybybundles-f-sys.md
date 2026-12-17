@@ -16,7 +16,7 @@ Sets the application notification priority strategies in batches. This API uses 
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 **Model restriction:** This API can be used only in the stage model.
 

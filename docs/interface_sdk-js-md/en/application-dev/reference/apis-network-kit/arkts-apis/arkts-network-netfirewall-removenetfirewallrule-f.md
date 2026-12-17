@@ -16,7 +16,7 @@ Deletes a specified firewall rule of a system user ID. This API uses a promise t
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.MANAGE_NET_FIREWALL
+**Required permissions:** [ohos.permission.MANAGE_NET_FIREWALL](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_net_firewall)
 
 <!--Device-netFirewall-function removeNetFirewallRule(userId: int, ruleId: int): Promise<void>--><!--Device-netFirewall-function removeNetFirewallRule(userId: int, ruleId: int): Promise<void>-End-->
 

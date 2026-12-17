@@ -22,7 +22,7 @@ function pairDevice(deviceId: string): boolean
 
 **替代接口：** [pairDevice](arkts-connectivity-bluetoothmanager-pairdevice-f.md)
 
-**需要权限：** ohos.permission.DISCOVER_BLUETOOTH
+**需要权限：** [ohos.permission.DISCOVER_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissiondiscover_bluetooth)
 
 <!--Device-bluetooth-function pairDevice(deviceId: string): boolean--><!--Device-bluetooth-function pairDevice(deviceId: string): boolean-End-->
 

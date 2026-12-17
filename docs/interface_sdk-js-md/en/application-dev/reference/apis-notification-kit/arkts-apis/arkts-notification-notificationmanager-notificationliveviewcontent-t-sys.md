@@ -6,7 +6,7 @@ export type NotificationLiveViewContent = _NotificationLiveViewContent
 
 Describes the [normal live view notification](../../../notification/notification-glossary.md#normal-live-view).
 
-**Type:** _NotificationLiveViewContent
+**Type:** [_NotificationLiveViewContent](../../apis-notification-kit/arkts-apis/arkts-notification-notification/notificationcontent.md)
 
 **Since:** 11
 

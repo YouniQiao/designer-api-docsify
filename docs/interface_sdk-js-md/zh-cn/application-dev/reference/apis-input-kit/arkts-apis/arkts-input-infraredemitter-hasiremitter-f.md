@@ -16,7 +16,7 @@ function hasIrEmitter(): Promise<boolean>
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.MANAGE_INPUT_INFRARED_EMITTER
+**需要权限：** [ohos.permission.MANAGE_INPUT_INFRARED_EMITTER](../../../security/AccessToken/permissions-for-all.md#ohospermissionmanage_input_infrared_emitter)
 
 <!--Device-infraredEmitter-function hasIrEmitter(): Promise<boolean>--><!--Device-infraredEmitter-function hasIrEmitter(): Promise<boolean>-End-->
 

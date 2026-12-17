@@ -26,9 +26,9 @@ function setDisallowedPolicy(admin: Want, feature: string, disallow: boolean): v
 **替代接口：** [setDisallowedPolicy](#setdisallowedpolicy-2)(admin: Want, feature: FeatureForDevice, disallow: boolean)
 
 **需要权限：** 
-- API版本20+：ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS or ohos.permission.PERSONAL_MANAGE_RESTRICTIONS or ohos.permission.ENTERPRISE_MANAGE_NETWORK
-- API版本15-19：ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS or ohos.permission.PERSONAL_MANAGE_RESTRICTIONS
-- API版本12-14：ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS
+- API版本20+：[ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_restrictions) or [ohos.permission.PERSONAL_MANAGE_RESTRICTIONS](../../../security/AccessToken/restricted-permissions.md#ohospermissionpersonal_manage_restrictions) or [ohos.permission.ENTERPRISE_MANAGE_NETWORK](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_network)
+- API版本15-19：[ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_restrictions) or [ohos.permission.PERSONAL_MANAGE_RESTRICTIONS](../../../security/AccessToken/restricted-permissions.md#ohospermissionpersonal_manage_restrictions)
+- API版本12-14：[ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_restrictions)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -85,7 +85,7 @@ function setDisallowedPolicy(admin: Want, feature: FeatureForDevice, disallow: b
 
 **起始版本：** 24
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS or ohos.permission.PERSONAL_MANAGE_RESTRICTIONS
+**需要权限：** [ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_restrictions) or [ohos.permission.PERSONAL_MANAGE_RESTRICTIONS](../../../security/AccessToken/restricted-permissions.md#ohospermissionpersonal_manage_restrictions)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -143,7 +143,7 @@ function setDisallowedPolicy(feature: FeatureForDevice, disallow: boolean): void
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS or ohos.permission.PERSONAL_MANAGE_RESTRICTIONS
+**需要权限：** [ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_restrictions) or [ohos.permission.PERSONAL_MANAGE_RESTRICTIONS](../../../security/AccessToken/restricted-permissions.md#ohospermissionpersonal_manage_restrictions)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -16,7 +16,7 @@ function prepareCooperate(callback: AsyncCallback<void>): void
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.COOPERATE_MANAGER
+**需要权限：** [ohos.permission.COOPERATE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncooperate_manager)
 
 <!--Device-cooperate-function prepareCooperate(callback: AsyncCallback<void>): void--><!--Device-cooperate-function prepareCooperate(callback: AsyncCallback<void>): void-End-->
 
@@ -72,7 +72,7 @@ function prepareCooperate(): Promise<void>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.COOPERATE_MANAGER
+**需要权限：** [ohos.permission.COOPERATE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncooperate_manager)
 
 <!--Device-cooperate-function prepareCooperate(): Promise<void>--><!--Device-cooperate-function prepareCooperate(): Promise<void>-End-->
 

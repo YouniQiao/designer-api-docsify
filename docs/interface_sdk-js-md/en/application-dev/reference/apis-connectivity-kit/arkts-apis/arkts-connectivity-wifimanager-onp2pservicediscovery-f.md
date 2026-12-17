@@ -16,7 +16,7 @@ Subscribes to generic service response events from peer devices.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.GET_WIFI_INFO
+**Required permissions:** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 **Model restriction:** This API can be used only in the stage model.
 

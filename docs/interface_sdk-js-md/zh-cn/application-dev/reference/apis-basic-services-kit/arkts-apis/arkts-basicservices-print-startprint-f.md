@@ -16,7 +16,7 @@ function startPrint(job: PrintJobData): Promise<void>
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.PRINT
+**需要权限：** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -16,7 +16,7 @@ function getInstallationAllowedAppDistributionTypes(admin: Want): Array<AppDistr
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ENTERPRISE_SET_BUNDLE_INSTALL_POLICY
+**需要权限：** [ohos.permission.ENTERPRISE_SET_BUNDLE_INSTALL_POLICY](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_bundle_install_policy)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -75,7 +75,7 @@ function getInstallationAllowedAppDistributionTypes(admin: Want | null): Array<A
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ENTERPRISE_SET_BUNDLE_INSTALL_POLICY
+**需要权限：** [ohos.permission.ENTERPRISE_SET_BUNDLE_INSTALL_POLICY](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_bundle_install_policy)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

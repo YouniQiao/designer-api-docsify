@@ -24,7 +24,7 @@ function getCurrentGroup(): Promise<WifiP2pGroupInfo>
 
 **替代接口：** [getCurrentGroup](arkts-connectivity-wifimanager-getcurrentgroup-f.md)
 
-**需要权限：** ohos.permission.GET_WIFI_INFO and ohos.permission.LOCATION
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info) and [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-wifi-function getCurrentGroup(): Promise<WifiP2pGroupInfo>--><!--Device-wifi-function getCurrentGroup(): Promise<WifiP2pGroupInfo>-End-->
 
@@ -55,7 +55,7 @@ function getCurrentGroup(callback: AsyncCallback<WifiP2pGroupInfo>): void
 
 **替代接口：** [getCurrentGroup](arkts-connectivity-wifimanager-getcurrentgroup-f.md)
 
-**需要权限：** ohos.permission.GET_WIFI_INFO and ohos.permission.LOCATION
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info) and [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-wifi-function getCurrentGroup(callback: AsyncCallback<WifiP2pGroupInfo>): void--><!--Device-wifi-function getCurrentGroup(callback: AsyncCallback<WifiP2pGroupInfo>): void-End-->
 

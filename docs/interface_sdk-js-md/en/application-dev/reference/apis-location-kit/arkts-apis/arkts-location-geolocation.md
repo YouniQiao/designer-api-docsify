@@ -8,7 +8,7 @@ Provides interfaces for initiating location requests, ending the location servic
 
 **Substitutes:** [geoLocationManager](arkts-location-geolocationmanager.md)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-unnamed-declare namespace geolocation--><!--Device-unnamed-declare namespace geolocation-End-->
 

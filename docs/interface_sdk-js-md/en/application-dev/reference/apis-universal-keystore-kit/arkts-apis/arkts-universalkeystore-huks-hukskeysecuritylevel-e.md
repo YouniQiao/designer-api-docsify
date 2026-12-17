@@ -22,7 +22,7 @@ The key is generated and used in the secure environment.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_SE_KEY
+**Required permissions:** [ohos.permission.ACCESS_SE_KEY](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_se_key)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 

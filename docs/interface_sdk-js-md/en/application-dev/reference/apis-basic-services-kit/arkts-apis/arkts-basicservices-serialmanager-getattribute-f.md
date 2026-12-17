@@ -14,9 +14,9 @@ function getAttribute(portId: number): Readonly<SerialAttribute>
 
 Obtains the configuration parameters of a specified serial port. You need to call [open](arkts-basicservices-serialmanager-open-f.md) to open the serial port to obtain the configuration. Generally, this API is called to check the current communication parameter configuration and debug serial port communication issues after the device is initialized.
 
-**Prerequisites**  
-- You have called getPortList to obtain the port number.  
-- You have called requestSerialRight to request the access permission.  
+**Prerequisites** 
+- You have called getPortList to obtain the port number. 
+- You have called requestSerialRight to request the access permission. 
 - You have called open to open the serial port.
 
 **Since:** 19

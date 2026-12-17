@@ -24,7 +24,7 @@ function getProcessRunningInfos(): Promise<Array<ProcessRunningInfo>>
 
 **替代接口：** [getRunningProcessInformation](arkts-ability-appmanager-getrunningprocessinformation-f.md)
 
-**需要权限：** ohos.permission.GET_RUNNING_INFO
+**需要权限：** [ohos.permission.GET_RUNNING_INFO](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_running_info)
 
 <!--Device-appManager-function getProcessRunningInfos(): Promise<Array<ProcessRunningInfo>>--><!--Device-appManager-function getProcessRunningInfos(): Promise<Array<ProcessRunningInfo>>-End-->
 
@@ -68,7 +68,7 @@ function getProcessRunningInfos(callback: AsyncCallback<Array<ProcessRunningInfo
 
 **替代接口：** [getRunningProcessInformation](arkts-ability-appmanager-getrunningprocessinformation-f.md)
 
-**需要权限：** ohos.permission.GET_RUNNING_INFO
+**需要权限：** [ohos.permission.GET_RUNNING_INFO](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_running_info)
 
 <!--Device-appManager-function getProcessRunningInfos(callback: AsyncCallback<Array<ProcessRunningInfo>>): void--><!--Device-appManager-function getProcessRunningInfos(callback: AsyncCallback<Array<ProcessRunningInfo>>): void-End-->
 

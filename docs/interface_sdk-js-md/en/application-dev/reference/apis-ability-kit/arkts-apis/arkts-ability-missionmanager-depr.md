@@ -8,7 +8,7 @@ The missionManager module provides APIs to lock, unlock, and clear missions, and
 
 **Substitutes:** [missionManager/missionManager](arkts-ability-app-ability-missionmanager.md)
 
-**Required permissions:** ohos.permission.MANAGE_MISSIONS
+**Required permissions:** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-unnamed-declare namespace missionManager--><!--Device-unnamed-declare namespace missionManager-End-->
 

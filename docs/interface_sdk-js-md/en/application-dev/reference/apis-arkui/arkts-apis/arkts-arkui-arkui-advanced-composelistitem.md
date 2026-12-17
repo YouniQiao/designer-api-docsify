@@ -16,6 +16,12 @@ The **ComposeListItem** component is a container that presents a series of items
  > universal attributes and universal events may fail to take effect or behave as intended. For this reason, avoid
  > using universal attributes and events with the **ComposeListItem** component.
 
+## Modules to Import
+
+```TypeScript
+import { ComposeListItem, ContentItem, IconType, OperateButton, OperateCheck, OperateIcon, OperateItem } from '@kit.ArkUI';
+```
+
 ## Child Components
 
 Not supported
@@ -23,12 +29,6 @@ Not supported
 ## Events
 
 The [universal events](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md) are not supported.
-
-## Modules to Import
-
-```TypeScript
-import { ComposeListItem, ContentItem, IconType, OperateButton, OperateCheck, OperateIcon, OperateItem } from '@kit.ArkUI';
-```
 
 ## Summary
 

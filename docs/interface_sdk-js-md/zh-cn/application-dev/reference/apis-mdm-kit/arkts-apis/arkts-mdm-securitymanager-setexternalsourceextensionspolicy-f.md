@@ -16,17 +16,17 @@ function setExternalSourceExtensionsPolicy(admin: Want, policy: common.ManagedPo
 
 - DEFAULT：
 
-默认，表示无管控策略，用户可以通过“设置-隐私与安全-高级”中的“运行外部来源的扩展程序”开关来设置是否允许扩展程序运行。  
+默认，表示无管控策略，用户可以通过“设置-隐私与安全-高级”中的“运行外部来源的扩展程序”开关来设置是否允许扩展程序运行。 
 - DISALLOW：
 
-禁用。设置此策略后，禁止运行外部来源的扩展程序，运行中的扩展程序可继续运行，扩展程序关闭后无法启动运行。用户无法开启“设置-隐私和安全-高级”中的“运行外部来源的扩展程序”开关。  
+禁用。设置此策略后，禁止运行外部来源的扩展程序，运行中的扩展程序可继续运行，扩展程序关闭后无法启动运行。用户无法开启“设置-隐私和安全-高级”中的“运行外部来源的扩展程序”开关。 
 - FORCE_OPEN：
 
 强制开启。设置此策略后，允许运行外部来源的扩展程序，用户无法关闭“设置-隐私和安全-高级”中的“运行外部来源的扩展程序”开关。
 
 **起始版本：** 22
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_SECURITY
+**需要权限：** [ohos.permission.ENTERPRISE_MANAGE_SECURITY](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_security)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

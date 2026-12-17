@@ -20,7 +20,7 @@ Downloads a file. This API uses an asynchronous callback to return the result.
 
 **Substitutes:** [downloadFile](arkts-basicservices-request-downloadfile-f.md#downloadfile-1)(context: BaseContext, config: DownloadConfig, callback: AsyncCallback&lt;DownloadTask&gt;)
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Model restriction:** This API can be used only in the FA model.
 
@@ -71,7 +71,7 @@ Downloads a file. This API uses a promise to return the result.
 
 **Substitutes:** [downloadFile](arkts-basicservices-request-downloadfile-f.md#downloadfile-2)(context: BaseContext, config: DownloadConfig)
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Model restriction:** This API can be used only in the FA model.
 

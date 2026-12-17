@@ -26,11 +26,11 @@ alignContent?: FlexAlign
 
 取值包括：
 
-- Start：首端对齐。  
-- Center：居中对齐。  
-- End：尾端对齐。  
-- SpaceBetween：两端对齐，行与行之间间距相等。  
-- SpaceAround：每行两侧间距相等。  
+- Start：首端对齐。 
+- Center：居中对齐。 
+- End：尾端对齐。 
+- SpaceBetween：两端对齐，行与行之间间距相等。 
+- SpaceAround：每行两侧间距相等。 
 - SpaceEvenly：行与行之间及两端间距完全相等。
 
 **类型：** [FlexAlign](../arkts-apis/arkts-arkui-flexalign-e.md)
@@ -59,11 +59,11 @@ alignItems?: ItemAlign
 
 取值包括：
 
-- Auto：使用父容器的对齐方式。  
-- Start：首部对齐。  
-- Center：居中对齐。  
-- End：尾部对齐。  
-- Stretch：拉伸填充。  
+- Auto：使用父容器的对齐方式。 
+- Start：首部对齐。 
+- Center：居中对齐。 
+- End：尾部对齐。 
+- Stretch：拉伸填充。 
 - Baseline：基线对齐。
 
 **类型：** [ItemAlign](../arkts-apis/arkts-arkui-itemalign-e.md)
@@ -92,9 +92,9 @@ direction?: FlexDirection
 
 取值包括：
 
-- Row：主轴为水平方向，起点在左端。  
-- RowReverse：主轴为水平方向，起点在右端。  
-- Column：主轴为垂直方向，起点在上端。  
+- Row：主轴为水平方向，起点在左端。 
+- RowReverse：主轴为水平方向，起点在右端。 
+- Column：主轴为垂直方向，起点在上端。 
 - ColumnReverse：主轴为垂直方向，起点在下端。
 
 Row和RowReverse的起点位置受容器的direction属性影响。
@@ -125,11 +125,11 @@ justifyContent?: FlexAlign
 
 取值包括：
 
-- Start：首端对齐。  
-- Center：居中对齐。  
-- End：尾端对齐。  
-- SpaceBetween：两端对齐，子组件之间间距相等。  
-- SpaceAround：子组件两侧间距相等。  
+- Start：首端对齐。 
+- Center：居中对齐。 
+- End：尾端对齐。 
+- SpaceBetween：两端对齐，子组件之间间距相等。 
+- SpaceAround：子组件两侧间距相等。 
 - SpaceEvenly：子组件之间及两端间距完全相等。
 
 **说明：** 当justifyContent设置为SpaceBetween、SpaceAround、SpaceEvenly时，space参数不生效。
@@ -186,8 +186,8 @@ Flex容器是单行/列还是多行/列排列。设置后，子组件将在容�
 
 取值包括：
 
-- NoWrap：不换行，子组件总宽度超过容器宽度时被截断。  
-- Wrap：换行，第一行在上方。  
+- NoWrap：不换行，子组件总宽度超过容器宽度时被截断。 
+- Wrap：换行，第一行在上方。 
 - WrapReverse：换行，第一行在下方。
 
 **说明：** 

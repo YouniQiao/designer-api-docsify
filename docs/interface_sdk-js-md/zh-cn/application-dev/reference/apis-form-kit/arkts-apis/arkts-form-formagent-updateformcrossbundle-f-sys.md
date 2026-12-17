@@ -16,7 +16,7 @@ function updateFormCrossBundle(formId: string, formBindingData: formBindingData.
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.UPDATE_FORM_CROSS_BUNDLE
+**需要权限：** [ohos.permission.UPDATE_FORM_CROSS_BUNDLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_form_cross_bundle)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

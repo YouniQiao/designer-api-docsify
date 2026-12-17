@@ -30,7 +30,7 @@ constructor()
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.ACCESS_CLOUD_DISK_INFO
+**需要权限：** [ohos.permission.ACCESS_CLOUD_DISK_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_cloud_disk_info)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -76,7 +76,7 @@ dehydrateFile(filePath: string): Promise<void>
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.ACCESS_CLOUD_DISK_INFO
+**需要权限：** [ohos.permission.ACCESS_CLOUD_DISK_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_cloud_disk_info)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -149,7 +149,7 @@ hydratePlaceholder(filePath: string, callbackType: CallbackType, priority: Hydra
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.ACCESS_CLOUD_DISK_INFO
+**需要权限：** [ohos.permission.ACCESS_CLOUD_DISK_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_cloud_disk_info)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -231,7 +231,7 @@ offHydrateProgress(callback?: Callback<HydrateProgress>): void
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.ACCESS_CLOUD_DISK_INFO
+**需要权限：** [ohos.permission.ACCESS_CLOUD_DISK_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_cloud_disk_info)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -295,7 +295,7 @@ onHydrateProgress(callback: Callback<HydrateProgress>): void
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.ACCESS_CLOUD_DISK_INFO
+**需要权限：** [ohos.permission.ACCESS_CLOUD_DISK_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_cloud_disk_info)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

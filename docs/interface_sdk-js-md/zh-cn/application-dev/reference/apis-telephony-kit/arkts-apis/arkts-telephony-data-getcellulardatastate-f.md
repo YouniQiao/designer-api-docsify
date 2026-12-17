@@ -17,7 +17,7 @@ function getCellularDataState(callback: AsyncCallback<DataConnectState>): void
 **起始版本：** 7
 
 **需要权限：** 
-- API版本22+：ohos.permission.GET_NETWORK_INFO
+- API版本22+：[ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 - API版本7-21：N/A
 
 <!--Device-data-function getCellularDataState(callback: AsyncCallback<DataConnectState>): void--><!--Device-data-function getCellularDataState(callback: AsyncCallback<DataConnectState>): void-End-->
@@ -63,7 +63,7 @@ function getCellularDataState(): Promise<DataConnectState>
 **起始版本：** 7
 
 **需要权限：** 
-- API版本22+：ohos.permission.GET_NETWORK_INFO
+- API版本22+：[ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 - API版本7-21：N/A
 
 <!--Device-data-function getCellularDataState(): Promise<DataConnectState>--><!--Device-data-function getCellularDataState(): Promise<DataConnectState>-End-->

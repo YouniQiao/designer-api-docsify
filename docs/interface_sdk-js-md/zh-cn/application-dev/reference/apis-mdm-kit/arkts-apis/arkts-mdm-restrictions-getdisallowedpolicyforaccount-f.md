@@ -20,7 +20,7 @@ function getDisallowedPolicyForAccount(admin: Want | null, feature: string, acco
 
 **替代接口：** [getDisallowedPolicyForAccount](#getdisallowedpolicyforaccount-3)(admin: Want | null, feature: FeatureForAccount, accountId: number)
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS
+**需要权限：** [ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_restrictions)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -83,7 +83,7 @@ function getDisallowedPolicyForAccount(feature: FeatureForAccount, accountId: nu
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS
+**需要权限：** [ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_restrictions)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -127,7 +127,7 @@ function getDisallowedPolicyForAccount(admin: Want | null, feature: FeatureForAc
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS
+**需要权限：** [ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_restrictions)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

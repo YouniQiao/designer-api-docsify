@@ -68,6 +68,12 @@ Callback invoked upon failure.
 
 **Type:** (errMsg: string) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| errMsg | string | Yes |  |
+
 **Since:** 6
 
 **Model restriction:** This API can be used in both the stage model and FA model.
@@ -87,6 +93,13 @@ success?: (tapIndex: number, errMsg: string) => void
 Callback invoked when an action menu item is selected successfully.
 
 **Type:** (tapIndex: number, errMsg: string) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| tapIndex | number | Yes |  |
+| errMsg | string | Yes |  |
 
 **Since:** 6
 

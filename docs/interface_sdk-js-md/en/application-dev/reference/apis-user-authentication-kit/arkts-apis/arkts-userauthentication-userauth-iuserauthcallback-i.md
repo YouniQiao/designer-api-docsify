@@ -30,11 +30,19 @@ onAcquireInfo?: (module: number, acquire: number, extraInfo: any) => void
 
 Called to acquire authentication tip information. This API is optional.
 
-- **module**: ID of the module that sends the tip information.  
-- **acquire**: Authentication tip information.  
+- **module**: ID of the module that sends the tip information. 
+- **acquire**: Authentication tip information. 
 - **extraInfo**: Reserved field.
 
 **Type:** (module: number, acquire: number, extraInfo: any) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| module | number | Yes |  |
+| acquire | number | Yes |  |
+| extraInfo | any | Yes |  |
 
 **Since:** 8
 
@@ -84,11 +92,18 @@ onResult: (result: number, extraInfo: AuthResult) => void
 
 Called to return the authentication result.
 
-- **result**: Authentication result. For details, see [ResultCode](arkts-userauthentication-userauth-resultcode-e.md).  
-- **extraInfo**: Extended information, which varies depending on the authentication result. If the authentication  
+- **result**: Authentication result. For details, see [ResultCode](arkts-userauthentication-userauth-resultcode-e.md). 
+- **extraInfo**: Extended information, which varies depending on the authentication result. If the authentication 
 is successful, the user authentication token will be returned in **extraInfo**. If the authentication fails, the remaining number of authentication times will be returned in **extraInfo**. If the authentication executor is locked, the freeze time will be returned in **extraInfo**.
 
 **Type:** (result: number, extraInfo: AuthResult) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| result | number | Yes |  |
+| extraInfo | [AuthResult](arkts-userauthentication-userauth-authresult-i.md) | Yes |  |
 
 **Since:** 8
 

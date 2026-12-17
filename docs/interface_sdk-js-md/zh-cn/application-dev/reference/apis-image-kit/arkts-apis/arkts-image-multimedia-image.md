@@ -8,20 +8,20 @@
 
 - [ImagePacker](arkts-image-image-imagepacker-i.md)类，提供将图片编码为压缩后的数据流或文件的能力。编码前需获取图片的ImageSource、PixelMap或Picture作为输入。[支持编码的图片格式](arkts-image-image-imagepacker-i.md#supportedformats)包括jpeg、webp、png、heic<sup>12+</sup>、gif<sup>18+</sup>。
 
-- [PixelMap](arkts-image-image-pixelmap-i.md)类，位图对象，包含像素数据以及[图片信息](arkts-image-image-imageinfo-i.md)。可用于读取或写入像素数据，进行裁剪、缩放、平移、旋转、镜像等操作，并可直接传  
+- [PixelMap](arkts-image-image-pixelmap-i.md)类，位图对象，包含像素数据以及[图片信息](arkts-image-image-imageinfo-i.md)。可用于读取或写入像素数据，进行裁剪、缩放、平移、旋转、镜像等操作，并可直接传 
 给[Image组件](../../apis-arkui/arkts-components/arkts-arkui-image-comp.md)用于显示。还提供了获取和设置图片色域、HDR元数据的方法。
 
-- [Picture](arkts-image-image-picture-i.md)类，多图对象，由主图、辅助图和元数据组成。其中，主图包含了主要图像信息；辅助图用于存储与主图相关的附加信息；元数据用于存储与图片相关的其他信息。Picture提供获取主图  
+- [Picture](arkts-image-image-picture-i.md)类，多图对象，由主图、辅助图和元数据组成。其中，主图包含了主要图像信息；辅助图用于存储与主图相关的附加信息；元数据用于存储与图片相关的其他信息。Picture提供获取主图 
 、合成HDR图、获取辅助图、设置辅助图、获取元数据、设置元数据等方法。
 
 - [AuxiliaryPicture](arkts-image-image-auxiliarypicture-i.md)类，辅助图一般用于辅助主图进行特殊信息的展示，使图像包含更丰富的信息。目前支持的辅助图的类型可参考[AuxiliaryPictureType](arkts-image-image-auxiliarypicturetype-e.md)。
 
-- [Metadata](arkts-image-image-metadata-i.md)类，以Key-Value的形式存储图像的元数据。目前支持的元数据类型可参考[MetadataType](arkts-image-image-metadatatype-e.md)，包含  
+- [Metadata](arkts-image-image-metadata-i.md)类，以Key-Value的形式存储图像的元数据。目前支持的元数据类型可参考[MetadataType](arkts-image-image-metadatatype-e.md)，包含 
 Exif元数据、水印裁剪图元数据和HEIF序列图像元数据。Exif元数据的Key可参考[PropertyKey](arkts-image-image-propertykey-e.md)；水印裁剪图元数据的Key可参考[FragmentMapPropertyKey](arkts-image-image-fragmentmappropertykey-e.md)；HEIF序列图像元数据的Key可参考[HeifsPropertyKey](arkts-image-image-heifspropertykey-e.md)。
 
 - [ExifMetadata](arkts-image-image-exifmetadata-c.md)类，以Key-Value的形式存储图像的Exif元数据。Exif元数据的Key可参考[PropertyKey](arkts-image-image-propertykey-e.md)。
 
-- [MakerNoteHuaweiMetadata](arkts-image-image-makernotehuaweimetadata-c.md)类，以Key-Value的形式存储图像Huawei相机定义的照片元数据。Huawei相机定义的照片元数据的  
+- [MakerNoteHuaweiMetadata](arkts-image-image-makernotehuaweimetadata-c.md)类，以Key-Value的形式存储图像Huawei相机定义的照片元数据。Huawei相机定义的照片元数据的 
 Key可参考[PropertyKey](arkts-image-image-propertykey-e.md)。
 
 - [HeifsMetadata](arkts-image-image-heifsmetadata-c.md)类，以Key-Value的形式存储图像的HEIF序列图像元数据。HEIF序列图像元数据的Key可参考[HeifsPropertyKey](arkts-image-image-heifspropertykey-e.md)。
@@ -42,7 +42,7 @@ Key可参考[PropertyKey](arkts-image-image-propertykey-e.md)。
 
 - [ImageCreator](arkts-image-image-imagecreator-i.md)类，作为图片的生产者，用于将图片写入到Surface中。
 
-- [Image](arkts-image-image-image-i.md)类，供ImageReceiver和ImageCreator使用，用于传输图片对象，其实际内容由生产者决定。如相机预览流提供的Image对象存储了YUV数据、相机拍照提供的  
+- [Image](arkts-image-image-image-i.md)类，供ImageReceiver和ImageCreator使用，用于传输图片对象，其实际内容由生产者决定。如相机预览流提供的Image对象存储了YUV数据、相机拍照提供的 
 Image对象存储了JPEG文件。
 
 **起始版本：** 6
@@ -69,14 +69,14 @@ import { image } from '@kit.ImageKit';
 | [createImageCreator](arkts-image-image-createimagecreator-f.md#createimagecreator-2) | 通过图片大小、图片格式、容量创建ImageCreator实例。 |
 | [createImagePacker](arkts-image-image-createimagepacker-f.md#createimagepacker-1) | 创建ImagePacker实例。 |
 | [createImageReceiver](arkts-image-image-createimagereceiver-f.md#createimagereceiver-2) | 通过图片大小、图片格式、容量创建ImageReceiver实例。ImageReceiver作为图片的接收方、消费者，它的参数属性实际上不会对接收到的图片产生影响。图片属性的配置应在发送方、生产者进行，如相机预览流[createPreviewOutput](../../apis-camera-kit/arkts-apis/arkts-camera-camera-cameramanager-i.md#createpreviewoutput-1)。 |
-| [createImageReceiver](arkts-image-image-createimagereceiver-f.md#createimagereceiver-4) | 通过ImageReceiverOptions创建ImageReceiver实例。ImageReceiver作为图片的接收方、消费者，其参数属性实际上不会对接收到的图片产生影响。图片属性的配置应在发送方、生产者进行，如相机预览流[createPreviewOutput](../../apis-camera-kit/arkts-apis/arkts-camera-camera-cameramanager-i.md#createpreviewoutput-1)。 |
+| [createImageReceiver](arkts-image-image-createimagereceiver-f.md#createimagereceiver-3) | 通过ImageReceiverOptions创建ImageReceiver实例。ImageReceiver作为图片的接收方、消费者，其参数属性实际上不会对接收到的图片产生影响。图片属性的配置应在发送方、生产者进行，如相机预览流[createPreviewOutput](../../apis-camera-kit/arkts-apis/arkts-camera-camera-cameramanager-i.md#createpreviewoutput-1)。 |
 | [createImageSource](arkts-image-image-createimagesource-f.md#createimagesource-1) | 通过传入的uri创建ImageSource实例。 |
-| [createImageSource](arkts-image-image-createimagesource-f.md#createimagesource-3) | 通过传入的uri创建ImageSource实例。 |
-| [createImageSource](arkts-image-image-createimagesource-f.md#createimagesource-5) | 通过传入文件描述符来创建ImageSource实例。 |
-| [createImageSource](arkts-image-image-createimagesource-f.md#createimagesource-7) | 通过传入文件描述符来创建ImageSource实例。 |
-| [createImageSource](arkts-image-image-createimagesource-f.md#createimagesource-9) | 通过缓冲区创建ImageSource实例。buf数据是未解码的数据，不可以传入类似于RBGA，YUV的像素buffer数据，如果想通过像素buffer数据创建pixelMap，可以调用[image.createPixelMapSync](arkts-image-image-createpixelmapsync-f.md)这一类接口。 |
-| [createImageSource](arkts-image-image-createimagesource-f.md#createimagesource-11) | 通过缓冲区创建ImageSource实例。buf数据是未解码的数据，不可以传入类似于RBGA，YUV的像素buffer数据，如果想通过像素buffer数据创建pixelMap，可以调用[image.createPixelMapSync](arkts-image-image-createpixelmapsync-f.md)这一类接口。 |
-| [createImageSource](arkts-image-image-createimagesource-f.md#createimagesource-13) | 通过图像资源文件的RawFileDescriptor创建ImageSource实例。 |
+| [createImageSource](arkts-image-image-createimagesource-f.md#createimagesource-2) | 通过传入的uri创建ImageSource实例。 |
+| [createImageSource](arkts-image-image-createimagesource-f.md#createimagesource-3) | 通过传入文件描述符来创建ImageSource实例。 |
+| [createImageSource](arkts-image-image-createimagesource-f.md#createimagesource-4) | 通过传入文件描述符来创建ImageSource实例。 |
+| [createImageSource](arkts-image-image-createimagesource-f.md#createimagesource-5) | 通过缓冲区创建ImageSource实例。buf数据是未解码的数据，不可以传入类似于RBGA，YUV的像素buffer数据，如果想通过像素buffer数据创建pixelMap，可以调用[image.createPixelMapSync](arkts-image-image-createpixelmapsync-f.md)这一类接口。 |
+| [createImageSource](arkts-image-image-createimagesource-f.md#createimagesource-6) | 通过缓冲区创建ImageSource实例。buf数据是未解码的数据，不可以传入类似于RBGA，YUV的像素buffer数据，如果想通过像素buffer数据创建pixelMap，可以调用[image.createPixelMapSync](arkts-image-image-createpixelmapsync-f.md)这一类接口。 |
+| [createImageSource](arkts-image-image-createimagesource-f.md#createimagesource-7) | 通过图像资源文件的RawFileDescriptor创建ImageSource实例。 |
 | [CreateIncrementalSource](arkts-image-image-createincrementalsource-f.md#createincrementalsource-1) | 通过缓冲区以增量的方式创建ImageSource实例，IncrementalSource不支持读写Exif信息。 |
 | [CreateIncrementalSource](arkts-image-image-createincrementalsource-f.md#createincrementalsource-2) | 通过缓冲区以增量的方式创建ImageSource实例，IncrementalSource不支持读写Exif信息。 |
 | [createPicture](arkts-image-image-createpicture-f.md#createpicture-1) | 通过主图的PixelMap创建一个Picture对象。 |

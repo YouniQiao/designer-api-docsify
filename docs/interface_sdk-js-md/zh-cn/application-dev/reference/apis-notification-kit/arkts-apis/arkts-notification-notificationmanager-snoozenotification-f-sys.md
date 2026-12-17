@@ -18,7 +18,7 @@ function snoozeNotification(hashCode: string, delayTime: number): Promise<void>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -12,7 +12,6 @@ import { dialogRequest } from '@kit.AbilityKit';
 function getRequestInfo(want: Want): RequestInfo
 ```
 
-
 > **NOTE:** 
 > 
 > This API can be used by a ServiceExtensionAbility. If the ServiceExtensionAbility implements modal dialog boxes,
@@ -43,7 +42,7 @@ Obtains the request information from Want.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 **Examples**
 

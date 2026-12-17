@@ -17,9 +17,9 @@ function disableAdmin(admin: Want, userId?: number): Promise<void>
 **起始版本：** 12
 
 **需要权限：** 
-- API版本23+：ohos.permission.MANAGE_ENTERPRISE_DEVICE_ADMIN or ohos.permission.START_PROVISIONING_MESSAGE or ohos.permission.ENTERPRISE_DEACTIVATE_DEVICE_ADMIN
-- API版本20-22：ohos.permission.MANAGE_ENTERPRISE_DEVICE_ADMIN or ohos.permission.START_PROVISIONING_MESSAGE
-- API版本12-19：ohos.permission.MANAGE_ENTERPRISE_DEVICE_ADMIN
+- API版本23+：ohos.permission.MANAGE_ENTERPRISE_DEVICE_ADMIN(仅面向系统应用开放) or [ohos.permission.START_PROVISIONING_MESSAGE](../../../security/AccessToken/restricted-permissions.md#ohospermissionstart_provisioning_message) or [ohos.permission.ENTERPRISE_DEACTIVATE_DEVICE_ADMIN](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_deactivate_device_admin)
+- API版本20-22：ohos.permission.MANAGE_ENTERPRISE_DEVICE_ADMIN(仅面向系统应用开放) or [ohos.permission.START_PROVISIONING_MESSAGE](../../../security/AccessToken/restricted-permissions.md#ohospermissionstart_provisioning_message)
+- API版本12-19：ohos.permission.MANAGE_ENTERPRISE_DEVICE_ADMIN(仅面向系统应用开放)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

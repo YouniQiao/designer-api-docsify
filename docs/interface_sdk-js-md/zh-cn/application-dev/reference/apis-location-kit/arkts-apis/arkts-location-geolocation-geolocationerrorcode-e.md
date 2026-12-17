@@ -10,7 +10,7 @@ export enum GeoLocationErrorCode
 
 **废弃版本：** 9
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-export enum GeoLocationErrorCode--><!--Device-geolocation-export enum GeoLocationErrorCode-End-->
 
@@ -28,7 +28,7 @@ GEOCODE_ERROR
 
 **废弃版本：** 9
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoLocationErrorCode-GEOCODE_ERROR--><!--Device-GeoLocationErrorCode-GEOCODE_ERROR-End-->
 
@@ -46,7 +46,7 @@ INPUT_PARAMS_ERROR
 
 **废弃版本：** 9
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoLocationErrorCode-INPUT_PARAMS_ERROR--><!--Device-GeoLocationErrorCode-INPUT_PARAMS_ERROR-End-->
 
@@ -64,7 +64,7 @@ LAST_KNOWN_LOCATION_ERROR
 
 **废弃版本：** 9
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoLocationErrorCode-LAST_KNOWN_LOCATION_ERROR--><!--Device-GeoLocationErrorCode-LAST_KNOWN_LOCATION_ERROR-End-->
 
@@ -82,7 +82,7 @@ LOCATION_REQUEST_TIMEOUT_ERROR
 
 **废弃版本：** 9
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoLocationErrorCode-LOCATION_REQUEST_TIMEOUT_ERROR--><!--Device-GeoLocationErrorCode-LOCATION_REQUEST_TIMEOUT_ERROR-End-->
 
@@ -100,7 +100,7 @@ LOCATION_SWITCH_ERROR
 
 **废弃版本：** 9
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoLocationErrorCode-LOCATION_SWITCH_ERROR--><!--Device-GeoLocationErrorCode-LOCATION_SWITCH_ERROR-End-->
 
@@ -118,7 +118,7 @@ LOCATOR_ERROR
 
 **废弃版本：** 9
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoLocationErrorCode-LOCATOR_ERROR--><!--Device-GeoLocationErrorCode-LOCATOR_ERROR-End-->
 
@@ -136,7 +136,7 @@ REVERSE_GEOCODE_ERROR
 
 **废弃版本：** 9
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoLocationErrorCode-REVERSE_GEOCODE_ERROR--><!--Device-GeoLocationErrorCode-REVERSE_GEOCODE_ERROR-End-->
 

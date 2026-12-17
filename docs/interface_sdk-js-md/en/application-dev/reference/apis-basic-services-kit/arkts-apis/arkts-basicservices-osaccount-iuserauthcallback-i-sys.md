@@ -30,6 +30,14 @@ Called to acquire identity authentication information.
 
 **Type:** (module: number, acquire: number, extraInfo: Uint8Array) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| module | number | Yes |  |
+| acquire | number | Yes |  |
+| extraInfo | Uint8Array | Yes |  |
+
 **Since:** 8
 
 <!--Device-IUserAuthCallback-onAcquireInfo?: (module: int, acquire: int, extraInfo: Uint8Array) => void--><!--Device-IUserAuthCallback-onAcquireInfo?: (module: int, acquire: int, extraInfo: Uint8Array) => void-End-->
@@ -66,6 +74,13 @@ onResult: (result: number, extraInfo: AuthResult) => void
 Called to return the result code and authentication result.
 
 **Type:** (result: number, extraInfo: AuthResult) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| result | number | Yes |  |
+| extraInfo | [AuthResult](arkts-basicservices-appaccount-authresult-i.md) | Yes |  |
 
 **Since:** 8
 

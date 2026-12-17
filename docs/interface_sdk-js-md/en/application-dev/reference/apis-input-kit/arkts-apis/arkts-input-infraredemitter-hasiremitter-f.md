@@ -16,7 +16,7 @@ Checks whether the device has an infrared emitter. This API uses a promise to re
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.MANAGE_INPUT_INFRARED_EMITTER
+**Required permissions:** [ohos.permission.MANAGE_INPUT_INFRARED_EMITTER](../../../security/AccessToken/permissions-for-all.md#ohospermissionmanage_input_infrared_emitter)
 
 <!--Device-infraredEmitter-function hasIrEmitter(): Promise<boolean>--><!--Device-infraredEmitter-function hasIrEmitter(): Promise<boolean>-End-->
 

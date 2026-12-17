@@ -16,7 +16,7 @@ function onCheckTrigger(callback: Callback<CheckTriggerInfo>): void
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.CLOUDFILE_SYNC_MANAGER
+**Required permissions:** [ohos.permission.CLOUDFILE_SYNC_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncloudfile_sync_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 

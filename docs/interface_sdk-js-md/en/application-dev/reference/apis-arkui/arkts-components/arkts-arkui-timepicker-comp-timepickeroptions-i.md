@@ -24,17 +24,17 @@ string: a string in time format, for example, '2025-02-20 08:00:00' or '2025-02-
 
 **Method 3**: new Date(year: number, monthIndex: number, date?: number, hours?: number, minutes?: number, seconds?: number, ms?: number)
 
-- **year** (mandatory): number. Year, for example, **2025**.  
-- **monthIndex** (mandatory): number. Month index (value range: 0 to 11), where 0 indicates January and 11 indicates  
-December. For example, 0 indicates January and 2 indicates March. A value out of range causes a date calculation error.  
-- **date** (optional): number. Date, for example, **10** (if **hours** is set, **date** cannot be omitted).  
-- **hours** (optional): number. Hour (value range: [0, 23]). A value out of range causes a date calculation error.  
-For example, 15 (if minutes is set, hours cannot be omitted). Unit: hour.  
-- **minutes** (optional): number. Minute (value range: [0, 59]). A value out of range causes a date calculation  
-error. For example, 20 (if seconds is set, minutes cannot be omitted). Unit: minute.  
-- **seconds** (optional): number. Second (value range: [0, 59]). A value out of range causes a date calculation  
-error. For example, 20 (if ms is set, seconds cannot be omitted). Unit: second.  
-- **ms** (optional): number. Millisecond (value range: [0, 999]). A value out of range causes a date calculation  
+- **year** (mandatory): number. Year, for example, **2025**. 
+- **monthIndex** (mandatory): number. Month index (value range: 0 to 11), where 0 indicates January and 11 indicates 
+December. For example, 0 indicates January and 2 indicates March. A value out of range causes a date calculation error. 
+- **date** (optional): number. Date, for example, **10** (if **hours** is set, **date** cannot be omitted). 
+- **hours** (optional): number. Hour (value range: [0, 23]). A value out of range causes a date calculation error. 
+For example, 15 (if minutes is set, hours cannot be omitted). Unit: hour. 
+- **minutes** (optional): number. Minute (value range: [0, 59]). A value out of range causes a date calculation 
+error. For example, 20 (if seconds is set, minutes cannot be omitted). Unit: minute. 
+- **seconds** (optional): number. Second (value range: [0, 59]). A value out of range causes a date calculation 
+error. For example, 20 (if ms is set, seconds cannot be omitted). Unit: second. 
+- **ms** (optional): number. Millisecond (value range: [0, 999]). A value out of range causes a date calculation 
 error. For example, 10. Unit: ms (millisecond).
 
 > **NOTE:** 

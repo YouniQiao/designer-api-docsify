@@ -39,8 +39,8 @@ import { notificationManager } from '@kit.NotificationKit';
 
 | 名称 | 说明 |
 | --- | --- |
-| [addSlot](arkts-notification-notificationmanager-addslot-f.md#addslot-3) | 创建指定类型的[通知渠道](../../../notification/notification-glossary.md#notification-slot通知渠道)。使用callback异步回调。 |
-| [addSlot](arkts-notification-notificationmanager-addslot-f.md#addslot-4) | 创建指定类型的[通知渠道](../../../notification/notification-glossary.md#notification-slot通知渠道)。使用Promise异步回调。 |
+| [addSlot](arkts-notification-notificationmanager-addslot-f.md#addslot-1) | 创建指定类型的[通知渠道](../../../notification/notification-glossary.md#notification-slot通知渠道)。使用callback异步回调。 |
+| [addSlot](arkts-notification-notificationmanager-addslot-f.md#addslot-2) | 创建指定类型的[通知渠道](../../../notification/notification-glossary.md#notification-slot通知渠道)。使用Promise异步回调。 |
 | [cancel](arkts-notification-notificationmanager-cancel-f.md#cancel-1) | 根据指定的通知ID取消已发布的通知。使用callback异步回调。 |
 | [cancel](arkts-notification-notificationmanager-cancel-f.md#cancel-2) | 根据通知ID和标签label取消已发布的通知。使用callback异步回调。 |
 | [cancel](arkts-notification-notificationmanager-cancel-f.md#cancel-3) | 根据通知ID和标签label取消已发布的通知。使用Promise异步回调。 |
@@ -56,12 +56,12 @@ import { notificationManager } from '@kit.NotificationKit';
 | [getNotificationParameters](arkts-notification-notificationmanager-getnotificationparameters-f.md#getnotificationparameters-1) | 获取通知[NotificationRequest](arkts-notification-notificationrequest-i.md)中wantAgent字段的部分信息。使用Promise异步回调。 |
 | [getNotificationSetting](arkts-notification-notificationmanager-getnotificationsetting-f.md#getnotificationsetting-1) | 获取应用的[通知设置](../../../notification/notification-glossary.md#notification-setting通知设置)，包括锁屏通知、横幅通知、桌面角标、振动、铃声等开关状态。使用Promise异步回调。 |
 | [getSlot](arkts-notification-notificationmanager-getslot-f.md#getslot-1) | 获取指定类型的[通知渠道](../../../notification/notification-glossary.md#notification-slot通知渠道)。使用callback异步回调。 |
-| [getSlot](arkts-notification-notificationmanager-getslot-f.md#getslot-3) | 获取指定类型的[通知渠道](../../../notification/notification-glossary.md#notification-slot通知渠道)。使用Promise异步回调。 |
+| [getSlot](arkts-notification-notificationmanager-getslot-f.md#getslot-2) | 获取指定类型的[通知渠道](../../../notification/notification-glossary.md#notification-slot通知渠道)。使用Promise异步回调。 |
 | [getSlots](arkts-notification-notificationmanager-getslots-f.md#getslots-1) | 获取当前应用的所有[通知渠道](../../../notification/notification-glossary.md#notification-slot通知渠道)。使用callback异步回调。 |
 | [getSlots](arkts-notification-notificationmanager-getslots-f.md#getslots-2) | 获取当前应用的所有[通知渠道](../../../notification/notification-glossary.md#notification-slot通知渠道)。使用Promise异步回调。 |
 | [isGeofenceEnabled](arkts-notification-notificationmanager-isgeofenceenabled-f.md#isgeofenceenabled-1) | 检查[地理围栏](../../../notification/notification-glossary.md#geofence地理围栏)功能是否已启用。使用Promise异步回调。 |
-| [isNotificationEnabled](arkts-notification-notificationmanager-isnotificationenabled-f.md#isnotificationenabled-3) | 查询当前应用[通知授权](../../../notification/notification-glossary.md#notification-authorization通知授权)状态。使用callback异步回调。 |
-| [isNotificationEnabled](arkts-notification-notificationmanager-isnotificationenabled-f.md#isnotificationenabled-4) | 查询当前应用[通知授权](../../../notification/notification-glossary.md#notification-authorization通知授权)状态。使用Promise异步回调。 |
+| [isNotificationEnabled](arkts-notification-notificationmanager-isnotificationenabled-f.md#isnotificationenabled-1) | 查询当前应用[通知授权](../../../notification/notification-glossary.md#notification-authorization通知授权)状态。使用callback异步回调。 |
+| [isNotificationEnabled](arkts-notification-notificationmanager-isnotificationenabled-f.md#isnotificationenabled-2) | 查询当前应用[通知授权](../../../notification/notification-glossary.md#notification-authorization通知授权)状态。使用Promise异步回调。 |
 | [isNotificationEnabledSync](arkts-notification-notificationmanager-isnotificationenabledsync-f.md#isnotificationenabledsync-1) | 同步查询当前应用[通知授权](../../../notification/notification-glossary.md#notification-authorization通知授权)状态。 |
 | [isSupportTemplate](arkts-notification-notificationmanager-issupporttemplate-f.md#issupporttemplate-1) | 在使用[NotificationTemplate](arkts-notification-notificationtemplate-i.md)发布通知前，可以通过该接口查询是否支持对应的通知模板。使用callback异步回调。 |
 | [isSupportTemplate](arkts-notification-notificationmanager-issupporttemplate-f.md#issupporttemplate-2) | 在使用[NotificationTemplate](arkts-notification-notificationtemplate-i.md)发布通知前，可以通过该接口查询是否支持对应的通知模板。使用Promise异步回调。 |
@@ -93,7 +93,7 @@ import { notificationManager } from '@kit.NotificationKit';
 | [addSlot](arkts-notification-notificationmanager-addslot-f-sys.md#addslot-2) | 创建[通知渠道](../../../notification/notification-glossary.md#notification-slot通知渠道)。使用Promise异步回调。 |
 | [addSlots](arkts-notification-notificationmanager-addslots-f-sys.md#addslots-1) | 创建多个[通知渠道](../../../notification/notification-glossary.md#notification-slot通知渠道)。使用callback异步回调。 |
 | [addSlots](arkts-notification-notificationmanager-addslots-f-sys.md#addslots-2) | 创建多个[通知渠道](../../../notification/notification-glossary.md#notification-slot通知渠道)。使用Promise异步回调。 |
-| [cancel](arkts-notification-notificationmanager-cancel-f-sys.md#cancel-4) | 代理取消当前用户其他应用的通知。使用Promise异步回调。 |
+| [cancel](arkts-notification-notificationmanager-cancel-f-sys.md#cancel-1) | 代理取消当前用户其他应用的通知。使用Promise异步回调。 |
 | [cancelAsBundle](arkts-notification-notificationmanager-cancelasbundle-f-sys.md#cancelasbundle-1) | 取消代理通知。使用callback异步回调。 |
 | [cancelAsBundle](arkts-notification-notificationmanager-cancelasbundle-f-sys.md#cancelasbundle-2) | 取消代理通知。使用Promise异步回调。 |
 | [cancelAsBundle](arkts-notification-notificationmanager-cancelasbundle-f-sys.md#cancelasbundle-3) | 取消代理通知。使用Promise异步回调。 |
@@ -103,7 +103,7 @@ import { notificationManager } from '@kit.NotificationKit';
 | [displayBadge](arkts-notification-notificationmanager-displaybadge-f-sys.md#displaybadge-2) | 设定指定应用的角标使能状态。使用Promise异步回调。 |
 | [getActiveNotification](arkts-notification-notificationmanager-getactivenotification-f-sys.md#getactivenotification-1) | 根据**hashCode**获取活跃的通知。使用Promise异步回调。 |
 | [getActiveNotificationByFilter](arkts-notification-notificationmanager-getactivenotificationbyfilter-f-sys.md#getactivenotificationbyfilter-1) | 获取满足条件的[普通实况通知](../../../notification/notification-glossary.md#normal-live-view普通实况通知)信息。使用callback异步回调。 |
-| [getActiveNotificationByFilter](arkts-notification-notificationmanager-getactivenotificationbyfilter-f-sys.md#getactivenotificationbyfilter-3) | 获取满足条件的[普通实况通知](../../../notification/notification-glossary.md#normal-live-view普通实况通知)信息。使用Promise异步回调。 |
+| [getActiveNotificationByFilter](arkts-notification-notificationmanager-getactivenotificationbyfilter-f-sys.md#getactivenotificationbyfilter-2) | 获取满足条件的[普通实况通知](../../../notification/notification-glossary.md#normal-live-view普通实况通知)信息。使用Promise异步回调。 |
 | [getAllActiveNotifications](arkts-notification-notificationmanager-getallactivenotifications-f-sys.md#getallactivenotifications-1) | 获取当前未删除的所有通知。使用callback异步回调。 |
 | [getAllActiveNotifications](arkts-notification-notificationmanager-getallactivenotifications-f-sys.md#getallactivenotifications-2) | 获取当前未删除的所有通知。使用Promise异步回调。 |
 | [getAllNotificationEnabledBundles](arkts-notification-notificationmanager-getallnotificationenabledbundles-f-sys.md#getallnotificationenabledbundles-1) | 获取允许通知的应用列表。使用Promise异步回调。 |
@@ -133,13 +133,13 @@ import { notificationManager } from '@kit.NotificationKit';
 | [getSlotsByBundle](arkts-notification-notificationmanager-getslotsbybundle-f-sys.md#getslotsbybundle-2) | 获取指定应用的所有[通知渠道](../../../notification/notification-glossary.md#notification-slot通知渠道)。使用Promise异步回调。 |
 | [isBadgeDisplayed](arkts-notification-notificationmanager-isbadgedisplayed-f-sys.md#isbadgedisplayed-1) | 获取指定应用的角标使能状态。使用callback异步回调。 |
 | [isBadgeDisplayed](arkts-notification-notificationmanager-isbadgedisplayed-f-sys.md#isbadgedisplayed-2) | 获取指定应用的角标使能状态。使用Promise异步回调。 |
-| [isDistributedEnabled](arkts-notification-notificationmanager-isdistributedenabled-f-sys.md#isdistributedenabled-3) | 查询设备是否支持[跨设备协同](../../../notification/notification-glossary.md#cross-device-collaboration跨设备协同)通知。使用Promise异步回调。 |
+| [isDistributedEnabled](arkts-notification-notificationmanager-isdistributedenabled-f-sys.md#isdistributedenabled-1) | 查询设备是否支持[跨设备协同](../../../notification/notification-glossary.md#cross-device-collaboration跨设备协同)通知。使用Promise异步回调。 |
 | [isDistributedEnabledByBundle](arkts-notification-notificationmanager-isdistributedenabledbybundle-f-sys.md#isdistributedenabledbybundle-3) | 获取指定应用是否支持[跨设备协同](../../../notification/notification-glossary.md#cross-device-collaboration跨设备协同)。使用Promise异步回调。 |
 | [isDistributedEnabledBySlot](arkts-notification-notificationmanager-isdistributedenabledbyslot-f-sys.md#isdistributedenabledbyslot-1) | 查询指定渠道的通知是否支持通知[跨设备协同](../../../notification/notification-glossary.md#cross-device-collaboration跨设备协同)至指定类型设备。使用Promise异步回调。 |
 | [isNotificationEnabled](arkts-notification-notificationmanager-isnotificationenabled-f-sys.md#isnotificationenabled-1) | 获取指定应用的通知使能状态。使用callback异步回调。 |
 | [isNotificationEnabled](arkts-notification-notificationmanager-isnotificationenabled-f-sys.md#isnotificationenabled-2) | 获取指定应用的通知使能状态。使用Promise异步回调。 |
-| [isNotificationEnabled](arkts-notification-notificationmanager-isnotificationenabled-f-sys.md#isnotificationenabled-5) | 获取指定用户ID下的通知使能状态。使用callback异步回调。 |
-| [isNotificationEnabled](arkts-notification-notificationmanager-isnotificationenabled-f-sys.md#isnotificationenabled-6) | 获取指定用户下的通知使能状态。使用Promise异步回调。 |
+| [isNotificationEnabled](arkts-notification-notificationmanager-isnotificationenabled-f-sys.md#isnotificationenabled-3) | 获取指定用户ID下的通知使能状态。使用callback异步回调。 |
+| [isNotificationEnabled](arkts-notification-notificationmanager-isnotificationenabled-f-sys.md#isnotificationenabled-4) | 获取指定用户下的通知使能状态。使用Promise异步回调。 |
 | [isNotificationSlotEnabled](arkts-notification-notificationmanager-isnotificationslotenabled-f-sys.md#isnotificationslotenabled-1) | 获取指定应用的指定渠道类型的使能状态。使用callback异步回调。 |
 | [isNotificationSlotEnabled](arkts-notification-notificationmanager-isnotificationslotenabled-f-sys.md#isnotificationslotenabled-2) | 获取指定应用的指定渠道类型的使能状态。使用Promise异步回调。 |
 | [isNotificationSlotEnabledByBundles](arkts-notification-notificationmanager-isnotificationslotenabledbybundles-f-sys.md#isnotificationslotenabledbybundles-1) | 批量获取多个应用的指定渠道类型的使能状态。使用Promise异步回调。所有应用共享同一个渠道类型。未创建渠道的应用不会出现在返回结果中。 |
@@ -155,8 +155,8 @@ import { notificationManager } from '@kit.NotificationKit';
 | [on('checkNotification')](arkts-notification-notificationmanager-on-f-sys.md#onchecknotification) | 注册通知监听回调。通知服务将通知信息回调给校验程序，校验程序返回校验结果决定该通知是否发布，如营销类通知发布频率控制等。 |
 | [on('checkNotification')](arkts-notification-notificationmanager-on-f-sys.md#onchecknotification) | 注册通知监听回调。通知服务将通知信息回调给校验程序，校验程序返回校验结果决定该通知是否发布，如营销类通知发布频率控制等。使用Promise异步回调。 |
 | [onBadgeNumberQuery](arkts-notification-notificationmanager-onbadgenumberquery-f-sys.md#onbadgenumberquery-1) | 注册应用角标数量查询回调。 |
-| [publish](arkts-notification-notificationmanager-publish-f-sys.md#publish-3) | 发布通知给指定的用户。使用callback异步回调。 |
-| [publish](arkts-notification-notificationmanager-publish-f-sys.md#publish-4) | 发布通知给指定的用户。使用Promise异步回调。 |
+| [publish](arkts-notification-notificationmanager-publish-f-sys.md#publish-1) | 发布通知给指定的用户。使用callback异步回调。 |
+| [publish](arkts-notification-notificationmanager-publish-f-sys.md#publish-2) | 发布通知给指定的用户。使用Promise异步回调。 |
 | [publishAsBundle](arkts-notification-notificationmanager-publishasbundle-f-sys.md#publishasbundle-1) | 发布代理通知。使用callback异步回调。 |
 | [publishAsBundle](arkts-notification-notificationmanager-publishasbundle-f-sys.md#publishasbundle-2) | 发布代理通知。使用Promise异步回调。 |
 | [publishAsBundle](arkts-notification-notificationmanager-publishasbundle-f-sys.md#publishasbundle-3) | 发布代理通知。使用Promise异步回调。 |

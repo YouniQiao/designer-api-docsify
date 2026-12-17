@@ -30,7 +30,7 @@ Adds credentials of specified types, including the credential type, subtype, and
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.MANAGE_USER_IDM
+**Required permissions:** [ohos.permission.MANAGE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_user_idm)
 
 <!--Device-UserIdentityManager-addCredential(credentialInfo: CredentialInfo, callback: IIdmCallback): void--><!--Device-UserIdentityManager-addCredential(credentialInfo: CredentialInfo, callback: IIdmCallback): void-End-->
 
@@ -112,7 +112,7 @@ Cancels an entry based on the challenge value.
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.MANAGE_USER_IDM
+**Required permissions:** [ohos.permission.MANAGE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_user_idm)
 
 <!--Device-UserIdentityManager-cancel(challenge: Uint8Array): void--><!--Device-UserIdentityManager-cancel(challenge: Uint8Array): void-End-->
 
@@ -163,7 +163,7 @@ Closes this session to terminate IDM.
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.MANAGE_USER_IDM
+**Required permissions:** [ohos.permission.MANAGE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_user_idm)
 
 <!--Device-UserIdentityManager-closeSession(accountId?: int): void--><!--Device-UserIdentityManager-closeSession(accountId?: int): void-End-->
 
@@ -239,7 +239,7 @@ Deletes user credentials.
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.MANAGE_USER_IDM
+**Required permissions:** [ohos.permission.MANAGE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_user_idm)
 
 <!--Device-UserIdentityManager-delCred(credentialId: Uint8Array, token: Uint8Array, callback: IIdmCallback): void--><!--Device-UserIdentityManager-delCred(credentialId: Uint8Array, token: Uint8Array, callback: IIdmCallback): void-End-->
 
@@ -300,7 +300,7 @@ Deletes a user with an authentication token. This API uses an asynchronous callb
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.MANAGE_USER_IDM
+**Required permissions:** [ohos.permission.MANAGE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_user_idm)
 
 <!--Device-UserIdentityManager-delUser(token: Uint8Array, callback: IIdmCallback): void--><!--Device-UserIdentityManager-delUser(token: Uint8Array, callback: IIdmCallback): void-End-->
 
@@ -357,7 +357,7 @@ Obtains authentication information. This API uses an asynchronous callback to re
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.USE_USER_IDM
+**Required permissions:** [ohos.permission.USE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_idm)
 
 <!--Device-UserIdentityManager-getAuthInfo(callback: AsyncCallback<Array<EnrolledCredInfo>>): void--><!--Device-UserIdentityManager-getAuthInfo(callback: AsyncCallback<Array<EnrolledCredInfo>>): void-End-->
 
@@ -413,7 +413,7 @@ Obtains authentication information of the specified type. This API uses an async
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.USE_USER_IDM
+**Required permissions:** [ohos.permission.USE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_idm)
 
 <!--Device-UserIdentityManager-getAuthInfo(authType: AuthType, callback: AsyncCallback<Array<EnrolledCredInfo>>): void--><!--Device-UserIdentityManager-getAuthInfo(authType: AuthType, callback: AsyncCallback<Array<EnrolledCredInfo>>): void-End-->
 
@@ -472,7 +472,7 @@ Obtains authentication information. This API uses a promise to return the result
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.USE_USER_IDM
+**Required permissions:** [ohos.permission.USE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_idm)
 
 <!--Device-UserIdentityManager-getAuthInfo(authType: AuthType): Promise<Array<EnrolledCredInfo>>--><!--Device-UserIdentityManager-getAuthInfo(authType: AuthType): Promise<Array<EnrolledCredInfo>>-End-->
 
@@ -533,7 +533,7 @@ Obtains authentication information. This API uses a promise to return the result
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.USE_USER_IDM
+**Required permissions:** [ohos.permission.USE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_idm)
 
 <!--Device-UserIdentityManager-getAuthInfo(options?: GetAuthInfoOptions): Promise<Array<EnrolledCredInfo>>--><!--Device-UserIdentityManager-getAuthInfo(options?: GetAuthInfoOptions): Promise<Array<EnrolledCredInfo>>-End-->
 
@@ -599,7 +599,7 @@ Obtains the ID of the enrolled credential based on the credential type and accou
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.USE_USER_IDM
+**Required permissions:** [ohos.permission.USE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_idm)
 
 <!--Device-UserIdentityManager-getEnrolledId(authType: AuthType, accountId?: int): Promise<Uint8Array>--><!--Device-UserIdentityManager-getEnrolledId(authType: AuthType, accountId?: int): Promise<Uint8Array>-End-->
 
@@ -666,7 +666,7 @@ Unsubscribes from credential change events. If no callback is not specified, thi
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.USE_USER_IDM
+**Required permissions:** [ohos.permission.USE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_idm)
 
 <!--Device-UserIdentityManager-offCredentialChanged(callback?: Callback<CredentialChangeInfo>): void--><!--Device-UserIdentityManager-offCredentialChanged(callback?: Callback<CredentialChangeInfo>): void-End-->
 
@@ -735,7 +735,7 @@ Subscribes to one or more types of credential change events. This API uses a cal
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.USE_USER_IDM
+**Required permissions:** [ohos.permission.USE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_idm)
 
 <!--Device-UserIdentityManager-onCredentialChanged(credentialTypes: AuthType[], callback: Callback<CredentialChangeInfo>): void--><!--Device-UserIdentityManager-onCredentialChanged(credentialTypes: AuthType[], callback: Callback<CredentialChangeInfo>): void-End-->
 
@@ -799,7 +799,7 @@ Opens a session to obtain the challenge value. This API uses an asynchronous cal
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.MANAGE_USER_IDM
+**Required permissions:** [ohos.permission.MANAGE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_user_idm)
 
 <!--Device-UserIdentityManager-openSession(callback: AsyncCallback<Uint8Array>): void--><!--Device-UserIdentityManager-openSession(callback: AsyncCallback<Uint8Array>): void-End-->
 
@@ -854,7 +854,7 @@ Opens a session. This API returns a challenge value, which can be used to determ
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.MANAGE_USER_IDM
+**Required permissions:** [ohos.permission.MANAGE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_user_idm)
 
 <!--Device-UserIdentityManager-openSession(accountId?: int): Promise<Uint8Array>--><!--Device-UserIdentityManager-openSession(accountId?: int): Promise<Uint8Array>-End-->
 
@@ -916,7 +916,7 @@ Updates credentials. This API uses an asynchronous callback to return the result
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.MANAGE_USER_IDM
+**Required permissions:** [ohos.permission.MANAGE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_user_idm)
 
 <!--Device-UserIdentityManager-updateCredential(credentialInfo: CredentialInfo, callback: IIdmCallback): void--><!--Device-UserIdentityManager-updateCredential(credentialInfo: CredentialInfo, callback: IIdmCallback): void-End-->
 

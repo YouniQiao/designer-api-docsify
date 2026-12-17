@@ -16,7 +16,7 @@ Deletes log files of the specified type in synchronous mode.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.WRITE_HIVIEW_SYSTEM
+**Required permissions:** [ohos.permission.WRITE_HIVIEW_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionwrite_hiview_system)
 
 <!--Device-logLibrary-function remove(logType: string, logName: string): void--><!--Device-logLibrary-function remove(logType: string, logName: string): void-End-->
 

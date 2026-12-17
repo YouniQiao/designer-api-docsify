@@ -25,7 +25,7 @@ Initializes the active tag chip.
 
 **Substitutes:** [initialize](arkts-connectivity-connectedtag-initialize-f.md)
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 <!--Device-connectedTag-function init(): boolean--><!--Device-connectedTag-function init(): boolean-End-->
 

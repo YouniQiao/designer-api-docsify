@@ -16,7 +16,7 @@ Obtains the credential state. This API is used to obtain the credential enrollme
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.ACCESS_BIOMETRIC
+**Required permissions:** [ohos.permission.ACCESS_BIOMETRIC](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_biometric)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 

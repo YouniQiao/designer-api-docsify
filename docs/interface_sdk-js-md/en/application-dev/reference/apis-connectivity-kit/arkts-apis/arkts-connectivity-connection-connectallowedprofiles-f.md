@@ -19,7 +19,7 @@ Connects to the profiles (including A2DP, HFP, HID, and PAN) supported by the pe
 **Since:** 16
 
 **Required permissions:** 
-- API version 16 and later: ohos.permission.ACCESS_BLUETOOTH
+- API version 16 and later: [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 - API versions 11 to 15: N/A
 
 **Model restriction:** This API can be used only in the stage model.
@@ -77,7 +77,7 @@ Connects to the profiles (including A2DP, HFP, HID, and PAN) supported by the pe
 **Since:** 16
 
 **Required permissions:** 
-- API version 16 and later: ohos.permission.ACCESS_BLUETOOTH
+- API version 16 and later: [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 - API versions 11 to 15: N/A
 
 **Model restriction:** This API can be used only in the stage model.

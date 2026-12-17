@@ -16,7 +16,7 @@ Enables or disables an ability of an application or an application clone. This A
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.CHANGE_ABILITY_ENABLED_STATE
+**Required permissions:** [ohos.permission.CHANGE_ABILITY_ENABLED_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionchange_ability_enabled_state)
 
 <!--Device-bundleManager-function setAbilityEnabled(info: AbilityInfo, appIndex: int, isEnabled: boolean): Promise<void>--><!--Device-bundleManager-function setAbilityEnabled(info: AbilityInfo, appIndex: int, isEnabled: boolean): Promise<void>-End-->
 
@@ -97,7 +97,7 @@ Enables or disables an ability. This API uses an asynchronous callback to return
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.CHANGE_ABILITY_ENABLED_STATE
+**Required permissions:** [ohos.permission.CHANGE_ABILITY_ENABLED_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionchange_ability_enabled_state)
 
 <!--Device-bundleManager-function setAbilityEnabled(info: AbilityInfo, isEnabled: boolean, callback: AsyncCallback<void>): void--><!--Device-bundleManager-function setAbilityEnabled(info: AbilityInfo, isEnabled: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -173,7 +173,7 @@ Enables or disables an ability. This API uses a promise to return the result.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.CHANGE_ABILITY_ENABLED_STATE
+**Required permissions:** [ohos.permission.CHANGE_ABILITY_ENABLED_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionchange_ability_enabled_state)
 
 <!--Device-bundleManager-function setAbilityEnabled(info: AbilityInfo, isEnabled: boolean): Promise<void>--><!--Device-bundleManager-function setAbilityEnabled(info: AbilityInfo, isEnabled: boolean): Promise<void>-End-->
 

@@ -16,7 +16,7 @@ Register system event related to screen lock service.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.ACCESS_SCREEN_LOCK_INNER
+**Required permissions:** [ohos.permission.ACCESS_SCREEN_LOCK_INNER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_screen_lock_inner)
 
 <!--Device-screenLock-function onSystemEvent(callback: Callback<SystemEvent>): boolean--><!--Device-screenLock-function onSystemEvent(callback: Callback<SystemEvent>): boolean-End-->
 

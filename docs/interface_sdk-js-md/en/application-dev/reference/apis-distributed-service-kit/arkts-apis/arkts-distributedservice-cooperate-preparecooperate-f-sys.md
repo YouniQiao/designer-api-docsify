@@ -16,7 +16,7 @@ Prepares for screen hopping. This API uses an asynchronous callback to return th
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.COOPERATE_MANAGER
+**Required permissions:** [ohos.permission.COOPERATE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncooperate_manager)
 
 <!--Device-cooperate-function prepareCooperate(callback: AsyncCallback<void>): void--><!--Device-cooperate-function prepareCooperate(callback: AsyncCallback<void>): void-End-->
 
@@ -72,7 +72,7 @@ Prepares for screen hopping. This API uses a promise to return the result.
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.COOPERATE_MANAGER
+**Required permissions:** [ohos.permission.COOPERATE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncooperate_manager)
 
 <!--Device-cooperate-function prepareCooperate(): Promise<void>--><!--Device-cooperate-function prepareCooperate(): Promise<void>-End-->
 

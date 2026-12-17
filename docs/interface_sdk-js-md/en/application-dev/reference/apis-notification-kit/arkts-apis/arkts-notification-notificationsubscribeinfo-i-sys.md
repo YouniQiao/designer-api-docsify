@@ -58,7 +58,7 @@ enableClassification?: boolean
 
 Whether to enable notification classification.
 
-- **true**: yes.  
+- **true**: yes. 
 - **false**: no. The default value is **false**.
 
 **Type:** boolean
@@ -81,8 +81,8 @@ filterLimit?: number
 
 Notification filtering range. The default value is **0**. The options are as follows:
 
-- **0**: All notifications are included in the subscription.  
-- **1**: Filter out notifications whose slot type is [SOCIAL_COMMUNICATION](arkts-notification-notificationmanager-slottype-e.md) and [userInput](arkts-notification-notificationactionbutton-i.md) is empty.  
+- **0**: All notifications are included in the subscription. 
+- **1**: Filter out notifications whose slot type is [SOCIAL_COMMUNICATION](arkts-notification-notificationmanager-slottype-e.md) and [userInput](arkts-notification-notificationactionbutton-i.md) is empty. 
 - **2**: Filter out notifications whose slot type is [SOCIAL_COMMUNICATION](arkts-notification-notificationmanager-slottype-e.md) and [userInput](arkts-notification-notificationactionbutton-i.md) is not empty.
 
 **Type:** number
@@ -103,7 +103,7 @@ needSilentReplayOnSubscribe?: boolean
 
 Whether to enable silent replay upon subscription.
 
-- **true**: yes.  
+- **true**: yes. 
 - **false**: no. The default value is **false**.
 
 After this feature is enabled, historical notifications are silently re-pushed upon the first subscription, without ringing or vibration reminders.

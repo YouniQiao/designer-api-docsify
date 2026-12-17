@@ -16,7 +16,7 @@ Enables NFC. This API can be called only by system applications.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_SECURE_SETTINGS
+**Required permissions:** [ohos.permission.MANAGE_SECURE_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_secure_settings)
 
 <!--Device-nfcController-function enableNfc(): void--><!--Device-nfcController-function enableNfc(): void-End-->
 

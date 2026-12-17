@@ -20,7 +20,7 @@ Sets the system time zone. This API uses an asynchronous callback to return the 
 
 **Substitutes:** [setTimezone](arkts-basicservices-systemdatetime-settimezone-f-sys.md)
 
-**Required permissions:** ohos.permission.SET_TIME_ZONE
+**Required permissions:** [ohos.permission.SET_TIME_ZONE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_time_zone)
 
 <!--Device-systemTime-function setTimezone(timezone: string, callback: AsyncCallback<void>): void--><!--Device-systemTime-function setTimezone(timezone: string, callback: AsyncCallback<void>): void-End-->
 
@@ -73,7 +73,7 @@ Sets the system time zone. This API uses a promise to return the result.
 
 **Substitutes:** [setTimezone](arkts-basicservices-systemdatetime-settimezone-f-sys.md)
 
-**Required permissions:** ohos.permission.SET_TIME_ZONE
+**Required permissions:** [ohos.permission.SET_TIME_ZONE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_time_zone)
 
 <!--Device-systemTime-function setTimezone(timezone: string): Promise<void>--><!--Device-systemTime-function setTimezone(timezone: string): Promise<void>-End-->
 

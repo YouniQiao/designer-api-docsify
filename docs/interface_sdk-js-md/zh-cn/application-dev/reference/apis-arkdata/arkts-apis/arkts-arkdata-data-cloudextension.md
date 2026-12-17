@@ -6,6 +6,12 @@
 
 **系统能力：** SystemCapability.DistributedDataManager.CloudSync.Server
 
+## 导入模块
+
+```TypeScript
+import { cloudExtension } from '@kit.ArkData';
+```
+
 ## 完整示例
 
 以上示例中的类均采用implements实现，示例代码不能单独编译，需要实现父类中的所有方法才能使用，提供完整示例以作参考。
@@ -417,12 +423,6 @@
  ```
 
 <!--no_check-->
-
-## 导入模块
-
-```TypeScript
-import { cloudExtension } from '@kit.ArkData';
-```
 
 ## 汇总
 

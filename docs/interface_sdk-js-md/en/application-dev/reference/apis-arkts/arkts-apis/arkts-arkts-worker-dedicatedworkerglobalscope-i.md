@@ -197,6 +197,13 @@ The onmessage attribute of parentPort specifies the event handler to be called t
 
 **Type:** (this: DedicatedWorkerGlobalScope, ev: MessageEvent) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| this | [DedicatedWorkerGlobalScope](arkts-arkts-worker-dedicatedworkerglobalscope-i.md) | Yes |  |
+| ev | [MessageEvent](arkts-arkts-worker-messageevent-i.md) | Yes |  |
+
 **Since:** 7
 
 **Deprecated since:** 9
@@ -216,6 +223,13 @@ onmessageerror?: (this: DedicatedWorkerGlobalScope, ev: MessageEvent) => void
 The onmessage attribute of parentPort specifies the event handler to be called then the worker receives a message that cannot be deserialized. The event handler is executed in the worker thread.
 
 **Type:** (this: DedicatedWorkerGlobalScope, ev: MessageEvent) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| this | [DedicatedWorkerGlobalScope](arkts-arkts-worker-dedicatedworkerglobalscope-i.md) | Yes |  |
+| ev | [MessageEvent](arkts-arkts-worker-messageevent-i.md) | Yes |  |
 
 **Since:** 7
 

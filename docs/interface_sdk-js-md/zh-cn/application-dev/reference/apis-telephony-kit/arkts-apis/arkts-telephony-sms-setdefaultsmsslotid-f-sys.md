@@ -16,7 +16,7 @@ function setDefaultSmsSlotId(slotId: number, callback: AsyncCallback<void>): voi
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.SET_TELEPHONY_STATE
+**需要权限：** [ohos.permission.SET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_telephony_state)
 
 <!--Device-sms-function setDefaultSmsSlotId(slotId: int, callback: AsyncCallback<void>): void--><!--Device-sms-function setDefaultSmsSlotId(slotId: int, callback: AsyncCallback<void>): void-End-->
 
@@ -69,7 +69,7 @@ function setDefaultSmsSlotId(slotId: number): Promise<void>
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.SET_TELEPHONY_STATE
+**需要权限：** [ohos.permission.SET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_telephony_state)
 
 <!--Device-sms-function setDefaultSmsSlotId(slotId: int): Promise<void>--><!--Device-sms-function setDefaultSmsSlotId(slotId: int): Promise<void>-End-->
 

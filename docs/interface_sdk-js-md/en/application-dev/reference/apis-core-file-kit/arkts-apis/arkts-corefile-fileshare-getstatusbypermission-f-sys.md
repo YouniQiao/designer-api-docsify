@@ -16,7 +16,7 @@ Get the status of URIs permission for applications.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.GET_SENSITIVE_PERMISSIONS
+**Required permissions:** [ohos.permission.GET_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_sensitive_permissions)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -16,7 +16,7 @@ function setHomeWallpaper(admin: Want, fd: number):  Promise<void>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ENTERPRISE_SET_WALLPAPER
+**需要权限：** [ohos.permission.ENTERPRISE_SET_WALLPAPER](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_wallpaper)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

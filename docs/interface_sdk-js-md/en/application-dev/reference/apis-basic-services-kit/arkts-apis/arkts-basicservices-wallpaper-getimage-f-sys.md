@@ -16,7 +16,7 @@ Obtains the default pixel map of a wallpaper of the specified type. Returns the 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.GET_WALLPAPER
+**Required permissions:** [ohos.permission.GET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_wallpaper)
 
 <!--Device-wallpaper-function getImage(wallpaperType: WallpaperType, callback: AsyncCallback<image.PixelMap>): void--><!--Device-wallpaper-function getImage(wallpaperType: WallpaperType, callback: AsyncCallback<image.PixelMap>): void-End-->
 
@@ -68,7 +68,7 @@ Obtains the default pixel map of a wallpaper of the specified type. Returns the 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.GET_WALLPAPER
+**Required permissions:** [ohos.permission.GET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_wallpaper)
 
 <!--Device-wallpaper-function getImage(wallpaperType: WallpaperType): Promise<image.PixelMap>--><!--Device-wallpaper-function getImage(wallpaperType: WallpaperType): Promise<image.PixelMap>-End-->
 

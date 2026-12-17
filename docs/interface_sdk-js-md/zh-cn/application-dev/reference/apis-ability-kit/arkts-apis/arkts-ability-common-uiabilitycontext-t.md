@@ -6,7 +6,7 @@ export type UIAbilityContext = _UIAbilityContext.default
 
 [UIAbility](arkts-ability-app-ability-uiability-uiability-c.md)组件上下文，继承自Context。
 
-**类型：** _UIAbilityContext.default
+**类型：** [_UIAbilityContext.default](../../apis-ability-kit/arkts-apis/arkts-ability-application/uiabilitycontext.md)
 
 **起始版本：** 9
 

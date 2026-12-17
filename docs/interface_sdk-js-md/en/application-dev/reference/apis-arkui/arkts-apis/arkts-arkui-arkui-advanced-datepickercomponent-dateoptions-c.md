@@ -30,14 +30,14 @@ hideYear?: boolean
 
 Whether to enable the "hide year" option.
 
-- **true**: A "----" option is appended after the [end](arkts-arkui-arkui-advanced-datepickercomponent-commonoptions-c.md) year. The user can select "----" to  
-indicate that the specific year is not relevant. This is applicable to scenarios that do not require a specific year, such as birthdays and anniversaries.  
-- **false**: The "----" option is not displayed. The year column shows only the specific years within the  
+- **true**: A "----" option is appended after the [end](arkts-arkui-arkui-advanced-datepickercomponent-commonoptions-c.md) year. The user can select "----" to 
+indicate that the specific year is not relevant. This is applicable to scenarios that do not require a specific year, such as birthdays and anniversaries. 
+- **false**: The "----" option is not displayed. The year column shows only the specific years within the 
 range of [start](arkts-arkui-arkui-advanced-datepickercomponent-commonoptions-c.md) and [end](arkts-arkui-arkui-advanced-datepickercomponent-commonoptions-c.md).
 
 **NOTE:** 
 
-1. This attribute takes effect only when [displayMode](arkts-arkui-arkui-advanced-datepickercomponent-datepickercomponentoptions-c.md) is  
+1. This attribute takes effect only when [displayMode](arkts-arkui-arkui-advanced-datepickercomponent-datepickercomponentoptions-c.md) is 
 **DisplayMode.DATE** or **DisplayMode.DATE_TIME** and [mode](arkts-arkui-arkui-advanced-datepickercomponent-dateoptions-c.md) is **DateMode.DATE** or **DateMode.YEAR_AND_MONTH**.
 2. When this attribute is **true**, the user can still scroll to select a specific year. The "----" option and
 specific years can be switched freely.
@@ -66,9 +66,9 @@ lunar?: boolean
 
 Whether to display the lunar calendar.
 
-- **true**: The lunar calendar is displayed. This is applicable to scenarios where the traditional lunar calendar  
-is required, such as traditional festivals, lunar birthdays, and lunar anniversaries.  
-- **false**: The lunar calendar is not displayed. This is applicable to scenarios where the Gregorian calendar is  
+- **true**: The lunar calendar is displayed. This is applicable to scenarios where the traditional lunar calendar 
+is required, such as traditional festivals, lunar birthdays, and lunar anniversaries. 
+- **false**: The lunar calendar is not displayed. This is applicable to scenarios where the Gregorian calendar is 
 used.
 
 Default value: **false**

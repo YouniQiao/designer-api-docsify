@@ -12,11 +12,11 @@ import { linkEnhance } from '@kit.DistributedServiceKit';
 function createConnection(deviceId: string, name: string): Connection
 ```
 
-作为客户端的设备创建连接对象。创建Connection对象后，订阅connectResult事件，然后调用connect()方法向服务端设备发起连接，连接成功后，可通过sendData()发送数据，当连接不需要使用，可调用close()销毁连接对象释放资源。
+作为客户端的设备创建连接对象。创建Connection对象后，订阅connectResult事件，然后调用connect()方法向服务端设备发起连接，连接成功后，可通过sendData()发送数据。当连接不需要使用，可调用close()销毁连接对象释放资源。
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

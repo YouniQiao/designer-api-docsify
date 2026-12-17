@@ -210,9 +210,9 @@ enableHoverMode?: boolean
 
 Whether the dialog box responds to the hover mode. This parameter applies to devices that support the hover mode, such as foldable devices.
 
-- **true**: The dialog box responds to the hover mode. In the hover mode of foldable devices, the layout area is  
-adaptively adjusted to provide a better multitasking experience.  
-- **false**: The dialog box does not respond to the hover mode, and the default layout is retained in the hover  
+- **true**: The dialog box responds to the hover mode. In the hover mode of foldable devices, the layout area is 
+adaptively adjusted to provide a better multitasking experience. 
+- **false**: The dialog box does not respond to the hover mode, and the default layout is retained in the hover 
 mode.
 
 Default value: **false**
@@ -287,7 +287,7 @@ markToday?: boolean
 
 Whether the current system date remains highlighted in the calendar picker dialog box.
 
-- **true**: The current system date remains highlighted in the calendar picker dialog box.  
+- **true**: The current system date remains highlighted in the calendar picker dialog box. 
 - **false**: The current system date is not highlighted in the calendar picker dialog box.
 
 Default value: **false**
@@ -380,10 +380,10 @@ Event callback after the dialog box is shown.
 
 **NOTE:** 
 
-1. The normal timing sequence is: **onWillAppear** &gt;  
+1. The normal timing sequence is: **onWillAppear** &gt; 
 > **onDidAppear** &gt;
 > (onAccept/onCancel/onChange) &gt;>
-**onWillDisappear** &gt;  
+**onWillDisappear** &gt; 
 > **onDidDisappear**.
 2. Callback events that change the display effect set in **onDidAppear** take effect when **show** is called
 again.
@@ -393,12 +393,12 @@ take effect before **onDidAppear**.
 
 **Selection guidance:**
 
-- **onWillAppear**: suitable for preparing data and resetting the state before the dialog box is displayed.  
-- **onDidAppear**: suitable for performing animations, initiating network requests, and setting focus after the  
-dialog box is fully displayed, that is, operations that require the dialog box to be visible.  
-- **onWillDisappear**: suitable for saving data, cleaning up resources, and canceling network requests before the  
-dialog box disappears.  
-- **onDidDisappear**: suitable for performing cleanup, resetting the state, and restoring other UI after the dialog  
+- **onWillAppear**: suitable for preparing data and resetting the state before the dialog box is displayed. 
+- **onDidAppear**: suitable for performing animations, initiating network requests, and setting focus after the 
+dialog box is fully displayed, that is, operations that require the dialog box to be visible. 
+- **onWillDisappear**: suitable for saving data, cleaning up resources, and canceling network requests before the 
+dialog box disappears. 
+- **onDidDisappear**: suitable for performing cleanup, resetting the state, and restoring other UI after the dialog 
 box fully disappears.
 
 **Type:** [VoidCallback](../arkts-apis/arkts-arkui-voidcallback-t.md)
@@ -423,10 +423,10 @@ Event callback after the dialog box disappears.
 
 **NOTE:** 
 
-1. The normal timing sequence is: **onWillAppear** &gt;  
+1. The normal timing sequence is: **onWillAppear** &gt; 
 > **onDidAppear** &gt;
 > (onAccept/onCancel/onChange) &gt;>
-**onWillDisappear** &gt;  
+**onWillDisappear** &gt; 
 > **onDidDisappear**.
 
 **Type:** [VoidCallback](../arkts-apis/arkts-arkui-voidcallback-t.md)
@@ -451,10 +451,10 @@ Event callback before the dialog box display animation.
 
 **NOTE:** 
 
-1. The normal timing sequence is: **onWillAppear** &gt;  
+1. The normal timing sequence is: **onWillAppear** &gt; 
 > **onDidAppear** &gt;
 > (onAccept/onCancel/onChange) &gt;>
-**onWillDisappear** &gt;  
+**onWillDisappear** &gt; 
 > **onDidDisappear**.
 2. Callback events that change the dialog box display effect set in **onWillAppear** take effect when the
 dialog box is shown again.
@@ -481,9 +481,9 @@ Event callback before the dialog box exit animation.
 
 **NOTE:** 
 
-1. The normal timing sequence is: **onWillAppear** &gt;  
+1. The normal timing sequence is: **onWillAppear** &gt; 
 > **onDidAppear** &gt;>
-(**onAccept**\/**onCancel**\/**onChange**) &gt;  
+(**onAccept**\/**onCancel**\/**onChange**) &gt; 
 > **onWillDisappear** &gt;
 > **onDidDisappear**.
 2. When the dialog box is rapidly and consecutively triggered to pop up and close, **onWillDisappear** may
@@ -533,9 +533,9 @@ System material of the dialog box.
 
 **NOTE:** 
 
-- Default value: the [ImmersiveMaterial](../arkts-apis/arkts-arkui-uimaterial-immersivematerial-c.md)  
-object whose [ImmersiveOptions](../arkts-apis/arkts-arkui-uimaterial-immersiveoptions-i.md) style is **ImmersiveStyle.ULTRA_THICK**. When set to **undefined**, it is consistent with the default value.  
-- Different materials have different visual effects, including differences in background transparency, blur degree,  
+- Default value: the [ImmersiveMaterial](../arkts-apis/arkts-arkui-uimaterial-immersivematerial-c.md) 
+object whose [ImmersiveOptions](../arkts-apis/arkts-arkui-uimaterial-immersiveoptions-i.md) style is **ImmersiveStyle.ULTRA_THICK**. When set to **undefined**, it is consistent with the default value. 
+- Different materials have different visual effects, including differences in background transparency, blur degree, 
 and shadow style. This API affects the background color [backgroundColor](arkts-arkui-common-comp-commonmethod-c.md#backgroundcolor-1), background blur [backgroundBlurStyle](arkts-arkui-common-comp-commonmethod-c.md#backgroundblurstyle-1), background effect [backgroundEffect](arkts-arkui-common-comp-commonmethod-c.md#backgroundeffect-1), border color [borderColor](arkts-arkui-common-comp-commonmethod-c.md#bordercolor), border width [borderWidth](arkts-arkui-common-comp-commonmethod-c.md#borderwidth), and shadow [shadow](arkts-arkui-common-comp-commonmethod-c.md#shadow-1). When the system material is set, the preceding APIs do not take effect.
 
 **Type:** [SystemUiMaterial](arkts-arkui-common-comp-systemuimaterial-t.md)

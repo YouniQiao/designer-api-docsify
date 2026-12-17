@@ -26,7 +26,7 @@ Obtains information about the running processes. This API uses a promise to retu
 
 **Required permissions:** 
 - API version 11 and later: N/A
-- API versions 8 to 10: ohos.permission.GET_RUNNING_INFO
+- API versions 8 to 10: [ohos.permission.GET_RUNNING_INFO](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_running_info)
 
 <!--Device-appManager-function getProcessRunningInformation(): Promise<Array<ProcessRunningInfo>>--><!--Device-appManager-function getProcessRunningInformation(): Promise<Array<ProcessRunningInfo>>-End-->
 
@@ -83,7 +83,7 @@ Obtains information about the running processes. This API uses an asynchronous c
 
 **Required permissions:** 
 - API version 11 and later: N/A
-- API versions 8 to 10: ohos.permission.GET_RUNNING_INFO
+- API versions 8 to 10: [ohos.permission.GET_RUNNING_INFO](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_running_info)
 
 <!--Device-appManager-function getProcessRunningInformation(callback: AsyncCallback<Array<ProcessRunningInfo>>): void--><!--Device-appManager-function getProcessRunningInformation(callback: AsyncCallback<Array<ProcessRunningInfo>>): void-End-->
 
@@ -101,7 +101,7 @@ Obtains information about the running processes. This API uses an asynchronous c
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000050](../errorcode-ability.md#16000050-internal-error) | Internal error. Possible causes: 1. Failed to connect to the system service; |
 
 <!--Del-->

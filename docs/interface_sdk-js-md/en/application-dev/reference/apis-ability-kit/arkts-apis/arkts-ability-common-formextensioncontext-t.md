@@ -6,7 +6,7 @@ export type FormExtensionContext = _FormExtensionContext.default
 
 The context of form extension. It allows access to formExtension-specific resources.
 
-**Type:** _FormExtensionContext.default
+**Type:** [_FormExtensionContext.default](../../apis-form-kit/arkts-apis/arkts-form-application/formextensioncontext.md)
 
 **Since:** 11
 

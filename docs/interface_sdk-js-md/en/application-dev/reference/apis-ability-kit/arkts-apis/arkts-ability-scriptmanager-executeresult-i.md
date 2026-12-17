@@ -44,11 +44,11 @@ Result code. The value is an integer, and the default value is 0.
 flags?: number
 ```
 
-Read/write permission of the URIs, which is the same as the flags field of [Want](arkts-ability-app-ability-want-want-c.md). The value can be any of the following:  
-- [wantConstant.Flags.FLAG_AUTH_READ_URI_PERMISSION](arkts-ability-wantconstant-flags-e.md#flag_auth_read_uri_permission):  
-read permission.  
-- [wantConstant.Flags.FLAG_AUTH_WRITE_URI_PERMISSION](arkts-ability-wantconstant-flags-e.md#flag_auth_write_uri_permission):  
-write permission.  
+Read/write permission of the URIs, which is the same as the flags field of [Want](arkts-ability-app-ability-want-want-c.md). The value can be any of the following: 
+- [wantConstant.Flags.FLAG_AUTH_READ_URI_PERMISSION](arkts-ability-wantconstant-flags-e.md#flag_auth_read_uri_permission): 
+read permission. 
+- [wantConstant.Flags.FLAG_AUTH_WRITE_URI_PERMISSION](arkts-ability-wantconstant-flags-e.md#flag_auth_write_uri_permission): 
+write permission. 
 - A combination of the two flags above: grants both read and write permissions.
 
 **Type:** number

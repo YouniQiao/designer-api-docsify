@@ -20,7 +20,7 @@ Restarts the system.
 
 **Substitutes:** [reboot](arkts-basicservices-power-reboot-f-sys.md)
 
-**Required permissions:** ohos.permission.REBOOT
+**Required permissions:** [ohos.permission.REBOOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionreboot)
 
 <!--Device-power-function rebootDevice(reason: string): void--><!--Device-power-function rebootDevice(reason: string): void-End-->
 

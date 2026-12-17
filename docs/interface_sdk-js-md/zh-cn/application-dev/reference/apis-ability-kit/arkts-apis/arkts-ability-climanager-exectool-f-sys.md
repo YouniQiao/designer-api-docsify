@@ -17,7 +17,7 @@ function execTool(toolName: string, subCommand: string, args: Record<string, Obj
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.EXEC_CLI_TOOL
+**需要权限：** ohos.permission.EXEC_CLI_TOOL(仅面向系统应用开放)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -51,4 +51,4 @@ function execTool(toolName: string, subCommand: string, args: Record<string, Obj
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [35600030](../errorcode-ability.md#35600030-cli工具不存在) | No tool with the specified name exists. |
 | [35600031](../errorcode-ability.md#35600031-工具并发数已达上限) | The maximum number of concurrent tool processes has been reached. |
-| [35600050](../errorcode-ability.md#35600050-偶发性报错) | System Error. 1. Connect to system service failed;         2. The system service failed to communicate with the dependent module. |
+| [35600050](../errorcode-ability.md#35600050-偶发性报错) | System Error. 1. Connect to system service failed;  2. The system service failed to communicate with the dependent module. |

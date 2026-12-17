@@ -1,14 +1,14 @@
 # @ohos.arkui.advanced.SwipeRefresherV2
 
-## Child Components
-
-None
-
 ## Modules to Import
 
 ```TypeScript
 import { SwipeRefresherV2 } from '@kit.ArkUI';
 ```
+
+## Child Components
+
+None
 
 ## Summary
 

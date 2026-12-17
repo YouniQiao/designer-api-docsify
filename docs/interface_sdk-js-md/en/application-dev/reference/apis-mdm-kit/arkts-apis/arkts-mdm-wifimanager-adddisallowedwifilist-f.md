@@ -23,7 +23,7 @@ You can resolve the conflict by removing the allowed Wi-Fi networks through [rem
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_WIFI
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_WIFI](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_wifi)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -16,7 +16,7 @@ function off(type: 'applicationState', observerId: number, callback: AsyncCallba
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.RUNNING_STATE_OBSERVER
+**需要权限：** [ohos.permission.RUNNING_STATE_OBSERVER](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionrunning_state_observer)
 
 <!--Device-appManager-function off(type: 'applicationState', observerId: int, callback: AsyncCallback<void>): void--><!--Device-appManager-function off(type: 'applicationState', observerId: int, callback: AsyncCallback<void>): void-End-->
 
@@ -35,7 +35,7 @@ function off(type: 'applicationState', observerId: number, callback: AsyncCallba
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000050](../errorcode-ability.md#16000050-内部错误) | Internal error. |
 
 **示例**
@@ -109,7 +109,7 @@ function off(type: 'applicationState', observerId: number): Promise<void>
 
 **起始版本：** 14
 
-**需要权限：** ohos.permission.RUNNING_STATE_OBSERVER
+**需要权限：** [ohos.permission.RUNNING_STATE_OBSERVER](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionrunning_state_observer)
 
 <!--Device-appManager-function off(type: 'applicationState', observerId: int): Promise<void>--><!--Device-appManager-function off(type: 'applicationState', observerId: int): Promise<void>-End-->
 
@@ -133,7 +133,7 @@ function off(type: 'applicationState', observerId: number): Promise<void>
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000050](../errorcode-ability.md#16000050-内部错误) | Internal error. |
 
 **示例**

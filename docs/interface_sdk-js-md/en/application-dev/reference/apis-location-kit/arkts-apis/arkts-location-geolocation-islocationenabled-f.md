@@ -20,7 +20,7 @@ Obtain current location switch status
 
 **Substitutes:** [isLocationEnabled](arkts-location-geolocationmanager-islocationenabled-f.md)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function isLocationEnabled(callback: AsyncCallback<boolean>): void--><!--Device-geolocation-function isLocationEnabled(callback: AsyncCallback<boolean>): void-End-->
 
@@ -61,7 +61,7 @@ Obtain current location switch status
 
 **Substitutes:** [isLocationEnabled](arkts-location-geolocationmanager-islocationenabled-f.md)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function isLocationEnabled(): Promise<boolean>--><!--Device-geolocation-function isLocationEnabled(): Promise<boolean>-End-->
 

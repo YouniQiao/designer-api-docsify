@@ -16,7 +16,7 @@ function setCBConfig(options: CBConfigOptions, callback: AsyncCallback<void>): v
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.RECEIVE_SMS
+**需要权限：** [ohos.permission.RECEIVE_SMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_sms)
 
 <!--Device-sms-function setCBConfig(options: CBConfigOptions, callback: AsyncCallback<void>): void--><!--Device-sms-function setCBConfig(options: CBConfigOptions, callback: AsyncCallback<void>): void-End-->
 
@@ -75,7 +75,7 @@ function setCBConfig(options: CBConfigOptions): Promise<void>
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.RECEIVE_SMS
+**需要权限：** [ohos.permission.RECEIVE_SMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_sms)
 
 <!--Device-sms-function setCBConfig(options: CBConfigOptions): Promise<void>--><!--Device-sms-function setCBConfig(options: CBConfigOptions): Promise<void>-End-->
 

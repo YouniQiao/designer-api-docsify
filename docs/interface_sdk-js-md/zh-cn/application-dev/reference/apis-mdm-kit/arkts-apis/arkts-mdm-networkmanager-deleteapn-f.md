@@ -16,7 +16,7 @@ function deleteApn(admin: Want, apnId: string): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_APN
+**需要权限：** [ohos.permission.ENTERPRISE_MANAGE_APN](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_apn)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -16,7 +16,7 @@ function updateExtensionInfo(info: string, callback: AsyncCallback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_PRINT_JOB
+**需要权限：** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job)
 
 <!--Device-print-function updateExtensionInfo(info: string, callback: AsyncCallback<void>): void--><!--Device-print-function updateExtensionInfo(info: string, callback: AsyncCallback<void>): void-End-->
 
@@ -69,7 +69,7 @@ function updateExtensionInfo(info: string): Promise<void>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_PRINT_JOB
+**需要权限：** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job)
 
 <!--Device-print-function updateExtensionInfo(info: string): Promise<void>--><!--Device-print-function updateExtensionInfo(info: string): Promise<void>-End-->
 

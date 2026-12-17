@@ -13,6 +13,11 @@
  >
  > - 在以下内容中，对于Lite Wearable设备类型，请参考“JS示例”；对于支持该模块的其他设备类型，请参考“ArkTS示例”。
 
+## 导入模块
+
+```TypeScript
+```
+
 ## storage.get
 
 get(options: GetStorageOptions): void
@@ -23,8 +28,8 @@ get(options: GetStorageOptions): void
 
 **参数：**
 
-| 参数名 | 类型 | 必填 | 说明 |  
- | ------- | -------------------- | ---- | ---------- |  
+| 参数名 | 类型 | 必填 | 说明 | 
+ | ------- | -------------------- | ---- | ---------- | 
  | options | [GetStorageOptions](arkts-arkdata-system-storage-getstorageoptions-i.md) | 是 | 接口配置信息。 |
 
 **示例：**
@@ -62,7 +67,7 @@ JS示例：
  </div>
  ```
 
-  
+ 
 ```css
  /* xxx.css *\/
  .container {
@@ -88,7 +93,7 @@ JS示例：
  }
  ```
 
-  
+ 
 ```js
  // xxx.js
  import storage from '@system.storage';
@@ -122,8 +127,8 @@ set(options: SetStorageOptions): void
 
 **参数：**
 
-| 参数名 | 类型 | 必填 | 说明 |  
- | ------- | ------------------- | ---- | ---------- |  
+| 参数名 | 类型 | 必填 | 说明 | 
+ | ------- | ------------------- | ---- | ---------- | 
  | options | [SetStorageOptions](arkts-arkdata-system-storage-setstorageoptions-i.md) | 是 | 接口配置信息。 |
 
 **示例：**
@@ -159,7 +164,7 @@ JS示例：
  </div>
  ```
 
-  
+ 
 ```css
  /* xxx.css *\/
  .container {
@@ -185,7 +190,7 @@ JS示例：
  }
  ```
 
-  
+ 
 ```js
  // xxx.js
  import storage from '@system.storage';
@@ -220,8 +225,8 @@ clear(options?: ClearStorageOptions): void
 
 **参数：**
 
-| 参数名 | 类型 | 必填 | 说明 |  
- | ------- | ------------------------------------------- | ---- | -------------- |  
+| 参数名 | 类型 | 必填 | 说明 | 
+ | ------- | ------------------------------------------- | ---- | -------------- | 
  | options | [ClearStorageOptions](arkts-arkdata-system-storage-clearstorageoptions-i.md) | 否 | 接口配置信息。 |
 
 **示例：**
@@ -255,7 +260,7 @@ JS示例：
  </div>
  ```
 
-  
+ 
 ```css
  /* xxx.css *\/
  .container {
@@ -281,7 +286,7 @@ JS示例：
  }
  ```
 
-  
+ 
 ```js
  // xxx.js
  import storage from '@system.storage';
@@ -318,8 +323,8 @@ delete(options: DeleteStorageOptions): void
 
 **参数：**
 
-| 参数名 | 类型 | 必填 | 说明 |  
- | ------- | --------------------------------------------- | ---- | -------------- |  
+| 参数名 | 类型 | 必填 | 说明 | 
+ | ------- | --------------------------------------------- | ---- | -------------- | 
  | options | [DeleteStorageOptions](arkts-arkdata-system-storage-deletestorageoptions-i.md) | 是 | 接口配置信息。 |
 
 **示例：**
@@ -354,7 +359,7 @@ JS示例：
  </div>
  ```
 
-  
+ 
 ```css
  /* xxx.css *\/
  .container {
@@ -380,7 +385,7 @@ JS示例：
  }
  ```
 
-  
+ 
 ```js
  // xxx.js
  import storage from '@system.storage';
@@ -403,11 +408,6 @@ export default {
  }
  }
  ```
-
-## 导入模块
-
-```TypeScript
-```
 
 ## 汇总
 

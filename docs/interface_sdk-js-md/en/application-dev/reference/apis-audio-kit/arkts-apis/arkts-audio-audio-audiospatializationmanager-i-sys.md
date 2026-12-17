@@ -34,7 +34,7 @@ Downloads the audio effect file to the system through the file descriptor.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**Required permissions:** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -79,7 +79,7 @@ Downloads personalized HRTF data from anonymous file descriptor.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**Required permissions:** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -1466,7 +1466,7 @@ Sets the adaptive spatial rendering enabled or disabled by the specified device.
 
 **Since:** 24
 
-**Required permissions:** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**Required permissions:** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioSpatializationManager-setAdaptiveSpatialRenderingEnabled(deviceDescriptor: AudioDeviceDescriptor, enabled: boolean): Promise<void>--><!--Device-AudioSpatializationManager-setAdaptiveSpatialRenderingEnabled(deviceDescriptor: AudioDeviceDescriptor, enabled: boolean): Promise<void>-End-->
 
@@ -1539,7 +1539,7 @@ Sets the head tracking enabled or disabled by the specified device. This method 
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**Required permissions:** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioSpatializationManager-setHeadTrackingEnabled(deviceDescriptor: AudioDeviceDescriptor, enabled: boolean): Promise<void>--><!--Device-AudioSpatializationManager-setHeadTrackingEnabled(deviceDescriptor: AudioDeviceDescriptor, enabled: boolean): Promise<void>-End-->
 
@@ -1615,7 +1615,7 @@ Sets the head tracking enabled or disabled. This method uses an asynchronous cal
 
 **Substitutes:** [setHeadTrackingEnabled](#setheadtrackingenabled)
 
-**Required permissions:** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**Required permissions:** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioSpatializationManager-setHeadTrackingEnabled(enable: boolean, callback: AsyncCallback<void>): void--><!--Device-AudioSpatializationManager-setHeadTrackingEnabled(enable: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -1673,7 +1673,7 @@ Sets the head tracking enabled or disabled. This method uses a promise to return
 
 **Substitutes:** [setHeadTrackingEnabled](#setheadtrackingenabled)
 
-**Required permissions:** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**Required permissions:** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioSpatializationManager-setHeadTrackingEnabled(enable: boolean): Promise<void>--><!--Device-AudioSpatializationManager-setHeadTrackingEnabled(enable: boolean): Promise<void>-End-->
 
@@ -1729,7 +1729,7 @@ Set the personalized spatialization enabled or disabled by the specified device.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**Required permissions:** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -1770,7 +1770,7 @@ Sets the spatialization enabled or disabled by the specified device. This method
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**Required permissions:** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioSpatializationManager-setSpatializationEnabled(deviceDescriptor: AudioDeviceDescriptor, enabled: boolean): Promise<void>--><!--Device-AudioSpatializationManager-setSpatializationEnabled(deviceDescriptor: AudioDeviceDescriptor, enabled: boolean): Promise<void>-End-->
 
@@ -1846,7 +1846,7 @@ Sets the spatialization enabled or disabled. This method uses an asynchronous ca
 
 **Substitutes:** [setSpatializationEnabled](#setspatializationenabled)
 
-**Required permissions:** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**Required permissions:** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioSpatializationManager-setSpatializationEnabled(enable: boolean, callback: AsyncCallback<void>): void--><!--Device-AudioSpatializationManager-setSpatializationEnabled(enable: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -1904,7 +1904,7 @@ Sets the spatialization enabled or disabled. This method uses a promise to retur
 
 **Substitutes:** [setSpatializationEnabled](#setspatializationenabled)
 
-**Required permissions:** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**Required permissions:** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioSpatializationManager-setSpatializationEnabled(enable: boolean): Promise<void>--><!--Device-AudioSpatializationManager-setSpatializationEnabled(enable: boolean): Promise<void>-End-->
 
@@ -1960,7 +1960,7 @@ Set spatialization rendering scene type.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**Required permissions:** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioSpatializationManager-setSpatializationSceneType(spatializationSceneType: AudioSpatializationSceneType): void--><!--Device-AudioSpatializationManager-setSpatializationSceneType(spatializationSceneType: AudioSpatializationSceneType): void-End-->
 
@@ -2011,7 +2011,7 @@ Updates the spatial device state.
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS
+**Required permissions:** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
 
 <!--Device-AudioSpatializationManager-updateSpatialDeviceState(spatialDeviceState: AudioSpatialDeviceState): void--><!--Device-AudioSpatializationManager-updateSpatialDeviceState(spatialDeviceState: AudioSpatialDeviceState): void-End-->
 

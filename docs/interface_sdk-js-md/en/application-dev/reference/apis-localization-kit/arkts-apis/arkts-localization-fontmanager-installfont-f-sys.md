@@ -20,7 +20,7 @@ Installs a font file from a specified path into the system font library. This AP
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.UPDATE_FONT
+**Required permissions:** ohos.permission.UPDATE_FONT(only available for system applications)
 
 <!--Device-fontManager-function installFont(path: string): Promise<int>--><!--Device-fontManager-function installFont(path: string): Promise<int>-End-->
 

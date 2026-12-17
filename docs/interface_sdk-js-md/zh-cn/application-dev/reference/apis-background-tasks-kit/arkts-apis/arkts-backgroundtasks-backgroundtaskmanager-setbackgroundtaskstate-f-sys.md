@@ -16,7 +16,7 @@ function setBackgroundTaskState(stateInfo: BackgroundTaskStateInfo): void
 
 **起始版本：** 22
 
-**需要权限：** ohos.permission.SET_BACKGROUND_TASK_STATE
+**需要权限：** [ohos.permission.SET_BACKGROUND_TASK_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_background_task_state)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

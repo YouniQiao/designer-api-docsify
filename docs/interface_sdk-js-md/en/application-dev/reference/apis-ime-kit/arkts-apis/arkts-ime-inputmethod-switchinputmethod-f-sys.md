@@ -16,7 +16,7 @@ Switches the input method. This API uses a promise to return the result.
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.CONNECT_IME_ABILITY
+**Required permissions:** [ohos.permission.CONNECT_IME_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_ime_ability)
 
 <!--Device-inputMethod-function switchInputMethod(bundleName: string, subtypeId?: string): Promise<void>--><!--Device-inputMethod-function switchInputMethod(bundleName: string, subtypeId?: string): Promise<void>-End-->
 

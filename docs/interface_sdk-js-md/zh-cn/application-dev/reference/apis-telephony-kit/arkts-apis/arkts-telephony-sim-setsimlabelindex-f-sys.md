@@ -16,7 +16,7 @@ function setSimLabelIndex(simId: number, simLabelIndex: number): Promise<void>
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.SET_TELEPHONY_STATE
+**需要权限：** [ohos.permission.SET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_telephony_state)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 

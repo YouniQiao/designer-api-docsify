@@ -20,8 +20,6 @@ align: VerticalAlign
 
 设置相对于锚点组件的纵向对齐方式。
 
-Anonymous Object Rectification
-
 **类型：** [VerticalAlign](../arkts-apis/arkts-arkui-verticalalign-e.md)
 
 **起始版本：** 9
@@ -41,8 +39,6 @@ anchor: string
 ```
 
 设置作为锚点的组件的id值。
-
-Anonymous Object Rectification
 
 **类型：** string
 

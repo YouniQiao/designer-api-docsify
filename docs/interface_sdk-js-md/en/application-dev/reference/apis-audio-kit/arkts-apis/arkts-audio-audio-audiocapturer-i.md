@@ -1152,6 +1152,13 @@ Use case: This interface is invoked when the application no longer needs to dete
 | --- | --- | --- | --- |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[NoiseReductionModeChangeInfo](arkts-audio-audio-noisereductionmodechangeinfo-i.md)&gt; | No | Callback function, which is used to cancel subscription. If this parameter is not specified, all registered callbacks are canceled. <br>Default value: Default behavior: Cancel all registered noise reduction mode change callbacks by default. |
 
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [6800103](../errorcode-audio.md#6800103-unsupported-state) | Operation not permit at current state. |
+| [6800301](../errorcode-audio.md#6800301-system-error) | System error. An unexpected error occurred in audio system. |
+
 ## on('markReach')
 
 ```TypeScript
@@ -1501,6 +1508,14 @@ Use case: This API is applicable to scenarios where the application needs to det
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[NoiseReductionModeChangeInfo](arkts-audio-audio-noisereductionmodechangeinfo-i.md)&gt; | Yes | Callback used to return the noise reduction mode change information. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [6800102](../errorcode-audio.md#6800102-memory-allocation-failure) | Memory allocation failed. |
+| [6800103](../errorcode-audio.md#6800103-unsupported-state) | Operation not permit at current state. |
+| [6800301](../errorcode-audio.md#6800301-system-error) | System error. An unexpected error occurred in audio system. |
 
 ## release
 

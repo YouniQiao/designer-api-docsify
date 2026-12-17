@@ -16,7 +16,7 @@ Obtains the list of apps whose notification permission is restricted. This API u
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -16,7 +16,7 @@ function enableDynamicIcon(bundleName: string, moduleName: string): Promise<void
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.ACCESS_DYNAMIC_ICON
+**需要权限：** [ohos.permission.ACCESS_DYNAMIC_ICON](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dynamic_icon)
 
 <!--Device-bundleManager-function enableDynamicIcon(bundleName: string, moduleName: string): Promise<void>--><!--Device-bundleManager-function enableDynamicIcon(bundleName: string, moduleName: string): Promise<void>-End-->
 
@@ -89,7 +89,7 @@ function enableDynamicIcon(bundleName: string, moduleName: string, option?: Bund
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESS_DYNAMIC_ICON or (ohos.permission.ACCESS_DYNAMIC_ICON and ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS)
+**需要权限：** [ohos.permission.ACCESS_DYNAMIC_ICON](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dynamic_icon) or ([ohos.permission.ACCESS_DYNAMIC_ICON](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dynamic_icon) and [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts))
 
 <!--Device-bundleManager-function enableDynamicIcon(bundleName: string, moduleName: string, option?: BundleOptions): Promise<void>--><!--Device-bundleManager-function enableDynamicIcon(bundleName: string, moduleName: string, option?: BundleOptions): Promise<void>-End-->
 

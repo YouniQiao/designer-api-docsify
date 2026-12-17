@@ -20,7 +20,7 @@ function publish(request: NotificationRequest, userId: number, callback: AsyncCa
 
 **替代接口：** [publish](arkts-notification-notificationmanager-publish-f.md)(request: NotificationRequest, userId: number, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function publish(request: NotificationRequest, userId: number, callback: AsyncCallback<void>): void--><!--Device-notification-function publish(request: NotificationRequest, userId: number, callback: AsyncCallback<void>): void-End-->
 
@@ -85,7 +85,7 @@ function publish(request: NotificationRequest, userId: number): Promise<void>
 
 **替代接口：** [publish](arkts-notification-notificationmanager-publish-f.md)(request: NotificationRequest, userId: number)
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function publish(request: NotificationRequest, userId: number): Promise<void>--><!--Device-notification-function publish(request: NotificationRequest, userId: number): Promise<void>-End-->
 

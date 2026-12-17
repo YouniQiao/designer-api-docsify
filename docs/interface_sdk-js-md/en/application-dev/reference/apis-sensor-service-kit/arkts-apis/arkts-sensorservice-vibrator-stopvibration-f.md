@@ -16,7 +16,7 @@ Stops vibration in the specified mode. This API uses a promise to return the res
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.VIBRATE
+**Required permissions:** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 <!--Device-vibrator-function stopVibration(stopMode: VibratorStopMode): Promise<void>--><!--Device-vibrator-function stopVibration(stopMode: VibratorStopMode): Promise<void>-End-->
 
@@ -130,7 +130,7 @@ Stops vibration in the specified mode. This API uses an asynchronous callback to
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.VIBRATE
+**Required permissions:** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 <!--Device-vibrator-function stopVibration(stopMode: VibratorStopMode, callback: AsyncCallback<void>): void--><!--Device-vibrator-function stopVibration(stopMode: VibratorStopMode, callback: AsyncCallback<void>): void-End-->
 
@@ -249,7 +249,7 @@ Stops vibration in all modes. This API uses an asynchronous callback to return t
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.VIBRATE
+**Required permissions:** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -304,7 +304,7 @@ Stops vibration in all modes. This API uses a promise to return the result.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.VIBRATE
+**Required permissions:** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -355,7 +355,7 @@ Stops vibration based on the specified vibrator parameters. If no parameters are
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.VIBRATE
+**Required permissions:** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 <!--Device-vibrator-function stopVibration(param?: VibratorInfoParam): Promise<void>--><!--Device-vibrator-function stopVibration(param?: VibratorInfoParam): Promise<void>-End-->
 

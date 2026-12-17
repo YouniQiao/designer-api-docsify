@@ -16,7 +16,7 @@ Unsubscribes from the callback for listening to the 5A state.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.GET_NETWORK_INFO
+**Required permissions:** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -16,7 +16,7 @@ Mounts a volume. This API uses an asynchronous callback to return the result. Cu
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MOUNT_UNMOUNT_MANAGER
+**Required permissions:** [ohos.permission.MOUNT_UNMOUNT_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmount_unmount_manager)
 
 <!--Device-volumeManager-function mount(volumeId: string, callback: AsyncCallback<void>): void--><!--Device-volumeManager-function mount(volumeId: string, callback: AsyncCallback<void>): void-End-->
 
@@ -69,7 +69,7 @@ Mounts a volume. This API uses a promise to return the result. Currently, only t
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MOUNT_UNMOUNT_MANAGER
+**Required permissions:** [ohos.permission.MOUNT_UNMOUNT_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmount_unmount_manager)
 
 <!--Device-volumeManager-function mount(volumeId: string): Promise<void>--><!--Device-volumeManager-function mount(volumeId: string): Promise<void>-End-->
 

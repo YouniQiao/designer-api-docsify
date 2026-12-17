@@ -905,7 +905,7 @@ Customizes the capability of intercepting **Tabs** page switching. This callback
 This event is triggered when any of the following conditions is met:
 
 1. A new page is switched to by swiping the **TabContent**.
-2. Triggered when a new page is switched to through the  
+2. Triggered when a new page is switched to through the 
 **TabsController**.[changeIndex](arkts-arkui-tabs-comp-tabscontroller-c.md#changeindex) API.
 3. Triggered when a new page is switched to by dynamically changing the **index** attribute value.
 4. Triggered when a new page is switched to by tapping a tab bar tab.

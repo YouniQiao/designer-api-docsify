@@ -30,8 +30,8 @@ Creates an asset with the specified file name. This API uses a promise to return
 
 The file name must meet the following requirements:
 
-- A valid file name must include a base name and a supported image or video extension.  
-- The total length of the file name must be between 1 and 255 characters.  
+- A valid file name must include a base name and a supported image or video extension. 
+- The total length of the file name must be between 1 and 255 characters. 
 - The base name must not contain any invalid characters.
 
 Starting from API version 18, the following characters are considered invalid: \ / : * ? " &lt; &gt; |
@@ -40,7 +40,7 @@ For API versions 10 to 17, the following characters are considered invalid: . ..
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-PhotoAccessHelper-createAsset(displayName: string): Promise<PhotoAsset>--><!--Device-PhotoAccessHelper-createAsset(displayName: string): Promise<PhotoAsset>-End-->
 
@@ -102,8 +102,8 @@ Creates an asset with the specified file name and options. This API uses a promi
 
 The file name must meet the following requirements:
 
-- A valid file name must include a base name and a supported image or video extension.  
-- The total length of the file name must be between 1 and 255 characters.  
+- A valid file name must include a base name and a supported image or video extension. 
+- The total length of the file name must be between 1 and 255 characters. 
 - The base name must not contain any invalid characters.
 
 Starting from API version 18, the following characters are considered invalid: \ / : * ? " &lt; &gt; |
@@ -112,7 +112,7 @@ For API versions 10 to 17, the following characters are considered invalid: . ..
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-PhotoAccessHelper-createAsset(displayName: string, options: photoAccessHelper.PhotoCreateOptions): Promise<PhotoAsset>--><!--Device-PhotoAccessHelper-createAsset(displayName: string, options: photoAccessHelper.PhotoCreateOptions): Promise<PhotoAsset>-End-->
 
@@ -181,7 +181,7 @@ Obtains hidden albums based on the specified display mode and retrieval options.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO and ohos.permission.MANAGE_PRIVATE_PHOTOS
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo) and [ohos.permission.MANAGE_PRIVATE_PHOTOS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_private_photos)
 
 <!--Device-PhotoAccessHelper-getHiddenAlbums(      mode: photoAccessHelper.HiddenPhotosDisplayMode,      options?: photoAccessHelper.FetchOptions    ): Promise<FetchResult<Album>>--><!--Device-PhotoAccessHelper-getHiddenAlbums(      mode: photoAccessHelper.HiddenPhotosDisplayMode,      options?: photoAccessHelper.FetchOptions    ): Promise<FetchResult<Album>>-End-->
 
@@ -289,7 +289,7 @@ Query shared photo albums.
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.MANAGE_SHARE_PHOTO
+**Required permissions:** [ohos.permission.MANAGE_SHARE_PHOTO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_share_photo)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -330,7 +330,7 @@ Fetch shared photo assets.
 
 **Since:** 14
 
-**Required permissions:** ohos.permission.ACCESS_MEDIALIB_THUMB_DB
+**Required permissions:** [ohos.permission.ACCESS_MEDIALIB_THUMB_DB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_medialib_thumb_db)
 
 <!--Device-PhotoAccessHelper-getSharedPhotoAssets(options: photoAccessHelper.FetchOptions): Array<SharedPhotoAsset>--><!--Device-PhotoAccessHelper-getSharedPhotoAssets(options: photoAccessHelper.FetchOptions): Array<SharedPhotoAsset>-End-->
 

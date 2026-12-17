@@ -18,7 +18,7 @@ function getDLPGatheringPolicy(): Promise<GatheringPolicyType>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_DLP_FILE
+**需要权限：** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-dlpPermission-function getDLPGatheringPolicy(): Promise<GatheringPolicyType>--><!--Device-dlpPermission-function getDLPGatheringPolicy(): Promise<GatheringPolicyType>-End-->
 
@@ -70,7 +70,7 @@ function getDLPGatheringPolicy(callback: AsyncCallback<GatheringPolicyType>): vo
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_DLP_FILE
+**需要权限：** [ohos.permission.ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_dlp_file)
 
 <!--Device-dlpPermission-function getDLPGatheringPolicy(callback: AsyncCallback<GatheringPolicyType>): void--><!--Device-dlpPermission-function getDLPGatheringPolicy(callback: AsyncCallback<GatheringPolicyType>): void-End-->
 

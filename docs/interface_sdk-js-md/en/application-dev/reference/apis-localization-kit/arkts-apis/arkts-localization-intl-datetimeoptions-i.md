@@ -140,7 +140,7 @@ formatMatcher?: string
 
 Format matching algorithm. The value can be:
 
-- "basic": exact match.  
+- "basic": exact match. 
 - "best fit": best match.
 
 **Type:** string
@@ -275,7 +275,7 @@ localeMatcher?: string
 
 Locale matching algorithm. The value can be:
 
-- "lookup": exact match.  
+- "lookup": exact match. 
 - "best fit": best match.
 
 **Type:** string

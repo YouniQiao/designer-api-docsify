@@ -16,7 +16,7 @@ Registers a callback to be invoked when the device enters or exits hibernation.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.POWER_MANAGER
+**Required permissions:** [ohos.permission.POWER_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpower_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -18,8 +18,6 @@ Particle(particles: Particles<
 
 create a particle array.
 
-Anonymous Object Rectification.
-
 **Since:** 10
 
 **Model restriction:** This API can be used only in the stage model.

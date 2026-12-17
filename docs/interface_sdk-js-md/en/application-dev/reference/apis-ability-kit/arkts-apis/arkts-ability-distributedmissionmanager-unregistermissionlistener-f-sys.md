@@ -16,7 +16,7 @@ Unregisters a mission status listener. This API uses an asynchronous callback to
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_MISSIONS
+**Required permissions:** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -76,7 +76,7 @@ Unregisters a mission status listener. This API uses a promise to return the res
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_MISSIONS
+**Required permissions:** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 **Model restriction:** This API can be used only in the stage model.
 

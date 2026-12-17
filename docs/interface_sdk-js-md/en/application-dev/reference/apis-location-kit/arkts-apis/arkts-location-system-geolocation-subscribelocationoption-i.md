@@ -10,7 +10,7 @@ export interface SubscribeLocationOption
 
 **Substitutes:** [LocationRequest](arkts-location-geolocationmanager-locationrequest-i.md)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-unnamed-export interface SubscribeLocationOption--><!--Device-unnamed-export interface SubscribeLocationOption-End-->
 
@@ -52,6 +52,13 @@ Called when the listening fails.
 
 **Type:** (data: string, code: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | string | Yes |  |
+| code | number | Yes |  |
+
 **Since:** 3
 
 **Deprecated since:** 9
@@ -71,6 +78,12 @@ success: (data: GeolocationResponse) => void
 Called whenever the geographical location changes.
 
 **Type:** (data: GeolocationResponse) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | [GeolocationResponse](arkts-location-system-geolocation-geolocationresponse-i.md) | Yes |  |
 
 **Since:** 3
 

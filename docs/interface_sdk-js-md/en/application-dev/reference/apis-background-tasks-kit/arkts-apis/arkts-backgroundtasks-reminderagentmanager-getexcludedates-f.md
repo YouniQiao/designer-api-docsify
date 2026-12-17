@@ -16,7 +16,7 @@ Obtains all non-reminder dates for a recurring calendar reminder with a specific
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.PUBLISH_AGENT_REMINDER
+**Required permissions:** [ohos.permission.PUBLISH_AGENT_REMINDER](../../../security/AccessToken/permissions-for-all.md#ohospermissionpublish_agent_reminder)
 
 <!--Device-reminderAgentManager-function getExcludeDates(reminderId: int): Promise<Array<Date>>--><!--Device-reminderAgentManager-function getExcludeDates(reminderId: int): Promise<Array<Date>>-End-->
 

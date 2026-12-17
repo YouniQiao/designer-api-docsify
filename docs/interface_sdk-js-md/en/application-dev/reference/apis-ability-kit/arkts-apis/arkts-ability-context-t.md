@@ -6,7 +6,7 @@ export type Context = _Context
 
 Provides the context for the ability or application, which can be used to access application resources.
 
-**Type:** _Context
+**Type:** [_Context](../../apis-ability-kit/arkts-apis/arkts-ability-application/context.md)
 
 **Since:** 10
 

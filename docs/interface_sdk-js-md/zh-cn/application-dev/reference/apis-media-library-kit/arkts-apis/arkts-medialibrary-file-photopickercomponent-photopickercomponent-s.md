@@ -72,6 +72,12 @@ onDeselect?: (uri: string) => void
 
 **类型：** (uri: string) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| uri | string | 是 |  |
+
 **起始版本：** 12
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
@@ -89,6 +95,12 @@ onEnterPhotoBrowser?: (photoBrowserInfo: PhotoBrowserInfo) => boolean
 点击进入大图时产生的回调事件，将大图相关信息报给应用。不对返回值做特殊处理。
 
 **类型：** (photoBrowserInfo: PhotoBrowserInfo) =&gt; boolean
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| photoBrowserInfo | [PhotoBrowserInfo](arkts-medialibrary-file-photopickercomponent-photobrowserinfo-c.md) | 是 |  |
 
 **起始版本：** 12
 
@@ -146,6 +158,12 @@ onExitPhotoBrowser?: (photoBrowserInfo: PhotoBrowserInfo) => boolean
 
 **类型：** (photoBrowserInfo: PhotoBrowserInfo) =&gt; boolean
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| photoBrowserInfo | [PhotoBrowserInfo](arkts-medialibrary-file-photopickercomponent-photobrowserinfo-c.md) | 是 |  |
+
 **起始版本：** 12
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
@@ -163,6 +181,13 @@ onItemClicked?: (itemInfo: ItemInfo, clickType: ClickType) => boolean
 用户在picker组件中点击宫格产生的回调事件。点击图片（缩略图宫格）时，返回值为true则勾选此图片，否则不响应勾选，URI不授权；点击相机宫格，返回值为true则拉起系统相机，否则不拉起相机，由应用自行处理。
 
 **类型：** (itemInfo: ItemInfo, clickType: ClickType) =&gt; boolean
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| itemInfo | [ItemInfo](arkts-medialibrary-file-photopickercomponent-iteminfo-c.md) | 是 |  |
+| clickType | [ClickType](arkts-medialibrary-file-photopickercomponent-clicktype-e.md) | 是 |  |
 
 **起始版本：** 12
 
@@ -219,6 +244,12 @@ onPhotoBrowserChanged?: (browserItemInfo: BaseItemInfo) => boolean
 大图左右滑动时产生的回调事件，将大图相关信息报给应用。仅在多选模式下生效。不对返回值做特殊处理。
 
 **类型：** (browserItemInfo: BaseItemInfo) =&gt; boolean
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| browserItemInfo | [BaseItemInfo](arkts-medialibrary-file-photopickercomponent-baseiteminfo-c.md) | 是 |  |
 
 **起始版本：** 12
 
@@ -395,6 +426,12 @@ onSelect?: (uri: string) => void
 用户在Picker组件中勾选图片时产生的回调事件，将图片uri报给应用
 
 **类型：** (uri: string) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| uri | string | 是 |  |
 
 **起始版本：** 12
 

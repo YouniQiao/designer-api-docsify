@@ -30,7 +30,7 @@ Authorization result of a request event.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.AUTH_SERVICE_ACCESS
+**Required permissions:** [ohos.permission.AUTH_SERVICE_ACCESS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionauth_service_access)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -20,7 +20,7 @@ function setTimezone(timezone: string, callback: AsyncCallback<void>): void
 
 **替代接口：** [setTimezone](arkts-basicservices-systemdatetime-settimezone-f-sys.md)
 
-**需要权限：** ohos.permission.SET_TIME_ZONE
+**需要权限：** [ohos.permission.SET_TIME_ZONE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_time_zone)
 
 <!--Device-systemTime-function setTimezone(timezone: string, callback: AsyncCallback<void>): void--><!--Device-systemTime-function setTimezone(timezone: string, callback: AsyncCallback<void>): void-End-->
 
@@ -73,7 +73,7 @@ function setTimezone(timezone: string): Promise<void>
 
 **替代接口：** [setTimezone](arkts-basicservices-systemdatetime-settimezone-f-sys.md)
 
-**需要权限：** ohos.permission.SET_TIME_ZONE
+**需要权限：** [ohos.permission.SET_TIME_ZONE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_time_zone)
 
 <!--Device-systemTime-function setTimezone(timezone: string): Promise<void>--><!--Device-systemTime-function setTimezone(timezone: string): Promise<void>-End-->
 

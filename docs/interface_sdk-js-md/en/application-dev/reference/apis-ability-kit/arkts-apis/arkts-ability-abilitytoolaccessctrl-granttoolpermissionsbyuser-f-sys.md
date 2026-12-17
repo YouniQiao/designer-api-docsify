@@ -16,7 +16,7 @@ Grant tool permissions based on user authorization results. This function determ
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.MANAGE_TOOL_RUNTIME_PERMISSIONS
+**Required permissions:** [ohos.permission.MANAGE_TOOL_RUNTIME_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_tool_runtime_permissions)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 

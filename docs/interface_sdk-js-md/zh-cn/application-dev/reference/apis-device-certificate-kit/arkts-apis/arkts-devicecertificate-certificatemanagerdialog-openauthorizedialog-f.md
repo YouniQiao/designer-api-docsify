@@ -16,7 +16,7 @@ function openAuthorizeDialog(context: common.Context): Promise<string>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESS_CERT_MANAGER
+**需要权限：** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -81,7 +81,7 @@ function openAuthorizeDialog(context: common.Context, authorizeRequest: Authoriz
 
 **起始版本：** 22
 
-**需要权限：** ohos.permission.ACCESS_CERT_MANAGER
+**需要权限：** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -111,7 +111,7 @@ function openAuthorizeDialog(context: common.Context, authorizeRequest: Authoriz
 | [29700001](../errorcode-certManagerDialog.md#29700001-内部错误) | Internal error. Possible causes: 1. IPC communication failed; <br>2. Memory operation error; 3. File operation error; 4. Call other service failed. Please try again. |
 | [29700002](../errorcode-certManagerDialog.md#29700002-操作取消) | The user cancels the authorization. |
 | [29700006](../errorcode-certManagerDialog.md#29700006-入参校验失败) | Indicates that the input parameters validation failed. for example, the parameter format is incorrect or the value range is invalid. |
-| [29700007](../errorcode-certManagerDialog.md#29700007-无可用授权证书) | No available certificate for authorization. Possible causes:         1. No certificate matches the filter criteria;         2. All certificates have been deleted. |
+| [29700007](../errorcode-certManagerDialog.md#29700007-无可用授权证书) | No available certificate for authorization. Possible causes:  1. No certificate matches the filter criteria;  2. All certificates have been deleted. |
 
 **示例**
 

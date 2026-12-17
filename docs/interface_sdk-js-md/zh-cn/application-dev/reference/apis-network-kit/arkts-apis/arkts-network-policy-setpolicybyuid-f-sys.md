@@ -16,7 +16,7 @@ function setPolicyByUid(uid: number, policy: NetUidPolicy, callback: AsyncCallba
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_NET_STRATEGY
+**需要权限：** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function setPolicyByUid(uid: int, policy: NetUidPolicy, callback: AsyncCallback<void>): void--><!--Device-policy-function setPolicyByUid(uid: int, policy: NetUidPolicy, callback: AsyncCallback<void>): void-End-->
 
@@ -67,7 +67,7 @@ function setPolicyByUid(uid: number, policy: NetUidPolicy): Promise<void>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_NET_STRATEGY
+**需要权限：** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function setPolicyByUid(uid: int, policy: NetUidPolicy): Promise<void>--><!--Device-policy-function setPolicyByUid(uid: int, policy: NetUidPolicy): Promise<void>-End-->
 

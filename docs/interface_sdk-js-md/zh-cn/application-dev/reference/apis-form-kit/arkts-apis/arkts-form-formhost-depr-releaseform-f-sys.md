@@ -20,7 +20,7 @@ function releaseForm(formId: string, callback: AsyncCallback<void>): void
 
 **替代接口：** [releaseForm](arkts-form-formhost-releaseform-f-sys.md)
 
-**需要权限：** ohos.permission.REQUIRE_FORM
+**需要权限：** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function releaseForm(formId: string, callback: AsyncCallback<void>): void--><!--Device-formHost-function releaseForm(formId: string, callback: AsyncCallback<void>): void-End-->
 
@@ -68,7 +68,7 @@ function releaseForm(formId: string, isReleaseCache: boolean, callback: AsyncCal
 
 **替代接口：** [releaseForm](arkts-form-formhost-releaseform-f-sys.md)
 
-**需要权限：** ohos.permission.REQUIRE_FORM
+**需要权限：** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function releaseForm(formId: string, isReleaseCache: boolean, callback: AsyncCallback<void>): void--><!--Device-formHost-function releaseForm(formId: string, isReleaseCache: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -117,7 +117,7 @@ function releaseForm(formId: string, isReleaseCache?: boolean): Promise<void>
 
 **替代接口：** [releaseForm](arkts-form-formhost-releaseform-f-sys.md)
 
-**需要权限：** ohos.permission.REQUIRE_FORM
+**需要权限：** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function releaseForm(formId: string, isReleaseCache?: boolean): Promise<void>--><!--Device-formHost-function releaseForm(formId: string, isReleaseCache?: boolean): Promise<void>-End-->
 

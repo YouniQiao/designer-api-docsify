@@ -16,7 +16,7 @@ function activateOsAccount(admin: Want, accountId: number): Promise<void>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ENTERPRISE_INTERACT_ACROSS_LOCAL_ACCOUNTS
+**需要权限：** [ohos.permission.ENTERPRISE_INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_interact_across_local_accounts)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

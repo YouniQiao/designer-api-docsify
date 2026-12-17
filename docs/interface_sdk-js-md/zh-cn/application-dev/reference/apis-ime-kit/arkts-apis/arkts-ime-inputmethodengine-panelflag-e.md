@@ -6,11 +6,11 @@ export enum PanelFlag
 
 输入法面板状态类型枚举。<br>
 
-| 名称 | 值 | 说明 |  
-| ------------ | -- | ------------------ |  
-| FLG_FIXED | 0 | 固定态面板类型。 |  
-| FLG_FLOATING | 1 | 悬浮态面板类型。 |  
-| FLAG_CANDIDATE<sup>15+</sup> | 2 | 候选词态面板类型。 |  
+| 名称 | 值 | 说明 | 
+| ------------ | -- | ------------------ | 
+| FLG_FIXED | 0 | 固定态面板类型。 | 
+| FLG_FLOATING | 1 | 悬浮态面板类型。 | 
+| FLAG_CANDIDATE<sup>15+</sup> | 2 | 候选词态面板类型。 | 
 | FLAG_DETACHED<sup>26.1.0+</sup> | 3 | 分离态面板类型。 |
 
 **起始版本：** 10

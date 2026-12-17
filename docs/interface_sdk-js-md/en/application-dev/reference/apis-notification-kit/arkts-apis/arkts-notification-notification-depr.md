@@ -24,8 +24,8 @@ import { notification } from '@ohos.notification';
 
 | Name | Description |
 | --- | --- |
-| [addSlot](arkts-notification-notification-depr-addslot-f.md#addslot-3) | Adds a notification slot of a specified type. This API uses an asynchronous callback to return the result. |
-| [addSlot](arkts-notification-notification-depr-addslot-f.md#addslot-4) | Adds a notification slot of a specified type. This API uses a promise to return the result. |
+| [addSlot](arkts-notification-notification-depr-addslot-f.md#addslot-1) | Adds a notification slot of a specified type. This API uses an asynchronous callback to return the result. |
+| [addSlot](arkts-notification-notification-depr-addslot-f.md#addslot-2) | Adds a notification slot of a specified type. This API uses a promise to return the result. |
 | [cancel](arkts-notification-notification-depr-cancel-f.md#cancel-1) | Cancels a notification with the specified ID. This API uses an asynchronous callback to return the result. |
 | [cancel](arkts-notification-notification-depr-cancel-f.md#cancel-2) | Cancels a notification with the specified ID and label. This API uses an asynchronous callback to return the result. |
 | [cancel](arkts-notification-notification-depr-cancel-f.md#cancel-3) | Cancels a notification with the specified ID and optional label. This API uses a promise to return the result. |
@@ -93,8 +93,8 @@ import { notification } from '@ohos.notification';
 | [isNotificationEnabled](arkts-notification-notification-depr-isnotificationenabled-f-sys.md#isnotificationenabled-4) | Checks whether notification is enabled for this application. This API uses a promise to return the result. |
 | [isNotificationEnabled](arkts-notification-notification-depr-isnotificationenabled-f-sys.md#isnotificationenabled-5) | Checks whether notification is enabled for a specified user. This API uses an asynchronous callback to return the result. |
 | [isNotificationEnabled](arkts-notification-notification-depr-isnotificationenabled-f-sys.md#isnotificationenabled-6) | Checks whether notification is enabled for a specified user. This API uses a promise to return the result. |
-| [publish](arkts-notification-notification-depr-publish-f-sys.md#publish-3) | Publishes a notification to a specified user. This API uses an asynchronous callback to return the result. |
-| [publish](arkts-notification-notification-depr-publish-f-sys.md#publish-4) | Publishes a notification to a specified user. This API uses a promise to return the result. |
+| [publish](arkts-notification-notification-depr-publish-f-sys.md#publish-1) | Publishes a notification to a specified user. This API uses an asynchronous callback to return the result. |
+| [publish](arkts-notification-notification-depr-publish-f-sys.md#publish-2) | Publishes a notification to a specified user. This API uses a promise to return the result. |
 | [remove](arkts-notification-notification-depr-remove-f-sys.md#remove-1) | Removes a notification for a specified bundle. This API uses an asynchronous callback to return the result. |
 | [remove](arkts-notification-notification-depr-remove-f-sys.md#remove-2) | Removes a notification for a specified bundle. This API uses a promise to return the result. |
 | [remove](arkts-notification-notification-depr-remove-f-sys.md#remove-3) | Removes a notification for a specified bundle. This API uses an asynchronous callback to return the result. |

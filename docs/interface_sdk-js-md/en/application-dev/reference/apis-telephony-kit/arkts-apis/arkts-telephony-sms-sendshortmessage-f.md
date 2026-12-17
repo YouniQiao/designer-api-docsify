@@ -16,7 +16,7 @@ Sends an SMS message. This API uses an asynchronous callback to return the resul
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.SEND_MESSAGES
+**Required permissions:** [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 <!--Device-sms-function sendShortMessage(options: SendMessageOptions, callback: AsyncCallback<void>): void--><!--Device-sms-function sendShortMessage(options: SendMessageOptions, callback: AsyncCallback<void>): void-End-->
 
@@ -77,7 +77,7 @@ Sends an SMS message. This API uses a promise to return the result.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.SEND_MESSAGES
+**Required permissions:** [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 <!--Device-sms-function sendShortMessage(options: SendMessageOptions): Promise<void>--><!--Device-sms-function sendShortMessage(options: SendMessageOptions): Promise<void>-End-->
 

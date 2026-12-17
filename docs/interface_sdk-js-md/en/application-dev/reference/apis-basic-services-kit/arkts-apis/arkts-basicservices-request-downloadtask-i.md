@@ -33,7 +33,7 @@ Deletes the download task. This API uses an asynchronous callback to return the 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-DownloadTask-delete(callback: AsyncCallback<boolean>): void--><!--Device-DownloadTask-delete(callback: AsyncCallback<boolean>): void-End-->
 
@@ -93,7 +93,7 @@ Deletes the download task. This API uses a promise to return the result.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-DownloadTask-delete(): Promise<boolean>--><!--Device-DownloadTask-delete(): Promise<boolean>-End-->
 
@@ -150,7 +150,7 @@ Obtains the information about this download task. This API uses an asynchronous 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-DownloadTask-getTaskInfo(callback: AsyncCallback<DownloadInfo>): void--><!--Device-DownloadTask-getTaskInfo(callback: AsyncCallback<DownloadInfo>): void-End-->
 
@@ -210,7 +210,7 @@ Obtains the information about this download task. This API uses a promise to ret
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-DownloadTask-getTaskInfo(): Promise<DownloadInfo>--><!--Device-DownloadTask-getTaskInfo(): Promise<DownloadInfo>-End-->
 
@@ -268,7 +268,7 @@ Obtains the MIME type (that is, media type of resources in HTTP) of a download t
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-DownloadTask-getTaskMimeType(callback: AsyncCallback<string>): void--><!--Device-DownloadTask-getTaskMimeType(callback: AsyncCallback<string>): void-End-->
 
@@ -328,7 +328,7 @@ Obtains the MIME type (that is, media type of resources in HTTP) of a download t
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-DownloadTask-getTaskMimeType(): Promise<string>--><!--Device-DownloadTask-getTaskMimeType(): Promise<string>-End-->
 
@@ -757,7 +757,7 @@ Restores the download task. This API uses an asynchronous callback to return the
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-DownloadTask-restore(callback: AsyncCallback<boolean>): void--><!--Device-DownloadTask-restore(callback: AsyncCallback<boolean>): void-End-->
 
@@ -817,7 +817,7 @@ Restores the download task. This API uses a promise to return the result.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-DownloadTask-restore(): Promise<boolean>--><!--Device-DownloadTask-restore(): Promise<boolean>-End-->
 
@@ -875,7 +875,7 @@ Suspends this download task. You can use [restore](#restore) to restore the down
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-DownloadTask-suspend(callback: AsyncCallback<boolean>): void--><!--Device-DownloadTask-suspend(callback: AsyncCallback<boolean>): void-End-->
 
@@ -935,7 +935,7 @@ Suspends this download task. You can use [restore](#restore) to restore the down
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-DownloadTask-suspend(): Promise<boolean>--><!--Device-DownloadTask-suspend(): Promise<boolean>-End-->
 
@@ -992,7 +992,7 @@ Pauses this download task. This API uses an asynchronous callback to return the 
 
 **Substitutes:** [suspend](#suspend-1)(callback: AsyncCallback&lt;boolean&gt;)
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-DownloadTask-pause(callback: AsyncCallback<void>): void--><!--Device-DownloadTask-pause(callback: AsyncCallback<void>): void-End-->
 
@@ -1036,7 +1036,7 @@ Pauses this download task. This API uses a promise to return the result.
 
 **Substitutes:** [suspend](#suspend)()
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-DownloadTask-pause(): Promise<void>--><!--Device-DownloadTask-pause(): Promise<void>-End-->
 
@@ -1078,7 +1078,7 @@ Queries this download task. This API uses an asynchronous callback to return the
 
 **Substitutes:** [getTaskInfo](#gettaskinfo-1)(callback: AsyncCallback&lt;DownloadInfo&gt;)
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-DownloadTask-query(callback: AsyncCallback<DownloadInfo>): void--><!--Device-DownloadTask-query(callback: AsyncCallback<DownloadInfo>): void-End-->
 
@@ -1122,7 +1122,7 @@ Queries this download task. This API uses a promise to return the result.
 
 **Substitutes:** [getTaskInfo](#gettaskinfo)()
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-DownloadTask-query(): Promise<DownloadInfo>--><!--Device-DownloadTask-query(): Promise<DownloadInfo>-End-->
 
@@ -1164,7 +1164,7 @@ Queries the MIME type of this download task. This API uses an asynchronous callb
 
 **Substitutes:** [getTaskMimeType](#gettaskmimetype-1)(callback: AsyncCallback&lt;string&gt;)
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-DownloadTask-queryMimeType(callback: AsyncCallback<string>): void--><!--Device-DownloadTask-queryMimeType(callback: AsyncCallback<string>): void-End-->
 
@@ -1208,7 +1208,7 @@ Queries the MIME type of this download task. This API uses a promise to return t
 
 **Substitutes:** [getTaskMimeType](#gettaskmimetype)()
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-DownloadTask-queryMimeType(): Promise<string>--><!--Device-DownloadTask-queryMimeType(): Promise<string>-End-->
 
@@ -1250,7 +1250,7 @@ Deletes the download task. This API uses an asynchronous callback to return the 
 
 **Substitutes:** [delete](arkts-basicservices-request-uploadtask-i.md#delete-1)(callback: AsyncCallback&lt;boolean&gt;)
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-DownloadTask-remove(callback: AsyncCallback<boolean>): void--><!--Device-DownloadTask-remove(callback: AsyncCallback<boolean>): void-End-->
 
@@ -1294,7 +1294,7 @@ Deletes the download task. This API uses a promise to return the result.
 
 **Substitutes:** [delete](arkts-basicservices-request-uploadtask-i.md#delete)()
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-DownloadTask-remove(): Promise<boolean>--><!--Device-DownloadTask-remove(): Promise<boolean>-End-->
 
@@ -1336,7 +1336,7 @@ Restores the download task. This API uses an asynchronous callback to return the
 
 **Substitutes:** [restore](#restore-1)(callback: AsyncCallback&lt;boolean&gt;)
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-DownloadTask-resume(callback: AsyncCallback<void>): void--><!--Device-DownloadTask-resume(callback: AsyncCallback<void>): void-End-->
 
@@ -1380,7 +1380,7 @@ Restores the download task. This API uses a promise to return the result.
 
 **Substitutes:** [restore](#restore)()
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-DownloadTask-resume(): Promise<void>--><!--Device-DownloadTask-resume(): Promise<void>-End-->
 

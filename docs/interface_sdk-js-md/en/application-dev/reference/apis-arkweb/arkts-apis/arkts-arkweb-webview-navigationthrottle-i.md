@@ -8,19 +8,19 @@ Intercepts navigation requests at multiple phases. Implement this interface and 
 
 The four callbacks correspond to phases of the Chromium navigation pipeline.
 
-| Callback | Trigger | Valid NavigationInfo fields |  
-| --- | --- | --- |  
-| `willStartRequest` | Navigation is about to start, for example after a link click or a change to `location.href`. | `url`, `isMainFrame`, `hasUserGesture`, `pageTransition`, `requestMethod`, `isRendererInitiated` |  
-| `willRedirectRequest` | The server redirects navigation (301, 302, 307, or 308). | `url` (redirect target), `isMainFrame`, `hasUserGesture`, `isRedirect`, `pageTransition`, `requestMethod`, `isRendererInitiated`, `statusCode` |  
-| `willProcessResponse` | The server response headers arrive. | `url`, `isMainFrame`, `statusCode`, `mimeType`, `contentDisposition` |  
+| Callback | Trigger | Valid NavigationInfo fields | 
+| --- | --- | --- | 
+| `willStartRequest` | Navigation is about to start, for example after a link click or a change to `location.href`. | `url`, `isMainFrame`, `hasUserGesture`, `pageTransition`, `requestMethod`, `isRendererInitiated` | 
+| `willRedirectRequest` | The server redirects navigation (301, 302, 307, or 308). | `url` (redirect target), `isMainFrame`, `hasUserGesture`, `isRedirect`, `pageTransition`, `requestMethod`, `isRendererInitiated`, `statusCode` | 
+| `willProcessResponse` | The server response headers arrive. | `url`, `isMainFrame`, `statusCode`, `mimeType`, `contentDisposition` | 
 | `willFailRequest` | Navigation fails, for example because of a network disconnect or certificate error. | `url`, `isMainFrame`, `errorCode`, `errorDescription` |
 
 `hasUserGesture`, `pageTransition`, `requestMethod`, and `isRendererInitiated` are set in `willStartRequest` and retain their values in `willRedirectRequest` and later phases.
 
-Each callback receives a [NavigationInfo](arkts-arkweb-webview-navigationinfo-i.md) and a [DeferThrottleCallback](arkts-arkweb-webview-deferthrottlecallback-i.md), and returns a [NavigationThrottleAction](arkts-arkweb-webview-navigationthrottleaction-e.md):  
-- `PROCEED` allows navigation to continue as if no interceptor were registered.  
-- `CANCEL` cancels navigation and keeps the current document.  
-- `DEFER` pauses navigation. Use [DeferThrottleCallback](arkts-arkweb-webview-deferthrottlecallback-i.md) to resume or cancel it asynchronously.  
+Each callback receives a [NavigationInfo](arkts-arkweb-webview-navigationinfo-i.md) and a [DeferThrottleCallback](arkts-arkweb-webview-deferthrottlecallback-i.md), and returns a [NavigationThrottleAction](arkts-arkweb-webview-navigationthrottleaction-e.md): 
+- `PROCEED` allows navigation to continue as if no interceptor were registered. 
+- `CANCEL` cancels navigation and keeps the current document. 
+- `DEFER` pauses navigation. Use [DeferThrottleCallback](arkts-arkweb-webview-deferthrottlecallback-i.md) to resume or cancel it asynchronously. 
 In `willFailRequest`, `DEFER` is treated as `PROCEED`.
 
 > **NOTE:** 

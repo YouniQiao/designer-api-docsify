@@ -141,7 +141,7 @@ Obtains a specified share configuration item based on the URI. This API uses a p
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| uris | string[] | Yes | Array of URIs of the share configurations to obtain. **NOTE:** 1. Before API version 26.0.0, the maximum length of the array is 32; since API version 26.0.0, the maximum length of the array is         64. 2. The URI is in the fixed format `"datashareproxy://{bundleName}/{path}"`, where bundleName is the bundle name of the publisher app of the configuration, and path can be any value but must be unique within the same app. The string length cannot exceed 256 bytes. |
+| uris | string[] | Yes | Array of URIs of the share configurations to obtain. **NOTE:** 1. Before API version 26.0.0, the maximum length of the array is 32; since API version 26.0.0, the maximum length of the array is  64. 2. The URI is in the fixed format `"datashareproxy://{bundleName}/{path}"`, where bundleName is the bundle name of the publisher app of the configuration, and path can be any value but must be unique within the same app. The string length cannot exceed 256 bytes. |
 | config | [DataProxyConfig](arkts-arkdata-datashare-dataproxyconfig-i.md) | Yes | Configuration of the data proxy operation. Since API version 26.0.0, length of the obtained share configuration item value cannot exceed the maximum length limit configured in the **maxValueLength** field of [DataProxyConfig](arkts-arkdata-datashare-dataproxyconfig-i.md). When the limit is exceeded, the return value status code [DataProxyErrorCode](arkts-arkdata-datashare-dataproxyerrorcode-e.md) of the corresponding operation result is **OVER_LIMIT**. |
 
 **Return value:**
@@ -256,10 +256,10 @@ off(
 
 Unsubscribes from the change event of the proxy data corresponding to a specified URI.
 
-**API called in pairs**  
-- This API must be used after [on('dataChange')](#on) is called for subscription.  
-- To unregister a subscription, ensure that the **event**, **uris**, and **config** parameters are consistent  
-with those used during subscription.  
+**API called in pairs** 
+- This API must be used after [on('dataChange')](#on) is called for subscription. 
+- To unregister a subscription, ensure that the **event**, **uris**, and **config** parameters are consistent 
+with those used during subscription. 
 - If the **callback** parameter is not specified, all registered callbacks for the URI will be unsubscribed.
 
 **Since:** 20
@@ -328,11 +328,11 @@ on(
 
 Subscribes to the change event of the shared configuration corresponding to a specified URI. If the change event is subscribed, the subscriber will receive a callback notification that carries the data change type, changed URI, and changed content when the publisher modifies the configuration. This API uses an asynchronous callback to return the result. This function does not support cross-user notification subscription or subscription to unpublished configurations. If the permission is revoked after the subscription is successful, the subscriber will not be notified consequently.
 
-**API called in pairs**  
-- After subscription, you must call [off('dataChange')](#off) to unsubscribe when  
-it is no longer needed.  
-- To unsubscribe an event, ensure that the **event**, **uris**, **config**, and **callback** parameters are  
-consistent with those used during subscription.  
+**API called in pairs** 
+- After subscription, you must call [off('dataChange')](#off) to unsubscribe when 
+it is no longer needed. 
+- To unsubscribe an event, ensure that the **event**, **uris**, **config**, and **callback** parameters are 
+consistent with those used during subscription. 
 - Failure to unsubscribe may lead to memory leaks and resource occupation.
 
 **Since:** 20

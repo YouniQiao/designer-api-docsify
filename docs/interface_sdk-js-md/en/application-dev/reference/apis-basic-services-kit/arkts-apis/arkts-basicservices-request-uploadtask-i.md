@@ -33,7 +33,7 @@ Deletes the upload task. This API uses an asynchronous callback to return the re
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-UploadTask-delete(callback: AsyncCallback<boolean>): void--><!--Device-UploadTask-delete(callback: AsyncCallback<boolean>): void-End-->
 
@@ -78,7 +78,7 @@ Deletes the upload task. This API uses a promise to return the result.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-UploadTask-delete(): Promise<boolean>--><!--Device-UploadTask-delete(): Promise<boolean>-End-->
 
@@ -399,7 +399,7 @@ Deletes the upload task. This API uses an asynchronous callback to return the re
 
 **Substitutes:** [delete](#delete-1)(callback: AsyncCallback&lt;boolean&gt;)
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-UploadTask-remove(callback: AsyncCallback<boolean>): void--><!--Device-UploadTask-remove(callback: AsyncCallback<boolean>): void-End-->
 
@@ -445,7 +445,7 @@ Deletes the upload task. This API uses a promise to return the result.
 
 **Substitutes:** [delete](#delete)()
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-UploadTask-remove(): Promise<boolean>--><!--Device-UploadTask-remove(): Promise<boolean>-End-->
 

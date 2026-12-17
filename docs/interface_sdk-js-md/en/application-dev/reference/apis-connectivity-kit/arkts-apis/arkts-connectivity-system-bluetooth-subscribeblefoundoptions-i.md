@@ -26,6 +26,13 @@ SubscribeBLEFoundOptions failed
 
 **Type:** (data: string, code: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | string | Yes |  |
+| code | number | Yes |  |
+
 **Since:** 6
 
 **Model restriction:** This API can be used only in the FA model.
@@ -43,6 +50,12 @@ success: (data: BLEFoundResponse) => void
 SubscribeBLEFoundOptions success
 
 **Type:** (data: BLEFoundResponse) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | [BLEFoundResponse](arkts-connectivity-system-bluetooth-blefoundresponse-i.md) | Yes |  |
 
 **Since:** 6
 

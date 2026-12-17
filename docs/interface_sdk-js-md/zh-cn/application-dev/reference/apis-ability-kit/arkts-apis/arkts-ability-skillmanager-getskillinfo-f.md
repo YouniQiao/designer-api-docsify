@@ -21,7 +21,7 @@ function getSkillInfo(bundleName: string, moduleName: string, skillName: string,
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.MANAGE_SKILL_PRIVILEGE or ohos.permission.MANAGE_SKILL
+**需要权限：** [ohos.permission.MANAGE_SKILL_PRIVILEGE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_skill_privilege) or [ohos.permission.MANAGE_SKILL](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_skill)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

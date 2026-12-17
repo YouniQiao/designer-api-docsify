@@ -16,7 +16,7 @@ function getSessionDescriptorsForAudioZone(userId: number): Promise<Array<Readon
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.MANAGE_MEDIA_RESOURCES
+**需要权限：** [ohos.permission.MANAGE_MEDIA_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_media_resources)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -16,7 +16,7 @@ function getUserRecognitionMgr(): UserRecognitionMgr | null
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.ACCESS_USER_PASSIVE_RECOGNITION
+**需要权限：** [ohos.permission.ACCESS_USER_PASSIVE_RECOGNITION](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_user_passive_recognition)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

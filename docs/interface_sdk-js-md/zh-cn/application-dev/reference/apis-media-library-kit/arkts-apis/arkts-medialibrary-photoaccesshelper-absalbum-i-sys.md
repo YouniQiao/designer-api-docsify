@@ -28,7 +28,7 @@ getSharedPhotoAssets(options: FetchOptions): Array<SharedPhotoAsset>
 
 **起始版本：** 13
 
-**需要权限：** ohos.permission.ACCESS_MEDIALIB_THUMB_DB
+**需要权限：** [ohos.permission.ACCESS_MEDIALIB_THUMB_DB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_medialib_thumb_db)
 
 <!--Device-AbsAlbum-getSharedPhotoAssets(options: FetchOptions): Array<SharedPhotoAsset>--><!--Device-AbsAlbum-getSharedPhotoAssets(options: FetchOptions): Array<SharedPhotoAsset>-End-->
 

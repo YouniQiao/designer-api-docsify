@@ -4,7 +4,6 @@
 interface AudioPlayer
 ```
 
-
 > **说明：** 
 > 
 > 从API version 6开始支持，从API version 9开始废弃，建议使用[AVPlayer](arkts-media-media-avplayer-i.md)替代。
@@ -544,7 +543,7 @@ ohos.permission.READ_MEDIA 或 ohos.permission.INTERNET。
 
 **替代接口：** [url](arkts-media-media-avplayer-i.md#url)
 
-**需要权限：** ohos.permission.READ_MEDIA or ohos.permission.INTERNET
+**需要权限：** [ohos.permission.READ_MEDIA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_media) or [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-AudioPlayer-src: string--><!--Device-AudioPlayer-src: string-End-->
 

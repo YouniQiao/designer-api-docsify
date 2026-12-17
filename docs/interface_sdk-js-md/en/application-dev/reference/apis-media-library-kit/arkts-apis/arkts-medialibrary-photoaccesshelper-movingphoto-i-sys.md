@@ -28,7 +28,7 @@ Checks whether the video of the moving photo is ready. This API uses a promise t
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-MovingPhoto-isVideoReady(): Promise<boolean>--><!--Device-MovingPhoto-isVideoReady(): Promise<boolean>-End-->
 

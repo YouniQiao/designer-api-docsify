@@ -16,7 +16,7 @@ Unregister the previously registered CLI hook. The hook object must be the same 
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.REGISTER_AGENT_HOOK
+**Required permissions:** ohos.permission.REGISTER_AGENT_HOOK(only available for system applications)
 
 **Model restriction:** This API can be used only in the stage model.
 

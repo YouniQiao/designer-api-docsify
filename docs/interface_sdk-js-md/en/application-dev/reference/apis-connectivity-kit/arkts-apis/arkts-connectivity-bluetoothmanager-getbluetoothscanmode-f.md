@@ -21,8 +21,8 @@ Obtains the Bluetooth scanning mode of a device. On API 10 and above, the permis
 **Substitutes:** [getBluetoothScanMode](arkts-connectivity-connection-getbluetoothscanmode-f.md)
 
 **Required permissions:** 
-- API version 10 and later: ohos.permission.ACCESS_BLUETOOTH
-- API version 9: ohos.permission.USE_BLUETOOTH
+- API version 10 and later: [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
+- API version 9: [ohos.permission.USE_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissionuse_bluetooth)
 
 <!--Device-bluetoothManager-function getBluetoothScanMode(): ScanMode--><!--Device-bluetoothManager-function getBluetoothScanMode(): ScanMode-End-->
 

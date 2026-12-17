@@ -16,7 +16,7 @@ function getAllBundleInfo(bundleFlags: number, callback: AsyncCallback<Array<Bun
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_INSTALLED_BUNDLE_LIST
+**需要权限：** [ohos.permission.GET_INSTALLED_BUNDLE_LIST](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionget_installed_bundle_list)
 
 <!--Device-bundleManager-function getAllBundleInfo(bundleFlags: int, callback: AsyncCallback<Array<BundleInfo>>): void--><!--Device-bundleManager-function getAllBundleInfo(bundleFlags: int, callback: AsyncCallback<Array<BundleInfo>>): void-End-->
 
@@ -80,7 +80,7 @@ function getAllBundleInfo(bundleFlags: number, userId: number, callback: AsyncCa
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_INSTALLED_BUNDLE_LIST
+**需要权限：** [ohos.permission.GET_INSTALLED_BUNDLE_LIST](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionget_installed_bundle_list)
 
 <!--Device-bundleManager-function getAllBundleInfo(bundleFlags: int, userId: int, callback: AsyncCallback<Array<BundleInfo>>): void--><!--Device-bundleManager-function getAllBundleInfo(bundleFlags: int, userId: int, callback: AsyncCallback<Array<BundleInfo>>): void-End-->
 
@@ -147,7 +147,7 @@ function getAllBundleInfo(bundleFlags: number, userId?: number): Promise<Array<B
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.GET_INSTALLED_BUNDLE_LIST
+**需要权限：** [ohos.permission.GET_INSTALLED_BUNDLE_LIST](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionget_installed_bundle_list)
 
 <!--Device-bundleManager-function getAllBundleInfo(bundleFlags: int, userId?: int): Promise<Array<BundleInfo>>--><!--Device-bundleManager-function getAllBundleInfo(bundleFlags: int, userId?: int): Promise<Array<BundleInfo>>-End-->
 
@@ -174,7 +174,7 @@ function getAllBundleInfo(bundleFlags: number, userId?: number): Promise<Array<B
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission denied, non-system app called system api. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified; 2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified; 2. Incorrect parameter types. |
 | [17700004](../errorcode-bundle.md#17700004-指定的用户不存在) | The specified user ID is not found. |
 
 <!--Del-->

@@ -16,7 +16,7 @@ function getAllMainWindowInfo(): Promise<Array<MainWindowInfo>>
 
 **起始版本：** 21
 
-**需要权限：** ohos.permission.CUSTOM_SCREEN_CAPTURE
+**需要权限：** [ohos.permission.CUSTOM_SCREEN_CAPTURE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissioncustom_screen_capture)
 
 <!--Device-window-function getAllMainWindowInfo(): Promise<Array<MainWindowInfo>>--><!--Device-window-function getAllMainWindowInfo(): Promise<Array<MainWindowInfo>>-End-->
 

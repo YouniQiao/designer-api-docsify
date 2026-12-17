@@ -26,7 +26,7 @@ This API can only be used to update continuous tasks that were requested via the
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.KEEP_BACKGROUND_RUNNING
+**Required permissions:** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -105,7 +105,7 @@ a failure message is returned.
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.KEEP_BACKGROUND_RUNNING
+**Required permissions:** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **Atomic service API:** This API can be used in atomic services since API version 26.0.0.
 

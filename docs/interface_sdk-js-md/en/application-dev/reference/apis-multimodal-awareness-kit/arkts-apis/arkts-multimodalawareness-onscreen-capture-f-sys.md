@@ -17,18 +17,18 @@ Proactively triggers screen content awareness to obtain page information.
 
 The capList capability list supported by the capture API is as follows:
 
-|capList Capability List|Description|  
-| ---- | ------ |  
-|UiImage|Obtains the sub-image information in the page.|  
-|QuickSnap|Obtains the screenshot information.|  
+|capList Capability List|Description| 
+| ---- | ------ | 
+|UiImage|Obtains the sub-image information in the page.| 
+|QuickSnap|Obtains the screenshot information.| 
 |UiTree|Obtains the page JSON tree information.<br> **Since:** 26.0.0|
 
 **Since:** 23
 
 **Required permissions:** 
-- API version 26 and later: ohos.permission.GET_SCREEN_CONTENT or ohos.permission.ONSCREEN_AWARENESS
+- API version 26 and later: [ohos.permission.GET_SCREEN_CONTENT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_screen_content) or [ohos.permission.ONSCREEN_AWARENESS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissiononscreen_awareness)
 - API version 25: N/A
-- API versions 23 to 24: ohos.permission.GET_SCREEN_CONTENT
+- API versions 23 to 24: [ohos.permission.GET_SCREEN_CONTENT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_screen_content)
 
 **Model restriction:** This API can be used only in the stage model.
 

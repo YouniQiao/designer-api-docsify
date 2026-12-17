@@ -30,7 +30,7 @@ Obtains a complete barcode tag. This API uses a promise to return the result.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **Atomic service API:** This API can be used in atomic services since API version 18.
 

@@ -16,7 +16,7 @@ This interface is used to obtain the public key ID information supported by the 
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.GET_TELEPHONY_ESIM_STATE
+**Required permissions:** [ohos.permission.GET_TELEPHONY_ESIM_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_telephony_esim_state)
 
 <!--Device-eSIM-function getSupportedPkids(slotId: int) : Promise<string>--><!--Device-eSIM-function getSupportedPkids(slotId: int) : Promise<string>-End-->
 

@@ -20,7 +20,7 @@ Register application state observer.
 
 **Substitutes:** [on](arkts-ability-appmanager-on-f.md)
 
-**Required permissions:** ohos.permission.RUNNING_STATE_OBSERVER
+**Required permissions:** [ohos.permission.RUNNING_STATE_OBSERVER](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionrunning_state_observer)
 
 <!--Device-appManager-function registerApplicationStateObserver(observer: ApplicationStateObserver): number--><!--Device-appManager-function registerApplicationStateObserver(observer: ApplicationStateObserver): number-End-->
 

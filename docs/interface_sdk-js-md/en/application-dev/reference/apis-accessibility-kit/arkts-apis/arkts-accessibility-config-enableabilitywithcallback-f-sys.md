@@ -22,7 +22,7 @@ When the accessibility extension process is abnormally disconnected, the onDisco
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.WRITE_ACCESSIBILITY_CONFIG
+**Required permissions:** [ohos.permission.WRITE_ACCESSIBILITY_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionwrite_accessibility_config)
 
 **Model restriction:** This API can be used only in the stage model.
 

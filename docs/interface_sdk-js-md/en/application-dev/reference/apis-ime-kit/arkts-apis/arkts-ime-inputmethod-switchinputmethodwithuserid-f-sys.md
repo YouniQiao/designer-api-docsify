@@ -16,7 +16,7 @@ Switches the input method. This API uses a promise to return the result.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.CONNECT_IME_ABILITY
+**Required permissions:** [ohos.permission.CONNECT_IME_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_ime_ability)
 
 **Model restriction:** This API can be used only in the stage model.
 

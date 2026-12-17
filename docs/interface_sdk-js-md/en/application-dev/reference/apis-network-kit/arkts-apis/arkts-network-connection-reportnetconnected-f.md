@@ -22,7 +22,7 @@ Reports the network availability to the network management module. This API uses
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.GET_NETWORK_INFO and ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info) and [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-connection-function reportNetConnected(netHandle: NetHandle, callback: AsyncCallback<void>): void--><!--Device-connection-function reportNetConnected(netHandle: NetHandle, callback: AsyncCallback<void>): void-End-->
 
@@ -69,7 +69,7 @@ Reports that the network is available to the network management module. This API
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.GET_NETWORK_INFO and ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info) and [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-connection-function reportNetConnected(netHandle: NetHandle): Promise<void>--><!--Device-connection-function reportNetConnected(netHandle: NetHandle): Promise<void>-End-->
 

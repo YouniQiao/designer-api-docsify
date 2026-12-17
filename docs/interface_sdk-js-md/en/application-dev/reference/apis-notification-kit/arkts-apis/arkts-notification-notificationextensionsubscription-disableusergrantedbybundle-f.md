@@ -16,7 +16,7 @@ Disables the switch status of a specified app in the list of obtained local noti
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.SUBSCRIBE_NOTIFICATION
+**Required permissions:** [ohos.permission.SUBSCRIBE_NOTIFICATION](../../../security/AccessToken/restricted-permissions.md#ohospermissionsubscribe_notification)
 
 **Model restriction:** This API can be used only in the stage model.
 

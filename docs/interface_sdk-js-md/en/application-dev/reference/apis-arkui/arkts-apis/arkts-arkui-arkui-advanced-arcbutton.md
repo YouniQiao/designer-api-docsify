@@ -9,6 +9,12 @@ The arc button component provides emphasized, normal, and custom style buttons, 
  > In API version 22 and earlier versions, a compilation warning will be reported when this component is
  > used on phones, PCs, 2-in-1 devices, tablets, and TVs, but the component can still run properly.
 
+## Modules to Import
+
+```TypeScript
+import { ArcButton, ArcButtonOptions, ArcButtonProgressConfig, ArcButtonPosition, ArcButtonStyleMode, ArcButtonStatus } from '@kit.ArkUI';
+```
+
 ## Child Components
 
 Not supported
@@ -20,12 +26,6 @@ The [universal attributes](../arkts-components/arkts-arkui-common-comp-commonmet
 ## Events
 
 Among the universal events, the [click event](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md) and [touch event](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md) are supported.
-
-## Modules to Import
-
-```TypeScript
-import { ArcButton, ArcButtonOptions, ArcButtonProgressConfig, ArcButtonPosition, ArcButtonStyleMode, ArcButtonStatus } from '@kit.ArkUI';
-```
 
 ## Summary
 

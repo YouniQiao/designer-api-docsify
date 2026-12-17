@@ -18,7 +18,7 @@ Switches to another subtype of this input method. This API uses an asynchronous 
 
 **Required permissions:** 
 - API version 11 and later: N/A
-- API versions 9 to 10: ohos.permission.CONNECT_IME_ABILITY
+- API versions 9 to 10: [ohos.permission.CONNECT_IME_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_ime_ability)
 
 <!--Device-inputMethod-function switchCurrentInputMethodSubtype(target: InputMethodSubtype, callback: AsyncCallback<boolean>): void--><!--Device-inputMethod-function switchCurrentInputMethodSubtype(target: InputMethodSubtype, callback: AsyncCallback<boolean>): void-End-->
 
@@ -83,7 +83,7 @@ Switches to another subtype of this input method. This API uses a promise to ret
 
 **Required permissions:** 
 - API version 11 and later: N/A
-- API versions 9 to 10: ohos.permission.CONNECT_IME_ABILITY
+- API versions 9 to 10: [ohos.permission.CONNECT_IME_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_ime_ability)
 
 <!--Device-inputMethod-function switchCurrentInputMethodSubtype(target: InputMethodSubtype): Promise<boolean>--><!--Device-inputMethod-function switchCurrentInputMethodSubtype(target: InputMethodSubtype): Promise<boolean>-End-->
 

@@ -349,7 +349,7 @@ Restores the main window of the application and loads the specified page. This A
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.USE_FLOAT_BALL
+**Required permissions:** [ohos.permission.USE_FLOAT_BALL](../../../security/AccessToken/restricted-permissions.md#ohospermissionuse_float_ball)
 
 <!--Device-FloatingBallController-restoreMainWindow(want: Want): Promise<void>--><!--Device-FloatingBallController-restoreMainWindow(want: Want): Promise<void>-End-->
 
@@ -379,7 +379,7 @@ Restores the main window of the application and loads the specified page. This A
 | [1300023](../errorcode-window.md#1300023-internal-error-of-the-floating-ball) | Floating ball internal error. Possible cause: System error, such as a null pointer, insufficient memory. |
 | [1300024](../errorcode-window.md#1300024-abnormal-floating-ball-window-state) | The floating ball window state is abnormal. Possible causes: <br>1.The floating ball controller has been destroyed. <br>2.The floating ball window is not created or has been destroyed. |
 | [1300025](../errorcode-window.md#1300025-unsupported-operation-in-the-current-floating-ball-state) | The floating ball state does not support this operation. Possible cause: The floating ball is not started. |
-| [1300026](../errorcode-window.md#1300026-failure-in-launch-an-application-window-via-a-floating-ball) | Failed to restore the main window. Possible causes:         1. Invalid parameter. The provided bundleName does not match the caller's application bundleName.         2. The application lacks the ohos.permission.AUTO_RESTORE_MAIN_WINDOW permission, and no user interaction (click) on the floating ball has occurred. |
+| [1300026](../errorcode-window.md#1300026-failure-in-launch-an-application-window-via-a-floating-ball) | Failed to restore the main window. Possible causes:  1. Invalid parameter. The provided bundleName does not match the caller's application bundleName.  2. The application lacks the ohos.permission.AUTO_RESTORE_MAIN_WINDOW permission, and no user interaction (click) on the floating ball has occurred. |
 
 **Examples**
 
@@ -412,10 +412,10 @@ setFloatingBallVisibilityInApp(isVisible: boolean): Promise<void>
 
 Sets whether the floating ball is visible in the application. This API uses a promise to return the result.
 
-- When the application is on the recent tasks screen (the [lifecycle state](../../../windowmanager/window-lifecycle.md#lifecycle-states-of-an-apps-main-window) is **PAUSED**), the floating ball is invisible.  
-- By default (when this API is not called) or when this API is called with the value **true** passed in, the  
-floating ball is visible except on the recent tasks screen.  
-- When this API is called with the value **false** passed in, the floating ball is invisible when the application  
+- When the application is on the recent tasks screen (the [lifecycle state](../../../windowmanager/window-lifecycle.md#lifecycle-states-of-an-apps-main-window) is **PAUSED**), the floating ball is invisible. 
+- By default (when this API is not called) or when this API is called with the value **true** passed in, the 
+floating ball is visible except on the recent tasks screen. 
+- When this API is called with the value **false** passed in, the floating ball is invisible when the application 
 is in the foreground (the [lifecycle state](../../../windowmanager/window-lifecycle.md#lifecycle-states-of-an-apps-main-window) is **SHOWN** or **RESUMED**) and is visible when the application is in the background (the [lifecycle state](../../../windowmanager/window-lifecycle.md#lifecycle-states-of-an-apps-main-window) is **HIDDEN**).
 
 **Since:** 24
@@ -469,7 +469,7 @@ Starts the floating ball. This API uses a promise to return the result.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.USE_FLOAT_BALL
+**Required permissions:** [ohos.permission.USE_FLOAT_BALL](../../../security/AccessToken/restricted-permissions.md#ohospermissionuse_float_ball)
 
 <!--Device-FloatingBallController-startFloatingBall(params: FloatingBallParams): Promise<void>--><!--Device-FloatingBallController-startFloatingBall(params: FloatingBallParams): Promise<void>-End-->
 

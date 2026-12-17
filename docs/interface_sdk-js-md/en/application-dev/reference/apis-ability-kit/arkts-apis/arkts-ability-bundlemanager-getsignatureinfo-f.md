@@ -16,7 +16,7 @@ Obtains the [signature information](../../../reference/apis-ability-kit/js-apis-
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.GET_SIGNATURE_INFO
+**Required permissions:** [ohos.permission.GET_SIGNATURE_INFO](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_signature_info)
 
 <!--Device-bundleManager-function getSignatureInfo(uid: int): SignatureInfo--><!--Device-bundleManager-function getSignatureInfo(uid: int): SignatureInfo-End-->
 

@@ -14,7 +14,7 @@ function moveMainWindowToTargetDisplay(displayId: number, windowId: number, user
 
 将指定的主窗口迁移到指定的屏幕上。使用Promise异步回调。
 
-- 对于[主屏](../../../displaymanager/display-terminology.md#主屏)/[扩展屏](../../../displaymanager/display-terminology.md#扩展屏)与[虚拟屏](../../../displaymanager/display-terminology.md#虚拟屏)之间以及虚拟屏与虚拟屏之间的窗口迁移，仅主窗及其子窗会一起被迁移到对应屏幕上且被抬升，如果存在子窗，最上层可获焦子窗会获取焦点，否则主窗口获焦。  
+- 对于[主屏](../../../displaymanager/display-terminology.md#主屏)/[扩展屏](../../../displaymanager/display-terminology.md#扩展屏)与[虚拟屏](../../../displaymanager/display-terminology.md#虚拟屏)之间以及虚拟屏与虚拟屏之间的窗口迁移，仅主窗及其子窗会一起被迁移到对应屏幕上且被抬升，如果存在子窗，最上层可获焦子窗会获取焦点，否则主窗口获焦。 
 - 对于主屏与扩展屏之间的窗口迁移，只会将主窗口迁移到对应屏幕，抬升并获取焦点。
 
 <!--RP3--><!--RP3End-->
@@ -52,8 +52,8 @@ function moveMainWindowToTargetDisplay(displayId: number, windowId: number, user
 | [1300002](../errorcode-window.md#1300002-窗口状态异常) | This window state is abnormal. Possible cause: The window is not found or has been destroyed. |
 | [1300003](../errorcode-window.md#1300003-系统服务工作异常) | This window manager service works abnormally. |
 | [1300004](../errorcode-window.md#1300004-无权限操作) | Unauthorized operation. Possible cause: The window is not a main window. |
-| [1300008](../errorcode-window.md#1300008-显示设备异常) | Invalid display. Possible cause:         1. DisplayId is a negative number or not exists. |
-| [1300016](../errorcode-window.md#1300016-参数错误) | Parameter error. Possible cause:         1. The userId is not exist. |
+| [1300008](../errorcode-window.md#1300008-显示设备异常) | Invalid display. Possible cause:  1. DisplayId is a negative number or not exists. |
+| [1300016](../errorcode-window.md#1300016-参数错误) | Parameter error. Possible cause:  1. The userId is not exist. |
 
 <!--Del-->
 **示例**

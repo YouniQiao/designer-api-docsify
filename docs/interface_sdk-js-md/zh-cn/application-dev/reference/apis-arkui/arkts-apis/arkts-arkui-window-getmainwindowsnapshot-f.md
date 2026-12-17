@@ -17,7 +17,7 @@ function getMainWindowSnapshot(windowId: Array<number>, config: WindowSnapshotCo
 
 **起始版本：** 21
 
-**需要权限：** ohos.permission.CUSTOM_SCREEN_CAPTURE
+**需要权限：** [ohos.permission.CUSTOM_SCREEN_CAPTURE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissioncustom_screen_capture)
 
 <!--Device-window-function getMainWindowSnapshot(windowId: Array<int>, config: WindowSnapshotConfiguration):    Promise<Array<image.PixelMap | undefined>>--><!--Device-window-function getMainWindowSnapshot(windowId: Array<int>, config: WindowSnapshotConfiguration):    Promise<Array<image.PixelMap | undefined>>-End-->
 

@@ -38,7 +38,7 @@ Writes event information to the event file. This API uses a promise to return th
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified.         2. Incorrect parameter types.         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified.  2. Incorrect parameter types.  3. Parameter verification failed. |
 | [11200001](../errorcode-hisysevent-sys.md#11200001-illegal-event-domain) | Invalid event domain. |
 | [11200002](../errorcode-hisysevent-sys.md#11200002-illegal-event-name) | Invalid event name. |
 | [11200003](../errorcode-hisysevent-sys.md#11200003-environment-error) | Abnormal environment. |
@@ -113,7 +113,7 @@ Writes event information to the event file. This API uses an asynchronous callba
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified.         2. Incorrect parameter types.         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified.  2. Incorrect parameter types.  3. Parameter verification failed. |
 | [11200001](../errorcode-hisysevent-sys.md#11200001-illegal-event-domain) | Invalid event domain. |
 | [11200002](../errorcode-hisysevent-sys.md#11200002-illegal-event-name) | Invalid event name. |
 | [11200003](../errorcode-hisysevent-sys.md#11200003-environment-error) | Abnormal environment. |

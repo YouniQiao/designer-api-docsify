@@ -17,7 +17,7 @@ Query all tool summary information. The summary information only contains the fi
 **Since:** 26.1.0
 
 **Required permissions:** 
-- API version 26 and later: ohos.permission.QUERY_CLI_TOOL or ohos.permission.QUERY_PUBLIC_CLI_TOOL
+- API version 26 and later: ohos.permission.QUERY_CLI_TOOL(only available for system applications) or [ohos.permission.QUERY_PUBLIC_CLI_TOOL](../../../security/AccessToken/permissions-for-all.md#ohospermissionquery_public_cli_tool)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -36,4 +36,4 @@ Query all tool summary information. The summary information only contains the fi
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [35600050](../errorcode-ability.md#35600050-occasional-error) | System Error. 1. Connect to system service failed;         2. System service failed to communicate with dependency module. |
+| [35600050](../errorcode-ability.md#35600050-occasional-error) | System Error. 1. Connect to system service failed;  2. System service failed to communicate with dependency module. |

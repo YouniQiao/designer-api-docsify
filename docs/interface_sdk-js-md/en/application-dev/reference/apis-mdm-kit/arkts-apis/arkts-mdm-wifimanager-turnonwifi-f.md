@@ -20,7 +20,7 @@ In the following scenario, attempting to enable Wi-Fi using this API will fail, 
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_WIFI
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_WIFI](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_wifi)
 
 **Model restriction:** This API can be used only in the stage model.
 

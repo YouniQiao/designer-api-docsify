@@ -20,7 +20,7 @@ function getUserRestrictedForAccount(admin: Want | null, settingsItem: string, a
 
 **替代接口：** [getUserRestrictedForAccount](arkts-mdm-restrictions-getuserrestrictedforaccount-f.md)(admin: Want | null, settingsItem: SettingsForAccount, accountId: number)
 
-**需要权限：** ohos.permission.ENTERPRISE_SET_USER_RESTRICTION
+**需要权限：** [ohos.permission.ENTERPRISE_SET_USER_RESTRICTION](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_user_restriction)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -85,7 +85,7 @@ function getUserRestrictedForAccount(admin: Want | null, settingsItem: SettingsF
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ENTERPRISE_SET_USER_RESTRICTION
+**需要权限：** [ohos.permission.ENTERPRISE_SET_USER_RESTRICTION](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_user_restriction)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

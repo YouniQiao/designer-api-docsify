@@ -28,6 +28,14 @@ callback: (buffer: ArrayBuffer, length: number, pos?: number) => number
 
 **类型：** (buffer: ArrayBuffer, length: number, pos?: number) =&gt; number
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| buffer | ArrayBuffer | 是 |  |
+| length | number | 是 |  |
+| pos | number | 否 |  |
+
 **起始版本：** 10
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。

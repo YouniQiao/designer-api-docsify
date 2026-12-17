@@ -20,7 +20,7 @@ function scan(): void
 
 **替代接口：** [startScan](arkts-connectivity-wifimanager-startscan-f.md)
 
-**需要权限：** ohos.permission.SET_WIFI_INFO and ohos.permission.LOCATION and ohos.permission.APPROXIMATELY_LOCATION
+**需要权限：** [ohos.permission.SET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_wifi_info) and [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-wifiManager-function scan(): void--><!--Device-wifiManager-function scan(): void-End-->
 

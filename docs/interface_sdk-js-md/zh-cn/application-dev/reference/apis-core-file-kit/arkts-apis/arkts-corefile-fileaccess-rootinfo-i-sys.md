@@ -36,7 +36,7 @@ listFile(filter?: Filter): FileIterator
 
 **替代接口：** listFile
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -144,7 +144,7 @@ scanFile(filter?: Filter): FileIterator
 
 **废弃版本：** 23
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -254,7 +254,7 @@ deviceFlags: number
 
 **废弃版本：** 23
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -278,7 +278,7 @@ deviceType: number
 
 **废弃版本：** 23
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -302,7 +302,7 @@ displayName: string
 
 **废弃版本：** 23
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -326,7 +326,7 @@ relativePath: string
 
 **废弃版本：** 23
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -350,7 +350,7 @@ uri: string
 
 **废弃版本：** 23
 
-**需要权限：** ohos.permission.FILE_ACCESS_MANAGER
+**需要权限：** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

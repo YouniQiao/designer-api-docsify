@@ -20,7 +20,7 @@ Checks whether the device supports the Wi-Fi feature specified by the feature ID
 
 **Substitutes:** [isFeatureSupported](arkts-connectivity-wifimanager-isfeaturesupported-f.md)
 
-**Required permissions:** ohos.permission.GET_WIFI_INFO
+**Required permissions:** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifi-function isFeatureSupported(featureId: number): boolean--><!--Device-wifi-function isFeatureSupported(featureId: number): boolean-End-->
 

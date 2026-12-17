@@ -349,7 +349,7 @@ restoreMainWindow(want: Want): Promise<void>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.USE_FLOAT_BALL
+**需要权限：** [ohos.permission.USE_FLOAT_BALL](../../../security/AccessToken/restricted-permissions.md#ohospermissionuse_float_ball)
 
 <!--Device-FloatingBallController-restoreMainWindow(want: Want): Promise<void>--><!--Device-FloatingBallController-restoreMainWindow(want: Want): Promise<void>-End-->
 
@@ -379,7 +379,7 @@ restoreMainWindow(want: Want): Promise<void>
 | [1300023](../errorcode-window.md#1300023-闪控球内部错误) | Floating ball internal error. Possible cause: System error, such as a null pointer, insufficient memory. |
 | [1300024](../errorcode-window.md#1300024-闪控球窗口状态异常) | The floating ball window state is abnormal. Possible causes: <br>1.The floating ball controller has been destroyed. <br>2.The floating ball window is not created or has been destroyed. |
 | [1300025](../errorcode-window.md#1300025-闪控球状态不支持该操作) | The floating ball state does not support this operation. Possible cause: The floating ball is not started. |
-| [1300026](../errorcode-window.md#1300026-闪控球拉起应用窗口失败) | Failed to restore the main window. Possible causes:         1. Invalid parameter. The provided bundleName does not match the caller's application bundleName.         2. The application lacks the ohos.permission.AUTO_RESTORE_MAIN_WINDOW permission, and no user interaction (click) on the floating ball has occurred. |
+| [1300026](../errorcode-window.md#1300026-闪控球拉起应用窗口失败) | Failed to restore the main window. Possible causes:  1. Invalid parameter. The provided bundleName does not match the caller's application bundleName.  2. The application lacks the ohos.permission.AUTO_RESTORE_MAIN_WINDOW permission, and no user interaction (click) on the floating ball has occurred. |
 
 **示例**
 
@@ -412,9 +412,9 @@ setFloatingBallVisibilityInApp(isVisible: boolean): Promise<void>
 
 设置闪控球在应用内是否可见。使用Promise异步回调。
 
-- 当应用处于多任务界面时（[生命周期状态](../../../windowmanager/window-lifecycle.md#应用主窗的生命周期状态)为PAUSED），闪控球不可见。  
-- 默认情况（即未调用此接口设置时）和调用此接口传入true时：除多任务界面外，闪控球均可见。  
-- 调用此接口传入false时：当应用处于前台（[生命周期状态](../../../windowmanager/window-lifecycle.md#应用主窗的生命周期状态)为SHOWN或者RESUMED）时，闪控球不可见；当应用处于  
+- 当应用处于多任务界面时（[生命周期状态](../../../windowmanager/window-lifecycle.md#应用主窗的生命周期状态)为PAUSED），闪控球不可见。 
+- 默认情况（即未调用此接口设置时）和调用此接口传入true时：除多任务界面外，闪控球均可见。 
+- 调用此接口传入false时：当应用处于前台（[生命周期状态](../../../windowmanager/window-lifecycle.md#应用主窗的生命周期状态)为SHOWN或者RESUMED）时，闪控球不可见；当应用处于 
 后台（[生命周期状态](../../../windowmanager/window-lifecycle.md#应用主窗的生命周期状态)为HIDDEN）时，闪控球可见。
 
 **起始版本：** 24
@@ -468,7 +468,7 @@ startFloatingBall(params: FloatingBallParams): Promise<void>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.USE_FLOAT_BALL
+**需要权限：** [ohos.permission.USE_FLOAT_BALL](../../../security/AccessToken/restricted-permissions.md#ohospermissionuse_float_ball)
 
 <!--Device-FloatingBallController-startFloatingBall(params: FloatingBallParams): Promise<void>--><!--Device-FloatingBallController-startFloatingBall(params: FloatingBallParams): Promise<void>-End-->
 

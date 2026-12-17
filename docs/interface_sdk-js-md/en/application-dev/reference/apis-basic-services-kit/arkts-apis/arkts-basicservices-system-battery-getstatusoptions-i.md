@@ -50,6 +50,13 @@ Called when an API call has failed. **data** indicates the error information, an
 
 **Type:** (data: string, code: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | string | Yes |  |
+| code | number | Yes |  |
+
 **Since:** 3
 
 **Deprecated since:** 6
@@ -69,6 +76,12 @@ success?: (data: BatteryResponse) => void
 Called when an API call is successful. **data** is a return value of the [BatteryResponse](arkts-basicservices-system-battery-batteryresponse-i.md) type.
 
 **Type:** (data: BatteryResponse) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | [BatteryResponse](arkts-basicservices-system-battery-batteryresponse-i.md) | Yes |  |
 
 **Since:** 3
 

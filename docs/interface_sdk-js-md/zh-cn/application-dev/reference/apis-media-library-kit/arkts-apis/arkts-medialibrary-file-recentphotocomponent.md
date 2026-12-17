@@ -11,15 +11,15 @@ RecentPhotoComponent是最近图片组件，应用可以在布局中嵌入最近
  >
  > - 该组件不支持[同层渲染](../../../web/web-same-layer.md)。
 
-## 属性
-
-支持[通用属性](../../apis-arkui/arkts-components/arkts-arkui-common-comp.md)。
-
 ## 导入模块
 
 ```TypeScript
 import { RecentPhotoComponent, RecentPhotoCheckResultCallback, RecentPhotoInfo, RecentPhotoCheckInfoCallback, RecentPhotoClickCallback, RecentPhotoOptions, PhotoSource } from '@kit.MediaLibraryKit';
 ```
+
+## 属性
+
+支持[通用属性](../../apis-arkui/arkts-components/arkts-arkui-common-comp.md)。
 
 ## 汇总
 

@@ -18,7 +18,7 @@ function cleanBundleCacheFilesAndGetSize(bundleName: string, appIndex: number): 
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.REMOVE_CACHE_FILES
+**需要权限：** [ohos.permission.REMOVE_CACHE_FILES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionremove_cache_files)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -20,7 +20,7 @@ function updateContact(contact: Contact, callback: AsyncCallback<void>): void
 
 **替代接口：** [updateContact](#updatecontact-2)(context: Context, contact: Contact, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.WRITE_CONTACTS
+**需要权限：** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function updateContact(contact: Contact, callback: AsyncCallback<void>): void--><!--Device-contact-function updateContact(contact: Contact, callback: AsyncCallback<void>): void-End-->
 
@@ -70,7 +70,7 @@ function updateContact(context: Context, contact: Contact, callback: AsyncCallba
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.WRITE_CONTACTS
+**需要权限：** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function updateContact(context: Context, contact: Contact, callback: AsyncCallback<void>): void--><!--Device-contact-function updateContact(context: Context, contact: Contact, callback: AsyncCallback<void>): void-End-->
 
@@ -140,7 +140,7 @@ function updateContact(contact: Contact, attrs: ContactAttributes, callback: Asy
 
 **替代接口：** [updateContact](#updatecontact-4)(context: Context, contact: Contact, attrs: ContactAttributes, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.WRITE_CONTACTS
+**需要权限：** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function updateContact(contact: Contact, attrs: ContactAttributes, callback: AsyncCallback<void>): void--><!--Device-contact-function updateContact(contact: Contact, attrs: ContactAttributes, callback: AsyncCallback<void>): void-End-->
 
@@ -194,7 +194,7 @@ function updateContact(context: Context, contact: Contact, attrs: ContactAttribu
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.WRITE_CONTACTS
+**需要权限：** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function updateContact(context: Context, contact: Contact, attrs: ContactAttributes, callback: AsyncCallback<void>): void--><!--Device-contact-function updateContact(context: Context, contact: Contact, attrs: ContactAttributes, callback: AsyncCallback<void>): void-End-->
 
@@ -266,7 +266,7 @@ function updateContact(contact: Contact, attrs?: ContactAttributes): Promise<voi
 
 **替代接口：** [updateContact](#updatecontact-6)(context: Context, contact: Contact, attrs?: ContactAttributes)
 
-**需要权限：** ohos.permission.WRITE_CONTACTS
+**需要权限：** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function updateContact(contact: Contact, attrs?: ContactAttributes): Promise<void>--><!--Device-contact-function updateContact(contact: Contact, attrs?: ContactAttributes): Promise<void>-End-->
 
@@ -320,7 +320,7 @@ function updateContact(context: Context, contact: Contact, attrs?: ContactAttrib
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.WRITE_CONTACTS
+**需要权限：** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function updateContact(context: Context, contact: Contact, attrs?: ContactAttributes): Promise<void>--><!--Device-contact-function updateContact(context: Context, contact: Contact, attrs?: ContactAttributes): Promise<void>-End-->
 

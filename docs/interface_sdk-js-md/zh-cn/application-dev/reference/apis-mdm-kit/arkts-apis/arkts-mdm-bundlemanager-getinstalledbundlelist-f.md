@@ -16,7 +16,7 @@ function getInstalledBundleList(admin: Want, accountId: number): Promise<Array<B
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ENTERPRISE_GET_ALL_BUNDLE_INFO
+**需要权限：** [ohos.permission.ENTERPRISE_GET_ALL_BUNDLE_INFO](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_get_all_bundle_info)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -77,7 +77,7 @@ function getInstalledBundleList(admin: Want, accountId: number, bundleInfoGetFla
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.ENTERPRISE_GET_ALL_BUNDLE_INFO
+**需要权限：** [ohos.permission.ENTERPRISE_GET_ALL_BUNDLE_INFO](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_get_all_bundle_info)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

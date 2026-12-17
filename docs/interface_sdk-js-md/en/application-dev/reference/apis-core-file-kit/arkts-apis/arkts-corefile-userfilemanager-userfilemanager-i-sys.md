@@ -34,12 +34,12 @@ Creates an album. This API uses an asynchronous callback to return the result.
 
 The album name must meet the following requirements:
 
-- The album name is a string of 1 to 255 characters.  
+- The album name is a string of 1 to 255 characters. 
 - The album name cannot contain any of the following characters:
 
 . .. \ / : * ? " ' ` &lt; &gt; | { } [ ]
 
-- The album name is case-insensitive.  
+- The album name is case-insensitive. 
 - Duplicate album names are not allowed.
 
 **Since:** 10
@@ -48,7 +48,7 @@ The album name must meet the following requirements:
 
 **Substitutes:** [createAlbumRequest](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-mediaalbumchangerequest-c-sys.md#createalbumrequest)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-UserFileManager-createAlbum(name: string, callback: AsyncCallback<Album>): void--><!--Device-UserFileManager-createAlbum(name: string, callback: AsyncCallback<Album>): void-End-->
 
@@ -94,12 +94,12 @@ Creates an album. This API uses a promise to return the result.
 
 The album name must meet the following requirements:
 
-- The album name is a string of 1 to 255 characters.  
+- The album name is a string of 1 to 255 characters. 
 - The album name cannot contain any of the following characters:
 
 . .. \ / : * ? " ' ` &lt; &gt; | { } [ ]
 
-- The album name is case-insensitive.  
+- The album name is case-insensitive. 
 - Duplicate album names are not allowed.
 
 **Since:** 10
@@ -108,7 +108,7 @@ The album name must meet the following requirements:
 
 **Substitutes:** [createAlbumRequest](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-mediaalbumchangerequest-c-sys.md#createalbumrequest)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-UserFileManager-createAlbum(name: string): Promise<Album>--><!--Device-UserFileManager-createAlbum(name: string): Promise<Album>-End-->
 
@@ -161,7 +161,7 @@ Creates an audio asset. This API uses an asynchronous callback to return the res
 
 **Deprecated since:** 26.0.0
 
-**Required permissions:** ohos.permission.WRITE_AUDIO
+**Required permissions:** [ohos.permission.WRITE_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_audio)
 
 <!--Device-UserFileManager-createAudioAsset(displayName: string, callback: AsyncCallback<FileAsset>): void--><!--Device-UserFileManager-createAudioAsset(displayName: string, callback: AsyncCallback<FileAsset>): void-End-->
 
@@ -217,7 +217,7 @@ Creates an audio asset. This API uses a promise to return the result.
 
 **Deprecated since:** 26.0.0
 
-**Required permissions:** ohos.permission.WRITE_AUDIO
+**Required permissions:** [ohos.permission.WRITE_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_audio)
 
 <!--Device-UserFileManager-createAudioAsset(displayName: string): Promise<FileAsset>--><!--Device-UserFileManager-createAudioAsset(displayName: string): Promise<FileAsset>-End-->
 
@@ -278,7 +278,7 @@ Creates an image or video asset with the specified file name and URI. This API u
 
 **Substitutes:** [createAsset](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-photoaccesshelper-i.md#createasset)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-UserFileManager-createPhotoAsset(displayName: string, albumUri: string, callback: AsyncCallback<FileAsset>): void--><!--Device-UserFileManager-createPhotoAsset(displayName: string, albumUri: string, callback: AsyncCallback<FileAsset>): void-End-->
 
@@ -345,7 +345,7 @@ Creates an image or video asset with the specified file name. This API uses an a
 
 **Substitutes:** [createAsset](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-photoaccesshelper-i.md#createasset)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-UserFileManager-createPhotoAsset(displayName: string, callback: AsyncCallback<FileAsset>): void--><!--Device-UserFileManager-createPhotoAsset(displayName: string, callback: AsyncCallback<FileAsset>): void-End-->
 
@@ -403,7 +403,7 @@ Creates an image or video asset with the specified file name and album URI. This
 
 **Substitutes:** [createAsset](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-photoaccesshelper-i.md#createasset)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-UserFileManager-createPhotoAsset(displayName: string, albumUri?: string): Promise<FileAsset>--><!--Device-UserFileManager-createPhotoAsset(displayName: string, albumUri?: string): Promise<FileAsset>-End-->
 
@@ -465,7 +465,7 @@ Creates an image or video asset with the specified file name and options. This A
 
 **Substitutes:** [createAsset](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-photoaccesshelper-i.md#createasset)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-UserFileManager-createPhotoAsset(displayName: string, createOption: PhotoCreateOptions): Promise<FileAsset>--><!--Device-UserFileManager-createPhotoAsset(displayName: string, createOption: PhotoCreateOptions): Promise<FileAsset>-End-->
 
@@ -530,7 +530,7 @@ Creates an image or video asset with the specified file name and options. This A
 
 **Substitutes:** [createAsset](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-photoaccesshelper-i.md#createasset)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-UserFileManager-createPhotoAsset(displayName: string, createOption: PhotoCreateOptions, callback: AsyncCallback<FileAsset>): void--><!--Device-UserFileManager-createPhotoAsset(displayName: string, createOption: PhotoCreateOptions, callback: AsyncCallback<FileAsset>): void-End-->
 
@@ -592,7 +592,7 @@ Deletes a media file. This API uses an asynchronous callback to return the resul
 
 **Substitutes:** [deleteAssets](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-mediaassetchangerequest-c.md#deleteassets)
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO and ohos.permission.WRITE_IMAGEVIDEO or ohos.permission.READ_AUDIO and ohos.permission.WRITE_AUDIO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo) and [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo) or [ohos.permission.READ_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_audio) and [ohos.permission.WRITE_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_audio)
 
 <!--Device-UserFileManager-delete(uri: string, callback: AsyncCallback<void>): void--><!--Device-UserFileManager-delete(uri: string, callback: AsyncCallback<void>): void-End-->
 
@@ -666,7 +666,7 @@ Deletes media assets. The deleted assets are moved to the trash. This API uses a
 
 **Substitutes:** [deleteAssets](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-mediaassetchangerequest-c.md#deleteassets)
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO and ohos.permission.WRITE_IMAGEVIDEO or ohos.permission.READ_AUDIO and ohos.permission.WRITE_AUDIO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo) and [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo) or [ohos.permission.READ_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_audio) and [ohos.permission.WRITE_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_audio)
 
 <!--Device-UserFileManager-delete(uri: string): Promise<void>--><!--Device-UserFileManager-delete(uri: string): Promise<void>-End-->
 
@@ -738,7 +738,7 @@ Deletes user albums. This API uses an asynchronous callback to return the result
 
 **Substitutes:** [deleteAlbums](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-mediaalbumchangerequest-c-sys.md#deletealbums)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-UserFileManager-deleteAlbums(albums: Array<Album>, callback: AsyncCallback<void>): void--><!--Device-UserFileManager-deleteAlbums(albums: Array<Album>, callback: AsyncCallback<void>): void-End-->
 
@@ -799,7 +799,7 @@ Deletes user albums. This API uses a promise to return the result.
 
 **Substitutes:** [deleteAlbums](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-mediaalbumchangerequest-c-sys.md#deletealbums)
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-UserFileManager-deleteAlbums(albums: Array<Album>): Promise<void>--><!--Device-UserFileManager-deleteAlbums(albums: Array<Album>): Promise<void>-End-->
 
@@ -971,7 +971,7 @@ Before the operation, ensure that the albums to obtain exist.
 
 **Substitutes:** getAlbums
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-UserFileManager-getAlbums(      type: AlbumType,      subType: AlbumSubType,      options: FetchOptions,      callback: AsyncCallback<FetchResult<Album>>    ): void--><!--Device-UserFileManager-getAlbums(      type: AlbumType,      subType: AlbumSubType,      options: FetchOptions,      callback: AsyncCallback<FetchResult<Album>>    ): void-End-->
 
@@ -1047,7 +1047,7 @@ Before the operation, ensure that the albums to obtain exist.
 
 **Substitutes:** getAlbums
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-UserFileManager-getAlbums(type: AlbumType, subType: AlbumSubType, callback: AsyncCallback<FetchResult<Album>>): void--><!--Device-UserFileManager-getAlbums(type: AlbumType, subType: AlbumSubType, callback: AsyncCallback<FetchResult<Album>>): void-End-->
 
@@ -1114,7 +1114,7 @@ Before the operation, ensure that the albums to obtain exist.
 
 **Substitutes:** getAlbums
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-UserFileManager-getAlbums(type: AlbumType, subType: AlbumSubType, options?: FetchOptions): Promise<FetchResult<Album>>--><!--Device-UserFileManager-getAlbums(type: AlbumType, subType: AlbumSubType, options?: FetchOptions): Promise<FetchResult<Album>>-End-->
 
@@ -1286,7 +1286,7 @@ Obtains audio assets. This API uses an asynchronous callback to return the resul
 
 **Deprecated since:** 26.0.0
 
-**Required permissions:** ohos.permission.READ_AUDIO
+**Required permissions:** [ohos.permission.READ_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_audio)
 
 <!--Device-UserFileManager-getAudioAssets(options: FetchOptions, callback: AsyncCallback<FetchResult<FileAsset>>): void--><!--Device-UserFileManager-getAudioAssets(options: FetchOptions, callback: AsyncCallback<FetchResult<FileAsset>>): void-End-->
 
@@ -1351,7 +1351,7 @@ Obtains an audio asset. This API uses a promise to return the result.
 
 **Deprecated since:** 26.0.0
 
-**Required permissions:** ohos.permission.READ_AUDIO
+**Required permissions:** [ohos.permission.READ_AUDIO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_audio)
 
 <!--Device-UserFileManager-getAudioAssets(options: FetchOptions): Promise<FetchResult<FileAsset>>--><!--Device-UserFileManager-getAudioAssets(options: FetchOptions): Promise<FetchResult<FileAsset>>-End-->
 
@@ -1427,7 +1427,7 @@ This API will be deprecated. Use [getAlbums](#getalbums-1) instead.
 
 **Substitutes:** [getAlbums](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-photoaccesshelper-i.md#getalbums)
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-UserFileManager-getPhotoAlbums(options: AlbumFetchOptions, callback: AsyncCallback<FetchResult<Album>>): void--><!--Device-UserFileManager-getPhotoAlbums(options: AlbumFetchOptions, callback: AsyncCallback<FetchResult<Album>>): void-End-->
 
@@ -1500,7 +1500,7 @@ This API will be deprecated. Use [getAlbums](#getalbums-1) instead.
 
 **Substitutes:** [getAlbums](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-photoaccesshelper-i.md#getalbums)
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-UserFileManager-getPhotoAlbums(options: AlbumFetchOptions): Promise<FetchResult<Album>>--><!--Device-UserFileManager-getPhotoAlbums(options: AlbumFetchOptions): Promise<FetchResult<Album>>-End-->
 
@@ -1567,7 +1567,7 @@ Obtains image and video assets. This API uses an asynchronous callback to return
 
 **Substitutes:** [getAssets](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-photoaccesshelper-i.md#getassets)
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-UserFileManager-getPhotoAssets(options: FetchOptions, callback: AsyncCallback<FetchResult<FileAsset>>): void--><!--Device-UserFileManager-getPhotoAssets(options: FetchOptions, callback: AsyncCallback<FetchResult<FileAsset>>): void-End-->
 
@@ -1634,7 +1634,7 @@ Obtains image and video assets. This API uses a promise to return the result.
 
 **Substitutes:** [getAssets](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-photoaccesshelper-i.md#getassets)
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-UserFileManager-getPhotoAssets(options: FetchOptions): Promise<FetchResult<FileAsset>>--><!--Device-UserFileManager-getPhotoAssets(options: FetchOptions): Promise<FetchResult<FileAsset>>-End-->
 
@@ -1706,7 +1706,7 @@ Obtains the index of an image or video in an album. This API uses an asynchronou
 
 **Substitutes:** [getPhotoIndex](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-photoaccesshelper-i-sys.md#getphotoindex)
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-UserFileManager-getPhotoIndex(photoUri: string, albumUri: string, options: FetchOptions, callback: AsyncCallback<number>): void--><!--Device-UserFileManager-getPhotoIndex(photoUri: string, albumUri: string, options: FetchOptions, callback: AsyncCallback<number>): void-End-->
 
@@ -1787,7 +1787,7 @@ Obtains the index of an image or video in an album. This API uses a promise to r
 
 **Substitutes:** [getPhotoIndex](../../apis-media-library-kit/arkts-apis/arkts-medialibrary-photoaccesshelper-photoaccesshelper-i-sys.md#getphotoindex)
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-UserFileManager-getPhotoIndex(photoUri: string, albumUri: string, options: FetchOptions): Promise<number>--><!--Device-UserFileManager-getPhotoIndex(photoUri: string, albumUri: string, options: FetchOptions): Promise<number>-End-->
 
@@ -1878,7 +1878,7 @@ This API will be deprecated. Use [getAlbums](#getalbums-1) instead.
 
 **Substitutes:** getAlbums
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-UserFileManager-getPrivateAlbum(type: PrivateAlbumType, callback: AsyncCallback<FetchResult<PrivateAlbum>>): void--><!--Device-UserFileManager-getPrivateAlbum(type: PrivateAlbumType, callback: AsyncCallback<FetchResult<PrivateAlbum>>): void-End-->
 
@@ -1936,7 +1936,7 @@ This API will be deprecated. Use [getAlbums](#getalbums-1) instead.
 
 **Substitutes:** getAlbums
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 <!--Device-UserFileManager-getPrivateAlbum(type: PrivateAlbumType): Promise<FetchResult<PrivateAlbum>>--><!--Device-UserFileManager-getPrivateAlbum(type: PrivateAlbumType): Promise<FetchResult<PrivateAlbum>>-End-->
 

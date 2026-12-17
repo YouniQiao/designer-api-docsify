@@ -16,7 +16,7 @@ Copies log files of the specified type to the target application directory. This
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.READ_HIVIEW_SYSTEM
+**Required permissions:** [ohos.permission.READ_HIVIEW_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionread_hiview_system)
 
 <!--Device-logLibrary-function copy(logType: string, logName: string, dest: string): Promise<void>--><!--Device-logLibrary-function copy(logType: string, logName: string, dest: string): Promise<void>-End-->
 
@@ -86,7 +86,7 @@ Copies log files of the specified type to the target application directory. This
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.READ_HIVIEW_SYSTEM
+**Required permissions:** [ohos.permission.READ_HIVIEW_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionread_hiview_system)
 
 <!--Device-logLibrary-function copy(logType: string, logName: string, dest: string, callback: AsyncCallback<void>): void--><!--Device-logLibrary-function copy(logType: string, logName: string, dest: string, callback: AsyncCallback<void>): void-End-->
 

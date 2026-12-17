@@ -41,6 +41,12 @@ Called to redirect a request.
 
 **Type:** (request: Want) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| request | [Want](../../apis-ability-kit/arkts-apis/arkts-ability-app-ability-want-want-c.md) | Yes |  |
+
 **Since:** 8
 
 **Deprecated since:** 9
@@ -90,6 +96,13 @@ Called to return the result of an authentication request.
 > This API is supported since API version 8 and deprecated since API version 9. Use [onResult](arkts-basicservices-appaccount-authcallback-i.md#onresult) instead.
 
 **Type:** (code: number, result: { [key: string]: any }) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| code | number | Yes |  |
+| result | { [key: string]: any } | Yes |  |
 
 **Since:** 8
 

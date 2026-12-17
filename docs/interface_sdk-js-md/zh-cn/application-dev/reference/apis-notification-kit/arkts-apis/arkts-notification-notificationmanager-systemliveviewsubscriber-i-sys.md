@@ -30,6 +30,13 @@ onResponse?: (notificationId: number, buttonOptions: ButtonOptions) => void
 
 **类型：** (notificationId: number, buttonOptions: ButtonOptions) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| notificationId | number | 是 |  |
+| buttonOptions | [ButtonOptions](arkts-notification-notificationmanager-buttonoptions-i-sys.md) | 是 |  |
+
 **起始版本：** 11
 
 <!--Device-SystemLiveViewSubscriber-onResponse?: (notificationId: int, buttonOptions: ButtonOptions) => void--><!--Device-SystemLiveViewSubscriber-onResponse?: (notificationId: int, buttonOptions: ButtonOptions) => void-End-->

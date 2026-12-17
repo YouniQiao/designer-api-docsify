@@ -495,7 +495,7 @@ Called when the application is closed by the user, allowing the user to choose b
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.PREPARE_APP_TERMINATE
+**Required permissions:** [ohos.permission.PREPARE_APP_TERMINATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionprepare_app_terminate)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -540,7 +540,7 @@ Called when the application is closed by the user, allowing the user to choose b
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.PREPARE_APP_TERMINATE
+**Required permissions:** [ohos.permission.PREPARE_APP_TERMINATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionprepare_app_terminate)
 
 **Model restriction:** This API can be used only in the stage model.
 

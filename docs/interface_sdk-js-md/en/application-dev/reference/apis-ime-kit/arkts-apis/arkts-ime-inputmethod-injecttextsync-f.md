@@ -12,13 +12,13 @@ import { inputMethod } from '@kit.IMEKit';
 function injectTextSync(text: string): void
 ```
 
-Inject text into the current focus edit box of the foreground application. <br> <br>  
+Inject text into the current focus edit box of the foreground application. <br> <br> 
 > **Note:** <br> <br>
 > This interface is supported only by PCs.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.OPERATE_TEXT_ACROSS_APPLICATION or ohos.permission.CONTROL_DEVICE
+**Required permissions:** [ohos.permission.OPERATE_TEXT_ACROSS_APPLICATION](../../../security/AccessToken/restricted-permissions.md#ohospermissionoperate_text_across_application) or [ohos.permission.CONTROL_DEVICE](../../../security/AccessToken/restricted-permissions.md#ohospermissioncontrol_device)
 
 **Model restriction:** This API can be used only in the stage model.
 

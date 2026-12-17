@@ -32,6 +32,12 @@ Called when the dialog box fails to be closed. **errMsg** indicates the returned
 
 **Type:** (errMsg: string) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| errMsg | string | Yes |  |
+
 **Since:** 6
 
 **Deprecated since:** 8
@@ -71,6 +77,12 @@ success?: (errMsg: string) => void
 Called when the dialog box is closed. **errMsg** indicates the returned information.
 
 **Type:** (errMsg: string) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| errMsg | string | Yes |  |
 
 **Since:** 6
 

@@ -16,7 +16,7 @@ Unholds a call based on the specified call ID. This API uses an asynchronous cal
 
 **Since:** 7
 
-**Required permissions:** ohos.permission.ANSWER_CALL
+**Required permissions:** [ohos.permission.ANSWER_CALL](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionanswer_call)
 
 <!--Device-call-function unHoldCall(callId: int, callback: AsyncCallback<void>): void--><!--Device-call-function unHoldCall(callId: int, callback: AsyncCallback<void>): void-End-->
 
@@ -37,7 +37,7 @@ Unholds a call based on the specified call ID. This API uses an asynchronous cal
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1.Mandatory parameters are left unspecified;         2. Incorrect parameters types; |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1.Mandatory parameters are left unspecified;  2. Incorrect parameters types; |
 | [8300001](../errorcode-telephony.md#8300001-input-parameter-value-out-of-range) | Invalid parameter value. |
 | [8300002](../errorcode-telephony.md#8300002-service-connection-error) | Operation failed. Cannot connect to service. |
 | [8300003](../errorcode-telephony.md#8300003-system-internal-error) | System internal error. |
@@ -71,7 +71,7 @@ Unholds a call based on the specified call ID. This API uses a promise to return
 
 **Since:** 7
 
-**Required permissions:** ohos.permission.ANSWER_CALL
+**Required permissions:** [ohos.permission.ANSWER_CALL](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionanswer_call)
 
 <!--Device-call-function unHoldCall(callId: int): Promise<void>--><!--Device-call-function unHoldCall(callId: int): Promise<void>-End-->
 
@@ -97,7 +97,7 @@ Unholds a call based on the specified call ID. This API uses a promise to return
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1.Mandatory parameters are left unspecified;         2. Incorrect parameters types; |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1.Mandatory parameters are left unspecified;  2. Incorrect parameters types; |
 | [8300001](../errorcode-telephony.md#8300001-input-parameter-value-out-of-range) | Invalid parameter value. |
 | [8300002](../errorcode-telephony.md#8300002-service-connection-error) | Operation failed. Cannot connect to service. |
 | [8300003](../errorcode-telephony.md#8300003-system-internal-error) | System internal error. |

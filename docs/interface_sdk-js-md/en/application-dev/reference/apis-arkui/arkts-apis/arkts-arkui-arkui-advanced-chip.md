@@ -13,15 +13,15 @@ The **Chip** component is used for tag display and interaction scenarios. It sup
  > events may fail to take effect or behave as intended. For this reason, avoid using universal attributes and events
  > with the **Chip** component.
 
-## Child Components
-
-None
-
 ## Modules to Import
 
 ```TypeScript
 import { Chip, ChipOptions, ChipSize, IconCommonOptions, LabelMarginOptions, LabelOptions, PrefixIconOptions, SuffixIconOptions, ChipSymbolGlyphOptions, AccessibilitySelectedType, AccessibilityOptions, CloseOptions, ChipSuffixSymbolGlyphOptions } from '@kit.ArkUI';
 ```
+
+## Child Components
+
+None
 
 ## Summary
 

@@ -16,7 +16,7 @@ Obtain the scanned station list. If does't have the permission of ohos.permissio
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.GET_WIFI_INFO
+**Required permissions:** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 

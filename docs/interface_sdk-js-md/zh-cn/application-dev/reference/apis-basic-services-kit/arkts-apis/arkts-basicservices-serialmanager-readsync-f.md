@@ -14,9 +14,9 @@ function readSync(portId: number, buffer: Uint8Array, timeout?: number): number
 
 从串口设备同步读取数据，等待目标端口缓冲区可读后返回数据，读取的数据将存储在buffer参数中，返回实际读取的数据长度。使用前需先调用[open](arkts-basicservices-serialmanager-open-f.md)打开串口设备。会阻塞主线程直到缓冲区可读或超时。适用于需要阻塞式等待数据、对读取顺序有严格要求、或实时性要求不高的简单通信场景。
 
-**前置条件：**  
-- 需要先调用[getPortList](arkts-basicservices-serialmanager-getportlist-f.md)获取端口号  
-- 需要先调用[requestSerialRight](arkts-basicservices-serialmanager-requestserialright-f.md)申请访问权限  
+**前置条件：** 
+- 需要先调用[getPortList](arkts-basicservices-serialmanager-getportlist-f.md)获取端口号 
+- 需要先调用[requestSerialRight](arkts-basicservices-serialmanager-requestserialright-f.md)申请访问权限 
 - 需要先调用[open](arkts-basicservices-serialmanager-open-f.md)打开串口
 
 **起始版本：** 19

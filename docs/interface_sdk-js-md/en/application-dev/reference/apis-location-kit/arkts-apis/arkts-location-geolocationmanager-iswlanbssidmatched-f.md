@@ -17,7 +17,7 @@ Check whether the WLAN scan results match the WLAN BSSID list.
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.LOCATION and ohos.permission.APPROXIMATELY_LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 **Atomic service API:** This API can be used in atomic services since API version 21.
 

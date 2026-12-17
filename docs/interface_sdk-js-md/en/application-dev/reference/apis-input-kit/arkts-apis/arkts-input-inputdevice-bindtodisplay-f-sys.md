@@ -16,7 +16,7 @@ Binds an input device to a display group. Only external USB and Bluetooth mice, 
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.INPUT_DEVICE_CONTROLLER
+**Required permissions:** [ohos.permission.INPUT_DEVICE_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninput_device_controller)
 
 **Model restriction:** This API can be used only in the stage model.
 

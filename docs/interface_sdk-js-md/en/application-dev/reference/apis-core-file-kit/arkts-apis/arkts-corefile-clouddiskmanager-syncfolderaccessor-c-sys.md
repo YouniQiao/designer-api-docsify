@@ -30,7 +30,7 @@ A constructor used to create a **SyncFolderAccessor** instance.
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.ACCESS_CLOUD_DISK_INFO
+**Required permissions:** [ohos.permission.ACCESS_CLOUD_DISK_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_cloud_disk_info)
 
 <!--Device-SyncFolderAccessor-constructor()--><!--Device-SyncFolderAccessor-constructor()-End-->
 
@@ -82,7 +82,7 @@ Obtains information about all registered sync roots. This API uses a promise to 
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.ACCESS_CLOUD_DISK_INFO
+**Required permissions:** [ohos.permission.ACCESS_CLOUD_DISK_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_cloud_disk_info)
 
 <!--Device-SyncFolderAccessor-getAllSyncFolders(): Promise<Array<SyncFolder>>--><!--Device-SyncFolderAccessor-getAllSyncFolders(): Promise<Array<SyncFolder>>-End-->
 

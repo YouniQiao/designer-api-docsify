@@ -6,8 +6,8 @@ export enum DevicePowerSubMode
 
 电源模式子模式枚举。
 
-枚举值由电源模式值和序号组成：  
-- 前缀：子模式所属的电源模式枚举值。例如 603001 中的 603 表示该子模式属于[MODE_EXTREME_POWER_SAVE](arkts-basicservices-power-devicepowermode-e.md)。  
+枚举值由电源模式值和序号组成： 
+- 前缀：子模式所属的电源模式枚举值。例如 603001 中的 603 表示该子模式属于[MODE_EXTREME_POWER_SAVE](arkts-basicservices-power-devicepowermode-e.md)。 
 - 后缀：同一电源模式下的子模式序号，从 001 开始递增。
 
 SUB_MODE_INVALID（-1）不遵循此规则，表示当前电源模式不支持子模式。

@@ -140,6 +140,12 @@ event is the return information.
 
 **Type:** (event?: EditorEventInfo) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| event | [EditorEventInfo](arkts-arkui-arkui-advanced-selectionmenu-editoreventinfo-i.md) | No |  |
+
 **Since:** 11
 
 **Model restriction:** This API can be used only in the stage model.
@@ -165,6 +171,12 @@ Prerequisite: The controller parameter must be provided. The built-in cut functi
 event is the return information.
 
 **Type:** (event?: EditorEventInfo) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| event | [EditorEventInfo](arkts-arkui-arkui-advanced-selectionmenu-editoreventinfo-i.md) | No |  |
 
 **Since:** 11
 
@@ -192,6 +204,12 @@ event is the return information.
 
 **Type:** (event?: EditorEventInfo) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| event | [EditorEventInfo](arkts-arkui-arkui-advanced-selectionmenu-editoreventinfo-i.md) | No |  |
+
 **Since:** 11
 
 **Model restriction:** This API can be used only in the stage model.
@@ -217,6 +235,12 @@ Prerequisite: The controller parameter must be provided. The built-in select all
 event is the return information.
 
 **Type:** (event?: EditorEventInfo) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| event | [EditorEventInfo](arkts-arkui-arkui-advanced-selectionmenu-editoreventinfo-i.md) | No |  |
 
 **Since:** 11
 

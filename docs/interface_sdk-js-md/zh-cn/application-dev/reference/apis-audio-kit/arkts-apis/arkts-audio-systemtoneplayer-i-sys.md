@@ -584,7 +584,7 @@ start(toneOptions?: SystemToneOptions): Promise<number>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.VIBRATE
+**需要权限：** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 <!--Device-SystemTonePlayer-start(toneOptions?: SystemToneOptions): Promise<int>--><!--Device-SystemTonePlayer-start(toneOptions?: SystemToneOptions): Promise<int>-End-->
 

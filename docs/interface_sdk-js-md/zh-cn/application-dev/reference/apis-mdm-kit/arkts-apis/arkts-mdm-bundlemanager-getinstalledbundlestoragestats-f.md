@@ -26,7 +26,7 @@ function getInstalledBundleStorageStats(admin: Want, bundleNames: Array<string>,
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ENTERPRISE_GET_ALL_BUNDLE_INFO
+**需要权限：** [ohos.permission.ENTERPRISE_GET_ALL_BUNDLE_INFO](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_get_all_bundle_info)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

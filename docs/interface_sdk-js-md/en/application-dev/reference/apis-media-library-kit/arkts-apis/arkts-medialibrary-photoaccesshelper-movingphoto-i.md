@@ -101,7 +101,7 @@ Requests the image data and video data of this moving photo and writes them to t
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -196,7 +196,7 @@ Requests the moving photo content of the specified resource type and writes it t
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -286,7 +286,7 @@ Requests the moving photo content of the specified resource type and returns it 
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.READ_IMAGEVIDEO
+**Required permissions:** [ohos.permission.READ_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_imagevideo)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 

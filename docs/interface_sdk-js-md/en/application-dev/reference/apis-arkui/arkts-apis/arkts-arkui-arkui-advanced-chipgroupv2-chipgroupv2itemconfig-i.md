@@ -116,8 +116,8 @@ Configuration of the close icon, including accessibility attribute configuration
 
 Default value:
 
-- **fontSize**: when **size** is **ChipV2Size.SMALL**, the default value is  
-`$r('sys.float.chip_small_font_size')`; in other cases, the default value is `$r('sys.float.chip_normal_font_size')`.  
+- **fontSize**: when **size** is **ChipV2Size.SMALL**, the default value is 
+`$r('sys.float.chip_small_font_size')`; in other cases, the default value is `$r('sys.float.chip_normal_font_size')`. 
 - Accessibility: no accessibility description.
 
 If the value is **undefined**, the default value is used.

@@ -24,8 +24,8 @@ import { notificationManager } from '@kit.NotificationKit';
 badgeNumberEnabled?: boolean
 ```
 
-表示是否开启[通知角标](../../../notification/notification-glossary.md#notification-badge通知角标)数字展示。  
-- true：开启。  
+表示是否开启[通知角标](../../../notification/notification-glossary.md#notification-badge通知角标)数字展示。 
+- true：开启。 
 - false：关闭。
 
 **类型：** boolean
@@ -44,8 +44,8 @@ badgeNumberEnabled?: boolean
 bannerEnabled?: boolean
 ```
 
-表示是否开启横幅通知。  
-- true：开启。  
+表示是否开启横幅通知。 
+- true：开启。 
 - false：关闭。
 
 **类型：** boolean
@@ -64,8 +64,8 @@ bannerEnabled?: boolean
 lockScreenEnabled?: boolean
 ```
 
-表示是否开启锁屏通知。  
-- true：开启。  
+表示是否开启锁屏通知。 
+- true：开启。 
 - false：关闭。
 
 **类型：** boolean
@@ -84,8 +84,8 @@ lockScreenEnabled?: boolean
 notificationEnabled?: boolean
 ```
 
-表示应用通知授权状态。  
-- true：开启。  
+表示应用通知授权状态。 
+- true：开启。 
 - false：关闭。
 
 **类型：** boolean
@@ -106,7 +106,7 @@ soundEnabled: boolean
 
 表示是否开启铃声。
 
-- true：开启。  
+- true：开启。 
 - false：关闭。
 
 **类型：** boolean
@@ -125,7 +125,7 @@ vibrationEnabled: boolean
 
 表示是否开启振动。
 
-- true：开启。  
+- true：开启。 
 - false：关闭。
 
 **类型：** boolean

@@ -16,7 +16,7 @@ function fileSystemServiceRequest(config: FileSystemRequestConfig): Promise<numb
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.BACKUP
+**需要权限：** [ohos.permission.BACKUP](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbackup)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

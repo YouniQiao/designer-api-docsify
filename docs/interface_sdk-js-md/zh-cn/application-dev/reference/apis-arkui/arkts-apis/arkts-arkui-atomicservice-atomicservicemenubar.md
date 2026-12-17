@@ -1,5 +1,11 @@
 # @ohos.atomicservice.AtomicServiceMenuBar(系统接口)
 
+## 导入模块
+
+```TypeScript
+import { AtomicServiceMenuBar } from '@kit.ArkUI';
+```
+
 ## 子组件
 
 无。
@@ -7,12 +13,6 @@
 ## 属性
 
 不支持[通用属性](../arkts-components/arkts-arkui-common-comp.md)。
-
-## 导入模块
-
-```TypeScript
-import { AtomicServiceMenuBar } from '@kit.ArkUI';
-```
 
 ## 汇总
 

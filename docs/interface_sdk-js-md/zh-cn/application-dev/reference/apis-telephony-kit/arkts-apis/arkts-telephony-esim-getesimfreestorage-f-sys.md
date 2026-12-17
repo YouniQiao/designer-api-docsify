@@ -16,7 +16,7 @@ function getEsimFreeStorage(): Promise<number>
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.GET_TELEPHONY_ESIM_STATE
+**需要权限：** [ohos.permission.GET_TELEPHONY_ESIM_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_telephony_esim_state)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 

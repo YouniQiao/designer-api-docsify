@@ -21,7 +21,7 @@ Sets or cancels the keep-alive status for an AppServiceExtensionAbility. This AP
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.MANAGE_APP_KEEP_ALIVE
+**Required permissions:** [ohos.permission.MANAGE_APP_KEEP_ALIVE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_app_keep_alive)
 
 <!--Device-appManager-function setKeepAliveForAppServiceExtension(bundleName: string, enabled: boolean): Promise<void>--><!--Device-appManager-function setKeepAliveForAppServiceExtension(bundleName: string, enabled: boolean): Promise<void>-End-->
 

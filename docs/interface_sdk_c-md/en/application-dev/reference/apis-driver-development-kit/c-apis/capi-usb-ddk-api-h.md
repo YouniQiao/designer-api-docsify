@@ -469,6 +469,8 @@ Creates a buffer. To prevent resource leaks, use [OH_Usb_DestroyDeviceMemMap()](
 
 **Since**: 10
 
+**Resource release**: [OH_Usb_DestroyDeviceMemMap()](#oh_usb_destroydevicememmap)
+
 **Parameters**:
 
 | Parameter | Description |

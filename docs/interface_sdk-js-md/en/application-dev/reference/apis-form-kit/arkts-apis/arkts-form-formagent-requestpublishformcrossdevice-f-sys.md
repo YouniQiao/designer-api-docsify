@@ -17,7 +17,7 @@ Requests to publish a form to the form host service of the remote device.
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.AGENT_REQUIRE_FORM
+**Required permissions:** [ohos.permission.AGENT_REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionagent_require_form)
 
 **Model restriction:** This API can be used only in the stage model.
 

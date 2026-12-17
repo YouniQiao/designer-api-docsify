@@ -24,7 +24,7 @@ function startDiscoverDevices(): boolean
 
 **替代接口：** startDiscoverP2pDevices
 
-**需要权限：** ohos.permission.GET_WIFI_INFO and ohos.permission.LOCATION
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info) and [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-wifi-function startDiscoverDevices(): boolean--><!--Device-wifi-function startDiscoverDevices(): boolean-End-->
 

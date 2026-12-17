@@ -16,7 +16,7 @@ Unregisters the callback for printer change events.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.PRINT
+**Required permissions:** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-print-function off(type: 'printerChange', callback?: PrinterChangeCallback): void--><!--Device-print-function off(type: 'printerChange', callback?: PrinterChangeCallback): void-End-->
 

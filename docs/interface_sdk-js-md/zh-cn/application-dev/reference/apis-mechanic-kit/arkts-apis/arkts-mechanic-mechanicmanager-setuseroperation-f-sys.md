@@ -16,7 +16,7 @@ function setUserOperation(operation: Operation, mac: string, params: string): vo
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.CONNECT_MECHANIC_HARDWARE
+**需要权限：** [ohos.permission.CONNECT_MECHANIC_HARDWARE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_mechanic_hardware)
 
 <!--Device-mechanicManager-function setUserOperation(operation: Operation, mac: string, params: string): void--><!--Device-mechanicManager-function setUserOperation(operation: Operation, mac: string, params: string): void-End-->
 

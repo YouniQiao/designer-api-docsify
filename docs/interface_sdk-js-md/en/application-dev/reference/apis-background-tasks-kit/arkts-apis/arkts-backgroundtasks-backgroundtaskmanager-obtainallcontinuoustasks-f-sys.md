@@ -16,7 +16,7 @@ Obtains all continuous task information, including the task ID and type. This AP
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.GET_BACKGROUND_TASK_INFO
+**Required permissions:** [ohos.permission.GET_BACKGROUND_TASK_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_background_task_info)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -4,7 +4,6 @@
 export interface DownloadRequestOptions
 ```
 
-
 > **NOTE:** 
 > 
 > This API has been supported since API version 3 and deprecated since API version 9. You are advised to use
@@ -76,6 +75,13 @@ Called when downloading fails.
 
 **Type:** (data: any, code: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | any | Yes |  |
+| code | number | Yes |  |
+
 **Since:** 3
 
 **Deprecated since:** 9
@@ -135,6 +141,12 @@ success?: (data: DownloadResponse) => void
 Called when the files are successfully downloaded.
 
 **Type:** (data: DownloadResponse) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | [DownloadResponse](arkts-basicservices-system-request-downloadresponse-i.md) | Yes |  |
 
 **Since:** 3
 

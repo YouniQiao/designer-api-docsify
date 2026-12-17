@@ -36,7 +36,7 @@ hideNonSecureWindows(shouldHide: boolean): Promise<void>
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.ALLOW_SHOW_NON_SECURE_WINDOWS
+**需要权限：** [ohos.permission.ALLOW_SHOW_NON_SECURE_WINDOWS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionallow_show_non_secure_windows)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -63,8 +63,8 @@ hideNonSecureWindows(shouldHide: boolean): Promise<void>
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified.         2. Incorrect parameters types.         3. Parameter verification failed. |
-| [1300002](../errorcode-window.md#1300002-窗口状态异常) | Abnormal state. Possible causes:         1. Permission denied. Interface caller does not have permission "ohos.permission.ALLOW_SHOW_NON_SECURE_WINDOWS".         2. The UIExtension window proxy is abnormal. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified.  2. Incorrect parameters types.  3. Parameter verification failed. |
+| [1300002](../errorcode-window.md#1300002-窗口状态异常) | Abnormal state. Possible causes:  1. Permission denied. Interface caller does not have permission "ohos.permission.ALLOW_SHOW_NON_SECURE_WINDOWS".  2. The UIExtension window proxy is abnormal. |
 | [1300003](../errorcode-window.md#1300003-系统服务工作异常) | This window manager service works abnormally. |
 
 <!--Del-->

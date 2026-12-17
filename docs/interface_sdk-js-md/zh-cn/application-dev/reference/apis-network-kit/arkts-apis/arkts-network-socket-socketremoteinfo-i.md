@@ -42,7 +42,7 @@ family: 'IPv4' | 'IPv6'
 
 网络协议类型，可选类型：
 
-- IPv4  
+- IPv4 
 - IPv6
 
 默认为IPv4。

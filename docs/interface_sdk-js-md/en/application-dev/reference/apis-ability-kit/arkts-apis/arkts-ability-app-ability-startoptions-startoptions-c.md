@@ -46,8 +46,8 @@ displayId?: number
 
 Display ID, which is an integer greater than or equal to -1.
 
-- The value **-1** means the current screen.  
-- The value **0** means the primary screen.  
+- The value **-1** means the current screen. 
+- The value **0** means the primary screen. 
 - A positive integer means a specific screen with that ID.
 
 **NOTE:** 
@@ -282,8 +282,8 @@ Background color of the window for the UIAbility of the current application upon
 
 **Constraints**:
 
-- This property does not take effect for the UIAbility of another application.  
-- This property takes effect only on 2-in-1 devices and tablets.  
+- This property does not take effect for the UIAbility of another application. 
+- This property takes effect only on 2-in-1 devices and tablets. 
 - This property takes effect only in [UIAbilityContext.startAbility](arkts-ability-uiabilitycontext-c.md#startability).
 
 **Type:** string
@@ -306,9 +306,9 @@ Icon displayed on the starting window for the UIAbility of the current applicati
 
 **Constraints**:
 
-- This property does not take effect for the UIAbility of another application.  
-- This property takes effect only on 2-in-1 devices and tablets.  
-- This property takes effect only in [UIAbilityContext.startAbility](arkts-ability-uiabilitycontext-c.md#startability).  
+- This property does not take effect for the UIAbility of another application. 
+- This property takes effect only on 2-in-1 devices and tablets. 
+- This property takes effect only in [UIAbilityContext.startAbility](arkts-ability-uiabilitycontext-c.md#startability). 
 - The maximum size of an image used as the startup icon is 600 MB.
 
 **Type:** [image.PixelMap](../../apis-image-kit/arkts-apis/arkts-image-image-pixelmap-i.md)
@@ -329,9 +329,9 @@ supportWindowModes?: Array<bundleManager.SupportWindowMode>
 
 Window mode supported by the UIAbility when it is started. The supported window mode specifies whether to display the maximize, minimize, or split-screen button. If this property is not set, the value of **supportWindowMode** configured under [abilities](../../../quick-start/module-configuration-file.md#abilities) in the [module.json5](../../../quick-start/module-configuration-file.md) file corresponding to the UIAbility is used by default.
 
-- **FULL_SCREEN**: full-screen mode.  
-- **FLOATING**: floating window mode.  
-- **SPLIT**: split-screen mode. Generally, **FULL_SCREEN** or **FLOATING** must be used together. You are not  
+- **FULL_SCREEN**: full-screen mode. 
+- **FLOATING**: floating window mode. 
+- **SPLIT**: split-screen mode. Generally, **FULL_SCREEN** or **FLOATING** must be used together. You are not 
 advised to configure only **SPLIT**. If only **SPLIT** is configured, the window on 2-in-1 devices is in floating window mode by default and can transition to the split-screen mode, and the window on tablets is in full-screen mode by default and can transition to the split-screen mode.
 
 When **FULL_SCREEN** and **SPLIT** are both configured for a [freeform window](../../../windowmanager/window-terminology.md#freeform-window), the window will be started in floating window mode if the value of [targetAPIVersion](../../../quick-start/app-configuration-file.md#tags-in-the-configuration-file) is less than 15, and in full-screen mode if the value is greater than or equal to 15.

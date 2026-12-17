@@ -8,8 +8,8 @@ export default struct UserAuthIcon
 
 该模块主要用于以下场景：
 
-- 在应用界面中快速集成人脸或指纹认证入口。  
-- 需要统一风格的生物特征认证图标展示。  
+- 在应用界面中快速集成人脸或指纹认证入口。 
+- 需要统一风格的生物特征认证图标展示。 
 - 点击图标可触发系统级身份认证流程。
 
 **起始版本：** 12
@@ -95,6 +95,12 @@ onAuthResult: (result: userAuth.UserAuthResult) => void
 **注意：** 应用需申请`ohos.permission.ACCESS_BIOMETRIC`权限，否则应用将仅展示图标，无法正常拉起身份认证控件。
 
 **类型：** (result: userAuth.UserAuthResult) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| result | [userAuth.UserAuthResult](arkts-userauthentication-userauth-userauthresult-i.md) | 是 | 用户认证结果。 |
 
 **起始版本：** 12
 

@@ -20,7 +20,7 @@ Updates a contact. This API uses an asynchronous callback to return the result.
 
 **Substitutes:** [updateContact](#updatecontact-2)(context: Context, contact: Contact, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.WRITE_CONTACTS
+**Required permissions:** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function updateContact(contact: Contact, callback: AsyncCallback<void>): void--><!--Device-contact-function updateContact(contact: Contact, callback: AsyncCallback<void>): void-End-->
 
@@ -72,7 +72,7 @@ Updates a contact. This API uses an asynchronous callback to return the result.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.WRITE_CONTACTS
+**Required permissions:** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function updateContact(context: Context, contact: Contact, callback: AsyncCallback<void>): void--><!--Device-contact-function updateContact(context: Context, contact: Contact, callback: AsyncCallback<void>): void-End-->
 
@@ -142,7 +142,7 @@ Updates a contact. (The contact attribute list can be imported.) This API uses a
 
 **Substitutes:** [updateContact](#updatecontact-4)(context: Context, contact: Contact, attrs: ContactAttributes, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.WRITE_CONTACTS
+**Required permissions:** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function updateContact(contact: Contact, attrs: ContactAttributes, callback: AsyncCallback<void>): void--><!--Device-contact-function updateContact(contact: Contact, attrs: ContactAttributes, callback: AsyncCallback<void>): void-End-->
 
@@ -196,7 +196,7 @@ Updates a contact. (The contact attribute list can be imported.) This API uses a
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.WRITE_CONTACTS
+**Required permissions:** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function updateContact(context: Context, contact: Contact, attrs: ContactAttributes, callback: AsyncCallback<void>): void--><!--Device-contact-function updateContact(context: Context, contact: Contact, attrs: ContactAttributes, callback: AsyncCallback<void>): void-End-->
 
@@ -268,7 +268,7 @@ Updates a contact. (The contact attribute list can be imported.) This API uses a
 
 **Substitutes:** [updateContact](#updatecontact-6)(context: Context, contact: Contact, attrs?: ContactAttributes)
 
-**Required permissions:** ohos.permission.WRITE_CONTACTS
+**Required permissions:** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function updateContact(contact: Contact, attrs?: ContactAttributes): Promise<void>--><!--Device-contact-function updateContact(contact: Contact, attrs?: ContactAttributes): Promise<void>-End-->
 
@@ -322,7 +322,7 @@ Updates a contact. (The contact attribute list can be imported.) This API uses a
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.WRITE_CONTACTS
+**Required permissions:** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function updateContact(context: Context, contact: Contact, attrs?: ContactAttributes): Promise<void>--><!--Device-contact-function updateContact(context: Context, contact: Contact, attrs?: ContactAttributes): Promise<void>-End-->
 

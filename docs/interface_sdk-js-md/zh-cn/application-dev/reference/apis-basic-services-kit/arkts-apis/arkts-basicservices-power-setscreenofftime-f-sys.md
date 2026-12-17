@@ -17,7 +17,7 @@ function setScreenOffTime(timeout: number): void
 **起始版本：** 12
 
 **需要权限：** 
-- API版本19+：ohos.permission.POWER_MANAGER
+- API版本19+：[ohos.permission.POWER_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpower_manager)
 - API版本12-18：N/A
 
 <!--Device-power-function setScreenOffTime(timeout: long): void--><!--Device-power-function setScreenOffTime(timeout: long): void-End-->

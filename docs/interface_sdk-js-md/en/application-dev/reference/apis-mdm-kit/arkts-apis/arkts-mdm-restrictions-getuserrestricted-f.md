@@ -20,7 +20,7 @@ Obtains the disabled status of a setting item.
 
 **Substitutes:** [getUserRestricted](arkts-mdm-restrictions-getuserrestricted-f.md)(admin: Want, settingsItem: SettingsForDevice)
 
-**Required permissions:** ohos.permission.ENTERPRISE_SET_USER_RESTRICTION
+**Required permissions:** [ohos.permission.ENTERPRISE_SET_USER_RESTRICTION](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_user_restriction)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -33,7 +33,7 @@ Obtains the disabled status of a setting item.
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | admin | [Want](../../apis-ability-kit/arkts-apis/arkts-ability-app-ability-want-want-c.md) | Yes | EnterpriseAdminExtensionAbility. **Want** must contain the ability name of the EnterpriseAdminExtensionAbility and the bundle name of the application. |
-| settingsItem | string | Yes | Setting item. <br>- **setEthernetIp**: Ethernet IP address configuration, currently supported only on PCs/2-in-1 devices. <br>- **setDeviceName**: device name configuration, currently supported only on PCs/2-in-1 devices, smartphones, and tablets. When it is disabled, the device name cannot be modified in the following settings: **About**, **Bluetooth**, and **More connectivity options**   > **NearLink** on PCs/2-in-1 devices, and **About**, **Bluetooth**, and **Personal hotspot** on smartphones and tablets. <br>- **setBiometricsAndScreenLock**: screen lock password configuration, currently supported only on PCs/2-in- 1 devices, smartphones, and tablets. |
+| settingsItem | string | Yes | Setting item. <br>- **setEthernetIp**: Ethernet IP address configuration, currently supported only on PCs/2-in-1 devices. <br>- **setDeviceName**: device name configuration, currently supported only on PCs/2-in-1 devices, smartphones, and tablets. When it is disabled, the device name cannot be modified in the following settings: **About**, **Bluetooth**, and **More connectivity options**  > **NearLink** on PCs/2-in-1 devices, and **About**, **Bluetooth**, and **Personal hotspot** on smartphones and tablets. <br>- **setBiometricsAndScreenLock**: screen lock password configuration, currently supported only on PCs/2-in- 1 devices, smartphones, and tablets. |
 
 **Return value:**
 
@@ -81,7 +81,7 @@ Obtains the disabled status of the specified device setting item.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_SET_USER_RESTRICTION
+**Required permissions:** [ohos.permission.ENTERPRISE_SET_USER_RESTRICTION](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_user_restriction)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -16,7 +16,7 @@ Registers a passcode request callback. This callback is invoked when the system 
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.ACCESS_USER_AUTH_INTERNAL
+**Required permissions:** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 **Model restriction:** This API can be used only in the stage model.
 

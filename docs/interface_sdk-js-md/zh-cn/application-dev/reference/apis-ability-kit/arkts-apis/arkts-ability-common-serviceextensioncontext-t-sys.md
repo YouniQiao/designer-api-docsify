@@ -6,7 +6,7 @@ export type ServiceExtensionContext = _ServiceExtensionContext.default
 
 ServiceExtensionContext二级模块。
 
-**类型：** _ServiceExtensionContext.default
+**类型：** [_ServiceExtensionContext.default](../../apis-ability-kit/arkts-apis/arkts-ability-application/serviceextensioncontext.md)
 
 **起始版本：** 9
 

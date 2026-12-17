@@ -50,6 +50,13 @@ Called when API call has failed. Header information and HTTP status code returne
 
 **Type:** (data: any, code: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | any | Yes |  |
+| code | number | Yes |  |
+
 **Since:** 3
 
 **Deprecated since:** 9
@@ -69,6 +76,12 @@ success?: (data: OnDownloadCompleteResponse) => void
 Called when API call is successful.
 
 **Type:** (data: OnDownloadCompleteResponse) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | [OnDownloadCompleteResponse](arkts-basicservices-system-request-ondownloadcompleteresponse-i.md) | Yes |  |
 
 **Since:** 3
 

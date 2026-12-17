@@ -28,7 +28,7 @@ disableSafeMediaVolume(): Promise<void>
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.MODIFY_AUDIO_SETTINGS
+**需要权限：** [ohos.permission.MODIFY_AUDIO_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmodify_audio_settings)
 
 <!--Device-AudioManager-disableSafeMediaVolume(): Promise<void>--><!--Device-AudioManager-disableSafeMediaVolume(): Promise<void>-End-->
 
@@ -224,7 +224,7 @@ Reports user allowed result for playback capture request to audio system from sp
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.CAPTURE_PLAYBACK
+**需要权限：** [ohos.permission.CAPTURE_PLAYBACK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_playback)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -348,7 +348,7 @@ setExtraParameters(mainKey: string, kvpairs: Record<string, string>): Promise<vo
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.MODIFY_AUDIO_SETTINGS
+**需要权限：** [ohos.permission.MODIFY_AUDIO_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmodify_audio_settings)
 
 <!--Device-AudioManager-setExtraParameters(mainKey: string, kvpairs: Record<string, string>): Promise<void>--><!--Device-AudioManager-setExtraParameters(mainKey: string, kvpairs: Record<string, string>): Promise<void>-End-->
 
@@ -403,7 +403,6 @@ audioManager.setExtraParameters('key_example', kvpairs).then(() => {
 ```TypeScript
 on(type: 'volumeChange', callback: Callback<VolumeEvent>): void
 ```
-
 
 > **说明：** 
 > 

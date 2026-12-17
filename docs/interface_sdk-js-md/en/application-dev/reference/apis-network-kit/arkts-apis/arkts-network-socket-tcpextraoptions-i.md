@@ -60,8 +60,8 @@ socketLinger?: {on: boolean, linger: number}
 
 Socket linger.
 
-- **on**: whether to enable socket linger. The value true means to enable socket linger and false means the  
-opposite.  
+- **on**: whether to enable socket linger. The value true means to enable socket linger and false means the 
+opposite. 
 - **linger**: linger time, in ms. The value ranges from **0** to **65535**.
 
 Specify this parameter only when **on** is set to **true**.

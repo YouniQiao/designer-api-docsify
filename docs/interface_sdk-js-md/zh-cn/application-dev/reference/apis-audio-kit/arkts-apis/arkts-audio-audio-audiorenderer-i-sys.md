@@ -93,7 +93,7 @@ setTarget(target: RenderTarget): Promise<void>
 
 **起始版本：** 22
 
-**需要权限：** ohos.permission.INJECT_PLAYBACK_TO_AUDIO_CAPTURE
+**需要权限：** [ohos.permission.INJECT_PLAYBACK_TO_AUDIO_CAPTURE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninject_playback_to_audio_capture)
 
 <!--Device-AudioRenderer-setTarget(target: RenderTarget): Promise<void>--><!--Device-AudioRenderer-setTarget(target: RenderTarget): Promise<void>-End-->
 
@@ -163,7 +163,7 @@ setTarget(target: RenderTarget, targetParams?: AudioRendererTargetParams): Promi
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.INJECT_PLAYBACK_TO_AUDIO_CAPTURE
+**需要权限：** [ohos.permission.INJECT_PLAYBACK_TO_AUDIO_CAPTURE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninject_playback_to_audio_capture)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

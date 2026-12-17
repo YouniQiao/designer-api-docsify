@@ -16,7 +16,7 @@ Installs a self-distributed plugin (that is, a plugin distributed and managed by
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.kernel.SUPPORT_LOCAL_PLUGIN
+**Required permissions:** [ohos.permission.kernel.SUPPORT_LOCAL_PLUGIN](../../../security/AccessToken/restricted-permissions.md#ohospermissionkernelsupport_local_plugin)
 
 **Model restriction:** This API can be used only in the stage model.
 

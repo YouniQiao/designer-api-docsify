@@ -12,7 +12,7 @@ enum SubscribeType
 
 **替代接口：** [SubscribeType](arkts-arkdata-relationalstore-subscribetype-e.md)
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-rdb-enum SubscribeType--><!--Device-rdb-enum SubscribeType-End-->
 
@@ -32,7 +32,7 @@ SUBSCRIBE_TYPE_REMOTE = 0
 
 **替代接口：** [SUBSCRIBE_TYPE_REMOTE](arkts-arkdata-relationalstore-subscribetype-e.md#subscribe_type_remote)
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-SubscribeType-SUBSCRIBE_TYPE_REMOTE = 0--><!--Device-SubscribeType-SUBSCRIBE_TYPE_REMOTE = 0-End-->
 

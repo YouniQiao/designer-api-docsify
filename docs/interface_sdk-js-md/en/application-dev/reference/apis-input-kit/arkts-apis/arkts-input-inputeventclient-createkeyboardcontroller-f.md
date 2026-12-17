@@ -17,7 +17,7 @@ Creates a keyboard controller for simulating key operations. This API uses a pro
 **Since:** 26.0.0
 
 **Required permissions:** 
-- API version 26 and later: ohos.permission.CONTROL_DEVICE or ohos.permission.ENTERPRISE_CONTROL_DEVICE
+- API version 26 and later: [ohos.permission.CONTROL_DEVICE](../../../security/AccessToken/restricted-permissions.md#ohospermissioncontrol_device) or [ohos.permission.ENTERPRISE_CONTROL_DEVICE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_control_device)
 
 **Model restriction:** This API can be used only in the stage model.
 

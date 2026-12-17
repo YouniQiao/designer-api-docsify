@@ -34,6 +34,13 @@ Callback invoked when an API call fails. The callback parameters are **data** of
 
 **Type:** (data: string, code: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | string | Yes |  |
+| code | number | Yes |  |
+
 **Since:** 3
 
 **Deprecated since:** 8
@@ -55,6 +62,12 @@ success: (data: LightResponse) => void
 Callback function invoked when the ambient light sensor data changes. The callback parameter is a **LightResponse** object.
 
 **Type:** (data: LightResponse) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | [LightResponse](arkts-sensorservice-system-sensor-lightresponse-i.md) | Yes |  |
 
 **Since:** 3
 

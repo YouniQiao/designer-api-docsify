@@ -24,7 +24,7 @@ function sendMessage(options: SendMessageOptions): void
 
 **替代接口：** [sendShortMessage](arkts-telephony-sms-sendshortmessage-f.md)
 
-**需要权限：** ohos.permission.SEND_MESSAGES
+**需要权限：** [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 <!--Device-sms-function sendMessage(options: SendMessageOptions): void--><!--Device-sms-function sendMessage(options: SendMessageOptions): void-End-->
 

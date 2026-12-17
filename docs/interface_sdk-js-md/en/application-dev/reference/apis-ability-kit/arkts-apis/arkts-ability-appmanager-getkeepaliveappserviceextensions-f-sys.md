@@ -16,7 +16,7 @@ Obtains information about all AppServiceExtensionAbility components that are kep
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.MANAGE_APP_KEEP_ALIVE
+**Required permissions:** [ohos.permission.MANAGE_APP_KEEP_ALIVE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_app_keep_alive)
 
 <!--Device-appManager-function getKeepAliveAppServiceExtensions(): Promise<Array<KeepAliveBundleInfo>>--><!--Device-appManager-function getKeepAliveAppServiceExtensions(): Promise<Array<KeepAliveBundleInfo>>-End-->
 

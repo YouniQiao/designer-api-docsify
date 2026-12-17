@@ -16,7 +16,7 @@ VoIP通话状态更新时的回调。此回调在以下情况下被调用第三�
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.MANAGE_CALL_FOR_DEVICES
+**需要权限：** [ohos.permission.MANAGE_CALL_FOR_DEVICES](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_call_for_devices)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 

@@ -16,7 +16,7 @@ function setApplicationEnabledSync(bundleName: string, isEnabled: boolean): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CHANGE_ABILITY_ENABLED_STATE
+**需要权限：** [ohos.permission.CHANGE_ABILITY_ENABLED_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionchange_ability_enabled_state)
 
 <!--Device-bundleManager-function setApplicationEnabledSync(bundleName: string, isEnabled: boolean): void--><!--Device-bundleManager-function setApplicationEnabledSync(bundleName: string, isEnabled: boolean): void-End-->
 
@@ -72,7 +72,7 @@ function setApplicationEnabledSync(bundleName: string, appIndex: number, isEnabl
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.CHANGE_ABILITY_ENABLED_STATE
+**需要权限：** [ohos.permission.CHANGE_ABILITY_ENABLED_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionchange_ability_enabled_state)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

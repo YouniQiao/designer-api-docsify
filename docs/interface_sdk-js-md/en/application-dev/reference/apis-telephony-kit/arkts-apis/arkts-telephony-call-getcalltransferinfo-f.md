@@ -16,7 +16,7 @@ Obtains call transfer information with the phone number. This API uses a promise
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.GET_CALL_TRANSFER_INFO
+**Required permissions:** [ohos.permission.GET_CALL_TRANSFER_INFO](../../../security/AccessToken/restricted-permissions.md#ohospermissionget_call_transfer_info)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 

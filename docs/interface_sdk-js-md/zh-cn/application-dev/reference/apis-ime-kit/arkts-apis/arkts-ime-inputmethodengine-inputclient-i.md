@@ -123,7 +123,7 @@ inputClient.deleteBackward(length).then((result: boolean) => {
 deleteBackwardSync(length: number): void
 ```
 
-删除光标后固定长度的文本。<br> <br>  
+删除光标后固定长度的文本。<br> <br> 
 > **说明：** <br>
 > <br>
 > 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口<br>
@@ -261,7 +261,7 @@ inputClient.deleteForward(length).then((result: boolean) => {
 deleteForwardSync(length: number): void
 ```
 
-删除光标前固定长度的文本。<br> <br>  
+删除光标前固定长度的文本。<br> <br> 
 > **说明：** <br>
 > <br>
 > 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口<br>
@@ -301,7 +301,7 @@ inputClient.deleteForwardSync(length);
 finishTextPreview(): Promise<void>
 ```
 
-结束预上屏。使用promise异步回调。<br> <br>  
+结束预上屏。使用promise异步回调。<br> <br> 
 > **说明：** <br>
 > <br>
 > 若当前输入框已有预上屏状态文本，调用此接口后，预上屏内容将被系统正式上屏。
@@ -343,7 +343,7 @@ inputClient.finishTextPreview().then(() => {
 finishTextPreviewSync(): void
 ```
 
-结束预上屏。<br> <br>  
+结束预上屏。<br> <br> 
 > **说明：** <br>
 > <br>
 > 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口<br>
@@ -500,7 +500,7 @@ inputClient.getBackward(length).then((text: string) => {
 getBackwardSync(length: number): string
 ```
 
-获取光标后固定长度的文本。<br> <br>  
+获取光标后固定长度的文本。<br> <br> 
 > **说明：** <br>
 > <br>
 > 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口<br>
@@ -546,7 +546,7 @@ console.info(`Succeeded in getting backward, text: ${text}`);
 getCallingWindowInfo(): Promise<WindowInfo>
 ```
 
-获取当前拉起输入法的输入框所在应用窗口信息。使用promise异步回调。<br> <br>  
+获取当前拉起输入法的输入框所在应用窗口信息。使用promise异步回调。<br> <br> 
 > **说明：** <br>
 > <br>
 > 本接口仅适用于适配使用[Panel](arkts-ime-inputmethodengine-panel-i.md)作为软键盘窗口的输入法应用。
@@ -655,7 +655,7 @@ inputClient.getEditorAttribute().then((editorAttribute: inputMethodEngine.Editor
 getEditorAttributeSync(): EditorAttribute
 ```
 
-获取编辑框属性值。<br> <br>  
+获取编辑框属性值。<br> <br> 
 > **说明：** <br>
 > <br>
 > 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口<br>
@@ -785,7 +785,7 @@ inputClient.getForward(length).then((text: string) => {
 getForwardSync(length: number): string
 ```
 
-获取光标前固定长度的文本。<br> <br>  
+获取光标前固定长度的文本。<br> <br> 
 > **说明：** <br>
 > <br>
 > 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口[getForward](#getforward) <br>
@@ -831,7 +831,7 @@ console.info(`Succeeded in getting forward, text: ${text}`);
 getLeftRichText(length: number): Promise<InputMethodRichText>
 ```
 
-获取光标前指定长度的富文本。该接口使用promise返回结果。<br> <br>  
+获取光标前指定长度的富文本。该接口使用promise返回结果。<br> <br> 
 > **注意** <br> <br> &gt;如果输入法应用当前绑定的编辑框是ArkUI富文本组件，则富文本返回内容。如果绑定的组件不是ArkUI富文本组件，则会桥接到文本实现。<br> <br> &gt;最大可获取的富文本总长度为128KB，超过这个限制将请求失败。
 
 **起始版本：** 26.1.0
@@ -866,7 +866,7 @@ getLeftRichText(length: number): Promise<InputMethodRichText>
 getLeftRichTextSync(length: number): InputMethodRichText
 ```
 
-获取光标前指定长度的富文本。<br> <br>  
+获取光标前指定长度的富文本。<br> <br> 
 > **注意** <br> <br> &gt;如果输入法应用当前绑定的编辑框是ArkUI富文本组件，则富文本返回内容。如果绑定的组件不是ArkUI富文本组件，则会桥接到文本实现。<br> <br> &gt;最大可获取的富文本总长度为128KB，超过这个限制将请求失败。
 
 **起始版本：** 26.1.0
@@ -901,7 +901,7 @@ getLeftRichTextSync(length: number): InputMethodRichText
 getRightRichText(length: number): Promise<InputMethodRichText>
 ```
 
-获取光标后指定长度的富文本。该接口使用promise返回结果。<br> <br>  
+获取光标后指定长度的富文本。该接口使用promise返回结果。<br> <br> 
 > **注意** <br> <br> &gt;如果输入法应用当前绑定的编辑框是ArkUI富文本组件，则富文本返回内容。如果绑定的组件不是ArkUI富文本组件，则会桥接到文本实现。<br> <br> &gt;最大可获取的富文本总长度为128KB，超过这个限制将请求失败。
 
 **起始版本：** 26.1.0
@@ -936,7 +936,7 @@ getRightRichText(length: number): Promise<InputMethodRichText>
 getRightRichTextSync(length: number): InputMethodRichText
 ```
 
-获取光标后指定长度的富文本。<br> <br>  
+获取光标后指定长度的富文本。<br> <br> 
 > **注意** <br> <br> &gt;如果输入法应用当前绑定的编辑框是ArkUI富文本组件，则富文本返回内容。如果绑定的组件不是ArkUI富文本组件，则会桥接到文本实现。<br> <br> &gt;最大可获取的富文本总长度为128KB，超过这个限制将请求失败。
 
 **起始版本：** 26.1.0
@@ -1051,7 +1051,7 @@ inputClient.getTextIndexAtCursor().then((index: number) => {
 getTextIndexAtCursorSync(): number
 ```
 
-获取光标所在处的文本索引。<br> <br>  
+获取光标所在处的文本索引。<br> <br> 
 > **说明：** <br>
 > <br>
 > 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口<br>
@@ -1187,7 +1187,7 @@ inputClient.insertText('test').then((result: boolean) => {
 insertTextSync(text: string): void
 ```
 
-插入文本。<br> <br>  
+插入文本。<br> <br> 
 > **说明：** <br>
 > <br>
 > 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口<br>
@@ -1312,7 +1312,7 @@ inputClient.moveCursor(inputMethodEngine.Direction.CURSOR_UP).then(() => {
 moveCursorSync(direction: number): void
 ```
 
-移动光标。<br> <br>  
+移动光标。<br> <br> 
 > **说明：** <br>
 > <br>
 > 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口<br>
@@ -1428,7 +1428,7 @@ console.info(`attachOptionsDidChange unsubscribed from attachOptionsDidChange`);
 recvMessage(msgHandler?: MessageHandler): void
 ```
 
-注册或取消注册Messagehandler。<br> <br>  
+注册或取消注册Messagehandler。<br> <br> 
 > **说明：** <br>
 > <br>
 > [MessageHandler](arkts-ime-inputmethodengine-messagehandler-i.md)对象全局唯一，多次注册仅保留最后一次注册的对象及有效性，并触发上一个已注册对象的<br>
@@ -1572,7 +1572,7 @@ inputClient.selectByMovement(movement).then(() => {
 selectByMovementSync(movement: Movement): void
 ```
 
-根据光标移动方向选中文本。<br> <br>  
+根据光标移动方向选中文本。<br> <br> 
 > **说明：** <br>
 > <br>
 > 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口<br>
@@ -1704,7 +1704,7 @@ inputClient.selectByRange(range).then(() => {
 selectByRangeSync(range: Range): void
 ```
 
-根据索引范围选中文本。<br> <br>  
+根据索引范围选中文本。<br> <br> 
 > **说明：** <br>
 > <br>
 > 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口<br>
@@ -1745,7 +1745,7 @@ inputClient.selectByRangeSync(range);
 sendExtendAction(action: ExtendAction, callback: AsyncCallback<void>): void
 ```
 
-发送扩展编辑操作。使用callback异步回调。<br> <br>使用场景：输入法应用需要触发编辑框的扩展编辑功能。例如：用户点击键盘上的剪切按钮时发送CUT操作；用户点击复制按钮时发送COPY操作；用户点击粘贴按钮时发送PASTE操作；用户点击全选按钮时发送SELECT_ALL操作；自定义<br> <br>工具栏中集成编辑快捷操作。<br> <br>  
+发送扩展编辑操作。使用callback异步回调。<br> <br>使用场景：输入法应用需要触发编辑框的扩展编辑功能。例如：用户点击键盘上的剪切按钮时发送CUT操作；用户点击复制按钮时发送COPY操作；用户点击粘贴按钮时发送PASTE操作；用户点击全选按钮时发送SELECT_ALL操作；自定义<br> <br>工具栏中集成编辑快捷操作。<br> <br> 
 > **说明：** <br>
 > <br>
 > 输入法应用调用该接口向编辑框发送扩展编辑操作，编辑框监听相应事件<br>
@@ -1797,7 +1797,7 @@ inputClient.sendExtendAction(inputMethodEngine.ExtendAction.COPY, (err: Business
 sendExtendAction(action: ExtendAction): Promise<void>
 ```
 
-发送扩展编辑操作。使用promise异步回调。<br> <br>  
+发送扩展编辑操作。使用promise异步回调。<br> <br> 
 > **说明：** <br>
 > <br>
 > 输入法应用调用该接口向编辑框发送扩展编辑操作，编辑框监听相应事件<br>
@@ -1950,7 +1950,7 @@ inputClient.sendKeyFunction(action).then((result: boolean) => {
 sendMessage(msgId: string, msgParam?: ArrayBuffer): Promise<void>
 ```
 
-发送自定义通信至已绑定当前输入法应用的编辑框应用。使用Promise异步回调。<br> <br>  
+发送自定义通信至已绑定当前输入法应用的编辑框应用。使用Promise异步回调。<br> <br> 
 > **说明：** <br>
 > <br>
 > 该接口需要编辑框与输入法绑定并进入编辑状态，且输入法应用处于完整体验模式时才能调用。<br>
@@ -1982,7 +1982,7 @@ sendMessage(msgId: string, msgParam?: ArrayBuffer): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Incorrect parameter types. 2. Incorrect parameter length. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Incorrect parameter types. 2. Incorrect parameter length. |
 | [12800003](../errorcode-inputmethod-framework.md#12800003-客户端应用异常) | input method client error. Possible causes: 1.the edit box is not focused. 2.no edit box is bound to current input method application. 3.ipc failed due to the large amount of data transferred or other reasons. |
 | [12800008](../errorcode-inputmethod-framework.md#12800008-输入法管理服务异常) | input method manager service error. Possible cause: a system error, such as null pointer, IPC exception. |
 | [12800009](../errorcode-inputmethod-framework.md#12800009-输入法客户端未绑定) | input method client detached. |
@@ -2010,7 +2010,7 @@ inputClient.sendMessage(msgId, msgParam).then(() => {
 sendPrivateCommand(commandData: Record<string, CommandDataType>): Promise<void>
 ```
 
-发送私有数据至需要与输入法应用通信的系统其他部分。使用promise异步回调。<br> <br>  
+发送私有数据至需要与输入法应用通信的系统其他部分。使用promise异步回调。<br> <br> 
 > **说明：** <br>
 > <br>
 > - 私有数据通道是系统预置输入法应用与系统特定组件（如文本框、桌面应用等）的通信机制，常用于设备级厂商在特定设备上实现自定义的输入法功能。<br><br>
@@ -2120,7 +2120,7 @@ inputClient.setPreviewText('test', range).then(() => {
 setPreviewTextSync(text: string, range: Range): void
 ```
 
-设置预上屏文本。<br> <br>  
+设置预上屏文本。<br> <br> 
 > **说明：** <br>
 > <br>
 > 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口[setPreviewText](#setpreviewtext)。

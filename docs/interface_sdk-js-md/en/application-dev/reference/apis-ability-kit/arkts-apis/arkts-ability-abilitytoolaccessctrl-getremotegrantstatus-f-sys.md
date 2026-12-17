@@ -16,7 +16,7 @@ Gets the remote grant status. This function queries whether the remote authoriza
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.QUERY_TOOL_PERMISSIONS
+**Required permissions:** [ohos.permission.QUERY_TOOL_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionquery_tool_permissions)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 

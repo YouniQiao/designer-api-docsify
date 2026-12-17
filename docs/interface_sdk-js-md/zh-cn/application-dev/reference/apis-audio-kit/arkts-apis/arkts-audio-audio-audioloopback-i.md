@@ -34,7 +34,7 @@ enable(enable: boolean): Promise<boolean>
 
 **需要权限：** 
 - API版本27+：N/A
-- API版本20-26：ohos.permission.MICROPHONE
+- API版本20-26：[ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 <!--Device-AudioLoopback-enable(enable: boolean): Promise<boolean>--><!--Device-AudioLoopback-enable(enable: boolean): Promise<boolean>-End-->
 

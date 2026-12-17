@@ -2,6 +2,12 @@
 
 **结果集(DataShareResultSet)** 可提供访问由查询数据库生成的结果集的相关方法，根据提供的行数，查询相应的值，也可查询指定数据类型的值。
 
+## 导入模块
+
+```TypeScript
+import { DataShareResultSet, DataType } from '@kit.ArkData';
+```
+
 ## 使用说明
 
 需要通过调用[query](arkts-arkdata-datashare-datasharehelper-i-sys.md#query-1)接口获取DataShareResultSet对象。
@@ -38,12 +44,6 @@
  };
  };
  ```
-
-## 导入模块
-
-```TypeScript
-import { DataShareResultSet, DataType } from '@kit.ArkData';
-```
 
 ## 汇总
 

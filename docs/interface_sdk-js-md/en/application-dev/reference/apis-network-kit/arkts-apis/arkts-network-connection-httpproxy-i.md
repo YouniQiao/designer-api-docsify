@@ -28,16 +28,16 @@ List of the names of hosts that do not use a proxy. Host names can be domain nam
 
 - Domain name matching:
 
-  - Exact match: The host name of the proxy server exactly matches any host name in the list.  
-  - Partial match: The host name of the proxy server contains any host name in the list.
+ - Exact match: The host name of the proxy server exactly matches any host name in the list. 
+ - Partial match: The host name of the proxy server contains any host name in the list.
 
 For example, if **ample.com** is set in the host name list, **ample.com**, **www.ample.com**, and **ample.com:80** are matched, and **www.example.com** and **ample.com.org** are not matched.
 
-- IP address matching: The host name of the proxy server exactly matches any IP address in the list.  
-- Both the domain name and IP address are added to the list for matching.  
-- A single asterisk (*) is the only valid wildcard. If the list contains only wildcards, the wildcards match all  
-host names; that is, the HTTP proxy is disabled. A wildcard can only be added independently. It cannot be added to the list together with other domain names or IP addresses. Otherwise, the wildcard does not take effect.  
-- Host names are case insensitive.  
+- IP address matching: The host name of the proxy server exactly matches any IP address in the list. 
+- Both the domain name and IP address are added to the list for matching. 
+- A single asterisk (*) is the only valid wildcard. If the list contains only wildcards, the wildcards match all 
+host names; that is, the HTTP proxy is disabled. A wildcard can only be added independently. It cannot be added to the list together with other domain names or IP addresses. Otherwise, the wildcard does not take effect. 
+- Host names are case insensitive. 
 - Protocol prefixes such as **http** and **https** are ignored during matching.
 
 **Type:** Array&lt;string&gt;

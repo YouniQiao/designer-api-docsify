@@ -40,7 +40,7 @@ Filter by stream usages. But not allow to capture voice streams.
 
 **Required permissions:** 
 - API version 11 and later: N/A
-- API version 10: ohos.permission.CAPTURE_VOICE_DOWNLINK_AUDIO
+- API version 10: [ohos.permission.CAPTURE_VOICE_DOWNLINK_AUDIO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_voice_downlink_audio)
 
 <!--Device-CaptureFilterOptions-usages: Array<StreamUsage>--><!--Device-CaptureFilterOptions-usages: Array<StreamUsage>-End-->
 

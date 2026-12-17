@@ -418,6 +418,12 @@ progress表示动画的当前值。取值范围为[AnimatorOptions](arkts-arkui-
 
 **类型：** (progress: number) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| progress | number | 是 |  |
+
 **起始版本：** 12
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -507,6 +513,12 @@ onframe: (progress: number) => void
 **说明：** 从API version 6开始支持，从API version 12开始废弃，推荐使用[onFrame](#onframe)。
 
 **类型：** (progress: number) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| progress | number | 是 |  |
 
 **起始版本：** 6
 

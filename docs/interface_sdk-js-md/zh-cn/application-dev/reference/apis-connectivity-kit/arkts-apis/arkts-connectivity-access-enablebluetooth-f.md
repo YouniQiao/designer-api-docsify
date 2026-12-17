@@ -18,7 +18,7 @@ function enableBluetooth(): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.ACCESS_BLUETOOTH
+**需要权限：** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 

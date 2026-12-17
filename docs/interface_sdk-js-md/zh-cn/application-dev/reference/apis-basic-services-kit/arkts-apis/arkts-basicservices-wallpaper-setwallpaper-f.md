@@ -16,7 +16,7 @@ function setWallpaper(
   ): void
 ```
 
-将指定资源设置为指定类型的壁纸。使用callback异步回调。<br>  
+将指定资源设置为指定类型的壁纸。使用callback异步回调。<br> 
 > **说明：** 
 > 
 > 从 API version 7开始支持，从API version 9开始废弃。
@@ -25,7 +25,7 @@ function setWallpaper(
 
 **废弃版本：** 9
 
-**需要权限：** ohos.permission.SET_WALLPAPER
+**需要权限：** [ohos.permission.SET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_wallpaper)
 
 <!--Device-wallpaper-function setWallpaper(    source: string | image.PixelMap,    wallpaperType: WallpaperType,    callback: AsyncCallback<void>  ): void--><!--Device-wallpaper-function setWallpaper(    source: string | image.PixelMap,    wallpaperType: WallpaperType,    callback: AsyncCallback<void>  ): void-End-->
 
@@ -83,7 +83,7 @@ imageSource.createPixelMap(opts).then((pixelMap: image.PixelMap) => {
 function setWallpaper(source: string | image.PixelMap, wallpaperType: WallpaperType): Promise<void>
 ```
 
-将指定资源设置为指定类型的壁纸。使用Promise异步回调。<br>  
+将指定资源设置为指定类型的壁纸。使用Promise异步回调。<br> 
 > **说明：** 
 > 
 > 从 API version 7开始支持，从API version 9开始废弃。
@@ -92,7 +92,7 @@ function setWallpaper(source: string | image.PixelMap, wallpaperType: WallpaperT
 
 **废弃版本：** 9
 
-**需要权限：** ohos.permission.SET_WALLPAPER
+**需要权限：** [ohos.permission.SET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_wallpaper)
 
 <!--Device-wallpaper-function setWallpaper(source: string | image.PixelMap, wallpaperType: WallpaperType): Promise<void>--><!--Device-wallpaper-function setWallpaper(source: string | image.PixelMap, wallpaperType: WallpaperType): Promise<void>-End-->
 

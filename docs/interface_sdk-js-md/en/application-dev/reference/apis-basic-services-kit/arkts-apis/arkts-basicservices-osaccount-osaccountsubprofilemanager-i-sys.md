@@ -30,7 +30,7 @@ Creates an OS account sub-profile. This API uses a promise to return the result.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**Required permissions:** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -98,7 +98,7 @@ Deletes an OS account sub-profile. This API uses a promise to return the result.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**Required permissions:** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -346,7 +346,7 @@ Obtains the sub-profile of the OS account of the caller. This API uses a promise
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.GET_LOCAL_ACCOUNTS
+**Required permissions:** [ohos.permission.GET_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_local_accounts)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -411,7 +411,7 @@ Obtains the sub-profile of the specified OS account. This API uses a promise to 
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.GET_LOCAL_ACCOUNTS and ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS
+**Required permissions:** [ohos.permission.GET_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_local_accounts) and [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -478,7 +478,7 @@ Obtains the sub-profile IDs of the OS account of the caller. This API uses a pro
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.GET_LOCAL_ACCOUNT_IDENTIFIERS
+**Required permissions:** [ohos.permission.GET_LOCAL_ACCOUNT_IDENTIFIERS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_local_account_identifiers)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -533,7 +533,7 @@ Obtains the sub-profile IDs of the specified OS account. This API uses a promise
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.GET_LOCAL_ACCOUNT_IDENTIFIERS
+**Required permissions:** [ohos.permission.GET_LOCAL_ACCOUNT_IDENTIFIERS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_local_account_identifiers)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -703,7 +703,7 @@ Switches to an OS account sub-profile. This API uses a promise to return the res
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**Required permissions:** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 **Model restriction:** This API can be used only in the stage model.
 

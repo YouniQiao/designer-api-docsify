@@ -1,5 +1,11 @@
 # @ohos.atomicservice.AtomicServiceWeb(Defines the atomicService web component)
 
+## 导入模块
+
+```TypeScript
+import { AtomicServiceWeb, OnMessageEvent, OnErrorReceiveEvent, OnHttpErrorReceiveEvent, OnPageBeginEvent, OnPageEndEvent, AtomicServiceWebController, OnLoadInterceptEvent, OnProgressChangeEvent, OnLoadInterceptCallback, WebHeader } from '@kit.ArkUI';
+```
+
 ## 需要权限
 
 访问在线网页时需添加网络权限：ohos.permission.INTERNET，具体申请方式请参考[声明权限](../../../security/AccessToken/declare-permissions.md)。
@@ -15,12 +21,6 @@
 ## 事件
 
 不支持[通用事件](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md)。
-
-## 导入模块
-
-```TypeScript
-import { AtomicServiceWeb, OnMessageEvent, OnErrorReceiveEvent, OnHttpErrorReceiveEvent, OnPageBeginEvent, OnPageEndEvent, AtomicServiceWebController, OnLoadInterceptEvent, OnProgressChangeEvent, OnLoadInterceptCallback, WebHeader } from '@kit.ArkUI';
-```
 
 ## 汇总
 

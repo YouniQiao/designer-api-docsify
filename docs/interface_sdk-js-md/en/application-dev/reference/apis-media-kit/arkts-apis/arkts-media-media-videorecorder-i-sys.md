@@ -272,7 +272,7 @@ Prepares for recording.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MICROPHONE
+**Required permissions:** [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 <!--Device-VideoRecorder-prepare(config: VideoRecorderConfig, callback: AsyncCallback<void>): void--><!--Device-VideoRecorder-prepare(config: VideoRecorderConfig, callback: AsyncCallback<void>): void-End-->
 
@@ -348,7 +348,7 @@ Prepares for recording.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MICROPHONE
+**Required permissions:** [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 <!--Device-VideoRecorder-prepare(config: VideoRecorderConfig): Promise<void>--><!--Device-VideoRecorder-prepare(config: VideoRecorderConfig): Promise<void>-End-->
 

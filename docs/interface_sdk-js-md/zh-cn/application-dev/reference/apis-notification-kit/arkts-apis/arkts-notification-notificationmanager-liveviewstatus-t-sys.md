@@ -6,7 +6,7 @@ export type LiveViewStatus = _LiveViewStatus
 
 描述[普通实况通知](../../../notification/notification-glossary.md#normal-live-view普通实况通知)的状态。
 
-**类型：** _LiveViewStatus
+**类型：** [_LiveViewStatus](../../apis-notification-kit/arkts-apis/arkts-notification-notification/notificationcontent.md)
 
 **起始版本：** 11
 

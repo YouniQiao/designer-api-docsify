@@ -16,7 +16,7 @@ Get the list of all SIM card account information.
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.GET_TELEPHONY_STATE
+**需要权限：** [ohos.permission.GET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_telephony_state)
 
 <!--Device-sim-function getAllSimAccountInfoList(callback: AsyncCallback<Array<IccAccountInfo>>): void--><!--Device-sim-function getAllSimAccountInfoList(callback: AsyncCallback<Array<IccAccountInfo>>): void-End-->
 
@@ -67,7 +67,7 @@ Get the list of all SIM card account information.
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.GET_TELEPHONY_STATE
+**需要权限：** [ohos.permission.GET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_telephony_state)
 
 <!--Device-sim-function getAllSimAccountInfoList(): Promise<Array<IccAccountInfo>>--><!--Device-sim-function getAllSimAccountInfoList(): Promise<Array<IccAccountInfo>>-End-->
 

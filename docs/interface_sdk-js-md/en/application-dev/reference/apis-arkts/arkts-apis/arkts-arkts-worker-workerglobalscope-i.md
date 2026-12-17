@@ -54,6 +54,12 @@ The onerror attribute of parentPort specifies the event handler to be called whe
 
 **Type:** (ev: ErrorEvent) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| ev | [ErrorEvent](arkts-arkts-worker-errorevent-i.md) | Yes |  |
+
 **Since:** 7
 
 **Deprecated since:** 9

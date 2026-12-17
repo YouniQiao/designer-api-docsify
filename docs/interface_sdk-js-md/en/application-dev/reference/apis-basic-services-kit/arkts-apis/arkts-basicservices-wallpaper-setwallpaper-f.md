@@ -22,7 +22,7 @@ Sets a wallpaper of the specified type based on the uri path from a JPEG or PNG 
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.SET_WALLPAPER
+**Required permissions:** [ohos.permission.SET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_wallpaper)
 
 <!--Device-wallpaper-function setWallpaper(    source: string | image.PixelMap,    wallpaperType: WallpaperType,    callback: AsyncCallback<void>  ): void--><!--Device-wallpaper-function setWallpaper(    source: string | image.PixelMap,    wallpaperType: WallpaperType,    callback: AsyncCallback<void>  ): void-End-->
 
@@ -86,7 +86,7 @@ Sets a wallpaper of the specified type based on the uri path from a JPEG or PNG 
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.SET_WALLPAPER
+**Required permissions:** [ohos.permission.SET_WALLPAPER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_wallpaper)
 
 <!--Device-wallpaper-function setWallpaper(source: string | image.PixelMap, wallpaperType: WallpaperType): Promise<void>--><!--Device-wallpaper-function setWallpaper(source: string | image.PixelMap, wallpaperType: WallpaperType): Promise<void>-End-->
 

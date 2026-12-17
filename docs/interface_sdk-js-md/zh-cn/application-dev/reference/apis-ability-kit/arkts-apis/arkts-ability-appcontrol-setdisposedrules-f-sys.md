@@ -16,7 +16,7 @@ function setDisposedRules(disposedRuleConfigurations: Array<DisposedRuleConfigur
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.MANAGE_DISPOSED_APP_STATUS
+**需要权限：** [ohos.permission.MANAGE_DISPOSED_APP_STATUS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_disposed_app_status)
 
 <!--Device-appControl-function setDisposedRules(disposedRuleConfigurations: Array<DisposedRuleConfiguration>): void--><!--Device-appControl-function setDisposedRules(disposedRuleConfigurations: Array<DisposedRuleConfiguration>): void-End-->
 

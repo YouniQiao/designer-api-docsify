@@ -22,15 +22,15 @@ export declare struct TreeView
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
-## 子组件
-
-无
-
 ## 导入模块
 
 ```TypeScript
 import { CallbackParam, NodeParam, TreeController, TreeListenType, TreeListener, TreeListenerManager, TreeView } from '@kit.ArkUI';
 ```
+
+## 子组件
+
+无
 
 ## treeController
 

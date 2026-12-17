@@ -16,7 +16,7 @@ function getRecoverDisposedRule(): RecoverDisposedRule
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.GET_DISPOSED_APP_STATUS or ohos.permission.MANAGE_DISPOSED_APP_STATUS
+**需要权限：** [ohos.permission.GET_DISPOSED_APP_STATUS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_disposed_app_status) or [ohos.permission.MANAGE_DISPOSED_APP_STATUS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_disposed_app_status)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

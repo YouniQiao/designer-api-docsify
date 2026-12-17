@@ -16,7 +16,7 @@ function setGlobalPriorityCursor(cursor: CustomCursor): Promise<void>
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.MANAGE_CURSOR_STYLE
+**需要权限：** [ohos.permission.MANAGE_CURSOR_STYLE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_cursor_style)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -44,4 +44,4 @@ function setGlobalPriorityCursor(cursor: CustomCursor): Promise<void>
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [3800001](../errorcode-infraredemitter.md#3800001-多模输入服务内部错误) | Input service exception. Possible causes: 1. Memory allocation failure.         2. Thread busy. 3. Service terminated abnormally. 4. Other unexpected errors. Try again later. |
+| [3800001](../errorcode-infraredemitter.md#3800001-多模输入服务内部错误) | Input service exception. Possible causes: 1. Memory allocation failure.  2. Thread busy. 3. Service terminated abnormally. 4. Other unexpected errors. Try again later. |

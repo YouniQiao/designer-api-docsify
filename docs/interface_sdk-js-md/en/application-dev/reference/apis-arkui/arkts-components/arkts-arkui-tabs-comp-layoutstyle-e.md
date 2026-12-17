@@ -6,8 +6,8 @@ declare enum LayoutStyle
 
 Enumerates the tab layout modes when the tab bar is not scrolled in [Scrollable](arkts-arkui-tabs-comp-attribute.md#barmode-2) mode.
 
-| Name | Value | Description |  
-| ---------- | -- | ---------------------------------------- |  
+| Name | Value | Description | 
+| ---------- | -- | ---------------------------------------- | 
 | ALWAYS_CENTER | 0 | When the tab content exceeds the tab bar width, the tab bar is scrollable.
 
 When the tab content does not exceed the tab bar width, the tab bar is not scrollable and the tabs are compactly centered.|

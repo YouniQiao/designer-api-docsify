@@ -19,7 +19,7 @@ Obtains the cellular data connection status. This API uses an asynchronous callb
 **Since:** 7
 
 **Required permissions:** 
-- API version 22 and later: ohos.permission.GET_NETWORK_INFO
+- API version 22 and later: [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 - API versions 7 to 21: N/A
 
 <!--Device-data-function getCellularDataState(callback: AsyncCallback<DataConnectState>): void--><!--Device-data-function getCellularDataState(callback: AsyncCallback<DataConnectState>): void-End-->
@@ -67,7 +67,7 @@ Obtains the cellular data connection status. This API uses a promise to return t
 **Since:** 7
 
 **Required permissions:** 
-- API version 22 and later: ohos.permission.GET_NETWORK_INFO
+- API version 22 and later: [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 - API versions 7 to 21: N/A
 
 <!--Device-data-function getCellularDataState(): Promise<DataConnectState>--><!--Device-data-function getCellularDataState(): Promise<DataConnectState>-End-->

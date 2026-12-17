@@ -22,7 +22,7 @@ This API obtains the policy information of a DLP file for analysis in scenarios 
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.ENTERPRISE_ACCESS_DLP_FILE
+**Required permissions:** [ohos.permission.ENTERPRISE_ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_access_dlp_file)
 
 <!--Device-dlpPermission-function queryDlpPolicy(dlpFd: number): Promise<string>--><!--Device-dlpPermission-function queryDlpPolicy(dlpFd: number): Promise<string>-End-->
 

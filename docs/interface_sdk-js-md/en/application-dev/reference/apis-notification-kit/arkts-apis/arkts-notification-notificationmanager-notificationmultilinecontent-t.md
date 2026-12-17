@@ -6,7 +6,7 @@ export type NotificationMultiLineContent = _NotificationMultiLineContent
 
 Describes the multi-line text notification.
 
-**Type:** _NotificationMultiLineContent
+**Type:** [_NotificationMultiLineContent](../../apis-notification-kit/arkts-apis/arkts-notification-notification/notificationcontent.md)
 
 **Since:** 9
 

@@ -23,7 +23,7 @@ Queries the application usage duration statistics in the specified time frame at
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.BUNDLE_ACTIVE_INFO
+**Required permissions:** [ohos.permission.BUNDLE_ACTIVE_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbundle_active_info)
 
 <!--Device-bundleState-function queryBundleStateInfoByInterval(    byInterval: IntervalType,    begin: number,    end: number,    callback: AsyncCallback<Array<BundleStateInfo>>  ): void--><!--Device-bundleState-function queryBundleStateInfoByInterval(    byInterval: IntervalType,    begin: number,    end: number,    callback: AsyncCallback<Array<BundleStateInfo>>  ): void-End-->
 
@@ -79,7 +79,7 @@ Queries the application usage duration statistics in the specified time frame at
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.BUNDLE_ACTIVE_INFO
+**Required permissions:** [ohos.permission.BUNDLE_ACTIVE_INFO](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionbundle_active_info)
 
 <!--Device-bundleState-function queryBundleStateInfoByInterval(    byInterval: IntervalType,    begin: number,    end: number  ): Promise<Array<BundleStateInfo>>--><!--Device-bundleState-function queryBundleStateInfoByInterval(    byInterval: IntervalType,    begin: number,    end: number  ): Promise<Array<BundleStateInfo>>-End-->
 

@@ -34,9 +34,9 @@ Represents a constructor for instantiating [DlpConnManager](arkts-dataprotection
 **Since:** 21
 
 **Required permissions:** 
-- API version 26 and later: ohos.permission.ENTERPRISE_ACCESS_DLP_FILE or ohos.permission.ACCESS_DLP_SERVICE
+- API version 26 and later: [ohos.permission.ENTERPRISE_ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_access_dlp_file) or [ohos.permission.ACCESS_DLP_SERVICE](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_dlp_service)
 - API version 25: N/A
-- API versions 21 to 24: ohos.permission.ENTERPRISE_ACCESS_DLP_FILE
+- API versions 21 to 24: [ohos.permission.ENTERPRISE_ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_access_dlp_file)
 
 <!--Device-DlpConnManager-constructor()--><!--Device-DlpConnManager-constructor()-End-->
 
@@ -72,9 +72,9 @@ Registers a callback with the SA.
 **Since:** 21
 
 **Required permissions:** 
-- API version 26 and later: ohos.permission.ENTERPRISE_ACCESS_DLP_FILE or ohos.permission.ACCESS_DLP_SERVICE
+- API version 26 and later: [ohos.permission.ENTERPRISE_ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_access_dlp_file) or [ohos.permission.ACCESS_DLP_SERVICE](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_dlp_service)
 - API version 25: N/A
-- API versions 21 to 24: ohos.permission.ENTERPRISE_ACCESS_DLP_FILE
+- API versions 21 to 24: [ohos.permission.ENTERPRISE_ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_access_dlp_file)
 
 <!--Device-DlpConnManager-static registerPlugin(plugin: DlpConnPlugin): number--><!--Device-DlpConnManager-static registerPlugin(plugin: DlpConnPlugin): number-End-->
 
@@ -145,9 +145,9 @@ This API unregisters a callback and releases resources when an application exits
 **Since:** 21
 
 **Required permissions:** 
-- API version 26 and later: ohos.permission.ENTERPRISE_ACCESS_DLP_FILE or ohos.permission.ACCESS_DLP_SERVICE
+- API version 26 and later: [ohos.permission.ENTERPRISE_ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_access_dlp_file) or [ohos.permission.ACCESS_DLP_SERVICE](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_dlp_service)
 - API version 25: N/A
-- API versions 21 to 24: ohos.permission.ENTERPRISE_ACCESS_DLP_FILE
+- API versions 21 to 24: [ohos.permission.ENTERPRISE_ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_access_dlp_file)
 
 <!--Device-DlpConnManager-static unregisterPlugin(): void--><!--Device-DlpConnManager-static unregisterPlugin(): void-End-->
 

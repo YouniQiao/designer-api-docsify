@@ -29,8 +29,8 @@ Creates a Calendar object based on the calendar account information. This API us
 **Since:** 10
 
 **Required permissions:** 
-- API version 21 and later: ohos.permission.WRITE_CALENDAR or ohos.permission.WRITE_WHOLE_CALENDAR
-- API versions 10 to 20: ohos.permission.WRITE_CALENDAR
+- API version 21 and later: [ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar) or [ohos.permission.WRITE_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_whole_calendar)
+- API versions 10 to 20: [ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar)
 
 <!--Device-CalendarManager-createCalendar(calendarAccount: CalendarAccount): Promise<Calendar>--><!--Device-CalendarManager-createCalendar(calendarAccount: CalendarAccount): Promise<Calendar>-End-->
 
@@ -89,8 +89,8 @@ Creates a Calendar object based on the calendar account information. This API us
 **Since:** 10
 
 **Required permissions:** 
-- API version 21 and later: ohos.permission.WRITE_CALENDAR or ohos.permission.WRITE_WHOLE_CALENDAR
-- API versions 10 to 20: ohos.permission.WRITE_CALENDAR
+- API version 21 and later: [ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar) or [ohos.permission.WRITE_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_whole_calendar)
+- API versions 10 to 20: [ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar)
 
 <!--Device-CalendarManager-createCalendar(calendarAccount: CalendarAccount, callback: AsyncCallback<Calendar>): void--><!--Device-CalendarManager-createCalendar(calendarAccount: CalendarAccount, callback: AsyncCallback<Calendar>): void-End-->
 
@@ -149,8 +149,8 @@ Deletes a specified Calendar object. This API uses a promise to return the resul
 **Since:** 10
 
 **Required permissions:** 
-- API version 21 and later: ohos.permission.WRITE_CALENDAR or ohos.permission.WRITE_WHOLE_CALENDAR
-- API versions 10 to 20: ohos.permission.WRITE_CALENDAR
+- API version 21 and later: [ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar) or [ohos.permission.WRITE_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_whole_calendar)
+- API versions 10 to 20: [ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar)
 
 <!--Device-CalendarManager-deleteCalendar(calendar: Calendar): Promise<void>--><!--Device-CalendarManager-deleteCalendar(calendar: Calendar): Promise<void>-End-->
 
@@ -221,8 +221,8 @@ Deletes a specified Calendar object. This API uses an asynchronous callback to r
 **Since:** 10
 
 **Required permissions:** 
-- API version 21 and later: ohos.permission.WRITE_CALENDAR or ohos.permission.WRITE_WHOLE_CALENDAR
-- API versions 10 to 20: ohos.permission.WRITE_CALENDAR
+- API version 21 and later: [ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar) or [ohos.permission.WRITE_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_whole_calendar)
+- API versions 10 to 20: [ohos.permission.WRITE_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionwrite_calendar)
 
 <!--Device-CalendarManager-deleteCalendar(calendar: Calendar, callback: AsyncCallback<void>): void--><!--Device-CalendarManager-deleteCalendar(calendar: Calendar, callback: AsyncCallback<void>): void-End-->
 
@@ -340,8 +340,8 @@ Obtains the created and default Calendar objects of the current application. Thi
 **Since:** 10
 
 **Required permissions:** 
-- API version 21 and later: ohos.permission.READ_CALENDAR or ohos.permission.READ_WHOLE_CALENDAR
-- API versions 10 to 20: ohos.permission.READ_CALENDAR
+- API version 21 and later: [ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar) or [ohos.permission.READ_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_whole_calendar)
+- API versions 10 to 20: [ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar)
 
 <!--Device-CalendarManager-getAllCalendars(): Promise<Calendar[]>--><!--Device-CalendarManager-getAllCalendars(): Promise<Calendar[]>-End-->
 
@@ -394,8 +394,8 @@ Obtains the created and default Calendar objects of the current application. Thi
 **Since:** 10
 
 **Required permissions:** 
-- API version 21 and later: ohos.permission.READ_CALENDAR or ohos.permission.READ_WHOLE_CALENDAR
-- API versions 10 to 20: ohos.permission.READ_CALENDAR
+- API version 21 and later: [ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar) or [ohos.permission.READ_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_whole_calendar)
+- API versions 10 to 20: [ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar)
 
 <!--Device-CalendarManager-getAllCalendars(callback: AsyncCallback<Calendar[]>): void--><!--Device-CalendarManager-getAllCalendars(callback: AsyncCallback<Calendar[]>): void-End-->
 
@@ -448,8 +448,8 @@ Obtains the default or specified Calendar object. This API uses a promise to ret
 **Since:** 10
 
 **Required permissions:** 
-- API version 21 and later: ohos.permission.READ_CALENDAR or ohos.permission.READ_WHOLE_CALENDAR
-- API versions 10 to 20: ohos.permission.READ_CALENDAR
+- API version 21 and later: [ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar) or [ohos.permission.READ_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_whole_calendar)
+- API versions 10 to 20: [ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -506,8 +506,8 @@ Obtains a specified Calendar object. This API uses an asynchronous callback to r
 **Since:** 10
 
 **Required permissions:** 
-- API version 21 and later: ohos.permission.READ_CALENDAR or ohos.permission.READ_WHOLE_CALENDAR
-- API versions 10 to 20: ohos.permission.READ_CALENDAR
+- API version 21 and later: [ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar) or [ohos.permission.READ_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_whole_calendar)
+- API versions 10 to 20: [ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -571,8 +571,8 @@ Obtains the default Calendar object, which is created when the data storage runs
 **Since:** 10
 
 **Required permissions:** 
-- API version 21 and later: ohos.permission.READ_CALENDAR or ohos.permission.READ_WHOLE_CALENDAR
-- API versions 10 to 20: ohos.permission.READ_CALENDAR
+- API version 21 and later: [ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar) or [ohos.permission.READ_WHOLE_CALENDAR](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_whole_calendar)
+- API versions 10 to 20: [ohos.permission.READ_CALENDAR](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_calendar)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 

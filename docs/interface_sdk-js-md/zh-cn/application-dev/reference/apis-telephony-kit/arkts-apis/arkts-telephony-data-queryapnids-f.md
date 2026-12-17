@@ -16,7 +16,7 @@ function queryApnIds(apnInfo: ApnInfo): Promise<Array<number>>
 
 **起始版本：** 16
 
-**需要权限：** ohos.permission.MANAGE_APN_SETTING
+**需要权限：** [ohos.permission.MANAGE_APN_SETTING](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_apn_setting)
 
 <!--Device-data-function queryApnIds(apnInfo: ApnInfo): Promise<Array<int>>--><!--Device-data-function queryApnIds(apnInfo: ApnInfo): Promise<Array<int>>-End-->
 

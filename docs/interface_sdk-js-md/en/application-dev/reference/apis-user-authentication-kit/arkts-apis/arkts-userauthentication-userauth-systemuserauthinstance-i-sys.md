@@ -35,7 +35,7 @@ Cancel this certification.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ACCESS_USER_AUTH_INTERNAL
+**Required permissions:** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-SystemUserAuthInstance-cancel(): void--><!--Device-SystemUserAuthInstance-cancel(): void-End-->
 
@@ -188,7 +188,7 @@ Initiate system user identity authentication. The authentication pop-up window i
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ACCESS_USER_AUTH_INTERNAL
+**Required permissions:** [ohos.permission.ACCESS_USER_AUTH_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_user_auth_internal)
 
 <!--Device-SystemUserAuthInstance-start(): void--><!--Device-SystemUserAuthInstance-start(): void-End-->
 

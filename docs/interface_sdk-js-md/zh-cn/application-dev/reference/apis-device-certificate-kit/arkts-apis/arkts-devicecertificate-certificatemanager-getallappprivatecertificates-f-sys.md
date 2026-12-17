@@ -16,7 +16,7 @@ function getAllAppPrivateCertificates(callback: AsyncCallback<CMResult>): void
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.ACCESS_CERT_MANAGER and ohos.permission.ACCESS_CERT_MANAGER_INTERNAL
+**需要权限：** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager) and [ohos.permission.ACCESS_CERT_MANAGER_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_cert_manager_internal)
 
 <!--Device-certificateManager-function getAllAppPrivateCertificates(callback: AsyncCallback<CMResult>): void--><!--Device-certificateManager-function getAllAppPrivateCertificates(callback: AsyncCallback<CMResult>): void-End-->
 
@@ -78,7 +78,7 @@ function getAllAppPrivateCertificates(): Promise<CMResult>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.ACCESS_CERT_MANAGER and ohos.permission.ACCESS_CERT_MANAGER_INTERNAL
+**需要权限：** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager) and [ohos.permission.ACCESS_CERT_MANAGER_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_cert_manager_internal)
 
 <!--Device-certificateManager-function getAllAppPrivateCertificates(): Promise<CMResult>--><!--Device-certificateManager-function getAllAppPrivateCertificates(): Promise<CMResult>-End-->
 

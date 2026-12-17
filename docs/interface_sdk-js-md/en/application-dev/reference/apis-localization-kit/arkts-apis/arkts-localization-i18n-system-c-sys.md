@@ -28,7 +28,7 @@ Adds a preferred language to the specified position on the preferred language li
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+**Required permissions:** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static addPreferredLanguage(language: string, index?: int): void--><!--Device-System-static addPreferredLanguage(language: string, index?: int): void-End-->
 
@@ -515,7 +515,7 @@ Removes a preferred language from the specified position on the preferred langua
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+**Required permissions:** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static removePreferredLanguage(index: int): void--><!--Device-System-static removePreferredLanguage(index: int): void-End-->
 
@@ -567,7 +567,7 @@ Restore the local settings, such as the system language, system region, and syst
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+**Required permissions:** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -600,7 +600,7 @@ Sets whether to use the 24-hour clock.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+**Required permissions:** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static set24HourClock(option: boolean): void--><!--Device-System-static set24HourClock(option: boolean): void-End-->
 
@@ -651,7 +651,7 @@ Sets the first day of a week.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+**Required permissions:** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static setFirstDayOfWeek(type: WeekDay): void--><!--Device-System-static setFirstDayOfWeek(type: WeekDay): void-End-->
 
@@ -700,7 +700,7 @@ Sets the system collation mode.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+**Required permissions:** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static setSystemCollation(identifier: string): void--><!--Device-System-static setSystemCollation(identifier: string): void-End-->
 
@@ -749,7 +749,7 @@ Sets the system language.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+**Required permissions:** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static setSystemLanguage(language: string): void--><!--Device-System-static setSystemLanguage(language: string): void-End-->
 
@@ -800,7 +800,7 @@ Sets the measurement system used by the system locale.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+**Required permissions:** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static setSystemMeasurement(identifier: string): void--><!--Device-System-static setSystemMeasurement(identifier: string): void-End-->
 
@@ -849,7 +849,7 @@ Sets the numbering system used by the system locale.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+**Required permissions:** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static setSystemNumberingSystem(identifier: string): void--><!--Device-System-static setSystemNumberingSystem(identifier: string): void-End-->
 
@@ -898,7 +898,7 @@ Sets the number pattern used by the system locale.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+**Required permissions:** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static setSystemNumberPattern(pattern: string): void--><!--Device-System-static setSystemNumberPattern(pattern: string): void-End-->
 
@@ -947,7 +947,7 @@ Sets the numerical date pattern used by the system locale.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+**Required permissions:** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static setSystemNumericalDatePattern(identifier : string): void--><!--Device-System-static setSystemNumericalDatePattern(identifier : string): void-End-->
 
@@ -996,7 +996,7 @@ Sets the system region.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+**Required permissions:** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static setSystemRegion(region: string): void--><!--Device-System-static setSystemRegion(region: string): void-End-->
 
@@ -1046,7 +1046,7 @@ Sets the temperature unit of the system.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+**Required permissions:** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static setTemperatureType(type: TemperatureType): void--><!--Device-System-static setTemperatureType(type: TemperatureType): void-End-->
 
@@ -1095,7 +1095,7 @@ Specifies whether to enable use of local digits.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+**Required permissions:** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static setUsingLocalDigit(flag: boolean): void--><!--Device-System-static setUsingLocalDigit(flag: boolean): void-End-->
 
@@ -1147,7 +1147,7 @@ Sets the system locale.
 
 **Deprecated since:** 20
 
-**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+**Required permissions:** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static setSystemLocale(locale: string): void--><!--Device-System-static setSystemLocale(locale: string): void-End-->
 

@@ -12,7 +12,7 @@ export interface subscribeAccelerometerOptions
 
 **替代接口：** [ACCELEROMETER](arkts-sensorservice-sensor-sensorid-e.md#accelerometer)
 
-**需要权限：** ohos.permission.ACCELEROMETER
+**需要权限：** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 <!--Device-unnamed-export interface subscribeAccelerometerOptions--><!--Device-unnamed-export interface subscribeAccelerometerOptions-End-->
 
@@ -34,13 +34,20 @@ fail?: (data: string, code: number) => void
 
 **类型：** (data: string, code: number) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | string | 是 |  |
+| code | number | 是 |  |
+
 **起始版本：** 3
 
 **废弃版本：** 8
 
 **替代接口：** [on](arkts-sensorservice-sensor-on-f.md#on系统接口)
 
-**需要权限：** ohos.permission.ACCELEROMETER
+**需要权限：** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 
@@ -64,7 +71,7 @@ interval: string
 
 **替代接口：** [interval](arkts-sensorservice-sensor-options-i.md#interval)
 
-**需要权限：** ohos.permission.ACCELEROMETER
+**需要权限：** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 
@@ -82,13 +89,19 @@ success: (data: AccelerometerResponse) => void
 
 **类型：** (data: AccelerometerResponse) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [AccelerometerResponse](arkts-sensorservice-system-sensor-accelerometerresponse-i.md) | 是 |  |
+
 **起始版本：** 3
 
 **废弃版本：** 8
 
 **替代接口：** [on](arkts-sensorservice-sensor-on-f.md#on系统接口)
 
-**需要权限：** ohos.permission.ACCELEROMETER
+**需要权限：** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 

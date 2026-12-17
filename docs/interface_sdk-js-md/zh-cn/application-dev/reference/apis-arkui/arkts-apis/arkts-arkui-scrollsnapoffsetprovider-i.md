@@ -6,8 +6,8 @@ declare interface ScrollSnapOffsetProvider
 
 用于自定义限位滚动的距离和吸附位置。此接口适用于Grid、WaterFlow和List组件的scrollSnapStrategy属性，开发者实现接口后，将对象传入scrollSnapStrategy即可使用。完整示例参考[示例24（自定义滚动吸附位置）](../../../reference/apis-arkui/arkui-ts/ts-container-grid.md#示例24自定义滚动吸附位置)。
 
-自定义限位滚动分为两个阶段：先按指定的距离惯性滚动，再通过限位动画滚动到目标吸附位置。两个回调分别在两个阶段的起始时机调用：  
-- calculateApproachOffset：在惯性滚动开始时调用一次。  
+自定义限位滚动分为两个阶段：先按指定的距离惯性滚动，再通过限位动画滚动到目标吸附位置。两个回调分别在两个阶段的起始时机调用： 
+- calculateApproachOffset：在惯性滚动开始时调用一次。 
 - calculateSnapOffset：在惯性阶段结束、限位动画开始前调用一次。
 
 > **说明：** 

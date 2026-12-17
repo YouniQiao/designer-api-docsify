@@ -17,7 +17,7 @@ function getCellularDataFlowType(callback: AsyncCallback<DataFlowType>): void
 **起始版本：** 7
 
 **需要权限：** 
-- API版本22+：ohos.permission.GET_NETWORK_INFO
+- API版本22+：[ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 - API版本7-21：N/A
 
 <!--Device-data-function getCellularDataFlowType(callback: AsyncCallback<DataFlowType>): void--><!--Device-data-function getCellularDataFlowType(callback: AsyncCallback<DataFlowType>): void-End-->
@@ -63,7 +63,7 @@ function getCellularDataFlowType(): Promise<DataFlowType>
 **起始版本：** 7
 
 **需要权限：** 
-- API版本22+：ohos.permission.GET_NETWORK_INFO
+- API版本22+：[ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 - API版本7-21：N/A
 
 <!--Device-data-function getCellularDataFlowType(): Promise<DataFlowType>--><!--Device-data-function getCellularDataFlowType(): Promise<DataFlowType>-End-->

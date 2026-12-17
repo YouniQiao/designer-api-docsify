@@ -54,6 +54,13 @@ fail?: (data: string, code: number) => void
 
 **类型：** (data: string, code: number) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | string | 是 |  |
+| code | number | 是 |  |
+
 **起始版本：** 3
 
 **废弃版本：** 8
@@ -75,6 +82,12 @@ success: (data: OnBodyStateResponse) => void
 接口调用成功的回调函数，回调参数为OnBodyStateResponse对象。
 
 **类型：** (data: OnBodyStateResponse) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [OnBodyStateResponse](arkts-sensorservice-system-sensor-onbodystateresponse-i.md) | 是 |  |
 
 **起始版本：** 3
 

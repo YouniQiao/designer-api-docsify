@@ -18,7 +18,7 @@ function setPowerKeyFilteringStrategy(strategy: PowerKeyFilteringStrategy): void
 
 **起始版本：** 21
 
-**需要权限：** ohos.permission.POWER_MANAGER
+**需要权限：** [ohos.permission.POWER_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpower_manager)
 
 <!--Device-power-function setPowerKeyFilteringStrategy(strategy: PowerKeyFilteringStrategy): void--><!--Device-power-function setPowerKeyFilteringStrategy(strategy: PowerKeyFilteringStrategy): void-End-->
 

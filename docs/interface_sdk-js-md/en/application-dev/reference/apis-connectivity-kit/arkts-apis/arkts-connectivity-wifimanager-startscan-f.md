@@ -16,7 +16,7 @@ Scan Wi-Fi hotspot.
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.SET_WIFI_INFO
+**Required permissions:** [ohos.permission.SET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_wifi_info)
 
 <!--Device-wifiManager-function startScan(): void--><!--Device-wifiManager-function startScan(): void-End-->
 

@@ -17,7 +17,7 @@ Stops discovering printers. This API uses an asynchronous callback to return the
 **Since:** 20
 
 **Required permissions:** 
-- API version 20 and later: ohos.permission.MANAGE_PRINT_JOB or ohos.permission.PRINT
+- API version 20 and later: ohos.permission.MANAGE_PRINT_JOB(only available for system applications) or [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 - API versions 10 to 19: N/A
 
 <!--Device-print-function stopDiscoverPrinter(callback: AsyncCallback<void>): void--><!--Device-print-function stopDiscoverPrinter(callback: AsyncCallback<void>): void-End-->
@@ -63,7 +63,7 @@ Stops discovering printers. This API uses a promise to return the result.
 **Since:** 20
 
 **Required permissions:** 
-- API version 20 and later: ohos.permission.MANAGE_PRINT_JOB or ohos.permission.PRINT
+- API version 20 and later: ohos.permission.MANAGE_PRINT_JOB(only available for system applications) or [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 - API versions 10 to 19: N/A
 
 <!--Device-print-function stopDiscoverPrinter(): Promise<void>--><!--Device-print-function stopDiscoverPrinter(): Promise<void>-End-->

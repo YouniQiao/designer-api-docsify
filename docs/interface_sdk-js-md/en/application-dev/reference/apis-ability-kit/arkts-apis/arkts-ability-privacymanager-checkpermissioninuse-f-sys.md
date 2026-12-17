@@ -16,7 +16,7 @@ Queries whether a specified sensitive permission is currently being used. It can
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.PERMISSION_USED_STATS
+**Required permissions:** [ohos.permission.PERMISSION_USED_STATS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpermission_used_stats)
 
 **Model restriction:** This API can be used only in the stage model.
 

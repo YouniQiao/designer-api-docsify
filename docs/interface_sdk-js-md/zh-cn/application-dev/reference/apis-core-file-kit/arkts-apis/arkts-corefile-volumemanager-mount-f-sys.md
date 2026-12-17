@@ -16,7 +16,7 @@ function mount(volumeId: string, callback: AsyncCallback<void>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MOUNT_UNMOUNT_MANAGER
+**需要权限：** [ohos.permission.MOUNT_UNMOUNT_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmount_unmount_manager)
 
 <!--Device-volumeManager-function mount(volumeId: string, callback: AsyncCallback<void>): void--><!--Device-volumeManager-function mount(volumeId: string, callback: AsyncCallback<void>): void-End-->
 
@@ -74,7 +74,7 @@ function mount(volumeId: string): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MOUNT_UNMOUNT_MANAGER
+**需要权限：** [ohos.permission.MOUNT_UNMOUNT_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmount_unmount_manager)
 
 <!--Device-volumeManager-function mount(volumeId: string): Promise<void>--><!--Device-volumeManager-function mount(volumeId: string): Promise<void>-End-->
 

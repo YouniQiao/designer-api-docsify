@@ -705,7 +705,7 @@ Resumes a paused task. This API uses an asynchronous callback to return the resu
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-Task-resume(callback: AsyncCallback<void>): void--><!--Device-Task-resume(callback: AsyncCallback<void>): void-End-->
 
@@ -736,7 +736,7 @@ Resumes a paused task. This API uses a promise to return the result.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 <!--Device-Task-resume(): Promise<void>--><!--Device-Task-resume(): Promise<void>-End-->
 
@@ -811,7 +811,7 @@ Tasks in the following states can be started:
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -854,7 +854,7 @@ Tasks in the following states can be started:
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 

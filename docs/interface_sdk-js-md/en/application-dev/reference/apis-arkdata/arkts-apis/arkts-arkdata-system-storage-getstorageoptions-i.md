@@ -68,6 +68,13 @@ Called when the stored content fails to be read.
 
 **Type:** (data: string, code: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | string | Yes |  |
+| code | number | Yes |  |
+
 **Since:** 3
 
 **Deprecated since:** 6
@@ -107,6 +114,12 @@ success?: (data: any) => void
 Called when the stored content is read successfully.
 
 **Type:** (data: any) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | any | Yes |  |
 
 **Since:** 3
 

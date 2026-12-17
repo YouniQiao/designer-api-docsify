@@ -18,7 +18,7 @@ Subscribes to the Bluetooth device scan result reporting event. This API uses an
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -71,7 +71,7 @@ Subscribes to the Bluetooth device scan result reporting event. This API uses an
 **Since:** 18
 
 **Required permissions:** 
-- API version 18 and later: ohos.permission.ACCESS_BLUETOOTH
+- API version 18 and later: [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 - API versions 12 to 17: N/A
 
 **Model restriction:** This API can be used only in the stage model.
@@ -120,7 +120,7 @@ Subscribes to Bluetooth pairing status change events. This API uses an asynchron
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -168,7 +168,7 @@ Subscribes to the pairing request event. This API uses an asynchronous callback 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -216,7 +216,7 @@ Subscribes to the battery information change event of the peer device. This API 
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **Model restriction:** This API can be used only in the stage model.
 

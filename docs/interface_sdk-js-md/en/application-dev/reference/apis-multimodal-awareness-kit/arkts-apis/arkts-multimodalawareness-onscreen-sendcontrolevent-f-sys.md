@@ -16,7 +16,7 @@ If the target window is displayed on the screen, you can use this API to send sc
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.SIMULATE_USER_INPUT
+**Required permissions:** [ohos.permission.SIMULATE_USER_INPUT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionsimulate_user_input)
 
 <!--Device-onScreen-function sendControlEvent(event: ControlEvent): Promise<void>--><!--Device-onScreen-function sendControlEvent(event: ControlEvent): Promise<void>-End-->
 

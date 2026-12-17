@@ -42,8 +42,8 @@ Timestamp of the recognition result. Unit: ms.
 weather: number
 ```
 
-Weather status.  
-- 1: Invalid  
+Weather status. 
+- 1: Invalid 
 0: Other 1: Fog 2: Dense fog 3: Snow 4: Heavy snow 5: Rain 6: Heavy rain.
 
 **Type:** number

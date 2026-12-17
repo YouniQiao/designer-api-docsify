@@ -863,7 +863,7 @@ Initiates an HTTP network request to a given URL. This API uses an asynchronous 
 
 **Since:** 6
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -982,7 +982,7 @@ Initiates an HTTP network request to a given URL with the specified options. Thi
 
 **Since:** 6
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -1127,7 +1127,7 @@ Initiates an HTTP network request to a given URL. This API uses a promise to ret
 
 **Since:** 6
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
@@ -1254,7 +1254,7 @@ Initiates an HTTP network request to a given URL and returns a streaming respons
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 15.
 
@@ -1352,7 +1352,7 @@ Initiates an HTTP network request to a given URL with the specified options and 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 15.
 
@@ -1473,7 +1473,7 @@ Initiates an HTTP network request to a given URL and returns a streaming respons
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Atomic service API:** This API can be used in atomic services since API version 15.
 
@@ -1602,7 +1602,7 @@ Initiates an HTTP network request based on the URL and related configuration opt
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Model restriction:** This API can be used only in the stage model.
 

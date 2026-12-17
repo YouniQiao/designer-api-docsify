@@ -16,7 +16,7 @@ function off(type: 'continueStateChange', callback?: Callback<ContinueCallbackIn
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_MISSIONS
+**需要权限：** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

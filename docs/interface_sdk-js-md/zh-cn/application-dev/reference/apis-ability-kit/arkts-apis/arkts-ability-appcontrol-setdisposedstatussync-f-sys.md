@@ -16,7 +16,7 @@ function setDisposedStatusSync(appId: string, disposedWant: Want): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_DISPOSED_APP_STATUS
+**需要权限：** [ohos.permission.MANAGE_DISPOSED_APP_STATUS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_disposed_app_status)
 
 <!--Device-appControl-function setDisposedStatusSync(appId: string, disposedWant: Want): void--><!--Device-appControl-function setDisposedStatusSync(appId: string, disposedWant: Want): void-End-->
 

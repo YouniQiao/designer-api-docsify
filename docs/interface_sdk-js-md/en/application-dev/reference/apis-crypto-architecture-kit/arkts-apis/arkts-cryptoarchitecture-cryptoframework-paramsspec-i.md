@@ -45,9 +45,9 @@ algName: string
 
 Algorithm for symmetric encryption or decryption. The value can be:
 
-- **IvParamsSpec**: applicable to the CBC, CTR, OFB, and CFB modes.  
-- **GcmParamsSpec**: applicable to the GCM mode.  
-- **CcmParamsSpec**: applicable to the CCM mode.  
+- **IvParamsSpec**: applicable to the CBC, CTR, OFB, and CFB modes. 
+- **GcmParamsSpec**: applicable to the GCM mode. 
+- **CcmParamsSpec**: applicable to the CCM mode. 
 - **AeadParamsSpec**: applicable to the AES-GCM, AES-CCM, SM4-GCM and ChaCha20-Poly1305 algorithm.
 
 **Type:** string

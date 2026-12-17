@@ -4,7 +4,7 @@ This module provides APIs for controlling the Data Loss Prevention (DLP) feature
 
 **Use scenarios**
 
-- Data security compliance requirements must be met.  
+- Data security compliance requirements must be met. 
 - Access control and encryption protection are provided for confidential files.
 
 > **NOTE:** 

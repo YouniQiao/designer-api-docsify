@@ -39,6 +39,7 @@ import { deviceSettings } from '@kit.MDMKit';
 | [setControlPanelTopToggleListForAccount](arkts-mdm-devicesettings-setcontrolpaneltoptogglelistforaccount-f.md#setcontrolpaneltoptogglelistforaccount-1) | 设置指定用户控制中心1×2区域开关项白名单。白名单仅在管控模式启用时生效，未启用时仍会保存，但不会裁剪图标。新列表会覆盖原有列表，空数组表示该区域所有可裁剪图标均隐藏。 |
 | [setEnterpriseDisplayInfo](arkts-mdm-devicesettings-setenterprisedisplayinfo-f.md#setenterprisedisplayinfo-1) | 设置企业展示信息。 |
 | [setHomeWallpaper](arkts-mdm-devicesettings-sethomewallpaper-f.md#sethomewallpaper-1) | 设置桌面壁纸，使用Promise异步回调。 |
+| [setScreenExtendPolicy](arkts-mdm-devicesettings-setscreenextendpolicy-f.md#setscreenextendpolicy-1) | 设置主屏与扩展屏之间的显示模式。 |
 | [setSwitchStatus](arkts-mdm-devicesettings-setswitchstatus-f.md#setswitchstatus-1) | 设置开关的状态。支持设置星闪、蓝牙、Wi-Fi、NFC的状态为开启或关闭，设置完毕后，用户可以手动开关。支持设置蓝牙、NFC的状态为强制开启，设置完毕后，用户不可以手动开关。若已经通过[setDisallowedPolicy](arkts-mdm-restrictions-setdisallowedpolicy-f.md) 接口禁用了某个开关，则通过本接口设置这个开关的状态会抛出错误码203，需通过[setDisallowedPolicy](arkts-mdm-restrictions-setdisallowedpolicy-f.md) 接口解除该开关禁用策略。当设备有多个MDM应用时，各MDM应用设置开关状态不存在冲突，最后设置的策略生效。开启(用户可手动开启、关闭)、关闭(用户可手动开启、关闭)、强制开启(用户不可手动关闭)三个状态可以随意切换，也不存在冲突。 |
 | [setUnlockWallpaper](arkts-mdm-devicesettings-setunlockwallpaper-f.md#setunlockwallpaper-1) | 设置锁屏壁纸，使用Promise异步回调。企业设备管理应用可通过此接口统一设置企业设备的锁屏壁纸，用于企业形象展示或安全管控等场景。 |
 | [setValue](arkts-mdm-devicesettings-setvalue-f.md#setvalue-1) | 设置设备策略。 |
@@ -82,6 +83,7 @@ import { deviceSettings } from '@kit.MDMKit';
 | --- | --- |
 | [ControlPanelQuickToggleType](arkts-mdm-devicesettings-controlpanelquicktoggletype-e.md) | 控制中心1×1区域可裁剪开关项枚举。不同设备支持的开关项可能不同；不支持的开关项设置后不生效，控制中心不会显示对应图标。 |
 | [ControlPanelTopToggleType](arkts-mdm-devicesettings-controlpaneltoptoggletype-e.md) | 控制中心1×2区域可裁剪开关项枚举。不同设备支持的开关项可能不同；不支持的开关项设置后不生效，控制中心不会显示对应图标。 |
+| [ExtendPolicy](arkts-mdm-devicesettings-extendpolicy-e.md) | 扩展屏的扩展策略。 |
 | [SettingsItem](arkts-mdm-devicesettings-settingsitem-e.md) | 设置的策略类型。 |
 | [SettingsMenu](arkts-mdm-devicesettings-settingsmenu-e.md) | 设置项列表。 |
 | [SwitchKey](arkts-mdm-devicesettings-switchkey-e.md) | 开关名称的枚举。 |

@@ -28,7 +28,7 @@ hold(timeout: number): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.RUNNING_LOCK
+**需要权限：** [ohos.permission.RUNNING_LOCK](../../../security/AccessToken/permissions-for-all.md#ohospermissionrunning_lock)
 
 <!--Device-RunningLock-hold(timeout: int): void--><!--Device-RunningLock-hold(timeout: int): void-End-->
 
@@ -45,7 +45,7 @@ hold(timeout: number): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | If the permission is denied. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Incorrect parameter types;         2. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Incorrect parameter types;  2. Parameter verification failed. |
 
 **示例**
 
@@ -139,7 +139,7 @@ unhold(): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.RUNNING_LOCK
+**需要权限：** [ohos.permission.RUNNING_LOCK](../../../security/AccessToken/permissions-for-all.md#ohospermissionrunning_lock)
 
 <!--Device-RunningLock-unhold(): void--><!--Device-RunningLock-unhold(): void-End-->
 
@@ -237,7 +237,7 @@ lock(timeout: number): void
 
 **替代接口：** [hold](#hold)
 
-**需要权限：** ohos.permission.RUNNING_LOCK
+**需要权限：** [ohos.permission.RUNNING_LOCK](../../../security/AccessToken/permissions-for-all.md#ohospermissionrunning_lock)
 
 <!--Device-RunningLock-lock(timeout: number): void--><!--Device-RunningLock-lock(timeout: number): void-End-->
 
@@ -276,7 +276,7 @@ unlock(): void
 
 **替代接口：** [unhold](#unhold)
 
-**需要权限：** ohos.permission.RUNNING_LOCK
+**需要权限：** [ohos.permission.RUNNING_LOCK](../../../security/AccessToken/permissions-for-all.md#ohospermissionrunning_lock)
 
 <!--Device-RunningLock-unlock(): void--><!--Device-RunningLock-unlock(): void-End-->
 

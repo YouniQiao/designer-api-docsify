@@ -367,7 +367,7 @@ enableMovingPhoto(enabled: boolean): void
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.MICROPHONE
+**需要权限：** [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 **原子化服务API：** 从API版本19开始，该接口支持在原子化服务中使用。
 
@@ -459,7 +459,7 @@ getPhotoRotation(deviceDegree?: number): ImageRotation
 
 获取拍照旋转角度。
 
-- 设备自然方向：设备默认使用方向。例如，直板机默认使用方向为竖屏（充电口向下）。  
+- 设备自然方向：设备默认使用方向。例如，直板机默认使用方向为竖屏（充电口向下）。 
 - 相机镜头角度：值等于相机图像顺时针旋转到设备自然方向的角度。例如，直板机后置相机传感器是横屏安装的，所以需要顺时针旋转90度到设备自然方向。
 
 **起始版本：** 12

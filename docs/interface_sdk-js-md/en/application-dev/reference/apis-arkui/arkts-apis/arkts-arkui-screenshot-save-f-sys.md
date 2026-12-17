@@ -17,10 +17,10 @@ Obtains a screenshot. This API uses an asynchronous callback to return the resul
 **Since:** 7
 
 **Required permissions:** 
-- API version 26 and later: ohos.permission.CUSTOM_SCREEN_CAPTURE or ohos.permission.CAPTURE_SCREEN or ohos.permission.CUSTOM_SCREEN_RECORDING
+- API version 26 and later: [ohos.permission.CUSTOM_SCREEN_CAPTURE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissioncustom_screen_capture) or [ohos.permission.CAPTURE_SCREEN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_screen) or [ohos.permission.CUSTOM_SCREEN_RECORDING](../../../security/AccessToken/restricted-permissions.md#ohospermissioncustom_screen_recording)
 - API version 25: N/A
-- API versions 22 to 24: ohos.permission.CAPTURE_SCREEN or ohos.permission.CUSTOM_SCREEN_RECORDING
-- API versions 7 to 21: ohos.permission.CAPTURE_SCREEN
+- API versions 22 to 24: [ohos.permission.CAPTURE_SCREEN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_screen) or [ohos.permission.CUSTOM_SCREEN_RECORDING](../../../security/AccessToken/restricted-permissions.md#ohospermissioncustom_screen_recording)
+- API versions 7 to 21: [ohos.permission.CAPTURE_SCREEN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_screen)
 
 <!--Device-screenshot-function save(options: ScreenshotOptions, callback: AsyncCallback<image.PixelMap>): void--><!--Device-screenshot-function save(options: ScreenshotOptions, callback: AsyncCallback<image.PixelMap>): void-End-->
 
@@ -89,10 +89,10 @@ Obtains a screenshot. This API uses an asynchronous callback to return the resul
 **Since:** 7
 
 **Required permissions:** 
-- API version 26 and later: ohos.permission.CUSTOM_SCREEN_CAPTURE or ohos.permission.CAPTURE_SCREEN or ohos.permission.CUSTOM_SCREEN_RECORDING
+- API version 26 and later: [ohos.permission.CUSTOM_SCREEN_CAPTURE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissioncustom_screen_capture) or [ohos.permission.CAPTURE_SCREEN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_screen) or [ohos.permission.CUSTOM_SCREEN_RECORDING](../../../security/AccessToken/restricted-permissions.md#ohospermissioncustom_screen_recording)
 - API version 25: N/A
-- API versions 22 to 24: ohos.permission.CAPTURE_SCREEN or ohos.permission.CUSTOM_SCREEN_RECORDING
-- API versions 7 to 21: ohos.permission.CAPTURE_SCREEN
+- API versions 22 to 24: [ohos.permission.CAPTURE_SCREEN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_screen) or [ohos.permission.CUSTOM_SCREEN_RECORDING](../../../security/AccessToken/restricted-permissions.md#ohospermissioncustom_screen_recording)
+- API versions 7 to 21: [ohos.permission.CAPTURE_SCREEN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_screen)
 
 <!--Device-screenshot-function save(callback: AsyncCallback<image.PixelMap>): void--><!--Device-screenshot-function save(callback: AsyncCallback<image.PixelMap>): void-End-->
 
@@ -145,10 +145,10 @@ Obtains a screenshot. This API uses a promise to return the result.
 **Since:** 7
 
 **Required permissions:** 
-- API version 26 and later: ohos.permission.CUSTOM_SCREEN_CAPTURE or ohos.permission.CAPTURE_SCREEN or ohos.permission.CUSTOM_SCREEN_RECORDING
+- API version 26 and later: [ohos.permission.CUSTOM_SCREEN_CAPTURE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissioncustom_screen_capture) or [ohos.permission.CAPTURE_SCREEN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_screen) or [ohos.permission.CUSTOM_SCREEN_RECORDING](../../../security/AccessToken/restricted-permissions.md#ohospermissioncustom_screen_recording)
 - API version 25: N/A
-- API versions 22 to 24: ohos.permission.CAPTURE_SCREEN or ohos.permission.CUSTOM_SCREEN_RECORDING
-- API versions 7 to 21: ohos.permission.CAPTURE_SCREEN
+- API versions 22 to 24: [ohos.permission.CAPTURE_SCREEN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_screen) or [ohos.permission.CUSTOM_SCREEN_RECORDING](../../../security/AccessToken/restricted-permissions.md#ohospermissioncustom_screen_recording)
+- API versions 7 to 21: [ohos.permission.CAPTURE_SCREEN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_screen)
 
 <!--Device-screenshot-function save(options?: ScreenshotOptions): Promise<image.PixelMap>--><!--Device-screenshot-function save(options?: ScreenshotOptions): Promise<image.PixelMap>-End-->
 

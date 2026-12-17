@@ -16,7 +16,7 @@ Prints a file or binary data. This API uses a promise to return the result. This
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.PRINT
+**Required permissions:** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 **Model restriction:** This API can be used only in the stage model.
 

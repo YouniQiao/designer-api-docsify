@@ -94,7 +94,7 @@ Adds a resource using fileUri from file management directory
 
 **Since:** 22
 
-**Required permissions:** ohos.permission.ACCESS_MEDIALIB_THUMB_DB
+**Required permissions:** [ohos.permission.ACCESS_MEDIALIB_THUMB_DB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_medialib_thumb_db)
 
 <!--Device-MediaAssetChangeRequest-addResourceForPicker(type: ResourceType, fileUri: string): void--><!--Device-MediaAssetChangeRequest-addResourceForPicker(type: ResourceType, fileUri: string): void-End-->
 
@@ -128,8 +128,8 @@ Creates an asset change request with the specified file name.
 
 The file name must meet the following requirements:
 
-- A valid file name must include a base name and a supported image or video extension.  
-- The total length of the file name must be between 1 and 255 characters.  
+- A valid file name must include a base name and a supported image or video extension. 
+- The total length of the file name must be between 1 and 255 characters. 
 - The base name must not contain any invalid characters.
 
 Starting from API version 18, the following characters are considered invalid: \ / : * ? " &lt; &gt; |
@@ -207,7 +207,7 @@ Permanently deletes images or videos in batches by URI. The deleted images or vi
 
 **Since:** 24
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -274,7 +274,7 @@ Deletes cloud media assets to the trash in batches. This API uses a promise to r
 
 **Since:** 22
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-MediaAssetChangeRequest-static deleteCloudAssetsWithUri(context: Context, assetUris: string[]): Promise<void>--><!--Device-MediaAssetChangeRequest-static deleteCloudAssetsWithUri(context: Context, assetUris: string[]): Promise<void>-End-->
 
@@ -338,7 +338,7 @@ Delete local media assets(photos or videos) to the recycle bin in batches and re
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -385,7 +385,7 @@ Permanently deletes images or videos in batches. This API uses a promise to retu
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-MediaAssetChangeRequest-static deleteLocalAssetsPermanently(context: Context, assets: Array<PhotoAsset>): Promise<void>--><!--Device-MediaAssetChangeRequest-static deleteLocalAssetsPermanently(context: Context, assets: Array<PhotoAsset>): Promise<void>-End-->
 
@@ -456,7 +456,7 @@ Permanently deletes images or video assets in batches by URI. This API uses a pr
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-MediaAssetChangeRequest-static deleteLocalAssetsPermanentlyWithUri(context: Context, assetUris: Array<string>): Promise<void>--><!--Device-MediaAssetChangeRequest-static deleteLocalAssetsPermanentlyWithUri(context: Context, assetUris: Array<string>): Promise<void>-End-->
 
@@ -504,7 +504,7 @@ Deletes local media assets to the trash in batches. This API uses a promise to r
 
 **Since:** 22
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-MediaAssetChangeRequest-static deleteLocalAssetsWithUri(context: Context, assetUris: string[]): Promise<void>--><!--Device-MediaAssetChangeRequest-static deleteLocalAssetsWithUri(context: Context, assetUris: string[]): Promise<void>-End-->
 
@@ -560,7 +560,7 @@ Performs operations on asset attributes based on the entered operation. Descript
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -596,7 +596,7 @@ Recover assets corresponding to the specified URI string array from the recycle 
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.WRITE_IMAGEVIDEO
+**Required permissions:** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **Model restriction:** This API can be used only in the stage model.
 

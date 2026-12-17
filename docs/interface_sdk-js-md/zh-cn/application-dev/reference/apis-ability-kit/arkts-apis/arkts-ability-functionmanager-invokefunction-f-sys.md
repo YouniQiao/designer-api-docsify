@@ -17,7 +17,7 @@ function invokeFunction(functionNamespace: string, functionName: string,
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_FUNCTION
+**需要权限：** ohos.permission.ACCESS_FUNCTION(仅面向系统应用开放)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -16,7 +16,7 @@ function requestExemptionResource(request: ResourceRequest): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.DEVICE_STANDBY_EXEMPTION
+**需要权限：** [ohos.permission.DEVICE_STANDBY_EXEMPTION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissiondevice_standby_exemption)
 
 <!--Device-deviceStandby-function requestExemptionResource(request: ResourceRequest): void--><!--Device-deviceStandby-function requestExemptionResource(request: ResourceRequest): void-End-->
 
@@ -36,7 +36,7 @@ function requestExemptionResource(request: ResourceRequest): void
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not System App. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. 3. Parameter verification failed. |
 | [9800001](../errorcode-backgroundTaskMgr.md#9800001-内存操作失败) | Memory operation failed. |
 | [9800002](../errorcode-backgroundTaskMgr.md#9800002-parcel读写操作失败) | Failed to write data into parcel. Possible reasons: 1. Invalid parameters. |
 | [9800003](../errorcode-backgroundTaskMgr.md#9800003-ipc通信失败) | Failed to complete inner transaction. |

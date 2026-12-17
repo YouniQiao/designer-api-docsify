@@ -16,7 +16,7 @@ function offSessionDestroy(callback?: Callback<AVSessionDescriptor>): void
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.MANAGE_MEDIA_RESOURCES_FOR_PUBLIC
+**需要权限：** [ohos.permission.MANAGE_MEDIA_RESOURCES_FOR_PUBLIC](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_media_resources_for_public)
 
 <!--Device-avSession-function offSessionDestroy(callback?: Callback<AVSessionDescriptor>): void--><!--Device-avSession-function offSessionDestroy(callback?: Callback<AVSessionDescriptor>): void-End-->
 

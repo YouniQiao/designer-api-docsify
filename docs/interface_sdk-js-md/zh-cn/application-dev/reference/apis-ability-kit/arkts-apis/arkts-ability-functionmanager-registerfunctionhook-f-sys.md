@@ -16,7 +16,7 @@ function registerFunctionHook(hook: FunctionHook): Promise<void>
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.REGISTER_AGENT_HOOK
+**需要权限：** ohos.permission.REGISTER_AGENT_HOOK(仅面向系统应用开放)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

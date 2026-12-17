@@ -16,7 +16,7 @@ Delegates other applications to set device management policies. The applications
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.MANAGE_ENTERPRISE_DEVICE_ADMIN
+**Required permissions:** ohos.permission.MANAGE_ENTERPRISE_DEVICE_ADMIN(only available for system applications)
 
 **Model restriction:** This API can be used only in the stage model.
 

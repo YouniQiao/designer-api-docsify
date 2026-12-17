@@ -21,7 +21,7 @@ function on(type: 'BundleStatusChange',
 
 **替代接口：** [on](arkts-ability-bundlemonitor-on-f-sys.md)
 
-**需要权限：** ohos.permission.LISTEN_BUNDLE_CHANGE
+**需要权限：** [ohos.permission.LISTEN_BUNDLE_CHANGE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionlisten_bundle_change)
 
 <!--Device-innerBundleManager-function on(type: 'BundleStatusChange',    bundleStatusCallback: BundleStatusCallback, callback: AsyncCallback<string>): void--><!--Device-innerBundleManager-function on(type: 'BundleStatusChange',    bundleStatusCallback: BundleStatusCallback, callback: AsyncCallback<string>): void-End-->
 
@@ -52,7 +52,7 @@ function on(type: 'BundleStatusChange', bundleStatusCallback: BundleStatusCallba
 
 **替代接口：** [on](arkts-ability-bundlemonitor-on-f-sys.md)
 
-**需要权限：** ohos.permission.LISTEN_BUNDLE_CHANGE
+**需要权限：** [ohos.permission.LISTEN_BUNDLE_CHANGE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionlisten_bundle_change)
 
 <!--Device-innerBundleManager-function on(type: 'BundleStatusChange', bundleStatusCallback: BundleStatusCallback): Promise<string>--><!--Device-innerBundleManager-function on(type: 'BundleStatusChange', bundleStatusCallback: BundleStatusCallback): Promise<string>-End-->
 

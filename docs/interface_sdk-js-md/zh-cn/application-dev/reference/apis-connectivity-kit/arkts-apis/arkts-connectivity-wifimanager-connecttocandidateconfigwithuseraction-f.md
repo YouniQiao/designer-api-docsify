@@ -14,8 +14,8 @@ function connectToCandidateConfigWithUserAction(networkId: number): Promise<void
 
 该接口用于应用连接到用户添加的候选网络，并在连接时提示用户进行信任确认。使用Promise异步回调。
 
-- 调用此接口时，系统将提示用户确认是否信任并连接到指定的候选网络。  
-- 用户确认是连接过程中的必要步骤，未获得用户信任确认前，连接操作不会执行。  
+- 调用此接口时，系统将提示用户确认是否信任并连接到指定的候选网络。 
+- 用户确认是连接过程中的必要步骤，未获得用户信任确认前，连接操作不会执行。 
 - 建议在发起连接前先通过startScan接口触发一次Wi-Fi扫描，通过[wifiManager.on('wifiScanStateChange')](arkts-connectivity-wifimanager-on-f.md#onwifiscanstatechange)方法监听到扫描结果刷新后再连接，以提高连接成功率。
 
 > **说明：** 
@@ -24,7 +24,7 @@ function connectToCandidateConfigWithUserAction(networkId: number): Promise<void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.SET_WIFI_INFO
+**需要权限：** [ohos.permission.SET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_wifi_info)
 
 **原子化服务API：** 从API版本20开始，该接口支持在原子化服务中使用。
 

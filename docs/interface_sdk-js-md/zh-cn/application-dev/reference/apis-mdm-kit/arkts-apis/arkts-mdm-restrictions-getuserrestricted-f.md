@@ -20,7 +20,7 @@ function getUserRestricted(admin: Want, settingsItem: string): boolean
 
 **替代接口：** [getUserRestricted](arkts-mdm-restrictions-getuserrestricted-f.md)(admin: Want, settingsItem: SettingsForDevice)
 
-**需要权限：** ohos.permission.ENTERPRISE_SET_USER_RESTRICTION
+**需要权限：** [ohos.permission.ENTERPRISE_SET_USER_RESTRICTION](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_user_restriction)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -81,7 +81,7 @@ function getUserRestricted(admin: Want | null, settingsItem: SettingsForDevice):
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ENTERPRISE_SET_USER_RESTRICTION
+**需要权限：** [ohos.permission.ENTERPRISE_SET_USER_RESTRICTION](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_user_restriction)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

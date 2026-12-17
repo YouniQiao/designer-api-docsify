@@ -33,7 +33,7 @@ static batchQueryLastSyncInfo(
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -63,7 +63,7 @@ static batchQueryLastSyncInfo(
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
-| [14800001](../errorcode-data-rdb.md#14800001-无效的参数) | Invalid arguments. Possible causes: 1. the accountId is empty;         2. the bundlename is null; 3. the number of bundleInfos exceeds the upper limit or the number is 0. |
+| [14800001](../errorcode-data-rdb.md#14800001-无效的参数) | Invalid arguments. Possible causes: 1. the accountId is empty;  2. the bundlename is null; 3. the number of bundleInfos exceeds the upper limit or the number is 0. |
 
 <!--Del-->
 **示例**
@@ -106,7 +106,7 @@ static changeAppCloudSwitch(
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static changeAppCloudSwitch(      accountId: string,      bundleName: string,      status: boolean,      callback: AsyncCallback<void>    ): void--><!--Device-Config-static changeAppCloudSwitch(      accountId: string,      bundleName: string,      status: boolean,      callback: AsyncCallback<void>    ): void-End-->
 
@@ -129,7 +129,7 @@ static changeAppCloudSwitch(
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -166,7 +166,7 @@ static changeAppCloudSwitch(accountId: string, bundleName: string, status: boole
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static changeAppCloudSwitch(accountId: string, bundleName: string, status: boolean): Promise<void>--><!--Device-Config-static changeAppCloudSwitch(accountId: string, bundleName: string, status: boolean): Promise<void>-End-->
 
@@ -194,7 +194,7 @@ static changeAppCloudSwitch(accountId: string, bundleName: string, status: boole
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -234,7 +234,7 @@ static changeAppCloudSwitch(
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -314,7 +314,7 @@ static clear(
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static clear(      accountId: string,      appActions: Record<string, ClearAction>,      callback: AsyncCallback<void>    ): void--><!--Device-Config-static clear(      accountId: string,      appActions: Record<string, ClearAction>,      callback: AsyncCallback<void>    ): void-End-->
 
@@ -337,7 +337,7 @@ static clear(
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -378,7 +378,7 @@ static clear(accountId: string, appActions: Record<string, ClearAction>): Promis
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static clear(accountId: string, appActions: Record<string, ClearAction>): Promise<void>--><!--Device-Config-static clear(accountId: string, appActions: Record<string, ClearAction>): Promise<void>-End-->
 
@@ -406,7 +406,7 @@ static clear(accountId: string, appActions: Record<string, ClearAction>): Promis
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -449,7 +449,7 @@ static clear(
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -535,7 +535,7 @@ static cloudSync(
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static cloudSync(      bundleName: string,      storeId: string,      mode: relationalStore.SyncMode,      progress: Callback<relationalStore.ProgressDetails>    ): Promise<void>--><!--Device-Config-static cloudSync(      bundleName: string,      storeId: string,      mode: relationalStore.SyncMode,      progress: Callback<relationalStore.ProgressDetails>    ): Promise<void>-End-->
 
@@ -604,7 +604,7 @@ static cloudSyncEx(
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -680,7 +680,7 @@ static disableCloud(accountId: string, callback: AsyncCallback<void>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static disableCloud(accountId: string, callback: AsyncCallback<void>): void--><!--Device-Config-static disableCloud(accountId: string, callback: AsyncCallback<void>): void-End-->
 
@@ -701,7 +701,7 @@ static disableCloud(accountId: string, callback: AsyncCallback<void>): void
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -737,7 +737,7 @@ static disableCloud(accountId: string): Promise<void>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static disableCloud(accountId: string): Promise<void>--><!--Device-Config-static disableCloud(accountId: string): Promise<void>-End-->
 
@@ -763,7 +763,7 @@ static disableCloud(accountId: string): Promise<void>
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -801,7 +801,7 @@ static enableCloud(
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static enableCloud(      accountId: string,      switches: Record<string, boolean>,      callback: AsyncCallback<void>    ): void--><!--Device-Config-static enableCloud(      accountId: string,      switches: Record<string, boolean>,      callback: AsyncCallback<void>    ): void-End-->
 
@@ -824,7 +824,7 @@ static enableCloud(
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -861,7 +861,7 @@ static enableCloud(accountId: string, switches: Record<string, boolean>): Promis
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static enableCloud(accountId: string, switches: Record<string, boolean>): Promise<void>--><!--Device-Config-static enableCloud(accountId: string, switches: Record<string, boolean>): Promise<void>-End-->
 
@@ -889,7 +889,7 @@ static enableCloud(accountId: string, switches: Record<string, boolean>): Promis
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -924,7 +924,7 @@ static notifyDataChange(extInfo: ExtraData, userId?: number): Promise<void>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static notifyDataChange(extInfo: ExtraData, userId?: int): Promise<void>--><!--Device-Config-static notifyDataChange(extInfo: ExtraData, userId?: int): Promise<void>-End-->
 
@@ -951,7 +951,7 @@ static notifyDataChange(extInfo: ExtraData, userId?: number): Promise<void>
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -989,7 +989,7 @@ static notifyDataChange(extInfo: ExtraData, callback: AsyncCallback<void>): void
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static notifyDataChange(extInfo: ExtraData, callback: AsyncCallback<void>): void--><!--Device-Config-static notifyDataChange(extInfo: ExtraData, callback: AsyncCallback<void>): void-End-->
 
@@ -1010,7 +1010,7 @@ static notifyDataChange(extInfo: ExtraData, callback: AsyncCallback<void>): void
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -1049,7 +1049,7 @@ static notifyDataChange(extInfo: ExtraData, userId: number, callback: AsyncCallb
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static notifyDataChange(extInfo: ExtraData, userId: int, callback: AsyncCallback<void>): void--><!--Device-Config-static notifyDataChange(extInfo: ExtraData, userId: int, callback: AsyncCallback<void>): void-End-->
 
@@ -1071,7 +1071,7 @@ static notifyDataChange(extInfo: ExtraData, userId: number, callback: AsyncCallb
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -1111,7 +1111,7 @@ static notifyDataChange(accountId: string, bundleName: string): Promise<void>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static notifyDataChange(accountId: string, bundleName: string): Promise<void>--><!--Device-Config-static notifyDataChange(accountId: string, bundleName: string): Promise<void>-End-->
 
@@ -1138,7 +1138,7 @@ static notifyDataChange(accountId: string, bundleName: string): Promise<void>
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -1173,7 +1173,7 @@ static notifyDataChange(accountId: string, bundleName: string, callback: AsyncCa
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static notifyDataChange(accountId: string, bundleName: string, callback: AsyncCallback<void>): void--><!--Device-Config-static notifyDataChange(accountId: string, bundleName: string, callback: AsyncCallback<void>): void-End-->
 
@@ -1195,7 +1195,7 @@ static notifyDataChange(accountId: string, bundleName: string, callback: AsyncCa
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -1235,7 +1235,7 @@ static offSyncInfoChanged(
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1316,7 +1316,7 @@ static onSyncInfoChanged(
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1379,7 +1379,7 @@ static queryLastSyncInfo(
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static queryLastSyncInfo(        accountId: string,        bundleName: string,        storeId?: string    ): Promise<Record<string, SyncInfo>>--><!--Device-Config-static queryLastSyncInfo(        accountId: string,        bundleName: string,        storeId?: string    ): Promise<Record<string, SyncInfo>>-End-->
 
@@ -1407,7 +1407,7 @@ static queryLastSyncInfo(
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -1447,7 +1447,7 @@ static queryStatistics(
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static queryStatistics(        accountId: string,        bundleName: string,        storeId?: string    ): Promise<Record<string, Array<StatisticInfo>>>--><!--Device-Config-static queryStatistics(        accountId: string,        bundleName: string,        storeId?: string    ): Promise<Record<string, Array<StatisticInfo>>>-End-->
 
@@ -1475,7 +1475,7 @@ static queryStatistics(
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -1507,7 +1507,7 @@ static setGlobalCloudStrategy(strategy: StrategyType, param?: Array<commonType.V
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 <!--Device-Config-static setGlobalCloudStrategy(strategy: StrategyType, param?: Array<commonType.ValueType>): Promise<void>--><!--Device-Config-static setGlobalCloudStrategy(strategy: StrategyType, param?: Array<commonType.ValueType>): Promise<void>-End-->
 
@@ -1534,7 +1534,7 @@ static setGlobalCloudStrategy(strategy: StrategyType, param?: Array<commonType.V
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types;  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 <!--Del-->
@@ -1562,7 +1562,7 @@ static stopCloudSync(bundleInfos: Array<BundleInfo>): Promise<void>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.CLOUDDATA_CONFIG
+**需要权限：** [ohos.permission.CLOUDDATA_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclouddata_config)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

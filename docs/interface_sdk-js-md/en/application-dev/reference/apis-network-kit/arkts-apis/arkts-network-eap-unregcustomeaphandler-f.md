@@ -18,7 +18,7 @@ Only callbacks registered by eap.regCustomEapHandler are canceled. The callback 
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.MANAGE_ENTERPRISE_WIFI_CONNECTION
+**Required permissions:** [ohos.permission.MANAGE_ENTERPRISE_WIFI_CONNECTION](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_enterprise_wifi_connection)
 
 <!--Device-eap-function unregCustomEapHandler(netType:int, eapCode: int, eapType: int, callback: Callback<EapData>): void--><!--Device-eap-function unregCustomEapHandler(netType:int, eapCode: int, eapType: int, callback: Callback<EapData>): void-End-->
 

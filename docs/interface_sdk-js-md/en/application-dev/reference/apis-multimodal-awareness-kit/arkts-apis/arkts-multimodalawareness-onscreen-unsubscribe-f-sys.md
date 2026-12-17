@@ -17,9 +17,9 @@ Disables proactive awareness on screen content and unsubscribes from a screen aw
 **Since:** 23
 
 **Required permissions:** 
-- API version 26 and later: ohos.permission.GET_SCREEN_CONTENT or ohos.permission.ONSCREEN_AWARENESS
+- API version 26 and later: [ohos.permission.GET_SCREEN_CONTENT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_screen_content) or [ohos.permission.ONSCREEN_AWARENESS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissiononscreen_awareness)
 - API version 25: N/A
-- API versions 23 to 24: ohos.permission.GET_SCREEN_CONTENT
+- API versions 23 to 24: [ohos.permission.GET_SCREEN_CONTENT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_screen_content)
 
 **Model restriction:** This API can be used only in the stage model.
 

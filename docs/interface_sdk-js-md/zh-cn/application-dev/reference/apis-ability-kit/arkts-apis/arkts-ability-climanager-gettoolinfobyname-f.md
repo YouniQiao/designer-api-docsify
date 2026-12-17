@@ -17,7 +17,7 @@ function getToolInfoByName(toolName: string): Promise<ToolInfo>
 **起始版本：** 26.1.0
 
 **需要权限：** 
-- API版本26+：ohos.permission.QUERY_CLI_TOOL or ohos.permission.QUERY_PUBLIC_CLI_TOOL
+- API版本26+：ohos.permission.QUERY_CLI_TOOL(仅面向系统应用开放) or [ohos.permission.QUERY_PUBLIC_CLI_TOOL](../../../security/AccessToken/permissions-for-all.md#ohospermissionquery_public_cli_tool)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

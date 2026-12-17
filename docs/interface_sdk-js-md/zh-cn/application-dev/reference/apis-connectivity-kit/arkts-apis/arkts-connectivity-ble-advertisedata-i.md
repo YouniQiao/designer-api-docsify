@@ -36,7 +36,7 @@ advertiseName?: string
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.MANAGE_BLUETOOTH_ADVERTISER_NAME
+**需要权限：** [ohos.permission.MANAGE_BLUETOOTH_ADVERTISER_NAME](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_bluetooth_advertiser_name)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -62,9 +62,9 @@ onBackPressed(): boolean
 
 Called when an operation of going back to the previous page is triggered on this UIAbility. The return value determines whether to destroy the UIAbility instance.
 
-- When the target SDK version is earlier than 12, the default return value is **false**, indicating that the  
-UIAbility will be destroyed.  
-- When the target SDK version is 12 or later, the default return value is **true**, indicating that the UIAbility  
+- When the target SDK version is earlier than 12, the default return value is **false**, indicating that the 
+UIAbility will be destroyed. 
+- When the target SDK version is 12 or later, the default return value is **true**, indicating that the UIAbility 
 will be moved to the background and will not be destroyed.
 
 **Since:** 10
@@ -546,7 +546,7 @@ Triggered by the system just before the UIAbility is about to close (for example
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.PREPARE_APP_TERMINATE
+**Required permissions:** [ohos.permission.PREPARE_APP_TERMINATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionprepare_app_terminate)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -615,7 +615,7 @@ You can return **true** to block the current closure attempt and then manually c
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.PREPARE_APP_TERMINATE
+**Required permissions:** [ohos.permission.PREPARE_APP_TERMINATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionprepare_app_terminate)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -1136,7 +1136,7 @@ lastRequestWant: Want
 
 Want in the most recent request to launch the UIAbility.
 
-- On the first launch of a UIAbility, it is the Want parameter received in [onCreate](#oncreate).  
+- On the first launch of a UIAbility, it is the Want parameter received in [onCreate](#oncreate). 
 - On subsequent launches, it is the most recent Want received in [onNewWant](#onnewwant).
 
 **Type:** [Want](arkts-ability-app-ability-want-want-c.md)

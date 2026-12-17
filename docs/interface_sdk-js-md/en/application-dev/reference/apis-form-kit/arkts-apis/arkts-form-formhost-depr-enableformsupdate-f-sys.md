@@ -20,7 +20,7 @@ Instructs the widget framework to make a widget updatable. After this API is cal
 
 **Substitutes:** [enableFormsUpdate](arkts-form-formhost-enableformsupdate-f-sys.md)
 
-**Required permissions:** ohos.permission.REQUIRE_FORM
+**Required permissions:** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function enableFormsUpdate(formIds: Array<string>, callback: AsyncCallback<void>): void--><!--Device-formHost-function enableFormsUpdate(formIds: Array<string>, callback: AsyncCallback<void>): void-End-->
 
@@ -66,7 +66,7 @@ Instructs the widget framework to make a widget updatable. After this API is cal
 
 **Substitutes:** [enableFormsUpdate](arkts-form-formhost-enableformsupdate-f-sys.md)
 
-**Required permissions:** ohos.permission.REQUIRE_FORM
+**Required permissions:** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function enableFormsUpdate(formIds: Array<string>): Promise<void>--><!--Device-formHost-function enableFormsUpdate(formIds: Array<string>): Promise<void>-End-->
 

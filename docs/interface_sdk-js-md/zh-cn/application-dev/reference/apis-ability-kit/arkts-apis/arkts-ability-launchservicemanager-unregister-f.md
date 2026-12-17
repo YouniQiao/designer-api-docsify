@@ -14,13 +14,13 @@ function unregister(descriptor: LaunchServiceDescriptor): Promise<void>
 
 注销LaunchService。若LaunchService进程正在运行，注销时系统将停止该进程。
 
-仅允许包含该LaunchService的应用自身进行注册注销，且需根据应用类型申请对应权限：  
-- 普通应用（非MDM应用）：需申请ohos.permission.REGISTER_DAEMON_SERVICE权限。  
+仅允许包含该LaunchService的应用自身进行注册注销，且需根据应用类型申请对应权限： 
+- 普通应用（非MDM应用）：需申请ohos.permission.REGISTER_DAEMON_SERVICE权限。 
 - MDM应用：需申请ohos.permission.ENTERPRISE_REGISTER_DAEMON_SERVICE权限。
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.REGISTER_DAEMON_SERVICE or ohos.permission.ENTERPRISE_REGISTER_DAEMON_SERVICE
+**需要权限：** [ohos.permission.REGISTER_DAEMON_SERVICE](../../../security/AccessToken/permissions-for-all.md#ohospermissionregister_daemon_service) or [ohos.permission.ENTERPRISE_REGISTER_DAEMON_SERVICE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_register_daemon_service)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

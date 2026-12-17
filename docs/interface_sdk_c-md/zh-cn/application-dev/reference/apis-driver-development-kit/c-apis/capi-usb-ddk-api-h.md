@@ -469,6 +469,8 @@ int32_t OH_Usb_CreateDeviceMemMap(uint64_t deviceId, size_t size, UsbDeviceMemMa
 
 **起始版本：** 10
 
+**资源释放：** [OH_Usb_DestroyDeviceMemMap()](#oh_usb_destroydevicememmap)
+
 **参数：**
 
 | 参数项 | 描述 |

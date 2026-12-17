@@ -20,7 +20,7 @@ All prepared GNSS locations are returned to the application through the callback
 
 **Substitutes:** [flushCachedGnssLocations](arkts-location-geolocationmanager-flushcachedgnsslocations-f.md)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function flushCachedGnssLocations(callback: AsyncCallback<boolean>): void--><!--Device-geolocation-function flushCachedGnssLocations(callback: AsyncCallback<boolean>): void-End-->
 
@@ -61,7 +61,7 @@ All prepared GNSS locations are returned to the application through the callback
 
 **Substitutes:** [flushCachedGnssLocations](arkts-location-geolocationmanager-flushcachedgnsslocations-f.md)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function flushCachedGnssLocations(): Promise<boolean>--><!--Device-geolocation-function flushCachedGnssLocations(): Promise<boolean>-End-->
 

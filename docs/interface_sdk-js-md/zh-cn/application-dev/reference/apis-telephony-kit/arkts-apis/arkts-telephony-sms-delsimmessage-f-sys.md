@@ -16,7 +16,7 @@ function delSimMessage(slotId: number, msgIndex: number, callback: AsyncCallback
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.RECEIVE_SMS and ohos.permission.SEND_MESSAGES
+**需要权限：** [ohos.permission.RECEIVE_SMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_sms) and [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 <!--Device-sms-function delSimMessage(slotId: int, msgIndex: int, callback: AsyncCallback<void>): void--><!--Device-sms-function delSimMessage(slotId: int, msgIndex: int, callback: AsyncCallback<void>): void-End-->
 
@@ -71,7 +71,7 @@ function delSimMessage(slotId: number, msgIndex: number): Promise<void>
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.RECEIVE_SMS and ohos.permission.SEND_MESSAGES
+**需要权限：** [ohos.permission.RECEIVE_SMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_sms) and [ohos.permission.SEND_MESSAGES](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionsend_messages)
 
 <!--Device-sms-function delSimMessage(slotId: int, msgIndex: int): Promise<void>--><!--Device-sms-function delSimMessage(slotId: int, msgIndex: int): Promise<void>-End-->
 

@@ -32,7 +32,7 @@ onAccessibilityConnect(): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionAbility-onAccessibilityConnect(): void--><!--Device-AccessibilityExtensionAbility-onAccessibilityConnect(): void-End-->
 
@@ -74,7 +74,7 @@ onAccessibilityDisconnect(): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionAbility-onAccessibilityDisconnect(): void--><!--Device-AccessibilityExtensionAbility-onAccessibilityDisconnect(): void-End-->
 
@@ -114,7 +114,7 @@ onAccessibilityEventInfo(event: AccessibilityEventInfo): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionAbility-onAccessibilityEventInfo(event: AccessibilityEventInfo): void--><!--Device-AccessibilityExtensionAbility-onAccessibilityEventInfo(event: AccessibilityEventInfo): void-End-->
 
@@ -163,7 +163,7 @@ onAccessibilityKeyEvent(keyEvent: KeyEvent): boolean
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionAbility-onAccessibilityKeyEvent(keyEvent: KeyEvent): boolean--><!--Device-AccessibilityExtensionAbility-onAccessibilityKeyEvent(keyEvent: KeyEvent): boolean-End-->
 

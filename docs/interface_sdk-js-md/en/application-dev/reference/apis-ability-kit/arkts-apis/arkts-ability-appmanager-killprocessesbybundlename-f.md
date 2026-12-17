@@ -16,7 +16,7 @@ Kills a process by bundle name. This API uses a promise to return the result.
 
 **Since:** 14
 
-**Required permissions:** ohos.permission.KILL_APP_PROCESSES or ohos.permission.CLEAN_BACKGROUND_PROCESSES
+**Required permissions:** [ohos.permission.KILL_APP_PROCESSES](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionkill_app_processes) or [ohos.permission.CLEAN_BACKGROUND_PROCESSES](../../../security/AccessToken/permissions-for-all.md#ohospermissionclean_background_processes)
 
 <!--Device-appManager-function killProcessesByBundleName(bundleName: string, clearPageStack: boolean, appIndex?: int): Promise<void>--><!--Device-appManager-function killProcessesByBundleName(bundleName: string, clearPageStack: boolean, appIndex?: int): Promise<void>-End-->
 

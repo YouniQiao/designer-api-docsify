@@ -46,6 +46,12 @@ onGetIrregularSizeByIndex?: (index: number) => [number, number]
 
 **类型：** (index: number) =&gt; [number, number]
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| index | number | 是 |  |
+
 **起始版本：** 10
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -79,6 +85,12 @@ rowSpan和columnSpan取大于等于1的自然数，若取小数则向下取整�
 第二种情况：如果起始位置没有被占据，但其他位置被占据了，无法显示全部的GridItem大小，则只会布局一部分。
 
 **类型：** (index: number) =&gt; [number, number, number, number]
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| index | number | 是 |  |
 
 **起始版本：** 11
 

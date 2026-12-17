@@ -66,6 +66,12 @@ If the value is **undefined**, the default value is used.
 
 **Type:** (isHover: boolean) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| isHover | boolean | Yes |  |
+
 **Since:** 11
 
 **Model restriction:** This API can be used only in the stage model.
@@ -93,6 +99,12 @@ Default value: no callback is triggered when the mouse enters or leaves the incr
 If the value is **undefined**, the default value is used.
 
 **Type:** (isHover: boolean) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| isHover | boolean | Yes |  |
 
 **Since:** 11
 

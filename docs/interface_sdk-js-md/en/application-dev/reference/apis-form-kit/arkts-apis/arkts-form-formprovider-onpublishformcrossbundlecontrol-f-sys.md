@@ -16,7 +16,7 @@ Subscribes to controls on cross-bundle widget addition to the home screen. This 
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.PUBLISH_FORM_CROSS_BUNDLE_CONTROL
+**Required permissions:** [ohos.permission.PUBLISH_FORM_CROSS_BUNDLE_CONTROL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpublish_form_cross_bundle_control)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -18,7 +18,7 @@ Enables Bluetooth. This API uses a promise to return the result.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **Atomic service API:** This API can be used in atomic services since API version 20.
 

@@ -16,7 +16,7 @@ Obtains the metering network policy. This API uses an asynchronous callback to r
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_NET_STRATEGY
+**Required permissions:** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function getNetQuotaPolicies(callback: AsyncCallback<Array<NetQuotaPolicy>>): void--><!--Device-policy-function getNetQuotaPolicies(callback: AsyncCallback<Array<NetQuotaPolicy>>): void-End-->
 
@@ -66,7 +66,7 @@ Obtains the metering network policy. This API uses a promise to return the resul
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_NET_STRATEGY
+**Required permissions:** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function getNetQuotaPolicies(): Promise<Array<NetQuotaPolicy>>--><!--Device-policy-function getNetQuotaPolicies(): Promise<Array<NetQuotaPolicy>>-End-->
 

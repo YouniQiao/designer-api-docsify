@@ -16,7 +16,7 @@ Check whether screen lock is disabled for os account local userId.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.ACCESS_SCREEN_LOCK
+**Required permissions:** [ohos.permission.ACCESS_SCREEN_LOCK](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_screen_lock)
 
 <!--Device-screenLock-function isScreenLockDisabled(userId: int): boolean--><!--Device-screenLock-function isScreenLockDisabled(userId: int): boolean-End-->
 

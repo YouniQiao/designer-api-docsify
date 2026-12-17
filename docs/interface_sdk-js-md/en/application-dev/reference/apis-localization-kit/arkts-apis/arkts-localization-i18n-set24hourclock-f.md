@@ -18,7 +18,7 @@ Sets the 24-hour clock.
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.UPDATE_CONFIGURATION
+**Required permissions:** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-i18n-export function set24HourClock(option: boolean): boolean--><!--Device-i18n-export function set24HourClock(option: boolean): boolean-End-->
 

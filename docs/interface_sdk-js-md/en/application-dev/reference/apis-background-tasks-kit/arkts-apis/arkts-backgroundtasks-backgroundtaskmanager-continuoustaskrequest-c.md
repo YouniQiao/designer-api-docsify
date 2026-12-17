@@ -42,7 +42,7 @@ Checks whether the user has authorized tasks to run continuously in the backgrou
 
 **Since:** 22
 
-**Required permissions:** ohos.permission.KEEP_BACKGROUND_RUNNING
+**Required permissions:** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -106,7 +106,7 @@ Checks whether the user has authorized tasks to run continuously in the backgrou
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.KEEP_BACKGROUND_RUNNING
+**Required permissions:** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -168,7 +168,7 @@ Checks whether **BackgroundTaskMode** specified in [ContinuousTaskRequest](arkts
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.KEEP_BACKGROUND_RUNNING
+**Required permissions:** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **Atomic service API:** This API can be used in atomic services since API version 26.0.0.
 
@@ -223,7 +223,7 @@ Requests user authorization to run tasks continuously in the background. This AP
 
 **Since:** 22
 
-**Required permissions:** ohos.permission.KEEP_BACKGROUND_RUNNING
+**Required permissions:** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -285,7 +285,7 @@ Requests user authorization to run tasks continuously in the background. This AP
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.KEEP_BACKGROUND_RUNNING
+**Required permissions:** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **Model restriction:** This API can be used only in the stage model.
 

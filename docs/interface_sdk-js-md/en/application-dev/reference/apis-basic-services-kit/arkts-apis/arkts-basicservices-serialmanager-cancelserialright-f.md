@@ -14,12 +14,12 @@ function cancelSerialRight(portId: number): void
 
 Cancels the permission to access the serial port device when the application is running. This API is used to close the enabled serial port device. Generally, this API is called to proactively release the permission, access another device, or for security purposes.
 
-**Prerequisites**  
-- You have called getPortList to obtain the port number.  
+**Prerequisites** 
+- You have called getPortList to obtain the port number. 
 - You have called requestSerialRight to request the access permission.
 
-**Related methods**  
-- requestSerialRight: requests the access permission.  
+**Related methods** 
+- requestSerialRight: requests the access permission. 
 - hasSerialRight: checks whether the access permission is granted.
 
 **Since:** 19

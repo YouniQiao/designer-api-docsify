@@ -272,6 +272,20 @@
 <!--Del-->
 - [@ohos.brightness(Screen Brightness)](arkts-basicservices-brightness.md)<!--DelEnd-->
   <!--Del-->
+  - [getAutoModeEnabled(system api)](arkts-basicservices-brightness-getautomodeenabled-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [isScreenFlashSupport(system api)](arkts-basicservices-brightness-isscreenflashsupport-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [offAutoModeChange(system api)](arkts-basicservices-brightness-offautomodechange-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [offAutoModeChangeByDisplayId(system api)](arkts-basicservices-brightness-offautomodechangebydisplayid-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [onAutoModeChange(system api)](arkts-basicservices-brightness-onautomodechange-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [onAutoModeChangeByDisplayId(system api)](arkts-basicservices-brightness-onautomodechangebydisplayid-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [setAutoModeEnabled(system api)](arkts-basicservices-brightness-setautomodeenabled-f-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [setValue(system api)](arkts-basicservices-brightness-setvalue-f-sys.md)<!--DelEnd-->
 - [@ohos.busManager.serial(Serial Port Management)](arkts-basicservices-busmanager-serial.md)
   <!--Del-->

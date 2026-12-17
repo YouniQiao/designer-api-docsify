@@ -376,8 +376,8 @@ Height of the dialog box.
 
 **NOTE:** 
 
-- Default maximum height of the dialog box: 0.9 x (Window height – Safe area)  
-- When this parameter is set to a percentage, the reference height of the dialog box is the height of the window  
+- Default maximum height of the dialog box: 0.9 x (Window height – Safe area) 
+- When this parameter is set to a percentage, the reference height of the dialog box is the height of the window 
 where the dialog box is located minus the safe area. You can decrease or increase the height as needed.
 
 **Type:** [Dimension](arkts-arkui-dimension-t.md)
@@ -426,7 +426,7 @@ Overlay effect for the page-level dialog box.
 
 **NOTE:** 
 
-- Default value: **ImmersiveMode.DEFAULT**  
+- Default value: **ImmersiveMode.DEFAULT** 
 - This parameter takes effect only when **levelMode** is set to **LevelMode.EMBEDDED**.
 
 **Type:** [ImmersiveMode](arkts-arkui-immersivemode-t.md)
@@ -477,7 +477,7 @@ Display level of the dialog box.
 
 **NOTE:** 
 
-- Default value: **LevelMode.OVERLAY**  
+- Default value: **LevelMode.OVERLAY** 
 - This parameter takes effect only when **showInSubWindow** is set to **false**.
 
 **Type:** [LevelMode](arkts-arkui-levelmode-t.md)
@@ -504,7 +504,7 @@ Display order of the dialog box.
 
 **NOTE:** 
 
-- Default value: **LevelOrder.clamp(0)**  
+- Default value: **LevelOrder.clamp(0)** 
 - Dynamic updating is not supported.
 
 **Type:** [LevelOrder](arkts-arkui-levelorder-t.md)
@@ -892,8 +892,8 @@ Transition effect for the appearance and disappearance of the dialog box.
 
 1. If this parameter is not set, the default effect is used.
 
-  2. Touching the Back button during the appearance animation pauses the appearance animation and starts the disappearance animation. The final effect is one obtained after the curves of the appearance and disappearance animations are combined.
-  3. Touching the Back button during the exit animation does not affect the animation playback. Touching the Back button again closes the application.
+ 2. Touching the Back button during the appearance animation pauses the appearance animation and starts the disappearance animation. The final effect is one obtained after the curves of the appearance and disappearance animations are combined.
+ 3. Touching the Back button during the exit animation does not affect the animation playback. Touching the Back button again closes the application.
 
 **Type:** [TransitionEffect](../arkts-components/arkts-arkui-common-comp-transitioneffect-c.md)
 
@@ -917,8 +917,8 @@ Width of the dialog box.
 
 **NOTE:** 
 
-- Default maximum width of the dialog box: 400 vp  
-- When this parameter is set to a percentage, the reference width of the dialog box is the width of the window  
+- Default maximum width of the dialog box: 400 vp 
+- When this parameter is set to a percentage, the reference width of the dialog box is the width of the window 
 where the dialog box is located. You can decrease or increase the width as needed.
 
 **Type:** [Dimension](arkts-arkui-dimension-t.md)

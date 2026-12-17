@@ -847,6 +847,12 @@ Called when an exception occurs during worker execution. The event handler is ex
 
 **Type:** (err: ErrorEvent) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| err | [ErrorEvent](arkts-arkts-worker-errorevent-i.md) | Yes |  |
+
 **Since:** 9
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
@@ -871,6 +877,12 @@ onexit?: (code: number) => void
 Called when the Worker thread exits. The event handler is executed in the host thread. In the callback function, the code value is of the number type, where the value 1 indicates abnormal exit and 0 indicates normal exit.The default value is undefined.
 
 **Type:** (code: number) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| code | number | Yes |  |
 
 **Since:** 9
 
@@ -897,6 +909,12 @@ Called when the host thread receives a message sent by the Worker thread through
 
 **Type:** (event: MessageEvents) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| event | [MessageEvents](arkts-arkts-worker-messageevents-i.md) | Yes |  |
+
 **Since:** 9
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
@@ -921,6 +939,12 @@ onmessageerror?: (event: MessageEvents) => void
 Called when the Worker thread receives a message that cannot be serialized. The event handler is executed in the host thread. In the callback function, the event type is MessageEvents, indicating the received message data.
 
 **Type:** (event: MessageEvents) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| event | [MessageEvents](arkts-arkts-worker-messageevents-i.md) | Yes |  |
 
 **Since:** 9
 

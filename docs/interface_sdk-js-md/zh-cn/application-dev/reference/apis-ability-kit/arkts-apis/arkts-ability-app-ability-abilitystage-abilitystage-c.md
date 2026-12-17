@@ -492,7 +492,7 @@ onPrepareTermination(): AbilityConstant.PrepareTermination
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.PREPARE_APP_TERMINATE
+**需要权限：** [ohos.permission.PREPARE_APP_TERMINATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionprepare_app_terminate)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -537,7 +537,7 @@ onPrepareTerminationAsync(): Promise<AbilityConstant.PrepareTermination>
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.PREPARE_APP_TERMINATE
+**需要权限：** [ohos.permission.PREPARE_APP_TERMINATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionprepare_app_terminate)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

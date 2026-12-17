@@ -20,7 +20,7 @@ function flushCachedGnssLocations(callback: AsyncCallback<boolean>): void
 
 **替代接口：** [flushCachedGnssLocations](arkts-location-geolocationmanager-flushcachedgnsslocations-f.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function flushCachedGnssLocations(callback: AsyncCallback<boolean>): void--><!--Device-geolocation-function flushCachedGnssLocations(callback: AsyncCallback<boolean>): void-End-->
 
@@ -61,7 +61,7 @@ function flushCachedGnssLocations(): Promise<boolean>
 
 **替代接口：** [flushCachedGnssLocations](arkts-location-geolocationmanager-flushcachedgnsslocations-f.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function flushCachedGnssLocations(): Promise<boolean>--><!--Device-geolocation-function flushCachedGnssLocations(): Promise<boolean>-End-->
 

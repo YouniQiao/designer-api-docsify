@@ -16,7 +16,7 @@ Sets the IP address of a specific Ethernet interface. This API is suitable for e
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_NETWORK
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_NETWORK](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_network)
 
 **Model restriction:** This API can be used only in the stage model.
 

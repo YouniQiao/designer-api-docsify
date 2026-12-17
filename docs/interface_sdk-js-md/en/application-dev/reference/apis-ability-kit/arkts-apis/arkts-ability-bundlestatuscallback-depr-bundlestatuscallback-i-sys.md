@@ -21,7 +21,7 @@ The module provides callbacks for bundle status changes. The changes can be obta
 
 **Substitutes:** [bundleMonitor/bundleMonitor](arkts-ability-bundle-bundlemonitor.md)
 
-**Required permissions:** ohos.permission.LISTEN_BUNDLE_CHANGE
+**Required permissions:** [ohos.permission.LISTEN_BUNDLE_CHANGE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionlisten_bundle_change)
 
 <!--Device-unnamed-export interface BundleStatusCallback--><!--Device-unnamed-export interface BundleStatusCallback-End-->
 
@@ -39,13 +39,20 @@ Used to obtain information when a bundle is installed.
 
 **Type:** (bundleName: string, userId: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| bundleName | string | Yes |  |
+| userId | number | Yes |  |
+
 **Since:** 8
 
 **Deprecated since:** 9
 
 **Substitutes:** [BundleChangedInfo](arkts-ability-bundlemonitor-bundlechangedinfo-i-sys.md)
 
-**Required permissions:** ohos.permission.LISTEN_BUNDLE_CHANGE
+**Required permissions:** [ohos.permission.LISTEN_BUNDLE_CHANGE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionlisten_bundle_change)
 
 <!--Device-BundleStatusCallback-add: (bundleName: string, userId: number) => void--><!--Device-BundleStatusCallback-add: (bundleName: string, userId: number) => void-End-->
 
@@ -63,13 +70,20 @@ Used to obtain information when a bundle is uninstalled.
 
 **Type:** (bundleName: string, userId: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| bundleName | string | Yes |  |
+| userId | number | Yes |  |
+
 **Since:** 8
 
 **Deprecated since:** 9
 
 **Substitutes:** [BundleChangedInfo](arkts-ability-bundlemonitor-bundlechangedinfo-i-sys.md)
 
-**Required permissions:** ohos.permission.LISTEN_BUNDLE_CHANGE
+**Required permissions:** [ohos.permission.LISTEN_BUNDLE_CHANGE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionlisten_bundle_change)
 
 <!--Device-BundleStatusCallback-remove: (bundleName: string, userId: number) => void--><!--Device-BundleStatusCallback-remove: (bundleName: string, userId: number) => void-End-->
 
@@ -87,13 +101,20 @@ Used to obtain information when a bundle is updated.
 
 **Type:** (bundleName: string, userId: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| bundleName | string | Yes |  |
+| userId | number | Yes |  |
+
 **Since:** 8
 
 **Deprecated since:** 9
 
 **Substitutes:** [BundleChangedInfo](arkts-ability-bundlemonitor-bundlechangedinfo-i-sys.md)
 
-**Required permissions:** ohos.permission.LISTEN_BUNDLE_CHANGE
+**Required permissions:** [ohos.permission.LISTEN_BUNDLE_CHANGE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionlisten_bundle_change)
 
 <!--Device-BundleStatusCallback-update: (bundleName: string, userId: number) => void--><!--Device-BundleStatusCallback-update: (bundleName: string, userId: number) => void-End-->
 

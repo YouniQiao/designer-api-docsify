@@ -16,7 +16,7 @@ Obtains the default SM-DP+ address stored in the eUICC. This API uses a promise 
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.GET_TELEPHONY_ESIM_STATE
+**Required permissions:** [ohos.permission.GET_TELEPHONY_ESIM_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_telephony_esim_state)
 
 <!--Device-eSIM-function getDefaultSmdpAddress(slotId: int): Promise<string>--><!--Device-eSIM-function getDefaultSmdpAddress(slotId: int): Promise<string>-End-->
 
@@ -42,7 +42,7 @@ Obtains the default SM-DP+ address stored in the eUICC. This API uses a promise 
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified.         2. Incorrect parameter types.         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified.  2. Incorrect parameter types.  3. Parameter verification failed. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. |
 | [3120001](../errorcode-telephony.md#3120001-service-connection-error) | Service connection failed. |
 | [3120002](../errorcode-telephony.md#3120002-system-internal-error) | System internal error. |

@@ -16,7 +16,7 @@ function on(type: 'readerMode', elementName: ElementName, discTech: number[], ca
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.NFC_TAG
+**需要权限：** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
 
@@ -58,14 +58,14 @@ function on(
 
 订阅NFC Tag读卡事件，实现前台应用优先分发，并支持卡在位检测间隔设置。使用callback异步回调。
 
-- 设备会进入读卡器模式，同时关闭卡模拟。  
-- 通过discTech设置支持的读卡技术类型，通过callback方式获取到Tag的[TagInfo](arkts-connectivity-tag-taginfo-i.md)信息，通过interval设置卡在位检测间隔。  
-- 需要与取消读卡器模式的[tag.off](arkts-connectivity-tag-off-f.md#offreadermodewithinterval)成对使用，如果已通过on进行设置，需要在页面退出前台或页面销毁时调用[tag.off](arkts-connectivity-tag-off-f.md#offreadermodewithinterval)。  
+- 设备会进入读卡器模式，同时关闭卡模拟。 
+- 通过discTech设置支持的读卡技术类型，通过callback方式获取到Tag的[TagInfo](arkts-connectivity-tag-taginfo-i.md)信息，通过interval设置卡在位检测间隔。 
+- 需要与取消读卡器模式的[tag.off](arkts-connectivity-tag-off-f.md#offreadermodewithinterval)成对使用，如果已通过on进行设置，需要在页面退出前台或页面销毁时调用[tag.off](arkts-connectivity-tag-off-f.md#offreadermodewithinterval)。 
 - 与注册读卡器模式的tag.on互斥使用。
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.NFC_TAG
+**需要权限：** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **原子化服务API：** 从API版本23开始，该接口支持在原子化服务中使用。
 

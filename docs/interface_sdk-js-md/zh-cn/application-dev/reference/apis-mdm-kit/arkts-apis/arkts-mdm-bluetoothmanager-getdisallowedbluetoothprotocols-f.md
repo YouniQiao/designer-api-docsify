@@ -16,7 +16,7 @@ function getDisallowedBluetoothProtocols(admin: Want, accountId: number): Array<
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_BLUETOOTH
+**需要权限：** [ohos.permission.ENTERPRISE_MANAGE_BLUETOOTH](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_bluetooth)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -83,7 +83,7 @@ function getDisallowedBluetoothProtocols(admin: Want | null, accountId: number, 
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_BLUETOOTH
+**需要权限：** [ohos.permission.ENTERPRISE_MANAGE_BLUETOOTH](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_bluetooth)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

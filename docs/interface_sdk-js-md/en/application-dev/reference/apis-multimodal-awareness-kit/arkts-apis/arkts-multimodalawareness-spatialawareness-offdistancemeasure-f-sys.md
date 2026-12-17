@@ -17,7 +17,7 @@ Unsubscribe from distance measurement result data.
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.ACCESS_SENSING_WITH_ULTRASOUND
+**Required permissions:** [ohos.permission.ACCESS_SENSING_WITH_ULTRASOUND](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_sensing_with_ultrasound)
 
 **Model restriction:** This API can be used only in the stage model.
 

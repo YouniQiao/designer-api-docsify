@@ -17,7 +17,7 @@ function onDistanceMeasure(configParams: DistanceMeasurementConfigParams,
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.ACCESS_SENSING_WITH_ULTRASOUND
+**需要权限：** [ohos.permission.ACCESS_SENSING_WITH_ULTRASOUND](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_sensing_with_ultrasound)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

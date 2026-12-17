@@ -16,7 +16,7 @@ Provides a permission grant for application-shared directories
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_SHARED_FILE
+**Required permissions:** [ohos.permission.ACCESS_SHARED_FILE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_shared_file)
 
 **Model restriction:** This API can be used only in the stage model.
 

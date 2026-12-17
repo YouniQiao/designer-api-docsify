@@ -16,7 +16,7 @@ function disconnectDevice(mechId: number): Promise<Result>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.CONNECT_MECHANIC_HARDWARE
+**需要权限：** [ohos.permission.CONNECT_MECHANIC_HARDWARE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_mechanic_hardware)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

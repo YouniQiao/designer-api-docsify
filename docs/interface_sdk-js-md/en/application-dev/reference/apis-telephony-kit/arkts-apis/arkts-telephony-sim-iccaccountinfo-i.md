@@ -62,7 +62,7 @@ isEsim: boolean
 
 Whether the SIM card is an eSIM.
 
-- **true**: The SIM card is an eSIM.  
+- **true**: The SIM card is an eSIM. 
 - **false**: The SIM card is not an eSIM.
 
 **Type:** boolean

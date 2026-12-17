@@ -16,7 +16,7 @@ Obtains the UIDs contained in the sleep mode trustlist. This API uses an asynchr
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_NET_STRATEGY
+**Required permissions:** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function getDeviceIdleTrustlist(callback: AsyncCallback<Array<int>>): void--><!--Device-policy-function getDeviceIdleTrustlist(callback: AsyncCallback<Array<int>>): void-End-->
 
@@ -66,7 +66,7 @@ Obtains the UIDs contained in the sleep mode trustlist. This API uses a promise 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_NET_STRATEGY
+**Required permissions:** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function getDeviceIdleTrustlist(): Promise<Array<int>>--><!--Device-policy-function getDeviceIdleTrustlist(): Promise<Array<int>>-End-->
 

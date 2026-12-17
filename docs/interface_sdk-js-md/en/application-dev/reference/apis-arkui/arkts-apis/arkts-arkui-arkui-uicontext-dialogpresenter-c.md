@@ -112,9 +112,9 @@ Presents a custom-style dialog box with the provided content.
 
 It returns the dialog result via a promise. It is applicable to scenarios where the content, layout, and style of the dialog box need to be customized.
 
-The content parameter accepts three types via union type:  
-- CustomBuilder: Builder function for custom dialog content.  
-- CustomBuilderWithId: Builder function that supports passing an ID.  
+The content parameter accepts three types via union type: 
+- CustomBuilder: Builder function for custom dialog content. 
+- CustomBuilderWithId: Builder function that supports passing an ID. 
 - ComponentContent: Component content supporting state-driven updates.
 
 isModal = true and showInSubWindow = true cannot be used at the same time.

@@ -200,11 +200,11 @@ Detailed time. The value is a string of time when the image or video was taken i
 DISPLAY_NAME = 'display_name'
 ```
 
-Display name.Specifications:  
-- Should contain a valid file name and a picture or video extension.  
-- The length of the file name string ranges from 1 to 255.  
-- Invalid English characters are not allowed in the file name.  
-- API version 26.1.0 and later versions. Invalid characters include:\ /: *?. "'`&lt; &gt; | {} []; A period (.) is allowed, but a period (.) cannot be used as the first character.  
+Display name.Specifications: 
+- Should contain a valid file name and a picture or video extension. 
+- The length of the file name string ranges from 1 to 255. 
+- Invalid English characters are not allowed in the file name. 
+- API version 26.1.0 and later versions. Invalid characters include:\ /: *?. "'`&lt; &gt; | {} []; A period (.) is allowed, but a period (.) cannot be used as the first character. 
 - Before API version 26.1.0, illegal characters include:..\ /: *? "'`&lt; &gt; | {} []
 
 **Since:** 10

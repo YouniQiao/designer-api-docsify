@@ -16,7 +16,7 @@ Allows an MDM application to enable itself in scenarios where it is not pre-enab
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_ACTIVATE_DEVICE_ADMIN
+**Required permissions:** [ohos.permission.ENTERPRISE_ACTIVATE_DEVICE_ADMIN](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_activate_device_admin)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -12,7 +12,7 @@ Location subsystem command structure
 
 **Substitutes:** [LocationCommand](arkts-location-geolocationmanager-locationcommand-i.md)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-export interface LocationCommand--><!--Device-geolocation-export interface LocationCommand-End-->
 

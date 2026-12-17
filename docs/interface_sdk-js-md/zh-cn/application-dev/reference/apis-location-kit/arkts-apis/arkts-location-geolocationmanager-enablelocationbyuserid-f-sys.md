@@ -16,7 +16,7 @@ function enableLocationByUserId(userId: number): Promise<void>
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.MANAGE_SECURE_SETTINGS and ohos.permission.CONTROL_LOCATION_SWITCH
+**需要权限：** [ohos.permission.MANAGE_SECURE_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_secure_settings) and [ohos.permission.CONTROL_LOCATION_SWITCH](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncontrol_location_switch)
 
 <!--Device-geoLocationManager-function enableLocationByUserId(userId: int): Promise<void>--><!--Device-geoLocationManager-function enableLocationByUserId(userId: int): Promise<void>-End-->
 

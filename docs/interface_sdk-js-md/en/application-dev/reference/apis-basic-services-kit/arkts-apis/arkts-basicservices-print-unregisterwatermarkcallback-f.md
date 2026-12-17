@@ -16,7 +16,7 @@ Deregisters an event listener for forcible watermark processing. When an enterpr
 
 **Since:** 24
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_PRINT
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_PRINT](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionenterprise_manage_print)
 
 **Model restriction:** This API can be used only in the stage model.
 

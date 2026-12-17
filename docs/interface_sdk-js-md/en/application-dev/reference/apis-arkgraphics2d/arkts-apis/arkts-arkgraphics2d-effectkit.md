@@ -6,9 +6,9 @@ This module is used for offline processing of image.PixelMap to obtain visual ef
 
 This module provides the following classes:
 
-- [Filter](arkts-arkgraphics2d-effectkit-filter-i.md): an effect class used to add a specified effect to the effect chain,  
-enabling combined processing of multiple image effects through chained calls.  
-- [Color](arkts-arkgraphics2d-effectkit-color-i.md): a class used to store the color picked.  
+- [Filter](arkts-arkgraphics2d-effectkit-filter-i.md): an effect class used to add a specified effect to the effect chain, 
+enabling combined processing of multiple image effects through chained calls. 
+- [Color](arkts-arkgraphics2d-effectkit-color-i.md): a class used to store the color picked. 
 - [ColorPicker](arkts-arkgraphics2d-effectkit-colorpicker-i.md): a smart color picker.
 
 **Since:** 9

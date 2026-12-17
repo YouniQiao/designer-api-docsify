@@ -69,7 +69,7 @@ typedef void (*OH_MetadataOutput_OnMetadataObjectAvailable)(Camera_MetadataOutpu
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_MetadataOutput](capi-oh-camera-camera-metadataoutput.md)\* metadataOutput | 传递回调的元数据输出实例。 |
-| [Camera_MetadataObject](capi-oh-camera-camera-metadataobject.md)\* metadataObject | 回调传递的元数据实例信息。 |
+| [Camera_MetadataObject](capi-camera-camera-metadataobject.md)\* metadataObject | 回调传递的元数据实例信息。 |
 | uint32_t size | 元数据对象的大小。 |
 
 ### OH_MetadataOutput_OnMetadataObjectExtAvailable()
@@ -523,7 +523,7 @@ Camera_ErrorCode OH_MetadataOutput_LockMetadataObjectTracking(Camera_MetadataOut
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_MetadataOutput](capi-oh-camera-camera-metadataoutput.md)\* metadataOutput | 元数据输出实例的指针。 |
-| [Camera_Point](capi-oh-camera-camera-point.md)\* pointOfInterest | 期望追踪对应位置对象的点的指针。 |
+| [Camera_Point](capi-camera-camera-point.md)\* pointOfInterest | 期望追踪对应位置对象的点的指针。 |
 
 **返回值：**
 

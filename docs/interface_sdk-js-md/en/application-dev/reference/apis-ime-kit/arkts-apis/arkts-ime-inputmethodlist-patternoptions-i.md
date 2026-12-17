@@ -28,6 +28,12 @@ Callback function invoked when the mode option changes. <br> <br>Usage scenario:
 
 **Type:** (index: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| index | number | Yes |  |
+
 **Since:** 11
 
 <!--Device-PatternOptions-action: (index: int) => void--><!--Device-PatternOptions-action: (index: int) => void-End-->

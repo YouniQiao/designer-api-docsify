@@ -20,7 +20,7 @@ Publishes a reminder through the reminder agent. This API uses an asynchronous c
 
 **Substitutes:** [publishReminder](arkts-backgroundtasks-reminderagentmanager-publishreminder-f.md)
 
-**Required permissions:** ohos.permission.PUBLISH_AGENT_REMINDER
+**Required permissions:** [ohos.permission.PUBLISH_AGENT_REMINDER](../../../security/AccessToken/permissions-for-all.md#ohospermissionpublish_agent_reminder)
 
 <!--Device-reminderAgent-function publishReminder(reminderReq: ReminderRequest, callback: AsyncCallback<number>): void--><!--Device-reminderAgent-function publishReminder(reminderReq: ReminderRequest, callback: AsyncCallback<number>): void-End-->
 
@@ -64,7 +64,7 @@ Publishes a reminder through the reminder agent. This API uses a promise to retu
 
 **Substitutes:** [publishReminder](arkts-backgroundtasks-reminderagentmanager-publishreminder-f.md)
 
-**Required permissions:** ohos.permission.PUBLISH_AGENT_REMINDER
+**Required permissions:** [ohos.permission.PUBLISH_AGENT_REMINDER](../../../security/AccessToken/permissions-for-all.md#ohospermissionpublish_agent_reminder)
 
 <!--Device-reminderAgent-function publishReminder(reminderReq: ReminderRequest): Promise<number>--><!--Device-reminderAgent-function publishReminder(reminderReq: ReminderRequest): Promise<number>-End-->
 

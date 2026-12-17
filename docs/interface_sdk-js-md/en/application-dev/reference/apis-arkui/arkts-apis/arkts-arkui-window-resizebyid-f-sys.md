@@ -26,7 +26,7 @@ If the window width or height is greater than the maximum width or height limit,
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.CONTROL_DEVICE
+**Required permissions:** [ohos.permission.CONTROL_DEVICE](../../../security/AccessToken/restricted-permissions.md#ohospermissioncontrol_device)
 
 **Model restriction:** This API can be used only in the stage model.
 

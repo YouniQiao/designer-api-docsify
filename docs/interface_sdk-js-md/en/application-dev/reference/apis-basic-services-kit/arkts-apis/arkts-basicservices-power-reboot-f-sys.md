@@ -16,7 +16,7 @@ Reboots a device.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.REBOOT
+**Required permissions:** [ohos.permission.REBOOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionreboot)
 
 <!--Device-power-function reboot(reason: string): void--><!--Device-power-function reboot(reason: string): void-End-->
 
@@ -63,7 +63,7 @@ Reboots a device.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.REBOOT
+**Required permissions:** [ohos.permission.REBOOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionreboot)
 
 **Model restriction:** This API can be used only in the stage model.
 

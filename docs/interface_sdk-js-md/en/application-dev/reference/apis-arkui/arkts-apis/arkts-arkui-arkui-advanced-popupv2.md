@@ -12,15 +12,15 @@ This component is implemented based on
  and is no longer limited to the component level. With state management V2, you can more flexibly control
  the display of popup bubbles of specific styles through this component, achieving more efficient UI refresh.
 
-## Child Components
-
-None
-
 ## Modules to Import
 
 ```TypeScript
 import { PopupV2, PopupV2InitInfo, PopupV2Button } from '@kit.ArkUI';
 ```
+
+## Child Components
+
+None
 
 ## Summary
 

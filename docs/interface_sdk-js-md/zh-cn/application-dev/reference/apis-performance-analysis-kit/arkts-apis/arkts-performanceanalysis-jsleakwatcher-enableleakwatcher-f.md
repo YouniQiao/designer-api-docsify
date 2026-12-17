@@ -18,9 +18,9 @@ function enableLeakWatcher(isEnabled: boolean, configs: Array<string>, callback:
 
 使用场景：
 
-- 对内存使用有严格要求的应用，需要持续监控内存泄漏情况。  
-- 监控使用XComponent、NodeContainer、Window、CustomComponent、Ability等组件的应用是否发生泄漏。  
-- 应用开发调试和测试阶段，快速发现内存泄漏问题。  
+- 对内存使用有严格要求的应用，需要持续监控内存泄漏情况。 
+- 监控使用XComponent、NodeContainer、Window、CustomComponent、Ability等组件的应用是否发生泄漏。 
+- 应用开发调试和测试阶段，快速发现内存泄漏问题。 
 - 长时间运行的应用，需要定期检测内存泄漏。
 
 **起始版本：** 20
@@ -73,10 +73,10 @@ function enableLeakWatcher(isEnabled: boolean, configs: LeakWatcherConfig, callb
 > 当前jsLeakWatcher泄漏检测性能开销较大，会导致应用卡顿，建议增大检测间隔时间，减少卡顿频率。
 > 使用场景：
 
-- 对性能要求较高的应用，需要通过配置检测间隔、阈值等参数来平衡检测精度和性能开销。  
-- 大型应用或复杂应用，需要精细控制泄漏检测的参数，如检测间隔、泄漏阈值、最大dump数量等。  
-- 使用特定组件（如CustomComponent、Window、Ability等）的应用，需要针对性监控这些组件的泄漏。  
-- 对内存管理有严格要求的应用，需要设置过滤规则排除某些不需要监控的对象。  
+- 对性能要求较高的应用，需要通过配置检测间隔、阈值等参数来平衡检测精度和性能开销。 
+- 大型应用或复杂应用，需要精细控制泄漏检测的参数，如检测间隔、泄漏阈值、最大dump数量等。 
+- 使用特定组件（如CustomComponent、Window、Ability等）的应用，需要针对性监控这些组件的泄漏。 
+- 对内存管理有严格要求的应用，需要设置过滤规则排除某些不需要监控的对象。 
 - 长时间运行或需要持续监控的应用，需要合理设置检测间隔和最大保存数量。
 
 **起始版本：** 24

@@ -2,15 +2,15 @@
 
 The **DatePickerComponent** is used to select dates (year, month, and day) and times (hour, minute, and second).
 
-## Child Components
-
-None
-
 ## Modules to Import
 
 ```TypeScript
 import { DatePickerComponent, DatePickerComponentOptions, DisplayMode, DateMode, TimeFormat, DatePickerComponentResult } from '@kit.ArkUI';
 ```
+
+## Child Components
+
+None
 
 ## Summary
 

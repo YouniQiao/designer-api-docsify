@@ -34,7 +34,7 @@ getCdsmInfo(): CdsmInfo
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_NEARLINK
+**需要权限：** [ohos.permission.ACCESS_NEARLINK](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_nearlink)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

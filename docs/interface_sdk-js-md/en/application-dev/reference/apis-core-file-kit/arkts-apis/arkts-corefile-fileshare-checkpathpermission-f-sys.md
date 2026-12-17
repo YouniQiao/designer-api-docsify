@@ -16,7 +16,7 @@ Check permissions for the path.
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.CHECK_SANDBOX_POLICY
+**Required permissions:** [ohos.permission.CHECK_SANDBOX_POLICY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncheck_sandbox_policy)
 
 <!--Device-fileShare-function checkPathPermission(tokenID: int, policies: Array<PathPolicyInfo>, policyType: PolicyType): Promise<Array<boolean>>--><!--Device-fileShare-function checkPathPermission(tokenID: int, policies: Array<PathPolicyInfo>, policyType: PolicyType): Promise<Array<boolean>>-End-->
 

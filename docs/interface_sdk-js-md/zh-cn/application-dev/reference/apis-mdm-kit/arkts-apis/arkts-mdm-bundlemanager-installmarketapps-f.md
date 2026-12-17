@@ -22,7 +22,7 @@ function installMarketApps(admin: Want, bundleNames: Array<string>): void
 
 **起始版本：** 22
 
-**需要权限：** ohos.permission.ENTERPRISE_INSTALL_BUNDLE
+**需要权限：** [ohos.permission.ENTERPRISE_INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_install_bundle)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

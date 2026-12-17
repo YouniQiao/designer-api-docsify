@@ -12,7 +12,7 @@ Provides APIs for the XComponentNode, which represents an XComponent in the comp
 
 **Deprecated since:** 12
 
-**Substitutes:** XComponent
+**Substitutes:** [XComponent](arkts-arkui-typenode-xcomponent-t.md)
 
 <!--Device-unnamed-export declare class XComponentNode extends FrameNode--><!--Device-unnamed-export declare class XComponentNode extends FrameNode-End-->
 
@@ -30,7 +30,7 @@ Dynamically changes the render type of the **XComponentNode**. The render policy
 
 **Deprecated since:** 12
 
-**Substitutes:** appendChild
+**Substitutes:** [appendChild](arkts-arkui-framenode-c.md#appendchild)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -63,7 +63,7 @@ Constructor used to create an XComponentNode. <br>You need to explicitly specify
 
 **Deprecated since:** 12
 
-**Substitutes:** createNode
+**Substitutes:** [createNode](arkts-arkui-typenode-createnode-f.md)
 
 **Model restriction:** This API can be used only in the stage model.
 

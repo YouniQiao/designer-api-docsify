@@ -16,7 +16,7 @@ Obtains the UID array contained in the power save mode trustlist. This API uses 
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_NET_STRATEGY
+**Required permissions:** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function getPowerSaveTrustlist(callback: AsyncCallback<Array<int>>): void--><!--Device-policy-function getPowerSaveTrustlist(callback: AsyncCallback<Array<int>>): void-End-->
 
@@ -66,7 +66,7 @@ Obtains the UID array contained in the sleep mode trustlist. This API uses a pro
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.MANAGE_NET_STRATEGY
+**Required permissions:** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function getPowerSaveTrustlist(): Promise<Array<int>>--><!--Device-policy-function getPowerSaveTrustlist(): Promise<Array<int>>-End-->
 

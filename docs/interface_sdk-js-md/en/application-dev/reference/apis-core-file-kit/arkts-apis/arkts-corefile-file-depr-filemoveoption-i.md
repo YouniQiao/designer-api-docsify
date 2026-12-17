@@ -68,6 +68,13 @@ Callback invoked when the API call fails. **data** indicates the error informati
 
 **Type:** (data: string, code: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | string | Yes |  |
+| code | number | Yes |  |
+
 **Since:** 3
 
 **Deprecated since:** 10
@@ -105,6 +112,12 @@ success?: (uri: string) => void
 Callback invoked when the API call is successful. This API returns the URI of the destination location.
 
 **Type:** (uri: string) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| uri | string | Yes |  |
 
 **Since:** 3
 

@@ -30,7 +30,7 @@ Before using this interface, first through the getSupportedCameras interface to 
 
 **Since:** 24
 
-**Required permissions:** ohos.permission.CAMERA
+**Required permissions:** [ohos.permission.CAMERA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissioncamera)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -72,7 +72,7 @@ Create a ControlCenterSession instance.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.CAMERA_CONTROL
+**Required permissions:** [ohos.permission.CAMERA_CONTROL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncamera_control)
 
 <!--Device-CameraManager-createControlCenterSession(): ControlCenterSession--><!--Device-CameraManager-createControlCenterSession(): ControlCenterSession-End-->
 
@@ -314,7 +314,7 @@ Mutes the camera device permanently.
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.CAMERA_CONTROL
+**Required permissions:** [ohos.permission.CAMERA_CONTROL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncamera_control)
 
 <!--Device-CameraManager-muteCameraPersistent(mute: boolean, type: PolicyType): void--><!--Device-CameraManager-muteCameraPersistent(mute: boolean, type: PolicyType): void-End-->
 
@@ -667,7 +667,7 @@ Sets prelaunch configuration. Before the setting, call [isPrelaunchSupported](#i
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.CAMERA
+**Required permissions:** [ohos.permission.CAMERA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissioncamera)
 
 <!--Device-CameraManager-setPrelaunchConfig(prelaunchConfig: PrelaunchConfig): void--><!--Device-CameraManager-setPrelaunchConfig(prelaunchConfig: PrelaunchConfig): void-End-->
 

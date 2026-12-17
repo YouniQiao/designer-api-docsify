@@ -20,7 +20,7 @@ function getAddressesFromLocation(request: ReverseGeoCodeRequest, callback: Asyn
 
 **替代接口：** [getAddressesFromLocation](arkts-location-geolocationmanager-getaddressesfromlocation-f.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function getAddressesFromLocation(request: ReverseGeoCodeRequest, callback: AsyncCallback<Array<GeoAddress>>): void--><!--Device-geolocation-function getAddressesFromLocation(request: ReverseGeoCodeRequest, callback: AsyncCallback<Array<GeoAddress>>): void-End-->
 
@@ -63,7 +63,7 @@ function getAddressesFromLocation(request: ReverseGeoCodeRequest): Promise<Array
 
 **替代接口：** [getAddressesFromLocation](arkts-location-geolocationmanager-getaddressesfromlocation-f.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-function getAddressesFromLocation(request: ReverseGeoCodeRequest): Promise<Array<GeoAddress>>--><!--Device-geolocation-function getAddressesFromLocation(request: ReverseGeoCodeRequest): Promise<Array<GeoAddress>>-End-->
 

@@ -16,7 +16,7 @@ Enables or disables the specified static shortcuts. This API uses a promise to r
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.MANAGE_SHORTCUTS
+**Required permissions:** ohos.permission.MANAGE_SHORTCUTS(only available for system applications)
 
 <!--Device-shortcutManager-function setShortcutsEnabled(shortcutsInfo: Array<ShortcutInfo>, isEnabled: boolean): Promise<void>--><!--Device-shortcutManager-function setShortcutsEnabled(shortcutsInfo: Array<ShortcutInfo>, isEnabled: boolean): Promise<void>-End-->
 

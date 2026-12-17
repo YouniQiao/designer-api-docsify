@@ -16,7 +16,7 @@ function setFontWeightScale(fontWeightScale: number): Promise<void>
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.UPDATE_CONFIGURATION
+**需要权限：** ohos.permission.UPDATE_CONFIGURATION(仅面向系统应用开放)
 
 <!--Device-uiAppearance-function setFontWeightScale(fontWeightScale: number): Promise<void>--><!--Device-uiAppearance-function setFontWeightScale(fontWeightScale: number): Promise<void>-End-->
 

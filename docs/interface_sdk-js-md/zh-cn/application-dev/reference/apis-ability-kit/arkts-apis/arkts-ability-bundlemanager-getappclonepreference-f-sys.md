@@ -16,7 +16,7 @@ function getAppClonePreference(bundleName: string): Promise<AppClonePreference>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.MANAGE_CLONE_BUNDLE_PREFERENCES
+**需要权限：** [ohos.permission.MANAGE_CLONE_BUNDLE_PREFERENCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_clone_bundle_preferences)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

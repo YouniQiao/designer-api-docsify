@@ -20,7 +20,7 @@ function getDeviceMacAddress(): string[]
 
 **替代接口：** [getDeviceMacAddress](arkts-connectivity-wifimanager-getdevicemacaddress-f.md)
 
-**需要权限：** ohos.permission.GET_WIFI_LOCAL_MAC and ohos.permission.GET_WIFI_INFO
+**需要权限：** [ohos.permission.GET_WIFI_LOCAL_MAC](../../../security/AccessToken/restricted-permissions.md#ohospermissionget_wifi_local_mac) and [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifi-function getDeviceMacAddress(): string[]--><!--Device-wifi-function getDeviceMacAddress(): string[]-End-->
 

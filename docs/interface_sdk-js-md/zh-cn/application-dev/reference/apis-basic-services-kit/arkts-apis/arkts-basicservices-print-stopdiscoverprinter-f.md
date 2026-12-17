@@ -17,7 +17,7 @@ function stopDiscoverPrinter(callback: AsyncCallback<void>): void
 **起始版本：** 20
 
 **需要权限：** 
-- API版本20+：ohos.permission.MANAGE_PRINT_JOB or ohos.permission.PRINT
+- API版本20+：ohos.permission.MANAGE_PRINT_JOB(仅面向系统应用开放) or [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 - API版本10-19：N/A
 
 <!--Device-print-function stopDiscoverPrinter(callback: AsyncCallback<void>): void--><!--Device-print-function stopDiscoverPrinter(callback: AsyncCallback<void>): void-End-->
@@ -63,7 +63,7 @@ function stopDiscoverPrinter(): Promise<void>
 **起始版本：** 20
 
 **需要权限：** 
-- API版本20+：ohos.permission.MANAGE_PRINT_JOB or ohos.permission.PRINT
+- API版本20+：ohos.permission.MANAGE_PRINT_JOB(仅面向系统应用开放) or [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 - API版本10-19：N/A
 
 <!--Device-print-function stopDiscoverPrinter(): Promise<void>--><!--Device-print-function stopDiscoverPrinter(): Promise<void>-End-->

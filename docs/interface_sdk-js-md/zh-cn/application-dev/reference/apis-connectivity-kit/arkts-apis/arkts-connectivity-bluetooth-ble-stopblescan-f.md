@@ -22,7 +22,7 @@ function stopBLEScan(): void
 
 **替代接口：** [stopBLEScan](arkts-connectivity-bluetoothmanager-ble-stopblescan-f.md)
 
-**需要权限：** ohos.permission.DISCOVER_BLUETOOTH
+**需要权限：** [ohos.permission.DISCOVER_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissiondiscover_bluetooth)
 
 <!--Device-BLE-function stopBLEScan(): void--><!--Device-BLE-function stopBLEScan(): void-End-->
 

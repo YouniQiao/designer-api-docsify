@@ -18,7 +18,7 @@ For details about the distribution type of the application signing certificate, 
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ENTERPRISE_SET_BUNDLE_INSTALL_POLICY
+**Required permissions:** [ohos.permission.ENTERPRISE_SET_BUNDLE_INSTALL_POLICY](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_bundle_install_policy)
 
 **Model restriction:** This API can be used only in the stage model.
 

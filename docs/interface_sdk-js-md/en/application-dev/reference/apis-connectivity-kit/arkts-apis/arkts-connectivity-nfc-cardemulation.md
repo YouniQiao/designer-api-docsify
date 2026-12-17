@@ -6,6 +6,12 @@
 
 **System capability:** SystemCapability.Communication.NFC.CardEmulation
 
+## Modules to Import
+
+```TypeScript
+import { cardEmulation } from '@kit.ConnectivityKit';
+```
+
 ## HCE and AID Declaration
 
 Before developing an application related to HCE, you must declare NFC-related attributes in the **module.json5**file.
@@ -48,7 +54,7 @@ Before developing an application related to HCE, you must declare NFC-related at
 }
 ```
 
-  
+ 
 ```json5
 // Applicable to lite wearables
 {
@@ -132,12 +138,6 @@ Before developing an application related to HCE, you must declare NFC-related at
 > attribute configurations and API invocation methods differing from those of other device types. Refer to the
 
 > example code for detailed implementations.
-
-## Modules to Import
-
-```TypeScript
-import { cardEmulation } from '@kit.ConnectivityKit';
-```
 
 ## Summary
 

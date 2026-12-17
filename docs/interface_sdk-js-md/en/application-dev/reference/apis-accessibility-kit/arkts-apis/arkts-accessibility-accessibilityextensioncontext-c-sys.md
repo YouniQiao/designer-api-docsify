@@ -23,9 +23,9 @@ Before using AccessibilityExtensionContext, obtain an AccessibilityExtensionCont
 ```ts
 import { AccessibilityExtensionAbility } from '@kit.AccessibilityKit';
 class EntryAbility extends AccessibilityExtensionAbility {
-  onConnect(): void {
-    let axContext = this.context; 
-  } 
+ onConnect(): void {
+ let axContext = this.context; 
+ } 
 }
 ```
 
@@ -39,7 +39,7 @@ Adds a virtual accessibility node tree. This API uses a promise to return the re
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -137,7 +137,7 @@ The accessibility focus refers to the node currently focused by the accessibilit
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionContext-getAccessibilityFocusedElement(): Promise<AccessibilityElement>--><!--Device-AccessibilityExtensionContext-getAccessibilityFocusedElement(): Promise<AccessibilityElement>-End-->
 
@@ -217,7 +217,7 @@ Obtains the list of all accessibility-accessible windows on the current display 
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionContext-getAccessibilityWindowsSync(displayId?: long): Array<AccessibilityElement>--><!--Device-AccessibilityExtensionContext-getAccessibilityWindowsSync(displayId?: long): Array<AccessibilityElement>-End-->
 
@@ -331,7 +331,7 @@ Default focus refers to the element that the accessibility service prioritizes f
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 | [9300003](../errorcode-accessibility.md#9300003-no-accessibility-permission-to-perform-the-operation) | No accessibility permission to perform the operation. |
 
 <!--Del-->
@@ -416,7 +416,7 @@ Queries all descendant accessibility nodes in a specified window or under a spec
 | Error Code ID | Error Message |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 | [9300003](../errorcode-accessibility.md#9300003-no-accessibility-permission-to-perform-the-operation) | No accessibility permission to perform the operation. |
 
 <!--Del-->
@@ -481,7 +481,7 @@ The active window refers to the foreground app window that currently gains focus
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionContext-getRootInActiveWindow(windowId?: int): Promise<AccessibilityElement>--><!--Device-AccessibilityExtensionContext-getRootInActiveWindow(windowId?: int): Promise<AccessibilityElement>-End-->
 
@@ -569,7 +569,7 @@ Holds the RunningLock. After the lock is held, the screen will not automatically
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionContext-holdRunningLockSync(): void--><!--Device-AccessibilityExtensionContext-holdRunningLockSync(): void-End-->
 
@@ -641,7 +641,7 @@ This function must be used together with the pre-disconnection registration API 
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionContext-notifyDisconnect(): void--><!--Device-AccessibilityExtensionContext-notifyDisconnect(): void-End-->
 
@@ -711,7 +711,7 @@ Unregisters the pre-disconnect callback registered with the accessibility servic
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionContext-off(type: 'preDisconnect', callback?: Callback<void>): void--><!--Device-AccessibilityExtensionContext-off(type: 'preDisconnect', callback?: Callback<void>): void-End-->
 
@@ -790,7 +790,7 @@ This registration function must be used together with [notifyDisconnect](#notify
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionContext-on(type: 'preDisconnect', callback: Callback<void>): void--><!--Device-AccessibilityExtensionContext-on(type: 'preDisconnect', callback: Callback<void>): void-End-->
 
@@ -869,7 +869,7 @@ Deletes the added accessibility virtual node tree. This API uses a promise to re
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -982,7 +982,7 @@ Starts a foreground page. This API uses a promise to return the result.
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | The application does not have the permission required to call the API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -1046,7 +1046,7 @@ Releases the RunningLock and restores automatic screen-off. Used in pair with [h
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityExtensionContext-unholdRunningLockSync(): void--><!--Device-AccessibilityExtensionContext-unholdRunningLockSync(): void-End-->
 
@@ -1116,7 +1116,7 @@ Modifies the accessibility node property. This API uses a promise to return the 
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 **Model restriction:** This API can be used only in the stage model.
 

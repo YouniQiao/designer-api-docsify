@@ -16,7 +16,7 @@ function getPageContent(options?: ContentOptions): Promise<PageContent>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.GET_SCREEN_CONTENT
+**需要权限：** [ohos.permission.GET_SCREEN_CONTENT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_screen_content)
 
 <!--Device-onScreen-function getPageContent(options?: ContentOptions): Promise<PageContent>--><!--Device-onScreen-function getPageContent(options?: ContentOptions): Promise<PageContent>-End-->
 

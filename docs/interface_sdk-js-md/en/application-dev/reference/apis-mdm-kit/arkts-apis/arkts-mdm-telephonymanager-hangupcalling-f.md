@@ -16,7 +16,7 @@ Ends the current call. Only carrier calls are supported, excluding MeeTime calls
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_TELEPHONY
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_TELEPHONY](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_telephony)
 
 **Model restriction:** This API can be used only in the stage model.
 

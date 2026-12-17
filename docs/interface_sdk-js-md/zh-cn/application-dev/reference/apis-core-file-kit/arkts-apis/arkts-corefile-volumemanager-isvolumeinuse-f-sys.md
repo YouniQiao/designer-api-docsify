@@ -16,7 +16,7 @@ function isVolumeInUse(volumePath: string): Promise<boolean>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.MOUNT_UNMOUNT_MANAGER
+**需要权限：** [ohos.permission.MOUNT_UNMOUNT_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmount_unmount_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

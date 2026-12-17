@@ -20,7 +20,7 @@ export function set24HourClock(option: boolean): boolean
 
 **替代接口：** [set24HourClock](arkts-localization-i18n-system-c-sys.md#set24hourclock)
 
-**需要权限：** ohos.permission.UPDATE_CONFIGURATION
+**需要权限：** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-i18n-export function set24HourClock(option: boolean): boolean--><!--Device-i18n-export function set24HourClock(option: boolean): boolean-End-->
 

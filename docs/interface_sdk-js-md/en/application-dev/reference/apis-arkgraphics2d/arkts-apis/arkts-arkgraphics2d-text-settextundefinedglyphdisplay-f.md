@@ -18,7 +18,7 @@ After this API is called, any subsequently rendered text containing undefined gl
 
 This setting affects how to display undefined characters in the font:
 
-- The default behavior follows the .notdef glyph design of the font.  
+- The default behavior follows the .notdef glyph design of the font. 
 - After this feature is enabled, characters without glyphs are displayed as a tofu block.
 
 **Since:** 20

@@ -16,7 +16,7 @@ function updateReminder(reminderId: number, reminderReq: ReminderRequest): Promi
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.PUBLISH_AGENT_REMINDER
+**需要权限：** [ohos.permission.PUBLISH_AGENT_REMINDER](../../../security/AccessToken/permissions-for-all.md#ohospermissionpublish_agent_reminder)
 
 <!--Device-reminderAgentManager-function updateReminder(reminderId: int, reminderReq: ReminderRequest): Promise<void>--><!--Device-reminderAgentManager-function updateReminder(reminderId: int, reminderReq: ReminderRequest): Promise<void>-End-->
 

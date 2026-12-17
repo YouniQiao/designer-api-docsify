@@ -16,7 +16,7 @@ function removeMissedIncomingCallNotification(callback: AsyncCallback<void>): vo
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.SET_TELEPHONY_STATE and ohos.permission.READ_CALL_LOG and ohos.permission.WRITE_CALL_LOG
+**需要权限：** [ohos.permission.SET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_telephony_state) and [ohos.permission.READ_CALL_LOG](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionread_call_log) and [ohos.permission.WRITE_CALL_LOG](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionwrite_call_log)
 
 <!--Device-call-function removeMissedIncomingCallNotification(callback: AsyncCallback<void>): void--><!--Device-call-function removeMissedIncomingCallNotification(callback: AsyncCallback<void>): void-End-->
 
@@ -36,7 +36,7 @@ function removeMissedIncomingCallNotification(callback: AsyncCallback<void>): vo
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Non-system applications use system APIs. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1.Mandatory parameters are left unspecified;         2. Incorrect parameters types; |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1.Mandatory parameters are left unspecified;  2. Incorrect parameters types; |
 | [8300002](../errorcode-telephony.md#8300002-服务连接失败) | Operation failed. Cannot connect to service. |
 | [8300003](../errorcode-telephony.md#8300003-系统内部错误) | System internal error. |
 | [8300999](../errorcode-telephony.md#8300999-内部错误) | Unknown error code. |
@@ -69,7 +69,7 @@ function removeMissedIncomingCallNotification(): Promise<void>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.SET_TELEPHONY_STATE and ohos.permission.READ_CALL_LOG and ohos.permission.WRITE_CALL_LOG
+**需要权限：** [ohos.permission.SET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_telephony_state) and [ohos.permission.READ_CALL_LOG](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionread_call_log) and [ohos.permission.WRITE_CALL_LOG](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionwrite_call_log)
 
 <!--Device-call-function removeMissedIncomingCallNotification(): Promise<void>--><!--Device-call-function removeMissedIncomingCallNotification(): Promise<void>-End-->
 

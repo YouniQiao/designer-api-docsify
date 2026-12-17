@@ -136,6 +136,12 @@ Callback invoked when the selected state of the switch, check box, or radio butt
 
 **Type:** (value: boolean) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| value | boolean | Yes |  |
+
 **Since:** 10
 
 **Model restriction:** This API can be used only in the stage model.

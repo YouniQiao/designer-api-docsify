@@ -18,7 +18,7 @@ Permanently deletes a file or directory from the **Recently deleted** list.
 
 **Deprecated since:** 23
 
-**Required permissions:** ohos.permission.FILE_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.FILE_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfile_access_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -16,7 +16,7 @@ Sets the short message service center (SMSC) address. This API uses an asynchron
 
 **Since:** 7
 
-**Required permissions:** ohos.permission.SET_TELEPHONY_STATE
+**Required permissions:** [ohos.permission.SET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_telephony_state)
 
 <!--Device-sms-function setSmscAddr(slotId: int, smscAddr: string, callback: AsyncCallback<void>): void--><!--Device-sms-function setSmscAddr(slotId: int, smscAddr: string, callback: AsyncCallback<void>): void-End-->
 
@@ -71,7 +71,7 @@ Sets the SMSC address. This API uses a promise to return the result.
 
 **Since:** 7
 
-**Required permissions:** ohos.permission.SET_TELEPHONY_STATE
+**Required permissions:** [ohos.permission.SET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_telephony_state)
 
 <!--Device-sms-function setSmscAddr(slotId: int, smscAddr: string): Promise<void>--><!--Device-sms-function setSmscAddr(slotId: int, smscAddr: string): Promise<void>-End-->
 

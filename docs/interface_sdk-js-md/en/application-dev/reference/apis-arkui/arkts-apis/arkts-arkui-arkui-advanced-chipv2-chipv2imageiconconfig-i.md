@@ -102,9 +102,9 @@ Icon size. Percentage values are not supported. If an invalid value is passed, t
 
 Default value:
 
-- When **ChipV2Options.size** is **ChipV2Size.SMALL**, the default value is  
-**{width: $r('sys.float.chip_small_icon_size'), height: $r('sys.float.chip_small_icon_size')}**.  
-- When **ChipV2Options.size** is **ChipV2Size.NORMAL**, the default value is  
+- When **ChipV2Options.size** is **ChipV2Size.SMALL**, the default value is 
+**{width: $r('sys.float.chip_small_icon_size'), height: $r('sys.float.chip_small_icon_size')}**. 
+- When **ChipV2Options.size** is **ChipV2Size.NORMAL**, the default value is 
 **{width: $r('sys.float.chip_normal_icon_size'), height: $r('sys.float.chip_normal_icon_size')}**.
 
 Unit: vp

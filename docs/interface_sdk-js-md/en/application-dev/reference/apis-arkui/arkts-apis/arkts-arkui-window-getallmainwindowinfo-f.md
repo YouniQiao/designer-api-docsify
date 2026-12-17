@@ -16,7 +16,7 @@ Obtains the information about all main windows. This API uses a promise to retur
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.CUSTOM_SCREEN_CAPTURE
+**Required permissions:** [ohos.permission.CUSTOM_SCREEN_CAPTURE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissioncustom_screen_capture)
 
 <!--Device-window-function getAllMainWindowInfo(): Promise<Array<MainWindowInfo>>--><!--Device-window-function getAllMainWindowInfo(): Promise<Array<MainWindowInfo>>-End-->
 

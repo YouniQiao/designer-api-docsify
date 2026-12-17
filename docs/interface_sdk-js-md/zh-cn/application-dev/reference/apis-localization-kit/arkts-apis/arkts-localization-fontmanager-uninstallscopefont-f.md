@@ -16,7 +16,7 @@ function uninstallScopeFont(url: string): Promise<void>
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.UPDATE_SCOPE_FONT
+**需要权限：** [ohos.permission.UPDATE_SCOPE_FONT](../../../security/AccessToken/permissions-for-all.md#ohospermissionupdate_scope_font)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

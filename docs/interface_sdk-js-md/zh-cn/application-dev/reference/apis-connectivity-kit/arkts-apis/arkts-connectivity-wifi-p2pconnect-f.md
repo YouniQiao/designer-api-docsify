@@ -24,7 +24,7 @@ function p2pConnect(config: WifiP2PConfig): boolean
 
 **替代接口：** [p2pConnect](arkts-connectivity-wifimanager-p2pconnect-f.md)
 
-**需要权限：** ohos.permission.GET_WIFI_INFO and ohos.permission.LOCATION
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info) and [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-wifi-function p2pConnect(config: WifiP2PConfig): boolean--><!--Device-wifi-function p2pConnect(config: WifiP2PConfig): boolean-End-->
 

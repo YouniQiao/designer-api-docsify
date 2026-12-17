@@ -26,7 +26,7 @@ readonly action: Action
 
 任务操作选项。
 
-- UPLOAD表示上传任务。  
+- UPLOAD表示上传任务。 
 - DOWNLOAD表示下载任务。
 
 **类型：** [Action](arkts-basicservices-agent-action-e.md)
@@ -129,7 +129,7 @@ readonly gauge: boolean
 
 后台任务的进度通知策略。
 
-- false：代表仅完成或失败的通知。  
+- false：代表仅完成或失败的通知。 
 - true，发出每个进度已完成或失败的通知。
 
 **类型：** boolean
@@ -164,7 +164,7 @@ readonly mode: Mode
 
 任务模式。
 
-- FOREGROUND表示前台任务。  
+- FOREGROUND表示前台任务。 
 - BACKGROUND表示后台任务。
 
 **类型：** [Mode](arkts-basicservices-agent-mode-e.md)
@@ -247,7 +247,7 @@ readonly retry: boolean
 
 任务的重试开关，仅应用于后台任务。
 
-- true：是  
+- true：是 
 - false：否
 
 **类型：** boolean

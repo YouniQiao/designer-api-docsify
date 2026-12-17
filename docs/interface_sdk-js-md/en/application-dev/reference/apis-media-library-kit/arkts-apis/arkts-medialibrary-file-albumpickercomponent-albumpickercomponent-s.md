@@ -68,6 +68,12 @@ Callback when select an album, will return album uri
 
 **Type:** (albumInfo: AlbumInfo) =&gt; boolean
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| albumInfo | [AlbumInfo](arkts-medialibrary-file-albumpickercomponent-albuminfo-c.md) | Yes |  |
+
 **Since:** 12
 
 **Atomic service API:** This API can be used in atomic services since API version 12.

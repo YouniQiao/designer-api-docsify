@@ -20,7 +20,7 @@ export interface BundleStatusCallback
 
 **替代接口：** [bundleMonitor/bundleMonitor](arkts-ability-bundle-bundlemonitor.md)
 
-**需要权限：** ohos.permission.LISTEN_BUNDLE_CHANGE
+**需要权限：** [ohos.permission.LISTEN_BUNDLE_CHANGE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionlisten_bundle_change)
 
 <!--Device-unnamed-export interface BundleStatusCallback--><!--Device-unnamed-export interface BundleStatusCallback-End-->
 
@@ -38,13 +38,20 @@ add: (bundleName: string, userId: number) => void
 
 **类型：** (bundleName: string, userId: number) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| bundleName | string | 是 |  |
+| userId | number | 是 |  |
+
 **起始版本：** 8
 
 **废弃版本：** 9
 
 **替代接口：** [BundleChangedInfo](arkts-ability-bundlemonitor-bundlechangedinfo-i-sys.md)
 
-**需要权限：** ohos.permission.LISTEN_BUNDLE_CHANGE
+**需要权限：** [ohos.permission.LISTEN_BUNDLE_CHANGE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionlisten_bundle_change)
 
 <!--Device-BundleStatusCallback-add: (bundleName: string, userId: number) => void--><!--Device-BundleStatusCallback-add: (bundleName: string, userId: number) => void-End-->
 
@@ -62,13 +69,20 @@ remove: (bundleName: string, userId: number) => void
 
 **类型：** (bundleName: string, userId: number) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| bundleName | string | 是 |  |
+| userId | number | 是 |  |
+
 **起始版本：** 8
 
 **废弃版本：** 9
 
 **替代接口：** [BundleChangedInfo](arkts-ability-bundlemonitor-bundlechangedinfo-i-sys.md)
 
-**需要权限：** ohos.permission.LISTEN_BUNDLE_CHANGE
+**需要权限：** [ohos.permission.LISTEN_BUNDLE_CHANGE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionlisten_bundle_change)
 
 <!--Device-BundleStatusCallback-remove: (bundleName: string, userId: number) => void--><!--Device-BundleStatusCallback-remove: (bundleName: string, userId: number) => void-End-->
 
@@ -86,13 +100,20 @@ update: (bundleName: string, userId: number) => void
 
 **类型：** (bundleName: string, userId: number) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| bundleName | string | 是 |  |
+| userId | number | 是 |  |
+
 **起始版本：** 8
 
 **废弃版本：** 9
 
 **替代接口：** [BundleChangedInfo](arkts-ability-bundlemonitor-bundlechangedinfo-i-sys.md)
 
-**需要权限：** ohos.permission.LISTEN_BUNDLE_CHANGE
+**需要权限：** [ohos.permission.LISTEN_BUNDLE_CHANGE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionlisten_bundle_change)
 
 <!--Device-BundleStatusCallback-update: (bundleName: string, userId: number) => void--><!--Device-BundleStatusCallback-update: (bundleName: string, userId: number) => void-End-->
 

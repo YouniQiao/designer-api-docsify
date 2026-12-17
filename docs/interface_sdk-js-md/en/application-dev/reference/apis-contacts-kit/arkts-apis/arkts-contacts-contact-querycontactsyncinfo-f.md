@@ -18,7 +18,7 @@ If the returned contact synchronization information is empty, the invoking party
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.READ_CONTACTS
+**Required permissions:** [ohos.permission.READ_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionread_contacts)
 
 **Model restriction:** This API can be used only in the stage model.
 

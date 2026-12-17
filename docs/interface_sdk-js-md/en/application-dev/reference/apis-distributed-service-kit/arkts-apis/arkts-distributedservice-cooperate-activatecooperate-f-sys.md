@@ -16,7 +16,7 @@ Starts screen hopping. This API uses an asynchronous callback to return the resu
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.COOPERATE_MANAGER
+**Required permissions:** [ohos.permission.COOPERATE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncooperate_manager)
 
 <!--Device-cooperate-function activateCooperate(targetNetworkId: string, inputDeviceId: int, callback: AsyncCallback<void>): void--><!--Device-cooperate-function activateCooperate(targetNetworkId: string, inputDeviceId: int, callback: AsyncCallback<void>): void-End-->
 
@@ -75,7 +75,7 @@ Starts screen hopping. This API uses a promise to return the result.
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.COOPERATE_MANAGER
+**Required permissions:** [ohos.permission.COOPERATE_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncooperate_manager)
 
 <!--Device-cooperate-function activateCooperate(targetNetworkId: string, inputDeviceId: int): Promise<void>--><!--Device-cooperate-function activateCooperate(targetNetworkId: string, inputDeviceId: int): Promise<void>-End-->
 

@@ -16,7 +16,7 @@ function killProcessesByBundleName(bundleName: string, clearPageStack: boolean, 
 
 **起始版本：** 14
 
-**需要权限：** ohos.permission.KILL_APP_PROCESSES or ohos.permission.CLEAN_BACKGROUND_PROCESSES
+**需要权限：** [ohos.permission.KILL_APP_PROCESSES](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionkill_app_processes) or [ohos.permission.CLEAN_BACKGROUND_PROCESSES](../../../security/AccessToken/permissions-for-all.md#ohospermissionclean_background_processes)
 
 <!--Device-appManager-function killProcessesByBundleName(bundleName: string, clearPageStack: boolean, appIndex?: int): Promise<void>--><!--Device-appManager-function killProcessesByBundleName(bundleName: string, clearPageStack: boolean, appIndex?: int): Promise<void>-End-->
 

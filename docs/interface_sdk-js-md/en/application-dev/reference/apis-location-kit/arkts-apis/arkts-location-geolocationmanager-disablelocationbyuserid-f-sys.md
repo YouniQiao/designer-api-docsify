@@ -16,7 +16,7 @@ Turn off the location switch for a specified user.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.MANAGE_SECURE_SETTINGS and ohos.permission.CONTROL_LOCATION_SWITCH
+**Required permissions:** [ohos.permission.MANAGE_SECURE_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_secure_settings) and [ohos.permission.CONTROL_LOCATION_SWITCH](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncontrol_location_switch)
 
 <!--Device-geoLocationManager-function disableLocationByUserId(userId: int): void--><!--Device-geoLocationManager-function disableLocationByUserId(userId: int): void-End-->
 

@@ -64,6 +64,12 @@ onOffsetChange?: (offset: number) => void
 
 **类型：** (offset: number) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| offset | number | 是 |  |
+
 **起始版本：** 11
 
 **模型约束：** 此接口仅可在Stage模型下使用。

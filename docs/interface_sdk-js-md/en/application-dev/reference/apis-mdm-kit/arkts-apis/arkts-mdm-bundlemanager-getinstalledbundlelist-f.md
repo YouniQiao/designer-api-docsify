@@ -16,7 +16,7 @@ Obtains the applications installed by a specified user on a device. This API use
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ENTERPRISE_GET_ALL_BUNDLE_INFO
+**Required permissions:** [ohos.permission.ENTERPRISE_GET_ALL_BUNDLE_INFO](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_get_all_bundle_info)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -77,7 +77,7 @@ Obtains the list of applications installed by a specified user based on the spec
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.ENTERPRISE_GET_ALL_BUNDLE_INFO
+**Required permissions:** [ohos.permission.ENTERPRISE_GET_ALL_BUNDLE_INFO](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_get_all_bundle_info)
 
 **Model restriction:** This API can be used only in the stage model.
 

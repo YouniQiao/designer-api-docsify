@@ -155,9 +155,9 @@ Default value: **Color.Transparent**
 
 **NOTE:** 
 
-1. When **backgroundColor** is set to a non-transparent color, **backgroundBlurStyle** must be set to  
+1. When **backgroundColor** is set to a non-transparent color, **backgroundBlurStyle** must be set to 
 **BlurStyle.NONE**; otherwise, the color display may not meet the expected effect.
-2. In 26.0.0 and later versions, the **backgroundColor** parameter does not take effect after  
+2. In 26.0.0 and later versions, the **backgroundColor** parameter does not take effect after 
 **systemMaterial** is set.
 
 **Type:** [ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)
@@ -297,7 +297,7 @@ enableCascade?: boolean
 
 Whether the AM/PM indicator automatically switches based on the hour value. Only takes effect when **useMilitaryTime** is set to **false**.
 
-- **true**: The AM/PM indicator automatically switches based on the hour value.  
+- **true**: The AM/PM indicator automatically switches based on the hour value. 
 - **false**: The AM/PM indicator remains static regardless of hour changes.
 
 Default value: **false**.
@@ -324,7 +324,7 @@ enableHapticFeedback?: boolean
 
 Whether to enable haptic feedback.
 
-- **true**: Enable haptic feedback.  
+- **true**: Enable haptic feedback. 
 - **false**: Disable haptic feedback.
 
 Default value: **true**.
@@ -332,7 +332,7 @@ Default value: **true**.
 **NOTE:** 
 
 1. Whether this parameter takes effect after being set to **true** depends on hardware support.
-2. To enable haptic feedback, you must declare the following permission under **requestPermissions** in  
+2. To enable haptic feedback, you must declare the following permission under **requestPermissions** in 
 **module** in **src/main/module.json5** of the project.
 
 "requestPermissions": [{"name": "ohos.permission.VIBRATE"}]
@@ -359,7 +359,7 @@ enableHoverMode?: boolean
 
 Whether to enable the hover mode. The hover state refers to the interaction mode when a device such as a foldable device is in the hover and folded state, not the mouse hover state.
 
-- **true**: Respond when the device is in semi-folded mode.  
+- **true**: Respond when the device is in semi-folded mode. 
 - **false**: Do not respond when the device is in semi-folded mode.
 
 Default value: **false**.
@@ -458,6 +458,12 @@ Callback invoked when the OK button in the dialog box is clicked. The callback p
 
 **Type:** (value: TimePickerResult) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| value | [TimePickerResult](arkts-arkui-timepicker-comp-timepickerresult-i.md) | Yes |  |
+
 **Since:** 8
 
 **Model restriction:** This API can be used in both the stage model and FA model.
@@ -498,6 +504,12 @@ Triggered when the text picker in the dialog box snaps to the selected item. The
 
 **Type:** (value: TimePickerResult) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| value | [TimePickerResult](arkts-arkui-timepicker-comp-timepickerresult-i.md) | Yes |  |
+
 **Since:** 8
 
 **Model restriction:** This API can be used in both the stage model and FA model.
@@ -524,7 +536,7 @@ Event callback after the dialog box appears.
 > onDidDisappear.
 2. You can set the callback event for changing the dialog box display effect in **onDidAppear**. The settings
 take effect next time the dialog box appears.
-3. If the user closes the dialog box immediately after it appears, **onWillDisappear** is invoked before  
+3. If the user closes the dialog box immediately after it appears, **onWillDisappear** is invoked before 
 **onDidAppear**.
 4. If the dialog box is closed before its entrance animation is finished, this callback is not invoked.
 
@@ -634,7 +646,7 @@ Event callback when the dialog box is about to disappear.
 
 > onWillDisappear
 > onDidDisappear.
-2. If the user closes the dialog box immediately after it appears, **onWillDisappear** is invoked before  
+2. If the user closes the dialog box immediately after it appears, **onWillDisappear** is invoked before 
 **onDidAppear**.
 
 **Type:** () =&gt; void
@@ -721,8 +733,8 @@ System material of the dialog box.
 
 **NOTE:** 
 
-- Default value: [ImmersiveMaterial](../arkts-apis/arkts-arkui-uimaterial-immersivematerial-c.md)  
-object whose **style** in [ImmersiveOptions](../arkts-apis/arkts-arkui-uimaterial-immersiveoptions-i.md) is **ImmersiveStyle.ULTRA_THICK** If this parameter is set to **undefined**, the default value is used.  
+- Default value: [ImmersiveMaterial](../arkts-apis/arkts-arkui-uimaterial-immersivematerial-c.md) 
+object whose **style** in [ImmersiveOptions](../arkts-apis/arkts-arkui-uimaterial-immersiveoptions-i.md) is **ImmersiveStyle.ULTRA_THICK** If this parameter is set to **undefined**, the default value is used. 
 - Different materials produce distinct effects. This API impacts the following attributes:[backgroundColor](arkts-arkui-common-comp-commonmethod-c.md#backgroundcolor-1), [backgroundBlurStyle](arkts-arkui-common-comp-commonmethod-c.md#backgroundblurstyle-1), [backgroundEffect](arkts-arkui-common-comp-commonmethod-c.md#backgroundeffect-1), [borderColor](arkts-arkui-common-comp-commonmethod-c.md#bordercolor), [borderWidth](arkts-arkui-common-comp-commonmethod-c.md#borderwidth), and [shadow](arkts-arkui-common-comp-commonmethod-c.md#shadow-1). When the system material is set, the aforementioned attributes do not take effect.
 
 **Type:** [SystemUiMaterial](arkts-arkui-common-comp-systemuimaterial-t.md)
@@ -781,12 +793,12 @@ useMilitaryTime?: boolean
 
 Whether to display the time in 24-hour format or 12-hour format.
 
-- **true**: 24-hour format.  
+- **true**: 24-hour format. 
 - **false**: 12-hour format.
 
 Default value: **false**.
 
-**Note:**  The enableCascade parameter takes effect only when this parameter is set to false.
+**Note:** The enableCascade parameter takes effect only when this parameter is set to false.
 
 **Type:** boolean
 

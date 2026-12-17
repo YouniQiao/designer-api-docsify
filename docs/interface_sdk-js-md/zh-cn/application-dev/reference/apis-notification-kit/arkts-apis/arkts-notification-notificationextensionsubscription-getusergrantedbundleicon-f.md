@@ -16,7 +16,7 @@ function getUserGrantedBundleIcon(bundleName: string): Promise<image.PixelMap>
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.SUBSCRIBE_NOTIFICATION
+**需要权限：** [ohos.permission.SUBSCRIBE_NOTIFICATION](../../../security/AccessToken/restricted-permissions.md#ohospermissionsubscribe_notification)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

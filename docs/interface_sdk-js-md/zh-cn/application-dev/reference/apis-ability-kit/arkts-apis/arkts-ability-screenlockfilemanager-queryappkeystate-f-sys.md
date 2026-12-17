@@ -16,7 +16,7 @@ function queryAppKeyState(dataType: DataType): KeyStatus
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.ACCESS_SCREEN_LOCK_MEDIA_DATA or ohos.permission.ACCESS_SCREEN_LOCK_ALL_DATA
+**需要权限：** [ohos.permission.ACCESS_SCREEN_LOCK_MEDIA_DATA](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_screen_lock_media_data) or [ohos.permission.ACCESS_SCREEN_LOCK_ALL_DATA](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_screen_lock_all_data)
 
 <!--Device-screenLockFileManager-function queryAppKeyState(dataType: DataType): KeyStatus--><!--Device-screenLockFileManager-function queryAppKeyState(dataType: DataType): KeyStatus-End-->
 

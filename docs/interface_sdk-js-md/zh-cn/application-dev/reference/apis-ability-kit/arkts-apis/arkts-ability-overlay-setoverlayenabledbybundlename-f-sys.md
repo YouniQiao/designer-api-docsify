@@ -18,7 +18,7 @@ function setOverlayEnabledByBundleName(bundleName:string, moduleName:string, isE
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CHANGE_OVERLAY_ENABLED_STATE
+**需要权限：** [ohos.permission.CHANGE_OVERLAY_ENABLED_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionchange_overlay_enabled_state)
 
 <!--Device-overlay-function setOverlayEnabledByBundleName(bundleName:string, moduleName:string, isEnabled: boolean, callback: AsyncCallback<void>): void--><!--Device-overlay-function setOverlayEnabledByBundleName(bundleName:string, moduleName:string, isEnabled: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -89,7 +89,7 @@ function setOverlayEnabledByBundleName(bundleName:string, moduleName:string, isE
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CHANGE_OVERLAY_ENABLED_STATE
+**需要权限：** [ohos.permission.CHANGE_OVERLAY_ENABLED_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionchange_overlay_enabled_state)
 
 <!--Device-overlay-function setOverlayEnabledByBundleName(bundleName:string, moduleName:string, isEnabled: boolean): Promise<void>--><!--Device-overlay-function setOverlayEnabledByBundleName(bundleName:string, moduleName:string, isEnabled: boolean): Promise<void>-End-->
 

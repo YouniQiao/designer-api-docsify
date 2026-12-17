@@ -16,7 +16,7 @@ Cancels the auto-startup setting for an application component. This API uses an 
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.MANAGE_APP_BOOT
+**Required permissions:** ohos.permission.MANAGE_APP_BOOT(only available for system applications)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -55,7 +55,7 @@ Cancels the auto-startup setting for an application component. This API uses a p
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.MANAGE_APP_BOOT
+**Required permissions:** ohos.permission.MANAGE_APP_BOOT(only available for system applications)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -14,9 +14,9 @@ function writeSync(portId: number, buffer: Uint8Array, timeout?: number): number
 
 Writes data to the serial port device synchronously. Before calling this API, call [open](arkts-basicservices-serialmanager-open-f.md) to open the serial port device first. The length of data written each time cannot exceed 4 KB. Otherwise, data loss may occur. You are advised to write long data in multiple packets. This API is applicable to scenarios where data needs to be written in blocking mode, important commands need to be sent, or the write sequence must be strictly followed.
 
-**Prerequisites**  
-- You have called getPortList to obtain the port number.  
-- You have called requestSerialRight to request the access permission.  
+**Prerequisites** 
+- You have called getPortList to obtain the port number. 
+- You have called requestSerialRight to request the access permission. 
 - You have called open to open the serial port.
 
 **Since:** 19

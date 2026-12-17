@@ -1,5 +1,11 @@
 # @ohos.atomicservice.HalfScreenLaunchComponent(Defines the halfScreen launch component)
 
+## 导入模块
+
+```TypeScript
+import { HalfScreenLaunchComponent } from '@kit.ArkUI';
+```
+
 ## 子组件
 
 无。
@@ -7,12 +13,6 @@
 ## 属性
 
 不支持[通用属性](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md)。
-
-## 导入模块
-
-```TypeScript
-import { HalfScreenLaunchComponent } from '@kit.ArkUI';
-```
 
 ## 汇总
 

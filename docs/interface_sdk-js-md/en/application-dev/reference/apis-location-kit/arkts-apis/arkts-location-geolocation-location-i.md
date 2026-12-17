@@ -12,7 +12,7 @@ Provides information about geographic locations
 
 **Substitutes:** [Location](arkts-location-geolocationmanager-location-i.md)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-export interface Location--><!--Device-geolocation-export interface Location-End-->
 
@@ -40,7 +40,7 @@ Indicates location accuracy, in meters.
 
 **Substitutes:** [accuracy](arkts-location-geolocationmanager-location-i.md#accuracy)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-Location-accuracy: number--><!--Device-Location-accuracy: number-End-->
 
@@ -62,7 +62,7 @@ Indicates additional information.
 
 **Substitutes:** [additions](arkts-location-geolocationmanager-location-i.md#additions)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-Location-additions?: Array<string>--><!--Device-Location-additions?: Array<string>-End-->
 
@@ -84,7 +84,7 @@ Indicates the amount of additional descriptive information.
 
 **Substitutes:** [additionSize](arkts-location-geolocationmanager-location-i.md#additionsize)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-Location-additionSize?: number--><!--Device-Location-additionSize?: number-End-->
 
@@ -106,7 +106,7 @@ Indicates location altitude, in meters.
 
 **Substitutes:** [altitude](arkts-location-geolocationmanager-location-i.md#altitude)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-Location-altitude: number--><!--Device-Location-altitude: number-End-->
 
@@ -128,7 +128,7 @@ Indicates direction information.
 
 **Substitutes:** [direction](arkts-location-geolocationmanager-location-i.md#direction)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-Location-direction: number--><!--Device-Location-direction: number-End-->
 
@@ -150,7 +150,7 @@ Indicates latitude information. A positive value indicates north latitude, and a
 
 **Substitutes:** [latitude](arkts-location-geolocationmanager-location-i.md#latitude)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-Location-latitude: number--><!--Device-Location-latitude: number-End-->
 
@@ -172,7 +172,7 @@ Indicates Longitude information. A positive value indicates east longitude , and
 
 **Substitutes:** [longitude](arkts-location-geolocationmanager-location-i.md#longitude)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-Location-longitude: number--><!--Device-Location-longitude: number-End-->
 
@@ -194,7 +194,7 @@ Indicates speed, in m/s.
 
 **Substitutes:** [speed](arkts-location-geolocationmanager-location-i.md#speed)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-Location-speed: number--><!--Device-Location-speed: number-End-->
 
@@ -216,7 +216,7 @@ Indicates location timestamp since boot.
 
 **Substitutes:** [timeSinceBoot](arkts-location-geolocationmanager-location-i.md#timesinceboot)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-Location-timeSinceBoot: number--><!--Device-Location-timeSinceBoot: number-End-->
 
@@ -238,7 +238,7 @@ Indicates location timestamp in the UTC format.
 
 **Substitutes:** [timeStamp](arkts-location-geolocationmanager-location-i.md#timestamp)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-Location-timeStamp: number--><!--Device-Location-timeStamp: number-End-->
 

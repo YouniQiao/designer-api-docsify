@@ -38,7 +38,7 @@ absorbAlbum(album: Album): void
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -73,12 +73,12 @@ static createAlbumRequest(context: Context, name: string): MediaAlbumChangeReque
 
 相册名的参数规格为：
 
-- 相册名字符串长度为1~255。  
+- 相册名字符串长度为1~255。 
 - 不允许出现的非法英文字符，包括：
 
 . .. \ / : * ? " ' ` &lt; &gt; | { } [ ]
 
-- 英文字符大小写不敏感。  
+- 英文字符大小写不敏感。 
 - 相册名不允许重名。
 
 **起始版本：** 11
@@ -141,7 +141,7 @@ static deleteAlbums(context: Context, albums: Array<Album>): Promise<void>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-MediaAlbumChangeRequest-static deleteAlbums(context: Context, albums: Array<Album>): Promise<void>--><!--Device-MediaAlbumChangeRequest-static deleteAlbums(context: Context, albums: Array<Album>): Promise<void>-End-->
 
@@ -209,7 +209,7 @@ static deleteAlbumsWithUri(context: Context, albumUris: Array<string>): Promise<
 
 **起始版本：** 19
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-MediaAlbumChangeRequest-static deleteAlbumsWithUri(context: Context, albumUris: Array<string>): Promise<void>--><!--Device-MediaAlbumChangeRequest-static deleteAlbumsWithUri(context: Context, albumUris: Array<string>): Promise<void>-End-->
 
@@ -666,8 +666,8 @@ operateAttribute(operation: AlbumOperation): void
 **起始版本：** 26.0.0
 
 **需要权限：** 
-- API版本26：ohos.permission.ACCESS_MEDIALIB_THUMB_DB
-- API版本26+：ohos.permission.ACCESS_MEDIALIB_THUMB_DB or ohos.permission.WRITE_IMAGEVIDEO
+- API版本26：[ohos.permission.ACCESS_MEDIALIB_THUMB_DB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_medialib_thumb_db)
+- API版本26+：[ohos.permission.ACCESS_MEDIALIB_THUMB_DB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_medialib_thumb_db) or [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1261,7 +1261,7 @@ static setUploadStatus(context: Context, albums: Album[], allowUpload: boolean):
 
 **起始版本：** 22
 
-**需要权限：** ohos.permission.WRITE_IMAGEVIDEO
+**需要权限：** [ohos.permission.WRITE_IMAGEVIDEO](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_imagevideo)
 
 <!--Device-MediaAlbumChangeRequest-static setUploadStatus(context: Context, albums: Album[], allowUpload: boolean): Promise<void>--><!--Device-MediaAlbumChangeRequest-static setUploadStatus(context: Context, albums: Album[], allowUpload: boolean): Promise<void>-End-->
 

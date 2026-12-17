@@ -16,7 +16,7 @@ function createAuthProvider(callback: AuthProviderCallback, serviceId: string): 
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.AUTH_SERVICE_ACCESS
+**需要权限：** [ohos.permission.AUTH_SERVICE_ACCESS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionauth_service_access)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

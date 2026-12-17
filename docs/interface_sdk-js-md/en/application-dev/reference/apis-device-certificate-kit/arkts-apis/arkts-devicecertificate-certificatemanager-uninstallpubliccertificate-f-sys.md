@@ -16,7 +16,7 @@ Uninstalls the public credential of the user. This API is called only by the cer
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_CERT_MANAGER and ohos.permission.ACCESS_CERT_MANAGER_INTERNAL
+**Required permissions:** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager) and [ohos.permission.ACCESS_CERT_MANAGER_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_cert_manager_internal)
 
 **Model restriction:** This API can be used only in the stage model.
 

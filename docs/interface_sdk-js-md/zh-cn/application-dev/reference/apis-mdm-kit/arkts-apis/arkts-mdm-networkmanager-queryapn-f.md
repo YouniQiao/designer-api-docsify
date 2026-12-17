@@ -16,7 +16,7 @@ function queryApn(admin: Want, apnInfo: Record<string, string>): Array<string>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_APN
+**需要权限：** [ohos.permission.ENTERPRISE_MANAGE_APN](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_apn)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -82,7 +82,7 @@ function queryApn(admin: Want, apnId: string): Record<string, string>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_APN
+**需要权限：** [ohos.permission.ENTERPRISE_MANAGE_APN](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_apn)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

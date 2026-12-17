@@ -16,7 +16,7 @@ Adds a printer to the system. This API uses a promise to return the result. This
 
 **Since:** 24
 
-**Required permissions:** ohos.permission.MANAGE_PRINT_JOB or ohos.permission.PRINTER_DRIVER
+**Required permissions:** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job) or [ohos.permission.PRINTER_DRIVER](../../../security/AccessToken/restricted-permissions.md#ohospermissionprinter_driver)
 
 **Model restriction:** This API can be used only in the stage model.
 

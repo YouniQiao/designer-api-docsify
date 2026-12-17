@@ -2,7 +2,7 @@
 
 The **CheckboxGroup** component is used control the select-all or deselect-all state of check boxes. It is suitable for scenarios where the selection states of multiple **Checkbox** components need to be managed in batches, such as batch selection of list items and select-all in forms, simplifying user operations and improving the interaction experience.
 
-> **NOTE:** 
+> **NOTE:**
 
 ## Child Components
 

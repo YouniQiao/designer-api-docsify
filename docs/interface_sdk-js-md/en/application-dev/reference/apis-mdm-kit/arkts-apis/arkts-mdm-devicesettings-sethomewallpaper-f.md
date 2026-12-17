@@ -16,7 +16,7 @@ Sets the home screen wallpaper. This API uses a promise to return the result.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ENTERPRISE_SET_WALLPAPER
+**Required permissions:** [ohos.permission.ENTERPRISE_SET_WALLPAPER](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_set_wallpaper)
 
 **Model restriction:** This API can be used only in the stage model.
 

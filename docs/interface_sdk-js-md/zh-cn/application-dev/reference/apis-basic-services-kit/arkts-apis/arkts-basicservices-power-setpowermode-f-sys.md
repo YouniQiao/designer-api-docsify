@@ -16,7 +16,7 @@ function setPowerMode(mode: DevicePowerMode, callback: AsyncCallback<void>): voi
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.POWER_OPTIMIZATION
+**需要权限：** [ohos.permission.POWER_OPTIMIZATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpower_optimization)
 
 <!--Device-power-function setPowerMode(mode: DevicePowerMode, callback: AsyncCallback<void>): void--><!--Device-power-function setPowerMode(mode: DevicePowerMode, callback: AsyncCallback<void>): void-End-->
 
@@ -67,7 +67,7 @@ function setPowerMode(mode: DevicePowerMode): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.POWER_OPTIMIZATION
+**需要权限：** [ohos.permission.POWER_OPTIMIZATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpower_optimization)
 
 <!--Device-power-function setPowerMode(mode: DevicePowerMode): Promise<void>--><!--Device-power-function setPowerMode(mode: DevicePowerMode): Promise<void>-End-->
 
@@ -123,7 +123,7 @@ function setPowerMode(mode: DevicePowerMode, subMode?: DevicePowerSubMode): Prom
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.POWER_OPTIMIZATION
+**需要权限：** [ohos.permission.POWER_OPTIMIZATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpower_optimization)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

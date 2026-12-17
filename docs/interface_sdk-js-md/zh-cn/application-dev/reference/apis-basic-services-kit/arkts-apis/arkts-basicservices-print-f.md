@@ -20,7 +20,7 @@ function print(files: Array<string>, callback: AsyncCallback<PrintTask>): void
 
 **替代接口：** [print](#print-3)(files: Array&lt;string&gt;, context: Context, callback: AsyncCallback&lt;PrintTask&gt;)
 
-**需要权限：** ohos.permission.PRINT
+**需要权限：** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-print-function print(files: Array<string>, callback: AsyncCallback<PrintTask>): void--><!--Device-print-function print(files: Array<string>, callback: AsyncCallback<PrintTask>): void-End-->
 
@@ -76,7 +76,7 @@ function print(files: Array<string>): Promise<PrintTask>
 
 **替代接口：** [print](#print-4)(files: Array&lt;string&gt;, context: Context)
 
-**需要权限：** ohos.permission.PRINT
+**需要权限：** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-print-function print(files: Array<string>): Promise<PrintTask>--><!--Device-print-function print(files: Array<string>): Promise<PrintTask>-End-->
 
@@ -131,7 +131,7 @@ function print(files: Array<string>, context: Context, callback: AsyncCallback<P
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.PRINT
+**需要权限：** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-print-function print(files: Array<string>, context: Context, callback: AsyncCallback<PrintTask>): void--><!--Device-print-function print(files: Array<string>, context: Context, callback: AsyncCallback<PrintTask>): void-End-->
 
@@ -200,7 +200,7 @@ function print(files: Array<string>, context: Context): Promise<PrintTask>
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.PRINT
+**需要权限：** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-print-function print(files: Array<string>, context: Context): Promise<PrintTask>--><!--Device-print-function print(files: Array<string>, context: Context): Promise<PrintTask>-End-->
 
@@ -273,7 +273,7 @@ function print(jobName: string, printAdapter: PrintDocumentAdapter, printAttribu
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.PRINT
+**需要权限：** [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-print-function print(jobName: string, printAdapter: PrintDocumentAdapter, printAttributes: PrintAttributes,    context: Context): Promise<PrintTask>--><!--Device-print-function print(jobName: string, printAdapter: PrintDocumentAdapter, printAttributes: PrintAttributes,    context: Context): Promise<PrintTask>-End-->
 

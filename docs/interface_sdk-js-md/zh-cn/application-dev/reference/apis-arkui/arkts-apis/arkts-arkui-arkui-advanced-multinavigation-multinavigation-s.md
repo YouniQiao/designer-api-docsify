@@ -23,15 +23,15 @@ MultiNavigation是一个支持分栏导航的组件，提供多层页面栈管�
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
-## 子组件
-
-不可以包含子组件。
-
 ## 导入模块
 
 ```TypeScript
 import { SplitPolicy, MultiNavigation, MultiNavPathStack } from '@kit.ArkUI';
 ```
+
+## 子组件
+
+不可以包含子组件。
 
 ## multiStack
 

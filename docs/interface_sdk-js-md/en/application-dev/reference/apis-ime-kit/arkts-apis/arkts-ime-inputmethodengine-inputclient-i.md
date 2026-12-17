@@ -292,7 +292,7 @@ inputClient.deleteForwardSync(length);
 finishTextPreview(): Promise<void>
 ```
 
-Finishes the text preview. This API uses a promise to return the result. <br> <br>  
+Finishes the text preview. This API uses a promise to return the result. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > If there is preview text in the current text box, calling this API will display the preview text on the screen.
@@ -334,7 +334,7 @@ inputClient.finishTextPreview().then(() => {
 finishTextPreviewSync(): void
 ```
 
-Finishes the text preview. <br> <br>  
+Finishes the text preview. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > If there is preview text in the current text box, calling this API will display the preview text on the screen.
@@ -530,7 +530,7 @@ console.info(`Succeeded in getting backward, text: ${text}`);
 getCallingWindowInfo(): Promise<WindowInfo>
 ```
 
-Obtains information about the application window, in which the input box that starts an input method is located. This API uses a promise to return the result. <br> <br>  
+Obtains information about the application window, in which the input box that starts an input method is located. This API uses a promise to return the result. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > This API applies only to the input method applications that use [Panel](arkts-ime-inputmethodengine-panel-i.md) as the <br>
@@ -822,7 +822,7 @@ console.info(`Succeeded in getting forward, text: ${text}`);
 getLeftRichText(length: number): Promise<InputMethodRichText>
 ```
 
-Obtains the rich text of the specified length before the cursor. This API uses a promise to return the result. <br> <br>  
+Obtains the rich text of the specified length before the cursor. This API uses a promise to return the result. <br> <br> 
 > **NOTE:** <br> <br>
 > If the edit box currently bound to the input method application is an ArkUI rich text component, the rich text content is returned. If the bound component is not an ArkUI rich text component, this API is bridged to the plain text implementation. <br> <br>
 > The maximum total size of the richtext that can be obtained is 128KB. Exceeding this limit causes the request to fail.
@@ -859,7 +859,7 @@ Obtains the rich text of the specified length before the cursor. This API uses a
 getLeftRichTextSync(length: number): InputMethodRichText
 ```
 
-Obtains the rich text of the specified length before the cursor. <br> <br>  
+Obtains the rich text of the specified length before the cursor. <br> <br> 
 > **NOTE:** <br> <br>
 > If the edit box currently bound to the input method application is an ArkUI rich text component, the rich text content is returned. If the bound component is not an ArkUI rich text component, this API is bridged to the plain text implementation. <br> <br>
 > The maximum total size of the richtext that can be obtained is 128KB. Exceeding this limit causes the request to fail.
@@ -896,7 +896,7 @@ Obtains the rich text of the specified length before the cursor. <br> <br>
 getRightRichText(length: number): Promise<InputMethodRichText>
 ```
 
-Obtains the rich text of the specified length after the cursor. This API uses a promise to return the result. <br> <br>  
+Obtains the rich text of the specified length after the cursor. This API uses a promise to return the result. <br> <br> 
 > **NOTE:** <br> <br>
 > If the edit box currently bound to the input method application is an ArkUI rich text component, the rich text content is returned. If the bound component is not an ArkUI rich text component, this API is bridged to the plain text implementation. <br> <br>
 > The maximum total size of the richtext that can be obtained is 128KB. Exceeding this limit causes the request to fail.
@@ -933,7 +933,7 @@ Obtains the rich text of the specified length after the cursor. This API uses a 
 getRightRichTextSync(length: number): InputMethodRichText
 ```
 
-Obtains the rich text of the specified length after the cursor. <br> <br>  
+Obtains the rich text of the specified length after the cursor. <br> <br> 
 > **NOTE:** <br> <br>
 > If the edit box currently bound to the input method application is an ArkUI rich text component, the rich text content is returned. If the bound component is not an ArkUI rich text component, this API is bridged to the plain text implementation. <br> <br>
 > The maximum total size of the richtext that can be obtained is 128KB. Exceeding this limit causes the request to fail.
@@ -1412,7 +1412,7 @@ console.info(`attachOptionsDidChange unsubscribed from attachOptionsDidChange`);
 recvMessage(msgHandler?: MessageHandler): void
 ```
 
-Registers or unregisters MessageHandler. <br> <br>  
+Registers or unregisters MessageHandler. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > The [MessageHandler](arkts-ime-inputmethodengine-messagehandler-i.md) object is globally unique. After multiple <br>
@@ -1713,7 +1713,7 @@ inputClient.selectByRangeSync(range);
 sendExtendAction(action: ExtendAction, callback: AsyncCallback<void>): void
 ```
 
-Sends an extended edit action. This API uses an asynchronous callback to return the result. <br> <br>  
+Sends an extended edit action. This API uses an asynchronous callback to return the result. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > The input method applications call this API to send extended edit actions to the edit box. The edit box listens <br>
@@ -1767,7 +1767,7 @@ inputClient.sendExtendAction(inputMethodEngine.ExtendAction.COPY, (err: Business
 sendExtendAction(action: ExtendAction): Promise<void>
 ```
 
-Sends an extended edit action. This API uses a promise to return the result. <br> <br>  
+Sends an extended edit action. This API uses a promise to return the result. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > The input method applications call this API to send extended edit actions to the edit box. The edit box listens <br>
@@ -1922,7 +1922,7 @@ inputClient.sendKeyFunction(action).then((result: boolean) => {
 sendMessage(msgId: string, msgParam?: ArrayBuffer): Promise<void>
 ```
 
-Send custom communication to the edit box application bound to the current input method application. Use Promise asynchronous callbacks. <br> <br>  
+Send custom communication to the edit box application bound to the current input method application. Use Promise asynchronous callbacks. <br> <br> 
 > **Note:** <br>
 > <br>
 > This interface can be invoked only when the edit box is bound to the input method and the input method is in full experience mode. <br>
@@ -1956,7 +1956,7 @@ is also used when an operation is canceled if there is no dedicated error code f
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:                 1. Incorrect parameter types. 2. Incorrect parameter length. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. Incorrect parameter types. 2. Incorrect parameter length. |
 | [12800003](../errorcode-inputmethod-framework.md#12800003-input-method-client-error) | input method client error. Possible causes: 1.the edit box is not focused. 2.no edit box is bound to current input method application. 3.ipc failed due to the large amount of data transferred or other reasons. |
 | [12800008](../errorcode-inputmethod-framework.md#12800008-input-method-manager-service-error) | input method manager service error. Possible cause: a system error, such as null pointer, IPC exception. |
 | [12800009](../errorcode-inputmethod-framework.md#12800009-input-method-client-detached) | input method client detached. |
@@ -1984,7 +1984,7 @@ inputClient.sendMessage(msgId, msgParam).then(() => {
 sendPrivateCommand(commandData: Record<string, CommandDataType>): Promise<void>
 ```
 
-Sends private data to the system component that needs to communicate with the input method application. This API uses a promise to return the result. <br> <br>  
+Sends private data to the system component that needs to communicate with the input method application. This API uses a promise to return the result. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > - The private data channel allows communication between the system preset input method application and specific <br>system components (such as a text box or a home screen application). It is usually used to implement custom <br>input on a specific device. <br><br>

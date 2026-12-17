@@ -4,7 +4,6 @@
 export interface CheckPackageHasInstalledOptions
 ```
 
-
 > **说明：** 
 > 
 > 从API version 3开始支持，从API version 9开始废弃。
@@ -71,6 +70,13 @@ fail?: (data: any, code: number) => void
 
 **类型：** (data: any, code: number) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | any | 是 |  |
+| code | number | 是 |  |
+
 **起始版本：** 3
 
 **废弃版本：** 9
@@ -88,6 +94,12 @@ success?: (data: CheckPackageHasInstalledResponse) => void
 接口调用成功的回调函数。
 
 **类型：** (data: CheckPackageHasInstalledResponse) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [CheckPackageHasInstalledResponse](arkts-ability-system-package-checkpackagehasinstalledresponse-i.md) | 是 |  |
 
 **起始版本：** 3
 

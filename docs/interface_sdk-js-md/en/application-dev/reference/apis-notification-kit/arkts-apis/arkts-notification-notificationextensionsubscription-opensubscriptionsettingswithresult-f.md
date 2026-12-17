@@ -16,7 +16,7 @@ Opens the settings screen of notification extension subscription in a semi-modal
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.SUBSCRIBE_NOTIFICATION
+**Required permissions:** [ohos.permission.SUBSCRIBE_NOTIFICATION](../../../security/AccessToken/restricted-permissions.md#ohospermissionsubscribe_notification)
 
 **Model restriction:** This API can be used only in the stage model.
 

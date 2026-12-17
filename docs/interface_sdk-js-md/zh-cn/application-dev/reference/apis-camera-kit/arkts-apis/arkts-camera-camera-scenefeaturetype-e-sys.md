@@ -6,29 +6,11 @@ enum SceneFeatureType
 
 枚举，场景特性。
 
-**起始版本：** 12
+**起始版本：** 26.1.0
 
 <!--Device-camera-enum SceneFeatureType--><!--Device-camera-enum SceneFeatureType-End-->
 
 **系统能力：** SystemCapability.Multimedia.Camera.Core
-
-**系统接口：** 此接口为系统接口。
-
-## LOW_LIGHT_BOOST
-
-```TypeScript
-LOW_LIGHT_BOOST = 2
-```
-
-长曝光拍摄场景。
-
-**起始版本：** 13
-
-<!--Device-SceneFeatureType-LOW_LIGHT_BOOST = 2--><!--Device-SceneFeatureType-LOW_LIGHT_BOOST = 2-End-->
-
-**系统能力：** SystemCapability.Multimedia.Camera.Core
-
-**系统接口：** 此接口为系统接口。
 
 ## MOON_CAPTURE_BOOST
 

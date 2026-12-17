@@ -6,9 +6,9 @@ export enum DevicePowerSubMode
 
 Enumerates power sub-modes.
 
-The enum value is composed of the power mode value and a sequence number:  
-- Prefix: the power mode value that this sub-mode belongs to. For example,  
-603 in 603001 indicates this sub-mode belongs to [MODE_EXTREME_POWER_SAVE](arkts-basicservices-power-devicepowermode-e.md).  
+The enum value is composed of the power mode value and a sequence number: 
+- Prefix: the power mode value that this sub-mode belongs to. For example, 
+603 in 603001 indicates this sub-mode belongs to [MODE_EXTREME_POWER_SAVE](arkts-basicservices-power-devicepowermode-e.md). 
 - Suffix: the sequence number within the power mode, starting from 001.
 
 SUB_MODE_INVALID (-1) does not follow this rule and indicates that the current power mode does not support sub-mode.

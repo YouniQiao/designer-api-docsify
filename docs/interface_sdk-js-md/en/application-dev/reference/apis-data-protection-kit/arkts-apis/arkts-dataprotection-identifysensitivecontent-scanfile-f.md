@@ -16,7 +16,7 @@ Identifies sensitive content in a specified file based on the configured policy 
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.ENTERPRISE_DATA_IDENTIFY_FILE
+**Required permissions:** [ohos.permission.ENTERPRISE_DATA_IDENTIFY_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_data_identify_file)
 
 <!--Device-identifySensitiveContent-function scanFile(filePath: string, identifyPolicies: Array<Policy>): Promise<Array<MatchResult>>--><!--Device-identifySensitiveContent-function scanFile(filePath: string, identifyPolicies: Array<Policy>): Promise<Array<MatchResult>>-End-->
 
@@ -41,9 +41,9 @@ Identifies sensitive content in a specified file based on the configured policy 
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: The device type does not support the capability. |
-| [19110001](../errorcode-dlp.md#19110001-invalid-parameter) | Parameter error. Possible causes:         1. Incorrect policy format.         2. Invalid parameter range. |
+| [19110001](../errorcode-dlp.md#19110001-invalid-parameter) | Parameter error. Possible causes:  1. Incorrect policy format.  2. Invalid parameter range. |
 | [19110002](../errorcode-dlp.md#19110002-file-sensitive-content-identification-timed-out) | Sensitive file content identification timed out. |
-| [19110003](../errorcode-dlp.md#19110003-file-not-supported) | The file is not supported. Possible causes:         1. The file path does not exist.         2. The file type is not supported.         3. The file permission is not supported. |
+| [19110003](../errorcode-dlp.md#19110003-file-not-supported) | The file is not supported. Possible causes:  1. The file path does not exist.  2. The file type is not supported.  3. The file permission is not supported. |
 | [19110004](../errorcode-dlp.md#19110004-system-function-abnormal) | A system error has occurred. |
 
 **Examples**

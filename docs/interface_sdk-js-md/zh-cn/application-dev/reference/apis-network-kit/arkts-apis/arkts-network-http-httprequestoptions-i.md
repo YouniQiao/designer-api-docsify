@@ -42,8 +42,8 @@ body?: string | Object | ArrayBuffer
 
 HTTP请求体内容。设置该字段后，框架会优先将该字段作为请求体发送。
 
-- 支持string、Object、ArrayBuffer三种类型：string按原值发送，Object会序列化后发送，ArrayBuffer按二进制发送。  
-- 当body与extraData同时配置时，body优先，extraData会被忽略。  
+- 支持string、Object、ArrayBuffer三种类型：string按原值发送，Object会序列化后发送，ArrayBuffer按二进制发送。 
+- 当body与extraData同时配置时，body优先，extraData会被忽略。 
 - 可与任意请求方法搭配使用，用于显式指定请求体。
 
 **类型：** string &#124; Object &#124; ArrayBuffer
@@ -172,8 +172,8 @@ customMethod?: string
 
 支持自定义请求方法，例如实现WebDAV扩展协议，当与method同时配置时，customMethod优先级更高。
 
-- 默认值为空字符串，最大长度128个字符，超出则不生效。  
-- 当customMethod符合WebDAV扩展协议请求方式，但服务器不支持时，本次请求的服务器响应码通常为405或501（实际结果与服务器具体行为有关）。  
+- 默认值为空字符串，最大长度128个字符，超出则不生效。 
+- 当customMethod符合WebDAV扩展协议请求方式，但服务器不支持时，本次请求的服务器响应码通常为405或501（实际结果与服务器具体行为有关）。 
 - 当customMethod不符合WebDAV扩展协议请求方式时，本次请求的服务器响应码通常为400或405（实际结果与服务器具体行为有关）。
 
 **类型：** string
@@ -210,7 +210,7 @@ dnsServers?: Array<string>
 
 设置指定的DNS服务器进行DNS解析。
 
-- 最多可以设置3个DNS解析服务器。如果有3个以上，只取前3个。  
+- 最多可以设置3个DNS解析服务器。如果有3个以上，只取前3个。 
 - 服务器必须是IPV4或者IPV6地址。
 
 **类型：** Array&lt;string&gt;
@@ -331,11 +331,11 @@ followRedirectPostToGet?: boolean
 
 自动跟随301、302或303重定向时，是否将POST请求转换为GET请求。该参数仅对POST请求生效。默认值：false。
 
-- true：转换为GET请求并丢弃请求体。使用拦截器时，还会移除Content-Type和Content-Length请求头。  
-- false：不转换请求方法，并保留请求体。  
-- 收到307、308或其他3xx响应时，将保留原请求方法和请求体，不受该参数影响。  
-- 该参数依据method字段判断请求是否为POST请求。使用customMethod字段自定义POST请求时，需同时将method字段设置为POST。  
-- 该参数仅在自动跟随重定向时生效。  
+- true：转换为GET请求并丢弃请求体。使用拦截器时，还会移除Content-Type和Content-Length请求头。 
+- false：不转换请求方法，并保留请求体。 
+- 收到307、308或其他3xx响应时，将保留原请求方法和请求体，不受该参数影响。 
+- 该参数依据method字段判断请求是否为POST请求。使用customMethod字段自定义POST请求时，需同时将method字段设置为POST。 
+- 该参数仅在自动跟随重定向时生效。 
 - 当maxRedirects设置为0（关闭自动重定向），或重定向次数达到上限时，在接收到所有3xx响应时，不会转换请求方法，并返回错误码2300047。
 
 **类型：** boolean
@@ -458,7 +458,7 @@ maxRedirects?: number
 
 支持针对HttpRequest指定最大跳转次数。
 
-- 默认值为30次。  
+- 默认值为30次。 
 - 取值范围是：[0，2147483647]，设置0即为关闭重定向，当服务器的重定向次数超过设置的最大重定向次数时会返回错误码2300047。超出此范围该配置不生效，配置默认值30。
 
 **类型：** number
@@ -545,8 +545,8 @@ queryParams?: string | QueryParamObject
 
 附加到URL中的请求参数。
 
-- 支持string和QueryParamObject两种形式：string会按原样拼接到URL（不重复编码）；QueryParamObject会由系统自动编码并序列化。  
-- 使用string时不需要携带前导`?`，多个参数用`&`分隔。  
+- 支持string和QueryParamObject两种形式：string会按原样拼接到URL（不重复编码）；QueryParamObject会由系统自动编码并序列化。 
+- 使用string时不需要携带前导`?`，多个参数用`&`分隔。 
 - 当queryParams与extraData同时配置时，queryParams优先，extraData中的URL参数补充逻辑会被忽略。
 
 **类型：** string &#124; [QueryParamObject](arkts-network-http-queryparamobject-t.md)
@@ -605,7 +605,7 @@ resumeFrom?: number
 
 用于设置下载起始位置，该参数只能用于GET方法，不能用于其他。HTTP标准（RFC 7233第3.1节）允许服务器忽略范围请求。
 
-- 使用HTTP PUT时，不能使用该选项，因为该选项可能与其他选项冲突。  
+- 使用HTTP PUT时，不能使用该选项，因为该选项可能与其他选项冲突。 
 - 取值范围是：[1，4294967296（4GB）]，超出范围则不生效。
 
 **类型：** number
@@ -624,7 +624,7 @@ resumeTo?: number
 
 用于设置下载结束位置，该参数只能用于GET方法，不能用于其他。HTTP标准（RFC 7233第3.1节）允许服务器忽略范围请求。
 
-- 使用HTTP PUT时，不能使用该选项，因为该选项可能与其他选项冲突。  
+- 使用HTTP PUT时，不能使用该选项，因为该选项可能与其他选项冲突。 
 - 取值范围是：[1，4294967296（4GB）]，超出范围则不生效。
 
 **类型：** number
@@ -789,8 +789,8 @@ usingProxy?: boolean | HttpProxy
 
 HTTP代理配置，该项不配置时默认使用系统代理。
 
-- 当usingProxy为布尔类型true时，使用默认网络代理，为false时，不使用代理。  
-- 当usingProxy为HttpProxy类型时，使用指定网络代理。从API version 22开始，HttpProxy支持指定username和password字段。  
+- 当usingProxy为布尔类型true时，使用默认网络代理，为false时，不使用代理。 
+- 当usingProxy为HttpProxy类型时，使用指定网络代理。从API version 22开始，HttpProxy支持指定username和password字段。 
 - 从API version 26.0.0开始，当usingSocks5Proxy被正确配置时，usingProxy项不生效。
 
 **类型：** boolean &#124; [HttpProxy](arkts-network-http-httpproxy-t.md)

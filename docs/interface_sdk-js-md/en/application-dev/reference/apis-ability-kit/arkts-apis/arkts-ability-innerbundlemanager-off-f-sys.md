@@ -26,7 +26,7 @@ Unregisters the callback that receives bundle status changes. This API uses an a
 
 **Substitutes:** [off](arkts-ability-bundlemonitor-off-f-sys.md)
 
-**Required permissions:** ohos.permission.LISTEN_BUNDLE_CHANGE
+**Required permissions:** [ohos.permission.LISTEN_BUNDLE_CHANGE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionlisten_bundle_change)
 
 <!--Device-innerBundleManager-function off(type: 'BundleStatusChange', callback: AsyncCallback<string>): void--><!--Device-innerBundleManager-function off(type: 'BundleStatusChange', callback: AsyncCallback<string>): void-End-->
 
@@ -62,7 +62,7 @@ Unregisters the callback that receives bundle status changes. This API uses an a
 
 **Substitutes:** [off](arkts-ability-bundlemonitor-off-f-sys.md)
 
-**Required permissions:** ohos.permission.LISTEN_BUNDLE_CHANGE
+**Required permissions:** [ohos.permission.LISTEN_BUNDLE_CHANGE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionlisten_bundle_change)
 
 <!--Device-innerBundleManager-function off(type: 'BundleStatusChange'): Promise<string>--><!--Device-innerBundleManager-function off(type: 'BundleStatusChange'): Promise<string>-End-->
 

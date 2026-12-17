@@ -8,15 +8,15 @@ Used in conjunction with **LazyForEach**, the **Prefetcher** module provides con
  >
  > - The APIs of this module cannot be used in the Previewer.
 
-## Supplementary Notes
-
-You can also use the OpenHarmony third-party library[@netteam/prefetcher](https://ohpm.openharmony.cn/#/en/detail/@netteam%2Fprefetcher) to implement the prefetching functionality. This library provides additional APIs for more convenient and efficient data prefetching.
-
 ## Modules to Import
 
 ```TypeScript
 import { IDataSourcePrefetching, IPrefetcher, BasicPrefetcher } from '@kit.ArkUI';
 ```
+
+## Supplementary Notes
+
+You can also use the OpenHarmony third-party library[@netteam/prefetcher](https://ohpm.openharmony.cn/#/en/detail/@netteam%2Fprefetcher) to implement the prefetching functionality. This library provides additional APIs for more convenient and efficient data prefetching.
 
 ## Summary
 

@@ -24,7 +24,7 @@ function renewDhcp(netHandle: NetHandle): void
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_NETWORK
+**需要权限：** [ohos.permission.ENTERPRISE_MANAGE_NETWORK](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_network)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

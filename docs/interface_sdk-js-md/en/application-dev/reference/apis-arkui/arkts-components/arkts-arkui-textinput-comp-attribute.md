@@ -2249,8 +2249,8 @@ TextAlign.Start, TextAlign.Center, and TextAlign.End are supported. TextAlign.JU
 
 The [align](arkts-arkui-common-comp-commonmethod-c.md#align-1) attribute can be used to control the vertical position of the text paragraph. This component does not support controlling the horizontal position of the text paragraph through the align attribute.
 
-- Alignment.TopStart, Alignment.Top, Alignment.TopEnd: The content is aligned to the top.  
-- Alignment.Start, Alignment.Center, Alignment.End: The content is vertically centered.  
+- Alignment.TopStart, Alignment.Top, Alignment.TopEnd: The content is aligned to the top. 
+- Alignment.Start, Alignment.Center, Alignment.End: The content is vertically centered. 
 - Alignment.BottomStart, Alignment.Bottom, Alignment.BottomEnd: The content is aligned to the bottom.
 
 **Since:** 9

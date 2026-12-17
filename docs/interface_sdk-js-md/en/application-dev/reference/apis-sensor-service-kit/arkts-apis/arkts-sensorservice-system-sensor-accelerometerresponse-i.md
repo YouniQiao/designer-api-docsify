@@ -12,7 +12,7 @@ Callback invoked when the acceleration sensor data changes. The callback returns
 
 **Substitutes:** [AccelerometerResponse](arkts-sensorservice-sensor-accelerometerresponse-i.md)
 
-**Required permissions:** ohos.permission.ACCELEROMETER
+**Required permissions:** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 <!--Device-unnamed-export interface AccelerometerResponse--><!--Device-unnamed-export interface AccelerometerResponse-End-->
 
@@ -40,7 +40,7 @@ Acceleration along the x-axis of the device, in m/s². Value range: The value is
 
 **Substitutes:** [x](arkts-sensorservice-sensor-accelerometerresponse-i.md#x)
 
-**Required permissions:** ohos.permission.ACCELEROMETER
+**Required permissions:** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 **Model restriction:** This API can be used only in the FA model.
 
@@ -64,7 +64,7 @@ Acceleration along the y-axis of the device, in m/s². Value range: The value is
 
 **Substitutes:** [y](arkts-sensorservice-sensor-accelerometerresponse-i.md#y)
 
-**Required permissions:** ohos.permission.ACCELEROMETER
+**Required permissions:** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 **Model restriction:** This API can be used only in the FA model.
 
@@ -88,7 +88,7 @@ Acceleration along the z-axis of the device, in m/s². Value range: The value is
 
 **Substitutes:** [z](arkts-sensorservice-sensor-accelerometerresponse-i.md#z)
 
-**Required permissions:** ohos.permission.ACCELEROMETER
+**Required permissions:** [ohos.permission.ACCELEROMETER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccelerometer)
 
 **Model restriction:** This API can be used only in the FA model.
 

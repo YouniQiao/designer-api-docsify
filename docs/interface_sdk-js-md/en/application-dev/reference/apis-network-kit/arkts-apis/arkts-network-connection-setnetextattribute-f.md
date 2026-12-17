@@ -20,7 +20,7 @@ Sets extended attributes of the network specified by **netHandle** to indicate i
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.SET_NET_EXT_ATTRIBUTE
+**Required permissions:** [ohos.permission.SET_NET_EXT_ATTRIBUTE](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionset_net_ext_attribute)
 
 <!--Device-connection-function setNetExtAttribute(netHandle: NetHandle, netExtAttribute: string): Promise<void>--><!--Device-connection-function setNetExtAttribute(netHandle: NetHandle, netExtAttribute: string): Promise<void>-End-->
 

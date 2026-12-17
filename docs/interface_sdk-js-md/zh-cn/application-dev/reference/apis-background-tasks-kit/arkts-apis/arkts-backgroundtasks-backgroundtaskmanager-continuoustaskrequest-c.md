@@ -36,7 +36,7 @@ checkSpecialScenarioAuth(context: Context): Promise<UserAuthResult>
 
 **起始版本：** 22
 
-**需要权限：** ohos.permission.KEEP_BACKGROUND_RUNNING
+**需要权限：** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -98,7 +98,7 @@ checkSpecialScenarioAuthResult(context: Context): Promise<UserAuthResult>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.KEEP_BACKGROUND_RUNNING
+**需要权限：** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -160,7 +160,7 @@ isModeSupported(): boolean
 
 **起始版本：** 21
 
-**需要权限：** ohos.permission.KEEP_BACKGROUND_RUNNING
+**需要权限：** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **原子化服务API：** 从API版本26.0.0开始，该接口支持在原子化服务中使用。
 
@@ -215,7 +215,7 @@ requestAuthFromUser(context: Context, callback: Callback<UserAuthResult>): void
 
 **起始版本：** 22
 
-**需要权限：** ohos.permission.KEEP_BACKGROUND_RUNNING
+**需要权限：** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -277,7 +277,7 @@ requestAuthFromUserByDialog(context: Context, callback: Callback<UserAuthResult>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.KEEP_BACKGROUND_RUNNING
+**需要权限：** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

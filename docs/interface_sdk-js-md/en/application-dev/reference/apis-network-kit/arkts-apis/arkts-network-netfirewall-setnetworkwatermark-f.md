@@ -27,7 +27,7 @@ Inject a watermark into the reserved TCP flags field so that all outgoing TCP pa
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.MANAGE_NET_FIREWALL
+**Required permissions:** [ohos.permission.MANAGE_NET_FIREWALL](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_net_firewall)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -94,9 +94,9 @@ Whether to enable haptic feedback.
 
 Default value: **true**
 
-- **true**: Haptic feedback is enabled, applicable to scenarios where enhanced user interaction experience is  
-needed, such as gaming and musical instrument applications.  
-- **false**: Haptic feedback is disabled, applicable to scenarios where haptic feedback is not required or device  
+- **true**: Haptic feedback is enabled, applicable to scenarios where enhanced user interaction experience is 
+needed, such as gaming and musical instrument applications. 
+- **false**: Haptic feedback is disabled, applicable to scenarios where haptic feedback is not required or device 
 resources need to be conserved.
 
 **NOTE:** 
@@ -186,7 +186,7 @@ loop?: boolean
 
 Whether to enable loop mode.
 
-- **true**: Loop mode is enabled, allowing continuous cyclic selection when scrolling to the boundary.  
+- **true**: Loop mode is enabled, allowing continuous cyclic selection when scrolling to the boundary. 
 - **false**: Loop mode is disabled, and scrolling stops at the boundary.
 
 Default value: **true**

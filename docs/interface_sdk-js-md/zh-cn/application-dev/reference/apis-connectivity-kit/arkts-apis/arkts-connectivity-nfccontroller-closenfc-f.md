@@ -20,7 +20,7 @@ function closeNfc(): boolean
 
 **替代接口：** [disableNfc](arkts-connectivity-nfccontroller-disablenfc-f.md)
 
-**需要权限：** ohos.permission.MANAGE_SECURE_SETTINGS
+**需要权限：** [ohos.permission.MANAGE_SECURE_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_secure_settings)
 
 <!--Device-nfcController-function closeNfc(): boolean--><!--Device-nfcController-function closeNfc(): boolean-End-->
 

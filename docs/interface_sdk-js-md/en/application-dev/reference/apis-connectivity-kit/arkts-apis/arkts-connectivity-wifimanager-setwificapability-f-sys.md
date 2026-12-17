@@ -16,7 +16,7 @@ Sets the Wi-Fi capability.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.SET_WIFI_CONFIG
+**Required permissions:** [ohos.permission.SET_WIFI_CONFIG](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionset_wifi_config)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -165,7 +165,7 @@ Loads the custom font. This API uses a promise to return the result. In this API
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 **Examples**
 
@@ -476,9 +476,9 @@ After this API is called to unload a custom font corresponding to a font alias, 
 
 All layout objects that use the font alias must be destroyed and recreated.
 
-- Unloading a non-existent font alias does not produce any effect and does not throw an error.  
-- This operation only affects future font usage.  
-- Unloading a font that is currently in use may lead to text rendering exceptions (such as garbled characters or  
+- Unloading a non-existent font alias does not produce any effect and does not throw an error. 
+- This operation only affects future font usage. 
+- Unloading a font that is currently in use may lead to text rendering exceptions (such as garbled characters or 
 missing glyphs).
 
 **Since:** 20
@@ -547,9 +547,9 @@ After this API is called to unload a custom font corresponding to a font alias, 
 
 All layout objects that use the font alias must be destroyed and recreated.
 
-- Unloading a non-existent font alias does not produce any effect and does not throw an error.  
-- This operation only affects future font usage.  
-- Unloading a font that is currently in use may lead to text rendering exceptions (such as garbled characters or  
+- Unloading a non-existent font alias does not produce any effect and does not throw an error. 
+- This operation only affects future font usage. 
+- Unloading a font that is currently in use may lead to text rendering exceptions (such as garbled characters or 
 missing glyphs).
 
 **Since:** 20

@@ -94,7 +94,7 @@ filePath?: string
 
 Path where the downloaded file is stored. The default value is the cache directory of the caller (that is, the input **context**). The default file name is the part truncated from the last slash (/) in the URL.
 
-- In the FA model, use the [Context.getCacheDir](../../../reference/apis-ability-kit/js-apis-inner-app-context.md#contextgetcachedir) method to obtain the application storage path.  
+- In the FA model, use the [Context.getCacheDir](../../../reference/apis-ability-kit/js-apis-inner-app-context.md#contextgetcachedir) method to obtain the application storage path. 
 - In the Stage model, use the **AbilityContext** class in [Context (Context Base Class of the Stage Model)](../../apis-ability-kit/arkts-apis/arkts-ability-context-c.md) to obtain the file path.
 
 **Type:** string
@@ -129,9 +129,9 @@ networkType?: number
 
 Network type that can be used for download. The allowed network type is determined by bitwise operation of [network type constants](../../../reference/apis-basic-services-kit/js-apis-request.md#constants). The following settings are supported:
 
-- Only the cellular network is supported. The parameter is **NETWORK_MOBILE** or **0x00000001**.  
-- Only WLAN is supported. The parameter is **NETWORK_WIFI** or **0x00010000**.  
-- Both cellular network and WLAN are supported, which is the default settings. The parameter is  
+- Only the cellular network is supported. The parameter is **NETWORK_MOBILE** or **0x00000001**. 
+- Only WLAN is supported. The parameter is **NETWORK_WIFI** or **0x00010000**. 
+- Both cellular network and WLAN are supported, which is the default settings. The parameter is 
 **NETWORK_MOBILE **
 
 **Type:** number

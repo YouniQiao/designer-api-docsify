@@ -6,8 +6,8 @@
 
 该模块提供以下图像效果相关的常用功能：
 
-- [Filter](arkts-arkgraphics2d-effectkit-filter-i.md)：效果类，用于将指定效果添加到效果链表中，通过链式调用实现多种图像效果的组合处理。  
-- [Color](arkts-arkgraphics2d-effectkit-color-i.md)：颜色类，用于保存取色的结果。  
+- [Filter](arkts-arkgraphics2d-effectkit-filter-i.md)：效果类，用于将指定效果添加到效果链表中，通过链式调用实现多种图像效果的组合处理。 
+- [Color](arkts-arkgraphics2d-effectkit-color-i.md)：颜色类，用于保存取色的结果。 
 - [ColorPicker](arkts-arkgraphics2d-effectkit-colorpicker-i.md)：智能取色器。
 
 **起始版本：** 9

@@ -24,7 +24,7 @@ Asset change.
 
 **Required permissions:** 
 - API version 12 and later: N/A
-- API versions 10 to 11: ohos.permission.DISTRIBUTED_DATASYNC
+- API versions 10 to 11: [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-ChangeType-ASSET_CHANGE = 1--><!--Device-ChangeType-ASSET_CHANGE = 1-End-->
 
@@ -42,7 +42,7 @@ Data change.
 
 **Required permissions:** 
 - API version 12 and later: N/A
-- API versions 10 to 11: ohos.permission.DISTRIBUTED_DATASYNC
+- API versions 10 to 11: [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-ChangeType-DATA_CHANGE = 0--><!--Device-ChangeType-DATA_CHANGE = 0-End-->
 

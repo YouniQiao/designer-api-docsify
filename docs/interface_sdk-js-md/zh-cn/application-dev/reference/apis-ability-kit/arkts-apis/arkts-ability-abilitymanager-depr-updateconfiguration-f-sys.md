@@ -20,7 +20,7 @@ function updateConfiguration(config: Configuration, callback: AsyncCallback<void
 
 **替代接口：** [updateConfiguration](arkts-ability-abilitymanager-updateconfiguration-f-sys.md)
 
-**需要权限：** ohos.permission.UPDATE_CONFIGURATION
+**需要权限：** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-abilityManager-function updateConfiguration(config: Configuration, callback: AsyncCallback<void>): void--><!--Device-abilityManager-function updateConfiguration(config: Configuration, callback: AsyncCallback<void>): void-End-->
 
@@ -50,7 +50,7 @@ function updateConfiguration(config: Configuration): Promise<void>
 
 **替代接口：** [updateConfiguration](arkts-ability-abilitymanager-updateconfiguration-f-sys.md)
 
-**需要权限：** ohos.permission.UPDATE_CONFIGURATION
+**需要权限：** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-abilityManager-function updateConfiguration(config: Configuration): Promise<void>--><!--Device-abilityManager-function updateConfiguration(config: Configuration): Promise<void>-End-->
 

@@ -16,7 +16,7 @@ function switchInputMethodWithUserId(bundleName: string, subtypeId?: string, use
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.CONNECT_IME_ABILITY
+**需要权限：** [ohos.permission.CONNECT_IME_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionconnect_ime_ability)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

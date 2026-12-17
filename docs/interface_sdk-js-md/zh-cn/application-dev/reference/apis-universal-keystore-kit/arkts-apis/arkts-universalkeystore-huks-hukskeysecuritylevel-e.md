@@ -22,7 +22,7 @@ HUKS_KEY_SECURITY_LEVEL_SE = 1
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS_SE_KEY
+**需要权限：** [ohos.permission.ACCESS_SE_KEY](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_se_key)
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
 

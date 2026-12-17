@@ -28,7 +28,7 @@ Adds an application to the permission usage exception list. Applications in the 
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_SECURITY
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_SECURITY](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_security)
 
 **Model restriction:** This API can be used only in the stage model.
 

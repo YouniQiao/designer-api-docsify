@@ -10,7 +10,7 @@ Enum for error code
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-export enum GeoLocationErrorCode--><!--Device-geolocation-export enum GeoLocationErrorCode-End-->
 
@@ -28,7 +28,7 @@ Indicates geocode query failed.
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoLocationErrorCode-GEOCODE_ERROR--><!--Device-GeoLocationErrorCode-GEOCODE_ERROR-End-->
 
@@ -46,7 +46,7 @@ Indicates input parameter error.
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoLocationErrorCode-INPUT_PARAMS_ERROR--><!--Device-GeoLocationErrorCode-INPUT_PARAMS_ERROR-End-->
 
@@ -64,7 +64,7 @@ Indicates failed to get the last known location.
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoLocationErrorCode-LAST_KNOWN_LOCATION_ERROR--><!--Device-GeoLocationErrorCode-LAST_KNOWN_LOCATION_ERROR-End-->
 
@@ -82,7 +82,7 @@ Indicates location request timeout.
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoLocationErrorCode-LOCATION_REQUEST_TIMEOUT_ERROR--><!--Device-GeoLocationErrorCode-LOCATION_REQUEST_TIMEOUT_ERROR-End-->
 
@@ -100,7 +100,7 @@ Indicates operation failure caused by abnormal location switch.
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoLocationErrorCode-LOCATION_SWITCH_ERROR--><!--Device-GeoLocationErrorCode-LOCATION_SWITCH_ERROR-End-->
 
@@ -118,7 +118,7 @@ Indicates positioning failed.
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoLocationErrorCode-LOCATOR_ERROR--><!--Device-GeoLocationErrorCode-LOCATOR_ERROR-End-->
 
@@ -136,7 +136,7 @@ Indicates reverse geocode query failed.
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-GeoLocationErrorCode-REVERSE_GEOCODE_ERROR--><!--Device-GeoLocationErrorCode-REVERSE_GEOCODE_ERROR-End-->
 

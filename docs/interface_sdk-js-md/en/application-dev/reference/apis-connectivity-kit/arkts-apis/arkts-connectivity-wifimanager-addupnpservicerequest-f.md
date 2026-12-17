@@ -16,7 +16,7 @@ Adds a UPnP service discovery request that matches the specified search target.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.SET_WIFI_INFO
+**Required permissions:** [ohos.permission.SET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_wifi_info)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -4,8 +4,8 @@ The **faceAuth** module is an important part of the OpenHarmony user identity an
 
 This module applies to the following scenarios:
 
-- Applications that need to implement the face enrollment function.  
-- Scenarios where the system-level identity authentication service needs to be integrated.  
+- Applications that need to implement the face enrollment function. 
+- Scenarios where the system-level identity authentication service needs to be integrated. 
 - Applications that need to customize the face preview page.
 
 **Since:** 9

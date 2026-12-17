@@ -16,7 +16,7 @@ Unsubscribes from bundle installation, uninstall, and update events. This API us
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.LISTEN_BUNDLE_CHANGE
+**Required permissions:** [ohos.permission.LISTEN_BUNDLE_CHANGE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionlisten_bundle_change)
 
 <!--Device-bundleMonitor-function off(type: BundleChangedEvent, callback?: Callback<BundleChangedInfo>): void--><!--Device-bundleMonitor-function off(type: BundleChangedEvent, callback?: Callback<BundleChangedInfo>): void-End-->
 

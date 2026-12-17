@@ -20,7 +20,7 @@ function createRunningLock(name: string, type: RunningLockType, callback: AsyncC
 
 **替代接口：** [create](arkts-basicservices-runninglock-create-f.md)
 
-**需要权限：** ohos.permission.RUNNING_LOCK
+**需要权限：** [ohos.permission.RUNNING_LOCK](../../../security/AccessToken/permissions-for-all.md#ohospermissionrunning_lock)
 
 <!--Device-runningLock-function createRunningLock(name: string, type: RunningLockType, callback: AsyncCallback<RunningLock>): void--><!--Device-runningLock-function createRunningLock(name: string, type: RunningLockType, callback: AsyncCallback<RunningLock>): void-End-->
 
@@ -61,7 +61,7 @@ function createRunningLock(name: string, type: RunningLockType): Promise<Running
 
 **替代接口：** [create](arkts-basicservices-runninglock-create-f.md)
 
-**需要权限：** ohos.permission.RUNNING_LOCK
+**需要权限：** [ohos.permission.RUNNING_LOCK](../../../security/AccessToken/permissions-for-all.md#ohospermissionrunning_lock)
 
 <!--Device-runningLock-function createRunningLock(name: string, type: RunningLockType): Promise<RunningLock>--><!--Device-runningLock-function createRunningLock(name: string, type: RunningLockType): Promise<RunningLock>-End-->
 

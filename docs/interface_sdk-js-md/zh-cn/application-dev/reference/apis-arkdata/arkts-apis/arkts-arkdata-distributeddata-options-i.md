@@ -40,7 +40,7 @@ ohos.permission.DISTRIBUTED_DATASYNC
 
 **替代接口：** [autoSync](arkts-arkdata-distributedkvstore-options-i.md#autosync)
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-Options-autoSync?: boolean--><!--Device-Options-autoSync?: boolean-End-->
 

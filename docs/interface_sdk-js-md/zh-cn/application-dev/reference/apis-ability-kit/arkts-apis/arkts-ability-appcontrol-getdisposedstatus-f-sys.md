@@ -16,7 +16,7 @@ function getDisposedStatus(appId: string, callback: AsyncCallback<Want>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_DISPOSED_APP_STATUS 或 ohos.permission.GET_DISPOSED_APP_STATUS
+**需要权限：** [ohos.permission.MANAGE_DISPOSED_APP_STATUS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_disposed_app_status) 或 [ohos.permission.GET_DISPOSED_APP_STATUS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_disposed_app_status)
 
 <!--Device-appControl-function getDisposedStatus(appId: string, callback: AsyncCallback<Want>): void--><!--Device-appControl-function getDisposedStatus(appId: string, callback: AsyncCallback<Want>): void-End-->
 
@@ -78,7 +78,7 @@ function getDisposedStatus(appId: string): Promise<Want>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.MANAGE_DISPOSED_APP_STATUS 或 ohos.permission.GET_DISPOSED_APP_STATUS
+**需要权限：** [ohos.permission.MANAGE_DISPOSED_APP_STATUS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_disposed_app_status) 或 [ohos.permission.GET_DISPOSED_APP_STATUS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_disposed_app_status)
 
 <!--Device-appControl-function getDisposedStatus(appId: string): Promise<Want>--><!--Device-appControl-function getDisposedStatus(appId: string): Promise<Want>-End-->
 

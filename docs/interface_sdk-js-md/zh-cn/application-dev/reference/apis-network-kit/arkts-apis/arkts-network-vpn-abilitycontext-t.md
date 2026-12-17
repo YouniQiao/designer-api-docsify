@@ -4,7 +4,7 @@
 export type AbilityContext = _AbilityContext
 ```
 
-**类型：** _AbilityContext
+**类型：** [_AbilityContext](../../apis-ability-kit/arkts-apis/arkts-ability-application/uiabilitycontext.md)
 
 **起始版本：** 10
 

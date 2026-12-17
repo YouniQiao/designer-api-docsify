@@ -24,7 +24,7 @@ createModuleResourceManager(bundleName: string, moduleName: string): resmgr.Reso
 
 **起始版本：** 11
 
-**需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
+**需要权限：** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -150,7 +150,7 @@ createBundleContext(bundleName: string): Context
 
 **替代接口：** [createBundleContext](arkts-ability-application-createbundlecontext-f-sys.md)
 
-**需要权限：** ohos.permission.GET_BUNDLE_INFO_PRIVILEGED
+**需要权限：** [ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_bundle_info_privileged)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

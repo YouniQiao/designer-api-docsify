@@ -24,7 +24,7 @@ function isConnected(): boolean
 
 **替代接口：** [isConnected](arkts-connectivity-wifimanager-isconnected-f.md)
 
-**需要权限：** ohos.permission.GET_WIFI_INFO
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifi-function isConnected(): boolean--><!--Device-wifi-function isConnected(): boolean-End-->
 

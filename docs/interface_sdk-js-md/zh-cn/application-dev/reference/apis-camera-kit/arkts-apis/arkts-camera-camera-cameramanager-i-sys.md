@@ -30,7 +30,7 @@ createCameraInputWithTokenId(camera: CameraDevice, tokenId: number): CameraInput
 
 **起始版本：** 24
 
-**需要权限：** ohos.permission.CAMERA
+**需要权限：** [ohos.permission.CAMERA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissioncamera)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -72,7 +72,7 @@ createControlCenterSession(): ControlCenterSession
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.CAMERA_CONTROL
+**需要权限：** [ohos.permission.CAMERA_CONTROL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncamera_control)
 
 <!--Device-CameraManager-createControlCenterSession(): ControlCenterSession--><!--Device-CameraManager-createControlCenterSession(): ControlCenterSession-End-->
 
@@ -314,7 +314,7 @@ muteCameraPersistent(mute: boolean, type: PolicyType): void
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.CAMERA_CONTROL
+**需要权限：** [ohos.permission.CAMERA_CONTROL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncamera_control)
 
 <!--Device-CameraManager-muteCameraPersistent(mute: boolean, type: PolicyType): void--><!--Device-CameraManager-muteCameraPersistent(mute: boolean, type: PolicyType): void-End-->
 
@@ -667,7 +667,7 @@ setPrelaunchConfig(prelaunchConfig: PrelaunchConfig): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CAMERA
+**需要权限：** [ohos.permission.CAMERA](../../../security/AccessToken/permissions-for-all-user.md#ohospermissioncamera)
 
 <!--Device-CameraManager-setPrelaunchConfig(prelaunchConfig: PrelaunchConfig): void--><!--Device-CameraManager-setPrelaunchConfig(prelaunchConfig: PrelaunchConfig): void-End-->
 

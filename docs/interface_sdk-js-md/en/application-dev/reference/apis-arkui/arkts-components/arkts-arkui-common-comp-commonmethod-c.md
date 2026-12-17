@@ -1176,8 +1176,6 @@ background(content: CustomBuilder | ResourceColor, options?: BackgroundOptions):
 
 Add a background for the component.
 
-Anonymous Object Rectification.
-
 **Since:** 10
 
 **Model restriction:** This API can be used only in the stage model.
@@ -2364,7 +2362,7 @@ Applies a linear gradient foreground blur effect to the component.
 border(value: BorderOptions): T
 ```
 
-Sets the border.  
+Sets the border. 
 > **NOTE:** 
 > 
 > When neither **color** nor **radius** is specified, set borderColor and borderRadius after
@@ -2398,7 +2396,7 @@ Sets the border.
 borderColor(value: ResourceColor | EdgeColors | LocalizedEdgeColors): T
 ```
 
-Sets the border color.  
+Sets the border color. 
 > **NOTE:** <br>When using border for unified setting of the border and the color parameter is omitted, borderColor must be called after border to take effect.
 
 **Since:** 7
@@ -2461,7 +2459,7 @@ Sets the border image of the component.
 borderRadius(value: Length | BorderRadiuses | LocalizedBorderRadiuses): T
 ```
 
-Sets the border radius.  
+Sets the border radius. 
 > **NOTE:** <br>When using border for unified setting of the border and the radius parameter is omitted, borderRadius must be called after border to take effect.
 
 **Since:** 7
@@ -2494,7 +2492,7 @@ Sets the border radius.
 borderRadius(value: Length | BorderRadiuses | LocalizedBorderRadiuses, type?: RenderStrategy): T
 ```
 
-Sets the border corner radius and the rendering strategy for rounded corners.  
+Sets the border corner radius and the rendering strategy for rounded corners. 
 > **NOTE:** <br>When using border for unified setting of the border and the radius parameter is omitted, borderRadius must be called after border to take effect.
 
 **Since:** 22
@@ -2831,7 +2829,7 @@ clip(value: boolean | CircleAttribute | EllipseAttribute | PathAttribute | RectA
 
 Sets whether to clip this component based on the given shape.
 
-> **NOTE:** 
+> **NOTE:**
 
 **Since:** 7
 
@@ -3121,20 +3119,20 @@ Sets the constraint size, which limits the size range during component layout. A
 
 **Impact of constraintSize(minWidth/maxWidth/minHeight/maxHeight) on width/height**
 
-| Default Value | Result |  
-| ---------------------------------------- | ---------------------------------------- |  
-| \ | width=MAX(minWidth,MIN(maxWidth,width))<br>height=MAX(minHeight,MIN(maxHeight,height)) |  
-| maxWidth, maxHeight| width=MAX(minWidth,width)<br>height=MAX(minHeight,height)  
-| minWidth, minHeight| width=MIN(maxWidth,width)<br>height=MIN(maxHeight,height) |  
-| width, height| If minWidth &lt; maxWidth, the layout logic of the component takes effect, and the value range of  
+| Default Value | Result | 
+| ---------------------------------------- | ---------------------------------------- | 
+| \ | width=MAX(minWidth,MIN(maxWidth,width))<br>height=MAX(minHeight,MIN(maxHeight,height)) | 
+| maxWidth, maxHeight| width=MAX(minWidth,width)<br>height=MAX(minHeight,height) 
+| minWidth, minHeight| width=MIN(maxWidth,width)<br>height=MIN(maxHeight,height) | 
+| width, height| If minWidth &lt; maxWidth, the layout logic of the component takes effect, and the value range of 
 **width** is [minWidth, maxWidth]. Otherwise, width = MAX(minWidth, maxWidth).<br>If minHeight &lt; maxHeight, the layout logic of the component takes effect, and the value range of **height** is [minHeight, maxHeight]. Otherwise, height = MAX (minHeight, maxHeight).|
 
-| width and maxWidth; height and maxHeight| width = minWidth<br>height = minHeight |  
-| width and minWidth; and height and minHeight| The layout logic of the component takes effect, and the value of  
+| width and maxWidth; height and maxHeight| width = minWidth<br>height = minHeight | 
+| width and minWidth; and height and minHeight| The layout logic of the component takes effect, and the value of 
 **width** cannot be greater than that of **maxWidth**.<br>The layout logic of the component takes effect, and the value of **height** cannot be greater than that of **maxHeight**.|
 
-| minWidth and maxWidth; minHeight and maxHeight| The width of the component is initially determined by the value of **width**, and it may be adjusted based on other layout attributes.<br>The height of the component is initially determined by the value of **height**, and it may be adjusted based on other layout attributes.|  
-| width, minWidth, and maxWidth| The layout restrictions passed by the parent container are used for layout.|  
+| minWidth and maxWidth; minHeight and maxHeight| The width of the component is initially determined by the value of **width**, and it may be adjusted based on other layout attributes.<br>The height of the component is initially determined by the value of **height**, and it may be adjusted based on other layout attributes.| 
+| width, minWidth, and maxWidth| The layout restrictions passed by the parent container are used for layout.| 
 | height, minHeight, and maxHeight| The layout restrictions passed by the parent container are used for layout.|
 
 **Since:** 7
@@ -3536,7 +3534,7 @@ Creates a drawing modifier.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| modifier | [DrawModifier](arkts-arkui-common-comp-drawmodifier-c.md) &#124; undefined | Yes | Custom drawing modifier, which defines the logic of custom drawing. <br>If no custom drawing modifier is set, the component uses the original default drawing behavior and does not perform custom drawing. <br>Default value: **undefined**. <br>**Note:** <br>Each custom drawing modifier takes effect only on the FrameNode of the currently bound component, and does not take effect on its child nodes. Each DrawModifier instance can be set to only one component, and repeated setting is prohibited. |
+| modifier | [DrawModifier](arkts-arkui-common-comp-drawmodifier-c.md) &#124; undefined | Yes | Custom drawing modifier, which defines the logic of custom drawing. <br>If no custom drawing modifier is set, the component uses the original default drawing behavior and does not perform custom drawing. <br>Default value: **undefined**. <br>**Note:** <br>Each custom drawing modifier takes effect only on the [FrameNode](../arkts-apis/arkts-arkui-framenode-c.md) of the currently bound component, and does not take effect on its child nodes. Each DrawModifier instance can be set to only one component, and repeated setting is prohibited. |
 
 **Return value:**
 
@@ -5236,7 +5234,7 @@ mask(value: CircleAttribute | EllipseAttribute | PathAttribute | RectAttribute |
 
 Adds a mask of the specified shape to the component.
 
-> **NOTE:** 
+> **NOTE:**
 
 **Since:** 7
 
@@ -6328,7 +6326,7 @@ In a gesture-based drag scenario, this callback is triggered when a user long-pr
 
 For components that provide drag and drop capabilities by default, a custom **onDragStart** event, if set, is executed and:
 
-- If a custom drag preview is returned, it is used in place of the default drag preview.  
+- If a custom drag preview is returned, it is used in place of the default drag preview. 
 - If drag data is set, it is used in place of the default drag data.
 
 The custom drag preview is not supported for dragging selected text in the following components: [Text](arkts-arkui-text-comp.md), Search, [TextInput](arkts-arkui-textinput-comp.md), [TextArea](arkts-arkui-textarea-comp.md), [RichEditor](arkts-arkui-richeditor-comp.md) When **onDragStart** is used with menu preview or any component that provides default drag and drop capabilities, custom content on menu items and the preview cannot be dragged.
@@ -6395,8 +6393,8 @@ onDrop(eventCallback: OnDragEventCallback, dropOptions?: DropOptions): T
 
 A component bound with this event can serve as a drop target. When the drag behavior stops within the scope of this component, the callback is triggered. If you do not proactively call event. [setResult](arkts-arkui-common-comp-dragevent-i.md#setresult)() in **onDrop** to set the result of the drag reception, the system handles it as follows:
 
-- If the component being dragged is one that supports drop actions by default, the system's actual data processing  
-result is used.  
+- If the component being dragged is one that supports drop actions by default, the system's actual data processing 
+result is used. 
 - For other components, the system assumes that the data is received successfully.
 
 **Since:** 15
@@ -7730,11 +7728,11 @@ Specifies the pixel rounding alignment mode of the current component in the spec
 
 In normal calculations, the vertical direction (top and bottom) corresponds to the component height. In a left-to-right layout, start corresponds to the left direction and end corresponds to the right direction; in a mirrored layout (right-to-left), the correspondence is reversed. The horizontal direction (left and right) corresponds to the component width. For ease of description, the two groups of directions are referred to as top-left and bottom-right.
 
-- Calculate the top-left coordinates of the current component: the offset of the top-left corner relative to the  
-parent container.  
-- Calculate the bottom-right coordinates of the current component: offset of the top-left corner relative to the  
-parent container plus the size of the component itself.  
-- Recalculate the size of the current component: rounded bottom-right coordinates minus rounded top-left  
+- Calculate the top-left coordinates of the current component: the offset of the top-left corner relative to the 
+parent container. 
+- Calculate the bottom-right coordinates of the current component: offset of the top-left corner relative to the 
+parent container plus the size of the component itself. 
+- Recalculate the size of the current component: rounded bottom-right coordinates minus rounded top-left 
 coordinates (API version 11 uses half-pixel alignment, and API version 12 uses rounding to the nearest whole number).
 
 **Since:** 11
@@ -7872,7 +7870,7 @@ Binds a gesture that is recognized with priority.
 
 1. By default, the child component preferentially recognizes the gesture specified by **gesture**, and the parent
 component preferentially recognizes the gesture specified by **priorityGesture** (if set).
-2. For long press gestures, the component with the shortest minimum hold-down time responds first, ignoring the  
+2. For long press gestures, the component with the shortest minimum hold-down time responds first, ignoring the 
 **priorityGesture** settings.
 
 > **NOTE:** 
@@ -7907,8 +7905,6 @@ radialGradient(value: RadialGradientOptions): T
 ```
 
 Radial Gradient center:Center point of radial gradient radius:Radius of Radial Gradient. value range [0, +∞) colors:Color description for gradients repeating: Refill. The default value is false
-
-Anonymous Object Rectification.
 
 **Since:** 7
 
@@ -8949,8 +8945,6 @@ sweepGradient(value: SweepGradientOptions): T
 ```
 
 Angle Gradient center:is the center point of the angle gradient start:Start point of angle gradient. The default value is 0 end:End point of angle gradient. The default value is 0 rotating:rotating. The default value is 0 colors:Color description for gradients repeating:repeating. The default value is false
-
-Anonymous Object Rectification.
 
 **Since:** 7
 

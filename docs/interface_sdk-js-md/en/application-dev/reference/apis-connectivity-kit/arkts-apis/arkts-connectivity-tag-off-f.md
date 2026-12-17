@@ -16,7 +16,7 @@ Unsubscribes from the NFC tag card read event. The device exits the reader mode 
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -53,7 +53,7 @@ Unsubscribes from the NFC tag card read event. The device exits the reader mode 
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 **Atomic service API:** This API can be used in atomic services since API version 23.
 

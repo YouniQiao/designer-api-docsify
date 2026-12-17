@@ -16,7 +16,7 @@ function remove(logType: string, logName: string): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.WRITE_HIVIEW_SYSTEM
+**需要权限：** [ohos.permission.WRITE_HIVIEW_SYSTEM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionwrite_hiview_system)
 
 <!--Device-logLibrary-function remove(logType: string, logName: string): void--><!--Device-logLibrary-function remove(logType: string, logName: string): void-End-->
 

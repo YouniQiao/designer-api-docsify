@@ -41,7 +41,7 @@ enableScreenCurtain(isEnable: boolean): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 | [9300003](../errorcode-accessibility.md#9300003-不具备执行该操作的无障碍权限) | No accessibility permission to perform the operation. |
 
 <!--Del-->
@@ -102,7 +102,7 @@ executeAction(action: AccessibilityAction, parameters?: Parameter): Promise<void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityElement-executeAction(action: AccessibilityAction, parameters?: Parameter): Promise<void>--><!--Device-AccessibilityElement-executeAction(action: AccessibilityAction, parameters?: Parameter): Promise<void>-End-->
 
@@ -223,7 +223,7 @@ findElement(type: 'textType', condition: string): Promise<Array<AccessibilityEle
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 
 <!--Del-->
 **示例**
@@ -280,7 +280,7 @@ findElement(type: 'elementId', condition: number): Promise<AccessibilityElement>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:         1. Mandatory parameters are left unspecified;         2. Incorrect parameter types;         3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
 
 <!--Del-->
 **示例**
@@ -312,7 +312,7 @@ findElementByContent(condition: string): Promise<Array<AccessibilityElement>>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityElement-findElementByContent(condition: string): Promise<Array<AccessibilityElement>>--><!--Device-AccessibilityElement-findElementByContent(condition: string): Promise<Array<AccessibilityElement>>-End-->
 
@@ -384,7 +384,7 @@ findElementByFocusDirection(condition: FocusDirection): Promise<AccessibilityEle
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityElement-findElementByFocusDirection(condition: FocusDirection): Promise<AccessibilityElement>--><!--Device-AccessibilityElement-findElementByFocusDirection(condition: FocusDirection): Promise<AccessibilityElement>-End-->
 
@@ -483,7 +483,7 @@ findElementByFocusDirection(condition: FocusDirection, type: FocusRuleType): Pro
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -584,7 +584,7 @@ findElementById(condition: number): Promise<AccessibilityElement>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityElement-findElementById(condition: long): Promise<AccessibilityElement>--><!--Device-AccessibilityElement-findElementById(condition: long): Promise<AccessibilityElement>-End-->
 
@@ -657,7 +657,7 @@ findElementsByAccessibilityHintText(condition: string): Promise<Array<Accessibil
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityElement-findElementsByAccessibilityHintText(condition: string): Promise<Array<AccessibilityElement>>--><!--Device-AccessibilityElement-findElementsByAccessibilityHintText(condition: string): Promise<Array<AccessibilityElement>>-End-->
 
@@ -734,7 +734,7 @@ findElementsByCondition(rule: FocusRule, condition: FocusCondition): Promise<Foc
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityElement-findElementsByCondition(rule: FocusRule, condition: FocusCondition): Promise<FocusMoveResult>--><!--Device-AccessibilityElement-findElementsByCondition(rule: FocusRule, condition: FocusCondition): Promise<FocusMoveResult>-End-->
 
@@ -807,7 +807,7 @@ findElementsByCondition(rule: FocusRule, condition: FocusCondition, type: FocusR
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -905,7 +905,7 @@ getChildren(): Promise<Array<AccessibilityElement>>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityElement-getChildren(): Promise<Array<AccessibilityElement>>--><!--Device-AccessibilityElement-getChildren(): Promise<Array<AccessibilityElement>>-End-->
 
@@ -1036,7 +1036,7 @@ getParent(): Promise<AccessibilityElement>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityElement-getParent(): Promise<AccessibilityElement>--><!--Device-AccessibilityElement-getParent(): Promise<AccessibilityElement>-End-->
 
@@ -1089,7 +1089,7 @@ getRoot(): Promise<AccessibilityElement>
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY
+**需要权限：** [ohos.permission.ACCESSIBILITY_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccessibility_extension_ability)
 
 <!--Device-AccessibilityElement-getRoot(): Promise<AccessibilityElement>--><!--Device-AccessibilityElement-getRoot(): Promise<AccessibilityElement>-End-->
 

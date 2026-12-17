@@ -544,8 +544,8 @@ Height of the dialog box.
 
 **NOTE:** 
 
-- Default maximum height of the dialog box: 0.9 x (Window height – Safe area)  
-- When this parameter is set to a percentage, the reference height of the dialog box is the height of the window  
+- Default maximum height of the dialog box: 0.9 x (Window height – Safe area) 
+- When this parameter is set to a percentage, the reference height of the dialog box is the height of the window 
 where the dialog box is located minus the safe area. You can decrease or increase the height as needed.
 
 **Type:** [Dimension](arkts-arkui-dimension-t.md)
@@ -594,7 +594,7 @@ Overlay effect for the page-level dialog box.
 
 **NOTE:** 
 
-- Default value: **ImmersiveMode.DEFAULT**  
+- Default value: **ImmersiveMode.DEFAULT** 
 - This parameter takes effect only when **levelMode** is set to **LevelMode.EMBEDDED**.
 
 **Type:** [ImmersiveMode](arkts-arkui-immersivemode-t.md)
@@ -649,8 +649,8 @@ Distance between the dialog box and the keyboard after keyboard avoidance is app
 
 **NOTE:** 
 
-- Default value: **16vp**  
-- Default unit: vp  
+- Default value: **16vp** 
+- Default unit: vp 
 - This parameter takes effect only when **keyboardAvoidMode** is set to **DEFAULT**.
 
 **Type:** [LengthMetrics](arkts-arkui-lengthmetrics-t.md)
@@ -699,7 +699,7 @@ Display level of the dialog box.
 
 **NOTE:** 
 
-- Default value: **LevelMode.OVERLAY.**  
+- Default value: **LevelMode.OVERLAY.** 
 - This parameter takes effect only when **showInSubWindow** is set to **false**.
 
 **Type:** [LevelMode](arkts-arkui-levelmode-t.md)
@@ -726,7 +726,7 @@ Display order of the dialog box.
 
 **NOTE:** 
 
-- Default value: **LevelOrder.clamp(0)**  
+- Default value: **LevelOrder.clamp(0)** 
 - Dynamic updating is not supported.
 
 **Type:** [LevelOrder](arkts-arkui-levelorder-t.md)
@@ -852,7 +852,7 @@ Event callback after the dialog box appears.
 1. The normal timing sequence is as follows: onWillAppear &gt; onDidAppear &gt; onWillDisappear &gt; onDidDisappear.
 2. You can set the callback event for changing the dialog box display effect in **onDidAppear**.
 The settings take effect next time the dialog box appears.
-3. When a dialog box is dismissed immediately after being shown,  
+3. When a dialog box is dismissed immediately after being shown, 
 **onWillDisappear** may be triggered before **onDidAppear**.
 4. If the dialog box is dismissed before its entrance animation is finished, the animation will be interrupted,
 and **onDidAppear** will not be triggered.
@@ -1057,8 +1057,8 @@ System material of the dialog box.
 
 **NOTE:** 
 
-- Default value: ImmersiveMaterial object whose **style** in [ImmersiveOptions](arkts-arkui-uimaterial-immersiveoptions-i.md) is  
-**ImmersiveStyle.ULTRA_THICK** If this parameter is set to **undefined**, the default value is used.  
+- Default value: ImmersiveMaterial object whose **style** in [ImmersiveOptions](arkts-arkui-uimaterial-immersiveoptions-i.md) is 
+**ImmersiveStyle.ULTRA_THICK** If this parameter is set to **undefined**, the default value is used. 
 - Different materials produce distinct effects. This API impacts the following attributes:[backgroundColor](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#backgroundcolor-1), [backgroundBlurStyle](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#backgroundblurstyle-1), [backgroundEffect](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#backgroundeffect-1), [borderColor](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#bordercolor), [borderWidth](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#borderwidth), and [shadow](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#shadow-1). When the system material is set, the aforementioned attributes do not take effect.
 
 **Type:** [SystemUiMaterial](../arkts-components/arkts-arkui-common-comp-systemuimaterial-t.md)
@@ -1083,8 +1083,8 @@ Width of the dialog box.
 
 **NOTE:** 
 
-- Default maximum width of the dialog box: 400 vp  
-- When this parameter is set to a percentage, the reference width of the dialog box is the width of the window  
+- Default maximum width of the dialog box: 400 vp 
+- When this parameter is set to a percentage, the reference width of the dialog box is the width of the window 
 where the dialog box is located. You can decrease or increase the width as needed.
 
 **Type:** [Dimension](arkts-arkui-dimension-t.md)

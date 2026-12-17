@@ -140,7 +140,7 @@ It should correspond to the event source component type, and the default value i
 
 Example:
 
-- Button type - &gt; 'Button'  
+- Button type - &gt; 'Button' 
 - Image type - &gt; 'Image'
 
 **Type:** string

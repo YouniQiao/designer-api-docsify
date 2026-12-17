@@ -26,7 +26,7 @@ SystemCapability.DistributedDataManager.CloudSync.Client
 
 **Required permissions:** 
 - API version 12 and later: N/A
-- API versions 10 to 11: ohos.permission.DISTRIBUTED_DATASYNC
+- API versions 10 to 11: [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-DistributedType-DISTRIBUTED_CLOUD = 1--><!--Device-DistributedType-DISTRIBUTED_CLOUD = 1-End-->
 

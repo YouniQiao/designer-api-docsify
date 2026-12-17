@@ -1,5 +1,11 @@
 # @ohos.atomicservice.InterstitialDialogAction(This section describes the interfaces used by InterstitialDialogAction)
 
+## Modules to Import
+
+```TypeScript
+import { InterstitialDialogAction, IconStyle, TitlePosition, BottomOffset } from '@kit.ArkUI';
+```
+
 ## Child Components
 
 Not supported
@@ -11,12 +17,6 @@ The [universal attributes](../arkts-components/arkts-arkui-common-comp-commonmet
 ## Events
 
 The [universal events](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md) are not supported.
-
-## Modules to Import
-
-```TypeScript
-import { InterstitialDialogAction, IconStyle, TitlePosition, BottomOffset } from '@kit.ArkUI';
-```
 
 ## Summary
 

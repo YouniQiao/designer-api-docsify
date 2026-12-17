@@ -18,7 +18,7 @@ XComponent组件的控制器，可以将此对象绑定至XComponent组件，然
 constructor()
 ```
 
-XComponentController的构造函数。  
+XComponentController的构造函数。 
 ```ts
 xComponentController: XComponentController = new XComponentController();
 ```

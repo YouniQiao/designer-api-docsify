@@ -16,7 +16,7 @@ Obtains information about all auto-startup application components. This API uses
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.MANAGE_APP_BOOT
+**Required permissions:** ohos.permission.MANAGE_APP_BOOT(only available for system applications)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -52,7 +52,7 @@ Obtains information about all auto-startup application components. This API uses
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.MANAGE_APP_BOOT
+**Required permissions:** ohos.permission.MANAGE_APP_BOOT(only available for system applications)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -41,7 +41,7 @@ import { bundleManager } from '@kit.MDMKit';
 | [getInstalledBundleList](arkts-mdm-bundlemanager-getinstalledbundlelist-f.md#getinstalledbundlelist-1) | Obtains the applications installed by a specified user on a device. This API uses a promise to return the result. |
 | [getInstalledBundleList](arkts-mdm-bundlemanager-getinstalledbundlelist-f.md#getinstalledbundlelist-2) | Obtains the list of applications installed by a specified user based on the specified **bundleInfoGetFlag**. This API uses a promise to return the result. |
 | [getInstalledBundleStorageStats](arkts-mdm-bundlemanager-getinstalledbundlestoragestats-f.md#getinstalledbundlestoragestats-1) | Obtains the storage usage of installed applications of a specified user on a device. This API uses a promise to return the result. |
-| [install](arkts-mdm-bundlemanager-install-f.md#install-3) | Installs specified applications. This API uses a promise to return the result. |
+| [install](arkts-mdm-bundlemanager-install-f.md#install-1) | Installs specified applications. This API uses a promise to return the result. |
 | [installExistedApp](arkts-mdm-bundlemanager-installexistedapp-f.md#installexistedapp-1) | Install an existing app for a specified user. |
 | [installForResult](arkts-mdm-bundlemanager-installforresult-f.md#installforresult-1) | Installs the application bundle in the specified path and returns the installation result. This API uses a promise to return the result. |
 | [installMarketApps](arkts-mdm-bundlemanager-installmarketapps-f.md#installmarketapps-1) | Downloads and installs an application from AppGallery. |
@@ -50,7 +50,7 @@ import { bundleManager } from '@kit.MDMKit';
 | [removeDisallowedUninstallBundlesSync](arkts-mdm-bundlemanager-removedisalloweduninstallbundlessync-f.md#removedisalloweduninstallbundlessync-1) | Removes the applications that cannot be uninstalled by the current or specified user through the specified device administrator application. |
 | [removeInstallationAllowedAppDistributionTypes](arkts-mdm-bundlemanager-removeinstallationallowedappdistributiontypes-f.md#removeinstallationallowedappdistributiontypes-1) | Removes the distribution type of an application. If only some distribution types in the array are removed, the current device can install applications of the remaining distribution types in the array, but cannot install applications of the distribution types not included in [AppDistributionType](arkts-mdm-bundlemanager-appdistributiontype-e.md). |
 | [setDefaultApplication](arkts-mdm-bundlemanager-setdefaultapplication-f.md#setdefaultapplication-1) | Sets the default application for the specified type. |
-| [uninstall](arkts-mdm-bundlemanager-uninstall-f.md#uninstall-5) | Uninstalls a specified bundle of the current or specified user. The **isKeepData** parameter specifies whether to retain the bundle data. This API uses a promise to return the result. After the API is successfully called, the application is uninstalled, and the data is retained or deleted based on the **isKeepData** parameter. |
+| [uninstall](arkts-mdm-bundlemanager-uninstall-f.md#uninstall-1) | Uninstalls a specified bundle of the current or specified user. The **isKeepData** parameter specifies whether to retain the bundle data. This API uses a promise to return the result. After the API is successfully called, the application is uninstalled, and the data is retained or deleted based on the **isKeepData** parameter. |
 
 <!--Del-->
 ### Functions(System API)

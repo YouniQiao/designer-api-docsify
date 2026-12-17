@@ -16,7 +16,7 @@ Unbinds a device. Before calling this method, you must call **bindDriverWithDevi
 
 **Since:** 19
 
-**Required permissions:** ohos.permission.ACCESS_DDK_DRIVERS
+**Required permissions:** [ohos.permission.ACCESS_DDK_DRIVERS](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_ddk_drivers)
 
 <!--Device-deviceManager-function unbindDriverWithDeviceId(deviceId: long): Promise<int>--><!--Device-deviceManager-function unbindDriverWithDeviceId(deviceId: long): Promise<int>-End-->
 

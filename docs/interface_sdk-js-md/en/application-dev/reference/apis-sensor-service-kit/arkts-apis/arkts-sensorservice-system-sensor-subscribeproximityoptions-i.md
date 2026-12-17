@@ -34,6 +34,13 @@ Callback invoked when an API call fails. The callback parameters are **data** of
 
 **Type:** (data: string, code: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | string | Yes |  |
+| code | number | Yes |  |
+
 **Since:** 3
 
 **Deprecated since:** 8
@@ -55,6 +62,12 @@ success: (data: ProximityResponse) => void
 Callback function invoked when the proximity sensor data changes. The callback parameter is a **ProximityResponse** object.
 
 **Type:** (data: ProximityResponse) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | [ProximityResponse](arkts-sensorservice-system-sensor-proximityresponse-i.md) | Yes |  |
 
 **Since:** 3
 

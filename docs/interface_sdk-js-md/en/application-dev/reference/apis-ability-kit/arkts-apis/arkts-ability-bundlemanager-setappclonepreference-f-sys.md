@@ -16,7 +16,7 @@ Sets the app clone preference based on the given bundle name. This API uses a pr
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.MANAGE_CLONE_BUNDLE_PREFERENCES
+**Required permissions:** [ohos.permission.MANAGE_CLONE_BUNDLE_PREFERENCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_clone_bundle_preferences)
 
 **Model restriction:** This API can be used only in the stage model.
 

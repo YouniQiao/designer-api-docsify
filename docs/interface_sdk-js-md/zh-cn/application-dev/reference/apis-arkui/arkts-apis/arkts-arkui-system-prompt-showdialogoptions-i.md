@@ -48,6 +48,13 @@ cancel?: (data: string, code: string) => void
 
 **类型：** (data: string, code: string) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | string | 是 |  |
+| code | string | 是 |  |
+
 **起始版本：** 3
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
@@ -67,6 +74,12 @@ complete?: (data: string) => void
 接口调用结束的回调函数。
 
 **类型：** (data: string) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | string | 是 |  |
 
 **起始版本：** 3
 
@@ -107,6 +120,12 @@ success?: (data: ShowDialogSuccessResponse) => void
 接口调用成功的回调函数。
 
 **类型：** (data: ShowDialogSuccessResponse) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [ShowDialogSuccessResponse](arkts-arkui-system-prompt-showdialogsuccessresponse-i.md) | 是 |  |
 
 **起始版本：** 3
 

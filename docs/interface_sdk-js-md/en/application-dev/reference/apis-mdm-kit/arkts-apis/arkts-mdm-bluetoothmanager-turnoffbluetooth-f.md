@@ -16,7 +16,7 @@ Disables Bluetooth. After Bluetooth is disabled, the user can manually enable it
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_BLUETOOTH
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_BLUETOOTH](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_bluetooth)
 
 **Model restriction:** This API can be used only in the stage model.
 

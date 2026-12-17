@@ -258,7 +258,7 @@ const diskSN: string
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.ACCESS_DISK_PHY_INFO
+**需要权限：** [ohos.permission.ACCESS_DISK_PHY_INFO](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_disk_phy_info)
 
 <!--Device-deviceInfo-const diskSN: string--><!--Device-deviceInfo-const diskSN: string-End-->
 
@@ -810,7 +810,7 @@ const serial: string
 
 **起始版本：** 6
 
-**需要权限：** ohos.permission.sec.ACCESS_UDID
+**需要权限：** [ohos.permission.sec.ACCESS_UDID](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionsecaccess_udid)
 
 <!--Device-deviceInfo-const serial: string--><!--Device-deviceInfo-const serial: string-End-->
 
@@ -852,7 +852,7 @@ const udid: string
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.sec.ACCESS_UDID
+**需要权限：** [ohos.permission.sec.ACCESS_UDID](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionsecaccess_udid)
 
 <!--Device-deviceInfo-const udid: string--><!--Device-deviceInfo-const udid: string-End-->
 

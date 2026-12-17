@@ -97,12 +97,15 @@ import { camera } from '@kit.CameraKit';
 | [Photo](arkts-camera-camera-photo-i.md) | 全质量图对象。 |
 | [PhotoCaptureSetting](arkts-camera-camera-photocapturesetting-i.md) | 拍摄照片的设置。 |
 | [PhotoOutput](arkts-camera-camera-photooutput-i.md) | 拍照会话中使用的输出信息。 |
-| [PhotoSession](arkts-camera-camera-photosession-i.md) | 普通拍照模式会话类，提供了对闪光灯、曝光、白平衡、对焦、变焦、色彩空间、微距、手动曝光、手动对焦、手动ISO、光学防抖及光圈的操作。 |
+| [PhotoSession](arkts-camera-camera-photosession-i.md) | 拍照会话继承自[Session](arkts-camera-camera-session-i.md)，主要用于输出高画质效果的照片。使用该会话时，需要添加相机输入[CameraInput](arkts-camera-camera-camerainput-i.md) 和拍照输出[PhotoOutput](arkts-camera-camera-photooutput-i.md)等。 |
 | [PhysicalAperture](arkts-camera-camera-physicalaperture-i.md) | 物理光圈对象。 |
 | [Point](arkts-camera-camera-point-i.md) | 点坐标用于对焦和曝光配置。 |
 | [PreviewOutput](arkts-camera-camera-previewoutput-i.md) | 预览输出类。 |
 | [Profile](arkts-camera-camera-profile-i.md) | 相机配置信息项。 |
 | [Rect](arkts-camera-camera-rect-i.md) | 相机矩形。用于各类检测对象的矩形框绘制。返回的检测点坐标系以设备充电口在右侧时的横向设备方向为基准。该坐标系左上角为（0，0），右下角为（1，1），其中（topLeftX，topLeftY）表示矩形区域的左上角坐标，width和height分别表示矩形区域的宽和高。因此在实际使用中根据业务诉求需要裁剪或者选择人脸区域时，必须将矩形区域的x坐标和y坐标分别乘以实际相机预览输出流的宽和高，即可得到裁剪后的人脸矩形区域。 |
+| [SceneDetection](arkts-camera-camera-scenedetection-i.md) | 相机场景检测是指在识别到对应场景后，可以通过监听接口获取对应的场景信息，由应用按需启用针对该场景的功能增强，比如，在检测到暗光增强场景后，系统将该场景信息返回给应用，应用启用该增强特性后，相机会拉长曝光时长，以提升暗光的拍摄效果。继承[SceneDetectionQuery](arkts-camera-camera-scenedetectionquery-i.md)。 |
+| [SceneDetectionQuery](arkts-camera-camera-scenedetectionquery-i.md) | 场景检测查询能力。 |
+| [SceneFeatureDetectionResult](arkts-camera-camera-scenefeaturedetectionresult-i.md) | 场景检测结果信息。 |
 | [SecureSession](arkts-camera-camera-securesession-i.md) | 安全模式会话类，提供了对闪光灯、曝光、白平衡、对焦、变焦的操作。 |
 | [Session](arkts-camera-camera-session-i.md) | 会话类，保存一次相机运行所需要的所有资源[CameraInput](arkts-camera-camera-camerainput-i.md)、[CameraOutput](arkts-camera-camera-cameraoutput-i.md)，并向相机设备申请完成相机功能（录像，拍照）。 |
 | [Size](arkts-camera-camera-size-i.md) | 尺寸参数。 |
@@ -177,7 +180,7 @@ import { camera } from '@kit.CameraKit';
 | [PhotoConflictFunctions](arkts-camera-camera-photoconflictfunctions-i-sys.md) | 拍照冲突功能对象。 |
 | [PhotoFunctions](arkts-camera-camera-photofunctions-i-sys.md) | 拍照功能对象。 |
 | [PhotoOutput](arkts-camera-camera-photooutput-i-sys.md) | 拍照会话中使用的输出信息。 |
-| [PhotoSession](arkts-camera-camera-photosession-i-sys.md) | 普通拍照模式会话类，提供了对闪光灯、曝光、白平衡、对焦、变焦、色彩空间、微距、手动曝光、手动对焦、手动ISO、光学防抖及光圈的操作。 |
+| [PhotoSession](arkts-camera-camera-photosession-i-sys.md) | 拍照会话继承自[Session](arkts-camera-camera-session-i.md)，主要用于输出高画质效果的照片。使用该会话时，需要添加相机输入[CameraInput](arkts-camera-camera-camerainput-i.md) 和拍照输出[PhotoOutput](arkts-camera-camera-photooutput-i.md)等。 |
 | [PhotoSessionForSys](arkts-camera-camera-photosessionforsys-i-sys.md) | 系统应用的拍照会话类，用于设置普通拍照模式的参数，并保存运行相机所需的全部[CameraInput](arkts-camera-camera-camerainput-i.md) 和 [CameraOutput](arkts-camera-camera-cameraoutput-i.md) 实例。继承自[Session](arkts-camera-camera-session-i.md)。 |
 | [Portrait](arkts-camera-camera-portrait-i-sys.md) | 提供人像拍照设置相关接口。 |
 | [PortraitPhotoConflictFunctions](arkts-camera-camera-portraitphotoconflictfunctions-i-sys.md) | 人像拍照冲突功能对象。 |
@@ -191,9 +194,7 @@ import { camera } from '@kit.CameraKit';
 | [QuickShotPhotoSession](arkts-camera-camera-quickshotphotosession-i-sys.md) | 快拍拍照会话对象。 |
 | [QuickThumbnail](arkts-camera-camera-quickthumbnail-i-sys.md) | 快速缩略图对象。 |
 | [RGBBias](arkts-camera-camera-rgbbias-i-sys.md) | RGB 偏置值。 |
-| [SceneDetection](arkts-camera-camera-scenedetection-i-sys.md) | 提供场景检测能力。 |
-| [SceneDetectionQuery](arkts-camera-camera-scenedetectionquery-i-sys.md) | 提供场景检测与查询能力。 |
-| [SceneFeatureDetectionResult](arkts-camera-camera-scenefeaturedetectionresult-i-sys.md) | 场景特性检测结果。 |
+| [SceneDetection](arkts-camera-camera-scenedetection-i-sys.md) | 相机场景检测是指在识别到对应场景后，可以通过监听接口获取对应的场景信息，由应用按需启用针对该场景的功能增强，比如，在检测到暗光增强场景后，系统将该场景信息返回给应用，应用启用该增强特性后，相机会拉长曝光时长，以提升暗光的拍摄效果。继承[SceneDetectionQuery](arkts-camera-camera-scenedetectionquery-i.md)。 |
 | [Session](arkts-camera-camera-session-i-sys.md) | 会话类，保存一次相机运行所需要的所有资源[CameraInput](arkts-camera-camera-camerainput-i.md)、[CameraOutput](arkts-camera-camera-cameraoutput-i.md)，并向相机设备申请完成相机功能（录像，拍照）。 |
 | [SettingParam](arkts-camera-camera-settingparam-i-sys.md) | 定义用于预热图像的效果参数。 |
 | [SketchStatusData](arkts-camera-camera-sketchstatusdata-i-sys.md) | 定义画中画状态数据。 |
@@ -250,6 +251,7 @@ import { camera } from '@kit.CameraKit';
 | [PreconfigType](arkts-camera-camera-preconfigtype-e.md) | 枚举，提供预配置的类型。 |
 | [QualityLevel](arkts-camera-camera-qualitylevel-e.md) | 枚举，图片质量。 |
 | [QualityPrioritization](arkts-camera-camera-qualityprioritization-e.md) | 枚举，录像质量优先级。 |
+| [SceneFeatureType](arkts-camera-camera-scenefeaturetype-e.md) | 枚举，场景特性。 |
 | [SceneMode](arkts-camera-camera-scenemode-e.md) | 枚举，相机模式。 |
 | [SensorColorFilterArrangement](arkts-camera-camera-sensorcolorfilterarrangement-e.md) | 枚举，传感器颜色滤镜排列方式。 |
 | [SmoothZoomMode](arkts-camera-camera-smoothzoommode-e.md) | 平滑变焦模式。 |

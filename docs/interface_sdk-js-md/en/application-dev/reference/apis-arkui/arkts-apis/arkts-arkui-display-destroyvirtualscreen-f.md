@@ -16,7 +16,7 @@ Destroys a virtual screen. This API uses a promise to return the result.
 
 **Since:** 16
 
-**Required permissions:** ohos.permission.ACCESS_VIRTUAL_SCREEN
+**Required permissions:** [ohos.permission.ACCESS_VIRTUAL_SCREEN](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_virtual_screen)
 
 <!--Device-display-function destroyVirtualScreen(screenId: long): Promise<void>--><!--Device-display-function destroyVirtualScreen(screenId: long): Promise<void>-End-->
 

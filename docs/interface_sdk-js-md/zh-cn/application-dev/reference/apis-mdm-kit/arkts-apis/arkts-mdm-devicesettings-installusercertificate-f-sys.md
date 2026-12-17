@@ -20,7 +20,7 @@ function installUserCertificate(admin: Want, certificate: CertBlob, callback: As
 
 **替代接口：** [installUserCertificate](arkts-mdm-securitymanager-installusercertificate-f.md)
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_CERTIFICATE
+**需要权限：** [ohos.permission.ENTERPRISE_MANAGE_CERTIFICATE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_certificate)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -47,7 +47,7 @@ function installUserCertificate(admin: Want, certificate: CertBlob, callback: As
 | [9201001](../errorcode-enterpriseDeviceManager.md#9201001-管理证书失败) | Failed to manage the certificate. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **示例**
@@ -99,7 +99,7 @@ function installUserCertificate(admin: Want, certificate: CertBlob): Promise<str
 
 **替代接口：** [installUserCertificate](arkts-mdm-securitymanager-installusercertificate-f.md)
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_CERTIFICATE
+**需要权限：** [ohos.permission.ENTERPRISE_MANAGE_CERTIFICATE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_certificate)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -131,7 +131,7 @@ function installUserCertificate(admin: Want, certificate: CertBlob): Promise<str
 | [9201001](../errorcode-enterpriseDeviceManager.md#9201001-管理证书失败) | Failed to manage the certificate. |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **示例**

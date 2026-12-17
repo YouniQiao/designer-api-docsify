@@ -32,6 +32,13 @@ Callback invoked when an API call fails. The callback parameters are **data** of
 
 **Type:** (data: string, code: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | string | Yes |  |
+| code | number | Yes |  |
+
 **Since:** 3
 
 **Deprecated since:** 8
@@ -53,6 +60,12 @@ success: (data: BarometerResponse) => void
 Callback invoked when the barometric pressure sensor data changes. The callback parameter is a **BarometerResponse** object.
 
 **Type:** (data: BarometerResponse) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| data | [BarometerResponse](arkts-sensorservice-system-sensor-barometerresponse-i.md) | Yes |  |
 
 **Since:** 3
 

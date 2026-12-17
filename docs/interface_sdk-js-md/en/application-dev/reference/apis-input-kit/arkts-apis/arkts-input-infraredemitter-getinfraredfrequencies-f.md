@@ -16,7 +16,7 @@ Queries the frequency range of the infrared signals supported by the device. It 
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.MANAGE_INPUT_INFRARED_EMITTER
+**Required permissions:** [ohos.permission.MANAGE_INPUT_INFRARED_EMITTER](../../../security/AccessToken/permissions-for-all.md#ohospermissionmanage_input_infrared_emitter)
 
 <!--Device-infraredEmitter-function getInfraredFrequencies(): Array<InfraredFrequency>--><!--Device-infraredEmitter-function getInfraredFrequencies(): Array<InfraredFrequency>-End-->
 

@@ -20,7 +20,7 @@ Deletes a contact. This API uses an asynchronous callback to return the result.
 
 **Substitutes:** [deleteContact](#deletecontact-2)(context: Context, key: string, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.WRITE_CONTACTS
+**Required permissions:** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function deleteContact(key: string, callback: AsyncCallback<void>): void--><!--Device-contact-function deleteContact(key: string, callback: AsyncCallback<void>): void-End-->
 
@@ -65,7 +65,7 @@ Deletes a contact. This API uses an asynchronous callback to return the result.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.WRITE_CONTACTS
+**Required permissions:** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function deleteContact(context: Context, key: string, callback: AsyncCallback<void>): void--><!--Device-contact-function deleteContact(context: Context, key: string, callback: AsyncCallback<void>): void-End-->
 
@@ -127,7 +127,7 @@ Deletes a contact. This API uses a promise to return the result.
 
 **Substitutes:** [deleteContact](#deletecontact-4)(context: Context, key: string)
 
-**Required permissions:** ohos.permission.WRITE_CONTACTS
+**Required permissions:** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function deleteContact(key: string): Promise<void>--><!--Device-contact-function deleteContact(key: string): Promise<void>-End-->
 
@@ -171,7 +171,7 @@ Deletes a contact. This API uses a promise to return the result.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.WRITE_CONTACTS
+**Required permissions:** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function deleteContact(context: Context, key: string): Promise<void>--><!--Device-contact-function deleteContact(context: Context, key: string): Promise<void>-End-->
 

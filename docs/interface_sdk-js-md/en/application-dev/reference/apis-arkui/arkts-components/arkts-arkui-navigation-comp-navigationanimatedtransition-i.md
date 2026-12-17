@@ -48,6 +48,12 @@ Callback invoked when the transition is complete.
 
 **Type:** (success: boolean) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| success | boolean | Yes | whether the transition is successful. |
+
 **Since:** 11
 
 **Model restriction:** This API can be used only in the stage model.
@@ -93,6 +99,12 @@ transition: (transitionProxy: NavigationTransitionProxy) => void
 Callback for executing the custom transition animation.
 
 **Type:** (transitionProxy: NavigationTransitionProxy) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| transitionProxy | [NavigationTransitionProxy](arkts-arkui-navigation-comp-navigationtransitionproxy-i.md) | Yes | proxy for the custom transition animation. |
 
 **Since:** 11
 

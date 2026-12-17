@@ -32,7 +32,7 @@ Multiple UIExtensionAbility instances can be preloaded. Each time a formal load 
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.PRELOAD_UI_EXTENSION_ABILITY
+**Required permissions:** [ohos.permission.PRELOAD_UI_EXTENSION_ABILITY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpreload_ui_extension_ability)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -234,7 +234,7 @@ registerAbilityLifecycleCallback(abilityLifecycleCallback: AbilityLifecycleCallb
 
 Registers a listener to monitor the ability lifecycle of the application. This API uses an asynchronous callback to return the result.
 
-<p>**NOTE:**  <br>It can be called only by the main thread. </p>
+<p>**NOTE:** <br>It can be called only by the main thread. </p>
 
 **Since:** 9
 
@@ -401,7 +401,7 @@ unregisterAbilityLifecycleCallback(callbackId: number, callback: AsyncCallback<v
 
 Unregisters the listener that monitors the ability lifecycle of the application. This API uses an asynchronous callback to return the result.
 
-<p>**NOTE:**  <br>It can be called only by the main thread. </p>
+<p>**NOTE:** <br>It can be called only by the main thread. </p>
 
 **Since:** 9
 
@@ -463,7 +463,7 @@ unregisterAbilityLifecycleCallback(callbackId: number): Promise<void>
 
 Unregisters a listener for the lifecycle of a UIAbility within the application. This API uses a promise to return the result. It can be called only on the main thread.
 
-<p>**NOTE:**  <br>It can be called only by the main thread. </p>
+<p>**NOTE:** <br>It can be called only by the main thread. </p>
 
 **Since:** 9
 

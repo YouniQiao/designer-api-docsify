@@ -354,19 +354,19 @@ roundingMode?: string
 
 Rounding mode. The value can be:
 
-- **ceil**: rounding up.  
-- **floor**: rounding down.  
-- **expand**: rounding away from 0.  
-- **trunc**: rounding toward 0.  
-- **halfCeil**: half-rounding up; that is, rounding up when the decimal number is greater than or equal to half  
-of the increment, and rounding down otherwise.  
-- **halfFloor**: half-rounding down; that is, rounding up when the decimal number is greater than half of the  
-increment, and rounding down otherwise.  
-- **halfExpand**: half-rounding away from 0; that is, rounding away from 0 when the decimal number is greater  
-than or equal to half of the increment, and rounding toward 0 otherwise.  
-- **halfTrunc**: half-rounding toward 0; that is, rounding away from 0 when the decimal number is greater than  
-half of the increment, and rounding toward 0 otherwise.  
-- "halfEven": half-rounding to the nearest even number; that is, rounding away from 0 when the decimal number is  
+- **ceil**: rounding up. 
+- **floor**: rounding down. 
+- **expand**: rounding away from 0. 
+- **trunc**: rounding toward 0. 
+- **halfCeil**: half-rounding up; that is, rounding up when the decimal number is greater than or equal to half 
+of the increment, and rounding down otherwise. 
+- **halfFloor**: half-rounding down; that is, rounding up when the decimal number is greater than half of the 
+increment, and rounding down otherwise. 
+- **halfExpand**: half-rounding away from 0; that is, rounding away from 0 when the decimal number is greater 
+than or equal to half of the increment, and rounding toward 0 otherwise. 
+- **halfTrunc**: half-rounding toward 0; that is, rounding away from 0 when the decimal number is greater than 
+half of the increment, and rounding toward 0 otherwise. 
+- "halfEven": half-rounding to the nearest even number; that is, rounding away from 0 when the decimal number is 
 greater than half of the increment, rounding toward 0 when the decimal number is less than half of the increment, and rounding to the nearest even number when the decimal number is exactly half of the increment.
 
 The default value is **halfExpand**.
@@ -413,9 +413,9 @@ signDisplay?: string
 
 Number sign display format. The value can be:
 
-- "auto": automatically determines whether to display the plus or minus sign.  
-- "never": do not display the plus or minus sign.  
-- "always": always displays the plus or minus sign.  
+- "auto": automatically determines whether to display the plus or minus sign. 
+- "never": do not display the plus or minus sign. 
+- "always": always displays the plus or minus sign. 
 - "exceptZero": displays the plus or minus sign for all values except 0.
 
 Default value: **"auto"**

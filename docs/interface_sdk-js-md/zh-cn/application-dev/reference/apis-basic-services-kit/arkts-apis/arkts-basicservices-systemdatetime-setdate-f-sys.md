@@ -20,7 +20,7 @@ function setDate(date: Date, callback: AsyncCallback<void>): void
 
 **替代接口：** [setTime](arkts-basicservices-systemdatetime-settime-f-sys.md)(time: number, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.SET_TIME
+**需要权限：** [ohos.permission.SET_TIME](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_time)
 
 <!--Device-systemDateTime-function setDate(date: Date, callback: AsyncCallback<void>): void--><!--Device-systemDateTime-function setDate(date: Date, callback: AsyncCallback<void>): void-End-->
 
@@ -81,7 +81,7 @@ function setDate(date: Date): Promise<void>
 
 **替代接口：** [setTime](arkts-basicservices-systemdatetime-settime-f-sys.md)(time: number, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.SET_TIME
+**需要权限：** [ohos.permission.SET_TIME](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_time)
 
 <!--Device-systemDateTime-function setDate(date: Date): Promise<void>--><!--Device-systemDateTime-function setDate(date: Date): Promise<void>-End-->
 

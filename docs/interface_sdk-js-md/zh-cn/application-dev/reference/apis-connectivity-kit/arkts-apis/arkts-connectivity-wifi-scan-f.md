@@ -24,7 +24,7 @@ function scan(): boolean
 
 **替代接口：** [scan](arkts-connectivity-wifimanager-scan-f.md)
 
-**需要权限：** ohos.permission.SET_WIFI_INFO and ohos.permission.LOCATION
+**需要权限：** [ohos.permission.SET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_wifi_info) and [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-wifi-function scan(): boolean--><!--Device-wifi-function scan(): boolean-End-->
 

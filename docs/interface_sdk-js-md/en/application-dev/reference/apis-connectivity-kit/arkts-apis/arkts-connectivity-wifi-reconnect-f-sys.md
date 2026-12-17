@@ -20,7 +20,7 @@ Re-connects to current network.
 
 **Substitutes:** [reconnect](arkts-connectivity-wifimanager-reconnect-f-sys.md)
 
-**Required permissions:** ohos.permission.SET_WIFI_INFO and ohos.permission.MANAGE_WIFI_CONNECTION
+**Required permissions:** [ohos.permission.SET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_wifi_info) and [ohos.permission.MANAGE_WIFI_CONNECTION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_connection)
 
 <!--Device-wifi-function reconnect(): boolean--><!--Device-wifi-function reconnect(): boolean-End-->
 

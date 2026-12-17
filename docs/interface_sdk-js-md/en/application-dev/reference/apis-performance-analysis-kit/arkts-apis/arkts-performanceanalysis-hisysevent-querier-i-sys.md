@@ -30,6 +30,13 @@ Callback used to return the query result statistics: (reason: int, total: int) =
 
 **Type:** (reason: number, total: number) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| reason | number | Yes |  |
+| total | number | Yes |  |
+
 **Since:** 9
 
 <!--Device-Querier-onComplete: (reason: int, total: int) => void--><!--Device-Querier-onComplete: (reason: int, total: int) => void-End-->
@@ -47,6 +54,12 @@ onQuery: (infos: SysEventInfo[]) => void
 Callback used to return the queried system events: (infos: [SysEventInfo](arkts-performanceanalysis-hisysevent-syseventinfo-i-sys.md)[]) =&gt; void.
 
 **Type:** (infos: SysEventInfo[]) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| infos | [SysEventInfo](arkts-performanceanalysis-hisysevent-syseventinfo-i-sys.md)[] | Yes |  |
 
 **Since:** 9
 

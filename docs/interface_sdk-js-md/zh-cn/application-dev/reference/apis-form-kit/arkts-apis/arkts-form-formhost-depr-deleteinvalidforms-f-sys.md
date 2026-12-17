@@ -20,7 +20,7 @@ function deleteInvalidForms(formIds: Array<string>, callback: AsyncCallback<numb
 
 **替代接口：** [deleteInvalidForms](arkts-form-formhost-deleteinvalidforms-f-sys.md)
 
-**需要权限：** ohos.permission.REQUIRE_FORM
+**需要权限：** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function deleteInvalidForms(formIds: Array<string>, callback: AsyncCallback<number>): void--><!--Device-formHost-function deleteInvalidForms(formIds: Array<string>, callback: AsyncCallback<number>): void-End-->
 
@@ -68,7 +68,7 @@ function deleteInvalidForms(formIds: Array<string>): Promise<number>
 
 **替代接口：** [deleteInvalidForms](arkts-form-formhost-deleteinvalidforms-f-sys.md)
 
-**需要权限：** ohos.permission.REQUIRE_FORM
+**需要权限：** [ohos.permission.REQUIRE_FORM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrequire_form)
 
 <!--Device-formHost-function deleteInvalidForms(formIds: Array<string>): Promise<number>--><!--Device-formHost-function deleteInvalidForms(formIds: Array<string>): Promise<number>-End-->
 

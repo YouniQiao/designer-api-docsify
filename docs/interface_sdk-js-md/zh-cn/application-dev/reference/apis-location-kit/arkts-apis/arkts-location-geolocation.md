@@ -8,7 +8,7 @@
 
 **替代接口：** [geoLocationManager](arkts-location-geolocationmanager.md)
 
-**需要权限：** ohos.permission.LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-unnamed-declare namespace geolocation--><!--Device-unnamed-declare namespace geolocation-End-->
 

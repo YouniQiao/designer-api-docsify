@@ -34,7 +34,7 @@ Difference from **onTemplateChange**: **getTemplateStatus** is used to obtain a 
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.USE_USER_IDM
+**Required permissions:** [ohos.permission.USE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_idm)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -66,7 +66,7 @@ Unsubscribes from the available companion device status change. The **callback**
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.USE_USER_IDM
+**Required permissions:** [ohos.permission.USE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_idm)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -98,7 +98,7 @@ Unsubscribes from the continuous authentication status change event of the compa
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.USE_USER_IDM
+**Required permissions:** [ohos.permission.USE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_idm)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -130,7 +130,7 @@ Unsubscribes from template status changes.
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.USE_USER_IDM
+**Required permissions:** [ohos.permission.USE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_idm)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -164,7 +164,7 @@ Trigger mechanism: the callback is triggered when the list of companion devices 
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.USE_USER_IDM
+**Required permissions:** [ohos.permission.USE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_idm)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -198,7 +198,7 @@ Continuous authentication: The continuous authentication status indicates whethe
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.USE_USER_IDM
+**Required permissions:** [ohos.permission.USE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_idm)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -234,7 +234,7 @@ Trigger timing: triggered when the template status changes, including changes to
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.USE_USER_IDM
+**Required permissions:** [ohos.permission.USE_USER_IDM](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_idm)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -14,12 +14,12 @@ function open(portId: number): void
 
 Opens a serial port device. Before calling this API, you need to call [requestSerialRight](arkts-basicservices-serialmanager-requestserialright-f.md) to request the permission. After calling this API, you need to call [close](arkts-basicservices-serialmanager-close-f.md) to close the serial port. After the API is successfully called, you can perform operations such as read/write and parameter configuration on the serial port.
 
-**Prerequisites**  
-- You have called getPortList to obtain the port number.  
+**Prerequisites** 
+- You have called getPortList to obtain the port number. 
 - Call requestSerialRight to request the access permission.
 
-**API called in pairs**  
-- This API must be used with close in pairs.  
+**API called in pairs** 
+- This API must be used with close in pairs. 
 - After the serial port is opened, you must call **close()** to close the serial port and release resources.
 
 **Since:** 19

@@ -16,7 +16,7 @@ Checks whether Do Not Disturb is enabled on this device. The Do Not Disturb stat
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.GET_DONOTDISTURB_STATE
+**Required permissions:** [ohos.permission.GET_DONOTDISTURB_STATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_donotdisturb_state)
 
 **Model restriction:** This API can be used only in the stage model.
 

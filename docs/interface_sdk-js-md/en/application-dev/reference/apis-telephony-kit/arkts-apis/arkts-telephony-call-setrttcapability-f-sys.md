@@ -16,7 +16,7 @@ Set rtt capability.
 
 **Since:** 22
 
-**Required permissions:** ohos.permission.PLACE_CALL
+**Required permissions:** [ohos.permission.PLACE_CALL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionplace_call)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 

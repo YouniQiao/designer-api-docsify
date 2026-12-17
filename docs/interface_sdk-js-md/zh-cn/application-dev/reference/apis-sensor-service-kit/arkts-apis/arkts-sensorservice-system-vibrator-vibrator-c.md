@@ -12,7 +12,7 @@ export default class Vibrator
 
 **替代接口：** [vibrator/vibrator](arkts-sensorservice-vibrator.md)
 
-**需要权限：** ohos.permission.VIBRATE
+**需要权限：** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 <!--Device-unnamed-export default class Vibrator--><!--Device-unnamed-export default class Vibrator-End-->
 
@@ -46,7 +46,7 @@ static vibrate(options?: VibrateOptions): void
 
 **替代接口：** [startVibration](arkts-sensorservice-vibrator-startvibration-f.md#startvibration-1)(effect: VibrateEffect, attribute: VibrateAttribute, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.VIBRATE
+**需要权限：** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 

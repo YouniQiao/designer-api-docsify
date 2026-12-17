@@ -16,7 +16,7 @@ Remove the network share MAC address.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_WIFI
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_WIFI](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_wifi)
 
 **Model restriction:** This API can be used only in the stage model.
 

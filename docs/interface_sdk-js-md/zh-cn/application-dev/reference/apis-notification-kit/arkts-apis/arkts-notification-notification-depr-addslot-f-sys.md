@@ -20,7 +20,7 @@ function addSlot(slot: NotificationSlot, callback: AsyncCallback<void>): void
 
 **替代接口：** [addSlot](arkts-notification-notificationmanager-addslot-f-sys.md#addslot-1)(slot: NotificationSlot, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function addSlot(slot: NotificationSlot, callback: AsyncCallback<void>): void--><!--Device-notification-function addSlot(slot: NotificationSlot, callback: AsyncCallback<void>): void-End-->
 
@@ -74,7 +74,7 @@ function addSlot(slot: NotificationSlot): Promise<void>
 
 **替代接口：** [addSlot](arkts-notification-notificationmanager-addslot-f-sys.md#addslot-2)(slot: NotificationSlot)
 
-**需要权限：** ohos.permission.NOTIFICATION_CONTROLLER
+**需要权限：** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notification-function addSlot(slot: NotificationSlot): Promise<void>--><!--Device-notification-function addSlot(slot: NotificationSlot): Promise<void>-End-->
 

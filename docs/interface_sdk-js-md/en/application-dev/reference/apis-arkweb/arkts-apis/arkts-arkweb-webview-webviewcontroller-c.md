@@ -1450,7 +1450,11 @@ struct WebComponent {
 static customizeSchemes(schemes: Array<WebCustomScheme>): void
 ```
 
-Grants the cross-domain request and fetch request permissions for custom protocol URLs to the web kernel. When the Web performs a cross-domain fetch of a custom protocol URL, the fetch request can be intercepted by the [onInterceptRequest](../arkts-components/arkts-arkweb-web-comp-attribute.md#oninterceptrequest) event API, so that developers can further process the request. It is recommended to call this API before any **Web** component is initialized.
+Grant the permission for cross-domain requests and fetch requests of user-defined protocol URLs to the web kernel. When the web system fetches the URL of a user-defined protocol across domains, the fetch request can be intercepted by the [onInterceptRequest](../arkts-components/arkts-arkweb-web-comp-attribute.md#oninterceptrequest) event interface so that developers can further process the request.
+
+> **NOTE:** 
+> 
+> - This interface must be invoked before any web component is initialized.Otherwise, the error code 17100020 is thrown.
 
 **Since:** 9
 
@@ -1471,7 +1475,7 @@ Grants the cross-domain request and fetch request permissions for custom protoco
 | Error Code ID | Error Message |
 | --- | --- |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. |
-| [17100020](../errorcode-webview.md#17100020-failed-to-register-custom-schemes) | Failed to register custom schemes.<br>**Applicable version:** 12 and later |
+| [17100020](../errorcode-webview.md#17100020-failed-to-register-custom-schemes) | Failed to register custom schemes. Custom schemes cannot be registered after the WebView engine has been initialized.<br>**Applicable version:** 12 and later |
 
 **Examples**
 
@@ -1517,7 +1521,11 @@ struct WebComponent {
 static customizeSchemes(schemes: Array<WebCustomScheme>, lazyInitWebEngine: boolean): void
 ```
 
-Grants the cross-domain request and fetch request permissions for custom protocol URLs to the web kernel. When the Web performs a cross-domain fetch of a custom protocol URL, the fetch request can be intercepted by the [onInterceptRequest](../arkts-components/arkts-arkweb-web-comp-attribute.md#oninterceptrequest) event API, so that developers can further process the request. It is recommended to call this API before any **Web** component is initialized.
+Grant the permission for cross-domain requests and fetch requests of user-defined protocol URLs to the web kernel. When the web system fetches the URL of a user-defined protocol across domains, the fetch request can be intercepted by the [onInterceptRequest](../arkts-components/arkts-arkweb-web-comp-attribute.md#oninterceptrequest) event interface so that developers can further process the request.
+
+> **NOTE:** 
+> 
+> - This interface must be invoked before any web component is initialized.Otherwise, the error code 17100020 is thrown.
 
 **Since:** 21
 
@@ -1538,8 +1546,8 @@ Grants the cross-domain request and fetch request permissions for custom protoco
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [17100020](../errorcode-webview.md#17100020-failed-to-register-custom-schemes) | Failed to register custom schemes. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:         1. The length of the schemes array is greater than 10.         2. The character length of the scheme is greater than 32.         3. The character in the scheme is not within the allowed range of lowercase English letters, numbers, and the symbols ".", "+", "-". |
+| [17100020](../errorcode-webview.md#17100020-failed-to-register-custom-schemes) | Failed to register custom schemes. Custom schemes cannot be registered after the WebView engine has been initialized. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes:  1. The length of the schemes array is greater than 10.  2. The character length of the scheme is greater than 32.  3. The character in the scheme is not within the allowed range of lowercase English letters, numbers, and the symbols ".", "+", "-". |
 
 **Examples**
 
@@ -4652,7 +4660,7 @@ After **webview.WebviewController.SetRenderProcessMode(webview.RenderProcessMode
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. 3. Parameter verification failed. |
 | [17100001](../errorcode-webview.md#17100001-webviewcontroller-not-associated-with-a-web-component) | Init error. The WebviewController must be associated with a Web component. |
 | [17100002](../errorcode-webview.md#17100002-incorrect-url-format) | URL error. The webpage corresponding to the URL is invalid, or the URL length exceeds 2*1024*1024.<br>**Applicable version:** 22 and later |
 
@@ -6573,7 +6581,7 @@ The API determines whether to update the existing bytecode cache based on the pr
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Invalid input parameter. Possible causes: 1. Mandatory parameters are left unspecified.         2. Incorrect parameter types. 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Invalid input parameter. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. 3. Parameter verification failed. |
 | [17100001](../errorcode-webview.md#17100001-webviewcontroller-not-associated-with-a-web-component) | Init error. The WebviewController must be associated with a Web component. |
 
 **Examples**
@@ -10439,26 +10447,26 @@ Using setPathAllowingUniversalAccess to relax cross-origin access restrictions o
 1. A subdirectory of the app file directory. (The app file directory is obtained through [Context.filesDir]
 (../../../reference/apis-ability-kit/js-apis-inner-application-context.md#properties) in Ability Kit.) For example:
 
-* /data/storage/el2/base/files/example  
+* /data/storage/el2/base/files/example 
 * /data/storage/el2/base/haps/entry/files/example
 
 2. The app resource directory or its subdirectory.
 (The app resource directory is obtained through [Context.resourceDir] (../../../reference/apis-ability-kit/js-apis-inner-application-context.md#properties) in Ability Kit.) For example:
 
-* /data/storage/el1/bundle/entry/resource/resfile  
+* /data/storage/el1/bundle/entry/resource/resfile 
 * /data/storage/el1/bundle/entry/resource/resfile/example
 
 3. Since API version 21, the app cache directory and its subdirectory are also included.
 (The app cache directory is obtained through [Context.cacheDir] (../../../reference/apis-ability-kit/js-apis-inner-application-context.md#properties) in Ability Kit.) For example:
 
-* /data/storage/el2/base/cache  
-* /data/storage/el2/base/haps/entry/cache/example  
+* /data/storage/el2/base/cache 
+* /data/storage/el2/base/haps/entry/cache/example 
 * The **cache/web** directory is not allowed. If it is included, an exception with the code **401** will be thrown. If the **cache** directory is set, **cache/web** cannot be accessed.
 
 4. Since API version 21, the app temporary directory and its subdirectory are also included.
 (The app temporary directory is obtained through [Context.tempDir] (../../../reference/apis-ability-kit/js-apis-inner-application-context.md#properties) in Ability Kit.) For example:
 
-* /data/storage/el2/base/temp  
+* /data/storage/el2/base/temp 
 * /data/storage/el2/base/haps/entry/temp/example
 
 If a path in the list is not of the preceding paths, error code 401 is reported and the path list fails to be set. When the path list is set to empty, the accessible files for the file protocol are subject to the behavior of the [fileAccess](../arkts-components/arkts-arkweb-web-comp-attribute.md#fileaccess).
@@ -10909,7 +10917,7 @@ For third-party applications that load only trusted web pages, you can disable t
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [17100001](../errorcode-webview.md#17100001-webviewcontroller-not-associated-with-a-web-component) | Init error. Possible causes:         1. Site Isolation mode is already set by the developer.         2. Site Isolation mode cannot be strict in single-render-process mode.         3. Site Isolation mode cannot be changed while Secure Shield mode is active. |
+| [17100001](../errorcode-webview.md#17100001-webviewcontroller-not-associated-with-a-web-component) | Init error. Possible causes:  1. Site Isolation mode is already set by the developer.  2. Site Isolation mode cannot be strict in single-render-process mode.  3. Site Isolation mode cannot be changed while Secure Shield mode is active. |
 
 **Examples**
 
@@ -11035,11 +11043,11 @@ Sets a URL trust list for the Web. Only URLs in the trust list are allowed to be
 
 **Parameters in JSON format**
 
-| Name | Type | Mandatory | Description |  
-| ---- | ---- | ---- | ---- |  
-| scheme | string | No | Optional parameter. The supported protocols are HTTP and HTTPS. |  
-| host | string | Yes | Mandatory parameter. Exact match: the request is allowed only when the host field of the URL exactly matches the rule field. Multiple rules can take effect simultaneously for the same host. |  
-| port | number | No | Optional parameter. If not set, this item is not matched. |  
+| Name | Type | Mandatory | Description | 
+| ---- | ---- | ---- | ---- | 
+| scheme | string | No | Optional parameter. The supported protocols are HTTP and HTTPS. | 
+| host | string | Yes | Mandatory parameter. Exact match: the request is allowed only when the host field of the URL exactly matches the rule field. Multiple rules can take effect simultaneously for the same host. | 
+| port | number | No | Optional parameter. If not set, this item is not matched. | 
 | path | string | No | Optional parameter. If not set, this item is not matched. This field uses prefix matching.For example, in **pathA/pathB/pathC**, all level-3 directories such as **pathC** can be accessed, which must be a complete directory name or file name. Partial matching is not allowed. |
 
 **Since:** 12
@@ -11137,12 +11145,12 @@ Sets a URL trust list for the Web. Only URLs in the trust list are allowed to be
 
 **Parameters in JSON format**
 
-| Name | Type | Mandatory | Description |  
-| ---- | ---- | ---- | ---- |  
-| scheme | string | No | Optional parameter. The supported protocols are HTTP and HTTPS. |  
-| host | string | Yes | Mandatory parameter.<br>When **supportWildcard** is **false**, exact match is used,meaning the URL host field must exactly match the rule field for the request to be allowed. Multiple rules can take effect simultaneously for the same host.<br>When **supportWildcard** is **true**, the wildcard \* can be used for arbitrary string matching. The matching rules are as follows:<br>1. The host is segmented by ".". <br>2. A single wildcard \* matches only one segment. For example, `www.*.com` matches `www.example.com` but not `www.example1.example2.com`.<br>3. Multiple wildcards can be used to match multiple segments. For example, `www.*.*` matches `www.example.com` but not `www.example1.example2.com`. <br>4. Wildcards can only be used alone. Consecutive \* characters or combining \* with other strings is not supported, for example, `**.example.com` or `*ww.example.com`.<br>5. Wildcards cannot be used for IP address matching. For example, `127.0.0.*` cannot match `127.0.0.1`.<br>6. For non-ASCII hosts (such as Chinese domain names), IDN conversion must be performed in advance. |  
-| port | number | No | Optional field. If not set, this item is not matched. |  
-| path | string | No | Optional field. If not set, this item is not matched.<br>When **supportWildcard** is  
+| Name | Type | Mandatory | Description | 
+| ---- | ---- | ---- | ---- | 
+| scheme | string | No | Optional parameter. The supported protocols are HTTP and HTTPS. | 
+| host | string | Yes | Mandatory parameter.<br>When **supportWildcard** is **false**, exact match is used,meaning the URL host field must exactly match the rule field for the request to be allowed. Multiple rules can take effect simultaneously for the same host.<br>When **supportWildcard** is **true**, the wildcard \* can be used for arbitrary string matching. The matching rules are as follows:<br>1. The host is segmented by ".". <br>2. A single wildcard \* matches only one segment. For example, `www.*.com` matches `www.example.com` but not `www.example1.example2.com`.<br>3. Multiple wildcards can be used to match multiple segments. For example, `www.*.*` matches `www.example.com` but not `www.example1.example2.com`. <br>4. Wildcards can only be used alone. Consecutive \* characters or combining \* with other strings is not supported, for example, `**.example.com` or `*ww.example.com`.<br>5. Wildcards cannot be used for IP address matching. For example, `127.0.0.*` cannot match `127.0.0.1`.<br>6. For non-ASCII hosts (such as Chinese domain names), IDN conversion must be performed in advance. | 
+| port | number | No | Optional field. If not set, this item is not matched. | 
+| path | string | No | Optional field. If not set, this item is not matched.<br>When **supportWildcard** is 
 **false**, prefix matching is used. Taking `pathA/pathB/pathC` as an example: all content under the three-level directory `pathA/pathB/pathC` is allowed, where pathC must be a complete directory name or file name. Partial matching is not supported.<br>When **supportWildcard** is **true**, the wildcard \* can be used for arbitrary string matching. The matching rules are as follows:<br>1. The path is segmented by "/". <br>2. If the wildcard \* is not the last segment, it matches only one segment. For example, `pathA/*\/pathD` matches `pathA/pathB/pathD` but not `pathA/pathB/pathC/pathD`.<br>3. If the wildcard \* is the last segment, it can match multiple subsequent segments. For example, `pathA/*` matches `pathA/pathB` and also `pathA/pathB/pathC`; it can also match files such as `pathA/xxx.txt`.<br>4. Wildcards can only be used alone. Multiple \* characters or combining \* with other strings is not supported, for example, `**\/pathA/pathB` or `path*\/pathB/pathC`.<br>5. The URL part in the rule must be URL-encoded. |
 
 **Since:** 24
@@ -11520,7 +11528,7 @@ static setWebDebuggingAccess(webDebuggingAccess: boolean, port: number): void
 
 Sets whether to enable wireless web debugging. By default, wireless web debugging is disabled.
 
-* If no port is specified, this API is equivalent to the[setWebDebuggingAccess](#setwebdebuggingaccess-1) API. In this case, ArkWeb starts a local domain socket listener.  
+* If no port is specified, this API is equivalent to the[setWebDebuggingAccess](#setwebdebuggingaccess-1) API. In this case, ArkWeb starts a local domain socket listener. 
 * When a port is specified, ArkWeb starts a TCP socket listener. In this case, you can debug the web page wirelessly. For details, see [Wireless Debugging](../../../web/web-debugging-with-devtools.md#wireless-debugging).
 
 A port number smaller than 1024 is a well-known or system port and can be enabled only with privileges in the operating system. Therefore, the value of port must be greater than 1024. Otherwise, the API throws an exception.

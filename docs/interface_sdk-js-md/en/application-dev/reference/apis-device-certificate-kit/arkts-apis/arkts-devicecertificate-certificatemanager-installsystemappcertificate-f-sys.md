@@ -16,7 +16,7 @@ Installs the system application credential. This API is called only by the certi
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.ACCESS_CERT_MANAGER and ohos.permission.ACCESS_SYSTEM_APP_CERT
+**Required permissions:** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager) and [ohos.permission.ACCESS_SYSTEM_APP_CERT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_system_app_cert)
 
 **Model restriction:** This API can be used only in the stage model.
 

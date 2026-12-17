@@ -16,7 +16,7 @@ Obtains firewall rules by user ID. You need to specify the pagination query para
 
 **Since:** 15
 
-**Required permissions:** ohos.permission.GET_NET_FIREWALL
+**Required permissions:** [ohos.permission.GET_NET_FIREWALL](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_net_firewall)
 
 <!--Device-netFirewall-function getNetFirewallRules(userId: int, requestParam: RequestParam): Promise<FirewallRulePage>--><!--Device-netFirewall-function getNetFirewallRules(userId: int, requestParam: RequestParam): Promise<FirewallRulePage>-End-->
 

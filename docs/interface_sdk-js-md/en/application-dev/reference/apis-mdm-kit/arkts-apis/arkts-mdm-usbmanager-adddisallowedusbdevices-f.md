@@ -16,10 +16,10 @@ Adds disallowed USB device types.
 
 Use cases:
 
-- Disable specific types of USB devices in enterprise security management scenarios.  
-- Prevent data leaks by disabling USB storage device types.  
-- Enable device administrators to prohibit the use of certain USB device types based on security policies.  
-- Work with the [removeDisallowedUsbDevices](arkts-mdm-usbmanager-removedisallowedusbdevices-f.md) API to implement dynamic  
+- Disable specific types of USB devices in enterprise security management scenarios. 
+- Prevent data leaks by disabling USB storage device types. 
+- Enable device administrators to prohibit the use of certain USB device types based on security policies. 
+- Work with the [removeDisallowedUsbDevices](arkts-mdm-usbmanager-removedisallowedusbdevices-f.md) API to implement dynamic 
 management of USB device types.
 
 > **NOTE:** 
@@ -34,7 +34,7 @@ management of USB device types.
 
 **Since:** 14
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_USB
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_USB](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_usb)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -57,7 +57,7 @@ management of USB device types.
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-permission-denied) | The administrator application does not have permission to manage the device. |
 | [9200010](../errorcode-enterpriseDeviceManager.md#9200010-policy-conflict) | A conflict policy has been configured. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 **Examples**
 

@@ -20,7 +20,7 @@ Adds a contact. This API uses an asynchronous callback to return the result.
 
 **Substitutes:** [addContact](#addcontact-2)(context: Context, contact: Contact, callback: AsyncCallback&lt;number&gt;)
 
-**Required permissions:** ohos.permission.WRITE_CONTACTS
+**Required permissions:** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function addContact(contact: Contact, callback: AsyncCallback<number>): void--><!--Device-contact-function addContact(contact: Contact, callback: AsyncCallback<number>): void-End-->
 
@@ -69,7 +69,7 @@ Adds a contact. This API uses an asynchronous callback to return the result.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.WRITE_CONTACTS
+**Required permissions:** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -136,7 +136,7 @@ Adds a contact. This API uses a promise to return the result.
 
 **Substitutes:** [addContact](#addcontact-4)(context: Context, contact: Contact)
 
-**Required permissions:** ohos.permission.WRITE_CONTACTS
+**Required permissions:** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function addContact(contact: Contact): Promise<number>--><!--Device-contact-function addContact(contact: Contact): Promise<number>-End-->
 
@@ -185,7 +185,7 @@ Adds a contact. This API uses a promise to return the result.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.WRITE_CONTACTS
+**Required permissions:** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 

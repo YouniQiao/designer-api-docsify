@@ -16,7 +16,7 @@ function updateDesktopShortcutInfo(shortcutInfo: ShortcutInfo, userId: number): 
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.MANAGE_SHORTCUTS or (ohos.permission.MANAGE_SHORTCUTS and ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS)
+**需要权限：** ohos.permission.MANAGE_SHORTCUTS(仅面向系统应用开放) or (ohos.permission.MANAGE_SHORTCUTS(仅面向系统应用开放) and [ohos.permission.INTERACT_ACROSS_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissioninteract_across_local_accounts))
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

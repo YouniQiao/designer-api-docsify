@@ -26,7 +26,7 @@ mode(mode: NavRouteMode)
 
 Sets the route mode used for redirecting the user from the **NavRouter** component to the specified navigation destination page.
 
-> **NOTE:** 
+> **NOTE:**
 
 **Since:** 10
 
@@ -56,7 +56,7 @@ onStateChange(callback: (isActivated: boolean) => void)
 
 Called when the component activation status changes. **onStateChange(true)** is called when the **NavRouter** component is activated and its **NavDestination** child component is loaded. **onStateChange(false)** is called when the **NavDestination** child component is not displayed.
 
-> **NOTE:** 
+> **NOTE:**
 
 **Since:** 9
 

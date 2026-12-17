@@ -6,7 +6,7 @@ export type NotificationLongTextContent = _NotificationLongTextContent
 
 Describes the long text notification.
 
-**Type:** _NotificationLongTextContent
+**Type:** [_NotificationLongTextContent](../../apis-notification-kit/arkts-apis/arkts-notification-notification/notificationcontent.md)
 
 **Since:** 9
 

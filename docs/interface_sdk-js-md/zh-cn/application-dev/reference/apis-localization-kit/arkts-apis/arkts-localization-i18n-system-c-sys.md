@@ -28,7 +28,7 @@ static addPreferredLanguage(language: string, index?: number): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_CONFIGURATION
+**需要权限：** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static addPreferredLanguage(language: string, index?: int): void--><!--Device-System-static addPreferredLanguage(language: string, index?: int): void-End-->
 
@@ -137,7 +137,7 @@ static getSystemMeasurements(): Map<string, string>
 
 | 类型 | 说明 |
 | --- | --- |
-| Map&lt;string, string&gt; | 系统支持的度量衡及其名称。其中Map的key表示度量衡的标识，value表示度量衡的名称。支持的度量衡如下：           - metric：公制。           - uksystem：英制。           - ussystem：美制。 |
+| Map&lt;string, string&gt; | 系统支持的度量衡及其名称。其中Map的key表示度量衡的标识，value表示度量衡的名称。支持的度量衡如下：   - metric：公制。   - uksystem：英制。   - ussystem：美制。 |
 
 **错误码：**
 
@@ -362,7 +362,7 @@ static getUsingMeasurement(): string
 
 | 类型 | 说明 |
 | --- | --- |
-| string | 系统当前使用的度量衡，取值及对应含义如下：                   - metric：公制。                   - uksystem：英制。                   - ussystem：美制。 |
+| string | 系统当前使用的度量衡，取值及对应含义如下：   - metric：公制。   - uksystem：英制。   - ussystem：美制。 |
 
 **错误码：**
 
@@ -532,7 +532,7 @@ static removePreferredLanguage(index: number): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_CONFIGURATION
+**需要权限：** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static removePreferredLanguage(index: int): void--><!--Device-System-static removePreferredLanguage(index: int): void-End-->
 
@@ -584,7 +584,7 @@ static restoreLocalizationSettings(): boolean
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.UPDATE_CONFIGURATION
+**需要权限：** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -617,7 +617,7 @@ static set24HourClock(option: boolean): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_CONFIGURATION
+**需要权限：** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static set24HourClock(option: boolean): void--><!--Device-System-static set24HourClock(option: boolean): void-End-->
 
@@ -668,7 +668,7 @@ static setFirstDayOfWeek(type: WeekDay): void
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.UPDATE_CONFIGURATION
+**需要权限：** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static setFirstDayOfWeek(type: WeekDay): void--><!--Device-System-static setFirstDayOfWeek(type: WeekDay): void-End-->
 
@@ -717,7 +717,7 @@ static setSystemCollation(identifier: string): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.UPDATE_CONFIGURATION
+**需要权限：** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static setSystemCollation(identifier: string): void--><!--Device-System-static setSystemCollation(identifier: string): void-End-->
 
@@ -766,7 +766,7 @@ static setSystemLanguage(language: string): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_CONFIGURATION
+**需要权限：** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static setSystemLanguage(language: string): void--><!--Device-System-static setSystemLanguage(language: string): void-End-->
 
@@ -817,7 +817,7 @@ static setSystemMeasurement(identifier: string): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.UPDATE_CONFIGURATION
+**需要权限：** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static setSystemMeasurement(identifier: string): void--><!--Device-System-static setSystemMeasurement(identifier: string): void-End-->
 
@@ -866,7 +866,7 @@ static setSystemNumberingSystem(identifier: string): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.UPDATE_CONFIGURATION
+**需要权限：** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static setSystemNumberingSystem(identifier: string): void--><!--Device-System-static setSystemNumberingSystem(identifier: string): void-End-->
 
@@ -915,7 +915,7 @@ static setSystemNumberPattern(pattern: string): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.UPDATE_CONFIGURATION
+**需要权限：** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static setSystemNumberPattern(pattern: string): void--><!--Device-System-static setSystemNumberPattern(pattern: string): void-End-->
 
@@ -964,7 +964,7 @@ static setSystemNumericalDatePattern(identifier : string): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.UPDATE_CONFIGURATION
+**需要权限：** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static setSystemNumericalDatePattern(identifier : string): void--><!--Device-System-static setSystemNumericalDatePattern(identifier : string): void-End-->
 
@@ -1013,7 +1013,7 @@ static setSystemRegion(region: string): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_CONFIGURATION
+**需要权限：** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static setSystemRegion(region: string): void--><!--Device-System-static setSystemRegion(region: string): void-End-->
 
@@ -1063,7 +1063,7 @@ static setTemperatureType(type: TemperatureType): void
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.UPDATE_CONFIGURATION
+**需要权限：** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static setTemperatureType(type: TemperatureType): void--><!--Device-System-static setTemperatureType(type: TemperatureType): void-End-->
 
@@ -1112,7 +1112,7 @@ static setUsingLocalDigit(flag: boolean): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.UPDATE_CONFIGURATION
+**需要权限：** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static setUsingLocalDigit(flag: boolean): void--><!--Device-System-static setUsingLocalDigit(flag: boolean): void-End-->
 
@@ -1164,7 +1164,7 @@ static setSystemLocale(locale: string): void
 
 **废弃版本：** 20
 
-**需要权限：** ohos.permission.UPDATE_CONFIGURATION
+**需要权限：** [ohos.permission.UPDATE_CONFIGURATION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionupdate_configuration)
 
 <!--Device-System-static setSystemLocale(locale: string): void--><!--Device-System-static setSystemLocale(locale: string): void-End-->
 

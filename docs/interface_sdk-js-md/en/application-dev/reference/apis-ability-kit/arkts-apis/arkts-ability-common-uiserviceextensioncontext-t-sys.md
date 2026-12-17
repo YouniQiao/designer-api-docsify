@@ -6,7 +6,7 @@ export type UIServiceExtensionContext = _UIServiceExtensionContext.default
 
 Level-2 module UIServiceExtensionContext.
 
-**Type:** _UIServiceExtensionContext.default
+**Type:** [_UIServiceExtensionContext.default](../../apis-ability-kit/arkts-apis/arkts-ability-application/uiserviceextensioncontext.md)
 
 **Since:** 14
 

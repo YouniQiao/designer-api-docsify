@@ -6,7 +6,7 @@ export type NotificationIconButton = _NotificationIconButton
 
 系统[通知按钮](../../../notification/notification-glossary.md#notification-button通知按钮)。
 
-**类型：** _NotificationIconButton
+**类型：** [_NotificationIconButton](../../apis-notification-kit/arkts-apis/arkts-notification-notification/notificationcontent.md)
 
 **起始版本：** 23
 

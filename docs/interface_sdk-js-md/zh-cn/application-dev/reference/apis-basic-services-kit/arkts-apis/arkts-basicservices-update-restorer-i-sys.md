@@ -8,12 +8,12 @@ export interface Restorer
 
 > **恢复出厂设置流程**：
 
-- 开发者调用getRestorer方法获取Restorer对象。  
+- 开发者调用getRestorer方法获取Restorer对象。 
 - 开发者根据需求选择恢复出厂方式：
 
-  1. factoryReset：普通恢复出厂，仅清除用户数据分区。
-  2. forceFactoryReset：强制恢复出厂，清除用户数据分区并同步清除文件密钥。
-  3. deepFactoryReset：深度恢复出厂，可通过scope参数指定清除范围：DATA仅清除用户数据分区，DATA_AND_OS同时清除用户数据和操作系统分区。  
+ 1. factoryReset：普通恢复出厂，仅清除用户数据分区。
+ 2. forceFactoryReset：强制恢复出厂，清除用户数据分区并同步清除文件密钥。
+ 3. deepFactoryReset：深度恢复出厂，可通过scope参数指定清除范围：DATA仅清除用户数据分区，DATA_AND_OS同时清除用户数据和操作系统分区。 
 - 开发者调用相应的恢复出厂方法执行恢复出厂操作，设备将清除数据并恢复到出厂状态。
 
 选取建议：日常维护场景优先选择factoryReset；涉及敏感数据或设备交接场景选择forceFactoryReset；设备报废或需要物理销毁数据场景选择deepFactoryReset。
@@ -52,19 +52,19 @@ deepFactoryReset(factoryResetStrategy: FactoryResetStrategy): Promise<void>
 
 **约束和限制**：
 
-- 数据销毁不可逆，无法通过任何技术手段恢复，执行前必须获得用户明确授权。  
-- 需要系统权限ohos.permission.FACTORY_RESET。  
-- 深度清除耗时较长(可能数小时)，必须确保设备电量充足(建议电量&gt;50%)。  
-- 仅可在Stage模型下使用。  
-- 适用于设备报废、高安全销毁等极端场景，不建议普通恢复出厂场景使用。  
-- 执行前必须明确告知用户操作后果并获得确认。  
-- 建议仅在用户明确确认后执行恢复出厂操作。  
-- 必须先调用getDeepFactoryResetInfo查询预计耗时，向用户提示等待时长，确保设备电量充足后再执行深度恢复出厂操作。  
+- 数据销毁不可逆，无法通过任何技术手段恢复，执行前必须获得用户明确授权。 
+- 需要系统权限ohos.permission.FACTORY_RESET。 
+- 深度清除耗时较长(可能数小时)，必须确保设备电量充足(建议电量&gt;50%)。 
+- 仅可在Stage模型下使用。 
+- 适用于设备报废、高安全销毁等极端场景，不建议普通恢复出厂场景使用。 
+- 执行前必须明确告知用户操作后果并获得确认。 
+- 建议仅在用户明确确认后执行恢复出厂操作。 
+- 必须先调用getDeepFactoryResetInfo查询预计耗时，向用户提示等待时长，确保设备电量充足后再执行深度恢复出厂操作。 
 - 执行完成后设备将自动重启恢复到出厂初始状态，应用需提前做好状态保存。
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.FACTORY_RESET
+**需要权限：** [ohos.permission.FACTORY_RESET](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfactory_reset)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -137,14 +137,14 @@ factoryReset(callback: AsyncCallback<void>): void
 
 **约束和限制**：
 
-- 操作不可逆，需提醒用户备份重要数据并获得明确确认。  
-- 需要系统权限ohos.permission.FACTORY_RESET。  
-- 操作过程中设备会自动重启，应用需做好状态保存。  
+- 操作不可逆，需提醒用户备份重要数据并获得明确确认。 
+- 需要系统权限ohos.permission.FACTORY_RESET。 
+- 操作过程中设备会自动重启，应用需做好状态保存。 
 - 建议仅在用户明确确认后执行恢复出厂操作。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.FACTORY_RESET
+**需要权限：** [ohos.permission.FACTORY_RESET](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfactory_reset)
 
 <!--Device-Restorer-factoryReset(callback: AsyncCallback<void>): void--><!--Device-Restorer-factoryReset(callback: AsyncCallback<void>): void-End-->
 
@@ -208,14 +208,14 @@ factoryReset(): Promise<void>
 
 **约束和限制**：
 
-- 操作不可逆，需提醒用户备份重要数据并获得明确确认。  
-- 需要系统权限ohos.permission.FACTORY_RESET。  
-- 操作过程中设备会自动重启，应用需做好状态保存。  
+- 操作不可逆，需提醒用户备份重要数据并获得明确确认。 
+- 需要系统权限ohos.permission.FACTORY_RESET。 
+- 操作过程中设备会自动重启，应用需做好状态保存。 
 - 建议仅在用户明确确认后执行恢复出厂操作。
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.FACTORY_RESET
+**需要权限：** [ohos.permission.FACTORY_RESET](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfactory_reset)
 
 <!--Device-Restorer-factoryReset(): Promise<void>--><!--Device-Restorer-factoryReset(): Promise<void>-End-->
 
@@ -276,16 +276,16 @@ forceFactoryReset(): Promise<void>
 
 **约束和限制**：
 
-- 操作不可逆，将永久删除所有用户数据和加密密钥，需提前提醒用户备份重要数据，无法恢复。  
-- 需要系统权限ohos.permission.FORCE_FACTORY_RESET。  
-- 执行前必须明确提醒用户备份重要数据并确认操作。  
-- 建议仅在用户明确确认后执行恢复出厂操作。  
-- 适用于敏感数据销毁、设备交接等高安全场景。  
+- 操作不可逆，将永久删除所有用户数据和加密密钥，需提前提醒用户备份重要数据，无法恢复。 
+- 需要系统权限ohos.permission.FORCE_FACTORY_RESET。 
+- 执行前必须明确提醒用户备份重要数据并确认操作。 
+- 建议仅在用户明确确认后执行恢复出厂操作。 
+- 适用于敏感数据销毁、设备交接等高安全场景。 
 - 操作过程中设备会立即重启，应用需提前做好状态保存。
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.FORCE_FACTORY_RESET
+**需要权限：** [ohos.permission.FORCE_FACTORY_RESET](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionforce_factory_reset)
 
 <!--Device-Restorer-forceFactoryReset(): Promise<void>--><!--Device-Restorer-forceFactoryReset(): Promise<void>-End-->
 
@@ -345,15 +345,15 @@ getDeepFactoryResetInfo(factoryResetStrategy: FactoryResetStrategy): Promise<Fac
 
 **约束和限制**：
 
-- 仅可在Stage模型下使用。  
-- 需要系统权限ohos.permission.FACTORY_RESET。  
-- 返回的时间为预估值，实际耗时可能因设备状态略有差异。  
-- 当设备电量不足（建议电量高于50%）时，不应执行深度恢复出厂操作，以避免中途断电导致操作失败。  
+- 仅可在Stage模型下使用。 
+- 需要系统权限ohos.permission.FACTORY_RESET。 
+- 返回的时间为预估值，实际耗时可能因设备状态略有差异。 
+- 当设备电量不足（建议电量高于50%）时，不应执行深度恢复出厂操作，以避免中途断电导致操作失败。 
 - 必须在执行deepFactoryReset前调用，帮助用户做好时间和电量准备。
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.FACTORY_RESET
+**需要权限：** [ohos.permission.FACTORY_RESET](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionfactory_reset)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

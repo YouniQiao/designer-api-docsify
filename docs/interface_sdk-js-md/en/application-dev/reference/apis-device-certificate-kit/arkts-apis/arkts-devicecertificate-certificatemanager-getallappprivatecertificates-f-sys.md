@@ -16,7 +16,7 @@ Obtains all private credentials. This API uses an asynchronous callback to retur
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.ACCESS_CERT_MANAGER and ohos.permission.ACCESS_CERT_MANAGER_INTERNAL
+**Required permissions:** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager) and [ohos.permission.ACCESS_CERT_MANAGER_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_cert_manager_internal)
 
 <!--Device-certificateManager-function getAllAppPrivateCertificates(callback: AsyncCallback<CMResult>): void--><!--Device-certificateManager-function getAllAppPrivateCertificates(callback: AsyncCallback<CMResult>): void-End-->
 
@@ -78,7 +78,7 @@ Obtains all private credentials. This API uses a promise to return the result.
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.ACCESS_CERT_MANAGER and ohos.permission.ACCESS_CERT_MANAGER_INTERNAL
+**Required permissions:** [ohos.permission.ACCESS_CERT_MANAGER](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_cert_manager) and [ohos.permission.ACCESS_CERT_MANAGER_INTERNAL](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_cert_manager_internal)
 
 <!--Device-certificateManager-function getAllAppPrivateCertificates(): Promise<CMResult>--><!--Device-certificateManager-function getAllAppPrivateCertificates(): Promise<CMResult>-End-->
 

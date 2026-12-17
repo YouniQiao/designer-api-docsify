@@ -16,7 +16,7 @@ Stop ManualNetworkScan.
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.SET_TELEPHONY_STATE
+**Required permissions:** [ohos.permission.SET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_telephony_state)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 

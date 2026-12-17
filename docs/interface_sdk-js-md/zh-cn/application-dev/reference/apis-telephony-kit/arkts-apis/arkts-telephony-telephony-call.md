@@ -22,7 +22,7 @@ import { call } from '@kit.TelephonyKit';
 
 | 名称 | 说明 |
 | --- | --- |
-| [answerCall](arkts-telephony-call-answercall-f.md#answercall-3) | 接听来电。使用callback异步回调。 |
+| [answerCall](arkts-telephony-call-answercall-f.md#answercall-1) | 接听来电。使用callback异步回调。 |
 | [formatPhoneNumber](arkts-telephony-call-formatphonenumber-f.md#formatphonenumber-1) | 格式化电话号码，可设置格式化参数。使用callback异步回调。 |
 | [formatPhoneNumber](arkts-telephony-call-formatphonenumber-f.md#formatphonenumber-2) | 格式化电话号码，可设置格式化参数。使用Promise异步回调。 |
 | [formatPhoneNumber](arkts-telephony-call-formatphonenumber-f.md#formatphonenumber-3) | 格式化电话号码。使用callback异步回调。 |
@@ -32,7 +32,7 @@ import { call } from '@kit.TelephonyKit';
 | [getCallState](arkts-telephony-call-getcallstate-f.md#getcallstate-2) | 获取当前通话状态。使用Promise异步回调。 |
 | [getCallStateSync](arkts-telephony-call-getcallstatesync-f.md#getcallstatesync-1) | 获取当前通话状态。 |
 | [getCallTransferInfo](arkts-telephony-call-getcalltransferinfo-f.md#getcalltransferinfo-1) | 获取电话号码的呼叫转移状态。使用Promise异步回调。 |
-| [hangUpCall](arkts-telephony-call-hangupcall-f.md#hangupcall-3) | 挂断电话。使用callback异步回调。 |
+| [hangUpCall](arkts-telephony-call-hangupcall-f.md#hangupcall-1) | 挂断电话。使用callback异步回调。 |
 | [hasCall](arkts-telephony-call-hascall-f.md#hascall-1) | 判断是否存在通话。使用callback异步回调。 |
 | [hasCall](arkts-telephony-call-hascall-f.md#hascall-2) | 判断是否存在通话。使用Promise异步回调。 |
 | [hasCallSync](arkts-telephony-call-hascallsync-f.md#hascallsync-1) | 判断是否存在通话。 |
@@ -46,7 +46,7 @@ import { call } from '@kit.TelephonyKit';
 | [makeCall](arkts-telephony-call-makecall-f.md#makecall-4) | 跳转到拨号界面，并显示待拨出的号码。使用Promise异步回调。后台调用需要申请ohos.permission.START_ABILITIES_FROM_BACKGROUND权限。 |
 | [makeCallWithToken](arkts-telephony-call-makecallwithtoken-f.md#makecallwithtoken-1) | 跳转到拨号界面，并显示待拨出的号码。使用Promise异步回调。 |
 | [makeDirectCall](arkts-telephony-call-makedirectcall-f.md#makedirectcall-1) | 应用一键拨打电话。 |
-| [rejectCall](arkts-telephony-call-rejectcall-f.md#rejectcall-4) | 拒绝来电。使用callback异步回调。 |
+| [rejectCall](arkts-telephony-call-rejectcall-f.md#rejectcall-1) | 拒绝来电。使用callback异步回调。 |
 | [dial](arkts-telephony-call-dial-f.md#dial-1) | 拨打电话，可设置通话参数。使用callback异步回调。 |
 | [dial](arkts-telephony-call-dial-f.md#dial-2) | 拨打电话，可设置通话参数。使用Promise异步回调。 |
 | [dial](arkts-telephony-call-dial-f.md#dial-3) | 拨打电话。使用callback异步回调。 |
@@ -58,8 +58,8 @@ import { call } from '@kit.TelephonyKit';
 | --- | --- |
 | [answerCall](arkts-telephony-call-answercall-f-sys.md#answercall-1) | 接听来电。使用callback异步回调。 |
 | [answerCall](arkts-telephony-call-answercall-f-sys.md#answercall-2) | 接听来电。使用Promise异步回调。 |
-| [answerCall](arkts-telephony-call-answercall-f-sys.md#answercall-4) | 接听来电。使用Promise异步回调。 |
-| [answerCall](arkts-telephony-call-answercall-f-sys.md#answercall-5) | 接听rtt来电 |
+| [answerCall](arkts-telephony-call-answercall-f-sys.md#answercall-3) | 接听来电。使用Promise异步回调。 |
+| [answerCall](arkts-telephony-call-answercall-f-sys.md#answercall-4) | 接听rtt来电 |
 | [cancelCallUpgrade](arkts-telephony-call-cancelcallupgrade-f-sys.md#cancelcallupgrade-1) | 视频通话升级过程中取消升级。使用Promise异步回调。 |
 | [cancelMuted](arkts-telephony-call-cancelmuted-f-sys.md#cancelmuted-1) | 取消通话中的静音。使用callback异步回调。 |
 | [cancelMuted](arkts-telephony-call-cancelmuted-f-sys.md#cancelmuted-2) | 取消通话中的静音。使用Promise异步回调。 |
@@ -81,8 +81,8 @@ import { call } from '@kit.TelephonyKit';
 | [getCallIdListForConference](arkts-telephony-call-getcallidlistforconference-f-sys.md#getcallidlistforconference-2) | 获取会议的呼叫Id列表。使用Promise异步回调。 |
 | [getCallRestrictionStatus](arkts-telephony-call-getcallrestrictionstatus-f-sys.md#getcallrestrictionstatus-1) | 获取呼叫限制状态。使用callback异步回调。 |
 | [getCallRestrictionStatus](arkts-telephony-call-getcallrestrictionstatus-f-sys.md#getcallrestrictionstatus-2) | 获取呼叫限制状态。使用Promise异步回调。 |
-| [getCallTransferInfo](arkts-telephony-call-getcalltransferinfo-f-sys.md#getcalltransferinfo-2) | 获取呼叫转移信息。使用callback异步回调。 |
-| [getCallTransferInfo](arkts-telephony-call-getcalltransferinfo-f-sys.md#getcalltransferinfo-3) | 获取呼叫转移信息。使用Promise异步回调。 |
+| [getCallTransferInfo](arkts-telephony-call-getcalltransferinfo-f-sys.md#getcalltransferinfo-1) | 获取呼叫转移信息。使用callback异步回调。 |
+| [getCallTransferInfo](arkts-telephony-call-getcalltransferinfo-f-sys.md#getcalltransferinfo-2) | 获取呼叫转移信息。使用Promise异步回调。 |
 | [getCallWaitingStatus](arkts-telephony-call-getcallwaitingstatus-f-sys.md#getcallwaitingstatus-1) | 获取呼叫等待状态。使用callback异步回调。 |
 | [getCallWaitingStatus](arkts-telephony-call-getcallwaitingstatus-f-sys.md#getcallwaitingstatus-2) | 获取呼叫等待状态。使用Promise异步回调。 |
 | [getMainCallId](arkts-telephony-call-getmaincallid-f-sys.md#getmaincallid-1) | 获取主呼叫Id。使用callback异步回调。 |
@@ -144,7 +144,7 @@ import { call } from '@kit.TelephonyKit';
 | [rejectCall](arkts-telephony-call-rejectcall-f-sys.md#rejectcall-1) | 拒绝来电。使用callback异步回调。 |
 | [rejectCall](arkts-telephony-call-rejectcall-f-sys.md#rejectcall-2) | 拒绝来电。使用Promise异步回调。 |
 | [rejectCall](arkts-telephony-call-rejectcall-f-sys.md#rejectcall-3) | 拒绝来电。使用callback异步回调。 |
-| [rejectCall](arkts-telephony-call-rejectcall-f-sys.md#rejectcall-5) | 拒绝来电。使用callback异步回调。 |
+| [rejectCall](arkts-telephony-call-rejectcall-f-sys.md#rejectcall-4) | 拒绝来电。使用callback异步回调。 |
 | [removeMissedIncomingCallNotification](arkts-telephony-call-removemissedincomingcallnotification-f-sys.md#removemissedincomingcallnotification-1) | 删除未接来电通知。使用callback异步回调。 |
 | [removeMissedIncomingCallNotification](arkts-telephony-call-removemissedincomingcallnotification-f-sys.md#removemissedincomingcallnotification-2) | 删除未接来电通知。使用Promise异步回调。 |
 | [sendCallUiEvent](arkts-telephony-call-sendcalluievent-f-sys.md#sendcalluievent-1) | 发布通话界面事件。使用Promise异步回调。 |

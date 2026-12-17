@@ -16,7 +16,7 @@ function refreshActivity(reason: string): void
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.REFRESH_USER_ACTION
+**需要权限：** [ohos.permission.REFRESH_USER_ACTION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrefresh_user_action)
 
 <!--Device-power-function refreshActivity(reason: string): void--><!--Device-power-function refreshActivity(reason: string): void-End-->
 

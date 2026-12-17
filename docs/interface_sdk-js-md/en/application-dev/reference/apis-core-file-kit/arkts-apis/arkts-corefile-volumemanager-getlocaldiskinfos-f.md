@@ -16,7 +16,7 @@ Obtains hardware information about all local disks. This API uses a promise to r
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.GET_STORAGE_VOLUME_INFO
+**Required permissions:** [ohos.permission.GET_STORAGE_VOLUME_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_storage_volume_info)
 
 **Model restriction:** This API can be used only in the stage model.
 

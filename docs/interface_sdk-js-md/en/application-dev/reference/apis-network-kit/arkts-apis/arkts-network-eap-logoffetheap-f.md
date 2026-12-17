@@ -16,7 +16,7 @@ Revokes the EAP-authenticated state of an Ethernet NIC.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.MANAGE_ENTERPRISE_WIFI_CONNECTION
+**Required permissions:** [ohos.permission.MANAGE_ENTERPRISE_WIFI_CONNECTION](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_enterprise_wifi_connection)
 
 <!--Device-eap-function logOffEthEap(netId: int): void--><!--Device-eap-function logOffEthEap(netId: int): void-End-->
 

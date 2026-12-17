@@ -17,7 +17,7 @@ function getCurrentLocation(request: CurrentLocationRequest | SingleLocationRequ
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.APPROXIMATELY_LOCATION
+**需要权限：** [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -102,7 +102,7 @@ function getCurrentLocation(callback: AsyncCallback<Location>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.APPROXIMATELY_LOCATION
+**需要权限：** [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -161,7 +161,7 @@ function getCurrentLocation(request?: CurrentLocationRequest | SingleLocationReq
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.APPROXIMATELY_LOCATION
+**需要权限：** [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 

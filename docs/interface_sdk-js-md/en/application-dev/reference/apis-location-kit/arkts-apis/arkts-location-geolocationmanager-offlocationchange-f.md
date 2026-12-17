@@ -18,7 +18,7 @@ Unsubscribe location changed.
 
 **Required permissions:** 
 - API version 25 and later: N/A
-- API versions 23 to 24: ohos.permission.APPROXIMATELY_LOCATION
+- API versions 23 to 24: [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-geoLocationManager-function offLocationChange(callback?: Callback<Location>): void--><!--Device-geoLocationManager-function offLocationChange(callback?: Callback<Location>): void-End-->
 

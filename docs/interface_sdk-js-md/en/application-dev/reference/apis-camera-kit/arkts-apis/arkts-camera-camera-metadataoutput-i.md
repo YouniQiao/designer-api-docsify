@@ -375,7 +375,7 @@ function removeMetadataObjectTypes(metadataOutput: camera.MetadataOutput, types:
 setInFrameMetadataForEncoderEnabled(enable: boolean): void
 ```
 
-Enable or disable in frame metadata delivery for encoder.  
+Enable or disable in frame metadata delivery for encoder. 
 > **NOTE:** 
 > 
 > Before calling this method, check if the camera device supports the in frame metadata delivery for encoder by calling [isInFrameMetadataForEncoderSupported](#isinframemetadataforencodersupported).

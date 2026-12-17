@@ -8,19 +8,19 @@ NavigationThrottle是ArkWeb提供的导航拦截器接口。应用实现该接�
 
 四个阶段回调与Chromium导航管线的阶段对齐。
 
-| 回调 | 触发时机 | NavigationInfo有效字段 |  
-| --- | --- | --- |  
-| `willStartRequest` | 导航请求即将开始，如点击链接、修改`location.href`。 | `url`、`isMainFrame`、`hasUserGesture`、`pageTransition`、`requestMethod`、`isRendererInitiated` |  
-| `willRedirectRequest` | 导航被服务端重定向（301/302/307/308）。 | `url`（重定向目标）、`isMainFrame`、`hasUserGesture`、`isRedirect`、`pageTransition`、`requestMethod`、`isRendererInitiated`、`statusCode` |  
-| `willProcessResponse` | 导航收到服务端响应头。 | `url`、`isMainFrame`、`statusCode`、`mimeType`、`contentDisposition` |  
+| 回调 | 触发时机 | NavigationInfo有效字段 | 
+| --- | --- | --- | 
+| `willStartRequest` | 导航请求即将开始，如点击链接、修改`location.href`。 | `url`、`isMainFrame`、`hasUserGesture`、`pageTransition`、`requestMethod`、`isRendererInitiated` | 
+| `willRedirectRequest` | 导航被服务端重定向（301/302/307/308）。 | `url`（重定向目标）、`isMainFrame`、`hasUserGesture`、`isRedirect`、`pageTransition`、`requestMethod`、`isRendererInitiated`、`statusCode` | 
+| `willProcessResponse` | 导航收到服务端响应头。 | `url`、`isMainFrame`、`statusCode`、`mimeType`、`contentDisposition` | 
 | `willFailRequest` | 导航失败，如网络断开或证书错误。 | `url`、`isMainFrame`、`errorCode`、`errorDescription` |
 
 `hasUserGesture`、`pageTransition`、`requestMethod`和`isRendererInitiated`在`willStartRequest`阶段赋值，`willRedirectRequest`及之后阶段保持不变。
 
-每个回调接收一个[NavigationInfo](arkts-arkweb-webview-navigationinfo-i.md)和一个[DeferThrottleCallback](arkts-arkweb-webview-deferthrottlecallback-i.md)，并返回一个[NavigationThrottleAction](arkts-arkweb-webview-navigationthrottleaction-e.md)：  
-- 返回`PROCEED`：允许导航继续，行为与未注册拦截器时一致。  
-- 返回`CANCEL`：取消本次导航，页面保持当前文档。  
-- 返回`DEFER`：挂起导航，应用稍后通过[DeferThrottleCallback](arkts-arkweb-webview-deferthrottlecallback-i.md)异步恢复或取消。  
+每个回调接收一个[NavigationInfo](arkts-arkweb-webview-navigationinfo-i.md)和一个[DeferThrottleCallback](arkts-arkweb-webview-deferthrottlecallback-i.md)，并返回一个[NavigationThrottleAction](arkts-arkweb-webview-navigationthrottleaction-e.md)： 
+- 返回`PROCEED`：允许导航继续，行为与未注册拦截器时一致。 
+- 返回`CANCEL`：取消本次导航，页面保持当前文档。 
+- 返回`DEFER`：挂起导航，应用稍后通过[DeferThrottleCallback](arkts-arkweb-webview-deferthrottlecallback-i.md)异步恢复或取消。 
 在`willFailRequest`中返回`DEFER`时按`PROCEED`处理。
 
 > **说明：** 

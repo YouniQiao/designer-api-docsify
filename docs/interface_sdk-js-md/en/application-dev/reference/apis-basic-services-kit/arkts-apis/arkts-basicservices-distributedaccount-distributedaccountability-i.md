@@ -28,7 +28,7 @@ Obtains the distributed account information. This API uses an asynchronous callb
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS or ohos.permission.GET_DISTRIBUTED_ACCOUNTS or ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_distributed_accounts) or [ohos.permission.GET_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_distributed_accounts) or [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-DistributedAccountAbility-getOsAccountDistributedInfo(callback: AsyncCallback<DistributedInfo>): void--><!--Device-DistributedAccountAbility-getOsAccountDistributedInfo(callback: AsyncCallback<DistributedInfo>): void-End-->
 
@@ -79,7 +79,7 @@ Obtains the distributed account information. This API uses a promise to return t
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS or ohos.permission.GET_DISTRIBUTED_ACCOUNTS or ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_distributed_accounts) or [ohos.permission.GET_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_distributed_accounts) or [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-DistributedAccountAbility-getOsAccountDistributedInfo(): Promise<DistributedInfo>--><!--Device-DistributedAccountAbility-getOsAccountDistributedInfo(): Promise<DistributedInfo>-End-->
 
@@ -127,7 +127,7 @@ Sets the distributed account information. This API uses an asynchronous callback
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS
+**Required permissions:** [ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_distributed_accounts)
 
 <!--Device-DistributedAccountAbility-setOsAccountDistributedInfo(accountInfo: DistributedInfo, callback: AsyncCallback<void>): void--><!--Device-DistributedAccountAbility-setOsAccountDistributedInfo(accountInfo: DistributedInfo, callback: AsyncCallback<void>): void-End-->
 
@@ -184,7 +184,7 @@ Sets the distributed account information. This API uses a promise to return the 
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS
+**Required permissions:** [ohos.permission.MANAGE_DISTRIBUTED_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_distributed_accounts)
 
 <!--Device-DistributedAccountAbility-setOsAccountDistributedInfo(accountInfo: DistributedInfo): Promise<void>--><!--Device-DistributedAccountAbility-setOsAccountDistributedInfo(accountInfo: DistributedInfo): Promise<void>-End-->
 
@@ -254,7 +254,7 @@ Queries the distributed account information. This API uses an asynchronous callb
 
 **Substitutes:** [getOsAccountDistributedInfo](#getosaccountdistributedinfo-1)(callback: AsyncCallback&lt;DistributedInfo&gt;)
 
-**Required permissions:** ohos.permission.MANAGE_LOCAL_ACCOUNTS or ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts) or [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-DistributedAccountAbility-queryOsAccountDistributedInfo(callback: AsyncCallback<DistributedInfo>): void--><!--Device-DistributedAccountAbility-queryOsAccountDistributedInfo(callback: AsyncCallback<DistributedInfo>): void-End-->
 
@@ -303,7 +303,7 @@ Queries the distributed account information. This API uses a promise to return t
 
 **Substitutes:** [getOsAccountDistributedInfo](#getosaccountdistributedinfo)()
 
-**Required permissions:** ohos.permission.MANAGE_LOCAL_ACCOUNTS or ohos.permission.DISTRIBUTED_DATASYNC
+**Required permissions:** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts) or [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-DistributedAccountAbility-queryOsAccountDistributedInfo(): Promise<DistributedInfo>--><!--Device-DistributedAccountAbility-queryOsAccountDistributedInfo(): Promise<DistributedInfo>-End-->
 
@@ -349,7 +349,7 @@ Updates the distributed account information. This API uses an asynchronous callb
 
 **Substitutes:** [setOsAccountDistributedInfo](#setosaccountdistributedinfo-1)(accountInfo: DistributedInfo, callback: AsyncCallback&lt;void&gt;)
 
-**Required permissions:** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**Required permissions:** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-DistributedAccountAbility-updateOsAccountDistributedInfo(accountInfo: DistributedInfo, callback: AsyncCallback<void>): void--><!--Device-DistributedAccountAbility-updateOsAccountDistributedInfo(accountInfo: DistributedInfo, callback: AsyncCallback<void>): void-End-->
 
@@ -401,7 +401,7 @@ Updates the distributed account information. This API uses a promise to return t
 
 **Substitutes:** [setOsAccountDistributedInfo](#setosaccountdistributedinfo-2)(accountInfo: DistributedInfo)
 
-**Required permissions:** ohos.permission.MANAGE_LOCAL_ACCOUNTS
+**Required permissions:** [ohos.permission.MANAGE_LOCAL_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_local_accounts)
 
 <!--Device-DistributedAccountAbility-updateOsAccountDistributedInfo(accountInfo: DistributedInfo): Promise<void>--><!--Device-DistributedAccountAbility-updateOsAccountDistributedInfo(accountInfo: DistributedInfo): Promise<void>-End-->
 

@@ -16,7 +16,7 @@ Set the execution frequency.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.SET_WORK_SCHEDULER_PROPERTY
+**Required permissions:** [ohos.permission.SET_WORK_SCHEDULER_PROPERTY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionset_work_scheduler_property)
 
 **Model restriction:** This API can be used only in the stage model.
 

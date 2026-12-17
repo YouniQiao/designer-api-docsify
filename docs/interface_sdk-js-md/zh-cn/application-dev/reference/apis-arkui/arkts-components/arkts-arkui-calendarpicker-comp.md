@@ -8,7 +8,7 @@
 > 
 > - 该组件从API版本26.0.0开始支持[WithTheme](arkts-arkui-withtheme-comp.md)。
 
-> 
+>
 
 ## 子组件
 

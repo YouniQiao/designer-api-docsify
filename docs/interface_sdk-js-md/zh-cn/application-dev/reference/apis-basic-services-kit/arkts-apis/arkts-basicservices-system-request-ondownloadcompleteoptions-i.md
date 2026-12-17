@@ -50,6 +50,13 @@ fail?: (data: any, code: number) => void
 
 **类型：** (data: any, code: number) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | any | 是 |  |
+| code | number | 是 |  |
+
 **起始版本：** 3
 
 **废弃版本：** 9
@@ -69,6 +76,12 @@ success?: (data: OnDownloadCompleteResponse) => void
 接口调用成功的回调函数。
 
 **类型：** (data: OnDownloadCompleteResponse) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [OnDownloadCompleteResponse](arkts-basicservices-system-request-ondownloadcompleteresponse-i.md) | 是 |  |
 
 **起始版本：** 3
 

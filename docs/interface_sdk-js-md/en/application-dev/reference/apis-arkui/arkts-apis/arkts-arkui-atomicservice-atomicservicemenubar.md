@@ -1,5 +1,11 @@
 # @ohos.atomicservice.AtomicServiceMenuBar(System API)
 
+## Modules to Import
+
+```TypeScript
+import { AtomicServiceMenuBar } from '@kit.ArkUI';
+```
+
 ## Child Components
 
 Not supported
@@ -7,12 +13,6 @@ Not supported
 ## Attributes
 
 The [universal attributes](../arkts-components/arkts-arkui-common-comp.md) are not supported.
-
-## Modules to Import
-
-```TypeScript
-import { AtomicServiceMenuBar } from '@kit.ArkUI';
-```
 
 ## Summary
 

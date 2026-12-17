@@ -14,13 +14,13 @@ function setScanAlwaysAllowed(isScanAlwaysAllowed: boolean): void
 
 Sets whether scan is always allowed.
 
-- This interface controls whether the device can support hotspot scanning when Wi-Fi is disabled.  
-- After this function is enabled, the system can still scan for nearby Wi-Fi hotspots even if Wi-Fi is disabled.  
+- This interface controls whether the device can support hotspot scanning when Wi-Fi is disabled. 
+- After this function is enabled, the system can still scan for nearby Wi-Fi hotspots even if Wi-Fi is disabled. 
 - This function is mainly used in network discovery and location locating scenarios.
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.SET_WIFI_INFO and ohos.permission.SET_WIFI_CONFIG
+**Required permissions:** [ohos.permission.SET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_wifi_info) and [ohos.permission.SET_WIFI_CONFIG](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionset_wifi_config)
 
 <!--Device-wifiManager-function setScanAlwaysAllowed(isScanAlwaysAllowed: boolean): void--><!--Device-wifiManager-function setScanAlwaysAllowed(isScanAlwaysAllowed: boolean): void-End-->
 

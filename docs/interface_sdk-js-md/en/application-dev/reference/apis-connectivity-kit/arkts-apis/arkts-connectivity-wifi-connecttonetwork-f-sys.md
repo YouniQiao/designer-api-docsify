@@ -20,7 +20,7 @@ Connects to Wi-Fi network.
 
 **Substitutes:** [connectToNetwork](arkts-connectivity-wifimanager-connecttonetwork-f.md)
 
-**Required permissions:** ohos.permission.MANAGE_WIFI_CONNECTION
+**Required permissions:** [ohos.permission.MANAGE_WIFI_CONNECTION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_connection)
 
 <!--Device-wifi-function connectToNetwork(networkId: number): boolean--><!--Device-wifi-function connectToNetwork(networkId: number): boolean-End-->
 

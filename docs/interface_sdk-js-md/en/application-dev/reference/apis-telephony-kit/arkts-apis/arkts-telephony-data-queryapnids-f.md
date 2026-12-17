@@ -16,7 +16,7 @@ Obtains the APN ID corresponding to the specified **ApnInfo**. This API returns 
 
 **Since:** 16
 
-**Required permissions:** ohos.permission.MANAGE_APN_SETTING
+**Required permissions:** [ohos.permission.MANAGE_APN_SETTING](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_apn_setting)
 
 <!--Device-data-function queryApnIds(apnInfo: ApnInfo): Promise<Array<int>>--><!--Device-data-function queryApnIds(apnInfo: ApnInfo): Promise<Array<int>>-End-->
 

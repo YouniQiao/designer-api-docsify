@@ -74,6 +74,13 @@ appEventGroups: event group.
 
 **Type:** (domain: string, appEventGroups: Array&lt;[AppEventGroup](arkts-performanceanalysis-hiappevent-appeventgroup-i.md)&gt;) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| domain | string | Yes |  |
+| appEventGroups | Array&lt;[AppEventGroup](arkts-performanceanalysis-hiappevent-appeventgroup-i.md)&gt; | Yes |  |
+
 **Since:** 11
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
@@ -97,6 +104,14 @@ Subscription callback. This parameter takes effect only when it is passed togeth
 **holder**: subscription data holder, which can be used to process subscribed events.
 
 **Type:** (curRow: number, curSize: number, holder: AppEventPackageHolder) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| curRow | number | Yes |  |
+| curSize | number | Yes |  |
+| holder | [AppEventPackageHolder](arkts-performanceanalysis-hiappevent-appeventpackageholder-c.md) | Yes |  |
 
 **Since:** 9
 

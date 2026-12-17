@@ -20,7 +20,7 @@ function reassociate(): boolean
 
 **替代接口：** [reassociate](arkts-connectivity-wifimanager-reassociate-f-sys.md)
 
-**需要权限：** ohos.permission.SET_WIFI_INFO and ohos.permission.MANAGE_WIFI_CONNECTION
+**需要权限：** [ohos.permission.SET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_wifi_info) and [ohos.permission.MANAGE_WIFI_CONNECTION](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_connection)
 
 <!--Device-wifi-function reassociate(): boolean--><!--Device-wifi-function reassociate(): boolean-End-->
 

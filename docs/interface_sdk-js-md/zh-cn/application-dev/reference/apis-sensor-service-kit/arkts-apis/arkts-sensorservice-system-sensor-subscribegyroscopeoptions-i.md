@@ -12,7 +12,7 @@ export interface SubscribeGyroscopeOptions
 
 **替代接口：** [GYROSCOPE](arkts-sensorservice-sensor-sensorid-e.md#gyroscope)
 
-**需要权限：** ohos.permission.GYROSCOPE
+**需要权限：** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 <!--Device-unnamed-export interface SubscribeGyroscopeOptions--><!--Device-unnamed-export interface SubscribeGyroscopeOptions-End-->
 
@@ -34,13 +34,20 @@ fail?: (data: string, code: number) => void
 
 **类型：** (data: string, code: number) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | string | 是 |  |
+| code | number | 是 |  |
+
 **起始版本：** 6
 
 **废弃版本：** 8
 
 **替代接口：** [on](arkts-sensorservice-sensor-on-f.md#on系统接口)
 
-**需要权限：** ohos.permission.GYROSCOPE
+**需要权限：** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 
@@ -64,7 +71,7 @@ interval: string
 
 **替代接口：** [interval](arkts-sensorservice-sensor-options-i.md#interval)
 
-**需要权限：** ohos.permission.GYROSCOPE
+**需要权限：** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 
@@ -82,13 +89,19 @@ success: (data: GyroscopeResponse) => void
 
 **类型：** (data: GyroscopeResponse) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [GyroscopeResponse](arkts-sensorservice-system-sensor-gyroscoperesponse-i.md) | 是 |  |
+
 **起始版本：** 6
 
 **废弃版本：** 8
 
 **替代接口：** [on](arkts-sensorservice-sensor-on-f.md#on系统接口)
 
-**需要权限：** ohos.permission.GYROSCOPE
+**需要权限：** [ohos.permission.GYROSCOPE](../../../security/AccessToken/permissions-for-all.md#ohospermissiongyroscope)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 

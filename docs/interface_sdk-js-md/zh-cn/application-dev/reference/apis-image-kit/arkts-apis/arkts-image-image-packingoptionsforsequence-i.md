@@ -26,7 +26,7 @@ delayTimeList: Array<number>
 
 GIF编码中设定每帧输出图像的延迟时间，取值需大于0。
 
-- 单位：10毫秒（ms）。例如，取值为10时，实际单帧延迟是100毫秒。  
+- 单位：10毫秒（ms）。例如，取值为10时，实际单帧延迟是100毫秒。 
 - 如果长度小于frameCount，不足的部分将使用delayTimeList中的最后一个值进行填充。
 
 **类型：** Array&lt;number&gt;
@@ -45,9 +45,9 @@ disposalTypes?: Array<number>
 
 GIF编码中设定每帧输出图像的帧过渡模式，如果长度小于frameCount，不足的部分将使用disposalTypes中的最后一个值进行填充，可取值如下：
 
-- 0：不需要任何操作。  
-- 1：保持图形不变。  
-- 2：恢复背景色。  
+- 0：不需要任何操作。 
+- 1：保持图形不变。 
+- 2：恢复背景色。 
 - 3：恢复到之前的状态。
 
 **类型：** Array&lt;number&gt;

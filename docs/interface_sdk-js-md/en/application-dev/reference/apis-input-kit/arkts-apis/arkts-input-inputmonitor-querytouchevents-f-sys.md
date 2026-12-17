@@ -16,7 +16,7 @@ Queries recent touchscreen input events. A maximum of 100 events can be queried.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.INPUT_MONITORING
+**Required permissions:** [ohos.permission.INPUT_MONITORING](../../../security/AccessToken/restricted-permissions.md#ohospermissioninput_monitoring)
 
 <!--Device-inputMonitor-function queryTouchEvents(count: int) : Promise<Array<TouchEvent>>--><!--Device-inputMonitor-function queryTouchEvents(count: int) : Promise<Array<TouchEvent>>-End-->
 

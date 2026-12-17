@@ -34,7 +34,7 @@ Starts an ability that belongs to the same application as this **StaticSubscribe
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.START_ABILITIES_FROM_BACKGROUND
+**Required permissions:** [ohos.permission.START_ABILITIES_FROM_BACKGROUND](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstart_abilities_from_background)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -57,7 +57,7 @@ Starts an ability that belongs to the same application as this **StaticSubscribe
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000001](../../apis-ability-kit/errorcode-ability.md#16000001-ability-name-does-not-exist) | The specified ability does not exist. |
 | [16000002](../../apis-ability-kit/errorcode-ability.md#16000002-incorrect-ability-type) | Incorrect ability type. |
 | [16000004](../../apis-ability-kit/errorcode-ability.md#16000004-visibility-verification-failure) | Cannot start an invisible component. |
@@ -120,7 +120,7 @@ Starts an ability that belongs to the same application as this **StaticSubscribe
 
 **Since:** 10
 
-**Required permissions:** ohos.permission.START_ABILITIES_FROM_BACKGROUND
+**Required permissions:** [ohos.permission.START_ABILITIES_FROM_BACKGROUND](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionstart_abilities_from_background)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -148,7 +148,7 @@ Starts an ability that belongs to the same application as this **StaticSubscribe
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000001](../../apis-ability-kit/errorcode-ability.md#16000001-ability-name-does-not-exist) | The specified ability does not exist. |
 | [16000002](../../apis-ability-kit/errorcode-ability.md#16000002-incorrect-ability-type) | Incorrect ability type. |
 | [16000004](../../apis-ability-kit/errorcode-ability.md#16000004-visibility-verification-failure) | Cannot start an invisible component. |

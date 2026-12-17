@@ -528,7 +528,7 @@ checkDataSyncEnabled(name: string, callback: AsyncCallback<boolean>): void
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-AppAccountManager-checkDataSyncEnabled(name: string, callback: AsyncCallback<boolean>): void--><!--Device-AppAccountManager-checkDataSyncEnabled(name: string, callback: AsyncCallback<boolean>): void-End-->
 
@@ -580,7 +580,7 @@ checkDataSyncEnabled(name: string): Promise<boolean>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-AppAccountManager-checkDataSyncEnabled(name: string): Promise<boolean>--><!--Device-AppAccountManager-checkDataSyncEnabled(name: string): Promise<boolean>-End-->
 
@@ -1376,7 +1376,7 @@ getAllAccounts(owner: string, callback: AsyncCallback<Array<AppAccountInfo>>): v
 
 **替代接口：** [getAccountsByOwner](#getaccountsbyowner-1)(owner: string, callback: AsyncCallback&lt;Array&lt;AppAccountInfo&gt;&gt;)
 
-**需要权限：** ohos.permission.GET_ALL_APP_ACCOUNTS
+**需要权限：** [ohos.permission.GET_ALL_APP_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps-no-acl.md#ohospermissionget_all_app_accounts)
 
 <!--Device-AppAccountManager-getAllAccounts(owner: string, callback: AsyncCallback<Array<AppAccountInfo>>): void--><!--Device-AppAccountManager-getAllAccounts(owner: string, callback: AsyncCallback<Array<AppAccountInfo>>): void-End-->
 
@@ -1423,7 +1423,7 @@ getAllAccounts(owner: string): Promise<Array<AppAccountInfo>>
 
 **替代接口：** [getAccountsByOwner](#getaccountsbyowner-2)(owner: string)
 
-**需要权限：** ohos.permission.GET_ALL_APP_ACCOUNTS
+**需要权限：** [ohos.permission.GET_ALL_APP_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps-no-acl.md#ohospermissionget_all_app_accounts)
 
 <!--Device-AppAccountManager-getAllAccounts(owner: string): Promise<Array<AppAccountInfo>>--><!--Device-AppAccountManager-getAllAccounts(owner: string): Promise<Array<AppAccountInfo>>-End-->
 
@@ -3347,7 +3347,7 @@ setDataSyncEnabled(name: string, isEnabled: boolean, callback: AsyncCallback<voi
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-AppAccountManager-setDataSyncEnabled(name: string, isEnabled: boolean, callback: AsyncCallback<void>): void--><!--Device-AppAccountManager-setDataSyncEnabled(name: string, isEnabled: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -3396,7 +3396,7 @@ setDataSyncEnabled(name: string, isEnabled: boolean): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-AppAccountManager-setDataSyncEnabled(name: string, isEnabled: boolean): Promise<void>--><!--Device-AppAccountManager-setDataSyncEnabled(name: string, isEnabled: boolean): Promise<void>-End-->
 
@@ -3870,7 +3870,7 @@ checkAppAccountSyncEnable(name: string, callback: AsyncCallback<boolean>): void
 
 **替代接口：** [checkDataSyncEnabled](#checkdatasyncenabled-1)(name: string, callback: AsyncCallback&lt;boolean&gt;)
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-AppAccountManager-checkAppAccountSyncEnable(name: string, callback: AsyncCallback<boolean>): void--><!--Device-AppAccountManager-checkAppAccountSyncEnable(name: string, callback: AsyncCallback<boolean>): void-End-->
 
@@ -3916,7 +3916,7 @@ checkAppAccountSyncEnable(name: string): Promise<boolean>
 
 **替代接口：** [checkDataSyncEnabled](#checkdatasyncenabled-2)(name: string)
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-AppAccountManager-checkAppAccountSyncEnable(name: string): Promise<boolean>--><!--Device-AppAccountManager-checkAppAccountSyncEnable(name: string): Promise<boolean>-End-->
 
@@ -4631,7 +4631,7 @@ getAllAccessibleAccounts(callback: AsyncCallback<Array<AppAccountInfo>>): void
 
 **替代接口：** [getAllAccounts](#getallaccounts-1)(callback: AsyncCallback&lt;Array&lt;AppAccountInfo&gt;&gt;)
 
-**需要权限：** ohos.permission.GET_ALL_APP_ACCOUNTS
+**需要权限：** [ohos.permission.GET_ALL_APP_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps-no-acl.md#ohospermissionget_all_app_accounts)
 
 <!--Device-AppAccountManager-getAllAccessibleAccounts(callback: AsyncCallback<Array<AppAccountInfo>>): void--><!--Device-AppAccountManager-getAllAccessibleAccounts(callback: AsyncCallback<Array<AppAccountInfo>>): void-End-->
 
@@ -4676,7 +4676,7 @@ getAllAccessibleAccounts(): Promise<Array<AppAccountInfo>>
 
 **替代接口：** [getAllAccounts](#getallaccounts)()
 
-**需要权限：** ohos.permission.GET_ALL_APP_ACCOUNTS
+**需要权限：** [ohos.permission.GET_ALL_APP_ACCOUNTS](../../../security/AccessToken/permissions-for-system-apps-no-acl.md#ohospermissionget_all_app_accounts)
 
 <!--Device-AppAccountManager-getAllAccessibleAccounts(): Promise<Array<AppAccountInfo>>--><!--Device-AppAccountManager-getAllAccessibleAccounts(): Promise<Array<AppAccountInfo>>-End-->
 
@@ -5502,7 +5502,7 @@ setAppAccountSyncEnable(name: string, isEnable: boolean, callback: AsyncCallback
 
 **替代接口：** [setDataSyncEnabled](#setdatasyncenabled-1)(name: string, isEnabled: boolean, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-AppAccountManager-setAppAccountSyncEnable(name: string, isEnable: boolean, callback: AsyncCallback<void>): void--><!--Device-AppAccountManager-setAppAccountSyncEnable(name: string, isEnable: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -5549,7 +5549,7 @@ setAppAccountSyncEnable(name: string, isEnable: boolean): Promise<void>
 
 **替代接口：** [setDataSyncEnabled](#setdatasyncenabled-2)(name: string, isEnabled: boolean)
 
-**需要权限：** ohos.permission.DISTRIBUTED_DATASYNC
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 <!--Device-AppAccountManager-setAppAccountSyncEnable(name: string, isEnable: boolean): Promise<void>--><!--Device-AppAccountManager-setAppAccountSyncEnable(name: string, isEnable: boolean): Promise<void>-End-->
 

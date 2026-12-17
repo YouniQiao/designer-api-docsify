@@ -22,7 +22,7 @@ Obtains information about the running processes of the current application. This
 
 **Required permissions:** 
 - API version 11 and later: N/A
-- API versions 9 to 10: ohos.permission.GET_RUNNING_INFO
+- API versions 9 to 10: [ohos.permission.GET_RUNNING_INFO](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_running_info)
 
 <!--Device-appManager-function getProcessRunningInfos(): Promise<Array<ProcessInformation>>--><!--Device-appManager-function getProcessRunningInfos(): Promise<Array<ProcessInformation>>-End-->
 
@@ -75,7 +75,7 @@ Obtains information about the running processes of the current application. This
 
 **Required permissions:** 
 - API version 11 and later: N/A
-- API versions 9 to 10: ohos.permission.GET_RUNNING_INFO
+- API versions 9 to 10: [ohos.permission.GET_RUNNING_INFO](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_running_info)
 
 <!--Device-appManager-function getProcessRunningInfos(callback: AsyncCallback<Array<ProcessInformation>>): void--><!--Device-appManager-function getProcessRunningInfos(callback: AsyncCallback<Array<ProcessInformation>>): void-End-->
 
@@ -93,7 +93,7 @@ Obtains information about the running processes of the current application. This
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 | [16000050](../errorcode-ability.md#16000050-internal-error) | Internal error. Possible causes: 1. Connect to system service failed; |
 
 <!--Del-->

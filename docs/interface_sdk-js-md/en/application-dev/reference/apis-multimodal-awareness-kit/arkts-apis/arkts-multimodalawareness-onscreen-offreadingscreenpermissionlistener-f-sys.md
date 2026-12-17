@@ -16,7 +16,7 @@ Disables the screen content access permission monitoring.
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.GET_SCREEN_CONTENT
+**Required permissions:** [ohos.permission.GET_SCREEN_CONTENT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_screen_content)
 
 **Model restriction:** This API can be used only in the stage model.
 

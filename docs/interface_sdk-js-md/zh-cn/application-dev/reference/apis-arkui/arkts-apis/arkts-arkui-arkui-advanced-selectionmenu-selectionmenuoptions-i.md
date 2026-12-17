@@ -140,6 +140,12 @@ event为返回信息。
 
 **类型：** (event?: EditorEventInfo) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| event | [EditorEventInfo](arkts-arkui-arkui-advanced-selectionmenu-editoreventinfo-i.md) | 否 |  |
+
 **起始版本：** 11
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -165,6 +171,12 @@ onCut?: (event?: EditorEventInfo) => void
 event为返回信息。
 
 **类型：** (event?: EditorEventInfo) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| event | [EditorEventInfo](arkts-arkui-arkui-advanced-selectionmenu-editoreventinfo-i.md) | 否 |  |
 
 **起始版本：** 11
 
@@ -192,6 +204,12 @@ event为返回信息。
 
 **类型：** (event?: EditorEventInfo) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| event | [EditorEventInfo](arkts-arkui-arkui-advanced-selectionmenu-editoreventinfo-i.md) | 否 |  |
+
 **起始版本：** 11
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -217,6 +235,12 @@ onSelectAll?: (event?: EditorEventInfo) => void
 event为返回信息。
 
 **类型：** (event?: EditorEventInfo) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| event | [EditorEventInfo](arkts-arkui-arkui-advanced-selectionmenu-editoreventinfo-i.md) | 否 |  |
 
 **起始版本：** 11
 

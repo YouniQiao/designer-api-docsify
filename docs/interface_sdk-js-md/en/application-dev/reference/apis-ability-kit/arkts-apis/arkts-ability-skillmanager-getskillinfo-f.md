@@ -17,7 +17,7 @@ Obtains SkillInfo of a specified application based on bundleName, moduleName and
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.MANAGE_SKILL_PRIVILEGE or ohos.permission.MANAGE_SKILL
+**Required permissions:** [ohos.permission.MANAGE_SKILL_PRIVILEGE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_skill_privilege) or [ohos.permission.MANAGE_SKILL](../../../security/AccessToken/restricted-permissions.md#ohospermissionmanage_skill)
 
 **Model restriction:** This API can be used only in the stage model.
 

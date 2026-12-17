@@ -12,7 +12,7 @@ Parameters for requesting to report cache location information
 
 **Substitutes:** [CachedGnssLocationsRequest](arkts-location-geolocationmanager-cachedgnsslocationsrequest-i.md)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-export interface CachedGnssLocationsRequest--><!--Device-geolocation-export interface CachedGnssLocationsRequest-End-->
 

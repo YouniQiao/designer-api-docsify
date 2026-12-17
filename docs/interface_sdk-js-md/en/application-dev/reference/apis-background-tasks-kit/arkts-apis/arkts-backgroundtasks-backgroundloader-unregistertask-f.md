@@ -16,7 +16,7 @@ Unregister background load task.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.KEEP_BACKGROUND_RUNNING
+**Required permissions:** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -16,7 +16,7 @@ function getSmscAddr(slotId: number, callback: AsyncCallback<string>): void
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.GET_TELEPHONY_STATE
+**需要权限：** [ohos.permission.GET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_telephony_state)
 
 <!--Device-sms-function getSmscAddr(slotId: int, callback: AsyncCallback<string>): void--><!--Device-sms-function getSmscAddr(slotId: int, callback: AsyncCallback<string>): void-End-->
 
@@ -69,7 +69,7 @@ function getSmscAddr(slotId: number): Promise<string>
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.GET_TELEPHONY_STATE
+**需要权限：** [ohos.permission.GET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_telephony_state)
 
 <!--Device-sms-function getSmscAddr(slotId: int): Promise<string>--><!--Device-sms-function getSmscAddr(slotId: int): Promise<string>-End-->
 

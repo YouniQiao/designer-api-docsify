@@ -16,7 +16,7 @@ Query SMS messages based on the specified time range and phone number.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ENTERPRISE_READ_MESSAGES
+**Required permissions:** [ohos.permission.ENTERPRISE_READ_MESSAGES](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_read_messages)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -180,19 +180,19 @@ parameters?: Record<string, Object>
 
 一、以下Key均由系统赋值，开发者手动修改也不会生效，系统在数据传递时会自动修改为实际值。
 
-- ohos.aafwk.param.callerPid：表示拉起方的pid，值为字符串类型。  
-- ohos.aafwk.param.callerBundleName：表示拉起方的BundleName，值为字符串类型。  
-- ohos.aafwk.param.callerAbilityName：表示拉起方的AbilityName，值为字符串类型。  
-- ohos.aafwk.param.callerNativeName：表示native调用时拉起方的进程名，值为字符串类型。  
-- ohos.aafwk.param.callerAppId：表示拉起应用的AppId信息，值为字符串类型。  
-- ohos.aafwk.param.callerAppIdentifier：表示拉起应用的AppIdentifier信息，值为字符串类型。  
-- ohos.aafwk.param.callerToken：表示拉起方的token，值为字符串类型。  
-- ohos.aafwk.param.callerUid：表示[BundleInfo](arkts-ability-bundleinfo-i.md)中的uid，应用包里应用程序的uid，值为数  
-值类型。  
-- ohos.param.callerAppCloneIndex：表示拉起方应用的分身索引，值为数值类型。  
-- component.startup.newRules：表示是否启用新的管控规则，值为布尔类型。  
-- moduleName：表示被拉起方的moduleName，值为字符串类型。  
-- ohos.ability.params.abilityRecoveryRestart：表示当前Ability是否发生了故障恢复重启，值为布尔类型。  
+- ohos.aafwk.param.callerPid：表示拉起方的pid，值为字符串类型。 
+- ohos.aafwk.param.callerBundleName：表示拉起方的BundleName，值为字符串类型。 
+- ohos.aafwk.param.callerAbilityName：表示拉起方的AbilityName，值为字符串类型。 
+- ohos.aafwk.param.callerNativeName：表示native调用时拉起方的进程名，值为字符串类型。 
+- ohos.aafwk.param.callerAppId：表示拉起应用的AppId信息，值为字符串类型。 
+- ohos.aafwk.param.callerAppIdentifier：表示拉起应用的AppIdentifier信息，值为字符串类型。 
+- ohos.aafwk.param.callerToken：表示拉起方的token，值为字符串类型。 
+- ohos.aafwk.param.callerUid：表示[BundleInfo](arkts-ability-bundleinfo-i.md)中的uid，应用包里应用程序的uid，值为数 
+值类型。 
+- ohos.param.callerAppCloneIndex：表示拉起方应用的分身索引，值为数值类型。 
+- component.startup.newRules：表示是否启用新的管控规则，值为布尔类型。 
+- moduleName：表示被拉起方的moduleName，值为字符串类型。 
+- ohos.ability.params.abilityRecoveryRestart：表示当前Ability是否发生了故障恢复重启，值为布尔类型。 
 - ohos.extra.param.key.showMode：表示拉起原子化服务的展示模式，值为枚举类型wantConstant.ShowMode。
 
 **说明：** 

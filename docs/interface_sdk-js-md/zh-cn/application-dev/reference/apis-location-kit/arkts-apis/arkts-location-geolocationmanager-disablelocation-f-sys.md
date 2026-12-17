@@ -17,8 +17,8 @@ function disableLocation(): void
 **起始版本：** 9
 
 **需要权限：** 
-- API版本20+：ohos.permission.MANAGE_SECURE_SETTINGS and ohos.permission.CONTROL_LOCATION_SWITCH
-- API版本9-19：ohos.permission.MANAGE_SECURE_SETTINGS
+- API版本20+：[ohos.permission.MANAGE_SECURE_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_secure_settings) and [ohos.permission.CONTROL_LOCATION_SWITCH](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncontrol_location_switch)
+- API版本9-19：[ohos.permission.MANAGE_SECURE_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_secure_settings)
 
 <!--Device-geoLocationManager-function disableLocation(): void--><!--Device-geoLocationManager-function disableLocation(): void-End-->
 

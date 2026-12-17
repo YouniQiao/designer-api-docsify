@@ -16,7 +16,7 @@ function getLauncherAbilityResourceInfoList(optionsList: Array<BundleOptions>, r
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.GET_INSTALLED_BUNDLE_LIST and ohos.permission.GET_BUNDLE_RESOURCES
+**需要权限：** [ohos.permission.GET_INSTALLED_BUNDLE_LIST](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionget_installed_bundle_list) and [ohos.permission.GET_BUNDLE_RESOURCES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_bundle_resources)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

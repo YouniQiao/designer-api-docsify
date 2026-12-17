@@ -16,7 +16,7 @@ function getNetFirewallPolicy(userId: number): Promise<NetFirewallPolicy>
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.GET_NET_FIREWALL
+**需要权限：** [ohos.permission.GET_NET_FIREWALL](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_net_firewall)
 
 <!--Device-netFirewall-function getNetFirewallPolicy(userId: int): Promise<NetFirewallPolicy>--><!--Device-netFirewall-function getNetFirewallPolicy(userId: int): Promise<NetFirewallPolicy>-End-->
 

@@ -225,34 +225,6 @@ isAutoDeferredVideoEnhancementSupported(): boolean
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not System Application. |
 | [7400201](../errorcode-camera.md#7400201-相机服务异常) | Camera service fatal error. |
 
-## isAutoVideoFrameRateSupported
-
-```TypeScript
-isAutoVideoFrameRateSupported(): boolean
-```
-
-判断是否支持自动帧率。
-
-**起始版本：** 18
-
-<!--Device-VideoOutput-isAutoVideoFrameRateSupported(): boolean--><!--Device-VideoOutput-isAutoVideoFrameRateSupported(): boolean-End-->
-
-**系统能力：** SystemCapability.Multimedia.Camera.Core
-
-**系统接口：** 此接口为系统接口。
-
-**返回值：**
-
-| 类型 | 说明 |
-| --- | --- |
-| boolean | 是否支持自动帧率。 |
-
-**错误码：**
-
-| 错误码ID | 错误信息 |
-| --- | --- |
-| [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not System Application. |
-
 ## isRotationSupported
 
 ```TypeScript

@@ -40,9 +40,9 @@ connectServer(requestId: string, requestData: string, callback: Callback<string>
 **起始版本：** 21
 
 **需要权限：** 
-- API版本26+：ohos.permission.ENTERPRISE_ACCESS_DLP_FILE or ohos.permission.ACCESS_DLP_SERVICE
+- API版本26+：[ohos.permission.ENTERPRISE_ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_access_dlp_file) or [ohos.permission.ACCESS_DLP_SERVICE](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_dlp_service)
 - API版本25：N/A
-- API版本21-24：ohos.permission.ENTERPRISE_ACCESS_DLP_FILE
+- API版本21-24：[ohos.permission.ENTERPRISE_ACCESS_DLP_FILE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_access_dlp_file)
 
 <!--Device-DlpConnPlugin-connectServer(requestId: string, requestData: string, callback: Callback<string>): void--><!--Device-DlpConnPlugin-connectServer(requestId: string, requestData: string, callback: Callback<string>): void-End-->
 

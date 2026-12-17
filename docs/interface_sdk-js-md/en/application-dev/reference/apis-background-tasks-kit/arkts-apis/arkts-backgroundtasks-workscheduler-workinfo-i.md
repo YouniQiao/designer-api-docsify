@@ -164,7 +164,7 @@ isCharging?: boolean
 
 Whether the device needs to enter the charging state. The default value is **false**.
 
-- **true**: The device needs to enter the charging state to trigger deferred task scheduling.  
+- **true**: The device needs to enter the charging state to trigger deferred task scheduling. 
 - **false**: The device does not need to enter the charging state to trigger deferred task scheduling.
 
 **Type:** boolean
@@ -185,7 +185,7 @@ isDeepIdle?: boolean
 
 Whether the device needs to enter the idle state to trigger deferred task scheduling. The default value is **false**.
 
-- **true**: The device needs to enter the idle state to trigger deferred task scheduling.  
+- **true**: The device needs to enter the idle state to trigger deferred task scheduling. 
 - **false**: The device does not need to enter the idle state to trigger deferred task scheduling.
 
 **Type:** boolean
@@ -204,10 +204,10 @@ Whether the device needs to enter the idle state to trigger deferred task schedu
 isPerformanceSensitive?: boolean
 ```
 
-Whether the task is performance-sensitive. This parameter has strict restrictions, and the system will limit the running duration, running frequency, and total running duration of the entire system.  
-- **true**: Indicates that the task is performance-sensitive.  
-When this parameter is set to true, the isCharging and isDeepIdle parameters must be set to true. For a periodic task, the repeatCycleTime parameter must be greater than or equal to 24 hours.  
-- **false**: Indicates that the task is not performance-sensitive.  
+Whether the task is performance-sensitive. This parameter has strict restrictions, and the system will limit the running duration, running frequency, and total running duration of the entire system. 
+- **true**: Indicates that the task is performance-sensitive. 
+When this parameter is set to true, the isCharging and isDeepIdle parameters must be set to true. For a periodic task, the repeatCycleTime parameter must be greater than or equal to 24 hours. 
+- **false**: Indicates that the task is not performance-sensitive. 
 Default value: false.
 
 **Type:** boolean
@@ -228,7 +228,7 @@ isPersisted?: boolean
 
 Whether the registered deferred task can be saved in the system. The default value is **false**.
 
-- **true**: The task can be saved. That is, the task can be restored after the system restarts.  
+- **true**: The task can be saved. That is, the task can be restored after the system restarts. 
 - **false**: The task cannot be saved.
 
 **Type:** boolean
@@ -249,7 +249,7 @@ isRepeat?: boolean
 
 Whether the task is repeated. The default value is **false**.
 
-- **true**: The task is repeated.  
+- **true**: The task is repeated. 
 - **false**: The task is not repeated.
 
 **Type:** boolean

@@ -20,7 +20,7 @@ Uploads a file. This API uses an asynchronous callback to return the result.
 
 **Substitutes:** [uploadFile](arkts-basicservices-request-uploadfile-f.md#uploadfile-2)(context: BaseContext, config: UploadConfig)
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Model restriction:** This API can be used only in the FA model.
 
@@ -76,7 +76,7 @@ Uploads a file. This API uses a promise to return the result.
 
 **Substitutes:** [uploadFile](arkts-basicservices-request-uploadfile-f.md#uploadfile-2)(context: BaseContext, config: UploadConfig)
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Model restriction:** This API can be used only in the FA model.
 

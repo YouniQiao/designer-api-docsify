@@ -6,7 +6,7 @@ export type AbilityContext = _AbilityContext
 
 The context of an ability. It allows access to ability-specific resources.
 
-**Type:** _AbilityContext
+**Type:** [_AbilityContext](../../apis-ability-kit/arkts-apis/arkts-ability-application/uiabilitycontext.md)
 
 **Since:** 10
 

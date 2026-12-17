@@ -16,7 +16,7 @@ Sets the enabled status of the [geofence](../../../notification/notification-glo
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.NOTIFICATION_CONTROLLER
+**Required permissions:** [ohos.permission.NOTIFICATION_CONTROLLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionnotification_controller)
 
 <!--Device-notificationManager-function setGeofenceEnabled(enabled: boolean): Promise<void>--><!--Device-notificationManager-function setGeofenceEnabled(enabled: boolean): Promise<void>-End-->
 

@@ -88,26 +88,26 @@ To obtain HDR images in photo mode, set the color space to **DISPLAY_P3** or **B
 
 Since API version 23, you can call the [getSupportedFullOutputCapability](arkts-camera-camera-cameramanager-i.md#getsupportedfulloutputcapability) API to check whether the preview format P010 is supported in photo mode.
 
-- If the application does not set the color space, the default color space in photo mode is SRGB when the  
-**CameraFormat** is **CAMERA_FORMAT_YUV_420_SP**, and the default color space is **BT2020_HLG** when the **CameraFormat** is **CAMERA_FORMAT_YCRCB_P010** or **CAMERA_FORMAT_YCBCR_P010**.  
-- If the application sets the color space, in photo mode, the **CameraFormat** and **ColorSpace** must be  
+- If the application does not set the color space, the default color space in photo mode is SRGB when the 
+**CameraFormat** is **CAMERA_FORMAT_YUV_420_SP**, and the default color space is **BT2020_HLG** when the **CameraFormat** is **CAMERA_FORMAT_YCRCB_P010** or **CAMERA_FORMAT_YCBCR_P010**. 
+- If the application sets the color space, in photo mode, the **CameraFormat** and **ColorSpace** must be 
 configured according to the following mapping table. Otherwise, an error code will be returned in [setColorSpace](#setcolorspace) or [commitConfig](arkts-camera-camera-session-i.md#commitconfig).
 
 Photo mode:
 
-| SDR/HDR Photo Capture | CameraFormat| ColorSpace|  
-|--------------------|------------| ------------|  
-| SDR(Default) | CAMERA_FORMAT_YUV_420_SP | SRGB |  
-| HDR P3 | CAMERA_FORMAT_YUV_420_SP | DISPLAY_P3 |  
+| SDR/HDR Photo Capture | CameraFormat| ColorSpace| 
+|--------------------|------------| ------------| 
+| SDR(Default) | CAMERA_FORMAT_YUV_420_SP | SRGB | 
+| HDR P3 | CAMERA_FORMAT_YUV_420_SP | DISPLAY_P3 | 
 | HDR BT.2020 | CAMERA_FORMAT_YCRCB_P010,<br>CAMERA_FORMAT_YCBCR_P010 | BT2020_HLG |
 
 In video recording mode, if SDR or HDR VIVID is enabled, the camera format and color space must be configured according to the relationships specified in the table below. Configurations that do not match the table will cause issues such as preview exceptions.
 
 Recording mode:
 
-| SDR/HDR Photo Capture | CameraFormat | ColorSpace |  
-|--------------------|--------------------------|------------------|  
-| SDR(Default) | CAMERA_FORMAT_YUV_420_SP | BT709_LIMIT |  
+| SDR/HDR Photo Capture | CameraFormat | ColorSpace | 
+|--------------------|--------------------------|------------------| 
+| SDR(Default) | CAMERA_FORMAT_YUV_420_SP | BT709_LIMIT | 
 | HDR_VIVID | CAMERA_FORMAT_YCRCB_P010 | BT2020_HLG_LIMIT,<br>BT2020_HLG |
 
 **Since:** 12

@@ -48,6 +48,12 @@ Triggered when error.
 
 **Type:** (message: string) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| message | string | Yes |  |
+
 **Since:** 12
 
 <!--Device-Querier-onError: (message: string) => void--><!--Device-Querier-onError: (message: string) => void-End-->
@@ -65,6 +71,12 @@ onQuery: (events: Array<SecurityEvent>) => void
 Triggered when data is returned.
 
 **Type:** (events: Array&lt;[SecurityEvent](arkts-securityguardsystem-securityguard-securityevent-i-sys.md)&gt;) =&gt; void
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| events | Array&lt;[SecurityEvent](arkts-securityguardsystem-securityguard-securityevent-i-sys.md)&gt; | Yes |  |
 
 **Since:** 12
 

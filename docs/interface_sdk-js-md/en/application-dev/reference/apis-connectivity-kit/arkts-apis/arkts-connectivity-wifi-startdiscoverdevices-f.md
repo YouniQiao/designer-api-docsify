@@ -20,7 +20,7 @@ Starts to discover devices.
 
 **Substitutes:** startDiscoverP2pDevices
 
-**Required permissions:** ohos.permission.GET_WIFI_INFO and ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info) and [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-wifi-function startDiscoverDevices(): boolean--><!--Device-wifi-function startDiscoverDevices(): boolean-End-->
 

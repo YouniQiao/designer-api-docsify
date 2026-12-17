@@ -16,7 +16,7 @@ function setAbilityEnabledSync(info: AbilityInfo, isEnabled: boolean): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.CHANGE_ABILITY_ENABLED_STATE
+**需要权限：** [ohos.permission.CHANGE_ABILITY_ENABLED_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionchange_ability_enabled_state)
 
 <!--Device-bundleManager-function setAbilityEnabledSync(info: AbilityInfo, isEnabled: boolean): void--><!--Device-bundleManager-function setAbilityEnabledSync(info: AbilityInfo, isEnabled: boolean): void-End-->
 

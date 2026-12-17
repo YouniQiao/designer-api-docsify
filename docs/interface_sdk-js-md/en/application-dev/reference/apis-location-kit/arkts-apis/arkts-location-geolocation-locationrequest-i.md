@@ -12,7 +12,7 @@ Configuring parameters in location requests
 
 **Substitutes:** [LocationRequest](arkts-location-geolocationmanager-locationrequest-i.md)
 
-**Required permissions:** ohos.permission.LOCATION
+**Required permissions:** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation)
 
 <!--Device-geolocation-export interface LocationRequest--><!--Device-geolocation-export interface LocationRequest-End-->
 

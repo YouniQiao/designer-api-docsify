@@ -30,6 +30,14 @@ onAcquireInfo?: (module: number, acquire: number, extraInfo: Uint8Array) => void
 
 **类型：** (module: number, acquire: number, extraInfo: Uint8Array) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| module | number | 是 |  |
+| acquire | number | 是 |  |
+| extraInfo | Uint8Array | 是 |  |
+
 **起始版本：** 8
 
 <!--Device-IUserAuthCallback-onAcquireInfo?: (module: int, acquire: int, extraInfo: Uint8Array) => void--><!--Device-IUserAuthCallback-onAcquireInfo?: (module: int, acquire: int, extraInfo: Uint8Array) => void-End-->
@@ -66,6 +74,13 @@ onResult: (result: number, extraInfo: AuthResult) => void
 身份认证结果回调函数，返回结果码和认证结果信息。
 
 **类型：** (result: number, extraInfo: AuthResult) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| result | number | 是 |  |
+| extraInfo | [AuthResult](arkts-basicservices-appaccount-authresult-i.md) | 是 |  |
 
 **起始版本：** 8
 

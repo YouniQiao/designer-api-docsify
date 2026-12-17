@@ -20,7 +20,7 @@ function getSupportedFeatures(): number
 
 **替代接口：** [getSupportedFeatures](arkts-connectivity-wifimanager-getsupportedfeatures-f-sys.md)
 
-**需要权限：** ohos.permission.GET_WIFI_INFO
+**需要权限：** [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
 
 <!--Device-wifi-function getSupportedFeatures(): number--><!--Device-wifi-function getSupportedFeatures(): number-End-->
 

@@ -42,7 +42,7 @@ family: 'IPv4' | 'IPv6'
 
 Network protocol type.
 
-- IPv4  
+- IPv4 
 - IPv6
 
 The default value is **IPv4**.

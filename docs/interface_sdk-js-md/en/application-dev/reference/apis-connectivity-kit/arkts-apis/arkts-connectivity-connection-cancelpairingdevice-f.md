@@ -16,7 +16,7 @@ Cancels the pairing of a device. Unlike **cancelPairedDevice** which is used to 
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -66,7 +66,7 @@ Cancels the pairing of a device. Unlike **cancelPairedDevice** which is used to 
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **Model restriction:** This API can be used only in the stage model.
 

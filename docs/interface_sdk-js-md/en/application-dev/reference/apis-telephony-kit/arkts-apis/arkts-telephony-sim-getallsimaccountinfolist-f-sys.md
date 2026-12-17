@@ -16,7 +16,7 @@ Get the list of all SIM card account information.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.GET_TELEPHONY_STATE
+**Required permissions:** [ohos.permission.GET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_telephony_state)
 
 <!--Device-sim-function getAllSimAccountInfoList(callback: AsyncCallback<Array<IccAccountInfo>>): void--><!--Device-sim-function getAllSimAccountInfoList(callback: AsyncCallback<Array<IccAccountInfo>>): void-End-->
 
@@ -67,7 +67,7 @@ Get the list of all SIM card account information.
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.GET_TELEPHONY_STATE
+**Required permissions:** [ohos.permission.GET_TELEPHONY_STATE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_telephony_state)
 
 <!--Device-sim-function getAllSimAccountInfoList(): Promise<Array<IccAccountInfo>>--><!--Device-sim-function getAllSimAccountInfoList(): Promise<Array<IccAccountInfo>>-End-->
 

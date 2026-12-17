@@ -6,11 +6,11 @@ interface NavigationInfo
 
 Navigation information passed to the [NavigationThrottle](arkts-arkweb-webview-navigationthrottle-i.md) callbacks. It contains only navigation metadata (URL, page transition, frame information, redirect state, request method, HTTP headers, and error information). Each phase sets or updates specific fields. Other fields retain their previous values or use the defaults below if they have yet to be set.
 
-| Callback phase | Fields set or updated | Defaults for other fields when unset |  
-| --- | --- | --- |  
-| `willStartRequest` | `url`, `isMainFrame`, `hasUserGesture`, `pageTransition`, `requestMethod`, `isRendererInitiated` | `isRedirect` is `false`. `statusCode` is `0`. `errorCode` is `NET_OK`. `mimeType`, `contentDisposition`, and `errorDescription` are empty strings. |  
-| `willRedirectRequest` | `url` (redirect target), `isMainFrame`, `hasUserGesture`, `isRedirect` (`true`), `pageTransition`, `requestMethod`, `isRendererInitiated`, `statusCode` (3xx) | `errorCode` is `NET_OK`. `mimeType`, `contentDisposition`, and `errorDescription` are empty strings. |  
-| `willProcessResponse` | `url`, `isMainFrame`, `statusCode`, `mimeType`, `contentDisposition` | `hasUserGesture`, `isRedirect`, and `isRendererInitiated` are `false`. `pageTransition` is `0`. `errorCode` is `NET_OK`. `requestMethod` and `errorDescription` are empty strings. |  
+| Callback phase | Fields set or updated | Defaults for other fields when unset | 
+| --- | --- | --- | 
+| `willStartRequest` | `url`, `isMainFrame`, `hasUserGesture`, `pageTransition`, `requestMethod`, `isRendererInitiated` | `isRedirect` is `false`. `statusCode` is `0`. `errorCode` is `NET_OK`. `mimeType`, `contentDisposition`, and `errorDescription` are empty strings. | 
+| `willRedirectRequest` | `url` (redirect target), `isMainFrame`, `hasUserGesture`, `isRedirect` (`true`), `pageTransition`, `requestMethod`, `isRendererInitiated`, `statusCode` (3xx) | `errorCode` is `NET_OK`. `mimeType`, `contentDisposition`, and `errorDescription` are empty strings. | 
+| `willProcessResponse` | `url`, `isMainFrame`, `statusCode`, `mimeType`, `contentDisposition` | `hasUserGesture`, `isRedirect`, and `isRendererInitiated` are `false`. `pageTransition` is `0`. `errorCode` is `NET_OK`. `requestMethod` and `errorDescription` are empty strings. | 
 | `willFailRequest` | `url`, `isMainFrame`, `errorCode`, `errorDescription` | `hasUserGesture`, `isRedirect`, and `isRendererInitiated` are `false`. `pageTransition` and `statusCode` are `0`. `requestMethod`, `mimeType`, and `contentDisposition` are empty strings. |
 
 **Since:** 26.1.0

@@ -1225,7 +1225,7 @@ Checks whether the microphone is muted. This API uses an asynchronous callback t
 
 **Substitutes:** [isMicrophoneMute](arkts-audio-audio-audiovolumegroupmanager-i.md#ismicrophonemute)
 
-**Required permissions:** ohos.permission.MICROPHONE
+**Required permissions:** [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 <!--Device-AudioManager-isMicrophoneMute(callback: AsyncCallback<boolean>): void--><!--Device-AudioManager-isMicrophoneMute(callback: AsyncCallback<boolean>): void-End-->
 
@@ -1265,7 +1265,7 @@ Checks whether the microphone is muted. This API uses a promise to return the re
 
 **Substitutes:** [isMicrophoneMute](arkts-audio-audio-audiovolumegroupmanager-i.md#ismicrophonemute)
 
-**Required permissions:** ohos.permission.MICROPHONE
+**Required permissions:** [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 <!--Device-AudioManager-isMicrophoneMute(): Promise<boolean>--><!--Device-AudioManager-isMicrophoneMute(): Promise<boolean>-End-->
 
@@ -1453,7 +1453,7 @@ Sets an audio parameter. This method uses an asynchronous callback to return the
 
 **Deprecated since:** 11
 
-**Required permissions:** ohos.permission.MODIFY_AUDIO_SETTINGS
+**Required permissions:** [ohos.permission.MODIFY_AUDIO_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmodify_audio_settings)
 
 <!--Device-AudioManager-setAudioParameter(key: string, value: string, callback: AsyncCallback<void>): void--><!--Device-AudioManager-setAudioParameter(key: string, value: string, callback: AsyncCallback<void>): void-End-->
 
@@ -1493,7 +1493,7 @@ Sets an audio parameter. This method uses a promise to return the result.
 
 **Deprecated since:** 11
 
-**Required permissions:** ohos.permission.MODIFY_AUDIO_SETTINGS
+**Required permissions:** [ohos.permission.MODIFY_AUDIO_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmodify_audio_settings)
 
 <!--Device-AudioManager-setAudioParameter(key: string, value: string): Promise<void>--><!--Device-AudioManager-setAudioParameter(key: string, value: string): Promise<void>-End-->
 
@@ -1611,7 +1611,7 @@ Mutes or unmutes the microphone. This method uses an asynchronous callback to re
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.MICROPHONE
+**Required permissions:** [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 <!--Device-AudioManager-setMicrophoneMute(mute: boolean, callback: AsyncCallback<void>): void--><!--Device-AudioManager-setMicrophoneMute(mute: boolean, callback: AsyncCallback<void>): void-End-->
 
@@ -1650,7 +1650,7 @@ Mutes or unmutes the microphone. This method uses a promise to return the result
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.MICROPHONE
+**Required permissions:** [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 <!--Device-AudioManager-setMicrophoneMute(mute: boolean): Promise<void>--><!--Device-AudioManager-setMicrophoneMute(mute: boolean): Promise<void>-End-->
 
@@ -1688,7 +1688,7 @@ Sets the ringer mode. This method uses an asynchronous callback to return the re
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**Required permissions:** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioManager-setRingerMode(mode: AudioRingMode, callback: AsyncCallback<void>): void--><!--Device-AudioManager-setRingerMode(mode: AudioRingMode, callback: AsyncCallback<void>): void-End-->
 
@@ -1727,7 +1727,7 @@ Sets the ringer mode. This method uses a promise to return the result.
 
 **Deprecated since:** 9
 
-**Required permissions:** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**Required permissions:** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioManager-setRingerMode(mode: AudioRingMode): Promise<void>--><!--Device-AudioManager-setRingerMode(mode: AudioRingMode): Promise<void>-End-->
 
@@ -1767,7 +1767,7 @@ Sets the volume for a volume type. This method uses an asynchronous callback to 
 
 **Substitutes:** [AVVolumePanel](arkts-audio-multimedia-avvolumepanel-avvolumepanel-s.md)
 
-**Required permissions:** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**Required permissions:** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioManager-setVolume(volumeType: AudioVolumeType, volume: number, callback: AsyncCallback<void>): void--><!--Device-AudioManager-setVolume(volumeType: AudioVolumeType, volume: number, callback: AsyncCallback<void>): void-End-->
 
@@ -1809,7 +1809,7 @@ Sets the volume for a volume type. This method uses a promise to return the resu
 
 **Substitutes:** [AVVolumePanel](arkts-audio-multimedia-avvolumepanel-avvolumepanel-s.md)
 
-**Required permissions:** ohos.permission.ACCESS_NOTIFICATION_POLICY
+**Required permissions:** [ohos.permission.ACCESS_NOTIFICATION_POLICY](../../../security/AccessToken/permissions-for-all.md#ohospermissionaccess_notification_policy)
 
 <!--Device-AudioManager-setVolume(volumeType: AudioVolumeType, volume: number): Promise<void>--><!--Device-AudioManager-setVolume(volumeType: AudioVolumeType, volume: number): Promise<void>-End-->
 

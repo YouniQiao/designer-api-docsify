@@ -61,7 +61,7 @@ Obtains a notification slot of a specified type. This API uses a promise to retu
 
 **Deprecated since:** 9
 
-**Substitutes:** [getSlot](arkts-notification-notificationmanager-getslot-f.md#getslot-3)(slotType: SlotType)
+**Substitutes:** [getSlot](arkts-notification-notificationmanager-getslot-f.md#getslot-2)(slotType: SlotType)
 
 <!--Device-notification-function getSlot(slotType: SlotType): Promise<NotificationSlot>--><!--Device-notification-function getSlot(slotType: SlotType): Promise<NotificationSlot>-End-->
 

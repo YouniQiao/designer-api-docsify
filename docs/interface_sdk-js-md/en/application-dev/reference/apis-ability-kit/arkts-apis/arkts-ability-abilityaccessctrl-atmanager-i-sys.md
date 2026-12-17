@@ -28,7 +28,7 @@ Queries the controller apps that have automation control over a target app. Retu
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.GET_SENSITIVE_PERMISSIONS
+**Required permissions:** [ohos.permission.GET_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_sensitive_permissions)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -69,7 +69,7 @@ Queries the automation control target apps for a controller app. After the call 
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.GET_SENSITIVE_PERMISSIONS
+**Required permissions:** [ohos.permission.GET_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_sensitive_permissions)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -110,7 +110,7 @@ Obtains the flags of a specified permission for a specified app. This API uses a
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.GET_SENSITIVE_PERMISSIONS or ohos.permission.GRANT_SENSITIVE_PERMISSIONS or ohos.permission.REVOKE_SENSITIVE_PERMISSIONS
+**Required permissions:** [ohos.permission.GET_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_sensitive_permissions) or [ohos.permission.GRANT_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissiongrant_sensitive_permissions) or [ohos.permission.REVOKE_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrevoke_sensitive_permissions)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -137,7 +137,7 @@ Obtains the flags of a specified permission for a specified app. This API uses a
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. Interface caller does not have permission specified below. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Not System App. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-invalid-parameters) | Invalid parameter. The tokenID is 0, or the permissionName exceeds 256 characters. |
@@ -174,7 +174,7 @@ Obtains the toggle state of a permission. This API uses a promise to return the 
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.GET_SENSITIVE_PERMISSIONS
+**Required permissions:** [ohos.permission.GET_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_sensitive_permissions)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -200,7 +200,7 @@ Obtains the toggle state of a permission. This API uses a promise to return the 
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. Interface caller does not have permission specified below. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Not System App. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-invalid-parameters) | Invalid parameter. The permissionName exceeds 256 characters, or the specified permission is not a user_grant permission. |
@@ -243,7 +243,7 @@ Obtains the permission dialog toggle status for a specified permission under a s
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.GET_SENSITIVE_PERMISSIONS
+**Required permissions:** [ohos.permission.GET_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_sensitive_permissions)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -288,7 +288,7 @@ Obtains the status of the specified permissions. This API uses a promise to retu
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.GET_SENSITIVE_PERMISSIONS
+**Required permissions:** [ohos.permission.GET_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_sensitive_permissions)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -315,7 +315,7 @@ Obtains the status of the specified permissions. This API uses a promise to retu
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. Interface caller does not have permission"ohos.permission.GET_SENSITIVE_PERMISSIONS". |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Not System App. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-invalid-parameters) | Invalid parameter. The tokenID is 0 or the permissionList is empty or exceeds the size limit. |
@@ -398,7 +398,7 @@ Grants an app permission. After the call is successful, the specified app obtain
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.GRANT_SENSITIVE_PERMISSIONS
+**Required permissions:** [ohos.permission.GRANT_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissiongrant_sensitive_permissions)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -466,7 +466,7 @@ This API only supports granting permissions of the user_grant type. If you need 
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.GRANT_SENSITIVE_PERMISSIONS
+**Required permissions:** [ohos.permission.GRANT_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissiongrant_sensitive_permissions)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -494,7 +494,7 @@ This API only supports granting permissions of the user_grant type. If you need 
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. Interface caller does not have permission"ohos.permission.GRANT_SENSITIVE_PERMISSIONS". |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Not System App. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-invalid-parameters) | Invalid parameter. The tokenID is 0, the permissionName exceeds 256 characters or is not declared in the module.json file, or the flags value is invalid. |
@@ -537,7 +537,7 @@ Grants a user_grant permission to an app. This API uses an asynchronous callback
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.GRANT_SENSITIVE_PERMISSIONS
+**Required permissions:** [ohos.permission.GRANT_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissiongrant_sensitive_permissions)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -560,7 +560,7 @@ Grants a user_grant permission to an app. This API uses an asynchronous callback
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. Interface caller does not have permission"ohos.permission.GRANT_SENSITIVE_PERMISSIONS". |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Not System App. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-invalid-parameters) | Invalid parameter. The tokenID is 0, the permissionName exceeds 256 characters or is not declared in the module.json file, or the flags value is invalid. |
@@ -609,7 +609,7 @@ This API is usually used together with [on](arkts-ability-abilityaccessctrl-atma
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.GET_SENSITIVE_PERMISSIONS
+**Required permissions:** [ohos.permission.GET_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_sensitive_permissions)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -632,7 +632,7 @@ This API is usually used together with [on](arkts-ability-abilityaccessctrl-atma
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. Interface caller does not have permission"ohos.permission.GET_SENSITIVE_PERMISSIONS". |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Not System App. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-invalid-parameters) | Invalid parameter. The tokenIDList or permissionList is not in the listening list. |
@@ -680,7 +680,7 @@ This API is usually used together with [off](arkts-ability-abilityaccessctrl-atm
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.GET_SENSITIVE_PERMISSIONS
+**Required permissions:** [ohos.permission.GET_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_sensitive_permissions)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -703,7 +703,7 @@ This API is usually used together with [off](arkts-ability-abilityaccessctrl-atm
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. Interface caller does not have permission"ohos.permission.GET_SENSITIVE_PERMISSIONS". |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Not System App. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-invalid-parameters) | Invalid parameter. Possible causes: 1. The tokenIDList or permissionList exceeds the size limit; 2. The tokenIDs or permissionNames in the list are all invalid. |
@@ -747,7 +747,7 @@ Queries all apps that have requested the specified permissions and their permiss
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.GET_SENSITIVE_PERMISSIONS
+**Required permissions:** [ohos.permission.GET_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_sensitive_permissions)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -808,7 +808,7 @@ Queries all permission statuses of an app based on its tokenID list. This API us
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.GET_SENSITIVE_PERMISSIONS
+**Required permissions:** [ohos.permission.GET_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionget_sensitive_permissions)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -1009,7 +1009,7 @@ When the killProcess parameter is true and the permission status changes from "a
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.REVOKE_SENSITIVE_PERMISSIONS
+**Required permissions:** [ohos.permission.REVOKE_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrevoke_sensitive_permissions)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -1087,7 +1087,7 @@ When the permission status changes from "authorized" to "unauthorized", the app 
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.REVOKE_SENSITIVE_PERMISSIONS
+**Required permissions:** [ohos.permission.REVOKE_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrevoke_sensitive_permissions)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -1115,7 +1115,7 @@ When the permission status changes from "authorized" to "unauthorized", the app 
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. Interface caller does not have permission"ohos.permission.REVOKE_SENSITIVE_PERMISSIONS". |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Not System App. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-invalid-parameters) | Invalid parameter. The tokenID is 0, the permissionName exceeds 256 characters or is not declared in the module.json file, or the flags value is invalid. |
@@ -1158,7 +1158,7 @@ Revokes a user_grant permission from an app. This API uses an asynchronous callb
 
 **Since:** 8
 
-**Required permissions:** ohos.permission.REVOKE_SENSITIVE_PERMISSIONS
+**Required permissions:** [ohos.permission.REVOKE_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionrevoke_sensitive_permissions)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -1181,7 +1181,7 @@ Revokes a user_grant permission from an app. This API uses an asynchronous callb
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. Interface caller does not have permission"ohos.permission.REVOKE_SENSITIVE_PERMISSIONS". |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Not System App. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-invalid-parameters) | Invalid parameter. The tokenID is 0, the permissionName exceeds 256 characters or is not declared in the module.json file, or the flags value is invalid. |
@@ -1224,7 +1224,7 @@ Sets the automation control status for a controller app over target apps. After 
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.GRANT_SENSITIVE_PERMISSIONS
+**Required permissions:** [ohos.permission.GRANT_SENSITIVE_PERMISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissiongrant_sensitive_permissions)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -1268,7 +1268,7 @@ Sets the dialog toggle status for a specified permission of the current user. Af
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.DISABLE_PERMISSION_DIALOG
+**Required permissions:** [ohos.permission.DISABLE_PERMISSION_DIALOG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissiondisable_permission_dialog)
 
 **Model restriction:** This API can be used in both the stage model and FA model.
 
@@ -1295,7 +1295,7 @@ Sets the dialog toggle status for a specified permission of the current user. Af
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. Interface caller does not have permission specified below. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Not System App. Interface caller is not a system app. |
 | [12100001](../errorcode-access-token.md#12100001-invalid-parameters) | Invalid parameter. The permissionName exceeds 256 characters, the specified permission is not a user_grant permission, or the status value is invalid. |
@@ -1336,7 +1336,7 @@ Sets the dialog toggle status for a specified permission under a specified sub-p
 
 **Since:** 26.0.1
 
-**Required permissions:** ohos.permission.DISABLE_PERMISSION_DIALOG
+**Required permissions:** [ohos.permission.DISABLE_PERMISSION_DIALOG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissiondisable_permission_dialog)
 
 **Model restriction:** This API can be used only in the stage model.
 

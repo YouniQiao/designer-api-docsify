@@ -16,7 +16,7 @@ Deletes the backup data for a specified application or application clone under a
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.CLEAN_APPLICATION_DATA
+**Required permissions:** [ohos.permission.CLEAN_APPLICATION_DATA](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclean_application_data)
 
 <!--Device-bundleManager-function removeBackupBundleData(bundleName: string, userId: int, appIndex: int): Promise<void>--><!--Device-bundleManager-function removeBackupBundleData(bundleName: string, userId: int, appIndex: int): Promise<void>-End-->
 

@@ -16,7 +16,7 @@ function off(type: 'locatingRequiredDataChange', callback?: Callback<Array<Locat
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.LOCATION and ohos.permission.APPROXIMATELY_LOCATION
+**需要权限：** [ohos.permission.LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionlocation) and [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 <!--Device-geoLocationManager-function off(type: 'locatingRequiredDataChange', callback?: Callback<Array<LocatingRequiredData>>): void--><!--Device-geoLocationManager-function off(type: 'locatingRequiredDataChange', callback?: Callback<Array<LocatingRequiredData>>): void-End-->
 

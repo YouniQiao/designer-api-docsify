@@ -42,7 +42,7 @@ isActive: boolean
 
 卡是否被激活。
 
-- true:激活。  
+- true:激活。 
 - false：未激活。
 
 **类型：** boolean
@@ -61,7 +61,7 @@ isEsim: boolean
 
 标记卡是否是eSim。
 
-- true:是eSim。  
+- true:是eSim。 
 - false：不是eSim。
 
 **类型：** boolean

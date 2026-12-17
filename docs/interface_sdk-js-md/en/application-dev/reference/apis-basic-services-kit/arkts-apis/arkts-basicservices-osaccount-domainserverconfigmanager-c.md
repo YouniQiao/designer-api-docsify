@@ -28,7 +28,7 @@ Adds domain server configuration. This API uses a promise to return the result.
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS
+**Required permissions:** [ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_domain_account_server_configs)
 
 <!--Device-DomainServerConfigManager-static addServerConfig(parameters: Record<string, Object>): Promise<DomainServerConfig>--><!--Device-DomainServerConfigManager-static addServerConfig(parameters: Record<string, Object>): Promise<DomainServerConfig>-End-->
 
@@ -85,7 +85,7 @@ Obtains the server configuration of a domain account. This API uses a promise to
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS
+**Required permissions:** [ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_domain_account_server_configs)
 
 <!--Device-DomainServerConfigManager-static getAccountServerConfig(domainAccountInfo: DomainAccountInfo): Promise<DomainServerConfig>--><!--Device-DomainServerConfigManager-static getAccountServerConfig(domainAccountInfo: DomainAccountInfo): Promise<DomainServerConfig>-End-->
 
@@ -139,7 +139,7 @@ Obtains the configurations of all domain servers. This API uses a promise to ret
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS
+**Required permissions:** [ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_domain_account_server_configs)
 
 <!--Device-DomainServerConfigManager-static getAllServerConfigs(): Promise<Array<DomainServerConfig>>--><!--Device-DomainServerConfigManager-static getAllServerConfigs(): Promise<Array<DomainServerConfig>>-End-->
 
@@ -191,7 +191,7 @@ Obtains the domain server configuration. This API uses a promise to return the r
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS
+**Required permissions:** [ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_domain_account_server_configs)
 
 <!--Device-DomainServerConfigManager-static getServerConfig(configId: string): Promise<DomainServerConfig>--><!--Device-DomainServerConfigManager-static getServerConfig(configId: string): Promise<DomainServerConfig>-End-->
 
@@ -250,7 +250,7 @@ Removes domain server configuration. This API uses a promise to return the resul
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS
+**Required permissions:** [ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_domain_account_server_configs)
 
 <!--Device-DomainServerConfigManager-static removeServerConfig(configId: string): Promise<void>--><!--Device-DomainServerConfigManager-static removeServerConfig(configId: string): Promise<void>-End-->
 
@@ -307,7 +307,7 @@ Updates the domain server configuration. This API uses a promise to return the r
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS
+**Required permissions:** [ohos.permission.MANAGE_DOMAIN_ACCOUNT_SERVER_CONFIGS](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_domain_account_server_configs)
 
 <!--Device-DomainServerConfigManager-static updateServerConfig(configId: string, parameters: Record<string, Object>): Promise<DomainServerConfig>--><!--Device-DomainServerConfigManager-static updateServerConfig(configId: string, parameters: Record<string, Object>): Promise<DomainServerConfig>-End-->
 

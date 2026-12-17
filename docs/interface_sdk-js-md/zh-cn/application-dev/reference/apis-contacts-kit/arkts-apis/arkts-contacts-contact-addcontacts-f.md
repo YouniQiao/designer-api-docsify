@@ -16,7 +16,7 @@ function addContacts(context: Context, contacts: Array<Contact>): Promise<Array<
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.WRITE_CONTACTS
+**需要权限：** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 **原子化服务API：** 从API版本23开始，该接口支持在原子化服务中使用。
 

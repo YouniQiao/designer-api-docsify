@@ -17,7 +17,7 @@ Enables a device to enter the sleep state.
 **Since:** 9
 
 **Required permissions:** 
-- API version 19 and later: ohos.permission.POWER_MANAGER
+- API version 19 and later: [ohos.permission.POWER_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpower_manager)
 - API versions 9 to 18: N/A
 
 <!--Device-power-function suspend(isImmediate?: boolean): void--><!--Device-power-function suspend(isImmediate?: boolean): void-End-->
@@ -30,7 +30,7 @@ Enables a device to enter the sleep state.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| isImmediate | boolean | No | Whether the device enters the sleep state immediately. The value **true** indicates that the device enters the sleep state immediately after the screen is turned off; **false** indicates that the system controls when the device enters the sleep state. If this parameter is not set, the default value **false** is used. If you only want to turn off the screen, you are advised not to set this parameter.<br>**NOTE:**  This parameter is supported since API version 10.<br>**Since:** 10 |
+| isImmediate | boolean | No | Whether the device enters the sleep state immediately. The value **true** indicates that the device enters the sleep state immediately after the screen is turned off; **false** indicates that the system controls when the device enters the sleep state. If this parameter is not set, the default value **false** is used. If you only want to turn off the screen, you are advised not to set this parameter.<br>**NOTE:** This parameter is supported since API version 10.<br>**Since:** 10 |
 
 **Error codes:**
 
@@ -39,7 +39,7 @@ Enables a device to enter the sleep state.
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Parameter verification failed. |
 | [4900101](../errorcode-power.md#4900101-service-connection-failure) | Failed to connect to the service. |
-| [4900701](../errorcode-power.md#4900701-failed-to-suspend-the-device) | Failed to suspend the device. Possible causes:         1. Not allowed to turn off the screen during the exam.<br>**Applicable version:** 26.0.1 and later |
+| [4900701](../errorcode-power.md#4900701-failed-to-suspend-the-device) | Failed to suspend the device. Possible causes:  1. Not allowed to turn off the screen during the exam.<br>**Applicable version:** 26.0.1 and later |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API.<br>**Applicable version:** 19 and later |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. This API cannot work in car devices.<br>**Applicable version:** 26.0.1 and later |
 
@@ -67,7 +67,7 @@ Enables a device to enter the sleep state.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.POWER_MANAGER
+**Required permissions:** [ohos.permission.POWER_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionpower_manager)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -90,6 +90,6 @@ Enables a device to enter the sleep state.
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [4900101](../errorcode-power.md#4900101-service-connection-failure) | Failed to connect to the service. |
-| [4900701](../errorcode-power.md#4900701-failed-to-suspend-the-device) | Failed to suspend the device. Possible causes:         1. Not allowed to turn off the screen during the exam. |
+| [4900701](../errorcode-power.md#4900701-failed-to-suspend-the-device) | Failed to suspend the device. Possible causes:  1. Not allowed to turn off the screen during the exam. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. This API cannot work in car devices. |

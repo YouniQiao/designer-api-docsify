@@ -16,7 +16,7 @@ function grantUriPermissionByKeyAsCaller(key: string, flag: wantConstant.Flags, 
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.GRANT_URI_PERMISSION_AS_CALLER
+**需要权限：** [ohos.permission.GRANT_URI_PERMISSION_AS_CALLER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissiongrant_uri_permission_as_caller)
 
 <!--Device-uriPermissionManager-function grantUriPermissionByKeyAsCaller(key: string, flag: wantConstant.Flags, callerTokenId: int, targetTokenId: int): Promise<void>--><!--Device-uriPermissionManager-function grantUriPermissionByKeyAsCaller(key: string, flag: wantConstant.Flags, callerTokenId: int, targetTokenId: int): Promise<void>-End-->
 

@@ -20,7 +20,7 @@ Starts pairing with a remote Bluetooth device.
 
 **Substitutes:** [pairDevice](arkts-connectivity-bluetoothmanager-pairdevice-f.md)
 
-**Required permissions:** ohos.permission.DISCOVER_BLUETOOTH
+**Required permissions:** [ohos.permission.DISCOVER_BLUETOOTH](../../../security/AccessToken/permissions-for-all.md#ohospermissiondiscover_bluetooth)
 
 <!--Device-bluetooth-function pairDevice(deviceId: string): boolean--><!--Device-bluetooth-function pairDevice(deviceId: string): boolean-End-->
 

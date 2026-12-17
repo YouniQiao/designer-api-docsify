@@ -20,8 +20,6 @@ align: HorizontalAlign
 
 设置相对于锚点组件的水平对齐方式。
 
-Anonymous Object Rectification
-
 **类型：** [HorizontalAlign](../arkts-apis/arkts-arkui-horizontalalign-e.md)
 
 **起始版本：** 9
@@ -41,8 +39,6 @@ anchor: string
 ```
 
 设置作为锚点的组件的id值。
-
-Anonymous Object Rectification
 
 **类型：** string
 

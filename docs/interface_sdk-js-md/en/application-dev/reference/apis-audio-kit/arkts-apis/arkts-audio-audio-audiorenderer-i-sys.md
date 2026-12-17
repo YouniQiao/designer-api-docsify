@@ -87,7 +87,7 @@ return error code 6800301.
 
 **Since:** 22
 
-**Required permissions:** ohos.permission.INJECT_PLAYBACK_TO_AUDIO_CAPTURE
+**Required permissions:** [ohos.permission.INJECT_PLAYBACK_TO_AUDIO_CAPTURE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninject_playback_to_audio_capture)
 
 <!--Device-AudioRenderer-setTarget(target: RenderTarget): Promise<void>--><!--Device-AudioRenderer-setTarget(target: RenderTarget): Promise<void>-End-->
 
@@ -154,7 +154,7 @@ This API uses a promise to return the result.
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.INJECT_PLAYBACK_TO_AUDIO_CAPTURE
+**Required permissions:** [ohos.permission.INJECT_PLAYBACK_TO_AUDIO_CAPTURE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioninject_playback_to_audio_capture)
 
 **Model restriction:** This API can be used only in the stage model.
 

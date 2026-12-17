@@ -32,6 +32,12 @@ State change event of the checkbox. When **isChecked** is **true**, the checkbox
 
 **Type:** (isChecked: boolean) =&gt; void
 
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| isChecked | boolean | Yes |  |
+
 **Since:** 12
 
 **Model restriction:** This API can be used only in the stage model.

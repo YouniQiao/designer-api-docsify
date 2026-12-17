@@ -24,7 +24,7 @@ Represents the actual scroll offset relative to the previous frame returned by [
 offsetRemain: number
 ```
 
-Actual scroll offset relative to the previous frame.<br>Unit: vp Anonymous Object Rectification.
+Actual scroll offset relative to the previous frame.<br>Unit: vp
 
 **Type:** number
 

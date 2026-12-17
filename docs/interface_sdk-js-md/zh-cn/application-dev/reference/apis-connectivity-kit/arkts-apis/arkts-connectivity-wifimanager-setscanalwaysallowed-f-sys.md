@@ -14,13 +14,13 @@ function setScanAlwaysAllowed(isScanAlwaysAllowed: boolean): void
 
 设置是否始终允许扫描。
 
-- 该接口控制设备是否可以在Wi-Fi开关关闭时支持热点扫描功能。  
-- 启用后即使Wi-Fi开关关闭，系统仍可以扫描附近的Wi-Fi热点。  
+- 该接口控制设备是否可以在Wi-Fi开关关闭时支持热点扫描功能。 
+- 启用后即使Wi-Fi开关关闭，系统仍可以扫描附近的Wi-Fi热点。 
 - 主要用于支持网络发现和位置定位等场景。
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.SET_WIFI_INFO and ohos.permission.SET_WIFI_CONFIG
+**需要权限：** [ohos.permission.SET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionset_wifi_info) and [ohos.permission.SET_WIFI_CONFIG](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionset_wifi_config)
 
 <!--Device-wifiManager-function setScanAlwaysAllowed(isScanAlwaysAllowed: boolean): void--><!--Device-wifiManager-function setScanAlwaysAllowed(isScanAlwaysAllowed: boolean): void-End-->
 

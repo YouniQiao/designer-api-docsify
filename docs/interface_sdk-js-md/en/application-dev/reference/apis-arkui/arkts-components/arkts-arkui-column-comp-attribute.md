@@ -76,7 +76,7 @@ Alignment mode of the child components in the vertical direction.
 reverse(isReversed: Optional<boolean>)
 ```
 
-Sets whether to reverse the vertical arrangement of child components.  
+Sets whether to reverse the vertical arrangement of child components. 
 > **NOTE:** 
 > 
 > If the **reverse** attribute is not set, the main axis direction is not reversed. If the attribute is set and the

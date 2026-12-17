@@ -604,7 +604,7 @@ getX(): number
 
 Obtains the x-coordinate of the drag point relative to the upper left corner of the window, in vp.
 
-> **NOTE:** 
+> **NOTE:**
 
 **Since:** 7
 
@@ -630,7 +630,7 @@ getY(): number
 
 Obtains the y-coordinate of the drag point relative to the upper left corner of the window, in vp.
 
-> **NOTE:** 
+> **NOTE:**
 
 **Since:** 7
 

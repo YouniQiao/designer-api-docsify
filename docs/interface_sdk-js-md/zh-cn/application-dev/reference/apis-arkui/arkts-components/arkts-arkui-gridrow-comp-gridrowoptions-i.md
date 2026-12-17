@@ -56,7 +56,7 @@ columns?: number | GridRowColumnOption
 
 取值为大于0的整数。
 
-- API version 20之前：默认值为12。  
+- API version 20之前：默认值为12。 
 - API version 20及之后：默认值为{ xs: 2, sm: 4, md: 8, lg: 12, xl: 12, xxl: 12 }
 
 非法值：按默认值处理。

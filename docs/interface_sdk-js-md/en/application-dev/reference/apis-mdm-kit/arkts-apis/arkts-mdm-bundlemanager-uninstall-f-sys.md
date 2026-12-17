@@ -24,9 +24,9 @@ Uninstalls an application of the current user without retaining the bundle data.
 
 **Deprecated since:** 26.0.0
 
-**Substitutes:** [uninstall](arkts-mdm-bundlemanager-uninstall-f.md#uninstall-5)(admin: Want, bundleName: string, userId?: number, isKeepData?: boolean)
+**Substitutes:** [uninstall](arkts-mdm-bundlemanager-uninstall-f.md#uninstall-1)(admin: Want, bundleName: string, userId?: number, isKeepData?: boolean)
 
-**Required permissions:** ohos.permission.ENTERPRISE_INSTALL_BUNDLE
+**Required permissions:** [ohos.permission.ENTERPRISE_INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_install_bundle)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -52,7 +52,7 @@ Uninstalls an application of the current user without retaining the bundle data.
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-permission-denied) | The administrator application does not have permission to manage the device. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -97,9 +97,9 @@ Uninstalls an application of the specified user without retaining the bundle dat
 
 **Deprecated since:** 26.0.0
 
-**Substitutes:** [uninstall](arkts-mdm-bundlemanager-uninstall-f.md#uninstall-5)(admin: Want, bundleName: string, userId?: number, isKeepData?: boolean)
+**Substitutes:** [uninstall](arkts-mdm-bundlemanager-uninstall-f.md#uninstall-1)(admin: Want, bundleName: string, userId?: number, isKeepData?: boolean)
 
-**Required permissions:** ohos.permission.ENTERPRISE_INSTALL_BUNDLE
+**Required permissions:** [ohos.permission.ENTERPRISE_INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_install_bundle)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -126,7 +126,7 @@ Uninstalls an application of the specified user without retaining the bundle dat
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-permission-denied) | The administrator application does not have permission to manage the device. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -171,9 +171,9 @@ Uninstalls an application of the current user. The **isKeepData** parameter spec
 
 **Deprecated since:** 26.0.0
 
-**Substitutes:** [uninstall](arkts-mdm-bundlemanager-uninstall-f.md#uninstall-5)(admin: Want, bundleName: string, userId?: number, isKeepData?: boolean)
+**Substitutes:** [uninstall](arkts-mdm-bundlemanager-uninstall-f.md#uninstall-1)(admin: Want, bundleName: string, userId?: number, isKeepData?: boolean)
 
-**Required permissions:** ohos.permission.ENTERPRISE_INSTALL_BUNDLE
+**Required permissions:** [ohos.permission.ENTERPRISE_INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_install_bundle)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -200,7 +200,7 @@ Uninstalls an application of the current user. The **isKeepData** parameter spec
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-permission-denied) | The administrator application does not have permission to manage the device. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**
@@ -245,9 +245,9 @@ Uninstalls an application of the specified user. The **isKeepData** parameter sp
 
 **Deprecated since:** 26.0.0
 
-**Substitutes:** [uninstall](arkts-mdm-bundlemanager-uninstall-f.md#uninstall-5)(admin: Want, bundleName: string, userId?: number, isKeepData?: boolean)
+**Substitutes:** [uninstall](arkts-mdm-bundlemanager-uninstall-f.md#uninstall-1)(admin: Want, bundleName: string, userId?: number, isKeepData?: boolean)
 
-**Required permissions:** ohos.permission.ENTERPRISE_INSTALL_BUNDLE
+**Required permissions:** [ohos.permission.ENTERPRISE_INSTALL_BUNDLE](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_install_bundle)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -275,7 +275,7 @@ Uninstalls an application of the specified user. The **isKeepData** parameter sp
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-permission-denied) | The administrator application does not have permission to manage the device. |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;         2. Incorrect parameter types; 3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;  2. Incorrect parameter types; 3. Parameter verification failed. |
 
 <!--Del-->
 **Examples**

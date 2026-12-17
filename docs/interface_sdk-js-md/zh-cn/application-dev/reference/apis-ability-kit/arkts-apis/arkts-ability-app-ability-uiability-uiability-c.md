@@ -62,7 +62,7 @@ onBackPressed(): boolean
 
 UIAbility生命周期回调，当UIAbility侧滑返回时触发，根据返回值决定是否销毁UIAbility。
 
-- 当targetSdkVersion&lt;12时，默认返回值为false，会销毁UIAbility。  
+- 当targetSdkVersion&lt;12时，默认返回值为false，会销毁UIAbility。 
 - 当targetSdkVersion&gt;=12时，默认返回值为true，会将UIAbility移动到后台不销毁。
 
 **起始版本：** 10
@@ -543,7 +543,7 @@ onPrepareToTerminate(): boolean
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.PREPARE_APP_TERMINATE
+**需要权限：** [ohos.permission.PREPARE_APP_TERMINATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionprepare_app_terminate)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -612,7 +612,7 @@ onPrepareToTerminateAsync(): Promise<boolean>
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.PREPARE_APP_TERMINATE
+**需要权限：** [ohos.permission.PREPARE_APP_TERMINATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionprepare_app_terminate)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1132,7 +1132,7 @@ lastRequestWant: Want
 
 最近一次拉起UIAbility请求的Want参数。
 
-- 首次拉起UIAbility时，取值为[onCreate](#oncreate)接收到的Want参数。  
+- 首次拉起UIAbility时，取值为[onCreate](#oncreate)接收到的Want参数。 
 - 重复拉起UIAbility时，取值为[onNewWant](#onnewwant)最近一次接收到的Want参数。
 
 **类型：** [Want](arkts-ability-app-ability-want-want-c.md)

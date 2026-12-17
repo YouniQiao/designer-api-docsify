@@ -16,7 +16,7 @@ Obtains all payment services. If an application declares the support for the HCE
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.NFC_CARD_EMULATION
+**Required permissions:** [ohos.permission.NFC_CARD_EMULATION](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_card_emulation)
 
 **Model restriction:** This API can be used only in the stage model.
 

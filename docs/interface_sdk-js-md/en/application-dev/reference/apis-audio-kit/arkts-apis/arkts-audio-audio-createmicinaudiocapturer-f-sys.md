@@ -16,7 +16,7 @@ Obtains a special [AudioCapturer](arkts-audio-audio-audiocapturer-i.md) instance
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.MICROPHONE
+**Required permissions:** [ohos.permission.MICROPHONE](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionmicrophone)
 
 **Model restriction:** This API can be used only in the stage model.
 

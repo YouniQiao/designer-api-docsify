@@ -4,11 +4,11 @@ This module provides APIs to publish, subscribe to, and unsubscribe from common 
 
 The key concepts involved in this module are as follows:
 
-- [Unordered common events](../../../basic-services/common-event/common-event-glossary.md#unordered-common-event):  
-common events that CES forwards regardless of whether subscribers receive the events and when they subscribe to the events.  
-- [Ordered common events](../../../basic-services/common-event/common-event-glossary.md#ordered-common-event):  
-common events that CES forwards based on the subscriber priority. CES preferentially forwards an ordered common event to the subscriber with higher priority, waits until the subscriber receives the event, and then forwards the events to the subscriber with lower priority. Subscribers with the same priority receive common events in a random order.  
-- [Sticky common events](../../../basic-services/common-event/common-event-glossary.md#sticky-common-event): common  
+- [Unordered common events](../../../basic-services/common-event/common-event-glossary.md#unordered-common-event): 
+common events that CES forwards regardless of whether subscribers receive the events and when they subscribe to the events. 
+- [Ordered common events](../../../basic-services/common-event/common-event-glossary.md#ordered-common-event): 
+common events that CES forwards based on the subscriber priority. CES preferentially forwards an ordered common event to the subscriber with higher priority, waits until the subscriber receives the event, and then forwards the events to the subscriber with lower priority. Subscribers with the same priority receive common events in a random order. 
+- [Sticky common events](../../../basic-services/common-event/common-event-glossary.md#sticky-common-event): common 
 events that can be sent to a subscriber before or after they initiate a subscription.
 
 **APIs used in combination**
@@ -27,7 +27,7 @@ receive **CommonEventData**, and process the event data in the callback.
 **Publishing process: Publish an event (carrying data and attributes as required).**
 
 1. Simple publishing: Publish an event by specifying only the event name using **commonEventManager.publish**.
-2. Publishing with data and attributes: Configure attributes such as code, data, parameters, and **isOrdered** using  
+2. Publishing with data and attributes: Configure attributes such as code, data, parameters, and **isOrdered** using 
 **CommonEventPublishData**, and then call **publish** to publish the event.
 
 **Ordered event process: Deliver the event by priority by collaborating with the subscriber.**

@@ -16,7 +16,7 @@ function getAddedPrinters(): Promise<Array<string>>
 
 **起始版本：** 18
 
-**需要权限：** ohos.permission.MANAGE_PRINT_JOB or ohos.permission.PRINT
+**需要权限：** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job) or [ohos.permission.PRINT](../../../security/AccessToken/permissions-for-all.md#ohospermissionprint)
 
 <!--Device-print-function getAddedPrinters(): Promise<Array<string>>--><!--Device-print-function getAddedPrinters(): Promise<Array<string>>-End-->
 

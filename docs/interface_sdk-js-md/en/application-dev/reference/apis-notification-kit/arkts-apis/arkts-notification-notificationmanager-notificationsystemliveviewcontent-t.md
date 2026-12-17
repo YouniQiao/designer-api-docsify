@@ -6,7 +6,7 @@ export type NotificationSystemLiveViewContent = _NotificationSystemLiveViewConte
 
 Defines the [system live view](../../../notification/notification-glossary.md#system-live-view) [notification content](../../../notification/notification-glossary.md#notification-content).
 
-**Type:** _NotificationSystemLiveViewContent
+**Type:** [_NotificationSystemLiveViewContent](../../apis-notification-kit/arkts-apis/arkts-notification-notification/notificationcontent.md)
 
 **Since:** 11
 

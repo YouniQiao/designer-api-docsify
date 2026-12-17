@@ -16,7 +16,7 @@ function getDeviceIdleTrustlist(callback: AsyncCallback<Array<number>>): void
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_NET_STRATEGY
+**需要权限：** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function getDeviceIdleTrustlist(callback: AsyncCallback<Array<int>>): void--><!--Device-policy-function getDeviceIdleTrustlist(callback: AsyncCallback<Array<int>>): void-End-->
 
@@ -66,7 +66,7 @@ function getDeviceIdleTrustlist(): Promise<Array<number>>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.MANAGE_NET_STRATEGY
+**需要权限：** [ohos.permission.MANAGE_NET_STRATEGY](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_net_strategy)
 
 <!--Device-policy-function getDeviceIdleTrustlist(): Promise<Array<int>>--><!--Device-policy-function getDeviceIdleTrustlist(): Promise<Array<int>>-End-->
 

@@ -26,14 +26,14 @@ getSoundCardInfoList(): Promise<Array<SoundCardInfo>>
 
 This interface is used to obtain the audio card information list, including the onboard audio card and USB audio card. Use the Promise asynchronous callback to return the query results. Application scenario: The application needs to obtain information about all audio adapters on the device, including onboard audio adapters and USB audio adapters, for asset management and monitoring.
 
-Restriction:  
-- The application must apply for the ohos.permission.GET_AUDIO_ADAPTER_INFO permission.  
-- This interface supports only PC devices. When a non-PC device invokes this interface, error code 801 is  
+Restriction: 
+- The application must apply for the ohos.permission.GET_AUDIO_ADAPTER_INFO permission. 
+- This interface supports only PC devices. When a non-PC device invokes this interface, error code 801 is 
 returned.
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.GET_AUDIO_ADAPTER_INFO
+**Required permissions:** [ohos.permission.GET_AUDIO_ADAPTER_INFO](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_audio_adapter_info)
 
 **Model restriction:** This API can be used only in the stage model.
 

@@ -16,7 +16,7 @@ Initializes the active tag chip.
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.NFC_TAG
+**Required permissions:** [ohos.permission.NFC_TAG](../../../security/AccessToken/permissions-for-all.md#ohospermissionnfc_tag)
 
 <!--Device-connectedTag-function initialize(): void--><!--Device-connectedTag-function initialize(): void-End-->
 

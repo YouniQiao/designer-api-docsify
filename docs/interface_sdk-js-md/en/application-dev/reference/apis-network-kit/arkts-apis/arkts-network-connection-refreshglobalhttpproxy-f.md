@@ -16,7 +16,7 @@ Notifies the system that global proxy re-authentication is required. Upon receiv
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.INTERNET
+**Required permissions:** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **Model restriction:** This API can be used only in the stage model.
 

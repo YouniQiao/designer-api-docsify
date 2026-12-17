@@ -18,7 +18,7 @@ Checks whether the virtual MAC address of the peer device is valid.
 
 **Since:** 16
 
-**Required permissions:** ohos.permission.ACCESS_BLUETOOTH
+**Required permissions:** [ohos.permission.ACCESS_BLUETOOTH](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionaccess_bluetooth)
 
 **Atomic service API:** This API can be used in atomic services since API version 16.
 

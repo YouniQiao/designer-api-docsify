@@ -16,7 +16,7 @@ function formatPartition(diskId: string, partitionNum: number, params: FormatPar
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.MOUNT_FORMAT_MANAGER
+**需要权限：** [ohos.permission.MOUNT_FORMAT_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmount_format_manager)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

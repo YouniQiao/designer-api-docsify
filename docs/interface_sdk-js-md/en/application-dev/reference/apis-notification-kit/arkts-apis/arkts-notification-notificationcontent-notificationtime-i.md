@@ -43,7 +43,7 @@ isCountDown?: boolean
 
 Whether it is countdown mode. The default value is **false**.
 
-- **true**: The time is displayed decreasing from initialTime.  
+- **true**: The time is displayed decreasing from initialTime. 
 - **false**: The time is displayed increasing from initialTime.
 
 **Type:** boolean
@@ -62,7 +62,7 @@ isInTitle?: boolean
 
 Whether the time information is displayed in the notification title. The default value is **false**.
 
-- **true**: The timer information will be embedded in the title area.  
+- **true**: The timer information will be embedded in the title area. 
 - **false**: The timer information is displayed in a separate area.
 
 **Type:** boolean
@@ -81,7 +81,7 @@ isPaused?: boolean
 
 Whether the timer is paused. The default value is **false**.
 
-- **true**: The timer is paused at the current value.  
+- **true**: The timer is paused at the current value. 
 - **false**: The timer runs normally.
 
 **Type:** boolean

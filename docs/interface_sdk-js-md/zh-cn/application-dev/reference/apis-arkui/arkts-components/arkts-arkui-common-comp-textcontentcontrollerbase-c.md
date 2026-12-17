@@ -167,7 +167,7 @@ getCaretOffset() : CaretOffset
 
 | 类型 | 说明 |
 | --- | --- |
-| [CaretOffset](arkts-arkui-common-comp-caretoffset-i.md) | 光标相对输入框的位置。           * <br>当controller未绑定组件或绑定controller的组件被释放时，返回undefined。 |
+| [CaretOffset](arkts-arkui-common-comp-caretoffset-i.md) | 光标相对输入框的位置。   * <br>当controller未绑定组件或绑定controller的组件被释放时，返回undefined。 |
 
 ## getSelection
 
@@ -223,7 +223,7 @@ getTextContentLineCount() : number
 getTextContentRect() : RectResult
 ```
 
-获取已编辑文本内容区域相对于组件的位置和大小，返回值的单位为像素。  
+获取已编辑文本内容区域相对于组件的位置和大小，返回值的单位为像素。 
 > **说明：** 
 > - 初始不输入文本时，返回值中有相对组件的位置信息，大小为0。
 > - 返回值中的位置信息是第一个字符相对于可编辑组件的位置。

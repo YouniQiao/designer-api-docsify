@@ -16,7 +16,7 @@ Requests a continuous task of a specific type. This API uses an asynchronous cal
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.KEEP_BACKGROUND_RUNNING
+**Required permissions:** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -112,7 +112,7 @@ Requests a continuous task of a specific type. This API uses a promise to return
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.KEEP_BACKGROUND_RUNNING
+**Required permissions:** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -209,7 +209,7 @@ Requests continuous tasks of multiple types. This API uses a promise to return t
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.KEEP_BACKGROUND_RUNNING
+**Required permissions:** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
 
@@ -354,7 +354,7 @@ If a continuous task requested via this API includes multiple task types (includ
 
 **Since:** 21
 
-**Required permissions:** ohos.permission.KEEP_BACKGROUND_RUNNING
+**Required permissions:** [ohos.permission.KEEP_BACKGROUND_RUNNING](../../../security/AccessToken/permissions-for-all.md#ohospermissionkeep_background_running)
 
 **Atomic service API:** This API can be used in atomic services since API version 26.0.0.
 

@@ -18,7 +18,7 @@ A maximum of 400 contacts can be synchronized at a time. The caller must be runn
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.WRITE_CONTACTS
+**Required permissions:** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 **Model restriction:** This API can be used only in the stage model.
 

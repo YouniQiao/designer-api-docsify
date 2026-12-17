@@ -16,7 +16,7 @@ function deleteAgentCard(bundleName: string, agentId: string): Promise<void>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.MODIFY_AGENT_CARD
+**需要权限：** [ohos.permission.MODIFY_AGENT_CARD](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmodify_agent_card)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

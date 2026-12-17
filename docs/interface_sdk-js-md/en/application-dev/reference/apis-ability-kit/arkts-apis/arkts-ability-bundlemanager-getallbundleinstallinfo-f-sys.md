@@ -16,7 +16,7 @@ Obtains the extended install information about all applications in the system. T
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.GET_INSTALLED_BUNDLE_LIST
+**Required permissions:** [ohos.permission.GET_INSTALLED_BUNDLE_LIST](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionget_installed_bundle_list)
 
 **Model restriction:** This API can be used only in the stage model.
 

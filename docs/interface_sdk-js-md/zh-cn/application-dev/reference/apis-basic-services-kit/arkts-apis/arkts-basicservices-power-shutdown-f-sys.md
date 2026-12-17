@@ -16,7 +16,7 @@ function shutdown(reason: string): void
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.REBOOT
+**需要权限：** [ohos.permission.REBOOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionreboot)
 
 <!--Device-power-function shutdown(reason: string): void--><!--Device-power-function shutdown(reason: string): void-End-->
 
@@ -63,7 +63,7 @@ function shutdown(reason: string, mode?: InvokeMode): void | Promise<void>
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.REBOOT
+**需要权限：** [ohos.permission.REBOOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionreboot)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

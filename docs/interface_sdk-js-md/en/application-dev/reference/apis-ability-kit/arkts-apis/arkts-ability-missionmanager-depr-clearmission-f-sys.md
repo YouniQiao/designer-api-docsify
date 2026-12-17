@@ -20,7 +20,7 @@ Clears a given mission, regardless of whether it is locked. This API uses an asy
 
 **Substitutes:** [clearMission](arkts-ability-missionmanager-clearmission-f-sys.md)
 
-**Required permissions:** ohos.permission.MANAGE_MISSIONS
+**Required permissions:** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function clearMission(missionId: number, callback: AsyncCallback<void>): void--><!--Device-missionManager-function clearMission(missionId: number, callback: AsyncCallback<void>): void-End-->
 
@@ -75,7 +75,7 @@ Clears a given mission, regardless of whether it is locked. This API uses a prom
 
 **Substitutes:** [clearMission](arkts-ability-missionmanager-clearmission-f-sys.md)
 
-**Required permissions:** ohos.permission.MANAGE_MISSIONS
+**Required permissions:** [ohos.permission.MANAGE_MISSIONS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_missions)
 
 <!--Device-missionManager-function clearMission(missionId: number): Promise<void>--><!--Device-missionManager-function clearMission(missionId: number): Promise<void>-End-->
 

@@ -61,7 +61,7 @@ registerInputer(inputer: IInputer): void
 
 **起始版本：** 8
 
-**需要权限：** ohos.permission.ACCESS_PIN_AUTH
+**需要权限：** [ohos.permission.ACCESS_PIN_AUTH](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_pin_auth)
 
 <!--Device-PINAuth-registerInputer(inputer: IInputer): void--><!--Device-PINAuth-registerInputer(inputer: IInputer): void-End-->
 
@@ -119,7 +119,7 @@ unregisterInputer(): void
 
 **起始版本：** 8
 
-**需要权限：** ohos.permission.ACCESS_PIN_AUTH
+**需要权限：** [ohos.permission.ACCESS_PIN_AUTH](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_pin_auth)
 
 <!--Device-PINAuth-unregisterInputer(): void--><!--Device-PINAuth-unregisterInputer(): void-End-->
 

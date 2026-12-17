@@ -1083,7 +1083,7 @@ The provider returns the placeholder description of an item: **id** refers to a 
 <br>**NOTE:** <br>
 1. This attribute is opt-in: if it is not set, the **Grid** component keeps the current behavior,
 including the semantics of **syncLoad**.
-2. The placeholder template must be a global, parameterless  
+2. The placeholder template must be a global, parameterless 
 **@Builder({ isPlaceholder: true })** function that performs read-only static rendering.
 3. After the real item has been created, it is re-laid out under the normal layout constraints of
 GridItem and replaces the placeholder, keeping the scroll anchor.

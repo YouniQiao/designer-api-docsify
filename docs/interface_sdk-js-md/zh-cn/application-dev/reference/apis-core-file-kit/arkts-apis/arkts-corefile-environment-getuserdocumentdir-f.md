@@ -18,7 +18,7 @@ function getUserDocumentDir(): string
 
 **需要权限：** 
 - API版本12+：N/A
-- API版本11：ohos.permission.READ_WRITE_DOCUMENTS_DIRECTORY
+- API版本11：[ohos.permission.READ_WRITE_DOCUMENTS_DIRECTORY](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionread_write_documents_directory)
 
 <!--Device-Environment-function getUserDocumentDir(): string--><!--Device-Environment-function getUserDocumentDir(): string-End-->
 

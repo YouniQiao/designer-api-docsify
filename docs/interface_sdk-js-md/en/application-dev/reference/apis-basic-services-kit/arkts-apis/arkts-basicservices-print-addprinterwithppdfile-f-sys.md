@@ -16,7 +16,7 @@ Use the local PPD file to add the printer to the system, using the Promise async
 
 **Since:** 26.1.0
 
-**Required permissions:** ohos.permission.MANAGE_PRINT_JOB
+**Required permissions:** [ohos.permission.MANAGE_PRINT_JOB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_print_job)
 
 **Model restriction:** This API can be used only in the stage model.
 

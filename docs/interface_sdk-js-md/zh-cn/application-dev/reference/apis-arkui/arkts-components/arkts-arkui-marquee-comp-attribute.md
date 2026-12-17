@@ -144,7 +144,7 @@ marqueeUpdateStrategy(value: MarqueeUpdateStrategy)
 
 使用场景：
 
-- MarqueeUpdateStrategy.DEFAULT：适用于内容更新后希望以默认策略重新开始滚动展示的场景。  
+- MarqueeUpdateStrategy.DEFAULT：适用于内容更新后希望以默认策略重新开始滚动展示的场景。 
 - MarqueeUpdateStrategy.PRESERVE_POSITION：适用于内容动态更新时希望保持当前滚动位置继续滚动的场景，如实时时钟、股价等动态内容展示。
 
 **起始版本：** 12

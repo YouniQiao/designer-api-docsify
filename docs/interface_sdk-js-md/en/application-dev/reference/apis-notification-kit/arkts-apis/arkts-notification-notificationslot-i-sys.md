@@ -20,7 +20,7 @@ readonly authorizedStatus?: number
 
 Authorization status.
 
-- **0**: means the feature is authorized.  
+- **0**: means the feature is authorized. 
 - **1**: means the feature is to be authorized.
 
 **Type:** number
@@ -41,12 +41,12 @@ readonly reminderMode?: number
 
 Reminder mode of the notification.
 
-- Bit 0: sound alert. The value **0** means the feature is disabled, and **1** means enabled.  
-- Bit 1: locking the screen. The value **0** means the feature is disabled, and **1** means enabled.  
-- Bit 2: banner. The value **0** means the feature is disabled, and **1** means enabled.  
-- Bit 3: turning on the screen. The value **0** means the feature is disabled, and **1** means enabled.  
-- Bit 4: vibration. The value **0** means the feature is disabled, and **1** means enabled.  
-- Bit 5: notification icon in the status bar. The value **0** means the feature is disabled, and **1** means  
+- Bit 0: sound alert. The value **0** means the feature is disabled, and **1** means enabled. 
+- Bit 1: locking the screen. The value **0** means the feature is disabled, and **1** means enabled. 
+- Bit 2: banner. The value **0** means the feature is disabled, and **1** means enabled. 
+- Bit 3: turning on the screen. The value **0** means the feature is disabled, and **1** means enabled. 
+- Bit 4: vibration. The value **0** means the feature is disabled, and **1** means enabled. 
+- Bit 5: notification icon in the status bar. The value **0** means the feature is disabled, and **1** means 
 enabled.
 
 **Type:** number

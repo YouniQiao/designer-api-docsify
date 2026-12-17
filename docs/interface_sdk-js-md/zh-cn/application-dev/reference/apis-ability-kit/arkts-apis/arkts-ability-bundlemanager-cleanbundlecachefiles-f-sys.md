@@ -18,7 +18,7 @@ function cleanBundleCacheFiles(bundleName: string, callback: AsyncCallback<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.REMOVE_CACHE_FILES
+**需要权限：** [ohos.permission.REMOVE_CACHE_FILES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionremove_cache_files)
 
 <!--Device-bundleManager-function cleanBundleCacheFiles(bundleName: string, callback: AsyncCallback<void>): void--><!--Device-bundleManager-function cleanBundleCacheFiles(bundleName: string, callback: AsyncCallback<void>): void-End-->
 
@@ -82,7 +82,7 @@ function cleanBundleCacheFiles(bundleName: string): Promise<void>
 
 **起始版本：** 9
 
-**需要权限：** ohos.permission.REMOVE_CACHE_FILES
+**需要权限：** [ohos.permission.REMOVE_CACHE_FILES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionremove_cache_files)
 
 <!--Device-bundleManager-function cleanBundleCacheFiles(bundleName: string): Promise<void>--><!--Device-bundleManager-function cleanBundleCacheFiles(bundleName: string): Promise<void>-End-->
 
@@ -149,7 +149,7 @@ function cleanBundleCacheFiles(bundleName: string, appIndex: number): Promise<vo
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.REMOVE_CACHE_FILES
+**需要权限：** [ohos.permission.REMOVE_CACHE_FILES](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionremove_cache_files)
 
 <!--Device-bundleManager-function cleanBundleCacheFiles(bundleName: string, appIndex: int): Promise<void>--><!--Device-bundleManager-function cleanBundleCacheFiles(bundleName: string, appIndex: int): Promise<void>-End-->
 

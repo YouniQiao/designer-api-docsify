@@ -16,7 +16,7 @@ Obtains the information about all shortcuts of the given user. To query informat
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.MANAGE_SHORTCUTS
+**Required permissions:** ohos.permission.MANAGE_SHORTCUTS(only available for system applications)
 
 <!--Device-shortcutManager-function getAllDesktopShortcutInfo(userId: int): Promise<Array<ShortcutInfo>>--><!--Device-shortcutManager-function getAllDesktopShortcutInfo(userId: int): Promise<Array<ShortcutInfo>>-End-->
 

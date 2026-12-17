@@ -12,11 +12,11 @@ import { ethernet } from '@kit.NetworkKit';
 function getIfaceConfig(iface: string, callback: AsyncCallback<InterfaceConfiguration>): void
 ```
 
-获取指定网络接口信息。使用callback异步回调。
+获取指定网卡的配置信息。使用callback异步回调。
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.GET_NETWORK_INFO
+**需要权限：** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -29,7 +29,7 @@ function getIfaceConfig(iface: string, callback: AsyncCallback<InterfaceConfigur
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | iface | string | 是 | 以太网网卡名称，如"eth0"，可通过getMacAddress获取。非以太网网卡或名称不存在时返回2201005。 |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[InterfaceConfiguration](arkts-network-ethernet-interfaceconfiguration-i.md)&gt; | 是 | 回调函数。返回指定网络接口信息。 |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[InterfaceConfiguration](arkts-network-ethernet-interfaceconfiguration-i.md)&gt; | 是 | 回调函数。返回指定网络接口的配置信息。 |
 
 **错误码：**
 
@@ -69,11 +69,11 @@ ethernet.getIfaceConfig("eth0", (error: BusinessError, value: ethernet.Interface
 function getIfaceConfig(iface: string): Promise<InterfaceConfiguration>
 ```
 
-获取指定网络接口信息。使用Promise异步回调。
+获取指定网卡的配置信息。使用Promise异步回调。
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.GET_NETWORK_INFO
+**需要权限：** [ohos.permission.GET_NETWORK_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_network_info)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -91,7 +91,7 @@ function getIfaceConfig(iface: string): Promise<InterfaceConfiguration>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;[InterfaceConfiguration](arkts-network-ethernet-interfaceconfiguration-i.md)&gt; | Promise对象，返回接口信息。 |
+| Promise&lt;[InterfaceConfiguration](arkts-network-ethernet-interfaceconfiguration-i.md)&gt; | Promise对象，返回指定网络接口的配置信息。 |
 
 **错误码：**
 

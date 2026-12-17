@@ -20,6 +20,12 @@ export declare struct SubHeader
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
+## 导入模块
+
+```TypeScript
+import { OperationOption, OperationType, SelectOptions, SubHeader, SymbolOptions } from '@kit.ArkUI';
+```
+
 ## 子组件
 
 无
@@ -31,12 +37,6 @@ export declare struct SubHeader
 ## SubHeaderAttribute
 
 不支持[通用事件](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md)。
-
-## 导入模块
-
-```TypeScript
-import { OperationOption, OperationType, SelectOptions, SubHeader, SymbolOptions } from '@kit.ArkUI';
-```
 
 ## contentMargin
 

@@ -285,7 +285,7 @@ enableCascade?: boolean
 
 设置上午和下午的标识是否根据小时数自动切换，仅在useMilitaryTime设置为false时生效。
 
-- true：自动切换。  
+- true：自动切换。 
 - false：不自动切换。
 
 默认值：false
@@ -314,7 +314,7 @@ enableHapticFeedback?: boolean
 
 设置是否开启触控反馈。
 
-- true：开启触控反馈。  
+- true：开启触控反馈。 
 - false：不开启触控反馈。
 
 默认值：true
@@ -348,7 +348,7 @@ enableHoverMode?: boolean
 
 是否响应悬停态。悬停态指折叠屏等设备处于悬停折叠状态时的交互模式，而非鼠标悬停。
 
-- true：响应悬停态。  
+- true：响应悬停态。 
 - false：不响应悬停态。
 
 默认值：false
@@ -445,6 +445,12 @@ onAccept?: (value: TimePickerResult) => void
 
 **类型：** (value: TimePickerResult) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| value | [TimePickerResult](arkts-arkui-timepicker-comp-timepickerresult-i.md) | 是 |  |
+
 **起始版本：** 8
 
 **模型约束：** 此接口可在Stage模型和FA模型下使用。
@@ -484,6 +490,12 @@ onChange?: (value: TimePickerResult) => void
 滑动弹窗中的选择器后，选项归位至选中项位置时，触发该回调。回调参数为当前选中的时间值，类型为TimePickerResult。
 
 **类型：** (value: TimePickerResult) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| value | [TimePickerResult](arkts-arkui-timepicker-comp-timepickerresult-i.md) | 是 |  |
 
 **起始版本：** 8
 
@@ -745,7 +757,7 @@ useMilitaryTime?: boolean
 
 时间是否以24小时制展示。
 
-- true：时间以24小时制展示。  
+- true：时间以24小时制展示。 
 - false：时间以12小时制展示。
 
 默认值：false

@@ -20,7 +20,7 @@ function download(config: DownloadConfig, callback: AsyncCallback<DownloadTask>)
 
 **替代接口：** [downloadFile](arkts-basicservices-request-downloadfile-f.md#downloadfile-1)(context: BaseContext, config: DownloadConfig, callback: AsyncCallback&lt;DownloadTask&gt;)
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 
@@ -71,7 +71,7 @@ function download(config: DownloadConfig): Promise<DownloadTask>
 
 **替代接口：** [downloadFile](arkts-basicservices-request-downloadfile-f.md#downloadfile-2)(context: BaseContext, config: DownloadConfig)
 
-**需要权限：** ohos.permission.INTERNET
+**需要权限：** [ohos.permission.INTERNET](../../../security/AccessToken/permissions-for-all.md#ohospermissioninternet)
 
 **模型约束：** 此接口仅可在FA模型下使用。
 

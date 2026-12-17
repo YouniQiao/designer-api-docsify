@@ -20,7 +20,7 @@ function disableHotspot(): boolean
 
 **替代接口：** [disableHotspot](arkts-connectivity-wifimanager-disablehotspot-f-sys.md)
 
-**需要权限：** ohos.permission.MANAGE_WIFI_HOTSPOT
+**需要权限：** [ohos.permission.MANAGE_WIFI_HOTSPOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_wifi_hotspot)
 
 <!--Device-wifi-function disableHotspot(): boolean--><!--Device-wifi-function disableHotspot(): boolean-End-->
 

@@ -9,15 +9,15 @@ The **Popup** component is a component used to display bubbles of specific style
  >
  > - It is recommended to use this component together with the custom popup feature in [Popup Control](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md).
 
-## Child Components
-
-Not supported
-
 ## Modules to Import
 
 ```TypeScript
 import { Popup, PopupButtonOptions, PopupIconOptions, PopupOptions, PopupTextOptions } from '@kit.ArkUI';
 ```
+
+## Child Components
+
+Not supported
 
 ## Summary
 

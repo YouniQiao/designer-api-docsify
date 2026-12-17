@@ -24,10 +24,10 @@ import { cert } from '@kit.DeviceCertificateKit';
 allowDownloadIntermediateCa?: boolean
 ```
 
-Whether to allow intermediate CA certificates to be downloaded from the network. The default value is **false**.  
-- **true**: When the intermediate certificate is missing in the certificate chain, it is allowed to download the  
-issuer certificate using the issuer address in the certificate AIA extension so that the certificate chain is complete;  
-- **false**: intermediate CA certificates cannot be downloaded from the network.  
+Whether to allow intermediate CA certificates to be downloaded from the network. The default value is **false**. 
+- **true**: When the intermediate certificate is missing in the certificate chain, it is allowed to download the 
+issuer certificate using the issuer address in the certificate AIA extension so that the certificate chain is complete; 
+- **false**: intermediate CA certificates cannot be downloaded from the network. 
 <br>The download address is obtained from the certificate AIA extension. Only HTTP is supported. To use the network for download, you need to request the **ohos.permission.INTERNET** permission. For details about the permission configuration, see [Declaring Permissions](../../../security/AccessToken/declare-permissions.md).
 
 **Type:** boolean
@@ -150,9 +150,9 @@ Key usages. This parameter is used to check whether the key usage extension of t
 partialChain?: boolean
 ```
 
-Whether to allow partial certificate chain verification. The default value is **false**.  
-- **true**: Any certificate in the trusted certificate list can be used as the trust anchor, and it is not  
-necessary to trace back to the root certificate;  
+Whether to allow partial certificate chain verification. The default value is **false**. 
+- **true**: Any certificate in the trusted certificate list can be used as the trust anchor, and it is not 
+necessary to trace back to the root certificate; 
 - **false**: the root certificate must be traced during certificate chain construction.
 
 **Type:** boolean
@@ -215,9 +215,9 @@ Trusted certificates. Trusted root certificates or intermediate CA certificates 
 trustSystemCa?: boolean
 ```
 
-Whether to trust system CA certificates. The default value is **false**.  
-- **true**: uses the system's prebuilt CA certificate store as a trust anchor. This parameter can be used to  
-verify public website certificates. You do not need to manually configure the root certificate;  
+Whether to trust system CA certificates. The default value is **false**. 
+- **true**: uses the system's prebuilt CA certificate store as a trust anchor. This parameter can be used to 
+verify public website certificates. You do not need to manually configure the root certificate; 
 - **false**: does not use the system's prebuilt CA certificate store as a trust anchor.
 
 **Type:** boolean

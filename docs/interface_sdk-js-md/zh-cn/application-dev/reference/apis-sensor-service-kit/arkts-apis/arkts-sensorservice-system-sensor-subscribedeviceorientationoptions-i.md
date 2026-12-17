@@ -34,6 +34,13 @@ fail?: (data: string, code: number) => void
 
 **类型：** (data: string, code: number) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | string | 是 |  |
+| code | number | 是 |  |
+
 **起始版本：** 6
 
 **废弃版本：** 8
@@ -77,6 +84,12 @@ success: (data: DeviceOrientationResponse) => void
 感应到设备方向传感器数据变化后的回调函数，回调参数为DeviceOrientationResponse对象。
 
 **类型：** (data: DeviceOrientationResponse) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [DeviceOrientationResponse](arkts-sensorservice-system-sensor-deviceorientationresponse-i.md) | 是 |  |
 
 **起始版本：** 6
 

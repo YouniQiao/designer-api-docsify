@@ -17,8 +17,8 @@ Obtain the information about own device information. DeviceAddress in the return
 **Since:** 9
 
 **Required permissions:** 
-- API version 11 and later: ohos.permission.GET_WIFI_INFO
-- API versions 9 to 10: ohos.permission.GET_WIFI_INFO and ohos.permission.GET_WIFI_CONFIG
+- API version 11 and later: [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
+- API versions 9 to 10: [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info) and [ohos.permission.GET_WIFI_CONFIG](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_wifi_config)
 
 <!--Device-wifiManager-function getP2pLocalDevice(): Promise<WifiP2pDevice>--><!--Device-wifiManager-function getP2pLocalDevice(): Promise<WifiP2pDevice>-End-->
 
@@ -50,8 +50,8 @@ Obtain the information about own device information. DeviceAddress in the return
 **Since:** 9
 
 **Required permissions:** 
-- API version 11 and later: ohos.permission.GET_WIFI_INFO
-- API versions 9 to 10: ohos.permission.GET_WIFI_INFO and ohos.permission.GET_WIFI_CONFIG
+- API version 11 and later: [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info)
+- API versions 9 to 10: [ohos.permission.GET_WIFI_INFO](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_wifi_info) and [ohos.permission.GET_WIFI_CONFIG](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionget_wifi_config)
 
 <!--Device-wifiManager-function getP2pLocalDevice(callback: AsyncCallback<WifiP2pDevice>): void--><!--Device-wifiManager-function getP2pLocalDevice(callback: AsyncCallback<WifiP2pDevice>): void-End-->
 

@@ -6,7 +6,7 @@ export type NotificationBasicContent = _NotificationBasicContent
 
 普通文本通知。
 
-**类型：** _NotificationBasicContent
+**类型：** [_NotificationBasicContent](../../apis-notification-kit/arkts-apis/arkts-notification-notification/notificationcontent.md)
 
 **起始版本：** 9
 

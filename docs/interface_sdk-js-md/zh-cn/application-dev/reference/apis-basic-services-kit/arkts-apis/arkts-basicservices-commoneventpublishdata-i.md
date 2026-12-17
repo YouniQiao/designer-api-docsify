@@ -80,8 +80,8 @@ isOrdered?: boolean
 
 表示是否是[有序公共事件](../../../basic-services/common-event/common-event-glossary.md#ordered-common-event有序公共事件)。默认为false。
 
-- true：有序公共事件，根据订阅者设置的优先级等级，优先将公共事件发送给优先级较高的订阅者，等待其成功接收该公共事件之后再将事件发送给优先级较低的订阅者。如果有多个订阅者具有相同的优先级，则他们将随机接收到公共事件。  
-- false：[无序公共事件](../../../basic-services/common-event/common-event-glossary.md#unordered-common-event无序公共事件)，不考虑订阅  
+- true：有序公共事件，根据订阅者设置的优先级等级，优先将公共事件发送给优先级较高的订阅者，等待其成功接收该公共事件之后再将事件发送给优先级较低的订阅者。如果有多个订阅者具有相同的优先级，则他们将随机接收到公共事件。 
+- false：[无序公共事件](../../../basic-services/common-event/common-event-glossary.md#unordered-common-event无序公共事件)，不考虑订阅 
 者是否接收到该事件，也不保证订阅者接收到该事件的顺序与其订阅顺序一致。
 
 **类型：** boolean
@@ -102,7 +102,7 @@ isSticky?: boolean
 
 表示是否是[粘性公共事件](../../../basic-services/common-event/common-event-glossary.md#sticky-common-event粘性公共事件)。默认为false。
 
-- true：粘性公共事件，能够让订阅者收到在订阅前已经发送的公共事件。  
+- true：粘性公共事件，能够让订阅者收到在订阅前已经发送的公共事件。 
 - false：普通公共事件，只能让订阅者收到在订阅后才发送的公共事件。
 
 仅系统应用或系统服务允许发送粘性事件。
@@ -115,7 +115,7 @@ isSticky?: boolean
 
 **起始版本：** 7
 
-**需要权限：** ohos.permission.COMMONEVENT_STICKY
+**需要权限：** [ohos.permission.COMMONEVENT_STICKY](../../../security/AccessToken/permissions-for-all.md#ohospermissioncommonevent_sticky)
 
 <!--Device-CommonEventPublishData-isSticky?: boolean--><!--Device-CommonEventPublishData-isSticky?: boolean-End-->
 

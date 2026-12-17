@@ -16,7 +16,7 @@ function updateNetFirewallRule(rule: NetFirewallRule): Promise<void>
 
 **起始版本：** 15
 
-**需要权限：** ohos.permission.MANAGE_NET_FIREWALL
+**需要权限：** [ohos.permission.MANAGE_NET_FIREWALL](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionmanage_net_firewall)
 
 <!--Device-netFirewall-function updateNetFirewallRule(rule: NetFirewallRule): Promise<void>--><!--Device-netFirewall-function updateNetFirewallRule(rule: NetFirewallRule): Promise<void>-End-->
 

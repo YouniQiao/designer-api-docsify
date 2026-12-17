@@ -17,7 +17,7 @@ Starts Bluetooth scanning and matches the device ID list in the input parameter 
 
 **Since:** 26.0.0
 
-**Required permissions:** ohos.permission.APPROXIMATELY_LOCATION
+**Required permissions:** [ohos.permission.APPROXIMATELY_LOCATION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionapproximately_location)
 
 **Model restriction:** This API can be used only in the stage model.
 

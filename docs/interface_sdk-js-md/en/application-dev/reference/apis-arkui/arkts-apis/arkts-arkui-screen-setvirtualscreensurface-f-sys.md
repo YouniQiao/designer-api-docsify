@@ -16,7 +16,7 @@ Sets a surface for a virtual screen. This API uses an asynchronous callback to r
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.CAPTURE_SCREEN
+**Required permissions:** [ohos.permission.CAPTURE_SCREEN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_screen)
 
 <!--Device-screen-function setVirtualScreenSurface(screenId:long, surfaceId: string, callback: AsyncCallback<void>): void--><!--Device-screen-function setVirtualScreenSurface(screenId:long, surfaceId: string, callback: AsyncCallback<void>): void-End-->
 
@@ -97,7 +97,7 @@ Sets a surface for a virtual screen. This API uses a promise to return the resul
 
 **Since:** 9
 
-**Required permissions:** ohos.permission.CAPTURE_SCREEN
+**Required permissions:** [ohos.permission.CAPTURE_SCREEN](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissioncapture_screen)
 
 <!--Device-screen-function setVirtualScreenSurface(screenId:long, surfaceId: string): Promise<void>--><!--Device-screen-function setVirtualScreenSurface(screenId:long, surfaceId: string): Promise<void>-End-->
 

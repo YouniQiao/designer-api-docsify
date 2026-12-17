@@ -16,7 +16,7 @@ Checks whether calling bundle is allow notify(e.g. sound & vibration) when syste
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.GET_DONOTDISTURB_STATE
+**Required permissions:** [ohos.permission.GET_DONOTDISTURB_STATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionget_donotdisturb_state)
 
 **Model restriction:** This API can be used only in the stage model.
 

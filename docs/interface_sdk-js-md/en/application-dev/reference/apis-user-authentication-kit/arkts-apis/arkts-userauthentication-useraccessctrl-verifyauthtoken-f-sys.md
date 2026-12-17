@@ -18,7 +18,7 @@ The integrity check verifies the digital signature of the **AuthToken** to ensur
 
 **Since:** 18
 
-**Required permissions:** ohos.permission.USE_USER_ACCESS_MANAGER
+**Required permissions:** [ohos.permission.USE_USER_ACCESS_MANAGER](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionuse_user_access_manager)
 
 <!--Device-userAccessCtrl-function verifyAuthToken(authToken: Uint8Array, allowableDuration: int): Promise<AuthToken>--><!--Device-userAccessCtrl-function verifyAuthToken(authToken: Uint8Array, allowableDuration: int): Promise<AuthToken>-End-->
 

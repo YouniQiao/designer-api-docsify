@@ -16,7 +16,7 @@ Enable the URI that have been permanently authorized
 
 **Since:** 11
 
-**Required permissions:** ohos.permission.FILE_ACCESS_PERSIST
+**Required permissions:** [ohos.permission.FILE_ACCESS_PERSIST](../../../security/AccessToken/restricted-permissions.md#ohospermissionfile_access_persist)
 
 <!--Device-fileShare-function activatePermission(policies: Array<PolicyInfo>): Promise<void>--><!--Device-fileShare-function activatePermission(policies: Array<PolicyInfo>): Promise<void>-End-->
 

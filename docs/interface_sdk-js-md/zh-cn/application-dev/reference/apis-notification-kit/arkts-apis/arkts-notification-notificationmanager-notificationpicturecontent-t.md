@@ -6,7 +6,7 @@ export type NotificationPictureContent = _NotificationPictureContent
 
 附有图片的通知。
 
-**类型：** _NotificationPictureContent
+**类型：** [_NotificationPictureContent](../../apis-notification-kit/arkts-apis/arkts-notification-notification/notificationcontent.md)
 
 **起始版本：** 9
 

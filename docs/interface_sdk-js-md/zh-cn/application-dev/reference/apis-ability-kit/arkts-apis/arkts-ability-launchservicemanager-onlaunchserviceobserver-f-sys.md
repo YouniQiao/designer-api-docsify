@@ -16,7 +16,7 @@ function onLaunchServiceObserver(observer: LaunchServiceObserver): number
 
 **起始版本：** 26.1.0
 
-**需要权限：** ohos.permission.MANAGE_DAEMON_SERVICE
+**需要权限：** [ohos.permission.MANAGE_DAEMON_SERVICE](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_daemon_service)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

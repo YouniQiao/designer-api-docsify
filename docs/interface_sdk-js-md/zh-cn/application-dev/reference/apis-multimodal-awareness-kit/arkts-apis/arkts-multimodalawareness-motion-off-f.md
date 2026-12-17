@@ -17,8 +17,8 @@ function off(type: 'operatingHandChanged', callback?: Callback<OperatingHandStat
 **起始版本：** 15
 
 **需要权限：** 
-- API版本20+：ohos.permission.ACTIVITY_MOTION 或 ohos.permission.DETECT_GESTURE
-- API版本15-19：ohos.permission.ACTIVITY_MOTION
+- API版本20+：[ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion) 或 [ohos.permission.DETECT_GESTURE](../../../security/AccessToken/permissions-for-all.md#ohospermissiondetect_gesture)
+- API版本15-19：[ohos.permission.ACTIVITY_MOTION](../../../security/AccessToken/permissions-for-all-user.md#ohospermissionactivity_motion)
 
 <!--Device-motion-function off(type: 'operatingHandChanged', callback?: Callback<OperatingHandStatus>): void--><!--Device-motion-function off(type: 'operatingHandChanged', callback?: Callback<OperatingHandStatus>): void-End-->
 
@@ -65,7 +65,7 @@ function off(type: 'holdingHandChanged', callback?: Callback<HoldingHandStatus>)
 
 **起始版本：** 20
 
-**需要权限：** ohos.permission.DETECT_GESTURE
+**需要权限：** [ohos.permission.DETECT_GESTURE](../../../security/AccessToken/permissions-for-all.md#ohospermissiondetect_gesture)
 
 <!--Device-motion-function off(type: 'holdingHandChanged', callback?: Callback<HoldingHandStatus>): void--><!--Device-motion-function off(type: 'holdingHandChanged', callback?: Callback<HoldingHandStatus>): void-End-->
 

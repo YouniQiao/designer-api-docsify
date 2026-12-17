@@ -16,7 +16,7 @@ Request security model result from security guard.
 
 **起始版本：** 12
 
-**需要权限：** ohos.permission.QUERY_SECURITY_MODEL_RESULT
+**需要权限：** [ohos.permission.QUERY_SECURITY_MODEL_RESULT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionquery_security_model_result)
 
 <!--Device-securityGuard-function getModelResult(rule: ModelRule): Promise<ModelResult>--><!--Device-securityGuard-function getModelResult(rule: ModelRule): Promise<ModelResult>-End-->
 
@@ -42,4 +42,4 @@ Request security model result from security guard.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | check permission fail. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | non-system application uses the system API. |
-| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | invalid parameters. Possible causes:     1. Mandatory parameters are left unspecified.     2. Incorrect parameter types.     3. Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | invalid parameters. Possible causes:  1. Mandatory parameters are left unspecified.  2. Incorrect parameter types.  3. Parameter verification failed. |

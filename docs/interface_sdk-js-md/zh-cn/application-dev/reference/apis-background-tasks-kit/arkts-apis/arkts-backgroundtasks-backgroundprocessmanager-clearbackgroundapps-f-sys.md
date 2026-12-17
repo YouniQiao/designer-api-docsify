@@ -16,7 +16,7 @@ function clearBackgroundApps(clearType: ClearType): Promise<void>
 
 **起始版本：** 26.0.1
 
-**需要权限：** ohos.permission.CLEAR_BACKGROUND_APPS
+**需要权限：** [ohos.permission.CLEAR_BACKGROUND_APPS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionclear_background_apps)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

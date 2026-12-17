@@ -16,7 +16,7 @@ Registers a callback to be invoked when the device is shut down or rebooted. Thi
 
 **Since:** 23
 
-**Required permissions:** ohos.permission.REBOOT
+**Required permissions:** [ohos.permission.REBOOT](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionreboot)
 
 <!--Device-power-function registerShutdownCallback(callback: Callback<boolean>): void--><!--Device-power-function registerShutdownCallback(callback: Callback<boolean>): void-End-->
 

@@ -20,7 +20,7 @@ function deleteContact(key: string, callback: AsyncCallback<void>): void
 
 **替代接口：** [deleteContact](#deletecontact-2)(context: Context, key: string, callback: AsyncCallback&lt;void&gt;)
 
-**需要权限：** ohos.permission.WRITE_CONTACTS
+**需要权限：** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function deleteContact(key: string, callback: AsyncCallback<void>): void--><!--Device-contact-function deleteContact(key: string, callback: AsyncCallback<void>): void-End-->
 
@@ -65,7 +65,7 @@ function deleteContact(context: Context, key: string, callback: AsyncCallback<vo
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.WRITE_CONTACTS
+**需要权限：** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function deleteContact(context: Context, key: string, callback: AsyncCallback<void>): void--><!--Device-contact-function deleteContact(context: Context, key: string, callback: AsyncCallback<void>): void-End-->
 
@@ -127,7 +127,7 @@ function deleteContact(key: string): Promise<void>
 
 **替代接口：** [deleteContact](#deletecontact-4)(context: Context, key: string)
 
-**需要权限：** ohos.permission.WRITE_CONTACTS
+**需要权限：** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function deleteContact(key: string): Promise<void>--><!--Device-contact-function deleteContact(key: string): Promise<void>-End-->
 
@@ -171,7 +171,7 @@ function deleteContact(context: Context, key: string): Promise<void>
 
 **起始版本：** 10
 
-**需要权限：** ohos.permission.WRITE_CONTACTS
+**需要权限：** [ohos.permission.WRITE_CONTACTS](../../../security/AccessToken/restricted-permissions.md#ohospermissionwrite_contacts)
 
 <!--Device-contact-function deleteContact(context: Context, key: string): Promise<void>--><!--Device-contact-function deleteContact(context: Context, key: string): Promise<void>-End-->
 

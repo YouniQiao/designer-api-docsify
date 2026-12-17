@@ -196,8 +196,8 @@ copyOptions(value: CopyOptions)
 
 从API version 20开始，RichEditor组件在执行复制或剪切操作时，会将HTML格式的内容添加到剪贴板中。
 
-- 仅支持[TextSpan](arkts-arkui-richeditor-comp-richeditortextspanoptions-i.md)和[ImageSpan](arkts-arkui-richeditor-comp-richeditorimagespanoptions-i.md)向剪贴板中添加HTML内容，其他Span类  
-型（如[BuilderSpan](arkts-arkui-richeditor-comp-richeditorbuilderspanoptions-i.md)、[SymbolSpan](arkts-arkui-richeditor-comp-richeditorsymbolspanoptions-i.md)、[CustomSpan](../arkts-apis/arkts-arkui-customspan-c.md)）则不能添加。  
+- 仅支持[TextSpan](arkts-arkui-richeditor-comp-richeditortextspanoptions-i.md)和[ImageSpan](arkts-arkui-richeditor-comp-richeditorimagespanoptions-i.md)向剪贴板中添加HTML内容，其他Span类 
+型（如[BuilderSpan](arkts-arkui-richeditor-comp-richeditorbuilderspanoptions-i.md)、[SymbolSpan](arkts-arkui-richeditor-comp-richeditorsymbolspanoptions-i.md)、[CustomSpan](../arkts-apis/arkts-arkui-customspan-c.md)）则不能添加。 
 - 设置RichEditor组件的属性字符串时，请参考属性字符串[toHtml](../arkts-apis/arkts-arkui-styledstring-c.md#tohtml)接口文档，以了解支持转换为HTML的范围。
 
 copyOptions不为CopyOptions.None时，长按组件内容，会弹出文本选择菜单。如果通过[bindSelectionMenu](#bindselectionmenu)等方式自定义文本选择菜单，则会弹出自定义的菜单。
@@ -542,7 +542,7 @@ fallbackLineSpacing(enabled: Optional<boolean>)
 
 该接口依赖[RichEditorTextStyle](arkts-arkui-richeditor-comp-richeditortextstyle-i.md)的lineHeight属性。当lineHeight设置值小于当前字号下文本渲染出的实际高度时，fallbackLineSpacing属性将生效。
 
-从API版本26.1.0开始，该接口与[includeFontPadding](#includefontpadding)支持通过module.json5中配置metadata字段统一开启，两个能力同时生效，不支持单独开启。配置后，Text、TextArea、TextInput、[RichEditor](arkts-arkui-richeditor-comp.md#richeditor)、Search等文本类组件在未显式设置对应属性时默认按true处理；组件显式设置的值优先于metadata开关；未配置metadata的应用行为不变。配置如下：  
+从API版本26.1.0开始，该接口与[includeFontPadding](#includefontpadding)支持通过module.json5中配置metadata字段统一开启，两个能力同时生效，不支持单独开启。配置后，Text、TextArea、TextInput、[RichEditor](arkts-arkui-richeditor-comp.md#richeditor)、Search等文本类组件在未显式设置对应属性时默认按true处理；组件显式设置的值优先于metadata开关；未配置metadata的应用行为不变。配置如下： 
 ```json
 "metadata": [
   {
@@ -600,7 +600,7 @@ includeFontPadding(include: Optional<boolean>)
 
 设置是否在首行和尾行增加间距以避免文字截断。适用于自定义字体行高较小导致文字被裁剪、紧凑排版等场景。不通过该接口设置，默认不增加间距。
 
-从API版本26.1.0开始，该接口与[fallbackLineSpacing](#fallbacklinespacing)支持通过module.json5中配置metadata字段统一开启，两个能力同时生效，不支持单独开启。配置后，Text、TextArea、TextInput、[RichEditor](arkts-arkui-richeditor-comp.md#richeditor)、Search等文本类组件在未显式设置对应属性时默认按true处理；组件显式设置的值优先于metadata开关；未配置metadata的应用行为不变。配置如下：  
+从API版本26.1.0开始，该接口与[fallbackLineSpacing](#fallbacklinespacing)支持通过module.json5中配置metadata字段统一开启，两个能力同时生效，不支持单独开启。配置后，Text、TextArea、TextInput、[RichEditor](arkts-arkui-richeditor-comp.md#richeditor)、Search等文本类组件在未显式设置对应属性时默认按true处理；组件显式设置的值优先于metadata开关；未配置metadata的应用行为不变。配置如下： 
 ```json
 "metadata": [
   {

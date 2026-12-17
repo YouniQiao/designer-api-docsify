@@ -16,7 +16,7 @@ Obtains the traffic usage details of all applications on the specified network w
 
 **Since:** 12
 
-**Required permissions:** ohos.permission.GET_NETWORK_STATS
+**Required permissions:** [ohos.permission.GET_NETWORK_STATS](../../../security/AccessToken/restricted-permissions.md#ohospermissionget_network_stats)
 
 <!--Device-statistics-function getTrafficStatsByNetwork(networkInfo: NetworkInfo): Promise<UidNetStatsInfo>--><!--Device-statistics-function getTrafficStatsByNetwork(networkInfo: NetworkInfo): Promise<UidNetStatsInfo>-End-->
 

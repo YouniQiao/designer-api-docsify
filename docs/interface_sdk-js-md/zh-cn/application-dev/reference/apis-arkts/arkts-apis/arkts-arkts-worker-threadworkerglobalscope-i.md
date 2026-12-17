@@ -462,6 +462,13 @@ onmessage?: (this: ThreadWorkerGlobalScope, ev: MessageEvents) => void
 
 **类型：** (this: ThreadWorkerGlobalScope, ev: MessageEvents) =&gt; void
 
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| this | [ThreadWorkerGlobalScope](arkts-arkts-worker-threadworkerglobalscope-i.md) | 是 |  |
+| ev | [MessageEvents](arkts-arkts-worker-messageevents-i.md) | 是 |  |
+
 **起始版本：** 9
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
@@ -486,6 +493,13 @@ onmessageerror?: (this: ThreadWorkerGlobalScope, ev: MessageEvents) => void
 回调函数。表示当Worker线程的Worker对象接收到一条无法被反序列化的消息时被调用的事件处理程序，处理程序在Worker线程中执行。其中this指调用者对象本身ThreadWorkerGlobalScope，ev类型为MessageEvents，表示收到的消息数据。默认值为undefined。
 
 **类型：** (this: ThreadWorkerGlobalScope, ev: MessageEvents) =&gt; void
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| this | [ThreadWorkerGlobalScope](arkts-arkts-worker-threadworkerglobalscope-i.md) | 是 |  |
+| ev | [MessageEvents](arkts-arkts-worker-messageevents-i.md) | 是 |  |
 
 **起始版本：** 9
 

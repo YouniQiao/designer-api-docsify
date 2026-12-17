@@ -21,7 +21,7 @@ Sets the management policy for the [user_grant permission](../../apis-ability-ki
 
 **Since:** 20
 
-**Required permissions:** ohos.permission.ENTERPRISE_MANAGE_USER_GRANT_PERMISSION
+**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_USER_GRANT_PERMISSION](../../../security/AccessToken/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_user_grant_permission)
 
 **Model restriction:** This API can be used only in the stage model.
 

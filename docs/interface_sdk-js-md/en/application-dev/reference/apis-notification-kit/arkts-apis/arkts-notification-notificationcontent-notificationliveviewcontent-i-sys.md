@@ -60,7 +60,7 @@ isLocalUpdateOnly?: boolean
 
 Whether the live view is updated only locally. The default value is **false**.
 
-- **true**: Yes.  
+- **true**: Yes. 
 - **false**: No.
 
 **Type:** boolean

@@ -16,7 +16,7 @@ function setCBConfigList(configs: CBConfigListConfigs): Promise<void>
 
 **起始版本：** 23
 
-**需要权限：** ohos.permission.RECEIVE_SMS
+**需要权限：** [ohos.permission.RECEIVE_SMS](../../../security/AccessToken/permissions-for-system-apps-user.md#ohospermissionreceive_sms)
 
 <!--Device-sms-function setCBConfigList(configs: CBConfigListConfigs): Promise<void>--><!--Device-sms-function setCBConfigList(configs: CBConfigListConfigs): Promise<void>-End-->
 
