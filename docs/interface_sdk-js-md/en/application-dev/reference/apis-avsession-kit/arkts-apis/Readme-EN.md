@@ -139,25 +139,19 @@
   <!--Del-->
   - [offActiveSessionChanged(system api)](arkts-avsession-avsession-offactivesessionchanged-f-sys.md)<!--DelEnd-->
   - [offSessionCreate](arkts-avsession-avsession-offsessioncreate-f.md)
-  - [offSessionCreateForAudioZone](arkts-avsession-avsession-offsessioncreateforaudiozone-f.md)
   - [offSessionDestroy](arkts-avsession-avsession-offsessiondestroy-f.md)
-  - [offSessionDestroyForAudioZone](arkts-avsession-avsession-offsessiondestroyforaudiozone-f.md)
   <!--Del-->
   - [offSystemCommonEvent(system api)](arkts-avsession-avsession-offsystemcommonevent-f-sys.md)<!--DelEnd-->
   - [offTopSessionChange](arkts-avsession-avsession-offtopsessionchange-f.md)
-  - [offTopSessionChangeForAudioZone](arkts-avsession-avsession-offtopsessionchangeforaudiozone-f.md)
   <!--Del-->
   - [on(system api)](arkts-avsession-avsession-on-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [onActiveSessionChanged(system api)](arkts-avsession-avsession-onactivesessionchanged-f-sys.md)<!--DelEnd-->
   - [onSessionCreate](arkts-avsession-avsession-onsessioncreate-f.md)
-  - [onSessionCreateForAudioZone](arkts-avsession-avsession-onsessioncreateforaudiozone-f.md)
   - [onSessionDestroy](arkts-avsession-avsession-onsessiondestroy-f.md)
-  - [onSessionDestroyForAudioZone](arkts-avsession-avsession-onsessiondestroyforaudiozone-f.md)
   <!--Del-->
   - [onSystemCommonEvent(system api)](arkts-avsession-avsession-onsystemcommonevent-f-sys.md)<!--DelEnd-->
   - [onTopSessionChange](arkts-avsession-avsession-ontopsessionchange-f.md)
-  - [onTopSessionChangeForAudioZone](arkts-avsession-avsession-ontopsessionchangeforaudiozone-f.md)
   <!--Del-->
   - [sendSystemAVKeyEvent(system api)](arkts-avsession-avsession-sendsystemavkeyevent-f-sys.md)<!--DelEnd-->
   <!--Del-->

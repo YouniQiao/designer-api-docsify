@@ -29,11 +29,11 @@ import { BackPressActionProposal, BaseGestureHandlingProposal, ClickActionPropos
 dpiFollowStrategy?: DpiFollowStrategy
 ```
 
-DPI follow strategy for the modal UIExtension.
+DPI follow-up policy for modal UI extension. Default value: DpiFollowStrategy.FOLLOW_HOST_DPI
 
 **Type:** [DpiFollowStrategy](../arkts-components/arkts-arkui-uiextensioncomponent-comp-dpifollowstrategy-e-sys.md)
 
-**Default:** DpiFollowStrategy.FOLLOW_UI_EXTENSION_ABILITY_DPI
+**Default:** DpiFollowStrategy.FOLLOW_HOST_DPI
 
 **Since:** 26.0.1
 
@@ -73,11 +73,11 @@ Transition effect played when the modal UIExtension is shown or closed.
 windowModeFollowStrategy?: WindowModeFollowStrategy
 ```
 
-Window mode follow strategy for the modal UIExtension.
+Window mode follow policy for modal UIExtension. Default value: DpiFollowStrategy.FOLLOW_HOST_DPI
 
 **Type:** [WindowModeFollowStrategy](../arkts-components/arkts-arkui-uiextensioncomponent-comp-windowmodefollowstrategy-e-sys.md)
 
-**Default:** WindowModeFollowStrategy.FOLLOW_UI_EXTENSION_ABILITY_WINDOW_MODE
+**Default:** WindowModeFollowStrategy.FOLLOW_HOST_WINDOW_MODE
 
 **Since:** 26.0.1
 

@@ -42,7 +42,7 @@ and performs P2P negotiation again when establishing a P2P connection with the P
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Invalid parameters. Possible causes: 1.Incorrect parameter types. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. |
 | [2801000](../errorcode-wifi.md#2801000-p2p-module-error) | Operation failed. |
-| [2801001](../errorcode-wifi.md#2801001-p2p-module-error) | Wi-Fi STA disabled. |
+| [2801001](../errorcode-wifi.md#2801001-p2p-disabled) | Wi-Fi STA disabled. |
 
 <!--Del-->
 **Examples**

@@ -49,9 +49,9 @@ static addMonitor(target: object, path: string | string[], monitorCallback: Moni
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [130000](../errorcode-stateManagement.md#130000-addmonitorclearmonitor非法目标对象) | The target is not a custom component instance or V2 class instance. |
-| [130001](../errorcode-stateManagement.md#130001-addmonitorclearmonitor非法路径) | The path is invalid. |
-| [130002](../errorcode-stateManagement.md#130002-addmonitorclearmonitor非法回调方法) | monitorCallback is not a function or an anonymous function. |
+| [130000](../errorcode-stateManagement.md#130000-addmonitorclearmonitor非法目标对象) | addMonitor failed because the target is illegal. The target must be an instance of @ObservedV2 (with at least one @Trace inside) or @ComponentV2. |
+| [130001](../errorcode-stateManagement.md#130001-addmonitorclearmonitorsyncmonitor非法路径) | addMonitor failed because path must be string or Array of string. |
+| [130002](../errorcode-stateManagement.md#130002-addmonitorclearmonitor非法回调方法) | addMonitor failed because the monitorFunc is illegal, monitorFunc must be function or but cannot be an anonymous function. |
 
 ## applySync
 
@@ -305,9 +305,9 @@ static clearMonitor(target: object, path: string | string[], monitorCallback?: M
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [130000](../errorcode-stateManagement.md#130000-addmonitorclearmonitor非法目标对象) | The target is not a custom component instance or V2 class instance. |
-| [130001](../errorcode-stateManagement.md#130001-addmonitorclearmonitor非法路径) | The path is invalid. |
-| [130002](../errorcode-stateManagement.md#130002-addmonitorclearmonitor非法回调方法) | monitorCallback is not a function or an anonymous function. |
+| [130000](../errorcode-stateManagement.md#130000-addmonitorclearmonitor非法目标对象) | clearMonitor failed because the target is illegal. The target must be an instance of @ObservedV2 (with at least one @Trace inside) or @ComponentV2. |
+| [130001](../errorcode-stateManagement.md#130001-addmonitorclearmonitorsyncmonitor非法路径) | clearMonitor failed because path must be string or Array of string. |
+| [130002](../errorcode-stateManagement.md#130002-addmonitorclearmonitor非法回调方法) | clearMonitor failed because the monitorFunc is illegal, monitorFunc must be function or but cannot be an anonymous function. |
 
 ## enableV2Compatibility
 

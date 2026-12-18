@@ -24,7 +24,7 @@ import { linkEnhance } from '@kit.DistributedServiceKit';
 close(): void
 ```
 
-业务执行完毕后，任意设备可调用该接口销毁connection对象，释放资源。若需再次与对端设备交互，必须重新创建connection对象并调用`connect()`发起连接。close()会销毁Connection对象并释放资源，之后需重新创建Connection对象；disconnect()仅断开连接，Connection对象仍可重新连接。如果还需要重新连接，使用disconnect()；如果业务完全结束，使用close()。
+业务执行完毕后，任意设备可调用该接口销毁connection对象，释放资源。若需再次与对端设备交互，必须重新创建connection对象并调用connect()发起连接。close()会销毁Connection对象并释放资源，之后需重新创建Connection对象；disconnect()仅断开连接，Connection对象仍可重新连接。如果还需要重新连接，使用disconnect()；如果业务完全结束，使用close()。
 
 **起始版本：** 20
 
@@ -243,7 +243,7 @@ off(type: 'connectResult', callback?: Callback<ConnectResult>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'connectResult' | 是 | 事件回调类型，支持的事件为'connectResult'，完成`connect()`调用，触发该事件。 |
+| type | 'connectResult' | 是 | 事件回调类型，支持的事件为`connectResult`，完成`connect()`调用，触发该事件。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[ConnectResult](arkts-distributedservice-linkenhance-connectresult-i.md)&gt; | 否 | 注册的回调函数。完成`connect()`调用，触发该事件。需传入对应on方法最后一次注册的回调函数，用于取消该回调的订阅，默认缺省效果与传入行为一致。 |
 
 **错误码：**
@@ -301,7 +301,7 @@ off(type: 'disconnected', callback?: Callback<number>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'disconnected' | 是 | 事件回调类型，支持的事件为'disconnected'，连接被动断开或底层异常断开时，触发该事件。 |
+| type | 'disconnected' | 是 | 事件回调类型，支持的事件为`disconnected`，连接被动断开或底层异常断开时，触发该事件。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;number&gt; | 否 | 注册的回调函数，连接被动断开或底层异常断开时触发，number为返回的错误码。需传入对应on方法最后一次注册的回调函数，用于取消该回调的订阅，默认缺省效果与传入行为一致。 |
 
 **错误码：**
@@ -359,7 +359,7 @@ off(type: 'dataReceived', callback?: Callback<ArrayBuffer>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'dataReceived' | 是 | 事件回调类型，支持的事件为'dataReceived'，收到数据时，触发该事件。 |
+| type | 'dataReceived' | 是 | 事件回调类型，支持的事件为`dataReceived`，收到数据时，触发该事件。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;ArrayBuffer&gt; | 否 | 回调函数，用于接收对端设备发送的数据。回调参数data为接收到的数据，类型为ArrayBuffer。收到数据时，触发该事件。需传入对应on方法最后一次注册的回调函数，用于取消该回调的订阅，默认缺省效果与传入行为一致。 |
 
 **错误码：**
@@ -418,7 +418,7 @@ on(type: 'connectResult', callback: Callback<ConnectResult>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'connectResult' | 是 | 事件回调类型，支持的事件为'connectResult'，完成`connect()`调用，触发该事件。 |
+| type | 'connectResult' | 是 | 事件回调类型，支持的事件为`connectResult`，完成`connect()`调用，触发该事件。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[ConnectResult](arkts-distributedservice-linkenhance-connectresult-i.md)&gt; | 是 | 注册的回调函数。完成`connect()`调用，触发该事件。 |
 
 **错误码：**
@@ -476,7 +476,7 @@ on(type: 'disconnected', callback: Callback<number>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'disconnected' | 是 | 事件回调类型，支持的事件为'disconnected'，连接被动断开或底层异常断开时，触发该事件。 |
+| type | 'disconnected' | 是 | 事件回调类型，支持的事件为`disconnected`，连接被动断开或底层异常断开时，触发该事件。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;number&gt; | 是 | 注册的回调函数，连接被动断开或底层异常断开时触发，number为返回的错误码。 |
 
 **错误码：**
@@ -531,7 +531,7 @@ on(type: 'dataReceived', callback: Callback<ArrayBuffer>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'dataReceived' | 是 | 事件回调类型，支持的事件为'dataReceived'，收到数据时，触发该事件。 |
+| type | 'dataReceived' | 是 | 事件回调类型，支持的事件为`dataReceived`，收到数据时，触发该事件。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;ArrayBuffer&gt; | 是 | 回调函数，用于接收对端设备发送的数据。回调参数data为接收到的数据，类型为ArrayBuffer。收到数据时，触发该事件。 |
 
 **错误码：**

@@ -283,6 +283,8 @@ ParamList OH_HiAppEvent_CreateParamList(void)
 
 **起始版本：** 8
 
+**资源释放：** [OH_HiAppEvent_DestroyParamList()](#oh_hiappevent_destroyparamlist)
+
 **返回值：**
 
 | 类型 | 说明 |
@@ -875,6 +877,8 @@ HiAppEvent_Watcher *OH_HiAppEvent_CreateWatcher(const char *name)
 
 **起始版本：** 12
 
+**资源释放：** [OH_HiAppEvent_DestroyWatcher()](#oh_hiappevent_destroywatcher)
+
 **参数：**
 
 | 参数项 | 描述 |
@@ -1064,7 +1068,7 @@ int OH_HiAppEvent_TakeWatcherData(HiAppEvent_Watcher *watcher, uint32_t eventNum
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 0：接口调用成功；-5：watcher入参空指针；-6：还未调用[OH_HiAppEvent_AddWatcher()](capi-hiappevent-h.md#oh_hiappevent_addwatcher)，操作顺序有误。 |
+| int | 0：接口调用成功；-5：watcher入参空指针；-6：还未调用[OH_HiAppEvent_AddWatcher()](capi-hiappevent-h.md#oh_hiappevent_addwatcher)，操作顺序有误；-100：系统调用异常。 |
 
 ### OH_HiAppEvent_AddWatcher()
 
@@ -1163,6 +1167,8 @@ HiAppEvent_Processor *OH_HiAppEvent_CreateProcessor(const char *name)
 **系统能力：** SystemCapability.HiviewDFX.HiAppEvent
 
 **起始版本：** 18
+
+**资源释放：** [OH_HiAppEvent_DestroyProcessor()](#oh_hiappevent_destroyprocessor)
 
 **参数：**
 
@@ -1516,6 +1522,8 @@ HiAppEvent_Config *OH_HiAppEvent_CreateConfig(void)
 **系统能力：** SystemCapability.HiviewDFX.HiAppEvent
 
 **起始版本：** 15
+
+**资源释放：** [OH_HiAppEvent_DestroyConfig()](#oh_hiappevent_destroyconfig)
 
 **返回值：**
 

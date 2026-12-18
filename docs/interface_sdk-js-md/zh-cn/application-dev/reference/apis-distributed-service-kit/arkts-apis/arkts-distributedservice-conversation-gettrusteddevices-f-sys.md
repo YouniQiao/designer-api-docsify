@@ -30,7 +30,7 @@ function getTrustedDevices(): DeviceNodeInfo[]
 
 | 类型 | 说明 |
 | --- | --- |
-| [DeviceNodeInfo](arkts-distributedservice-conversation-devicenodeinfo-i-sys.md)[] | 获取到的设备信息列表。配置了`ohos.permission.sec.ACCESS_UDID`权限时，返回的设备信息中的udid字段才有效，否则为空字符串。 |
+| [DeviceNodeInfo](arkts-distributedservice-conversation-devicenodeinfo-i-sys.md)[] | 获取到的设备信息列表。配置了`ohos.permission.sec.ACCESS_UDID`权限时，返回的设备信息中的`udid`字段才有效，否则为空字符串。 |
 
 **错误码：**
 

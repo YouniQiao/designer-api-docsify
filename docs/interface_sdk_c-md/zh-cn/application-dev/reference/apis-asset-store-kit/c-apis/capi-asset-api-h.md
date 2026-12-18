@@ -136,6 +136,8 @@ int32_t OH_Asset_PreQuery(const Asset_Attr *query, uint32_t queryCnt, Asset_Blob
 
 **起始版本：** 11
 
+**资源释放：** [OH_Asset_FreeBlob()](#oh_asset_freeblob)
+
 **参数：**
 
 | 参数项 | 描述 |
@@ -165,6 +167,8 @@ int32_t OH_Asset_Query(const Asset_Attr *query, uint32_t queryCnt, Asset_ResultS
 **系统能力：** SystemCapability.Security.Asset
 
 **起始版本：** 11
+
+**资源释放：** [OH_Asset_FreeResultSet()](#oh_asset_freeresultset)
 
 **参数：**
 

@@ -85,7 +85,7 @@ off(type: 'connectionAccepted', callback?: Callback<Connection>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'connectionAccepted' | 是 | 事件回调类型，支持的事件为'connectionAccepted'，收到对端连接，触发该事件。 |
+| type | 'connectionAccepted' | 是 | 事件回调类型，支持的事件为`connectionAccepted`，收到对端连接，触发该事件。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[Connection](arkts-distributedservice-linkenhance-connection-i.md)&gt; | 否 | 注册的回调函数，参数为连接对象[Connection](arkts-distributedservice-linkenhance-connection-i.md)。收到对端连接，触发该事件。需传入对应on方法最后一次注册的回调函数，用于取消该回调的订阅，默认缺省效果与传入行为一致。 |
 
 **错误码：**
@@ -144,7 +144,7 @@ off(type: 'serverStopped', callback?: Callback<number>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'serverStopped' | 是 | 事件回调类型，支持的事件为'serverStopped'，底层服务异常时触发。 |
+| type | 'serverStopped' | 是 | 事件回调类型，支持的事件为`serverStopped`，底层服务异常时触发。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;number&gt; | 否 | 注册的回调函数，当底层服务异常停止时触发，number为返回的错误码。需传入对应on方法最后一次注册的回调函数，用于取消该回调的订阅，默认缺省效果与传入行为一致。 |
 
 **错误码：**
@@ -203,7 +203,7 @@ on(type: 'connectionAccepted', callback: Callback<Connection>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'connectionAccepted' | 是 | 事件回调类型，支持的事件为'connectionAccepted'，收到对端连接，触发该事件。 |
+| type | 'connectionAccepted' | 是 | 事件回调类型，支持的事件为`connectionAccepted`，收到对端连接，触发该事件。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[Connection](arkts-distributedservice-linkenhance-connection-i.md)&gt; | 是 | 注册的回调函数，参数为连接对象[Connection](arkts-distributedservice-linkenhance-connection-i.md)。收到对端连接，触发该事件。 |
 
 **错误码：**
@@ -262,7 +262,7 @@ on(type: 'serverStopped', callback: Callback<number>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'serverStopped' | 是 | 事件回调类型，支持的事件为'serverStopped'，底层服务异常时触发。 |
+| type | 'serverStopped' | 是 | 事件回调类型，支持的事件为`serverStopped`，底层服务异常时触发。 |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;number&gt; | 是 | 注册的回调函数，当底层服务异常停止时触发，number为返回的错误码。 |
 
 **错误码：**
@@ -351,7 +351,7 @@ try {
 stop(): void
 ```
 
-使用完服务时，调用`stop`停止服务，停止后可以调用`start`重新开启服务。
+使用完服务时，调用`stop()`停止服务，停止后可以调用`start()`重新开启服务。
 
 **起始版本：** 20
 

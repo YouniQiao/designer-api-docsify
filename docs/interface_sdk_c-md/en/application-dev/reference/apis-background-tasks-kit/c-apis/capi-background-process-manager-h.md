@@ -98,14 +98,14 @@ Sets the child process priority. After a child process is suppressed, the CPU re
 
 | Parameter | Description |
 | -- | -- |
-| int pid | ID of the child process to be suppressed, which is the value of the **pid** parameter after the child process is created through the [OH_Ability_StartNativeChildProcess()](../../apis-ability-kit/c-apis/capi-native-child-process-h.md#oh_ability_startnativechildprocess) API. |
-| [BackgroundProcessManager_ProcessPriority](capi-background-process-manager-h.md#backgroundprocessmanager_processpriority) priority | Suppression priority. |
+| int pid | [in] ID of the child process to be suppressed, which is the value of the **pid** parameter after the child process is created through the [OH_Ability_StartNativeChildProcess()](../../apis-ability-kit/c-apis/capi-native-child-process-h.md#oh_ability_startnativechildprocess) API. |
+| [BackgroundProcessManager_ProcessPriority](capi-background-process-manager-h.md#backgroundprocessmanager_processpriority) priority | [in] Suppression priority. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| int | [ERR_BACKGROUND_PROCESS_MANAGER_SUCCESS](capi-background-process-manager-h.md#backgroundprocessmanager_errorcode) is returned if the suppression parameter is sent successfully [ERR_BACKGROUND_PROCESS_MANAGER_INVALID_PARAM](capi-background-process-manager-h.md#backgroundprocessmanager_errorcode) is returned if the parameter check fails. |
+| int | <ul> <li>[ERR_BACKGROUND_PROCESS_MANAGER_SUCCESS](capi-background-process-manager-h.md#backgroundprocessmanager_errorcode) if the suppression parameter is sent successfully.</li> <li>[ERR_BACKGROUND_PROCESS_MANAGER_INVALID_PARAM](capi-background-process-manager-h.md#backgroundprocessmanager_errorcode) if the parameter check fails.</li> </ul> |
 
 ### OH_BackgroundProcessManager_ResetProcessPriority()
 
@@ -127,7 +127,7 @@ Unsuppresses the child process. In this case, the child process follows the sche
 
 | Parameter | Description |
 | -- | -- |
-| int pid | ID of the child process, which is the value of the **pid** parameter of the [OH_Ability_StartNativeChildProcess()](../../apis-ability-kit/c-apis/capi-native-child-process-h.md#oh_ability_startnativechildprocess) API. |
+| int pid | [in] ID of the child process, which is the value of the **pid** parameter of the [OH_Ability_StartNativeChildProcess()](../../apis-ability-kit/c-apis/capi-native-child-process-h.md#oh_ability_startnativechildprocess) API. |
 
 **Returns**:
 

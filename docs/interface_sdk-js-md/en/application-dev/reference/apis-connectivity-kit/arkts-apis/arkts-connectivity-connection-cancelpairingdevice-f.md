@@ -40,8 +40,8 @@ Cancels the pairing of a device. Unlike **cancelPairedDevice** which is used to 
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability; <br>2. The chip does not support the capability; <br>3. A dependent service feature is not supported. |
 | 2900001 | Service stopped. |
 | 2900003 | Bluetooth disabled. |
-| 2900018 | The pairing is initiated by another application and cannot be cancelled.<br>**Applicable version:** 26.1.0 and later |
-| 2900019 | The device is not in the pairing state.<br>**Applicable version:** 26.1.0 and later |
+| [2900018](../errorcode-bluetoothManager.md#2900018-pairing-initiated-by-another-application) | The pairing is initiated by another application and cannot be cancelled.<br>**Applicable version:** 26.1.0 and later |
+| [2900019](../errorcode-bluetoothManager.md#2900019-device-not-in-pairing-state) | The device is not in the pairing state.<br>**Applicable version:** 26.1.0 and later |
 | 2900099 | Operation failed. |
 
 **Examples**
@@ -95,8 +95,8 @@ Cancels the pairing of a device. Unlike **cancelPairedDevice** which is used to 
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability; <br>2. The chip does not support the capability; <br>3. A dependent service feature is not supported. |
 | 2900001 | Service stopped. |
 | 2900003 | Bluetooth disabled. |
-| 2900018 | The pairing is initiated by another application and cannot be cancelled.<br>**Applicable version:** 26.1.0 and later |
-| 2900019 | The device is not in the pairing state.<br>**Applicable version:** 26.1.0 and later |
+| [2900018](../errorcode-bluetoothManager.md#2900018-pairing-initiated-by-another-application) | The pairing is initiated by another application and cannot be cancelled.<br>**Applicable version:** 26.1.0 and later |
+| [2900019](../errorcode-bluetoothManager.md#2900019-device-not-in-pairing-state) | The device is not in the pairing state.<br>**Applicable version:** 26.1.0 and later |
 | 2900099 | Operation failed. |
 
 **Examples**

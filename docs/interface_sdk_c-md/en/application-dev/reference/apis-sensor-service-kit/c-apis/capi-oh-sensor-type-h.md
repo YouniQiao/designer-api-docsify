@@ -225,7 +225,7 @@ Obtains the sensor name. After the sensor name is obtained, the **sensorName** p
 | Parameter | Description |
 | -- | -- |
 | [Sensor_Info](capi-sensor-sensor-info.md)\* sensor | Pointer to the sensor information. |
-| char \*sensorName | Pointer to the sensor data. |
+| char \*sensorName | Pointer to the sensor name. |
 | uint32_t \*length | Pointer to the length, in bytes. Before the call, set this parameter to the buffer size. After the call, the actual name length is returned. |
 
 **Returns**:

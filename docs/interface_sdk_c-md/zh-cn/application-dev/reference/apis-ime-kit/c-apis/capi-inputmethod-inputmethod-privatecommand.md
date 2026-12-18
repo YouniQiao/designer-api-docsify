@@ -6,7 +6,7 @@ typedef struct InputMethod_PrivateCommand InputMethod_PrivateCommand
 
 ## 概述
 
-私有命令结构体，采用key-value机制，作为输入框与输入法应用之间传递私有数据的载体。可用于传递自定义指令、扩展能力参数和特 定场景数据，提升输入法功能的扩展性和兼容性。每个PrivateCommand实例包含一个key（标识符字符串）和一个value（布尔值、整数或字符 串，三种类型只能选择一种），value的数据类型由InputMethod_CommandValueType标识。 <br> <br>用途：在输入法应用与编辑框客户端之间传递私有数据，实现双方的自定义通信。输入法应用通过 OH_InputMethodProxy_SendPrivateCommand向编辑框客户端发送私有指令；编辑框客户端通过 OH_TextEditorProxy_ReceivePrivateCommandFunc回调接收来自输入法应用的私有指令。每个PrivateCommand实例携带一条key-value私有 数据，最多可同时发送5个实例，单次发送的所有私有数据与key值的大小总和限制为32KB。 <br> <br>使用场景：<br>
+私有命令结构体，采用key-value机制，作为输入框与输入法应用之间传递私有数据的载体。可用于传递自定义指令、扩展能力参数和特 定场景数据，提升输入法功能的扩展性和兼容性。每个PrivateCommand实例包含一个key（标识符字符串）和一个value（布尔值、整数或字符 串，三种类型只能选择一种），value的数据类型由InputMethod_CommandValueType标识。 <br> <br>用途：在输入法应用与编辑框客户端之间传递私有数据，实现双方的自定义通信。输入法应用通过 [OH_InputMethodProxy_SendPrivateCommand()](capi-inputmethod-inputmethod-proxy-capi-h.md#oh_inputmethodproxy_sendprivatecommand)向编辑框客户端发送私有指令；编辑框客户端通过 [OH_TextEditorProxy_ReceivePrivateCommandFunc](capi-inputmethod-text-editor-proxy-capi-h.md#oh_texteditorproxy_receiveprivatecommandfunc)回调接收来自输入法应用的私有指令。每个PrivateCommand实例携带一条key-value私有 数据，最多可同时发送5个实例，单次发送的所有私有数据与key值的大小总和限制为32KB。 <br> <br>使用场景：<br>
 
 - 输入法应用向编辑框发送私有指令：输入法应用创建PrivateCommand实例，设置key和value后，通过 [OH_InputMethodProxy_SendPrivateCommand()](capi-inputmethod-inputmethod-proxy-capi-h.md#oh_inputmethodproxy_sendprivatecommand)发送给编辑框客户端。<br>
 - 编辑框客户端接收私有指令：编辑框客户端在[OH_TextEditorProxy_ReceivePrivateCommandFunc](capi-inputmethod-text-editor-proxy-capi-h.md#oh_texteditorproxy_receiveprivatecommandfunc)回调中接收PrivateCommand实 例数组，遍历数组解析每个实例的key和value。 <br> <br>相关函数：<br>

@@ -2,7 +2,7 @@
 
 ## Overview
 
-Declares the APIs for accessing assets.
+Declare the interface used to access critical assets.
 
 **Library**: libasset_ndk.z.so
 
@@ -136,6 +136,8 @@ Performs preprocessing for the asset query. This API is used when user authentic
 
 **Since**: 11
 
+**Resource release**: [OH_Asset_FreeBlob()](#oh_asset_freeblob)
+
 **Parameters**:
 
 | Parameter | Description |
@@ -165,6 +167,8 @@ Queries one or more assets.
 **System capability**: SystemCapability.Security.Asset
 
 **Since**: 11
+
+**Resource release**: [OH_Asset_FreeResultSet()](#oh_asset_freeresultset)
 
 **Parameters**:
 

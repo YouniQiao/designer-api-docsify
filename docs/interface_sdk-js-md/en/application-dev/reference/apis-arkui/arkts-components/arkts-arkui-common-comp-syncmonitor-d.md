@@ -22,4 +22,4 @@ For details, see [\@SyncMonitor Decorator: Synchronous Listening for Value Chang
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [130001](../errorcode-stateManagement.md#130001-invalid-path-for-addmonitorclearmonitor) | The path is invalid. |
+| [130001](../errorcode-stateManagement.md#130001-invalid-path-for-addmonitorclearmonitor) | @SyncMonitor failed to initialize, path type not valid, path(s) must be of type string |

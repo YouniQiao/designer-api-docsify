@@ -25,17 +25,11 @@ import { avSession } from '@kit.AVSessionKit';
 | [getAVSession](arkts-avsession-avsession-getavsession-f.md#getavsession-1) | 获取会话对象。使用Promise异步回调。 |
 | [isDesktopLyricSupported](arkts-avsession-avsession-isdesktoplyricsupported-f.md#isdesktoplyricsupported-1) | 设备是否支持桌面歌词功能。使用Promise异步回调。 |
 | [offSessionCreate](arkts-avsession-avsession-offsessioncreate-f.md#offsessioncreate-1) | Unregister session create callback |
-| [offSessionCreateForAudioZone](arkts-avsession-avsession-offsessioncreateforaudiozone-f.md#offsessioncreateforaudiozone-1) | 取消注册特定音区的会话创建回调。 |
 | [offSessionDestroy](arkts-avsession-avsession-offsessiondestroy-f.md#offsessiondestroy-1) | 取消会话销毁回调监听 |
-| [offSessionDestroyForAudioZone](arkts-avsession-avsession-offsessiondestroyforaudiozone-f.md#offsessiondestroyforaudiozone-1) | 取消注册特定音区的会话销毁回调。 |
 | [offTopSessionChange](arkts-avsession-avsession-offtopsessionchange-f.md#offtopsessionchange-1) | Top会话变化回调监听 |
-| [offTopSessionChangeForAudioZone](arkts-avsession-avsession-offtopsessionchangeforaudiozone-f.md#offtopsessionchangeforaudiozone-1) | 取消注册特定音区的top会话更改回调。 |
 | [onSessionCreate](arkts-avsession-avsession-onsessioncreate-f.md#onsessioncreate-1) | 注册会话创建回调 |
-| [onSessionCreateForAudioZone](arkts-avsession-avsession-onsessioncreateforaudiozone-f.md#onsessioncreateforaudiozone-1) | 为特定音区注册会话创建回调。 |
 | [onSessionDestroy](arkts-avsession-avsession-onsessiondestroy-f.md#onsessiondestroy-1) | 会话销毁监听回调 |
-| [onSessionDestroyForAudioZone](arkts-avsession-avsession-onsessiondestroyforaudiozone-f.md#onsessiondestroyforaudiozone-1) | 注册特定音区的会话销毁回调。 |
 | [onTopSessionChange](arkts-avsession-avsession-ontopsessionchange-f.md#ontopsessionchange-1) | Register top session changed callback |
-| [onTopSessionChangeForAudioZone](arkts-avsession-avsession-ontopsessionchangeforaudiozone-f.md#ontopsessionchangeforaudiozone-1) | 注册特定音区的top会话更改回调。 |
 
 <!--Del-->
 ### 函数（系统接口）

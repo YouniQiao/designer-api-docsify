@@ -283,6 +283,8 @@ Creates a pointer to a parameter list object. Note: If the created pointer to a 
 
 **Since**: 8
 
+**Resource release**: [OH_HiAppEvent_DestroyParamList()](#oh_hiappevent_destroyparamlist)
+
 **Returns**:
 
 | Type | Description |
@@ -875,6 +877,8 @@ Creates a watcher for application events. Note: If a created watcher is no longe
 
 **Since**: 12
 
+**Resource release**: [OH_HiAppEvent_DestroyWatcher()](#oh_hiappevent_destroywatcher)
+
 **Parameters**:
 
 | Parameter | Description |
@@ -1068,7 +1072,7 @@ Obtains the event saved by the watcher.<br>
 
 | Type | Description |
 | -- | -- |
-| int | **0** if the API is called successfully; **-5** if the pointer to an input parameter is null; **-6** if [OH_HiAppEvent_AddWatcher()](capi-hiappevent-h.md#oh_hiappevent_addwatcher) has not been called to add a watcher. |
+| int | **0** if the API is called successfully; **-5** if the pointer to an input parameter is null; **-6** if [OH_HiAppEvent_AddWatcher()](capi-hiappevent-h.md#oh_hiappevent_addwatcher) has not been called to add a watcher; **-100** if a system call exception occurs. |
 
 ### OH_HiAppEvent_AddWatcher()
 
@@ -1175,6 +1179,8 @@ Creates a processor for application events. Note: If a created processor is no l
 **System capability**: SystemCapability.HiviewDFX.HiAppEvent
 
 **Since**: 18
+
+**Resource release**: [OH_HiAppEvent_DestroyProcessor()](#oh_hiappevent_destroyprocessor)
 
 **Parameters**:
 
@@ -1532,6 +1538,8 @@ Creates a pointer to the configuration object that sets the conditions for trigg
 **System capability**: SystemCapability.HiviewDFX.HiAppEvent
 
 **Since**: 15
+
+**Resource release**: [OH_HiAppEvent_DestroyConfig()](#oh_hiappevent_destroyconfig)
 
 **Returns**:
 

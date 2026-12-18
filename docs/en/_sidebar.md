@@ -12,7 +12,7 @@
 - [Audio Kit (324)](interface_sdk-js-md/en/application-dev/reference/apis-audio-kit/arkts-apis/arkts-audio-multimedia-audio.md)
 - [Automatic Scene Configuration Kit (10)](interface_sdk-js-md/en/application-dev/reference/apis-automatic-scene-configuration-kit/arkts-apis/arkts-automaticsceneconfiguration-customization-assessment.md)
 - [Avcodec Kit (63)](interface_sdk_c-md/en/application-dev/reference/apis-avcodec-kit/c-apis/capi-avcodec-kit-core.md)
-- [Avsession Kit (234)](interface_sdk-js-md/en/application-dev/reference/apis-avsession-kit/arkts-apis/arkts-avsession-app-ability-mediacontrolextensionability.md)
+- [Avsession Kit (228)](interface_sdk-js-md/en/application-dev/reference/apis-avsession-kit/arkts-apis/arkts-avsession-app-ability-mediacontrolextensionability.md)
 - [Background Tasks Kit (212)](interface_sdk-js-md/en/application-dev/reference/apis-background-tasks-kit/arkts-apis/arkts-backgroundtasks-reminderagentmanager.md)
 - [Basic Services Kit (1009)](interface_sdk-js-md/en/application-dev/reference/apis-basic-services-kit/arkts-apis/arkts-basicservices-account-appaccount.md)
 - [Calendar Kit (19)](interface_sdk-js-md/en/application-dev/reference/apis-calendar-kit/arkts-apis/arkts-calendar-calendarmanager.md)

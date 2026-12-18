@@ -25,17 +25,11 @@ import { avSession } from '@kit.AVSessionKit';
 | [getAVSession](arkts-avsession-avsession-getavsession-f.md#getavsession-1) | Get an AVSession instance if already created. |
 | [isDesktopLyricSupported](arkts-avsession-avsession-isdesktoplyricsupported-f.md#isdesktoplyricsupported-1) | Whether desktop lyric feature is supported. |
 | [offSessionCreate](arkts-avsession-avsession-offsessioncreate-f.md#offsessioncreate-1) | Unregister session create callback |
-| [offSessionCreateForAudioZone](arkts-avsession-avsession-offsessioncreateforaudiozone-f.md#offsessioncreateforaudiozone-1) | Unregister session create callback for a specific audio zone. |
 | [offSessionDestroy](arkts-avsession-avsession-offsessiondestroy-f.md#offsessiondestroy-1) | Unregister session destroy callback |
-| [offSessionDestroyForAudioZone](arkts-avsession-avsession-offsessiondestroyforaudiozone-f.md#offsessiondestroyforaudiozone-1) | Unregister session destroy callback for a specific audio zone. |
 | [offTopSessionChange](arkts-avsession-avsession-offtopsessionchange-f.md#offtopsessionchange-1) | Unregister top session changed callback |
-| [offTopSessionChangeForAudioZone](arkts-avsession-avsession-offtopsessionchangeforaudiozone-f.md#offtopsessionchangeforaudiozone-1) | Unregister top session changed callback for a specific audio zone. |
 | [onSessionCreate](arkts-avsession-avsession-onsessioncreate-f.md#onsessioncreate-1) | Register session create callback |
-| [onSessionCreateForAudioZone](arkts-avsession-avsession-onsessioncreateforaudiozone-f.md#onsessioncreateforaudiozone-1) | Register session create callback for a specific audio zone. |
 | [onSessionDestroy](arkts-avsession-avsession-onsessiondestroy-f.md#onsessiondestroy-1) | Register session destroy callback |
-| [onSessionDestroyForAudioZone](arkts-avsession-avsession-onsessiondestroyforaudiozone-f.md#onsessiondestroyforaudiozone-1) | Register session destroy callback for a specific audio zone. |
 | [onTopSessionChange](arkts-avsession-avsession-ontopsessionchange-f.md#ontopsessionchange-1) | Register top session changed callback |
-| [onTopSessionChangeForAudioZone](arkts-avsession-avsession-ontopsessionchangeforaudiozone-f.md#ontopsessionchangeforaudiozone-1) | Register top session changed callback for a specific audio zone. |
 
 <!--Del-->
 ### Functions(System API)

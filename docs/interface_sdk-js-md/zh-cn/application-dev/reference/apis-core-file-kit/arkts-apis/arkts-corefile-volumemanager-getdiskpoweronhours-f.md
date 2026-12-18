@@ -43,5 +43,5 @@ function getDiskPowerOnHours(sysPath: string): Promise<number>
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
 | 13600001 | IPC error. |
-| 13600002 | The file system is not supported. |
-| 13600008 | The object does not exist. |
+| 13600002 | Not supported filesystem. |
+| 13600008 | No such object. |

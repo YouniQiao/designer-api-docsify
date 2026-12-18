@@ -10,7 +10,7 @@ typedef struct InputMethod_TextEditorProxy InputMethod_TextEditorProxy
 
 - 创建方式：通过[OH_TextEditorProxy_Create()](capi-inputmethod-text-editor-proxy-capi-h.md#oh_texteditorproxy_create)函数创建，返回一个新的InputMethod_TextEditorProxy实例指针。创建失败时返回NULL，可能原因为内存 不足。<br>
 - 销毁方式：通过[OH_TextEditorProxy_Destroy()](capi-inputmethod-text-editor-proxy-capi-h.md#oh_texteditorproxy_destroy)函数销毁，传入要销毁的实例指针。销毁后指针不可再使用，建议将指针设置为NULL避免误用。<br>
-- 配对关系：OH_TextEditorProxy_Create与OH_TextEditorProxy_Destroy必须配对使用，创建的对象必须最终通过Destroy释 放，否则会导致内存泄漏。同一个TextEditorProxy实例只能被销毁一次，不可重复销毁。<br>
+- 配对关系：[OH_TextEditorProxy_Create()](capi-inputmethod-text-editor-proxy-capi-h.md#oh_texteditorproxy_create)与[OH_TextEditorProxy_Destroy()](capi-inputmethod-text-editor-proxy-capi-h.md#oh_texteditorproxy_destroy)必须配对使用，创建的对象必须最终通过Destroy释 放，否则会导致内存泄漏。同一个TextEditorProxy实例只能被销毁一次，不可重复销毁。<br>
 - 使用时机：创建TextEditorProxy后，须先通过Set*Func接口注册回调函数，再通过[OH_InputMethodController_Attach()](capi-inputmethod-controller-capi-h.md#oh_inputmethodcontroller_attach)完成绑定注册。Attach之后不建议再修改回调函数设 置。 <br> <br>回调机制说明： <br>TextEditorProxy采用回调函数机制实现输入法应用与编辑器之间的双向通信：<br>
 - 回调注册流程：创建TextEditorProxy → 通过Set*Func接口注册各回调函数 → 通过Attach完成注册。<br>
 - 回调触发时机：当输入法应用向编辑器发送请求或通知时，系统自动调用TextEditorProxy中已注册的对应回调函数。<br>

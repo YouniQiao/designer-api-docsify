@@ -4,7 +4,7 @@
 interface Connection
 ```
 
-Represents a **Connection** object, which provides methods for connecting to and disconnecting from a peer device, obtaining the device's ID, sending data, and registering or unregistering event callbacks.
+Represents a `Connection` object, which provides methods for connecting to and disconnecting from a peer device, obtaining the device's ID, sending data, and registering or unregistering event callbacks.
 
 **Since:** 20
 
@@ -24,7 +24,7 @@ import { linkEnhance } from '@kit.DistributedServiceKit';
 close(): void
 ```
 
-Destroys the **Connection** object to release resources. If the device needs to interact with the peer device again, create a **Connection** object again and call **connect()** to initiate a connection. **close()** is called to destroy the **Connection** object and release resources. If the call is successful, the **Connection** object needs to be re-created when it is needed again. **disconnect()** is called for disconnection. If the call is successful, the **Connection** object can still be connected. If the connection needs to be re-established, call **disconnect()**. If the service is no longer needed, call **close()**.
+Destroys the `Connection` object to release resources. If the device needs to interact with the peer device again, create a `Connection` object again and call `connect()` to initiate a connection. `close()` is called to destroy the `Connection` object and release resources. If the call is successful, the `Connection` object needs to be re-created when it is needed again. `disconnect()` is called for disconnection. If the call is successful, the `Connection` object can still be connected. If the connection needs to be re-established, call `disconnect()`. If the service is no longer needed, call `close()`.
 
 **Since:** 20
 
@@ -74,7 +74,7 @@ try {
 connect(): void
 ```
 
-Connects to the server on the client after the **Connection** object is successfully created. A maximum number of 10 connections are supported. You are advised to register a callback listener for the **connectResult** event and then call this method to obtain the connection result. After the connection is successful, you can call **sendData()** to send data. When the connection is no longer needed, call **disconnect()** to disconnect from the server.
+Connects to the server on the client after the `Connection` object is successfully created. A maximum number of 10 connections are supported. You are advised to register a callback listener for the `connectResult` event and then call this method to obtain the connection result. After the connection is successful, you can call `sendData()` to send data. When the connection is no longer needed, call `disconnect()` to disconnect from the server.
 
 **Since:** 20
 
@@ -127,7 +127,7 @@ try {
 disconnect(): void
 ```
 
-Disconnects from the peer device. The created **Connection** object remains valid after this API is called. You can call **connect()** to reconnect to the peer device if necessary.
+Disconnects from the peer device. The created `Connection` object remains valid after this API is called. You can call `connect()` to reconnect to the peer device if necessary.
 
 **Since:** 20
 
@@ -227,7 +227,7 @@ try {
 off(type: 'connectResult', callback?: Callback<ConnectResult>): void
 ```
 
-Unregisters the listener for **connectResult** events.
+Unregisters the listener for `connectResult` events.
 
 **Since:** 20
 
@@ -243,8 +243,8 @@ Unregisters the listener for **connectResult** events.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'connectResult' | Yes | Event type, which is **connectResult**. This event is triggered when `connect()` is called. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[ConnectResult](arkts-distributedservice-linkenhance-connectresult-i.md)&gt; | No | Registered callback. This event is triggered when `connect()` is called. The callback last registered using **on** needs to be passed to unregister the callback. The default effect is the same as the passing behavior. |
+| type | 'connectResult' | Yes | Event type, which is `connectResult`. This event is triggered when `connect()` is called. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[ConnectResult](arkts-distributedservice-linkenhance-connectresult-i.md)&gt; | No | Registered callback. This event is triggered when `connect()` is called. The callback last registered using `on` needs to be passed to unregister the callback. The default effect is the same as the passing behavior. |
 
 **Error codes:**
 
@@ -285,7 +285,7 @@ try {
 off(type: 'disconnected', callback?: Callback<number>): void
 ```
 
-Unregisters the listener for **disconnected** events. This API uses an asynchronous callback to return the result.
+Unregisters the listener for `disconnected` events. This API uses an asynchronous callback to return the result.
 
 **Since:** 20
 
@@ -301,8 +301,8 @@ Unregisters the listener for **disconnected** events. This API uses an asynchron
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'disconnected' | Yes | Event type, which is **disconnected**. This event is triggered when the connection is passively terminated or an exception occurs. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;number&gt; | No | Registered callback, where **number** indicates the returned error code. This event is triggered when the connection is passively terminated or an exception occurs. The callback last registered using **on** needs to be passed to unregister the callback. The default effect is the same as the passing behavior. |
+| type | 'disconnected' | Yes | Event type, which is `disconnected`. This event is triggered when the connection is passively terminated or an exception occurs. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;number&gt; | No | Registered callback, where `number` indicates the returned error code. This event is triggered when the connection is passively terminated or an exception occurs. The callback last registered using `on` needs to be passed to unregister the callback. The default effect is the same as the passing behavior. |
 
 **Error codes:**
 
@@ -343,7 +343,7 @@ try {
 off(type: 'dataReceived', callback?: Callback<ArrayBuffer>): void
 ```
 
-Unregisters the listener for **dataReceived** events.
+Unregisters the listener for `dataReceived` events.
 
 **Since:** 20
 
@@ -359,8 +359,8 @@ Unregisters the listener for **dataReceived** events.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'dataReceived' | Yes | Event type, which is **dataReceived**. This event is triggered when data is received. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;ArrayBuffer&gt; | No | Callback used to receive data from the peer device. The callback parameter **data** is the received data, which is of the ArrayBuffer type. This event is triggered when data is received. The callback last registered using **on** needs to be passed to unregister the callback. The default effect is the same as the passing behavior. |
+| type | 'dataReceived' | Yes | Event type, which is `dataReceived`. This event is triggered when data is received. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;ArrayBuffer&gt; | No | Callback used to receive data from the peer device. The callback parameter `data` is the received data, which is of the ArrayBuffer type. This event is triggered when data is received. The callback last registered using `on` needs to be passed to unregister the callback. The default effect is the same as the passing behavior. |
 
 **Error codes:**
 
@@ -402,7 +402,7 @@ try {
 on(type: 'connectResult', callback: Callback<ConnectResult>): void
 ```
 
-Registers a listener for **connectResult** events. This API uses an asynchronous callback to return the result. You must register this listener before calling **connect()**. Otherwise, the connection result cannot be obtained. When the listener is no longer needed, you are advised to call **off('connectResult')** to unregister the listener to prevent memory leak.
+Registers a listener for `connectResult` events. This API uses an asynchronous callback to return the result. You must register this listener before calling `connect()`. Otherwise, the connection result cannot be obtained. When the listener is no longer needed, you are advised to call `off('connectResult')` to unregister the listener to prevent memory leak.
 
 **Since:** 20
 
@@ -418,7 +418,7 @@ Registers a listener for **connectResult** events. This API uses an asynchronous
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'connectResult' | Yes | Event type, which is **connectResult**. This event is triggered when `connect()` is called. |
+| type | 'connectResult' | Yes | Event type, which is `connectResult`. This event is triggered when `connect()` is called. |
 | callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[ConnectResult](arkts-distributedservice-linkenhance-connectresult-i.md)&gt; | Yes | Registered callback. This event is triggered when `connect()` is called. |
 
 **Error codes:**
@@ -460,7 +460,7 @@ try {
 on(type: 'disconnected', callback: Callback<number>): void
 ```
 
-Registers a listener for **disconnected** events. This API uses an asynchronous callback to return the result.
+Registers a listener for `disconnected` events. This API uses an asynchronous callback to return the result.
 
 **Since:** 20
 
@@ -476,8 +476,8 @@ Registers a listener for **disconnected** events. This API uses an asynchronous 
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'disconnected' | Yes | Event type, which is **disconnected**. This event is triggered when the connection is passively terminated or an exception occurs. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;number&gt; | Yes | Registered callback, where **number** indicates the returned error code. This event is triggered when the connection is passively terminated or an exception occurs. |
+| type | 'disconnected' | Yes | Event type, which is `disconnected`. This event is triggered when the connection is passively terminated or an exception occurs. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;number&gt; | Yes | Registered callback, where `number` indicates the returned error code. This event is triggered when the connection is passively terminated or an exception occurs. |
 
 **Error codes:**
 
@@ -515,7 +515,7 @@ try {
 on(type: 'dataReceived', callback: Callback<ArrayBuffer>): void
 ```
 
-Registers a listener for the **dataReceived** events. This API uses an asynchronous callback to return the result.
+Registers a listener for the `dataReceived` events. This API uses an asynchronous callback to return the result.
 
 **Since:** 20
 
@@ -531,8 +531,8 @@ Registers a listener for the **dataReceived** events. This API uses an asynchron
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'dataReceived' | Yes | Event type, which is **dataReceived**. This event is triggered when data is received. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;ArrayBuffer&gt; | Yes | Callback used to receive data from the peer device. The callback parameter **data** is the received data, which is of the **ArrayBuffer** type. This event is triggered when data is received. |
+| type | 'dataReceived' | Yes | Event type, which is `dataReceived`. This event is triggered when data is received. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;ArrayBuffer&gt; | Yes | Callback used to receive data from the peer device. The callback parameter `data` is the received data, which is of the `ArrayBuffer` type. This event is triggered when data is received. |
 
 **Error codes:**
 
