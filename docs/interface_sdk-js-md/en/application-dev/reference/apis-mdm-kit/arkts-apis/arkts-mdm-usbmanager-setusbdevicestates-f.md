@@ -41,3 +41,4 @@ Sets the state of USB devices.
 | [9200012](../errorcode-enterpriseDeviceManager.md#9200012-parameter-verification-failed) | Parameter verification failed. |
 | [9200016](../errorcode-enterpriseDeviceManager.md#9200016-service-timeout) | Service timeout. |
 | [9201059](../errorcode-enterpriseDeviceManager.md#9201059-dynamic-usb-control-not-enabled) | Failed to set the state because dynamic USB control is not enabled. |
+| 9201090 | The specified USB device does not exist. |

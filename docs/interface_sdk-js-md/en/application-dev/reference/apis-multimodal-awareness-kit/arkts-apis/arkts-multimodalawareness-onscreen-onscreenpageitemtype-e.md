@@ -4,7 +4,7 @@
 export enum OnscreenPageItemType
 ```
 
-Enumerates the live streaming data item types.
+Enumerates the data item types of the screen page for data donation.
 
 **Since:** 26.1.0
 
@@ -18,7 +18,7 @@ Enumerates the live streaming data item types.
 ONSCREEN_SCENARIO = 0
 ```
 
-Onscreen scenario data item.
+Onscreen awareness.
 
 **Since:** 26.1.0
 

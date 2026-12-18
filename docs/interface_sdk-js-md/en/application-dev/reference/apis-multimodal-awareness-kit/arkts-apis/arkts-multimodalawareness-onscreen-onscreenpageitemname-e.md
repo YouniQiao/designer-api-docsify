@@ -4,7 +4,7 @@
 export enum OnscreenPageItemName
 ```
 
-Enumerates the live streaming data item names.
+Enumerates the screen page scenarios for data donation.
 
 **Since:** 26.1.0
 
@@ -18,7 +18,7 @@ Enumerates the live streaming data item names.
 LIVE = 0
 ```
 
-Live streaming data item.
+Live streaming scenario.
 
 **Since:** 26.1.0
 

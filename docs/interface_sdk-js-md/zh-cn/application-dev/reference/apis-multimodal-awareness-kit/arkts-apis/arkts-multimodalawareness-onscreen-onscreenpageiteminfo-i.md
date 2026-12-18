@@ -4,7 +4,7 @@
 export interface OnscreenPageItemInfo
 ```
 
-直播数据项信息。
+数据捐赠数据项信息。
 
 **起始版本：** 26.1.0
 
@@ -57,7 +57,7 @@ itemType: OnscreenPageItemType
 ## liveStatus
 
 ```TypeScript
-liveStatus: OnscreenLiveStatus
+liveStatus?: OnscreenLiveStatus
 ```
 
 直播状态。
@@ -68,6 +68,6 @@ liveStatus: OnscreenLiveStatus
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-<!--Device-OnscreenPageItemInfo-liveStatus: OnscreenLiveStatus--><!--Device-OnscreenPageItemInfo-liveStatus: OnscreenLiveStatus-End-->
+<!--Device-OnscreenPageItemInfo-liveStatus?: OnscreenLiveStatus--><!--Device-OnscreenPageItemInfo-liveStatus?: OnscreenLiveStatus-End-->
 
 **系统能力：** SystemCapability.MultimodalAwareness.OnScreenAwareness

@@ -41,3 +41,4 @@ function setUsbDeviceStates(usbDeviceConfigInfo: common.USBDeviceConfigInfo, isE
 | [9200012](../errorcode-enterpriseDeviceManager.md#9200012-参数校验失败) | Parameter verification failed. |
 | [9200016](../errorcode-enterpriseDeviceManager.md#9200016-服务超时) | Service timeout. |
 | [9201059](../errorcode-enterpriseDeviceManager.md#9201059-动态usb管控能力未启用) | Failed to set the state because dynamic USB control is not enabled. |
+| 9201090 | The specified USB device does not exist. |

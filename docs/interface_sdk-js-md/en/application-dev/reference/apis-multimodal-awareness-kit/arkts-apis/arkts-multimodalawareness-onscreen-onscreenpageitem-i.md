@@ -4,7 +4,7 @@
 export interface OnscreenPageItem
 ```
 
-Wraps a live streaming data item in a live streaming page.
+Defines the data donation content of the onscreen page.
 
 **Since:** 26.1.0
 

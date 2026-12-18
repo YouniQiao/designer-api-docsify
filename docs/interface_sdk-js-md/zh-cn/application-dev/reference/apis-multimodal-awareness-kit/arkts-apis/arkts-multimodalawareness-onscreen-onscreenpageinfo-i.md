@@ -4,7 +4,7 @@
 export interface OnscreenPageInfo
 ```
 
-直播页面信息。
+屏幕页面信息。
 
 **起始版本：** 26.1.0
 
@@ -60,7 +60,7 @@ bundleName: string
 items: OnscreenPageItem[]
 ```
 
-数据项信息，至少包含1个直播数据项，上限50个。
+数据项信息，至少包含1个数据捐赠数据项，上限50个。
 
 **类型：** [OnscreenPageItem](arkts-multimodalawareness-onscreen-onscreenpageitem-i.md)[]
 

@@ -73,8 +73,8 @@
 | [OH_ArkUI_KeyboardShortcutFunctionKey OH_ArkUI_KeyboardShortcutKey_GetFunctionKey(const OH_ArkUI_KeyboardShortcutKey\* key)](#oh_arkui_keyboardshortcutkey_getfunctionkey) | - | 获取功能键盘快捷键按键的功能键。 |
 | [typedef void (\*OH_ArkUI_ApplicationShortcutCallback)(const OH_ArkUI_ApplicationShortcutCallbackInfo\* info, void\* userData)](#oh_arkui_applicationshortcutcallback) | OH_ArkUI_ApplicationShortcutCallback | 定义应用级键盘快捷键触发时调用的回调函数。该回调在触发快捷键的UI实例对应的UI线程上执行。 |
 | [ArkUI_ContextHandle OH_ArkUI_ApplicationShortcutCallbackInfo_GetUIContext(const OH_ArkUI_ApplicationShortcutCallbackInfo\* info)](#oh_arkui_applicationshortcutcallbackinfo_getuicontext) | - | 获取触发应用级键盘快捷键的UI实例对应的UI上下文。 |
-| [ArkUI_ErrorCode OH_ArkUI_ApplicationShortcut_Register(const OH_ArkUI_KeyboardShortcutKey\* key, uint32_t modifierKeys, void\* userData, OH_ArkUI_ApplicationShortcutCallback callback, int32_t\* registrationId)](#oh_arkui_applicationshortcut_register) | - | 注册应用级键盘快捷键。该快捷键在应用内全局生效。 如果存在匹配的组件级快捷键，则优先触发组件级快捷键。<br> 每次注册生成一个应用内唯一的正整数注册标识符，即使快捷键和回调相同，标识符也不同。 同一个快捷键的多次注册均被保留，仅最近一次未注销的注册生效。 注册标识符在应用运行期间不复用。 |
-| [ArkUI_ErrorCode OH_ArkUI_ApplicationShortcut_Unregister(int32_t registrationId)](#oh_arkui_applicationshortcut_unregister) | - | 注销指定注册标识符对应的应用级键盘快捷键绑定。<br> 仅移除该标识符对应的绑定，其他绑定不受影响。如果移除的是当前生效的绑定， 则最近一次仍未注销的同快捷键绑定恢复生效。标识符不存在或已注销时，不执行任何操作，仍返回成功。 |
+| [ArkUI_ErrorCode OH_ArkUI_ApplicationShortcut_Register(const OH_ArkUI_KeyboardShortcutKey\* key, uint32_t modifierKeys, void\* userData, OH_ArkUI_ApplicationShortcutCallback callback, int32_t\* registrationId)](#oh_arkui_applicationshortcut_register) | - | 注册应用级键盘快捷键。该快捷键在应用内全局生效。 如果存在匹配的组件级快捷键，则优先触发组件级快捷键。<br> 每次注册生成一个应用内唯一的正整数注册标识符，即使快捷键和回调相同，标识符也不同。 同一个快捷键的多次注册均被保留。快捷键触发时，按注册标识符递增的顺序依次调用所有匹配的回调函数。 注册标识符在应用运行期间不复用。 |
+| [ArkUI_ErrorCode OH_ArkUI_ApplicationShortcut_Unregister(int32_t registrationId)](#oh_arkui_applicationshortcut_unregister) | - | 注销指定注册标识符对应的应用级键盘快捷键绑定。<br> 仅移除该标识符对应的绑定，其他绑定不受影响。当前事件分发时已收集的回调函数仍可能执行。 标识符不存在或已注销时，不执行任何操作，仍返回成功。 |
 | [typedef void (\*OH_ArkUI_KeyboardShortcutCallback)(void\* userData)](#oh_arkui_keyboardshortcutcallback) | OH_ArkUI_KeyboardShortcutCallback | 定义组件级键盘快捷键触发时调用的回调函数。 |
 | [ArkUI_ErrorCode OH_ArkUI_NodeKeyboardShortcut_Register(ArkUI_NodeHandle node, const OH_ArkUI_KeyboardShortcutKey\* key, uint32_t modifierKeys, void\* userData, OH_ArkUI_KeyboardShortcutCallback callback)](#oh_arkui_nodekeyboardshortcut_register) | - | 为组件注册键盘快捷键。同一组件重复注册相同快捷键时，以最后一次注册为准。组件级快捷键的触发优先级 高于相同的应用级快捷键。 |
 | [ArkUI_ErrorCode OH_ArkUI_NodeKeyboardShortcut_Unregister(ArkUI_NodeHandle node, const OH_ArkUI_KeyboardShortcutKey\* key, uint32_t modifierKeys)](#oh_arkui_nodekeyboardshortcut_unregister) | - | 注销组件的键盘快捷键。如果没有注册匹配的快捷键，该操作仍然成功。 |
@@ -1428,7 +1428,7 @@ ArkUI_ErrorCode OH_ArkUI_ApplicationShortcut_Register(const OH_ArkUI_KeyboardSho
 
 **描述：**
 
-注册应用级键盘快捷键。该快捷键在应用内全局生效。 如果存在匹配的组件级快捷键，则优先触发组件级快捷键。<br> 每次注册生成一个应用内唯一的正整数注册标识符，即使快捷键和回调相同，标识符也不同。 同一个快捷键的多次注册均被保留，仅最近一次未注销的注册生效。 注册标识符在应用运行期间不复用。
+注册应用级键盘快捷键。该快捷键在应用内全局生效。 如果存在匹配的组件级快捷键，则优先触发组件级快捷键。<br> 每次注册生成一个应用内唯一的正整数注册标识符，即使快捷键和回调相同，标识符也不同。 同一个快捷键的多次注册均被保留。快捷键触发时，按注册标识符递增的顺序依次调用所有匹配的回调函数。 注册标识符在应用运行期间不复用。
 
 <!--Device-ArkUI_ErrorCode OH_ArkUI_ApplicationShortcut_Register(const OH_ArkUI_KeyboardShortcutKey* key, uint32_t modifierKeys, void* userData, OH_ArkUI_ApplicationShortcutCallback callback, int32_t* registrationId)--><!--Device-ArkUI_ErrorCode OH_ArkUI_ApplicationShortcut_Register(const OH_ArkUI_KeyboardShortcutKey* key, uint32_t modifierKeys, void* userData, OH_ArkUI_ApplicationShortcutCallback callback, int32_t* registrationId)-End-->
 
@@ -1442,7 +1442,7 @@ ArkUI_ErrorCode OH_ArkUI_ApplicationShortcut_Register(const OH_ArkUI_KeyboardSho
 | -- | -- |
 | [const OH_ArkUI_KeyboardShortcutKey](capi-arkui-nativemodule-oh-arkui-keyboardshortcutkey.md)\* key | [in] 指向键盘快捷键按键对象的指针，不能为<b>nullptr</b>。该对象通过 [OH_ArkUI_KeyboardShortcutKey_Create()](capi-native-key-event-h.md#oh_arkui_keyboardshortcutkey_create)创建。字符键通过 [OH_ArkUI_KeyboardShortcutKey_SetCharacter()](capi-native-key-event-h.md#oh_arkui_keyboardshortcutkey_setcharacter)设置的字符必须为单个可通过键盘输入的字符。 |
 | uint32_t modifierKeys | [in] 修饰键位掩码。使用[OH_ArkUI_KeyboardShortcutModifierKey](capi-native-key-event-h.md#oh_arkui_keyboardshortcutmodifierkey)中的值进行按位或组合。功能键可使用 [OH_ARKUI_KEYBOARD_SHORTCUT_MODIFIER_NONE](capi-native-key-event-h.md#oh_arkui_keyboardshortcutmodifierkey)注册不带修饰键的快捷键，字符键至少需要指定一个修饰键。 仅接受[OH_ArkUI_KeyboardShortcutModifierKey](capi-native-key-event-h.md#oh_arkui_keyboardshortcutmodifierkey)中定义的位，设置其他位时返回 [ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode)。 |
-| void\* userData | [in] 传递给回调函数的用户自定义数据，可以为<b>nullptr</b>。该值不会被复制， 在快捷键注销前必须保持有效。 |
+| void\* userData | [in] 传递给回调函数的用户自定义数据，可以为<b>nullptr</b>。该值不会被复制， 在快捷键注销前必须保持有效。如果在事件分发期间注销快捷键，该数据须保持有效直至本次事件分发结束。 |
 | [OH_ArkUI_ApplicationShortcutCallback](capi-native-key-event-h.md#oh_arkui_applicationshortcutcallback) callback | [in] 快捷键触发时调用的回调函数，不能为<b>nullptr</b>。 |
 | int32_t\* registrationId | [out] 用于接收本次快捷键绑定注册标识符的输出指针，不能为<b>nullptr</b>。 仅在注册成功时写入，注册失败时保持原值。 |
 
@@ -1450,7 +1450,7 @@ ArkUI_ErrorCode OH_ArkUI_ApplicationShortcut_Register(const OH_ArkUI_KeyboardSho
 
 | 类型 | 说明 |
 | -- | -- |
-| ArkUI_ErrorCode | 返回执行结果。<ul> <li>如果操作成功，则返回[ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode)。</li> <li>如果参数无效，则返回[ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode)。</li> </ul> |
+| ArkUI_ErrorCode | 返回执行结果。<ul> <li>如果操作成功，则返回[ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode)。</li> <li>如果参数无效，则返回[ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode)。</li> <li>如果发生内部错误（如注册标识符耗尽），则返回[ARKUI_ERROR_CODE_INTERNAL_ERROR](capi-error-code-h.md#arkui_errorcode)。</li> </ul> |
 
 ### OH_ArkUI_ApplicationShortcut_Unregister()
 
@@ -1460,7 +1460,7 @@ ArkUI_ErrorCode OH_ArkUI_ApplicationShortcut_Unregister(int32_t registrationId)
 
 **描述：**
 
-注销指定注册标识符对应的应用级键盘快捷键绑定。<br> 仅移除该标识符对应的绑定，其他绑定不受影响。如果移除的是当前生效的绑定， 则最近一次仍未注销的同快捷键绑定恢复生效。标识符不存在或已注销时，不执行任何操作，仍返回成功。
+注销指定注册标识符对应的应用级键盘快捷键绑定。<br> 仅移除该标识符对应的绑定，其他绑定不受影响。当前事件分发时已收集的回调函数仍可能执行。 标识符不存在或已注销时，不执行任何操作，仍返回成功。
 
 <!--Device-ArkUI_ErrorCode OH_ArkUI_ApplicationShortcut_Unregister(int32_t registrationId)--><!--Device-ArkUI_ErrorCode OH_ArkUI_ApplicationShortcut_Unregister(int32_t registrationId)-End-->
 

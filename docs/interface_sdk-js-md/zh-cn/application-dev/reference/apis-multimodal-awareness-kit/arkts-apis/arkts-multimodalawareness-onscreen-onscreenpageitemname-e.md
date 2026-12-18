@@ -4,7 +4,7 @@
 export enum OnscreenPageItemName
 ```
 
-直播数据项名称枚举。
+数据捐赠屏幕页面场景。
 
 **起始版本：** 26.1.0
 
@@ -18,7 +18,7 @@ export enum OnscreenPageItemName
 LIVE = 0
 ```
 
-直播数据项。
+直播场景。
 
 **起始版本：** 26.1.0
 

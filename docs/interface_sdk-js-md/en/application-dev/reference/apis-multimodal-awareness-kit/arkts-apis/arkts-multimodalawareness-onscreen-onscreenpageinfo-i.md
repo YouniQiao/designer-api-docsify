@@ -4,7 +4,7 @@
 export interface OnscreenPageInfo
 ```
 
-Provides live streaming page information.
+Provides onscreen page information.
 
 **Since:** 26.1.0
 
@@ -60,7 +60,7 @@ Application bundle name.
 items: OnscreenPageItem[]
 ```
 
-Data item information, which contains at least 1 and at most 50 live streaming data items.
+Data item information, which contains at least 1 and at most 50 data donation data items.
 
 **Type:** [OnscreenPageItem](arkts-multimodalawareness-onscreen-onscreenpageitem-i.md)[]
 

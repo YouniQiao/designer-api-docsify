@@ -4,7 +4,7 @@
 export enum OnscreenPageItemType
 ```
 
-直播数据项类型枚举。
+数据捐赠屏幕页面数据项类型。
 
 **起始版本：** 26.1.0
 
@@ -18,7 +18,7 @@ export enum OnscreenPageItemType
 ONSCREEN_SCENARIO = 0
 ```
 
-屏幕感知场景数据项。
+屏幕感知。
 
 **起始版本：** 26.1.0
 

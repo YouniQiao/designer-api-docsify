@@ -12,7 +12,7 @@ import { onScreen } from '@kit.MultimodalAwarenessKit';
 function declarePageInfo(info: OnscreenPageInfo): Promise<string>
 ```
 
-声明当前直播页面状态。
+声明当前页面状态。
 
 **起始版本：** 26.1.0
 

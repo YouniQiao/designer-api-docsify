@@ -4,7 +4,7 @@
 export interface OnscreenPageItem
 ```
 
-直播页面中数据项。
+数据捐赠屏幕页面内容。
 
 **起始版本：** 26.1.0
 

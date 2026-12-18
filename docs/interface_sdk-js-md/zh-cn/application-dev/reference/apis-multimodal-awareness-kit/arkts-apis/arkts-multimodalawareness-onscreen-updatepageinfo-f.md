@@ -12,7 +12,7 @@ import { onScreen } from '@kit.MultimodalAwarenessKit';
 function updatePageInfo(infoList: OnscreenPageInfoEntry[]): Promise<void>
 ```
 
-更新当前直播页面状态。
+更新当前页面状态。
 
 **起始版本：** 26.1.0
 

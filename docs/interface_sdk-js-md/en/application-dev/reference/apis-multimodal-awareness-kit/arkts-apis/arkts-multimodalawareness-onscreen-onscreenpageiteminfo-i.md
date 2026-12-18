@@ -4,7 +4,7 @@
 export interface OnscreenPageItemInfo
 ```
 
-Provides live streaming data item information.
+Provides data donation data item information.
 
 **Since:** 26.1.0
 
@@ -57,7 +57,7 @@ Data item type.
 ## liveStatus
 
 ```TypeScript
-liveStatus: OnscreenLiveStatus
+liveStatus?: OnscreenLiveStatus
 ```
 
 Live streaming status.
@@ -68,6 +68,6 @@ Live streaming status.
 
 **Model restriction:** This API can be used only in the stage model.
 
-<!--Device-OnscreenPageItemInfo-liveStatus: OnscreenLiveStatus--><!--Device-OnscreenPageItemInfo-liveStatus: OnscreenLiveStatus-End-->
+<!--Device-OnscreenPageItemInfo-liveStatus?: OnscreenLiveStatus--><!--Device-OnscreenPageItemInfo-liveStatus?: OnscreenLiveStatus-End-->
 
 **System capability:** SystemCapability.MultimodalAwareness.OnScreenAwareness

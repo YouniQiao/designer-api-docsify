@@ -12,7 +12,7 @@ import { onScreen } from '@kit.MultimodalAwarenessKit';
 function updatePageInfo(infoList: OnscreenPageInfoEntry[]): Promise<void>
 ```
 
-Updates the current live streaming page status.
+Updates the current page status.
 
 **Since:** 26.1.0
 
