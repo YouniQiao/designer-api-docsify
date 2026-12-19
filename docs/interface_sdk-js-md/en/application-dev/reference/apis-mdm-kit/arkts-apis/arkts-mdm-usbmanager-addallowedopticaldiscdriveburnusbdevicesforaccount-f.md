@@ -9,10 +9,10 @@ import { usbManager } from '@kit.MDMKit';
 ## addAllowedOpticalDiscDriveBurnUsbDevicesForAccount
 
 ```TypeScript
-function addAllowedOpticalDiscDriveBurnUsbDevicesForAccount(usbDevices: Array<UsbDevice>, accountId: number): void
+function addAllowedOpticalDiscDriveBurnUsbDevicesForAccount(usbDevices: Array<UsbDevice>, accountId: number): Promise<void>
 ```
 
-Adds USB devices to the burn whitelist for the specified account.
+This interface is used to add a list of available USB CD-ROM recording devices for a specified user. A maximum of 10000 records can be added at a time.
 
 **Since:** 26.1.0
 
@@ -20,7 +20,7 @@ Adds USB devices to the burn whitelist for the specified account.
 
 **Model restriction:** This API can be used only in the stage model.
 
-<!--Device-usbManager-function addAllowedOpticalDiscDriveBurnUsbDevicesForAccount(usbDevices: Array<UsbDevice>, accountId: number): void--><!--Device-usbManager-function addAllowedOpticalDiscDriveBurnUsbDevicesForAccount(usbDevices: Array<UsbDevice>, accountId: number): void-End-->
+<!--Device-usbManager-function addAllowedOpticalDiscDriveBurnUsbDevicesForAccount(usbDevices: Array<UsbDevice>, accountId: number): Promise<void>--><!--Device-usbManager-function addAllowedOpticalDiscDriveBurnUsbDevicesForAccount(usbDevices: Array<UsbDevice>, accountId: number): Promise<void>-End-->
 
 **System capability:** SystemCapability.Customization.EnterpriseDeviceManager
 
@@ -28,8 +28,14 @@ Adds USB devices to the burn whitelist for the specified account.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| usbDevices | Array&lt;[UsbDevice](arkts-mdm-usbmanager-usbdevice-i.md)&gt; | Yes | USB devices to add. |
-| accountId | number | Yes | User ID, which must be greater than or equal to 0. |
+| usbDevices | Array&lt;[UsbDevice](arkts-mdm-usbmanager-usbdevice-i.md)&gt; | Yes | Array of external USB CD-ROM recording devices of a specified user to be added. The maximum length of the array is 10000 and cannot be empty. |
+| accountId | number | Yes | User ID. The value is greater than or equal to 0. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| Promise&lt;void&gt; | Promise object. No result is returned. |
 
 **Error codes:**
 

@@ -9,10 +9,10 @@ import { usbManager } from '@kit.MDMKit';
 ## addAllowedOpticalDiscDriveBurnUsbDevicesForAccount
 
 ```TypeScript
-function addAllowedOpticalDiscDriveBurnUsbDevicesForAccount(usbDevices: Array<UsbDevice>, accountId: number): void
+function addAllowedOpticalDiscDriveBurnUsbDevicesForAccount(usbDevices: Array<UsbDevice>, accountId: number): Promise<void>
 ```
 
-Adds USB devices to the burn whitelist for the specified account.
+为指定用户添加外置USB光驱刻录设备可用名单，单次最多添加10000条可用名单数据。
 
 **起始版本：** 26.1.0
 
@@ -20,7 +20,7 @@ Adds USB devices to the burn whitelist for the specified account.
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-<!--Device-usbManager-function addAllowedOpticalDiscDriveBurnUsbDevicesForAccount(usbDevices: Array<UsbDevice>, accountId: number): void--><!--Device-usbManager-function addAllowedOpticalDiscDriveBurnUsbDevicesForAccount(usbDevices: Array<UsbDevice>, accountId: number): void-End-->
+<!--Device-usbManager-function addAllowedOpticalDiscDriveBurnUsbDevicesForAccount(usbDevices: Array<UsbDevice>, accountId: number): Promise<void>--><!--Device-usbManager-function addAllowedOpticalDiscDriveBurnUsbDevicesForAccount(usbDevices: Array<UsbDevice>, accountId: number): Promise<void>-End-->
 
 **系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
 
@@ -28,8 +28,14 @@ Adds USB devices to the burn whitelist for the specified account.
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| usbDevices | Array&lt;[UsbDevice](arkts-mdm-usbmanager-usbdevice-i.md)&gt; | 是 | USB devices to add. |
-| accountId | number | 是 | User ID, which must be greater than or equal to 0. |
+| usbDevices | Array&lt;[UsbDevice](arkts-mdm-usbmanager-usbdevice-i.md)&gt; | 是 | 待添加的指定用户的外置USB光驱刻录设备数组。数组长度上限为10000，且不能为空。 |
+| accountId | number | 是 | 用户ID，取值范围：大于等于0。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 

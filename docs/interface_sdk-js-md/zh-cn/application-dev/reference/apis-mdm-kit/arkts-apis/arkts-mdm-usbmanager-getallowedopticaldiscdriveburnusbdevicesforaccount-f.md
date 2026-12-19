@@ -9,10 +9,10 @@ import { usbManager } from '@kit.MDMKit';
 ## getAllowedOpticalDiscDriveBurnUsbDevicesForAccount
 
 ```TypeScript
-function getAllowedOpticalDiscDriveBurnUsbDevicesForAccount(accountId: number, policyType?: common.QueryPolicy): Array<UsbDevice>
+function getAllowedOpticalDiscDriveBurnUsbDevicesForAccount(accountId: number, policyType?: common.QueryPolicy): Promise<Array<UsbDevice>>
 ```
 
-Obtains USB devices in the burn whitelist for the specified account.
+获取指定用户的外置USB光驱刻录设备可用名单。
 
 **起始版本：** 26.1.0
 
@@ -20,7 +20,7 @@ Obtains USB devices in the burn whitelist for the specified account.
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-<!--Device-usbManager-function getAllowedOpticalDiscDriveBurnUsbDevicesForAccount(accountId: number, policyType?: common.QueryPolicy): Array<UsbDevice>--><!--Device-usbManager-function getAllowedOpticalDiscDriveBurnUsbDevicesForAccount(accountId: number, policyType?: common.QueryPolicy): Array<UsbDevice>-End-->
+<!--Device-usbManager-function getAllowedOpticalDiscDriveBurnUsbDevicesForAccount(accountId: number, policyType?: common.QueryPolicy): Promise<Array<UsbDevice>>--><!--Device-usbManager-function getAllowedOpticalDiscDriveBurnUsbDevicesForAccount(accountId: number, policyType?: common.QueryPolicy): Promise<Array<UsbDevice>>-End-->
 
 **系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
 
@@ -28,14 +28,14 @@ Obtains USB devices in the burn whitelist for the specified account.
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| accountId | number | 是 | User ID, which must be greater than or equal to 0. |
-| policyType | [common.QueryPolicy](arkts-mdm-common-querypolicy-e.md) | 否 | Query policy type. |
+| accountId | number | 是 | 用户ID，取值范围：大于等于0。 |
+| policyType | [common.QueryPolicy](arkts-mdm-common-querypolicy-e.md) | 否 | 查询策略。通过policyType指定查询策略，默认值为common.QueryPolicy.SELF，表示查询当前设备管理应用设置的策略；传入common.QueryPolicy.ALL时，可查询当前设备设置的策略。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Array&lt;[UsbDevice](arkts-mdm-usbmanager-usbdevice-i.md)&gt; | Returns the list of USB devices. |
+| Promise&lt;Array&lt;[UsbDevice](arkts-mdm-usbmanager-usbdevice-i.md)&gt;&gt; | Promise对象，返回允许的USB设备数组。 |
 
 **错误码：**
 
