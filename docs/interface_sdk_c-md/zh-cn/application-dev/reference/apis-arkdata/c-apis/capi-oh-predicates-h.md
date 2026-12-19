@@ -83,7 +83,7 @@ int OH_Predicates_NotLike(OH_Predicates *predicates, const char *field, const ch
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Predicates](capi-rdb-oh-predicates.md) \*predicates | 表示指向[OH_Predicates](capi-rdb-oh-predicates.md)实例的指针。 |
+| [OH_Predicates](capi-rdb-oh-predicates.md) \*predicates | 表示指向OH_Predicates实例的指针。 |
 | const char \*field | 表示数据库表中的列名，不能为空。 |
 | const char \*pattern | 表示要比较的指定值，不能为空。 |
 
@@ -91,7 +91,7 @@ int OH_Predicates_NotLike(OH_Predicates *predicates, const char *field, const ch
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回操作是否成功，出错时返回对应的错误码。<br>RDB_OK 表示成功。<br>RDB_E_INVALID_ARGS 表示无效参数。详细信息请参阅[OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode)。 |
+| int | 返回操作是否成功，出错时返回对应的错误码。<br>[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示成功。<br>[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
 
 ### OH_Predicates_Glob()
 
@@ -113,7 +113,7 @@ int OH_Predicates_Glob(OH_Predicates *predicates, const char *field, const char 
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Predicates](capi-rdb-oh-predicates.md) \*predicates | 表示指向[OH_Predicates](capi-rdb-oh-predicates.md)实例的指针。 |
+| [OH_Predicates](capi-rdb-oh-predicates.md) \*predicates | 表示指向OH_Predicates实例的指针。 |
 | const char \*field | 表示数据库表中的列名，不能为空。 |
 | const char \*pattern | 表示与谓词匹配的值，不能为空。 |
 
@@ -121,7 +121,7 @@ int OH_Predicates_Glob(OH_Predicates *predicates, const char *field, const char 
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回操作是否成功，出错时返回对应的错误码。<br>RDB_OK 表示成功。<br>RDB_E_INVALID_ARGS 表示无效参数。详细信息请参阅[OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode)。 |
+| int | 返回操作是否成功，出错时返回对应的错误码。<br>[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示成功。<br>[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
 
 ### OH_Predicates_NotGlob()
 
@@ -143,7 +143,7 @@ int OH_Predicates_NotGlob(OH_Predicates *predicates, const char *field, const ch
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Predicates](capi-rdb-oh-predicates.md) \*predicates | 表示指向[OH_Predicates](capi-rdb-oh-predicates.md)实例的指针。 |
+| [OH_Predicates](capi-rdb-oh-predicates.md) \*predicates | 表示指向OH_Predicates实例的指针。 |
 | const char \*field | 表示数据库表中的列名，不能为空。 |
 | const char \*pattern | 表示要比较的指定值，不能为空。 |
 
@@ -151,7 +151,7 @@ int OH_Predicates_NotGlob(OH_Predicates *predicates, const char *field, const ch
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回操作是否成功，出错时返回对应的错误码。<br>RDB_OK 表示成功。<br>RDB_E_INVALID_ARGS 表示无效参数。详细信息请参阅[OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode)。 |
+| int | 返回操作是否成功，出错时返回对应的错误码。<br>[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示成功。<br>[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
 
 ### OH_Predicates_Having()
 
@@ -173,14 +173,14 @@ int OH_Predicates_Having(OH_Predicates *predicates, const char *conditions, cons
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Predicates](capi-rdb-oh-predicates.md) \*predicates | 表示指向[OH_Predicates](capi-rdb-oh-predicates.md)实例的指针。 |
+| [OH_Predicates](capi-rdb-oh-predicates.md) \*predicates | 表示指向OH_Predicates实例的指针。 |
 | const char \*conditions | 表示having子句中的过滤条件，不能为空且不能为空字符串。 |
-| [const OH_Data_Values](capi-rdb-oh-data-values.md) \*values | 表示指向[OH_Data_Values](capi-rdb-oh-data-values.md)实例的指针。 |
+| [const OH_Data_Values](capi-rdb-oh-data-values.md) \*values | 表示指向OH_Data_Values实例的指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回操作是否成功，出错时返回对应的错误码。<br>RDB_OK 表示成功。<br>RDB_E_INVALID_ARGS 表示无效参数。详细信息请参阅[OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode)。 |
+| int | 返回操作是否成功，出错时返回对应的错误码。<br>[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示成功。<br>[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
 
 

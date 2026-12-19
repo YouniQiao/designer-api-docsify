@@ -67,6 +67,8 @@ Creates a **Tabs** container.
 | [TabContentTransitionProxy](arkts-arkui-tabs-comp-tabcontenttransitionproxy-i.md) | Implements the proxy object returned during the execution of the custom switching animation of the **Tabs** component. You can use this object to obtain the information about the start and target pages of the custom animation. You can also call the **finishTransition** API of this object to notify the **Tabs** component that the custom animation has finished playing. |
 | [TabsAnimationEvent](arkts-arkui-tabs-comp-tabsanimationevent-i.md) | Defines a collection of animation-related information of the **Tabs** component. |
 | [TabsBreakpointType](arkts-arkui-tabs-comp-tabsbreakpointtype-i.md) | Defines the value type for different Tabs container sizes. |
+| [TabsMiniBar](arkts-arkui-tabs-comp-tabsminibar-i.md) | Sets the attributes of the MiniBar. |
+| [TabsMiniBarWidth](arkts-arkui-tabs-comp-tabsminibarwidth-i.md) | Defines the width of the MiniBar under different Tabs container widths. |
 | [TabsOptions](arkts-arkui-tabs-comp-tabsoptions-i.md) | Provides parameters for configuring the **Tabs** component, including tab positions, the current index of the displayed tab, the **Tabs** controller, and [universal attributes](arkts-arkui-common-comp-commonmethod-c.md) for the **TabBar**. |
 | [TabsSidebarSearchableOptions](arkts-arkui-tabs-comp-tabssidebarsearchableoptions-i.md) | Defines the options for the searchable sidebar tab bar. |
 | [TabsSidebarTitleBarOptions](arkts-arkui-tabs-comp-tabssidebartitlebaroptions-i.md) | Defines ths options for the title bar of the sidebar tab bar. The title bar is displayed above the header area. When the title bar is set, the expand/collapse button moves from the default left side to the right side of the title bar. |
@@ -77,12 +79,15 @@ Creates a **Tabs** container.
 
 | Name | Description |
 | --- | --- |
+| [BarStyleChangeCallback](arkts-arkui-tabs-comp-barstylechangecallback-t.md) | Declares the function for style change callback. |
 | [CommonModifier](arkts-arkui-tabs-comp-commonmodifier-t.md) | Defines a parameter object for the **Tabs** component. |
+| [MiniBarAnimationStartCallback](arkts-arkui-tabs-comp-minibaranimationstartcallback-t.md) | Callback triggered when the folding and unfolding animation of the MiniBar starts to be executed. |
 | [OnTabsAnimationEndCallback](arkts-arkui-tabs-comp-ontabsanimationendcallback-t.md) | Defines the callback triggered when the page transition animation ends. |
 | [OnTabsAnimationStartCallback](arkts-arkui-tabs-comp-ontabsanimationstartcallback-t.md) | Defines the callback triggered when the page transition animation starts. |
 | [OnTabsContentDidScrollCallback](arkts-arkui-tabs-comp-ontabscontentdidscrollcallback-t.md) | Triggered when the **Tabs** is swiped. |
 | [OnTabsContentWillChangeCallback](arkts-arkui-tabs-comp-ontabscontentwillchangecallback-t.md) | Custom callback for intercepting **Tabs** page switching, triggered when a new page is about to be displayed. |
 | [OnTabsGestureSwipeCallback](arkts-arkui-tabs-comp-ontabsgestureswipecallback-t.md) | Defines the callback triggered on a frame-by-frame basis when the page is turned by a swipe. |
+| [TabBarAnimationStartCallback](arkts-arkui-tabs-comp-tabbaranimationstartcallback-t.md) | Callback triggered when the folding and unfolding animation of the TabBar starts to execute. |
 | [TabsCustomContentTransitionCallback](arkts-arkui-tabs-comp-tabscustomcontenttransitioncallback-t.md) | Callback invoked when the custom page switching animation of **Tabs** starts. |
 | [TabsSidebarSearchFilterCallback](arkts-arkui-tabs-comp-tabssidebarsearchfiltercallback-t.md) | Search filter callback. |
 | [UIMaterial](arkts-arkui-tabs-comp-uimaterial-t.md) | Defines the system material module. Use the **ImmersiveMaterial** type in it when setting the system material attribute of the tab bar floating style. |
@@ -99,6 +104,9 @@ Creates a **Tabs** container.
 | [TabBarDisplayMode](arkts-arkui-tabs-comp-tabbardisplaymode-e.md) | Enumerates the actual display modes of the tab bar under different Tabs container sizes. This enum is used in [barDisplayModeBreakpoint](arkts-arkui-tabs-comp-attribute.md#bardisplaymodebreakpoint) to specify the display mode for different breakpoint sizes. It is only meaningful when **TabBarStyle** is set to **SIDEBAR_ADAPTABLE** or **SIDEBAR**. |
 | [TabBarStyle](arkts-arkui-tabs-comp-tabbarstyle-e.md) | Enumerates the display styles of the tab bar. |
 | [TabsCacheMode](arkts-arkui-tabs-comp-tabscachemode-e.md) | Enumerates the caching modes for child components. |
+| [TabsMiniBarChangeMode](arkts-arkui-tabs-comp-tabsminibarchangemode-e.md) | Enumerates the trigger modes of the MiniBar style change. |
+| [TabsMiniBarLayoutMode](arkts-arkui-tabs-comp-tabsminibarlayoutmode-e.md) | Defines the bar layout mode for MiniBar and TabBar arrangement. |
+| [TabsMiniBarStyle](arkts-arkui-tabs-comp-tabsminibarstyle-e.md) | Enumerates the display styles of the MiniBar. |
 | [TabsNestedScrollMode](arkts-arkui-tabs-comp-tabsnestedscrollmode-e.md) | Enumerates the nested scrolling modes of the **Tabs** component and its parent container. |
 | [TabsSidebarDisplayStyle](arkts-arkui-tabs-comp-tabssidebardisplaystyle-e.md) | Enumerates the display styles of the tab side bar. |
 | [TabsSidebarStatus](arkts-arkui-tabs-comp-tabssidebarstatus-e.md) | Indicates the enumeration of the tabbar display status. This enumeration is used for [onSidebarStatusChange](arkts-arkui-tabs-comp-attribute.md#onsidebarstatuschange) callback to notify developers when the sidebar switches between the hidden, collapsed, and expanded states. This parameter is valid only when the tab bar is displayed as a sidebar. |

@@ -40,6 +40,30 @@ Controls **Tabs** to switch to a specified tab. Use this API when you need to im
 | --- | --- | --- | --- |
 | value | number | Yes | Index of the tab, starting from 0. Value range: [0, total number of tabs - 1]. If the value is out of range, it is processed as 0. |
 
+## changeMiniBarStyle
+
+```TypeScript
+changeMiniBarStyle(style: TabsMiniBarStyle): void
+```
+
+Set the display style of the MiniBar.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
+
+<!--Device-TabsController-changeMiniBarStyle(style: TabsMiniBarStyle): void--><!--Device-TabsController-changeMiniBarStyle(style: TabsMiniBarStyle): void-End-->
+
+**System capability:** SystemCapability.ArkUI.ArkUI.Full
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| style | [TabsMiniBarStyle](arkts-arkui-tabs-comp-tabsminibarstyle-e.md) | Yes | Display style of the MiniBar. |
+
 ## constructor
 
 ```TypeScript

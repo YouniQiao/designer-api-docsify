@@ -44,8 +44,8 @@ typedef struct OH_Cursor {...} OH_Cursor
 | [int (\*getBlob)(OH_Cursor \*cursor, int32_t columnIndex, unsigned char \*value, int length)](#getblob) | 函数指针，以字节数组的形式获取当前行中指定列的值。 |
 | [int (\*isNull)(OH_Cursor \*cursor, int32_t columnIndex, bool \*isNull)](#isnull) | 函数指针，检查当前行中指定列的值是否为null。 |
 | [int (\*destroy)(OH_Cursor \*cursor)](#destroy) | 函数指针，关闭结果集。 |
-| [int (\*getAsset)(OH_Cursor \*cursor, int32_t columnIndex, Data_Asset \*value)](#getasset) | 函数指针，以资产的形式获取当前行中指定列的值。 |
-| [int (\*getAssets)(OH_Cursor \*cursor, int32_t columnIndex, Data_Asset \*\*value, uint32_t \*length)](#getassets) | 函数指针，以资产数组的形式获取当前行中指定列的值。 |
+| [int (\*getAsset)(OH_Cursor \*cursor, int32_t columnIndex, Data_Asset \*value)](#getasset) | 函数指针，以[Data_Asset](capi-rdb-data-asset.md)资产的形式获取当前行中指定列的值。 |
+| [int (\*getAssets)(OH_Cursor \*cursor, int32_t columnIndex, Data_Asset \*\*value, uint32_t \*length)](#getassets) | 函数指针，以[Data_Asset](capi-rdb-data-asset.md)资产数组的形式获取当前行中指定列的值。 |
 
 ## 成员函数说明
 
@@ -483,7 +483,7 @@ int (*getAsset)(OH_Cursor *cursor, int32_t columnIndex, Data_Asset *value)
 
 **描述：**
 
-函数指针，以资产的形式获取当前行中指定列的值。
+函数指针，以[Data_Asset](capi-rdb-data-asset.md)资产的形式获取当前行中指定列的值。
 
 <!--Device-int (*getAsset)(OH_Cursor *cursor, int32_t columnIndex, Data_Asset *value)--><!--Device-int (*getAsset)(OH_Cursor *cursor, int32_t columnIndex, Data_Asset *value)-End-->
 
@@ -516,7 +516,7 @@ int (*getAssets)(OH_Cursor *cursor, int32_t columnIndex, Data_Asset **value, uin
 
 **描述：**
 
-函数指针，以资产数组的形式获取当前行中指定列的值。
+函数指针，以[Data_Asset](capi-rdb-data-asset.md)资产数组的形式获取当前行中指定列的值。
 
 <!--Device-int (*getAssets)(OH_Cursor *cursor, int32_t columnIndex, Data_Asset **value, uint32_t *length)--><!--Device-int (*getAssets)(OH_Cursor *cursor, int32_t columnIndex, Data_Asset **value, uint32_t *length)-End-->
 

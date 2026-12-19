@@ -30,6 +30,7 @@ import { deviceSettings } from '@kit.MDMKit';
 | [getControlPanelTopToggleListForAccount](arkts-mdm-devicesettings-getcontrolpaneltoptogglelistforaccount-f.md#getcontrolpaneltoptogglelistforaccount-1) | 查询指定用户控制中心1×2区域开关项白名单。未配置或配置为空数组时返回空数组。 |
 | [getEnterpriseDisplayInfo](arkts-mdm-devicesettings-getenterprisedisplayinfo-f.md#getenterprisedisplayinfo-1) | 获取企业展示信息。 |
 | [getHiddenSettingsMenu](arkts-mdm-devicesettings-gethiddensettingsmenu-f.md#gethiddensettingsmenu-1) | 获取配置在当前用户下被隐藏的设置项列表。 |
+| [getSwitchStatus](arkts-mdm-devicesettings-getswitchstatus-f.md#getswitchstatus-1) | 查询开关状态。 |
 | [getValue](arkts-mdm-devicesettings-getvalue-f.md#getvalue-1) | 获取设备设置策略。 |
 | [getValueForAccount](arkts-mdm-devicesettings-getvalueforaccount-f.md#getvalueforaccount-1) | 获取指定用户的设备设置策略。该接口可以获取指定用户在设置应用中的某个参数，比如获取用户100的设备名称等。 |
 | [getValueForAccount](arkts-mdm-devicesettings-getvalueforaccount-f.md#getvalueforaccount-2) | 获取指定用户的设备设置策略。该接口可以获取指定用户在设置应用中的某个参数，比如获取用户100的设备名称等。 |

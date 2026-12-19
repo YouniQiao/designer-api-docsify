@@ -297,6 +297,7 @@
   - [getControlPanelTopToggleListForAccount](arkts-mdm-devicesettings-getcontrolpaneltoptogglelistforaccount-f.md)
   - [getEnterpriseDisplayInfo](arkts-mdm-devicesettings-getenterprisedisplayinfo-f.md)
   - [getHiddenSettingsMenu](arkts-mdm-devicesettings-gethiddensettingsmenu-f.md)
+  - [getSwitchStatus](arkts-mdm-devicesettings-getswitchstatus-f.md)
   - [getValue](arkts-mdm-devicesettings-getvalue-f.md)
   - [getValueForAccount](arkts-mdm-devicesettings-getvalueforaccount-f.md)
   - [removeHiddenSettingsMenu](arkts-mdm-devicesettings-removehiddensettingsmenu-f.md)

@@ -54,7 +54,7 @@ OH_Data_VBuckets *OH_VBuckets_Create(void)
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_Data_VBuckets \*](capi-rdb-oh-data-vbuckets.md) | 执行成功时返回指向[OH_Data_VBuckets](capi-rdb-oh-data-vbuckets.md)实例的指针。否则返回nullptr。<br>使用完成后，必须通过[OH_VBuckets_Destroy()](capi-oh-data-values-buckets-h.md#oh_vbuckets_destroy)接口释放内存。 |
+| [OH_Data_VBuckets \*](capi-rdb-oh-data-vbuckets.md) | 执行成功时返回指向OH_Data_VBuckets实例的指针。否则返回nullptr。<br>使用完成后，必须通过OH_VBuckets_Destroy接口释放内存。 |
 
 **参考：**
 
@@ -81,13 +81,13 @@ int OH_VBuckets_Destroy(OH_Data_VBuckets *buckets)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Data_VBuckets](capi-rdb-oh-data-vbuckets.md) \*buckets | 表示指向[OH_Data_VBuckets](capi-rdb-oh-data-vbuckets.md)实例的指针。 |
+| [OH_Data_VBuckets](capi-rdb-oh-data-vbuckets.md) \*buckets | 表示指向OH_Data_VBuckets实例的指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。 |
+| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。 |
 
 ### OH_VBuckets_PutRow()
 
@@ -109,14 +109,14 @@ int OH_VBuckets_PutRow(OH_Data_VBuckets *buckets, const OH_VBucket *row)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Data_VBuckets](capi-rdb-oh-data-vbuckets.md) \*buckets | 表示指向[OH_Data_VBuckets](capi-rdb-oh-data-vbuckets.md)实例的指针。 |
-| [const OH_VBucket](capi-rdb-oh-vbucket.md) \*row | 表示指向[OH_VBucket](capi-rdb-oh-vbucket.md)实例的指针。 |
+| [OH_Data_VBuckets](capi-rdb-oh-data-vbuckets.md) \*buckets | 表示指向OH_Data_VBuckets实例的指针。 |
+| [const OH_VBucket](capi-rdb-oh-vbucket.md) \*row | 表示指向OH_VBucket实例的指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。 |
+| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。 |
 
 ### OH_VBuckets_PutRows()
 
@@ -138,14 +138,14 @@ int OH_VBuckets_PutRows(OH_Data_VBuckets *buckets, const OH_Data_VBuckets *rows)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Data_VBuckets](capi-rdb-oh-data-vbuckets.md) \*buckets | 表示指向[OH_Data_VBuckets](capi-rdb-oh-data-vbuckets.md)实例的指针。 |
-| [const OH_Data_VBuckets](capi-rdb-oh-data-vbuckets.md) \*rows | 表示指向[OH_Data_VBuckets](capi-rdb-oh-data-vbuckets.md)实例的指针。 |
+| [OH_Data_VBuckets](capi-rdb-oh-data-vbuckets.md) \*buckets | 表示指向OH_Data_VBuckets实例的指针。 |
+| [const OH_Data_VBuckets](capi-rdb-oh-data-vbuckets.md) \*rows | 表示指向OH_Data_VBuckets实例的指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。 |
+| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。 |
 
 ### OH_VBuckets_RowCount()
 
@@ -167,13 +167,13 @@ int OH_VBuckets_RowCount(OH_Data_VBuckets *buckets, size_t *count)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Data_VBuckets](capi-rdb-oh-data-vbuckets.md) \*buckets | 表示指向[OH_Data_VBuckets](capi-rdb-oh-data-vbuckets.md)实例的指针。 |
-| size_t \*count | 一个输出参数，表示[OH_Data_VBuckets](capi-rdb-oh-data-vbuckets.md)中[OH_VBucket](capi-rdb-oh-vbucket.md)的个数。 |
+| [OH_Data_VBuckets](capi-rdb-oh-data-vbuckets.md) \*buckets | 表示指向OH_Data_VBuckets实例的指针。 |
+| size_t \*count | 一个输出参数，表示OH_Data_VBuckets中OH_VBucket的个数。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。 |
+| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。 |
 
 

@@ -354,6 +354,42 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 <!--DelEnd-->
 
+## clearRebuildInfo
+
+```TypeScript
+clearRebuildInfo(): Promise<void>
+```
+
+Clears the persisted completion information after the application acknowledges recovery. When no rebuild is active and no completion information exists, the call succeeds.
+
+**Since:** 26.1.0
+
+**Required permissions:** [ohos.permission.ACCESS_MEDIALIB_THUMB_DB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_medialib_thumb_db)
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-PhotoAccessHelper-clearRebuildInfo(): Promise<void>--><!--Device-PhotoAccessHelper-clearRebuildInfo(): Promise<void>-End-->
+
+**System capability:** SystemCapability.FileManagement.PhotoAccessHelper.Core
+
+**System API:** This is a system API.
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| Promise&lt;void&gt; | Promise that returns no value. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
+| [23800151](../errorcode-medialibrary.md#23800151-failed-to-verify-scene-parameters) | The scenario parameter verification fails. |
+| 23800304 | A rebuild is in progress. |
+| 23800310 | Failed to clear the completion information. |
+
 ## cloneAssetsByPath
 
 ```TypeScript
@@ -2641,6 +2677,41 @@ async function getPreferredCompatibleMode(
 
 <!--DelEnd-->
 
+## getRebuildInfo
+
+```TypeScript
+getRebuildInfo(): Promise<RebuildProgressInfo>
+```
+
+Obtains active rebuild progress or the last unacknowledged completion information. The FAILED state is delivered only through rebuild progress events.
+
+**Since:** 26.1.0
+
+**Required permissions:** [ohos.permission.ACCESS_MEDIALIB_THUMB_DB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_medialib_thumb_db)
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-PhotoAccessHelper-getRebuildInfo(): Promise<RebuildProgressInfo>--><!--Device-PhotoAccessHelper-getRebuildInfo(): Promise<RebuildProgressInfo>-End-->
+
+**System capability:** SystemCapability.FileManagement.PhotoAccessHelper.Core
+
+**System API:** This is a system API.
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| Promise&lt;[RebuildProgressInfo](arkts-medialibrary-photoaccesshelper-rebuildprogressinfo-i-sys.md)&gt; | Promise used to return progress, an unacknowledged result, or IDLE. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
+| [23800151](../errorcode-medialibrary.md#23800151-failed-to-verify-scene-parameters) | The scenario parameter verification fails. |
+| 23800310 | Failed to read the rebuild state. |
+
 ## getShareAlbums
 
 ```TypeScript
@@ -3766,6 +3837,41 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper, cont
 
 <!--DelEnd-->
 
+## offRebuildProgress
+
+```TypeScript
+offRebuildProgress(callback?: Callback<RebuildProgressInfo>): void
+```
+
+Unsubscribes from media database rebuild progress events.
+
+**Since:** 26.1.0
+
+**Required permissions:** [ohos.permission.ACCESS_MEDIALIB_THUMB_DB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_medialib_thumb_db)
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-PhotoAccessHelper-offRebuildProgress(callback?: Callback<RebuildProgressInfo>): void--><!--Device-PhotoAccessHelper-offRebuildProgress(callback?: Callback<RebuildProgressInfo>): void-End-->
+
+**System capability:** SystemCapability.FileManagement.PhotoAccessHelper.Core
+
+**System API:** This is a system API.
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[RebuildProgressInfo](arkts-medialibrary-photoaccesshelper-rebuildprogressinfo-i-sys.md)&gt; | No | Callback to remove. Omit to remove all listeners. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
+| [23800151](../errorcode-medialibrary.md#23800151-failed-to-verify-scene-parameters) | The scenario parameter verification fails. |
+| 23800310 | Failed to read the rebuild state or unregister the callback. |
+
 ## offShareAlbumChange
 
 ```TypeScript
@@ -4236,6 +4342,41 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper, cont
 
 <!--DelEnd-->
 
+## onRebuildProgress
+
+```TypeScript
+onRebuildProgress(callback: Callback<RebuildProgressInfo>): void
+```
+
+Subscribes to media database rebuild progress and terminal events.
+
+**Since:** 26.1.0
+
+**Required permissions:** [ohos.permission.ACCESS_MEDIALIB_THUMB_DB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_medialib_thumb_db)
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-PhotoAccessHelper-onRebuildProgress(callback: Callback<RebuildProgressInfo>): void--><!--Device-PhotoAccessHelper-onRebuildProgress(callback: Callback<RebuildProgressInfo>): void-End-->
+
+**System capability:** SystemCapability.FileManagement.PhotoAccessHelper.Core
+
+**System API:** This is a system API.
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[RebuildProgressInfo](arkts-medialibrary-photoaccesshelper-rebuildprogressinfo-i-sys.md)&gt; | Yes | Callback invoked when rebuild progress is reported. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
+| [23800151](../errorcode-medialibrary.md#23800151-failed-to-verify-scene-parameters) | The scenario parameter verification fails. |
+| 23800310 | Failed to read the rebuild state. |
+
 ## onShareAlbumChange
 
 ```TypeScript
@@ -4366,6 +4507,93 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 ```
 
 <!--DelEnd-->
+
+## queryExt
+
+```TypeScript
+queryExt(sql: string): Promise<ResultSet>
+```
+
+Queries data in the database using the specified SQL statement with explicit database corruption and busy error reporting. This API does not support write operations or multi-level queries.
+
+**Since:** 26.1.0
+
+**Required permissions:** [ohos.permission.ACCESS_MEDIALIB_THUMB_DB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_medialib_thumb_db)
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-PhotoAccessHelper-queryExt(sql: string): Promise<ResultSet>--><!--Device-PhotoAccessHelper-queryExt(sql: string): Promise<ResultSet>-End-->
+
+**System capability:** SystemCapability.FileManagement.PhotoAccessHelper.Core
+
+**System API:** This is a system API.
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| sql | string | Yes | SQL statement to execute. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| Promise&lt;[ResultSet](arkts-medialibrary-photoaccesshelper-resultset-c-sys.md)&gt; | Promise used to return the query result as a **ResultSet** object. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
+| [23800151](../errorcode-medialibrary.md#23800151-failed-to-verify-scene-parameters) | The scenario parameter verification fails. <br>Possible causes: The SQL statement is abnormal. |
+| [23800301](../errorcode-medialibrary.md#23800301-system-internal-error) | Internal system error. You are advised to retry and check the logs. |
+| 23800303 | Query failed because the primary database is corrupted and requires rebuilding. |
+| 23800304 | Media library is busy because database restore or rebuild is in progress. |
+
+## rebuild
+
+```TypeScript
+rebuild(options?: RebuildOptions): Promise<void>
+```
+
+Requests a rebuild of a damaged media database from local recovery sources. The promise resolves when the service accepts the request. The rebuild continues asynchronously. Subscribe to rebuild progress events before calling to observe completion or failure. With a pending completion and no active task, the pending completion is cleared only after the new request is accepted; rejected requests preserve the pending completion until clearRebuildInfo is called.
+
+**Since:** 26.1.0
+
+**Required permissions:** [ohos.permission.ACCESS_MEDIALIB_THUMB_DB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_medialib_thumb_db)
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-PhotoAccessHelper-rebuild(options?: RebuildOptions): Promise<void>--><!--Device-PhotoAccessHelper-rebuild(options?: RebuildOptions): Promise<void>-End-->
+
+**System capability:** SystemCapability.FileManagement.PhotoAccessHelper.Core
+
+**System API:** This is a system API.
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| options | [RebuildOptions](arkts-medialibrary-photoaccesshelper-rebuildoptions-i-sys.md) | No | Reserved options. Defaults to an empty object. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| Promise&lt;void&gt; | Promise that returns no value. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
+| [23800151](../errorcode-medialibrary.md#23800151-failed-to-verify-scene-parameters) | The scenario parameter verification fails. |
+| 23800304 | A rebuild or restore is in progress, or the database is busy. |
+| 23800308 | The primary database core tables are healthy and do not require rebuilding. |
+| 23800309 | The primary database has already been restored from its backup. |
+| 23800310 | Failed to verify admission or initialize the rebuild state. |
 
 ## releaseDebugDatabase
 

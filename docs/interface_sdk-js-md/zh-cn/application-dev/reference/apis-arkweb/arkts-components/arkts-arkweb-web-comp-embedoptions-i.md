@@ -4,7 +4,7 @@
 declare interface EmbedOptions
 ```
 
-Web同层渲染的配置。用于配置Web同层渲染选项，包括支持固定大小和CSS显示属性。适用于需要优化同层元素渲染效果的场景，提升渲染的兼容性和灵活性。
+Web同层渲染的配置。用于配置Web同层渲染选项，包括支持固定大小和CSS显示等属性。适用于需要优化同层元素渲染效果的场景，提升渲染的兼容性和灵活性。
 
 **起始版本：** 16
 
@@ -25,6 +25,8 @@ supportCssDisplayChange?: boolean
 设置为true时，支持显示CSS属性，包括visibility、display和宽高。
 
 设置为false时，不支持显示CSS属性，仅支持同层标签相对于视口的可见性。
+
+默认值：false。
 
 **类型：** boolean
 
@@ -70,13 +72,13 @@ supportDefaultIntrinsicSize?: boolean
 supportTransformRotateAndSkew?: boolean
 ```
 
-同层渲染组件是否支持CSS transform中的rotate和skew属性（rotate用于围绕定点旋转元素，skew用于倾斜元素）。
+设置同层渲染组件是否支持CSS transform中的rotate和skew属性（rotate用于围绕定点旋转元素，skew用于倾斜元素）。
 
 该属性仅在enableNativeEmbedMode开关打开时生效，不支持动态修改。
 
-设置为**true**时，同层渲染组件可以正确处理CSS变换旋转/倾斜。
+设置为true时，同层渲染组件可以正确处理CSS变换旋转/倾斜。
 
-设置为**false**或未设置时，保留原始行为。
+设置为false或未设置时，保留原始行为。
 
 **类型：** boolean
 

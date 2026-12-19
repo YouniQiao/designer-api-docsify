@@ -160,6 +160,9 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 | [PhotoCreationSource](arkts-medialibrary-photoaccesshelper-photocreationsource-i-sys.md) | 代替应用创建资产传入的应用信息。 |
 | [PhotoProxy](arkts-medialibrary-photoaccesshelper-photoproxy-i-sys.md) | 照片代理，相机应用通过该对象写入图片数据。 |
 | [Progress](arkts-medialibrary-photoaccesshelper-progress-i-sys.md) | 复制操作的进度信息。 |
+| [RebuildInfo](arkts-medialibrary-photoaccesshelper-rebuildinfo-i-sys.md) | 媒体库数据库重建成功完成时上报的恢复统计。 |
+| [RebuildOptions](arkts-medialibrary-photoaccesshelper-rebuildoptions-i-sys.md) | 预留的媒体库重建选项。可传入空对象或省略参数。 |
+| [RebuildProgressInfo](arkts-medialibrary-photoaccesshelper-rebuildprogressinfo-i-sys.md) | 媒体库数据库重建进度信息。 |
 | [RequestOptions](arkts-medialibrary-photoaccesshelper-requestoptions-i-sys.md) | 请求策略。 |
 | [RequestPhotoOptions](arkts-medialibrary-photoaccesshelper-requestphotooptions-i-sys.md) | 获取图片或视频缩略图的选项。 |
 | [ResultInfo](arkts-medialibrary-photoaccesshelper-resultinfo-i-sys.md) | 复制操作的结果信息。 |
@@ -276,6 +279,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 | [PhotoRiskStatus](arkts-medialibrary-photoaccesshelper-photoriskstatus-e-sys.md) | 枚举，用于标识图片是否存在风险的类型。 |
 | [PhotoSubtype](arkts-medialibrary-photoaccesshelper-photosubtype-e-sys.md) | PhotoSubtype是不同[PhotoAsset](arkts-medialibrary-photoaccesshelper-photoasset-i.md)类型的枚举。 |
 | [RankingMethod](arkts-medialibrary-photoaccesshelper-rankingmethod-e-sys.md) | 随机类型 |
+| [RebuildState](arkts-medialibrary-photoaccesshelper-rebuildstate-e-sys.md) | 媒体库数据库重建状态枚举。 |
 | [RecommendationType](arkts-medialibrary-photoaccesshelper-recommendationtype-e-sys.md) | 枚举，推荐的图片类型。 |
 | [RequestPhotoType](arkts-medialibrary-photoaccesshelper-requestphototype-e-sys.md) | 枚举，获取图片或视频缩略图的操作类型。 |
 | [ResourceType](arkts-medialibrary-photoaccesshelper-resourcetype-e-sys.md) | 枚举，写入资源的类型。 |

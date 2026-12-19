@@ -1107,7 +1107,7 @@ getTrackSelectionFilter(): Promise<TrackSelectionFilter>
 
 获取播放器当前配置的轨道选择过滤器。使用Promise异步回调。
 
-**起始版本：** 26.0.0
+**起始版本：** 26.0.1
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -4131,6 +4131,28 @@ let playStrategy : media.PlaybackStrategy = {
 player.setPlaybackStrategy(playStrategy);
 ```
 
+## setRetrieveKey
+
+```TypeScript
+setRetrieveKey(key: string): void
+```
+
+设置MediaSource在检索时的匹配字符串。MediaSource对应的资源缓存到本地后，再次播放该资源时，内容分发网络（Content Delivery Network）提供的媒体资源URL可能发生变化，导致匹配失败。可通过设置匹配字符串来解决此问题。
+
+**起始版本：** 26.0.1
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-AVPlayer-setRetrieveKey(key: string): void--><!--Device-AVPlayer-setRetrieveKey(key: string): void-End-->
+
+**系统能力：** SystemCapability.Multimedia.Media.Core
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| key | string | 是 | 为MediaSource设置的用于在本地缓存中匹配的键值。 |
+
 ## setSpeed
 
 ```TypeScript
@@ -4229,7 +4251,7 @@ setTrackSelectionFilter(filter : TrackSelectionFilter): Promise<void>
 
 为播放器设置轨道选择过滤器，播放器将使用该过滤器来选择可用的轨道用于播放。使用Promise异步回调。
 
-**起始版本：** 26.0.0
+**起始版本：** 26.0.1
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

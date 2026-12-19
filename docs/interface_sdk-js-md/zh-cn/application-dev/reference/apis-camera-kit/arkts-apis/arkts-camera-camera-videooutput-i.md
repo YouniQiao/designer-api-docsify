@@ -585,7 +585,7 @@ setAutoVideoFrameRateEnabled(enabled: boolean): void
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-**原子化服务API：** 从API版本26.1.0 dynamic开始，该接口支持在原子化服务中使用。
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
 
 <!--Device-VideoOutput-setAutoVideoFrameRateEnabled(enabled: boolean): void--><!--Device-VideoOutput-setAutoVideoFrameRateEnabled(enabled: boolean): void-End-->
 

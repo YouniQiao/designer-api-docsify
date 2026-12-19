@@ -18,5 +18,5 @@ AI会话操作结果回调函数类型。用于报告会话创建或执行的结
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| state | [AISessionResultType](arkts-arkweb-web-comp-aisessionresulttype-e.md) | 是 | The current result state. |
-| content | string | 是 | The detailed result or response content. |
+| state | [AISessionResultType](arkts-arkweb-web-comp-aisessionresulttype-e.md) | 是 | AI会话创建或执行的状态结果。 |
+| content | string | 是 | AI会话的响应内容，文本或JSON格式，包含AI模型生成的回复内容。 |

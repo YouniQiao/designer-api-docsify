@@ -18,9 +18,9 @@ AI会话创建回调函数类型。允许自定义模型初始化和结果处理
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| id | string | 是 | The session task ID. |
-| params | string | 是 | Contextual data passed during creation. |
-| result | [OnAISessionCallback](arkts-arkweb-web-comp-onaisessioncallback-t.md) | 是 | Callback function to notify the system of the creation result. |
+| id | string | 是 | 会话任务ID。 |
+| params | string | 是 | 会话创建时传递的上下文数据，JSON字符串格式。 |
+| result | [OnAISessionCallback](arkts-arkweb-web-comp-onaisessioncallback-t.md) | 是 | 用于通知系统会话创建结果的回调函数。 |
 
 **返回值：**
 

@@ -178,6 +178,12 @@
   <!--Del-->
   - [Progress(system api)](arkts-medialibrary-photoaccesshelper-progress-i-sys.md)<!--DelEnd-->
   - [QuickImageDataHandler](arkts-medialibrary-photoaccesshelper-quickimagedatahandler-i.md)
+  <!--Del-->
+  - [RebuildInfo(system api)](arkts-medialibrary-photoaccesshelper-rebuildinfo-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [RebuildOptions(system api)](arkts-medialibrary-photoaccesshelper-rebuildoptions-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [RebuildProgressInfo(system api)](arkts-medialibrary-photoaccesshelper-rebuildprogressinfo-i-sys.md)<!--DelEnd-->
   - [RequestOptions](arkts-medialibrary-photoaccesshelper-requestoptions-i.md)
   <!--Del-->
   - [RequestOptions(system api)](arkts-medialibrary-photoaccesshelper-requestoptions-i-sys.md)<!--DelEnd-->
@@ -322,6 +328,8 @@
   - [PreferredCompatibleMode](arkts-medialibrary-photoaccesshelper-preferredcompatiblemode-e.md)
   <!--Del-->
   - [RankingMethod(system api)](arkts-medialibrary-photoaccesshelper-rankingmethod-e-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [RebuildState(system api)](arkts-medialibrary-photoaccesshelper-rebuildstate-e-sys.md)<!--DelEnd-->
   - [RecommendationType](arkts-medialibrary-photoaccesshelper-recommendationtype-e.md)
   <!--Del-->
   - [RecommendationType(system api)](arkts-medialibrary-photoaccesshelper-recommendationtype-e-sys.md)<!--DelEnd-->

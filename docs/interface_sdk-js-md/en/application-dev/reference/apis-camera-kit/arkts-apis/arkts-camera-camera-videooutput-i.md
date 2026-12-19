@@ -585,7 +585,7 @@ Enables or disables the dynamic video frame rate. After this function is enabled
 
 **Model restriction:** This API can be used only in the stage model.
 
-**Atomic service API:** This API can be used in atomic services since API version 26.1.0 dynamic.
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
 
 <!--Device-VideoOutput-setAutoVideoFrameRateEnabled(enabled: boolean): void--><!--Device-VideoOutput-setAutoVideoFrameRateEnabled(enabled: boolean): void-End-->
 

@@ -178,6 +178,12 @@
   <!--Del-->
   - [Progress（系统接口）](arkts-medialibrary-photoaccesshelper-progress-i-sys.md)<!--DelEnd-->
   - [QuickImageDataHandler](arkts-medialibrary-photoaccesshelper-quickimagedatahandler-i.md)
+  <!--Del-->
+  - [RebuildInfo（系统接口）](arkts-medialibrary-photoaccesshelper-rebuildinfo-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [RebuildOptions（系统接口）](arkts-medialibrary-photoaccesshelper-rebuildoptions-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [RebuildProgressInfo（系统接口）](arkts-medialibrary-photoaccesshelper-rebuildprogressinfo-i-sys.md)<!--DelEnd-->
   - [RequestOptions](arkts-medialibrary-photoaccesshelper-requestoptions-i.md)
   <!--Del-->
   - [RequestOptions（系统接口）](arkts-medialibrary-photoaccesshelper-requestoptions-i-sys.md)<!--DelEnd-->
@@ -322,6 +328,8 @@
   - [PreferredCompatibleMode](arkts-medialibrary-photoaccesshelper-preferredcompatiblemode-e.md)
   <!--Del-->
   - [RankingMethod（系统接口）](arkts-medialibrary-photoaccesshelper-rankingmethod-e-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [RebuildState（系统接口）](arkts-medialibrary-photoaccesshelper-rebuildstate-e-sys.md)<!--DelEnd-->
   - [RecommendationType](arkts-medialibrary-photoaccesshelper-recommendationtype-e.md)
   <!--Del-->
   - [RecommendationType（系统接口）](arkts-medialibrary-photoaccesshelper-recommendationtype-e-sys.md)<!--DelEnd-->

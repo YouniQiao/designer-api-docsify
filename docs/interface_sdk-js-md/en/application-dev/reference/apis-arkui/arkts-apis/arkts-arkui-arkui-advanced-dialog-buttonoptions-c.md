@@ -107,8 +107,6 @@ Default value: **false**.
 
 **Type:** boolean
 
-**Default:** { false }
-
 **Since:** 18
 
 **Model restriction:** This API can be used only in the stage model.

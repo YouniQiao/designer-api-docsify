@@ -28,8 +28,8 @@
 | -- | -- |
 | [int OH_VBucket_PutAsset(OH_VBucket \*bucket, const char \*field, Data_Asset \*value)](#oh_vbucket_putasset) | 将[Data_Asset](capi-rdb-data-asset.md) 类型的对象放入给定列名的[OH_VBucket](capi-rdb-oh-vbucket.md)对象中。 |
 | [int OH_VBucket_PutAssets(OH_VBucket \*bucket, const char \*field, Data_Asset \*\*value, uint32_t count)](#oh_vbucket_putassets) | 将[Data_Asset](capi-rdb-data-asset.md) 类型的对象数组放入给定列名的[OH_VBucket](capi-rdb-oh-vbucket.md)对象中。 |
-| [int OH_VBucket_PutFloatVector(OH_VBucket \*bucket, const char \*field, const float \*vec, size_t len)](#oh_vbucket_putfloatvector) | 将float数组类型对象放入给定列名的[OH_VBucket](capi-rdb-oh-vbucket.md)对象中。 |
-| [int OH_VBucket_PutUnlimitedInt(OH_VBucket \*bucket, const char \*field, int sign, const uint64_t \*trueForm, size_t len)](#oh_vbucket_putunlimitedint) | 将任意长度的整数类型对象放入给定列名的[OH_VBucket](capi-rdb-oh-vbucket.md)对象中。 |
+| [int OH_VBucket_PutFloatVector(OH_VBucket \*bucket, const char \*field, const float \*vec, size_t len)](#oh_vbucket_putfloatvector) | 将float数组类型对象放入给定列名的OH_VBucket对象中。 |
+| [int OH_VBucket_PutUnlimitedInt(OH_VBucket \*bucket, const char \*field, int sign, const uint64_t \*trueForm, size_t len)](#oh_vbucket_putunlimitedint) | 将任意长度的整数类型对象放入给定列名的OH_VBucket对象中。 |
 
 ## 函数说明
 
@@ -55,13 +55,13 @@ int OH_VBucket_PutAsset(OH_VBucket *bucket, const char *field, Data_Asset *value
 | -- | -- |
 | [OH_VBucket](capi-rdb-oh-vbucket.md) \*bucket | 表示指向[OH_VBucket](capi-rdb-oh-vbucket.md)实例的指针。 |
 | const char \*field | 数据库表中的列名，不能为空。 |
-| [Data_Asset](capi-rdb-data-asset.md) \*value | 数据库表中指定列名对应的值。 |
+| [Data_Asset](capi-rdb-data-asset.md) \*value | 数据库表中指定列名对应的[Data_Asset](capi-rdb-data-asset.md)值。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回操作是否成功，出错时返回对应的错误码。<br>RDB_OK 表示成功。<br>RDB_E_INVALID_ARGS 表示无效参数。详细信息请参阅[OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode)。 |
+| int | 返回操作是否成功，出错时返回对应的错误码。<br>[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示成功。<br>[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
 
 **参考：**
 
@@ -97,7 +97,7 @@ int OH_VBucket_PutAssets(OH_VBucket *bucket, const char *field, Data_Asset **val
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回操作是否成功，出错时返回对应的错误码。<br>RDB_OK 表示成功。<br>RDB_E_INVALID_ARGS 表示无效参数。详细信息请参阅[OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode)。 |
+| int | 返回操作是否成功，出错时返回对应的错误码。<br>[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示成功。<br>[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
 
 **参考：**
 
@@ -112,7 +112,7 @@ int OH_VBucket_PutFloatVector(OH_VBucket *bucket, const char *field, const float
 
 **描述：**
 
-将float数组类型对象放入给定列名的[OH_VBucket](capi-rdb-oh-vbucket.md)对象中。
+将float数组类型对象放入给定列名的OH_VBucket对象中。
 
 <!--Device-int OH_VBucket_PutFloatVector(OH_VBucket *bucket, const char *field, const float *vec, size_t len)--><!--Device-int OH_VBucket_PutFloatVector(OH_VBucket *bucket, const char *field, const float *vec, size_t len)-End-->
 
@@ -133,7 +133,7 @@ int OH_VBucket_PutFloatVector(OH_VBucket *bucket, const char *field, const float
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回操作是否成功，出错时返回对应的错误码。<br>RDB_OK 表示成功。<br>RDB_E_INVALID_ARGS 表示无效参数。详细信息请参阅[OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode)。 |
+| int | 返回操作是否成功，出错时返回对应的错误码。<br>[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示成功。<br>[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
 
 **参考：**
 
@@ -148,7 +148,7 @@ int OH_VBucket_PutUnlimitedInt(OH_VBucket *bucket, const char *field, int sign, 
 
 **描述：**
 
-将任意长度的整数类型对象放入给定列名的[OH_VBucket](capi-rdb-oh-vbucket.md)对象中。
+将任意长度的整数类型对象放入给定列名的OH_VBucket对象中。
 
 <!--Device-int OH_VBucket_PutUnlimitedInt(OH_VBucket *bucket, const char *field, int sign, const uint64_t *trueForm, size_t len)--><!--Device-int OH_VBucket_PutUnlimitedInt(OH_VBucket *bucket, const char *field, int sign, const uint64_t *trueForm, size_t len)-End-->
 
@@ -170,7 +170,7 @@ int OH_VBucket_PutUnlimitedInt(OH_VBucket *bucket, const char *field, int sign, 
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回操作是否成功，出错时返回对应的错误码。<br>RDB_OK 表示成功。<br>RDB_E_INVALID_ARGS 表示无效参数。详细信息请参阅[OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode)。 |
+| int | 返回操作是否成功，出错时返回对应的错误码。<br>[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示成功。<br>[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
 
 **参考：**
 

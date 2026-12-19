@@ -160,6 +160,9 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 | [PhotoCreationSource](arkts-medialibrary-photoaccesshelper-photocreationsource-i-sys.md) | Defines the application information provided to create assets on behalf of the application. |
 | [PhotoProxy](arkts-medialibrary-photoaccesshelper-photoproxy-i-sys.md) | Photo proxy object, which is used by the camera application to write image data. |
 | [Progress](arkts-medialibrary-photoaccesshelper-progress-i-sys.md) | progress info of batch operations. |
+| [RebuildInfo](arkts-medialibrary-photoaccesshelper-rebuildinfo-i-sys.md) | Recovery statistics reported when a media database rebuild completes successfully. |
+| [RebuildOptions](arkts-medialibrary-photoaccesshelper-rebuildoptions-i-sys.md) | Reserved options for rebuilding the media database. Pass an empty object or omit the argument. |
+| [RebuildProgressInfo](arkts-medialibrary-photoaccesshelper-rebuildprogressinfo-i-sys.md) | Progress information for a media database rebuild. |
 | [RequestOptions](arkts-medialibrary-photoaccesshelper-requestoptions-i-sys.md) | Represents request options. |
 | [RequestPhotoOptions](arkts-medialibrary-photoaccesshelper-requestphotooptions-i-sys.md) | Defines the options for obtaining the thumbnail of an image or video. |
 | [ResultInfo](arkts-medialibrary-photoaccesshelper-resultinfo-i-sys.md) | ResultInfo info of batch operations. |
@@ -276,6 +279,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 | [PhotoRiskStatus](arkts-medialibrary-photoaccesshelper-photoriskstatus-e-sys.md) | Enumerates the risk types of images. |
 | [PhotoSubtype](arkts-medialibrary-photoaccesshelper-photosubtype-e-sys.md) | Enumerates the [PhotoAsset](arkts-medialibrary-photoaccesshelper-photoasset-i.md) types. |
 | [RankingMethod](arkts-medialibrary-photoaccesshelper-rankingmethod-e-sys.md) | Enumerates related entity Ranking Method |
+| [RebuildState](arkts-medialibrary-photoaccesshelper-rebuildstate-e-sys.md) | Enumerates the states of a media database rebuild. |
 | [RecommendationType](arkts-medialibrary-photoaccesshelper-recommendationtype-e-sys.md) | Enumerates the types of recommended images. |
 | [RequestPhotoType](arkts-medialibrary-photoaccesshelper-requestphototype-e-sys.md) | Enumerates the types of the operation for obtaining image or video thumbnails. |
 | [ResourceType](arkts-medialibrary-photoaccesshelper-resourcetype-e-sys.md) | Enumerates the types of the resources to write. |

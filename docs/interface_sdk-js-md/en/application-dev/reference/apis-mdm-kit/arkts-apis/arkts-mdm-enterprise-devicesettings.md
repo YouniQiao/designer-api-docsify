@@ -31,6 +31,7 @@ import { deviceSettings } from '@kit.MDMKit';
 | [getControlPanelTopToggleListForAccount](arkts-mdm-devicesettings-getcontrolpaneltoptogglelistforaccount-f.md#getcontrolpaneltoptogglelistforaccount-1) | Queries the control panel top toggle list (1*2 area) whitelist for a specified account. If no whitelist is configured or the configured whitelist is an empty array, an empty array is returned. |
 | [getEnterpriseDisplayInfo](arkts-mdm-devicesettings-getenterprisedisplayinfo-f.md#getenterprisedisplayinfo-1) | Obtains enterprise display information. |
 | [getHiddenSettingsMenu](arkts-mdm-devicesettings-gethiddensettingsmenu-f.md#gethiddensettingsmenu-1) | Obtains the hidden setting item list of the current user. |
+| [getSwitchStatus](arkts-mdm-devicesettings-getswitchstatus-f.md#getswitchstatus-1) | Gets the status of a switch. |
 | [getValue](arkts-mdm-devicesettings-getvalue-f.md#getvalue-1) | Obtains a device setting policy. |
 | [getValueForAccount](arkts-mdm-devicesettings-getvalueforaccount-f.md#getvalueforaccount-1) | Obtains the device policy of a specified user. This API allows you to obtain a specific parameter of a given user, such as obtaining the device name of user 100. |
 | [getValueForAccount](arkts-mdm-devicesettings-getvalueforaccount-f.md#getvalueforaccount-2) | Obtains the device policy of a specified user without passing in the administrator **Want**. |

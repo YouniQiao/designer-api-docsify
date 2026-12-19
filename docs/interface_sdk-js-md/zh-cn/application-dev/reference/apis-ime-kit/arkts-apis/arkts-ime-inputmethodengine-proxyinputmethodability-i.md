@@ -178,7 +178,7 @@ onKeyboardShow(callback: Callback<void>): void
 onUnregister(callback: Callback<void>): void
 ```
 
-订阅“unregister”事件。当框架被动地取消注册代理输入法（例如，当超过注册限制时）。收到此回调后，如果应用当前处于焦点状态，需要继续使用代理输入法，它应该立即再次调用registerInAppProxyIme；如果没有聚焦，它应该在重新获得聚焦时重新注册。
+订阅“unregister”事件。当框架被动地取消注册代理输入法（例如，当超过注册限制时）。收到此回调后，如果应用当前处于焦点状态，需要继续使用代理输入法，它应该立即再次调用registerInAppProxyIme()；如果没有聚焦，它应该在重新获得聚焦时重新注册。
 
 **起始版本：** 26.1.0
 

@@ -385,6 +385,42 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 <!--DelEnd-->
 
+## clearRebuildInfo
+
+```TypeScript
+clearRebuildInfo(): Promise<void>
+```
+
+在应用确认恢复结果后，清除持久化的重建完成信息。无活动任务且无完成信息时，调用成功。
+
+**起始版本：** 26.1.0
+
+**需要权限：** [ohos.permission.ACCESS_MEDIALIB_THUMB_DB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_medialib_thumb_db)
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-PhotoAccessHelper-clearRebuildInfo(): Promise<void>--><!--Device-PhotoAccessHelper-clearRebuildInfo(): Promise<void>-End-->
+
+**系统能力：** SystemCapability.FileManagement.PhotoAccessHelper.Core
+
+**系统接口：** 此接口为系统接口。
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-api权限校验失败) | 权限校验失败。应用缺少调用所需的权限。 |
+| [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | 权限校验失败。非系统应用调用系统API。 |
+| [23800151](../errorcode-medialibrary.md#23800151-场景参数校验不通过) | 场景参数校验失败。 |
+| 23800304 | 重建任务正在进行。 |
+| 23800310 | 清除重建完成信息失败。 |
+
 ## cloneAssetsByPath
 
 ```TypeScript
@@ -2724,6 +2760,41 @@ async function getPreferredCompatibleMode(
 
 <!--DelEnd-->
 
+## getRebuildInfo
+
+```TypeScript
+getRebuildInfo(): Promise<RebuildProgressInfo>
+```
+
+获取活动任务的进度或尚未确认的完成信息。FAILED状态仅通过重建进度事件上报。
+
+**起始版本：** 26.1.0
+
+**需要权限：** [ohos.permission.ACCESS_MEDIALIB_THUMB_DB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_medialib_thumb_db)
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-PhotoAccessHelper-getRebuildInfo(): Promise<RebuildProgressInfo>--><!--Device-PhotoAccessHelper-getRebuildInfo(): Promise<RebuildProgressInfo>-End-->
+
+**系统能力：** SystemCapability.FileManagement.PhotoAccessHelper.Core
+
+**系统接口：** 此接口为系统接口。
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| Promise&lt;[RebuildProgressInfo](arkts-medialibrary-photoaccesshelper-rebuildprogressinfo-i-sys.md)&gt; | Promise对象，返回当前进度、尚未确认的完成信息或IDLE。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-api权限校验失败) | 权限校验失败。应用缺少调用所需的权限。 |
+| [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | 权限校验失败。非系统应用调用系统API。 |
+| [23800151](../errorcode-medialibrary.md#23800151-场景参数校验不通过) | 场景参数校验失败。 |
+| 23800310 | 读取重建状态失败。 |
+
 ## getShareAlbums
 
 ```TypeScript
@@ -3879,6 +3950,41 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper, cont
 
 <!--DelEnd-->
 
+## offRebuildProgress
+
+```TypeScript
+offRebuildProgress(callback?: Callback<RebuildProgressInfo>): void
+```
+
+取消订阅媒体库数据库重建进度事件。
+
+**起始版本：** 26.1.0
+
+**需要权限：** [ohos.permission.ACCESS_MEDIALIB_THUMB_DB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_medialib_thumb_db)
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-PhotoAccessHelper-offRebuildProgress(callback?: Callback<RebuildProgressInfo>): void--><!--Device-PhotoAccessHelper-offRebuildProgress(callback?: Callback<RebuildProgressInfo>): void-End-->
+
+**系统能力：** SystemCapability.FileManagement.PhotoAccessHelper.Core
+
+**系统接口：** 此接口为系统接口。
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[RebuildProgressInfo](arkts-medialibrary-photoaccesshelper-rebuildprogressinfo-i-sys.md)&gt; | 否 | 待取消的回调；省略时取消当前进程全部监听。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-api权限校验失败) | 权限校验失败。应用缺少调用所需的权限。 |
+| [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | 权限校验失败。非系统应用调用系统API。 |
+| [23800151](../errorcode-medialibrary.md#23800151-场景参数校验不通过) | 场景参数校验失败。 |
+| 23800310 | 读取重建状态或取消订阅失败。 |
+
 ## offShareAlbumChange
 
 ```TypeScript
@@ -4337,6 +4443,41 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper, cont
 
 <!--DelEnd-->
 
+## onRebuildProgress
+
+```TypeScript
+onRebuildProgress(callback: Callback<RebuildProgressInfo>): void
+```
+
+订阅媒体库数据库重建进度和终态事件。
+
+**起始版本：** 26.1.0
+
+**需要权限：** [ohos.permission.ACCESS_MEDIALIB_THUMB_DB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_medialib_thumb_db)
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-PhotoAccessHelper-onRebuildProgress(callback: Callback<RebuildProgressInfo>): void--><!--Device-PhotoAccessHelper-onRebuildProgress(callback: Callback<RebuildProgressInfo>): void-End-->
+
+**系统能力：** SystemCapability.FileManagement.PhotoAccessHelper.Core
+
+**系统接口：** 此接口为系统接口。
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[RebuildProgressInfo](arkts-medialibrary-photoaccesshelper-rebuildprogressinfo-i-sys.md)&gt; | 是 | 重建进度上报回调。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-api权限校验失败) | 权限校验失败。应用缺少调用所需的权限。 |
+| [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | 权限校验失败。非系统应用调用系统API。 |
+| [23800151](../errorcode-medialibrary.md#23800151-场景参数校验不通过) | 场景参数校验失败。 |
+| 23800310 | 读取重建状态失败。 |
+
 ## onShareAlbumChange
 
 ```TypeScript
@@ -4467,6 +4608,93 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 ```
 
 <!--DelEnd-->
+
+## queryExt
+
+```TypeScript
+queryExt(sql: string): Promise<ResultSet>
+```
+
+使用指定SQL语句查询数据库，并精确区分上报主库损坏与恢复/重建忙错误。不支持写操作和多级查询。
+
+**起始版本：** 26.1.0
+
+**需要权限：** [ohos.permission.ACCESS_MEDIALIB_THUMB_DB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_medialib_thumb_db)
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-PhotoAccessHelper-queryExt(sql: string): Promise<ResultSet>--><!--Device-PhotoAccessHelper-queryExt(sql: string): Promise<ResultSet>-End-->
+
+**系统能力：** SystemCapability.FileManagement.PhotoAccessHelper.Core
+
+**系统接口：** 此接口为系统接口。
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| sql | string | 是 | 待执行的SQL查询语句。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| Promise&lt;[ResultSet](arkts-medialibrary-photoaccesshelper-resultset-c-sys.md)&gt; | Promise对象，返回查询结果集**ResultSet**。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-api权限校验失败) | 权限校验失败。应用缺少调用所需的权限。 |
+| [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | 权限校验失败。非系统应用调用系统API。 |
+| [23800151](../errorcode-medialibrary.md#23800151-场景参数校验不通过) | 场景参数校验失败。<br>可能原因：SQL语句异常。 |
+| [23800301](../errorcode-medialibrary.md#23800301-系统内部错误) | 系统内部错误，建议重试并查看日志。 |
+| 23800303 | 查询失败，主数据库损坏，需要进行重建。 |
+| 23800304 | 媒体库忙，数据库正在恢复或重建中。 |
+
+## rebuild
+
+```TypeScript
+rebuild(options?: RebuildOptions): Promise<void>
+```
+
+请求基于本地恢复源重建损坏的媒体库数据库。Promise成功返回表示媒体库已受理请求，重建任务将在后台继续执行。建议调用前先订阅重建进度事件，以接收最终成功或失败结果。无活动任务但存在待确认结果时，仅在新一轮重建准入通过并受理后清除旧结果；被拒绝的请求会保留待确认结果，直至调用clearRebuildInfo清除。
+
+**起始版本：** 26.1.0
+
+**需要权限：** [ohos.permission.ACCESS_MEDIALIB_THUMB_DB](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionaccess_medialib_thumb_db)
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-PhotoAccessHelper-rebuild(options?: RebuildOptions): Promise<void>--><!--Device-PhotoAccessHelper-rebuild(options?: RebuildOptions): Promise<void>-End-->
+
+**系统能力：** SystemCapability.FileManagement.PhotoAccessHelper.Core
+
+**系统接口：** 此接口为系统接口。
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| options | [RebuildOptions](arkts-medialibrary-photoaccesshelper-rebuildoptions-i-sys.md) | 否 | 预留选项，默认值为空对象。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-api权限校验失败) | 权限校验失败。应用缺少调用所需的权限。 |
+| [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | 权限校验失败。非系统应用调用系统API。 |
+| [23800151](../errorcode-medialibrary.md#23800151-场景参数校验不通过) | 场景参数校验失败。 |
+| 23800304 | 重建或备库恢复正在进行，或数据库忙。 |
+| 23800308 | 主数据库核心表健康，无需重建。 |
+| 23800309 | 主数据库已通过备库恢复修复，无需重建。 |
+| 23800310 | 无法完成准入校验或初始化重建状态。 |
 
 ## releaseDebugDatabase
 

@@ -18,6 +18,6 @@ AI会话执行操作回调函数类型。用于自定义实现AI模型执行。
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| id | string | 是 | The session task ID. |
-| params | string | 是 | Contextual data passed during execution (in JSON string format). |
-| result | [OnAISessionCallback](arkts-arkweb-web-comp-onaisessioncallback-t.md) | 是 | Callback function to notify the system of the execution result. |
+| id | string | 是 | 会话任务ID。 |
+| params | string | 是 | 执行操作时传递的上下文数据，JSON字符串格式。 |
+| result | [OnAISessionCallback](arkts-arkweb-web-comp-onaisessioncallback-t.md) | 是 | 用于通知系统操作执行结果的回调函数。 |

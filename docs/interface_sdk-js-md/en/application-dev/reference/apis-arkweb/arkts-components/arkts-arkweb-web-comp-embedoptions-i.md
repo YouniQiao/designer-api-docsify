@@ -4,7 +4,7 @@
 declare interface EmbedOptions
 ```
 
-Configuration for Web same-layer rendering. Configures Web same-layer rendering options, including support for fixed size and CSS display properties. It is suitable for scenarios where same-layer element rendering optimization is required, improving rendering compatibility and flexibility.
+Configuration for Web same-layer rendering. Configures Web same-layer rendering options, including support for fixed size, CSS display, and other properties. It is suitable for scenarios where same-layer element rendering optimization is required, improving rendering compatibility and flexibility.
 
 **Since:** 16
 
@@ -25,6 +25,8 @@ By default, the visibility status of same-layer tags relative to the viewport is
 If this attribute is set to **true**, CSS attributes can be displayed, including visibility, display, width, and height.
 
 Otherwise, CSS attributes are not displayed, and only same-layer tags are visible relative to the viewport.
+
+Default value: **false**.
 
 **Type:** boolean
 
@@ -70,7 +72,7 @@ Unit: px.
 supportTransformRotateAndSkew?: boolean
 ```
 
-Whether the same-layer rendering component supports CSS transform rotate and skew. This attribute takes effect only when enableNativeEmbedMode is enabled and cannot be dynamically modified. When set to **true**, the same-layer rendering component correctly handles CSS transform rotate/skew. When set to **false** or not set, retains the original behavior.
+Whether the same-layer rendering component supports CSS transform rotate and skew (where rotate rotates an element around a fixed point, and skew tilts an element). This attribute takes effect only when enableNativeEmbedMode is enabled and cannot be dynamically modified. When set to **true**, the same-layer rendering component correctly handles CSS transform rotate/skew. When set to **false** or not set, retains the original behavior.
 
 **Type:** boolean
 

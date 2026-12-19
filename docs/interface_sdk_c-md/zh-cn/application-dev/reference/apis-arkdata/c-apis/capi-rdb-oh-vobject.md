@@ -31,11 +31,11 @@ typedef struct OH_VObject {...} OH_VObject
 
 | 名称 | 描述 |
 | -- | -- |
-| [int (\*putInt64)(OH_VObject \*valueObject, int64_t \*value, uint32_t count)](#putint64) | 将int64类型的单个参数或者数组转换为OH_VObject类型的值。 |
-| [int (\*putDouble)(OH_VObject \*valueObject, double \*value, uint32_t count)](#putdouble) | 将double类型的单个参数或者数组转换为OH_VObject类型的值。 |
-| [int (\*putText)(OH_VObject \*valueObject, const char \*value)](#puttext) | 将char *类型的字符数组转换为OH_VObject类型的值。 |
-| [int (\*putTexts)(OH_VObject \*valueObject, const char \*\*value, uint32_t count)](#puttexts) | 将char *类型的字符串数组转换为OH_VObject类型的值。 |
-| [int (\*destroy)(OH_VObject \*valueObject)](#destroy) | 销毁OH_VObject对象，并回收该对象占用的内存。 |
+| [int (\*putInt64)(OH_VObject \*valueObject, int64_t \*value, uint32_t count)](#putint64) | 将int64类型的单个参数或者数组转换为[OH_VObject](capi-rdb-oh-vobject.md)类型的值。 |
+| [int (\*putDouble)(OH_VObject \*valueObject, double \*value, uint32_t count)](#putdouble) | 将double类型的单个参数或者数组转换为[OH_VObject](capi-rdb-oh-vobject.md)类型的值。 |
+| [int (\*putText)(OH_VObject \*valueObject, const char \*value)](#puttext) | 将char *类型的字符数组转换为[OH_VObject](capi-rdb-oh-vobject.md)类型的值。 |
+| [int (\*putTexts)(OH_VObject \*valueObject, const char \*\*value, uint32_t count)](#puttexts) | 将char *类型的字符串数组转换为[OH_VObject](capi-rdb-oh-vobject.md)类型的值。 |
+| [int (\*destroy)(OH_VObject \*valueObject)](#destroy) | 销毁[OH_VObject](capi-rdb-oh-vobject.md)对象，并回收该对象占用的内存。 |
 
 ## 成员函数说明
 
@@ -47,7 +47,7 @@ int (*putInt64)(OH_VObject *valueObject, int64_t *value, uint32_t count)
 
 **描述：**
 
-将int64类型的单个参数或者数组转换为OH_VObject类型的值。
+将int64类型的单个参数或者数组转换为[OH_VObject](capi-rdb-oh-vobject.md)类型的值。
 
 <!--Device-int (*putInt64)(OH_VObject *valueObject, int64_t *value, uint32_t count)--><!--Device-int (*putInt64)(OH_VObject *valueObject, int64_t *value, uint32_t count)-End-->
 
@@ -80,7 +80,7 @@ int (*putDouble)(OH_VObject *valueObject, double *value, uint32_t count)
 
 **描述：**
 
-将double类型的单个参数或者数组转换为OH_VObject类型的值。
+将double类型的单个参数或者数组转换为[OH_VObject](capi-rdb-oh-vobject.md)类型的值。
 
 <!--Device-int (*putDouble)(OH_VObject *valueObject, double *value, uint32_t count)--><!--Device-int (*putDouble)(OH_VObject *valueObject, double *value, uint32_t count)-End-->
 
@@ -113,7 +113,7 @@ int (*putText)(OH_VObject *valueObject, const char *value)
 
 **描述：**
 
-将char *类型的字符数组转换为OH_VObject类型的值。
+将char *类型的字符数组转换为[OH_VObject](capi-rdb-oh-vobject.md)类型的值。
 
 <!--Device-int (*putText)(OH_VObject *valueObject, const char *value)--><!--Device-int (*putText)(OH_VObject *valueObject, const char *value)-End-->
 
@@ -145,7 +145,7 @@ int (*putTexts)(OH_VObject *valueObject, const char **value, uint32_t count)
 
 **描述：**
 
-将char *类型的字符串数组转换为OH_VObject类型的值。
+将char *类型的字符串数组转换为[OH_VObject](capi-rdb-oh-vobject.md)类型的值。
 
 <!--Device-int (*putTexts)(OH_VObject *valueObject, const char **value, uint32_t count)--><!--Device-int (*putTexts)(OH_VObject *valueObject, const char **value, uint32_t count)-End-->
 
@@ -178,7 +178,7 @@ int (*destroy)(OH_VObject *valueObject)
 
 **描述：**
 
-销毁OH_VObject对象，并回收该对象占用的内存。
+销毁[OH_VObject](capi-rdb-oh-vobject.md)对象，并回收该对象占用的内存。
 
 <!--Device-int (*destroy)(OH_VObject *valueObject)--><!--Device-int (*destroy)(OH_VObject *valueObject)-End-->
 

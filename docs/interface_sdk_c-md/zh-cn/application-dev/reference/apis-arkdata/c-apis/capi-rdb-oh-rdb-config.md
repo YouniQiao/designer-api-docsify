@@ -24,7 +24,7 @@ typedef struct OH_Rdb_Config {...} OH_Rdb_Config
 
 | 名称 | 描述 |
 | -- | -- |
-| int selfSize | 该结构体的大小。<br><!--Device-int selfSize--><!--Device-int selfSize-End--> |
+| int selfSize | 该[OH_Rdb_Config](capi-rdb-oh-rdb-config.md)结构体的大小。<br><!--Device-int selfSize--><!--Device-int selfSize-End--> |
 | const char \*dataBaseDir | 数据库文件路径，包含数据库名称在内的全路径长度不超过1024个字符。不能为空。<br><!--Device-const char *dataBaseDir--><!--Device-const char *dataBaseDir-End--> |
 | const char \*storeName | 数据库名称，不能为空且不能包含路径分隔符/。<br><!--Device-const char *storeName--><!--Device-const char *storeName-End--> |
 | const char \*bundleName | 应用包名，不能为空。<br><!--Device-const char *bundleName--><!--Device-const char *bundleName-End--> |

@@ -34,9 +34,9 @@
 
 | 名称 | 描述 |
 | -- | -- |
-| [OH_Rdb_CryptoParam \*OH_Rdb_CreateCryptoParam(void)](#oh_rdb_createcryptoparam) | 创建一个[OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md)实例对象。 |
-| [int OH_Rdb_DestroyCryptoParam(OH_Rdb_CryptoParam \*param)](#oh_rdb_destroycryptoparam) | 销毁一个[OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md)实例对象。 |
-| [int OH_Crypto_SetEncryptionKey(OH_Rdb_CryptoParam \*param, const uint8_t \*key, int32_t length)](#oh_crypto_setencryptionkey) | 设置[OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md)对象的密钥数据。 |
+| [OH_Rdb_CryptoParam \*OH_Rdb_CreateCryptoParam(void)](#oh_rdb_createcryptoparam) | 创建一个OH_Rdb_CryptoParam实例对象。 |
+| [int OH_Rdb_DestroyCryptoParam(OH_Rdb_CryptoParam \*param)](#oh_rdb_destroycryptoparam) | 销毁一个OH_Rdb_CryptoParam实例对象。 |
+| [int OH_Crypto_SetEncryptionKey(OH_Rdb_CryptoParam \*param, const uint8_t \*key, int32_t length)](#oh_crypto_setencryptionkey) | 设置OH_Rdb_CryptoParam对象的密钥数据。 |
 | [int OH_Crypto_SetIteration(OH_Rdb_CryptoParam \*param, int64_t iteration)](#oh_crypto_setiteration) | 设置打开加密数据库时使用的KDF算法迭代次数。 |
 | [int OH_Crypto_SetEncryptionAlgo(OH_Rdb_CryptoParam \*param, int32_t algo)](#oh_crypto_setencryptionalgo) | 设置打开加密数据库时使用的加密算法。 |
 | [int OH_Crypto_SetHmacAlgo(OH_Rdb_CryptoParam \*param, int32_t algo)](#oh_crypto_sethmacalgo) | 设置打开加密数据库时使用的HMAC算法。 |
@@ -122,7 +122,7 @@ OH_Rdb_CryptoParam *OH_Rdb_CreateCryptoParam(void)
 
 **描述：**
 
-创建一个[OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md)实例对象。
+创建一个OH_Rdb_CryptoParam实例对象。
 
 <!--Device-OH_Rdb_CryptoParam *OH_Rdb_CreateCryptoParam(void)--><!--Device-OH_Rdb_CryptoParam *OH_Rdb_CreateCryptoParam(void)-End-->
 
@@ -134,7 +134,7 @@ OH_Rdb_CryptoParam *OH_Rdb_CreateCryptoParam(void)
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_Rdb_CryptoParam \*](capi-rdb-oh-rdb-cryptoparam.md) | 成功时返回指向[OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md)实例的指针。<br>否则返回nullptr。使用完成后，必须通过[OH_Rdb_DestroyCryptoParam()](capi-oh-rdb-crypto-param-h.md#oh_rdb_destroycryptoparam)接口释放内存。 |
+| [OH_Rdb_CryptoParam \*](capi-rdb-oh-rdb-cryptoparam.md) | 成功时返回指向OH_Rdb_CryptoParam实例的指针。<br>否则返回nullptr。使用完成后，必须通过OH_Rdb_DestroyCryptoParam接口释放内存。 |
 
 **参考：**
 
@@ -149,7 +149,7 @@ int OH_Rdb_DestroyCryptoParam(OH_Rdb_CryptoParam *param)
 
 **描述：**
 
-销毁一个[OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md)实例对象。
+销毁一个OH_Rdb_CryptoParam实例对象。
 
 <!--Device-int OH_Rdb_DestroyCryptoParam(OH_Rdb_CryptoParam *param)--><!--Device-int OH_Rdb_DestroyCryptoParam(OH_Rdb_CryptoParam *param)-End-->
 
@@ -161,13 +161,13 @@ int OH_Rdb_DestroyCryptoParam(OH_Rdb_CryptoParam *param)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md) \*param | 表示指向[OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md)实例的指针。 |
+| [OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md) \*param | 表示指向OH_Rdb_CryptoParam实例的指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回操作是否成功，出错时返回对应的错误码。<br>RDB_OK 表示成功。<br>RDB_E_INVALID_ARGS 表示无效参数。详细信息请参阅[OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode)。 |
+| int | 返回操作是否成功，出错时返回对应的错误码。<br>[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示成功。<br>[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
 
 ### OH_Crypto_SetEncryptionKey()
 
@@ -177,7 +177,7 @@ int OH_Crypto_SetEncryptionKey(OH_Rdb_CryptoParam *param, const uint8_t *key, in
 
 **描述：**
 
-设置[OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md)对象的密钥数据。
+设置OH_Rdb_CryptoParam对象的密钥数据。
 
 <!--Device-int OH_Crypto_SetEncryptionKey(OH_Rdb_CryptoParam *param, const uint8_t *key, int32_t length)--><!--Device-int OH_Crypto_SetEncryptionKey(OH_Rdb_CryptoParam *param, const uint8_t *key, int32_t length)-End-->
 
@@ -189,7 +189,7 @@ int OH_Crypto_SetEncryptionKey(OH_Rdb_CryptoParam *param, const uint8_t *key, in
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md) \*param | 表示指向[OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md)实例的指针。 |
+| [OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md) \*param | 表示指向OH_Rdb_CryptoParam实例的指针。 |
 | const uint8_t \*key | 表示指向密钥数据的指针。 |
 | int32_t length | 表示密钥数组的大小。 |
 
@@ -197,7 +197,7 @@ int OH_Crypto_SetEncryptionKey(OH_Rdb_CryptoParam *param, const uint8_t *key, in
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回操作是否成功，出错时返回对应的错误码。<br>RDB_OK 表示成功。<br>RDB_E_INVALID_ARGS 表示无效参数。详细信息请参阅[OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode)。 |
+| int | 返回操作是否成功，出错时返回对应的错误码。<br>[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示成功。<br>[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
 
 ### OH_Crypto_SetIteration()
 
@@ -219,14 +219,14 @@ int OH_Crypto_SetIteration(OH_Rdb_CryptoParam *param, int64_t iteration)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md) \*param | 表示指向[OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md)实例的指针。 |
+| [OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md) \*param | 表示指向OH_Rdb_CryptoParam实例的指针。 |
 | int64_t iteration | 表示迭代次数。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回操作是否成功，出错时返回对应的错误码。<br>RDB_OK 表示成功。<br>RDB_E_INVALID_ARGS 表示无效参数。详细信息请参阅[OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode)。 |
+| int | 返回操作是否成功，出错时返回对应的错误码。<br>[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示成功。<br>[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
 
 ### OH_Crypto_SetEncryptionAlgo()
 
@@ -248,14 +248,14 @@ int OH_Crypto_SetEncryptionAlgo(OH_Rdb_CryptoParam *param, int32_t algo)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md) \*param | 表示指向[OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md)实例的指针。 |
+| [OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md) \*param | 表示指向OH_Rdb_CryptoParam实例的指针。 |
 | int32_t algo | 表示加密算法。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回操作是否成功，出错时返回对应的错误码。<br>RDB_OK 表示成功。<br>RDB_E_INVALID_ARGS 表示无效参数。详细信息请参阅[OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode)。 |
+| int | 返回操作是否成功，出错时返回对应的错误码。<br>[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示成功。<br>[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
 
 ### OH_Crypto_SetHmacAlgo()
 
@@ -277,14 +277,14 @@ int OH_Crypto_SetHmacAlgo(OH_Rdb_CryptoParam *param, int32_t algo)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md) \*param | 表示指向[OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md)实例的指针。 |
+| [OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md) \*param | 表示指向OH_Rdb_CryptoParam实例的指针。 |
 | int32_t algo | 表示HMAC算法。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回操作是否成功，出错时返回对应的错误码。<br>RDB_OK 表示成功。<br>RDB_E_INVALID_ARGS 表示无效参数。详细信息请参阅[OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode)。 |
+| int | 返回操作是否成功，出错时返回对应的错误码。<br>[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示成功。<br>[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
 
 ### OH_Crypto_SetKdfAlgo()
 
@@ -306,14 +306,14 @@ int OH_Crypto_SetKdfAlgo(OH_Rdb_CryptoParam *param, int32_t algo)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md) \*param | 表示指向[OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md)实例的指针。 |
+| [OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md) \*param | 表示指向OH_Rdb_CryptoParam实例的指针。 |
 | int32_t algo | 表示KDF算法。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回操作是否成功，出错时返回对应的错误码。<br>RDB_OK 表示成功。<br>RDB_E_INVALID_ARGS 表示无效参数。详细信息请参阅[OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode)。 |
+| int | 返回操作是否成功，出错时返回对应的错误码。<br>[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示成功。<br>[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
 
 ### OH_Crypto_SetCryptoPageSize()
 
@@ -335,13 +335,13 @@ int OH_Crypto_SetCryptoPageSize(OH_Rdb_CryptoParam *param, int64_t size)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md) \*param | 表示指向[OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md)实例的指针。 |
+| [OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md) \*param | 表示指向OH_Rdb_CryptoParam实例的指针。 |
 | int64_t size | 表示页大小，单位为字节，取值应为2的幂值，最小值为1024，最大值65536。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回操作是否成功，出错时返回对应的错误码。<br>RDB_OK 表示成功。<br>RDB_E_INVALID_ARGS 表示无效参数。详细信息请参阅[OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode)。 |
+| int | 返回操作是否成功，出错时返回对应的错误码。<br>[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示成功。<br>[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
 
 

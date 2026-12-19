@@ -26,8 +26,6 @@ Web组件是ArkWeb Kit提供的具有网页显示能力的UI组件，用于在�
 Web(value: WebOptions)
 ```
 
-Sets Value.
-
 > **说明：** 
 > 
 > - 不支持转场动画。
@@ -90,7 +88,7 @@ Sets Value.
 | [BlankScreenDetectionConfig](arkts-arkweb-web-comp-blankscreendetectionconfig-i.md) | 提供白屏检测的策略配置选项，包括检测时机、方法和阈值。适用于需要自定义白屏检测行为的场景，提升白屏监控的灵活性和准确性。 |
 | [BlankScreenDetectionEventInfo](arkts-arkweb-web-comp-blankscreendetectioneventinfo-i.md) | 提供检测到白屏时的事件信息，包括URL、原因和细节。适用于需要监控页面白屏问题的场景，提升白屏诊断的准确性和用户体验。 |
 | [CameraCaptureStateChangeInfo](arkts-arkweb-web-comp-cameracapturestatechangeinfo-i.md) | 提供摄像头触发回调时的状态变化信息，包括改变前的状态和新状态。适用于需要监控摄像头状态变化的场景，提升摄像头管理的可见性和用户体验。 |
-| [EmbedOptions](arkts-arkweb-web-comp-embedoptions-i.md) | Web同层渲染的配置。用于配置Web同层渲染选项，包括支持固定大小和CSS显示属性。适用于需要优化同层元素渲染效果的场景，提升渲染的兼容性和灵活性。 |
+| [EmbedOptions](arkts-arkweb-web-comp-embedoptions-i.md) | Web同层渲染的配置。用于配置Web同层渲染选项，包括支持固定大小和CSS显示等属性。适用于需要优化同层元素渲染效果的场景，提升渲染的兼容性和灵活性。 |
 | [FirstMeaningfulPaint](arkts-arkweb-web-comp-firstmeaningfulpaint-i.md) | 提供网页绘制页面主要内容的详细信息，包括导航时间和绘制时间。适用于需要监控页面渲染性能的场景，提升性能优化的准确性和用户体验。 |
 | [FirstScreenPaint](arkts-arkweb-web-comp-firstscreenpaint-i.md) | 提供首屏渲染事件的信息，包括URL和绘制时间。适用于需要监控页面首屏渲染性能的场景，提升性能优化的准确性和用户体验。 |
 | [FullScreenEnterEvent](arkts-arkweb-web-comp-fullscreenenterevent-i.md) | 提供 Web 组件进入全屏的回调信息，包括视频尺寸和退出句柄。适用于需要处理全屏视频的场景，提升视频播放的沉浸式体验和可控性。 |

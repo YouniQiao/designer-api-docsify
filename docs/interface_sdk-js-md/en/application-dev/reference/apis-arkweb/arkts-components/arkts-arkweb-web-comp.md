@@ -24,8 +24,6 @@ Not supported
 Web(value: WebOptions)
 ```
 
-Sets Value.
-
 > **NOTE:** 
 > 
 > - Transition animation is not supported.
@@ -88,7 +86,7 @@ Sets Value.
 | [BlankScreenDetectionConfig](arkts-arkweb-web-comp-blankscreendetectionconfig-i.md) | Provides the policy configuration options for blank screen detection, including the detection timing, method, and threshold. It is suitable for scenarios where custom blank screen detection behavior is required, improving blank screen monitoring flexibility and accuracy. |
 | [BlankScreenDetectionEventInfo](arkts-arkweb-web-comp-blankscreendetectioneventinfo-i.md) | Provides the event information when a blank screen is detected, including the URL, reason, and details. It is suitable for scenarios where monitoring page blank screen issues is required, improving blank screen diagnosis accuracy and user experience. |
 | [CameraCaptureStateChangeInfo](arkts-arkweb-web-comp-cameracapturestatechangeinfo-i.md) | Provides the state change information of the camera when the callback is triggered, including the state before the change and the new state. It is suitable for scenarios where monitoring camera state changes is required, improving camera management visibility and user experience. |
-| [EmbedOptions](arkts-arkweb-web-comp-embedoptions-i.md) | Configuration for Web same-layer rendering. Configures Web same-layer rendering options, including support for fixed size and CSS display properties. It is suitable for scenarios where same-layer element rendering optimization is required, improving rendering compatibility and flexibility. |
+| [EmbedOptions](arkts-arkweb-web-comp-embedoptions-i.md) | Configuration for Web same-layer rendering. Configures Web same-layer rendering options, including support for fixed size, CSS display, and other properties. It is suitable for scenarios where same-layer element rendering optimization is required, improving rendering compatibility and flexibility. |
 | [FirstMeaningfulPaint](arkts-arkweb-web-comp-firstmeaningfulpaint-i.md) | Provides detailed information about the first meaningful paint on the web page, including the navigation time and paint time. It is suitable for scenarios where monitoring page rendering performance is required, improving performance optimization accuracy and user experience. |
 | [FirstScreenPaint](arkts-arkweb-web-comp-firstscreenpaint-i.md) | Provides the event information when the first screen paint is detected, including the URL and paint time. It is suitable for scenarios where monitoring page first screen rendering performance is required, improving performance optimization accuracy and user experience. |
 | [FullScreenEnterEvent](arkts-arkweb-web-comp-fullscreenenterevent-i.md) | Provides the callback information for the **Web** component to enter the full-screen mode, including the video size and exit handler. It is suitable for scenarios where handling full-screen video is required, improving video playback immersive experience and controllability. |

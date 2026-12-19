@@ -173,8 +173,6 @@ Decorator: @Trace
 
 **Type:** boolean
 
-**Default:** { false }
-
 **Since:** 18
 
 **Decorator:** @Trace

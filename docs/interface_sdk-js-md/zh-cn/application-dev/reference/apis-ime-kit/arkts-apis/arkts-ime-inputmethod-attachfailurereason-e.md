@@ -18,7 +18,7 @@ export enum AttachFailureReason
 CALLER_NOT_FOCUSED = 0
 ```
 
-表示调用者非焦点窗口所属应用导致的失败。<br> <br>使用场景：应用窗口未获得焦点时调用attach，会返回此失败原因。<br> <br>说明：调用attach前需确保应用窗口已获焦。
+表示调用者非焦点窗口所属应用导致的失败。<br> <br>使用场景：应用窗口未获得焦点时调用attach()，会返回此失败原因。<br> <br>说明：调用attach()前需确保应用窗口已获焦。
 
 **起始版本：** 22
 
