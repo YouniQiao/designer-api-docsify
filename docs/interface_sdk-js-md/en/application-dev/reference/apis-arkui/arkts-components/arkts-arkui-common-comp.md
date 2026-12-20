@@ -142,7 +142,7 @@ Constructor
 | [ContentCoverOptions](arkts-arkui-common-comp-contentcoveroptions-i.md) | Inherited from [BindOptions](arkts-arkui-common-comp-bindoptions-i.md). |
 | [ContentModifier](arkts-arkui-common-comp-contentmodifier-i.md) | Defines the content modifier. |
 | [ContextMenuAnimationOptions](arkts-arkui-common-comp-contextmenuanimationoptions-i.md) | Defines the style for displaying a long-press preview. |
-| [ContextMenuOptions](arkts-arkui-common-comp-contextmenuoptions-i.md) | Configures menu item information. |
+| [ContextMenuOptions](arkts-arkui-common-comp-contextmenuoptions-i.md) | Configures the visual options of the system menu. It supports setting the non-linear animation mode (distortion effect) and streamer animation mode under the new material, enhancing the interactive experience and visual quality of menu display. |
 | [CrownEvent](arkts-arkui-common-comp-crownevent-i.md) | Defines a data structure for the crown event received by a component. It includes the timestamp, angular velocity, rotation angle, crown action, and event propagation disabling. |
 | [CustomPopupOptions](arkts-arkui-common-comp-custompopupoptions-i.md) | Provides information for displaying a custom popup. |
 | [DateRange](arkts-arkui-common-comp-daterange-i.md) | Defines a range of dates. |

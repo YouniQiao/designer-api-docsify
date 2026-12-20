@@ -126,6 +126,10 @@ switchStyle(value: SwitchStyle)
 
 设置Switch类型的样式。仅当type为ToggleType.Switch生效。
 
+> **说明：** 
+> 
+> 与systemMaterial系统材质同时设置时，请参考组件开篇说明及通用系统材质属性文档。
+
 **起始版本：** 12
 
 **模型约束：** 此接口仅可在Stage模型下使用。

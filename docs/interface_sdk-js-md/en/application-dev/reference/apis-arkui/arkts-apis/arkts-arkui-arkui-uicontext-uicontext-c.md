@@ -4924,6 +4924,10 @@ showAlertDialog(options: AlertDialogParamWithConfirm | AlertDialogParamWithButto
 
 Shows an alert dialog box.
 
+> **NOTE:** 
+> 
+> The showAlertDialog that uses a subwindow (showInSubWindow is true) is not supported in input method windows. For details, see Constraints on Using createPanel in the Input Method Framework.
+
 **Since:** 10
 
 **Model restriction:** This API can be used only in the stage model.

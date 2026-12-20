@@ -4,7 +4,7 @@
 declare interface ContextMenuOptions
 ```
 
-菜单项的信息。
+配置系统菜单的视觉表现选项，支持设置新材质下菜单的非线性动画模式（扭曲效果）及流光动画模式，提升菜单展示的交互体验与视觉质感。
 
 **表1：同时设置offset与placement时菜单的偏移位置**
 

@@ -126,6 +126,10 @@ switchStyle(value: SwitchStyle)
 
 Sets the style for the component of the **Switch** type. This attribute is valid only when **type** is set to **ToggleType.Switch**.
 
+> **NOTE:** 
+> 
+> When used together with **systemMaterial**, see the component overview and universal system material attributes.
+
 **Since:** 12
 
 **Model restriction:** This API can be used only in the stage model.

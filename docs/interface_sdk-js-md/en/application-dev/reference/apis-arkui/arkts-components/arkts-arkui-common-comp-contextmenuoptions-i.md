@@ -4,7 +4,7 @@
 declare interface ContextMenuOptions
 ```
 
-Configures menu item information.
+Configures the visual options of the system menu. It supports setting the non-linear animation mode (distortion effect) and streamer animation mode under the new material, enhancing the interactive experience and visual quality of menu display.
 
 **Table 1: Menu offset when both offset and placement are set**
 

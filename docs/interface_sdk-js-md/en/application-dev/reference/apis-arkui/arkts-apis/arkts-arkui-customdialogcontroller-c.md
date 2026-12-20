@@ -117,7 +117,7 @@ Opens the content of the custom dialog box. This API can be called multiple time
 
 > **NOTE:** 
 > 
-> **CustomDialog** with subwindow display (**showInSubwindow** set to **true**) is not supported in input method
+> **CustomDialog** with subwindow display (**showInSubWindow** set to **true**) is not supported in input method
 > windows.
 
 **Since:** 7

@@ -4,11 +4,11 @@
 export class DlpConnManager
 ```
 
-Calls **registerPlugin** and **unregisterPlugin** to register or unregister callback capabilities in the SA.
+Calls [registerPlugin()](#registerplugin) and [unregisterPlugin()](#unregisterplugin) to register or unregister callback capabilities in the SA.
 
 > **NOTE:** 
 > 
-> **registerPlugin** registers callback capabilities in the SA, and **unregisterPlugin** unregisters callback
+> [registerPlugin()](#registerplugin) registers callback capabilities in the SA, and [unregisterPlugin()](#unregisterplugin) unregisters callback
 > capabilities from the SA.
 
 **Since:** 21
@@ -67,7 +67,7 @@ Registers a callback with the SA.
 
 > **NOTE:** 
 > 
-> **registerPlugin** registers the callback with the SA.
+> [registerPlugin()](#registerplugin) registers the callback with the SA.
 
 **Since:** 21
 
@@ -84,7 +84,7 @@ Registers a callback with the SA.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| plugin | [DlpConnPlugin](arkts-dataprotection-dlppermission-dlpconnplugin-i.md) | Yes | Callback plugin object, which is used to register the callback capability with the SA. The **DlpConnPlugin** API needs to be inherited and the **connectServer** method needs to be implemented so that the processing result can be returned using a callback when the API is called on the SA. |
+| plugin | [DlpConnPlugin](arkts-dataprotection-dlppermission-dlpconnplugin-i.md) | Yes | Callback plugin object, which is used to register the callback capability with the SA. The **DlpConnPlugin** API needs to be inherited and the [connectServer()](arkts-dataprotection-dlppermission-dlpconnplugin-i.md#connectserver) method needs to be implemented so that the processing result can be returned using a callback when the API is called on the SA. |
 
 **Return value:**
 
@@ -140,7 +140,7 @@ This API unregisters a callback and releases resources when an application exits
 
 > **NOTE:** 
 > 
-> **unregisterPlugin** unregisters a plug-in from the SA.
+> [unregisterPlugin()](#unregisterplugin) unregisters a plug-in from the SA.
 
 **Since:** 21
 

@@ -68,7 +68,7 @@ import { dlpPermission } from '@kit.DataProtectionKit';
 | 名称 | 说明 |
 | --- | --- |
 | [generateDLPFile](arkts-dataprotection-dlppermission-generatedlpfile-f-sys.md#generatedlpfile-1) | DLP管理应用调用该接口，将明文文件加密生成DLPFile管理对象，对象仅在授权列表内的用户可以打开，授权又分为完全控制权限和只读权限。使用Promise异步回调。 |
-| [generateDLPFile](arkts-dataprotection-dlppermission-generatedlpfile-f-sys.md#generatedlpfile-2) | DLP管理应用调用该接口，将明文文件加密生成权限受控文件。仅授权列表内的用户可以打开该文件，授权又分为完全控制权限和只读权限。获取DLPFile管理对象，使用callback异步回调。使用完DLPFile对象后，应调用[closeDLPFile](arkts-dataprotection-dlppermission-dlpfile-i-sys.md#closedlpfile)释放对象，避免资源泄漏。 |
+| [generateDLPFile](arkts-dataprotection-dlppermission-generatedlpfile-f-sys.md#generatedlpfile-2) | DLP管理应用调用该接口，将明文文件加密生成权限受控文件。仅授权列表内的用户可以打开该文件，授权又分为完全控制权限和只读权限。获取DLPFile管理对象，使用callback异步回调。使用完DLPFile对象后，应调用[closeDLPFile()](arkts-dataprotection-dlppermission-dlpfile-i-sys.md#closedlpfile)释放对象，避免资源泄漏。 |
 | [getDLPGatheringPolicy](arkts-dataprotection-dlppermission-getdlpgatheringpolicy-f-sys.md#getdlpgatheringpolicy-1) | 查询DLP沙箱聚合策略。使用Promise异步回调。 |
 | [getDLPGatheringPolicy](arkts-dataprotection-dlppermission-getdlpgatheringpolicy-f-sys.md#getdlpgatheringpolicy-2) | 查询DLP沙箱聚合策略。使用callback异步回调。 |
 | [installDLPSandbox](arkts-dataprotection-dlppermission-installdlpsandbox-f-sys.md#installdlpsandbox-1) | 安装一个应用的DLP沙箱。DLP沙箱为受保护的DLP文件创建独立的运行环境，与原应用进程隔离，确保数据在授权范围内安全流转。沙箱应用继承原应用的功能但仅能访问授权的DLP文件。使用Promise异步回调。 |
@@ -76,7 +76,7 @@ import { dlpPermission } from '@kit.DataProtectionKit';
 | [off('uninstallDLPSandbox')](arkts-dataprotection-dlppermission-off-f-sys.md#offuninstalldlpsandbox) | 取消监听DLP沙箱卸载事件。调用成功后，应用不再接收DLP沙箱卸载事件的回调通知。 |
 | [on('uninstallDLPSandbox')](arkts-dataprotection-dlppermission-on-f-sys.md#onuninstalldlpsandbox) | 注册监听DLP沙箱卸载事件，用于感知沙箱环境的变化。注册成功后，当DLP沙箱被卸载时，系统会通过回调函数通知应用。 |
 | [openDLPFile](arkts-dataprotection-dlppermission-opendlpfile-f-sys.md#opendlpfile-1) | DLP管理应用调用该接口，打开DLP文件。调用成功后返回DLPFile管理对象，可用于管理DLP文件的权限和进行相关操作。使用Promise异步回调。 |
-| [openDLPFile](arkts-dataprotection-dlppermission-opendlpfile-f-sys.md#opendlpfile-2) | DLP管理应用调用该接口，打开DLP文件。使用callback异步回调。调用成功后返回DLPFile管理对象，可用于管理DLP文件的权限和进行相关操作。使用完DLPFile对象后，应调用closeDLPFile释放对象，避免资源泄漏。 |
+| [openDLPFile](arkts-dataprotection-dlppermission-opendlpfile-f-sys.md#opendlpfile-2) | DLP管理应用调用该接口，打开DLP文件。使用callback异步回调。调用成功后返回DLPFile管理对象，可用于管理DLP文件的权限和进行相关操作。使用完DLPFile对象后，应调用[closeDLPFile()](arkts-dataprotection-dlppermission-dlpfile-i-sys.md#closedlpfile)释放对象，避免资源泄漏。 |
 | [uninstallDLPSandbox](arkts-dataprotection-dlppermission-uninstalldlpsandbox-f-sys.md#uninstalldlpsandbox-1) | 卸载一个应用的DLP沙箱。使用Promise异步回调。调用成功后，系统销毁指定的DLP沙箱环境并释放相关资源。 |
 | [uninstallDLPSandbox](arkts-dataprotection-dlppermission-uninstalldlpsandbox-f-sys.md#uninstalldlpsandbox-2) | 卸载一个应用的DLP沙箱。使用callback异步回调。调用成功后，系统销毁指定的DLP沙箱环境并释放相关资源。 |
 <!--DelEnd-->
@@ -85,7 +85,7 @@ import { dlpPermission } from '@kit.DataProtectionKit';
 
 | 名称 | 说明 |
 | --- | --- |
-| [DlpConnManager](arkts-dataprotection-dlppermission-dlpconnmanager-c.md) | 用于调用registerPlugin和unregisterPlugin接口，在SA（System Ability）中注册或注销回调能力。 |
+| [DlpConnManager](arkts-dataprotection-dlppermission-dlpconnmanager-c.md) | 用于调用[registerPlugin()](arkts-dataprotection-dlppermission-dlpconnmanager-c.md#registerplugin)和[unregisterPlugin()](arkts-dataprotection-dlppermission-dlpconnmanager-c.md#unregisterplugin)接口，在SA（System Ability）中注册或注销回调能力。 |
 
 ### 接口
 
@@ -94,7 +94,7 @@ import { dlpPermission } from '@kit.DataProtectionKit';
 | [AccessedDLPFileInfo](arkts-dataprotection-dlppermission-accesseddlpfileinfo-i.md) | 表示被打开的DLP文件的信息。 |
 | [AuthUser](arkts-dataprotection-dlppermission-authuser-i.md) | 表示授权用户数据。 |
 | [CustomProperty](arkts-dataprotection-dlppermission-customproperty-i.md) | 表示自定义策略。 |
-| [DlpConnPlugin](arkts-dataprotection-dlppermission-dlpconnplugin-i.md) | 被用于registerPlugin接口中，将回调能力注册到SA（System Ability）中。 |
+| [DlpConnPlugin](arkts-dataprotection-dlppermission-dlpconnplugin-i.md) | 被用于[registerPlugin()](arkts-dataprotection-dlppermission-dlpconnmanager-c.md#registerplugin)接口中，将回调能力注册到SA（System Ability）中。 |
 | [DlpFileQueryOptions](arkts-dataprotection-dlppermission-dlpfilequeryoptions-i.md) | 表示企业DLP文件的查询选项。 |
 | [DLPManagerResult](arkts-dataprotection-dlppermission-dlpmanagerresult-i.md) | 表示打开DLP权限管理应用的结果。 |
 | [DLPPermissionInfo](arkts-dataprotection-dlppermission-dlppermissioninfo-i.md) | 表示DLP文件的权限信息。 |
@@ -107,7 +107,7 @@ import { dlpPermission } from '@kit.DataProtectionKit';
 
 | 名称 | 说明 |
 | --- | --- |
-| [DLPFile](arkts-dataprotection-dlppermission-dlpfile-i-sys.md) | 管理DLPFile的实例，表示一个DLP文件对象，需要通过[generateDLPFile](arkts-dataprotection-dlppermission-generatedlpfile-f-sys.md#generatedlpfile-1) /[openDLPFile](arkts-dataprotection-dlppermission-opendlpfile-f-sys.md#opendlpfile-1)获取DLPFile的实例。DLPFile对象代表一个已打开的DLP文件句柄，封装了对DLP文件的所有操作接口。对象在使用完毕后必须调用[closeDLPFile](arkts-dataprotection-dlppermission-dlpfile-i-sys.md#closedlpfile)方法释放资源，避免文件句柄泄漏。DLPFile对象在跨进程传递时，需要进行授权。 |
+| [DLPFile](arkts-dataprotection-dlppermission-dlpfile-i-sys.md) | 管理DLPFile的实例，表示一个DLP文件对象，需要通过[generateDLPFile()](arkts-dataprotection-dlppermission-generatedlpfile-f-sys.md#generatedlpfile-1) /[openDLPFile()](arkts-dataprotection-dlppermission-opendlpfile-f-sys.md#opendlpfile-1)获取DLPFile的实例。DLPFile对象代表一个已打开的DLP文件句柄，封装了对DLP文件的所有操作接口。对象在使用完毕后必须调用[closeDLPFile()](arkts-dataprotection-dlppermission-dlpfile-i-sys.md#closedlpfile)方法释放资源，避免文件句柄泄漏。DLPFile对象在跨进程传递时，需要进行授权。 |
 | [DLPSandboxInfo](arkts-dataprotection-dlppermission-dlpsandboxinfo-i-sys.md) | 表示DLP沙箱的信息。 |
 | [DLPSandboxState](arkts-dataprotection-dlppermission-dlpsandboxstate-i-sys.md) | DLP沙箱的状态信息。 |
 <!--DelEnd-->

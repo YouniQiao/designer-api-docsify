@@ -4,11 +4,11 @@
 export class DlpConnManager
 ```
 
-用于调用registerPlugin和unregisterPlugin接口，在SA（System Ability）中注册或注销回调能力。
+用于调用[registerPlugin()](#registerplugin)和[unregisterPlugin()](#unregisterplugin)接口，在SA（System Ability）中注册或注销回调能力。
 
 > **说明：** 
 > 
-> registerPlugin接口将回调能力注册进SA（System Ability），而unregisterPlugin接口将回调能力从SA（System Ability）中注销。
+> [registerPlugin()](#registerplugin)接口将回调能力注册进SA（System Ability），而[unregisterPlugin()](#unregisterplugin)接口将回调能力从SA（System Ability）中注销。
 
 **起始版本：** 21
 
@@ -66,7 +66,7 @@ static registerPlugin(plugin: DlpConnPlugin): number
 
 > **说明：** 
 > 
-> registerPlugin将plugin注册到SA（System Ability）侧，待SA（System Ability）调用。
+> [registerPlugin()](#registerplugin)将plugin注册到SA（System Ability）侧，待SA（System Ability）调用。
 
 **起始版本：** 21
 
@@ -83,7 +83,7 @@ static registerPlugin(plugin: DlpConnPlugin): number
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| plugin | [DlpConnPlugin](arkts-dataprotection-dlppermission-dlpconnplugin-i.md) | 是 | 回调插件对象，用于注册回调能力到SA（System Ability）侧。需要继承DlpConnPlugin接口并实现connectServer方法，以便SA侧调用时能够通过回调返回处理结果。 |
+| plugin | [DlpConnPlugin](arkts-dataprotection-dlppermission-dlpconnplugin-i.md) | 是 | 回调插件对象，用于注册回调能力到SA（System Ability）侧。需要继承DlpConnPlugin接口并实现[connectServer()](arkts-dataprotection-dlppermission-dlpconnplugin-i.md#connectserver)方法，以便SA侧调用时能够通过回调返回处理结果。 |
 
 **返回值：**
 
@@ -139,7 +139,7 @@ static unregisterPlugin(): void
 
 > **说明：** 
 > 
-> unregisterPlugin将plugin从SA（System Ability）侧注销。
+> [unregisterPlugin()](#unregisterplugin)将plugin从SA（System Ability）侧注销。
 
 **起始版本：** 21
 

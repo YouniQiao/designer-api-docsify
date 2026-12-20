@@ -6,6 +6,10 @@ declare interface SwitchStyle
 
 Sets the style for the component of the **Switch** type.
 
+> **NOTE:** 
+> 
+> When used together with **systemMaterial**, see the component overview and universal system material attributes.
+
 **Since:** 12
 
 <!--Device-unnamed-declare interface SwitchStyle--><!--Device-unnamed-declare interface SwitchStyle-End-->

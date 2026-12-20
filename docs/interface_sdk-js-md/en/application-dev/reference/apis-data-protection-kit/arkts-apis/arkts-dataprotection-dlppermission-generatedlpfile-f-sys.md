@@ -14,7 +14,7 @@ function generateDLPFile(plaintextFd: number, ciphertextFd: number, property: DL
 
 Generates a **DLPFile** object, which is an encrypted file that can be accessed only by authorized users. The users can have the full control permission or read-only permission on the DLP file. This API uses a promise to return the result.
 
-After calling **generateDLPFile** to return a **DLPFile** object, the system must call **closeDLPFile** to release resources after using the object.
+After calling [generateDLPFile()](#generatedlpfile-1) to return a **DLPFile** object, the system must call [closeDLPFile()](arkts-dataprotection-dlppermission-dlpfile-i-sys.md#closedlpfile) to release resources after using the object.
 
 **Since:** 10
 
@@ -104,9 +104,9 @@ ExampleFunction();
 function generateDLPFile(plaintextFd: number, ciphertextFd: number, property: DLPProperty, callback: AsyncCallback<DLPFile>): void
 ```
 
-Generates a DLP file, which is an encrypted file that can be accessed only by authorized users. The users can have the full control permission or read-only permission on the DLP file. Obtains a **DLPFile** object. This API uses an asynchronous callback to return the result. After using the **DLPFile** object, call [closeDLPFile](arkts-dataprotection-dlppermission-dlpfile-i-sys.md#closedlpfile) to close the object to prevent resource leakage.
+Generates a DLP file, which is an encrypted file that can be accessed only by authorized users. The users can have the full control permission or read-only permission on the DLP file. Obtains a **DLPFile** object. This API uses an asynchronous callback to return the result. After using the **DLPFile** object, call [closeDLPFile()](arkts-dataprotection-dlppermission-dlpfile-i-sys.md#closedlpfile) to close the object to prevent resource leakage.
 
-After calling **generateDLPFile()** to return a **DLPFile** object, the system must call **closeDLPFile()** to release resources after using the object.
+After calling [generateDLPFile()](#generatedlpfile-1) to return a **DLPFile** object, the system must call [closeDLPFile()](arkts-dataprotection-dlppermission-dlpfile-i-sys.md#closedlpfile) to release resources after using the object.
 
 **Since:** 10
 

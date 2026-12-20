@@ -20,4 +20,4 @@ Callback of radio box selection status changes event.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| isChecked | boolean | Yes |  |
+| isChecked | boolean | Yes | New selected status of the radio button after the selection state changes.<br>The value **true** indicates that the radio button changes from unselected to selected, and **false** indicates that the radio button changes from selected to unselected. |

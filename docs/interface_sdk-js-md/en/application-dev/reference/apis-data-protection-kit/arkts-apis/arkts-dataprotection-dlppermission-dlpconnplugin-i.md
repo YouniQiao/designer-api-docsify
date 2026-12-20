@@ -4,12 +4,12 @@
 export interface DlpConnPlugin
 ```
 
-Registers the callback capability with the system ability (SA). This API is used in the **registerPlugin** API.
+Registers the callback capability with the system ability (SA). This API is used in the [registerPlugin()](arkts-dataprotection-dlppermission-dlpconnmanager-c.md#registerplugin) API.
 
 > **NOTE:** 
 > 
-> [registerPlugin](arkts-dataprotection-dlppermission-dlpconnmanager-c.md#registerplugin) requires identical parameters to this API.
-> [connectServer](#connectserver) is called by the SA and the parameters are
+> [registerPlugin()](arkts-dataprotection-dlppermission-dlpconnmanager-c.md#registerplugin) requires identical parameters to this API.
+> [connectServer()](#connectserver) is called by the SA and the parameters are
 > returned through the callback.
 
 **Since:** 21
@@ -36,7 +36,7 @@ This API can be used in enterprise account authentication and cloud permission v
 
 > **NOTE:** 
 > 
-> **connectServer** indicates a call from the system capability side to the frontend.
+> [connectServer()](#connectserver) indicates a call from the system capability side to the frontend.
 
 **Since:** 21
 

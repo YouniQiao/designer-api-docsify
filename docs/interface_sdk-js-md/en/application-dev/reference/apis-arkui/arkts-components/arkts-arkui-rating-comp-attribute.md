@@ -234,7 +234,7 @@ Compared with [starStyle](#starstyle), this API supports the **undefined** type 
 stepSize(value: number)
 ```
 
-Sets the step for rating. Values less than 0.1 are treated as the default value. The default value is **0.5**.
+Sets the step for rating. Values less than 0.1 are treated as the default value. The default value is **0.5**. The rating value is rounded to the nearest integer multiple of **stepSize**.
 
 **Since:** 7
 
@@ -260,7 +260,7 @@ Sets the step for rating. Values less than 0.1 are treated as the default value.
 stepSize(size: Optional<number>)
 ```
 
-Sets the step for rating. Values less than 0.1 are treated as the default value. Compared with [stepSize](#stepsize), this API supports the **undefined** type for the **size** parameter. If **size** is set to **undefined**, the default value **0.5** is used.
+Sets the step for rating. Values less than 0.1 are treated as the default value. Compared with [stepSize](#stepsize), this API supports the **undefined** type for the **size** parameter. If **size** is set to **undefined**, the default value **0.5** is used. The rating value is rounded to the nearest integer multiple of **stepSize**.
 
 **Since:** 18
 

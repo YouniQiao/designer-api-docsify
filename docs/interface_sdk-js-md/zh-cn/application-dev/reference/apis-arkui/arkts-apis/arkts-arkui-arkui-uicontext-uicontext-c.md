@@ -4826,6 +4826,10 @@ showAlertDialog(options: AlertDialogParamWithConfirm | AlertDialogParamWithButto
 
 显示警告弹窗组件，可设置文本内容与响应回调。
 
+> **说明：** 
+> 
+> 不支持在输入法类型窗口中使用子窗（showInSubWindow为true）的showAlertDialog，详情见输入法框架的约束与限制说明createPanel。
+
 **起始版本：** 10
 
 **模型约束：** 此接口仅可在Stage模型下使用。

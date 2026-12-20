@@ -6,6 +6,10 @@ declare interface SwitchStyle
 
 Switch类型的样式。
 
+> **说明：** 
+> 
+> 与systemMaterial系统材质同时设置时，请参考组件开篇说明及通用系统材质属性文档。
+
 **起始版本：** 12
 
 <!--Device-unnamed-declare interface SwitchStyle--><!--Device-unnamed-declare interface SwitchStyle-End-->

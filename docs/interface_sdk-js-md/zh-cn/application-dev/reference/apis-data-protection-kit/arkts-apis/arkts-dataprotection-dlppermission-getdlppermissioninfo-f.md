@@ -14,7 +14,7 @@ function getDLPPermissionInfo(): Promise<DLPPermissionInfo>
 
 查询当前DLP沙箱的权限信息，包括文件授权类型及可执行操作（如查看、编辑、复制等）。仅支持在DLP沙箱应用中调用，使用Promise异步回调。
 
-建议先调用isInSandbox判断当前是否处于沙箱环境。
+建议先调用[isInSandbox()](arkts-dataprotection-dlppermission-isinsandbox-f.md)判断当前是否处于沙箱环境。
 
 在DLP沙箱中处理文件时，可根据权限信息判断当前用户可以执行哪些操作，避免调用无权限的功能。
 

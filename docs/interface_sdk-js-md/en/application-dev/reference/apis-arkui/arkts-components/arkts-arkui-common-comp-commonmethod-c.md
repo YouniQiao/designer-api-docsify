@@ -1834,7 +1834,7 @@ Binds a context menu to this component, which is displayed when the user long-pr
 
 | Type | Description |
 | --- | --- |
-| T |  |
+| T | Returns the current component. |
 
 ## bindContextMenu
 
@@ -1871,7 +1871,7 @@ Binds a context menu to the component, whose visibility is subject to the isShow
 
 | Type | Description |
 | --- | --- |
-| T |  |
+| T | Returns the current component. |
 
 ## bindContextMenuByIsShow
 
@@ -1908,7 +1908,7 @@ Binds a context menu to the component, whose visibility is subject to the isShow
 
 | Type | Description |
 | --- | --- |
-| T |  |
+| T | Returns the current component. |
 
 ## bindContextMenuByResponseType
 
@@ -1947,7 +1947,7 @@ Binds a context menu to this component, which is displayed when the user long-pr
 
 | Type | Description |
 | --- | --- |
-| T |  |
+| T | Returns the current component. |
 
 ## bindContextMenuWithResponse
 
@@ -1983,7 +1983,7 @@ Binds a context menu to this component, which is displayed when the user long-pr
 
 | Type | Description |
 | --- | --- |
-| T |  |
+| T | Returns the current component. |
 
 ## bindContextMenuWithResponse
 
@@ -2020,7 +2020,7 @@ Binds a context menu to this component, which is displayed when the user long-pr
 
 | Type | Description |
 | --- | --- |
-| T |  |
+| T | Returns the current component. |
 
 ## bindMenu
 
@@ -2056,7 +2056,7 @@ Menu control
 
 | Type | Description |
 | --- | --- |
-| T |  |
+| T | Returns the current component. |
 
 ## bindMenu
 
@@ -2088,7 +2088,7 @@ Menu control
 
 | Type | Description |
 | --- | --- |
-| T |  |
+| T | Returns the current component. |
 
 ## bindPopup
 
@@ -2096,7 +2096,13 @@ Menu control
 bindPopup(show: boolean, popup: PopupOptions | CustomPopupOptions): T
 ```
 
-Popup control <p><strong>NOTE</strong>: <br>The popup can be displayed only after the entire page is fully constructed. Therefore, to avoid incorrect display positions and shapes, do not set this parameter to true while the page is still being constructed. </p>
+Popup control
+
+> **NOTE:** 
+> 
+> - The popup that uses a subwindow (showInSubWindow is true) is not supported in input method windows. For details, see Constraints on Using createPanel in the Input Method Framework.
+> - This API cannot be called within [attributeModifier](#attributemodifier).
+> - The popup can be displayed only after the entire page is fully constructed. Therefore, to avoid incorrect display positions and shapes, do not set this parameter to true while the page is still being constructed.
 
 **Since:** 7
 
@@ -2110,7 +2116,7 @@ Popup control <p><strong>NOTE</strong>: <br>The popup can be displayed only afte
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| show | boolean | Yes |  |
+| show | boolean | Yes | Popup display status.<br>true: displays the popup; false: closes the popup.<br>Default value: false |
 | popup | [PopupOptions](arkts-arkui-common-comp-popupoptions-i.md) | Yes | <br>**Since:** 7 |
 | popup | [PopupOptions](arkts-arkui-common-comp-popupoptions-i.md) &#124; [CustomPopupOptions](arkts-arkui-common-comp-custompopupoptions-i.md) | Yes | <br>**Since:** 8 |
 
@@ -2118,7 +2124,7 @@ Popup control <p><strong>NOTE</strong>: <br>The popup can be displayed only afte
 
 | Type | Description |
 | --- | --- |
-| T |  |
+| T | Returns the current component. |
 
 ## bindSheet
 
@@ -2183,14 +2189,14 @@ Tips control
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| message | [TipsMessageType](arkts-arkui-common-comp-tipsmessagetype-t.md) | Yes |  |
-| options | [TipsOptions](arkts-arkui-common-comp-tipsoptions-i.md) | No |  |
+| message | [TipsMessageType](arkts-arkui-common-comp-tipsmessagetype-t.md) | Yes | Tips message content. |
+| options | [TipsOptions](arkts-arkui-common-comp-tipsoptions-i.md) | No | Options for the tips. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| T |  |
+| T | Returns the current component. |
 
 ## blendMode
 

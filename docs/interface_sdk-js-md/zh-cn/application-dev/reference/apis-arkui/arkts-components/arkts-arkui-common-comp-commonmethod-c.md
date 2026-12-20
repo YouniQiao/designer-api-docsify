@@ -1828,7 +1828,7 @@ bindContextMenu(content: CustomBuilder, responseType: ResponseType, options?: Co
 
 | 类型 | 说明 |
 | --- | --- |
-| T |  |
+| T | 返回当前组件。 |
 
 ## bindContextMenu
 
@@ -1865,7 +1865,7 @@ bindContextMenu(isShown: boolean, content: CustomBuilder, options?: ContextMenuO
 
 | 类型 | 说明 |
 | --- | --- |
-| T |  |
+| T | 返回当前组件。 |
 
 ## bindContextMenuByIsShow
 
@@ -1874,6 +1874,11 @@ bindContextMenuByIsShow(isShow: boolean, content: CustomBuilder | Array<MenuElem
 ```
 
 将上下文菜单绑定到组件，组件的可见性受isShow设置的约束。
+
+> **说明：** 
+> 
+> - **bindContextMenuByIsShow**（默认在子窗口中实现）在输入法窗口中不支持。
+> - 该接口不能在[attributeModifier](#attributemodifier)中调用。
 
 **起始版本：** 26.0.0
 
@@ -1897,7 +1902,7 @@ bindContextMenuByIsShow(isShow: boolean, content: CustomBuilder | Array<MenuElem
 
 | 类型 | 说明 |
 | --- | --- |
-| T |  |
+| T | 返回当前组件。 |
 
 ## bindContextMenuByResponseType
 
@@ -1907,6 +1912,12 @@ bindContextMenuByResponseType(content: CustomBuilder | Array<MenuElement>, respo
 ```
 
 将上下文菜单绑定到此组件，当用户长按或右键单击组件，支持自定义或固定样式的菜单项。
+
+> **说明：** 
+> 
+> - **bindContextMenuByResponseType**（默认在子窗口中实现）在输入法窗口中不支持。
+> - 该接口不能在[attributeModifier](#attributemodifier)中调用。
+> - 当**responseType**为**ResponseType.RightClick**时，不支持鼠标设备长按。
 
 **起始版本：** 26.0.0
 
@@ -1930,7 +1941,7 @@ bindContextMenuByResponseType(content: CustomBuilder | Array<MenuElement>, respo
 
 | 类型 | 说明 |
 | --- | --- |
-| T |  |
+| T | 返回当前组件。 |
 
 ## bindContextMenuWithResponse
 
@@ -1939,6 +1950,11 @@ bindContextMenuWithResponse(content: CustomBuilderT<ResponseType> | undefined, o
 ```
 
 将上下文菜单绑定到组件上，当用户长按或右键该组件时显示。仅支持自定义菜单项。鼠标设备不支持长按操作。
+
+> **说明：** 
+> 
+> - **bindContextMenuWithResponse**（默认在子窗口中实现）在输入法窗口中不支持。
+> - 该接口不能在[attributeModifier](#attributemodifier)中调用。
 
 **起始版本：** 23
 
@@ -1961,7 +1977,7 @@ bindContextMenuWithResponse(content: CustomBuilderT<ResponseType> | undefined, o
 
 | 类型 | 说明 |
 | --- | --- |
-| T |  |
+| T | 返回当前组件。 |
 
 ## bindContextMenuWithResponse
 
@@ -1971,6 +1987,11 @@ bindContextMenuWithResponse(content: CustomBuilderT<ResponseType> | Array<MenuEl
 ```
 
 将上下文菜单绑定到此组件，当用户长按或右键单击组件，支持自定义或固定样式的菜单项。不支持使用鼠标设备长按。
+
+> **说明：** 
+> 
+> - **bindContextMenuWithResponse**（默认在子窗口中实现）在输入法窗口中不支持。
+> - 该接口不能在[attributeModifier](#attributemodifier)中调用。
 
 **起始版本：** 26.0.0
 
@@ -1993,7 +2014,7 @@ bindContextMenuWithResponse(content: CustomBuilderT<ResponseType> | Array<MenuEl
 
 | 类型 | 说明 |
 | --- | --- |
-| T |  |
+| T | 返回当前组件。 |
 
 ## bindMenu
 
@@ -2029,7 +2050,7 @@ bindMenu(content: Array<MenuElement> | CustomBuilder, options?: MenuOptions): T
 
 | 类型 | 说明 |
 | --- | --- |
-| T |  |
+| T | 返回当前组件。 |
 
 ## bindMenu
 
@@ -2061,7 +2082,7 @@ bindMenu(isShow: boolean, content: Array<MenuElement> | CustomBuilder, options?:
 
 | 类型 | 说明 |
 | --- | --- |
-| T |  |
+| T | 返回当前组件。 |
 
 ## bindPopup
 
@@ -2069,7 +2090,13 @@ bindMenu(isShow: boolean, content: Array<MenuElement> | CustomBuilder, options?:
 bindPopup(show: boolean, popup: PopupOptions | CustomPopupOptions): T
 ```
 
-Popup控制。<p><strong>NOTE</strong>: <br>The popup can be displayed only after the entire page is fully constructed. Therefore, to avoid incorrect display positions and shapes, do not set this parameter to true while the page is still being constructed. </p>
+Popup控制。
+
+> **说明：** 
+> 
+> - 不支持在输入法类型窗口中使用子窗（showInSubWindow为true）的bindPopup，详情见输入法框架的约束与限制说明createPanel。
+> - 该接口不能在[attributeModifier](#attributemodifier)中调用。
+> - 请等待页面全部构建完成后再展示Popup气泡，不要在页面构建中将show设置为true，否则会导致Popup气泡显示位置及形状错误。
 
 **起始版本：** 7
 
@@ -2083,7 +2110,7 @@ Popup控制。<p><strong>NOTE</strong>: <br>The popup can be displayed only afte
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| show | boolean | 是 |  |
+| show | boolean | 是 | 气泡显示状态。<br>true：弹出气泡；false：关闭气泡。<br>默认值：false |
 | popup | [PopupOptions](arkts-arkui-common-comp-popupoptions-i.md) | 是 | <br>**适用版本：** 7 |
 | popup | [PopupOptions](arkts-arkui-common-comp-popupoptions-i.md) &#124; [CustomPopupOptions](arkts-arkui-common-comp-custompopupoptions-i.md) | 是 | <br>**适用版本：** 8 |
 
@@ -2091,7 +2118,7 @@ Popup控制。<p><strong>NOTE</strong>: <br>The popup can be displayed only afte
 
 | 类型 | 说明 |
 | --- | --- |
-| T |  |
+| T | 返回当前组件。 |
 
 ## bindSheet
 
@@ -2137,6 +2164,10 @@ bindTips(message: TipsMessageType, options?: TipsOptions): T
 
 Tips控制。
 
+> **说明：** 
+> 
+> 当绑定**bindTips**的组件设置通用属性[enabled](#enabled)为**false**时，仍支持弹出悬浮气泡。
+
 **起始版本：** 19
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -2151,14 +2182,14 @@ Tips控制。
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| message | [TipsMessageType](arkts-arkui-common-comp-tipsmessagetype-t.md) | 是 |  |
-| options | [TipsOptions](arkts-arkui-common-comp-tipsoptions-i.md) | 否 |  |
+| message | [TipsMessageType](arkts-arkui-common-comp-tipsmessagetype-t.md) | 是 | 悬浮气泡信息内容。 |
+| options | [TipsOptions](arkts-arkui-common-comp-tipsoptions-i.md) | 否 | 配置悬浮气泡的参数。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T |  |
+| T | 返回当前组件。 |
 
 ## blendMode
 
@@ -5527,7 +5558,7 @@ nextFocus(nextStep: Optional<FocusMovement>): T
 obscured(reasons: Array<ObscuredReasons>): T
 ```
 
-设置组件内容的隐私遮罩类型，在屏幕录制或屏幕共享等场景下对组件内容进行隐私遮挡。
+设置组件内容的遮罩类型。
 
 **起始版本：** 10
 
@@ -5543,13 +5574,13 @@ obscured(reasons: Array<ObscuredReasons>): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| reasons | Array&lt;[ObscuredReasons](../arkts-apis/arkts-arkui-obscuredreasons-e.md)&gt; | 是 | 设置组件内容的遮罩类型，在屏幕录制或屏幕共享等场景下对组件内容进行隐私遮挡。取值原则：请参考[ObscuredReasons](../arkts-apis/arkts-arkui-obscuredreasons-e.md)枚举定义，如PLACEHOLDER表示使用占位图遮罩。<br>默认值：]，未设置遮罩原因时，不对组件内容进行隐私遮罩处理。<br>隐私遮罩效果仅在[Image组件、[Text](arkts-arkui-text-comp.md)组件<!--Del-->和[FormComponent](arkts-arkui-formcomponent-comp-sys.md)组件<sup>12+</sup><!--DelEnd-->上生效。<br>**说明：** <br>如需在图片加载过程中显示隐私遮罩，需要设置Image组件的宽度和高度；若未设置宽度和高度，图片加载过程中将不会显示隐私遮罩效果。<br>Text组件设置子组件或设置[属性字符串](../arkts-apis/arkts-arkui-styledstring-c.md)时，不支持隐私遮罩。 |
+| reasons | Array&lt;[ObscuredReasons](../arkts-apis/arkts-arkui-obscuredreasons-e.md)&gt; | 是 | 设置组件内容的遮罩类型。<br>仅支持Image组件、[Text](arkts-arkui-text-comp.md)组件<!--Del-->和[FormComponent](arkts-arkui-formcomponent-comp-sys.md)组件<sup>12+</sup><!--DelEnd-->的隐私遮罩处理。<br>**说明：** <br>如需在图片加载过程中显示隐私遮罩，需要设置Image组件的宽度和高度。<br>Text组件设置子组件或设置[属性字符串](../arkts-apis/arkts-arkui-styledstring-c.md)时，不支持隐私遮罩。<br>默认值：[]。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件，用于链式调用。 |
+| T | 返回当前组件。 |
 
 ## offset
 

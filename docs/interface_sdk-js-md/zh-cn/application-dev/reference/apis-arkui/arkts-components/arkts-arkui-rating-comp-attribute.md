@@ -232,7 +232,7 @@ starStyle(options: Optional<StarStyleOptions>)
 stepSize(value: number)
 ```
 
-设置操作评级的步长。设置为小于0.1的值时，按默认值显示。默认值：0.5。
+设置操作评级的步长。设置为小于0.1的值时，按默认值显示。默认值：0.5。设置的评分值会规整到stepSize的整数倍（四舍五入到最近的整数倍）。
 
 **起始版本：** 7
 
@@ -258,7 +258,7 @@ stepSize(value: number)
 stepSize(size: Optional<number>)
 ```
 
-设置操作评级的步长。设置为小于0.1的值时，按默认值显示。与[stepSize](#stepsize)相比，size参数新增了对undefined类型的支持。当size的值为undefined时，默认值：0.5。
+设置操作评级的步长。设置为小于0.1的值时，按默认值显示。与[stepSize](#stepsize)相比，size参数新增了对undefined类型的支持。当size的值为undefined时，默认值：0.5。设置的评分值会规整到stepSize的整数倍（四舍五入到最近的整数倍）。
 
 **起始版本：** 18
 

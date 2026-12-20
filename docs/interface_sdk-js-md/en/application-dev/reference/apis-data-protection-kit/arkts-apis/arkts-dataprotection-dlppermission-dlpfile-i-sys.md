@@ -4,7 +4,7 @@
 export interface DLPFile
 ```
 
-Provides APIs for managing DLP files. A **DLPFile** instance indicates a DLP file object. You can use [generateDLPFile](arkts-dataprotection-dlppermission-generatedlpfile-f-sys.md#generatedlpfile-1) or [openDLPFile](arkts-dataprotection-dlppermission-opendlpfile-f-sys.md#opendlpfile-1) to obtain a **DLPFile** instance. The **DLPFile** object represents an opened DLP file handle, which encapsulates all operation APIs for DLP files. After using the object, the system must call the [closeDLPFile](#closedlpfile) API to release resources to prevent file handle leaks. Authorization is required when the **DLPFile** object is transferred across processes.
+Provides APIs for managing DLP files. A **DLPFile** instance indicates a DLP file object. You can use [generateDLPFile()](arkts-dataprotection-dlppermission-generatedlpfile-f-sys.md#generatedlpfile-1) or [openDLPFile()](arkts-dataprotection-dlppermission-opendlpfile-f-sys.md#opendlpfile-1) to obtain a **DLPFile** instance. The **DLPFile** object represents an opened DLP file handle, which encapsulates all operation APIs for DLP files. After using the object, the system must call the [closeDLPFile()](#closedlpfile) API to release resources to prevent file handle leaks. Authorization is required when the **DLPFile** object is transferred across processes.
 
 **Since:** 10
 
@@ -28,7 +28,7 @@ addDLPLinkFile(linkFileName: string): Promise<void>
 
 Adds a link file to the Filesystem in Userspace (FUSE). FUSE allows you to implement custom logic of the file system in user space. The link file is a virtual file in the FUSE, which is used to map to the DLP file. The read and write on the link file will be synchronized to the actual DLP file. This API uses a promise to return the result.
 
-After calling **addDLPLinkFile** to add a link file, the system needs to call [deleteDLPLinkFile](#deletedlplinkfile-1) to remove the DLP link file.
+After calling [addDLPLinkFile()](#adddlplinkfile-1) to add a link file, the system needs to call [deleteDLPLinkFile()](#deletedlplinkfile-1) to remove the DLP link file.
 
 When a DLP application needs to access a DLP file using a standard file API, it can add a link file as the virtual plaintext file to map the DLP file, and then perform read and write on the link file as it does on a common file.
 
@@ -109,7 +109,7 @@ addDLPLinkFile(linkFileName: string, callback: AsyncCallback<void>): void
 
 Adds a link file to the FUSE. This API uses an asynchronous callback to return the result. After this API is successfully called, a virtual file used to map the DLP file is created in the FUSE.
 
-After calling **addDLPLinkFile** to add a link file, the system needs to call [deleteDLPLinkFile](#deletedlplinkfile-1) to remove the DLP link file.
+After calling [addDLPLinkFile()](#adddlplinkfile-1) to add a link file, the system needs to call [deleteDLPLinkFile()](#deletedlplinkfile-1) to remove the DLP link file.
 
 This API is called when a DLP application needs to access a DLP file using a standard file API.
 
@@ -188,7 +188,7 @@ closeDLPFile(): Promise<void>
 
 Closes a **DLPFile** object. This API uses a promise to return the result.
 
-After calling [generateDLPFile](arkts-dataprotection-dlppermission-generatedlpfile-f-sys.md#generatedlpfile-1) /[openDLPFile](arkts-dataprotection-dlppermission-opendlpfile-f-sys.md#opendlpfile-1) to return a **DLPFile** object, the system must call **closeDLPFile()** to release resources after using the object.
+After calling [generateDLPFile()](arkts-dataprotection-dlppermission-generatedlpfile-f-sys.md#generatedlpfile-1) /[openDLPFile()](arkts-dataprotection-dlppermission-opendlpfile-f-sys.md#opendlpfile-1) to return a **DLPFile** object, the system must call [closeDLPFile()](#closedlpfile) to release resources after using the object.
 
 This API is used when the file owner decides to close a DLP file.
 
@@ -265,7 +265,7 @@ closeDLPFile(callback: AsyncCallback<void>): void
 
 Closes a **DLPFile** object. This API uses an asynchronous callback to return the result.
 
-After calling **openDLPFile()** to return a **DLPFile** object, the system must call **closeDLPFile()** to release resources after using the object.
+After calling [openDLPFile()](arkts-dataprotection-dlppermission-opendlpfile-f-sys.md#opendlpfile-1) to return a **DLPFile** object, the system must call [closeDLPFile()](#closedlpfile) to release resources after using the object.
 
 This API is used when the file owner decides to close a DLP file.
 
@@ -346,7 +346,7 @@ deleteDLPLinkFile(linkFileName: string): Promise<void>
 
 Deletes a link file from the FUSE. This API uses a promise to return the result. After the API is successfully called, the specified link file is deleted from the FUSE.
 
-Before calling **deleteDLPLinkFile**, the system must call [addDLPLinkFile](#adddlplinkfile-1) to add a DLP link file.
+Before calling [deleteDLPLinkFile()](#deletedlplinkfile-1), the system must call [addDLPLinkFile()](#adddlplinkfile-1) to add a DLP link file.
 
 This API is used to clear the link file mapping after DLP file access is complete.
 
@@ -428,7 +428,7 @@ deleteDLPLinkFile(linkFileName: string, callback: AsyncCallback<void>): void
 
 Deletes a link file from the FUSE. This API uses an asynchronous callback to return the result. After the API is successfully called, the specified link file is deleted from the FUSE.
 
-Before calling **deleteDLPLinkFile**, the system must call [addDLPLinkFile](#adddlplinkfile-1) to add a DLP link file.
+Before calling [deleteDLPLinkFile()](#deletedlplinkfile-1), the system must call [addDLPLinkFile()](#adddlplinkfile-1) to add a DLP link file.
 
 This API is used to clear the link file mapping after DLP file access is complete.
 
@@ -845,7 +845,7 @@ resumeFuseLink(): Promise<void>
 
 Resumes the read and write on the FUSE. This API uses a promise to return the result. After the API is successfully called, the read and write on the link file are resumed.
 
-This API can be called to resume read and write only after [stopFuseLink](#stopfuselink) is called to stop the read and write operations.
+This API can be called to resume read and write only after [stopFuseLink()](#stopfuselink) is called to stop the read and write operations.
 
 After the link file is replaced, the read and write need to be resumed for normal file access.
 
@@ -921,7 +921,7 @@ resumeFuseLink(callback: AsyncCallback<void>): void
 
 Resumes the read and write on the FUSE. This API uses an asynchronous callback to return the result. After the API is successfully called, the read and write on the link file are resumed.
 
-This API can be called to resume read and write only after [stopFuseLink](#stopfuselink) is called to stop the read and write operations.
+This API can be called to resume read and write only after [stopFuseLink()](#stopfuselink) is called to stop the read and write operations.
 
 After the link file is replaced, the read and write need to be resumed.
 
@@ -1001,7 +1001,7 @@ stopFuseLink(): Promise<void>
 
 Stops the read and write on the FUSE. This API uses a promise to return the result. After the API is successfully called, the read and write on the link file are stopped.
 
-After calling **stopFuseLink** to stop the read and write operations on the FUSE, the system must call [resumeFuseLink](#resumefuselink) to resume the read and write operations.
+After calling [stopFuseLink()](#stopfuselink) to stop the read and write operations on the FUSE, the system must call [resumeFuseLink()](#resumefuselink) to resume the read and write operations.
 
 Before deleting a link file, stop the read and write to ensure secure file operations.
 
@@ -1075,7 +1075,7 @@ stopFuseLink(callback: AsyncCallback<void>): void
 
 Stops the read and write on the FUSE. This API uses an asynchronous callback to return the result. After the API is successfully called, the read and write on the link file are stopped.
 
-After calling **stopFuseLink** to stop the read and write operations on the FUSE, the system must call [resumeFuseLink](#resumefuselink) to resume the read and write operations.
+After calling [stopFuseLink()](#stopfuselink) to stop the read and write operations on the FUSE, the system must call [resumeFuseLink()](#resumefuselink) to resume the read and write operations.
 
 Before deleting a link file, stop the read and write.
 

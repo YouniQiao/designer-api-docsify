@@ -200,6 +200,11 @@ contentModifier(modifier: ContentModifier<SliderConfiguration>)
 
 Creates a content modifier.
 
+> **NOTE:** 
+> 
+> - After **contentModifier** is set, taps and gesture sliding within the custom area do not trigger the **onChange** event of the original **Slider** component.
+> - The **onChange** event of the original **Slider** component can be triggered only when the **triggerChange** function is called with correct parameter values.
+
 **Since:** 12
 
 **Model restriction:** This API can be used only in the stage model.
