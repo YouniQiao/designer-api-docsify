@@ -9,7 +9,7 @@
 - [Arkui (2150)](interface_sdk-js-md/en/application-dev/reference/apis-arkui/arkts-apis/arkts-arkui-animation-windowanimationmanager.md)
 - [Arkweb (157)](interface_sdk-js-md/en/application-dev/reference/apis-arkweb/arkts-apis/arkts-arkweb-web-neterrorlist.md)
 - [Asset Store Kit (52)](interface_sdk-js-md/en/application-dev/reference/apis-asset-store-kit/arkts-apis/arkts-assetstore-security-asset.md)
-- [Audio Kit (324)](interface_sdk-js-md/en/application-dev/reference/apis-audio-kit/arkts-apis/arkts-audio-multimedia-audio.md)
+- [Audio Kit (327)](interface_sdk-js-md/en/application-dev/reference/apis-audio-kit/arkts-apis/arkts-audio-multimedia-audio.md)
 - [Automatic Scene Configuration Kit (10)](interface_sdk-js-md/en/application-dev/reference/apis-automatic-scene-configuration-kit/arkts-apis/arkts-automaticsceneconfiguration-customization-assessment.md)
 - [Avcodec Kit (63)](interface_sdk_c-md/en/application-dev/reference/apis-avcodec-kit/c-apis/capi-avcodec-kit-core.md)
 - [Avsession Kit (228)](interface_sdk-js-md/en/application-dev/reference/apis-avsession-kit/arkts-apis/arkts-avsession-app-ability-mediacontrolextensionability.md)

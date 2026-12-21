@@ -18,6 +18,97 @@ Provides recording strategy management, including collaborative recording and re
 import { audio } from '@kit.AudioKit';
 ```
 
+## getCurrentCollaborativeRecordingConfiguration
+
+```TypeScript
+getCurrentCollaborativeRecordingConfiguration(): CollaborativeRecordingConfiguration
+```
+
+Gets the current collaborative recording configuration.
+
+**Since:** 26.0.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioRecordingManager-getCurrentCollaborativeRecordingConfiguration(): CollaborativeRecordingConfiguration--><!--Device-AudioRecordingManager-getCurrentCollaborativeRecordingConfiguration(): CollaborativeRecordingConfiguration-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Capturer
+
+**System API:** This is a system API.
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| [CollaborativeRecordingConfiguration](arkts-audio-audio-collaborativerecordingconfiguration-i-sys.md) | Collaborative recording configuration, if the feature is enabled, the return value will contain the audio device information. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Caller is not a system application. |
+| [6800301](../errorcode-audio.md#6800301-system-error) | Audio service error occurs, like service died. |
+
+## getSupportedCollaborativeRecordingDevices
+
+```TypeScript
+getSupportedCollaborativeRecordingDevices(): AudioDeviceDescriptors
+```
+
+Gets the audio devices that support collaborative recording.
+
+**Since:** 26.0.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioRecordingManager-getSupportedCollaborativeRecordingDevices(): AudioDeviceDescriptors--><!--Device-AudioRecordingManager-getSupportedCollaborativeRecordingDevices(): AudioDeviceDescriptors-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Capturer
+
+**System API:** This is a system API.
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| [AudioDeviceDescriptors](arkts-audio-audio-audiodevicedescriptors-t.md) | Devices that support collaborative recording. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Caller is not a system application. |
+
+## isCollaborativeRecordingEnabled
+
+```TypeScript
+isCollaborativeRecordingEnabled(): boolean
+```
+
+Checks whether this device enabled collaborative recording.
+
+**Since:** 26.0.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioRecordingManager-isCollaborativeRecordingEnabled(): boolean--><!--Device-AudioRecordingManager-isCollaborativeRecordingEnabled(): boolean-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Capturer
+
+**System API:** This is a system API.
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| boolean | Whether this device enabled collaborative recording. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Caller is not a system application. |
+
 ## offSystemRecordControllerEnabledChange
 
 ```TypeScript
@@ -106,3 +197,45 @@ audioRecordingManager.onSystemRecordControllerEnabledChange((changeInfo: audio.S
 ```
 
 <!--DelEnd-->
+
+## setCollaborativeRecordingEnabledForDevices
+
+```TypeScript
+setCollaborativeRecordingEnabledForDevices(enable: boolean, devices: AudioDeviceDescriptors): Promise<void>
+```
+
+Sets collaborative recording enabled for specific audio devices.
+
+**Since:** 26.0.0
+
+**Required permissions:** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioRecordingManager-setCollaborativeRecordingEnabledForDevices(enable: boolean, devices: AudioDeviceDescriptors): Promise<void>--><!--Device-AudioRecordingManager-setCollaborativeRecordingEnabledForDevices(enable: boolean, devices: AudioDeviceDescriptors): Promise<void>-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Core
+
+**System API:** This is a system API.
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| enable | boolean | Yes | True to enable collaborative recording. |
+| devices | [AudioDeviceDescriptors](arkts-audio-audio-audiodevicedescriptors-t.md) | Yes | Target audio devices for collaborative recording, should use [getSupportedCollaborativeRecordingDevices](#getsupportedcollaborativerecordingdevices) to get. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| Promise&lt;void&gt; | Promise used to return the result. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Caller is not a system application. |
+| [6800101](../errorcode-audio.md#6800101-invalid-parameter) | Parameter verification failed, the devices are invalid. |
+| [6800301](../errorcode-audio.md#6800301-system-error) | Audio service error occurs, like service died. |

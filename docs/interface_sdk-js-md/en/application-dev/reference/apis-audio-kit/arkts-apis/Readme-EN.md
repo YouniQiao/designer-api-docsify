@@ -112,6 +112,8 @@
   - [AudioVolumeManager](arkts-audio-audio-audiovolumemanager-i.md)
   <!--Del-->
   - [AudioVolumeManager(system api)](arkts-audio-audio-audiovolumemanager-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [CollaborativeRecordingConfiguration(system api)](arkts-audio-audio-collaborativerecordingconfiguration-i-sys.md)<!--DelEnd-->
   - [CurrentInputDeviceChangedEvent](arkts-audio-audio-currentinputdevicechangedevent-i.md)
   - [CurrentOutputDeviceChangedEvent](arkts-audio-audio-currentoutputdevicechangedevent-i.md)
   - [DeviceBlockStatusInfo](arkts-audio-audio-deviceblockstatusinfo-i.md)
@@ -120,6 +122,10 @@
   <!--Del-->
   - [InterruptResult(system api)](arkts-audio-audio-interruptresult-i-sys.md)<!--DelEnd-->
   - [MicStateChangeEvent](arkts-audio-audio-micstatechangeevent-i.md)
+  <!--Del-->
+  - [NoiseReductionCapability(system api)](arkts-audio-audio-noisereductioncapability-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [NoiseReductionConfigAction(system api)](arkts-audio-audio-noisereductionconfigaction-i-sys.md)<!--DelEnd-->
   - [NoiseReductionModeChangeInfo](arkts-audio-audio-noisereductionmodechangeinfo-i.md)
   - [SoundCardInfo](arkts-audio-audio-soundcardinfo-i.md)
   - [StreamVolumeEvent](arkts-audio-audio-streamvolumeevent-i.md)

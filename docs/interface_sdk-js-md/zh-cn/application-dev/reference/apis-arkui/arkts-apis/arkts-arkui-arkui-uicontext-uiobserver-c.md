@@ -1288,7 +1288,7 @@ on(type: 'navDestinationUpdate', callback: Callback<observer.NavDestinationInfo>
 
 监听NavDestination组件的状态变化。
 
-**起始版本：** 12
+**起始版本：** 11
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1593,7 +1593,7 @@ on(type: 'routerPageUpdate', callback: Callback<observer.RouterPageInfo>): void
 
 监听router中page页面的状态变化。
 
-**起始版本：** 12
+**起始版本：** 11
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

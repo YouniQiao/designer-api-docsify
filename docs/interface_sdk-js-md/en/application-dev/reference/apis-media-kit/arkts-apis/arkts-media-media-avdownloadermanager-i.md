@@ -561,7 +561,7 @@ Sets the network timeout interval for an HTTP request. If the timeout interval i
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| timeout | number | Yes | Timeout interval, in milliseconds.<br>The value must be an integer. <br>- If the value is greater than 0, it indicates the timeout interval. The value range is (0, +∞). <br>- If the value is less than or equal to 0, there is no timeout limit. You are advised to set a proper timeout interval based on the service scenario to prevent tasks from being suspended for a long time. <br>- If this parameter is not specified, the default timeout interval of 60,000 milliseconds is used. |
+| timeout | number | Yes | Timeout interval, in milliseconds.<br>The value must be an integer. <br>- If the value is greater than 0, it indicates the timeout interval. The value range is (0, +∞). <br>- If the value is less than or equal to 0, there is no timeout limit. You are advised to set a proper timeout interval based on the service scenario to prevent tasks from being suspended for a long time. |
 
 **Examples**
 

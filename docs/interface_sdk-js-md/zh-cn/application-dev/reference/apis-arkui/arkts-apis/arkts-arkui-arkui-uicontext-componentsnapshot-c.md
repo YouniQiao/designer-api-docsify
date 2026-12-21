@@ -36,7 +36,7 @@ createFromBuilder(builder: CustomBuilder, callback: AsyncCallback<image.PixelMap
     delay?: number, checkImageStatus?: boolean, options?: componentSnapshot.SnapshotOptions): void
 ```
 
-传入[CustomBuilder](../arkts-components/arkts-arkui-common-comp-custombuilder-t.md)自定义组件，系统对其进行离屏构建后进行截图。使用callback异步回调。
+传入[CustomBuilder](../arkts-components/arkts-arkui-common-comp-custombuilder-t.md)自定义组件，系统对其进行离屏构建后进行截图，适用于生成未上屏组件预览图、分享卡片或导出临时构建组件图片等场景。使用callback异步回调。
 
 > **说明：** 
 > 
@@ -435,7 +435,7 @@ struct SnapshotExample {
 get(id: string, options?: componentSnapshot.SnapshotOptions): Promise<image.PixelMap>
 ```
 
-获取已加载的组件的截图，传入组件的[组件标识](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md)，找到对应组件进行截图，适用与生成组件预览图、保存或分享局部UI截图等场景。使用Promise异步回调。
+获取已加载的组件的截图，传入组件的[组件标识](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md)，找到对应组件进行截图，适用于生成组件预览图、保存或分享局部UI截图等场景。使用Promise异步回调。
 
 > **说明：** 
 > 
@@ -594,7 +594,7 @@ struct SnapshotColorModeExample {
 getSync(id: string, options?: componentSnapshot.SnapshotOptions): image.PixelMap
 ```
 
-获取已加载的组件的截图。传入组件的[组件标识](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md)，找到对应组件进行截图，同步等待截图完成返回[PixelMap](../../apis-image-kit/arkts-apis/arkts-image-image-pixelmap-i.md)，适用于需要及时获取截图结果或对性能要求不高的场景。本方法会阻塞主线程，请谨慎使用。接口的最大等待时间为3s，如果3s后未返回将会抛出异常。
+获取已加载的组件的截图，传入组件的[组件标识](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md)，找到对应组件进行截图，同步等待截图完成返回[PixelMap](../../apis-image-kit/arkts-apis/arkts-image-image-pixelmap-i.md)，适用于需要即时获取截图结果且对性能要求不高的场景。本方法会阻塞主线程，请谨慎使用。接口的最大等待时间为3s，如果3s后未返回将会抛出异常。
 
 > **说明：** 
 > 

@@ -19,4 +19,4 @@ export declare type NodeIdentity = string | number
 | 类型 | 说明 |
 | --- | --- |
 | string |  |
-| number |  |
+| number | 系统分配的节点唯一标识UniqueID，可通过[getUniqueId](arkts-arkui-framenode-c.md#getuniqueid)获取。 |

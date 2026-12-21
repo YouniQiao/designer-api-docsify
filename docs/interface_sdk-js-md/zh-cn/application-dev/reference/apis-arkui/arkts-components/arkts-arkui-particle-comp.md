@@ -40,7 +40,7 @@ Particle(particles: Particles<
 
 | 名称 | 说明 |
 | --- | --- |
-| [ParticleAttribute](arkts-arkui-particle-comp-attribute.md) | 除支持[通用属性](arkts-arkui-common-comp.md)外还支持以下属性： |
+| [ParticleAttribute](arkts-arkui-particle-comp-attribute.md) | 除支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)外还支持以下属性： |
 
 ### 接口
 

@@ -343,6 +343,80 @@ if (resultSet != undefined) {
 
 <!--DelEnd-->
 
+## getRow
+
+```TypeScript
+getRow(): ValuesBucket
+```
+
+Obtains the values of all columns in the current row.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-DataShareResultSet-getRow(): ValuesBucket--><!--Device-DataShareResultSet-getRow(): ValuesBucket-End-->
+
+**System capability:** SystemCapability.DistributedDataManager.DataShare.Core
+
+**System API:** This is a system API.
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| [ValuesBucket](arkts-arkdata-valuesbucket-t.md) | Returns the values of all columns in the current row. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Not System Application. |
+| 15600000 | Internal error. Possible causes: System error. |
+| 15600001 | The DataShareResultSet instance is already closed. |
+| 15600002 | The DataShareResultSet is empty or the row index is out of bounds. |
+
+## getRows
+
+```TypeScript
+getRows(maxCount: number, position?: number): Promise<ValuesBucket[]>
+```
+
+Obtains the values of all columns in the specified rows. Calling getRows will automatically move the current row of the result set to the row following the last fetched row.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-DataShareResultSet-getRows(maxCount: int, position?: int): Promise<ValuesBucket[]>--><!--Device-DataShareResultSet-getRows(maxCount: int, position?: int): Promise<ValuesBucket[]>-End-->
+
+**System capability:** SystemCapability.DistributedDataManager.DataShare.Core
+
+**System API:** This is a system API.
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| maxCount | number | Yes | Indicates the maximum number of rows to obtain. |
+| position | number | No | Indicates the starting position to obtain data. It must be a non-negative integer. If not specified, data is obtained starting from the current row. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| Promise&lt;[ValuesBucket](arkts-arkdata-valuesbucket-t.md)[]&gt; | Returns the values of all columns of the specified rows. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Not System Application. |
+| 15600000 | Internal error. Possible causes: System error. |
+| 15600001 | The DataShareResultSet instance is already closed. |
+| 15600002 | The DataShareResultSet is empty or the row index is out of bounds. |
+| 15600003 | Invalid arguments. Possible causes: The input arguments are out of the valid range. |
+
 ## getString
 
 ```TypeScript

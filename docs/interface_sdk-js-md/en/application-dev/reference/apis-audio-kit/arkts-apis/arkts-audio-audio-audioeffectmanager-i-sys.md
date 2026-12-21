@@ -129,6 +129,47 @@ Gets the audio separation effect enabled status.
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Caller is not a system application. |
 
+## getNoiseReductionMode
+
+```TypeScript
+getNoiseReductionMode(clientUid: number, device: AudioDeviceDescriptor): NoiseReductionMode
+```
+
+Gets noise reduction mode setting information on current device.
+
+**Since:** 26.0.0
+
+**Required permissions:** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioEffectManager-getNoiseReductionMode(clientUid: int, device: AudioDeviceDescriptor): NoiseReductionMode--><!--Device-AudioEffectManager-getNoiseReductionMode(clientUid: int, device: AudioDeviceDescriptor): NoiseReductionMode-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Core
+
+**System API:** This is a system API.
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| clientUid | number | Yes | Uid of client app that use live recording type currently. |
+| device | [AudioDeviceDescriptor](arkts-audio-audio-audiodevicedescriptor-i.md) | Yes | Device descriptor selected by recording. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| [NoiseReductionMode](arkts-audio-audio-noisereductionmode-e.md) | Noise reduction mode of the current device. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Caller is not a system application. |
+| [6800101](../errorcode-audio.md#6800101-invalid-parameter) | Parameter verification failed. |
+
 ## getSupportedAudioEffectProperty
 
 ```TypeScript
@@ -177,6 +218,46 @@ try {
 ```
 
 <!--DelEnd-->
+
+## getSupportedNoiseReductionModes
+
+```TypeScript
+getSupportedNoiseReductionModes(device: AudioDeviceDescriptor): Array<NoiseReductionMode>
+```
+
+Gets all supported noise reduction mode on current device.
+
+**Since:** 26.0.0
+
+**Required permissions:** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioEffectManager-getSupportedNoiseReductionModes(device: AudioDeviceDescriptor): Array<NoiseReductionMode>--><!--Device-AudioEffectManager-getSupportedNoiseReductionModes(device: AudioDeviceDescriptor): Array<NoiseReductionMode>-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Core
+
+**System API:** This is a system API.
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| device | [AudioDeviceDescriptor](arkts-audio-audio-audiodevicedescriptor-i.md) | Yes | Device descriptor of connected input device. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| Array&lt;[NoiseReductionMode](arkts-audio-audio-noisereductionmode-e.md)&gt; | Supported Noise reduction mode list of the input device. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Caller is not a system application. |
+| [6800101](../errorcode-audio.md#6800101-invalid-parameter) | Parameter verification failed. |
 
 ## isAudioSeparationEffectSupported
 
@@ -292,6 +373,38 @@ audioEffectManager.offAudioSeparationEffectEnabledChange();
 
 <!--DelEnd-->
 
+## offNoiseReductionSettingChange
+
+```TypeScript
+offNoiseReductionSettingChange(device: AudioDeviceDescriptor, callback?: Callback<NoiseReductionConfigAction>): void
+```
+
+Unsubscribes from noise reduction mode setting event callback.
+
+**Since:** 26.0.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioEffectManager-offNoiseReductionSettingChange(device: AudioDeviceDescriptor, callback?: Callback<NoiseReductionConfigAction>): void--><!--Device-AudioEffectManager-offNoiseReductionSettingChange(device: AudioDeviceDescriptor, callback?: Callback<NoiseReductionConfigAction>): void-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Core
+
+**System API:** This is a system API.
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| device | [AudioDeviceDescriptor](arkts-audio-audio-audiodevicedescriptor-i.md) | Yes | Descriptor of external connected device. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[NoiseReductionConfigAction](arkts-audio-audio-noisereductionconfigaction-i-sys.md)&gt; | No | Callback for noise reduction mode the device need setting. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Caller is not a system application. |
+| [6800101](../errorcode-audio.md#6800101-invalid-parameter) | Parameter verification failed. |
+
 ## onAudioSeparationEffectAvailableStatusChange
 
 ```TypeScript
@@ -364,6 +477,38 @@ audioEffectManager.onAudioSeparationEffectEnabledChange((isEnabled: boolean) => 
 ```
 
 <!--DelEnd-->
+
+## onNoiseReductionSettingChange
+
+```TypeScript
+onNoiseReductionSettingChange(device: AudioDeviceDescriptor, callback: Callback<NoiseReductionConfigAction>): void
+```
+
+Subscribes to noise reduction mode setting event callback.
+
+**Since:** 26.0.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioEffectManager-onNoiseReductionSettingChange(device: AudioDeviceDescriptor, callback: Callback<NoiseReductionConfigAction>): void--><!--Device-AudioEffectManager-onNoiseReductionSettingChange(device: AudioDeviceDescriptor, callback: Callback<NoiseReductionConfigAction>): void-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Core
+
+**System API:** This is a system API.
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| device | [AudioDeviceDescriptor](arkts-audio-audio-audiodevicedescriptor-i.md) | Yes | Descriptor of external connected device to set noise reduction mode. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[NoiseReductionConfigAction](arkts-audio-audio-noisereductionconfigaction-i-sys.md)&gt; | Yes | Noise reduction mode the device need setting. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Caller is not a system application. |
+| [6800101](../errorcode-audio.md#6800101-invalid-parameter) | Parameter verification failed. |
 
 ## setAudioEffectProperty
 
@@ -534,3 +679,74 @@ audioEffectManager.setAudioSeparationEffectVolume(audio.AudioSeparationVolumeTyp
 ```
 
 <!--DelEnd-->
+
+## setNoiseReductionMode
+
+```TypeScript
+setNoiseReductionMode(clientUid: number, device: AudioDeviceDescriptor, noiseReductionMode: NoiseReductionMode): void
+```
+
+Sets noise reduction mode on current device.
+
+**Since:** 26.0.0
+
+**Required permissions:** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioEffectManager-setNoiseReductionMode(clientUid: int, device: AudioDeviceDescriptor, noiseReductionMode: NoiseReductionMode): void--><!--Device-AudioEffectManager-setNoiseReductionMode(clientUid: int, device: AudioDeviceDescriptor, noiseReductionMode: NoiseReductionMode): void-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Core
+
+**System API:** This is a system API.
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| clientUid | number | Yes | Uid of client app that uses live recording type currently. |
+| device | [AudioDeviceDescriptor](arkts-audio-audio-audiodevicedescriptor-i.md) | Yes | Device descriptor selected by recording. |
+| noiseReductionMode | [NoiseReductionMode](arkts-audio-audio-noisereductionmode-e.md) | Yes | Noise reduction mode need to set on current device. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Caller is not a system application. |
+| [6800101](../errorcode-audio.md#6800101-invalid-parameter) | Parameter verification failed. |
+| [6800301](../errorcode-audio.md#6800301-system-error) | Live audio capture service exception. Indicates an internal failure in the audio service during live stream creation, start, read, stop, release, or noise reduction handling. |
+
+## updateDeviceNoiseReductionCapability
+
+```TypeScript
+updateDeviceNoiseReductionCapability(capability: NoiseReductionCapability): void
+```
+
+Updates noise reduction mode ability to audio framework when an external device connected.
+
+**Since:** 26.0.0
+
+**Required permissions:** [ohos.permission.MANAGE_SYSTEM_AUDIO_EFFECTS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_system_audio_effects)
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioEffectManager-updateDeviceNoiseReductionCapability(capability: NoiseReductionCapability): void--><!--Device-AudioEffectManager-updateDeviceNoiseReductionCapability(capability: NoiseReductionCapability): void-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Core
+
+**System API:** This is a system API.
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| capability | [NoiseReductionCapability](arkts-audio-audio-noisereductioncapability-i-sys.md) | Yes | Noise reduction capability of external device, including device descriptor and modes the device supports. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Caller is not a system application. |
+| [6800101](../errorcode-audio.md#6800101-invalid-parameter) | Parameter verification failed. |

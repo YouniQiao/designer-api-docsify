@@ -244,7 +244,7 @@ off(type: 'navDestinationUpdate', options: { navigationId: ResourceStr }, callba
 
 Removes a callback function that was previously registered with `on()`.
 
-**Since:** 12
+**Since:** 11
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -1209,7 +1209,7 @@ on(type: 'navDestinationUpdate', options: { navigationId: ResourceStr }, callbac
 
 Subscribes to status changes of this **NavDestination** component.
 
-**Since:** 12
+**Since:** 11
 
 **Model restriction:** This API can be used only in the stage model.
 

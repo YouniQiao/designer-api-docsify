@@ -172,9 +172,7 @@ Adds transition animations for state changes in closure code.
 > 
 > the component is being destroyed, so animations should not be used.
 > 
-> - When a component appears or disappears, animation effects can be added through
-> 
-> [component transition](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md).
+> - When a component appears or disappears, animation effects can be added through [component transition](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md).
 > 
 > - For properties that component transitions do not support, refer to
 > 

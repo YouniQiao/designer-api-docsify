@@ -797,7 +797,7 @@ getSupportedNoiseReductionModes(): Array<NoiseReductionMode>
 
 Gets all the supported noise reduction modes for current device platform. Currently the noise reduction effect is only supported when using [SOURCE_TYPE_VOICE_MESSAGE](arkts-audio-audio-sourcetype-e.md#source_type_voice_message), other supported usage may be extened later. The supported modes will only consider the audio format and device platform, audio input device and stream concurrency will not be considered.
 
-Obtains the recording noise reduction mode supported by the current device. The application can call [setNoiseReductionMode](#setnoisereductionmode) to set the noise reduction mode to be switched. The NR modes in some scenarios can be set only by the system. These modes are not returned by this API. The application can sense the noise reduction mode currently selected by the system through [getNoiseReductionMode](#getnoisereductionmode) and [onNoiseReductionModeChanged](#onnoisereductionmodechanged).
+Obtains the recording noise reduction mode supported by the current device. The application can call setNoiseReductionMode to set the noise reduction mode to be switched. The NR modes in some scenarios can be set only by the system. These modes are not returned by this API. The application can sense the noise reduction mode currently selected by the system through getNoiseReductionMode and [onNoiseReductionModeChanged](#onnoisereductionmodechanged).
 
 **Since:** 26.0.0
 
@@ -1491,7 +1491,7 @@ audioCapturer.start((err: BusinessError) => {
 onNoiseReductionModeChanged(callback: Callback<NoiseReductionModeChangeInfo>): void
 ```
 
-Subscribes to the noise reduction mode change event, which is triggered when the noise reduction mode of the audio capturer changes. The change may be triggered by the user switching the noise reduction mode through the system recording control panel, the application calling the [setNoiseReductionMode](#setnoisereductionmode) API, or system adjustments caused by device changes or concurrent recording stream conflicts. For details, see [NoiseReductionModeChangeReason](arkts-audio-audio-noisereductionmodechangereason-e.md).
+Subscribes to the noise reduction mode change event, which is triggered when the noise reduction mode of the audio capturer changes. The change may be triggered by the user switching the noise reduction mode through the system recording control panel, the application calling the setNoiseReductionMode API, or system adjustments caused by device changes or concurrent recording stream conflicts. For details, see [NoiseReductionModeChangeReason](arkts-audio-audio-noisereductionmodechangereason-e.md).
 
 Use case: This API is applicable to scenarios where the application needs to detect noise reduction mode changes in real time, such as live streaming([SOURCE_TYPE_LIVE](arkts-audio-audio-sourcetype-e.md#source_type_live)), microphone recording([SOURCE_TYPE_MIC](arkts-audio-audio-sourcetype-e.md#source_type_mic)), video recording([SOURCE_TYPE_CAMCORDER](arkts-audio-audio-sourcetype-e.md#source_type_camcorder)), VoIP([SOURCE_TYPE_VOICE_COMMUNICATION](arkts-audio-audio-sourcetype-e.md#source_type_voice_communication)), and voice messages([SOURCE_TYPE_VOICE_MESSAGE](arkts-audio-audio-sourcetype-e.md#source_type_voice_message)). After detecting the change of the noise reduction mode, the application can determine whether to disable its own noise reduction algorithm based on the actual situation to achieve the optimal end-to-end noise reduction experience. Constraints: Multiple subscriptions with different callback objects are all retained, and callbacks are invoked sequentially in subscription order. Do not call **AudioCapturer** APIs in the callback.
 
@@ -1721,7 +1721,7 @@ audioCapturer.setMuteHint(true).then(() => {
 setNoiseReductionMode(noiseReductionMode: NoiseReductionMode): void
 ```
 
-Sets noise reduction mode for current audio capturer. The supported mode should be obtained by [getSupportedNoiseReductionModes](#getsupportednoisereductionmodes). The actual effect may vary from different audio devices, and will be invalid when there are multiple recording streams running simultaneously. The mode can only be changed in created and stopped state.
+Sets noise reduction mode for current audio capturer. The supported mode should be obtained by getSupportedNoiseReductionModes. The actual effect may vary from different audio devices, and will be invalid when there are multiple recording streams running simultaneously. The mode can only be changed in created and stopped state.
 
 Sets the noise reduction mode of the current recording stream. You are advised to call [getSupportedNoiseReductionModes](#getsupportednoisereductionmodes) to obtain the NR mode supported by the current recording stream, and then call this API to set the NR mode.
 

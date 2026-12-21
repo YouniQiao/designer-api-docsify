@@ -135,7 +135,10 @@ import { audio } from '@kit.AudioKit';
 | [AudioSuiteFeatureVersionInfo](arkts-audio-audio-audiosuitefeatureversioninfo-i-sys.md) | Defines the version information of audio suite features. |
 | [AudioVolumeGroupManager](arkts-audio-audio-audiovolumegroupmanager-i-sys.md) | This interface implements volume management for an audio group. |
 | [AudioVolumeManager](arkts-audio-audio-audiovolumemanager-i-sys.md) | This interface implements audio volume management. |
+| [CollaborativeRecordingConfiguration](arkts-audio-audio-collaborativerecordingconfiguration-i-sys.md) | Describes the collaborative recording configuration. |
 | [InterruptResult](arkts-audio-audio-interruptresult-i-sys.md) | Describes audio interrupt operation results. |
+| [NoiseReductionCapability](arkts-audio-audio-noisereductioncapability-i-sys.md) | Info of External device supporting noise reduction ability. |
+| [NoiseReductionConfigAction](arkts-audio-audio-noisereductionconfigaction-i-sys.md) | Noise reduction config action. |
 | [SystemRecordControllerChangeInfo](arkts-audio-audio-systemrecordcontrollerchangeinfo-i-sys.md) | Defines the information carried when the system recording controller state changes. It includes the enable status, application UID and expected audio source type. |
 | [SystemVolumeFilter](arkts-audio-audio-systemvolumefilter-i-sys.md) | Describes the system volume filter. |
 | [TonePlayer](arkts-audio-audio-toneplayer-i-sys.md) | Provides APIs for tone playing. |
