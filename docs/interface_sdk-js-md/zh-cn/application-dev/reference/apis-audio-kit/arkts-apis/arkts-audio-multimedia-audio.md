@@ -99,6 +99,7 @@ import { audio } from '@kit.AudioKit';
 | 名称 | 说明 |
 | --- | --- |
 | [ActiveStreamVolumeInfo](arkts-audio-audio-activestreamvolumeinfo-i-sys.md) | 活动音频流的音量信息。 |
+| [ActiveVolumeTypeAndDeviceInfo](arkts-audio-audio-activevolumetypeanddeviceinfo-i-sys.md) | 活跃音量类型及其对应的设备信息。 |
 | [AppIdInfo](arkts-audio-audio-appidinfo-i-sys.md) | 应用ID信息，包含应用的UID（标识应用身份）、PID（标识运行中的进程）、Token ID（用于常规身份识别与权限校验）和FullToken ID（携带应用完整身份权限信息，用于原始应用溯源与全链路权限校验）。 |
 | [AsrProcessingController](arkts-audio-audio-asrprocessingcontroller-i-sys.md) | 自动语音识别（ASR）处理控制器，提供回声消除、噪音抑制、耳语检测、音频通路控制等能力。主要用于语音助手场景，实现自定义控制语音数据处理效果功能。 |
 | [AudioCapturer](arkts-audio-audio-audiocapturer-i-sys.md) | 提供音频采集的相关接口。在使用AudioCapturer的接口之前，需先通过[createAudioCapturer](arkts-audio-audio-createaudiocapturer-f.md#createaudiocapturer-1)获取AudioCapturer实例。 |
@@ -160,6 +161,7 @@ import { audio } from '@kit.AudioKit';
 | 名称 | 说明 |
 | --- | --- |
 | [ActiveStreamsVolumeInfoArray](arkts-audio-audio-activestreamsvolumeinfoarray-t-sys.md) | ActiveStreamVolumeInfo数组。 |
+| [ActiveVolumeTypeAndDeviceInfoArray](arkts-audio-audio-activevolumetypeanddeviceinfoarray-t-sys.md) | 包含了若干个ActiveVolumeTypeAndDeviceInfo元素，每个元素代表一种活跃音量类型及其对应的设备信息。 |
 | [AudioSuiteFeatureStatusInfoArray](arkts-audio-audio-audiosuitefeaturestatusinfoarray-t-sys.md) | 定义音频编创特性的状态信息数组。 |
 | [StreamUsageArray](arkts-audio-audio-streamusagearray-t-sys.md) | 音频类型数组 |
 | [VolumeGroupInfos](arkts-audio-audio-volumegroupinfos-t-sys.md) | 数组类型，[VolumeGroupInfo](arkts-audio-audio-volumegroupinfo-i-sys.md)数组，只读。 |

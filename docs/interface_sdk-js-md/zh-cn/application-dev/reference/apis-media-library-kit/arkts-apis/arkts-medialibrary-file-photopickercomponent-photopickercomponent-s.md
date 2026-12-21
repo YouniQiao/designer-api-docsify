@@ -217,6 +217,26 @@ onItemClickedNotify?: ItemClickedNotifyCallback
 
 **系统能力：** SystemCapability.FileManagement.PhotoAccessHelper.Core
 
+## onItemLongPressed
+
+```TypeScript
+onItemLongPressed?: ItemLongPressedCallback
+```
+
+用户在宫格界面长按图片时触发的回调。
+
+**类型：** [ItemLongPressedCallback](arkts-medialibrary-itemlongpressedcallback-t.md)
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-PhotoPickerComponent-onItemLongPressed?: ItemLongPressedCallback--><!--Device-PhotoPickerComponent-onItemLongPressed?: ItemLongPressedCallback-End-->
+
+**系统能力：** SystemCapability.FileManagement.PhotoAccessHelper.Core
+
 ## onMovingPhotoBadgeStateChanged
 
 ```TypeScript

@@ -147,6 +147,30 @@ async function onPickerStateChange(context: common.Context) {
 }
 ```
 
+## offPickerStateChangeForId
+
+```TypeScript
+offPickerStateChangeForId(callback?: Callback<AVCastPickerStateWithId>) : void
+```
+
+This command is used to cancel the monitoring of half-modal window change events.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
+
+<!--Device-AVCastPickerHelper-offPickerStateChangeForId(callback?: Callback<AVCastPickerStateWithId>) : void--><!--Device-AVCastPickerHelper-offPickerStateChangeForId(callback?: Callback<AVCastPickerStateWithId>) : void-End-->
+
+**System capability:** SystemCapability.Multimedia.AVSession.AVCast
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[AVCastPickerStateWithId](arkts-avsession-avsession-avcastpickerstatewithid-i.md)&gt; | No | This command is used to cancel the monitoring of half-modal window change events. If callback is specified, the corresponding listening can be canceled. If callback is not specified, all event listening is canceled. |
+
 ## on('pickerStateChange')
 
 ```TypeScript
@@ -191,6 +215,30 @@ async function onPickerStateChange(context: common.Context) {
   });
 }
 ```
+
+## onPickerStateChangeForId
+
+```TypeScript
+onPickerStateChangeForId(callback: Callback<AVCastPickerStateWithId>) : void
+```
+
+Registers the Picker status listener. The Picker triggers a callback when the page appears or closes. This interface is used to monitor the status of a specific picker.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
+
+<!--Device-AVCastPickerHelper-onPickerStateChangeForId(callback: Callback<AVCastPickerStateWithId>) : void--><!--Device-AVCastPickerHelper-onPickerStateChangeForId(callback: Callback<AVCastPickerStateWithId>) : void-End-->
+
+**System capability:** SystemCapability.Multimedia.AVSession.AVCast
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[AVCastPickerStateWithId](arkts-avsession-avsession-avcastpickerstatewithid-i.md)&gt; | Yes | The callback function is used to listen to the status change of a picker. |
 
 ## resetCommunicationDevice
 

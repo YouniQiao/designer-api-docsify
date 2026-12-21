@@ -4,7 +4,7 @@
 export enum HuksExternalPinAuthState
 ```
 
-枚举PIN认证的状态
+表示UKey PIN码管理的状态值的枚举。
 
 **起始版本：** 22
 
@@ -18,7 +18,7 @@ export enum HuksExternalPinAuthState
 HUKS_EXT_CRYPTO_PIN_AUTH_SUCCEEDED = 1
 ```
 
-PIN认证成功
+UKey PIN认证成功。
 
 **起始版本：** 22
 
@@ -32,7 +32,7 @@ PIN认证成功
 HUKS_EXT_CRYPTO_PIN_LOCKED = 2
 ```
 
-UKey PIN码已锁定
+UKey PIN已锁定。
 
 **起始版本：** 22
 

@@ -141,6 +141,44 @@ audioVolumeManager.forceVolumeKeyControlType(volumeTypeDefault, durationToCancel
 
 <!--DelEnd-->
 
+## forceVolumeKeyControlType
+
+```TypeScript
+forceVolumeKeyControlType(volumeType: AudioVolumeType, duration: number,
+      outputDevice: AudioDeviceDescriptor): void
+```
+
+设置音量键调节类型。
+
+**起始版本：** 26.1.0
+
+**需要权限：** [ohos.permission.MODIFY_AUDIO_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmodify_audio_settings)
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-AudioVolumeManager-forceVolumeKeyControlType(volumeType: AudioVolumeType, duration: int,      outputDevice: AudioDeviceDescriptor): void--><!--Device-AudioVolumeManager-forceVolumeKeyControlType(volumeType: AudioVolumeType, duration: int,      outputDevice: AudioDeviceDescriptor): void-End-->
+
+**系统能力：** SystemCapability.Multimedia.Audio.Volume
+
+**系统接口：** 此接口为系统接口。
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| volumeType | [AudioVolumeType](arkts-audio-audio-audiovolumetype-e.md) | 是 | 应用程序期望控制的音频音量类型。 |
+| duration | number | 是 | 无音量键事件时，控制音量类型的持续时间，单位为秒（s），取值范围为[-1, 10]。当计时器到期时，强制音量类型设置将被取消，最大持续时间不得超过10秒。<br>如果持续时间设置为-1，则取消该设置。 |
+| outputDevice | [AudioDeviceDescriptor](arkts-audio-audio-audiodevicedescriptor-i.md) | 是 | 输出设备，用于指定调节该输出设备的音量。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
+| [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
+| [6800101](../errorcode-audio.md#6800101-无效入参) | Parameter verification failed. |
+| [6800301](../errorcode-audio.md#6800301-系统处理异常) | Crash or blocking occurs in system process. |
+
 ## getActiveStreamsVolumeInfo
 
 ```TypeScript
@@ -171,6 +209,37 @@ getActiveStreamsVolumeInfo(): ActiveStreamsVolumeInfoArray
 | --- | --- |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not system App. |
 | [6800301](../errorcode-audio.md#6800301-系统处理异常) | System error, crash or blocking occurs in system process. |
+
+## getActiveVolumeTypeAndDeviceInfoList
+
+```TypeScript
+getActiveVolumeTypeAndDeviceInfoList(): ActiveVolumeTypeAndDeviceInfoArray
+```
+
+查询活跃音量类型列表，包含对应的设备信息。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-AudioVolumeManager-getActiveVolumeTypeAndDeviceInfoList(): ActiveVolumeTypeAndDeviceInfoArray--><!--Device-AudioVolumeManager-getActiveVolumeTypeAndDeviceInfoList(): ActiveVolumeTypeAndDeviceInfoArray-End-->
+
+**系统能力：** SystemCapability.Multimedia.Audio.Volume
+
+**系统接口：** 此接口为系统接口。
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| [ActiveVolumeTypeAndDeviceInfoArray](arkts-audio-audio-activevolumetypeanddeviceinfoarray-t-sys.md) | 返回结果为一个ActiveVolumeTypeAndDeviceInfo数组，包含了当前所有的活跃音量类型及其对应的设备信息。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
+| [6800301](../errorcode-audio.md#6800301-系统处理异常) | Crash or blocking occurs in system process. |
 
 ## getAppVolumePercentageForUid
 
@@ -1535,6 +1604,62 @@ audioVolumeManager.setSystemVolumePercentage(audio.AudioVolumeType.MEDIA, 10).th
 ```
 
 <!--DelEnd-->
+
+## setSystemVolumePercentage
+
+```TypeScript
+setSystemVolumePercentage(volumeType: AudioVolumeType, percentage: number,
+      outputDevice: AudioDeviceDescriptor): Promise<void>
+```
+
+设置指定流的音量百分比（%）。使用Promise异步回调。
+
+> **说明：** 
+> 
+> - 设置指定流的音量百分比时需要使用整数，范围从最小系统音量百分比到100%。
+> 
+> - 音量百分比与音量等级相对应，每个等级对应特定的百分比。
+> 
+> - 当音量等级发生变化时，音量百分比会相应调整，并映射在音量等级的范围内。
+> 
+> - 0等级音量映射为0%，最大音量映射为100%。中间音量等级均匀分布在1至99之间。
+> 
+> - 当音量百分比变化时，音量等级会相应调整。
+
+**起始版本：** 26.1.0
+
+**需要权限：** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-AudioVolumeManager-setSystemVolumePercentage(volumeType: AudioVolumeType, percentage: int,      outputDevice: AudioDeviceDescriptor): Promise<void>--><!--Device-AudioVolumeManager-setSystemVolumePercentage(volumeType: AudioVolumeType, percentage: int,      outputDevice: AudioDeviceDescriptor): Promise<void>-End-->
+
+**系统能力：** SystemCapability.Multimedia.Audio.Volume
+
+**系统接口：** 此接口为系统接口。
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| volumeType | [AudioVolumeType](arkts-audio-audio-audiovolumetype-e.md) | 是 | 音量流类型。 |
+| percentage | number | 是 | 音量百分比，可设置范围的最小值是通过[getMinSystemVolumePercentage](#getminsystemvolumepercentage)接口获取到的音量百分比， 最大值是100。 |
+| outputDevice | [AudioDeviceDescriptor](arkts-audio-audio-audiodevicedescriptor-i.md) | 是 | 输出设备，用于指定调节该输出设备的音量。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
+| [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
+| [6800101](../errorcode-audio.md#6800101-无效入参) | Parameter verification failed. |
+| [6800301](../errorcode-audio.md#6800301-系统处理异常) | Crash or blocking occurs in system process. |
 
 ## setVoipCapturerMuteForUid
 

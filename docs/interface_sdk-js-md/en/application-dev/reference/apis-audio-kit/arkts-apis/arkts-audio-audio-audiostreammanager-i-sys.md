@@ -69,3 +69,34 @@ Obtains information about the stream with the highest specification among stream
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | The caller is not a system application. |
 | [6800101](../errorcode-audio.md#6800101-invalid-parameter) | Parameter verification failed. Ensure that the specified AudioDeviceDescriptor is valid and the device exists. Ensure that the specified uid is valid. |
 | [6800301](../errorcode-audio.md#6800301-system-error) | System error. An unexpected error occurred in audio system. |
+
+## isInSplitCastMode
+
+```TypeScript
+isInSplitCastMode(): boolean
+```
+
+Determine whether to enable audio splitting.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioStreamManager-isInSplitCastMode(): boolean--><!--Device-AudioStreamManager-isInSplitCastMode(): boolean-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Volume
+
+**System API:** This is a system API.
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| boolean | Indicates whether the audio distribution function is enabled. If true is returned, the audio distribution function is enabled. If false is returned, audio distribution is not enabled. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
+| [6800301](../errorcode-audio.md#6800301-system-error) | Crash or blocking occurs in system process. |

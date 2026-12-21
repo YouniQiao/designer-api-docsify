@@ -40,7 +40,7 @@ Compresses the source buffer into the destination buffer. This API uses a promis
 | --- | --- | --- | --- |
 | dest | ArrayBuffer | Yes | Destination buffer. |
 | source | ArrayBuffer | Yes | Source buffer. |
-| sourceLen | number | No | Length of the source data. The default value is **0**. |
+| sourceLen | number | No | Length of the source data in bytes, in the range [0, **source.byteLength**]. The default value is **source.byteLength**. |
 
 **Return value:**
 
@@ -99,7 +99,7 @@ Compresses the source buffer into the destination buffer. This API uses a promis
 | dest | ArrayBuffer | Yes | Destination buffer. |
 | source | ArrayBuffer | Yes | Source buffer. |
 | level | [CompressLevel](arkts-basicservices-zlib-compresslevel-e.md) | Yes | For details, see [CompressLevel](arkts-basicservices-zlib-compresslevel-e.md). |
-| sourceLen | number | No | Length of the source data. The default value is **0**. |
+| sourceLen | number | No | Length of the source data in bytes, in the range [0, **source.byteLength**]. The default value is **source.byteLength**. |
 
 **Return value:**
 
@@ -612,7 +612,7 @@ Initializes a compression stream with the specified compression level, compressi
 | strm | [ZStream](arkts-basicservices-zlib-zstream-i.md) | Yes | For details, see [ZStream<sup>12+</sup>](arkts-basicservices-zlib-zstream-i.md). |
 | level | [CompressLevel](arkts-basicservices-zlib-compresslevel-e.md) | Yes | For details, see [CompressLevel](arkts-basicservices-zlib-compresslevel-e.md). |
 | method | [CompressMethod](arkts-basicservices-zlib-compressmethod-e.md) | Yes | For details, see [CompressMethod](arkts-basicservices-zlib-compressmethod-e.md). |
-| windowBits | number | Yes | Memory window size. The value is restricted in certain range based on the data formats. The options are as follows:<br>Zlib: [1, 15]<br>Gzip: (15, +∞)<br>Raw Deflate: [-15, -1] |
+| windowBits | number | Yes | Controls the window size and specifies the output format. <br>zlib: [8, 15]<br>gzip: [25, 31]<br>Raw DEFLATE: [-15, -9] |
 | memLevel | [MemLevel](arkts-basicservices-zlib-memlevel-e.md) | Yes | For details, see [MemLevel](arkts-basicservices-zlib-memlevel-e.md). |
 | strategy | [CompressStrategy](arkts-basicservices-zlib-compressstrategy-e.md) | Yes | For details, see [CompressStrategy](arkts-basicservices-zlib-compressstrategy-e.md). |
 
@@ -1574,8 +1574,8 @@ Initializes the internal stream state for decompression before using the **infla
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | strm | [ZStream](arkts-basicservices-zlib-zstream-i.md) | Yes | For details, see [ZStream<sup>12+</sup>](arkts-basicservices-zlib-zstream-i.md). |
-| windowBits | number | Yes | Memory window size. The value is restricted in certain range based on the data formats. The options are as follows:<br>Zlib: [1, 15]<br>Gzip: (15, +∞)<br>Raw Deflate: [-15, -1] |
-| window | ArrayBuffer | Yes | Preset window buffer. |
+| windowBits | number | Yes | Base-2 logarithm of the window size in bytes for raw DEFLATE decompression. The value ranges from 8 to 15, inclusive. |
+| window | ArrayBuffer | Yes | Window buffer provided by the caller. It must be at least `2 ** windowBits` bytes. |
 
 **Return value:**
 
@@ -1995,7 +1995,7 @@ Initializes a decompression stream with the specified **windowBits**. This API u
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | strm | [ZStream](arkts-basicservices-zlib-zstream-i.md) | Yes | For details, see [ZStream<sup>12+</sup>](arkts-basicservices-zlib-zstream-i.md). |
-| windowBits | number | Yes | Memory window size. The value is restricted in certain range based on the data formats. The options are as follows:<br>Zlib: [1, 15]<br>Gzip: (15, +∞)<br>Raw Deflate: [-15, -1] |
+| windowBits | number | Yes | Controls the window size and specifies the input format. <br>zlib: [8, 15]<br>gzip: [24, 31]<br>Raw DEFLATE: [-15, -8] |
 
 **Return value:**
 
@@ -2245,7 +2245,7 @@ Resets the status of the specified decompression stream and updates the window s
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | strm | [ZStream](arkts-basicservices-zlib-zstream-i.md) | Yes | For details, see [ZStream<sup>12+</sup>](arkts-basicservices-zlib-zstream-i.md). |
-| windowBits | number | Yes | Memory window size. The value is restricted in certain range based on the data formats. The options are as follows:<br>Zlib: [8, 15]<br>Gzip: [24, 31]<br>Raw Deflate: [-15, -8] |
+| windowBits | number | Yes | Controls the window size and specifies the input format. <br>zlib: [8, 15]<br>gzip: [24, 31]<br>Raw DEFLATE: [-15, -8] |
 
 **Return value:**
 
@@ -2698,7 +2698,7 @@ Decompresses the compressed data into the raw data. This API uses a promise to r
 | --- | --- | --- | --- |
 | dest | ArrayBuffer | Yes | Destination buffer. |
 | source | ArrayBuffer | Yes | Source buffer. |
-| sourceLen | number | No | Length of the source data, in bytes. Defaults to source.byteLength. |
+| sourceLen | number | No | Length of the source data in bytes, in the range [0, **source.byteLength**]. The default value is **source.byteLength**. |
 
 **Return value:**
 
@@ -2763,7 +2763,7 @@ Decompresses the compressed data into the raw data. This API uses a promise to r
 | --- | --- | --- | --- |
 | dest | ArrayBuffer | Yes | Destination buffer. |
 | source | ArrayBuffer | Yes | Source buffer. |
-| sourceLen | number | No | Length of the source data. The default value is **0**. |
+| sourceLen | number | No | Length of the source data in bytes, in the range [0, **source.byteLength**]. The default value is **source.byteLength**. |
 
 **Return value:**
 

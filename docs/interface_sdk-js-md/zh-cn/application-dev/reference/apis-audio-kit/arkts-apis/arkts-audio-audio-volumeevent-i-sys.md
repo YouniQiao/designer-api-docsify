@@ -56,6 +56,26 @@ networkId: string
 
 **系统接口：** 此接口为系统接口。
 
+## outputDevice
+
+```TypeScript
+outputDevice?: AudioDeviceDescriptor
+```
+
+音频输出设备。
+
+**类型：** [AudioDeviceDescriptor](arkts-audio-audio-audiodevicedescriptor-i.md)
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-VolumeEvent-outputDevice?: AudioDeviceDescriptor--><!--Device-VolumeEvent-outputDevice?: AudioDeviceDescriptor-End-->
+
+**系统能力：** SystemCapability.Multimedia.Audio.Volume
+
+**系统接口：** 此接口为系统接口。
+
 ## percentage
 
 ```TypeScript

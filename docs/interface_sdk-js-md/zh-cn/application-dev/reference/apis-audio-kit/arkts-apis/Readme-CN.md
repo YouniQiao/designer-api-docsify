@@ -16,6 +16,8 @@
   <!--Del-->
   - [ActiveStreamVolumeInfo（系统接口）](arkts-audio-audio-activestreamvolumeinfo-i-sys.md)<!--DelEnd-->
   <!--Del-->
+  - [ActiveVolumeTypeAndDeviceInfo（系统接口）](arkts-audio-audio-activevolumetypeanddeviceinfo-i-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [AppIdInfo（系统接口）](arkts-audio-audio-appidinfo-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [AsrProcessingController（系统接口）](arkts-audio-audio-asrprocessingcontroller-i-sys.md)<!--DelEnd-->
@@ -143,6 +145,8 @@
   - [InterruptAction](arkts-audio-audio-interruptaction-i.md)
   <!--Del-->
   - [ActiveStreamsVolumeInfoArray（系统接口）](arkts-audio-audio-activestreamsvolumeinfoarray-t-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [ActiveVolumeTypeAndDeviceInfoArray（系统接口）](arkts-audio-audio-activevolumetypeanddeviceinfoarray-t-sys.md)<!--DelEnd-->
   - [AudioCapturerChangeInfoArray](arkts-audio-audio-audiocapturerchangeinfoarray-t.md)
   - [AudioDeviceDescriptors](arkts-audio-audio-audiodevicedescriptors-t.md)
   - [AudioEffectInfoArray](arkts-audio-audio-audioeffectinfoarray-t.md)

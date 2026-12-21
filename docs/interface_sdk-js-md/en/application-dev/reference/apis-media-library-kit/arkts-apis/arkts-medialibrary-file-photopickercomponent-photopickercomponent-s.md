@@ -221,6 +221,26 @@ Callback when click item. Includes camera items and thumbnail items. Returns ite
 
 **System capability:** SystemCapability.FileManagement.PhotoAccessHelper.Core
 
+## onItemLongPressed
+
+```TypeScript
+onItemLongPressed?: ItemLongPressedCallback
+```
+
+Callback triggered when a user touches and holds an image on the grid screen.
+
+**Type:** [ItemLongPressedCallback](arkts-medialibrary-itemlongpressedcallback-t.md)
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+**Atomic service API:** This API can be used in atomic services since API version 26.1.0.
+
+<!--Device-PhotoPickerComponent-onItemLongPressed?: ItemLongPressedCallback--><!--Device-PhotoPickerComponent-onItemLongPressed?: ItemLongPressedCallback-End-->
+
+**System capability:** SystemCapability.FileManagement.PhotoAccessHelper.Core
+
 ## onMovingPhotoBadgeStateChanged
 
 ```TypeScript

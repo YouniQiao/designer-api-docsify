@@ -186,6 +186,7 @@
   <!--Del-->
   - [AVCastController（系统接口）](arkts-avsession-avsession-avcastcontroller-i-sys.md)<!--DelEnd-->
   - [AVCastPickerOptions](arkts-avsession-avsession-avcastpickeroptions-i.md)
+  - [AVCastPickerStateWithId](arkts-avsession-avsession-avcastpickerstatewithid-i.md)
   - [AVControlCommand](arkts-avsession-avsession-avcontrolcommand-i.md)
   - [AVMediaDescription](arkts-avsession-avsession-avmediadescription-i.md)
   - [AVMetadata](arkts-avsession-avsession-avmetadata-i.md)

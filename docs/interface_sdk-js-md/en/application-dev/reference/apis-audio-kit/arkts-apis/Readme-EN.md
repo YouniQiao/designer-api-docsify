@@ -16,6 +16,8 @@
   <!--Del-->
   - [ActiveStreamVolumeInfo(system api)](arkts-audio-audio-activestreamvolumeinfo-i-sys.md)<!--DelEnd-->
   <!--Del-->
+  - [ActiveVolumeTypeAndDeviceInfo(system api)](arkts-audio-audio-activevolumetypeanddeviceinfo-i-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [AppIdInfo(system api)](arkts-audio-audio-appidinfo-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [AsrProcessingController(system api)](arkts-audio-audio-asrprocessingcontroller-i-sys.md)<!--DelEnd-->
@@ -149,6 +151,8 @@
   - [InterruptAction](arkts-audio-audio-interruptaction-i.md)
   <!--Del-->
   - [ActiveStreamsVolumeInfoArray(system api)](arkts-audio-audio-activestreamsvolumeinfoarray-t-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [ActiveVolumeTypeAndDeviceInfoArray(system api)](arkts-audio-audio-activevolumetypeanddeviceinfoarray-t-sys.md)<!--DelEnd-->
   - [AudioCapturerChangeInfoArray](arkts-audio-audio-audiocapturerchangeinfoarray-t.md)
   - [AudioDeviceDescriptors](arkts-audio-audio-audiodevicedescriptors-t.md)
   - [AudioEffectInfoArray](arkts-audio-audio-audioeffectinfoarray-t.md)

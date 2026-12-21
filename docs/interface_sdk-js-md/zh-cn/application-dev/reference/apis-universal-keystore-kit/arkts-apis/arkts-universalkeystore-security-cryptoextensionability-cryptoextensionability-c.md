@@ -4,7 +4,9 @@
 declare class CryptoExtensionAbility
 ```
 
-Class to be override for external crypto extension ability.
+密钥扩展能力类，提供外部密钥管理扩展所需接口定义，包括打开/关闭资源、PIN码认证管理、密钥会话操作、证书管理、密钥生成与导入、通用操作等接口能力。驱动厂商需继承CryptoExtensionAbility并实现相关接口，通过registerProvider完成能力注册后，由HUKS和证书管理将对应的密钥管理扩展能力开放给应用使用。
+
+CryptoExtensionAbility可以隔离不同的UKey驱动厂商实现的差异。
 
 **起始版本：** 22
 
@@ -29,7 +31,7 @@ onAuthUkeyPin(handle: string, params: Array<huksExternalCrypto.HuksExternalCrypt
       HuksCryptoExtensionParam[]): Promise<HuksCryptoExtensionResult>
 ```
 
-请求Ukey认证PIN码。使用Promise异步回调。
+请求UKey认证PIN码。使用Promise异步回调。
 
 **起始版本：** 22
 
@@ -43,13 +45,13 @@ onAuthUkeyPin(handle: string, params: Array<huksExternalCrypto.HuksExternalCrypt
 | --- | --- | --- | --- |
 | handle | string | 是 | 资源句柄。 |
 | params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; | 是 | params indicates the properties of the operation<br>**适用版本：** 22 - 24 |
-| params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; &#124; [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 操作属性。 |
+| params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; &#124; [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 传入的参数，应用身份通过HUKS_EXT_CRYPTO_TAG_UID参数携带。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;[HuksCryptoExtensionResult](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionresult-i.md)&gt; | Promise对象。当调用成功时，resultCode为0，authState非0，表示认证请求成功。调用失败时，resultCode携带错误码信息。可能返回的错误码值：0 - 调用成功。34800000 - 密钥扩展错误。34800002 - Ukey驱动错误。34800004 - 句柄不存在。34800005 - 句柄不可用。34800006 - Ukey PIN码错误。34800007 - Ukey PIN码被锁 |
+| Promise&lt;[HuksCryptoExtensionResult](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionresult-i.md)&gt; | Promise对象。当调用成功时，resultCode为0，authState非0，表示认证请求成功。调用失败时，resultCode携带错误码信息。可能返回的错误码值：0 - 调用成功。34800000 - 密钥扩展错误。34800002 - Ukey驱动错误。34800004 - 句柄不存在。34800005 - 句柄不可用。34800006 - UKey PIN码错误。34800007 - UKey PIN码被锁 |
 
 **示例**
 
@@ -91,7 +93,7 @@ onClearUkeyPinAuthState(handle: string, params: Array<huksExternalCrypto.HuksExt
 | --- | --- | --- | --- |
 | handle | string | 是 | 资源句柄 |
 | params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; | 是 | params indicates the properties of the operation<br>**适用版本：** 22 -24 |
-| params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; &#124; [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 操作属性。 |
+| params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; &#124; [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 传入的参数，应用身份通过HUKS_EXT_CRYPTO_TAG_UID参数携带。 |
 
 **返回值：**
 
@@ -183,7 +185,7 @@ onEnumCertificates(params?: Array<huksExternalCrypto.HuksExternalCryptoParam> | 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; | 否 | params indicates the properties of the operation<br>**适用版本：** 22 - 24 |
-| params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; &#124; [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 否 | 操作属性 |
+| params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; &#124; [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 否 | 操作属性。默认获取签名类型的证书，也可以通过参数HUKS_EXT_CRYPTO_TAG_PURPOSE指定获取证书类型，支持的类型包括签名验签、加解密等。 |
 
 **返回值：**
 
@@ -229,9 +231,9 @@ onExportCertificate(resourceId: string, params?: Array<huksExternalCrypto.HuksEx
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| resourceId | string | 是 | 资源ID。 |
+| resourceId | string | 是 | 资源ID。会附带在HuksCryptoExtensionCertInfo中。 |
 | params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; | 否 | params indicates the properties of the operation<br>**适用版本：** 22 - 24 |
-| params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; &#124; [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 否 | 操作属性 |
+| params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; &#124; [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 否 | 操作属性。默认获取签名类型的证书，也可以通过参数HUKS_EXT_CRYPTO_TAG_PURPOSE指定获取证书类型，支持的类型包括签名验签、加解密等。 |
 
 **返回值：**
 
@@ -280,7 +282,7 @@ onExportKeyItem(handle: string, params: HuksCryptoExtensionParam[]): Promise<Huk
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | handle | string | 是 | 待导出公钥的资源句柄 |
-| params | [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 导出公钥操作的属性参数。 |
+| params | [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 导出公钥操作的属性参数。必选TAG：HUKS_EXT_CRYPTO_TAG_UID（调用方身份）。 |
 
 **返回值：**
 
@@ -337,13 +339,13 @@ onFinishSession(initHandle: string, params: huks.HuksOptions | HuksCryptoExtensi
 | --- | --- | --- | --- |
 | initHandle | string | 是 | 资源句柄。 |
 | params | [huks.HuksOptions](arkts-universalkeystore-huks-huksoptions-i.md) | 是 | params indicates the properties of the operation<br>**适用版本：** 22 - 24 |
-| params | [huks.HuksOptions](arkts-universalkeystore-huks-huksoptions-i.md) &#124; [HuksCryptoExtensionParams](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparams-i.md) | 是 | 操作属性。 |
+| params | [huks.HuksOptions](arkts-universalkeystore-huks-huksoptions-i.md) &#124; [HuksCryptoExtensionParams](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparams-i.md) | 是 | 传入的参数，应用身份可通过HUKS_EXT_CRYPTO_TAG_UID参数携带，还包括算法参数（算法类型、填充模式等）。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;[HuksCryptoExtensionResult](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionresult-i.md)&gt; | Promise对象。当调用成功时，resultCode为0。调用失败时，resultCode携带错误码信息。可能返回的错误码值：0 - 调用成功。34800000 - 密钥扩展错误。34800002 - Ukey驱动错误。34800003 - Ukey PIN码未认证。34800004 - 句柄不存在。34800005 - 句柄不可用。34800007 - Ukey PIN码被锁。 |
+| Promise&lt;[HuksCryptoExtensionResult](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionresult-i.md)&gt; | Promise对象。当调用成功时，resultCode为0。调用失败时，resultCode携带错误码信息。可能返回的错误码值：0 - 调用成功。34800000 - 密钥扩展错误。34800002 - Ukey驱动错误。34800003 - UKey PIN码未认证。34800004 - 句柄不存在。34800005 - 句柄不可用。34800007 - UKey PIN码被锁。 |
 
 **示例**
 
@@ -385,7 +387,7 @@ onGenerateKeyItem(handle: string, params:HuksCryptoExtensionParam[]): Promise<Hu
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | handle | string | 是 | 待生成密钥的资源句柄。 |
-| params | [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 密钥生成操作的属性参数。 |
+| params | [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 密钥生成操作的属性参数。必选TAG：HUKS_EXT_CRYPTO_TAG_UID（调用方身份）。 |
 
 **返回值：**
 
@@ -436,7 +438,7 @@ onGetProperty(handle: string, propertyId: string, params: Array<huksExternalCryp
       HuksCryptoExtensionParam[]): Promise<HuksCryptoExtensionResult>
 ```
 
-查询操作回调。
+根据参数中的handle和propertyId获取属性。使用Promise异步回调。
 
 **起始版本：** 22
 
@@ -448,10 +450,10 @@ onGetProperty(handle: string, propertyId: string, params: Array<huksExternalCryp
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| handle | string | 是 | handle表示onOpenResource打开的句柄。 |
-| propertyId | string | 是 | propertyId表示属性函数的名称，GMT 0016-2023中定义。 |
+| handle | string | 是 | 资源句柄。 |
+| propertyId | string | 是 | 查找操作的属性名称。建议使用GMT 0016-2023中定义的SKF接口名，业务需要针对接口名适配。 |
 | params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; | 是 | params indicates the properties of the operation<br>**适用版本：** 22 - 24 |
-| params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; &#124; [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 操作属性。 |
+| params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; &#124; [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 传入的参数，应用身份通过HUKS_EXT_CRYPTO_TAG_UID参数携带。 |
 
 **返回值：**
 
@@ -485,7 +487,7 @@ export default class CryptoExtension extends CryptoExtensionAbility {
 onGetResourceId(params: HuksCryptoExtensionParam[]): Promise<HuksCryptoExtensionResult>
 ```
 
-回调以获取加密扩展的资源ID。
+获取外部扩展设备内的资源ID。使用Promise异步回调。
 
 **起始版本：** 26.0.0
 
@@ -499,13 +501,13 @@ onGetResourceId(params: HuksCryptoExtensionParam[]): Promise<HuksCryptoExtension
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| params | [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 获取资源ID所需的属性参数。 |
+| params | [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 获取资源ID所需的属性参数。必选TAG包括：HUKS_EXT_CRYPTO_TAG_RESOURCE_INFO（厂商自定义的资源信息）、HUKS_EXT_CRYPTO_TAG_UID（调用方身份）。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;[HuksCryptoExtensionResult](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionresult-i.md)&gt; | params - 获取资源ID所需的属性参数。 |
+| Promise&lt;[HuksCryptoExtensionResult](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionresult-i.md)&gt; | Promise对象。当调用成功时，resultCode为0，resourceId携带资源ID信息。调用失败时，resultCode携带错误码信息。 |
 
 **示例**
 
@@ -532,7 +534,7 @@ onGetUkeyPinAuthState(handle: string, params: Array<huksExternalCrypto.HuksExter
       HuksCryptoExtensionParam[]): Promise<HuksCryptoExtensionResult>
 ```
 
-获取Ukey的PIN码认证状态。使用Promise异步回调。
+获取UKey的PIN码认证状态。使用Promise异步回调。
 
 **起始版本：** 22
 
@@ -546,7 +548,7 @@ onGetUkeyPinAuthState(handle: string, params: Array<huksExternalCrypto.HuksExter
 | --- | --- | --- | --- |
 | handle | string | 是 | 资源句柄。 |
 | params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; | 是 | params indicates the properties of the operation<br>**适用版本：** 22 - 24 |
-| params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; &#124; [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 操作属性。 |
+| params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; &#124; [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 传入的参数，应用身份通过HUKS_EXT_CRYPTO_TAG_UID参数携带。 |
 
 **返回值：**
 
@@ -595,14 +597,14 @@ onImportCertificate(handle: string, params: HuksCryptoExtensionParam[],
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | handle | string | 是 | 导入证书的资源句柄。 |
-| params | [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | Indicates the needed properties for the import certificate operation. |
+| params | [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 导入证书所需的属性参数。 |
 | certInfo | [HuksCryptoExtensionCertInfo](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensioncertinfo-i.md) | 是 | 待导入的证书信息。需指定证书类型（purpose） |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;[HuksCryptoExtensionResult](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionresult-i.md)&gt; | Promise对象。当调用成功时，resultCode为0，表示导入证书成功。调用失败时，resultCode携带错误码信息，errInfo携带详细错误信息。可能返回的错误码值：0 - 调用成功。34800000 - 密钥扩展错误。34800001 - Ukey不存在。34800002 - Ukey驱动错误。34800004 - 句柄不存在。34800005 - 句柄不可用。 |
+| Promise&lt;[HuksCryptoExtensionResult](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionresult-i.md)&gt; | Promise对象。当调用成功时，resultCode为0，表示导入证书成功。调用失败时，resultCode携带错误码信息，errInfo携带详细错误信息。可能返回的错误码值：34800000 - 密钥扩展错误。34800001 - Ukey不存在。34800002 - Ukey驱动错误。34800004 - 句柄不存在。34800005 - 句柄不可用。 |
 
 **示例**
 
@@ -645,8 +647,8 @@ onImportWrappedKeyItem(handle: string, wrappingHandle: string, params: HuksCrypt
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | handle | string | 是 | 待导入密钥的资源句柄。 |
-| wrappingHandle | string | 是 | 待导入密钥的资源句柄。 |
-| params | [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 导入密钥所需的属性 |
+| wrappingHandle | string | 是 | 用于解封导入密钥的密钥资源句柄。 |
+| params | [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 导入封装密钥操作的属性参数。必选TAG：HUKS_EXT_CRYPTO_TAG_UID（调用方身份）。 |
 | wrappedKey | Uint8Array | 是 | 封装密钥数据，格式由密钥扩展定义。 |
 
 **返回值：**
@@ -711,13 +713,13 @@ onInitSession(handle: string, params: huks.HuksOptions | HuksCryptoExtensionPara
 | --- | --- | --- | --- |
 | handle | string | 是 | 资源句柄。 |
 | params | [huks.HuksOptions](arkts-universalkeystore-huks-huksoptions-i.md) | 是 | params indicates the properties of the operation<br>**适用版本：** 22 -24 |
-| params | [huks.HuksOptions](arkts-universalkeystore-huks-huksoptions-i.md) &#124; [HuksCryptoExtensionParams](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparams-i.md) | 是 | 操作属性。 |
+| params | [huks.HuksOptions](arkts-universalkeystore-huks-huksoptions-i.md) &#124; [HuksCryptoExtensionParams](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparams-i.md) | 是 | 传入的参数，应用身份通过HUKS_EXT_CRYPTO_TAG_UID参数携带。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;[HuksCryptoExtensionResult](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionresult-i.md)&gt; | Promise对象。当调用成功时，resultCode为0，handle成员非空。调用失败时，resultCode携带错误码信息。可能返回的错误码值：0 - 调用成功。34800000 - 密钥扩展错误。34800002 - Ukey驱动错误。34800003 - Ukey PIN码未认证。34800004 - 句柄不存在。34800005 - 句柄不可用。34800007 - Ukey PIN码被锁。 |
+| Promise&lt;[HuksCryptoExtensionResult](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionresult-i.md)&gt; | Promise对象。当调用成功时，resultCode为0，handle成员非空。调用失败时，resultCode携带错误码信息。可能返回的错误码值：0 - 调用成功。34800000 - 密钥扩展错误。34800002 - Ukey驱动错误。34800003 - UKey PIN码未认证。34800004 - 句柄不存在。34800005 - 句柄不可用。34800007 - UKey PIN码被锁。 |
 
 **示例**
 
@@ -744,7 +746,7 @@ onOpenResource(resourceId: string, params: Array<huksExternalCrypto.HuksExternal
      HuksCryptoExtensionParam[]): Promise<HuksCryptoExtensionResult>
 ```
 
-打开资源句柄回调，在加密操作之前需打开资源，获取句柄。注意：返回的句柄必须被onCloseResource关闭。
+根据参数中的resourceId，打开UKey的密钥资源。使用Promise异步回调。
 
 **起始版本：** 22
 
@@ -758,7 +760,7 @@ onOpenResource(resourceId: string, params: Array<huksExternalCrypto.HuksExternal
 | --- | --- | --- | --- |
 | resourceId | string | 是 | resourceId表示资源ID |
 | params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; | 是 | params indicates the properties of the operation<br>**适用版本：** 22 - 24 |
-| params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; &#124; [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 操作属性。 |
+| params | Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt; &#124; [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 传入的参数，应用身份通过HUKS_EXT_CRYPTO_TAG_UID参数携带。 |
 
 **返回值：**
 
@@ -807,8 +809,8 @@ onSetProperty(handle: string, propertyId: string, params: HuksCryptoExtensionPar
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | handle | string | 是 | 资源句柄。 |
-| propertyId | string | 是 | 查找操作的属性名称，是GMT 0016-2023中定义的SKF接口名，要业务针对接口名适配。 |
-| params | [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 操作属性。 |
+| propertyId | string | 是 | 设置操作的属性名称，推荐使用GMT 0016-2023中定义的SKF接口名作为属性ID。 |
+| params | [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[] | 是 | 传入的参数，包含与propertyId相关的操作参数。应用身份通过HUKS_EXT_CRYPTO_TAG_UID参数携带。 |
 
 **返回值：**
 
@@ -855,13 +857,13 @@ onUpdateSession(initHandle: string, params: huks.HuksOptions | HuksCryptoExtensi
 | --- | --- | --- | --- |
 | initHandle | string | 是 | 资源句柄。 |
 | params | [huks.HuksOptions](arkts-universalkeystore-huks-huksoptions-i.md) | 是 | params indicates the properties of the operation<br>**适用版本：** 22 - 24 |
-| params | [huks.HuksOptions](arkts-universalkeystore-huks-huksoptions-i.md) &#124; [HuksCryptoExtensionParams](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparams-i.md) | 是 | params indicates the properties of the operation<br>**适用版本：** 26.0.0 |
+| params | [huks.HuksOptions](arkts-universalkeystore-huks-huksoptions-i.md) &#124; [HuksCryptoExtensionParams](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparams-i.md) | 是 | 传入的参数，应用身份通过HUKS_EXT_CRYPTO_TAG_UID参数携带。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;[HuksCryptoExtensionResult](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionresult-i.md)&gt; | Promise对象。当调用成功时，resultCode为0。调用失败时，resultCode携带错误码信息。可能返回的错误码值：0 - 调用成功。34800000 - 密钥扩展错误。34800002 - Ukey驱动错误。34800003 - Ukey PIN码未认证。34800004 - 句柄不存在。34800005 - 句柄不可用。34800007 - Ukey PIN码被锁。 |
+| Promise&lt;[HuksCryptoExtensionResult](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionresult-i.md)&gt; | Promise对象。当调用成功时，resultCode为0。调用失败时，resultCode携带错误码信息。可能返回的错误码值：0 - 调用成功。34800000 - 密钥扩展错误。34800002 - Ukey驱动错误。34800003 - UKey PIN码未认证。34800004 - 句柄不存在。34800005 - 句柄不可用。34800007 - UKey PIN码被锁。 |
 
 **示例**
 

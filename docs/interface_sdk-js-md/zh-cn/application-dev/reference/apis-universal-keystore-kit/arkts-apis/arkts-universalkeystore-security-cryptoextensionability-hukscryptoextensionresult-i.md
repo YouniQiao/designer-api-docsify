@@ -40,7 +40,7 @@ authState?: number
 certs?: Array<HuksCryptoExtensionCertInfo>
 ```
 
-/**证书。
+证书。
 
 **类型：** Array&lt;[HuksCryptoExtensionCertInfo](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensioncertinfo-i.md)&gt;
 
@@ -56,7 +56,7 @@ certs?: Array<HuksCryptoExtensionCertInfo>
 errInfo?: huksExternalCrypto.HuksExternalErrorInfo
 ```
 
-返回详细错误信息
+返回的详细错误信息。默认值为{0,""}。
 
 **类型：** [huksExternalCrypto.HuksExternalErrorInfo](arkts-universalkeystore-huksexternalcrypto-huksexternalerrorinfo-i.md)
 
@@ -106,7 +106,7 @@ outData?: Uint8Array
 property?: Array<huksExternalCrypto.HuksExternalCryptoParam>
 ```
 
-返回的属性信息。
+属性。
 
 **类型：** Array&lt;[huksExternalCrypto.HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md)&gt;
 
@@ -122,9 +122,7 @@ property?: Array<huksExternalCrypto.HuksExternalCryptoParam>
 resourceId?: string
 ```
 
-返回的资源ID。
-
-26.0.0
+返回的资源ID。默认值为空。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -160,7 +158,7 @@ resultCode: number
 retryCount?: number
 ```
 
-重试次数。
+重试次数，表示PIN码认证剩余可用次数，为0时表示无剩余重试机会。
 
 **类型：** number
 

@@ -16,7 +16,7 @@ function getDiskPowerOnHours(sysPath: string): Promise<number>
 
 **起始版本：** 26.1.0
 
-**需要权限：** [ohos.permission.ENTERPRISE_MANAGE_DISK](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionenterprise_manage_disk)
+**需要权限：** [ohos.permission.ACCESS_DISK_PHY_INFO](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_disk_phy_info)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

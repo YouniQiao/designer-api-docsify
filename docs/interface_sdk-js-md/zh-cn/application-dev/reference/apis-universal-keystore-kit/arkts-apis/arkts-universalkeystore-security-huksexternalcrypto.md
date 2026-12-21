@@ -1,6 +1,6 @@
 # @ohos.security.huksExternalCrypto(外部密钥管理)
 
-模块提供外部密钥管理扩展功能的注册与注销，PIN码认证与认证状态获取等。
+模块提供外部密钥管理扩展功能的注册与注销，PIN码认证与认证状态获取等能力。
 
 **起始版本：** 22
 
@@ -44,7 +44,7 @@ import { huksExternalCrypto } from '@kit.UniversalKeystoreKit';
 | 名称 | 说明 |
 | --- | --- |
 | [HuksExternalCryptoParam](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptoparam-i.md) | 表示调用接口使用的param数组的类型。 |
-| [HuksExternalErrorInfo](arkts-universalkeystore-huksexternalcrypto-huksexternalerrorinfo-i.md) | 详细错误信息 |
+| [HuksExternalErrorInfo](arkts-universalkeystore-huksexternalcrypto-huksexternalerrorinfo-i.md) | 表示外部密钥操作时，密钥管理扩展返回的详细错误信息。 |
 
 ### 枚举
 
@@ -52,4 +52,4 @@ import { huksExternalCrypto } from '@kit.UniversalKeystoreKit';
 | --- | --- |
 | [HuksExternalCryptoTag](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptotag-e.md) | 表示调用参数的Tag。 |
 | [HuksExternalCryptoTagType](arkts-universalkeystore-huksexternalcrypto-huksexternalcryptotagtype-e.md) | 表示外部加密数据类型的枚举。 |
-| [HuksExternalPinAuthState](arkts-universalkeystore-huksexternalcrypto-huksexternalpinauthstate-e.md) | 枚举PIN认证的状态 |
+| [HuksExternalPinAuthState](arkts-universalkeystore-huksexternalcrypto-huksexternalpinauthstate-e.md) | 表示UKey PIN码管理的状态值的枚举。 |

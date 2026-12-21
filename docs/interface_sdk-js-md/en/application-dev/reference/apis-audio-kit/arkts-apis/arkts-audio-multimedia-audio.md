@@ -100,6 +100,7 @@ import { audio } from '@kit.AudioKit';
 | Name | Description |
 | --- | --- |
 | [ActiveStreamVolumeInfo](arkts-audio-audio-activestreamvolumeinfo-i-sys.md) | Volume information for active audio streams. |
+| [ActiveVolumeTypeAndDeviceInfo](arkts-audio-audio-activevolumetypeanddeviceinfo-i-sys.md) | Active volume type and corresponding device information. |
 | [AppIdInfo](arkts-audio-audio-appidinfo-i-sys.md) | Describes app ID information. |
 | [AsrProcessingController](arkts-audio-audio-asrprocessingcontroller-i-sys.md) | ASR processing controller. |
 | [AudioCapturer](arkts-audio-audio-audiocapturer-i-sys.md) | This interface provides APIs for audio capture. |
@@ -164,6 +165,7 @@ import { audio } from '@kit.AudioKit';
 | Name | Description |
 | --- | --- |
 | [ActiveStreamsVolumeInfoArray](arkts-audio-audio-activestreamsvolumeinfoarray-t-sys.md) | ActiveStreamVolumeInfo array. |
+| [ActiveVolumeTypeAndDeviceInfoArray](arkts-audio-audio-activevolumetypeanddeviceinfoarray-t-sys.md) | Contains several ActiveVolumeTypeAndDeviceInfo elements. Each element represents an active volume type and the corresponding device information. |
 | [AudioSuiteFeatureStatusInfoArray](arkts-audio-audio-audiosuitefeaturestatusinfoarray-t-sys.md) | Defines the status information array of audio suite features. |
 | [StreamUsageArray](arkts-audio-audio-streamusagearray-t-sys.md) | Array of StreamUsages. |
 | [VolumeGroupInfos](arkts-audio-audio-volumegroupinfos-t-sys.md) | Array of VolumeGroupInfos, which is read-only. |

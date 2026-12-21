@@ -62,6 +62,7 @@ import { PhotoPickerComponent, PickerController, PickerOptions, DataType, BaseIt
 | [ErrorCallback](arkts-medialibrary-errorcallback-t.md) | 图片选择器组件产生错误时的回调。 |
 | [ExceedMaxSelectedCallback](arkts-medialibrary-exceedmaxselectedcallback-t.md) | 选择达到最大选择数量之后再次点击勾选时的回调事件。 |
 | [ItemClickedNotifyCallback](arkts-medialibrary-itemclickednotifycallback-t.md) | 用户在图片选择器组件中点击宫格产生的回调事件。 |
+| [ItemLongPressedCallback](arkts-medialibrary-itemlongpressedcallback-t.md) | 宫格界面长按照片事件的回调。 |
 | [ItemsDeletedCallback](arkts-medialibrary-itemsdeletedcallback-t.md) | 已勾选的图片被删除时产生的回调事件。 |
 | [MovingPhotoBadgeStateChangedCallback](arkts-medialibrary-movingphotobadgestatechangedcallback-t.md) | 用户在Picker组件中打开/关闭动态效果时的回调事件。 |
 | [PhotoBrowserChangeStartCallback](arkts-medialibrary-photobrowserchangestartcallback-t.md) | 宫格视图进入到大图视图、大图浏览切换时产生的回调。 |

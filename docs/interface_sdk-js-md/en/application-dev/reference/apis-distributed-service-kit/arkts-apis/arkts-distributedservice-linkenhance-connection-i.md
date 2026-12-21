@@ -91,7 +91,7 @@ Connects to the server on the client after the `Connection` object is successful
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
-| [32390204](../errorcode-link-enhance.md#32390204-number-of-connections-exceeding-the-limit) | The number of connection exceeds the limit. |
+| [32390204](../errorcode-link-enhance.md#32390204-number-of-connections-exceeding-the-limit) | The number of connections exceeds the limit. |
 | [32390300](../errorcode-link-enhance.md#32390300-internal-error) | Internal error. |
 
 **Examples**

@@ -153,6 +153,30 @@ async function onPickerStateChange(context: common.Context) {
 }
 ```
 
+## offPickerStateChangeForId
+
+```TypeScript
+offPickerStateChangeForId(callback?: Callback<AVCastPickerStateWithId>) : void
+```
+
+取消半模态窗口变化事件监听。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-AVCastPickerHelper-offPickerStateChangeForId(callback?: Callback<AVCastPickerStateWithId>) : void--><!--Device-AVCastPickerHelper-offPickerStateChangeForId(callback?: Callback<AVCastPickerStateWithId>) : void-End-->
+
+**系统能力：** SystemCapability.Multimedia.AVSession.AVCast
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[AVCastPickerStateWithId](arkts-avsession-avsession-avcastpickerstatewithid-i.md)&gt; | 否 | 取消半模态窗口变化事件监听。指定callback，可取消对应监听；未指定callback，取消所有事件监听。 |
+
 ## on('pickerStateChange')
 
 ```TypeScript
@@ -199,6 +223,30 @@ async function onPickerStateChange(context: common.Context) {
   });
 }
 ```
+
+## onPickerStateChangeForId
+
+```TypeScript
+onPickerStateChangeForId(callback: Callback<AVCastPickerStateWithId>) : void
+```
+
+注册Picker状态监听。Picker在页面出现/关闭时会触发回调。当需要感知某个具体Picker状态时，使用该接口监听Picker状态
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-AVCastPickerHelper-onPickerStateChangeForId(callback: Callback<AVCastPickerStateWithId>) : void--><!--Device-AVCastPickerHelper-onPickerStateChangeForId(callback: Callback<AVCastPickerStateWithId>) : void-End-->
+
+**系统能力：** SystemCapability.Multimedia.AVSession.AVCast
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[AVCastPickerStateWithId](arkts-avsession-avsession-avcastpickerstatewithid-i.md)&gt; | 是 | 用于监听Picker状态变化的callback函数。 |
 
 ## resetCommunicationDevice
 

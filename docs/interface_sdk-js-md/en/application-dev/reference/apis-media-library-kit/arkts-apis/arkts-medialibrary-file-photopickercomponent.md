@@ -68,6 +68,7 @@ The universal attributes are supported.
 | [ErrorCallback](arkts-medialibrary-errorcallback-t.md) | Describes the callback to be invoked when an error occurs during the use of the **PhotoPickerComponent**. |
 | [ExceedMaxSelectedCallback](arkts-medialibrary-exceedmaxselectedcallback-t.md) | Called when items are selected after the maximum count has been reached. |
 | [ItemClickedNotifyCallback](arkts-medialibrary-itemclickednotifycallback-t.md) | Callback to be invoked when an item in a **PhotoPickerComponent** is clicked. |
+| [ItemLongPressedCallback](arkts-medialibrary-itemlongpressedcallback-t.md) | Callback of the long press event on the grid screen. |
 | [ItemsDeletedCallback](arkts-medialibrary-itemsdeletedcallback-t.md) | Called when the selected items are deleted. |
 | [MovingPhotoBadgeStateChangedCallback](arkts-medialibrary-movingphotobadgestatechangedcallback-t.md) | Callback to be invoked when the moving photo effect of the **PhotoPickerComponent** is enabled or disabled. |
 | [PhotoBrowserChangeStartCallback](arkts-medialibrary-photobrowserchangestartcallback-t.md) | Callback to be invoked when a grid view switches to the photo browser page or the photo browser page is switched. |

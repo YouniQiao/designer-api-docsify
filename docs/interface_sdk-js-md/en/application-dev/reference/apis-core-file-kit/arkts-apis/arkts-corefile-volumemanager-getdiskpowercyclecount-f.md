@@ -16,7 +16,7 @@ Obtains the complete power cycle count of a specified disk since it was shipped.
 
 **Since:** 26.1.0
 
-**Required permissions:** [ohos.permission.ENTERPRISE_MANAGE_DISK](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionenterprise_manage_disk)
+**Required permissions:** [ohos.permission.ACCESS_DISK_PHY_INFO](../../../security/AccessToken/restricted-permissions.md#ohospermissionaccess_disk_phy_info)
 
 **Model restriction:** This API can be used only in the stage model.
 

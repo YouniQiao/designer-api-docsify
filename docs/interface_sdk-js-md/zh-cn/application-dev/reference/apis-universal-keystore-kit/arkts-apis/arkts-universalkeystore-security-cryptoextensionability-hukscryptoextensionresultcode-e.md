@@ -108,7 +108,7 @@ PIN码输入错误次数过多。
 HUKS_CRYPTO_EXTENSION_ERR_PIN_NO_AUTH = 34800003
 ```
 
-UKey PIN码未认证，需要先认证Ukey PIN码。
+UKey PIN码未认证，需要先通过onAuthUkeyPin认证Ukey PIN码。
 
 **起始版本：** 22
 

@@ -388,6 +388,7 @@
   - [ErrorCallback](arkts-medialibrary-errorcallback-t.md)
   - [ExceedMaxSelectedCallback](arkts-medialibrary-exceedmaxselectedcallback-t.md)
   - [ItemClickedNotifyCallback](arkts-medialibrary-itemclickednotifycallback-t.md)
+  - [ItemLongPressedCallback](arkts-medialibrary-itemlongpressedcallback-t.md)
   - [ItemsDeletedCallback](arkts-medialibrary-itemsdeletedcallback-t.md)
   - [MovingPhotoBadgeStateChangedCallback](arkts-medialibrary-movingphotobadgestatechangedcallback-t.md)
   - [PhotoBrowserChangeStartCallback](arkts-medialibrary-photobrowserchangestartcallback-t.md)

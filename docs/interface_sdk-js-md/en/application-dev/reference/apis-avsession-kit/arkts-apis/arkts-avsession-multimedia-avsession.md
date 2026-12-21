@@ -118,6 +118,7 @@ import { avSession } from '@kit.AVSessionKit';
 | [AVCastControlCommand](arkts-avsession-avsession-avcastcontrolcommand-i.md) | The definition of cast command to be sent to the session |
 | [AVCastController](arkts-avsession-avsession-avcastcontroller-i.md) | AVCastController definition used to implement a remote control when a cast is connected |
 | [AVCastPickerOptions](arkts-avsession-avsession-avcastpickeroptions-i.md) | An option to make different picker usage |
+| [AVCastPickerStateWithId](arkts-avsession-avsession-avcastpickerstatewithid-i.md) | Attributes related to AVCastPicker status changes. AVCastPicker here refers to the projection half-modal window created by [AVCastPickerHelper](arkts-avsession-avsession-avcastpickerhelper-c.md). |
 | [AVControlCommand](arkts-avsession-avsession-avcontrolcommand-i.md) | The definition of command to be sent to the session |
 | [AVMediaDescription](arkts-avsession-avsession-avmediadescription-i.md) | The description of the media for an item in the playlist of the session |
 | [AVMetadata](arkts-avsession-avsession-avmetadata-i.md) | The metadata of the current media.Used to set the properties of the current media file |

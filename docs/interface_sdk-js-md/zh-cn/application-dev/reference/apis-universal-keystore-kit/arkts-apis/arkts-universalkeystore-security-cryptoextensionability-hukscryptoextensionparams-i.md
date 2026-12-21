@@ -4,7 +4,7 @@
 export interface HuksCryptoExtensionParams
 ```
 
-定义API中使用的选项。
+密钥扩展操作参数集合，用于传递操作所需的属性和输入数据。
 
 **起始版本：** 26.0.0
 
@@ -24,7 +24,7 @@ import { CryptoExtensionAbility, HuksCryptoExtensionCertInfo, HuksCryptoExtensio
 inData?: Uint8Array
 ```
 
-操作的输入数据。
+输入数据。默认为undefined。
 
 **类型：** Uint8Array
 
@@ -42,7 +42,7 @@ inData?: Uint8Array
 properties: HuksCryptoExtensionParam[]
 ```
 
-操作的属性。
+属性，用于存储HuksCryptoExtensionParam的数组。默认为undefined。
 
 **类型：** [HuksCryptoExtensionParam](arkts-universalkeystore-security-cryptoextensionability-hukscryptoextensionparam-i.md)[]
 

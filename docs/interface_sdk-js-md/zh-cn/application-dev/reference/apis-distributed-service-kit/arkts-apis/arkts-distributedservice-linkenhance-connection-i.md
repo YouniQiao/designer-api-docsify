@@ -91,7 +91,7 @@ connect(): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
-| [32390204](../errorcode-link-enhance.md#32390204-连接个数超出限制) | The number of connection exceeds the limit. |
+| [32390204](../errorcode-link-enhance.md#32390204-连接个数超出限制) | The number of connections exceeds the limit. |
 | [32390300](../errorcode-link-enhance.md#32390300-内部错误) | Internal error. |
 
 **示例**

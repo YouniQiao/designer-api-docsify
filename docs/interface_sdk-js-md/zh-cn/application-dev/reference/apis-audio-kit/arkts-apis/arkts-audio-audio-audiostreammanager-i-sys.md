@@ -63,3 +63,34 @@ getHighestPipeStreamInfo(deviceDescriptor: AudioDeviceDescriptor, uid?: number):
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | The caller is not a system application. |
 | [6800101](../errorcode-audio.md#6800101-无效入参) | Parameter verification failed. Ensure that the specified AudioDeviceDescriptor is valid and the device exists. Ensure that the specified uid is valid. |
 | [6800301](../errorcode-audio.md#6800301-系统处理异常) | System error. An unexpected error occurred in audio system. |
+
+## isInSplitCastMode
+
+```TypeScript
+isInSplitCastMode(): boolean
+```
+
+判断是否开启音频分流。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-AudioStreamManager-isInSplitCastMode(): boolean--><!--Device-AudioStreamManager-isInSplitCastMode(): boolean-End-->
+
+**系统能力：** SystemCapability.Multimedia.Audio.Volume
+
+**系统接口：** 此接口为系统接口。
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| boolean | 标识音频分流功能是否开启，返回true表示当前已开启音频分流；返回false表示当前未开启音频分流。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
+| [6800301](../errorcode-audio.md#6800301-系统处理异常) | Crash or blocking occurs in system process. |

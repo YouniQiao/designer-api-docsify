@@ -147,6 +147,44 @@ audioVolumeManager.forceVolumeKeyControlType(volumeTypeDefault, durationToCancel
 
 <!--DelEnd-->
 
+## forceVolumeKeyControlType
+
+```TypeScript
+forceVolumeKeyControlType(volumeType: AudioVolumeType, duration: number,
+      outputDevice: AudioDeviceDescriptor): void
+```
+
+Sets the volume key adjustment type.
+
+**Since:** 26.1.0
+
+**Required permissions:** [ohos.permission.MODIFY_AUDIO_SETTINGS](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmodify_audio_settings)
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioVolumeManager-forceVolumeKeyControlType(volumeType: AudioVolumeType, duration: int,      outputDevice: AudioDeviceDescriptor): void--><!--Device-AudioVolumeManager-forceVolumeKeyControlType(volumeType: AudioVolumeType, duration: int,      outputDevice: AudioDeviceDescriptor): void-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Volume
+
+**System API:** This is a system API.
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| volumeType | [AudioVolumeType](arkts-audio-audio-audiovolumetype-e.md) | Yes | The type of audio volume the application expects to control. |
+| duration | number | Yes | Duration of the volume control type when there is no volume key event. The unit is second. The value ranges from 1 to 10. When the timer expires, the forced volume type setting will be cancelled for a maximum duration of 10 seconds. <br>If the duration is set to - 1, cancel the setting. |
+| outputDevice | [AudioDeviceDescriptor](arkts-audio-audio-audiodevicedescriptor-i.md) | Yes | Output device, which is used to adjust the volume of the output device. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
+| [6800101](../errorcode-audio.md#6800101-invalid-parameter) | Parameter verification failed. |
+| [6800301](../errorcode-audio.md#6800301-system-error) | Crash or blocking occurs in system process. |
+
 ## getActiveStreamsVolumeInfo
 
 ```TypeScript
@@ -177,6 +215,37 @@ Obtains the Volume information of the active audio streams.
 | --- | --- |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Not system App. |
 | [6800301](../errorcode-audio.md#6800301-system-error) | System error, crash or blocking occurs in system process. |
+
+## getActiveVolumeTypeAndDeviceInfoList
+
+```TypeScript
+getActiveVolumeTypeAndDeviceInfoList(): ActiveVolumeTypeAndDeviceInfoArray
+```
+
+This interface is used to query the active volume type list, including the corresponding device information.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioVolumeManager-getActiveVolumeTypeAndDeviceInfoList(): ActiveVolumeTypeAndDeviceInfoArray--><!--Device-AudioVolumeManager-getActiveVolumeTypeAndDeviceInfoList(): ActiveVolumeTypeAndDeviceInfoArray-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Volume
+
+**System API:** This is a system API.
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| [ActiveVolumeTypeAndDeviceInfoArray](arkts-audio-audio-activevolumetypeanddeviceinfoarray-t-sys.md) | The returned result is an ActiveVolumeTypeAndDeviceInfo array, which contains all active volume types and corresponding device information. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
+| [6800301](../errorcode-audio.md#6800301-system-error) | Crash or blocking occurs in system process. |
 
 ## getAppVolumePercentageForUid
 
@@ -1525,6 +1594,62 @@ audioVolumeManager.setSystemVolumePercentage(audio.AudioVolumeType.MEDIA, 10).th
 ```
 
 <!--DelEnd-->
+
+## setSystemVolumePercentage
+
+```TypeScript
+setSystemVolumePercentage(volumeType: AudioVolumeType, percentage: number,
+      outputDevice: AudioDeviceDescriptor): Promise<void>
+```
+
+Set the volume percentage (%) of the specified stream. Use Promise asynchronous callback.
+
+> **Note:** 
+> 
+> - An integer is required to set the volume percentage for a specified stream, ranging from the minimum system volume percentage to 100%.
+> 
+> - Volume percentages correspond to volume levels, each level corresponding to a specific percentage.
+> 
+> - When the volume level changes, the volume percentage is adjusted accordingly and mapped within the range of the volume level.
+> 
+> - Level 0 volume is mapped to 0% and the maximum volume is mapped to 100%. The mid volume level is evenly distributed between 1 and 99.
+> 
+> - When the volume percentage changes, the volume level adjusts accordingly.
+
+**Since:** 26.1.0
+
+**Required permissions:** [ohos.permission.MANAGE_AUDIO_CONFIG](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionmanage_audio_config)
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioVolumeManager-setSystemVolumePercentage(volumeType: AudioVolumeType, percentage: int,      outputDevice: AudioDeviceDescriptor): Promise<void>--><!--Device-AudioVolumeManager-setSystemVolumePercentage(volumeType: AudioVolumeType, percentage: int,      outputDevice: AudioDeviceDescriptor): Promise<void>-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Volume
+
+**System API:** This is a system API.
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| volumeType | [AudioVolumeType](arkts-audio-audio-audiovolumetype-e.md) | Yes | Volume stream type. |
+| percentage | number | Yes | Volume percentage. The minimum value is the volume percentage obtained through the [getMinSystemVolumePercentage](#getminsystemvolumepercentage) interface, and the maximum value is 100. |
+| outputDevice | [AudioDeviceDescriptor](arkts-audio-audio-audiodevicedescriptor-i.md) | Yes | Output device, which is used to adjust the volume of the output device. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| Promise&lt;void&gt; | Promise object. No result is returned. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
+| [6800101](../errorcode-audio.md#6800101-invalid-parameter) | Parameter verification failed. |
+| [6800301](../errorcode-audio.md#6800301-system-error) | Crash or blocking occurs in system process. |
 
 ## setVoipCapturerMuteForUid
 

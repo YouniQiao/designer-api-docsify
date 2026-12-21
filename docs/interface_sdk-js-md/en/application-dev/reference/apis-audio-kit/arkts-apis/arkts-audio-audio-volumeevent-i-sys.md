@@ -56,6 +56,26 @@ Device network id
 
 **System API:** This is a system API.
 
+## outputDevice
+
+```TypeScript
+outputDevice?: AudioDeviceDescriptor
+```
+
+Audio output device.
+
+**Type:** [AudioDeviceDescriptor](arkts-audio-audio-audiodevicedescriptor-i.md)
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-VolumeEvent-outputDevice?: AudioDeviceDescriptor--><!--Device-VolumeEvent-outputDevice?: AudioDeviceDescriptor-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Volume
+
+**System API:** This is a system API.
+
 ## percentage
 
 ```TypeScript

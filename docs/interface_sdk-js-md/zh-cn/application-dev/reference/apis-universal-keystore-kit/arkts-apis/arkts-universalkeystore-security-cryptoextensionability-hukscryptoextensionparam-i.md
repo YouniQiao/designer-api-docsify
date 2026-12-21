@@ -4,7 +4,7 @@
 export interface HuksCryptoExtensionParam
 ```
 
-定义调用接口的param类型。
+密钥扩展操作参数，用于指定操作的属性标签和对应值。
 
 **起始版本：** 26.0.0
 
@@ -42,7 +42,7 @@ tag: huksExternalCrypto.HuksExternalCryptoTag | huks.HuksTag | number
 value: boolean | number | bigint | Uint8Array
 ```
 
-标签的值。
+标签对应值。
 
 **类型：** boolean &#124; number &#124; bigint &#124; Uint8Array
 

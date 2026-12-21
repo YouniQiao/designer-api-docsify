@@ -4,7 +4,7 @@
 export interface HuksExternalErrorInfo
 ```
 
-详细错误信息
+表示外部密钥操作时，密钥管理扩展返回的详细错误信息。
 
 **起始版本：** 26.0.0
 
@@ -24,7 +24,7 @@ import { huksExternalCrypto } from '@kit.UniversalKeystoreKit';
 errno: number
 ```
 
-详细错误码
+密钥管理扩展返回的错误码。非0值：密钥管理扩展返回了详细错误信息，errno为具体错误码。0值：密钥管理扩展未返回详细错误信息，errno为默认值0，开发者应通过接口异常的错误码判断错误原因。
 
 **类型：** number
 
@@ -42,7 +42,7 @@ errno: number
 errorDesc: string
 ```
 
-错误描述
+密钥管理扩展返回的错误描述，长度为0~256字节。该字段的值与errno关联：errno非0时：密钥管理扩展返回的描述，可能为空字符串（由扩展决定）。errno为0时：空字符串。
 
 **类型：** string
 
