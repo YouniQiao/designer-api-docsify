@@ -74,6 +74,26 @@ audioCodecV2?: CodecMimeType
 
 **系统能力：** SystemCapability.Multimedia.Media.AVTranscoder
 
+## destHDRMode
+
+```TypeScript
+destHDRMode?:DestHDRMode
+```
+
+指定目标文件的HDR格式。默认值：SDR。
+
+**类型：** [DestHDRMode](arkts-media-media-desthdrmode-e.md)
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-AVTranscoderConfig-destHDRMode?:DestHDRMode--><!--Device-AVTranscoderConfig-destHDRMode?:DestHDRMode-End-->
+
+**系统能力：** SystemCapability.Multimedia.Media.AVTranscoder
+
 ## enableBFrame
 
 ```TypeScript
@@ -92,6 +112,46 @@ enableBFrame?: boolean
 
 **系统能力：** SystemCapability.Multimedia.Media.AVTranscoder
 
+## enableStableQualityMode
+
+```TypeScript
+enableStableQualityMode?: boolean
+```
+
+是否启用视频编码策略为质量稳定编码。
+
+**类型：** boolean
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-AVTranscoderConfig-enableStableQualityMode?: boolean--><!--Device-AVTranscoderConfig-enableStableQualityMode?: boolean-End-->
+
+**系统能力：** SystemCapability.Multimedia.Media.AVTranscoder
+
+## endTime
+
+```TypeScript
+endTime?: number
+```
+
+指定转码到源文件的哪个时间点结束。单位为毫秒。单位为：毫秒。取值限定为整数。默认值：默认为源文件结尾。
+
+**类型：** number
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-AVTranscoderConfig-endTime?: int--><!--Device-AVTranscoderConfig-endTime?: int-End-->
+
+**系统能力：** SystemCapability.Multimedia.Media.AVTranscoder
+
 ## fileFormat
 
 ```TypeScript
@@ -107,6 +167,26 @@ fileFormat: ContainerFormatType
 **原子化服务API：** 从API版本22开始，该接口支持在原子化服务中使用。
 
 <!--Device-AVTranscoderConfig-fileFormat: ContainerFormatType--><!--Device-AVTranscoderConfig-fileFormat: ContainerFormatType-End-->
+
+**系统能力：** SystemCapability.Multimedia.Media.AVTranscoder
+
+## startTime
+
+```TypeScript
+startTime?: number
+```
+
+指定从源文件的哪个时间点开始转码. 单位为ms。取值限定为整数。默认值：默认为源文件开头。
+
+**类型：** number
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-AVTranscoderConfig-startTime?: int--><!--Device-AVTranscoderConfig-startTime?: int-End-->
 
 **系统能力：** SystemCapability.Multimedia.Media.AVTranscoder
 
@@ -152,7 +232,7 @@ videoCodec?: CodecMimeType
 videoFrameHeight?: number
 ```
 
-输出视频帧的高，单位为像素（px），支持范围[240, 2160]。默认设置为源视频帧的高。
+输出视频帧的高，单位为像素（px）。在API版本26.0.1之前，取值范围为[240, 2160]。在API版本26.0.1及之后，取值范围为[240, 设备最大编码高度]。默认设置为源视频帧的高。
 
 **类型：** number
 
@@ -170,7 +250,7 @@ videoFrameHeight?: number
 videoFrameWidth?: number
 ```
 
-输出视频帧的宽，单位为像素（px），支持范围[240, 3840]。默认设置为源视频帧的宽。
+输出视频帧的宽，单位为像素（px）。在API版本26.0.1之前，取值范围为[240, 3840]。在API版本26.0.1及之后，取值范围为[240, 设备最大编码宽度]。默认设置为源视频帧的宽。
 
 **类型：** number
 

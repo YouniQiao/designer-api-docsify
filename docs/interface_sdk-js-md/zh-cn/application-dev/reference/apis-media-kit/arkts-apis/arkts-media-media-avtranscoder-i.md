@@ -116,7 +116,7 @@ cancel(): Promise<void>
 
 取消视频转码。使用Promise异步回调。
 
-需要在[prepare()](#prepare)、[start()](#start)、[pause()](#pause)或[resume()](#resume)事件成功触发后，才能调用cancel方法。
+需要在[start()](#start)、[pause()](#pause)或[resume()](#resume)事件成功触发后，才能调用cancel方法。
 
 **起始版本：** 12
 

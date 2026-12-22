@@ -110,9 +110,7 @@ async function test(context: Context) {
 cancel(): Promise<void>
 ```
 
-Cancels video transcoding. This API uses a promise to return the result.
-
-This API can be called only after the [prepare()](#prepare), [start()](#start), [pause()](#pause), or [resume()](#resume) API is called.
+Cancel video transcoding. Use Promise asynchronous callback. The cancel method can be invoked only after the [start()](#start), [pause()](#pause), or [resume()](#resume) event is successfully triggered.
 
 **Since:** 12
 

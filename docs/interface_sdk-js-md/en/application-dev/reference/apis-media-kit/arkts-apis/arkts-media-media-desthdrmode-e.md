@@ -28,7 +28,7 @@ The target file format is HDR vivid only when the source file format is HDR vivi
 
 <!--Device-DestHDRMode-AUTO_HDR_VIVID = 1--><!--Device-DestHDRMode-AUTO_HDR_VIVID = 1-End-->
 
-**System capability:** SystemCapability.Multimedia.Media.AVScreenCapture
+**System capability:** SystemCapability.Multimedia.Media.AVTranscoder
 
 ## SDR
 

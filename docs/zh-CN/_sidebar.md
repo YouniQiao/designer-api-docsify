@@ -38,7 +38,7 @@
 - [Location Kit (167)](interface_sdk-js-md/zh-cn/application-dev/reference/apis-location-kit/arkts-apis/arkts-location-app-ability-fenceextensionability.md)
 - [Mdm Kit (587)](interface_sdk-js-md/zh-cn/application-dev/reference/apis-mdm-kit/arkts-apis/arkts-mdm-enterprise-accountmanager.md)
 - [Mechanic Kit (68)](interface_sdk-js-md/zh-cn/application-dev/reference/apis-mechanic-kit/arkts-apis/arkts-mechanic-distributedhardware-mechanicmanager.md)
-- [Media Kit (248)](interface_sdk-js-md/zh-cn/application-dev/reference/apis-media-kit/arkts-apis/arkts-media-multimedia-media.md)
+- [Media Kit (249)](interface_sdk-js-md/zh-cn/application-dev/reference/apis-media-kit/arkts-apis/arkts-media-multimedia-media.md)
 - [Media Library Kit (327)](interface_sdk-js-md/zh-cn/application-dev/reference/apis-media-library-kit/arkts-apis/arkts-medialibrary-file-albumpickercomponent.md)
 - [Model Manager System Kit (15)](interface_sdk-js-md/zh-cn/application-dev/reference/apis-model-manager-system-kit/arkts-apis/arkts-modelmanagersystem-data-modelmanager.md)
 - [Multimodal Awareness Kit (158)](interface_sdk-js-md/zh-cn/application-dev/reference/apis-multimodal-awareness-kit/arkts-apis/arkts-multimodalawareness-multimodalawareness-behaviorawareness.md)

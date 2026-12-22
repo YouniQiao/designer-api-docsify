@@ -16,7 +16,7 @@ The file declares the native APIs provided by the AVTranscoder. You can use the 
 
 | Name | Description |
 | -- | -- |
-| [OH_AVTranscoder_Config \*OH_AVTranscoderConfig_Create()](#oh_avtranscoderconfig_create) | Creates an instance of the transcoding configuration parameters. |
+| [OH_AVTranscoder_Config \*OH_AVTranscoderConfig_Create(void)](#oh_avtranscoderconfig_create) | Create a transcoding parameter instance. |
 | [OH_AVErrCode OH_AVTranscoderConfig_Release(OH_AVTranscoder_Config\* config)](#oh_avtranscoderconfig_release) | Releases the resources of the transcoding configuration parameters. After a successful call, the instance specified by **config** is released and set to nullptr. |
 | [OH_AVErrCode OH_AVTranscoderConfig_SetSrcFD(OH_AVTranscoder_Config \*config, int32_t srcFd, int64_t srcOffset, int64_t length)](#oh_avtranscoderconfig_setsrcfd) | Sets the file descriptor of the source video for transcoding. This function must be called before [OH_AVTranscoder_Prepare()](capi-avtranscoder-h.md#oh_avtranscoder_prepare). |
 | [OH_AVErrCode OH_AVTranscoderConfig_SetDstFD(OH_AVTranscoder_Config \*config, int32_t dstFd)](#oh_avtranscoderconfig_setdstfd) | Sets the file descriptor of the output video for transcoding. This function must be called before [OH_AVTranscoder_Prepare()](capi-avtranscoder-h.md#oh_avtranscoder_prepare). |
@@ -43,14 +43,14 @@ The file declares the native APIs provided by the AVTranscoder. You can use the 
 ### OH_AVTranscoderConfig_Create()
 
 ```c
-OH_AVTranscoder_Config *OH_AVTranscoderConfig_Create()
+OH_AVTranscoder_Config *OH_AVTranscoderConfig_Create(void)
 ```
 
 **Description**
 
-Creates an instance of the transcoding configuration parameters.
+Create a transcoding parameter instance.
 
-<!--Device-OH_AVTranscoder_Config *OH_AVTranscoderConfig_Create()--><!--Device-OH_AVTranscoder_Config *OH_AVTranscoderConfig_Create()-End-->
+<!--Device-OH_AVTranscoder_Config *OH_AVTranscoderConfig_Create(void)--><!--Device-OH_AVTranscoder_Config *OH_AVTranscoderConfig_Create(void)-End-->
 
 **Since**: 20
 
@@ -58,7 +58,7 @@ Creates an instance of the transcoding configuration parameters.
 
 | Type | Description |
 | -- | -- |
-| [OH_AVTranscoder_Config \*](capi-avtranscoder-oh-avtranscoder-config.md) | Pointer to the OH_AVTranscoder_Config instance created. If the operation fails, nullptr is returned. |
+| [OH_AVTranscoder_Config \*](capi-avtranscoder-oh-avtranscoder-config.md) | If the creation is successful, a pointer to the OH_AVTranscoder_Config instance is returned. Otherwise, a null pointer is returned. |
 
 ### OH_AVTranscoderConfig_Release()
 
@@ -295,9 +295,9 @@ Sets the resolution of the output video for transcoding, in px, where **width** 
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AVTranscoder_Config](capi-avtranscoder-oh-avtranscoder-config.md) \*config | Pointer to an OH_AVTranscoder_Config instance |
-| int32_t width | Destination for video width, in px. |
-| int32_t height | Destination for video height, in px. |
+| [OH_AVTranscoder_Config](capi-avtranscoder-oh-avtranscoder-config.md) \*config | Pointer to an OH_AVTranscoder_Config instance, which is created by running. |
+| int32_t width | Width of the output video frame.<br> In versions earlier than API 26.0.1, the value range is [240, 3840].<br> In API version 26.0.1 or later, the value range is [240, maximum encoding width of the device].<br> Default is the width of the source video frame. |
+| int32_t height | Height of the output video frame.<br> In versions earlier than API version 26.0.1, the value range is [240, 2160].<br> In API version 26.0.1 and later, the value range is [240, maximum encoding height of the device].<br> The default setting is the height of the source video frame. |
 
 **Returns**:
 

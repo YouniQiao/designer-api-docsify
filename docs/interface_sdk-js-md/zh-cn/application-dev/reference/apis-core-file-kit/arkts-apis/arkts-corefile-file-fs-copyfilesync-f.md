@@ -34,6 +34,7 @@ declare function copyFileSync(src: string | number, dest: string | number, mode?
 
 | 错误码ID | 错误信息 |
 | --- | --- |
+| 13900001 | Operation not permitted |
 | 13900002 | No such file or directory |
 | 13900004 | Interrupted system call |
 | 13900005 | I/O error |

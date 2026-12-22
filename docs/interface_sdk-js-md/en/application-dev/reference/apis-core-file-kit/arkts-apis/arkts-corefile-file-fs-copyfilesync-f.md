@@ -34,6 +34,7 @@ Copies a file. This API returns the result synchronously.
 
 | Error Code ID | Error Message |
 | --- | --- |
+| 13900001 | Operation not permitted |
 | 13900002 | No such file or directory |
 | 13900004 | Interrupted system call |
 | 13900005 | I/O error |

@@ -131,6 +131,12 @@ Interface of suggesting current ArkTS VM to perform proactive GC. The VM determi
 | --- | --- | --- | --- |
 | level | [UrgencyLevel](arkts-arkts-util-urgencylevel-e.md) | No | Urgency level.<br>The following values are available: <br>- **Urgency.LOW** (default): low urgency level, GC threshold is relatively high, suitable for scenarios where the developer expects to proactively trigger GC to reclaim some dead objects, but the ArkTS memory pressure of the application is under control. <br>- **Urgency.MEDIUM**: medium urgency level, GC threshold is between LOW and HIGH. <br>- **Urgency.HIGH**: high urgency level, GC threshold is low, suitable for scenarios the ArkTS memory pressure of the application is extremely high, developers expect the system to trigger GC as soon as possible to reclaim memory. |
 
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [10200001](../errorcode-utils.md#10200001-value-out-of-range) | The value of "level" is out of range. It must be UrgencyLevel.LOW(0), MEDIUM(1) or HIGH(2). |
+
 ## offVMHeapMemoryPressure
 
 ```TypeScript

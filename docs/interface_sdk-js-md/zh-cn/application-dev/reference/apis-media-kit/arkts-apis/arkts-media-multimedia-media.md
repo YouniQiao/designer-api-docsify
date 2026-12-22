@@ -179,6 +179,7 @@ import { media } from '@kit.MediaKit';
 | [BufferingInfoType](arkts-media-media-bufferinginfotype-e.md) | 缓存事件类型枚举。 |
 | [CodecMimeType](arkts-media-media-codecmimetype-e.md) | Codec MIME类型枚举。 |
 | [ContainerFormatType](arkts-media-media-containerformattype-e.md) | 表示容器格式类型的枚举，缩写为CFT。 |
+| [DestHDRMode](arkts-media-media-desthdrmode-e.md) | 定义转码目标文件的HDR格式。 |
 | [FetchResult](arkts-media-media-fetchresult-e.md) | 表示批量获取缩略图操作结果的枚举。 |
 | [FileGenerationMode](arkts-media-media-filegenerationmode-e.md) | 表示创建媒体文件模式的枚举。 |
 | [HdrType](arkts-media-media-hdrtype-e.md) | 表示视频HDR类型的枚举。 |

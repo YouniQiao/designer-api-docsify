@@ -235,6 +235,12 @@ static hintGC(level?: UrgencyLevel): void
 | --- | --- | --- | --- |
 | level | [UrgencyLevel](arkts-arkts-util-urgencylevel-e.md) | 否 | 紧急程度.<br>可选的参数值如下: <br>- **Urgency.LOW** (默认值): 紧急程度低, GC触发阈值相对较高,适用于开发者期望主动触发GC去回收已死亡的对象但是应用的ArkTS内存压力仍然可控的场景。<br>- **Urgency.MEDIUM**: 紧急程度中等, GC触发阈值介于LOW和HIGH之间。<br>- **Urgency.HIGH**: 紧急程度高, GC触发阈值低,适用于应用的ArkTS内存压力已经非常高，开发者期望系统尽可能快地触发GC去回收内存的场景 |
 
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [10200001](../errorcode-utils.md#10200001-参数范围越界错误) | The value of "level" is out of range. It must be UrgencyLevel.LOW(0), MEDIUM(1) or HIGH(2). |
+
 ## offVMHeapMemoryPressure
 
 ```TypeScript

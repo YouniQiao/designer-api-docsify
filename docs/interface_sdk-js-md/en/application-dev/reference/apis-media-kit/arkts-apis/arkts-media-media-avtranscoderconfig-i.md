@@ -252,7 +252,7 @@ Encoding format of the output video. Currently, only AVC and HEVC are supported.
 videoFrameHeight?: number
 ```
 
-Height of the output video frame, in px. The value range is [240 - 2160]. The default value is the height of the source video frame.
+Height of the output video frame, in pixels (px).<br> In versions earlier than API version 26.0.1, the value range is [240, 2160].<br> In API version 26.0.1 and later, the value range is [240, maximum encoding height of the device].<br> The default setting is the height of the source video frame.
 
 **Type:** number
 
@@ -270,7 +270,7 @@ Height of the output video frame, in px. The value range is [240 - 2160]. The de
 videoFrameWidth?: number
 ```
 
-Width of the output video frame, in px. The value range is [240 - 3840]. The default value is the width of the source video frame.
+Width of the output video frame, in pixels (px).<br> In versions earlier than API 26.0.1, the value range is [240, 3840].<br> In API version 26.0.1 or later, the value range is [240, maximum encoding width of the device].<br> Default is the width of the source video frame.
 
 **Type:** number
 

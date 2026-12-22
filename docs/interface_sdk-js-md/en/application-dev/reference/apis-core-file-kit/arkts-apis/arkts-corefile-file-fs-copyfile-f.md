@@ -40,6 +40,7 @@ Copies a file. This API uses a promise to return the result.
 
 | Error Code ID | Error Message |
 | --- | --- |
+| 13900001 | Operation not permitted |
 | 13900002 | No such file or directory |
 | 13900004 | Interrupted system call |
 | 13900005 | I/O error |
@@ -88,6 +89,7 @@ Copies a file. This API overwrites the file with the same name in the destinatio
 
 | Error Code ID | Error Message |
 | --- | --- |
+| 13900001 | Operation not permitted |
 | 13900002 | No such file or directory |
 | 13900004 | Interrupted system call |
 | 13900005 | I/O error |
@@ -141,6 +143,7 @@ Copies a file with the specified mode. This API uses an asynchronous callback to
 
 | Error Code ID | Error Message |
 | --- | --- |
+| 13900001 | Operation not permitted |
 | 13900002 | No such file or directory |
 | 13900004 | Interrupted system call |
 | 13900005 | I/O error |

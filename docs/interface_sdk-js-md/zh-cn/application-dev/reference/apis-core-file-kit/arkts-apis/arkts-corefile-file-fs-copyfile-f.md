@@ -40,6 +40,7 @@ declare function copyFile(src: string | number, dest: string | number, mode?: nu
 
 | 错误码ID | 错误信息 |
 | --- | --- |
+| 13900001 | Operation not permitted |
 | 13900002 | No such file or directory |
 | 13900004 | Interrupted system call |
 | 13900005 | I/O error |
@@ -88,6 +89,7 @@ declare function copyFile(src: string | number, dest: string | number, callback:
 
 | 错误码ID | 错误信息 |
 | --- | --- |
+| 13900001 | Operation not permitted |
 | 13900002 | No such file or directory |
 | 13900004 | Interrupted system call |
 | 13900005 | I/O error |
@@ -141,6 +143,7 @@ declare function copyFile(
 
 | 错误码ID | 错误信息 |
 | --- | --- |
+| 13900001 | Operation not permitted |
 | 13900002 | No such file or directory |
 | 13900004 | Interrupted system call |
 | 13900005 | I/O error |

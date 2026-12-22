@@ -17,14 +17,14 @@ Enumerates the application states. This enum can be used together with [AbilityS
 ## STATE_ACTIVE
 
 ```TypeScript
-STATE_ACTIVE = 2
+STATE_ACTIVE = 3
 ```
 
 The application is active.
 
 **Since:** 9
 
-<!--Device-ApplicationState-STATE_ACTIVE = 2--><!--Device-ApplicationState-STATE_ACTIVE = 2-End-->
+<!--Device-ApplicationState-STATE_ACTIVE = 3--><!--Device-ApplicationState-STATE_ACTIVE = 3-End-->
 
 **System capability:** SystemCapability.Ability.AbilityRuntime.Core
 
@@ -33,14 +33,14 @@ The application is active.
 ## STATE_BACKGROUND
 
 ```TypeScript
-STATE_BACKGROUND = 3
+STATE_BACKGROUND = 4
 ```
 
 The application is running in the background.
 
 **Since:** 9
 
-<!--Device-ApplicationState-STATE_BACKGROUND = 3--><!--Device-ApplicationState-STATE_BACKGROUND = 3-End-->
+<!--Device-ApplicationState-STATE_BACKGROUND = 4--><!--Device-ApplicationState-STATE_BACKGROUND = 4-End-->
 
 **System capability:** SystemCapability.Ability.AbilityRuntime.Core
 
@@ -65,14 +65,14 @@ The application is being created.
 ## STATE_DESTROY
 
 ```TypeScript
-STATE_DESTROY = 4
+STATE_DESTROY = 5
 ```
 
 The application is being destroyed.
 
 **Since:** 9
 
-<!--Device-ApplicationState-STATE_DESTROY = 4--><!--Device-ApplicationState-STATE_DESTROY = 4-End-->
+<!--Device-ApplicationState-STATE_DESTROY = 5--><!--Device-ApplicationState-STATE_DESTROY = 5-End-->
 
 **System capability:** SystemCapability.Ability.AbilityRuntime.Core
 
@@ -81,14 +81,14 @@ The application is being destroyed.
 ## STATE_FOREGROUND
 
 ```TypeScript
-STATE_FOREGROUND = 1
+STATE_FOREGROUND = 2
 ```
 
 The application is running in the foreground.
 
 **Since:** 9
 
-<!--Device-ApplicationState-STATE_FOREGROUND = 1--><!--Device-ApplicationState-STATE_FOREGROUND = 1-End-->
+<!--Device-ApplicationState-STATE_FOREGROUND = 2--><!--Device-ApplicationState-STATE_FOREGROUND = 2-End-->
 
 **System capability:** SystemCapability.Ability.AbilityRuntime.Core
 

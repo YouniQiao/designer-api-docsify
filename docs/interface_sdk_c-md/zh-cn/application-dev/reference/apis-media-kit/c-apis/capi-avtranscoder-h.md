@@ -18,7 +18,7 @@
 
 | 名称 | 描述 |
 | -- | -- |
-| [OH_AVTranscoder_Config \*OH_AVTranscoderConfig_Create()](#oh_avtranscoderconfig_create) | 创建转码配置参数实例。 |
+| [OH_AVTranscoder_Config \*OH_AVTranscoderConfig_Create(void)](#oh_avtranscoderconfig_create) | 创建转码配置参数实例。 |
 | [OH_AVErrCode OH_AVTranscoderConfig_Release(OH_AVTranscoder_Config\* config)](#oh_avtranscoderconfig_release) | 释放转码配置参数资源。<br> 调用成功后，config实例会被释放并置为nullptr。 |
 | [OH_AVErrCode OH_AVTranscoderConfig_SetSrcFD(OH_AVTranscoder_Config \*config, int32_t srcFd, int64_t srcOffset, int64_t length)](#oh_avtranscoderconfig_setsrcfd) | 设置转码源视频的文件描述符。<br> 此函数必须在[OH_AVTranscoder_Prepare()](capi-avtranscoder-h.md#oh_avtranscoder_prepare)之前调用。 |
 | [OH_AVErrCode OH_AVTranscoderConfig_SetDstFD(OH_AVTranscoder_Config \*config, int32_t dstFd)](#oh_avtranscoderconfig_setdstfd) | 设置转码输出视频的文件描述符。<br> 此函数必须在[OH_AVTranscoder_Prepare()](capi-avtranscoder-h.md#oh_avtranscoder_prepare)之前调用。 |
@@ -45,14 +45,14 @@
 ### OH_AVTranscoderConfig_Create()
 
 ```c
-OH_AVTranscoder_Config *OH_AVTranscoderConfig_Create()
+OH_AVTranscoder_Config *OH_AVTranscoderConfig_Create(void)
 ```
 
 **描述：**
 
 创建转码配置参数实例。
 
-<!--Device-OH_AVTranscoder_Config *OH_AVTranscoderConfig_Create()--><!--Device-OH_AVTranscoder_Config *OH_AVTranscoderConfig_Create()-End-->
+<!--Device-OH_AVTranscoder_Config *OH_AVTranscoderConfig_Create(void)--><!--Device-OH_AVTranscoder_Config *OH_AVTranscoderConfig_Create(void)-End-->
 
 **起始版本：** 20
 
@@ -298,8 +298,8 @@ OH_AVErrCode OH_AVTranscoderConfig_SetDstVideoResolution(OH_AVTranscoder_Config 
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_AVTranscoder_Config](capi-avtranscoder-oh-avtranscoder-config.md) \*config | 指向OH_AVTranscoder_Config实例的指针。 传入的config指针必须为[OH_AVTranscoderConfig_Create()](#oh_avtranscoderconfig_create)创建的实例。 |
-| int32_t width | 输出视频帧的宽，支持范围[240, 3840]，默认设置为源视频帧的宽。 |
-| int32_t height | 输出视频帧的高，支持范围[240, 2160]，默认设置为源视频帧的高。 |
+| int32_t width | 输出视频帧的宽。<br> 在API版本26.0.1之前，取值范围为[240, 3840]。<br> 在API版本26.0.1及之后，取值范围为[240, 设备最大编码宽度]。<br> 默认设置为源视频帧的宽。 |
+| int32_t height | 输出视频帧的高。<br> 在API版本26.0.1之前，取值范围为[240, 2160]。<br> 在API版本26.0.1及之后，取值范围为[240, 设备最大编码高度]。<br> 默认设置为源视频帧的高。 |
 
 **返回值：**
 

@@ -1893,7 +1893,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetHitTestBehavior(ArkUI_AccessibilityE
 | 参数项 | 描述 |
 | -- | -- |
 | [ArkUI_AccessibilityElementInfo](capi-arkui-accessibility-arkui-accessibilityelementinfo.md)\* elementInfo | 表示指向[ArkUI_AccessibilityElementInfo](capi-arkui-accessibility-arkui-accessibilityelementinfo.md)的指针。 |
-| const char\* hitTestBehavior | 表示触摸测试响应模式，取值如下，不能为空指针： - “Default”：默认行为，自身及子节点响应触摸测试，但阻塞兄弟节点的触摸测试，不影响祖先节点的触摸测试。 - “Block”：自身响应触摸测试，阻塞子节点、兄弟节点和祖先节点的触摸测试。 - “Transparent”：自身和子节点均响应触摸测试，不阻塞兄弟节点和祖先节点的触摸测试。 - “None”：自身不响应触摸测试，不阻塞子节点、兄弟节点和祖先节点的触摸测试。 |
+| const char\* hitTestBehavior | 表示触摸测试响应模式，取值如下，不能为空指针： - “Default”：默认行为，不阻断触摸事件。 - “Block”：自身响应触摸测试，阻塞子节点、兄弟节点和祖先节点的触摸测试。 - “Transparent”：自身和子节点均响应触摸测试，不阻塞兄弟节点和祖先节点的触摸测试。 - “None”：自身不响应触摸测试，不阻塞子节点、兄弟节点和祖先节点的触摸测试。 |
 
 **返回值：**
 
