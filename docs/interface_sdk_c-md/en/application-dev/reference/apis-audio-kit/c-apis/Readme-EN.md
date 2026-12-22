@@ -51,6 +51,8 @@
     - [OH_AudioSuite_SpaceRenderRotationParams](capi-ohaudiosuite-oh-audiosuite-spacerenderrotationparams.md)
     - [OH_AudioSuite_SpaceRenderExtensionParams](capi-ohaudiosuite-oh-audiosuite-spacerenderextensionparams.md)
     - [OH_AudioSuite_PureVoiceChangeOption](capi-ohaudiosuite-oh-audiosuite-purevoicechangeoption.md)
+    - [OH_AudioSuite_MetronomeStyleNames(System API)](capi-ohaudiosuite-oh-audiosuite-metronomestylenames-sys.md)
+    - [OH_AudioSuite_ResourceFileInfo(System API)](capi-ohaudiosuite-oh-audiosuite-resourcefileinfo-sys.md)
     - [OH_AudioSuiteEngineStruct](capi-ohaudiosuite-oh-audiosuiteenginestruct.md)
     - [OH_AudioSuitePipelineStruct](capi-ohaudiosuite-oh-audiosuitepipelinestruct.md)
     - [OH_AudioNodeStruct](capi-ohaudiosuite-oh-audionodestruct.md)

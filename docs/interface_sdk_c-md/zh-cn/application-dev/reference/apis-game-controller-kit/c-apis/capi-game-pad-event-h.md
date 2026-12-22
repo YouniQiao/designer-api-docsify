@@ -4,6 +4,8 @@
 
 定义游戏手柄事件的接口。
 
+**引用文件：** <GameControllerKit/game_pad_event.h>
+
 **库：** libohgame_controller.z.so
 
 **系统能力：** SystemCapability.Game.GameController
@@ -311,6 +313,8 @@ GameController_ErrorCode OH_GamePad_PressedButtons_GetButtonInfo(const struct Ga
 **系统能力：** SystemCapability.Game.GameController
 
 **起始版本：** 21
+
+**资源释放：** [OH_GamePad_DestroyPressedButton()](#oh_gamepad_destroypressedbutton)
 
 **参数：**
 

@@ -76,7 +76,7 @@ Declares a recoverable state variable. If the variable has been stored (in memor
 
 | Error Code ID | Error Message |
 | --- | --- |
-| 140124 | Unsupported type or parameters. |
+| [140124](../errorcode-stateManagement.md#140124-unsupported-type-or-parameters-used-by-recoverablestorage) | Unsupported type or parameters. |
 
 ## keys
 

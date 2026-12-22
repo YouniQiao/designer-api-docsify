@@ -30,7 +30,7 @@ Updates the voice zone information for spatial action awareness.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| zone | number | Yes | Voice zone ID. 3: rear left 4: rear right The value must be an integer. |
+| zone | number | Yes | Voice zone ID. 1: left of a row; 2: right of a row; 3: back of the left; 4: back of the right. The value must be an integer. |
 
 **Error codes:**
 

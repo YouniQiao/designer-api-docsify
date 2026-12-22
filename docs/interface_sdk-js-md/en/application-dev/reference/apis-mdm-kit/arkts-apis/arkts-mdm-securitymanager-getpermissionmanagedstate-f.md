@@ -9,14 +9,10 @@ import { securityManager } from '@kit.MDMKit';
 ## getPermissionManagedState
 
 ```TypeScript
-function getPermissionManagedState(
-    admin: Want,
-    applicationInstance: ApplicationInstance,
-    permission: string
-  ): PermissionManagedState
+function getPermissionManagedState(admin: Want, applicationInstance: ApplicationInstance, permission: string): PermissionManagedState
 ```
 
-Obtains the management policy for the [user_grant permission](../../apis-ability-kit/arkts-apis/arkts-ability-permissions-t.md) of a specified application.
+Obtains the management policy for the specified [user_grant permission](../../apis-ability-kit/arkts-apis/arkts-ability-permissions-t.md) and [manual_settings permissions](../../apis-ability-kit/arkts-apis/arkts-ability-permissions-t.md) of the specified application.
 
 **Since:** 20
 
@@ -24,7 +20,7 @@ Obtains the management policy for the [user_grant permission](../../apis-ability
 
 **Model restriction:** This API can be used only in the stage model.
 
-<!--Device-securityManager-function getPermissionManagedState(    admin: Want,    applicationInstance: ApplicationInstance,    permission: string  ): PermissionManagedState--><!--Device-securityManager-function getPermissionManagedState(    admin: Want,    applicationInstance: ApplicationInstance,    permission: string  ): PermissionManagedState-End-->
+<!--Device-securityManager-function getPermissionManagedState(admin: Want, applicationInstance: ApplicationInstance, permission: string): PermissionManagedState--><!--Device-securityManager-function getPermissionManagedState(admin: Want, applicationInstance: ApplicationInstance, permission: string): PermissionManagedState-End-->
 
 **System capability:** SystemCapability.Customization.EnterpriseDeviceManager
 
@@ -34,7 +30,7 @@ Obtains the management policy for the [user_grant permission](../../apis-ability
 | --- | --- | --- | --- |
 | admin | [Want](../../apis-ability-kit/arkts-apis/arkts-ability-app-ability-want-want-c.md) | Yes | EnterpriseAdminExtensionAbility. **Want** must contain the ability name of the EnterpriseAdminExtensionAbility and the bundle name of the application. |
 | applicationInstance | [ApplicationInstance](arkts-mdm-securitymanager-applicationinstance-i.md) | Yes | Application instance. |
-| permission | string | Yes | Name of the permission required for obtaining the management policy. Only the **user_grant** permission is supported. |
+| permission | string | Yes | Name of the permission required for obtaining the management policy. Both [user_grant permission](../../apis-ability-kit/arkts-apis/arkts-ability-permissions-t.md) and [manual_settings permissions](../../apis-ability-kit/arkts-apis/arkts-ability-permissions-t.md) are supported. |
 
 **Return value:**
 

@@ -30,7 +30,7 @@ function offCarAwareness(capability: Capability, callback?: Callback<CarAwarenes
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | capability | [Capability](arkts-multimodalawareness-carawareness-capability-e.md) | 是 | 指定取消订阅的感知能力类型。 |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[CarAwarenessInfo](arkts-multimodalawareness-carawareness-carawarenessinfo-i-sys.md)[]&gt; | 否 | 回调函数。传入指定回调则注销对应监听，不传入则注销所有监听。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[CarAwarenessInfo](arkts-multimodalawareness-carawareness-carawarenessinfo-i-sys.md)[]&gt; | 否 | 回调函数，指定取消订阅的感知能力类型。 |
 | options | [CarAwarenessOptions](arkts-multimodalawareness-carawareness-carawarenessoptions-i-sys.md) | 否 | 感知能力的可选配置项。 |
 
 **错误码：**

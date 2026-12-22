@@ -24,7 +24,7 @@ import { carAwareness } from '@kit.MultimodalAwarenessKit';
 event: number
 ```
 
-手势事件类型。-1：无效0：准备就绪1：移动2：点击。
+手势事件类型。<br>-1：无效。<br>0：准备就绪。<br>1：移动。<br>2：点击。
 
 **类型：** number
 
@@ -33,6 +33,24 @@ event: number
 **模型约束：** 此接口仅可在Stage模型下使用。
 
 <!--Device-SpatialMotionInfo-event: number--><!--Device-SpatialMotionInfo-event: number-End-->
+
+**系统能力：** SystemCapability.MultimodalAwareness.CarAwareness
+
+## handId
+
+```TypeScript
+handId: number
+```
+
+识别隔空手势的手臂ID，使用此ID可区分不同手臂。
+
+**类型：** number
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-SpatialMotionInfo-handId: number--><!--Device-SpatialMotionInfo-handId: number-End-->
 
 **系统能力：** SystemCapability.MultimodalAwareness.CarAwareness
 

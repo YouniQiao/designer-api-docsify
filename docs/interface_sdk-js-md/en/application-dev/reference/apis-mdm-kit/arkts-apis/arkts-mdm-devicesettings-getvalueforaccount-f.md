@@ -96,7 +96,7 @@ The caller must have been enabled as an enterprise administrator in advance. Thi
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | item | [SettingsItem](arkts-mdm-devicesettings-settingsitem-e.md) | Yes | Type of the policy to obtain. Only **SCREEN_OFF_DC**, **SCREEN_OFF_AC**, **POWER_POLICY_DC**, and **POWER_POLICY_AC** are supported. |
-| accountId | number | Yes | User ID, which must be greater than or equal to 100. <br>If **accountId** is less than 100, error code 9200006 is returned. |
+| accountId | number | Yes | The value range is greater than or equal to 0. |
 
 **Return value:**
 

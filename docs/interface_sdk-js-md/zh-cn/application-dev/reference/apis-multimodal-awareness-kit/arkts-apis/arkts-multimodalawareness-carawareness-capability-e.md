@@ -12,6 +12,22 @@ enum Capability
 
 **系统能力：** SystemCapability.MultimodalAwareness.CarAwareness
 
+## MULTI_SPATIAL_MOTION
+
+```TypeScript
+MULTI_SPATIAL_MOTION = 'MultiSpatialMotion'
+```
+
+隔空手势感知能力，支持识别单排多人的隔空操作屏幕动作。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-Capability-MULTI_SPATIAL_MOTION = 'MultiSpatialMotion'--><!--Device-Capability-MULTI_SPATIAL_MOTION = 'MultiSpatialMotion'-End-->
+
+**系统能力：** SystemCapability.MultimodalAwareness.CarAwareness
+
 ## REALTIME_WEATHER
 
 ```TypeScript

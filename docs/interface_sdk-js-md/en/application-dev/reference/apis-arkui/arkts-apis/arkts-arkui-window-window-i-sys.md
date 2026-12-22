@@ -577,7 +577,7 @@ Checks whether the [system window](../../../windowmanager/window-terminology.md#
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Function getRotationLocked can not work correctly due to limited device capabilities. |
 | [1300002](../errorcode-window.md#1300002-abnormal-window-state) | This window state is abnormal. Possible cause:  1. The window is not created or destroyed;  2. Internal task error. |
 | [1300003](../errorcode-window.md#1300003-abnormal-window-manager-service) | This window manager service works abnormally. |
-| 1300029 | This window type is invalid. Possible cause: A non-system window calls this API. |
+| [1300029](../errorcode-window.md#1300029-invalid-window-type) | This window type is invalid. Possible cause: A non-system window calls this API. |
 
 <!--Del-->
 **Examples**
@@ -2293,7 +2293,7 @@ Allows a [system window](../../../windowmanager/window-terminology.md#system-win
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Function setRotationLocked can not work correctly due to limited device capabilities. |
 | [1300002](../errorcode-window.md#1300002-abnormal-window-state) | This window state is abnormal. Possible cause:  1. The window is not created or destroyed;  2. Internal task error. |
 | [1300003](../errorcode-window.md#1300003-abnormal-window-manager-service) | This window manager service works abnormally. |
-| 1300029 | This window type is invalid. |
+| [1300029](../errorcode-window.md#1300029-invalid-window-type) | This window type is invalid. |
 
 <!--Del-->
 **Examples**

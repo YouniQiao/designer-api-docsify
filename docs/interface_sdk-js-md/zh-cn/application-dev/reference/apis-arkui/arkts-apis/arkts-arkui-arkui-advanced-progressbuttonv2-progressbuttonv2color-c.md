@@ -51,7 +51,7 @@ constructor(options: ProgressButtonV2ColorOptions)
 ## backgroundColor
 
 ```TypeScript
-public backgroundColor?: ColorMetrics
+backgroundColor?: ColorMetrics
 ```
 
 按钮背景颜色。<br>默认值：\$r('sys.color.ohos_id_color_foreground_contrary')
@@ -64,14 +64,14 @@ public backgroundColor?: ColorMetrics
 
 **原子化服务API：** 从API版本18开始，该接口支持在原子化服务中使用。
 
-<!--Device-ProgressButtonV2Color-public backgroundColor?: ColorMetrics--><!--Device-ProgressButtonV2Color-public backgroundColor?: ColorMetrics-End-->
+<!--Device-ProgressButtonV2Color-backgroundColor?: ColorMetrics--><!--Device-ProgressButtonV2Color-backgroundColor?: ColorMetrics-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 ## borderColor
 
 ```TypeScript
-public borderColor?: ColorMetrics
+borderColor?: ColorMetrics
 ```
 
 按钮描边颜色。<br>默认值：#330A59F7
@@ -84,14 +84,14 @@ public borderColor?: ColorMetrics
 
 **原子化服务API：** 从API版本18开始，该接口支持在原子化服务中使用。
 
-<!--Device-ProgressButtonV2Color-public borderColor?: ColorMetrics--><!--Device-ProgressButtonV2Color-public borderColor?: ColorMetrics-End-->
+<!--Device-ProgressButtonV2Color-borderColor?: ColorMetrics--><!--Device-ProgressButtonV2Color-borderColor?: ColorMetrics-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 ## progressColor
 
 ```TypeScript
-public progressColor?: ColorMetrics
+progressColor?: ColorMetrics
 ```
 
 进度条颜色。<br>默认值：#330A59F7
@@ -104,14 +104,14 @@ public progressColor?: ColorMetrics
 
 **原子化服务API：** 从API版本18开始，该接口支持在原子化服务中使用。
 
-<!--Device-ProgressButtonV2Color-public progressColor?: ColorMetrics--><!--Device-ProgressButtonV2Color-public progressColor?: ColorMetrics-End-->
+<!--Device-ProgressButtonV2Color-progressColor?: ColorMetrics--><!--Device-ProgressButtonV2Color-progressColor?: ColorMetrics-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 ## textColor
 
 ```TypeScript
-public textColor?: ColorMetrics
+textColor?: ColorMetrics
 ```
 
 按钮文本颜色。<br>默认值：系统默认值，#CE000000
@@ -124,6 +124,6 @@ public textColor?: ColorMetrics
 
 **原子化服务API：** 从API版本18开始，该接口支持在原子化服务中使用。
 
-<!--Device-ProgressButtonV2Color-public textColor?: ColorMetrics--><!--Device-ProgressButtonV2Color-public textColor?: ColorMetrics-End-->
+<!--Device-ProgressButtonV2Color-textColor?: ColorMetrics--><!--Device-ProgressButtonV2Color-textColor?: ColorMetrics-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full

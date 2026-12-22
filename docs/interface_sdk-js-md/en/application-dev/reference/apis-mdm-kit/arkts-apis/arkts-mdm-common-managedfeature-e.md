@@ -12,6 +12,22 @@ The managed feature.
 
 **System capability:** SystemCapability.Customization.EnterpriseDeviceManager
 
+## ADVANCED_MESSAGE
+
+```TypeScript
+ADVANCED_MESSAGE = 10
+```
+
+Enhanced information capacity
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-ManagedFeature-ADVANCED_MESSAGE = 10--><!--Device-ManagedFeature-ADVANCED_MESSAGE = 10-End-->
+
+**System capability:** SystemCapability.Customization.EnterpriseDeviceManager
+
 ## DEVICE_SECURITY_LEVEL
 
 ```TypeScript

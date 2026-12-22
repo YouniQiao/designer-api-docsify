@@ -24,9 +24,7 @@ import { carAwareness } from '@kit.MultimodalAwarenessKit';
 status: number
 ```
 
-Refueling status. 
-- 1: invalid 
-0: idle (refueling is not started) 1: refueling started 2: refueling finished.
+Refueling status. <br>-1: Invalid. <br>0: Idle (refueling is not started). <br>1: Refueling started. <br>2: Refueling finished.
 
 **Type:** number
 

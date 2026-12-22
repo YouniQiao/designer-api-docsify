@@ -12,7 +12,7 @@ import { carAwareness } from '@kit.MultimodalAwarenessKit';
 function onSpatialMotion(callback: Callback<SpatialMotionInfo>): void
 ```
 
-订阅隔空手势感知结果。设备不支持该能力时抛出34000002错误码，可调用 getAllCapabilityList查询设备可用能力。通过callback异步返回数据。
+订阅隔空手势感知结果，当使用场景是识别单人时，使用本接口。设备不支持该能力时抛出34000002错误码，可调用 getAllCapabilityList查询设备可用能力。通过callback异步返回数据。
 
 **起始版本：** 26.0.1
 

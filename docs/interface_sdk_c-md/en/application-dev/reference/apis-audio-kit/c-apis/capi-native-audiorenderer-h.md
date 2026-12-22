@@ -60,6 +60,8 @@ Declare audio stream related interfaces for output type.
 | [OH_AudioStream_Result OH_AudioRenderer_GetLatency(OH_AudioRenderer\* renderer, OH_AudioStream_LatencyType type, int32_t\* latencyMs)](#oh_audiorenderer_getlatency) | - | Gets the estimated audio latency in milliseconds for current audio route. For wireless connection audio devices cases, the latency result may not be very accurate, system just provides it for reference only. The real-time buffer status is also not taken into consideration, so it is recommended to get it only at the beginning of audio playback, and do not call th function very frequently because it may be blocked by route change. Applications should still use [OH_AudioRenderer_GetAudioTimestampInfo()](capi-native-audiorenderer-h.md#oh_audiorenderer_getaudiotimestampinfo) to handle A/V sync after audio data has been output to hardware. |
 | [OH_AudioStream_Result OH_AudioRenderer_SetIndependentAudioSessionStrategy(OH_AudioRenderer\* renderer, const OH_AudioSession_Strategy\* strategy, uint32_t behavior)](#oh_audiorenderer_setindependentaudiosessionstrategy) | - | Configure audio session strategy and behavior parameters to adjust the focus preemption policy. Each time you call this interface to set parameters, you need to call the interface [OH_AudioRenderer_Start()](capi-native-audiorenderer-h.md#oh_audiorenderer_start) again for the settings to take effect. |
 | [OH_AudioStream_Result OH_AudioRenderer_Standby(OH_AudioRenderer\* renderer, bool on)](#oh_audiorenderer_standby) | - | Enters or exits the audio standby state. The standby state is used when there is no data for a short period of time during audio playing. For example, the streaming media is waiting for network download. After the audio channel enters the standby state, the audio channel remains unchanged. The cyclic thread that only requests data from applications pauses and does not receive proactively written data. The data that has been written to the system continues to be played. You can invoke this interface to enter the standby state only when the stream is in AUDIOFLOW_STATE_RUNNING state. The interface can be invoked to exit only when the interface is in standby state. In the standby state, you can also directly call [OH_AudioRenderer_Pause()](capi-native-audiorenderer-h.md#oh_audiorenderer_pause), [OH_AudioRenderer_Stop()](capi-native-audiorenderer-h.md#oh_audiorenderer_stop), [OH_AudioRenderer_Release()](capi-native-audiorenderer-h.md#oh_audiorenderer_release) stops playing, but [OH_AudioRenderer_Start()](capi-native-audiorenderer-h.md#oh_audiorenderer_start) cannot be called. Note that this interface does not change the state obtained through [OH_AudioRenderer_GetCurrentState()](capi-native-audiorenderer-h.md#oh_audiorenderer_getcurrentstate). |
+| [OH_AudioStream_Result OH_AudioRenderer_SetSystemFadeInEnabled(OH_AudioRenderer\* renderer, bool enabled)](#oh_audiorenderer_setsystemfadeinenabled) | - | Enables or disables the system fade-in effect in audio focus recovery scenarios. When the audio stream is paused due to focus preemption and resumes playback after focus is restored, the system fade in effect causes the volume to gradient from 0 to the target volume. The default value is true. After the application process is restarted, the status is reset to the default value. This API must be invoked before [OH_AudioRenderer_Start()](capi-native-audiorenderer-h.md#oh_audiorenderer_start). This MPI takes effect only when the audio stream is interrupted. It is used to control the fade-in effect of the audio stream. After this MPI is disabled, the fade-in effect does not occur when the audio stream is resumed. If this interface and OH_AudioSessionManager_SetSystemFadeInEnabled are invoked at the same time, the settings of this interface take effect first. If the application has called [OH_AudioRenderer_SetVolumeWithRamp()](capi-native-audiorenderer-h.md#oh_audiorenderer_setvolumewithramp), the system fade-in effect is automatically disabled regardless of the value of this setting. Whether the fade-in feature is supported is determined by the system. In scenarios not supported by the system, this feature cannot be enabled even if enabled is set to true. |
+| [OH_AudioStream_Result OH_AudioRenderer_SetSystemFadeOutEnabled(OH_AudioRenderer\* renderer, bool enabled)](#oh_audiorenderer_setsystemfadeoutenabled) | - | Enables or disables the system fade-out effect when the system audio focus is interrupted. When the audio focus is interrupted, the system fade effect causes the volume to fade from the current value to 0. The default value is true. After the application process is restarted, the status is reset to the default value. This API must be invoked before [OH_AudioRenderer_Start()](capi-native-audiorenderer-h.md#oh_audiorenderer_start). This API is used to control the fade-out effect of the interrupted party. It takes effect only when the current audio stream is interrupted. If this API is disabled, the fade-out effect is not generated on the interrupted party. If this interface and OH_AudioSessionManager_SetSystemFadeOutEnabled are invoked at the same time, the settings of this interface take effect first. If the application has called [OH_AudioRenderer_SetVolumeWithRamp()](capi-native-audiorenderer-h.md#oh_audiorenderer_setvolumewithramp), the system fade-out effect is automatically disabled regardless of the value of this setting. Whether to support the fade-out feature is determined by the system. In scenarios not supported by the system, this feature cannot be enabled even if enabled is set to true. |
 
 ## Function description
 
@@ -1285,5 +1287,63 @@ Enters or exits the audio standby state.The standby state is used when there is 
 | Type | Description |
 | -- | -- |
 | [OH_AudioStream_Result](capi-native-audiostream-base-h.md#oh_audiostream_result) | <ul> <li>[AUDIOSTREAM_SUCCESS](capi-native-audiostream-base-h.md#oh_audiostream_result) interface is successfully invoked. </li> <li>[AUDIOSTREAM_ERROR_INVALID_PARAM](capi-native-audiostream-base-h.md#oh_audiostream_result) builder parameter is a null pointer. </li> <li>[AUDIOSTREAM_ERROR_ILLEGAL_STATE](capi-native-audiostream-base-h.md#oh_audiostream_result) 1. is not in the running state. 2. Exit cannot be called in non-standby state. </li> </ul> |
+
+### OH_AudioRenderer_SetSystemFadeInEnabled()
+
+```c
+OH_AudioStream_Result OH_AudioRenderer_SetSystemFadeInEnabled(OH_AudioRenderer* renderer, bool enabled)
+```
+
+**Description**
+
+Enables or disables the system fade-in effect in audio focus recovery scenarios. When the audio stream is paused due to focus preemption and resumes playback after focus is restored, the system fade in effect causes the volume to gradient from 0 to the target volume. The default value is true. After the application process is restarted, the status is reset to the default value. This API must be invoked before [OH_AudioRenderer_Start()](capi-native-audiorenderer-h.md#oh_audiorenderer_start). This MPI takes effect only when the audio stream is interrupted. It is used to control the fade-in effect of the audio stream. After this MPI is disabled, the fade-in effect does not occur when the audio stream is resumed. If this interface and OH_AudioSessionManager_SetSystemFadeInEnabled are invoked at the same time, the settings of this interface take effect first. If the application has called [OH_AudioRenderer_SetVolumeWithRamp()](capi-native-audiorenderer-h.md#oh_audiorenderer_setvolumewithramp), the system fade-in effect is automatically disabled regardless of the value of this setting. Whether the fade-in feature is supported is determined by the system. In scenarios not supported by the system, this feature cannot be enabled even if enabled is set to true.
+
+<!--Device-OH_AudioStream_Result OH_AudioRenderer_SetSystemFadeInEnabled(OH_AudioRenderer* renderer, bool enabled)--><!--Device-OH_AudioStream_Result OH_AudioRenderer_SetSystemFadeInEnabled(OH_AudioRenderer* renderer, bool enabled)-End-->
+
+**System capability**: SystemCapability.Multimedia.Audio.Core
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_AudioRenderer](capi-ohaudio-oh-audiorendererstruct.md)\* renderer | [in] Point to the audio playback stream created through OH_AudioStreamBuilder_GenerateRenderer. |
+| bool enabled | [in] Whether to enable the system fade-in effect. The value true indicates that the function is enabled, and the value false indicates that the function is disabled. The default value is true. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| [OH_AudioStream_Result](capi-native-audiostream-base-h.md#oh_audiostream_result) | <ul> <li>AUDIOSTREAM_SUCCESS: The interface is successfully invoked. </li> <li>AUDIOFLOW_ERROR_INVALID_PARAM: The renderer parameter is a null pointer. </li> <li>AUDIOFLOW_ERROR_ELLEGAL_STATE: This parameter cannot be set in the current system status. Possible causes: 1. The current audio stream is running. 2. The current stream type does not support the fade-in effect. </li> </ul> |
+
+### OH_AudioRenderer_SetSystemFadeOutEnabled()
+
+```c
+OH_AudioStream_Result OH_AudioRenderer_SetSystemFadeOutEnabled(OH_AudioRenderer* renderer, bool enabled)
+```
+
+**Description**
+
+Enables or disables the system fade-out effect when the system audio focus is interrupted. When the audio focus is interrupted, the system fade effect causes the volume to fade from the current value to 0. The default value is true. After the application process is restarted, the status is reset to the default value. This API must be invoked before [OH_AudioRenderer_Start()](capi-native-audiorenderer-h.md#oh_audiorenderer_start). This API is used to control the fade-out effect of the interrupted party. It takes effect only when the current audio stream is interrupted. If this API is disabled, the fade-out effect is not generated on the interrupted party. If this interface and OH_AudioSessionManager_SetSystemFadeOutEnabled are invoked at the same time, the settings of this interface take effect first. If the application has called [OH_AudioRenderer_SetVolumeWithRamp()](capi-native-audiorenderer-h.md#oh_audiorenderer_setvolumewithramp), the system fade-out effect is automatically disabled regardless of the value of this setting. Whether to support the fade-out feature is determined by the system. In scenarios not supported by the system, this feature cannot be enabled even if enabled is set to true.
+
+<!--Device-OH_AudioStream_Result OH_AudioRenderer_SetSystemFadeOutEnabled(OH_AudioRenderer* renderer, bool enabled)--><!--Device-OH_AudioStream_Result OH_AudioRenderer_SetSystemFadeOutEnabled(OH_AudioRenderer* renderer, bool enabled)-End-->
+
+**System capability**: SystemCapability.Multimedia.Audio.Core
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_AudioRenderer](capi-ohaudio-oh-audiorendererstruct.md)\* renderer | [in] Point to the audio playback stream created through OH_AudioStreamBuilder_GenerateRenderer. |
+| bool enabled | [in] Indicates whether to enable the system fade-out effect. The value true indicates that the function is enabled, and the value false indicates that the function is disabled. The default value is true. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| [OH_AudioStream_Result](capi-native-audiostream-base-h.md#oh_audiostream_result) | <ul> <li>AUDIOSTREAM_SUCCESS: The interface is successfully invoked. </li> <li>AUDIOFLOW_ERROR_INVALID_PARAM: The renderer parameter is a null pointer. </li> <li>AUDIOFLOW_ERROR_ELLEGAL_STATE: This parameter cannot be set in the current system status. Possible causes: 1. The current audio stream is running. 2. The current stream type does not support the fade-out effect. </li> </ul> |
 
 

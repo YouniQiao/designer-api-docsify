@@ -2,7 +2,7 @@
 
 ## 概述
 
-Provides APIs for game controller capability.
+提供游戏控制器功能的API接口，支持游戏适配控制器外设，帮助实现游戏外设的上下线和按键及轴事件监听等功能。
 
 **系统能力：** SystemCapability.Game.GameController
 

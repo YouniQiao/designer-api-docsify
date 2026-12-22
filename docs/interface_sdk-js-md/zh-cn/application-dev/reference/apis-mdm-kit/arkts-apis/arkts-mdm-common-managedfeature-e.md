@@ -12,6 +12,22 @@ export enum ManagedFeature
 
 **系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
 
+## ADVANCED_MESSAGE
+
+```TypeScript
+ADVANCED_MESSAGE = 10
+```
+
+增强信息能力
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-ManagedFeature-ADVANCED_MESSAGE = 10--><!--Device-ManagedFeature-ADVANCED_MESSAGE = 10-End-->
+
+**系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
+
 ## DEVICE_SECURITY_LEVEL
 
 ```TypeScript

@@ -69,6 +69,8 @@ Declare audio session manager related interfaces.<br> This file interfaces are u
 | [bool OH_AudioSessionManager_IsOtherMediaPlaying(OH_AudioSessionManager \*audioSessionManager)](#oh_audiosessionmanager_isothermediaplaying) | - | Returns if there is any other application playing audio in media usage, including media session activated. |
 | [OH_AudioCommon_Result OH_AudioSessionManager_SetCaptureMuteHint(OH_AudioSessionManager \*audioSessionManager, bool mute)](#oh_audiosessionmanager_setcapturemutehint) | - | Sets recording mute state to audio system. This method is used as a hint for power optimization, it does not mute the recording stream, only affects internal processing strategy. Audio system may disable some recording effects when application notifies its muted state to system. Mute hint state can only be set when there is at least one running stream in current process. |
 | [OH_AudioCommon_Result OH_AudioSessionManager_SetBehavior(OH_AudioSessionManager \*audioSessionManager, uint32_t behavior)](#oh_audiosessionmanager_setbehavior) | - | Set audio session behavior parameters (supporting multiple flag combinations) This interface takes effect only after the interface [OH_AudioSessionManager_SetScene()](capi-native-audio-session-manager-h.md#oh_audiosessionmanager_setscene) is called. Each time you call this interface to set parameters, you need to call the interface [OH_AudioSessionManager_ActivateAudioSession()](capi-native-audio-session-manager-h.md#oh_audiosessionmanager_activateaudiosession) again for the settings to take effect. |
+| [OH_AudioCommon_Result OH_AudioSessionManager_SetSystemFadeInEnabled(OH_AudioSessionManager \*audioSessionManager, bool enabled)](#oh_audiosessionmanager_setsystemfadeinenabled) | - | Enables or disables the system fade-in effect when the system audio focus is interrupted or the playback is resumed. <br>When the audio stream is paused because the focus is preempted and the playback resumes after the focus is restored, the system fades in effect to change the volume from 0 to the target volume. This interface is used to disable or enable the system fade-in effect. <br>The default value is true. After the application process is restarted, the status is reset to the default value. <br>This MPI must be called before [OH_AudioSessionManager_ActivateAudioSession()](capi-native-audio-session-manager-h.md#oh_audiosessionmanager_activateaudiosession). This MPI takes effect only for audio streams after the AudioSession is activated. <br>This API takes effect only when the app is interrupted. It is used to control the fade-in effect of the app. After the app is disabled, the fade-in effect will not be generated when the app resumes playback. <br>If both OH_AudioRenderer_SetSystemFadeInEnabled and this interface are invoked, The setting of OH_AudioRenderer_SetSystemFadeInEnabled takes effect first. <br>If the app has called [OH_AudioRenderer_SetVolumeWithRamp()](capi-native-audiorenderer-h.md#oh_audiorenderer_setvolumewithramp), the system fade-in effect is automatically disabled regardless of the value of this setting. <br>Whether to support the fade-in feature is determined by the system. In scenarios not supported by the system, this feature cannot be enabled even if enabled is set to true.<br> * |
+| [OH_AudioCommon_Result OH_AudioSessionManager_SetSystemFadeOutEnabled(OH_AudioSessionManager \*audioSessionManager, bool enabled)](#oh_audiosessionmanager_setsystemfadeoutenabled) | - | Enables or disables the system fade-out effect when the system audio focus is interrupted or paused. <br>When the audio focus is interrupted, the system fades the volume from the current value to 0 and then pauses or stops the audio stream. This interface is used to disable or enable the system fade-out effect. <br>The default value is true. After the application process is restarted, the status is reset to the default value. <br>This MPI must be called before [OH_AudioSessionManager_ActivateAudioSession()](capi-native-audio-session-manager-h.md#oh_audiosessionmanager_activateaudiosession). This MPI takes effect only for audio streams after the AudioSession is activated. <br>This API takes effect only when the app is the interrupting party. It is used to control the fade-out effect of the interrupted party. After the function is disabled, the fade-out effect is not generated on the interrupted party. <br>If both OH_AudioRenderer_SetSystemFadeOutEnabled and this interface are invoked, The setting of OH_AudioRenderer_SetSystemFadeOutEnabled takes effect first. <br>If the app has called [OH_AudioRenderer_SetVolumeWithRamp()](capi-native-audiorenderer-h.md#oh_audiorenderer_setvolumewithramp), the system fade-out effect is automatically disabled regardless of the value of this setting. <br>Whether to support the fade-out feature is determined by the system. In scenarios not supported by the system, this feature cannot be enabled even if enabled is set to true.<br> * |
 
 ## Enum type description
 
@@ -1115,5 +1117,63 @@ Set audio session behavior parameters (supporting multiple flag combinations) Th
 | Type | Description |
 | -- | -- |
 | [OH_AudioCommon_Result](capi-native-audio-common-h.md#oh_audiocommon_result) | [AUDIOCOMMON_RESULT_SUCCESS](capi-native-audio-common-h.md#oh_audiocommon_result) if execution succeeds or [AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM](capi-native-audio-common-h.md#oh_audiocommon_result) if parameter validation fails or [AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE](capi-native-audio-common-h.md#oh_audiocommon_result) if system illegal state |
+
+### OH_AudioSessionManager_SetSystemFadeInEnabled()
+
+```c
+OH_AudioCommon_Result OH_AudioSessionManager_SetSystemFadeInEnabled(OH_AudioSessionManager *audioSessionManager, bool enabled)
+```
+
+**Description**
+
+Enables or disables the system fade-in effect when the system audio focus is interrupted or the playback is resumed. <br>When the audio stream is paused because the focus is preempted and the playback resumes after the focus is restored, the system fades in effect to change the volume from 0 to the target volume. This interface is used to disable or enable the system fade-in effect. <br>The default value is true. After the application process is restarted, the status is reset to the default value. <br>This MPI must be called before [OH_AudioSessionManager_ActivateAudioSession()](capi-native-audio-session-manager-h.md#oh_audiosessionmanager_activateaudiosession). This MPI takes effect only for audio streams after the AudioSession is activated. <br>This API takes effect only when the app is interrupted. It is used to control the fade-in effect of the app. After the app is disabled, the fade-in effect will not be generated when the app resumes playback. <br>If both OH_AudioRenderer_SetSystemFadeInEnabled and this interface are invoked, The setting of OH_AudioRenderer_SetSystemFadeInEnabled takes effect first. <br>If the app has called [OH_AudioRenderer_SetVolumeWithRamp()](capi-native-audiorenderer-h.md#oh_audiorenderer_setvolumewithramp), the system fade-in effect is automatically disabled regardless of the value of this setting. <br>Whether to support the fade-in feature is determined by the system. In scenarios not supported by the system, this feature cannot be enabled even if enabled is set to true.<br> *
+
+<!--Device-OH_AudioCommon_Result OH_AudioSessionManager_SetSystemFadeInEnabled(OH_AudioSessionManager *audioSessionManager, bool enabled)--><!--Device-OH_AudioCommon_Result OH_AudioSessionManager_SetSystemFadeInEnabled(OH_AudioSessionManager *audioSessionManager, bool enabled)-End-->
+
+**System capability**: SystemCapability.Multimedia.Audio.Core
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_AudioSessionManager](capi-ohaudio-oh-audiosessionmanager.md) \*audioSessionManager | [in] Point to the audio session management instance created by [OH_AudioManager_GetAudioSessionManager()](capi-native-audio-session-manager-h.md#oh_audiomanager_getaudiosessionmanager). |
+| bool enabled | [in] indicates whether to enable the system fade-in effect. The value true indicates that the function is enabled, and the value false indicates that the function is disabled. The default value is true. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| [OH_AudioCommon_Result](capi-native-audio-common-h.md#oh_audiocommon_result) | AUDIOCOMMON_RESULT_SUCCESS: The function is successfully executed. <br>AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM: The pointer to audioSessionManager is null. <br>AUDIOCOMMON_RESULT_ERROR_ELLEGAL_STATE: The current internal status of the system is abnormal. For example, the internal AudioSession object does not exist. |
+
+### OH_AudioSessionManager_SetSystemFadeOutEnabled()
+
+```c
+OH_AudioCommon_Result OH_AudioSessionManager_SetSystemFadeOutEnabled(OH_AudioSessionManager *audioSessionManager, bool enabled)
+```
+
+**Description**
+
+Enables or disables the system fade-out effect when the system audio focus is interrupted or paused. <br>When the audio focus is interrupted, the system fades the volume from the current value to 0 and then pauses or stops the audio stream. This interface is used to disable or enable the system fade-out effect. <br>The default value is true. After the application process is restarted, the status is reset to the default value. <br>This MPI must be called before [OH_AudioSessionManager_ActivateAudioSession()](capi-native-audio-session-manager-h.md#oh_audiosessionmanager_activateaudiosession). This MPI takes effect only for audio streams after the AudioSession is activated. <br>This API takes effect only when the app is the interrupting party. It is used to control the fade-out effect of the interrupted party. After the function is disabled, the fade-out effect is not generated on the interrupted party. <br>If both OH_AudioRenderer_SetSystemFadeOutEnabled and this interface are invoked, The setting of OH_AudioRenderer_SetSystemFadeOutEnabled takes effect first. <br>If the app has called [OH_AudioRenderer_SetVolumeWithRamp()](capi-native-audiorenderer-h.md#oh_audiorenderer_setvolumewithramp), the system fade-out effect is automatically disabled regardless of the value of this setting. <br>Whether to support the fade-out feature is determined by the system. In scenarios not supported by the system, this feature cannot be enabled even if enabled is set to true.<br> *
+
+<!--Device-OH_AudioCommon_Result OH_AudioSessionManager_SetSystemFadeOutEnabled(OH_AudioSessionManager *audioSessionManager, bool enabled)--><!--Device-OH_AudioCommon_Result OH_AudioSessionManager_SetSystemFadeOutEnabled(OH_AudioSessionManager *audioSessionManager, bool enabled)-End-->
+
+**System capability**: SystemCapability.Multimedia.Audio.Core
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_AudioSessionManager](capi-ohaudio-oh-audiosessionmanager.md) \*audioSessionManager | [in] Point to the audio session management instance created by [OH_AudioManager_GetAudioSessionManager()](capi-native-audio-session-manager-h.md#oh_audiomanager_getaudiosessionmanager). |
+| bool enabled | [in] Indicates whether to enable the system fade-out effect. The value true indicates that the function is enabled, and the value false indicates that the function is disabled. The default value is true. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| [OH_AudioCommon_Result](capi-native-audio-common-h.md#oh_audiocommon_result) | AUDIOCOMMON_RESULT_SUCCESS: The function is successfully executed. <br>AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM: The pointer to audioSessionManager is null. <br>AUDIOCOMMON_RESULT_ERROR_ELLEGAL_STATE: The current internal status of the system is abnormal. For example, the internal AudioSession object does not exist. |
 
 

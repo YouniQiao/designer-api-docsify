@@ -35,7 +35,7 @@ import { telephonyManager } from '@kit.MDMKit';
 | [addReceiveSmsPolicyNumbers](arkts-mdm-telephonymanager-addreceivesmspolicynumbers-f.md#addreceivesmspolicynumbers-1) | 添加短信接收的允许或禁用名单，如果不添加名单，任意号码都可以接收短信，添加后只有名单内的号码允许或禁止接收短信。例如，企业可限制员工只能接收特定号码发来的短信，或禁止接收骚扰号码发来的短信。 |
 | [addSendSmsPolicyNumbers](arkts-mdm-telephonymanager-addsendsmspolicynumbers-f.md#addsendsmspolicynumbers-1) | 添加短信发送的允许或禁用名单，如果不添加名单，任意号码都可以发送短信，添加后只有名单内的号码允许或禁止发送短信。例如，企业可限制员工只能向客户服务热线等授权号码发送短信，或禁止向特定号码发送短信。 |
 | [deactiveSim](arkts-mdm-telephonymanager-deactivesim-f.md#deactivesim-1) | 停用指定卡槽SIM卡。停用该SIM卡，无法使用该卡槽的SIM卡接打电话，收发短信，上网。例如，企业可在员工休假或设备维护期间，临时停用SIM卡。该接口需要插入SIM卡并关闭飞行模式才能成功调用。 |
-| [getCallLogs](arkts-mdm-telephonymanager-getcalllogs-f.md#getcalllogs-1) | 根据指定的时间范围和电话号码查询通话记录。企业MDM应用可通过此接口读取设备通话记录进行审计。支持按时间范围和号码进行筛选查询。查询时间范围不能超过31天，号码采用完全匹配。通话记录最多保存5000条，超过时自动删除最早的记录。该接口使用Promise方式异步返回结果。 |
+| [getCallLogs](arkts-mdm-telephonymanager-getcalllogs-f.md#getcalllogs-1) | 根据指定的时间范围和电话号码查询通话记录。企业MDM应用可通过此接口读取设备通话记录进行审计。支持按时间范围和号码进行筛选查询。查询时间范围不能超过31天，当前支持后缀匹配。通话记录最多保存5000条，超过时自动删除最早的记录。该接口使用Promise方式异步返回结果。 |
 | [getDefaultData](arkts-mdm-telephonymanager-getdefaultdata-f.md#getdefaultdata-1) | 获取设备当前默认使用的数据流量卡卡槽ID。例如，企业设备管理员可在设备管理过程中查询当前配置的默认数据流量卡，以便进行流量管理或切换数据卡配置。未插卡或者飞行模式下会获取上一次使用的数据流量卡卡槽ID、设备从未设置过默认数据流量卡场景下，该接口返回默认卡槽1，值为0。 |
 | [getIncomingCallPolicyNumbers](arkts-mdm-telephonymanager-getincomingcallpolicynumbers-f.md#getincomingcallpolicynumbers-1) | 获取通话呼入的允许或禁用名单。 |
 | [getIncomingCallPolicyNumbers](arkts-mdm-telephonymanager-getincomingcallpolicynumbers-f.md#getincomingcallpolicynumbers-2) | 获取通话呼入的允许或禁用名单。 |

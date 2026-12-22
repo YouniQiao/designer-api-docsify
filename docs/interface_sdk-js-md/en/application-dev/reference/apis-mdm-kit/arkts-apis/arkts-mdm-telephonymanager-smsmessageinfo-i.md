@@ -54,6 +54,24 @@ SMS direction: **true** indicates send, **false** indicates receive.
 
 **System capability:** SystemCapability.Customization.EnterpriseDeviceManager
 
+## slotId
+
+```TypeScript
+slotId: number
+```
+
+SIM card slot ID.
+
+**Type:** number
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-SmsMessageInfo-slotId: number--><!--Device-SmsMessageInfo-slotId: number-End-->
+
+**System capability:** SystemCapability.Customization.EnterpriseDeviceManager
+
 ## telephoneNumber
 
 ```TypeScript
@@ -78,7 +96,7 @@ Telephone number of the other party.
 time: number
 ```
 
-SMS receive/send time (millisecond timestamp).
+Time when the SMS is received or sent (timestamp, in seconds).
 
 **Type:** number
 

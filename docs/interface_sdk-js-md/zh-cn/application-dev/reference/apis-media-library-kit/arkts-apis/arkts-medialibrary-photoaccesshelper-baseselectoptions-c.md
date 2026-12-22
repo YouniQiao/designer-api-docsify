@@ -437,7 +437,7 @@ sortType?: SortType
 
 与滚动条日期的关系：开启[showDateOnScrollbar](#showdateonscrollbar)后，按拍摄时间或添加时间排序时，滚动条日期跟随对应时间基准与正反序方向；按文件名称或文件大小排序时，滚动条不显示日期信息。
 
-与日期分组视图的关系：开启isDateGroupView后，按拍摄时间或添加时间排序（含正反序）时以日期分组视图展示；按文件名称或文件大小排序时视图退化为非日期分组形式，日期分组开关取值保持不变。
+与日期分组视图的关系：开启[isDateGroupView](arkts-medialibrary-file-photopickercomponent-pickeroptions-c.md#isdategroupview)后，按拍摄时间或添加时间排序（含正反序）时以日期分组视图展示；按文件名称或文件大小排序时视图退化为非日期分组形式，日期分组开关取值保持不变。
 
 默认为undefined，跟随系统图库相册排序。
 

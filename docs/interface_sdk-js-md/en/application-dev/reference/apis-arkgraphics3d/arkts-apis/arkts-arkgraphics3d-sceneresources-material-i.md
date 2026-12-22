@@ -36,7 +36,7 @@ Threshold of the alpha channel. If the alpha of a pixel is greater than or equal
 blend?: Blend
 ```
 
-Whether the material is transparent. The default value is false.
+Transparency effect setting of the material. Defaults to undefined, which means the transparency property of the material is disabled.
 
 **Type:** [Blend](arkts-arkgraphics3d-sceneresources-blend-i.md)
 

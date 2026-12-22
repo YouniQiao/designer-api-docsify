@@ -179,6 +179,7 @@ Define the result of the function execution.
 | AUDIOSUITE_ERROR_REQUIRED_PARAMETERS_MISSING = 11 | &nbsp;Required parameters are missing.<br>**Since**: 22<br><!--Device-AUDIOSUITE_ERROR_REQUIRED_PARAMETERS_MISSING = 11--><!--Device-AUDIOSUITE_ERROR_REQUIRED_PARAMETERS_MISSING = 11-End--> |
 | AUDIOSUITE_ERROR_TIMEOUT = 12 | &nbsp;Operation timed out.<br>**Since**: 22<br><!--Device-AUDIOSUITE_ERROR_TIMEOUT = 12--><!--Device-AUDIOSUITE_ERROR_TIMEOUT = 12-End--> |
 | AUDIOSUITE_ERROR_MEMORY_ALLOC_FAILED = 13 | &nbsp;Memory allocation failed.<br>**Since**: 22<br><!--Device-AUDIOSUITE_ERROR_MEMORY_ALLOC_FAILED = 13--><!--Device-AUDIOSUITE_ERROR_MEMORY_ALLOC_FAILED = 13-End--> |
+| AUDIOSUITE_ERROR_NOT_SYSTEM_APP = 202 | Permission verification failed. A non-system application uses the system API.<br>**Since**: 26.1.0<br><!--Device-AUDIOSUITE_ERROR_NOT_SYSTEM_APP = 202--><!--Device-AUDIOSUITE_ERROR_NOT_SYSTEM_APP = 202-End--> |
 
 ### OH_Audio_SampleFormat
 

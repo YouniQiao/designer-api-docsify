@@ -4,6 +4,8 @@
 
 定义游戏设备的接口。
 
+**引用文件：** <GameControllerKit/game_device.h>
+
 **库：** libohgame_controller.z.so
 
 **系统能力：** SystemCapability.Game.GameController
@@ -48,6 +50,8 @@ GameController_ErrorCode OH_GameDevice_GetAllDeviceInfos(GameDevice_AllDeviceInf
 **系统能力：** SystemCapability.Game.GameController
 
 **起始版本：** 21
+
+**资源释放：** [OH_GameDevice_DestroyAllDeviceInfos()](#oh_gamedevice_destroyalldeviceinfos)
 
 **参数：**
 
@@ -193,6 +197,8 @@ GameController_ErrorCode OH_GameDevice_AllDeviceInfos_GetDeviceInfo(const struct
 **系统能力：** SystemCapability.Game.GameController
 
 **起始版本：** 21
+
+**资源释放：** [OH_GameDevice_DestroyDeviceInfo()](capi-game-device-event-h.md#oh_gamedevice_destroydeviceinfo)
 
 **参数：**
 

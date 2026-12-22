@@ -54,17 +54,19 @@
   - [RecurrenceType(system api)](arkts-multimodalawareness-behaviorawareness-recurrencetype-e-sys.md)<!--DelEnd-->
   <!--Del-->
   - [SoundMode(system api)](arkts-multimodalawareness-behaviorawareness-soundmode-e-sys.md)<!--DelEnd-->
-- [@ohos.multimodalAwareness.carAwareness(Car awareness)](arkts-multimodalawareness-multimodalawareness-carawareness.md)
+- [@ohos.multimodalAwareness.carAwareness(Car Awareness)](arkts-multimodalawareness-multimodalawareness-carawareness.md)
   - [getAllCapabilityList](arkts-multimodalawareness-carawareness-getallcapabilitylist-f.md)
   <!--Del-->
   - [getCarAwareness(system api)](arkts-multimodalawareness-carawareness-getcarawareness-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [offCarAwareness(system api)](arkts-multimodalawareness-carawareness-offcarawareness-f-sys.md)<!--DelEnd-->
+  - [offMultiSpatialMotion](arkts-multimodalawareness-carawareness-offmultispatialmotion-f.md)
   - [offRealTimeWeather](arkts-multimodalawareness-carawareness-offrealtimeweather-f.md)
   - [offRefueling](arkts-multimodalawareness-carawareness-offrefueling-f.md)
   - [offSpatialMotion](arkts-multimodalawareness-carawareness-offspatialmotion-f.md)
   <!--Del-->
   - [onCarAwareness(system api)](arkts-multimodalawareness-carawareness-oncarawareness-f-sys.md)<!--DelEnd-->
+  - [onMultiSpatialMotion](arkts-multimodalawareness-carawareness-onmultispatialmotion-f.md)
   - [onRealTimeWeather](arkts-multimodalawareness-carawareness-onrealtimeweather-f.md)
   - [onRefueling](arkts-multimodalawareness-carawareness-onrefueling-f.md)
   - [onSpatialMotion](arkts-multimodalawareness-carawareness-onspatialmotion-f.md)

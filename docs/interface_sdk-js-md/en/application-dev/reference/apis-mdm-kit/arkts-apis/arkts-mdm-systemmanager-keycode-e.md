@@ -354,7 +354,7 @@ F9 function key
 FN = 6
 ```
 
-Function key
+Modifier key.
 
 **Since:** 26.1.0
 

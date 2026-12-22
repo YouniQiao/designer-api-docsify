@@ -30,7 +30,7 @@ function updateSpatialActionZone(zone: number): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| zone | number | 是 | 音区编号。3：左后4：右后取值应为整数。 |
+| zone | number | 是 | 音区编号。1：一排左2：一排右3：左后4：右后取值应为整数。 |
 
 **错误码：**
 

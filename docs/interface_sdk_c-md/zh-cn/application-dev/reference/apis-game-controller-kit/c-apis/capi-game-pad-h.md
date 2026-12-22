@@ -4,6 +4,8 @@
 
 定义游戏手柄的接口。
 
+**引用文件：** <GameControllerKit/game_pad.h>
+
 **库：** libohgame_controller.z.so
 
 **系统能力：** SystemCapability.Game.GameController
@@ -44,8 +46,8 @@
 | [GameController_ErrorCode OH_GamePad_ButtonY_UnregisterButtonInputMonitor(void)](#oh_gamepad_buttony_unregisterbuttoninputmonitor) | 取消注册Y按键事件的监听回调。 |
 | [GameController_ErrorCode OH_GamePad_ButtonC_RegisterButtonInputMonitor(GamePad_ButtonInputMonitorCallback inputMonitorCallback)](#oh_gamepad_buttonc_registerbuttoninputmonitor) | 注册C按键事件的监听回调。 |
 | [GameController_ErrorCode OH_GamePad_ButtonC_UnregisterButtonInputMonitor(void)](#oh_gamepad_buttonc_unregisterbuttoninputmonitor) | 取消注册C按键事件的监听回调。 |
-| [GameController_ErrorCode OH_GamePad_ButtonNonstandard_RegisterButtonInputMonitor(GamePad_ButtonInputMonitorCallback inputMonitorCallback)](#oh_gamepad_buttonnonstandard_registerbuttoninputmonitor) | 注册非标准按钮事件的回调。 |
-| [GameController_ErrorCode OH_GamePad_ButtonNonstandard_UnregisterButtonInputMonitor(void)](#oh_gamepad_buttonnonstandard_unregisterbuttoninputmonitor) | 取消注册非标准按钮事件的回调。 |
+| [GameController_ErrorCode OH_GamePad_ButtonNonstandard_RegisterButtonInputMonitor(GamePad_ButtonInputMonitorCallback inputMonitorCallback)](#oh_gamepad_buttonnonstandard_registerbuttoninputmonitor) | 注册非标准按键事件的回调。 |
+| [GameController_ErrorCode OH_GamePad_ButtonNonstandard_UnregisterButtonInputMonitor(void)](#oh_gamepad_buttonnonstandard_unregisterbuttoninputmonitor) | 取消注册非标准按键事件的回调。 |
 | [GameController_ErrorCode OH_GamePad_Dpad_LeftButton_RegisterButtonInputMonitor(GamePad_ButtonInputMonitorCallback inputMonitorCallback)](#oh_gamepad_dpad_leftbutton_registerbuttoninputmonitor) | 注册方向按键的向左按键事件的监听回调。 |
 | [GameController_ErrorCode OH_GamePad_Dpad_LeftButton_UnregisterButtonInputMonitor(void)](#oh_gamepad_dpad_leftbutton_unregisterbuttoninputmonitor) | 取消注册方向按键的向左按键事件的监听回调。 |
 | [GameController_ErrorCode OH_GamePad_Dpad_RightButton_RegisterButtonInputMonitor(GamePad_ButtonInputMonitorCallback inputMonitorCallback)](#oh_gamepad_dpad_rightbutton_registerbuttoninputmonitor) | 注册方向按键的向右按键事件的监听回调。 |
@@ -790,7 +792,7 @@ GameController_ErrorCode OH_GamePad_ButtonNonstandard_RegisterButtonInputMonitor
 
 **描述：**
 
-注册非标准按钮事件的回调。
+注册非标准按键事件的回调。
 
 <!--Device-GameController_ErrorCode OH_GamePad_ButtonNonstandard_RegisterButtonInputMonitor(GamePad_ButtonInputMonitorCallback inputMonitorCallback)--><!--Device-GameController_ErrorCode OH_GamePad_ButtonNonstandard_RegisterButtonInputMonitor(GamePad_ButtonInputMonitorCallback inputMonitorCallback)-End-->
 
@@ -812,7 +814,7 @@ GameController_ErrorCode OH_GamePad_ButtonNonstandard_RegisterButtonInputMonitor
 
 **参考：**
 
-[OH_GamePad_ButtonNonstandard_UnregisterButtonInputMonitor()](capi-game-pad-h.md#oh_gamepad_buttonnonstandard_unregisterbuttoninputmonitor) 取消注册非标准的回调按钮事件。
+[OH_GamePad_ButtonNonstandard_UnregisterButtonInputMonitor()](capi-game-pad-h.md#oh_gamepad_buttonnonstandard_unregisterbuttoninputmonitor) 取消注册非标准按键事件的回调。
 
 
 ### OH_GamePad_ButtonNonstandard_UnregisterButtonInputMonitor()
@@ -823,7 +825,7 @@ GameController_ErrorCode OH_GamePad_ButtonNonstandard_UnregisterButtonInputMonit
 
 **描述：**
 
-取消注册非标准按钮事件的回调。
+取消注册非标准按键事件的回调。
 
 <!--Device-GameController_ErrorCode OH_GamePad_ButtonNonstandard_UnregisterButtonInputMonitor(void)--><!--Device-GameController_ErrorCode OH_GamePad_ButtonNonstandard_UnregisterButtonInputMonitor(void)-End-->
 
@@ -835,7 +837,7 @@ GameController_ErrorCode OH_GamePad_ButtonNonstandard_UnregisterButtonInputMonit
 
 | 类型 | 说明 |
 | -- | -- |
-| GameController_ErrorCode | 操作成功，返回[GAME_CONTROLLER_SUCCESS](capi-game-controller-type-h.md#gamecontroller_errorcode)。 |
+| GameController_ErrorCode | 如果执行成功，返回[GAME_CONTROLLER_SUCCESS](capi-game-controller-type-h.md#gamecontroller_errorcode)。 |
 
 ### OH_GamePad_Dpad_LeftButton_RegisterButtonInputMonitor()
 

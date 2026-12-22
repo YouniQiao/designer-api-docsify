@@ -25,7 +25,7 @@ import { WithEnv, WithEnvAttribute} from '@kit.ArkUI';
 ## customEnv
 
 ```TypeScript
-customEnv<T>(key: CustomEnvKey<T>,  value: T)
+customEnv<T>(key: CustomEnvKey<T>, value: T)
 ```
 
 设置作用域内可被后代自定义组件读取的自定义环境变量。
@@ -36,7 +36,7 @@ customEnv<T>(key: CustomEnvKey<T>,  value: T)
 
 **原子化服务API：** 从API版本26.0.0开始，该接口支持在原子化服务中使用。
 
-<!--Device-WithEnvAttribute-customEnv<T>(key: CustomEnvKey<T>,  value: T): WithEnvAttribute--><!--Device-WithEnvAttribute-customEnv<T>(key: CustomEnvKey<T>,  value: T): WithEnvAttribute-End-->
+<!--Device-WithEnvAttribute-customEnv<T>(key: CustomEnvKey<T>, value: T): WithEnvAttribute--><!--Device-WithEnvAttribute-customEnv<T>(key: CustomEnvKey<T>, value: T): WithEnvAttribute-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 

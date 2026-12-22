@@ -4,6 +4,8 @@
 
 Defines APIs for gamepad events.
 
+**File to Include**: <GameControllerKit/game_pad_event.h>
+
 **Library**: libohgame_controller.z.so
 
 **System capability**: SystemCapability.Game.GameController
@@ -312,23 +314,25 @@ Obtains the button information at a specified index from a button event.
 
 **Since**: 21
 
+**Resource release**: [OH_GamePad_DestroyPressedButton()](#oh_gamepad_destroypressedbutton)
+
 **Parameters**:
 
 | Parameter | Description |
 | -- | -- |
 | [const struct GamePad_ButtonEvent](capi-gamecontroller-gamepad-buttonevent.md)\* buttonEvent | Pointer to the [GamePad_ButtonEvent](capi-gamecontroller-gamepad-buttonevent.md) instance. The pointer cannot be null. |
 | const int32_t index | Button index. |
-| [GamePad_PressedButton](capi-gamecontroller-gamepad-pressedbutton.md)\*\* pressedButton | Output parameter. Double pointer to the pressed button. |
+| [GamePad_PressedButton](capi-gamecontroller-gamepad-pressedbutton.md)\*\* pressedButton | [] Double pointer to the pressed button. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [GameController_ErrorCode](capi-game-controller-type-h.md#gamecontroller_errorcode) | <ul><li>If the operation is successful, [GAME_CONTROLLER_SUCCESS](capi-game-controller-type-h.md#gamecontroller_errorcode) is returned.</li>     <li>If ** buttonEvent** is null, or **index** is less than 0 or greater than or equal to the total number of keys, [GAME_CONTROLLER_PARAM_ERROR](capi-game-controller-type-h.md#gamecontroller_errorcode) is returned.</li></ul> |
+| [GameController_ErrorCode](capi-game-controller-type-h.md#gamecontroller_errorcode) | <ul><li>If the operation is successful, [GAME_CONTROLLER_SUCCESS](capi-game-controller-type-h.md#gamecontroller_errorcode) is returned. <li>If **buttonEvent** is null or the value of **index** is less than 0 or greater than or equal to the total number of buttons, [GAME_CONTROLLER_PARAM_ERROR](capi-game-controller-type-h.md#gamecontroller_errorcode) is returned. </li></ul> |
 
 **Reference**:
 
-[OH_GamePad_DestroyPressedButton()](capi-game-pad-event-h.md#oh_gamepad_destroypressedbutton) destroys a pressed button instance
+[OH_GamePad_DestroyPressedButton()](capi-game-pad-event-h.md#oh_gamepad_destroypressedbutton) Destroys a pressed button instance
 
 
 ### OH_GamePad_DestroyPressedButton()

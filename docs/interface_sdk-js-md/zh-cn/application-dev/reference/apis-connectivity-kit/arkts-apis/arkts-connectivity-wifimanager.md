@@ -100,6 +100,7 @@ import { wifiManager } from '@kit.ConnectivityKit';
 | [removeGroup](arkts-connectivity-wifimanager-removegroup-f.md#removegroup-1) | 移除群组。 |
 | [removeLocalP2pService](arkts-connectivity-wifimanager-removelocalp2pservice-f.md#removelocalp2pservice-1) | 移除通过[addDnsSdLocalP2pService](arkts-connectivity-wifimanager-adddnssdlocalp2pservice-f.md)或[addUpnpLocalP2pService](arkts-connectivity-wifimanager-addupnplocalp2pservice-f.md)添加的已注册本地服务。 |
 | [removeP2pServiceRequest](arkts-connectivity-wifimanager-removep2pservicerequest-f.md#removep2pservicerequest-1) | 移除指定的服务发现请求。可以通过[getP2pServiceRequest](arkts-connectivity-wifimanager-getp2pservicerequest-f.md)获取已注册的服务发现请求列表。 |
+| [setPortalInfo](arkts-connectivity-wifimanager-setportalinfo-f.md#setportalinfo-1) | 设置的Portal热点状态。本接口用于上报公共Wi-Fi网络（如酒店、机场等需要认证的网络）的认证状态。 |
 | [startDiscoverDevices](arkts-connectivity-wifimanager-startdiscoverdevices-f.md#startdiscoverdevices-1) | 开始发现设备。调用此方法后，可调用[stopDiscoverDevices](arkts-connectivity-wifimanager-stopdiscoverdevices-f.md)停止发现设备以释放资源。 |
 | [startScan](arkts-connectivity-wifimanager-startscan-f.md#startscan-1) | 启动Wi-Fi扫描。 |
 | [stopDiscoverDevices](arkts-connectivity-wifimanager-stopdiscoverdevices-f.md#stopdiscoverdevices-1) | 停止发现设备。 |

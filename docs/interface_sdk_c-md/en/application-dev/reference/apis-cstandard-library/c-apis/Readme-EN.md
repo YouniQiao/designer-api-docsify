@@ -2,9 +2,11 @@
 
 - Module<!--cstandardlibrary-module-->
     - [MuslMalloc](capi-cstandard-library-muslmalloc.md)
+    - [MuslSingleThreaded](capi-cstandard-library-muslsinglethreaded.md)
     - [MuslGroupIPC](capi-cstandard-library-muslgroupipc.md)
 - Header file<!--cstandardlibrary-headerfile-->
     - [malloc.h](capi-malloc-h.md)
+    - [single_threaded.h](capi-single-threaded-h.md)
     - [group_ipc.h](capi-group-ipc-h.md)
 - Struct<!--cstandardlibrary-struct-->
     - [mallinfo](capi-muslmalloc-mallinfo.md)

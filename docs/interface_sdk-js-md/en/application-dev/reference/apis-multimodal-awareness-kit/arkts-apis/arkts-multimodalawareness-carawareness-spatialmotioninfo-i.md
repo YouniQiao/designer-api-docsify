@@ -24,9 +24,7 @@ import { carAwareness } from '@kit.MultimodalAwarenessKit';
 event: number
 ```
 
-Gesture event type. 
-- 1: invalid 
-0: ready 1: move 2: tap.
+Gesture event type. <br>-1: Invalid. <br>0: Ready. <br>1: Move. <br>2: Tap.
 
 **Type:** number
 
@@ -35,6 +33,24 @@ Gesture event type.
 **Model restriction:** This API can be used only in the stage model.
 
 <!--Device-SpatialMotionInfo-event: number--><!--Device-SpatialMotionInfo-event: number-End-->
+
+**System capability:** SystemCapability.MultimodalAwareness.CarAwareness
+
+## handId
+
+```TypeScript
+handId: number
+```
+
+Recognizes the arm ID of the air gesture, which can be used to distinguish different arms.
+
+**Type:** number
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-SpatialMotionInfo-handId: number--><!--Device-SpatialMotionInfo-handId: number-End-->
 
 **System capability:** SystemCapability.MultimodalAwareness.CarAwareness
 

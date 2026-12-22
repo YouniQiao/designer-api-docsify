@@ -50,7 +50,7 @@ Dynamically adds a listener to the state variable of state management V2. For de
 | Error Code ID | Error Message |
 | --- | --- |
 | [130000](../errorcode-stateManagement.md#130000-invalid-target-object-for-addmonitorclearmonitor) | addMonitor failed because the target is illegal. The target must be an instance of @ObservedV2 (with at least one @Trace inside) or @ComponentV2. |
-| [130001](../errorcode-stateManagement.md#130001-invalid-path-for-addmonitorclearmonitor) | addMonitor failed because path must be string or Array of string. |
+| [130001](../errorcode-stateManagement.md#130001-invalid-path-for-addmonitorclearmonitorsyncmonitor) | addMonitor failed because path must be string or Array of string. |
 | [130002](../errorcode-stateManagement.md#130002-invalid-callback-for-addmonitorclearmonitor) | addMonitor failed because the monitorFunc is illegal, monitorFunc must be function or but cannot be an anonymous function. |
 
 ## applySync
@@ -307,7 +307,7 @@ Deletes the listener added to the state variable of the state management V2 by c
 | Error Code ID | Error Message |
 | --- | --- |
 | [130000](../errorcode-stateManagement.md#130000-invalid-target-object-for-addmonitorclearmonitor) | clearMonitor failed because the target is illegal. The target must be an instance of @ObservedV2 (with at least one @Trace inside) or @ComponentV2. |
-| [130001](../errorcode-stateManagement.md#130001-invalid-path-for-addmonitorclearmonitor) | clearMonitor failed because path must be string or Array of string. |
+| [130001](../errorcode-stateManagement.md#130001-invalid-path-for-addmonitorclearmonitorsyncmonitor) | clearMonitor failed because path must be string or Array of string. |
 | [130002](../errorcode-stateManagement.md#130002-invalid-callback-for-addmonitorclearmonitor) | clearMonitor failed because the monitorFunc is illegal, monitorFunc must be function or but cannot be an anonymous function. |
 
 ## enableV2Compatibility

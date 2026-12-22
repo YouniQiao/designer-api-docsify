@@ -180,6 +180,28 @@ gridMargin?: Margin
 
 **系统能力：** SystemCapability.FileManagement.PhotoAccessHelper.Core
 
+## isDateGroupView
+
+```TypeScript
+isDateGroupView?: boolean
+```
+
+是否开启宫格页的日期分组视图，true表示开启，false表示不开启。本属性支持在Picker组件生命周期内更新，更新后立即生效。
+
+默认值：undefined。
+
+**类型：** boolean
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-UpdatablePickerConfigs-isDateGroupView?: boolean--><!--Device-UpdatablePickerConfigs-isDateGroupView?: boolean-End-->
+
+**系统能力：** SystemCapability.FileManagement.PhotoAccessHelper.Core
+
 ## isRepeatSelectSupported
 
 ```TypeScript

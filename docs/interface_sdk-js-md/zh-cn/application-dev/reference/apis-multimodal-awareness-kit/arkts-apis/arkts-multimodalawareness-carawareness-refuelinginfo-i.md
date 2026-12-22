@@ -24,7 +24,7 @@ import { carAwareness } from '@kit.MultimodalAwarenessKit';
 status: number
 ```
 
-加油状态。-1：无效0：空闲（未开始加油）1：开始加油2：加油结束。
+加油状态。<br>-1：无效。<br>0：空闲（未开始加油）。<br>1：开始加油。<br>2：加油结束。
 
 **类型：** number
 

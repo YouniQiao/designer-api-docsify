@@ -167,7 +167,7 @@ Device-level certificate.
 MTP_CLIENT = 5
 ```
 
-MTP client capability (including read and write capabilities). Currently, it is supported only on PC/2-in-1 devices. MTP allows users to linearly access media files on mobile devices. After the device MTP client capability ([FeatureForDevice.MTP_CLIENT](arkts-mdm-restrictions-featurefordevice-e.md)) is disabled, disabling the MTP client write capability for a specific user will result in a policy conflict.
+MTP client capability (including write capabilities only). Currently, it is supported only on PC/2-in-1 devices. MTP allows users to linearly access media files on mobile devices. After the device MTP client capability ([FeatureForDevice.MTP_CLIENT](arkts-mdm-restrictions-featurefordevice-e.md)) is disabled, disabling the MTP client write capability for a specific user will result in a policy conflict.
 
 **Since:** 26.0.0
 

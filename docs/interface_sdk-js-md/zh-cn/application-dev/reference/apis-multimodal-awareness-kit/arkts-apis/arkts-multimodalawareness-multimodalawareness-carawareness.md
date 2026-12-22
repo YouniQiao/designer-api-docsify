@@ -1,4 +1,4 @@
-# @ohos.multimodalAwareness.carAwareness(车辆感知)
+# @ohos.multimodalAwareness.carAwareness(Car Awareness)
 
 本模块提供车辆感知能力，包括隔空手势交互、实时天气识别、补能状态识别等功能。
 
@@ -21,12 +21,14 @@ import { carAwareness } from '@kit.MultimodalAwarenessKit';
 | 名称 | 说明 |
 | --- | --- |
 | [getAllCapabilityList](arkts-multimodalawareness-carawareness-getallcapabilitylist-f.md#getallcapabilitylist-1) | 获取当前设备支持的所有车辆感知能力列表。 |
+| [offMultiSpatialMotion](arkts-multimodalawareness-carawareness-offmultispatialmotion-f.md#offmultispatialmotion-1) | 取消订阅隔空手势结果。 |
 | [offRealTimeWeather](arkts-multimodalawareness-carawareness-offrealtimeweather-f.md#offrealtimeweather-1) | 取消订阅实时天气结果。 |
 | [offRefueling](arkts-multimodalawareness-carawareness-offrefueling-f.md#offrefueling-1) | 取消订阅加油状态结果。 |
 | [offSpatialMotion](arkts-multimodalawareness-carawareness-offspatialmotion-f.md#offspatialmotion-1) | 取消订阅隔空手势结果。 |
+| [onMultiSpatialMotion](arkts-multimodalawareness-carawareness-onmultispatialmotion-f.md#onmultispatialmotion-1) | 订阅隔空手势感知结果，当使用场景是识别多人时，使用本接口。设备不支持该能力时抛出34000002错误码，可调用 getAllCapabilityList查询设备可用能力。通过callback异步返回数据。 |
 | [onRealTimeWeather](arkts-multimodalawareness-carawareness-onrealtimeweather-f.md#onrealtimeweather-1) | 订阅实时天气感知结果。设备不支持该能力时抛出34000002错误码，可调用getAllCapabilityList查询设备可用能力。通过callback异步返回数据。 |
 | [onRefueling](arkts-multimodalawareness-carawareness-onrefueling-f.md#onrefueling-1) | 订阅补能状态感知结果。设备不支持该能力时抛出34000002错误码，可调用 getAllCapabilityList查询设备可用能力。通过callback异步返回数据。 |
-| [onSpatialMotion](arkts-multimodalawareness-carawareness-onspatialmotion-f.md#onspatialmotion-1) | 订阅隔空手势感知结果。设备不支持该能力时抛出34000002错误码，可调用 getAllCapabilityList查询设备可用能力。通过callback异步返回数据。 |
+| [onSpatialMotion](arkts-multimodalawareness-carawareness-onspatialmotion-f.md#onspatialmotion-1) | 订阅隔空手势感知结果，当使用场景是识别单人时，使用本接口。设备不支持该能力时抛出34000002错误码，可调用 getAllCapabilityList查询设备可用能力。通过callback异步返回数据。 |
 
 <!--Del-->
 ### 函数（系统接口）

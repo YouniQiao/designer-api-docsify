@@ -24,8 +24,8 @@
 | [void OH_Usb_Release(void)](#oh_usb_release) | 释放USB DDK。在不再使用USB DDK功能时使用以正确释放资源，需在调用[OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init)完成初始化后使用。 |
 | [int32_t OH_Usb_ReleaseResource(void)](#oh_usb_releaseresource) | 释放USB DDK。在不再使用USB DDK功能时使用以正确释放资源，需在调用[OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init)完成初始化后使用。该接口返回一个整数值，可用于判断执行结果。 |
 | [int32_t OH_Usb_GetDeviceDescriptor(uint64_t deviceId, struct UsbDeviceDescriptor \*desc)](#oh_usb_getdevicedescriptor) | 获取设备描述符，请确保传入的指针参数是有效的。 |
-| [int32_t OH_Usb_GetConfigDescriptor(uint64_t deviceId, uint8_t configIndex, struct UsbDdkConfigDescriptor \*\* const config)](#oh_usb_getconfigdescriptor) | 获取配置描述符。请在描述符使用完后调用[OH_Usb_FreeConfigDescriptor()](capi-usb-ddk-api-h.md#oh_usb_freeconfigdescriptor)释放描述符，否则会造成内存泄漏。 |
-| [void OH_Usb_FreeConfigDescriptor(struct UsbDdkConfigDescriptor \* const config)](#oh_usb_freeconfigdescriptor) | 释放配置描述符。使用完配置描述符后必须调用此接口释放，否则会造成内存泄漏。 |
+| [int32_t OH_Usb_GetConfigDescriptor(uint64_t deviceId, uint8_t configIndex, struct UsbDdkConfigDescriptor \*\*const config)](#oh_usb_getconfigdescriptor) | 获取配置描述符。请在描述符使用完后调用[OH_Usb_FreeConfigDescriptor()](capi-usb-ddk-api-h.md#oh_usb_freeconfigdescriptor)释放描述符，否则会造成内存泄漏。 |
+| [void OH_Usb_FreeConfigDescriptor(struct UsbDdkConfigDescriptor \*const config)](#oh_usb_freeconfigdescriptor) | 释放配置描述符。使用完配置描述符后必须调用此接口释放，否则会造成内存泄漏。 |
 | [int32_t OH_Usb_ClaimInterface(uint64_t deviceId, uint8_t interfaceIndex, uint64_t \*interfaceHandle)](#oh_usb_claiminterface) | 声明USB接口，申请USB接口的独占使用权。调用此方法声明接口后，在使用完毕后必须调用[OH_Usb_ReleaseInterface()](capi-usb-ddk-api-h.md#oh_usb_releaseinterface)释放接口，否则会导致接口资源无法释放。 |
 | [int32_t OH_Usb_ReleaseInterface(uint64_t interfaceHandle)](#oh_usb_releaseinterface) | 释放USB接口，用于释放对USB设备接口的独占使用权。需要先调用[OH_Usb_ClaimInterface()](capi-usb-ddk-api-h.md#oh_usb_claiminterface)声明接口获取interfaceHandle后，在使用完毕后才能调用此方法释放接口。 |
 | [int32_t OH_Usb_SelectInterfaceSetting(uint64_t interfaceHandle, uint8_t settingIndex)](#oh_usb_selectinterfacesetting) | 激活USB接口的备用设置，在需要改变接口工作模式时调用。 |
@@ -146,14 +146,14 @@ int32_t OH_Usb_GetDeviceDescriptor(uint64_t deviceId, struct UsbDeviceDescriptor
 ### OH_Usb_GetConfigDescriptor()
 
 ```c
-int32_t OH_Usb_GetConfigDescriptor(uint64_t deviceId, uint8_t configIndex, struct UsbDdkConfigDescriptor ** const config)
+int32_t OH_Usb_GetConfigDescriptor(uint64_t deviceId, uint8_t configIndex, struct UsbDdkConfigDescriptor **const config)
 ```
 
 **描述：**
 
 获取配置描述符。请在描述符使用完后调用[OH_Usb_FreeConfigDescriptor()](capi-usb-ddk-api-h.md#oh_usb_freeconfigdescriptor)释放描述符，否则会造成内存泄漏。
 
-<!--Device-int32_t OH_Usb_GetConfigDescriptor(uint64_t deviceId, uint8_t configIndex, struct UsbDdkConfigDescriptor ** const config)--><!--Device-int32_t OH_Usb_GetConfigDescriptor(uint64_t deviceId, uint8_t configIndex, struct UsbDdkConfigDescriptor ** const config)-End-->
+<!--Device-int32_t OH_Usb_GetConfigDescriptor(uint64_t deviceId, uint8_t configIndex, struct UsbDdkConfigDescriptor **const config)--><!--Device-int32_t OH_Usb_GetConfigDescriptor(uint64_t deviceId, uint8_t configIndex, struct UsbDdkConfigDescriptor **const config)-End-->
 
 **系统能力：** SystemCapability.Driver.USB.Extension
 
@@ -167,7 +167,7 @@ int32_t OH_Usb_GetConfigDescriptor(uint64_t deviceId, uint8_t configIndex, struc
 | -- | -- |
 | uint64_t deviceId | 设备ID，可通过[OH_Usb_GetDevices()](capi-usb-ddk-api-h.md#oh_usb_getdevices)获取，代表要获取配置描述符的设备。 |
 | uint8_t configIndex | 配置索引，对应USB协议配置描述符中的bConfigurationValue字段。 |
-| struct [UsbDdkConfigDescriptor](capi-usbddk-usbddkconfigdescriptor.md) \*\* const config | 输出参数，用于接收获取到的配置描述符，包含USB协议中定义的标准配置描述符，以及与其关联的接口描述符和端点描述符。 |
+| struct [UsbDdkConfigDescriptor](capi-usbddk-usbddkconfigdescriptor.md) \*\*const config | 输出参数，用于接收获取到的配置描述符，包含USB协议中定义的标准配置描述符，以及与其关联的接口描述符和端点描述符。 |
 
 **返回值：**
 
@@ -178,14 +178,14 @@ int32_t OH_Usb_GetConfigDescriptor(uint64_t deviceId, uint8_t configIndex, struc
 ### OH_Usb_FreeConfigDescriptor()
 
 ```c
-void OH_Usb_FreeConfigDescriptor(struct UsbDdkConfigDescriptor * const config)
+void OH_Usb_FreeConfigDescriptor(struct UsbDdkConfigDescriptor *const config)
 ```
 
 **描述：**
 
 释放配置描述符。使用完配置描述符后必须调用此接口释放，否则会造成内存泄漏。
 
-<!--Device-void OH_Usb_FreeConfigDescriptor(struct UsbDdkConfigDescriptor * const config)--><!--Device-void OH_Usb_FreeConfigDescriptor(struct UsbDdkConfigDescriptor * const config)-End-->
+<!--Device-void OH_Usb_FreeConfigDescriptor(struct UsbDdkConfigDescriptor *const config)--><!--Device-void OH_Usb_FreeConfigDescriptor(struct UsbDdkConfigDescriptor *const config)-End-->
 
 **系统能力：** SystemCapability.Driver.USB.Extension
 
@@ -195,7 +195,7 @@ void OH_Usb_FreeConfigDescriptor(struct UsbDdkConfigDescriptor * const config)
 
 | 参数项 | 描述 |
 | -- | -- |
-| struct [UsbDdkConfigDescriptor](capi-usbddk-usbddkconfigdescriptor.md) \* const config | 配置描述符，通过[OH_Usb_GetConfigDescriptor()](capi-usb-ddk-api-h.md#oh_usb_getconfigdescriptor)获得的配置描述符。 |
+| struct [UsbDdkConfigDescriptor](capi-usbddk-usbddkconfigdescriptor.md) \*const config | 配置描述符，通过[OH_Usb_GetConfigDescriptor()](capi-usb-ddk-api-h.md#oh_usb_getconfigdescriptor)获得的配置描述符。 |
 
 ### OH_Usb_ClaimInterface()
 

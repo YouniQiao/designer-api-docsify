@@ -101,6 +101,7 @@ import { wifiManager } from '@kit.ConnectivityKit';
 | [removeGroup](arkts-connectivity-wifimanager-removegroup-f.md#removegroup-1) | Remove a P2P group. |
 | [removeLocalP2pService](arkts-connectivity-wifimanager-removelocalp2pservice-f.md#removelocalp2pservice-1) | Removes a registered local service that was added through [addDnsSdLocalP2pService](arkts-connectivity-wifimanager-adddnssdlocalp2pservice-f.md) or [addUpnpLocalP2pService](arkts-connectivity-wifimanager-addupnplocalp2pservice-f.md). |
 | [removeP2pServiceRequest](arkts-connectivity-wifimanager-removep2pservicerequest-f.md#removep2pservicerequest-1) | Removes a specified service discovery request. You can obtain the list of registered service discovery requests by calling [getP2pServiceRequest](arkts-connectivity-wifimanager-getp2pservicerequest-f.md). |
+| [setPortalInfo](arkts-connectivity-wifimanager-setportalinfo-f.md#setportalinfo-1) | Sets the Portal hotspot state. This API is used to report the authentication state of public Wi-Fi networks (such as networks in hotels and airports) that require authentication. |
 | [startDiscoverDevices](arkts-connectivity-wifimanager-startdiscoverdevices-f.md#startdiscoverdevices-1) | Start discover Wi-Fi P2P devices. |
 | [startScan](arkts-connectivity-wifimanager-startscan-f.md#startscan-1) | Scan Wi-Fi hotspot. |
 | [stopDiscoverDevices](arkts-connectivity-wifimanager-stopdiscoverdevices-f.md#stopdiscoverdevices-1) | Stop discover Wi-Fi P2P devices. |

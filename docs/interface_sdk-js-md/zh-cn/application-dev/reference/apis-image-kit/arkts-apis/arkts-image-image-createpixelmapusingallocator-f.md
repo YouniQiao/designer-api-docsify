@@ -45,8 +45,6 @@ function createPixelMapUsingAllocator(colors: ArrayBuffer, param: Initialization
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [7600201](../errorcode-image.md#7600201-不支持的操作) | Unsupported operation. |
-| [7600301](../errorcode-image.md#7600301-申请内存失败) | Memory alloc failed. |
-| [7600302](../errorcode-image.md#7600302-内存拷贝失败) | Memory copy failed. |
 
 **示例**
 

@@ -30,6 +30,24 @@ CAR_STATUS = 'CarStatus'
 
 **系统接口：** 此接口为系统接口。
 
+## DANGEROUS_BEHAVIOR
+
+```TypeScript
+DANGEROUS_BEHAVIOR = 'DangerousBehavior'
+```
+
+乘客危险行为识别能力，支持识别车内乘员头手伸出窗外等危险行为。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-Capability-DANGEROUS_BEHAVIOR = 'DangerousBehavior'--><!--Device-Capability-DANGEROUS_BEHAVIOR = 'DangerousBehavior'-End-->
+
+**系统能力：** SystemCapability.MultimodalAwareness.CarAwareness
+
+**系统接口：** 此接口为系统接口。
+
 ## GESTURE_CLOSEDOOR
 
 ```TypeScript
@@ -61,6 +79,24 @@ HABIT_RECOMMENDATION = 'HabitRecommendation'
 **模型约束：** 此接口仅可在Stage模型下使用。
 
 <!--Device-Capability-HABIT_RECOMMENDATION = 'HabitRecommendation'--><!--Device-Capability-HABIT_RECOMMENDATION = 'HabitRecommendation'-End-->
+
+**系统能力：** SystemCapability.MultimodalAwareness.CarAwareness
+
+**系统接口：** 此接口为系统接口。
+
+## OCCUPANT_BODYSHAPE
+
+```TypeScript
+OCCUPANT_BODYSHAPE = 'OccupantBodyshape'
+```
+
+乘客体型识别能力，支持识别车内乘员的坐姿上身身高，肩宽等。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-Capability-OCCUPANT_BODYSHAPE = 'OccupantBodyshape'--><!--Device-Capability-OCCUPANT_BODYSHAPE = 'OccupantBodyshape'-End-->
 
 **系统能力：** SystemCapability.MultimodalAwareness.CarAwareness
 

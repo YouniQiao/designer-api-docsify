@@ -29,7 +29,7 @@ function addEnabledNotificationBundles(bundleNames: Array<string>, accountId: nu
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | bundleNames | Array&lt;string&gt; | 是 | 待加入的应用包名。 |
-| accountId | number | 是 | 用户帐号ID。<br>取值应≥0。 |
+| accountId | number | 是 | 用户账号ID。<br>取值范围：大于0。传入0或设备上不存在的账号ID时，返回错误码9200006。 |
 
 **错误码：**
 
@@ -39,6 +39,5 @@ function addEnabledNotificationBundles(bundleNames: Array<string>, accountId: nu
 | [9200001](../errorcode-enterpriseDeviceManager.md#9200001-应用没有激活成设备管理器) | The application is not an administrator application of the device. |
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-设备管理器权限不够) | The administrator application does not have permission to manage the device. |
 | [9200006](../errorcode-enterpriseDeviceManager.md#9200006-指定的用户id非法) | The specified account ID is invalid. |
-| [9200012](../errorcode-enterpriseDeviceManager.md#9200012-参数校验失败) | Parameter verification failed. |
 | [9200016](../errorcode-enterpriseDeviceManager.md#9200016-服务超时) | Service timeout. |
 | [9200019](../errorcode-enterpriseDeviceManager.md#9200019-策略列表超限) | The policy list has exceeded the limit. |

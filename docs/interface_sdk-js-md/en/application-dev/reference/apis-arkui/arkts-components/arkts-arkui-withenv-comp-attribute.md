@@ -23,7 +23,7 @@ import { WithEnv, WithEnvAttribute} from '@kit.ArkUI';
 ## customEnv
 
 ```TypeScript
-customEnv<T>(key: CustomEnvKey<T>,  value: T)
+customEnv<T>(key: CustomEnvKey<T>, value: T)
 ```
 
 Sets a custom environment variable that can be read by descendant custom components within the scope.
@@ -34,7 +34,7 @@ Sets a custom environment variable that can be read by descendant custom compone
 
 **Atomic service API:** This API can be used in atomic services since API version 26.0.0.
 
-<!--Device-WithEnvAttribute-customEnv<T>(key: CustomEnvKey<T>,  value: T): WithEnvAttribute--><!--Device-WithEnvAttribute-customEnv<T>(key: CustomEnvKey<T>,  value: T): WithEnvAttribute-End-->
+<!--Device-WithEnvAttribute-customEnv<T>(key: CustomEnvKey<T>, value: T): WithEnvAttribute--><!--Device-WithEnvAttribute-customEnv<T>(key: CustomEnvKey<T>, value: T): WithEnvAttribute-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 

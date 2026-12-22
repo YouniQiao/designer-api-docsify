@@ -12,7 +12,7 @@ import { carAwareness } from '@kit.MultimodalAwarenessKit';
 function onSpatialMotion(callback: Callback<SpatialMotionInfo>): void
 ```
 
-Subscribes to spatial motion awareness results. If the device does not support this capability, error code 34000002 is thrown. You can obtain the supported capabilities by calling the getAllCapabilityList method. The data is returned asynchronously through the callback.
+This API is used to subscribe to the gesture perception result. This API is used when the scenario is to recognize a single person. If the device does not support the capability, the 34000002 error code is displayed. You can invoke the getAllCapabilityList interface to query the available capabilities of the device. Data is returned asynchronously through callback.
 
 **Since:** 26.0.1
 

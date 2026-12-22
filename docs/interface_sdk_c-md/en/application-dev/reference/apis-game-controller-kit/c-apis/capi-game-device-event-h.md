@@ -4,6 +4,8 @@
 
 Defines APIs for game device events.
 
+**File to Include**: <GameControllerKit/game_device_event.h>
+
 **Library**: libohgame_controller.z.so
 
 **System capability**: SystemCapability.Game.GameController
@@ -158,6 +160,8 @@ Obtains the device information from a device status change event.
 
 **Since**: 21
 
+**Resource release**: [OH_GameDevice_DestroyDeviceInfo()](#oh_gamedevice_destroydeviceinfo)
+
 **Parameters**:
 
 | Parameter | Description |
@@ -169,11 +173,11 @@ Obtains the device information from a device status change event.
 
 | Type | Description |
 | -- | -- |
-| [GameController_ErrorCode](capi-game-controller-type-h.md#gamecontroller_errorcode) | <ul><li>If the operation is successful, [GAME_CONTROLLER_SUCCESS](capi-game-controller-type-h.md#gamecontroller_errorcode) is returned.</li>     <li>If ** deviceEvent** is null, [GAME_CONTROLLER_PARAM_ERROR](capi-game-controller-type-h.md#gamecontroller_errorcode) is returned.</li></ul> |
+| [GameController_ErrorCode](capi-game-controller-type-h.md#gamecontroller_errorcode) | <ul><li>If the operation is successful, [GAME_CONTROLLER_SUCCESS](capi-game-controller-type-h.md#gamecontroller_errorcode) is returned. </li> <li>If **deviceEvent** is null, [GAME_CONTROLLER_PARAM_ERROR](capi-game-controller-type-h.md#gamecontroller_errorcode) is returned. </li></ul> |
 
 **Reference**:
 
-[OH_GameDevice_DestroyDeviceInfo()](capi-game-device-event-h.md#oh_gamedevice_destroydeviceinfo) destroys a device information instance
+[OH_GameDevice_DestroyDeviceInfo()](capi-game-device-event-h.md#oh_gamedevice_destroydeviceinfo) Destroys a device information instance
 
 
 ### OH_GameDevice_DestroyDeviceInfo()
@@ -347,7 +351,7 @@ Obtains the version information from the device information.
 
 | Type | Description |
 | -- | -- |
-| [GameController_ErrorCode](capi-game-controller-type-h.md#gamecontroller_errorcode) | <ul><li>If the operation is successful, [GAME_CONTROLLER_SUCCESS](capi-game-controller-type-h.md#gamecontroller_errorcode) is returned.</li>     <li>If the ** deviceInfo** parameter is null, [GAME_CONTROLLER_PARAM_ERROR](capi-game-controller-type-h.md#gamecontroller_errorcode) is returned.</li></ul> |
+| [GameController_ErrorCode](capi-game-controller-type-h.md#gamecontroller_errorcode) | <ul><li>If the operation is successful, [GAME_CONTROLLER_SUCCESS](capi-game-controller-type-h.md#gamecontroller_errorcode) is returned. </li> <li>If **deviceInfo** or **version** is null, [GAME_CONTROLLER_PARAM_ERROR](capi-game-controller-type-h.md#gamecontroller_errorcode) is returned. </li></ul> |
 
 ### OH_GameDevice_DeviceInfo_GetPhysicalAddress()
 

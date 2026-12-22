@@ -12,7 +12,7 @@ import { insightIntentProvider } from '@kit.AbilityKit';
 function onWillInsightIntentExecute(callback: InsightIntentExecutionCallBack): void
 ```
 
-Registers a listener for insight intent execute.
+Registers a listener for insight intent execute. The callback is invoked before the insight intent is executed.
 
 **Since:** 26.1.0
 

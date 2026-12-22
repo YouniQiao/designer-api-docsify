@@ -851,6 +851,7 @@
   - [setDeviceName（系统接口）](arkts-connectivity-wifimanager-setdevicename-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [setHotspotConfig（系统接口）](arkts-connectivity-wifimanager-sethotspotconfig-f-sys.md)<!--DelEnd-->
+  - [setPortalInfo](arkts-connectivity-wifimanager-setportalinfo-f.md)
   <!--Del-->
   - [setScanAlwaysAllowed（系统接口）](arkts-connectivity-wifimanager-setscanalwaysallowed-f-sys.md)<!--DelEnd-->
   <!--Del-->

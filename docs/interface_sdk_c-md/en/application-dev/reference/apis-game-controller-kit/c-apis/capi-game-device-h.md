@@ -4,6 +4,8 @@
 
 Defines APIs for game devices.
 
+**File to Include**: <GameControllerKit/game_device.h>
+
 **Library**: libohgame_controller.z.so
 
 **System capability**: SystemCapability.Game.GameController
@@ -49,21 +51,23 @@ Obtains information about all online devices.
 
 **Since**: 21
 
+**Resource release**: [OH_GameDevice_DestroyAllDeviceInfos()](#oh_gamedevice_destroyalldeviceinfos)
+
 **Parameters**:
 
 | Parameter | Description |
 | -- | -- |
-| [GameDevice_AllDeviceInfos](capi-gamecontroller-gamedevice-alldeviceinfos.md)\*\* allDeviceInfos | Output parameter. Double pointer to the [GameDevice_AllDeviceInfos](capi-gamecontroller-gamedevice-alldeviceinfos.md) instance. The pointer cannot be null. |
+| [GameDevice_AllDeviceInfos](capi-gamecontroller-gamedevice-alldeviceinfos.md)\*\* allDeviceInfos | [out] Double pointer to the [GameDevice_AllDeviceInfos](capi-gamecontroller-gamedevice-alldeviceinfos.md) instance. The pointer cannot be null. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| GameController_ErrorCode | <ul><li>If the operation is successful, [GAME_CONTROLLER_SUCCESS](capi-game-controller-type-h.md#gamecontroller_errorcode) is returned.</li>     <li>If the ** allDeviceInfos** parameter is null, [GAME_CONTROLLER_PARAM_ERROR](capi-game-controller-type-h.md#gamecontroller_errorcode) is returned.</li>     <li>If querying all device information in multimodal input fails, [GAME_CONTROLLER_MULTIMODAL_INPUT_ERROR](capi-game-controller-type-h.md#gamecontroller_errorcode) is returned. </li></ul> |
+| GameController_ErrorCode | <ul><li>If the operation is successful, [GAME_CONTROLLER_SUCCESS](capi-game-controller-type-h.md#gamecontroller_errorcode) is returned. </li> <li>If the **allDeviceInfos** parameters is null, [GAME_CONTROLLER_PARAM_ERROR](capi-game-controller-type-h.md#gamecontroller_errorcode) is returned. </li> <li>If querying all device information in multimodal input fails, [GAME_CONTROLLER_MULTIMODAL_INPUT_ERROR](capi-game-controller-type-h.md#gamecontroller_errorcode) is returned. </li></ul> |
 
 **Reference**:
 
-[OH_GameDevice_DestroyAllDeviceInfos()](capi-game-device-h.md#oh_gamedevice_destroyalldeviceinfos) destroys all device information instances
+[OH_GameDevice_DestroyAllDeviceInfos()](capi-game-device-h.md#oh_gamedevice_destroyalldeviceinfos) Destroys all device information instances
 
 
 ### OH_GameDevice_RegisterDeviceMonitor()
@@ -194,18 +198,20 @@ Obtains the device information at the specified index.
 
 **Since**: 21
 
+**Resource release**: [OH_GameDevice_DestroyDeviceInfo()](capi-game-device-event-h.md#oh_gamedevice_destroydeviceinfo)
+
 **Parameters**:
 
 | Parameter | Description |
 | -- | -- |
 | [const struct GameDevice_AllDeviceInfos](capi-gamecontroller-gamedevice-alldeviceinfos.md)\* allDeviceInfos | Pointer to the [GameDevice_AllDeviceInfos](capi-gamecontroller-gamedevice-alldeviceinfos.md) instance. The pointer cannot be null. |
 | const int32_t index | Index of the device. |
-| [GameDevice_DeviceInfo](capi-gamecontroller-gamedevice-deviceinfo.md)\*\* deviceInfo | Output parameter. Double pointer to the device information. |
+| [GameDevice_DeviceInfo](capi-gamecontroller-gamedevice-deviceinfo.md)\*\* deviceInfo | [out] Double pointer to the device information. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| GameController_ErrorCode | <ul><li>If the operation is successful, [GAME_CONTROLLER_SUCCESS](capi-game-controller-type-h.md#gamecontroller_errorcode) is returned.</li>     <li>If ** allDeviceInfos** is null, or **index** is less than 0 or greater than or equal to the total number of devices, [GAME_CONTROLLER_PARAM_ERROR](capi-game-controller-type-h.md#gamecontroller_errorcode) is returned.</li></ul> |
+| GameController_ErrorCode | <ul><li>If the operation is successful, [GAME_CONTROLLER_SUCCESS](capi-game-controller-type-h.md#gamecontroller_errorcode) is returned. </li> <li>If **allDeviceInfos** is null or the value of **index** is less than 0 or greater than or equal to the total number of devices, [GAME_CONTROLLER_PARAM_ERROR](capi-game-controller-type-h.md#gamecontroller_errorcode) is returned. </li></ul> |
 
 

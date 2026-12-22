@@ -852,6 +852,7 @@
   - [setDeviceName(system api)](arkts-connectivity-wifimanager-setdevicename-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [setHotspotConfig(system api)](arkts-connectivity-wifimanager-sethotspotconfig-f-sys.md)<!--DelEnd-->
+  - [setPortalInfo](arkts-connectivity-wifimanager-setportalinfo-f.md)
   <!--Del-->
   - [setScanAlwaysAllowed(system api)](arkts-connectivity-wifimanager-setscanalwaysallowed-f-sys.md)<!--DelEnd-->
   <!--Del-->

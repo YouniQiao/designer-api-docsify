@@ -30,6 +30,24 @@ Car status capability, which supports obtaining vehicle-related status informati
 
 **System API:** This is a system API.
 
+## DANGEROUS_BEHAVIOR
+
+```TypeScript
+DANGEROUS_BEHAVIOR = 'DangerousBehavior'
+```
+
+Passenger dangerous behavior recognition capability, supporting the identification of dangerous behavior such as the head and hand of the occupant out of the window.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-Capability-DANGEROUS_BEHAVIOR = 'DangerousBehavior'--><!--Device-Capability-DANGEROUS_BEHAVIOR = 'DangerousBehavior'-End-->
+
+**System capability:** SystemCapability.MultimodalAwareness.CarAwareness
+
+**System API:** This is a system API.
+
 ## GESTURE_CLOSEDOOR
 
 ```TypeScript
@@ -61,6 +79,24 @@ Habit recommendation capability, which supports generating recommendations based
 **Model restriction:** This API can be used only in the stage model.
 
 <!--Device-Capability-HABIT_RECOMMENDATION = 'HabitRecommendation'--><!--Device-Capability-HABIT_RECOMMENDATION = 'HabitRecommendation'-End-->
+
+**System capability:** SystemCapability.MultimodalAwareness.CarAwareness
+
+**System API:** This is a system API.
+
+## OCCUPANT_BODYSHAPE
+
+```TypeScript
+OCCUPANT_BODYSHAPE = 'OccupantBodyshape'
+```
+
+Passenger body size recognition capability, supporting the recognition of the sitting posture of the occupants in the vehicle, upper body height, shoulder width, etc.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-Capability-OCCUPANT_BODYSHAPE = 'OccupantBodyshape'--><!--Device-Capability-OCCUPANT_BODYSHAPE = 'OccupantBodyshape'-End-->
 
 **System capability:** SystemCapability.MultimodalAwareness.CarAwareness
 

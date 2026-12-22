@@ -126,6 +126,8 @@ Position of the current window when it starts. Only supports WindowPosition.TOP 
 
 **Since:** 26.1.0
 
+**Required permissions:** [ohos.permission.CONTROL_DEVICE](../../../security/AccessToken/restricted-permissions.md#ohospermissioncontrol_device)
+
 **Model restriction:** This API can be used only in the stage model.
 
 <!--Device-WindowCreateParams-positionZ?: WindowPosition--><!--Device-WindowCreateParams-positionZ?: WindowPosition-End-->

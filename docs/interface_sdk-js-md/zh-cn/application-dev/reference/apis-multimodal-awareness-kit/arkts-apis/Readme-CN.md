@@ -54,17 +54,19 @@
   - [RecurrenceType（系统接口）](arkts-multimodalawareness-behaviorawareness-recurrencetype-e-sys.md)<!--DelEnd-->
   <!--Del-->
   - [SoundMode（系统接口）](arkts-multimodalawareness-behaviorawareness-soundmode-e-sys.md)<!--DelEnd-->
-- [@ohos.multimodalAwareness.carAwareness（车辆感知）](arkts-multimodalawareness-multimodalawareness-carawareness.md)
+- [@ohos.multimodalAwareness.carAwareness（Car Awareness）](arkts-multimodalawareness-multimodalawareness-carawareness.md)
   - [getAllCapabilityList](arkts-multimodalawareness-carawareness-getallcapabilitylist-f.md)
   <!--Del-->
   - [getCarAwareness（系统接口）](arkts-multimodalawareness-carawareness-getcarawareness-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [offCarAwareness（系统接口）](arkts-multimodalawareness-carawareness-offcarawareness-f-sys.md)<!--DelEnd-->
+  - [offMultiSpatialMotion](arkts-multimodalawareness-carawareness-offmultispatialmotion-f.md)
   - [offRealTimeWeather](arkts-multimodalawareness-carawareness-offrealtimeweather-f.md)
   - [offRefueling](arkts-multimodalawareness-carawareness-offrefueling-f.md)
   - [offSpatialMotion](arkts-multimodalawareness-carawareness-offspatialmotion-f.md)
   <!--Del-->
   - [onCarAwareness（系统接口）](arkts-multimodalawareness-carawareness-oncarawareness-f-sys.md)<!--DelEnd-->
+  - [onMultiSpatialMotion](arkts-multimodalawareness-carawareness-onmultispatialmotion-f.md)
   - [onRealTimeWeather](arkts-multimodalawareness-carawareness-onrealtimeweather-f.md)
   - [onRefueling](arkts-multimodalawareness-carawareness-onrefueling-f.md)
   - [onSpatialMotion](arkts-multimodalawareness-carawareness-onspatialmotion-f.md)

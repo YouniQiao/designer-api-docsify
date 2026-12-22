@@ -254,9 +254,7 @@ Space between the top of the component and the first row of the grid thumbnail. 
 isDateGroupView?: boolean
 ```
 
-是否开启宫格页的日期分组视图，true表示开启，false表示不开启。本属性支持在Picker组件生命周期内更新，更新后立即生效。
-
-默认值：undefined。
+Indicates whether to enable the date grouping view on the grid page. If you enable the display of assets by day, the same switch takes effect for all albums in the component. The search results and recommendation tags cannot be displayed by day. After this view is enabled, the [gridPinchMode](arkts-medialibrary-photoaccesshelper-baseselectoptions-c.md#gridpinchmode) configuration does not take effect. Relationship with the sorting mode: After [sortType](arkts-medialibrary-photoaccesshelper-baseselectoptions-c.md#sorttype) is configured, the images are displayed in groups when they are sorted by shooting time or adding time. The images are not displayed when they are sorted by file name or file size. true indicates that the function is enabled, and false indicates that the function is disabled. The default value is false.
 
 **Type:** boolean
 

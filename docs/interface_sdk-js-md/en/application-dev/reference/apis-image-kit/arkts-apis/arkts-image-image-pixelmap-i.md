@@ -3786,7 +3786,7 @@ struct Demo {
 toSdr(): Promise<void>
 ```
 
-Convert pixelmap to standard dynamic range.
+Converts HDR image content to SDR image content. Use Promise asynchronous callback.
 
 **Since:** 12
 
@@ -3798,13 +3798,13 @@ Convert pixelmap to standard dynamic range.
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | A Promise instance used to return the operation result. If the operation fails, an error message is returned. |
+| Promise&lt;void&gt; | Promise object. No result is returned. |
 
 **Error codes:**
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [62980137](../errorcode-image.md#62980137-invalid-image-operation) | Invalid image operation. |
+| [62980137](../errorcode-image.md#62980137-invalid-image-operation) | Invalid image operation. Possible reasons: 1.The current PixelMap is not an HDR image. 2.The image memory is not of DMA allocation type. 3.The PixelMap format is ASTC or Y8. 4.The PixelMap is no longer editable. 5.Insufficient system memory. 6.Internal data exception in the PixelMap. |
 
 **Examples**
 

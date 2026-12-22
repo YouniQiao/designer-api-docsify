@@ -9,14 +9,10 @@ import { securityManager } from '@kit.MDMKit';
 ## getPermissionManagedState
 
 ```TypeScript
-function getPermissionManagedState(
-    admin: Want,
-    applicationInstance: ApplicationInstance,
-    permission: string
-  ): PermissionManagedState
+function getPermissionManagedState(admin: Want, applicationInstance: ApplicationInstance, permission: string): PermissionManagedState
 ```
 
-获取指定应用的指定user_grant权限的管理策略。
+获取指定应用的指定user_grant权限和manual_settings权限的管理策略。
 
 **起始版本：** 20
 
@@ -24,7 +20,7 @@ function getPermissionManagedState(
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-<!--Device-securityManager-function getPermissionManagedState(    admin: Want,    applicationInstance: ApplicationInstance,    permission: string  ): PermissionManagedState--><!--Device-securityManager-function getPermissionManagedState(    admin: Want,    applicationInstance: ApplicationInstance,    permission: string  ): PermissionManagedState-End-->
+<!--Device-securityManager-function getPermissionManagedState(admin: Want, applicationInstance: ApplicationInstance, permission: string): PermissionManagedState--><!--Device-securityManager-function getPermissionManagedState(admin: Want, applicationInstance: ApplicationInstance, permission: string): PermissionManagedState-End-->
 
 **系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
 
@@ -34,7 +30,7 @@ function getPermissionManagedState(
 | --- | --- | --- | --- |
 | admin | [Want](../../apis-ability-kit/arkts-apis/arkts-ability-app-ability-want-want-c.md) | 是 | 企业设备管理扩展组件。Want中必须包含企业设备管理扩展能力的abilityName和所在应用的bundleName。 |
 | applicationInstance | [ApplicationInstance](arkts-mdm-securitymanager-applicationinstance-i.md) | 是 | 指定应用实例。 |
-| permission | string | 是 | 需要获取管理策略的权限名称，仅支持user_grant权限。 |
+| permission | string | 是 | 需要获取管理策略的权限名称，支持user_grant权限和manual_settings权限。 |
 
 **返回值：**
 

@@ -12,7 +12,7 @@ import { telephonyManager } from '@kit.MDMKit';
 function getCallLogs(queryConfig: TelephonyQueryConfig): Promise<Array<CallLogInfo>>
 ```
 
-Query call records based on the specified time range and phone number. Enterprise MDM applications can use this interface to read device call records for audit. Supports filtering and query by time range and number. The query time range cannot exceed 31 days. The full match mode is used. A maximum of 5000 call records can be stored. When the number of call records exceeds 5000, the earliest call records are automatically deleted. This interface returns the result asynchronously in Promise mode.
+Query call records based on the specified time range and phone number. Enterprise MDM applications can use this interface to read device call records for audit. Supports filtering and query by time range and number. The query time range cannot exceed 31 days, and suffix matching is currently supported. A maximum of 5000 call records can be stored. When the number of call records exceeds 5000, the earliest call records are automatically deleted. This interface returns the result asynchronously in Promise mode.
 
 **Since:** 26.1.0
 
@@ -43,5 +43,5 @@ Query call records based on the specified time range and phone number. Enterpris
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [9200001](../errorcode-enterpriseDeviceManager.md#9200001-deviceadmin-not-enabled) | The application is not an administrator application of the device. |
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-permission-denied) | The administrator application does not have permission to manage the device. |
-| [9200016](../errorcode-enterpriseDeviceManager.md#9200016-service-timeout) | Service timeout. |
 | [9200012](../errorcode-enterpriseDeviceManager.md#9200012-parameter-verification-failed) | Parameter verification failed. |
+| [9200016](../errorcode-enterpriseDeviceManager.md#9200016-service-timeout) | Service timeout. |

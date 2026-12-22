@@ -54,6 +54,24 @@ isSender: boolean
 
 **系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
 
+## slotId
+
+```TypeScript
+slotId: number
+```
+
+SIM 卡槽位 ID。
+
+**类型：** number
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-SmsMessageInfo-slotId: number--><!--Device-SmsMessageInfo-slotId: number-End-->
+
+**系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
+
 ## telephoneNumber
 
 ```TypeScript
@@ -78,7 +96,7 @@ telephoneNumber: string
 time: number
 ```
 
-短信接收/发送时间（毫秒时间戳）。
+短信接收/发送时间（时间戳，单位：秒）。
 
 **类型：** number
 

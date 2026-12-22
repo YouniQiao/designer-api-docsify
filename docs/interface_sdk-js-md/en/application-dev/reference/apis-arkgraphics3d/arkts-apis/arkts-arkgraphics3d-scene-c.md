@@ -250,7 +250,7 @@ Obtains a node by path.
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | path | string | Yes | Path in the scene node tree. Each layer is separated by a slash (/). |
-| type | [NodeType](arkts-arkgraphics3d-scenenodes-nodetype-e.md) | No | Expected type of the node to be returned. The default value is null. |
+| type | [NodeType](arkts-arkgraphics3d-scenenodes-nodetype-e.md) | No | Expected node type. Pass this parameter when you need to ensure that a node of a specific type is returned. If this parameter is not passed, the first node found on the path is returned (without type restriction). The default value is undefined. |
 
 **Return value:**
 

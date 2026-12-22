@@ -12,6 +12,22 @@ Enumerates the capability types supported by car awareness.
 
 **System capability:** SystemCapability.MultimodalAwareness.CarAwareness
 
+## MULTI_SPATIAL_MOTION
+
+```TypeScript
+MULTI_SPATIAL_MOTION = 'MultiSpatialMotion'
+```
+
+The gesture sensing capability can recognize the screen actions of multiple people in a single row.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-Capability-MULTI_SPATIAL_MOTION = 'MultiSpatialMotion'--><!--Device-Capability-MULTI_SPATIAL_MOTION = 'MultiSpatialMotion'-End-->
+
+**System capability:** SystemCapability.MultimodalAwareness.CarAwareness
+
 ## REALTIME_WEATHER
 
 ```TypeScript

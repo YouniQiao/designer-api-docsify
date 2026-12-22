@@ -20,7 +20,7 @@ Defines the PCF (Percentage-Closer Filtering) soft shadow configuration class, w
 get shadowSampleCount(): number | undefined
 ```
 
-Get the sample count number from shadow map used to render a shadow pixel. The value must be a positive integer.
+Number of samples, which determines how many times the shadow map is sampled per pixel. A larger number produces higher shadow quality but incurs greater performance overhead. The default value is 16. Value range: 0 to 64. <br>- A value beyond this range is automatically clamped to the nearest valid boundary value (for example, 65 is processed as 64). <br>- If this parameter is set to 0, PCF sampling is not performed and no shadow effect is produced. <br>- If this parameter is set to undefined, the default value 16 is restored for rendering.
 
 **Type:** number
 
@@ -36,7 +36,7 @@ Get the sample count number from shadow map used to render a shadow pixel. The v
 set shadowSampleCount(value: number | undefined)
 ```
 
-Set the sample count number from shadow map used to render a shadow pixel. Values outside the range are ignored and the previous value is retained.
+Number of samples, which determines how many times the shadow map is sampled per pixel. A larger number produces higher shadow quality but incurs greater performance overhead. The default value is 16. Value range: 0 to 64. <br>- A value beyond this range is automatically clamped to the nearest valid boundary value (for example, 65 is processed as 64). <br>- If this parameter is set to 0, PCF sampling is not performed and no shadow effect is produced. <br>- If this parameter is set to undefined, the default value 16 is restored for rendering.
 
 **Type:** number
 
@@ -56,7 +56,7 @@ Set the sample count number from shadow map used to render a shadow pixel. Value
 get shadowSampleRadius(): number | undefined
 ```
 
-Get sample radius around the shadow edge, the unit is pixel.
+Sampling radius, which determines the blur range of the shadow edge. A larger radius produces a softer shadow edge. An excessively large sampling radius causes the shadow to be overly blurred and lose its shape characteristics. The default value is 5.0. Value range: &gt;= 0. <br>- If this parameter is set to 0, PCF sampling is not performed and no shadow effect is produced. <br>- If this parameter is set to undefined, the default value 5.0 is restored for rendering.
 
 **Type:** number
 
@@ -72,7 +72,7 @@ Get sample radius around the shadow edge, the unit is pixel.
 set shadowSampleRadius(value: number | undefined)
 ```
 
-Set sample radius around the shadow edge at pixel-level.
+Sampling radius, which determines the blur range of the shadow edge. A larger radius produces a softer shadow edge. An excessively large sampling radius causes the shadow to be overly blurred and lose its shape characteristics. The default value is 5.0. Value range: &gt;= 0. <br>- If this parameter is set to 0, PCF sampling is not performed and no shadow effect is produced. <br>- If this parameter is set to undefined, the default value 5.0 is restored for rendering.
 
 **Type:** number
 

@@ -28,7 +28,7 @@ Obtains the enabled notification list.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| accountId | number | Yes | User account ID. <br>The value must be greater than or equal to 0. |
+| accountId | number | Yes | User account ID. <br>Value range: greater than 0. If 0 or an account ID that does not exist on the device is passed in, error code 9200006 is returned. |
 | queryPolicy | [common.QueryPolicy](arkts-mdm-common-querypolicy-e.md) | No | Query policy. If this parameter is not specified, the default value [SELF](arkts-mdm-common-querypolicy-e.md#self) is used. |
 
 **Return value:**
@@ -45,5 +45,4 @@ Obtains the enabled notification list.
 | [9200001](../errorcode-enterpriseDeviceManager.md#9200001-deviceadmin-not-enabled) | The application is not an administrator application of the device. |
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-permission-denied) | The administrator application does not have permission to manage the device. |
 | [9200006](../errorcode-enterpriseDeviceManager.md#9200006-invalid-user-id) | The specified account ID is invalid. |
-| [9200012](../errorcode-enterpriseDeviceManager.md#9200012-parameter-verification-failed) | Parameter verification failed. |
 | [9200016](../errorcode-enterpriseDeviceManager.md#9200016-service-timeout) | Service timeout. |

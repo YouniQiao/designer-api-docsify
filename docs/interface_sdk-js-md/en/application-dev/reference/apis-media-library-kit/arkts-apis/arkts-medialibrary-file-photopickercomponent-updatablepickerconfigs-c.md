@@ -186,9 +186,7 @@ Margin of the component grid.
 isDateGroupView?: boolean
 ```
 
-是否开启宫格页的日期分组视图，true表示开启，false表示不开启。本属性支持在Picker组件生命周期内更新，更新后立即生效。
-
-默认值：undefined。
+Indicates whether to enable the date grouping view on the grid page. The value true indicates that the view is enabled, and the value false indicates that the view is disabled. This attribute can be updated within the lifecycle of the Picker component and takes effect immediately after being updated. Default value: undefined.
 
 **Type:** boolean
 

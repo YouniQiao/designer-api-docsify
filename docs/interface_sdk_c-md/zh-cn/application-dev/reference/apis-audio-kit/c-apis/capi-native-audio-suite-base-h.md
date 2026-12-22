@@ -179,6 +179,7 @@ enum OH_AudioSuite_Result
 | AUDIOSUITE_ERROR_REQUIRED_PARAMETERS_MISSING = 11 | &nbsp;参数缺少必要参数。例如，输入节点未设置回调函数、输出节点未设置音频格式。<br>**起始版本：** 22<br><!--Device-AUDIOSUITE_ERROR_REQUIRED_PARAMETERS_MISSING = 11--><!--Device-AUDIOSUITE_ERROR_REQUIRED_PARAMETERS_MISSING = 11-End--> |
 | AUDIOSUITE_ERROR_TIMEOUT = 12 | &nbsp;操作超时。<br>**起始版本：** 22<br><!--Device-AUDIOSUITE_ERROR_TIMEOUT = 12--><!--Device-AUDIOSUITE_ERROR_TIMEOUT = 12-End--> |
 | AUDIOSUITE_ERROR_MEMORY_ALLOC_FAILED = 13 | &nbsp;内存申请失败。<br>**起始版本：** 22<br><!--Device-AUDIOSUITE_ERROR_MEMORY_ALLOC_FAILED = 13--><!--Device-AUDIOSUITE_ERROR_MEMORY_ALLOC_FAILED = 13-End--> |
+| AUDIOSUITE_ERROR_NOT_SYSTEM_APP = 202 | 权限校验失败，非系统应用使用了系统API。<br>**起始版本：** 26.1.0<br><!--Device-AUDIOSUITE_ERROR_NOT_SYSTEM_APP = 202--><!--Device-AUDIOSUITE_ERROR_NOT_SYSTEM_APP = 202-End--> |
 
 ### OH_Audio_SampleFormat
 

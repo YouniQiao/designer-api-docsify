@@ -24,8 +24,8 @@ Declares the USB DDK APIs used by the host to access the device. These APIs prov
 | [void OH_Usb_Release(void)](#oh_usb_release) | Releases the USB DDK. This method is used to correctly release resources when the USB DDK is no longer used. It can only be called after [OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) is called to complete initialization. |
 | [int32_t OH_Usb_ReleaseResource(void)](#oh_usb_releaseresource) | Releases the USB DDK. This method is used to correctly release resources when the USB DDK is no longer used. It can only be called after [OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) is called to complete initialization. This method returns an integer value, which can be used to determine the execution result. |
 | [int32_t OH_Usb_GetDeviceDescriptor(uint64_t deviceId, struct UsbDeviceDescriptor \*desc)](#oh_usb_getdevicedescriptor) | Obtains the device descriptor. Ensure that the input pointer parameter is valid. |
-| [int32_t OH_Usb_GetConfigDescriptor(uint64_t deviceId, uint8_t configIndex, struct UsbDdkConfigDescriptor \*\* const config)](#oh_usb_getconfigdescriptor) | Obtains the configuration descriptor. To prevent memory leak, use [OH_Usb_FreeConfigDescriptor()](capi-usb-ddk-api-h.md#oh_usb_freeconfigdescriptor) to release a descriptor after use. |
-| [void OH_Usb_FreeConfigDescriptor(struct UsbDdkConfigDescriptor \* const config)](#oh_usb_freeconfigdescriptor) | Releases the configuration descriptor. To prevent memory leak, use this API to release the configuration descriptor after use. |
+| [int32_t OH_Usb_GetConfigDescriptor(uint64_t deviceId, uint8_t configIndex, struct UsbDdkConfigDescriptor \*\*const config)](#oh_usb_getconfigdescriptor) | Obtains the configuration descriptor. To prevent memory leak, use [OH_Usb_FreeConfigDescriptor()](capi-usb-ddk-api-h.md#oh_usb_freeconfigdescriptor) to release a descriptor after use. |
+| [void OH_Usb_FreeConfigDescriptor(struct UsbDdkConfigDescriptor \*const config)](#oh_usb_freeconfigdescriptor) | Releases the configuration descriptor. To prevent memory leak, use this API to release the configuration descriptor after use. |
 | [int32_t OH_Usb_ClaimInterface(uint64_t deviceId, uint8_t interfaceIndex, uint64_t \*interfaceHandle)](#oh_usb_claiminterface) | Claims a USB interface exclusively. After calling this method, you must call [OH_Usb_ReleaseInterface()](capi-usb-ddk-api-h.md#oh_usb_releaseinterface) to release the interface after use. Otherwise, the interface resources cannot be released. |
 | [int32_t OH_Usb_ReleaseInterface(uint64_t interfaceHandle)](#oh_usb_releaseinterface) | Releases the USB interface that is claimed exclusively. Before calling this method, you must call [OH_Usb_ClaimInterface()](capi-usb-ddk-api-h.md#oh_usb_claiminterface) to claim the interface and obtain the interface handle. |
 | [int32_t OH_Usb_SelectInterfaceSetting(uint64_t interfaceHandle, uint8_t settingIndex)](#oh_usb_selectinterfacesetting) | Activates the alternate setting of a USB interface. Call this method when the interface working mode needs to be changed. |
@@ -146,14 +146,14 @@ Obtains the device descriptor. Ensure that the input pointer parameter is valid.
 ### OH_Usb_GetConfigDescriptor()
 
 ```c
-int32_t OH_Usb_GetConfigDescriptor(uint64_t deviceId, uint8_t configIndex, struct UsbDdkConfigDescriptor ** const config)
+int32_t OH_Usb_GetConfigDescriptor(uint64_t deviceId, uint8_t configIndex, struct UsbDdkConfigDescriptor **const config)
 ```
 
 **Description**
 
 Obtains the configuration descriptor. To prevent memory leak, use [OH_Usb_FreeConfigDescriptor()](capi-usb-ddk-api-h.md#oh_usb_freeconfigdescriptor) to release a descriptor after use.
 
-<!--Device-int32_t OH_Usb_GetConfigDescriptor(uint64_t deviceId, uint8_t configIndex, struct UsbDdkConfigDescriptor ** const config)--><!--Device-int32_t OH_Usb_GetConfigDescriptor(uint64_t deviceId, uint8_t configIndex, struct UsbDdkConfigDescriptor ** const config)-End-->
+<!--Device-int32_t OH_Usb_GetConfigDescriptor(uint64_t deviceId, uint8_t configIndex, struct UsbDdkConfigDescriptor **const config)--><!--Device-int32_t OH_Usb_GetConfigDescriptor(uint64_t deviceId, uint8_t configIndex, struct UsbDdkConfigDescriptor **const config)-End-->
 
 **System capability**: SystemCapability.Driver.USB.Extension
 
@@ -167,7 +167,7 @@ Obtains the configuration descriptor. To prevent memory leak, use [OH_Usb_FreeCo
 | -- | -- |
 | uint64_t deviceId | Device ID, which can be obtained by calling [OH_Usb_GetDevices()](capi-usb-ddk-api-h.md#oh_usb_getdevices). It identifies the device whose configuration descriptor is to be obtained. |
 | uint8_t configIndex | Configuration index, which corresponds to the **bConfigurationValue** field in the USB configuration descriptor. |
-| struct [UsbDdkConfigDescriptor](capi-usbddk-usbddkconfigdescriptor.md) \*\* const config | Output parameter, which is used to receive the configuration descriptor, including the standard configuration descriptor defined in the USB protocol and the associated interface descriptor and endpoint descriptor. |
+| struct [UsbDdkConfigDescriptor](capi-usbddk-usbddkconfigdescriptor.md) \*\*const config | Output parameter, which is used to receive the configuration descriptor, including the standard configuration descriptor defined in the USB protocol and the associated interface descriptor and endpoint descriptor. |
 
 **Returns**:
 
@@ -178,14 +178,14 @@ Obtains the configuration descriptor. To prevent memory leak, use [OH_Usb_FreeCo
 ### OH_Usb_FreeConfigDescriptor()
 
 ```c
-void OH_Usb_FreeConfigDescriptor(struct UsbDdkConfigDescriptor * const config)
+void OH_Usb_FreeConfigDescriptor(struct UsbDdkConfigDescriptor *const config)
 ```
 
 **Description**
 
 Releases the configuration descriptor. To prevent memory leak, use this API to release the configuration descriptor after use.
 
-<!--Device-void OH_Usb_FreeConfigDescriptor(struct UsbDdkConfigDescriptor * const config)--><!--Device-void OH_Usb_FreeConfigDescriptor(struct UsbDdkConfigDescriptor * const config)-End-->
+<!--Device-void OH_Usb_FreeConfigDescriptor(struct UsbDdkConfigDescriptor *const config)--><!--Device-void OH_Usb_FreeConfigDescriptor(struct UsbDdkConfigDescriptor *const config)-End-->
 
 **System capability**: SystemCapability.Driver.USB.Extension
 
@@ -195,7 +195,7 @@ Releases the configuration descriptor. To prevent memory leak, use this API to r
 
 | Parameter | Description |
 | -- | -- |
-| struct [UsbDdkConfigDescriptor](capi-usbddk-usbddkconfigdescriptor.md) \* const config | Configuration descriptor obtained by calling [OH_Usb_GetConfigDescriptor()](capi-usb-ddk-api-h.md#oh_usb_getconfigdescriptor). |
+| struct [UsbDdkConfigDescriptor](capi-usbddk-usbddkconfigdescriptor.md) \*const config | Configuration descriptor obtained by calling [OH_Usb_GetConfigDescriptor()](capi-usb-ddk-api-h.md#oh_usb_getconfigdescriptor). |
 
 ### OH_Usb_ClaimInterface()
 
@@ -632,7 +632,7 @@ Creates a device memory buffer. To avoid resource leakage, call [OH_Usb_DestroyD
 
 | Type | Description |
 | -- | -- |
-| [UsbDdkErrCode](capi-usb-ddk-types-h.md#usbddkerrcode) | [USB_DDK_SUCCESS](capi-usb-ddk-types-h.md#usbddkerrcode) The API is successfully called. <br>[USB_DDK_NO_PERM](capi-usb-ddk-types-h.md#usbddkerrcode) Permission check failed. Check whether the app has obtained the ohos.permission.ACCESS_DDK_USB permission. <br>[USB_DDK_INVALID_OPERATION](capi-usb-ddk-types-h.md#usbddkerrcode) Failed to connect to the USB DDK service or the device driver is invalid. Call <br>[OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) to complete initialization and check the device status corresponding to **deviceId**. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode)The input parameter **buffer** is a null pointer. Check the parameter validity. <br>[USB_DDK_MEMORY_ERROR](capi-usb-ddk-types-h.md#usbddkerrcode) Memory allocation failed. Check the memory size and validity. |
+| [UsbDdkErrCode](capi-usb-ddk-types-h.md#usbddkerrcode) | [USB_DDK_SUCCESS](capi-usb-ddk-types-h.md#usbddkerrcode) The API is successfully called. <br>[USB_DDK_NO_PERM](capi-usb-ddk-types-h.md#usbddkerrcode) Permission check failed. Check whether the app has obtained the ohos.permission.ACCESS_DDK_USB permission. <br>[USB_DDK_INVALID_OPERATION](capi-usb-ddk-types-h.md#usbddkerrcode) Failed to connect to the USB DDK service or the device driver is invalid. Call [OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) to complete initialization and check the device status corresponding to **deviceId**. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode)The input parameter **buffer** is a null pointer. Check the parameter validity. <br>[USB_DDK_MEMORY_ERROR](capi-usb-ddk-types-h.md#usbddkerrcode) Memory allocation failed. Check the memory size and validity. |
 
 ### OH_Usb_DestroyDeviceMemBuffer()
 
