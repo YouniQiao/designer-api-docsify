@@ -4,7 +4,7 @@
 
 > **说明：** 
 
-> 如果出现分割线粗细不一或者消失的问题，请参考[组件级像素取整常见问题](arkts-arkui-common-comp-commonmethod-c.md#pixelround)。
+> 如果出现分割线粗细不一或者消失的问题，请参考[组件级像素取整](arkts-arkui-common-comp-commonmethod-c.md#pixelround)中的常见问题。
 
 ## 子组件
 

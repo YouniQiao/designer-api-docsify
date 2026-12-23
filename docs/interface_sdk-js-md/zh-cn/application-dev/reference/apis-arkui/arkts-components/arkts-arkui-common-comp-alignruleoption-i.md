@@ -4,8 +4,6 @@
 declare interface AlignRuleOption
 ```
 
-相对布局组件中子组件的对齐规则。
-
 **起始版本：** 9
 
 <!--Device-unnamed-declare interface AlignRuleOption--><!--Device-unnamed-declare interface AlignRuleOption-End-->
@@ -42,7 +40,7 @@ bias?: Bias
 bottom?: VerticalAlignParam
 ```
 
-设置底部对齐的参数。<br>API version 23之前，入参类型为{ anchor: string, align: VerticalAlign}
+设置底部对齐的参数。<br> API version 23之前，入参类型为{ anchor: string, align: [VerticalAlign](../arkts-apis/arkts-arkui-verticalalign-e.md) }。
 
 **类型：** [VerticalAlignParam](arkts-arkui-common-comp-verticalalignparam-i.md)
 
@@ -62,7 +60,7 @@ bottom?: VerticalAlignParam
 center?: VerticalAlignParam
 ```
 
-设置纵向居中对齐方式的参数。<br>API version 23，之前入参类型为{ anchor: string, align: VerticalAlign }
+设置纵向居中对齐方式的参数。<br> API version 23之前，入参类型为{ anchor: string, align: [VerticalAlign](../arkts-apis/arkts-arkui-verticalalign-e.md) }。
 
 **类型：** [VerticalAlignParam](arkts-arkui-common-comp-verticalalignparam-i.md)
 
@@ -82,7 +80,7 @@ center?: VerticalAlignParam
 left?: HorizontalAlignParam
 ```
 
-设置左对齐参数。<br>API version 23之前，入参类型为{ anchor: string, align: HorizontalAlign }
+设置左对齐参数。<br> API version 23之前，入参类型为{ anchor: string, align: [HorizontalAlign](../arkts-apis/arkts-arkui-horizontalalign-e.md) }。
 
 **类型：** [HorizontalAlignParam](arkts-arkui-common-comp-horizontalalignparam-i.md)
 
@@ -102,7 +100,7 @@ left?: HorizontalAlignParam
 middle?: HorizontalAlignParam
 ```
 
-设置横向居中对齐方式的参数。<br>API version 23之前，入参类型为{ anchor: string, align: HorizontalAlign }
+设置横向居中对齐方式的参数。<br> API version 23之前，入参类型为{ anchor: string, align: [HorizontalAlign](../arkts-apis/arkts-arkui-horizontalalign-e.md) }。
 
 **类型：** [HorizontalAlignParam](arkts-arkui-common-comp-horizontalalignparam-i.md)
 
@@ -122,7 +120,7 @@ middle?: HorizontalAlignParam
 right?: HorizontalAlignParam
 ```
 
-设置右对齐参数。<br>API version 23之前，入参类型为{ anchor: string, align: HorizontalAlign}
+设置右对齐参数。<br> API version 23之前，入参类型为{ anchor: string, align: [HorizontalAlign](../arkts-apis/arkts-arkui-horizontalalign-e.md) }。
 
 **类型：** [HorizontalAlignParam](arkts-arkui-common-comp-horizontalalignparam-i.md)
 
@@ -142,7 +140,7 @@ right?: HorizontalAlignParam
 top?: VerticalAlignParam
 ```
 
-设置顶部对齐的参数。<br>API version 23之前，入参类型为{ anchor: string, align: VerticalAlign}
+设置顶部对齐的参数。<br> API version 23之前，入参类型为{ anchor: string, align: [VerticalAlign](../arkts-apis/arkts-arkui-verticalalign-e.md) }。
 
 **类型：** [VerticalAlignParam](arkts-arkui-common-comp-verticalalignparam-i.md)
 

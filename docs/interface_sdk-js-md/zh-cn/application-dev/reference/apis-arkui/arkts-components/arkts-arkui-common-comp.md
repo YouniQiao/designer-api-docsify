@@ -116,7 +116,7 @@ Common()
 | 名称 | 说明 |
 | --- | --- |
 | [AccessibilityHoverEvent](arkts-arkui-common-comp-accessibilityhoverevent-i.md) | 无障碍悬浮事件对象，用于获取触发无障碍悬浮事件时的详细信息，包括无障碍悬浮动作类型（type）、手指相对于组件/窗口/屏幕的坐标（x、y、windowX、windowY、displayX、displayY、globalDisplayX、globalDisplayY）等属性。 |
-| [AlignRuleOption](arkts-arkui-common-comp-alignruleoption-i.md) | 相对布局组件中子组件的对齐规则。 |
+| [AlignRuleOption](arkts-arkui-common-comp-alignruleoption-i.md) |  |
 | [AnimatableArithmetic](arkts-arkui-common-comp-animatablearithmetic-i.md) | 该接口定义非number数据类型的动画运算规则。对非number类型的数据（如数组、结构体、颜色等）做动画，需要实现AnimatableArithmetic\<T\>接口中加法、减法、乘法和判断相等函数，使得该数据能参与动画的插值运算和识别该数据是否发生改变。即定义它们为实现了AnimatableArithmetic\<T\>接口的类型。 |
 | [AnimateParam](arkts-arkui-common-comp-animateparam-i.md) | 动画效果相关参数。 |
 | [AreaChangeOptions](arkts-arkui-common-comp-areachangeoptions-i.md) | 区域变化相关的参数。 |
@@ -165,11 +165,12 @@ Common()
 | [FocusMovement](arkts-arkui-common-comp-focusmovement-i.md) | 设置对应的按键对应的走焦目的组件，缺省则遵循默认走焦规则。 |
 | [ForegroundBlurStyleOptions](arkts-arkui-common-comp-foregroundblurstyleoptions-i.md) | 继承自[BlurStyleOptions](arkts-arkui-common-comp-blurstyleoptions-i.md)，内容模糊样式选项。 |
 | [ForegroundEffectOptions](arkts-arkui-common-comp-foregroundeffectoptions-i.md) | 前景效果参数，用于配置组件前景的模糊半径，控制前景内容的模糊程度。 |
-| [GeometryInfo](arkts-arkui-common-comp-geometryinfo-i.md) | 父组件（自定义组件）布局信息。在onMeasureSize和onPlaceChildren方法中，可通过selfLayoutInfo参数获取GeometryInfo对象，其中包含父组件的边框宽度、外边距和内边距信息，开发者在计算子组件布局时需要考虑这些信息。 |
+| [GeometryInfo](arkts-arkui-common-comp-geometryinfo-i.md) | 父组件（自定义组件）布局信息，继承自SizeResult。在onMeasureSize和onPlaceChildren方法中，可通过selfLayoutInfo参数获取GeometryInfo对象，其中包含父组件的边框宽度、外边距和内边距信息，开发者在计算子组件布局时需要考虑这些信息。 |
 | [GeometryTransitionOptions](arkts-arkui-common-comp-geometrytransitionoptions-i.md) |  |
 | [GestureModifier](arkts-arkui-common-comp-gesturemodifier-i.md) | 开发者需要自定义class实现GestureModifier接口。 |
 | [HistoricalPoint](arkts-arkui-common-comp-historicalpoint-i.md) | 历史点信息。 |
-| [HorizontalAlignParam](arkts-arkui-common-comp-horizontalalignparam-i.md) | 定义相对容器的水平对齐规则。 |
+| [HorizontalAlignParam](arkts-arkui-common-comp-horizontalalignparam-i.md) | 定义在相对布局组件中子组件在水平方向上的对齐规则。 
+@since版本号高于内层元素版本号的情况，但这不影响接口的使用。 @interface HorizontalAlignParam |
 | [HoverEvent](arkts-arkui-common-comp-hoverevent-i.md) | 继承于[BaseEvent](arkts-arkui-common-comp-baseevent-i.md)。 |
 | [ICurve](arkts-arkui-common-comp-icurve-i.md) | 曲线对象。 |
 | [IMonitor](arkts-arkui-common-comp-imonitor-i.md) | 当监听的状态变量变化时，状态管理框架侧将回调开发者注册的函数，并传入变化信息。变化信息的类型为IMonitor。 |
@@ -191,7 +192,7 @@ Common()
 | [LocalizedHorizontalAlignParam](arkts-arkui-common-comp-localizedhorizontalalignparam-i.md) | 定义相对容器的水平对齐规则。 |
 | [LocalizedVerticalAlignParam](arkts-arkui-common-comp-localizedverticalalignparam-i.md) | 定义相对容器的纵向对齐规则。 |
 | [Measurable](arkts-arkui-common-comp-measurable-i.md) | 子组件测量信息。Measurable对象由ArkUI框架在onMeasureSize调用时创建并传入，用于测量阶段。与Layoutable（用于布局阶段）不同，Measurable主要用于测量子组件尺寸，开发者通过measure方法设置约束条件并获取测量结果。Measurable和Layoutable是同一子组件在不同布局阶段的两种表示形式。 |
-| [MeasureResult](arkts-arkui-common-comp-measureresult-i.md) | 测量后的组件布局信息。 |
+| [MeasureResult](arkts-arkui-common-comp-measureresult-i.md) | 测量后的组件布局信息。继承自SizeResult。 |
 | [MenuElement](arkts-arkui-common-comp-menuelement-i.md) | 菜单项的图标、文本和交互信息。 |
 | [MenuGridStyleOptions](arkts-arkui-common-comp-menugridstyleoptions-i.md) | 菜单栅格样式选项。 |
 | [MenuMaskType](arkts-arkui-common-comp-menumasktype-i.md) | 设置蒙层样式。 |
@@ -209,7 +210,7 @@ Common()
 | [PickerComponentTextStyle](arkts-arkui-common-comp-pickercomponenttextstyle-i.md) | 定义DatePickerComponent与UIPickerComponent共用的文本样式。 |
 | [PickerDialogButtonStyle](arkts-arkui-common-comp-pickerdialogbuttonstyle-i.md) | 提供选择器按钮样式的接口。 |
 | [PickerTextStyle](arkts-arkui-common-comp-pickertextstyle-i.md) | 选择器组件的文本样式，用于配置选择器中显示文本的外观属性。 |
-| [PixelRoundPolicy](arkts-arkui-common-comp-pixelroundpolicy-i.md) | 指定组件级像素取整的方向。 |
+| [PixelRoundPolicy](arkts-arkui-common-comp-pixelroundpolicy-i.md) | 当前组件边界的取整策略。 |
 | [PixelStretchEffectOptions](arkts-arkui-common-comp-pixelstretcheffectoptions-i.md) | 像素扩展属性集合，用于描述像素扩展的信息。 |
 | [PopupBorderLinearGradient](arkts-arkui-common-comp-popupborderlineargradient-i.md) | 弹出边框线性渐变色。 |
 | [PopupCommonOptions](arkts-arkui-common-comp-popupcommonoptions-i.md) | 配置弹出气泡的参数。使用[UIContext](../arkts-apis/arkts-arkui-arkui-uicontext-uicontext-c.md)中的[getPromptAction()](../arkts-apis/arkts-arkui-arkui-uicontext-uicontext-c.md#getpromptaction)方法获取到[PromptAction](../arkts-apis/arkts-arkui-arkui-uicontext-promptaction-c.md)对象，再通过该对象调用[openPopup](../arkts-apis/arkts-arkui-arkui-uicontext-promptaction-c.md#openpopup)和[updatePopup](../arkts-apis/arkts-arkui-arkui-uicontext-promptaction-c.md#updatepopup)时传入的options参数。 |
@@ -252,11 +253,12 @@ Common()
 | [UIGestureEvent](arkts-arkui-common-comp-uigestureevent-i.md) | 用于设置组件绑定的手势。 |
 | [UIScrollableCommonEvent](arkts-arkui-common-comp-uiscrollablecommonevent-i.md) | 用于设置滚动事件回调。 |
 | [VersionCondition](arkts-arkui-common-comp-versioncondition-i.md) | 定义VersionCondition接口。 |
-| [VerticalAlignParam](arkts-arkui-common-comp-verticalalignparam-i.md) | 定义相对容器的垂直对齐规则。 |
+| [VerticalAlignParam](arkts-arkui-common-comp-verticalalignparam-i.md) | 定义在相对布局组件中子组件在垂直方向上的对齐规则。 
+@since版本号高于内层元素版本号的情况，但这不影响接口的使用。 |
 | [VisibleAreaEventOptions](arkts-arkui-common-comp-visibleareaeventoptions-i.md) | 关于区域变化相关的参数。 |
-| [LayoutBorderInfo](arkts-arkui-common-comp-layoutborderinfo-i.md) | 子组件边框信息。 |
-| [LayoutChild](arkts-arkui-common-comp-layoutchild-i.md) | 布局和测量发生时，框架传递给子组件的信息。 |
-| [LayoutInfo](arkts-arkui-common-comp-layoutinfo-i.md) | 子组件布局位置信息。 |
+| [LayoutBorderInfo](arkts-arkui-common-comp-layoutborderinfo-i.md) | 子组件border信息。 |
+| [LayoutChild](arkts-arkui-common-comp-layoutchild-i.md) | 子组件布局信息。 |
+| [LayoutInfo](arkts-arkui-common-comp-layoutinfo-i.md) | 子组件layout信息。 |
 | [TransitionOptions](arkts-arkui-common-comp-transitionoptions-i.md) | TransitionOptions通过指定结构体内的参数来指定转场效果。 |
 
 <!--Del-->
@@ -382,7 +384,7 @@ Common()
 | [BlendMode](arkts-arkui-common-comp-blendmode-e.md) | 混合模式。 |
 | [BlurStyle](arkts-arkui-common-comp-blurstyle-e.md) | 模糊样式类型。 |
 | [BlurStyleActivePolicy](arkts-arkui-common-comp-blurstyleactivepolicy-e.md) | 定义背景模糊激活策略。 |
-| [ChainStyle](arkts-arkui-common-comp-chainstyle-e.md) | 定义链的风格，支持attributeModifier动态设置属性方法。 |
+| [ChainStyle](arkts-arkui-common-comp-chainstyle-e.md) | 定义链的风格，支持[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)动态设置属性方法。 |
 | [ContentClipMode](arkts-arkui-common-comp-contentclipmode-e.md) | 表示滚动容器的内容裁剪模式。 |
 | [DismissReason](arkts-arkui-common-comp-dismissreason-e.md) | 关闭原因类型。 |
 | [DragBehavior](arkts-arkui-common-comp-dragbehavior-e.md) | 当设置[DragResult](arkts-arkui-common-comp-dragresult-e.md)为DROP_ENABLED后，可设置DragBehavior为复制（COPY）或剪切（MOVE）。当DragBehavior为复制（COPY）时，拖拽对象的角标会显示加号；为剪切（MOVE）时，拖拽对象的角标不会显示加号。DragBehavior用来向开发者描述数据的处理方式是复制（COPY）还是剪切（MOVE），但无法最终决定对数据的实际处理方式。DragBehavior会通过onDragEnd带回给数据拖出方，发起拖拽的一方可通过DragBehavior来区分做出的是复制（COPY）还是剪切（MOVE）数据的不同行为。 |

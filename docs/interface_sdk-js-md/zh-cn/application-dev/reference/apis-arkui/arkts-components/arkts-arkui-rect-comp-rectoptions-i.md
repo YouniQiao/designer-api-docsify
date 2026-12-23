@@ -4,11 +4,11 @@
 declare interface RectOptions
 ```
 
-用于描述矩形绘制组件的绘制属性。
-
+用于描述矩形绘制组件的绘制属性。 
 > **说明：** 
 > 
-> 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
+> 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，
+> 会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
 
 **起始版本：** 18
 
@@ -22,13 +22,7 @@ declare interface RectOptions
 height?: Length
 ```
 
-高度，取值范围≥0。
-
-默认值：0
-
-默认单位：vp。
-
-异常值undefined、null、NaN和Infinity按照默认值处理。
+高度，取值范围≥0。<br>默认值：0<br>默认单位：vp。<br>异常值undefined、null、NaN和Infinity按照默认值处理。
 
 **类型：** [Length](../arkts-apis/arkts-arkui-length-t.md)
 
@@ -50,15 +44,7 @@ height?: Length
 radius?: Length | Array<any>
 ```
 
-圆角半径，支持分别设置四个角的圆角半径大小，取值范围≥0。
-
-该属性和radiusWidth/radiusHeight属性效果类似，在组合使用时优先于radiusWidth/radiusHeight生效。
-
-默认值：0
-
-默认单位：vp。
-
-异常值undefined、null、NaN和Infinity按照默认值处理。
+圆角半径，支持分别设置四个角的圆角半径大小，取值范围≥0。<br>该属性和radiusWidth/radiusHeight属性效果类似，在组合使用时优先于radiusWidth/radiusHeight生效。<br>默认值：0<br>默认单位：vp。<br>异常值undefined、null、NaN和Infinity按照默认值处理。
 
 **类型：** [Length](../arkts-apis/arkts-arkui-length-t.md) &#124; Array&lt;any&gt;
 
@@ -80,13 +66,7 @@ radius?: Length | Array<any>
 width?: Length
 ```
 
-宽度，取值范围≥0。
-
-默认值：0
-
-默认单位：vp。
-
-异常值undefined、null、NaN和Infinity按照默认值处理。
+宽度，取值范围≥0。<br>默认值：0<br>默认单位：vp。<br>异常值undefined、null、NaN和Infinity按照默认值处理。
 
 **类型：** [Length](../arkts-apis/arkts-arkui-length-t.md)
 

@@ -1067,7 +1067,7 @@ ImageEffect_FilterNames *OH_EffectFilter_LookupFilters(const char *key)
 
 | 参数项 | 描述 |
 | -- | -- |
-| const char \*key | 查询条件，可根据“Default”关键词查询所有的滤镜。 |
+| const char \*key | 查询条件。格式为类型:取值，类型目前支持Format，取值支持default、rgba_8888、nv21、nv12。 传入Format:default可查询所有滤镜，当key不合法时返回空的滤镜列表。 |
 
 **返回值：**
 

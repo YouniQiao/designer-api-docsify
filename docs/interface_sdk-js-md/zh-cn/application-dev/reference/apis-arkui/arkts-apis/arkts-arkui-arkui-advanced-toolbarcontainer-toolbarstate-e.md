@@ -4,7 +4,7 @@
 export enum ToolBarState
 ```
 
-定义工具栏状态。
+工具栏状态枚举。
 
 **起始版本：** 26.1.0
 
@@ -18,7 +18,7 @@ export enum ToolBarState
 FIXED = 0
 ```
 
-工具栏固定在当前位置。
+工具栏固定在当前位置，不响应拖拽和跟手，可通过setDock调整停靠位置。
 
 **起始版本：** 26.1.0
 

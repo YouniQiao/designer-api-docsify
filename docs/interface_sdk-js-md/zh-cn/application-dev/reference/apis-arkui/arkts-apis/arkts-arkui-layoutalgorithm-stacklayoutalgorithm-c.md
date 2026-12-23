@@ -8,7 +8,7 @@ export class StackLayoutAlgorithm implements LayoutAlgorithm
 
 > **说明：** 
 > 
-> StackLayoutAlgorithm类对象可以赋值给LayoutAlgorithm类型变量，作为[DynamicLayout](../arkts-components/arkts-arkui-dynamiclayout-comp-attribute.md)组件的
+> StackLayoutAlgorithm类对象可以作为[DynamicLayout](../arkts-components/arkts-arkui-dynamiclayout-comp-attribute.md)组件的
 > 入参指定布局算法。
 
 **继承/实现关系：** StackLayoutAlgorithm implements [LayoutAlgorithm](arkts-arkui-layoutalgorithm-i.md)
@@ -45,7 +45,7 @@ constructor(option?: StackLayoutAlgorithmOptions)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| option | [StackLayoutAlgorithmOptions](arkts-arkui-layoutalgorithm-stacklayoutalgorithmoptions-i.md) | 否 | 堆叠布局算法的构造入参，设置九宫格对齐格式。 |
+| option | [StackLayoutAlgorithmOptions](arkts-arkui-layoutalgorithm-stacklayoutalgorithmoptions-i.md) | 否 | 堆叠布局算法的构造入参，设置九宫格对齐格式。不传入时使用各属性的默认值。 |
 
 **示例**
 
@@ -62,8 +62,6 @@ public alignContent?: LocalizedAlignment
 默认值：LocalizedAlignment.CENTER
 
 非法值：按默认值处理。
-
-装饰器类型：@Trace
 
 **类型：** [LocalizedAlignment](arkts-arkui-localizedalignment-e.md)
 

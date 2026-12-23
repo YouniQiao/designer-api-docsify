@@ -20,7 +20,7 @@ GridContainer(value?: GridContainerOptions)
 
 > **说明：** 
 > 
-> 从API version 7开始支持，从API version 9开始废弃。
+> 从API version 7开始支持，从API version 9开始废弃。建议使用[GridCol](arkts-arkui-gridcol-comp.md)或[GridRow](arkts-arkui-gridrow-comp.md)替代。
 
 **起始版本：** 7
 
@@ -50,7 +50,7 @@ GridContainer(value?: GridContainerOptions)
 
 | 名称 | 说明 |
 | --- | --- |
-| [GridContainerOptions](arkts-arkui-gridcontainer-comp-gridcontaineroptions-i.md) | 栅格栅格布局容器配置参数对象，用于设置GridContainer组件的列数、设备宽度类型、列间距和两侧间距。 |
+| [GridContainerOptions](arkts-arkui-gridcontainer-comp-gridcontaineroptions-i.md) | 栅格布局容器配置参数对象，用于设置GridContainer组件的列数、设备宽度类型、列间距和两侧间距。 |
 
 ### 枚举
 

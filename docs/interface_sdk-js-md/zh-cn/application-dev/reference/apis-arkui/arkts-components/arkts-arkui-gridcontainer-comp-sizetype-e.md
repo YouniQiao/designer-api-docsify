@@ -8,7 +8,7 @@ declare enum SizeType
 
 > **说明：** 
 > 
-> 从API version 7开始支持，从API version 9开始废弃。
+> 从API version 7开始支持，从API version 9开始废弃。建议使用[GridColColumnOption](arkts-arkui-gridcol-comp-gridcolcolumnoption-i.md)或[GridRowColumnOption](arkts-arkui-gridrow-comp-gridrowcolumnoption-i.md)替代。
 
 **起始版本：** 7
 

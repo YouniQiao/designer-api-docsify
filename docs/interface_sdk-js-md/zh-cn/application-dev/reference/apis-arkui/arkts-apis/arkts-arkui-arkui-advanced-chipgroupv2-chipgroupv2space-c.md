@@ -78,7 +78,7 @@ public endSpace?: Length
 public itemSpace?: string | number
 ```
 
-ChipV2与ChipV2之间的间距（不支持百分比）。
+ChipV2与ChipV2之间的间距（不支持百分比）。增大间距会使相邻ChipV2之间更分散，整体布局更宽松；减小间距会使ChipV2更紧凑。
 
 取值范围：
 

@@ -4,7 +4,7 @@
 declare interface LayoutChild
 ```
 
-布局和测量发生时，框架传递给子组件的信息。
+子组件布局信息。
 
 **起始版本：** 9
 
@@ -22,7 +22,7 @@ declare interface LayoutChild
 layout(childLayoutInfo: LayoutInfo)
 ```
 
-在 onLayout 回调中调用此布局方法，将布局信息分配给子组件。
+调用此方法对子组件的位置信息进行限制。
 
 **起始版本：** 9
 
@@ -40,7 +40,7 @@ layout(childLayoutInfo: LayoutInfo)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| childLayoutInfo | [LayoutInfo](arkts-arkui-common-comp-layoutinfo-i.md) | 是 | 子组件的布局信息。 |
+| childLayoutInfo | [LayoutInfo](arkts-arkui-common-comp-layoutinfo-i.md) | 是 | 子组件layout信息，包含position（位置坐标）和constraint（约束尺寸）。其中position用于设置子组件的位置，constraint用于传递约束信息给子组件。 |
 
 ## measure
 
@@ -48,7 +48,7 @@ layout(childLayoutInfo: LayoutInfo)
 measure(childConstraint: ConstraintSizeOptions)
 ```
 
-在 onMeasure 回调中调用此 measure 方法以提供子组件的尺寸。
+调用此方法对子组件的尺寸范围进行限制。
 
 **起始版本：** 9
 
@@ -66,7 +66,7 @@ measure(childConstraint: ConstraintSizeOptions)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| childConstraint | [ConstraintSizeOptions](../arkts-apis/arkts-arkui-constraintsizeoptions-i.md) | 是 | 子组件的尺寸约束。 |
+| childConstraint | [ConstraintSizeOptions](../arkts-apis/arkts-arkui-constraintsizeoptions-i.md) | 是 | 子组件的尺寸范围的约束信息，包含minWidth、maxWidth、minHeight、maxHeight等约束条件。单位：vp。 |
 
 ## borderInfo
 
@@ -74,7 +74,7 @@ measure(childConstraint: ConstraintSizeOptions)
 borderInfo: LayoutBorderInfo
 ```
 
-子组件边框信息。
+子组件border信息。
 
 **类型：** [LayoutBorderInfo](arkts-arkui-common-comp-layoutborderinfo-i.md)
 

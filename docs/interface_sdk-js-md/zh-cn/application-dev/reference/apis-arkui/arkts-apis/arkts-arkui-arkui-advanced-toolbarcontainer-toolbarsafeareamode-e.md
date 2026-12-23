@@ -4,7 +4,7 @@
 export enum ToolBarSafeAreaMode
 ```
 
-定义工具栏的安全区内边距模式。
+业务内容避让策略枚举。效果请参考示例2。
 
 **起始版本：** 26.1.0
 
@@ -18,7 +18,7 @@ export enum ToolBarSafeAreaMode
 NONE = 0
 ```
 
-不应用安全区内边距。
+不进行避让，工具栏覆盖在业务内容上方。
 
 **起始版本：** 26.1.0
 
@@ -36,7 +36,7 @@ NONE = 0
 PADDING = 1
 ```
 
-应用等于安全区内边距。
+通过内边距使业务内容和背景均避开工具栏区域。
 
 **起始版本：** 26.1.0
 
@@ -54,7 +54,7 @@ PADDING = 1
 SAFEAREA_PADDING = 2
 ```
 
-同时应用安全区内边距和额外的内边距。
+通过安全区内边距使可交互内容避开工具栏区域，业务内容背景可通过对背景节点设置宽高LayoutPolicy.matchParent及ignoreLayoutSafeArea延伸至工具栏下方。
 
 **起始版本：** 26.1.0
 

@@ -4,7 +4,7 @@
 declare interface LayoutBorderInfo
 ```
 
-子组件边框信息。
+子组件border信息。
 
 **起始版本：** 9
 

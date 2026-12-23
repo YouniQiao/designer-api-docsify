@@ -18,13 +18,11 @@ interface GridLayoutAlgorithmOptions
 columnsGap?: LengthMetrics
 ```
 
-列与列之间的间距。
+列与列之间的间距。取值范围：非负数。
 
 默认值：LengthMetrics.vp(0)
 
 非法值：按默认值处理。
-
-装饰器类型：@Trace
 
 **类型：** [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md)
 
@@ -46,13 +44,11 @@ columnsGap?: LengthMetrics
 columnsTemplate?: string | ItemFillPolicy
 ```
 
-设置当前网格布局的列数。
+设置当前网格布局的列模板，定义列的宽度和数量。string类型需符合模板格式，例如'1fr'表示单列布局，'1fr 1fr 1fr'表示三列等宽布局，'1fr 2fr'表示两列且第二列宽度是第一列的两倍。使用ItemFillPolicy时可实现自适应列数。
 
 默认值：'1fr'
 
 非法值：按默认值处理。
-
-装饰器类型：@Trace
 
 **类型：** string &#124; [ItemFillPolicy](arkts-arkui-itemfillpolicy-i.md)
 
@@ -74,13 +70,11 @@ columnsTemplate?: string | ItemFillPolicy
 rowsGap?: LengthMetrics
 ```
 
-行与行之间的间距。
+行与行之间的间距。取值范围：非负数。
 
 默认值：LengthMetrics.vp(0)
 
 非法值：按默认值处理。
-
-装饰器类型：@Trace
 
 **类型：** [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md)
 

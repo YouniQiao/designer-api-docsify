@@ -10,9 +10,12 @@ OffscreenCanvas组件用于绘制自定义图形。
 
 > **说明：** 
 > 
-> OffscreenCanvas无法在ServiceExtensionAbility中使用，ServiceExtensionAbility中建议使用
-> [Drawing模块](../../apis-arkgraphics2d/arkts-apis/arkts-arkgraphics2d-graphics-drawing.md)
-> 进行离屏绘制。
+> OffscreenCanvas使用时依赖UI上下文，无法在没有加载UI上下文时使用（如ServiceExtensionAbility，
+> MDM企业设备管理服务等可能无UI页面的场景下使用需注意此约束），此类无UI上下文的场景建议使用绘制模块进行离屏绘制。
+> 
+> 从API version 11开始，OffscreenCanvas对象可通过postMessage传递到Worker线程进行并发绘制；已传递到Worker线程后，
+> 不允许再将该对象通过postMessage传递给其他线程，否则会抛出异常。
+> 并发绘制的完整线程约束及示例可参考OffscreenCanvas并发线程绘制小节。
 
 **起始版本：** 8
 
@@ -26,7 +29,7 @@ OffscreenCanvas组件用于绘制自定义图形。
 constructor(width: number, height: number)
 ```
 
-构造用于创建离屏画布对象的OffscreenCanvas。
+构造OffscreenCanvas对象。
 
 **起始版本：** 8
 
@@ -44,8 +47,8 @@ constructor(width: number, height: number)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| width | number | 是 | OffscreenCanvas组件的宽度。<br>异常值NaN和Infinity按无效值处理。<br>默认单位为vp。 |
-| height | number | 是 | OffscreenCanvas组件的高度。<br>异常值NaN和Infinity按无效值处理。<br>默认单位为vp。 |
+| width | number | 是 | OffscreenCanvas组件的宽度。<br>异常值NaN和Infinity按无效值处理，负数按0处理。<br>单位：vp。 |
+| height | number | 是 | OffscreenCanvas组件的高度。<br>异常值NaN和Infinity按无效值处理，负数按0处理。<br>单位：vp。 |
 
 ## constructor
 
@@ -53,7 +56,7 @@ constructor(width: number, height: number)
 constructor(width: number, height: number, unit: LengthMetricsUnit)
 ```
 
-构造用于创建离屏画布对象的OffscreenCanvas，支持配置OffscreenCanvas的单位模式。
+创建OffscreenCanvas对象，支持配置单位模式。
 
 **起始版本：** 12
 
@@ -71,9 +74,9 @@ constructor(width: number, height: number, unit: LengthMetricsUnit)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| width | number | 是 | OffscreenCanvas组件的宽度。<br>异常值NaN和Infinity按无效值处理。<br>默认单位为vp。 |
-| height | number | 是 | OffscreenCanvas组件的高度。<br>异常值NaN和Infinity按无效值处理。<br>默认单位为vp。 |
-| unit | [LengthMetricsUnit](../arkts-apis/arkts-arkui-graphics-lengthmetricsunit-e.md) | 是 | 用来配置OffscreenCanvas对象的单位模式，配置后无法动态更改，配置方法同[CanvasRenderingContext2D](arkts-arkui-canvas-comp-canvasrenderingcontext2d-c.md)。<br>异常值NaN和Infinity按默认值处理。<br>默认值：DEFAULT。 |
+| width | number | 是 | OffscreenCanvas组件的宽度。<br>异常值NaN和Infinity按无效值处理，负数按0处理。<br>单位由unit参数决定，默认单位：vp。 |
+| height | number | 是 | OffscreenCanvas组件的高度。<br>异常值NaN和Infinity按无效值处理，负数按0处理。<br>单位由unit参数决定，默认单位：vp。 |
+| unit | [LengthMetricsUnit](../arkts-apis/arkts-arkui-graphics-lengthmetricsunit-e.md) | 是 | 配置OffscreenCanvas对象的单位模式，配置后无法动态更改，配置方法同[CanvasRenderingContext2D](arkts-arkui-canvas-comp-canvasrenderingcontext2d-c.md)。可选值：DEFAULT（默认单位模式，使用vp作为单位，会根据屏幕密度自动适配）、PX（px像素单位，适合需要精确像素控制的场景，宽高值按物理像素计算）。<br>异常值NaN和Infinity按默认值处理。<br>默认值：DEFAULT。 |
 
 ## getContext
 
@@ -81,7 +84,12 @@ constructor(width: number, height: number, unit: LengthMetricsUnit)
 getContext(contextType: "2d", options?: RenderingContextSettings): OffscreenCanvasRenderingContext2D
 ```
 
-返回OffscreenCanvas组件的绘图上下文。
+返回OffscreenCanvas组件的绘图上下文。 
+> **说明：** 
+> 
+> - OffscreenCanvas对象使用getContext获取绘图上下文后，不允许通过postMessage传该对象给任何其他线程，否则会抛出异常。
+> 
+> - OffscreenCanvas对象已通过postMessage传递到Worker线程后，原线程（发送方）不允许再使用该对象的getContext方法，否则会抛出异常。
 
 **起始版本：** 10
 
@@ -97,8 +105,8 @@ getContext(contextType: "2d", options?: RenderingContextSettings): OffscreenCanv
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| contextType | "2d" | 是 | OffscreenCanvas组件绘图上下文的类型，当前仅支持"2d"类型。<br>"2d"：创建一个表示二维渲染上下文的OffscreenCanvasRenderingContext2D对象。<br>异常值undefined和null按无效值处理，当前接口返回undefined。 |
-| options | [RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md) | 否 | 用来配置OffscreenCanvasRenderingContext2D对象的参数，见[RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md)。<br>异常值undefined和null按RenderingContextSettings的默认值处理。<br>默认值：null。 |
+| contextType | "2d" | 是 | OffscreenCanvas组件绘图上下文的类型，当前仅支持"2d"类型。<br>"2d"：创建一个表示二维渲染上下文的OffscreenCanvasRenderingContext2D对象。<br>异常值undefined和null按无效值处理，接口返回undefined。 |
+| options | [RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md) | 否 | 用来配置OffscreenCanvasRenderingContext2D对象的参数，见RenderingContextSettings。当需要自定义渲染上下文配置（如开启抗锯齿）时传入此参数，不传入时使用默认配置（antialias默认为false）。<br>异常值undefined和null按RenderingContextSettings的默认值处理。<br>默认值：null |
 
 **返回值：**
 
@@ -112,7 +120,11 @@ getContext(contextType: "2d", options?: RenderingContextSettings): OffscreenCanv
 transferToImageBitmap(): ImageBitmap
 ```
 
-从OffscreenCanvas组件中最近渲染的图像创建一个ImageBitmap对象。
+从OffscreenCanvas组件当前内容创建一个ImageBitmap对象。 
+> **说明：** 
+> 
+> OffscreenCanvas对象已通过postMessage传递到Worker线程后，原线程（发送方）
+> 不允许再使用该对象的transferToImageBitmap方法，否则会抛出异常。
 
 **起始版本：** 8
 
@@ -138,7 +150,7 @@ transferToImageBitmap(): ImageBitmap
 height: number
 ```
 
-OffscreenCanvas组件的高度。<br>默认单位为vp。
+OffscreenCanvas组件的高度。<br>异常值NaN和Infinity按无效值处理，负数按0处理。<br>单位：vp。
 
 **类型：** number
 
@@ -160,7 +172,7 @@ OffscreenCanvas组件的高度。<br>默认单位为vp。
 width: number
 ```
 
-OffscreenCanvas组件的宽度。<br>默认单位为vp。
+OffscreenCanvas组件的宽度。<br>异常值NaN和Infinity按无效值处理，负数按0处理。<br>单位：vp。
 
 **类型：** number
 

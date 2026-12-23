@@ -51,4 +51,4 @@ function installExistedApp(bundleName: string, accountId: number): Promise<void>
 | [9201002](../errorcode-enterpriseDeviceManager.md#9201002-企业应用安装失败) | Failed to install the application. |
 | [9201023](../errorcode-enterpriseDeviceManager.md#9201023-企业设备管理禁止安装导致应用安装失败) | Failed to install the HAP because enterprise device management disallows the installation. |
 | [9201083](../errorcode-enterpriseDeviceManager.md#9201083-安装包分发类型校验失败) | Failed to verify the installation package distribution type. |
-| 9201085 | Failed to install the HAP duo to target account constraints. |
+| [9201085](../errorcode-enterpriseDeviceManager.md#9201085-目标账号约束导致安装应用失败) | Failed to install the HAP duo to target account constraints. |

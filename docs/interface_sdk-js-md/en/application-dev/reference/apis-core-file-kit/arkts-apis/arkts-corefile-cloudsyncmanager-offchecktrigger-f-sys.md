@@ -9,7 +9,7 @@ import { cloudSyncManager } from '@kit.CoreFileKit';
 ## offCheckTrigger
 
 ```TypeScript
-function offCheckTrigger(): void
+function offCheckTrigger(callback?: Callback<CheckTriggerInfo>): void
 ```
 
 取消订阅云盘校验完成事件。
@@ -20,11 +20,17 @@ function offCheckTrigger(): void
 
 **Model restriction:** This API can be used only in the stage model.
 
-<!--Device-cloudSyncManager-function offCheckTrigger(): void--><!--Device-cloudSyncManager-function offCheckTrigger(): void-End-->
+<!--Device-cloudSyncManager-function offCheckTrigger(callback?: Callback<CheckTriggerInfo>): void--><!--Device-cloudSyncManager-function offCheckTrigger(callback?: Callback<CheckTriggerInfo>): void-End-->
 
 **System capability:** SystemCapability.FileManagement.DistributedFileService.CloudSyncManager
 
 **System API:** This is a system API.
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[CheckTriggerInfo](arkts-corefile-cloudsyncmanager-checktriggerinfo-i-sys.md)&gt; | No | 回调函数。传入时取消订阅该回调；不传入时取消订阅所有已注册回调。 |
 
 **Error codes:**
 

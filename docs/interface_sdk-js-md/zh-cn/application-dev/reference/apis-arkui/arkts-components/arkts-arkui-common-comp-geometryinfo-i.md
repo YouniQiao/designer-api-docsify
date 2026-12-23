@@ -4,7 +4,7 @@
 declare interface GeometryInfo extends SizeResult
 ```
 
-父组件（自定义组件）布局信息。在onMeasureSize和onPlaceChildren方法中，可通过selfLayoutInfo参数获取GeometryInfo对象，其中包含父组件的边框宽度、外边距和内边距信息，开发者在计算子组件布局时需要考虑这些信息。
+父组件（自定义组件）布局信息，继承自SizeResult。在onMeasureSize和onPlaceChildren方法中，可通过selfLayoutInfo参数获取GeometryInfo对象，其中包含父组件的边框宽度、外边距和内边距信息，开发者在计算子组件布局时需要考虑这些信息。
 
 **继承/实现关系：** GeometryInfo extends [SizeResult](arkts-arkui-common-comp-sizeresult-i.md)
 
@@ -20,7 +20,7 @@ declare interface GeometryInfo extends SizeResult
 borderWidth: EdgeWidth
 ```
 
-父组件（自定义组件）边框宽度。单位为： vp。
+父组件边框宽度。单位：vp。
 
 **类型：** [EdgeWidth](../arkts-apis/arkts-arkui-edgewidth-t.md)
 
@@ -40,7 +40,7 @@ borderWidth: EdgeWidth
 margin: Margin
 ```
 
-父组件（自定义组件）margin信息。单位为： vp。
+父组件margin信息。单位：vp。
 
 **类型：** [Margin](../arkts-apis/arkts-arkui-margin-t.md)
 
@@ -60,7 +60,7 @@ margin: Margin
 padding: Padding
 ```
 
-父组件（自定义组件）padding信息。单位为： vp。
+父组件padding信息。单位：vp。
 
 **类型：** [Padding](../arkts-apis/arkts-arkui-padding-t.md)
 

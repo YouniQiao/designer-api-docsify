@@ -28,7 +28,7 @@ CanvasRenderingContext2D对象与Canvas组件绑定后，可在Canvas组件上�
 beginPath(): void
 ```
 
-创建一个绘制路径。
+创建一个新的绘制路径。
 
 **起始版本：** 8
 
@@ -134,7 +134,7 @@ createConicGradient(
   ): CanvasGradient
 ```
 
-创建一个锥形渐变。
+创建一个圆锥渐变色。
 
 **起始版本：** 10
 
@@ -150,15 +150,15 @@ createConicGradient(
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| startAngle | number | 是 | 渐变起始角度。角度测量从中心右侧水平方向开始，顺时针移动。<br>异常值undefined或null按0处理。NaN和Infinity按无效值处理。<br>单位：弧度 |
-| x | number | 是 | 锥形渐变圆心的x轴坐标。<br>异常值undefined或null按0处理。NaN和Infinity按无效值处理。<br>默认单位：vp |
-| y | number | 是 | 锥形渐变圆心的y轴坐标。<br>异常值undefined或null按0处理。NaN和Infinity按无效值处理。<br>默认单位：vp |
+| startAngle | number | 是 | 开始渐变的角度。角度测量从中心右侧水平开始，顺时针移动。<br>异常值undefined和null按0处理，NaN和Infinity按无效值处理。<br>单位：弧度 |
+| x | number | 是 | 圆锥渐变的中心x轴坐标。<br>异常值undefined和null按0处理，NaN和Infinity按无效值处理。<br>默认单位：vp |
+| y | number | 是 | 圆锥渐变的中心y轴坐标。<br>异常值undefined和null按0处理，NaN和Infinity按无效值处理。<br>默认单位：vp |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| [CanvasGradient](arkts-arkui-canvas-comp-canvasgradient-c.md) | 新的CanvasGradient对象，用于在画布上创建渐变。 |
+| [CanvasGradient](arkts-arkui-canvas-comp-canvasgradient-c.md) | 新的CanvasGradient对象，用于在offscreenCanvas上创建渐变效果。 |
 
 ## createImageData
 
@@ -166,7 +166,7 @@ createConicGradient(
 createImageData(sw: number, sh: number): ImageData
 ```
 
-创建一个指定大小的空白ImageData对象。此接口涉及耗时的内存拷贝，请避免频繁调用。
+根据指定的宽和高创建新的ImageData对象，请参考[ImageData](arkts-arkui-canvas-comp-imagedata-c.md)，该接口存在内存拷贝行为，高耗时，应避免频繁使用。createImageData示例同putImageData。
 
 **起始版本：** 8
 
@@ -184,8 +184,8 @@ createImageData(sw: number, sh: number): ImageData
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| sw | number | 是 | ImageData对象的宽度。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
-| sh | number | 是 | ImageData对象的高度。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
+| sw | number | 是 | ImageData的宽度。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
+| sh | number | 是 | ImageData的高度。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
 
 **返回值：**
 
@@ -199,7 +199,7 @@ createImageData(sw: number, sh: number): ImageData
 createImageData(imageData: ImageData): ImageData
 ```
 
-创建一个与已有ImageData对象具有相同宽高的ImageData对象。此接口涉及耗时的内存拷贝，请避免频繁调用。
+根据已创建的ImageData对象创建新的ImageData对象（不会复制图像数据），请参考[ImageData](arkts-arkui-canvas-comp-imagedata-c.md)，该接口存在内存拷贝行为，高耗时，应避免频繁使用。createImageData示例同putImageData。
 
 **起始版本：** 8
 
@@ -217,7 +217,7 @@ createImageData(imageData: ImageData): ImageData
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| imageData | [ImageData](arkts-arkui-canvas-comp-imagedata-c.md) | 是 | 已有的ImageData对象。<br>异常值undefined和null按宽高为0的ImageData处理。 |
+| imageData | [ImageData](arkts-arkui-canvas-comp-imagedata-c.md) | 是 | 被复制的ImageData对象。<br>异常值undefined和null按width和height为0的ImageData处理。 |
 
 **返回值：**
 
@@ -231,7 +231,7 @@ createImageData(imageData: ImageData): ImageData
 createLinearGradient(x0: number, y0: number, x1: number, y1: number): CanvasGradient
 ```
 
-创建一个线性渐变。
+创建一个线性渐变色。
 
 **起始版本：** 8
 
@@ -249,16 +249,16 @@ createLinearGradient(x0: number, y0: number, x1: number, y1: number): CanvasGrad
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| x0 | number | 是 | 起点的x轴坐标。<br>异常值undefined或null时接口返回undefined。NaN和Infinity按无效值处理。<br>默认单位：vp |
-| y0 | number | 是 | 起点的y轴坐标。<br>异常值undefined或null时接口返回undefined。NaN和Infinity按无效值处理。<br>默认单位：vp |
-| x1 | number | 是 | 终点的x轴坐标。<br>异常值undefined或null时接口返回undefined。NaN和Infinity按无效值处理。<br>默认单位：vp |
-| y1 | number | 是 | 终点的y轴坐标。<br>异常值undefined或null时接口返回undefined。NaN和Infinity按无效值处理。<br>默认单位：vp |
+| x0 | number | 是 | 起点的x轴坐标。<br>异常值undefined和null会导致此接口返回undefined，NaN和Infinity按无效值处理。<br>默认单位：vp |
+| y0 | number | 是 | 起点的y轴坐标。<br>异常值undefined和null会导致此接口返回undefined，NaN和Infinity按无效值处理。<br>默认单位：vp |
+| x1 | number | 是 | 终点的x轴坐标。<br>异常值undefined和null会导致此接口返回undefined，NaN和Infinity按无效值处理。<br>默认单位：vp |
+| y1 | number | 是 | 终点的y轴坐标。<br>异常值undefined和null会导致此接口返回undefined，NaN和Infinity按无效值处理。<br>默认单位：vp |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| [CanvasGradient](arkts-arkui-canvas-comp-canvasgradient-c.md) | 新的CanvasGradient对象，用于在画布上创建渐变。 |
+| [CanvasGradient](arkts-arkui-canvas-comp-canvasgradient-c.md) | 新的CanvasGradient对象，用于在offscreenCanvas上创建渐变效果。 |
 
 ## createPattern
 
@@ -266,7 +266,17 @@ createLinearGradient(x0: number, y0: number, x1: number, y1: number): CanvasGrad
 createPattern(image: ImageBitmap, repetition: string | null): CanvasPattern | null
 ```
 
-根据指定的源图像和重复模式创建一个用于图像填充的模式。
+通过指定图像和重复方式创建图片填充的模板。 
+> **说明：** 
+> 
+> 此示例的资源不在src
+> main
+> resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会
+> 对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption
+> resOptions
+> copyCodeResource
+> enable
+> 设置为true，详见resOptions中[copyCodeResource]{https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-profile#section754823013348}相关介绍。
 
 **起始版本：** 8
 
@@ -299,7 +309,7 @@ createPattern(image: ImageBitmap, repetition: string | null): CanvasPattern | nu
 createRadialGradient(x0: number, y0: number, r0: number, x1: number, y1: number, r1: number): CanvasGradient
 ```
 
-创建一个径向渐变。
+创建一个径向渐变色。
 
 **起始版本：** 8
 
@@ -317,18 +327,18 @@ createRadialGradient(x0: number, y0: number, r0: number, x1: number, y1: number,
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| x0 | number | 是 | 起始圆的圆心x轴坐标。<br>异常值undefined或null时接口返回undefined。NaN和Infinity按无效值处理。<br>默认单位：vp |
-| y0 | number | 是 | 起始圆的圆心y轴坐标。<br>异常值undefined或null时接口返回undefined。NaN和Infinity按无效值处理。<br>默认单位：vp |
-| r0 | number | 是 | 起始圆的半径，必须是非负有限数。<br>异常值undefined或null时接口返回undefined。NaN和Infinity按无效值处理。<br>默认单位：vp |
-| x1 | number | 是 | 终止圆的圆心x轴坐标。<br>异常值undefined或null时接口返回undefined。NaN和Infinity按无效值处理。<br>默认单位：vp |
-| y1 | number | 是 | 终止圆的圆心y轴坐标。<br>异常值undefined或null时接口返回undefined。NaN和Infinity按无效值处理。<br>默认单位：vp |
-| r1 | number | 是 | 终止圆的半径，必须是非负有限数。<br>异常值undefined或null时接口返回undefined。NaN和Infinity按无效值处理。<br>默认单位：vp |
+| x0 | number | 是 | 起始圆的x轴坐标。<br>异常值undefined和null会导致此接口返回undefined，NaN和Infinity按无效值处理。<br>默认单位：vp |
+| y0 | number | 是 | 起始圆的y轴坐标。<br>异常值undefined和null会导致此接口返回undefined，NaN和Infinity按无效值处理。<br>默认单位：vp |
+| r0 | number | 是 | 起始圆的半径。必须是非负且有限的。<br>异常值undefined和null会导致此接口返回undefined，NaN和Infinity按无效值处理。<br>默认单位：vp |
+| x1 | number | 是 | 终点圆的x轴坐标。<br>异常值undefined和null会导致此接口返回undefined，NaN和Infinity按无效值处理。<br>默认单位：vp |
+| y1 | number | 是 | 终点圆的y轴坐标。<br>异常值undefined和null会导致此接口返回undefined，NaN和Infinity按无效值处理。<br>默认单位：vp |
+| r1 | number | 是 | 终点圆的半径。必须为非负且有限的。<br>异常值undefined和null会导致此接口返回undefined，NaN和Infinity按无效值处理。<br>默认单位：vp |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| [CanvasGradient](arkts-arkui-canvas-comp-canvasgradient-c.md) | 新的CanvasGradient对象，用于在画布上创建渐变。 |
+| [CanvasGradient](arkts-arkui-canvas-comp-canvasgradient-c.md) | 新的CanvasGradient对象，用于在offscreenCanvas上创建渐变效果。 |
 
 ## drawImage
 
@@ -336,7 +346,18 @@ createRadialGradient(x0: number, y0: number, r0: number, x1: number, y1: number,
 drawImage(image: ImageBitmap | PixelMap, dx: number, dy: number): void
 ```
 
-在画布上绘制图像。
+进行图像绘制。
+
+> **说明：** 
+> 
+> 此示例的资源不在src
+> main
+> resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，
+> 默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption
+> 
+> resOptions
+> copyCodeResource
+> enable设置为true，详见resOptions中[copyCodeResource]{https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-profile#section754823013348}相关介绍。
 
 **起始版本：** 8
 
@@ -364,7 +385,18 @@ drawImage(image: ImageBitmap | PixelMap, dx: number, dy: number): void
 drawImage(image: ImageBitmap | PixelMap, dx: number, dy: number, dw: number, dh: number): void
 ```
 
-将图像拉伸或压缩到指定尺寸后绘制。
+将图像拉伸或压缩绘制。
+
+> **说明：** 
+> 
+> 此示例的资源不在src
+> main
+> resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，
+> 默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption
+> 
+> resOptions
+> copyCodeResource
+> enable设置为true，详见resOptions中[copyCodeResource]{https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-profile#section754823013348}相关介绍。
 
 **起始版本：** 8
 
@@ -385,8 +417,8 @@ drawImage(image: ImageBitmap | PixelMap, dx: number, dy: number, dw: number, dh:
 | image | [ImageBitmap](arkts-arkui-canvas-comp-imagebitmap-c.md) &#124; [PixelMap](arkts-arkui-common-comp-pixelmap-t.md) | 是 | 图片资源，请参考ImageBitmap或PixelMap。<br>异常值undefined或null按无效值处理，不进行绘制。 |
 | dx | number | 是 | 绘制区域左上角在x轴的位置。<br>异常值undefined或null按0处理，NaN和Infinity按无效值处理，不进行绘制。<br>默认单位：vp |
 | dy | number | 是 | 绘制区域左上角在y轴的位置。<br>异常值undefined或null按0处理，NaN和Infinity按无效值处理，不进行绘制。<br>默认单位：vp |
-| dw | number | 是 | 绘制区域的宽度。当绘制区域的宽度和裁剪图像的宽度不一致时，将图像宽度拉伸或压缩为绘制区域的宽度。<br>负数、异常值undefined或null按0处理，NaN和Infinity按无效值处理，不进行绘制。<br>默认单位：vp |
-| dh | number | 是 | 绘制区域的高度。当绘制区域的高度和裁剪图像的高度不一致时，将图像高度拉伸或压缩为绘制区域的高度。<br>负数、异常值undefined或null按0处理，NaN和Infinity按无效值处理，不进行绘制。<br>默认单位：vp |
+| dw | number | 是 | 绘制区域的宽度。<br>负数、异常值undefined或null按0处理，NaN和Infinity按无效值处理，不进行绘制。<br>默认单位：vp |
+| dh | number | 是 | 绘制区域的高度。<br>负数、异常值undefined或null按0处理，NaN和Infinity按无效值处理，不进行绘制。<br>默认单位：vp |
 
 ## drawImage
 
@@ -404,7 +436,18 @@ drawImage(
   ): void
 ```
 
-将图像裁剪后拉伸或压缩到指定尺寸后绘制。
+将图像裁切后拉伸或压缩绘制。
+
+> **说明：** 
+> 
+> 此示例的资源不在src
+> main
+> resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，
+> 默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption
+> 
+> resOptions
+> copyCodeResource
+> enable设置为true，详见resOptions中[copyCodeResource]{https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-profile#section754823013348}相关介绍。
 
 **起始版本：** 8
 
@@ -423,14 +466,14 @@ drawImage(
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | image | [ImageBitmap](arkts-arkui-canvas-comp-imagebitmap-c.md) &#124; [PixelMap](arkts-arkui-common-comp-pixelmap-t.md) | 是 | 图片资源，请参考ImageBitmap或PixelMap。<br>异常值undefined或null按无效值处理，不进行绘制。 |
-| sx | number | 是 | 裁剪源图像时矩形左上角的x轴坐标。<br>异常值undefined或null按0处理，NaN和Infinity按无效值处理，不进行绘制。<br>默认单位：vp |
-| sy | number | 是 | 裁剪源图像时矩形左上角的y轴坐标。<br>异常值undefined或null按0处理，NaN和Infinity按无效值处理，不进行绘制。<br>默认单位：vp |
-| sw | number | 是 | 裁剪源图像的目标宽度。<br>负数、异常值undefined或null按0处理，NaN和Infinity按无效值处理，不进行绘制。<br>默认单位：vp |
-| sh | number | 是 | 裁剪源图像的目标高度。<br>负数、异常值undefined或null按0处理，NaN和Infinity按无效值处理，不进行绘制。<br>默认单位：vp |
+| sx | number | 是 | 裁切源图像时距离源图像左上角的x坐标值。<br>异常值undefined或null按0处理，NaN和Infinity按无效值处理，不进行绘制。<br> image类型为ImageBitmap时，默认单位：vp<br> image类型为PixelMap时，API版本18前，默认单位：px；API版本18及以后，默认单位：vp |
+| sy | number | 是 | 裁切源图像时距离源图像左上角的y坐标值。<br>异常值undefined或null按0处理，NaN和Infinity按无效值处理，不进行绘制。<br> image类型为ImageBitmap时，默认单位：vp<br> image类型为PixelMap时，API版本18前，默认单位：px；API版本18及以后，默认单位：vp |
+| sw | number | 是 | 裁切源图像时需要裁切的宽度。<br>负数、异常值undefined或null按0处理，NaN和Infinity按无效值处理，不进行绘制。<br> image类型为ImageBitmap时，默认单位：vp<br> image类型为PixelMap时，API版本18前，默认单位：px；API版本18及以后，默认单位：vp |
+| sh | number | 是 | 裁切源图像时需要裁切的高度。<br>负数、异常值undefined或null按0处理，NaN和Infinity按无效值处理，不进行绘制。<br> image类型为ImageBitmap时，默认单位：vp<br> image类型为PixelMap时，API版本18前，默认单位：px；API版本18及以后，默认单位：vp |
 | dx | number | 是 | 绘制区域左上角在x轴的位置。<br>异常值undefined或null按0处理，NaN和Infinity按无效值处理，不进行绘制。<br>默认单位：vp |
 | dy | number | 是 | 绘制区域左上角在y轴的位置。<br>异常值undefined或null按0处理，NaN和Infinity按无效值处理，不进行绘制。<br>默认单位：vp |
-| dw | number | 是 | 绘制区域的宽度。当绘制区域的宽度和裁剪图像的宽度不一致时，将图像宽度拉伸或压缩为绘制区域的宽度。<br>负数、异常值undefined或null按0处理，NaN和Infinity按无效值处理，不进行绘制。<br>默认单位：vp |
-| dh | number | 是 | 绘制区域的高度。当绘制区域的高度和裁剪图像的高度不一致时，将图像高度拉伸或压缩为绘制区域的高度。<br>负数、异常值undefined或null按0处理，NaN和Infinity按无效值处理，不进行绘制。<br>默认单位：vp |
+| dw | number | 是 | 绘制区域的宽度。<br>负数、异常值undefined或null按0处理，NaN和Infinity按无效值处理，不进行绘制。<br>默认单位：vp |
+| dh | number | 是 | 绘制区域的高度。<br>负数、异常值undefined或null按0处理，NaN和Infinity按无效值处理，不进行绘制。<br>默认单位：vp |
 
 ## fill
 
@@ -438,7 +481,7 @@ drawImage(
 fill(fillRule?: CanvasFillRule): void
 ```
 
-填充当前路径。
+对当前路径进行填充。
 
 **起始版本：** 8
 
@@ -464,7 +507,7 @@ fill(fillRule?: CanvasFillRule): void
 fill(path: Path2D, fillRule?: CanvasFillRule): void
 ```
 
-填充指定路径。
+对指定路径进行填充。
 
 **起始版本：** 8
 
@@ -541,7 +584,7 @@ fillText(text: string, x: number, y: number, maxWidth?: number): void
 | text | string | 是 | 需要绘制的文本内容。<br>异常值undefined或null按无效值处理，不进行绘制。 |
 | x | number | 是 | 文本绘制起点的x轴坐标。<br>异常值undefined、null、NaN或Infinity按无效值处理，不进行绘制。<br>默认单位：vp |
 | y | number | 是 | 文本绘制起点的y轴坐标。<br>异常值undefined、null、NaN或Infinity按无效值处理，不进行绘制。<br>默认单位：vp |
-| maxWidth | number | 否 | 指定文本允许的最大宽度。<br>异常值null按无效值处理，不进行绘制，undefined、NaN或Infinity按默认值处理。<br>默认值：不限制宽度。<br>默认单位：vp |
+| maxWidth | number | 否 | 指定文本允许的最大宽度。<br>异常值null按无效值处理，不进行绘制，undefined、NaN或Infinity按默认值处理。<br>默认单位：vp<br>默认值：不限制宽度。 |
 
 ## getImageData
 
@@ -549,7 +592,18 @@ fillText(text: string, x: number, y: number, maxWidth?: number): void
 getImageData(sx: number, sy: number, sw: number, sh: number): ImageData
 ```
 
-获取画布上指定区域内的像素数据创建一个ImageData对象。此接口涉及耗时的内存拷贝，请避免频繁调用。
+以当前Canvas指定区域内的像素创建[ImageData](arkts-arkui-canvas-comp-imagedata-c.md)对象，该接口存在内存拷贝行为，高耗时，应避免频繁使用。
+
+> **说明：** 
+> 
+> 此示例的资源不在src
+> main
+> resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，
+> 默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption
+> 
+> resOptions
+> copyCodeResource
+> enable设置为true，详见resOptions中copyCodeResource相关介绍。
 
 **起始版本：** 8
 
@@ -567,10 +621,10 @@ getImageData(sx: number, sy: number, sw: number, sh: number): ImageData
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| sx | number | 是 | 输出区域左上角的x轴坐标。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
-| sy | number | 是 | 输出区域左上角的y轴坐标。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
-| sw | number | 是 | 输出区域的宽度。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
-| sh | number | 是 | 输出区域的高度。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
+| sx | number | 是 | 需要输出的区域的左上角x坐标。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
+| sy | number | 是 | 需要输出的区域的左上角y坐标。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
+| sw | number | 是 | 需要输出的区域的宽度。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
+| sh | number | 是 | 需要输出的区域的高度。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
 
 **返回值：**
 
@@ -584,7 +638,7 @@ getImageData(sx: number, sy: number, sw: number, sh: number): ImageData
 getLineDash(): number[]
 ```
 
-获取虚线样式。
+获得当前画布的虚线样式。
 
 **起始版本：** 8
 
@@ -602,7 +656,7 @@ getLineDash(): number[]
 
 | 类型 | 说明 |
 | --- | --- |
-| number[] | 虚线样式数组，包含交替绘制线和间距的距离。 |
+| number[] | 返回数组，该数组用来描述线段如何交替和间距长度。<br>异常值undefined或null按无效值处理。<br>默认单位：vp |
 
 ## getPixelMap
 
@@ -610,7 +664,17 @@ getLineDash(): number[]
 getPixelMap(sx: number, sy: number, sw: number, sh: number): PixelMap
 ```
 
-获取画布上指定区域内的像素数据创建一个PixelMap对象。此接口涉及耗时的内存拷贝，请避免频繁调用。
+以当前Canvas指定区域内的像素创建[PixelMap](../../apis-image-kit/arkts-apis/arkts-image-image-pixelmap-i.md)对象，该接口存在内存拷贝行为，高耗时，应避免频繁使用。
+
+> **说明：** 
+> 
+> - DevEco Studio的预览器不支持显示使用setPixelMap绘制的内容。
+> 
+> - 此示例的资源不在src main resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption
+> 
+> resOptions
+> copyCodeResource
+> enable设置为true，详见resOptions中[copyCodeResource]{https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-profile#section754823013348}相关介绍。
 
 **起始版本：** 8
 
@@ -626,16 +690,16 @@ getPixelMap(sx: number, sy: number, sw: number, sh: number): PixelMap
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| sx | number | 是 | 输出区域左上角的x轴坐标。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
-| sy | number | 是 | 输出区域左上角的y轴坐标。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
-| sw | number | 是 | 输出区域的宽度。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
-| sh | number | 是 | 输出区域的高度。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
+| sx | number | 是 | 需要输出的区域的左上角x坐标。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
+| sy | number | 是 | 需要输出的区域的左上角y坐标。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
+| sw | number | 是 | 需要输出的区域的宽度。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
+| sh | number | 是 | 需要输出的区域的高度。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| [PixelMap](arkts-arkui-common-comp-pixelmap-t.md) | PixelMap对象。 |
+| [PixelMap](arkts-arkui-common-comp-pixelmap-t.md) | 新的PixelMap对象。 |
 
 ## getTransform
 
@@ -643,7 +707,7 @@ getPixelMap(sx: number, sy: number, sw: number, sh: number): PixelMap
 getTransform(): Matrix2D
 ```
 
-获取当前应用到上下文的变换矩阵。
+获取当前被应用到上下文的变换矩阵。
 
 **起始版本：** 8
 
@@ -661,7 +725,7 @@ getTransform(): Matrix2D
 
 | 类型 | 说明 |
 | --- | --- |
-| [Matrix2D](../arkts-apis/arkts-arkui-matrix2d-c.md) | 当前被应用到上下文的转换矩阵。 |
+| [Matrix2D](../arkts-apis/arkts-arkui-matrix2d-c.md) | 当前被应用到上下文的变换矩阵。 |
 
 ## measureText
 
@@ -669,7 +733,7 @@ getTransform(): Matrix2D
 measureText(text: string): TextMetrics
 ```
 
-该方法返回一个文本测算的对象，通过该对象可以获取指定文本的宽度值。不同设备上获取的宽度值可能不同。
+该方法返回一个文本测算的对象，通过该对象可以获取指定文本的宽度值。
 
 **起始版本：** 8
 
@@ -687,13 +751,13 @@ measureText(text: string): TextMetrics
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| text | string | 是 | 需要进行测量的文本。<br>传入异常值undefined或null时按"undefined"或"null"计算。 |
+| text | string | 是 | 需要进行测量的文本。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| [TextMetrics](arkts-arkui-canvas-comp-textmetrics-i.md) | 文本的尺寸信息。 |
+| [TextMetrics](arkts-arkui-canvas-comp-textmetrics-i.md) | 文本的尺寸信息。<br>传入异常值undefined或null时按"undefined"或"null"计算。 |
 
 ## putImageData
 
@@ -701,7 +765,7 @@ measureText(text: string): TextMetrics
 putImageData(imageData: ImageData, dx: number | string, dy: number | string): void
 ```
 
-将一个ImageData对象放到画布上的矩形区域。
+使用[ImageData](arkts-arkui-canvas-comp-imagedata-c.md)数据填充新的矩形区域。
 
 **起始版本：** 8
 
@@ -719,9 +783,9 @@ putImageData(imageData: ImageData, dx: number | string, dy: number | string): vo
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| imageData | [ImageData](arkts-arkui-canvas-comp-imagedata-c.md) | 是 | 含有像素数据的ImageData对象，用于放到画布上。<br>异常值undefined和null按无效值处理，不进行绘制。 |
-| dx | number &#124; string | 是 | 画布上矩形区域的x轴偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
-| dy | number &#124; string | 是 | 画布上矩形区域的y轴偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
+| imageData | [ImageData](arkts-arkui-canvas-comp-imagedata-c.md) | 是 | 包含像素值的ImageData对象。<br>异常值undefined或null按无效值处理，不进行绘制。 |
+| dx | number &#124; string | 是 | 填充区域在x轴方向的偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
+| dy | number &#124; string | 是 | 填充区域在y轴方向的偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
 
 ## putImageData
 
@@ -737,7 +801,7 @@ putImageData(
   ): void
 ```
 
-将裁剪后的ImageData数据填充到新的矩形区域。
+使用[ImageData](arkts-arkui-canvas-comp-imagedata-c.md)数据裁切后填充至新的矩形区域。
 
 **起始版本：** 8
 
@@ -755,13 +819,13 @@ putImageData(
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| imageData | [ImageData](arkts-arkui-canvas-comp-imagedata-c.md) | 是 | 含有像素数据的ImageData对象，用于放到画布上。<br>异常值undefined和null按无效值处理，不进行绘制。 |
-| dx | number &#124; string | 是 | 画布上矩形区域的x轴偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
-| dy | number &#124; string | 是 | 画布上矩形区域的y轴偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
-| dirtyX | number &#124; string | 是 | 源图像矩形区域左上角相对于源图像左上角的x轴偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
-| dirtyY | number &#124; string | 是 | 源图像矩形区域左上角相对于源图像左上角的y轴偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
-| dirtyWidth | number &#124; string | 是 | 源图像裁剪矩形的宽度。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
-| dirtyHeight | number &#124; string | 是 | 源图像裁剪矩形的高度。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
+| imageData | [ImageData](arkts-arkui-canvas-comp-imagedata-c.md) | 是 | 包含像素值的ImageData对象。<br>异常值undefined或null按无效值处理，不进行绘制。 |
+| dx | number &#124; string | 是 | 填充区域在x轴方向的偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
+| dy | number &#124; string | 是 | 填充区域在y轴方向的偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
+| dirtyX | number &#124; string | 是 | 源图像数据矩形裁切范围左上角距离源图像左上角的x轴偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
+| dirtyY | number &#124; string | 是 | 源图像数据矩形裁切范围左上角距离源图像左上角的y轴偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
+| dirtyWidth | number &#124; string | 是 | 源图像数据矩形裁切范围的宽度。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
+| dirtyHeight | number &#124; string | 是 | 源图像数据矩形裁切范围的高度。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
 
 ## reset
 
@@ -769,7 +833,7 @@ putImageData(
 reset(): void
 ```
 
-将CanvasRenderingContext2D对象重置为默认状态，并清除背景缓冲区、绘制状态堆栈、已定义路径和样式。
+将OffscreenCanvasRenderingContext2D重置为其默认状态，清除后台缓冲区、绘制状态栈、绘制路径和样式。
 
 **起始版本：** 12
 
@@ -787,7 +851,7 @@ reset(): void
 resetTransform(): void
 ```
 
-重置当前变换矩阵为单位矩阵。
+使用单位矩阵重新设置当前矩阵。
 
 **起始版本：** 8
 
@@ -807,7 +871,13 @@ resetTransform(): void
 restore(): void
 ```
 
-恢复之前保存的绘制上下文。
+对保存的绘图上下文进行恢复。 
+> **说明：** 
+> 
+> 当restore()次数未超出save()次数时，从栈中弹出存储的绘制状态并恢复CanvasRenderingContext2D对象的属性、
+> 剪切路径和变换矩阵的值。</br>
+> 当restore()次数超出save()次数时，此方法不做任何改变。</br>
+> 当没有保存状态时，此方法不做任何改变。
 
 **起始版本：** 8
 
@@ -827,7 +897,7 @@ restore(): void
 restoreLayer(): void
 ```
 
-将图像变换和裁剪状态恢复到saveLayer之前的状态，然后将图层绘制到画布上。
+恢复图像变换和剪切状态至saveLayer前的状态，并将图层绘制在Canvas上。restoreLayer示例同saveLayer。
 
 **起始版本：** 12
 
@@ -845,7 +915,7 @@ restoreLayer(): void
 rotate(angle: number): void
 ```
 
-围绕坐标轴顺时针旋转画布。
+针对当前坐标轴进行顺时针旋转。
 
 **起始版本：** 8
 
@@ -863,7 +933,7 @@ rotate(angle: number): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| angle | number | 是 | 设置顺时针旋转的弧度值，可以通过 degree * Math.PI / 180 将角度转换为弧度值。<br> API version 18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API version 18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。<br>单位：弧度 |
+| angle | number | 是 | 设置顺时针旋转的弧度值，可以通过 degree * Math.PI / 180 将角度转换为弧度值。<br> API版本18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API版本18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。<br>单位：弧度 |
 
 ## save
 
@@ -871,7 +941,7 @@ rotate(angle: number): void
 save(): void
 ```
 
-保存所有画布状态到栈中。
+对当前的绘图上下文进行保存。
 
 **起始版本：** 8
 
@@ -891,7 +961,7 @@ save(): void
 saveLayer(): void
 ```
 
-保存当前图层。
+创建一个图层。
 
 **起始版本：** 12
 
@@ -909,7 +979,7 @@ saveLayer(): void
 scale(x: number, y: number): void
 ```
 
-根据给定的缩放因子缩放画布。
+设置Canvas画布的缩放变换属性，后续的绘制操作将按照缩放比例进行缩放。
 
 **起始版本：** 8
 
@@ -927,8 +997,8 @@ scale(x: number, y: number): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| x | number | 是 | 设置水平方向的缩放值。<br>API version 18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；不支持设置0和负数，设置0、负数、null或undefined时，当前接口不生效。API version 18及以后，设置NaN、Infinity、0、负数、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。 |
-| y | number | 是 | 设置垂直方向的缩放值，不支持设置负数。<br>API version 18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；不支持设置0和负数，设置0、负数、null或undefined时，当前接口不生效。API version 18及以后，设置NaN、Infinity、0、负数、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。 |
+| x | number | 是 | 设置水平方向的缩放值。<br> API版本18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API版本18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。 |
+| y | number | 是 | 设置垂直方向的缩放值。<br> API版本18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API版本18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。 |
 
 ## setLineDash
 
@@ -936,7 +1006,7 @@ scale(x: number, y: number): void
 setLineDash(segments: number[]): void
 ```
 
-设置虚线样式。
+设置画布的虚线样式。
 
 **起始版本：** 8
 
@@ -954,7 +1024,7 @@ setLineDash(segments: number[]): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| segments | number[] | 是 | 一个数字数组，指定交替绘制线和间距的距离。<br>异常值undefined和null按无效值处理。<br>默认单位：vp |
+| segments | number[] | 是 | 描述线段如何交替和线段间距长度的数组。<br>异常值undefined或null按无效值处理。<br>默认单位：vp |
 
 ## setPixelMap
 
@@ -962,7 +1032,7 @@ setLineDash(segments: number[]): void
 setPixelMap(value?: PixelMap): void
 ```
 
-在画布上绘制输入的PixelMap对象。
+将当前传入[PixelMap](../../apis-image-kit/arkts-apis/arkts-image-image-pixelmap-i.md)对象绘制在画布上。setPixelMap示例同getPixelMap。
 
 **起始版本：** 8
 
@@ -978,7 +1048,7 @@ setPixelMap(value?: PixelMap): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [PixelMap](arkts-arkui-common-comp-pixelmap-t.md) | 否 | 含有像素值的PixelMap对象。<br>异常值undefined和null按无效值处理，不进行绘制。<br>默认值：null |
+| value | [PixelMap](arkts-arkui-common-comp-pixelmap-t.md) | 否 | 包含像素值的PixelMap对象。<br>异常值undefined和null按无效值处理，不进行绘制。<br>默认值：null |
 
 ## setTransform
 
@@ -986,17 +1056,15 @@ setPixelMap(value?: PixelMap): void
 setTransform(a: number, b: number, c: number, d: number, e: number, f: number): void
 ```
 
-setTransform方法使用的参数和transform()方法相同，但setTransform()方法会重置现有的变换矩阵并创建新的变换矩阵。
-
 > **说明：** 
 > 
 > 图形中各个点变换后的坐标可通过下方坐标计算公式计算。
 > 
 > 变换后的坐标计算方式（x和y为变换前坐标，x'和y'为变换后坐标）：
 > 
-> - x' = a * x + c * y + e
+> - x' = a \* x + c \* y + e
 > 
-> - y' = b * x + d * y + f
+> - y' = b \* x + d \* y + f
 
 **起始版本：** 8
 
@@ -1014,12 +1082,12 @@ setTransform方法使用的参数和transform()方法相同，但setTransform()�
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| a | number | 是 | scaleX：指定水平缩放值，支持设置负数。<br>API version 18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API version 18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。 |
-| b | number | 是 | skewY：指定垂直倾斜值，支持设置负数。<br>API version 18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API version 18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。 |
-| c | number | 是 | skewX：指定水平倾斜值，支持设置负数。<br>API version 18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API version 18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。 |
-| d | number | 是 | scaleY：指定垂直缩放值，支持设置负数。<br>API version 18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API version 18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。 |
-| e | number | 是 | translateX：指定水平移动值，支持设置负数。<br>API version 18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API version 18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。<br>默认单位：vp |
-| f | number | 是 | translateY：指定垂直移动值，支持设置负数。<br>API version 18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API version 18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。<br>默认单位：vp |
+| a | number | 是 | scaleX：指定水平缩放值，支持设置负数。<br> API版本18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API版本18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。 |
+| b | number | 是 | skewY：指定垂直倾斜值，支持设置负数。<br> API版本18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API版本18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。 |
+| c | number | 是 | skewX：指定水平倾斜值，支持设置负数。<br> API版本18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API版本18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。 |
+| d | number | 是 | scaleY：指定垂直缩放值，支持设置负数。<br> API版本18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API版本18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。 |
+| e | number | 是 | translateX：指定水平移动值，支持设置负数。<br> API版本18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API版本18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。<br>默认单位：vp |
+| f | number | 是 | translateY：指定垂直移动值，支持设置负数。<br> API版本18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API版本18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。<br>默认单位：vp |
 
 ## setTransform
 
@@ -1053,7 +1121,7 @@ setTransform(transform?: Matrix2D): void
 stroke(): void
 ```
 
-描边当前路径。
+根据当前的路径，进行边框绘制操作。
 
 **起始版本：** 8
 
@@ -1073,7 +1141,7 @@ stroke(): void
 stroke(path: Path2D): void
 ```
 
-描边指定路径。
+根据指定的路径，进行边框绘制操作。
 
 **起始版本：** 8
 
@@ -1157,7 +1225,7 @@ strokeText(text: string, x: number, y: number, maxWidth?: number): void
 transferFromImageBitmap(bitmap: ImageBitmap): void
 ```
 
-显示指定的ImageBitmap对象。
+显示给定的ImageBitmap对象。
 
 **起始版本：** 8
 
@@ -1175,7 +1243,7 @@ transferFromImageBitmap(bitmap: ImageBitmap): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| bitmap | [ImageBitmap](arkts-arkui-canvas-comp-imagebitmap-c.md) | 是 | 需要显示的ImageBitmap对象。 |
+| bitmap | [ImageBitmap](arkts-arkui-canvas-comp-imagebitmap-c.md) | 是 | 待显示的ImageBitmap对象。 |
 
 ## transform
 
@@ -1183,17 +1251,16 @@ transferFromImageBitmap(bitmap: ImageBitmap): void
 transform(a: number, b: number, c: number, d: number, e: number, f: number): void
 ```
 
-transform方法对应一个变换矩阵，想对一个图形进行变化的时候，只要设置此变换矩阵相应的参数，对图形的各个定点的坐标分别乘以这个矩阵，就能得到新的定点的坐标。矩阵变换效果可叠加。
-
+transform方法对应一个变换矩阵，当需要对一个图形进行变换的时候，只要设置此变换矩阵相应的参数，对图形的各个顶点的坐标分别乘以这个矩阵，就能得到新的顶点的坐标。矩阵变换效果可叠加。 
 > **说明：** 
 > 
 > 图形中各个点变换后的坐标可通过下方坐标计算公式计算。
 > 
 > 变换后的坐标计算方式（x和y为变换前坐标，x'和y'为变换后坐标）：
 > 
-> - x' = a * x + c * y + e
+> - x' = a \* x + c \* y + e
 > 
-> - y' = b * x + d * y + f
+> - y' = b \* x + d \* y + f
 
 **起始版本：** 8
 
@@ -1211,12 +1278,12 @@ transform方法对应一个变换矩阵，想对一个图形进行变化的时�
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| a | number | 是 | 变换矩阵中第一行第一列的单元格。scaleX：指定水平缩放值，支持设置负数。<br>API version 18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API version 18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。 |
-| b | number | 是 | 变换矩阵第二行第一列的单元格。skewY：指定垂直倾斜值，支持设置负数。<br>API version 18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API version 18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。 |
-| c | number | 是 | 变换矩阵第一行第二列的单元格。skewX：指定水平倾斜值，支持设置负数。<br>API version 18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API version 18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。 |
-| d | number | 是 | 变换矩阵第二行第二列的单元格。scaleY：指定垂直缩放值，支持设置负数。<br>API version 18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API version 18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。 |
-| e | number | 是 | 变换矩阵第一行第三列的单元格。translateX：指定水平移动值，支持设置负数。<br>API version 18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API version 18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。<br>默认单位：vp |
-| f | number | 是 | 变换矩阵第二行第三列的单元格。translateY：指定垂直移动值，支持设置负数。<br>API version 18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API version 18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。<br>默认单位：vp |
+| a | number | 是 | scaleX：指定水平缩放值，支持设置负数。<br> API版本18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API版本18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。 |
+| b | number | 是 | skewY：指定垂直倾斜值，支持设置负数。<br> API版本18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API版本18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。 |
+| c | number | 是 | skewX：指定水平倾斜值，支持设置负数。<br> API版本18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API版本18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。 |
+| d | number | 是 | scaleY：指定垂直缩放值，支持设置负数。<br> API版本18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API版本18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。 |
+| e | number | 是 | translateX：指定水平移动值，支持设置负数。<br> API版本18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API版本18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。<br>默认单位：vp |
+| f | number | 是 | translateY：指定垂直移动值，支持设置负数。<br> API版本18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API版本18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。<br>默认单位：vp |
 
 ## translate
 
@@ -1242,8 +1309,8 @@ translate(x: number, y: number): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| x | number | 是 | 设置水平平移量。<br>API version 18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API version 18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。<br>默认单位：vp |
-| y | number | 是 | 设置竖直平移量。<br>API version 18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API version 18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。<br>默认单位：vp |
+| x | number | 是 | 设置水平平移量。<br> API版本18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API版本18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。<br>默认单位：vp |
+| y | number | 是 | 设置垂直平移量。<br> API版本18之前，设置NaN或Infinity时，在该方法后执行的绘制方法无法绘制；设置null或undefined时，当前接口不生效。API版本18及以后，设置NaN、Infinity、null或undefined时当前接口不生效，其他传入有效参数的绘制方法正常绘制。<br>默认单位：vp |
 
 ## antialias
 

@@ -20,7 +20,7 @@ declare class RectAttribute extends CommonShapeMethod<RectAttribute>
 radius(value: Length | Array<any>)
 ```
 
-设置圆角半径大小，取值范围≥0，支持[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)动态设置属性方法。该属性与[radiusWidth](#radiuswidth)、[radiusHeight](#radiusheight)属性效果类似，在组合使用时优先于radiusWidth和radiusHeight生效。异常值undefined、null、NaN和Infinity按照默认值处理。
+设置圆角半径大小，取值范围≥0，支持[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)动态设置属性方法。该属性与[radiusWidth](#radiuswidth)、[radiusHeight](#radiusheight)属性效果类似，在组合使用时优先于[radiusWidth](#radiuswidth)和[radiusHeight](#radiusheight)生效。异常值undefined、null、NaN和Infinity按照默认值处理。
 
 **起始版本：** 7
 
@@ -38,8 +38,8 @@ radius(value: Length | Array<any>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number &#124; string &#124; Array&lt;any&gt; | 是 | 圆角半径大小。<br>默认值：0 <br>默认单位：vp <br>异常值undefined、null、NaN和Infinity按照[[0, 0], [0, 0], [0, 0], [0, 0]]处理。<br>**适用版本：** 7 - 19 |
-| value | [Length](../arkts-apis/arkts-arkui-length-t.md) &#124; Array&lt;any&gt; | 是 | 圆角半径大小。<br>默认值：0 <br>默认单位：vp <br>异常值undefined、null、NaN和Infinity按照[[0, 0], [0, 0], [0, 0], [0, 0]]处理。<br>**适用版本：** 20 |
+| value | number &#124; string &#124; Array&lt;any&gt; | 是 | 圆角半径大小。<br>默认值：0<br>默认单位：vp <br>异常值undefined、null、NaN和Infinity按照[[0, 0], [0, 0], [0, 0], [0, 0]]处理。<br>**适用版本：** 7 - 19 |
+| value | [Length](../arkts-apis/arkts-arkui-length-t.md) &#124; Array&lt;any&gt; | 是 | 圆角半径大小。<br>默认值：0<br>默认单位：vp <br>异常值undefined、null、NaN和Infinity按照[[0, 0], [0, 0], [0, 0], [0, 0]]处理。<br>**适用版本：** 20 |
 
 ## radiusHeight
 
@@ -74,7 +74,7 @@ radiusHeight(value: Length)
 radiusWidth(value: Length)
 ```
 
-设置圆角的宽度。仅设置radiusWidth时，圆角的宽度和高度相同。该属性与[radius](#radius)属性效果类似，当与radius组合使用时，radius属性优先于本属性生效。支持[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)动态设置属性方法。异常值undefined、null、NaN和Infinity按照默认值处理。
+设置圆角的宽度。仅设置radiusWidth时，圆角的宽度和高度相同。该属性与[radius](#radius)属性效果类似，当与[radius](#radius)组合使用时，[radius](#radius)属性优先于本属性生效。支持[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)动态设置属性方法。异常值undefined、null、NaN和Infinity按照默认值处理。
 
 **起始版本：** 7
 
@@ -92,5 +92,5 @@ radiusWidth(value: Length)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number &#124; string | 是 | 圆角的宽度，取值范围≥0。<br>默认值：0 <br>默认单位：vp。<br>异常值undefined、null、NaN和Infinity按照默认值处理。<br>**适用版本：** 7 - 19 |
-| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 圆角的宽度，取值范围≥0。<br>默认值：0 <br>默认单位：vp。<br>异常值undefined、null、NaN和Infinity按照默认值处理。<br>**适用版本：** 20 |
+| value | number &#124; string | 是 | 圆角的宽度，取值范围≥0。<br>默认值：0<br>默认单位：vp。<br>异常值undefined、null、NaN和Infinity按照默认值处理。<br>**适用版本：** 7 - 19 |
+| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 圆角的宽度，取值范围≥0。<br>默认值：0<br>默认单位：vp。<br>异常值undefined、null、NaN和Infinity按照默认值处理。<br>**适用版本：** 20 |

@@ -18,7 +18,7 @@ declare interface LocalizedHorizontalAlignParam
 align: HorizontalAlign
 ```
 
-设置相对于锚点组件的水平对齐方式。
+设置相对于锚点组件的横向对齐方式。
 
 **类型：** [HorizontalAlign](../arkts-apis/arkts-arkui-horizontalalign-e.md)
 

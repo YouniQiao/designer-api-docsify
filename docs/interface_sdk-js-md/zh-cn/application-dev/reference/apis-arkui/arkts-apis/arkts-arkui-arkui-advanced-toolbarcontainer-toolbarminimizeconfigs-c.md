@@ -4,7 +4,7 @@
 export class ToolBarMinimizeConfigs
 ```
 
-最小化悬浮球的可观察配置存储，与[ToolBarMinimizeOptions](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarminimizeoptions-i.md)对应。
+定义最小化悬浮球的文本、图标、自定义内容和尺寸。
 
 **起始版本：** 26.1.0
 
@@ -26,7 +26,7 @@ import { ToolBarState, DockArea, DockCornerMode, ToolBarSafeAreaMode, Handedness
 constructor(options?: ToolBarMinimizeOptions)
 ```
 
-ToolBarMinimizeConfigs的构造函数。当options省略时，所有字段使用各自的默认值。
+ToolBarMinimizeConfigs的构造函数。
 
 **起始版本：** 26.1.0
 
@@ -42,7 +42,7 @@ ToolBarMinimizeConfigs的构造函数。当options省略时，所有字段使用
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| options | [ToolBarMinimizeOptions](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarminimizeoptions-i.md) | 否 | 最小化悬浮球选项。 |
+| options | [ToolBarMinimizeOptions](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarminimizeoptions-i.md) | 否 | 最小化配置。未传入时使用默认配置。 |
 
 ## builder
 
@@ -50,7 +50,7 @@ ToolBarMinimizeConfigs的构造函数。当options省略时，所有字段使用
 builder?: CustomBuilder
 ```
 
-自定义构建器。默认值为undefined，无自定义内容。
+悬浮球自定义内容构造器。配置后icon和text不生效。<br>默认值：undefined，即不使用自定义内容。<br>
 
 **类型：** [CustomBuilder](../arkts-components/arkts-arkui-common-comp-custombuilder-t.md)
 
@@ -72,7 +72,7 @@ builder?: CustomBuilder
 buoySize?: LengthMetrics
 ```
 
-最小化悬浮球的直径。
+最小化悬浮球的直径。<br>单位：vp。<br>默认值：undefined，取工具栏的交叉轴长度。<br>异常值按默认值处理。<br>
 
 **类型：** [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md)
 
@@ -94,7 +94,7 @@ buoySize?: LengthMetrics
 icon?: ResourceStr | SymbolGlyphModifier
 ```
 
-图标。默认值为undefined，表示无图标内容。
+悬浮球图标。builder未配置时生效；未配置时，优先使用当前组首个激活态子项的图标，无激活态子项时使用当前组首个非激活态子项的图标。<br>默认值：undefined。<br>
 
 **类型：** [ResourceStr](arkts-arkui-resourcestr-t.md) &#124; [SymbolGlyphModifier](../../apis-default/arkts-apis/arkts-default-arkui-modifier.md)
 
@@ -116,7 +116,7 @@ icon?: ResourceStr | SymbolGlyphModifier
 iconColor?: ColorMetrics
 ```
 
-图标颜色。默认值为$r('sys.color.icon_primary')。
+悬浮球图标颜色。<br>默认值：undefined，使用$r('sys.color.icon_primary')。<br>仅在配置了minimizeConfigs的自定义内容时生效。<br>异常值按默认值处理。<br>
 
 **类型：** [ColorMetrics](arkts-arkui-graphics-colormetrics-c.md)
 
@@ -138,7 +138,7 @@ iconColor?: ColorMetrics
 iconSize?: LengthMetrics
 ```
 
-图标尺寸。
+图标尺寸。<br>单位：vp。<br>默认值：undefined，取对应工具栏上图标的尺寸。<br>异常值按默认值处理。<br>
 
 **类型：** [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md)
 
@@ -160,7 +160,7 @@ iconSize?: LengthMetrics
 text?: ResourceStr
 ```
 
-文本标签。默认值为undefined，表示无文本内容。
+悬浮球文本。builder未配置时生效。<br>默认值：undefined。当悬浮球图标来源于工具栏子项时，显示该子项的文本；否则不显示文本。<br>仅在配置了minimizeConfigs的自定义内容时生效。<br>异常值按默认值处理。<br>
 
 **类型：** [ResourceStr](arkts-arkui-resourcestr-t.md)
 
@@ -182,7 +182,7 @@ text?: ResourceStr
 textColor?: ColorMetrics
 ```
 
-文本颜色。默认值为$r('sys.color.font_primary')。
+悬浮球文本颜色。<br>默认值：undefined，使用$r('sys.color.font_primary')。<br>仅在配置了minimizeConfigs的自定义内容时生效。<br>异常值按默认值处理。<br>
 
 **类型：** [ColorMetrics](arkts-arkui-graphics-colormetrics-c.md)
 

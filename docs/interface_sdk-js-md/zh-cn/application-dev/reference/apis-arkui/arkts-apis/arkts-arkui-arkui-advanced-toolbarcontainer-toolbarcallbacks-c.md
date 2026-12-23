@@ -4,7 +4,7 @@
 export class ToolBarCallbacks
 ```
 
-用于工具栏拖拽、吸附以及状态回调的合集。
+定义单个工具栏的回调集合。所有回调均可选，未配置时不影响工具栏的状态切换、拖拽和停靠行为。
 
 **起始版本：** 26.1.0
 
@@ -24,7 +24,7 @@ import { ToolBarState, DockArea, DockCornerMode, ToolBarSafeAreaMode, Handedness
 onDock?: ToolBarDockCallback
 ```
 
-工具栏停靠到新区域时的回调。
+停靠位置或布局方向实际变化时触发。回弹、容器尺寸变化引起的位置重校准以及仅展开或最小化形态变化不触发该回调。<br>默认值：undefined，即不注册该回调。
 
 **类型：** [ToolBarDockCallback](arkts-arkui-toolbardockcallback-t.md)
 
@@ -44,7 +44,7 @@ onDock?: ToolBarDockCallback
 onDrag?: ToolBarDragOffsetCallback
 ```
 
-拖拽过程中的回调，返回X/Y轴偏移量，单位为vp。
+拖拽过程中持续触发，用于报告悬浮球当前位置。<br>默认值：undefined，即不注册该回调。
 
 **类型：** [ToolBarDragOffsetCallback](arkts-arkui-toolbardragoffsetcallback-t.md)
 
@@ -64,7 +64,7 @@ onDrag?: ToolBarDragOffsetCallback
 onDragEnd?: ToolBarDragStateCallback
 ```
 
-用户结束拖拽时的回调。
+拖拽会话结束时触发一次。该回调不提供释放坐标，最终停靠结果通过getDockArea和getDirection查询。<br>默认值：undefined，即不注册该回调。
 
 **类型：** [ToolBarDragStateCallback](arkts-arkui-toolbardragstatecallback-t.md)
 
@@ -84,7 +84,7 @@ onDragEnd?: ToolBarDragStateCallback
 onDragStart?: ToolBarDragStateCallback
 ```
 
-用户开始拖拽工具栏时的回调。
+拖拽会话建立时触发一次，先于首次onDrag。<br>默认值：undefined，即不注册该回调。
 
 **类型：** [ToolBarDragStateCallback](arkts-arkui-toolbardragstatecallback-t.md)
 
@@ -104,7 +104,7 @@ onDragStart?: ToolBarDragStateCallback
 onStateChange?: ToolBarStateCallback
 ```
 
-工具栏状态变化时的回调。
+工具栏逻辑状态成功切换时触发一次。非法或重复命令以及拖拽过程中的临时悬浮球形态不触发该回调。<br>默认值：undefined，即不注册该回调。
 
 **类型：** [ToolBarStateCallback](arkts-arkui-toolbarstatecallback-t.md)
 

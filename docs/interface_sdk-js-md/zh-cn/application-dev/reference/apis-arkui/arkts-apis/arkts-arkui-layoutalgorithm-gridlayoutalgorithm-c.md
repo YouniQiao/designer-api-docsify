@@ -4,11 +4,11 @@
 export class GridLayoutAlgorithm implements LayoutAlgorithm
 ```
 
-网格布局算法类。
+网格布局算法类，用于实现子组件的网格排列。适用于需要将子组件按网格形式排列的场景，如宫格菜单、相册网格、应用列表、商品展示等。支持设置列数模板、列间距和行间距，提供类似Grid组件的布局能力。
 
 > **说明：** 
 > 
-> GridLayoutAlgorithm类对象可以赋值给LayoutAlgorithm类型变量，作为[DynamicLayout](../arkts-components/arkts-arkui-dynamiclayout-comp-attribute.md)组件的入
+> GridLayoutAlgorithm类对象可以作为[DynamicLayout](../arkts-components/arkts-arkui-dynamiclayout-comp-attribute.md)组件的入
 > 参指定布局算法。
 
 **继承/实现关系：** GridLayoutAlgorithm implements [LayoutAlgorithm](arkts-arkui-layoutalgorithm-i.md)
@@ -43,7 +43,7 @@ constructor(option?: GridLayoutAlgorithmOptions)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| option | [GridLayoutAlgorithmOptions](arkts-arkui-layoutalgorithm-gridlayoutalgorithmoptions-i.md) | 否 | 网格布局算法的构造入参，设置网格布局的列数、列间距、行间距。 |
+| option | [GridLayoutAlgorithmOptions](arkts-arkui-layoutalgorithm-gridlayoutalgorithmoptions-i.md) | 否 | 网格布局算法的构造入参，设置网格布局的列数、列间距、行间距。不传入时使用各属性的默认值。 |
 
 **示例**
 
@@ -55,13 +55,11 @@ constructor(option?: GridLayoutAlgorithmOptions)
 public columnsGap?: LengthMetrics
 ```
 
-列与列之间的间距。
+列与列之间的间距。取值范围：非负数。
 
 默认值：LengthMetrics.vp(0)
 
 非法值：按默认值处理。
-
-装饰器类型：@Trace
 
 **类型：** [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md)
 
@@ -83,13 +81,11 @@ public columnsGap?: LengthMetrics
 public columnsTemplate?: string | ItemFillPolicy
 ```
 
-设置当前网格布局的列数。
+设置当前网格布局的列模板，定义列的宽度和数量。string类型需符合模板格式，例如'1fr'表示单列布局，'1fr 1fr 1fr'表示三列等宽布局，'1fr 2fr'表示两列且第二列宽度是第一列的两倍。使用ItemFillPolicy时可实现自适应列数。
 
 默认值：'1fr'
 
 非法值：按默认值处理。
-
-装饰器类型：@Trace
 
 **类型：** string &#124; [ItemFillPolicy](arkts-arkui-itemfillpolicy-i.md)
 
@@ -111,13 +107,11 @@ public columnsTemplate?: string | ItemFillPolicy
 public rowsGap?: LengthMetrics
 ```
 
-行与行之间的间距。
+行与行之间的间距。取值范围：非负数。
 
 默认值：LengthMetrics.vp(0)
 
 非法值：按默认值处理。
-
-装饰器类型：@Trace
 
 **类型：** [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md)
 

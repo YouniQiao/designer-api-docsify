@@ -4,7 +4,7 @@
 export declare enum ToolBarHideMode
 ```
 
-工具栏滚动隐藏模式。
+工具栏滚动隐藏模式，用于配置ToolBarScrollController在滚动时隐藏或显示工具栏的行为。
 
 **起始版本：** 26.1.0
 

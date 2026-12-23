@@ -4,7 +4,7 @@
 export declare type ToolBarDragStateCallback = () => void
 ```
 
-工具栏的拖拽状态改变回调，拖拽开始或结束时触发。
+拖拽开始或结束回调类型。
 
 **起始版本：** 26.1.0
 

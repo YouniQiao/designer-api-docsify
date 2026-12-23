@@ -4,7 +4,7 @@
 export interface ToolBarContainerOptions
 ```
 
-配置工具栏容器的布局、安全区避让和握姿适配的选项。
+构建ToolBarContainerConfigs对象。
 
 **起始版本：** 26.1.0
 
@@ -24,7 +24,7 @@ import { ToolBarState, DockArea, DockCornerMode, ToolBarSafeAreaMode, Handedness
 adaptToHandedness?: HandednessAdaptationMode
 ```
 
-接入智感握姿模式。默认值：HandednessAdaptationMode.NONE。仅在单工具栏时生效。
+跟手模式。<br>默认值：HandednessAdaptationMode.NONE。
 
 **类型：** [HandednessAdaptationMode](arkts-arkui-arkui-advanced-toolbarcontainer-handednessadaptationmode-e.md)
 
@@ -44,7 +44,7 @@ adaptToHandedness?: HandednessAdaptationMode
 dockOffset?: ToolBarDockOffsetOptions
 ```
 
-浮动工具栏的停靠偏移量。
+工具栏与容器各边之间的停靠偏移。<br>单位：vp。<br>默认值：undefined，即各边使用默认偏移。
 
 **类型：** [ToolBarDockOffsetOptions](arkts-arkui-arkui-advanced-toolbarcontainer-toolbardockoffsetoptions-i.md)
 
@@ -64,7 +64,7 @@ dockOffset?: ToolBarDockOffsetOptions
 gutter?: LengthMetrics
 ```
 
-工具栏之间的避让间隔。
+工具栏之间的避让间隔。<br>单位：vp。<br>默认值：根据容器宽度自适应调整。
 
 **类型：** [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md)
 
@@ -84,7 +84,7 @@ gutter?: LengthMetrics
 safeArea?: ToolBarSafeAreaOptions
 ```
 
-安全区避让模式。默认值：各边为[NONE](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarsafeareamode-e.md#none)。
+业务内容的逐边避让策略。<br>默认值：undefined，即四边均为ToolBarSafeAreaMode.NONE。
 
 **类型：** [ToolBarSafeAreaOptions](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarsafeareaoptions-i.md)
 

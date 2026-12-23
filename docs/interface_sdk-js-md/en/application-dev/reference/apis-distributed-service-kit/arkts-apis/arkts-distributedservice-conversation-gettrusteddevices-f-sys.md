@@ -12,11 +12,11 @@ import { conversation } from '@kit.DistributedServiceKit';
 function getTrustedDevices(): DeviceNodeInfo[]
 ```
 
-Obtains the list of historical trusted devices. Typical use scenarios include querying available target devices before sending data across devices.
+Obtains the trusted device list. Typical use scenarios include querying available target devices before sending data across devices.
 
 **Since:** 26.0.1
 
-**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync) and [ohos.permission.sec.ACCESS_UDID](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionsecaccess_udid)
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync) (mandatory); [ohos.permission.sec.ACCESS_UDID](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionsecaccess_udid) (optional)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -30,7 +30,7 @@ Obtains the list of historical trusted devices. Typical use scenarios include qu
 
 | Type | Description |
 | --- | --- |
-| [DeviceNodeInfo](arkts-distributedservice-conversation-devicenodeinfo-i-sys.md)[] | Device node information. |
+| [DeviceNodeInfo](arkts-distributedservice-conversation-devicenodeinfo-i-sys.md)[] | Device node information. The **udid** field in the returned device information is valid only when the **ohos.permission.sec.ACCESS_UDID** permission is configured. Otherwise, it is an empty string. |
 
 **Error codes:**
 

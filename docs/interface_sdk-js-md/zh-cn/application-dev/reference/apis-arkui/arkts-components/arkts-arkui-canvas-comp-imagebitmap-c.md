@@ -4,7 +4,11 @@
 declare class ImageBitmap
 ```
 
-ImageBitmap对象可以存储canvas渲染的像素数据。从API version 11开始，当应用创建[Worker线程](../../../arkts-utils/worker-introduction.md)，支持使用postMessage将ImageBitmap实例传到Worker中进行绘制，并使用onmessage接收Worker线程发送的绘制结果进行显示。
+ImageBitmap对象可以存储canvas渲染的像素数据。从API version 11开始，当应用创建Worker线程，支持使用postMessage将ImageBitmap实例传到Worker中进行绘制，并使用onmessage接收Worker线程发送的绘制结果进行显示。
+
+> **说明：** 
+> 
+> * ImageBitmap对象仅支持加载静态图片，如需播放动图，建议使用Image组件。
 
 **起始版本：** 8
 
@@ -44,7 +48,10 @@ close(): void
 constructor(src: string)
 ```
 
-通过ImageSrc创建ImageBitmap对象。
+通过图片数据源创建ImageBitmap对象。 
+> **说明：** 
+> 
+> 使用完毕后应调用close()方法释放资源，避免图形资源泄漏。
 
 **起始版本：** 8
 
@@ -62,7 +69,7 @@ constructor(src: string)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| src | string | 是 | 图片的数据源支持本地图片。<br>1、string格式用于加载本地图片，例如ImageBitmap("common/images/example.jpg")，type为"entry"和"feature"类型的Module，其图片加载路径的起点为当前Module的ets文件夹，type为"har"和"shared"类型的Module，其图片加载路径的起点为当前构建的"entry"或"feature"类型Module的ets文件夹。<br>type为"har"和"shared"类型的Module中推荐使用[ImageSource](../../../media/image/image-decoding.md)图片解码方式将资源图片解码为统一的PixelMap加载使用。<br>2、支持本地图片类型：bmp、jpg、png、svg和webp类型。<br>**说明：** <br>- ArkTS卡片上不支持`http://`等网络相关路径前缀、`datashare://`路径前缀以及`file://data/storage`路径前缀的字符串。 |
+| src | string | 是 | 图片数据源，支持本地图片。<br> 1、string格式用于加载本地图片，例如`ImageBitmap("common/images/example.jpg")`，type为"entry"和"feature"类型的Module，其图片加载路径的起点为当前Module的ets文件夹，type为"har"和"shared"类型的Module，其图片加载路径的起点为当前构建的"entry"或"feature"类型Module的ets文件夹。<br> type为"har"和"shared"类型的Module中推荐使用ImageSource图片解码方式将资源图片解码为统一的PixelMap加载使用。<br> 2、支持本地图片类型：bmp、jpg、png、svg和webp类型。<br> **说明：** <br> - ArkTS卡片上不支持`http://`等网络相关路径前缀、`datashare://`路径前缀以及`file://data/storage`路径前缀的字符串。 |
 
 ## constructor
 
@@ -70,7 +77,10 @@ constructor(src: string)
 constructor(src: string, unit: LengthMetricsUnit)
 ```
 
-通过ImageSrc创建ImageBitmap对象，支持使用unit配置ImageBitmap对象的单位模式。
+通过图片数据源创建ImageBitmap对象，支持使用unit配置ImageBitmap对象的单位模式。 
+> **说明：** 
+> 
+> 使用完毕后应调用close()方法释放资源，避免图形资源泄漏。
 
 **起始版本：** 12
 
@@ -88,8 +98,8 @@ constructor(src: string, unit: LengthMetricsUnit)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| src | string | 是 | 图片的数据源支持本地图片。<br>1、string格式用于加载本地图片，例如ImageBitmap("common/images/example.jpg")，type为"entry"和"feature"类型的Module，其图片加载路径的起点为当前Module的ets文件夹，type为"har"和"shared"类型的Module，其图片加载路径的起点为当前构建的"entry"或"feature"类型Module的ets文件夹。<br>type为"har"和"shared"类型的Module中推荐使用[ImageSource](../../../media/image/image-decoding.md)图片解码方式将资源图片解码为统一的PixelMap加载使用。<br>2、支持本地图片类型：bmp、jpg、png、svg和webp类型。<br>**说明：** <br>- ArkTS卡片上不支持`http://`等网络相关路径前缀、`datashare://`路径前缀以及`file://data/storage`路径前缀的字符串。 |
-| unit | [LengthMetricsUnit](../arkts-apis/arkts-arkui-graphics-lengthmetricsunit-e.md) | 是 | 用来配置ImageBitmap对象的单位模式，配置后无法动态更改，配置方法同[CanvasRenderingContext2D](arkts-arkui-canvas-comp-canvasrenderingcontext2d-c.md)。<br>异常值undefined、NaN和Infinity按默认值处理。 |
+| src | string | 是 | 图片数据源，支持本地图片。<br> 1、string格式用于加载本地图片，例如`ImageBitmap("common/images/example.jpg")`，type为"entry"和"feature"类型的Module，其图片加载路径的起点为当前Module的ets文件夹，type为"har"和"shared"类型的Module，其图片加载路径的起点为当前构建的"entry"或"feature"类型Module的ets文件夹。<br> type为"har"和"shared"类型的Module中推荐使用ImageSource图片解码方式将资源图片解码为统一的PixelMap加载使用。<br> 2、支持本地图片类型：bmp、jpg、png、svg和webp类型。<br> **说明：** <br> - ArkTS卡片上不支持`http://`等网络相关路径前缀、`datashare://`路径前缀以及`file://data/storage`路径前缀的字符串。 |
+| unit | [LengthMetricsUnit](../arkts-apis/arkts-arkui-graphics-lengthmetricsunit-e.md) | 是 | 用于配置ImageBitmap对象的单位模式，配置后无法动态更改，配置方法同[CanvasRenderingContext2D](arkts-arkui-canvas-comp-canvasrenderingcontext2d-c.md)。<br>默认值：LengthMetricsUnit.DEFAULT。<br>异常值undefined、NaN和Infinity按默认值处理。 |
 
 ## constructor
 
@@ -97,7 +107,10 @@ constructor(src: string, unit: LengthMetricsUnit)
 constructor(data: PixelMap)
 ```
 
-通过PixelMap创建ImageBitmap对象。
+通过PixelMap创建ImageBitmap对象。 
+> **说明：** 
+> 
+> 使用完毕后应调用close()方法释放资源，避免图形资源泄漏。
 
 **起始版本：** 8
 
@@ -113,7 +126,7 @@ constructor(data: PixelMap)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| data | [PixelMap](arkts-arkui-common-comp-pixelmap-t.md) | 是 | 图片的数据源支持PixelMap对象。 |
+| data | [PixelMap](arkts-arkui-common-comp-pixelmap-t.md) | 是 | 图片数据源，通过PixelMap对象设置。适用于需要对图片进行解码、处理后再绘制的场景，可提高图片加载性能。 |
 
 ## constructor
 
@@ -121,7 +134,10 @@ constructor(data: PixelMap)
 constructor(data: PixelMap, unit: LengthMetricsUnit)
 ```
 
-通过PixelMap创建ImageBitmap对象，支持使用unit配置ImageBitmap对象的单位模式。
+通过PixelMap创建ImageBitmap对象，支持使用unit配置ImageBitmap对象的单位模式。 
+> **说明：** 
+> 
+> 使用完毕后应调用close()方法释放资源，避免图形资源泄漏。
 
 **起始版本：** 12
 
@@ -137,8 +153,8 @@ constructor(data: PixelMap, unit: LengthMetricsUnit)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| data | [PixelMap](arkts-arkui-common-comp-pixelmap-t.md) | 是 | 图片的数据源支持PixelMap对象。 |
-| unit | [LengthMetricsUnit](../arkts-apis/arkts-arkui-graphics-lengthmetricsunit-e.md) | 是 | 用来配置ImageBitmap对象的单位模式，配置后无法动态更改，配置方法同[CanvasRenderingContext2D](arkts-arkui-canvas-comp-canvasrenderingcontext2d-c.md)。 |
+| data | [PixelMap](arkts-arkui-common-comp-pixelmap-t.md) | 是 | 图片数据源，通过PixelMap对象设置。适用于需要对图片进行解码、处理后再绘制的场景，可提高图片加载性能。 |
+| unit | [LengthMetricsUnit](../arkts-apis/arkts-arkui-graphics-lengthmetricsunit-e.md) | 是 | 用于配置ImageBitmap对象的单位模式，配置后无法动态更改，配置方法同[CanvasRenderingContext2D](arkts-arkui-canvas-comp-canvasrenderingcontext2d-c.md)。<br>默认值：LengthMetricsUnit.DEFAULT。<br>异常值undefined、NaN和Infinity按默认值处理。 |
 
 ## constructor
 
@@ -146,7 +162,10 @@ constructor(data: PixelMap, unit: LengthMetricsUnit)
 constructor(data: Resource, unit?: LengthMetricsUnit)
 ```
 
-通过Resource创建ImageBitmap对象，支持使用unit配置ImageBitmap对象的单位模式。
+通过Resource创建ImageBitmap对象，支持使用unit配置ImageBitmap对象的单位模式。 
+> **说明：** 
+> 
+> 使用完毕后应调用close()方法释放资源，避免图形资源泄漏。
 
 **起始版本：** 26.0.0
 
@@ -164,8 +183,8 @@ constructor(data: Resource, unit?: LengthMetricsUnit)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| data | [Resource](../arkts-apis/arkts-arkui-resource-t.md) | 是 | 通过资源引用方式设置图片数据源。 |
-| unit | [LengthMetricsUnit](../arkts-apis/arkts-arkui-graphics-lengthmetricsunit-e.md) | 否 | 用来配置ImageBitmap对象的单位模式，配置后无法动态更改。<br>默认值：LengthMetricsUnit.DEFAULT。 |
+| data | [Resource](../arkts-apis/arkts-arkui-resource-t.md) | 是 | 图片数据源，通过Resource资源引用方式设置。适用于引用应用资源目录下的图片资源，如$r('app.media.example')，可避免硬编码路径。<br>支持图片类型：bmp、jpg、png、svg和webp类型。 |
+| unit | [LengthMetricsUnit](../arkts-apis/arkts-arkui-graphics-lengthmetricsunit-e.md) | 否 | 用来配置ImageBitmap对象的单位模式，配置后无法动态更改，配置方法同CanvasRenderingContext2D。<br>默认值：LengthMetricsUnit.DEFAULT。<br>异常值undefined、NaN和Infinity按默认值处理。 |
 
 ## height
 
@@ -173,7 +192,7 @@ constructor(data: Resource, unit?: LengthMetricsUnit)
 readonly height: number
 ```
 
-ImageBitmap的像素高度。<br>默认单位为vp。
+ImageBitmap的高度。<br>单位：vp。
 
 **类型：** number
 
@@ -195,7 +214,7 @@ ImageBitmap的像素高度。<br>默认单位为vp。
 readonly width: number
 ```
 
-ImageBitmap的像素宽度。<br>默认单位为vp。
+ImageBitmap的宽度。<br>单位：vp。
 
 **类型：** number
 

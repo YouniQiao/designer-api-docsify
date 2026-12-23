@@ -176,7 +176,7 @@ ChipV2的style属性，如颜色、大小等，参考[ChipGroupV2ItemStyle](arkt
 
 值为undefined时，按默认值处理。
 
-图标填充色（[fillColor](arkts-arkui-arkui-advanced-chipv2-chipv2imageiconconfig-i.md)和[activatedFillColor](arkts-arkui-arkui-advanced-chipv2-chipv2imageiconconfig-i.md)）的设置与对应的字体颜色保持一致：未选中状态下fillColor与[fontColor](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2itemstyleconfig-i.md)保持一致，选中状态下activatedFillColor与[selectedFontColor](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2itemstyleconfig-i.md)保持一致。如果需要设置不同的颜色，可以在传入items时使用[prefixSymbolIcon](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2itemconfig-i.md)和[suffixSymbolIcon](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2itemconfig-i.md)。
+图标填充色（[fillColor](arkts-arkui-arkui-advanced-chipv2-chipv2imageiconconfig-i.md)和[activatedFillColor](arkts-arkui-arkui-advanced-chipv2-chipv2imageiconconfig-i.md)）的设置与对应的文字颜色保持一致：未选中状态下fillColor与[fontColor](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2itemstyleconfig-i.md)保持一致，选中状态下activatedFillColor与[selectedFontColor](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2itemstyleconfig-i.md)保持一致。如果需要设置不同的颜色，可以在传入items时使用[prefixSymbolIcon](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2itemconfig-i.md)和[suffixSymbolIcon](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2itemconfig-i.md)。
 
 **类型：** [ChipGroupV2ItemStyle](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2itemstyle-c.md)
 
@@ -248,7 +248,7 @@ ChipV2状态改变时的回调方法，用于响应ChipV2选中状态变化。�
 onItemsChange?: Callback<ChipGroupV2Items>
 ```
 
-ChipGroupV2Items变更回调方法。
+ChipGroupV2Items变更回调方法，用于响应items变化。当需要感知ChipGroupV2内容变化并同步业务数据时传入此回调。<br>触发场景：用户关闭[ChipV2](arkts-arkui-arkui-advanced-chipv2-chipv2-s.md)导致ChipV2被删除时触发，开发者主动修改items时不会触发该回调。回调参数为当前生效的items数组，组件不修改开发者传入的items，仅通知生效的数组。<br>默认值：undefined，不触发事件。
 
 **类型：** [Callback](arkts-arkui-window-callback-i.md)&lt;[ChipGroupV2Items](arkts-arkui-arkui-advanced-chipgroupv2-chipgroupv2items-c.md)&gt;
 

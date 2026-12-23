@@ -8,7 +8,7 @@ declare struct SegmentButton
 
 > **说明：** 
 > 
-> - 分段按钮不支持[通用属性](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md)。分段按钮以当前区域内的最大可用宽度作为组件宽度，并根据按钮数量将宽度平均分配给各按钮。分段按钮高度自适应按钮内容（文字和图片），最小高度为28vp。
+> - 分段按钮不支持[通用属性](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md)。分段按钮使用当前区域可使用的最大宽度作为组件宽度，并且根据按钮个数平均分配每个按钮宽度；分段按钮高度根据按钮内容（文本及图片）自动适应，其最小高度为28vp。
 > 
 > - 使用**@Prop**装饰的属性为可选参数，仅在与**@Require**装饰器一起使用时，才必须在构造时传入。
 

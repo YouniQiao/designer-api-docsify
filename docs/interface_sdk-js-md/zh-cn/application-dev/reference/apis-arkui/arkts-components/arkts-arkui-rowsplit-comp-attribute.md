@@ -8,6 +8,10 @@ declare class RowSplitAttribute extends CommonMethod<RowSplitAttribute>
 
 支持[通用事件](arkts-arkui-common-comp-commonmethod-c.md)。
 
+> **说明：** 
+> 
+> RowSplit组件形状裁剪的默认值为true。
+
 **继承/实现关系：** RowSplitAttribute extends CommonMethod&lt;RowSplitAttribute&gt;
 
 **起始版本：** 7
@@ -26,7 +30,9 @@ resizeable(value: boolean)
 
 > **说明：** 
 > 
-> 初始化后，动态修改margin、border、padding通用属性导致子组件宽度大于相邻分割线间距的异常情况下，不支持拖动分割线改变子组件的宽度。
+> - 初始化后，动态修改margin、border、padding通用属性导致子组件宽度大于相邻分割线间距的异常情况下，不支持拖动分割线改变子组件的宽度。
+> 
+> - RowSplit的分割线可以改变左右两边子组件的宽度，子组件可改变宽度的范围取决于子组件的最大最小宽度。分割线拖动时，会实时计算子组件的宽度，当达到子组件设置的最小宽度或最大宽度限制时，分割线将停止移动。
 
 **起始版本：** 7
 

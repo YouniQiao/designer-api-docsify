@@ -4,7 +4,7 @@
 export interface ToolBarFloatingOptions
 ```
 
-配置工具栏浮动行为的选项。
+构建ToolBarFloatingConfigs对象。
 
 **起始版本：** 26.1.0
 
@@ -24,7 +24,7 @@ import { ToolBarState, DockArea, DockCornerMode, ToolBarSafeAreaMode, Handedness
 cornerMode?: DockCornerMode
 ```
 
-角落吸附模式。MINIMIZE（默认）表示吸附到角落并跟随所在边缘；EXPAND表示保持拖拽方向。
+角热区类型。<br>默认值：DockCornerMode.MINIMIZE。
 
 **类型：** [DockCornerMode](arkts-arkui-arkui-advanced-toolbarcontainer-dockcornermode-e.md)
 
@@ -44,7 +44,7 @@ cornerMode?: DockCornerMode
 dockAreas?: DockArea[]
 ```
 
-浮动工具栏允许停靠的区域。默认值：全部8个区域。
+拖拽释放时允许停靠的热区集合。<br>默认值：DockArea的全部边和角。
 
 **类型：** [DockArea](arkts-arkui-arkui-advanced-toolbarcontainer-dockarea-e.md)[]
 
@@ -64,7 +64,7 @@ dockAreas?: DockArea[]
 draggable?: boolean
 ```
 
-浮动工具栏是否可拖拽。默认值：true。true表示支持拖拽，false表示禁止拖拽。
+是否允许拖拽。true表示允许拖拽；false表示不允许拖拽。<br>默认值：true。
 
 **类型：** boolean
 
@@ -84,7 +84,7 @@ draggable?: boolean
 minimizeConfigs?: ToolBarMinimizeConfigs
 ```
 
-浮动工具栏悬浮球的最小化配置。
+最小化配置。<br>默认值：undefined，即使用默认最小化配置。
 
 **类型：** [ToolBarMinimizeConfigs](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarminimizeconfigs-c.md)
 

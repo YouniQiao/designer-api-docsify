@@ -4,7 +4,7 @@
 export struct ToolBarContainer
 ```
 
-ToolBarContainer组件，用于承载一个或多个浮动工具栏，支持停靠、安全区避让和握姿适配。
+ToolBarContainer组件，用于承载一个或多个浮动工具栏，支持停靠、安全区避让和跟手。
 
 **起始版本：** 26.1.0
 
@@ -26,7 +26,7 @@ import { ToolBarState, DockArea, DockCornerMode, ToolBarSafeAreaMode, Handedness
 containerConfigs?: ToolBarContainerConfigs
 ```
 
-容器级配置，包括停靠偏移量、安全区避让和握姿适配。
+容器级配置，包括停靠偏移、工具栏间距、内容避让和跟手。<br>默认值：undefined，即使用各项默认配置。
 
 **类型：** [ToolBarContainerConfigs](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarcontainerconfigs-c.md)
 
@@ -46,7 +46,7 @@ containerConfigs?: ToolBarContainerConfigs
 content: Callback<void>
 ```
 
-组件中显示的内容。
+业务内容构建器。内容显示在容器内，工具栏覆盖在其上方。
 
 **类型：** [Callback](arkts-arkui-window-callback-i.md)&lt;void&gt;
 
@@ -68,7 +68,7 @@ content: Callback<void>
 toolbars: ToolBarConfigs[]
 ```
 
-工具栏配置列表。最多支持4个工具栏，超出部分不生效。
+工具栏配置列表。最多支持4个工具栏，超出部分不生效。每个元素对应一个独立的工具栏实例。
 
 **类型：** [ToolBarConfigs](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarconfigs-c.md)[]
 

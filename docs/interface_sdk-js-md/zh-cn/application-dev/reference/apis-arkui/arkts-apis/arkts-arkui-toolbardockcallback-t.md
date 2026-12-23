@@ -4,7 +4,7 @@
 export declare type ToolBarDockCallback = (area: DockArea, direction: Axis) => void
 ```
 
-工具栏停靠到指定区域和方向时的回调。
+工具栏停靠变化回调类型。
 
 **起始版本：** 26.1.0
 
@@ -20,5 +20,5 @@ export declare type ToolBarDockCallback = (area: DockArea, direction: Axis) => v
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| area | [DockArea](arkts-arkui-arkui-advanced-toolbarcontainer-dockarea-e.md) | 是 | 工具栏停靠的区域。 |
-| direction | [Axis](arkts-arkui-axis-e.md) | 是 | 停靠方向。 |
+| area | [DockArea](arkts-arkui-arkui-advanced-toolbarcontainer-dockarea-e.md) | 是 | 新的停靠位置。 |
+| direction | [Axis](arkts-arkui-axis-e.md) | 是 | 新的布局方向。 |

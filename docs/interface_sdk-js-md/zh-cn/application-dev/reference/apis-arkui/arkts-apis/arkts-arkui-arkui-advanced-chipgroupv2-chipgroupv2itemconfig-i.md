@@ -4,7 +4,7 @@
 export interface ChipGroupV2ItemConfig
 ```
 
-ChipGroupV2ItemConfig定义每个ChipV2的非通用属性配置。
+ChipGroupV2ItemConfig定义每个ChipV2的特定属性配置。
 
 **起始版本：** 26.0.0
 

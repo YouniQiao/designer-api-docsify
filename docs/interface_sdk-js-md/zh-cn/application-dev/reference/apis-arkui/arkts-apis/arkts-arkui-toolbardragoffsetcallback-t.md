@@ -4,7 +4,7 @@
 export declare type ToolBarDragOffsetCallback = (x: number, y: number) => void
 ```
 
-相对于ToolBarContainer容器的拖拽偏移量回调。
+拖拽位置回调类型。
 
 **起始版本：** 26.1.0
 
@@ -20,5 +20,5 @@ export declare type ToolBarDragOffsetCallback = (x: number, y: number) => void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| x | number | 是 | X轴偏移量，单位为vp。 |
-| y | number | 是 | Y轴偏移量，单位为vp。 |
+| x | number | 是 | 悬浮球左上角相对ToolBarContainer内容区左上角的横向坐标，单位为vp。 |
+| y | number | 是 | 悬浮球左上角相对ToolBarContainer内容区左上角的纵向坐标，单位为vp。 |

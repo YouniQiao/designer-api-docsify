@@ -21,7 +21,7 @@ Sends session data to the target device. The target device must be a trusted dev
 
 **Since:** 26.0.1
 
-**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync) and [ohos.permission.sec.ACCESS_UDID](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionsecaccess_udid)
+**Required permissions:** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -35,7 +35,7 @@ Sends session data to the target device. The target device must be a trusted dev
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| deviceId | string | Yes | Network ID or UDID of the target device, which can be obtained by calling [getTrustedDevices()](arkts-distributedservice-conversation-gettrusteddevices-f-sys.md). The length of both the network ID and UDID must be 64 bytes. If an invalid value is passed, error code 401 is returned. |
+| deviceId | string | Yes | Network ID or UDID of the target device. It can be obtained by calling [getTrustedDevices()](arkts-distributedservice-conversation-gettrusteddevices-f-sys.md). When **UDID** is passed, a wider range of cross-device message transmission scenarios is supported. When **networkId** is passed, basic message transmission requirements can be met. You are advised to pass **UDID** first. Both **networkId** and **UDID** must contain 64 bytes. If an invalid value is passed, error code 401 is returned. |
 | bundleName | string | Yes | Name of the target bundle to which data is sent. The value contains 1 to 127 bytes and must be the same as the bundle name of the app registered with a listener on the target device by calling [registerConversationListener](arkts-distributedservice-conversation-registerconversationlistener-f-sys.md). If this requirement is not met, data cannot be sent to the target app. If an invalid or empty value is passed, error code 401 is returned. |
 | abilityName | string | Yes | Name of the target ability to which data is sent. The value contains 1 to 127 bytes and must be the same as the ability name of the app registered with a session listener on the target device. If this requirement is not met, data cannot be sent to the target app. If an invalid or empty value is passed, error code 401 is returned. |
 | msg | ArrayBuffer | Yes | Message to be sent. A maximum of 10,240 bytes can be sent at a time. The data structure is defined by the application layer protocol. If empty or invalid data is passed, error code 401 is returned. |

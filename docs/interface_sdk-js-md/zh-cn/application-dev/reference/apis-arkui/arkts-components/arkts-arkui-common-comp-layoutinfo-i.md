@@ -4,7 +4,7 @@
 declare interface LayoutInfo
 ```
 
-子组件布局位置信息。
+子组件layout信息。
 
 **起始版本：** 9
 

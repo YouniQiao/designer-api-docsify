@@ -95,6 +95,8 @@ Creates an Audio Vivid metadata builder.
 
 **Since**: 26.0.0
 
+**Resource release**: [OH_AudioVividMetaBuilder_Destroy()](#oh_audiovividmetabuilder_destroy)
+
 **Parameters**:
 
 | Parameter | Description |
@@ -276,6 +278,8 @@ Creates an empty Audio Vivid metadata builder.<br> This function is used for mer
 **System capability**: SystemCapability.Multimedia.Media.Core
 
 **Since**: 26.0.0
+
+**Resource release**: [OH_AudioVividMetaBuilder_Destroy()](#oh_audiovividmetabuilder_destroy)
 
 **Parameters**:
 

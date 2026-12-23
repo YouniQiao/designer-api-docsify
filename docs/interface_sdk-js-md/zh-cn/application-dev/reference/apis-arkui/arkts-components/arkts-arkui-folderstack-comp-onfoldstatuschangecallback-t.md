@@ -4,7 +4,7 @@
 declare type OnFoldStatusChangeCallback = (event: OnFoldStatusChangeInfo) => void
 ```
 
-当折叠状态改变时触发的回调，仅在横屏状态下生效。
+当折叠状态改变时触发的回调，仅在折痕区域方向为水平时生效。
 
 **起始版本：** 18
 
@@ -20,4 +20,4 @@ declare type OnFoldStatusChangeCallback = (event: OnFoldStatusChangeInfo) => voi
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| event | [OnFoldStatusChangeInfo](arkts-arkui-folderstack-comp-onfoldstatuschangeinfo-i.md) | 是 | 折叠状态改变时的信息，仅在横屏状态下生效。 |
+| event | [OnFoldStatusChangeInfo](arkts-arkui-folderstack-comp-onfoldstatuschangeinfo-i.md) | 是 | 折叠状态改变时的信息。 |

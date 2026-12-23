@@ -4,7 +4,7 @@
 export declare type ToolBarStateCallback = (state: ToolBarState) => void
 ```
 
-工具栏状态变化时的回调。
+工具栏状态变化回调类型。
 
 **起始版本：** 26.1.0
 
@@ -20,4 +20,4 @@ export declare type ToolBarStateCallback = (state: ToolBarState) => void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| state | [ToolBarState](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarstate-e.md) | 是 | 当前工具栏状态。 |
+| state | [ToolBarState](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarstate-e.md) | 是 | 切换完成后的新状态。 |

@@ -44,9 +44,9 @@ constructor(hideMode?: ToolBarHideMode, scroller?: Scroller, hideOffsetThreshold
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| hideMode | [ToolBarHideMode](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarhidemode-e.md) | 否 | 初始隐藏模式。 |
-| scroller | [Scroller](../arkts-components/arkts-arkui-scroll-comp-scroller-c.md) | 否 | 驱动显隐的滚动控制器。 |
-| hideOffsetThreshold | [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md) | 否 | 偏移阈值，默认单位为vp。 |
+| hideMode | [ToolBarHideMode](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarhidemode-e.md) | 否 | 初始隐藏模式。<br>默认值：ToolBarHideMode.DEFAULT。 |
+| scroller | [Scroller](../arkts-components/arkts-arkui-scroll-comp-scroller-c.md) | 否 | 驱动显隐的滚动控制器。<br>默认值：undefined，表示无滚动控制器。 |
+| hideOffsetThreshold | [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md) | 否 | 偏移阈值，默认单位为vp。<br>默认值：56vp。 |
 
 ## hideMode
 
@@ -54,7 +54,7 @@ constructor(hideMode?: ToolBarHideMode, scroller?: Scroller, hideOffsetThreshold
 hideMode: ToolBarHideMode
 ```
 
-当前隐藏模式。默认值：ToolBarHideMode.DEFAULT。
+当前隐藏模式。<br>默认值：ToolBarHideMode.DEFAULT。<br>异常值按默认值处理。<br>
 
 **类型：** [ToolBarHideMode](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarhidemode-e.md)
 
@@ -76,7 +76,7 @@ hideMode: ToolBarHideMode
 hideOffsetThreshold: LengthMetrics
 ```
 
-触发隐藏/显示的滚动偏移阈值。默认值：56vp。
+触发隐藏/显示的滚动偏移阈值。<br>默认值：56vp。<br>异常值按默认值处理。
 
 **类型：** [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md)
 
@@ -156,7 +156,7 @@ readonly onWillScroll: OnWillScrollCallback
 scroller?: Scroller
 ```
 
-驱动显隐的滚动控制器。默认值：undefined，表示无滚动控制器。
+驱动显隐的滚动控制器。<br>默认值：undefined，表示无滚动控制器。
 
 **类型：** [Scroller](../arkts-components/arkts-arkui-scroll-comp-scroller-c.md)
 

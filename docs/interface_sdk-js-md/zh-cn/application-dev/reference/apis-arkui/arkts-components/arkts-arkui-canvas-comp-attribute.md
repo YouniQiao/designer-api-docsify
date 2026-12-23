@@ -28,17 +28,9 @@ declare class CanvasAttribute extends CommonMethod<CanvasAttribute>
 enableAnalyzer(enable: boolean)
 ```
 
-设置组件支持AI分析，当前支持主体识别、文字识别和对象查找等功能，支持[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)动态设置属性方法。
-
-需要搭配[CanvasRenderingContext2D](arkts-arkui-canvas-comp-canvasrenderingcontext2d-c.md)中的StartImageAnalyzer和StopImageAnalyzer一起使用。
-
-不能和[overlay](arkts-arkui-common-comp-commonmethod-c.md#overlay)属性同时使用，两者同时设置时overlay中CustomBuilder属性将失效。该特性依赖设备能力。
-
-> **说明：** 
+设置组件支持AI分析，当前支持主体识别、文字识别和对象查找等功能，支持[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)动态设置属性方法。需要搭配[CanvasRenderingContext2D](arkts-arkui-canvas-comp-canvasrenderingcontext2d-c.md)中的startImageAnalyzer和stopImageAnalyzer一起使用。不能和[overlay](arkts-arkui-common-comp-commonmethod-c.md#overlay)属性同时使用，两者同时设置时[overlay](arkts-arkui-common-comp-commonmethod-c.md#overlay)中CustomBuilder属性将失效。该特性依赖设备能力，可通过ImageAnalyzerController.getImageAnalyzerSupportTypes接口查询设备支持的分析类型。 &gt;**说明：** 
 > 
-> 从API version 20开始，该接口支持在
-> [attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)
-> 中调用。
+> 从API version 20开始，该接口支持在[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)中调用。
 
 **起始版本：** 12
 
@@ -54,7 +46,7 @@ enableAnalyzer(enable: boolean)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| enable | boolean | 是 | 组件支持AI分析，需要组件内容支持主体识别、文字识别或对象查找。<br>设置为true时，组件可进行AI分析，设置为false时，组件不可进行AI分析。<br>异常值null和undefined按默认值处理。<br>默认值：false |
+| enable | boolean | 是 | 设置组件是否开启AI分析功能，开启时需要组件内容支持主体识别、文字识别或对象查找。<br>设置为true时，组件可进行AI分析，设置为false时，组件不可进行AI分析。<br>异常值null和undefined按false处理。<br>默认值：false |
 
 ## onReady
 

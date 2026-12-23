@@ -4,7 +4,7 @@
 export class ToolBarConfigs
 ```
 
-工具栏的可观察配置存储，与[ToolBarParams](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarparams-i.md)对应。
+定义单个工具栏的完整配置。
 
 **起始版本：** 26.1.0
 
@@ -26,7 +26,7 @@ import { ToolBarState, DockArea, DockCornerMode, ToolBarSafeAreaMode, Handedness
 constructor(params: ToolBarParams)
 ```
 
-工具栏配置ToolBarConfigs的构造函数。
+ToolBarConfigs的构造函数。
 
 **起始版本：** 26.1.0
 
@@ -42,7 +42,7 @@ constructor(params: ToolBarParams)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| params | [ToolBarParams](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarparams-i.md) | 是 | 工具栏构造参数。 |
+| params | [ToolBarParams](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarparams-i.md) | 是 | 单个工具栏的配置参数。 |
 
 ## advancedToolBarModifier
 
@@ -50,7 +50,7 @@ constructor(params: ToolBarParams)
 advancedToolBarModifier: AdvancedToolBarV2Modifier
 ```
 
-高级工具栏的修改器。
+高级工具栏属性，用于设置主轴长度、交叉轴长度、布局方向、工具栏样式和溢出菜单样式。<br>
 
 **类型：** [AdvancedToolBarV2Modifier](arkts-arkui-arkui-advanced-toolbarv2-advancedtoolbarv2modifier-c.md)
 
@@ -72,7 +72,7 @@ advancedToolBarModifier: AdvancedToolBarV2Modifier
 callbacks?: ToolBarCallbacks
 ```
 
-工具栏回调合集。
+工具栏回调集合。<br>默认值：undefined，即不注册回调。<br>
 
 **类型：** [ToolBarCallbacks](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarcallbacks-c.md)
 
@@ -94,7 +94,7 @@ callbacks?: ToolBarCallbacks
 controller?: ToolBarController
 ```
 
-工具栏控制器。
+工具栏控制器，用于命令式切换状态、停靠和查询当前状态。<br>默认值：undefined，即不传入控制器。需要主动控制工具栏时，应传入由开发者持有的控制器实例。
 
 **类型：** [ToolBarController](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarcontroller-c.md)
 
@@ -114,7 +114,7 @@ controller?: ToolBarController
 floatingConfigs?: ToolBarFloatingConfigs
 ```
 
-高级工具栏的浮动配置。
+悬浮行为配置，包括拖拽开关、可停靠热区、角热区类型和最小化配置。<br>默认值：undefined，即使用默认悬浮行为。<br>
 
 **类型：** [ToolBarFloatingConfigs](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarfloatingconfigs-c.md)
 
@@ -136,7 +136,7 @@ floatingConfigs?: ToolBarFloatingConfigs
 hideController?: ToolBarHideController
 ```
 
-用于控制工具栏显隐的控制器。
+用于控制工具栏显隐的控制器。<br>默认值：undefined，即不控制工具栏显隐。<br>
 
 **类型：** [ToolBarHideController](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarhidecontroller-c.md)
 
@@ -156,7 +156,7 @@ hideController?: ToolBarHideController
 initialParams: ToolBarInitialParams
 ```
 
-高级工具栏的初始位置。
+工具栏初始停靠位置、布局和状态。
 
 **类型：** [ToolBarInitialParams](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarinitialparams-i.md)
 
@@ -176,7 +176,7 @@ initialParams: ToolBarInitialParams
 toolBarList: AdvancedToolBarV2Item[]
 ```
 
-要显示的高级工具栏项列表。
+工具栏子项列表，子项能力与普通ToolBarV2高级工具栏一致。<br>
 
 **类型：** [AdvancedToolBarV2Item](arkts-arkui-arkui-advanced-toolbarv2-advancedtoolbarv2item-c.md)[]
 

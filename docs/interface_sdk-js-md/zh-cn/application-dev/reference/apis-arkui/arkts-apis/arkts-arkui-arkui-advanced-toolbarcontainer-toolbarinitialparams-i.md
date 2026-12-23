@@ -4,7 +4,7 @@
 export interface ToolBarInitialParams
 ```
 
-工具栏初始位置参数，指定创建时的停靠区域、方向和状态。
+定义工具栏的初始停靠位置、布局和状态。
 
 **起始版本：** 26.1.0
 
@@ -24,7 +24,7 @@ import { ToolBarState, DockArea, DockCornerMode, ToolBarSafeAreaMode, Handedness
 direction?: Axis
 ```
 
-工具栏初始停靠方向。默认与吸附的边保持方向一致。
+初始布局方向。停靠到TOP或BOTTOM时为Axis.Horizontal，停靠到LEFT或RIGHT时为Axis.Vertical。<br>默认值：Axis.Horizontal。
 
 **类型：** [Axis](arkts-arkui-axis-e.md)
 
@@ -44,7 +44,7 @@ direction?: Axis
 dockArea: DockArea
 ```
 
-工具栏初始停靠的区域。
+初始停靠位置，支持四条边和四个角。
 
 **类型：** [DockArea](arkts-arkui-arkui-advanced-toolbarcontainer-dockarea-e.md)
 
@@ -64,7 +64,7 @@ dockArea: DockArea
 state?: ToolBarState
 ```
 
-工具栏初始状态。默认值：[FLOATING](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarstate-e.md#floating)。
+初始状态。<br>默认值：ToolBarState.FLOATING。
 
 **类型：** [ToolBarState](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarstate-e.md)
 

@@ -4,17 +4,21 @@
 declare class CanvasRenderingContext2D extends CanvasRenderer
 ```
 
-CanvasRenderingContext2D对象与Canvas组件绑定后，可在Canvas组件上绘制，绘制对象可以是形状、文本、图片等。
+CanvasRenderingContext2D是Canvas组件的2D绘图上下文对象，用于在Canvas组件上进行自定义绘图。支持绘制形状（矩形、圆形、椭圆、路径等）、文本、图片、渐变、阴影等多种绘制类型，适用于数据可视化、游戏开发、图像编辑、自定义UI绘制等场景。通过该对象，开发者可以灵活控制绘制过程，实现复杂的2D图形效果。
 
 > **说明：** 
 > 
 > * 建议使用时将CanvasRenderingContext2D对象与Canvas组件封装到同一个自定义组件中，保证两者一一对应且生命周期保持一致。
 > 
-> * 本文绘制接口在调用时会存入被关联的Canvas组件的指令队列中。仅当当前帧进入渲染阶段且关联的Canvas组件处于可见状态时，这些指令才会从队列中被提取并执行。因此，在Canvas组件不可见的情况下，应尽量避免频繁调用绘制接口，以防止指令在队列中堆积，从而避免内存占用过大的问题。
+> * 本文绘制接口在调用时会存入被关联的Canvas组件的指令队列中。仅当当前帧进入渲染阶段且关联的Canvas组件处于可见状态时，这些指令才会从队列中被提取并执行。因此，在Canvas组件不可见的情况下，应尽量避免频繁调用绘制接口，以防止指令在队列中堆积，从而避免内存占用过大的问题，具体示例请参考控制在画布组件不可见时不进行绘制。
 > 
 > * beginPath、moveTo、lineTo、closePath、bezierCurveTo、quadraticCurveTo、arc、arcTo、ellipse、rect和roundRect接口只能对CanvasRenderingContext2D中的路径生效，无法对OffscreenCanvasRenderingContext2D和Path2D对象中设置的路径生效。
 > 
-> * Canvas组件的宽或高超过8000px时使用CPU渲染，会导致性能明显下降。
+> * Canvas组件的宽或高超过8000px时使用CPU渲染，会导致性能明显下降，此时推荐使用自定义渲染节点 (RenderNode)。
+> 
+> * 图形变换接口(rotate、scale、transform、setTransform、translate)与getPixelMap/getImageData/toDataURL接口在不同帧执行时，后者创建出来的内容没有图形变换效果。
+> 
+> * 支持使用画布绘制通用方法和设置画布绘制通用属性。
 
 **继承/实现关系：** CanvasRenderingContext2D extends [CanvasRenderer](arkts-arkui-canvas-comp-canvasrenderer-c.md)
 
@@ -30,7 +34,11 @@ CanvasRenderingContext2D对象与Canvas组件绑定后，可在Canvas组件上�
 constructor(settings?: RenderingContextSettings)
 ```
 
-构造Canvas画布对象，支持配置CanvasRenderingContext2D对象的参数。
+构造Canvas画布对象，支持配置CanvasRenderingContext2D对象的参数。 
+> **说明：** 
+> 
+> 建议使用时将CanvasRenderingContext2D对象与Canvas组件封装到同一个自定义组件中，
+> 保证两者一一对应且生命周期保持一致。
 
 **起始版本：** 8
 
@@ -48,7 +56,7 @@ constructor(settings?: RenderingContextSettings)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| settings | [RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md) | 否 | 用来配置CanvasRenderingContext2D对象的参数，见[RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md)。<br>异常值undefined和null按[RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md)的默认值处理。 |
+| settings | [RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md) | 否 | 用于配置CanvasRenderingContext2D对象的参数，当需要开启抗锯齿等高级配置时传入此参数，不传入时使用默认配置（不开启抗锯齿）。见RenderingContextSettings。<br>异常值undefined和null按RenderingContextSettings的默认值处理。 |
 
 ## constructor
 
@@ -56,7 +64,11 @@ constructor(settings?: RenderingContextSettings)
 constructor(settings?: RenderingContextSettings, unit?: LengthMetricsUnit)
 ```
 
-构造Canvas画布对象，支持配置CanvasRenderingContext2D对象的参数和单位模式。
+构造Canvas画布对象，支持配置CanvasRenderingContext2D对象的参数和单位模式。 
+> **说明：** 
+> 
+> 建议使用时将CanvasRenderingContext2D对象与Canvas组件封装到同一个自定义组件中，
+> 保证两者一一对应且生命周期保持一致。
 
 **起始版本：** 12
 
@@ -74,8 +86,8 @@ constructor(settings?: RenderingContextSettings, unit?: LengthMetricsUnit)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| settings | [RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md) | 否 | 用来配置CanvasRenderingContext2D对象的参数，见[RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md)。<br>异常值undefined和null按[RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md)的默认值处理。 |
-| unit | [LengthMetricsUnit](../arkts-apis/arkts-arkui-graphics-lengthmetricsunit-e.md) | 否 | 用来配置CanvasRenderingContext2D对象的单位模式，配置后无法更改。<br>异常值undefined、NaN和Infinity按默认值处理。<br>默认值：DEFAULT。 |
+| settings | [RenderingContextSettings](arkts-arkui-canvas-comp-renderingcontextsettings-c.md) | 否 | 用于配置CanvasRenderingContext2D对象的参数，当需要开启抗锯齿等高级配置时传入此参数，不传入时使用默认配置（不开启抗锯齿）。见RenderingContextSettings。<br>异常值undefined和null按RenderingContextSettings的默认值处理。 |
+| unit | [LengthMetricsUnit](../arkts-apis/arkts-arkui-graphics-lengthmetricsunit-e.md) | 否 | 用于配置CanvasRenderingContext2D对象的单位模式，配置后无法更改。DEFAULT（默认vp单位，适合大多数场景）、PX（px像素单位，适合需要精确像素控制的场景）。<br>异常值undefined、NaN和Infinity按默认值处理。<br>默认值：DEFAULT |
 
 **示例**
 
@@ -212,8 +224,8 @@ off(type: 'onAttach', callback?: Callback<void>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'onAttach' | 是 | 取消订阅CanvasRenderingContext2D与Canvas组件发生绑定的回调。<br>异常值undefined或null按无效值处理。 |
-| callback | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;void&gt; | 否 | 为空表示取消所有订阅CanvasRenderingContext2D与Canvas组件发生绑定后触发的回调。非空则取消订阅发生绑定对应的回调。<br>异常值undefined或null按无效值处理。 |
+| type | 'onAttach' | 是 | 取消订阅CanvasRenderingContext2D与Canvas组件发生绑定的事件类型，固定为'onAttach'。<br>异常值undefined或null按无效值处理。 |
+| callback | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;void&gt; | 否 | 为空表示取消所有订阅CanvasRenderingContext2D与Canvas组件发生绑定后触发的回调。<br>非空则取消订阅发生绑定对应的回调。<br>异常值undefined或null按无效值处理。 |
 
 **错误码：**
 
@@ -243,8 +255,8 @@ off(type: 'onDetach', callback?: Callback<void>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'onDetach' | 是 | 取消订阅CanvasRenderingContext2D与Canvas组件解除绑定的回调。<br>异常值undefined或null按无效值处理。 |
-| callback | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;void&gt; | 否 | 为空代表取消所有订阅CanvasRenderingContext2D与Canvas组件解除绑定后触发的回调。非空代表取消订阅解除绑定对应的回调。<br>异常值undefined或null按无效值处理。 |
+| type | 'onDetach' | 是 | 取消订阅CanvasRenderingContext2D与Canvas组件解除绑定的事件类型，固定为'onDetach'。<br>异常值undefined或null按无效值处理。 |
+| callback | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;void&gt; | 否 | 为空代表取消所有订阅CanvasRenderingContext2D与Canvas组件解除绑定后触发的回调。<br>非空代表取消订阅解除绑定对应的回调。<br>异常值undefined或null按无效值处理。 |
 
 **错误码：**
 
@@ -351,19 +363,15 @@ struct AttachDetachExample {
 on(type: 'onAttach', callback: Callback<void>): void
 ```
 
-订阅CanvasRenderingContext2D与Canvas组件发生绑定的场景。
-
+订阅CanvasRenderingContext2D与Canvas组件发生绑定的场景。 
 > **说明：** 
 > 
-> CanvasRenderingContext2D对象在同一时间只能与一个Canvas组件绑定。
-> 当CanvasRenderingContext2D对象和Canvas组件发生绑定时，会触发'onAttach'回调，
-> 表示可以获取到[canvas](#canvas)。
-> 避免在'onAttach'中执行绘制方法，应保证Canvas组件已经
-> [onReady](arkts-arkui-canvas-comp-attribute.md#onready)
-> 再进行绘制。
-> 触发'onAttach'回调的一般场景：
-> 1、Canvas组件创建时绑定CanvasRenderingContext2D对象；
-> 2、CanvasRenderingContext2D对象新绑定一个Canvas组件时。
+> CanvasRenderingContext2D对象在同一时间只能与一个Canvas组件绑定。<br>
+> 当CanvasRenderingContext2D对象和Canvas组件发生绑定时，会触发'onAttach'回调，表示可以获取到canvas。<br>
+> 避免在'onAttach'中执行绘制方法，应保证Canvas组件已经'onReady'再进行绘制。<br>
+> 触发'onAttach'回调的一般场景：<br>
+> 1. Canvas组件创建时绑定CanvasRenderingContext2D对象；<br>
+> 2. CanvasRenderingContext2D对象新绑定一个Canvas组件时。
 
 **起始版本：** 13
 
@@ -379,7 +387,7 @@ on(type: 'onAttach', callback: Callback<void>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'onAttach' | 是 | 订阅CanvasRenderingContext2D与Canvas组件发生绑定的回调。<br>异常值undefined或null按无效值处理。 |
+| type | 'onAttach' | 是 | 订阅CanvasRenderingContext2D与Canvas组件发生绑定的事件类型，固定为'onAttach'。<br>异常值undefined或null按无效值处理。 |
 | callback | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;void&gt; | 是 | 订阅CanvasRenderingContext2D与Canvas组件发生绑定后触发的回调。<br>异常值undefined或null按无效值处理。 |
 
 **错误码：**
@@ -394,15 +402,13 @@ on(type: 'onAttach', callback: Callback<void>): void
 on(type: 'onDetach', callback: Callback<void>): void
 ```
 
-订阅CanvasRenderingContext2D与Canvas组件解除绑定的场景。
-
+订阅CanvasRenderingContext2D与Canvas组件解除绑定的场景。 
 > **说明：** 
 > 
-> 当CanvasRenderingContext2D对象和Canvas组件解除绑定时，会触发'onDetach'回调，
-> 表示应停止绘制行为。
-> 触发'onDetach'回调的一般场景：
-> 1、Canvas组件销毁时解除绑定CanvasRenderingContext2D对象；
-> 2、CanvasRenderingContext2D对象新绑定一个Canvas组件，会先解除已有的绑定。
+> 当CanvasRenderingContext2D对象和Canvas组件解除绑定时，会触发'onDetach'回调，表示应停止绘制行为。<br>
+> 触发'onDetach'回调的一般场景：<br>
+> 1. Canvas组件销毁时解除绑定CanvasRenderingContext2D对象；<br>
+> 2. CanvasRenderingContext2D对象新绑定一个Canvas组件，会先解除已有的绑定。
 
 **起始版本：** 13
 
@@ -418,7 +424,7 @@ on(type: 'onDetach', callback: Callback<void>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | 'onDetach' | 是 | 订阅CanvasRenderingContext2D与Canvas组件解除绑定的回调。<br>异常值undefined或null按无效值处理。 |
+| type | 'onDetach' | 是 | 订阅CanvasRenderingContext2D与Canvas组件解除绑定的事件类型，固定为'onDetach'。<br>异常值undefined或null按无效值处理。 |
 | callback | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;void&gt; | 是 | 订阅CanvasRenderingContext2D与Canvas组件解除绑定后触发的回调。<br>异常值undefined或null按无效值处理。 |
 
 **错误码：**
@@ -573,7 +579,7 @@ struct ImageAnalyzerExample {
 toDataURL(type?: string, quality?: any): string
 ```
 
-生成一个包含图片展示的URL，该接口存在内存拷贝行为，高耗时，应避免频繁使用。
+生成一个包含图片展示的Data URL，该接口存在内存拷贝行为，高耗时，应避免频繁使用。
 
 **起始版本：** 8
 
@@ -591,8 +597,8 @@ toDataURL(type?: string, quality?: any): string
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | string | 否 | 用于指定图像格式。<br>可选参数为："image/png"（无损压缩，适合需要精确像素的场景）、"image/jpeg"（有损压缩，适合照片类图像）、"image/webp"（高效压缩，适合网络传输场景）。<br>异常值undefined或null按默认值处理。<br>默认值：image/png |
-| quality | any | 否 | 在指定图片格式为image/jpeg或image/webp的情况下，可以从0到1的区间内选择图片的质量，0-0.5适合快速传输或低带宽场景，0.6-0.8适合普通场景，0.9-1.0适合高质量需求。如果超出取值范围，将会使用默认值0.92。<br>异常值undefined、null、NaN和Infinity按默认值处理。<br>默认值：0.92 |
+| type | string | 否 | 用于指定图像格式。<br>可选参数为："image/png"，"image/jpeg"，"image/webp"。<br>异常值undefined或null按默认值处理。<br>默认值：image/png |
+| quality | any | 否 | 在指定图片格式为image/jpeg或image/webp的情况下，可以从0到1的区间内选择图片的质量，取值范围[0, 1]。如果超出取值范围，将会使用默认值0.92。<br>异常值undefined、null、NaN和Infinity按默认值处理。<br>默认值：0.92 |
 
 **返回值：**
 
@@ -637,7 +643,7 @@ struct CanvasExample {
 readonly canvas: FrameNode
 ```
 
-获取和CanvasRenderingContext2D关联的Canvas组件的FrameNode实例。可用于监听关联Canvas组件的可见状态。<br>默认值：null。
+获取和CanvasRenderingContext2D关联的Canvas组件的FrameNode实例，可用于监听关联的Canvas组件的可见状态。<br>默认值：null
 
 **类型：** [FrameNode](arkts-arkui-canvas-comp-framenode-t.md)
 
@@ -657,9 +663,7 @@ readonly canvas: FrameNode
 readonly height: number
 ```
 
-**CanvasRenderingContext2D**的组件高度。
-
-默认单位为vp。
+CanvasRenderingContext2D的组件高度。<br>默认单位：vp
 
 **类型：** number
 
@@ -681,9 +685,7 @@ readonly height: number
 readonly width: number
 ```
 
-**CanvasRenderingContext2D**的组件宽度。
-
-默认单位为vp。
+CanvasRenderingContext2D的组件宽度。<br>默认单位：vp
 
 **类型：** number
 

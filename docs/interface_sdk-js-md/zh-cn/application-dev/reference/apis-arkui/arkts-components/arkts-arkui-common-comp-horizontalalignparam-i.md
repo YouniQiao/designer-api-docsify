@@ -4,7 +4,10 @@
 declare interface HorizontalAlignParam
 ```
 
-定义相对容器的水平对齐规则。
+定义在相对布局组件中子组件在水平方向上的对齐规则。 
+> **说明：** 
+> 
+> 为规范匿名对象的定义，从API version 23开始，修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。 @interface HorizontalAlignParam
 
 **起始版本：** 23
 
@@ -18,7 +21,7 @@ declare interface HorizontalAlignParam
 align: HorizontalAlign
 ```
 
-设置相对于锚点组件的水平对齐方式。
+设置相对于锚点组件的横向对齐方式。
 
 **类型：** [HorizontalAlign](../arkts-apis/arkts-arkui-horizontalalign-e.md)
 

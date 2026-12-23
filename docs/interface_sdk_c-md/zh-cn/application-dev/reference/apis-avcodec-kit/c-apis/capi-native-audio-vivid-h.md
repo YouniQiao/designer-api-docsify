@@ -95,6 +95,8 @@ OH_AVErrCode OH_AudioVividMetaBuilder_Create(OH_AudioVividMetaBuilder **builder,
 
 **起始版本：** 26.0.0
 
+**资源释放：** [OH_AudioVividMetaBuilder_Destroy()](#oh_audiovividmetabuilder_destroy)
+
 **参数：**
 
 | 参数项 | 描述 |
@@ -276,6 +278,8 @@ OH_AVErrCode OH_AudioVividMetaBuilder_CreateEmptyBuilder(OH_AudioVividMetaBuilde
 **系统能力：** SystemCapability.Multimedia.Media.Core
 
 **起始版本：** 26.0.0
+
+**资源释放：** [OH_AudioVividMetaBuilder_Destroy()](#oh_audiovividmetabuilder_destroy)
 
 **参数：**
 

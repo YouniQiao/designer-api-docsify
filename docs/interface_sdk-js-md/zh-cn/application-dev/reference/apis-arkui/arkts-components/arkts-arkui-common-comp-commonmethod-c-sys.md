@@ -180,7 +180,15 @@ markLayeredRender(value: boolean | undefined): T
 safeAreaInset(options?: SafeAreaInsetOptions): T
 ```
 
-在组件的一个或多个边缘放置自定义内容，并按其实际占用为主体内容留出组件级安全区域。适用于边缘工具栏、操作区或占位内容。再次调用时整体替换四边配置，未提供的边不保留旧内容。内容从宿主普通 `padding` 的内边界附着；同宿主同物理边的有效安全区取已有 `safeAreaPadding`与边缘内容占用的较大值，不将两者相加。跨祖先和系统安全区沿用既有累计规则。计算组件在垂直于附着边方向上的自适应尺寸时，会计入有效安全区。
+在组件的一个或多个边缘放置自定义内容，并按其实际占用为主体内容留出组件级安全区域。
+
+适用于边缘工具栏、操作区或占位内容。再次调用时整体替换四边配置，未提供的边不保留旧内容。未提供的边指本次options中省略对应属性的边。
+
+基本用法参见示例1，与滚动容器组合使用参见示例4。多边内容的布局与重叠说明参见[SafeAreaInsetOptions](arkts-arkui-common-comp-safeareainsetoptions-i-sys.md)。
+
+内容从宿主普通padding的内边界附着；同宿主同物理边的有效安全区取已有[safeAreaPadding](arkts-arkui-common-comp-commonmethod-c.md#safeareapadding)与边缘内容占用的较大值，不将两者相加。跨祖先和系统安全区沿用既有safeAreaPadding的累计规则。
+
+组件采用自适应尺寸时，top、bottom对应的有效组件级安全区域计入高度，start、end对应的有效组件级安全区域计入宽度。自适应高度的计算参见示例5。
 
 **起始版本：** 26.1.0
 

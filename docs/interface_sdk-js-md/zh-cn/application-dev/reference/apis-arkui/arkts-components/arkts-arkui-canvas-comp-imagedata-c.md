@@ -8,8 +8,8 @@ ImageData对象用于存储Canvas渲染的像素数据，支持对像素进行�
 
 > **说明：** 
 > 
-> 创建ImageData时，宽高不超过16384px，最大面积不超过16000px*16000px，超过最大面积则无法正常绘制。
-> 当创建面积超过536870911px时，返回值的width和height均为0px，data为undefined。
+> 创建ImageData时，宽高不超过16384px，面积不超过16000px*16000px。超过该面积限制时无法正常绘制；
+> 当创建面积超过536870911平方像素时，返回值的width和height均为0px，data为undefined。
 
 **起始版本：** 8
 
@@ -23,7 +23,7 @@ ImageData对象用于存储Canvas渲染的像素数据，支持对像素进行�
 constructor(width: number, height: number, data?: Uint8ClampedArray)
 ```
 
-创建宽为width，高为height，像素为data的ImageData，如果data未定义，则填充值全为0的一维数组。
+创建宽为width，高为height，像素数据为data的ImageData，如果data未定义，则填充值全为0的一维数组。创建时宽高不超过16384px，最大面积不超过16000px*16000px，超过最大面积则无法正常绘制。当创建面积超过536870911平方像素时，返回值的width和height均为0px，data为undefined。
 
 **起始版本：** 8
 
@@ -41,9 +41,9 @@ constructor(width: number, height: number, data?: Uint8ClampedArray)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| width | number | 是 | 矩形区域宽度，单位由unit参数决定，默认单位为vp。宽高不超过16384px，最大面积不超过16000px*16000px，超过最大面积则无法正常绘制。当创建面积超过536870911平方像素时，返回对象的width和height为0，data为undefined。<br>异常值NaN、Infinity、负数和0按0处理。 |
-| height | number | 是 | 矩形区域高度，单位由unit参数决定，默认单位为vp。宽高不超过16384px，最大面积不超过16000px*16000px，超过最大面积则无法正常绘制。当创建面积超过536870911平方像素时，返回对象的width和height为0，data为undefined。<br>异常值NaN、Infinity、负数和0按0处理。 |
-| data | [Uint8ClampedArray](../../apis-arkts/arkts-apis/arkts-arkts-collections-uint8clampedarray-c.md) | 否 | 一维数组，保存了RGBA格式的像素数据，每个像素占4字节，依次为R、G、B、A，数据值范围为0到255。当需要自定义ImageData的像素数据时传入此参数，如需要对图像进行像素级别的处理或修改。<br>传入异常值undefined时，data为undefined。<br>默认值：值全为0的一维数组。 |
+| width | number | 是 | 矩形区域宽度，单位为vp。宽高不超过16384px，最大面积不超过16000px*16000px，超过最大面积则无法正常绘制。当创建面积超过536870911平方像素时，返回对象的width和height为0，data为undefined。<br>异常值NaN、Infinity、负数和0按0处理。 |
+| height | number | 是 | 矩形区域高度，单位为vp。宽高不超过16384px，最大面积不超过16000px*16000px，超过最大面积则无法正常绘制。当创建面积超过536870911平方像素时，返回对象的width和height为0，data为undefined。<br>异常值NaN、Infinity、负数和0按0处理。 |
+| data | [Uint8ClampedArray](../../apis-arkts/arkts-apis/arkts-arkts-collections-uint8clampedarray-c.md) | 否 | 一维数组，保存了RGBA格式的像素数据，每个像素占4字节，依次为R、G、B、A，数据值范围为0到255。数组长度必须为width × height × 4。当需要自定义ImageData的像素数据时传入此参数，如需要对图像进行像素级的处理或修改。传入异常值undefined时，data为undefined。<br>默认值：值全为0的一维数组 |
 
 ## constructor
 
@@ -51,7 +51,7 @@ constructor(width: number, height: number, data?: Uint8ClampedArray)
 constructor(width: number, height: number, data?: Uint8ClampedArray, unit?: LengthMetricsUnit)
 ```
 
-创建宽为width，高为height，像素为data的ImageData，如果data未定义，则填充值全为0的一维数组，支持使用unit配置ImageData对象的单位模式。
+创建宽为width，高为height，像素数据为data的ImageData，如果data未定义，则填充值全为0的一维数组，支持使用unit配置ImageData对象的单位模式。创建时宽高不超过16384px，最大面积不超过16000px*16000px，超过最大面积则无法正常绘制。当创建面积超过536870911平方像素时，返回值的width和height均为0px，data为undefined。异常值NaN、Infinity、负数和0按0处理。当需要使用vp单位实现响应式布局或适配不同屏幕密度时，可通过unit参数指定单位模式。
 
 **起始版本：** 12
 
@@ -71,7 +71,7 @@ constructor(width: number, height: number, data?: Uint8ClampedArray, unit?: Leng
 | --- | --- | --- | --- |
 | width | number | 是 | 矩形区域宽度，单位由unit参数决定，默认单位为vp。宽高不超过16384px，最大面积不超过16000px*16000px，超过最大面积则无法正常绘制。当创建面积超过536870911平方像素时，返回对象的width和height为0，data为undefined。<br>异常值NaN、Infinity、负数和0按0处理。 |
 | height | number | 是 | 矩形区域高度，单位由unit参数决定，默认单位为vp。宽高不超过16384px，最大面积不超过16000px*16000px，超过最大面积则无法正常绘制。当创建面积超过536870911平方像素时，返回对象的width和height为0，data为undefined。<br>异常值NaN、Infinity、负数和0按0处理。 |
-| data | [Uint8ClampedArray](../../apis-arkts/arkts-apis/arkts-arkts-collections-uint8clampedarray-c.md) | 否 | 一维数组，保存了RGBA格式的像素数据，每个像素占4字节，依次为R、G、B、A，数据值范围为0到255。当需要自定义ImageData的像素数据时传入此参数，如需要对图像进行像素级别的处理或修改。 |
+| data | [Uint8ClampedArray](../../apis-arkts/arkts-apis/arkts-arkts-collections-uint8clampedarray-c.md) | 否 | 一维数组，保存了RGBA格式的像素数据，每个像素占4字节，依次为R、G、B、A，数据值范围为0到255。当需要自定义ImageData的像素数据时传入此参数，如需要对图像进行像素级别的处理或修改。<br>传入异常值undefined时，data为undefined。<br>默认值：值全为0的一维数组。 |
 | unit | [LengthMetricsUnit](../arkts-apis/arkts-arkui-graphics-lengthmetricsunit-e.md) | 否 | 用来配置ImageData对象的单位模式，配置后无法动态更改，配置方法同[CanvasRenderingContext2D](arkts-arkui-canvas-comp-canvasrenderingcontext2d-c.md)。当需要使用vp单位实现响应式布局或适配不同屏幕密度时传入此参数。<br>异常值undefined、NaN和Infinity按默认值处理。<br>默认值：DEFAULT。 |
 
 ## data
@@ -80,11 +80,7 @@ constructor(width: number, height: number, data?: Uint8ClampedArray, unit?: Leng
 readonly data: Uint8ClampedArray
 ```
 
-一维数组，保存了RGBA格式的像素数据，每个像素占4字节，依次为R、G、B、A，数据值范围为0到255。 
-> **说明：** 
-> 
-> 可使用[px2vp](../arkts-apis/arkts-arkui-arkui-uicontext-uicontext-c.md#px2vp)
-> 接口进行单位转换。
+一维数组，保存了RGBA格式的像素数据，每个像素占4字节，依次为R、G、B、A，数据值范围为0到255。
 
 **类型：** [Uint8ClampedArray](../../apis-arkts/arkts-apis/arkts-arkts-collections-uint8clampedarray-c.md)
 
@@ -106,11 +102,7 @@ readonly data: Uint8ClampedArray
 readonly height: number
 ```
 
-矩形区域实际像素高度。<br>单位为px。 
-> **说明：** 
-> 
-> 可使用[px2vp](../arkts-apis/arkts-arkui-arkui-uicontext-uicontext-c.md#px2vp)
-> 接口进行单位转换。
+矩形区域实际像素高度。<br>单位为px。
 
 **类型：** number
 
@@ -133,11 +125,6 @@ readonly width: number
 ```
 
 矩形区域实际像素宽度。<br>单位为px。
-
-> **说明：** 
-> 
-> 可使用[px2vp](../arkts-apis/arkts-arkui-arkui-uicontext-uicontext-c.md#px2vp)
-> 接口进行单位转换。
 
 **类型：** number
 

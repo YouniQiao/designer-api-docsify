@@ -4,7 +4,7 @@
 export interface ToolBarSafeAreaOptions
 ```
 
-配置工具栏各边安全区避让模式的选项。
+定义业务内容在容器四条边上的避让策略。
 
 **起始版本：** 26.1.0
 
@@ -24,7 +24,7 @@ import { ToolBarState, DockArea, DockCornerMode, ToolBarSafeAreaMode, Handedness
 bottom?: ToolBarSafeAreaMode
 ```
 
-底部边缘的安全区避让模式。
+下边的避让策略。<br>默认值：ToolBarSafeAreaMode.NONE。
 
 **类型：** [ToolBarSafeAreaMode](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarsafeareamode-e.md)
 
@@ -44,7 +44,7 @@ bottom?: ToolBarSafeAreaMode
 left?: ToolBarSafeAreaMode
 ```
 
-左侧边缘的安全区避让模式。
+左边的避让策略。<br>默认值：ToolBarSafeAreaMode.NONE。
 
 **类型：** [ToolBarSafeAreaMode](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarsafeareamode-e.md)
 
@@ -64,7 +64,7 @@ left?: ToolBarSafeAreaMode
 right?: ToolBarSafeAreaMode
 ```
 
-右侧边缘的安全区避让模式。
+右边的避让策略。<br>默认值：ToolBarSafeAreaMode.NONE。
 
 **类型：** [ToolBarSafeAreaMode](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarsafeareamode-e.md)
 
@@ -84,7 +84,7 @@ right?: ToolBarSafeAreaMode
 top?: ToolBarSafeAreaMode
 ```
 
-顶部边缘的安全区避让模式。
+上边的避让策略。<br>默认值：ToolBarSafeAreaMode.NONE。
 
 **类型：** [ToolBarSafeAreaMode](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarsafeareamode-e.md)
 

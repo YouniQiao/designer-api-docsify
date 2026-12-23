@@ -32,7 +32,7 @@ space为负数或者[justifyContent](arkts-arkui-column-comp-attribute.md#justif
 
 **说明：** 
 
-space取值是大于等于0的数字，或者可以转换为非负数字的字符串，或者可以转换为数字的Resource类型数据。
+space取值是大于等于0的数字，或者可以转换为非负数字的字符串，或者可以转换为数字的Resource类型数据，不支持设置百分比。
 
 **类型：** [SpaceType](arkts-arkui-column-comp-spacetype-t.md)
 

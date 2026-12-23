@@ -86,7 +86,7 @@ Whether the device is in the near field. The value **true** indicates that the d
 networkId: string
 ```
 
-Network ID of the device, which uniquely identifies a device on a distributed network and is used for device addressing during data sending. It is an alternative to UDID. Either of them can be used for data sending.
+Network ID of the device, which uniquely identifies a device on a distributed network and is used for device addressing during data sending. It may change with the network topology, and you are advised to obtain the network ID in real time before use.
 
 **Type:** string
 
@@ -106,7 +106,7 @@ Network ID of the device, which uniquely identifies a device on a distributed ne
 udid: string
 ```
 
-UDID of the device, which uniquely identifies a device and is used for device addressing during data sending. Different from the network ID, the UDID is a permanent and unique ID of a device and does not change with the network topology. They are alternative to each other and either of them can be used for data sending.
+UDID of the device, which uniquely identifies a device and is used for device addressing during data sending. The UDID is a permanent unique identifier of the device and does not change with the network topology. This field is valid only when the **ohos.permission.sec.ACCESS_UDID** permission is configured; otherwise, it is an empty string.
 
 **Type:** string
 

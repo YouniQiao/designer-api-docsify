@@ -6,6 +6,8 @@ declare interface SafeAreaInsetOptions
 
 组件四边的完整边缘内容配置。
 
+各边内容独立测量、定位，不会在交角处自动避让。内容尺寸或对齐位置使其相交时，会发生重叠；可通过调整内容尺寸或对齐方式避免重叠。参见示例2。
+
 **起始版本：** 26.1.0
 
 <!--Device-unnamed-declare interface SafeAreaInsetOptions--><!--Device-unnamed-declare interface SafeAreaInsetOptions-End-->

@@ -4,7 +4,7 @@
 declare type FrameNode = import('../api/arkui/FrameNode').FrameNode
 ```
 
-为Canvas导入FrameNode类型对象。
+为Canvas导入的FrameNode类型对象。
 
 **类型：** import('../api/arkui/FrameNode').FrameNode
 

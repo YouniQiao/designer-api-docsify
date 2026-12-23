@@ -4,20 +4,17 @@
 declare class Matrix2D
 ```
 
-用于画布绘制[CanvasRenderingContext2D](../arkts-components/arkts-arkui-canvas-comp-canvasrenderingcontext2d-c.md)、[OffscreenCanvasRenderingContext2D](../arkts-components/arkts-arkui-canvas-comp-offscreencanvasrenderingcontext2d-c.md)、[CanvasPattern](../arkts-components/arkts-arkui-canvas-comp-canvaspattern-i.md)和[Path2D](../arkts-components/arkts-arkui-canvas-comp-path2d-c.md)的矩阵对象，可以对矩阵进行缩放、旋转和平移等变换。
+用于[CanvasRenderingContext2D](../arkts-components/arkts-arkui-canvas-comp-canvasrenderingcontext2d-c.md)、[OffscreenCanvasRenderingContext2D](../arkts-components/arkts-arkui-canvas-comp-offscreencanvasrenderingcontext2d-c.md)、[CanvasPattern](../arkts-components/arkts-arkui-canvas-comp-canvaspattern-i.md)和[Path2D](../arkts-components/arkts-arkui-canvas-comp-path2d-c.md)图形变换的矩阵对象，可以对矩阵进行缩放、旋转和平移等变换。
 
 Matrix2D的使用场景包括：
 
-1. [CanvasRenderingContext2D](../arkts-components/arkts-arkui-canvas-comp-canvasrenderingcontext2d-c.md)和[OffscreenCanvasRenderingContext2D](../arkts-components/arkts-arkui-canvas-comp-offscreencanvasrenderingcontext2d-c.md)
-中调用[getTransform](../arkts-components/arkts-arkui-canvas-comp-canvasrenderer-c.md#gettransform)接口获取画布的图形变换矩阵Matrix2D对象，调用[setTransform](../arkts-components/arkts-arkui-canvas-comp-canvaspattern-i.md#settransform)接口对后续绘制内容进行Matrix2D对象对应的图形变换。
+1. [CanvasRenderingContext2D](../arkts-components/arkts-arkui-canvas-comp-canvasrenderingcontext2d-c.md)和
+[OffscreenCanvasRenderingContext2D](../arkts-components/arkts-arkui-canvas-comp-offscreencanvasrenderingcontext2d-c.md)中调用[getTransform](../arkts-components/arkts-arkui-canvas-comp-canvasrenderer-c.md#gettransform)接口获取画布的图形变换矩阵Matrix2D对象，调用setTransform接口对后续绘制内容进行Matrix2D对象对应的图形变换。
 
-2. [CanvasPattern](../arkts-components/arkts-arkui-canvas-comp-canvaspattern-i.md)中调用[setTransform](../arkts-components/arkts-arkui-canvas-comp-canvaspattern-i.md#settransform)接口对[CanvasPattern](../arkts-components/arkts-arkui-canvas-comp-canvaspattern-i.md)对象进行Matrix2D对象对应的图形变换。
+2. [CanvasPattern](../arkts-components/arkts-arkui-canvas-comp-canvaspattern-i.md)中调用setTransform接口对[CanvasPattern](../arkts-components/arkts-arkui-canvas-comp-canvaspattern-i.md)对象进行Matrix2D对象对
+应的图形变换。
 
-3. [Path2D](../arkts-components/arkts-arkui-canvas-comp-path2d-c.md)中调用[addPath](../arkts-components/arkts-arkui-canvas-comp-path2d-c.md#addpath)接口对[Path2D](../arkts-components/arkts-arkui-canvas-comp-path2d-c.md)对象进行Matrix2D对象对应的图形变换。
-
-> **说明：** 
-> 
-> 可使用[px2vp](../arkts-apis-uicontext-uicontext.md#px2vp12)接口进行单位转换。
+3. [Path2D](../arkts-components/arkts-arkui-canvas-comp-path2d-c.md)中调用addPath接口对[Path2D](../arkts-components/arkts-arkui-canvas-comp-path2d-c.md)对象进行Matrix2D对象对应的图形变换。
 
 **起始版本：** 8
 
@@ -69,7 +66,7 @@ constructor(unit: LengthMetricsUnit)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| unit | [LengthMetricsUnit](arkts-arkui-lengthmetricsunit-t.md) | 是 | 用来配置Matrix2D对象的单位模式，配置后无法动态更改，配置方法同[CanvasRenderingContext2D](../arkts-components/arkts-arkui-canvas-comp-canvasrenderingcontext2d-c.md)。<br>异常值NaN和Infinity按默认值处理。<br>默认值：DEFAULT |
+| unit | [LengthMetricsUnit](arkts-arkui-lengthmetricsunit-t.md) | 是 | 用来配置Matrix2D对象的单位模式，配置后无法动态更改，配置方法同[CanvasRenderingContext2D](../arkts-components/arkts-arkui-canvas-comp-canvasrenderingcontext2d-c.md)。<br>默认值：DEFAULT<br>异常值NaN和Infinity按默认值处理。 |
 
 ## identity
 
@@ -77,7 +74,7 @@ constructor(unit: LengthMetricsUnit)
 identity(): Matrix2D
 ```
 
-创建单位矩阵。
+创建单位矩阵。常用于重置变换矩阵，清除之前的所有变换操作，使后续绘制内容不受之前的变换影响。
 
 **起始版本：** 8
 
@@ -95,7 +92,7 @@ identity(): Matrix2D
 
 | 类型 | 说明 |
 | --- | --- |
-| [Matrix2D](arkts-arkui-matrix2d-c.md) | 单位矩阵。 |
+| [Matrix2D](arkts-arkui-matrix2d-c.md) | 单位矩阵，可用于初始化或重置图形变换状态。 |
 
 ## invert
 
@@ -103,7 +100,7 @@ identity(): Matrix2D
 invert(): Matrix2D
 ```
 
-获取当前矩阵的逆矩阵。
+获取当前矩阵的逆矩阵。常用于撤销之前的变换操作，或计算反向变换，实现坐标系的反向映射。
 
 **起始版本：** 8
 
@@ -121,7 +118,7 @@ invert(): Matrix2D
 
 | 类型 | 说明 |
 | --- | --- |
-| [Matrix2D](arkts-arkui-matrix2d-c.md) | 逆矩阵结果。 |
+| [Matrix2D](arkts-arkui-matrix2d-c.md) | 逆矩阵结果，可用于反向变换或撤销之前的变换操作。 |
 
 ## rotate
 
@@ -129,7 +126,7 @@ invert(): Matrix2D
 rotate(degree: number, rx?: number, ry?: number): Matrix2D
 ```
 
-以旋转点为中心，对当前矩阵进行右乘旋转运算。
+以旋转点为中心，对当前矩阵进行左乘旋转运算。常用于图形旋转动画或图片旋转处理等场景。
 
 **起始版本：** 10
 
@@ -147,15 +144,15 @@ rotate(degree: number, rx?: number, ry?: number): Matrix2D
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| degree | number | 是 | 旋转角度，取值范围无限制。顺时针方向为正角度，可以通过 degree * Math.PI / 180 将角度转换为弧度值。<br>异常值undefined和null按无效值处理，NaN和Infinity会导致Matrix2D异常。<br>默认单位：弧度 |
-| rx | number | 否 | 旋转点的水平方向坐标，取值范围无限制。<br>默认单位：vp <br>异常值undefined和null按无效值处理，NaN和Infinity会导致Matrix2D异常。<br>默认值：0 |
-| ry | number | 否 | 旋转点的垂直方向坐标，取值范围无限制。<br>默认单位：vp <br>异常值undefined和null按无效值处理，NaN和Infinity会导致Matrix2D异常。<br>默认值：0 |
+| degree | number | 是 | 旋转角度（弧度值），取值范围无限制。顺时针方向为正值，可以通过`角度 * Math.PI / 180`将角度转换为弧度值传入该接口。<br>异常值undefined和null按无效值处理，NaN和Infinity会导致Matrix2D异常。<br>默认单位：弧度 |
+| rx | number | 否 | 旋转点的水平方向坐标，取值范围无限制。<br>默认单位：vp<br>异常值undefined和null按无效值处理，NaN和Infinity会导致Matrix2D异常。<br>默认值：0 |
+| ry | number | 否 | 旋转点的垂直方向坐标，取值范围无限制。<br>默认单位：vp<br>异常值undefined和null按无效值处理，NaN和Infinity会导致Matrix2D异常。<br>默认值：0 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| [Matrix2D](arkts-arkui-matrix2d-c.md) | 旋转后结果矩阵对象。 |
+| [Matrix2D](arkts-arkui-matrix2d-c.md) | 旋转后结果矩阵对象，可用于对图形进行旋转变换。 |
 
 ## rotate
 
@@ -163,7 +160,7 @@ rotate(degree: number, rx?: number, ry?: number): Matrix2D
 rotate(rx?: number, ry?: number): Matrix2D
 ```
 
-对当前矩阵进行旋转运算。
+对当前矩阵进行旋转运算。此接口为空接口，无实际效果。
 
 **起始版本：** 8
 
@@ -183,14 +180,14 @@ rotate(rx?: number, ry?: number): Matrix2D
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| rx | number | 否 | 旋转点的水平方向坐标，取值范围无限制。<br>异常值undefined和null按无效值处理，NaN和Infinity会导致Matrix2D异常。<br>默认单位：vp |
-| ry | number | 否 | 旋转点的垂直方向坐标，取值范围无限制。<br>异常值undefined和null按无效值处理，NaN和Infinity会导致Matrix2D异常。<br>默认单位：vp |
+| rx | number | 否 | 旋转点的水平方向坐标，取值范围无限制。<br>默认单位：vp<br>异常值undefined和null按无效值处理，NaN和Infinity会导致Matrix2D异常。<br>默认值：0 |
+| ry | number | 否 | 旋转点的垂直方向坐标，取值范围无限制。<br>默认单位：vp<br>异常值undefined和null按无效值处理，NaN和Infinity会导致Matrix2D异常。<br>默认值：0 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| [Matrix2D](arkts-arkui-matrix2d-c.md) | 旋转后结果矩阵对象。 |
+| [Matrix2D](arkts-arkui-matrix2d-c.md) | 旋转后结果矩阵对象，可用于对图形进行旋转变换。 |
 
 ## scale
 
@@ -198,7 +195,7 @@ rotate(rx?: number, ry?: number): Matrix2D
 scale(sx?: number, sy?: number): Matrix2D
 ```
 
-对当前矩阵进行右乘缩放运算。
+对当前矩阵进行左乘缩放运算。常用于图形放大缩小或翻转等场景。
 
 **起始版本：** 8
 
@@ -216,14 +213,14 @@ scale(sx?: number, sy?: number): Matrix2D
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| sx | number | 否 | 水平缩放比例系数，取值范围无限制。<br>异常值undefined和null按无效值处理，NaN和Infinity会导致Matrix2D异常。<br>默认值：1.0 |
-| sy | number | 否 | 垂直缩放比例系数，取值范围无限制。<br>异常值undefined和null按无效值处理，NaN和Infinity会导致Matrix2D异常。<br>默认值：1.0 |
+| sx | number | 否 | 水平缩放比例系数，取值范围无限制。值大于1时放大，小于1时缩小，负值时水平翻转。<br>异常值undefined和null按无效值处理，NaN和Infinity会导致Matrix2D异常。<br>默认值：1.0 |
+| sy | number | 否 | 垂直缩放比例系数，取值范围无限制。值大于1时放大，小于1时缩小，负值时垂直翻转。<br>异常值undefined和null按无效值处理，NaN和Infinity会导致Matrix2D异常。<br>默认值：1.0 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| [Matrix2D](arkts-arkui-matrix2d-c.md) | 缩放后结果矩阵对象。 |
+| [Matrix2D](arkts-arkui-matrix2d-c.md) | 缩放结果矩阵对象，可用于对图形进行缩放变换。 |
 
 ## translate
 
@@ -231,7 +228,7 @@ scale(sx?: number, sy?: number): Matrix2D
 translate(tx?: number, ty?: number): Matrix2D
 ```
 
-对当前矩阵进行左乘平移运算。
+对当前矩阵进行左乘平移运算。常用于调整图形位置、实现位移动画或偏移画布坐标系等场景。
 
 **起始版本：** 8
 
@@ -256,7 +253,7 @@ translate(tx?: number, ty?: number): Matrix2D
 
 | 类型 | 说明 |
 | --- | --- |
-| [Matrix2D](arkts-arkui-matrix2d-c.md) | 平移后结果矩阵对象。 |
+| [Matrix2D](arkts-arkui-matrix2d-c.md) | 平移后结果矩阵对象，可用于对图形进行平移变换。 |
 
 ## multiply
 
@@ -264,7 +261,7 @@ translate(tx?: number, ty?: number): Matrix2D
 multiply(other?: Matrix2D): Matrix2D
 ```
 
-当前矩阵与目标矩阵相乘。
+当前矩阵与目标矩阵相乘。此接口为空接口，无实际效果。该接口从API version 10开始废弃，且无实际绘制效果，故不提供示例。
 
 **起始版本：** 8
 
@@ -288,7 +285,7 @@ multiply(other?: Matrix2D): Matrix2D
 
 | 类型 | 说明 |
 | --- | --- |
-| [Matrix2D](arkts-arkui-matrix2d-c.md) | 相乘结果矩阵。 |
+| [Matrix2D](arkts-arkui-matrix2d-c.md) | 此接口为空实现，返回值无实际意义。 |
 
 ## rotateX
 
@@ -296,7 +293,7 @@ multiply(other?: Matrix2D): Matrix2D
 rotateX?: number
 ```
 
-水平倾斜系数，取值范围无限制。<br>异常值undefined按无效值处理，NaN和Infinity会导致Matrix2D异常，设置后绘制内容不显示。
+水平倾斜系数，取值范围无限制。<br>默认值：0<br>异常值undefined按无效值处理，NaN和Infinity会导致Matrix2D异常，设置后绘制内容不显示。
 
 **类型：** number
 
@@ -318,7 +315,7 @@ rotateX?: number
 rotateY?: number
 ```
 
-垂直倾斜系数，取值范围无限制。<br>异常值undefined按无效值处理，NaN和Infinity会导致Matrix2D异常，设置后绘制内容不显示。
+垂直倾斜系数，取值范围无限制。<br>默认值：0<br>异常值undefined按无效值处理，NaN和Infinity会导致Matrix2D异常，设置后绘制内容不显示。
 
 **类型：** number
 
@@ -340,7 +337,7 @@ rotateY?: number
 scaleX?: number
 ```
 
-水平缩放系数，取值范围无限制。<br>异常值undefined按无效值处理，NaN和Infinity会导致Matrix2D异常，设置后绘制内容不显示。
+水平缩放系数，取值范围无限制。值大于1时放大，小于1时缩小，负值时水平翻转。<br>默认值：1<br>异常值undefined按无效值处理，NaN和Infinity会导致Matrix2D异常，设置后绘制内容不显示。
 
 **类型：** number
 
@@ -362,7 +359,7 @@ scaleX?: number
 scaleY?: number
 ```
 
-垂直缩放系数，取值范围无限制。<br>异常值undefined按无效值处理，NaN和Infinity会导致Matrix2D异常，设置后绘制内容不显示。
+垂直缩放系数，取值范围无限制。值大于1时放大，小于1时缩小，负值时垂直翻转。<br>默认值：1<br>异常值undefined按无效值处理，NaN和Infinity会导致Matrix2D异常，设置后绘制内容不显示。
 
 **类型：** number
 
@@ -384,7 +381,7 @@ scaleY?: number
 translateX?: number
 ```
 
-水平平移距离，取值范围无限制。<br>异常值undefined按无效值处理，NaN和Infinity会导致Matrix2D异常，设置后绘制内容不显示。<br>默认单位：vp
+水平平移距离，取值范围无限制。<br>默认值：0<br>异常值undefined按无效值处理，NaN和Infinity会导致Matrix2D异常，设置后绘制内容不显示。 <br>默认单位：vp
 
 **类型：** number
 
@@ -406,7 +403,7 @@ translateX?: number
 translateY?: number
 ```
 
-垂直平移距离，取值范围无限制。<br>异常值undefined按无效值处理，NaN和Infinity会导致Matrix2D异常，设置后绘制内容不显示。<br>默认单位：vp
+垂直平移距离，取值范围无限制。<br>默认值：0<br>异常值undefined按无效值处理，NaN和Infinity会导致Matrix2D异常，设置后绘制内容不显示。 <br>默认单位：vp
 
 **类型：** number
 

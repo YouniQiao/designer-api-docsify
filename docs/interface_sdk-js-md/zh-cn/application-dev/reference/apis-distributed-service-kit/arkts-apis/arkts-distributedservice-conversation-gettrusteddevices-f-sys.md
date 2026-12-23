@@ -16,7 +16,7 @@ function getTrustedDevices(): DeviceNodeInfo[]
 
 **起始版本：** 26.0.1
 
-**需要权限：** 必选权限[ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync)，可选权限[ohos.permission.sec.ACCESS_UDID](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionsecaccess_udid)。
+**需要权限：** [ohos.permission.DISTRIBUTED_DATASYNC](../../../security/AccessToken/permissions-for-all-user.md#ohospermissiondistributed_datasync) (mandatory); [ohos.permission.sec.ACCESS_UDID](../../../security/AccessToken/permissions-for-enterprise-apps.md#ohospermissionsecaccess_udid) (optional)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

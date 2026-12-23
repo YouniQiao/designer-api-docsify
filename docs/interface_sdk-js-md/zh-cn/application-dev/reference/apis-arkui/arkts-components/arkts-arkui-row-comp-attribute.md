@@ -46,7 +46,11 @@ alignItems(value: VerticalAlign)
 justifyContent(value: FlexAlign)
 ```
 
-设置子组件在水平方向上的对齐格式。调用后，子组件将按照指定方式在水平方向对齐，默认为起始端对齐。
+设置子组件在水平方向上的对齐格式。调用后，子组件将按照指定方式在水平方向对齐，默认为起始端对齐。 
+> **说明：** 
+> 
+> Row布局时若子组件不设置flexShrink则默认不会压缩子组件，即所有子组件主轴大小累加可超过容器主轴，此时FlexAlign.Center
+> 和FlexAlign.End的对齐行为会发生变化，子组件起始位置将与FlexAlign.Start一致。
 
 **起始版本：** 8
 
@@ -62,7 +66,7 @@ justifyContent(value: FlexAlign)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [FlexAlign](../arkts-apis/arkts-arkui-flexalign-e.md) | 是 | 子组件在水平方向上的对齐格式。<br>默认值：FlexAlign.Start <br>**说明：** 从API version 9开始，space为负数或者justifyContent设置为FlexAlign.SpaceBetween、FlexAlign.SpaceAround、FlexAlign.SpaceEvenly时，space参数不生效。 |
+| value | [FlexAlign](../arkts-apis/arkts-arkui-flexalign-e.md) | 是 | 子组件在水平方向上的对齐格式。<br>默认值：FlexAlign.Start<br> **说明：** 从API version 9开始，space为负数或者justifyContent设置为FlexAlign.SpaceBetween、FlexAlign.SpaceAround、FlexAlign.SpaceEvenly时，space参数不生效。 |
 
 ## reverse
 
@@ -70,7 +74,14 @@ justifyContent(value: FlexAlign)
 reverse(isReversed: Optional<boolean>)
 ```
 
-设置子组件在水平方向上的排列顺序是否反转。设置为true时，子组件按照从右到左的顺序排列；设置为false时，子组件按照从左到右的顺序排列。适用于需要动态调整子组件显示顺序的场景，如国际化布局适配。
+设置子组件在水平方向上的排列顺序是否反转。设置为true时，子组件按照从右到左的顺序排列；设置为false时，子组件按照从左到右的顺序排列。适用于需要动态调整子组件显示顺序的场景，如国际化布局适配。 
+> **说明：** 
+> 
+> 若未设置reverse属性，主轴方向不反转；若设置了reverse属性，且参数值为undefined，则视为默认值true，主轴方向反转；
+> 若参数值为false，主轴方向不反转。<br>
+> 由于主轴排列方向受通用属性direction影响，若设置了direction属性，则当reverse属性设置为true时，
+> 总在direction属性生效的结果上再做一次反转；若reverse属性设置为false或未设置，则主轴方向由direction属性决定，
+> 不进行额外反转。
 
 **起始版本：** 12
 

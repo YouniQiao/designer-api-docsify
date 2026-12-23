@@ -4,7 +4,7 @@
 export class ToolBarFloatingConfigs
 ```
 
-浮动工具栏行为的可观察配置存储，与[ToolBarFloatingOptions](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarfloatingoptions-i.md)对应。
+定义工具栏的悬浮行为。
 
 **起始版本：** 26.1.0
 
@@ -26,7 +26,7 @@ import { ToolBarState, DockArea, DockCornerMode, ToolBarSafeAreaMode, Handedness
 constructor(options?: ToolBarFloatingOptions)
 ```
 
-ToolBarFloatingConfigs的构造函数。当options省略时，所有字段使用各自的默认值。
+ToolBarFloatingConfigs的构造函数。
 
 **起始版本：** 26.1.0
 
@@ -42,7 +42,7 @@ ToolBarFloatingConfigs的构造函数。当options省略时，所有字段使用
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| options | [ToolBarFloatingOptions](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarfloatingoptions-i.md) | 否 | 浮动行为选项。 |
+| options | [ToolBarFloatingOptions](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarfloatingoptions-i.md) | 否 | 悬浮行为配置。未传入时使用默认配置。 |
 
 ## cornerMode
 
@@ -50,7 +50,7 @@ ToolBarFloatingConfigs的构造函数。当options省略时，所有字段使用
 cornerMode?: DockCornerMode
 ```
 
-角落吸附模式。MINIMIZE（默认）表示吸附到角落并跟随所在边缘；EXPAND表示保持拖拽方向。
+角热区类型。<br>默认值：DockCornerMode.MINIMIZE。<br>
 
 **类型：** [DockCornerMode](arkts-arkui-arkui-advanced-toolbarcontainer-dockcornermode-e.md)
 
@@ -72,7 +72,7 @@ cornerMode?: DockCornerMode
 dockAreas?: DockArea[]
 ```
 
-浮动工具栏允许停靠的区域。默认支持所有可吸附位置。
+拖拽释放时允许停靠的热区集合。该配置不影响setDock命令。<br>默认值：DockArea的全部边和角。<br>
 
 **类型：** [DockArea](arkts-arkui-arkui-advanced-toolbarcontainer-dockarea-e.md)[]
 
@@ -94,7 +94,7 @@ dockAreas?: DockArea[]
 draggable?: boolean
 ```
 
-浮动工具栏是否可拖拽。默认值：true。true表示支持拖拽，false表示禁止拖拽。
+是否允许拖拽。true表示允许FLOATING和MINIMIZED状态的工具栏拖拽；false表示忽略拖拽手势，且不触发拖拽回调。<br>默认值：true。<br>当工具栏数量大于2时，仅拖拽手势不生效，停靠、避让等其余能力不受影响。<br>
 
 **类型：** boolean
 
@@ -116,7 +116,7 @@ draggable?: boolean
 minimizeConfigs?: ToolBarMinimizeConfigs
 ```
 
-最小化配置。
+最小化配置。<br>默认值：undefined，即使用默认最小化配置。<br>
 
 **类型：** [ToolBarMinimizeConfigs](arkts-arkui-arkui-advanced-toolbarcontainer-toolbarminimizeconfigs-c.md)
 

@@ -327,6 +327,80 @@ if (resultSet != undefined) {
 
 <!--DelEnd-->
 
+## getRow
+
+```TypeScript
+getRow(): ValuesBucket
+```
+
+获取当前行所有列的值。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-DataShareResultSet-getRow(): ValuesBucket--><!--Device-DataShareResultSet-getRow(): ValuesBucket-End-->
+
+**系统能力：** SystemCapability.DistributedDataManager.DataShare.Core
+
+**系统接口：** 此接口为系统接口。
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| [ValuesBucket](arkts-arkdata-valuesbucket-t.md) | 返回当前行中所有列的值。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not System Application. |
+| 15600000 | Internal error. Possible causes: System error. |
+| 15600001 | The DataShareResultSet instance is already closed. |
+| 15600002 | The DataShareResultSet is empty or the row index is out of bounds. |
+
+## getRows
+
+```TypeScript
+getRows(maxCount: number, position?: number): Promise<ValuesBucket[]>
+```
+
+获取指定行中所有列的值。调用getRows会自动移动到结果集当前行到本次获取结束位置的下一行。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-DataShareResultSet-getRows(maxCount: int, position?: int): Promise<ValuesBucket[]>--><!--Device-DataShareResultSet-getRows(maxCount: int, position?: int): Promise<ValuesBucket[]>-End-->
+
+**系统能力：** SystemCapability.DistributedDataManager.DataShare.Core
+
+**系统接口：** 此接口为系统接口。
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| maxCount | number | 是 | 指定需要获取的最大行数。 |
+| position | number | 否 | 表示获取数据的起始位置。默认从当前行开始获取。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| Promise&lt;[ValuesBucket](arkts-arkdata-valuesbucket-t.md)[]&gt; | 返回获取指定行的所有列数据。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not System Application. |
+| 15600000 | Internal error. Possible causes: System error. |
+| 15600001 | The DataShareResultSet instance is already closed. |
+| 15600002 | The DataShareResultSet is empty or the row index is out of bounds. |
+| 15600003 | Invalid arguments. Possible causes: The input arguments are out of the valid range. |
+
 ## getString
 
 ```TypeScript

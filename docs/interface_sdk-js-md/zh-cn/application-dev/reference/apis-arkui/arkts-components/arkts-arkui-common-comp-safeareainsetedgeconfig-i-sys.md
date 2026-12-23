@@ -6,6 +6,8 @@ declare interface SafeAreaInsetEdgeConfig
 
 单个边缘内容及其布局配置。
 
+边缘内容以设置safeAreaInset的组件扣除border和普通padding后的区域为定位基准；主体内容是该组件原有的子组件。top、bottom的占用为根组件实测高度（含上下margin）加spacing，start、end的占用为根组件实测宽度（含左右margin）加spacing。spacing在内容测量后计入占用，只增加向内预留的空间，不改变边缘内容的测量范围或附着位置。参见示例1。
+
 **起始版本：** 26.1.0
 
 <!--Device-unnamed-declare interface SafeAreaInsetEdgeConfig--><!--Device-unnamed-declare interface SafeAreaInsetEdgeConfig-End-->

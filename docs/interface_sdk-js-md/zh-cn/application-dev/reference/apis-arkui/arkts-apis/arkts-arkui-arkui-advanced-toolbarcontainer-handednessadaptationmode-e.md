@@ -4,7 +4,7 @@
 export enum HandednessAdaptationMode
 ```
 
-定义工具栏接入智感握姿模式。
+跟手模式枚举。适配仅在容器宽度大于600vp、容器内只有一个工具栏且工具栏不处于FIXED状态时生效，与ToolBarFloatingConfigs中的draggable是否开启无关。垂直停靠在左右侧时，工具栏根据操作手调整到对应侧；水平停靠时，工具栏调整到操作手对应边的相邻角。
 
 **起始版本：** 26.1.0
 
@@ -18,7 +18,7 @@ export enum HandednessAdaptationMode
 DEFAULT = 1
 ```
 
-工具栏启用默认智感握姿适配。
+启用跟手。
 
 **起始版本：** 26.1.0
 
@@ -36,7 +36,7 @@ DEFAULT = 1
 NONE = 0
 ```
 
-工具栏不启用智感握姿。
+不启用跟手。
 
 **起始版本：** 26.1.0
 

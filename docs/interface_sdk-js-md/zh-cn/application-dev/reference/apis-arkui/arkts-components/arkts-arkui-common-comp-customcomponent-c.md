@@ -69,8 +69,8 @@ ArkUI框架会在自定义组件确定子组件位置时，将该自定义组件
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| children | Array&lt;[LayoutChild](arkts-arkui-common-comp-layoutchild-i.md)&gt; | 是 | 子组件的布局信息。 |
-| constraint | [ConstraintSizeOptions](../arkts-apis/arkts-arkui-constraintsizeoptions-i.md) | 是 | 父组件约束信息，包含minWidth、maxWidth、minHeight、maxHeight等约束条件。取值原则：minWidth≤maxWidth，minHeight≤maxHeight；单位：vp。 |
+| children | Array&lt;[LayoutChild](arkts-arkui-common-comp-layoutchild-i.md)&gt; | 是 | 子组件布局信息。 |
+| constraint | [ConstraintSizeOptions](../arkts-apis/arkts-arkui-constraintsizeoptions-i.md) | 是 | 父组件constraint信息，包含minWidth、maxWidth、minHeight、maxHeight等约束条件。取值原则：minWidth≤maxWidth，minHeight≤maxHeight；单位：vp。 |
 
 ## onMeasure
 
@@ -96,5 +96,5 @@ ArkUI框架会在自定义组件确定尺寸时，将该自定义组件的子节
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| children | Array&lt;[LayoutChild](arkts-arkui-common-comp-layoutchild-i.md)&gt; | 是 | 子组件的布局信息。 |
-| constraint | [ConstraintSizeOptions](../arkts-apis/arkts-arkui-constraintsizeoptions-i.md) | 是 | 父组件约束信息，包含minWidth、maxWidth、minHeight、maxHeight等约束条件。取值原则：minWidth≤maxWidth，minHeight≤maxHeight；单位：vp。 |
+| children | Array&lt;[LayoutChild](arkts-arkui-common-comp-layoutchild-i.md)&gt; | 是 | 子组件布局信息。 |
+| constraint | [ConstraintSizeOptions](../arkts-apis/arkts-arkui-constraintsizeoptions-i.md) | 是 | 父组件constraint信息，包含minWidth、maxWidth、minHeight、maxHeight等约束条件。取值原则：minWidth≤maxWidth，minHeight≤maxHeight；单位：vp。 |

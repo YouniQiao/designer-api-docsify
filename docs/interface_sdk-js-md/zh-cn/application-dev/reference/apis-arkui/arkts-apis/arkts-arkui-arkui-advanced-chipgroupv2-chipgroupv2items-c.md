@@ -4,7 +4,7 @@
 export declare class ChipGroupV2Items extends Array<ChipGroupV2Item>
 ```
 
-ChipGroupV2Items定义了ChipGroupV2项的数组类。
+ChipGroupV2Items定义了ChipGroupV2项的数组类，继承自Array<ChipGroupV2Item>。
 
 **继承/实现关系：** ChipGroupV2Items extends Array&lt;ChipGroupV2Item&gt;
 

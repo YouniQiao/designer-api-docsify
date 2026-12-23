@@ -46,7 +46,11 @@ alignItems(value: HorizontalAlign)
 justifyContent(value: FlexAlign)
 ```
 
-设置子组件在垂直方向上的对齐格式。
+设置子组件在垂直方向上的对齐格式。 
+> **说明：** 
+> 
+> Column布局时若子组件不设置[flexShrink](arkts-arkui-common-comp-commonmethod-c.md#flexshrink)则默认不会压缩子组件，即所有子组件主轴大小累加可超过容器主轴，
+> 此时FlexAlign.Center和FlexAlign.End会失效。
 
 **起始版本：** 8
 
@@ -62,7 +66,7 @@ justifyContent(value: FlexAlign)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [FlexAlign](../arkts-apis/arkts-arkui-flexalign-e.md) | 是 | 子组件在垂直方向上的对齐格式。<br>默认值：FlexAlign.Start <br>**说明：** 若子组件不设置[flexShrink](arkts-arkui-common-comp-commonmethod-c.md#flexshrink)，FlexAlign.Center和FlexAlign.End可能失效，详见下方说明。设置为FlexAlign.SpaceBetween、FlexAlign.SpaceAround、FlexAlign.SpaceEvenly时，[space](arkts-arkui-column-comp-columnoptions-i.md)属性不生效。 |
+| value | [FlexAlign](../arkts-apis/arkts-arkui-flexalign-e.md) | 是 | 子组件在垂直方向上的对齐格式。<br>默认值：FlexAlign.Start<br> **说明：** 若子组件不设置[flexShrink](arkts-arkui-common-comp-commonmethod-c.md#flexshrink)，FlexAlign.Center和FlexAlign.End可能失效，详见下方说明。设置为FlexAlign.SpaceBetween、FlexAlign.SpaceAround、FlexAlign.SpaceEvenly时，[space](arkts-arkui-column-comp-columnoptions-i.md)属性不生效。 |
 
 ## reverse
 
@@ -70,7 +74,11 @@ justifyContent(value: FlexAlign)
 reverse(isReversed: Optional<boolean>)
 ```
 
-设置子组件在垂直方向上的排列是否反转。
+设置子组件在垂直方向上的排列是否反转。 
+> **说明：** 
+> 
+> 若未设置reverse属性，主轴方向不反转；若设置了reverse属性，且参数值为undefined，则视为默认值true，主轴方向反转。<br>
+> 通用属性direction只能改变Column交叉轴方向，不改变Column主轴方向，因此与reverse属性互不影响。
 
 **起始版本：** 12
 

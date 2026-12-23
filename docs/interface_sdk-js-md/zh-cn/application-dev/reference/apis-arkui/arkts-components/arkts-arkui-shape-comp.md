@@ -25,9 +25,7 @@ Shape组件的两种使用方式：
 Shape(value: PixelMap)
 ```
 
-用于绘制Shape组件的构造函数。
-
-从API version 9开始，该接口支持在ArkTS卡片中使用，卡片中不支持使用PixelMap对象。
+用于绘制Shape组件的构造函数。调用后创建一个Shape对象，可设置视口、填充、边框等属性。
 
 **起始版本：** 7
 
@@ -43,7 +41,7 @@ Shape(value: PixelMap)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [PixelMap](arkts-arkui-common-comp-pixelmap-t.md) | 是 | 绘制目标，可将图形绘制在指定的PixelMap对象中，若未设置，则默认在当前绘制目标中进行绘制。<br>异常值undefined和null按照无效值处理，本次设置不生效。 |
+| value | [PixelMap](arkts-arkui-common-comp-pixelmap-t.md) | 是 | 绘制目标，可将图形绘制在指定的PixelMap对象中。<br>说明：此参数为必填参数，应传入有效的PixelMap对象，传入undefined或null时不生效。 |
 
 ## Shape
 

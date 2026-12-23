@@ -6,6 +6,8 @@ declare enum SafeAreaInsetAlignment
 
 沿边方向的内容对齐方式。上、下边沿水平方向对齐；起始边、结束边沿垂直方向对齐。
 
+上述“上、下边”指top、bottom配置的内容。枚举START、END表示沿边方向的对齐位置，与start、end边配置不同。
+
 **起始版本：** 26.1.0
 
 <!--Device-unnamed-declare enum SafeAreaInsetAlignment--><!--Device-unnamed-declare enum SafeAreaInsetAlignment-End-->

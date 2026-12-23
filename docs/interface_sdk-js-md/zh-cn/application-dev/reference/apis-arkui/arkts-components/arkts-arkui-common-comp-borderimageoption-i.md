@@ -138,25 +138,25 @@ slice?: Length | EdgeWidths | LocalizedEdgeWidths
 
 参数类型为[EdgeWidths](../arkts-apis/arkts-arkui-edgewidths-t.md)时：
 
-- Top：设置图片上侧被切割的高。
+- Top：设置图片上侧被切割的高。
 
-- Bottom：设置图片下侧被切割的高。
+- Bottom：设置图片下侧被切割的高。
 
-- Left：设置图片左侧被切割的宽。
+- Left：设置图片左侧被切割的宽。
 
-- Right：设置图片右侧被切割的宽。
+- Right：设置图片右侧被切割的宽。
 
 参数类型为[LocalizedEdgeWidths](../arkts-apis/arkts-arkui-localizededgewidths-i.md)<sup>12+</sup>时：
 
-- Top：设置图片上侧被切割的高。
+- Top：设置图片上侧被切割的高。
 
-- Bottom：设置图片下侧被切割的高。
+- Bottom：设置图片下侧被切割的高。
 
-- Start：设置图片左侧被切割的宽。
+- Start：设置图片左侧被切割的宽。
 
 从右至左显示语言模式下为设置图片右侧被切割的宽。
 
-- End：设置图片右侧被切割的宽。
+- End：设置图片右侧被切割的宽。
 
 从右至左显示语言模式下为设置图片左侧被切割的宽。
 

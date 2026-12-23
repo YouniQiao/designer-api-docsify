@@ -4,7 +4,7 @@
 export interface ToolBarDockOffsetOptions
 ```
 
-配置浮动工具栏各边停靠偏移量的选项。
+定义工具栏相对容器四条边的停靠偏移。
 
 **起始版本：** 26.1.0
 
@@ -24,7 +24,7 @@ import { ToolBarState, DockArea, DockCornerMode, ToolBarSafeAreaMode, Handedness
 bottom?: LengthMetrics
 ```
 
-底部停靠偏移量。
+工具栏与容器下边的偏移。<br>默认值：16vp。<br>负值按默认值处理。
 
 **类型：** [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md)
 
@@ -44,7 +44,7 @@ bottom?: LengthMetrics
 left?: LengthMetrics
 ```
 
-左侧停靠偏移量。
+工具栏与容器左边的偏移。<br>默认值：根据容器宽度自适应调整。<br>负值按默认值处理。
 
 **类型：** [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md)
 
@@ -64,7 +64,7 @@ left?: LengthMetrics
 right?: LengthMetrics
 ```
 
-右侧停靠偏移量。
+工具栏与容器右边的偏移。<br>默认值：根据容器宽度自适应调整。<br>负值按默认值处理。
 
 **类型：** [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md)
 
@@ -84,7 +84,7 @@ right?: LengthMetrics
 top?: LengthMetrics
 ```
 
-顶部停靠偏移量。
+工具栏与容器上边的偏移。<br>默认值：16vp。<br>负值按默认值处理。
 
 **类型：** [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md)
 

@@ -50,7 +50,7 @@ ChipGroupV2Item的构造函数。
 public accessibilityDescription?: ResourceStr
 ```
 
-ChipGroupV2中ChipV2项的无障碍描述。此描述用于向用户详细解释ChipGroupV2中ChipV2项，开发人员应为ChipGroupV2中ChipV2项的属性提供较为详尽的文本说明，以协助用户理解即将执行的操作及其可能产生的结果，特别是当这些结果无法仅从ChipGroupV2中ChipV2项的属性和无障碍文本中直接获知时。如果ChipGroupV2中ChipV2项同时具备文本属性和无障碍说明属性，当ChipGroupV2中ChipV2项被选中时，系统将首先播报ChipGroupV2中ChipV2项的文本属性，随后播报无障碍说明属性的内容。
+无障碍描述。用于向用户详细解释组件，开发人员应为该属性提供较为详尽的文本说明，以协助用户理解即将执行的操作及其可能产生的结果，特别是当这些结果无法仅从组件的属性和无障碍文本中直接获知时。如果组件同时具备文本属性和无障碍说明属性，当组件被选中时，系统将首先播报组件的文本属性，随后播报无障碍说明属性的内容。
 
 默认值：空字符串。
 
@@ -76,17 +76,17 @@ ChipGroupV2中ChipV2项的无障碍描述。此描述用于向用户详细解释
 public accessibilityLevel?: string
 ```
 
-ChipGroupV2中ChipV2项无障碍重要性。用于控制ChipGroupV2中ChipV2项是否可被无障碍辅助服务所识别。
+无障碍重要性。用于控制组件是否可被无障碍辅助服务所识别。
 
 支持的值为：
 
-"auto"：ChipGroupV2中ChipV2项会转换为"yes"。
+"auto"：当前组件会转换为"yes"。
 
-"yes"：ChipGroupV2中ChipV2项可被无障碍辅助服务所识别。
+"yes"：当前组件可被无障碍辅助服务所识别。
 
-"no"：ChipGroupV2中ChipV2项不可被无障碍辅助服务所识别。
+"no"：当前组件不可被无障碍辅助服务所识别。
 
-"no-hide-descendants"：ChipGroupV2中ChipV2项及其所有子组件不可被无障碍辅助服务所识别。
+"no-hide-descendants"：当前组件及其所有子组件不可被无障碍辅助服务所识别。
 
 传入不在支持范围内的值时，按默认值处理。
 
