@@ -113,7 +113,7 @@ export default class DistributedExtension extends DistributedExtensionAbility {
 onDestroy(): void
 ```
 
-Callback invoked to clear resources when a **ServiceExtensionAbility** instance is destroyed.
+Callback invoked to clear resources when a **DistributedExtensionAbility** instance is destroyed.
 
 **Since:** 20
 

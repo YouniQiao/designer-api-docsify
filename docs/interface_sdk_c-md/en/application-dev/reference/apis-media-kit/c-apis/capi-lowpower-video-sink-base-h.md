@@ -18,8 +18,8 @@ The file declares the structs and enums of the LowPowerVideoSink.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [OH_LowPowerVideoSink](capi-lowpowervideosink-oh-lowpowervideosink.md) | OH_LowPowerVideoSink | The struct describes the declaration for the LowPowerVideoSink. |
-| [OH_LowPowerVideoSinkCallback](capi-lowpowervideosink-oh-lowpowervideosinkcallback.md) | OH_LowPowerVideoSinkCallback | The struct contains a set of callback function pointers for the LowPowerVideoSink. |
+| [OH_LowPowerVideoSink](capi-lowpowervideosink-oh-lowpowervideosink.md) | OH_LowPowerVideoSink | Declares the **OH_LowPowerVideoSink**. |
+| [OH_LowPowerVideoSinkCallback](capi-lowpowervideosink-oh-lowpowervideosinkcallback.md) | OH_LowPowerVideoSinkCallback | Contains a set of callback function pointers for the OH_LowPowerVideoSink. <br> To ensure the normal running of OH_LowPowerVideoSink, you must register the instance of this struct with the [OH_LowPowerVideoSink](capi-lowpowervideosink-oh-lowpowervideosink.md) instance and process the information reported by the callback functions. |
 
 ### Functions
 

@@ -4,7 +4,7 @@
 type VirtualFileOnStat = (id: string) => Promise<VirtualFileItem>
 ```
 
-Callback that obtains current metadata for a virtual file.
+Returns the information about the corresponding virtual file by file ID, such as the file name, size, and modification time. Use Promise asynchronous callback.
 
 **Since:** 26.1.0
 
@@ -18,10 +18,10 @@ Callback that obtains current metadata for a virtual file.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| id | string | Yes | Identifier of the virtual file. |
+| id | string | Yes | ID of the virtual file. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;[VirtualFileItem](arkts-arkdata-uniformdatastruct-virtualfileitem-i.md)&gt; | Virtual file metadata returned through a promise. |
+| Promise&lt;[VirtualFileItem](arkts-arkdata-uniformdatastruct-virtualfileitem-i.md)&gt; | Promise object that returns the virtual file metadata, where size must be a non-negative integer. |

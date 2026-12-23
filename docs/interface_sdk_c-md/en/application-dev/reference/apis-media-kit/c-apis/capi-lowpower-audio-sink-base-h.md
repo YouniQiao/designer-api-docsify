@@ -18,8 +18,8 @@ The file declares the structs and enums of the LowPowerAudioSink.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [OH_LowPowerAudioSink](capi-lowpoweraudiosink-oh-lowpoweraudiosink.md) | OH_LowPowerAudioSink | The struct describes the declaration for the LowPowerAudioSink. |
-| [OH_LowPowerAudioSinkCallback](capi-lowpoweraudiosink-oh-lowpoweraudiosinkcallback.md) | OH_LowPowerAudioSinkCallback | The struct contains a set of callback function pointers for the LowPowerAudioSink. |
+| [OH_LowPowerAudioSink](capi-lowpoweraudiosink-oh-lowpoweraudiosink.md) | OH_LowPowerAudioSink | Declares the **OH_LowPowerAudioSink**. |
+| [OH_LowPowerAudioSinkCallback](capi-lowpoweraudiosink-oh-lowpoweraudiosinkcallback.md) | OH_LowPowerAudioSinkCallback | Contains a set of callback function pointers for the OH_LowPowerAudioSink. <br> To ensure the normal running of LowPowerAudioSink, you must register the instance of this struct with the [OH_LowPowerAudioSink](capi-lowpoweraudiosink-oh-lowpoweraudiosink.md) instance and process the information reported by the callback functions. |
 
 ### Functions
 

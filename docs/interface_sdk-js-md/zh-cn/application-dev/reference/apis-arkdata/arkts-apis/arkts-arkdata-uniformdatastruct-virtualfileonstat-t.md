@@ -4,7 +4,7 @@
 type VirtualFileOnStat = (id: string) => Promise<VirtualFileItem>
 ```
 
-获取虚拟文件元数据的回调，不能替代起拖前声明文件大小。
+通过文件id返回对应虚拟文件的信息，如文件名、大小和修改时间。使用Promise异步回调。
 
 **起始版本：** 26.1.0
 
@@ -18,10 +18,10 @@ type VirtualFileOnStat = (id: string) => Promise<VirtualFileItem>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| id | string | 是 | 虚拟文件标识。 |
+| id | string | 是 | 虚拟文件的标识。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;[VirtualFileItem](arkts-arkdata-uniformdatastruct-virtualfileitem-i.md)&gt; | 通过 Promise 返回的虚拟文件元数据，必须包含非负的 size。 |
+| Promise&lt;[VirtualFileItem](arkts-arkdata-uniformdatastruct-virtualfileitem-i.md)&gt; | Promise对象，返回虚拟文件元数据，其中size必须为非负整数。 |

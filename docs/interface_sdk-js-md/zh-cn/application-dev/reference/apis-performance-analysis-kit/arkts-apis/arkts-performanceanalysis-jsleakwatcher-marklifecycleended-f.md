@@ -30,3 +30,9 @@ function markLifecycleEnded(obj: object): void
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | obj | object | 是 | 需要标记为生命周期已结束的对象。<br>值约束：1: 非null值2: 非undefined值3: 非原始类型值。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| 10801004 | Parameter invalid. The input parameter cannot be extended to add a marker. |

@@ -12,7 +12,7 @@ import { insightIntentProvider } from '@kit.AbilityKit';
 function onWillInsightIntentExecute(callback: InsightIntentExecutionCallBack): void
 ```
 
-注册意图执行的监听器。
+注册意图执行的监听器，在意图执行前触发回调。
 
 **起始版本：** 26.1.0
 

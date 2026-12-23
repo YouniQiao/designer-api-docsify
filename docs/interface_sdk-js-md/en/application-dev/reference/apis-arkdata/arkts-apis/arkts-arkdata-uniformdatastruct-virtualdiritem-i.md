@@ -4,7 +4,7 @@
 interface VirtualDirItem extends VirtualBaseItem
 ```
 
-Describes a virtual directory and its optional child items.
+Represents a virtual directory and its optional children. The directory does not require a file size. Inherited from VirtualBaseItem. A single virtual file tree can contain a maximum of 4096 nodes, including the root node, all directories, and file nodes. The depth of the root node is 0, and the depth of subnodes is increased by 1 layer by layer. The maximum depth is 64.
 
 **Inheritance/Implementation:** VirtualDirItem extends [VirtualBaseItem](arkts-arkdata-uniformdatastruct-virtualbaseitem-i.md)
 
@@ -26,7 +26,7 @@ import { uniformDataStruct } from '@kit.ArkData';
 subItems?: Array<VirtualItemType>
 ```
 
-Child items exposed when the target application enumerates this directory.
+List of subfiles and subdirectories in the current directory. If this parameter is not set or is an empty array, the directory is empty.
 
 **Type:** Array&lt;[VirtualItemType](arkts-arkdata-uniformdatastruct-virtualitemtype-t.md)&gt;
 
@@ -44,7 +44,7 @@ Child items exposed when the target application enumerates this directory.
 readonly type: 'dir'
 ```
 
-Directory item discriminator.
+Node type of a directory.
 
 **Type:** 'dir'
 

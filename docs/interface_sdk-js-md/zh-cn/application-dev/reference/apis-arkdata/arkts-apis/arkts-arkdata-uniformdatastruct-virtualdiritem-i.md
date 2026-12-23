@@ -4,7 +4,9 @@
 interface VirtualDirItem extends VirtualBaseItem
 ```
 
-描述虚拟目录及其可选子节点。目录不要求提供文件大小。
+表示虚拟目录及其可选子节点。目录不要求提供文件大小。继承自VirtualBaseItem。
+
+单棵虚拟文件树最多4096个节点，包含根节点和全部目录、文件节点。根节点深度为0，子节点深度逐层加1，最大深度为64。
 
 **继承/实现关系：** VirtualDirItem extends [VirtualBaseItem](arkts-arkdata-uniformdatastruct-virtualbaseitem-i.md)
 
@@ -26,7 +28,7 @@ import { uniformDataStruct } from '@kit.ArkData';
 subItems?: Array<VirtualItemType>
 ```
 
-落入方枚举目录时可访问的子节点。
+当前目录下的子文件和子目录列表，未设置或为空数组时，表示空目录。
 
 **类型：** Array&lt;[VirtualItemType](arkts-arkdata-uniformdatastruct-virtualitemtype-t.md)&gt;
 
@@ -44,7 +46,7 @@ subItems?: Array<VirtualItemType>
 readonly type: 'dir'
 ```
 
-目录节点类型。
+目录的节点类型。
 
 **类型：** 'dir'
 

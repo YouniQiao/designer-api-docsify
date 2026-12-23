@@ -6,7 +6,7 @@ typedef struct OH_LowPowerAudioSink OH_LowPowerAudioSink
 
 ## 概述
 
-LowPowerAudioSink的声明。
+OH_LowPowerAudioSink的声明。
 
 <!--Device-typedef struct OH_LowPowerAudioSink OH_LowPowerAudioSink--><!--Device-typedef struct OH_LowPowerAudioSink OH_LowPowerAudioSink-End-->
 

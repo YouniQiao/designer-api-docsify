@@ -39,4 +39,4 @@ function uninstallSelf(): Promise<void>
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-设备管理器权限不够) | The administrator application does not have permission to manage the device. |
 | [9200005](../errorcode-enterpriseDeviceManager.md#9200005-解除激活设备管理器失败) | Failed to deactivate the administrator application of the device. |
 | [9200016](../errorcode-enterpriseDeviceManager.md#9200016-服务超时) | Service timeout. |
-| 9200027 | Failed to uninstall the device management application. |
+| [9200027](../errorcode-enterpriseDeviceManager.md#9200027-卸载设备管理应用失败) | Failed to uninstall the device management application. |

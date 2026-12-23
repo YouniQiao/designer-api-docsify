@@ -114,7 +114,7 @@ URI authorization policy used in drag-and-drop scenarios. The default value is *
 virtualEntry?: VirtualFileInfo
 ```
 
-Virtual file content supplied on demand. Every file must declare a non-negative size.
+Provides virtual file information for the content.
 
 **Type:** [VirtualFileInfo](arkts-arkdata-uniformdatastruct-virtualfileinfo-i.md)
 

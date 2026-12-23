@@ -27,7 +27,16 @@ export interface OnscreenAwarenessCap
 |QuickSnap|获取单次截屏信息。使用规格：仅在capture接口使用，capList仅传递"QuickSnap"时生效，其他使用接口均返回401错误码。| 
 |UiTree|获取页面内JSON树信息。起始版本：26.0.0| 
 |InjectEvent|注入事件。起始版本：26.0.0| 
-|CollectStrategy|获取屏幕采集策略。起始版本：26.0.0|
+|CollectStrategy|获取屏幕采集策略。起始版本：26.0.0| 
+|SmartAutoFill|页面输入框内容智能填充。当capList能力列表为SmartAutoFill时，options必须包含autoFillItems数组（详见示例），否则填充操作将失败，并返回错误码34000001。起始版本： 26.0.0| 
+|SmartAutoFillSwitch|订阅或取消订阅页面内容智能填充开关状态。起始版本： 26.0.0| 
+|PrivacyWindow|监听是否有隐私窗口。起始版本： 26.1.0| 
+|ModalDialog|监听是否有系统模态弹窗。起始版本： 26.1.0| 
+|SystemNotification|监听是否有系统通知。起始版本： 26.1.0| 
+|MagicPointerClick|灵动光标点选，获取点选区域内的感知信息。起始版本： 26.1.0| 
+|MagicPointerAreaSelect|灵动光标框选，获取框选区域内的感知信息。起始版本： 26.1.0| 
+|SceneModel|调用场景分类模型。起始版本： 26.1.0| 
+|FullScreenshot|获取全屏截图。起始版本： 26.1.0|
 
  * groupId支持能力列表<br>按业务场景预设的一组能力集合。可统一订阅业务场景，如下：
 
@@ -37,7 +46,12 @@ export interface OnscreenAwarenessCap
 |SmartEdge|ShortVideo|获取短视频场景的感知信息。| 
 |SmartEdge|Todo|获取待办场景的感知信息。| 
 |SmartEdge|Activity|获取基础服务的感知信息。| 
-|CeliaMemory|Article|获取阅读场景的感知信息。|
+|CeliaMemory|Article|获取阅读场景的感知信息。| 
+|SmartBar|SmartAutoFill|页面输入框内容智能填充。| 
+|StateAwareness|PrivacyWindow|监听是否有隐私窗口。| 
+|StateAwareness|ModalDialog|监听是否有系统模态弹窗。| 
+|StateAwareness|SystemNotification|监听是否有系统通知。| 
+|MagicPointer|NA|灵动光标悬停感知。|
 
 **起始版本：** 23
 

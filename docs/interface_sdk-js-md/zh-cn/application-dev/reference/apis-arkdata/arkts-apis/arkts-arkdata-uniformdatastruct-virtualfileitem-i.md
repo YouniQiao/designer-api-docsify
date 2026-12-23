@@ -4,7 +4,7 @@
 interface VirtualFileItem extends VirtualBaseItem
 ```
 
-描述按需提供内容的虚拟文件。起拖时必须声明文件大小。
+表示虚拟文件的基础信息。继承自VirtualBaseItem。
 
 **继承/实现关系：** VirtualFileItem extends [VirtualBaseItem](arkts-arkdata-uniformdatastruct-virtualbaseitem-i.md)
 
@@ -26,7 +26,7 @@ import { uniformDataStruct } from '@kit.ArkData';
 id: string
 ```
 
-传给虚拟文件回调的文件标识，最多 1024 字节。
+传给虚拟文件回调的文件标识，最多1024字节，不同文件应使用不同id。
 
 **类型：** string
 
@@ -44,7 +44,7 @@ id: string
 size: number
 ```
 
-必填的文件字节数，必须为非负整数；0 表示真实空文件。
+文件大小，单位为字节。需为非负整数，0表示真实空文件。
 
 **类型：** number
 

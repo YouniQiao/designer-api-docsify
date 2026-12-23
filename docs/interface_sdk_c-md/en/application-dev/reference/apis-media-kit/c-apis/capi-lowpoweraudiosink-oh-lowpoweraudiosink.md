@@ -6,7 +6,7 @@ typedef struct OH_LowPowerAudioSink OH_LowPowerAudioSink
 
 ## Overview
 
-The struct describes the declaration for the LowPowerAudioSink.
+Declares the **OH_LowPowerAudioSink**.
 
 <!--Device-typedef struct OH_LowPowerAudioSink OH_LowPowerAudioSink--><!--Device-typedef struct OH_LowPowerAudioSink OH_LowPowerAudioSink-End-->
 

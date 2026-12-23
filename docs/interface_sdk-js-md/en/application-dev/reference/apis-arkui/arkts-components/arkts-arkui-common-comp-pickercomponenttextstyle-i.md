@@ -98,9 +98,11 @@ Minimum font size for the text. Used with maxFontSize to enable font scaling. Wh
 overflow?: TextOverflow
 ```
 
-Text overflow behavior. This property has no effect when set to MARQUEE. For details, see textOverflow of TextAttribute.
+Text overflow handling. The default value is **TextOverflow.Clip**. After **overflow** is set, each option is displayed in only one line. For details, see textOverflow of TextAttribute.
 
 **Type:** [TextOverflow](../arkts-apis/arkts-arkui-textoverflow-e.md)
+
+**Default:** TextOverflow.Clip
 
 **Since:** 26.1.0
 

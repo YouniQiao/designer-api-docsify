@@ -23,7 +23,9 @@ The groupId capability list supported by the apperceive API is as follows:
 |SmartEdge|ShortVideo|Obtains the short video scenario awareness information.| 
 |SmartEdge|Todo|Obtains the to-do scenario awareness information.| 
 |SmartEdge|Activity|Obtains the basic service awareness information.| 
-|CeliaMemory|Article|Obtains the reading scenario awareness information.|
+|CeliaMemory|Article|Obtains the reading scenario awareness information.| 
+|MagicPointer|MagicPointerClick|Obtain perception information within the clicked area.| 
+|MagicPointer|MagicPointerAreaSelect|Obtain perception information within the selected area.|
 
 **Since:** 23
 

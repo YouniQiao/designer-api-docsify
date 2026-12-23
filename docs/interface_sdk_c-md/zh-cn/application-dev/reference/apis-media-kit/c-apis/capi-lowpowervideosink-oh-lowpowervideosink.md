@@ -6,7 +6,7 @@ typedef struct OH_LowPowerVideoSink OH_LowPowerVideoSink
 
 ## 概述
 
-LowPowerVideoSink声明。
+OH_LowPowerVideoSink声明。
 
 <!--Device-typedef struct OH_LowPowerVideoSink OH_LowPowerVideoSink--><!--Device-typedef struct OH_LowPowerVideoSink OH_LowPowerVideoSink-End-->
 

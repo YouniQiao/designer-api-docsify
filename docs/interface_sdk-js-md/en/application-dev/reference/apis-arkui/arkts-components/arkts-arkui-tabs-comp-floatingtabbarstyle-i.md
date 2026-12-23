@@ -186,10 +186,10 @@ The maximum width of the bar. It cannot be set in precentage.
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
-## minibar
+## miniBar
 
 ```TypeScript
-minibar?: TabsMiniBar
+miniBar?: TabsMiniBar
 ```
 
 The MiniBar configuration for the floating tab bar. When set, a MiniBar node is mounted as a child of the tab bar, rendering the configured builder content and applying the specified width, style, and layout mode. When not set, no MiniBar is displayed.
@@ -202,7 +202,7 @@ The MiniBar configuration for the floating tab bar. When set, a MiniBar node is 
 
 **Atomic service API:** This API can be used in atomic services since API version 26.1.0.
 
-<!--Device-FloatingTabBarStyle-minibar?: TabsMiniBar--><!--Device-FloatingTabBarStyle-minibar?: TabsMiniBar-End-->
+<!--Device-FloatingTabBarStyle-miniBar?: TabsMiniBar--><!--Device-FloatingTabBarStyle-miniBar?: TabsMiniBar-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 

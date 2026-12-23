@@ -4,7 +4,7 @@
 interface VirtualFileInfo
 ```
 
-定义虚拟文件系统的根节点，以及拖拽落入成功后 UDMF 用于提供数据的回调。回调状态仅保留在起拖方进程中，不会通过落入方的数据获取操作返回。
+用于配置虚拟文件或目录的根节点信息，以及获取文件元数据、读取文件内容和取消待处理任务的回调。
 
 **起始版本：** 26.1.0
 
@@ -42,7 +42,7 @@ itemInfo: VirtualItemType
 onCancel?: VirtualFileOnCancel
 ```
 
-可选的取消回调。未设置时，取消操作成功，不向提供方发送回调通知。
+取消回调。默认值为空，为空时，取消操作成功，不向提供方发送回调通知。
 
 **类型：** [VirtualFileOnCancel](arkts-arkdata-uniformdatastruct-virtualfileoncancel-t.md)
 
@@ -60,7 +60,7 @@ onCancel?: VirtualFileOnCancel
 onRead: VirtualFileOnRead
 ```
 
-按需读取文件内容的回调。
+读取文件内容的回调。
 
 **类型：** [VirtualFileOnRead](arkts-arkdata-uniformdatastruct-virtualfileonread-t.md)
 
@@ -78,7 +78,7 @@ onRead: VirtualFileOnRead
 onStat?: VirtualFileOnStat
 ```
 
-可选的文件元数据回调，不能替代必填的文件大小。
+文件元数据回调，不能替代必填的文件大小，默认值为空。
 
 **类型：** [VirtualFileOnStat](arkts-arkdata-uniformdatastruct-virtualfileonstat-t.md)
 

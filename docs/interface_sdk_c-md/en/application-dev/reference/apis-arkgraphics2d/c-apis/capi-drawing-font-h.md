@@ -507,7 +507,7 @@ Converts text into glyph indices with font fallback support. When the typeface o
 
 | Type | Description |
 | -- | -- |
-| [OH_Drawing_ErrorCode](capi-drawing-error-code-h.md#oh_drawing_errorcode) | <ul> <li>[OH_DRAWING_SUCCESS](capi-drawing-error-code-h.md#oh_drawing_errorcode) if the operation is successful.</li> <li>[OH_DRAWING_ERROR_INCORRECT_PARAMETER](capi-drawing-error-code-h.md#oh_drawing_errorcode) if any of font, text, typefaceFallbackInfo and infosCount is NULL, or byteLength is 0.</li> <li>[OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE](capi-drawing-error-code-h.md#oh_drawing_errorcode) if encoding is not set to one of the enumerated values.</li> </ul> |
+| [OH_Drawing_ErrorCode](capi-drawing-error-code-h.md#oh_drawing_errorcode) | If OH_DRAWING_SUCCESS is returned, the execution is successful. If OH_DRAWING_ERROR_INCORRECT_PARAMETER is returned, font, text, typefaceFallbackInfo, and infosCount are empty, or byteLength is 0. OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE is returned, indicating that encoding is not in the enumerated range. If OH_DRAWING_ERROR_ALLOCATION_FAILED is returned, the array memory allocation fails. |
 
 ### OH_Drawing_FontGetWidths()
 

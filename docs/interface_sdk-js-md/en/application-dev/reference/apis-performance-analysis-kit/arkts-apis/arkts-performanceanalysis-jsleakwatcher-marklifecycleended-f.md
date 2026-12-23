@@ -30,3 +30,9 @@ Marks an object as a lifecycle-ended object. If a developer determines that an o
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | obj | object | Yes | Object to be marked as lifecycle-ended. <br>Value constraint: 1: non-null value 2: non-undefined value 3: non-primitive value. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| 10801004 | Parameter invalid. The input parameter cannot be extended to add a marker. |

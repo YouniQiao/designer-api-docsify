@@ -49,6 +49,6 @@ Redeem a real-time authentication token with a timed authentication token. Use P
 | [12500008](../errorcode-useriam.md#12500008-parameter-verification-failed) | The parameter is out of range. |
 | [12500015](../errorcode-useriam.md#12500015-authtoken-integrity-check-failed) | AuthToken integrity check failed. |
 | [12500016](../errorcode-useriam.md#12500016-authtoken-has-expired) | AuthToken has expired. |
-| 12500018 | The current time is outside all redemption windows. |
-| 12500019 | The credential bound to the token is deleted. |
-| 12500020 | The caller of the redemption is different from the caller that performed the token authentication. |
+| [12500018](../errorcode-useriam.md#12500018-current-time-is-not-within-the-exchange-window-of-the-timed-authentication-token) | The current time is outside all redemption windows. |
+| [12500019](../errorcode-useriam.md#12500019-the-credential-bound-to-the-token-is-deleted) | The credential bound to the token is deleted. |
+| [12500020](../errorcode-useriam.md#12500020-redemption-caller-different-from-authentication-caller) | The caller of the redemption is different from the caller that performed the token authentication. |

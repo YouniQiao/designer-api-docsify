@@ -4,7 +4,7 @@
 type VirtualFileOnRead = (id: string, offset: number, length: number) => Promise<Uint8Array>
 ```
 
-Callback that reads at most **length** bytes from a virtual file. A single request is at most 5 MiB.
+Reads a maximum of length bytes from a virtual file. The maximum length of a single request is 5 MiB. Use Promise asynchronous callbacks.
 
 **Since:** 26.1.0
 
@@ -18,12 +18,12 @@ Callback that reads at most **length** bytes from a virtual file. A single reque
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| id | string | Yes | Identifier of the virtual file. |
-| offset | number | Yes | Zero-based byte offset to read. |
-| length | number | Yes | Maximum number of bytes to read. |
+| id | string | Yes | ID of the file to be read. The value cannot be empty and contains a maximum of 1024 bytes. |
+| offset | number | Yes | Start position of the current read in the file. The unit is byte. The value starts from 0. |
+| length | number | Yes | Maximum number of bytes that need to be provided. In normal callback, the value ranges from 1 to 5242880(5 MiB), and the value cannot exceed the remaining size of the file. The length of the returned data cannot exceed this value. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;Uint8Array&gt; | File bytes returned through a promise. An empty array indicates end of file. |
+| Promise&lt;Uint8Array&gt; | Promise object. If the operation is successful, the read file content is returned. An empty array indicates that the file ends. If the read fails, reject the data. The failure is not regarded as the end of the normal file, and the data that has been successfully read is not rolled back. |

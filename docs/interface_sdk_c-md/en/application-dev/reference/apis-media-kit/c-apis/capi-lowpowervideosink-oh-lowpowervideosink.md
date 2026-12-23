@@ -6,7 +6,7 @@ typedef struct OH_LowPowerVideoSink OH_LowPowerVideoSink
 
 ## Overview
 
-The struct describes the declaration for the LowPowerVideoSink.
+Declares the **OH_LowPowerVideoSink**.
 
 <!--Device-typedef struct OH_LowPowerVideoSink OH_LowPowerVideoSink--><!--Device-typedef struct OH_LowPowerVideoSink OH_LowPowerVideoSink-End-->
 

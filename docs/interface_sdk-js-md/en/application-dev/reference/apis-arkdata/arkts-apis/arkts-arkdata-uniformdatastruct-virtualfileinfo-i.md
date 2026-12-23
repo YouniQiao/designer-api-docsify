@@ -4,7 +4,7 @@
 interface VirtualFileInfo
 ```
 
-Defines a virtual root and the callbacks used by UDMF to serve it after a successful drag drop. Callback state remains in the source process and is never returned by a target-side get operation.
+This interface is used to configure the root node information of a virtual file or directory, and callbacks for obtaining file metadata, reading file content, and canceling pending tasks.
 
 **Since:** 26.1.0
 
@@ -42,7 +42,7 @@ Virtual file or directory used as the root item.
 onCancel?: VirtualFileOnCancel
 ```
 
-Optional cancellation callback. If omitted, cancellation succeeds without notifying the provider.
+Cancel the callback. This parameter is left blank by default. If this parameter is left blank, the cancellation is successful and no callback notification is sent to the provider.
 
 **Type:** [VirtualFileOnCancel](arkts-arkdata-uniformdatastruct-virtualfileoncancel-t.md)
 
@@ -60,7 +60,7 @@ Optional cancellation callback. If omitted, cancellation succeeds without notify
 onRead: VirtualFileOnRead
 ```
 
-On-demand read callback.
+Callback for reading file content.
 
 **Type:** [VirtualFileOnRead](arkts-arkdata-uniformdatastruct-virtualfileonread-t.md)
 
@@ -78,7 +78,7 @@ On-demand read callback.
 onStat?: VirtualFileOnStat
 ```
 
-Optional metadata callback used to obtain current file metadata.
+File metadata callback. The mandatory file size cannot be replaced. The default value is empty.
 
 **Type:** [VirtualFileOnStat](arkts-arkdata-uniformdatastruct-virtualfileonstat-t.md)
 

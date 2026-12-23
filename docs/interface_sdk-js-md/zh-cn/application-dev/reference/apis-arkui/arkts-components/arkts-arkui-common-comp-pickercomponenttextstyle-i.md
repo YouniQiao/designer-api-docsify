@@ -98,9 +98,11 @@ minFontSize?: number | ResourceStr
 overflow?: TextOverflow
 ```
 
-设置文本超长时的显示方式。设置为MARQUEE时不生效。详见TextAttribute的textOverflow。
+文本溢出处理。默认值：TextOverflow.Clip。设置overflow后每个选项仅显示一行，详见TextAttribute的textOverflow。
 
 **类型：** [TextOverflow](../arkts-apis/arkts-arkui-textoverflow-e.md)
+
+**默认值：** TextOverflow.Clip
 
 **起始版本：** 26.1.0
 

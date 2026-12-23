@@ -24,7 +24,7 @@ import { media } from '@kit.MediaKit';
 height?: number
 ```
 
-target height of the watermark in pixel The value range is all integers.
+Height of the watermark image. The value must be a positive integer in the range [1, 4096]. The unit is pixels (px).
 
 **Type:** number
 
@@ -78,7 +78,7 @@ Offset of the watermark to the top line of pixel The value range is all integers
 width?: number
 ```
 
-target width of the watermark in pixel The value range is all integers.
+Width of the watermark image. The value must be a positive integer in the range [1, 4096]. The unit is pixels (px).
 
 **Type:** number
 

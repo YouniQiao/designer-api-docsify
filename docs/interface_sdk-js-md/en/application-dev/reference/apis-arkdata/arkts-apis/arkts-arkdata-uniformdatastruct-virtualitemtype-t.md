@@ -4,7 +4,7 @@
 type VirtualItemType = VirtualFileItem | VirtualDirItem
 ```
 
-Virtual file or directory metadata.
+Represents the metadata of a virtual file or directory. The value type is the union of the following table. Each node can be a virtual file or virtual directory.
 
 **Since:** 26.1.0
 

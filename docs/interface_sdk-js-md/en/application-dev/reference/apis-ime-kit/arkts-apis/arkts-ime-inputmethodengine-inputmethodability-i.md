@@ -30,7 +30,7 @@ This interface is used to create an input method panel. The input method can be 
 > Only one panel of [soft keyboard type] [PanelType](arkts-ime-inputmethodengine-paneltype-e.md) and [status bar type] [PanelType](arkts-ime-inputmethodengine-paneltype-e.md) can be created for a single input method application. <br>&gt;You are not allowed to create panels of the same type repeatedly. You must reuse existing panels or destroy existing panels before creating panels of the same type. <br> &gt;When a panel fails to be created, the historical error code 1 is used for dynamic implementation, and the error code 12800004 is used for static implementation. Locate the failure cause based on the error information and native logs. <br>
 > <br>
 > The input method panel does not support creating sub-windows. For example, the window.createWindow [Setting Application Subwindow](../../../windowmanager/application-window-fa.md# Setting Application Subwindow), <br>
-> [bindContextMenu](../../apis-arkui/arkts-components/arkts-arkui-common-comp-commonmethod-c.md#bindcontextmenu-1) <br> &gt;, and [CustomDialog](../../apis-arkui/arkts-apis/arkts-arkui-customdialogcontroller.md#custom_dialog_controllercustomdialog) interfaces cannot be used to create subwindow pop-up windows. You are advised to use a non-subwindow alternative, for example, <br>
+> [bindContextMenu](../../apis-arkui/arkts-components/arkts-arkui-common-comp-commonmethod-c.md#bindcontextmenu-1) <br> &gt;, and [CustomDialog](../../apis-arkui/arkts-apis/arkts-arkui-customdialogcontroller-c.md) interfaces cannot be used to create subwindow pop-up windows. You are advised to use a non-subwindow alternative, for example, <br>
 > [pop-up] [Dialog](../../apis-arkui/arkts-apis/arkts-arkui-arkui-advanced-dialog.md), <br>
 > [bindMenu](../../apis-arkui/arkts-components/arkts-arkui-common-comp-commonmethod-c.md#bindmenu-1), or set <br>
 > showInSubwindow to false.
@@ -99,7 +99,7 @@ This interface is used to create an input method panel. This interface can be in
 > The input method panel does not support creating sub-windows. For example, the window.createWindow
 
 [Setting Application Subwindow](../../../windowmanager/application-window-fa.md# Setting Application Subwindow), <br> 
-> [bindContextMenu](../../apis-arkui/arkts-components/arkts-arkui-common-comp-commonmethod-c.md#bindcontextmenu-1) <br> &gt;, and [CustomDialog](../../apis-arkui/arkts-apis/arkts-arkui-customdialogcontroller.md#custom_dialog_controllercustomdialog) interface cannot be used to create subwindow pop-up windows. You are advised to use a non-subwindow alternative, for example, <br>
+> [bindContextMenu](../../apis-arkui/arkts-components/arkts-arkui-common-comp-commonmethod-c.md#bindcontextmenu-1) <br> &gt;, and [CustomDialog](../../apis-arkui/arkts-apis/arkts-arkui-customdialogcontroller-c.md) interface cannot be used to create subwindow pop-up windows. You are advised to use a non-subwindow alternative, for example, <br>
 > [pop-up] [Dialog](../../apis-arkui/arkts-apis/arkts-arkui-arkui-advanced-dialog.md), <br>
 > [bindMenu](../../apis-arkui/arkts-components/arkts-arkui-common-comp-commonmethod-c.md#bindmenu-1), or set <br>
 > showInSubwindow to false.

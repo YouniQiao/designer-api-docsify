@@ -4,7 +4,7 @@
 interface VirtualBaseItem
 ```
 
-Describes the common metadata of a virtual file system item used for on-demand drag data.
+Represents the common metadata of a virtual file or directory.
 
 **Since:** 26.1.0
 
@@ -24,7 +24,7 @@ import { uniformDataStruct } from '@kit.ArkData';
 modifyTime: number
 ```
 
-Last modification time, in milliseconds since the Unix epoch.
+Latest modification time, expressed in Unix timestamp, in ms.
 
 **Type:** number
 
@@ -42,7 +42,7 @@ Last modification time, in milliseconds since the Unix epoch.
 name: string
 ```
 
-Item name. The value cannot contain a slash, backslash, **.**, or **..**, and is at most 255 bytes.
+Node name, which contains a maximum of 255 bytes. It cannot be empty, `. `, `.. `, or contain slashes, backslashes, or null characters. The names of subnodes in the same directory must be unique.
 
 **Type:** string
 
@@ -60,7 +60,7 @@ Item name. The value cannot contain a slash, backslash, **.**, or **..**, and is
 readonly type: 'file' | 'dir'
 ```
 
-Item type.
+Node type. file indicates the file type, and dir indicates the directory type.
 
 **Type:** 'file' &#124; 'dir'
 

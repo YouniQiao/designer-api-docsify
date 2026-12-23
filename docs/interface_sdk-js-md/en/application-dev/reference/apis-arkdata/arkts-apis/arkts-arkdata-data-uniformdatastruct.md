@@ -28,16 +28,16 @@ import { uniformDataStruct } from '@kit.ArkData';
 | [OpenHarmonyAppItem](arkts-arkdata-uniformdatastruct-openharmonyappitem-i.md) | Represents the system-defined desktop icon typed data, which is used to share desktop icon information across applications. Typical usage scenarios include dragging icons on the home screen launcher, sharing application icons in the app store, or creating shortcuts. |
 | [PixelMap](arkts-arkdata-uniformdatastruct-pixelmap-i.md) | Represents the system-defined pixel map typed data, used to describe image pixel data. After a PixelMap object is created, it can be used in scenarios such as image drag-and-drop and image sharing to implement cross-application image data transfer. |
 | [PlainText](arkts-arkdata-uniformdatastruct-plaintext-i.md) | Represents data of the plain text type. |
-| [VirtualBaseItem](arkts-arkdata-uniformdatastruct-virtualbaseitem-i.md) | Describes the common metadata of a virtual file system item used for on-demand drag data. |
-| [VirtualDirItem](arkts-arkdata-uniformdatastruct-virtualdiritem-i.md) | Describes a virtual directory and its optional child items. |
-| [VirtualFileInfo](arkts-arkdata-uniformdatastruct-virtualfileinfo-i.md) | Defines a virtual root and the callbacks used by UDMF to serve it after a successful drag drop. Callback state remains in the source process and is never returned by a target-side get operation. |
-| [VirtualFileItem](arkts-arkdata-uniformdatastruct-virtualfileitem-i.md) | Describes a virtual file whose bytes are provided on demand. |
+| [VirtualBaseItem](arkts-arkdata-uniformdatastruct-virtualbaseitem-i.md) | Represents the common metadata of a virtual file or directory. |
+| [VirtualDirItem](arkts-arkdata-uniformdatastruct-virtualdiritem-i.md) | Represents a virtual directory and its optional children. The directory does not require a file size. Inherited from VirtualBaseItem. A single virtual file tree can contain a maximum of 4096 nodes, including the root node, all directories, and file nodes. The depth of the root node is 0, and the depth of subnodes is increased by 1 layer by layer. The maximum depth is 64. |
+| [VirtualFileInfo](arkts-arkdata-uniformdatastruct-virtualfileinfo-i.md) | This interface is used to configure the root node information of a virtual file or directory, and callbacks for obtaining file metadata, reading file content, and canceling pending tasks. |
+| [VirtualFileItem](arkts-arkdata-uniformdatastruct-virtualfileitem-i.md) | Basic information about a virtual file. Inherited from VirtualBaseItem. |
 
 ### Types
 
 | Name | Description |
 | --- | --- |
-| [VirtualFileOnCancel](arkts-arkdata-uniformdatastruct-virtualfileoncancel-t.md) | Callback that cancels pending work for the specified virtual file identifiers. |
-| [VirtualFileOnRead](arkts-arkdata-uniformdatastruct-virtualfileonread-t.md) | Callback that reads at most **length** bytes from a virtual file. A single request is at most 5 MiB. |
-| [VirtualFileOnStat](arkts-arkdata-uniformdatastruct-virtualfileonstat-t.md) | Callback that obtains current metadata for a virtual file. |
-| [VirtualItemType](arkts-arkdata-uniformdatastruct-virtualitemtype-t.md) | Virtual file or directory metadata. |
+| [VirtualFileOnCancel](arkts-arkdata-uniformdatastruct-virtualfileoncancel-t.md) | Cancel the to-be-processed task of the corresponding file based on the file ID list. |
+| [VirtualFileOnRead](arkts-arkdata-uniformdatastruct-virtualfileonread-t.md) | Reads a maximum of length bytes from a virtual file. The maximum length of a single request is 5 MiB. Use Promise asynchronous callbacks. |
+| [VirtualFileOnStat](arkts-arkdata-uniformdatastruct-virtualfileonstat-t.md) | Returns the information about the corresponding virtual file by file ID, such as the file name, size, and modification time. Use Promise asynchronous callback. |
+| [VirtualItemType](arkts-arkdata-uniformdatastruct-virtualitemtype-t.md) | Represents the metadata of a virtual file or directory. The value type is the union of the following table. Each node can be a virtual file or virtual directory. |

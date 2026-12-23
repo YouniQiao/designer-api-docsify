@@ -4,7 +4,7 @@
 interface VirtualFileItem extends VirtualBaseItem
 ```
 
-Describes a virtual file whose bytes are provided on demand.
+Basic information about a virtual file. Inherited from VirtualBaseItem.
 
 **Inheritance/Implementation:** VirtualFileItem extends [VirtualBaseItem](arkts-arkdata-uniformdatastruct-virtualbaseitem-i.md)
 
@@ -26,7 +26,7 @@ import { uniformDataStruct } from '@kit.ArkData';
 id: string
 ```
 
-Identifier passed to virtual file callbacks. The value is at most 1024 bytes.
+ID of the file transferred to the virtual file for callback. The maximum length is 1024 bytes. Different files must use different IDs.
 
 **Type:** string
 
@@ -44,7 +44,7 @@ Identifier passed to virtual file callbacks. The value is at most 1024 bytes.
 size: number
 ```
 
-Required file size in bytes. It must be a non-negative integer; zero represents an empty file.
+File size, in bytes. The value must be a non-negative integer. The value 0 indicates that the file is empty.
 
 **Type:** number
 

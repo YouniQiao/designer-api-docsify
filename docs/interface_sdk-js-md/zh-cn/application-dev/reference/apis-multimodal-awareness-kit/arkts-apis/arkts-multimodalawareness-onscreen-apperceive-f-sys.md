@@ -23,7 +23,9 @@ apperceive接口支持的groupId能力列表，如下：
 |SmartEdge|ShortVideo|获取短视频场景的感知信息。| 
 |SmartEdge|Todo|获取待办场景的感知信息。| 
 |SmartEdge|Activity|获取基础服务的感知信息。| 
-|CeliaMemory|Article|获取阅读场景的感知信息。|
+|CeliaMemory|Article|获取阅读场景的感知信息。| 
+|MagicPointer|MagicPointerClick|获取点选区域内的感知信息。| 
+|MagicPointer|MagicPointerAreaSelect|获取框选区域内的感知信息。|
 
 **起始版本：** 23
 

@@ -4,7 +4,7 @@
 type VirtualFileOnCancel = (idList: Array<string>) => Promise<void>
 ```
 
-Callback that cancels pending work for the specified virtual file identifiers.
+Cancel the to-be-processed task of the corresponding file based on the file ID list.
 
 **Since:** 26.1.0
 
@@ -18,10 +18,10 @@ Callback that cancels pending work for the specified virtual file identifiers.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| idList | Array&lt;string&gt; | Yes | Identifiers of the virtual files to cancel. |
+| idList | Array&lt;string&gt; | Yes | ID list of virtual files whose tasks need to be canceled. Duplicate IDs may be contained. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;void&gt; | Promise used to return the result. |
+| Promise&lt;void&gt; | Promise object. No result is returned. Resolve the application when the cancellation processing is complete; reject the application when the processing fails. This result does not change the session cleanup or read failure handling of the UDMF. |

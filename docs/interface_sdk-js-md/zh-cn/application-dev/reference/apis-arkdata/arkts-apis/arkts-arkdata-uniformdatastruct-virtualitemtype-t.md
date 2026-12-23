@@ -4,7 +4,9 @@
 type VirtualItemType = VirtualFileItem | VirtualDirItem
 ```
 
-虚拟文件或目录的元数据。
+表示虚拟文件或目录的元数据。
+
+取值类型为下表类型的并集，每个节点可以是虚拟文件或虚拟目录。
 
 **起始版本：** 26.1.0
 

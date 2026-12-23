@@ -4,7 +4,7 @@
 interface VirtualBaseItem
 ```
 
-描述按需提供拖拽数据的虚拟文件或目录的公共元数据。
+表示虚拟文件或目录的公共元数据。
 
 **起始版本：** 26.1.0
 
@@ -24,7 +24,7 @@ import { uniformDataStruct } from '@kit.ArkData';
 modifyTime: number
 ```
 
-最近修改时间，单位为自 Unix 纪元开始的毫秒数。
+最近的修改时间，以Unix时间戳表示，单位为ms。
 
 **类型：** number
 
@@ -42,7 +42,7 @@ modifyTime: number
 name: string
 ```
 
-节点名称，最多 255 字节，不得为 . 或 ..，不得包含斜杠、反斜杠或空字符。
+节点名称，最多255字节，不能为空、`.`、`..`，也不能包含斜杠、反斜杠或空字符。同一目录下子节点名称不得重复。
 
 **类型：** string
 
@@ -60,7 +60,7 @@ name: string
 readonly type: 'file' | 'dir'
 ```
 
-节点类型。
+节点类型，file为文件类型，dir为目录类型。
 
 **类型：** 'file' &#124; 'dir'
 

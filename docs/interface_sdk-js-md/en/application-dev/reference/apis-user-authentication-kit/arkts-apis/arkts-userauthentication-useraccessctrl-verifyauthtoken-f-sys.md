@@ -48,7 +48,7 @@ Verify the integrity and validity of the authentication token. Use Promise async
 | [12500008](../errorcode-useriam.md#12500008-parameter-verification-failed) | The parameter is out of range. |
 | [12500015](../errorcode-useriam.md#12500015-authtoken-integrity-check-failed) | AuthToken integrity check failed. |
 | [12500016](../errorcode-useriam.md#12500016-authtoken-has-expired) | AuthToken has expired. |
-| 12500019 | The credential bound to the token is deleted. |
+| [12500019](../errorcode-useriam.md#12500019-the-credential-bound-to-the-token-is-deleted) | The credential bound to the token is deleted. |
 
 <!--Del-->
 **Examples**

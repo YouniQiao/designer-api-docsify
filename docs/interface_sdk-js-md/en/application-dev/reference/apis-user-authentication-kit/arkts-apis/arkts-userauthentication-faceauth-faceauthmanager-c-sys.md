@@ -77,7 +77,7 @@ This parameter is used to set the surface ID on the face preview page during fac
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission denied. Called by non-system application. |
-| [12700001](../errorcode-useriam.md#12700001-facial-authentication-service-unavailable) | The service is unavailable. |
+| [12700001](../errorcode-useriam.md#12700001-face-authentication-service-unavailable) | The service is unavailable. |
 
 <!--Del-->
 **Examples**

@@ -114,7 +114,7 @@ uriAuthorizationPolicies?: Array<number>
 virtualEntry?: VirtualFileInfo
 ```
 
-按需提供内容的虚拟文件信息。每个文件都必须声明非负的 size。
+提供内容的虚拟文件信息。
 
 **类型：** [VirtualFileInfo](arkts-arkdata-uniformdatastruct-virtualfileinfo-i.md)
 
