@@ -163,7 +163,7 @@ Obtains the private key data that complies with the ASN.1 syntax and DER encodin
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| format | string | Yes | Format of the key. Supports EC keys, with the format value 'PKCS8' supported. <br>Since API version 26.0.0, RSA keys are supported, with the format values 'PKCS1' and 'PKCS8' supported. <br>Since API version 26.0.0, ML-DSA and ML-KEM keys are supported, with the format value 'X509' supported. |
+| format | string | Yes | Format of the key. Supports EC keys, with the format value 'PKCS8' supported. <br>Since API version 26.0.0, RSA keys are supported, with the format values 'PKCS1' and 'PKCS8' supported. <br>Since API version 26.0.0, ML-DSA and ML-KEM keys are supported, with the format value 'PKCS8' supported. |
 
 **Return value:**
 

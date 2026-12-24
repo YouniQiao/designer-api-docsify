@@ -22,7 +22,7 @@ Enumerates the signing and signature verification parameters, which can be set b
 ML_DSA_CONTEXT_UINT8ARR = 108
 ```
 
-Indicates the context data for the ML-DSA signing and verifying process.
+Indicates the context data for the ML-DSA signing and verifying process. The maximum length is 255 bytes. It is used to identify the signing and verification scenario. This parameter does not take effect when ML_DSA_MU_BOOL is set to **true**. If not set, the default value is an empty string.
 
 **Since:** 26.0.0
 
@@ -40,7 +40,7 @@ Indicates the context data for the ML-DSA signing and verifying process.
 ML_DSA_DETERMINISTIC_BOOL = 106
 ```
 
-Indicates whether deterministic signing is used for the ML-DSA signing and verifying process.
+Indicates whether deterministic signing is used for the ML-DSA signing and verifying process. If not set, the default value is **false**.
 
 **Since:** 26.0.0
 
@@ -58,7 +58,7 @@ Indicates whether deterministic signing is used for the ML-DSA signing and verif
 ML_DSA_MU_BOOL = 107
 ```
 
-Indicates the mu parameter value for the ML-DSA signing and verifying process.
+Indicates the mu parameter value for the ML-DSA signing and verifying process. If not set, the default value is **false**. If set to **true**, the data to be signed must be a 64-byte hash.
 
 **Since:** 26.0.0
 

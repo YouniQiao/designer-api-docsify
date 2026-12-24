@@ -8,7 +8,7 @@ interface HKDFSpec extends KdfSpec
 
 > **说明：** 
 > 
-> key指的是用户输入的最初的密钥材料。根据模式的不同info与salt可以传空，但是不可不传。
+> key指的是用户输入的最初的密钥材料。根据模式的不同，info与salt可以传空，但必须传入。
 > 
 > 例如：EXTRACT_AND_EXPAND模式需要输入全部的值，EXTRACT_ONLY模式info可以为空，在构建HKDFSpec的时候，info传入null值。
 > 

@@ -26,7 +26,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 doFinal(callback: AsyncCallback<DataBlob>): void
 ```
 
-完成MAC计算并获取MAC计算结果。使用callback异步回调。
+完成MAC计算并获取结果。使用callback异步回调。
 
 **起始版本：** 9
 
@@ -189,7 +189,7 @@ export default {
 doFinal(): Promise<DataBlob>
 ```
 
-完成MAC计算并获取MAC计算结果。使用Promise异步回调。
+完成MAC计算并获取结果。使用Promise异步回调。
 
 **起始版本：** 9
 
@@ -242,7 +242,7 @@ async function hmacByPromise() {
 doFinalSync(): DataBlob
 ```
 
-通过同步方式完成MAC计算并获取MAC计算结果。
+通过同步方式完成MAC计算并获取结果。
 
 <br><br>**说明：** <br>建议优先使用异步API，doFinal。同步API可能因系统繁忙、高负载等原因耗时较长而阻塞主线程。因此建议在子线程中调用同步API，以避免阻塞主线程。
 

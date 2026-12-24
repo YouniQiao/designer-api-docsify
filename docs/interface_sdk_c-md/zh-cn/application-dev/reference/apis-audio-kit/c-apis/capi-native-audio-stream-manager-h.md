@@ -247,7 +247,7 @@ OH_AudioCommon_Result OH_AudioStreamManager_IsUltraFastRecordingSupported(OH_Aud
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_AudioCommon_Result](capi-native-audio-common-h.md#oh_audiocommon_result) | <ul> <li>AUDIOCOMMON_RESULT_SUCCESS：查询成功。<li>AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM：streamManager, streamInfo, supported参数为空指针或source参数无效。</li> <li>AUDIOCOMMON_RESULT_ERROR_SERVICE_DIED：音频服务进程异常退出。</li> </ul> |
+| [OH_AudioCommon_Result](capi-native-audio-common-h.md#oh_audiocommon_result) | <ul> <li>AUDIOCOMMON_RESULT_SUCCESS：查询成功。</li> <li>AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM：streamManager, streamInfo, supported参数为空指针或source参数无效。</li> <li>AUDIOCOMMON_RESULT_ERROR_SERVICE_DIED：音频服务进程异常退出。</li> </ul> |
 
 ### OH_AudioStreamManager_IsIntelligentNoiseReductionEnabledForCurrentDevice()
 

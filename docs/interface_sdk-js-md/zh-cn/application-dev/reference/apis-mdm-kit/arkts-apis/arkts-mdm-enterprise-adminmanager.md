@@ -57,6 +57,7 @@ import { adminManager } from '@kit.MDMKit';
 | [enableAdmin](arkts-mdm-adminmanager-enableadmin-f-sys.md#enableadmin-1) | 激活指定的设备管理应用。超级设备管理应用仅在首用户（u100）下可激活。激活后，应用不可卸载，其[企业设备管理扩展能力](../../../mdm/mdm-kit-term.md#enterpriseadminextensionability企业设备管理扩展能力)组件将开机自启并在用户切换后自启。使用callback异步回调。 |
 | [enableAdmin](arkts-mdm-adminmanager-enableadmin-f-sys.md#enableadmin-2) | 激活指定用户（通过userId指定）下指定的设备管理应用，其中超级管理应用仅能在首用户（u100）下被激活。使用callback异步回调。 |
 | [enableAdmin](arkts-mdm-adminmanager-enableadmin-f-sys.md#enableadmin-3) | 激活当前/指定用户下指定的设备管理应用，其中超级管理应用仅能在首用户（u100）下被激活。使用Promise异步回调。 |
+| [enableAdmin](arkts-mdm-adminmanager-enableadmin-f-sys.md#enableadmin-4) | 激活当前/指定账号下指定的设备管理应用，可传入自定义参数，其中超级管理应用仅能在首用户（u100）下被激活。使用Promise异步回调。 |
 | [getAdmins](arkts-mdm-adminmanager-getadmins-f-sys.md#getadmins-1) | 查询当前用户下的所有设备管理应用。使用Promise异步回调。 |
 | [getEnterpriseInfo](arkts-mdm-adminmanager-getenterpriseinfo-f-sys.md#getenterpriseinfo-1) | 获取设备管理应用的企业信息。使用callback异步回调。 |
 | [getEnterpriseInfo](arkts-mdm-adminmanager-getenterpriseinfo-f-sys.md#getenterpriseinfo-2) | 获取设备管理应用的企业信息，使用Promise异步回调。 |

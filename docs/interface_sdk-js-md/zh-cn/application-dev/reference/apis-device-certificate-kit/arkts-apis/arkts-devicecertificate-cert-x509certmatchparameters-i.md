@@ -24,7 +24,7 @@ import { cert } from '@kit.DeviceCertificateKit';
 authorityKeyIdentifier?: Uint8Array
 ```
 
-指定证书颁发机构密钥。
+指定证书颁发机构密钥标识符。
 
 **类型：** Uint8Array
 

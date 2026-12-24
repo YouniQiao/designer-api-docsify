@@ -502,7 +502,7 @@ async function testDoFinalByPromise() {
 doFinalSync(data: Uint8Array, options?: CmsGeneratorOptions): Uint8Array | string
 ```
 
-用于获取CMS消息，例如CMS签名数据或CMS封装数据。
+用于获取CMS最终数据，例如CMS签名数据或CMS封装数据。
 
 **起始版本：** 18
 

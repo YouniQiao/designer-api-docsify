@@ -24,7 +24,7 @@ import { cert } from '@kit.DeviceCertificateKit';
 authorityKeyIdentifier?: Uint8Array
 ```
 
-Key of the certificate authority (CA).
+Key identifier of the certificate authority (CA).
 
 **Type:** Uint8Array
 

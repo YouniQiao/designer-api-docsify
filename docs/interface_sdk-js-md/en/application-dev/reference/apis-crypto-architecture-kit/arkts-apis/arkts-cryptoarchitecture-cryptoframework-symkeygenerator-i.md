@@ -274,6 +274,15 @@ generateSymKey(): Promise<SymKey>
 
 Generates a random key using this symmetric key generator. This API uses a promise to return the result. <br>OpenSSL RAND_priv_bytes() is currently used to generate random keys.
 
+> **NOTE:** 
+> 
+> For symmetric keys used in the HMAC algorithm, if a hash algorithm (for example, **HMAC|SHA256**) is specified
+> when the symmetric key generator is created, a binary key matching the hash length (for example, a 256-bit key)
+> will be randomly generated. If no hash algorithm is specified, for example, only **HMAC** is specified, random
+> symmetric key generation is not supported. You can generate symmetric key data using
+> [convertKey](#convertkey-2).
+>
+
 **Since:** 9
 
 **Atomic service API:** This API can be used in atomic services since API version 12.

@@ -4,7 +4,7 @@
 interface CmsSignerConfig
 ```
 
-表示Cms签名者的配置选项。
+表示CMS签名者的配置选项。
 
 **起始版本：** 18
 

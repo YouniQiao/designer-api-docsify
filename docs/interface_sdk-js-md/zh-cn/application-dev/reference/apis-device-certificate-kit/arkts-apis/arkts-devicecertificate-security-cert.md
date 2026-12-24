@@ -66,7 +66,7 @@ import { cert } from '@kit.DeviceCertificateKit';
 | [CmsKeyTransRecipientInfo](arkts-devicecertificate-cert-cmskeytransrecipientinfo-i.md) | CMS封装数据的KeyTrans接收方信息。 |
 | [CmsParser](arkts-devicecertificate-cert-cmsparser-i.md) | 提供解析、验签和解封装CMS消息的API。 |
 | [CmsRecipientInfo](arkts-devicecertificate-cert-cmsrecipientinfo-i.md) | CMS封装数据的接收者信息。 |
-| [CmsSignerConfig](arkts-devicecertificate-cert-cmssignerconfig-i.md) | 表示Cms签名者的配置选项。 |
+| [CmsSignerConfig](arkts-devicecertificate-cert-cmssignerconfig-i.md) | 表示CMS签名者的配置选项。 |
 | [CmsVerificationConfig](arkts-devicecertificate-cert-cmsverificationconfig-i.md) | CMS验签的配置。 |
 | [CsrAttribute](arkts-devicecertificate-cert-csrattribute-i.md) | 定义CSR属性表示。 |
 | [CsrGenerationConfig](arkts-devicecertificate-cert-csrgenerationconfig-i.md) | 用于生成CSR的配置参数，包含主体名称、扩展、摘要算法、输出格式等。 |
@@ -100,8 +100,8 @@ import { cert } from '@kit.DeviceCertificateKit';
 | [CertResult](arkts-devicecertificate-cert-certresult-e.md) | 表示执行结果的枚举。 |
 | [CertRevocationFlag](arkts-devicecertificate-cert-certrevocationflag-e.md) | 表示证书吊销检查标志的枚举。 |
 | [CmsCertType](arkts-devicecertificate-cert-cmscerttype-e.md) | 从CMS中获取证书不同类型的枚举。 |
-| [CmsContentDataFormat](arkts-devicecertificate-cert-cmscontentdataformat-e.md) | 表示Cms内容数据格式的枚举。 |
-| [CmsContentType](arkts-devicecertificate-cert-cmscontenttype-e.md) | 表示Cms内容类型的枚举。 |
+| [CmsContentDataFormat](arkts-devicecertificate-cert-cmscontentdataformat-e.md) | 表示CMS内容数据格式的枚举。 |
+| [CmsContentType](arkts-devicecertificate-cert-cmscontenttype-e.md) | 表示CMS内容类型的枚举。 |
 | [CmsFormat](arkts-devicecertificate-cert-cmsformat-e.md) | 表示CMS编码格式的枚举。 |
 | [CmsKeyAgreeRecipientDigestAlgorithm](arkts-devicecertificate-cert-cmskeyagreerecipientdigestalgorithm-e.md) | CMS KeyAgree类型接收者摘要算法的枚举。 |
 | [CmsRecipientEncryptionAlgorithm](arkts-devicecertificate-cert-cmsrecipientencryptionalgorithm-e.md) | CMS封装数据的内容加密算法的枚举。 |

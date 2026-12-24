@@ -44,4 +44,4 @@ Delete the card that has been added to the application.
 | [16500050](../errorcode-form.md#16500050-ipc-failure) | Possible cause IPC connection error. Such as the remote object does not exist. |
 | [16501000](../errorcode-form.md#16501000-internal-function-error) | Possible cause internal functional error. |
 | [16501001](../errorcode-form.md#16501001-widget-id-not-exist) | Some Id of the forms to be operated does not exist. |
-| [16501003](../errorcode-form.md#16501003-widget-not-operatable) | Some form not belong to the current application. |
+| [16501003](../errorcode-form.md#16501003-widget-not-operable) | Some form not belong to the current application. |

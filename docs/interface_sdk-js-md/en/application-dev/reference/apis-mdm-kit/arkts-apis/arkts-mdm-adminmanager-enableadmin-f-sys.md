@@ -219,3 +219,50 @@ adminManager.enableAdmin(wantTemp, enterpriseInfo, adminManager.AdminType.ADMIN_
 ```
 
 <!--DelEnd-->
+
+
+## enableAdmin
+
+```TypeScript
+function enableAdmin(admin: Want, enterpriseInfo: EnterpriseInfo, type: AdminType, accountId?: number, parameters?: Record<string, string>): Promise<void>
+```
+
+Enables a device administrator application with custom parameters. The super device administrator application can be enabled only for the first user (u100). This API uses a promise to return the result.
+
+**Since:** 26.1.0
+
+**Required permissions:** ohos.permission.MANAGE_ENTERPRISE_DEVICE_ADMIN(only available for system applications)
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-adminManager-function enableAdmin(admin: Want, enterpriseInfo: EnterpriseInfo, type: AdminType, accountId?: number, parameters?: Record<string, string>): Promise<void>--><!--Device-adminManager-function enableAdmin(admin: Want, enterpriseInfo: EnterpriseInfo, type: AdminType, accountId?: number, parameters?: Record<string, string>): Promise<void>-End-->
+
+**System capability:** SystemCapability.Customization.EnterpriseDeviceManager
+
+**System API:** This is a system API.
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| admin | [Want](../../apis-ability-kit/arkts-apis/arkts-ability-app-ability-want-want-c.md) | Yes | EnterpriseAdminExtensionAbility. **Want** must contain the ability name of the EnterpriseAdminExtensionAbility and the bundle name of the application. |
+| enterpriseInfo | [EnterpriseInfo](arkts-mdm-adminmanager-enterpriseinfo-i-sys.md) | Yes | Enterprise information of the device administrator application. |
+| type | [AdminType](arkts-mdm-adminmanager-admintype-e.md) | Yes | Type of the device administrator application to enable. |
+| accountId | number | No | Account ID, which must be greater than or equal to 0. <br> - If **accountId** is passed in, this API applies to the specified account. <br> - If **accountId** is not passed in, this API applies to the current account. |
+| parameters | Record&lt;string, string&gt; | No | Custom parameters. The key **byodKeepAlive** specifies whether the BYOD device administrator process can keep alive, auto start, and be exempted from freezing. If the value is **true** and **type** is **ADMIN_TYPE_BYOD**, these capabilities are granted when the administrator is enabled. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| Promise&lt;void&gt; | Promise that returns no value. If the operation fails, an error object will be thrown. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
+| [9200003](../errorcode-enterpriseDeviceManager.md#9200003-invalid-administrator-ability-component) | The administrator ability component is invalid. |
+| [9200004](../errorcode-enterpriseDeviceManager.md#9200004-failed-to-enable-the-device-administrator-application) | Failed to activate the administrator application of the device. |
+| [9200016](../errorcode-enterpriseDeviceManager.md#9200016-service-timeout) | Service timeout. |

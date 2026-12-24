@@ -58,7 +58,7 @@ Adds an application to the bottom shortcut bar of a PC/2-in-1 device based on th
 | [9200012](../errorcode-enterpriseDeviceManager.md#9200012-parameter-verification-failed) |  |
 | [9200015](../errorcode-enterpriseDeviceManager.md#9200015-component-not-exist) |  |
 | [9201013](../errorcode-enterpriseDeviceManager.md#9201013-number-of-applications-in-dock-reaches-maximum) |  |
-| [9201014](../errorcode-enterpriseDeviceManager.md#9201014-specified-application-already-in-docker) |  |
+| [9201014](../errorcode-enterpriseDeviceManager.md#9201014-specified-application-already-in-dock) |  |
 | [9201015](../errorcode-enterpriseDeviceManager.md#9201015-specified-application-not-installed) |  |
 | [9201018](../errorcode-enterpriseDeviceManager.md#9201018-specified-application-inoperable) |  |
 | [9201019](../errorcode-enterpriseDeviceManager.md#9201019-specified-location-inoperable) |  |

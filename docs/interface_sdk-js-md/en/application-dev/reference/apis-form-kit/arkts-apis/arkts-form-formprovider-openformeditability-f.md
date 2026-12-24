@@ -36,7 +36,7 @@ Opens the widget editing page.
 | [16500050](../errorcode-form.md#16500050-ipc-failure) | IPC connection error. |
 | [16500100](../errorcode-form.md#16500100-failed-to-obtain-widget-configuration-information) | Failed to obtain the configuration information. |
 | [16501000](../errorcode-form.md#16501000-internal-function-error) | An internal functional error occurred. |
-| [16501003](../errorcode-form.md#16501003-widget-not-operatable) | The form cannot be operated by the current application. |
+| [16501003](../errorcode-form.md#16501003-widget-not-operable) | The form cannot be operated by the current application. |
 | [16501007](../errorcode-form.md#16501007-untrusted-widget) | Form is not trust. |
 
 **Examples**

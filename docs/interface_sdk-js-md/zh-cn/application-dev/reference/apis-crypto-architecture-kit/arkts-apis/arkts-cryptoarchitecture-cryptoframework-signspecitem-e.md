@@ -22,7 +22,7 @@ enum SignSpecItem
 ML_DSA_CONTEXT_UINT8ARR = 108
 ```
 
-指示ML-DSA签名和验证过程中的上下文数据。
+表示ML-DSA签名和验证过程中的上下文数据。最大长度为255字节，用于标识签名验签场景，该参数在设置ML_DSA_MU_BOOL为true时无效，不设置时默认值为空字符串。
 
 **起始版本：** 26.0.0
 
@@ -40,7 +40,7 @@ ML_DSA_CONTEXT_UINT8ARR = 108
 ML_DSA_DETERMINISTIC_BOOL = 106
 ```
 
-指示ML-DSA签名和验证过程中是否使用确定性签名。
+表示ML-DSA签名和验证过程中是否使用确定性签名。不设置时默认值为false。
 
 **起始版本：** 26.0.0
 
@@ -58,7 +58,7 @@ ML_DSA_DETERMINISTIC_BOOL = 106
 ML_DSA_MU_BOOL = 107
 ```
 
-指示ML-DSA签名和验证过程中的mu参数值。
+表示ML-DSA签名和验证过程中的mu参数值。不设置时默认值为false，设置为true时，待签名数据需是64字节的哈希。
 
 **起始版本：** 26.0.0
 

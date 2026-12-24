@@ -30,7 +30,7 @@ Creates a **KeyAgreement** instance.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| algName | string | Yes | Key agreement algorithm to use. In addition to ECDH, X25519 and DH are supported since API version 11.<br>For details about the supported specifications, see [Key Agreement Overview and Algorithm Specifications](../../../security/CryptoArchitectureKit/crypto-key-agreement-overview.md). |
+| algName | string | Yes | Key agreement algorithm to use. ECDH key agreement is supported, with string parameters such as 'ECC256'. Since API version 11, X25519 key agreement based on Curve25519 (with the string parameter'X25519') and DH key agreement (with string parameters such as 'DH_modp1536' and 'DH') are also supported. <br>For details about the supported specifications, see [Key Agreement Overview and Algorithm Specifications](../../../security/CryptoArchitectureKit/crypto-key-agreement-overview.md). |
 
 **Return value:**
 

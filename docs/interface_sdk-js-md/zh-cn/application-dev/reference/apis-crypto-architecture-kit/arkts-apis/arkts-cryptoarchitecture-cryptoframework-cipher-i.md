@@ -886,7 +886,7 @@ initSync(opMode: CryptoMode, key: Key, params: ParamsSpec | null): void
 setCipherSpec(itemType: CipherSpecItem, itemValue: Uint8Array): void
 ```
 
-设置加解密参数。常用的加解密参数直接通过[createCipher](arkts-cryptoarchitecture-cryptoframework-createcipher-f.md) 来指定，剩余参数通过本接口指定。当前只支持RSA算法。
+设置加解密参数。常用的加解密参数通过[createCipher](arkts-cryptoarchitecture-cryptoframework-createcipher-f.md)指定，剩余参数通过本接口指定。当前只支持RSA算法。
 
 **起始版本：** 10
 

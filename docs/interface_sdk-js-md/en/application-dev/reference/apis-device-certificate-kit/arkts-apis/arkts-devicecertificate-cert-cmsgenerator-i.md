@@ -504,7 +504,7 @@ async function testDoFinalByPromise() {
 doFinalSync(data: Uint8Array, options?: CmsGeneratorOptions): Uint8Array | string
 ```
 
-Obtains the CMS message, for example, the CMS signature data or CMS encapsulated data. This API returns the result synchronously.
+Obtains the CMS data, for example, the CMS signature data or CMS encapsulated data. This API returns the result synchronously.
 
 **Since:** 18
 

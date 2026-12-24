@@ -8,8 +8,8 @@ Defines the child class of [KdfSpec](arkts-cryptoarchitecture-cryptoframework-kd
 
 > **NOTE:** 
 > 
-> **key** is the original key material entered by the user. An empty string can be passed in for **info** and
-> **salt** based on the mode.
+> **key** is the original key material entered by the user. Based on the mode, an empty string can be passed in for
+> **info** and **salt**, but they must be passed in.
 > 
 > For example, if the mode is **EXTRACT_AND_EXPAND**, all parameter values must be passed in. If the mode is
 > **EXTRACT_ONLY**, **info** can be empty. When **HKDFSpec** is constructed, pass in **null** to **info**.

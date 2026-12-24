@@ -44,7 +44,7 @@ contentDataFormat?: CmsContentDataFormat
 isDetached?: boolean
 ```
 
-Cms最终数据是否不包含原始数据。默认为false。true为不包含，false为包含。
+CMS最终数据是否不包含原始数据。默认为false。true为不包含，false为包含。
 
 **类型：** boolean
 
@@ -64,7 +64,7 @@ Cms最终数据是否不包含原始数据。默认为false。true为不包含�
 outFormat?: CmsFormat
 ```
 
-Cms最终数据的输出格式。默认为DER。
+CMS最终数据的输出格式。默认为DER。
 
 **类型：** [CmsFormat](arkts-devicecertificate-cert-cmsformat-e.md)
 

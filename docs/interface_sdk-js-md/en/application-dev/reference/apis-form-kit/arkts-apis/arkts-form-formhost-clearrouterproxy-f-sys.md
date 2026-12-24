@@ -41,7 +41,7 @@ Clears the router proxy set for widgets. This API uses an asynchronous callback 
 | [16500050](../errorcode-form.md#16500050-ipc-failure) | IPC connection error. |
 | [16500060](../errorcode-form.md#16500060-service-connection-failure) | Service connection error. |
 | [16501000](../errorcode-form.md#16501000-internal-function-error) | An internal functional error occurred. |
-| [16501003](../errorcode-form.md#16501003-widget-not-operatable) | The form cannot be operated by the current application. |
+| [16501003](../errorcode-form.md#16501003-widget-not-operable) | The form cannot be operated by the current application. |
 
 <!--Del-->
 **Examples**
@@ -105,7 +105,7 @@ Clears the router proxy set for widgets. This API uses a promise to return the r
 | [16500050](../errorcode-form.md#16500050-ipc-failure) | IPC connection error. |
 | [16500060](../errorcode-form.md#16500060-service-connection-failure) | Service connection error. |
 | [16501000](../errorcode-form.md#16501000-internal-function-error) | An internal functional error occurred. |
-| [16501003](../errorcode-form.md#16501003-widget-not-operatable) | The form cannot be operated by the current application. |
+| [16501003](../errorcode-form.md#16501003-widget-not-operable) | The form cannot be operated by the current application. |
 
 <!--Del-->
 **Examples**

@@ -118,7 +118,7 @@ Initialization vector (IV) for AES-based encryption and decryption. The value is
 ivLen?: string
 ```
 
-Length of the IV, in bytes. This field is reserved. The default value is **16**, which is the only value supported.
+Length of the IV, in bytes. This field is reserved. The default value is **'16'**, which is the only value supported.
 
 **Type:** string
 
@@ -138,7 +138,7 @@ Length of the IV, in bytes. This field is reserved. The default value is **16**,
 ivOffset?: string
 ```
 
-Offset of the IV for AES-based encryption and decryption. The default value is **0**, which is the only value supported.
+Offset of the IV for AES-based encryption and decryption. The default value is **'0'**, which is the only value supported.
 
 **Type:** string
 

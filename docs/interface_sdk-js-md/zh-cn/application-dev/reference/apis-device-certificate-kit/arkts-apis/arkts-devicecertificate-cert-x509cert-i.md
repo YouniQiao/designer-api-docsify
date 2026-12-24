@@ -1579,7 +1579,7 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
 getSignatureAlgOid(): string
 ```
 
-表示获取X.509证书签名算法的对象标识符（OID）。OID由国际标准化组织（ISO）分配。
+表示获取X.509证书签名算法的对象标识符OID（Object Identifier）。OID是由国际标准化组织（ISO）的名称注册机构分配。
 
 **起始版本：** 9
 
